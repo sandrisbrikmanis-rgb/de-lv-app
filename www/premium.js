@@ -7,6 +7,9 @@
   var PRODUCT_ID = "premium";
   var PLANS = ["monthly", "yearly"];
   var STORAGE_KEY = "premiumActive";
+  // Vienreizējs produkts tikai Google Play reklāmas kodiem (vienreiz lietojami kodi).
+  // Lietotnē netiek pārdots; ja Google kontam tas pieder, Premium ir atvērts pastāvīgi.
+  var GIFT_PRODUCT_ID = "premium_gift";
 
   // Dāvanu kodi: lietotnē glabājas tikai SHA-256 nospiedumi (sāls + kods bez domuzīmēm, lielajiem burtiem).
   // Derīgs kods atbloķē Premium uz šīs ierīces pastāvīgi. Kodu atsauc, izņemot tā nospiedumu.
@@ -121,10 +124,22 @@
   function refresh() {
     var p = plugin();
     if (!gatingActive() || !p || typeof p.getPurchases !== "function") return Promise.resolve(isPremium());
-    return p.getPurchases({ productType: "subs" }).then(function (result) {
+    // Bez productType: Play atgriež gan abonementus, gan vienreizējos produktus.
+    return p.getPurchases({}).then(function (result) {
       var list = (result && result.purchases) || [];
-      var active = list.some(function (item) {
-        return item && item.productIdentifier === PRODUCT_ID && String(item.purchaseState) === "1";
+      var active = false;
+      list.forEach(function (item) {
+        if (!item || String(item.purchaseState) !== "1") return;
+        if (item.productIdentifier === PRODUCT_ID) active = true;
+        if (item.productIdentifier === GIFT_PRODUCT_ID) {
+          active = true;
+          // Ar kodu iegūts pirkums jāapstiprina 3 dienu laikā, citādi Google to atceļ.
+          if (item.isAcknowledged === false && item.purchaseToken && typeof p.acknowledgePurchase === "function") {
+            p.acknowledgePurchase({ purchaseToken: item.purchaseToken }).catch(function (error) {
+              console.warn("[Premium] acknowledgePurchase:", error);
+            });
+          }
+        }
       });
       setPremium(active);
       return active;
