@@ -1,17 +1,23 @@
 (function () {
   "use strict";
 
-  // X Orbiglot Premium — Google Play abonements (tikai Android lietotnē).
-  // Tīmekļa versijā un iOS saturs netiek bloķēts.
+  // X Orbiglot Premium — Google Play (Android) un App Store (iOS) abonements.
+  // Tīmekļa versijā saturs netiek bloķēts.
   // Play Console: abonements "premium" ar bāzes plāniem "monthly" un "yearly".
+  // App Store Connect: abonementu grupa "Premium" ar produktiem "premium_monthly" un "premium_yearly".
   var PRODUCT_ID = "premium";
   var PLANS = ["monthly", "yearly"];
+  var IOS_PRODUCTS = { monthly: "premium_monthly", yearly: "premium_yearly" };
+  // Apple standarta lietošanas noteikumi (EULA) un privātuma politika — obligātas saites abonementa ekrānā (App Store 3.1.2).
+  var TERMS_URL = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
+  var PRIVACY_URL = "https://sandrisbrikmanis-rgb.github.io/de-lv-app/docs/privacy.html";
   var STORAGE_KEY = "premiumActive";
-  // Vienreizējs produkts tikai Google Play reklāmas kodiem (vienreiz lietojami kodi).
-  // Lietotnē netiek pārdots; ja Google kontam tas pieder, Premium ir atvērts pastāvīgi.
+  // Vienreizējs produkts tikai reklāmas kodiem (Google Play akcijas kodi, App Store offer codes).
+  // Lietotnē netiek pārdots; ja kontam tas pieder, Premium ir atvērts pastāvīgi.
   var GIFT_PRODUCT_ID = "premium_gift";
 
-  // Dāvanu kodi: lietotnē glabājas tikai SHA-256 nospiedumi (sāls + kods bez domuzīmēm, lielajiem burtiem).
+  // Dāvanu kodi (tikai Android; uz iOS Apple neatļauj savus atbloķēšanas kodus — tur offer codes):
+  // lietotnē glabājas tikai SHA-256 nospiedumi (sāls + kods bez domuzīmēm, lielajiem burtiem).
   // Derīgs kods atbloķē Premium uz šīs ierīces pastāvīgi. Kodu atsauc, izņemot tā nospiedumu.
   var GIFT_KEY = "premiumGift";
   var GIFT_SALT = "x-orbiglot-gift-v1:";
@@ -45,11 +51,20 @@
     return cap && cap.Plugins ? cap.Plugins.NativePurchases || null : null;
   }
 
-  function gatingActive() {
+  function platform() {
     var cap = window.Capacitor;
-    if (!cap || typeof cap.getPlatform !== "function") return false;
+    if (!cap || typeof cap.getPlatform !== "function") return "web";
     var native = typeof cap.isNativePlatform === "function" ? cap.isNativePlatform() : true;
-    return native && cap.getPlatform() === "android";
+    return native ? cap.getPlatform() : "web";
+  }
+
+  function isIOS() {
+    return platform() === "ios";
+  }
+
+  function gatingActive() {
+    var name = platform();
+    return name === "android" || name === "ios";
   }
 
   var premium = store().getItem(STORAGE_KEY) === "1";
@@ -63,8 +78,15 @@
     return key;
   }
 
+  // Iztrūkstošam tulkojumam izmanto rezerves atslēgu (piem., premium.noteIos → premium.note).
+  function trOr(key, fallbackKey, params) {
+    var value = tr(key, params);
+    return value === key ? tr(fallbackKey, params) : value;
+  }
+
   function isPremium() {
-    return !gatingActive() || premium || gift;
+    // Iekšējie dāvanu kodi derīgi tikai Android.
+    return !gatingActive() || premium || (gift && !isIOS());
   }
 
   function isLocked(kind, id) {
@@ -106,6 +128,7 @@
   }
 
   function redeemCode(code) {
+    if (isIOS()) return Promise.resolve(false);
     var normalized = normalizeCode(code);
     if (normalized.length < 8) return Promise.resolve(false);
     return sha256Hex(GIFT_SALT + normalized).then(function (hash) {
@@ -124,6 +147,7 @@
   function refresh() {
     var p = plugin();
     if (!gatingActive() || !p || typeof p.getPurchases !== "function") return Promise.resolve(isPremium());
+    if (isIOS()) return refreshIOS(p);
     // Bez productType: Play atgriež gan abonementus, gan vienreizējos produktus.
     return p.getPurchases({}).then(function (result) {
       var list = (result && result.purchases) || [];
@@ -150,9 +174,42 @@
     });
   }
 
+  // iOS (StoreKit 2): tikai šī Apple ID pašreizējās tiesības.
+  // Abonements — isActive === true; vienreizējais premium_gift — ja ir sarakstā.
+  function refreshIOS(p) {
+    var ids = PLANS.map(function (plan) { return IOS_PRODUCTS[plan]; });
+    return p.getPurchases({ onlyCurrentEntitlements: true }).then(function (result) {
+      var list = (result && result.purchases) || [];
+      var active = list.some(function (item) {
+        if (!item) return false;
+        if (item.productIdentifier === GIFT_PRODUCT_ID) return true;
+        return ids.indexOf(item.productIdentifier) >= 0 && item.isActive === true;
+      });
+      setPremium(active);
+      return active;
+    }).catch(function (error) {
+      console.warn("[Premium] getPurchases (iOS):", error);
+      return isPremium();
+    });
+  }
+
   function loadProducts() {
     var p = plugin();
     if (!p || typeof p.getProducts !== "function") return Promise.resolve(products);
+    if (isIOS()) {
+      var ids = PLANS.map(function (plan) { return IOS_PRODUCTS[plan]; });
+      return p.getProducts({ productIdentifiers: ids, productType: "subs" }).then(function (result) {
+        var list = (result && result.products) || [];
+        products = {};
+        list.forEach(function (item) {
+          if (!item) return;
+          PLANS.forEach(function (plan) {
+            if (item.identifier === IOS_PRODUCTS[plan]) products[plan] = item;
+          });
+        });
+        return products;
+      });
+    }
     return p.getProducts({ productIdentifiers: [PRODUCT_ID], productType: "subs" }).then(function (result) {
       var list = (result && result.products) || [];
       products = {};
@@ -169,8 +226,13 @@
     if (!p || busy) return Promise.resolve(false);
     busy = true;
     setStatus(tr("premium.processing"));
-    var options = { productIdentifier: PRODUCT_ID, planIdentifier: plan, productType: "subs" };
-    if (products[plan] && products[plan].offerToken) options.offerToken = products[plan].offerToken;
+    var options;
+    if (isIOS()) {
+      options = { productIdentifier: IOS_PRODUCTS[plan], productType: "subs" };
+    } else {
+      options = { productIdentifier: PRODUCT_ID, planIdentifier: plan, productType: "subs" };
+      if (products[plan] && products[plan].offerToken) options.offerToken = products[plan].offerToken;
+    }
     return p.purchaseProduct(options).then(function () {
       return refresh();
     }).then(function (active) {
@@ -209,6 +271,22 @@
     if (p && typeof p.manageSubscriptions === "function") {
       p.manageSubscriptions().catch(function () { /* nav pieejams */ });
     }
+  }
+
+  // iOS: Apple sistēmas logs offer code ievadīšanai (iOS 16+).
+  function redeemOfferCode() {
+    var p = plugin();
+    if (!p || typeof p.presentOfferCodeRedeemSheet !== "function") return;
+    p.presentOfferCodeRedeemSheet().then(function () {
+      // Rezultāts pienāk ar transactionUpdated; pārbauda arī uzreiz.
+      return refresh();
+    }).catch(function (error) {
+      console.warn("[Premium] presentOfferCodeRedeemSheet:", error);
+    });
+  }
+
+  function openUrl(url) {
+    try { window.open(url, "_blank"); } catch (e) { /* nav pieejams */ }
   }
 
   // ---------- Abonēšanas ekrāns ----------
@@ -372,12 +450,27 @@
       });
     });
     codeBtn.addEventListener("click", function () {
+      if (isIOS()) {
+        redeemOfferCode();
+        return;
+      }
       codeRow.hidden = !codeRow.hidden;
       if (!codeRow.hidden) codeInput.focus();
     });
-    sheet.appendChild(codeRow);
+    if (!isIOS()) sheet.appendChild(codeRow);
 
-    sheet.appendChild(el("p", "premium-note", tr("premium.note")));
+    sheet.appendChild(el("p", "premium-note", isIOS() ? trOr("premium.noteIos", "premium.note") : tr("premium.note")));
+
+    var legal = el("div", "premium-links");
+    var termsBtn = el("button", "premium-link", tr("premium.terms"));
+    termsBtn.type = "button";
+    termsBtn.addEventListener("click", function () { openUrl(TERMS_URL); });
+    legal.appendChild(termsBtn);
+    var privacyBtn = el("button", "premium-link", tr("premium.privacy"));
+    privacyBtn.type = "button";
+    privacyBtn.addEventListener("click", function () { openUrl(PRIVACY_URL); });
+    legal.appendChild(privacyBtn);
+    sheet.appendChild(legal);
 
     overlay.appendChild(sheet);
     document.body.appendChild(overlay);
@@ -386,12 +479,16 @@
     loadProducts().then(function () {
       fillPrices();
       var any = PLANS.some(function (plan) { return products[plan]; });
-      setStatus(any ? "" : tr("premium.unavailable"));
+      setStatus(any ? "" : unavailableText());
     }).catch(function (error) {
       console.warn("[Premium] getProducts:", error);
       fillPrices();
-      setStatus(tr("premium.unavailable"));
+      setStatus(unavailableText());
     });
+  }
+
+  function unavailableText() {
+    return isIOS() ? trOr("premium.unavailableIos", "premium.unavailable") : tr("premium.unavailable");
   }
 
   function requirePremium(kind, id, action) {
