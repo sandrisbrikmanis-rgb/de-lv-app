@@ -1,0 +1,48 @@
+# Codemagic CI: iOS būvēšana un augšupielāde uz TestFlight (UZDEVUMS350)
+# Palaiž manuāli no Codemagic paneļa (Start new build → ios-testflight).
+workflows:
+  ios-testflight:
+    name: iOS → TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: Orbiglot ASC
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.sbcognitio.xde
+      vars:
+        APP_STORE_APPLE_ID: 6840577506
+        XCODE_PROJECT: ios/App/App.xcodeproj
+        XCODE_SCHEME: App
+      node: 22
+      xcode: latest
+    cache:
+      cache_paths:
+        - $HOME/.npm
+    scripts:
+      - name: npm atkarības
+        script: npm ci
+      - name: Capacitor sync (www → ios)
+        script: npx cap sync ios
+      - name: Parakstīšanas profili
+        script: xcode-project use-profiles
+      - name: Build numurs = pēdējais TestFlight + 1
+        script: |
+          LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" 2>/dev/null || echo 0)
+          case "$LATEST" in ''|*[!0-9]*) LATEST=0 ;; esac
+          NEW=$((LATEST + 1))
+          echo "Build number: $NEW"
+          sed -i '' -E "s/CURRENT_PROJECT_VERSION = [0-9]+;/CURRENT_PROJECT_VERSION = $NEW;/g" "$XCODE_PROJECT/project.pbxproj"
+      - name: Būvēt IPA
+        script: |
+          xcode-project build-ipa \
+            --project "$XCODE_PROJECT" \
+            --scheme "$XCODE_SCHEME"
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
