@@ -7,6 +7,7 @@
 | GOETHE-A2 | Goethe-Zertifikat A2 Wortliste | goethe.de PDF | 2026-12-05 | DE | DE avots | atlase, līmenis, artikuls/daudzskaitlis |
 | GOETHE-B1 | Goethe-Zertifikat B1 Wortliste | goethe.de PDF | 2026-12-05 | DE | DE avots | atlase, līmenis, artikuls/daudzskaitlis |
 | FREQ | FrequencyWords de_50k (Hermit Dave, OpenSubtitles 2018) | GitHub, CC BY-SA 4.0 | 2026-12-01 | DE | biežums | atlase (nav valodas autoritāte) |
+| AVOTS-DE-LV-2008 | L. Vjatere (sast.), „Vācu-latviešu vārdnīca / Deutsch-lettisches Wörterbuch”, ap 10 000 vārdu, Izdevniecība Avots, Rīga | 2008, ISBN 978-9984-800-46-2 | īpašnieka drukātais eksemplārs, digitalizēts personīgai lietošanai 2026-12-05 | DE→LV | A | LV ekvivalenta pārbaude; atsauce: lpp. + ekvivalents |
 | TEZAURS | Tēzaurs.lv (LU MII) | tiešsaistes, 2026-12 | 2026-12-05 | LV | B | LV vārda esamības pārbaude |
 
-Goethe PDF un Duden šķirkļu teksts repozitorijā netiek kopēts (tikai avota ID, URL un forma).
+Goethe PDF, Duden un AVOTS-DE-LV-2008 šķirkļu teksts repozitorijā netiek kopēts (tikai avota ID, URL un forma).
