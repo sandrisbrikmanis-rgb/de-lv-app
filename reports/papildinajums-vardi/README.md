@@ -1,0 +1,28 @@
+# Papildinājums: jaunie vārdi līdz 10 000 (OWNER-PREP)
+
+**Zars:** `papildinajums-vardi` (no `main` f4e6f5d). `main` netiek mainīts līdz publicēšanai veikalos.
+**Statuss:** OWNER-PREP — production dati (`data/*.js`) **NAV mainīti**.
+**OWNER uzdevums (2026-12-05):** „Turpini ar trūkstošo vārdu pievienošanu, lai kopā sanāk 10 000 vārdu. Izveido darba zaru.” (MASTER §2.2 — atsevišķs OWNER uzdevums vārdu pievienošanai.)
+
+## Tvērums
+- Lietotnē tagad: 8 598 A1–C2 ieraksti → jāpievieno **1 402**.
+- Atlases secība:
+  1. **642** Goethe-Zertifikat A1/A2/B1 sarakstu vārdi, kuriem lietotnē nav kartītes (formas, reģionālie A/CH varianti, sieviešu formas un izvilkuma kļūdas izslēgti; vārdu formas reducētas uz pamatformu; ja pamatforma jau ir lietotnē — izslēgts).
+  2. **760** biežākie vārdi no FrequencyWords (OpenSubtitles 2018, CC BY-SA 4.0), kuru lietotnē nav; izslēgti īpašvārdi, rupjības, aizvainojoši vārdi, vecā rakstība, divdabji un kļūdainas lemmas.
+- Līmenis: Goethe vārdiem — zemākais Goethe saraksts (A1/A2/B1); pārējiem — B2 (biežuma rangs ≤ 7000).
+
+## Pārbaudes
+- **DE (§7.160):** Duden (duden.de/rechtschreibung) — vārdšķira, artikuls, daudzskaitlis; homonīmiem izvēlēts mācību nozīmei atbilstošais šķirklis. Salīdzināts ar Goethe sarakstu artikulu/daudzskaitli. Verdikti: CONSISTENT, AMBIGUOUS, NOT_IN_SOURCE, MISSING_PLURAL_IN_DATA, SOURCES_DISAGREE.
+  Tīkls: tikai duden.de un goethe.de, ≤ 1 pieprasījums/s, kešs ārpus repozitorija. Repozitorijā glabā tikai formu, URL un datumu (nevis Duden tekstu).
+- **LV (§7.158):** tulkojums ir **melnraksts (AI)** — nav pierādījums. Pārbaudīts, vai LV vārds ir Tēzaurā (tezaurs.lv, Language Authority Registry Nr. 11). Galīgais LV tulkojums = OWNER lēmums.
+
+## Faili
+- `owner-prep-jaunie-vardi.json` — 1 402 ieraksti: `de`, `art`, `pl`, `wortart`, `level`, `src`, `duden` (URL), `de_verdikts`, `lv` (melnraksts), `tezaurs`.
+- `avotu-registrs.md` — izmantotie avoti (§7.158 p.5).
+
+## Nākamie soļi (pēc OWNER lēmumiem)
+1. OWNER lēmumu fails (`owner-lemumi-jaunie-vardi.json`) → COPY-ONLY pievienošana LV master `data/{a1,a2,b1,b2}.js` (masīvu beigās).
+2. Tulkojumi pārējām 31 valodai pa vienai (§7.158 p.7), katrai ar avotu pārbaudi un OWNER apstiprinājumu; tie paši ieraksti tajā pašā secībā `data/{lang}/*.js`.
+3. Audio (edge-tts, `de-DE-KatjaNeural`, `scripts/generate-missing-level-audio.js`) un `audio-index.js` atjaunošana.
+4. Avotu norādes ekrāns (FrequencyWords, Wiktionary — CC BY-SA 4.0) tajā pašā atjauninājumā.
+5. `www/` sinhronizācija, regresija, closure; merge uz `main` tikai pēc publicēšanas veikalos.
