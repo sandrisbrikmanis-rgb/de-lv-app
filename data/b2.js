@@ -28755,6 +28755,4465 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "gribēt",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "uz (zu + der)",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "meklēšana",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "pie (bei + dem)",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "desmit",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "no kā",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "kam",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "šoreiz",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "loms",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "slikts",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "vilks",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "ar ko",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "kalps",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "kilograms",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "nolikt",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "eiro",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "saviebt (seju)",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "žogs",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "bura",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "laupīšana",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "informācija",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "villa",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "mītne",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "atlīdzināt",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "līmenis",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "zēns",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "godīgums",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "perspektīva",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "brālēns",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "trompete",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "reibonīgs",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "noslaucīt",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "kalps",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "pievilcība",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "pasta (makaroni)",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "kalpone",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "no kā",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "noķert",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "berlīnietis",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "kumode",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "apgriezt",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "pūdelis",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "lejā",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "klāt",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "pazudis",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "velns",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "mamma",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "virsū",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "tētis",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "dolārs",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "nogalināt",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "draugs",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "noskaidrot",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "vēlreiz",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "lietas",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "ģenerālis",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "boss",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "sagrābt",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "nodarīt",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "noslepkavot",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "kaut kas",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "acīmredzami",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "attāls",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "atstāt",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "dzēriens",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "liktenis",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "parādīties",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "zagt",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "piedot",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "aizlaisties",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "norūpējies",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "ciktāl",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "briesmonis",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "atslābināties",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "misija",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "darījums",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "uz ko",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "ienākt",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "aiziet turp",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "iznākt ārā",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "apņēmīgs",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "stop",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "princis",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "princese",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "joks",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "brīnišķīgs",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "tūkstotis",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "amerikāņu",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "angļu",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "eņģelis",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "zobens",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "neprāts",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "nolādēts",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "nē",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "dibens",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "cietums",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "amerikānis",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "jūdze",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "paredzēt",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "turpināt",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "tikt vaļā",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "kamera",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "kāds",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "pie kā",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "ievainots",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "pārmeklēt",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "kaut kur citur",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "krievu",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "mārciņa",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "raudāt",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "aiziet",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "aizbēgt",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "milzis",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "uzbūvēt",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "ebrejs",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "netīrs",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "pieskarties",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "izvilkt ārā",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "arī turpmāk",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "stāsts",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "priesteris",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "tomēr",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "medicīnisks",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "noteikti",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "Visums",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "apkalpe",
+    "level": "B2"
+  },
+  {
+    "de": "West",
+    "lv": "rietumi",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "ieiet",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "atņemt",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "Dievs Kungs",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "svētīt",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "izrunāties",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "radīt",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "gļēvulis",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "seksuāls",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "iegriezties",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "aktivizēt",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "uzaugt",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "pārsteidzošs",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "cents",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "ķīniešu",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "zirgs",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "tā vietā",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "iet tālāk",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "nolādēt",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "ķīlnieks",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "piemānīt",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "karotājs",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "ķeizars",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "aiz tā",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "spāņu",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "vislabāk",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "pēc kā",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "pārbaudīt",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "apbruņot",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "inspektors",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "atnākt atpakaļ",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "aizturēt",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "niknums",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "komandieris",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "ar šo",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "ieiet iekšā",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "eksperiments",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "sagādāt",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "lāsts",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "dramatisks",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "īpašums",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "spiegs",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "burvība",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "mūžība",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "rīkoties",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "lūgties",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "grāfs",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "tualete",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "sabojāt",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "senators",
+    "level": "B2"
+  },
+  {
+    "de": "zurecht",
+    "lv": "pareizi",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "sazināties",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "puisis",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "pīkstēt",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "terorists",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "iespaidīgs",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "saplīst",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "mūsdienās",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "gubernators",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "raķete",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "zaudēt",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "nojaust",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "iespaidots",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "sakarā ar",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "vīzija",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "tā vietā",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "bruņinieks",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "sākties",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "murgs",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "radījums",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "klients",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "tīģeris",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "muļķīgs",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "noteikti",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "nolikt (citādi)",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "francūzis",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "mācība",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "dimants",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "maģisks",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "palikt šeit",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "kāds",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "aplausi",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "apvienot",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "motīvs",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "čurāt",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "iziet ārā",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "aizstāvēties",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "leģenda",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "sīks",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "muļķības",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "itāļu",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "sadarboties",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "redzamība",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "atkal",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "īstenība",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "juniors",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "kaut",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "zvērs",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "blīkšķis",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "labojums",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "britu",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "sanāksme",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "tehnisks",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "angažēt",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "nogriezt",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "aprēķināt",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "negribīgi",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "japāņu",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "neredzams",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "nolikt klausuli",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "robots",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "apsēsties",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "miris",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "izdomāt",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "ķīnietis",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "izturēt",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "izmest",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "klauns",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "baseins",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "kāpēc",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "krass",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "komisārs",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "fāze",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "seifs",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "no kā",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "novest līdz galam",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "nomirt badā",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "padzīt",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "ievainot",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "rotaļu lācītis",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "vispirms",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "munīcija",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "pazīme",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "krāmi",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "nekāds",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "citplanētietis",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "izvairīties",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "kompliments",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "medijs",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "templis",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "dienasgrāmata",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "profesionāls",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "sasiet",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "inficēt",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "versija",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "hop",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "barons",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "iespēja",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "pretīgs",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "klasisks",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "noritēt",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "asistents",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "ilgoties",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "noderīgs",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "čīkstēt",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "burvis",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "leitnants",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "loģisks",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "kovbojs",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "dīvainis",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "savāds",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "paļaušanās",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "zobi",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "izmēģināt",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "mīlētājs",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "banda",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "atraitne",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "klients (advokāta)",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "ķiķināt",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "rūķis",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "admirālis",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "unikāls",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "svētība",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "perverss",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "motelis",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "pirāts",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "anonīms",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "nodrošināt",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "traģisks",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "spīdzināšana",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "bulta",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "pāri",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "aplaupīt",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "aizdot",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "izbēgt",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "izmantot",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "nospiedums",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "stulbs",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "sagādāt",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "starp citu",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "citādi",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "burvīgs",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "nejauks",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "izdot",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "iesist",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "skats",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "saudzēt",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "ai",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "uzvarētājs",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "pusaudzis",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "treneris",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "viegli",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "neprecēts cilvēks",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "zvērs",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "tronis",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "riskants",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "stāties (amatā)",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "bandīts",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "sezona (seriāla)",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "laika izvēle",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "padarīt",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "pārliecināties",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "spiegt",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "noslēpumains",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "dzēriens",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "spēlēt līdzi",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "milzīgs",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "zinātnisks",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "koma",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "bezsamaņā",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "haizivs",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "sirēna",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "kariete",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "tārps",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "piebraukt",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "amerikāņu futbols",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "atstāt iespaidu",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "nolīgt",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "infarkts",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "civilizācija",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "nozīmēt",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "galu galā",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "viskijs",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "trakulis",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "maršruta transports",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "hercogs",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "piekļuve",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "brīkšķēt",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "aizbraukt turp",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "turēt pa gabalu",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "iedvesmot",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "morāls",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "psihiatrs",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "adoptēt",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "kardināls",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "informators",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "tetovējums",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "daudzkārt",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "džungļi",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "stratēģija",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "nogrimt",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "dumpinieks",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "nekur",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "piedzēries",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "izsūdzēt grēkus",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "draudīgs",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "urā",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "pretoties",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "muļķis",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "izdibināt",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "nevainība",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "sensors",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "apkaime",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "panākt",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "flirtēt",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "aizņemties",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "civiliedzīvotājs",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "piespiešana",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "tikt prom",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "maģistra grāds",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "premjerministrs",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "sērija",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "komplekts",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "ubagot",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "vienreizējs",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "aizbraukšana",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "japānis",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "galaktika",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "sacelšanās",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "melodija",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "arguments",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "naivs",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "sadarboties",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "izveidot",
+    "level": "B2"
+  },
+  {
+    "de": "obdachlos",
+    "lv": "bezpajumtnieks",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "lidmašīna",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "atvilktne",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "reģistrēt",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "ievilkt",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "glabāt",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "cigārs",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "beisbols",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "saskaņā ar",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "tīrs",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "pie kam",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "ceremonija",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "emocija",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "kokaīns",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "pagrūst",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "egoistisks",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "pabeigt",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "šurp",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "aprakt",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "brauciens",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "bezcerīgs",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "aizsegt",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "vakariņas",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "ielaist",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "sektors",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "grieķu",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "laulības",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "antīks",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "arābu",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "maigs",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "ģenētisks",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "sabojāts",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "maršs",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "traks (sarunvalodā)",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "lēkme",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "centimetrs",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "kombinācija",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "nodurt",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "Helovīns",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "tā teikt",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "ievērojams",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "padibenes",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "citreiz",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "iecelt",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "sodīt ar nāvi",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "profils",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "neaptverams",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "pasaulē",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "karogs",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "tuvoties",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "pērle",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "bioloģisks",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "līdzdalībnieks",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "mežsargs",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "sakne",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "producents",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "komplekss",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "sazināties",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "staigāt apkārt",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "ordenis",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "sniedzamība",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "statuja",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "āzis",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "runcis",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "divīzija",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "uzsprāgt",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "mammīte",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "valis",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "blenzt",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "debešķīgs",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "uzlikt",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "rančo",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "troksnis",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "atvilkšana",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "programmēt",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "ēst (sarunvalodā)",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "autopsija",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "sajucis",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "pārmest",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "cēls",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "noteikt (laiku)",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "provocēt",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "nosaukt",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "izsprukt",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "pravietis",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "mafija",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "izlaist ārā",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "dzīvot tālāk",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "samurajs",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "frekvence",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "tikšķēt",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "vienkāršs",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "skaudīgs",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "statuss",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "ledusauksts",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "izraidīt",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "nelietis",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "komunists",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "balstīties",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "sabojāt",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "itālis",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "kvit",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "fizisks",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "čempions",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "vadības tornis",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "sadabūt",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "feja",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "seja",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "turēties kopā",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "atkāpties",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "izlikties",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "pa to laiku",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "mocīt",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "pamodināt",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "ienest",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "atrašanās vieta",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "netrāpīt",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "vientulība",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "braukt līdzi",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "sulainis",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "uzkrāt",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "derēt",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "nelietis",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "drons",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "meksikāņu",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "krogs",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "skenēt",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "izlaist",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "kliegšana",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "valdnieks",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "deaktivizēt",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "audzējs",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "nākt pakaļ",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "tas pats",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "apmeklēt",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "sūkāt",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "tā kā tā",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "formula",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "pašlaik",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "katolisks",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "brits",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "uztvert",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "atbalss",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "vaidēt",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "talantīgs",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "ak vai",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "alianse",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "bende",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "klāties",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "traips",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "pārnākt mājās",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "kontrabandēt",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "tikt atklātam",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "virtulis",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "šarms",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "depresija",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "sabrukt",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "bagātīgs",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "bīskaps",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "muiža",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "mīlošs",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "saprast (sarunvalodā)",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "iebrucējs",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "psiholoģisks",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "lesbisks",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "pieliekties",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "elektronisks",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "vienam pret otru",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "nodot tālāk",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "hits",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "furgons",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "iejaukties",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "autogrāfs",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "nožēlojams",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "purvs",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "pieķerties",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "kazino",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "terapeits",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "dimensija",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "šoseja",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "staigāt apkārt",
+    "level": "B2"
+  },
+  {
+    "de": "Abgeordneter",
+    "de_article": "der",
+    "de_plural": "die Abgeordneten",
+    "lv": "deputāts",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "psihopāts",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "stundām ilgi",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "helikopters",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "atnest šurp",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "pārbaude",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "ķerties klāt",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "deserts",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "turēt gatavībā",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "izturēt",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "tērps",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "ietriekties",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "reaktīvā lidmašīna",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "funkcija",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "fui",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "nokāpt lejā",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "pacelties",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "revolveris",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "iekasēt",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "sadalīt",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "psihisks",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "masīvs",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "izskats",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "ciest",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "vecs auto",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "neizdoties",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "pateicība",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "dabūt atpakaļ",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "duncis",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "fināls",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "astronauts",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "resurss",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "loģika",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "klabēt",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "definēt",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "ikviens",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "iedvest (bailes)",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "pirmklasīgs",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "ego",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "izlaušanās",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "jenkijs",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "aiznest",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "lolot",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "atrast",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "ietvert",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "zaudēt savaldību",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "gūt labumu",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "pūst",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "smirdoņa",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "raudzīšanās",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "eksemplārs",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "pētīt",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "svētums",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "uzkliegt",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "vietnieka",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "halucinācija",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "zviegt",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "gulēt (sarunvalodā)",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "apskatīt",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "nožēlojams",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "apdullis",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "izlabot",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "īru",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "kaitinošs",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "dinamīts",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "apakšā",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "pagrieziens",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "valsts",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "luksusnumurs",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "pārsteidzīgs",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "tīmekļa vietne",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "paskatīties",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "privilēģija",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "tēmeklis",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "kaislīgs",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "veranda",
+    "level": "B2"
+  },
+  {
+    "de": "infrage",
+    "lv": "apšaubāms",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "stāvēt",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "aizbēgt",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "atentāts",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "atklāt",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "uzticēt",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "sasprindzināt",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "delikāts",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "primitīvs",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "izcils",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "radars",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "viela",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "uzsist (monētu)",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "saplēsts",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "kartona kaste",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "pārtraukums",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "atnākt šurp",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "nekādā ziņā",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "koncentrēšanās",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "parādīt priekšā",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "sultāns",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "fermeris",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "aizsūtīt prom",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "pielikums",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "turnīrs",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "šaurība",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "snauda",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "pie tam",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "skūpstīties",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "blefot",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "no šī",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "iebūvēt",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "uzbrucējs",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "arhīvs",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "pagaidām",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "līga",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "sprediķis",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "ģenerators",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "patruļa",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "atklāt",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "medaļa",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "blakts",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "ponijs",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "atbrīvot",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "rota",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "vraks",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "impulss",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "iebrukums",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "garīgs",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "mēris",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "izmeklētājs",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "izmaksāt",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "nokļūt",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "kāda labad",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "iesaistīt",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "arābs",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "homoseksuāls",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "burvestība",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "budžets",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "ienākt ciemos",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "komiteja",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "grifs",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "atpazīt",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "parāde",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "altāris",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "alkoholiķis",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "kurjers",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "evakuēt",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "šoferis",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "pusotra",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "viņas dēļ",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig",
+    "lv": "atrodams (ausfindig machen)",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "kristīgs",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "devīze",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "zviedru",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "neuzticīgs",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "zaudēt savaldību",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "izskaidrot",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "nožēlojams",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "notikt (ar kādu)",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "ķīmiska viela",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "uzbraukt",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "pļāpāt",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "klints",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "e-pasts",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "noklausīties (aktierim)",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "džips",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "noķert",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "pulksteņa laiks",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "zaudēt savaldību",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "mīts",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "gigantisks",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "identisks",
+    "level": "B2"
   }
 ];
 

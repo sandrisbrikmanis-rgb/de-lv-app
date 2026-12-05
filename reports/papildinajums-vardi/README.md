@@ -26,3 +26,10 @@
 3. Audio (edge-tts, `de-DE-KatjaNeural`, `scripts/generate-missing-level-audio.js`) un `audio-index.js` atjaunošana.
 4. Avotu norādes ekrāns (FrequencyWords, Wiktionary — CC BY-SA 4.0) tajā pašā atjauninājumā.
 5. `www/` sinhronizācija, regresija, closure; merge uz `main` tikai pēc publicēšanas veikalos.
+
+## 2026-12-05 — 1. solis izpildīts: LV master
+- OWNER lēmumi: `owner-lemumi-jaunie-vardi.json` (1402 × APSTIPRINĀT) + OWNER precizējums čatā: 11 vārdiem vārdnīcas AVOTS-DE-LV-2008 variants (Auskunft→uzziņa, Ahnung→nojauta, auspacken→izsaiņot, Anspruch→prasība, auseinander→šķirti, ausfallen→nenotikt, Wirtschaft→saimniecība, Wut→niknums, wütend→nikns, wozu→kam, wund→ievainots).
+- Pievienots data/a1.js +79, a2.js +126, b1.js +437, b2.js +760 (tikai masīvu beigās; esošie ieraksti nemainīti). Kopā 10 000 vārdu.
+- Divdzimtes lietvārdiem — pirmā Duden dzimte; substantivētajiem īp. v. — der. Duden „[s]” daudzskaitļi normalizēti (skripti/apply_lv.py).
+- Pārbaude: check-js-parse OK; smoke-test-ui --lang=lv: 10 984 kartītes, tās pašas 4 iepriekšējās routing piezīmes kā main (Kiste, Kino, verlaufen), jaunu kļūdu nav.
+- Vēl jādara: pārējās 31 valoda (pa vienai, ar avotu pārbaudi un OWNER apstiprinājumu), audio (edge-tts Katja) + audio-index.js, www/ sinhronizācija, atribūcijas ekrāns. Merge uz main tikai pēc publicēšanas veikalos.
