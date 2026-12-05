@@ -11,3 +11,5 @@
 | TEZAURS | Tēzaurs.lv (LU MII) | tiešsaistes, 2026-12 | 2026-12-05 | LV | B | LV vārda esamības pārbaude |
 
 Goethe PDF, Duden un AVOTS-DE-LV-2008 šķirkļu teksts repozitorijā netiek kopēts (tikai avota ID, URL un forma).
+| VASAORDABOK-DE-IS | „Þýsk-íslensk vasaorðabók” (DE→IS / IS→DE kabatas vārdnīca); izdevēja dati jāprecizē pēc titullapas | papīra izdevums | īpašnieka drukātais eksemplārs, digitalizēts personīgai lietošanai 2026-11/12 | DE↔IS | A | IS ekvivalenta izvēle un reversā pārbaude; repo glabā tikai ID + ekvivalentu |
+| BIN | Beygingarlýsing íslensks nútímamáls (BÍN), Stofnun Árna Magnússonar, python pakete islenska 2.2.0 | CC BY-SA 4.0 | 2026-12-05 | IS | IS avots | IS formu eksistences pārbaude |

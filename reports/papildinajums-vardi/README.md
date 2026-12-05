@@ -33,3 +33,9 @@
 - Divdzimtes lietvārdiem — pirmā Duden dzimte; substantivētajiem īp. v. — der. Duden „[s]” daudzskaitļi normalizēti (skripti/apply_lv.py).
 - Pārbaude: check-js-parse OK; smoke-test-ui --lang=lv: 10 984 kartītes, tās pašas 4 iepriekšējās routing piezīmes kā main (Kiste, Kino, verlaufen), jaunu kļūdu nav.
 - Vēl jādara: pārējās 31 valoda (pa vienai, ar avotu pārbaudi un OWNER apstiprinājumu), audio (edge-tts Katja) + audio-index.js, www/ sinhronizācija, atribūcijas ekrāns. Merge uz main tikai pēc publicēšanas veikalos.
+
+
+## IS tulkojumi (2026-12-05)
+- 1402 IS tulkojumi pievienoti data/is/{a1,a2,b1,b2}.js beigās (a1 702→781, a2 1638→1764, b1 3359→3796, b2 2114→2874); esošie ieraksti nemainīti.
+- OWNER lēmumi: owner-lemumi-is-jaunie-vardi.json (1402 APSTIPRINĀT). Avoti: VASAORDABOK-DE-IS (DE→IS 629, IS→DE 77), tīmeklis 2 (Landsbankinn: veltureikningur; EU-OSHA tēzaurs: starfsmannaráð), AI melnraksts 694 (OWNER apstiprināts). Visas formas pārbaudītas BÍN.
+- Skripts: skripti/apply_is.py. Pārbaude: visi 4 faili parsējas; smoke-test-ui --lang=is — tās pašas 4 vecās routing piezīmes kā main.

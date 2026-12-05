@@ -31026,6 +31026,491 @@ const A1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abfliegen",
+    "lv": "fljúga af stað",
+    "level": "A1"
+  },
+  {
+    "de": "ankreuzen",
+    "lv": "merkja við",
+    "level": "A1"
+  },
+  {
+    "de": "Ansage",
+    "de_article": "die",
+    "de_plural": "die Ansagen",
+    "lv": "tilkynning",
+    "level": "A1"
+  },
+  {
+    "de": "Apartment",
+    "de_article": "das",
+    "de_plural": "die Apartments",
+    "lv": "íbúð",
+    "level": "A1"
+  },
+  {
+    "de": "Arbeitsplatz",
+    "de_article": "der",
+    "de_plural": "die Arbeitsplätze",
+    "lv": "vinnustaður",
+    "level": "A1"
+  },
+  {
+    "de": "Ausflug",
+    "de_article": "der",
+    "de_plural": "die Ausflüge",
+    "lv": "skemmtiferð",
+    "level": "A1"
+  },
+  {
+    "de": "ausfüllen",
+    "lv": "fylla út",
+    "level": "A1"
+  },
+  {
+    "de": "Ausgang",
+    "de_article": "der",
+    "de_plural": "die Ausgänge",
+    "lv": "útgangur",
+    "level": "A1"
+  },
+  {
+    "de": "Auskunft",
+    "de_article": "die",
+    "de_plural": "die Auskünfte",
+    "lv": "upplýsingar",
+    "level": "A1"
+  },
+  {
+    "de": "Ausland",
+    "de_article": "das",
+    "lv": "útlönd",
+    "level": "A1"
+  },
+  {
+    "de": "Ausländer",
+    "de_article": "der",
+    "de_plural": "die Ausländer",
+    "lv": "útlendingur",
+    "level": "A1"
+  },
+  {
+    "de": "ausmachen",
+    "lv": "slökkva á",
+    "level": "A1"
+  },
+  {
+    "de": "Aussage",
+    "de_article": "die",
+    "de_plural": "die Aussagen",
+    "lv": "framburður",
+    "level": "A1"
+  },
+  {
+    "de": "aussehen",
+    "lv": "líta út",
+    "level": "A1"
+  },
+  {
+    "de": "Baby",
+    "de_article": "das",
+    "de_plural": "die Babys",
+    "lv": "ungbarn",
+    "level": "A1"
+  },
+  {
+    "de": "buchstabieren",
+    "lv": "stafa",
+    "level": "A1"
+  },
+  {
+    "de": "circa",
+    "lv": "um það bil",
+    "level": "A1"
+  },
+  {
+    "de": "daneben",
+    "lv": "við hliðina á",
+    "level": "A1"
+  },
+  {
+    "de": "danke",
+    "lv": "takk",
+    "level": "A1"
+  },
+  {
+    "de": "Deutsche",
+    "de_article": "der",
+    "de_plural": "die Deutschen",
+    "lv": "Þjóðverji",
+    "level": "A1"
+  },
+  {
+    "de": "Deutschland",
+    "lv": "Þýskaland",
+    "level": "A1"
+  },
+  {
+    "de": "Disco",
+    "de_article": "die",
+    "de_plural": "die Discos",
+    "lv": "diskótek",
+    "level": "A1"
+  },
+  {
+    "de": "Doppelzimmer",
+    "de_article": "das",
+    "de_plural": "die Doppelzimmer",
+    "lv": "tveggja manna herbergi",
+    "level": "A1"
+  },
+  {
+    "de": "Durchsage",
+    "de_article": "die",
+    "de_plural": "die Durchsagen",
+    "lv": "tilkynning í hátalara",
+    "level": "A1"
+  },
+  {
+    "de": "duschen",
+    "lv": "fara í sturtu",
+    "level": "A1"
+  },
+  {
+    "de": "Ehefrau",
+    "de_article": "die",
+    "de_plural": "die Ehefrauen",
+    "lv": "eiginkona",
+    "level": "A1"
+  },
+  {
+    "de": "Ehemann",
+    "de_article": "der",
+    "de_plural": "die Ehemänner",
+    "lv": "eiginmaður",
+    "level": "A1"
+  },
+  {
+    "de": "einkaufen",
+    "lv": "kaupa inn",
+    "level": "A1"
+  },
+  {
+    "de": "Einzelzimmer",
+    "de_article": "das",
+    "de_plural": "die Einzelzimmer",
+    "lv": "eins manns herbergi",
+    "level": "A1"
+  },
+  {
+    "de": "Entschuldigung",
+    "de_article": "die",
+    "de_plural": "die Entschuldigungen",
+    "lv": "afsökun",
+    "level": "A1"
+  },
+  {
+    "de": "Erwachsene",
+    "de_article": "der",
+    "de_plural": "die Erwachsenen",
+    "lv": "fullorðinn",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrkarte",
+    "de_article": "die",
+    "de_plural": "die Fahrkarten",
+    "lv": "farmiði",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrrad",
+    "de_article": "das",
+    "de_plural": "die Fahrräder",
+    "lv": "reiðhjól",
+    "level": "A1"
+  },
+  {
+    "de": "Familienname",
+    "de_article": "der",
+    "de_plural": "die Familiennamen",
+    "lv": "ættarnafn",
+    "level": "A1"
+  },
+  {
+    "de": "Finne",
+    "de_article": "der",
+    "de_plural": "die Finnen",
+    "lv": "Finni",
+    "level": "A1"
+  },
+  {
+    "de": "Finnin",
+    "de_article": "die",
+    "de_plural": "die Finninnen",
+    "lv": "finnsk kona",
+    "level": "A1"
+  },
+  {
+    "de": "Finnland",
+    "lv": "Finnland",
+    "level": "A1"
+  },
+  {
+    "de": "Freizeit",
+    "de_article": "die",
+    "de_plural": "die Freizeiten",
+    "lv": "frítími",
+    "level": "A1"
+  },
+  {
+    "de": "Frühjahr",
+    "de_article": "das",
+    "de_plural": "die Frühjahre",
+    "lv": "vor",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsjahr",
+    "de_article": "das",
+    "de_plural": "die Geburtsjahre",
+    "lv": "fæðingarár",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsort",
+    "de_article": "der",
+    "de_plural": "die Geburtsorte",
+    "lv": "fæðingarstaður",
+    "level": "A1"
+  },
+  {
+    "de": "geschlossen",
+    "lv": "lokaður",
+    "level": "A1"
+  },
+  {
+    "de": "geöffnet",
+    "lv": "opinn",
+    "level": "A1"
+  },
+  {
+    "de": "hallo",
+    "lv": "halló",
+    "level": "A1"
+  },
+  {
+    "de": "Hausaufgabe",
+    "de_article": "die",
+    "de_plural": "die Hausaufgaben",
+    "lv": "heimaverkefni",
+    "level": "A1"
+  },
+  {
+    "de": "Hausmann",
+    "de_article": "der",
+    "de_plural": "die Hausmänner",
+    "lv": "heimavinnandi húsfaðir",
+    "level": "A1"
+  },
+  {
+    "de": "Hobby",
+    "de_article": "das",
+    "de_plural": "die Hobbys",
+    "lv": "tómstundaiðja",
+    "level": "A1"
+  },
+  {
+    "de": "kriegen",
+    "lv": "fá",
+    "level": "A1"
+  },
+  {
+    "de": "man",
+    "lv": "maður",
+    "level": "A1"
+  },
+  {
+    "de": "Mexikaner",
+    "de_article": "der",
+    "de_plural": "die Mexikaner",
+    "lv": "Mexíkói",
+    "level": "A1"
+  },
+  {
+    "de": "Mexiko",
+    "lv": "Mexíkó",
+    "level": "A1"
+  },
+  {
+    "de": "minus",
+    "lv": "mínus",
+    "level": "A1"
+  },
+  {
+    "de": "mitbringen",
+    "lv": "koma með",
+    "level": "A1"
+  },
+  {
+    "de": "mitkommen",
+    "lv": "koma með",
+    "level": "A1"
+  },
+  {
+    "de": "möchten",
+    "lv": "vilja",
+    "level": "A1"
+  },
+  {
+    "de": "Oma",
+    "de_article": "die",
+    "de_plural": "die Omas",
+    "lv": "amma",
+    "level": "A1"
+  },
+  {
+    "de": "Opa",
+    "de_article": "der",
+    "de_plural": "die Opas",
+    "lv": "afi",
+    "level": "A1"
+  },
+  {
+    "de": "Papiere",
+    "de_article": "die",
+    "lv": "skilríki",
+    "level": "A1"
+  },
+  {
+    "de": "plus",
+    "lv": "plús",
+    "level": "A1"
+  },
+  {
+    "de": "Praktikum",
+    "de_article": "das",
+    "de_plural": "die Praktika",
+    "lv": "starfsnám",
+    "level": "A1"
+  },
+  {
+    "de": "Praxis",
+    "de_article": "die",
+    "de_plural": "die Praxen",
+    "lv": "læknastofa",
+    "level": "A1"
+  },
+  {
+    "de": "später",
+    "lv": "seinna",
+    "level": "A1"
+  },
+  {
+    "de": "Studium",
+    "de_article": "das",
+    "de_plural": "die Studien",
+    "lv": "nám",
+    "level": "A1"
+  },
+  {
+    "de": "Test",
+    "de_article": "der",
+    "de_plural": "die Tests",
+    "lv": "próf",
+    "level": "A1"
+  },
+  {
+    "de": "tschüss",
+    "lv": "bless",
+    "level": "A1"
+  },
+  {
+    "de": "Türke",
+    "de_article": "der",
+    "de_plural": "die Türken",
+    "lv": "Tyrki",
+    "level": "A1"
+  },
+  {
+    "de": "Verkäufer",
+    "de_article": "der",
+    "de_plural": "die Verkäufer",
+    "lv": "afgreiðslumaður",
+    "level": "A1"
+  },
+  {
+    "de": "Vermieter",
+    "de_article": "der",
+    "de_plural": "die Vermieter",
+    "lv": "leigusali",
+    "level": "A1"
+  },
+  {
+    "de": "wir",
+    "lv": "við",
+    "level": "A1"
+  },
+  {
+    "de": "Woche",
+    "de_article": "die",
+    "de_plural": "die Wochen",
+    "lv": "vika",
+    "level": "A1"
+  },
+  {
+    "de": "woher",
+    "lv": "hvaðan",
+    "level": "A1"
+  },
+  {
+    "de": "wohin",
+    "lv": "hvert",
+    "level": "A1"
+  },
+  {
+    "de": "wohnen",
+    "lv": "búa",
+    "level": "A1"
+  },
+  {
+    "de": "Wohnung",
+    "de_article": "die",
+    "de_plural": "die Wohnungen",
+    "lv": "íbúð",
+    "level": "A1"
+  },
+  {
+    "de": "Wort",
+    "de_article": "das",
+    "de_plural": "die Wörter",
+    "lv": "orð",
+    "level": "A1"
+  },
+  {
+    "de": "wunderbar",
+    "lv": "dásamlegur",
+    "level": "A1"
+  },
+  {
+    "de": "zahlen",
+    "lv": "borga",
+    "level": "A1"
+  },
+  {
+    "de": "Zeitung",
+    "de_article": "die",
+    "de_plural": "die Zeitungen",
+    "lv": "dagblað",
+    "level": "A1"
+  },
+  {
+    "de": "überweisen",
+    "lv": "millifæra",
+    "level": "A1"
   }
 ];
 

@@ -51032,6 +51032,775 @@ const A2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "Ahnung",
+    "de_article": "die",
+    "de_plural": "die Ahnungen",
+    "lv": "hugboð",
+    "level": "A2"
+  },
+  {
+    "de": "als",
+    "lv": "sem",
+    "level": "A2"
+  },
+  {
+    "de": "Ampel",
+    "de_article": "die",
+    "de_plural": "die Ampeln",
+    "lv": "umferðarljós",
+    "level": "A2"
+  },
+  {
+    "de": "Angestellter",
+    "de_article": "der",
+    "de_plural": "die Angestellten",
+    "lv": "starfsmaður",
+    "level": "A2"
+  },
+  {
+    "de": "Arbeitstag",
+    "de_article": "der",
+    "de_plural": "die Arbeitstage",
+    "lv": "vinnudagur",
+    "level": "A2"
+  },
+  {
+    "de": "aufregend",
+    "lv": "spennandi",
+    "level": "A2"
+  },
+  {
+    "de": "Ausbildung",
+    "de_article": "die",
+    "de_plural": "die Ausbildungen",
+    "lv": "menntun",
+    "level": "A2"
+  },
+  {
+    "de": "ausgeben",
+    "lv": "eyða",
+    "level": "A2"
+  },
+  {
+    "de": "ausgehen",
+    "lv": "fara út",
+    "level": "A2"
+  },
+  {
+    "de": "auspacken",
+    "lv": "taka upp úr",
+    "level": "A2"
+  },
+  {
+    "de": "ausruhen",
+    "lv": "hvíla sig",
+    "level": "A2"
+  },
+  {
+    "de": "Auszubildender",
+    "de_article": "der",
+    "de_plural": "die Auszubildenden",
+    "lv": "nemi",
+    "level": "A2"
+  },
+  {
+    "de": "außer",
+    "lv": "nema",
+    "level": "A2"
+  },
+  {
+    "de": "Babysitter",
+    "de_article": "der",
+    "de_plural": "die Babysitter",
+    "lv": "barnfóstra",
+    "level": "A2"
+  },
+  {
+    "de": "basteln",
+    "lv": "föndra",
+    "level": "A2"
+  },
+  {
+    "de": "Baustelle",
+    "de_article": "die",
+    "de_plural": "die Baustellen",
+    "lv": "byggingarsvæði",
+    "level": "A2"
+  },
+  {
+    "de": "beantworten",
+    "lv": "svara",
+    "level": "A2"
+  },
+  {
+    "de": "beenden",
+    "lv": "ljúka",
+    "level": "A2"
+  },
+  {
+    "de": "Blog",
+    "de_article": "das",
+    "de_plural": "die Blogs",
+    "lv": "blogg",
+    "level": "A2"
+  },
+  {
+    "de": "blöd",
+    "lv": "heimskulegur",
+    "level": "A2"
+  },
+  {
+    "de": "buchen",
+    "lv": "bóka",
+    "level": "A2"
+  },
+  {
+    "de": "chatten",
+    "lv": "spjalla",
+    "level": "A2"
+  },
+  {
+    "de": "Club",
+    "de_article": "der",
+    "de_plural": "die Clubs",
+    "lv": "klúbbur",
+    "level": "A2"
+  },
+  {
+    "de": "dienstags",
+    "lv": "á þriðjudögum",
+    "level": "A2"
+  },
+  {
+    "de": "diskutieren",
+    "lv": "ræða",
+    "level": "A2"
+  },
+  {
+    "de": "donnerstags",
+    "lv": "á fimmtudögum",
+    "level": "A2"
+  },
+  {
+    "de": "Ehepartner",
+    "de_article": "der",
+    "de_plural": "die Ehepartner",
+    "lv": "maki",
+    "level": "A2"
+  },
+  {
+    "de": "Ermäßigung",
+    "de_article": "die",
+    "de_plural": "die Ermäßigungen",
+    "lv": "afsláttur",
+    "level": "A2"
+  },
+  {
+    "de": "Europa",
+    "lv": "Evrópa",
+    "level": "A2"
+  },
+  {
+    "de": "Fahrplan",
+    "de_article": "der",
+    "de_plural": "die Fahrpläne",
+    "lv": "tímaáætlun",
+    "level": "A2"
+  },
+  {
+    "de": "fantastisch",
+    "lv": "frábær",
+    "level": "A2"
+  },
+  {
+    "de": "Festival",
+    "de_article": "das",
+    "de_plural": "die Festivals",
+    "lv": "hátíð",
+    "level": "A2"
+  },
+  {
+    "de": "Fotoapparat",
+    "de_article": "der",
+    "de_plural": "die Fotoapparate",
+    "lv": "myndavél",
+    "level": "A2"
+  },
+  {
+    "de": "fotografieren",
+    "lv": "taka myndir",
+    "level": "A2"
+  },
+  {
+    "de": "freitags",
+    "lv": "á föstudögum",
+    "level": "A2"
+  },
+  {
+    "de": "Fundsachen",
+    "de_article": "die",
+    "lv": "óskilamunir",
+    "level": "A2"
+  },
+  {
+    "de": "Gabel",
+    "de_article": "die",
+    "de_plural": "die Gabeln",
+    "lv": "gaffall",
+    "level": "A2"
+  },
+  {
+    "de": "Geldbörse",
+    "de_article": "die",
+    "de_plural": "die Geldbörsen",
+    "lv": "peningaveski",
+    "level": "A2"
+  },
+  {
+    "de": "Grippe",
+    "de_article": "die",
+    "de_plural": "die Grippen",
+    "lv": "flensa",
+    "level": "A2"
+  },
+  {
+    "de": "Hamburger",
+    "de_article": "der",
+    "de_plural": "die Hamburger",
+    "lv": "hamborgari",
+    "level": "A2"
+  },
+  {
+    "de": "Handwerker",
+    "de_article": "der",
+    "de_plural": "die Handwerker",
+    "lv": "iðnaðarmaður",
+    "level": "A2"
+  },
+  {
+    "de": "hoffentlich",
+    "lv": "vonandi",
+    "level": "A2"
+  },
+  {
+    "de": "Kenntnisse",
+    "de_article": "die",
+    "lv": "þekking",
+    "level": "A2"
+  },
+  {
+    "de": "komisch",
+    "lv": "skrýtinn",
+    "level": "A2"
+  },
+  {
+    "de": "kontrollieren",
+    "lv": "athuga",
+    "level": "A2"
+  },
+  {
+    "de": "Konzert",
+    "de_article": "das",
+    "de_plural": "die Konzerte",
+    "lv": "tónleikar",
+    "level": "A2"
+  },
+  {
+    "de": "Krankenpfleger",
+    "de_article": "der",
+    "de_plural": "die Krankenpfleger",
+    "lv": "hjúkrunarfræðingur",
+    "level": "A2"
+  },
+  {
+    "de": "Krimi",
+    "de_article": "der",
+    "de_plural": "die Krimis",
+    "lv": "glæpamynd",
+    "level": "A2"
+  },
+  {
+    "de": "Laptop",
+    "de_article": "der",
+    "de_plural": "die Laptops",
+    "lv": "fartölva",
+    "level": "A2"
+  },
+  {
+    "de": "leidtun",
+    "lv": "þykja leitt",
+    "level": "A2"
+  },
+  {
+    "de": "Link",
+    "de_article": "der",
+    "de_plural": "die Links",
+    "lv": "hlekkur",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburg",
+    "lv": "Lúxemborg",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburger",
+    "de_article": "der",
+    "de_plural": "die Luxemburger",
+    "lv": "Lúxemborgari",
+    "level": "A2"
+  },
+  {
+    "de": "luxemburgisch",
+    "lv": "lúxemborgskur",
+    "level": "A2"
+  },
+  {
+    "de": "Mechaniker",
+    "de_article": "der",
+    "de_plural": "die Mechaniker",
+    "lv": "vélvirki",
+    "level": "A2"
+  },
+  {
+    "de": "mittwochs",
+    "lv": "á miðvikudögum",
+    "level": "A2"
+  },
+  {
+    "de": "montags",
+    "lv": "á mánudögum",
+    "level": "A2"
+  },
+  {
+    "de": "Motorroller",
+    "de_article": "der",
+    "de_plural": "die Motorroller",
+    "lv": "vespa",
+    "level": "A2"
+  },
+  {
+    "de": "Name",
+    "de_article": "der",
+    "de_plural": "die Namen",
+    "lv": "nafn",
+    "level": "A2"
+  },
+  {
+    "de": "nebenan",
+    "lv": "við hliðina",
+    "level": "A2"
+  },
+  {
+    "de": "Nudel",
+    "de_article": "die",
+    "de_plural": "die Nudeln",
+    "lv": "núðla",
+    "level": "A2"
+  },
+  {
+    "de": "nächste",
+    "lv": "næstur",
+    "level": "A2"
+  },
+  {
+    "de": "online",
+    "lv": "á netinu",
+    "level": "A2"
+  },
+  {
+    "de": "planen",
+    "lv": "skipuleggja",
+    "level": "A2"
+  },
+  {
+    "de": "Polizist",
+    "de_article": "der",
+    "de_plural": "die Polizisten",
+    "lv": "lögregluþjónn",
+    "level": "A2"
+  },
+  {
+    "de": "Poster",
+    "de_article": "das",
+    "de_plural": "die Poster",
+    "lv": "veggspjald",
+    "level": "A2"
+  },
+  {
+    "de": "preiswert",
+    "lv": "ódýr",
+    "level": "A2"
+  },
+  {
+    "de": "Produkt",
+    "de_article": "das",
+    "de_plural": "die Produkte",
+    "lv": "vara",
+    "level": "A2"
+  },
+  {
+    "de": "Projekt",
+    "de_article": "das",
+    "de_plural": "die Projekte",
+    "lv": "verkefni",
+    "level": "A2"
+  },
+  {
+    "de": "Quiz",
+    "de_article": "das",
+    "de_plural": "die Quiz",
+    "lv": "spurningakeppni",
+    "level": "A2"
+  },
+  {
+    "de": "Radio",
+    "de_article": "das",
+    "de_plural": "die Radios",
+    "lv": "útvarp",
+    "level": "A2"
+  },
+  {
+    "de": "raus",
+    "lv": "út",
+    "level": "A2"
+  },
+  {
+    "de": "Reinigung",
+    "de_article": "die",
+    "de_plural": "die Reinigungen",
+    "lv": "efnalaug",
+    "level": "A2"
+  },
+  {
+    "de": "renovieren",
+    "lv": "gera upp",
+    "level": "A2"
+  },
+  {
+    "de": "Rezept",
+    "de_article": "das",
+    "de_plural": "die Rezepte",
+    "lv": "uppskrift",
+    "level": "A2"
+  },
+  {
+    "de": "romantisch",
+    "lv": "rómantískur",
+    "level": "A2"
+  },
+  {
+    "de": "Rundgang",
+    "de_article": "der",
+    "de_plural": "die Rundgänge",
+    "lv": "skoðunarferð",
+    "level": "A2"
+  },
+  {
+    "de": "samstags",
+    "lv": "á laugardögum",
+    "level": "A2"
+  },
+  {
+    "de": "Schlafzimmer",
+    "de_article": "das",
+    "de_plural": "die Schlafzimmer",
+    "lv": "svefnherbergi",
+    "level": "A2"
+  },
+  {
+    "de": "Schweizer",
+    "de_article": "der",
+    "de_plural": "die Schweizer",
+    "lv": "Svisslendingur",
+    "level": "A2"
+  },
+  {
+    "de": "schweizerisch",
+    "lv": "svissneskur",
+    "level": "A2"
+  },
+  {
+    "de": "sonntags",
+    "lv": "á sunnudögum",
+    "level": "A2"
+  },
+  {
+    "de": "sportlich",
+    "lv": "íþróttamannslegur",
+    "level": "A2"
+  },
+  {
+    "de": "Sportplatz",
+    "de_article": "der",
+    "de_plural": "die Sportplätze",
+    "lv": "íþróttavöllur",
+    "level": "A2"
+  },
+  {
+    "de": "Stadtplan",
+    "de_article": "der",
+    "de_plural": "die Stadtpläne",
+    "lv": "borgarkort",
+    "level": "A2"
+  },
+  {
+    "de": "Star",
+    "de_article": "der",
+    "de_plural": "die Stars",
+    "lv": "stjarna",
+    "level": "A2"
+  },
+  {
+    "de": "Stockwerk",
+    "de_article": "das",
+    "de_plural": "die Stockwerke",
+    "lv": "hæð",
+    "level": "A2"
+  },
+  {
+    "de": "stressig",
+    "lv": "stressandi",
+    "level": "A2"
+  },
+  {
+    "de": "super",
+    "lv": "frábær",
+    "level": "A2"
+  },
+  {
+    "de": "Supermarkt",
+    "de_article": "der",
+    "de_plural": "die Supermärkte",
+    "lv": "stórmarkaður",
+    "level": "A2"
+  },
+  {
+    "de": "Suppe",
+    "de_article": "die",
+    "de_plural": "die Suppen",
+    "lv": "súpa",
+    "level": "A2"
+  },
+  {
+    "de": "surfen",
+    "lv": "vafra",
+    "level": "A2"
+  },
+  {
+    "de": "sympathisch",
+    "lv": "geðfelldur",
+    "level": "A2"
+  },
+  {
+    "de": "Süßigkeiten",
+    "de_article": "die",
+    "lv": "sælgæti",
+    "level": "A2"
+  },
+  {
+    "de": "Tablet",
+    "de_article": "das",
+    "de_plural": "die Tablets",
+    "lv": "spjaldtölva",
+    "level": "A2"
+  },
+  {
+    "de": "Taschengeld",
+    "de_article": "das",
+    "de_plural": "die Taschengelder",
+    "lv": "vasapeningar",
+    "level": "A2"
+  },
+  {
+    "de": "Team",
+    "de_article": "das",
+    "de_plural": "die Teams",
+    "lv": "lið",
+    "level": "A2"
+  },
+  {
+    "de": "Techniker",
+    "de_article": "der",
+    "de_plural": "die Techniker",
+    "lv": "tæknimaður",
+    "level": "A2"
+  },
+  {
+    "de": "Tipp",
+    "de_article": "der",
+    "de_plural": "die Tipps",
+    "lv": "ábending",
+    "level": "A2"
+  },
+  {
+    "de": "typisch",
+    "lv": "dæmigerður",
+    "level": "A2"
+  },
+  {
+    "de": "Umzug",
+    "de_article": "der",
+    "de_plural": "die Umzüge",
+    "lv": "flutningur",
+    "level": "A2"
+  },
+  {
+    "de": "Verspätung",
+    "de_article": "die",
+    "de_plural": "die Verspätungen",
+    "lv": "seinkun",
+    "level": "A2"
+  },
+  {
+    "de": "viermal",
+    "lv": "fjórum sinnum",
+    "level": "A2"
+  },
+  {
+    "de": "vorher",
+    "lv": "áður",
+    "level": "A2"
+  },
+  {
+    "de": "vorn",
+    "lv": "fremst",
+    "level": "A2"
+  },
+  {
+    "de": "wenigstens",
+    "lv": "að minnsta kosti",
+    "level": "A2"
+  },
+  {
+    "de": "Winter",
+    "de_article": "der",
+    "de_plural": "die Winter",
+    "lv": "vetur",
+    "level": "A2"
+  },
+  {
+    "de": "wirklich",
+    "lv": "í alvöru",
+    "level": "A2"
+  },
+  {
+    "de": "Witz",
+    "de_article": "der",
+    "de_plural": "die Witze",
+    "lv": "brandari",
+    "level": "A2"
+  },
+  {
+    "de": "witzig",
+    "lv": "fyndinn",
+    "level": "A2"
+  },
+  {
+    "de": "Wohnzimmer",
+    "de_article": "das",
+    "de_plural": "die Wohnzimmer",
+    "lv": "stofa",
+    "level": "A2"
+  },
+  {
+    "de": "Wolke",
+    "de_article": "die",
+    "de_plural": "die Wolken",
+    "lv": "ský",
+    "level": "A2"
+  },
+  {
+    "de": "Workshop",
+    "de_article": "der",
+    "de_plural": "die Workshops",
+    "lv": "vinnustofa",
+    "level": "A2"
+  },
+  {
+    "de": "Wunsch",
+    "de_article": "der",
+    "de_plural": "die Wünsche",
+    "lv": "ósk",
+    "level": "A2"
+  },
+  {
+    "de": "Wurst",
+    "de_article": "die",
+    "de_plural": "die Würste",
+    "lv": "pylsa",
+    "level": "A2"
+  },
+  {
+    "de": "wünschen",
+    "lv": "óska",
+    "level": "A2"
+  },
+  {
+    "de": "Zahl",
+    "de_article": "die",
+    "de_plural": "die Zahlen",
+    "lv": "tala",
+    "level": "A2"
+  },
+  {
+    "de": "Zahn",
+    "de_article": "der",
+    "de_plural": "die Zähne",
+    "lv": "tönn",
+    "level": "A2"
+  },
+  {
+    "de": "zeigen",
+    "lv": "sýna",
+    "level": "A2"
+  },
+  {
+    "de": "Zeitschrift",
+    "de_article": "die",
+    "de_plural": "die Zeitschriften",
+    "lv": "tímarit",
+    "level": "A2"
+  },
+  {
+    "de": "Zelt",
+    "de_article": "das",
+    "de_plural": "die Zelte",
+    "lv": "tjald",
+    "level": "A2"
+  },
+  {
+    "de": "Zentrum",
+    "de_article": "das",
+    "de_plural": "die Zentren",
+    "lv": "miðbær",
+    "level": "A2"
+  },
+  {
+    "de": "Zettel",
+    "de_article": "der",
+    "de_plural": "die Zettel",
+    "lv": "miði",
+    "level": "A2"
+  },
+  {
+    "de": "Österreich",
+    "lv": "Austurríki",
+    "level": "A2"
+  },
+  {
+    "de": "Österreicher",
+    "de_article": "der",
+    "de_plural": "die Österreicher",
+    "lv": "Austurríkismaður",
+    "level": "A2"
+  },
+  {
+    "de": "österreichisch",
+    "lv": "austurrískur",
+    "level": "A2"
   }
 ];
 

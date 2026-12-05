@@ -28755,6 +28755,4465 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "vilja",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "til",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "leit",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "hjá",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "tíu",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "af hverju",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "til hvers",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "í þetta skipti",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "veiði",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "lélegur",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "úlfur",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "með hverju",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "þjónn",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "kíló",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "leggja frá sér",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "evra",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "gretta",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "girðing",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "segl",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "rán",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "upplýsingar",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "einbýlishús",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "gististaður",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "endurgreiða",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "stig",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "drengur",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "heiðarleiki",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "sjónarhorn",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "frændi",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "trompet",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "með svima",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "þurrka af",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "vinnumaður",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "aðdráttarafl",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "pasta",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "vinnukona",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "úr hverju",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "grípa",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "Berlínarbúi",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "kommóða",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "klippa",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "púðluhundur",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "niður",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "við",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "týndur",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "djöfull",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "mamma",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "ofan á",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "pabbi",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "dollari",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "drepa",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "félagi",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "komast að",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "aftur",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "dót",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "hershöfðingi",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "yfirmaður",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "grípa",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "gera e-m",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "myrða",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "eitthvað",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "augljóslega",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "fjarlægur",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "skilja eftir",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "drykkur",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "örlög",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "birtast",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "hnupla",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "fyrirgefa",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "stinga af",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "áhyggjufullur",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "að svo miklu leyti sem",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "skrímsli",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "slaka á",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "verkefni",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "samningur",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "á hvað",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "koma inn",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "fara þangað",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "koma út",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "ákveðinn",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "stöðvun",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "prins",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "prinsessa",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "spaug",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "dásamlegur",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "þúsund",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "bandarískur",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "enskur",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "engill",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "sverð",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "brjálæði",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "bölvaður",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "nei",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "rass",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "steinninn",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "Bandaríkjamaður",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "míla",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "sjá fyrir",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "halda áfram",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "losna við",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "klefi",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "einhver",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "að hverju",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "sár",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "leita í",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "annars staðar",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "rússneskur",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "pund",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "skæla",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "fara burt",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "hlaupa burt",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "risi",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "setja upp",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "gyðingur",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "skítugur",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "snerta",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "ná út",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "framvegis",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "saga",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "prestur",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "þó",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "læknisfræðilegur",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "örugglega",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "alheimur",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "áhöfn",
+    "level": "B2"
+  },
+  {
+    "de": "West",
+    "lv": "vestur",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "ganga inn í",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "taka burt",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "drottinn",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "blessa",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "tala út",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "skapa",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "heigull",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "kynferðislegur",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "líta inn",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "virkja",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "alast upp",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "undraverður",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "sent",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "kínverskur",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "fákur",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "í staðinn fyrir",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "halda áfram",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "bölva",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "gísl",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "plata",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "stríðsmaður",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "keisari",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "bak við það",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "spænskur",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "prýðilega",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "eftir hverju",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "athuga",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "vopna",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "eftirlitsmaður",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "koma aftur",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "handtaka",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "reiði",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "yfirmaður",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "hér með",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "fara inn",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "tilraun",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "útvega",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "bölvun",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "dramatískur",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "eign",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "njósnari",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "töfrar",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "eilífð",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "fara að",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "grátbæna",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "greifi",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "klósett",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "eyðileggja",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "öldungadeildarþingmaður",
+    "level": "B2"
+  },
+  {
+    "de": "zurecht",
+    "lv": "rétt",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "hafa samband við",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "piltur",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "pípa",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "hryðjuverkamaður",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "tilkomumikill",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "brotna",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "nú á dögum",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "ríkisstjóri",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "eldflaug",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "tapa",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "gruna",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "hrifinn",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "vegna",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "sýn",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "í staðinn",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "riddari",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "byrja",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "martröð",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "skepna",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "skjólstæðingur",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "tígrisdýr",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "kjánalegur",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "áreiðanlega",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "færa til",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "Frakki",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "lexía",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "demantur",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "töfrandi",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "vera hér",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "einhver",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "lófatak",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "sameina",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "ástæða",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "pissa",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "fara út",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "verjast",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "goðsögn",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "örlítill",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "vitleysa",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "ítalskur",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "vinna saman",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "skyggni",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "aftur",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "veruleiki",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "yngri",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "nokkur",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "óargadýr",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "hvellur",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "leiðrétting",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "breskur",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "fundur",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "tæknilegur",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "ráða",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "skera af",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "reikna út",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "nauðugur",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "japanskur",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "ósýnilegur",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "leggja á",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "vélmenni",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "setjast",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "látinn",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "hugsa upp",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "Kínverji",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "þola",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "fleygja",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "trúður",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "sundlaug",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "hvers vegna",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "svakalegur",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "lögreglufulltrúi",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "stig",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "peningaskápur",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "við hverju",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "klára",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "svelta í hel",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "reka burt",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "særa",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "bangsi",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "fyrst",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "skotfæri",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "vísbending",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "drasl",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "engin",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "geimvera",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "sleppa við",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "hrós",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "miðill",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "hof",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "dagbók",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "faglegur",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "binda",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "sýkja",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "útgáfa",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "hopp",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "barón",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "valkostur",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "ógeðslegur",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "sígildur",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "fara fram",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "aðstoðarmaður",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "þrá",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "gagnlegur",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "ískra",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "galdramaður",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "liðsforingi",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "rökréttur",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "kúreki",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "furðufugl",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "einkennilegur",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "treysta má",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "tennur",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "prófa",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "elskhugi",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "glæpaflokkur",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "ekkja",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "skjólstæðingur",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "flissa",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "dvergur",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "aðmíráll",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "einstakur",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "blessun",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "öfuguggalegur",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "mótel",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "sjóræningi",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "nafnlaus",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "tryggja",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "sorglegur",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "pynting",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "ör",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "yfir",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "ræna",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "lána",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "strjúka",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "notfæra sér",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "far",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "heimskur",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "afla",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "meðal annarra orða",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "annars",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "heillandi",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "andstyggilegur",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "framselja",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "slá",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "sjón",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "hlífa",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "á",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "sigurvegari",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "unglingur",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "þjálfari",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "varlega",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "einhleypingur",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "skepna",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "hásæti",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "áhættusamur",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "taka við",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "ræningi",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "þáttaröð",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "tímasetning",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "ráða við",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "ganga úr skugga um",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "æpa",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "leyndardómsfullur",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "drykkur",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "taka þátt",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "gríðarlegur",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "vísindalegur",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "dá",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "meðvitundarlaus",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "hákarl",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "sírena",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "hestvagn",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "ormur",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "aka upp að",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "amerískur fótbolti",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "heilla",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "ráða",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "hjartaáfall",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "siðmenning",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "þýða",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "þegar allt kemur til alls",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "viskí",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "rugludallur",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "skutla",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "hertogi",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "aðgangur",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "braka",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "aka þangað",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "halda frá",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "veita innblástur",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "siðferðilegur",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "geðlæknir",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "ættleiða",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "kardínáli",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "uppljóstrari",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "húðflúr",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "kærlega",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "frumskógur",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "áætlun",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "sökkva",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "uppreisnarmaður",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "ekkert",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "fullur",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "skrifta",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "ógnandi",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "húrra",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "standast",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "fáviti",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "komast að",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "sakleysi",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "skynjari",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "nágrenni",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "valda",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "daðra",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "fá lánað",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "óbreyttur borgari",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "nauðung",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "komast burt",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "meistaragráða",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "forsætisráðherra",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "þáttur",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "sett",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "betla",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "einstæður",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "brottför",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "Japani",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "vetrarbraut",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "uppreisn",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "lag",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "rök",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "barnalegur",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "vinna saman",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "búa til",
+    "level": "B2"
+  },
+  {
+    "de": "obdachlos",
+    "lv": "heimilislaus",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "flugvél",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "skúffa",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "skrá",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "draga inn",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "geyma",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "vindill",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "hafnabolti",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "samkvæmt",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "hreinn",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "og um leið",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "athöfn",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "tilfinning",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "kókaín",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "hrinda",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "eigingjarn",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "ljúka við",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "hingað",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "grafa",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "ferð",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "vonlaus",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "hylja",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "kvöldverður",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "hleypa inn",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "geiri",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "grískur",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "gifting",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "forn",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "arabískur",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "mjúkur",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "erfðafræðilegur",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "skemmdur",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "herganga",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "geggjaður",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "kast",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "sentímetri",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "samsetning",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "stinga til bana",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "hrekkjavaka",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "svo að segja",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "eftirtektarverður",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "skríll",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "annað sinn",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "skipa",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "taka af lífi",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "prófíll",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "óskiljanlegur",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "um allan heim",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "fáni",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "nálgast",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "perla",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "líffræðilegur",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "vitorðsmaður",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "landvörður",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "rót",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "framleiðandi",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "flókinn",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "eiga samskipti",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "ráfa um",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "orða",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "seilingarfjarlægð",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "stytta",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "geithafur",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "fress",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "herfylki",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "springa",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "mamma",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "hvalur",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "stara á",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "himneskur",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "setja upp",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "búgarður",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "hávaði",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "frádráttur",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "forrita",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "háma í sig",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "krufning",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "klikkaður",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "álasa",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "tiginn",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "ákveða",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "ögra",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "nefna",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "sleppa",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "spámaður",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "mafía",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "hleypa út",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "lifa áfram",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "samúræi",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "tíðni",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "tifa",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "einfaldur",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "öfundsjúkur",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "staða",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "ískaldur",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "gera útlægan",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "þorpari",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "kommúnisti",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "byggjast á",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "klúðra",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "Ítali",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "kvittur",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "líkamlegur",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "meistari",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "flugturn",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "útvega",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "álfkona",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "ásjóna",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "standa saman",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "víkja",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "þykjast",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "á meðan",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "kvelja",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "vekja",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "skila",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "staðsetning",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "missa marks",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "einmanaleiki",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "fá far",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "bryti",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "hamstra",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "duga",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "þorpari",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "dróni",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "mexíkóskur",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "krá",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "skanna",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "sleppa",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "óp",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "drottnari",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "gera óvirkan",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "æxli",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "koma á eftir",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "sami",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "heimsækja",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "sjúga",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "hvort sem er",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "formúla",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "sem stendur",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "kaþólskur",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "Breti",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "verða var við",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "bergmál",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "vola",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "hæfileikaríkur",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "æ, æ",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "bandalag",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "böðull",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "vegna",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "blettur",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "koma heim",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "smygla",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "komast upp",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "kleinuhringur",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "þokki",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "þunglyndi",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "hrynja",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "ríkulegur",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "biskup",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "landareign",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "ástríkur",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "fatta",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "boðflenna",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "sálfræðilegur",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "lesbískur",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "beygja sig",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "rafrænn",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "hvor við annan",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "láta ganga",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "smellur",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "sendibíll",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "skerast í leikinn",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "eiginhandaráritun",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "aumur",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "mýri",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "halda dauðahaldi",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "spilavíti",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "meðferðaraðili",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "vídd",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "hraðbraut",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "ganga um",
+    "level": "B2"
+  },
+  {
+    "de": "Abgeordneter",
+    "de_article": "der",
+    "de_plural": "die Abgeordneten",
+    "lv": "þingmaður",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "siðblindingi",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "tímum saman",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "þyrla",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "koma með hingað",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "athugun",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "byrja",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "eftirréttur",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "hafa tilbúinn",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "þrauka",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "klæðnaður",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "keyra á",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "þota",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "hlutverk",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "oj",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "koma niður",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "fara á loft",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "skammbyssa",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "innheimta",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "skipta",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "sálrænn",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "gegnheill",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "útlit",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "þola",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "drusla",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "mistakast",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "þakklæti",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "fá aftur",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "rýtingur",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "úrslitaleikur",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "geimfari",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "auðlind",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "rökfræði",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "glamra",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "skilgreina",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "hver maður",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "skjóta skelk í bringu",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "fyrsta flokks",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "sjálf",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "flótti",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "Kani",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "fara með",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "ala með sér",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "finna",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "fela í sér",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "missa stjórn á sér",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "hagnast",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "blása",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "fýla",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "svipast um",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "eintak",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "rannsaka",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "heilagleiki",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "öskra á",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "vara-",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "ofskynjun",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "hneggja",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "sofa",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "skoða",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "aumur",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "vankaður",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "bæta fyrir",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "írskur",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "pirrandi",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "dínamít",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "undir",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "vendipunktur",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "ríkis-",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "svíta",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "fljótfær",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "vefsíða",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "líta á",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "forréttindi",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "mið",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "ástríðufullur",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "verönd",
+    "level": "B2"
+  },
+  {
+    "de": "infrage",
+    "lv": "vafasamur",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "standa þarna",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "hlaupa burt",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "tilræði",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "opinbera",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "trúa fyrir",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "spenna",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "viðkvæmur",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "frumstæður",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "framúrskarandi",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "ratsjá",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "efni",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "kasta",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "rifinn",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "pappakassi",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "hlé",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "koma hingað",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "engan veginn",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "einbeiting",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "sýna",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "soldán",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "bóndi",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "senda burt",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "viðhengi",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "mót",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "þrengsli",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "blundur",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "hér",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "kela",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "blekkja",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "af þessu",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "setja upp",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "árásarmaður",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "skjalasafn",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "fyrst um sinn",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "deild",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "prédikun",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "rafall",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "eftirlitssveit",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "afhjúpa",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "verðlaunapeningur",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "veggjalús",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "smáhestur",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "láta lausan",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "herdeild",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "flak",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "hvati",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "innrás",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "andlegur",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "plága",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "rannsóknarmaður",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "splæsa",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "komast þangað",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "fyrir",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "blanda í",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "Arabi",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "samkynhneigður",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "galdrar",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "fjárhagsáætlun",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "líta inn",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "nefnd",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "gammur",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "þekkja aftur",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "skrúðganga",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "altari",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "alkóhólisti",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "sendiboði",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "rýma",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "bílstjóri",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "hálfur annar",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "hennar vegna",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig",
+    "lv": "hafa uppi á",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "kristinn",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "einkunnarorð",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "sænskur",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "tortrygginn",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "tryllast",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "gera ljóst",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "leiðinlegur",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "henda",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "efni",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "aka á",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "masa",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "klettur",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "tölvupóstur",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "fara í prufu",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "jeppi",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "fanga",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "klukkan",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "tryllast",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "goðsögn",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "risavaxinn",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "eins",
+    "level": "B2"
   }
 ];
 
