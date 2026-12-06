@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Ustawienia"
   },
   "settings": {
-    "appLanguage": "Język aplikacji"
+    "appLanguage": "Język aplikacji",
+    "sources": "Źródła i licencje"
   },
   "kurss": {
     "panelLabel": "Kurs",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktywuj",
     "codeSuccess": "Kod przyjęty! Premium jest aktywne.",
     "codeInvalid": "Ten kod jest nieprawidłowy."
+  },
+  "sources": {
+    "intro": "Aplikacja korzysta z następujących otwartych danych:",
+    "freq": "Dobór słów (listy frekwencyjne)",
+    "wikt": "Dane gramatyczne części rzeczowników",
+    "bin": "Sprawdzanie islandzkich form wyrazów",
+    "license": "Licencja",
+    "changes": "Dane zostały wybrane i dostosowane do aplikacji."
   }
 };

@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Beállítások elemre"
   },
   "settings": {
-    "appLanguage": "Alkalmazás nyelve"
+    "appLanguage": "Alkalmazás nyelve",
+    "sources": "Források és licencek"
   },
   "kurss": {
     "panelLabel": "Kurzus",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiválás",
     "codeSuccess": "Kód elfogadva! A Premium aktív.",
     "codeInvalid": "Ez a kód nem érvényes."
+  },
+  "sources": {
+    "intro": "Az alkalmazás a következő nyílt adatokat használja:",
+    "freq": "Szóválogatás (gyakorisági listák)",
+    "wikt": "Egyes főnevek nyelvtani adatai",
+    "bin": "Izlandi szóalakok ellenőrzése",
+    "license": "Licenc",
+    "changes": "Az adatokat az alkalmazáshoz válogattuk és igazítottuk."
   }
 };

@@ -4647,6 +4647,65 @@ function ensureInfoPopup() {
   return popup;
 }
 
+const SOURCES_LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/";
+const SOURCES_LIST = [
+  { name: "FrequencyWords", author: "Hermit Dave (OpenSubtitles 2018)", key: "sources.freq", url: "https://github.com/hermitdave/FrequencyWords" },
+  { name: "Wiktionary", author: "german-nouns (gambolputty)", key: "sources.wikt", url: "https://github.com/gambolputty/german-nouns" },
+  { name: "BÍN", author: "Beygingarlýsing íslensks nútímamáls, Stofnun Árna Magnússonar", key: "sources.bin", url: "https://bin.arnastofnun.is/" }
+];
+
+function openSourcesUrl(url) {
+  try { window.open(url, "_blank"); } catch (e) { /* nav pieejams */ }
+}
+
+function sourcesPopupBodyHtml() {
+  const items = SOURCES_LIST.map((src) => `
+      <li class="sources-item">
+        <strong>${escapeHtml(src.name)}</strong> — ${escapeHtml(src.author)}<br>
+        <span>${escapeHtml(t(src.key))}</span><br>
+        <button type="button" class="sources-link" data-url="${escapeHtml(src.url)}">${escapeHtml(src.url.replace(/^https:\/\//, "").replace(/\/$/, ""))}</button><br>
+        ${escapeHtml(t("sources.license"))}: <button type="button" class="sources-link" data-url="${SOURCES_LICENSE_URL}">CC BY-SA 4.0</button>
+      </li>`).join("");
+  return `
+    <p>${escapeHtml(t("sources.intro"))}</p>
+    <ul class="sources-list">${items}
+    </ul>
+    <p>${escapeHtml(t("sources.changes"))}</p>`;
+}
+
+function openSourcesPopup() {
+  let popup = document.getElementById("sourcesPopup");
+  if (popup) popup.remove();
+  popup = document.createElement("div");
+  popup.className = "modal-overlay";
+  popup.id = "sourcesPopup";
+  popup.setAttribute("role", "dialog");
+  popup.setAttribute("aria-modal", "true");
+  popup.setAttribute("aria-label", t("settings.sources"));
+  popup.innerHTML = `
+    <div class="modal-backdrop" aria-hidden="true"></div>
+    <div class="modal-content info-popup-content">
+      <header class="modal-header">
+        <h2>${escapeHtml(t("settings.sources"))}</h2>
+        <button type="button" class="modal-close" aria-label="${escapeHtml(t("buttons.close"))}">×</button>
+      </header>
+      <div class="info-popup-body">
+        ${sourcesPopupBodyHtml()}
+      </div>
+    </div>
+  `;
+  document.body.appendChild(popup);
+  const close = () => popup.remove();
+  popup.querySelector(".modal-backdrop").addEventListener("click", close);
+  popup.querySelector(".modal-close").addEventListener("click", close);
+  popup.querySelector(".modal-content").addEventListener("click", (event) => event.stopPropagation());
+  popup.querySelectorAll(".sources-link").forEach((btn) => {
+    btn.addEventListener("click", () => openSourcesUrl(btn.dataset.url));
+  });
+  popup.hidden = false;
+  popup.style.display = "block";
+}
+
 function openInfoPopup() {
   const popup = ensureInfoPopup();
   popup.hidden = false;
@@ -8975,6 +9034,8 @@ function applyLocalizedStaticUi() {
   if (statsTitle) statsTitle.textContent = t("extra.statistics");
   const languageSettingsLabel = document.getElementById("appLanguageSettingsLabel");
   if (languageSettingsLabel) languageSettingsLabel.textContent = t("settings.appLanguage");
+  const sourcesLicensesLabel = document.getElementById("sourcesLicensesLabel");
+  if (sourcesLicensesLabel) sourcesLicensesLabel.textContent = t("settings.sources");
   updateAppLanguageSettingsLabel();
 
   updateKurssStaticLabels();
@@ -9257,6 +9318,7 @@ if (appLanguageSettingsBtn) {
     }
   });
 }
+document.getElementById("sourcesLicensesBtn")?.addEventListener("click", openSourcesPopup);
 elements.problemWordsBtn?.addEventListener("click", selectProblemWords);
 elements.weeklyReviewBtn.addEventListener("click", () => openTimeReviewModal("week"));
 elements.monthlyReviewBtn.addEventListener("click", () => openTimeReviewModal("month"));

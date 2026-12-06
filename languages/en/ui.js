@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Settings"
   },
   "settings": {
-    "appLanguage": "Application language"
+    "appLanguage": "Application language",
+    "sources": "Sources and licenses"
   },
   "kurss": {
     "panelLabel": "Course",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activate",
     "codeSuccess": "Code accepted! Premium is now active.",
     "codeInvalid": "This code is not valid."
+  },
+  "sources": {
+    "intro": "This app uses the following open data:",
+    "freq": "Word selection (frequency lists)",
+    "wikt": "Grammar data for some nouns",
+    "bin": "Checking Icelandic word forms",
+    "license": "License",
+    "changes": "The data has been selected and adapted for this app."
   }
 };

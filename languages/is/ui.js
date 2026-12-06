@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Stillingar"
   },
   "settings": {
-    "appLanguage": "Tungumál forrits"
+    "appLanguage": "Tungumál forrits",
+    "sources": "Heimildir og leyfi"
   },
   "kurss": {
     "panelLabel": "Námskeið",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Virkja",
     "codeSuccess": "Kóðinn var samþykktur! Premium er virkt.",
     "codeInvalid": "Þessi kóði er ekki gildur."
+  },
+  "sources": {
+    "intro": "Forritið notar eftirfarandi opin gögn:",
+    "freq": "Val orða (tíðnilistar)",
+    "wikt": "Málfræðiupplýsingar um hluta nafnorða",
+    "bin": "Athugun íslenskra orðmynda",
+    "license": "Leyfi",
+    "changes": "Gögnin hafa verið valin og aðlöguð fyrir forritið."
   }
 };

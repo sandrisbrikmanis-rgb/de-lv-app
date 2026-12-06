@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Seaded"
   },
   "settings": {
-    "appLanguage": "Rakenduse keel"
+    "appLanguage": "Rakenduse keel",
+    "sources": "Allikad ja litsentsid"
   },
   "kurss": {
     "panelLabel": "Kursus",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiveeri",
     "codeSuccess": "Kood on vastu võetud! Premium on aktiveeritud.",
     "codeInvalid": "See kood ei kehti."
+  },
+  "sources": {
+    "intro": "Rakendus kasutab järgmisi avatud andmeid:",
+    "freq": "Sõnade valik (sagedusloendid)",
+    "wikt": "Osa nimisõnade grammatikaandmed",
+    "bin": "Islandi sõnavormide kontroll",
+    "license": "Litsents",
+    "changes": "Andmed on valitud ja rakenduse jaoks kohandatud."
   }
 };

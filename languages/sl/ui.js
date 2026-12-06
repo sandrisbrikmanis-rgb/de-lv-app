@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "nastavitve"
   },
   "settings": {
-    "appLanguage": "Jezik aplikacije"
+    "appLanguage": "Jezik aplikacije",
+    "sources": "Viri in licence"
   },
   "kurss": {
     "panelLabel": "Tečaj",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiviraj",
     "codeSuccess": "Koda je sprejeta! Premium je aktiviran.",
     "codeInvalid": "Ta koda ni veljavna."
+  },
+  "sources": {
+    "intro": "Aplikacija uporablja naslednje odprte podatke:",
+    "freq": "Izbor besed (seznami pogostnosti)",
+    "wikt": "Slovnični podatki za del samostalnikov",
+    "bin": "Preverjanje islandskih besednih oblik",
+    "license": "Licenca",
+    "changes": "Podatki so izbrani in prilagojeni za aplikacijo."
   }
 };

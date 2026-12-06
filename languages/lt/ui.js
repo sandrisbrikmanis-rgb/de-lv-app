@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Nustatymai"
   },
   "settings": {
-    "appLanguage": "Programos kalba"
+    "appLanguage": "Programos kalba",
+    "sources": "Šaltiniai ir licencijos"
   },
   "kurss": {
     "panelLabel": "Kursas",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktyvuoti",
     "codeSuccess": "Kodas priimtas! Premium aktyvuotas.",
     "codeInvalid": "Šis kodas negalioja."
+  },
+  "sources": {
+    "intro": "Programėlėje naudojami šie atvirieji duomenys:",
+    "freq": "Žodžių atranka (dažnumo sąrašai)",
+    "wikt": "Dalies daiktavardžių gramatiniai duomenys",
+    "bin": "Islandų kalbos žodžių formų tikrinimas",
+    "license": "Licencija",
+    "changes": "Duomenys atrinkti ir pritaikyti programėlei."
   }
 };

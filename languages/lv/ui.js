@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Iestatījumi"
   },
   "settings": {
-    "appLanguage": "Lietotnes valoda"
+    "appLanguage": "Lietotnes valoda",
+    "sources": "Avoti un licences"
   },
   "kurss": {
     "panelLabel": "Kurss",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivizēt",
     "codeSuccess": "Kods pieņemts! Premium ir aktivizēts.",
     "codeInvalid": "Šis kods nav derīgs."
+  },
+  "sources": {
+    "intro": "Lietotnē izmantoti šādi atvērtie dati:",
+    "freq": "Vārdu atlase (biežuma saraksti)",
+    "wikt": "Daļas lietvārdu gramatikas dati",
+    "bin": "Islandiešu vārdformu pārbaude",
+    "license": "Licence",
+    "changes": "Dati ir atlasīti un pielāgoti lietotnes vajadzībām."
   }
 };

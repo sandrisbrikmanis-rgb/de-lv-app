@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Asetukset"
   },
   "settings": {
-    "appLanguage": "Sovelluksen kieli"
+    "appLanguage": "Sovelluksen kieli",
+    "sources": "Lähteet ja lisenssit"
   },
   "kurss": {
     "panelLabel": "Kurssi",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivoi",
     "codeSuccess": "Koodi hyväksytty! Premium on käytössä.",
     "codeInvalid": "Koodi ei kelpaa."
+  },
+  "sources": {
+    "intro": "Sovellus käyttää seuraavia avoimia tietoja:",
+    "freq": "Sanojen valinta (taajuuslistat)",
+    "wikt": "Osan substantiivien kielioppitiedot",
+    "bin": "Islannin sanamuotojen tarkistus",
+    "license": "Lisenssi",
+    "changes": "Tiedot on valittu ja muokattu sovellusta varten."
   }
 };

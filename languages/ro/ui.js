@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Setări"
   },
   "settings": {
-    "appLanguage": "Limba aplicației"
+    "appLanguage": "Limba aplicației",
+    "sources": "Surse și licențe"
   },
   "kurss": {
     "panelLabel": "Curs",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activează",
     "codeSuccess": "Cod acceptat! Premium este activ.",
     "codeInvalid": "Acest cod nu este valid."
+  },
+  "sources": {
+    "intro": "Aplicația folosește următoarele date deschise:",
+    "freq": "Selecția cuvintelor (liste de frecvență)",
+    "wikt": "Date gramaticale pentru o parte dintre substantive",
+    "bin": "Verificarea formelor cuvintelor islandeze",
+    "license": "Licență",
+    "changes": "Datele au fost selectate și adaptate pentru aplicație."
   }
 };

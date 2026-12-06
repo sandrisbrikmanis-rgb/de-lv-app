@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Ayarlar"
   },
   "settings": {
-    "appLanguage": "Uygulama dili"
+    "appLanguage": "Uygulama dili",
+    "sources": "Kaynaklar ve lisanslar"
   },
   "kurss": {
     "panelLabel": "Kurs",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Etkinleştir",
     "codeSuccess": "Kod kabul edildi! Premium etkinleştirildi.",
     "codeInvalid": "Bu kod geçerli değil."
+  },
+  "sources": {
+    "intro": "Uygulama şu açık verileri kullanır:",
+    "freq": "Kelime seçimi (sıklık listeleri)",
+    "wikt": "Bazı isimlerin dil bilgisi verileri",
+    "bin": "İzlandaca kelime biçimlerinin kontrolü",
+    "license": "Lisans",
+    "changes": "Veriler uygulama için seçilmiş ve uyarlanmıştır."
   }
 };

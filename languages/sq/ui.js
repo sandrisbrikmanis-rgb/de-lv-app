@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Cilësimet"
   },
   "settings": {
-    "appLanguage": "Gjuha e aplikacionit"
+    "appLanguage": "Gjuha e aplikacionit",
+    "sources": "Burimet dhe licencat"
   },
   "kurss": {
     "panelLabel": "Kursi",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivizo",
     "codeSuccess": "Kodi u pranua! Premium është aktivizuar.",
     "codeInvalid": "Ky kod nuk është i vlefshëm."
+  },
+  "sources": {
+    "intro": "Aplikacioni përdor të dhënat e hapura në vijim:",
+    "freq": "Përzgjedhja e fjalëve (lista frekuence)",
+    "wikt": "Të dhëna gramatikore për një pjesë të emrave",
+    "bin": "Kontrolli i formave të fjalëve islandeze",
+    "license": "Licenca",
+    "changes": "Të dhënat janë përzgjedhur dhe përshtatur për aplikacionin."
   }
 };

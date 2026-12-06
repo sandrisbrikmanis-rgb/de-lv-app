@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Podešavanja"
   },
   "settings": {
-    "appLanguage": "Jezik aplikacije"
+    "appLanguage": "Jezik aplikacije",
+    "sources": "Izvori i licence"
   },
   "kurss": {
     "panelLabel": "Kurs",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiviraj",
     "codeSuccess": "Kod je prihvaćen! Premium je aktiviran.",
     "codeInvalid": "Ovaj kod nije važeći."
+  },
+  "sources": {
+    "intro": "Aplikacija koristi sledeće otvorene podatke:",
+    "freq": "Izbor reči (liste učestalosti)",
+    "wikt": "Gramatički podaci za deo imenica",
+    "bin": "Provera islandskih oblika reči",
+    "license": "Licenca",
+    "changes": "Podaci su odabrani i prilagođeni za aplikaciju."
   }
 };

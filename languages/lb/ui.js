@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Astellungen"
   },
   "settings": {
-    "appLanguage": "App-Sprooch"
+    "appLanguage": "App-Sprooch",
+    "sources": "Quellen a Lizenzen"
   },
   "kurss": {
     "panelLabel": "Cours",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivéieren",
     "codeSuccess": "Code akzeptéiert! Premium ass aktivéiert.",
     "codeInvalid": "Dëse Code ass net valabel."
+  },
+  "sources": {
+    "intro": "D’App benotzt dës oppen Donnéeën:",
+    "freq": "Auswiel vun de Wierder (Frequenzlëschten)",
+    "wikt": "Grammatesch Donnéeë fir en Deel vun de Substantiver",
+    "bin": "Kontroll vun islännesche Wuertformen",
+    "license": "Lizenz",
+    "changes": "D’Donnéeë goufen ausgewielt an un d’App ugepasst."
   }
 };

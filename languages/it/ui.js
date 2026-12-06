@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Impostazioni"
   },
   "settings": {
-    "appLanguage": "Lingua dell'app"
+    "appLanguage": "Lingua dell'app",
+    "sources": "Fonti e licenze"
   },
   "kurss": {
     "panelLabel": "Corso",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Attiva",
     "codeSuccess": "Codice accettato! Premium è attivo.",
     "codeInvalid": "Questo codice non è valido."
+  },
+  "sources": {
+    "intro": "L’app utilizza i seguenti dati aperti:",
+    "freq": "Selezione delle parole (liste di frequenza)",
+    "wikt": "Dati grammaticali di una parte dei sostantivi",
+    "bin": "Verifica delle forme delle parole islandesi",
+    "license": "Licenza",
+    "changes": "I dati sono stati selezionati e adattati per l’app."
   }
 };

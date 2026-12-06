@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Instellingen"
   },
   "settings": {
-    "appLanguage": "App-taal"
+    "appLanguage": "App-taal",
+    "sources": "Bronnen en licenties"
   },
   "kurss": {
     "panelLabel": "Cursus",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activeren",
     "codeSuccess": "Code geaccepteerd! Premium is geactiveerd.",
     "codeInvalid": "Deze code is niet geldig."
+  },
+  "sources": {
+    "intro": "Deze app gebruikt de volgende open data:",
+    "freq": "Woordkeuze (frequentielijsten)",
+    "wikt": "Grammaticale gegevens van een deel van de zelfstandige naamwoorden",
+    "bin": "Controle van IJslandse woordvormen",
+    "license": "Licentie",
+    "changes": "De gegevens zijn geselecteerd en aangepast voor de app."
   }
 };

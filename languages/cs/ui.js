@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Nastavení"
   },
   "settings": {
-    "appLanguage": "Jazyk aplikace"
+    "appLanguage": "Jazyk aplikace",
+    "sources": "Zdroje a licence"
   },
   "kurss": {
     "panelLabel": "Kurz",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivovat",
     "codeSuccess": "Kód byl přijat! Premium je aktivní.",
     "codeInvalid": "Tento kód není platný."
+  },
+  "sources": {
+    "intro": "Aplikace využívá tato otevřená data:",
+    "freq": "Výběr slov (frekvenční seznamy)",
+    "wikt": "Gramatické údaje u části podstatných jmen",
+    "bin": "Kontrola islandských tvarů slov",
+    "license": "Licence",
+    "changes": "Data byla vybrána a upravena pro tuto aplikaci."
   }
 };

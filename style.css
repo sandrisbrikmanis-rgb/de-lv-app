@@ -9613,3 +9613,8 @@ html.debug-mobile-menu-layers .menu-button-container button {
   margin-top: 12px;
   margin-bottom: 0;
 }
+
+/* Avoti un licences */
+#sourcesPopup .sources-list { list-style: none; margin: 0 0 12px; padding: 0; }
+#sourcesPopup .sources-item { margin: 0 0 12px; line-height: 1.45; }
+#sourcesPopup .sources-link { display: inline; width: auto; min-height: 0; box-shadow: none; border-radius: 0; background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; word-break: break-all; }

@@ -213,7 +213,8 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Indstillinger"
   },
   "settings": {
-    "appLanguage": "App-sprog"
+    "appLanguage": "App-sprog",
+    "sources": "Kilder og licenser"
   },
   "kurss": {
     "panelLabel": "Kursus",
@@ -454,5 +455,13 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivér",
     "codeSuccess": "Koden er godkendt! Premium er aktiveret.",
     "codeInvalid": "Denne kode er ikke gyldig."
+  },
+  "sources": {
+    "intro": "Appen bruger følgende åbne data:",
+    "freq": "Udvalg af ord (frekvenslister)",
+    "wikt": "Grammatiske data for en del af navneordene",
+    "bin": "Kontrol af islandske ordformer",
+    "license": "Licens",
+    "changes": "Dataene er udvalgt og tilpasset til appen."
   }
 };
