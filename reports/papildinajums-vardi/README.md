@@ -42,6 +42,6 @@
 
 ## LV pārbaude tezaurs.lv (2026-12-06)
 Visi 1402 jaunie LV vārdi pārbaudīti tezaurs.lv (esamība, forma, stila atzīmes). OWNER lēmums: labot 4 —
-Prost „prieka!” → „priekā!”, Nudel „nūdele” → „nūdeles”, davonkommen „izsprukt” → „tikt cauri sveikā”,
-durchgeknallt „sajucis” → „prātā sajucis”; pārējie ieteikumi (meistarot, blenzt, ķiķināt, paļaušanās,
+Prost „prieka!” → „priekā!”, Nudel „nūdele” → „nūdeles”, davonkommen → „izsprukt • tikt cauri sveikā”,
+durchgeknallt → „sajucis • prātā sajucis” (abi varianti, OWNER 2026-12-06); pārējie ieteikumi (meistarot, blenzt, ķiķināt, paļaušanās,
 burvestība, ielaušanās, murgs, muiža, apartaments, blogs) — atstāt kā ir. Nozīme nemainās — valodu tulkojumi netiek ietekmēti.

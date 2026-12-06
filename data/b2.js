@@ -31625,7 +31625,7 @@ const B2_WORDS = [
   },
   {
     "de": "durchgeknallt",
-    "lv": "prātā sajucis",
+    "lv": "sajucis • prātā sajucis",
     "level": "B2"
   },
   {
@@ -31655,7 +31655,7 @@ const B2_WORDS = [
   },
   {
     "de": "davonkommen",
-    "lv": "tikt cauri sveikā",
+    "lv": "izsprukt • tikt cauri sveikā",
     "level": "B2"
   },
   {
