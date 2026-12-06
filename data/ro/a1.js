@@ -31037,6 +31037,491 @@ const A1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abfliegen",
+    "lv": "a decola",
+    "level": "A1"
+  },
+  {
+    "de": "ankreuzen",
+    "lv": "a bifa",
+    "level": "A1"
+  },
+  {
+    "de": "Ansage",
+    "de_article": "die",
+    "de_plural": "die Ansagen",
+    "lv": "anunț",
+    "level": "A1"
+  },
+  {
+    "de": "Apartment",
+    "de_article": "das",
+    "de_plural": "die Apartments",
+    "lv": "apartament",
+    "level": "A1"
+  },
+  {
+    "de": "Arbeitsplatz",
+    "de_article": "der",
+    "de_plural": "die Arbeitsplätze",
+    "lv": "loc de muncă",
+    "level": "A1"
+  },
+  {
+    "de": "Ausflug",
+    "de_article": "der",
+    "de_plural": "die Ausflüge",
+    "lv": "excursie",
+    "level": "A1"
+  },
+  {
+    "de": "ausfüllen",
+    "lv": "a completa",
+    "level": "A1"
+  },
+  {
+    "de": "Ausgang",
+    "de_article": "der",
+    "de_plural": "die Ausgänge",
+    "lv": "ieșire",
+    "level": "A1"
+  },
+  {
+    "de": "Auskunft",
+    "de_article": "die",
+    "de_plural": "die Auskünfte",
+    "lv": "informație",
+    "level": "A1"
+  },
+  {
+    "de": "Ausland",
+    "de_article": "das",
+    "lv": "străinătate",
+    "level": "A1"
+  },
+  {
+    "de": "Ausländer",
+    "de_article": "der",
+    "de_plural": "die Ausländer",
+    "lv": "străin",
+    "level": "A1"
+  },
+  {
+    "de": "ausmachen",
+    "lv": "a stinge",
+    "level": "A1"
+  },
+  {
+    "de": "Aussage",
+    "de_article": "die",
+    "de_plural": "die Aussagen",
+    "lv": "declarație",
+    "level": "A1"
+  },
+  {
+    "de": "aussehen",
+    "lv": "a arăta",
+    "level": "A1"
+  },
+  {
+    "de": "Baby",
+    "de_article": "das",
+    "de_plural": "die Babys",
+    "lv": "bebeluș",
+    "level": "A1"
+  },
+  {
+    "de": "buchstabieren",
+    "lv": "a spune pe litere",
+    "level": "A1"
+  },
+  {
+    "de": "circa",
+    "lv": "circa",
+    "level": "A1"
+  },
+  {
+    "de": "daneben",
+    "lv": "alături",
+    "level": "A1"
+  },
+  {
+    "de": "danke",
+    "lv": "mulțumesc",
+    "level": "A1"
+  },
+  {
+    "de": "Deutsche",
+    "de_article": "der",
+    "de_plural": "die Deutschen",
+    "lv": "german",
+    "level": "A1"
+  },
+  {
+    "de": "Deutschland",
+    "lv": "Germania",
+    "level": "A1"
+  },
+  {
+    "de": "Disco",
+    "de_article": "die",
+    "de_plural": "die Discos",
+    "lv": "discotecă",
+    "level": "A1"
+  },
+  {
+    "de": "Doppelzimmer",
+    "de_article": "das",
+    "de_plural": "die Doppelzimmer",
+    "lv": "cameră dublă",
+    "level": "A1"
+  },
+  {
+    "de": "Durchsage",
+    "de_article": "die",
+    "de_plural": "die Durchsagen",
+    "lv": "anunț prin difuzor",
+    "level": "A1"
+  },
+  {
+    "de": "duschen",
+    "lv": "a face duș",
+    "level": "A1"
+  },
+  {
+    "de": "Ehefrau",
+    "de_article": "die",
+    "de_plural": "die Ehefrauen",
+    "lv": "soție",
+    "level": "A1"
+  },
+  {
+    "de": "Ehemann",
+    "de_article": "der",
+    "de_plural": "die Ehemänner",
+    "lv": "soț",
+    "level": "A1"
+  },
+  {
+    "de": "einkaufen",
+    "lv": "a face cumpărături",
+    "level": "A1"
+  },
+  {
+    "de": "Einzelzimmer",
+    "de_article": "das",
+    "de_plural": "die Einzelzimmer",
+    "lv": "cameră single",
+    "level": "A1"
+  },
+  {
+    "de": "Entschuldigung",
+    "de_article": "die",
+    "de_plural": "die Entschuldigungen",
+    "lv": "scuză",
+    "level": "A1"
+  },
+  {
+    "de": "Erwachsene",
+    "de_article": "der",
+    "de_plural": "die Erwachsenen",
+    "lv": "adult",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrkarte",
+    "de_article": "die",
+    "de_plural": "die Fahrkarten",
+    "lv": "bilet",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrrad",
+    "de_article": "das",
+    "de_plural": "die Fahrräder",
+    "lv": "bicicletă",
+    "level": "A1"
+  },
+  {
+    "de": "Familienname",
+    "de_article": "der",
+    "de_plural": "die Familiennamen",
+    "lv": "nume de familie",
+    "level": "A1"
+  },
+  {
+    "de": "Finne",
+    "de_article": "der",
+    "de_plural": "die Finnen",
+    "lv": "finlandez",
+    "level": "A1"
+  },
+  {
+    "de": "Finnin",
+    "de_article": "die",
+    "de_plural": "die Finninnen",
+    "lv": "finlandeză",
+    "level": "A1"
+  },
+  {
+    "de": "Finnland",
+    "lv": "Finlanda",
+    "level": "A1"
+  },
+  {
+    "de": "Freizeit",
+    "de_article": "die",
+    "de_plural": "die Freizeiten",
+    "lv": "timp liber",
+    "level": "A1"
+  },
+  {
+    "de": "Frühjahr",
+    "de_article": "das",
+    "de_plural": "die Frühjahre",
+    "lv": "primăvară",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsjahr",
+    "de_article": "das",
+    "de_plural": "die Geburtsjahre",
+    "lv": "an de naștere",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsort",
+    "de_article": "der",
+    "de_plural": "die Geburtsorte",
+    "lv": "loc de naștere",
+    "level": "A1"
+  },
+  {
+    "de": "geschlossen",
+    "lv": "închis",
+    "level": "A1"
+  },
+  {
+    "de": "geöffnet",
+    "lv": "deschis",
+    "level": "A1"
+  },
+  {
+    "de": "hallo",
+    "lv": "salut",
+    "level": "A1"
+  },
+  {
+    "de": "Hausaufgabe",
+    "de_article": "die",
+    "de_plural": "die Hausaufgaben",
+    "lv": "temă pentru acasă",
+    "level": "A1"
+  },
+  {
+    "de": "Hausmann",
+    "de_article": "der",
+    "de_plural": "die Hausmänner",
+    "lv": "casnic",
+    "level": "A1"
+  },
+  {
+    "de": "Hobby",
+    "de_article": "das",
+    "de_plural": "die Hobbys",
+    "lv": "hobby",
+    "level": "A1"
+  },
+  {
+    "de": "kriegen",
+    "lv": "a primi",
+    "level": "A1"
+  },
+  {
+    "de": "man",
+    "lv": "se",
+    "level": "A1"
+  },
+  {
+    "de": "Mexikaner",
+    "de_article": "der",
+    "de_plural": "die Mexikaner",
+    "lv": "mexican",
+    "level": "A1"
+  },
+  {
+    "de": "Mexiko",
+    "lv": "Mexic",
+    "level": "A1"
+  },
+  {
+    "de": "minus",
+    "lv": "minus",
+    "level": "A1"
+  },
+  {
+    "de": "mitbringen",
+    "lv": "a aduce",
+    "level": "A1"
+  },
+  {
+    "de": "mitkommen",
+    "lv": "a veni cu",
+    "level": "A1"
+  },
+  {
+    "de": "möchten",
+    "lv": "a dori",
+    "level": "A1"
+  },
+  {
+    "de": "Oma",
+    "de_article": "die",
+    "de_plural": "die Omas",
+    "lv": "bunică",
+    "level": "A1"
+  },
+  {
+    "de": "Opa",
+    "de_article": "der",
+    "de_plural": "die Opas",
+    "lv": "bunic",
+    "level": "A1"
+  },
+  {
+    "de": "Papiere",
+    "de_article": "die",
+    "lv": "acte",
+    "level": "A1"
+  },
+  {
+    "de": "plus",
+    "lv": "plus",
+    "level": "A1"
+  },
+  {
+    "de": "Praktikum",
+    "de_article": "das",
+    "de_plural": "die Praktika",
+    "lv": "stagiu",
+    "level": "A1"
+  },
+  {
+    "de": "Praxis",
+    "de_article": "die",
+    "de_plural": "die Praxen",
+    "lv": "cabinet medical",
+    "level": "A1"
+  },
+  {
+    "de": "später",
+    "lv": "mai târziu",
+    "level": "A1"
+  },
+  {
+    "de": "Studium",
+    "de_article": "das",
+    "de_plural": "die Studien",
+    "lv": "studii",
+    "level": "A1"
+  },
+  {
+    "de": "Test",
+    "de_article": "der",
+    "de_plural": "die Tests",
+    "lv": "test",
+    "level": "A1"
+  },
+  {
+    "de": "tschüss",
+    "lv": "pa",
+    "level": "A1"
+  },
+  {
+    "de": "Türke",
+    "de_article": "der",
+    "de_plural": "die Türken",
+    "lv": "turc",
+    "level": "A1"
+  },
+  {
+    "de": "Verkäufer",
+    "de_article": "der",
+    "de_plural": "die Verkäufer",
+    "lv": "vânzător",
+    "level": "A1"
+  },
+  {
+    "de": "Vermieter",
+    "de_article": "der",
+    "de_plural": "die Vermieter",
+    "lv": "proprietar",
+    "level": "A1"
+  },
+  {
+    "de": "wir",
+    "lv": "noi",
+    "level": "A1"
+  },
+  {
+    "de": "Woche",
+    "de_article": "die",
+    "de_plural": "die Wochen",
+    "lv": "săptămână",
+    "level": "A1"
+  },
+  {
+    "de": "woher",
+    "lv": "de unde",
+    "level": "A1"
+  },
+  {
+    "de": "wohin",
+    "lv": "încotro",
+    "level": "A1"
+  },
+  {
+    "de": "wohnen",
+    "lv": "a locui",
+    "level": "A1"
+  },
+  {
+    "de": "Wohnung",
+    "de_article": "die",
+    "de_plural": "die Wohnungen",
+    "lv": "apartament",
+    "level": "A1"
+  },
+  {
+    "de": "Wort",
+    "de_article": "das",
+    "de_plural": "die Wörter",
+    "lv": "cuvânt",
+    "level": "A1"
+  },
+  {
+    "de": "wunderbar",
+    "lv": "minunat",
+    "level": "A1"
+  },
+  {
+    "de": "zahlen",
+    "lv": "a plăti",
+    "level": "A1"
+  },
+  {
+    "de": "Zeitung",
+    "de_article": "die",
+    "de_plural": "die Zeitungen",
+    "lv": "ziar",
+    "level": "A1"
+  },
+  {
+    "de": "überweisen",
+    "lv": "a transfera",
+    "level": "A1"
   }
 ];
 

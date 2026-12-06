@@ -28470,6 +28470,4448 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "To want",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "To the",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "Search",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "At the",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "Ten",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "From what",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "What for",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "This time",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "Catch",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "Lousy",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "Wolf",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "With what",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "Servant",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "Kilo",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "To put down",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "Euro",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "To contort",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "Fence",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "Sail",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "Robbery",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "Info",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "Villa",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "Quarters",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "To refund",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "Level",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "Boy",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "Honesty",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "Perspective",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "Cousin",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "Trumpet",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "Dizzy",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "To wipe off",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "Farmhand",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "Appeal",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "Pasta",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "Maid",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "From what",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "To catch",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "Berliner",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "Chest of drawers",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "To prune",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "Poodle",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "Down",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "on it; one's turn",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "Lost",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "Devil",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "Mum",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "On top",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "Dad",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "Dollar",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "To kill",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "Mate",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "To find out",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "Again",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "Stuff",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "General",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "Boss",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "To grab",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "To do to",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "To murder",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "Anything",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "Obviously",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "Distant",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "To leave behind",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "Drink",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "Fate",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "To turn up",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "To steal",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "To forgive",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "To clear off",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "Worried",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "As far as",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "Monster",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "To relax",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "Mission",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "Deal",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "On what",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "To come in",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "To go there",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "To come out",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "Determined",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "Stop",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "Prince",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "Princess",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "Joke",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "Wonderful",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "Thousand",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "American",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "English",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "Angel",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "Sword",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "Madness",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "Damned",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "Nope",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "Bottom",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "Jail",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "American",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "Mile",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "To foresee",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "To carry on",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "To get rid of",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "Cell",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "Anybody",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "Of what",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "Sore",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "To search",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "Somewhere else",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "Russian",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "Pound",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "To cry",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "To go away",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "To run away",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "Giant",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "To build up",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "Jew",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "Dirty",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "To touch",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "To get out",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "Still",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "Story",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "Priest",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "After all",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "Medical",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "Definitely",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "Universe",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "Crew",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "To enter",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "To take away",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "Lord God",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "To bless",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "To finish speaking",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "To create",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "Coward",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "Sexual",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "To drop by",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "To activate",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "To grow up",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "Amazing",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "Cent",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "Chinese",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "Steed",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "Instead of",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "To go on",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "To curse",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "Hostage",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "To trick",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "Warrior",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "Emperor",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "Behind it",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "Spanish",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "Very well",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "For what",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "To check",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "To arm",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "Inspector",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "To come back",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "To arrest",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "Rage",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "Commander",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "Hereby",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "To go in",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "Experiment",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "To procure",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "Curse",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "Dramatic",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "Possession",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "Spy",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "Magic",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "Eternity",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "To proceed",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "To plead",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "Count",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "Loo",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "To ruin",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "Senator",
+    "level": "B2"
+  },
+  {
+    "de": "zu Recht",
+    "lv": "Rightly",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "To contact",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "Lad",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "To beep",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "Terrorist",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "Impressive",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "To break",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "Nowadays",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "Governor",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "Rocket",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "To be defeated",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "To suspect",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "Impressed",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "Due to",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "Vision",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "Instead",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "Knight",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "To start",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "Nightmare",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "Creature",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "Client",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "Tiger",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "Silly",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "Certainly",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "To move",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "Frenchman",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "Lesson",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "Diamond",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "Magical",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "To stay here",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "Somebody",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "Applause",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "To unite",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "Motive",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "To pee",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "To go out",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "To defend oneself",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "Legend",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "Tiny",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "Nonsense",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "Italian",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "To cooperate",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "Visibility",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "Again",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "Reality",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "Junior",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "Some",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "Beast",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "Bang",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "Correction",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "British",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "Meeting",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "Technical",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "To hire",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "To cut off",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "To calculate",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "Reluctantly",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "Japanese",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "Invisible",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "To hang up",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "Robot",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "To sit down",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "Deceased",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "To think up",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "Chinese",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "To endure",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "To throw away",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "Clown",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "Pool",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "Why",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "Extreme",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "Inspector",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "Phase",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "Safe",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "Of what",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "To go through with",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "To starve to death",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "To drive away",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "To wound",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "Teddy bear",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "First of all",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "Ammunition",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "Sign",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "Stuff",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "No ... whatsoever",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "Alien",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "To escape",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "Compliment",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "Medium",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "Temple",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "Diary",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "Professional",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "To tie up",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "To infect",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "Version",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "Come on",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "Baron",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "Option",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "Disgusting",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "Classical",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "To proceed",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "Assistant",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "To long",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "Helpful",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "To squeak",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "Wizard",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "Lieutenant",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "Logical",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "Cowboy",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "Freak",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "Peculiar",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "Reliance",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "Teeth",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "To try out",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "Lover",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "Gang",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "Widow",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "Client",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "To giggle",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "Dwarf",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "Admiral",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "Unique",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "Blessing",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "Perverted",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "Motel",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "Pirate",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "Anonymous",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "To ensure",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "Tragic",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "Torture",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "Arrow",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "Over",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "To rob",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "To lend",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "To break out",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "To take advantage of",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "Imprint",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "Dumb",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "To raise",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "By the way",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "Otherwise",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "Charming",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "Nasty",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "To hand over",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "To strike",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "Sight",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "To spare",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "Ouch",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "Winner",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "Teenager",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "Coach",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "Gently",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "Single",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "Beast",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "Throne",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "Risky",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "To take up",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "Bandit",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "Season",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "Timing",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "To manage",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "To make sure",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "To shriek",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "Mysterious",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "Potion",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "To play along",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "Enormous",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "Scientific",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "Coma",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "Unconscious",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "Shark",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "Siren",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "Carriage",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "Worm",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "To drive up",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "American football",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "To impress",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "To hire",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "Heart attack",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "Civilisation",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "To mean",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "Ultimately",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "Whisky",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "Nutcase",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "Shuttle",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "Duke",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "Access",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "To crash",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "To drive there",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "To keep away",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "To inspire",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "Moral",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "Psychiatrist",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "To adopt",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "Cardinal",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "Informant",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "Tattoo",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "Many times",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "Jungle",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "Strategy",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "To sink",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "Rebel",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "Nowhere",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "Drunk",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "To confess",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "Threatening",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "Hooray",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "To resist",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "Idiot",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "To find out",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "Innocence",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "Sensor",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "Neighbourhood",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "To bring about",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "To flirt",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "To borrow",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "Civilian",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "Compulsion",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "To get away",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "Master's degree",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "Prime minister",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "Episode",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "Set",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "To beg",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "One-off",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "Departure",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "Japanese",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "Galaxy",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "Uprising",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "Melody",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "Argument",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "Naive",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "To cooperate",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "To create",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "Plane",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "Drawer",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "To register",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "To pull in",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "To keep",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "Cigar",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "Baseball",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "According to",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "Pure",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "Whereby",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "Ceremony",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "Emotion",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "Cocaine",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "To shove",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "Selfish",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "To finish",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "Here",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "To bury",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "Trip",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "Hopeless",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "To cover",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "Dinner",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "To let in",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "Sector",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "Greek",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "Marriage",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "Antique",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "Arabic",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "Tender",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "Genetic",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "Spoiled",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "March",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "Far-out",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "Fit",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "Centimetre",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "Combination",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "To stab to death",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "Halloween",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "So to speak",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "Remarkable",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "Scum",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "Another time",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "To appoint",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "To execute",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "Profile",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "Unbelievable",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "Worldwide",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "Flag",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "To approach",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "Pearl",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "Biological",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "Accomplice",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "Ranger",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "Root",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "Producer",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "Complex",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "To communicate",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "To walk around",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "Decoration",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "Reach",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "Statue",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "Billy goat",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "Tomcat",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "Division",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "To blow up",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "Mummy",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "Whale",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "To stare at",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "Heavenly",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "To put on",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "Ranch",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "Noise",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "Deduction",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "To program",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "To tuck in",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "Autopsy",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "Crazy",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "To accuse",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "Distinguished",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "To schedule",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "To provoke",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "To name",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "To get away",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "Prophet",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "Mafia",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "To let out",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "To live on",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "Samurai",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "Frequency",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "To tick",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "Simple",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "Envious",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "Status",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "Ice-cold",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "To banish",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "Scoundrel",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "Communist",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "To be based",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "To mess up",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "Italian",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "Quits",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "Physical",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "Champion",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "Control tower",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "To get hold of",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "Fairy",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "Face",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "To stick together",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "To step back",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "To pretend",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "Meanwhile",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "To torment",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "To wake up",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "To bring in",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "Location",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "To miss",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "Loneliness",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "To get a lift",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "Butler",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "To hoard",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "To be good for",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "Villain",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "Drone",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "Mexican",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "Tavern",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "To scan",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "To leave out",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "Screaming",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "Ruler",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "To deactivate",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "Tumour",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "To follow",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "Same",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "To visit",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "To suck",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "Anyway",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "Formula",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "Currently",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "Catholic",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "Briton",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "To notice",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "Echo",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "To whimper",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "Talented",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "Oh dear",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "Alliance",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "Executioner",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "To fare",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "Stain",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "To come home",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "To smuggle",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "To be exposed",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "Doughnut",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "Charm",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "Depression",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "To collapse",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "Plentiful",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "Bishop",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "Estate",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "Loving",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "To get",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "Intruder",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "Psychological",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "Lesbian",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "To duck",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "Electronic",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "To each other",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "To pass on",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "Hit",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "Van",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "To intervene",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "Autograph",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "Pitiful",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "Swamp",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "To cling",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "Casino",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "Therapist",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "Dimension",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "Highway",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "To walk around",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "Psychopath",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "For hours",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "Helicopter",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "To bring here",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "Check",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "To get going",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "Dessert",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "To keep ready",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "To get through",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "Outfit",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "To ram",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "Jet",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "Function",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "Yuck",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "To come down",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "To rise",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "Revolver",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "To collect",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "To divide up",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "Mental",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "Massive",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "Look",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "To stand",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "Old banger",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "To go wrong",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "Gratitude",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "To have back",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "Dagger",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "Final",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "Astronaut",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "Resource",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "Logic",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "To rattle",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "To define",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "Everyone",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "To instil",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "First-class",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "Ego",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "Escape",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "Yankee",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "To take there",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "To harbour",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "To find",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "To contain",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "To freak out",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "To profit",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "To blow",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "Stench",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "Lookout",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "Copy",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "To research",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "Holiness",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "To shout at",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "Deputy",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "Hallucination",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "To neigh",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "To kip",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "To look at",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "Lousy",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "Dazed",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "To make up for",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "Irish",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "Annoying",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "Dynamite",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "Underneath",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "Turning point",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "State",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "Suite",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "Hasty",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "Website",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "To look",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "Privilege",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "Sights",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "Passionate",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "Veranda",
+    "level": "B2"
+  },
+  {
+    "de": "infrage stellen",
+    "lv": "To call into question",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "To stand there",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "To run away",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "Assassination attempt",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "To reveal",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "To entrust",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "To tense",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "Tricky",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "Primitive",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "Excellent",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "Radar",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "Substance",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "To flip",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "Torn",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "Cardboard box",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "Time out",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "To come here",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "By no means",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "Concentration",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "To show how",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "Sultan",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "Farmer",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "To send away",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "Attachment",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "Tournament",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "Narrowness",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "Nap",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "In doing so",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "To make out",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "To bluff",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "Of this",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "To install",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "Attacker",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "Archive",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "For the time being",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "League",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "Sermon",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "Generator",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "Patrol",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "To uncover",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "Medal",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "Bedbug",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "Pony",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "To release",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "Company",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "Wreck",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "Impulse",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "Invasion",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "Spiritual",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "Plague",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "Investigator",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "To treat",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "To get there",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "For the sake of",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "To involve",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "Arab",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "Homosexual",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "Magic",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "Budget",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "To drop in",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "Committee",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "Vulture",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "To recognise",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "Parade",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "Altar",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "Alcoholic",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "Courier",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "To evacuate",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "Chauffeur",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "One and a half",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "Because of her",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig machen",
+    "lv": "To track down",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "Christian",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "Motto",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "Swedish",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "Suspicious",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "To freak out",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "To make clear",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "Regrettable",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "To happen",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "Chemical",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "To run into",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "To chatter",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "Cliff",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "Email",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "To audition",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "Jeep",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "To capture",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "Time",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "To lose it",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "Myth",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "Gigantic",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "Identical",
+    "level": "B2"
   }
 ];
 

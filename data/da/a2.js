@@ -51026,6 +51026,768 @@ const A2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "Ahnung",
+    "de_article": "die",
+    "de_plural": "die Ahnungen",
+    "lv": "Anelse",
+    "level": "A2"
+  },
+  {
+    "de": "als",
+    "lv": "Som",
+    "level": "A2"
+  },
+  {
+    "de": "Ampel",
+    "de_article": "die",
+    "de_plural": "die Ampeln",
+    "lv": "Trafiklys",
+    "level": "A2"
+  },
+  {
+    "de": "Arbeitstag",
+    "de_article": "der",
+    "de_plural": "die Arbeitstage",
+    "lv": "Arbejdsdag",
+    "level": "A2"
+  },
+  {
+    "de": "aufregend",
+    "lv": "Spændende",
+    "level": "A2"
+  },
+  {
+    "de": "Ausbildung",
+    "de_article": "die",
+    "de_plural": "die Ausbildungen",
+    "lv": "Uddannelse",
+    "level": "A2"
+  },
+  {
+    "de": "ausgeben",
+    "lv": "At bruge",
+    "level": "A2"
+  },
+  {
+    "de": "ausgehen",
+    "lv": "At gå ud",
+    "level": "A2"
+  },
+  {
+    "de": "auspacken",
+    "lv": "At pakke ud",
+    "level": "A2"
+  },
+  {
+    "de": "ausruhen",
+    "lv": "At hvile sig",
+    "level": "A2"
+  },
+  {
+    "de": "Auszubildende",
+    "de_article": "der",
+    "de_plural": "die Auszubildenden",
+    "lv": "Lærling",
+    "level": "A2"
+  },
+  {
+    "de": "außer",
+    "lv": "Undtagen",
+    "level": "A2"
+  },
+  {
+    "de": "Babysitter",
+    "de_article": "der",
+    "de_plural": "die Babysitter",
+    "lv": "Babysitter",
+    "level": "A2"
+  },
+  {
+    "de": "basteln",
+    "lv": "At sysle",
+    "level": "A2"
+  },
+  {
+    "de": "Baustelle",
+    "de_article": "die",
+    "de_plural": "die Baustellen",
+    "lv": "Byggeplads",
+    "level": "A2"
+  },
+  {
+    "de": "beantworten",
+    "lv": "At besvare",
+    "level": "A2"
+  },
+  {
+    "de": "beenden",
+    "lv": "At afslutte",
+    "level": "A2"
+  },
+  {
+    "de": "Blog",
+    "de_article": "das",
+    "de_plural": "die Blogs",
+    "lv": "Blog",
+    "level": "A2"
+  },
+  {
+    "de": "blöd",
+    "lv": "Dum",
+    "level": "A2"
+  },
+  {
+    "de": "buchen",
+    "lv": "At booke",
+    "level": "A2"
+  },
+  {
+    "de": "chatten",
+    "lv": "At chatte",
+    "level": "A2"
+  },
+  {
+    "de": "Club",
+    "de_article": "der",
+    "de_plural": "die Clubs",
+    "lv": "Klub",
+    "level": "A2"
+  },
+  {
+    "de": "dienstags",
+    "lv": "Om tirsdagen",
+    "level": "A2"
+  },
+  {
+    "de": "diskutieren",
+    "lv": "At diskutere",
+    "level": "A2"
+  },
+  {
+    "de": "donnerstags",
+    "lv": "Om torsdagen",
+    "level": "A2"
+  },
+  {
+    "de": "Ehepartner",
+    "de_article": "der",
+    "de_plural": "die Ehepartner",
+    "lv": "Ægtefælle",
+    "level": "A2"
+  },
+  {
+    "de": "Ermäßigung",
+    "de_article": "die",
+    "de_plural": "die Ermäßigungen",
+    "lv": "Rabat",
+    "level": "A2"
+  },
+  {
+    "de": "Europa",
+    "lv": "Europa",
+    "level": "A2"
+  },
+  {
+    "de": "Fahrplan",
+    "de_article": "der",
+    "de_plural": "die Fahrpläne",
+    "lv": "Køreplan",
+    "level": "A2"
+  },
+  {
+    "de": "fantastisch",
+    "lv": "Fantastisk",
+    "level": "A2"
+  },
+  {
+    "de": "Festival",
+    "de_article": "das",
+    "de_plural": "die Festivals",
+    "lv": "Festival",
+    "level": "A2"
+  },
+  {
+    "de": "Fotoapparat",
+    "de_article": "der",
+    "de_plural": "die Fotoapparate",
+    "lv": "Kamera",
+    "level": "A2"
+  },
+  {
+    "de": "fotografieren",
+    "lv": "At fotografere",
+    "level": "A2"
+  },
+  {
+    "de": "freitags",
+    "lv": "Om fredagen",
+    "level": "A2"
+  },
+  {
+    "de": "Fundsachen",
+    "de_article": "die",
+    "lv": "Hittegods",
+    "level": "A2"
+  },
+  {
+    "de": "Gabel",
+    "de_article": "die",
+    "de_plural": "die Gabeln",
+    "lv": "Gaffel",
+    "level": "A2"
+  },
+  {
+    "de": "Geldbörse",
+    "de_article": "die",
+    "de_plural": "die Geldbörsen",
+    "lv": "Pung",
+    "level": "A2"
+  },
+  {
+    "de": "Grippe",
+    "de_article": "die",
+    "de_plural": "die Grippen",
+    "lv": "Influenza",
+    "level": "A2"
+  },
+  {
+    "de": "Hamburger",
+    "de_article": "der",
+    "de_plural": "die Hamburger",
+    "lv": "Hamburger",
+    "level": "A2"
+  },
+  {
+    "de": "Handwerker",
+    "de_article": "der",
+    "de_plural": "die Handwerker",
+    "lv": "Håndværker",
+    "level": "A2"
+  },
+  {
+    "de": "hoffentlich",
+    "lv": "Forhåbentlig",
+    "level": "A2"
+  },
+  {
+    "de": "Kenntnisse",
+    "de_article": "die",
+    "lv": "Kundskaber",
+    "level": "A2"
+  },
+  {
+    "de": "komisch",
+    "lv": "Mærkelig",
+    "level": "A2"
+  },
+  {
+    "de": "kontrollieren",
+    "lv": "At kontrollere",
+    "level": "A2"
+  },
+  {
+    "de": "Konzert",
+    "de_article": "das",
+    "de_plural": "die Konzerte",
+    "lv": "Koncert",
+    "level": "A2"
+  },
+  {
+    "de": "Krankenpfleger",
+    "de_article": "der",
+    "de_plural": "die Krankenpfleger",
+    "lv": "Sygeplejerske",
+    "level": "A2"
+  },
+  {
+    "de": "Krimi",
+    "de_article": "der",
+    "de_plural": "die Krimis",
+    "lv": "Krimi",
+    "level": "A2"
+  },
+  {
+    "de": "Laptop",
+    "de_article": "der",
+    "de_plural": "die Laptops",
+    "lv": "Bærbar computer",
+    "level": "A2"
+  },
+  {
+    "de": "leidtun",
+    "lv": "At være ked af det",
+    "level": "A2"
+  },
+  {
+    "de": "Link",
+    "de_article": "der",
+    "de_plural": "die Links",
+    "lv": "Link",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburg",
+    "lv": "Luxembourg",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburger",
+    "de_article": "der",
+    "de_plural": "die Luxemburger",
+    "lv": "Luxembourger",
+    "level": "A2"
+  },
+  {
+    "de": "luxemburgisch",
+    "lv": "Luxembourgsk",
+    "level": "A2"
+  },
+  {
+    "de": "Mechaniker",
+    "de_article": "der",
+    "de_plural": "die Mechaniker",
+    "lv": "Mekaniker",
+    "level": "A2"
+  },
+  {
+    "de": "mittwochs",
+    "lv": "Om onsdagen",
+    "level": "A2"
+  },
+  {
+    "de": "montags",
+    "lv": "Om mandagen",
+    "level": "A2"
+  },
+  {
+    "de": "Motorroller",
+    "de_article": "der",
+    "de_plural": "die Motorroller",
+    "lv": "Scooter",
+    "level": "A2"
+  },
+  {
+    "de": "Name",
+    "de_article": "der",
+    "de_plural": "die Namen",
+    "lv": "Navn",
+    "level": "A2"
+  },
+  {
+    "de": "nebenan",
+    "lv": "Ved siden af",
+    "level": "A2"
+  },
+  {
+    "de": "Nudel",
+    "de_article": "die",
+    "de_plural": "die Nudeln",
+    "lv": "Nudel",
+    "level": "A2"
+  },
+  {
+    "de": "nächste",
+    "lv": "Næste",
+    "level": "A2"
+  },
+  {
+    "de": "online",
+    "lv": "Online",
+    "level": "A2"
+  },
+  {
+    "de": "planen",
+    "lv": "At planlægge",
+    "level": "A2"
+  },
+  {
+    "de": "Polizist",
+    "de_article": "der",
+    "de_plural": "die Polizisten",
+    "lv": "Politibetjent",
+    "level": "A2"
+  },
+  {
+    "de": "Poster",
+    "de_article": "das",
+    "de_plural": "die Poster",
+    "lv": "Plakat",
+    "level": "A2"
+  },
+  {
+    "de": "preiswert",
+    "lv": "Billig",
+    "level": "A2"
+  },
+  {
+    "de": "Produkt",
+    "de_article": "das",
+    "de_plural": "die Produkte",
+    "lv": "Produkt",
+    "level": "A2"
+  },
+  {
+    "de": "Projekt",
+    "de_article": "das",
+    "de_plural": "die Projekte",
+    "lv": "Projekt",
+    "level": "A2"
+  },
+  {
+    "de": "Quiz",
+    "de_article": "das",
+    "de_plural": "die Quiz",
+    "lv": "Quiz",
+    "level": "A2"
+  },
+  {
+    "de": "Radio",
+    "de_article": "das",
+    "de_plural": "die Radios",
+    "lv": "Radio",
+    "level": "A2"
+  },
+  {
+    "de": "raus",
+    "lv": "Ud",
+    "level": "A2"
+  },
+  {
+    "de": "Reinigung",
+    "de_article": "die",
+    "de_plural": "die Reinigungen",
+    "lv": "Renseri",
+    "level": "A2"
+  },
+  {
+    "de": "renovieren",
+    "lv": "At renovere",
+    "level": "A2"
+  },
+  {
+    "de": "Rezept",
+    "de_article": "das",
+    "de_plural": "die Rezepte",
+    "lv": "Opskrift",
+    "level": "A2"
+  },
+  {
+    "de": "romantisch",
+    "lv": "Romantisk",
+    "level": "A2"
+  },
+  {
+    "de": "Rundgang",
+    "de_article": "der",
+    "de_plural": "die Rundgänge",
+    "lv": "Rundvisning",
+    "level": "A2"
+  },
+  {
+    "de": "samstags",
+    "lv": "Om lørdagen",
+    "level": "A2"
+  },
+  {
+    "de": "Schlafzimmer",
+    "de_article": "das",
+    "de_plural": "die Schlafzimmer",
+    "lv": "Soveværelse",
+    "level": "A2"
+  },
+  {
+    "de": "Schweizer",
+    "de_article": "der",
+    "de_plural": "die Schweizer",
+    "lv": "Schweizer",
+    "level": "A2"
+  },
+  {
+    "de": "schweizerisch",
+    "lv": "Schweizisk",
+    "level": "A2"
+  },
+  {
+    "de": "sonntags",
+    "lv": "Om søndagen",
+    "level": "A2"
+  },
+  {
+    "de": "sportlich",
+    "lv": "Sportslig",
+    "level": "A2"
+  },
+  {
+    "de": "Sportplatz",
+    "de_article": "der",
+    "de_plural": "die Sportplätze",
+    "lv": "Sportsplads",
+    "level": "A2"
+  },
+  {
+    "de": "Stadtplan",
+    "de_article": "der",
+    "de_plural": "die Stadtpläne",
+    "lv": "Bykort",
+    "level": "A2"
+  },
+  {
+    "de": "Star",
+    "de_article": "der",
+    "de_plural": "die Stars",
+    "lv": "Stjerne",
+    "level": "A2"
+  },
+  {
+    "de": "Stockwerk",
+    "de_article": "das",
+    "de_plural": "die Stockwerke",
+    "lv": "Etage",
+    "level": "A2"
+  },
+  {
+    "de": "stressig",
+    "lv": "Stressende",
+    "level": "A2"
+  },
+  {
+    "de": "super",
+    "lv": "Super",
+    "level": "A2"
+  },
+  {
+    "de": "Supermarkt",
+    "de_article": "der",
+    "de_plural": "die Supermärkte",
+    "lv": "Supermarked",
+    "level": "A2"
+  },
+  {
+    "de": "Suppe",
+    "de_article": "die",
+    "de_plural": "die Suppen",
+    "lv": "Suppe",
+    "level": "A2"
+  },
+  {
+    "de": "surfen",
+    "lv": "At surfe",
+    "level": "A2"
+  },
+  {
+    "de": "sympathisch",
+    "lv": "Sympatisk",
+    "level": "A2"
+  },
+  {
+    "de": "Süßigkeiten",
+    "de_article": "die",
+    "lv": "Slik",
+    "level": "A2"
+  },
+  {
+    "de": "Tablet",
+    "de_article": "das",
+    "de_plural": "die Tablets",
+    "lv": "Tablet",
+    "level": "A2"
+  },
+  {
+    "de": "Taschengeld",
+    "de_article": "das",
+    "de_plural": "die Taschengelder",
+    "lv": "Lommepenge",
+    "level": "A2"
+  },
+  {
+    "de": "Team",
+    "de_article": "das",
+    "de_plural": "die Teams",
+    "lv": "Hold",
+    "level": "A2"
+  },
+  {
+    "de": "Techniker",
+    "de_article": "der",
+    "de_plural": "die Techniker",
+    "lv": "Tekniker",
+    "level": "A2"
+  },
+  {
+    "de": "Tipp",
+    "de_article": "der",
+    "de_plural": "die Tipps",
+    "lv": "Tip",
+    "level": "A2"
+  },
+  {
+    "de": "typisch",
+    "lv": "Typisk",
+    "level": "A2"
+  },
+  {
+    "de": "Umzug",
+    "de_article": "der",
+    "de_plural": "die Umzüge",
+    "lv": "Flytning",
+    "level": "A2"
+  },
+  {
+    "de": "Verspätung",
+    "de_article": "die",
+    "de_plural": "die Verspätungen",
+    "lv": "Forsinkelse",
+    "level": "A2"
+  },
+  {
+    "de": "viermal",
+    "lv": "Fire gange",
+    "level": "A2"
+  },
+  {
+    "de": "vorher",
+    "lv": "Før",
+    "level": "A2"
+  },
+  {
+    "de": "vorn",
+    "lv": "Foran",
+    "level": "A2"
+  },
+  {
+    "de": "wenigstens",
+    "lv": "I det mindste",
+    "level": "A2"
+  },
+  {
+    "de": "Winter",
+    "de_article": "der",
+    "de_plural": "die Winter",
+    "lv": "Vinter",
+    "level": "A2"
+  },
+  {
+    "de": "wirklich",
+    "lv": "Virkelig",
+    "level": "A2"
+  },
+  {
+    "de": "Witz",
+    "de_article": "der",
+    "de_plural": "die Witze",
+    "lv": "Vittighed",
+    "level": "A2"
+  },
+  {
+    "de": "witzig",
+    "lv": "Morsom",
+    "level": "A2"
+  },
+  {
+    "de": "Wohnzimmer",
+    "de_article": "das",
+    "de_plural": "die Wohnzimmer",
+    "lv": "Stue",
+    "level": "A2"
+  },
+  {
+    "de": "Wolke",
+    "de_article": "die",
+    "de_plural": "die Wolken",
+    "lv": "Sky",
+    "level": "A2"
+  },
+  {
+    "de": "Workshop",
+    "de_article": "der",
+    "de_plural": "die Workshops",
+    "lv": "Workshop",
+    "level": "A2"
+  },
+  {
+    "de": "Wunsch",
+    "de_article": "der",
+    "de_plural": "die Wünsche",
+    "lv": "Ønske",
+    "level": "A2"
+  },
+  {
+    "de": "Wurst",
+    "de_article": "die",
+    "de_plural": "die Würste",
+    "lv": "Pølse",
+    "level": "A2"
+  },
+  {
+    "de": "wünschen",
+    "lv": "At ønske",
+    "level": "A2"
+  },
+  {
+    "de": "Zahl",
+    "de_article": "die",
+    "de_plural": "die Zahlen",
+    "lv": "Tal",
+    "level": "A2"
+  },
+  {
+    "de": "Zahn",
+    "de_article": "der",
+    "de_plural": "die Zähne",
+    "lv": "Tand",
+    "level": "A2"
+  },
+  {
+    "de": "zeigen",
+    "lv": "At vise",
+    "level": "A2"
+  },
+  {
+    "de": "Zeitschrift",
+    "de_article": "die",
+    "de_plural": "die Zeitschriften",
+    "lv": "Tidsskrift",
+    "level": "A2"
+  },
+  {
+    "de": "Zelt",
+    "de_article": "das",
+    "de_plural": "die Zelte",
+    "lv": "Telt",
+    "level": "A2"
+  },
+  {
+    "de": "Zentrum",
+    "de_article": "das",
+    "de_plural": "die Zentren",
+    "lv": "Centrum",
+    "level": "A2"
+  },
+  {
+    "de": "Zettel",
+    "de_article": "der",
+    "de_plural": "die Zettel",
+    "lv": "Seddel",
+    "level": "A2"
+  },
+  {
+    "de": "Österreich",
+    "lv": "Østrig",
+    "level": "A2"
+  },
+  {
+    "de": "Österreicher",
+    "de_article": "der",
+    "de_plural": "die Österreicher",
+    "lv": "Østriger",
+    "level": "A2"
+  },
+  {
+    "de": "österreichisch",
+    "lv": "Østrigsk",
+    "level": "A2"
   }
 ];
 

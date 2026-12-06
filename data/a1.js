@@ -31263,7 +31263,7 @@ const A1_WORDS = [
     "de": "Finnin",
     "de_article": "die",
     "de_plural": "die Finninnen",
-    "lv": "soma",
+    "lv": "somiete",
     "level": "A1"
   },
   {

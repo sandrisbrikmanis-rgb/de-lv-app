@@ -81266,6 +81266,7 @@ const B1_WORDS = [
   },
   {
     "de": "Daten",
+    "de_article": "die",
     "lv": "dati",
     "level": "B1"
   },
@@ -81779,13 +81780,6 @@ const B1_WORDS = [
     "level": "B1"
   },
   {
-    "de": "Ketschup",
-    "de_article": "der",
-    "de_plural": "die Ketschups",
-    "lv": "kečups",
-    "level": "B1"
-  },
-  {
     "de": "Killer",
     "de_article": "der",
     "de_plural": "die Killer",
@@ -81999,6 +81993,7 @@ const B1_WORDS = [
   },
   {
     "de": "Medien",
+    "de_article": "die",
     "lv": "plašsaziņas līdzekļi",
     "level": "B1"
   },
@@ -82202,6 +82197,7 @@ const B1_WORDS = [
   },
   {
     "de": "Ostsee",
+    "de_article": "die",
     "lv": "Baltijas jūra",
     "level": "B1"
   },
@@ -82277,9 +82273,7 @@ const B1_WORDS = [
     "level": "B1"
   },
   {
-    "de": "Prost",
-    "de_article": "das",
-    "de_plural": "die Proste",
+    "de": "prost",
     "lv": "priekā!",
     "level": "B1"
   },
@@ -82366,6 +82360,8 @@ const B1_WORDS = [
   },
   {
     "de": "Reform",
+    "de_article": "die",
+    "de_plural": "die Reformen",
     "lv": "reforma",
     "level": "B1"
   },
@@ -82464,6 +82460,7 @@ const B1_WORDS = [
   },
   {
     "de": "Schweiz",
+    "de_article": "die",
     "lv": "Šveice",
     "level": "B1"
   },
@@ -82759,6 +82756,8 @@ const B1_WORDS = [
   },
   {
     "de": "Tierpark",
+    "de_article": "der",
+    "de_plural": "die Tierparks",
     "lv": "zooloģiskais dārzs",
     "level": "B1"
   },
@@ -82845,6 +82844,7 @@ const B1_WORDS = [
   },
   {
     "de": "Ukraine",
+    "de_article": "die",
     "lv": "Ukraina",
     "level": "B1"
   },
@@ -83193,6 +83193,8 @@ const B1_WORDS = [
   },
   {
     "de": "Wunder",
+    "de_article": "das",
+    "de_plural": "die Wunder",
     "lv": "brīnums",
     "level": "B1"
   },

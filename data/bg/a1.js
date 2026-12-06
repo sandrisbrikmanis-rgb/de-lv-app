@@ -31038,6 +31038,491 @@ const A1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abfliegen",
+    "lv": "излитам • излетя",
+    "level": "A1"
+  },
+  {
+    "de": "ankreuzen",
+    "lv": "отбелязвам с кръстче • отбележа с кръстче",
+    "level": "A1"
+  },
+  {
+    "de": "Ansage",
+    "de_article": "die",
+    "de_plural": "die Ansagen",
+    "lv": "съобщение",
+    "level": "A1"
+  },
+  {
+    "de": "Apartment",
+    "de_article": "das",
+    "de_plural": "die Apartments",
+    "lv": "апартамент",
+    "level": "A1"
+  },
+  {
+    "de": "Arbeitsplatz",
+    "de_article": "der",
+    "de_plural": "die Arbeitsplätze",
+    "lv": "работно място",
+    "level": "A1"
+  },
+  {
+    "de": "Ausflug",
+    "de_article": "der",
+    "de_plural": "die Ausflüge",
+    "lv": "екскурзия",
+    "level": "A1"
+  },
+  {
+    "de": "ausfüllen",
+    "lv": "попълвам • попълня",
+    "level": "A1"
+  },
+  {
+    "de": "Ausgang",
+    "de_article": "der",
+    "de_plural": "die Ausgänge",
+    "lv": "изход",
+    "level": "A1"
+  },
+  {
+    "de": "Auskunft",
+    "de_article": "die",
+    "de_plural": "die Auskünfte",
+    "lv": "справка",
+    "level": "A1"
+  },
+  {
+    "de": "Ausland",
+    "de_article": "das",
+    "lv": "чужбина",
+    "level": "A1"
+  },
+  {
+    "de": "Ausländer",
+    "de_article": "der",
+    "de_plural": "die Ausländer",
+    "lv": "чужденец",
+    "level": "A1"
+  },
+  {
+    "de": "ausmachen",
+    "lv": "изключвам • изключа",
+    "level": "A1"
+  },
+  {
+    "de": "Aussage",
+    "de_article": "die",
+    "de_plural": "die Aussagen",
+    "lv": "изказване",
+    "level": "A1"
+  },
+  {
+    "de": "aussehen",
+    "lv": "изглеждам",
+    "level": "A1"
+  },
+  {
+    "de": "Baby",
+    "de_article": "das",
+    "de_plural": "die Babys",
+    "lv": "бебе",
+    "level": "A1"
+  },
+  {
+    "de": "buchstabieren",
+    "lv": "казвам буква по буква • кажа буква по буква",
+    "level": "A1"
+  },
+  {
+    "de": "circa",
+    "lv": "около",
+    "level": "A1"
+  },
+  {
+    "de": "daneben",
+    "lv": "до него",
+    "level": "A1"
+  },
+  {
+    "de": "danke",
+    "lv": "благодаря",
+    "level": "A1"
+  },
+  {
+    "de": "Deutsche",
+    "de_article": "der",
+    "de_plural": "die Deutschen",
+    "lv": "германец",
+    "level": "A1"
+  },
+  {
+    "de": "Deutschland",
+    "lv": "Германия",
+    "level": "A1"
+  },
+  {
+    "de": "Disco",
+    "de_article": "die",
+    "de_plural": "die Discos",
+    "lv": "дискотека",
+    "level": "A1"
+  },
+  {
+    "de": "Doppelzimmer",
+    "de_article": "das",
+    "de_plural": "die Doppelzimmer",
+    "lv": "двойна стая",
+    "level": "A1"
+  },
+  {
+    "de": "Durchsage",
+    "de_article": "die",
+    "de_plural": "die Durchsagen",
+    "lv": "съобщение по високоговорителя",
+    "level": "A1"
+  },
+  {
+    "de": "duschen",
+    "lv": "взимам душ • взема душ",
+    "level": "A1"
+  },
+  {
+    "de": "Ehefrau",
+    "de_article": "die",
+    "de_plural": "die Ehefrauen",
+    "lv": "съпруга",
+    "level": "A1"
+  },
+  {
+    "de": "Ehemann",
+    "de_article": "der",
+    "de_plural": "die Ehemänner",
+    "lv": "съпруг",
+    "level": "A1"
+  },
+  {
+    "de": "einkaufen",
+    "lv": "пазарувам • напазарувам",
+    "level": "A1"
+  },
+  {
+    "de": "Einzelzimmer",
+    "de_article": "das",
+    "de_plural": "die Einzelzimmer",
+    "lv": "единична стая",
+    "level": "A1"
+  },
+  {
+    "de": "Entschuldigung",
+    "de_article": "die",
+    "de_plural": "die Entschuldigungen",
+    "lv": "извинение",
+    "level": "A1"
+  },
+  {
+    "de": "Erwachsene",
+    "de_article": "der",
+    "de_plural": "die Erwachsenen",
+    "lv": "възрастен",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrkarte",
+    "de_article": "die",
+    "de_plural": "die Fahrkarten",
+    "lv": "билет",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrrad",
+    "de_article": "das",
+    "de_plural": "die Fahrräder",
+    "lv": "велосипед",
+    "level": "A1"
+  },
+  {
+    "de": "Familienname",
+    "de_article": "der",
+    "de_plural": "die Familiennamen",
+    "lv": "фамилия",
+    "level": "A1"
+  },
+  {
+    "de": "Finne",
+    "de_article": "der",
+    "de_plural": "die Finnen",
+    "lv": "финландец",
+    "level": "A1"
+  },
+  {
+    "de": "Finnin",
+    "de_article": "die",
+    "de_plural": "die Finninnen",
+    "lv": "финландка",
+    "level": "A1"
+  },
+  {
+    "de": "Finnland",
+    "lv": "Финландия",
+    "level": "A1"
+  },
+  {
+    "de": "Freizeit",
+    "de_article": "die",
+    "de_plural": "die Freizeiten",
+    "lv": "свободно време",
+    "level": "A1"
+  },
+  {
+    "de": "Frühjahr",
+    "de_article": "das",
+    "de_plural": "die Frühjahre",
+    "lv": "пролет",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsjahr",
+    "de_article": "das",
+    "de_plural": "die Geburtsjahre",
+    "lv": "година на раждане",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsort",
+    "de_article": "der",
+    "de_plural": "die Geburtsorte",
+    "lv": "място на раждане",
+    "level": "A1"
+  },
+  {
+    "de": "geschlossen",
+    "lv": "затворено",
+    "level": "A1"
+  },
+  {
+    "de": "geöffnet",
+    "lv": "отворено",
+    "level": "A1"
+  },
+  {
+    "de": "hallo",
+    "lv": "здравей",
+    "level": "A1"
+  },
+  {
+    "de": "Hausaufgabe",
+    "de_article": "die",
+    "de_plural": "die Hausaufgaben",
+    "lv": "домашна работа",
+    "level": "A1"
+  },
+  {
+    "de": "Hausmann",
+    "de_article": "der",
+    "de_plural": "die Hausmänner",
+    "lv": "домакин",
+    "level": "A1"
+  },
+  {
+    "de": "Hobby",
+    "de_article": "das",
+    "de_plural": "die Hobbys",
+    "lv": "хоби",
+    "level": "A1"
+  },
+  {
+    "de": "kriegen",
+    "lv": "получавам • получа",
+    "level": "A1"
+  },
+  {
+    "de": "man",
+    "lv": "човек",
+    "level": "A1"
+  },
+  {
+    "de": "Mexikaner",
+    "de_article": "der",
+    "de_plural": "die Mexikaner",
+    "lv": "мексиканец",
+    "level": "A1"
+  },
+  {
+    "de": "Mexiko",
+    "lv": "Мексико",
+    "level": "A1"
+  },
+  {
+    "de": "minus",
+    "lv": "минус",
+    "level": "A1"
+  },
+  {
+    "de": "mitbringen",
+    "lv": "нося със себе си • донеса със себе си",
+    "level": "A1"
+  },
+  {
+    "de": "mitkommen",
+    "lv": "идвам с някого • дойда с някого",
+    "level": "A1"
+  },
+  {
+    "de": "möchten",
+    "lv": "искам",
+    "level": "A1"
+  },
+  {
+    "de": "Oma",
+    "de_article": "die",
+    "de_plural": "die Omas",
+    "lv": "баба",
+    "level": "A1"
+  },
+  {
+    "de": "Opa",
+    "de_article": "der",
+    "de_plural": "die Opas",
+    "lv": "дядо",
+    "level": "A1"
+  },
+  {
+    "de": "Papiere",
+    "de_article": "die",
+    "lv": "документи",
+    "level": "A1"
+  },
+  {
+    "de": "plus",
+    "lv": "плюс",
+    "level": "A1"
+  },
+  {
+    "de": "Praktikum",
+    "de_article": "das",
+    "de_plural": "die Praktika",
+    "lv": "стаж",
+    "level": "A1"
+  },
+  {
+    "de": "Praxis",
+    "de_article": "die",
+    "de_plural": "die Praxen",
+    "lv": "лекарски кабинет",
+    "level": "A1"
+  },
+  {
+    "de": "später",
+    "lv": "по-късно",
+    "level": "A1"
+  },
+  {
+    "de": "Studium",
+    "de_article": "das",
+    "de_plural": "die Studien",
+    "lv": "следване",
+    "level": "A1"
+  },
+  {
+    "de": "Test",
+    "de_article": "der",
+    "de_plural": "die Tests",
+    "lv": "тест",
+    "level": "A1"
+  },
+  {
+    "de": "tschüss",
+    "lv": "чао",
+    "level": "A1"
+  },
+  {
+    "de": "Türke",
+    "de_article": "der",
+    "de_plural": "die Türken",
+    "lv": "турчин",
+    "level": "A1"
+  },
+  {
+    "de": "Verkäufer",
+    "de_article": "der",
+    "de_plural": "die Verkäufer",
+    "lv": "продавач",
+    "level": "A1"
+  },
+  {
+    "de": "Vermieter",
+    "de_article": "der",
+    "de_plural": "die Vermieter",
+    "lv": "хазяин",
+    "level": "A1"
+  },
+  {
+    "de": "wir",
+    "lv": "ние",
+    "level": "A1"
+  },
+  {
+    "de": "Woche",
+    "de_article": "die",
+    "de_plural": "die Wochen",
+    "lv": "седмица",
+    "level": "A1"
+  },
+  {
+    "de": "woher",
+    "lv": "откъде",
+    "level": "A1"
+  },
+  {
+    "de": "wohin",
+    "lv": "накъде",
+    "level": "A1"
+  },
+  {
+    "de": "wohnen",
+    "lv": "живея",
+    "level": "A1"
+  },
+  {
+    "de": "Wohnung",
+    "de_article": "die",
+    "de_plural": "die Wohnungen",
+    "lv": "жилище",
+    "level": "A1"
+  },
+  {
+    "de": "Wort",
+    "de_article": "das",
+    "de_plural": "die Wörter",
+    "lv": "дума",
+    "level": "A1"
+  },
+  {
+    "de": "wunderbar",
+    "lv": "прекрасен",
+    "level": "A1"
+  },
+  {
+    "de": "zahlen",
+    "lv": "плащам • платя",
+    "level": "A1"
+  },
+  {
+    "de": "Zeitung",
+    "de_article": "die",
+    "de_plural": "die Zeitungen",
+    "lv": "вестник",
+    "level": "A1"
+  },
+  {
+    "de": "überweisen",
+    "lv": "превеждам • преведа",
+    "level": "A1"
   }
 ];
 

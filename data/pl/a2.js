@@ -51045,6 +51045,768 @@ const A2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "Ahnung",
+    "de_article": "die",
+    "de_plural": "die Ahnungen",
+    "lv": "przeczucie",
+    "level": "A2"
+  },
+  {
+    "de": "als",
+    "lv": "jako",
+    "level": "A2"
+  },
+  {
+    "de": "Ampel",
+    "de_article": "die",
+    "de_plural": "die Ampeln",
+    "lv": "sygnalizacja świetlna",
+    "level": "A2"
+  },
+  {
+    "de": "Arbeitstag",
+    "de_article": "der",
+    "de_plural": "die Arbeitstage",
+    "lv": "dzień roboczy",
+    "level": "A2"
+  },
+  {
+    "de": "aufregend",
+    "lv": "ekscytujący",
+    "level": "A2"
+  },
+  {
+    "de": "Ausbildung",
+    "de_article": "die",
+    "de_plural": "die Ausbildungen",
+    "lv": "wykształcenie",
+    "level": "A2"
+  },
+  {
+    "de": "ausgeben",
+    "lv": "wydawać",
+    "level": "A2"
+  },
+  {
+    "de": "ausgehen",
+    "lv": "wychodzić",
+    "level": "A2"
+  },
+  {
+    "de": "auspacken",
+    "lv": "rozpakowywać",
+    "level": "A2"
+  },
+  {
+    "de": "ausruhen",
+    "lv": "odpoczywać",
+    "level": "A2"
+  },
+  {
+    "de": "Auszubildende",
+    "de_article": "der",
+    "de_plural": "die Auszubildenden",
+    "lv": "praktykant",
+    "level": "A2"
+  },
+  {
+    "de": "außer",
+    "lv": "oprócz",
+    "level": "A2"
+  },
+  {
+    "de": "Babysitter",
+    "de_article": "der",
+    "de_plural": "die Babysitter",
+    "lv": "opiekunka do dziecka",
+    "level": "A2"
+  },
+  {
+    "de": "basteln",
+    "lv": "majsterkować",
+    "level": "A2"
+  },
+  {
+    "de": "Baustelle",
+    "de_article": "die",
+    "de_plural": "die Baustellen",
+    "lv": "plac budowy",
+    "level": "A2"
+  },
+  {
+    "de": "beantworten",
+    "lv": "odpowiadać",
+    "level": "A2"
+  },
+  {
+    "de": "beenden",
+    "lv": "kończyć",
+    "level": "A2"
+  },
+  {
+    "de": "Blog",
+    "de_article": "das",
+    "de_plural": "die Blogs",
+    "lv": "blog",
+    "level": "A2"
+  },
+  {
+    "de": "blöd",
+    "lv": "głupi",
+    "level": "A2"
+  },
+  {
+    "de": "buchen",
+    "lv": "rezerwować",
+    "level": "A2"
+  },
+  {
+    "de": "chatten",
+    "lv": "czatować",
+    "level": "A2"
+  },
+  {
+    "de": "Club",
+    "de_article": "der",
+    "de_plural": "die Clubs",
+    "lv": "klub",
+    "level": "A2"
+  },
+  {
+    "de": "dienstags",
+    "lv": "we wtorki",
+    "level": "A2"
+  },
+  {
+    "de": "diskutieren",
+    "lv": "dyskutować",
+    "level": "A2"
+  },
+  {
+    "de": "donnerstags",
+    "lv": "w czwartki",
+    "level": "A2"
+  },
+  {
+    "de": "Ehepartner",
+    "de_article": "der",
+    "de_plural": "die Ehepartner",
+    "lv": "małżonek",
+    "level": "A2"
+  },
+  {
+    "de": "Ermäßigung",
+    "de_article": "die",
+    "de_plural": "die Ermäßigungen",
+    "lv": "zniżka",
+    "level": "A2"
+  },
+  {
+    "de": "Europa",
+    "lv": "Europa",
+    "level": "A2"
+  },
+  {
+    "de": "Fahrplan",
+    "de_article": "der",
+    "de_plural": "die Fahrpläne",
+    "lv": "rozkład jazdy",
+    "level": "A2"
+  },
+  {
+    "de": "fantastisch",
+    "lv": "fantastyczny",
+    "level": "A2"
+  },
+  {
+    "de": "Festival",
+    "de_article": "das",
+    "de_plural": "die Festivals",
+    "lv": "festiwal",
+    "level": "A2"
+  },
+  {
+    "de": "Fotoapparat",
+    "de_article": "der",
+    "de_plural": "die Fotoapparate",
+    "lv": "aparat fotograficzny",
+    "level": "A2"
+  },
+  {
+    "de": "fotografieren",
+    "lv": "fotografować",
+    "level": "A2"
+  },
+  {
+    "de": "freitags",
+    "lv": "w piątki",
+    "level": "A2"
+  },
+  {
+    "de": "Fundsachen",
+    "de_article": "die",
+    "lv": "rzeczy znalezione",
+    "level": "A2"
+  },
+  {
+    "de": "Gabel",
+    "de_article": "die",
+    "de_plural": "die Gabeln",
+    "lv": "widelec",
+    "level": "A2"
+  },
+  {
+    "de": "Geldbörse",
+    "de_article": "die",
+    "de_plural": "die Geldbörsen",
+    "lv": "portmonetka",
+    "level": "A2"
+  },
+  {
+    "de": "Grippe",
+    "de_article": "die",
+    "de_plural": "die Grippen",
+    "lv": "grypa",
+    "level": "A2"
+  },
+  {
+    "de": "Hamburger",
+    "de_article": "der",
+    "de_plural": "die Hamburger",
+    "lv": "hamburger",
+    "level": "A2"
+  },
+  {
+    "de": "Handwerker",
+    "de_article": "der",
+    "de_plural": "die Handwerker",
+    "lv": "rzemieślnik",
+    "level": "A2"
+  },
+  {
+    "de": "hoffentlich",
+    "lv": "mam nadzieję",
+    "level": "A2"
+  },
+  {
+    "de": "Kenntnisse",
+    "de_article": "die",
+    "lv": "wiedza",
+    "level": "A2"
+  },
+  {
+    "de": "komisch",
+    "lv": "dziwny",
+    "level": "A2"
+  },
+  {
+    "de": "kontrollieren",
+    "lv": "kontrolować",
+    "level": "A2"
+  },
+  {
+    "de": "Konzert",
+    "de_article": "das",
+    "de_plural": "die Konzerte",
+    "lv": "koncert",
+    "level": "A2"
+  },
+  {
+    "de": "Krankenpfleger",
+    "de_article": "der",
+    "de_plural": "die Krankenpfleger",
+    "lv": "pielęgniarz",
+    "level": "A2"
+  },
+  {
+    "de": "Krimi",
+    "de_article": "der",
+    "de_plural": "die Krimis",
+    "lv": "kryminał",
+    "level": "A2"
+  },
+  {
+    "de": "Laptop",
+    "de_article": "der",
+    "de_plural": "die Laptops",
+    "lv": "laptop",
+    "level": "A2"
+  },
+  {
+    "de": "leidtun",
+    "lv": "być przykro",
+    "level": "A2"
+  },
+  {
+    "de": "Link",
+    "de_article": "der",
+    "de_plural": "die Links",
+    "lv": "link",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburg",
+    "lv": "Luksemburg",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburger",
+    "de_article": "der",
+    "de_plural": "die Luxemburger",
+    "lv": "Luksemburczyk",
+    "level": "A2"
+  },
+  {
+    "de": "luxemburgisch",
+    "lv": "luksemburski",
+    "level": "A2"
+  },
+  {
+    "de": "Mechaniker",
+    "de_article": "der",
+    "de_plural": "die Mechaniker",
+    "lv": "mechanik",
+    "level": "A2"
+  },
+  {
+    "de": "mittwochs",
+    "lv": "w środy",
+    "level": "A2"
+  },
+  {
+    "de": "montags",
+    "lv": "w poniedziałki",
+    "level": "A2"
+  },
+  {
+    "de": "Motorroller",
+    "de_article": "der",
+    "de_plural": "die Motorroller",
+    "lv": "skuter",
+    "level": "A2"
+  },
+  {
+    "de": "Name",
+    "de_article": "der",
+    "de_plural": "die Namen",
+    "lv": "imię",
+    "level": "A2"
+  },
+  {
+    "de": "nebenan",
+    "lv": "obok",
+    "level": "A2"
+  },
+  {
+    "de": "Nudel",
+    "de_article": "die",
+    "de_plural": "die Nudeln",
+    "lv": "makaron",
+    "level": "A2"
+  },
+  {
+    "de": "nächste",
+    "lv": "następny",
+    "level": "A2"
+  },
+  {
+    "de": "online",
+    "lv": "online",
+    "level": "A2"
+  },
+  {
+    "de": "planen",
+    "lv": "planować",
+    "level": "A2"
+  },
+  {
+    "de": "Polizist",
+    "de_article": "der",
+    "de_plural": "die Polizisten",
+    "lv": "policjant",
+    "level": "A2"
+  },
+  {
+    "de": "Poster",
+    "de_article": "das",
+    "de_plural": "die Poster",
+    "lv": "plakat",
+    "level": "A2"
+  },
+  {
+    "de": "preiswert",
+    "lv": "korzystny",
+    "level": "A2"
+  },
+  {
+    "de": "Produkt",
+    "de_article": "das",
+    "de_plural": "die Produkte",
+    "lv": "produkt",
+    "level": "A2"
+  },
+  {
+    "de": "Projekt",
+    "de_article": "das",
+    "de_plural": "die Projekte",
+    "lv": "projekt",
+    "level": "A2"
+  },
+  {
+    "de": "Quiz",
+    "de_article": "das",
+    "de_plural": "die Quiz",
+    "lv": "quiz",
+    "level": "A2"
+  },
+  {
+    "de": "Radio",
+    "de_article": "das",
+    "de_plural": "die Radios",
+    "lv": "radio",
+    "level": "A2"
+  },
+  {
+    "de": "raus",
+    "lv": "na zewnątrz",
+    "level": "A2"
+  },
+  {
+    "de": "Reinigung",
+    "de_article": "die",
+    "de_plural": "die Reinigungen",
+    "lv": "pralnia chemiczna",
+    "level": "A2"
+  },
+  {
+    "de": "renovieren",
+    "lv": "remontować",
+    "level": "A2"
+  },
+  {
+    "de": "Rezept",
+    "de_article": "das",
+    "de_plural": "die Rezepte",
+    "lv": "przepis",
+    "level": "A2"
+  },
+  {
+    "de": "romantisch",
+    "lv": "romantyczny",
+    "level": "A2"
+  },
+  {
+    "de": "Rundgang",
+    "de_article": "der",
+    "de_plural": "die Rundgänge",
+    "lv": "zwiedzanie",
+    "level": "A2"
+  },
+  {
+    "de": "samstags",
+    "lv": "w soboty",
+    "level": "A2"
+  },
+  {
+    "de": "Schlafzimmer",
+    "de_article": "das",
+    "de_plural": "die Schlafzimmer",
+    "lv": "sypialnia",
+    "level": "A2"
+  },
+  {
+    "de": "Schweizer",
+    "de_article": "der",
+    "de_plural": "die Schweizer",
+    "lv": "Szwajcar",
+    "level": "A2"
+  },
+  {
+    "de": "schweizerisch",
+    "lv": "szwajcarski",
+    "level": "A2"
+  },
+  {
+    "de": "sonntags",
+    "lv": "w niedziele",
+    "level": "A2"
+  },
+  {
+    "de": "sportlich",
+    "lv": "wysportowany",
+    "level": "A2"
+  },
+  {
+    "de": "Sportplatz",
+    "de_article": "der",
+    "de_plural": "die Sportplätze",
+    "lv": "boisko",
+    "level": "A2"
+  },
+  {
+    "de": "Stadtplan",
+    "de_article": "der",
+    "de_plural": "die Stadtpläne",
+    "lv": "plan miasta",
+    "level": "A2"
+  },
+  {
+    "de": "Star",
+    "de_article": "der",
+    "de_plural": "die Stars",
+    "lv": "gwiazda",
+    "level": "A2"
+  },
+  {
+    "de": "Stockwerk",
+    "de_article": "das",
+    "de_plural": "die Stockwerke",
+    "lv": "piętro",
+    "level": "A2"
+  },
+  {
+    "de": "stressig",
+    "lv": "stresujący",
+    "level": "A2"
+  },
+  {
+    "de": "super",
+    "lv": "super",
+    "level": "A2"
+  },
+  {
+    "de": "Supermarkt",
+    "de_article": "der",
+    "de_plural": "die Supermärkte",
+    "lv": "supermarket",
+    "level": "A2"
+  },
+  {
+    "de": "Suppe",
+    "de_article": "die",
+    "de_plural": "die Suppen",
+    "lv": "zupa",
+    "level": "A2"
+  },
+  {
+    "de": "surfen",
+    "lv": "surfować",
+    "level": "A2"
+  },
+  {
+    "de": "sympathisch",
+    "lv": "sympatyczny",
+    "level": "A2"
+  },
+  {
+    "de": "Süßigkeiten",
+    "de_article": "die",
+    "lv": "słodycze",
+    "level": "A2"
+  },
+  {
+    "de": "Tablet",
+    "de_article": "das",
+    "de_plural": "die Tablets",
+    "lv": "tablet",
+    "level": "A2"
+  },
+  {
+    "de": "Taschengeld",
+    "de_article": "das",
+    "de_plural": "die Taschengelder",
+    "lv": "kieszonkowe",
+    "level": "A2"
+  },
+  {
+    "de": "Team",
+    "de_article": "das",
+    "de_plural": "die Teams",
+    "lv": "zespół",
+    "level": "A2"
+  },
+  {
+    "de": "Techniker",
+    "de_article": "der",
+    "de_plural": "die Techniker",
+    "lv": "technik",
+    "level": "A2"
+  },
+  {
+    "de": "Tipp",
+    "de_article": "der",
+    "de_plural": "die Tipps",
+    "lv": "wskazówka",
+    "level": "A2"
+  },
+  {
+    "de": "typisch",
+    "lv": "typowy",
+    "level": "A2"
+  },
+  {
+    "de": "Umzug",
+    "de_article": "der",
+    "de_plural": "die Umzüge",
+    "lv": "przeprowadzka",
+    "level": "A2"
+  },
+  {
+    "de": "Verspätung",
+    "de_article": "die",
+    "de_plural": "die Verspätungen",
+    "lv": "opóźnienie",
+    "level": "A2"
+  },
+  {
+    "de": "viermal",
+    "lv": "cztery razy",
+    "level": "A2"
+  },
+  {
+    "de": "vorher",
+    "lv": "wcześniej",
+    "level": "A2"
+  },
+  {
+    "de": "vorn",
+    "lv": "z przodu",
+    "level": "A2"
+  },
+  {
+    "de": "wenigstens",
+    "lv": "przynajmniej",
+    "level": "A2"
+  },
+  {
+    "de": "Winter",
+    "de_article": "der",
+    "de_plural": "die Winter",
+    "lv": "zima",
+    "level": "A2"
+  },
+  {
+    "de": "wirklich",
+    "lv": "naprawdę",
+    "level": "A2"
+  },
+  {
+    "de": "Witz",
+    "de_article": "der",
+    "de_plural": "die Witze",
+    "lv": "dowcip",
+    "level": "A2"
+  },
+  {
+    "de": "witzig",
+    "lv": "dowcipny",
+    "level": "A2"
+  },
+  {
+    "de": "Wohnzimmer",
+    "de_article": "das",
+    "de_plural": "die Wohnzimmer",
+    "lv": "salon",
+    "level": "A2"
+  },
+  {
+    "de": "Wolke",
+    "de_article": "die",
+    "de_plural": "die Wolken",
+    "lv": "chmura",
+    "level": "A2"
+  },
+  {
+    "de": "Workshop",
+    "de_article": "der",
+    "de_plural": "die Workshops",
+    "lv": "warsztaty",
+    "level": "A2"
+  },
+  {
+    "de": "Wunsch",
+    "de_article": "der",
+    "de_plural": "die Wünsche",
+    "lv": "życzenie",
+    "level": "A2"
+  },
+  {
+    "de": "Wurst",
+    "de_article": "die",
+    "de_plural": "die Würste",
+    "lv": "kiełbasa",
+    "level": "A2"
+  },
+  {
+    "de": "wünschen",
+    "lv": "życzyć",
+    "level": "A2"
+  },
+  {
+    "de": "Zahl",
+    "de_article": "die",
+    "de_plural": "die Zahlen",
+    "lv": "liczba",
+    "level": "A2"
+  },
+  {
+    "de": "Zahn",
+    "de_article": "der",
+    "de_plural": "die Zähne",
+    "lv": "ząb",
+    "level": "A2"
+  },
+  {
+    "de": "zeigen",
+    "lv": "pokazywać",
+    "level": "A2"
+  },
+  {
+    "de": "Zeitschrift",
+    "de_article": "die",
+    "de_plural": "die Zeitschriften",
+    "lv": "czasopismo",
+    "level": "A2"
+  },
+  {
+    "de": "Zelt",
+    "de_article": "das",
+    "de_plural": "die Zelte",
+    "lv": "namiot",
+    "level": "A2"
+  },
+  {
+    "de": "Zentrum",
+    "de_article": "das",
+    "de_plural": "die Zentren",
+    "lv": "centrum",
+    "level": "A2"
+  },
+  {
+    "de": "Zettel",
+    "de_article": "der",
+    "de_plural": "die Zettel",
+    "lv": "karteczka",
+    "level": "A2"
+  },
+  {
+    "de": "Österreich",
+    "lv": "Austria",
+    "level": "A2"
+  },
+  {
+    "de": "Österreicher",
+    "de_article": "der",
+    "de_plural": "die Österreicher",
+    "lv": "Austriak",
+    "level": "A2"
+  },
+  {
+    "de": "österreichisch",
+    "lv": "austriacki",
+    "level": "A2"
   }
 ];
 

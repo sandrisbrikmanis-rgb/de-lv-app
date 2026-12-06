@@ -51032,6 +51032,768 @@ const A2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "Ahnung",
+    "de_article": "die",
+    "de_plural": "die Ahnungen",
+    "lv": "προαίσθημα",
+    "level": "A2"
+  },
+  {
+    "de": "als",
+    "lv": "ως",
+    "level": "A2"
+  },
+  {
+    "de": "Ampel",
+    "de_article": "die",
+    "de_plural": "die Ampeln",
+    "lv": "φανάρι",
+    "level": "A2"
+  },
+  {
+    "de": "Arbeitstag",
+    "de_article": "der",
+    "de_plural": "die Arbeitstage",
+    "lv": "εργάσιμη μέρα",
+    "level": "A2"
+  },
+  {
+    "de": "aufregend",
+    "lv": "συναρπαστικός",
+    "level": "A2"
+  },
+  {
+    "de": "Ausbildung",
+    "de_article": "die",
+    "de_plural": "die Ausbildungen",
+    "lv": "εκπαίδευση",
+    "level": "A2"
+  },
+  {
+    "de": "ausgeben",
+    "lv": "ξοδεύω",
+    "level": "A2"
+  },
+  {
+    "de": "ausgehen",
+    "lv": "βγαίνω",
+    "level": "A2"
+  },
+  {
+    "de": "auspacken",
+    "lv": "ξεπακετάρω",
+    "level": "A2"
+  },
+  {
+    "de": "ausruhen",
+    "lv": "ξεκουράζομαι",
+    "level": "A2"
+  },
+  {
+    "de": "Auszubildende",
+    "de_article": "der",
+    "de_plural": "die Auszubildenden",
+    "lv": "μαθητευόμενος",
+    "level": "A2"
+  },
+  {
+    "de": "außer",
+    "lv": "εκτός από",
+    "level": "A2"
+  },
+  {
+    "de": "Babysitter",
+    "de_article": "der",
+    "de_plural": "die Babysitter",
+    "lv": "μπέιμπι σίτερ",
+    "level": "A2"
+  },
+  {
+    "de": "basteln",
+    "lv": "κάνω χειροτεχνίες",
+    "level": "A2"
+  },
+  {
+    "de": "Baustelle",
+    "de_article": "die",
+    "de_plural": "die Baustellen",
+    "lv": "εργοτάξιο",
+    "level": "A2"
+  },
+  {
+    "de": "beantworten",
+    "lv": "απαντώ σε",
+    "level": "A2"
+  },
+  {
+    "de": "beenden",
+    "lv": "τελειώνω",
+    "level": "A2"
+  },
+  {
+    "de": "Blog",
+    "de_article": "das",
+    "de_plural": "die Blogs",
+    "lv": "ιστολόγιο",
+    "level": "A2"
+  },
+  {
+    "de": "blöd",
+    "lv": "ανόητος",
+    "level": "A2"
+  },
+  {
+    "de": "buchen",
+    "lv": "κλείνω",
+    "level": "A2"
+  },
+  {
+    "de": "chatten",
+    "lv": "συνομιλώ διαδικτυακά",
+    "level": "A2"
+  },
+  {
+    "de": "Club",
+    "de_article": "der",
+    "de_plural": "die Clubs",
+    "lv": "λέσχη",
+    "level": "A2"
+  },
+  {
+    "de": "dienstags",
+    "lv": "κάθε Τρίτη",
+    "level": "A2"
+  },
+  {
+    "de": "diskutieren",
+    "lv": "συζητώ",
+    "level": "A2"
+  },
+  {
+    "de": "donnerstags",
+    "lv": "κάθε Πέμπτη",
+    "level": "A2"
+  },
+  {
+    "de": "Ehepartner",
+    "de_article": "der",
+    "de_plural": "die Ehepartner",
+    "lv": "σύζυγος",
+    "level": "A2"
+  },
+  {
+    "de": "Ermäßigung",
+    "de_article": "die",
+    "de_plural": "die Ermäßigungen",
+    "lv": "έκπτωση",
+    "level": "A2"
+  },
+  {
+    "de": "Europa",
+    "lv": "Ευρώπη",
+    "level": "A2"
+  },
+  {
+    "de": "Fahrplan",
+    "de_article": "der",
+    "de_plural": "die Fahrpläne",
+    "lv": "δρομολόγια",
+    "level": "A2"
+  },
+  {
+    "de": "fantastisch",
+    "lv": "φανταστικός",
+    "level": "A2"
+  },
+  {
+    "de": "Festival",
+    "de_article": "das",
+    "de_plural": "die Festivals",
+    "lv": "φεστιβάλ",
+    "level": "A2"
+  },
+  {
+    "de": "Fotoapparat",
+    "de_article": "der",
+    "de_plural": "die Fotoapparate",
+    "lv": "φωτογραφική μηχανή",
+    "level": "A2"
+  },
+  {
+    "de": "fotografieren",
+    "lv": "φωτογραφίζω",
+    "level": "A2"
+  },
+  {
+    "de": "freitags",
+    "lv": "κάθε Παρασκευή",
+    "level": "A2"
+  },
+  {
+    "de": "Fundsachen",
+    "de_article": "die",
+    "lv": "απολεσθέντα αντικείμενα",
+    "level": "A2"
+  },
+  {
+    "de": "Gabel",
+    "de_article": "die",
+    "de_plural": "die Gabeln",
+    "lv": "πιρούνι",
+    "level": "A2"
+  },
+  {
+    "de": "Geldbörse",
+    "de_article": "die",
+    "de_plural": "die Geldbörsen",
+    "lv": "πορτοφόλι",
+    "level": "A2"
+  },
+  {
+    "de": "Grippe",
+    "de_article": "die",
+    "de_plural": "die Grippen",
+    "lv": "γρίπη",
+    "level": "A2"
+  },
+  {
+    "de": "Hamburger",
+    "de_article": "der",
+    "de_plural": "die Hamburger",
+    "lv": "χάμπουργκερ",
+    "level": "A2"
+  },
+  {
+    "de": "Handwerker",
+    "de_article": "der",
+    "de_plural": "die Handwerker",
+    "lv": "τεχνίτης",
+    "level": "A2"
+  },
+  {
+    "de": "hoffentlich",
+    "lv": "ελπίζω",
+    "level": "A2"
+  },
+  {
+    "de": "Kenntnisse",
+    "de_article": "die",
+    "lv": "γνώσεις",
+    "level": "A2"
+  },
+  {
+    "de": "komisch",
+    "lv": "παράξενος",
+    "level": "A2"
+  },
+  {
+    "de": "kontrollieren",
+    "lv": "ελέγχω",
+    "level": "A2"
+  },
+  {
+    "de": "Konzert",
+    "de_article": "das",
+    "de_plural": "die Konzerte",
+    "lv": "συναυλία",
+    "level": "A2"
+  },
+  {
+    "de": "Krankenpfleger",
+    "de_article": "der",
+    "de_plural": "die Krankenpfleger",
+    "lv": "νοσηλευτής",
+    "level": "A2"
+  },
+  {
+    "de": "Krimi",
+    "de_article": "der",
+    "de_plural": "die Krimis",
+    "lv": "αστυνομική ταινία",
+    "level": "A2"
+  },
+  {
+    "de": "Laptop",
+    "de_article": "der",
+    "de_plural": "die Laptops",
+    "lv": "φορητός υπολογιστής",
+    "level": "A2"
+  },
+  {
+    "de": "leidtun",
+    "lv": "λυπάμαι",
+    "level": "A2"
+  },
+  {
+    "de": "Link",
+    "de_article": "der",
+    "de_plural": "die Links",
+    "lv": "σύνδεσμος",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburg",
+    "lv": "Λουξεμβούργο",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburger",
+    "de_article": "der",
+    "de_plural": "die Luxemburger",
+    "lv": "Λουξεμβούργιος",
+    "level": "A2"
+  },
+  {
+    "de": "luxemburgisch",
+    "lv": "λουξεμβουργιανός",
+    "level": "A2"
+  },
+  {
+    "de": "Mechaniker",
+    "de_article": "der",
+    "de_plural": "die Mechaniker",
+    "lv": "μηχανικός αυτοκινήτων",
+    "level": "A2"
+  },
+  {
+    "de": "mittwochs",
+    "lv": "κάθε Τετάρτη",
+    "level": "A2"
+  },
+  {
+    "de": "montags",
+    "lv": "κάθε Δευτέρα",
+    "level": "A2"
+  },
+  {
+    "de": "Motorroller",
+    "de_article": "der",
+    "de_plural": "die Motorroller",
+    "lv": "σκούτερ",
+    "level": "A2"
+  },
+  {
+    "de": "Name",
+    "de_article": "der",
+    "de_plural": "die Namen",
+    "lv": "όνομα",
+    "level": "A2"
+  },
+  {
+    "de": "nebenan",
+    "lv": "δίπλα",
+    "level": "A2"
+  },
+  {
+    "de": "Nudel",
+    "de_article": "die",
+    "de_plural": "die Nudeln",
+    "lv": "ζυμαρικό",
+    "level": "A2"
+  },
+  {
+    "de": "nächste",
+    "lv": "επόμενος",
+    "level": "A2"
+  },
+  {
+    "de": "online",
+    "lv": "διαδικτυακά",
+    "level": "A2"
+  },
+  {
+    "de": "planen",
+    "lv": "σχεδιάζω",
+    "level": "A2"
+  },
+  {
+    "de": "Polizist",
+    "de_article": "der",
+    "de_plural": "die Polizisten",
+    "lv": "αστυνομικός",
+    "level": "A2"
+  },
+  {
+    "de": "Poster",
+    "de_article": "das",
+    "de_plural": "die Poster",
+    "lv": "αφίσα",
+    "level": "A2"
+  },
+  {
+    "de": "preiswert",
+    "lv": "οικονομικός",
+    "level": "A2"
+  },
+  {
+    "de": "Produkt",
+    "de_article": "das",
+    "de_plural": "die Produkte",
+    "lv": "προϊόν",
+    "level": "A2"
+  },
+  {
+    "de": "Projekt",
+    "de_article": "das",
+    "de_plural": "die Projekte",
+    "lv": "έργο",
+    "level": "A2"
+  },
+  {
+    "de": "Quiz",
+    "de_article": "das",
+    "de_plural": "die Quiz",
+    "lv": "κουίζ",
+    "level": "A2"
+  },
+  {
+    "de": "Radio",
+    "de_article": "das",
+    "de_plural": "die Radios",
+    "lv": "ραδιόφωνο",
+    "level": "A2"
+  },
+  {
+    "de": "raus",
+    "lv": "έξω",
+    "level": "A2"
+  },
+  {
+    "de": "Reinigung",
+    "de_article": "die",
+    "de_plural": "die Reinigungen",
+    "lv": "καθαριστήριο",
+    "level": "A2"
+  },
+  {
+    "de": "renovieren",
+    "lv": "ανακαινίζω",
+    "level": "A2"
+  },
+  {
+    "de": "Rezept",
+    "de_article": "das",
+    "de_plural": "die Rezepte",
+    "lv": "συνταγή",
+    "level": "A2"
+  },
+  {
+    "de": "romantisch",
+    "lv": "ρομαντικός",
+    "level": "A2"
+  },
+  {
+    "de": "Rundgang",
+    "de_article": "der",
+    "de_plural": "die Rundgänge",
+    "lv": "περιήγηση",
+    "level": "A2"
+  },
+  {
+    "de": "samstags",
+    "lv": "κάθε Σάββατο",
+    "level": "A2"
+  },
+  {
+    "de": "Schlafzimmer",
+    "de_article": "das",
+    "de_plural": "die Schlafzimmer",
+    "lv": "υπνοδωμάτιο",
+    "level": "A2"
+  },
+  {
+    "de": "Schweizer",
+    "de_article": "der",
+    "de_plural": "die Schweizer",
+    "lv": "Ελβετός",
+    "level": "A2"
+  },
+  {
+    "de": "schweizerisch",
+    "lv": "ελβετικός",
+    "level": "A2"
+  },
+  {
+    "de": "sonntags",
+    "lv": "κάθε Κυριακή",
+    "level": "A2"
+  },
+  {
+    "de": "sportlich",
+    "lv": "αθλητικός",
+    "level": "A2"
+  },
+  {
+    "de": "Sportplatz",
+    "de_article": "der",
+    "de_plural": "die Sportplätze",
+    "lv": "γήπεδο",
+    "level": "A2"
+  },
+  {
+    "de": "Stadtplan",
+    "de_article": "der",
+    "de_plural": "die Stadtpläne",
+    "lv": "χάρτης της πόλης",
+    "level": "A2"
+  },
+  {
+    "de": "Star",
+    "de_article": "der",
+    "de_plural": "die Stars",
+    "lv": "σταρ",
+    "level": "A2"
+  },
+  {
+    "de": "Stockwerk",
+    "de_article": "das",
+    "de_plural": "die Stockwerke",
+    "lv": "όροφος",
+    "level": "A2"
+  },
+  {
+    "de": "stressig",
+    "lv": "αγχωτικός",
+    "level": "A2"
+  },
+  {
+    "de": "super",
+    "lv": "τέλειος",
+    "level": "A2"
+  },
+  {
+    "de": "Supermarkt",
+    "de_article": "der",
+    "de_plural": "die Supermärkte",
+    "lv": "σουπερμάρκετ",
+    "level": "A2"
+  },
+  {
+    "de": "Suppe",
+    "de_article": "die",
+    "de_plural": "die Suppen",
+    "lv": "σούπα",
+    "level": "A2"
+  },
+  {
+    "de": "surfen",
+    "lv": "σερφάρω",
+    "level": "A2"
+  },
+  {
+    "de": "sympathisch",
+    "lv": "συμπαθητικός",
+    "level": "A2"
+  },
+  {
+    "de": "Süßigkeiten",
+    "de_article": "die",
+    "lv": "γλυκά",
+    "level": "A2"
+  },
+  {
+    "de": "Tablet",
+    "de_article": "das",
+    "de_plural": "die Tablets",
+    "lv": "τάμπλετ",
+    "level": "A2"
+  },
+  {
+    "de": "Taschengeld",
+    "de_article": "das",
+    "de_plural": "die Taschengelder",
+    "lv": "χαρτζιλίκι",
+    "level": "A2"
+  },
+  {
+    "de": "Team",
+    "de_article": "das",
+    "de_plural": "die Teams",
+    "lv": "ομάδα",
+    "level": "A2"
+  },
+  {
+    "de": "Techniker",
+    "de_article": "der",
+    "de_plural": "die Techniker",
+    "lv": "τεχνικός",
+    "level": "A2"
+  },
+  {
+    "de": "Tipp",
+    "de_article": "der",
+    "de_plural": "die Tipps",
+    "lv": "συμβουλή",
+    "level": "A2"
+  },
+  {
+    "de": "typisch",
+    "lv": "τυπικός",
+    "level": "A2"
+  },
+  {
+    "de": "Umzug",
+    "de_article": "der",
+    "de_plural": "die Umzüge",
+    "lv": "μετακόμιση",
+    "level": "A2"
+  },
+  {
+    "de": "Verspätung",
+    "de_article": "die",
+    "de_plural": "die Verspätungen",
+    "lv": "καθυστέρηση",
+    "level": "A2"
+  },
+  {
+    "de": "viermal",
+    "lv": "τέσσερις φορές",
+    "level": "A2"
+  },
+  {
+    "de": "vorher",
+    "lv": "πριν",
+    "level": "A2"
+  },
+  {
+    "de": "vorn",
+    "lv": "μπροστά",
+    "level": "A2"
+  },
+  {
+    "de": "wenigstens",
+    "lv": "τουλάχιστον",
+    "level": "A2"
+  },
+  {
+    "de": "Winter",
+    "de_article": "der",
+    "de_plural": "die Winter",
+    "lv": "χειμώνας",
+    "level": "A2"
+  },
+  {
+    "de": "wirklich",
+    "lv": "πραγματικά",
+    "level": "A2"
+  },
+  {
+    "de": "Witz",
+    "de_article": "der",
+    "de_plural": "die Witze",
+    "lv": "ανέκδοτο",
+    "level": "A2"
+  },
+  {
+    "de": "witzig",
+    "lv": "αστείος",
+    "level": "A2"
+  },
+  {
+    "de": "Wohnzimmer",
+    "de_article": "das",
+    "de_plural": "die Wohnzimmer",
+    "lv": "σαλόνι",
+    "level": "A2"
+  },
+  {
+    "de": "Wolke",
+    "de_article": "die",
+    "de_plural": "die Wolken",
+    "lv": "σύννεφο",
+    "level": "A2"
+  },
+  {
+    "de": "Workshop",
+    "de_article": "der",
+    "de_plural": "die Workshops",
+    "lv": "εργαστήριο",
+    "level": "A2"
+  },
+  {
+    "de": "Wunsch",
+    "de_article": "der",
+    "de_plural": "die Wünsche",
+    "lv": "επιθυμία",
+    "level": "A2"
+  },
+  {
+    "de": "Wurst",
+    "de_article": "die",
+    "de_plural": "die Würste",
+    "lv": "λουκάνικο",
+    "level": "A2"
+  },
+  {
+    "de": "wünschen",
+    "lv": "εύχομαι",
+    "level": "A2"
+  },
+  {
+    "de": "Zahl",
+    "de_article": "die",
+    "de_plural": "die Zahlen",
+    "lv": "αριθμός",
+    "level": "A2"
+  },
+  {
+    "de": "Zahn",
+    "de_article": "der",
+    "de_plural": "die Zähne",
+    "lv": "δόντι",
+    "level": "A2"
+  },
+  {
+    "de": "zeigen",
+    "lv": "δείχνω",
+    "level": "A2"
+  },
+  {
+    "de": "Zeitschrift",
+    "de_article": "die",
+    "de_plural": "die Zeitschriften",
+    "lv": "περιοδικό",
+    "level": "A2"
+  },
+  {
+    "de": "Zelt",
+    "de_article": "das",
+    "de_plural": "die Zelte",
+    "lv": "σκηνή",
+    "level": "A2"
+  },
+  {
+    "de": "Zentrum",
+    "de_article": "das",
+    "de_plural": "die Zentren",
+    "lv": "κέντρο",
+    "level": "A2"
+  },
+  {
+    "de": "Zettel",
+    "de_article": "der",
+    "de_plural": "die Zettel",
+    "lv": "σημείωμα",
+    "level": "A2"
+  },
+  {
+    "de": "Österreich",
+    "lv": "Αυστρία",
+    "level": "A2"
+  },
+  {
+    "de": "Österreicher",
+    "de_article": "der",
+    "de_plural": "die Österreicher",
+    "lv": "Αυστριακός",
+    "level": "A2"
+  },
+  {
+    "de": "österreichisch",
+    "lv": "αυστριακός",
+    "level": "A2"
   }
 ];
 

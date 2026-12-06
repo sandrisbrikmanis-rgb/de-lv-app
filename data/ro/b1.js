@@ -80762,6 +80762,2692 @@ const B1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abbiegen",
+    "lv": "a coti",
+    "level": "B1"
+  },
+  {
+    "de": "Abfalleimer",
+    "de_article": "der",
+    "de_plural": "die Abfalleimer",
+    "lv": "coș de gunoi",
+    "level": "B1"
+  },
+  {
+    "de": "abheben",
+    "lv": "a retrage",
+    "level": "B1"
+  },
+  {
+    "de": "abmachen",
+    "lv": "a conveni",
+    "level": "B1"
+  },
+  {
+    "de": "Abo",
+    "de_article": "das",
+    "de_plural": "die Abos",
+    "lv": "abonament",
+    "level": "B1"
+  },
+  {
+    "de": "Abonnement",
+    "de_article": "das",
+    "de_plural": "die Abonnements",
+    "lv": "abonament",
+    "level": "B1"
+  },
+  {
+    "de": "abonnieren",
+    "lv": "a se abona",
+    "level": "B1"
+  },
+  {
+    "de": "absolut",
+    "lv": "absolut",
+    "level": "B1"
+  },
+  {
+    "de": "abwaschen",
+    "lv": "a spăla vasele",
+    "level": "B1"
+  },
+  {
+    "de": "abwärts",
+    "lv": "în jos",
+    "level": "B1"
+  },
+  {
+    "de": "Akademie",
+    "de_article": "die",
+    "de_plural": "die Akademien",
+    "lv": "academie",
+    "level": "B1"
+  },
+  {
+    "de": "Akku",
+    "de_article": "der",
+    "de_plural": "die Akkus",
+    "lv": "acumulator",
+    "level": "B1"
+  },
+  {
+    "de": "Alltag",
+    "de_article": "der",
+    "de_plural": "die Alltage",
+    "lv": "viață de zi cu zi",
+    "level": "B1"
+  },
+  {
+    "de": "Alphabet",
+    "de_article": "das",
+    "de_plural": "die Alphabete",
+    "lv": "alfabet",
+    "level": "B1"
+  },
+  {
+    "de": "alternativ",
+    "lv": "alternativ",
+    "level": "B1"
+  },
+  {
+    "de": "Amt",
+    "de_article": "das",
+    "de_plural": "die Ämter",
+    "lv": "oficiu",
+    "level": "B1"
+  },
+  {
+    "de": "Anbieter",
+    "de_article": "der",
+    "de_plural": "die Anbieter",
+    "lv": "furnizor",
+    "level": "B1"
+  },
+  {
+    "de": "anerkennen",
+    "lv": "a recunoaște",
+    "level": "B1"
+  },
+  {
+    "de": "anhaben",
+    "lv": "a purta",
+    "level": "B1"
+  },
+  {
+    "de": "ankündigen",
+    "lv": "a anunța",
+    "level": "B1"
+  },
+  {
+    "de": "Annonce",
+    "de_article": "die",
+    "de_plural": "die Annoncen",
+    "lv": "anunț",
+    "level": "B1"
+  },
+  {
+    "de": "Anrufbeantworter",
+    "de_article": "der",
+    "de_plural": "die Anrufbeantworter",
+    "lv": "robot telefonic",
+    "level": "B1"
+  },
+  {
+    "de": "anschaffen",
+    "lv": "a achiziționa",
+    "level": "B1"
+  },
+  {
+    "de": "anschließen",
+    "lv": "a conecta",
+    "level": "B1"
+  },
+  {
+    "de": "anschnallen",
+    "lv": "a-și pune centura",
+    "level": "B1"
+  },
+  {
+    "de": "ansprechen",
+    "lv": "a aborda",
+    "level": "B1"
+  },
+  {
+    "de": "Anspruch",
+    "de_article": "der",
+    "de_plural": "die Ansprüche",
+    "lv": "pretenție",
+    "level": "B1"
+  },
+  {
+    "de": "Antwortbogen",
+    "de_article": "der",
+    "de_plural": "die Antwortbogen",
+    "lv": "foaie de răspunsuri",
+    "level": "B1"
+  },
+  {
+    "de": "Anwältin",
+    "de_article": "die",
+    "de_plural": "die Anwältinnen",
+    "lv": "avocată",
+    "level": "B1"
+  },
+  {
+    "de": "anzeigen",
+    "lv": "a denunța",
+    "level": "B1"
+  },
+  {
+    "de": "Arbeitsstelle",
+    "de_article": "die",
+    "de_plural": "die Arbeitsstellen",
+    "lv": "loc de muncă",
+    "level": "B1"
+  },
+  {
+    "de": "Architekt",
+    "de_article": "der",
+    "de_plural": "die Architekten",
+    "lv": "arhitect",
+    "level": "B1"
+  },
+  {
+    "de": "aufschreiben",
+    "lv": "a nota",
+    "level": "B1"
+  },
+  {
+    "de": "aufwachen",
+    "lv": "a se trezi",
+    "level": "B1"
+  },
+  {
+    "de": "Ausdruck",
+    "de_article": "der",
+    "de_plural": "die Ausdrücke",
+    "lv": "expresie",
+    "level": "B1"
+  },
+  {
+    "de": "ausdrucken",
+    "lv": "a imprima",
+    "level": "B1"
+  },
+  {
+    "de": "auseinander",
+    "lv": "despărțiți",
+    "level": "B1"
+  },
+  {
+    "de": "Ausfahrt",
+    "de_article": "die",
+    "de_plural": "die Ausfahrten",
+    "lv": "ieșire",
+    "level": "B1"
+  },
+  {
+    "de": "ausfallen",
+    "lv": "a se anula",
+    "level": "B1"
+  },
+  {
+    "de": "Ausgabe",
+    "de_article": "die",
+    "de_plural": "die Ausgaben",
+    "lv": "ediție",
+    "level": "B1"
+  },
+  {
+    "de": "Aushilfe",
+    "de_article": "die",
+    "de_plural": "die Aushilfen",
+    "lv": "lucrător temporar",
+    "level": "B1"
+  },
+  {
+    "de": "ausländisch",
+    "lv": "străin",
+    "level": "B1"
+  },
+  {
+    "de": "Ausnahme",
+    "de_article": "die",
+    "de_plural": "die Ausnahmen",
+    "lv": "excepție",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichen",
+    "lv": "a ajunge",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichend",
+    "lv": "suficient",
+    "level": "B1"
+  },
+  {
+    "de": "ausrichten",
+    "lv": "a transmite",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließen",
+    "lv": "a exclude",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließlich",
+    "lv": "exclusiv",
+    "level": "B1"
+  },
+  {
+    "de": "außen",
+    "lv": "afară",
+    "level": "B1"
+  },
+  {
+    "de": "Azubi",
+    "de_article": "der",
+    "de_plural": "die Azubis",
+    "lv": "ucenic",
+    "level": "B1"
+  },
+  {
+    "de": "Badewanne",
+    "de_article": "die",
+    "de_plural": "die Badewannen",
+    "lv": "cadă",
+    "level": "B1"
+  },
+  {
+    "de": "Bauernhof",
+    "de_article": "der",
+    "de_plural": "die Bauernhöfe",
+    "lv": "fermă",
+    "level": "B1"
+  },
+  {
+    "de": "beantragen",
+    "lv": "a solicita",
+    "level": "B1"
+  },
+  {
+    "de": "Bedienungsanleitung",
+    "de_article": "die",
+    "de_plural": "die Bedienungsanleitungen",
+    "lv": "instrucțiuni de utilizare",
+    "level": "B1"
+  },
+  {
+    "de": "befriedigend",
+    "lv": "satisfăcător",
+    "level": "B1"
+  },
+  {
+    "de": "begeistert",
+    "lv": "entuziasmat",
+    "level": "B1"
+  },
+  {
+    "de": "begrenzt",
+    "lv": "limitat",
+    "level": "B1"
+  },
+  {
+    "de": "Begründung",
+    "de_article": "die",
+    "de_plural": "die Begründungen",
+    "lv": "motivare",
+    "level": "B1"
+  },
+  {
+    "de": "Beleg",
+    "de_article": "der",
+    "de_plural": "die Belege",
+    "lv": "chitanță",
+    "level": "B1"
+  },
+  {
+    "de": "beruflich",
+    "lv": "profesional",
+    "level": "B1"
+  },
+  {
+    "de": "Berufsschule",
+    "de_article": "die",
+    "de_plural": "die Berufsschulen",
+    "lv": "școală profesională",
+    "level": "B1"
+  },
+  {
+    "de": "Besprechung",
+    "de_article": "die",
+    "de_plural": "die Besprechungen",
+    "lv": "ședință",
+    "level": "B1"
+  },
+  {
+    "de": "Bestätigung",
+    "de_article": "die",
+    "de_plural": "die Bestätigungen",
+    "lv": "confirmare",
+    "level": "B1"
+  },
+  {
+    "de": "betreuen",
+    "lv": "a îngriji",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuer",
+    "de_article": "der",
+    "de_plural": "die Betreuer",
+    "lv": "îngrijitor",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuung",
+    "de_article": "die",
+    "de_plural": "die Betreuungen",
+    "lv": "îngrijire",
+    "level": "B1"
+  },
+  {
+    "de": "Betriebsrätin",
+    "de_article": "die",
+    "de_plural": "die Betriebsrätinnen",
+    "lv": "membră a consiliului salariaților",
+    "level": "B1"
+  },
+  {
+    "de": "betrunken",
+    "lv": "beat",
+    "level": "B1"
+  },
+  {
+    "de": "Bikini",
+    "de_article": "der",
+    "de_plural": "die Bikinis",
+    "lv": "bikini",
+    "level": "B1"
+  },
+  {
+    "de": "Biologie",
+    "de_article": "die",
+    "lv": "biologie",
+    "level": "B1"
+  },
+  {
+    "de": "bloggen",
+    "lv": "a scrie pe blog",
+    "level": "B1"
+  },
+  {
+    "de": "Broschüre",
+    "de_article": "die",
+    "de_plural": "die Broschüren",
+    "lv": "broșură",
+    "level": "B1"
+  },
+  {
+    "de": "Buffet",
+    "de_article": "das",
+    "de_plural": "die Buffets",
+    "lv": "bufet",
+    "level": "B1"
+  },
+  {
+    "de": "Bundeskanzler",
+    "de_article": "der",
+    "de_plural": "die Bundeskanzler",
+    "lv": "cancelar federal",
+    "level": "B1"
+  },
+  {
+    "de": "Bundespräsident",
+    "de_article": "der",
+    "de_plural": "die Bundespräsidenten",
+    "lv": "președinte federal",
+    "level": "B1"
+  },
+  {
+    "de": "Bundesrat",
+    "de_article": "der",
+    "de_plural": "die Bundesräte",
+    "lv": "Bundesrat",
+    "level": "B1"
+  },
+  {
+    "de": "Bundestag",
+    "de_article": "der",
+    "de_plural": "die Bundestage",
+    "lv": "Bundestag",
+    "level": "B1"
+  },
+  {
+    "de": "Bürgermeister",
+    "de_article": "der",
+    "de_plural": "die Bürgermeister",
+    "lv": "primar",
+    "level": "B1"
+  },
+  {
+    "de": "chic",
+    "lv": "elegant",
+    "level": "B1"
+  },
+  {
+    "de": "City",
+    "de_article": "die",
+    "de_plural": "die Citys",
+    "lv": "centrul orașului",
+    "level": "B1"
+  },
+  {
+    "de": "Cola",
+    "de_article": "das",
+    "de_plural": "die Colas",
+    "lv": "cola",
+    "level": "B1"
+  },
+  {
+    "de": "cool",
+    "lv": "mișto",
+    "level": "B1"
+  },
+  {
+    "de": "Couch",
+    "de_article": "die",
+    "de_plural": "die Couchs",
+    "lv": "canapea",
+    "level": "B1"
+  },
+  {
+    "de": "Daten",
+    "de_article": "die",
+    "lv": "date",
+    "level": "B1"
+  },
+  {
+    "de": "dauernd",
+    "lv": "mereu",
+    "level": "B1"
+  },
+  {
+    "de": "dekorieren",
+    "lv": "a decora",
+    "level": "B1"
+  },
+  {
+    "de": "Dessert",
+    "de_article": "das",
+    "de_plural": "die Desserts",
+    "lv": "desert",
+    "level": "B1"
+  },
+  {
+    "de": "digital",
+    "lv": "digital",
+    "level": "B1"
+  },
+  {
+    "de": "Diskothek",
+    "de_article": "die",
+    "de_plural": "die Diskotheken",
+    "lv": "discotecă",
+    "level": "B1"
+  },
+  {
+    "de": "Distanz",
+    "de_article": "die",
+    "de_plural": "die Distanzen",
+    "lv": "distanță",
+    "level": "B1"
+  },
+  {
+    "de": "DVD",
+    "de_article": "die",
+    "de_plural": "die DVDs",
+    "lv": "DVD",
+    "level": "B1"
+  },
+  {
+    "de": "Einbrecher",
+    "de_article": "der",
+    "de_plural": "die Einbrecher",
+    "lv": "spărgător",
+    "level": "B1"
+  },
+  {
+    "de": "Einbruch",
+    "de_article": "der",
+    "de_plural": "die Einbrüche",
+    "lv": "spargere",
+    "level": "B1"
+  },
+  {
+    "de": "Einfall",
+    "de_article": "der",
+    "de_plural": "die Einfälle",
+    "lv": "idee",
+    "level": "B1"
+  },
+  {
+    "de": "einschließlich",
+    "lv": "inclusiv",
+    "level": "B1"
+  },
+  {
+    "de": "einzahlen",
+    "lv": "a depune",
+    "level": "B1"
+  },
+  {
+    "de": "Einzahlung",
+    "de_article": "die",
+    "de_plural": "die Einzahlungen",
+    "lv": "depunere",
+    "level": "B1"
+  },
+  {
+    "de": "Elefant",
+    "de_article": "der",
+    "de_plural": "die Elefanten",
+    "lv": "elefant",
+    "level": "B1"
+  },
+  {
+    "de": "Entlassung",
+    "de_article": "die",
+    "de_plural": "die Entlassungen",
+    "lv": "concediere",
+    "level": "B1"
+  },
+  {
+    "de": "Entscheidung",
+    "de_article": "die",
+    "de_plural": "die Entscheidungen",
+    "lv": "decizie",
+    "level": "B1"
+  },
+  {
+    "de": "entsorgen",
+    "lv": "a elimina",
+    "level": "B1"
+  },
+  {
+    "de": "Enttäuschung",
+    "de_article": "die",
+    "de_plural": "die Enttäuschungen",
+    "lv": "dezamăgire",
+    "level": "B1"
+  },
+  {
+    "de": "Erholung",
+    "de_article": "die",
+    "lv": "odihnă",
+    "level": "B1"
+  },
+  {
+    "de": "Erhöhung",
+    "de_article": "die",
+    "de_plural": "die Erhöhungen",
+    "lv": "creștere",
+    "level": "B1"
+  },
+  {
+    "de": "erkältet",
+    "lv": "răcit",
+    "level": "B1"
+  },
+  {
+    "de": "Erlebnis",
+    "de_article": "das",
+    "de_plural": "die Erlebnisse",
+    "lv": "experiență",
+    "level": "B1"
+  },
+  {
+    "de": "ernsthaft",
+    "lv": "serios",
+    "level": "B1"
+  },
+  {
+    "de": "Fachfrau",
+    "de_article": "die",
+    "de_plural": "die Fachfrauen",
+    "lv": "specialistă",
+    "level": "B1"
+  },
+  {
+    "de": "Fachmann",
+    "de_article": "der",
+    "de_plural": "die Fachleute",
+    "lv": "specialist",
+    "level": "B1"
+  },
+  {
+    "de": "fair",
+    "lv": "corect",
+    "level": "B1"
+  },
+  {
+    "de": "Faktor",
+    "de_article": "der",
+    "de_plural": "die Faktoren",
+    "lv": "factor",
+    "level": "B1"
+  },
+  {
+    "de": "Fantasie",
+    "de_article": "die",
+    "de_plural": "die Fantasien",
+    "lv": "imaginație",
+    "level": "B1"
+  },
+  {
+    "de": "farbig",
+    "lv": "colorat",
+    "level": "B1"
+  },
+  {
+    "de": "feststehen",
+    "lv": "a fi stabilit",
+    "level": "B1"
+  },
+  {
+    "de": "feucht",
+    "lv": "umed",
+    "level": "B1"
+  },
+  {
+    "de": "Feuerwehr",
+    "de_article": "die",
+    "de_plural": "die Feuerwehren",
+    "lv": "pompieri",
+    "level": "B1"
+  },
+  {
+    "de": "finanziell",
+    "lv": "financiar",
+    "level": "B1"
+  },
+  {
+    "de": "Fitness",
+    "de_article": "die",
+    "lv": "fitness",
+    "level": "B1"
+  },
+  {
+    "de": "flexibel",
+    "lv": "flexibil",
+    "level": "B1"
+  },
+  {
+    "de": "Forderung",
+    "de_article": "die",
+    "de_plural": "die Forderungen",
+    "lv": "cerere",
+    "level": "B1"
+  },
+  {
+    "de": "Forschung",
+    "de_article": "die",
+    "de_plural": "die Forschungen",
+    "lv": "cercetare",
+    "level": "B1"
+  },
+  {
+    "de": "Fortbildung",
+    "de_article": "die",
+    "de_plural": "die Fortbildungen",
+    "lv": "perfecționare",
+    "level": "B1"
+  },
+  {
+    "de": "Fortsetzung",
+    "de_article": "die",
+    "de_plural": "die Fortsetzungen",
+    "lv": "continuare",
+    "level": "B1"
+  },
+  {
+    "de": "Forum",
+    "de_article": "das",
+    "de_plural": "die Foren",
+    "lv": "forum",
+    "level": "B1"
+  },
+  {
+    "de": "Friede",
+    "de_article": "der",
+    "de_plural": "die Frieden",
+    "lv": "pace",
+    "level": "B1"
+  },
+  {
+    "de": "Fußgängerzone",
+    "de_article": "die",
+    "de_plural": "die Fußgängerzonen",
+    "lv": "zonă pietonală",
+    "level": "B1"
+  },
+  {
+    "de": "fällig",
+    "lv": "scadent",
+    "level": "B1"
+  },
+  {
+    "de": "Förderung",
+    "de_article": "die",
+    "de_plural": "die Förderungen",
+    "lv": "sprijin",
+    "level": "B1"
+  },
+  {
+    "de": "garantieren",
+    "lv": "a garanta",
+    "level": "B1"
+  },
+  {
+    "de": "Gehsteig",
+    "de_article": "der",
+    "de_plural": "die Gehsteige",
+    "lv": "trotuar",
+    "level": "B1"
+  },
+  {
+    "de": "Geldautomat",
+    "de_article": "der",
+    "de_plural": "die Geldautomaten",
+    "lv": "bancomat",
+    "level": "B1"
+  },
+  {
+    "de": "genauso",
+    "lv": "la fel",
+    "level": "B1"
+  },
+  {
+    "de": "genehmigen",
+    "lv": "a aproba",
+    "level": "B1"
+  },
+  {
+    "de": "geschieden",
+    "lv": "divorțat",
+    "level": "B1"
+  },
+  {
+    "de": "gewöhnt",
+    "lv": "obișnuit",
+    "level": "B1"
+  },
+  {
+    "de": "Girokonto",
+    "de_article": "das",
+    "de_plural": "die Girokonten",
+    "lv": "cont curent",
+    "level": "B1"
+  },
+  {
+    "de": "Gitarre",
+    "de_article": "die",
+    "de_plural": "die Gitarren",
+    "lv": "chitară",
+    "level": "B1"
+  },
+  {
+    "de": "gleichfalls",
+    "lv": "asemenea",
+    "level": "B1"
+  },
+  {
+    "de": "Golf",
+    "de_article": "das",
+    "lv": "golf",
+    "level": "B1"
+  },
+  {
+    "de": "Golfspiel",
+    "de_article": "das",
+    "de_plural": "die Golfspiele",
+    "lv": "partidă de golf",
+    "level": "B1"
+  },
+  {
+    "de": "googeln",
+    "lv": "a căuta pe Google",
+    "level": "B1"
+  },
+  {
+    "de": "Grafik",
+    "de_article": "die",
+    "de_plural": "die Grafiken",
+    "lv": "grafică",
+    "level": "B1"
+  },
+  {
+    "de": "gucken",
+    "lv": "a se uita",
+    "level": "B1"
+  },
+  {
+    "de": "Halbpension",
+    "de_article": "die",
+    "lv": "demipensiune",
+    "level": "B1"
+  },
+  {
+    "de": "Hausmeister",
+    "de_article": "der",
+    "de_plural": "die Hausmeister",
+    "lv": "administrator",
+    "level": "B1"
+  },
+  {
+    "de": "Haustier",
+    "de_article": "das",
+    "de_plural": "die Haustiere",
+    "lv": "animal de companie",
+    "level": "B1"
+  },
+  {
+    "de": "Hersteller",
+    "de_article": "der",
+    "de_plural": "die Hersteller",
+    "lv": "producător",
+    "level": "B1"
+  },
+  {
+    "de": "Hilfsmittel",
+    "de_article": "das",
+    "de_plural": "die Hilfsmittel",
+    "lv": "mijloc auxiliar",
+    "level": "B1"
+  },
+  {
+    "de": "hinterher",
+    "lv": "după aceea",
+    "level": "B1"
+  },
+  {
+    "de": "hinweisen",
+    "lv": "a atrage atenția",
+    "level": "B1"
+  },
+  {
+    "de": "hochladen",
+    "lv": "a încărca",
+    "level": "B1"
+  },
+  {
+    "de": "hupen",
+    "lv": "a claxona",
+    "level": "B1"
+  },
+  {
+    "de": "Hühnchen",
+    "de_article": "das",
+    "de_plural": "die Hühnchen",
+    "lv": "pui",
+    "level": "B1"
+  },
+  {
+    "de": "Infektion",
+    "de_article": "die",
+    "de_plural": "die Infektionen",
+    "lv": "infecție",
+    "level": "B1"
+  },
+  {
+    "de": "Ingenieur",
+    "de_article": "der",
+    "de_plural": "die Ingenieure",
+    "lv": "inginer",
+    "level": "B1"
+  },
+  {
+    "de": "inklusive",
+    "lv": "inclusiv",
+    "level": "B1"
+  },
+  {
+    "de": "installieren",
+    "lv": "a instala",
+    "level": "B1"
+  },
+  {
+    "de": "Integration",
+    "de_article": "die",
+    "de_plural": "die Integrationen",
+    "lv": "integrare",
+    "level": "B1"
+  },
+  {
+    "de": "Intensivkurs",
+    "de_article": "der",
+    "de_plural": "die Intensivkurse",
+    "lv": "curs intensiv",
+    "level": "B1"
+  },
+  {
+    "de": "interkulturell",
+    "lv": "intercultural",
+    "level": "B1"
+  },
+  {
+    "de": "irgendwann",
+    "lv": "cândva",
+    "level": "B1"
+  },
+  {
+    "de": "Jahrtausend",
+    "de_article": "das",
+    "de_plural": "die Jahrtausende",
+    "lv": "mileniu",
+    "level": "B1"
+  },
+  {
+    "de": "jederzeit",
+    "lv": "oricând",
+    "level": "B1"
+  },
+  {
+    "de": "jeweils",
+    "lv": "de fiecare dată",
+    "level": "B1"
+  },
+  {
+    "de": "Jugendherberge",
+    "de_article": "die",
+    "de_plural": "die Jugendherbergen",
+    "lv": "hostel pentru tineret",
+    "level": "B1"
+  },
+  {
+    "de": "kaputtmachen",
+    "lv": "a strica",
+    "level": "B1"
+  },
+  {
+    "de": "Kennzeichen",
+    "de_article": "das",
+    "de_plural": "die Kennzeichen",
+    "lv": "număr de înmatriculare",
+    "level": "B1"
+  },
+  {
+    "de": "Killer",
+    "de_article": "der",
+    "de_plural": "die Killer",
+    "lv": "ucigaș",
+    "level": "B1"
+  },
+  {
+    "de": "Kindertagesstätte",
+    "de_article": "die",
+    "de_plural": "die Kindertagesstätten",
+    "lv": "grădiniță",
+    "level": "B1"
+  },
+  {
+    "de": "Klassenarbeit",
+    "de_article": "die",
+    "de_plural": "die Klassenarbeiten",
+    "lv": "lucrare de control",
+    "level": "B1"
+  },
+  {
+    "de": "Klick",
+    "de_article": "der",
+    "de_plural": "die Klicks",
+    "lv": "clic",
+    "level": "B1"
+  },
+  {
+    "de": "Kloß",
+    "de_article": "der",
+    "de_plural": "die Klöße",
+    "lv": "gălușcă",
+    "level": "B1"
+  },
+  {
+    "de": "Kneipe",
+    "de_article": "die",
+    "de_plural": "die Kneipen",
+    "lv": "cârciumă",
+    "level": "B1"
+  },
+  {
+    "de": "Knödel",
+    "de_article": "der",
+    "de_plural": "die Knödel",
+    "lv": "gălușcă",
+    "level": "B1"
+  },
+  {
+    "de": "Kommunikation",
+    "de_article": "die",
+    "de_plural": "die Kommunikationen",
+    "lv": "comunicare",
+    "level": "B1"
+  },
+  {
+    "de": "Konkurrenz",
+    "de_article": "die",
+    "de_plural": "die Konkurrenzen",
+    "lv": "concurență",
+    "level": "B1"
+  },
+  {
+    "de": "konservativ",
+    "lv": "conservator",
+    "level": "B1"
+  },
+  {
+    "de": "konsumieren",
+    "lv": "a consuma",
+    "level": "B1"
+  },
+  {
+    "de": "Kontinent",
+    "de_article": "der",
+    "de_plural": "die Kontinente",
+    "lv": "continent",
+    "level": "B1"
+  },
+  {
+    "de": "kopieren",
+    "lv": "a copia",
+    "level": "B1"
+  },
+  {
+    "de": "Kopierer",
+    "de_article": "der",
+    "de_plural": "die Kopierer",
+    "lv": "copiator",
+    "level": "B1"
+  },
+  {
+    "de": "korrigieren",
+    "lv": "a corecta",
+    "level": "B1"
+  },
+  {
+    "de": "Kraftfahrzeug",
+    "de_article": "das",
+    "de_plural": "die Kraftfahrzeuge",
+    "lv": "autovehicul",
+    "level": "B1"
+  },
+  {
+    "de": "Kranke",
+    "de_article": "der",
+    "de_plural": "die Kranken",
+    "lv": "bolnav",
+    "level": "B1"
+  },
+  {
+    "de": "Krankenwagen",
+    "de_article": "der",
+    "de_plural": "die Krankenwagen",
+    "lv": "ambulanță",
+    "level": "B1"
+  },
+  {
+    "de": "kritisch",
+    "lv": "critic",
+    "level": "B1"
+  },
+  {
+    "de": "Kunststoff",
+    "de_article": "der",
+    "de_plural": "die Kunststoffe",
+    "lv": "plastic",
+    "level": "B1"
+  },
+  {
+    "de": "Kursleiter",
+    "de_article": "der",
+    "de_plural": "die Kursleiter",
+    "lv": "profesor de curs",
+    "level": "B1"
+  },
+  {
+    "de": "Laster",
+    "de_article": "der",
+    "de_plural": "die Laster",
+    "lv": "camion",
+    "level": "B1"
+  },
+  {
+    "de": "Lehrstelle",
+    "de_article": "die",
+    "de_plural": "die Lehrstellen",
+    "lv": "loc de ucenicie",
+    "level": "B1"
+  },
+  {
+    "de": "Lerner",
+    "de_article": "der",
+    "de_plural": "die Lerner",
+    "lv": "cursant",
+    "level": "B1"
+  },
+  {
+    "de": "Lexikon",
+    "de_article": "das",
+    "de_plural": "die Lexika",
+    "lv": "enciclopedie",
+    "level": "B1"
+  },
+  {
+    "de": "Lift",
+    "de_article": "der",
+    "de_plural": "die Lifte",
+    "lv": "lift",
+    "level": "B1"
+  },
+  {
+    "de": "lila",
+    "lv": "mov",
+    "level": "B1"
+  },
+  {
+    "de": "live",
+    "lv": "în direct",
+    "level": "B1"
+  },
+  {
+    "de": "Mahnung",
+    "de_article": "die",
+    "de_plural": "die Mahnungen",
+    "lv": "somație",
+    "level": "B1"
+  },
+  {
+    "de": "mailen",
+    "lv": "a trimite un e-mail",
+    "level": "B1"
+  },
+  {
+    "de": "Manager",
+    "de_article": "der",
+    "de_plural": "die Manager",
+    "lv": "manager",
+    "level": "B1"
+  },
+  {
+    "de": "Mathe",
+    "de_article": "die",
+    "lv": "matematică",
+    "level": "B1"
+  },
+  {
+    "de": "maximal",
+    "lv": "maximum",
+    "level": "B1"
+  },
+  {
+    "de": "Medien",
+    "de_article": "die",
+    "lv": "mass-media",
+    "level": "B1"
+  },
+  {
+    "de": "Methode",
+    "de_article": "die",
+    "de_plural": "die Methoden",
+    "lv": "metodă",
+    "level": "B1"
+  },
+  {
+    "de": "Metropole",
+    "de_article": "die",
+    "de_plural": "die Metropolen",
+    "lv": "metropolă",
+    "level": "B1"
+  },
+  {
+    "de": "Metzger",
+    "de_article": "der",
+    "de_plural": "die Metzger",
+    "lv": "măcelar",
+    "level": "B1"
+  },
+  {
+    "de": "Mieter",
+    "de_article": "der",
+    "de_plural": "die Mieter",
+    "lv": "chiriaș",
+    "level": "B1"
+  },
+  {
+    "de": "Migrant",
+    "de_article": "der",
+    "de_plural": "die Migranten",
+    "lv": "migrant",
+    "level": "B1"
+  },
+  {
+    "de": "Migration",
+    "de_article": "die",
+    "de_plural": "die Migrationen",
+    "lv": "migrație",
+    "level": "B1"
+  },
+  {
+    "de": "Milliarde",
+    "de_article": "die",
+    "de_plural": "die Milliarden",
+    "lv": "miliard",
+    "level": "B1"
+  },
+  {
+    "de": "Mineralwasser",
+    "de_article": "das",
+    "de_plural": "die Mineralwässer",
+    "lv": "apă minerală",
+    "level": "B1"
+  },
+  {
+    "de": "minimal",
+    "lv": "minim",
+    "level": "B1"
+  },
+  {
+    "de": "Minister",
+    "de_article": "der",
+    "de_plural": "die Minister",
+    "lv": "ministru",
+    "level": "B1"
+  },
+  {
+    "de": "mittags",
+    "lv": "la prânz",
+    "level": "B1"
+  },
+  {
+    "de": "Mittelschule",
+    "de_article": "die",
+    "de_plural": "die Mittelschulen",
+    "lv": "gimnaziu",
+    "level": "B1"
+  },
+  {
+    "de": "Mobilität",
+    "de_article": "die",
+    "lv": "mobilitate",
+    "level": "B1"
+  },
+  {
+    "de": "Mobiltelefon",
+    "de_article": "das",
+    "de_plural": "die Mobiltelefone",
+    "lv": "telefon mobil",
+    "level": "B1"
+  },
+  {
+    "de": "Moderator",
+    "de_article": "der",
+    "de_plural": "die Moderatoren",
+    "lv": "prezentator",
+    "level": "B1"
+  },
+  {
+    "de": "Modul",
+    "de_article": "das",
+    "de_plural": "die Module",
+    "lv": "modul",
+    "level": "B1"
+  },
+  {
+    "de": "Mountainbike",
+    "de_article": "das",
+    "de_plural": "die Mountainbikes",
+    "lv": "bicicletă de munte",
+    "level": "B1"
+  },
+  {
+    "de": "Müllabfuhr",
+    "de_article": "die",
+    "de_plural": "die Müllabfuhren",
+    "lv": "colectare a gunoiului",
+    "level": "B1"
+  },
+  {
+    "de": "Mülltonne",
+    "de_article": "die",
+    "de_plural": "die Mülltonnen",
+    "lv": "pubelă",
+    "level": "B1"
+  },
+  {
+    "de": "Müsli",
+    "de_article": "das",
+    "de_plural": "die Müslis",
+    "lv": "müsli",
+    "level": "B1"
+  },
+  {
+    "de": "Nachhilfe",
+    "de_article": "die",
+    "de_plural": "die Nachhilfen",
+    "lv": "meditații",
+    "level": "B1"
+  },
+  {
+    "de": "national",
+    "lv": "național",
+    "level": "B1"
+  },
+  {
+    "de": "Nationalfeiertag",
+    "de_article": "der",
+    "de_plural": "die Nationalfeiertage",
+    "lv": "zi națională",
+    "level": "B1"
+  },
+  {
+    "de": "Netzwerk",
+    "de_article": "das",
+    "de_plural": "die Netzwerke",
+    "lv": "rețea",
+    "level": "B1"
+  },
+  {
+    "de": "neulich",
+    "lv": "recent",
+    "level": "B1"
+  },
+  {
+    "de": "nirgendwo",
+    "lv": "nicăieri",
+    "level": "B1"
+  },
+  {
+    "de": "normalerweise",
+    "lv": "în mod normal",
+    "level": "B1"
+  },
+  {
+    "de": "Notruf",
+    "de_article": "der",
+    "de_plural": "die Notrufe",
+    "lv": "apel de urgență",
+    "level": "B1"
+  },
+  {
+    "de": "nützen",
+    "lv": "a folosi",
+    "level": "B1"
+  },
+  {
+    "de": "okay",
+    "lv": "bine",
+    "level": "B1"
+  },
+  {
+    "de": "operieren",
+    "lv": "a opera",
+    "level": "B1"
+  },
+  {
+    "de": "Ostsee",
+    "de_article": "die",
+    "lv": "Marea Baltică",
+    "level": "B1"
+  },
+  {
+    "de": "passiv",
+    "lv": "pasiv",
+    "level": "B1"
+  },
+  {
+    "de": "pauschal",
+    "lv": "global",
+    "level": "B1"
+  },
+  {
+    "de": "Personalien",
+    "de_article": "die",
+    "lv": "date personale",
+    "level": "B1"
+  },
+  {
+    "de": "Pfleger",
+    "de_article": "der",
+    "de_plural": "die Pfleger",
+    "lv": "îngrijitor",
+    "level": "B1"
+  },
+  {
+    "de": "Pinguin",
+    "de_article": "der",
+    "de_plural": "die Pinguine",
+    "lv": "pinguin",
+    "level": "B1"
+  },
+  {
+    "de": "Planung",
+    "de_article": "die",
+    "de_plural": "die Planungen",
+    "lv": "planificare",
+    "level": "B1"
+  },
+  {
+    "de": "Plastik",
+    "de_article": "das",
+    "lv": "plastic",
+    "level": "B1"
+  },
+  {
+    "de": "Plattform",
+    "de_article": "die",
+    "de_plural": "die Plattformen",
+    "lv": "platformă",
+    "level": "B1"
+  },
+  {
+    "de": "Praktikant",
+    "de_article": "der",
+    "de_plural": "die Praktikanten",
+    "lv": "stagiar",
+    "level": "B1"
+  },
+  {
+    "de": "Profi",
+    "de_article": "der",
+    "de_plural": "die Profis",
+    "lv": "profesionist",
+    "level": "B1"
+  },
+  {
+    "de": "Profisportler",
+    "de_article": "der",
+    "de_plural": "die Profisportler",
+    "lv": "sportiv profesionist",
+    "level": "B1"
+  },
+  {
+    "de": "prost",
+    "lv": "noroc",
+    "level": "B1"
+  },
+  {
+    "de": "Protest",
+    "de_article": "der",
+    "de_plural": "die Proteste",
+    "lv": "protest",
+    "level": "B1"
+  },
+  {
+    "de": "Präsentation",
+    "de_article": "die",
+    "de_plural": "die Präsentationen",
+    "lv": "prezentare",
+    "level": "B1"
+  },
+  {
+    "de": "präsentieren",
+    "lv": "a prezenta",
+    "level": "B1"
+  },
+  {
+    "de": "Qualifikation",
+    "de_article": "die",
+    "de_plural": "die Qualifikationen",
+    "lv": "calificare",
+    "level": "B1"
+  },
+  {
+    "de": "Rabatt",
+    "de_article": "der",
+    "de_plural": "die Rabatte",
+    "lv": "reducere",
+    "level": "B1"
+  },
+  {
+    "de": "Radfahrer",
+    "de_article": "der",
+    "de_plural": "die Radfahrer",
+    "lv": "biciclist",
+    "level": "B1"
+  },
+  {
+    "de": "rauf",
+    "lv": "sus",
+    "level": "B1"
+  },
+  {
+    "de": "realistisch",
+    "lv": "realist",
+    "level": "B1"
+  },
+  {
+    "de": "Realität",
+    "de_article": "die",
+    "de_plural": "die Realitäten",
+    "lv": "realitate",
+    "level": "B1"
+  },
+  {
+    "de": "Recherche",
+    "de_article": "die",
+    "de_plural": "die Recherchen",
+    "lv": "documentare",
+    "level": "B1"
+  },
+  {
+    "de": "Rechner",
+    "de_article": "der",
+    "de_plural": "die Rechner",
+    "lv": "calculator",
+    "level": "B1"
+  },
+  {
+    "de": "rechtlich",
+    "lv": "juridic",
+    "level": "B1"
+  },
+  {
+    "de": "reduzieren",
+    "lv": "a reduce",
+    "level": "B1"
+  },
+  {
+    "de": "Reform",
+    "de_article": "die",
+    "de_plural": "die Reformen",
+    "lv": "reformă",
+    "level": "B1"
+  },
+  {
+    "de": "regional",
+    "lv": "regional",
+    "level": "B1"
+  },
+  {
+    "de": "Reklame",
+    "de_article": "die",
+    "de_plural": "die Reklamen",
+    "lv": "reclamă",
+    "level": "B1"
+  },
+  {
+    "de": "Reportage",
+    "de_article": "die",
+    "de_plural": "die Reportagen",
+    "lv": "reportaj",
+    "level": "B1"
+  },
+  {
+    "de": "Reservierung",
+    "de_article": "die",
+    "de_plural": "die Reservierungen",
+    "lv": "rezervare",
+    "level": "B1"
+  },
+  {
+    "de": "Respekt",
+    "de_article": "der",
+    "lv": "respect",
+    "level": "B1"
+  },
+  {
+    "de": "Rufnummer",
+    "de_article": "die",
+    "de_plural": "die Rufnummern",
+    "lv": "număr de telefon",
+    "level": "B1"
+  },
+  {
+    "de": "runterwerfen",
+    "lv": "a arunca jos",
+    "level": "B1"
+  },
+  {
+    "de": "Rückmeldung",
+    "de_article": "die",
+    "de_plural": "die Rückmeldungen",
+    "lv": "feedback",
+    "level": "B1"
+  },
+  {
+    "de": "salzig",
+    "lv": "sărat",
+    "level": "B1"
+  },
+  {
+    "de": "Sandwich",
+    "de_article": "das",
+    "de_plural": "die Sandwiches",
+    "lv": "sandviș",
+    "level": "B1"
+  },
+  {
+    "de": "Sauce",
+    "de_article": "die",
+    "de_plural": "die Saucen",
+    "lv": "sos",
+    "level": "B1"
+  },
+  {
+    "de": "schick",
+    "lv": "elegant",
+    "level": "B1"
+  },
+  {
+    "de": "schminken",
+    "lv": "a se machia",
+    "level": "B1"
+  },
+  {
+    "de": "Schreck",
+    "de_article": "der",
+    "de_plural": "die Schrecke",
+    "lv": "spaimă",
+    "level": "B1"
+  },
+  {
+    "de": "Schulden",
+    "de_article": "die",
+    "lv": "datorii",
+    "level": "B1"
+  },
+  {
+    "de": "Schweiz",
+    "de_article": "die",
+    "lv": "Elveția",
+    "level": "B1"
+  },
+  {
+    "de": "selber",
+    "lv": "singur",
+    "level": "B1"
+  },
+  {
+    "de": "Show",
+    "de_article": "die",
+    "de_plural": "die Shows",
+    "lv": "spectacol",
+    "level": "B1"
+  },
+  {
+    "de": "siezen",
+    "lv": "a spune dumneavoastră",
+    "level": "B1"
+  },
+  {
+    "de": "sinnvoll",
+    "lv": "cu sens",
+    "level": "B1"
+  },
+  {
+    "de": "Smartphone",
+    "de_article": "das",
+    "de_plural": "die Smartphones",
+    "lv": "smartphone",
+    "level": "B1"
+  },
+  {
+    "de": "Snack",
+    "de_article": "der",
+    "de_plural": "die Snacks",
+    "lv": "gustare",
+    "level": "B1"
+  },
+  {
+    "de": "sodass",
+    "lv": "astfel încât",
+    "level": "B1"
+  },
+  {
+    "de": "Software",
+    "de_article": "die",
+    "de_plural": "die Softwares",
+    "lv": "software",
+    "level": "B1"
+  },
+  {
+    "de": "Song",
+    "de_article": "der",
+    "de_plural": "die Songs",
+    "lv": "cântec",
+    "level": "B1"
+  },
+  {
+    "de": "Souvenir",
+    "de_article": "das",
+    "de_plural": "die Souvenirs",
+    "lv": "suvenir",
+    "level": "B1"
+  },
+  {
+    "de": "soviel",
+    "lv": "din câte",
+    "level": "B1"
+  },
+  {
+    "de": "Sozialarbeiter",
+    "de_article": "der",
+    "de_plural": "die Sozialarbeiter",
+    "lv": "asistent social",
+    "level": "B1"
+  },
+  {
+    "de": "spazieren",
+    "lv": "a se plimba",
+    "level": "B1"
+  },
+  {
+    "de": "speziell",
+    "lv": "special",
+    "level": "B1"
+  },
+  {
+    "de": "Spot",
+    "de_article": "der",
+    "de_plural": "die Spots",
+    "lv": "spot publicitar",
+    "level": "B1"
+  },
+  {
+    "de": "spätestens",
+    "lv": "cel târziu",
+    "level": "B1"
+  },
+  {
+    "de": "spüren",
+    "lv": "a simți",
+    "level": "B1"
+  },
+  {
+    "de": "Statistik",
+    "de_article": "die",
+    "de_plural": "die Statistiken",
+    "lv": "statistică",
+    "level": "B1"
+  },
+  {
+    "de": "statistisch",
+    "lv": "statistic",
+    "level": "B1"
+  },
+  {
+    "de": "staubsaugen",
+    "lv": "a da cu aspiratorul",
+    "level": "B1"
+  },
+  {
+    "de": "Steak",
+    "de_article": "das",
+    "de_plural": "die Steaks",
+    "lv": "friptură",
+    "level": "B1"
+  },
+  {
+    "de": "Steckdose",
+    "de_article": "die",
+    "de_plural": "die Steckdosen",
+    "lv": "priză",
+    "level": "B1"
+  },
+  {
+    "de": "Steward",
+    "de_article": "der",
+    "de_plural": "die Stewards",
+    "lv": "steward",
+    "level": "B1"
+  },
+  {
+    "de": "stilistisch",
+    "lv": "stilistic",
+    "level": "B1"
+  },
+  {
+    "de": "strafbar",
+    "lv": "pedepsibil",
+    "level": "B1"
+  },
+  {
+    "de": "Strafzettel",
+    "de_article": "der",
+    "de_plural": "die Strafzettel",
+    "lv": "amendă",
+    "level": "B1"
+  },
+  {
+    "de": "Struktur",
+    "de_article": "die",
+    "de_plural": "die Strukturen",
+    "lv": "structură",
+    "level": "B1"
+  },
+  {
+    "de": "Studierende",
+    "de_article": "der",
+    "de_plural": "die Studierenden",
+    "lv": "student",
+    "level": "B1"
+  },
+  {
+    "de": "Studio",
+    "de_article": "das",
+    "de_plural": "die Studios",
+    "lv": "studio",
+    "level": "B1"
+  },
+  {
+    "de": "städtisch",
+    "lv": "municipal",
+    "level": "B1"
+  },
+  {
+    "de": "Suchtmittel",
+    "de_article": "das",
+    "de_plural": "die Suchtmittel",
+    "lv": "substanță care creează dependență",
+    "level": "B1"
+  },
+  {
+    "de": "Swimmingpool",
+    "de_article": "der",
+    "de_plural": "die Swimmingpools",
+    "lv": "piscină",
+    "level": "B1"
+  },
+  {
+    "de": "sämtliche",
+    "lv": "toți",
+    "level": "B1"
+  },
+  {
+    "de": "Tagesablauf",
+    "de_article": "der",
+    "de_plural": "die Tagesabläufe",
+    "lv": "program zilnic",
+    "level": "B1"
+  },
+  {
+    "de": "tagsüber",
+    "lv": "în timpul zilei",
+    "level": "B1"
+  },
+  {
+    "de": "tanken",
+    "lv": "a alimenta",
+    "level": "B1"
+  },
+  {
+    "de": "Taschentuch",
+    "de_article": "das",
+    "de_plural": "die Taschentücher",
+    "lv": "batistă",
+    "level": "B1"
+  },
+  {
+    "de": "Tastatur",
+    "de_article": "die",
+    "de_plural": "die Tastaturen",
+    "lv": "tastatură",
+    "level": "B1"
+  },
+  {
+    "de": "taub",
+    "lv": "surd",
+    "level": "B1"
+  },
+  {
+    "de": "Technologie",
+    "de_article": "die",
+    "de_plural": "die Technologien",
+    "lv": "tehnologie",
+    "level": "B1"
+  },
+  {
+    "de": "Teilzeit",
+    "de_article": "die",
+    "de_plural": "die Teilzeiten",
+    "lv": "normă parțială",
+    "level": "B1"
+  },
+  {
+    "de": "Tennis",
+    "de_article": "das",
+    "lv": "tenis",
+    "level": "B1"
+  },
+  {
+    "de": "Terminal",
+    "de_article": "der",
+    "de_plural": "die Terminals",
+    "lv": "terminal",
+    "level": "B1"
+  },
+  {
+    "de": "Terrasse",
+    "de_article": "die",
+    "de_plural": "die Terrassen",
+    "lv": "terasă",
+    "level": "B1"
+  },
+  {
+    "de": "theoretisch",
+    "lv": "teoretic",
+    "level": "B1"
+  },
+  {
+    "de": "Theorie",
+    "de_article": "die",
+    "de_plural": "die Theorien",
+    "lv": "teorie",
+    "level": "B1"
+  },
+  {
+    "de": "Therapie",
+    "de_article": "die",
+    "de_plural": "die Therapien",
+    "lv": "terapie",
+    "level": "B1"
+  },
+  {
+    "de": "Tierpark",
+    "de_article": "der",
+    "de_plural": "die Tierparks",
+    "lv": "grădină zoologică",
+    "level": "B1"
+  },
+  {
+    "de": "tippen",
+    "lv": "a tasta",
+    "level": "B1"
+  },
+  {
+    "de": "Tote",
+    "de_article": "der",
+    "de_plural": "die Toten",
+    "lv": "mort",
+    "level": "B1"
+  },
+  {
+    "de": "Tourismus",
+    "de_article": "der",
+    "lv": "turism",
+    "level": "B1"
+  },
+  {
+    "de": "Tradition",
+    "de_article": "die",
+    "de_plural": "die Traditionen",
+    "lv": "tradiție",
+    "level": "B1"
+  },
+  {
+    "de": "traditionell",
+    "lv": "tradițional",
+    "level": "B1"
+  },
+  {
+    "de": "Tram",
+    "de_article": "das",
+    "de_plural": "die Trams",
+    "lv": "tramvai",
+    "level": "B1"
+  },
+  {
+    "de": "Transport",
+    "de_article": "der",
+    "de_plural": "die Transporte",
+    "lv": "transport",
+    "level": "B1"
+  },
+  {
+    "de": "Trend",
+    "de_article": "der",
+    "de_plural": "die Trends",
+    "lv": "tendință",
+    "level": "B1"
+  },
+  {
+    "de": "Trennung",
+    "de_article": "die",
+    "de_plural": "die Trennungen",
+    "lv": "despărțire",
+    "level": "B1"
+  },
+  {
+    "de": "Trinkgeld",
+    "de_article": "das",
+    "de_plural": "die Trinkgelder",
+    "lv": "bacșiș",
+    "level": "B1"
+  },
+  {
+    "de": "twittern",
+    "lv": "a posta pe Twitter",
+    "level": "B1"
+  },
+  {
+    "de": "Türkei",
+    "de_article": "die",
+    "lv": "Turcia",
+    "level": "B1"
+  },
+  {
+    "de": "türkisch",
+    "lv": "turcesc",
+    "level": "B1"
+  },
+  {
+    "de": "Ukraine",
+    "de_article": "die",
+    "lv": "Ucraina",
+    "level": "B1"
+  },
+  {
+    "de": "Ukrainer",
+    "de_article": "der",
+    "de_plural": "die Ukrainer",
+    "lv": "ucrainean",
+    "level": "B1"
+  },
+  {
+    "de": "ukrainisch",
+    "lv": "ucrainean",
+    "level": "B1"
+  },
+  {
+    "de": "Umfrage",
+    "de_article": "die",
+    "de_plural": "die Umfragen",
+    "lv": "sondaj",
+    "level": "B1"
+  },
+  {
+    "de": "umso",
+    "lv": "cu atât mai",
+    "level": "B1"
+  },
+  {
+    "de": "Umtausch",
+    "de_article": "der",
+    "de_plural": "die Umtausche",
+    "lv": "schimb",
+    "level": "B1"
+  },
+  {
+    "de": "Umweltschutz",
+    "de_article": "der",
+    "lv": "protecție a mediului",
+    "level": "B1"
+  },
+  {
+    "de": "ungewöhnlich",
+    "lv": "neobișnuit",
+    "level": "B1"
+  },
+  {
+    "de": "unheimlich",
+    "lv": "sinistru",
+    "level": "B1"
+  },
+  {
+    "de": "Uniform",
+    "de_article": "die",
+    "de_plural": "die Uniformen",
+    "lv": "uniformă",
+    "level": "B1"
+  },
+  {
+    "de": "Unterhaltung",
+    "de_article": "die",
+    "de_plural": "die Unterhaltungen",
+    "lv": "conversație",
+    "level": "B1"
+  },
+  {
+    "de": "Unterlagen",
+    "de_article": "die",
+    "lv": "documente",
+    "level": "B1"
+  },
+  {
+    "de": "Unternehmer",
+    "de_article": "der",
+    "de_plural": "die Unternehmer",
+    "lv": "antreprenor",
+    "level": "B1"
+  },
+  {
+    "de": "unterschiedlich",
+    "lv": "diferit",
+    "level": "B1"
+  },
+  {
+    "de": "Unterstützung",
+    "de_article": "die",
+    "de_plural": "die Unterstützungen",
+    "lv": "sprijin",
+    "level": "B1"
+  },
+  {
+    "de": "Verabredung",
+    "de_article": "die",
+    "de_plural": "die Verabredungen",
+    "lv": "întâlnire",
+    "level": "B1"
+  },
+  {
+    "de": "Veranstaltung",
+    "de_article": "die",
+    "de_plural": "die Veranstaltungen",
+    "lv": "eveniment",
+    "level": "B1"
+  },
+  {
+    "de": "Verbrecher",
+    "de_article": "der",
+    "de_plural": "die Verbrecher",
+    "lv": "infractor",
+    "level": "B1"
+  },
+  {
+    "de": "vergnügt",
+    "lv": "vesel",
+    "level": "B1"
+  },
+  {
+    "de": "Verkehrszeichen",
+    "de_article": "das",
+    "de_plural": "die Verkehrszeichen",
+    "lv": "indicator rutier",
+    "level": "B1"
+  },
+  {
+    "de": "verliebt",
+    "lv": "îndrăgostit",
+    "level": "B1"
+  },
+  {
+    "de": "Verlierer",
+    "de_article": "der",
+    "de_plural": "die Verlierer",
+    "lv": "învins",
+    "level": "B1"
+  },
+  {
+    "de": "Vermietung",
+    "de_article": "die",
+    "de_plural": "die Vermietungen",
+    "lv": "închiriere",
+    "level": "B1"
+  },
+  {
+    "de": "vermissen",
+    "lv": "a-i fi dor de",
+    "level": "B1"
+  },
+  {
+    "de": "Vermittlung",
+    "de_article": "die",
+    "de_plural": "die Vermittlungen",
+    "lv": "mediere",
+    "level": "B1"
+  },
+  {
+    "de": "verpflegen",
+    "lv": "a hrăni",
+    "level": "B1"
+  },
+  {
+    "de": "verschmutzen",
+    "lv": "a polua",
+    "level": "B1"
+  },
+  {
+    "de": "Versichertenkarte",
+    "de_article": "die",
+    "de_plural": "die Versichertenkarten",
+    "lv": "card de asigurat",
+    "level": "B1"
+  },
+  {
+    "de": "Verständnis",
+    "de_article": "das",
+    "de_plural": "die Verständnisse",
+    "lv": "înțelegere",
+    "level": "B1"
+  },
+  {
+    "de": "viertens",
+    "lv": "în al patrulea rând",
+    "level": "B1"
+  },
+  {
+    "de": "violett",
+    "lv": "violet",
+    "level": "B1"
+  },
+  {
+    "de": "virtuell",
+    "lv": "virtual",
+    "level": "B1"
+  },
+  {
+    "de": "Vollzeit",
+    "de_article": "die",
+    "lv": "normă întreagă",
+    "level": "B1"
+  },
+  {
+    "de": "voneinander",
+    "lv": "unul de altul",
+    "level": "B1"
+  },
+  {
+    "de": "voraussichtlich",
+    "lv": "probabil",
+    "level": "B1"
+  },
+  {
+    "de": "vorhaben",
+    "lv": "a avea de gând",
+    "level": "B1"
+  },
+  {
+    "de": "vorhin",
+    "lv": "adineauri",
+    "level": "B1"
+  },
+  {
+    "de": "vormittags",
+    "lv": "dimineața",
+    "level": "B1"
+  },
+  {
+    "de": "vorne",
+    "lv": "în față",
+    "level": "B1"
+  },
+  {
+    "de": "waagerecht",
+    "lv": "orizontal",
+    "level": "B1"
+  },
+  {
+    "de": "wahnsinnig",
+    "lv": "nebun",
+    "level": "B1"
+  },
+  {
+    "de": "Wanderung",
+    "de_article": "die",
+    "de_plural": "die Wanderungen",
+    "lv": "drumeție",
+    "level": "B1"
+  },
+  {
+    "de": "Waschmittel",
+    "de_article": "das",
+    "de_plural": "die Waschmittel",
+    "lv": "detergent",
+    "level": "B1"
+  },
+  {
+    "de": "wiederholt",
+    "lv": "în repetate rânduri",
+    "level": "B1"
+  },
+  {
+    "de": "Wiederholung",
+    "de_article": "die",
+    "de_plural": "die Wiederholungen",
+    "lv": "repetare",
+    "level": "B1"
+  },
+  {
+    "de": "wirken",
+    "lv": "a acționa",
+    "level": "B1"
+  },
+  {
+    "de": "Wirkung",
+    "de_article": "die",
+    "de_plural": "die Wirkungen",
+    "lv": "efect",
+    "level": "B1"
+  },
+  {
+    "de": "Wirt",
+    "de_article": "der",
+    "de_plural": "die Wirte",
+    "lv": "cârciumar",
+    "level": "B1"
+  },
+  {
+    "de": "Wirtschaft",
+    "de_article": "die",
+    "de_plural": "die Wirtschaften",
+    "lv": "economie",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaft",
+    "de_article": "die",
+    "de_plural": "die Wissenschaften",
+    "lv": "știință",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaftler",
+    "de_article": "der",
+    "de_plural": "die Wissenschaftler",
+    "lv": "om de știință",
+    "level": "B1"
+  },
+  {
+    "de": "wohl",
+    "lv": "probabil",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnort",
+    "de_article": "der",
+    "de_plural": "die Wohnorte",
+    "lv": "domiciliu",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnsitz",
+    "de_article": "der",
+    "de_plural": "die Wohnsitze",
+    "lv": "domiciliu",
+    "level": "B1"
+  },
+  {
+    "de": "Wolle",
+    "de_article": "die",
+    "lv": "lână",
+    "level": "B1"
+  },
+  {
+    "de": "worum",
+    "lv": "despre ce",
+    "level": "B1"
+  },
+  {
+    "de": "worüber",
+    "lv": "despre ce",
+    "level": "B1"
+  },
+  {
+    "de": "Wunde",
+    "de_article": "die",
+    "de_plural": "die Wunden",
+    "lv": "rană",
+    "level": "B1"
+  },
+  {
+    "de": "Wunder",
+    "de_article": "das",
+    "de_plural": "die Wunder",
+    "lv": "minune",
+    "level": "B1"
+  },
+  {
+    "de": "Wörterbuch",
+    "de_article": "das",
+    "de_plural": "die Wörterbücher",
+    "lv": "dicționar",
+    "level": "B1"
+  },
+  {
+    "de": "wütend",
+    "lv": "furios",
+    "level": "B1"
+  },
+  {
+    "de": "zahlreich",
+    "lv": "numeros",
+    "level": "B1"
+  },
+  {
+    "de": "Zahlung",
+    "de_article": "die",
+    "de_plural": "die Zahlungen",
+    "lv": "plată",
+    "level": "B1"
+  },
+  {
+    "de": "Zahnbürste",
+    "de_article": "die",
+    "de_plural": "die Zahnbürsten",
+    "lv": "periuță de dinți",
+    "level": "B1"
+  },
+  {
+    "de": "Zahncreme",
+    "de_article": "die",
+    "de_plural": "die Zahncremes",
+    "lv": "pastă de dinți",
+    "level": "B1"
+  },
+  {
+    "de": "Zange",
+    "de_article": "die",
+    "de_plural": "die Zangen",
+    "lv": "clește",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichen",
+    "de_article": "das",
+    "de_plural": "die Zeichen",
+    "lv": "semn",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichnung",
+    "de_article": "die",
+    "de_plural": "die Zeichnungen",
+    "lv": "desen",
+    "level": "B1"
+  },
+  {
+    "de": "Zeile",
+    "de_article": "die",
+    "de_plural": "die Zeilen",
+    "lv": "rând",
+    "level": "B1"
+  },
+  {
+    "de": "Zeitpunkt",
+    "de_article": "der",
+    "de_plural": "die Zeitpunkte",
+    "lv": "moment",
+    "level": "B1"
+  },
+  {
+    "de": "zelten",
+    "lv": "a campa",
+    "level": "B1"
+  },
+  {
+    "de": "zentral",
+    "lv": "central",
+    "level": "B1"
+  },
+  {
+    "de": "zerstören",
+    "lv": "a distruge",
+    "level": "B1"
+  },
+  {
+    "de": "Zertifikat",
+    "de_article": "das",
+    "de_plural": "die Zertifikate",
+    "lv": "certificat",
+    "level": "B1"
+  },
+  {
+    "de": "Zeuge",
+    "de_article": "der",
+    "de_plural": "die Zeugen",
+    "lv": "martor",
+    "level": "B1"
+  },
+  {
+    "de": "Zeugin",
+    "de_article": "die",
+    "de_plural": "die Zeuginnen",
+    "lv": "martoră",
+    "level": "B1"
+  },
+  {
+    "de": "zugehen",
+    "lv": "a se petrece",
+    "level": "B1"
+  },
+  {
+    "de": "zugänglich",
+    "lv": "accesibil",
+    "level": "B1"
+  },
+  {
+    "de": "zukünftig",
+    "lv": "viitor",
+    "level": "B1"
+  },
+  {
+    "de": "zumindest",
+    "lv": "cel puțin",
+    "level": "B1"
+  },
+  {
+    "de": "zuordnen",
+    "lv": "a atribui",
+    "level": "B1"
+  },
+  {
+    "de": "zurechtkommen",
+    "lv": "a se descurca",
+    "level": "B1"
+  },
+  {
+    "de": "zusagen",
+    "lv": "a accepta",
+    "level": "B1"
+  },
+  {
+    "de": "zuschauen",
+    "lv": "a privi",
+    "level": "B1"
+  },
+  {
+    "de": "Zustimmung",
+    "de_article": "die",
+    "de_plural": "die Zustimmungen",
+    "lv": "acord",
+    "level": "B1"
+  },
+  {
+    "de": "zuständig",
+    "lv": "competent",
+    "level": "B1"
+  },
+  {
+    "de": "zusätzlich",
+    "lv": "suplimentar",
+    "level": "B1"
+  },
+  {
+    "de": "Zutaten",
+    "de_article": "die",
+    "lv": "ingrediente",
+    "level": "B1"
+  },
+  {
+    "de": "Zweitsprache",
+    "de_article": "die",
+    "de_plural": "die Zweitsprachen",
+    "lv": "a doua limbă",
+    "level": "B1"
+  },
+  {
+    "de": "zählen",
+    "lv": "a număra",
+    "level": "B1"
+  },
+  {
+    "de": "ängstlich",
+    "lv": "fricos",
+    "level": "B1"
+  },
+  {
+    "de": "öfter",
+    "lv": "mai des",
+    "level": "B1"
+  },
+  {
+    "de": "Übernachtung",
+    "de_article": "die",
+    "de_plural": "die Übernachtungen",
+    "lv": "cazare",
+    "level": "B1"
+  },
+  {
+    "de": "überprüfen",
+    "lv": "a verifica",
+    "level": "B1"
+  },
+  {
+    "de": "Überraschung",
+    "de_article": "die",
+    "de_plural": "die Überraschungen",
+    "lv": "surpriză",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzer",
+    "de_article": "der",
+    "de_plural": "die Übersetzer",
+    "lv": "traducător",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzung",
+    "de_article": "die",
+    "de_plural": "die Übersetzungen",
+    "lv": "traducere",
+    "level": "B1"
+  },
+  {
+    "de": "Überstunde",
+    "de_article": "die",
+    "de_plural": "die Überstunden",
+    "lv": "oră suplimentară",
+    "level": "B1"
+  },
+  {
+    "de": "Überweisung",
+    "de_article": "die",
+    "de_plural": "die Überweisungen",
+    "lv": "transfer bancar",
+    "level": "B1"
+  },
+  {
+    "de": "Überzeugung",
+    "de_article": "die",
+    "de_plural": "die Überzeugungen",
+    "lv": "convingere",
+    "level": "B1"
   }
 ];
 

@@ -31038,6 +31038,491 @@ const A1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abfliegen",
+    "lv": "odlatywać",
+    "level": "A1"
+  },
+  {
+    "de": "ankreuzen",
+    "lv": "zakreślać krzyżykiem",
+    "level": "A1"
+  },
+  {
+    "de": "Ansage",
+    "de_article": "die",
+    "de_plural": "die Ansagen",
+    "lv": "komunikat",
+    "level": "A1"
+  },
+  {
+    "de": "Apartment",
+    "de_article": "das",
+    "de_plural": "die Apartments",
+    "lv": "apartament",
+    "level": "A1"
+  },
+  {
+    "de": "Arbeitsplatz",
+    "de_article": "der",
+    "de_plural": "die Arbeitsplätze",
+    "lv": "miejsce pracy",
+    "level": "A1"
+  },
+  {
+    "de": "Ausflug",
+    "de_article": "der",
+    "de_plural": "die Ausflüge",
+    "lv": "wycieczka",
+    "level": "A1"
+  },
+  {
+    "de": "ausfüllen",
+    "lv": "wypełniać",
+    "level": "A1"
+  },
+  {
+    "de": "Ausgang",
+    "de_article": "der",
+    "de_plural": "die Ausgänge",
+    "lv": "wyjście",
+    "level": "A1"
+  },
+  {
+    "de": "Auskunft",
+    "de_article": "die",
+    "de_plural": "die Auskünfte",
+    "lv": "informacja",
+    "level": "A1"
+  },
+  {
+    "de": "Ausland",
+    "de_article": "das",
+    "lv": "zagranica",
+    "level": "A1"
+  },
+  {
+    "de": "Ausländer",
+    "de_article": "der",
+    "de_plural": "die Ausländer",
+    "lv": "cudzoziemiec",
+    "level": "A1"
+  },
+  {
+    "de": "ausmachen",
+    "lv": "wyłączać",
+    "level": "A1"
+  },
+  {
+    "de": "Aussage",
+    "de_article": "die",
+    "de_plural": "die Aussagen",
+    "lv": "wypowiedź",
+    "level": "A1"
+  },
+  {
+    "de": "aussehen",
+    "lv": "wyglądać",
+    "level": "A1"
+  },
+  {
+    "de": "Baby",
+    "de_article": "das",
+    "de_plural": "die Babys",
+    "lv": "niemowlę",
+    "level": "A1"
+  },
+  {
+    "de": "buchstabieren",
+    "lv": "przeliterować",
+    "level": "A1"
+  },
+  {
+    "de": "circa",
+    "lv": "około",
+    "level": "A1"
+  },
+  {
+    "de": "daneben",
+    "lv": "obok",
+    "level": "A1"
+  },
+  {
+    "de": "danke",
+    "lv": "dziękuję",
+    "level": "A1"
+  },
+  {
+    "de": "Deutsche",
+    "de_article": "der",
+    "de_plural": "die Deutschen",
+    "lv": "Niemiec",
+    "level": "A1"
+  },
+  {
+    "de": "Deutschland",
+    "lv": "Niemcy",
+    "level": "A1"
+  },
+  {
+    "de": "Disco",
+    "de_article": "die",
+    "de_plural": "die Discos",
+    "lv": "dyskoteka",
+    "level": "A1"
+  },
+  {
+    "de": "Doppelzimmer",
+    "de_article": "das",
+    "de_plural": "die Doppelzimmer",
+    "lv": "pokój dwuosobowy",
+    "level": "A1"
+  },
+  {
+    "de": "Durchsage",
+    "de_article": "die",
+    "de_plural": "die Durchsagen",
+    "lv": "komunikat przez głośnik",
+    "level": "A1"
+  },
+  {
+    "de": "duschen",
+    "lv": "brać prysznic",
+    "level": "A1"
+  },
+  {
+    "de": "Ehefrau",
+    "de_article": "die",
+    "de_plural": "die Ehefrauen",
+    "lv": "żona",
+    "level": "A1"
+  },
+  {
+    "de": "Ehemann",
+    "de_article": "der",
+    "de_plural": "die Ehemänner",
+    "lv": "mąż",
+    "level": "A1"
+  },
+  {
+    "de": "einkaufen",
+    "lv": "robić zakupy",
+    "level": "A1"
+  },
+  {
+    "de": "Einzelzimmer",
+    "de_article": "das",
+    "de_plural": "die Einzelzimmer",
+    "lv": "pokój jednoosobowy",
+    "level": "A1"
+  },
+  {
+    "de": "Entschuldigung",
+    "de_article": "die",
+    "de_plural": "die Entschuldigungen",
+    "lv": "przeprosiny",
+    "level": "A1"
+  },
+  {
+    "de": "Erwachsene",
+    "de_article": "der",
+    "de_plural": "die Erwachsenen",
+    "lv": "dorosły",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrkarte",
+    "de_article": "die",
+    "de_plural": "die Fahrkarten",
+    "lv": "bilet",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrrad",
+    "de_article": "das",
+    "de_plural": "die Fahrräder",
+    "lv": "rower",
+    "level": "A1"
+  },
+  {
+    "de": "Familienname",
+    "de_article": "der",
+    "de_plural": "die Familiennamen",
+    "lv": "nazwisko",
+    "level": "A1"
+  },
+  {
+    "de": "Finne",
+    "de_article": "der",
+    "de_plural": "die Finnen",
+    "lv": "Fin",
+    "level": "A1"
+  },
+  {
+    "de": "Finnin",
+    "de_article": "die",
+    "de_plural": "die Finninnen",
+    "lv": "Finka",
+    "level": "A1"
+  },
+  {
+    "de": "Finnland",
+    "lv": "Finlandia",
+    "level": "A1"
+  },
+  {
+    "de": "Freizeit",
+    "de_article": "die",
+    "de_plural": "die Freizeiten",
+    "lv": "czas wolny",
+    "level": "A1"
+  },
+  {
+    "de": "Frühjahr",
+    "de_article": "das",
+    "de_plural": "die Frühjahre",
+    "lv": "wiosna",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsjahr",
+    "de_article": "das",
+    "de_plural": "die Geburtsjahre",
+    "lv": "rok urodzenia",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsort",
+    "de_article": "der",
+    "de_plural": "die Geburtsorte",
+    "lv": "miejsce urodzenia",
+    "level": "A1"
+  },
+  {
+    "de": "geschlossen",
+    "lv": "zamknięty",
+    "level": "A1"
+  },
+  {
+    "de": "geöffnet",
+    "lv": "otwarty",
+    "level": "A1"
+  },
+  {
+    "de": "hallo",
+    "lv": "cześć",
+    "level": "A1"
+  },
+  {
+    "de": "Hausaufgabe",
+    "de_article": "die",
+    "de_plural": "die Hausaufgaben",
+    "lv": "zadanie domowe",
+    "level": "A1"
+  },
+  {
+    "de": "Hausmann",
+    "de_article": "der",
+    "de_plural": "die Hausmänner",
+    "lv": "mężczyzna prowadzący dom",
+    "level": "A1"
+  },
+  {
+    "de": "Hobby",
+    "de_article": "das",
+    "de_plural": "die Hobbys",
+    "lv": "hobby",
+    "level": "A1"
+  },
+  {
+    "de": "kriegen",
+    "lv": "dostawać",
+    "level": "A1"
+  },
+  {
+    "de": "man",
+    "lv": "się",
+    "level": "A1"
+  },
+  {
+    "de": "Mexikaner",
+    "de_article": "der",
+    "de_plural": "die Mexikaner",
+    "lv": "Meksykanin",
+    "level": "A1"
+  },
+  {
+    "de": "Mexiko",
+    "lv": "Meksyk",
+    "level": "A1"
+  },
+  {
+    "de": "minus",
+    "lv": "minus",
+    "level": "A1"
+  },
+  {
+    "de": "mitbringen",
+    "lv": "przynosić",
+    "level": "A1"
+  },
+  {
+    "de": "mitkommen",
+    "lv": "iść razem",
+    "level": "A1"
+  },
+  {
+    "de": "möchten",
+    "lv": "chcieć",
+    "level": "A1"
+  },
+  {
+    "de": "Oma",
+    "de_article": "die",
+    "de_plural": "die Omas",
+    "lv": "babcia",
+    "level": "A1"
+  },
+  {
+    "de": "Opa",
+    "de_article": "der",
+    "de_plural": "die Opas",
+    "lv": "dziadek",
+    "level": "A1"
+  },
+  {
+    "de": "Papiere",
+    "de_article": "die",
+    "lv": "dokumenty",
+    "level": "A1"
+  },
+  {
+    "de": "plus",
+    "lv": "plus",
+    "level": "A1"
+  },
+  {
+    "de": "Praktikum",
+    "de_article": "das",
+    "de_plural": "die Praktika",
+    "lv": "praktyka",
+    "level": "A1"
+  },
+  {
+    "de": "Praxis",
+    "de_article": "die",
+    "de_plural": "die Praxen",
+    "lv": "gabinet lekarski",
+    "level": "A1"
+  },
+  {
+    "de": "später",
+    "lv": "później",
+    "level": "A1"
+  },
+  {
+    "de": "Studium",
+    "de_article": "das",
+    "de_plural": "die Studien",
+    "lv": "studia",
+    "level": "A1"
+  },
+  {
+    "de": "Test",
+    "de_article": "der",
+    "de_plural": "die Tests",
+    "lv": "test",
+    "level": "A1"
+  },
+  {
+    "de": "tschüss",
+    "lv": "cześć",
+    "level": "A1"
+  },
+  {
+    "de": "Türke",
+    "de_article": "der",
+    "de_plural": "die Türken",
+    "lv": "Turek",
+    "level": "A1"
+  },
+  {
+    "de": "Verkäufer",
+    "de_article": "der",
+    "de_plural": "die Verkäufer",
+    "lv": "sprzedawca",
+    "level": "A1"
+  },
+  {
+    "de": "Vermieter",
+    "de_article": "der",
+    "de_plural": "die Vermieter",
+    "lv": "wynajmujący",
+    "level": "A1"
+  },
+  {
+    "de": "wir",
+    "lv": "my",
+    "level": "A1"
+  },
+  {
+    "de": "Woche",
+    "de_article": "die",
+    "de_plural": "die Wochen",
+    "lv": "tydzień",
+    "level": "A1"
+  },
+  {
+    "de": "woher",
+    "lv": "skąd",
+    "level": "A1"
+  },
+  {
+    "de": "wohin",
+    "lv": "dokąd",
+    "level": "A1"
+  },
+  {
+    "de": "wohnen",
+    "lv": "mieszkać",
+    "level": "A1"
+  },
+  {
+    "de": "Wohnung",
+    "de_article": "die",
+    "de_plural": "die Wohnungen",
+    "lv": "mieszkanie",
+    "level": "A1"
+  },
+  {
+    "de": "Wort",
+    "de_article": "das",
+    "de_plural": "die Wörter",
+    "lv": "słowo",
+    "level": "A1"
+  },
+  {
+    "de": "wunderbar",
+    "lv": "cudowny",
+    "level": "A1"
+  },
+  {
+    "de": "zahlen",
+    "lv": "płacić",
+    "level": "A1"
+  },
+  {
+    "de": "Zeitung",
+    "de_article": "die",
+    "de_plural": "die Zeitungen",
+    "lv": "gazeta",
+    "level": "A1"
+  },
+  {
+    "de": "überweisen",
+    "lv": "przelewać",
+    "level": "A1"
   }
 ];
 

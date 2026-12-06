@@ -30988,6 +30988,491 @@ const A1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abfliegen",
+    "lv": "elrepül",
+    "level": "A1"
+  },
+  {
+    "de": "ankreuzen",
+    "lv": "bejelöl",
+    "level": "A1"
+  },
+  {
+    "de": "Ansage",
+    "de_article": "die",
+    "de_plural": "die Ansagen",
+    "lv": "bemondás",
+    "level": "A1"
+  },
+  {
+    "de": "Apartment",
+    "de_article": "das",
+    "de_plural": "die Apartments",
+    "lv": "apartman",
+    "level": "A1"
+  },
+  {
+    "de": "Arbeitsplatz",
+    "de_article": "der",
+    "de_plural": "die Arbeitsplätze",
+    "lv": "munkahely",
+    "level": "A1"
+  },
+  {
+    "de": "Ausflug",
+    "de_article": "der",
+    "de_plural": "die Ausflüge",
+    "lv": "kirándulás",
+    "level": "A1"
+  },
+  {
+    "de": "ausfüllen",
+    "lv": "kitölt",
+    "level": "A1"
+  },
+  {
+    "de": "Ausgang",
+    "de_article": "der",
+    "de_plural": "die Ausgänge",
+    "lv": "kijárat",
+    "level": "A1"
+  },
+  {
+    "de": "Auskunft",
+    "de_article": "die",
+    "de_plural": "die Auskünfte",
+    "lv": "felvilágosítás",
+    "level": "A1"
+  },
+  {
+    "de": "Ausland",
+    "de_article": "das",
+    "lv": "külföld",
+    "level": "A1"
+  },
+  {
+    "de": "Ausländer",
+    "de_article": "der",
+    "de_plural": "die Ausländer",
+    "lv": "külföldi",
+    "level": "A1"
+  },
+  {
+    "de": "ausmachen",
+    "lv": "kikapcsol",
+    "level": "A1"
+  },
+  {
+    "de": "Aussage",
+    "de_article": "die",
+    "de_plural": "die Aussagen",
+    "lv": "kijelentés",
+    "level": "A1"
+  },
+  {
+    "de": "aussehen",
+    "lv": "kinéz",
+    "level": "A1"
+  },
+  {
+    "de": "Baby",
+    "de_article": "das",
+    "de_plural": "die Babys",
+    "lv": "csecsemő",
+    "level": "A1"
+  },
+  {
+    "de": "buchstabieren",
+    "lv": "betűz",
+    "level": "A1"
+  },
+  {
+    "de": "circa",
+    "lv": "körülbelül",
+    "level": "A1"
+  },
+  {
+    "de": "daneben",
+    "lv": "mellette",
+    "level": "A1"
+  },
+  {
+    "de": "danke",
+    "lv": "köszönöm",
+    "level": "A1"
+  },
+  {
+    "de": "Deutsche",
+    "de_article": "der",
+    "de_plural": "die Deutschen",
+    "lv": "német",
+    "level": "A1"
+  },
+  {
+    "de": "Deutschland",
+    "lv": "Németország",
+    "level": "A1"
+  },
+  {
+    "de": "Disco",
+    "de_article": "die",
+    "de_plural": "die Discos",
+    "lv": "diszkó",
+    "level": "A1"
+  },
+  {
+    "de": "Doppelzimmer",
+    "de_article": "das",
+    "de_plural": "die Doppelzimmer",
+    "lv": "kétágyas szoba",
+    "level": "A1"
+  },
+  {
+    "de": "Durchsage",
+    "de_article": "die",
+    "de_plural": "die Durchsagen",
+    "lv": "hangosbemondás",
+    "level": "A1"
+  },
+  {
+    "de": "duschen",
+    "lv": "zuhanyozik",
+    "level": "A1"
+  },
+  {
+    "de": "Ehefrau",
+    "de_article": "die",
+    "de_plural": "die Ehefrauen",
+    "lv": "feleség",
+    "level": "A1"
+  },
+  {
+    "de": "Ehemann",
+    "de_article": "der",
+    "de_plural": "die Ehemänner",
+    "lv": "férj",
+    "level": "A1"
+  },
+  {
+    "de": "einkaufen",
+    "lv": "bevásárol",
+    "level": "A1"
+  },
+  {
+    "de": "Einzelzimmer",
+    "de_article": "das",
+    "de_plural": "die Einzelzimmer",
+    "lv": "egyágyas szoba",
+    "level": "A1"
+  },
+  {
+    "de": "Entschuldigung",
+    "de_article": "die",
+    "de_plural": "die Entschuldigungen",
+    "lv": "bocsánatkérés",
+    "level": "A1"
+  },
+  {
+    "de": "Erwachsene",
+    "de_article": "der",
+    "de_plural": "die Erwachsenen",
+    "lv": "felnőtt",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrkarte",
+    "de_article": "die",
+    "de_plural": "die Fahrkarten",
+    "lv": "menetjegy",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrrad",
+    "de_article": "das",
+    "de_plural": "die Fahrräder",
+    "lv": "kerékpár",
+    "level": "A1"
+  },
+  {
+    "de": "Familienname",
+    "de_article": "der",
+    "de_plural": "die Familiennamen",
+    "lv": "vezetéknév",
+    "level": "A1"
+  },
+  {
+    "de": "Finne",
+    "de_article": "der",
+    "de_plural": "die Finnen",
+    "lv": "finn férfi",
+    "level": "A1"
+  },
+  {
+    "de": "Finnin",
+    "de_article": "die",
+    "de_plural": "die Finninnen",
+    "lv": "finn nő",
+    "level": "A1"
+  },
+  {
+    "de": "Finnland",
+    "lv": "Finnország",
+    "level": "A1"
+  },
+  {
+    "de": "Freizeit",
+    "de_article": "die",
+    "de_plural": "die Freizeiten",
+    "lv": "szabadidő",
+    "level": "A1"
+  },
+  {
+    "de": "Frühjahr",
+    "de_article": "das",
+    "de_plural": "die Frühjahre",
+    "lv": "tavasz",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsjahr",
+    "de_article": "das",
+    "de_plural": "die Geburtsjahre",
+    "lv": "születési év",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsort",
+    "de_article": "der",
+    "de_plural": "die Geburtsorte",
+    "lv": "születési hely",
+    "level": "A1"
+  },
+  {
+    "de": "geschlossen",
+    "lv": "zárva",
+    "level": "A1"
+  },
+  {
+    "de": "geöffnet",
+    "lv": "nyitva",
+    "level": "A1"
+  },
+  {
+    "de": "hallo",
+    "lv": "szia",
+    "level": "A1"
+  },
+  {
+    "de": "Hausaufgabe",
+    "de_article": "die",
+    "de_plural": "die Hausaufgaben",
+    "lv": "házi feladat",
+    "level": "A1"
+  },
+  {
+    "de": "Hausmann",
+    "de_article": "der",
+    "de_plural": "die Hausmänner",
+    "lv": "háztartásbeli férfi",
+    "level": "A1"
+  },
+  {
+    "de": "Hobby",
+    "de_article": "das",
+    "de_plural": "die Hobbys",
+    "lv": "hobbi",
+    "level": "A1"
+  },
+  {
+    "de": "kriegen",
+    "lv": "kap",
+    "level": "A1"
+  },
+  {
+    "de": "man",
+    "lv": "az ember",
+    "level": "A1"
+  },
+  {
+    "de": "Mexikaner",
+    "de_article": "der",
+    "de_plural": "die Mexikaner",
+    "lv": "mexikói",
+    "level": "A1"
+  },
+  {
+    "de": "Mexiko",
+    "lv": "Mexikó",
+    "level": "A1"
+  },
+  {
+    "de": "minus",
+    "lv": "mínusz",
+    "level": "A1"
+  },
+  {
+    "de": "mitbringen",
+    "lv": "magával hoz",
+    "level": "A1"
+  },
+  {
+    "de": "mitkommen",
+    "lv": "velünk jön",
+    "level": "A1"
+  },
+  {
+    "de": "möchten",
+    "lv": "szeretne",
+    "level": "A1"
+  },
+  {
+    "de": "Oma",
+    "de_article": "die",
+    "de_plural": "die Omas",
+    "lv": "nagymama",
+    "level": "A1"
+  },
+  {
+    "de": "Opa",
+    "de_article": "der",
+    "de_plural": "die Opas",
+    "lv": "nagypapa",
+    "level": "A1"
+  },
+  {
+    "de": "Papiere",
+    "de_article": "die",
+    "lv": "iratok",
+    "level": "A1"
+  },
+  {
+    "de": "plus",
+    "lv": "plusz",
+    "level": "A1"
+  },
+  {
+    "de": "Praktikum",
+    "de_article": "das",
+    "de_plural": "die Praktika",
+    "lv": "szakmai gyakorlat",
+    "level": "A1"
+  },
+  {
+    "de": "Praxis",
+    "de_article": "die",
+    "de_plural": "die Praxen",
+    "lv": "rendelő",
+    "level": "A1"
+  },
+  {
+    "de": "später",
+    "lv": "később",
+    "level": "A1"
+  },
+  {
+    "de": "Studium",
+    "de_article": "das",
+    "de_plural": "die Studien",
+    "lv": "tanulmányok",
+    "level": "A1"
+  },
+  {
+    "de": "Test",
+    "de_article": "der",
+    "de_plural": "die Tests",
+    "lv": "teszt",
+    "level": "A1"
+  },
+  {
+    "de": "tschüss",
+    "lv": "szia",
+    "level": "A1"
+  },
+  {
+    "de": "Türke",
+    "de_article": "der",
+    "de_plural": "die Türken",
+    "lv": "török",
+    "level": "A1"
+  },
+  {
+    "de": "Verkäufer",
+    "de_article": "der",
+    "de_plural": "die Verkäufer",
+    "lv": "eladó",
+    "level": "A1"
+  },
+  {
+    "de": "Vermieter",
+    "de_article": "der",
+    "de_plural": "die Vermieter",
+    "lv": "bérbeadó",
+    "level": "A1"
+  },
+  {
+    "de": "wir",
+    "lv": "mi",
+    "level": "A1"
+  },
+  {
+    "de": "Woche",
+    "de_article": "die",
+    "de_plural": "die Wochen",
+    "lv": "hét",
+    "level": "A1"
+  },
+  {
+    "de": "woher",
+    "lv": "honnan",
+    "level": "A1"
+  },
+  {
+    "de": "wohin",
+    "lv": "hová",
+    "level": "A1"
+  },
+  {
+    "de": "wohnen",
+    "lv": "lakik",
+    "level": "A1"
+  },
+  {
+    "de": "Wohnung",
+    "de_article": "die",
+    "de_plural": "die Wohnungen",
+    "lv": "lakás",
+    "level": "A1"
+  },
+  {
+    "de": "Wort",
+    "de_article": "das",
+    "de_plural": "die Wörter",
+    "lv": "szó",
+    "level": "A1"
+  },
+  {
+    "de": "wunderbar",
+    "lv": "csodálatos",
+    "level": "A1"
+  },
+  {
+    "de": "zahlen",
+    "lv": "fizet",
+    "level": "A1"
+  },
+  {
+    "de": "Zeitung",
+    "de_article": "die",
+    "de_plural": "die Zeitungen",
+    "lv": "újság",
+    "level": "A1"
+  },
+  {
+    "de": "überweisen",
+    "lv": "átutal",
+    "level": "A1"
   }
 ];
 

@@ -28756,6 +28756,4448 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "haluta",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "-lle",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "haku",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "luona",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "kymmenen",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "mistä",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "mihin",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "tällä kertaa",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "saalis",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "kurja",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "susi",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "millä",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "palvelija",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "kilo",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "laskea",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "euro",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "irvistää",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "aita",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "purje",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "ryöstö",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "tieto",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "huvila",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "majoitus",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "korvata",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "taso",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "poika",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "rehellisyys",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "näkökulma",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "serkku",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "trumpetti",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "huimausta tunteva",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "pyyhkiä",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "renki",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "viehätys",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "pasta",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "piika",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "mistä",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "ottaa kiinni",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "berliiniläinen",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "lipasto",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "leikata",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "villakoira",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "alas",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "vuorossa",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "kadonnut",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "paholainen",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "äiti",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "päällä",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "isä",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "dollari",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "tappaa",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "kaveri",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "selvittää",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "vielä kerran",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "tavarat",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "kenraali",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "pomo",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "napata",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "tehdä",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "murhata",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "jotakin",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "ilmiselvästi",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "kaukainen",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "jättää jälkeensä",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "drinkki",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "kohtalo",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "ilmestyä",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "varastaa",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "antaa anteeksi",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "häipyä",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "huolestunut",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "sikäli kuin",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "hirviö",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "rentoutua",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "tehtävä",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "diili",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "mihin",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "tulla sisään",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "mennä sinne",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "tulla ulos",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "päättäväinen",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "seis",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "prinssi",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "prinsessa",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "pila",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "ihana",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "tuhat",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "amerikkalainen",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "englantilainen",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "enkeli",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "miekka",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "hulluus",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "kirottu",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "ei",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "takapuoli",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "vankila",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "amerikkalainen",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "maili",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "ennakoida",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "jatkaa",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "päästä eroon",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "selli",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "joku",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "mihin",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "hiertynyt",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "tutkia",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "muualla",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "venäläinen",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "punta",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "itkeä",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "lähteä pois",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "juosta pois",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "jättiläinen",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "rakentaa",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "juutalainen",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "likainen",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "koskea",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "saada ulos",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "edelleen",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "tarina",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "pappi",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "sentään",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "lääketieteellinen",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "ehdottomasti",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "maailmankaikkeus",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "miehistö",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "astua sisään",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "ottaa pois",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "Herra Jumala",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "siunata",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "puhua loppuun",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "luoda",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "pelkuri",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "seksuaalinen",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "poiketa",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "aktivoida",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "kasvaa aikuiseksi",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "hämmästyttävä",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "sentti",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "kiinalainen",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "ratsu",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "sen sijaan että",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "jatkaa matkaa",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "kirota",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "panttivanki",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "huijata",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "soturi",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "keisari",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "sen takana",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "espanjalainen",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "erinomaisesti",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "mitä",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "tarkistaa",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "aseistaa",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "tarkastaja",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "tulla takaisin",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "pidättää",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "raivo",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "komentaja",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "täten",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "mennä sisään",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "koe",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "hankkia",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "kirous",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "dramaattinen",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "omistus",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "vakooja",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "taika",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "ikuisuus",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "toimia",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "anoa",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "kreivi",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "vessa",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "pilata",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "senaattori",
+    "level": "B2"
+  },
+  {
+    "de": "zu Recht",
+    "lv": "syystä",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "ottaa yhteyttä",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "nuorukainen",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "piipata",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "terroristi",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "vaikuttava",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "rikkoutua",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "nykyään",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "kuvernööri",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "raketti",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "hävitä",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "aavistaa",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "vaikuttunut",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "vuoksi",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "visio",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "sen sijaan",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "ritari",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "alkaa",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "painajainen",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "olento",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "asiakas",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "tiikeri",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "typerä",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "varmasti",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "siirtää",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "ranskalainen",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "oppitunti",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "timantti",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "maaginen",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "jäädä tänne",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "joku",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "aplodit",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "yhdistää",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "motiivi",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "pissata",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "mennä ulos",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "puolustautua",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "legenda",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "pikkuruinen",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "hölynpöly",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "italialainen",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "tehdä yhteistyötä",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "näkyvyys",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "jälleen",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "todellisuus",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "nuorempi",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "jokin",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "peto",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "pamaus",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "korjaus",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "brittiläinen",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "kokous",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "tekninen",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "palkata",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "leikata pois",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "laskea",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "vastahakoisesti",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "japanilainen",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "näkymätön",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "lopettaa puhelu",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "robotti",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "istuutua",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "edesmennyt",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "keksiä",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "kiinalainen",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "kestää",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "heittää pois",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "klovni",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "uima-allas",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "miksi",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "rankka",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "komisario",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "vaihe",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "kassakaappi",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "mitä",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "viedä läpi",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "kuolla nälkään",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "ajaa pois",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "haavoittaa",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "nalle",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "ensin",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "ammukset",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "merkki",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "roina",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "ei minkäänlainen",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "avaruusolio",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "välttyä",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "kohteliaisuus",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "viestin",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "temppeli",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "päiväkirja",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "ammattimainen",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "sitoa",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "tartuttaa",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "versio",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "hop",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "paroni",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "vaihtoehto",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "inhottava",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "klassinen",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "sujua",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "avustaja",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "kaivata",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "hyödyllinen",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "narista",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "velho",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "luutnantti",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "looginen",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "cowboy",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "friikki",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "omituinen",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "luotettavuus",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "hampaisto",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "kokeilla",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "rakastaja",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "jengi",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "leski",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "päämies",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "kikattaa",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "kääpiö",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "amiraali",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "ainutlaatuinen",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "siunaus",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "perverssi",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "motelli",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "merirosvo",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "nimetön",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "varmistaa",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "traaginen",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "kidutus",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "nuoli",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "yli",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "ryöstää",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "lainata",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "karata",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "käyttää hyväksi",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "jälki",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "tyhmä",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "koota",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "muuten",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "muuten",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "viehättävä",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "ilkeä",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "luovuttaa",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "lyödä",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "näky",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "säästää",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "auts",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "voittaja",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "teini",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "valmentaja",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "hellästi",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "sinkku",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "peto",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "valtaistuin",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "riskialtis",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "aloittaa",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "rosvo",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "tuotantokausi",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "ajoitus",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "onnistua",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "varmistua",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "kirkua",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "salaperäinen",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "juoma",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "osallistua",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "valtava",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "tieteellinen",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "kooma",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "tajuton",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "hai",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "sireeni",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "vaunut",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "mato",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "ajaa eteen",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "amerikkalainen jalkapallo",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "tehdä vaikutus",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "palkata",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "sydänkohtaus",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "sivilisaatio",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "tarkoittaa",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "loppujen lopuksi",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "viski",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "hörhö",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "sukkula",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "herttua",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "pääsy",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "paukkua",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "ajaa sinne",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "pitää loitolla",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "inspiroida",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "moraalinen",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "psykiatri",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "adoptoida",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "kardinaali",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "ilmiantaja",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "tatuointi",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "paljon",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "viidakko",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "strategia",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "upota",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "kapinallinen",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "ei mihinkään",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "kännissä",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "tunnustaa",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "uhkaava",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "hurraa",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "vastustaa",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "ääliö",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "saada selville",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "viattomuus",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "anturi",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "naapurusto",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "saada aikaan",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "flirttailla",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "lainata",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "siviili",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "pakko",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "päästä pois",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "maisterintutkinto",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "pääministeri",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "jakso",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "sarja",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "kerjätä",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "ainutkertainen",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "lähtö",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "japanilainen",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "galaksi",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "kapina",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "melodia",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "argumentti",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "naiivi",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "tehdä yhteistyötä",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "laatia",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "lentokone",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "laatikko",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "rekisteröidä",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "vetää sisään",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "säilyttää",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "sikari",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "baseball",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "mukaan",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "puhdas",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "jolloin",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "seremonia",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "tunne",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "kokaiini",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "tönäistä",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "itsekäs",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "saada valmiiksi",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "tänne",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "haudata",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "matka",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "toivoton",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "peittää",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "illallinen",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "päästää sisään",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "sektori",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "kreikkalainen",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "avioliitto",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "antiikkinen",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "arabialainen",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "hento",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "geneettinen",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "pilaantunut",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "marssi",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "sairas",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "kohtaus",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "senttimetri",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "yhdistelmä",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "puukottaa kuoliaaksi",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "halloween",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "tavallaan",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "huomattava",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "roskaväki",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "toisella kertaa",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "nimittää",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "teloittaa",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "profiili",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "uskomaton",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "maailmanlaajuisesti",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "lippu",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "lähestyä",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "helmi",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "biologinen",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "rikoskumppani",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "metsänvartija",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "juuri",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "tuottaja",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "monimutkainen",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "viestiä",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "kuljeskella",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "kunniamerkki",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "ulottuvuus",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "patsas",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "pukki",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "kollikissa",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "divisioona",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "räjähtää",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "äiti",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "valas",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "tuijottaa",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "taivaallinen",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "panna päähän",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "karjatila",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "meteli",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "vähennys",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "ohjelmoida",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "mässäillä",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "ruumiinavaus",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "sekaisin",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "moittia",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "ylhäinen",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "määrätä",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "provosoida",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "nimetä",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "selvitä",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "profeetta",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "mafia",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "päästää ulos",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "elää edelleen",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "samurai",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "taajuus",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "tikittää",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "yksinkertainen",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "kateellinen",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "asema",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "jääkylmä",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "karkottaa",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "roisto",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "kommunisti",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "perustua",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "sössiä",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "italialainen",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "sujut",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "fyysinen",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "mestari",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "lennonjohtotorni",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "hankkia",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "keiju",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "kasvot",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "pitää yhtä",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "poistua rivistä",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "teeskennellä",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "sillä välin",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "vaivata",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "herättää",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "tuottaa",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "sijainti",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "osua ohi",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "yksinäisyys",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "tulla kyytiin",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "hovimestari",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "hamstrata",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "kelvata",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "konna",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "drooni",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "meksikolainen",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "krouvi",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "skannata",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "jättää pois",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "huuto",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "hallitsija",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "poistaa käytöstä",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "kasvain",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "tulla perässä",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "sama",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "käydä",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "imeskellä",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "joka tapauksessa",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "kaava",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "tällä hetkellä",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "katolinen",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "britti",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "huomata",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "kaiku",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "vinkua",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "lahjakas",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "voi ei",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "liittouma",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "pyöveli",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "käydä",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "tahra",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "tulla kotiin",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "salakuljettaa",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "paljastua",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "donitsi",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "viehätysvoima",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "masennus",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "romahtaa",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "runsas",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "piispa",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "kartano",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "rakastava",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "tajuta",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "tunkeilija",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "psykologinen",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "lesbo",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "kyyristyä",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "sähköinen",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "toisiaan kohtaan",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "välittää eteenpäin",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "hitti",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "pakettiauto",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "puuttua",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "nimikirjoitus",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "surkea",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "suo",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "takertua",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "kasino",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "terapeutti",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "ulottuvuus",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "moottoritie",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "kävellä ympäriinsä",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "psykopaatti",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "tuntikausia",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "helikopteri",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "tuoda tänne",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "tarkistus",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "aloittaa",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "jälkiruoka",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "pitää valmiina",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "kestää",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "asu",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "törmätä",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "suihkukone",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "toiminto",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "yäk",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "tulla alas",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "nousta",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "revolveri",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "periä",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "jakaa",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "psyykkinen",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "massiivinen",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "tyyli",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "sietää",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "romu",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "mennä pieleen",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "kiitollisuus",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "saada takaisin",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "tikari",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "finaali",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "astronautti",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "resurssi",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "logiikka",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "kolista",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "määritellä",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "jokainen",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "aiheuttaa",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "ensiluokkainen",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "ego",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "pako",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "jenkki",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "viedä",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "vaalia",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "löytää",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "sisältää",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "seota",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "hyötyä",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "puhaltaa",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "löyhkä",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "tähystys",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "kappale",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "tutkia",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "pyhyys",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "huutaa jollekulle",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "sijaisena",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "hallusinaatio",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "hirnua",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "nukkua",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "katsoa",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "surkea",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "pökerryksissä",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "hyvittää",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "irlantilainen",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "ärsyttävä",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "dynamiitti",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "alla",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "käänne",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "valtion",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "sviitti",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "hätiköity",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "verkkosivusto",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "katsoa",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "etuoikeus",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "tähtäin",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "intohimoinen",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "kuisti",
+    "level": "B2"
+  },
+  {
+    "de": "infrage stellen",
+    "lv": "kyseenalaistaa",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "seistä siellä",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "juosta pakoon",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "salamurhayritys",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "paljastaa",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "uskoa",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "jännittää",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "arkaluonteinen",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "alkukantainen",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "erinomainen",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "tutka",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "aine",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "heittää kolikkoa",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "revitty",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "pahvilaatikko",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "tauko",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "tulla tänne",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "ei suinkaan",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "keskittyminen",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "näyttää mallia",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "sulttaani",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "maanviljelijä",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "lähettää pois",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "liite",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "turnaus",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "ahtaus",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "nokoset",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "tässä",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "pussailla",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "bluffata",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "tästä",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "asentaa",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "hyökkääjä",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "arkisto",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "toistaiseksi",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "liiga",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "saarna",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "generaattori",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "partio",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "paljastaa",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "mitali",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "lude",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "poni",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "vapauttaa",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "komppania",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "hylky",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "impulssi",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "maahanhyökkäys",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "hengellinen",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "rutto",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "tutkija",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "tarjota",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "päästä perille",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "jonkun vuoksi",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "osallistaa",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "arabi",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "homoseksuaalinen",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "taikuus",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "budjetti",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "poiketa",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "komitea",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "korppikotka",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "tunnistaa",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "paraati",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "alttari",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "alkoholisti",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "kuriiri",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "evakuoida",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "autonkuljettaja",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "puolitoista",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "hänen takiaan",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig machen",
+    "lv": "jäljittää",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "kristillinen",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "tunnuslause",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "ruotsalainen",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "epäluuloinen",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "raivostua",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "tehdä selväksi",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "valitettava",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "tapahtua",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "kemikaali",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "ajaa päälle",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "pulputa",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "kallio",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "sähköposti",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "käydä koe-esiintymisessä",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "jeeppi",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "vangita",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "kellonaika",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "raivostua",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "myytti",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "jättimäinen",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "identtinen",
+    "level": "B2"
   }
 ];
 

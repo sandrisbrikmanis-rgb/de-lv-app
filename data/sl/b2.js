@@ -28756,6 +28756,4448 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "hoteti",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "k",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "iskanje",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "pri",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "deset",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "od česa",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "čemu",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "tokrat",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "ulov",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "zanič",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "volk",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "s čim",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "služabnik",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "kilogram",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "položiti",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "evro",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "skremžiti",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "ograja",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "jadro",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "rop",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "informacija",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "vila",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "prenočišče",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "povrniti",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "raven",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "deček",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "poštenost",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "perspektiva",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "bratranec",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "trobenta",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "omotičen",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "obrisati",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "hlapec",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "čar",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "testenine",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "dekla",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "iz česa",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "ujeti",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "Berlinčan",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "predalnik",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "obrezati",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "pudelj",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "dol",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "na vrsti",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "izgubljen",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "hudič",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "mama",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "na tem",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "oče",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "dolar",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "ubiti",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "prijatelj",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "ugotoviti",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "še enkrat",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "stvari",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "general",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "šef",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "zgrabiti",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "storiti",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "umoriti",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "nekaj",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "očitno",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "oddaljen",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "zapustiti",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "pijača",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "usoda",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "pojaviti se",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "ukrasti",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "odpustiti",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "pobegniti",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "zaskrbljen",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "kolikor",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "pošast",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "sprostiti se",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "misija",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "dogovor",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "na kaj",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "vstopiti",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "iti tja",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "priti ven",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "odločen",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "stop",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "princ",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "princesa",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "šala",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "čudovit",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "tisoč",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "ameriški",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "angleški",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "angel",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "meč",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "norost",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "preklet",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "ne",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "zadnjica",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "zapor",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "Američan",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "milja",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "predvideti",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "nadaljevati",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "znebiti se",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "celica",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "nekdo",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "na kaj",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "ranjen",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "preiskati",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "drugje",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "ruski",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "funt",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "jokati",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "oditi",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "zbežati",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "velikan",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "zgraditi",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "Jud",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "umazan",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "dotakniti se",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "izvleči",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "še naprej",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "zgodba",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "duhovnik",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "vendarle",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "medicinski",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "zagotovo",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "vesolje",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "posadka",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "vstopiti v",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "vzeti",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "Gospod Bog",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "blagosloviti",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "povedati do konca",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "ustvariti",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "strahopetec",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "spolen",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "oglasiti se",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "aktivirati",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "odraščati",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "osupljiv",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "cent",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "kitajski",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "konj",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "namesto",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "iti naprej",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "prekleti",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "talec",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "nalagati",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "bojevnik",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "cesar",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "za tem",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "španski",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "odlično",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "po čem",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "pogledati",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "oborožiti",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "inšpektor",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "vrniti se",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "aretirati",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "bes",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "poveljnik",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "s tem",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "iti noter",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "poskus",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "priskrbeti",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "prekletstvo",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "dramatičen",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "posest",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "vohun",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "čarovnija",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "večnost",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "ravnati",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "rotiti",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "grof",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "stranišče",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "uničiti",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "senator",
+    "level": "B2"
+  },
+  {
+    "de": "zu Recht",
+    "lv": "upravičeno",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "stopiti v stik",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "fant",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "piskati",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "terorist",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "impresiven",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "razbiti se",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "dandanes",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "guverner",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "raketa",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "podleči",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "slutiti",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "prevzet",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "zaradi",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "vizija",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "namesto tega",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "vitez",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "začeti se",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "nočna mora",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "bitje",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "stranka",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "tiger",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "neumen",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "gotovo",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "prestaviti",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "Francoz",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "lekcija",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "diamant",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "čaroben",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "ostati tukaj",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "nekdo",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "aplavz",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "združiti",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "motiv",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "lulati",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "iti ven",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "braniti se",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "legenda",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "drobcen",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "neumnost",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "italijanski",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "sodelovati",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "vidljivost",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "ponovno",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "resničnost",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "junior",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "kakšen",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "zver",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "pok",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "popravek",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "britanski",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "sestanek",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "tehničen",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "najeti",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "odrezati",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "izračunati",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "nerad",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "japonski",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "neviden",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "odložiti slušalko",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "robot",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "usesti se",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "pokojni",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "izmisliti si",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "Kitajec",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "zdržati",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "zavreči",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "klovn",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "bazen",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "zakaj",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "hud",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "komisar",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "faza",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "sef",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "česa",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "izpeljati",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "umreti od lakote",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "pregnati",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "raniti",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "plišasti medvedek",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "najprej",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "strelivo",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "znak",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "krama",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "nikakršen",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "vesoljec",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "uiti",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "poklon",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "medij",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "tempelj",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "dnevnik",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "profesionalen",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "zvezati",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "okužiti",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "različica",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "hop",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "baron",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "možnost",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "gnusen",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "klasičen",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "potekati",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "asistent",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "hrepeneti",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "koristen",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "cviliti",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "čarovnik",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "poročnik",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "logičen",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "kavboj",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "čudak",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "nenavaden",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "zanesljivost",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "zobovje",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "preizkusiti",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "ljubimec",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "tolpa",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "vdova",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "stranka",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "hihitati se",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "palček",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "admiral",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "edinstven",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "blagoslov",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "perverzen",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "motel",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "pirat",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "anonimen",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "zagotoviti",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "tragičen",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "mučenje",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "puščica",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "čez",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "oropati",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "posoditi",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "pobegniti",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "izkoristiti",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "odtis",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "neumen",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "zbrati",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "mimogrede",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "sicer",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "očarljiv",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "podel",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "izročiti",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "udariti",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "pogled",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "prizanesti",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "av",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "zmagovalec",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "najstnik",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "trener",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "nežno",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "samska oseba",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "zver",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "prestol",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "tvegan",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "nastopiti",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "razbojnik",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "sezona",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "časovna uskladitev",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "uspeti",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "prepričati se",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "vreščati",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "skrivnosten",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "napoj",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "sodelovati",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "ogromen",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "znanstven",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "koma",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "nezavesten",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "morski pes",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "sirena",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "kočija",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "črv",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "pripeljati se",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "ameriški nogomet",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "narediti vtis",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "najeti",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "srčni infarkt",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "civilizacija",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "pomeniti",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "navsezadnje",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "viski",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "norec",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "prevozni avtobus",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "vojvoda",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "dostop",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "treskati",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "peljati se tja",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "držati stran",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "navdihniti",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "moralen",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "psihiater",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "posvojiti",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "kardinal",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "informator",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "tetovaža",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "mnogokrat",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "džungla",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "strategija",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "potoniti",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "upornik",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "nikamor",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "pijan",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "spovedati se",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "grozeč",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "hura",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "upreti se",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "bebec",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "ugotoviti",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "nedolžnost",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "senzor",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "soseska",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "povzročiti",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "spogledovati se",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "izposoditi si",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "civilist",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "prisila",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "priti stran",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "magisterij",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "predsednik vlade",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "epizoda",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "komplet",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "beračiti",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "enkraten",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "odhod",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "Japonec",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "galaksija",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "upor",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "melodija",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "argument",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "naiven",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "sodelovati",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "izdelati",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "letalo",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "predal",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "registrirati",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "povleči noter",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "hraniti",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "cigara",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "bejzbol",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "po",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "čist",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "pri čemer",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "obred",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "čustvo",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "kokain",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "suniti",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "sebičen",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "dokončati",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "sem",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "zakopati",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "potovanje",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "brezupen",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "prekriti",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "večerja",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "spustiti noter",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "sektor",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "grški",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "poroka",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "antičen",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "arabski",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "nežen",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "genetski",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "pokvarjen",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "pohod",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "odštekan",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "napad",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "centimeter",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "kombinacija",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "zabosti",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "noč čarovnic",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "tako rekoč",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "izjemen",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "izmeček",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "drugič",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "imenovati",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "usmrtiti",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "profil",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "neverjeten",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "po vsem svetu",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "zastava",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "približevati se",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "biser",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "biološki",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "sokrivec",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "gozdni čuvaj",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "korenina",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "producent",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "zapleten",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "komunicirati",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "tavati naokoli",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "odlikovanje",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "doseg",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "kip",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "kozel",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "maček",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "divizija",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "eksplodirati",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "mamica",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "kit",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "strmeti v",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "nebeški",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "natakniti",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "ranč",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "hrup",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "odbitek",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "programirati",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "basati se",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "obdukcija",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "trčen",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "očitati",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "ugleden",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "določiti",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "izzivati",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "poimenovati",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "izmuzniti se",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "prerok",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "mafija",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "spustiti ven",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "živeti naprej",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "samuraj",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "frekvenca",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "tiktakati",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "preprost",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "nevoščljiv",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "status",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "leden",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "izgnati",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "baraba",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "komunist",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "temeljiti",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "zafrkniti",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "Italijan",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "kvit",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "fizičen",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "prvak",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "kontrolni stolp",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "stakniti",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "vila",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "obličje",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "držati skupaj",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "stopiti stran",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "pretvarjati se",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "medtem",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "mučiti",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "zbuditi",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "prinesti",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "lokacija",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "zgrešiti",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "osamljenost",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "peljati se zraven",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "butler",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "kopičiti",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "biti za kaj",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "lopov",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "dron",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "mehiški",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "krčma",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "skenirati",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "izpustiti",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "vpitje",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "vladar",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "deaktivirati",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "tumor",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "priti za",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "isti",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "obiskati",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "sesati",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "tako ali tako",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "formula",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "trenutno",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "katoliški",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "Britanec",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "opaziti",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "odmev",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "cviliti",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "nadarjen",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "ojoj",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "zavezništvo",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "krvnik",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "goditi se",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "madež",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "priti domov",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "tihotapiti",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "biti razkrinkan",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "krof",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "šarm",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "depresija",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "zrušiti se",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "obilen",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "škof",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "posestvo",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "ljubeč",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "zastopiti",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "vsiljivec",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "psihološki",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "lezbičen",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "skloniti se",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "elektronski",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "drug do drugega",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "posredovati",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "uspešnica",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "kombi",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "poseči",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "avtogram",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "beden",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "močvirje",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "oklepati se",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "igralnica",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "terapevt",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "razsežnost",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "avtocesta",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "hoditi naokoli",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "psihopat",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "ure in ure",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "helikopter",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "prinesti sem",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "pregled",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "začeti",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "sladica",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "imeti pripravljeno",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "prestati",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "oprava",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "zaleteti se v",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "reaktivno letalo",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "funkcija",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "fuj",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "priti dol",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "dvigniti se",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "revolver",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "pobrati denar",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "razdeliti",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "psihičen",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "masiven",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "videz",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "prenašati",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "kripa",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "spodleteti",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "hvaležnost",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "dobiti nazaj",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "bodalo",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "finale",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "astronavt",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "vir",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "logika",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "ropotati",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "opredeliti",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "vsakdo",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "nagnati",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "prvovrsten",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "ego",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "pobeg",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "jenki",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "odnesti",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "gojiti",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "najti",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "vsebovati",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "znoreti",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "imeti korist",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "pihati",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "smrad",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "ogledovanje",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "izvod",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "raziskovati",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "svetost",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "kričati na",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "namestniški",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "halucinacija",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "hrzati",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "spati",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "ogledati si",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "zanič",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "omamljen",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "popraviti",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "irski",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "nadležen",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "dinamit",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "spodaj",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "preobrat",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "državen",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "apartma",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "prenagljen",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "spletna stran",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "pogledati",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "privilegij",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "merek",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "strasten",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "veranda",
+    "level": "B2"
+  },
+  {
+    "de": "infrage stellen",
+    "lv": "postaviti pod vprašaj",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "stati tam",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "zbežati",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "atentat",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "razkriti",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "zaupati",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "napeti",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "kočljiv",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "primitiven",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "odličen",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "radar",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "snov",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "vreči kovanec",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "raztrgan",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "kartonska škatla",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "odmor",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "priti sem",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "nikakor",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "zbranost",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "pokazati",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "sultan",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "kmetovalec",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "poslati stran",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "priloga",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "turnir",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "utesnjenost",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "dremež",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "pri tem",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "ljubkovati se",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "blefirati",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "od tega",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "vgraditi",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "napadalec",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "arhiv",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "zaenkrat",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "liga",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "pridiga",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "generator",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "patrulja",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "razkriti",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "medalja",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "stenica",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "poni",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "sprostiti",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "četa",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "razbitina",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "spodbuda",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "invazija",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "duhoven",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "kuga",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "preiskovalec",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "plačati za",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "priti tja",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "na ljubo",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "vplesti",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "Arabec",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "homoseksualen",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "čarovništvo",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "proračun",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "oglasiti se",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "odbor",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "jastreb",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "prepoznati",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "parada",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "oltar",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "alkoholik",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "kurir",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "evakuirati",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "šofer",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "poldrugi",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "zaradi nje",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig machen",
+    "lv": "izslediti",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "krščanski",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "geslo",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "švedski",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "nezaupljiv",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "ponoreti",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "pojasniti",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "obžalovanja vreden",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "pripetiti se",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "kemikalija",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "povoziti",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "klepetati",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "pečina",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "e-pošta",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "iti na avdicijo",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "džip",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "ujeti",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "ura",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "ponoreti",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "mit",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "velikanski",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "enak",
+    "level": "B2"
   }
 ];
 

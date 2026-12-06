@@ -28756,6 +28756,4448 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "искам",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "към",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "търсене",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "при",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "десет",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "от какво",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "за какво",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "този път",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "улов",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "гаден",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "вълк",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "с какво",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "слуга",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "килограм",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "слагам • сложа",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "евро",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "изкривявам • изкривя",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "ограда",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "платно",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "грабеж",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "информация",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "вила",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "квартира",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "възстановявам • възстановя",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "ниво",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "момче",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "честност",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "перспектива",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "братовчед",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "тромпет",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "замаян",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "избърсвам • избърша",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "ратай",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "привлекателност",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "паста",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "слугиня",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "от какво",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "хващам • хвана",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "берлинчанин",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "скрин",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "подрязвам • подрежа",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "пудел",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "надолу",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "на ред",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "изгубен",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "дявол",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "мама",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "отгоре",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "татко",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "долар",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "убивам • убия",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "приятел",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "разбирам • разбера",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "още веднъж",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "неща",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "генерал",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "шеф",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "грабвам • грабна",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "причинявам • причиня",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "убивам • убия",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "нещо",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "очевидно",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "отдалечен",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "оставям • оставя",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "питие",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "съдба",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "появявам се • появя се",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "крада • открадна",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "прощавам • простя",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "изчезвам • изчезна",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "загрижен",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "доколкото",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "чудовище",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "отпускам се • отпусна се",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "мисия",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "сделка",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "на какво",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "влизам • вляза",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "отивам там • отида там",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "излизам • изляза",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "решителен",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "стоп",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "принц",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "принцеса",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "шега",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "прекрасен",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "хиляда",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "американски",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "английски",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "ангел",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "меч",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "лудост",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "проклет",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "не",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "задник",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "пандиз",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "американец",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "миля",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "предвиждам • предвидя",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "продължавам • продължа",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "отървавам се • отърва се",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "килия",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "някой",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "за какво",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "разранен",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "претърсвам • претърся",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "другаде",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "руски",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "паунд",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "рева • изрева",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "отивам си • отида си",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "бягам • избягам",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "великан",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "изграждам • изградя",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "евреин",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "мръсен",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "докосвам • докосна",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "изваждам • извадя",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "и занапред",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "история",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "свещеник",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "все пак",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "медицински",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "определено",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "вселена",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "екипаж",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "влизам в • вляза в",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "отнемам • отнема",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "Господ",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "благославям • благословя",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "доизказвам се • доизкажа се",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "създавам • създам",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "страхливец",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "сексуален",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "отбивам се • отбия се",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "активирам",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "израствам • израсна",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "удивителен",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "цент",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "китайски",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "кон",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "вместо",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "продължавам • продължа",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "проклинам • прокълна",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "заложник",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "измамвам • измамя",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "воин",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "император",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "зад това",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "испански",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "отлично",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "за какво",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "проверявам • проверя",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "въоръжавам • въоръжа",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "инспектор",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "връщам се • върна се",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "арестувам",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "гняв",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "командир",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "с настоящото",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "влизам • вляза",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "експеримент",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "осигурявам • осигуря",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "проклятие",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "драматичен",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "владение",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "шпионин",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "магия",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "вечност",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "действам",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "умолявам",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "граф",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "тоалетна",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "съсипвам • съсипя",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "сенатор",
+    "level": "B2"
+  },
+  {
+    "de": "zu Recht",
+    "lv": "с право",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "свързвам се • свържа се",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "момък",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "пиукам",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "терорист",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "впечатляващ",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "счупвам се • счупя се",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "в днешно време",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "губернатор",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "ракета",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "загубвам • загубя",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "предчувствам",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "впечатлен",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "поради",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "видение",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "вместо това",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "рицар",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "започвам • започна",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "кошмар",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "създание",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "клиент",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "тигър",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "глупав",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "сигурно",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "премествам • преместя",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "французин",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "урок",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "диамант",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "магически",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "оставам тук • остана тук",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "някой",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "аплодисменти",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "обединявам • обединя",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "мотив",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "пикая",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "излизам • изляза",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "защитавам се • защитя се",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "легенда",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "мъничък",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "глупост",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "италиански",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "сътруднича",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "видимост",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "отново",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "действителност",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "младши",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "някакъв",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "звяр",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "трясък",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "корекция",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "британски",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "среща",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "технически",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "наемам • наема",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "отрязвам • отрежа",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "изчислявам • изчисля",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "неохотно",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "японски",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "невидим",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "затварям телефона • затворя телефона",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "робот",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "сядам • седна",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "починал",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "измислям • измисля",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "китаец",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "издържам • издържа",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "изхвърлям • изхвърля",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "клоун",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "басейн",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "защо",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "яко",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "комисар",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "фаза",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "сейф",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "от какво",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "довеждам докрай • доведа докрай",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "умирам от глад • умра от глад",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "прогонвам • прогоня",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "ранявам • раня",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "плюшено мече",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "първо",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "муниции",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "признак",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "вехтории",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "никакъв",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "извънземно",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "избягвам • избегна",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "комплимент",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "медия",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "храм",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "дневник",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "професионален",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "връзвам • вържа",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "заразявам • заразя",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "версия",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "хоп",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "барон",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "опция",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "отвратителен",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "класически",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "протичам",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "асистент",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "копнея",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "полезен",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "скърцам • изскърцам",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "магьосник",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "лейтенант",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "логичен",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "каубой",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "чудак",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "особен",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "надеждност",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "зъби",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "изпробвам",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "любител",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "банда",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "вдовица",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "клиент",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "кикотя се • изкикотя се",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "джудже",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "адмирал",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "уникален",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "благословия",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "перверзен",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "мотел",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "пират",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "анонимен",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "осигурявам • осигуря",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "трагичен",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "изтезание",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "стрела",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "над",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "ограбвам • ограбя",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "давам назаем • дам назаем",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "избягвам • избягам",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "използвам",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "отпечатък",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "тъп",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "набавям • набавя",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "впрочем",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "иначе",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "очарователен",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "подъл",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "предавам • предам",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "удрям • ударя",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "гледка",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "пощадявам • пощадя",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "ох",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "победител",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "тийнейджър",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "треньор",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "внимателно",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "необвързан",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "звяр",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "трон",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "рискован",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "встъпвам • встъпя",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "бандит",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "сезон",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "тайминг",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "успявам • успея",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "уверявам се • уверя се",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "пищя • изпищя",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "тайнствен",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "отвара",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "участвам",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "огромен",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "научен",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "кома",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "в безсъзнание",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "акула",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "сирена",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "карета",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "червей",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "спирам пред • спра пред",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "американски футбол",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "впечатлявам • впечатля",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "наемам • наема",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "инфаркт",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "цивилизация",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "означавам",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "в крайна сметка",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "уиски",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "смахнат",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "совалка",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "херцог",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "достъп",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "трещя • изтрещя",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "отивам там • отида там",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "държа далеч",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "вдъхновявам • вдъхновя",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "морален",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "психиатър",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "осиновявам • осиновя",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "кардинал",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "информатор",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "татуировка",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "многократно",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "джунгла",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "стратегия",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "потъвам • потъна",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "бунтовник",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "наникъде",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "пиян",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "изповядвам се • изповядам се",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "заплашителен",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "ура",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "устоявам • устоя",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "тъпак",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "изкопчвам • изкопча",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "невинност",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "сензор",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "съседство",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "предизвиквам • предизвикам",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "флиртувам",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "заемам • заема",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "цивилен",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "принуда",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "махам се • махна се",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "магистърска степен",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "министър-председател",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "епизод",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "комплект",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "прося",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "еднократен",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "заминаване",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "японец",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "галактика",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "въстание",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "мелодия",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "аргумент",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "наивен",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "сътруднича",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "съставям • съставя",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "самолет",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "чекмедже",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "регистрирам",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "вкарвам • вкарам",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "съхранявам • съхраня",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "пура",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "бейзбол",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "според",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "чист",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "при което",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "церемония",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "емоция",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "кокаин",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "блъскам • блъсна",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "егоистичен",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "довършвам • довърша",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "насам",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "заравям • заровя",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "пътуване",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "безнадежден",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "закривам • закрия",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "вечеря",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "пускам вътре • пусна вътре",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "сектор",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "гръцки",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "женитба",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "античен",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "арабски",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "нежен",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "генетичен",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "развален",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "марш",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "откачен",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "пристъп",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "сантиметър",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "комбинация",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "намушквам до смърт • намушкам до смърт",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "Хелоуин",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "един вид",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "забележителен",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "измет",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "друг път",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "назначавам • назнача",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "екзекутирам",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "профил",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "невероятен",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "по целия свят",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "знаме",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "приближавам се • приближа се",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "перла",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "биологичен",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "съучастник",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "горски пазач",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "корен",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "продуцент",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "сложен",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "общувам",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "мотая се",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "орден",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "обхват",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "статуя",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "козел",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "котарак",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "дивизия",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "експлодирам",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "мамичка",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "кит",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "зяпам • зяпна",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "небесен",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "слагам • сложа",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "ранчо",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "шум",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "удръжка",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "програмирам",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "плюскам",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "аутопсия",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "откачен",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "упреквам • упрекна",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "изискан",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "насрочвам • насроча",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "провокирам",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "наименувам",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "отървавам се • отърва се",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "пророк",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "мафия",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "пускам навън • пусна навън",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "продължавам да живея",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "самурай",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "честота",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "цъкам",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "прост",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "завистлив",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "статус",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "леденостуден",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "прогонвам • прогоня",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "негодник",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "комунист",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "основавам се",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "провалям • проваля",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "италианец",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "квит",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "физически",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "шампион",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "контролна кула",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "намирам • намеря",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "фея",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "лице",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "държа се заедно",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "отстъпвам • отстъпя",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "преструвам се • престоря се",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "междувременно",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "измъчвам • измъча",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "събуждам • събудя",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "внасям • внеса",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "местоположение",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "пропускам • пропусна",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "самота",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "пътувам заедно с някого",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "иконом",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "трупам • натрупам",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "ставам за",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "злодей",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "дрон",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "мексикански",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "кръчма",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "сканирам",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "пропускам • пропусна",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "викове",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "владетел",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "деактивирам",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "тумор",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "идвам след някого • дойда след някого",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "същият",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "посещавам • посетя",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "смуча",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "и без това",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "формула",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "в момента",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "католически",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "британец",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "забелязвам • забележа",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "ехо",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "хленча",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "талантлив",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "божичко",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "съюз",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "палач",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "върви ми",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "петно",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "прибирам се • прибера се",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "внасям контрабандно • внеса контрабандно",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "разкривам се • разкрия се",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "поничка",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "чар",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "депресия",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "рухвам • рухна",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "обилен",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "епископ",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "имение",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "любящ",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "схващам • схвана",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "натрапник",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "психологически",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "лесбийски",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "навеждам се • наведа се",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "електронен",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "един към друг",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "предавам • предам",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "хит",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "ван",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "намесвам се • намеся се",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "автограф",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "жалък",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "блато",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "вкопчвам се • вкопча се",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "казино",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "терапевт",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "измерение",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "магистрала",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "разхождам се",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "психопат",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "с часове",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "хеликоптер",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "донасям тук • донеса тук",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "проверка",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "започвам • започна",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "десерт",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "държа в готовност",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "издържам • издържа",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "тоалет",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "блъскам • блъсна",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "реактивен самолет",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "функция",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "пфу",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "слизам • сляза",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "издигам се • издигна се",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "револвер",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "прибирам пари • прибера пари",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "разделям • разделя",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "психически",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "масивен",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "визия",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "понасям • понеса",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "таратайка",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "провалям се • проваля се",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "благодарност",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "получавам обратно • получа обратно",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "кинжал",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "финал",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "астронавт",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "ресурс",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "логика",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "тракам",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "дефинирам",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "всеки",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "всявам • всея",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "първокласен",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "его",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "бягство",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "янки",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "занасям • занеса",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "храня",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "намирам • намеря",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "съдържам",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "побърквам се • побъркам се",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "печеля • спечеля",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "духам • духна",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "воня",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "оглеждане",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "екземпляр",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "проучвам • проуча",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "святост",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "крещя на • изкрещя на",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "заместник",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "халюцинация",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "цвиля",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "спя",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "разглеждам • разгледам",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "жалък",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "замаян",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "поправям • поправя",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "ирландски",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "дразнещ",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "динамит",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "отдолу",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "обрат",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "държавен",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "апартамент",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "прибързан",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "уебсайт",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "поглеждам • погледна",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "привилегия",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "мерник",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "страстен",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "веранда",
+    "level": "B2"
+  },
+  {
+    "de": "infrage stellen",
+    "lv": "поставям под въпрос • поставя под въпрос",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "стоя там",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "избягвам • избягам",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "атентат",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "разкривам • разкрия",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "доверявам • доверя",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "напрягам • напрегна",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "деликатен",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "примитивен",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "отличен",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "радар",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "вещество",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "хвърлям монета • хвърля монета",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "скъсан",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "кашон",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "почивка",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "идвам тук • дойда тук",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "в никакъв случай",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "концентрация",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "показвам • покажа",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "султан",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "фермер",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "отпращам • отпратя",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "приложение",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "турнир",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "теснота",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "дрямка",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "при това",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "натискам се",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "блъфирам",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "от това",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "вграждам • вградя",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "нападател",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "архив",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "засега",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "лига",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "проповед",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "генератор",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "патрул",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "разкривам • разкрия",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "медал",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "дървеница",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "пони",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "освобождавам • освободя",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "рота",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "останки",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "импулс",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "нашествие",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "духовен",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "чума",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "следовател",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "черпя • почерпя",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "стигам • стигна",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "заради",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "въвличам • въвлека",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "арабин",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "хомосексуален",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "магьосничество",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "бюджет",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "отбивам се • отбия се",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "комитет",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "лешояд",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "разпознавам • разпозная",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "парад",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "олтар",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "алкохолик",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "куриер",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "евакуирам",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "шофьор",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "един и половина",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "заради нея",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig machen",
+    "lv": "издирвам • издиря",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "християнски",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "мото",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "шведски",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "недоверчив",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "превъртам • превъртя",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "изяснявам • изясня",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "прискърбен",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "сполетявам • сполетя",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "химикал",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "блъскам с кола • блъсна с кола",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "бърборя",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "скала",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "имейл",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "явявам се на прослушване",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "джип",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "хващам • хвана",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "час",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "побеснявам • побеснея",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "мит",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "гигантски",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "идентичен",
+    "level": "B2"
   }
 ];
 

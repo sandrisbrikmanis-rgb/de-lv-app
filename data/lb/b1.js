@@ -80739,6 +80739,2692 @@ const B1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abbiegen",
+    "lv": "ofbéien",
+    "level": "B1"
+  },
+  {
+    "de": "Abfalleimer",
+    "de_article": "der",
+    "de_plural": "die Abfalleimer",
+    "lv": "Dreckskëscht",
+    "level": "B1"
+  },
+  {
+    "de": "abheben",
+    "lv": "ofhiewen",
+    "level": "B1"
+  },
+  {
+    "de": "abmachen",
+    "lv": "ofmaachen",
+    "level": "B1"
+  },
+  {
+    "de": "Abo",
+    "de_article": "das",
+    "de_plural": "die Abos",
+    "lv": "Abo",
+    "level": "B1"
+  },
+  {
+    "de": "Abonnement",
+    "de_article": "das",
+    "de_plural": "die Abonnements",
+    "lv": "Abonnement",
+    "level": "B1"
+  },
+  {
+    "de": "abonnieren",
+    "lv": "abonéieren",
+    "level": "B1"
+  },
+  {
+    "de": "absolut",
+    "lv": "absolut",
+    "level": "B1"
+  },
+  {
+    "de": "abwaschen",
+    "lv": "ofwäschen",
+    "level": "B1"
+  },
+  {
+    "de": "abwärts",
+    "lv": "erof",
+    "level": "B1"
+  },
+  {
+    "de": "Akademie",
+    "de_article": "die",
+    "de_plural": "die Akademien",
+    "lv": "Akademie",
+    "level": "B1"
+  },
+  {
+    "de": "Akku",
+    "de_article": "der",
+    "de_plural": "die Akkus",
+    "lv": "Akku",
+    "level": "B1"
+  },
+  {
+    "de": "Alltag",
+    "de_article": "der",
+    "de_plural": "die Alltage",
+    "lv": "Alldag",
+    "level": "B1"
+  },
+  {
+    "de": "Alphabet",
+    "de_article": "das",
+    "de_plural": "die Alphabete",
+    "lv": "Alphabet",
+    "level": "B1"
+  },
+  {
+    "de": "alternativ",
+    "lv": "alternativ",
+    "level": "B1"
+  },
+  {
+    "de": "Amt",
+    "de_article": "das",
+    "de_plural": "die Ämter",
+    "lv": "Amt",
+    "level": "B1"
+  },
+  {
+    "de": "Anbieter",
+    "de_article": "der",
+    "de_plural": "die Anbieter",
+    "lv": "Ubidder",
+    "level": "B1"
+  },
+  {
+    "de": "anerkennen",
+    "lv": "unerkennen",
+    "level": "B1"
+  },
+  {
+    "de": "anhaben",
+    "lv": "unhunn",
+    "level": "B1"
+  },
+  {
+    "de": "ankündigen",
+    "lv": "ukënnegen",
+    "level": "B1"
+  },
+  {
+    "de": "Annonce",
+    "de_article": "die",
+    "de_plural": "die Annoncen",
+    "lv": "Annonce",
+    "level": "B1"
+  },
+  {
+    "de": "Anrufbeantworter",
+    "de_article": "der",
+    "de_plural": "die Anrufbeantworter",
+    "lv": "Repondeur",
+    "level": "B1"
+  },
+  {
+    "de": "anschaffen",
+    "lv": "uschafen",
+    "level": "B1"
+  },
+  {
+    "de": "anschließen",
+    "lv": "uschléissen",
+    "level": "B1"
+  },
+  {
+    "de": "anschnallen",
+    "lv": "uschnallen",
+    "level": "B1"
+  },
+  {
+    "de": "ansprechen",
+    "lv": "uschwätzen",
+    "level": "B1"
+  },
+  {
+    "de": "Anspruch",
+    "de_article": "der",
+    "de_plural": "die Ansprüche",
+    "lv": "Usproch",
+    "level": "B1"
+  },
+  {
+    "de": "Antwortbogen",
+    "de_article": "der",
+    "de_plural": "die Antwortbogen",
+    "lv": "Äntwertbogen",
+    "level": "B1"
+  },
+  {
+    "de": "Anwältin",
+    "de_article": "die",
+    "de_plural": "die Anwältinnen",
+    "lv": "Affekotin",
+    "level": "B1"
+  },
+  {
+    "de": "anzeigen",
+    "lv": "denoncéieren",
+    "level": "B1"
+  },
+  {
+    "de": "Arbeitsstelle",
+    "de_article": "die",
+    "de_plural": "die Arbeitsstellen",
+    "lv": "Aarbechtsplaz",
+    "level": "B1"
+  },
+  {
+    "de": "Architekt",
+    "de_article": "der",
+    "de_plural": "die Architekten",
+    "lv": "Architekt",
+    "level": "B1"
+  },
+  {
+    "de": "aufschreiben",
+    "lv": "opschreiwen",
+    "level": "B1"
+  },
+  {
+    "de": "aufwachen",
+    "lv": "erwächen",
+    "level": "B1"
+  },
+  {
+    "de": "Ausdruck",
+    "de_article": "der",
+    "de_plural": "die Ausdrücke",
+    "lv": "Ausdrock",
+    "level": "B1"
+  },
+  {
+    "de": "ausdrucken",
+    "lv": "ausdrécken",
+    "level": "B1"
+  },
+  {
+    "de": "auseinander",
+    "lv": "auserneen",
+    "level": "B1"
+  },
+  {
+    "de": "Ausfahrt",
+    "de_article": "die",
+    "de_plural": "die Ausfahrten",
+    "lv": "Ausfaart",
+    "level": "B1"
+  },
+  {
+    "de": "ausfallen",
+    "lv": "ausfalen",
+    "level": "B1"
+  },
+  {
+    "de": "Ausgabe",
+    "de_article": "die",
+    "de_plural": "die Ausgaben",
+    "lv": "Ausgab",
+    "level": "B1"
+  },
+  {
+    "de": "Aushilfe",
+    "de_article": "die",
+    "de_plural": "die Aushilfen",
+    "lv": "Aushëllef",
+    "level": "B1"
+  },
+  {
+    "de": "ausländisch",
+    "lv": "auslännesch",
+    "level": "B1"
+  },
+  {
+    "de": "Ausnahme",
+    "de_article": "die",
+    "de_plural": "die Ausnahmen",
+    "lv": "Ausnam",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichen",
+    "lv": "duergoen",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichend",
+    "lv": "genuch",
+    "level": "B1"
+  },
+  {
+    "de": "ausrichten",
+    "lv": "ausriichten",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließen",
+    "lv": "ausschléissen",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließlich",
+    "lv": "ausschliisslech",
+    "level": "B1"
+  },
+  {
+    "de": "außen",
+    "lv": "dobaussen",
+    "level": "B1"
+  },
+  {
+    "de": "Azubi",
+    "de_article": "der",
+    "de_plural": "die Azubis",
+    "lv": "Léierjong",
+    "level": "B1"
+  },
+  {
+    "de": "Badewanne",
+    "de_article": "die",
+    "de_plural": "die Badewannen",
+    "lv": "Buedbidden",
+    "level": "B1"
+  },
+  {
+    "de": "Bauernhof",
+    "de_article": "der",
+    "de_plural": "die Bauernhöfe",
+    "lv": "Bauerenhaff",
+    "level": "B1"
+  },
+  {
+    "de": "beantragen",
+    "lv": "ufroen",
+    "level": "B1"
+  },
+  {
+    "de": "Bedienungsanleitung",
+    "de_article": "die",
+    "de_plural": "die Bedienungsanleitungen",
+    "lv": "Bedienungsuleedung",
+    "level": "B1"
+  },
+  {
+    "de": "befriedigend",
+    "lv": "zefriddestellend",
+    "level": "B1"
+  },
+  {
+    "de": "begeistert",
+    "lv": "begeeschtert",
+    "level": "B1"
+  },
+  {
+    "de": "begrenzt",
+    "lv": "begrenzt",
+    "level": "B1"
+  },
+  {
+    "de": "Begründung",
+    "de_article": "die",
+    "de_plural": "die Begründungen",
+    "lv": "Begrënnung",
+    "level": "B1"
+  },
+  {
+    "de": "Beleg",
+    "de_article": "der",
+    "de_plural": "die Belege",
+    "lv": "Quittung",
+    "level": "B1"
+  },
+  {
+    "de": "beruflich",
+    "lv": "berufflech",
+    "level": "B1"
+  },
+  {
+    "de": "Berufsschule",
+    "de_article": "die",
+    "de_plural": "die Berufsschulen",
+    "lv": "Handwierkerschoul",
+    "level": "B1"
+  },
+  {
+    "de": "Besprechung",
+    "de_article": "die",
+    "de_plural": "die Besprechungen",
+    "lv": "Reunioun",
+    "level": "B1"
+  },
+  {
+    "de": "Bestätigung",
+    "de_article": "die",
+    "de_plural": "die Bestätigungen",
+    "lv": "Bestätegung",
+    "level": "B1"
+  },
+  {
+    "de": "betreuen",
+    "lv": "betreien",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuer",
+    "de_article": "der",
+    "de_plural": "die Betreuer",
+    "lv": "Betreier",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuung",
+    "de_article": "die",
+    "de_plural": "die Betreuungen",
+    "lv": "Betreiung",
+    "level": "B1"
+  },
+  {
+    "de": "Betriebsrätin",
+    "de_article": "die",
+    "de_plural": "die Betriebsrätinnen",
+    "lv": "Delegéiert vum Personal",
+    "level": "B1"
+  },
+  {
+    "de": "betrunken",
+    "lv": "voll",
+    "level": "B1"
+  },
+  {
+    "de": "Bikini",
+    "de_article": "der",
+    "de_plural": "die Bikinis",
+    "lv": "Bikini",
+    "level": "B1"
+  },
+  {
+    "de": "Biologie",
+    "de_article": "die",
+    "lv": "Biologie",
+    "level": "B1"
+  },
+  {
+    "de": "bloggen",
+    "lv": "bloggen",
+    "level": "B1"
+  },
+  {
+    "de": "Broschüre",
+    "de_article": "die",
+    "de_plural": "die Broschüren",
+    "lv": "Broschür",
+    "level": "B1"
+  },
+  {
+    "de": "Buffet",
+    "de_article": "das",
+    "de_plural": "die Buffets",
+    "lv": "Buffet",
+    "level": "B1"
+  },
+  {
+    "de": "Bundeskanzler",
+    "de_article": "der",
+    "de_plural": "die Bundeskanzler",
+    "lv": "Bundeskanzler",
+    "level": "B1"
+  },
+  {
+    "de": "Bundespräsident",
+    "de_article": "der",
+    "de_plural": "die Bundespräsidenten",
+    "lv": "Bundespresident",
+    "level": "B1"
+  },
+  {
+    "de": "Bundesrat",
+    "de_article": "der",
+    "de_plural": "die Bundesräte",
+    "lv": "Bundesrot",
+    "level": "B1"
+  },
+  {
+    "de": "Bundestag",
+    "de_article": "der",
+    "de_plural": "die Bundestage",
+    "lv": "Bundesdag",
+    "level": "B1"
+  },
+  {
+    "de": "Bürgermeister",
+    "de_article": "der",
+    "de_plural": "die Bürgermeister",
+    "lv": "Buergermeeschter",
+    "level": "B1"
+  },
+  {
+    "de": "chic",
+    "lv": "schick",
+    "level": "B1"
+  },
+  {
+    "de": "City",
+    "de_article": "die",
+    "de_plural": "die Citys",
+    "lv": "Stadzentrum",
+    "level": "B1"
+  },
+  {
+    "de": "Cola",
+    "de_article": "das",
+    "de_plural": "die Colas",
+    "lv": "Cola",
+    "level": "B1"
+  },
+  {
+    "de": "cool",
+    "lv": "cool",
+    "level": "B1"
+  },
+  {
+    "de": "Couch",
+    "de_article": "die",
+    "de_plural": "die Couchs",
+    "lv": "Kannapee",
+    "level": "B1"
+  },
+  {
+    "de": "Daten",
+    "de_article": "die",
+    "lv": "Daten",
+    "level": "B1"
+  },
+  {
+    "de": "dauernd",
+    "lv": "dauernd",
+    "level": "B1"
+  },
+  {
+    "de": "dekorieren",
+    "lv": "dekoréieren",
+    "level": "B1"
+  },
+  {
+    "de": "Dessert",
+    "de_article": "das",
+    "de_plural": "die Desserts",
+    "lv": "Dessert",
+    "level": "B1"
+  },
+  {
+    "de": "digital",
+    "lv": "digital",
+    "level": "B1"
+  },
+  {
+    "de": "Diskothek",
+    "de_article": "die",
+    "de_plural": "die Diskotheken",
+    "lv": "Disco",
+    "level": "B1"
+  },
+  {
+    "de": "Distanz",
+    "de_article": "die",
+    "de_plural": "die Distanzen",
+    "lv": "Distanz",
+    "level": "B1"
+  },
+  {
+    "de": "DVD",
+    "de_article": "die",
+    "de_plural": "die DVDs",
+    "lv": "DVD",
+    "level": "B1"
+  },
+  {
+    "de": "Einbrecher",
+    "de_article": "der",
+    "de_plural": "die Einbrecher",
+    "lv": "Abriecher",
+    "level": "B1"
+  },
+  {
+    "de": "Einbruch",
+    "de_article": "der",
+    "de_plural": "die Einbrüche",
+    "lv": "Abroch",
+    "level": "B1"
+  },
+  {
+    "de": "Einfall",
+    "de_article": "der",
+    "de_plural": "die Einfälle",
+    "lv": "Iddi",
+    "level": "B1"
+  },
+  {
+    "de": "einschließlich",
+    "lv": "inklusiv",
+    "level": "B1"
+  },
+  {
+    "de": "einzahlen",
+    "lv": "abezuelen",
+    "level": "B1"
+  },
+  {
+    "de": "Einzahlung",
+    "de_article": "die",
+    "de_plural": "die Einzahlungen",
+    "lv": "Versement",
+    "level": "B1"
+  },
+  {
+    "de": "Elefant",
+    "de_article": "der",
+    "de_plural": "die Elefanten",
+    "lv": "Elefant",
+    "level": "B1"
+  },
+  {
+    "de": "Entlassung",
+    "de_article": "die",
+    "de_plural": "die Entlassungen",
+    "lv": "Entloossung",
+    "level": "B1"
+  },
+  {
+    "de": "Entscheidung",
+    "de_article": "die",
+    "de_plural": "die Entscheidungen",
+    "lv": "Entscheedung",
+    "level": "B1"
+  },
+  {
+    "de": "entsorgen",
+    "lv": "entsuergen",
+    "level": "B1"
+  },
+  {
+    "de": "Enttäuschung",
+    "de_article": "die",
+    "de_plural": "die Enttäuschungen",
+    "lv": "Enttäuschung",
+    "level": "B1"
+  },
+  {
+    "de": "Erholung",
+    "de_article": "die",
+    "lv": "Erhuelung",
+    "level": "B1"
+  },
+  {
+    "de": "Erhöhung",
+    "de_article": "die",
+    "de_plural": "die Erhöhungen",
+    "lv": "Erhéijung",
+    "level": "B1"
+  },
+  {
+    "de": "erkältet",
+    "lv": "gepaakt",
+    "level": "B1"
+  },
+  {
+    "de": "Erlebnis",
+    "de_article": "das",
+    "de_plural": "die Erlebnisse",
+    "lv": "Erliefnes",
+    "level": "B1"
+  },
+  {
+    "de": "ernsthaft",
+    "lv": "eescht",
+    "level": "B1"
+  },
+  {
+    "de": "Fachfrau",
+    "de_article": "die",
+    "de_plural": "die Fachfrauen",
+    "lv": "Fachfra",
+    "level": "B1"
+  },
+  {
+    "de": "Fachmann",
+    "de_article": "der",
+    "de_plural": "die Fachleute",
+    "lv": "Fachmann",
+    "level": "B1"
+  },
+  {
+    "de": "fair",
+    "lv": "fair",
+    "level": "B1"
+  },
+  {
+    "de": "Faktor",
+    "de_article": "der",
+    "de_plural": "die Faktoren",
+    "lv": "Faktor",
+    "level": "B1"
+  },
+  {
+    "de": "Fantasie",
+    "de_article": "die",
+    "de_plural": "die Fantasien",
+    "lv": "Fantasie",
+    "level": "B1"
+  },
+  {
+    "de": "farbig",
+    "lv": "faarweg",
+    "level": "B1"
+  },
+  {
+    "de": "feststehen",
+    "lv": "feststoen",
+    "level": "B1"
+  },
+  {
+    "de": "feucht",
+    "lv": "fiicht",
+    "level": "B1"
+  },
+  {
+    "de": "Feuerwehr",
+    "de_article": "die",
+    "de_plural": "die Feuerwehren",
+    "lv": "Pompjeeën",
+    "level": "B1"
+  },
+  {
+    "de": "finanziell",
+    "lv": "finanziell",
+    "level": "B1"
+  },
+  {
+    "de": "Fitness",
+    "de_article": "die",
+    "lv": "Fitness",
+    "level": "B1"
+  },
+  {
+    "de": "flexibel",
+    "lv": "flexibel",
+    "level": "B1"
+  },
+  {
+    "de": "Forderung",
+    "de_article": "die",
+    "de_plural": "die Forderungen",
+    "lv": "Fuerderung",
+    "level": "B1"
+  },
+  {
+    "de": "Forschung",
+    "de_article": "die",
+    "de_plural": "die Forschungen",
+    "lv": "Fuerschung",
+    "level": "B1"
+  },
+  {
+    "de": "Fortbildung",
+    "de_article": "die",
+    "de_plural": "die Fortbildungen",
+    "lv": "Weiderbildung",
+    "level": "B1"
+  },
+  {
+    "de": "Fortsetzung",
+    "de_article": "die",
+    "de_plural": "die Fortsetzungen",
+    "lv": "Fortsetzung",
+    "level": "B1"
+  },
+  {
+    "de": "Forum",
+    "de_article": "das",
+    "de_plural": "die Foren",
+    "lv": "Forum",
+    "level": "B1"
+  },
+  {
+    "de": "Friede",
+    "de_article": "der",
+    "de_plural": "die Frieden",
+    "lv": "Fridden",
+    "level": "B1"
+  },
+  {
+    "de": "Fußgängerzone",
+    "de_article": "die",
+    "de_plural": "die Fußgängerzonen",
+    "lv": "Foussgängerzon",
+    "level": "B1"
+  },
+  {
+    "de": "fällig",
+    "lv": "fälleg",
+    "level": "B1"
+  },
+  {
+    "de": "Förderung",
+    "de_article": "die",
+    "de_plural": "die Förderungen",
+    "lv": "Fërderung",
+    "level": "B1"
+  },
+  {
+    "de": "garantieren",
+    "lv": "garantéieren",
+    "level": "B1"
+  },
+  {
+    "de": "Gehsteig",
+    "de_article": "der",
+    "de_plural": "die Gehsteige",
+    "lv": "Trottoir",
+    "level": "B1"
+  },
+  {
+    "de": "Geldautomat",
+    "de_article": "der",
+    "de_plural": "die Geldautomaten",
+    "lv": "Bancomat",
+    "level": "B1"
+  },
+  {
+    "de": "genauso",
+    "lv": "genee esou",
+    "level": "B1"
+  },
+  {
+    "de": "genehmigen",
+    "lv": "geneemegen",
+    "level": "B1"
+  },
+  {
+    "de": "geschieden",
+    "lv": "gescheet",
+    "level": "B1"
+  },
+  {
+    "de": "gewöhnt",
+    "lv": "gewinnt",
+    "level": "B1"
+  },
+  {
+    "de": "Girokonto",
+    "de_article": "das",
+    "de_plural": "die Girokonten",
+    "lv": "Compte courant",
+    "level": "B1"
+  },
+  {
+    "de": "Gitarre",
+    "de_article": "die",
+    "de_plural": "die Gitarren",
+    "lv": "Gittar",
+    "level": "B1"
+  },
+  {
+    "de": "gleichfalls",
+    "lv": "gläichfalls",
+    "level": "B1"
+  },
+  {
+    "de": "Golf",
+    "de_article": "das",
+    "lv": "Golf",
+    "level": "B1"
+  },
+  {
+    "de": "Golfspiel",
+    "de_article": "das",
+    "de_plural": "die Golfspiele",
+    "lv": "Golfspill",
+    "level": "B1"
+  },
+  {
+    "de": "googeln",
+    "lv": "googelen",
+    "level": "B1"
+  },
+  {
+    "de": "Grafik",
+    "de_article": "die",
+    "de_plural": "die Grafiken",
+    "lv": "Grafik",
+    "level": "B1"
+  },
+  {
+    "de": "gucken",
+    "lv": "kucken",
+    "level": "B1"
+  },
+  {
+    "de": "Halbpension",
+    "de_article": "die",
+    "lv": "Hallefpensioun",
+    "level": "B1"
+  },
+  {
+    "de": "Hausmeister",
+    "de_article": "der",
+    "de_plural": "die Hausmeister",
+    "lv": "Concierge",
+    "level": "B1"
+  },
+  {
+    "de": "Haustier",
+    "de_article": "das",
+    "de_plural": "die Haustiere",
+    "lv": "Hausdéier",
+    "level": "B1"
+  },
+  {
+    "de": "Hersteller",
+    "de_article": "der",
+    "de_plural": "die Hersteller",
+    "lv": "Produzent",
+    "level": "B1"
+  },
+  {
+    "de": "Hilfsmittel",
+    "de_article": "das",
+    "de_plural": "die Hilfsmittel",
+    "lv": "Hëllefsmëttel",
+    "level": "B1"
+  },
+  {
+    "de": "hinterher",
+    "lv": "duerno",
+    "level": "B1"
+  },
+  {
+    "de": "hinweisen",
+    "lv": "drop hiweisen",
+    "level": "B1"
+  },
+  {
+    "de": "hochladen",
+    "lv": "eroplueden",
+    "level": "B1"
+  },
+  {
+    "de": "hupen",
+    "lv": "tuten",
+    "level": "B1"
+  },
+  {
+    "de": "Hühnchen",
+    "de_article": "das",
+    "de_plural": "die Hühnchen",
+    "lv": "Poulet",
+    "level": "B1"
+  },
+  {
+    "de": "Infektion",
+    "de_article": "die",
+    "de_plural": "die Infektionen",
+    "lv": "Infektioun",
+    "level": "B1"
+  },
+  {
+    "de": "Ingenieur",
+    "de_article": "der",
+    "de_plural": "die Ingenieure",
+    "lv": "Ingenieur",
+    "level": "B1"
+  },
+  {
+    "de": "inklusive",
+    "lv": "inklusiv",
+    "level": "B1"
+  },
+  {
+    "de": "installieren",
+    "lv": "installéieren",
+    "level": "B1"
+  },
+  {
+    "de": "Integration",
+    "de_article": "die",
+    "de_plural": "die Integrationen",
+    "lv": "Integratioun",
+    "level": "B1"
+  },
+  {
+    "de": "Intensivkurs",
+    "de_article": "der",
+    "de_plural": "die Intensivkurse",
+    "lv": "Intensivcours",
+    "level": "B1"
+  },
+  {
+    "de": "interkulturell",
+    "lv": "interkulturell",
+    "level": "B1"
+  },
+  {
+    "de": "irgendwann",
+    "lv": "iergendwann",
+    "level": "B1"
+  },
+  {
+    "de": "Jahrtausend",
+    "de_article": "das",
+    "de_plural": "die Jahrtausende",
+    "lv": "Joerdausend",
+    "level": "B1"
+  },
+  {
+    "de": "jederzeit",
+    "lv": "zu all Moment",
+    "level": "B1"
+  },
+  {
+    "de": "jeweils",
+    "lv": "jeeweils",
+    "level": "B1"
+  },
+  {
+    "de": "Jugendherberge",
+    "de_article": "die",
+    "de_plural": "die Jugendherbergen",
+    "lv": "Jugendherberg",
+    "level": "B1"
+  },
+  {
+    "de": "kaputtmachen",
+    "lv": "futti maachen",
+    "level": "B1"
+  },
+  {
+    "de": "Kennzeichen",
+    "de_article": "das",
+    "de_plural": "die Kennzeichen",
+    "lv": "Plackennummer",
+    "level": "B1"
+  },
+  {
+    "de": "Killer",
+    "de_article": "der",
+    "de_plural": "die Killer",
+    "lv": "Killer",
+    "level": "B1"
+  },
+  {
+    "de": "Kindertagesstätte",
+    "de_article": "die",
+    "de_plural": "die Kindertagesstätten",
+    "lv": "Crèche",
+    "level": "B1"
+  },
+  {
+    "de": "Klassenarbeit",
+    "de_article": "die",
+    "de_plural": "die Klassenarbeiten",
+    "lv": "Prüfung",
+    "level": "B1"
+  },
+  {
+    "de": "Klick",
+    "de_article": "der",
+    "de_plural": "die Klicks",
+    "lv": "Klick",
+    "level": "B1"
+  },
+  {
+    "de": "Kloß",
+    "de_article": "der",
+    "de_plural": "die Klöße",
+    "lv": "Knidel",
+    "level": "B1"
+  },
+  {
+    "de": "Kneipe",
+    "de_article": "die",
+    "de_plural": "die Kneipen",
+    "lv": "Bistro",
+    "level": "B1"
+  },
+  {
+    "de": "Knödel",
+    "de_article": "der",
+    "de_plural": "die Knödel",
+    "lv": "Knidel",
+    "level": "B1"
+  },
+  {
+    "de": "Kommunikation",
+    "de_article": "die",
+    "de_plural": "die Kommunikationen",
+    "lv": "Kommunikatioun",
+    "level": "B1"
+  },
+  {
+    "de": "Konkurrenz",
+    "de_article": "die",
+    "de_plural": "die Konkurrenzen",
+    "lv": "Konkurrenz",
+    "level": "B1"
+  },
+  {
+    "de": "konservativ",
+    "lv": "konservativ",
+    "level": "B1"
+  },
+  {
+    "de": "konsumieren",
+    "lv": "konsuméieren",
+    "level": "B1"
+  },
+  {
+    "de": "Kontinent",
+    "de_article": "der",
+    "de_plural": "die Kontinente",
+    "lv": "Kontinent",
+    "level": "B1"
+  },
+  {
+    "de": "kopieren",
+    "lv": "kopéieren",
+    "level": "B1"
+  },
+  {
+    "de": "Kopierer",
+    "de_article": "der",
+    "de_plural": "die Kopierer",
+    "lv": "Kopéierer",
+    "level": "B1"
+  },
+  {
+    "de": "korrigieren",
+    "lv": "korrigéieren",
+    "level": "B1"
+  },
+  {
+    "de": "Kraftfahrzeug",
+    "de_article": "das",
+    "de_plural": "die Kraftfahrzeuge",
+    "lv": "Motorgefier",
+    "level": "B1"
+  },
+  {
+    "de": "Kranke",
+    "de_article": "der",
+    "de_plural": "die Kranken",
+    "lv": "Kranken",
+    "level": "B1"
+  },
+  {
+    "de": "Krankenwagen",
+    "de_article": "der",
+    "de_plural": "die Krankenwagen",
+    "lv": "Ambulanz",
+    "level": "B1"
+  },
+  {
+    "de": "kritisch",
+    "lv": "kritesch",
+    "level": "B1"
+  },
+  {
+    "de": "Kunststoff",
+    "de_article": "der",
+    "de_plural": "die Kunststoffe",
+    "lv": "Plastik",
+    "level": "B1"
+  },
+  {
+    "de": "Kursleiter",
+    "de_article": "der",
+    "de_plural": "die Kursleiter",
+    "lv": "Formateur",
+    "level": "B1"
+  },
+  {
+    "de": "Laster",
+    "de_article": "der",
+    "de_plural": "die Laster",
+    "lv": "Camion",
+    "level": "B1"
+  },
+  {
+    "de": "Lehrstelle",
+    "de_article": "die",
+    "de_plural": "die Lehrstellen",
+    "lv": "Léierplaz",
+    "level": "B1"
+  },
+  {
+    "de": "Lerner",
+    "de_article": "der",
+    "de_plural": "die Lerner",
+    "lv": "Léierender",
+    "level": "B1"
+  },
+  {
+    "de": "Lexikon",
+    "de_article": "das",
+    "de_plural": "die Lexika",
+    "lv": "Lexikon",
+    "level": "B1"
+  },
+  {
+    "de": "Lift",
+    "de_article": "der",
+    "de_plural": "die Lifte",
+    "lv": "Lift",
+    "level": "B1"
+  },
+  {
+    "de": "lila",
+    "lv": "mof",
+    "level": "B1"
+  },
+  {
+    "de": "live",
+    "lv": "live",
+    "level": "B1"
+  },
+  {
+    "de": "Mahnung",
+    "de_article": "die",
+    "de_plural": "die Mahnungen",
+    "lv": "Rappel",
+    "level": "B1"
+  },
+  {
+    "de": "mailen",
+    "lv": "mailen",
+    "level": "B1"
+  },
+  {
+    "de": "Manager",
+    "de_article": "der",
+    "de_plural": "die Manager",
+    "lv": "Manager",
+    "level": "B1"
+  },
+  {
+    "de": "Mathe",
+    "de_article": "die",
+    "lv": "Mathé",
+    "level": "B1"
+  },
+  {
+    "de": "maximal",
+    "lv": "maximal",
+    "level": "B1"
+  },
+  {
+    "de": "Medien",
+    "de_article": "die",
+    "lv": "Medien",
+    "level": "B1"
+  },
+  {
+    "de": "Methode",
+    "de_article": "die",
+    "de_plural": "die Methoden",
+    "lv": "Method",
+    "level": "B1"
+  },
+  {
+    "de": "Metropole",
+    "de_article": "die",
+    "de_plural": "die Metropolen",
+    "lv": "Metropol",
+    "level": "B1"
+  },
+  {
+    "de": "Metzger",
+    "de_article": "der",
+    "de_plural": "die Metzger",
+    "lv": "Metzler",
+    "level": "B1"
+  },
+  {
+    "de": "Mieter",
+    "de_article": "der",
+    "de_plural": "die Mieter",
+    "lv": "Locataire",
+    "level": "B1"
+  },
+  {
+    "de": "Migrant",
+    "de_article": "der",
+    "de_plural": "die Migranten",
+    "lv": "Migrant",
+    "level": "B1"
+  },
+  {
+    "de": "Migration",
+    "de_article": "die",
+    "de_plural": "die Migrationen",
+    "lv": "Migratioun",
+    "level": "B1"
+  },
+  {
+    "de": "Milliarde",
+    "de_article": "die",
+    "de_plural": "die Milliarden",
+    "lv": "Milliard",
+    "level": "B1"
+  },
+  {
+    "de": "Mineralwasser",
+    "de_article": "das",
+    "de_plural": "die Mineralwässer",
+    "lv": "Mineralwaasser",
+    "level": "B1"
+  },
+  {
+    "de": "minimal",
+    "lv": "minimal",
+    "level": "B1"
+  },
+  {
+    "de": "Minister",
+    "de_article": "der",
+    "de_plural": "die Minister",
+    "lv": "Minister",
+    "level": "B1"
+  },
+  {
+    "de": "mittags",
+    "lv": "mëttes",
+    "level": "B1"
+  },
+  {
+    "de": "Mittelschule",
+    "de_article": "die",
+    "de_plural": "die Mittelschulen",
+    "lv": "Lycée",
+    "level": "B1"
+  },
+  {
+    "de": "Mobilität",
+    "de_article": "die",
+    "lv": "Mobilitéit",
+    "level": "B1"
+  },
+  {
+    "de": "Mobiltelefon",
+    "de_article": "das",
+    "de_plural": "die Mobiltelefone",
+    "lv": "Handy",
+    "level": "B1"
+  },
+  {
+    "de": "Moderator",
+    "de_article": "der",
+    "de_plural": "die Moderatoren",
+    "lv": "Presentateur",
+    "level": "B1"
+  },
+  {
+    "de": "Modul",
+    "de_article": "das",
+    "de_plural": "die Module",
+    "lv": "Modüll",
+    "level": "B1"
+  },
+  {
+    "de": "Mountainbike",
+    "de_article": "das",
+    "de_plural": "die Mountainbikes",
+    "lv": "Mountainbike",
+    "level": "B1"
+  },
+  {
+    "de": "Müllabfuhr",
+    "de_article": "die",
+    "de_plural": "die Müllabfuhren",
+    "lv": "Offallofhuelen",
+    "level": "B1"
+  },
+  {
+    "de": "Mülltonne",
+    "de_article": "die",
+    "de_plural": "die Mülltonnen",
+    "lv": "Dreckskëscht",
+    "level": "B1"
+  },
+  {
+    "de": "Müsli",
+    "de_article": "das",
+    "de_plural": "die Müslis",
+    "lv": "Müüsli",
+    "level": "B1"
+  },
+  {
+    "de": "Nachhilfe",
+    "de_article": "die",
+    "de_plural": "die Nachhilfen",
+    "lv": "Nohëllef",
+    "level": "B1"
+  },
+  {
+    "de": "national",
+    "lv": "national",
+    "level": "B1"
+  },
+  {
+    "de": "Nationalfeiertag",
+    "de_article": "der",
+    "de_plural": "die Nationalfeiertage",
+    "lv": "Nationalfeierdag",
+    "level": "B1"
+  },
+  {
+    "de": "Netzwerk",
+    "de_article": "das",
+    "de_plural": "die Netzwerke",
+    "lv": "Netzwierk",
+    "level": "B1"
+  },
+  {
+    "de": "neulich",
+    "lv": "deslescht",
+    "level": "B1"
+  },
+  {
+    "de": "nirgendwo",
+    "lv": "néierens",
+    "level": "B1"
+  },
+  {
+    "de": "normalerweise",
+    "lv": "normalerweis",
+    "level": "B1"
+  },
+  {
+    "de": "Notruf",
+    "de_article": "der",
+    "de_plural": "die Notrufe",
+    "lv": "Noutruff",
+    "level": "B1"
+  },
+  {
+    "de": "nützen",
+    "lv": "notzen",
+    "level": "B1"
+  },
+  {
+    "de": "okay",
+    "lv": "ok",
+    "level": "B1"
+  },
+  {
+    "de": "operieren",
+    "lv": "operéieren",
+    "level": "B1"
+  },
+  {
+    "de": "Ostsee",
+    "de_article": "die",
+    "lv": "Ostsee",
+    "level": "B1"
+  },
+  {
+    "de": "passiv",
+    "lv": "passiv",
+    "level": "B1"
+  },
+  {
+    "de": "pauschal",
+    "lv": "pauschal",
+    "level": "B1"
+  },
+  {
+    "de": "Personalien",
+    "de_article": "die",
+    "lv": "Personalien",
+    "level": "B1"
+  },
+  {
+    "de": "Pfleger",
+    "de_article": "der",
+    "de_plural": "die Pfleger",
+    "lv": "Fleeger",
+    "level": "B1"
+  },
+  {
+    "de": "Pinguin",
+    "de_article": "der",
+    "de_plural": "die Pinguine",
+    "lv": "Pinguin",
+    "level": "B1"
+  },
+  {
+    "de": "Planung",
+    "de_article": "die",
+    "de_plural": "die Planungen",
+    "lv": "Planifikatioun",
+    "level": "B1"
+  },
+  {
+    "de": "Plastik",
+    "de_article": "das",
+    "lv": "Plastik",
+    "level": "B1"
+  },
+  {
+    "de": "Plattform",
+    "de_article": "die",
+    "de_plural": "die Plattformen",
+    "lv": "Plattform",
+    "level": "B1"
+  },
+  {
+    "de": "Praktikant",
+    "de_article": "der",
+    "de_plural": "die Praktikanten",
+    "lv": "Stagiaire",
+    "level": "B1"
+  },
+  {
+    "de": "Profi",
+    "de_article": "der",
+    "de_plural": "die Profis",
+    "lv": "Proffi",
+    "level": "B1"
+  },
+  {
+    "de": "Profisportler",
+    "de_article": "der",
+    "de_plural": "die Profisportler",
+    "lv": "Profisportler",
+    "level": "B1"
+  },
+  {
+    "de": "prost",
+    "lv": "prost",
+    "level": "B1"
+  },
+  {
+    "de": "Protest",
+    "de_article": "der",
+    "de_plural": "die Proteste",
+    "lv": "Protest",
+    "level": "B1"
+  },
+  {
+    "de": "Präsentation",
+    "de_article": "die",
+    "de_plural": "die Präsentationen",
+    "lv": "Presentatioun",
+    "level": "B1"
+  },
+  {
+    "de": "präsentieren",
+    "lv": "presentéieren",
+    "level": "B1"
+  },
+  {
+    "de": "Qualifikation",
+    "de_article": "die",
+    "de_plural": "die Qualifikationen",
+    "lv": "Qualifikatioun",
+    "level": "B1"
+  },
+  {
+    "de": "Rabatt",
+    "de_article": "der",
+    "de_plural": "die Rabatte",
+    "lv": "Rabatt",
+    "level": "B1"
+  },
+  {
+    "de": "Radfahrer",
+    "de_article": "der",
+    "de_plural": "die Radfahrer",
+    "lv": "Vëlosfuerer",
+    "level": "B1"
+  },
+  {
+    "de": "rauf",
+    "lv": "erop",
+    "level": "B1"
+  },
+  {
+    "de": "realistisch",
+    "lv": "realistesch",
+    "level": "B1"
+  },
+  {
+    "de": "Realität",
+    "de_article": "die",
+    "de_plural": "die Realitäten",
+    "lv": "Realitéit",
+    "level": "B1"
+  },
+  {
+    "de": "Recherche",
+    "de_article": "die",
+    "de_plural": "die Recherchen",
+    "lv": "Recherche",
+    "level": "B1"
+  },
+  {
+    "de": "Rechner",
+    "de_article": "der",
+    "de_plural": "die Rechner",
+    "lv": "Computer",
+    "level": "B1"
+  },
+  {
+    "de": "rechtlich",
+    "lv": "rechtlech",
+    "level": "B1"
+  },
+  {
+    "de": "reduzieren",
+    "lv": "reduzéieren",
+    "level": "B1"
+  },
+  {
+    "de": "Reform",
+    "de_article": "die",
+    "de_plural": "die Reformen",
+    "lv": "Reform",
+    "level": "B1"
+  },
+  {
+    "de": "regional",
+    "lv": "regional",
+    "level": "B1"
+  },
+  {
+    "de": "Reklame",
+    "de_article": "die",
+    "de_plural": "die Reklamen",
+    "lv": "Reklamm",
+    "level": "B1"
+  },
+  {
+    "de": "Reportage",
+    "de_article": "die",
+    "de_plural": "die Reportagen",
+    "lv": "Reportage",
+    "level": "B1"
+  },
+  {
+    "de": "Reservierung",
+    "de_article": "die",
+    "de_plural": "die Reservierungen",
+    "lv": "Reservatioun",
+    "level": "B1"
+  },
+  {
+    "de": "Respekt",
+    "de_article": "der",
+    "lv": "Respekt",
+    "level": "B1"
+  },
+  {
+    "de": "Rufnummer",
+    "de_article": "die",
+    "de_plural": "die Rufnummern",
+    "lv": "Telefonsnummer",
+    "level": "B1"
+  },
+  {
+    "de": "runterwerfen",
+    "lv": "erofgeheien",
+    "level": "B1"
+  },
+  {
+    "de": "Rückmeldung",
+    "de_article": "die",
+    "de_plural": "die Rückmeldungen",
+    "lv": "Feedback",
+    "level": "B1"
+  },
+  {
+    "de": "salzig",
+    "lv": "salzeg",
+    "level": "B1"
+  },
+  {
+    "de": "Sandwich",
+    "de_article": "das",
+    "de_plural": "die Sandwiches",
+    "lv": "Sandwich",
+    "level": "B1"
+  },
+  {
+    "de": "Sauce",
+    "de_article": "die",
+    "de_plural": "die Saucen",
+    "lv": "Zooss",
+    "level": "B1"
+  },
+  {
+    "de": "schick",
+    "lv": "schick",
+    "level": "B1"
+  },
+  {
+    "de": "schminken",
+    "lv": "schminken",
+    "level": "B1"
+  },
+  {
+    "de": "Schreck",
+    "de_article": "der",
+    "de_plural": "die Schrecke",
+    "lv": "Schreck",
+    "level": "B1"
+  },
+  {
+    "de": "Schulden",
+    "de_article": "die",
+    "lv": "Scholden",
+    "level": "B1"
+  },
+  {
+    "de": "Schweiz",
+    "de_article": "die",
+    "lv": "Schwäiz",
+    "level": "B1"
+  },
+  {
+    "de": "selber",
+    "lv": "selwer",
+    "level": "B1"
+  },
+  {
+    "de": "Show",
+    "de_article": "die",
+    "de_plural": "die Shows",
+    "lv": "Show",
+    "level": "B1"
+  },
+  {
+    "de": "siezen",
+    "lv": "Dir soen",
+    "level": "B1"
+  },
+  {
+    "de": "sinnvoll",
+    "lv": "sënnvoll",
+    "level": "B1"
+  },
+  {
+    "de": "Smartphone",
+    "de_article": "das",
+    "de_plural": "die Smartphones",
+    "lv": "Smartphone",
+    "level": "B1"
+  },
+  {
+    "de": "Snack",
+    "de_article": "der",
+    "de_plural": "die Snacks",
+    "lv": "Snack",
+    "level": "B1"
+  },
+  {
+    "de": "sodass",
+    "lv": "sou datt",
+    "level": "B1"
+  },
+  {
+    "de": "Software",
+    "de_article": "die",
+    "de_plural": "die Softwares",
+    "lv": "Software",
+    "level": "B1"
+  },
+  {
+    "de": "Song",
+    "de_article": "der",
+    "de_plural": "die Songs",
+    "lv": "Lidd",
+    "level": "B1"
+  },
+  {
+    "de": "Souvenir",
+    "de_article": "das",
+    "de_plural": "die Souvenirs",
+    "lv": "Souvenir",
+    "level": "B1"
+  },
+  {
+    "de": "soviel",
+    "lv": "souvill",
+    "level": "B1"
+  },
+  {
+    "de": "Sozialarbeiter",
+    "de_article": "der",
+    "de_plural": "die Sozialarbeiter",
+    "lv": "Sozialaarbechter",
+    "level": "B1"
+  },
+  {
+    "de": "spazieren",
+    "lv": "spadséieren",
+    "level": "B1"
+  },
+  {
+    "de": "speziell",
+    "lv": "speziell",
+    "level": "B1"
+  },
+  {
+    "de": "Spot",
+    "de_article": "der",
+    "de_plural": "die Spots",
+    "lv": "Spot",
+    "level": "B1"
+  },
+  {
+    "de": "spätestens",
+    "lv": "spéitstens",
+    "level": "B1"
+  },
+  {
+    "de": "spüren",
+    "lv": "spieren",
+    "level": "B1"
+  },
+  {
+    "de": "Statistik",
+    "de_article": "die",
+    "de_plural": "die Statistiken",
+    "lv": "Statistik",
+    "level": "B1"
+  },
+  {
+    "de": "statistisch",
+    "lv": "statistesch",
+    "level": "B1"
+  },
+  {
+    "de": "staubsaugen",
+    "lv": "staubsaugen",
+    "level": "B1"
+  },
+  {
+    "de": "Steak",
+    "de_article": "das",
+    "de_plural": "die Steaks",
+    "lv": "Bifdeck",
+    "level": "B1"
+  },
+  {
+    "de": "Steckdose",
+    "de_article": "die",
+    "de_plural": "die Steckdosen",
+    "lv": "Steckdous",
+    "level": "B1"
+  },
+  {
+    "de": "Steward",
+    "de_article": "der",
+    "de_plural": "die Stewards",
+    "lv": "Steward",
+    "level": "B1"
+  },
+  {
+    "de": "stilistisch",
+    "lv": "stilistesch",
+    "level": "B1"
+  },
+  {
+    "de": "strafbar",
+    "lv": "strofbar",
+    "level": "B1"
+  },
+  {
+    "de": "Strafzettel",
+    "de_article": "der",
+    "de_plural": "die Strafzettel",
+    "lv": "Avertissement taxé",
+    "level": "B1"
+  },
+  {
+    "de": "Struktur",
+    "de_article": "die",
+    "de_plural": "die Strukturen",
+    "lv": "Struktur",
+    "level": "B1"
+  },
+  {
+    "de": "Studierende",
+    "de_article": "der",
+    "de_plural": "die Studierenden",
+    "lv": "Student",
+    "level": "B1"
+  },
+  {
+    "de": "Studio",
+    "de_article": "das",
+    "de_plural": "die Studios",
+    "lv": "Studio",
+    "level": "B1"
+  },
+  {
+    "de": "städtisch",
+    "lv": "stättesch",
+    "level": "B1"
+  },
+  {
+    "de": "Suchtmittel",
+    "de_article": "das",
+    "de_plural": "die Suchtmittel",
+    "lv": "Suchtmëttel",
+    "level": "B1"
+  },
+  {
+    "de": "Swimmingpool",
+    "de_article": "der",
+    "de_plural": "die Swimmingpools",
+    "lv": "Schwämm",
+    "level": "B1"
+  },
+  {
+    "de": "sämtliche",
+    "lv": "sämtlech",
+    "level": "B1"
+  },
+  {
+    "de": "Tagesablauf",
+    "de_article": "der",
+    "de_plural": "die Tagesabläufe",
+    "lv": "Dagesoflaf",
+    "level": "B1"
+  },
+  {
+    "de": "tagsüber",
+    "lv": "am Dag",
+    "level": "B1"
+  },
+  {
+    "de": "tanken",
+    "lv": "tanken",
+    "level": "B1"
+  },
+  {
+    "de": "Taschentuch",
+    "de_article": "das",
+    "de_plural": "die Taschentücher",
+    "lv": "Nuesschnappech",
+    "level": "B1"
+  },
+  {
+    "de": "Tastatur",
+    "de_article": "die",
+    "de_plural": "die Tastaturen",
+    "lv": "Tastatur",
+    "level": "B1"
+  },
+  {
+    "de": "taub",
+    "lv": "daf",
+    "level": "B1"
+  },
+  {
+    "de": "Technologie",
+    "de_article": "die",
+    "de_plural": "die Technologien",
+    "lv": "Technologie",
+    "level": "B1"
+  },
+  {
+    "de": "Teilzeit",
+    "de_article": "die",
+    "de_plural": "die Teilzeiten",
+    "lv": "Deelzäit",
+    "level": "B1"
+  },
+  {
+    "de": "Tennis",
+    "de_article": "das",
+    "lv": "Tennis",
+    "level": "B1"
+  },
+  {
+    "de": "Terminal",
+    "de_article": "der",
+    "de_plural": "die Terminals",
+    "lv": "Terminal",
+    "level": "B1"
+  },
+  {
+    "de": "Terrasse",
+    "de_article": "die",
+    "de_plural": "die Terrassen",
+    "lv": "Terrass",
+    "level": "B1"
+  },
+  {
+    "de": "theoretisch",
+    "lv": "theoreetesch",
+    "level": "B1"
+  },
+  {
+    "de": "Theorie",
+    "de_article": "die",
+    "de_plural": "die Theorien",
+    "lv": "Theorie",
+    "level": "B1"
+  },
+  {
+    "de": "Therapie",
+    "de_article": "die",
+    "de_plural": "die Therapien",
+    "lv": "Therapie",
+    "level": "B1"
+  },
+  {
+    "de": "Tierpark",
+    "de_article": "der",
+    "de_plural": "die Tierparks",
+    "lv": "Déierepark",
+    "level": "B1"
+  },
+  {
+    "de": "tippen",
+    "lv": "tippen",
+    "level": "B1"
+  },
+  {
+    "de": "Tote",
+    "de_article": "der",
+    "de_plural": "die Toten",
+    "lv": "Doudegen",
+    "level": "B1"
+  },
+  {
+    "de": "Tourismus",
+    "de_article": "der",
+    "lv": "Tourismus",
+    "level": "B1"
+  },
+  {
+    "de": "Tradition",
+    "de_article": "die",
+    "de_plural": "die Traditionen",
+    "lv": "Traditioun",
+    "level": "B1"
+  },
+  {
+    "de": "traditionell",
+    "lv": "traditionell",
+    "level": "B1"
+  },
+  {
+    "de": "Tram",
+    "de_article": "das",
+    "de_plural": "die Trams",
+    "lv": "Tram",
+    "level": "B1"
+  },
+  {
+    "de": "Transport",
+    "de_article": "der",
+    "de_plural": "die Transporte",
+    "lv": "Transport",
+    "level": "B1"
+  },
+  {
+    "de": "Trend",
+    "de_article": "der",
+    "de_plural": "die Trends",
+    "lv": "Trend",
+    "level": "B1"
+  },
+  {
+    "de": "Trennung",
+    "de_article": "die",
+    "de_plural": "die Trennungen",
+    "lv": "Trennung",
+    "level": "B1"
+  },
+  {
+    "de": "Trinkgeld",
+    "de_article": "das",
+    "de_plural": "die Trinkgelder",
+    "lv": "Drénkgeld",
+    "level": "B1"
+  },
+  {
+    "de": "twittern",
+    "lv": "twitteren",
+    "level": "B1"
+  },
+  {
+    "de": "Türkei",
+    "de_article": "die",
+    "lv": "Tierkei",
+    "level": "B1"
+  },
+  {
+    "de": "türkisch",
+    "lv": "tierkesch",
+    "level": "B1"
+  },
+  {
+    "de": "Ukraine",
+    "de_article": "die",
+    "lv": "Ukrain",
+    "level": "B1"
+  },
+  {
+    "de": "Ukrainer",
+    "de_article": "der",
+    "de_plural": "die Ukrainer",
+    "lv": "Ukrainer",
+    "level": "B1"
+  },
+  {
+    "de": "ukrainisch",
+    "lv": "ukrainesch",
+    "level": "B1"
+  },
+  {
+    "de": "Umfrage",
+    "de_article": "die",
+    "de_plural": "die Umfragen",
+    "lv": "Ëmfro",
+    "level": "B1"
+  },
+  {
+    "de": "umso",
+    "lv": "ëmsou",
+    "level": "B1"
+  },
+  {
+    "de": "Umtausch",
+    "de_article": "der",
+    "de_plural": "die Umtausche",
+    "lv": "Ëmtausch",
+    "level": "B1"
+  },
+  {
+    "de": "Umweltschutz",
+    "de_article": "der",
+    "lv": "Ëmweltschutz",
+    "level": "B1"
+  },
+  {
+    "de": "ungewöhnlich",
+    "lv": "ongewéinlech",
+    "level": "B1"
+  },
+  {
+    "de": "unheimlich",
+    "lv": "onheemlech",
+    "level": "B1"
+  },
+  {
+    "de": "Uniform",
+    "de_article": "die",
+    "de_plural": "die Uniformen",
+    "lv": "Uniform",
+    "level": "B1"
+  },
+  {
+    "de": "Unterhaltung",
+    "de_article": "die",
+    "de_plural": "die Unterhaltungen",
+    "lv": "Ënnerhalung",
+    "level": "B1"
+  },
+  {
+    "de": "Unterlagen",
+    "de_article": "die",
+    "lv": "Dokumenter",
+    "level": "B1"
+  },
+  {
+    "de": "Unternehmer",
+    "de_article": "der",
+    "de_plural": "die Unternehmer",
+    "lv": "Entreprener",
+    "level": "B1"
+  },
+  {
+    "de": "unterschiedlich",
+    "lv": "ënnerschiddlech",
+    "level": "B1"
+  },
+  {
+    "de": "Unterstützung",
+    "de_article": "die",
+    "de_plural": "die Unterstützungen",
+    "lv": "Ënnerstëtzung",
+    "level": "B1"
+  },
+  {
+    "de": "Verabredung",
+    "de_article": "die",
+    "de_plural": "die Verabredungen",
+    "lv": "Rendez-vous",
+    "level": "B1"
+  },
+  {
+    "de": "Veranstaltung",
+    "de_article": "die",
+    "de_plural": "die Veranstaltungen",
+    "lv": "Manifestatioun",
+    "level": "B1"
+  },
+  {
+    "de": "Verbrecher",
+    "de_article": "der",
+    "de_plural": "die Verbrecher",
+    "lv": "Verbriecher",
+    "level": "B1"
+  },
+  {
+    "de": "vergnügt",
+    "lv": "lëschteg",
+    "level": "B1"
+  },
+  {
+    "de": "Verkehrszeichen",
+    "de_article": "das",
+    "de_plural": "die Verkehrszeichen",
+    "lv": "Stroosseschëld",
+    "level": "B1"
+  },
+  {
+    "de": "verliebt",
+    "lv": "verléift",
+    "level": "B1"
+  },
+  {
+    "de": "Verlierer",
+    "de_article": "der",
+    "de_plural": "die Verlierer",
+    "lv": "Verléierer",
+    "level": "B1"
+  },
+  {
+    "de": "Vermietung",
+    "de_article": "die",
+    "de_plural": "die Vermietungen",
+    "lv": "Verlounung",
+    "level": "B1"
+  },
+  {
+    "de": "vermissen",
+    "lv": "vermëssen",
+    "level": "B1"
+  },
+  {
+    "de": "Vermittlung",
+    "de_article": "die",
+    "de_plural": "die Vermittlungen",
+    "lv": "Vermëttlung",
+    "level": "B1"
+  },
+  {
+    "de": "verpflegen",
+    "lv": "verfleegen",
+    "level": "B1"
+  },
+  {
+    "de": "verschmutzen",
+    "lv": "verknaschten",
+    "level": "B1"
+  },
+  {
+    "de": "Versichertenkarte",
+    "de_article": "die",
+    "de_plural": "die Versichertenkarten",
+    "lv": "CNS-Kaart",
+    "level": "B1"
+  },
+  {
+    "de": "Verständnis",
+    "de_article": "das",
+    "de_plural": "die Verständnisse",
+    "lv": "Versteesdemech",
+    "level": "B1"
+  },
+  {
+    "de": "viertens",
+    "lv": "véiertens",
+    "level": "B1"
+  },
+  {
+    "de": "violett",
+    "lv": "violett",
+    "level": "B1"
+  },
+  {
+    "de": "virtuell",
+    "lv": "virtuell",
+    "level": "B1"
+  },
+  {
+    "de": "Vollzeit",
+    "de_article": "die",
+    "lv": "Vollzäit",
+    "level": "B1"
+  },
+  {
+    "de": "voneinander",
+    "lv": "vuneneen",
+    "level": "B1"
+  },
+  {
+    "de": "voraussichtlich",
+    "lv": "viraussiichtlech",
+    "level": "B1"
+  },
+  {
+    "de": "vorhaben",
+    "lv": "virhunn",
+    "level": "B1"
+  },
+  {
+    "de": "vorhin",
+    "lv": "virdrun",
+    "level": "B1"
+  },
+  {
+    "de": "vormittags",
+    "lv": "moies",
+    "level": "B1"
+  },
+  {
+    "de": "vorne",
+    "lv": "vir",
+    "level": "B1"
+  },
+  {
+    "de": "waagerecht",
+    "lv": "horizontal",
+    "level": "B1"
+  },
+  {
+    "de": "wahnsinnig",
+    "lv": "wansinneg",
+    "level": "B1"
+  },
+  {
+    "de": "Wanderung",
+    "de_article": "die",
+    "de_plural": "die Wanderungen",
+    "lv": "Wanderung",
+    "level": "B1"
+  },
+  {
+    "de": "Waschmittel",
+    "de_article": "das",
+    "de_plural": "die Waschmittel",
+    "lv": "Wäschmëttel",
+    "level": "B1"
+  },
+  {
+    "de": "wiederholt",
+    "lv": "widderholl",
+    "level": "B1"
+  },
+  {
+    "de": "Wiederholung",
+    "de_article": "die",
+    "de_plural": "die Wiederholungen",
+    "lv": "Widderhuelung",
+    "level": "B1"
+  },
+  {
+    "de": "wirken",
+    "lv": "wierken",
+    "level": "B1"
+  },
+  {
+    "de": "Wirkung",
+    "de_article": "die",
+    "de_plural": "die Wirkungen",
+    "lv": "Wierkung",
+    "level": "B1"
+  },
+  {
+    "de": "Wirt",
+    "de_article": "der",
+    "de_plural": "die Wirte",
+    "lv": "Wiert",
+    "level": "B1"
+  },
+  {
+    "de": "Wirtschaft",
+    "de_article": "die",
+    "de_plural": "die Wirtschaften",
+    "lv": "Wirtschaft",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaft",
+    "de_article": "die",
+    "de_plural": "die Wissenschaften",
+    "lv": "Wëssenschaft",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaftler",
+    "de_article": "der",
+    "de_plural": "die Wissenschaftler",
+    "lv": "Wëssenschaftler",
+    "level": "B1"
+  },
+  {
+    "de": "wohl",
+    "lv": "wuel",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnort",
+    "de_article": "der",
+    "de_plural": "die Wohnorte",
+    "lv": "Wunnuert",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnsitz",
+    "de_article": "der",
+    "de_plural": "die Wohnsitze",
+    "lv": "Wunnsëtz",
+    "level": "B1"
+  },
+  {
+    "de": "Wolle",
+    "de_article": "die",
+    "lv": "Woll",
+    "level": "B1"
+  },
+  {
+    "de": "worum",
+    "lv": "ëm wat",
+    "level": "B1"
+  },
+  {
+    "de": "worüber",
+    "lv": "iwwer wat",
+    "level": "B1"
+  },
+  {
+    "de": "Wunde",
+    "de_article": "die",
+    "de_plural": "die Wunden",
+    "lv": "Wonn",
+    "level": "B1"
+  },
+  {
+    "de": "Wunder",
+    "de_article": "das",
+    "de_plural": "die Wunder",
+    "lv": "Wonner",
+    "level": "B1"
+  },
+  {
+    "de": "Wörterbuch",
+    "de_article": "das",
+    "de_plural": "die Wörterbücher",
+    "lv": "Dictionnaire",
+    "level": "B1"
+  },
+  {
+    "de": "wütend",
+    "lv": "rosen",
+    "level": "B1"
+  },
+  {
+    "de": "zahlreich",
+    "lv": "sëlleg",
+    "level": "B1"
+  },
+  {
+    "de": "Zahlung",
+    "de_article": "die",
+    "de_plural": "die Zahlungen",
+    "lv": "Bezuelung",
+    "level": "B1"
+  },
+  {
+    "de": "Zahnbürste",
+    "de_article": "die",
+    "de_plural": "die Zahnbürsten",
+    "lv": "Zännbiischt",
+    "level": "B1"
+  },
+  {
+    "de": "Zahncreme",
+    "de_article": "die",
+    "de_plural": "die Zahncremes",
+    "lv": "Zännpasta",
+    "level": "B1"
+  },
+  {
+    "de": "Zange",
+    "de_article": "die",
+    "de_plural": "die Zangen",
+    "lv": "Zaang",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichen",
+    "de_article": "das",
+    "de_plural": "die Zeichen",
+    "lv": "Zeechen",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichnung",
+    "de_article": "die",
+    "de_plural": "die Zeichnungen",
+    "lv": "Zeechnung",
+    "level": "B1"
+  },
+  {
+    "de": "Zeile",
+    "de_article": "die",
+    "de_plural": "die Zeilen",
+    "lv": "Zeil",
+    "level": "B1"
+  },
+  {
+    "de": "Zeitpunkt",
+    "de_article": "der",
+    "de_plural": "die Zeitpunkte",
+    "lv": "Zäitpunkt",
+    "level": "B1"
+  },
+  {
+    "de": "zelten",
+    "lv": "zelten",
+    "level": "B1"
+  },
+  {
+    "de": "zentral",
+    "lv": "zentral",
+    "level": "B1"
+  },
+  {
+    "de": "zerstören",
+    "lv": "zerstéieren",
+    "level": "B1"
+  },
+  {
+    "de": "Zertifikat",
+    "de_article": "das",
+    "de_plural": "die Zertifikate",
+    "lv": "Zertifikat",
+    "level": "B1"
+  },
+  {
+    "de": "Zeuge",
+    "de_article": "der",
+    "de_plural": "die Zeugen",
+    "lv": "Zeien",
+    "level": "B1"
+  },
+  {
+    "de": "Zeugin",
+    "de_article": "die",
+    "de_plural": "die Zeuginnen",
+    "lv": "Zeien",
+    "level": "B1"
+  },
+  {
+    "de": "zugehen",
+    "lv": "zougoen",
+    "level": "B1"
+  },
+  {
+    "de": "zugänglich",
+    "lv": "zougänglech",
+    "level": "B1"
+  },
+  {
+    "de": "zukünftig",
+    "lv": "zukünfteg",
+    "level": "B1"
+  },
+  {
+    "de": "zumindest",
+    "lv": "op d'mannst",
+    "level": "B1"
+  },
+  {
+    "de": "zuordnen",
+    "lv": "zouuerdnen",
+    "level": "B1"
+  },
+  {
+    "de": "zurechtkommen",
+    "lv": "eens ginn",
+    "level": "B1"
+  },
+  {
+    "de": "zusagen",
+    "lv": "zousoen",
+    "level": "B1"
+  },
+  {
+    "de": "zuschauen",
+    "lv": "nokucken",
+    "level": "B1"
+  },
+  {
+    "de": "Zustimmung",
+    "de_article": "die",
+    "de_plural": "die Zustimmungen",
+    "lv": "Zoustëmmung",
+    "level": "B1"
+  },
+  {
+    "de": "zuständig",
+    "lv": "zoustänneg",
+    "level": "B1"
+  },
+  {
+    "de": "zusätzlich",
+    "lv": "zousätzlech",
+    "level": "B1"
+  },
+  {
+    "de": "Zutaten",
+    "de_article": "die",
+    "lv": "Zutaten",
+    "level": "B1"
+  },
+  {
+    "de": "Zweitsprache",
+    "de_article": "die",
+    "de_plural": "die Zweitsprachen",
+    "lv": "Zweetsprooch",
+    "level": "B1"
+  },
+  {
+    "de": "zählen",
+    "lv": "zielen",
+    "level": "B1"
+  },
+  {
+    "de": "ängstlich",
+    "lv": "ängschtlech",
+    "level": "B1"
+  },
+  {
+    "de": "öfter",
+    "lv": "méi oft",
+    "level": "B1"
+  },
+  {
+    "de": "Übernachtung",
+    "de_article": "die",
+    "de_plural": "die Übernachtungen",
+    "lv": "Iwwernuechtung",
+    "level": "B1"
+  },
+  {
+    "de": "überprüfen",
+    "lv": "iwwerpréiwen",
+    "level": "B1"
+  },
+  {
+    "de": "Überraschung",
+    "de_article": "die",
+    "de_plural": "die Überraschungen",
+    "lv": "Iwwerraschung",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzer",
+    "de_article": "der",
+    "de_plural": "die Übersetzer",
+    "lv": "Iwwersetzer",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzung",
+    "de_article": "die",
+    "de_plural": "die Übersetzungen",
+    "lv": "Iwwersetzung",
+    "level": "B1"
+  },
+  {
+    "de": "Überstunde",
+    "de_article": "die",
+    "de_plural": "die Überstunden",
+    "lv": "Iwwerstonn",
+    "level": "B1"
+  },
+  {
+    "de": "Überweisung",
+    "de_article": "die",
+    "de_plural": "die Überweisungen",
+    "lv": "Iwwerweisung",
+    "level": "B1"
+  },
+  {
+    "de": "Überzeugung",
+    "de_article": "die",
+    "de_plural": "die Überzeugungen",
+    "lv": "Iwwerzeegung",
+    "level": "B1"
   }
 ];
 

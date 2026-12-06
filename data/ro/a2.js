@@ -51048,6 +51048,768 @@ const A2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "Ahnung",
+    "de_article": "die",
+    "de_plural": "die Ahnungen",
+    "lv": "presimțire",
+    "level": "A2"
+  },
+  {
+    "de": "als",
+    "lv": "ca",
+    "level": "A2"
+  },
+  {
+    "de": "Ampel",
+    "de_article": "die",
+    "de_plural": "die Ampeln",
+    "lv": "semafor",
+    "level": "A2"
+  },
+  {
+    "de": "Arbeitstag",
+    "de_article": "der",
+    "de_plural": "die Arbeitstage",
+    "lv": "zi de lucru",
+    "level": "A2"
+  },
+  {
+    "de": "aufregend",
+    "lv": "palpitant",
+    "level": "A2"
+  },
+  {
+    "de": "Ausbildung",
+    "de_article": "die",
+    "de_plural": "die Ausbildungen",
+    "lv": "formare profesională",
+    "level": "A2"
+  },
+  {
+    "de": "ausgeben",
+    "lv": "a cheltui",
+    "level": "A2"
+  },
+  {
+    "de": "ausgehen",
+    "lv": "a ieși",
+    "level": "A2"
+  },
+  {
+    "de": "auspacken",
+    "lv": "a despacheta",
+    "level": "A2"
+  },
+  {
+    "de": "ausruhen",
+    "lv": "a se odihni",
+    "level": "A2"
+  },
+  {
+    "de": "Auszubildende",
+    "de_article": "der",
+    "de_plural": "die Auszubildenden",
+    "lv": "ucenic",
+    "level": "A2"
+  },
+  {
+    "de": "außer",
+    "lv": "în afară de",
+    "level": "A2"
+  },
+  {
+    "de": "Babysitter",
+    "de_article": "der",
+    "de_plural": "die Babysitter",
+    "lv": "bonă",
+    "level": "A2"
+  },
+  {
+    "de": "basteln",
+    "lv": "a meșteri",
+    "level": "A2"
+  },
+  {
+    "de": "Baustelle",
+    "de_article": "die",
+    "de_plural": "die Baustellen",
+    "lv": "șantier",
+    "level": "A2"
+  },
+  {
+    "de": "beantworten",
+    "lv": "a răspunde",
+    "level": "A2"
+  },
+  {
+    "de": "beenden",
+    "lv": "a termina",
+    "level": "A2"
+  },
+  {
+    "de": "Blog",
+    "de_article": "das",
+    "de_plural": "die Blogs",
+    "lv": "blog",
+    "level": "A2"
+  },
+  {
+    "de": "blöd",
+    "lv": "prost",
+    "level": "A2"
+  },
+  {
+    "de": "buchen",
+    "lv": "a rezerva",
+    "level": "A2"
+  },
+  {
+    "de": "chatten",
+    "lv": "a conversa online",
+    "level": "A2"
+  },
+  {
+    "de": "Club",
+    "de_article": "der",
+    "de_plural": "die Clubs",
+    "lv": "club",
+    "level": "A2"
+  },
+  {
+    "de": "dienstags",
+    "lv": "marțea",
+    "level": "A2"
+  },
+  {
+    "de": "diskutieren",
+    "lv": "a discuta",
+    "level": "A2"
+  },
+  {
+    "de": "donnerstags",
+    "lv": "joia",
+    "level": "A2"
+  },
+  {
+    "de": "Ehepartner",
+    "de_article": "der",
+    "de_plural": "die Ehepartner",
+    "lv": "soț • soție",
+    "level": "A2"
+  },
+  {
+    "de": "Ermäßigung",
+    "de_article": "die",
+    "de_plural": "die Ermäßigungen",
+    "lv": "reducere",
+    "level": "A2"
+  },
+  {
+    "de": "Europa",
+    "lv": "Europa",
+    "level": "A2"
+  },
+  {
+    "de": "Fahrplan",
+    "de_article": "der",
+    "de_plural": "die Fahrpläne",
+    "lv": "orar",
+    "level": "A2"
+  },
+  {
+    "de": "fantastisch",
+    "lv": "fantastic",
+    "level": "A2"
+  },
+  {
+    "de": "Festival",
+    "de_article": "das",
+    "de_plural": "die Festivals",
+    "lv": "festival",
+    "level": "A2"
+  },
+  {
+    "de": "Fotoapparat",
+    "de_article": "der",
+    "de_plural": "die Fotoapparate",
+    "lv": "aparat foto",
+    "level": "A2"
+  },
+  {
+    "de": "fotografieren",
+    "lv": "a fotografia",
+    "level": "A2"
+  },
+  {
+    "de": "freitags",
+    "lv": "vinerea",
+    "level": "A2"
+  },
+  {
+    "de": "Fundsachen",
+    "de_article": "die",
+    "lv": "obiecte găsite",
+    "level": "A2"
+  },
+  {
+    "de": "Gabel",
+    "de_article": "die",
+    "de_plural": "die Gabeln",
+    "lv": "furculiță",
+    "level": "A2"
+  },
+  {
+    "de": "Geldbörse",
+    "de_article": "die",
+    "de_plural": "die Geldbörsen",
+    "lv": "portofel",
+    "level": "A2"
+  },
+  {
+    "de": "Grippe",
+    "de_article": "die",
+    "de_plural": "die Grippen",
+    "lv": "gripă",
+    "level": "A2"
+  },
+  {
+    "de": "Hamburger",
+    "de_article": "der",
+    "de_plural": "die Hamburger",
+    "lv": "hamburger",
+    "level": "A2"
+  },
+  {
+    "de": "Handwerker",
+    "de_article": "der",
+    "de_plural": "die Handwerker",
+    "lv": "meseriaș",
+    "level": "A2"
+  },
+  {
+    "de": "hoffentlich",
+    "lv": "să sperăm",
+    "level": "A2"
+  },
+  {
+    "de": "Kenntnisse",
+    "de_article": "die",
+    "lv": "cunoștințe",
+    "level": "A2"
+  },
+  {
+    "de": "komisch",
+    "lv": "ciudat",
+    "level": "A2"
+  },
+  {
+    "de": "kontrollieren",
+    "lv": "a controla",
+    "level": "A2"
+  },
+  {
+    "de": "Konzert",
+    "de_article": "das",
+    "de_plural": "die Konzerte",
+    "lv": "concert",
+    "level": "A2"
+  },
+  {
+    "de": "Krankenpfleger",
+    "de_article": "der",
+    "de_plural": "die Krankenpfleger",
+    "lv": "asistent medical",
+    "level": "A2"
+  },
+  {
+    "de": "Krimi",
+    "de_article": "der",
+    "de_plural": "die Krimis",
+    "lv": "film polițist",
+    "level": "A2"
+  },
+  {
+    "de": "Laptop",
+    "de_article": "der",
+    "de_plural": "die Laptops",
+    "lv": "laptop",
+    "level": "A2"
+  },
+  {
+    "de": "leidtun",
+    "lv": "a-i părea rău",
+    "level": "A2"
+  },
+  {
+    "de": "Link",
+    "de_article": "der",
+    "de_plural": "die Links",
+    "lv": "link",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburg",
+    "lv": "Luxemburg",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburger",
+    "de_article": "der",
+    "de_plural": "die Luxemburger",
+    "lv": "luxemburghez",
+    "level": "A2"
+  },
+  {
+    "de": "luxemburgisch",
+    "lv": "luxemburghez",
+    "level": "A2"
+  },
+  {
+    "de": "Mechaniker",
+    "de_article": "der",
+    "de_plural": "die Mechaniker",
+    "lv": "mecanic",
+    "level": "A2"
+  },
+  {
+    "de": "mittwochs",
+    "lv": "miercurea",
+    "level": "A2"
+  },
+  {
+    "de": "montags",
+    "lv": "lunea",
+    "level": "A2"
+  },
+  {
+    "de": "Motorroller",
+    "de_article": "der",
+    "de_plural": "die Motorroller",
+    "lv": "scuter",
+    "level": "A2"
+  },
+  {
+    "de": "Name",
+    "de_article": "der",
+    "de_plural": "die Namen",
+    "lv": "nume",
+    "level": "A2"
+  },
+  {
+    "de": "nebenan",
+    "lv": "alături",
+    "level": "A2"
+  },
+  {
+    "de": "Nudel",
+    "de_article": "die",
+    "de_plural": "die Nudeln",
+    "lv": "tăiței",
+    "level": "A2"
+  },
+  {
+    "de": "nächste",
+    "lv": "următor",
+    "level": "A2"
+  },
+  {
+    "de": "online",
+    "lv": "online",
+    "level": "A2"
+  },
+  {
+    "de": "planen",
+    "lv": "a planifica",
+    "level": "A2"
+  },
+  {
+    "de": "Polizist",
+    "de_article": "der",
+    "de_plural": "die Polizisten",
+    "lv": "polițist",
+    "level": "A2"
+  },
+  {
+    "de": "Poster",
+    "de_article": "das",
+    "de_plural": "die Poster",
+    "lv": "afiș",
+    "level": "A2"
+  },
+  {
+    "de": "preiswert",
+    "lv": "avantajos",
+    "level": "A2"
+  },
+  {
+    "de": "Produkt",
+    "de_article": "das",
+    "de_plural": "die Produkte",
+    "lv": "produs",
+    "level": "A2"
+  },
+  {
+    "de": "Projekt",
+    "de_article": "das",
+    "de_plural": "die Projekte",
+    "lv": "proiect",
+    "level": "A2"
+  },
+  {
+    "de": "Quiz",
+    "de_article": "das",
+    "de_plural": "die Quiz",
+    "lv": "concurs de întrebări",
+    "level": "A2"
+  },
+  {
+    "de": "Radio",
+    "de_article": "das",
+    "de_plural": "die Radios",
+    "lv": "radio",
+    "level": "A2"
+  },
+  {
+    "de": "raus",
+    "lv": "afară",
+    "level": "A2"
+  },
+  {
+    "de": "Reinigung",
+    "de_article": "die",
+    "de_plural": "die Reinigungen",
+    "lv": "curățătorie",
+    "level": "A2"
+  },
+  {
+    "de": "renovieren",
+    "lv": "a renova",
+    "level": "A2"
+  },
+  {
+    "de": "Rezept",
+    "de_article": "das",
+    "de_plural": "die Rezepte",
+    "lv": "rețetă",
+    "level": "A2"
+  },
+  {
+    "de": "romantisch",
+    "lv": "romantic",
+    "level": "A2"
+  },
+  {
+    "de": "Rundgang",
+    "de_article": "der",
+    "de_plural": "die Rundgänge",
+    "lv": "tur",
+    "level": "A2"
+  },
+  {
+    "de": "samstags",
+    "lv": "sâmbăta",
+    "level": "A2"
+  },
+  {
+    "de": "Schlafzimmer",
+    "de_article": "das",
+    "de_plural": "die Schlafzimmer",
+    "lv": "dormitor",
+    "level": "A2"
+  },
+  {
+    "de": "Schweizer",
+    "de_article": "der",
+    "de_plural": "die Schweizer",
+    "lv": "elvețian",
+    "level": "A2"
+  },
+  {
+    "de": "schweizerisch",
+    "lv": "elvețian",
+    "level": "A2"
+  },
+  {
+    "de": "sonntags",
+    "lv": "duminica",
+    "level": "A2"
+  },
+  {
+    "de": "sportlich",
+    "lv": "sportiv",
+    "level": "A2"
+  },
+  {
+    "de": "Sportplatz",
+    "de_article": "der",
+    "de_plural": "die Sportplätze",
+    "lv": "teren de sport",
+    "level": "A2"
+  },
+  {
+    "de": "Stadtplan",
+    "de_article": "der",
+    "de_plural": "die Stadtpläne",
+    "lv": "hartă a orașului",
+    "level": "A2"
+  },
+  {
+    "de": "Star",
+    "de_article": "der",
+    "de_plural": "die Stars",
+    "lv": "vedetă",
+    "level": "A2"
+  },
+  {
+    "de": "Stockwerk",
+    "de_article": "das",
+    "de_plural": "die Stockwerke",
+    "lv": "etaj",
+    "level": "A2"
+  },
+  {
+    "de": "stressig",
+    "lv": "stresant",
+    "level": "A2"
+  },
+  {
+    "de": "super",
+    "lv": "super",
+    "level": "A2"
+  },
+  {
+    "de": "Supermarkt",
+    "de_article": "der",
+    "de_plural": "die Supermärkte",
+    "lv": "supermarket",
+    "level": "A2"
+  },
+  {
+    "de": "Suppe",
+    "de_article": "die",
+    "de_plural": "die Suppen",
+    "lv": "supă",
+    "level": "A2"
+  },
+  {
+    "de": "surfen",
+    "lv": "a naviga",
+    "level": "A2"
+  },
+  {
+    "de": "sympathisch",
+    "lv": "simpatic",
+    "level": "A2"
+  },
+  {
+    "de": "Süßigkeiten",
+    "de_article": "die",
+    "lv": "dulciuri",
+    "level": "A2"
+  },
+  {
+    "de": "Tablet",
+    "de_article": "das",
+    "de_plural": "die Tablets",
+    "lv": "tabletă",
+    "level": "A2"
+  },
+  {
+    "de": "Taschengeld",
+    "de_article": "das",
+    "de_plural": "die Taschengelder",
+    "lv": "bani de buzunar",
+    "level": "A2"
+  },
+  {
+    "de": "Team",
+    "de_article": "das",
+    "de_plural": "die Teams",
+    "lv": "echipă",
+    "level": "A2"
+  },
+  {
+    "de": "Techniker",
+    "de_article": "der",
+    "de_plural": "die Techniker",
+    "lv": "tehnician",
+    "level": "A2"
+  },
+  {
+    "de": "Tipp",
+    "de_article": "der",
+    "de_plural": "die Tipps",
+    "lv": "sfat",
+    "level": "A2"
+  },
+  {
+    "de": "typisch",
+    "lv": "tipic",
+    "level": "A2"
+  },
+  {
+    "de": "Umzug",
+    "de_article": "der",
+    "de_plural": "die Umzüge",
+    "lv": "mutare",
+    "level": "A2"
+  },
+  {
+    "de": "Verspätung",
+    "de_article": "die",
+    "de_plural": "die Verspätungen",
+    "lv": "întârziere",
+    "level": "A2"
+  },
+  {
+    "de": "viermal",
+    "lv": "de patru ori",
+    "level": "A2"
+  },
+  {
+    "de": "vorher",
+    "lv": "înainte",
+    "level": "A2"
+  },
+  {
+    "de": "vorn",
+    "lv": "în față",
+    "level": "A2"
+  },
+  {
+    "de": "wenigstens",
+    "lv": "cel puțin",
+    "level": "A2"
+  },
+  {
+    "de": "Winter",
+    "de_article": "der",
+    "de_plural": "die Winter",
+    "lv": "iarnă",
+    "level": "A2"
+  },
+  {
+    "de": "wirklich",
+    "lv": "într-adevăr",
+    "level": "A2"
+  },
+  {
+    "de": "Witz",
+    "de_article": "der",
+    "de_plural": "die Witze",
+    "lv": "glumă",
+    "level": "A2"
+  },
+  {
+    "de": "witzig",
+    "lv": "amuzant",
+    "level": "A2"
+  },
+  {
+    "de": "Wohnzimmer",
+    "de_article": "das",
+    "de_plural": "die Wohnzimmer",
+    "lv": "cameră de zi",
+    "level": "A2"
+  },
+  {
+    "de": "Wolke",
+    "de_article": "die",
+    "de_plural": "die Wolken",
+    "lv": "nor",
+    "level": "A2"
+  },
+  {
+    "de": "Workshop",
+    "de_article": "der",
+    "de_plural": "die Workshops",
+    "lv": "atelier",
+    "level": "A2"
+  },
+  {
+    "de": "Wunsch",
+    "de_article": "der",
+    "de_plural": "die Wünsche",
+    "lv": "dorință",
+    "level": "A2"
+  },
+  {
+    "de": "Wurst",
+    "de_article": "die",
+    "de_plural": "die Würste",
+    "lv": "cârnat",
+    "level": "A2"
+  },
+  {
+    "de": "wünschen",
+    "lv": "a dori",
+    "level": "A2"
+  },
+  {
+    "de": "Zahl",
+    "de_article": "die",
+    "de_plural": "die Zahlen",
+    "lv": "număr",
+    "level": "A2"
+  },
+  {
+    "de": "Zahn",
+    "de_article": "der",
+    "de_plural": "die Zähne",
+    "lv": "dinte",
+    "level": "A2"
+  },
+  {
+    "de": "zeigen",
+    "lv": "a arăta",
+    "level": "A2"
+  },
+  {
+    "de": "Zeitschrift",
+    "de_article": "die",
+    "de_plural": "die Zeitschriften",
+    "lv": "revistă",
+    "level": "A2"
+  },
+  {
+    "de": "Zelt",
+    "de_article": "das",
+    "de_plural": "die Zelte",
+    "lv": "cort",
+    "level": "A2"
+  },
+  {
+    "de": "Zentrum",
+    "de_article": "das",
+    "de_plural": "die Zentren",
+    "lv": "centru",
+    "level": "A2"
+  },
+  {
+    "de": "Zettel",
+    "de_article": "der",
+    "de_plural": "die Zettel",
+    "lv": "bilețel",
+    "level": "A2"
+  },
+  {
+    "de": "Österreich",
+    "lv": "Austria",
+    "level": "A2"
+  },
+  {
+    "de": "Österreicher",
+    "de_article": "der",
+    "de_plural": "die Österreicher",
+    "lv": "austriac",
+    "level": "A2"
+  },
+  {
+    "de": "österreichisch",
+    "lv": "austriac",
+    "level": "A2"
   }
 ];
 

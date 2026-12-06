@@ -28755,6 +28755,4448 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "willen",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "naar de",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "zoektocht",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "bij de",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "tien",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "waarvan",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "waarvoor",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "deze keer",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "vangst",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "beroerd",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "wolf",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "waarmee",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "bediende",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "kilo",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "neerleggen",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "euro",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "vertrekken",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "hek",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "zeil",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "roof",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "info",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "villa",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "onderkomen",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "vergoeden",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "niveau",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "knaap",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "eerlijkheid",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "perspectief",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "neef",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "trompet",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "duizelig",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "afvegen",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "knecht",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "aantrekkingskracht",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "pasta",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "meid",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "waaruit",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "opvangen",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "Berlijner",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "ladekast",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "snoeien",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "poedel",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "naar beneden",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "eraan; aan de beurt",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "verloren",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "duivel",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "mama",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "erop",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "papa",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "dollar",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "vermoorden",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "maat",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "uitzoeken",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "nog een keer",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "spul",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "generaal",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "baas",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "grijpen",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "aandoen",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "vermoorden",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "iets",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "duidelijk",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "ver",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "achterlaten",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "drankje",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "lot",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "opduiken",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "jatten",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "vergeven",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "ervandoor gaan",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "bezorgd",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "voor zover",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "monster",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "ontspannen",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "missie",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "deal",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "waarop",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "binnenkomen",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "erheen gaan",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "naar buiten komen",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "vastberaden",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "stop",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "prins",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "prinses",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "grap",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "wonderbaarlijk",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "duizend",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "Amerikaans",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "Engels",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "engel",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "zwaard",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "waanzin",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "vervloekt",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "nee",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "achterwerk",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "bajes",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "Amerikaan",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "mijl",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "voorzien",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "doorgaan",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "kwijtraken",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "cel",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "iemand",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "waaraan",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "gewond",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "doorzoeken",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "ergens anders",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "Russisch",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "pond",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "janken",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "weggaan",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "weglopen",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "reus",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "opbouwen",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "Jood",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "vies",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "aanraken",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "eruit halen",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "voortaan",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "verhaal",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "priester",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "tenminste",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "medisch",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "definitief",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "heelal",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "bemanning",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "betreden",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "afpakken",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "Lieve Heer",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "zegenen",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "uitpraten",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "scheppen",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "lafaard",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "seksueel",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "langskomen",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "activeren",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "opgroeien",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "verbazingwekkend",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "cent",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "Chinees",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "ros",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "in plaats van",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "doorgaan",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "vervloeken",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "gijzelaar",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "erin luizen",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "krijger",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "keizer",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "erachter",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "Spaans",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "uitstekend",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "waarnaar",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "nakijken",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "bewapenen",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "inspecteur",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "terugkomen",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "arresteren",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "woede",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "commandant",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "hiermee",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "naar binnen gaan",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "experiment",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "verschaffen",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "vloek",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "dramatisch",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "bezit",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "spion",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "betovering",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "eeuwigheid",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "te werk gaan",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "smeken",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "graaf",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "wc",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "ruïneren",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "senator",
+    "level": "B2"
+  },
+  {
+    "de": "zu Recht",
+    "lv": "terecht",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "contact opnemen met",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "knul",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "piepen",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "terrorist",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "indrukwekkend",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "breken",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "tegenwoordig",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "gouverneur",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "raket",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "verliezen",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "vermoeden",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "onder de indruk",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "vanwege",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "visioen",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "in plaats daarvan",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "ridder",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "beginnen",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "nachtmerrie",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "schepsel",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "cliënt",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "tijger",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "flauw",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "zeker",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "verplaatsen",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "Fransman",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "les",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "diamant",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "magisch",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "hier blijven",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "iemand",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "applaus",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "verenigen",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "motief",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "plassen",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "naar buiten gaan",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "zich verweren",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "legende",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "piepklein",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "onzin",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "Italiaans",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "samenwerken",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "zicht",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "opnieuw",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "werkelijkheid",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "junior",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "een of ander",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "beest",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "knal",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "correctie",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "Brits",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "vergadering",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "technisch",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "inhuren",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "afsnijden",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "uitrekenen",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "met tegenzin",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "Japans",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "onzichtbaar",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "ophangen",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "robot",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "gaan zitten",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "overleden",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "bedenken",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "Chinees",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "uithouden",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "weggooien",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "clown",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "zwembad",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "waarom",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "heftig",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "inspecteur",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "fase",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "kluis",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "waarvoor",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "doorzetten",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "verhongeren",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "verdrijven",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "verwonden",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "teddybeer",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "eerst",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "munitie",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "teken",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "rommel",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "geen enkele",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "buitenaards wezen",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "ontgaan",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "compliment",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "medium",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "tempel",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "dagboek",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "professioneel",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "vastbinden",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "besmetten",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "versie",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "hup",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "baron",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "optie",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "walgelijk",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "klassiek",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "verlopen",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "assistent",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "verlangen",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "nuttig",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "piepen",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "tovenaar",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "luitenant",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "logisch",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "cowboy",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "freak",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "eigenaardig",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "vertrouwen",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "gebit",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "uitproberen",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "minnaar",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "bende",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "weduwe",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "cliënt",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "giechelen",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "dwerg",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "admiraal",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "uniek",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "zegen",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "pervers",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "motel",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "piraat",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "anoniem",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "waarborgen",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "tragisch",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "marteling",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "pijl",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "overheen",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "beroven",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "uitlenen",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "ontsnappen",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "benutten",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "afdruk",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "stom",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "opbrengen",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "trouwens",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "verder",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "charmant",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "gemeen",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "uitleveren",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "toeslaan",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "aanblik",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "sparen",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "au",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "winnaar",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "tiener",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "coach",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "zachtjes",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "vrijgezel",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "beest",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "troon",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "riskant",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "aanvaarden",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "bandiet",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "seizoen",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "timing",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "voor elkaar krijgen",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "zich ervan verzekeren",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "krijsen",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "geheimzinnig",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "drankje",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "meespelen",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "enorm",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "wetenschappelijk",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "coma",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "bewusteloos",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "haai",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "sirene",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "koets",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "worm",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "voorrijden",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "American football",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "imponeren",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "inhuren",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "hartaanval",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "beschaving",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "betekenen",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "uiteindelijk",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "whisky",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "gek",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "pendeldienst",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "hertog",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "toegang",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "knallen",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "erheen rijden",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "weghouden",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "inspireren",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "moreel",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "psychiater",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "adopteren",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "kardinaal",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "informant",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "tatoeage",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "vele malen",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "jungle",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "strategie",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "zinken",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "rebel",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "nergens heen",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "bezopen",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "biechten",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "dreigend",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "hoera",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "weerstaan",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "sukkel",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "uitvissen",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "onschuld",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "sensor",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "buurt",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "bewerkstelligen",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "flirten",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "lenen",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "burger",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "dwang",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "wegkomen",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "master",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "premier",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "aflevering",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "set",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "bedelen",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "eenmalig",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "vertrek",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "Japanner",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "sterrenstelsel",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "opstand",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "melodie",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "argument",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "naïef",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "samenwerken",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "opstellen",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "vliegtuig",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "la",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "registreren",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "naar binnen trekken",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "bewaren",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "sigaar",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "honkbal",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "volgens",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "puur",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "waarbij",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "ceremonie",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "emotie",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "cocaïne",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "duwen",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "egoïstisch",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "afmaken",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "hierheen",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "begraven",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "reis",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "hopeloos",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "bedekken",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "diner",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "binnenlaten",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "sector",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "Grieks",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "huwelijk",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "antiek",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "Arabisch",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "teder",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "genetisch",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "bedorven",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "mars",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "te gek",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "aanval",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "centimeter",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "combinatie",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "doodsteken",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "Halloween",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "als het ware",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "opmerkelijk",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "uitschot",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "een andere keer",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "benoemen",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "executeren",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "profiel",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "onvoorstelbaar",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "wereldwijd",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "vlag",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "afkomen op",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "parel",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "biologisch",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "medeplichtige",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "boswachter",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "wortel",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "producent",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "complex",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "communiceren",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "rondlopen",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "onderscheiding",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "bereik",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "standbeeld",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "bok",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "kater",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "divisie",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "ontploffen",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "mama",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "walvis",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "aanstaren",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "hemels",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "opzetten",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "ranch",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "herrie",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "aftrek",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "programmeren",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "bikken",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "autopsie",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "geschift",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "verwijten",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "voornaam",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "vaststellen",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "provoceren",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "benoemen",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "ervan afkomen",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "profeet",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "maffia",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "eruit laten",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "verder leven",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "samoerai",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "frequentie",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "tikken",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "simpel",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "jaloers",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "status",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "ijskoud",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "verbannen",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "schurk",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "communist",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "baseren",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "verknoeien",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "Italiaan",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "quitte",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "fysiek",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "kampioen",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "verkeerstoren",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "opscharrelen",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "fee",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "aangezicht",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "samenhouden",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "inrukken",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "voorwenden",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "inmiddels",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "kwellen",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "wekken",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "inbrengen",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "locatie",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "missen",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "eenzaamheid",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "meerijden",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "butler",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "hamsteren",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "deugen",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "schurk",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "drone",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "Mexicaans",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "herberg",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "scannen",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "weglaten",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "geschreeuw",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "heerser",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "deactiveren",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "tumor",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "nakomen",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "zelfde",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "opzoeken",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "zuigen",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "toch al",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "formule",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "momenteel",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "katholiek",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "Brit",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "meekrijgen",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "echo",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "jammeren",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "getalenteerd",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "jeetje",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "alliantie",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "beul",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "vergaan",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "vlek",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "thuiskomen",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "smokkelen",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "ontmaskerd worden",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "donut",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "charme",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "depressie",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "instorten",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "ruim",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "bisschop",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "landgoed",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "liefdevol",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "snappen",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "indringer",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "psychologisch",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "lesbisch",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "bukken",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "elektronisch",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "naar elkaar",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "doorgeven",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "hit",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "bestelbus",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "ingrijpen",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "handtekening",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "armzalig",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "moeras",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "zich vastklampen",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "casino",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "therapeut",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "dimensie",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "snelweg",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "rondlopen",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "psychopaat",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "urenlang",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "helikopter",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "hierheen brengen",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "controle",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "van start gaan",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "toetje",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "klaarhouden",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "doorstaan",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "outfit",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "rammen",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "straalvliegtuig",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "functie",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "bah",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "naar beneden komen",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "opstijgen",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "revolver",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "innen",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "verdelen",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "psychisch",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "massief",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "look",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "uitstaan",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "bak",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "misgaan",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "dankbaarheid",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "terughebben",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "dolk",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "finale",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "astronaut",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "hulpbron",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "logica",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "klepperen",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "definiëren",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "iedereen",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "aanjagen",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "eersteklas",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "ego",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "ontsnapping",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "yankee",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "brengen",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "koesteren",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "vinden",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "bevatten",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "doordraaien",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "profiteren",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "blazen",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "stank",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "uitkijk",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "exemplaar",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "onderzoeken",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "heiligheid",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "toeschreeuwen",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "plaatsvervangend",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "hallucinatie",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "hinniken",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "pitten",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "bekijken",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "waardeloos",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "versuft",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "goedmaken",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "Iers",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "irritant",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "dynamiet",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "eronder",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "ommekeer",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "van de staat",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "suite",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "voorbarig",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "website",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "kijken",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "privilege",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "vizier",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "hartstochtelijk",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "veranda",
+    "level": "B2"
+  },
+  {
+    "de": "infrage stellen",
+    "lv": "in twijfel trekken",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "daar staan",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "weglopen",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "aanslag",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "onthullen",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "toevertrouwen",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "aanspannen",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "netelig",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "primitief",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "uitstekend",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "radar",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "substantie",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "opgooien",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "verscheurd",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "doos",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "time-out",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "hierheen komen",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "geenszins",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "concentratie",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "voordoen",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "sultan",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "boer",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "wegsturen",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "bijlage",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "toernooi",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "krapte",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "dutje",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "hierbij",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "zoenen",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "bluffen",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "hiervan",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "inbouwen",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "aanvaller",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "archief",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "voorlopig",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "competitie",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "preek",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "generator",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "patrouille",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "blootleggen",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "medaille",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "wandluis",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "pony",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "vrijgeven",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "compagnie",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "wrak",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "impuls",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "invasie",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "spiritueel",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "pest",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "rechercheur",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "trakteren",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "er komen",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "omwille van",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "betrekken",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "Arabier",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "homoseksueel",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "tovenarij",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "budget",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "langskomen",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "comité",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "gier",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "herkennen",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "parade",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "altaar",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "alcoholist",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "koerier",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "evacueren",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "chauffeur",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "anderhalf",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "om haar",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig machen",
+    "lv": "opsporen",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "christelijk",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "motto",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "Zweeds",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "wantrouwig",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "flippen",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "duidelijk maken",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "betreurenswaardig",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "overkomen",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "chemische stof",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "aanrijden",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "kwebbelen",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "klip",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "e-mail",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "auditie doen",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "jeep",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "vangen",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "tijd",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "door het lint gaan",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "mythe",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "gigantisch",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "identiek",
+    "level": "B2"
   }
 ];
 

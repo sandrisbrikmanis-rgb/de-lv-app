@@ -80761,6 +80761,2692 @@ const B1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abbiegen",
+    "lv": "kthehem",
+    "level": "B1"
+  },
+  {
+    "de": "Abfalleimer",
+    "de_article": "der",
+    "de_plural": "die Abfalleimer",
+    "lv": "kosh plehrash",
+    "level": "B1"
+  },
+  {
+    "de": "abheben",
+    "lv": "tërheq",
+    "level": "B1"
+  },
+  {
+    "de": "abmachen",
+    "lv": "bie dakord",
+    "level": "B1"
+  },
+  {
+    "de": "Abo",
+    "de_article": "das",
+    "de_plural": "die Abos",
+    "lv": "abonim",
+    "level": "B1"
+  },
+  {
+    "de": "Abonnement",
+    "de_article": "das",
+    "de_plural": "die Abonnements",
+    "lv": "abonim",
+    "level": "B1"
+  },
+  {
+    "de": "abonnieren",
+    "lv": "abonohem",
+    "level": "B1"
+  },
+  {
+    "de": "absolut",
+    "lv": "absolutisht",
+    "level": "B1"
+  },
+  {
+    "de": "abwaschen",
+    "lv": "laj enët",
+    "level": "B1"
+  },
+  {
+    "de": "abwärts",
+    "lv": "poshtë",
+    "level": "B1"
+  },
+  {
+    "de": "Akademie",
+    "de_article": "die",
+    "de_plural": "die Akademien",
+    "lv": "akademi",
+    "level": "B1"
+  },
+  {
+    "de": "Akku",
+    "de_article": "der",
+    "de_plural": "die Akkus",
+    "lv": "bateri",
+    "level": "B1"
+  },
+  {
+    "de": "Alltag",
+    "de_article": "der",
+    "de_plural": "die Alltage",
+    "lv": "përditshmëri",
+    "level": "B1"
+  },
+  {
+    "de": "Alphabet",
+    "de_article": "das",
+    "de_plural": "die Alphabete",
+    "lv": "alfabet",
+    "level": "B1"
+  },
+  {
+    "de": "alternativ",
+    "lv": "alternativ",
+    "level": "B1"
+  },
+  {
+    "de": "Amt",
+    "de_article": "das",
+    "de_plural": "die Ämter",
+    "lv": "zyrë",
+    "level": "B1"
+  },
+  {
+    "de": "Anbieter",
+    "de_article": "der",
+    "de_plural": "die Anbieter",
+    "lv": "ofrues",
+    "level": "B1"
+  },
+  {
+    "de": "anerkennen",
+    "lv": "njoh",
+    "level": "B1"
+  },
+  {
+    "de": "anhaben",
+    "lv": "vesh",
+    "level": "B1"
+  },
+  {
+    "de": "ankündigen",
+    "lv": "njoftoj",
+    "level": "B1"
+  },
+  {
+    "de": "Annonce",
+    "de_article": "die",
+    "de_plural": "die Annoncen",
+    "lv": "njoftim",
+    "level": "B1"
+  },
+  {
+    "de": "Anrufbeantworter",
+    "de_article": "der",
+    "de_plural": "die Anrufbeantworter",
+    "lv": "sekretari telefonike",
+    "level": "B1"
+  },
+  {
+    "de": "anschaffen",
+    "lv": "blej",
+    "level": "B1"
+  },
+  {
+    "de": "anschließen",
+    "lv": "lidh",
+    "level": "B1"
+  },
+  {
+    "de": "anschnallen",
+    "lv": "vë rripin",
+    "level": "B1"
+  },
+  {
+    "de": "ansprechen",
+    "lv": "i drejtohem",
+    "level": "B1"
+  },
+  {
+    "de": "Anspruch",
+    "de_article": "der",
+    "de_plural": "die Ansprüche",
+    "lv": "e drejtë",
+    "level": "B1"
+  },
+  {
+    "de": "Antwortbogen",
+    "de_article": "der",
+    "de_plural": "die Antwortbogen",
+    "lv": "fletë përgjigjesh",
+    "level": "B1"
+  },
+  {
+    "de": "Anwältin",
+    "de_article": "die",
+    "de_plural": "die Anwältinnen",
+    "lv": "avokate",
+    "level": "B1"
+  },
+  {
+    "de": "anzeigen",
+    "lv": "denoncoj",
+    "level": "B1"
+  },
+  {
+    "de": "Arbeitsstelle",
+    "de_article": "die",
+    "de_plural": "die Arbeitsstellen",
+    "lv": "vend pune",
+    "level": "B1"
+  },
+  {
+    "de": "Architekt",
+    "de_article": "der",
+    "de_plural": "die Architekten",
+    "lv": "arkitekt",
+    "level": "B1"
+  },
+  {
+    "de": "aufschreiben",
+    "lv": "shënoj",
+    "level": "B1"
+  },
+  {
+    "de": "aufwachen",
+    "lv": "zgjohem",
+    "level": "B1"
+  },
+  {
+    "de": "Ausdruck",
+    "de_article": "der",
+    "de_plural": "die Ausdrücke",
+    "lv": "shprehje",
+    "level": "B1"
+  },
+  {
+    "de": "ausdrucken",
+    "lv": "printoj",
+    "level": "B1"
+  },
+  {
+    "de": "auseinander",
+    "lv": "veç e veç",
+    "level": "B1"
+  },
+  {
+    "de": "Ausfahrt",
+    "de_article": "die",
+    "de_plural": "die Ausfahrten",
+    "lv": "dalje",
+    "level": "B1"
+  },
+  {
+    "de": "ausfallen",
+    "lv": "anulohet",
+    "level": "B1"
+  },
+  {
+    "de": "Ausgabe",
+    "de_article": "die",
+    "de_plural": "die Ausgaben",
+    "lv": "botim",
+    "level": "B1"
+  },
+  {
+    "de": "Aushilfe",
+    "de_article": "die",
+    "de_plural": "die Aushilfen",
+    "lv": "punonjës i përkohshëm",
+    "level": "B1"
+  },
+  {
+    "de": "ausländisch",
+    "lv": "i huaj",
+    "level": "B1"
+  },
+  {
+    "de": "Ausnahme",
+    "de_article": "die",
+    "de_plural": "die Ausnahmen",
+    "lv": "përjashtim",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichen",
+    "lv": "mjafton",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichend",
+    "lv": "i mjaftueshëm",
+    "level": "B1"
+  },
+  {
+    "de": "ausrichten",
+    "lv": "përcjell",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließen",
+    "lv": "përjashtoj",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließlich",
+    "lv": "ekskluzivisht",
+    "level": "B1"
+  },
+  {
+    "de": "außen",
+    "lv": "jashtë",
+    "level": "B1"
+  },
+  {
+    "de": "Azubi",
+    "de_article": "der",
+    "de_plural": "die Azubis",
+    "lv": "praktikant",
+    "level": "B1"
+  },
+  {
+    "de": "Badewanne",
+    "de_article": "die",
+    "de_plural": "die Badewannen",
+    "lv": "vaskë",
+    "level": "B1"
+  },
+  {
+    "de": "Bauernhof",
+    "de_article": "der",
+    "de_plural": "die Bauernhöfe",
+    "lv": "fermë",
+    "level": "B1"
+  },
+  {
+    "de": "beantragen",
+    "lv": "aplikoj",
+    "level": "B1"
+  },
+  {
+    "de": "Bedienungsanleitung",
+    "de_article": "die",
+    "de_plural": "die Bedienungsanleitungen",
+    "lv": "udhëzime përdorimi",
+    "level": "B1"
+  },
+  {
+    "de": "befriedigend",
+    "lv": "i kënaqshëm",
+    "level": "B1"
+  },
+  {
+    "de": "begeistert",
+    "lv": "i entuziazmuar",
+    "level": "B1"
+  },
+  {
+    "de": "begrenzt",
+    "lv": "i kufizuar",
+    "level": "B1"
+  },
+  {
+    "de": "Begründung",
+    "de_article": "die",
+    "de_plural": "die Begründungen",
+    "lv": "arsyetim",
+    "level": "B1"
+  },
+  {
+    "de": "Beleg",
+    "de_article": "der",
+    "de_plural": "die Belege",
+    "lv": "faturë",
+    "level": "B1"
+  },
+  {
+    "de": "beruflich",
+    "lv": "profesional",
+    "level": "B1"
+  },
+  {
+    "de": "Berufsschule",
+    "de_article": "die",
+    "de_plural": "die Berufsschulen",
+    "lv": "shkollë profesionale",
+    "level": "B1"
+  },
+  {
+    "de": "Besprechung",
+    "de_article": "die",
+    "de_plural": "die Besprechungen",
+    "lv": "mbledhje",
+    "level": "B1"
+  },
+  {
+    "de": "Bestätigung",
+    "de_article": "die",
+    "de_plural": "die Bestätigungen",
+    "lv": "konfirmim",
+    "level": "B1"
+  },
+  {
+    "de": "betreuen",
+    "lv": "kujdesem",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuer",
+    "de_article": "der",
+    "de_plural": "die Betreuer",
+    "lv": "kujdestar",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuung",
+    "de_article": "die",
+    "de_plural": "die Betreuungen",
+    "lv": "kujdes",
+    "level": "B1"
+  },
+  {
+    "de": "Betriebsrätin",
+    "de_article": "die",
+    "de_plural": "die Betriebsrätinnen",
+    "lv": "anëtare e këshillit të punonjësve",
+    "level": "B1"
+  },
+  {
+    "de": "betrunken",
+    "lv": "i dehur",
+    "level": "B1"
+  },
+  {
+    "de": "Bikini",
+    "de_article": "der",
+    "de_plural": "die Bikinis",
+    "lv": "bikini",
+    "level": "B1"
+  },
+  {
+    "de": "Biologie",
+    "de_article": "die",
+    "lv": "biologji",
+    "level": "B1"
+  },
+  {
+    "de": "bloggen",
+    "lv": "shkruaj blog",
+    "level": "B1"
+  },
+  {
+    "de": "Broschüre",
+    "de_article": "die",
+    "de_plural": "die Broschüren",
+    "lv": "broshurë",
+    "level": "B1"
+  },
+  {
+    "de": "Buffet",
+    "de_article": "das",
+    "de_plural": "die Buffets",
+    "lv": "bufe",
+    "level": "B1"
+  },
+  {
+    "de": "Bundeskanzler",
+    "de_article": "der",
+    "de_plural": "die Bundeskanzler",
+    "lv": "kancelar federal",
+    "level": "B1"
+  },
+  {
+    "de": "Bundespräsident",
+    "de_article": "der",
+    "de_plural": "die Bundespräsidenten",
+    "lv": "president federal",
+    "level": "B1"
+  },
+  {
+    "de": "Bundesrat",
+    "de_article": "der",
+    "de_plural": "die Bundesräte",
+    "lv": "Këshilli Federal",
+    "level": "B1"
+  },
+  {
+    "de": "Bundestag",
+    "de_article": "der",
+    "de_plural": "die Bundestage",
+    "lv": "Bundestag",
+    "level": "B1"
+  },
+  {
+    "de": "Bürgermeister",
+    "de_article": "der",
+    "de_plural": "die Bürgermeister",
+    "lv": "kryetar bashkie",
+    "level": "B1"
+  },
+  {
+    "de": "chic",
+    "lv": "elegant",
+    "level": "B1"
+  },
+  {
+    "de": "City",
+    "de_article": "die",
+    "de_plural": "die Citys",
+    "lv": "qendër e qytetit",
+    "level": "B1"
+  },
+  {
+    "de": "Cola",
+    "de_article": "das",
+    "de_plural": "die Colas",
+    "lv": "kola",
+    "level": "B1"
+  },
+  {
+    "de": "cool",
+    "lv": "i lezetshëm",
+    "level": "B1"
+  },
+  {
+    "de": "Couch",
+    "de_article": "die",
+    "de_plural": "die Couchs",
+    "lv": "divan",
+    "level": "B1"
+  },
+  {
+    "de": "Daten",
+    "de_article": "die",
+    "lv": "të dhëna",
+    "level": "B1"
+  },
+  {
+    "de": "dauernd",
+    "lv": "vazhdimisht",
+    "level": "B1"
+  },
+  {
+    "de": "dekorieren",
+    "lv": "zbukuroj",
+    "level": "B1"
+  },
+  {
+    "de": "Dessert",
+    "de_article": "das",
+    "de_plural": "die Desserts",
+    "lv": "ëmbëlsirë",
+    "level": "B1"
+  },
+  {
+    "de": "digital",
+    "lv": "digjital",
+    "level": "B1"
+  },
+  {
+    "de": "Diskothek",
+    "de_article": "die",
+    "de_plural": "die Diskotheken",
+    "lv": "diskotekë",
+    "level": "B1"
+  },
+  {
+    "de": "Distanz",
+    "de_article": "die",
+    "de_plural": "die Distanzen",
+    "lv": "distancë",
+    "level": "B1"
+  },
+  {
+    "de": "DVD",
+    "de_article": "die",
+    "de_plural": "die DVDs",
+    "lv": "DVD",
+    "level": "B1"
+  },
+  {
+    "de": "Einbrecher",
+    "de_article": "der",
+    "de_plural": "die Einbrecher",
+    "lv": "hajdut",
+    "level": "B1"
+  },
+  {
+    "de": "Einbruch",
+    "de_article": "der",
+    "de_plural": "die Einbrüche",
+    "lv": "vjedhje me thyerje",
+    "level": "B1"
+  },
+  {
+    "de": "Einfall",
+    "de_article": "der",
+    "de_plural": "die Einfälle",
+    "lv": "ide",
+    "level": "B1"
+  },
+  {
+    "de": "einschließlich",
+    "lv": "përfshirë",
+    "level": "B1"
+  },
+  {
+    "de": "einzahlen",
+    "lv": "depozitoj",
+    "level": "B1"
+  },
+  {
+    "de": "Einzahlung",
+    "de_article": "die",
+    "de_plural": "die Einzahlungen",
+    "lv": "depozitë",
+    "level": "B1"
+  },
+  {
+    "de": "Elefant",
+    "de_article": "der",
+    "de_plural": "die Elefanten",
+    "lv": "elefant",
+    "level": "B1"
+  },
+  {
+    "de": "Entlassung",
+    "de_article": "die",
+    "de_plural": "die Entlassungen",
+    "lv": "pushim nga puna",
+    "level": "B1"
+  },
+  {
+    "de": "Entscheidung",
+    "de_article": "die",
+    "de_plural": "die Entscheidungen",
+    "lv": "vendim",
+    "level": "B1"
+  },
+  {
+    "de": "entsorgen",
+    "lv": "asgjësoj",
+    "level": "B1"
+  },
+  {
+    "de": "Enttäuschung",
+    "de_article": "die",
+    "de_plural": "die Enttäuschungen",
+    "lv": "zhgënjim",
+    "level": "B1"
+  },
+  {
+    "de": "Erholung",
+    "de_article": "die",
+    "lv": "pushim",
+    "level": "B1"
+  },
+  {
+    "de": "Erhöhung",
+    "de_article": "die",
+    "de_plural": "die Erhöhungen",
+    "lv": "rritje",
+    "level": "B1"
+  },
+  {
+    "de": "erkältet",
+    "lv": "i ftohur",
+    "level": "B1"
+  },
+  {
+    "de": "Erlebnis",
+    "de_article": "das",
+    "de_plural": "die Erlebnisse",
+    "lv": "përjetim",
+    "level": "B1"
+  },
+  {
+    "de": "ernsthaft",
+    "lv": "serioz",
+    "level": "B1"
+  },
+  {
+    "de": "Fachfrau",
+    "de_article": "die",
+    "de_plural": "die Fachfrauen",
+    "lv": "specialiste",
+    "level": "B1"
+  },
+  {
+    "de": "Fachmann",
+    "de_article": "der",
+    "de_plural": "die Fachleute",
+    "lv": "specialist",
+    "level": "B1"
+  },
+  {
+    "de": "fair",
+    "lv": "i drejtë",
+    "level": "B1"
+  },
+  {
+    "de": "Faktor",
+    "de_article": "der",
+    "de_plural": "die Faktoren",
+    "lv": "faktor",
+    "level": "B1"
+  },
+  {
+    "de": "Fantasie",
+    "de_article": "die",
+    "de_plural": "die Fantasien",
+    "lv": "fantazi",
+    "level": "B1"
+  },
+  {
+    "de": "farbig",
+    "lv": "shumëngjyrësh",
+    "level": "B1"
+  },
+  {
+    "de": "feststehen",
+    "lv": "është e sigurt",
+    "level": "B1"
+  },
+  {
+    "de": "feucht",
+    "lv": "i lagësht",
+    "level": "B1"
+  },
+  {
+    "de": "Feuerwehr",
+    "de_article": "die",
+    "de_plural": "die Feuerwehren",
+    "lv": "zjarrfikës",
+    "level": "B1"
+  },
+  {
+    "de": "finanziell",
+    "lv": "financiar",
+    "level": "B1"
+  },
+  {
+    "de": "Fitness",
+    "de_article": "die",
+    "lv": "fitnes",
+    "level": "B1"
+  },
+  {
+    "de": "flexibel",
+    "lv": "fleksibël",
+    "level": "B1"
+  },
+  {
+    "de": "Forderung",
+    "de_article": "die",
+    "de_plural": "die Forderungen",
+    "lv": "kërkesë",
+    "level": "B1"
+  },
+  {
+    "de": "Forschung",
+    "de_article": "die",
+    "de_plural": "die Forschungen",
+    "lv": "kërkim",
+    "level": "B1"
+  },
+  {
+    "de": "Fortbildung",
+    "de_article": "die",
+    "de_plural": "die Fortbildungen",
+    "lv": "trajnim",
+    "level": "B1"
+  },
+  {
+    "de": "Fortsetzung",
+    "de_article": "die",
+    "de_plural": "die Fortsetzungen",
+    "lv": "vazhdim",
+    "level": "B1"
+  },
+  {
+    "de": "Forum",
+    "de_article": "das",
+    "de_plural": "die Foren",
+    "lv": "forum",
+    "level": "B1"
+  },
+  {
+    "de": "Friede",
+    "de_article": "der",
+    "de_plural": "die Frieden",
+    "lv": "paqe",
+    "level": "B1"
+  },
+  {
+    "de": "Fußgängerzone",
+    "de_article": "die",
+    "de_plural": "die Fußgängerzonen",
+    "lv": "zonë për këmbësorë",
+    "level": "B1"
+  },
+  {
+    "de": "fällig",
+    "lv": "i pagueshëm",
+    "level": "B1"
+  },
+  {
+    "de": "Förderung",
+    "de_article": "die",
+    "de_plural": "die Förderungen",
+    "lv": "mbështetje",
+    "level": "B1"
+  },
+  {
+    "de": "garantieren",
+    "lv": "garantoj",
+    "level": "B1"
+  },
+  {
+    "de": "Gehsteig",
+    "de_article": "der",
+    "de_plural": "die Gehsteige",
+    "lv": "trotuar",
+    "level": "B1"
+  },
+  {
+    "de": "Geldautomat",
+    "de_article": "der",
+    "de_plural": "die Geldautomaten",
+    "lv": "bankomat",
+    "level": "B1"
+  },
+  {
+    "de": "genauso",
+    "lv": "njësoj",
+    "level": "B1"
+  },
+  {
+    "de": "genehmigen",
+    "lv": "miratoj",
+    "level": "B1"
+  },
+  {
+    "de": "geschieden",
+    "lv": "i divorcuar",
+    "level": "B1"
+  },
+  {
+    "de": "gewöhnt",
+    "lv": "i mësuar",
+    "level": "B1"
+  },
+  {
+    "de": "Girokonto",
+    "de_article": "das",
+    "de_plural": "die Girokonten",
+    "lv": "llogari rrjedhëse",
+    "level": "B1"
+  },
+  {
+    "de": "Gitarre",
+    "de_article": "die",
+    "de_plural": "die Gitarren",
+    "lv": "kitarë",
+    "level": "B1"
+  },
+  {
+    "de": "gleichfalls",
+    "lv": "gjithashtu",
+    "level": "B1"
+  },
+  {
+    "de": "Golf",
+    "de_article": "das",
+    "lv": "golf",
+    "level": "B1"
+  },
+  {
+    "de": "Golfspiel",
+    "de_article": "das",
+    "de_plural": "die Golfspiele",
+    "lv": "lojë golfi",
+    "level": "B1"
+  },
+  {
+    "de": "googeln",
+    "lv": "kërkoj në Google",
+    "level": "B1"
+  },
+  {
+    "de": "Grafik",
+    "de_article": "die",
+    "de_plural": "die Grafiken",
+    "lv": "grafikë",
+    "level": "B1"
+  },
+  {
+    "de": "gucken",
+    "lv": "shikoj",
+    "level": "B1"
+  },
+  {
+    "de": "Halbpension",
+    "de_article": "die",
+    "lv": "gjysmë pension",
+    "level": "B1"
+  },
+  {
+    "de": "Hausmeister",
+    "de_article": "der",
+    "de_plural": "die Hausmeister",
+    "lv": "kujdestar i ndërtesës",
+    "level": "B1"
+  },
+  {
+    "de": "Haustier",
+    "de_article": "das",
+    "de_plural": "die Haustiere",
+    "lv": "kafshë shtëpiake",
+    "level": "B1"
+  },
+  {
+    "de": "Hersteller",
+    "de_article": "der",
+    "de_plural": "die Hersteller",
+    "lv": "prodhues",
+    "level": "B1"
+  },
+  {
+    "de": "Hilfsmittel",
+    "de_article": "das",
+    "de_plural": "die Hilfsmittel",
+    "lv": "mjet ndihmës",
+    "level": "B1"
+  },
+  {
+    "de": "hinterher",
+    "lv": "pastaj",
+    "level": "B1"
+  },
+  {
+    "de": "hinweisen",
+    "lv": "vë në dukje",
+    "level": "B1"
+  },
+  {
+    "de": "hochladen",
+    "lv": "ngarkoj",
+    "level": "B1"
+  },
+  {
+    "de": "hupen",
+    "lv": "i bie borisë",
+    "level": "B1"
+  },
+  {
+    "de": "Hühnchen",
+    "de_article": "das",
+    "de_plural": "die Hühnchen",
+    "lv": "zog pule",
+    "level": "B1"
+  },
+  {
+    "de": "Infektion",
+    "de_article": "die",
+    "de_plural": "die Infektionen",
+    "lv": "infeksion",
+    "level": "B1"
+  },
+  {
+    "de": "Ingenieur",
+    "de_article": "der",
+    "de_plural": "die Ingenieure",
+    "lv": "inxhinier",
+    "level": "B1"
+  },
+  {
+    "de": "inklusive",
+    "lv": "përfshirë",
+    "level": "B1"
+  },
+  {
+    "de": "installieren",
+    "lv": "instaloj",
+    "level": "B1"
+  },
+  {
+    "de": "Integration",
+    "de_article": "die",
+    "de_plural": "die Integrationen",
+    "lv": "integrim",
+    "level": "B1"
+  },
+  {
+    "de": "Intensivkurs",
+    "de_article": "der",
+    "de_plural": "die Intensivkurse",
+    "lv": "kurs intensiv",
+    "level": "B1"
+  },
+  {
+    "de": "interkulturell",
+    "lv": "ndërkulturor",
+    "level": "B1"
+  },
+  {
+    "de": "irgendwann",
+    "lv": "ndonjëherë",
+    "level": "B1"
+  },
+  {
+    "de": "Jahrtausend",
+    "de_article": "das",
+    "de_plural": "die Jahrtausende",
+    "lv": "mijëvjeçar",
+    "level": "B1"
+  },
+  {
+    "de": "jederzeit",
+    "lv": "në çdo kohë",
+    "level": "B1"
+  },
+  {
+    "de": "jeweils",
+    "lv": "çdo herë",
+    "level": "B1"
+  },
+  {
+    "de": "Jugendherberge",
+    "de_article": "die",
+    "de_plural": "die Jugendherbergen",
+    "lv": "bujtinë rinore",
+    "level": "B1"
+  },
+  {
+    "de": "kaputtmachen",
+    "lv": "prish",
+    "level": "B1"
+  },
+  {
+    "de": "Kennzeichen",
+    "de_article": "das",
+    "de_plural": "die Kennzeichen",
+    "lv": "targë",
+    "level": "B1"
+  },
+  {
+    "de": "Killer",
+    "de_article": "der",
+    "de_plural": "die Killer",
+    "lv": "vrasës",
+    "level": "B1"
+  },
+  {
+    "de": "Kindertagesstätte",
+    "de_article": "die",
+    "de_plural": "die Kindertagesstätten",
+    "lv": "çerdhe",
+    "level": "B1"
+  },
+  {
+    "de": "Klassenarbeit",
+    "de_article": "die",
+    "de_plural": "die Klassenarbeiten",
+    "lv": "provim me shkrim",
+    "level": "B1"
+  },
+  {
+    "de": "Klick",
+    "de_article": "der",
+    "de_plural": "die Klicks",
+    "lv": "klikim",
+    "level": "B1"
+  },
+  {
+    "de": "Kloß",
+    "de_article": "der",
+    "de_plural": "die Klöße",
+    "lv": "topth brumi",
+    "level": "B1"
+  },
+  {
+    "de": "Kneipe",
+    "de_article": "die",
+    "de_plural": "die Kneipen",
+    "lv": "pijetore",
+    "level": "B1"
+  },
+  {
+    "de": "Knödel",
+    "de_article": "der",
+    "de_plural": "die Knödel",
+    "lv": "topth brumi",
+    "level": "B1"
+  },
+  {
+    "de": "Kommunikation",
+    "de_article": "die",
+    "de_plural": "die Kommunikationen",
+    "lv": "komunikim",
+    "level": "B1"
+  },
+  {
+    "de": "Konkurrenz",
+    "de_article": "die",
+    "de_plural": "die Konkurrenzen",
+    "lv": "konkurrencë",
+    "level": "B1"
+  },
+  {
+    "de": "konservativ",
+    "lv": "konservator",
+    "level": "B1"
+  },
+  {
+    "de": "konsumieren",
+    "lv": "konsumoj",
+    "level": "B1"
+  },
+  {
+    "de": "Kontinent",
+    "de_article": "der",
+    "de_plural": "die Kontinente",
+    "lv": "kontinent",
+    "level": "B1"
+  },
+  {
+    "de": "kopieren",
+    "lv": "kopjoj",
+    "level": "B1"
+  },
+  {
+    "de": "Kopierer",
+    "de_article": "der",
+    "de_plural": "die Kopierer",
+    "lv": "fotokopjues",
+    "level": "B1"
+  },
+  {
+    "de": "korrigieren",
+    "lv": "korrigjoj",
+    "level": "B1"
+  },
+  {
+    "de": "Kraftfahrzeug",
+    "de_article": "das",
+    "de_plural": "die Kraftfahrzeuge",
+    "lv": "automjet",
+    "level": "B1"
+  },
+  {
+    "de": "Kranke",
+    "de_article": "der",
+    "de_plural": "die Kranken",
+    "lv": "i sëmurë",
+    "level": "B1"
+  },
+  {
+    "de": "Krankenwagen",
+    "de_article": "der",
+    "de_plural": "die Krankenwagen",
+    "lv": "ambulancë",
+    "level": "B1"
+  },
+  {
+    "de": "kritisch",
+    "lv": "kritik",
+    "level": "B1"
+  },
+  {
+    "de": "Kunststoff",
+    "de_article": "der",
+    "de_plural": "die Kunststoffe",
+    "lv": "plastikë",
+    "level": "B1"
+  },
+  {
+    "de": "Kursleiter",
+    "de_article": "der",
+    "de_plural": "die Kursleiter",
+    "lv": "drejtues kursi",
+    "level": "B1"
+  },
+  {
+    "de": "Laster",
+    "de_article": "der",
+    "de_plural": "die Laster",
+    "lv": "kamion",
+    "level": "B1"
+  },
+  {
+    "de": "Lehrstelle",
+    "de_article": "die",
+    "de_plural": "die Lehrstellen",
+    "lv": "vend praktike",
+    "level": "B1"
+  },
+  {
+    "de": "Lerner",
+    "de_article": "der",
+    "de_plural": "die Lerner",
+    "lv": "nxënës",
+    "level": "B1"
+  },
+  {
+    "de": "Lexikon",
+    "de_article": "das",
+    "de_plural": "die Lexika",
+    "lv": "enciklopedi",
+    "level": "B1"
+  },
+  {
+    "de": "Lift",
+    "de_article": "der",
+    "de_plural": "die Lifte",
+    "lv": "ashensor",
+    "level": "B1"
+  },
+  {
+    "de": "lila",
+    "lv": "vjollcë",
+    "level": "B1"
+  },
+  {
+    "de": "live",
+    "lv": "drejtpërdrejt",
+    "level": "B1"
+  },
+  {
+    "de": "Mahnung",
+    "de_article": "die",
+    "de_plural": "die Mahnungen",
+    "lv": "kujtesë pagese",
+    "level": "B1"
+  },
+  {
+    "de": "mailen",
+    "lv": "dërgoj email",
+    "level": "B1"
+  },
+  {
+    "de": "Manager",
+    "de_article": "der",
+    "de_plural": "die Manager",
+    "lv": "menaxher",
+    "level": "B1"
+  },
+  {
+    "de": "Mathe",
+    "de_article": "die",
+    "lv": "matematikë",
+    "level": "B1"
+  },
+  {
+    "de": "maximal",
+    "lv": "maksimalisht",
+    "level": "B1"
+  },
+  {
+    "de": "Medien",
+    "de_article": "die",
+    "lv": "media",
+    "level": "B1"
+  },
+  {
+    "de": "Methode",
+    "de_article": "die",
+    "de_plural": "die Methoden",
+    "lv": "metodë",
+    "level": "B1"
+  },
+  {
+    "de": "Metropole",
+    "de_article": "die",
+    "de_plural": "die Metropolen",
+    "lv": "metropol",
+    "level": "B1"
+  },
+  {
+    "de": "Metzger",
+    "de_article": "der",
+    "de_plural": "die Metzger",
+    "lv": "kasap",
+    "level": "B1"
+  },
+  {
+    "de": "Mieter",
+    "de_article": "der",
+    "de_plural": "die Mieter",
+    "lv": "qiramarrës",
+    "level": "B1"
+  },
+  {
+    "de": "Migrant",
+    "de_article": "der",
+    "de_plural": "die Migranten",
+    "lv": "migrant",
+    "level": "B1"
+  },
+  {
+    "de": "Migration",
+    "de_article": "die",
+    "de_plural": "die Migrationen",
+    "lv": "migrim",
+    "level": "B1"
+  },
+  {
+    "de": "Milliarde",
+    "de_article": "die",
+    "de_plural": "die Milliarden",
+    "lv": "miliard",
+    "level": "B1"
+  },
+  {
+    "de": "Mineralwasser",
+    "de_article": "das",
+    "de_plural": "die Mineralwässer",
+    "lv": "ujë mineral",
+    "level": "B1"
+  },
+  {
+    "de": "minimal",
+    "lv": "minimal",
+    "level": "B1"
+  },
+  {
+    "de": "Minister",
+    "de_article": "der",
+    "de_plural": "die Minister",
+    "lv": "ministër",
+    "level": "B1"
+  },
+  {
+    "de": "mittags",
+    "lv": "në mesditë",
+    "level": "B1"
+  },
+  {
+    "de": "Mittelschule",
+    "de_article": "die",
+    "de_plural": "die Mittelschulen",
+    "lv": "shkollë e mesme",
+    "level": "B1"
+  },
+  {
+    "de": "Mobilität",
+    "de_article": "die",
+    "lv": "lëvizshmëri",
+    "level": "B1"
+  },
+  {
+    "de": "Mobiltelefon",
+    "de_article": "das",
+    "de_plural": "die Mobiltelefone",
+    "lv": "telefon celular",
+    "level": "B1"
+  },
+  {
+    "de": "Moderator",
+    "de_article": "der",
+    "de_plural": "die Moderatoren",
+    "lv": "prezantues",
+    "level": "B1"
+  },
+  {
+    "de": "Modul",
+    "de_article": "das",
+    "de_plural": "die Module",
+    "lv": "modul",
+    "level": "B1"
+  },
+  {
+    "de": "Mountainbike",
+    "de_article": "das",
+    "de_plural": "die Mountainbikes",
+    "lv": "biçikletë malore",
+    "level": "B1"
+  },
+  {
+    "de": "Müllabfuhr",
+    "de_article": "die",
+    "de_plural": "die Müllabfuhren",
+    "lv": "grumbullim i mbeturinave",
+    "level": "B1"
+  },
+  {
+    "de": "Mülltonne",
+    "de_article": "die",
+    "de_plural": "die Mülltonnen",
+    "lv": "kontejner plehrash",
+    "level": "B1"
+  },
+  {
+    "de": "Müsli",
+    "de_article": "das",
+    "de_plural": "die Müslis",
+    "lv": "musli",
+    "level": "B1"
+  },
+  {
+    "de": "Nachhilfe",
+    "de_article": "die",
+    "de_plural": "die Nachhilfen",
+    "lv": "mësim privat",
+    "level": "B1"
+  },
+  {
+    "de": "national",
+    "lv": "kombëtar",
+    "level": "B1"
+  },
+  {
+    "de": "Nationalfeiertag",
+    "de_article": "der",
+    "de_plural": "die Nationalfeiertage",
+    "lv": "festë kombëtare",
+    "level": "B1"
+  },
+  {
+    "de": "Netzwerk",
+    "de_article": "das",
+    "de_plural": "die Netzwerke",
+    "lv": "rrjet",
+    "level": "B1"
+  },
+  {
+    "de": "neulich",
+    "lv": "së fundmi",
+    "level": "B1"
+  },
+  {
+    "de": "nirgendwo",
+    "lv": "askund",
+    "level": "B1"
+  },
+  {
+    "de": "normalerweise",
+    "lv": "zakonisht",
+    "level": "B1"
+  },
+  {
+    "de": "Notruf",
+    "de_article": "der",
+    "de_plural": "die Notrufe",
+    "lv": "thirrje urgjente",
+    "level": "B1"
+  },
+  {
+    "de": "nützen",
+    "lv": "vlen",
+    "level": "B1"
+  },
+  {
+    "de": "okay",
+    "lv": "në rregull",
+    "level": "B1"
+  },
+  {
+    "de": "operieren",
+    "lv": "operoj",
+    "level": "B1"
+  },
+  {
+    "de": "Ostsee",
+    "de_article": "die",
+    "lv": "Deti Baltik",
+    "level": "B1"
+  },
+  {
+    "de": "passiv",
+    "lv": "pasiv",
+    "level": "B1"
+  },
+  {
+    "de": "pauschal",
+    "lv": "në përgjithësi",
+    "level": "B1"
+  },
+  {
+    "de": "Personalien",
+    "de_article": "die",
+    "lv": "të dhëna personale",
+    "level": "B1"
+  },
+  {
+    "de": "Pfleger",
+    "de_article": "der",
+    "de_plural": "die Pfleger",
+    "lv": "kujdestar",
+    "level": "B1"
+  },
+  {
+    "de": "Pinguin",
+    "de_article": "der",
+    "de_plural": "die Pinguine",
+    "lv": "pinguin",
+    "level": "B1"
+  },
+  {
+    "de": "Planung",
+    "de_article": "die",
+    "de_plural": "die Planungen",
+    "lv": "planifikim",
+    "level": "B1"
+  },
+  {
+    "de": "Plastik",
+    "de_article": "das",
+    "lv": "plastikë",
+    "level": "B1"
+  },
+  {
+    "de": "Plattform",
+    "de_article": "die",
+    "de_plural": "die Plattformen",
+    "lv": "platformë",
+    "level": "B1"
+  },
+  {
+    "de": "Praktikant",
+    "de_article": "der",
+    "de_plural": "die Praktikanten",
+    "lv": "praktikant",
+    "level": "B1"
+  },
+  {
+    "de": "Profi",
+    "de_article": "der",
+    "de_plural": "die Profis",
+    "lv": "profesionist",
+    "level": "B1"
+  },
+  {
+    "de": "Profisportler",
+    "de_article": "der",
+    "de_plural": "die Profisportler",
+    "lv": "sportist profesionist",
+    "level": "B1"
+  },
+  {
+    "de": "prost",
+    "lv": "gëzuar",
+    "level": "B1"
+  },
+  {
+    "de": "Protest",
+    "de_article": "der",
+    "de_plural": "die Proteste",
+    "lv": "protestë",
+    "level": "B1"
+  },
+  {
+    "de": "Präsentation",
+    "de_article": "die",
+    "de_plural": "die Präsentationen",
+    "lv": "prezantim",
+    "level": "B1"
+  },
+  {
+    "de": "präsentieren",
+    "lv": "prezantoj",
+    "level": "B1"
+  },
+  {
+    "de": "Qualifikation",
+    "de_article": "die",
+    "de_plural": "die Qualifikationen",
+    "lv": "kualifikim",
+    "level": "B1"
+  },
+  {
+    "de": "Rabatt",
+    "de_article": "der",
+    "de_plural": "die Rabatte",
+    "lv": "zbritje",
+    "level": "B1"
+  },
+  {
+    "de": "Radfahrer",
+    "de_article": "der",
+    "de_plural": "die Radfahrer",
+    "lv": "çiklist",
+    "level": "B1"
+  },
+  {
+    "de": "rauf",
+    "lv": "lart",
+    "level": "B1"
+  },
+  {
+    "de": "realistisch",
+    "lv": "realist",
+    "level": "B1"
+  },
+  {
+    "de": "Realität",
+    "de_article": "die",
+    "de_plural": "die Realitäten",
+    "lv": "realitet",
+    "level": "B1"
+  },
+  {
+    "de": "Recherche",
+    "de_article": "die",
+    "de_plural": "die Recherchen",
+    "lv": "hulumtim",
+    "level": "B1"
+  },
+  {
+    "de": "Rechner",
+    "de_article": "der",
+    "de_plural": "die Rechner",
+    "lv": "kompjuter",
+    "level": "B1"
+  },
+  {
+    "de": "rechtlich",
+    "lv": "ligjor",
+    "level": "B1"
+  },
+  {
+    "de": "reduzieren",
+    "lv": "ul",
+    "level": "B1"
+  },
+  {
+    "de": "Reform",
+    "de_article": "die",
+    "de_plural": "die Reformen",
+    "lv": "reformë",
+    "level": "B1"
+  },
+  {
+    "de": "regional",
+    "lv": "rajonal",
+    "level": "B1"
+  },
+  {
+    "de": "Reklame",
+    "de_article": "die",
+    "de_plural": "die Reklamen",
+    "lv": "reklamë",
+    "level": "B1"
+  },
+  {
+    "de": "Reportage",
+    "de_article": "die",
+    "de_plural": "die Reportagen",
+    "lv": "reportazh",
+    "level": "B1"
+  },
+  {
+    "de": "Reservierung",
+    "de_article": "die",
+    "de_plural": "die Reservierungen",
+    "lv": "rezervim",
+    "level": "B1"
+  },
+  {
+    "de": "Respekt",
+    "de_article": "der",
+    "lv": "respekt",
+    "level": "B1"
+  },
+  {
+    "de": "Rufnummer",
+    "de_article": "die",
+    "de_plural": "die Rufnummern",
+    "lv": "numër telefoni",
+    "level": "B1"
+  },
+  {
+    "de": "runterwerfen",
+    "lv": "hedh poshtë",
+    "level": "B1"
+  },
+  {
+    "de": "Rückmeldung",
+    "de_article": "die",
+    "de_plural": "die Rückmeldungen",
+    "lv": "reagim",
+    "level": "B1"
+  },
+  {
+    "de": "salzig",
+    "lv": "i kripur",
+    "level": "B1"
+  },
+  {
+    "de": "Sandwich",
+    "de_article": "das",
+    "de_plural": "die Sandwiches",
+    "lv": "sanduiç",
+    "level": "B1"
+  },
+  {
+    "de": "Sauce",
+    "de_article": "die",
+    "de_plural": "die Saucen",
+    "lv": "salcë",
+    "level": "B1"
+  },
+  {
+    "de": "schick",
+    "lv": "elegant",
+    "level": "B1"
+  },
+  {
+    "de": "schminken",
+    "lv": "grimohem",
+    "level": "B1"
+  },
+  {
+    "de": "Schreck",
+    "de_article": "der",
+    "de_plural": "die Schrecke",
+    "lv": "tmerr",
+    "level": "B1"
+  },
+  {
+    "de": "Schulden",
+    "de_article": "die",
+    "lv": "borxhe",
+    "level": "B1"
+  },
+  {
+    "de": "Schweiz",
+    "de_article": "die",
+    "lv": "Zvicër",
+    "level": "B1"
+  },
+  {
+    "de": "selber",
+    "lv": "vetë",
+    "level": "B1"
+  },
+  {
+    "de": "Show",
+    "de_article": "die",
+    "de_plural": "die Shows",
+    "lv": "shfaqje",
+    "level": "B1"
+  },
+  {
+    "de": "siezen",
+    "lv": "i flas me ju",
+    "level": "B1"
+  },
+  {
+    "de": "sinnvoll",
+    "lv": "i arsyeshëm",
+    "level": "B1"
+  },
+  {
+    "de": "Smartphone",
+    "de_article": "das",
+    "de_plural": "die Smartphones",
+    "lv": "telefon inteligjent",
+    "level": "B1"
+  },
+  {
+    "de": "Snack",
+    "de_article": "der",
+    "de_plural": "die Snacks",
+    "lv": "meze",
+    "level": "B1"
+  },
+  {
+    "de": "sodass",
+    "lv": "kështu që",
+    "level": "B1"
+  },
+  {
+    "de": "Software",
+    "de_article": "die",
+    "de_plural": "die Softwares",
+    "lv": "softuer",
+    "level": "B1"
+  },
+  {
+    "de": "Song",
+    "de_article": "der",
+    "de_plural": "die Songs",
+    "lv": "këngë",
+    "level": "B1"
+  },
+  {
+    "de": "Souvenir",
+    "de_article": "das",
+    "de_plural": "die Souvenirs",
+    "lv": "suvenir",
+    "level": "B1"
+  },
+  {
+    "de": "soviel",
+    "lv": "me sa",
+    "level": "B1"
+  },
+  {
+    "de": "Sozialarbeiter",
+    "de_article": "der",
+    "de_plural": "die Sozialarbeiter",
+    "lv": "punonjës social",
+    "level": "B1"
+  },
+  {
+    "de": "spazieren",
+    "lv": "shëtis",
+    "level": "B1"
+  },
+  {
+    "de": "speziell",
+    "lv": "i veçantë",
+    "level": "B1"
+  },
+  {
+    "de": "Spot",
+    "de_article": "der",
+    "de_plural": "die Spots",
+    "lv": "spot reklamues",
+    "level": "B1"
+  },
+  {
+    "de": "spätestens",
+    "lv": "më së voni",
+    "level": "B1"
+  },
+  {
+    "de": "spüren",
+    "lv": "ndiej",
+    "level": "B1"
+  },
+  {
+    "de": "Statistik",
+    "de_article": "die",
+    "de_plural": "die Statistiken",
+    "lv": "statistikë",
+    "level": "B1"
+  },
+  {
+    "de": "statistisch",
+    "lv": "statistikor",
+    "level": "B1"
+  },
+  {
+    "de": "staubsaugen",
+    "lv": "fshij me fshesë elektrike",
+    "level": "B1"
+  },
+  {
+    "de": "Steak",
+    "de_article": "das",
+    "de_plural": "die Steaks",
+    "lv": "biftek",
+    "level": "B1"
+  },
+  {
+    "de": "Steckdose",
+    "de_article": "die",
+    "de_plural": "die Steckdosen",
+    "lv": "prizë",
+    "level": "B1"
+  },
+  {
+    "de": "Steward",
+    "de_article": "der",
+    "de_plural": "die Stewards",
+    "lv": "stjuard",
+    "level": "B1"
+  },
+  {
+    "de": "stilistisch",
+    "lv": "stilistik",
+    "level": "B1"
+  },
+  {
+    "de": "strafbar",
+    "lv": "i dënueshëm",
+    "level": "B1"
+  },
+  {
+    "de": "Strafzettel",
+    "de_article": "der",
+    "de_plural": "die Strafzettel",
+    "lv": "gjobë",
+    "level": "B1"
+  },
+  {
+    "de": "Struktur",
+    "de_article": "die",
+    "de_plural": "die Strukturen",
+    "lv": "strukturë",
+    "level": "B1"
+  },
+  {
+    "de": "Studierende",
+    "de_article": "der",
+    "de_plural": "die Studierenden",
+    "lv": "student",
+    "level": "B1"
+  },
+  {
+    "de": "Studio",
+    "de_article": "das",
+    "de_plural": "die Studios",
+    "lv": "studio",
+    "level": "B1"
+  },
+  {
+    "de": "städtisch",
+    "lv": "qytetar",
+    "level": "B1"
+  },
+  {
+    "de": "Suchtmittel",
+    "de_article": "das",
+    "de_plural": "die Suchtmittel",
+    "lv": "substancë varësie",
+    "level": "B1"
+  },
+  {
+    "de": "Swimmingpool",
+    "de_article": "der",
+    "de_plural": "die Swimmingpools",
+    "lv": "pishinë",
+    "level": "B1"
+  },
+  {
+    "de": "sämtliche",
+    "lv": "të gjithë",
+    "level": "B1"
+  },
+  {
+    "de": "Tagesablauf",
+    "de_article": "der",
+    "de_plural": "die Tagesabläufe",
+    "lv": "rutina ditore",
+    "level": "B1"
+  },
+  {
+    "de": "tagsüber",
+    "lv": "gjatë ditës",
+    "level": "B1"
+  },
+  {
+    "de": "tanken",
+    "lv": "furnizohem me karburant",
+    "level": "B1"
+  },
+  {
+    "de": "Taschentuch",
+    "de_article": "das",
+    "de_plural": "die Taschentücher",
+    "lv": "shami",
+    "level": "B1"
+  },
+  {
+    "de": "Tastatur",
+    "de_article": "die",
+    "de_plural": "die Tastaturen",
+    "lv": "tastierë",
+    "level": "B1"
+  },
+  {
+    "de": "taub",
+    "lv": "i shurdhër",
+    "level": "B1"
+  },
+  {
+    "de": "Technologie",
+    "de_article": "die",
+    "de_plural": "die Technologien",
+    "lv": "teknologji",
+    "level": "B1"
+  },
+  {
+    "de": "Teilzeit",
+    "de_article": "die",
+    "de_plural": "die Teilzeiten",
+    "lv": "kohë e pjesshme",
+    "level": "B1"
+  },
+  {
+    "de": "Tennis",
+    "de_article": "das",
+    "lv": "tenis",
+    "level": "B1"
+  },
+  {
+    "de": "Terminal",
+    "de_article": "der",
+    "de_plural": "die Terminals",
+    "lv": "terminal",
+    "level": "B1"
+  },
+  {
+    "de": "Terrasse",
+    "de_article": "die",
+    "de_plural": "die Terrassen",
+    "lv": "tarracë",
+    "level": "B1"
+  },
+  {
+    "de": "theoretisch",
+    "lv": "teorik",
+    "level": "B1"
+  },
+  {
+    "de": "Theorie",
+    "de_article": "die",
+    "de_plural": "die Theorien",
+    "lv": "teori",
+    "level": "B1"
+  },
+  {
+    "de": "Therapie",
+    "de_article": "die",
+    "de_plural": "die Therapien",
+    "lv": "terapi",
+    "level": "B1"
+  },
+  {
+    "de": "Tierpark",
+    "de_article": "der",
+    "de_plural": "die Tierparks",
+    "lv": "kopsht zoologjik",
+    "level": "B1"
+  },
+  {
+    "de": "tippen",
+    "lv": "shtyp",
+    "level": "B1"
+  },
+  {
+    "de": "Tote",
+    "de_article": "der",
+    "de_plural": "die Toten",
+    "lv": "i vdekur",
+    "level": "B1"
+  },
+  {
+    "de": "Tourismus",
+    "de_article": "der",
+    "lv": "turizëm",
+    "level": "B1"
+  },
+  {
+    "de": "Tradition",
+    "de_article": "die",
+    "de_plural": "die Traditionen",
+    "lv": "traditë",
+    "level": "B1"
+  },
+  {
+    "de": "traditionell",
+    "lv": "tradicional",
+    "level": "B1"
+  },
+  {
+    "de": "Tram",
+    "de_article": "das",
+    "de_plural": "die Trams",
+    "lv": "tramvaj",
+    "level": "B1"
+  },
+  {
+    "de": "Transport",
+    "de_article": "der",
+    "de_plural": "die Transporte",
+    "lv": "transport",
+    "level": "B1"
+  },
+  {
+    "de": "Trend",
+    "de_article": "der",
+    "de_plural": "die Trends",
+    "lv": "prirje",
+    "level": "B1"
+  },
+  {
+    "de": "Trennung",
+    "de_article": "die",
+    "de_plural": "die Trennungen",
+    "lv": "ndarje",
+    "level": "B1"
+  },
+  {
+    "de": "Trinkgeld",
+    "de_article": "das",
+    "de_plural": "die Trinkgelder",
+    "lv": "bakshish",
+    "level": "B1"
+  },
+  {
+    "de": "twittern",
+    "lv": "postoj në Twitter",
+    "level": "B1"
+  },
+  {
+    "de": "Türkei",
+    "de_article": "die",
+    "lv": "Turqi",
+    "level": "B1"
+  },
+  {
+    "de": "türkisch",
+    "lv": "turk",
+    "level": "B1"
+  },
+  {
+    "de": "Ukraine",
+    "de_article": "die",
+    "lv": "Ukrainë",
+    "level": "B1"
+  },
+  {
+    "de": "Ukrainer",
+    "de_article": "der",
+    "de_plural": "die Ukrainer",
+    "lv": "ukrainas",
+    "level": "B1"
+  },
+  {
+    "de": "ukrainisch",
+    "lv": "ukrainas",
+    "level": "B1"
+  },
+  {
+    "de": "Umfrage",
+    "de_article": "die",
+    "de_plural": "die Umfragen",
+    "lv": "sondazh",
+    "level": "B1"
+  },
+  {
+    "de": "umso",
+    "lv": "aq më tepër",
+    "level": "B1"
+  },
+  {
+    "de": "Umtausch",
+    "de_article": "der",
+    "de_plural": "die Umtausche",
+    "lv": "këmbim",
+    "level": "B1"
+  },
+  {
+    "de": "Umweltschutz",
+    "de_article": "der",
+    "lv": "mbrojtja e mjedisit",
+    "level": "B1"
+  },
+  {
+    "de": "ungewöhnlich",
+    "lv": "i pazakontë",
+    "level": "B1"
+  },
+  {
+    "de": "unheimlich",
+    "lv": "i frikshëm",
+    "level": "B1"
+  },
+  {
+    "de": "Uniform",
+    "de_article": "die",
+    "de_plural": "die Uniformen",
+    "lv": "uniformë",
+    "level": "B1"
+  },
+  {
+    "de": "Unterhaltung",
+    "de_article": "die",
+    "de_plural": "die Unterhaltungen",
+    "lv": "bisedë",
+    "level": "B1"
+  },
+  {
+    "de": "Unterlagen",
+    "de_article": "die",
+    "lv": "dokumente",
+    "level": "B1"
+  },
+  {
+    "de": "Unternehmer",
+    "de_article": "der",
+    "de_plural": "die Unternehmer",
+    "lv": "sipërmarrës",
+    "level": "B1"
+  },
+  {
+    "de": "unterschiedlich",
+    "lv": "i ndryshëm",
+    "level": "B1"
+  },
+  {
+    "de": "Unterstützung",
+    "de_article": "die",
+    "de_plural": "die Unterstützungen",
+    "lv": "mbështetje",
+    "level": "B1"
+  },
+  {
+    "de": "Verabredung",
+    "de_article": "die",
+    "de_plural": "die Verabredungen",
+    "lv": "takim",
+    "level": "B1"
+  },
+  {
+    "de": "Veranstaltung",
+    "de_article": "die",
+    "de_plural": "die Veranstaltungen",
+    "lv": "aktivitet",
+    "level": "B1"
+  },
+  {
+    "de": "Verbrecher",
+    "de_article": "der",
+    "de_plural": "die Verbrecher",
+    "lv": "kriminel",
+    "level": "B1"
+  },
+  {
+    "de": "vergnügt",
+    "lv": "i gëzuar",
+    "level": "B1"
+  },
+  {
+    "de": "Verkehrszeichen",
+    "de_article": "das",
+    "de_plural": "die Verkehrszeichen",
+    "lv": "shenjë rrugore",
+    "level": "B1"
+  },
+  {
+    "de": "verliebt",
+    "lv": "i dashuruar",
+    "level": "B1"
+  },
+  {
+    "de": "Verlierer",
+    "de_article": "der",
+    "de_plural": "die Verlierer",
+    "lv": "humbës",
+    "level": "B1"
+  },
+  {
+    "de": "Vermietung",
+    "de_article": "die",
+    "de_plural": "die Vermietungen",
+    "lv": "dhënie me qira",
+    "level": "B1"
+  },
+  {
+    "de": "vermissen",
+    "lv": "më mungon",
+    "level": "B1"
+  },
+  {
+    "de": "Vermittlung",
+    "de_article": "die",
+    "de_plural": "die Vermittlungen",
+    "lv": "ndërmjetësim",
+    "level": "B1"
+  },
+  {
+    "de": "verpflegen",
+    "lv": "ushqej",
+    "level": "B1"
+  },
+  {
+    "de": "verschmutzen",
+    "lv": "ndot",
+    "level": "B1"
+  },
+  {
+    "de": "Versichertenkarte",
+    "de_article": "die",
+    "de_plural": "die Versichertenkarten",
+    "lv": "kartë sigurimi shëndetësor",
+    "level": "B1"
+  },
+  {
+    "de": "Verständnis",
+    "de_article": "das",
+    "de_plural": "die Verständnisse",
+    "lv": "mirëkuptim",
+    "level": "B1"
+  },
+  {
+    "de": "viertens",
+    "lv": "së katërti",
+    "level": "B1"
+  },
+  {
+    "de": "violett",
+    "lv": "vjollcë",
+    "level": "B1"
+  },
+  {
+    "de": "virtuell",
+    "lv": "virtual",
+    "level": "B1"
+  },
+  {
+    "de": "Vollzeit",
+    "de_article": "die",
+    "lv": "kohë e plotë",
+    "level": "B1"
+  },
+  {
+    "de": "voneinander",
+    "lv": "nga njëri-tjetri",
+    "level": "B1"
+  },
+  {
+    "de": "voraussichtlich",
+    "lv": "me gjasë",
+    "level": "B1"
+  },
+  {
+    "de": "vorhaben",
+    "lv": "kam ndër mend",
+    "level": "B1"
+  },
+  {
+    "de": "vorhin",
+    "lv": "pak më parë",
+    "level": "B1"
+  },
+  {
+    "de": "vormittags",
+    "lv": "paradite",
+    "level": "B1"
+  },
+  {
+    "de": "vorne",
+    "lv": "përpara",
+    "level": "B1"
+  },
+  {
+    "de": "waagerecht",
+    "lv": "horizontal",
+    "level": "B1"
+  },
+  {
+    "de": "wahnsinnig",
+    "lv": "i çmendur",
+    "level": "B1"
+  },
+  {
+    "de": "Wanderung",
+    "de_article": "die",
+    "de_plural": "die Wanderungen",
+    "lv": "ecje në natyrë",
+    "level": "B1"
+  },
+  {
+    "de": "Waschmittel",
+    "de_article": "das",
+    "de_plural": "die Waschmittel",
+    "lv": "detergjent",
+    "level": "B1"
+  },
+  {
+    "de": "wiederholt",
+    "lv": "në mënyrë të përsëritur",
+    "level": "B1"
+  },
+  {
+    "de": "Wiederholung",
+    "de_article": "die",
+    "de_plural": "die Wiederholungen",
+    "lv": "përsëritje",
+    "level": "B1"
+  },
+  {
+    "de": "wirken",
+    "lv": "vepron",
+    "level": "B1"
+  },
+  {
+    "de": "Wirkung",
+    "de_article": "die",
+    "de_plural": "die Wirkungen",
+    "lv": "efekt",
+    "level": "B1"
+  },
+  {
+    "de": "Wirt",
+    "de_article": "der",
+    "de_plural": "die Wirte",
+    "lv": "hanxhi",
+    "level": "B1"
+  },
+  {
+    "de": "Wirtschaft",
+    "de_article": "die",
+    "de_plural": "die Wirtschaften",
+    "lv": "ekonomi",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaft",
+    "de_article": "die",
+    "de_plural": "die Wissenschaften",
+    "lv": "shkencë",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaftler",
+    "de_article": "der",
+    "de_plural": "die Wissenschaftler",
+    "lv": "shkencëtar",
+    "level": "B1"
+  },
+  {
+    "de": "wohl",
+    "lv": "ndoshta",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnort",
+    "de_article": "der",
+    "de_plural": "die Wohnorte",
+    "lv": "vendbanim",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnsitz",
+    "de_article": "der",
+    "de_plural": "die Wohnsitze",
+    "lv": "vendbanim i përhershëm",
+    "level": "B1"
+  },
+  {
+    "de": "Wolle",
+    "de_article": "die",
+    "lv": "lesh",
+    "level": "B1"
+  },
+  {
+    "de": "worum",
+    "lv": "për çfarë",
+    "level": "B1"
+  },
+  {
+    "de": "worüber",
+    "lv": "për çfarë",
+    "level": "B1"
+  },
+  {
+    "de": "Wunde",
+    "de_article": "die",
+    "de_plural": "die Wunden",
+    "lv": "plagë",
+    "level": "B1"
+  },
+  {
+    "de": "Wunder",
+    "de_article": "das",
+    "de_plural": "die Wunder",
+    "lv": "mrekulli",
+    "level": "B1"
+  },
+  {
+    "de": "Wörterbuch",
+    "de_article": "das",
+    "de_plural": "die Wörterbücher",
+    "lv": "fjalor",
+    "level": "B1"
+  },
+  {
+    "de": "wütend",
+    "lv": "i zemëruar",
+    "level": "B1"
+  },
+  {
+    "de": "zahlreich",
+    "lv": "i shumtë",
+    "level": "B1"
+  },
+  {
+    "de": "Zahlung",
+    "de_article": "die",
+    "de_plural": "die Zahlungen",
+    "lv": "pagesë",
+    "level": "B1"
+  },
+  {
+    "de": "Zahnbürste",
+    "de_article": "die",
+    "de_plural": "die Zahnbürsten",
+    "lv": "furçë dhëmbësh",
+    "level": "B1"
+  },
+  {
+    "de": "Zahncreme",
+    "de_article": "die",
+    "de_plural": "die Zahncremes",
+    "lv": "pastë dhëmbësh",
+    "level": "B1"
+  },
+  {
+    "de": "Zange",
+    "de_article": "die",
+    "de_plural": "die Zangen",
+    "lv": "pinca",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichen",
+    "de_article": "das",
+    "de_plural": "die Zeichen",
+    "lv": "shenjë",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichnung",
+    "de_article": "die",
+    "de_plural": "die Zeichnungen",
+    "lv": "vizatim",
+    "level": "B1"
+  },
+  {
+    "de": "Zeile",
+    "de_article": "die",
+    "de_plural": "die Zeilen",
+    "lv": "rresht",
+    "level": "B1"
+  },
+  {
+    "de": "Zeitpunkt",
+    "de_article": "der",
+    "de_plural": "die Zeitpunkte",
+    "lv": "moment",
+    "level": "B1"
+  },
+  {
+    "de": "zelten",
+    "lv": "bëj kamping",
+    "level": "B1"
+  },
+  {
+    "de": "zentral",
+    "lv": "qendror",
+    "level": "B1"
+  },
+  {
+    "de": "zerstören",
+    "lv": "shkatërroj",
+    "level": "B1"
+  },
+  {
+    "de": "Zertifikat",
+    "de_article": "das",
+    "de_plural": "die Zertifikate",
+    "lv": "certifikatë",
+    "level": "B1"
+  },
+  {
+    "de": "Zeuge",
+    "de_article": "der",
+    "de_plural": "die Zeugen",
+    "lv": "dëshmitar",
+    "level": "B1"
+  },
+  {
+    "de": "Zeugin",
+    "de_article": "die",
+    "de_plural": "die Zeuginnen",
+    "lv": "dëshmitare",
+    "level": "B1"
+  },
+  {
+    "de": "zugehen",
+    "lv": "ndodh",
+    "level": "B1"
+  },
+  {
+    "de": "zugänglich",
+    "lv": "i arritshëm",
+    "level": "B1"
+  },
+  {
+    "de": "zukünftig",
+    "lv": "i ardhshëm",
+    "level": "B1"
+  },
+  {
+    "de": "zumindest",
+    "lv": "të paktën",
+    "level": "B1"
+  },
+  {
+    "de": "zuordnen",
+    "lv": "caktoj",
+    "level": "B1"
+  },
+  {
+    "de": "zurechtkommen",
+    "lv": "ia dal mbanë",
+    "level": "B1"
+  },
+  {
+    "de": "zusagen",
+    "lv": "pranoj",
+    "level": "B1"
+  },
+  {
+    "de": "zuschauen",
+    "lv": "shikoj",
+    "level": "B1"
+  },
+  {
+    "de": "Zustimmung",
+    "de_article": "die",
+    "de_plural": "die Zustimmungen",
+    "lv": "pëlqim",
+    "level": "B1"
+  },
+  {
+    "de": "zuständig",
+    "lv": "përgjegjës",
+    "level": "B1"
+  },
+  {
+    "de": "zusätzlich",
+    "lv": "shtesë",
+    "level": "B1"
+  },
+  {
+    "de": "Zutaten",
+    "de_article": "die",
+    "lv": "përbërës",
+    "level": "B1"
+  },
+  {
+    "de": "Zweitsprache",
+    "de_article": "die",
+    "de_plural": "die Zweitsprachen",
+    "lv": "gjuhë e dytë",
+    "level": "B1"
+  },
+  {
+    "de": "zählen",
+    "lv": "numëroj",
+    "level": "B1"
+  },
+  {
+    "de": "ängstlich",
+    "lv": "i frikësuar",
+    "level": "B1"
+  },
+  {
+    "de": "öfter",
+    "lv": "më shpesh",
+    "level": "B1"
+  },
+  {
+    "de": "Übernachtung",
+    "de_article": "die",
+    "de_plural": "die Übernachtungen",
+    "lv": "fjetje",
+    "level": "B1"
+  },
+  {
+    "de": "überprüfen",
+    "lv": "kontrolloj",
+    "level": "B1"
+  },
+  {
+    "de": "Überraschung",
+    "de_article": "die",
+    "de_plural": "die Überraschungen",
+    "lv": "surprizë",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzer",
+    "de_article": "der",
+    "de_plural": "die Übersetzer",
+    "lv": "përkthyes",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzung",
+    "de_article": "die",
+    "de_plural": "die Übersetzungen",
+    "lv": "përkthim",
+    "level": "B1"
+  },
+  {
+    "de": "Überstunde",
+    "de_article": "die",
+    "de_plural": "die Überstunden",
+    "lv": "orë shtesë",
+    "level": "B1"
+  },
+  {
+    "de": "Überweisung",
+    "de_article": "die",
+    "de_plural": "die Überweisungen",
+    "lv": "transfertë bankare",
+    "level": "B1"
+  },
+  {
+    "de": "Überzeugung",
+    "de_article": "die",
+    "de_plural": "die Überzeugungen",
+    "lv": "bindje",
+    "level": "B1"
   }
 ];
 

@@ -51053,13 +51053,6 @@ const A2_WORDS = [
     "level": "A2"
   },
   {
-    "de": "Angestellter",
-    "de_article": "der",
-    "de_plural": "die Angestellten",
-    "lv": "starfsmaður",
-    "level": "A2"
-  },
-  {
     "de": "Arbeitstag",
     "de_article": "der",
     "de_plural": "die Arbeitstage",
@@ -51099,7 +51092,7 @@ const A2_WORDS = [
     "level": "A2"
   },
   {
-    "de": "Auszubildender",
+    "de": "Auszubildende",
     "de_article": "der",
     "de_plural": "die Auszubildenden",
     "lv": "nemi",

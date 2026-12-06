@@ -31036,6 +31036,491 @@ const A1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abfliegen",
+    "lv": "flyga iväg",
+    "level": "A1"
+  },
+  {
+    "de": "ankreuzen",
+    "lv": "kryssa i",
+    "level": "A1"
+  },
+  {
+    "de": "Ansage",
+    "de_article": "die",
+    "de_plural": "die Ansagen",
+    "lv": "meddelande",
+    "level": "A1"
+  },
+  {
+    "de": "Apartment",
+    "de_article": "das",
+    "de_plural": "die Apartments",
+    "lv": "lägenhet",
+    "level": "A1"
+  },
+  {
+    "de": "Arbeitsplatz",
+    "de_article": "der",
+    "de_plural": "die Arbeitsplätze",
+    "lv": "arbetsplats",
+    "level": "A1"
+  },
+  {
+    "de": "Ausflug",
+    "de_article": "der",
+    "de_plural": "die Ausflüge",
+    "lv": "utflykt",
+    "level": "A1"
+  },
+  {
+    "de": "ausfüllen",
+    "lv": "fylla i",
+    "level": "A1"
+  },
+  {
+    "de": "Ausgang",
+    "de_article": "der",
+    "de_plural": "die Ausgänge",
+    "lv": "utgång",
+    "level": "A1"
+  },
+  {
+    "de": "Auskunft",
+    "de_article": "die",
+    "de_plural": "die Auskünfte",
+    "lv": "upplysning",
+    "level": "A1"
+  },
+  {
+    "de": "Ausland",
+    "de_article": "das",
+    "lv": "utlandet",
+    "level": "A1"
+  },
+  {
+    "de": "Ausländer",
+    "de_article": "der",
+    "de_plural": "die Ausländer",
+    "lv": "utlänning",
+    "level": "A1"
+  },
+  {
+    "de": "ausmachen",
+    "lv": "stänga av",
+    "level": "A1"
+  },
+  {
+    "de": "Aussage",
+    "de_article": "die",
+    "de_plural": "die Aussagen",
+    "lv": "uttalande",
+    "level": "A1"
+  },
+  {
+    "de": "aussehen",
+    "lv": "se ut",
+    "level": "A1"
+  },
+  {
+    "de": "Baby",
+    "de_article": "das",
+    "de_plural": "die Babys",
+    "lv": "spädbarn",
+    "level": "A1"
+  },
+  {
+    "de": "buchstabieren",
+    "lv": "stava",
+    "level": "A1"
+  },
+  {
+    "de": "circa",
+    "lv": "cirka",
+    "level": "A1"
+  },
+  {
+    "de": "daneben",
+    "lv": "bredvid",
+    "level": "A1"
+  },
+  {
+    "de": "danke",
+    "lv": "tack",
+    "level": "A1"
+  },
+  {
+    "de": "Deutsche",
+    "de_article": "der",
+    "de_plural": "die Deutschen",
+    "lv": "tysk",
+    "level": "A1"
+  },
+  {
+    "de": "Deutschland",
+    "lv": "Tyskland",
+    "level": "A1"
+  },
+  {
+    "de": "Disco",
+    "de_article": "die",
+    "de_plural": "die Discos",
+    "lv": "disco",
+    "level": "A1"
+  },
+  {
+    "de": "Doppelzimmer",
+    "de_article": "das",
+    "de_plural": "die Doppelzimmer",
+    "lv": "dubbelrum",
+    "level": "A1"
+  },
+  {
+    "de": "Durchsage",
+    "de_article": "die",
+    "de_plural": "die Durchsagen",
+    "lv": "högtalarmeddelande",
+    "level": "A1"
+  },
+  {
+    "de": "duschen",
+    "lv": "duscha",
+    "level": "A1"
+  },
+  {
+    "de": "Ehefrau",
+    "de_article": "die",
+    "de_plural": "die Ehefrauen",
+    "lv": "hustru",
+    "level": "A1"
+  },
+  {
+    "de": "Ehemann",
+    "de_article": "der",
+    "de_plural": "die Ehemänner",
+    "lv": "make",
+    "level": "A1"
+  },
+  {
+    "de": "einkaufen",
+    "lv": "handla",
+    "level": "A1"
+  },
+  {
+    "de": "Einzelzimmer",
+    "de_article": "das",
+    "de_plural": "die Einzelzimmer",
+    "lv": "enkelrum",
+    "level": "A1"
+  },
+  {
+    "de": "Entschuldigung",
+    "de_article": "die",
+    "de_plural": "die Entschuldigungen",
+    "lv": "ursäkt",
+    "level": "A1"
+  },
+  {
+    "de": "Erwachsene",
+    "de_article": "der",
+    "de_plural": "die Erwachsenen",
+    "lv": "vuxen",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrkarte",
+    "de_article": "die",
+    "de_plural": "die Fahrkarten",
+    "lv": "biljett",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrrad",
+    "de_article": "das",
+    "de_plural": "die Fahrräder",
+    "lv": "cykel",
+    "level": "A1"
+  },
+  {
+    "de": "Familienname",
+    "de_article": "der",
+    "de_plural": "die Familiennamen",
+    "lv": "efternamn",
+    "level": "A1"
+  },
+  {
+    "de": "Finne",
+    "de_article": "der",
+    "de_plural": "die Finnen",
+    "lv": "finländare",
+    "level": "A1"
+  },
+  {
+    "de": "Finnin",
+    "de_article": "die",
+    "de_plural": "die Finninnen",
+    "lv": "finländska",
+    "level": "A1"
+  },
+  {
+    "de": "Finnland",
+    "lv": "Finland",
+    "level": "A1"
+  },
+  {
+    "de": "Freizeit",
+    "de_article": "die",
+    "de_plural": "die Freizeiten",
+    "lv": "fritid",
+    "level": "A1"
+  },
+  {
+    "de": "Frühjahr",
+    "de_article": "das",
+    "de_plural": "die Frühjahre",
+    "lv": "vår",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsjahr",
+    "de_article": "das",
+    "de_plural": "die Geburtsjahre",
+    "lv": "födelseår",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsort",
+    "de_article": "der",
+    "de_plural": "die Geburtsorte",
+    "lv": "födelseort",
+    "level": "A1"
+  },
+  {
+    "de": "geschlossen",
+    "lv": "stängd",
+    "level": "A1"
+  },
+  {
+    "de": "geöffnet",
+    "lv": "öppen",
+    "level": "A1"
+  },
+  {
+    "de": "hallo",
+    "lv": "hej",
+    "level": "A1"
+  },
+  {
+    "de": "Hausaufgabe",
+    "de_article": "die",
+    "de_plural": "die Hausaufgaben",
+    "lv": "läxa",
+    "level": "A1"
+  },
+  {
+    "de": "Hausmann",
+    "de_article": "der",
+    "de_plural": "die Hausmänner",
+    "lv": "hemmaman",
+    "level": "A1"
+  },
+  {
+    "de": "Hobby",
+    "de_article": "das",
+    "de_plural": "die Hobbys",
+    "lv": "hobby",
+    "level": "A1"
+  },
+  {
+    "de": "kriegen",
+    "lv": "få",
+    "level": "A1"
+  },
+  {
+    "de": "man",
+    "lv": "man",
+    "level": "A1"
+  },
+  {
+    "de": "Mexikaner",
+    "de_article": "der",
+    "de_plural": "die Mexikaner",
+    "lv": "mexikan",
+    "level": "A1"
+  },
+  {
+    "de": "Mexiko",
+    "lv": "Mexiko",
+    "level": "A1"
+  },
+  {
+    "de": "minus",
+    "lv": "minus",
+    "level": "A1"
+  },
+  {
+    "de": "mitbringen",
+    "lv": "ta med",
+    "level": "A1"
+  },
+  {
+    "de": "mitkommen",
+    "lv": "följa med",
+    "level": "A1"
+  },
+  {
+    "de": "möchten",
+    "lv": "vilja",
+    "level": "A1"
+  },
+  {
+    "de": "Oma",
+    "de_article": "die",
+    "de_plural": "die Omas",
+    "lv": "mormor • farmor",
+    "level": "A1"
+  },
+  {
+    "de": "Opa",
+    "de_article": "der",
+    "de_plural": "die Opas",
+    "lv": "morfar • farfar",
+    "level": "A1"
+  },
+  {
+    "de": "Papiere",
+    "de_article": "die",
+    "lv": "papper",
+    "level": "A1"
+  },
+  {
+    "de": "plus",
+    "lv": "plus",
+    "level": "A1"
+  },
+  {
+    "de": "Praktikum",
+    "de_article": "das",
+    "de_plural": "die Praktika",
+    "lv": "praktik",
+    "level": "A1"
+  },
+  {
+    "de": "Praxis",
+    "de_article": "die",
+    "de_plural": "die Praxen",
+    "lv": "mottagning",
+    "level": "A1"
+  },
+  {
+    "de": "später",
+    "lv": "senare",
+    "level": "A1"
+  },
+  {
+    "de": "Studium",
+    "de_article": "das",
+    "de_plural": "die Studien",
+    "lv": "studier",
+    "level": "A1"
+  },
+  {
+    "de": "Test",
+    "de_article": "der",
+    "de_plural": "die Tests",
+    "lv": "test",
+    "level": "A1"
+  },
+  {
+    "de": "tschüss",
+    "lv": "hej då",
+    "level": "A1"
+  },
+  {
+    "de": "Türke",
+    "de_article": "der",
+    "de_plural": "die Türken",
+    "lv": "turk",
+    "level": "A1"
+  },
+  {
+    "de": "Verkäufer",
+    "de_article": "der",
+    "de_plural": "die Verkäufer",
+    "lv": "försäljare",
+    "level": "A1"
+  },
+  {
+    "de": "Vermieter",
+    "de_article": "der",
+    "de_plural": "die Vermieter",
+    "lv": "hyresvärd",
+    "level": "A1"
+  },
+  {
+    "de": "wir",
+    "lv": "vi",
+    "level": "A1"
+  },
+  {
+    "de": "Woche",
+    "de_article": "die",
+    "de_plural": "die Wochen",
+    "lv": "vecka",
+    "level": "A1"
+  },
+  {
+    "de": "woher",
+    "lv": "varifrån",
+    "level": "A1"
+  },
+  {
+    "de": "wohin",
+    "lv": "vart",
+    "level": "A1"
+  },
+  {
+    "de": "wohnen",
+    "lv": "bo",
+    "level": "A1"
+  },
+  {
+    "de": "Wohnung",
+    "de_article": "die",
+    "de_plural": "die Wohnungen",
+    "lv": "lägenhet",
+    "level": "A1"
+  },
+  {
+    "de": "Wort",
+    "de_article": "das",
+    "de_plural": "die Wörter",
+    "lv": "ord",
+    "level": "A1"
+  },
+  {
+    "de": "wunderbar",
+    "lv": "underbar",
+    "level": "A1"
+  },
+  {
+    "de": "zahlen",
+    "lv": "betala",
+    "level": "A1"
+  },
+  {
+    "de": "Zeitung",
+    "de_article": "die",
+    "de_plural": "die Zeitungen",
+    "lv": "tidning",
+    "level": "A1"
+  },
+  {
+    "de": "überweisen",
+    "lv": "överföra",
+    "level": "A1"
   }
 ];
 

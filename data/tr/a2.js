@@ -51046,6 +51046,768 @@ const A2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "Ahnung",
+    "de_article": "die",
+    "de_plural": "die Ahnungen",
+    "lv": "sezgi",
+    "level": "A2"
+  },
+  {
+    "de": "als",
+    "lv": "olarak",
+    "level": "A2"
+  },
+  {
+    "de": "Ampel",
+    "de_article": "die",
+    "de_plural": "die Ampeln",
+    "lv": "trafik lambası",
+    "level": "A2"
+  },
+  {
+    "de": "Arbeitstag",
+    "de_article": "der",
+    "de_plural": "die Arbeitstage",
+    "lv": "iş günü",
+    "level": "A2"
+  },
+  {
+    "de": "aufregend",
+    "lv": "heyecan verici",
+    "level": "A2"
+  },
+  {
+    "de": "Ausbildung",
+    "de_article": "die",
+    "de_plural": "die Ausbildungen",
+    "lv": "meslek eğitimi",
+    "level": "A2"
+  },
+  {
+    "de": "ausgeben",
+    "lv": "harcamak",
+    "level": "A2"
+  },
+  {
+    "de": "ausgehen",
+    "lv": "dışarı çıkmak",
+    "level": "A2"
+  },
+  {
+    "de": "auspacken",
+    "lv": "paketi açmak",
+    "level": "A2"
+  },
+  {
+    "de": "ausruhen",
+    "lv": "dinlenmek",
+    "level": "A2"
+  },
+  {
+    "de": "Auszubildende",
+    "de_article": "der",
+    "de_plural": "die Auszubildenden",
+    "lv": "çırak",
+    "level": "A2"
+  },
+  {
+    "de": "außer",
+    "lv": "hariç",
+    "level": "A2"
+  },
+  {
+    "de": "Babysitter",
+    "de_article": "der",
+    "de_plural": "die Babysitter",
+    "lv": "bebek bakıcısı",
+    "level": "A2"
+  },
+  {
+    "de": "basteln",
+    "lv": "el işi yapmak",
+    "level": "A2"
+  },
+  {
+    "de": "Baustelle",
+    "de_article": "die",
+    "de_plural": "die Baustellen",
+    "lv": "şantiye",
+    "level": "A2"
+  },
+  {
+    "de": "beantworten",
+    "lv": "cevaplamak",
+    "level": "A2"
+  },
+  {
+    "de": "beenden",
+    "lv": "bitirmek",
+    "level": "A2"
+  },
+  {
+    "de": "Blog",
+    "de_article": "das",
+    "de_plural": "die Blogs",
+    "lv": "blog",
+    "level": "A2"
+  },
+  {
+    "de": "blöd",
+    "lv": "aptal",
+    "level": "A2"
+  },
+  {
+    "de": "buchen",
+    "lv": "rezervasyon yapmak",
+    "level": "A2"
+  },
+  {
+    "de": "chatten",
+    "lv": "sohbet etmek",
+    "level": "A2"
+  },
+  {
+    "de": "Club",
+    "de_article": "der",
+    "de_plural": "die Clubs",
+    "lv": "kulüp",
+    "level": "A2"
+  },
+  {
+    "de": "dienstags",
+    "lv": "salı günleri",
+    "level": "A2"
+  },
+  {
+    "de": "diskutieren",
+    "lv": "tartışmak",
+    "level": "A2"
+  },
+  {
+    "de": "donnerstags",
+    "lv": "perşembe günleri",
+    "level": "A2"
+  },
+  {
+    "de": "Ehepartner",
+    "de_article": "der",
+    "de_plural": "die Ehepartner",
+    "lv": "eş",
+    "level": "A2"
+  },
+  {
+    "de": "Ermäßigung",
+    "de_article": "die",
+    "de_plural": "die Ermäßigungen",
+    "lv": "indirim",
+    "level": "A2"
+  },
+  {
+    "de": "Europa",
+    "lv": "Avrupa",
+    "level": "A2"
+  },
+  {
+    "de": "Fahrplan",
+    "de_article": "der",
+    "de_plural": "die Fahrpläne",
+    "lv": "sefer tarifesi",
+    "level": "A2"
+  },
+  {
+    "de": "fantastisch",
+    "lv": "fantastik",
+    "level": "A2"
+  },
+  {
+    "de": "Festival",
+    "de_article": "das",
+    "de_plural": "die Festivals",
+    "lv": "festival",
+    "level": "A2"
+  },
+  {
+    "de": "Fotoapparat",
+    "de_article": "der",
+    "de_plural": "die Fotoapparate",
+    "lv": "fotoğraf makinesi",
+    "level": "A2"
+  },
+  {
+    "de": "fotografieren",
+    "lv": "fotoğraf çekmek",
+    "level": "A2"
+  },
+  {
+    "de": "freitags",
+    "lv": "cuma günleri",
+    "level": "A2"
+  },
+  {
+    "de": "Fundsachen",
+    "de_article": "die",
+    "lv": "kayıp eşyalar",
+    "level": "A2"
+  },
+  {
+    "de": "Gabel",
+    "de_article": "die",
+    "de_plural": "die Gabeln",
+    "lv": "çatal",
+    "level": "A2"
+  },
+  {
+    "de": "Geldbörse",
+    "de_article": "die",
+    "de_plural": "die Geldbörsen",
+    "lv": "cüzdan",
+    "level": "A2"
+  },
+  {
+    "de": "Grippe",
+    "de_article": "die",
+    "de_plural": "die Grippen",
+    "lv": "grip",
+    "level": "A2"
+  },
+  {
+    "de": "Hamburger",
+    "de_article": "der",
+    "de_plural": "die Hamburger",
+    "lv": "hamburger",
+    "level": "A2"
+  },
+  {
+    "de": "Handwerker",
+    "de_article": "der",
+    "de_plural": "die Handwerker",
+    "lv": "zanaatkâr",
+    "level": "A2"
+  },
+  {
+    "de": "hoffentlich",
+    "lv": "umarım",
+    "level": "A2"
+  },
+  {
+    "de": "Kenntnisse",
+    "de_article": "die",
+    "lv": "bilgi",
+    "level": "A2"
+  },
+  {
+    "de": "komisch",
+    "lv": "tuhaf",
+    "level": "A2"
+  },
+  {
+    "de": "kontrollieren",
+    "lv": "kontrol etmek",
+    "level": "A2"
+  },
+  {
+    "de": "Konzert",
+    "de_article": "das",
+    "de_plural": "die Konzerte",
+    "lv": "konser",
+    "level": "A2"
+  },
+  {
+    "de": "Krankenpfleger",
+    "de_article": "der",
+    "de_plural": "die Krankenpfleger",
+    "lv": "erkek hemşire",
+    "level": "A2"
+  },
+  {
+    "de": "Krimi",
+    "de_article": "der",
+    "de_plural": "die Krimis",
+    "lv": "polisiye",
+    "level": "A2"
+  },
+  {
+    "de": "Laptop",
+    "de_article": "der",
+    "de_plural": "die Laptops",
+    "lv": "dizüstü bilgisayar",
+    "level": "A2"
+  },
+  {
+    "de": "leidtun",
+    "lv": "üzülmek",
+    "level": "A2"
+  },
+  {
+    "de": "Link",
+    "de_article": "der",
+    "de_plural": "die Links",
+    "lv": "bağlantı",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburg",
+    "lv": "Lüksemburg",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburger",
+    "de_article": "der",
+    "de_plural": "die Luxemburger",
+    "lv": "Lüksemburglu",
+    "level": "A2"
+  },
+  {
+    "de": "luxemburgisch",
+    "lv": "Lüksemburg",
+    "level": "A2"
+  },
+  {
+    "de": "Mechaniker",
+    "de_article": "der",
+    "de_plural": "die Mechaniker",
+    "lv": "tamirci",
+    "level": "A2"
+  },
+  {
+    "de": "mittwochs",
+    "lv": "çarşamba günleri",
+    "level": "A2"
+  },
+  {
+    "de": "montags",
+    "lv": "pazartesi günleri",
+    "level": "A2"
+  },
+  {
+    "de": "Motorroller",
+    "de_article": "der",
+    "de_plural": "die Motorroller",
+    "lv": "skuter",
+    "level": "A2"
+  },
+  {
+    "de": "Name",
+    "de_article": "der",
+    "de_plural": "die Namen",
+    "lv": "isim",
+    "level": "A2"
+  },
+  {
+    "de": "nebenan",
+    "lv": "yan tarafta",
+    "level": "A2"
+  },
+  {
+    "de": "Nudel",
+    "de_article": "die",
+    "de_plural": "die Nudeln",
+    "lv": "erişte",
+    "level": "A2"
+  },
+  {
+    "de": "nächste",
+    "lv": "bir sonraki",
+    "level": "A2"
+  },
+  {
+    "de": "online",
+    "lv": "çevrim içi",
+    "level": "A2"
+  },
+  {
+    "de": "planen",
+    "lv": "planlamak",
+    "level": "A2"
+  },
+  {
+    "de": "Polizist",
+    "de_article": "der",
+    "de_plural": "die Polizisten",
+    "lv": "polis",
+    "level": "A2"
+  },
+  {
+    "de": "Poster",
+    "de_article": "das",
+    "de_plural": "die Poster",
+    "lv": "poster",
+    "level": "A2"
+  },
+  {
+    "de": "preiswert",
+    "lv": "ucuz",
+    "level": "A2"
+  },
+  {
+    "de": "Produkt",
+    "de_article": "das",
+    "de_plural": "die Produkte",
+    "lv": "ürün",
+    "level": "A2"
+  },
+  {
+    "de": "Projekt",
+    "de_article": "das",
+    "de_plural": "die Projekte",
+    "lv": "proje",
+    "level": "A2"
+  },
+  {
+    "de": "Quiz",
+    "de_article": "das",
+    "de_plural": "die Quiz",
+    "lv": "bilgi yarışması",
+    "level": "A2"
+  },
+  {
+    "de": "Radio",
+    "de_article": "das",
+    "de_plural": "die Radios",
+    "lv": "radyo",
+    "level": "A2"
+  },
+  {
+    "de": "raus",
+    "lv": "dışarı",
+    "level": "A2"
+  },
+  {
+    "de": "Reinigung",
+    "de_article": "die",
+    "de_plural": "die Reinigungen",
+    "lv": "kuru temizleme",
+    "level": "A2"
+  },
+  {
+    "de": "renovieren",
+    "lv": "yenilemek",
+    "level": "A2"
+  },
+  {
+    "de": "Rezept",
+    "de_article": "das",
+    "de_plural": "die Rezepte",
+    "lv": "yemek tarifi",
+    "level": "A2"
+  },
+  {
+    "de": "romantisch",
+    "lv": "romantik",
+    "level": "A2"
+  },
+  {
+    "de": "Rundgang",
+    "de_article": "der",
+    "de_plural": "die Rundgänge",
+    "lv": "tur",
+    "level": "A2"
+  },
+  {
+    "de": "samstags",
+    "lv": "cumartesi günleri",
+    "level": "A2"
+  },
+  {
+    "de": "Schlafzimmer",
+    "de_article": "das",
+    "de_plural": "die Schlafzimmer",
+    "lv": "yatak odası",
+    "level": "A2"
+  },
+  {
+    "de": "Schweizer",
+    "de_article": "der",
+    "de_plural": "die Schweizer",
+    "lv": "İsviçreli",
+    "level": "A2"
+  },
+  {
+    "de": "schweizerisch",
+    "lv": "İsviçre",
+    "level": "A2"
+  },
+  {
+    "de": "sonntags",
+    "lv": "pazar günleri",
+    "level": "A2"
+  },
+  {
+    "de": "sportlich",
+    "lv": "sportif",
+    "level": "A2"
+  },
+  {
+    "de": "Sportplatz",
+    "de_article": "der",
+    "de_plural": "die Sportplätze",
+    "lv": "spor sahası",
+    "level": "A2"
+  },
+  {
+    "de": "Stadtplan",
+    "de_article": "der",
+    "de_plural": "die Stadtpläne",
+    "lv": "şehir haritası",
+    "level": "A2"
+  },
+  {
+    "de": "Star",
+    "de_article": "der",
+    "de_plural": "die Stars",
+    "lv": "yıldız",
+    "level": "A2"
+  },
+  {
+    "de": "Stockwerk",
+    "de_article": "das",
+    "de_plural": "die Stockwerke",
+    "lv": "kat",
+    "level": "A2"
+  },
+  {
+    "de": "stressig",
+    "lv": "stresli",
+    "level": "A2"
+  },
+  {
+    "de": "super",
+    "lv": "süper",
+    "level": "A2"
+  },
+  {
+    "de": "Supermarkt",
+    "de_article": "der",
+    "de_plural": "die Supermärkte",
+    "lv": "süpermarket",
+    "level": "A2"
+  },
+  {
+    "de": "Suppe",
+    "de_article": "die",
+    "de_plural": "die Suppen",
+    "lv": "çorba",
+    "level": "A2"
+  },
+  {
+    "de": "surfen",
+    "lv": "internette gezinmek",
+    "level": "A2"
+  },
+  {
+    "de": "sympathisch",
+    "lv": "sempatik",
+    "level": "A2"
+  },
+  {
+    "de": "Süßigkeiten",
+    "de_article": "die",
+    "lv": "tatlılar",
+    "level": "A2"
+  },
+  {
+    "de": "Tablet",
+    "de_article": "das",
+    "de_plural": "die Tablets",
+    "lv": "tablet",
+    "level": "A2"
+  },
+  {
+    "de": "Taschengeld",
+    "de_article": "das",
+    "de_plural": "die Taschengelder",
+    "lv": "harçlık",
+    "level": "A2"
+  },
+  {
+    "de": "Team",
+    "de_article": "das",
+    "de_plural": "die Teams",
+    "lv": "takım",
+    "level": "A2"
+  },
+  {
+    "de": "Techniker",
+    "de_article": "der",
+    "de_plural": "die Techniker",
+    "lv": "teknisyen",
+    "level": "A2"
+  },
+  {
+    "de": "Tipp",
+    "de_article": "der",
+    "de_plural": "die Tipps",
+    "lv": "ipucu",
+    "level": "A2"
+  },
+  {
+    "de": "typisch",
+    "lv": "tipik",
+    "level": "A2"
+  },
+  {
+    "de": "Umzug",
+    "de_article": "der",
+    "de_plural": "die Umzüge",
+    "lv": "taşınma",
+    "level": "A2"
+  },
+  {
+    "de": "Verspätung",
+    "de_article": "die",
+    "de_plural": "die Verspätungen",
+    "lv": "gecikme",
+    "level": "A2"
+  },
+  {
+    "de": "viermal",
+    "lv": "dört kez",
+    "level": "A2"
+  },
+  {
+    "de": "vorher",
+    "lv": "önceden",
+    "level": "A2"
+  },
+  {
+    "de": "vorn",
+    "lv": "önde",
+    "level": "A2"
+  },
+  {
+    "de": "wenigstens",
+    "lv": "en azından",
+    "level": "A2"
+  },
+  {
+    "de": "Winter",
+    "de_article": "der",
+    "de_plural": "die Winter",
+    "lv": "kış",
+    "level": "A2"
+  },
+  {
+    "de": "wirklich",
+    "lv": "gerçekten",
+    "level": "A2"
+  },
+  {
+    "de": "Witz",
+    "de_article": "der",
+    "de_plural": "die Witze",
+    "lv": "fıkra",
+    "level": "A2"
+  },
+  {
+    "de": "witzig",
+    "lv": "esprili",
+    "level": "A2"
+  },
+  {
+    "de": "Wohnzimmer",
+    "de_article": "das",
+    "de_plural": "die Wohnzimmer",
+    "lv": "oturma odası",
+    "level": "A2"
+  },
+  {
+    "de": "Wolke",
+    "de_article": "die",
+    "de_plural": "die Wolken",
+    "lv": "bulut",
+    "level": "A2"
+  },
+  {
+    "de": "Workshop",
+    "de_article": "der",
+    "de_plural": "die Workshops",
+    "lv": "atölye",
+    "level": "A2"
+  },
+  {
+    "de": "Wunsch",
+    "de_article": "der",
+    "de_plural": "die Wünsche",
+    "lv": "dilek",
+    "level": "A2"
+  },
+  {
+    "de": "Wurst",
+    "de_article": "die",
+    "de_plural": "die Würste",
+    "lv": "sosis",
+    "level": "A2"
+  },
+  {
+    "de": "wünschen",
+    "lv": "dilemek",
+    "level": "A2"
+  },
+  {
+    "de": "Zahl",
+    "de_article": "die",
+    "de_plural": "die Zahlen",
+    "lv": "sayı",
+    "level": "A2"
+  },
+  {
+    "de": "Zahn",
+    "de_article": "der",
+    "de_plural": "die Zähne",
+    "lv": "diş",
+    "level": "A2"
+  },
+  {
+    "de": "zeigen",
+    "lv": "göstermek",
+    "level": "A2"
+  },
+  {
+    "de": "Zeitschrift",
+    "de_article": "die",
+    "de_plural": "die Zeitschriften",
+    "lv": "dergi",
+    "level": "A2"
+  },
+  {
+    "de": "Zelt",
+    "de_article": "das",
+    "de_plural": "die Zelte",
+    "lv": "çadır",
+    "level": "A2"
+  },
+  {
+    "de": "Zentrum",
+    "de_article": "das",
+    "de_plural": "die Zentren",
+    "lv": "merkez",
+    "level": "A2"
+  },
+  {
+    "de": "Zettel",
+    "de_article": "der",
+    "de_plural": "die Zettel",
+    "lv": "not kâğıdı",
+    "level": "A2"
+  },
+  {
+    "de": "Österreich",
+    "lv": "Avusturya",
+    "level": "A2"
+  },
+  {
+    "de": "Österreicher",
+    "de_article": "der",
+    "de_plural": "die Österreicher",
+    "lv": "Avusturyalı",
+    "level": "A2"
+  },
+  {
+    "de": "österreichisch",
+    "lv": "Avusturya",
+    "level": "A2"
   }
 ];
 

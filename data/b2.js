@@ -29022,7 +29022,7 @@ const B2_WORDS = [
   },
   {
     "de": "dran",
-    "lv": "klāt",
+    "lv": "pie tā; kārtā",
     "level": "B2"
   },
   {
@@ -29501,11 +29501,6 @@ const B2_WORDS = [
     "level": "B2"
   },
   {
-    "de": "West",
-    "lv": "rietumi",
-    "level": "B2"
-  },
-  {
     "de": "betreten",
     "lv": "ieiet",
     "level": "B2"
@@ -29787,8 +29782,8 @@ const B2_WORDS = [
     "level": "B2"
   },
   {
-    "de": "zurecht",
-    "lv": "pareizi",
+    "de": "zu Recht",
+    "lv": "pamatoti",
     "level": "B2"
   },
   {
@@ -31170,11 +31165,6 @@ const B2_WORDS = [
     "level": "B2"
   },
   {
-    "de": "obdachlos",
-    "lv": "bezpajumtnieks",
-    "level": "B2"
-  },
-  {
     "de": "Flieger",
     "de_article": "der",
     "de_plural": "die Flieger",
@@ -32224,13 +32214,6 @@ const B2_WORDS = [
     "level": "B2"
   },
   {
-    "de": "Abgeordneter",
-    "de_article": "der",
-    "de_plural": "die Abgeordneten",
-    "lv": "deputāts",
-    "level": "B2"
-  },
-  {
     "de": "Psychopath",
     "de_article": "der",
     "de_plural": "die Psychopathen",
@@ -32383,7 +32366,7 @@ const B2_WORDS = [
   },
   {
     "de": "wiederhaben",
-    "lv": "dabūt atpakaļ",
+    "lv": "atkal dabūt",
     "level": "B2"
   },
   {
@@ -32664,8 +32647,8 @@ const B2_WORDS = [
     "level": "B2"
   },
   {
-    "de": "infrage",
-    "lv": "apšaubāms",
+    "de": "infrage stellen",
+    "lv": "apšaubīt",
     "level": "B2"
   },
   {
@@ -33092,8 +33075,8 @@ const B2_WORDS = [
     "level": "B2"
   },
   {
-    "de": "ausfindig",
-    "lv": "atrodams (ausfindig machen)",
+    "de": "ausfindig machen",
+    "lv": "sameklēt",
     "level": "B2"
   },
   {
@@ -33171,7 +33154,7 @@ const B2_WORDS = [
   },
   {
     "de": "vorsprechen",
-    "lv": "noklausīties (aktierim)",
+    "lv": "iet uz noklausīšanos",
     "level": "B2"
   },
   {

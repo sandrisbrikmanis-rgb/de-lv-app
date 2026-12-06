@@ -31021,6 +31021,491 @@ const A1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abfliegen",
+    "lv": "vertrekken",
+    "level": "A1"
+  },
+  {
+    "de": "ankreuzen",
+    "lv": "aankruisen",
+    "level": "A1"
+  },
+  {
+    "de": "Ansage",
+    "de_article": "die",
+    "de_plural": "die Ansagen",
+    "lv": "aankondiging",
+    "level": "A1"
+  },
+  {
+    "de": "Apartment",
+    "de_article": "das",
+    "de_plural": "die Apartments",
+    "lv": "appartement",
+    "level": "A1"
+  },
+  {
+    "de": "Arbeitsplatz",
+    "de_article": "der",
+    "de_plural": "die Arbeitsplätze",
+    "lv": "werkplek",
+    "level": "A1"
+  },
+  {
+    "de": "Ausflug",
+    "de_article": "der",
+    "de_plural": "die Ausflüge",
+    "lv": "uitstapje",
+    "level": "A1"
+  },
+  {
+    "de": "ausfüllen",
+    "lv": "invullen",
+    "level": "A1"
+  },
+  {
+    "de": "Ausgang",
+    "de_article": "der",
+    "de_plural": "die Ausgänge",
+    "lv": "uitgang",
+    "level": "A1"
+  },
+  {
+    "de": "Auskunft",
+    "de_article": "die",
+    "de_plural": "die Auskünfte",
+    "lv": "inlichting",
+    "level": "A1"
+  },
+  {
+    "de": "Ausland",
+    "de_article": "das",
+    "lv": "buitenland",
+    "level": "A1"
+  },
+  {
+    "de": "Ausländer",
+    "de_article": "der",
+    "de_plural": "die Ausländer",
+    "lv": "buitenlander",
+    "level": "A1"
+  },
+  {
+    "de": "ausmachen",
+    "lv": "uitzetten",
+    "level": "A1"
+  },
+  {
+    "de": "Aussage",
+    "de_article": "die",
+    "de_plural": "die Aussagen",
+    "lv": "verklaring",
+    "level": "A1"
+  },
+  {
+    "de": "aussehen",
+    "lv": "eruitzien",
+    "level": "A1"
+  },
+  {
+    "de": "Baby",
+    "de_article": "das",
+    "de_plural": "die Babys",
+    "lv": "baby",
+    "level": "A1"
+  },
+  {
+    "de": "buchstabieren",
+    "lv": "spellen",
+    "level": "A1"
+  },
+  {
+    "de": "circa",
+    "lv": "ongeveer",
+    "level": "A1"
+  },
+  {
+    "de": "daneben",
+    "lv": "ernaast",
+    "level": "A1"
+  },
+  {
+    "de": "danke",
+    "lv": "dank je",
+    "level": "A1"
+  },
+  {
+    "de": "Deutsche",
+    "de_article": "der",
+    "de_plural": "die Deutschen",
+    "lv": "Duitser",
+    "level": "A1"
+  },
+  {
+    "de": "Deutschland",
+    "lv": "Duitsland",
+    "level": "A1"
+  },
+  {
+    "de": "Disco",
+    "de_article": "die",
+    "de_plural": "die Discos",
+    "lv": "disco",
+    "level": "A1"
+  },
+  {
+    "de": "Doppelzimmer",
+    "de_article": "das",
+    "de_plural": "die Doppelzimmer",
+    "lv": "tweepersoonskamer",
+    "level": "A1"
+  },
+  {
+    "de": "Durchsage",
+    "de_article": "die",
+    "de_plural": "die Durchsagen",
+    "lv": "omroepbericht",
+    "level": "A1"
+  },
+  {
+    "de": "duschen",
+    "lv": "douchen",
+    "level": "A1"
+  },
+  {
+    "de": "Ehefrau",
+    "de_article": "die",
+    "de_plural": "die Ehefrauen",
+    "lv": "echtgenote",
+    "level": "A1"
+  },
+  {
+    "de": "Ehemann",
+    "de_article": "der",
+    "de_plural": "die Ehemänner",
+    "lv": "echtgenoot",
+    "level": "A1"
+  },
+  {
+    "de": "einkaufen",
+    "lv": "boodschappen doen",
+    "level": "A1"
+  },
+  {
+    "de": "Einzelzimmer",
+    "de_article": "das",
+    "de_plural": "die Einzelzimmer",
+    "lv": "eenpersoonskamer",
+    "level": "A1"
+  },
+  {
+    "de": "Entschuldigung",
+    "de_article": "die",
+    "de_plural": "die Entschuldigungen",
+    "lv": "excuus",
+    "level": "A1"
+  },
+  {
+    "de": "Erwachsene",
+    "de_article": "der",
+    "de_plural": "die Erwachsenen",
+    "lv": "volwassene",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrkarte",
+    "de_article": "die",
+    "de_plural": "die Fahrkarten",
+    "lv": "kaartje",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrrad",
+    "de_article": "das",
+    "de_plural": "die Fahrräder",
+    "lv": "fiets",
+    "level": "A1"
+  },
+  {
+    "de": "Familienname",
+    "de_article": "der",
+    "de_plural": "die Familiennamen",
+    "lv": "achternaam",
+    "level": "A1"
+  },
+  {
+    "de": "Finne",
+    "de_article": "der",
+    "de_plural": "die Finnen",
+    "lv": "Fin",
+    "level": "A1"
+  },
+  {
+    "de": "Finnin",
+    "de_article": "die",
+    "de_plural": "die Finninnen",
+    "lv": "Finse",
+    "level": "A1"
+  },
+  {
+    "de": "Finnland",
+    "lv": "Finland",
+    "level": "A1"
+  },
+  {
+    "de": "Freizeit",
+    "de_article": "die",
+    "de_plural": "die Freizeiten",
+    "lv": "vrije tijd",
+    "level": "A1"
+  },
+  {
+    "de": "Frühjahr",
+    "de_article": "das",
+    "de_plural": "die Frühjahre",
+    "lv": "voorjaar",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsjahr",
+    "de_article": "das",
+    "de_plural": "die Geburtsjahre",
+    "lv": "geboortejaar",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsort",
+    "de_article": "der",
+    "de_plural": "die Geburtsorte",
+    "lv": "geboorteplaats",
+    "level": "A1"
+  },
+  {
+    "de": "geschlossen",
+    "lv": "gesloten",
+    "level": "A1"
+  },
+  {
+    "de": "geöffnet",
+    "lv": "geopend",
+    "level": "A1"
+  },
+  {
+    "de": "hallo",
+    "lv": "hallo",
+    "level": "A1"
+  },
+  {
+    "de": "Hausaufgabe",
+    "de_article": "die",
+    "de_plural": "die Hausaufgaben",
+    "lv": "huiswerk",
+    "level": "A1"
+  },
+  {
+    "de": "Hausmann",
+    "de_article": "der",
+    "de_plural": "die Hausmänner",
+    "lv": "huisman",
+    "level": "A1"
+  },
+  {
+    "de": "Hobby",
+    "de_article": "das",
+    "de_plural": "die Hobbys",
+    "lv": "hobby",
+    "level": "A1"
+  },
+  {
+    "de": "kriegen",
+    "lv": "krijgen",
+    "level": "A1"
+  },
+  {
+    "de": "man",
+    "lv": "men",
+    "level": "A1"
+  },
+  {
+    "de": "Mexikaner",
+    "de_article": "der",
+    "de_plural": "die Mexikaner",
+    "lv": "Mexicaan",
+    "level": "A1"
+  },
+  {
+    "de": "Mexiko",
+    "lv": "Mexico",
+    "level": "A1"
+  },
+  {
+    "de": "minus",
+    "lv": "min",
+    "level": "A1"
+  },
+  {
+    "de": "mitbringen",
+    "lv": "meebrengen",
+    "level": "A1"
+  },
+  {
+    "de": "mitkommen",
+    "lv": "meekomen",
+    "level": "A1"
+  },
+  {
+    "de": "möchten",
+    "lv": "willen",
+    "level": "A1"
+  },
+  {
+    "de": "Oma",
+    "de_article": "die",
+    "de_plural": "die Omas",
+    "lv": "oma",
+    "level": "A1"
+  },
+  {
+    "de": "Opa",
+    "de_article": "der",
+    "de_plural": "die Opas",
+    "lv": "opa",
+    "level": "A1"
+  },
+  {
+    "de": "Papiere",
+    "de_article": "die",
+    "lv": "papieren",
+    "level": "A1"
+  },
+  {
+    "de": "plus",
+    "lv": "plus",
+    "level": "A1"
+  },
+  {
+    "de": "Praktikum",
+    "de_article": "das",
+    "de_plural": "die Praktika",
+    "lv": "stage",
+    "level": "A1"
+  },
+  {
+    "de": "Praxis",
+    "de_article": "die",
+    "de_plural": "die Praxen",
+    "lv": "praktijk",
+    "level": "A1"
+  },
+  {
+    "de": "später",
+    "lv": "later",
+    "level": "A1"
+  },
+  {
+    "de": "Studium",
+    "de_article": "das",
+    "de_plural": "die Studien",
+    "lv": "studie",
+    "level": "A1"
+  },
+  {
+    "de": "Test",
+    "de_article": "der",
+    "de_plural": "die Tests",
+    "lv": "toets",
+    "level": "A1"
+  },
+  {
+    "de": "tschüss",
+    "lv": "doei",
+    "level": "A1"
+  },
+  {
+    "de": "Türke",
+    "de_article": "der",
+    "de_plural": "die Türken",
+    "lv": "Turk",
+    "level": "A1"
+  },
+  {
+    "de": "Verkäufer",
+    "de_article": "der",
+    "de_plural": "die Verkäufer",
+    "lv": "verkoper",
+    "level": "A1"
+  },
+  {
+    "de": "Vermieter",
+    "de_article": "der",
+    "de_plural": "die Vermieter",
+    "lv": "verhuurder",
+    "level": "A1"
+  },
+  {
+    "de": "wir",
+    "lv": "wij",
+    "level": "A1"
+  },
+  {
+    "de": "Woche",
+    "de_article": "die",
+    "de_plural": "die Wochen",
+    "lv": "week",
+    "level": "A1"
+  },
+  {
+    "de": "woher",
+    "lv": "waarvandaan",
+    "level": "A1"
+  },
+  {
+    "de": "wohin",
+    "lv": "waarheen",
+    "level": "A1"
+  },
+  {
+    "de": "wohnen",
+    "lv": "wonen",
+    "level": "A1"
+  },
+  {
+    "de": "Wohnung",
+    "de_article": "die",
+    "de_plural": "die Wohnungen",
+    "lv": "woning",
+    "level": "A1"
+  },
+  {
+    "de": "Wort",
+    "de_article": "das",
+    "de_plural": "die Wörter",
+    "lv": "woord",
+    "level": "A1"
+  },
+  {
+    "de": "wunderbar",
+    "lv": "prachtig",
+    "level": "A1"
+  },
+  {
+    "de": "zahlen",
+    "lv": "betalen",
+    "level": "A1"
+  },
+  {
+    "de": "Zeitung",
+    "de_article": "die",
+    "de_plural": "die Zeitungen",
+    "lv": "krant",
+    "level": "A1"
+  },
+  {
+    "de": "überweisen",
+    "lv": "overmaken",
+    "level": "A1"
   }
 ];
 

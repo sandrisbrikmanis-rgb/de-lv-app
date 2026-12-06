@@ -31039,6 +31039,491 @@ const A1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abfliegen",
+    "lv": "απογειώνομαι",
+    "level": "A1"
+  },
+  {
+    "de": "ankreuzen",
+    "lv": "σημειώνω με σταυρό",
+    "level": "A1"
+  },
+  {
+    "de": "Ansage",
+    "de_article": "die",
+    "de_plural": "die Ansagen",
+    "lv": "ανακοίνωση",
+    "level": "A1"
+  },
+  {
+    "de": "Apartment",
+    "de_article": "das",
+    "de_plural": "die Apartments",
+    "lv": "διαμέρισμα",
+    "level": "A1"
+  },
+  {
+    "de": "Arbeitsplatz",
+    "de_article": "der",
+    "de_plural": "die Arbeitsplätze",
+    "lv": "θέση εργασίας",
+    "level": "A1"
+  },
+  {
+    "de": "Ausflug",
+    "de_article": "der",
+    "de_plural": "die Ausflüge",
+    "lv": "εκδρομή",
+    "level": "A1"
+  },
+  {
+    "de": "ausfüllen",
+    "lv": "συμπληρώνω",
+    "level": "A1"
+  },
+  {
+    "de": "Ausgang",
+    "de_article": "der",
+    "de_plural": "die Ausgänge",
+    "lv": "έξοδος",
+    "level": "A1"
+  },
+  {
+    "de": "Auskunft",
+    "de_article": "die",
+    "de_plural": "die Auskünfte",
+    "lv": "πληροφορία",
+    "level": "A1"
+  },
+  {
+    "de": "Ausland",
+    "de_article": "das",
+    "lv": "εξωτερικό",
+    "level": "A1"
+  },
+  {
+    "de": "Ausländer",
+    "de_article": "der",
+    "de_plural": "die Ausländer",
+    "lv": "αλλοδαπός",
+    "level": "A1"
+  },
+  {
+    "de": "ausmachen",
+    "lv": "σβήνω",
+    "level": "A1"
+  },
+  {
+    "de": "Aussage",
+    "de_article": "die",
+    "de_plural": "die Aussagen",
+    "lv": "δήλωση",
+    "level": "A1"
+  },
+  {
+    "de": "aussehen",
+    "lv": "φαίνομαι",
+    "level": "A1"
+  },
+  {
+    "de": "Baby",
+    "de_article": "das",
+    "de_plural": "die Babys",
+    "lv": "μωρό",
+    "level": "A1"
+  },
+  {
+    "de": "buchstabieren",
+    "lv": "λέω γράμμα γράμμα",
+    "level": "A1"
+  },
+  {
+    "de": "circa",
+    "lv": "περίπου",
+    "level": "A1"
+  },
+  {
+    "de": "daneben",
+    "lv": "δίπλα",
+    "level": "A1"
+  },
+  {
+    "de": "danke",
+    "lv": "ευχαριστώ",
+    "level": "A1"
+  },
+  {
+    "de": "Deutsche",
+    "de_article": "der",
+    "de_plural": "die Deutschen",
+    "lv": "Γερμανός",
+    "level": "A1"
+  },
+  {
+    "de": "Deutschland",
+    "lv": "Γερμανία",
+    "level": "A1"
+  },
+  {
+    "de": "Disco",
+    "de_article": "die",
+    "de_plural": "die Discos",
+    "lv": "ντίσκο",
+    "level": "A1"
+  },
+  {
+    "de": "Doppelzimmer",
+    "de_article": "das",
+    "de_plural": "die Doppelzimmer",
+    "lv": "δίκλινο δωμάτιο",
+    "level": "A1"
+  },
+  {
+    "de": "Durchsage",
+    "de_article": "die",
+    "de_plural": "die Durchsagen",
+    "lv": "ανακοίνωση από τα μεγάφωνα",
+    "level": "A1"
+  },
+  {
+    "de": "duschen",
+    "lv": "κάνω ντους",
+    "level": "A1"
+  },
+  {
+    "de": "Ehefrau",
+    "de_article": "die",
+    "de_plural": "die Ehefrauen",
+    "lv": "σύζυγος",
+    "level": "A1"
+  },
+  {
+    "de": "Ehemann",
+    "de_article": "der",
+    "de_plural": "die Ehemänner",
+    "lv": "σύζυγος",
+    "level": "A1"
+  },
+  {
+    "de": "einkaufen",
+    "lv": "ψωνίζω",
+    "level": "A1"
+  },
+  {
+    "de": "Einzelzimmer",
+    "de_article": "das",
+    "de_plural": "die Einzelzimmer",
+    "lv": "μονόκλινο δωμάτιο",
+    "level": "A1"
+  },
+  {
+    "de": "Entschuldigung",
+    "de_article": "die",
+    "de_plural": "die Entschuldigungen",
+    "lv": "συγγνώμη",
+    "level": "A1"
+  },
+  {
+    "de": "Erwachsene",
+    "de_article": "der",
+    "de_plural": "die Erwachsenen",
+    "lv": "ενήλικας",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrkarte",
+    "de_article": "die",
+    "de_plural": "die Fahrkarten",
+    "lv": "εισιτήριο",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrrad",
+    "de_article": "das",
+    "de_plural": "die Fahrräder",
+    "lv": "ποδήλατο",
+    "level": "A1"
+  },
+  {
+    "de": "Familienname",
+    "de_article": "der",
+    "de_plural": "die Familiennamen",
+    "lv": "επώνυμο",
+    "level": "A1"
+  },
+  {
+    "de": "Finne",
+    "de_article": "der",
+    "de_plural": "die Finnen",
+    "lv": "Φινλανδός",
+    "level": "A1"
+  },
+  {
+    "de": "Finnin",
+    "de_article": "die",
+    "de_plural": "die Finninnen",
+    "lv": "Φινλανδή",
+    "level": "A1"
+  },
+  {
+    "de": "Finnland",
+    "lv": "Φινλανδία",
+    "level": "A1"
+  },
+  {
+    "de": "Freizeit",
+    "de_article": "die",
+    "de_plural": "die Freizeiten",
+    "lv": "ελεύθερος χρόνος",
+    "level": "A1"
+  },
+  {
+    "de": "Frühjahr",
+    "de_article": "das",
+    "de_plural": "die Frühjahre",
+    "lv": "άνοιξη",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsjahr",
+    "de_article": "das",
+    "de_plural": "die Geburtsjahre",
+    "lv": "έτος γέννησης",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsort",
+    "de_article": "der",
+    "de_plural": "die Geburtsorte",
+    "lv": "τόπος γέννησης",
+    "level": "A1"
+  },
+  {
+    "de": "geschlossen",
+    "lv": "κλειστό",
+    "level": "A1"
+  },
+  {
+    "de": "geöffnet",
+    "lv": "ανοιχτό",
+    "level": "A1"
+  },
+  {
+    "de": "hallo",
+    "lv": "γεια",
+    "level": "A1"
+  },
+  {
+    "de": "Hausaufgabe",
+    "de_article": "die",
+    "de_plural": "die Hausaufgaben",
+    "lv": "εργασία για το σπίτι",
+    "level": "A1"
+  },
+  {
+    "de": "Hausmann",
+    "de_article": "der",
+    "de_plural": "die Hausmänner",
+    "lv": "νοικοκύρης",
+    "level": "A1"
+  },
+  {
+    "de": "Hobby",
+    "de_article": "das",
+    "de_plural": "die Hobbys",
+    "lv": "χόμπι",
+    "level": "A1"
+  },
+  {
+    "de": "kriegen",
+    "lv": "παίρνω",
+    "level": "A1"
+  },
+  {
+    "de": "man",
+    "lv": "κανείς",
+    "level": "A1"
+  },
+  {
+    "de": "Mexikaner",
+    "de_article": "der",
+    "de_plural": "die Mexikaner",
+    "lv": "Μεξικανός",
+    "level": "A1"
+  },
+  {
+    "de": "Mexiko",
+    "lv": "Μεξικό",
+    "level": "A1"
+  },
+  {
+    "de": "minus",
+    "lv": "μείον",
+    "level": "A1"
+  },
+  {
+    "de": "mitbringen",
+    "lv": "φέρνω μαζί",
+    "level": "A1"
+  },
+  {
+    "de": "mitkommen",
+    "lv": "έρχομαι μαζί",
+    "level": "A1"
+  },
+  {
+    "de": "möchten",
+    "lv": "θέλω",
+    "level": "A1"
+  },
+  {
+    "de": "Oma",
+    "de_article": "die",
+    "de_plural": "die Omas",
+    "lv": "γιαγιά",
+    "level": "A1"
+  },
+  {
+    "de": "Opa",
+    "de_article": "der",
+    "de_plural": "die Opas",
+    "lv": "παππούς",
+    "level": "A1"
+  },
+  {
+    "de": "Papiere",
+    "de_article": "die",
+    "lv": "χαρτιά",
+    "level": "A1"
+  },
+  {
+    "de": "plus",
+    "lv": "συν",
+    "level": "A1"
+  },
+  {
+    "de": "Praktikum",
+    "de_article": "das",
+    "de_plural": "die Praktika",
+    "lv": "πρακτική άσκηση",
+    "level": "A1"
+  },
+  {
+    "de": "Praxis",
+    "de_article": "die",
+    "de_plural": "die Praxen",
+    "lv": "ιατρείο",
+    "level": "A1"
+  },
+  {
+    "de": "später",
+    "lv": "αργότερα",
+    "level": "A1"
+  },
+  {
+    "de": "Studium",
+    "de_article": "das",
+    "de_plural": "die Studien",
+    "lv": "σπουδές",
+    "level": "A1"
+  },
+  {
+    "de": "Test",
+    "de_article": "der",
+    "de_plural": "die Tests",
+    "lv": "τεστ",
+    "level": "A1"
+  },
+  {
+    "de": "tschüss",
+    "lv": "γεια",
+    "level": "A1"
+  },
+  {
+    "de": "Türke",
+    "de_article": "der",
+    "de_plural": "die Türken",
+    "lv": "Τούρκος",
+    "level": "A1"
+  },
+  {
+    "de": "Verkäufer",
+    "de_article": "der",
+    "de_plural": "die Verkäufer",
+    "lv": "πωλητής",
+    "level": "A1"
+  },
+  {
+    "de": "Vermieter",
+    "de_article": "der",
+    "de_plural": "die Vermieter",
+    "lv": "ιδιοκτήτης",
+    "level": "A1"
+  },
+  {
+    "de": "wir",
+    "lv": "εμείς",
+    "level": "A1"
+  },
+  {
+    "de": "Woche",
+    "de_article": "die",
+    "de_plural": "die Wochen",
+    "lv": "εβδομάδα",
+    "level": "A1"
+  },
+  {
+    "de": "woher",
+    "lv": "από πού",
+    "level": "A1"
+  },
+  {
+    "de": "wohin",
+    "lv": "πού",
+    "level": "A1"
+  },
+  {
+    "de": "wohnen",
+    "lv": "μένω",
+    "level": "A1"
+  },
+  {
+    "de": "Wohnung",
+    "de_article": "die",
+    "de_plural": "die Wohnungen",
+    "lv": "διαμέρισμα",
+    "level": "A1"
+  },
+  {
+    "de": "Wort",
+    "de_article": "das",
+    "de_plural": "die Wörter",
+    "lv": "λέξη",
+    "level": "A1"
+  },
+  {
+    "de": "wunderbar",
+    "lv": "υπέροχος",
+    "level": "A1"
+  },
+  {
+    "de": "zahlen",
+    "lv": "πληρώνω",
+    "level": "A1"
+  },
+  {
+    "de": "Zeitung",
+    "de_article": "die",
+    "de_plural": "die Zeitungen",
+    "lv": "εφημερίδα",
+    "level": "A1"
+  },
+  {
+    "de": "überweisen",
+    "lv": "μεταφέρω χρήματα",
+    "level": "A1"
   }
 ];
 

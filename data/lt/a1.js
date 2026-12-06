@@ -31035,6 +31035,491 @@ const A1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abfliegen",
+    "lv": "išskristi",
+    "level": "A1"
+  },
+  {
+    "de": "ankreuzen",
+    "lv": "pažymėti kryželiu",
+    "level": "A1"
+  },
+  {
+    "de": "Ansage",
+    "de_article": "die",
+    "de_plural": "die Ansagen",
+    "lv": "pranešimas",
+    "level": "A1"
+  },
+  {
+    "de": "Apartment",
+    "de_article": "das",
+    "de_plural": "die Apartments",
+    "lv": "apartamentai",
+    "level": "A1"
+  },
+  {
+    "de": "Arbeitsplatz",
+    "de_article": "der",
+    "de_plural": "die Arbeitsplätze",
+    "lv": "darbo vieta",
+    "level": "A1"
+  },
+  {
+    "de": "Ausflug",
+    "de_article": "der",
+    "de_plural": "die Ausflüge",
+    "lv": "ekskursija",
+    "level": "A1"
+  },
+  {
+    "de": "ausfüllen",
+    "lv": "užpildyti",
+    "level": "A1"
+  },
+  {
+    "de": "Ausgang",
+    "de_article": "der",
+    "de_plural": "die Ausgänge",
+    "lv": "išėjimas",
+    "level": "A1"
+  },
+  {
+    "de": "Auskunft",
+    "de_article": "die",
+    "de_plural": "die Auskünfte",
+    "lv": "informacija",
+    "level": "A1"
+  },
+  {
+    "de": "Ausland",
+    "de_article": "das",
+    "lv": "užsienis",
+    "level": "A1"
+  },
+  {
+    "de": "Ausländer",
+    "de_article": "der",
+    "de_plural": "die Ausländer",
+    "lv": "užsienietis",
+    "level": "A1"
+  },
+  {
+    "de": "ausmachen",
+    "lv": "išjungti",
+    "level": "A1"
+  },
+  {
+    "de": "Aussage",
+    "de_article": "die",
+    "de_plural": "die Aussagen",
+    "lv": "pareiškimas",
+    "level": "A1"
+  },
+  {
+    "de": "aussehen",
+    "lv": "atrodyti",
+    "level": "A1"
+  },
+  {
+    "de": "Baby",
+    "de_article": "das",
+    "de_plural": "die Babys",
+    "lv": "kūdikis",
+    "level": "A1"
+  },
+  {
+    "de": "buchstabieren",
+    "lv": "sakyti paraidžiui",
+    "level": "A1"
+  },
+  {
+    "de": "circa",
+    "lv": "apie",
+    "level": "A1"
+  },
+  {
+    "de": "daneben",
+    "lv": "šalia",
+    "level": "A1"
+  },
+  {
+    "de": "danke",
+    "lv": "ačiū",
+    "level": "A1"
+  },
+  {
+    "de": "Deutsche",
+    "de_article": "der",
+    "de_plural": "die Deutschen",
+    "lv": "vokietis",
+    "level": "A1"
+  },
+  {
+    "de": "Deutschland",
+    "lv": "Vokietija",
+    "level": "A1"
+  },
+  {
+    "de": "Disco",
+    "de_article": "die",
+    "de_plural": "die Discos",
+    "lv": "diskoteka",
+    "level": "A1"
+  },
+  {
+    "de": "Doppelzimmer",
+    "de_article": "das",
+    "de_plural": "die Doppelzimmer",
+    "lv": "dvivietis kambarys",
+    "level": "A1"
+  },
+  {
+    "de": "Durchsage",
+    "de_article": "die",
+    "de_plural": "die Durchsagen",
+    "lv": "pranešimas per garsiakalbį",
+    "level": "A1"
+  },
+  {
+    "de": "duschen",
+    "lv": "praustis po dušu",
+    "level": "A1"
+  },
+  {
+    "de": "Ehefrau",
+    "de_article": "die",
+    "de_plural": "die Ehefrauen",
+    "lv": "žmona",
+    "level": "A1"
+  },
+  {
+    "de": "Ehemann",
+    "de_article": "der",
+    "de_plural": "die Ehemänner",
+    "lv": "vyras",
+    "level": "A1"
+  },
+  {
+    "de": "einkaufen",
+    "lv": "apsipirkti",
+    "level": "A1"
+  },
+  {
+    "de": "Einzelzimmer",
+    "de_article": "das",
+    "de_plural": "die Einzelzimmer",
+    "lv": "vienvietis kambarys",
+    "level": "A1"
+  },
+  {
+    "de": "Entschuldigung",
+    "de_article": "die",
+    "de_plural": "die Entschuldigungen",
+    "lv": "atsiprašymas",
+    "level": "A1"
+  },
+  {
+    "de": "Erwachsene",
+    "de_article": "der",
+    "de_plural": "die Erwachsenen",
+    "lv": "suaugęs",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrkarte",
+    "de_article": "die",
+    "de_plural": "die Fahrkarten",
+    "lv": "bilietas",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrrad",
+    "de_article": "das",
+    "de_plural": "die Fahrräder",
+    "lv": "dviratis",
+    "level": "A1"
+  },
+  {
+    "de": "Familienname",
+    "de_article": "der",
+    "de_plural": "die Familiennamen",
+    "lv": "pavardė",
+    "level": "A1"
+  },
+  {
+    "de": "Finne",
+    "de_article": "der",
+    "de_plural": "die Finnen",
+    "lv": "suomis",
+    "level": "A1"
+  },
+  {
+    "de": "Finnin",
+    "de_article": "die",
+    "de_plural": "die Finninnen",
+    "lv": "suomė",
+    "level": "A1"
+  },
+  {
+    "de": "Finnland",
+    "lv": "Suomija",
+    "level": "A1"
+  },
+  {
+    "de": "Freizeit",
+    "de_article": "die",
+    "de_plural": "die Freizeiten",
+    "lv": "laisvalaikis",
+    "level": "A1"
+  },
+  {
+    "de": "Frühjahr",
+    "de_article": "das",
+    "de_plural": "die Frühjahre",
+    "lv": "pavasaris",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsjahr",
+    "de_article": "das",
+    "de_plural": "die Geburtsjahre",
+    "lv": "gimimo metai",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsort",
+    "de_article": "der",
+    "de_plural": "die Geburtsorte",
+    "lv": "gimimo vieta",
+    "level": "A1"
+  },
+  {
+    "de": "geschlossen",
+    "lv": "uždaryta",
+    "level": "A1"
+  },
+  {
+    "de": "geöffnet",
+    "lv": "atidaryta",
+    "level": "A1"
+  },
+  {
+    "de": "hallo",
+    "lv": "labas",
+    "level": "A1"
+  },
+  {
+    "de": "Hausaufgabe",
+    "de_article": "die",
+    "de_plural": "die Hausaufgaben",
+    "lv": "namų darbas",
+    "level": "A1"
+  },
+  {
+    "de": "Hausmann",
+    "de_article": "der",
+    "de_plural": "die Hausmänner",
+    "lv": "namų šeimininkas",
+    "level": "A1"
+  },
+  {
+    "de": "Hobby",
+    "de_article": "das",
+    "de_plural": "die Hobbys",
+    "lv": "pomėgis",
+    "level": "A1"
+  },
+  {
+    "de": "kriegen",
+    "lv": "gauti",
+    "level": "A1"
+  },
+  {
+    "de": "man",
+    "lv": "žmogus",
+    "level": "A1"
+  },
+  {
+    "de": "Mexikaner",
+    "de_article": "der",
+    "de_plural": "die Mexikaner",
+    "lv": "meksikietis",
+    "level": "A1"
+  },
+  {
+    "de": "Mexiko",
+    "lv": "Meksika",
+    "level": "A1"
+  },
+  {
+    "de": "minus",
+    "lv": "minus",
+    "level": "A1"
+  },
+  {
+    "de": "mitbringen",
+    "lv": "atsinešti",
+    "level": "A1"
+  },
+  {
+    "de": "mitkommen",
+    "lv": "eiti kartu",
+    "level": "A1"
+  },
+  {
+    "de": "möchten",
+    "lv": "norėti",
+    "level": "A1"
+  },
+  {
+    "de": "Oma",
+    "de_article": "die",
+    "de_plural": "die Omas",
+    "lv": "močiutė",
+    "level": "A1"
+  },
+  {
+    "de": "Opa",
+    "de_article": "der",
+    "de_plural": "die Opas",
+    "lv": "senelis",
+    "level": "A1"
+  },
+  {
+    "de": "Papiere",
+    "de_article": "die",
+    "lv": "dokumentai",
+    "level": "A1"
+  },
+  {
+    "de": "plus",
+    "lv": "plius",
+    "level": "A1"
+  },
+  {
+    "de": "Praktikum",
+    "de_article": "das",
+    "de_plural": "die Praktika",
+    "lv": "praktika",
+    "level": "A1"
+  },
+  {
+    "de": "Praxis",
+    "de_article": "die",
+    "de_plural": "die Praxen",
+    "lv": "gydytojo kabinetas",
+    "level": "A1"
+  },
+  {
+    "de": "später",
+    "lv": "vėliau",
+    "level": "A1"
+  },
+  {
+    "de": "Studium",
+    "de_article": "das",
+    "de_plural": "die Studien",
+    "lv": "studijos",
+    "level": "A1"
+  },
+  {
+    "de": "Test",
+    "de_article": "der",
+    "de_plural": "die Tests",
+    "lv": "testas",
+    "level": "A1"
+  },
+  {
+    "de": "tschüss",
+    "lv": "iki",
+    "level": "A1"
+  },
+  {
+    "de": "Türke",
+    "de_article": "der",
+    "de_plural": "die Türken",
+    "lv": "turkas",
+    "level": "A1"
+  },
+  {
+    "de": "Verkäufer",
+    "de_article": "der",
+    "de_plural": "die Verkäufer",
+    "lv": "pardavėjas",
+    "level": "A1"
+  },
+  {
+    "de": "Vermieter",
+    "de_article": "der",
+    "de_plural": "die Vermieter",
+    "lv": "nuomotojas",
+    "level": "A1"
+  },
+  {
+    "de": "wir",
+    "lv": "mes",
+    "level": "A1"
+  },
+  {
+    "de": "Woche",
+    "de_article": "die",
+    "de_plural": "die Wochen",
+    "lv": "savaitė",
+    "level": "A1"
+  },
+  {
+    "de": "woher",
+    "lv": "iš kur",
+    "level": "A1"
+  },
+  {
+    "de": "wohin",
+    "lv": "kur",
+    "level": "A1"
+  },
+  {
+    "de": "wohnen",
+    "lv": "gyventi",
+    "level": "A1"
+  },
+  {
+    "de": "Wohnung",
+    "de_article": "die",
+    "de_plural": "die Wohnungen",
+    "lv": "butas",
+    "level": "A1"
+  },
+  {
+    "de": "Wort",
+    "de_article": "das",
+    "de_plural": "die Wörter",
+    "lv": "žodis",
+    "level": "A1"
+  },
+  {
+    "de": "wunderbar",
+    "lv": "nuostabus",
+    "level": "A1"
+  },
+  {
+    "de": "zahlen",
+    "lv": "mokėti",
+    "level": "A1"
+  },
+  {
+    "de": "Zeitung",
+    "de_article": "die",
+    "de_plural": "die Zeitungen",
+    "lv": "laikraštis",
+    "level": "A1"
+  },
+  {
+    "de": "überweisen",
+    "lv": "pervesti",
+    "level": "A1"
   }
 ];
 

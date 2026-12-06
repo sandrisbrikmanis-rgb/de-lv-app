@@ -31036,6 +31036,491 @@ const A1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abfliegen",
+    "lv": "odleteti",
+    "level": "A1"
+  },
+  {
+    "de": "ankreuzen",
+    "lv": "označiti s križcem",
+    "level": "A1"
+  },
+  {
+    "de": "Ansage",
+    "de_article": "die",
+    "de_plural": "die Ansagen",
+    "lv": "obvestilo",
+    "level": "A1"
+  },
+  {
+    "de": "Apartment",
+    "de_article": "das",
+    "de_plural": "die Apartments",
+    "lv": "apartma",
+    "level": "A1"
+  },
+  {
+    "de": "Arbeitsplatz",
+    "de_article": "der",
+    "de_plural": "die Arbeitsplätze",
+    "lv": "delovno mesto",
+    "level": "A1"
+  },
+  {
+    "de": "Ausflug",
+    "de_article": "der",
+    "de_plural": "die Ausflüge",
+    "lv": "izlet",
+    "level": "A1"
+  },
+  {
+    "de": "ausfüllen",
+    "lv": "izpolniti",
+    "level": "A1"
+  },
+  {
+    "de": "Ausgang",
+    "de_article": "der",
+    "de_plural": "die Ausgänge",
+    "lv": "izhod",
+    "level": "A1"
+  },
+  {
+    "de": "Auskunft",
+    "de_article": "die",
+    "de_plural": "die Auskünfte",
+    "lv": "informacija",
+    "level": "A1"
+  },
+  {
+    "de": "Ausland",
+    "de_article": "das",
+    "lv": "tujina",
+    "level": "A1"
+  },
+  {
+    "de": "Ausländer",
+    "de_article": "der",
+    "de_plural": "die Ausländer",
+    "lv": "tujec",
+    "level": "A1"
+  },
+  {
+    "de": "ausmachen",
+    "lv": "ugasniti",
+    "level": "A1"
+  },
+  {
+    "de": "Aussage",
+    "de_article": "die",
+    "de_plural": "die Aussagen",
+    "lv": "izjava",
+    "level": "A1"
+  },
+  {
+    "de": "aussehen",
+    "lv": "videti",
+    "level": "A1"
+  },
+  {
+    "de": "Baby",
+    "de_article": "das",
+    "de_plural": "die Babys",
+    "lv": "dojenček",
+    "level": "A1"
+  },
+  {
+    "de": "buchstabieren",
+    "lv": "črkovati",
+    "level": "A1"
+  },
+  {
+    "de": "circa",
+    "lv": "približno",
+    "level": "A1"
+  },
+  {
+    "de": "daneben",
+    "lv": "poleg",
+    "level": "A1"
+  },
+  {
+    "de": "danke",
+    "lv": "hvala",
+    "level": "A1"
+  },
+  {
+    "de": "Deutsche",
+    "de_article": "der",
+    "de_plural": "die Deutschen",
+    "lv": "Nemec",
+    "level": "A1"
+  },
+  {
+    "de": "Deutschland",
+    "lv": "Nemčija",
+    "level": "A1"
+  },
+  {
+    "de": "Disco",
+    "de_article": "die",
+    "de_plural": "die Discos",
+    "lv": "disko",
+    "level": "A1"
+  },
+  {
+    "de": "Doppelzimmer",
+    "de_article": "das",
+    "de_plural": "die Doppelzimmer",
+    "lv": "dvoposteljna soba",
+    "level": "A1"
+  },
+  {
+    "de": "Durchsage",
+    "de_article": "die",
+    "de_plural": "die Durchsagen",
+    "lv": "obvestilo po zvočniku",
+    "level": "A1"
+  },
+  {
+    "de": "duschen",
+    "lv": "prhati se",
+    "level": "A1"
+  },
+  {
+    "de": "Ehefrau",
+    "de_article": "die",
+    "de_plural": "die Ehefrauen",
+    "lv": "žena",
+    "level": "A1"
+  },
+  {
+    "de": "Ehemann",
+    "de_article": "der",
+    "de_plural": "die Ehemänner",
+    "lv": "mož",
+    "level": "A1"
+  },
+  {
+    "de": "einkaufen",
+    "lv": "nakupovati",
+    "level": "A1"
+  },
+  {
+    "de": "Einzelzimmer",
+    "de_article": "das",
+    "de_plural": "die Einzelzimmer",
+    "lv": "enoposteljna soba",
+    "level": "A1"
+  },
+  {
+    "de": "Entschuldigung",
+    "de_article": "die",
+    "de_plural": "die Entschuldigungen",
+    "lv": "opravičilo",
+    "level": "A1"
+  },
+  {
+    "de": "Erwachsene",
+    "de_article": "der",
+    "de_plural": "die Erwachsenen",
+    "lv": "odrasli",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrkarte",
+    "de_article": "die",
+    "de_plural": "die Fahrkarten",
+    "lv": "vozovnica",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrrad",
+    "de_article": "das",
+    "de_plural": "die Fahrräder",
+    "lv": "kolo",
+    "level": "A1"
+  },
+  {
+    "de": "Familienname",
+    "de_article": "der",
+    "de_plural": "die Familiennamen",
+    "lv": "priimek",
+    "level": "A1"
+  },
+  {
+    "de": "Finne",
+    "de_article": "der",
+    "de_plural": "die Finnen",
+    "lv": "Finec",
+    "level": "A1"
+  },
+  {
+    "de": "Finnin",
+    "de_article": "die",
+    "de_plural": "die Finninnen",
+    "lv": "Finka",
+    "level": "A1"
+  },
+  {
+    "de": "Finnland",
+    "lv": "Finska",
+    "level": "A1"
+  },
+  {
+    "de": "Freizeit",
+    "de_article": "die",
+    "de_plural": "die Freizeiten",
+    "lv": "prosti čas",
+    "level": "A1"
+  },
+  {
+    "de": "Frühjahr",
+    "de_article": "das",
+    "de_plural": "die Frühjahre",
+    "lv": "pomlad",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsjahr",
+    "de_article": "das",
+    "de_plural": "die Geburtsjahre",
+    "lv": "leto rojstva",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsort",
+    "de_article": "der",
+    "de_plural": "die Geburtsorte",
+    "lv": "kraj rojstva",
+    "level": "A1"
+  },
+  {
+    "de": "geschlossen",
+    "lv": "zaprto",
+    "level": "A1"
+  },
+  {
+    "de": "geöffnet",
+    "lv": "odprto",
+    "level": "A1"
+  },
+  {
+    "de": "hallo",
+    "lv": "živjo",
+    "level": "A1"
+  },
+  {
+    "de": "Hausaufgabe",
+    "de_article": "die",
+    "de_plural": "die Hausaufgaben",
+    "lv": "domača naloga",
+    "level": "A1"
+  },
+  {
+    "de": "Hausmann",
+    "de_article": "der",
+    "de_plural": "die Hausmänner",
+    "lv": "gospodinjec",
+    "level": "A1"
+  },
+  {
+    "de": "Hobby",
+    "de_article": "das",
+    "de_plural": "die Hobbys",
+    "lv": "konjiček",
+    "level": "A1"
+  },
+  {
+    "de": "kriegen",
+    "lv": "dobiti",
+    "level": "A1"
+  },
+  {
+    "de": "man",
+    "lv": "človek",
+    "level": "A1"
+  },
+  {
+    "de": "Mexikaner",
+    "de_article": "der",
+    "de_plural": "die Mexikaner",
+    "lv": "Mehičan",
+    "level": "A1"
+  },
+  {
+    "de": "Mexiko",
+    "lv": "Mehika",
+    "level": "A1"
+  },
+  {
+    "de": "minus",
+    "lv": "minus",
+    "level": "A1"
+  },
+  {
+    "de": "mitbringen",
+    "lv": "prinesti",
+    "level": "A1"
+  },
+  {
+    "de": "mitkommen",
+    "lv": "iti zraven",
+    "level": "A1"
+  },
+  {
+    "de": "möchten",
+    "lv": "želeti",
+    "level": "A1"
+  },
+  {
+    "de": "Oma",
+    "de_article": "die",
+    "de_plural": "die Omas",
+    "lv": "babica",
+    "level": "A1"
+  },
+  {
+    "de": "Opa",
+    "de_article": "der",
+    "de_plural": "die Opas",
+    "lv": "dedek",
+    "level": "A1"
+  },
+  {
+    "de": "Papiere",
+    "de_article": "die",
+    "lv": "dokumenti",
+    "level": "A1"
+  },
+  {
+    "de": "plus",
+    "lv": "plus",
+    "level": "A1"
+  },
+  {
+    "de": "Praktikum",
+    "de_article": "das",
+    "de_plural": "die Praktika",
+    "lv": "praksa",
+    "level": "A1"
+  },
+  {
+    "de": "Praxis",
+    "de_article": "die",
+    "de_plural": "die Praxen",
+    "lv": "ordinacija",
+    "level": "A1"
+  },
+  {
+    "de": "später",
+    "lv": "pozneje",
+    "level": "A1"
+  },
+  {
+    "de": "Studium",
+    "de_article": "das",
+    "de_plural": "die Studien",
+    "lv": "študij",
+    "level": "A1"
+  },
+  {
+    "de": "Test",
+    "de_article": "der",
+    "de_plural": "die Tests",
+    "lv": "test",
+    "level": "A1"
+  },
+  {
+    "de": "tschüss",
+    "lv": "adijo",
+    "level": "A1"
+  },
+  {
+    "de": "Türke",
+    "de_article": "der",
+    "de_plural": "die Türken",
+    "lv": "Turek",
+    "level": "A1"
+  },
+  {
+    "de": "Verkäufer",
+    "de_article": "der",
+    "de_plural": "die Verkäufer",
+    "lv": "prodajalec",
+    "level": "A1"
+  },
+  {
+    "de": "Vermieter",
+    "de_article": "der",
+    "de_plural": "die Vermieter",
+    "lv": "najemodajalec",
+    "level": "A1"
+  },
+  {
+    "de": "wir",
+    "lv": "mi",
+    "level": "A1"
+  },
+  {
+    "de": "Woche",
+    "de_article": "die",
+    "de_plural": "die Wochen",
+    "lv": "teden",
+    "level": "A1"
+  },
+  {
+    "de": "woher",
+    "lv": "od kod",
+    "level": "A1"
+  },
+  {
+    "de": "wohin",
+    "lv": "kam",
+    "level": "A1"
+  },
+  {
+    "de": "wohnen",
+    "lv": "stanovati",
+    "level": "A1"
+  },
+  {
+    "de": "Wohnung",
+    "de_article": "die",
+    "de_plural": "die Wohnungen",
+    "lv": "stanovanje",
+    "level": "A1"
+  },
+  {
+    "de": "Wort",
+    "de_article": "das",
+    "de_plural": "die Wörter",
+    "lv": "beseda",
+    "level": "A1"
+  },
+  {
+    "de": "wunderbar",
+    "lv": "čudovit",
+    "level": "A1"
+  },
+  {
+    "de": "zahlen",
+    "lv": "plačati",
+    "level": "A1"
+  },
+  {
+    "de": "Zeitung",
+    "de_article": "die",
+    "de_plural": "die Zeitungen",
+    "lv": "časopis",
+    "level": "A1"
+  },
+  {
+    "de": "überweisen",
+    "lv": "nakazati",
+    "level": "A1"
   }
 ];
 

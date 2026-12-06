@@ -28754,6 +28754,4448 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "θέλω",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "στην",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "αναζήτηση",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "στο",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "δέκα",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "από τι",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "για ποιο λόγο",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "αυτή τη φορά",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "ψαριά",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "χάλια",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "λύκος",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "με τι",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "υπηρέτης",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "κιλό",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "ακουμπώ",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "ευρώ",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "στραβώνω",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "φράχτης",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "πανί",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "ληστεία",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "πληροφορία",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "βίλα",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "κατάλυμα",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "επιστρέφω",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "επίπεδο",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "αγόρι",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "ειλικρίνεια",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "προοπτική",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "ξάδερφος",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "τρομπέτα",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "ζαλισμένος",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "σκουπίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "υπηρέτης",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "γοητεία",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "ζυμαρικά",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "υπηρέτρια",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "από τι",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "πιάνω",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "Βερολινέζος",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "συρταριέρα",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "κλαδεύω",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "κανίς",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "κάτω",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "σειρά",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "χαμένος",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "διάβολος",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "μαμά",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "πάνω",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "μπαμπάς",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "δολάριο",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "σκοτώνω",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "φιλαράκος",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "ανακαλύπτω",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "ξανά",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "πράγματα",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "στρατηγός",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "αφεντικό",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "αρπάζω",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "κάνω",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "δολοφονώ",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "κάτι",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "προφανώς",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "απομακρυσμένος",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "αφήνω",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "ποτό",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "μοίρα",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "εμφανίζομαι",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "κλέβω",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "συγχωρώ",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "το σκάω",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "ανήσυχος",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "στο μέτρο που",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "τέρας",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "χαλαρώνω",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "αποστολή",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "συμφωνία",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "σε τι",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "μπαίνω",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "πηγαίνω εκεί",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "βγαίνω",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "αποφασιστικός",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "στοπ",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "πρίγκιπας",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "πριγκίπισσα",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "αστείο",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "υπέροχος",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "χίλια",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "αμερικανικός",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "αγγλικός",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "άγγελος",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "σπαθί",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "τρέλα",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "καταραμένος",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "όχι",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "πισινός",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "φυλακή",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "Αμερικανός",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "μίλι",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "προβλέπω",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "συνεχίζω",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "ξεφορτώνομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "κελί",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "κάποιος",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "σε τι",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "πληγωμένος",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "ψάχνω",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "αλλού",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "ρωσικός",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "λίρα",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "κλαίω",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "φεύγω",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "το σκάω",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "γίγαντας",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "χτίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "Εβραίος",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "βρόμικος",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "αγγίζω",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "βγάζω",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "και στο εξής",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "ιστορία",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "ιερέας",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "παρ' όλα αυτά",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "ιατρικός",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "σίγουρα",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "σύμπαν",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "πλήρωμα",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "μπαίνω σε",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "παίρνω",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "Θεός",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "ευλογώ",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "τελειώνω αυτό που λέω",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "δημιουργώ",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "δειλός",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "σεξουαλικός",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "περνάω",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "ενεργοποιώ",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "μεγαλώνω",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "εκπληκτικός",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "σεντ",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "κινεζικός",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "άτι",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "αντί για",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "συνεχίζω",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "καταριέμαι",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "όμηρος",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "εξαπατώ",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "πολεμιστής",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "αυτοκράτορας",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "από πίσω",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "ισπανικός",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "άριστα",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "τι",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "ελέγχω",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "οπλίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "επιθεωρητής",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "ξαναέρχομαι",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "συλλαμβάνω",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "οργή",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "διοικητής",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "με το παρόν",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "μπαίνω μέσα",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "πείραμα",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "εξασφαλίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "κατάρα",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "δραματικός",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "ιδιοκτησία",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "κατάσκοπος",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "μαγεία",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "αιωνιότητα",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "ενεργώ",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "ικετεύω",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "κόμης",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "τουαλέτα",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "καταστρέφω",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "γερουσιαστής",
+    "level": "B2"
+  },
+  {
+    "de": "zu Recht",
+    "lv": "δικαίως",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "επικοινωνώ με",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "νεαρός",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "κάνω μπιπ",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "τρομοκράτης",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "εντυπωσιακός",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "σπάω",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "στις μέρες μας",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "κυβερνήτης",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "πύραυλος",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "ηττώμαι",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "προαισθάνομαι",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "εντυπωσιασμένος",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "λόγω",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "όραμα",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "αντί γι' αυτό",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "ιππότης",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "αρχίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "εφιάλτης",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "πλάσμα",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "πελάτης",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "τίγρη",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "χαζός",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "σίγουρα",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "μετακινώ",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "Γάλλος",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "μάθημα",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "διαμάντι",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "μαγικός",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "μένω εδώ",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "κάποιος",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "χειροκρότημα",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "ενώνω",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "κίνητρο",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "κατουράω",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "βγαίνω έξω",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "αμύνομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "θρύλος",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "μικροσκοπικός",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "βλακεία",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "ιταλικός",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "συνεργάζομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "ορατότητα",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "εκ νέου",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "πραγματικότητα",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "νεότερος",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "κάποιος",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "θηρίο",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "κρότος",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "διόρθωση",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "βρετανικός",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "συνάντηση",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "τεχνικός",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "προσλαμβάνω",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "κόβω",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "υπολογίζω",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "απρόθυμα",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "ιαπωνικός",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "αόρατος",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "κλείνω το τηλέφωνο",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "ρομπότ",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "κάθομαι",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "πεθαμένος",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "επινοώ",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "Κινέζος",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "αντέχω",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "πετάω",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "κλόουν",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "πισίνα",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "γιατί",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "τρελός",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "αστυνόμος",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "φάση",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "χρηματοκιβώτιο",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "από τι",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "φέρνω εις πέρας",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "πεθαίνω από την πείνα",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "διώχνω",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "τραυματίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "λούτρινο αρκουδάκι",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "πρώτα",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "πυρομαχικά",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "ένδειξη",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "παλιατζούρες",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "κανένας",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "εξωγήινος",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "ξεφεύγω",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "κομπλιμέντο",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "μέντιουμ",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "ναός",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "ημερολόγιο",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "επαγγελματικός",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "δένω",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "μολύνω",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "εκδοχή",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "χοπ",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "βαρόνος",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "επιλογή",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "αηδιαστικός",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "κλασικός",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "εξελίσσομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "βοηθός",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "λαχταρώ",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "χρήσιμος",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "τρίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "μάγος",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "ανθυπολοχαγός",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "λογικός",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "καουμπόι",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "φρικιό",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "ιδιόρρυθμος",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "αξιοπιστία",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "δόντια",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "δοκιμάζω",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "εραστής",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "συμμορία",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "χήρα",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "εντολέας",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "χαχανίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "νάνος",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "ναύαρχος",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "μοναδικός",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "ευλογία",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "διεστραμμένος",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "μοτέλ",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "πειρατής",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "ανώνυμος",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "διασφαλίζω",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "τραγικός",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "βασανιστήριο",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "βέλος",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "πάνω από",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "ληστεύω",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "δανείζω",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "δραπετεύω",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "εκμεταλλεύομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "αποτύπωμα",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "χαζός",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "συγκεντρώνω",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "παρεμπιπτόντως",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "κατά τα άλλα",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "γοητευτικός",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "κακός",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "εκδίδω",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "χτυπώ",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "θέαμα",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "φείδομαι",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "άου",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "νικητής",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "έφηβος",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "προπονητής",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "απαλά",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "εργένης",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "θηρίο",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "θρόνος",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "ριψοκίνδυνος",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "αναλαμβάνω",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "ληστής",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "σεζόν",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "συγχρονισμός",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "τα καταφέρνω",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "βεβαιώνομαι",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "τσιρίζω",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "μυστηριώδης",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "φίλτρο",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "συμμετέχω",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "τεράστιος",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "επιστημονικός",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "κώμα",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "αναίσθητος",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "καρχαρίας",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "σειρήνα",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "άμαξα",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "σκουλήκι",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "σταματώ μπροστά",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "αμερικανικό ποδόσφαιρο",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "εντυπωσιάζω",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "προσλαμβάνω",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "έμφραγμα",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "πολιτισμός",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "σημαίνω",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "τελικά",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "ουίσκι",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "τρελάρας",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "λεωφορείο μεταφοράς",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "δούκας",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "πρόσβαση",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "βροντώ",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "πηγαίνω εκεί",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "κρατώ μακριά",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "εμπνέω",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "ηθικός",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "ψυχίατρος",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "υιοθετώ",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "καρδινάλιος",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "πληροφοριοδότης",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "τατουάζ",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "πολλές φορές",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "ζούγκλα",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "στρατηγική",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "βουλιάζω",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "αντάρτης",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "πουθενά",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "μεθυσμένος",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "εξομολογούμαι",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "απειλητικός",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "ζήτω",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "αντιστέκομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "ηλίθιος",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "ανακαλύπτω",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "αθωότητα",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "αισθητήρας",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "γειτονιά",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "προκαλώ",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "φλερτάρω",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "δανείζομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "πολίτης",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "καταναγκασμός",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "φεύγω",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "μεταπτυχιακό",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "πρωθυπουργός",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "επεισόδιο",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "σετ",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "ζητιανεύω",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "μοναδικός",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "αναχώρηση",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "Ιάπωνας",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "γαλαξίας",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "εξέγερση",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "μελωδία",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "επιχείρημα",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "αφελής",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "συνεργάζομαι",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "δημιουργώ",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "αεροπλάνο",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "συρτάρι",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "καταχωρίζω",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "τραβώ μέσα",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "φυλάω",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "πούρο",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "μπέιζμπολ",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "σύμφωνα με",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "σκέτος",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "ενώ",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "τελετή",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "συναίσθημα",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "κοκαΐνη",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "σπρώχνω",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "εγωιστικός",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "τελειώνω",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "εδώ",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "θάβω",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "ταξίδι",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "απελπιστικός",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "καλύπτω",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "δείπνο",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "αφήνω να μπει",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "τομέας",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "ελληνικός",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "γάμος",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "αρχαίος",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "αραβικός",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "τρυφερός",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "γενετικός",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "χαλασμένος",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "πορεία",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "τρελό",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "κρίση",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "εκατοστό",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "συνδυασμός",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "μαχαιρώνω",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "Χαλοουίν",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "τρόπον τινά",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "αξιοσημείωτος",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "αποβράσματα",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "άλλη φορά",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "διορίζω",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "εκτελώ",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "προφίλ",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "απίστευτος",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "παγκοσμίως",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "σημαία",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "πλησιάζω",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "μαργαριτάρι",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "βιολογικός",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "συνεργός",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "δασοφύλακας",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "ρίζα",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "παραγωγός",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "σύνθετος",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "επικοινωνώ",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "τριγυρίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "παράσημο",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "εμβέλεια",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "άγαλμα",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "τράγος",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "γάτος",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "μεραρχία",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "εκρήγνυμαι",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "μανούλα",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "φάλαινα",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "κοιτάζω επίμονα",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "ουράνιος",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "φοράω",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "ράντσο",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "φασαρία",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "αφαίρεση",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "προγραμματίζω",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "τρώω",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "νεκροψία",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "τρελαμένος",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "κατηγορώ",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "αριστοκρατικός",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "ορίζω",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "προκαλώ",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "ονομάζω",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "τη γλιτώνω",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "προφήτης",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "μαφία",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "αφήνω να βγει",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "συνεχίζω να ζω",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "σαμουράι",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "συχνότητα",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "κάνω τικ τακ",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "απλός",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "ζηλιάρης",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "κατάσταση",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "παγωμένος",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "εξορίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "κάθαρμα",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "κομμουνιστής",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "βασίζομαι",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "τα κάνω θάλασσα",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "Ιταλός",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "πάτσι",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "σωματικός",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "πρωταθλητής",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "πύργος ελέγχου",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "βρίσκω",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "νεράιδα",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "πρόσωπο",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "μένω ενωμένος",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "αποχωρώ",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "προσποιούμαι",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "στο μεταξύ",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "βασανίζω",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "ξυπνώ",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "αποφέρω",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "τοποθεσία",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "αστοχώ",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "μοναξιά",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "πάω μαζί",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "μπάτλερ",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "αποθηκεύω",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "αξίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "κακοποιός",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "μη επανδρωμένο αεροσκάφος",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "μεξικανικός",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "ταβέρνα",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "σαρώνω",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "παραλείπω",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "φωνές",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "ηγεμόνας",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "απενεργοποιώ",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "όγκος",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "έρχομαι αργότερα",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "ίδιος",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "επισκέπτομαι",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "πιπιλίζω",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "έτσι κι αλλιώς",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "τύπος",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "επί του παρόντος",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "καθολικός",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "Βρετανός",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "αντιλαμβάνομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "ηχώ",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "κλαψουρίζω",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "ταλαντούχος",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "Θεέ μου",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "συμμαχία",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "δήμιος",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "τα πάω",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "λεκές",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "γυρίζω σπίτι",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "λαθρεμπορεύομαι",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "αποκαλύπτομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "ντόνατ",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "γοητεία",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "κατάθλιψη",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "καταρρέω",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "άφθονος",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "επίσκοπος",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "κτήμα",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "στοργικός",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "καταλαβαίνω",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "εισβολέας",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "ψυχολογικός",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "λεσβιακός",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "σκύβω",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "ηλεκτρονικός",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "ο ένας προς τον άλλον",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "μεταβιβάζω",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "επιτυχία",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "βαν",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "επεμβαίνω",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "αυτόγραφο",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "αξιοθρήνητος",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "βάλτος",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "γαντζώνομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "καζίνο",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "θεραπευτής",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "διάσταση",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "αυτοκινητόδρομος",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "περιφέρομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "ψυχοπαθής",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "επί ώρες",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "ελικόπτερο",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "φέρνω εδώ",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "έλεγχος",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "ξεκινώ",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "επιδόρπιο",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "έχω έτοιμο",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "αντέχω",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "ντύσιμο",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "εμβολίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "τζετ",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "λειτουργία",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "μπλιαχ",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "κατεβαίνω",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "ανεβαίνω",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "περίστροφο",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "εισπράττω",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "μοιράζω",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "ψυχικός",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "συμπαγής",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "εμφάνιση",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "ανέχομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "σαράβαλο",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "πάω στραβά",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "ευγνωμοσύνη",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "παίρνω πίσω",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "στιλέτο",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "τελικός",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "αστροναύτης",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "πόρος",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "λογική",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "κροταλίζω",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "ορίζω",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "ο καθένας",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "προκαλώ",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "πρώτης τάξεως",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "εγώ",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "απόδραση",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "Γιάνκης",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "πηγαίνω κάτι εκεί",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "τρέφω",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "εντοπίζω",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "περιέχω",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "τρελαίνομαι",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "επωφελούμαι",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "φυσώ",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "δυσοσμία",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "αναζήτηση",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "αντίτυπο",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "ερευνώ",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "αγιότητα",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "φωνάζω σε",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "αναπληρωτής",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "ψευδαίσθηση",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "χλιμιντρίζω",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "κοιμάμαι",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "κοιτάζω",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "άθλιος",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "ζαλισμένος",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "επανορθώνω",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "ιρλανδικός",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "ενοχλητικός",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "δυναμίτης",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "από κάτω",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "στροφή",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "κρατικός",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "σουίτα",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "βιαστικός",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "ιστότοπος",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "κοιτάζω",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "προνόμιο",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "σκόπευτρο",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "παθιασμένος",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "βεράντα",
+    "level": "B2"
+  },
+  {
+    "de": "infrage stellen",
+    "lv": "αμφισβητώ",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "στέκομαι εκεί",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "το σκάω",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "απόπειρα δολοφονίας",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "αποκαλύπτω",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "εμπιστεύομαι",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "τεντώνω",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "λεπτός",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "πρωτόγονος",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "εξαιρετικός",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "ραντάρ",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "ουσία",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "στρίβω κέρμα",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "σκισμένος",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "χαρτόκουτο",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "διάλειμμα",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "έρχομαι εδώ",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "με κανέναν τρόπο",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "συγκέντρωση",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "δείχνω",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "σουλτάνος",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "αγρότης",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "διώχνω",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "συνημμένο",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "τουρνουά",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "στενότητα",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "υπνάκος",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "σε αυτό",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "φασώνομαι",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "μπλοφάρω",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "από αυτό",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "εντοιχίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "επιτιθέμενος",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "αρχείο",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "προς το παρόν",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "πρωτάθλημα",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "κήρυγμα",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "γεννήτρια",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "περίπολος",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "αποκαλύπτω",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "μετάλλιο",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "κοριός",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "πόνι",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "απελευθερώνω",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "λόχος",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "ναυάγιο",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "ώθηση",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "εισβολή",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "πνευματικός",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "πανούκλα",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "ανακριτής",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "κερνάω",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "φτάνω",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "για χάρη",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "εμπλέκω",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "Άραβας",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "ομοφυλόφιλος",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "μαγεία",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "προϋπολογισμός",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "περνάω",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "επιτροπή",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "γύπας",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "αναγνωρίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "παρέλαση",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "βωμός",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "αλκοολικός",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "κούριερ",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "εκκενώνω",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "σοφέρ",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "ενάμισης",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "εξαιτίας της",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig machen",
+    "lv": "εντοπίζω",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "χριστιανικός",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "σύνθημα",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "σουηδικός",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "καχύποπτος",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "φρικάρω",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "ξεκαθαρίζω",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "λυπηρός",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "συμβαίνει",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "χημική ουσία",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "χτυπώ με αυτοκίνητο",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "φλυαρώ",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "γκρεμός",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "email",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "περνάω από οντισιόν",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "τζιπ",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "αιχμαλωτίζω",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "ώρα",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "εκνευρίζομαι",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "μύθος",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "γιγάντιος",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "πανομοιότυπος",
+    "level": "B2"
   }
 ];
 

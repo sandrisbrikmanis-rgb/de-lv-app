@@ -80759,6 +80759,2692 @@ const B1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abbiegen",
+    "lv": "kääntyä",
+    "level": "B1"
+  },
+  {
+    "de": "Abfalleimer",
+    "de_article": "der",
+    "de_plural": "die Abfalleimer",
+    "lv": "roskakori",
+    "level": "B1"
+  },
+  {
+    "de": "abheben",
+    "lv": "nostaa",
+    "level": "B1"
+  },
+  {
+    "de": "abmachen",
+    "lv": "sopia",
+    "level": "B1"
+  },
+  {
+    "de": "Abo",
+    "de_article": "das",
+    "de_plural": "die Abos",
+    "lv": "tilaus",
+    "level": "B1"
+  },
+  {
+    "de": "Abonnement",
+    "de_article": "das",
+    "de_plural": "die Abonnements",
+    "lv": "tilaus",
+    "level": "B1"
+  },
+  {
+    "de": "abonnieren",
+    "lv": "tilata",
+    "level": "B1"
+  },
+  {
+    "de": "absolut",
+    "lv": "ehdottomasti",
+    "level": "B1"
+  },
+  {
+    "de": "abwaschen",
+    "lv": "tiskata",
+    "level": "B1"
+  },
+  {
+    "de": "abwärts",
+    "lv": "alaspäin",
+    "level": "B1"
+  },
+  {
+    "de": "Akademie",
+    "de_article": "die",
+    "de_plural": "die Akademien",
+    "lv": "akatemia",
+    "level": "B1"
+  },
+  {
+    "de": "Akku",
+    "de_article": "der",
+    "de_plural": "die Akkus",
+    "lv": "akku",
+    "level": "B1"
+  },
+  {
+    "de": "Alltag",
+    "de_article": "der",
+    "de_plural": "die Alltage",
+    "lv": "arki",
+    "level": "B1"
+  },
+  {
+    "de": "Alphabet",
+    "de_article": "das",
+    "de_plural": "die Alphabete",
+    "lv": "aakkoset",
+    "level": "B1"
+  },
+  {
+    "de": "alternativ",
+    "lv": "vaihtoehtoinen",
+    "level": "B1"
+  },
+  {
+    "de": "Amt",
+    "de_article": "das",
+    "de_plural": "die Ämter",
+    "lv": "virasto",
+    "level": "B1"
+  },
+  {
+    "de": "Anbieter",
+    "de_article": "der",
+    "de_plural": "die Anbieter",
+    "lv": "palveluntarjoaja",
+    "level": "B1"
+  },
+  {
+    "de": "anerkennen",
+    "lv": "tunnustaa",
+    "level": "B1"
+  },
+  {
+    "de": "anhaben",
+    "lv": "olla yllä",
+    "level": "B1"
+  },
+  {
+    "de": "ankündigen",
+    "lv": "ilmoittaa",
+    "level": "B1"
+  },
+  {
+    "de": "Annonce",
+    "de_article": "die",
+    "de_plural": "die Annoncen",
+    "lv": "ilmoitus",
+    "level": "B1"
+  },
+  {
+    "de": "Anrufbeantworter",
+    "de_article": "der",
+    "de_plural": "die Anrufbeantworter",
+    "lv": "puhelinvastaaja",
+    "level": "B1"
+  },
+  {
+    "de": "anschaffen",
+    "lv": "hankkia",
+    "level": "B1"
+  },
+  {
+    "de": "anschließen",
+    "lv": "liittää",
+    "level": "B1"
+  },
+  {
+    "de": "anschnallen",
+    "lv": "kiinnittää turvavyö",
+    "level": "B1"
+  },
+  {
+    "de": "ansprechen",
+    "lv": "puhutella",
+    "level": "B1"
+  },
+  {
+    "de": "Anspruch",
+    "de_article": "der",
+    "de_plural": "die Ansprüche",
+    "lv": "oikeus",
+    "level": "B1"
+  },
+  {
+    "de": "Antwortbogen",
+    "de_article": "der",
+    "de_plural": "die Antwortbogen",
+    "lv": "vastauslomake",
+    "level": "B1"
+  },
+  {
+    "de": "Anwältin",
+    "de_article": "die",
+    "de_plural": "die Anwältinnen",
+    "lv": "asianajaja",
+    "level": "B1"
+  },
+  {
+    "de": "anzeigen",
+    "lv": "tehdä rikosilmoitus",
+    "level": "B1"
+  },
+  {
+    "de": "Arbeitsstelle",
+    "de_article": "die",
+    "de_plural": "die Arbeitsstellen",
+    "lv": "työpaikka",
+    "level": "B1"
+  },
+  {
+    "de": "Architekt",
+    "de_article": "der",
+    "de_plural": "die Architekten",
+    "lv": "arkkitehti",
+    "level": "B1"
+  },
+  {
+    "de": "aufschreiben",
+    "lv": "kirjoittaa muistiin",
+    "level": "B1"
+  },
+  {
+    "de": "aufwachen",
+    "lv": "herätä",
+    "level": "B1"
+  },
+  {
+    "de": "Ausdruck",
+    "de_article": "der",
+    "de_plural": "die Ausdrücke",
+    "lv": "ilmaus",
+    "level": "B1"
+  },
+  {
+    "de": "ausdrucken",
+    "lv": "tulostaa",
+    "level": "B1"
+  },
+  {
+    "de": "auseinander",
+    "lv": "erilleen",
+    "level": "B1"
+  },
+  {
+    "de": "Ausfahrt",
+    "de_article": "die",
+    "de_plural": "die Ausfahrten",
+    "lv": "liittymä",
+    "level": "B1"
+  },
+  {
+    "de": "ausfallen",
+    "lv": "peruuntua",
+    "level": "B1"
+  },
+  {
+    "de": "Ausgabe",
+    "de_article": "die",
+    "de_plural": "die Ausgaben",
+    "lv": "painos",
+    "level": "B1"
+  },
+  {
+    "de": "Aushilfe",
+    "de_article": "die",
+    "de_plural": "die Aushilfen",
+    "lv": "tilapäistyöntekijä",
+    "level": "B1"
+  },
+  {
+    "de": "ausländisch",
+    "lv": "ulkomainen",
+    "level": "B1"
+  },
+  {
+    "de": "Ausnahme",
+    "de_article": "die",
+    "de_plural": "die Ausnahmen",
+    "lv": "poikkeus",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichen",
+    "lv": "riittää",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichend",
+    "lv": "riittävä",
+    "level": "B1"
+  },
+  {
+    "de": "ausrichten",
+    "lv": "välittää",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließen",
+    "lv": "sulkea pois",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließlich",
+    "lv": "yksinomaan",
+    "level": "B1"
+  },
+  {
+    "de": "außen",
+    "lv": "ulkona",
+    "level": "B1"
+  },
+  {
+    "de": "Azubi",
+    "de_article": "der",
+    "de_plural": "die Azubis",
+    "lv": "oppisopimusopiskelija",
+    "level": "B1"
+  },
+  {
+    "de": "Badewanne",
+    "de_article": "die",
+    "de_plural": "die Badewannen",
+    "lv": "kylpyamme",
+    "level": "B1"
+  },
+  {
+    "de": "Bauernhof",
+    "de_article": "der",
+    "de_plural": "die Bauernhöfe",
+    "lv": "maatila",
+    "level": "B1"
+  },
+  {
+    "de": "beantragen",
+    "lv": "hakea",
+    "level": "B1"
+  },
+  {
+    "de": "Bedienungsanleitung",
+    "de_article": "die",
+    "de_plural": "die Bedienungsanleitungen",
+    "lv": "käyttöohje",
+    "level": "B1"
+  },
+  {
+    "de": "befriedigend",
+    "lv": "tyydyttävä",
+    "level": "B1"
+  },
+  {
+    "de": "begeistert",
+    "lv": "innostunut",
+    "level": "B1"
+  },
+  {
+    "de": "begrenzt",
+    "lv": "rajoitettu",
+    "level": "B1"
+  },
+  {
+    "de": "Begründung",
+    "de_article": "die",
+    "de_plural": "die Begründungen",
+    "lv": "perustelu",
+    "level": "B1"
+  },
+  {
+    "de": "Beleg",
+    "de_article": "der",
+    "de_plural": "die Belege",
+    "lv": "kuitti",
+    "level": "B1"
+  },
+  {
+    "de": "beruflich",
+    "lv": "ammatillinen",
+    "level": "B1"
+  },
+  {
+    "de": "Berufsschule",
+    "de_article": "die",
+    "de_plural": "die Berufsschulen",
+    "lv": "ammattikoulu",
+    "level": "B1"
+  },
+  {
+    "de": "Besprechung",
+    "de_article": "die",
+    "de_plural": "die Besprechungen",
+    "lv": "palaveri",
+    "level": "B1"
+  },
+  {
+    "de": "Bestätigung",
+    "de_article": "die",
+    "de_plural": "die Bestätigungen",
+    "lv": "vahvistus",
+    "level": "B1"
+  },
+  {
+    "de": "betreuen",
+    "lv": "huolehtia",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuer",
+    "de_article": "der",
+    "de_plural": "die Betreuer",
+    "lv": "ohjaaja",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuung",
+    "de_article": "die",
+    "de_plural": "die Betreuungen",
+    "lv": "hoito",
+    "level": "B1"
+  },
+  {
+    "de": "Betriebsrätin",
+    "de_article": "die",
+    "de_plural": "die Betriebsrätinnen",
+    "lv": "yritysneuvoston jäsen",
+    "level": "B1"
+  },
+  {
+    "de": "betrunken",
+    "lv": "humalassa",
+    "level": "B1"
+  },
+  {
+    "de": "Bikini",
+    "de_article": "der",
+    "de_plural": "die Bikinis",
+    "lv": "bikinit",
+    "level": "B1"
+  },
+  {
+    "de": "Biologie",
+    "de_article": "die",
+    "lv": "biologia",
+    "level": "B1"
+  },
+  {
+    "de": "bloggen",
+    "lv": "bloggata",
+    "level": "B1"
+  },
+  {
+    "de": "Broschüre",
+    "de_article": "die",
+    "de_plural": "die Broschüren",
+    "lv": "esite",
+    "level": "B1"
+  },
+  {
+    "de": "Buffet",
+    "de_article": "das",
+    "de_plural": "die Buffets",
+    "lv": "noutopöytä",
+    "level": "B1"
+  },
+  {
+    "de": "Bundeskanzler",
+    "de_article": "der",
+    "de_plural": "die Bundeskanzler",
+    "lv": "liittokansleri",
+    "level": "B1"
+  },
+  {
+    "de": "Bundespräsident",
+    "de_article": "der",
+    "de_plural": "die Bundespräsidenten",
+    "lv": "liittopresidentti",
+    "level": "B1"
+  },
+  {
+    "de": "Bundesrat",
+    "de_article": "der",
+    "de_plural": "die Bundesräte",
+    "lv": "liittoneuvosto",
+    "level": "B1"
+  },
+  {
+    "de": "Bundestag",
+    "de_article": "der",
+    "de_plural": "die Bundestage",
+    "lv": "liittopäivät",
+    "level": "B1"
+  },
+  {
+    "de": "Bürgermeister",
+    "de_article": "der",
+    "de_plural": "die Bürgermeister",
+    "lv": "pormestari",
+    "level": "B1"
+  },
+  {
+    "de": "chic",
+    "lv": "tyylikäs",
+    "level": "B1"
+  },
+  {
+    "de": "City",
+    "de_article": "die",
+    "de_plural": "die Citys",
+    "lv": "keskusta",
+    "level": "B1"
+  },
+  {
+    "de": "Cola",
+    "de_article": "das",
+    "de_plural": "die Colas",
+    "lv": "kola",
+    "level": "B1"
+  },
+  {
+    "de": "cool",
+    "lv": "siisti",
+    "level": "B1"
+  },
+  {
+    "de": "Couch",
+    "de_article": "die",
+    "de_plural": "die Couchs",
+    "lv": "sohva",
+    "level": "B1"
+  },
+  {
+    "de": "Daten",
+    "de_article": "die",
+    "lv": "tiedot",
+    "level": "B1"
+  },
+  {
+    "de": "dauernd",
+    "lv": "jatkuvasti",
+    "level": "B1"
+  },
+  {
+    "de": "dekorieren",
+    "lv": "koristella",
+    "level": "B1"
+  },
+  {
+    "de": "Dessert",
+    "de_article": "das",
+    "de_plural": "die Desserts",
+    "lv": "jälkiruoka",
+    "level": "B1"
+  },
+  {
+    "de": "digital",
+    "lv": "digitaalinen",
+    "level": "B1"
+  },
+  {
+    "de": "Diskothek",
+    "de_article": "die",
+    "de_plural": "die Diskotheken",
+    "lv": "diskoteekki",
+    "level": "B1"
+  },
+  {
+    "de": "Distanz",
+    "de_article": "die",
+    "de_plural": "die Distanzen",
+    "lv": "etäisyys",
+    "level": "B1"
+  },
+  {
+    "de": "DVD",
+    "de_article": "die",
+    "de_plural": "die DVDs",
+    "lv": "DVD",
+    "level": "B1"
+  },
+  {
+    "de": "Einbrecher",
+    "de_article": "der",
+    "de_plural": "die Einbrecher",
+    "lv": "murtovaras",
+    "level": "B1"
+  },
+  {
+    "de": "Einbruch",
+    "de_article": "der",
+    "de_plural": "die Einbrüche",
+    "lv": "murto",
+    "level": "B1"
+  },
+  {
+    "de": "Einfall",
+    "de_article": "der",
+    "de_plural": "die Einfälle",
+    "lv": "idea",
+    "level": "B1"
+  },
+  {
+    "de": "einschließlich",
+    "lv": "mukaan lukien",
+    "level": "B1"
+  },
+  {
+    "de": "einzahlen",
+    "lv": "tallettaa",
+    "level": "B1"
+  },
+  {
+    "de": "Einzahlung",
+    "de_article": "die",
+    "de_plural": "die Einzahlungen",
+    "lv": "talletus",
+    "level": "B1"
+  },
+  {
+    "de": "Elefant",
+    "de_article": "der",
+    "de_plural": "die Elefanten",
+    "lv": "norsu",
+    "level": "B1"
+  },
+  {
+    "de": "Entlassung",
+    "de_article": "die",
+    "de_plural": "die Entlassungen",
+    "lv": "irtisanominen",
+    "level": "B1"
+  },
+  {
+    "de": "Entscheidung",
+    "de_article": "die",
+    "de_plural": "die Entscheidungen",
+    "lv": "päätös",
+    "level": "B1"
+  },
+  {
+    "de": "entsorgen",
+    "lv": "hävittää",
+    "level": "B1"
+  },
+  {
+    "de": "Enttäuschung",
+    "de_article": "die",
+    "de_plural": "die Enttäuschungen",
+    "lv": "pettymys",
+    "level": "B1"
+  },
+  {
+    "de": "Erholung",
+    "de_article": "die",
+    "lv": "lepo",
+    "level": "B1"
+  },
+  {
+    "de": "Erhöhung",
+    "de_article": "die",
+    "de_plural": "die Erhöhungen",
+    "lv": "korotus",
+    "level": "B1"
+  },
+  {
+    "de": "erkältet",
+    "lv": "vilustunut",
+    "level": "B1"
+  },
+  {
+    "de": "Erlebnis",
+    "de_article": "das",
+    "de_plural": "die Erlebnisse",
+    "lv": "elämys",
+    "level": "B1"
+  },
+  {
+    "de": "ernsthaft",
+    "lv": "vakava",
+    "level": "B1"
+  },
+  {
+    "de": "Fachfrau",
+    "de_article": "die",
+    "de_plural": "die Fachfrauen",
+    "lv": "asiantuntija",
+    "level": "B1"
+  },
+  {
+    "de": "Fachmann",
+    "de_article": "der",
+    "de_plural": "die Fachleute",
+    "lv": "asiantuntija",
+    "level": "B1"
+  },
+  {
+    "de": "fair",
+    "lv": "reilu",
+    "level": "B1"
+  },
+  {
+    "de": "Faktor",
+    "de_article": "der",
+    "de_plural": "die Faktoren",
+    "lv": "tekijä",
+    "level": "B1"
+  },
+  {
+    "de": "Fantasie",
+    "de_article": "die",
+    "de_plural": "die Fantasien",
+    "lv": "mielikuvitus",
+    "level": "B1"
+  },
+  {
+    "de": "farbig",
+    "lv": "värikäs",
+    "level": "B1"
+  },
+  {
+    "de": "feststehen",
+    "lv": "olla varmaa",
+    "level": "B1"
+  },
+  {
+    "de": "feucht",
+    "lv": "kostea",
+    "level": "B1"
+  },
+  {
+    "de": "Feuerwehr",
+    "de_article": "die",
+    "de_plural": "die Feuerwehren",
+    "lv": "palokunta",
+    "level": "B1"
+  },
+  {
+    "de": "finanziell",
+    "lv": "taloudellinen",
+    "level": "B1"
+  },
+  {
+    "de": "Fitness",
+    "de_article": "die",
+    "lv": "kuntoilu",
+    "level": "B1"
+  },
+  {
+    "de": "flexibel",
+    "lv": "joustava",
+    "level": "B1"
+  },
+  {
+    "de": "Forderung",
+    "de_article": "die",
+    "de_plural": "die Forderungen",
+    "lv": "vaatimus",
+    "level": "B1"
+  },
+  {
+    "de": "Forschung",
+    "de_article": "die",
+    "de_plural": "die Forschungen",
+    "lv": "tutkimus",
+    "level": "B1"
+  },
+  {
+    "de": "Fortbildung",
+    "de_article": "die",
+    "de_plural": "die Fortbildungen",
+    "lv": "täydennyskoulutus",
+    "level": "B1"
+  },
+  {
+    "de": "Fortsetzung",
+    "de_article": "die",
+    "de_plural": "die Fortsetzungen",
+    "lv": "jatko",
+    "level": "B1"
+  },
+  {
+    "de": "Forum",
+    "de_article": "das",
+    "de_plural": "die Foren",
+    "lv": "foorumi",
+    "level": "B1"
+  },
+  {
+    "de": "Friede",
+    "de_article": "der",
+    "de_plural": "die Frieden",
+    "lv": "rauha",
+    "level": "B1"
+  },
+  {
+    "de": "Fußgängerzone",
+    "de_article": "die",
+    "de_plural": "die Fußgängerzonen",
+    "lv": "kävelykatu",
+    "level": "B1"
+  },
+  {
+    "de": "fällig",
+    "lv": "erääntynyt",
+    "level": "B1"
+  },
+  {
+    "de": "Förderung",
+    "de_article": "die",
+    "de_plural": "die Förderungen",
+    "lv": "tuki",
+    "level": "B1"
+  },
+  {
+    "de": "garantieren",
+    "lv": "taata",
+    "level": "B1"
+  },
+  {
+    "de": "Gehsteig",
+    "de_article": "der",
+    "de_plural": "die Gehsteige",
+    "lv": "jalkakäytävä",
+    "level": "B1"
+  },
+  {
+    "de": "Geldautomat",
+    "de_article": "der",
+    "de_plural": "die Geldautomaten",
+    "lv": "pankkiautomaatti",
+    "level": "B1"
+  },
+  {
+    "de": "genauso",
+    "lv": "yhtä lailla",
+    "level": "B1"
+  },
+  {
+    "de": "genehmigen",
+    "lv": "hyväksyä",
+    "level": "B1"
+  },
+  {
+    "de": "geschieden",
+    "lv": "eronnut",
+    "level": "B1"
+  },
+  {
+    "de": "gewöhnt",
+    "lv": "tottunut",
+    "level": "B1"
+  },
+  {
+    "de": "Girokonto",
+    "de_article": "das",
+    "de_plural": "die Girokonten",
+    "lv": "käyttötili",
+    "level": "B1"
+  },
+  {
+    "de": "Gitarre",
+    "de_article": "die",
+    "de_plural": "die Gitarren",
+    "lv": "kitara",
+    "level": "B1"
+  },
+  {
+    "de": "gleichfalls",
+    "lv": "samoin",
+    "level": "B1"
+  },
+  {
+    "de": "Golf",
+    "de_article": "das",
+    "lv": "golf",
+    "level": "B1"
+  },
+  {
+    "de": "Golfspiel",
+    "de_article": "das",
+    "de_plural": "die Golfspiele",
+    "lv": "golfpeli",
+    "level": "B1"
+  },
+  {
+    "de": "googeln",
+    "lv": "googlata",
+    "level": "B1"
+  },
+  {
+    "de": "Grafik",
+    "de_article": "die",
+    "de_plural": "die Grafiken",
+    "lv": "grafiikka",
+    "level": "B1"
+  },
+  {
+    "de": "gucken",
+    "lv": "katsoa",
+    "level": "B1"
+  },
+  {
+    "de": "Halbpension",
+    "de_article": "die",
+    "lv": "puolihoito",
+    "level": "B1"
+  },
+  {
+    "de": "Hausmeister",
+    "de_article": "der",
+    "de_plural": "die Hausmeister",
+    "lv": "talonmies",
+    "level": "B1"
+  },
+  {
+    "de": "Haustier",
+    "de_article": "das",
+    "de_plural": "die Haustiere",
+    "lv": "lemmikki",
+    "level": "B1"
+  },
+  {
+    "de": "Hersteller",
+    "de_article": "der",
+    "de_plural": "die Hersteller",
+    "lv": "valmistaja",
+    "level": "B1"
+  },
+  {
+    "de": "Hilfsmittel",
+    "de_article": "das",
+    "de_plural": "die Hilfsmittel",
+    "lv": "apuväline",
+    "level": "B1"
+  },
+  {
+    "de": "hinterher",
+    "lv": "jälkeenpäin",
+    "level": "B1"
+  },
+  {
+    "de": "hinweisen",
+    "lv": "huomauttaa",
+    "level": "B1"
+  },
+  {
+    "de": "hochladen",
+    "lv": "ladata verkkoon",
+    "level": "B1"
+  },
+  {
+    "de": "hupen",
+    "lv": "tööttää",
+    "level": "B1"
+  },
+  {
+    "de": "Hühnchen",
+    "de_article": "das",
+    "de_plural": "die Hühnchen",
+    "lv": "kananpoika",
+    "level": "B1"
+  },
+  {
+    "de": "Infektion",
+    "de_article": "die",
+    "de_plural": "die Infektionen",
+    "lv": "infektio",
+    "level": "B1"
+  },
+  {
+    "de": "Ingenieur",
+    "de_article": "der",
+    "de_plural": "die Ingenieure",
+    "lv": "insinööri",
+    "level": "B1"
+  },
+  {
+    "de": "inklusive",
+    "lv": "sisältäen",
+    "level": "B1"
+  },
+  {
+    "de": "installieren",
+    "lv": "asentaa",
+    "level": "B1"
+  },
+  {
+    "de": "Integration",
+    "de_article": "die",
+    "de_plural": "die Integrationen",
+    "lv": "kotoutuminen",
+    "level": "B1"
+  },
+  {
+    "de": "Intensivkurs",
+    "de_article": "der",
+    "de_plural": "die Intensivkurse",
+    "lv": "tehokurssi",
+    "level": "B1"
+  },
+  {
+    "de": "interkulturell",
+    "lv": "kulttuurienvälinen",
+    "level": "B1"
+  },
+  {
+    "de": "irgendwann",
+    "lv": "joskus",
+    "level": "B1"
+  },
+  {
+    "de": "Jahrtausend",
+    "de_article": "das",
+    "de_plural": "die Jahrtausende",
+    "lv": "vuosituhat",
+    "level": "B1"
+  },
+  {
+    "de": "jederzeit",
+    "lv": "milloin tahansa",
+    "level": "B1"
+  },
+  {
+    "de": "jeweils",
+    "lv": "kulloinkin",
+    "level": "B1"
+  },
+  {
+    "de": "Jugendherberge",
+    "de_article": "die",
+    "de_plural": "die Jugendherbergen",
+    "lv": "retkeilymaja",
+    "level": "B1"
+  },
+  {
+    "de": "kaputtmachen",
+    "lv": "rikkoa",
+    "level": "B1"
+  },
+  {
+    "de": "Kennzeichen",
+    "de_article": "das",
+    "de_plural": "die Kennzeichen",
+    "lv": "rekisterikilpi",
+    "level": "B1"
+  },
+  {
+    "de": "Killer",
+    "de_article": "der",
+    "de_plural": "die Killer",
+    "lv": "tappaja",
+    "level": "B1"
+  },
+  {
+    "de": "Kindertagesstätte",
+    "de_article": "die",
+    "de_plural": "die Kindertagesstätten",
+    "lv": "päiväkoti",
+    "level": "B1"
+  },
+  {
+    "de": "Klassenarbeit",
+    "de_article": "die",
+    "de_plural": "die Klassenarbeiten",
+    "lv": "koe",
+    "level": "B1"
+  },
+  {
+    "de": "Klick",
+    "de_article": "der",
+    "de_plural": "die Klicks",
+    "lv": "klikkaus",
+    "level": "B1"
+  },
+  {
+    "de": "Kloß",
+    "de_article": "der",
+    "de_plural": "die Klöße",
+    "lv": "myky",
+    "level": "B1"
+  },
+  {
+    "de": "Kneipe",
+    "de_article": "die",
+    "de_plural": "die Kneipen",
+    "lv": "kapakka",
+    "level": "B1"
+  },
+  {
+    "de": "Knödel",
+    "de_article": "der",
+    "de_plural": "die Knödel",
+    "lv": "myky",
+    "level": "B1"
+  },
+  {
+    "de": "Kommunikation",
+    "de_article": "die",
+    "de_plural": "die Kommunikationen",
+    "lv": "viestintä",
+    "level": "B1"
+  },
+  {
+    "de": "Konkurrenz",
+    "de_article": "die",
+    "de_plural": "die Konkurrenzen",
+    "lv": "kilpailu",
+    "level": "B1"
+  },
+  {
+    "de": "konservativ",
+    "lv": "konservatiivinen",
+    "level": "B1"
+  },
+  {
+    "de": "konsumieren",
+    "lv": "kuluttaa",
+    "level": "B1"
+  },
+  {
+    "de": "Kontinent",
+    "de_article": "der",
+    "de_plural": "die Kontinente",
+    "lv": "maanosa",
+    "level": "B1"
+  },
+  {
+    "de": "kopieren",
+    "lv": "kopioida",
+    "level": "B1"
+  },
+  {
+    "de": "Kopierer",
+    "de_article": "der",
+    "de_plural": "die Kopierer",
+    "lv": "kopiokone",
+    "level": "B1"
+  },
+  {
+    "de": "korrigieren",
+    "lv": "korjata",
+    "level": "B1"
+  },
+  {
+    "de": "Kraftfahrzeug",
+    "de_article": "das",
+    "de_plural": "die Kraftfahrzeuge",
+    "lv": "moottoriajoneuvo",
+    "level": "B1"
+  },
+  {
+    "de": "Kranke",
+    "de_article": "der",
+    "de_plural": "die Kranken",
+    "lv": "sairas",
+    "level": "B1"
+  },
+  {
+    "de": "Krankenwagen",
+    "de_article": "der",
+    "de_plural": "die Krankenwagen",
+    "lv": "ambulanssi",
+    "level": "B1"
+  },
+  {
+    "de": "kritisch",
+    "lv": "kriittinen",
+    "level": "B1"
+  },
+  {
+    "de": "Kunststoff",
+    "de_article": "der",
+    "de_plural": "die Kunststoffe",
+    "lv": "muovi",
+    "level": "B1"
+  },
+  {
+    "de": "Kursleiter",
+    "de_article": "der",
+    "de_plural": "die Kursleiter",
+    "lv": "kurssinvetäjä",
+    "level": "B1"
+  },
+  {
+    "de": "Laster",
+    "de_article": "der",
+    "de_plural": "die Laster",
+    "lv": "kuorma-auto",
+    "level": "B1"
+  },
+  {
+    "de": "Lehrstelle",
+    "de_article": "die",
+    "de_plural": "die Lehrstellen",
+    "lv": "oppisopimuspaikka",
+    "level": "B1"
+  },
+  {
+    "de": "Lerner",
+    "de_article": "der",
+    "de_plural": "die Lerner",
+    "lv": "oppija",
+    "level": "B1"
+  },
+  {
+    "de": "Lexikon",
+    "de_article": "das",
+    "de_plural": "die Lexika",
+    "lv": "tietosanakirja",
+    "level": "B1"
+  },
+  {
+    "de": "Lift",
+    "de_article": "der",
+    "de_plural": "die Lifte",
+    "lv": "hissi",
+    "level": "B1"
+  },
+  {
+    "de": "lila",
+    "lv": "violetti",
+    "level": "B1"
+  },
+  {
+    "de": "live",
+    "lv": "suorana",
+    "level": "B1"
+  },
+  {
+    "de": "Mahnung",
+    "de_article": "die",
+    "de_plural": "die Mahnungen",
+    "lv": "maksumuistutus",
+    "level": "B1"
+  },
+  {
+    "de": "mailen",
+    "lv": "lähettää sähköpostia",
+    "level": "B1"
+  },
+  {
+    "de": "Manager",
+    "de_article": "der",
+    "de_plural": "die Manager",
+    "lv": "johtaja",
+    "level": "B1"
+  },
+  {
+    "de": "Mathe",
+    "de_article": "die",
+    "lv": "matikka",
+    "level": "B1"
+  },
+  {
+    "de": "maximal",
+    "lv": "enintään",
+    "level": "B1"
+  },
+  {
+    "de": "Medien",
+    "de_article": "die",
+    "lv": "media",
+    "level": "B1"
+  },
+  {
+    "de": "Methode",
+    "de_article": "die",
+    "de_plural": "die Methoden",
+    "lv": "menetelmä",
+    "level": "B1"
+  },
+  {
+    "de": "Metropole",
+    "de_article": "die",
+    "de_plural": "die Metropolen",
+    "lv": "suurkaupunki",
+    "level": "B1"
+  },
+  {
+    "de": "Metzger",
+    "de_article": "der",
+    "de_plural": "die Metzger",
+    "lv": "lihakauppias",
+    "level": "B1"
+  },
+  {
+    "de": "Mieter",
+    "de_article": "der",
+    "de_plural": "die Mieter",
+    "lv": "vuokralainen",
+    "level": "B1"
+  },
+  {
+    "de": "Migrant",
+    "de_article": "der",
+    "de_plural": "die Migranten",
+    "lv": "maahanmuuttaja",
+    "level": "B1"
+  },
+  {
+    "de": "Migration",
+    "de_article": "die",
+    "de_plural": "die Migrationen",
+    "lv": "muuttoliike",
+    "level": "B1"
+  },
+  {
+    "de": "Milliarde",
+    "de_article": "die",
+    "de_plural": "die Milliarden",
+    "lv": "miljardi",
+    "level": "B1"
+  },
+  {
+    "de": "Mineralwasser",
+    "de_article": "das",
+    "de_plural": "die Mineralwässer",
+    "lv": "kivennäisvesi",
+    "level": "B1"
+  },
+  {
+    "de": "minimal",
+    "lv": "vähäinen",
+    "level": "B1"
+  },
+  {
+    "de": "Minister",
+    "de_article": "der",
+    "de_plural": "die Minister",
+    "lv": "ministeri",
+    "level": "B1"
+  },
+  {
+    "de": "mittags",
+    "lv": "keskipäivällä",
+    "level": "B1"
+  },
+  {
+    "de": "Mittelschule",
+    "de_article": "die",
+    "de_plural": "die Mittelschulen",
+    "lv": "yläkoulu",
+    "level": "B1"
+  },
+  {
+    "de": "Mobilität",
+    "de_article": "die",
+    "lv": "liikkuvuus",
+    "level": "B1"
+  },
+  {
+    "de": "Mobiltelefon",
+    "de_article": "das",
+    "de_plural": "die Mobiltelefone",
+    "lv": "matkapuhelin",
+    "level": "B1"
+  },
+  {
+    "de": "Moderator",
+    "de_article": "der",
+    "de_plural": "die Moderatoren",
+    "lv": "juontaja",
+    "level": "B1"
+  },
+  {
+    "de": "Modul",
+    "de_article": "das",
+    "de_plural": "die Module",
+    "lv": "moduuli",
+    "level": "B1"
+  },
+  {
+    "de": "Mountainbike",
+    "de_article": "das",
+    "de_plural": "die Mountainbikes",
+    "lv": "maastopyörä",
+    "level": "B1"
+  },
+  {
+    "de": "Müllabfuhr",
+    "de_article": "die",
+    "de_plural": "die Müllabfuhren",
+    "lv": "jätehuolto",
+    "level": "B1"
+  },
+  {
+    "de": "Mülltonne",
+    "de_article": "die",
+    "de_plural": "die Mülltonnen",
+    "lv": "roskasäiliö",
+    "level": "B1"
+  },
+  {
+    "de": "Müsli",
+    "de_article": "das",
+    "de_plural": "die Müslis",
+    "lv": "mysli",
+    "level": "B1"
+  },
+  {
+    "de": "Nachhilfe",
+    "de_article": "die",
+    "de_plural": "die Nachhilfen",
+    "lv": "tukiopetus",
+    "level": "B1"
+  },
+  {
+    "de": "national",
+    "lv": "kansallinen",
+    "level": "B1"
+  },
+  {
+    "de": "Nationalfeiertag",
+    "de_article": "der",
+    "de_plural": "die Nationalfeiertage",
+    "lv": "kansallinen juhlapäivä",
+    "level": "B1"
+  },
+  {
+    "de": "Netzwerk",
+    "de_article": "das",
+    "de_plural": "die Netzwerke",
+    "lv": "verkosto",
+    "level": "B1"
+  },
+  {
+    "de": "neulich",
+    "lv": "äskettäin",
+    "level": "B1"
+  },
+  {
+    "de": "nirgendwo",
+    "lv": "ei missään",
+    "level": "B1"
+  },
+  {
+    "de": "normalerweise",
+    "lv": "tavallisesti",
+    "level": "B1"
+  },
+  {
+    "de": "Notruf",
+    "de_article": "der",
+    "de_plural": "die Notrufe",
+    "lv": "hätäpuhelu",
+    "level": "B1"
+  },
+  {
+    "de": "nützen",
+    "lv": "hyödyttää",
+    "level": "B1"
+  },
+  {
+    "de": "okay",
+    "lv": "okei",
+    "level": "B1"
+  },
+  {
+    "de": "operieren",
+    "lv": "leikata",
+    "level": "B1"
+  },
+  {
+    "de": "Ostsee",
+    "de_article": "die",
+    "lv": "Itämeri",
+    "level": "B1"
+  },
+  {
+    "de": "passiv",
+    "lv": "passiivinen",
+    "level": "B1"
+  },
+  {
+    "de": "pauschal",
+    "lv": "kokonaisuutena",
+    "level": "B1"
+  },
+  {
+    "de": "Personalien",
+    "de_article": "die",
+    "lv": "henkilötiedot",
+    "level": "B1"
+  },
+  {
+    "de": "Pfleger",
+    "de_article": "der",
+    "de_plural": "die Pfleger",
+    "lv": "hoitaja",
+    "level": "B1"
+  },
+  {
+    "de": "Pinguin",
+    "de_article": "der",
+    "de_plural": "die Pinguine",
+    "lv": "pingviini",
+    "level": "B1"
+  },
+  {
+    "de": "Planung",
+    "de_article": "die",
+    "de_plural": "die Planungen",
+    "lv": "suunnittelu",
+    "level": "B1"
+  },
+  {
+    "de": "Plastik",
+    "de_article": "das",
+    "lv": "muovi",
+    "level": "B1"
+  },
+  {
+    "de": "Plattform",
+    "de_article": "die",
+    "de_plural": "die Plattformen",
+    "lv": "alusta",
+    "level": "B1"
+  },
+  {
+    "de": "Praktikant",
+    "de_article": "der",
+    "de_plural": "die Praktikanten",
+    "lv": "harjoittelija",
+    "level": "B1"
+  },
+  {
+    "de": "Profi",
+    "de_article": "der",
+    "de_plural": "die Profis",
+    "lv": "ammattilainen",
+    "level": "B1"
+  },
+  {
+    "de": "Profisportler",
+    "de_article": "der",
+    "de_plural": "die Profisportler",
+    "lv": "ammattiurheilija",
+    "level": "B1"
+  },
+  {
+    "de": "prost",
+    "lv": "kippis",
+    "level": "B1"
+  },
+  {
+    "de": "Protest",
+    "de_article": "der",
+    "de_plural": "die Proteste",
+    "lv": "mielenosoitus",
+    "level": "B1"
+  },
+  {
+    "de": "Präsentation",
+    "de_article": "die",
+    "de_plural": "die Präsentationen",
+    "lv": "esitys",
+    "level": "B1"
+  },
+  {
+    "de": "präsentieren",
+    "lv": "esitellä",
+    "level": "B1"
+  },
+  {
+    "de": "Qualifikation",
+    "de_article": "die",
+    "de_plural": "die Qualifikationen",
+    "lv": "pätevyys",
+    "level": "B1"
+  },
+  {
+    "de": "Rabatt",
+    "de_article": "der",
+    "de_plural": "die Rabatte",
+    "lv": "alennus",
+    "level": "B1"
+  },
+  {
+    "de": "Radfahrer",
+    "de_article": "der",
+    "de_plural": "die Radfahrer",
+    "lv": "pyöräilijä",
+    "level": "B1"
+  },
+  {
+    "de": "rauf",
+    "lv": "ylös",
+    "level": "B1"
+  },
+  {
+    "de": "realistisch",
+    "lv": "realistinen",
+    "level": "B1"
+  },
+  {
+    "de": "Realität",
+    "de_article": "die",
+    "de_plural": "die Realitäten",
+    "lv": "todellisuus",
+    "level": "B1"
+  },
+  {
+    "de": "Recherche",
+    "de_article": "die",
+    "de_plural": "die Recherchen",
+    "lv": "selvitys",
+    "level": "B1"
+  },
+  {
+    "de": "Rechner",
+    "de_article": "der",
+    "de_plural": "die Rechner",
+    "lv": "tietokone",
+    "level": "B1"
+  },
+  {
+    "de": "rechtlich",
+    "lv": "oikeudellinen",
+    "level": "B1"
+  },
+  {
+    "de": "reduzieren",
+    "lv": "vähentää",
+    "level": "B1"
+  },
+  {
+    "de": "Reform",
+    "de_article": "die",
+    "de_plural": "die Reformen",
+    "lv": "uudistus",
+    "level": "B1"
+  },
+  {
+    "de": "regional",
+    "lv": "alueellinen",
+    "level": "B1"
+  },
+  {
+    "de": "Reklame",
+    "de_article": "die",
+    "de_plural": "die Reklamen",
+    "lv": "mainos",
+    "level": "B1"
+  },
+  {
+    "de": "Reportage",
+    "de_article": "die",
+    "de_plural": "die Reportagen",
+    "lv": "reportaasi",
+    "level": "B1"
+  },
+  {
+    "de": "Reservierung",
+    "de_article": "die",
+    "de_plural": "die Reservierungen",
+    "lv": "varaus",
+    "level": "B1"
+  },
+  {
+    "de": "Respekt",
+    "de_article": "der",
+    "lv": "kunnioitus",
+    "level": "B1"
+  },
+  {
+    "de": "Rufnummer",
+    "de_article": "die",
+    "de_plural": "die Rufnummern",
+    "lv": "puhelinnumero",
+    "level": "B1"
+  },
+  {
+    "de": "runterwerfen",
+    "lv": "heittää alas",
+    "level": "B1"
+  },
+  {
+    "de": "Rückmeldung",
+    "de_article": "die",
+    "de_plural": "die Rückmeldungen",
+    "lv": "palaute",
+    "level": "B1"
+  },
+  {
+    "de": "salzig",
+    "lv": "suolainen",
+    "level": "B1"
+  },
+  {
+    "de": "Sandwich",
+    "de_article": "das",
+    "de_plural": "die Sandwiches",
+    "lv": "voileipä",
+    "level": "B1"
+  },
+  {
+    "de": "Sauce",
+    "de_article": "die",
+    "de_plural": "die Saucen",
+    "lv": "kastike",
+    "level": "B1"
+  },
+  {
+    "de": "schick",
+    "lv": "tyylikäs",
+    "level": "B1"
+  },
+  {
+    "de": "schminken",
+    "lv": "meikata",
+    "level": "B1"
+  },
+  {
+    "de": "Schreck",
+    "de_article": "der",
+    "de_plural": "die Schrecke",
+    "lv": "säikähdys",
+    "level": "B1"
+  },
+  {
+    "de": "Schulden",
+    "de_article": "die",
+    "lv": "velat",
+    "level": "B1"
+  },
+  {
+    "de": "Schweiz",
+    "de_article": "die",
+    "lv": "Sveitsi",
+    "level": "B1"
+  },
+  {
+    "de": "selber",
+    "lv": "itse",
+    "level": "B1"
+  },
+  {
+    "de": "Show",
+    "de_article": "die",
+    "de_plural": "die Shows",
+    "lv": "show",
+    "level": "B1"
+  },
+  {
+    "de": "siezen",
+    "lv": "teititellä",
+    "level": "B1"
+  },
+  {
+    "de": "sinnvoll",
+    "lv": "järkevä",
+    "level": "B1"
+  },
+  {
+    "de": "Smartphone",
+    "de_article": "das",
+    "de_plural": "die Smartphones",
+    "lv": "älypuhelin",
+    "level": "B1"
+  },
+  {
+    "de": "Snack",
+    "de_article": "der",
+    "de_plural": "die Snacks",
+    "lv": "välipala",
+    "level": "B1"
+  },
+  {
+    "de": "sodass",
+    "lv": "niin että",
+    "level": "B1"
+  },
+  {
+    "de": "Software",
+    "de_article": "die",
+    "de_plural": "die Softwares",
+    "lv": "ohjelmisto",
+    "level": "B1"
+  },
+  {
+    "de": "Song",
+    "de_article": "der",
+    "de_plural": "die Songs",
+    "lv": "laulu",
+    "level": "B1"
+  },
+  {
+    "de": "Souvenir",
+    "de_article": "das",
+    "de_plural": "die Souvenirs",
+    "lv": "matkamuisto",
+    "level": "B1"
+  },
+  {
+    "de": "soviel",
+    "lv": "sikäli kuin",
+    "level": "B1"
+  },
+  {
+    "de": "Sozialarbeiter",
+    "de_article": "der",
+    "de_plural": "die Sozialarbeiter",
+    "lv": "sosiaalityöntekijä",
+    "level": "B1"
+  },
+  {
+    "de": "spazieren",
+    "lv": "kävellä",
+    "level": "B1"
+  },
+  {
+    "de": "speziell",
+    "lv": "erityinen",
+    "level": "B1"
+  },
+  {
+    "de": "Spot",
+    "de_article": "der",
+    "de_plural": "die Spots",
+    "lv": "mainos",
+    "level": "B1"
+  },
+  {
+    "de": "spätestens",
+    "lv": "viimeistään",
+    "level": "B1"
+  },
+  {
+    "de": "spüren",
+    "lv": "tuntea",
+    "level": "B1"
+  },
+  {
+    "de": "Statistik",
+    "de_article": "die",
+    "de_plural": "die Statistiken",
+    "lv": "tilasto",
+    "level": "B1"
+  },
+  {
+    "de": "statistisch",
+    "lv": "tilastollinen",
+    "level": "B1"
+  },
+  {
+    "de": "staubsaugen",
+    "lv": "imuroida",
+    "level": "B1"
+  },
+  {
+    "de": "Steak",
+    "de_article": "das",
+    "de_plural": "die Steaks",
+    "lv": "pihvi",
+    "level": "B1"
+  },
+  {
+    "de": "Steckdose",
+    "de_article": "die",
+    "de_plural": "die Steckdosen",
+    "lv": "pistorasia",
+    "level": "B1"
+  },
+  {
+    "de": "Steward",
+    "de_article": "der",
+    "de_plural": "die Stewards",
+    "lv": "stuertti",
+    "level": "B1"
+  },
+  {
+    "de": "stilistisch",
+    "lv": "tyylillinen",
+    "level": "B1"
+  },
+  {
+    "de": "strafbar",
+    "lv": "rangaistava",
+    "level": "B1"
+  },
+  {
+    "de": "Strafzettel",
+    "de_article": "der",
+    "de_plural": "die Strafzettel",
+    "lv": "sakkolappu",
+    "level": "B1"
+  },
+  {
+    "de": "Struktur",
+    "de_article": "die",
+    "de_plural": "die Strukturen",
+    "lv": "rakenne",
+    "level": "B1"
+  },
+  {
+    "de": "Studierende",
+    "de_article": "der",
+    "de_plural": "die Studierenden",
+    "lv": "opiskelija",
+    "level": "B1"
+  },
+  {
+    "de": "Studio",
+    "de_article": "das",
+    "de_plural": "die Studios",
+    "lv": "studio",
+    "level": "B1"
+  },
+  {
+    "de": "städtisch",
+    "lv": "kaupungin",
+    "level": "B1"
+  },
+  {
+    "de": "Suchtmittel",
+    "de_article": "das",
+    "de_plural": "die Suchtmittel",
+    "lv": "päihde",
+    "level": "B1"
+  },
+  {
+    "de": "Swimmingpool",
+    "de_article": "der",
+    "de_plural": "die Swimmingpools",
+    "lv": "uima-allas",
+    "level": "B1"
+  },
+  {
+    "de": "sämtliche",
+    "lv": "kaikki",
+    "level": "B1"
+  },
+  {
+    "de": "Tagesablauf",
+    "de_article": "der",
+    "de_plural": "die Tagesabläufe",
+    "lv": "päivärytmi",
+    "level": "B1"
+  },
+  {
+    "de": "tagsüber",
+    "lv": "päivisin",
+    "level": "B1"
+  },
+  {
+    "de": "tanken",
+    "lv": "tankata",
+    "level": "B1"
+  },
+  {
+    "de": "Taschentuch",
+    "de_article": "das",
+    "de_plural": "die Taschentücher",
+    "lv": "nenäliina",
+    "level": "B1"
+  },
+  {
+    "de": "Tastatur",
+    "de_article": "die",
+    "de_plural": "die Tastaturen",
+    "lv": "näppäimistö",
+    "level": "B1"
+  },
+  {
+    "de": "taub",
+    "lv": "kuuro",
+    "level": "B1"
+  },
+  {
+    "de": "Technologie",
+    "de_article": "die",
+    "de_plural": "die Technologien",
+    "lv": "teknologia",
+    "level": "B1"
+  },
+  {
+    "de": "Teilzeit",
+    "de_article": "die",
+    "de_plural": "die Teilzeiten",
+    "lv": "osa-aikatyö",
+    "level": "B1"
+  },
+  {
+    "de": "Tennis",
+    "de_article": "das",
+    "lv": "tennis",
+    "level": "B1"
+  },
+  {
+    "de": "Terminal",
+    "de_article": "der",
+    "de_plural": "die Terminals",
+    "lv": "terminaali",
+    "level": "B1"
+  },
+  {
+    "de": "Terrasse",
+    "de_article": "die",
+    "de_plural": "die Terrassen",
+    "lv": "terassi",
+    "level": "B1"
+  },
+  {
+    "de": "theoretisch",
+    "lv": "teoreettinen",
+    "level": "B1"
+  },
+  {
+    "de": "Theorie",
+    "de_article": "die",
+    "de_plural": "die Theorien",
+    "lv": "teoria",
+    "level": "B1"
+  },
+  {
+    "de": "Therapie",
+    "de_article": "die",
+    "de_plural": "die Therapien",
+    "lv": "terapia",
+    "level": "B1"
+  },
+  {
+    "de": "Tierpark",
+    "de_article": "der",
+    "de_plural": "die Tierparks",
+    "lv": "eläintarha",
+    "level": "B1"
+  },
+  {
+    "de": "tippen",
+    "lv": "näppäillä",
+    "level": "B1"
+  },
+  {
+    "de": "Tote",
+    "de_article": "der",
+    "de_plural": "die Toten",
+    "lv": "kuollut",
+    "level": "B1"
+  },
+  {
+    "de": "Tourismus",
+    "de_article": "der",
+    "lv": "matkailu",
+    "level": "B1"
+  },
+  {
+    "de": "Tradition",
+    "de_article": "die",
+    "de_plural": "die Traditionen",
+    "lv": "perinne",
+    "level": "B1"
+  },
+  {
+    "de": "traditionell",
+    "lv": "perinteinen",
+    "level": "B1"
+  },
+  {
+    "de": "Tram",
+    "de_article": "das",
+    "de_plural": "die Trams",
+    "lv": "raitiovaunu",
+    "level": "B1"
+  },
+  {
+    "de": "Transport",
+    "de_article": "der",
+    "de_plural": "die Transporte",
+    "lv": "kuljetus",
+    "level": "B1"
+  },
+  {
+    "de": "Trend",
+    "de_article": "der",
+    "de_plural": "die Trends",
+    "lv": "trendi",
+    "level": "B1"
+  },
+  {
+    "de": "Trennung",
+    "de_article": "die",
+    "de_plural": "die Trennungen",
+    "lv": "ero",
+    "level": "B1"
+  },
+  {
+    "de": "Trinkgeld",
+    "de_article": "das",
+    "de_plural": "die Trinkgelder",
+    "lv": "juomaraha",
+    "level": "B1"
+  },
+  {
+    "de": "twittern",
+    "lv": "twiitata",
+    "level": "B1"
+  },
+  {
+    "de": "Türkei",
+    "de_article": "die",
+    "lv": "Turkki",
+    "level": "B1"
+  },
+  {
+    "de": "türkisch",
+    "lv": "turkkilainen",
+    "level": "B1"
+  },
+  {
+    "de": "Ukraine",
+    "de_article": "die",
+    "lv": "Ukraina",
+    "level": "B1"
+  },
+  {
+    "de": "Ukrainer",
+    "de_article": "der",
+    "de_plural": "die Ukrainer",
+    "lv": "ukrainalainen",
+    "level": "B1"
+  },
+  {
+    "de": "ukrainisch",
+    "lv": "ukrainalainen",
+    "level": "B1"
+  },
+  {
+    "de": "Umfrage",
+    "de_article": "die",
+    "de_plural": "die Umfragen",
+    "lv": "kysely",
+    "level": "B1"
+  },
+  {
+    "de": "umso",
+    "lv": "sitä enemmän",
+    "level": "B1"
+  },
+  {
+    "de": "Umtausch",
+    "de_article": "der",
+    "de_plural": "die Umtausche",
+    "lv": "vaihto",
+    "level": "B1"
+  },
+  {
+    "de": "Umweltschutz",
+    "de_article": "der",
+    "lv": "ympäristönsuojelu",
+    "level": "B1"
+  },
+  {
+    "de": "ungewöhnlich",
+    "lv": "epätavallinen",
+    "level": "B1"
+  },
+  {
+    "de": "unheimlich",
+    "lv": "kammottava",
+    "level": "B1"
+  },
+  {
+    "de": "Uniform",
+    "de_article": "die",
+    "de_plural": "die Uniformen",
+    "lv": "univormu",
+    "level": "B1"
+  },
+  {
+    "de": "Unterhaltung",
+    "de_article": "die",
+    "de_plural": "die Unterhaltungen",
+    "lv": "keskustelu",
+    "level": "B1"
+  },
+  {
+    "de": "Unterlagen",
+    "de_article": "die",
+    "lv": "asiakirjat",
+    "level": "B1"
+  },
+  {
+    "de": "Unternehmer",
+    "de_article": "der",
+    "de_plural": "die Unternehmer",
+    "lv": "yrittäjä",
+    "level": "B1"
+  },
+  {
+    "de": "unterschiedlich",
+    "lv": "erilainen",
+    "level": "B1"
+  },
+  {
+    "de": "Unterstützung",
+    "de_article": "die",
+    "de_plural": "die Unterstützungen",
+    "lv": "tuki",
+    "level": "B1"
+  },
+  {
+    "de": "Verabredung",
+    "de_article": "die",
+    "de_plural": "die Verabredungen",
+    "lv": "tapaaminen",
+    "level": "B1"
+  },
+  {
+    "de": "Veranstaltung",
+    "de_article": "die",
+    "de_plural": "die Veranstaltungen",
+    "lv": "tapahtuma",
+    "level": "B1"
+  },
+  {
+    "de": "Verbrecher",
+    "de_article": "der",
+    "de_plural": "die Verbrecher",
+    "lv": "rikollinen",
+    "level": "B1"
+  },
+  {
+    "de": "vergnügt",
+    "lv": "iloinen",
+    "level": "B1"
+  },
+  {
+    "de": "Verkehrszeichen",
+    "de_article": "das",
+    "de_plural": "die Verkehrszeichen",
+    "lv": "liikennemerkki",
+    "level": "B1"
+  },
+  {
+    "de": "verliebt",
+    "lv": "rakastunut",
+    "level": "B1"
+  },
+  {
+    "de": "Verlierer",
+    "de_article": "der",
+    "de_plural": "die Verlierer",
+    "lv": "häviäjä",
+    "level": "B1"
+  },
+  {
+    "de": "Vermietung",
+    "de_article": "die",
+    "de_plural": "die Vermietungen",
+    "lv": "vuokraus",
+    "level": "B1"
+  },
+  {
+    "de": "vermissen",
+    "lv": "kaivata",
+    "level": "B1"
+  },
+  {
+    "de": "Vermittlung",
+    "de_article": "die",
+    "de_plural": "die Vermittlungen",
+    "lv": "välitys",
+    "level": "B1"
+  },
+  {
+    "de": "verpflegen",
+    "lv": "ruokkia",
+    "level": "B1"
+  },
+  {
+    "de": "verschmutzen",
+    "lv": "saastuttaa",
+    "level": "B1"
+  },
+  {
+    "de": "Versichertenkarte",
+    "de_article": "die",
+    "de_plural": "die Versichertenkarten",
+    "lv": "sairausvakuutuskortti",
+    "level": "B1"
+  },
+  {
+    "de": "Verständnis",
+    "de_article": "das",
+    "de_plural": "die Verständnisse",
+    "lv": "ymmärrys",
+    "level": "B1"
+  },
+  {
+    "de": "viertens",
+    "lv": "neljänneksi",
+    "level": "B1"
+  },
+  {
+    "de": "violett",
+    "lv": "violetti",
+    "level": "B1"
+  },
+  {
+    "de": "virtuell",
+    "lv": "virtuaalinen",
+    "level": "B1"
+  },
+  {
+    "de": "Vollzeit",
+    "de_article": "die",
+    "lv": "kokoaikatyö",
+    "level": "B1"
+  },
+  {
+    "de": "voneinander",
+    "lv": "toisistaan",
+    "level": "B1"
+  },
+  {
+    "de": "voraussichtlich",
+    "lv": "todennäköisesti",
+    "level": "B1"
+  },
+  {
+    "de": "vorhaben",
+    "lv": "aikoa",
+    "level": "B1"
+  },
+  {
+    "de": "vorhin",
+    "lv": "äsken",
+    "level": "B1"
+  },
+  {
+    "de": "vormittags",
+    "lv": "aamupäivällä",
+    "level": "B1"
+  },
+  {
+    "de": "vorne",
+    "lv": "edessä",
+    "level": "B1"
+  },
+  {
+    "de": "waagerecht",
+    "lv": "vaakasuora",
+    "level": "B1"
+  },
+  {
+    "de": "wahnsinnig",
+    "lv": "hullu",
+    "level": "B1"
+  },
+  {
+    "de": "Wanderung",
+    "de_article": "die",
+    "de_plural": "die Wanderungen",
+    "lv": "vaellus",
+    "level": "B1"
+  },
+  {
+    "de": "Waschmittel",
+    "de_article": "das",
+    "de_plural": "die Waschmittel",
+    "lv": "pesuaine",
+    "level": "B1"
+  },
+  {
+    "de": "wiederholt",
+    "lv": "toistuvasti",
+    "level": "B1"
+  },
+  {
+    "de": "Wiederholung",
+    "de_article": "die",
+    "de_plural": "die Wiederholungen",
+    "lv": "toisto",
+    "level": "B1"
+  },
+  {
+    "de": "wirken",
+    "lv": "vaikuttaa",
+    "level": "B1"
+  },
+  {
+    "de": "Wirkung",
+    "de_article": "die",
+    "de_plural": "die Wirkungen",
+    "lv": "vaikutus",
+    "level": "B1"
+  },
+  {
+    "de": "Wirt",
+    "de_article": "der",
+    "de_plural": "die Wirte",
+    "lv": "kapakoitsija",
+    "level": "B1"
+  },
+  {
+    "de": "Wirtschaft",
+    "de_article": "die",
+    "de_plural": "die Wirtschaften",
+    "lv": "talous",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaft",
+    "de_article": "die",
+    "de_plural": "die Wissenschaften",
+    "lv": "tiede",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaftler",
+    "de_article": "der",
+    "de_plural": "die Wissenschaftler",
+    "lv": "tiedemies",
+    "level": "B1"
+  },
+  {
+    "de": "wohl",
+    "lv": "luultavasti",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnort",
+    "de_article": "der",
+    "de_plural": "die Wohnorte",
+    "lv": "asuinpaikka",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnsitz",
+    "de_article": "der",
+    "de_plural": "die Wohnsitze",
+    "lv": "kotipaikka",
+    "level": "B1"
+  },
+  {
+    "de": "Wolle",
+    "de_article": "die",
+    "lv": "villa",
+    "level": "B1"
+  },
+  {
+    "de": "worum",
+    "lv": "mistä",
+    "level": "B1"
+  },
+  {
+    "de": "worüber",
+    "lv": "mistä",
+    "level": "B1"
+  },
+  {
+    "de": "Wunde",
+    "de_article": "die",
+    "de_plural": "die Wunden",
+    "lv": "haava",
+    "level": "B1"
+  },
+  {
+    "de": "Wunder",
+    "de_article": "das",
+    "de_plural": "die Wunder",
+    "lv": "ihme",
+    "level": "B1"
+  },
+  {
+    "de": "Wörterbuch",
+    "de_article": "das",
+    "de_plural": "die Wörterbücher",
+    "lv": "sanakirja",
+    "level": "B1"
+  },
+  {
+    "de": "wütend",
+    "lv": "raivoissaan",
+    "level": "B1"
+  },
+  {
+    "de": "zahlreich",
+    "lv": "lukuisa",
+    "level": "B1"
+  },
+  {
+    "de": "Zahlung",
+    "de_article": "die",
+    "de_plural": "die Zahlungen",
+    "lv": "maksu",
+    "level": "B1"
+  },
+  {
+    "de": "Zahnbürste",
+    "de_article": "die",
+    "de_plural": "die Zahnbürsten",
+    "lv": "hammasharja",
+    "level": "B1"
+  },
+  {
+    "de": "Zahncreme",
+    "de_article": "die",
+    "de_plural": "die Zahncremes",
+    "lv": "hammastahna",
+    "level": "B1"
+  },
+  {
+    "de": "Zange",
+    "de_article": "die",
+    "de_plural": "die Zangen",
+    "lv": "pihdit",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichen",
+    "de_article": "das",
+    "de_plural": "die Zeichen",
+    "lv": "merkki",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichnung",
+    "de_article": "die",
+    "de_plural": "die Zeichnungen",
+    "lv": "piirustus",
+    "level": "B1"
+  },
+  {
+    "de": "Zeile",
+    "de_article": "die",
+    "de_plural": "die Zeilen",
+    "lv": "rivi",
+    "level": "B1"
+  },
+  {
+    "de": "Zeitpunkt",
+    "de_article": "der",
+    "de_plural": "die Zeitpunkte",
+    "lv": "ajankohta",
+    "level": "B1"
+  },
+  {
+    "de": "zelten",
+    "lv": "telttailla",
+    "level": "B1"
+  },
+  {
+    "de": "zentral",
+    "lv": "keskeinen",
+    "level": "B1"
+  },
+  {
+    "de": "zerstören",
+    "lv": "tuhota",
+    "level": "B1"
+  },
+  {
+    "de": "Zertifikat",
+    "de_article": "das",
+    "de_plural": "die Zertifikate",
+    "lv": "todistus",
+    "level": "B1"
+  },
+  {
+    "de": "Zeuge",
+    "de_article": "der",
+    "de_plural": "die Zeugen",
+    "lv": "todistaja",
+    "level": "B1"
+  },
+  {
+    "de": "Zeugin",
+    "de_article": "die",
+    "de_plural": "die Zeuginnen",
+    "lv": "todistaja",
+    "level": "B1"
+  },
+  {
+    "de": "zugehen",
+    "lv": "tapahtua",
+    "level": "B1"
+  },
+  {
+    "de": "zugänglich",
+    "lv": "saavutettava",
+    "level": "B1"
+  },
+  {
+    "de": "zukünftig",
+    "lv": "tuleva",
+    "level": "B1"
+  },
+  {
+    "de": "zumindest",
+    "lv": "ainakin",
+    "level": "B1"
+  },
+  {
+    "de": "zuordnen",
+    "lv": "yhdistää",
+    "level": "B1"
+  },
+  {
+    "de": "zurechtkommen",
+    "lv": "pärjätä",
+    "level": "B1"
+  },
+  {
+    "de": "zusagen",
+    "lv": "suostua",
+    "level": "B1"
+  },
+  {
+    "de": "zuschauen",
+    "lv": "katsella",
+    "level": "B1"
+  },
+  {
+    "de": "Zustimmung",
+    "de_article": "die",
+    "de_plural": "die Zustimmungen",
+    "lv": "suostumus",
+    "level": "B1"
+  },
+  {
+    "de": "zuständig",
+    "lv": "vastuussa",
+    "level": "B1"
+  },
+  {
+    "de": "zusätzlich",
+    "lv": "ylimääräinen",
+    "level": "B1"
+  },
+  {
+    "de": "Zutaten",
+    "de_article": "die",
+    "lv": "ainekset",
+    "level": "B1"
+  },
+  {
+    "de": "Zweitsprache",
+    "de_article": "die",
+    "de_plural": "die Zweitsprachen",
+    "lv": "toinen kieli",
+    "level": "B1"
+  },
+  {
+    "de": "zählen",
+    "lv": "laskea",
+    "level": "B1"
+  },
+  {
+    "de": "ängstlich",
+    "lv": "pelokas",
+    "level": "B1"
+  },
+  {
+    "de": "öfter",
+    "lv": "useammin",
+    "level": "B1"
+  },
+  {
+    "de": "Übernachtung",
+    "de_article": "die",
+    "de_plural": "die Übernachtungen",
+    "lv": "yöpyminen",
+    "level": "B1"
+  },
+  {
+    "de": "überprüfen",
+    "lv": "tarkistaa",
+    "level": "B1"
+  },
+  {
+    "de": "Überraschung",
+    "de_article": "die",
+    "de_plural": "die Überraschungen",
+    "lv": "yllätys",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzer",
+    "de_article": "der",
+    "de_plural": "die Übersetzer",
+    "lv": "kääntäjä",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzung",
+    "de_article": "die",
+    "de_plural": "die Übersetzungen",
+    "lv": "käännös",
+    "level": "B1"
+  },
+  {
+    "de": "Überstunde",
+    "de_article": "die",
+    "de_plural": "die Überstunden",
+    "lv": "ylityötunti",
+    "level": "B1"
+  },
+  {
+    "de": "Überweisung",
+    "de_article": "die",
+    "de_plural": "die Überweisungen",
+    "lv": "tilisiirto",
+    "level": "B1"
+  },
+  {
+    "de": "Überzeugung",
+    "de_article": "die",
+    "de_plural": "die Überzeugungen",
+    "lv": "vakaumus",
+    "level": "B1"
   }
 ];
 

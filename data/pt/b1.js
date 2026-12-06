@@ -80758,6 +80758,2692 @@ const B1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abbiegen",
+    "lv": "virar",
+    "level": "B1"
+  },
+  {
+    "de": "Abfalleimer",
+    "de_article": "der",
+    "de_plural": "die Abfalleimer",
+    "lv": "caixote do lixo",
+    "level": "B1"
+  },
+  {
+    "de": "abheben",
+    "lv": "levantar",
+    "level": "B1"
+  },
+  {
+    "de": "abmachen",
+    "lv": "combinar",
+    "level": "B1"
+  },
+  {
+    "de": "Abo",
+    "de_article": "das",
+    "de_plural": "die Abos",
+    "lv": "assinatura",
+    "level": "B1"
+  },
+  {
+    "de": "Abonnement",
+    "de_article": "das",
+    "de_plural": "die Abonnements",
+    "lv": "assinatura",
+    "level": "B1"
+  },
+  {
+    "de": "abonnieren",
+    "lv": "assinar",
+    "level": "B1"
+  },
+  {
+    "de": "absolut",
+    "lv": "absolutamente",
+    "level": "B1"
+  },
+  {
+    "de": "abwaschen",
+    "lv": "lavar a loiça",
+    "level": "B1"
+  },
+  {
+    "de": "abwärts",
+    "lv": "para baixo",
+    "level": "B1"
+  },
+  {
+    "de": "Akademie",
+    "de_article": "die",
+    "de_plural": "die Akademien",
+    "lv": "academia",
+    "level": "B1"
+  },
+  {
+    "de": "Akku",
+    "de_article": "der",
+    "de_plural": "die Akkus",
+    "lv": "bateria",
+    "level": "B1"
+  },
+  {
+    "de": "Alltag",
+    "de_article": "der",
+    "de_plural": "die Alltage",
+    "lv": "quotidiano",
+    "level": "B1"
+  },
+  {
+    "de": "Alphabet",
+    "de_article": "das",
+    "de_plural": "die Alphabete",
+    "lv": "alfabeto",
+    "level": "B1"
+  },
+  {
+    "de": "alternativ",
+    "lv": "alternativo",
+    "level": "B1"
+  },
+  {
+    "de": "Amt",
+    "de_article": "das",
+    "de_plural": "die Ämter",
+    "lv": "repartição",
+    "level": "B1"
+  },
+  {
+    "de": "Anbieter",
+    "de_article": "der",
+    "de_plural": "die Anbieter",
+    "lv": "fornecedor",
+    "level": "B1"
+  },
+  {
+    "de": "anerkennen",
+    "lv": "reconhecer",
+    "level": "B1"
+  },
+  {
+    "de": "anhaben",
+    "lv": "vestir",
+    "level": "B1"
+  },
+  {
+    "de": "ankündigen",
+    "lv": "anunciar",
+    "level": "B1"
+  },
+  {
+    "de": "Annonce",
+    "de_article": "die",
+    "de_plural": "die Annoncen",
+    "lv": "anúncio",
+    "level": "B1"
+  },
+  {
+    "de": "Anrufbeantworter",
+    "de_article": "der",
+    "de_plural": "die Anrufbeantworter",
+    "lv": "atendedor de chamadas",
+    "level": "B1"
+  },
+  {
+    "de": "anschaffen",
+    "lv": "adquirir",
+    "level": "B1"
+  },
+  {
+    "de": "anschließen",
+    "lv": "ligar",
+    "level": "B1"
+  },
+  {
+    "de": "anschnallen",
+    "lv": "pôr o cinto",
+    "level": "B1"
+  },
+  {
+    "de": "ansprechen",
+    "lv": "abordar",
+    "level": "B1"
+  },
+  {
+    "de": "Anspruch",
+    "de_article": "der",
+    "de_plural": "die Ansprüche",
+    "lv": "direito",
+    "level": "B1"
+  },
+  {
+    "de": "Antwortbogen",
+    "de_article": "der",
+    "de_plural": "die Antwortbogen",
+    "lv": "folha de respostas",
+    "level": "B1"
+  },
+  {
+    "de": "Anwältin",
+    "de_article": "die",
+    "de_plural": "die Anwältinnen",
+    "lv": "advogada",
+    "level": "B1"
+  },
+  {
+    "de": "anzeigen",
+    "lv": "denunciar",
+    "level": "B1"
+  },
+  {
+    "de": "Arbeitsstelle",
+    "de_article": "die",
+    "de_plural": "die Arbeitsstellen",
+    "lv": "emprego",
+    "level": "B1"
+  },
+  {
+    "de": "Architekt",
+    "de_article": "der",
+    "de_plural": "die Architekten",
+    "lv": "arquiteto",
+    "level": "B1"
+  },
+  {
+    "de": "aufschreiben",
+    "lv": "anotar",
+    "level": "B1"
+  },
+  {
+    "de": "aufwachen",
+    "lv": "acordar",
+    "level": "B1"
+  },
+  {
+    "de": "Ausdruck",
+    "de_article": "der",
+    "de_plural": "die Ausdrücke",
+    "lv": "expressão",
+    "level": "B1"
+  },
+  {
+    "de": "ausdrucken",
+    "lv": "imprimir",
+    "level": "B1"
+  },
+  {
+    "de": "auseinander",
+    "lv": "separados",
+    "level": "B1"
+  },
+  {
+    "de": "Ausfahrt",
+    "de_article": "die",
+    "de_plural": "die Ausfahrten",
+    "lv": "saída",
+    "level": "B1"
+  },
+  {
+    "de": "ausfallen",
+    "lv": "ser cancelado",
+    "level": "B1"
+  },
+  {
+    "de": "Ausgabe",
+    "de_article": "die",
+    "de_plural": "die Ausgaben",
+    "lv": "edição",
+    "level": "B1"
+  },
+  {
+    "de": "Aushilfe",
+    "de_article": "die",
+    "de_plural": "die Aushilfen",
+    "lv": "trabalhador temporário",
+    "level": "B1"
+  },
+  {
+    "de": "ausländisch",
+    "lv": "estrangeiro",
+    "level": "B1"
+  },
+  {
+    "de": "Ausnahme",
+    "de_article": "die",
+    "de_plural": "die Ausnahmen",
+    "lv": "exceção",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichen",
+    "lv": "bastar",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichend",
+    "lv": "suficiente",
+    "level": "B1"
+  },
+  {
+    "de": "ausrichten",
+    "lv": "transmitir",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließen",
+    "lv": "excluir",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließlich",
+    "lv": "exclusivamente",
+    "level": "B1"
+  },
+  {
+    "de": "außen",
+    "lv": "fora",
+    "level": "B1"
+  },
+  {
+    "de": "Azubi",
+    "de_article": "der",
+    "de_plural": "die Azubis",
+    "lv": "aprendiz",
+    "level": "B1"
+  },
+  {
+    "de": "Badewanne",
+    "de_article": "die",
+    "de_plural": "die Badewannen",
+    "lv": "banheira",
+    "level": "B1"
+  },
+  {
+    "de": "Bauernhof",
+    "de_article": "der",
+    "de_plural": "die Bauernhöfe",
+    "lv": "quinta",
+    "level": "B1"
+  },
+  {
+    "de": "beantragen",
+    "lv": "requerer",
+    "level": "B1"
+  },
+  {
+    "de": "Bedienungsanleitung",
+    "de_article": "die",
+    "de_plural": "die Bedienungsanleitungen",
+    "lv": "manual de instruções",
+    "level": "B1"
+  },
+  {
+    "de": "befriedigend",
+    "lv": "satisfatório",
+    "level": "B1"
+  },
+  {
+    "de": "begeistert",
+    "lv": "entusiasmado",
+    "level": "B1"
+  },
+  {
+    "de": "begrenzt",
+    "lv": "limitado",
+    "level": "B1"
+  },
+  {
+    "de": "Begründung",
+    "de_article": "die",
+    "de_plural": "die Begründungen",
+    "lv": "fundamentação",
+    "level": "B1"
+  },
+  {
+    "de": "Beleg",
+    "de_article": "der",
+    "de_plural": "die Belege",
+    "lv": "recibo",
+    "level": "B1"
+  },
+  {
+    "de": "beruflich",
+    "lv": "profissional",
+    "level": "B1"
+  },
+  {
+    "de": "Berufsschule",
+    "de_article": "die",
+    "de_plural": "die Berufsschulen",
+    "lv": "escola profissional",
+    "level": "B1"
+  },
+  {
+    "de": "Besprechung",
+    "de_article": "die",
+    "de_plural": "die Besprechungen",
+    "lv": "reunião",
+    "level": "B1"
+  },
+  {
+    "de": "Bestätigung",
+    "de_article": "die",
+    "de_plural": "die Bestätigungen",
+    "lv": "confirmação",
+    "level": "B1"
+  },
+  {
+    "de": "betreuen",
+    "lv": "acompanhar",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuer",
+    "de_article": "der",
+    "de_plural": "die Betreuer",
+    "lv": "acompanhante",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuung",
+    "de_article": "die",
+    "de_plural": "die Betreuungen",
+    "lv": "acompanhamento",
+    "level": "B1"
+  },
+  {
+    "de": "Betriebsrätin",
+    "de_article": "die",
+    "de_plural": "die Betriebsrätinnen",
+    "lv": "membro da comissão de trabalhadores",
+    "level": "B1"
+  },
+  {
+    "de": "betrunken",
+    "lv": "bêbado",
+    "level": "B1"
+  },
+  {
+    "de": "Bikini",
+    "de_article": "der",
+    "de_plural": "die Bikinis",
+    "lv": "biquíni",
+    "level": "B1"
+  },
+  {
+    "de": "Biologie",
+    "de_article": "die",
+    "lv": "biologia",
+    "level": "B1"
+  },
+  {
+    "de": "bloggen",
+    "lv": "escrever num blogue",
+    "level": "B1"
+  },
+  {
+    "de": "Broschüre",
+    "de_article": "die",
+    "de_plural": "die Broschüren",
+    "lv": "brochura",
+    "level": "B1"
+  },
+  {
+    "de": "Buffet",
+    "de_article": "das",
+    "de_plural": "die Buffets",
+    "lv": "bufete",
+    "level": "B1"
+  },
+  {
+    "de": "Bundeskanzler",
+    "de_article": "der",
+    "de_plural": "die Bundeskanzler",
+    "lv": "chanceler federal",
+    "level": "B1"
+  },
+  {
+    "de": "Bundespräsident",
+    "de_article": "der",
+    "de_plural": "die Bundespräsidenten",
+    "lv": "presidente federal",
+    "level": "B1"
+  },
+  {
+    "de": "Bundesrat",
+    "de_article": "der",
+    "de_plural": "die Bundesräte",
+    "lv": "Bundesrat",
+    "level": "B1"
+  },
+  {
+    "de": "Bundestag",
+    "de_article": "der",
+    "de_plural": "die Bundestage",
+    "lv": "Bundestag",
+    "level": "B1"
+  },
+  {
+    "de": "Bürgermeister",
+    "de_article": "der",
+    "de_plural": "die Bürgermeister",
+    "lv": "presidente da câmara",
+    "level": "B1"
+  },
+  {
+    "de": "chic",
+    "lv": "elegante",
+    "level": "B1"
+  },
+  {
+    "de": "City",
+    "de_article": "die",
+    "de_plural": "die Citys",
+    "lv": "centro da cidade",
+    "level": "B1"
+  },
+  {
+    "de": "Cola",
+    "de_article": "das",
+    "de_plural": "die Colas",
+    "lv": "cola",
+    "level": "B1"
+  },
+  {
+    "de": "cool",
+    "lv": "fixe",
+    "level": "B1"
+  },
+  {
+    "de": "Couch",
+    "de_article": "die",
+    "de_plural": "die Couchs",
+    "lv": "sofá",
+    "level": "B1"
+  },
+  {
+    "de": "Daten",
+    "de_article": "die",
+    "lv": "dados",
+    "level": "B1"
+  },
+  {
+    "de": "dauernd",
+    "lv": "constantemente",
+    "level": "B1"
+  },
+  {
+    "de": "dekorieren",
+    "lv": "decorar",
+    "level": "B1"
+  },
+  {
+    "de": "Dessert",
+    "de_article": "das",
+    "de_plural": "die Desserts",
+    "lv": "sobremesa",
+    "level": "B1"
+  },
+  {
+    "de": "digital",
+    "lv": "digital",
+    "level": "B1"
+  },
+  {
+    "de": "Diskothek",
+    "de_article": "die",
+    "de_plural": "die Diskotheken",
+    "lv": "discoteca",
+    "level": "B1"
+  },
+  {
+    "de": "Distanz",
+    "de_article": "die",
+    "de_plural": "die Distanzen",
+    "lv": "distância",
+    "level": "B1"
+  },
+  {
+    "de": "DVD",
+    "de_article": "die",
+    "de_plural": "die DVDs",
+    "lv": "DVD",
+    "level": "B1"
+  },
+  {
+    "de": "Einbrecher",
+    "de_article": "der",
+    "de_plural": "die Einbrecher",
+    "lv": "assaltante",
+    "level": "B1"
+  },
+  {
+    "de": "Einbruch",
+    "de_article": "der",
+    "de_plural": "die Einbrüche",
+    "lv": "assalto",
+    "level": "B1"
+  },
+  {
+    "de": "Einfall",
+    "de_article": "der",
+    "de_plural": "die Einfälle",
+    "lv": "ideia",
+    "level": "B1"
+  },
+  {
+    "de": "einschließlich",
+    "lv": "incluindo",
+    "level": "B1"
+  },
+  {
+    "de": "einzahlen",
+    "lv": "depositar",
+    "level": "B1"
+  },
+  {
+    "de": "Einzahlung",
+    "de_article": "die",
+    "de_plural": "die Einzahlungen",
+    "lv": "depósito",
+    "level": "B1"
+  },
+  {
+    "de": "Elefant",
+    "de_article": "der",
+    "de_plural": "die Elefanten",
+    "lv": "elefante",
+    "level": "B1"
+  },
+  {
+    "de": "Entlassung",
+    "de_article": "die",
+    "de_plural": "die Entlassungen",
+    "lv": "despedimento",
+    "level": "B1"
+  },
+  {
+    "de": "Entscheidung",
+    "de_article": "die",
+    "de_plural": "die Entscheidungen",
+    "lv": "decisão",
+    "level": "B1"
+  },
+  {
+    "de": "entsorgen",
+    "lv": "eliminar",
+    "level": "B1"
+  },
+  {
+    "de": "Enttäuschung",
+    "de_article": "die",
+    "de_plural": "die Enttäuschungen",
+    "lv": "desilusão",
+    "level": "B1"
+  },
+  {
+    "de": "Erholung",
+    "de_article": "die",
+    "lv": "descanso",
+    "level": "B1"
+  },
+  {
+    "de": "Erhöhung",
+    "de_article": "die",
+    "de_plural": "die Erhöhungen",
+    "lv": "aumento",
+    "level": "B1"
+  },
+  {
+    "de": "erkältet",
+    "lv": "constipado",
+    "level": "B1"
+  },
+  {
+    "de": "Erlebnis",
+    "de_article": "das",
+    "de_plural": "die Erlebnisse",
+    "lv": "experiência",
+    "level": "B1"
+  },
+  {
+    "de": "ernsthaft",
+    "lv": "sério",
+    "level": "B1"
+  },
+  {
+    "de": "Fachfrau",
+    "de_article": "die",
+    "de_plural": "die Fachfrauen",
+    "lv": "especialista",
+    "level": "B1"
+  },
+  {
+    "de": "Fachmann",
+    "de_article": "der",
+    "de_plural": "die Fachleute",
+    "lv": "especialista",
+    "level": "B1"
+  },
+  {
+    "de": "fair",
+    "lv": "justo",
+    "level": "B1"
+  },
+  {
+    "de": "Faktor",
+    "de_article": "der",
+    "de_plural": "die Faktoren",
+    "lv": "fator",
+    "level": "B1"
+  },
+  {
+    "de": "Fantasie",
+    "de_article": "die",
+    "de_plural": "die Fantasien",
+    "lv": "imaginação",
+    "level": "B1"
+  },
+  {
+    "de": "farbig",
+    "lv": "colorido",
+    "level": "B1"
+  },
+  {
+    "de": "feststehen",
+    "lv": "estar decidido",
+    "level": "B1"
+  },
+  {
+    "de": "feucht",
+    "lv": "húmido",
+    "level": "B1"
+  },
+  {
+    "de": "Feuerwehr",
+    "de_article": "die",
+    "de_plural": "die Feuerwehren",
+    "lv": "bombeiros",
+    "level": "B1"
+  },
+  {
+    "de": "finanziell",
+    "lv": "financeiro",
+    "level": "B1"
+  },
+  {
+    "de": "Fitness",
+    "de_article": "die",
+    "lv": "fitness",
+    "level": "B1"
+  },
+  {
+    "de": "flexibel",
+    "lv": "flexível",
+    "level": "B1"
+  },
+  {
+    "de": "Forderung",
+    "de_article": "die",
+    "de_plural": "die Forderungen",
+    "lv": "exigência",
+    "level": "B1"
+  },
+  {
+    "de": "Forschung",
+    "de_article": "die",
+    "de_plural": "die Forschungen",
+    "lv": "investigação",
+    "level": "B1"
+  },
+  {
+    "de": "Fortbildung",
+    "de_article": "die",
+    "de_plural": "die Fortbildungen",
+    "lv": "formação contínua",
+    "level": "B1"
+  },
+  {
+    "de": "Fortsetzung",
+    "de_article": "die",
+    "de_plural": "die Fortsetzungen",
+    "lv": "continuação",
+    "level": "B1"
+  },
+  {
+    "de": "Forum",
+    "de_article": "das",
+    "de_plural": "die Foren",
+    "lv": "fórum",
+    "level": "B1"
+  },
+  {
+    "de": "Friede",
+    "de_article": "der",
+    "de_plural": "die Frieden",
+    "lv": "paz",
+    "level": "B1"
+  },
+  {
+    "de": "Fußgängerzone",
+    "de_article": "die",
+    "de_plural": "die Fußgängerzonen",
+    "lv": "zona pedonal",
+    "level": "B1"
+  },
+  {
+    "de": "fällig",
+    "lv": "vencido",
+    "level": "B1"
+  },
+  {
+    "de": "Förderung",
+    "de_article": "die",
+    "de_plural": "die Förderungen",
+    "lv": "apoio",
+    "level": "B1"
+  },
+  {
+    "de": "garantieren",
+    "lv": "garantir",
+    "level": "B1"
+  },
+  {
+    "de": "Gehsteig",
+    "de_article": "der",
+    "de_plural": "die Gehsteige",
+    "lv": "passeio",
+    "level": "B1"
+  },
+  {
+    "de": "Geldautomat",
+    "de_article": "der",
+    "de_plural": "die Geldautomaten",
+    "lv": "multibanco",
+    "level": "B1"
+  },
+  {
+    "de": "genauso",
+    "lv": "igualmente",
+    "level": "B1"
+  },
+  {
+    "de": "genehmigen",
+    "lv": "autorizar",
+    "level": "B1"
+  },
+  {
+    "de": "geschieden",
+    "lv": "divorciado",
+    "level": "B1"
+  },
+  {
+    "de": "gewöhnt",
+    "lv": "habituado",
+    "level": "B1"
+  },
+  {
+    "de": "Girokonto",
+    "de_article": "das",
+    "de_plural": "die Girokonten",
+    "lv": "conta à ordem",
+    "level": "B1"
+  },
+  {
+    "de": "Gitarre",
+    "de_article": "die",
+    "de_plural": "die Gitarren",
+    "lv": "guitarra",
+    "level": "B1"
+  },
+  {
+    "de": "gleichfalls",
+    "lv": "igualmente",
+    "level": "B1"
+  },
+  {
+    "de": "Golf",
+    "de_article": "das",
+    "lv": "golfe",
+    "level": "B1"
+  },
+  {
+    "de": "Golfspiel",
+    "de_article": "das",
+    "de_plural": "die Golfspiele",
+    "lv": "partida de golfe",
+    "level": "B1"
+  },
+  {
+    "de": "googeln",
+    "lv": "pesquisar no Google",
+    "level": "B1"
+  },
+  {
+    "de": "Grafik",
+    "de_article": "die",
+    "de_plural": "die Grafiken",
+    "lv": "gráfico",
+    "level": "B1"
+  },
+  {
+    "de": "gucken",
+    "lv": "olhar",
+    "level": "B1"
+  },
+  {
+    "de": "Halbpension",
+    "de_article": "die",
+    "lv": "meia pensão",
+    "level": "B1"
+  },
+  {
+    "de": "Hausmeister",
+    "de_article": "der",
+    "de_plural": "die Hausmeister",
+    "lv": "porteiro",
+    "level": "B1"
+  },
+  {
+    "de": "Haustier",
+    "de_article": "das",
+    "de_plural": "die Haustiere",
+    "lv": "animal de estimação",
+    "level": "B1"
+  },
+  {
+    "de": "Hersteller",
+    "de_article": "der",
+    "de_plural": "die Hersteller",
+    "lv": "fabricante",
+    "level": "B1"
+  },
+  {
+    "de": "Hilfsmittel",
+    "de_article": "das",
+    "de_plural": "die Hilfsmittel",
+    "lv": "meio auxiliar",
+    "level": "B1"
+  },
+  {
+    "de": "hinterher",
+    "lv": "depois",
+    "level": "B1"
+  },
+  {
+    "de": "hinweisen",
+    "lv": "indicar",
+    "level": "B1"
+  },
+  {
+    "de": "hochladen",
+    "lv": "carregar",
+    "level": "B1"
+  },
+  {
+    "de": "hupen",
+    "lv": "buzinar",
+    "level": "B1"
+  },
+  {
+    "de": "Hühnchen",
+    "de_article": "das",
+    "de_plural": "die Hühnchen",
+    "lv": "frango",
+    "level": "B1"
+  },
+  {
+    "de": "Infektion",
+    "de_article": "die",
+    "de_plural": "die Infektionen",
+    "lv": "infeção",
+    "level": "B1"
+  },
+  {
+    "de": "Ingenieur",
+    "de_article": "der",
+    "de_plural": "die Ingenieure",
+    "lv": "engenheiro",
+    "level": "B1"
+  },
+  {
+    "de": "inklusive",
+    "lv": "incluindo",
+    "level": "B1"
+  },
+  {
+    "de": "installieren",
+    "lv": "instalar",
+    "level": "B1"
+  },
+  {
+    "de": "Integration",
+    "de_article": "die",
+    "de_plural": "die Integrationen",
+    "lv": "integração",
+    "level": "B1"
+  },
+  {
+    "de": "Intensivkurs",
+    "de_article": "der",
+    "de_plural": "die Intensivkurse",
+    "lv": "curso intensivo",
+    "level": "B1"
+  },
+  {
+    "de": "interkulturell",
+    "lv": "intercultural",
+    "level": "B1"
+  },
+  {
+    "de": "irgendwann",
+    "lv": "um dia",
+    "level": "B1"
+  },
+  {
+    "de": "Jahrtausend",
+    "de_article": "das",
+    "de_plural": "die Jahrtausende",
+    "lv": "milénio",
+    "level": "B1"
+  },
+  {
+    "de": "jederzeit",
+    "lv": "a qualquer momento",
+    "level": "B1"
+  },
+  {
+    "de": "jeweils",
+    "lv": "cada vez",
+    "level": "B1"
+  },
+  {
+    "de": "Jugendherberge",
+    "de_article": "die",
+    "de_plural": "die Jugendherbergen",
+    "lv": "pousada da juventude",
+    "level": "B1"
+  },
+  {
+    "de": "kaputtmachen",
+    "lv": "partir",
+    "level": "B1"
+  },
+  {
+    "de": "Kennzeichen",
+    "de_article": "das",
+    "de_plural": "die Kennzeichen",
+    "lv": "matrícula",
+    "level": "B1"
+  },
+  {
+    "de": "Killer",
+    "de_article": "der",
+    "de_plural": "die Killer",
+    "lv": "assassino",
+    "level": "B1"
+  },
+  {
+    "de": "Kindertagesstätte",
+    "de_article": "die",
+    "de_plural": "die Kindertagesstätten",
+    "lv": "creche",
+    "level": "B1"
+  },
+  {
+    "de": "Klassenarbeit",
+    "de_article": "die",
+    "de_plural": "die Klassenarbeiten",
+    "lv": "teste",
+    "level": "B1"
+  },
+  {
+    "de": "Klick",
+    "de_article": "der",
+    "de_plural": "die Klicks",
+    "lv": "clique",
+    "level": "B1"
+  },
+  {
+    "de": "Kloß",
+    "de_article": "der",
+    "de_plural": "die Klöße",
+    "lv": "bolinho de massa",
+    "level": "B1"
+  },
+  {
+    "de": "Kneipe",
+    "de_article": "die",
+    "de_plural": "die Kneipen",
+    "lv": "tasca",
+    "level": "B1"
+  },
+  {
+    "de": "Knödel",
+    "de_article": "der",
+    "de_plural": "die Knödel",
+    "lv": "bolinho de massa",
+    "level": "B1"
+  },
+  {
+    "de": "Kommunikation",
+    "de_article": "die",
+    "de_plural": "die Kommunikationen",
+    "lv": "comunicação",
+    "level": "B1"
+  },
+  {
+    "de": "Konkurrenz",
+    "de_article": "die",
+    "de_plural": "die Konkurrenzen",
+    "lv": "concorrência",
+    "level": "B1"
+  },
+  {
+    "de": "konservativ",
+    "lv": "conservador",
+    "level": "B1"
+  },
+  {
+    "de": "konsumieren",
+    "lv": "consumir",
+    "level": "B1"
+  },
+  {
+    "de": "Kontinent",
+    "de_article": "der",
+    "de_plural": "die Kontinente",
+    "lv": "continente",
+    "level": "B1"
+  },
+  {
+    "de": "kopieren",
+    "lv": "copiar",
+    "level": "B1"
+  },
+  {
+    "de": "Kopierer",
+    "de_article": "der",
+    "de_plural": "die Kopierer",
+    "lv": "fotocopiadora",
+    "level": "B1"
+  },
+  {
+    "de": "korrigieren",
+    "lv": "corrigir",
+    "level": "B1"
+  },
+  {
+    "de": "Kraftfahrzeug",
+    "de_article": "das",
+    "de_plural": "die Kraftfahrzeuge",
+    "lv": "veículo motorizado",
+    "level": "B1"
+  },
+  {
+    "de": "Kranke",
+    "de_article": "der",
+    "de_plural": "die Kranken",
+    "lv": "doente",
+    "level": "B1"
+  },
+  {
+    "de": "Krankenwagen",
+    "de_article": "der",
+    "de_plural": "die Krankenwagen",
+    "lv": "ambulância",
+    "level": "B1"
+  },
+  {
+    "de": "kritisch",
+    "lv": "crítico",
+    "level": "B1"
+  },
+  {
+    "de": "Kunststoff",
+    "de_article": "der",
+    "de_plural": "die Kunststoffe",
+    "lv": "plástico",
+    "level": "B1"
+  },
+  {
+    "de": "Kursleiter",
+    "de_article": "der",
+    "de_plural": "die Kursleiter",
+    "lv": "formador",
+    "level": "B1"
+  },
+  {
+    "de": "Laster",
+    "de_article": "der",
+    "de_plural": "die Laster",
+    "lv": "camião",
+    "level": "B1"
+  },
+  {
+    "de": "Lehrstelle",
+    "de_article": "die",
+    "de_plural": "die Lehrstellen",
+    "lv": "lugar de aprendiz",
+    "level": "B1"
+  },
+  {
+    "de": "Lerner",
+    "de_article": "der",
+    "de_plural": "die Lerner",
+    "lv": "aprendente",
+    "level": "B1"
+  },
+  {
+    "de": "Lexikon",
+    "de_article": "das",
+    "de_plural": "die Lexika",
+    "lv": "enciclopédia",
+    "level": "B1"
+  },
+  {
+    "de": "Lift",
+    "de_article": "der",
+    "de_plural": "die Lifte",
+    "lv": "elevador",
+    "level": "B1"
+  },
+  {
+    "de": "lila",
+    "lv": "roxo",
+    "level": "B1"
+  },
+  {
+    "de": "live",
+    "lv": "em direto",
+    "level": "B1"
+  },
+  {
+    "de": "Mahnung",
+    "de_article": "die",
+    "de_plural": "die Mahnungen",
+    "lv": "aviso de pagamento",
+    "level": "B1"
+  },
+  {
+    "de": "mailen",
+    "lv": "enviar um e-mail",
+    "level": "B1"
+  },
+  {
+    "de": "Manager",
+    "de_article": "der",
+    "de_plural": "die Manager",
+    "lv": "gestor",
+    "level": "B1"
+  },
+  {
+    "de": "Mathe",
+    "de_article": "die",
+    "lv": "matemática",
+    "level": "B1"
+  },
+  {
+    "de": "maximal",
+    "lv": "no máximo",
+    "level": "B1"
+  },
+  {
+    "de": "Medien",
+    "de_article": "die",
+    "lv": "meios de comunicação",
+    "level": "B1"
+  },
+  {
+    "de": "Methode",
+    "de_article": "die",
+    "de_plural": "die Methoden",
+    "lv": "método",
+    "level": "B1"
+  },
+  {
+    "de": "Metropole",
+    "de_article": "die",
+    "de_plural": "die Metropolen",
+    "lv": "metrópole",
+    "level": "B1"
+  },
+  {
+    "de": "Metzger",
+    "de_article": "der",
+    "de_plural": "die Metzger",
+    "lv": "talhante",
+    "level": "B1"
+  },
+  {
+    "de": "Mieter",
+    "de_article": "der",
+    "de_plural": "die Mieter",
+    "lv": "inquilino",
+    "level": "B1"
+  },
+  {
+    "de": "Migrant",
+    "de_article": "der",
+    "de_plural": "die Migranten",
+    "lv": "migrante",
+    "level": "B1"
+  },
+  {
+    "de": "Migration",
+    "de_article": "die",
+    "de_plural": "die Migrationen",
+    "lv": "migração",
+    "level": "B1"
+  },
+  {
+    "de": "Milliarde",
+    "de_article": "die",
+    "de_plural": "die Milliarden",
+    "lv": "mil milhões",
+    "level": "B1"
+  },
+  {
+    "de": "Mineralwasser",
+    "de_article": "das",
+    "de_plural": "die Mineralwässer",
+    "lv": "água mineral",
+    "level": "B1"
+  },
+  {
+    "de": "minimal",
+    "lv": "mínimo",
+    "level": "B1"
+  },
+  {
+    "de": "Minister",
+    "de_article": "der",
+    "de_plural": "die Minister",
+    "lv": "ministro",
+    "level": "B1"
+  },
+  {
+    "de": "mittags",
+    "lv": "ao meio-dia",
+    "level": "B1"
+  },
+  {
+    "de": "Mittelschule",
+    "de_article": "die",
+    "de_plural": "die Mittelschulen",
+    "lv": "escola secundária",
+    "level": "B1"
+  },
+  {
+    "de": "Mobilität",
+    "de_article": "die",
+    "lv": "mobilidade",
+    "level": "B1"
+  },
+  {
+    "de": "Mobiltelefon",
+    "de_article": "das",
+    "de_plural": "die Mobiltelefone",
+    "lv": "telemóvel",
+    "level": "B1"
+  },
+  {
+    "de": "Moderator",
+    "de_article": "der",
+    "de_plural": "die Moderatoren",
+    "lv": "apresentador",
+    "level": "B1"
+  },
+  {
+    "de": "Modul",
+    "de_article": "das",
+    "de_plural": "die Module",
+    "lv": "módulo",
+    "level": "B1"
+  },
+  {
+    "de": "Mountainbike",
+    "de_article": "das",
+    "de_plural": "die Mountainbikes",
+    "lv": "bicicleta de montanha",
+    "level": "B1"
+  },
+  {
+    "de": "Müllabfuhr",
+    "de_article": "die",
+    "de_plural": "die Müllabfuhren",
+    "lv": "recolha do lixo",
+    "level": "B1"
+  },
+  {
+    "de": "Mülltonne",
+    "de_article": "die",
+    "de_plural": "die Mülltonnen",
+    "lv": "contentor do lixo",
+    "level": "B1"
+  },
+  {
+    "de": "Müsli",
+    "de_article": "das",
+    "de_plural": "die Müslis",
+    "lv": "muesli",
+    "level": "B1"
+  },
+  {
+    "de": "Nachhilfe",
+    "de_article": "die",
+    "de_plural": "die Nachhilfen",
+    "lv": "explicações",
+    "level": "B1"
+  },
+  {
+    "de": "national",
+    "lv": "nacional",
+    "level": "B1"
+  },
+  {
+    "de": "Nationalfeiertag",
+    "de_article": "der",
+    "de_plural": "die Nationalfeiertage",
+    "lv": "feriado nacional",
+    "level": "B1"
+  },
+  {
+    "de": "Netzwerk",
+    "de_article": "das",
+    "de_plural": "die Netzwerke",
+    "lv": "rede",
+    "level": "B1"
+  },
+  {
+    "de": "neulich",
+    "lv": "recentemente",
+    "level": "B1"
+  },
+  {
+    "de": "nirgendwo",
+    "lv": "em lado nenhum",
+    "level": "B1"
+  },
+  {
+    "de": "normalerweise",
+    "lv": "normalmente",
+    "level": "B1"
+  },
+  {
+    "de": "Notruf",
+    "de_article": "der",
+    "de_plural": "die Notrufe",
+    "lv": "chamada de emergência",
+    "level": "B1"
+  },
+  {
+    "de": "nützen",
+    "lv": "servir",
+    "level": "B1"
+  },
+  {
+    "de": "okay",
+    "lv": "está bem",
+    "level": "B1"
+  },
+  {
+    "de": "operieren",
+    "lv": "operar",
+    "level": "B1"
+  },
+  {
+    "de": "Ostsee",
+    "de_article": "die",
+    "lv": "mar Báltico",
+    "level": "B1"
+  },
+  {
+    "de": "passiv",
+    "lv": "passivo",
+    "level": "B1"
+  },
+  {
+    "de": "pauschal",
+    "lv": "global",
+    "level": "B1"
+  },
+  {
+    "de": "Personalien",
+    "de_article": "die",
+    "lv": "dados pessoais",
+    "level": "B1"
+  },
+  {
+    "de": "Pfleger",
+    "de_article": "der",
+    "de_plural": "die Pfleger",
+    "lv": "cuidador",
+    "level": "B1"
+  },
+  {
+    "de": "Pinguin",
+    "de_article": "der",
+    "de_plural": "die Pinguine",
+    "lv": "pinguim",
+    "level": "B1"
+  },
+  {
+    "de": "Planung",
+    "de_article": "die",
+    "de_plural": "die Planungen",
+    "lv": "planeamento",
+    "level": "B1"
+  },
+  {
+    "de": "Plastik",
+    "de_article": "das",
+    "lv": "plástico",
+    "level": "B1"
+  },
+  {
+    "de": "Plattform",
+    "de_article": "die",
+    "de_plural": "die Plattformen",
+    "lv": "plataforma",
+    "level": "B1"
+  },
+  {
+    "de": "Praktikant",
+    "de_article": "der",
+    "de_plural": "die Praktikanten",
+    "lv": "estagiário",
+    "level": "B1"
+  },
+  {
+    "de": "Profi",
+    "de_article": "der",
+    "de_plural": "die Profis",
+    "lv": "profissional",
+    "level": "B1"
+  },
+  {
+    "de": "Profisportler",
+    "de_article": "der",
+    "de_plural": "die Profisportler",
+    "lv": "desportista profissional",
+    "level": "B1"
+  },
+  {
+    "de": "prost",
+    "lv": "saúde",
+    "level": "B1"
+  },
+  {
+    "de": "Protest",
+    "de_article": "der",
+    "de_plural": "die Proteste",
+    "lv": "protesto",
+    "level": "B1"
+  },
+  {
+    "de": "Präsentation",
+    "de_article": "die",
+    "de_plural": "die Präsentationen",
+    "lv": "apresentação",
+    "level": "B1"
+  },
+  {
+    "de": "präsentieren",
+    "lv": "apresentar",
+    "level": "B1"
+  },
+  {
+    "de": "Qualifikation",
+    "de_article": "die",
+    "de_plural": "die Qualifikationen",
+    "lv": "qualificação",
+    "level": "B1"
+  },
+  {
+    "de": "Rabatt",
+    "de_article": "der",
+    "de_plural": "die Rabatte",
+    "lv": "desconto",
+    "level": "B1"
+  },
+  {
+    "de": "Radfahrer",
+    "de_article": "der",
+    "de_plural": "die Radfahrer",
+    "lv": "ciclista",
+    "level": "B1"
+  },
+  {
+    "de": "rauf",
+    "lv": "para cima",
+    "level": "B1"
+  },
+  {
+    "de": "realistisch",
+    "lv": "realista",
+    "level": "B1"
+  },
+  {
+    "de": "Realität",
+    "de_article": "die",
+    "de_plural": "die Realitäten",
+    "lv": "realidade",
+    "level": "B1"
+  },
+  {
+    "de": "Recherche",
+    "de_article": "die",
+    "de_plural": "die Recherchen",
+    "lv": "pesquisa",
+    "level": "B1"
+  },
+  {
+    "de": "Rechner",
+    "de_article": "der",
+    "de_plural": "die Rechner",
+    "lv": "computador",
+    "level": "B1"
+  },
+  {
+    "de": "rechtlich",
+    "lv": "jurídico",
+    "level": "B1"
+  },
+  {
+    "de": "reduzieren",
+    "lv": "reduzir",
+    "level": "B1"
+  },
+  {
+    "de": "Reform",
+    "de_article": "die",
+    "de_plural": "die Reformen",
+    "lv": "reforma",
+    "level": "B1"
+  },
+  {
+    "de": "regional",
+    "lv": "regional",
+    "level": "B1"
+  },
+  {
+    "de": "Reklame",
+    "de_article": "die",
+    "de_plural": "die Reklamen",
+    "lv": "publicidade",
+    "level": "B1"
+  },
+  {
+    "de": "Reportage",
+    "de_article": "die",
+    "de_plural": "die Reportagen",
+    "lv": "reportagem",
+    "level": "B1"
+  },
+  {
+    "de": "Reservierung",
+    "de_article": "die",
+    "de_plural": "die Reservierungen",
+    "lv": "reserva",
+    "level": "B1"
+  },
+  {
+    "de": "Respekt",
+    "de_article": "der",
+    "lv": "respeito",
+    "level": "B1"
+  },
+  {
+    "de": "Rufnummer",
+    "de_article": "die",
+    "de_plural": "die Rufnummern",
+    "lv": "número de telefone",
+    "level": "B1"
+  },
+  {
+    "de": "runterwerfen",
+    "lv": "atirar para baixo",
+    "level": "B1"
+  },
+  {
+    "de": "Rückmeldung",
+    "de_article": "die",
+    "de_plural": "die Rückmeldungen",
+    "lv": "feedback",
+    "level": "B1"
+  },
+  {
+    "de": "salzig",
+    "lv": "salgado",
+    "level": "B1"
+  },
+  {
+    "de": "Sandwich",
+    "de_article": "das",
+    "de_plural": "die Sandwiches",
+    "lv": "sanduíche",
+    "level": "B1"
+  },
+  {
+    "de": "Sauce",
+    "de_article": "die",
+    "de_plural": "die Saucen",
+    "lv": "molho",
+    "level": "B1"
+  },
+  {
+    "de": "schick",
+    "lv": "elegante",
+    "level": "B1"
+  },
+  {
+    "de": "schminken",
+    "lv": "maquilhar-se",
+    "level": "B1"
+  },
+  {
+    "de": "Schreck",
+    "de_article": "der",
+    "de_plural": "die Schrecke",
+    "lv": "susto",
+    "level": "B1"
+  },
+  {
+    "de": "Schulden",
+    "de_article": "die",
+    "lv": "dívidas",
+    "level": "B1"
+  },
+  {
+    "de": "Schweiz",
+    "de_article": "die",
+    "lv": "Suíça",
+    "level": "B1"
+  },
+  {
+    "de": "selber",
+    "lv": "próprio",
+    "level": "B1"
+  },
+  {
+    "de": "Show",
+    "de_article": "die",
+    "de_plural": "die Shows",
+    "lv": "espetáculo",
+    "level": "B1"
+  },
+  {
+    "de": "siezen",
+    "lv": "tratar por senhor",
+    "level": "B1"
+  },
+  {
+    "de": "sinnvoll",
+    "lv": "sensato",
+    "level": "B1"
+  },
+  {
+    "de": "Smartphone",
+    "de_article": "das",
+    "de_plural": "die Smartphones",
+    "lv": "smartphone",
+    "level": "B1"
+  },
+  {
+    "de": "Snack",
+    "de_article": "der",
+    "de_plural": "die Snacks",
+    "lv": "lanche",
+    "level": "B1"
+  },
+  {
+    "de": "sodass",
+    "lv": "de modo que",
+    "level": "B1"
+  },
+  {
+    "de": "Software",
+    "de_article": "die",
+    "de_plural": "die Softwares",
+    "lv": "software",
+    "level": "B1"
+  },
+  {
+    "de": "Song",
+    "de_article": "der",
+    "de_plural": "die Songs",
+    "lv": "canção",
+    "level": "B1"
+  },
+  {
+    "de": "Souvenir",
+    "de_article": "das",
+    "de_plural": "die Souvenirs",
+    "lv": "lembrança",
+    "level": "B1"
+  },
+  {
+    "de": "soviel",
+    "lv": "tanto quanto",
+    "level": "B1"
+  },
+  {
+    "de": "Sozialarbeiter",
+    "de_article": "der",
+    "de_plural": "die Sozialarbeiter",
+    "lv": "assistente social",
+    "level": "B1"
+  },
+  {
+    "de": "spazieren",
+    "lv": "passear",
+    "level": "B1"
+  },
+  {
+    "de": "speziell",
+    "lv": "especial",
+    "level": "B1"
+  },
+  {
+    "de": "Spot",
+    "de_article": "der",
+    "de_plural": "die Spots",
+    "lv": "anúncio",
+    "level": "B1"
+  },
+  {
+    "de": "spätestens",
+    "lv": "o mais tardar",
+    "level": "B1"
+  },
+  {
+    "de": "spüren",
+    "lv": "sentir",
+    "level": "B1"
+  },
+  {
+    "de": "Statistik",
+    "de_article": "die",
+    "de_plural": "die Statistiken",
+    "lv": "estatística",
+    "level": "B1"
+  },
+  {
+    "de": "statistisch",
+    "lv": "estatístico",
+    "level": "B1"
+  },
+  {
+    "de": "staubsaugen",
+    "lv": "aspirar",
+    "level": "B1"
+  },
+  {
+    "de": "Steak",
+    "de_article": "das",
+    "de_plural": "die Steaks",
+    "lv": "bife",
+    "level": "B1"
+  },
+  {
+    "de": "Steckdose",
+    "de_article": "die",
+    "de_plural": "die Steckdosen",
+    "lv": "tomada",
+    "level": "B1"
+  },
+  {
+    "de": "Steward",
+    "de_article": "der",
+    "de_plural": "die Stewards",
+    "lv": "comissário de bordo",
+    "level": "B1"
+  },
+  {
+    "de": "stilistisch",
+    "lv": "estilístico",
+    "level": "B1"
+  },
+  {
+    "de": "strafbar",
+    "lv": "punível",
+    "level": "B1"
+  },
+  {
+    "de": "Strafzettel",
+    "de_article": "der",
+    "de_plural": "die Strafzettel",
+    "lv": "multa",
+    "level": "B1"
+  },
+  {
+    "de": "Struktur",
+    "de_article": "die",
+    "de_plural": "die Strukturen",
+    "lv": "estrutura",
+    "level": "B1"
+  },
+  {
+    "de": "Studierende",
+    "de_article": "der",
+    "de_plural": "die Studierenden",
+    "lv": "estudante",
+    "level": "B1"
+  },
+  {
+    "de": "Studio",
+    "de_article": "das",
+    "de_plural": "die Studios",
+    "lv": "estúdio",
+    "level": "B1"
+  },
+  {
+    "de": "städtisch",
+    "lv": "municipal",
+    "level": "B1"
+  },
+  {
+    "de": "Suchtmittel",
+    "de_article": "das",
+    "de_plural": "die Suchtmittel",
+    "lv": "substância que causa dependência",
+    "level": "B1"
+  },
+  {
+    "de": "Swimmingpool",
+    "de_article": "der",
+    "de_plural": "die Swimmingpools",
+    "lv": "piscina",
+    "level": "B1"
+  },
+  {
+    "de": "sämtliche",
+    "lv": "todos",
+    "level": "B1"
+  },
+  {
+    "de": "Tagesablauf",
+    "de_article": "der",
+    "de_plural": "die Tagesabläufe",
+    "lv": "rotina diária",
+    "level": "B1"
+  },
+  {
+    "de": "tagsüber",
+    "lv": "durante o dia",
+    "level": "B1"
+  },
+  {
+    "de": "tanken",
+    "lv": "abastecer",
+    "level": "B1"
+  },
+  {
+    "de": "Taschentuch",
+    "de_article": "das",
+    "de_plural": "die Taschentücher",
+    "lv": "lenço",
+    "level": "B1"
+  },
+  {
+    "de": "Tastatur",
+    "de_article": "die",
+    "de_plural": "die Tastaturen",
+    "lv": "teclado",
+    "level": "B1"
+  },
+  {
+    "de": "taub",
+    "lv": "surdo",
+    "level": "B1"
+  },
+  {
+    "de": "Technologie",
+    "de_article": "die",
+    "de_plural": "die Technologien",
+    "lv": "tecnologia",
+    "level": "B1"
+  },
+  {
+    "de": "Teilzeit",
+    "de_article": "die",
+    "de_plural": "die Teilzeiten",
+    "lv": "tempo parcial",
+    "level": "B1"
+  },
+  {
+    "de": "Tennis",
+    "de_article": "das",
+    "lv": "ténis",
+    "level": "B1"
+  },
+  {
+    "de": "Terminal",
+    "de_article": "der",
+    "de_plural": "die Terminals",
+    "lv": "terminal",
+    "level": "B1"
+  },
+  {
+    "de": "Terrasse",
+    "de_article": "die",
+    "de_plural": "die Terrassen",
+    "lv": "terraço",
+    "level": "B1"
+  },
+  {
+    "de": "theoretisch",
+    "lv": "teórico",
+    "level": "B1"
+  },
+  {
+    "de": "Theorie",
+    "de_article": "die",
+    "de_plural": "die Theorien",
+    "lv": "teoria",
+    "level": "B1"
+  },
+  {
+    "de": "Therapie",
+    "de_article": "die",
+    "de_plural": "die Therapien",
+    "lv": "terapia",
+    "level": "B1"
+  },
+  {
+    "de": "Tierpark",
+    "de_article": "der",
+    "de_plural": "die Tierparks",
+    "lv": "jardim zoológico",
+    "level": "B1"
+  },
+  {
+    "de": "tippen",
+    "lv": "escrever no teclado",
+    "level": "B1"
+  },
+  {
+    "de": "Tote",
+    "de_article": "der",
+    "de_plural": "die Toten",
+    "lv": "morto",
+    "level": "B1"
+  },
+  {
+    "de": "Tourismus",
+    "de_article": "der",
+    "lv": "turismo",
+    "level": "B1"
+  },
+  {
+    "de": "Tradition",
+    "de_article": "die",
+    "de_plural": "die Traditionen",
+    "lv": "tradição",
+    "level": "B1"
+  },
+  {
+    "de": "traditionell",
+    "lv": "tradicional",
+    "level": "B1"
+  },
+  {
+    "de": "Tram",
+    "de_article": "das",
+    "de_plural": "die Trams",
+    "lv": "elétrico",
+    "level": "B1"
+  },
+  {
+    "de": "Transport",
+    "de_article": "der",
+    "de_plural": "die Transporte",
+    "lv": "transporte",
+    "level": "B1"
+  },
+  {
+    "de": "Trend",
+    "de_article": "der",
+    "de_plural": "die Trends",
+    "lv": "tendência",
+    "level": "B1"
+  },
+  {
+    "de": "Trennung",
+    "de_article": "die",
+    "de_plural": "die Trennungen",
+    "lv": "separação",
+    "level": "B1"
+  },
+  {
+    "de": "Trinkgeld",
+    "de_article": "das",
+    "de_plural": "die Trinkgelder",
+    "lv": "gorjeta",
+    "level": "B1"
+  },
+  {
+    "de": "twittern",
+    "lv": "tuitar",
+    "level": "B1"
+  },
+  {
+    "de": "Türkei",
+    "de_article": "die",
+    "lv": "Turquia",
+    "level": "B1"
+  },
+  {
+    "de": "türkisch",
+    "lv": "turco",
+    "level": "B1"
+  },
+  {
+    "de": "Ukraine",
+    "de_article": "die",
+    "lv": "Ucrânia",
+    "level": "B1"
+  },
+  {
+    "de": "Ukrainer",
+    "de_article": "der",
+    "de_plural": "die Ukrainer",
+    "lv": "ucraniano",
+    "level": "B1"
+  },
+  {
+    "de": "ukrainisch",
+    "lv": "ucraniano",
+    "level": "B1"
+  },
+  {
+    "de": "Umfrage",
+    "de_article": "die",
+    "de_plural": "die Umfragen",
+    "lv": "inquérito",
+    "level": "B1"
+  },
+  {
+    "de": "umso",
+    "lv": "tanto mais",
+    "level": "B1"
+  },
+  {
+    "de": "Umtausch",
+    "de_article": "der",
+    "de_plural": "die Umtausche",
+    "lv": "troca",
+    "level": "B1"
+  },
+  {
+    "de": "Umweltschutz",
+    "de_article": "der",
+    "lv": "proteção do ambiente",
+    "level": "B1"
+  },
+  {
+    "de": "ungewöhnlich",
+    "lv": "invulgar",
+    "level": "B1"
+  },
+  {
+    "de": "unheimlich",
+    "lv": "sinistro",
+    "level": "B1"
+  },
+  {
+    "de": "Uniform",
+    "de_article": "die",
+    "de_plural": "die Uniformen",
+    "lv": "uniforme",
+    "level": "B1"
+  },
+  {
+    "de": "Unterhaltung",
+    "de_article": "die",
+    "de_plural": "die Unterhaltungen",
+    "lv": "conversa",
+    "level": "B1"
+  },
+  {
+    "de": "Unterlagen",
+    "de_article": "die",
+    "lv": "documentos",
+    "level": "B1"
+  },
+  {
+    "de": "Unternehmer",
+    "de_article": "der",
+    "de_plural": "die Unternehmer",
+    "lv": "empresário",
+    "level": "B1"
+  },
+  {
+    "de": "unterschiedlich",
+    "lv": "diferente",
+    "level": "B1"
+  },
+  {
+    "de": "Unterstützung",
+    "de_article": "die",
+    "de_plural": "die Unterstützungen",
+    "lv": "apoio",
+    "level": "B1"
+  },
+  {
+    "de": "Verabredung",
+    "de_article": "die",
+    "de_plural": "die Verabredungen",
+    "lv": "encontro",
+    "level": "B1"
+  },
+  {
+    "de": "Veranstaltung",
+    "de_article": "die",
+    "de_plural": "die Veranstaltungen",
+    "lv": "evento",
+    "level": "B1"
+  },
+  {
+    "de": "Verbrecher",
+    "de_article": "der",
+    "de_plural": "die Verbrecher",
+    "lv": "criminoso",
+    "level": "B1"
+  },
+  {
+    "de": "vergnügt",
+    "lv": "alegre",
+    "level": "B1"
+  },
+  {
+    "de": "Verkehrszeichen",
+    "de_article": "das",
+    "de_plural": "die Verkehrszeichen",
+    "lv": "sinal de trânsito",
+    "level": "B1"
+  },
+  {
+    "de": "verliebt",
+    "lv": "apaixonado",
+    "level": "B1"
+  },
+  {
+    "de": "Verlierer",
+    "de_article": "der",
+    "de_plural": "die Verlierer",
+    "lv": "perdedor",
+    "level": "B1"
+  },
+  {
+    "de": "Vermietung",
+    "de_article": "die",
+    "de_plural": "die Vermietungen",
+    "lv": "arrendamento",
+    "level": "B1"
+  },
+  {
+    "de": "vermissen",
+    "lv": "ter saudades de",
+    "level": "B1"
+  },
+  {
+    "de": "Vermittlung",
+    "de_article": "die",
+    "de_plural": "die Vermittlungen",
+    "lv": "mediação",
+    "level": "B1"
+  },
+  {
+    "de": "verpflegen",
+    "lv": "alimentar",
+    "level": "B1"
+  },
+  {
+    "de": "verschmutzen",
+    "lv": "poluir",
+    "level": "B1"
+  },
+  {
+    "de": "Versichertenkarte",
+    "de_article": "die",
+    "de_plural": "die Versichertenkarten",
+    "lv": "cartão de seguro de saúde",
+    "level": "B1"
+  },
+  {
+    "de": "Verständnis",
+    "de_article": "das",
+    "de_plural": "die Verständnisse",
+    "lv": "compreensão",
+    "level": "B1"
+  },
+  {
+    "de": "viertens",
+    "lv": "em quarto lugar",
+    "level": "B1"
+  },
+  {
+    "de": "violett",
+    "lv": "violeta",
+    "level": "B1"
+  },
+  {
+    "de": "virtuell",
+    "lv": "virtual",
+    "level": "B1"
+  },
+  {
+    "de": "Vollzeit",
+    "de_article": "die",
+    "lv": "tempo inteiro",
+    "level": "B1"
+  },
+  {
+    "de": "voneinander",
+    "lv": "um do outro",
+    "level": "B1"
+  },
+  {
+    "de": "voraussichtlich",
+    "lv": "previsivelmente",
+    "level": "B1"
+  },
+  {
+    "de": "vorhaben",
+    "lv": "tencionar",
+    "level": "B1"
+  },
+  {
+    "de": "vorhin",
+    "lv": "há pouco",
+    "level": "B1"
+  },
+  {
+    "de": "vormittags",
+    "lv": "de manhã",
+    "level": "B1"
+  },
+  {
+    "de": "vorne",
+    "lv": "à frente",
+    "level": "B1"
+  },
+  {
+    "de": "waagerecht",
+    "lv": "horizontal",
+    "level": "B1"
+  },
+  {
+    "de": "wahnsinnig",
+    "lv": "louco",
+    "level": "B1"
+  },
+  {
+    "de": "Wanderung",
+    "de_article": "die",
+    "de_plural": "die Wanderungen",
+    "lv": "caminhada",
+    "level": "B1"
+  },
+  {
+    "de": "Waschmittel",
+    "de_article": "das",
+    "de_plural": "die Waschmittel",
+    "lv": "detergente",
+    "level": "B1"
+  },
+  {
+    "de": "wiederholt",
+    "lv": "repetidamente",
+    "level": "B1"
+  },
+  {
+    "de": "Wiederholung",
+    "de_article": "die",
+    "de_plural": "die Wiederholungen",
+    "lv": "repetição",
+    "level": "B1"
+  },
+  {
+    "de": "wirken",
+    "lv": "fazer efeito",
+    "level": "B1"
+  },
+  {
+    "de": "Wirkung",
+    "de_article": "die",
+    "de_plural": "die Wirkungen",
+    "lv": "efeito",
+    "level": "B1"
+  },
+  {
+    "de": "Wirt",
+    "de_article": "der",
+    "de_plural": "die Wirte",
+    "lv": "taberneiro",
+    "level": "B1"
+  },
+  {
+    "de": "Wirtschaft",
+    "de_article": "die",
+    "de_plural": "die Wirtschaften",
+    "lv": "economia",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaft",
+    "de_article": "die",
+    "de_plural": "die Wissenschaften",
+    "lv": "ciência",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaftler",
+    "de_article": "der",
+    "de_plural": "die Wissenschaftler",
+    "lv": "cientista",
+    "level": "B1"
+  },
+  {
+    "de": "wohl",
+    "lv": "provavelmente",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnort",
+    "de_article": "der",
+    "de_plural": "die Wohnorte",
+    "lv": "local de residência",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnsitz",
+    "de_article": "der",
+    "de_plural": "die Wohnsitze",
+    "lv": "domicílio",
+    "level": "B1"
+  },
+  {
+    "de": "Wolle",
+    "de_article": "die",
+    "lv": "lã",
+    "level": "B1"
+  },
+  {
+    "de": "worum",
+    "lv": "de que",
+    "level": "B1"
+  },
+  {
+    "de": "worüber",
+    "lv": "sobre o quê",
+    "level": "B1"
+  },
+  {
+    "de": "Wunde",
+    "de_article": "die",
+    "de_plural": "die Wunden",
+    "lv": "ferida",
+    "level": "B1"
+  },
+  {
+    "de": "Wunder",
+    "de_article": "das",
+    "de_plural": "die Wunder",
+    "lv": "milagre",
+    "level": "B1"
+  },
+  {
+    "de": "Wörterbuch",
+    "de_article": "das",
+    "de_plural": "die Wörterbücher",
+    "lv": "dicionário",
+    "level": "B1"
+  },
+  {
+    "de": "wütend",
+    "lv": "furioso",
+    "level": "B1"
+  },
+  {
+    "de": "zahlreich",
+    "lv": "numeroso",
+    "level": "B1"
+  },
+  {
+    "de": "Zahlung",
+    "de_article": "die",
+    "de_plural": "die Zahlungen",
+    "lv": "pagamento",
+    "level": "B1"
+  },
+  {
+    "de": "Zahnbürste",
+    "de_article": "die",
+    "de_plural": "die Zahnbürsten",
+    "lv": "escova de dentes",
+    "level": "B1"
+  },
+  {
+    "de": "Zahncreme",
+    "de_article": "die",
+    "de_plural": "die Zahncremes",
+    "lv": "pasta de dentes",
+    "level": "B1"
+  },
+  {
+    "de": "Zange",
+    "de_article": "die",
+    "de_plural": "die Zangen",
+    "lv": "alicate",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichen",
+    "de_article": "das",
+    "de_plural": "die Zeichen",
+    "lv": "sinal",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichnung",
+    "de_article": "die",
+    "de_plural": "die Zeichnungen",
+    "lv": "desenho",
+    "level": "B1"
+  },
+  {
+    "de": "Zeile",
+    "de_article": "die",
+    "de_plural": "die Zeilen",
+    "lv": "linha",
+    "level": "B1"
+  },
+  {
+    "de": "Zeitpunkt",
+    "de_article": "der",
+    "de_plural": "die Zeitpunkte",
+    "lv": "momento",
+    "level": "B1"
+  },
+  {
+    "de": "zelten",
+    "lv": "acampar",
+    "level": "B1"
+  },
+  {
+    "de": "zentral",
+    "lv": "central",
+    "level": "B1"
+  },
+  {
+    "de": "zerstören",
+    "lv": "destruir",
+    "level": "B1"
+  },
+  {
+    "de": "Zertifikat",
+    "de_article": "das",
+    "de_plural": "die Zertifikate",
+    "lv": "certificado",
+    "level": "B1"
+  },
+  {
+    "de": "Zeuge",
+    "de_article": "der",
+    "de_plural": "die Zeugen",
+    "lv": "testemunha",
+    "level": "B1"
+  },
+  {
+    "de": "Zeugin",
+    "de_article": "die",
+    "de_plural": "die Zeuginnen",
+    "lv": "testemunha",
+    "level": "B1"
+  },
+  {
+    "de": "zugehen",
+    "lv": "acontecer",
+    "level": "B1"
+  },
+  {
+    "de": "zugänglich",
+    "lv": "acessível",
+    "level": "B1"
+  },
+  {
+    "de": "zukünftig",
+    "lv": "futuro",
+    "level": "B1"
+  },
+  {
+    "de": "zumindest",
+    "lv": "pelo menos",
+    "level": "B1"
+  },
+  {
+    "de": "zuordnen",
+    "lv": "associar",
+    "level": "B1"
+  },
+  {
+    "de": "zurechtkommen",
+    "lv": "arranjar-se",
+    "level": "B1"
+  },
+  {
+    "de": "zusagen",
+    "lv": "aceitar",
+    "level": "B1"
+  },
+  {
+    "de": "zuschauen",
+    "lv": "assistir",
+    "level": "B1"
+  },
+  {
+    "de": "Zustimmung",
+    "de_article": "die",
+    "de_plural": "die Zustimmungen",
+    "lv": "consentimento",
+    "level": "B1"
+  },
+  {
+    "de": "zuständig",
+    "lv": "responsável",
+    "level": "B1"
+  },
+  {
+    "de": "zusätzlich",
+    "lv": "adicional",
+    "level": "B1"
+  },
+  {
+    "de": "Zutaten",
+    "de_article": "die",
+    "lv": "ingredientes",
+    "level": "B1"
+  },
+  {
+    "de": "Zweitsprache",
+    "de_article": "die",
+    "de_plural": "die Zweitsprachen",
+    "lv": "segunda língua",
+    "level": "B1"
+  },
+  {
+    "de": "zählen",
+    "lv": "contar",
+    "level": "B1"
+  },
+  {
+    "de": "ängstlich",
+    "lv": "medroso",
+    "level": "B1"
+  },
+  {
+    "de": "öfter",
+    "lv": "mais vezes",
+    "level": "B1"
+  },
+  {
+    "de": "Übernachtung",
+    "de_article": "die",
+    "de_plural": "die Übernachtungen",
+    "lv": "dormida",
+    "level": "B1"
+  },
+  {
+    "de": "überprüfen",
+    "lv": "verificar",
+    "level": "B1"
+  },
+  {
+    "de": "Überraschung",
+    "de_article": "die",
+    "de_plural": "die Überraschungen",
+    "lv": "surpresa",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzer",
+    "de_article": "der",
+    "de_plural": "die Übersetzer",
+    "lv": "tradutor",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzung",
+    "de_article": "die",
+    "de_plural": "die Übersetzungen",
+    "lv": "tradução",
+    "level": "B1"
+  },
+  {
+    "de": "Überstunde",
+    "de_article": "die",
+    "de_plural": "die Überstunden",
+    "lv": "hora extraordinária",
+    "level": "B1"
+  },
+  {
+    "de": "Überweisung",
+    "de_article": "die",
+    "de_plural": "die Überweisungen",
+    "lv": "transferência bancária",
+    "level": "B1"
+  },
+  {
+    "de": "Überzeugung",
+    "de_article": "die",
+    "de_plural": "die Überzeugungen",
+    "lv": "convicção",
+    "level": "B1"
   }
 ];
 

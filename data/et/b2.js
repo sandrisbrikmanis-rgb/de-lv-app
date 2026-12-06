@@ -28746,6 +28746,4448 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "tahtma",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "juurde",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "otsing",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "juures",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "kümme",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "millest",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "milleks",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "seekord",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "saak",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "kehv",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "hunt",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "millega",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "teener",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "kilo",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "maha panema",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "euro",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "krimpsutama",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "aed",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "puri",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "röövimine",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "info",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "villa",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "majutus",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "hüvitama",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "tase",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "poiss",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "ausus",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "perspektiiv",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "nõbu",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "trompet",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "uimane",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "pühkima",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "sulane",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "võlu",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "pasta",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "teenija",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "millest",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "kinni püüdma",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "berliinlane",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "kummut",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "pügama",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "puudel",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "alla",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "kord",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "kadunud",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "kurat",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "ema",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "peal",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "isa",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "dollar",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "tapma",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "sõber",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "välja selgitama",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "veel kord",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "kraam",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "kindral",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "boss",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "haarama",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "tegema",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "mõrvama",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "midagi",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "ilmselgelt",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "kauge",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "maha jätma",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "jook",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "saatus",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "ilmuma",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "varastama",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "andestama",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "jalga laskma",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "mures",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "niivõrd kui",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "koletis",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "lõõgastuma",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "missioon",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "tehing",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "millele",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "sisse tulema",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "sinna minema",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "välja tulema",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "otsustav",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "stopp",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "prints",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "printsess",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "nali",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "imeline",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "tuhat",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "ameerika",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "inglise",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "ingel",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "mõõk",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "hullus",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "neetud",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "ei",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "tagumik",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "vangla",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "ameeriklane",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "miil",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "ette nägema",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "jätkama",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "lahti saama",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "kong",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "keegi",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "millele",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "hõõrdunud",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "läbi otsima",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "mujal",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "vene",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "nael",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "nutma",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "ära minema",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "ära jooksma",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "hiiglane",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "üles ehitama",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "juut",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "räpane",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "puudutama",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "välja tooma",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "jätkuvalt",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "lugu",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "preester",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "siiski",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "meditsiiniline",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "kindlasti",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "universum",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "meeskond",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "sisenema",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "ära võtma",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "Issand Jumal",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "õnnistama",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "lõpuni rääkima",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "looma",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "argpüks",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "seksuaalne",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "läbi astuma",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "aktiveerima",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "üles kasvama",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "hämmastav",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "sent",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "hiina",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "ratsu",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "selle asemel et",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "edasi minema",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "needma",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "pantvang",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "alt vedama",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "sõdalane",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "keiser",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "selle taga",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "hispaania",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "suurepäraselt",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "mille järele",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "järele vaatama",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "relvastama",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "inspektor",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "tagasi tulema",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "kinni pidama",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "viha",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "komandant",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "käesolevaga",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "sisse minema",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "katse",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "hankima",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "needus",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "dramaatiline",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "vara",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "spioon",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "võlu",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "igavik",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "toimima",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "anuma",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "krahv",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "vets",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "rikkuma",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "senaator",
+    "level": "B2"
+  },
+  {
+    "de": "zu Recht",
+    "lv": "õigusega",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "ühendust võtma",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "noormees",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "piiksuma",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "terrorist",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "muljetavaldav",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "purunema",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "tänapäeval",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "kuberner",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "rakett",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "alla jääma",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "aimama",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "vaimustunud",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "tõttu",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "visioon",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "selle asemel",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "rüütel",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "algama",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "õudusunenägu",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "olend",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "klient",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "tiiger",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "totter",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "kindlasti",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "ümber paigutama",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "prantslane",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "õppetund",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "teemant",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "maagiline",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "siia jääma",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "keegi",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "aplaus",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "ühendama",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "motiiv",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "pissima",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "välja minema",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "end kaitsma",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "legend",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "tilluke",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "jama",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "itaalia",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "koostööd tegema",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "nähtavus",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "uuesti",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "tegelikkus",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "juunior",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "mingi",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "elajas",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "pauk",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "parandus",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "briti",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "koosolek",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "tehniline",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "palkama",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "ära lõikama",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "välja arvutama",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "vastumeelselt",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "jaapani",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "nähtamatu",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "toru ära panema",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "robot",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "istuma",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "surnud",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "välja mõtlema",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "hiinlane",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "välja kannatama",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "ära viskama",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "kloun",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "bassein",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "miks",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "äge",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "komissar",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "faas",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "seif",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "mille eest",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "lõpuni viima",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "nälga surema",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "minema ajama",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "haavama",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "mängukaru",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "kõigepealt",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "laskemoon",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "tunnus",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "kola",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "mitte mingisugune",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "tulnukas",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "pääsema",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "kompliment",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "meedium",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "tempel",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "päevik",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "professionaalne",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "kinni siduma",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "nakatama",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "versioon",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "hopp",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "parun",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "valik",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "vastik",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "klassikaline",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "kulgema",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "assistent",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "igatsema",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "kasulik",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "kriuksuma",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "võlur",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "leitnant",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "loogiline",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "kauboi",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "veidrik",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "omapärane",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "usaldusväärsus",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "hambad",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "proovima",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "armastaja",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "jõuk",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "lesk",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "klient",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "itsitama",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "päkapikk",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "admiral",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "ainulaadne",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "õnnistus",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "perversne",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "motell",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "piraat",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "anonüümne",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "tagama",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "traagiline",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "piinamine",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "nool",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "üle",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "röövima",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "laenutama",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "põgenema",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "ära kasutama",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "jäljend",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "loll",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "kokku saama",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "muide",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "muidu",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "võluv",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "alatu",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "välja andma",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "lööma",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "vaatepilt",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "säästma",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "ai",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "võitja",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "teismeline",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "treener",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "tasakesi",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "vallaline",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "elajas",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "troon",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "riskantne",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "asuma",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "bandiit",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "hooaeg",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "ajastus",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "hakkama saama",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "veenduma",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "kiljuma",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "salapärane",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "jook",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "kaasa mängima",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "tohutu",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "teaduslik",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "kooma",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "teadvuseta",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "hai",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "sireen",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "tõld",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "uss",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "ette sõitma",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "Ameerika jalgpall",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "muljet avaldama",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "palkama",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "südameinfarkt",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "tsivilisatsioon",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "tähendama",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "lõppkokkuvõttes",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "viski",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "hull",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "süstikbuss",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "hertsog",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "juurdepääs",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "raksuma",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "sinna sõitma",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "eemal hoidma",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "inspireerima",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "moraalne",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "psühhiaater",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "lapsendama",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "kardinal",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "informaator",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "tätoveering",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "väga",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "džungel",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "strateegia",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "uppuma",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "mässaja",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "mitte kuhugi",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "purjus",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "pihtima",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "ähvardav",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "hurraa",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "vastu panema",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "tobu",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "välja uurima",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "süütus",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "andur",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "naabruskond",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "põhjustama",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "flirtima",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "laenama",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "tsiviilisik",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "sund",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "minema saama",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "magistrikraad",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "peaminister",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "episood",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "komplekt",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "kerjama",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "ainukordne",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "lahkumine",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "jaapanlane",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "galaktika",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "ülestõus",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "meloodia",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "argument",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "naiivne",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "koostööd tegema",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "koostama",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "lennuk",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "sahtel",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "registreerima",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "sisse tõmbama",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "hoidma",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "sigar",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "pesapall",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "järgi",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "puhas",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "kusjuures",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "tseremoonia",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "emotsioon",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "kokaiin",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "tõukama",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "isekas",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "valmis tegema",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "siia",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "maha matma",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "reis",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "lootusetu",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "katma",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "õhtusöök",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "sisse laskma",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "sektor",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "kreeka",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "abiellumine",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "antiikne",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "araabia",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "õrn",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "geneetiline",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "riknenud",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "marss",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "pöörane",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "hoog",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "sentimeeter",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "kombinatsioon",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "surnuks pussitama",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "halloween",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "justkui",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "tähelepanuväärne",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "põhjasaast",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "teine kord",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "nimetama",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "hukkama",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "profiil",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "uskumatu",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "kogu maailmas",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "lipp",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "lähenema",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "pärl",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "bioloogiline",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "kaasosaline",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "metsavaht",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "juur",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "produtsent",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "keeruline",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "suhtlema",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "ringi kõndima",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "orden",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "ulatus",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "kuju",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "sokk",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "kõuts",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "diviis",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "plahvatama",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "emme",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "vaal",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "põrnitsema",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "taevalik",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "pähe panema",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "rantšo",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "müra",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "mahaarvamine",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "programmeerima",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "õgima",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "lahkamine",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "segane",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "ette heitma",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "suursugune",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "määrama",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "provotseerima",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "nimetama",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "pääsema",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "prohvet",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "maffia",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "välja laskma",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "edasi elama",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "samurai",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "sagedus",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "tiksuma",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "lihtne",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "kade",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "staatus",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "jääkülm",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "pagendama",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "kaabakas",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "kommunist",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "põhinema",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "ära käkkima",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "itaallane",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "tasa",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "füüsiline",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "meister",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "lennujuhtimistorn",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "hankima",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "haldjas",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "pale",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "kokku hoidma",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "eemale astuma",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "teesklema",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "vahepeal",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "piinama",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "äratama",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "sisse tooma",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "asukoht",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "mööda laskma",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "üksindus",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "kaasa sõitma",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "ülemteener",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "varuma",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "kõlbama",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "kaabakas",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "droon",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "mehhiko",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "kõrts",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "skannima",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "välja jätma",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "karjumine",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "valitseja",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "deaktiveerima",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "kasvaja",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "järele tulema",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "sama",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "külastama",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "imema",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "niikuinii",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "valem",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "praegu",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "katoliku",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "britt",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "märkama",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "kaja",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "kiunuma",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "andekas",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "oh sa poiss",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "allianss",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "timukas",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "käsi käima",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "plekk",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "koju tulema",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "smugeldama",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "vahele jääma",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "sõõrik",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "võlu",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "depressioon",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "kokku varisema",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "rikkalik",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "piiskop",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "mõis",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "armastav",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "jagama",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "sissetungija",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "psühholoogiline",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "lesbi",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "küürutama",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "elektrooniline",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "üksteise vastu",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "edasi andma",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "hitt",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "kaubik",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "sekkuma",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "autogramm",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "armetu",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "soo",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "klammerduma",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "kasiino",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "terapeut",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "mõõde",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "kiirtee",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "ringi kõndima",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "psühhopaat",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "tundide kaupa",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "helikopter",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "siia tooma",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "kontroll",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "alustama",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "magustoit",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "valmis hoidma",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "vastu pidama",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "riietus",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "rammima",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "reaktiivlennuk",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "funktsioon",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "fui",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "alla tulema",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "tõusma",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "revolver",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "sisse nõudma",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "jagama",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "psüühiline",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "massiivne",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "välimus",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "sallima",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "logu",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "viltu minema",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "tänulikkus",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "tagasi saama",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "pistoda",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "finaal",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "astronaut",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "ressurss",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "loogika",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "kolisema",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "defineerima",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "igaüks",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "hirmu nahka ajama",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "esmaklassiline",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "ego",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "põgenemine",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "jänki",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "viima",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "hellitama",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "leidma",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "sisaldama",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "hulluks minema",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "kasu saama",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "puhuma",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "hais",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "ringi vaatamine",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "eksemplar",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "uurima",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "pühadus",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "peale karjuma",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "asendav",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "hallutsinatsioon",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "hirnuma",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "põõnama",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "vaatama",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "kehv",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "uimane",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "heastama",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "iiri",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "tüütu",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "dünamiit",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "all",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "pööre",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "riiklik",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "sviit",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "kiirustav",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "veebisait",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "vaatama",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "privileeg",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "sihik",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "kirglik",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "veranda",
+    "level": "B2"
+  },
+  {
+    "de": "infrage stellen",
+    "lv": "kahtluse alla seadma",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "seal seisma",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "ära jooksma",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "atentaat",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "avaldama",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "usaldama",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "pingutama",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "delikaatne",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "primitiivne",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "suurepärane",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "radar",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "aine",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "münti viskama",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "rebenenud",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "pappkast",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "paus",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "siia tulema",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "mitte mingil juhul",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "keskendumine",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "ette näitama",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "sultan",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "farmer",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "ära saatma",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "manus",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "turniir",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "kitsikus",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "uinak",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "seejuures",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "musitama",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "bluffima",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "sellest",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "sisse ehitama",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "ründaja",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "arhiiv",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "esialgu",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "liiga",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "jutlus",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "generaator",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "patrull",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "paljastama",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "medal",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "lutikas",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "poni",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "vabastama",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "rood",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "vrakk",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "impulss",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "invasioon",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "vaimne",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "katk",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "uurija",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "välja tegema",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "kohale jõudma",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "kellegi pärast",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "kaasama",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "araablane",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "homoseksuaalne",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "nõidus",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "eelarve",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "läbi astuma",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "komitee",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "raisakotkas",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "ära tundma",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "paraad",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "altar",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "alkohoolik",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "kuller",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "evakueerima",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "autojuht",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "poolteist",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "tema pärast",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig machen",
+    "lv": "üles leidma",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "kristlik",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "moto",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "rootsi",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "umbusklik",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "marru minema",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "selgeks tegema",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "kahetsusväärne",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "juhtuma",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "kemikaal",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "otsa sõitma",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "lobisema",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "kalju",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "e-kiri",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "proovesinemisel käima",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "džiip",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "kinni püüdma",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "kellaaeg",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "endast välja minema",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "müüt",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "hiiglaslik",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "identne",
+    "level": "B2"
   }
 ];
 

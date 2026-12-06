@@ -28753,6 +28753,4448 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "akar",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "-hoz",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "keresés",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "-nál",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "tíz",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "miből",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "minek",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "ezúttal",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "fogás",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "pocsék",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "farkas",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "mivel",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "szolga",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "kiló",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "letesz",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "euró",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "elfintorodik",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "kerítés",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "vitorla",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "rablás",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "infó",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "villa",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "szállás",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "megtérít",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "szint",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "fiú",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "őszinteség",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "perspektíva",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "unokatestvér",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "trombita",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "szédülő",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "letöröl",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "szolga",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "vonzerő",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "tészta",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "szolgálólány",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "miből",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "elkap",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "berlini",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "komód",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "megmetsz",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "uszkár",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "le",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "soron",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "elveszett",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "ördög",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "anya",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "rajta",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "apa",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "dollár",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "megöl",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "haver",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "kiderít",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "még egyszer",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "cucc",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "tábornok",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "főnök",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "elkap",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "árt",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "meggyilkol",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "valami",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "nyilvánvalóan",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "távoli",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "hátrahagy",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "ital",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "sors",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "felbukkan",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "lop",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "megbocsát",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "lelép",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "aggódó",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "amennyire",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "szörny",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "pihen",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "küldetés",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "üzlet",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "mire",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "bejön",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "odamegy",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "kijön",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "határozott",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "stop",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "herceg",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "hercegnő",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "tréfa",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "csodálatos",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "ezer",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "amerikai",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "angol",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "angyal",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "kard",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "őrület",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "átkozott",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "nem",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "fenék",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "sitt",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "amerikai",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "mérföld",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "előre lát",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "folytat",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "megszabadul",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "cella",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "valaki",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "mire",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "sebes",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "átkutat",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "máshol",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "orosz",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "font",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "bőg",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "elmegy",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "elszalad",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "óriás",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "felépít",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "zsidó",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "piszkos",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "megérint",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "kivesz",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "továbbra is",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "sztori",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "pap",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "mégis",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "orvosi",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "határozottan",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "világegyetem",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "legénység",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "belép",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "elvesz",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "Úristen",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "megáld",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "végigmond",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "teremt",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "gyáva",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "szexuális",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "benéz",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "aktivál",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "felnő",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "elképesztő",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "cent",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "kínai",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "paripa",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "ahelyett",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "továbbmegy",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "megátkoz",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "túsz",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "átver",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "harcos",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "császár",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "mögötte",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "spanyol",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "kitűnően",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "mi után",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "megnéz",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "felfegyverez",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "felügyelő",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "visszajön",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "letartóztat",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "düh",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "parancsnok",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "ezennel",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "bemegy",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "kísérlet",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "szerez",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "átok",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "drámai",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "birtok",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "kém",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "varázslat",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "örökkévalóság",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "eljár",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "könyörög",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "gróf",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "vécé",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "tönkretesz",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "szenátor",
+    "level": "B2"
+  },
+  {
+    "de": "zu Recht",
+    "lv": "joggal",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "kapcsolatba lép",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "legény",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "sípol",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "terrorista",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "lenyűgöző",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "eltörik",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "manapság",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "kormányzó",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "rakéta",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "alulmarad",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "sejt",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "lenyűgözött",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "miatt",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "látomás",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "helyette",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "lovag",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "elkezdődik",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "rémálom",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "teremtmény",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "ügyfél",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "tigris",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "ostoba",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "bizonyára",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "áthelyez",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "francia",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "lecke",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "gyémánt",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "varázslatos",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "itt marad",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "valaki",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "taps",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "egyesít",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "indíték",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "pisil",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "kimegy",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "védekezik",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "legenda",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "pici",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "hülyeség",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "olasz",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "együttműködik",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "látótávolság",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "újra",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "valóság",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "ifjabb",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "valamilyen",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "fenevad",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "durranás",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "javítás",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "brit",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "megbeszélés",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "műszaki",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "szerződtet",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "levág",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "kiszámít",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "kelletlenül",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "japán",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "láthatatlan",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "leteszi a telefont",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "robot",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "leül",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "elhunyt",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "kitalál",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "kínai",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "kibír",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "kidob",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "bohóc",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "medence",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "miért",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "durva",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "felügyelő",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "fázis",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "széf",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "mitől",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "végigvisz",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "éhen hal",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "elűz",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "megsebesít",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "plüssmaci",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "először",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "lőszer",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "jel",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "kacat",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "semmilyen",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "földönkívüli",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "elkerül",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "bók",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "médium",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "templom",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "napló",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "professzionális",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "megkötöz",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "megfertőz",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "változat",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "hopp",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "báró",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "lehetőség",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "undorító",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "klasszikus",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "lezajlik",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "asszisztens",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "vágyik",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "hasznos",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "nyikorog",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "varázsló",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "hadnagy",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "logikus",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "cowboy",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "különc",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "különös",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "megbízhatóság",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "fogsor",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "kipróbál",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "szerető",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "banda",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "özvegy",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "ügyfél",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "vihog",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "törpe",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "tengernagy",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "egyedülálló",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "áldás",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "perverz",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "motel",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "kalóz",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "névtelen",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "biztosít",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "tragikus",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "kínzás",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "nyíl",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "keresztül",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "kirabol",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "kölcsönad",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "megszökik",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "kihasznál",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "lenyomat",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "hülye",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "előteremt",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "apropó",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "egyébként",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "bájos",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "gonosz",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "kiszolgáltat",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "lecsap",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "látvány",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "megkímél",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "jaj",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "győztes",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "tinédzser",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "edző",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "óvatosan",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "szingli",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "fenevad",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "trón",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "kockázatos",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "elfoglal",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "bandita",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "évad",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "időzítés",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "megold",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "megbizonyosodik",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "visít",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "titokzatos",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "főzet",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "együtt játszik",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "óriási",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "tudományos",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "kóma",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "eszméletlen",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "cápa",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "sziréna",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "hintó",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "féreg",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "előáll",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "amerikai futball",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "lenyűgöz",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "felbérel",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "szívroham",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "civilizáció",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "jelent",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "végső soron",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "whisky",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "bolond",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "transzferjárat",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "herceg",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "hozzáférés",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "recseg",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "odautazik",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "távol tart",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "inspirál",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "erkölcsi",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "pszichiáter",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "örökbe fogad",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "bíboros",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "besúgó",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "tetoválás",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "sokszor",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "dzsungel",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "stratégia",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "elsüllyed",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "lázadó",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "sehová",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "részeg",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "gyón",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "fenyegető",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "hurrá",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "ellenáll",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "idióta",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "kiderít",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "ártatlanság",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "érzékelő",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "szomszédság",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "előidéz",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "flörtöl",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "kölcsönvesz",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "civil",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "kényszer",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "elszabadul",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "mesterfokozat",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "miniszterelnök",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "epizód",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "készlet",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "koldul",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "egyszeri",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "elutazás",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "japán",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "galaxis",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "felkelés",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "dallam",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "érv",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "naiv",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "együttműködik",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "elkészít",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "repülő",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "fiók",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "regisztrál",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "behúz",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "megőriz",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "szivar",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "baseball",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "szerint",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "tiszta",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "miközben",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "szertartás",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "érzelem",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "kokain",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "lök",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "önző",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "befejez",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "ide",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "elás",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "utazás",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "reménytelen",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "eltakar",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "vacsora",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "beenged",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "szektor",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "görög",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "házasság",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "antik",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "arab",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "gyengéd",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "genetikai",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "romlott",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "menetelés",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "őrült",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "roham",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "centiméter",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "kombináció",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "leszúr",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "halloween",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "úgyszólván",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "figyelemre méltó",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "söpredék",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "máskor",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "kinevez",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "kivégez",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "profil",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "hihetetlen",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "világszerte",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "zászló",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "közeledik",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "gyöngy",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "biológiai",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "bűntárs",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "vadőr",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "gyökér",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "producer",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "összetett",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "kommunikál",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "mászkál",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "kitüntetés",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "hatótávolság",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "szobor",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "bak",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "kandúr",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "hadosztály",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "felrobban",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "anyu",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "bálna",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "bámul",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "mennyei",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "feltesz",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "farm",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "zaj",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "levonás",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "programoz",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "falatozik",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "boncolás",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "dilis",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "szemére hány",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "előkelő",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "kitűz",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "provokál",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "elnevez",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "megúszik",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "próféta",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "maffia",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "kienged",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "tovább él",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "szamuráj",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "frekvencia",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "ketyeg",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "egyszerű",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "irigy",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "státusz",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "jéghideg",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "száműz",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "gazember",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "kommunista",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "alapul",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "elszúr",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "olasz",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "kvittek",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "fizikai",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "bajnok",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "irányítótorony",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "felhajt",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "tündér",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "arc",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "összetart",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "hátrál",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "színlel",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "időközben",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "gyötör",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "felébreszt",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "hoz",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "helyszín",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "elhibáz",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "magány",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "vele utazik",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "komornyik",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "felhalmoz",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "jó valamire",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "gonosztevő",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "drón",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "mexikói",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "csárda",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "beszkennel",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "kihagy",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "kiabálás",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "uralkodó",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "deaktivál",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "daganat",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "utánajön",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "ugyanaz",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "felkeres",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "szopogat",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "amúgy is",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "képlet",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "jelenleg",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "katolikus",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "brit",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "észrevesz",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "visszhang",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "nyöszörög",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "tehetséges",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "jaj istenem",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "szövetség",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "hóhér",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "megy",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "folt",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "hazajön",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "csempész",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "lebukik",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "fánk",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "báj",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "depresszió",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "összeomlik",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "bőséges",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "püspök",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "birtok",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "szeretetteljes",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "kapcsol",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "betolakodó",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "pszichológiai",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "leszbikus",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "lebukik",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "elektronikus",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "egymáshoz",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "továbbad",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "sláger",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "kisteherautó",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "beavatkozik",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "autogram",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "szánalmas",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "mocsár",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "kapaszkodik",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "kaszinó",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "terapeuta",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "dimenzió",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "autópálya",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "körbejár",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "pszichopata",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "órákig",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "helikopter",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "idehoz",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "ellenőrzés",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "belekezd",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "desszert",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "készenlétben tart",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "kibír",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "öltözék",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "beleütközik",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "sugárhajtású gép",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "funkció",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "fúj",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "lejön",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "felemelkedik",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "revolver",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "beszed",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "feloszt",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "pszichés",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "masszív",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "külső",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "kiáll",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "tragacs",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "balul sül el",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "hála",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "visszakap",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "tőr",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "döntő",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "űrhajós",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "erőforrás",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "logika",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "zörög",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "meghatároz",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "mindenki",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "félelmet kelt",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "első osztályú",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "egó",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "szökés",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "jenki",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "elvisz",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "táplál",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "megtalál",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "tartalmaz",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "megőrül",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "profitál",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "fúj",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "bűz",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "kémlelés",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "példány",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "kutat",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "szentség",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "rákiabál",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "helyettes",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "hallucináció",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "nyerít",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "alszik",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "megnéz",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "vacak",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "kábult",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "jóvátesz",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "ír",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "idegesítő",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "dinamit",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "alatta",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "fordulat",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "állami",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "lakosztály",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "elhamarkodott",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "weboldal",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "odanéz",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "kiváltság",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "célzóeszköz",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "szenvedélyes",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "veranda",
+    "level": "B2"
+  },
+  {
+    "de": "infrage stellen",
+    "lv": "megkérdőjelez",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "ott áll",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "elfut",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "merénylet",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "felfed",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "rábíz",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "megfeszít",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "kényes",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "primitív",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "kiváló",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "radar",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "anyag",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "pénzt feldob",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "szakadt",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "kartondoboz",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "szünet",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "idejön",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "semmiképp",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "koncentráció",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "megmutat",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "szultán",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "farmer",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "elküld",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "melléklet",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "torna",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "szűkösség",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "szundikálás",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "eközben",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "smárol",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "blöfföl",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "ebből",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "beépít",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "támadó",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "archívum",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "egyelőre",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "liga",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "prédikáció",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "generátor",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "járőr",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "leleplez",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "érem",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "poloska",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "póni",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "felszabadít",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "század",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "roncs",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "impulzus",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "invázió",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "spirituális",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "pestis",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "nyomozó",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "meghív",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "odaér",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "kedvéért",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "bevon",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "arab",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "homoszexuális",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "varázslás",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "költségvetés",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "benéz",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "bizottság",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "keselyű",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "felismer",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "felvonulás",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "oltár",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "alkoholista",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "futár",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "kiürít",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "sofőr",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "másfél",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "miatta",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig machen",
+    "lv": "felkutat",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "keresztény",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "mottó",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "svéd",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "gyanakvó",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "kiborul",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "tisztáz",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "sajnálatos",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "történik vele",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "vegyszer",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "elüt",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "fecseg",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "szikla",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "e-mail",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "meghallgatásra megy",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "terepjáró",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "elfog",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "pontos idő",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "kiakad",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "mítosz",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "gigantikus",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "azonos",
+    "level": "B2"
   }
 ];
 

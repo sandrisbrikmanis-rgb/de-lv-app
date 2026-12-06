@@ -80762,6 +80762,2692 @@ const B1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abbiegen",
+    "lv": "завивам • завия",
+    "level": "B1"
+  },
+  {
+    "de": "Abfalleimer",
+    "de_article": "der",
+    "de_plural": "die Abfalleimer",
+    "lv": "кофа за боклук",
+    "level": "B1"
+  },
+  {
+    "de": "abheben",
+    "lv": "тегля • изтегля",
+    "level": "B1"
+  },
+  {
+    "de": "abmachen",
+    "lv": "уговарям • уговоря",
+    "level": "B1"
+  },
+  {
+    "de": "Abo",
+    "de_article": "das",
+    "de_plural": "die Abos",
+    "lv": "абонамент",
+    "level": "B1"
+  },
+  {
+    "de": "Abonnement",
+    "de_article": "das",
+    "de_plural": "die Abonnements",
+    "lv": "абонамент",
+    "level": "B1"
+  },
+  {
+    "de": "abonnieren",
+    "lv": "абонирам се",
+    "level": "B1"
+  },
+  {
+    "de": "absolut",
+    "lv": "абсолютно",
+    "level": "B1"
+  },
+  {
+    "de": "abwaschen",
+    "lv": "мия чиниите • измия чиниите",
+    "level": "B1"
+  },
+  {
+    "de": "abwärts",
+    "lv": "надолу",
+    "level": "B1"
+  },
+  {
+    "de": "Akademie",
+    "de_article": "die",
+    "de_plural": "die Akademien",
+    "lv": "академия",
+    "level": "B1"
+  },
+  {
+    "de": "Akku",
+    "de_article": "der",
+    "de_plural": "die Akkus",
+    "lv": "батерия",
+    "level": "B1"
+  },
+  {
+    "de": "Alltag",
+    "de_article": "der",
+    "de_plural": "die Alltage",
+    "lv": "всекидневие",
+    "level": "B1"
+  },
+  {
+    "de": "Alphabet",
+    "de_article": "das",
+    "de_plural": "die Alphabete",
+    "lv": "азбука",
+    "level": "B1"
+  },
+  {
+    "de": "alternativ",
+    "lv": "алтернативен",
+    "level": "B1"
+  },
+  {
+    "de": "Amt",
+    "de_article": "das",
+    "de_plural": "die Ämter",
+    "lv": "служба",
+    "level": "B1"
+  },
+  {
+    "de": "Anbieter",
+    "de_article": "der",
+    "de_plural": "die Anbieter",
+    "lv": "доставчик",
+    "level": "B1"
+  },
+  {
+    "de": "anerkennen",
+    "lv": "признавам • призная",
+    "level": "B1"
+  },
+  {
+    "de": "anhaben",
+    "lv": "нося",
+    "level": "B1"
+  },
+  {
+    "de": "ankündigen",
+    "lv": "обявявам • обявя",
+    "level": "B1"
+  },
+  {
+    "de": "Annonce",
+    "de_article": "die",
+    "de_plural": "die Annoncen",
+    "lv": "обява",
+    "level": "B1"
+  },
+  {
+    "de": "Anrufbeantworter",
+    "de_article": "der",
+    "de_plural": "die Anrufbeantworter",
+    "lv": "телефонен секретар",
+    "level": "B1"
+  },
+  {
+    "de": "anschaffen",
+    "lv": "купувам • купя",
+    "level": "B1"
+  },
+  {
+    "de": "anschließen",
+    "lv": "свързвам • свържа",
+    "level": "B1"
+  },
+  {
+    "de": "anschnallen",
+    "lv": "закопчавам колана • закопчая колана",
+    "level": "B1"
+  },
+  {
+    "de": "ansprechen",
+    "lv": "заговарям • заговоря",
+    "level": "B1"
+  },
+  {
+    "de": "Anspruch",
+    "de_article": "der",
+    "de_plural": "die Ansprüche",
+    "lv": "претенция",
+    "level": "B1"
+  },
+  {
+    "de": "Antwortbogen",
+    "de_article": "der",
+    "de_plural": "die Antwortbogen",
+    "lv": "лист за отговори",
+    "level": "B1"
+  },
+  {
+    "de": "Anwältin",
+    "de_article": "die",
+    "de_plural": "die Anwältinnen",
+    "lv": "адвокатка",
+    "level": "B1"
+  },
+  {
+    "de": "anzeigen",
+    "lv": "подавам сигнал • подам сигнал",
+    "level": "B1"
+  },
+  {
+    "de": "Arbeitsstelle",
+    "de_article": "die",
+    "de_plural": "die Arbeitsstellen",
+    "lv": "работно място",
+    "level": "B1"
+  },
+  {
+    "de": "Architekt",
+    "de_article": "der",
+    "de_plural": "die Architekten",
+    "lv": "архитект",
+    "level": "B1"
+  },
+  {
+    "de": "aufschreiben",
+    "lv": "записвам • запиша",
+    "level": "B1"
+  },
+  {
+    "de": "aufwachen",
+    "lv": "събуждам се • събудя се",
+    "level": "B1"
+  },
+  {
+    "de": "Ausdruck",
+    "de_article": "der",
+    "de_plural": "die Ausdrücke",
+    "lv": "израз",
+    "level": "B1"
+  },
+  {
+    "de": "ausdrucken",
+    "lv": "разпечатвам • разпечатам",
+    "level": "B1"
+  },
+  {
+    "de": "auseinander",
+    "lv": "разделени",
+    "level": "B1"
+  },
+  {
+    "de": "Ausfahrt",
+    "de_article": "die",
+    "de_plural": "die Ausfahrten",
+    "lv": "изход",
+    "level": "B1"
+  },
+  {
+    "de": "ausfallen",
+    "lv": "отменя се • отмени се",
+    "level": "B1"
+  },
+  {
+    "de": "Ausgabe",
+    "de_article": "die",
+    "de_plural": "die Ausgaben",
+    "lv": "издание",
+    "level": "B1"
+  },
+  {
+    "de": "Aushilfe",
+    "de_article": "die",
+    "de_plural": "die Aushilfen",
+    "lv": "временен работник",
+    "level": "B1"
+  },
+  {
+    "de": "ausländisch",
+    "lv": "чуждестранен",
+    "level": "B1"
+  },
+  {
+    "de": "Ausnahme",
+    "de_article": "die",
+    "de_plural": "die Ausnahmen",
+    "lv": "изключение",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichen",
+    "lv": "стигам • стигна",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichend",
+    "lv": "достатъчен",
+    "level": "B1"
+  },
+  {
+    "de": "ausrichten",
+    "lv": "предавам • предам",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließen",
+    "lv": "изключвам • изключа",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließlich",
+    "lv": "изключително",
+    "level": "B1"
+  },
+  {
+    "de": "außen",
+    "lv": "отвън",
+    "level": "B1"
+  },
+  {
+    "de": "Azubi",
+    "de_article": "der",
+    "de_plural": "die Azubis",
+    "lv": "чирак",
+    "level": "B1"
+  },
+  {
+    "de": "Badewanne",
+    "de_article": "die",
+    "de_plural": "die Badewannen",
+    "lv": "вана",
+    "level": "B1"
+  },
+  {
+    "de": "Bauernhof",
+    "de_article": "der",
+    "de_plural": "die Bauernhöfe",
+    "lv": "ферма",
+    "level": "B1"
+  },
+  {
+    "de": "beantragen",
+    "lv": "подавам заявление за • подам заявление за",
+    "level": "B1"
+  },
+  {
+    "de": "Bedienungsanleitung",
+    "de_article": "die",
+    "de_plural": "die Bedienungsanleitungen",
+    "lv": "ръководство за употреба",
+    "level": "B1"
+  },
+  {
+    "de": "befriedigend",
+    "lv": "задоволителен",
+    "level": "B1"
+  },
+  {
+    "de": "begeistert",
+    "lv": "въодушевен",
+    "level": "B1"
+  },
+  {
+    "de": "begrenzt",
+    "lv": "ограничен",
+    "level": "B1"
+  },
+  {
+    "de": "Begründung",
+    "de_article": "die",
+    "de_plural": "die Begründungen",
+    "lv": "обосновка",
+    "level": "B1"
+  },
+  {
+    "de": "Beleg",
+    "de_article": "der",
+    "de_plural": "die Belege",
+    "lv": "касова бележка",
+    "level": "B1"
+  },
+  {
+    "de": "beruflich",
+    "lv": "професионален",
+    "level": "B1"
+  },
+  {
+    "de": "Berufsschule",
+    "de_article": "die",
+    "de_plural": "die Berufsschulen",
+    "lv": "професионално училище",
+    "level": "B1"
+  },
+  {
+    "de": "Besprechung",
+    "de_article": "die",
+    "de_plural": "die Besprechungen",
+    "lv": "съвещание",
+    "level": "B1"
+  },
+  {
+    "de": "Bestätigung",
+    "de_article": "die",
+    "de_plural": "die Bestätigungen",
+    "lv": "потвърждение",
+    "level": "B1"
+  },
+  {
+    "de": "betreuen",
+    "lv": "грижа се за • погрижа се за",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuer",
+    "de_article": "der",
+    "de_plural": "die Betreuer",
+    "lv": "лице, полагащо грижи",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuung",
+    "de_article": "die",
+    "de_plural": "die Betreuungen",
+    "lv": "грижа",
+    "level": "B1"
+  },
+  {
+    "de": "Betriebsrätin",
+    "de_article": "die",
+    "de_plural": "die Betriebsrätinnen",
+    "lv": "членка на работническия съвет",
+    "level": "B1"
+  },
+  {
+    "de": "betrunken",
+    "lv": "пиян",
+    "level": "B1"
+  },
+  {
+    "de": "Bikini",
+    "de_article": "der",
+    "de_plural": "die Bikinis",
+    "lv": "бикини",
+    "level": "B1"
+  },
+  {
+    "de": "Biologie",
+    "de_article": "die",
+    "lv": "биология",
+    "level": "B1"
+  },
+  {
+    "de": "bloggen",
+    "lv": "пиша блог",
+    "level": "B1"
+  },
+  {
+    "de": "Broschüre",
+    "de_article": "die",
+    "de_plural": "die Broschüren",
+    "lv": "брошура",
+    "level": "B1"
+  },
+  {
+    "de": "Buffet",
+    "de_article": "das",
+    "de_plural": "die Buffets",
+    "lv": "бюфет",
+    "level": "B1"
+  },
+  {
+    "de": "Bundeskanzler",
+    "de_article": "der",
+    "de_plural": "die Bundeskanzler",
+    "lv": "федерален канцлер",
+    "level": "B1"
+  },
+  {
+    "de": "Bundespräsident",
+    "de_article": "der",
+    "de_plural": "die Bundespräsidenten",
+    "lv": "федерален президент",
+    "level": "B1"
+  },
+  {
+    "de": "Bundesrat",
+    "de_article": "der",
+    "de_plural": "die Bundesräte",
+    "lv": "Бундесрат",
+    "level": "B1"
+  },
+  {
+    "de": "Bundestag",
+    "de_article": "der",
+    "de_plural": "die Bundestage",
+    "lv": "Бундестаг",
+    "level": "B1"
+  },
+  {
+    "de": "Bürgermeister",
+    "de_article": "der",
+    "de_plural": "die Bürgermeister",
+    "lv": "кмет",
+    "level": "B1"
+  },
+  {
+    "de": "chic",
+    "lv": "шик",
+    "level": "B1"
+  },
+  {
+    "de": "City",
+    "de_article": "die",
+    "de_plural": "die Citys",
+    "lv": "център на града",
+    "level": "B1"
+  },
+  {
+    "de": "Cola",
+    "de_article": "das",
+    "de_plural": "die Colas",
+    "lv": "кола",
+    "level": "B1"
+  },
+  {
+    "de": "cool",
+    "lv": "страхотен",
+    "level": "B1"
+  },
+  {
+    "de": "Couch",
+    "de_article": "die",
+    "de_plural": "die Couchs",
+    "lv": "диван",
+    "level": "B1"
+  },
+  {
+    "de": "Daten",
+    "de_article": "die",
+    "lv": "данни",
+    "level": "B1"
+  },
+  {
+    "de": "dauernd",
+    "lv": "постоянно",
+    "level": "B1"
+  },
+  {
+    "de": "dekorieren",
+    "lv": "украсявам • украся",
+    "level": "B1"
+  },
+  {
+    "de": "Dessert",
+    "de_article": "das",
+    "de_plural": "die Desserts",
+    "lv": "десерт",
+    "level": "B1"
+  },
+  {
+    "de": "digital",
+    "lv": "цифров",
+    "level": "B1"
+  },
+  {
+    "de": "Diskothek",
+    "de_article": "die",
+    "de_plural": "die Diskotheken",
+    "lv": "дискотека",
+    "level": "B1"
+  },
+  {
+    "de": "Distanz",
+    "de_article": "die",
+    "de_plural": "die Distanzen",
+    "lv": "разстояние",
+    "level": "B1"
+  },
+  {
+    "de": "DVD",
+    "de_article": "die",
+    "de_plural": "die DVDs",
+    "lv": "DVD",
+    "level": "B1"
+  },
+  {
+    "de": "Einbrecher",
+    "de_article": "der",
+    "de_plural": "die Einbrecher",
+    "lv": "взломаджия",
+    "level": "B1"
+  },
+  {
+    "de": "Einbruch",
+    "de_article": "der",
+    "de_plural": "die Einbrüche",
+    "lv": "взлом",
+    "level": "B1"
+  },
+  {
+    "de": "Einfall",
+    "de_article": "der",
+    "de_plural": "die Einfälle",
+    "lv": "идея",
+    "level": "B1"
+  },
+  {
+    "de": "einschließlich",
+    "lv": "включително",
+    "level": "B1"
+  },
+  {
+    "de": "einzahlen",
+    "lv": "внасям • внеса",
+    "level": "B1"
+  },
+  {
+    "de": "Einzahlung",
+    "de_article": "die",
+    "de_plural": "die Einzahlungen",
+    "lv": "вноска",
+    "level": "B1"
+  },
+  {
+    "de": "Elefant",
+    "de_article": "der",
+    "de_plural": "die Elefanten",
+    "lv": "слон",
+    "level": "B1"
+  },
+  {
+    "de": "Entlassung",
+    "de_article": "die",
+    "de_plural": "die Entlassungen",
+    "lv": "уволнение",
+    "level": "B1"
+  },
+  {
+    "de": "Entscheidung",
+    "de_article": "die",
+    "de_plural": "die Entscheidungen",
+    "lv": "решение",
+    "level": "B1"
+  },
+  {
+    "de": "entsorgen",
+    "lv": "изхвърлям • изхвърля",
+    "level": "B1"
+  },
+  {
+    "de": "Enttäuschung",
+    "de_article": "die",
+    "de_plural": "die Enttäuschungen",
+    "lv": "разочарование",
+    "level": "B1"
+  },
+  {
+    "de": "Erholung",
+    "de_article": "die",
+    "lv": "почивка",
+    "level": "B1"
+  },
+  {
+    "de": "Erhöhung",
+    "de_article": "die",
+    "de_plural": "die Erhöhungen",
+    "lv": "повишение",
+    "level": "B1"
+  },
+  {
+    "de": "erkältet",
+    "lv": "настинал",
+    "level": "B1"
+  },
+  {
+    "de": "Erlebnis",
+    "de_article": "das",
+    "de_plural": "die Erlebnisse",
+    "lv": "преживяване",
+    "level": "B1"
+  },
+  {
+    "de": "ernsthaft",
+    "lv": "сериозен",
+    "level": "B1"
+  },
+  {
+    "de": "Fachfrau",
+    "de_article": "die",
+    "de_plural": "die Fachfrauen",
+    "lv": "специалистка",
+    "level": "B1"
+  },
+  {
+    "de": "Fachmann",
+    "de_article": "der",
+    "de_plural": "die Fachleute",
+    "lv": "специалист",
+    "level": "B1"
+  },
+  {
+    "de": "fair",
+    "lv": "честен",
+    "level": "B1"
+  },
+  {
+    "de": "Faktor",
+    "de_article": "der",
+    "de_plural": "die Faktoren",
+    "lv": "фактор",
+    "level": "B1"
+  },
+  {
+    "de": "Fantasie",
+    "de_article": "die",
+    "de_plural": "die Fantasien",
+    "lv": "въображение",
+    "level": "B1"
+  },
+  {
+    "de": "farbig",
+    "lv": "цветен",
+    "level": "B1"
+  },
+  {
+    "de": "feststehen",
+    "lv": "решено е",
+    "level": "B1"
+  },
+  {
+    "de": "feucht",
+    "lv": "влажен",
+    "level": "B1"
+  },
+  {
+    "de": "Feuerwehr",
+    "de_article": "die",
+    "de_plural": "die Feuerwehren",
+    "lv": "пожарна",
+    "level": "B1"
+  },
+  {
+    "de": "finanziell",
+    "lv": "финансов",
+    "level": "B1"
+  },
+  {
+    "de": "Fitness",
+    "de_article": "die",
+    "lv": "фитнес",
+    "level": "B1"
+  },
+  {
+    "de": "flexibel",
+    "lv": "гъвкав",
+    "level": "B1"
+  },
+  {
+    "de": "Forderung",
+    "de_article": "die",
+    "de_plural": "die Forderungen",
+    "lv": "искане",
+    "level": "B1"
+  },
+  {
+    "de": "Forschung",
+    "de_article": "die",
+    "de_plural": "die Forschungen",
+    "lv": "изследване",
+    "level": "B1"
+  },
+  {
+    "de": "Fortbildung",
+    "de_article": "die",
+    "de_plural": "die Fortbildungen",
+    "lv": "повишаване на квалификацията",
+    "level": "B1"
+  },
+  {
+    "de": "Fortsetzung",
+    "de_article": "die",
+    "de_plural": "die Fortsetzungen",
+    "lv": "продължение",
+    "level": "B1"
+  },
+  {
+    "de": "Forum",
+    "de_article": "das",
+    "de_plural": "die Foren",
+    "lv": "форум",
+    "level": "B1"
+  },
+  {
+    "de": "Friede",
+    "de_article": "der",
+    "de_plural": "die Frieden",
+    "lv": "мир",
+    "level": "B1"
+  },
+  {
+    "de": "Fußgängerzone",
+    "de_article": "die",
+    "de_plural": "die Fußgängerzonen",
+    "lv": "пешеходна зона",
+    "level": "B1"
+  },
+  {
+    "de": "fällig",
+    "lv": "дължим",
+    "level": "B1"
+  },
+  {
+    "de": "Förderung",
+    "de_article": "die",
+    "de_plural": "die Förderungen",
+    "lv": "подкрепа",
+    "level": "B1"
+  },
+  {
+    "de": "garantieren",
+    "lv": "гарантирам",
+    "level": "B1"
+  },
+  {
+    "de": "Gehsteig",
+    "de_article": "der",
+    "de_plural": "die Gehsteige",
+    "lv": "тротоар",
+    "level": "B1"
+  },
+  {
+    "de": "Geldautomat",
+    "de_article": "der",
+    "de_plural": "die Geldautomaten",
+    "lv": "банкомат",
+    "level": "B1"
+  },
+  {
+    "de": "genauso",
+    "lv": "точно така",
+    "level": "B1"
+  },
+  {
+    "de": "genehmigen",
+    "lv": "одобрявам • одобря",
+    "level": "B1"
+  },
+  {
+    "de": "geschieden",
+    "lv": "разведен",
+    "level": "B1"
+  },
+  {
+    "de": "gewöhnt",
+    "lv": "свикнал",
+    "level": "B1"
+  },
+  {
+    "de": "Girokonto",
+    "de_article": "das",
+    "de_plural": "die Girokonten",
+    "lv": "разплащателна сметка",
+    "level": "B1"
+  },
+  {
+    "de": "Gitarre",
+    "de_article": "die",
+    "de_plural": "die Gitarren",
+    "lv": "китара",
+    "level": "B1"
+  },
+  {
+    "de": "gleichfalls",
+    "lv": "взаимно",
+    "level": "B1"
+  },
+  {
+    "de": "Golf",
+    "de_article": "das",
+    "lv": "голф",
+    "level": "B1"
+  },
+  {
+    "de": "Golfspiel",
+    "de_article": "das",
+    "de_plural": "die Golfspiele",
+    "lv": "игра на голф",
+    "level": "B1"
+  },
+  {
+    "de": "googeln",
+    "lv": "гугълвам",
+    "level": "B1"
+  },
+  {
+    "de": "Grafik",
+    "de_article": "die",
+    "de_plural": "die Grafiken",
+    "lv": "графика",
+    "level": "B1"
+  },
+  {
+    "de": "gucken",
+    "lv": "гледам • погледна",
+    "level": "B1"
+  },
+  {
+    "de": "Halbpension",
+    "de_article": "die",
+    "lv": "полупансион",
+    "level": "B1"
+  },
+  {
+    "de": "Hausmeister",
+    "de_article": "der",
+    "de_plural": "die Hausmeister",
+    "lv": "домоуправител",
+    "level": "B1"
+  },
+  {
+    "de": "Haustier",
+    "de_article": "das",
+    "de_plural": "die Haustiere",
+    "lv": "домашен любимец",
+    "level": "B1"
+  },
+  {
+    "de": "Hersteller",
+    "de_article": "der",
+    "de_plural": "die Hersteller",
+    "lv": "производител",
+    "level": "B1"
+  },
+  {
+    "de": "Hilfsmittel",
+    "de_article": "das",
+    "de_plural": "die Hilfsmittel",
+    "lv": "помощно средство",
+    "level": "B1"
+  },
+  {
+    "de": "hinterher",
+    "lv": "след това",
+    "level": "B1"
+  },
+  {
+    "de": "hinweisen",
+    "lv": "посочвам • посоча",
+    "level": "B1"
+  },
+  {
+    "de": "hochladen",
+    "lv": "качвам • кача",
+    "level": "B1"
+  },
+  {
+    "de": "hupen",
+    "lv": "свиря с клаксона • изсвиря с клаксона",
+    "level": "B1"
+  },
+  {
+    "de": "Hühnchen",
+    "de_article": "das",
+    "de_plural": "die Hühnchen",
+    "lv": "пиле",
+    "level": "B1"
+  },
+  {
+    "de": "Infektion",
+    "de_article": "die",
+    "de_plural": "die Infektionen",
+    "lv": "инфекция",
+    "level": "B1"
+  },
+  {
+    "de": "Ingenieur",
+    "de_article": "der",
+    "de_plural": "die Ingenieure",
+    "lv": "инженер",
+    "level": "B1"
+  },
+  {
+    "de": "inklusive",
+    "lv": "включително",
+    "level": "B1"
+  },
+  {
+    "de": "installieren",
+    "lv": "инсталирам",
+    "level": "B1"
+  },
+  {
+    "de": "Integration",
+    "de_article": "die",
+    "de_plural": "die Integrationen",
+    "lv": "интеграция",
+    "level": "B1"
+  },
+  {
+    "de": "Intensivkurs",
+    "de_article": "der",
+    "de_plural": "die Intensivkurse",
+    "lv": "интензивен курс",
+    "level": "B1"
+  },
+  {
+    "de": "interkulturell",
+    "lv": "междукултурен",
+    "level": "B1"
+  },
+  {
+    "de": "irgendwann",
+    "lv": "някой ден",
+    "level": "B1"
+  },
+  {
+    "de": "Jahrtausend",
+    "de_article": "das",
+    "de_plural": "die Jahrtausende",
+    "lv": "хилядолетие",
+    "level": "B1"
+  },
+  {
+    "de": "jederzeit",
+    "lv": "по всяко време",
+    "level": "B1"
+  },
+  {
+    "de": "jeweils",
+    "lv": "всеки път",
+    "level": "B1"
+  },
+  {
+    "de": "Jugendherberge",
+    "de_article": "die",
+    "de_plural": "die Jugendherbergen",
+    "lv": "младежки хостел",
+    "level": "B1"
+  },
+  {
+    "de": "kaputtmachen",
+    "lv": "счупвам • счупя",
+    "level": "B1"
+  },
+  {
+    "de": "Kennzeichen",
+    "de_article": "das",
+    "de_plural": "die Kennzeichen",
+    "lv": "регистрационен номер",
+    "level": "B1"
+  },
+  {
+    "de": "Killer",
+    "de_article": "der",
+    "de_plural": "die Killer",
+    "lv": "убиец",
+    "level": "B1"
+  },
+  {
+    "de": "Kindertagesstätte",
+    "de_article": "die",
+    "de_plural": "die Kindertagesstätten",
+    "lv": "детска градина",
+    "level": "B1"
+  },
+  {
+    "de": "Klassenarbeit",
+    "de_article": "die",
+    "de_plural": "die Klassenarbeiten",
+    "lv": "класна работа",
+    "level": "B1"
+  },
+  {
+    "de": "Klick",
+    "de_article": "der",
+    "de_plural": "die Klicks",
+    "lv": "клик",
+    "level": "B1"
+  },
+  {
+    "de": "Kloß",
+    "de_article": "der",
+    "de_plural": "die Klöße",
+    "lv": "кнедла",
+    "level": "B1"
+  },
+  {
+    "de": "Kneipe",
+    "de_article": "die",
+    "de_plural": "die Kneipen",
+    "lv": "кръчма",
+    "level": "B1"
+  },
+  {
+    "de": "Knödel",
+    "de_article": "der",
+    "de_plural": "die Knödel",
+    "lv": "кнедла",
+    "level": "B1"
+  },
+  {
+    "de": "Kommunikation",
+    "de_article": "die",
+    "de_plural": "die Kommunikationen",
+    "lv": "общуване",
+    "level": "B1"
+  },
+  {
+    "de": "Konkurrenz",
+    "de_article": "die",
+    "de_plural": "die Konkurrenzen",
+    "lv": "конкуренция",
+    "level": "B1"
+  },
+  {
+    "de": "konservativ",
+    "lv": "консервативен",
+    "level": "B1"
+  },
+  {
+    "de": "konsumieren",
+    "lv": "консумирам",
+    "level": "B1"
+  },
+  {
+    "de": "Kontinent",
+    "de_article": "der",
+    "de_plural": "die Kontinente",
+    "lv": "континент",
+    "level": "B1"
+  },
+  {
+    "de": "kopieren",
+    "lv": "копирам",
+    "level": "B1"
+  },
+  {
+    "de": "Kopierer",
+    "de_article": "der",
+    "de_plural": "die Kopierer",
+    "lv": "копирна машина",
+    "level": "B1"
+  },
+  {
+    "de": "korrigieren",
+    "lv": "поправям • поправя",
+    "level": "B1"
+  },
+  {
+    "de": "Kraftfahrzeug",
+    "de_article": "das",
+    "de_plural": "die Kraftfahrzeuge",
+    "lv": "моторно превозно средство",
+    "level": "B1"
+  },
+  {
+    "de": "Kranke",
+    "de_article": "der",
+    "de_plural": "die Kranken",
+    "lv": "болен",
+    "level": "B1"
+  },
+  {
+    "de": "Krankenwagen",
+    "de_article": "der",
+    "de_plural": "die Krankenwagen",
+    "lv": "линейка",
+    "level": "B1"
+  },
+  {
+    "de": "kritisch",
+    "lv": "критичен",
+    "level": "B1"
+  },
+  {
+    "de": "Kunststoff",
+    "de_article": "der",
+    "de_plural": "die Kunststoffe",
+    "lv": "пластмаса",
+    "level": "B1"
+  },
+  {
+    "de": "Kursleiter",
+    "de_article": "der",
+    "de_plural": "die Kursleiter",
+    "lv": "ръководител на курса",
+    "level": "B1"
+  },
+  {
+    "de": "Laster",
+    "de_article": "der",
+    "de_plural": "die Laster",
+    "lv": "камион",
+    "level": "B1"
+  },
+  {
+    "de": "Lehrstelle",
+    "de_article": "die",
+    "de_plural": "die Lehrstellen",
+    "lv": "място за чирак",
+    "level": "B1"
+  },
+  {
+    "de": "Lerner",
+    "de_article": "der",
+    "de_plural": "die Lerner",
+    "lv": "обучаващ се",
+    "level": "B1"
+  },
+  {
+    "de": "Lexikon",
+    "de_article": "das",
+    "de_plural": "die Lexika",
+    "lv": "енциклопедия",
+    "level": "B1"
+  },
+  {
+    "de": "Lift",
+    "de_article": "der",
+    "de_plural": "die Lifte",
+    "lv": "асансьор",
+    "level": "B1"
+  },
+  {
+    "de": "lila",
+    "lv": "лилав",
+    "level": "B1"
+  },
+  {
+    "de": "live",
+    "lv": "на живо",
+    "level": "B1"
+  },
+  {
+    "de": "Mahnung",
+    "de_article": "die",
+    "de_plural": "die Mahnungen",
+    "lv": "напомнително писмо",
+    "level": "B1"
+  },
+  {
+    "de": "mailen",
+    "lv": "пиша имейл • напиша имейл",
+    "level": "B1"
+  },
+  {
+    "de": "Manager",
+    "de_article": "der",
+    "de_plural": "die Manager",
+    "lv": "мениджър",
+    "level": "B1"
+  },
+  {
+    "de": "Mathe",
+    "de_article": "die",
+    "lv": "математика",
+    "level": "B1"
+  },
+  {
+    "de": "maximal",
+    "lv": "максимално",
+    "level": "B1"
+  },
+  {
+    "de": "Medien",
+    "de_article": "die",
+    "lv": "медии",
+    "level": "B1"
+  },
+  {
+    "de": "Methode",
+    "de_article": "die",
+    "de_plural": "die Methoden",
+    "lv": "метод",
+    "level": "B1"
+  },
+  {
+    "de": "Metropole",
+    "de_article": "die",
+    "de_plural": "die Metropolen",
+    "lv": "мегаполис",
+    "level": "B1"
+  },
+  {
+    "de": "Metzger",
+    "de_article": "der",
+    "de_plural": "die Metzger",
+    "lv": "месар",
+    "level": "B1"
+  },
+  {
+    "de": "Mieter",
+    "de_article": "der",
+    "de_plural": "die Mieter",
+    "lv": "наемател",
+    "level": "B1"
+  },
+  {
+    "de": "Migrant",
+    "de_article": "der",
+    "de_plural": "die Migranten",
+    "lv": "мигрант",
+    "level": "B1"
+  },
+  {
+    "de": "Migration",
+    "de_article": "die",
+    "de_plural": "die Migrationen",
+    "lv": "миграция",
+    "level": "B1"
+  },
+  {
+    "de": "Milliarde",
+    "de_article": "die",
+    "de_plural": "die Milliarden",
+    "lv": "милиард",
+    "level": "B1"
+  },
+  {
+    "de": "Mineralwasser",
+    "de_article": "das",
+    "de_plural": "die Mineralwässer",
+    "lv": "минерална вода",
+    "level": "B1"
+  },
+  {
+    "de": "minimal",
+    "lv": "минимален",
+    "level": "B1"
+  },
+  {
+    "de": "Minister",
+    "de_article": "der",
+    "de_plural": "die Minister",
+    "lv": "министър",
+    "level": "B1"
+  },
+  {
+    "de": "mittags",
+    "lv": "на обяд",
+    "level": "B1"
+  },
+  {
+    "de": "Mittelschule",
+    "de_article": "die",
+    "de_plural": "die Mittelschulen",
+    "lv": "средно училище",
+    "level": "B1"
+  },
+  {
+    "de": "Mobilität",
+    "de_article": "die",
+    "lv": "мобилност",
+    "level": "B1"
+  },
+  {
+    "de": "Mobiltelefon",
+    "de_article": "das",
+    "de_plural": "die Mobiltelefone",
+    "lv": "мобилен телефон",
+    "level": "B1"
+  },
+  {
+    "de": "Moderator",
+    "de_article": "der",
+    "de_plural": "die Moderatoren",
+    "lv": "водещ",
+    "level": "B1"
+  },
+  {
+    "de": "Modul",
+    "de_article": "das",
+    "de_plural": "die Module",
+    "lv": "модул",
+    "level": "B1"
+  },
+  {
+    "de": "Mountainbike",
+    "de_article": "das",
+    "de_plural": "die Mountainbikes",
+    "lv": "планински велосипед",
+    "level": "B1"
+  },
+  {
+    "de": "Müllabfuhr",
+    "de_article": "die",
+    "de_plural": "die Müllabfuhren",
+    "lv": "извозване на боклука",
+    "level": "B1"
+  },
+  {
+    "de": "Mülltonne",
+    "de_article": "die",
+    "de_plural": "die Mülltonnen",
+    "lv": "контейнер за боклук",
+    "level": "B1"
+  },
+  {
+    "de": "Müsli",
+    "de_article": "das",
+    "de_plural": "die Müslis",
+    "lv": "мюсли",
+    "level": "B1"
+  },
+  {
+    "de": "Nachhilfe",
+    "de_article": "die",
+    "de_plural": "die Nachhilfen",
+    "lv": "частни уроци",
+    "level": "B1"
+  },
+  {
+    "de": "national",
+    "lv": "национален",
+    "level": "B1"
+  },
+  {
+    "de": "Nationalfeiertag",
+    "de_article": "der",
+    "de_plural": "die Nationalfeiertage",
+    "lv": "национален празник",
+    "level": "B1"
+  },
+  {
+    "de": "Netzwerk",
+    "de_article": "das",
+    "de_plural": "die Netzwerke",
+    "lv": "мрежа",
+    "level": "B1"
+  },
+  {
+    "de": "neulich",
+    "lv": "наскоро",
+    "level": "B1"
+  },
+  {
+    "de": "nirgendwo",
+    "lv": "никъде",
+    "level": "B1"
+  },
+  {
+    "de": "normalerweise",
+    "lv": "обикновено",
+    "level": "B1"
+  },
+  {
+    "de": "Notruf",
+    "de_article": "der",
+    "de_plural": "die Notrufe",
+    "lv": "спешно повикване",
+    "level": "B1"
+  },
+  {
+    "de": "nützen",
+    "lv": "полезен съм",
+    "level": "B1"
+  },
+  {
+    "de": "okay",
+    "lv": "добре",
+    "level": "B1"
+  },
+  {
+    "de": "operieren",
+    "lv": "оперирам",
+    "level": "B1"
+  },
+  {
+    "de": "Ostsee",
+    "de_article": "die",
+    "lv": "Балтийско море",
+    "level": "B1"
+  },
+  {
+    "de": "passiv",
+    "lv": "пасивен",
+    "level": "B1"
+  },
+  {
+    "de": "pauschal",
+    "lv": "като цяло",
+    "level": "B1"
+  },
+  {
+    "de": "Personalien",
+    "de_article": "die",
+    "lv": "лични данни",
+    "level": "B1"
+  },
+  {
+    "de": "Pfleger",
+    "de_article": "der",
+    "de_plural": "die Pfleger",
+    "lv": "болногледач",
+    "level": "B1"
+  },
+  {
+    "de": "Pinguin",
+    "de_article": "der",
+    "de_plural": "die Pinguine",
+    "lv": "пингвин",
+    "level": "B1"
+  },
+  {
+    "de": "Planung",
+    "de_article": "die",
+    "de_plural": "die Planungen",
+    "lv": "планиране",
+    "level": "B1"
+  },
+  {
+    "de": "Plastik",
+    "de_article": "das",
+    "lv": "пластмаса",
+    "level": "B1"
+  },
+  {
+    "de": "Plattform",
+    "de_article": "die",
+    "de_plural": "die Plattformen",
+    "lv": "платформа",
+    "level": "B1"
+  },
+  {
+    "de": "Praktikant",
+    "de_article": "der",
+    "de_plural": "die Praktikanten",
+    "lv": "стажант",
+    "level": "B1"
+  },
+  {
+    "de": "Profi",
+    "de_article": "der",
+    "de_plural": "die Profis",
+    "lv": "професионалист",
+    "level": "B1"
+  },
+  {
+    "de": "Profisportler",
+    "de_article": "der",
+    "de_plural": "die Profisportler",
+    "lv": "професионален спортист",
+    "level": "B1"
+  },
+  {
+    "de": "prost",
+    "lv": "наздраве",
+    "level": "B1"
+  },
+  {
+    "de": "Protest",
+    "de_article": "der",
+    "de_plural": "die Proteste",
+    "lv": "протест",
+    "level": "B1"
+  },
+  {
+    "de": "Präsentation",
+    "de_article": "die",
+    "de_plural": "die Präsentationen",
+    "lv": "презентация",
+    "level": "B1"
+  },
+  {
+    "de": "präsentieren",
+    "lv": "представям • представя",
+    "level": "B1"
+  },
+  {
+    "de": "Qualifikation",
+    "de_article": "die",
+    "de_plural": "die Qualifikationen",
+    "lv": "квалификация",
+    "level": "B1"
+  },
+  {
+    "de": "Rabatt",
+    "de_article": "der",
+    "de_plural": "die Rabatte",
+    "lv": "отстъпка",
+    "level": "B1"
+  },
+  {
+    "de": "Radfahrer",
+    "de_article": "der",
+    "de_plural": "die Radfahrer",
+    "lv": "колоездач",
+    "level": "B1"
+  },
+  {
+    "de": "rauf",
+    "lv": "нагоре",
+    "level": "B1"
+  },
+  {
+    "de": "realistisch",
+    "lv": "реалистичен",
+    "level": "B1"
+  },
+  {
+    "de": "Realität",
+    "de_article": "die",
+    "de_plural": "die Realitäten",
+    "lv": "реалност",
+    "level": "B1"
+  },
+  {
+    "de": "Recherche",
+    "de_article": "die",
+    "de_plural": "die Recherchen",
+    "lv": "проучване",
+    "level": "B1"
+  },
+  {
+    "de": "Rechner",
+    "de_article": "der",
+    "de_plural": "die Rechner",
+    "lv": "компютър",
+    "level": "B1"
+  },
+  {
+    "de": "rechtlich",
+    "lv": "правен",
+    "level": "B1"
+  },
+  {
+    "de": "reduzieren",
+    "lv": "намалявам • намаля",
+    "level": "B1"
+  },
+  {
+    "de": "Reform",
+    "de_article": "die",
+    "de_plural": "die Reformen",
+    "lv": "реформа",
+    "level": "B1"
+  },
+  {
+    "de": "regional",
+    "lv": "регионален",
+    "level": "B1"
+  },
+  {
+    "de": "Reklame",
+    "de_article": "die",
+    "de_plural": "die Reklamen",
+    "lv": "реклама",
+    "level": "B1"
+  },
+  {
+    "de": "Reportage",
+    "de_article": "die",
+    "de_plural": "die Reportagen",
+    "lv": "репортаж",
+    "level": "B1"
+  },
+  {
+    "de": "Reservierung",
+    "de_article": "die",
+    "de_plural": "die Reservierungen",
+    "lv": "резервация",
+    "level": "B1"
+  },
+  {
+    "de": "Respekt",
+    "de_article": "der",
+    "lv": "уважение",
+    "level": "B1"
+  },
+  {
+    "de": "Rufnummer",
+    "de_article": "die",
+    "de_plural": "die Rufnummern",
+    "lv": "телефонен номер",
+    "level": "B1"
+  },
+  {
+    "de": "runterwerfen",
+    "lv": "хвърлям надолу • хвърля надолу",
+    "level": "B1"
+  },
+  {
+    "de": "Rückmeldung",
+    "de_article": "die",
+    "de_plural": "die Rückmeldungen",
+    "lv": "обратна връзка",
+    "level": "B1"
+  },
+  {
+    "de": "salzig",
+    "lv": "солен",
+    "level": "B1"
+  },
+  {
+    "de": "Sandwich",
+    "de_article": "das",
+    "de_plural": "die Sandwiches",
+    "lv": "сандвич",
+    "level": "B1"
+  },
+  {
+    "de": "Sauce",
+    "de_article": "die",
+    "de_plural": "die Saucen",
+    "lv": "сос",
+    "level": "B1"
+  },
+  {
+    "de": "schick",
+    "lv": "елегантен",
+    "level": "B1"
+  },
+  {
+    "de": "schminken",
+    "lv": "гримирам се",
+    "level": "B1"
+  },
+  {
+    "de": "Schreck",
+    "de_article": "der",
+    "de_plural": "die Schrecke",
+    "lv": "уплаха",
+    "level": "B1"
+  },
+  {
+    "de": "Schulden",
+    "de_article": "die",
+    "lv": "дългове",
+    "level": "B1"
+  },
+  {
+    "de": "Schweiz",
+    "de_article": "die",
+    "lv": "Швейцария",
+    "level": "B1"
+  },
+  {
+    "de": "selber",
+    "lv": "сам",
+    "level": "B1"
+  },
+  {
+    "de": "Show",
+    "de_article": "die",
+    "de_plural": "die Shows",
+    "lv": "шоу",
+    "level": "B1"
+  },
+  {
+    "de": "siezen",
+    "lv": "говоря на „Вие“",
+    "level": "B1"
+  },
+  {
+    "de": "sinnvoll",
+    "lv": "смислен",
+    "level": "B1"
+  },
+  {
+    "de": "Smartphone",
+    "de_article": "das",
+    "de_plural": "die Smartphones",
+    "lv": "смартфон",
+    "level": "B1"
+  },
+  {
+    "de": "Snack",
+    "de_article": "der",
+    "de_plural": "die Snacks",
+    "lv": "закуска",
+    "level": "B1"
+  },
+  {
+    "de": "sodass",
+    "lv": "така че",
+    "level": "B1"
+  },
+  {
+    "de": "Software",
+    "de_article": "die",
+    "de_plural": "die Softwares",
+    "lv": "софтуер",
+    "level": "B1"
+  },
+  {
+    "de": "Song",
+    "de_article": "der",
+    "de_plural": "die Songs",
+    "lv": "песен",
+    "level": "B1"
+  },
+  {
+    "de": "Souvenir",
+    "de_article": "das",
+    "de_plural": "die Souvenirs",
+    "lv": "сувенир",
+    "level": "B1"
+  },
+  {
+    "de": "soviel",
+    "lv": "доколкото",
+    "level": "B1"
+  },
+  {
+    "de": "Sozialarbeiter",
+    "de_article": "der",
+    "de_plural": "die Sozialarbeiter",
+    "lv": "социален работник",
+    "level": "B1"
+  },
+  {
+    "de": "spazieren",
+    "lv": "разхождам се • разходя се",
+    "level": "B1"
+  },
+  {
+    "de": "speziell",
+    "lv": "специален",
+    "level": "B1"
+  },
+  {
+    "de": "Spot",
+    "de_article": "der",
+    "de_plural": "die Spots",
+    "lv": "рекламен клип",
+    "level": "B1"
+  },
+  {
+    "de": "spätestens",
+    "lv": "най-късно",
+    "level": "B1"
+  },
+  {
+    "de": "spüren",
+    "lv": "усещам • усетя",
+    "level": "B1"
+  },
+  {
+    "de": "Statistik",
+    "de_article": "die",
+    "de_plural": "die Statistiken",
+    "lv": "статистика",
+    "level": "B1"
+  },
+  {
+    "de": "statistisch",
+    "lv": "статистически",
+    "level": "B1"
+  },
+  {
+    "de": "staubsaugen",
+    "lv": "чистя с прахосмукачка • изчистя с прахосмукачка",
+    "level": "B1"
+  },
+  {
+    "de": "Steak",
+    "de_article": "das",
+    "de_plural": "die Steaks",
+    "lv": "стек",
+    "level": "B1"
+  },
+  {
+    "de": "Steckdose",
+    "de_article": "die",
+    "de_plural": "die Steckdosen",
+    "lv": "контакт",
+    "level": "B1"
+  },
+  {
+    "de": "Steward",
+    "de_article": "der",
+    "de_plural": "die Stewards",
+    "lv": "стюард",
+    "level": "B1"
+  },
+  {
+    "de": "stilistisch",
+    "lv": "стилистичен",
+    "level": "B1"
+  },
+  {
+    "de": "strafbar",
+    "lv": "наказуем",
+    "level": "B1"
+  },
+  {
+    "de": "Strafzettel",
+    "de_article": "der",
+    "de_plural": "die Strafzettel",
+    "lv": "фиш",
+    "level": "B1"
+  },
+  {
+    "de": "Struktur",
+    "de_article": "die",
+    "de_plural": "die Strukturen",
+    "lv": "структура",
+    "level": "B1"
+  },
+  {
+    "de": "Studierende",
+    "de_article": "der",
+    "de_plural": "die Studierenden",
+    "lv": "студент",
+    "level": "B1"
+  },
+  {
+    "de": "Studio",
+    "de_article": "das",
+    "de_plural": "die Studios",
+    "lv": "студио",
+    "level": "B1"
+  },
+  {
+    "de": "städtisch",
+    "lv": "градски",
+    "level": "B1"
+  },
+  {
+    "de": "Suchtmittel",
+    "de_article": "das",
+    "de_plural": "die Suchtmittel",
+    "lv": "пристрастяващо вещество",
+    "level": "B1"
+  },
+  {
+    "de": "Swimmingpool",
+    "de_article": "der",
+    "de_plural": "die Swimmingpools",
+    "lv": "плувен басейн",
+    "level": "B1"
+  },
+  {
+    "de": "sämtliche",
+    "lv": "всички",
+    "level": "B1"
+  },
+  {
+    "de": "Tagesablauf",
+    "de_article": "der",
+    "de_plural": "die Tagesabläufe",
+    "lv": "дневен режим",
+    "level": "B1"
+  },
+  {
+    "de": "tagsüber",
+    "lv": "през деня",
+    "level": "B1"
+  },
+  {
+    "de": "tanken",
+    "lv": "зареждам гориво • заредя гориво",
+    "level": "B1"
+  },
+  {
+    "de": "Taschentuch",
+    "de_article": "das",
+    "de_plural": "die Taschentücher",
+    "lv": "носна кърпа",
+    "level": "B1"
+  },
+  {
+    "de": "Tastatur",
+    "de_article": "die",
+    "de_plural": "die Tastaturen",
+    "lv": "клавиатура",
+    "level": "B1"
+  },
+  {
+    "de": "taub",
+    "lv": "глух",
+    "level": "B1"
+  },
+  {
+    "de": "Technologie",
+    "de_article": "die",
+    "de_plural": "die Technologien",
+    "lv": "технология",
+    "level": "B1"
+  },
+  {
+    "de": "Teilzeit",
+    "de_article": "die",
+    "de_plural": "die Teilzeiten",
+    "lv": "непълно работно време",
+    "level": "B1"
+  },
+  {
+    "de": "Tennis",
+    "de_article": "das",
+    "lv": "тенис",
+    "level": "B1"
+  },
+  {
+    "de": "Terminal",
+    "de_article": "der",
+    "de_plural": "die Terminals",
+    "lv": "терминал",
+    "level": "B1"
+  },
+  {
+    "de": "Terrasse",
+    "de_article": "die",
+    "de_plural": "die Terrassen",
+    "lv": "тераса",
+    "level": "B1"
+  },
+  {
+    "de": "theoretisch",
+    "lv": "теоретичен",
+    "level": "B1"
+  },
+  {
+    "de": "Theorie",
+    "de_article": "die",
+    "de_plural": "die Theorien",
+    "lv": "теория",
+    "level": "B1"
+  },
+  {
+    "de": "Therapie",
+    "de_article": "die",
+    "de_plural": "die Therapien",
+    "lv": "терапия",
+    "level": "B1"
+  },
+  {
+    "de": "Tierpark",
+    "de_article": "der",
+    "de_plural": "die Tierparks",
+    "lv": "зоологическа градина",
+    "level": "B1"
+  },
+  {
+    "de": "tippen",
+    "lv": "пиша на клавиатура • напиша на клавиатура",
+    "level": "B1"
+  },
+  {
+    "de": "Tote",
+    "de_article": "der",
+    "de_plural": "die Toten",
+    "lv": "мъртвец",
+    "level": "B1"
+  },
+  {
+    "de": "Tourismus",
+    "de_article": "der",
+    "lv": "туризъм",
+    "level": "B1"
+  },
+  {
+    "de": "Tradition",
+    "de_article": "die",
+    "de_plural": "die Traditionen",
+    "lv": "традиция",
+    "level": "B1"
+  },
+  {
+    "de": "traditionell",
+    "lv": "традиционен",
+    "level": "B1"
+  },
+  {
+    "de": "Tram",
+    "de_article": "das",
+    "de_plural": "die Trams",
+    "lv": "трамвай",
+    "level": "B1"
+  },
+  {
+    "de": "Transport",
+    "de_article": "der",
+    "de_plural": "die Transporte",
+    "lv": "транспорт",
+    "level": "B1"
+  },
+  {
+    "de": "Trend",
+    "de_article": "der",
+    "de_plural": "die Trends",
+    "lv": "тенденция",
+    "level": "B1"
+  },
+  {
+    "de": "Trennung",
+    "de_article": "die",
+    "de_plural": "die Trennungen",
+    "lv": "раздяла",
+    "level": "B1"
+  },
+  {
+    "de": "Trinkgeld",
+    "de_article": "das",
+    "de_plural": "die Trinkgelder",
+    "lv": "бакшиш",
+    "level": "B1"
+  },
+  {
+    "de": "twittern",
+    "lv": "туитвам",
+    "level": "B1"
+  },
+  {
+    "de": "Türkei",
+    "de_article": "die",
+    "lv": "Турция",
+    "level": "B1"
+  },
+  {
+    "de": "türkisch",
+    "lv": "турски",
+    "level": "B1"
+  },
+  {
+    "de": "Ukraine",
+    "de_article": "die",
+    "lv": "Украйна",
+    "level": "B1"
+  },
+  {
+    "de": "Ukrainer",
+    "de_article": "der",
+    "de_plural": "die Ukrainer",
+    "lv": "украинец",
+    "level": "B1"
+  },
+  {
+    "de": "ukrainisch",
+    "lv": "украински",
+    "level": "B1"
+  },
+  {
+    "de": "Umfrage",
+    "de_article": "die",
+    "de_plural": "die Umfragen",
+    "lv": "анкета",
+    "level": "B1"
+  },
+  {
+    "de": "umso",
+    "lv": "толкова повече",
+    "level": "B1"
+  },
+  {
+    "de": "Umtausch",
+    "de_article": "der",
+    "de_plural": "die Umtausche",
+    "lv": "замяна",
+    "level": "B1"
+  },
+  {
+    "de": "Umweltschutz",
+    "de_article": "der",
+    "lv": "опазване на околната среда",
+    "level": "B1"
+  },
+  {
+    "de": "ungewöhnlich",
+    "lv": "необичаен",
+    "level": "B1"
+  },
+  {
+    "de": "unheimlich",
+    "lv": "зловещ",
+    "level": "B1"
+  },
+  {
+    "de": "Uniform",
+    "de_article": "die",
+    "de_plural": "die Uniformen",
+    "lv": "униформа",
+    "level": "B1"
+  },
+  {
+    "de": "Unterhaltung",
+    "de_article": "die",
+    "de_plural": "die Unterhaltungen",
+    "lv": "разговор",
+    "level": "B1"
+  },
+  {
+    "de": "Unterlagen",
+    "de_article": "die",
+    "lv": "документи",
+    "level": "B1"
+  },
+  {
+    "de": "Unternehmer",
+    "de_article": "der",
+    "de_plural": "die Unternehmer",
+    "lv": "предприемач",
+    "level": "B1"
+  },
+  {
+    "de": "unterschiedlich",
+    "lv": "различен",
+    "level": "B1"
+  },
+  {
+    "de": "Unterstützung",
+    "de_article": "die",
+    "de_plural": "die Unterstützungen",
+    "lv": "подкрепа",
+    "level": "B1"
+  },
+  {
+    "de": "Verabredung",
+    "de_article": "die",
+    "de_plural": "die Verabredungen",
+    "lv": "среща",
+    "level": "B1"
+  },
+  {
+    "de": "Veranstaltung",
+    "de_article": "die",
+    "de_plural": "die Veranstaltungen",
+    "lv": "събитие",
+    "level": "B1"
+  },
+  {
+    "de": "Verbrecher",
+    "de_article": "der",
+    "de_plural": "die Verbrecher",
+    "lv": "престъпник",
+    "level": "B1"
+  },
+  {
+    "de": "vergnügt",
+    "lv": "весел",
+    "level": "B1"
+  },
+  {
+    "de": "Verkehrszeichen",
+    "de_article": "das",
+    "de_plural": "die Verkehrszeichen",
+    "lv": "пътен знак",
+    "level": "B1"
+  },
+  {
+    "de": "verliebt",
+    "lv": "влюбен",
+    "level": "B1"
+  },
+  {
+    "de": "Verlierer",
+    "de_article": "der",
+    "de_plural": "die Verlierer",
+    "lv": "губещ",
+    "level": "B1"
+  },
+  {
+    "de": "Vermietung",
+    "de_article": "die",
+    "de_plural": "die Vermietungen",
+    "lv": "отдаване под наем",
+    "level": "B1"
+  },
+  {
+    "de": "vermissen",
+    "lv": "липсва ми",
+    "level": "B1"
+  },
+  {
+    "de": "Vermittlung",
+    "de_article": "die",
+    "de_plural": "die Vermittlungen",
+    "lv": "посредничество",
+    "level": "B1"
+  },
+  {
+    "de": "verpflegen",
+    "lv": "храня • нахраня",
+    "level": "B1"
+  },
+  {
+    "de": "verschmutzen",
+    "lv": "замърсявам • замърся",
+    "level": "B1"
+  },
+  {
+    "de": "Versichertenkarte",
+    "de_article": "die",
+    "de_plural": "die Versichertenkarten",
+    "lv": "здравноосигурителна карта",
+    "level": "B1"
+  },
+  {
+    "de": "Verständnis",
+    "de_article": "das",
+    "de_plural": "die Verständnisse",
+    "lv": "разбиране",
+    "level": "B1"
+  },
+  {
+    "de": "viertens",
+    "lv": "четвърто",
+    "level": "B1"
+  },
+  {
+    "de": "violett",
+    "lv": "виолетов",
+    "level": "B1"
+  },
+  {
+    "de": "virtuell",
+    "lv": "виртуален",
+    "level": "B1"
+  },
+  {
+    "de": "Vollzeit",
+    "de_article": "die",
+    "lv": "пълно работно време",
+    "level": "B1"
+  },
+  {
+    "de": "voneinander",
+    "lv": "един от друг",
+    "level": "B1"
+  },
+  {
+    "de": "voraussichtlich",
+    "lv": "вероятно",
+    "level": "B1"
+  },
+  {
+    "de": "vorhaben",
+    "lv": "възнамерявам",
+    "level": "B1"
+  },
+  {
+    "de": "vorhin",
+    "lv": "преди малко",
+    "level": "B1"
+  },
+  {
+    "de": "vormittags",
+    "lv": "сутрин",
+    "level": "B1"
+  },
+  {
+    "de": "vorne",
+    "lv": "отпред",
+    "level": "B1"
+  },
+  {
+    "de": "waagerecht",
+    "lv": "хоризонтален",
+    "level": "B1"
+  },
+  {
+    "de": "wahnsinnig",
+    "lv": "луд",
+    "level": "B1"
+  },
+  {
+    "de": "Wanderung",
+    "de_article": "die",
+    "de_plural": "die Wanderungen",
+    "lv": "поход",
+    "level": "B1"
+  },
+  {
+    "de": "Waschmittel",
+    "de_article": "das",
+    "de_plural": "die Waschmittel",
+    "lv": "перилен препарат",
+    "level": "B1"
+  },
+  {
+    "de": "wiederholt",
+    "lv": "многократно",
+    "level": "B1"
+  },
+  {
+    "de": "Wiederholung",
+    "de_article": "die",
+    "de_plural": "die Wiederholungen",
+    "lv": "повторение",
+    "level": "B1"
+  },
+  {
+    "de": "wirken",
+    "lv": "действам",
+    "level": "B1"
+  },
+  {
+    "de": "Wirkung",
+    "de_article": "die",
+    "de_plural": "die Wirkungen",
+    "lv": "въздействие",
+    "level": "B1"
+  },
+  {
+    "de": "Wirt",
+    "de_article": "der",
+    "de_plural": "die Wirte",
+    "lv": "кръчмар",
+    "level": "B1"
+  },
+  {
+    "de": "Wirtschaft",
+    "de_article": "die",
+    "de_plural": "die Wirtschaften",
+    "lv": "стопанство",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaft",
+    "de_article": "die",
+    "de_plural": "die Wissenschaften",
+    "lv": "наука",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaftler",
+    "de_article": "der",
+    "de_plural": "die Wissenschaftler",
+    "lv": "учен",
+    "level": "B1"
+  },
+  {
+    "de": "wohl",
+    "lv": "вероятно",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnort",
+    "de_article": "der",
+    "de_plural": "die Wohnorte",
+    "lv": "местожителство",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnsitz",
+    "de_article": "der",
+    "de_plural": "die Wohnsitze",
+    "lv": "постоянен адрес",
+    "level": "B1"
+  },
+  {
+    "de": "Wolle",
+    "de_article": "die",
+    "lv": "вълна",
+    "level": "B1"
+  },
+  {
+    "de": "worum",
+    "lv": "за какво",
+    "level": "B1"
+  },
+  {
+    "de": "worüber",
+    "lv": "за какво",
+    "level": "B1"
+  },
+  {
+    "de": "Wunde",
+    "de_article": "die",
+    "de_plural": "die Wunden",
+    "lv": "рана",
+    "level": "B1"
+  },
+  {
+    "de": "Wunder",
+    "de_article": "das",
+    "de_plural": "die Wunder",
+    "lv": "чудо",
+    "level": "B1"
+  },
+  {
+    "de": "Wörterbuch",
+    "de_article": "das",
+    "de_plural": "die Wörterbücher",
+    "lv": "речник",
+    "level": "B1"
+  },
+  {
+    "de": "wütend",
+    "lv": "ядосан",
+    "level": "B1"
+  },
+  {
+    "de": "zahlreich",
+    "lv": "многоброен",
+    "level": "B1"
+  },
+  {
+    "de": "Zahlung",
+    "de_article": "die",
+    "de_plural": "die Zahlungen",
+    "lv": "плащане",
+    "level": "B1"
+  },
+  {
+    "de": "Zahnbürste",
+    "de_article": "die",
+    "de_plural": "die Zahnbürsten",
+    "lv": "четка за зъби",
+    "level": "B1"
+  },
+  {
+    "de": "Zahncreme",
+    "de_article": "die",
+    "de_plural": "die Zahncremes",
+    "lv": "паста за зъби",
+    "level": "B1"
+  },
+  {
+    "de": "Zange",
+    "de_article": "die",
+    "de_plural": "die Zangen",
+    "lv": "клещи",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichen",
+    "de_article": "das",
+    "de_plural": "die Zeichen",
+    "lv": "знак",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichnung",
+    "de_article": "die",
+    "de_plural": "die Zeichnungen",
+    "lv": "рисунка",
+    "level": "B1"
+  },
+  {
+    "de": "Zeile",
+    "de_article": "die",
+    "de_plural": "die Zeilen",
+    "lv": "ред",
+    "level": "B1"
+  },
+  {
+    "de": "Zeitpunkt",
+    "de_article": "der",
+    "de_plural": "die Zeitpunkte",
+    "lv": "момент",
+    "level": "B1"
+  },
+  {
+    "de": "zelten",
+    "lv": "къмпингувам",
+    "level": "B1"
+  },
+  {
+    "de": "zentral",
+    "lv": "централен",
+    "level": "B1"
+  },
+  {
+    "de": "zerstören",
+    "lv": "унищожавам • унищожа",
+    "level": "B1"
+  },
+  {
+    "de": "Zertifikat",
+    "de_article": "das",
+    "de_plural": "die Zertifikate",
+    "lv": "сертификат",
+    "level": "B1"
+  },
+  {
+    "de": "Zeuge",
+    "de_article": "der",
+    "de_plural": "die Zeugen",
+    "lv": "свидетел",
+    "level": "B1"
+  },
+  {
+    "de": "Zeugin",
+    "de_article": "die",
+    "de_plural": "die Zeuginnen",
+    "lv": "свидетелка",
+    "level": "B1"
+  },
+  {
+    "de": "zugehen",
+    "lv": "случва се",
+    "level": "B1"
+  },
+  {
+    "de": "zugänglich",
+    "lv": "достъпен",
+    "level": "B1"
+  },
+  {
+    "de": "zukünftig",
+    "lv": "бъдещ",
+    "level": "B1"
+  },
+  {
+    "de": "zumindest",
+    "lv": "поне",
+    "level": "B1"
+  },
+  {
+    "de": "zuordnen",
+    "lv": "причислявам • причисля",
+    "level": "B1"
+  },
+  {
+    "de": "zurechtkommen",
+    "lv": "справям се • справя се",
+    "level": "B1"
+  },
+  {
+    "de": "zusagen",
+    "lv": "съгласявам се • съглася се",
+    "level": "B1"
+  },
+  {
+    "de": "zuschauen",
+    "lv": "гледам",
+    "level": "B1"
+  },
+  {
+    "de": "Zustimmung",
+    "de_article": "die",
+    "de_plural": "die Zustimmungen",
+    "lv": "съгласие",
+    "level": "B1"
+  },
+  {
+    "de": "zuständig",
+    "lv": "отговорен",
+    "level": "B1"
+  },
+  {
+    "de": "zusätzlich",
+    "lv": "допълнителен",
+    "level": "B1"
+  },
+  {
+    "de": "Zutaten",
+    "de_article": "die",
+    "lv": "съставки",
+    "level": "B1"
+  },
+  {
+    "de": "Zweitsprache",
+    "de_article": "die",
+    "de_plural": "die Zweitsprachen",
+    "lv": "втори език",
+    "level": "B1"
+  },
+  {
+    "de": "zählen",
+    "lv": "броя • преброя",
+    "level": "B1"
+  },
+  {
+    "de": "ängstlich",
+    "lv": "страхлив",
+    "level": "B1"
+  },
+  {
+    "de": "öfter",
+    "lv": "по-често",
+    "level": "B1"
+  },
+  {
+    "de": "Übernachtung",
+    "de_article": "die",
+    "de_plural": "die Übernachtungen",
+    "lv": "нощувка",
+    "level": "B1"
+  },
+  {
+    "de": "überprüfen",
+    "lv": "проверявам • проверя",
+    "level": "B1"
+  },
+  {
+    "de": "Überraschung",
+    "de_article": "die",
+    "de_plural": "die Überraschungen",
+    "lv": "изненада",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzer",
+    "de_article": "der",
+    "de_plural": "die Übersetzer",
+    "lv": "преводач",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzung",
+    "de_article": "die",
+    "de_plural": "die Übersetzungen",
+    "lv": "превод",
+    "level": "B1"
+  },
+  {
+    "de": "Überstunde",
+    "de_article": "die",
+    "de_plural": "die Überstunden",
+    "lv": "час извънреден труд",
+    "level": "B1"
+  },
+  {
+    "de": "Überweisung",
+    "de_article": "die",
+    "de_plural": "die Überweisungen",
+    "lv": "банков превод",
+    "level": "B1"
+  },
+  {
+    "de": "Überzeugung",
+    "de_article": "die",
+    "de_plural": "die Überzeugungen",
+    "lv": "убеждение",
+    "level": "B1"
   }
 ];
 

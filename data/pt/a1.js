@@ -31036,6 +31036,491 @@ const A1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abfliegen",
+    "lv": "descolar",
+    "level": "A1"
+  },
+  {
+    "de": "ankreuzen",
+    "lv": "assinalar com uma cruz",
+    "level": "A1"
+  },
+  {
+    "de": "Ansage",
+    "de_article": "die",
+    "de_plural": "die Ansagen",
+    "lv": "anúncio",
+    "level": "A1"
+  },
+  {
+    "de": "Apartment",
+    "de_article": "das",
+    "de_plural": "die Apartments",
+    "lv": "apartamento",
+    "level": "A1"
+  },
+  {
+    "de": "Arbeitsplatz",
+    "de_article": "der",
+    "de_plural": "die Arbeitsplätze",
+    "lv": "local de trabalho",
+    "level": "A1"
+  },
+  {
+    "de": "Ausflug",
+    "de_article": "der",
+    "de_plural": "die Ausflüge",
+    "lv": "excursão",
+    "level": "A1"
+  },
+  {
+    "de": "ausfüllen",
+    "lv": "preencher",
+    "level": "A1"
+  },
+  {
+    "de": "Ausgang",
+    "de_article": "der",
+    "de_plural": "die Ausgänge",
+    "lv": "saída",
+    "level": "A1"
+  },
+  {
+    "de": "Auskunft",
+    "de_article": "die",
+    "de_plural": "die Auskünfte",
+    "lv": "informação",
+    "level": "A1"
+  },
+  {
+    "de": "Ausland",
+    "de_article": "das",
+    "lv": "estrangeiro",
+    "level": "A1"
+  },
+  {
+    "de": "Ausländer",
+    "de_article": "der",
+    "de_plural": "die Ausländer",
+    "lv": "estrangeiro",
+    "level": "A1"
+  },
+  {
+    "de": "ausmachen",
+    "lv": "desligar",
+    "level": "A1"
+  },
+  {
+    "de": "Aussage",
+    "de_article": "die",
+    "de_plural": "die Aussagen",
+    "lv": "declaração",
+    "level": "A1"
+  },
+  {
+    "de": "aussehen",
+    "lv": "parecer",
+    "level": "A1"
+  },
+  {
+    "de": "Baby",
+    "de_article": "das",
+    "de_plural": "die Babys",
+    "lv": "bebé",
+    "level": "A1"
+  },
+  {
+    "de": "buchstabieren",
+    "lv": "soletrar",
+    "level": "A1"
+  },
+  {
+    "de": "circa",
+    "lv": "cerca de",
+    "level": "A1"
+  },
+  {
+    "de": "daneben",
+    "lv": "ao lado",
+    "level": "A1"
+  },
+  {
+    "de": "danke",
+    "lv": "obrigado",
+    "level": "A1"
+  },
+  {
+    "de": "Deutsche",
+    "de_article": "der",
+    "de_plural": "die Deutschen",
+    "lv": "alemão",
+    "level": "A1"
+  },
+  {
+    "de": "Deutschland",
+    "lv": "Alemanha",
+    "level": "A1"
+  },
+  {
+    "de": "Disco",
+    "de_article": "die",
+    "de_plural": "die Discos",
+    "lv": "discoteca",
+    "level": "A1"
+  },
+  {
+    "de": "Doppelzimmer",
+    "de_article": "das",
+    "de_plural": "die Doppelzimmer",
+    "lv": "quarto duplo",
+    "level": "A1"
+  },
+  {
+    "de": "Durchsage",
+    "de_article": "die",
+    "de_plural": "die Durchsagen",
+    "lv": "aviso pelo altifalante",
+    "level": "A1"
+  },
+  {
+    "de": "duschen",
+    "lv": "tomar duche",
+    "level": "A1"
+  },
+  {
+    "de": "Ehefrau",
+    "de_article": "die",
+    "de_plural": "die Ehefrauen",
+    "lv": "esposa",
+    "level": "A1"
+  },
+  {
+    "de": "Ehemann",
+    "de_article": "der",
+    "de_plural": "die Ehemänner",
+    "lv": "marido",
+    "level": "A1"
+  },
+  {
+    "de": "einkaufen",
+    "lv": "fazer compras",
+    "level": "A1"
+  },
+  {
+    "de": "Einzelzimmer",
+    "de_article": "das",
+    "de_plural": "die Einzelzimmer",
+    "lv": "quarto individual",
+    "level": "A1"
+  },
+  {
+    "de": "Entschuldigung",
+    "de_article": "die",
+    "de_plural": "die Entschuldigungen",
+    "lv": "desculpa",
+    "level": "A1"
+  },
+  {
+    "de": "Erwachsene",
+    "de_article": "der",
+    "de_plural": "die Erwachsenen",
+    "lv": "adulto",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrkarte",
+    "de_article": "die",
+    "de_plural": "die Fahrkarten",
+    "lv": "bilhete",
+    "level": "A1"
+  },
+  {
+    "de": "Fahrrad",
+    "de_article": "das",
+    "de_plural": "die Fahrräder",
+    "lv": "bicicleta",
+    "level": "A1"
+  },
+  {
+    "de": "Familienname",
+    "de_article": "der",
+    "de_plural": "die Familiennamen",
+    "lv": "apelido",
+    "level": "A1"
+  },
+  {
+    "de": "Finne",
+    "de_article": "der",
+    "de_plural": "die Finnen",
+    "lv": "finlandês",
+    "level": "A1"
+  },
+  {
+    "de": "Finnin",
+    "de_article": "die",
+    "de_plural": "die Finninnen",
+    "lv": "finlandesa",
+    "level": "A1"
+  },
+  {
+    "de": "Finnland",
+    "lv": "Finlândia",
+    "level": "A1"
+  },
+  {
+    "de": "Freizeit",
+    "de_article": "die",
+    "de_plural": "die Freizeiten",
+    "lv": "tempo livre",
+    "level": "A1"
+  },
+  {
+    "de": "Frühjahr",
+    "de_article": "das",
+    "de_plural": "die Frühjahre",
+    "lv": "primavera",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsjahr",
+    "de_article": "das",
+    "de_plural": "die Geburtsjahre",
+    "lv": "ano de nascimento",
+    "level": "A1"
+  },
+  {
+    "de": "Geburtsort",
+    "de_article": "der",
+    "de_plural": "die Geburtsorte",
+    "lv": "local de nascimento",
+    "level": "A1"
+  },
+  {
+    "de": "geschlossen",
+    "lv": "fechado",
+    "level": "A1"
+  },
+  {
+    "de": "geöffnet",
+    "lv": "aberto",
+    "level": "A1"
+  },
+  {
+    "de": "hallo",
+    "lv": "olá",
+    "level": "A1"
+  },
+  {
+    "de": "Hausaufgabe",
+    "de_article": "die",
+    "de_plural": "die Hausaufgaben",
+    "lv": "trabalho de casa",
+    "level": "A1"
+  },
+  {
+    "de": "Hausmann",
+    "de_article": "der",
+    "de_plural": "die Hausmänner",
+    "lv": "dono de casa",
+    "level": "A1"
+  },
+  {
+    "de": "Hobby",
+    "de_article": "das",
+    "de_plural": "die Hobbys",
+    "lv": "passatempo",
+    "level": "A1"
+  },
+  {
+    "de": "kriegen",
+    "lv": "receber",
+    "level": "A1"
+  },
+  {
+    "de": "man",
+    "lv": "se",
+    "level": "A1"
+  },
+  {
+    "de": "Mexikaner",
+    "de_article": "der",
+    "de_plural": "die Mexikaner",
+    "lv": "mexicano",
+    "level": "A1"
+  },
+  {
+    "de": "Mexiko",
+    "lv": "México",
+    "level": "A1"
+  },
+  {
+    "de": "minus",
+    "lv": "menos",
+    "level": "A1"
+  },
+  {
+    "de": "mitbringen",
+    "lv": "trazer",
+    "level": "A1"
+  },
+  {
+    "de": "mitkommen",
+    "lv": "acompanhar",
+    "level": "A1"
+  },
+  {
+    "de": "möchten",
+    "lv": "querer",
+    "level": "A1"
+  },
+  {
+    "de": "Oma",
+    "de_article": "die",
+    "de_plural": "die Omas",
+    "lv": "avó",
+    "level": "A1"
+  },
+  {
+    "de": "Opa",
+    "de_article": "der",
+    "de_plural": "die Opas",
+    "lv": "avô",
+    "level": "A1"
+  },
+  {
+    "de": "Papiere",
+    "de_article": "die",
+    "lv": "documentos",
+    "level": "A1"
+  },
+  {
+    "de": "plus",
+    "lv": "mais",
+    "level": "A1"
+  },
+  {
+    "de": "Praktikum",
+    "de_article": "das",
+    "de_plural": "die Praktika",
+    "lv": "estágio",
+    "level": "A1"
+  },
+  {
+    "de": "Praxis",
+    "de_article": "die",
+    "de_plural": "die Praxen",
+    "lv": "consultório",
+    "level": "A1"
+  },
+  {
+    "de": "später",
+    "lv": "mais tarde",
+    "level": "A1"
+  },
+  {
+    "de": "Studium",
+    "de_article": "das",
+    "de_plural": "die Studien",
+    "lv": "estudos",
+    "level": "A1"
+  },
+  {
+    "de": "Test",
+    "de_article": "der",
+    "de_plural": "die Tests",
+    "lv": "teste",
+    "level": "A1"
+  },
+  {
+    "de": "tschüss",
+    "lv": "adeus",
+    "level": "A1"
+  },
+  {
+    "de": "Türke",
+    "de_article": "der",
+    "de_plural": "die Türken",
+    "lv": "turco",
+    "level": "A1"
+  },
+  {
+    "de": "Verkäufer",
+    "de_article": "der",
+    "de_plural": "die Verkäufer",
+    "lv": "vendedor",
+    "level": "A1"
+  },
+  {
+    "de": "Vermieter",
+    "de_article": "der",
+    "de_plural": "die Vermieter",
+    "lv": "senhorio",
+    "level": "A1"
+  },
+  {
+    "de": "wir",
+    "lv": "nós",
+    "level": "A1"
+  },
+  {
+    "de": "Woche",
+    "de_article": "die",
+    "de_plural": "die Wochen",
+    "lv": "semana",
+    "level": "A1"
+  },
+  {
+    "de": "woher",
+    "lv": "de onde",
+    "level": "A1"
+  },
+  {
+    "de": "wohin",
+    "lv": "para onde",
+    "level": "A1"
+  },
+  {
+    "de": "wohnen",
+    "lv": "morar",
+    "level": "A1"
+  },
+  {
+    "de": "Wohnung",
+    "de_article": "die",
+    "de_plural": "die Wohnungen",
+    "lv": "apartamento",
+    "level": "A1"
+  },
+  {
+    "de": "Wort",
+    "de_article": "das",
+    "de_plural": "die Wörter",
+    "lv": "palavra",
+    "level": "A1"
+  },
+  {
+    "de": "wunderbar",
+    "lv": "maravilhoso",
+    "level": "A1"
+  },
+  {
+    "de": "zahlen",
+    "lv": "pagar",
+    "level": "A1"
+  },
+  {
+    "de": "Zeitung",
+    "de_article": "die",
+    "de_plural": "die Zeitungen",
+    "lv": "jornal",
+    "level": "A1"
+  },
+  {
+    "de": "überweisen",
+    "lv": "transferir",
+    "level": "A1"
   }
 ];
 

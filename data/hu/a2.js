@@ -51019,6 +51019,768 @@ const A2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "Ahnung",
+    "de_article": "die",
+    "de_plural": "die Ahnungen",
+    "lv": "sejtés",
+    "level": "A2"
+  },
+  {
+    "de": "als",
+    "lv": "mint",
+    "level": "A2"
+  },
+  {
+    "de": "Ampel",
+    "de_article": "die",
+    "de_plural": "die Ampeln",
+    "lv": "közlekedési lámpa",
+    "level": "A2"
+  },
+  {
+    "de": "Arbeitstag",
+    "de_article": "der",
+    "de_plural": "die Arbeitstage",
+    "lv": "munkanap",
+    "level": "A2"
+  },
+  {
+    "de": "aufregend",
+    "lv": "izgalmas",
+    "level": "A2"
+  },
+  {
+    "de": "Ausbildung",
+    "de_article": "die",
+    "de_plural": "die Ausbildungen",
+    "lv": "képzés",
+    "level": "A2"
+  },
+  {
+    "de": "ausgeben",
+    "lv": "költ",
+    "level": "A2"
+  },
+  {
+    "de": "ausgehen",
+    "lv": "szórakozni megy",
+    "level": "A2"
+  },
+  {
+    "de": "auspacken",
+    "lv": "kicsomagol",
+    "level": "A2"
+  },
+  {
+    "de": "ausruhen",
+    "lv": "pihen",
+    "level": "A2"
+  },
+  {
+    "de": "Auszubildende",
+    "de_article": "der",
+    "de_plural": "die Auszubildenden",
+    "lv": "tanonc",
+    "level": "A2"
+  },
+  {
+    "de": "außer",
+    "lv": "kivéve",
+    "level": "A2"
+  },
+  {
+    "de": "Babysitter",
+    "de_article": "der",
+    "de_plural": "die Babysitter",
+    "lv": "bébiszitter",
+    "level": "A2"
+  },
+  {
+    "de": "basteln",
+    "lv": "barkácsol",
+    "level": "A2"
+  },
+  {
+    "de": "Baustelle",
+    "de_article": "die",
+    "de_plural": "die Baustellen",
+    "lv": "építkezés",
+    "level": "A2"
+  },
+  {
+    "de": "beantworten",
+    "lv": "megválaszol",
+    "level": "A2"
+  },
+  {
+    "de": "beenden",
+    "lv": "befejez",
+    "level": "A2"
+  },
+  {
+    "de": "Blog",
+    "de_article": "das",
+    "de_plural": "die Blogs",
+    "lv": "blog",
+    "level": "A2"
+  },
+  {
+    "de": "blöd",
+    "lv": "buta",
+    "level": "A2"
+  },
+  {
+    "de": "buchen",
+    "lv": "lefoglal",
+    "level": "A2"
+  },
+  {
+    "de": "chatten",
+    "lv": "csetel",
+    "level": "A2"
+  },
+  {
+    "de": "Club",
+    "de_article": "der",
+    "de_plural": "die Clubs",
+    "lv": "klub",
+    "level": "A2"
+  },
+  {
+    "de": "dienstags",
+    "lv": "keddenként",
+    "level": "A2"
+  },
+  {
+    "de": "diskutieren",
+    "lv": "megvitat",
+    "level": "A2"
+  },
+  {
+    "de": "donnerstags",
+    "lv": "csütörtökönként",
+    "level": "A2"
+  },
+  {
+    "de": "Ehepartner",
+    "de_article": "der",
+    "de_plural": "die Ehepartner",
+    "lv": "házastárs",
+    "level": "A2"
+  },
+  {
+    "de": "Ermäßigung",
+    "de_article": "die",
+    "de_plural": "die Ermäßigungen",
+    "lv": "kedvezmény",
+    "level": "A2"
+  },
+  {
+    "de": "Europa",
+    "lv": "Európa",
+    "level": "A2"
+  },
+  {
+    "de": "Fahrplan",
+    "de_article": "der",
+    "de_plural": "die Fahrpläne",
+    "lv": "menetrend",
+    "level": "A2"
+  },
+  {
+    "de": "fantastisch",
+    "lv": "fantasztikus",
+    "level": "A2"
+  },
+  {
+    "de": "Festival",
+    "de_article": "das",
+    "de_plural": "die Festivals",
+    "lv": "fesztivál",
+    "level": "A2"
+  },
+  {
+    "de": "Fotoapparat",
+    "de_article": "der",
+    "de_plural": "die Fotoapparate",
+    "lv": "fényképezőgép",
+    "level": "A2"
+  },
+  {
+    "de": "fotografieren",
+    "lv": "fényképez",
+    "level": "A2"
+  },
+  {
+    "de": "freitags",
+    "lv": "péntekenként",
+    "level": "A2"
+  },
+  {
+    "de": "Fundsachen",
+    "de_article": "die",
+    "lv": "talált tárgyak",
+    "level": "A2"
+  },
+  {
+    "de": "Gabel",
+    "de_article": "die",
+    "de_plural": "die Gabeln",
+    "lv": "villa",
+    "level": "A2"
+  },
+  {
+    "de": "Geldbörse",
+    "de_article": "die",
+    "de_plural": "die Geldbörsen",
+    "lv": "pénztárca",
+    "level": "A2"
+  },
+  {
+    "de": "Grippe",
+    "de_article": "die",
+    "de_plural": "die Grippen",
+    "lv": "influenza",
+    "level": "A2"
+  },
+  {
+    "de": "Hamburger",
+    "de_article": "der",
+    "de_plural": "die Hamburger",
+    "lv": "hamburger",
+    "level": "A2"
+  },
+  {
+    "de": "Handwerker",
+    "de_article": "der",
+    "de_plural": "die Handwerker",
+    "lv": "mesterember",
+    "level": "A2"
+  },
+  {
+    "de": "hoffentlich",
+    "lv": "remélhetőleg",
+    "level": "A2"
+  },
+  {
+    "de": "Kenntnisse",
+    "de_article": "die",
+    "lv": "ismeretek",
+    "level": "A2"
+  },
+  {
+    "de": "komisch",
+    "lv": "furcsa",
+    "level": "A2"
+  },
+  {
+    "de": "kontrollieren",
+    "lv": "ellenőriz",
+    "level": "A2"
+  },
+  {
+    "de": "Konzert",
+    "de_article": "das",
+    "de_plural": "die Konzerte",
+    "lv": "koncert",
+    "level": "A2"
+  },
+  {
+    "de": "Krankenpfleger",
+    "de_article": "der",
+    "de_plural": "die Krankenpfleger",
+    "lv": "ápoló",
+    "level": "A2"
+  },
+  {
+    "de": "Krimi",
+    "de_article": "der",
+    "de_plural": "die Krimis",
+    "lv": "krimi",
+    "level": "A2"
+  },
+  {
+    "de": "Laptop",
+    "de_article": "der",
+    "de_plural": "die Laptops",
+    "lv": "laptop",
+    "level": "A2"
+  },
+  {
+    "de": "leidtun",
+    "lv": "sajnál",
+    "level": "A2"
+  },
+  {
+    "de": "Link",
+    "de_article": "der",
+    "de_plural": "die Links",
+    "lv": "link",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburg",
+    "lv": "Luxemburg",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburger",
+    "de_article": "der",
+    "de_plural": "die Luxemburger",
+    "lv": "luxemburgi",
+    "level": "A2"
+  },
+  {
+    "de": "luxemburgisch",
+    "lv": "luxemburgi",
+    "level": "A2"
+  },
+  {
+    "de": "Mechaniker",
+    "de_article": "der",
+    "de_plural": "die Mechaniker",
+    "lv": "szerelő",
+    "level": "A2"
+  },
+  {
+    "de": "mittwochs",
+    "lv": "szerdánként",
+    "level": "A2"
+  },
+  {
+    "de": "montags",
+    "lv": "hétfőnként",
+    "level": "A2"
+  },
+  {
+    "de": "Motorroller",
+    "de_article": "der",
+    "de_plural": "die Motorroller",
+    "lv": "robogó",
+    "level": "A2"
+  },
+  {
+    "de": "Name",
+    "de_article": "der",
+    "de_plural": "die Namen",
+    "lv": "név",
+    "level": "A2"
+  },
+  {
+    "de": "nebenan",
+    "lv": "a szomszédban",
+    "level": "A2"
+  },
+  {
+    "de": "Nudel",
+    "de_article": "die",
+    "de_plural": "die Nudeln",
+    "lv": "tészta",
+    "level": "A2"
+  },
+  {
+    "de": "nächste",
+    "lv": "következő",
+    "level": "A2"
+  },
+  {
+    "de": "online",
+    "lv": "online",
+    "level": "A2"
+  },
+  {
+    "de": "planen",
+    "lv": "tervez",
+    "level": "A2"
+  },
+  {
+    "de": "Polizist",
+    "de_article": "der",
+    "de_plural": "die Polizisten",
+    "lv": "rendőr",
+    "level": "A2"
+  },
+  {
+    "de": "Poster",
+    "de_article": "das",
+    "de_plural": "die Poster",
+    "lv": "plakát",
+    "level": "A2"
+  },
+  {
+    "de": "preiswert",
+    "lv": "olcsó",
+    "level": "A2"
+  },
+  {
+    "de": "Produkt",
+    "de_article": "das",
+    "de_plural": "die Produkte",
+    "lv": "termék",
+    "level": "A2"
+  },
+  {
+    "de": "Projekt",
+    "de_article": "das",
+    "de_plural": "die Projekte",
+    "lv": "projekt",
+    "level": "A2"
+  },
+  {
+    "de": "Quiz",
+    "de_article": "das",
+    "de_plural": "die Quiz",
+    "lv": "kvíz",
+    "level": "A2"
+  },
+  {
+    "de": "Radio",
+    "de_article": "das",
+    "de_plural": "die Radios",
+    "lv": "rádió",
+    "level": "A2"
+  },
+  {
+    "de": "raus",
+    "lv": "ki",
+    "level": "A2"
+  },
+  {
+    "de": "Reinigung",
+    "de_article": "die",
+    "de_plural": "die Reinigungen",
+    "lv": "vegytisztító",
+    "level": "A2"
+  },
+  {
+    "de": "renovieren",
+    "lv": "felújít",
+    "level": "A2"
+  },
+  {
+    "de": "Rezept",
+    "de_article": "das",
+    "de_plural": "die Rezepte",
+    "lv": "recept",
+    "level": "A2"
+  },
+  {
+    "de": "romantisch",
+    "lv": "romantikus",
+    "level": "A2"
+  },
+  {
+    "de": "Rundgang",
+    "de_article": "der",
+    "de_plural": "die Rundgänge",
+    "lv": "körséta",
+    "level": "A2"
+  },
+  {
+    "de": "samstags",
+    "lv": "szombatonként",
+    "level": "A2"
+  },
+  {
+    "de": "Schlafzimmer",
+    "de_article": "das",
+    "de_plural": "die Schlafzimmer",
+    "lv": "hálószoba",
+    "level": "A2"
+  },
+  {
+    "de": "Schweizer",
+    "de_article": "der",
+    "de_plural": "die Schweizer",
+    "lv": "svájci",
+    "level": "A2"
+  },
+  {
+    "de": "schweizerisch",
+    "lv": "svájci",
+    "level": "A2"
+  },
+  {
+    "de": "sonntags",
+    "lv": "vasárnaponként",
+    "level": "A2"
+  },
+  {
+    "de": "sportlich",
+    "lv": "sportos",
+    "level": "A2"
+  },
+  {
+    "de": "Sportplatz",
+    "de_article": "der",
+    "de_plural": "die Sportplätze",
+    "lv": "sportpálya",
+    "level": "A2"
+  },
+  {
+    "de": "Stadtplan",
+    "de_article": "der",
+    "de_plural": "die Stadtpläne",
+    "lv": "várostérkép",
+    "level": "A2"
+  },
+  {
+    "de": "Star",
+    "de_article": "der",
+    "de_plural": "die Stars",
+    "lv": "sztár",
+    "level": "A2"
+  },
+  {
+    "de": "Stockwerk",
+    "de_article": "das",
+    "de_plural": "die Stockwerke",
+    "lv": "emelet",
+    "level": "A2"
+  },
+  {
+    "de": "stressig",
+    "lv": "stresszes",
+    "level": "A2"
+  },
+  {
+    "de": "super",
+    "lv": "szuper",
+    "level": "A2"
+  },
+  {
+    "de": "Supermarkt",
+    "de_article": "der",
+    "de_plural": "die Supermärkte",
+    "lv": "szupermarket",
+    "level": "A2"
+  },
+  {
+    "de": "Suppe",
+    "de_article": "die",
+    "de_plural": "die Suppen",
+    "lv": "leves",
+    "level": "A2"
+  },
+  {
+    "de": "surfen",
+    "lv": "szörfözik",
+    "level": "A2"
+  },
+  {
+    "de": "sympathisch",
+    "lv": "szimpatikus",
+    "level": "A2"
+  },
+  {
+    "de": "Süßigkeiten",
+    "de_article": "die",
+    "lv": "édességek",
+    "level": "A2"
+  },
+  {
+    "de": "Tablet",
+    "de_article": "das",
+    "de_plural": "die Tablets",
+    "lv": "táblagép",
+    "level": "A2"
+  },
+  {
+    "de": "Taschengeld",
+    "de_article": "das",
+    "de_plural": "die Taschengelder",
+    "lv": "zsebpénz",
+    "level": "A2"
+  },
+  {
+    "de": "Team",
+    "de_article": "das",
+    "de_plural": "die Teams",
+    "lv": "csapat",
+    "level": "A2"
+  },
+  {
+    "de": "Techniker",
+    "de_article": "der",
+    "de_plural": "die Techniker",
+    "lv": "technikus",
+    "level": "A2"
+  },
+  {
+    "de": "Tipp",
+    "de_article": "der",
+    "de_plural": "die Tipps",
+    "lv": "tipp",
+    "level": "A2"
+  },
+  {
+    "de": "typisch",
+    "lv": "tipikus",
+    "level": "A2"
+  },
+  {
+    "de": "Umzug",
+    "de_article": "der",
+    "de_plural": "die Umzüge",
+    "lv": "költözés",
+    "level": "A2"
+  },
+  {
+    "de": "Verspätung",
+    "de_article": "die",
+    "de_plural": "die Verspätungen",
+    "lv": "késés",
+    "level": "A2"
+  },
+  {
+    "de": "viermal",
+    "lv": "négyszer",
+    "level": "A2"
+  },
+  {
+    "de": "vorher",
+    "lv": "előtte",
+    "level": "A2"
+  },
+  {
+    "de": "vorn",
+    "lv": "elöl",
+    "level": "A2"
+  },
+  {
+    "de": "wenigstens",
+    "lv": "legalább",
+    "level": "A2"
+  },
+  {
+    "de": "Winter",
+    "de_article": "der",
+    "de_plural": "die Winter",
+    "lv": "tél",
+    "level": "A2"
+  },
+  {
+    "de": "wirklich",
+    "lv": "tényleg",
+    "level": "A2"
+  },
+  {
+    "de": "Witz",
+    "de_article": "der",
+    "de_plural": "die Witze",
+    "lv": "vicc",
+    "level": "A2"
+  },
+  {
+    "de": "witzig",
+    "lv": "vicces",
+    "level": "A2"
+  },
+  {
+    "de": "Wohnzimmer",
+    "de_article": "das",
+    "de_plural": "die Wohnzimmer",
+    "lv": "nappali",
+    "level": "A2"
+  },
+  {
+    "de": "Wolke",
+    "de_article": "die",
+    "de_plural": "die Wolken",
+    "lv": "felhő",
+    "level": "A2"
+  },
+  {
+    "de": "Workshop",
+    "de_article": "der",
+    "de_plural": "die Workshops",
+    "lv": "műhely",
+    "level": "A2"
+  },
+  {
+    "de": "Wunsch",
+    "de_article": "der",
+    "de_plural": "die Wünsche",
+    "lv": "kívánság",
+    "level": "A2"
+  },
+  {
+    "de": "Wurst",
+    "de_article": "die",
+    "de_plural": "die Würste",
+    "lv": "kolbász",
+    "level": "A2"
+  },
+  {
+    "de": "wünschen",
+    "lv": "kíván",
+    "level": "A2"
+  },
+  {
+    "de": "Zahl",
+    "de_article": "die",
+    "de_plural": "die Zahlen",
+    "lv": "szám",
+    "level": "A2"
+  },
+  {
+    "de": "Zahn",
+    "de_article": "der",
+    "de_plural": "die Zähne",
+    "lv": "fog",
+    "level": "A2"
+  },
+  {
+    "de": "zeigen",
+    "lv": "mutat",
+    "level": "A2"
+  },
+  {
+    "de": "Zeitschrift",
+    "de_article": "die",
+    "de_plural": "die Zeitschriften",
+    "lv": "folyóirat",
+    "level": "A2"
+  },
+  {
+    "de": "Zelt",
+    "de_article": "das",
+    "de_plural": "die Zelte",
+    "lv": "sátor",
+    "level": "A2"
+  },
+  {
+    "de": "Zentrum",
+    "de_article": "das",
+    "de_plural": "die Zentren",
+    "lv": "központ",
+    "level": "A2"
+  },
+  {
+    "de": "Zettel",
+    "de_article": "der",
+    "de_plural": "die Zettel",
+    "lv": "cetli",
+    "level": "A2"
+  },
+  {
+    "de": "Österreich",
+    "lv": "Ausztria",
+    "level": "A2"
+  },
+  {
+    "de": "Österreicher",
+    "de_article": "der",
+    "de_plural": "die Österreicher",
+    "lv": "osztrák",
+    "level": "A2"
+  },
+  {
+    "de": "österreichisch",
+    "lv": "osztrák",
+    "level": "A2"
   }
 ];
 

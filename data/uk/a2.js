@@ -51045,6 +51045,768 @@ const A2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "Ahnung",
+    "de_article": "die",
+    "de_plural": "die Ahnungen",
+    "lv": "передчуття",
+    "level": "A2"
+  },
+  {
+    "de": "als",
+    "lv": "як",
+    "level": "A2"
+  },
+  {
+    "de": "Ampel",
+    "de_article": "die",
+    "de_plural": "die Ampeln",
+    "lv": "світлофор",
+    "level": "A2"
+  },
+  {
+    "de": "Arbeitstag",
+    "de_article": "der",
+    "de_plural": "die Arbeitstage",
+    "lv": "робочий день",
+    "level": "A2"
+  },
+  {
+    "de": "aufregend",
+    "lv": "хвилюючий",
+    "level": "A2"
+  },
+  {
+    "de": "Ausbildung",
+    "de_article": "die",
+    "de_plural": "die Ausbildungen",
+    "lv": "освіта",
+    "level": "A2"
+  },
+  {
+    "de": "ausgeben",
+    "lv": "витрачати • витратити",
+    "level": "A2"
+  },
+  {
+    "de": "ausgehen",
+    "lv": "виходити • вийти",
+    "level": "A2"
+  },
+  {
+    "de": "auspacken",
+    "lv": "розпаковувати • розпакувати",
+    "level": "A2"
+  },
+  {
+    "de": "ausruhen",
+    "lv": "відпочивати • відпочити",
+    "level": "A2"
+  },
+  {
+    "de": "Auszubildende",
+    "de_article": "der",
+    "de_plural": "die Auszubildenden",
+    "lv": "учень",
+    "level": "A2"
+  },
+  {
+    "de": "außer",
+    "lv": "крім",
+    "level": "A2"
+  },
+  {
+    "de": "Babysitter",
+    "de_article": "der",
+    "de_plural": "die Babysitter",
+    "lv": "няня",
+    "level": "A2"
+  },
+  {
+    "de": "basteln",
+    "lv": "майструвати • змайструвати",
+    "level": "A2"
+  },
+  {
+    "de": "Baustelle",
+    "de_article": "die",
+    "de_plural": "die Baustellen",
+    "lv": "будівельний майданчик",
+    "level": "A2"
+  },
+  {
+    "de": "beantworten",
+    "lv": "відповідати на • відповісти на",
+    "level": "A2"
+  },
+  {
+    "de": "beenden",
+    "lv": "закінчувати • закінчити",
+    "level": "A2"
+  },
+  {
+    "de": "Blog",
+    "de_article": "das",
+    "de_plural": "die Blogs",
+    "lv": "блог",
+    "level": "A2"
+  },
+  {
+    "de": "blöd",
+    "lv": "дурний",
+    "level": "A2"
+  },
+  {
+    "de": "buchen",
+    "lv": "бронювати • забронювати",
+    "level": "A2"
+  },
+  {
+    "de": "chatten",
+    "lv": "листуватися в чаті",
+    "level": "A2"
+  },
+  {
+    "de": "Club",
+    "de_article": "der",
+    "de_plural": "die Clubs",
+    "lv": "клуб",
+    "level": "A2"
+  },
+  {
+    "de": "dienstags",
+    "lv": "по вівторках",
+    "level": "A2"
+  },
+  {
+    "de": "diskutieren",
+    "lv": "обговорювати • обговорити",
+    "level": "A2"
+  },
+  {
+    "de": "donnerstags",
+    "lv": "по четвергах",
+    "level": "A2"
+  },
+  {
+    "de": "Ehepartner",
+    "de_article": "der",
+    "de_plural": "die Ehepartner",
+    "lv": "чоловік • дружина",
+    "level": "A2"
+  },
+  {
+    "de": "Ermäßigung",
+    "de_article": "die",
+    "de_plural": "die Ermäßigungen",
+    "lv": "знижка",
+    "level": "A2"
+  },
+  {
+    "de": "Europa",
+    "lv": "Європа",
+    "level": "A2"
+  },
+  {
+    "de": "Fahrplan",
+    "de_article": "der",
+    "de_plural": "die Fahrpläne",
+    "lv": "розклад руху",
+    "level": "A2"
+  },
+  {
+    "de": "fantastisch",
+    "lv": "фантастичний",
+    "level": "A2"
+  },
+  {
+    "de": "Festival",
+    "de_article": "das",
+    "de_plural": "die Festivals",
+    "lv": "фестиваль",
+    "level": "A2"
+  },
+  {
+    "de": "Fotoapparat",
+    "de_article": "der",
+    "de_plural": "die Fotoapparate",
+    "lv": "фотоапарат",
+    "level": "A2"
+  },
+  {
+    "de": "fotografieren",
+    "lv": "фотографувати • сфотографувати",
+    "level": "A2"
+  },
+  {
+    "de": "freitags",
+    "lv": "по п’ятницях",
+    "level": "A2"
+  },
+  {
+    "de": "Fundsachen",
+    "de_article": "die",
+    "lv": "знахідки",
+    "level": "A2"
+  },
+  {
+    "de": "Gabel",
+    "de_article": "die",
+    "de_plural": "die Gabeln",
+    "lv": "виделка",
+    "level": "A2"
+  },
+  {
+    "de": "Geldbörse",
+    "de_article": "die",
+    "de_plural": "die Geldbörsen",
+    "lv": "гаманець",
+    "level": "A2"
+  },
+  {
+    "de": "Grippe",
+    "de_article": "die",
+    "de_plural": "die Grippen",
+    "lv": "грип",
+    "level": "A2"
+  },
+  {
+    "de": "Hamburger",
+    "de_article": "der",
+    "de_plural": "die Hamburger",
+    "lv": "гамбургер",
+    "level": "A2"
+  },
+  {
+    "de": "Handwerker",
+    "de_article": "der",
+    "de_plural": "die Handwerker",
+    "lv": "ремісник",
+    "level": "A2"
+  },
+  {
+    "de": "hoffentlich",
+    "lv": "сподіваюся",
+    "level": "A2"
+  },
+  {
+    "de": "Kenntnisse",
+    "de_article": "die",
+    "lv": "знання",
+    "level": "A2"
+  },
+  {
+    "de": "komisch",
+    "lv": "дивний",
+    "level": "A2"
+  },
+  {
+    "de": "kontrollieren",
+    "lv": "перевіряти • перевірити",
+    "level": "A2"
+  },
+  {
+    "de": "Konzert",
+    "de_article": "das",
+    "de_plural": "die Konzerte",
+    "lv": "концерт",
+    "level": "A2"
+  },
+  {
+    "de": "Krankenpfleger",
+    "de_article": "der",
+    "de_plural": "die Krankenpfleger",
+    "lv": "медбрат",
+    "level": "A2"
+  },
+  {
+    "de": "Krimi",
+    "de_article": "der",
+    "de_plural": "die Krimis",
+    "lv": "детектив",
+    "level": "A2"
+  },
+  {
+    "de": "Laptop",
+    "de_article": "der",
+    "de_plural": "die Laptops",
+    "lv": "ноутбук",
+    "level": "A2"
+  },
+  {
+    "de": "leidtun",
+    "lv": "шкодувати • пошкодувати",
+    "level": "A2"
+  },
+  {
+    "de": "Link",
+    "de_article": "der",
+    "de_plural": "die Links",
+    "lv": "посилання",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburg",
+    "lv": "Люксембург",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburger",
+    "de_article": "der",
+    "de_plural": "die Luxemburger",
+    "lv": "люксембуржець",
+    "level": "A2"
+  },
+  {
+    "de": "luxemburgisch",
+    "lv": "люксембурзький",
+    "level": "A2"
+  },
+  {
+    "de": "Mechaniker",
+    "de_article": "der",
+    "de_plural": "die Mechaniker",
+    "lv": "механік",
+    "level": "A2"
+  },
+  {
+    "de": "mittwochs",
+    "lv": "по середах",
+    "level": "A2"
+  },
+  {
+    "de": "montags",
+    "lv": "по понеділках",
+    "level": "A2"
+  },
+  {
+    "de": "Motorroller",
+    "de_article": "der",
+    "de_plural": "die Motorroller",
+    "lv": "моторолер",
+    "level": "A2"
+  },
+  {
+    "de": "Name",
+    "de_article": "der",
+    "de_plural": "die Namen",
+    "lv": "ім’я",
+    "level": "A2"
+  },
+  {
+    "de": "nebenan",
+    "lv": "по сусідству",
+    "level": "A2"
+  },
+  {
+    "de": "Nudel",
+    "de_article": "die",
+    "de_plural": "die Nudeln",
+    "lv": "локшина",
+    "level": "A2"
+  },
+  {
+    "de": "nächste",
+    "lv": "наступний",
+    "level": "A2"
+  },
+  {
+    "de": "online",
+    "lv": "онлайн",
+    "level": "A2"
+  },
+  {
+    "de": "planen",
+    "lv": "планувати • запланувати",
+    "level": "A2"
+  },
+  {
+    "de": "Polizist",
+    "de_article": "der",
+    "de_plural": "die Polizisten",
+    "lv": "поліцейський",
+    "level": "A2"
+  },
+  {
+    "de": "Poster",
+    "de_article": "das",
+    "de_plural": "die Poster",
+    "lv": "плакат",
+    "level": "A2"
+  },
+  {
+    "de": "preiswert",
+    "lv": "недорогий",
+    "level": "A2"
+  },
+  {
+    "de": "Produkt",
+    "de_article": "das",
+    "de_plural": "die Produkte",
+    "lv": "продукт",
+    "level": "A2"
+  },
+  {
+    "de": "Projekt",
+    "de_article": "das",
+    "de_plural": "die Projekte",
+    "lv": "проєкт",
+    "level": "A2"
+  },
+  {
+    "de": "Quiz",
+    "de_article": "das",
+    "de_plural": "die Quiz",
+    "lv": "вікторина",
+    "level": "A2"
+  },
+  {
+    "de": "Radio",
+    "de_article": "das",
+    "de_plural": "die Radios",
+    "lv": "радіо",
+    "level": "A2"
+  },
+  {
+    "de": "raus",
+    "lv": "назовні",
+    "level": "A2"
+  },
+  {
+    "de": "Reinigung",
+    "de_article": "die",
+    "de_plural": "die Reinigungen",
+    "lv": "хімчистка",
+    "level": "A2"
+  },
+  {
+    "de": "renovieren",
+    "lv": "ремонтувати • відремонтувати",
+    "level": "A2"
+  },
+  {
+    "de": "Rezept",
+    "de_article": "das",
+    "de_plural": "die Rezepte",
+    "lv": "рецепт",
+    "level": "A2"
+  },
+  {
+    "de": "romantisch",
+    "lv": "романтичний",
+    "level": "A2"
+  },
+  {
+    "de": "Rundgang",
+    "de_article": "der",
+    "de_plural": "die Rundgänge",
+    "lv": "оглядова екскурсія",
+    "level": "A2"
+  },
+  {
+    "de": "samstags",
+    "lv": "по суботах",
+    "level": "A2"
+  },
+  {
+    "de": "Schlafzimmer",
+    "de_article": "das",
+    "de_plural": "die Schlafzimmer",
+    "lv": "спальня",
+    "level": "A2"
+  },
+  {
+    "de": "Schweizer",
+    "de_article": "der",
+    "de_plural": "die Schweizer",
+    "lv": "швейцарець",
+    "level": "A2"
+  },
+  {
+    "de": "schweizerisch",
+    "lv": "швейцарський",
+    "level": "A2"
+  },
+  {
+    "de": "sonntags",
+    "lv": "по неділях",
+    "level": "A2"
+  },
+  {
+    "de": "sportlich",
+    "lv": "спортивний",
+    "level": "A2"
+  },
+  {
+    "de": "Sportplatz",
+    "de_article": "der",
+    "de_plural": "die Sportplätze",
+    "lv": "спортивний майданчик",
+    "level": "A2"
+  },
+  {
+    "de": "Stadtplan",
+    "de_article": "der",
+    "de_plural": "die Stadtpläne",
+    "lv": "план міста",
+    "level": "A2"
+  },
+  {
+    "de": "Star",
+    "de_article": "der",
+    "de_plural": "die Stars",
+    "lv": "зірка",
+    "level": "A2"
+  },
+  {
+    "de": "Stockwerk",
+    "de_article": "das",
+    "de_plural": "die Stockwerke",
+    "lv": "поверх",
+    "level": "A2"
+  },
+  {
+    "de": "stressig",
+    "lv": "напружений",
+    "level": "A2"
+  },
+  {
+    "de": "super",
+    "lv": "супер",
+    "level": "A2"
+  },
+  {
+    "de": "Supermarkt",
+    "de_article": "der",
+    "de_plural": "die Supermärkte",
+    "lv": "супермаркет",
+    "level": "A2"
+  },
+  {
+    "de": "Suppe",
+    "de_article": "die",
+    "de_plural": "die Suppen",
+    "lv": "суп",
+    "level": "A2"
+  },
+  {
+    "de": "surfen",
+    "lv": "сидіти в інтернеті",
+    "level": "A2"
+  },
+  {
+    "de": "sympathisch",
+    "lv": "симпатичний",
+    "level": "A2"
+  },
+  {
+    "de": "Süßigkeiten",
+    "de_article": "die",
+    "lv": "солодощі",
+    "level": "A2"
+  },
+  {
+    "de": "Tablet",
+    "de_article": "das",
+    "de_plural": "die Tablets",
+    "lv": "планшет",
+    "level": "A2"
+  },
+  {
+    "de": "Taschengeld",
+    "de_article": "das",
+    "de_plural": "die Taschengelder",
+    "lv": "кишенькові гроші",
+    "level": "A2"
+  },
+  {
+    "de": "Team",
+    "de_article": "das",
+    "de_plural": "die Teams",
+    "lv": "команда",
+    "level": "A2"
+  },
+  {
+    "de": "Techniker",
+    "de_article": "der",
+    "de_plural": "die Techniker",
+    "lv": "технік",
+    "level": "A2"
+  },
+  {
+    "de": "Tipp",
+    "de_article": "der",
+    "de_plural": "die Tipps",
+    "lv": "порада",
+    "level": "A2"
+  },
+  {
+    "de": "typisch",
+    "lv": "типовий",
+    "level": "A2"
+  },
+  {
+    "de": "Umzug",
+    "de_article": "der",
+    "de_plural": "die Umzüge",
+    "lv": "переїзд",
+    "level": "A2"
+  },
+  {
+    "de": "Verspätung",
+    "de_article": "die",
+    "de_plural": "die Verspätungen",
+    "lv": "запізнення",
+    "level": "A2"
+  },
+  {
+    "de": "viermal",
+    "lv": "чотири рази",
+    "level": "A2"
+  },
+  {
+    "de": "vorher",
+    "lv": "раніше",
+    "level": "A2"
+  },
+  {
+    "de": "vorn",
+    "lv": "попереду",
+    "level": "A2"
+  },
+  {
+    "de": "wenigstens",
+    "lv": "принаймні",
+    "level": "A2"
+  },
+  {
+    "de": "Winter",
+    "de_article": "der",
+    "de_plural": "die Winter",
+    "lv": "зима",
+    "level": "A2"
+  },
+  {
+    "de": "wirklich",
+    "lv": "справді",
+    "level": "A2"
+  },
+  {
+    "de": "Witz",
+    "de_article": "der",
+    "de_plural": "die Witze",
+    "lv": "анекдот",
+    "level": "A2"
+  },
+  {
+    "de": "witzig",
+    "lv": "дотепний",
+    "level": "A2"
+  },
+  {
+    "de": "Wohnzimmer",
+    "de_article": "das",
+    "de_plural": "die Wohnzimmer",
+    "lv": "вітальня",
+    "level": "A2"
+  },
+  {
+    "de": "Wolke",
+    "de_article": "die",
+    "de_plural": "die Wolken",
+    "lv": "хмара",
+    "level": "A2"
+  },
+  {
+    "de": "Workshop",
+    "de_article": "der",
+    "de_plural": "die Workshops",
+    "lv": "майстер-клас",
+    "level": "A2"
+  },
+  {
+    "de": "Wunsch",
+    "de_article": "der",
+    "de_plural": "die Wünsche",
+    "lv": "бажання",
+    "level": "A2"
+  },
+  {
+    "de": "Wurst",
+    "de_article": "die",
+    "de_plural": "die Würste",
+    "lv": "ковбаса",
+    "level": "A2"
+  },
+  {
+    "de": "wünschen",
+    "lv": "бажати • побажати",
+    "level": "A2"
+  },
+  {
+    "de": "Zahl",
+    "de_article": "die",
+    "de_plural": "die Zahlen",
+    "lv": "число",
+    "level": "A2"
+  },
+  {
+    "de": "Zahn",
+    "de_article": "der",
+    "de_plural": "die Zähne",
+    "lv": "зуб",
+    "level": "A2"
+  },
+  {
+    "de": "zeigen",
+    "lv": "показувати • показати",
+    "level": "A2"
+  },
+  {
+    "de": "Zeitschrift",
+    "de_article": "die",
+    "de_plural": "die Zeitschriften",
+    "lv": "журнал",
+    "level": "A2"
+  },
+  {
+    "de": "Zelt",
+    "de_article": "das",
+    "de_plural": "die Zelte",
+    "lv": "намет",
+    "level": "A2"
+  },
+  {
+    "de": "Zentrum",
+    "de_article": "das",
+    "de_plural": "die Zentren",
+    "lv": "центр",
+    "level": "A2"
+  },
+  {
+    "de": "Zettel",
+    "de_article": "der",
+    "de_plural": "die Zettel",
+    "lv": "записка",
+    "level": "A2"
+  },
+  {
+    "de": "Österreich",
+    "lv": "Австрія",
+    "level": "A2"
+  },
+  {
+    "de": "Österreicher",
+    "de_article": "der",
+    "de_plural": "die Österreicher",
+    "lv": "австрієць",
+    "level": "A2"
+  },
+  {
+    "de": "österreichisch",
+    "lv": "австрійський",
+    "level": "A2"
   }
 ];
 

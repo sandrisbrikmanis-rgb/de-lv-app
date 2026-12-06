@@ -51040,6 +51040,768 @@ const A2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "Ahnung",
+    "de_article": "die",
+    "de_plural": "die Ahnungen",
+    "lv": "nujautimas",
+    "level": "A2"
+  },
+  {
+    "de": "als",
+    "lv": "kaip",
+    "level": "A2"
+  },
+  {
+    "de": "Ampel",
+    "de_article": "die",
+    "de_plural": "die Ampeln",
+    "lv": "šviesoforas",
+    "level": "A2"
+  },
+  {
+    "de": "Arbeitstag",
+    "de_article": "der",
+    "de_plural": "die Arbeitstage",
+    "lv": "darbo diena",
+    "level": "A2"
+  },
+  {
+    "de": "aufregend",
+    "lv": "jaudinantis",
+    "level": "A2"
+  },
+  {
+    "de": "Ausbildung",
+    "de_article": "die",
+    "de_plural": "die Ausbildungen",
+    "lv": "išsilavinimas",
+    "level": "A2"
+  },
+  {
+    "de": "ausgeben",
+    "lv": "išleisti",
+    "level": "A2"
+  },
+  {
+    "de": "ausgehen",
+    "lv": "išeiti pasilinksminti",
+    "level": "A2"
+  },
+  {
+    "de": "auspacken",
+    "lv": "išpakuoti",
+    "level": "A2"
+  },
+  {
+    "de": "ausruhen",
+    "lv": "pailsėti",
+    "level": "A2"
+  },
+  {
+    "de": "Auszubildende",
+    "de_article": "der",
+    "de_plural": "die Auszubildenden",
+    "lv": "mokinys",
+    "level": "A2"
+  },
+  {
+    "de": "außer",
+    "lv": "išskyrus",
+    "level": "A2"
+  },
+  {
+    "de": "Babysitter",
+    "de_article": "der",
+    "de_plural": "die Babysitter",
+    "lv": "auklė",
+    "level": "A2"
+  },
+  {
+    "de": "basteln",
+    "lv": "meistrauti",
+    "level": "A2"
+  },
+  {
+    "de": "Baustelle",
+    "de_article": "die",
+    "de_plural": "die Baustellen",
+    "lv": "statybvietė",
+    "level": "A2"
+  },
+  {
+    "de": "beantworten",
+    "lv": "atsakyti į",
+    "level": "A2"
+  },
+  {
+    "de": "beenden",
+    "lv": "baigti",
+    "level": "A2"
+  },
+  {
+    "de": "Blog",
+    "de_article": "das",
+    "de_plural": "die Blogs",
+    "lv": "tinklaraštis",
+    "level": "A2"
+  },
+  {
+    "de": "blöd",
+    "lv": "kvailas",
+    "level": "A2"
+  },
+  {
+    "de": "buchen",
+    "lv": "rezervuoti",
+    "level": "A2"
+  },
+  {
+    "de": "chatten",
+    "lv": "susirašinėti internetu",
+    "level": "A2"
+  },
+  {
+    "de": "Club",
+    "de_article": "der",
+    "de_plural": "die Clubs",
+    "lv": "klubas",
+    "level": "A2"
+  },
+  {
+    "de": "dienstags",
+    "lv": "antradieniais",
+    "level": "A2"
+  },
+  {
+    "de": "diskutieren",
+    "lv": "diskutuoti",
+    "level": "A2"
+  },
+  {
+    "de": "donnerstags",
+    "lv": "ketvirtadieniais",
+    "level": "A2"
+  },
+  {
+    "de": "Ehepartner",
+    "de_article": "der",
+    "de_plural": "die Ehepartner",
+    "lv": "sutuoktinis",
+    "level": "A2"
+  },
+  {
+    "de": "Ermäßigung",
+    "de_article": "die",
+    "de_plural": "die Ermäßigungen",
+    "lv": "nuolaida",
+    "level": "A2"
+  },
+  {
+    "de": "Europa",
+    "lv": "Europa",
+    "level": "A2"
+  },
+  {
+    "de": "Fahrplan",
+    "de_article": "der",
+    "de_plural": "die Fahrpläne",
+    "lv": "tvarkaraštis",
+    "level": "A2"
+  },
+  {
+    "de": "fantastisch",
+    "lv": "fantastiškas",
+    "level": "A2"
+  },
+  {
+    "de": "Festival",
+    "de_article": "das",
+    "de_plural": "die Festivals",
+    "lv": "festivalis",
+    "level": "A2"
+  },
+  {
+    "de": "Fotoapparat",
+    "de_article": "der",
+    "de_plural": "die Fotoapparate",
+    "lv": "fotoaparatas",
+    "level": "A2"
+  },
+  {
+    "de": "fotografieren",
+    "lv": "fotografuoti",
+    "level": "A2"
+  },
+  {
+    "de": "freitags",
+    "lv": "penktadieniais",
+    "level": "A2"
+  },
+  {
+    "de": "Fundsachen",
+    "de_article": "die",
+    "lv": "rasti daiktai",
+    "level": "A2"
+  },
+  {
+    "de": "Gabel",
+    "de_article": "die",
+    "de_plural": "die Gabeln",
+    "lv": "šakutė",
+    "level": "A2"
+  },
+  {
+    "de": "Geldbörse",
+    "de_article": "die",
+    "de_plural": "die Geldbörsen",
+    "lv": "piniginė",
+    "level": "A2"
+  },
+  {
+    "de": "Grippe",
+    "de_article": "die",
+    "de_plural": "die Grippen",
+    "lv": "gripas",
+    "level": "A2"
+  },
+  {
+    "de": "Hamburger",
+    "de_article": "der",
+    "de_plural": "die Hamburger",
+    "lv": "mėsainis",
+    "level": "A2"
+  },
+  {
+    "de": "Handwerker",
+    "de_article": "der",
+    "de_plural": "die Handwerker",
+    "lv": "amatininkas",
+    "level": "A2"
+  },
+  {
+    "de": "hoffentlich",
+    "lv": "tikiuosi",
+    "level": "A2"
+  },
+  {
+    "de": "Kenntnisse",
+    "de_article": "die",
+    "lv": "žinios",
+    "level": "A2"
+  },
+  {
+    "de": "komisch",
+    "lv": "keistas",
+    "level": "A2"
+  },
+  {
+    "de": "kontrollieren",
+    "lv": "tikrinti",
+    "level": "A2"
+  },
+  {
+    "de": "Konzert",
+    "de_article": "das",
+    "de_plural": "die Konzerte",
+    "lv": "koncertas",
+    "level": "A2"
+  },
+  {
+    "de": "Krankenpfleger",
+    "de_article": "der",
+    "de_plural": "die Krankenpfleger",
+    "lv": "slaugytojas",
+    "level": "A2"
+  },
+  {
+    "de": "Krimi",
+    "de_article": "der",
+    "de_plural": "die Krimis",
+    "lv": "detektyvas",
+    "level": "A2"
+  },
+  {
+    "de": "Laptop",
+    "de_article": "der",
+    "de_plural": "die Laptops",
+    "lv": "nešiojamasis kompiuteris",
+    "level": "A2"
+  },
+  {
+    "de": "leidtun",
+    "lv": "būti gaila",
+    "level": "A2"
+  },
+  {
+    "de": "Link",
+    "de_article": "der",
+    "de_plural": "die Links",
+    "lv": "nuoroda",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburg",
+    "lv": "Liuksemburgas",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburger",
+    "de_article": "der",
+    "de_plural": "die Luxemburger",
+    "lv": "liuksemburgietis",
+    "level": "A2"
+  },
+  {
+    "de": "luxemburgisch",
+    "lv": "liuksemburgiškas",
+    "level": "A2"
+  },
+  {
+    "de": "Mechaniker",
+    "de_article": "der",
+    "de_plural": "die Mechaniker",
+    "lv": "mechanikas",
+    "level": "A2"
+  },
+  {
+    "de": "mittwochs",
+    "lv": "trečiadieniais",
+    "level": "A2"
+  },
+  {
+    "de": "montags",
+    "lv": "pirmadieniais",
+    "level": "A2"
+  },
+  {
+    "de": "Motorroller",
+    "de_article": "der",
+    "de_plural": "die Motorroller",
+    "lv": "motoroleris",
+    "level": "A2"
+  },
+  {
+    "de": "Name",
+    "de_article": "der",
+    "de_plural": "die Namen",
+    "lv": "vardas",
+    "level": "A2"
+  },
+  {
+    "de": "nebenan",
+    "lv": "kaimynystėje",
+    "level": "A2"
+  },
+  {
+    "de": "Nudel",
+    "de_article": "die",
+    "de_plural": "die Nudeln",
+    "lv": "makaronas",
+    "level": "A2"
+  },
+  {
+    "de": "nächste",
+    "lv": "kitas",
+    "level": "A2"
+  },
+  {
+    "de": "online",
+    "lv": "internetu",
+    "level": "A2"
+  },
+  {
+    "de": "planen",
+    "lv": "planuoti",
+    "level": "A2"
+  },
+  {
+    "de": "Polizist",
+    "de_article": "der",
+    "de_plural": "die Polizisten",
+    "lv": "policininkas",
+    "level": "A2"
+  },
+  {
+    "de": "Poster",
+    "de_article": "das",
+    "de_plural": "die Poster",
+    "lv": "plakatas",
+    "level": "A2"
+  },
+  {
+    "de": "preiswert",
+    "lv": "pigus",
+    "level": "A2"
+  },
+  {
+    "de": "Produkt",
+    "de_article": "das",
+    "de_plural": "die Produkte",
+    "lv": "produktas",
+    "level": "A2"
+  },
+  {
+    "de": "Projekt",
+    "de_article": "das",
+    "de_plural": "die Projekte",
+    "lv": "projektas",
+    "level": "A2"
+  },
+  {
+    "de": "Quiz",
+    "de_article": "das",
+    "de_plural": "die Quiz",
+    "lv": "viktorina",
+    "level": "A2"
+  },
+  {
+    "de": "Radio",
+    "de_article": "das",
+    "de_plural": "die Radios",
+    "lv": "radijas",
+    "level": "A2"
+  },
+  {
+    "de": "raus",
+    "lv": "lauk",
+    "level": "A2"
+  },
+  {
+    "de": "Reinigung",
+    "de_article": "die",
+    "de_plural": "die Reinigungen",
+    "lv": "cheminė valykla",
+    "level": "A2"
+  },
+  {
+    "de": "renovieren",
+    "lv": "remontuoti",
+    "level": "A2"
+  },
+  {
+    "de": "Rezept",
+    "de_article": "das",
+    "de_plural": "die Rezepte",
+    "lv": "receptas",
+    "level": "A2"
+  },
+  {
+    "de": "romantisch",
+    "lv": "romantiškas",
+    "level": "A2"
+  },
+  {
+    "de": "Rundgang",
+    "de_article": "der",
+    "de_plural": "die Rundgänge",
+    "lv": "apžiūra",
+    "level": "A2"
+  },
+  {
+    "de": "samstags",
+    "lv": "šeštadieniais",
+    "level": "A2"
+  },
+  {
+    "de": "Schlafzimmer",
+    "de_article": "das",
+    "de_plural": "die Schlafzimmer",
+    "lv": "miegamasis",
+    "level": "A2"
+  },
+  {
+    "de": "Schweizer",
+    "de_article": "der",
+    "de_plural": "die Schweizer",
+    "lv": "šveicaras",
+    "level": "A2"
+  },
+  {
+    "de": "schweizerisch",
+    "lv": "šveicariškas",
+    "level": "A2"
+  },
+  {
+    "de": "sonntags",
+    "lv": "sekmadieniais",
+    "level": "A2"
+  },
+  {
+    "de": "sportlich",
+    "lv": "sportiškas",
+    "level": "A2"
+  },
+  {
+    "de": "Sportplatz",
+    "de_article": "der",
+    "de_plural": "die Sportplätze",
+    "lv": "sporto aikštelė",
+    "level": "A2"
+  },
+  {
+    "de": "Stadtplan",
+    "de_article": "der",
+    "de_plural": "die Stadtpläne",
+    "lv": "miesto planas",
+    "level": "A2"
+  },
+  {
+    "de": "Star",
+    "de_article": "der",
+    "de_plural": "die Stars",
+    "lv": "žvaigždė",
+    "level": "A2"
+  },
+  {
+    "de": "Stockwerk",
+    "de_article": "das",
+    "de_plural": "die Stockwerke",
+    "lv": "aukštas",
+    "level": "A2"
+  },
+  {
+    "de": "stressig",
+    "lv": "įtemptas",
+    "level": "A2"
+  },
+  {
+    "de": "super",
+    "lv": "puikus",
+    "level": "A2"
+  },
+  {
+    "de": "Supermarkt",
+    "de_article": "der",
+    "de_plural": "die Supermärkte",
+    "lv": "prekybos centras",
+    "level": "A2"
+  },
+  {
+    "de": "Suppe",
+    "de_article": "die",
+    "de_plural": "die Suppen",
+    "lv": "sriuba",
+    "level": "A2"
+  },
+  {
+    "de": "surfen",
+    "lv": "naršyti",
+    "level": "A2"
+  },
+  {
+    "de": "sympathisch",
+    "lv": "simpatiškas",
+    "level": "A2"
+  },
+  {
+    "de": "Süßigkeiten",
+    "de_article": "die",
+    "lv": "saldumynai",
+    "level": "A2"
+  },
+  {
+    "de": "Tablet",
+    "de_article": "das",
+    "de_plural": "die Tablets",
+    "lv": "planšetė",
+    "level": "A2"
+  },
+  {
+    "de": "Taschengeld",
+    "de_article": "das",
+    "de_plural": "die Taschengelder",
+    "lv": "kišenpinigiai",
+    "level": "A2"
+  },
+  {
+    "de": "Team",
+    "de_article": "das",
+    "de_plural": "die Teams",
+    "lv": "komanda",
+    "level": "A2"
+  },
+  {
+    "de": "Techniker",
+    "de_article": "der",
+    "de_plural": "die Techniker",
+    "lv": "technikas",
+    "level": "A2"
+  },
+  {
+    "de": "Tipp",
+    "de_article": "der",
+    "de_plural": "die Tipps",
+    "lv": "patarimas",
+    "level": "A2"
+  },
+  {
+    "de": "typisch",
+    "lv": "tipiškas",
+    "level": "A2"
+  },
+  {
+    "de": "Umzug",
+    "de_article": "der",
+    "de_plural": "die Umzüge",
+    "lv": "persikraustymas",
+    "level": "A2"
+  },
+  {
+    "de": "Verspätung",
+    "de_article": "die",
+    "de_plural": "die Verspätungen",
+    "lv": "vėlavimas",
+    "level": "A2"
+  },
+  {
+    "de": "viermal",
+    "lv": "keturis kartus",
+    "level": "A2"
+  },
+  {
+    "de": "vorher",
+    "lv": "prieš tai",
+    "level": "A2"
+  },
+  {
+    "de": "vorn",
+    "lv": "priekyje",
+    "level": "A2"
+  },
+  {
+    "de": "wenigstens",
+    "lv": "bent jau",
+    "level": "A2"
+  },
+  {
+    "de": "Winter",
+    "de_article": "der",
+    "de_plural": "die Winter",
+    "lv": "žiema",
+    "level": "A2"
+  },
+  {
+    "de": "wirklich",
+    "lv": "tikrai",
+    "level": "A2"
+  },
+  {
+    "de": "Witz",
+    "de_article": "der",
+    "de_plural": "die Witze",
+    "lv": "anekdotas",
+    "level": "A2"
+  },
+  {
+    "de": "witzig",
+    "lv": "sąmojingas",
+    "level": "A2"
+  },
+  {
+    "de": "Wohnzimmer",
+    "de_article": "das",
+    "de_plural": "die Wohnzimmer",
+    "lv": "svetainė",
+    "level": "A2"
+  },
+  {
+    "de": "Wolke",
+    "de_article": "die",
+    "de_plural": "die Wolken",
+    "lv": "debesis",
+    "level": "A2"
+  },
+  {
+    "de": "Workshop",
+    "de_article": "der",
+    "de_plural": "die Workshops",
+    "lv": "praktinis seminaras",
+    "level": "A2"
+  },
+  {
+    "de": "Wunsch",
+    "de_article": "der",
+    "de_plural": "die Wünsche",
+    "lv": "noras",
+    "level": "A2"
+  },
+  {
+    "de": "Wurst",
+    "de_article": "die",
+    "de_plural": "die Würste",
+    "lv": "dešra",
+    "level": "A2"
+  },
+  {
+    "de": "wünschen",
+    "lv": "linkėti",
+    "level": "A2"
+  },
+  {
+    "de": "Zahl",
+    "de_article": "die",
+    "de_plural": "die Zahlen",
+    "lv": "skaičius",
+    "level": "A2"
+  },
+  {
+    "de": "Zahn",
+    "de_article": "der",
+    "de_plural": "die Zähne",
+    "lv": "dantis",
+    "level": "A2"
+  },
+  {
+    "de": "zeigen",
+    "lv": "rodyti",
+    "level": "A2"
+  },
+  {
+    "de": "Zeitschrift",
+    "de_article": "die",
+    "de_plural": "die Zeitschriften",
+    "lv": "žurnalas",
+    "level": "A2"
+  },
+  {
+    "de": "Zelt",
+    "de_article": "das",
+    "de_plural": "die Zelte",
+    "lv": "palapinė",
+    "level": "A2"
+  },
+  {
+    "de": "Zentrum",
+    "de_article": "das",
+    "de_plural": "die Zentren",
+    "lv": "centras",
+    "level": "A2"
+  },
+  {
+    "de": "Zettel",
+    "de_article": "der",
+    "de_plural": "die Zettel",
+    "lv": "raštelis",
+    "level": "A2"
+  },
+  {
+    "de": "Österreich",
+    "lv": "Austrija",
+    "level": "A2"
+  },
+  {
+    "de": "Österreicher",
+    "de_article": "der",
+    "de_plural": "die Österreicher",
+    "lv": "austras",
+    "level": "A2"
+  },
+  {
+    "de": "österreichisch",
+    "lv": "austriškas",
+    "level": "A2"
   }
 ];
 

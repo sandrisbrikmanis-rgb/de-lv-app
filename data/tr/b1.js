@@ -80763,6 +80763,2692 @@ const B1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abbiegen",
+    "lv": "sapmak",
+    "level": "B1"
+  },
+  {
+    "de": "Abfalleimer",
+    "de_article": "der",
+    "de_plural": "die Abfalleimer",
+    "lv": "çöp kutusu",
+    "level": "B1"
+  },
+  {
+    "de": "abheben",
+    "lv": "para çekmek",
+    "level": "B1"
+  },
+  {
+    "de": "abmachen",
+    "lv": "kararlaştırmak",
+    "level": "B1"
+  },
+  {
+    "de": "Abo",
+    "de_article": "das",
+    "de_plural": "die Abos",
+    "lv": "abonelik",
+    "level": "B1"
+  },
+  {
+    "de": "Abonnement",
+    "de_article": "das",
+    "de_plural": "die Abonnements",
+    "lv": "abonelik",
+    "level": "B1"
+  },
+  {
+    "de": "abonnieren",
+    "lv": "abone olmak",
+    "level": "B1"
+  },
+  {
+    "de": "absolut",
+    "lv": "kesinlikle",
+    "level": "B1"
+  },
+  {
+    "de": "abwaschen",
+    "lv": "bulaşık yıkamak",
+    "level": "B1"
+  },
+  {
+    "de": "abwärts",
+    "lv": "aşağıya",
+    "level": "B1"
+  },
+  {
+    "de": "Akademie",
+    "de_article": "die",
+    "de_plural": "die Akademien",
+    "lv": "akademi",
+    "level": "B1"
+  },
+  {
+    "de": "Akku",
+    "de_article": "der",
+    "de_plural": "die Akkus",
+    "lv": "batarya",
+    "level": "B1"
+  },
+  {
+    "de": "Alltag",
+    "de_article": "der",
+    "de_plural": "die Alltage",
+    "lv": "gündelik hayat",
+    "level": "B1"
+  },
+  {
+    "de": "Alphabet",
+    "de_article": "das",
+    "de_plural": "die Alphabete",
+    "lv": "alfabe",
+    "level": "B1"
+  },
+  {
+    "de": "alternativ",
+    "lv": "alternatif",
+    "level": "B1"
+  },
+  {
+    "de": "Amt",
+    "de_article": "das",
+    "de_plural": "die Ämter",
+    "lv": "daire",
+    "level": "B1"
+  },
+  {
+    "de": "Anbieter",
+    "de_article": "der",
+    "de_plural": "die Anbieter",
+    "lv": "sağlayıcı",
+    "level": "B1"
+  },
+  {
+    "de": "anerkennen",
+    "lv": "tanımak",
+    "level": "B1"
+  },
+  {
+    "de": "anhaben",
+    "lv": "giymiş olmak",
+    "level": "B1"
+  },
+  {
+    "de": "ankündigen",
+    "lv": "duyurmak",
+    "level": "B1"
+  },
+  {
+    "de": "Annonce",
+    "de_article": "die",
+    "de_plural": "die Annoncen",
+    "lv": "ilan",
+    "level": "B1"
+  },
+  {
+    "de": "Anrufbeantworter",
+    "de_article": "der",
+    "de_plural": "die Anrufbeantworter",
+    "lv": "telesekreter",
+    "level": "B1"
+  },
+  {
+    "de": "anschaffen",
+    "lv": "satın almak",
+    "level": "B1"
+  },
+  {
+    "de": "anschließen",
+    "lv": "bağlamak",
+    "level": "B1"
+  },
+  {
+    "de": "anschnallen",
+    "lv": "emniyet kemerini takmak",
+    "level": "B1"
+  },
+  {
+    "de": "ansprechen",
+    "lv": "hitap etmek",
+    "level": "B1"
+  },
+  {
+    "de": "Anspruch",
+    "de_article": "der",
+    "de_plural": "die Ansprüche",
+    "lv": "hak",
+    "level": "B1"
+  },
+  {
+    "de": "Antwortbogen",
+    "de_article": "der",
+    "de_plural": "die Antwortbogen",
+    "lv": "cevap kâğıdı",
+    "level": "B1"
+  },
+  {
+    "de": "Anwältin",
+    "de_article": "die",
+    "de_plural": "die Anwältinnen",
+    "lv": "kadın avukat",
+    "level": "B1"
+  },
+  {
+    "de": "anzeigen",
+    "lv": "şikâyet etmek",
+    "level": "B1"
+  },
+  {
+    "de": "Arbeitsstelle",
+    "de_article": "die",
+    "de_plural": "die Arbeitsstellen",
+    "lv": "iş yeri",
+    "level": "B1"
+  },
+  {
+    "de": "Architekt",
+    "de_article": "der",
+    "de_plural": "die Architekten",
+    "lv": "mimar",
+    "level": "B1"
+  },
+  {
+    "de": "aufschreiben",
+    "lv": "not etmek",
+    "level": "B1"
+  },
+  {
+    "de": "aufwachen",
+    "lv": "uyanmak",
+    "level": "B1"
+  },
+  {
+    "de": "Ausdruck",
+    "de_article": "der",
+    "de_plural": "die Ausdrücke",
+    "lv": "ifade",
+    "level": "B1"
+  },
+  {
+    "de": "ausdrucken",
+    "lv": "yazdırmak",
+    "level": "B1"
+  },
+  {
+    "de": "auseinander",
+    "lv": "ayrı",
+    "level": "B1"
+  },
+  {
+    "de": "Ausfahrt",
+    "de_article": "die",
+    "de_plural": "die Ausfahrten",
+    "lv": "çıkış",
+    "level": "B1"
+  },
+  {
+    "de": "ausfallen",
+    "lv": "iptal olmak",
+    "level": "B1"
+  },
+  {
+    "de": "Ausgabe",
+    "de_article": "die",
+    "de_plural": "die Ausgaben",
+    "lv": "baskı",
+    "level": "B1"
+  },
+  {
+    "de": "Aushilfe",
+    "de_article": "die",
+    "de_plural": "die Aushilfen",
+    "lv": "geçici çalışan",
+    "level": "B1"
+  },
+  {
+    "de": "ausländisch",
+    "lv": "yabancı",
+    "level": "B1"
+  },
+  {
+    "de": "Ausnahme",
+    "de_article": "die",
+    "de_plural": "die Ausnahmen",
+    "lv": "istisna",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichen",
+    "lv": "yetmek",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichend",
+    "lv": "yeterli",
+    "level": "B1"
+  },
+  {
+    "de": "ausrichten",
+    "lv": "iletmek",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließen",
+    "lv": "hariç tutmak",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließlich",
+    "lv": "yalnızca",
+    "level": "B1"
+  },
+  {
+    "de": "außen",
+    "lv": "dışarıda",
+    "level": "B1"
+  },
+  {
+    "de": "Azubi",
+    "de_article": "der",
+    "de_plural": "die Azubis",
+    "lv": "çırak",
+    "level": "B1"
+  },
+  {
+    "de": "Badewanne",
+    "de_article": "die",
+    "de_plural": "die Badewannen",
+    "lv": "küvet",
+    "level": "B1"
+  },
+  {
+    "de": "Bauernhof",
+    "de_article": "der",
+    "de_plural": "die Bauernhöfe",
+    "lv": "çiftlik",
+    "level": "B1"
+  },
+  {
+    "de": "beantragen",
+    "lv": "başvurmak",
+    "level": "B1"
+  },
+  {
+    "de": "Bedienungsanleitung",
+    "de_article": "die",
+    "de_plural": "die Bedienungsanleitungen",
+    "lv": "kullanım kılavuzu",
+    "level": "B1"
+  },
+  {
+    "de": "befriedigend",
+    "lv": "tatmin edici",
+    "level": "B1"
+  },
+  {
+    "de": "begeistert",
+    "lv": "coşkulu",
+    "level": "B1"
+  },
+  {
+    "de": "begrenzt",
+    "lv": "sınırlı",
+    "level": "B1"
+  },
+  {
+    "de": "Begründung",
+    "de_article": "die",
+    "de_plural": "die Begründungen",
+    "lv": "gerekçe",
+    "level": "B1"
+  },
+  {
+    "de": "Beleg",
+    "de_article": "der",
+    "de_plural": "die Belege",
+    "lv": "fiş",
+    "level": "B1"
+  },
+  {
+    "de": "beruflich",
+    "lv": "mesleki",
+    "level": "B1"
+  },
+  {
+    "de": "Berufsschule",
+    "de_article": "die",
+    "de_plural": "die Berufsschulen",
+    "lv": "meslek okulu",
+    "level": "B1"
+  },
+  {
+    "de": "Besprechung",
+    "de_article": "die",
+    "de_plural": "die Besprechungen",
+    "lv": "toplantı",
+    "level": "B1"
+  },
+  {
+    "de": "Bestätigung",
+    "de_article": "die",
+    "de_plural": "die Bestätigungen",
+    "lv": "onay",
+    "level": "B1"
+  },
+  {
+    "de": "betreuen",
+    "lv": "ilgilenmek",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuer",
+    "de_article": "der",
+    "de_plural": "die Betreuer",
+    "lv": "bakıcı",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuung",
+    "de_article": "die",
+    "de_plural": "die Betreuungen",
+    "lv": "bakım",
+    "level": "B1"
+  },
+  {
+    "de": "Betriebsrätin",
+    "de_article": "die",
+    "de_plural": "die Betriebsrätinnen",
+    "lv": "işyeri temsilcisi",
+    "level": "B1"
+  },
+  {
+    "de": "betrunken",
+    "lv": "sarhoş",
+    "level": "B1"
+  },
+  {
+    "de": "Bikini",
+    "de_article": "der",
+    "de_plural": "die Bikinis",
+    "lv": "bikini",
+    "level": "B1"
+  },
+  {
+    "de": "Biologie",
+    "de_article": "die",
+    "lv": "biyoloji",
+    "level": "B1"
+  },
+  {
+    "de": "bloggen",
+    "lv": "blog yazmak",
+    "level": "B1"
+  },
+  {
+    "de": "Broschüre",
+    "de_article": "die",
+    "de_plural": "die Broschüren",
+    "lv": "broşür",
+    "level": "B1"
+  },
+  {
+    "de": "Buffet",
+    "de_article": "das",
+    "de_plural": "die Buffets",
+    "lv": "açık büfe",
+    "level": "B1"
+  },
+  {
+    "de": "Bundeskanzler",
+    "de_article": "der",
+    "de_plural": "die Bundeskanzler",
+    "lv": "federal başbakan",
+    "level": "B1"
+  },
+  {
+    "de": "Bundespräsident",
+    "de_article": "der",
+    "de_plural": "die Bundespräsidenten",
+    "lv": "federal cumhurbaşkanı",
+    "level": "B1"
+  },
+  {
+    "de": "Bundesrat",
+    "de_article": "der",
+    "de_plural": "die Bundesräte",
+    "lv": "Federal Konsey",
+    "level": "B1"
+  },
+  {
+    "de": "Bundestag",
+    "de_article": "der",
+    "de_plural": "die Bundestage",
+    "lv": "Federal Meclis",
+    "level": "B1"
+  },
+  {
+    "de": "Bürgermeister",
+    "de_article": "der",
+    "de_plural": "die Bürgermeister",
+    "lv": "belediye başkanı",
+    "level": "B1"
+  },
+  {
+    "de": "chic",
+    "lv": "şık",
+    "level": "B1"
+  },
+  {
+    "de": "City",
+    "de_article": "die",
+    "de_plural": "die Citys",
+    "lv": "şehir merkezi",
+    "level": "B1"
+  },
+  {
+    "de": "Cola",
+    "de_article": "das",
+    "de_plural": "die Colas",
+    "lv": "kola",
+    "level": "B1"
+  },
+  {
+    "de": "cool",
+    "lv": "havalı",
+    "level": "B1"
+  },
+  {
+    "de": "Couch",
+    "de_article": "die",
+    "de_plural": "die Couchs",
+    "lv": "kanepe",
+    "level": "B1"
+  },
+  {
+    "de": "Daten",
+    "de_article": "die",
+    "lv": "veriler",
+    "level": "B1"
+  },
+  {
+    "de": "dauernd",
+    "lv": "sürekli",
+    "level": "B1"
+  },
+  {
+    "de": "dekorieren",
+    "lv": "süslemek",
+    "level": "B1"
+  },
+  {
+    "de": "Dessert",
+    "de_article": "das",
+    "de_plural": "die Desserts",
+    "lv": "tatlı",
+    "level": "B1"
+  },
+  {
+    "de": "digital",
+    "lv": "dijital",
+    "level": "B1"
+  },
+  {
+    "de": "Diskothek",
+    "de_article": "die",
+    "de_plural": "die Diskotheken",
+    "lv": "diskotek",
+    "level": "B1"
+  },
+  {
+    "de": "Distanz",
+    "de_article": "die",
+    "de_plural": "die Distanzen",
+    "lv": "mesafe",
+    "level": "B1"
+  },
+  {
+    "de": "DVD",
+    "de_article": "die",
+    "de_plural": "die DVDs",
+    "lv": "DVD",
+    "level": "B1"
+  },
+  {
+    "de": "Einbrecher",
+    "de_article": "der",
+    "de_plural": "die Einbrecher",
+    "lv": "ev hırsızı",
+    "level": "B1"
+  },
+  {
+    "de": "Einbruch",
+    "de_article": "der",
+    "de_plural": "die Einbrüche",
+    "lv": "hırsızlık",
+    "level": "B1"
+  },
+  {
+    "de": "Einfall",
+    "de_article": "der",
+    "de_plural": "die Einfälle",
+    "lv": "fikir",
+    "level": "B1"
+  },
+  {
+    "de": "einschließlich",
+    "lv": "dahil",
+    "level": "B1"
+  },
+  {
+    "de": "einzahlen",
+    "lv": "para yatırmak",
+    "level": "B1"
+  },
+  {
+    "de": "Einzahlung",
+    "de_article": "die",
+    "de_plural": "die Einzahlungen",
+    "lv": "para yatırma",
+    "level": "B1"
+  },
+  {
+    "de": "Elefant",
+    "de_article": "der",
+    "de_plural": "die Elefanten",
+    "lv": "fil",
+    "level": "B1"
+  },
+  {
+    "de": "Entlassung",
+    "de_article": "die",
+    "de_plural": "die Entlassungen",
+    "lv": "işten çıkarma",
+    "level": "B1"
+  },
+  {
+    "de": "Entscheidung",
+    "de_article": "die",
+    "de_plural": "die Entscheidungen",
+    "lv": "karar",
+    "level": "B1"
+  },
+  {
+    "de": "entsorgen",
+    "lv": "atmak",
+    "level": "B1"
+  },
+  {
+    "de": "Enttäuschung",
+    "de_article": "die",
+    "de_plural": "die Enttäuschungen",
+    "lv": "hayal kırıklığı",
+    "level": "B1"
+  },
+  {
+    "de": "Erholung",
+    "de_article": "die",
+    "lv": "dinlenme",
+    "level": "B1"
+  },
+  {
+    "de": "Erhöhung",
+    "de_article": "die",
+    "de_plural": "die Erhöhungen",
+    "lv": "artış",
+    "level": "B1"
+  },
+  {
+    "de": "erkältet",
+    "lv": "nezle olmuş",
+    "level": "B1"
+  },
+  {
+    "de": "Erlebnis",
+    "de_article": "das",
+    "de_plural": "die Erlebnisse",
+    "lv": "deneyim",
+    "level": "B1"
+  },
+  {
+    "de": "ernsthaft",
+    "lv": "ciddi",
+    "level": "B1"
+  },
+  {
+    "de": "Fachfrau",
+    "de_article": "die",
+    "de_plural": "die Fachfrauen",
+    "lv": "uzman",
+    "level": "B1"
+  },
+  {
+    "de": "Fachmann",
+    "de_article": "der",
+    "de_plural": "die Fachleute",
+    "lv": "uzman",
+    "level": "B1"
+  },
+  {
+    "de": "fair",
+    "lv": "adil",
+    "level": "B1"
+  },
+  {
+    "de": "Faktor",
+    "de_article": "der",
+    "de_plural": "die Faktoren",
+    "lv": "etken",
+    "level": "B1"
+  },
+  {
+    "de": "Fantasie",
+    "de_article": "die",
+    "de_plural": "die Fantasien",
+    "lv": "hayal gücü",
+    "level": "B1"
+  },
+  {
+    "de": "farbig",
+    "lv": "renkli",
+    "level": "B1"
+  },
+  {
+    "de": "feststehen",
+    "lv": "kesinleşmek",
+    "level": "B1"
+  },
+  {
+    "de": "feucht",
+    "lv": "nemli",
+    "level": "B1"
+  },
+  {
+    "de": "Feuerwehr",
+    "de_article": "die",
+    "de_plural": "die Feuerwehren",
+    "lv": "itfaiye",
+    "level": "B1"
+  },
+  {
+    "de": "finanziell",
+    "lv": "mali",
+    "level": "B1"
+  },
+  {
+    "de": "Fitness",
+    "de_article": "die",
+    "lv": "fitnes",
+    "level": "B1"
+  },
+  {
+    "de": "flexibel",
+    "lv": "esnek",
+    "level": "B1"
+  },
+  {
+    "de": "Forderung",
+    "de_article": "die",
+    "de_plural": "die Forderungen",
+    "lv": "talep",
+    "level": "B1"
+  },
+  {
+    "de": "Forschung",
+    "de_article": "die",
+    "de_plural": "die Forschungen",
+    "lv": "araştırma",
+    "level": "B1"
+  },
+  {
+    "de": "Fortbildung",
+    "de_article": "die",
+    "de_plural": "die Fortbildungen",
+    "lv": "mesleki gelişim",
+    "level": "B1"
+  },
+  {
+    "de": "Fortsetzung",
+    "de_article": "die",
+    "de_plural": "die Fortsetzungen",
+    "lv": "devam",
+    "level": "B1"
+  },
+  {
+    "de": "Forum",
+    "de_article": "das",
+    "de_plural": "die Foren",
+    "lv": "forum",
+    "level": "B1"
+  },
+  {
+    "de": "Friede",
+    "de_article": "der",
+    "de_plural": "die Frieden",
+    "lv": "barış",
+    "level": "B1"
+  },
+  {
+    "de": "Fußgängerzone",
+    "de_article": "die",
+    "de_plural": "die Fußgängerzonen",
+    "lv": "yaya bölgesi",
+    "level": "B1"
+  },
+  {
+    "de": "fällig",
+    "lv": "vadesi gelmiş",
+    "level": "B1"
+  },
+  {
+    "de": "Förderung",
+    "de_article": "die",
+    "de_plural": "die Förderungen",
+    "lv": "destek",
+    "level": "B1"
+  },
+  {
+    "de": "garantieren",
+    "lv": "garanti etmek",
+    "level": "B1"
+  },
+  {
+    "de": "Gehsteig",
+    "de_article": "der",
+    "de_plural": "die Gehsteige",
+    "lv": "kaldırım",
+    "level": "B1"
+  },
+  {
+    "de": "Geldautomat",
+    "de_article": "der",
+    "de_plural": "die Geldautomaten",
+    "lv": "bankamatik",
+    "level": "B1"
+  },
+  {
+    "de": "genauso",
+    "lv": "aynı şekilde",
+    "level": "B1"
+  },
+  {
+    "de": "genehmigen",
+    "lv": "onaylamak",
+    "level": "B1"
+  },
+  {
+    "de": "geschieden",
+    "lv": "boşanmış",
+    "level": "B1"
+  },
+  {
+    "de": "gewöhnt",
+    "lv": "alışkın",
+    "level": "B1"
+  },
+  {
+    "de": "Girokonto",
+    "de_article": "das",
+    "de_plural": "die Girokonten",
+    "lv": "vadesiz hesap",
+    "level": "B1"
+  },
+  {
+    "de": "Gitarre",
+    "de_article": "die",
+    "de_plural": "die Gitarren",
+    "lv": "gitar",
+    "level": "B1"
+  },
+  {
+    "de": "gleichfalls",
+    "lv": "size de",
+    "level": "B1"
+  },
+  {
+    "de": "Golf",
+    "de_article": "das",
+    "lv": "golf",
+    "level": "B1"
+  },
+  {
+    "de": "Golfspiel",
+    "de_article": "das",
+    "de_plural": "die Golfspiele",
+    "lv": "golf oyunu",
+    "level": "B1"
+  },
+  {
+    "de": "googeln",
+    "lv": "Google'da aramak",
+    "level": "B1"
+  },
+  {
+    "de": "Grafik",
+    "de_article": "die",
+    "de_plural": "die Grafiken",
+    "lv": "grafik",
+    "level": "B1"
+  },
+  {
+    "de": "gucken",
+    "lv": "bakmak",
+    "level": "B1"
+  },
+  {
+    "de": "Halbpension",
+    "de_article": "die",
+    "lv": "yarım pansiyon",
+    "level": "B1"
+  },
+  {
+    "de": "Hausmeister",
+    "de_article": "der",
+    "de_plural": "die Hausmeister",
+    "lv": "kapıcı",
+    "level": "B1"
+  },
+  {
+    "de": "Haustier",
+    "de_article": "das",
+    "de_plural": "die Haustiere",
+    "lv": "evcil hayvan",
+    "level": "B1"
+  },
+  {
+    "de": "Hersteller",
+    "de_article": "der",
+    "de_plural": "die Hersteller",
+    "lv": "üretici",
+    "level": "B1"
+  },
+  {
+    "de": "Hilfsmittel",
+    "de_article": "das",
+    "de_plural": "die Hilfsmittel",
+    "lv": "yardımcı araç",
+    "level": "B1"
+  },
+  {
+    "de": "hinterher",
+    "lv": "sonradan",
+    "level": "B1"
+  },
+  {
+    "de": "hinweisen",
+    "lv": "dikkat çekmek",
+    "level": "B1"
+  },
+  {
+    "de": "hochladen",
+    "lv": "yüklemek",
+    "level": "B1"
+  },
+  {
+    "de": "hupen",
+    "lv": "korna çalmak",
+    "level": "B1"
+  },
+  {
+    "de": "Hühnchen",
+    "de_article": "das",
+    "de_plural": "die Hühnchen",
+    "lv": "piliç",
+    "level": "B1"
+  },
+  {
+    "de": "Infektion",
+    "de_article": "die",
+    "de_plural": "die Infektionen",
+    "lv": "enfeksiyon",
+    "level": "B1"
+  },
+  {
+    "de": "Ingenieur",
+    "de_article": "der",
+    "de_plural": "die Ingenieure",
+    "lv": "mühendis",
+    "level": "B1"
+  },
+  {
+    "de": "inklusive",
+    "lv": "dahil",
+    "level": "B1"
+  },
+  {
+    "de": "installieren",
+    "lv": "kurmak",
+    "level": "B1"
+  },
+  {
+    "de": "Integration",
+    "de_article": "die",
+    "de_plural": "die Integrationen",
+    "lv": "entegrasyon",
+    "level": "B1"
+  },
+  {
+    "de": "Intensivkurs",
+    "de_article": "der",
+    "de_plural": "die Intensivkurse",
+    "lv": "yoğun kurs",
+    "level": "B1"
+  },
+  {
+    "de": "interkulturell",
+    "lv": "kültürler arası",
+    "level": "B1"
+  },
+  {
+    "de": "irgendwann",
+    "lv": "bir gün",
+    "level": "B1"
+  },
+  {
+    "de": "Jahrtausend",
+    "de_article": "das",
+    "de_plural": "die Jahrtausende",
+    "lv": "binyıl",
+    "level": "B1"
+  },
+  {
+    "de": "jederzeit",
+    "lv": "her zaman",
+    "level": "B1"
+  },
+  {
+    "de": "jeweils",
+    "lv": "her seferinde",
+    "level": "B1"
+  },
+  {
+    "de": "Jugendherberge",
+    "de_article": "die",
+    "de_plural": "die Jugendherbergen",
+    "lv": "gençlik hosteli",
+    "level": "B1"
+  },
+  {
+    "de": "kaputtmachen",
+    "lv": "bozmak",
+    "level": "B1"
+  },
+  {
+    "de": "Kennzeichen",
+    "de_article": "das",
+    "de_plural": "die Kennzeichen",
+    "lv": "plaka",
+    "level": "B1"
+  },
+  {
+    "de": "Killer",
+    "de_article": "der",
+    "de_plural": "die Killer",
+    "lv": "katil",
+    "level": "B1"
+  },
+  {
+    "de": "Kindertagesstätte",
+    "de_article": "die",
+    "de_plural": "die Kindertagesstätten",
+    "lv": "kreş",
+    "level": "B1"
+  },
+  {
+    "de": "Klassenarbeit",
+    "de_article": "die",
+    "de_plural": "die Klassenarbeiten",
+    "lv": "yazılı sınav",
+    "level": "B1"
+  },
+  {
+    "de": "Klick",
+    "de_article": "der",
+    "de_plural": "die Klicks",
+    "lv": "tık",
+    "level": "B1"
+  },
+  {
+    "de": "Kloß",
+    "de_article": "der",
+    "de_plural": "die Klöße",
+    "lv": "hamur topu",
+    "level": "B1"
+  },
+  {
+    "de": "Kneipe",
+    "de_article": "die",
+    "de_plural": "die Kneipen",
+    "lv": "birahane",
+    "level": "B1"
+  },
+  {
+    "de": "Knödel",
+    "de_article": "der",
+    "de_plural": "die Knödel",
+    "lv": "hamur topu",
+    "level": "B1"
+  },
+  {
+    "de": "Kommunikation",
+    "de_article": "die",
+    "de_plural": "die Kommunikationen",
+    "lv": "iletişim",
+    "level": "B1"
+  },
+  {
+    "de": "Konkurrenz",
+    "de_article": "die",
+    "de_plural": "die Konkurrenzen",
+    "lv": "rekabet",
+    "level": "B1"
+  },
+  {
+    "de": "konservativ",
+    "lv": "muhafazakâr",
+    "level": "B1"
+  },
+  {
+    "de": "konsumieren",
+    "lv": "tüketmek",
+    "level": "B1"
+  },
+  {
+    "de": "Kontinent",
+    "de_article": "der",
+    "de_plural": "die Kontinente",
+    "lv": "kıta",
+    "level": "B1"
+  },
+  {
+    "de": "kopieren",
+    "lv": "kopyalamak",
+    "level": "B1"
+  },
+  {
+    "de": "Kopierer",
+    "de_article": "der",
+    "de_plural": "die Kopierer",
+    "lv": "fotokopi makinesi",
+    "level": "B1"
+  },
+  {
+    "de": "korrigieren",
+    "lv": "düzeltmek",
+    "level": "B1"
+  },
+  {
+    "de": "Kraftfahrzeug",
+    "de_article": "das",
+    "de_plural": "die Kraftfahrzeuge",
+    "lv": "motorlu taşıt",
+    "level": "B1"
+  },
+  {
+    "de": "Kranke",
+    "de_article": "der",
+    "de_plural": "die Kranken",
+    "lv": "hasta",
+    "level": "B1"
+  },
+  {
+    "de": "Krankenwagen",
+    "de_article": "der",
+    "de_plural": "die Krankenwagen",
+    "lv": "ambulans",
+    "level": "B1"
+  },
+  {
+    "de": "kritisch",
+    "lv": "eleştirel",
+    "level": "B1"
+  },
+  {
+    "de": "Kunststoff",
+    "de_article": "der",
+    "de_plural": "die Kunststoffe",
+    "lv": "plastik",
+    "level": "B1"
+  },
+  {
+    "de": "Kursleiter",
+    "de_article": "der",
+    "de_plural": "die Kursleiter",
+    "lv": "kurs öğretmeni",
+    "level": "B1"
+  },
+  {
+    "de": "Laster",
+    "de_article": "der",
+    "de_plural": "die Laster",
+    "lv": "kamyon",
+    "level": "B1"
+  },
+  {
+    "de": "Lehrstelle",
+    "de_article": "die",
+    "de_plural": "die Lehrstellen",
+    "lv": "çıraklık yeri",
+    "level": "B1"
+  },
+  {
+    "de": "Lerner",
+    "de_article": "der",
+    "de_plural": "die Lerner",
+    "lv": "öğrenen",
+    "level": "B1"
+  },
+  {
+    "de": "Lexikon",
+    "de_article": "das",
+    "de_plural": "die Lexika",
+    "lv": "ansiklopedi",
+    "level": "B1"
+  },
+  {
+    "de": "Lift",
+    "de_article": "der",
+    "de_plural": "die Lifte",
+    "lv": "asansör",
+    "level": "B1"
+  },
+  {
+    "de": "lila",
+    "lv": "mor",
+    "level": "B1"
+  },
+  {
+    "de": "live",
+    "lv": "canlı",
+    "level": "B1"
+  },
+  {
+    "de": "Mahnung",
+    "de_article": "die",
+    "de_plural": "die Mahnungen",
+    "lv": "ihtar",
+    "level": "B1"
+  },
+  {
+    "de": "mailen",
+    "lv": "e-posta göndermek",
+    "level": "B1"
+  },
+  {
+    "de": "Manager",
+    "de_article": "der",
+    "de_plural": "die Manager",
+    "lv": "yönetici",
+    "level": "B1"
+  },
+  {
+    "de": "Mathe",
+    "de_article": "die",
+    "lv": "matematik",
+    "level": "B1"
+  },
+  {
+    "de": "maximal",
+    "lv": "en fazla",
+    "level": "B1"
+  },
+  {
+    "de": "Medien",
+    "de_article": "die",
+    "lv": "medya",
+    "level": "B1"
+  },
+  {
+    "de": "Methode",
+    "de_article": "die",
+    "de_plural": "die Methoden",
+    "lv": "yöntem",
+    "level": "B1"
+  },
+  {
+    "de": "Metropole",
+    "de_article": "die",
+    "de_plural": "die Metropolen",
+    "lv": "metropol",
+    "level": "B1"
+  },
+  {
+    "de": "Metzger",
+    "de_article": "der",
+    "de_plural": "die Metzger",
+    "lv": "kasap",
+    "level": "B1"
+  },
+  {
+    "de": "Mieter",
+    "de_article": "der",
+    "de_plural": "die Mieter",
+    "lv": "kiracı",
+    "level": "B1"
+  },
+  {
+    "de": "Migrant",
+    "de_article": "der",
+    "de_plural": "die Migranten",
+    "lv": "göçmen",
+    "level": "B1"
+  },
+  {
+    "de": "Migration",
+    "de_article": "die",
+    "de_plural": "die Migrationen",
+    "lv": "göç",
+    "level": "B1"
+  },
+  {
+    "de": "Milliarde",
+    "de_article": "die",
+    "de_plural": "die Milliarden",
+    "lv": "milyar",
+    "level": "B1"
+  },
+  {
+    "de": "Mineralwasser",
+    "de_article": "das",
+    "de_plural": "die Mineralwässer",
+    "lv": "maden suyu",
+    "level": "B1"
+  },
+  {
+    "de": "minimal",
+    "lv": "asgari",
+    "level": "B1"
+  },
+  {
+    "de": "Minister",
+    "de_article": "der",
+    "de_plural": "die Minister",
+    "lv": "bakan",
+    "level": "B1"
+  },
+  {
+    "de": "mittags",
+    "lv": "öğlen",
+    "level": "B1"
+  },
+  {
+    "de": "Mittelschule",
+    "de_article": "die",
+    "de_plural": "die Mittelschulen",
+    "lv": "ortaokul",
+    "level": "B1"
+  },
+  {
+    "de": "Mobilität",
+    "de_article": "die",
+    "lv": "hareketlilik",
+    "level": "B1"
+  },
+  {
+    "de": "Mobiltelefon",
+    "de_article": "das",
+    "de_plural": "die Mobiltelefone",
+    "lv": "cep telefonu",
+    "level": "B1"
+  },
+  {
+    "de": "Moderator",
+    "de_article": "der",
+    "de_plural": "die Moderatoren",
+    "lv": "sunucu",
+    "level": "B1"
+  },
+  {
+    "de": "Modul",
+    "de_article": "das",
+    "de_plural": "die Module",
+    "lv": "modül",
+    "level": "B1"
+  },
+  {
+    "de": "Mountainbike",
+    "de_article": "das",
+    "de_plural": "die Mountainbikes",
+    "lv": "dağ bisikleti",
+    "level": "B1"
+  },
+  {
+    "de": "Müllabfuhr",
+    "de_article": "die",
+    "de_plural": "die Müllabfuhren",
+    "lv": "çöp toplama",
+    "level": "B1"
+  },
+  {
+    "de": "Mülltonne",
+    "de_article": "die",
+    "de_plural": "die Mülltonnen",
+    "lv": "çöp bidonu",
+    "level": "B1"
+  },
+  {
+    "de": "Müsli",
+    "de_article": "das",
+    "de_plural": "die Müslis",
+    "lv": "müsli",
+    "level": "B1"
+  },
+  {
+    "de": "Nachhilfe",
+    "de_article": "die",
+    "de_plural": "die Nachhilfen",
+    "lv": "özel ders",
+    "level": "B1"
+  },
+  {
+    "de": "national",
+    "lv": "ulusal",
+    "level": "B1"
+  },
+  {
+    "de": "Nationalfeiertag",
+    "de_article": "der",
+    "de_plural": "die Nationalfeiertage",
+    "lv": "ulusal bayram",
+    "level": "B1"
+  },
+  {
+    "de": "Netzwerk",
+    "de_article": "das",
+    "de_plural": "die Netzwerke",
+    "lv": "ağ",
+    "level": "B1"
+  },
+  {
+    "de": "neulich",
+    "lv": "geçenlerde",
+    "level": "B1"
+  },
+  {
+    "de": "nirgendwo",
+    "lv": "hiçbir yerde",
+    "level": "B1"
+  },
+  {
+    "de": "normalerweise",
+    "lv": "normalde",
+    "level": "B1"
+  },
+  {
+    "de": "Notruf",
+    "de_article": "der",
+    "de_plural": "die Notrufe",
+    "lv": "acil çağrı",
+    "level": "B1"
+  },
+  {
+    "de": "nützen",
+    "lv": "yararlı olmak",
+    "level": "B1"
+  },
+  {
+    "de": "okay",
+    "lv": "tamam",
+    "level": "B1"
+  },
+  {
+    "de": "operieren",
+    "lv": "ameliyat etmek",
+    "level": "B1"
+  },
+  {
+    "de": "Ostsee",
+    "de_article": "die",
+    "lv": "Baltık Denizi",
+    "level": "B1"
+  },
+  {
+    "de": "passiv",
+    "lv": "pasif",
+    "level": "B1"
+  },
+  {
+    "de": "pauschal",
+    "lv": "toplu",
+    "level": "B1"
+  },
+  {
+    "de": "Personalien",
+    "de_article": "die",
+    "lv": "kişisel bilgiler",
+    "level": "B1"
+  },
+  {
+    "de": "Pfleger",
+    "de_article": "der",
+    "de_plural": "die Pfleger",
+    "lv": "bakıcı",
+    "level": "B1"
+  },
+  {
+    "de": "Pinguin",
+    "de_article": "der",
+    "de_plural": "die Pinguine",
+    "lv": "penguen",
+    "level": "B1"
+  },
+  {
+    "de": "Planung",
+    "de_article": "die",
+    "de_plural": "die Planungen",
+    "lv": "planlama",
+    "level": "B1"
+  },
+  {
+    "de": "Plastik",
+    "de_article": "das",
+    "lv": "plastik",
+    "level": "B1"
+  },
+  {
+    "de": "Plattform",
+    "de_article": "die",
+    "de_plural": "die Plattformen",
+    "lv": "platform",
+    "level": "B1"
+  },
+  {
+    "de": "Praktikant",
+    "de_article": "der",
+    "de_plural": "die Praktikanten",
+    "lv": "stajyer",
+    "level": "B1"
+  },
+  {
+    "de": "Profi",
+    "de_article": "der",
+    "de_plural": "die Profis",
+    "lv": "profesyonel",
+    "level": "B1"
+  },
+  {
+    "de": "Profisportler",
+    "de_article": "der",
+    "de_plural": "die Profisportler",
+    "lv": "profesyonel sporcu",
+    "level": "B1"
+  },
+  {
+    "de": "prost",
+    "lv": "şerefe",
+    "level": "B1"
+  },
+  {
+    "de": "Protest",
+    "de_article": "der",
+    "de_plural": "die Proteste",
+    "lv": "protesto",
+    "level": "B1"
+  },
+  {
+    "de": "Präsentation",
+    "de_article": "die",
+    "de_plural": "die Präsentationen",
+    "lv": "sunum",
+    "level": "B1"
+  },
+  {
+    "de": "präsentieren",
+    "lv": "sunmak",
+    "level": "B1"
+  },
+  {
+    "de": "Qualifikation",
+    "de_article": "die",
+    "de_plural": "die Qualifikationen",
+    "lv": "yeterlilik",
+    "level": "B1"
+  },
+  {
+    "de": "Rabatt",
+    "de_article": "der",
+    "de_plural": "die Rabatte",
+    "lv": "indirim",
+    "level": "B1"
+  },
+  {
+    "de": "Radfahrer",
+    "de_article": "der",
+    "de_plural": "die Radfahrer",
+    "lv": "bisikletçi",
+    "level": "B1"
+  },
+  {
+    "de": "rauf",
+    "lv": "yukarı",
+    "level": "B1"
+  },
+  {
+    "de": "realistisch",
+    "lv": "gerçekçi",
+    "level": "B1"
+  },
+  {
+    "de": "Realität",
+    "de_article": "die",
+    "de_plural": "die Realitäten",
+    "lv": "gerçeklik",
+    "level": "B1"
+  },
+  {
+    "de": "Recherche",
+    "de_article": "die",
+    "de_plural": "die Recherchen",
+    "lv": "araştırma",
+    "level": "B1"
+  },
+  {
+    "de": "Rechner",
+    "de_article": "der",
+    "de_plural": "die Rechner",
+    "lv": "bilgisayar",
+    "level": "B1"
+  },
+  {
+    "de": "rechtlich",
+    "lv": "hukuki",
+    "level": "B1"
+  },
+  {
+    "de": "reduzieren",
+    "lv": "azaltmak",
+    "level": "B1"
+  },
+  {
+    "de": "Reform",
+    "de_article": "die",
+    "de_plural": "die Reformen",
+    "lv": "reform",
+    "level": "B1"
+  },
+  {
+    "de": "regional",
+    "lv": "bölgesel",
+    "level": "B1"
+  },
+  {
+    "de": "Reklame",
+    "de_article": "die",
+    "de_plural": "die Reklamen",
+    "lv": "reklam",
+    "level": "B1"
+  },
+  {
+    "de": "Reportage",
+    "de_article": "die",
+    "de_plural": "die Reportagen",
+    "lv": "röportaj",
+    "level": "B1"
+  },
+  {
+    "de": "Reservierung",
+    "de_article": "die",
+    "de_plural": "die Reservierungen",
+    "lv": "rezervasyon",
+    "level": "B1"
+  },
+  {
+    "de": "Respekt",
+    "de_article": "der",
+    "lv": "saygı",
+    "level": "B1"
+  },
+  {
+    "de": "Rufnummer",
+    "de_article": "die",
+    "de_plural": "die Rufnummern",
+    "lv": "telefon numarası",
+    "level": "B1"
+  },
+  {
+    "de": "runterwerfen",
+    "lv": "aşağı atmak",
+    "level": "B1"
+  },
+  {
+    "de": "Rückmeldung",
+    "de_article": "die",
+    "de_plural": "die Rückmeldungen",
+    "lv": "geri bildirim",
+    "level": "B1"
+  },
+  {
+    "de": "salzig",
+    "lv": "tuzlu",
+    "level": "B1"
+  },
+  {
+    "de": "Sandwich",
+    "de_article": "das",
+    "de_plural": "die Sandwiches",
+    "lv": "sandviç",
+    "level": "B1"
+  },
+  {
+    "de": "Sauce",
+    "de_article": "die",
+    "de_plural": "die Saucen",
+    "lv": "sos",
+    "level": "B1"
+  },
+  {
+    "de": "schick",
+    "lv": "şık",
+    "level": "B1"
+  },
+  {
+    "de": "schminken",
+    "lv": "makyaj yapmak",
+    "level": "B1"
+  },
+  {
+    "de": "Schreck",
+    "de_article": "der",
+    "de_plural": "die Schrecke",
+    "lv": "korku",
+    "level": "B1"
+  },
+  {
+    "de": "Schulden",
+    "de_article": "die",
+    "lv": "borçlar",
+    "level": "B1"
+  },
+  {
+    "de": "Schweiz",
+    "de_article": "die",
+    "lv": "İsviçre",
+    "level": "B1"
+  },
+  {
+    "de": "selber",
+    "lv": "kendisi",
+    "level": "B1"
+  },
+  {
+    "de": "Show",
+    "de_article": "die",
+    "de_plural": "die Shows",
+    "lv": "gösteri",
+    "level": "B1"
+  },
+  {
+    "de": "siezen",
+    "lv": "siz diye hitap etmek",
+    "level": "B1"
+  },
+  {
+    "de": "sinnvoll",
+    "lv": "anlamlı",
+    "level": "B1"
+  },
+  {
+    "de": "Smartphone",
+    "de_article": "das",
+    "de_plural": "die Smartphones",
+    "lv": "akıllı telefon",
+    "level": "B1"
+  },
+  {
+    "de": "Snack",
+    "de_article": "der",
+    "de_plural": "die Snacks",
+    "lv": "atıştırmalık",
+    "level": "B1"
+  },
+  {
+    "de": "sodass",
+    "lv": "böylece",
+    "level": "B1"
+  },
+  {
+    "de": "Software",
+    "de_article": "die",
+    "de_plural": "die Softwares",
+    "lv": "yazılım",
+    "level": "B1"
+  },
+  {
+    "de": "Song",
+    "de_article": "der",
+    "de_plural": "die Songs",
+    "lv": "şarkı",
+    "level": "B1"
+  },
+  {
+    "de": "Souvenir",
+    "de_article": "das",
+    "de_plural": "die Souvenirs",
+    "lv": "hediyelik eşya",
+    "level": "B1"
+  },
+  {
+    "de": "soviel",
+    "lv": "bildiğim kadarıyla",
+    "level": "B1"
+  },
+  {
+    "de": "Sozialarbeiter",
+    "de_article": "der",
+    "de_plural": "die Sozialarbeiter",
+    "lv": "sosyal hizmet uzmanı",
+    "level": "B1"
+  },
+  {
+    "de": "spazieren",
+    "lv": "yürüyüşe çıkmak",
+    "level": "B1"
+  },
+  {
+    "de": "speziell",
+    "lv": "özel",
+    "level": "B1"
+  },
+  {
+    "de": "Spot",
+    "de_article": "der",
+    "de_plural": "die Spots",
+    "lv": "reklam filmi",
+    "level": "B1"
+  },
+  {
+    "de": "spätestens",
+    "lv": "en geç",
+    "level": "B1"
+  },
+  {
+    "de": "spüren",
+    "lv": "hissetmek",
+    "level": "B1"
+  },
+  {
+    "de": "Statistik",
+    "de_article": "die",
+    "de_plural": "die Statistiken",
+    "lv": "istatistik",
+    "level": "B1"
+  },
+  {
+    "de": "statistisch",
+    "lv": "istatistiksel",
+    "level": "B1"
+  },
+  {
+    "de": "staubsaugen",
+    "lv": "elektrik süpürgesi çekmek",
+    "level": "B1"
+  },
+  {
+    "de": "Steak",
+    "de_article": "das",
+    "de_plural": "die Steaks",
+    "lv": "biftek",
+    "level": "B1"
+  },
+  {
+    "de": "Steckdose",
+    "de_article": "die",
+    "de_plural": "die Steckdosen",
+    "lv": "priz",
+    "level": "B1"
+  },
+  {
+    "de": "Steward",
+    "de_article": "der",
+    "de_plural": "die Stewards",
+    "lv": "kabin memuru",
+    "level": "B1"
+  },
+  {
+    "de": "stilistisch",
+    "lv": "üslupsal",
+    "level": "B1"
+  },
+  {
+    "de": "strafbar",
+    "lv": "cezalandırılabilir",
+    "level": "B1"
+  },
+  {
+    "de": "Strafzettel",
+    "de_article": "der",
+    "de_plural": "die Strafzettel",
+    "lv": "ceza makbuzu",
+    "level": "B1"
+  },
+  {
+    "de": "Struktur",
+    "de_article": "die",
+    "de_plural": "die Strukturen",
+    "lv": "yapı",
+    "level": "B1"
+  },
+  {
+    "de": "Studierende",
+    "de_article": "der",
+    "de_plural": "die Studierenden",
+    "lv": "öğrenci",
+    "level": "B1"
+  },
+  {
+    "de": "Studio",
+    "de_article": "das",
+    "de_plural": "die Studios",
+    "lv": "stüdyo",
+    "level": "B1"
+  },
+  {
+    "de": "städtisch",
+    "lv": "kentsel",
+    "level": "B1"
+  },
+  {
+    "de": "Suchtmittel",
+    "de_article": "das",
+    "de_plural": "die Suchtmittel",
+    "lv": "bağımlılık yapıcı madde",
+    "level": "B1"
+  },
+  {
+    "de": "Swimmingpool",
+    "de_article": "der",
+    "de_plural": "die Swimmingpools",
+    "lv": "yüzme havuzu",
+    "level": "B1"
+  },
+  {
+    "de": "sämtliche",
+    "lv": "tüm",
+    "level": "B1"
+  },
+  {
+    "de": "Tagesablauf",
+    "de_article": "der",
+    "de_plural": "die Tagesabläufe",
+    "lv": "günlük program",
+    "level": "B1"
+  },
+  {
+    "de": "tagsüber",
+    "lv": "gündüz",
+    "level": "B1"
+  },
+  {
+    "de": "tanken",
+    "lv": "yakıt almak",
+    "level": "B1"
+  },
+  {
+    "de": "Taschentuch",
+    "de_article": "das",
+    "de_plural": "die Taschentücher",
+    "lv": "mendil",
+    "level": "B1"
+  },
+  {
+    "de": "Tastatur",
+    "de_article": "die",
+    "de_plural": "die Tastaturen",
+    "lv": "klavye",
+    "level": "B1"
+  },
+  {
+    "de": "taub",
+    "lv": "sağır",
+    "level": "B1"
+  },
+  {
+    "de": "Technologie",
+    "de_article": "die",
+    "de_plural": "die Technologien",
+    "lv": "teknoloji",
+    "level": "B1"
+  },
+  {
+    "de": "Teilzeit",
+    "de_article": "die",
+    "de_plural": "die Teilzeiten",
+    "lv": "yarı zamanlı çalışma",
+    "level": "B1"
+  },
+  {
+    "de": "Tennis",
+    "de_article": "das",
+    "lv": "tenis",
+    "level": "B1"
+  },
+  {
+    "de": "Terminal",
+    "de_article": "der",
+    "de_plural": "die Terminals",
+    "lv": "terminal",
+    "level": "B1"
+  },
+  {
+    "de": "Terrasse",
+    "de_article": "die",
+    "de_plural": "die Terrassen",
+    "lv": "teras",
+    "level": "B1"
+  },
+  {
+    "de": "theoretisch",
+    "lv": "teorik",
+    "level": "B1"
+  },
+  {
+    "de": "Theorie",
+    "de_article": "die",
+    "de_plural": "die Theorien",
+    "lv": "teori",
+    "level": "B1"
+  },
+  {
+    "de": "Therapie",
+    "de_article": "die",
+    "de_plural": "die Therapien",
+    "lv": "tedavi",
+    "level": "B1"
+  },
+  {
+    "de": "Tierpark",
+    "de_article": "der",
+    "de_plural": "die Tierparks",
+    "lv": "hayvanat bahçesi",
+    "level": "B1"
+  },
+  {
+    "de": "tippen",
+    "lv": "yazmak",
+    "level": "B1"
+  },
+  {
+    "de": "Tote",
+    "de_article": "der",
+    "de_plural": "die Toten",
+    "lv": "ölü",
+    "level": "B1"
+  },
+  {
+    "de": "Tourismus",
+    "de_article": "der",
+    "lv": "turizm",
+    "level": "B1"
+  },
+  {
+    "de": "Tradition",
+    "de_article": "die",
+    "de_plural": "die Traditionen",
+    "lv": "gelenek",
+    "level": "B1"
+  },
+  {
+    "de": "traditionell",
+    "lv": "geleneksel",
+    "level": "B1"
+  },
+  {
+    "de": "Tram",
+    "de_article": "das",
+    "de_plural": "die Trams",
+    "lv": "tramvay",
+    "level": "B1"
+  },
+  {
+    "de": "Transport",
+    "de_article": "der",
+    "de_plural": "die Transporte",
+    "lv": "taşımacılık",
+    "level": "B1"
+  },
+  {
+    "de": "Trend",
+    "de_article": "der",
+    "de_plural": "die Trends",
+    "lv": "eğilim",
+    "level": "B1"
+  },
+  {
+    "de": "Trennung",
+    "de_article": "die",
+    "de_plural": "die Trennungen",
+    "lv": "ayrılık",
+    "level": "B1"
+  },
+  {
+    "de": "Trinkgeld",
+    "de_article": "das",
+    "de_plural": "die Trinkgelder",
+    "lv": "bahşiş",
+    "level": "B1"
+  },
+  {
+    "de": "twittern",
+    "lv": "tweet atmak",
+    "level": "B1"
+  },
+  {
+    "de": "Türkei",
+    "de_article": "die",
+    "lv": "Türkiye",
+    "level": "B1"
+  },
+  {
+    "de": "türkisch",
+    "lv": "Türk",
+    "level": "B1"
+  },
+  {
+    "de": "Ukraine",
+    "de_article": "die",
+    "lv": "Ukrayna",
+    "level": "B1"
+  },
+  {
+    "de": "Ukrainer",
+    "de_article": "der",
+    "de_plural": "die Ukrainer",
+    "lv": "Ukraynalı",
+    "level": "B1"
+  },
+  {
+    "de": "ukrainisch",
+    "lv": "Ukrayna",
+    "level": "B1"
+  },
+  {
+    "de": "Umfrage",
+    "de_article": "die",
+    "de_plural": "die Umfragen",
+    "lv": "anket",
+    "level": "B1"
+  },
+  {
+    "de": "umso",
+    "lv": "o kadar",
+    "level": "B1"
+  },
+  {
+    "de": "Umtausch",
+    "de_article": "der",
+    "de_plural": "die Umtausche",
+    "lv": "değişim",
+    "level": "B1"
+  },
+  {
+    "de": "Umweltschutz",
+    "de_article": "der",
+    "lv": "çevre koruma",
+    "level": "B1"
+  },
+  {
+    "de": "ungewöhnlich",
+    "lv": "olağandışı",
+    "level": "B1"
+  },
+  {
+    "de": "unheimlich",
+    "lv": "ürkütücü",
+    "level": "B1"
+  },
+  {
+    "de": "Uniform",
+    "de_article": "die",
+    "de_plural": "die Uniformen",
+    "lv": "üniforma",
+    "level": "B1"
+  },
+  {
+    "de": "Unterhaltung",
+    "de_article": "die",
+    "de_plural": "die Unterhaltungen",
+    "lv": "sohbet",
+    "level": "B1"
+  },
+  {
+    "de": "Unterlagen",
+    "de_article": "die",
+    "lv": "belgeler",
+    "level": "B1"
+  },
+  {
+    "de": "Unternehmer",
+    "de_article": "der",
+    "de_plural": "die Unternehmer",
+    "lv": "girişimci",
+    "level": "B1"
+  },
+  {
+    "de": "unterschiedlich",
+    "lv": "farklı",
+    "level": "B1"
+  },
+  {
+    "de": "Unterstützung",
+    "de_article": "die",
+    "de_plural": "die Unterstützungen",
+    "lv": "destek",
+    "level": "B1"
+  },
+  {
+    "de": "Verabredung",
+    "de_article": "die",
+    "de_plural": "die Verabredungen",
+    "lv": "randevu",
+    "level": "B1"
+  },
+  {
+    "de": "Veranstaltung",
+    "de_article": "die",
+    "de_plural": "die Veranstaltungen",
+    "lv": "etkinlik",
+    "level": "B1"
+  },
+  {
+    "de": "Verbrecher",
+    "de_article": "der",
+    "de_plural": "die Verbrecher",
+    "lv": "suçlu",
+    "level": "B1"
+  },
+  {
+    "de": "vergnügt",
+    "lv": "neşeli",
+    "level": "B1"
+  },
+  {
+    "de": "Verkehrszeichen",
+    "de_article": "das",
+    "de_plural": "die Verkehrszeichen",
+    "lv": "trafik işareti",
+    "level": "B1"
+  },
+  {
+    "de": "verliebt",
+    "lv": "âşık",
+    "level": "B1"
+  },
+  {
+    "de": "Verlierer",
+    "de_article": "der",
+    "de_plural": "die Verlierer",
+    "lv": "kaybeden",
+    "level": "B1"
+  },
+  {
+    "de": "Vermietung",
+    "de_article": "die",
+    "de_plural": "die Vermietungen",
+    "lv": "kiraya verme",
+    "level": "B1"
+  },
+  {
+    "de": "vermissen",
+    "lv": "özlemek",
+    "level": "B1"
+  },
+  {
+    "de": "Vermittlung",
+    "de_article": "die",
+    "de_plural": "die Vermittlungen",
+    "lv": "aracılık",
+    "level": "B1"
+  },
+  {
+    "de": "verpflegen",
+    "lv": "beslemek",
+    "level": "B1"
+  },
+  {
+    "de": "verschmutzen",
+    "lv": "kirletmek",
+    "level": "B1"
+  },
+  {
+    "de": "Versichertenkarte",
+    "de_article": "die",
+    "de_plural": "die Versichertenkarten",
+    "lv": "sağlık sigortası kartı",
+    "level": "B1"
+  },
+  {
+    "de": "Verständnis",
+    "de_article": "das",
+    "de_plural": "die Verständnisse",
+    "lv": "anlayış",
+    "level": "B1"
+  },
+  {
+    "de": "viertens",
+    "lv": "dördüncü olarak",
+    "level": "B1"
+  },
+  {
+    "de": "violett",
+    "lv": "mor",
+    "level": "B1"
+  },
+  {
+    "de": "virtuell",
+    "lv": "sanal",
+    "level": "B1"
+  },
+  {
+    "de": "Vollzeit",
+    "de_article": "die",
+    "lv": "tam zamanlı çalışma",
+    "level": "B1"
+  },
+  {
+    "de": "voneinander",
+    "lv": "birbirinden",
+    "level": "B1"
+  },
+  {
+    "de": "voraussichtlich",
+    "lv": "muhtemelen",
+    "level": "B1"
+  },
+  {
+    "de": "vorhaben",
+    "lv": "niyet etmek",
+    "level": "B1"
+  },
+  {
+    "de": "vorhin",
+    "lv": "biraz önce",
+    "level": "B1"
+  },
+  {
+    "de": "vormittags",
+    "lv": "öğleden önce",
+    "level": "B1"
+  },
+  {
+    "de": "vorne",
+    "lv": "önde",
+    "level": "B1"
+  },
+  {
+    "de": "waagerecht",
+    "lv": "yatay",
+    "level": "B1"
+  },
+  {
+    "de": "wahnsinnig",
+    "lv": "çılgın",
+    "level": "B1"
+  },
+  {
+    "de": "Wanderung",
+    "de_article": "die",
+    "de_plural": "die Wanderungen",
+    "lv": "yürüyüş",
+    "level": "B1"
+  },
+  {
+    "de": "Waschmittel",
+    "de_article": "das",
+    "de_plural": "die Waschmittel",
+    "lv": "deterjan",
+    "level": "B1"
+  },
+  {
+    "de": "wiederholt",
+    "lv": "defalarca",
+    "level": "B1"
+  },
+  {
+    "de": "Wiederholung",
+    "de_article": "die",
+    "de_plural": "die Wiederholungen",
+    "lv": "tekrar",
+    "level": "B1"
+  },
+  {
+    "de": "wirken",
+    "lv": "etki etmek",
+    "level": "B1"
+  },
+  {
+    "de": "Wirkung",
+    "de_article": "die",
+    "de_plural": "die Wirkungen",
+    "lv": "etki",
+    "level": "B1"
+  },
+  {
+    "de": "Wirt",
+    "de_article": "der",
+    "de_plural": "die Wirte",
+    "lv": "meyhaneci",
+    "level": "B1"
+  },
+  {
+    "de": "Wirtschaft",
+    "de_article": "die",
+    "de_plural": "die Wirtschaften",
+    "lv": "ekonomi",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaft",
+    "de_article": "die",
+    "de_plural": "die Wissenschaften",
+    "lv": "bilim",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaftler",
+    "de_article": "der",
+    "de_plural": "die Wissenschaftler",
+    "lv": "bilim insanı",
+    "level": "B1"
+  },
+  {
+    "de": "wohl",
+    "lv": "muhtemelen",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnort",
+    "de_article": "der",
+    "de_plural": "die Wohnorte",
+    "lv": "ikamet yeri",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnsitz",
+    "de_article": "der",
+    "de_plural": "die Wohnsitze",
+    "lv": "ikametgâh",
+    "level": "B1"
+  },
+  {
+    "de": "Wolle",
+    "de_article": "die",
+    "lv": "yün",
+    "level": "B1"
+  },
+  {
+    "de": "worum",
+    "lv": "ne hakkında",
+    "level": "B1"
+  },
+  {
+    "de": "worüber",
+    "lv": "ne hakkında",
+    "level": "B1"
+  },
+  {
+    "de": "Wunde",
+    "de_article": "die",
+    "de_plural": "die Wunden",
+    "lv": "yara",
+    "level": "B1"
+  },
+  {
+    "de": "Wunder",
+    "de_article": "das",
+    "de_plural": "die Wunder",
+    "lv": "mucize",
+    "level": "B1"
+  },
+  {
+    "de": "Wörterbuch",
+    "de_article": "das",
+    "de_plural": "die Wörterbücher",
+    "lv": "sözlük",
+    "level": "B1"
+  },
+  {
+    "de": "wütend",
+    "lv": "öfkeli",
+    "level": "B1"
+  },
+  {
+    "de": "zahlreich",
+    "lv": "çok sayıda",
+    "level": "B1"
+  },
+  {
+    "de": "Zahlung",
+    "de_article": "die",
+    "de_plural": "die Zahlungen",
+    "lv": "ödeme",
+    "level": "B1"
+  },
+  {
+    "de": "Zahnbürste",
+    "de_article": "die",
+    "de_plural": "die Zahnbürsten",
+    "lv": "diş fırçası",
+    "level": "B1"
+  },
+  {
+    "de": "Zahncreme",
+    "de_article": "die",
+    "de_plural": "die Zahncremes",
+    "lv": "diş macunu",
+    "level": "B1"
+  },
+  {
+    "de": "Zange",
+    "de_article": "die",
+    "de_plural": "die Zangen",
+    "lv": "pense",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichen",
+    "de_article": "das",
+    "de_plural": "die Zeichen",
+    "lv": "işaret",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichnung",
+    "de_article": "die",
+    "de_plural": "die Zeichnungen",
+    "lv": "çizim",
+    "level": "B1"
+  },
+  {
+    "de": "Zeile",
+    "de_article": "die",
+    "de_plural": "die Zeilen",
+    "lv": "satır",
+    "level": "B1"
+  },
+  {
+    "de": "Zeitpunkt",
+    "de_article": "der",
+    "de_plural": "die Zeitpunkte",
+    "lv": "an",
+    "level": "B1"
+  },
+  {
+    "de": "zelten",
+    "lv": "kamp yapmak",
+    "level": "B1"
+  },
+  {
+    "de": "zentral",
+    "lv": "merkezi",
+    "level": "B1"
+  },
+  {
+    "de": "zerstören",
+    "lv": "yok etmek",
+    "level": "B1"
+  },
+  {
+    "de": "Zertifikat",
+    "de_article": "das",
+    "de_plural": "die Zertifikate",
+    "lv": "sertifika",
+    "level": "B1"
+  },
+  {
+    "de": "Zeuge",
+    "de_article": "der",
+    "de_plural": "die Zeugen",
+    "lv": "tanık",
+    "level": "B1"
+  },
+  {
+    "de": "Zeugin",
+    "de_article": "die",
+    "de_plural": "die Zeuginnen",
+    "lv": "kadın tanık",
+    "level": "B1"
+  },
+  {
+    "de": "zugehen",
+    "lv": "olmak",
+    "level": "B1"
+  },
+  {
+    "de": "zugänglich",
+    "lv": "erişilebilir",
+    "level": "B1"
+  },
+  {
+    "de": "zukünftig",
+    "lv": "gelecekteki",
+    "level": "B1"
+  },
+  {
+    "de": "zumindest",
+    "lv": "en azından",
+    "level": "B1"
+  },
+  {
+    "de": "zuordnen",
+    "lv": "eşleştirmek",
+    "level": "B1"
+  },
+  {
+    "de": "zurechtkommen",
+    "lv": "başa çıkmak",
+    "level": "B1"
+  },
+  {
+    "de": "zusagen",
+    "lv": "kabul etmek",
+    "level": "B1"
+  },
+  {
+    "de": "zuschauen",
+    "lv": "izlemek",
+    "level": "B1"
+  },
+  {
+    "de": "Zustimmung",
+    "de_article": "die",
+    "de_plural": "die Zustimmungen",
+    "lv": "onay",
+    "level": "B1"
+  },
+  {
+    "de": "zuständig",
+    "lv": "yetkili",
+    "level": "B1"
+  },
+  {
+    "de": "zusätzlich",
+    "lv": "ek",
+    "level": "B1"
+  },
+  {
+    "de": "Zutaten",
+    "de_article": "die",
+    "lv": "malzemeler",
+    "level": "B1"
+  },
+  {
+    "de": "Zweitsprache",
+    "de_article": "die",
+    "de_plural": "die Zweitsprachen",
+    "lv": "ikinci dil",
+    "level": "B1"
+  },
+  {
+    "de": "zählen",
+    "lv": "saymak",
+    "level": "B1"
+  },
+  {
+    "de": "ängstlich",
+    "lv": "ürkek",
+    "level": "B1"
+  },
+  {
+    "de": "öfter",
+    "lv": "daha sık",
+    "level": "B1"
+  },
+  {
+    "de": "Übernachtung",
+    "de_article": "die",
+    "de_plural": "die Übernachtungen",
+    "lv": "konaklama",
+    "level": "B1"
+  },
+  {
+    "de": "überprüfen",
+    "lv": "kontrol etmek",
+    "level": "B1"
+  },
+  {
+    "de": "Überraschung",
+    "de_article": "die",
+    "de_plural": "die Überraschungen",
+    "lv": "sürpriz",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzer",
+    "de_article": "der",
+    "de_plural": "die Übersetzer",
+    "lv": "çevirmen",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzung",
+    "de_article": "die",
+    "de_plural": "die Übersetzungen",
+    "lv": "çeviri",
+    "level": "B1"
+  },
+  {
+    "de": "Überstunde",
+    "de_article": "die",
+    "de_plural": "die Überstunden",
+    "lv": "fazla mesai saati",
+    "level": "B1"
+  },
+  {
+    "de": "Überweisung",
+    "de_article": "die",
+    "de_plural": "die Überweisungen",
+    "lv": "havale",
+    "level": "B1"
+  },
+  {
+    "de": "Überzeugung",
+    "de_article": "die",
+    "de_plural": "die Überzeugungen",
+    "lv": "inanç",
+    "level": "B1"
   }
 ];
 

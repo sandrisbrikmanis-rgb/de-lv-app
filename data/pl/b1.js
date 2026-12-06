@@ -80762,6 +80762,2692 @@ const B1_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "abbiegen",
+    "lv": "skręcać",
+    "level": "B1"
+  },
+  {
+    "de": "Abfalleimer",
+    "de_article": "der",
+    "de_plural": "die Abfalleimer",
+    "lv": "kosz na śmieci",
+    "level": "B1"
+  },
+  {
+    "de": "abheben",
+    "lv": "wypłacać",
+    "level": "B1"
+  },
+  {
+    "de": "abmachen",
+    "lv": "umawiać się",
+    "level": "B1"
+  },
+  {
+    "de": "Abo",
+    "de_article": "das",
+    "de_plural": "die Abos",
+    "lv": "abonament",
+    "level": "B1"
+  },
+  {
+    "de": "Abonnement",
+    "de_article": "das",
+    "de_plural": "die Abonnements",
+    "lv": "abonament",
+    "level": "B1"
+  },
+  {
+    "de": "abonnieren",
+    "lv": "prenumerować",
+    "level": "B1"
+  },
+  {
+    "de": "absolut",
+    "lv": "absolutnie",
+    "level": "B1"
+  },
+  {
+    "de": "abwaschen",
+    "lv": "zmywać naczynia",
+    "level": "B1"
+  },
+  {
+    "de": "abwärts",
+    "lv": "w dół",
+    "level": "B1"
+  },
+  {
+    "de": "Akademie",
+    "de_article": "die",
+    "de_plural": "die Akademien",
+    "lv": "akademia",
+    "level": "B1"
+  },
+  {
+    "de": "Akku",
+    "de_article": "der",
+    "de_plural": "die Akkus",
+    "lv": "akumulator",
+    "level": "B1"
+  },
+  {
+    "de": "Alltag",
+    "de_article": "der",
+    "de_plural": "die Alltage",
+    "lv": "codzienność",
+    "level": "B1"
+  },
+  {
+    "de": "Alphabet",
+    "de_article": "das",
+    "de_plural": "die Alphabete",
+    "lv": "alfabet",
+    "level": "B1"
+  },
+  {
+    "de": "alternativ",
+    "lv": "alternatywny",
+    "level": "B1"
+  },
+  {
+    "de": "Amt",
+    "de_article": "das",
+    "de_plural": "die Ämter",
+    "lv": "urząd",
+    "level": "B1"
+  },
+  {
+    "de": "Anbieter",
+    "de_article": "der",
+    "de_plural": "die Anbieter",
+    "lv": "usługodawca",
+    "level": "B1"
+  },
+  {
+    "de": "anerkennen",
+    "lv": "uznawać",
+    "level": "B1"
+  },
+  {
+    "de": "anhaben",
+    "lv": "mieć na sobie",
+    "level": "B1"
+  },
+  {
+    "de": "ankündigen",
+    "lv": "zapowiadać",
+    "level": "B1"
+  },
+  {
+    "de": "Annonce",
+    "de_article": "die",
+    "de_plural": "die Annoncen",
+    "lv": "ogłoszenie",
+    "level": "B1"
+  },
+  {
+    "de": "Anrufbeantworter",
+    "de_article": "der",
+    "de_plural": "die Anrufbeantworter",
+    "lv": "automatyczna sekretarka",
+    "level": "B1"
+  },
+  {
+    "de": "anschaffen",
+    "lv": "nabywać",
+    "level": "B1"
+  },
+  {
+    "de": "anschließen",
+    "lv": "podłączać",
+    "level": "B1"
+  },
+  {
+    "de": "anschnallen",
+    "lv": "zapinać pasy",
+    "level": "B1"
+  },
+  {
+    "de": "ansprechen",
+    "lv": "zagadywać",
+    "level": "B1"
+  },
+  {
+    "de": "Anspruch",
+    "de_article": "der",
+    "de_plural": "die Ansprüche",
+    "lv": "roszczenie",
+    "level": "B1"
+  },
+  {
+    "de": "Antwortbogen",
+    "de_article": "der",
+    "de_plural": "die Antwortbogen",
+    "lv": "arkusz odpowiedzi",
+    "level": "B1"
+  },
+  {
+    "de": "Anwältin",
+    "de_article": "die",
+    "de_plural": "die Anwältinnen",
+    "lv": "adwokatka",
+    "level": "B1"
+  },
+  {
+    "de": "anzeigen",
+    "lv": "zgłaszać na policję",
+    "level": "B1"
+  },
+  {
+    "de": "Arbeitsstelle",
+    "de_article": "die",
+    "de_plural": "die Arbeitsstellen",
+    "lv": "posada",
+    "level": "B1"
+  },
+  {
+    "de": "Architekt",
+    "de_article": "der",
+    "de_plural": "die Architekten",
+    "lv": "architekt",
+    "level": "B1"
+  },
+  {
+    "de": "aufschreiben",
+    "lv": "zapisywać",
+    "level": "B1"
+  },
+  {
+    "de": "aufwachen",
+    "lv": "budzić się",
+    "level": "B1"
+  },
+  {
+    "de": "Ausdruck",
+    "de_article": "der",
+    "de_plural": "die Ausdrücke",
+    "lv": "wyrażenie",
+    "level": "B1"
+  },
+  {
+    "de": "ausdrucken",
+    "lv": "drukować",
+    "level": "B1"
+  },
+  {
+    "de": "auseinander",
+    "lv": "osobno",
+    "level": "B1"
+  },
+  {
+    "de": "Ausfahrt",
+    "de_article": "die",
+    "de_plural": "die Ausfahrten",
+    "lv": "zjazd",
+    "level": "B1"
+  },
+  {
+    "de": "ausfallen",
+    "lv": "nie odbyć się",
+    "level": "B1"
+  },
+  {
+    "de": "Ausgabe",
+    "de_article": "die",
+    "de_plural": "die Ausgaben",
+    "lv": "wydanie",
+    "level": "B1"
+  },
+  {
+    "de": "Aushilfe",
+    "de_article": "die",
+    "de_plural": "die Aushilfen",
+    "lv": "pracownik tymczasowy",
+    "level": "B1"
+  },
+  {
+    "de": "ausländisch",
+    "lv": "zagraniczny",
+    "level": "B1"
+  },
+  {
+    "de": "Ausnahme",
+    "de_article": "die",
+    "de_plural": "die Ausnahmen",
+    "lv": "wyjątek",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichen",
+    "lv": "wystarczać",
+    "level": "B1"
+  },
+  {
+    "de": "ausreichend",
+    "lv": "wystarczający",
+    "level": "B1"
+  },
+  {
+    "de": "ausrichten",
+    "lv": "przekazywać",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließen",
+    "lv": "wykluczać",
+    "level": "B1"
+  },
+  {
+    "de": "ausschließlich",
+    "lv": "wyłącznie",
+    "level": "B1"
+  },
+  {
+    "de": "außen",
+    "lv": "na zewnątrz",
+    "level": "B1"
+  },
+  {
+    "de": "Azubi",
+    "de_article": "der",
+    "de_plural": "die Azubis",
+    "lv": "praktykant",
+    "level": "B1"
+  },
+  {
+    "de": "Badewanne",
+    "de_article": "die",
+    "de_plural": "die Badewannen",
+    "lv": "wanna",
+    "level": "B1"
+  },
+  {
+    "de": "Bauernhof",
+    "de_article": "der",
+    "de_plural": "die Bauernhöfe",
+    "lv": "gospodarstwo",
+    "level": "B1"
+  },
+  {
+    "de": "beantragen",
+    "lv": "składać wniosek",
+    "level": "B1"
+  },
+  {
+    "de": "Bedienungsanleitung",
+    "de_article": "die",
+    "de_plural": "die Bedienungsanleitungen",
+    "lv": "instrukcja obsługi",
+    "level": "B1"
+  },
+  {
+    "de": "befriedigend",
+    "lv": "zadowalający",
+    "level": "B1"
+  },
+  {
+    "de": "begeistert",
+    "lv": "zachwycony",
+    "level": "B1"
+  },
+  {
+    "de": "begrenzt",
+    "lv": "ograniczony",
+    "level": "B1"
+  },
+  {
+    "de": "Begründung",
+    "de_article": "die",
+    "de_plural": "die Begründungen",
+    "lv": "uzasadnienie",
+    "level": "B1"
+  },
+  {
+    "de": "Beleg",
+    "de_article": "der",
+    "de_plural": "die Belege",
+    "lv": "paragon",
+    "level": "B1"
+  },
+  {
+    "de": "beruflich",
+    "lv": "zawodowy",
+    "level": "B1"
+  },
+  {
+    "de": "Berufsschule",
+    "de_article": "die",
+    "de_plural": "die Berufsschulen",
+    "lv": "szkoła zawodowa",
+    "level": "B1"
+  },
+  {
+    "de": "Besprechung",
+    "de_article": "die",
+    "de_plural": "die Besprechungen",
+    "lv": "narada",
+    "level": "B1"
+  },
+  {
+    "de": "Bestätigung",
+    "de_article": "die",
+    "de_plural": "die Bestätigungen",
+    "lv": "potwierdzenie",
+    "level": "B1"
+  },
+  {
+    "de": "betreuen",
+    "lv": "opiekować się",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuer",
+    "de_article": "der",
+    "de_plural": "die Betreuer",
+    "lv": "opiekun",
+    "level": "B1"
+  },
+  {
+    "de": "Betreuung",
+    "de_article": "die",
+    "de_plural": "die Betreuungen",
+    "lv": "opieka",
+    "level": "B1"
+  },
+  {
+    "de": "Betriebsrätin",
+    "de_article": "die",
+    "de_plural": "die Betriebsrätinnen",
+    "lv": "członkini rady zakładowej",
+    "level": "B1"
+  },
+  {
+    "de": "betrunken",
+    "lv": "pijany",
+    "level": "B1"
+  },
+  {
+    "de": "Bikini",
+    "de_article": "der",
+    "de_plural": "die Bikinis",
+    "lv": "bikini",
+    "level": "B1"
+  },
+  {
+    "de": "Biologie",
+    "de_article": "die",
+    "lv": "biologia",
+    "level": "B1"
+  },
+  {
+    "de": "bloggen",
+    "lv": "blogować",
+    "level": "B1"
+  },
+  {
+    "de": "Broschüre",
+    "de_article": "die",
+    "de_plural": "die Broschüren",
+    "lv": "broszura",
+    "level": "B1"
+  },
+  {
+    "de": "Buffet",
+    "de_article": "das",
+    "de_plural": "die Buffets",
+    "lv": "bufet",
+    "level": "B1"
+  },
+  {
+    "de": "Bundeskanzler",
+    "de_article": "der",
+    "de_plural": "die Bundeskanzler",
+    "lv": "kanclerz federalny",
+    "level": "B1"
+  },
+  {
+    "de": "Bundespräsident",
+    "de_article": "der",
+    "de_plural": "die Bundespräsidenten",
+    "lv": "prezydent federalny",
+    "level": "B1"
+  },
+  {
+    "de": "Bundesrat",
+    "de_article": "der",
+    "de_plural": "die Bundesräte",
+    "lv": "Bundesrat",
+    "level": "B1"
+  },
+  {
+    "de": "Bundestag",
+    "de_article": "der",
+    "de_plural": "die Bundestage",
+    "lv": "Bundestag",
+    "level": "B1"
+  },
+  {
+    "de": "Bürgermeister",
+    "de_article": "der",
+    "de_plural": "die Bürgermeister",
+    "lv": "burmistrz",
+    "level": "B1"
+  },
+  {
+    "de": "chic",
+    "lv": "szykowny",
+    "level": "B1"
+  },
+  {
+    "de": "City",
+    "de_article": "die",
+    "de_plural": "die Citys",
+    "lv": "centrum miasta",
+    "level": "B1"
+  },
+  {
+    "de": "Cola",
+    "de_article": "das",
+    "de_plural": "die Colas",
+    "lv": "cola",
+    "level": "B1"
+  },
+  {
+    "de": "cool",
+    "lv": "fajny",
+    "level": "B1"
+  },
+  {
+    "de": "Couch",
+    "de_article": "die",
+    "de_plural": "die Couchs",
+    "lv": "kanapa",
+    "level": "B1"
+  },
+  {
+    "de": "Daten",
+    "de_article": "die",
+    "lv": "dane",
+    "level": "B1"
+  },
+  {
+    "de": "dauernd",
+    "lv": "ciągle",
+    "level": "B1"
+  },
+  {
+    "de": "dekorieren",
+    "lv": "dekorować",
+    "level": "B1"
+  },
+  {
+    "de": "Dessert",
+    "de_article": "das",
+    "de_plural": "die Desserts",
+    "lv": "deser",
+    "level": "B1"
+  },
+  {
+    "de": "digital",
+    "lv": "cyfrowy",
+    "level": "B1"
+  },
+  {
+    "de": "Diskothek",
+    "de_article": "die",
+    "de_plural": "die Diskotheken",
+    "lv": "dyskoteka",
+    "level": "B1"
+  },
+  {
+    "de": "Distanz",
+    "de_article": "die",
+    "de_plural": "die Distanzen",
+    "lv": "odległość",
+    "level": "B1"
+  },
+  {
+    "de": "DVD",
+    "de_article": "die",
+    "de_plural": "die DVDs",
+    "lv": "DVD",
+    "level": "B1"
+  },
+  {
+    "de": "Einbrecher",
+    "de_article": "der",
+    "de_plural": "die Einbrecher",
+    "lv": "włamywacz",
+    "level": "B1"
+  },
+  {
+    "de": "Einbruch",
+    "de_article": "der",
+    "de_plural": "die Einbrüche",
+    "lv": "włamanie",
+    "level": "B1"
+  },
+  {
+    "de": "Einfall",
+    "de_article": "der",
+    "de_plural": "die Einfälle",
+    "lv": "pomysł",
+    "level": "B1"
+  },
+  {
+    "de": "einschließlich",
+    "lv": "włącznie",
+    "level": "B1"
+  },
+  {
+    "de": "einzahlen",
+    "lv": "wpłacać",
+    "level": "B1"
+  },
+  {
+    "de": "Einzahlung",
+    "de_article": "die",
+    "de_plural": "die Einzahlungen",
+    "lv": "wpłata",
+    "level": "B1"
+  },
+  {
+    "de": "Elefant",
+    "de_article": "der",
+    "de_plural": "die Elefanten",
+    "lv": "słoń",
+    "level": "B1"
+  },
+  {
+    "de": "Entlassung",
+    "de_article": "die",
+    "de_plural": "die Entlassungen",
+    "lv": "zwolnienie",
+    "level": "B1"
+  },
+  {
+    "de": "Entscheidung",
+    "de_article": "die",
+    "de_plural": "die Entscheidungen",
+    "lv": "decyzja",
+    "level": "B1"
+  },
+  {
+    "de": "entsorgen",
+    "lv": "utylizować",
+    "level": "B1"
+  },
+  {
+    "de": "Enttäuschung",
+    "de_article": "die",
+    "de_plural": "die Enttäuschungen",
+    "lv": "rozczarowanie",
+    "level": "B1"
+  },
+  {
+    "de": "Erholung",
+    "de_article": "die",
+    "lv": "wypoczynek",
+    "level": "B1"
+  },
+  {
+    "de": "Erhöhung",
+    "de_article": "die",
+    "de_plural": "die Erhöhungen",
+    "lv": "podwyżka",
+    "level": "B1"
+  },
+  {
+    "de": "erkältet",
+    "lv": "przeziębiony",
+    "level": "B1"
+  },
+  {
+    "de": "Erlebnis",
+    "de_article": "das",
+    "de_plural": "die Erlebnisse",
+    "lv": "przeżycie",
+    "level": "B1"
+  },
+  {
+    "de": "ernsthaft",
+    "lv": "poważny",
+    "level": "B1"
+  },
+  {
+    "de": "Fachfrau",
+    "de_article": "die",
+    "de_plural": "die Fachfrauen",
+    "lv": "specjalistka",
+    "level": "B1"
+  },
+  {
+    "de": "Fachmann",
+    "de_article": "der",
+    "de_plural": "die Fachleute",
+    "lv": "specjalista",
+    "level": "B1"
+  },
+  {
+    "de": "fair",
+    "lv": "uczciwy",
+    "level": "B1"
+  },
+  {
+    "de": "Faktor",
+    "de_article": "der",
+    "de_plural": "die Faktoren",
+    "lv": "czynnik",
+    "level": "B1"
+  },
+  {
+    "de": "Fantasie",
+    "de_article": "die",
+    "de_plural": "die Fantasien",
+    "lv": "wyobraźnia",
+    "level": "B1"
+  },
+  {
+    "de": "farbig",
+    "lv": "kolorowy",
+    "level": "B1"
+  },
+  {
+    "de": "feststehen",
+    "lv": "być ustalonym",
+    "level": "B1"
+  },
+  {
+    "de": "feucht",
+    "lv": "wilgotny",
+    "level": "B1"
+  },
+  {
+    "de": "Feuerwehr",
+    "de_article": "die",
+    "de_plural": "die Feuerwehren",
+    "lv": "straż pożarna",
+    "level": "B1"
+  },
+  {
+    "de": "finanziell",
+    "lv": "finansowy",
+    "level": "B1"
+  },
+  {
+    "de": "Fitness",
+    "de_article": "die",
+    "lv": "fitness",
+    "level": "B1"
+  },
+  {
+    "de": "flexibel",
+    "lv": "elastyczny",
+    "level": "B1"
+  },
+  {
+    "de": "Forderung",
+    "de_article": "die",
+    "de_plural": "die Forderungen",
+    "lv": "żądanie",
+    "level": "B1"
+  },
+  {
+    "de": "Forschung",
+    "de_article": "die",
+    "de_plural": "die Forschungen",
+    "lv": "badania",
+    "level": "B1"
+  },
+  {
+    "de": "Fortbildung",
+    "de_article": "die",
+    "de_plural": "die Fortbildungen",
+    "lv": "doskonalenie zawodowe",
+    "level": "B1"
+  },
+  {
+    "de": "Fortsetzung",
+    "de_article": "die",
+    "de_plural": "die Fortsetzungen",
+    "lv": "ciąg dalszy",
+    "level": "B1"
+  },
+  {
+    "de": "Forum",
+    "de_article": "das",
+    "de_plural": "die Foren",
+    "lv": "forum",
+    "level": "B1"
+  },
+  {
+    "de": "Friede",
+    "de_article": "der",
+    "de_plural": "die Frieden",
+    "lv": "pokój",
+    "level": "B1"
+  },
+  {
+    "de": "Fußgängerzone",
+    "de_article": "die",
+    "de_plural": "die Fußgängerzonen",
+    "lv": "strefa dla pieszych",
+    "level": "B1"
+  },
+  {
+    "de": "fällig",
+    "lv": "płatny",
+    "level": "B1"
+  },
+  {
+    "de": "Förderung",
+    "de_article": "die",
+    "de_plural": "die Förderungen",
+    "lv": "wsparcie",
+    "level": "B1"
+  },
+  {
+    "de": "garantieren",
+    "lv": "gwarantować",
+    "level": "B1"
+  },
+  {
+    "de": "Gehsteig",
+    "de_article": "der",
+    "de_plural": "die Gehsteige",
+    "lv": "chodnik",
+    "level": "B1"
+  },
+  {
+    "de": "Geldautomat",
+    "de_article": "der",
+    "de_plural": "die Geldautomaten",
+    "lv": "bankomat",
+    "level": "B1"
+  },
+  {
+    "de": "genauso",
+    "lv": "tak samo",
+    "level": "B1"
+  },
+  {
+    "de": "genehmigen",
+    "lv": "zatwierdzać",
+    "level": "B1"
+  },
+  {
+    "de": "geschieden",
+    "lv": "rozwiedziony",
+    "level": "B1"
+  },
+  {
+    "de": "gewöhnt",
+    "lv": "przyzwyczajony",
+    "level": "B1"
+  },
+  {
+    "de": "Girokonto",
+    "de_article": "das",
+    "de_plural": "die Girokonten",
+    "lv": "rachunek bieżący",
+    "level": "B1"
+  },
+  {
+    "de": "Gitarre",
+    "de_article": "die",
+    "de_plural": "die Gitarren",
+    "lv": "gitara",
+    "level": "B1"
+  },
+  {
+    "de": "gleichfalls",
+    "lv": "nawzajem",
+    "level": "B1"
+  },
+  {
+    "de": "Golf",
+    "de_article": "das",
+    "lv": "golf",
+    "level": "B1"
+  },
+  {
+    "de": "Golfspiel",
+    "de_article": "das",
+    "de_plural": "die Golfspiele",
+    "lv": "gra w golfa",
+    "level": "B1"
+  },
+  {
+    "de": "googeln",
+    "lv": "googlować",
+    "level": "B1"
+  },
+  {
+    "de": "Grafik",
+    "de_article": "die",
+    "de_plural": "die Grafiken",
+    "lv": "grafika",
+    "level": "B1"
+  },
+  {
+    "de": "gucken",
+    "lv": "patrzeć",
+    "level": "B1"
+  },
+  {
+    "de": "Halbpension",
+    "de_article": "die",
+    "lv": "niepełne wyżywienie",
+    "level": "B1"
+  },
+  {
+    "de": "Hausmeister",
+    "de_article": "der",
+    "de_plural": "die Hausmeister",
+    "lv": "dozorca",
+    "level": "B1"
+  },
+  {
+    "de": "Haustier",
+    "de_article": "das",
+    "de_plural": "die Haustiere",
+    "lv": "zwierzę domowe",
+    "level": "B1"
+  },
+  {
+    "de": "Hersteller",
+    "de_article": "der",
+    "de_plural": "die Hersteller",
+    "lv": "producent",
+    "level": "B1"
+  },
+  {
+    "de": "Hilfsmittel",
+    "de_article": "das",
+    "de_plural": "die Hilfsmittel",
+    "lv": "środek pomocniczy",
+    "level": "B1"
+  },
+  {
+    "de": "hinterher",
+    "lv": "potem",
+    "level": "B1"
+  },
+  {
+    "de": "hinweisen",
+    "lv": "wskazywać",
+    "level": "B1"
+  },
+  {
+    "de": "hochladen",
+    "lv": "przesyłać",
+    "level": "B1"
+  },
+  {
+    "de": "hupen",
+    "lv": "trąbić",
+    "level": "B1"
+  },
+  {
+    "de": "Hühnchen",
+    "de_article": "das",
+    "de_plural": "die Hühnchen",
+    "lv": "kurczak",
+    "level": "B1"
+  },
+  {
+    "de": "Infektion",
+    "de_article": "die",
+    "de_plural": "die Infektionen",
+    "lv": "infekcja",
+    "level": "B1"
+  },
+  {
+    "de": "Ingenieur",
+    "de_article": "der",
+    "de_plural": "die Ingenieure",
+    "lv": "inżynier",
+    "level": "B1"
+  },
+  {
+    "de": "inklusive",
+    "lv": "włącznie z",
+    "level": "B1"
+  },
+  {
+    "de": "installieren",
+    "lv": "instalować",
+    "level": "B1"
+  },
+  {
+    "de": "Integration",
+    "de_article": "die",
+    "de_plural": "die Integrationen",
+    "lv": "integracja",
+    "level": "B1"
+  },
+  {
+    "de": "Intensivkurs",
+    "de_article": "der",
+    "de_plural": "die Intensivkurse",
+    "lv": "kurs intensywny",
+    "level": "B1"
+  },
+  {
+    "de": "interkulturell",
+    "lv": "międzykulturowy",
+    "level": "B1"
+  },
+  {
+    "de": "irgendwann",
+    "lv": "kiedyś",
+    "level": "B1"
+  },
+  {
+    "de": "Jahrtausend",
+    "de_article": "das",
+    "de_plural": "die Jahrtausende",
+    "lv": "tysiąclecie",
+    "level": "B1"
+  },
+  {
+    "de": "jederzeit",
+    "lv": "w każdej chwili",
+    "level": "B1"
+  },
+  {
+    "de": "jeweils",
+    "lv": "każdorazowo",
+    "level": "B1"
+  },
+  {
+    "de": "Jugendherberge",
+    "de_article": "die",
+    "de_plural": "die Jugendherbergen",
+    "lv": "schronisko młodzieżowe",
+    "level": "B1"
+  },
+  {
+    "de": "kaputtmachen",
+    "lv": "psuć",
+    "level": "B1"
+  },
+  {
+    "de": "Kennzeichen",
+    "de_article": "das",
+    "de_plural": "die Kennzeichen",
+    "lv": "tablica rejestracyjna",
+    "level": "B1"
+  },
+  {
+    "de": "Killer",
+    "de_article": "der",
+    "de_plural": "die Killer",
+    "lv": "zabójca",
+    "level": "B1"
+  },
+  {
+    "de": "Kindertagesstätte",
+    "de_article": "die",
+    "de_plural": "die Kindertagesstätten",
+    "lv": "przedszkole",
+    "level": "B1"
+  },
+  {
+    "de": "Klassenarbeit",
+    "de_article": "die",
+    "de_plural": "die Klassenarbeiten",
+    "lv": "klasówka",
+    "level": "B1"
+  },
+  {
+    "de": "Klick",
+    "de_article": "der",
+    "de_plural": "die Klicks",
+    "lv": "kliknięcie",
+    "level": "B1"
+  },
+  {
+    "de": "Kloß",
+    "de_article": "der",
+    "de_plural": "die Klöße",
+    "lv": "knedel",
+    "level": "B1"
+  },
+  {
+    "de": "Kneipe",
+    "de_article": "die",
+    "de_plural": "die Kneipen",
+    "lv": "knajpa",
+    "level": "B1"
+  },
+  {
+    "de": "Knödel",
+    "de_article": "der",
+    "de_plural": "die Knödel",
+    "lv": "knedel",
+    "level": "B1"
+  },
+  {
+    "de": "Kommunikation",
+    "de_article": "die",
+    "de_plural": "die Kommunikationen",
+    "lv": "komunikacja",
+    "level": "B1"
+  },
+  {
+    "de": "Konkurrenz",
+    "de_article": "die",
+    "de_plural": "die Konkurrenzen",
+    "lv": "konkurencja",
+    "level": "B1"
+  },
+  {
+    "de": "konservativ",
+    "lv": "konserwatywny",
+    "level": "B1"
+  },
+  {
+    "de": "konsumieren",
+    "lv": "konsumować",
+    "level": "B1"
+  },
+  {
+    "de": "Kontinent",
+    "de_article": "der",
+    "de_plural": "die Kontinente",
+    "lv": "kontynent",
+    "level": "B1"
+  },
+  {
+    "de": "kopieren",
+    "lv": "kopiować",
+    "level": "B1"
+  },
+  {
+    "de": "Kopierer",
+    "de_article": "der",
+    "de_plural": "die Kopierer",
+    "lv": "kserokopiarka",
+    "level": "B1"
+  },
+  {
+    "de": "korrigieren",
+    "lv": "poprawiać",
+    "level": "B1"
+  },
+  {
+    "de": "Kraftfahrzeug",
+    "de_article": "das",
+    "de_plural": "die Kraftfahrzeuge",
+    "lv": "pojazd mechaniczny",
+    "level": "B1"
+  },
+  {
+    "de": "Kranke",
+    "de_article": "der",
+    "de_plural": "die Kranken",
+    "lv": "chory",
+    "level": "B1"
+  },
+  {
+    "de": "Krankenwagen",
+    "de_article": "der",
+    "de_plural": "die Krankenwagen",
+    "lv": "karetka",
+    "level": "B1"
+  },
+  {
+    "de": "kritisch",
+    "lv": "krytyczny",
+    "level": "B1"
+  },
+  {
+    "de": "Kunststoff",
+    "de_article": "der",
+    "de_plural": "die Kunststoffe",
+    "lv": "tworzywo sztuczne",
+    "level": "B1"
+  },
+  {
+    "de": "Kursleiter",
+    "de_article": "der",
+    "de_plural": "die Kursleiter",
+    "lv": "prowadzący kurs",
+    "level": "B1"
+  },
+  {
+    "de": "Laster",
+    "de_article": "der",
+    "de_plural": "die Laster",
+    "lv": "ciężarówka",
+    "level": "B1"
+  },
+  {
+    "de": "Lehrstelle",
+    "de_article": "die",
+    "de_plural": "die Lehrstellen",
+    "lv": "miejsce praktyki zawodowej",
+    "level": "B1"
+  },
+  {
+    "de": "Lerner",
+    "de_article": "der",
+    "de_plural": "die Lerner",
+    "lv": "uczący się",
+    "level": "B1"
+  },
+  {
+    "de": "Lexikon",
+    "de_article": "das",
+    "de_plural": "die Lexika",
+    "lv": "encyklopedia",
+    "level": "B1"
+  },
+  {
+    "de": "Lift",
+    "de_article": "der",
+    "de_plural": "die Lifte",
+    "lv": "winda",
+    "level": "B1"
+  },
+  {
+    "de": "lila",
+    "lv": "fioletowy",
+    "level": "B1"
+  },
+  {
+    "de": "live",
+    "lv": "na żywo",
+    "level": "B1"
+  },
+  {
+    "de": "Mahnung",
+    "de_article": "die",
+    "de_plural": "die Mahnungen",
+    "lv": "upomnienie",
+    "level": "B1"
+  },
+  {
+    "de": "mailen",
+    "lv": "wysyłać e-mail",
+    "level": "B1"
+  },
+  {
+    "de": "Manager",
+    "de_article": "der",
+    "de_plural": "die Manager",
+    "lv": "menedżer",
+    "level": "B1"
+  },
+  {
+    "de": "Mathe",
+    "de_article": "die",
+    "lv": "matma",
+    "level": "B1"
+  },
+  {
+    "de": "maximal",
+    "lv": "maksymalnie",
+    "level": "B1"
+  },
+  {
+    "de": "Medien",
+    "de_article": "die",
+    "lv": "media",
+    "level": "B1"
+  },
+  {
+    "de": "Methode",
+    "de_article": "die",
+    "de_plural": "die Methoden",
+    "lv": "metoda",
+    "level": "B1"
+  },
+  {
+    "de": "Metropole",
+    "de_article": "die",
+    "de_plural": "die Metropolen",
+    "lv": "metropolia",
+    "level": "B1"
+  },
+  {
+    "de": "Metzger",
+    "de_article": "der",
+    "de_plural": "die Metzger",
+    "lv": "rzeźnik",
+    "level": "B1"
+  },
+  {
+    "de": "Mieter",
+    "de_article": "der",
+    "de_plural": "die Mieter",
+    "lv": "najemca",
+    "level": "B1"
+  },
+  {
+    "de": "Migrant",
+    "de_article": "der",
+    "de_plural": "die Migranten",
+    "lv": "migrant",
+    "level": "B1"
+  },
+  {
+    "de": "Migration",
+    "de_article": "die",
+    "de_plural": "die Migrationen",
+    "lv": "migracja",
+    "level": "B1"
+  },
+  {
+    "de": "Milliarde",
+    "de_article": "die",
+    "de_plural": "die Milliarden",
+    "lv": "miliard",
+    "level": "B1"
+  },
+  {
+    "de": "Mineralwasser",
+    "de_article": "das",
+    "de_plural": "die Mineralwässer",
+    "lv": "woda mineralna",
+    "level": "B1"
+  },
+  {
+    "de": "minimal",
+    "lv": "minimalny",
+    "level": "B1"
+  },
+  {
+    "de": "Minister",
+    "de_article": "der",
+    "de_plural": "die Minister",
+    "lv": "minister",
+    "level": "B1"
+  },
+  {
+    "de": "mittags",
+    "lv": "w południe",
+    "level": "B1"
+  },
+  {
+    "de": "Mittelschule",
+    "de_article": "die",
+    "de_plural": "die Mittelschulen",
+    "lv": "szkoła średnia",
+    "level": "B1"
+  },
+  {
+    "de": "Mobilität",
+    "de_article": "die",
+    "lv": "mobilność",
+    "level": "B1"
+  },
+  {
+    "de": "Mobiltelefon",
+    "de_article": "das",
+    "de_plural": "die Mobiltelefone",
+    "lv": "telefon komórkowy",
+    "level": "B1"
+  },
+  {
+    "de": "Moderator",
+    "de_article": "der",
+    "de_plural": "die Moderatoren",
+    "lv": "prezenter",
+    "level": "B1"
+  },
+  {
+    "de": "Modul",
+    "de_article": "das",
+    "de_plural": "die Module",
+    "lv": "moduł",
+    "level": "B1"
+  },
+  {
+    "de": "Mountainbike",
+    "de_article": "das",
+    "de_plural": "die Mountainbikes",
+    "lv": "rower górski",
+    "level": "B1"
+  },
+  {
+    "de": "Müllabfuhr",
+    "de_article": "die",
+    "de_plural": "die Müllabfuhren",
+    "lv": "wywóz śmieci",
+    "level": "B1"
+  },
+  {
+    "de": "Mülltonne",
+    "de_article": "die",
+    "de_plural": "die Mülltonnen",
+    "lv": "pojemnik na śmieci",
+    "level": "B1"
+  },
+  {
+    "de": "Müsli",
+    "de_article": "das",
+    "de_plural": "die Müslis",
+    "lv": "musli",
+    "level": "B1"
+  },
+  {
+    "de": "Nachhilfe",
+    "de_article": "die",
+    "de_plural": "die Nachhilfen",
+    "lv": "korepetycje",
+    "level": "B1"
+  },
+  {
+    "de": "national",
+    "lv": "narodowy",
+    "level": "B1"
+  },
+  {
+    "de": "Nationalfeiertag",
+    "de_article": "der",
+    "de_plural": "die Nationalfeiertage",
+    "lv": "święto narodowe",
+    "level": "B1"
+  },
+  {
+    "de": "Netzwerk",
+    "de_article": "das",
+    "de_plural": "die Netzwerke",
+    "lv": "sieć",
+    "level": "B1"
+  },
+  {
+    "de": "neulich",
+    "lv": "niedawno",
+    "level": "B1"
+  },
+  {
+    "de": "nirgendwo",
+    "lv": "nigdzie",
+    "level": "B1"
+  },
+  {
+    "de": "normalerweise",
+    "lv": "zwykle",
+    "level": "B1"
+  },
+  {
+    "de": "Notruf",
+    "de_article": "der",
+    "de_plural": "die Notrufe",
+    "lv": "wezwanie alarmowe",
+    "level": "B1"
+  },
+  {
+    "de": "nützen",
+    "lv": "przydawać się",
+    "level": "B1"
+  },
+  {
+    "de": "okay",
+    "lv": "okej",
+    "level": "B1"
+  },
+  {
+    "de": "operieren",
+    "lv": "operować",
+    "level": "B1"
+  },
+  {
+    "de": "Ostsee",
+    "de_article": "die",
+    "lv": "Morze Bałtyckie",
+    "level": "B1"
+  },
+  {
+    "de": "passiv",
+    "lv": "bierny",
+    "level": "B1"
+  },
+  {
+    "de": "pauschal",
+    "lv": "ogólnie",
+    "level": "B1"
+  },
+  {
+    "de": "Personalien",
+    "de_article": "die",
+    "lv": "dane osobowe",
+    "level": "B1"
+  },
+  {
+    "de": "Pfleger",
+    "de_article": "der",
+    "de_plural": "die Pfleger",
+    "lv": "opiekun",
+    "level": "B1"
+  },
+  {
+    "de": "Pinguin",
+    "de_article": "der",
+    "de_plural": "die Pinguine",
+    "lv": "pingwin",
+    "level": "B1"
+  },
+  {
+    "de": "Planung",
+    "de_article": "die",
+    "de_plural": "die Planungen",
+    "lv": "planowanie",
+    "level": "B1"
+  },
+  {
+    "de": "Plastik",
+    "de_article": "das",
+    "lv": "plastik",
+    "level": "B1"
+  },
+  {
+    "de": "Plattform",
+    "de_article": "die",
+    "de_plural": "die Plattformen",
+    "lv": "platforma",
+    "level": "B1"
+  },
+  {
+    "de": "Praktikant",
+    "de_article": "der",
+    "de_plural": "die Praktikanten",
+    "lv": "praktykant",
+    "level": "B1"
+  },
+  {
+    "de": "Profi",
+    "de_article": "der",
+    "de_plural": "die Profis",
+    "lv": "zawodowiec",
+    "level": "B1"
+  },
+  {
+    "de": "Profisportler",
+    "de_article": "der",
+    "de_plural": "die Profisportler",
+    "lv": "zawodowy sportowiec",
+    "level": "B1"
+  },
+  {
+    "de": "prost",
+    "lv": "na zdrowie",
+    "level": "B1"
+  },
+  {
+    "de": "Protest",
+    "de_article": "der",
+    "de_plural": "die Proteste",
+    "lv": "protest",
+    "level": "B1"
+  },
+  {
+    "de": "Präsentation",
+    "de_article": "die",
+    "de_plural": "die Präsentationen",
+    "lv": "prezentacja",
+    "level": "B1"
+  },
+  {
+    "de": "präsentieren",
+    "lv": "prezentować",
+    "level": "B1"
+  },
+  {
+    "de": "Qualifikation",
+    "de_article": "die",
+    "de_plural": "die Qualifikationen",
+    "lv": "kwalifikacja",
+    "level": "B1"
+  },
+  {
+    "de": "Rabatt",
+    "de_article": "der",
+    "de_plural": "die Rabatte",
+    "lv": "rabat",
+    "level": "B1"
+  },
+  {
+    "de": "Radfahrer",
+    "de_article": "der",
+    "de_plural": "die Radfahrer",
+    "lv": "rowerzysta",
+    "level": "B1"
+  },
+  {
+    "de": "rauf",
+    "lv": "w górę",
+    "level": "B1"
+  },
+  {
+    "de": "realistisch",
+    "lv": "realistyczny",
+    "level": "B1"
+  },
+  {
+    "de": "Realität",
+    "de_article": "die",
+    "de_plural": "die Realitäten",
+    "lv": "rzeczywistość",
+    "level": "B1"
+  },
+  {
+    "de": "Recherche",
+    "de_article": "die",
+    "de_plural": "die Recherchen",
+    "lv": "poszukiwania",
+    "level": "B1"
+  },
+  {
+    "de": "Rechner",
+    "de_article": "der",
+    "de_plural": "die Rechner",
+    "lv": "komputer",
+    "level": "B1"
+  },
+  {
+    "de": "rechtlich",
+    "lv": "prawny",
+    "level": "B1"
+  },
+  {
+    "de": "reduzieren",
+    "lv": "redukować",
+    "level": "B1"
+  },
+  {
+    "de": "Reform",
+    "de_article": "die",
+    "de_plural": "die Reformen",
+    "lv": "reforma",
+    "level": "B1"
+  },
+  {
+    "de": "regional",
+    "lv": "regionalny",
+    "level": "B1"
+  },
+  {
+    "de": "Reklame",
+    "de_article": "die",
+    "de_plural": "die Reklamen",
+    "lv": "reklama",
+    "level": "B1"
+  },
+  {
+    "de": "Reportage",
+    "de_article": "die",
+    "de_plural": "die Reportagen",
+    "lv": "reportaż",
+    "level": "B1"
+  },
+  {
+    "de": "Reservierung",
+    "de_article": "die",
+    "de_plural": "die Reservierungen",
+    "lv": "rezerwacja",
+    "level": "B1"
+  },
+  {
+    "de": "Respekt",
+    "de_article": "der",
+    "lv": "szacunek",
+    "level": "B1"
+  },
+  {
+    "de": "Rufnummer",
+    "de_article": "die",
+    "de_plural": "die Rufnummern",
+    "lv": "numer telefonu",
+    "level": "B1"
+  },
+  {
+    "de": "runterwerfen",
+    "lv": "zrzucać",
+    "level": "B1"
+  },
+  {
+    "de": "Rückmeldung",
+    "de_article": "die",
+    "de_plural": "die Rückmeldungen",
+    "lv": "informacja zwrotna",
+    "level": "B1"
+  },
+  {
+    "de": "salzig",
+    "lv": "słony",
+    "level": "B1"
+  },
+  {
+    "de": "Sandwich",
+    "de_article": "das",
+    "de_plural": "die Sandwiches",
+    "lv": "kanapka",
+    "level": "B1"
+  },
+  {
+    "de": "Sauce",
+    "de_article": "die",
+    "de_plural": "die Saucen",
+    "lv": "sos",
+    "level": "B1"
+  },
+  {
+    "de": "schick",
+    "lv": "szykowny",
+    "level": "B1"
+  },
+  {
+    "de": "schminken",
+    "lv": "malować się",
+    "level": "B1"
+  },
+  {
+    "de": "Schreck",
+    "de_article": "der",
+    "de_plural": "die Schrecke",
+    "lv": "przestrach",
+    "level": "B1"
+  },
+  {
+    "de": "Schulden",
+    "de_article": "die",
+    "lv": "długi",
+    "level": "B1"
+  },
+  {
+    "de": "Schweiz",
+    "de_article": "die",
+    "lv": "Szwajcaria",
+    "level": "B1"
+  },
+  {
+    "de": "selber",
+    "lv": "sam",
+    "level": "B1"
+  },
+  {
+    "de": "Show",
+    "de_article": "die",
+    "de_plural": "die Shows",
+    "lv": "show",
+    "level": "B1"
+  },
+  {
+    "de": "siezen",
+    "lv": "mówić per pan",
+    "level": "B1"
+  },
+  {
+    "de": "sinnvoll",
+    "lv": "sensowny",
+    "level": "B1"
+  },
+  {
+    "de": "Smartphone",
+    "de_article": "das",
+    "de_plural": "die Smartphones",
+    "lv": "smartfon",
+    "level": "B1"
+  },
+  {
+    "de": "Snack",
+    "de_article": "der",
+    "de_plural": "die Snacks",
+    "lv": "przekąska",
+    "level": "B1"
+  },
+  {
+    "de": "sodass",
+    "lv": "tak że",
+    "level": "B1"
+  },
+  {
+    "de": "Software",
+    "de_article": "die",
+    "de_plural": "die Softwares",
+    "lv": "oprogramowanie",
+    "level": "B1"
+  },
+  {
+    "de": "Song",
+    "de_article": "der",
+    "de_plural": "die Songs",
+    "lv": "piosenka",
+    "level": "B1"
+  },
+  {
+    "de": "Souvenir",
+    "de_article": "das",
+    "de_plural": "die Souvenirs",
+    "lv": "pamiątka",
+    "level": "B1"
+  },
+  {
+    "de": "soviel",
+    "lv": "o ile",
+    "level": "B1"
+  },
+  {
+    "de": "Sozialarbeiter",
+    "de_article": "der",
+    "de_plural": "die Sozialarbeiter",
+    "lv": "pracownik socjalny",
+    "level": "B1"
+  },
+  {
+    "de": "spazieren",
+    "lv": "spacerować",
+    "level": "B1"
+  },
+  {
+    "de": "speziell",
+    "lv": "specjalny",
+    "level": "B1"
+  },
+  {
+    "de": "Spot",
+    "de_article": "der",
+    "de_plural": "die Spots",
+    "lv": "spot reklamowy",
+    "level": "B1"
+  },
+  {
+    "de": "spätestens",
+    "lv": "najpóźniej",
+    "level": "B1"
+  },
+  {
+    "de": "spüren",
+    "lv": "czuć",
+    "level": "B1"
+  },
+  {
+    "de": "Statistik",
+    "de_article": "die",
+    "de_plural": "die Statistiken",
+    "lv": "statystyka",
+    "level": "B1"
+  },
+  {
+    "de": "statistisch",
+    "lv": "statystyczny",
+    "level": "B1"
+  },
+  {
+    "de": "staubsaugen",
+    "lv": "odkurzać",
+    "level": "B1"
+  },
+  {
+    "de": "Steak",
+    "de_article": "das",
+    "de_plural": "die Steaks",
+    "lv": "stek",
+    "level": "B1"
+  },
+  {
+    "de": "Steckdose",
+    "de_article": "die",
+    "de_plural": "die Steckdosen",
+    "lv": "gniazdko",
+    "level": "B1"
+  },
+  {
+    "de": "Steward",
+    "de_article": "der",
+    "de_plural": "die Stewards",
+    "lv": "steward",
+    "level": "B1"
+  },
+  {
+    "de": "stilistisch",
+    "lv": "stylistyczny",
+    "level": "B1"
+  },
+  {
+    "de": "strafbar",
+    "lv": "karalny",
+    "level": "B1"
+  },
+  {
+    "de": "Strafzettel",
+    "de_article": "der",
+    "de_plural": "die Strafzettel",
+    "lv": "mandat",
+    "level": "B1"
+  },
+  {
+    "de": "Struktur",
+    "de_article": "die",
+    "de_plural": "die Strukturen",
+    "lv": "struktura",
+    "level": "B1"
+  },
+  {
+    "de": "Studierende",
+    "de_article": "der",
+    "de_plural": "die Studierenden",
+    "lv": "student",
+    "level": "B1"
+  },
+  {
+    "de": "Studio",
+    "de_article": "das",
+    "de_plural": "die Studios",
+    "lv": "studio",
+    "level": "B1"
+  },
+  {
+    "de": "städtisch",
+    "lv": "miejski",
+    "level": "B1"
+  },
+  {
+    "de": "Suchtmittel",
+    "de_article": "das",
+    "de_plural": "die Suchtmittel",
+    "lv": "środek uzależniający",
+    "level": "B1"
+  },
+  {
+    "de": "Swimmingpool",
+    "de_article": "der",
+    "de_plural": "die Swimmingpools",
+    "lv": "basen",
+    "level": "B1"
+  },
+  {
+    "de": "sämtliche",
+    "lv": "wszystkie",
+    "level": "B1"
+  },
+  {
+    "de": "Tagesablauf",
+    "de_article": "der",
+    "de_plural": "die Tagesabläufe",
+    "lv": "rozkład dnia",
+    "level": "B1"
+  },
+  {
+    "de": "tagsüber",
+    "lv": "w ciągu dnia",
+    "level": "B1"
+  },
+  {
+    "de": "tanken",
+    "lv": "tankować",
+    "level": "B1"
+  },
+  {
+    "de": "Taschentuch",
+    "de_article": "das",
+    "de_plural": "die Taschentücher",
+    "lv": "chusteczka",
+    "level": "B1"
+  },
+  {
+    "de": "Tastatur",
+    "de_article": "die",
+    "de_plural": "die Tastaturen",
+    "lv": "klawiatura",
+    "level": "B1"
+  },
+  {
+    "de": "taub",
+    "lv": "głuchy",
+    "level": "B1"
+  },
+  {
+    "de": "Technologie",
+    "de_article": "die",
+    "de_plural": "die Technologien",
+    "lv": "technologia",
+    "level": "B1"
+  },
+  {
+    "de": "Teilzeit",
+    "de_article": "die",
+    "de_plural": "die Teilzeiten",
+    "lv": "niepełny etat",
+    "level": "B1"
+  },
+  {
+    "de": "Tennis",
+    "de_article": "das",
+    "lv": "tenis",
+    "level": "B1"
+  },
+  {
+    "de": "Terminal",
+    "de_article": "der",
+    "de_plural": "die Terminals",
+    "lv": "terminal",
+    "level": "B1"
+  },
+  {
+    "de": "Terrasse",
+    "de_article": "die",
+    "de_plural": "die Terrassen",
+    "lv": "taras",
+    "level": "B1"
+  },
+  {
+    "de": "theoretisch",
+    "lv": "teoretyczny",
+    "level": "B1"
+  },
+  {
+    "de": "Theorie",
+    "de_article": "die",
+    "de_plural": "die Theorien",
+    "lv": "teoria",
+    "level": "B1"
+  },
+  {
+    "de": "Therapie",
+    "de_article": "die",
+    "de_plural": "die Therapien",
+    "lv": "terapia",
+    "level": "B1"
+  },
+  {
+    "de": "Tierpark",
+    "de_article": "der",
+    "de_plural": "die Tierparks",
+    "lv": "ogród zoologiczny",
+    "level": "B1"
+  },
+  {
+    "de": "tippen",
+    "lv": "pisać na klawiaturze",
+    "level": "B1"
+  },
+  {
+    "de": "Tote",
+    "de_article": "der",
+    "de_plural": "die Toten",
+    "lv": "zmarły",
+    "level": "B1"
+  },
+  {
+    "de": "Tourismus",
+    "de_article": "der",
+    "lv": "turystyka",
+    "level": "B1"
+  },
+  {
+    "de": "Tradition",
+    "de_article": "die",
+    "de_plural": "die Traditionen",
+    "lv": "tradycja",
+    "level": "B1"
+  },
+  {
+    "de": "traditionell",
+    "lv": "tradycyjny",
+    "level": "B1"
+  },
+  {
+    "de": "Tram",
+    "de_article": "das",
+    "de_plural": "die Trams",
+    "lv": "tramwaj",
+    "level": "B1"
+  },
+  {
+    "de": "Transport",
+    "de_article": "der",
+    "de_plural": "die Transporte",
+    "lv": "transport",
+    "level": "B1"
+  },
+  {
+    "de": "Trend",
+    "de_article": "der",
+    "de_plural": "die Trends",
+    "lv": "trend",
+    "level": "B1"
+  },
+  {
+    "de": "Trennung",
+    "de_article": "die",
+    "de_plural": "die Trennungen",
+    "lv": "rozstanie",
+    "level": "B1"
+  },
+  {
+    "de": "Trinkgeld",
+    "de_article": "das",
+    "de_plural": "die Trinkgelder",
+    "lv": "napiwek",
+    "level": "B1"
+  },
+  {
+    "de": "twittern",
+    "lv": "tweetować",
+    "level": "B1"
+  },
+  {
+    "de": "Türkei",
+    "de_article": "die",
+    "lv": "Turcja",
+    "level": "B1"
+  },
+  {
+    "de": "türkisch",
+    "lv": "turecki",
+    "level": "B1"
+  },
+  {
+    "de": "Ukraine",
+    "de_article": "die",
+    "lv": "Ukraina",
+    "level": "B1"
+  },
+  {
+    "de": "Ukrainer",
+    "de_article": "der",
+    "de_plural": "die Ukrainer",
+    "lv": "Ukrainiec",
+    "level": "B1"
+  },
+  {
+    "de": "ukrainisch",
+    "lv": "ukraiński",
+    "level": "B1"
+  },
+  {
+    "de": "Umfrage",
+    "de_article": "die",
+    "de_plural": "die Umfragen",
+    "lv": "ankieta",
+    "level": "B1"
+  },
+  {
+    "de": "umso",
+    "lv": "tym bardziej",
+    "level": "B1"
+  },
+  {
+    "de": "Umtausch",
+    "de_article": "der",
+    "de_plural": "die Umtausche",
+    "lv": "wymiana",
+    "level": "B1"
+  },
+  {
+    "de": "Umweltschutz",
+    "de_article": "der",
+    "lv": "ochrona środowiska",
+    "level": "B1"
+  },
+  {
+    "de": "ungewöhnlich",
+    "lv": "niezwykły",
+    "level": "B1"
+  },
+  {
+    "de": "unheimlich",
+    "lv": "upiorny",
+    "level": "B1"
+  },
+  {
+    "de": "Uniform",
+    "de_article": "die",
+    "de_plural": "die Uniformen",
+    "lv": "mundur",
+    "level": "B1"
+  },
+  {
+    "de": "Unterhaltung",
+    "de_article": "die",
+    "de_plural": "die Unterhaltungen",
+    "lv": "rozmowa",
+    "level": "B1"
+  },
+  {
+    "de": "Unterlagen",
+    "de_article": "die",
+    "lv": "dokumenty",
+    "level": "B1"
+  },
+  {
+    "de": "Unternehmer",
+    "de_article": "der",
+    "de_plural": "die Unternehmer",
+    "lv": "przedsiębiorca",
+    "level": "B1"
+  },
+  {
+    "de": "unterschiedlich",
+    "lv": "różny",
+    "level": "B1"
+  },
+  {
+    "de": "Unterstützung",
+    "de_article": "die",
+    "de_plural": "die Unterstützungen",
+    "lv": "wsparcie",
+    "level": "B1"
+  },
+  {
+    "de": "Verabredung",
+    "de_article": "die",
+    "de_plural": "die Verabredungen",
+    "lv": "umówione spotkanie",
+    "level": "B1"
+  },
+  {
+    "de": "Veranstaltung",
+    "de_article": "die",
+    "de_plural": "die Veranstaltungen",
+    "lv": "impreza",
+    "level": "B1"
+  },
+  {
+    "de": "Verbrecher",
+    "de_article": "der",
+    "de_plural": "die Verbrecher",
+    "lv": "przestępca",
+    "level": "B1"
+  },
+  {
+    "de": "vergnügt",
+    "lv": "wesoły",
+    "level": "B1"
+  },
+  {
+    "de": "Verkehrszeichen",
+    "de_article": "das",
+    "de_plural": "die Verkehrszeichen",
+    "lv": "znak drogowy",
+    "level": "B1"
+  },
+  {
+    "de": "verliebt",
+    "lv": "zakochany",
+    "level": "B1"
+  },
+  {
+    "de": "Verlierer",
+    "de_article": "der",
+    "de_plural": "die Verlierer",
+    "lv": "przegrany",
+    "level": "B1"
+  },
+  {
+    "de": "Vermietung",
+    "de_article": "die",
+    "de_plural": "die Vermietungen",
+    "lv": "wynajem",
+    "level": "B1"
+  },
+  {
+    "de": "vermissen",
+    "lv": "tęsknić",
+    "level": "B1"
+  },
+  {
+    "de": "Vermittlung",
+    "de_article": "die",
+    "de_plural": "die Vermittlungen",
+    "lv": "pośrednictwo",
+    "level": "B1"
+  },
+  {
+    "de": "verpflegen",
+    "lv": "żywić",
+    "level": "B1"
+  },
+  {
+    "de": "verschmutzen",
+    "lv": "zanieczyszczać",
+    "level": "B1"
+  },
+  {
+    "de": "Versichertenkarte",
+    "de_article": "die",
+    "de_plural": "die Versichertenkarten",
+    "lv": "karta ubezpieczenia zdrowotnego",
+    "level": "B1"
+  },
+  {
+    "de": "Verständnis",
+    "de_article": "das",
+    "de_plural": "die Verständnisse",
+    "lv": "zrozumienie",
+    "level": "B1"
+  },
+  {
+    "de": "viertens",
+    "lv": "po czwarte",
+    "level": "B1"
+  },
+  {
+    "de": "violett",
+    "lv": "fioletowy",
+    "level": "B1"
+  },
+  {
+    "de": "virtuell",
+    "lv": "wirtualny",
+    "level": "B1"
+  },
+  {
+    "de": "Vollzeit",
+    "de_article": "die",
+    "lv": "pełny etat",
+    "level": "B1"
+  },
+  {
+    "de": "voneinander",
+    "lv": "od siebie",
+    "level": "B1"
+  },
+  {
+    "de": "voraussichtlich",
+    "lv": "przypuszczalnie",
+    "level": "B1"
+  },
+  {
+    "de": "vorhaben",
+    "lv": "zamierzać",
+    "level": "B1"
+  },
+  {
+    "de": "vorhin",
+    "lv": "przed chwilą",
+    "level": "B1"
+  },
+  {
+    "de": "vormittags",
+    "lv": "przed południem",
+    "level": "B1"
+  },
+  {
+    "de": "vorne",
+    "lv": "z przodu",
+    "level": "B1"
+  },
+  {
+    "de": "waagerecht",
+    "lv": "poziomy",
+    "level": "B1"
+  },
+  {
+    "de": "wahnsinnig",
+    "lv": "szalony",
+    "level": "B1"
+  },
+  {
+    "de": "Wanderung",
+    "de_article": "die",
+    "de_plural": "die Wanderungen",
+    "lv": "wędrówka",
+    "level": "B1"
+  },
+  {
+    "de": "Waschmittel",
+    "de_article": "das",
+    "de_plural": "die Waschmittel",
+    "lv": "środek do prania",
+    "level": "B1"
+  },
+  {
+    "de": "wiederholt",
+    "lv": "wielokrotnie",
+    "level": "B1"
+  },
+  {
+    "de": "Wiederholung",
+    "de_article": "die",
+    "de_plural": "die Wiederholungen",
+    "lv": "powtórzenie",
+    "level": "B1"
+  },
+  {
+    "de": "wirken",
+    "lv": "działać",
+    "level": "B1"
+  },
+  {
+    "de": "Wirkung",
+    "de_article": "die",
+    "de_plural": "die Wirkungen",
+    "lv": "działanie",
+    "level": "B1"
+  },
+  {
+    "de": "Wirt",
+    "de_article": "der",
+    "de_plural": "die Wirte",
+    "lv": "karczmarz",
+    "level": "B1"
+  },
+  {
+    "de": "Wirtschaft",
+    "de_article": "die",
+    "de_plural": "die Wirtschaften",
+    "lv": "gospodarka",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaft",
+    "de_article": "die",
+    "de_plural": "die Wissenschaften",
+    "lv": "nauka",
+    "level": "B1"
+  },
+  {
+    "de": "Wissenschaftler",
+    "de_article": "der",
+    "de_plural": "die Wissenschaftler",
+    "lv": "naukowiec",
+    "level": "B1"
+  },
+  {
+    "de": "wohl",
+    "lv": "chyba",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnort",
+    "de_article": "der",
+    "de_plural": "die Wohnorte",
+    "lv": "miejsce zamieszkania",
+    "level": "B1"
+  },
+  {
+    "de": "Wohnsitz",
+    "de_article": "der",
+    "de_plural": "die Wohnsitze",
+    "lv": "miejsce zameldowania",
+    "level": "B1"
+  },
+  {
+    "de": "Wolle",
+    "de_article": "die",
+    "lv": "wełna",
+    "level": "B1"
+  },
+  {
+    "de": "worum",
+    "lv": "o co",
+    "level": "B1"
+  },
+  {
+    "de": "worüber",
+    "lv": "o czym",
+    "level": "B1"
+  },
+  {
+    "de": "Wunde",
+    "de_article": "die",
+    "de_plural": "die Wunden",
+    "lv": "rana",
+    "level": "B1"
+  },
+  {
+    "de": "Wunder",
+    "de_article": "das",
+    "de_plural": "die Wunder",
+    "lv": "cud",
+    "level": "B1"
+  },
+  {
+    "de": "Wörterbuch",
+    "de_article": "das",
+    "de_plural": "die Wörterbücher",
+    "lv": "słownik",
+    "level": "B1"
+  },
+  {
+    "de": "wütend",
+    "lv": "wściekły",
+    "level": "B1"
+  },
+  {
+    "de": "zahlreich",
+    "lv": "liczny",
+    "level": "B1"
+  },
+  {
+    "de": "Zahlung",
+    "de_article": "die",
+    "de_plural": "die Zahlungen",
+    "lv": "płatność",
+    "level": "B1"
+  },
+  {
+    "de": "Zahnbürste",
+    "de_article": "die",
+    "de_plural": "die Zahnbürsten",
+    "lv": "szczoteczka do zębów",
+    "level": "B1"
+  },
+  {
+    "de": "Zahncreme",
+    "de_article": "die",
+    "de_plural": "die Zahncremes",
+    "lv": "pasta do zębów",
+    "level": "B1"
+  },
+  {
+    "de": "Zange",
+    "de_article": "die",
+    "de_plural": "die Zangen",
+    "lv": "obcęgi",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichen",
+    "de_article": "das",
+    "de_plural": "die Zeichen",
+    "lv": "znak",
+    "level": "B1"
+  },
+  {
+    "de": "Zeichnung",
+    "de_article": "die",
+    "de_plural": "die Zeichnungen",
+    "lv": "rysunek",
+    "level": "B1"
+  },
+  {
+    "de": "Zeile",
+    "de_article": "die",
+    "de_plural": "die Zeilen",
+    "lv": "wiersz",
+    "level": "B1"
+  },
+  {
+    "de": "Zeitpunkt",
+    "de_article": "der",
+    "de_plural": "die Zeitpunkte",
+    "lv": "moment",
+    "level": "B1"
+  },
+  {
+    "de": "zelten",
+    "lv": "biwakować",
+    "level": "B1"
+  },
+  {
+    "de": "zentral",
+    "lv": "centralny",
+    "level": "B1"
+  },
+  {
+    "de": "zerstören",
+    "lv": "niszczyć",
+    "level": "B1"
+  },
+  {
+    "de": "Zertifikat",
+    "de_article": "das",
+    "de_plural": "die Zertifikate",
+    "lv": "certyfikat",
+    "level": "B1"
+  },
+  {
+    "de": "Zeuge",
+    "de_article": "der",
+    "de_plural": "die Zeugen",
+    "lv": "świadek",
+    "level": "B1"
+  },
+  {
+    "de": "Zeugin",
+    "de_article": "die",
+    "de_plural": "die Zeuginnen",
+    "lv": "świadek",
+    "level": "B1"
+  },
+  {
+    "de": "zugehen",
+    "lv": "dziać się",
+    "level": "B1"
+  },
+  {
+    "de": "zugänglich",
+    "lv": "dostępny",
+    "level": "B1"
+  },
+  {
+    "de": "zukünftig",
+    "lv": "przyszły",
+    "level": "B1"
+  },
+  {
+    "de": "zumindest",
+    "lv": "przynajmniej",
+    "level": "B1"
+  },
+  {
+    "de": "zuordnen",
+    "lv": "przyporządkowywać",
+    "level": "B1"
+  },
+  {
+    "de": "zurechtkommen",
+    "lv": "radzić sobie",
+    "level": "B1"
+  },
+  {
+    "de": "zusagen",
+    "lv": "zgadzać się",
+    "level": "B1"
+  },
+  {
+    "de": "zuschauen",
+    "lv": "przyglądać się",
+    "level": "B1"
+  },
+  {
+    "de": "Zustimmung",
+    "de_article": "die",
+    "de_plural": "die Zustimmungen",
+    "lv": "zgoda",
+    "level": "B1"
+  },
+  {
+    "de": "zuständig",
+    "lv": "właściwy",
+    "level": "B1"
+  },
+  {
+    "de": "zusätzlich",
+    "lv": "dodatkowy",
+    "level": "B1"
+  },
+  {
+    "de": "Zutaten",
+    "de_article": "die",
+    "lv": "składniki",
+    "level": "B1"
+  },
+  {
+    "de": "Zweitsprache",
+    "de_article": "die",
+    "de_plural": "die Zweitsprachen",
+    "lv": "drugi język",
+    "level": "B1"
+  },
+  {
+    "de": "zählen",
+    "lv": "liczyć",
+    "level": "B1"
+  },
+  {
+    "de": "ängstlich",
+    "lv": "bojaźliwy",
+    "level": "B1"
+  },
+  {
+    "de": "öfter",
+    "lv": "częściej",
+    "level": "B1"
+  },
+  {
+    "de": "Übernachtung",
+    "de_article": "die",
+    "de_plural": "die Übernachtungen",
+    "lv": "nocleg",
+    "level": "B1"
+  },
+  {
+    "de": "überprüfen",
+    "lv": "sprawdzać",
+    "level": "B1"
+  },
+  {
+    "de": "Überraschung",
+    "de_article": "die",
+    "de_plural": "die Überraschungen",
+    "lv": "niespodzianka",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzer",
+    "de_article": "der",
+    "de_plural": "die Übersetzer",
+    "lv": "tłumacz",
+    "level": "B1"
+  },
+  {
+    "de": "Übersetzung",
+    "de_article": "die",
+    "de_plural": "die Übersetzungen",
+    "lv": "tłumaczenie",
+    "level": "B1"
+  },
+  {
+    "de": "Überstunde",
+    "de_article": "die",
+    "de_plural": "die Überstunden",
+    "lv": "nadgodzina",
+    "level": "B1"
+  },
+  {
+    "de": "Überweisung",
+    "de_article": "die",
+    "de_plural": "die Überweisungen",
+    "lv": "przelew",
+    "level": "B1"
+  },
+  {
+    "de": "Überzeugung",
+    "de_article": "die",
+    "de_plural": "die Überzeugungen",
+    "lv": "przekonanie",
+    "level": "B1"
   }
 ];
 

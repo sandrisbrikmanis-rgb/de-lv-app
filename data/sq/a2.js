@@ -51045,6 +51045,768 @@ const A2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "Ahnung",
+    "de_article": "die",
+    "de_plural": "die Ahnungen",
+    "lv": "ide",
+    "level": "A2"
+  },
+  {
+    "de": "als",
+    "lv": "si",
+    "level": "A2"
+  },
+  {
+    "de": "Ampel",
+    "de_article": "die",
+    "de_plural": "die Ampeln",
+    "lv": "semafor",
+    "level": "A2"
+  },
+  {
+    "de": "Arbeitstag",
+    "de_article": "der",
+    "de_plural": "die Arbeitstage",
+    "lv": "ditë pune",
+    "level": "A2"
+  },
+  {
+    "de": "aufregend",
+    "lv": "emocionues",
+    "level": "A2"
+  },
+  {
+    "de": "Ausbildung",
+    "de_article": "die",
+    "de_plural": "die Ausbildungen",
+    "lv": "formim profesional",
+    "level": "A2"
+  },
+  {
+    "de": "ausgeben",
+    "lv": "shpenzoj",
+    "level": "A2"
+  },
+  {
+    "de": "ausgehen",
+    "lv": "dal",
+    "level": "A2"
+  },
+  {
+    "de": "auspacken",
+    "lv": "shpaketoj",
+    "level": "A2"
+  },
+  {
+    "de": "ausruhen",
+    "lv": "pushoj",
+    "level": "A2"
+  },
+  {
+    "de": "Auszubildende",
+    "de_article": "der",
+    "de_plural": "die Auszubildenden",
+    "lv": "nxënës praktikant",
+    "level": "A2"
+  },
+  {
+    "de": "außer",
+    "lv": "përveç",
+    "level": "A2"
+  },
+  {
+    "de": "Babysitter",
+    "de_article": "der",
+    "de_plural": "die Babysitter",
+    "lv": "dado",
+    "level": "A2"
+  },
+  {
+    "de": "basteln",
+    "lv": "bëj punë dore",
+    "level": "A2"
+  },
+  {
+    "de": "Baustelle",
+    "de_article": "die",
+    "de_plural": "die Baustellen",
+    "lv": "kantier",
+    "level": "A2"
+  },
+  {
+    "de": "beantworten",
+    "lv": "u përgjigjem",
+    "level": "A2"
+  },
+  {
+    "de": "beenden",
+    "lv": "përfundoj",
+    "level": "A2"
+  },
+  {
+    "de": "Blog",
+    "de_article": "das",
+    "de_plural": "die Blogs",
+    "lv": "blog",
+    "level": "A2"
+  },
+  {
+    "de": "blöd",
+    "lv": "budalla",
+    "level": "A2"
+  },
+  {
+    "de": "buchen",
+    "lv": "rezervoj",
+    "level": "A2"
+  },
+  {
+    "de": "chatten",
+    "lv": "bisedoj online",
+    "level": "A2"
+  },
+  {
+    "de": "Club",
+    "de_article": "der",
+    "de_plural": "die Clubs",
+    "lv": "klub",
+    "level": "A2"
+  },
+  {
+    "de": "dienstags",
+    "lv": "çdo të martë",
+    "level": "A2"
+  },
+  {
+    "de": "diskutieren",
+    "lv": "diskutoj",
+    "level": "A2"
+  },
+  {
+    "de": "donnerstags",
+    "lv": "çdo të enjte",
+    "level": "A2"
+  },
+  {
+    "de": "Ehepartner",
+    "de_article": "der",
+    "de_plural": "die Ehepartner",
+    "lv": "bashkëshort",
+    "level": "A2"
+  },
+  {
+    "de": "Ermäßigung",
+    "de_article": "die",
+    "de_plural": "die Ermäßigungen",
+    "lv": "zbritje",
+    "level": "A2"
+  },
+  {
+    "de": "Europa",
+    "lv": "Evropë",
+    "level": "A2"
+  },
+  {
+    "de": "Fahrplan",
+    "de_article": "der",
+    "de_plural": "die Fahrpläne",
+    "lv": "orar",
+    "level": "A2"
+  },
+  {
+    "de": "fantastisch",
+    "lv": "fantastik",
+    "level": "A2"
+  },
+  {
+    "de": "Festival",
+    "de_article": "das",
+    "de_plural": "die Festivals",
+    "lv": "festival",
+    "level": "A2"
+  },
+  {
+    "de": "Fotoapparat",
+    "de_article": "der",
+    "de_plural": "die Fotoapparate",
+    "lv": "aparat fotografik",
+    "level": "A2"
+  },
+  {
+    "de": "fotografieren",
+    "lv": "fotografoj",
+    "level": "A2"
+  },
+  {
+    "de": "freitags",
+    "lv": "çdo të premte",
+    "level": "A2"
+  },
+  {
+    "de": "Fundsachen",
+    "de_article": "die",
+    "lv": "sende të gjetura",
+    "level": "A2"
+  },
+  {
+    "de": "Gabel",
+    "de_article": "die",
+    "de_plural": "die Gabeln",
+    "lv": "pirun",
+    "level": "A2"
+  },
+  {
+    "de": "Geldbörse",
+    "de_article": "die",
+    "de_plural": "die Geldbörsen",
+    "lv": "portofol",
+    "level": "A2"
+  },
+  {
+    "de": "Grippe",
+    "de_article": "die",
+    "de_plural": "die Grippen",
+    "lv": "grip",
+    "level": "A2"
+  },
+  {
+    "de": "Hamburger",
+    "de_article": "der",
+    "de_plural": "die Hamburger",
+    "lv": "hamburger",
+    "level": "A2"
+  },
+  {
+    "de": "Handwerker",
+    "de_article": "der",
+    "de_plural": "die Handwerker",
+    "lv": "zejtar",
+    "level": "A2"
+  },
+  {
+    "de": "hoffentlich",
+    "lv": "shpresoj",
+    "level": "A2"
+  },
+  {
+    "de": "Kenntnisse",
+    "de_article": "die",
+    "lv": "njohuri",
+    "level": "A2"
+  },
+  {
+    "de": "komisch",
+    "lv": "i çuditshëm",
+    "level": "A2"
+  },
+  {
+    "de": "kontrollieren",
+    "lv": "kontrolloj",
+    "level": "A2"
+  },
+  {
+    "de": "Konzert",
+    "de_article": "das",
+    "de_plural": "die Konzerte",
+    "lv": "koncert",
+    "level": "A2"
+  },
+  {
+    "de": "Krankenpfleger",
+    "de_article": "der",
+    "de_plural": "die Krankenpfleger",
+    "lv": "infermier",
+    "level": "A2"
+  },
+  {
+    "de": "Krimi",
+    "de_article": "der",
+    "de_plural": "die Krimis",
+    "lv": "film policor",
+    "level": "A2"
+  },
+  {
+    "de": "Laptop",
+    "de_article": "der",
+    "de_plural": "die Laptops",
+    "lv": "laptop",
+    "level": "A2"
+  },
+  {
+    "de": "leidtun",
+    "lv": "më vjen keq",
+    "level": "A2"
+  },
+  {
+    "de": "Link",
+    "de_article": "der",
+    "de_plural": "die Links",
+    "lv": "lidhje",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburg",
+    "lv": "Luksemburg",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburger",
+    "de_article": "der",
+    "de_plural": "die Luxemburger",
+    "lv": "luksemburgas",
+    "level": "A2"
+  },
+  {
+    "de": "luxemburgisch",
+    "lv": "luksemburgas",
+    "level": "A2"
+  },
+  {
+    "de": "Mechaniker",
+    "de_article": "der",
+    "de_plural": "die Mechaniker",
+    "lv": "mekanik",
+    "level": "A2"
+  },
+  {
+    "de": "mittwochs",
+    "lv": "çdo të mërkurë",
+    "level": "A2"
+  },
+  {
+    "de": "montags",
+    "lv": "çdo të hënë",
+    "level": "A2"
+  },
+  {
+    "de": "Motorroller",
+    "de_article": "der",
+    "de_plural": "die Motorroller",
+    "lv": "motoçikletë e vogël",
+    "level": "A2"
+  },
+  {
+    "de": "Name",
+    "de_article": "der",
+    "de_plural": "die Namen",
+    "lv": "emër",
+    "level": "A2"
+  },
+  {
+    "de": "nebenan",
+    "lv": "ngjitur",
+    "level": "A2"
+  },
+  {
+    "de": "Nudel",
+    "de_article": "die",
+    "de_plural": "die Nudeln",
+    "lv": "makarona",
+    "level": "A2"
+  },
+  {
+    "de": "nächste",
+    "lv": "i ardhshëm",
+    "level": "A2"
+  },
+  {
+    "de": "online",
+    "lv": "në internet",
+    "level": "A2"
+  },
+  {
+    "de": "planen",
+    "lv": "planifikoj",
+    "level": "A2"
+  },
+  {
+    "de": "Polizist",
+    "de_article": "der",
+    "de_plural": "die Polizisten",
+    "lv": "polic",
+    "level": "A2"
+  },
+  {
+    "de": "Poster",
+    "de_article": "das",
+    "de_plural": "die Poster",
+    "lv": "poster",
+    "level": "A2"
+  },
+  {
+    "de": "preiswert",
+    "lv": "i lirë",
+    "level": "A2"
+  },
+  {
+    "de": "Produkt",
+    "de_article": "das",
+    "de_plural": "die Produkte",
+    "lv": "produkt",
+    "level": "A2"
+  },
+  {
+    "de": "Projekt",
+    "de_article": "das",
+    "de_plural": "die Projekte",
+    "lv": "projekt",
+    "level": "A2"
+  },
+  {
+    "de": "Quiz",
+    "de_article": "das",
+    "de_plural": "die Quiz",
+    "lv": "kuiz",
+    "level": "A2"
+  },
+  {
+    "de": "Radio",
+    "de_article": "das",
+    "de_plural": "die Radios",
+    "lv": "radio",
+    "level": "A2"
+  },
+  {
+    "de": "raus",
+    "lv": "jashtë",
+    "level": "A2"
+  },
+  {
+    "de": "Reinigung",
+    "de_article": "die",
+    "de_plural": "die Reinigungen",
+    "lv": "pastrim kimik",
+    "level": "A2"
+  },
+  {
+    "de": "renovieren",
+    "lv": "rinovoj",
+    "level": "A2"
+  },
+  {
+    "de": "Rezept",
+    "de_article": "das",
+    "de_plural": "die Rezepte",
+    "lv": "recetë",
+    "level": "A2"
+  },
+  {
+    "de": "romantisch",
+    "lv": "romantik",
+    "level": "A2"
+  },
+  {
+    "de": "Rundgang",
+    "de_article": "der",
+    "de_plural": "die Rundgänge",
+    "lv": "shëtitje",
+    "level": "A2"
+  },
+  {
+    "de": "samstags",
+    "lv": "çdo të shtunë",
+    "level": "A2"
+  },
+  {
+    "de": "Schlafzimmer",
+    "de_article": "das",
+    "de_plural": "die Schlafzimmer",
+    "lv": "dhomë gjumi",
+    "level": "A2"
+  },
+  {
+    "de": "Schweizer",
+    "de_article": "der",
+    "de_plural": "die Schweizer",
+    "lv": "zviceran",
+    "level": "A2"
+  },
+  {
+    "de": "schweizerisch",
+    "lv": "zviceran",
+    "level": "A2"
+  },
+  {
+    "de": "sonntags",
+    "lv": "çdo të diel",
+    "level": "A2"
+  },
+  {
+    "de": "sportlich",
+    "lv": "sportiv",
+    "level": "A2"
+  },
+  {
+    "de": "Sportplatz",
+    "de_article": "der",
+    "de_plural": "die Sportplätze",
+    "lv": "fushë sportive",
+    "level": "A2"
+  },
+  {
+    "de": "Stadtplan",
+    "de_article": "der",
+    "de_plural": "die Stadtpläne",
+    "lv": "hartë e qytetit",
+    "level": "A2"
+  },
+  {
+    "de": "Star",
+    "de_article": "der",
+    "de_plural": "die Stars",
+    "lv": "yll",
+    "level": "A2"
+  },
+  {
+    "de": "Stockwerk",
+    "de_article": "das",
+    "de_plural": "die Stockwerke",
+    "lv": "kat",
+    "level": "A2"
+  },
+  {
+    "de": "stressig",
+    "lv": "stresues",
+    "level": "A2"
+  },
+  {
+    "de": "super",
+    "lv": "super",
+    "level": "A2"
+  },
+  {
+    "de": "Supermarkt",
+    "de_article": "der",
+    "de_plural": "die Supermärkte",
+    "lv": "supermarket",
+    "level": "A2"
+  },
+  {
+    "de": "Suppe",
+    "de_article": "die",
+    "de_plural": "die Suppen",
+    "lv": "supë",
+    "level": "A2"
+  },
+  {
+    "de": "surfen",
+    "lv": "shfletoj",
+    "level": "A2"
+  },
+  {
+    "de": "sympathisch",
+    "lv": "simpatik",
+    "level": "A2"
+  },
+  {
+    "de": "Süßigkeiten",
+    "de_article": "die",
+    "lv": "ëmbëlsira",
+    "level": "A2"
+  },
+  {
+    "de": "Tablet",
+    "de_article": "das",
+    "de_plural": "die Tablets",
+    "lv": "tablet",
+    "level": "A2"
+  },
+  {
+    "de": "Taschengeld",
+    "de_article": "das",
+    "de_plural": "die Taschengelder",
+    "lv": "para xhepi",
+    "level": "A2"
+  },
+  {
+    "de": "Team",
+    "de_article": "das",
+    "de_plural": "die Teams",
+    "lv": "ekip",
+    "level": "A2"
+  },
+  {
+    "de": "Techniker",
+    "de_article": "der",
+    "de_plural": "die Techniker",
+    "lv": "teknik",
+    "level": "A2"
+  },
+  {
+    "de": "Tipp",
+    "de_article": "der",
+    "de_plural": "die Tipps",
+    "lv": "këshillë",
+    "level": "A2"
+  },
+  {
+    "de": "typisch",
+    "lv": "tipik",
+    "level": "A2"
+  },
+  {
+    "de": "Umzug",
+    "de_article": "der",
+    "de_plural": "die Umzüge",
+    "lv": "shpërngulje",
+    "level": "A2"
+  },
+  {
+    "de": "Verspätung",
+    "de_article": "die",
+    "de_plural": "die Verspätungen",
+    "lv": "vonesë",
+    "level": "A2"
+  },
+  {
+    "de": "viermal",
+    "lv": "katër herë",
+    "level": "A2"
+  },
+  {
+    "de": "vorher",
+    "lv": "më parë",
+    "level": "A2"
+  },
+  {
+    "de": "vorn",
+    "lv": "përpara",
+    "level": "A2"
+  },
+  {
+    "de": "wenigstens",
+    "lv": "të paktën",
+    "level": "A2"
+  },
+  {
+    "de": "Winter",
+    "de_article": "der",
+    "de_plural": "die Winter",
+    "lv": "dimër",
+    "level": "A2"
+  },
+  {
+    "de": "wirklich",
+    "lv": "vërtet",
+    "level": "A2"
+  },
+  {
+    "de": "Witz",
+    "de_article": "der",
+    "de_plural": "die Witze",
+    "lv": "shaka",
+    "level": "A2"
+  },
+  {
+    "de": "witzig",
+    "lv": "me humor",
+    "level": "A2"
+  },
+  {
+    "de": "Wohnzimmer",
+    "de_article": "das",
+    "de_plural": "die Wohnzimmer",
+    "lv": "dhomë ndenjeje",
+    "level": "A2"
+  },
+  {
+    "de": "Wolke",
+    "de_article": "die",
+    "de_plural": "die Wolken",
+    "lv": "re",
+    "level": "A2"
+  },
+  {
+    "de": "Workshop",
+    "de_article": "der",
+    "de_plural": "die Workshops",
+    "lv": "punëtori",
+    "level": "A2"
+  },
+  {
+    "de": "Wunsch",
+    "de_article": "der",
+    "de_plural": "die Wünsche",
+    "lv": "dëshirë",
+    "level": "A2"
+  },
+  {
+    "de": "Wurst",
+    "de_article": "die",
+    "de_plural": "die Würste",
+    "lv": "salsiçe",
+    "level": "A2"
+  },
+  {
+    "de": "wünschen",
+    "lv": "uroj",
+    "level": "A2"
+  },
+  {
+    "de": "Zahl",
+    "de_article": "die",
+    "de_plural": "die Zahlen",
+    "lv": "numër",
+    "level": "A2"
+  },
+  {
+    "de": "Zahn",
+    "de_article": "der",
+    "de_plural": "die Zähne",
+    "lv": "dhëmb",
+    "level": "A2"
+  },
+  {
+    "de": "zeigen",
+    "lv": "tregoj",
+    "level": "A2"
+  },
+  {
+    "de": "Zeitschrift",
+    "de_article": "die",
+    "de_plural": "die Zeitschriften",
+    "lv": "revistë",
+    "level": "A2"
+  },
+  {
+    "de": "Zelt",
+    "de_article": "das",
+    "de_plural": "die Zelte",
+    "lv": "tendë",
+    "level": "A2"
+  },
+  {
+    "de": "Zentrum",
+    "de_article": "das",
+    "de_plural": "die Zentren",
+    "lv": "qendër",
+    "level": "A2"
+  },
+  {
+    "de": "Zettel",
+    "de_article": "der",
+    "de_plural": "die Zettel",
+    "lv": "copë letre",
+    "level": "A2"
+  },
+  {
+    "de": "Österreich",
+    "lv": "Austri",
+    "level": "A2"
+  },
+  {
+    "de": "Österreicher",
+    "de_article": "der",
+    "de_plural": "die Österreicher",
+    "lv": "austriak",
+    "level": "A2"
+  },
+  {
+    "de": "österreichisch",
+    "lv": "austriak",
+    "level": "A2"
   }
 ];
 

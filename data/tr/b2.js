@@ -28756,6 +28756,4448 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "istemek",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "-e doğru",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "arama",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "-in yanında",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "on",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "neyden",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "ne için",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "bu sefer",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "av",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "berbat",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "kurt",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "neyle",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "hizmetçi",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "kilo",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "yere koymak",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "avro",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "buruşturmak",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "çit",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "yelken",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "soygun",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "bilgi",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "villa",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "konaklama yeri",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "geri ödemek",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "seviye",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "oğlan",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "dürüstlük",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "perspektif",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "kuzen",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "trompet",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "başı dönen",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "silmek",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "uşak",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "çekicilik",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "makarna",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "hizmetçi kadın",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "neyden",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "yakalamak",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "Berlinli",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "şifonyer",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "budamak",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "kaniş",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "aşağı",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "sırası gelmiş",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "kayıp",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "şeytan",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "anne",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "üstünde",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "baba",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "dolar",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "öldürmek",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "kanka",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "öğrenmek",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "bir kez daha",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "şey",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "general",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "patron",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "kapmak",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "zarar vermek",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "öldürmek",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "herhangi bir şey",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "belli ki",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "uzak",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "bırakmak",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "içki",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "kader",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "ortaya çıkmak",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "çalmak",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "affetmek",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "kaçmak",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "endişeli",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "olduğu kadarıyla",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "canavar",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "rahatlamak",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "görev",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "anlaşma",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "neye",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "içeri girmek",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "oraya gitmek",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "dışarı çıkmak",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "kararlı",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "dur",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "prens",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "prenses",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "şaka",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "harika",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "bin",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "Amerikan",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "İngiliz",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "melek",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "kılıç",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "delilik",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "lanetli",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "yok",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "popo",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "hapis",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "Amerikalı",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "mil",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "öngörmek",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "devam etmek",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "kurtulmak",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "hücre",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "herhangi biri",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "neye",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "yara bere içinde",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "aramak",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "başka yerde",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "Rus",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "sterlin",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "ağlamak",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "gitmek",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "kaçmak",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "dev",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "kurmak",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "Yahudi",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "kirli",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "dokunmak",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "çıkarmak",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "bundan sonra da",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "hikâye",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "rahip",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "yine de",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "tıbbi",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "kesinlikle",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "evren",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "mürettebat",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "girmek",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "almak",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "Tanrı",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "kutsamak",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "sözünü bitirmek",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "yaratmak",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "korkak",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "cinsel",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "uğramak",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "etkinleştirmek",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "büyümek",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "şaşırtıcı",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "sent",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "Çin",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "at",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "yerine",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "devam etmek",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "lanetlemek",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "rehine",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "kandırmak",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "savaşçı",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "imparator",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "arkasında",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "İspanyol",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "çok iyi",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "neye göre",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "kontrol etmek",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "silahlandırmak",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "müfettiş",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "geri gelmek",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "gözaltına almak",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "öfke",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "komutan",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "işbu",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "içeri girmek",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "deney",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "sağlamak",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "lanet",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "dramatik",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "mülk",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "casus",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "büyü",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "sonsuzluk",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "davranmak",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "yalvarmak",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "kont",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "tuvalet",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "mahvetmek",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "senatör",
+    "level": "B2"
+  },
+  {
+    "de": "zu Recht",
+    "lv": "haklı olarak",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "iletişime geçmek",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "delikanlı",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "bip sesi çıkarmak",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "terörist",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "etkileyici",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "kırılmak",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "günümüzde",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "vali",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "roket",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "yenilmek",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "sezmek",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "etkilenmiş",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "nedeniyle",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "vizyon",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "bunun yerine",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "şövalye",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "başlamak",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "kâbus",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "yaratık",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "müşteri",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "kaplan",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "saçma",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "elbette",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "yerini değiştirmek",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "Fransız",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "ders",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "elmas",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "büyülü",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "burada kalmak",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "birisi",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "alkış",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "birleştirmek",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "güdü",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "çiş yapmak",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "dışarı çıkmak",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "kendini savunmak",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "efsane",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "minicik",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "saçmalık",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "İtalyan",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "iş birliği yapmak",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "görüş",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "yeniden",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "gerçeklik",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "genç",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "herhangi",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "canavar",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "patlama",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "düzeltme",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "İngiliz",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "toplantı",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "teknik",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "tutmak",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "kesmek",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "hesaplamak",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "isteksizce",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "Japon",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "görünmez",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "telefonu kapatmak",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "robot",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "oturmak",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "vefat etmiş",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "uydurmak",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "Çinli",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "dayanmak",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "atmak",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "palyaço",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "havuz",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "neden",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "müthiş",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "komiser",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "aşama",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "kasa",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "neyden",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "sonuna kadar götürmek",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "açlıktan ölmek",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "kovmak",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "yaralamak",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "oyuncak ayı",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "önce",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "cephane",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "belirti",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "ıvır zıvır",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "hiçbir",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "uzaylı",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "kaçmak",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "iltifat",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "iletişim aracı",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "tapınak",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "günlük",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "profesyonel",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "bağlamak",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "enfekte etmek",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "sürüm",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "hop",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "baron",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "seçenek",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "iğrenç",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "klasik",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "geçmek",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "asistan",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "özlem duymak",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "yararlı",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "gıcırdamak",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "büyücü",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "teğmen",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "mantıklı",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "kovboy",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "ucube",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "tuhaf",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "güvenilirlik",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "dişler",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "denemek",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "sevgili",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "çete",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "dul",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "müvekkil",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "kıkırdamak",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "cüce",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "amiral",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "eşsiz",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "nimet",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "sapık",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "motel",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "korsan",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "anonim",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "sağlamak",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "trajik",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "işkence",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "ok",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "üzerinden",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "soymak",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "ödünç vermek",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "firar etmek",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "istismar etmek",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "iz",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "salak",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "toplamak",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "bu arada",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "aksi halde",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "çekici",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "kötü",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "teslim etmek",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "vurmak",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "manzara",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "esirgemek",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "ay",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "kazanan",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "ergen",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "antrenör",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "yavaşça",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "bekâr",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "canavar",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "taht",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "riskli",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "göreve başlamak",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "haydut",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "sezon",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "zamanlama",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "becermek",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "emin olmak",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "çığlık atmak",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "gizemli",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "içecek",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "oyuna katılmak",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "muazzam",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "bilimsel",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "koma",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "baygın",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "köpek balığı",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "siren",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "fayton",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "solucan",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "önüne yanaşmak",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "Amerikan futbolu",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "etkilemek",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "işe almak",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "kalp krizi",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "medeniyet",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "anlamına gelmek",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "nihayetinde",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "viski",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "kaçık",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "servis aracı",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "dük",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "erişim",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "çatırdamak",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "oraya gitmek",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "uzak tutmak",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "ilham vermek",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "ahlaki",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "psikiyatrist",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "evlat edinmek",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "kardinal",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "muhbir",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "dövme",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "çok",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "cangıl",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "strateji",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "batmak",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "isyancı",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "hiçbir yere",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "sarhoş",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "günah çıkarmak",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "tehditkâr",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "yaşasın",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "direnmek",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "ahmak",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "ortaya çıkarmak",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "masumiyet",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "sensör",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "mahalle",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "neden olmak",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "flört etmek",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "ödünç almak",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "sivil",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "zorlama",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "kurtulmak",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "yüksek lisans",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "başbakan",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "bölüm",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "set",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "dilenmek",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "tek seferlik",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "hareket",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "Japon",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "galaksi",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "ayaklanma",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "melodi",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "argüman",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "saf",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "iş birliği yapmak",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "oluşturmak",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "uçak",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "çekmece",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "kaydetmek",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "içeri çekmek",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "saklamak",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "puro",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "beyzbol",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "göre",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "saf",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "bu sırada",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "tören",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "duygu",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "kokain",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "itmek",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "bencil",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "bitirmek",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "buraya",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "gömmek",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "gezi",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "umutsuz",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "örtmek",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "akşam yemeği",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "içeri almak",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "sektör",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "Yunan",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "evlilik",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "antik",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "Arap",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "yumuşak",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "genetik",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "bozulmuş",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "yürüyüş",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "çılgın",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "nöbet",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "santimetre",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "kombinasyon",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "bıçaklayarak öldürmek",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "Cadılar Bayramı",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "adeta",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "dikkate değer",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "ayaktakımı",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "başka zaman",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "atamak",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "idam etmek",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "profil",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "inanılmaz",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "dünya çapında",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "bayrak",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "yaklaşmak",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "inci",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "biyolojik",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "suç ortağı",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "korucu",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "kök",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "yapımcı",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "karmaşık",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "iletişim kurmak",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "dolaşmak",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "nişan",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "menzil",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "heykel",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "teke",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "erkek kedi",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "tümen",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "patlamak",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "anneciğim",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "balina",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "dik dik bakmak",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "cennet gibi",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "takmak",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "çiftlik",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "gürültü",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "kesinti",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "programlamak",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "tıkınmak",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "otopsi",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "kafayı yemiş",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "suçlamak",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "kibar",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "belirlemek",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "kışkırtmak",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "adlandırmak",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "paçayı kurtarmak",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "peygamber",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "mafya",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "dışarı salmak",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "yaşamaya devam etmek",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "samuray",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "frekans",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "tik tak etmek",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "basit",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "kıskanç",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "statü",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "buz gibi",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "sürgün etmek",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "alçak",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "komünist",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "dayanmak",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "berbat etmek",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "İtalyan",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "ödeşmiş",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "fiziksel",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "şampiyon",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "kontrol kulesi",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "bulmak",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "peri",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "yüz",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "birbirine destek olmak",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "dağılmak",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "numara yapmak",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "bu arada",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "eziyet etmek",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "uyandırmak",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "getirmek",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "konum",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "ıskalamak",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "yalnızlık",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "birlikte gitmek",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "uşak",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "stoklamak",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "işe yaramak",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "kötü adam",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "insansız hava aracı",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "Meksika",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "meyhane",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "taramak",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "atlamak",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "bağırış",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "hükümdar",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "devre dışı bırakmak",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "tümör",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "sonradan gelmek",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "aynı",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "ziyaret etmek",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "emmek",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "zaten",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "formül",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "şu anda",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "Katolik",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "Britanyalı",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "fark etmek",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "yankı",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "inlemek",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "yetenekli",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "aman Tanrım",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "ittifak",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "cellat",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "başına gelmek",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "leke",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "eve gelmek",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "kaçakçılık yapmak",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "ortaya çıkmak",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "donut",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "çekicilik",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "depresyon",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "çökmek",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "bol",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "piskopos",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "malikâne",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "sevecen",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "kavramak",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "davetsiz misafir",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "psikolojik",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "lezbiyen",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "eğilmek",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "elektronik",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "birbirine",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "aktarmak",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "hit",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "kamyonet",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "müdahale etmek",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "imza",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "acınası",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "bataklık",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "sarılmak",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "kumarhane",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "terapist",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "boyut",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "otoyol",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "dolaşmak",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "psikopat",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "saatlerce",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "helikopter",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "buraya getirmek",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "kontrol",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "işe koyulmak",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "tatlı",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "hazır tutmak",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "atlatmak",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "kıyafet",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "çarpmak",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "jet",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "işlev",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "iğrenç",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "aşağı inmek",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "yükselmek",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "revolver",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "tahsil etmek",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "paylaştırmak",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "ruhsal",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "masif",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "görünüm",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "katlanmak",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "külüstür",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "ters gitmek",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "minnettarlık",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "geri almak",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "hançer",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "final",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "astronot",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "kaynak",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "mantık",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "takırdamak",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "tanımlamak",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "herkes",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "korku salmak",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "birinci sınıf",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "ego",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "firar",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "Yanki",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "götürmek",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "beslemek",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "bulmak",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "içermek",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "çıldırmak",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "yararlanmak",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "üflemek",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "pis koku",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "gözetleme",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "nüsha",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "araştırmak",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "kutsallık",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "bağırmak",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "vekil",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "halüsinasyon",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "kişnemek",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "uyumak",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "bakmak",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "berbat",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "sersemlemiş",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "telafi etmek",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "İrlanda",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "sinir bozucu",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "dinamit",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "altında",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "dönüm noktası",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "devlet",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "süit",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "aceleci",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "web sitesi",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "bakmak",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "ayrıcalık",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "nişangâh",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "tutkulu",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "veranda",
+    "level": "B2"
+  },
+  {
+    "de": "infrage stellen",
+    "lv": "sorgulamak",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "orada durmak",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "kaçmak",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "suikast",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "açığa vurmak",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "emanet etmek",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "germek",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "nazik",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "ilkel",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "mükemmel",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "radar",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "madde",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "yazı tura atmak",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "yırtık",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "karton kutu",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "mola",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "buraya gelmek",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "asla",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "konsantrasyon",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "göstermek",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "sultan",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "çiftçi",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "göndermek",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "ek",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "turnuva",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "darlık",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "şekerleme",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "bu durumda",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "öpüşmek",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "blöf yapmak",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "bundan",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "yerleştirmek",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "saldırgan",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "arşiv",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "şimdilik",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "lig",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "vaaz",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "jeneratör",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "devriye",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "ortaya çıkarmak",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "madalya",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "tahtakurusu",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "midilli",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "serbest bırakmak",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "bölük",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "enkaz",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "dürtü",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "istila",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "manevi",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "veba",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "müfettiş",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "ısmarlamak",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "oraya varmak",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "hatırı için",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "dahil etmek",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "Arap",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "eşcinsel",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "büyücülük",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "bütçe",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "uğramak",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "komite",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "akbaba",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "tanımak",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "geçit töreni",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "sunak",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "alkolik",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "kurye",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "tahliye etmek",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "şoför",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "bir buçuk",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "onun yüzünden",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig machen",
+    "lv": "bulmak",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "Hristiyan",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "slogan",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "İsveç",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "kuşkulu",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "çıldırmak",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "açıklamak",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "üzücü",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "başına gelmek",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "kimyasal",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "çarpmak",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "gevezelik etmek",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "uçurum",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "e-posta",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "seçmelere katılmak",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "cip",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "yakalamak",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "saat",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "kontrolünü kaybetmek",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "mit",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "devasa",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "özdeş",
+    "level": "B2"
   }
 ];
 

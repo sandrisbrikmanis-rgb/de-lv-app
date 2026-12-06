@@ -28756,6 +28756,4448 @@ const B2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "wollen",
+    "lv": "querer",
+    "level": "B2"
+  },
+  {
+    "de": "zur",
+    "lv": "à",
+    "level": "B2"
+  },
+  {
+    "de": "Suche",
+    "de_article": "die",
+    "de_plural": "die Suchen",
+    "lv": "procura",
+    "level": "B2"
+  },
+  {
+    "de": "beim",
+    "lv": "no",
+    "level": "B2"
+  },
+  {
+    "de": "zehn",
+    "lv": "dez",
+    "level": "B2"
+  },
+  {
+    "de": "wovon",
+    "lv": "de quê",
+    "level": "B2"
+  },
+  {
+    "de": "wozu",
+    "lv": "para quê",
+    "level": "B2"
+  },
+  {
+    "de": "diesmal",
+    "lv": "desta vez",
+    "level": "B2"
+  },
+  {
+    "de": "Fang",
+    "de_article": "der",
+    "de_plural": "die Fänge",
+    "lv": "captura",
+    "level": "B2"
+  },
+  {
+    "de": "mies",
+    "lv": "péssimo",
+    "level": "B2"
+  },
+  {
+    "de": "Wolf",
+    "de_article": "der",
+    "de_plural": "die Wölfe",
+    "lv": "lobo",
+    "level": "B2"
+  },
+  {
+    "de": "womit",
+    "lv": "com quê",
+    "level": "B2"
+  },
+  {
+    "de": "Diener",
+    "de_article": "der",
+    "de_plural": "die Diener",
+    "lv": "criado",
+    "level": "B2"
+  },
+  {
+    "de": "Kilo",
+    "de_article": "das",
+    "de_plural": "die Kilos",
+    "lv": "quilo",
+    "level": "B2"
+  },
+  {
+    "de": "hinlegen",
+    "lv": "pousar",
+    "level": "B2"
+  },
+  {
+    "de": "Euro",
+    "de_article": "der",
+    "de_plural": "die Euros",
+    "lv": "euro",
+    "level": "B2"
+  },
+  {
+    "de": "verziehen",
+    "lv": "torcer",
+    "level": "B2"
+  },
+  {
+    "de": "Zaun",
+    "de_article": "der",
+    "de_plural": "die Zäune",
+    "lv": "vedação",
+    "level": "B2"
+  },
+  {
+    "de": "Segel",
+    "de_article": "das",
+    "de_plural": "die Segel",
+    "lv": "vela",
+    "level": "B2"
+  },
+  {
+    "de": "Raub",
+    "de_article": "der",
+    "de_plural": "die Raube",
+    "lv": "roubo",
+    "level": "B2"
+  },
+  {
+    "de": "Info",
+    "de_article": "die",
+    "de_plural": "die Infos",
+    "lv": "informação",
+    "level": "B2"
+  },
+  {
+    "de": "Villa",
+    "de_article": "die",
+    "de_plural": "die Villen",
+    "lv": "vivenda",
+    "level": "B2"
+  },
+  {
+    "de": "Quartier",
+    "de_article": "das",
+    "de_plural": "die Quartiere",
+    "lv": "alojamento",
+    "level": "B2"
+  },
+  {
+    "de": "erstatten",
+    "lv": "reembolsar",
+    "level": "B2"
+  },
+  {
+    "de": "Level",
+    "de_article": "der",
+    "de_plural": "die Levels",
+    "lv": "nível",
+    "level": "B2"
+  },
+  {
+    "de": "Knabe",
+    "de_article": "der",
+    "de_plural": "die Knaben",
+    "lv": "rapaz",
+    "level": "B2"
+  },
+  {
+    "de": "Ehrlichkeit",
+    "de_article": "die",
+    "lv": "honestidade",
+    "level": "B2"
+  },
+  {
+    "de": "Perspektive",
+    "de_article": "die",
+    "de_plural": "die Perspektiven",
+    "lv": "perspetiva",
+    "level": "B2"
+  },
+  {
+    "de": "Vetter",
+    "de_article": "der",
+    "de_plural": "die Vettern",
+    "lv": "primo",
+    "level": "B2"
+  },
+  {
+    "de": "Trompete",
+    "de_article": "die",
+    "de_plural": "die Trompeten",
+    "lv": "trompete",
+    "level": "B2"
+  },
+  {
+    "de": "schwindlig",
+    "lv": "tonto",
+    "level": "B2"
+  },
+  {
+    "de": "abwischen",
+    "lv": "limpar",
+    "level": "B2"
+  },
+  {
+    "de": "Knecht",
+    "de_article": "der",
+    "de_plural": "die Knechte",
+    "lv": "criado de lavoura",
+    "level": "B2"
+  },
+  {
+    "de": "Reiz",
+    "de_article": "der",
+    "de_plural": "die Reize",
+    "lv": "encanto",
+    "level": "B2"
+  },
+  {
+    "de": "Pasta",
+    "de_article": "die",
+    "de_plural": "die Pastas",
+    "lv": "massa",
+    "level": "B2"
+  },
+  {
+    "de": "Magd",
+    "de_article": "die",
+    "de_plural": "die Mägde",
+    "lv": "criada",
+    "level": "B2"
+  },
+  {
+    "de": "woraus",
+    "lv": "de quê",
+    "level": "B2"
+  },
+  {
+    "de": "auffangen",
+    "lv": "apanhar",
+    "level": "B2"
+  },
+  {
+    "de": "Berliner",
+    "de_article": "der",
+    "de_plural": "die Berliner",
+    "lv": "berlinense",
+    "level": "B2"
+  },
+  {
+    "de": "Kommode",
+    "de_article": "die",
+    "de_plural": "die Kommoden",
+    "lv": "cómoda",
+    "level": "B2"
+  },
+  {
+    "de": "beschneiden",
+    "lv": "podar",
+    "level": "B2"
+  },
+  {
+    "de": "Pudel",
+    "de_article": "der",
+    "de_plural": "die Pudel",
+    "lv": "caniche",
+    "level": "B2"
+  },
+  {
+    "de": "runter",
+    "lv": "para baixo",
+    "level": "B2"
+  },
+  {
+    "de": "dran",
+    "lv": "nisso; ser a vez",
+    "level": "B2"
+  },
+  {
+    "de": "verloren",
+    "lv": "perdido",
+    "level": "B2"
+  },
+  {
+    "de": "Teufel",
+    "de_article": "der",
+    "de_plural": "die Teufel",
+    "lv": "diabo",
+    "level": "B2"
+  },
+  {
+    "de": "Mama",
+    "de_article": "die",
+    "de_plural": "die Mamas",
+    "lv": "mamã",
+    "level": "B2"
+  },
+  {
+    "de": "drauf",
+    "lv": "em cima",
+    "level": "B2"
+  },
+  {
+    "de": "Papa",
+    "de_article": "der",
+    "de_plural": "die Papas",
+    "lv": "papá",
+    "level": "B2"
+  },
+  {
+    "de": "Dollar",
+    "de_article": "der",
+    "de_plural": "die Dollars",
+    "lv": "dólar",
+    "level": "B2"
+  },
+  {
+    "de": "umbringen",
+    "lv": "matar",
+    "level": "B2"
+  },
+  {
+    "de": "Kumpel",
+    "de_article": "der",
+    "de_plural": "die Kumpel",
+    "lv": "amigo",
+    "level": "B2"
+  },
+  {
+    "de": "herausfinden",
+    "lv": "descobrir",
+    "level": "B2"
+  },
+  {
+    "de": "nochmal",
+    "lv": "outra vez",
+    "level": "B2"
+  },
+  {
+    "de": "Zeug",
+    "de_article": "das",
+    "de_plural": "die Zeuge",
+    "lv": "coisas",
+    "level": "B2"
+  },
+  {
+    "de": "General",
+    "de_article": "der",
+    "de_plural": "die Generale",
+    "lv": "general",
+    "level": "B2"
+  },
+  {
+    "de": "Boss",
+    "de_article": "der",
+    "de_plural": "die Bosse",
+    "lv": "chefe",
+    "level": "B2"
+  },
+  {
+    "de": "schnappen",
+    "lv": "apanhar",
+    "level": "B2"
+  },
+  {
+    "de": "antun",
+    "lv": "fazer",
+    "level": "B2"
+  },
+  {
+    "de": "ermorden",
+    "lv": "assassinar",
+    "level": "B2"
+  },
+  {
+    "de": "irgendetwas",
+    "lv": "qualquer coisa",
+    "level": "B2"
+  },
+  {
+    "de": "offensichtlich",
+    "lv": "obviamente",
+    "level": "B2"
+  },
+  {
+    "de": "entfernt",
+    "lv": "distante",
+    "level": "B2"
+  },
+  {
+    "de": "hinterlassen",
+    "lv": "deixar",
+    "level": "B2"
+  },
+  {
+    "de": "Drink",
+    "de_article": "der",
+    "de_plural": "die Drinks",
+    "lv": "bebida",
+    "level": "B2"
+  },
+  {
+    "de": "Schicksal",
+    "de_article": "das",
+    "de_plural": "die Schicksale",
+    "lv": "destino",
+    "level": "B2"
+  },
+  {
+    "de": "auftauchen",
+    "lv": "aparecer",
+    "level": "B2"
+  },
+  {
+    "de": "klauen",
+    "lv": "roubar",
+    "level": "B2"
+  },
+  {
+    "de": "vergeben",
+    "lv": "perdoar",
+    "level": "B2"
+  },
+  {
+    "de": "abhauen",
+    "lv": "pirar-se",
+    "level": "B2"
+  },
+  {
+    "de": "besorgt",
+    "lv": "preocupado",
+    "level": "B2"
+  },
+  {
+    "de": "soweit",
+    "lv": "na medida em que",
+    "level": "B2"
+  },
+  {
+    "de": "Monster",
+    "de_article": "das",
+    "de_plural": "die Monster",
+    "lv": "monstro",
+    "level": "B2"
+  },
+  {
+    "de": "entspannen",
+    "lv": "relaxar",
+    "level": "B2"
+  },
+  {
+    "de": "Mission",
+    "de_article": "die",
+    "de_plural": "die Missionen",
+    "lv": "missão",
+    "level": "B2"
+  },
+  {
+    "de": "Deal",
+    "de_article": "der",
+    "de_plural": "die Deals",
+    "lv": "negócio",
+    "level": "B2"
+  },
+  {
+    "de": "worauf",
+    "lv": "em quê",
+    "level": "B2"
+  },
+  {
+    "de": "reinkommen",
+    "lv": "entrar",
+    "level": "B2"
+  },
+  {
+    "de": "hingehen",
+    "lv": "ir lá",
+    "level": "B2"
+  },
+  {
+    "de": "rauskommen",
+    "lv": "sair",
+    "level": "B2"
+  },
+  {
+    "de": "entschieden",
+    "lv": "decidido",
+    "level": "B2"
+  },
+  {
+    "de": "Stopp",
+    "de_article": "der",
+    "de_plural": "die Stopps",
+    "lv": "paragem",
+    "level": "B2"
+  },
+  {
+    "de": "Prinz",
+    "de_article": "der",
+    "de_plural": "die Prinzen",
+    "lv": "príncipe",
+    "level": "B2"
+  },
+  {
+    "de": "Prinzessin",
+    "de_article": "die",
+    "de_plural": "die Prinzessinnen",
+    "lv": "princesa",
+    "level": "B2"
+  },
+  {
+    "de": "Scherz",
+    "de_article": "der",
+    "de_plural": "die Scherze",
+    "lv": "brincadeira",
+    "level": "B2"
+  },
+  {
+    "de": "wundervoll",
+    "lv": "maravilhoso",
+    "level": "B2"
+  },
+  {
+    "de": "Tausend",
+    "de_article": "das",
+    "de_plural": "die Tausende",
+    "lv": "milhar",
+    "level": "B2"
+  },
+  {
+    "de": "amerikanisch",
+    "lv": "americano",
+    "level": "B2"
+  },
+  {
+    "de": "englisch",
+    "lv": "inglês",
+    "level": "B2"
+  },
+  {
+    "de": "Engel",
+    "de_article": "der",
+    "de_plural": "die Engel",
+    "lv": "anjo",
+    "level": "B2"
+  },
+  {
+    "de": "Schwert",
+    "de_article": "das",
+    "de_plural": "die Schwerter",
+    "lv": "espada",
+    "level": "B2"
+  },
+  {
+    "de": "Wahnsinn",
+    "de_article": "der",
+    "lv": "loucura",
+    "level": "B2"
+  },
+  {
+    "de": "verflucht",
+    "lv": "maldito",
+    "level": "B2"
+  },
+  {
+    "de": "nee",
+    "lv": "não",
+    "level": "B2"
+  },
+  {
+    "de": "Hintern",
+    "de_article": "der",
+    "de_plural": "die Hintern",
+    "lv": "traseiro",
+    "level": "B2"
+  },
+  {
+    "de": "Knast",
+    "de_article": "der",
+    "de_plural": "die Knäste",
+    "lv": "choldra",
+    "level": "B2"
+  },
+  {
+    "de": "Amerikaner",
+    "de_article": "der",
+    "de_plural": "die Amerikaner",
+    "lv": "americano",
+    "level": "B2"
+  },
+  {
+    "de": "Meile",
+    "de_article": "die",
+    "de_plural": "die Meilen",
+    "lv": "milha",
+    "level": "B2"
+  },
+  {
+    "de": "absehen",
+    "lv": "prever",
+    "level": "B2"
+  },
+  {
+    "de": "weitermachen",
+    "lv": "continuar",
+    "level": "B2"
+  },
+  {
+    "de": "loswerden",
+    "lv": "livrar-se de",
+    "level": "B2"
+  },
+  {
+    "de": "Zelle",
+    "de_article": "die",
+    "de_plural": "die Zellen",
+    "lv": "cela",
+    "level": "B2"
+  },
+  {
+    "de": "irgendjemand",
+    "lv": "alguém",
+    "level": "B2"
+  },
+  {
+    "de": "woran",
+    "lv": "em quê",
+    "level": "B2"
+  },
+  {
+    "de": "wund",
+    "lv": "ferido",
+    "level": "B2"
+  },
+  {
+    "de": "durchsuchen",
+    "lv": "revistar",
+    "level": "B2"
+  },
+  {
+    "de": "woanders",
+    "lv": "noutro lado",
+    "level": "B2"
+  },
+  {
+    "de": "russisch",
+    "lv": "russo",
+    "level": "B2"
+  },
+  {
+    "de": "Pfund",
+    "de_article": "das",
+    "de_plural": "die Pfunde",
+    "lv": "libra",
+    "level": "B2"
+  },
+  {
+    "de": "heulen",
+    "lv": "chorar",
+    "level": "B2"
+  },
+  {
+    "de": "weggehen",
+    "lv": "ir-se embora",
+    "level": "B2"
+  },
+  {
+    "de": "weglaufen",
+    "lv": "fugir",
+    "level": "B2"
+  },
+  {
+    "de": "Riese",
+    "de_article": "der",
+    "de_plural": "die Riesen",
+    "lv": "gigante",
+    "level": "B2"
+  },
+  {
+    "de": "aufbauen",
+    "lv": "construir",
+    "level": "B2"
+  },
+  {
+    "de": "Jude",
+    "de_article": "der",
+    "de_plural": "die Juden",
+    "lv": "judeu",
+    "level": "B2"
+  },
+  {
+    "de": "dreckig",
+    "lv": "sujo",
+    "level": "B2"
+  },
+  {
+    "de": "anfassen",
+    "lv": "tocar",
+    "level": "B2"
+  },
+  {
+    "de": "rausholen",
+    "lv": "tirar",
+    "level": "B2"
+  },
+  {
+    "de": "weiterhin",
+    "lv": "ainda",
+    "level": "B2"
+  },
+  {
+    "de": "Story",
+    "de_article": "die",
+    "de_plural": "die Storys",
+    "lv": "história",
+    "level": "B2"
+  },
+  {
+    "de": "Priester",
+    "de_article": "der",
+    "de_plural": "die Priester",
+    "lv": "padre",
+    "level": "B2"
+  },
+  {
+    "de": "immerhin",
+    "lv": "afinal",
+    "level": "B2"
+  },
+  {
+    "de": "medizinisch",
+    "lv": "médico",
+    "level": "B2"
+  },
+  {
+    "de": "definitiv",
+    "lv": "definitivamente",
+    "level": "B2"
+  },
+  {
+    "de": "Universum",
+    "de_article": "das",
+    "de_plural": "die Universen",
+    "lv": "universo",
+    "level": "B2"
+  },
+  {
+    "de": "Crew",
+    "de_article": "die",
+    "de_plural": "die Crews",
+    "lv": "tripulação",
+    "level": "B2"
+  },
+  {
+    "de": "betreten",
+    "lv": "entrar em",
+    "level": "B2"
+  },
+  {
+    "de": "wegnehmen",
+    "lv": "tirar",
+    "level": "B2"
+  },
+  {
+    "de": "Herrgott",
+    "de_article": "der",
+    "lv": "Senhor Deus",
+    "level": "B2"
+  },
+  {
+    "de": "segnen",
+    "lv": "abençoar",
+    "level": "B2"
+  },
+  {
+    "de": "ausreden",
+    "lv": "acabar de falar",
+    "level": "B2"
+  },
+  {
+    "de": "erschaffen",
+    "lv": "criar",
+    "level": "B2"
+  },
+  {
+    "de": "Feigling",
+    "de_article": "der",
+    "de_plural": "die Feiglinge",
+    "lv": "cobarde",
+    "level": "B2"
+  },
+  {
+    "de": "sexuell",
+    "lv": "sexual",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeikommen",
+    "lv": "passar por",
+    "level": "B2"
+  },
+  {
+    "de": "aktivieren",
+    "lv": "ativar",
+    "level": "B2"
+  },
+  {
+    "de": "aufwachsen",
+    "lv": "crescer",
+    "level": "B2"
+  },
+  {
+    "de": "erstaunlich",
+    "lv": "espantoso",
+    "level": "B2"
+  },
+  {
+    "de": "Cent",
+    "de_article": "der",
+    "de_plural": "die Cents",
+    "lv": "cêntimo",
+    "level": "B2"
+  },
+  {
+    "de": "chinesisch",
+    "lv": "chinês",
+    "level": "B2"
+  },
+  {
+    "de": "Ross",
+    "de_article": "das",
+    "de_plural": "die Rosse",
+    "lv": "corcel",
+    "level": "B2"
+  },
+  {
+    "de": "anstatt",
+    "lv": "em vez de",
+    "level": "B2"
+  },
+  {
+    "de": "weitergehen",
+    "lv": "continuar",
+    "level": "B2"
+  },
+  {
+    "de": "verfluchen",
+    "lv": "amaldiçoar",
+    "level": "B2"
+  },
+  {
+    "de": "Geisel",
+    "de_article": "die",
+    "de_plural": "die Geiseln",
+    "lv": "refém",
+    "level": "B2"
+  },
+  {
+    "de": "reinlegen",
+    "lv": "enganar",
+    "level": "B2"
+  },
+  {
+    "de": "Krieger",
+    "de_article": "der",
+    "de_plural": "die Krieger",
+    "lv": "guerreiro",
+    "level": "B2"
+  },
+  {
+    "de": "Kaiser",
+    "de_article": "der",
+    "de_plural": "die Kaiser",
+    "lv": "imperador",
+    "level": "B2"
+  },
+  {
+    "de": "dahinter",
+    "lv": "atrás",
+    "level": "B2"
+  },
+  {
+    "de": "spanisch",
+    "lv": "espanhol",
+    "level": "B2"
+  },
+  {
+    "de": "bestens",
+    "lv": "da melhor maneira",
+    "level": "B2"
+  },
+  {
+    "de": "wonach",
+    "lv": "pelo quê",
+    "level": "B2"
+  },
+  {
+    "de": "nachsehen",
+    "lv": "verificar",
+    "level": "B2"
+  },
+  {
+    "de": "bewaffnen",
+    "lv": "armar",
+    "level": "B2"
+  },
+  {
+    "de": "Inspektor",
+    "de_article": "der",
+    "de_plural": "die Inspektoren",
+    "lv": "inspetor",
+    "level": "B2"
+  },
+  {
+    "de": "wiederkommen",
+    "lv": "voltar",
+    "level": "B2"
+  },
+  {
+    "de": "festnehmen",
+    "lv": "prender",
+    "level": "B2"
+  },
+  {
+    "de": "Wut",
+    "de_article": "die",
+    "lv": "raiva",
+    "level": "B2"
+  },
+  {
+    "de": "Kommandant",
+    "de_article": "der",
+    "de_plural": "die Kommandanten",
+    "lv": "comandante",
+    "level": "B2"
+  },
+  {
+    "de": "hiermit",
+    "lv": "por este meio",
+    "level": "B2"
+  },
+  {
+    "de": "reingehen",
+    "lv": "entrar",
+    "level": "B2"
+  },
+  {
+    "de": "Experiment",
+    "de_article": "das",
+    "de_plural": "die Experimente",
+    "lv": "experiência",
+    "level": "B2"
+  },
+  {
+    "de": "verschaffen",
+    "lv": "arranjar",
+    "level": "B2"
+  },
+  {
+    "de": "Fluch",
+    "de_article": "der",
+    "de_plural": "die Flüche",
+    "lv": "maldição",
+    "level": "B2"
+  },
+  {
+    "de": "dramatisch",
+    "lv": "dramático",
+    "level": "B2"
+  },
+  {
+    "de": "Besitz",
+    "de_article": "der",
+    "de_plural": "die Besitze",
+    "lv": "posse",
+    "level": "B2"
+  },
+  {
+    "de": "Spion",
+    "de_article": "der",
+    "de_plural": "die Spione",
+    "lv": "espião",
+    "level": "B2"
+  },
+  {
+    "de": "Zauber",
+    "de_article": "der",
+    "de_plural": "die Zauber",
+    "lv": "magia",
+    "level": "B2"
+  },
+  {
+    "de": "Ewigkeit",
+    "de_article": "die",
+    "de_plural": "die Ewigkeiten",
+    "lv": "eternidade",
+    "level": "B2"
+  },
+  {
+    "de": "vorgehen",
+    "lv": "proceder",
+    "level": "B2"
+  },
+  {
+    "de": "flehen",
+    "lv": "implorar",
+    "level": "B2"
+  },
+  {
+    "de": "Graf",
+    "de_article": "der",
+    "de_plural": "die Grafen",
+    "lv": "conde",
+    "level": "B2"
+  },
+  {
+    "de": "Klo",
+    "de_article": "das",
+    "de_plural": "die Klos",
+    "lv": "casa de banho",
+    "level": "B2"
+  },
+  {
+    "de": "ruinieren",
+    "lv": "arruinar",
+    "level": "B2"
+  },
+  {
+    "de": "Senator",
+    "de_article": "der",
+    "de_plural": "die Senatoren",
+    "lv": "senador",
+    "level": "B2"
+  },
+  {
+    "de": "zu Recht",
+    "lv": "com razão",
+    "level": "B2"
+  },
+  {
+    "de": "kontaktieren",
+    "lv": "contactar",
+    "level": "B2"
+  },
+  {
+    "de": "Bursche",
+    "de_article": "der",
+    "de_plural": "die Burschen",
+    "lv": "rapaz",
+    "level": "B2"
+  },
+  {
+    "de": "piepen",
+    "lv": "apitar",
+    "level": "B2"
+  },
+  {
+    "de": "Terrorist",
+    "de_article": "der",
+    "de_plural": "die Terroristen",
+    "lv": "terrorista",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckend",
+    "lv": "impressionante",
+    "level": "B2"
+  },
+  {
+    "de": "zerbrechen",
+    "lv": "partir-se",
+    "level": "B2"
+  },
+  {
+    "de": "heutzutage",
+    "lv": "hoje em dia",
+    "level": "B2"
+  },
+  {
+    "de": "Gouverneur",
+    "de_article": "der",
+    "de_plural": "die Gouverneure",
+    "lv": "governador",
+    "level": "B2"
+  },
+  {
+    "de": "Rakete",
+    "de_article": "die",
+    "de_plural": "die Raketen",
+    "lv": "foguetão",
+    "level": "B2"
+  },
+  {
+    "de": "unterliegen",
+    "lv": "perder",
+    "level": "B2"
+  },
+  {
+    "de": "ahnen",
+    "lv": "pressentir",
+    "level": "B2"
+  },
+  {
+    "de": "beeindruckt",
+    "lv": "impressionado",
+    "level": "B2"
+  },
+  {
+    "de": "aufgrund",
+    "lv": "devido a",
+    "level": "B2"
+  },
+  {
+    "de": "Vision",
+    "de_article": "die",
+    "de_plural": "die Visionen",
+    "lv": "visão",
+    "level": "B2"
+  },
+  {
+    "de": "stattdessen",
+    "lv": "em vez disso",
+    "level": "B2"
+  },
+  {
+    "de": "Ritter",
+    "de_article": "der",
+    "de_plural": "die Ritter",
+    "lv": "cavaleiro",
+    "level": "B2"
+  },
+  {
+    "de": "losgehen",
+    "lv": "começar",
+    "level": "B2"
+  },
+  {
+    "de": "Albtraum",
+    "de_article": "der",
+    "de_plural": "die Albträume",
+    "lv": "pesadelo",
+    "level": "B2"
+  },
+  {
+    "de": "Kreatur",
+    "de_article": "die",
+    "de_plural": "die Kreaturen",
+    "lv": "criatura",
+    "level": "B2"
+  },
+  {
+    "de": "Klient",
+    "de_article": "der",
+    "de_plural": "die Klienten",
+    "lv": "cliente",
+    "level": "B2"
+  },
+  {
+    "de": "Tiger",
+    "de_article": "der",
+    "de_plural": "die Tiger",
+    "lv": "tigre",
+    "level": "B2"
+  },
+  {
+    "de": "albern",
+    "lv": "tolo",
+    "level": "B2"
+  },
+  {
+    "de": "sicherlich",
+    "lv": "certamente",
+    "level": "B2"
+  },
+  {
+    "de": "umlegen",
+    "lv": "mudar de lugar",
+    "level": "B2"
+  },
+  {
+    "de": "Franzose",
+    "de_article": "der",
+    "de_plural": "die Franzosen",
+    "lv": "francês",
+    "level": "B2"
+  },
+  {
+    "de": "Lektion",
+    "de_article": "die",
+    "de_plural": "die Lektionen",
+    "lv": "lição",
+    "level": "B2"
+  },
+  {
+    "de": "Diamant",
+    "de_article": "der",
+    "de_plural": "die Diamanten",
+    "lv": "diamante",
+    "level": "B2"
+  },
+  {
+    "de": "magisch",
+    "lv": "mágico",
+    "level": "B2"
+  },
+  {
+    "de": "hierbleiben",
+    "lv": "ficar aqui",
+    "level": "B2"
+  },
+  {
+    "de": "irgendwer",
+    "lv": "alguém",
+    "level": "B2"
+  },
+  {
+    "de": "Applaus",
+    "de_article": "der",
+    "de_plural": "die Applause",
+    "lv": "aplauso",
+    "level": "B2"
+  },
+  {
+    "de": "vereinen",
+    "lv": "unir",
+    "level": "B2"
+  },
+  {
+    "de": "Motiv",
+    "de_article": "das",
+    "de_plural": "die Motive",
+    "lv": "motivo",
+    "level": "B2"
+  },
+  {
+    "de": "pinkeln",
+    "lv": "fazer xixi",
+    "level": "B2"
+  },
+  {
+    "de": "rausgehen",
+    "lv": "sair",
+    "level": "B2"
+  },
+  {
+    "de": "wehren",
+    "lv": "defender-se",
+    "level": "B2"
+  },
+  {
+    "de": "Legende",
+    "de_article": "die",
+    "de_plural": "die Legenden",
+    "lv": "lenda",
+    "level": "B2"
+  },
+  {
+    "de": "winzig",
+    "lv": "minúsculo",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachsinn",
+    "de_article": "der",
+    "lv": "disparate",
+    "level": "B2"
+  },
+  {
+    "de": "italienisch",
+    "lv": "italiano",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenarbeiten",
+    "lv": "colaborar",
+    "level": "B2"
+  },
+  {
+    "de": "Sicht",
+    "de_article": "die",
+    "de_plural": "die Sichten",
+    "lv": "visibilidade",
+    "level": "B2"
+  },
+  {
+    "de": "erneut",
+    "lv": "novamente",
+    "level": "B2"
+  },
+  {
+    "de": "Wirklichkeit",
+    "de_article": "die",
+    "de_plural": "die Wirklichkeiten",
+    "lv": "realidade",
+    "level": "B2"
+  },
+  {
+    "de": "Junior",
+    "de_article": "der",
+    "de_plural": "die Junioren",
+    "lv": "júnior",
+    "level": "B2"
+  },
+  {
+    "de": "irgend",
+    "lv": "algum",
+    "level": "B2"
+  },
+  {
+    "de": "Bestie",
+    "de_article": "die",
+    "de_plural": "die Bestien",
+    "lv": "besta",
+    "level": "B2"
+  },
+  {
+    "de": "Knall",
+    "de_article": "der",
+    "de_plural": "die Knalle",
+    "lv": "estrondo",
+    "level": "B2"
+  },
+  {
+    "de": "Korrektur",
+    "de_article": "die",
+    "de_plural": "die Korrekturen",
+    "lv": "correção",
+    "level": "B2"
+  },
+  {
+    "de": "britisch",
+    "lv": "britânico",
+    "level": "B2"
+  },
+  {
+    "de": "Meeting",
+    "de_article": "das",
+    "de_plural": "die Meetings",
+    "lv": "reunião",
+    "level": "B2"
+  },
+  {
+    "de": "technisch",
+    "lv": "técnico",
+    "level": "B2"
+  },
+  {
+    "de": "engagieren",
+    "lv": "contratar",
+    "level": "B2"
+  },
+  {
+    "de": "abschneiden",
+    "lv": "cortar",
+    "level": "B2"
+  },
+  {
+    "de": "ausrechnen",
+    "lv": "calcular",
+    "level": "B2"
+  },
+  {
+    "de": "ungern",
+    "lv": "de má vontade",
+    "level": "B2"
+  },
+  {
+    "de": "japanisch",
+    "lv": "japonês",
+    "level": "B2"
+  },
+  {
+    "de": "unsichtbar",
+    "lv": "invisível",
+    "level": "B2"
+  },
+  {
+    "de": "auflegen",
+    "lv": "desligar",
+    "level": "B2"
+  },
+  {
+    "de": "Roboter",
+    "de_article": "der",
+    "de_plural": "die Roboter",
+    "lv": "robô",
+    "level": "B2"
+  },
+  {
+    "de": "hinsetzen",
+    "lv": "sentar-se",
+    "level": "B2"
+  },
+  {
+    "de": "verstorben",
+    "lv": "falecido",
+    "level": "B2"
+  },
+  {
+    "de": "ausdenken",
+    "lv": "inventar",
+    "level": "B2"
+  },
+  {
+    "de": "Chinese",
+    "de_article": "der",
+    "de_plural": "die Chinesen",
+    "lv": "chinês",
+    "level": "B2"
+  },
+  {
+    "de": "aushalten",
+    "lv": "aguentar",
+    "level": "B2"
+  },
+  {
+    "de": "wegwerfen",
+    "lv": "deitar fora",
+    "level": "B2"
+  },
+  {
+    "de": "Clown",
+    "de_article": "der",
+    "de_plural": "die Clowns",
+    "lv": "palhaço",
+    "level": "B2"
+  },
+  {
+    "de": "Pool",
+    "de_article": "der",
+    "de_plural": "die Pools",
+    "lv": "piscina",
+    "level": "B2"
+  },
+  {
+    "de": "weswegen",
+    "lv": "porquê",
+    "level": "B2"
+  },
+  {
+    "de": "krass",
+    "lv": "brutal",
+    "level": "B2"
+  },
+  {
+    "de": "Kommissar",
+    "de_article": "der",
+    "de_plural": "die Kommissare",
+    "lv": "comissário",
+    "level": "B2"
+  },
+  {
+    "de": "Phase",
+    "de_article": "die",
+    "de_plural": "die Phasen",
+    "lv": "fase",
+    "level": "B2"
+  },
+  {
+    "de": "Safe",
+    "de_article": "der",
+    "de_plural": "die Safes",
+    "lv": "cofre",
+    "level": "B2"
+  },
+  {
+    "de": "wovor",
+    "lv": "de quê",
+    "level": "B2"
+  },
+  {
+    "de": "durchziehen",
+    "lv": "levar até ao fim",
+    "level": "B2"
+  },
+  {
+    "de": "verhungern",
+    "lv": "morrer de fome",
+    "level": "B2"
+  },
+  {
+    "de": "vertreiben",
+    "lv": "expulsar",
+    "level": "B2"
+  },
+  {
+    "de": "verwunden",
+    "lv": "ferir",
+    "level": "B2"
+  },
+  {
+    "de": "Teddy",
+    "de_article": "der",
+    "de_plural": "die Teddys",
+    "lv": "ursinho de peluche",
+    "level": "B2"
+  },
+  {
+    "de": "erstmal",
+    "lv": "primeiro",
+    "level": "B2"
+  },
+  {
+    "de": "Munition",
+    "de_article": "die",
+    "de_plural": "die Munitionen",
+    "lv": "munições",
+    "level": "B2"
+  },
+  {
+    "de": "Anzeichen",
+    "de_article": "das",
+    "de_plural": "die Anzeichen",
+    "lv": "sinal",
+    "level": "B2"
+  },
+  {
+    "de": "Kram",
+    "de_article": "der",
+    "lv": "tralha",
+    "level": "B2"
+  },
+  {
+    "de": "keinerlei",
+    "lv": "nenhum",
+    "level": "B2"
+  },
+  {
+    "de": "Alien",
+    "de_article": "der",
+    "de_plural": "die Aliens",
+    "lv": "extraterrestre",
+    "level": "B2"
+  },
+  {
+    "de": "entgehen",
+    "lv": "escapar",
+    "level": "B2"
+  },
+  {
+    "de": "Kompliment",
+    "de_article": "das",
+    "de_plural": "die Komplimente",
+    "lv": "elogio",
+    "level": "B2"
+  },
+  {
+    "de": "Medium",
+    "de_article": "das",
+    "de_plural": "die Medien",
+    "lv": "meio de comunicação",
+    "level": "B2"
+  },
+  {
+    "de": "Tempel",
+    "de_article": "der",
+    "de_plural": "die Tempel",
+    "lv": "templo",
+    "level": "B2"
+  },
+  {
+    "de": "Tagebuch",
+    "de_article": "das",
+    "de_plural": "die Tagebücher",
+    "lv": "diário",
+    "level": "B2"
+  },
+  {
+    "de": "professionell",
+    "lv": "profissional",
+    "level": "B2"
+  },
+  {
+    "de": "fesseln",
+    "lv": "amarrar",
+    "level": "B2"
+  },
+  {
+    "de": "infizieren",
+    "lv": "infetar",
+    "level": "B2"
+  },
+  {
+    "de": "Version",
+    "de_article": "die",
+    "de_plural": "die Versionen",
+    "lv": "versão",
+    "level": "B2"
+  },
+  {
+    "de": "hopp",
+    "lv": "hop",
+    "level": "B2"
+  },
+  {
+    "de": "Baron",
+    "de_article": "der",
+    "de_plural": "die Barone",
+    "lv": "barão",
+    "level": "B2"
+  },
+  {
+    "de": "Option",
+    "de_article": "die",
+    "de_plural": "die Optionen",
+    "lv": "opção",
+    "level": "B2"
+  },
+  {
+    "de": "eklig",
+    "lv": "nojento",
+    "level": "B2"
+  },
+  {
+    "de": "klassisch",
+    "lv": "clássico",
+    "level": "B2"
+  },
+  {
+    "de": "ablaufen",
+    "lv": "decorrer",
+    "level": "B2"
+  },
+  {
+    "de": "Assistent",
+    "de_article": "der",
+    "de_plural": "die Assistenten",
+    "lv": "assistente",
+    "level": "B2"
+  },
+  {
+    "de": "sehnen",
+    "lv": "ansiar",
+    "level": "B2"
+  },
+  {
+    "de": "hilfreich",
+    "lv": "útil",
+    "level": "B2"
+  },
+  {
+    "de": "quietschen",
+    "lv": "chiar",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberer",
+    "de_article": "der",
+    "de_plural": "die Zauberer",
+    "lv": "feiticeiro",
+    "level": "B2"
+  },
+  {
+    "de": "Leutnant",
+    "de_article": "der",
+    "de_plural": "die Leutnants",
+    "lv": "tenente",
+    "level": "B2"
+  },
+  {
+    "de": "logisch",
+    "lv": "lógico",
+    "level": "B2"
+  },
+  {
+    "de": "Cowboy",
+    "de_article": "der",
+    "de_plural": "die Cowboys",
+    "lv": "vaqueiro",
+    "level": "B2"
+  },
+  {
+    "de": "Freak",
+    "de_article": "der",
+    "de_plural": "die Freaks",
+    "lv": "excêntrico",
+    "level": "B2"
+  },
+  {
+    "de": "eigenartig",
+    "lv": "peculiar",
+    "level": "B2"
+  },
+  {
+    "de": "Verlass",
+    "de_article": "der",
+    "lv": "confiança",
+    "level": "B2"
+  },
+  {
+    "de": "Gebiss",
+    "de_article": "das",
+    "de_plural": "die Gebisse",
+    "lv": "dentadura",
+    "level": "B2"
+  },
+  {
+    "de": "ausprobieren",
+    "lv": "experimentar",
+    "level": "B2"
+  },
+  {
+    "de": "Liebhaber",
+    "de_article": "der",
+    "de_plural": "die Liebhaber",
+    "lv": "amante",
+    "level": "B2"
+  },
+  {
+    "de": "Bande",
+    "de_article": "die",
+    "de_plural": "die Banden",
+    "lv": "bando",
+    "level": "B2"
+  },
+  {
+    "de": "Witwe",
+    "de_article": "die",
+    "de_plural": "die Witwen",
+    "lv": "viúva",
+    "level": "B2"
+  },
+  {
+    "de": "Mandant",
+    "de_article": "der",
+    "de_plural": "die Mandanten",
+    "lv": "cliente",
+    "level": "B2"
+  },
+  {
+    "de": "kichern",
+    "lv": "dar risadinhas",
+    "level": "B2"
+  },
+  {
+    "de": "Zwerg",
+    "de_article": "der",
+    "de_plural": "die Zwerge",
+    "lv": "anão",
+    "level": "B2"
+  },
+  {
+    "de": "Admiral",
+    "de_article": "der",
+    "de_plural": "die Admirale",
+    "lv": "almirante",
+    "level": "B2"
+  },
+  {
+    "de": "einzigartig",
+    "lv": "único",
+    "level": "B2"
+  },
+  {
+    "de": "Segen",
+    "de_article": "der",
+    "de_plural": "die Segen",
+    "lv": "bênção",
+    "level": "B2"
+  },
+  {
+    "de": "pervers",
+    "lv": "perverso",
+    "level": "B2"
+  },
+  {
+    "de": "Motel",
+    "de_article": "das",
+    "de_plural": "die Motels",
+    "lv": "motel",
+    "level": "B2"
+  },
+  {
+    "de": "Pirat",
+    "de_article": "der",
+    "de_plural": "die Piraten",
+    "lv": "pirata",
+    "level": "B2"
+  },
+  {
+    "de": "anonym",
+    "lv": "anónimo",
+    "level": "B2"
+  },
+  {
+    "de": "sicherstellen",
+    "lv": "assegurar",
+    "level": "B2"
+  },
+  {
+    "de": "tragisch",
+    "lv": "trágico",
+    "level": "B2"
+  },
+  {
+    "de": "Folter",
+    "de_article": "die",
+    "de_plural": "die Foltern",
+    "lv": "tortura",
+    "level": "B2"
+  },
+  {
+    "de": "Pfeil",
+    "de_article": "der",
+    "de_plural": "die Pfeile",
+    "lv": "flecha",
+    "level": "B2"
+  },
+  {
+    "de": "hinweg",
+    "lv": "por cima",
+    "level": "B2"
+  },
+  {
+    "de": "ausrauben",
+    "lv": "assaltar",
+    "level": "B2"
+  },
+  {
+    "de": "verleihen",
+    "lv": "emprestar",
+    "level": "B2"
+  },
+  {
+    "de": "ausbrechen",
+    "lv": "fugir",
+    "level": "B2"
+  },
+  {
+    "de": "ausnutzen",
+    "lv": "aproveitar-se de",
+    "level": "B2"
+  },
+  {
+    "de": "Abdruck",
+    "de_article": "der",
+    "de_plural": "die Abdrücke",
+    "lv": "impressão",
+    "level": "B2"
+  },
+  {
+    "de": "doof",
+    "lv": "parvo",
+    "level": "B2"
+  },
+  {
+    "de": "aufbringen",
+    "lv": "angariar",
+    "level": "B2"
+  },
+  {
+    "de": "apropos",
+    "lv": "a propósito",
+    "level": "B2"
+  },
+  {
+    "de": "ansonsten",
+    "lv": "de resto",
+    "level": "B2"
+  },
+  {
+    "de": "charmant",
+    "lv": "encantador",
+    "level": "B2"
+  },
+  {
+    "de": "fies",
+    "lv": "malvado",
+    "level": "B2"
+  },
+  {
+    "de": "ausliefern",
+    "lv": "entregar",
+    "level": "B2"
+  },
+  {
+    "de": "zuschlagen",
+    "lv": "bater",
+    "level": "B2"
+  },
+  {
+    "de": "Anblick",
+    "de_article": "der",
+    "de_plural": "die Anblicke",
+    "lv": "visão",
+    "level": "B2"
+  },
+  {
+    "de": "verschonen",
+    "lv": "poupar",
+    "level": "B2"
+  },
+  {
+    "de": "aua",
+    "lv": "ai",
+    "level": "B2"
+  },
+  {
+    "de": "Gewinner",
+    "de_article": "der",
+    "de_plural": "die Gewinner",
+    "lv": "vencedor",
+    "level": "B2"
+  },
+  {
+    "de": "Teenager",
+    "de_article": "der",
+    "de_plural": "die Teenager",
+    "lv": "adolescente",
+    "level": "B2"
+  },
+  {
+    "de": "Coach",
+    "de_article": "der",
+    "de_plural": "die Coaches",
+    "lv": "treinador",
+    "level": "B2"
+  },
+  {
+    "de": "sacht",
+    "lv": "devagar",
+    "level": "B2"
+  },
+  {
+    "de": "Single",
+    "de_article": "der",
+    "de_plural": "die Singles",
+    "lv": "solteiro",
+    "level": "B2"
+  },
+  {
+    "de": "Biest",
+    "de_article": "das",
+    "de_plural": "die Biester",
+    "lv": "besta",
+    "level": "B2"
+  },
+  {
+    "de": "Thron",
+    "de_article": "der",
+    "de_plural": "die Throne",
+    "lv": "trono",
+    "level": "B2"
+  },
+  {
+    "de": "riskant",
+    "lv": "arriscado",
+    "level": "B2"
+  },
+  {
+    "de": "antreten",
+    "lv": "assumir",
+    "level": "B2"
+  },
+  {
+    "de": "Bandit",
+    "de_article": "der",
+    "de_plural": "die Banditen",
+    "lv": "bandido",
+    "level": "B2"
+  },
+  {
+    "de": "Staffel",
+    "de_article": "die",
+    "de_plural": "die Staffeln",
+    "lv": "temporada",
+    "level": "B2"
+  },
+  {
+    "de": "Timing",
+    "de_article": "das",
+    "de_plural": "die Timings",
+    "lv": "timing",
+    "level": "B2"
+  },
+  {
+    "de": "hinkriegen",
+    "lv": "conseguir",
+    "level": "B2"
+  },
+  {
+    "de": "sichergehen",
+    "lv": "certificar-se",
+    "level": "B2"
+  },
+  {
+    "de": "kreischen",
+    "lv": "guinchar",
+    "level": "B2"
+  },
+  {
+    "de": "geheimnisvoll",
+    "lv": "misterioso",
+    "level": "B2"
+  },
+  {
+    "de": "Trank",
+    "de_article": "der",
+    "de_plural": "die Tränke",
+    "lv": "poção",
+    "level": "B2"
+  },
+  {
+    "de": "mitspielen",
+    "lv": "participar",
+    "level": "B2"
+  },
+  {
+    "de": "enorm",
+    "lv": "enorme",
+    "level": "B2"
+  },
+  {
+    "de": "wissenschaftlich",
+    "lv": "científico",
+    "level": "B2"
+  },
+  {
+    "de": "Koma",
+    "de_article": "das",
+    "de_plural": "die Komas",
+    "lv": "coma",
+    "level": "B2"
+  },
+  {
+    "de": "bewusstlos",
+    "lv": "inconsciente",
+    "level": "B2"
+  },
+  {
+    "de": "Hai",
+    "de_article": "der",
+    "de_plural": "die Haie",
+    "lv": "tubarão",
+    "level": "B2"
+  },
+  {
+    "de": "Sirene",
+    "de_article": "die",
+    "de_plural": "die Sirenen",
+    "lv": "sirene",
+    "level": "B2"
+  },
+  {
+    "de": "Kutsche",
+    "de_article": "die",
+    "de_plural": "die Kutschen",
+    "lv": "carruagem",
+    "level": "B2"
+  },
+  {
+    "de": "Wurm",
+    "de_article": "der",
+    "de_plural": "die Würmer",
+    "lv": "verme",
+    "level": "B2"
+  },
+  {
+    "de": "vorfahren",
+    "lv": "parar à frente",
+    "level": "B2"
+  },
+  {
+    "de": "Football",
+    "de_article": "der",
+    "lv": "futebol americano",
+    "level": "B2"
+  },
+  {
+    "de": "beeindrucken",
+    "lv": "impressionar",
+    "level": "B2"
+  },
+  {
+    "de": "anheuern",
+    "lv": "contratar",
+    "level": "B2"
+  },
+  {
+    "de": "Herzinfarkt",
+    "de_article": "der",
+    "de_plural": "die Herzinfarkte",
+    "lv": "enfarte",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilisation",
+    "de_article": "die",
+    "de_plural": "die Zivilisationen",
+    "lv": "civilização",
+    "level": "B2"
+  },
+  {
+    "de": "besagen",
+    "lv": "significar",
+    "level": "B2"
+  },
+  {
+    "de": "letztendlich",
+    "lv": "afinal de contas",
+    "level": "B2"
+  },
+  {
+    "de": "Whisky",
+    "de_article": "der",
+    "de_plural": "die Whiskys",
+    "lv": "uísque",
+    "level": "B2"
+  },
+  {
+    "de": "Spinner",
+    "de_article": "der",
+    "de_plural": "die Spinner",
+    "lv": "maluco",
+    "level": "B2"
+  },
+  {
+    "de": "Shuttle",
+    "de_article": "der",
+    "de_plural": "die Shuttles",
+    "lv": "vaivém",
+    "level": "B2"
+  },
+  {
+    "de": "Herzog",
+    "de_article": "der",
+    "de_plural": "die Herzöge",
+    "lv": "duque",
+    "level": "B2"
+  },
+  {
+    "de": "Zugriff",
+    "de_article": "der",
+    "de_plural": "die Zugriffe",
+    "lv": "acesso",
+    "level": "B2"
+  },
+  {
+    "de": "krachen",
+    "lv": "estalar",
+    "level": "B2"
+  },
+  {
+    "de": "hinfahren",
+    "lv": "ir lá",
+    "level": "B2"
+  },
+  {
+    "de": "fernhalten",
+    "lv": "manter afastado",
+    "level": "B2"
+  },
+  {
+    "de": "inspirieren",
+    "lv": "inspirar",
+    "level": "B2"
+  },
+  {
+    "de": "moralisch",
+    "lv": "moral",
+    "level": "B2"
+  },
+  {
+    "de": "Psychiater",
+    "de_article": "der",
+    "de_plural": "die Psychiater",
+    "lv": "psiquiatra",
+    "level": "B2"
+  },
+  {
+    "de": "adoptieren",
+    "lv": "adotar",
+    "level": "B2"
+  },
+  {
+    "de": "Kardinal",
+    "de_article": "der",
+    "de_plural": "die Kardinäle",
+    "lv": "cardeal",
+    "level": "B2"
+  },
+  {
+    "de": "Informant",
+    "de_article": "der",
+    "de_plural": "die Informanten",
+    "lv": "informador",
+    "level": "B2"
+  },
+  {
+    "de": "Tattoo",
+    "de_article": "der",
+    "de_plural": "die Tattoos",
+    "lv": "tatuagem",
+    "level": "B2"
+  },
+  {
+    "de": "vielmals",
+    "lv": "muito",
+    "level": "B2"
+  },
+  {
+    "de": "Dschungel",
+    "de_article": "der",
+    "de_plural": "die Dschungel",
+    "lv": "selva",
+    "level": "B2"
+  },
+  {
+    "de": "Strategie",
+    "de_article": "die",
+    "de_plural": "die Strategien",
+    "lv": "estratégia",
+    "level": "B2"
+  },
+  {
+    "de": "untergehen",
+    "lv": "afundar",
+    "level": "B2"
+  },
+  {
+    "de": "Rebell",
+    "de_article": "der",
+    "de_plural": "die Rebellen",
+    "lv": "rebelde",
+    "level": "B2"
+  },
+  {
+    "de": "nirgendwohin",
+    "lv": "a lado nenhum",
+    "level": "B2"
+  },
+  {
+    "de": "besoffen",
+    "lv": "bêbado",
+    "level": "B2"
+  },
+  {
+    "de": "beichten",
+    "lv": "confessar",
+    "level": "B2"
+  },
+  {
+    "de": "bedrohlich",
+    "lv": "ameaçador",
+    "level": "B2"
+  },
+  {
+    "de": "hurra",
+    "lv": "viva",
+    "level": "B2"
+  },
+  {
+    "de": "widerstehen",
+    "lv": "resistir",
+    "level": "B2"
+  },
+  {
+    "de": "Schwachkopf",
+    "de_article": "der",
+    "de_plural": "die Schwachköpfe",
+    "lv": "imbecil",
+    "level": "B2"
+  },
+  {
+    "de": "rauskriegen",
+    "lv": "descobrir",
+    "level": "B2"
+  },
+  {
+    "de": "Unschuld",
+    "de_article": "die",
+    "lv": "inocência",
+    "level": "B2"
+  },
+  {
+    "de": "Sensor",
+    "de_article": "der",
+    "de_plural": "die Sensoren",
+    "lv": "sensor",
+    "level": "B2"
+  },
+  {
+    "de": "Nachbarschaft",
+    "de_article": "die",
+    "de_plural": "die Nachbarschaften",
+    "lv": "vizinhança",
+    "level": "B2"
+  },
+  {
+    "de": "bewirken",
+    "lv": "provocar",
+    "level": "B2"
+  },
+  {
+    "de": "flirten",
+    "lv": "namoriscar",
+    "level": "B2"
+  },
+  {
+    "de": "ausleihen",
+    "lv": "pedir emprestado",
+    "level": "B2"
+  },
+  {
+    "de": "Zivilist",
+    "de_article": "der",
+    "de_plural": "die Zivilisten",
+    "lv": "civil",
+    "level": "B2"
+  },
+  {
+    "de": "Zwang",
+    "de_article": "der",
+    "de_plural": "die Zwänge",
+    "lv": "coação",
+    "level": "B2"
+  },
+  {
+    "de": "wegkommen",
+    "lv": "sair",
+    "level": "B2"
+  },
+  {
+    "de": "Master",
+    "de_article": "der",
+    "de_plural": "die Master",
+    "lv": "mestrado",
+    "level": "B2"
+  },
+  {
+    "de": "Premierminister",
+    "de_article": "der",
+    "de_plural": "die Premierminister",
+    "lv": "primeiro-ministro",
+    "level": "B2"
+  },
+  {
+    "de": "Episode",
+    "de_article": "die",
+    "de_plural": "die Episoden",
+    "lv": "episódio",
+    "level": "B2"
+  },
+  {
+    "de": "Set",
+    "de_article": "das",
+    "de_plural": "die Sets",
+    "lv": "conjunto",
+    "level": "B2"
+  },
+  {
+    "de": "betteln",
+    "lv": "mendigar",
+    "level": "B2"
+  },
+  {
+    "de": "einmalig",
+    "lv": "único",
+    "level": "B2"
+  },
+  {
+    "de": "Abreise",
+    "de_article": "die",
+    "de_plural": "die Abreisen",
+    "lv": "partida",
+    "level": "B2"
+  },
+  {
+    "de": "Japaner",
+    "de_article": "der",
+    "de_plural": "die Japaner",
+    "lv": "japonês",
+    "level": "B2"
+  },
+  {
+    "de": "Galaxie",
+    "de_article": "die",
+    "de_plural": "die Galaxien",
+    "lv": "galáxia",
+    "level": "B2"
+  },
+  {
+    "de": "Aufstand",
+    "de_article": "der",
+    "de_plural": "die Aufstände",
+    "lv": "revolta",
+    "level": "B2"
+  },
+  {
+    "de": "Melodie",
+    "de_article": "die",
+    "de_plural": "die Melodien",
+    "lv": "melodia",
+    "level": "B2"
+  },
+  {
+    "de": "Argument",
+    "de_article": "das",
+    "de_plural": "die Argumente",
+    "lv": "argumento",
+    "level": "B2"
+  },
+  {
+    "de": "naiv",
+    "lv": "ingénuo",
+    "level": "B2"
+  },
+  {
+    "de": "kooperieren",
+    "lv": "cooperar",
+    "level": "B2"
+  },
+  {
+    "de": "erstellen",
+    "lv": "criar",
+    "level": "B2"
+  },
+  {
+    "de": "Flieger",
+    "de_article": "der",
+    "de_plural": "die Flieger",
+    "lv": "avião",
+    "level": "B2"
+  },
+  {
+    "de": "Schublade",
+    "de_article": "die",
+    "de_plural": "die Schubladen",
+    "lv": "gaveta",
+    "level": "B2"
+  },
+  {
+    "de": "registrieren",
+    "lv": "registar",
+    "level": "B2"
+  },
+  {
+    "de": "reinziehen",
+    "lv": "puxar para dentro",
+    "level": "B2"
+  },
+  {
+    "de": "aufbewahren",
+    "lv": "guardar",
+    "level": "B2"
+  },
+  {
+    "de": "Zigarre",
+    "de_article": "die",
+    "de_plural": "die Zigarren",
+    "lv": "charuto",
+    "level": "B2"
+  },
+  {
+    "de": "Baseball",
+    "de_article": "der",
+    "lv": "basebol",
+    "level": "B2"
+  },
+  {
+    "de": "zufolge",
+    "lv": "segundo",
+    "level": "B2"
+  },
+  {
+    "de": "pur",
+    "lv": "puro",
+    "level": "B2"
+  },
+  {
+    "de": "wobei",
+    "lv": "sendo que",
+    "level": "B2"
+  },
+  {
+    "de": "Zeremonie",
+    "de_article": "die",
+    "de_plural": "die Zeremonien",
+    "lv": "cerimónia",
+    "level": "B2"
+  },
+  {
+    "de": "Emotion",
+    "de_article": "die",
+    "de_plural": "die Emotionen",
+    "lv": "emoção",
+    "level": "B2"
+  },
+  {
+    "de": "Kokain",
+    "de_article": "das",
+    "lv": "cocaína",
+    "level": "B2"
+  },
+  {
+    "de": "schubsen",
+    "lv": "empurrar",
+    "level": "B2"
+  },
+  {
+    "de": "egoistisch",
+    "lv": "egoísta",
+    "level": "B2"
+  },
+  {
+    "de": "fertigmachen",
+    "lv": "acabar",
+    "level": "B2"
+  },
+  {
+    "de": "hierhin",
+    "lv": "para aqui",
+    "level": "B2"
+  },
+  {
+    "de": "vergraben",
+    "lv": "enterrar",
+    "level": "B2"
+  },
+  {
+    "de": "Trip",
+    "de_article": "der",
+    "de_plural": "die Trips",
+    "lv": "viagem",
+    "level": "B2"
+  },
+  {
+    "de": "hoffnungslos",
+    "lv": "desesperado",
+    "level": "B2"
+  },
+  {
+    "de": "verdecken",
+    "lv": "tapar",
+    "level": "B2"
+  },
+  {
+    "de": "Dinner",
+    "de_article": "das",
+    "de_plural": "die Dinners",
+    "lv": "jantar",
+    "level": "B2"
+  },
+  {
+    "de": "reinlassen",
+    "lv": "deixar entrar",
+    "level": "B2"
+  },
+  {
+    "de": "Sektor",
+    "de_article": "der",
+    "de_plural": "die Sektoren",
+    "lv": "setor",
+    "level": "B2"
+  },
+  {
+    "de": "griechisch",
+    "lv": "grego",
+    "level": "B2"
+  },
+  {
+    "de": "Heirat",
+    "de_article": "die",
+    "de_plural": "die Heiraten",
+    "lv": "casamento",
+    "level": "B2"
+  },
+  {
+    "de": "antik",
+    "lv": "antigo",
+    "level": "B2"
+  },
+  {
+    "de": "arabisch",
+    "lv": "árabe",
+    "level": "B2"
+  },
+  {
+    "de": "zart",
+    "lv": "tenro",
+    "level": "B2"
+  },
+  {
+    "de": "genetisch",
+    "lv": "genético",
+    "level": "B2"
+  },
+  {
+    "de": "verdorben",
+    "lv": "estragado",
+    "level": "B2"
+  },
+  {
+    "de": "Marsch",
+    "de_article": "der",
+    "de_plural": "die Märsche",
+    "lv": "marcha",
+    "level": "B2"
+  },
+  {
+    "de": "abgefahren",
+    "lv": "espetacular",
+    "level": "B2"
+  },
+  {
+    "de": "Anfall",
+    "de_article": "der",
+    "de_plural": "die Anfälle",
+    "lv": "ataque",
+    "level": "B2"
+  },
+  {
+    "de": "Zentimeter",
+    "de_article": "der",
+    "de_plural": "die Zentimeter",
+    "lv": "centímetro",
+    "level": "B2"
+  },
+  {
+    "de": "Kombination",
+    "de_article": "die",
+    "de_plural": "die Kombinationen",
+    "lv": "combinação",
+    "level": "B2"
+  },
+  {
+    "de": "erstechen",
+    "lv": "apunhalar",
+    "level": "B2"
+  },
+  {
+    "de": "Halloween",
+    "de_article": "das",
+    "de_plural": "die Halloweens",
+    "lv": "Halloween",
+    "level": "B2"
+  },
+  {
+    "de": "quasi",
+    "lv": "por assim dizer",
+    "level": "B2"
+  },
+  {
+    "de": "bemerkenswert",
+    "lv": "notável",
+    "level": "B2"
+  },
+  {
+    "de": "Abschaum",
+    "de_article": "der",
+    "lv": "escória",
+    "level": "B2"
+  },
+  {
+    "de": "andermal",
+    "lv": "outra vez",
+    "level": "B2"
+  },
+  {
+    "de": "ernennen",
+    "lv": "nomear",
+    "level": "B2"
+  },
+  {
+    "de": "hinrichten",
+    "lv": "executar",
+    "level": "B2"
+  },
+  {
+    "de": "Profil",
+    "de_article": "das",
+    "de_plural": "die Profile",
+    "lv": "perfil",
+    "level": "B2"
+  },
+  {
+    "de": "unfassbar",
+    "lv": "inacreditável",
+    "level": "B2"
+  },
+  {
+    "de": "weltweit",
+    "lv": "em todo o mundo",
+    "level": "B2"
+  },
+  {
+    "de": "Flagge",
+    "de_article": "die",
+    "de_plural": "die Flaggen",
+    "lv": "bandeira",
+    "level": "B2"
+  },
+  {
+    "de": "zukommen",
+    "lv": "aproximar-se",
+    "level": "B2"
+  },
+  {
+    "de": "Perle",
+    "de_article": "die",
+    "de_plural": "die Perlen",
+    "lv": "pérola",
+    "level": "B2"
+  },
+  {
+    "de": "biologisch",
+    "lv": "biológico",
+    "level": "B2"
+  },
+  {
+    "de": "Komplize",
+    "de_article": "der",
+    "de_plural": "die Komplizen",
+    "lv": "cúmplice",
+    "level": "B2"
+  },
+  {
+    "de": "Ranger",
+    "de_article": "der",
+    "de_plural": "die Rangers",
+    "lv": "guarda florestal",
+    "level": "B2"
+  },
+  {
+    "de": "Wurzel",
+    "de_article": "die",
+    "de_plural": "die Wurzeln",
+    "lv": "raiz",
+    "level": "B2"
+  },
+  {
+    "de": "Produzent",
+    "de_article": "der",
+    "de_plural": "die Produzenten",
+    "lv": "produtor",
+    "level": "B2"
+  },
+  {
+    "de": "komplex",
+    "lv": "complexo",
+    "level": "B2"
+  },
+  {
+    "de": "kommunizieren",
+    "lv": "comunicar",
+    "level": "B2"
+  },
+  {
+    "de": "rumlaufen",
+    "lv": "andar por aí",
+    "level": "B2"
+  },
+  {
+    "de": "Orden",
+    "de_article": "der",
+    "de_plural": "die Orden",
+    "lv": "condecoração",
+    "level": "B2"
+  },
+  {
+    "de": "Reichweite",
+    "de_article": "die",
+    "de_plural": "die Reichweiten",
+    "lv": "alcance",
+    "level": "B2"
+  },
+  {
+    "de": "Statue",
+    "de_article": "die",
+    "de_plural": "die Statuen",
+    "lv": "estátua",
+    "level": "B2"
+  },
+  {
+    "de": "Bock",
+    "de_article": "der",
+    "de_plural": "die Böcke",
+    "lv": "bode",
+    "level": "B2"
+  },
+  {
+    "de": "Kater",
+    "de_article": "der",
+    "de_plural": "die Kater",
+    "lv": "gato macho",
+    "level": "B2"
+  },
+  {
+    "de": "Division",
+    "de_article": "die",
+    "de_plural": "die Divisionen",
+    "lv": "divisão",
+    "level": "B2"
+  },
+  {
+    "de": "hochgehen",
+    "lv": "explodir",
+    "level": "B2"
+  },
+  {
+    "de": "Mutti",
+    "de_article": "die",
+    "de_plural": "die Muttis",
+    "lv": "mamã",
+    "level": "B2"
+  },
+  {
+    "de": "Wal",
+    "de_article": "der",
+    "de_plural": "die Wale",
+    "lv": "baleia",
+    "level": "B2"
+  },
+  {
+    "de": "anstarren",
+    "lv": "fitar",
+    "level": "B2"
+  },
+  {
+    "de": "himmlisch",
+    "lv": "celestial",
+    "level": "B2"
+  },
+  {
+    "de": "aufsetzen",
+    "lv": "pôr",
+    "level": "B2"
+  },
+  {
+    "de": "Ranch",
+    "de_article": "die",
+    "de_plural": "die Ranches",
+    "lv": "rancho",
+    "level": "B2"
+  },
+  {
+    "de": "Krach",
+    "de_article": "der",
+    "de_plural": "die Kräche",
+    "lv": "barulho",
+    "level": "B2"
+  },
+  {
+    "de": "Abzug",
+    "de_article": "der",
+    "de_plural": "die Abzüge",
+    "lv": "dedução",
+    "level": "B2"
+  },
+  {
+    "de": "programmieren",
+    "lv": "programar",
+    "level": "B2"
+  },
+  {
+    "de": "futtern",
+    "lv": "comer",
+    "level": "B2"
+  },
+  {
+    "de": "Autopsie",
+    "de_article": "die",
+    "de_plural": "die Autopsien",
+    "lv": "autópsia",
+    "level": "B2"
+  },
+  {
+    "de": "durchgeknallt",
+    "lv": "maluco",
+    "level": "B2"
+  },
+  {
+    "de": "vorwerfen",
+    "lv": "censurar",
+    "level": "B2"
+  },
+  {
+    "de": "vornehm",
+    "lv": "distinto",
+    "level": "B2"
+  },
+  {
+    "de": "ansetzen",
+    "lv": "marcar",
+    "level": "B2"
+  },
+  {
+    "de": "provozieren",
+    "lv": "provocar",
+    "level": "B2"
+  },
+  {
+    "de": "benennen",
+    "lv": "designar",
+    "level": "B2"
+  },
+  {
+    "de": "davonkommen",
+    "lv": "safar-se",
+    "level": "B2"
+  },
+  {
+    "de": "Prophet",
+    "de_article": "der",
+    "de_plural": "die Propheten",
+    "lv": "profeta",
+    "level": "B2"
+  },
+  {
+    "de": "Mafia",
+    "de_article": "die",
+    "de_plural": "die Mafias",
+    "lv": "máfia",
+    "level": "B2"
+  },
+  {
+    "de": "rauslassen",
+    "lv": "deixar sair",
+    "level": "B2"
+  },
+  {
+    "de": "weiterleben",
+    "lv": "continuar a viver",
+    "level": "B2"
+  },
+  {
+    "de": "Samurai",
+    "de_article": "der",
+    "de_plural": "die Samurais",
+    "lv": "samurai",
+    "level": "B2"
+  },
+  {
+    "de": "Frequenz",
+    "de_article": "die",
+    "de_plural": "die Frequenzen",
+    "lv": "frequência",
+    "level": "B2"
+  },
+  {
+    "de": "ticken",
+    "lv": "fazer tiquetaque",
+    "level": "B2"
+  },
+  {
+    "de": "simpel",
+    "lv": "simples",
+    "level": "B2"
+  },
+  {
+    "de": "neidisch",
+    "lv": "invejoso",
+    "level": "B2"
+  },
+  {
+    "de": "Status",
+    "de_article": "der",
+    "de_plural": "die Status",
+    "lv": "estatuto",
+    "level": "B2"
+  },
+  {
+    "de": "eiskalt",
+    "lv": "gelado",
+    "level": "B2"
+  },
+  {
+    "de": "verbannen",
+    "lv": "banir",
+    "level": "B2"
+  },
+  {
+    "de": "Schuft",
+    "de_article": "der",
+    "de_plural": "die Schufte",
+    "lv": "canalha",
+    "level": "B2"
+  },
+  {
+    "de": "Kommunist",
+    "de_article": "der",
+    "de_plural": "die Kommunisten",
+    "lv": "comunista",
+    "level": "B2"
+  },
+  {
+    "de": "basieren",
+    "lv": "basear-se",
+    "level": "B2"
+  },
+  {
+    "de": "vermasseln",
+    "lv": "estragar",
+    "level": "B2"
+  },
+  {
+    "de": "Italiener",
+    "de_article": "der",
+    "de_plural": "die Italiener",
+    "lv": "italiano",
+    "level": "B2"
+  },
+  {
+    "de": "quitt",
+    "lv": "quites",
+    "level": "B2"
+  },
+  {
+    "de": "physisch",
+    "lv": "físico",
+    "level": "B2"
+  },
+  {
+    "de": "Champion",
+    "de_article": "der",
+    "de_plural": "die Champions",
+    "lv": "campeão",
+    "level": "B2"
+  },
+  {
+    "de": "Tower",
+    "de_article": "der",
+    "de_plural": "die Tower",
+    "lv": "torre de controlo",
+    "level": "B2"
+  },
+  {
+    "de": "auftreiben",
+    "lv": "arranjar",
+    "level": "B2"
+  },
+  {
+    "de": "Fee",
+    "de_article": "die",
+    "de_plural": "die Feen",
+    "lv": "fada",
+    "level": "B2"
+  },
+  {
+    "de": "Angesicht",
+    "de_article": "das",
+    "de_plural": "die Angesichter",
+    "lv": "rosto",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenhalten",
+    "lv": "manter-se unidos",
+    "level": "B2"
+  },
+  {
+    "de": "wegtreten",
+    "lv": "afastar-se",
+    "level": "B2"
+  },
+  {
+    "de": "vorgeben",
+    "lv": "fingir",
+    "level": "B2"
+  },
+  {
+    "de": "mittlerweile",
+    "lv": "entretanto",
+    "level": "B2"
+  },
+  {
+    "de": "plagen",
+    "lv": "atormentar",
+    "level": "B2"
+  },
+  {
+    "de": "aufwecken",
+    "lv": "acordar",
+    "level": "B2"
+  },
+  {
+    "de": "einbringen",
+    "lv": "render",
+    "level": "B2"
+  },
+  {
+    "de": "Standort",
+    "de_article": "der",
+    "de_plural": "die Standorte",
+    "lv": "localização",
+    "level": "B2"
+  },
+  {
+    "de": "verfehlen",
+    "lv": "falhar",
+    "level": "B2"
+  },
+  {
+    "de": "Einsamkeit",
+    "de_article": "die",
+    "de_plural": "die Einsamkeiten",
+    "lv": "solidão",
+    "level": "B2"
+  },
+  {
+    "de": "mitfahren",
+    "lv": "ir à boleia",
+    "level": "B2"
+  },
+  {
+    "de": "Butler",
+    "de_article": "der",
+    "de_plural": "die Butler",
+    "lv": "mordomo",
+    "level": "B2"
+  },
+  {
+    "de": "bunkern",
+    "lv": "açambarcar",
+    "level": "B2"
+  },
+  {
+    "de": "taugen",
+    "lv": "prestar",
+    "level": "B2"
+  },
+  {
+    "de": "Schurke",
+    "de_article": "der",
+    "de_plural": "die Schurken",
+    "lv": "vilão",
+    "level": "B2"
+  },
+  {
+    "de": "Drohne",
+    "de_article": "die",
+    "de_plural": "die Drohnen",
+    "lv": "drone",
+    "level": "B2"
+  },
+  {
+    "de": "mexikanisch",
+    "lv": "mexicano",
+    "level": "B2"
+  },
+  {
+    "de": "Schenke",
+    "de_article": "die",
+    "de_plural": "die Schenken",
+    "lv": "taberna",
+    "level": "B2"
+  },
+  {
+    "de": "scannen",
+    "lv": "digitalizar",
+    "level": "B2"
+  },
+  {
+    "de": "auslassen",
+    "lv": "omitir",
+    "level": "B2"
+  },
+  {
+    "de": "Geschrei",
+    "de_article": "das",
+    "lv": "gritaria",
+    "level": "B2"
+  },
+  {
+    "de": "Herrscher",
+    "de_article": "der",
+    "de_plural": "die Herrscher",
+    "lv": "soberano",
+    "level": "B2"
+  },
+  {
+    "de": "deaktivieren",
+    "lv": "desativar",
+    "level": "B2"
+  },
+  {
+    "de": "Tumor",
+    "de_article": "der",
+    "de_plural": "die Tumoren",
+    "lv": "tumor",
+    "level": "B2"
+  },
+  {
+    "de": "nachkommen",
+    "lv": "vir depois",
+    "level": "B2"
+  },
+  {
+    "de": "selbe",
+    "lv": "mesmo",
+    "level": "B2"
+  },
+  {
+    "de": "aufsuchen",
+    "lv": "visitar",
+    "level": "B2"
+  },
+  {
+    "de": "lutschen",
+    "lv": "chupar",
+    "level": "B2"
+  },
+  {
+    "de": "ohnehin",
+    "lv": "de qualquer modo",
+    "level": "B2"
+  },
+  {
+    "de": "Formel",
+    "de_article": "die",
+    "de_plural": "die Formeln",
+    "lv": "fórmula",
+    "level": "B2"
+  },
+  {
+    "de": "derzeit",
+    "lv": "atualmente",
+    "level": "B2"
+  },
+  {
+    "de": "katholisch",
+    "lv": "católico",
+    "level": "B2"
+  },
+  {
+    "de": "Brite",
+    "de_article": "der",
+    "de_plural": "die Briten",
+    "lv": "britânico",
+    "level": "B2"
+  },
+  {
+    "de": "mitbekommen",
+    "lv": "aperceber-se",
+    "level": "B2"
+  },
+  {
+    "de": "Echo",
+    "de_article": "das",
+    "de_plural": "die Echos",
+    "lv": "eco",
+    "level": "B2"
+  },
+  {
+    "de": "wimmern",
+    "lv": "choramingar",
+    "level": "B2"
+  },
+  {
+    "de": "talentiert",
+    "lv": "talentoso",
+    "level": "B2"
+  },
+  {
+    "de": "herrje",
+    "lv": "meu Deus",
+    "level": "B2"
+  },
+  {
+    "de": "Allianz",
+    "de_article": "die",
+    "de_plural": "die Allianzen",
+    "lv": "aliança",
+    "level": "B2"
+  },
+  {
+    "de": "Henker",
+    "de_article": "der",
+    "de_plural": "die Henker",
+    "lv": "carrasco",
+    "level": "B2"
+  },
+  {
+    "de": "ergehen",
+    "lv": "correr",
+    "level": "B2"
+  },
+  {
+    "de": "Flecken",
+    "de_article": "der",
+    "de_plural": "die Flecken",
+    "lv": "mancha",
+    "level": "B2"
+  },
+  {
+    "de": "heimkommen",
+    "lv": "voltar para casa",
+    "level": "B2"
+  },
+  {
+    "de": "schmuggeln",
+    "lv": "contrabandear",
+    "level": "B2"
+  },
+  {
+    "de": "auffliegen",
+    "lv": "ser descoberto",
+    "level": "B2"
+  },
+  {
+    "de": "Donut",
+    "de_article": "der",
+    "de_plural": "die Donuts",
+    "lv": "dónute",
+    "level": "B2"
+  },
+  {
+    "de": "Charme",
+    "de_article": "der",
+    "lv": "charme",
+    "level": "B2"
+  },
+  {
+    "de": "Depression",
+    "de_article": "die",
+    "de_plural": "die Depressionen",
+    "lv": "depressão",
+    "level": "B2"
+  },
+  {
+    "de": "zusammenbrechen",
+    "lv": "desmoronar-se",
+    "level": "B2"
+  },
+  {
+    "de": "reichlich",
+    "lv": "abundante",
+    "level": "B2"
+  },
+  {
+    "de": "Bischof",
+    "de_article": "der",
+    "de_plural": "die Bischöfe",
+    "lv": "bispo",
+    "level": "B2"
+  },
+  {
+    "de": "Anwesen",
+    "de_article": "das",
+    "de_plural": "die Anwesen",
+    "lv": "propriedade",
+    "level": "B2"
+  },
+  {
+    "de": "liebevoll",
+    "lv": "carinhoso",
+    "level": "B2"
+  },
+  {
+    "de": "schnallen",
+    "lv": "perceber",
+    "level": "B2"
+  },
+  {
+    "de": "Eindringling",
+    "de_article": "der",
+    "de_plural": "die Eindringlinge",
+    "lv": "intruso",
+    "level": "B2"
+  },
+  {
+    "de": "psychologisch",
+    "lv": "psicológico",
+    "level": "B2"
+  },
+  {
+    "de": "lesbisch",
+    "lv": "lésbica",
+    "level": "B2"
+  },
+  {
+    "de": "ducken",
+    "lv": "baixar-se",
+    "level": "B2"
+  },
+  {
+    "de": "elektronisch",
+    "lv": "eletrónico",
+    "level": "B2"
+  },
+  {
+    "de": "zueinander",
+    "lv": "um ao outro",
+    "level": "B2"
+  },
+  {
+    "de": "weitergeben",
+    "lv": "passar",
+    "level": "B2"
+  },
+  {
+    "de": "Hit",
+    "de_article": "der",
+    "de_plural": "die Hits",
+    "lv": "êxito",
+    "level": "B2"
+  },
+  {
+    "de": "Transporter",
+    "de_article": "der",
+    "de_plural": "die Transporter",
+    "lv": "carrinha",
+    "level": "B2"
+  },
+  {
+    "de": "eingreifen",
+    "lv": "intervir",
+    "level": "B2"
+  },
+  {
+    "de": "Autogramm",
+    "de_article": "das",
+    "de_plural": "die Autogramme",
+    "lv": "autógrafo",
+    "level": "B2"
+  },
+  {
+    "de": "armselig",
+    "lv": "miserável",
+    "level": "B2"
+  },
+  {
+    "de": "Sumpf",
+    "de_article": "der",
+    "de_plural": "die Sümpfe",
+    "lv": "pântano",
+    "level": "B2"
+  },
+  {
+    "de": "klammern",
+    "lv": "agarrar-se",
+    "level": "B2"
+  },
+  {
+    "de": "Casino",
+    "de_article": "das",
+    "de_plural": "die Casinos",
+    "lv": "casino",
+    "level": "B2"
+  },
+  {
+    "de": "Therapeut",
+    "de_article": "der",
+    "de_plural": "die Therapeuten",
+    "lv": "terapeuta",
+    "level": "B2"
+  },
+  {
+    "de": "Dimension",
+    "de_article": "die",
+    "de_plural": "die Dimensionen",
+    "lv": "dimensão",
+    "level": "B2"
+  },
+  {
+    "de": "Highway",
+    "de_article": "der",
+    "de_plural": "die Highways",
+    "lv": "autoestrada",
+    "level": "B2"
+  },
+  {
+    "de": "herumlaufen",
+    "lv": "andar por aí",
+    "level": "B2"
+  },
+  {
+    "de": "Psychopath",
+    "de_article": "der",
+    "de_plural": "die Psychopathen",
+    "lv": "psicopata",
+    "level": "B2"
+  },
+  {
+    "de": "stundenlang",
+    "lv": "durante horas",
+    "level": "B2"
+  },
+  {
+    "de": "Helikopter",
+    "de_article": "der",
+    "de_plural": "die Helikopter",
+    "lv": "helicóptero",
+    "level": "B2"
+  },
+  {
+    "de": "herbringen",
+    "lv": "trazer para cá",
+    "level": "B2"
+  },
+  {
+    "de": "Check",
+    "de_article": "der",
+    "de_plural": "die Checks",
+    "lv": "verificação",
+    "level": "B2"
+  },
+  {
+    "de": "loslegen",
+    "lv": "começar",
+    "level": "B2"
+  },
+  {
+    "de": "Nachtisch",
+    "de_article": "der",
+    "de_plural": "die Nachtische",
+    "lv": "sobremesa",
+    "level": "B2"
+  },
+  {
+    "de": "bereithalten",
+    "lv": "ter pronto",
+    "level": "B2"
+  },
+  {
+    "de": "durchstehen",
+    "lv": "aguentar",
+    "level": "B2"
+  },
+  {
+    "de": "Outfit",
+    "de_article": "das",
+    "de_plural": "die Outfits",
+    "lv": "visual",
+    "level": "B2"
+  },
+  {
+    "de": "rammen",
+    "lv": "abalroar",
+    "level": "B2"
+  },
+  {
+    "de": "Jet",
+    "de_article": "der",
+    "de_plural": "die Jets",
+    "lv": "jato",
+    "level": "B2"
+  },
+  {
+    "de": "Funktion",
+    "de_article": "die",
+    "de_plural": "die Funktionen",
+    "lv": "função",
+    "level": "B2"
+  },
+  {
+    "de": "igitt",
+    "lv": "que nojo",
+    "level": "B2"
+  },
+  {
+    "de": "runterkommen",
+    "lv": "descer",
+    "level": "B2"
+  },
+  {
+    "de": "aufsteigen",
+    "lv": "subir",
+    "level": "B2"
+  },
+  {
+    "de": "Revolver",
+    "de_article": "der",
+    "de_plural": "die Revolver",
+    "lv": "revólver",
+    "level": "B2"
+  },
+  {
+    "de": "kassieren",
+    "lv": "cobrar",
+    "level": "B2"
+  },
+  {
+    "de": "aufteilen",
+    "lv": "dividir",
+    "level": "B2"
+  },
+  {
+    "de": "psychisch",
+    "lv": "psíquico",
+    "level": "B2"
+  },
+  {
+    "de": "massiv",
+    "lv": "maciço",
+    "level": "B2"
+  },
+  {
+    "de": "Look",
+    "de_article": "der",
+    "de_plural": "die Looks",
+    "lv": "visual",
+    "level": "B2"
+  },
+  {
+    "de": "ausstehen",
+    "lv": "suportar",
+    "level": "B2"
+  },
+  {
+    "de": "Karre",
+    "de_article": "die",
+    "de_plural": "die Karren",
+    "lv": "calhambeque",
+    "level": "B2"
+  },
+  {
+    "de": "schiefgehen",
+    "lv": "correr mal",
+    "level": "B2"
+  },
+  {
+    "de": "Dankbarkeit",
+    "de_article": "die",
+    "lv": "gratidão",
+    "level": "B2"
+  },
+  {
+    "de": "wiederhaben",
+    "lv": "ter de volta",
+    "level": "B2"
+  },
+  {
+    "de": "Dolch",
+    "de_article": "der",
+    "de_plural": "die Dolche",
+    "lv": "punhal",
+    "level": "B2"
+  },
+  {
+    "de": "Finale",
+    "de_article": "das",
+    "de_plural": "die Finale",
+    "lv": "final",
+    "level": "B2"
+  },
+  {
+    "de": "Astronaut",
+    "de_article": "der",
+    "de_plural": "die Astronauten",
+    "lv": "astronauta",
+    "level": "B2"
+  },
+  {
+    "de": "Ressource",
+    "de_article": "die",
+    "de_plural": "die Ressourcen",
+    "lv": "recurso",
+    "level": "B2"
+  },
+  {
+    "de": "Logik",
+    "de_article": "die",
+    "de_plural": "die Logiken",
+    "lv": "lógica",
+    "level": "B2"
+  },
+  {
+    "de": "klappern",
+    "lv": "chocalhar",
+    "level": "B2"
+  },
+  {
+    "de": "definieren",
+    "lv": "definir",
+    "level": "B2"
+  },
+  {
+    "de": "jedermann",
+    "lv": "toda a gente",
+    "level": "B2"
+  },
+  {
+    "de": "einjagen",
+    "lv": "incutir",
+    "level": "B2"
+  },
+  {
+    "de": "erstklassig",
+    "lv": "de primeira",
+    "level": "B2"
+  },
+  {
+    "de": "Ego",
+    "de_article": "das",
+    "de_plural": "die Egos",
+    "lv": "ego",
+    "level": "B2"
+  },
+  {
+    "de": "Ausbruch",
+    "de_article": "der",
+    "de_plural": "die Ausbrüche",
+    "lv": "fuga",
+    "level": "B2"
+  },
+  {
+    "de": "Yankee",
+    "de_article": "der",
+    "de_plural": "die Yankees",
+    "lv": "ianque",
+    "level": "B2"
+  },
+  {
+    "de": "hinbringen",
+    "lv": "levar",
+    "level": "B2"
+  },
+  {
+    "de": "hegen",
+    "lv": "nutrir",
+    "level": "B2"
+  },
+  {
+    "de": "auffinden",
+    "lv": "encontrar",
+    "level": "B2"
+  },
+  {
+    "de": "beinhalten",
+    "lv": "conter",
+    "level": "B2"
+  },
+  {
+    "de": "durchdrehen",
+    "lv": "passar-se",
+    "level": "B2"
+  },
+  {
+    "de": "profitieren",
+    "lv": "beneficiar",
+    "level": "B2"
+  },
+  {
+    "de": "pusten",
+    "lv": "soprar",
+    "level": "B2"
+  },
+  {
+    "de": "Gestank",
+    "de_article": "der",
+    "lv": "fedor",
+    "level": "B2"
+  },
+  {
+    "de": "Ausschau",
+    "de_article": "die",
+    "lv": "vigia",
+    "level": "B2"
+  },
+  {
+    "de": "Exemplar",
+    "de_article": "das",
+    "de_plural": "die Exemplare",
+    "lv": "exemplar",
+    "level": "B2"
+  },
+  {
+    "de": "recherchieren",
+    "lv": "pesquisar",
+    "level": "B2"
+  },
+  {
+    "de": "Heiligkeit",
+    "de_article": "die",
+    "de_plural": "die Heiligkeiten",
+    "lv": "santidade",
+    "level": "B2"
+  },
+  {
+    "de": "anschreien",
+    "lv": "gritar com",
+    "level": "B2"
+  },
+  {
+    "de": "stellvertretend",
+    "lv": "adjunto",
+    "level": "B2"
+  },
+  {
+    "de": "Halluzination",
+    "de_article": "die",
+    "de_plural": "die Halluzinationen",
+    "lv": "alucinação",
+    "level": "B2"
+  },
+  {
+    "de": "wiehern",
+    "lv": "relinchar",
+    "level": "B2"
+  },
+  {
+    "de": "pennen",
+    "lv": "dormir",
+    "level": "B2"
+  },
+  {
+    "de": "angucken",
+    "lv": "ver",
+    "level": "B2"
+  },
+  {
+    "de": "lausig",
+    "lv": "péssimo",
+    "level": "B2"
+  },
+  {
+    "de": "benommen",
+    "lv": "atordoado",
+    "level": "B2"
+  },
+  {
+    "de": "wiedergutmachen",
+    "lv": "reparar",
+    "level": "B2"
+  },
+  {
+    "de": "irisch",
+    "lv": "irlandês",
+    "level": "B2"
+  },
+  {
+    "de": "nervig",
+    "lv": "irritante",
+    "level": "B2"
+  },
+  {
+    "de": "Dynamit",
+    "de_article": "das",
+    "lv": "dinamite",
+    "level": "B2"
+  },
+  {
+    "de": "drunter",
+    "lv": "por baixo",
+    "level": "B2"
+  },
+  {
+    "de": "Wende",
+    "de_article": "die",
+    "de_plural": "die Wenden",
+    "lv": "viragem",
+    "level": "B2"
+  },
+  {
+    "de": "staatlich",
+    "lv": "estatal",
+    "level": "B2"
+  },
+  {
+    "de": "Suite",
+    "de_article": "die",
+    "de_plural": "die Suiten",
+    "lv": "suíte",
+    "level": "B2"
+  },
+  {
+    "de": "voreilig",
+    "lv": "precipitado",
+    "level": "B2"
+  },
+  {
+    "de": "Website",
+    "de_article": "die",
+    "de_plural": "die Websites",
+    "lv": "sítio web",
+    "level": "B2"
+  },
+  {
+    "de": "hinsehen",
+    "lv": "olhar",
+    "level": "B2"
+  },
+  {
+    "de": "Privileg",
+    "de_article": "das",
+    "de_plural": "die Privilegien",
+    "lv": "privilégio",
+    "level": "B2"
+  },
+  {
+    "de": "Visier",
+    "de_article": "das",
+    "de_plural": "die Visiere",
+    "lv": "mira",
+    "level": "B2"
+  },
+  {
+    "de": "leidenschaftlich",
+    "lv": "apaixonado",
+    "level": "B2"
+  },
+  {
+    "de": "Veranda",
+    "de_article": "die",
+    "de_plural": "die Veranden",
+    "lv": "varanda",
+    "level": "B2"
+  },
+  {
+    "de": "infrage stellen",
+    "lv": "pôr em causa",
+    "level": "B2"
+  },
+  {
+    "de": "dastehen",
+    "lv": "estar ali",
+    "level": "B2"
+  },
+  {
+    "de": "davonlaufen",
+    "lv": "fugir",
+    "level": "B2"
+  },
+  {
+    "de": "Attentat",
+    "de_article": "das",
+    "de_plural": "die Attentate",
+    "lv": "atentado",
+    "level": "B2"
+  },
+  {
+    "de": "offenbaren",
+    "lv": "revelar",
+    "level": "B2"
+  },
+  {
+    "de": "anvertrauen",
+    "lv": "confiar",
+    "level": "B2"
+  },
+  {
+    "de": "anspannen",
+    "lv": "tensionar",
+    "level": "B2"
+  },
+  {
+    "de": "heikel",
+    "lv": "delicado",
+    "level": "B2"
+  },
+  {
+    "de": "primitiv",
+    "lv": "primitivo",
+    "level": "B2"
+  },
+  {
+    "de": "exzellent",
+    "lv": "excelente",
+    "level": "B2"
+  },
+  {
+    "de": "Radar",
+    "de_article": "das",
+    "de_plural": "die Radare",
+    "lv": "radar",
+    "level": "B2"
+  },
+  {
+    "de": "Substanz",
+    "de_article": "die",
+    "de_plural": "die Substanzen",
+    "lv": "substância",
+    "level": "B2"
+  },
+  {
+    "de": "flippen",
+    "lv": "atirar uma moeda ao ar",
+    "level": "B2"
+  },
+  {
+    "de": "zerrissen",
+    "lv": "rasgado",
+    "level": "B2"
+  },
+  {
+    "de": "Karton",
+    "de_article": "der",
+    "de_plural": "die Kartons",
+    "lv": "caixa de cartão",
+    "level": "B2"
+  },
+  {
+    "de": "Auszeit",
+    "de_article": "die",
+    "de_plural": "die Auszeiten",
+    "lv": "pausa",
+    "level": "B2"
+  },
+  {
+    "de": "hierherkommen",
+    "lv": "vir cá",
+    "level": "B2"
+  },
+  {
+    "de": "keineswegs",
+    "lv": "de modo nenhum",
+    "level": "B2"
+  },
+  {
+    "de": "Konzentration",
+    "de_article": "die",
+    "de_plural": "die Konzentrationen",
+    "lv": "concentração",
+    "level": "B2"
+  },
+  {
+    "de": "vormachen",
+    "lv": "mostrar",
+    "level": "B2"
+  },
+  {
+    "de": "Sultan",
+    "de_article": "der",
+    "de_plural": "die Sultane",
+    "lv": "sultão",
+    "level": "B2"
+  },
+  {
+    "de": "Farmer",
+    "de_article": "der",
+    "de_plural": "die Farmer",
+    "lv": "agricultor",
+    "level": "B2"
+  },
+  {
+    "de": "wegschicken",
+    "lv": "mandar embora",
+    "level": "B2"
+  },
+  {
+    "de": "Anhang",
+    "de_article": "der",
+    "de_plural": "die Anhänge",
+    "lv": "anexo",
+    "level": "B2"
+  },
+  {
+    "de": "Turnier",
+    "de_article": "das",
+    "de_plural": "die Turniere",
+    "lv": "torneio",
+    "level": "B2"
+  },
+  {
+    "de": "Enge",
+    "de_article": "die",
+    "de_plural": "die Engen",
+    "lv": "aperto",
+    "level": "B2"
+  },
+  {
+    "de": "Nickerchen",
+    "de_article": "das",
+    "de_plural": "die Nickerchen",
+    "lv": "sesta",
+    "level": "B2"
+  },
+  {
+    "de": "hierbei",
+    "lv": "neste caso",
+    "level": "B2"
+  },
+  {
+    "de": "rummachen",
+    "lv": "beijar-se",
+    "level": "B2"
+  },
+  {
+    "de": "bluffen",
+    "lv": "blefar",
+    "level": "B2"
+  },
+  {
+    "de": "hiervon",
+    "lv": "disto",
+    "level": "B2"
+  },
+  {
+    "de": "einbauen",
+    "lv": "instalar",
+    "level": "B2"
+  },
+  {
+    "de": "Angreifer",
+    "de_article": "der",
+    "de_plural": "die Angreifer",
+    "lv": "atacante",
+    "level": "B2"
+  },
+  {
+    "de": "Archiv",
+    "de_article": "das",
+    "de_plural": "die Archive",
+    "lv": "arquivo",
+    "level": "B2"
+  },
+  {
+    "de": "vorerst",
+    "lv": "por enquanto",
+    "level": "B2"
+  },
+  {
+    "de": "Liga",
+    "de_article": "die",
+    "de_plural": "die Ligen",
+    "lv": "liga",
+    "level": "B2"
+  },
+  {
+    "de": "Predigt",
+    "de_article": "die",
+    "de_plural": "die Predigten",
+    "lv": "sermão",
+    "level": "B2"
+  },
+  {
+    "de": "Generator",
+    "de_article": "der",
+    "de_plural": "die Generatoren",
+    "lv": "gerador",
+    "level": "B2"
+  },
+  {
+    "de": "Patrouille",
+    "de_article": "die",
+    "de_plural": "die Patrouillen",
+    "lv": "patrulha",
+    "level": "B2"
+  },
+  {
+    "de": "aufdecken",
+    "lv": "desvendar",
+    "level": "B2"
+  },
+  {
+    "de": "Medaille",
+    "de_article": "die",
+    "de_plural": "die Medaillen",
+    "lv": "medalha",
+    "level": "B2"
+  },
+  {
+    "de": "Wanze",
+    "de_article": "die",
+    "de_plural": "die Wanzen",
+    "lv": "percevejo",
+    "level": "B2"
+  },
+  {
+    "de": "Pony",
+    "de_article": "das",
+    "de_plural": "die Ponys",
+    "lv": "pónei",
+    "level": "B2"
+  },
+  {
+    "de": "freigeben",
+    "lv": "libertar",
+    "level": "B2"
+  },
+  {
+    "de": "Kompanie",
+    "de_article": "die",
+    "de_plural": "die Kompanien",
+    "lv": "companhia",
+    "level": "B2"
+  },
+  {
+    "de": "Wrack",
+    "de_article": "das",
+    "de_plural": "die Wracks",
+    "lv": "destroços",
+    "level": "B2"
+  },
+  {
+    "de": "Impuls",
+    "de_article": "der",
+    "de_plural": "die Impulse",
+    "lv": "impulso",
+    "level": "B2"
+  },
+  {
+    "de": "Invasion",
+    "de_article": "die",
+    "de_plural": "die Invasionen",
+    "lv": "invasão",
+    "level": "B2"
+  },
+  {
+    "de": "spirituell",
+    "lv": "espiritual",
+    "level": "B2"
+  },
+  {
+    "de": "Pest",
+    "de_article": "die",
+    "lv": "peste",
+    "level": "B2"
+  },
+  {
+    "de": "Ermittler",
+    "de_article": "der",
+    "de_plural": "die Ermittler",
+    "lv": "investigador",
+    "level": "B2"
+  },
+  {
+    "de": "spendieren",
+    "lv": "pagar",
+    "level": "B2"
+  },
+  {
+    "de": "hinkommen",
+    "lv": "chegar lá",
+    "level": "B2"
+  },
+  {
+    "de": "zuliebe",
+    "lv": "por amor de",
+    "level": "B2"
+  },
+  {
+    "de": "involvieren",
+    "lv": "envolver",
+    "level": "B2"
+  },
+  {
+    "de": "Araber",
+    "de_article": "der",
+    "de_plural": "die Araber",
+    "lv": "árabe",
+    "level": "B2"
+  },
+  {
+    "de": "homosexuell",
+    "lv": "homossexual",
+    "level": "B2"
+  },
+  {
+    "de": "Zauberei",
+    "de_article": "die",
+    "de_plural": "die Zaubereien",
+    "lv": "magia",
+    "level": "B2"
+  },
+  {
+    "de": "Budget",
+    "de_article": "das",
+    "de_plural": "die Budgets",
+    "lv": "orçamento",
+    "level": "B2"
+  },
+  {
+    "de": "vorbeischauen",
+    "lv": "passar por",
+    "level": "B2"
+  },
+  {
+    "de": "Komitee",
+    "de_article": "das",
+    "de_plural": "die Komitees",
+    "lv": "comité",
+    "level": "B2"
+  },
+  {
+    "de": "Geier",
+    "de_article": "der",
+    "de_plural": "die Geier",
+    "lv": "abutre",
+    "level": "B2"
+  },
+  {
+    "de": "wiedererkennen",
+    "lv": "reconhecer",
+    "level": "B2"
+  },
+  {
+    "de": "Parade",
+    "de_article": "die",
+    "de_plural": "die Paraden",
+    "lv": "desfile",
+    "level": "B2"
+  },
+  {
+    "de": "Altar",
+    "de_article": "der",
+    "de_plural": "die Altäre",
+    "lv": "altar",
+    "level": "B2"
+  },
+  {
+    "de": "Alkoholiker",
+    "de_article": "der",
+    "de_plural": "die Alkoholiker",
+    "lv": "alcoólico",
+    "level": "B2"
+  },
+  {
+    "de": "Kurier",
+    "de_article": "der",
+    "de_plural": "die Kuriere",
+    "lv": "estafeta",
+    "level": "B2"
+  },
+  {
+    "de": "evakuieren",
+    "lv": "evacuar",
+    "level": "B2"
+  },
+  {
+    "de": "Chauffeur",
+    "de_article": "der",
+    "de_plural": "die Chauffeure",
+    "lv": "motorista",
+    "level": "B2"
+  },
+  {
+    "de": "anderthalb",
+    "lv": "um e meio",
+    "level": "B2"
+  },
+  {
+    "de": "ihretwegen",
+    "lv": "por causa dela",
+    "level": "B2"
+  },
+  {
+    "de": "ausfindig machen",
+    "lv": "localizar",
+    "level": "B2"
+  },
+  {
+    "de": "christlich",
+    "lv": "cristão",
+    "level": "B2"
+  },
+  {
+    "de": "Motto",
+    "de_article": "das",
+    "de_plural": "die Mottos",
+    "lv": "lema",
+    "level": "B2"
+  },
+  {
+    "de": "schwedisch",
+    "lv": "sueco",
+    "level": "B2"
+  },
+  {
+    "de": "misstrauisch",
+    "lv": "desconfiado",
+    "level": "B2"
+  },
+  {
+    "de": "ausflippen",
+    "lv": "passar-se",
+    "level": "B2"
+  },
+  {
+    "de": "klarmachen",
+    "lv": "deixar claro",
+    "level": "B2"
+  },
+  {
+    "de": "bedauerlich",
+    "lv": "lamentável",
+    "level": "B2"
+  },
+  {
+    "de": "widerfahren",
+    "lv": "acontecer",
+    "level": "B2"
+  },
+  {
+    "de": "Chemikalie",
+    "de_article": "die",
+    "de_plural": "die Chemikalien",
+    "lv": "produto químico",
+    "level": "B2"
+  },
+  {
+    "de": "anfahren",
+    "lv": "atropelar",
+    "level": "B2"
+  },
+  {
+    "de": "schnattern",
+    "lv": "tagarelar",
+    "level": "B2"
+  },
+  {
+    "de": "Klippe",
+    "de_article": "die",
+    "de_plural": "die Klippen",
+    "lv": "falésia",
+    "level": "B2"
+  },
+  {
+    "de": "Mail",
+    "de_article": "das",
+    "de_plural": "die Mails",
+    "lv": "e-mail",
+    "level": "B2"
+  },
+  {
+    "de": "vorsprechen",
+    "lv": "fazer uma audição",
+    "level": "B2"
+  },
+  {
+    "de": "Jeep",
+    "de_article": "der",
+    "de_plural": "die Jeeps",
+    "lv": "jipe",
+    "level": "B2"
+  },
+  {
+    "de": "einfangen",
+    "lv": "capturar",
+    "level": "B2"
+  },
+  {
+    "de": "Uhrzeit",
+    "de_article": "die",
+    "de_plural": "die Uhrzeiten",
+    "lv": "hora",
+    "level": "B2"
+  },
+  {
+    "de": "ausrasten",
+    "lv": "passar-se",
+    "level": "B2"
+  },
+  {
+    "de": "Mythos",
+    "de_article": "der",
+    "de_plural": "die Mythen",
+    "lv": "mito",
+    "level": "B2"
+  },
+  {
+    "de": "gigantisch",
+    "lv": "gigantesco",
+    "level": "B2"
+  },
+  {
+    "de": "identisch",
+    "lv": "idêntico",
+    "level": "B2"
   }
 ];
 

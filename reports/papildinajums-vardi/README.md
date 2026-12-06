@@ -45,3 +45,18 @@ Visi 1402 jaunie LV vārdi pārbaudīti tezaurs.lv (esamība, forma, stila atzī
 Prost „prieka!” → „priekā!”, Nudel „nūdele” → „nūdeles”, davonkommen → „izsprukt • tikt cauri sveikā”,
 durchgeknallt → „sajucis • prātā sajucis” (abi varianti, OWNER 2026-12-06); pārējie ieteikumi (meistarot, blenzt, ķiķināt, paļaušanās,
 burvestība, ielaušanās, murgs, muiža, apartaments, blogs) — atstāt kā ir. Nozīme nemainās — valodu tulkojumi netiek ietekmēti.
+
+## OWNER lēmumi 2026-12-06 (vācu fakti, LV nozīmes) + 30 valodas
+- Trīs AI pārbaude (ChatGPT, Claude, Grok) visām 30 valodām; kļūdas, ko apstiprināja ≥2 AI vai pārbaudāms avots, izlabotas; OWNER izlēma vācu faktus un LV nozīmes, pārbaudot vārdnīcās un Duden.
+- Skripts skripti/apply_labojumi_1206.py (LV master + data/is, tikai jaunie ieraksti):
+  Finnin → somiete; Auszubildender → der Auszubildende; artikuli: die Daten, die Medien, die Ostsee, die Schweiz, die Ukraine,
+  die Reform (die Reformen), der Tierpark (die Tierparks), das Wunder (die Wunder); Prost → prost (izsauksmes vārds, bez artikula);
+  dran → „pie tā; kārtā”; zurecht → zu Recht „pamatoti”; wiederhaben → „atkal dabūt”; infrage → infrage stellen „apšaubīt” (IS draga í efa);
+  ausfindig → ausfindig machen „sameklēt”; vorsprechen → „iet uz noklausīšanos”.
+- 5 dublikāti izņemti (pēc labojuma sakrita ar lietotnē jau esošiem vārdiem ar to pašu nozīmi; OWNER: izlaist):
+  West (= der Westen A2), obdachlos (= der Obdachlose B1), Angestellter (= der Angestellte A2), Abgeordneter (= der Abgeordnete C1), Ketschup (= der Ketchup A2).
+  Jaunie vārdi tagad 1397; A1–C2 kopā 9 995.
+- Skripts skripti/apply_valodas.py: 1397 tulkojumi katrā no 30 valodām (data/{lang}/{a1,a2,b1,b2}.js beigās, LV master secībā).
+  OWNER lēmumi: valodas/owner-lemumi-{lang}-jaunie-vardi.json — visās 30 valodās visi APSTIPRINĀT bez labojumiem.
+- Pārbaude: check-js-parse OK; test-embedded-language-registry pass; smoke-test-ui visām 31 valodām + LV: 10 979 kartītes,
+  tikai tās pašas 4 vecās routing piezīmes kā main (Kiste, Kino, sich verlaufen, verlaufen).

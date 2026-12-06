@@ -51045,6 +51045,768 @@ const A2_WORDS = [
         ]
       }
     }
+  },
+  {
+    "de": "Ahnung",
+    "de_article": "die",
+    "de_plural": "die Ahnungen",
+    "lv": "pressentimento",
+    "level": "A2"
+  },
+  {
+    "de": "als",
+    "lv": "como",
+    "level": "A2"
+  },
+  {
+    "de": "Ampel",
+    "de_article": "die",
+    "de_plural": "die Ampeln",
+    "lv": "semáforo",
+    "level": "A2"
+  },
+  {
+    "de": "Arbeitstag",
+    "de_article": "der",
+    "de_plural": "die Arbeitstage",
+    "lv": "dia de trabalho",
+    "level": "A2"
+  },
+  {
+    "de": "aufregend",
+    "lv": "emocionante",
+    "level": "A2"
+  },
+  {
+    "de": "Ausbildung",
+    "de_article": "die",
+    "de_plural": "die Ausbildungen",
+    "lv": "formação",
+    "level": "A2"
+  },
+  {
+    "de": "ausgeben",
+    "lv": "gastar",
+    "level": "A2"
+  },
+  {
+    "de": "ausgehen",
+    "lv": "sair",
+    "level": "A2"
+  },
+  {
+    "de": "auspacken",
+    "lv": "desembrulhar",
+    "level": "A2"
+  },
+  {
+    "de": "ausruhen",
+    "lv": "descansar",
+    "level": "A2"
+  },
+  {
+    "de": "Auszubildende",
+    "de_article": "der",
+    "de_plural": "die Auszubildenden",
+    "lv": "aprendiz",
+    "level": "A2"
+  },
+  {
+    "de": "außer",
+    "lv": "exceto",
+    "level": "A2"
+  },
+  {
+    "de": "Babysitter",
+    "de_article": "der",
+    "de_plural": "die Babysitter",
+    "lv": "ama",
+    "level": "A2"
+  },
+  {
+    "de": "basteln",
+    "lv": "fazer trabalhos manuais",
+    "level": "A2"
+  },
+  {
+    "de": "Baustelle",
+    "de_article": "die",
+    "de_plural": "die Baustellen",
+    "lv": "obras",
+    "level": "A2"
+  },
+  {
+    "de": "beantworten",
+    "lv": "responder",
+    "level": "A2"
+  },
+  {
+    "de": "beenden",
+    "lv": "terminar",
+    "level": "A2"
+  },
+  {
+    "de": "Blog",
+    "de_article": "das",
+    "de_plural": "die Blogs",
+    "lv": "blogue",
+    "level": "A2"
+  },
+  {
+    "de": "blöd",
+    "lv": "estúpido",
+    "level": "A2"
+  },
+  {
+    "de": "buchen",
+    "lv": "reservar",
+    "level": "A2"
+  },
+  {
+    "de": "chatten",
+    "lv": "conversar online",
+    "level": "A2"
+  },
+  {
+    "de": "Club",
+    "de_article": "der",
+    "de_plural": "die Clubs",
+    "lv": "clube",
+    "level": "A2"
+  },
+  {
+    "de": "dienstags",
+    "lv": "às terças-feiras",
+    "level": "A2"
+  },
+  {
+    "de": "diskutieren",
+    "lv": "discutir",
+    "level": "A2"
+  },
+  {
+    "de": "donnerstags",
+    "lv": "às quintas-feiras",
+    "level": "A2"
+  },
+  {
+    "de": "Ehepartner",
+    "de_article": "der",
+    "de_plural": "die Ehepartner",
+    "lv": "cônjuge",
+    "level": "A2"
+  },
+  {
+    "de": "Ermäßigung",
+    "de_article": "die",
+    "de_plural": "die Ermäßigungen",
+    "lv": "desconto",
+    "level": "A2"
+  },
+  {
+    "de": "Europa",
+    "lv": "Europa",
+    "level": "A2"
+  },
+  {
+    "de": "Fahrplan",
+    "de_article": "der",
+    "de_plural": "die Fahrpläne",
+    "lv": "horário",
+    "level": "A2"
+  },
+  {
+    "de": "fantastisch",
+    "lv": "fantástico",
+    "level": "A2"
+  },
+  {
+    "de": "Festival",
+    "de_article": "das",
+    "de_plural": "die Festivals",
+    "lv": "festival",
+    "level": "A2"
+  },
+  {
+    "de": "Fotoapparat",
+    "de_article": "der",
+    "de_plural": "die Fotoapparate",
+    "lv": "máquina fotográfica",
+    "level": "A2"
+  },
+  {
+    "de": "fotografieren",
+    "lv": "fotografar",
+    "level": "A2"
+  },
+  {
+    "de": "freitags",
+    "lv": "às sextas-feiras",
+    "level": "A2"
+  },
+  {
+    "de": "Fundsachen",
+    "de_article": "die",
+    "lv": "objetos achados",
+    "level": "A2"
+  },
+  {
+    "de": "Gabel",
+    "de_article": "die",
+    "de_plural": "die Gabeln",
+    "lv": "garfo",
+    "level": "A2"
+  },
+  {
+    "de": "Geldbörse",
+    "de_article": "die",
+    "de_plural": "die Geldbörsen",
+    "lv": "porta-moedas",
+    "level": "A2"
+  },
+  {
+    "de": "Grippe",
+    "de_article": "die",
+    "de_plural": "die Grippen",
+    "lv": "gripe",
+    "level": "A2"
+  },
+  {
+    "de": "Hamburger",
+    "de_article": "der",
+    "de_plural": "die Hamburger",
+    "lv": "hambúrguer",
+    "level": "A2"
+  },
+  {
+    "de": "Handwerker",
+    "de_article": "der",
+    "de_plural": "die Handwerker",
+    "lv": "artesão",
+    "level": "A2"
+  },
+  {
+    "de": "hoffentlich",
+    "lv": "oxalá",
+    "level": "A2"
+  },
+  {
+    "de": "Kenntnisse",
+    "de_article": "die",
+    "lv": "conhecimentos",
+    "level": "A2"
+  },
+  {
+    "de": "komisch",
+    "lv": "estranho",
+    "level": "A2"
+  },
+  {
+    "de": "kontrollieren",
+    "lv": "controlar",
+    "level": "A2"
+  },
+  {
+    "de": "Konzert",
+    "de_article": "das",
+    "de_plural": "die Konzerte",
+    "lv": "concerto",
+    "level": "A2"
+  },
+  {
+    "de": "Krankenpfleger",
+    "de_article": "der",
+    "de_plural": "die Krankenpfleger",
+    "lv": "enfermeiro",
+    "level": "A2"
+  },
+  {
+    "de": "Krimi",
+    "de_article": "der",
+    "de_plural": "die Krimis",
+    "lv": "policial",
+    "level": "A2"
+  },
+  {
+    "de": "Laptop",
+    "de_article": "der",
+    "de_plural": "die Laptops",
+    "lv": "portátil",
+    "level": "A2"
+  },
+  {
+    "de": "leidtun",
+    "lv": "lamentar",
+    "level": "A2"
+  },
+  {
+    "de": "Link",
+    "de_article": "der",
+    "de_plural": "die Links",
+    "lv": "ligação",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburg",
+    "lv": "Luxemburgo",
+    "level": "A2"
+  },
+  {
+    "de": "Luxemburger",
+    "de_article": "der",
+    "de_plural": "die Luxemburger",
+    "lv": "luxemburguês",
+    "level": "A2"
+  },
+  {
+    "de": "luxemburgisch",
+    "lv": "luxemburguês",
+    "level": "A2"
+  },
+  {
+    "de": "Mechaniker",
+    "de_article": "der",
+    "de_plural": "die Mechaniker",
+    "lv": "mecânico",
+    "level": "A2"
+  },
+  {
+    "de": "mittwochs",
+    "lv": "às quartas-feiras",
+    "level": "A2"
+  },
+  {
+    "de": "montags",
+    "lv": "às segundas-feiras",
+    "level": "A2"
+  },
+  {
+    "de": "Motorroller",
+    "de_article": "der",
+    "de_plural": "die Motorroller",
+    "lv": "scooter",
+    "level": "A2"
+  },
+  {
+    "de": "Name",
+    "de_article": "der",
+    "de_plural": "die Namen",
+    "lv": "nome",
+    "level": "A2"
+  },
+  {
+    "de": "nebenan",
+    "lv": "ao lado",
+    "level": "A2"
+  },
+  {
+    "de": "Nudel",
+    "de_article": "die",
+    "de_plural": "die Nudeln",
+    "lv": "massa",
+    "level": "A2"
+  },
+  {
+    "de": "nächste",
+    "lv": "próximo",
+    "level": "A2"
+  },
+  {
+    "de": "online",
+    "lv": "online",
+    "level": "A2"
+  },
+  {
+    "de": "planen",
+    "lv": "planear",
+    "level": "A2"
+  },
+  {
+    "de": "Polizist",
+    "de_article": "der",
+    "de_plural": "die Polizisten",
+    "lv": "polícia",
+    "level": "A2"
+  },
+  {
+    "de": "Poster",
+    "de_article": "das",
+    "de_plural": "die Poster",
+    "lv": "póster",
+    "level": "A2"
+  },
+  {
+    "de": "preiswert",
+    "lv": "barato",
+    "level": "A2"
+  },
+  {
+    "de": "Produkt",
+    "de_article": "das",
+    "de_plural": "die Produkte",
+    "lv": "produto",
+    "level": "A2"
+  },
+  {
+    "de": "Projekt",
+    "de_article": "das",
+    "de_plural": "die Projekte",
+    "lv": "projeto",
+    "level": "A2"
+  },
+  {
+    "de": "Quiz",
+    "de_article": "das",
+    "de_plural": "die Quiz",
+    "lv": "concurso de perguntas",
+    "level": "A2"
+  },
+  {
+    "de": "Radio",
+    "de_article": "das",
+    "de_plural": "die Radios",
+    "lv": "rádio",
+    "level": "A2"
+  },
+  {
+    "de": "raus",
+    "lv": "fora",
+    "level": "A2"
+  },
+  {
+    "de": "Reinigung",
+    "de_article": "die",
+    "de_plural": "die Reinigungen",
+    "lv": "limpeza a seco",
+    "level": "A2"
+  },
+  {
+    "de": "renovieren",
+    "lv": "renovar",
+    "level": "A2"
+  },
+  {
+    "de": "Rezept",
+    "de_article": "das",
+    "de_plural": "die Rezepte",
+    "lv": "receita",
+    "level": "A2"
+  },
+  {
+    "de": "romantisch",
+    "lv": "romântico",
+    "level": "A2"
+  },
+  {
+    "de": "Rundgang",
+    "de_article": "der",
+    "de_plural": "die Rundgänge",
+    "lv": "volta",
+    "level": "A2"
+  },
+  {
+    "de": "samstags",
+    "lv": "aos sábados",
+    "level": "A2"
+  },
+  {
+    "de": "Schlafzimmer",
+    "de_article": "das",
+    "de_plural": "die Schlafzimmer",
+    "lv": "quarto",
+    "level": "A2"
+  },
+  {
+    "de": "Schweizer",
+    "de_article": "der",
+    "de_plural": "die Schweizer",
+    "lv": "suíço",
+    "level": "A2"
+  },
+  {
+    "de": "schweizerisch",
+    "lv": "suíço",
+    "level": "A2"
+  },
+  {
+    "de": "sonntags",
+    "lv": "aos domingos",
+    "level": "A2"
+  },
+  {
+    "de": "sportlich",
+    "lv": "desportivo",
+    "level": "A2"
+  },
+  {
+    "de": "Sportplatz",
+    "de_article": "der",
+    "de_plural": "die Sportplätze",
+    "lv": "campo de jogos",
+    "level": "A2"
+  },
+  {
+    "de": "Stadtplan",
+    "de_article": "der",
+    "de_plural": "die Stadtpläne",
+    "lv": "mapa da cidade",
+    "level": "A2"
+  },
+  {
+    "de": "Star",
+    "de_article": "der",
+    "de_plural": "die Stars",
+    "lv": "estrela",
+    "level": "A2"
+  },
+  {
+    "de": "Stockwerk",
+    "de_article": "das",
+    "de_plural": "die Stockwerke",
+    "lv": "andar",
+    "level": "A2"
+  },
+  {
+    "de": "stressig",
+    "lv": "stressante",
+    "level": "A2"
+  },
+  {
+    "de": "super",
+    "lv": "ótimo",
+    "level": "A2"
+  },
+  {
+    "de": "Supermarkt",
+    "de_article": "der",
+    "de_plural": "die Supermärkte",
+    "lv": "supermercado",
+    "level": "A2"
+  },
+  {
+    "de": "Suppe",
+    "de_article": "die",
+    "de_plural": "die Suppen",
+    "lv": "sopa",
+    "level": "A2"
+  },
+  {
+    "de": "surfen",
+    "lv": "navegar",
+    "level": "A2"
+  },
+  {
+    "de": "sympathisch",
+    "lv": "simpático",
+    "level": "A2"
+  },
+  {
+    "de": "Süßigkeiten",
+    "de_article": "die",
+    "lv": "doces",
+    "level": "A2"
+  },
+  {
+    "de": "Tablet",
+    "de_article": "das",
+    "de_plural": "die Tablets",
+    "lv": "tablet",
+    "level": "A2"
+  },
+  {
+    "de": "Taschengeld",
+    "de_article": "das",
+    "de_plural": "die Taschengelder",
+    "lv": "semanada",
+    "level": "A2"
+  },
+  {
+    "de": "Team",
+    "de_article": "das",
+    "de_plural": "die Teams",
+    "lv": "equipa",
+    "level": "A2"
+  },
+  {
+    "de": "Techniker",
+    "de_article": "der",
+    "de_plural": "die Techniker",
+    "lv": "técnico",
+    "level": "A2"
+  },
+  {
+    "de": "Tipp",
+    "de_article": "der",
+    "de_plural": "die Tipps",
+    "lv": "dica",
+    "level": "A2"
+  },
+  {
+    "de": "typisch",
+    "lv": "típico",
+    "level": "A2"
+  },
+  {
+    "de": "Umzug",
+    "de_article": "der",
+    "de_plural": "die Umzüge",
+    "lv": "mudança",
+    "level": "A2"
+  },
+  {
+    "de": "Verspätung",
+    "de_article": "die",
+    "de_plural": "die Verspätungen",
+    "lv": "atraso",
+    "level": "A2"
+  },
+  {
+    "de": "viermal",
+    "lv": "quatro vezes",
+    "level": "A2"
+  },
+  {
+    "de": "vorher",
+    "lv": "antes",
+    "level": "A2"
+  },
+  {
+    "de": "vorn",
+    "lv": "à frente",
+    "level": "A2"
+  },
+  {
+    "de": "wenigstens",
+    "lv": "pelo menos",
+    "level": "A2"
+  },
+  {
+    "de": "Winter",
+    "de_article": "der",
+    "de_plural": "die Winter",
+    "lv": "inverno",
+    "level": "A2"
+  },
+  {
+    "de": "wirklich",
+    "lv": "realmente",
+    "level": "A2"
+  },
+  {
+    "de": "Witz",
+    "de_article": "der",
+    "de_plural": "die Witze",
+    "lv": "piada",
+    "level": "A2"
+  },
+  {
+    "de": "witzig",
+    "lv": "engraçado",
+    "level": "A2"
+  },
+  {
+    "de": "Wohnzimmer",
+    "de_article": "das",
+    "de_plural": "die Wohnzimmer",
+    "lv": "sala de estar",
+    "level": "A2"
+  },
+  {
+    "de": "Wolke",
+    "de_article": "die",
+    "de_plural": "die Wolken",
+    "lv": "nuvem",
+    "level": "A2"
+  },
+  {
+    "de": "Workshop",
+    "de_article": "der",
+    "de_plural": "die Workshops",
+    "lv": "oficina",
+    "level": "A2"
+  },
+  {
+    "de": "Wunsch",
+    "de_article": "der",
+    "de_plural": "die Wünsche",
+    "lv": "desejo",
+    "level": "A2"
+  },
+  {
+    "de": "Wurst",
+    "de_article": "die",
+    "de_plural": "die Würste",
+    "lv": "salsicha",
+    "level": "A2"
+  },
+  {
+    "de": "wünschen",
+    "lv": "desejar",
+    "level": "A2"
+  },
+  {
+    "de": "Zahl",
+    "de_article": "die",
+    "de_plural": "die Zahlen",
+    "lv": "número",
+    "level": "A2"
+  },
+  {
+    "de": "Zahn",
+    "de_article": "der",
+    "de_plural": "die Zähne",
+    "lv": "dente",
+    "level": "A2"
+  },
+  {
+    "de": "zeigen",
+    "lv": "mostrar",
+    "level": "A2"
+  },
+  {
+    "de": "Zeitschrift",
+    "de_article": "die",
+    "de_plural": "die Zeitschriften",
+    "lv": "revista",
+    "level": "A2"
+  },
+  {
+    "de": "Zelt",
+    "de_article": "das",
+    "de_plural": "die Zelte",
+    "lv": "tenda",
+    "level": "A2"
+  },
+  {
+    "de": "Zentrum",
+    "de_article": "das",
+    "de_plural": "die Zentren",
+    "lv": "centro",
+    "level": "A2"
+  },
+  {
+    "de": "Zettel",
+    "de_article": "der",
+    "de_plural": "die Zettel",
+    "lv": "papelinho",
+    "level": "A2"
+  },
+  {
+    "de": "Österreich",
+    "lv": "Áustria",
+    "level": "A2"
+  },
+  {
+    "de": "Österreicher",
+    "de_article": "der",
+    "de_plural": "die Österreicher",
+    "lv": "austríaco",
+    "level": "A2"
+  },
+  {
+    "de": "österreichisch",
+    "lv": "austríaco",
+    "level": "A2"
   }
 ];
 
