@@ -82280,7 +82280,7 @@ const B1_WORDS = [
     "de": "Prost",
     "de_article": "das",
     "de_plural": "die Proste",
-    "lv": "prieka!",
+    "lv": "priekā!",
     "level": "B1"
   },
   {

@@ -51404,7 +51404,7 @@ const A2_WORDS = [
     "de": "Nudel",
     "de_article": "die",
     "de_plural": "die Nudeln",
-    "lv": "nūdele",
+    "lv": "nūdeles",
     "level": "A2"
   },
   {

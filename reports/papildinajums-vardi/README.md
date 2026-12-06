@@ -39,3 +39,9 @@
 - 1402 IS tulkojumi pievienoti data/is/{a1,a2,b1,b2}.js beigās (a1 702→781, a2 1638→1764, b1 3359→3796, b2 2114→2874); esošie ieraksti nemainīti.
 - OWNER lēmumi: owner-lemumi-is-jaunie-vardi.json (1402 APSTIPRINĀT). Avoti: VASAORDABOK-DE-IS (DE→IS 629, IS→DE 77), tīmeklis 2 (Landsbankinn: veltureikningur; EU-OSHA tēzaurs: starfsmannaráð), AI melnraksts 694 (OWNER apstiprināts). Visas formas pārbaudītas BÍN.
 - Skripts: skripti/apply_is.py. Pārbaude: visi 4 faili parsējas; smoke-test-ui --lang=is — tās pašas 4 vecās routing piezīmes kā main.
+
+## LV pārbaude tezaurs.lv (2026-12-06)
+Visi 1402 jaunie LV vārdi pārbaudīti tezaurs.lv (esamība, forma, stila atzīmes). OWNER lēmums: labot 4 —
+Prost „prieka!” → „priekā!”, Nudel „nūdele” → „nūdeles”, davonkommen „izsprukt” → „tikt cauri sveikā”,
+durchgeknallt „sajucis” → „prātā sajucis”; pārējie ieteikumi (meistarot, blenzt, ķiķināt, paļaušanās,
+burvestība, ielaušanās, murgs, muiža, apartaments, blogs) — atstāt kā ir. Nozīme nemainās — valodu tulkojumi netiek ietekmēti.
