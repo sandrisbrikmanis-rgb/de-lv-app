@@ -1,0 +1,481 @@
+id	de	es	es_article	es_gender	es_plural	pos	rule	card	note
+b1:71	abschaffen	abolir				v			
+b1:72	Abschied	despedida	la	f	las despedidas	n			
+b1:76	abseits	al margen				adv	R3-EXPR		
+b1:78	Absender	remitente	el/la	mf	los/las remitentes	n			
+b1:81	Absicht	intención	la	f	las intenciones	n			
+b1:83	absolvieren	terminar los estudios				v	R3-EXPR		
+b1:84	absperren	acordonar				v			
+b1:87	abstatten	hacer una visita				v	R3-EXPR		
+b1:88	abstürzen	estrellarse				v			
+b1:89	abwechseln	alternar				v			
+b1:93	Agentur	agencia	la	f	las agencias	n			
+b1:94	Abwesenheit	ausencia	la	f	las ausencias	n			
+b1:95	abziehen	restar				v			
+b1:96	Ader	vena	la	f	las venas	n			Weitere Blutgefäße ohne Spezifizierung bleiben offen.
+b1:97	adrett	aseado				adj			
+b1:99	Aggression	agresión	la	f	las agresiones	n			
+b1:100	aggressiv	agresivo				adj			
+b1:101	Ähnlichkeit	semejanza	la	f	las semejanzas	n			
+b1:102	akut	agudo				adj			
+b1:104	als ob	como si				conj			
+b1:105	altmodisch	anticuado				adj			
+b1:110	angeregt	animado				adj			
+b1:111	angesichts	teniendo en cuenta				prep	R3-EXPR		
+b1:115	Anklang	acogida	la	f	las acogidas	n			Hier die Reaktion auf einen Vorschlag oder ein Angebot.
+b1:116	anknüpfen	vincular				v			
+b1:117	Anlauf	carrera de impulso	la	f	las carreras de impulso	n	R3-EXPR		
+b1:128	Anprobe	prueba de ropa	la	f	las pruebas de ropa	n	R3-EXPR		
+b1:129	Anrede	fórmula de tratamiento	la	f	las fórmulas de tratamiento	n	R3-EXPR		
+b1:131	anregend	estimulante				adj			
+b1:132	Anregung	sugerencia	la	f	las sugerencias	n			
+b1:133	anrichten	causar				v			Hier Schaden oder negative Folgen verursachen.
+b1:134	Anruf	llamada	la	f	las llamadas	n			
+b1:135	Ansager	locutor	el	m	los locutores	n			
+b1:136	anschaulich	ilustrativo				adj			
+b1:143	Ansehen	reputación	la	f	las reputaciones	n			
+b1:148	anspielen	insinuar				v			
+b1:149	anstiften	instigar				v			
+b1:150	Anstoß	estímulo	el	m	los estímulos	n			
+b1:151	anstößig	indecente				adj			
+b1:156	Antiquariat	librería de viejo	la	f	las librerías de viejo	n	R3-EXPR		Verkauft alte oder gebrauchte Bücher.
+b1:158	Antrieb	motor • impulso	el • el	m • m	los motores • los impulsos	n	R1		Antrieb als Maschine oder treibende Kraft. Die Bedeutung Gang bleibt offen.
+b1:159	Antritt	toma de posesión	la	f	las tomas de posesión	n	R3-EXPR		
+b1:161	Anweisung	instrucción	la	f	las instrucciones	n			
+b1:162	Anwender	usuario	el	m	los usuarios	n			
+b1:163	Anzahlung	anticipo	el	m	los anticipos	n			
+b1:165	Arbeitslosigkeit	desempleo	el	m	los desempleos	n			
+b1:167	Arithmetik	aritmética	la	f		n			
+b1:169	Armut	pobreza	la	f	las pobrezas	n			
+b1:172	Ass	as	el	m	los ases	n			
+b1:173	Asyl	asilo	el	m	los asilos	n			
+b1:176	Attest	certificado médico	el	m	los certificados médicos	n	R3-EXPR		
+b1:177	Attribut	atributo	el	m	los atributos	n			
+b1:179	Auflauf	plato gratinado	el	m	los platos gratinados	n	R3-EXPR		
+b1:185	Aufschnitt	fiambre	el	m	los fiambres	n			
+b1:187	Aufschwung	auge	el	m	los auges	n			
+b1:188	Aufsehen	revuelo	el	m	los revuelos	n			Aufsehen, das öffentliche Aufmerksamkeit erregt.
+b1:189	Aufsicht	supervisión	la	f	las supervisiones	n			
+b1:190	Aufstieg	ascenso	el	m	los ascensos	n			
+b1:191	Auftrag	encargo	el	m	los encargos	n			
+b1:195	von klein auf	desde la infancia				adv			
+b1:198	sich aufhalten	permanecer				v			
+b1:199	Nudelauflauf	gratinado de pasta	el	m	los gratinados de pasta	n	R3-EXPR		
+b1:202	Augenklinik	clínica oftalmológica	la	f	las clínicas oftalmológicas	n	R3-EXPR		
+b1:204	außerhalb	fuera de				prep	R3-EXPR		
+b1:205	äußerlich	externo				adj			
+b1:207	sich äußern	expresarse				v			
+b1:208	äußerst	extremadamente				adv			
+b1:209	Aussicht	vista • perspectiva	la • la	f • f	las vistas • las perspectivas	n	R1		Ausblick oder Aussicht auf ein künftiges Ergebnis.
+b1:210	Aussichtsturm	torre de observación	la	f	las torres de observación	n	R3-EXPR		
+b1:211	Aussprache	pronunciación	la	f	las pronunciaciones	n			
+b1:213	ausstellen	expedir • exponer				v	R1		Ein Dokument ausstellen oder etwas öffentlich zeigen.
+b1:215	sich ausstrecken	estirarse				v			
+b1:217	austrocknen	secarse				v			
+b1:218	ausüben	ejercer				v			Etwa einen Beruf oder eine Tätigkeit ausüben.
+b1:219	auswandern	emigrar				v			
+b1:220	Ausweg	salida	la	f	las salidas	n			Hier die Lösung für eine schwierige Lage.
+b1:222	sich ausweisen	identificarse				v			
+b1:224	ausziehbar	extensible				adj			
+b1:225	Auszug	extracto	el	m	los extractos	n			
+b1:226	Bankauszug	extracto bancario	el	m	los extractos bancarios	n	R3-EXPR		
+b1:227	Autoabgase	gases de escape	los	m	los gases de escape	n	R3-EXPR		
+b1:228	Autogeschäft	concesionario	el	m	los concesionarios	n			
+b1:229	Autorennen	carrera de coches	la	f	las carreras de coches	n	R3-EXPR		
+b1:230	Autoverleih	alquiler de coches	el	m	los alquileres de coches	n	R3-EXPR		
+b1:233	Badeort	balneario	el	m	los balnearios	n			
+b1:234	Bagger	excavadora	la	f	las excavadoras	n			
+b1:235	Güterbahnhof	estación de mercancías	la	f	las estaciones de mercancías	n	R3-EXPR		
+b1:236	Balken	viga	la	f	las vigas	n			
+b1:237	Faschingsball	baile de carnaval	el	m	los bailes de carnaval	n	R3-EXPR		
+b1:239	Fließband	cinta transportadora	la	f	las cintas transportadoras	n	R3-EXPR		
+b1:240	bange	asustado				adj			
+b1:241	Datenbank	base de datos	la	f	las bases de datos	n	R3-EXPR		
+b1:243	Barsch	perca	la	f	las percas	n			
+b1:245	Baskenmütze	boina	la	f	las boinas	n			
+b1:247	Baukosten	costes de construcción	los	m	los costes de construcción	n	R3-EXPR		
+b1:248	Baumrinde	corteza de árbol	la	f	las cortezas de árbol	n	R3-EXPR		
+b1:249	Baumstamm	tronco de árbol	el	m	los troncos de árbol	n	R3-EXPR		
+b1:250	Baumwipfel	copa del árbol	la	f	las copas del árbol	n	R3-EXPR		
+b1:251	Baumstumpf	tocón	el	m	los tocones	n			
+b1:252	Beamte	funcionario	el	m	los funcionarios	n			
+b1:256	Eierbecher	huevera	la	f	las hueveras	n			
+b1:257	Messbecher	vaso medidor	el	m	los vasos medidores	n	R3-EXPR		
+b1:264	sich bedienen	servirse				v			
+b1:265	Bedingung	condición	la	f	las condiciones	n			
+b1:267	bedrücken	agobiar				v			
+b1:273	befehlen	mandar				v			
+b1:275	Befinden	estado general	el	m	los estados generales	n	R3-EXPR		:Hier das allgemeine körperliche und seelische Befinden.
+b1:281	sich befreunden	hacerse amigo de				v	R3-EXPR		
+b1:282	befriedigen	satisfacer				v			
+b1:284	begabt	dotado				adj			
+b1:286	sich begeben	dirigirse				v			
+b1:288	Begegnung	encuentro	el	m	los encuentros	n			
+b1:290	begeistern	entusiasmar				v			
+b1:293	Begleiter	acompañante	el/la	mf	los/las acompañantes	n			
+b1:294	Begleitung	acompañamiento	el	m	los acompañamientos	n			
+b1:296	Begräbnis	funeral	el	m	los funerales	n			
+b1:303	behandeln	tratar				v			Hier medizinisch behandeln.
+b1:305	behaupten	afirmar				v			
+b1:307	behilflich	servicial				adj			
+b1:309	Behinderte	persona con discapacidad	la	f	las personas con discapacidad	n	R3-EXPR		
+b1:310	Behörde	organismo público	el	m	los organismos públicos	n	R3-EXPR		
+b1:313	Beifall	aplausos	los	m	los aplausos	n			
+b1:315	Beilage	guarnición	la	f	las guarniciones	n			
+b1:316	Beileid	condolencias	las	f	las condolencias	n			
+b1:317	Beiname	apodo	el	m	los apodos	n			
+b1:319	beiseite	aparte				adv			
+b1:320	beißend	mordaz				adj			
+b1:321	Beitrag	contribución	la	f	las contribuciones	n			
+b1:322	beitragen	contribuir				v			
+b1:324	bekämpfen	combatir				v			
+b1:326	Belag	revestimiento	el	m	los revestimientos	n			
+b1:331	beleidigen	ofender				v			
+b1:332	Beleidigung	insulto	el	m	los insultos	n			
+b1:334	Beleuchtung	iluminación	la	f	las iluminaciones	n			
+b1:335	beliebig	cualquiera				pron		FORM	Vor einem Singularnomen steht cualquier.
+b1:336	belohnen	recompensar				v			
+b1:337	bemerken	notar				v			
+b1:347	sich beraten	deliberar				v			
+b1:348	Berater	asesor	el	m	los asesores	n			
+b1:351	Berechnung	cálculo	el	m	los cálculos	n			
+b1:356	bereuen	arrepentirse				v			
+b1:357	Bergführer	guía de montaña	el/la	mf	los/las guías de montaña	n	R3-EXPR		
+b1:358	bergab	cuesta abajo				adv	R3-EXPR		
+b1:359	bergauf	cuesta arriba				adv	R3-EXPR		
+b1:360	Bergbahn	funicular • teleférico	el • el	m • m	los funiculares • los teleféricos	n	R1		Bahn am Hang oder Seilbahn.
+b1:361	bergig	montañoso				adj			
+b1:362	Bericht	informe	el	m	los informes	n			
+b1:364	Bernstein	ámbar	el	m	los ámbares	n			
+b1:365	Berufserfahrung	experiencia laboral	la	f		n	R3-EXPR		
+b1:366	Berufswahl	elección de profesión	la	f	las elecciones de profesión	n	R3-EXPR		
+b1:367	berufstätig	en activo				adj	R3-EXPR		
+b1:369	sich beruhigen	calmarse				v			
+b1:372	sich berühren	tocarse				v			Sich gegenseitig berühren oder aneinanderstoßen.
+b1:378	bescheiden	modesto				adj			
+b1:384	besehen	examinar				v			
+b1:388	besiegen	derrotar				v			
+b1:393	Besserung	mejora	la	f	las mejoras	n			
+b1:394	Bestandteil	componente	el	m	los componentes	n			
+b1:400	Besuchszeit	horario de visitas	el	m	los horarios de visitas	n	R3-EXPR		
+b1:402	Beton	hormigón	el	m	los hormigones	n			
+b1:403	betonen	recalcar				v			
+b1:407	betragen	ascender a				v	R3-EXPR		
+b1:411	betrübt	entristecido				adj			
+b1:413	Bettzeug	ropa de cama	la	f		n	R3-EXPR		
+b1:415	Beule	chichón	el	m	los chichones	n			
+b1:416	beunruhigen	preocupar				v			
+b1:418	Bevölkerung	población	la	f	las poblaciones	n			
+b1:426	bewirten	agasajar				v			
+b1:427	bewohnen	habitar				v			
+b1:429	Bewunderung	admiración	la	f	las admiraciones	n			
+b1:430	bewusst	consciente				adj			
+b1:431	bezeichnen	designar				v			
+b1:437	Biathlon	biatlón	el	m		n			
+b1:438	Bibel	Biblia	la	f	las Biblias	n			
+b1:439	Biber	castor	el	m	los castores	n			
+b1:441	Biskuit	bizcocho	el	m	los bizcochos	n			
+b1:442	Biss	mordisco	el	m	los mordiscos	n			
+b1:445	Binde	venda	la	f	las vendas	n			
+b1:447	Birke	abedul	el	m	los abedules	n			
+b1:448	Bierstube	cervecería	la	f	las cervecerías	n			
+b1:453	sich blamieren	hacer el ridículo				v	R3-EXPR		
+b1:455	Blase	vejiga	la	f	las vejigas	n			
+b1:456	blättern	hojear				v			
+b1:457	Blech	chapa metálica	la	f	las chapas metálicas	n	R3-EXPR		
+b1:458	Blei	plomo	el	m	los plomos	n			
+b1:461	Blinde	persona ciega	la	f	las personas ciegas	n	R3-EXPR		
+b1:462	blinken	parpadear				v			Hier das wiederholte Aufleuchten einer Lampe.
+b1:463	Blitzschlag	rayo	el	m	los rayos	n			Hier der einschlagende Blitz.
+b1:464	blitzen	relampaguear				v			
+b1:468	Blumenbeet	macizo de flores	el	m	los macizos de flores	n	R3-EXPR		
+b1:469	Blumenzwiebel	bulbo floral	el	m	los bulbos florales	n	R3-EXPR		
+b1:470	Blutdruck	presión arterial	la	f	las presiones arteriales	n	R3-EXPR		
+b1:472	blutig	sangriento				adj			
+b1:473	Bockwurst	salchicha	la	f	las salchichas	n			Gemeint ist eine deutsche Brühwurst.
+b1:474	Bogen	arco	el	m	los arcos	n			
+b1:475	Bohnenkaffee	café en grano	el	m	los cafés en grano	n	R3-EXPR		
+b1:476	bohren	taladrar				v			
+b1:477	Bohrer	broca	la	f	las brocas	n			Die Bohrspitze heißt broca, die Maschine taladro.
+b1:479	Bon	tique de caja	el	m	los tiques de caja	n	R3-EXPR		
+b1:480	Bootspartie	paseo en barca	el	m	los paseos en barca	n	R3-EXPR		
+b1:481	Bootsverleih	alquiler de barcas	el	m	los alquileres de barcas	n	R3-EXPR		
+b1:482	Botschaft	embajada	la	f	las embajadas	n			
+b1:483	Boutique	tienda de moda	la	f	las tiendas de moda	n	R3-EXPR		
+b1:484	Box	caja con tapa	la	f	las cajas con tapa	n	R3-EXPR		
+b1:485	Amateurboxer	boxeador aficionado	el	m	los boxeadores aficionados	n	R3-EXPR		
+b1:486	Berufsboxer	boxeador profesional	el	m	los boxeadores profesionales	n	R3-EXPR		
+b1:487	Boxring	cuadrilátero	el	m	los cuadriláteros	n			
+b1:489	Brand	incendio	el	m	los incendios	n			
+b1:490	Brathuhn	pollo asado	el	m	los pollos asados	n	R3-EXPR		
+b1:496	Breite	anchura	la	f	las anchuras	n			
+b1:497	Fußbremse	freno de pie	el	m	los frenos de pie	n	R3-EXPR		
+b1:498	Handbremse	freno de mano	el	m	los frenos de mano	n	R3-EXPR		
+b1:499	Notbremse	freno de emergencia	el	m	los frenos de emergencia	n	R3-EXPR		
+b1:500	brennend	ardiente				adj			
+b1:504	Briefpapier	papel de carta	el	m		n	R3-EXPR		
+b1:505	Brieftasche	cartera	la	f	las carteras	n			
+b1:507	Brosche	broche	el	m	los broches	n			
+b1:508	Brotkruste	corteza de pan	la	f	las cortezas de pan	n	R3-EXPR		
+b1:509	Bruch	fractura	la	f	las fracturas	n			
+b1:511	Brühwürfel	pastilla de caldo	la	f	las pastillas de caldo	n	R3-EXPR		
+b1:512	brüllen	rugir				v			
+b1:513	brummen	zumbar				v			
+b1:515	brutal	brutal				adj			
+b1:516	Buchmesse	feria del libro	la	f	las ferias del libro	n	R3-EXPR		
+b1:519	Bucht	bahía	la	f	las bahías	n			
+b1:520	Buchweizen	trigo sarraceno	el	m		n	R3-EXPR		
+b1:524	Bulette	filete ruso	el	m	los filetes rusos	n	R3-EXPR		:Hier flach geformtes Hackfleisch, wie bei der deutschen Bulette.
+b1:525	Bulle	toro	el	m	los toros	n			
+b1:527	Bündel	manojo	el	m	los manojos	n			
+b1:533	Cabriolet	descapotable	el	m	los descapotables	n			
+b1:534	Camp	campamento	el	m	los campamentos	n			
+b1:535	Cartoon	caricatura	la	f	las caricaturas	n			
+b1:536	Casting	audición	la	f	las audiciones	n			:Hier das Vorsprechen zur Auswahl für eine Rolle.
+b1:537	Cello	violonchelo	el	m	los violonchelos	n			
+b1:538	Champagner	champán	el	m	los champanes	n			
+b1:539	Chaos	caos	el	m		n			
+b1:541	chemisch	químico				adj			
+b1:542	Chip	chip	el	m	los chips	n			
+b1:543	Chipkarte	tarjeta con chip	la	f	las tarjetas con chip	n	R3-EXPR		
+b1:544	Chirurg	cirujano	el	m	los cirujanos	n			
+b1:546	Clip	clip	el	m	los clips	n			
+b1:548	College	colegio universitario	el	m	los colegios universitarios	n	R3-EXPR		:Der genaue Einrichtungstyp hängt vom Land ab.
+b1:550	Cursor	cursor	el	m	los cursores	n			
+b1:551	Dachboden	desván	el	m	los desvanes	n			
+b1:554	daheim	en casa				adv	R3-EXPR		
+b1:557	Damespiel	damas	las	f	las damas	n			
+b1:560	dankbar	agradecido				adj			
+b1:562	daraus	de eso				expr	R3-EXPR		
+b1:566	dasselbe	lo mismo				pron	R3-EXPR		
+b1:567	Dauer	duración	la	f	las duraciones	n			
+b1:568	Daumen	pulgar	el	m	los pulgares	n			
+b1:569	dazwischen	en medio				adv	R3-EXPR		
+b1:571	Definition	definición	la	f	las definiciones	n			
+b1:572	Demokratie	democracia	la	f	las democracias	n			
+b1:573	demokratisch	democrático				adj			
+b1:575	demonstrieren	demostrar				v			
+b1:576	Denkmal	monumento	el	m	los monumentos	n			
+b1:581	Detektiv	detective	el/la	mf	los/las detectives	n			
+b1:582	Dialog	diálogo	el	m	los diálogos	n			
+b1:583	Diät	dieta	la	f	las dietas	n			
+b1:584	dicht	denso				adj			
+b1:585	Dichter	poeta	el	m	los poetas	n			
+b1:590	Dienstreise	viaje de trabajo	el	m	los viajes de trabajo	n	R3-EXPR		
+b1:591	dieselbe	la misma				pron	R3-EXPR		
+b1:592	Diktat	dictado	el	m	los dictados	n			
+b1:593	diktieren	dictar				v			
+b1:594	Diplom	diploma	el	m	los diplomas	n		GENDER	Diploma ist trotz der Endung -a männlich.
+b1:597	Disziplin	disciplina	la	f	las disciplinas	n			
+b1:598	Dolmetscher	intérprete	el/la	mf	los/las intérpretes	n			
+b1:599	Domino	dominó	el	m	los dominós	n			
+b1:600	Donner	trueno	el	m	los truenos	n			
+b1:603	Drachen	dragón	el	m	los dragones	n			
+b1:604	Draht	alambre	el	m	los alambres	n			
+b1:605	Drama	drama	el	m	los dramas	n		GENDER	Drama ist trotz der Endung -a männlich.
+b1:606	Drehbuch	guion	el	m	los guiones	n			Guion wird ohne Akzent geschrieben.
+b1:607	Dreieck	triángulo	el	m	los triángulos	n			
+b1:608	dreifach	triple				adj			
+b1:610	zu dritt	entre tres				adv			
+b1:611	drittens	en tercer lugar				adv	R3-EXPR		
+b1:613	Drogerie	droguería	la	f	las droguerías	n		FALSE	Droguería verkauft Haushalts- und Pflegeartikel. Eine Apotheke ist eine farmacia.
+b1:615	Druck	presión	la	f	las presiones	n			
+b1:617	Laserdrucker	impresora láser	la	f	las impresoras láser	n	R3-EXPR		
+b1:618	Duft	aroma	el	m	los aromas	n			
+b1:619	duften	oler bien				v	R3-EXPR		
+b1:620	Dummheit	estupidez	la	f	las estupideces	n			
+b1:623	Duo	dúo	el	m	los dúos	n			
+b1:624	Durcheinander	desorden	el	m	los desordenes	n			
+b1:626	Durchfall	diarrea	la	f	las diarreas	n			
+b1:627	durchfallen	suspender				v			Hier eine Prüfung nicht bestehen.
+b1:629	Durchgang	pasadizo	el	m	los pasadizos	n			
+b1:630	durchgehen	atravesar				v			
+b1:631	durchhalten	aguantar hasta el final				v	R3-EXPR		
+b1:633	durchlassen	dejar pasar				v	R3-EXPR		
+b1:634	durchlesen	leer entero				v	R3-EXPR		
+b1:635	Durchschnitt	media	la	f	las medias	n			Hier der statistische Mittelwert.
+b1:636	durchsichtig	transparente				adj			
+b1:637	düster	sombrío				adj			
+b1:638	Dutzend	docena	la	f	las docenas	n			
+b1:639	duzen	tutear				v			
+b1:640	Ebene	llanura	la	f	las llanuras	n			
+b1:641	eckig	anguloso				adj			
+b1:643	effektiv	eficaz				adj			
+b1:646	ehemals	antiguamente				adv			
+b1:647	eher	más bien				adv	R3-EXPR		
+b1:648	Ehre	honor	el	m	los honores	n			
+b1:649	Eiche	roble	el	m	los robles	n			
+b1:650	Eichhörnchen	ardilla	la	f	las ardillas	n			
+b1:652	Eifersucht	celos	los	m	los celos	n			
+b1:653	eigen	propio				adj			
+b1:657	sich eignen	servir				v			Für einen Zweck geeignet sein.
+b1:660	einatmen	inhalar				v			
+b1:661	Einbahnstraße	calle de sentido único	la	f	las calles de sentido único	n	R3-EXPR		
+b1:663	sich einbilden	imaginarse				v			
+b1:664	einbrechen	entrar por la fuerza				v	R3-EXPR		
+b1:666	Eindruck	impresión	la	f	las impresiones	n			
+b1:668	einerseits	por un lado				adv	R3-EXPR		
+b1:669	Einfahrt	acceso de vehículos	el	m	los accesos de vehículos	n	R3-EXPR		
+b1:670	einfallen	ocurrirse				v		FORM	Der Einfall ist Subjekt, etwa se me ocurre una idea.
+b1:671	einfarbig	monocromo				adj			
+b1:672	Einfluss	influencia	la	f	las influencias	n			
+b1:676	sich eingewöhnen	acostumbrarse				v			
+b1:680	Längeneinheit	unidad de longitud	la	f	las unidades de longitud	n	R3-EXPR		
+b1:685	sich einigen	ponerse de acuerdo				v	R3-EXPR		
+b1:686	einigermaßen	más o menos				adv	R3-EXPR		
+b1:688	einjährig	anual				adj			
+b1:693	sich einmischen	entrometerse				v			
+b1:694	Einnahme	ingresos	los	m	los ingresos	n			
+b1:699	einrichten	amueblar				v			
+b1:703	einschließen	encerrar • incluir				v	R1		Jemanden einschließen oder etwas einbeziehen.
+b1:707	einseitig	unilateral				adj			
+b1:709	einsperren	encerrar				v			
+b1:710	einst	antaño				adv			
+b1:713	einstöckig	de una planta				adj	R3-EXPR		
+b1:719	einwandern	inmigrar				v			
+b1:722	Einzelkind	hijo único	el	m	los hijos únicos	n	R3-EXPR		
+b1:725	Eisbahn	pista de hielo	la	f	las pistas de hielo	n	R3-EXPR		
+b1:726	Eisberg	iceberg	el	m	los icebergs	n			
+b1:727	Eisdiele	heladería	la	f	las heladerías	n			
+b1:728	Eisen	hierro	el	m	los hierros	n			
+b1:729	eisern	férreo				adj			
+b1:731	Eiskunstlauf	patinaje artístico	el	m		n	R3-EXPR		
+b1:732	Eiszapfen	carámbano	el	m	los carámbanos	n			
+b1:733	Eiweiß	proteína	la	f	las proteínas	n			
+b1:734	Elch	alce	el	m	los alces	n			
+b1:735	Elektrizität	electricidad	la	f	las electricidades	n			
+b1:736	Element	elemento	el	m	los elementos	n			
+b1:737	elementar	elemental				adj			
+b1:738	Elend	miseria	la	f	las miserias	n			
+b1:741	Empfänger	destinatario	el	m	los destinatarios	n			
+b1:742	Empfehlung	recomendación	la	f	las recomendaciones	n			
+b1:747	Endstation	estación terminal	la	f	las estaciones terminales	n	R3-EXPR		
+b1:748	Energiequelle	fuente de energía	la	f	las fuentes de energía	n	R3-EXPR		
+b1:749	Ensemble	conjunto	el	m	los conjuntos	n			Hier eine Gruppe von Musikern oder Darstellern.
+b1:751	sich entfernen	alejarse				v			
+b1:753	entgegen	hacia				prep			Richtung auf jemanden oder etwas zu.
+b1:761	entsprechen	corresponder a				v	R3-EXPR		
+b1:763	enttäuschen	decepcionar				v			
+b1:765	sich entwickeln	desarrollarse				v			
+b1:766	erben	heredar				v			
+b1:767	erblicken	divisar				v			
+b1:769	Erdbeben	terremoto	el	m	los terremotos	n			
+b1:770	Walderdbeere	fresa silvestre	la	f	las fresas silvestres	n	R3-EXPR		
+b1:771	Erdnuss	cacahuete	el	m	los cacahuetes	n			
+b1:772	Erdöl	petróleo	el	m	los petróleos	n			
+b1:774	Ereignis	acontecimiento	el	m	los acontecimientos	n			
+b1:776	Erfindung	invención	la	f	las invenciones	n			
+b1:777	erfolglos	infructuoso				adj			
+b1:778	erfolgreich	exitoso				adj		FALSE	Éxito bedeutet Erfolg. Ein Ausgang heißt salida.
+b1:781	erfrieren	morir de frío				v	R3-EXPR		
+b1:783	sich erfrischen	refrescarse				v			
+b1:785	sich erfüllen	cumplirse				v			
+b1:786	ergänzen	complementar				v			
+b1:790	sich erhalten	conservarse				v			
+b1:794	erkalten	enfriarse				v			
+b1:796	erkranken	enfermar				v			
+b1:798	erleben	experimentar				v			
+b1:800	erleichtern	facilitar				v			
+b1:802	ermöglichen	posibilitar				v			
+b1:803	ermüden	cansar				v			
+b1:805	ermutigen	alentar				v			
+b1:807	sich ernähren	alimentarse				v			
+b1:808	Ernährung	nutrición	la	f	las nutriciones	n			
+b1:810	Ernte	cosecha	la	f	las cosechas	n			
+b1:811	ernten	cosechar				v			
+b1:814	erraten	adivinar				v			
+b1:817	Ersatzteil	pieza de recambio	la	f	las piezas de recambio	n	R3-EXPR		
+b1:819	erschöpft	exhausto				adj			
+b1:820	erschrecken	asustarse				v			
+b1:822	Erstaunen	asombro	el	m	los asombros	n			
+b1:825	ertrinken	ahogarse				v			
+b1:829	Erwartung	expectativa	la	f	las expectativas	n			
+b1:831	erweitern	ampliar				v			
+b1:840	euretwegen	por vosotros				expr	R3-EXPR		
+b1:841	eventuell	posiblemente				adv			
+b1:842	ewig	eterno				adj			
+b1:848	Explosion	explosión	la	f	las explosiones	n			
+b1:851	extrem	extremo				adj			
+b1:852	Facharbeiter	trabajador cualificado	el	m	los trabajadores cualificados	n	R3-EXPR		
+b1:853	Facharzt	médico especialista	el	m	los médicos especialistas	n	R3-EXPR		
+b1:854	Fachgeschäft	tienda especializada	la	f	las tiendas especializadas	n	R3-EXPR		
+b1:855	fade	soso				adj			Sowohl fade im Geschmack als auch langweilig.
+b1:859	Fahrerlaubnis	permiso de conducir	el	m	los permisos de conducir	n	R3-EXPR		
+b1:861	Falle	trampa	la	f	las trampas	n			
+b1:863	Fallschirm	paracaídas	el	m	los paracaídas	n			Im Singular und Plural gleich.
+b1:864	Falte	arruga	la	f	las arrugas	n			
+b1:866	Farbfilm	película en color	la	f	las películas en color	n	R3-EXPR		
+b1:868	Fass	barril	el	m	los barriles	n			
+b1:870	fasten	ayunar				v			
+b1:871	faszinieren	fascinar				v			
+b1:873	faulenzen	holgazanear				v			
+b1:874	Faulheit	pereza	la	f	las perezas	n			
+b1:876	faxen	enviar por fax				v	R3-EXPR		
+b1:877	Feder	pluma	la	f	las plumas	n			
+b1:878	feierlich	solemne				adj			
+b1:879	Feige	higo	el	m	los higos	n			
+b1:882	Feinwäsche	ropa delicada	la	f		n	R3-EXPR		
+b1:884	Ferienkurs	curso de vacaciones	el	m	los cursos de vacaciones	n	R3-EXPR		
+b1:885	fernbleiben	no asistir				v	R3-EXPR		
+b1:887	Ferse	talón	el	m	los talones	n			
+b1:891	festlich	festivo				adj			
+b1:893	feststellen	constatar				v			
+b1:896	filtern	filtrar				v			
+b1:897	finanzieren	financiar				v			
+b1:898	Fingerhut	dedal	el	m	los dedales	n			
+b1:900	Firmenchef	gerente de empresa	el/la	mf	los/las gerentes de empresa	n	R3-EXPR		
+b1:901	Baufirma	empresa constructora	la	f	las empresas constructoras	n	R3-EXPR		
+b1:902	Fischgericht	plato de pescado	el	m	los platos de pescado	n	R3-EXPR		
+b1:905	Flamme	llama	la	f	las llamas	n			
+b1:906	Fledermaus	murciélago	el	m	los murciélagos	n			
+b1:908	flicken	remendar				v			
+b1:909	Flieder	lila	la	f	las lilas	n			
+b1:912	fließend	fluido				adj			
+b1:915	Flocke	copo	el	m	los copos	n			
+b1:916	Floh	pulga	la	f	las pulgas	n			
+b1:917	Floß	balsa	la	f	las balsas	n			
+b1:918	Flöte	flauta	la	f	las flautas	n			
+b1:920	Flucht	huida	la	f	las huidas	n			
+b1:921	Flüchtling	refugiado	el	m	los refugiados	n			
+b1:922	Flügel	ala	el	f	las alas	n		GENDER	Ala ist feminin. Im Plural las alas.
+b1:923	Fluggast	pasajero de avión	el	m	los pasajeros de avión	n	R3-EXPR		
+b1:924	Flugschein	billete de avión	el	m	los billetes de avión	n	R3-EXPR		
+b1:928	Fohlen	potro	el	m	los potros	n			
+b1:930	Folie	lámina	la	f	las láminas	n			Für Aluminiumfolie ausdrücklich lámina de aluminio.
+b1:933	formatieren	formatear				v			
+b1:936	fortbleiben	no acudir				v	R3-EXPR		
+b1:939	Fortschritt	progreso	el	m	los progresos	n			
+b1:941	Frauenarzt	ginecólogo	el	m	los ginecólogos	n			
+b1:942	Frauenmannschaft	equipo femenino	el	m	los equipos femeninos	n	R3-EXPR		
+b1:944	Freie	aire libre	el	m		n	R3-EXPR		
+b1:945	Freikarte	entrada gratuita	la	f	las entradas gratuitas	n	R3-EXPR		
+b1:949	Fremdenführer	guía turístico	el	m	los guías turísticos	n	R3-EXPR		
+b1:950	Fremdwort	extranjerismo	el	m	los extranjerismos	n			
+b1:951	fressen	devorar				v			
+b1:952	freundschaftlich	amistoso				adj			
+b1:954	Frische	frescura	la	f	las frescuras	n			
+b1:955	Frist	plazo	el	m	los plazos	n			
+b1:957	Frost	helada	la	f	las heladas	n			
+b1:958	fruchtbar	fértil				adj			
+b1:960	Fuchsbau	madriguera de zorro	la	f	las madrigueras de zorro	n	R3-EXPR		
+b1:962	Führung	dirección	la	f	las direcciones	n			
+b1:964	sich füllen	llenarse				v			
+b1:965	Fund	hallazgo	el	m	los hallazgos	n			
+b1:966	Fundbüro	oficina de objetos perdidos	la	f	las oficinas de objetos perdidos	n	R3-EXPR		
+b1:967	Funke	chispa	la	f	las chispas	n			
+b1:970	Fußballelf	equipo de fútbol	el	m	los equipos de fútbol	n	R3-EXPR		
+b1:971	Fußnote	nota al pie	la	f	las notas al pie	n	R3-EXPR		
+b1:972	Futter	pienso	el	m	los piensos	n			
+b1:974	gähnen	bostezar				v			
+b1:975	Gänsebraten	ganso asado	el	m	los gansos asados	n	R3-EXPR		
+b1:977	Gänsehaut	piel de gallina	la	f		n	R3-EXPR		
+b1:978	ganztägig	de jornada completa				adj	R3-EXPR		
+b1:979	Garantie	garantía	la	f	las garantías	n			
+b1:981	Garnele	gamba	la	f	las gambas	n			
+b1:983	Gasfeuerzeug	mechero de gas	el	m	los mecheros de gas	n	R3-EXPR		
+b1:984	Gasgeruch	olor a gas	el	m	los olores a gas	n	R3-EXPR		
+b1:985	Gashahn	llave de gas	la	f	las llaves de gas	n	R3-EXPR		
+b1:986	Gasherd	cocina de gas	la	f	las cocinas de gas	n	R3-EXPR		
+b1:987	Gästebuch	libro de visitas	el	m	los libros de visitas	n	R3-EXPR		
+b1:988	Gastfamilie	familia anfitriona	la	f	las familias anfitrionas	n	R3-EXPR		
+b1:989	Gastfreundschaft	hospitalidad	la	f	las hospitalidades	n			
