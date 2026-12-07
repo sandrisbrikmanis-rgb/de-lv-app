@@ -1,0 +1,477 @@
+id	de	es	es_article	es_gender	es_plural	pos	rule	card	note
+a1:31	anhalten	parar				v			
+a2:121	aufhören	dejar de				v	R2-SYN	FORM	Dejar de steht vor dem Infinitiv der unterbrochenen Tätigkeit.
+a2:1373	stehen bleiben	detenerse				v	R2-DUP		
+a2:1392	stoppen	detener				v	R2-SYN		
+b1:1188	haltmachen	detenerse				v	R2-DUP		
+a1:715	aussehen	tener aspecto de				v	R2-SYN		
+b2:465	dünken	parecer				v			
+a1:580	Stück	pedazo	el	m	los pedazos	n			
+b1:506	Brocken	trozo	el	m	los trozos	n	R2-SYN		
+a1:98	bitten	pedir				v		PAIR	Pedir heißt um etwas bitten. Preguntar heißt eine Frage stellen.
+a2:113	auffordern	instar				v	R2-SYN		
+a2:242	bestellen	encargar				v	R2-SYN		
+a1:133	denken	pensar				v			
+a2:927	meinen	opinar				v	R2-SYN		
+a1:6	klein	pequeño				adj	R2-DUP		
+a2:1628	klein	pequeño				adj	R2-DUP		
+b1:1075	gering	escaso				adj	R2-SYN		
+a1:620	verlieren	perder				v	R2-DUP		
+a2:1520	verpassen	perder				v	R2-DUP		Einen Bus, Zug oder Termin verpassen.
+b1:3098	versäumen	perder				v	R2-DUP		Einen Termin oder eine Gelegenheit versäumen.
+b2:2299	unterliegen	perder				v	R2-DUP		Gegen jemanden verlieren.
+b2:536	einbüßen	sufrir pérdidas				v	R3-EXPR		
+a1:101	bleiben	quedarse				v	R2-SYN		
+b2:1954	verweilen	permanecer				v			
+a1:402	Mensch	persona	la	f	las personas	n	R2-DUP		
+a1:473	Person	persona	la	f	las personas	n	R2-DUP		
+a1:94	Bitte	petición	la	f	las peticiones	n	R2-DUP		
+a2:257	Bitte	petición	la	f	las peticiones	n	R2-DUP		
+b1:178	Aufforderung	llamamiento	el	m	los llamamientos	n	R2-SYN		
+a1:391	malen	pintar				v			
+a2:66	anstreichen	pintar • subrayar				v	R1		Einen Anstrich auftragen oder mit einem Strich hervorheben.
+a1:66	Schwimmbad	piscina	la	f	las piscinas	n	R2-DUP		
+a2:1266	Schwimmbecken	piscina	la	f	las piscinas	n	R2-DUP		
+b1:258	Becken	vaso de piscina	el	m	los vasos de piscina	n	R2-SYN		Gemeint ist das bauliche Becken der Anlage.
+b1:3665	Swimmingpool	piscina	la	f	las piscinas	n	R2-DUP		
+b2:2357	Pool	piscina	la	f	las piscinas	n	R2-DUP		
+a1:775	Wohnung	piso	el	m	los pisos	n			
+a2:437	Etage	planta	la	f	las plantas	n	R2-SYN		
+a1:475	Pflanze	planta	la	f	las plantas	n	R2-DUP		
+a2:1723	Stockwerk	piso	el	m	los pisos	n	R2-SYN		
+b1:1099	Gewächs	planta	la	f	las plantas	n	R2-DUP		
+a1:595	Teller	plato	el	m	los platos	n			
+a2:580	Gericht	plato • tribunal	el • el	m • m	los platos • los tribunales	n	R1		Eine Speise oder das Gericht als Institution.
+a1:654	wenig	poco				adv			
+a1:92	bisschen	un poco				adv	R2-SYN		
+a1:150	dürfen	poder				v			
+a1:319	können	poder • saber				v	R1	PAIR	Poder für Möglichkeit, saber + Infinitiv für eine erlernte Fähigkeit.
+b1:1813	Macht	poder	el	m	los poderes	n			
+a1:479	Polizei	policía	la	f	las policías	n			
+a2:1701	Polizist	policía	el/la	mf	los/las policías	n			
+a1:363	legen	poner				v			
+a2:1372	stellen	colocar en posición vertical				v	R3-EXPR		
+a2:889	legen	colocar en posición horizontal				v	R3-EXPR		
+a1:30	anziehen	ponerse				v	R2-DUP		
+a2:55	anlegen	aplicar				v	R2-SYN		
+b2:2592	aufsetzen	ponerse				v	R2-DUP		Etwa einen Hut aufsetzen.
+a1:419	morgens	por la mañana				adv			
+b1:3732	vormittags	antes del mediodía				adv	R3-EXPR		
+a1:20	abends	por la tarde				adv	R2-SYN		Für den Abend vor Einbruch der Nacht ist in Spanien auch por la tarde üblich.
+a2:985	nachts	por la noche				adv			
+a1:26	also	por lo tanto				adv			
+a2:326	darum	por eso				adv	R2-SYN		
+b1:1360	infolgedessen	en consecuencia				adv	R2-SYN		
+b1:555	daher	por ello				adv	R2-SYN		
+a1:643	warum	por qué				adv	R2-DUP	ACCENT	Getrennt und mit Akzent in der Frage, porque in der Antwort.
+a2:1589	wieso	por qué				adv	R2-DUP	ACCENT	Getrennt und mit Akzent in der Frage, porque in der Antwort.
+b1:3243	weshalb	por qué				adv	R2-DUP	ACCENT	Getrennt und mit Akzent in der Frage, porque in der Antwort.
+b2:2358	weswegen	por qué				adv	R2-DUP	ACCENT	Getrennt und mit Akzent in der Frage, porque in der Antwort.
+a1:433	natürlich	por supuesto				expr	R2-DUP		Die adjektivische Bedeutung natürlich bleibt offen.
+b2:830	freilich	desde luego				expr	R2-SYN		Bejaht nachdrücklich. Die einschränkenden Bedeutungen aber und nur bleiben offen.
+c2:61	selbstverständlich	por supuesto				expr	R2-DUP		
+a1:197	fragen	preguntar				v	R2-DUP		
+b1:20	anfragen	consultar				v	R2-SYN		
+b1:46	abfragen	preguntar				v	R2-DUP		Etwa in einer mündlichen Prüfung.
+a1:125	Cousine	prima	la	f	las primas	n	R2-DUP		
+b1:2153	Prämie	prima	la	f	las primas	n	R2-DUP		Hier eine Sonderzahlung, etwa für eine besondere Leistung.
+a1:206	Frühling	primavera	la	f	las primaveras	n	R2-DUP		
+a1:740	Frühjahr	primavera	la	f	las primaveras	n	R2-DUP		
+a1:165	erst	solo • primero				adv	R1		Einschränkung auf eine Menge oder Angabe der Reihenfolge.
+a1:166	erste	primero				num			
+a2:1632	erst	apenas • no antes de				adv	R1		Noch nicht weiter als bis zu diesem Punkt oder frühestens ab diesem Zeitpunkt.
+b2:2369	erstmal	primero				adv			
+a1:124	Cousin	primo	el	m	los primos	n	R2-DUP		
+b2:2142	Vetter	primo	el	m	los primos	n	R2-DUP		
+a1:482	probieren	probar				v	R2-DUP		
+b1:2880	testen	poner a prueba				v	R2-SYN		
+b1:424	beweisen	demostrar				v	R2-SYN		
+b2:2402	ausprobieren	probar				v	R2-DUP		
+a1:69	bald	pronto				adv	R2-DUP		
+a2:333	demnächst	dentro de poco				adv	R2-SYN		
+b1:1948	nächstens	pronto				adv	R2-DUP		
+a1:765	Test	prueba	la	f	las pruebas	n	R2-DUP		
+b1:2164	Probe	muestra • ensayo	la • el	f • m	las muestras • los ensayos	n	R1		Probe als Muster oder als Übung. Die Bedeutung Überprüfung bleibt offen.
+b1:423	Beweis	prueba	la	f	las pruebas	n	R2-DUP		
+b2:1357	Nachweis	justificante	el	m	los justificantes	n	R2-SYN		Ein Dokument, das einen Sachverhalt bescheinigt.
+a1:706	Arbeitsplatz	puesto de trabajo	el	m	los puestos de trabajo	n	R2-DUP		
+b1:3389	Arbeitsstelle	puesto de trabajo	el	m	los puestos de trabajo	n	R2-DUP		
+a1:486	Punkt	punto	el	m	los puntos	n	R2-DUP		
+b1:1839	Masche	punto	el	m	los puntos	n	R2-DUP		Masche beim Stricken.
+a1:756	möchten	desear				v	R2-SYN		
+b2:2114	wollen	querer				v			
+a1:373	lieb	querido				adj			
+a2:227	beliebt	popular				adj	R2-SYN		Bei vielen beliebt.
+a1:82	bekommen	recibir				v	R2-DUP		
+b1:433	beziehen	recibir • instalarse				v	R1		Etwas erhalten oder in eine Wohnung einziehen. Die Bedeutung überziehen bleibt offen.
+b1:740	empfangen	recibir				v	R2-DUP		
+b1:789	erhalten	recibir				v	R2-DUP		
+a1:379	Lineal	regla	la	f	las reglas	n			
+a2:1136	Regel	norma	la	f	las normas	n	R2-SYN		
+a1:708	ausfüllen	rellenar				v			
+b1:2768	stopfen	atiborrar				v	R2-SYN		
+b2:110	ausstopfen	rellenar • disecar				v	R1		Mit Material füllen oder ein Tier präparieren.
+a1:36	antworten	responder				v			
+a2:1653	beantworten	contestar				v	R2-SYN		Etwa eine Frage beantworten.
+b1:832	erwidern	replicar				v	R2-SYN		
+b2:627	entgegnen	objetar				v	R2-SYN		Mit einem Einwand antworten.
+a1:35	Antwort	respuesta	la	f	las respuestas	n			
+b1:3625	Rückmeldung	comentarios	los	m	los comentarios	n	R2-SYN		Rückmeldung zu einer Arbeit oder Leistung.
+b1:377	Bescheid	aviso • respuesta	el • la	m • f	los avisos • las respuestas	n	R1		Mitteilung oder Antwort auf eine Anfrage.
+a1:338	Kleidung	ropa	la	f		n	R2-DUP		
+a2:810	Kleidung	ropa	la	f		n	R2-DUP		
+a1:498	rosa	rosa				adj			
+a1:502	Rose	rosa	la	f	las rosas	n			
+a1:235	Gesicht	cara	la	f	las caras	n	R2-SYN		
+b2:2629	Angesicht	rostro	el	m	los rostros	n			
+a1:519	schnell	rápido				adj	R2-DUP		
+b1:2214	rasch	rápido				adj	R2-DUP		
+b1:903	fix	rápido				adj	R2-DUP		
+b1:913	flink	ágil				adj	R2-SYN		
+b2:951	geschwind	rápido • ágil				adj	R1		Schnell in der Bewegung oder gewandt.
+a1:311	wissen	saber				v	R2-DUP	PAIR	Saber bei Wissen und Können, conocer bei Vertrautheit mit Personen oder Orten.
+a1:515	schmecken	saber				v	R2-DUP	FORM	In der Bedeutung schmecken steht häufig saber a.
+a2:788	wissen	saber				v	R2-DUP	PAIR	Saber bei Wissen und Können, conocer bei Vertrautheit mit Personen oder Orten.
+a1:709	Ausgang	salida	la	f	las salidas	n	R2-DUP		
+a2:3	Abfahrt	salida	la	f	las salidas	n	R2-DUP		Abfahrt eines Verkehrsmittels.
+b1:3396	Ausfahrt	salida	la	f	las salidas	n	R2-DUP		Ausfahrt für Fahrzeuge.
+b1:44	Abflug	salida del vuelo	la	f	las salidas de los vuelos	n	R2-SYN		
+b2:2514	Abreise	partida	la	f	las partidas	n	R2-SYN		
+a1:238	Gesundheit	salud	la	f		n			
+b1:3603	prost	salud				interj			
+a1:257	grüßen	saludar				v	R2-DUP		
+a2:219	begrüßen	saludar				v	R2-DUP		
+a1:256	Gruß	saludo	el	m	los saludos	n	R2-DUP		
+a2:220	Begrüßung	saludo	el	m	los saludos	n	R2-DUP		
+a1:237	gesund	sano				adj			
+b1:1226	heil	ileso				adj	R2-SYN		Unverletzt oder unversehrt.
+a1:545	Sekunde	segundo	el	m	los segundos	n			
+a1:682	zweite	segundo				num			
+a1:548	sicher	seguro				adj			Die adverbiale Bedeutung sicherlich bleibt offen.
+b1:1106	gewiss	cierto				adj	R2-SYN		
+c1:177	Versicherung	seguro	el	m	los seguros	n			
+a1:542	sein	ser • estar				v	R1	PAIR	Ser für Einordnung oder Identität, estar für Zustand oder Aufenthaltsort.
+b2:2058	Wesen	ser • esencia	el • la	m • f	los seres • las esencias	n	R1		Lebewesen oder Wesenskern. Charakter als eigene Bedeutung bleibt offen.
+a1:457	ob	si				conj	R2-DUP	ACCENT	Die Konjunktion si hat im Gegensatz zur bejahenden Antwort sí keinen Akzent.
+a1:655	wenn	si • cuando				conj	R1		Si für eine Bedingung, cuando für eine Zeitangabe.
+b1:862	falls	si				conj	R2-DUP		
+b2:1650	sofern	siempre que				conj	R2-SYN		Wenn eine Voraussetzung erfüllt ist.
+a1:294	immer	siempre				adv	R2-DUP		
+b1:2745	stets	siempre				adv	R2-DUP		
+a1:75	bedeuten	significar				v	R2-DUP		
+b2:2469	besagen	significar				v	R2-DUP		
+a1:368	leise	silencioso				adj	R2-DUP		
+a2:1629	leise	silencioso				adj	R2-DUP		
+b1:1514	klanglos	apagado				adj	R2-SYN		Ein Ton ohne Klangfülle oder Resonanz.
+a1:155	einfach	sencillo				adj	R2-SYN		
+b1:2463	schlicht	sobrio				adj	R2-SYN		Schlicht und ohne Ausschmückung.
+b2:2613	simpel	simple				adj			
+a1:438	nett	amable				adj	R2-SYN		
+a2:1729	sympathisch	simpático				adj			
+a1:49	auf	sobre				prep	R2-DUP		
+a1:608	über	sobre				prep	R2-DUP		Kann sowohl oberhalb als auch thematisch über bedeuten.
+a2:293	Briefumschlag	sobre	el	m	los sobres	n	R2-DUP		
+b1:2979	Umschlag	sobre	el	m	los sobres	n	R2-DUP		
+a1:561	Sofa	sofá	el	m	los sofás	n	R2-DUP		
+b1:3441	Couch	sofá	el	m	los sofás	n	R2-DUP		
+a1:456	nur	solo				adv	R2-DUP		
+a1:8	allein	solo				adj			
+a2:1633	nur	solo				adv	R2-DUP		
+b1:1742	lediglich	únicamente				adv	R2-SYN		
+b1:467	bloß	solo				adv	R2-DUP		
+a1:359	Laut	sonido	el	m	los sonidos	n	R2-DUP		
+b1:1513	Klang	sonido	el	m	los sonidos	n	R2-DUP		
+b1:1735	Laut	sonido	el	m	los sonidos	n	R2-DUP		
+b1:2405	Schall	sonido	el	m	los sonidos	n	R2-DUP		Physikalisch auch in sonido del aire.
+b1:2893	Ton	tono	el	m	los tonos	n	R2-SYN		Ton im akustischen oder musikalischen Sinn.
+a1:516	schmutzig	sucio				adj	R2-DUP		
+b2:2229	dreckig	sucio				adj	R2-DUP		
+a1:230	genug	bastante				adv	R2-SYN		
+b1:1064	genügend	suficiente				adj	R2-DUP		
+b1:3403	ausreichend	suficiente				adj	R2-DUP		
+a1:265	halten	sostener				v	R2-SYN		
+b1:889	festhalten	sujetar con firmeza				v	R3-EXPR		
+a1:48	auch	también				adv	R2-DUP		
+a2:1637	auch	también				adv	R2-DUP		
+a2:370	ebenfalls	igualmente				adv	R2-SYN		
+a1:427	Nachmittag	tarde	la	f	las tardes	n			
+a1:569	spät	tardío				adj	R2-SYN		
+a1:590	Tasse	taza	la	f	las tazas	n			
+a2:211	Becher	vaso • taza	el • la	m • f	los vasos • las tazas	n	R1		Trinkbecher oder Tasse.
+a1:271	Handy	teléfono móvil	el	m	los teléfonos móviles	n	R2-DUP		
+b1:3573	Mobiltelefon	teléfono móvil	el	m	los teléfonos móviles	n	R2-DUP		
+a1:205	früh	temprano				adj			
+b1:959	frühzeitig	oportuno				adj	R2-SYN		Zum rechten Zeitpunkt, bevor es zu spät ist.
+a1:451	noch	todavía				adv	R2-DUP		
+a2:1631	noch	todavía				adv	R2-DUP		
+a1:7	alle	todos				pron	R2-DUP		
+b1:3666	sämtliche	todos				pron	R2-DUP		
+a1:435	nehmen	coger				v	R2-SYN		
+b1:695	einnehmen	tomar				v			Etwa ein Medikament einnehmen.
+b2:638	entnehmen	extraer • deducir				v	R1		Etwas entnehmen oder aus Angaben folgern.
+a1:42	Arbeit	trabajo	el	m	los trabajos	n			
+a2:732	Job	trabajo temporal	el	m	los trabajos temporales	n	R2-SYN		
+a1:111	bringen	traer				v	R2-DUP		
+a1:754	mitbringen	traer				v	R2-DUP		Mitbringen kann durch einen Zusatz wie consigo präzisiert werden.
+a2:9	bringen	traer • entregar				v	R1		Etwas herbringen oder am Bestimmungsort übergeben.
+b1:1298	holen	traer				v	R2-DUP		
+a1:780	überweisen	transferir				v			
+b2:1778	übertragen	transmitir • traducir				v	R1		Übertragung etwa von Krankheiten oder Sendungen, oder Übersetzung. Physisches Tragen bleibt offen.
+a1:579	Straßenbahn	tranvía	el	m	los tranvías	n	R2-DUP		
+b1:3687	Tram	tranvía	el	m	los tranvías	n	R2-DUP		
+a1:767	Türke	turco	el	m	los turcos	n			
+b1:3694	türkisch	turco				adj			
+a1:156	eins	uno				num			
+a1:750	man	uno				pron			Als allgemeines unpersönliches Subjekt.
+a1:83	benutzen	usar				v	R2-DUP		
+a2:1028	nutzen	aprovechar				v	R2-SYN		
+a2:230	benützen	usar				v	R2-DUP		
+a2:69	anwenden	aplicar				v	R2-SYN		
+b1:3129	verwenden	emplear				v	R2-SYN		
+b1:708	einsetzen	utilizar • insertar				v	R1		Etwas einsetzen oder einfügen. Die Bedeutung ernennen bleibt offen.
+b1:999	gebrauchen	usar				v	R2-DUP		
+a1:695	Urlaub	vacaciones	las	f	las vacaciones	n	R2-DUP		
+a2:1507	Urlaub	vacaciones	las	f	las vacaciones	n	R2-DUP		
+a1:318	kommen	venir				v	R2-DUP		
+b1:1253	herkommen	venir				v	R2-DUP		Her zum Standort des Sprechers.
+a1:539	sehen	ver				v	R2-DUP		
+a2:1620	sehen	ver				v	R2-DUP		
+a2:1622	ansehen	mirar • ver				v	R1	PAIR	Mirar betont den gerichteten Blick, ver das Ansehen etwa eines Films.
+b2:709	ersehen	deducir				v	R2-SYN		Aus Angaben oder einem Text etwas erkennen.
+a1:390	Mal	vez	la	f	las veces	n			
+a1:700	einmal	una vez				adv	R2-SYN		
+a1:200	Freitag	viernes	el	m	los viernes	n			
+a2:1671	freitags	los viernes				adv	R2-SYN		
+a1:87	Besuch	visita	la	f	las visitas	n	R2-DUP		
+c1:46	Besichtigung	visita	la	f	las visitas	n	R2-DUP		Hier die Besichtigung eines Ortes oder Gebäudes.
+a1:88	Besucher	visitante	el/la	mf	los/las visitantes	n	R2-DUP		
+a2:245	Besucher	visitante	el/la	mf	los/las visitantes	n	R2-DUP		
+a1:89	besuchen	visitar				v	R2-DUP		
+b1:387	besichtigen	visitar				v	R2-DUP		Ein Gebäude oder eine Sehenswürdigkeit ansehen.
+b2:2656	aufsuchen	acudir a				v	R2-SYN		Sich gezielt an einen Ort oder zu einer Person begeben.
+a1:360	leben	vivir				v			
+a1:774	wohnen	residir				v	R2-SYN		
+a1:521	schon	ya				adv	R2-DUP		
+a2:1630	schon	ya				adv	R2-DUP		
+a2:233	bereits	ya				adv	R2-DUP		
+a1:333	Karotte	zanahoria	la	f	las zanahorias	n	R2-DUP		
+a1:414	Möhre	zanahoria	la	f	las zanahorias	n	R2-DUP		
+a1:667	Zoo	zoológico	el	m	los zoológicos	n	R2-DUP		
+b1:3681	Tierpark	zoológico	el	m	los zoológicos	n	R2-DUP		
+a2:414	entlang	a lo largo de				prep	R2-DUP		
+b1:1721	längs	a lo largo de				prep	R2-DUP		
+a2:365	durch	a través de				prep	R2-DUP		
+b1:1270	hindurch	a través de				prep	R2-DUP		
+a2:1418	Tanne	abeto	el	m	los abetos	n			Fichte als eigene botanische Bedeutung bleibt offen.
+a2:1419	Tannenbaum	abeto • árbol de Navidad	el • el	m • m	los abetos • los árboles de Navidad	n	R1		Tanne oder Weihnachtsbaum. Fichte als eigene Baumart bleibt offen.
+a2:116	aufgehen	abrirse • salir				v	R1		Sich öffnen oder etwa von Sonne und Mond aufgehen.
+b2:624	sich entfalten	desplegarse • desarrollarse				v	R1		Sich ausbreiten oder entwickeln. Das persönliche Sichöffnen bleibt offen.
+a2:1399	streicheln	acariciar				v			
+b2:1246	liebkosen	acariciar • mimar				v	R1		Streicheln oder liebevoll umsorgen.
+a2:177	Autounfall	accidente de coche	el	m	los accidentes de coche	n	R2-SYN		
+c2:69	Verkehrsunfall	accidente de tráfico	el	m	los accidentes de tráfico	n			
+a2:31	akzeptieren	aceptar				v	R2-DUP		
+a2:59	annehmen	aceptar				v	R2-DUP		
+b1:3777	zusagen	dar el consentimiento				v	R2-SYN		Einer Bitte oder einem Vorhaben zustimmen.
+a2:302	Bürgersteig	acera	la	f	las aceras	n	R2-DUP		
+a2:548	Fußweg	acera • sendero peatonal	la • el	f • m	las aceras • los senderos peatonales	n	R1		Gehweg an der Straße oder eigener Fußweg.
+b1:3488	Gehsteig	acera	la	f	las aceras	n	R2-DUP		
+a2:122	aufklären	esclarecer				v	R2-SYN		Unklare Umstände aufdecken und erklären.
+b1:1517	klären	aclarar				v			
+b1:1519	klarstellen	dejar claro				v	R2-SYN		Etwas ausdrücklich klarstellen.
+a2:575	gemütlich	acogedor • cómodo				adj	R1		Einladend oder bequem. Angenehm als allgemeine Bewertung bleibt offen.
+b1:1688	kuschelig	acogedor				adj			
+b1:301	behaglich	agradable				adj	R2-SYN		Wohlbehagen vermittelnd.
+a2:218	begleiten	acompañar				v			
+a2:945	mitgehen	ir con alguien				v	R2-SYN		Zusammen mit jemandem gehen.
+a2:1124	raten	aconsejar • adivinar				v	R1		Einen Rat geben oder etwas erraten.
+b1:346	beraten	asesorar				v	R2-SYN		
+a2:29	Aktivität	actividad	la	f	las actividades	n	R2-DUP		
+b1:2848	Tätigkeit	actividad	la	f	las actividades	n	R2-DUP		
+a2:28	aktiv	activo				adj	R2-DUP		
+b1:2847	tätig	activo				adj	R2-DUP		
+b2:943	geschäftig	atareado				adj	R2-SYN		Mit vielen Aufgaben beschäftigt.
+a2:30	aktuell	actual				adj	R2-DUP		
+a2:731	jetzig	actual				adj	R2-DUP		
+b1:1025	gegenwärtig	actualmente				adv	R2-SYN		
+a2:1616	zurzeit	actualmente				adv			
+b1:1898	momentan	en este momento				adv	R2-SYN		
+b2:2660	derzeit	en la actualidad				adv	R2-SYN		
+a2:48	anklagen	acusar				v			
+c1:233	beschuldigen	inculpar				v	R2-SYN		Jemandem die Schuld zuschreiben.
+a2:1544	vorwärts	hacia delante				adv	R2-SYN		
+b2:1984	voran	por delante • a la cabeza				adv	R1		Voraus oder an der Spitze einer Gruppe.
+a2:158	außerdem	además				adv	R2-DUP		
+b1:1262	hierzu	para ello • además				adv	R1		Zu diesem Zweck oder darüber hinaus. Die räumliche Lesart bleibt offen.
+b1:1277	hinzu	además				adv	R2-DUP		In additiver Bedeutung, etwa dazu kommt.
+a2:654	herein	dentro				adv	R2-DUP		
+a2:668	hinein	dentro				adv	R2-DUP		
+a2:133	aufnehmen	admitir				v	R2-DUP		Etwa in eine Einrichtung oder Gruppe aufnehmen.
+b1:3284	zugeben	admitir				v	R2-DUP		
+b1:706	einsehen	reconocer				v	R2-SYN		Nach Einsicht einen Sachverhalt anerkennen.
+b2:171	bekennen	confesar				v	R2-DUP		
+b2:554	eingestehen	admitir				v	R2-DUP		Besonders wenn das Eingeständnis schwerfällt.
+b2:962	gestehen	confesar				v	R2-DUP		
+a2:25	Adventszeit	Adviento	el	m		n	R2-DUP		
+b1:91	Advent	Adviento	el	m		n	R2-DUP		
+a2:503	Flughafen	aeropuerto	el	m	los aeropuertos	n	R2-DUP		
+b2:1266	Lufthafen	aeropuerto	el	m	los aeropuertos	n	R2-DUP		
+a2:504	Flugplatz	aeródromo	el	m	los aeródromos	n	R2-DUP		
+b2:805	Flugfeld	aeródromo	el	m	los aeródromos	n	R2-DUP		
+a2:652	heraus	fuera				adv	R2-DUP		
+a2:667	hinaus	fuera				adv	R2-DUP		
+a2:207	Bauer	campesino	el	m	los campesinos	n	R2-SYN		
+b1:1719	Landwirt	agricultor	el	m	los agricultores	n			
+a2:1341	sparen	ahorrar				v			
+b2:710	ersparen	ahorrar • evitar				v	R1		Geld einsparen oder jemandem etwas ersparen. Zurücklegen als eigene Bedeutung bleibt offen.
+a2:62	anpassen	adaptar				v	R2-SYN		
+b1:712	einstellen	ajustar				v			
+a2:1742	wenigstens	al menos				adv	R2-DUP		
+a2:941	mindestens	como mínimo				adv	R2-SYN		
+b1:3774	zumindest	al menos				adv	R2-DUP		
+a2:359	drüben	al otro lado				adv	R2-DUP		
+b1:1274	hinüber	al otro lado				adv	R2-DUP		Bei einem Bewegungsverb als Ziel der Bewegung.
+a2:428	erreichen	alcanzar • llegar a tiempo				v	R1		Ein Ziel erreichen oder rechtzeitig ankommen.
+b1:682	einholen	alcanzar				v			Jemanden einholen, der sich vor einem befindet.
+b2:682	erlangen	lograr • obtener				v	R1		Etwas erreichen oder erhalten. Das räumliche Hinreichen bleibt offen.
+a2:1293	sich freuen	alegrarse				v	R2-DUP		
+b1:3343	sich freuen	alegrarse				v	R2-DUP		
+a2:209	Baumwolle	algodón	el	m	los algodones	n	R2-DUP		
+b1:3202	Watte	algodón	el	m	los algodones	n	R2-DUP		:Hier das weiche Füll- oder Verbandsmaterial.
+a2:725	je	alguna vez				adv	R2-DUP		Bedeutung jemals. Die distributive Bedeutung je Einheit bleibt offen.
+a2:728	jemals	alguna vez				adv	R2-DUP		
+a2:384	einige	algunos				pron	R2-DUP		
+b1:839	etliche	algunos				pron	R2-DUP		
+a2:716	irgendein	alguno				pron	R2-DUP	FORM	Vor einem männlichen Singularnomen steht algún.
+b2:2335	irgend	alguno				pron	R2-DUP	FORM	Vor einem männlichen Singularnomen steht algún.
+a2:96	Atem	aliento	el	m	los alientos	n			
+b1:1206	Hauch	soplo	el	m	los soplos	n	R2-SYN		Ein leichter Hauch.
+a2:549	füttern	dar de comer				v	R2-DUP		
+b1:1957	nähren	nutrir				v	R2-SYN		
+b1:3720	verpflegen	dar de comer				v	R2-DUP		Personen mit Mahlzeiten versorgen.
+b1:806	ernähren	alimentar				v			
+a2:993	Nahrung	alimento	el	m	los alimentos	n			
+b1:2675	Speise	comida	la	f	las comidas	n	R2-SYN		
+a2:939	mieten	alquilar				v	R2-DUP		Hier als Mieter etwas gegen Zahlung nutzen.
+b1:3088	vermieten	alquilar				v	R2-DUP		Hier als Vermieter etwas gegen Zahlung überlassen.
+a2:938	Miete	alquiler	el	m	los alquileres	n	R2-DUP		
+b1:3717	Vermietung	arrendamiento	el	m	los arrendamientos	n	R2-SYN		Vermietung im Sinn der vertraglichen Überlassung.
+b2:1903	Verleih	alquiler	el	m	los alquileres	n	R2-DUP		Vermietung von beweglichen Sachen gegen Zahlung. Unentgeltlich ist préstamo.
+a2:657	herum	alrededor				adv			
+b1:2973	umher	de un lado a otro				adv	R2-SYN		
+a2:258	bitter	amargo				adj			
+b2:1102	herb	amargo • agrio				adj	R1		Leicht bitter oder sauer im Geschmack. Der Sinn herb oder rau bleibt offen.
+a2:119	aufheitern	alegrar				v	R2-SYN		
+a2:131	aufmuntern	animar				v	R2-DUP		
+b1:33	anfeuern	alentar				v	R2-SYN		Hier jemanden zu einer Leistung anspornen.
+b1:804	ermuntern	animar				v	R2-DUP		
+a2:147	auftreten	aparecer				v	R2-DUP		
+b1:818	erscheinen	presentarse				v	R2-SYN		
+b2:2180	auftauchen	aparecer				v	R2-DUP		Oft plötzlich oder unerwartet auftauchen.
+a2:1648	Auszubildende	aprendiz	el/la	mf	los/las aprendices	n	R2-DUP		
+b1:1748	Lehrling	aprendiz	el/la	mf	los/las aprendices	n	R2-DUP		
+b1:3408	Azubi	aprendiz	el/la	mf	los/las aprendices	n	R2-DUP		
+a2:730	jener	aquel				pron			
+b2:381	derjenige	el que				pron	R2-SYN		
+a2:289	brennen	arder				v			
+b2:1003	glühen	estar al rojo vivo • arder				v	R1		Glühen vor Hitze oder brennen. Intensiv leuchten bleibt als eigener Sinn offen.
+a2:1369	staunen	asombrarse				v			
+b2:1962	sich verwundern	extrañarse				v	R2-SYN		Sich über etwas Ungewöhnliches wundern.
+a2:43	Angriff	ataque	el	m	los ataques	n	R2-DUP		
+b1:175	Attacke	ataque	el	m	los ataques	n	R2-DUP		
+b2:2556	Anfall	crisis	la	f	las crisis	n	R2-SYN		:Plötzlich auftretender Krankheitsanfall.
+a2:1365	Stau	atasco de tráfico	el	m	los atascos de tráfico	n	R2-DUP		
+c1:172	Verkehrsstau	atasco de tráfico	el	m	los atascos de tráfico	n	R2-DUP		
+a2:100	attraktiv	atractivo				adj			
+b1:2280	reizvoll	encantador				adj	R2-SYN		Von besonderem Reiz, etwa eine Landschaft.
+b2:2147	Reiz	atractivo	el	m	los atractivos	n			
+b2:85	Anmut	gracia • belleza	la • la	f • f	las gracias • las bellezas	n	R1		Anmut oder Schönheit. Anziehungskraft als eigener Sinn bleibt offen.
+a2:1612	zunehmen	ganar peso				v	R2-SYN		
+b1:2734	steigern	incrementar				v	R2-SYN		
+b1:3065	vergrößern	ampliar				v	R2-SYN		
+b1:3066	sich vergrößern	aumentar				v			
+b1:793	erhöhen	elevar				v	R2-SYN		
+b2:1920	vermehren	multiplicar • reproducir				v	R1		Anzahl vermehren oder Nachkommen erzeugen.
+a2:1034	obwohl	aunque				conj	R2-DUP		
+b1:3330	obwohl	aunque				conj	R2-DUP		
+b2:1393	obgleich	aunque				conj	R2-DUP		
+a2:1761	Österreicher	austriaco	el	m	los austriacos	n			
+a2:1762	österreichisch	austriaco				adj			
+a2:174	automatisch	automático				adj	R2-DUP		
+b2:1634	selbsttätig	automático				adj	R2-DUP		
+a2:170	Autobahn	autopista	la	f	las autopistas	n			
+b2:2701	Highway	carretera	la	f	las carreteras	n	R2-SYN		
+a2:1298	sich schämen	avergonzarse				v	R2-DUP		
+b2:927	sich genieren	avergonzarse				v	R2-DUP		
+a2:15	absteigen	bajarse • alojarse				v	R1		Von einem Fahrzeug absteigen oder etwa in einem Hotel Unterkunft nehmen.
+a2:673	hinuntergehen	bajar				v	R2-DUP		Hier zu Fuß hinabgehen.
+b1:2600	senken	reducir				v	R2-SYN		Etwa einen Wert oder Pegel senken.
+b2:2717	runterkommen	bajar				v	R2-DUP		
+b2:692	erniedrigen	rebajar • humillar				v	R1		Einen Wert herabsetzen oder eine Person demütigen.
+c1:390	herunterkommen	bajar • decaer				v	R1		Hinuntergelangen oder an Kräften bzw. Qualität verlieren.
+a2:1211	schaukeln	columpiarse				v	R2-SYN		Auf einer Schaukel hin und her schwingen.
+b1:2563	schwingen	balancearse				v			
+a2:447	Fahne	bandera	la	f	las banderas	n	R2-DUP		
+b2:2570	Flagge	bandera	la	f	las banderas	n	R2-DUP		
+a2:466	fegen	barrer				v	R2-DUP		
+b1:1488	kehren	barrer				v	R2-DUP		
+a2:1142	reichen	bastar • pasar				v	R1		Genügen oder jemandem etwas reichen.
+b1:1063	genügen	bastar				v	R2-DUP		
+b1:3402	ausreichen	bastar				v	R2-DUP		
+a2:4	Abfall	residuos	los	m	los residuos	n	R2-SYN		
+a2:966	Müll	basura	la	f		n			
+b1:1489	Kehricht	barreduras	las	f	las barreduras	n	R2-SYN		
+a2:203	Batterie	pila	la	f	las pilas	n	R2-SYN		Kleine Batterie für ein tragbares Gerät.
+b1:3370	Akku	batería recargable	la	f	las baterías recargables	n	R2-SYN		
+a2:1121	Rand	borde	el	m	los bordes	n			
+b1:1709	Kante	arista	la	f	las aristas	n	R2-SYN		Kante, an der zwei Flächen zusammentreffen.
+a2:1214	scheinen	brillar • parecer				v	R1		Licht ausstrahlen oder einen Eindruck vermitteln.
+a2:883	leuchten	lucir				v	R2-SYN		Hier Licht abgeben oder sichtbar leuchten.
+b1:1117	glänzen	brillar				v			Glänzen, etwa durch Lichtreflexion.
+a2:1217	scherzen	bromear				v	R2-DUP		
+b1:2667	spaßen	bromear				v	R2-DUP		
+a2:186	Badminton	bádminton	el	m		n	R2-DUP		
+a2:465	Federball	bádminton	el	m		n	R2-DUP		
+a2:726	jedes Mal	cada vez				adv	R2-DUP		
+b1:3522	jeweils	cada vez				adv	R2-DUP		Bei jeder Wiederholung.
+a2:456	fallen	caer				v			
+b2:622	entfallen	omitirse • olvidarse				v	R1		In einem Ablauf ausfallen oder in Vergessenheit geraten.
+a2:670	hinfallen	caerse				v	R2-DUP		
+b1:2816	stürzen	caerse				v	R2-DUP		Hier körperlich stürzen, wie in der lettischen Glosse.
+a2:1197	Schachtel	caja	la	f	las cajas	n	R2-DUP		
+a2:772	Kasse	caja • taquilla	la • la	f • f	las cajas • las taquillas	n	R1		Zahlstelle allgemein oder Schalter für Eintrittskarten.
+a2:775	Kasten	caja	la	f	las cajas	n	R2-DUP		
+a2:804	Kiste	caja	la	f	las cajas	n	R2-DUP		
+a2:195	Bankautomat	cajero automático	el	m	los cajeros automáticos	n	R2-DUP		
+b1:3489	Geldautomat	cajero automático	el	m	los cajeros automáticos	n	R2-DUP		
+a2:1130	rechnen	hacer cuentas				v	R2-SYN		
+b1:350	berechnen	calcular				v	R2-DUP		
+b2:2344	ausrechnen	calcular				v	R2-DUP		
+c1:502	veranschlagen	estimar • presupuestar				v	R1		Einen Betrag schätzen oder einen Kostenvoranschlag erstellen.
+a2:148	aufwärmen	recalentar				v	R2-SYN		
+a2:431	erwärmen	calentar				v	R2-DUP		
+a2:648	heizen	calefactar				v	R2-SYN		
+b1:3188	wärmen	calentar				v	R2-DUP		
+b1:791	erhitzen	calentar intensamente				v	R3-EXPR		
+a2:1115	Qualität	calidad	la	f	las calidades	n			
+c1:229	Beschaffenheit	naturaleza • característica	la • la	f • f	las naturalezas • las características	n	R1		Beschaffenheit oder Eigenschaft. Wesen im philosophischen Sinn bleibt offen.
+a2:1261	schweigen	callar				v			
+c1:525	verschweigen	ocultar				v	R2-SYN		Eine Information bewusst nicht preisgeben.
+a2:1556	Wärme	calor	el	m	los calores	n	R2-DUP		Hier angenehme oder mäßige Wärme.
+b1:1283	Hitze	calor	el	m	los calores	n	R2-DUP		Für starke Hitze kann man mucho calor sagen.
+a2:1030	Ober	camarero	el	m	los camareros	n	R2-DUP		
+a2:786	Kellner	camarero	el	m	los camareros	n	R2-DUP		
+a2:1424	tauschen	intercambiar				v	R2-SYN		
+a2:1492	umtauschen	cambiar				v	R2-DUP		Etwa eine Ware gegen eine andere umtauschen.
+a2:1562	wechseln	cambiar				v	R2-DUP		
+a2:35	ändern	modificar • cambiar				v	R1		Etwas umgestalten oder sich ändern.
+b1:3037	verändern	modificar				v	R2-SYN		
+b1:3038	sich verändern	cambiar				v	R2-DUP		
+b2:2107	wechseln	cambiar • sustituir				v	R1		Etwas umtauschen oder durch etwas anderes ersetzen.
+a2:1302	sich umziehen	cambiarse de ropa				v	R2-DUP		
+b1:2976	sich umkleiden	cambiarse de ropa				v	R2-DUP		
+b1:3347	sich umziehen	cambiarse de ropa				v	R2-DUP		
+a2:36	Änderung	modificación	la	f	las modificaciones	n	R2-SYN		
+b1:3039	Veränderung	cambio	el	m	los cambios	n	R2-DUP		
+b1:3206	Wechsel	cambio	el	m	los cambios	n	R2-DUP		
+b1:3700	Umtausch	intercambio	el	m	los intercambios	n	R2-SYN		
