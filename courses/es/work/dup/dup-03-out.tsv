@@ -1,0 +1,832 @@
+dgrp	keep	id	de	level	lv	en	es	es_article	es_gender	es_plural	pos	rule	card	note
+D0777	1	b1:1569	Komma	B1	komats	Comma	coma	la	f	las comas	n		GENDER	La coma ist das Satzzeichen. El coma ist der medizinische Zustand.
+D0777		b2:2457	Koma	B2	koma	Coma	coma	el	m	los comas	n	R2-DUP	GENDER	El coma ist der medizinische Zustand. La coma ist das Satzzeichen.
+D0778	1	b1:2677	Speisesaal	B1	ēdamzāle	Dining room	comedor	el	m	los comedores	n	R2-DUP		
+D0778		b1:2679	Speisezimmer	B1	ēdamistaba	Dining room	comedor	el	m	los comedores	n	R2-DUP		
+D0779	1	b1:976	Gänsefüßchen	B1	pēdiņas	Quotation marks	comillas	las	f	las comillas	n	R2-DUP		
+D0779		c2:9	Anführungszeichen	C2	pēdiņas	Quotation marks	comillas	las	f	las comillas	n	R2-DUP		
+D0780	1	b1:1289	höchstens	B1	augstākais • ne vairāk kā	At most / no more than	como máximo				adv	R3-EXPR		
+D0780		b1:3558	maximal	B1	maksimāli	At most	a lo sumo				adv	R2-SYN		
+D0781	1	b1:1568	Komfort	B1	komforts	Comfort	comodidad	la	f	las comodidades	n	R2-DUP		
+D0781		c2:23	Bequemlichkeit	C2	ērtība	Convenience	comodidad	la	f	las comodidades	n	R2-DUP		
+D0782	1	b1:1883	Mitgefühl	B1	līdzjūtība	Sympathy	compasión	la	f	las compasiones	n	R2-DUP		
+D0782		b1:1884	Mitleid	B1	līdzjūtība	Sympathy	compasión	la	f	las compasiones	n	R2-DUP		
+D0783	1	b1:1451	Kamerad	B1	biedrs	Comrade / companion	compañero	el	m	los compañeros	n	R2-DUP		
+D0783		b2:883	Gefährte	B2	biedrs	Companion	compañero	el	m	los compañeros	n	R2-DUP		
+D0784	1	b1:3317	Firma	B1	firma	Firm	empresa	la	f	las empresas	n			
+D0784		b1:410	Betrieb	B1	uzņēmums	Company	empresa	la	f	las empresas	n	R2-DUP		
+D0785	1	b1:3534	Konkurrenz	B1	konkurence	Competition	competencia	la	f	las competencias	n	R2-DUP		Hier der Wettbewerb zwischen Anbietern.
+D0785		b2:1539	Sachkenntnis	B2	lietpratība • kompetence	Proficiency • Competence	pericia	la	f	las pericias	n	R2-SYN		
+D0786	1	b1:1572	komplett	B1	pilnīgs	Complete	completo				adj	R2-DUP		
+D0786		b1:3144	vollständig	B1	pilnīgs	Complete	íntegro				adj	R2-SYN		
+D0786		b2:1978	vollkommen	B2	pilnīgs • pilnīgi • pavisam	Complete • Completely • Altogether	completo				adj	R2-DUP		Die eigenständige adverbiale Form completamente bleibt offen.
+D0786		b2:1980	vollzählig	B2	pilnā skaitā esošs	Complete in number; all present	completo				adj	R2-DUP		Hier in voller Personenzahl, etwa ein Team.
+D0787	1	b1:1648	krumm	B1	līks	Crooked / bent	curvo				adj	R2-SYN		
+D0787		b1:997	gebogen	B1	izliekts	Curved	arqueado				adj	R2-SYN		
+D0788	1	b1:1022	gegenseitig	B1	savstarpējs	Mutual	mutuo				adj			
+D0788		c1:214	beiderseitig	C1	abpusīgs • abpusējs	Mutual • Bilateral	recíproco				adj	R2-SYN		
+D0789	1	b1:1023	Gegenteil	B1	pretstats	The opposite	opuesto	el	m	los opuestos	n			
+D0789		c2:112	entgegengesetzt	C2	pretējs	Opposite	contrario				adj	R2-SYN		
+D0790	1	b1:1087	Geschwindigkeit	B1	ātrums	Speed	velocidad	la	f	las velocidades	n			
+D0790		b1:2878	Tempo	B1	temps	Pace	velocidad	la	f	las velocidades	n	R2-DUP		
+D0791	1	b1:1091	gesprächig	B1	runīgs	Talkative	hablador				adj			
+D0791		b2:1504	redselig	B2	runīgs • pļāpīgs	Talkative • Chatty	hablador				adj	R2-DUP		
+D0792	1	b1:1107	Gewissen	B1	sirdsapziņa	Conscience	conciencia	la	f	las conciencias	n			
+D0792		b2:209	Besinnung	B2	samaņa • apziņa	Consciousness	conciencia	la	f	las conciencias	n	R2-DUP		Hier das Bewusstsein, etwa nach einer Ohnmacht.
+D0792		b2:236	Bewusstsein	B2	samaņa • apziņa	Consciousness	conciencia	la	f	las conciencias	n	R2-DUP		Bewusstseinszustand oder Bewusstsein von etwas.
+D0793	1	b1:1193	handeln	B1	rīkoties	To act	actuar				v			
+D0793		b2:2283	vorgehen	B2	rīkoties	To proceed	actuar				v	R2-DUP		
+D0794	1	b1:1228	Heilmittel	B1	ārstniecības līdzeklis	Remedy	remedio	el	m	los remedios	n			
+D0794		b2:891	Gegenmittel	B2	pretlīdzeklis	The antidote	remedio	el	m	los remedios	n	R2-DUP		
+D0795	1	b1:1241	Helm	B1	ķivere	Helmet	casco	el	m	los cascos	n			
+D0795		b1:1316	Huf	B1	nags (zirgam)	A hoof for a horse	casco	el	m	los cascos	n	R2-DUP		Hier der Huf eines Pferdes.
+D0796	1	b1:1263	hilflos	B1	bezpalīdzīgs	Helpless	indefenso				adj			
+D0796		b2:1608	schutzlos	B2	neaizsargāts	Unprotected	desprotegido				adj	R2-SYN		
+D0797	1	b1:1302	Holzspan	B1	koka skals	Wood chip / wood shaving	astilla	la	f	las astillas	n			
+D0797		b1:2688	Splitter	B1	šķemba	A splinter	esquirla	la	f	las esquirlas	n	R2-SYN		
+D0798	1	b1:1349	Inbegriff	B1	simbols	Epitome / embodiment	símbolo	el	m	los símbolos	n			
+D0798		b1:2824	Symbol	B1	simbols	Symbol	símbolo	el	m	los símbolos	n	R2-DUP		
+D0799	1	b1:1371	innerhalb	B1	iekšpusē	Inside	dentro de				prep	R3-EXPR		
+D0799		b2:250	binnen	B2	laikā • iekšpusē	Within • By	en el plazo de				prep	R2-SYN		Hier zeitlich. Die räumliche Bedeutung bleibt offen.
+D0800	1	b1:1380	Instinkt	B1	instinkts	Instinct	instinto	el	m	los instintos	n			
+D0800		b1:2917	Trieb	B1	dziņa	Drive	instinto	el	m	los instintos	n	R2-DUP		
+D0801	1	b1:1396	irreführen	B1	maldināt	Deceive	engañar				v			
+D0801		b1:2864	täuschen	B1	maldināt	Deceive	inducir a error				v	R2-SYN		
+D0801		b2:1755	trügen	B2	vilt • mānīt	Deceive • Mislead	engañar				v	R2-DUP		Auch von einem irreführenden Eindruck gesagt.
+D0801		b2:2259	reinlegen	B2	piemānīt	To trick	engañar con un ardid				v	R2-SYN		
+D0802	1	b1:1438	Juwel	B1	dārgakmens	A precious stone	piedra preciosa	la	f	las piedras preciosas	n	R3-EXPR		
+D0802		b2:498	Edelstein	B2	dārgakmens	A precious stone	gema	la	f	las gemas	n	R2-SYN		
+D0803	1	b1:1459	Kampf	B1	cīņa	Fight	lucha	la	f	las luchas	n			
+D0803		b1:2315	Ringen	B1	cīņa	Fight	lucha	la	f		n	R2-DUP		
+D0804	1	b1:1462	Kandidat	B1	kandidāts	Candidate	candidato	el	m	los candidatos	n			
+D0804		b2:88	Anwärter	B2	pretendents • kandidāts	Applicant • Candidate	aspirante	el/la	mf	los/las aspirantes	n	R2-SYN		
+D0805	1	b1:1477	Kartei	B1	kartotēka	Card index / file index	fichero	el	m	los ficheros	n			
+D0805		b2:356	Datei	B2	datne • fails	File	archivo informático	el	m	los archivos informáticos	n	R2-SYN		
+D0806	1	b1:1508	kippen	B1	apgāzt	Overturn	volcar				v			
+D0806		b1:2985	umwerfen	B1	apgāzt	Overturn	tumbar				v	R2-SYN		
+D0807	1	b1:1511	kläglich	B1	nožēlojams	Pathetic	lamentable				adj			
+D0807		b2:2856	bedauerlich	B2	nožēlojams	Regrettable	lamentable				adj	R2-DUP		
+D0808	1	b1:1620	Kratzer	B1	nobrāzums	Abrasion	rasguño	el	m	los rasguños	n			
+D0808		b1:2511	Schramme	B1	nobrāzums	Abrasion	raspadura	la	f	las raspaduras	n	R2-SYN		
+D0809	1	b1:1704	lagern	B1	uzglabāt	To store	almacenar				v			
+D0809		b2:2642	bunkern	B2	uzkrāt	To hoard	almacenar				v	R2-DUP		
+D0810	1	b1:3067	sich verhalten	B1	izturēties	Behave	comportarse				v	R2-DUP		
+D0810		b1:341	sich benehmen	B1	uzvesties	To behave	portarse				v	R2-SYN		
+D0810		b2:223	sich betragen	B2	uzvesties • izturēties	To behave • Behave	comportarse				v	R2-DUP		
+D0811	1	b1:184	Aufsatz	B1	sacerējums	Composition	redacción	la	f	las redacciones	n	R2-SYN		:Hier ein schriftlicher Aufsatz in der Schule.
+D0811		b1:2247	Redaktion	B1	redakcija	Editorial office	equipo de redacción	el	m	los equipos de redacción	n	R2-SYN		
+D0812	1	b1:3086	sich verloben	B1	saderināties	Get engaged	comprometerse				v	R2-DUP		Hier die Verlobung vereinbaren.
+D0812		c1:520	sich verpflichten	C1	uzņemties	Undertake	asumir un compromiso				v	R2-SYN		
+D0813	1	b1:2834	Takt	B1	takts	Tact	compás	el	m	los compases	n	R2-DUP		:Hier das metrische Schema in der Musik.
+D0813		b1:3267	Zirkel	B1	cirkulis	Compass	compás	el	m	los compases	n	R2-DUP		Hier das Zeichengerät für Kreise.
+D0814	1	b1:73	Abschluss	B1	noslēgums	Conclusion	conclusión	la	f	las conclusiones	n	R2-DUP		:Hier der Abschluss eines Vorgangs.
+D0814		c2:6	Schlussfolgerung	C2	secinājums	Conclusion	conclusión	la	f	las conclusiones	n	R2-DUP		Hier die Schlussfolgerung aus Fakten oder Überlegungen.
+D0815	1	b1:140	Anschluss	B1	savienojums	Connection	conexión	la	f	las conexiones	n	R2-DUP		
+D0815		b1:3044	Verbindung	B1	savienojums	Connection	conexión	la	f	las conexiones	n	R2-DUP		
+D0815		b1:3291	Zusammenhang	B1	sakarība	Connection • Context	nexo	el	m	los nexos	n	R2-SYN		
+D0816	1	b1:1578	Konferenz	B1	konference	Conference	conferencia	la	f	las conferencias	n	R2-DUP		
+D0816		b1:3166	Vortrag	B1	lekcija	Lecture	conferencia	la	f	las conferencias	n	R2-DUP		Hier ein Vortrag vor Publikum.
+D0817	1	b1:3355	Vertrauen	B1	uzticība	Trust	confianza	la	f	las confianzas	n	R2-DUP		
+D0817		b2:2095	Zuversicht	B2	paļāvība	Confidence • Optimism	confianza	la	f	las confianzas	n	R2-DUP		Hier zuversichtliches Vertrauen in einen Ausgang.
+D0817		b2:2400	Verlass	B2	paļaušanās	Reliance	confianza	la	f	las confianzas	n	R2-DUP		
+D0818	1	b1:2903	trauen	B1	uzticēties	To trust	confiar				v	R2-DUP		
+D0818		b1:3356	vertrauen	B1	uzticēties	To trust	fiarse				v	R2-SYN		
+D0818		b2:2783	anvertrauen	B2	uzticēt	To entrust	confiar				v	R2-DUP		Jemandem etwas anvertrauen: confiar algo a alguien.
+D0819	1	b1:1157	Grundkenntnis	B1	pamatzināšanas	Basic knowledge	conocimientos básicos	los	m	los conocimientos básicos	n	R3-EXPR		
+D0819		c2:28	Elementarkenntnisse	C2	pamatzināšanas	Basic knowledge	nociones elementales	las	f		n	R2-SYN		
+D0820	1	b1:929	Folge	B1	sekas	Consequences	consecuencia	la	f	las consecuencias	n			
+D0820		c1:2	Auswirkung	C1	sekas • iedarbība	Effect	repercusión	la	f	las repercusiones	n	R2-SYN		
+D0821	1	b1:2343	Rücksicht	B1	iecietība • apsvērums	Consideration	consideración	la	f	las consideraciones	n	R2-DUP		:Hier Rücksicht auf andere Menschen.
+D0821		b2:222	Betracht	B2	vērā ņemšana • apsvēršana	Consideration	toma en consideración	la	f	las tomas en consideración	n	R2-SYN		
+D0822	1	b1:262	bedenken	B1	apsvērt	To consider	tener en cuenta				v	R3-EXPR		Einen Gesichtspunkt in die Überlegung einbeziehen.
+D0822		c2:24	berücksichtigen	C2	ņemt vērā	To take into account	tomar en consideración				v	R2-SYN		
+D0823	1	b1:3048	verbrauchen	B1	patērēt	To consume	consumir				v	R2-DUP		
+D0823		b1:3536	konsumieren	B1	patērēt	To consume	consumir				v	R2-DUP		
+D0824	1	b1:3047	Verbrauch	B1	patēriņš	Consumption	consumo	el	m	los consumos	n	R2-DUP		
+D0824		b2:1193	Konsum	B2	patēriņš	Consumption	consumo	el	m	los consumos	n	R2-DUP		
+D0825	1	b1:450	Buchhalter	B1	grāmatvedis	Accountant	contable	el/la	mf	los/las contables	n	R2-DUP		
+D0825		b2:306	Buchführer	B2	grāmatvedis	Bookkeeper	contable	el/la	mf	los/las contables	n	R2-DUP		
+D0826	1	b1:1028	Gehalt	B1	saturs	Content	contenido	el	m	los contenidos	n	R2-DUP		
+D0826		b1:1708	Inhalt	B1	saturs	Content	contenido	el	m	los contenidos	n	R2-DUP		
+D0827	1	b1:3232	Weltteil	B1	pasaules daļa	Part of the world	continente	el	m	los continentes	n			
+D0827		b1:3537	Kontinent	B1	kontinents	Continent	continente	el	m	los continentes	n	R2-DUP		
+D0827		b1:773	Erdteil	B1	pasaules daļa	Part of the world	continente	el	m	los continentes	n	R2-DUP		
+D0828	1	b1:937	fortfahren	B1	turpināt	Continue	continuar				v	R2-DUP		
+D0828		b1:940	fortsetzen	B1	turpināt	Continue	continuar				v	R2-DUP		
+D0829	1	b1:1618	Kranz	B1	vainags	Wreath	corona	la	f	las coronas	n	R2-DUP		Kreisförmig gebundene Blumen oder Zweige.
+D0829		b1:1644	Krone	B1	kronis	Crown	corona	la	f	las coronas	n	R2-DUP		Hier eine Krone als Herrschaftszeichen.
+D0830	1	b1:1757	Leine	B1	pavada	Leash	correa	la	f	las correas	n	R2-DUP		Hier die Leine eines Hundes.
+D0830		b1:2309	Riemen	B1	siksna	Strap	correa	la	f	las correas	n	R2-DUP		Hier ein länglicher Befestigungsriemen.
+D0831	1	b1:1651	Kruste	B1	garoza	Crust	corteza	la	f	las cortezas	n	R2-DUP		Hier die harte äußere Schicht von Brot.
+D0831		b1:2313	Rinde	B1	miza	Bark	corteza	la	f	las cortezas	n	R2-DUP		Hier die Rinde oder Schale.
+D0832	1	b1:2629	Sitte	B1	paraža	Custom	costumbre	la	f	las costumbres	n	R2-DUP		
+D0832		b1:492	Brauch	B1	paraža	Custom	costumbre	la	f	las costumbres	n	R2-DUP		
+D0832		c1:350	Gepflogenheit	C1	paradums • paraža	Custom • Practice	costumbre	la	f	las costumbres	n	R2-DUP		Brauch oder regelmäßig geübte Gewohnheit.
+D0833	1	b1:1625	Kreation	B1	radīšana	Creation	creación	la	f	las creaciones	n	R2-DUP		
+D0833		b2:1598	Schöpfung	B2	radīšana • darinājums • darbs	Creation • Work	creación	la	f	las creaciones	n	R2-DUP		Das Schaffen oder sein Ergebnis.
+D0834	1	b1:1629	kreieren	B1	radīt	To create	crear				v	R2-DUP		
+D0834		b2:2245	erschaffen	B2	radīt	To create	crear				v	R2-DUP		
+D0835	1	b1:1626	kreativ	B1	radošs	Creative	creativo				adj	R2-DUP		
+D0835		b2:1597	schöpferisch	B2	radošs	Creative	creativo				adj	R2-DUP		
+D0836	1	b1:2846	Täter	B1	noziedznieks	Criminal	delincuente	el/la	mf	los/las delincuentes	n	R2-SYN		
+D0836		b1:3712	Verbrecher	B1	noziedznieks	Criminal	delincuente	el/la	mf	los/las delincuentes	n	R2-DUP		
+D0837	1	b1:545	Christ	B1	kristietis	A christian	cristiano	el	m	los cristianos	n			
+D0837		b2:2850	christlich	B2	kristīgs	Christian	cristiano				adj	R2-DUP		
+D0838	1	b1:1543	knacken	B1	krakšķēt	Crackle	crujir				v	R2-DUP		
+D0838		b2:2476	krachen	B2	brīkšķēt	To crash	crujir				v	R2-DUP		
+D0839	1	b1:1275	hinübergehen	B1	pāriet pāri	Go over	cruzar				v	R2-DUP		
+D0839		b1:1633	kreuzen	B1	šķērsot	To cross	cruzar				v	R2-DUP		
+D0839		b1:2952	überqueren	B1	šķērsot	To cross	cruzar				v	R2-DUP		
+D0840	1	b1:3423	Betreuer	B1	aprūpētājs	Carer	cuidador	el	m	los cuidadores	n	R2-DUP		
+D0840		b1:3595	Pfleger	B1	kopējs	Carer	cuidador	el	m	los cuidadores	n	R2-DUP		
+D0841	1	b1:2295	respektieren	B1	respektēt	To respect	respetar				v			
+D0841		b1:677	einhalten	B1	ievērot	To observe	respetar				v	R2-DUP		Eine Vorgabe oder Frist einhalten.
+D0842	1	b1:59	Ablauf	B1	norise	Process / sequence	desarrollo	el	m	los desarrollos	n	R2-SYN		
+D0842		b2:1901	Verlauf	B2	gaita • norise	Course • Development	desarrollo	el	m	los desarrollos	n	R2-DUP		Ablauf eines Vorgangs.
+D0842		b2:6	Entwicklung	B2	attīstība	Development	evolución	la	f	las evoluciones	n	R2-SYN		
+D0843	1	b1:547	Code	B1	kods	Code	código	el	m	los códigos	n	R2-DUP		
+D0843		c1:361	Gesetzbuch	C1	kodekss • likumu krājums	Codex • Collection of laws	código	el	m	los códigos	n	R2-DUP		Hier ein systematisch geordnetes Gesetzeswerk.
+D0844	1	b1:3354	schaden	B1	kaitēt	To harm	perjudicar				v			
+D0844		b2:1555	schädigen	B2	kaitēt • nodarīt zaudējumus	Harm • Cause damage	perjudicar				v	R2-DUP		Jemandem oder einer Sache schaden.
+D0845	1	b1:2644	somit	B1	tādējādi	Thus	de este modo				adv	R3-EXPR		
+D0845		b1:552	dadurch	B1	tādējādi	Thus	de este modo				adv	R2-DUP		
+D0846	1	b1:3750	worum	B1	par ko	What about	de qué				expr	R3-EXPR		Etwa de qué trata für worum es geht.
+D0846		b2:2119	wovon	B2	no kā	From what	de qué				expr	R2-DUP		Die Präposition richtet sich nach dem Verb, etwa depender de.
+D0846		b2:2150	woraus	B2	no kā	From what	de qué				expr	R2-DUP		Etwa de qué material für die Frage nach der Zusammensetzung.
+D0846		b2:2363	wovor	B2	no kā	Of what	de qué				expr	R2-DUP		Etwa de qué tiene miedo für wovor jemand Angst hat.
+D0847	1	b1:757	sich entscheiden	B1	izšķirties	To decide	decidirse				v	R2-DUP		
+D0847		c1:299	sich entschließen	C1	izlemt • izšķirties	To decide • To resolve	decidirse				v	R2-DUP		
+D0848	1	b1:380	Beschluss	B1	lēmums	Decision	resolución	la	f	las resoluciones	n	R2-SYN		:Hier der förmlich gefasste Beschluss.
+D0848		b2:1520	Resolution	B2	rezolūcija	Resolution	resolución	la	f	las resoluciones	n	R2-DUP		
+D0849	1	b1:759	Entschluss	B1	lēmums	Decision	determinación	la	f	las determinaciones	n	R2-SYN		:Hier der persönliche Entschluss.
+D0849		c2:113	Entschlossenheit	C2	noteiktība • apņēmība • nešaubīgums	Determination • Resolve • Decisiveness	firmeza	la	f		n	R2-SYN		Hier Entschlossenheit. Zweifelsfreiheit bleibt offen.
+D0850	1	b1:3116	sich verteidigen	B1	aizstāvēties	Defend yourself	defenderse				v	R2-DUP		
+D0850		b2:2325	wehren	B2	aizstāvēties	To defend oneself	defenderse				v	R2-DUP		
+D0851	1	b1:1252	hereinlassen	B1	ielaist	Let in	dejar entrar				v	R3-EXPR		
+D0851		b1:690	einlassen	B1	ielaist	Let in	dejar entrar				v	R2-DUP		
+D0851		b2:2545	reinlassen	B2	ielaist	To let in	dejar entrar				v	R2-DUP		
+D0852	1	b1:2813	Stürmer	B1	sp. uzbrucējs	Sp. attacker	delantero	el	m	los delanteros	n			
+D0852		b2:1991	vorder	B2	priekšējs	Front	delantero				adj	R2-DUP		
+D0853	1	b1:2838	Tank	B1	tvertne	Tank	depósito	el	m	los depósitos	n	R2-DUP		Hier ein Behälter, etwa für Kraftstoff.
+D0853		b1:302	Behälter	B1	tvertne	Container	depósito	el	m	los depósitos	n	R2-DUP		
+D0853		b2:905	Geldeinlage	B2	naudas noguldījums • depozīts	Money deposit • Deposit	depósito bancario	el	m	los depósitos bancarios	n	R2-SYN		
+D0854	1	b1:3392	aufwachen	B1	pamosties	To wake up	despertarse				v	R2-DUP		
+D0854		b1:826	erwachen	B1	pamosties	Wake up	despertarse				v	R2-DUP		
+D0855	1	b1:2654	sorglos	B1	bezrūpīgs	Carefree	despreocupado				adj	R2-DUP		
+D0855		b2:1814	unbekümmert	B2	bezrūpīgs	Carefree	despreocupado				adj	R2-DUP		
+D0856	1	b1:580	Detail	B1	detaļa	Detail	detalle	el	m	los detalles	n	R2-DUP		
+D0856		b1:721	Einzelheit	B1	detaļa	Detail	pormenor	el	m	los pormenores	n	R2-SYN		
+D0857	1	b1:274	befestigen	B1	piestiprināt	To attach	fijar				v	R2-DUP		
+D0857		b1:892	festsetzen	B1	noteikt	Determine	fijar				v	R2-DUP		Einen konkreten Betrag, Termin oder Grenzwert festsetzen.
+D0857		b2:2602	ansetzen	B2	noteikt (laiku)	To schedule	señalar una fecha				v	R2-SYN		
+D0858	1	b1:1925	Mundart	B1	dialekts	Dialect	dialecto	el	m	los dialectos	n	R2-DUP		
+D0858		b2:391	Dialekt	B2	dialekts	Dialect	dialecto	el	m	los dialectos	n	R2-DUP		
+D0859	1	b1:107	amüsieren	B1	uzjautrināt	Amuse	divertir				v	R2-DUP		
+D0859		b2:184	belustigen	B2	uzjautrināt	Amuse	divertir				v	R2-DUP		
+D0860	1	b1:108	sich amüsieren	B1	izklaidēties	Have fun	divertirse				v	R2-DUP		
+D0860		b1:3348	sich vergnügen	B1	izklaidēties	Have fun	recrearse				v	R2-SYN		
+D0861	1	b1:3492	geschieden	B1	šķīries	Divorced	divorciado				adj			
+D0861		b2:945	Geschiedene	B2	šķirtenis	Divorcee	divorciado	el	m	los divorciados	n	R2-DUP		
+D0862	1	b1:2418	Scheidung	B1	laulības šķiršana	Divorce	divorcio	el	m	los divorcios	n	R2-DUP		
+D0862		b2:503	Ehescheidung	B2	laulības šķiršana	Divorce	disolución del matrimonio	la	f	las disoluciones del matrimonio	n	R2-SYN		
+D0863	1	b1:1861	meistern	B1	tikt galā	To cope	superar				v	R2-SYN		Eine schwierige Aufgabe oder Hürde bewältigen.
+D0863		b1:2958	überwinden	B1	pārvarēt	To overcome	superar				v	R2-DUP		
+D0864	1	b1:3273	zögern	B1	vilcināties	To hesitate	vacilar				v	R2-SYN		Vor einer Handlung oder Entscheidung zögern.
+D0864		b2:2028	wanken	B2	grīļoties • pārn. svārstīties	Wobble • Figuratively: waver	vacilar				v	R2-DUP		
+D0865	1	b1:436	bezweifeln	B1	apšaubīt	To question	poner en duda				v	R3-EXPR		
+D0865		b2:2778	infrage stellen	B2	apšaubīt	To call into question	cuestionar				v	R2-SYN		
+D0866	1	b1:1886	Mittelalter	B1	viduslaiki	The middle ages	Edad Media	la	f		n	R3-EXPR		
+D0866		c2:104	Durchschnittsalter	C2	vidējais vecums	Average age	promedio de edad	el	m	los promedios de edad	n	R2-SYN		
+D0867	1	b1:3741	Wirkung	B1	iedarbība	Effect	efecto	el	m	los efectos	n	R2-DUP		
+D0867		b1:642	Effekt	B1	efekts	Effect	efecto	el	m	los efectos	n	R2-DUP		
+D0868	1	b1:1221	Heer	B1	karaspēks	Troops	ejército	el	m	los ejércitos	n	R2-DUP		
+D0868		b1:168	Armee	B1	armija	Army	ejército	el	m	los ejércitos	n	R2-DUP		
+D0868		b2:1316	Militär	B2	karaspēks • armija	Military • Armed forces	ejército	el	m	los ejércitos	n	R2-DUP		
+D0869	1	b1:3210	wegschaffen	B1	aizvākt	Remove	retirar				v			
+D0869		b1:67	abnehmen	B1	noņemt	Remove	retirar				v	R2-DUP		
+D0869		b1:750	entfernen	B1	noņemt	Remove	retirar				v	R2-DUP		Etwas physisch wegnehmen oder entfernen.
+D0870	1	b1:2728	statt	B1	vietā	Instead of	en lugar de				prep	R3-EXPR		
+D0870		b1:3332	anstatt ... zu	B1	tā vietā lai	Instead of	en vez de				prep	R2-SYN		
+D0870		b2:2255	anstatt	B2	tā vietā	Instead of	en lugar de				prep	R2-DUP		
+D0871	1	b1:1102	gewaltig	B1	milzīgs	Huge	enorme				adj	R2-DUP		
+D0871		b1:2311	riesig	B1	milzīgs	Huge	enorme				adj	R2-DUP		
+D0871		b1:2997	ungeheuer	B1	milzīgs	Huge	descomunal				adj	R2-SYN		
+D0871		b2:2455	enorm	B2	milzīgs	Enormous	colosal				adj	R2-SYN		
+D0872	1	b1:270	beerdigen	B1	apglabāt	To bury	enterrar				v	R2-DUP		
+D0872		b1:295	begraben	B1	apglabāt	To bury	sepultar				v	R2-SYN		
+D0872		b2:2540	vergraben	B2	aprakt	To bury	soterrar				v	R2-SYN		
+D0873	1	b1:6	Umgebung	B1	apkārtne	Surroundings	alrededores	los	m	los alrededores	n	R2-SYN		Hier die räumliche Umgebung.
+D0873		b2:1790	Umkreis	B2	apkārtne	Neighbourhood • Surroundings	inmediaciones	las	f		n	R2-SYN		
+D0874	1	b1:343	beneiden	B1	apskaust	Envy	envidiar				v	R2-DUP		
+D0874		b2:1327	missgönnen	B2	nenovēlēt • skaust	To begrudge • To envy	envidiar				v	R2-DUP		Missgönnen betont die Ablehnung des Vorteils für die andere Person.
+D0875	1	b1:1397	sich irren	B1	kļūdīties	To be wrong	equivocarse				v	R2-DUP		
+D0875		b2:1933	sich versehen	B2	pārskatīties	To make a mistake	equivocarse				v	R2-DUP		Sich versehentlich verlesen oder verschauen.
+D0876	1	b1:3087	vermeiden	B1	izvairīties	Avoid	evitar				v	R2-DUP		
+D0876		b2:1303	meiden	B2	izvairīties	Avoid	eludir				v	R2-SYN		
+D0876		b2:2375	entgehen	B2	izvairīties	To escape	evitar				v	R2-DUP		Einer Gefahr oder negativen Folge entgehen.
+D0877	1	b1:523	Bühne	B1	skatuve	Stage	escenario	el	m	los escenarios	n	R2-DUP		
+D0877		b2:1565	Schauplatz	B2	notikuma vieta • arēna	The arena	escenario	el	m	los escenarios	n	R2-DUP		Hier der Ort, an dem etwas geschieht.
+D0878	1	b1:2674	speien	B1	spļaut	To spit	escupir				v	R2-DUP		
+D0878		b1:2707	spucken	B1	spļaut	To spit	escupir				v	R2-DUP		
+D0879	1	b1:152	sich anstrengen	B1	piepūlēties	Make an effort	esforzarse				v	R2-DUP		
+D0879		b1:339	sich bemühen	B1	censties	To strive	poner empeño				v	R2-SYN		
+D0880	1	b1:2636	Slalom	B1	slaloms	Slalom	eslalon	el	m	los eslálones	n	R2-DUP	FORM	Der Plural eslálones trägt einen Akzent.
+D0880		b1:2637	Slalomlauf	B1	slaloms	Slalom	eslalon	el	m	los eslálones	n	R2-DUP	FORM	Der Plural eslálones trägt einen Akzent.
+D0881	1	b1:2682	Spezialist	B1	speciālists	A specialist	especialista	el/la	mf	los/las especialistas	n	R2-DUP		
+D0881		b1:3466	Fachfrau	B1	speciāliste	Specialist	especialista	el/la	mf	los/las especialistas	n	R2-DUP		
+D0881		b1:3467	Fachmann	B1	speciālists	Specialist	especialista	el/la	mf	los/las especialistas	n	R2-DUP		
+D0882	1	b1:2150	prächtig	B1	krāšņs	Gorgeous	espléndido				adj	R2-DUP		
+D0882		b1:2151	prachtvoll	B1	krāšņs	Gorgeous	suntuoso				adj	R2-SYN		
+D0883	1	b1:214	ausstrecken	B1	izstiept	To stretch	estirar				v	R2-DUP		
+D0883		b1:2785	strecken	B1	izstiept	To stretch	extender				v	R2-SYN		
+D0884	1	b1:2664	spannen	B1	stiept	To stretch	tensar				v	R2-SYN		Etwas durch Zug straff machen.
+D0884		b2:2784	anspannen	B2	sasprindzināt	To tense	poner en tensión				v	R2-SYN		
+D0885	1	b1:2806	Studie	B1	pētījums	Study	estudio	el	m	los estudios	n	R2-DUP		Hier eine wissenschaftliche Untersuchung.
+D0885		b1:3662	Studio	B1	studija	Studio	estudio	el	m	los estudios	n	R2-DUP		Hier der Raum für Aufnahmen oder künstlerische Arbeit.
+D0886	1	b1:565	Dasein	B1	esamība • eksistence	Existence	existencia	la	f	las existencias	n	R2-DUP		
+D0886		b2:1628	Sein	B2	esamība	Existence	existencia	la	f	las existencias	n	R2-DUP		
+D0886		b2:354	Dasein	B2	esamība • eksistence	Existence	existencia	la	f	las existencias	n	R2-DUP		
+D0886		b2:736	Existenz	B2	eksistence	Existence	existencia	la	f	las existencias	n	R2-DUP		
+D0887	1	b1:846	Experte	B1	eksperts	An expert	experto	el	m	los expertos	n			
+D0887		b2:747	fachmännisch	B2	lietpratīgs	Proficient	experto				adj	R2-DUP		
+D0888	1	b1:847	explodieren	B1	eksplodēt	To explode	explotar				v	R2-DUP		Hier detonieren.
+D0888		b2:95	ausbeuten	B2	ekspluatēt	To exploit	explotar				v	R2-DUP		Hier jemanden oder Ressourcen ausbeuten.
+D0889	1	b1:2122	platzen	B1	pārsprāgt	To burst	estallar				v			
+D0889		b2:2587	hochgehen	B2	uzsprāgt	To blow up	estallar				v	R2-DUP		Plötzlich explodieren oder bersten.
+D0890	1	b1:2250	Referat	B1	referāts	Report	exposición	la	f	las exposiciones	n	R2-DUP		:Hier ein mündliches Referat.
+D0890		b1:2412	Schau	B1	izstāde	Exhibition	exposición	la	f	las exposiciones	n	R2-DUP		
+D0890		b1:3311	Ausstellung	B1	izstāde	Exhibition	exposición	la	f	las exposiciones	n	R2-DUP		Hier eine öffentliche Ausstellung.
+D0891	1	b1:1881	misslingen	B1	neizdoties	To fail	salir mal				v	R3-EXPR		
+D0891		b2:1326	missglücken	B2	neveikties • neizdoties	Fail • Go wrong	malograrse				v	R2-SYN		
+D0891		b2:2727	schiefgehen	B2	neizdoties	To go wrong	salir mal				v	R2-DUP		
+D0892	1	b1:2874	Telefax	B1	fakss	Fax	fax	el	m	los faxes	n	R2-DUP		
+D0892		b1:875	Fax	B1	fakss	Fax	fax	el	m	los faxes	n	R2-DUP		
+D0893	1	b1:1416	Jahrmarkt	B1	gadatirgus	Fair	feria	la	f	las ferias	n	R2-DUP		
+D0893		b1:1870	Messe	B1	gadatirgus	Fair	feria de muestras	la	f	las ferias de muestras	n	R2-SYN		
+D0894	1	b1:2123	platzieren	B1	novietot	To place	colocar				v			
+D0894		b1:32	anbringen	B1	piestiprināt	To attach	colocar				v	R2-DUP		Etwas an einer vorgesehenen Stelle anbringen.
+D0895	1	b1:3477	flexibel	B1	elastīgs	Flexible	flexible				adj	R2-DUP		
+D0895		b2:242	biegsam	B2	lokans	Flexible	maleable				adj	R2-SYN		
+D0896	1	b1:2802	strömen	B1	plūst	Flow	fluir				v	R2-DUP		
+D0896		b1:911	fließen	B1	plūst	Flow	fluir				v	R2-DUP		
+D0897	1	b1:2173	Prospekt	B1	prospekts	Prospectus	folleto	el	m	los folletos	n	R2-DUP		
+D0897		b1:3430	Broschüre	B1	brošūra	Brochure	folleto	el	m	los folletos	n	R2-DUP		
+D0898	1	b1:1273	Hintergrund	B1	fons	Background	fondo	el	m	los fondos	n	R2-DUP		Hier der Hintergrund eines Bildes oder einer Szene.
+D0898		b2:813	Fonds	B2	fonds	Fund	fondo	el	m	los fondos	n	R2-DUP		Hier ein Kapitalfonds.
+D0899	1	b1:1588	Kopiergerät	B1	kopējamais aparāts	Copier	fotocopiadora	la	f	las fotocopiadoras	n	R2-DUP		
+D0899		b1:3539	Kopierer	B1	kopētājs	Photocopier	fotocopiadora	la	f	las fotocopiadoras	n	R2-DUP		
+D0900	1	b1:232	Backobst	B1	žāvēti augļi	Dried fruits	fruta desecada	la	f	las frutas desecadas	n	R3-EXPR		
+D0900		b2:422	Dörrobst	B2	kaltēti augļi	Dried fruit	fruta deshidratada	la	f	las frutas deshidratadas	n	R2-SYN		
+D0901	1	b1:3309	Aufführung	B1	izrāde	The show	función	la	f	las funciones	n	R2-SYN		
+D0901		b2:2715	Funktion	B2	funkcija	Function	función	la	f	las funciones	n	R2-DUP		
+D0902	1	b1:1154	gründen	B1	dibināt	To establish	fundar				v	R2-DUP		
+D0902		b1:2756	stiften	B1	dibināt	To establish	instituir				v	R2-SYN		
+D0903	1	b1:2766	stöhnen	B1	stenēt	Moan	gemir				v	R2-DUP		
+D0903		b2:2665	wimmern	B2	vaidēt	To whimper	gemir				v	R2-DUP		
+D0903		b2:79	ächzen	B2	vaidēt • stenēt	Moan • Groan	gemir				v	R2-DUP		Zum Beispiel vor Schmerz oder unter Anstrengung stöhnen.
+D0904	1	b1:3235	Wendung	B1	pagrieziens	A turn	giro	el	m	los giros	n	R2-DUP		
+D0904		b2:2768	Wende	B2	pagrieziens	Turning point	cambio de rumbo	el	m	los cambios de rumbo	n	R2-SYN		
+D0905	1	b1:1333	hüten	B1	sargāt	To look after	guardar				v	R2-SYN		
+D0905		b1:2673	speichern	B1	saglabāt	Save	guardar				v	R2-DUP		Hier eine Datei speichern.
+D0906	1	b1:3172	Wache	B1	sardze	Guard	guardia	la	f	las guardias	n	R2-DUP		Hier Wachdienst oder Wachmannschaft.
+D0906		b2:865	Garde	B2	gvarde	Guard	guardia	la	f	las guardias	n	R2-DUP		Hier eine besondere Schutztruppe.
+D0907	1	b1:1086	Geschlecht	B1	dzimums	Gender	sexo	el	m	los sexos	n	R2-SYN		Hier das Geschlecht im biologischen Sinn.
+D0907		b1:2608	Sex	B1	sekss	Sex	relaciones sexuales	las	f		n	R2-SYN		
+D0908	1	b1:231	Axt	B1	cirvis	Axe	hacha	el	f	las hachas	n	R2-DUP	GENDER	Hacha ist feminin. Im Plural las hachas.
+D0908		b1:314	Beil	B1	cirvis	Axe	hacha	el	f	las hachas	n	R2-DUP	GENDER	Hacha ist feminin. Im Plural las hachas.
+D0909	1	b1:1315	Hubschrauber	B1	helikopters	Helicopter	helicóptero	el	m	los helicópteros	n	R2-DUP		
+D0909		b2:2705	Helikopter	B2	helikopters	Helicopter	helicóptero	el	m	los helicópteros	n	R2-DUP		
+D0910	1	b1:3352	Erbe	B1	mantojums	Inheritance	herencia	la	f	las herencias	n	R2-DUP		
+D0910		b2:1352	Nachlass	B2	mantojums	Inheritance	herencia	la	f	las herencias	n	R2-DUP		
+D0911	1	b1:3085	verletzen	B1	ievainot	To hurt	herir				v	R2-DUP		
+D0911		b2:2367	verwunden	B2	ievainot	To wound	herir				v	R2-DUP		Hier eine körperliche Wunde verursachen.
+D0912	1	b1:2553	schwellen	B1	pampt	To swell	hincharse				v	R2-DUP		
+D0912		b2:259	sich blähen	B2	piepūsties • uzpūsties	Swell up • Puff up	hincharse				v	R2-DUP		Sich aufblähen, etwa durch Luft oder Gas.
+D0913	1	b1:1282	historisch	B1	vēsturisks	Historical	histórico				adj	R2-DUP		
+D0913		c1:73	geschichtlich	C1	vēsturisks	Historical	histórico				adj	R2-DUP		
+D0914	1	b1:1852	Maul	B1	purns	Muzzle	hocico	el	m	los hocicos	n	R2-DUP		
+D0914		b1:2492	Schnauze	B1	dzīvnieka purns	An animal's muzzle	morro	el	m	los morros	n	R2-SYN		
+D0915	1	b1:1305	Homosexuelle	B1	homoseksuālis	Homosexual	homosexual	el/la	mf	los/las homosexuales	n	R2-DUP		
+D0915		b1:2565	schwul	B1	homoseksuāls	Gay	homosexual				adj	R2-DUP		
+D0915		b1:2566	Schwule	B1	homoseksuālis	Homosexual	homosexual	el/la	mf	los/las homosexuales	n	R2-DUP		Hier von einem Mann gesagt.
+D0915		b2:2834	homosexuell	B2	homoseksuāls	Homosexual	homosexual				adj	R2-DUP		
+D0916	1	b1:2517	schrecklich	B1	šausmīgs	Terrible	horrible				adj	R2-DUP		
+D0916		b1:760	entsetzlich	B1	šausmīgs	Terrible	horrendo				adj	R2-SYN		
+D0917	1	b1:881	feindlich	B1	naidīgs	Hostile	hostil				adj	R2-DUP		
+D0917		b2:774	feindselig	B2	naidīgs	Hostile	hostil				adj	R2-DUP		
+D0918	1	b1:1296	hohl	B1	dobs	Hollow	hueco				adj			
+D0918		b1:1806	Lücke	B1	robs	Gap	hueco	el	m	los huecos	n	R2-DUP		
+D0918		b2:2106	Zwischenraum	B2	atstarpe • starptelpa	Space • Interspace	espacio intermedio	el	m	los espacios intermedios	n	R2-SYN		
+D0919	1	b1:2709	Spur	B1	pēdas	Track / trace	huella	la	f	las huellas	n	R2-DUP		
+D0919		b2:2425	Abdruck	B2	nospiedums	Imprint	huella	la	f	las huellas	n	R2-DUP		Hier ein durch Druck entstandener Abdruck.
+D0920	1	b1:910	fliehen	B1	bēgt	Run away	huir				v	R2-DUP		
+D0920		b2:2780	davonlaufen	B2	aizbēgt	To run away	salir huyendo				v	R2-SYN		
+D0921	1	b1:1085	geschickt	B1	veikls	Skilful • Clever	hábil				adj			
+D0921		b2:973	gewandt	B2	veikls • izveicīgs	Nimble • Skilful	hábil				adj	R2-DUP		
+D0922	1	b1:1340	illegal	B1	nelegāls	Illegal	ilegal				adj	R2-DUP		
+D0922		c1:363	gesetzlos	C1	nelikumīgs	Lawless	fuera de la ley				adj	R2-SYN		
+D0922		c1:365	gesetzwidrig	C1	pretrunā ar likumu	Against the law	ilegal				adj	R2-DUP		
+D0922		c1:554	widerrechtlich	C1	prettiesisks	Illegal	ilegal				adj	R2-DUP		
+D0923	1	b1:2830	tadellos	B1	nevainojams	Impeccable	impecable				adj	R2-DUP		
+D0923		b2:591	einwandfrei	B2	nevainojams	Impeccable	irreprochable				adj	R2-SYN		
+D0924	1	b1:1347	Import	B1	imports	Import	importación	la	f	las importaciones	n	R2-DUP		
+D0924		b2:544	Einfuhr	B2	ievedums • imports • ievešana • importēšana	Import • Importation • Bringing in • Importing	importación	la	f	las importaciones	n	R2-DUP		
+D0925	1	b1:3394	ausdrucken	B1	izdrukāt	To print out	imprimir				v	R2-DUP		
+D0925		b1:616	drucken	B1	iespiest	To print	imprimir				v	R2-DUP		
+D0926	1	b1:1801	loslassen	B1	atlaist	Let go	soltar				v			
+D0926		b1:946	freilassen	B1	atbrīvot	Release	poner en libertad				v	R2-SYN		
+D0927	1	b1:1827	mancherlei	B1	dažāds	Different	variado				adj			
+D0927		b2:22	allerhand	B2	visādi • dažādi	All kinds of • Various	de toda clase				adj	R2-SYN		
+D0928	1	b1:1841	Maskenball	B1	masku balle	Masquerade ball	baile de máscaras	el	m	los bailes de máscaras	n	R3-EXPR		
+D0928		b1:1842	Maskenfest	B1	masku balle	Masquerade ball	baile de máscaras	el	m	los bailes de máscaras	n	R2-DUP		
+D0929	1	b1:1867	menschlich	B1	cilvēcīgs	Humane	humano				adj			
+D0929		c2:178	menschenfreundlich	C2	humāns • cilvēcīgs	Humane • Benevolent	humano				adj	R2-DUP		
+D0930	1	b1:2113	Plage	B1	mokas	Agony	tormento	el	m	los tormentos	n			
+D0930		b1:2187	Qual	B1	mokas	Agony	tormento	el	m	los tormentos	n	R2-DUP		
+D0931	1	b1:2224	Rate	B1	iemaksa	Instalment	cuota	la	f	las cuotas	n			
+D0931		b2:1483	Quote	B2	kvota	Quota	cupo	el	m	los cupos	n	R2-SYN		
+D0932	1	b1:2437	schimpfen	B1	lamāt	To curse	regañar				v			
+D0932		b2:1572	schelten	B2	bārt • bārties	To scold • To berate	regañar				v	R2-DUP		
+D0933	1	b1:2456	Schleife	B1	cilpa	Loop	lazo	el	m	los lazos	n			
+D0933		b1:2465	Schlinge	B1	cilpa	Loop	lazo	el	m	los lazos	n	R2-DUP		
+D0934	1	b1:1350	inbegriffen	B1	ieskaitot	Inclusive	incluido				adj	R2-DUP		
+D0934		b1:662	einbegriffen	B1	ieskaitot	Inclusive	incluido				adj	R2-DUP		
+D0935	1	b1:2591	selbstständig	B1	patstāvīgs	Independent	autónomo				adj	R2-SYN		
+D0935		b2:122	autonom	B2	autonoms	Autonomous	autónomo				adj	R2-DUP		
+D0936	1	b1:21	Angabe	B1	norāde	Indication	referencia	la	f	las referencias	n	R2-SYN		
+D0936		b2:1505	Referenz	B2	rekomendācijas	Recommendations	referencia	la	f	las referencias	n	R2-DUP		
+D0937	1	b1:3221	weisen	B1	norādīt	Indicate	señalar				v	R2-SYN		
+D0937		b1:3508	hinweisen	B1	norādīt	To point out	señalar				v	R2-DUP		
+D0938	1	b1:665	eindeutig	B1	nepārprotams	Unmistakable	inequívoco				adj	R2-DUP		
+D0938		c2:3	unmissverständlich	C2	nepārprotams	Unmistakable	sin ambigüedad				adj	R2-SYN		
+D0939	1	b1:3061	Vergehen	B1	pārkāpums	Violation	infracción	la	f	las infracciones	n	R2-DUP		
+D0939		b2:1890	Vergehen	B2	pārkāpums	Violation	infracción	la	f	las infracciones	n	R2-DUP		
+D0940	1	b1:3452	Einfall	B1	ideja	Idea	ocurrencia	la	f	las ocurrencias	n			
+D0940		b2:548	Eingebung	B2	iedvesma • pēkšņa ideja	Inspiration • A sudden idea	inspiración repentina	la	f	las inspiraciones repentinas	n	R2-SYN		Hier ein plötzlicher Einfall.
+D0941	1	b1:160	anweisen	B1	norādīt	To instruct	instruir				v	R2-DUP		
+D0941		b2:1848	unterweisen	B2	ierādīt • pamācīt	Teach • Instruct	instruir				v	R2-DUP		
+D0942	1	b1:1370	Innere	B1	iekšiene • iekšējā daļa	Interior • Inner part	interior	el	m	los interiores	n			
+D0942		b1:1372	innerlich	B1	iekšējs	Internal	interior				adj	R2-DUP		
+D0943	1	b1:675	Einführung	B1	ievads	Introduction	introducción	la	f	las introducciones	n	R2-DUP		
+D0943		b1:692	Einleitung	B1	ievads	Introduction	introducción	la	f	las introducciones	n	R2-DUP		
+D0944	1	b1:674	einführen	B1	ieviest	To introduce	implantar				v	R2-SYN		
+D0944		b2:1156	implantieren	B2	implantēt	To implant	implantar				v	R2-DUP		
+D0945	1	b1:3025	Untersuchung	B1	izmeklēšana	Investigation	investigación	la	f	las investigaciones	n	R2-DUP		
+D0945		b1:3479	Forschung	B1	pētniecība	Research	investigación	la	f	las investigaciones	n	R2-DUP		
+D0946	1	b1:3613	Recherche	B1	izpēte	Research	documentación	la	f		n	R2-SYN		
+D0946		b1:3706	Unterlagen	B1	dokumenti	Documents	documentación	la	f		n	R2-DUP		
+D0947	1	b1:935	Forscher	B1	pētnieks	Researcher	investigador	el/la	mf	los/las investigadores	n	R2-DUP		
+D0947		b2:2828	Ermittler	B2	izmeklētājs	Investigator	investigador	el	m	los investigadores	n	R2-DUP		Hier ist ein Ermittler gemeint, kein Forscher.
+D0948	1	b1:934	forschen	B1	pētīt	To study	investigar				v			
+D0948		b2:671	erforschen	B2	izpētīt • izdibināt	Explore • Find out	investigar				v	R2-DUP		
+D0949	1	b1:3009	unnötig	B1	nevajadzīgs	Unnecessary	innecesario				adj			
+D0949		b2:1831	unnütz	B2	nederīgs • nevajadzīgs • veltīgs	Useless • Unnecessary • Futile	innecesario				adj	R2-DUP		Die Bedeutungen unbrauchbar und vergeblich bleiben offen.
+D0950	1	b1:2569	Schwur	B1	zvērests	Oath	juramento	el	m	los juramentos	n	R2-DUP		
+D0950		b2:518	Eid	B2	zvērests	Oath	juramento	el	m	los juramentos	n	R2-DUP		
+D0951	1	b1:1692	Labor	B1	laboratorija	Laboratory	laboratorio	el	m	los laboratorios	n	R2-DUP		
+D0951		b1:1693	Laboratorium	B1	laboratorija	Laboratory	laboratorio	el	m	los laboratorios	n	R2-DUP		
+D0952	1	b1:3450	Einbrecher	B1	kramplauzis	Burglar	ladrón	el	m	los ladrones	n	R2-DUP		Der deutsche Ausdruck bezeichnet einen Dieb, der in ein Gebäude einbricht.
+D0952		b1:586	Dieb	B1	zaglis	Thief	ladrón	el	m	los ladrones	n	R2-DUP		
+D0953	1	b1:518	Büchse	B1	kārba	Box	lata	la	f	las latas	n	R2-DUP		
+D0953		b1:601	Dose	B1	kārba	Can / tin	lata	la	f	las latas	n	R2-DUP		
+D0954	1	b1:1744	legal	B1	legāls	Legal	legal				adj	R2-DUP		
+D0954		c1:76	gesetzlich	C1	likumīgs	Legal	legal				adj	R2-DUP		
+D0955	1	b1:2373	Sage	B1	teika	Legend	leyenda	la	f	las leyendas	n	R2-DUP		
+D0955		b2:2326	Legende	B2	leģenda	Legend	leyenda	la	f	las leyendas	n	R2-DUP		
+D0956	1	b1:279	befreien	B1	atbrīvot	Release	liberar				v	R2-DUP		
+D0956		b2:2821	freigeben	B2	atbrīvot	To release	liberar				v	R2-DUP		
+D0957	1	b1:114	angrenzen	B1	robežoties	Bordering on	lindar con				v	R3-EXPR		
+D0957		b1:1141	grenzen	B1	robežoties	Bordering on	colindar con				v	R2-SYN		
+D0958	1	b1:1650	Krüppel	B1	kroplis	A cripple	discapacitado físico	el	m	los discapacitados físicos	n	R3-EXPR	USAGE	Das deutsche Stichwort ist abwertend.
+D0958		c1:567	Krüppel	C1	kroplis	Cripple (offensive)	persona con discapacidad física	la	f	las personas con discapacidad física	n	R2-SYN		
+D0959	1	b1:628	durchführen	B1	veikt	Perform	ejecutar				v	R2-SYN		
+D0959		b2:1981	vollziehen	B2	izpildīt	To execute	llevar a efecto				v	R2-SYN		
+D0959		b2:2566	hinrichten	B2	sodīt ar nāvi	To execute	ajusticiar				v	R2-SYN		
+D0959		b2:733	exekutieren	B2	izpildīt nāvessodu	Carry out the death penalty	ejecutar				v	R2-DUP		
+D0960	1	b1:925	flüssig	B1	šķidrs	Liquid	líquido				adj			
+D0960		b1:926	Flüssigkeit	B1	šķidrums	Liquid	líquido	el	m	los líquidos	n	R2-DUP		
+D0961	1	b1:1663	Kundgebung	B1	demonstrācija	Demonstration	concentración	la	f	las concentraciones	n	R2-SYN		
+D0961		b2:2796	Konzentration	B2	koncentrēšanās	Concentration	concentración	la	f	las concentraciones	n	R2-DUP		
+D0962	1	b1:1844	Masse	B1	masa	Mass	masa	la	f	las masas	n	R2-DUP		
+D0962		b1:2867	Teig	B1	mīkla	Dough	masa	la	f	las masas	n	R2-DUP		
+D0963	1	b1:2896	töten	B1	nogalināt	To kill	matar				v	R2-DUP		
+D0963		b2:1177	killen	B2	nogalināt	To kill	matar				v	R2-DUP		
+D0963		b2:2164	umbringen	B2	nogalināt	To kill	matar				v	R2-DUP		
+D0964	1	b1:1926	mündig	B1	pilngadīgs	Adult	mayor de edad				adj	R3-EXPR		
+D0964		b1:3142	volljährig	B1	pilngadīgs	Adult	mayor de edad				adj	R2-DUP		
+D0965	1	b1:1843	Maß	B1	mērs	Measure	medida	la	f	las medidas	n	R2-DUP		
+D0965		b1:1848	Maßnahme	B1	pasākums	Measure / action	medida	la	f	las medidas	n	R2-DUP		
+D0966	1	b1:1878	Mischung	B1	sajaukums	A mixture	mezcla	la	f	las mezclas	n	R2-DUP		
+D0966		b2:917	Gemisch	B2	maisījums • sajaukums • mistrojums	A mixture	mezcla	la	f	las mezclas	n	R2-DUP		
+D0967	1	b1:1879	miserabel	B1	nožēlojams	Pathetic	pésimo				adj	R2-SYN		
+D0967		b2:2761	lausig	B2	nožēlojams	Lousy	pésimo				adj	R2-DUP		
+D0968	1	b1:578	derselbe	B1	tas pats	The same	el mismo				pron	R3-EXPR		
+D0968		b2:2655	selbe	B2	tas pats	Same	el mismo				pron	R2-DUP		
+D0969	1	b1:1906	Moral	B1	morāle	Morality	moral	la	f		n			
+D0969		b2:2480	moralisch	B2	morāls	Moral	moral				adj	R2-DUP		
+D0970	1	b1:259	Bedarf	B1	vajadzība	The need	necesidad	la	f	las necesidades	n	R2-DUP		
+D0970		b1:268	Bedürfnis	B1	vajadzība	The need	necesidad	la	f	las necesidades	n	R2-DUP		
+D0971	1	b1:1986	Niveau	B1	līmenis	Level	nivel	el	m	los niveles	n	R2-DUP		
+D0971		b2:2138	Level	B2	līmenis	Level	nivel	el	m	los niveles	n	R2-DUP		
+D0972	1	b1:3159	Vorschrift	B1	noteikums	The rule	reglamento	el	m	los reglamentos	n	R2-SYN		
+D0972		c2:144	Geschäftsordnung	C2	nolikums • reglaments	Rules of procedure • Standing orders	reglamento interno	el	m	los reglamentos internos	n	R2-SYN		
+D0973	1	b1:144	ansehnlich	B1	ievērojams	Remarkable	considerable				adj	R2-SYN		
+D0973		c1:235	beträchtlich	C1	ievērojams • krietni liels • krietns	Considerable • Substantial • Significant	sustancial				adj	R2-SYN		
+D0974	1	b1:1977	Neuheit	B1	jaunums	Novelty	novedad	la	f	las novedades	n			
+D0974		b1:1978	Neuigkeit	B1	jaunums	Novelty	novedad	la	f	las novedades	n	R2-DUP		
+D0975	1	b1:1954	Nacken	B1	skausts	Back of the neck / nape	nuca	la	f	las nucas	n	R2-DUP		
+D0975		b2:926	Genick	B2	pakausis	Nape • Back of the neck	nuca	la	f	las nucas	n	R2-DUP		
+D0976	1	b1:2017	offiziell	B1	oficiāls	Official	oficial				adj	R2-DUP		
+D0976		b1:2018	Offizier	B1	virsnieks	An officer	oficial	el/la	mf	los/las oficiales	n	R2-DUP		
+D0976		b2:400	dienstlich	B2	dienesta • amata	Official • Work-related	oficial				adj	R2-DUP		
+D0977	1	b1:145	Ansicht	B1	uzskats	Opinion	opinión	la	f	las opiniones	n	R2-DUP		
+D0977		b1:5	Meinung	B1	viedoklis	Opinion	opinión	la	f	las opiniones	n	R2-DUP		
+D0978	1	b1:2724	Standpunkt	B1	viedoklis	Opinion	punto de vista	el	m	los puntos de vista	n	R3-EXPR		
+D0978		c1:77	Gesichtspunkt	C1	viedoklis	Viewpoint	punto de vista	el	m	los puntos de vista	n	R2-DUP		
+D0979	1	b1:2045	östlich	B1	austrumu	Eastern	oriental				adj	R2-DUP		
+D0979		b2:1416	orientalisch	B2	orientāls • austrumniecisks • austrumu	Oriental	oriental				adj	R2-DUP		
+D0980	1	b1:1976	Nessel	B1	nātre	Nettle	ortiga	la	f	las ortigas	n	R2-DUP		
+D0980		b1:501	Brennnessel	B1	nātre	Nettle	ortiga	la	f	las ortigas	n	R2-DUP		
+D0981	1	b1:1707	Hörer	B1	klausītājs	The listener	oyente	el/la	mf	los/las oyentes	n	R2-DUP		
+D0981		b1:3286	Zuhörer	B1	klausītājs	The listener	oyente	el/la	mf	los/las oyentes	n	R2-DUP		
+D0982	1	b1:3126	Verwandte	B1	radinieks	A relative	pariente	el	m	los parientes	n	R2-DUP		
+D0982		b1:3127	Verwandte	B1	radiniece	Relative	pariente	la	f	las parientes	n	R2-DUP		
+D0983	1	b1:2788	Streife	B1	patruļa policijas	Police patrol	patrulla policial	la	f	las patrullas policiales	n	R3-EXPR		
+D0983		c1:122	Polizeistreife	C1	policijas patruļa	Police patrol	patrulla policial	la	f	las patrullas policiales	n	R2-DUP		
+D0984	1	b1:3130	verzeihen	B1	piedot	To forgive	perdonar				v	R2-DUP		
+D0984		b2:2182	vergeben	B2	piedot	To forgive	perdonar				v	R2-DUP		
+D0985	1	b1:2959	überzeugen	B1	pārliecināt	To convince	convencer				v			
+D0985		b2:2084	zureden	B2	pierunāt	Persuade	convencer				v	R2-DUP		
+D0986	1	b1:1172	hacken	B1	kapāt	To chop	picar				v	R2-DUP		
+D0986		b1:1430	jucken	B1	niezēt	To itch	dar picor				v	R2-SYN		
+D0987	1	b1:2120	Plast	B1	plastmasa	Plastic	plástico	el	m		n	R2-DUP		
+D0987		b1:3598	Plastik	B1	plastmasa	Plastic	plástico	el	m		n	R2-DUP		
+D0988	1	b1:2130	Poesie	B1	dzeja	Poetry	poesía	la	f	las poesías	n	R2-DUP		
+D0988		b2:394	Dichtung	B2	dzeja	Poetry	creación poética	la	f	las creaciones poéticas	n	R2-SYN		
+D0989	1	b1:3170	vorziehen	B1	dot priekšroku	Give preference	preferir				v	R2-DUP		
+D0989		b1:419	bevorzugen	B1	dot priekšroku	Give preference	dar preferencia				v	R2-SYN		
+D0990	1	b1:2154	Präsident	B1	prezidents	The president	presidente	el	m	los presidentes	n	R2-DUP		
+D0990		b1:3162	Vorsitzende	B1	priekšsēdētājs	Chairman	presidente	el	m	los presidentes	n	R2-DUP		
+D0991	1	b1:3160	vorsehen	B1	paredzēt	To plan; to provide for; to intend	prever				v			
+D0991		b2:1985	voraussehen	B2	paredzēt	To predict	prever				v	R2-DUP		
+D0992	1	b1:1159	Grundsatz	B1	princips	Principle	principio	el	m	los principios	n	R2-DUP		
+D0992		b1:2161	Prinzip	B1	princips	Principle	principio	el	m	los principios	n	R2-DUP		
+D0993	1	b1:3418	beruflich	B1	profesionāls	Professional	profesional				adj	R2-DUP		
+D0993		b1:3601	Profi	B1	profesionālis	Professional	profesional	el/la	mf	los/las profesionales	n	R2-DUP		
+D0993		b2:2380	professionell	B2	profesionāls	Professional	profesional				adj	R2-DUP		
+D0994	1	b1:932	fördern	B1	veicināt	Promote	promover				v			
+D0994		b2:1472	propagieren	B2	propagandēt	To propagate	promover				v	R2-DUP		
+D0995	1	b1:2537	schützen	B1	aizsargāt	To protect	proteger				v	R2-DUP		
+D0995		b1:381	beschützen	B1	aizsargāt	To protect	proteger				v	R2-DUP		
+D0996	1	b1:3153	vorläufig	B1	pagaidu	Temporary	provisional				adj	R2-DUP		
+D0996		b2:1474	provisorisch	B2	provizorisks • pagaidu • uz laiku	Provisional • Temporary • For the time being	provisional				adj	R2-DUP		
+D0997	1	b1:1247	herausgeben	B1	izdot	Issue	editar				v	R2-SYN		
+D0997		b2:1503	redigieren	B2	rediģēt	To edit	editar				v	R2-DUP		
+D0998	1	b1:1771	Lid	B1	plakstiņš	Eyelid	párpado	el	m	los párpados	n	R2-DUP		
+D0998		b1:203	Augenlid	B1	acs plaksts	Eyelid	párpado	el	m	los párpados	n	R2-DUP		
+D0999	1	b1:383	sich beschweren	B1	sūdzēties	To complain	quejarse				v	R2-DUP		
+D0999		c1:98	klagen	C1	sūdzēties	To complain	quejarse				v	R2-DUP		
+D1000	1	b1:2125	Pleite	B1	bankrots	Bankruptcy	quiebra	la	f	las quiebras	n	R2-DUP		
+D1000		b2:132	Bankrott	B2	bankrots	Bankruptcy	bancarrota	la	f	las bancarrotas	n	R2-SYN		
+D1001	1	b1:2207	Radioamateur	B1	radioamatieris	Radio amateur	radioaficionado	el	m	los radioaficionados	n	R2-DUP		
+D1001		b2:1487	Radiobastler	B2	radioamatieris	Radio amateur	radioaficionado	el	m	los radioaficionados	n	R2-DUP		
+D1002	1	b1:1200	Harke	B1	grābeklis	Rake	rastrillo	el	m	los rastrillos	n	R2-DUP		
+D1002		b1:2242	Rechen	B1	grābeklis	Rake	rastrillo	el	m	los rastrillos	n	R2-DUP		
+D1003	1	b1:3612	Realität	B1	realitāte	Reality	realidad	la	f	las realidades	n	R2-DUP		
+D1003		b2:2333	Wirklichkeit	B2	īstenība	Reality	realidad	la	f	las realidades	n	R2-DUP		
+D1004	1	b1:61	ablehnen	B1	noraidīt	Reject	rechazar				v	R2-DUP		
+D1004		b2:2087	zurückweisen	B2	noraidīt	Reject	desestimar				v	R2-SYN		
+D1004		b2:35	abblitzen	B2	noraidīt	Be rebuffed	rechazar				v	R2-DUP		Bei der intransitiven deutschen Lesart entspricht es ser rechazado.
+D1004		b2:74	abweisen	B2	noraidīt • atraidīt	Reject • Turn away	rechazar				v	R2-DUP		
+D1005	1	b1:1684	kürzlich	B1	nesen	Recently	hace poco				adv	R3-EXPR		
+D1005		b1:3584	neulich	B1	nesen	Recently	hace poco				adv	R2-DUP		
+D1006	1	b1:31	Andenken	B1	suvenīrs	Souvenir	recuerdo	el	m	los recuerdos	n	R2-DUP		
+D1006		b1:3643	Souvenir	B1	suvenīrs	Souvenir	recuerdo	el	m	los recuerdos	n	R2-DUP		
+D1007	1	b1:3069	Verhältnis	B1	attiecības	Relationship	relación	la	f	las relaciones	n	R2-DUP		
+D1007		b1:434	Beziehung	B1	attiecības	Relationship	relación	la	f	las relaciones	n	R2-DUP		
+D1008	1	b1:2347	Ruder	B1	airis	Oar	remo	el	m	los remos	n	R2-DUP		
+D1008		b1:2350	Rudern	B1	airēšana	Rowing	remo	el	m		n	R2-DUP		
+D1009	1	b1:1761	Leistung	B1	sasniegums	An achievement	logro	el	m	los logros	n	R2-SYN		
+D1009		c2:117	Errungenschaft	C2	sasniegums • ieguvums • guvums	Achievement • Benefit • Gain	logro	el	m	los logros	n	R2-DUP		
+D1010	1	b1:196	aufführen	B1	uzvest	Perform • Stage	escenificar				v	R2-SYN		
+D1010		b2:1161	inszenieren	B2	inscenēt	To stage	poner en escena				v	R2-SYN		
+D1011	1	b1:2829	Tadel	B1	rājiens	A scolding	reprimenda	la	f	las reprimendas	n	R2-DUP		
+D1011		b2:1533	Rüge	B2	bāriens • rājiens	Reprimand • Rebuke	reprimenda	la	f	las reprimendas	n	R2-DUP		
+D1012	1	b1:2298	Rettung	B1	glābšana	Rescue	rescate	el	m	los rescates	n	R2-DUP		
+D1012		b2:1257	Lösegeld	B2	izpirkuma maksa	Ransom	rescate	el	m	los rescates	n	R2-DUP		
+D1013	1	b1:2294	Reserve	B1	rezerve	Reserve	reserva	la	f	las reservas	n	R2-DUP		
+D1013		b1:3621	Reservierung	B1	rezervācija	Reservation	reserva	la	f	las reservas	n	R2-DUP		
+D1014	1	b1:1229	Altenheim	B1	veco ļaužu pansionāts	Nursing home for the elderly	residencia para mayores	la	f	las residencias para mayores	n	R3-EXPR		
+D1014		b1:15	Altersheim	B1	veco ļaužu pansionāts	Nursing home for the elderly	residencia geriátrica	la	f	las residencias geriátricas	n	R2-SYN		
+D1015	1	b1:2297	Resultat	B1	rezultāts	Result	resultado	el	m	los resultados	n	R2-DUP		
+D1015		b1:787	Ergebnis	B1	rezultāts	Result	resultado	el	m	los resultados	n	R2-DUP		
+D1016	1	b1:3420	Besprechung	B1	apspriede	Meeting	reunión	la	f	las reuniones	n	R2-DUP		
+D1016		b2:2340	Meeting	B2	sanāksme	Meeting	reunión	la	f	las reuniones	n	R2-DUP		
+D1017	1	b1:1330	Hürde	B1	barjera	Barrier	barrera	la	f	las barreras	n	R2-SYN		
+D1017		b1:2512	Schranke	B1	barjera	Barrier	barrera	la	f	las barreras	n	R2-DUP		
+D1018	1	b1:2573	seekrank	B1	slims ar jūras slimību	Sick with seasickness	mareado				adj			Hier auf die Schifffahrt bezogen.
+D1018		b2:2144	schwindlig	B2	reibonīgs	Dizzy	mareado				adj	R2-DUP		
+D1019	1	b1:2653	sorgfältig	B1	rūpīgs	Careful	meticuloso				adj			
+D1019		b2:1438	penibel	B2	pedantisks	Pedantic	meticuloso				adj	R2-DUP		
+D1020	1	b1:2772	Stoßdämpfer	B1	amortizators	Shock absorber	amortiguador	el	m	los amortiguadores	n			
+D1020		b2:345	Dämpfer	B2	slāpētājs • klusinātājs	Attenuator	amortiguador	el	m	los amortiguadores	n	R2-DUP		
+D1021	1	b1:2786	Streich	B1	joks	A joke	broma	la	f	las bromas	n			
+D1021		b2:2198	Scherz	B2	joks	Joke	broma	la	f	las bromas	n	R2-DUP		
+D1022	1	b1:2826	Symptom	B1	simptoms	Symptom	síntoma	el	m	los síntomas	n		GENDER	Substantiv auf -a mit maskulinem Genus.
+D1022		c2:48	Krankheitssymptom	C2	slimības simptoms	Symptom of disease	síntoma	el	m	los síntomas	n	R2-DUP	GENDER	
+D1023	1	b1:2927	trotzig	B1	spītīgs	Stubborn	obstinado				adj			
+D1023		b2:1694	starrsinnig	B2	stūrgalvīgs • ietiepīgs	Obstinate	obstinado				adj	R2-DUP		
+D1023		b2:1715	stur	B2	ietiepīgs • stūrgalvīgs	Obstinate • Stubborn	terco				adj	R2-SYN		
+D1024	1	b1:2999	ungenau	B1	neprecīzs	Imprecise	impreciso				adj			
+D1024		b2:1865	vage	B2	neskaidrs • neprecīzs	Vague • Imprecise	impreciso				adj	R2-DUP		
+D1025	1	b1:3049	Verbrechen	B1	noziegums	A crime	delito	el	m	los delitos	n			
+D1025		b2:373	Delikt	B2	noziegums • likuma pārkāpums	Crime • Offence	delito	el	m	los delitos	n	R2-DUP		
+D1026	1	b1:3055	verderben	B1	sabojāt	To spoil	estropear				v			
+D1026		b2:2621	vermasseln	B2	sabojāt	To mess up	echar a perder				v	R2-SYN		
+D1027	1	b1:3074	Verlag	B1	izdevniecība	Publishing house	editorial	la	f	las editoriales	n		GENDER	Weiblich als Verlag, männlich als Leitartikel.
+D1027		b2:1237	Leitartikel	B2	ievadraksts	Editorial	editorial	el	m	los editoriales	n	R2-DUP	GENDER	Als Leitartikel maskulin. Der Verlag heißt la editorial.
+D1028	1	b1:3302	zwecklos	B1	veltīgs	Vain	vano				adj			
+D1028		b2:1889	vergeblich	B2	velts • veltīgs	In vain • Futile	vano				adj	R2-DUP		
+D1029	1	b1:3220	weise	B1	gudrs	Wise	sabio				adj			
+D1029		b2:2044	Weise	B2	gudrais	The wise man	sabio	el	m	los sabios	n	R2-DUP		
+D1030	1	b1:2034	opfern	B1	upurēt	To sacrifice	sacrificar				v	R2-DUP		
+D1030		b1:2440	schlachten	B1	nokaut	Slaughter	sacrificar				v	R2-DUP		
+D1031	1	b1:3193	Warteraum	B1	uzgaidāmā telpa	Waiting room	sala de espera	la	f	las salas de espera	n	R3-EXPR		
+D1031		b1:3194	Wartesaal	B1	uzgaidāmā telpa	Waiting room	sala de espera	la	f	las salas de espera	n	R2-DUP		
+D1032	1	b1:2381	Sanatorium	B1	sanatorija	Sanatorium	sanatorio	el	m	los sanatorios	n	R2-DUP		
+D1032		b2:1082	Heilstätte	B2	sanatorija	Sanatorium	sanatorio	el	m	los sanatorios	n	R2-DUP		
+D1033	1	b1:1227	heilig	B1	svēts	Holy	santo				adj			
+D1033		b2:1078	Heilige	B2	svētais	The saint	santo	el	m	los santos	n	R2-DUP		
+D1034	1	b1:488	Branche	B1	nozare	Industry	sector	el	m	los sectores	n	R2-DUP		
+D1034		b2:2546	Sektor	B2	sektors	Sector	sector	el	m	los sectores	n	R2-DUP		
+D1035	1	b1:3363	Abo	B1	abonements	Subscription	suscripción	la	f	las suscripciones	n	R2-DUP		
+D1035		b1:3364	Abonnement	B1	abonements	Subscription	abono	el	m	los abonos	n	R2-SYN		
+D1036	1	b1:285	Begabung	B1	talants	Talent	aptitud	la	f	las aptitudes	n	R2-SYN		
+D1036		b2:1869	Veranlagung	B2	dotības • spējas	Talents • Abilities	aptitud	la	f	las aptitudes	n	R2-DUP		
+D1037	1	b1:2586	Seilbahn	B1	trošu dzelzceļš	Cable railway	funicular	el	m	los funiculares	n	R2-DUP		
+D1037		b2:431	Drahtseilbahn	B2	trošu dzelzceļš	Cable railway	funicular	el	m	los funiculares	n	R2-DUP		
+D1038	1	b1:1048	gelingen	B1	izdoties	Succeed	salir bien				v	R3-EXPR		
+D1038		b1:1516	klappen	B1	izdoties	Succeed	salir bien				v	R2-DUP		
+D1039	1	b1:3769	Zeuge	B1	liecinieks	Witness	testigo	el	m	los testigos	n	R2-DUP		
+D1039		b1:3770	Zeugin	B1	lieciniece	Witness	testigo	la	f	las testigos	n	R2-DUP	GENDER	Für eine Frau ist la testigo üblich.
+D1040	1	b1:3207	Wechselkurs	B1	valūtas kurss	Exchange rate	tipo de cambio	el	m	los tipos de cambio	n	R3-EXPR		
+D1040		b2:386	Devisenkurs	B2	valūtas kurss	Exchange rate	tipo de cambio	el	m	los tipos de cambio	n	R2-DUP		
+D1041	1	b1:2498	Schnellzug	B1	ātrvilciens	High-speed train	tren expreso	el	m	los trenes expresos	n	R3-EXPR		
+D1041		b1:849	Express	B1	ātrvilciens	Express train • Fast train	tren expreso	el	m	los trenes expresos	n	R2-DUP		
+D1042	1	b1:3684	Tourismus	B1	tūrisms	Tourism	turismo	el	m		n	R2-DUP		
+D1042		c2:54	Personenkraftwagen	C2	vieglā automašīna	Passenger car	turismo	el	m	los turismos	n	R2-DUP	USAGE	Bezeichnet hier einen Pkw, nicht die Reisebranche.
+D1043	1	b1:3696	Ukrainer	B1	ukrainis	Ukrainian	ucraniano	el	m	los ucranianos	n			
+D1043		b1:3697	ukrainisch	B1	ukraiņu	Ukrainian	ucraniano				adj	R2-DUP		
+D1044	1	b1:1125	gleichmäßig	B1	vienmērīgs	Even	uniforme				adj			
+D1044		b1:3704	Uniform	B1	uniforma	Uniform	uniforme	el	m	los uniformes	n	R2-DUP		
+D1045	1	b1:3228	Weltall	B1	visums	Universe	universo	el	m	los universos	n	R2-DUP		
+D1045		b2:2238	Universum	B2	Visums	Universe	universo	el	m	los universos	n	R2-DUP		
+D1046	1	b1:526	Bund	B1	savienība	Union	alianza	la	f	las alianzas	n	R2-SYN		
+D1046		b2:2668	Allianz	B2	alianse	Alliance	alianza	la	f	las alianzas	n	R2-DUP		
+D1047	1	b1:3035	Veilchen	B1	vijolīte	Violet	violeta	la	f	las violetas	n			
+D1047		b1:3725	violett	B1	violets	Violet	violáceo				adj	R2-SYN		
+D1048	1	b1:2968	Umfang	B1	apjoms	Volume	alcance	el	m	los alcances	n	R2-SYN		
+D1048		b2:2582	Reichweite	B2	sniedzamība	Reach	alcance	el	m	los alcances	n	R2-DUP		
+D1049	1	b1:768	sich erbrechen	B1	vemt	Throw up	vomitar				v	R2-DUP		
+D1049		b2:664	erbrechen	B2	vemt	Vomit	vomitar				v	R2-DUP		
+D1050	1	b1:2037	Organ	B1	orgāns	An organ	órgano	el	m	los órganos	n	R2-DUP		
+D1050		b1:2040	Orgel	B1	ērģeles	The organ	órgano de tubos	el	m	los órganos de tubos	n	R2-SYN		
+D1051	1	b1:3385	Anspruch	B1	prasība	Claim	exigencia	la	f	las exigencias	n			
+D1051		b1:3478	Forderung	B1	prasība	Demand	requerimiento	el	m	los requerimientos	n	R2-SYN		
+D1052	1	b1:3707	Unternehmer	B1	uzņēmējs	Entrepreneur	empresario	el	m	los empresarios	n			
+D1052		c1:72	Geschäftsmann	C1	uzņēmējs	Businessman	hombre de negocios	el	m	los hombres de negocios	n	R2-SYN		
+D1053	1	b1:3734	waagerecht	B1	horizontāls	Horizontal	horizontal				adj			
+D1053		c1:540	waag[e]recht	C1	līmenisks • horizontāls	Level • Horizontal	horizontal				adj	R2-DUP		
+D1054	1	b2:2745	auffinden	B2	atrast	To find	localizar				v	R2-SYN		Den Ort einer gesuchten Person oder Sache ausfindig machen.
+D1054		b2:2849	ausfindig machen	B2	sameklēt	To track down	hallar				v	R2-SYN		
+D1055	1	b2:465	dünken	B2	likties • šķist	Seem	parecer				v			
+D1055		b2:660	Erachten	B2	domas • ieskats	Opinion • Judgement	parecer	el	m	los pareceres	n	R2-DUP		
+D1056	1	b2:1357	Nachweis	B2	pierādījums	Proof	justificante	el	m	los justificantes	n	R2-SYN		Ein Dokument, das einen Sachverhalt bescheinigt.
+D1056		c1:231	Bescheinigung	C1	uzziņa • apliecība • apliecinājums • apliecināšana	Certificate • Attestation • Certification	justificante	el	m	los justificantes	n	R2-DUP		Ein schriftlicher Nachweis, etwa über einen Termin.
+D1057	1	b2:5	widersprechen	B2	iebilst	Object	objetar				v			
+D1057		b2:594	einwenden	B2	iebilst • celt iebildumus	Object • Raise objections	objetar				v	R2-DUP		
+D1057		b2:627	entgegnen	B2	atbildēt	To answer	objetar				v	R2-DUP		Mit einem Einwand antworten.
+D1058	1	b2:171	bekennen	B2	atzīt	To admit	confesar				v	R2-DUP		
+D1058		b2:962	gestehen	B2	atzīt • atzīties	Admit	confesar				v	R2-DUP		
+D1059	1	b2:2342	engagieren	B2	angažēt	To hire	contratar				v	R2-DUP		
+D1059		b2:2466	anheuern	B2	nolīgt	To hire	contratar				v	R2-DUP		
+D1059		b2:402	dingen	B2	līgt • salīgt	To hire • To engage	contratar				v	R2-DUP		
+D1060	1	b2:2663	mitbekommen	B2	uztvert	To notice	captar				v	R2-SYN		Eine Information oder Aussage erfassen.
+D1060		b2:670	erfassen	B2	aptvert • saprast	Grasp • Understand	captar				v	R2-DUP		
+D1061	1	b2:1120	Hinsicht	B2	ziņa	Respect • Regard • Aspect	aspecto	el	m	los aspectos	n			
+D1061		b2:2724	Look	B2	izskats	Look	aspecto	el	m	los aspectos	n	R2-DUP		
+D1062	1	b2:1032	Grimm	B2	lielas dusmas • niknums • piktums	Great anger • Fury • Anger	furia	la	f	las furias	n	R2-SYN		Besonders heftiger Zorn.
+D1062		b2:2271	Wut	B2	niknums	Rage	furia	la	f	las furias	n	R2-DUP		
+D1063	1	b2:1215	lästig	B2	apgrūtinošs	Burdensome	molesto				adj			
+D1063		b2:2765	nervig	B2	kaitinošs	Annoying	molesto				adj	R2-DUP		
+D1064	1	b2:1332	mitwirken	B2	piedalīties • darboties līdzi	Participate • Collaborate	colaborar				v	R2-SYN		Aktiv zu einem gemeinsamen Vorhaben beitragen.
+D1064		b2:2330	zusammenarbeiten	B2	sadarboties	To cooperate	colaborar				v	R2-DUP		
+D1065	1	b2:2075	zielbewusst	B2	mērķtiecīgs	Purposeful • Goal-oriented	resuelto				adj			Entschlossen auf ein Ziel gerichtet.
+D1065		b2:46	abgetan	B2	izbeigts • nokārtots	Dismissed • Settled	zanjado				adj	R2-SYN		
+D1065		c1:300	entschlossen	C1	noteikts • apņēmīgs • nešaubīgs	Determined • Decisive • Unwavering	resuelto				adj	R2-DUP		
+D1066	1	b2:2354	aushalten	B2	izturēt	To endure	soportar				v			
+D1066		b2:2725	ausstehen	B2	ciest	To stand	soportar				v	R2-DUP		
+D1066		b2:456	dulden	B2	ciest • paciest	Suffer • Endure	soportar				v	R2-DUP		
+D1066		b2:717	ertragen	B2	paciest • panest	Tolerate • Put up with	soportar				v	R2-DUP		
+D1067	1	b2:348	Darbietung	B2	sniegums • priekšnesums	Performance	interpretación	la	f	las interpretaciones	n	R2-SYN		:Die Darbietung eines Bühnen- oder Musikstücks.
+D1067		b2:383	Deutung	B2	izskaidrošana • iztulkošana • izskaidrojums • iztulkojums	Interpretation • Explanation	interpretación	la	f	las interpretaciones	n	R2-DUP		
+D1068	1	b2:639	sich entrüsten	B2	sašust	Be outraged • Be indignant	indignarse				v	R2-DUP		
+D1068		b2:699	sich erregen	B2	uztraukties par	Get worked up about	indignarse				v	R2-DUP		Sich über etwas empören.
+D1069	1	b2:2175	offensichtlich	B2	acīmredzami	Obviously	evidentemente				adv			
+D1069		c1:203	augenscheinlich	C1	acīmredzot	Apparently	a todas luces				adv	R2-SYN		
+D1070	1	b2:188	berechtigen	B2	dot tiesības	To entitle	facultar				v			
+D1070		b2:689	ermächtigen	B2	pilnvarot	Authorise	conferir poderes				v	R2-SYN		
+D1071	1	b2:1770	Überlegung	B2	pārdomāšana • apsvēršana • apdoms	Reflection • Consideration • Deliberation	reflexión	la	f	las reflexiones	n			
+D1071		b2:720	Erwägung	B2	apsvēršana • apsvērums	Consideration	reflexión	la	f	las reflexiones	n	R2-DUP		Überlegung vor einer Entscheidung.
+D1072	1	b2:1247	liederlich	B2	paviršs • nevīžīgs	Sloppy • Slovenly	negligente				adj	R2-SYN		Unachtsam oder oberflächlich bei der Arbeit.
+D1072		b2:754	fahrlässig	B2	neuzmanīgs • paviršs	Careless • Negligent	negligente				adj	R2-DUP		
+D1073	1	b2:1501	recken	B2	stiept • staipīt • stiepties • staipīties	To stretch	estirar • estirarse				v	R1		Etwas strecken oder den eigenen Körper strecken.
+D1073		b2:367	dehnen	B2	stiept • staipīt • stiepties • staipīties • vilkties	To stretch • To extend • To stretch oneself • To elongate • To drag on	estirar • estirarse				v	R2-DUP		Etwas dehnen oder sich strecken. Sich zeitlich hinziehen bleibt offen.
+D1074	1	b2:119	auswerten	B2	novērtēt • izvērtēt	Evaluate	analizar				v	R2-SYN		Ergebnisse auswerten und systematisch prüfen.
+D1074		b2:82	analysieren	B2	analizēt	To analyse	analizar				v	R2-DUP		
+D1075	1	b2:1989	vorbeugen	B2	novērst	To prevent	prevenir				v			
+D1075		b2:75	abwenden	B2	novērst	To prevent	prevenir				v	R2-DUP		Ein negatives Ereignis im Voraus verhindern.
+D1076	1	b2:2183	abhauen	B2	aizlaisties	To clear off	escaparse				v			
+D1076		b2:2225	weglaufen	B2	aizbēgt	To run away	escaparse				v	R2-DUP		
+D1076		b2:2423	ausbrechen	B2	izbēgt	To break out	evadirse				v	R2-SYN		
+D1077	1	b2:1937	versinken	B2	nogrimt	To sink	hundirse				v	R2-DUP		
+D1077		b2:2489	untergehen	B2	nogrimt	To sink	hundirse				v	R2-DUP		Hier auf den Grund sinken.
+D1078	1	b2:2166	herausfinden	B2	noskaidrot	To find out	averiguar				v			
+D1078		b2:691	ermitteln	B2	izzināt • izdibināt	Find out	averiguar				v	R2-DUP		
+D1079	1	b2:2281	Zauber	B2	burvība	Magic	encanto	el	m	los encantos	n	R2-SYN		
+D1079		b2:2676	Charme	B2	šarms	Charm	encanto	el	m	los encantos	n	R2-DUP		
+D1080	1	b2:1639	Seuche	B2	sērga • epidēmija	Plague • Epidemic	epidemia	la	f	las epidemias	n	R2-SYN		
+D1080		b2:658	Epidemie	B2	epidēmija	An epidemic	epidemia	la	f	las epidemias	n	R2-DUP		
+D1081	1	b2:2069	Wiederaufbau	B2	atjaunošana • rekonstrukcija	Restoration • Reconstruction	reconstrucción	la	f	las reconstrucciones	n	R2-DUP		
+D1081		c1:130	Rekonstruktion	C1	rekonstrukcija	Reconstruction	reconstrucción	la	f	las reconstrucciones	n	R2-DUP		
+D1082	1	b2:2219	durchsuchen	B2	pārmeklēt	To search	registrar				v	R2-DUP		
+D1082		b2:2525	registrieren	B2	reģistrēt	To register	registrar				v	R2-DUP		
+D1083	1	b2:1986	voraussetzen	B2	prasīt • būt par priekšnoteikumu	Require • Presuppose	presuponer				v	R2-SYN		
+D1083		c1:562	voraussetzen	C1	pieņemt kā priekšnoteikumu	Take as a prerequisite	dar por supuesto				v	R2-SYN		
+D1084	1	b2:2090	zusammenlegen	B2	likt • salikt [kopā]	Put together • Combine	juntar				v			
+D1084		c1:186	zusammenbringen	C1	savest kopā	Bring together	juntar				v	R2-DUP		
+D1085	1	b2:2496	widerstehen	B2	pretoties	To resist	resistir				v			
+D1085		b2:2711	durchstehen	B2	izturēt	To get through	resistir				v	R2-DUP		
+D1086	1	b2:1460	Possen	B2	joki • nerātnības	Pranks • Antics • Crude jokes	travesura	la	f	las travesuras	n	R2-SYN		
+D1086		b2:1825	Unfug	B2	nedarbs • nebūšana • piedauzīga rīcība	Mischief • Nonsense • Lewd conduct	travesura	la	f	las travesuras	n	R2-DUP		Grobe Ungehörigkeit bleibt offen.
+D1087	1	b2:542	einförmig	B2	vienveidīgs • vienmuļš	Uniform • Monotonous	monótono				adj	R2-SYN		
+D1087		b2:586	eintönig	B2	vienmuļš • vienmuļīgs • monotons	Monotonous	monótono				adj	R2-DUP		
+D1088	1	b2:317	Bündnis	B2	savienība	Alliance	coalición	la	f	las coaliciones	n	R2-SYN		
+D1088		c1:405	Koalition	C1	koalīcija	Coalition	coalición	la	f	las coaliciones	n	R2-DUP		
+D1089	1	b2:1021	grauen	B2	aust	Dawn	amanecer				v			
+D1089		c1:111	Morgendämmerung	C1	rītausma	Dawn	alba	el	f	las albas	n	R2-SYN	GENDER	Alba ist feminin. Im Singular steht el vor dem betonten Anfangs-a.
+D1090	1	b2:2580	rumlaufen	B2	staigāt apkārt	To walk around	andar por ahí				v	R3-EXPR		
+D1090		b2:2702	herumlaufen	B2	staigāt apkārt	To walk around	deambular				v	R2-SYN		
+D1091	1	b2:248	billigen	B2	atzīt par labu • piekrist	Approve • Agree to	consentir				v	R2-SYN		
+D1091		b2:595	einwilligen	B2	piekrist • būt ar mieru	To agree • To consent	dar su consentimiento				v	R2-SYN		
+D1092	1	b2:2065	widerlich	B2	pretīgs • riebīgs	Disgusting • Loathsome	repugnante				adj			
+D1092		b2:2387	eklig	B2	pretīgs	Disgusting	repugnante				adj	R2-DUP		
+D1093	1	b2:2713	rammen	B2	ietriekties	To ram	embestir				v			
+D1093		b2:2859	anfahren	B2	uzbraukt	To run into	embestir				v	R2-DUP		
+D1094	1	b2:1256	Lohnerhöhung	B2	darba algas paaugstinājums	Salary increase	aumento salarial	el	m	los aumentos salariales	n	R3-EXPR		
+D1094		c2:33	Gehaltserhöhung	C2	algas paaugstinājums	Salary increase	subida de sueldo	la	f	las subidas de sueldo	n	R2-SYN		
+D1095	1	b2:1265	Luftfahrt	B2	aviācija	Aviation	aviación	la	f		n	R2-DUP		
+D1095		b2:807	Flugwesen	B2	aviācija	Aviation	aviación	la	f		n	R2-DUP		
+D1096	1	b2:138	Militärbasis	B2	militārā bāze	Military base	base militar	la	f	las bases militares	n	R3-EXPR		
+D1096		b2:1716	Stützpunkt	B2	militāra bāze	Military base	base militar	la	f	las bases militares	n	R2-DUP		
+D1097	1	b2:2336	Bestie	B2	zvērs	Beast	bestia	la	f	las bestias	n	R2-DUP		
+D1097		b2:2442	Biest	B2	zvērs	Beast	bestia	la	f	las bestias	n	R2-DUP		
+D1098	1	b2:2339	britisch	B2	britu	British	británico				adj			
+D1098		b2:2662	Brite	B2	brits	Briton	británico	el	m	los británicos	n	R2-DUP		
+D1099	1	b2:1063	hänseln	B2	nerrot • ķircināt	Tease • Taunt	ridiculizar				v	R2-SYN		
+D1099		b2:1941	verspotten	B2	izzobot • izsmiet	Mock • Ridicule	mofarse de				v	R2-SYN		
+D1100	1	b2:928	Genosse	B2	biedrs	A member	camarada	el	m	los camaradas	n	R2-DUP		
+D1100		b2:929	Genossin	B2	biedre • biedrene	A member	camarada	la	f	las camaradas	n	R2-DUP		
+D1101	1	b2:1170	Kapitalist	B2	kapitālists	Capitalist	capitalista	el/la	mf	los/las capitalistas	n			
+D1101		b2:1171	kapitalistisch	B2	kapitālistisks	Capitalist	capitalista				adj	R2-DUP		
+D1102	1	b2:2472	Spinner	B2	trakulis	Nutcase	desequilibrado	el/la	mf	los/las desequilibrados	n	R2-SYN		
+D1102		c1:496	unausgeglichen	C1	nelīdzsvarots	Unbalanced	desequilibrado				adj	R2-DUP		
+D1103	1	b2:2253	chinesisch	B2	ķīniešu	Chinese	chino				adj			
+D1103		b2:2353	Chinese	B2	ķīnietis	Chinese	chino	el	m	los chinos	n	R2-DUP		
+D1104	1	b2:2720	kassieren	B2	iekasēt	To collect	cobrar				v	R2-DUP		
+D1104		b2:562	einkassieren	B2	iekasēt	Collect	recaudar				v	R2-SYN		
+D1105	1	b2:1053	habsüchtig	B2	mantkārīgs • mantrausīgs	Greedy	codicioso				adj	R2-DUP		
+D1105		b2:985	raffgierig	B2	mantrausīgs	Grasping	avaricioso				adj	R2-SYN		
+D1106	1	b2:307	Buchführung	B2	grāmatvedība	Bookkeeping	contabilidad	la	f	las contabilidades	n	R2-DUP		
+D1106		b2:308	Buchhaltung	B2	grāmatvedība	Accounting	contabilidad	la	f	las contabilidades	n	R2-DUP		
+D1107	1	b2:1803	umwandeln	B2	pārvērst • pārgrozīt	Convert	transformar				v	R2-SYN		
+D1107		b2:1952	verwandeln	B2	pārveidot	Transform	transformar				v	R2-DUP		
+D1108	1	b2:582	Einstandsgeld	B2	iestāšanās nauda	Entry fee	cuota de ingreso	la	f	las cuotas de ingreso	n	R3-EXPR		
+D1108		c1:287	Einstandsgebühr	C1	iestāšanās maksa	Entry fee	derecho de entrada	el	m	los derechos de entrada	n	R2-SYN		
+D1109	1	b2:2752	Exemplar	B2	eksemplārs	Copy	ejemplar	el	m	los ejemplares	n			
+D1109		c1:216	beispielhaft	C1	parauga • priekšzīmīgs	Illustrative • Exemplary	modélico				adj	R2-SYN		
+D1110	1	b2:1338	Müllentsorgung	B2	atkritumu iznīcināšana	Waste disposal	eliminación de residuos	la	f		n	R3-EXPR		
+D1110		c1:196	Abfallbeseitigung	C1	atkritumu iznīcināšana	Waste disposal	eliminación de residuos	la	f		n	R2-DUP		
+D1111	1	b2:2201	amerikanisch	B2	amerikāņu	American	estadounidense				adj			
+D1111		b2:2210	Amerikaner	B2	amerikānis	American	estadounidense	el/la	mf	los/las estadounidenses	n	R2-DUP		
+D1112	1	b2:1551	Satzung	B2	statūti	Statute	estatutos	los	m	los estatutos	n	R2-DUP		
+D1112		b2:1696	Statut	B2	statūti	Statute	estatutos	los	m	los estatutos	n	R2-DUP		
+D1113	1	b2:1477	Putsch	B2	pučs	Putsch	golpe de Estado	el	m	los golpes de Estado	n	R3-EXPR		
+D1113		b2:1688	Staatsstreich	B2	valsts apvērsums	Coup d'état	golpe de Estado	el	m	los golpes de Estado	n	R2-DUP		
+D1113		b2:1802	Umsturz	B2	pučs	Putsch	golpe de Estado	el	m	los golpes de Estado	n	R2-DUP		
+D1114	1	b2:1018	Götzendienst	B2	kalpošana elkam	Idolatry	idolatría	la	f		n	R2-DUP		
+D1114		c1:372	Götzenverehrung	C1	elku pielūgšana	Idolatry	idolatría	la	f		n	R2-DUP		
+D1115	1	b2:1994	Vorfall	B2	atgadījums • notikums	Incident • Event	suceso	el	m	los sucesos	n	R2-SYN		
+D1115		b2:944	Geschehnis	B2	notikums • gadījums • atgadījums	Event • Occurrence • Incident	suceso	el	m	los sucesos	n	R2-DUP		
+D1116	1	b2:2329	italienisch	B2	itāļu	Italian	italiano				adj			
+D1116		b2:2622	Italiener	B2	itālis	Italian	italiano	el	m	los italianos	n	R2-DUP		
+D1117	1	b2:2346	japanisch	B2	japāņu	Japanese	japonés				adj			
+D1117		b2:2515	Japaner	B2	japānis	Japanese	japonés	el	m	los japoneses	n	R2-DUP		
+D1118	1	b2:2160	Mama	B2	mamma	Mum	mamá	la	f	las mamás	n	R2-DUP		
+D1118		b2:2588	Mutti	B2	mammīte	Mummy	mamá	la	f	las mamás	n	R2-DUP		Die deutsche Koseform wird mit der üblichen spanischen Anrede wiedergegeben.
+D1119	1	b2:1739	totschlagen	B2	nosist	To beat to death	matar a golpes				v	R3-EXPR		
+D1119		b2:705	erschlagen	B2	nosist	Beat to death	matar a golpes				v	R2-DUP		
+D1120	1	b2:1738	totschießen	B2	nošaut	To shoot dead	matar a tiros				v	R3-EXPR		
+D1120		b2:704	erschießen	B2	nošaut	To shoot	matar a tiros				v	R2-DUP		
+D1121	1	b2:1002	glotzen	B2	blenzt	Stare	mirar fijamente				v	R3-EXPR		
+D1121		b2:2590	anstarren	B2	blenzt	To stare at	mirar fijamente				v	R2-DUP		
+D1122	1	b2:1275	Magister	B2	maģistrs	Master's degree	máster	el	m	los másteres	n	R2-DUP		Hier als akademischer Titel.
+D1122		b2:2508	Master	B2	maģistra grāds	Master's degree	máster	el	m	los másteres	n	R2-DUP		
+D1123	1	b2:1185	Knochenmark	B2	kaula smadzenes	Bone marrow	médula ósea	la	f		n	R3-EXPR		
+D1123		b2:1285	Mark	B2	kaulu smadzenes	Bone marrow	tuétano	el	m	los tuétanos	n	R2-SYN		Hier Knochenmark.
+D1124	1	b2:2066	Widerrede	B2	iebildums	Objection	objeción	la	f	las objeciones	n	R2-DUP		
+D1124		b2:590	Einwand	B2	iebildums	Objection	objeción	la	f	las objeciones	n	R2-DUP		
+D1124		b2:892	Gegenrede	B2	ieruna • iebildums	Counterargument • Objection	objeción	la	f	las objeciones	n	R2-DUP		
+D1125	1	b2:1693	starrköpfig	B2	stūrgalvīgs • ietiepīgs	Obstinate	testarudo				adj	R2-SYN		
+D1125		b2:396	dickköpfig	B2	stūrgalvīgs	Stubborn	empecinado				adj	R2-SYN		
+D1126	1	b2:2854	ausflippen	B2	zaudēt savaldību	To freak out	perder los estribos				v	R3-EXPR		
+D1126		b2:2867	ausrasten	B2	zaudēt savaldību	To lose it	perder el control				v	R2-SYN		
+D1127	1	b2:2836	Budget	B2	budžets	Budget	presupuesto	el	m	los presupuestos	n	R2-DUP		
+D1127		b2:730	Etat	B2	budžets	Budget	presupuesto	el	m	los presupuestos	n	R2-DUP		
+D1128	1	b2:2509	Premierminister	B2	premjerministrs	Prime minister	primer ministro	el	m	los primeros ministros	n	R3-EXPR		
+D1128		c1:125	Premier	C1	premjerministrs	Prime minister	primer ministro	el	m	los primeros ministros	n	R2-DUP		
+D1129	1	b2:0	Verantwortung	B2	atbildība	Responsibility	responsabilidad	la	f	las responsabilidades	n	R2-DUP		
+D1129		c1:169	Verantwortung	C1	atbildība	Responsibility	responsabilidad	la	f	las responsabilidades	n	R2-DUP		
+D1130	1	b2:1101	sich herausstellen	B2	izrādīties par	Turn out to be	resultar				v	R2-DUP		
+D1130		b2:722	sich erweisen	B2	izrādīties par	Turn out to be	revelarse como				v	R2-SYN		
+D1131	1	b2:129	Bankraub	B2	bankas aplaupīšana	Bank robbery	atraco a un banco	el	m	los atracos a un banco	n	R3-EXPR		
+D1131		b2:131	Banküberfall	B2	bankas aplaupīšana	Bank robbery	atraco a un banco	el	m	los atracos a un banco	n	R2-DUP		
+D1132	1	b2:41	abfällig	B2	nelabvēlīgs • negatīvs • slikts • noraidošs	Unfavourable • Negative • Bad • Disapproving	despectivo				adj			
+D1132		c1:354	geringschätzig	C1	nicīgs • nievājošs • nicinošs	Scornful • Disdainful • Contemptuous	desdeñoso				adj	R2-SYN		
+D1133	1	b2:1019	Grabung	B2	izrakumi	Excavations	excavación	la	f	las excavaciones	n			
+D1133		b2:142	Baugrube	B2	būvbedre	Excavation pit	excavación	la	f	las excavaciones	n	R2-DUP		
+D1134	1	b2:1198	korrumpieren	B2	piekukuļot	To bribe	sobornar				v			
+D1134		b2:214	bestechen	B2	piekukuļot	To bribe	sobornar				v	R2-DUP		
+D1135	1	b2:1199	korrupt	B2	pērkams • piekukuļojams	Corrupt • Bribable	sobornable				adj			
+D1135		b2:215	bestechlich	B2	pērkams • piekukuļojams	Corruptible • Bribeable	susceptible de soborno				adj	R2-SYN		
+D1136	1	b2:1121	hinsichtlich	B2	attiecībā uz • sakarā ar	Regarding • With regard to	con respecto a				prep	R3-EXPR		
+D1136		b2:240	bezüglich	B2	attiecībā uz	Regarding	en lo referente a				prep	R2-SYN		
+D1137	1	b2:1317	Militärdienst	B2	karadienests	Military service	servicio militar	el	m	los servicios militares	n	R3-EXPR		
+D1137		b2:2040	Wehrdienst	B2	karadienests	Military service	servicio militar	el	m	los servicios militares	n	R2-DUP		
+D1138	1	b2:1743	Transit	B2	tranzīts	Transit	tránsito	el	m	los tránsitos	n	R2-DUP		
+D1138		b2:482	Durchreise	B2	caurbraukšana	Passing through	tránsito	el	m	los tránsitos	n	R2-DUP		
+D1139	1	b2:2653	Tumor	B2	audzējs	Tumour	tumor	el	m	los tumores	n	R2-DUP		
+D1139		b2:952	Geschwulst	B2	audzējs	Tumour	tumor	el	m	los tumores	n	R2-DUP		
+D1140	1	b2:570	einmütig	B2	vienprātīgs	Unanimous	unánime				adj	R2-DUP		
+D1140		b2:583	einstimmig	B2	vienbalsīgs • vienprātīgs	Unanimous	por unanimidad				adv	R2-SYN		
+D1141	1	b2:1626	Sehkraft	B2	redze • redzes spēja	Vision • Ability to see	vista	la	f	las vistas	n	R2-SYN		
+D1141		b2:2434	Anblick	B2	skats	Sight	vista	la	f	las vistas	n	R2-DUP		
+D1142	1	b2:2550	arabisch	B2	arābu	Arabic	árabe				adj			
+D1142		b2:2833	Araber	B2	arābs	Arab	árabe	el/la	mf	los/las árabes	n	R2-DUP		
+D1143	1	b2:1271	Machtantritt	B2	stāšanās pie varas	Coming to power	toma del poder	la	f		n	R3-EXPR		
+D1143		c1:421	Machtergreifung	C1	varas sagrābšana	Seizure of power	usurpación del poder	la	f	las usurpaciones del poder	n	R2-SYN		
+D1143		c1:422	Machtübernahme	C1	varas pārņemšana	Takeover of power	asunción del poder	la	f	las asunciones del poder	n	R2-SYN		
+D1144	1	b2:1805	unangebracht	B2	nevietā	Out of place	fuera de lugar				adj	R3-EXPR		
+D1144		b2:378	deplatziert	B2	nepiemērots • nevietā • nelaikā	Inappropriate • Out of place • Untimely	fuera de lugar				adj	R2-DUP		
+D1145	1	b2:2575	Ranger	B2	mežsargs	Ranger	guardabosques	el/la	mf	los/las guardabosques	n		FORM	
+D1145		b2:818	Förster	B2	mežzinis	Forester	agente forestal	el/la	mf	los/las agentes forestales	n	R2-SYN		
+D1146	1	b2:1084	heimatlos	B2	bez dzimtenes	Without a homeland	apátrida				adj			
+D1146		b2:1683	Staatenlose	B2	bezpavalstnieks	A stateless person	apátrida	el/la	mf	los/las apátridas	n	R2-DUP		
+D1147	1	b2:1166	Kabinettskrise	B2	kabineta krīze	Cabinet crisis	crisis de gobierno	la	f	las crisis de gobierno	n	R3-EXPR		
+D1147		c1:410	Kabinettskrise	C1	kabineta krīze	Cabinet crisis	crisis de gobierno	la	f	las crisis de gobierno	n	R2-DUP		
+D1148	1	b2:1549	Satellit	B2	pol. satelīts • astr. pavadonis	Political satellite • Astronomical satellite	satélite	el	m	los satélites	n			
+D1148		b2:1740	Trabant	B2	astr. pavadonis	Satellite	satélite natural	el	m	los satélites naturales	n	R2-SYN		
+D1149	1	b2:1709	Stripper	B2	striptīza izpildītājs	Stripper	estríper	el	m	los estríperes	n			
+D1149		b2:1710	Stripperin	B2	striptīza dejotāja	Striptease dancer	bailarina de estriptis	la	f	las bailarinas de estriptis	n	R2-SYN		
+D1150	1	b2:2000	Vorrecht	B2	pirmtiesības • privilēģija	Prerogative • Privilege	privilegio	el	m	los privilegios	n			
+D1150		b2:2774	Privileg	B2	privilēģija	Privilege	prerrogativa	la	f	las prerrogativas	n	R2-SYN		
+D1151	1	b2:2076	Zivildienst	B2	civildienests karadienesta vietā	Civil service instead of military service	prestación social sustitutoria	la	f	las prestaciones sociales sustitutorias	n	R3-EXPR		
+D1151		c1:550	Wehrersatzdienst	C1	civildienests karadienesta vietā	Alternative civilian service	prestación social sustitutoria	la	f	las prestaciones sociales sustitutorias	n	R2-DUP		
+D1152	1	b2:2436	aua	B2	ai	Ouch	¡ay!				interj			
+D1152		b2:2667	herrje	B2	ak vai	Oh dear	¡ay de mí!				interj	R2-SYN		
+D1153	1	c1:47	beurteilen	C1	vērtēt	To evaluate	juzgar				v	R2-SYN		Sich ein Urteil über jemanden oder etwas bilden.
+D1153		c1:499	urteilen	C1	spriest	To judge	juzgar				v	R2-DUP		
+D1154	1	c1:151	Stellvertreter	C1	aizstājējs	Deputy	suplente	el/la	mf	los/las suplentes	n	R2-SYN		
+D1154		c1:307	Ersatzspieler	C1	rezervists • rezerves spēlētājs	Reserve player	jugador de reserva	el	m	los jugadores de reserva	n	R2-SYN		
+D1155	1	c1:129	Rechtsanwalt	C1	advokāts	A lawyer	abogado	el	m	los abogados	n	R2-DUP		
+D1155		c1:35	Anwalt	C1	advokāts	A lawyer	letrado	el	m	los letrados	n	R2-SYN		
+D1156	1	c1:205	Flottenbasis	C1	flotes bāze	Naval base	base naval	la	f	las bases navales	n	R3-EXPR		
+D1156		c1:24	Flottenstützpunkt	C1	jūras bāze	Naval base	base naval	la	f	las bases navales	n	R2-DUP		
+D1157	1	c1:67	Geburtsschein	C1	dzimšanas apliecība	Birth certificate	certificado de nacimiento	el	m	los certificados de nacimiento	n	R3-EXPR		
+D1157		c2:31	Geburtsurkunde	C2	dzimšanas apliecība	Birth certificate	partida de nacimiento	la	f	las partidas de nacimiento	n	R2-SYN		
+D1158	1	c1:484	stimmberechtigt	C1	balsstiesīgs	Entitled to vote	con derecho a voto				adj	R3-EXPR		
+D1158		c1:543	wahlberechtigt	C1	tāds, kam ir vēlēšanu tiesības	Eligible to vote	con derecho a voto				adj	R2-DUP		
+D1159	1	c1:271	diplomatisch	C1	diplomātisks	Diplomatic	diplomático				adj			
+D1159		c1:53	Diplomat	C1	diplomāts	A diplomat	diplomático	el	m	los diplomáticos	n	R2-DUP		
+D1160	1	c1:302	Gesetzentwurf	C1	likumprojekts	Bill	proyecto de ley	el	m	los proyectos de ley	n	R3-EXPR		
+D1160		c2:152	Gesetzesvorlage	C2	likumprojekts	Bill	proyecto de ley	el	m	los proyectos de ley	n	R2-DUP		
+D1161	1	c1:381	Handelspartner	C1	tirdzniecības partneris	Trading partner	socio comercial	el/la	mf	los/las socios comerciales	n	R3-EXPR		
+D1161		c2:37	Geschäftspartner	C2	darījumu partneris	Business partner	socio comercial	el	m	los socios comerciales	n	R2-DUP		
+D1162	1	c1:253	Datenübermittlung	C1	datu pārraide	Data transmission	transmisión de datos	la	f	las transmisiones de datos	n	R3-EXPR		
+D1162		c1:254	Datenübertragung	C1	datu pārraide	Data transmission	transferencia de datos	la	f	las transferencias de datos	n	R2-SYN		
+D1163	1	c1:267	dienstpflichtig	C1	padots karadienestam	Liable for military service	sujeto al servicio militar				adj	R3-EXPR		
+D1163		c1:429	militärpflichtig	C1	karaklausībai padots	Subject to military service	sujeto al servicio militar				adj	R2-DUP		
+D1164	1	c2:210	instand	C2	kārtībā	In working order	en buen estado				adv	R3-EXPR		
+D1164		c2:211	in Stand	C2	kārtībā	In working order	en buen estado				adv	R2-DUP		
+D1165	1	c2:109	Einstellungsgespräch	C2	darba intervija	Job interview	entrevista de trabajo	la	f	las entrevistas de trabajo	n	R3-EXPR		
+D1165		c2:73	Vorstellungsgespräch	C2	darba intervija	Job interview	entrevista laboral	la	f	las entrevistas laborales	n	R2-SYN		
