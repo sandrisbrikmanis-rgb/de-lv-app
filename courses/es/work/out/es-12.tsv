@@ -1,0 +1,481 @@
+id	de	es	es_article	es_gender	es_plural	pos	rule	card	note
+b1:1753	Leichtathlet	atleta	el/la	mf	los/las atletas	n			
+b1:1755	Leidenschaft	pasión	la	f	las pasiones	n			
+b1:1756	Leim	pegamento	el	m	los pegamentos	n			
+b1:1758	Leinen	tela de lino	la	f	las telas de lino	n	R3-EXPR		
+b1:1759	Leinwand	lienzo	el	m	los lienzos	n			
+b1:1763	Lerche	alondra	la	f	las alondras	n			
+b1:1764	lesbar	legible				adj			
+b1:1765	Lesekarte	carné de biblioteca	el	m	los carnés de biblioteca	n	R3-EXPR		
+b1:1766	Lesesaal	sala de lectura	la	f	las salas de lectura	n	R3-EXPR		
+b1:1767	Leuchter	candelero	el	m	los candeleros	n			
+b1:1769	Libelle	libélula	la	f	las libélulas	n			
+b1:1772	Lidschatten	sombra de ojos	la	f	las sombras de ojos	n	R3-EXPR		
+b1:1773	Liederbuch	cancionero	el	m	los cancioneros	n			
+b1:1774	Lieferschein	albarán	el	m	los albaranes	n			
+b1:1775	Liefertermin	fecha de entrega	la	f	las fechas de entrega	n	R3-EXPR		
+b1:1776	Lieferwagen	furgoneta de reparto	la	f	las furgonetas de reparto	n	R3-EXPR		
+b1:1778	Liegeplatz	litera	la	f	las literas	n			
+b1:1779	Liegestuhl	tumbona	la	f	las tumbonas	n			
+b1:1780	Limit	límite	el	m	los límites	n			
+b1:1781	Linde	tilo	el	m	los tilos	n			
+b1:1782	Linke	mano izquierda	la	f	las manos izquierdas	n	R3-EXPR		
+b1:1783	Linkshänder	zurdo	el	m	los zurdos	n			
+b1:1784	Linse	lente	la	f	las lentes	n			
+b1:1785	Lizenz	licencia	la	f	las licencias	n			
+b1:1786	Lob	elogio	el	m	los elogios	n			
+b1:1787	Locke	rizo	el	m	los rizos	n			
+b1:1788	locken	tentar				v			
+b1:1789	Lockenwickler	rulo	el	m	los rulos	n			
+b1:1790	locker	suelto				adj			
+b1:1792	Loge	palco	el	m	los palcos	n			
+b1:1793	Loggia	logia	la	f	las logias	n			
+b1:1794	sich lohnen	valer la pena				v	R3-EXPR		
+b1:1795	Lohnsteuer	impuesto sobre el salario	el	m	los impuestos sobre el salario	n	R3-EXPR		
+b1:1796	Lorbeer	laurel	el	m	los laureles	n			
+b1:1801	loslassen	soltar				v			
+b1:1802	Lösung	solución	la	f	las soluciones	n			
+b1:1803	Lotion	loción	la	f	las lociones	n			
+b1:1804	Lottoschein	billete de lotería	el	m	los billetes de lotería	n	R3-EXPR		
+b1:1805	Luchs	lince	el	m	los linces	n			
+b1:1807	Luftfilter	filtro de aire	el	m	los filtros de aire	n	R3-EXPR		
+b1:1808	Luftdruck	presión atmosférica	la	f	las presiones atmosféricas	n	R3-EXPR		
+b1:1809	Lüftung	ventilación	la	f	las ventilaciones	n			
+b1:1810	Luftzug	corriente de aire	la	f	las corrientes de aire	n	R3-EXPR		
+b1:1811	Lunge	pulmón	el	m	los pulmones	n			
+b1:1812	Luxus	lujo	el	m	los lujos	n			
+b1:1814	mager	delgado				adj			
+b1:1816	mähen	segar				v			
+b1:1817	mahlen	moler				v			
+b1:1818	Maifeier	Fiesta del Trabajo	la	f		n	R3-EXPR		:Hier die Feier des Ersten Mai.
+b1:1819	Maiglöckchen	lirio de los valles	el	m	los lirios de los valles	n	R3-EXPR		
+b1:1820	Mailbox	buzón electrónico	el	m	los buzones electrónicos	n	R3-EXPR		
+b1:1821	Mais	maíz	el	m	los maíces	n			
+b1:1822	Maiskolben	mazorca de maíz	la	f	las mazorcas de maíz	n	R3-EXPR		
+b1:1824	Makulatur	papel usado	el	m	los papeles usados	n	R3-EXPR		
+b1:1826	Malerei	pintura	la	f	las pinturas	n			
+b1:1827	mancherlei	variado				adj			
+b1:1828	Mandel	almendra	la	f	las almendras	n			
+b1:1829	Mangel	carencia	la	f	las carencias	n			
+b1:1831	Marathonlauf	maratón	el	m	los maratones	n			
+b1:1832	Marinade	marinada	la	f	las marinadas	n			
+b1:1833	markieren	marcar				v			
+b1:1834	Markthalle	mercado cubierto	el	m	los mercados cubiertos	n	R3-EXPR		
+b1:1835	Marktpreis	precio de mercado	el	m	los precios de mercado	n	R3-EXPR		
+b1:1836	Marmor	mármol	el	m	los mármoles	n			
+b1:1837	Mars	Marte	el	m		n			
+b1:1838	marschieren	marchar				v			
+b1:1840	Masern	sarampión	el	m		n			
+b1:1841	Maskenball	baile de máscaras	el	m	los bailes de máscaras	n	R3-EXPR		
+b1:1842	Maskenfest	baile de máscaras	el	m	los bailes de máscaras	n	R3-EXPR		
+b1:1845	Maßeinheit	unidad de medida	la	f	las unidades de medida	n	R3-EXPR		
+b1:1846	Masseur	masajista	el/la	mf	los/las masajistas	n			
+b1:1847	mäßig	moderado				adj			
+b1:1849	Mast	mástil	el	m	los mástiles	n			
+b1:1851	matt	mate				adj			
+b1:1853	Maulkorb	bozal	el	m	los bozales	n			
+b1:1854	Maulwurf	topo	el	m	los topos	n			
+b1:1855	Maurer	albañil	el	m	los albañiles	n			
+b1:1857	Meerrettich	rábano picante	el	m	los rábanos picantes	n	R3-EXPR		
+b1:1858	mehrfach	múltiple				adj			
+b1:1859	Mehrheit	mayoría	la	f	las mayorías	n			
+b1:1860	meinetwegen	por mí				expr	R3-EXPR		
+b1:1863	melken	ordeñar				v			
+b1:1864	Melkerin	ordeñadora	la	f	las ordeñadoras	n			
+b1:1865	Mensa	comedor universitario	el	m	los comedores universitarios	n	R3-EXPR		
+b1:1866	Menschheit	humanidad	la	f	las humanidades	n			
+b1:1867	menschlich	humano				adj			
+b1:1871	Messung	medición	la	f	las mediciones	n			
+b1:1872	Miene	expresión facial	la	f	las expresiones faciales	n	R3-EXPR		
+b1:1873	Mietvertrag	contrato de alquiler	el	m	los contratos de alquiler	n	R3-EXPR		
+b1:1875	Minderheit	minoría	la	f	las minorías	n			
+b1:1876	minderjährig	menor de edad				adj	R3-EXPR		
+b1:1880	Misserfolg	fracaso	el	m	los fracasos	n			
+b1:1882	mitführen	llevar consigo				v	R3-EXPR		
+b1:1887	mittelmäßig	mediocre				adj			
+b1:1888	mitten	en el centro				adv	R3-EXPR		
+b1:1890	Mobbing	acoso laboral	el	m	los acosos laborales	n	R3-EXPR		
+b1:1891	mobil	móvil				adj			
+b1:1892	Mobilfunk	red de telefonía móvil	la	f	las redes de telefonía móvil	n	R3-EXPR		
+b1:1894	Modem	módem	el	m	los módems	n			
+b1:1895	Modenschau	desfile de moda	el	m	los desfiles de moda	n	R3-EXPR		
+b1:1896	Mohn	amapola	la	f	las amapolas	n			
+b1:1897	Molkerei	central lechera	la	f	las centrales lecheras	n	R3-EXPR		
+b1:1899	Monatsgehalt	salario mensual	el	m	los salarios mensuales	n	R3-EXPR		
+b1:1900	Mönch	monje	el	m	los monjes	n			
+b1:1901	Mondschein	luz de luna	la	f		n	R3-EXPR		
+b1:1902	Montage	montaje	el	m	los montajes	n			
+b1:1904	Moos	musgo	el	m	los musgos	n			
+b1:1907	Mord	asesinato	el	m	los asesinatos	n			
+b1:1908	Morgenpost	correo de la mañana	el	m	los correos de la mañana	n	R3-EXPR		
+b1:1909	Morgenrock	bata	la	f	las batas	n			
+b1:1910	Morgenrot	arrebol matutino	el	m	los arreboles matutinos	n	R3-EXPR		
+b1:1911	Moslem	musulmán	el	m	los musulmanes	n			
+b1:1912	Most	mosto	el	m	los mostos	n			Unvergorener Fruchtsaft, gewöhnlich aus Trauben.
+b1:1913	motivieren	motivar				v			
+b1:1914	Motorboot	lancha motora	la	f	las lanchas motoras	n	R3-EXPR		
+b1:1915	Motorsport	deporte de motor	el	m	los deportes de motor	n	R3-EXPR		
+b1:1916	Mousepad	alfombrilla de ratón	la	f	las alfombrillas de ratón	n	R3-EXPR		
+b1:1917	Möwe	gaviota	la	f	las gaviotas	n			
+b1:1918	Mühle	molino	el	m	los molinos	n			
+b1:1919	mühsam	laborioso				adj			
+b1:1920	Mull	gasa	la	f	las gasas	n			
+b1:1921	Hausmüll	residuos domésticos	los	m	los residuos domésticos	n	R3-EXPR		
+b1:1922	Müller	molinero	el	m	los molineros	n			
+b1:1923	Müllkippe	vertedero	el	m	los vertederos	n			
+b1:1924	Mumps	paperas	las	f	las paperas	n			
+b1:1927	mündlich	oral				adj			
+b1:1928	Mündung	desembocadura	la	f	las desembocaduras	n			
+b1:1930	murmeln	murmurar				v			
+b1:1931	Muschel	concha	la	f	las conchas	n			
+b1:1932	Musikstück	pieza musical	la	f	las piezas musicales	n	R3-EXPR		
+b1:1933	Muskel	músculo	el	m	los músculos	n			
+b1:1934	mustern	examinar atentamente				v	R3-EXPR		
+b1:1936	mütterlich	maternal				adj			
+b1:1937	Muttermal	lunar	el	m	los lunares	n			Hier ein Muttermal. Die allgemeine Bezeichnung für ein Geburtsmal ist marca de nacimiento.
+b1:1938	Nabel	ombligo	el	m	los ombligos	n			
+b1:1940	nachdem	después de que				conj	R3-EXPR		
+b1:1941	Nachfolger	sucesor	el	m	los sucesores	n			
+b1:1942	Nachfrage	demanda	la	f	las demandas	n			
+b1:1943	nachgeben	ceder				v			
+b1:1944	nachholen	recuperar lo perdido				v	R3-EXPR		
+b1:1945	Nachkomme	descendiente	el/la	mf	los/las descendientes	n			
+b1:1949	Nachteil	desventaja	la	f	las desventajas	n			
+b1:1950	Nachtigall	ruiseñor	el	m	los ruiseñores	n			
+b1:1951	Nachtklub	club nocturno	el	m	los clubes nocturnos	n	R3-EXPR		
+b1:1952	nächtlich	nocturno				adj			
+b1:1953	Nachwuchs	nueva generación	la	f	las nuevas generaciones	n	R3-EXPR		
+b1:1955	nagen	roer				v			
+b1:1958	Naht	costura	la	f	las costuras	n			
+b1:1959	Narbe	cicatriz	la	f	las cicatrices	n			
+b1:1960	Narkose	anestesia	la	f	las anestesias	n			
+b1:1963	Nation	nación	la	f	las naciones	n			
+b1:1965	Nebenkosten	gastos adicionales	los	m	los gastos adicionales	n	R3-EXPR		
+b1:1966	Nebensache	asunto secundario	el	m	los asuntos secundarios	n	R3-EXPR		
+b1:1967	Nebenwirkung	efecto secundario	el	m	los efectos secundarios	n	R3-EXPR		
+b1:1968	neblig	neblinoso				adj			
+b1:1969	necken	burlarse				v			
+b1:1970	Neid	envidia	la	f	las envidias	n			
+b1:1971	neigen	tender a				v	R3-EXPR		
+b1:1972	Neigung	inclinación	la	f	las inclinaciones	n			
+b1:1973	Gewürznelke	clavo de olor	el	m	los clavos de olor	n	R3-EXPR		
+b1:1974	Nerv	nervio	el	m	los nervios	n			
+b1:1979	Neumond	luna nueva	la	f	las lunas nuevas	n	R3-EXPR		
+b1:1981	Niederlage	derrota	la	f	las derrotas	n			
+b1:1982	niederknien	arrodillarse				v			
+b1:1983	Niere	riñón	el	m	los riñones	n			
+b1:1984	Nikotin	nicotina	la	f	las nicotinas	n			
+b1:1985	Nische	nicho	el	m	los nichos	n			
+b1:1987	Nonne	monja	la	f	las monjas	n			
+b1:1988	nördlich	septentrional				adj			
+b1:1990	Nordpol	polo norte	el	m		n	R3-EXPR		
+b1:1994	Notausgang	salida de emergencia	la	f	las salidas de emergencia	n	R3-EXPR		
+b1:1995	Notdienst	servicio de emergencia	el	m	los servicios de emergencia	n	R3-EXPR		
+b1:1996	Notfall	emergencia	la	f	las emergencias	n			
+b1:1998	nüchtern	sobrio				adj			
+b1:1999	nutzbar	utilizable				adj			
+b1:2002	Oase	oasis	el	m	los oasis	n			
+b1:2004	Obdachlose	persona sin hogar	la	f	las personas sin hogar	n	R3-EXPR		
+b1:2006	oberhalb	por encima de				prep	R3-EXPR		
+b1:2010	obligatorisch	obligatorio				adj			
+b1:2011	Obstschale	frutero	el	m	los fruteros	n			
+b1:2012	Ochse	buey	el	m	los bueyes	n			
+b1:2013	öde	desolado • aburrido				adj	R1		Verlassen oder langweilig.
+b1:2014	ofenfrisch	recién horneado				adj	R3-EXPR		
+b1:2015	offenbar	evidente				adj			
+b1:2020	Ohnmacht	desmayo	el	m	los desmayos	n			
+b1:2021	Ohrfeige	bofetada	la	f	las bofetadas	n			
+b1:2022	Ökologie	ecología	la	f	las ecologías	n			
+b1:2023	ökologisch	ecológico				adj			
+b1:2025	ölen	lubricar				v			
+b1:2026	Ölgemälde	pintura al óleo	la	f	las pinturas al óleo	n	R3-EXPR		
+b1:2027	Olympiade	olimpiada	la	f	las olimpiadas	n			
+b1:2028	olympisch	olímpico				adj			
+b1:2029	Operation	operación	la	f	las operaciones	n			
+b1:2030	Operette	opereta	la	f	las operetas	n			
+b1:2031	Opernglas	gemelos de teatro	los	m	los gemelos de teatro	n	R3-EXPR		
+b1:2032	Opernhaus	teatro de ópera	el	m	los teatros de ópera	n	R3-EXPR		
+b1:2033	Opfer	víctima	la	f	las víctimas	n		GENDER	Víctima bleibt auch bei einem männlichen Opfer feminin.
+b1:2035	Orchester	orquesta	la	f	las orquestas	n			
+b1:2038	Organisation	organización	la	f	las organizaciones	n			
+b1:2039	Organismus	organismo	el	m	los organismos	n			
+b1:2041	sich orientieren	orientarse				v			
+b1:2042	Original	original	el	m	los originales	n			
+b1:2044	Ortschaft	localidad	la	f	las localidades	n			
+b1:2046	Overall	mono de trabajo	el	m	los monos de trabajo	n	R3-EXPR		
+b1:2047	Ozon	ozono	el	m	los ozonos	n			
+b1:2048	paarweise	por parejas				adv	R3-EXPR		
+b1:2050	Palast	palacio	el	m	los palacios	n			
+b1:2051	Panik	pánico	el	m	los pánicos	n			
+b1:2052	Panne	contratiempo	el	m	los contratiempos	n			
+b1:2053	Pannendienst	asistencia en carretera	la	f		n	R3-EXPR		
+b1:2054	Pantoffel	zapatilla de casa	la	f	las zapatillas de casa	n	R3-EXPR		
+b1:2055	Panzer	tanque	el	m	los tanques	n			
+b1:2056	Pappe	cartón	el	m	los cartones	n			
+b1:2057	Pappel	álamo	el	m	los álamos	n			
+b1:2058	Papst	papa	el	m	los papas	n		GENDER	El papa ist der Papst. La papa bezeichnet in manchen Regionen die Kartoffel.
+b1:2059	Paradies	paraíso	el	m	los paraísos	n			
+b1:2060	parallel	paralelo				adj			
+b1:2061	Parkgebühr	tarifa de aparcamiento	la	f	las tarifas de aparcamiento	n	R3-EXPR		
+b1:2062	Parkverbot	prohibición de aparcar	la	f	las prohibiciones de aparcar	n	R3-EXPR		
+b1:2066	Passierschein	pase	el	m	los pases	n			
+b1:2068	Pastete	paté	el	m	los patés	n			
+b1:2069	Pastor	pastor protestante	el	m	los pastores protestantes	n	R3-EXPR		
+b1:2070	Pate	padrino	el	m	los padrinos	n			
+b1:2071	Patin	madrina	la	f	las madrinas	n			
+b1:2072	peinlich	embarazoso				adj			
+b1:2073	Pellkartoffel	patata cocida con piel	la	f	las patatas cocidas con piel	n	R3-EXPR		
+b1:2075	Pendel	péndulo	el	m	los péndulos	n			
+b1:2076	Pendelbus	autobús lanzadera	el	m	los autobuses lanzadera	n	R3-EXPR		
+b1:2077	Pendelzug	tren de cercanías	el	m	los trenes de cercanías	n	R3-EXPR		
+b1:2079	Periode	periodo	el	m	los periodos	n			
+b1:2080	Personalabteilung	departamento de personal	el	m	los departamentos de personal	n	R3-EXPR		
+b1:2081	Petroleum	queroseno	el	m	los querosenos	n			
+b1:2082	Pfad	sendero	el	m	los senderos	n			
+b1:2083	Pfadfinder	escultista	el/la	mf	los/las escultistas	n			
+b1:2084	Pfahl	poste	el	m	los postes	n			
+b1:2085	Pfand	prenda	la	f	las prendas	n			Als Sicherheit hinterlegter Gegenstand.
+b1:2086	Pfarrer	párroco	el	m	los párrocos	n			
+b1:2087	Pfau	pavo real	el	m	los pavos reales	n	R3-EXPR		
+b1:2088	Pfefferminze	menta piperita	la	f	las mentas piperitas	n	R3-EXPR		
+b1:2089	Pfeife	silbato • pipa	el • la	m • f	los silbatos • las pipas	n	R1		Gerät zum Pfeifen oder Tabakpfeife.
+b1:2090	pfeifen	silbar				v			
+b1:2091	Pfeiler	pilar	el	m	los pilares	n			
+b1:2092	Pfiff	silbido	el	m	los silbidos	n			
+b1:2093	Pfingsten	Pentecostés	el	m		n			
+b1:2094	Pfingstrose	peonía	la	f	las peonías	n			
+b1:2095	Pfirsichhaut	piel de melocotón	la	f	las pieles de melocotón	n	R3-EXPR		
+b1:2097	pflegeleicht	fácil de mantener				adj	R3-EXPR		
+b1:2099	Pflichtgefühl	sentido del deber	el	m		n	R3-EXPR		
+b1:2100	Pflichtfach	asignatura obligatoria	la	f	las asignaturas obligatorias	n	R3-EXPR		
+b1:2101	Pflug	arado	el	m	los arados	n			
+b1:2102	pflügen	arar				v			
+b1:2105	Pfropfen	tapón	el	m	los tapones	n			
+b1:2109	pikant	picante				adj			
+b1:2110	Pilger	peregrino	el	m	los peregrinos	n			
+b1:2111	Pionier	pionero	el	m	los pioneros	n			
+b1:2112	Pistole	pistola	la	f	las pistolas	n			
+b1:2113	Plage	tormento	el	m	los tormentos	n			
+b1:2115	Plane	lona	la	f	las lonas	n			
+b1:2116	Planetarium	planetario	el	m	los planetarios	n			
+b1:2117	plangemäß	según lo previsto				adv	R3-EXPR		Die adjektivische Bedeutung planmäßig angelegt bleibt offen.
+b1:2118	planmäßig	planificado				adj			Die eigenständige adverbiale Form según lo previsto bleibt offen.
+b1:2119	plantschen	chapotear				v			
+b1:2122	platzen	estallar				v			
+b1:2123	platzieren	colocar				v			
+b1:2128	plündern	saquear				v			
+b1:2131	pokern	jugar al póquer				v	R3-EXPR		
+b1:2132	Pol	polo	el	m	los polos	n			
+b1:2133	Polarfuchs	zorro ártico	el	m	los zorros árticos	n	R3-EXPR		
+b1:2134	Polarkreis	círculo polar	el	m	los círculos polares	n	R3-EXPR		
+b1:2136	Police	póliza	la	f	las pólizas	n			
+b1:2137	Versicherungspolice	póliza de seguro	la	f	las pólizas de seguro	n	R3-EXPR		
+b1:2138	Poliklinik	policlínica	la	f	las policlínicas	n			
+b1:2139	Polizeirevier	comisaría de policía	la	f	las comisarías de policía	n	R3-EXPR		
+b1:2140	Pollen	polen	el	m	los pólenes	n			
+b1:2141	Polster	cojín	el	m	los cojines	n			
+b1:2143	Porto	franqueo	el	m	los franqueos	n			
+b1:2145	Porzellan	porcelana	la	f	las porcelanas	n			
+b1:2147	Postanweisung	giro postal	el	m	los giros postales	n	R3-EXPR		
+b1:2148	Posten	puesto	el	m	los puestos	n			
+b1:2149	Postfach	apartado de correos	el	m	los apartados de correos	n	R3-EXPR		
+b1:2152	Praline	bombón relleno	el	m	los bombones rellenos	n	R3-EXPR		
+b1:2157	Preisliste	lista de precios	la	f	las listas de precios	n	R3-EXPR		
+b1:2158	Preissenkung	bajada de precio	la	f	las bajadas de precio	n	R3-EXPR		
+b1:2162	Prise	pizca	la	f	las pizcas	n			
+b1:2165	Produktion	producción	la	f	las producciones	n			
+b1:2168	Prognose	pronóstico	el	m	los pronósticos	n			
+b1:2169	Projektor	proyector	el	m	los proyectores	n			
+b1:2174	protestieren	protestar				v			
+b1:2175	Protokoll	protocolo	el	m	los protocolos	n			
+b1:2176	Prozentsatz	porcentaje	el	m	los porcentajes	n			
+b1:2177	Prüfzeit	periodo de prueba	el	m	los periodos de prueba	n	R3-EXPR		
+b1:2179	Psychologie	psicología	la	f	las psicologías	n			
+b1:2180	Puder	polvos	los	m	los polvos	n			Hier kosmetischer Puder.
+b1:2181	Puls	pulso	el	m	los pulsos	n			
+b1:2184	pumpen	bombear				v			
+b1:2185	Puppentheater	teatro de marionetas	el	m	los teatros de marionetas	n	R3-EXPR		
+b1:2186	Putz	enlucido	el	m	los enlucidos	n			
+b1:2187	Qual	tormento	el	m	los tormentos	n			
+b1:2190	Quarantäne	cuarentena	la	f	las cuarentenas	n			
+b1:2191	Quartal	trimestre	el	m	los trimestres	n			
+b1:2192	Quatsch	disparates	los	m	los disparates	n			
+b1:2195	quer	de través				adv	R3-EXPR		
+b1:2198	quetschen	estrujar				v			
+b1:2199	Quirl	batidor de varillas	el	m	los batidores de varillas	n	R3-EXPR		
+b1:2200	Rabe	cuervo	el	m	los cuervos	n			
+b1:2201	Rache	venganza	la	f	las venganzas	n			
+b1:2203	rächen	vengar				v			
+b1:2204	sich rächen	vengarse				v			
+b1:2205	Radau	alboroto	el	m	los alborotos	n			
+b1:2206	Radioapparat	aparato de radio	el	m	los aparatos de radio	n	R3-EXPR		
+b1:2208	Radiosendung	programa de radio	el	m	los programas de radio	n	R3-EXPR		
+b1:2209	Radspur	huella de rueda	la	f	las huellas de rueda	n	R3-EXPR		
+b1:2210	ragen	sobresalir				v			
+b1:2211	Rahmen	marco	el	m	los marcos	n			
+b1:2212	Rang	rango	el	m	los rangos	n			
+b1:2213	Ranzen	mochila escolar	la	f	las mochilas escolares	n	R3-EXPR		
+b1:2215	rasen	ir a toda velocidad				v	R3-EXPR		
+b1:2216	Rasenmäher	cortacésped	el	m	los cortacéspedes	n			
+b1:2217	Rasierklinge	hoja de afeitar	la	f	las hojas de afeitar	n	R3-EXPR		
+b1:2218	Rasierzeug	útiles de afeitado	los	m	los útiles de afeitado	n	R3-EXPR		
+b1:2219	raspeln	rallar				v			
+b1:2220	Rasse	raza	la	f	las razas	n			
+b1:2224	Rate	cuota	la	f	las cuotas	n			
+b1:2226	ratlos	desconcertado				adj			
+b1:2228	Ratte	rata	la	f	las ratas	n			
+b1:2229	Rattenfalle	trampa para ratas	la	f	las trampas para ratas	n	R3-EXPR		
+b1:2230	Rattengift	raticida	el	m	los raticidas	n			
+b1:2232	Raucherabteil	compartimento para fumadores	el	m	los compartimentos para fumadores	n	R3-EXPR		
+b1:2233	räuchern	ahumar				v			
+b1:2234	räumen	despejar				v			
+b1:2235	Raumschiff	nave espacial	la	f	las naves espaciales	n	R3-EXPR		
+b1:2236	Rausch	embriaguez	la	f	las embriagueces	n			
+b1:2239	reagieren	reaccionar				v			
+b1:2240	Reaktion	reacción	la	f	las reacciones	n			
+b1:2244	rechtzeitig	a tiempo				adv	R3-EXPR		
+b1:2245	Reck	barra fija	la	f	las barras fijas	n	R3-EXPR		
+b1:2247	Redaktion	redacción	la	f	las redacciones	n			
+b1:2249	Redner	orador	el	m	los oradores	n			
+b1:2251	regeln	organizar • regular				v	R1		Eine Angelegenheit regeln oder einen Vorgang regulieren.
+b1:2253	Regenschauer	chubasco	el	m	los chubascos	n			
+b1:2256	Regierung	gobierno	el	m	los gobiernos	n			
+b1:2257	Region	región	la	f	las regiones	n			
+b1:2259	Reh	corzo	el	m	los corzos	n			
+b1:2260	Reibeisen	rallador	el	m	los ralladores	n			
+b1:2261	reiben	frotar				v			
+b1:2263	Reichtum	riqueza	la	f	las riquezas	n			
+b1:2264	reif	maduro				adj			
+b1:2265	reifen	madurar				v			
+b1:2266	Reihenfolge	secuencia	la	f	las secuencias	n			
+b1:2267	Reim	rima	la	f	las rimas	n			
+b1:2268	Reinemachen	limpieza	la	f	las limpiezas	n			
+b1:2270	Reisegefährte	compañero de viaje	el	m	los compañeros de viaje	n	R3-EXPR		
+b1:2271	Reiseroute	itinerario	el	m	los itinerarios	n			Hier der geplante Reiseverlauf.
+b1:2272	Reisescheck	cheque de viaje	el	m	los cheques de viaje	n	R3-EXPR		
+b1:2273	Reisespesen	gastos de viaje	los	m	los gastos de viaje	n	R3-EXPR		
+b1:2274	Reisende	viajero	el	m	los viajeros	n			
+b1:2276	Reiter	jinete	el/la	mf	los/las jinetes	n			
+b1:2277	Reitsport	deporte ecuestre	el	m	los deportes ecuestres	n	R3-EXPR		
+b1:2278	reizen	irritar				v			
+b1:2281	reklamieren	reclamar				v			Hier eine Reklamation einreichen.
+b1:2283	Rekorder	grabadora	la	f	las grabadoras	n			
+b1:2284	Rektor	rector	el	m	los rectores	n			
+b1:2285	relativ	relativo				adj			
+b1:2286	Remis	tablas	las	f	las tablas	n			Im Schach bedeutet hacer tablas, dass die Partie unentschieden endet.
+b1:2287	Rennauto	coche de carreras	el	m	los coches de carreras	n	R3-EXPR		
+b1:2288	Rennbahn	pista de carreras	la	f	las pistas de carreras	n	R3-EXPR		
+b1:2289	Rennboot	lancha de carreras	la	f	las lanchas de carreras	n	R3-EXPR		
+b1:2291	Rennfahrer	piloto de carreras	el	m	los pilotos de carreras	n	R3-EXPR		
+b1:2292	Reporter	reportero	el	m	los reporteros	n			
+b1:2293	Republik	república	la	f	las repúblicas	n			
+b1:2295	respektieren	respetar				v			
+b1:2299	Rettungsboot	bote salvavidas	el	m	los botes salvavidas	n	R3-EXPR		
+b1:2301	Reue	arrepentimiento	el	m	los arrepentimientos	n			
+b1:2303	Revolution	revolución	la	f	las revoluciones	n			
+b1:2304	rezeptfrei	sin receta				adj	R3-EXPR		
+b1:2307	Richter	juez	el	m	los jueces	n			
+b1:2310	Riesenrad	noria	la	f	las norias	n			
+b1:2312	Rind	res vacuna	la	f	las reses vacunas	n	R3-EXPR		
+b1:2317	ringsum	alrededor				adv			
+b1:2320	Rippe	costilla	la	f	las costillas	n			
+b1:2321	Risiko	riesgo	el	m	los riesgos	n			
+b1:2322	riskieren	arriesgarse				v			
+b1:2323	Riss	grieta	la	f	las grietas	n			
+b1:2324	Ritual	ritual	el	m	los rituales	n			
+b1:2325	Ritze	rendija	la	f	las rendijas	n			
+b1:2326	Roggen	centeno	el	m	los centenos	n			
+b1:2329	Rohstoff	materia prima	la	f	las materias primas	n	R3-EXPR		
+b1:2330	rollen	rodar				v			
+b1:2331	Rollschuh	patín de ruedas	el	m	los patines de ruedas	n	R3-EXPR		
+b1:2332	Rollstuhl	silla de ruedas	la	f	las sillas de ruedas	n	R3-EXPR		
+b1:2333	Rost	herrumbre	la	f	las herrumbres	n			
+b1:2334	rosten	oxidarse				v			
+b1:2336	rostig	oxidado				adj			
+b1:2337	Route	ruta	la	f	las rutas	n			
+b1:2338	Routine	rutina	la	f	las rutinas	n			
+b1:2339	Rübe	nabo	el	m	los nabos	n			
+b1:2340	Ruck	tirón	el	m	los tirones	n			
+b1:2341	Rückfahrkarte					n	R3-SKIP		Die übliche Bezeichnung billete de ida y vuelta überschreitet die Wortgrenze.
+b1:2342	Rückkehr	regreso	el	m	los regresos	n			
+b1:2344	Rückstrahler	catadióptrico	el	m	los catadióptricos	n			
+b1:2345	rückwärts	hacia atrás				adv	R3-EXPR		
+b1:2346	Rückwärtsgang	marcha atrás	la	f	las marchas atrás	n	R3-EXPR		
+b1:2348	Ruderboot	bote de remos	el	m	los botes de remos	n	R3-EXPR		
+b1:2349	rudern	remar				v			
+b1:2354	Ruhetag	día de descanso	el	m	los días de descanso	n	R3-EXPR		
+b1:2356	Rührei	huevos revueltos	los	m	los huevos revueltos	n	R3-EXPR		
+b1:2357	Ruine	ruinas	las	f	las ruinas	n			
+b1:2358	Rumpf	torso	el	m	los torsos	n			
+b1:2359	Runde	ronda	la	f	las rondas	n			
+b1:2360	Rundfahrt	recorrido turístico	el	m	los recorridos turísticos	n	R3-EXPR		
+b1:2361	Rundreise	circuito turístico	el	m	los circuitos turísticos	n	R3-EXPR		
+b1:2362	rupfen	desplumar				v			
+b1:2363	Ruß	hollín	el	m		n			
+b1:2364	Rüssel	trompa	la	f	las trompas	n			
+b1:2367	Rutschbahn	tobogán	el	m	los toboganes	n			
+b1:2371	Sackgasse	callejón sin salida	el	m	los callejones sin salida	n	R3-EXPR		
+b1:2372	säen	sembrar				v			
+b1:2374	Sägemehl	serrín	el	m		n			
+b1:2376	Salbe	ungüento	el	m	los ungüentos	n			
+b1:2380	Samt	terciopelo	el	m	los terciopelos	n			
+b1:2382	Sandkorn	grano de arena	el	m	los granos de arena	n	R3-EXPR		
+b1:2384	Sanitäter	sanitario	el	m	los sanitarios	n			Hier eine im Sanitätsdienst tätige Person.
+b1:2385	Sarg	ataúd	el	m	los ataúdes	n			
+b1:2386	Sattel	silla de montar	la	f	las sillas de montar	n	R3-EXPR		
+b1:2387	satteln	ensillar				v			
+b1:2388	Sauerampfer	acedera	la	f	las acederas	n			
+b1:2389	Sauerstoff	oxígeno	el	m		n			
+b1:2390	saufen	beber en exceso				v	R3-EXPR		
+b1:2392	Sauger	tetina	la	f	las tetinas	n			
+b1:2393	Säugling	lactante	el/la	mf	los/las lactantes	n			
+b1:2395	Saum	dobladillo	el	m	los dobladillos	n			
+b1:2396	säumen	hacer el dobladillo				v	R3-EXPR		
+b1:2397	Säure	ácido	el	m	los ácidos	n			
+b1:2398	Schachbrett	tablero de ajedrez	el	m	los tableros de ajedrez	n	R3-EXPR		
+b1:2399	Schachspieler	ajedrecista	el/la	mf	los/las ajedrecistas	n			
+b1:2401	schädlich	dañino				adj			
+b1:2403	Schaffner	revisor	el	m	los revisores	n			
+b1:2404	Schale	cáscara	la	f	las cáscaras	n			
+b1:2408	Schande	deshonra	la	f	las deshonras	n			
+b1:2409	Schar	bandada • multitud	la • la	f • f	las bandadas • las multitudes	n	R1		Gruppe von Vögeln oder Menschenmenge.
+b1:2411	schattig	sombrío				adj			
+b1:2412	Schau	exposición	la	f	las exposiciones	n			
+b1:2413	schaufeln	palear				v			
+b1:2414	Schaum	espuma	la	f	las espumas	n			
+b1:2415	schäumen	hacer espuma				v	R3-EXPR		
+b1:2416	Schauspiel	obra de teatro	la	f	las obras de teatro	n	R3-EXPR		
+b1:2417	Scheck	cheque	el	m	los cheques	n			
+b1:2420	scheinbar	aparente				adj			
+b1:2422	Schenkel	muslo	el	m	los muslos	n			
+b1:2423	scheren	esquilar				v			
+b1:2425	Scheune	granero	el	m	los graneros	n			
+b1:2426	Schicht	capa	la	f	las capas	n			
+b1:2428	schielen	bizquear				v			
+b1:2429	Schiene	raíl	el	m	los raíles	n			
+b1:2430	Schifffahrt	navegación	la	f	las navegaciones	n			
+b1:2431	Schild	escudo	el	m	los escudos	n			
+b1:2433	Schildkröte	tortuga	la	f	las tortugas	n			
+b1:2434	Schilf	carrizo	el	m	los carrizos	n			
+b1:2435	Schimmel	moho	el	m	los mohos	n			
+b1:2436	schimmern	relucir				v			
+b1:2437	schimpfen	regañar				v			
+b1:2438	Schimpfwort	palabrota	la	f	las palabrotas	n			
+b1:2439	Schlacht	batalla	la	f	las batallas	n			
+b1:2441	Schläfe	sien	la	f	las sienes	n			
+b1:2442	Schlaflosigkeit	insomnio	el	m	los insomnios	n			
+b1:2443	Schlafmittel	somnífero	el	m	los somníferos	n			
+b1:2444	schläfrig	somnoliento				adj			
+b1:2445	Schlafwagen	coche cama	el	m	los coches cama	n	R3-EXPR		
+b1:2447	Schlager	éxito musical	el	m	los éxitos musicales	n	R3-EXPR		Hier ein sehr erfolgreiches Lied.
+b1:2448	Schläger	palo	el	m	los palos	n			Hier der Schläger in einer Sportart mit Stock.
+b1:2449	Schlamm	barro	el	m	los barros	n			
+b1:2452	Schlauch	manguera	la	f	las mangueras	n			
+b1:2453	Schlauchboot	lancha neumática	la	f	las lanchas neumáticas	n	R3-EXPR		
+b1:2454	schleichen	andar a hurtadillas				v	R3-EXPR		
+b1:2455	Schleier	velo	el	m	los velos	n			
+b1:2456	Schleife	lazo	el	m	los lazos	n			
+b1:2458	Schleim	mucosidad	la	f	las mucosidades	n			
+b1:2459	schlendern	pasear sin rumbo				v	R3-EXPR		
+b1:2460	schleppen	arrastrar				v			
+b1:2462	Schleuse	esclusa	la	f	las esclusas	n			

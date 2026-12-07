@@ -1,0 +1,481 @@
+id	de	es	es_article	es_gender	es_plural	pos	rule	card	note
+b1:990	Gasthaus	posada • taberna	la • la	f • f	las posadas • las tabernas	n	R1		Gasthaus mit Unterkunft oder Schankwirtschaft.
+b1:992	gebären	dar a luz				v	R3-EXPR		
+b1:993	Gebet	oración	la	f	las oraciones	n			
+b1:995	gebildet	culto				adj			
+b1:996	Gebirge	cordillera	la	f	las cordilleras	n			
+b1:997	gebogen	curvo				adj			
+b1:1000	Gebrauchsanweisung	manual de instrucciones	el	m	los manuales de instrucciones	n	R3-EXPR		
+b1:1002	gebunden	atado • encuadernado				adj	R1		Festgebunden oder als Buch gebunden.
+b1:1003	Geburt	nacimiento	el	m	los nacimientos	n			
+b1:1007	Gedränge	aglomeración	la	f	las aglomeraciones	n			
+b1:1008	gedruckt	impreso				adj			
+b1:1009	Geduld	paciencia	la	f	las paciencias	n			
+b1:1010	sich gedulden	tener paciencia				v	R3-EXPR		
+b1:1013	gefährden	poner en peligro				v	R3-EXPR		
+b1:1015	Gefangene	prisionero	el	m	los prisioneros	n			
+b1:1017	Geflügel	aves de corral	las	f	las aves de corral	n	R3-EXPR		
+b1:1018	Geflüster	susurro	el	m	los susurros	n			
+b1:1019	Gefrierfach	congelador	el	m	los congeladores	n			
+b1:1020	gefühllos	insensible				adj			
+b1:1021	gefüllt	relleno				adj			
+b1:1022	gegenseitig	mutuo				adj			
+b1:1023	Gegenteil	opuesto	el	m	los opuestos	n			
+b1:1026	Gegner	adversario	el	m	los adversarios	n			
+b1:1030	Gehilfe	ayudante	el/la	mf	los/las ayudantes	n			
+b1:1032	Gehör	oído	el	m	los oídos	n			
+b1:1033	gehorchen	obedecer				v			
+b1:1035	Gehorsam	obediencia	la	f	las obediencias	n			
+b1:1036	Geist	espíritu	el	m	los espíritus	n			
+b1:1037	geistig	mental				adj			
+b1:1038	Geiz	tacañería	la	f	las tacañerías	n			
+b1:1039	geizig	avaro				adj			
+b1:1040	Gelächter	risas	las	f	las risas	n			
+b1:1041	Gelände	terreno	el	m	los terrenos	n			
+b1:1042	Geländer	barandilla	la	f	las barandillas	n			
+b1:1043	gelangen	llegar				v			
+b1:1045	Geldwechsel	cambio de moneda	el	m	los cambios de moneda	n	R3-EXPR		
+b1:1047	Gelenk	articulación	la	f	las articulaciones	n			
+b1:1049	gelten	estar vigente				v	R3-EXPR		
+b1:1050	Gemälde	cuadro	el	m	los cuadros	n			
+b1:1051	gemein	mezquino				adj			
+b1:1052	Gemeinde	municipio	el	m	los municipios	n			
+b1:1053	Gemeinschaft	comunidad	la	f	las comunidades	n			
+b1:1054	gemischt	mezclado				adj			
+b1:1055	Gen	gen	el	m	los genes	n			
+b1:1056	Genauigkeit	exactitud	la	f	las exactitudes	n			
+b1:1058	Generation	generación	la	f	las generaciones	n			
+b1:1060	Genie	genio	el	m	los genios	n			
+b1:1061	genießen	disfrutar				v			
+b1:1065	Genuss	disfrute	el	m	los disfrutes	n			
+b1:1066	Geologie	geología	la	f	las geologías	n			
+b1:1067	Gerät	dispositivo	el	m	los dispositivos	n			
+b1:1068	geräuchert	ahumado				adj			
+b1:1069	geräumig	espacioso				adj			
+b1:1073	gereizt	irritado				adj			
+b1:1074	Fleischgericht	plato de carne	el	m	los platos de carne	n	R3-EXPR		
+b1:1076	Gerste	cebada	la	f	las cebadas	n			
+b1:1077	Geruch	olor	el	m	los olores	n			
+b1:1078	Gerücht	rumor	el	m	los rumores	n			
+b1:1079	gesammelt	recopilado				adj			
+b1:1080	gesamt	total				adj			
+b1:1081	Gesamtsumme	importe total	el	m	los importes totales	n	R3-EXPR		
+b1:1082	Gesang	canto	el	m	los cantos	n			
+b1:1087	Geschwindigkeit	velocidad	la	f	las velocidades	n			
+b1:1088	Gesellschaft	sociedad	la	f	las sociedades	n			
+b1:1090	Gespenst	fantasma	el	m	los fantasmas	n		GENDER	Fantasma ist hier trotz der Endung -a männlich.
+b1:1091	gesprächig	hablador				adj			
+b1:1096	gestrig	de ayer				adj	R3-EXPR		
+b1:1098	geübt	experimentado				adj			
+b1:1100	Gewächshaus	invernadero	el	m	los invernaderos	n			
+b1:1101	Gewalt	violencia	la	f	las violencias	n			
+b1:1103	Gewehr	fusil	el	m	los fusiles	n			
+b1:1104	Gewerkschaft	sindicato	el	m	los sindicatos	n			
+b1:1107	Gewissen	conciencia	la	f	las conciencias	n			
+b1:1109	gewöhnen	acostumbrar				v			
+b1:1110	sich gewöhnen	acostumbrarse a				v	R3-EXPR		
+b1:1112	Gift	veneno	el	m	los venenos	n		FALSE	Das deutsche Gift heißt veneno. Ein Geschenk heißt regalo.
+b1:1113	giftig	venenoso				adj			
+b1:1114	Gips	yeso	el	m	los yesos	n			
+b1:1115	Gitter	rejilla • reja	la • la	f • f	las rejillas • las rejas	n	R1		Kleines Gitter oder Gitter aus Stäben, etwa am Fenster.
+b1:1119	Glatteis	placa de hielo	la	f	las placas de hielo	n	R3-EXPR		
+b1:1120	glätten	alisar				v			
+b1:1121	Glaube	fe	la	f	las fes	n			
+b1:1122	gleichen	parecerse				v			
+b1:1123	Gleichgewicht	equilibrio	el	m	los equilibrios	n			
+b1:1124	gleichgültig	indiferente				adj			
+b1:1126	Gleichung	ecuación	la	f	las ecuaciones	n			
+b1:1128	Gleis	vía	la	f	las vías	n			Hier das Gleis der Eisenbahn.
+b1:1129	global	global				adj			
+b1:1130	Glocke	campana	la	f	las campanas	n			
+b1:1131	Glücksbringer	talismán	el	m	los talismanes	n			
+b1:1132	golden	dorado				adj			
+b1:1134	Grab	tumba	la	f	las tumbas	n			
+b1:1135	Graben	zanja	la	f	las zanjas	n			
+b1:1136	Grad	grado	el	m	los grados	n			
+b1:1137	Graffiti	grafiti	el	m	los grafitis	n			
+b1:1142	Grenzübergang	paso fronterizo	el	m	los pasos fronterizos	n	R3-EXPR		
+b1:1144	Griff	mango • asa	el • la	m • f	los mangos • las asas	n	R1		Griff eines Werkzeugs oder Henkel zum Anfassen.
+b1:1145	griffbereit	a mano				adv	R3-EXPR		
+b1:1146	Grillkohle	carbón para barbacoa	el	m	los carbones para barbacoa	n	R3-EXPR		
+b1:1148	Grillspieß	brocheta de barbacoa	la	f	las brochetas de barbacoa	n	R3-EXPR		
+b1:1149	Grille	grillo	el	m	los grillos	n			
+b1:1150	grob	tosco • grosero				adj	R1		Grob in der Verarbeitung oder unhöflich im Verhalten.
+b1:1152	Größe	tamaño	el	m	los tamaños	n			
+b1:1153	Grube	hoyo	el	m	los hoyos	n			
+b1:1155	Gründer	fundador	el	m	los fundadores	n			
+b1:1158	gründlich	minucioso				adj			
+b1:1160	Grundstück	parcela	la	f	las parcelas	n			
+b1:1162	gültig	válido				adj			
+b1:1163	Gummischuh	chanclo	el	m	los chanclos	n			
+b1:1164	günstig	favorable				adj			
+b1:1166	Güterzug	tren de mercancías	el	m	los trenes de mercancías	n	R3-EXPR		
+b1:1168	Haarausfall	caída del cabello	la	f	las caídas del cabello	n	R3-EXPR		
+b1:1170	Hackbraten	asado de carne picada	el	m	los asados de carne picada	n	R3-EXPR		
+b1:1171	Hacke	azada	la	f	las azadas	n			
+b1:1173	Hacker	jáquer	el/la	mf	los/las jáqueres	n			
+b1:1174	Hafer	avena	la	f	las avenas	n			
+b1:1175	Hagel	granizo	el	m	los granizos	n			
+b1:1176	hageln	granizar				v			
+b1:1177	häkeln	hacer ganchillo				v	R3-EXPR		
+b1:1178	Haken	gancho	el	m	los ganchos	n			
+b1:1179	Halbinsel	península	la	f	las penínsulas	n			
+b1:1180	Halbmond	media luna	la	f	las medias lunas	n	R3-EXPR		
+b1:1181	Halbschuh	zapato bajo	el	m	los zapatos bajos	n	R3-EXPR		
+b1:1182	halbtags	a tiempo parcial				adv	R3-EXPR		
+b1:1183	Halsband	collar	el	m	los collares	n			
+b1:1184	Halstuch	pañuelo de cuello	el	m	los pañuelos de cuello	n	R3-EXPR		
+b1:1186	haltbar	duradero				adj			
+b1:1187	Halteverbot	prohibición de parar	la	f	las prohibiciones de parar	n	R3-EXPR		
+b1:1189	Hammel	carnero	el	m	los carneros	n			
+b1:1190	Handarbeit	labores	las	f	las labores	n			Hier Handarbeiten, etwa Nähen und Sticken.
+b1:1193	handeln	actuar				v			
+b1:1194	Handgriff	maniobra	la	f	las maniobras	n			
+b1:1197	Handwerk	oficio	el	m	los oficios	n			
+b1:1198	Happen	bocado	el	m	los bocados	n			
+b1:1199	Harfe	arpa	el	f	las arpas	n		GENDER	Arpa ist feminin. Im Plural las arpas.
+b1:1201	harmlos	inofensivo				adj			
+b1:1202	Hartgeld	monedas	las	f	las monedas	n			
+b1:1203	Harz	resina	la	f	las resinas	n			
+b1:1204	Hass	odio	el	m	los odios	n			
+b1:1205	hassen	odiar				v			
+b1:1208	Haufen	montón	el	m	los montones	n			
+b1:1211	Hauptpostamt	oficina central de correos	la	f	las oficinas centrales de correos	n	R3-EXPR		
+b1:1212	Hausarrest	arresto domiciliario	el	m	los arrestos domiciliarios	n	R3-EXPR		
+b1:1215	häuslich	doméstico				adj			
+b1:1216	Hautausschlag	erupción cutánea	la	f	las erupciones cutáneas	n	R3-EXPR		
+b1:1217	Hebamme	matrona	la	f	las matronas	n			
+b1:1218	Hebel	palanca	la	f	las palancas	n			
+b1:1219	Hecht	lucio	el	m	los lucios	n			
+b1:1220	Hecke	seto	el	m	los setos	n			
+b1:1224	Heftklammer	grapa	la	f	las grapas	n			
+b1:1225	Heftpflaster	esparadrapo	el	m	los esparadrapos	n			
+b1:1228	Heilmittel	remedio	el	m	los remedios	n			
+b1:1231	Tierheim	refugio de animales	el	m	los refugios de animales	n	R3-EXPR		
+b1:1234	Heimweh	nostalgia del hogar	la	f	las nostalgias del hogar	n	R3-EXPR		
+b1:1235	Heiratsantrag	petición de mano	la	f	las peticiones de mano	n	R3-EXPR		
+b1:1236	heiser	ronco				adj			
+b1:1238	Heizkörper	radiador	el	m	los radiadores	n			
+b1:1239	Heizperiode	temporada de calefacción	la	f	las temporadas de calefacción	n	R3-EXPR		
+b1:1240	Held	héroe	el	m	los héroes	n			
+b1:1241	Helm	casco	el	m	los cascos	n			
+b1:1242	Henkel	asa	el	f	las asas	n		GENDER	Asa ist feminin. Im Plural las asas.
+b1:1250	Herdplatte	placa de cocina	la	f	las placas de cocina	n	R3-EXPR		
+b1:1251	Herde	rebaño	el	m	los rebaños	n			
+b1:1256	hervor	hacia fuera				adv	R3-EXPR		
+b1:1258	Heu	heno	el	m	los henos	n			
+b1:1259	Heuschrecke	saltamontes	el	m	los saltamontes	n			
+b1:1263	hilflos	indefenso				adj			
+b1:1269	Hindernis	obstáculo	el	m	los obstáculos	n			
+b1:1271	hineinsehen	mirar dentro				v	R3-EXPR		
+b1:1278	hinzufügen	añadir				v			
+b1:1280	Hirsch	ciervo	el	m	los ciervos	n			
+b1:1281	Hirte	pastor	el	m	los pastores	n			
+b1:1284	Hobel	cepillo de carpintero	el	m	los cepillos de carpintero	n	R3-EXPR		
+b1:1286	Hochhaus	edificio alto	el	m	los edificios altos	n	R3-EXPR		
+b1:1288	höchst	máximo				adj			
+b1:1290	Hochzeitspaar	recién casados	los	m	los recién casados	n	R3-EXPR		
+b1:1291	hocken	estar en cuclillas				v	R3-EXPR		
+b1:1292	Hocker	taburete	el	m	los taburetes	n			
+b1:1293	Hof	patio	el	m	los patios	n			
+b1:1294	Höhenangst	miedo a las alturas	el	m		n	R3-EXPR		
+b1:1295	Höhepunkt	clímax	el	m	los clímax	n			
+b1:1297	Höhle	cueva	la	f	las cuevas	n			
+b1:1299	Holzbrett	tabla de madera	la	f	las tablas de madera	n	R3-EXPR		
+b1:1300	Holzklotz	bloque de madera	el	m	los bloques de madera	n	R3-EXPR		
+b1:1301	Holzscheit	leño	el	m	los leños	n			
+b1:1302	Holzspan	astilla	la	f	las astillas	n			
+b1:1303	Holzhauer	leñador	el	m	los leñadores	n			
+b1:1304	hölzern	de madera				adj	R3-EXPR		
+b1:1306	Hopfen	lúpulo	el	m	los lúpulos	n			
+b1:1307	Hopfenstange	poste para lúpulo	el	m	los postes para lúpulo	n	R3-EXPR		
+b1:1308	hörbar	audible				adj			
+b1:1311	Horn	cuerno	el	m	los cuernos	n			
+b1:1312	Hörsaal	aula	el	f	las aulas	n		GENDER	Aula ist feminin. Im Plural las aulas.
+b1:1313	Hörspiel	obra radiofónica	la	f	las obras radiofónicas	n	R3-EXPR		
+b1:1314	Hort	centro extraescolar	el	m	los centros extraescolares	n	R3-EXPR		
+b1:1316	Huf	casco	el	m	los cascos	n			Hier der Huf eines Pferdes.
+b1:1317	Hufeisen	herradura	la	f	las herraduras	n			
+b1:1318	Hüfte	cadera	la	f	las caderas	n			
+b1:1319	Hüftgelenk	articulación de la cadera	la	f	las articulaciones de la cadera	n	R3-EXPR		
+b1:1320	Hüftumfang	contorno de cadera	el	m	los contornos de cadera	n	R3-EXPR		
+b1:1321	Hühnerstall	gallinero	el	m	los gallineros	n			
+b1:1322	Hühnerzucht	cría de gallinas	la	f		n	R3-EXPR		
+b1:1323	Hülle	envoltura	la	f	las envolturas	n			
+b1:1324	Hülse	vaina	la	f	las vainas	n			
+b1:1325	Hülsenfrucht	legumbre	la	f	las legumbres	n			
+b1:1326	Hummer	bogavante	el	m	los bogavantes	n			
+b1:1328	Hungersnot	hambruna	la	f	las hambrunas	n			
+b1:1329	Hupe	claxon	el	m	los cláxones	n			
+b1:1331	Hürdenlauf	carrera de vallas	la	f	las carreras de vallas	n	R3-EXPR		
+b1:1332	Hustenanfall	ataque de tos	el	m	los ataques de tos	n	R3-EXPR		
+b1:1334	Hygiene	higiene	la	f	las higienes	n			
+b1:1335	Hymne	himno	el	m	los himnos	n			
+b1:1336	ideal	ideal				adj			
+b1:1337	Identität	identidad	la	f	las identidades	n			
+b1:1339	ihrerseits	por su parte				expr	R3-EXPR		
+b1:1341	Illusion	ilusión	la	f	las ilusiones	n			
+b1:1342	Illustration	ilustración	la	f	las ilustraciones	n			
+b1:1344	Imker	apicultor	el	m	los apicultores	n			
+b1:1346	impfen	vacunar				v			
+b1:1348	importieren	importar				v			
+b1:1349	Inbegriff	símbolo	el	m	los símbolos	n			
+b1:1352	indirekt	indirecto				adj			
+b1:1353	indiskret	indiscreto				adj			
+b1:1355	Industrie	industria	la	f	las industrias	n			
+b1:1356	industriell	industrial				adj			
+b1:1357	ineinander	uno dentro del otro				expr	R3-EXPR		
+b1:1362	Infrastruktur	infraestructura	la	f	las infraestructuras	n			
+b1:1364	inhaltslos	vacío				adj			Ohne Inhalt oder Substanz.
+b1:1365	inhaltsreich	sustancioso				adj			
+b1:1366	Injektion	inyección	la	f	las inyecciones	n			
+b1:1367	injizieren	inyectar				v			
+b1:1369	inmitten	en medio de				prep	R3-EXPR		
+b1:1371	innerhalb	dentro de				prep	R3-EXPR		
+b1:1375	Insektenstich	picadura de insecto	la	f	las picaduras de insecto	n	R3-EXPR		
+b1:1379	inständig	insistente				adj			
+b1:1380	Instinkt	instinto	el	m	los instintos	n			
+b1:1382	intakt	operativo				adj			Hier funktionsfähig.
+b1:1383	integrieren	integrar				v			
+b1:1384	Intelligenz	inteligencia	la	f	las inteligencias	n			
+b1:1385	intensiv	intenso				adj			
+b1:1387	international	internacional				adj			
+b1:1388	Interview	entrevista	la	f	las entrevistas	n			
+b1:1390	intolerant	intolerante				adj			
+b1:1391	Intrige	intriga	la	f	las intrigas	n			
+b1:1392	investieren	invertir				v			
+b1:1393	inwendig	por dentro				adv	R3-EXPR		
+b1:1394	irdisch	terrestre				adj			
+b1:1395	Ironie	ironía	la	f	las ironías	n			
+b1:1396	irreführen	engañar				v			
+b1:1399	Islam	islam	el	m		n			
+b1:1400	isolieren	aislar				v			
+b1:1401	Jacht	yate	el	m	los yates	n			
+b1:1403	Jagdbeute	pieza de caza	la	f	las piezas de caza	n	R3-EXPR		
+b1:1404	Jagderlaubnis	permiso de caza	el	m	los permisos de caza	n	R3-EXPR		
+b1:1405	Jagdrevier	coto de caza	el	m	los cotos de caza	n	R3-EXPR		
+b1:1406	jagen	cazar				v			
+b1:1407	Jäger	cazador	el	m	los cazadores	n			
+b1:1408	jäh	repentino				adj			
+b1:1409	Schaltjahr	año bisiesto	el	m	los años bisiestos	n	R3-EXPR		
+b1:1410	jahrelang	durante años				adv	R3-EXPR		
+b1:1411	Jahresbericht	informe anual	el	m	los informes anuales	n	R3-EXPR		
+b1:1413	Jahreszeit	estación del año	la	f	las estaciones del año	n	R3-EXPR		
+b1:1414	Jahrgang	año de publicación	el	m	los años de publicación	n	R3-EXPR		
+b1:1415	Jahrhundert	siglo	el	m	los siglos	n			
+b1:1417	Jahrzehnt	década	la	f	las décadas	n			
+b1:1419	Jasmin	jazmín	el	m	los jazmines	n			
+b1:1420	jäten	escardar				v			
+b1:1421	jauchzen	gritar de alegría				v	R3-EXPR		
+b1:1422	jaulen	aullar				v			
+b1:1423	jedenfalls	en todo caso				adv	R3-EXPR		
+b1:1424	jeher	desde siempre				adv	R3-EXPR		
+b1:1425	jenseits	más allá de				prep	R3-EXPR		
+b1:1426	Journalist	periodista	el/la	mf	los/las periodistas	n			
+b1:1427	Jubel	júbilo	el	m	los júbilos	n			
+b1:1428	jubeln	vitorear				v			
+b1:1431	Judo	yudo	el	m		n			
+b1:1432	jugendlich	juvenil				adj			
+b1:1433	Jünger	discípulo • seguidor	el • el	m • m	los discípulos • los seguidores	n	R1		Schüler einer Lehre oder Anhänger einer Person.
+b1:1436	Jurist	jurista	el/la	mf	los/las juristas	n			
+b1:1437	Jury	jurado	el	m	los jurados	n			
+b1:1438	Juwel	piedra preciosa	la	f	las piedras preciosas	n	R3-EXPR		
+b1:1439	Kabarett	cabaré	el	m	los cabarés	n			
+b1:1440	Kabelkanal	canal por cable	el	m	los canales por cable	n	R3-EXPR		
+b1:1441	Kabine	cabina	la	f	las cabinas	n			
+b1:1442	Kabinett	gabinete ministerial	el	m	los gabinetes ministeriales	n	R3-EXPR		
+b1:1443	Kachel	azulejo	el	m	los azulejos	n			
+b1:1445	Käfig	jaula	la	f	las jaulas	n			
+b1:1449	Kalk	cal	la	f	las cales	n			
+b1:1450	kaltblütig	de sangre fría				adj	R3-EXPR		
+b1:1452	Kameradschaft	compañerismo	el	m	los compañerismos	n			
+b1:1453	Kamille	manzanilla	la	f	las manzanillas	n			
+b1:1456	Kampagne	campaña	la	f	las campañas	n			
+b1:1458	Werbekampagne	campaña publicitaria	la	f	las campañas publicitarias	n	R3-EXPR		
+b1:1459	Kampf	lucha	la	f	las luchas	n			
+b1:1461	Kämpfer	combatiente	el/la	mf	los/las combatientes	n			
+b1:1462	Kandidat	candidato	el	m	los candidatos	n			
+b1:1463	Kanister	bidón	el	m	los bidones	n			
+b1:1464	Kanten	cuscurro	el	m	los cuscurros	n			
+b1:1465	Kantine	comedor • bufé	el • el	m • m	los comedores • los bufés	n	R1		Speisesaal einer Einrichtung oder Selbstbedienungsbuffet.
+b1:1466	Kanzlei	despacho	el	m	los despachos	n			
+b1:1467	Kapelle	capilla	la	f	las capillas	n			Hier eine kleine Kirche oder ein Andachtsraum.
+b1:1472	Karies	caries	la	f	las caries	n			
+b1:1473	karitativ	caritativo				adj			
+b1:1475	Karpfen	carpa	la	f	las carpas	n			
+b1:1477	Kartei	fichero	el	m	los ficheros	n			
+b1:1478	Karteizettel	ficha	la	f	las fichas	n			
+b1:1479	Kartoffelerntemaschine	cosechadora de patatas	la	f	las cosechadoras de patatas	n	R3-EXPR		
+b1:1480	Kartoffellegemaschine	plantadora de patatas	la	f	las plantadoras de patatas	n	R3-EXPR		
+b1:1481	Kassenpatient	paciente del seguro público	el/la	mf	los/las pacientes del seguro público	n	R3-EXPR		:Annäherung an die deutsche gesetzliche Krankenversicherung.
+b1:1482	Katastrophe	catástrofe	la	f	las catástrofes	n			
+b1:1483	Kategorie	categoría	la	f	las categorías	n			
+b1:1485	Kegel	cono	el	m	los conos	n			
+b1:1486	kegeln	jugar a los bolos				v	R3-EXPR		
+b1:1490	Kehrseite	reverso	el	m	los reversos	n			
+b1:1491	Keil	cuña	la	f	las cuñas	n			
+b1:1492	Keim	germen	el	m	los gérmenes	n			
+b1:1495	kennzeichnen	caracterizar				v			
+b1:1496	Kerbe	muesca	la	f	las muescas	n			
+b1:1497	Kern	núcleo	el	m	los núcleos	n			
+b1:1498	Kessel	caldero	el	m	los calderos	n			
+b1:1500	Kettenglied	eslabón de la cadena	el	m	los eslabones de la cadena	n	R3-EXPR		
+b1:1501	keuchen	jadear				v			
+b1:1502	keusch	casto				adj			
+b1:1503	Kiefer	mandíbula	la	f	las mandíbulas	n			
+b1:1504	Kieme	branquia	la	f	las branquias	n			
+b1:1506	kindisch	infantil				adj			
+b1:1507	Kinn	mentón	el	m	los mentones	n			
+b1:1508	kippen	volcar				v			
+b1:1509	kitzeln	hacer cosquillas				v	R3-EXPR		
+b1:1511	kläglich	lamentable				adj			
+b1:1512	Klammer	abrazadera	la	f	las abrazaderas	n			
+b1:1515	klangvoll	sonoro				adj			
+b1:1520	Klatsch	cotilleo	el	m	los cotilleos	n			
+b1:1521	klatschen	aplaudir				v			
+b1:1522	Klaue	garra	la	f	las garras	n			
+b1:1523	Klausur	prueba escrita	la	f	las pruebas escritas	n	R3-EXPR		
+b1:1524	klebrig	pegajoso				adj			
+b1:1526	Klee	trébol	el	m	los tréboles	n			
+b1:1527	Kleinauto	coche pequeño	el	m	los coches pequeños	n	R3-EXPR		
+b1:1528	Kleinigkeit	nimiedad	la	f	las nimiedades	n			
+b1:1529	kleinlich	quisquilloso				adj			
+b1:1531	Klemme	pinza • borne	la • el	f • m	las pinzas • los bornes	n	R1		Klemme zum Festhalten oder elektrischer Anschluss.
+b1:1532	Klima	clima	el	m	los climas	n		GENDER	Clima ist trotz der Endung -a männlich.
+b1:1533	Klimaanlage	aire acondicionado	el	m	los aires acondicionados	n	R3-EXPR		
+b1:1534	Klinge	cuchilla	la	f	las cuchillas	n			
+b1:1536	klirren	tintinear				v			
+b1:1537	klonen	clonar				v			
+b1:1538	Kloster	monasterio	el	m	los monasterios	n			
+b1:1540	Kluft	brecha	la	f	las brechas	n			
+b1:1542	Klumpen	trozo • terrón	el • el	m • m	los trozos • los terrones	n	R1		Größeres Stück oder Erdklumpen.
+b1:1544	knallen	sonar con estrépito				v	R3-EXPR		
+b1:1547	kneifen	pellizcar				v			
+b1:1548	kneten	amasar				v			
+b1:1549	Kniegelenk	articulación de la rodilla	la	f	las articulaciones de la rodilla	n	R3-EXPR		
+b1:1550	knistern	crepitar				v			
+b1:1551	knitterfrei	inarrugable				adj			
+b1:1552	Knoblauchzehe	diente de ajo	el	m	los dientes de ajo	n	R3-EXPR		
+b1:1553	Knochenbruch	fractura ósea	la	f	las fracturas óseas	n	R3-EXPR		
+b1:1554	Knospe	capullo	el	m	los capullos	n			
+b1:1555	Knoten	nudo	el	m	los nudos	n			
+b1:1559	knurren	gruñir				v			
+b1:1560	Köder	cebo	el	m	los cebos	n			
+b1:1561	Kohle	carbón	el	m	los carbones	n			
+b1:1562	Kollegbuch	libreta de calificaciones	la	f	las libretas de calificaciones	n	R3-EXPR		
+b1:1564	Kollektiv	colectivo	el	m	los colectivos	n			
+b1:1565	Kolonie	colonia	la	f	las colonias	n			
+b1:1567	Komet	cometa	el	m	los cometas	n		GENDER	El cometa ist der Himmelskörper. La cometa ist der Flugdrachen.
+b1:1574	Komponist	compositor	el	m	los compositores	n			
+b1:1575	Kompromiss	compromiso	el	m	los compromisos	n			Hier eine Einigung durch gegenseitige Zugeständnisse.
+b1:1576	Konditorei	pastelería	la	f	las pastelerías	n			
+b1:1577	Kondom	condón	el	m	los condones	n			
+b1:1579	Konflikt	conflicto	el	m	los conflictos	n			
+b1:1580	konjugieren	conjugar				v			
+b1:1581	konkret	concreto				adj			
+b1:1582	Konkurrent	competidor	el	m	los competidores	n			
+b1:1584	Konserve	conserva	la	f	las conservas	n			
+b1:1585	Kontaktlinse	lente de contacto	la	f	las lentes de contacto	n	R3-EXPR		
+b1:1586	Kontoauszug	extracto bancario	el	m	los extractos bancarios	n	R3-EXPR		
+b1:1587	Kontrolle	control	el	m	los controles	n			
+b1:1589	Korken	corcho	el	m	los corchos	n			
+b1:1590	Korkenzieher	sacacorchos	el	m	los sacacorchos	n			
+b1:1591	Kornblume	aciano	el	m	los acianos	n			
+b1:1592	Körperbau	complexión	la	f	las complexiones	n			
+b1:1593	Körperkultur	cultura física	la	f		n	R3-EXPR		
+b1:1596	Korrespondent	corresponsal	el/la	mf	los/las corresponsales	n			
+b1:1597	Kosmetik	cosméticos	los	m	los cosméticos	n			
+b1:1598	kosmetisch	cosmético				adj			
+b1:1600	Kost	alimentación	la	f	las alimentaciones	n			
+b1:1601	Rohkost	alimentos crudos	los	m	los alimentos crudos	n	R3-EXPR		
+b1:1602	Schonkost	dieta blanda	la	f	las dietas blandas	n	R3-EXPR		
+b1:1604	Kostensenkung	reducción de costes	la	f	las reducciones de costes	n	R3-EXPR		
+b1:1606	krächzen	graznar				v			
+b1:1608	Kraftverkehr	tráfico rodado	el	m		n	R3-EXPR		
+b1:1611	Krähe	corneja	la	f	las cornejas	n			
+b1:1612	krähen	cantar				v			Hier das Krähen eines Hahns.
+b1:1613	Krampf	calambre	el	m	los calambres	n			
+b1:1614	Muskelkrampf	calambre muscular	el	m	los calambres musculares	n	R3-EXPR		
+b1:1615	Magenkrampf	espasmo estomacal	el	m	los espasmos estomacales	n	R3-EXPR		
+b1:1616	Krankenkasse	caja de seguro médico	la	f	las cajas de seguro médico	n	R3-EXPR		:Bezeichnet hier den deutschen Träger der Krankenversicherung.
+b1:1617	kränklich	enfermizo				adj			
+b1:1619	kratzen	rascar				v			
+b1:1620	Kratzer	rasguño	el	m	los rasguños	n			
+b1:1622	Kraut	hierba • col	la • la	f • f	las hierbas • las coles	n	R1		Kraut oder Gewürzkraut einerseits, Kohl andererseits.
+b1:1623	Krautmarkt	mercado de verduras	el	m	los mercados de verduras	n	R3-EXPR		
+b1:1627	Kredit	crédito	el	m	los créditos	n			
+b1:1628	Kreide	tiza	la	f	las tizas	n			
+b1:1632	Krempe	ala del sombrero	el	f	las alas del sombrero	n	R3-EXPR	GENDER	Ala ist feminin. Im Plural las alas del sombrero.
+b1:1634	Kreuzung	cruce	el	m	los cruces	n			
+b1:1635	kriechen	arrastrarse				v			
+b1:1636	kriegerisch	belicoso				adj			
+b1:1639	Krise	crisis	la	f	las crisis	n			
+b1:1640	Krisengebiet	zona de crisis	la	f	las zonas de crisis	n	R3-EXPR		
+b1:1641	Kristall	cristal	el	m	los cristales	n			
+b1:1642	Kritik	crítica	la	f	las críticas	n			
+b1:1643	kritisieren	criticar				v			
+b1:1645	Kröte	sapo	el	m	los sapos	n			
+b1:1646	Krücke	muleta	la	f	las muletas	n			
+b1:1652	Kuckuck	cuco	el	m	los cucos	n			
+b1:1653	Kühler	radiador de coche	el	m	los radiadores de coche	n	R3-EXPR		
+b1:1654	kühn	audaz				adj			
+b1:1655	Kultur	cultura	la	f	las culturas	n			
+b1:1656	kulturell	cultural				adj			
+b1:1657	Kummer	pena	la	f	las penas	n			
+b1:1661	Kundendienst	servicio al cliente	el	m	los servicios al cliente	n	R3-EXPR		
+b1:1664	kündigen	dimitir				v			Hier aus eigenem Entschluss eine Stelle aufgeben.
+b1:1665	Kündigung	rescisión del contrato laboral	la	f	las rescisiones del contrato laboral	n	R3-EXPR		
+b1:1666	Kundschaft	clientela	la	f	las clientelas	n			
+b1:1667	künftig	futuro				adj			
+b1:1669	künstlerisch	artístico				adj			
+b1:1671	Kunstseide	seda artificial	la	f	las sedas artificiales	n	R3-EXPR		
+b1:1672	Kunstwerk	obra de arte	la	f	las obras de arte	n	R3-EXPR		
+b1:1673	Kupfer	cobre	el	m	los cobres	n			
+b1:1674	kuppeln	acoplar				v			
+b1:1676	Kurbel	manivela	la	f	las manivelas	n			
+b1:1679	Kursbuch	horario de trenes	el	m	los horarios de trenes	n	R3-EXPR		
+b1:1681	Kürze	brevedad	la	f	las brevedades	n			
+b1:1683	kurzfristig	a corto plazo				adv	R3-EXPR		Kurzfristig im zeitlichen Horizont. Eine bloß kurze Dauer bleibt offen.
+b1:1685	Kurzschluss	cortocircuito	el	m	los cortocircuitos	n			
+b1:1686	kurzsichtig	miope				adj			
+b1:1689	kuscheln	acurrucarse				v			
+b1:1690	Küste	costa	la	f	las costas	n			
+b1:1694	lächerlich	ridículo				adj			
+b1:1695	Lachs	salmón	el	m	los salmones	n			
+b1:1696	Räucherlachs	salmón ahumado	el	m	los salmones ahumados	n	R3-EXPR		
+b1:1697	Lack	barniz	el	m	los barnices	n			
+b1:1698	Lackentferner	quitaesmalte	el	m	los quitaesmaltes	n			
+b1:1700	Ladendieb	ladrón de tiendas	el	m	los ladrones de tiendas	n	R3-EXPR		
+b1:1701	Laderaum	espacio de carga	el	m	los espacios de carga	n	R3-EXPR		
+b1:1703	Lager	almacén	el	m	los almacenes	n			
+b1:1704	lagern	almacenar				v			
+b1:1705	lahm	cojo				adj			
+b1:1706	lahmlegen	paralizar				v			
+b1:1710	Kastanie	castaño	el	m	los castaños	n			Hier der Baum. Die Frucht heißt castaña.
+b1:1711	Kosten	costes	los	m	los costes	n			
+b1:1714	landen	aterrizar				v			
+b1:1715	Länderspiel	partido internacional	el	m	los partidos internacionales	n	R3-EXPR		
+b1:1716	Landhaus	casa de campo	la	f	las casas de campo	n	R3-EXPR		
+b1:1717	ländlich	rural				adj			
+b1:1718	Landstraße	carretera	la	f	las carreteras	n			
+b1:1722	längst	hace mucho tiempo				adv	R3-EXPR		
+b1:1723	Lappen	trapo	el	m	los trapos	n			
+b1:1725	Laser	láser	el	m	los láseres	n			
+b1:1726	lässig	desenfadado				adj			
+b1:1728	Laterne	farol	el	m	los faroles	n			
+b1:1729	Laub	follaje	el	m	los follajes	n			
+b1:1730	Laube	cenador	el	m	los cenadores	n			
+b1:1731	Lauch	puerro	el	m	los puerros	n			
+b1:1734	Läufer	corredor	el	m	los corredores	n			
+b1:1736	Lautsprecher	altavoz	el	m	los altavoces	n			
+b1:1737	Lawine	avalancha	la	f	las avalanchas	n			
+b1:1738	Lebenslauf	currículum	el	m	los currículums	n			
+b1:1739	Leber	hígado	el	m	los hígados	n			
+b1:1740	Leberwurst	embutido de hígado	el	m	los embutidos de hígado	n	R3-EXPR		
+b1:1741	Leckerbissen	manjar	el	m	los manjares	n			
+b1:1743	Leertaste	barra espaciadora	la	f	las barras espaciadoras	n	R3-EXPR		
+b1:1745	Lehm	arcilla	la	f	las arcillas	n			
+b1:1747	Lehre	enseñanza	la	f	las enseñanzas	n			
+b1:1749	Lehrmittel	material didáctico	el	m	los materiales didácticos	n	R3-EXPR		
+b1:1751	Leibgericht	plato favorito	el	m	los platos favoritos	n	R3-EXPR		
+b1:1752	Leiche	cadáver	el	m	los cadáveres	n			
