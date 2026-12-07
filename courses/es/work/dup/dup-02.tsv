@@ -1,0 +1,900 @@
+dgrp	keep	id	de	level	lv	en	es	es_article	es_gender	es_plural	pos	rule	card	note
+D0382	1	a2:841	krank	A2	slims	Ill	enfermo				adj			
+D0382		b1:3542	Kranke	B1	slimnieks	Patient	enfermo	el	m	los enfermos	n			
+D0383	1	a2:874	lehren	A2	mācīt	To teach	enseñar				v	R2-DUP		
+D0383		b1:311	beibringen	B1	iemācīt	To teach	enseñar				v	R2-DUP		Jemandem eine Fertigkeit beibringen.
+D0384	1	a2:383	Eingang	A2	ieeja	Entrance	entrada	la	f	las entradas	n	R2-DUP		Hier der bauliche Eingang.
+D0384		a2:395	Eintritt	A2	ieeja	Entrance	entrada	la	f	las entradas	n	R2-DUP		Hier das Eintreten oder der Eintritt in eine Veranstaltung.
+D0384		a2:396	Eintrittskarte	A2	ieejas biļete	Entrance ticket	entrada	la	f	las entradas	n	R2-DUP		Hier die Eintrittskarte.
+D0385	1	a2:669	hineingehen	A2	ieiet iekšā	Go inside	entrar				v	R2-DUP		
+D0385		b1:718	eintreten	B1	ieiet	Enter	entrar				v	R2-DUP		
+D0385		b2:2191	reinkommen	B2	ienākt	To come in	entrar				v	R2-DUP		
+D0385		b2:2274	reingehen	B2	ieiet iekšā	To go in	entrar				v	R2-DUP		
+D0386	1	a2:886	liefern	A2	piegādāt	Deliver	entregar				v	R2-DUP		Etwa eine bestellte Ware liefern.
+D0386		b1:2946	übergeben	B1	nodot	To hand over	entregar				v	R2-DUP		
+D0386		b1:63	abliefern	B1	nodot	To hand over	entregar				v	R2-DUP		Am vorgesehenen Ort abliefern.
+D0387	1	a2:1542	vorstellen	A2	iepazīstināt	To introduce	presentar				v	R2-DUP		
+D0387		a2:225	bekannt machen	A2	iepazīstināt	To introduce	presentar				v	R2-DUP		Menschen miteinander bekannt machen.
+D0387		b1:3606	präsentieren	B1	prezentēt	To present	presentar				v	R2-DUP		
+D0387		b1:697	einreichen	B1	iesniegt	Submit	presentar				v	R2-SYN		Einen Antrag oder ein Dokument einreichen.
+D0387		b2:1833	unterbreiten	B2	iesniegt • piedāvāt	Submit • Present	presentar				v	R2-SYN		
+D0388	1	a2:1457	Trainer	A2	treneris	Coach	entrenador	el	m	los entrenadores	n	R2-DUP		
+D0388		b2:2439	Coach	B2	treneris	Coach	entrenador	el	m	los entrenadores	n	R2-DUP		
+D0389	1	a2:1050	packen	A2	sakravāt	Pack up	empaquetar				v			
+D0389		a2:389	einpacken	A2	iesaiņot	To pack	empaquetar				v	R2-SYN		
+D0389		b1:3092	verpacken	B1	iesaiņot	To pack	empaquetar				v			
+D0390	1	a2:1733	Team	A2	komanda	Team	equipo	el	m	los equipos	n	R2-DUP		
+D0390		b1:3321	Mannschaft	B1	komanda	Team	equipo	el	m	los equipos	n	R2-DUP		
+D0391	1	a2:1172	Rolltreppe	A2	eskalators	Escalator	escalera mecánica	la	f	las escaleras mecánicas	n	R2-DUP		
+D0391		a2:453	Fahrtreppe	A2	eskalators	Escalator	escalera mecánica	la	f	las escaleras mecánicas	n	R2-DUP		
+D0392	1	a2:965	Mühe	A2	pūles	Efforts	esfuerzo	el	m	los esfuerzos	n	R2-DUP		
+D0392		b1:153	Anstrengung	B1	piepūle	Effort	esfuerzo	el	m	los esfuerzos	n	R2-DUP		
+D0392		b1:192	Aufwand	B1	pūles	Effort	esfuerzo	el	m	los esfuerzos	n	R2-DUP		Hier der Zeit- oder Arbeitsaufwand als Anstrengung.
+D0393	1	a2:189	Bahnhof	A2	dzelzceļa stacija	Railway station	estación de tren	la	f	las estaciones de tren	n	R2-DUP		
+D0393		c1:59	Eisenbahnstation	C1	dzelzceļa stacija	Railway station	estación de tren	la	f	las estaciones de tren	n	R2-DUP		
+D0394	1	a2:1237	schmal	A2	šaurs	Narrow	estrecho				adj			
+D0394		b2:1300	Meerenge	B2	jūras šaurums	Strait	estrecho	el	m	los estrechos	n			Schmale Wasserverbindung zwischen zwei Meeresgebieten.
+D0395	1	a2:441	Europäer	A2	eiropietis	European	europeo	el	m	los europeos	n			
+D0395		a2:442	europäisch	A2	eiropeisks	European	europeo				adj			
+D0396	1	a2:1109	Prüfung	A2	eksāmens	Exam	examen	el	m	los exámenes	n	R2-DUP	FORM	Examen erhält im Plural exámenes einen Akzent.
+D0396		b1:844	Examen	B1	eksāmens	Exam	examen	el	m	los exámenes	n	R2-DUP	FORM	Examen erhält im Plural exámenes einen Akzent.
+D0397	1	a2:1725	super	A2	lielisks	Great	excelente				adj	R2-SYN		
+D0397		b1:2160	prima	B1	pirmšķirīgs	First class	excelente				adj	R2-DUP		
+D0397		b2:2007	vortrefflich	B2	teicams • lielisks	Excellent	excelente				adj	R2-DUP		
+D0397		b2:2014	vorzüglich	B2	teicams • lielisks	Excellent	excelente				adj	R2-DUP		
+D0397		b2:2787	exzellent	B2	izcils	Excellent	excelente				adj	R2-DUP		
+D0397		b2:303	brillant	B2	lielisks • teicams	Excellent	excelente				adj	R2-SYN		Von besonders hoher Qualität.
+D0398	1	a2:424	erklären	A2	paskaidrot • izskaidrot	Explain	explicar				v			
+D0398		b2:349	darlegen	B2	izklāstīt • izskaidrot	Outline • Explain	explicar				v	R2-SYN		
+D0399	1	a2:485	Feuerlöscher	A2	ugunsdzēšamais aparāts	Fire extinguisher	extintor de incendios	el	m	los extintores de incendios	n	R2-DUP		
+D0399		b1:1798	Löschapparat	B1	ugunsdzēšamais aparāts	Fire extinguisher	extintor de incendios	el	m	los extintores de incendios	n	R2-DUP		
+D0400	1	a2:1495	unbekannt	A2	nezināms	Unknown	desconocido				adj			
+D0400		a2:520	fremd	A2	svešs • nepazīstams	Foreign • Unfamiliar	desconocido				adj	R2-SYN		
+D0400		b1:948	Fremde	B1	svešinieks	A stranger	desconocido	el	m	los desconocidos	n	R2-SYN		
+D0401	1	a2:467	fehlen	A2	trūkt	Be missing • Lack	faltar				v	R2-DUP		
+D0401		b1:1830	mangeln	B1	trūkt	To lack	faltar				v	R2-DUP		
+D0402	1	a2:596	Glückwunsch	A2	apsveikums	Congratulation	felicitación	la	f	las felicitaciones	n	R2-DUP		
+D0402		b1:1139	Gratulation	B1	apsveikums	Congratulation	felicitación	la	f	las felicitaciones	n	R2-DUP		
+D0403	1	a2:602	gratulieren	A2	apsveikt	To congratulate	felicitar				v	R2-DUP		
+D0403		c1:213	beglückwünschen	C1	novēlēt laimes • apsveikt	To wish happiness • To congratulate	felicitar				v	R2-DUP		
+D0404	1	a2:1668	Festival	A2	festivāls	Festival	festival	el	m	los festivales	n	R2-DUP		
+D0404		b2:783	Festspiele	B2	festivāls	Festival	festival	el	m	los festivales	n	R2-DUP		
+D0405	1	a2:1503	unterschreiben	A2	parakstīt	To sign	firmar				v	R2-DUP		
+D0405		b1:3026	unterzeichnen	B1	parakstīt	To sign	firmar				v	R2-DUP		
+D0406	1	a2:156	ausbilden	A2	apmācīt	To train	formar				v	R2-DUP		
+D0406		b1:451	bilden	B1	veidot	To create	formar				v	R2-DUP		
+D0407	1	a2:1388	Stirn	A2	piere	Forehead	frente	la	f	las frentes	n		GENDER	La frente ist die Stirn. El frente bezeichnet etwa die militärische Front.
+D0407		b1:956	Front	B1	fronte	The front	frente	el	m	los frentes	n		GENDER	El frente ist etwa die militärische Front. La frente bezeichnet die Stirn.
+D0408	1	a2:751	kalt	A2	auksts	Cold	frío				adj			
+D0408		a2:752	Kälte	A2	aukstums	The cold	frío	el	m	los fríos	n			
+D0409	1	a2:1609	Zukunft	A2	nākotne	The future	futuro	el	m	los futuros	n			
+D0409		b1:1667	künftig	B1	nākamais	Henceforth	futuro				adj			
+D0409		b1:3773	zukünftig	B1	nākotnes	Future	futuro				adj			
+D0410	1	a2:1313	Sieger	A2	uzvarētājs	The winner	ganador	el	m	los ganadores	n	R2-DUP		
+D0410		b2:2437	Gewinner	B2	uzvarētājs	Winner	ganador	el	m	los ganadores	n	R2-DUP		
+D0411	1	a2:1512	verdienen	A2	pelnīt	To earn	ganar				v	R2-DUP		Hier Geld verdienen.
+D0411		a2:591	gewinnen	A2	uzvarēt	To win	ganar				v	R2-DUP		Hier einen Wettbewerb gewinnen.
+D0412	1	a2:33	allgemein	A2	vispārīgs	General	general				adj			
+D0412		b2:2169	General	B2	ģenerālis	General	general	el	m	los generales	n			
+D0413	1	a2:353	drehen	A2	griezt	Turn • Rotate	girar				v	R2-DUP		
+D0413		b1:3359	abbiegen	B1	nogriezties	To turn	girar				v	R2-DUP		An einer Abzweigung die Richtung ändern.
+D0414	1	a2:1225	schlagen	A2	sist	Hit	golpear				v	R2-DUP		
+D0414		b1:1207	hauen	B1	sist	Hit	golpear				v	R2-DUP		
+D0415	1	a2:1473	Tropfen	A2	piliens	A drop	gota	la	f	las gotas	n	R2-DUP		
+D0415		b1:2924	Tropfen	B1	piliens	A drop	gota	la	f	las gotas	n	R2-DUP		
+D0416	1	a2:150	aufzeichnen	A2	ierakstīt	Record	grabar				v	R2-DUP		
+D0416		b2:210	bespielen	B2	ierakstīt (kasetē, diskā)	Record music on cassette or diskette	grabar				v	R2-DUP		Hier auf einem Datenträger aufzeichnen.
+D0417	1	a2:780	Kaufhaus	A2	universālveikals	Department store	grandes almacenes	los	m	los grandes almacenes	n	R2-DUP		
+D0417		b1:3187	Warenhaus	B1	universālveikals	Department store	grandes almacenes	los	m	los grandes almacenes	n	R2-DUP		
+D0418	1	a2:463	Farm	A2	ferma	Farm	granja	la	f	las granjas	n	R2-DUP		
+D0418		b1:3410	Bauernhof	B1	lauku sēta	Farm	granja	la	f	las granjas	n	R2-DUP		
+D0419	1	a2:834	Korn	A2	grauds	Grain	grano	el	m	los granos	n	R2-DUP		
+D0419		b1:2107	Pickel	B1	pūtīte	A pimple	grano	el	m	los granos	n	R2-DUP		Hier ein Pickel auf der Haut.
+D0420	1	a2:601	gratis	A2	bez maksas • par velti	Free of charge • For nothing	gratis				adv	R2-DUP		
+D0420		a2:837	kostenlos	A2	par velti	For nothing	gratis				adv	R2-DUP		
+D0421	1	a2:323	Dank	A2	pateicība	Gratitude	gratitud	la	f	las gratitudes	n	R2-DUP		
+D0421		b1:559	Dank	B1	pateicība	Gratitude	gratitud	la	f	las gratitudes	n	R2-DUP		
+D0422	1	a2:737	Johannisbeere	A2	jāņoga	Currant	grosella	la	f	las grosellas	n	R2-DUP		
+D0422		b1:271	Johannisbeere	B1	jāņoga	Currant	grosella	la	f	las grosellas	n	R2-DUP		
+D0423	1	a2:50	anklicken	A2	noklikšķināt	To click	hacer clic				v	R2-DUP		Beim Anklicken mit en + Ziel des Klicks.
+D0423		a2:815	klicken	A2	klikšķēt	To click	hacer clic				v	R2-DUP		
+D0424	1	a2:1346	Speiseeis	A2	saldējums	Ice cream	helado	el	m	los helados	n			
+D0424		b1:730	eisig	B1	ledains	Icy	helado				adj	R2-DUP		
+D0424		b2:2616	eiskalt	B2	ledusauksts	Ice-cold	helado				adj	R2-DUP		
+D0425	1	a2:446	Faden	A2	pavediens	Thread	hilo	el	m	los hilos	n	R2-DUP		
+D0425		b2:2104	Zwirn	B2	diegs	Thread	hilo	el	m	los hilos	n	R2-DUP		
+D0426	1	a2:294	Brotlaib	A2	maizes klaips	A loaf of bread	hogaza	la	f	las hogazas	n	R2-DUP		
+D0426		b1:1712	Laib	B1	klaips	A loaf of bread	hogaza	la	f	las hogazas	n	R2-DUP		
+D0427	1	a2:975	nach außen	A2	uz āru	To the outside	hacia fuera				adv			
+D0427		b1:1256	hervor	B1	ārā	Out	hacia fuera				adv	R3-EXPR		
+D0428	1	a2:1019	notieren	A2	pierakstīt	To write down	anotar				v			
+D0428		b1:141	anschreiben	B1	pierakstīt	To write to	anotar				v	R2-SYN		
+D0429	1	a2:1043	ordentlich	A2	kārtīgs	Neat	ordenado				adj			
+D0429		b2:31	angeordnet	B2	noteikts • pavēlēts	Determined • Ordered	ordenado				adj	R2-SYN		
+D0430	1	a2:1065	Pension	A2	viesu nams • pansija	Guest house • Boarding house	pensión	la	f	las pensiones	n			
+D0430		a2:1153	Rente	A2	pensija	Pension	pensión	la	f	las pensiones	n			
+D0431	1	a2:1099	Portion	A2	porcija	Portion	porción	la	f	las porciones	n			
+D0431		b1:155	Anteil	B1	daļa	Part	porción	la	f	las porciones	n	R2-SYN		:Abgegrenzter Teil eines Ganzen.
+D0432	1	a2:1107	Prozent	A2	procents	Per cent	porcentaje	el	m	los porcentajes	n			Anteil in Prozent. In Zahlenangaben wie cinco por ciento steht por ciento.
+D0432		b1:2176	Prozentsatz	B1	procentuālā daļa • procentu likme	Percentage / percentage rate	porcentaje	el	m	los porcentajes	n			
+D0433	1	a2:1192	Satz	A2	teikums	A sentence	oración	la	f	las oraciones	n			
+D0433		b1:993	Gebet	B1	lūgšana	Prayer	oración	la	f	las oraciones	n			
+D0434	1	a2:1207	schätzen	A2	novērtēt	To evaluate	valorar				v			
+D0434		b1:3239	werten	B1	vērtēt	To evaluate	valorar				v	R2-SYN		
+D0435	1	a2:1265	schwierig	A2	grūts	Difficult	difícil				adj			
+D0435		b2:1183	knifflig	B2	sarežģīts	Complicated	difícil				adj	R2-SYN		Hier schwierig zu lösen, etwa ein Rätsel.
+D0436	1	a2:1274	selbst	A2	pats	Himself	mismo				pron			Betont die Person selbst, etwa ella misma.
+D0436		b1:3634	selber	B1	pats	Oneself	mismo				pron	R2-DUP		
+D0437	1	a2:1288	sich beeilen	A2	pasteigties	Hurry up	darse prisa				v			
+D0437		b1:3335	sich beeilen	B1	steigties	Hurry up	darse prisa				v	R3-EXPR		
+D0438	1	a2:1430	teilen	A2	dalīt	Share	dividir				v			
+D0438		b1:2662	spalten	B1	sašķelt	To split	dividir				v			
+D0438		b2:2721	aufteilen	B2	sadalīt	To divide up	dividir				v	R2-SYN		
+D0439	1	a2:1474	Tuch	A2	lakats	A scarf	pañuelo	el	m	los pañuelos	n			
+D0439		b1:3670	Taschentuch	B1	kabatlakats	Handkerchief	pañuelo	el	m	los pañuelos	n			
+D0440	1	a2:1500	Unterricht	A2	nodarbība	Lesson	clase	la	f	las clases	n			
+D0440		b1:3154	Vorlesung	B1	lekcija	Lecture	clase	la	f	las clases	n			
+D0441	1	a2:1546	wach	A2	nomodā	Awake	despierto				adj			
+D0441		b1:1929	munter	B1	mundrs	Cheerful	despierto				adj	R2-SYN		Wach und munter.
+D0442	1	a2:1641	Arbeitstag	A2	darbdiena	Working day	día laborable	el	m	los días laborables	n			
+D0442		b1:3238	Werktag	B1	darbdiena	Working day	día laborable	el	m	los días laborables	n	R3-EXPR	GENDER	Substantiv auf -a mit maskulinem Genus.
+D0443	1	a2:1746	witzig	A2	asprātīgs	Witty	ingenioso				adj			
+D0443		b2:1583	schlagfertig	B2	atjautīgs • asprātīgs	Resourceful • Witty	ingenioso				adj			
+D0444	1	a2:183	Backofen	A2	cepeškrāsns	Oven	horno	el	m	los hornos	n	R2-DUP		
+D0444		b1:491	Bratröhre	B1	cepeškrāsns	Oven	horno	el	m	los hornos	n	R2-DUP		
+D0445	1	a2:1349	Spiegelei	A2	vēršacs	Fried egg	huevo frito	el	m	los huevos fritos	n	R3-EXPR		
+D0445		b1:2606	Setzei	B1	vēršacs	Fried egg	huevo frito	el	m	los huevos fritos	n	R3-EXPR		
+D0446	1	a2:864	Laune	A2	garastāvoklis	Mood	estado de ánimo	el	m	los estados de ánimo	n	R3-EXPR		
+D0446		b1:2762	Stimmung	B1	noskaņojums	Mood	estado de ánimo	el	m	los estados de ánimo	n	R3-EXPR		
+D0447	1	a2:980	nachmachen	A2	atdarināt	Imitate	copiar				v	R2-SYN		
+D0447		b1:3538	kopieren	B1	kopēt	To copy	copiar				v	R2-DUP		
+D0447		b1:75	abschreiben	B1	norakstīt	To write off	copiar				v	R2-DUP		Hier von einer Vorlage abschreiben.
+D0448	1	a2:1139	Regenmantel	A2	lietusmētelis	Raincoat	impermeable	el	m	los impermeables	n			
+D0448		b1:3197	wasserdicht	B1	ūdensnecaurlaidīgs	Waterproof	impermeable				adj			
+D0449	1	a2:108	aufdrängen	A2	uzspiest	To impose	imponer				v	R2-DUP		
+D0449		b1:194	aufzwingen	B1	uzspiest	To impose	imponer				v	R2-DUP		
+D0450	1	a2:704	informieren	A2	informēt	Inform	informar				v	R2-DUP		
+D0450		b1:363	berichten	B1	ziņot	To report	informar				v	R2-DUP		Über einen Sachverhalt Bericht erstatten.
+D0451	1	a2:711	intelligent	A2	inteliģents	Intelligent	inteligente				adj	R2-DUP		
+D0451		b1:1084	gescheit	B1	gudrs	Clever	inteligente				adj	R2-DUP		
+D0452	1	a2:387	einladen	A2	uzaicināt	To invite	invitar				v	R2-DUP		
+D0452		b2:2829	spendieren	B2	izmaksāt	To treat	invitar				v	R2-DUP		Bezahlt jemandem etwa ein Getränk.
+D0453	1	a2:369	eben	A2	tikko	Just now	hace un momento				adv	R3-EXPR		
+D0453		b1:3731	vorhin	B1	nupat	Just now	hace un momento				adv	R3-EXPR		
+D0454	1	a2:297	Buchladen	A2	grāmatu veikals	Bookshop	librería	la	f	las librerías	n	R2-DUP	FALSE	Librería ist ein Buchladen. Eine Bibliothek heißt biblioteca.
+D0454		b1:517	Buchhandlung	B1	grāmatu veikals	Bookshop	librería	la	f	las librerías	n	R2-DUP	FALSE	Librería ist ein Buchladen. Eine Bibliothek heißt biblioteca.
+D0455	1	a2:163	Ausverkauf	A2	izpārdošana	Sale	liquidación	la	f	las liquidaciones	n	R2-DUP		
+D0455		b1:68	Abrechnung	B1	norēķins	Settlement	liquidación	la	f	las liquidaciones	n	R2-DUP		:Hier die Abrechnung eines Betrags.
+D0456	1	a2:1456	tragen	A2	nest	Carry	llevar				v	R2-DUP		
+D0456		b1:277	befördern	B1	pārvadāt	To carry	llevar				v	R2-SYN		
+D0456		b2:2743	hinbringen	B2	aiznest	To take there	llevar				v	R2-DUP		Etwas an einen anderen Ort bringen.
+D0456		b2:568	einliefern	B2	ievest • atvest	Bring in • Bring	llevar				v	R2-SYN		
+D0457	1	a2:1521	verrückt	A2	traks	Crazy	loco				adj	R2-DUP		
+D0457		b1:3735	wahnsinnig	B1	traks	Crazy	loco				adj	R2-DUP		
+D0458	1	a2:1689	Luxemburger	A2	luksemburgietis	Luxembourger	luxemburgués	el	m	los luxemburgueses	n			
+D0458		a2:1690	luxemburgisch	A2	luksemburgiešu	Luxembourgish	luxemburgués				adj			
+D0459	1	a2:301	Buntstift	A2	krāsainais zīmulis	coloured pencil	lápiz de color	el	m	los lápices de color	n	R3-EXPR	FORM	Im Plural wird z zu c.
+D0459		a2:462	Farbstift	A2	krāsu zīmulis	coloured pencil	lápiz de color	el	m	los lápices de color	n	R3-EXPR	FORM	Im Plural wird z zu c.
+D0460	1	a2:497	Fleck	A2	traips • plankums	Stain • Spot	mancha	la	f	las manchas	n	R2-DUP		
+D0460		b1:1525	Klecks	B1	traips	Stain	mancha	la	f	las manchas	n	R2-DUP		
+D0460		b2:2671	Flecken	B2	traips	Stain	mancha	la	f	las manchas	n	R2-DUP		
+D0461	1	a2:907	Make-up	A2	grims	Make-up	maquillaje	el	m	los maquillajes	n	R2-DUP		
+D0461		b1:2484	Schminke	B1	grims	Make-up	maquillaje	el	m	los maquillajes	n	R2-DUP		
+D0462	1	a2:1314	Signal	A2	signāls	Signal	señal	la	f	las señales	n			
+D0462		b1:1825	Mal	B1	zīme	Mark • Scar	señal	la	f	las señales	n	R2-SYN		Eine sichtbare Kennzeichnung.
+D0463	1	a2:919	Mathematik	A2	matemātika	Mathematics	matemáticas	las	f	las matemáticas	n	R2-DUP		
+D0463		b1:3557	Mathe	B1	matemātika	Maths	matemáticas	las	f	las matemáticas	n	R2-DUP		
+D0464	1	a2:918	Material	A2	materiāls	Material	material	el	m	los materiales	n	R2-DUP		
+D0464		b2:2054	Werkstoff	B2	materiāls	Material	material	el	m	los materiales	n	R2-DUP		Hier ein Stoff zur Fertigung von Produkten.
+D0465	1	a2:375	Ehe	A2	laulība	Marriage	matrimonio	el	m	los matrimonios	n	R2-DUP		
+D0465		b1:644	Ehe	B1	laulība	Marriage	matrimonio	el	m	los matrimonios	n	R2-DUP		
+D0465		b2:2548	Heirat	B2	laulības	Marriage	matrimonio	el	m	los matrimonios	n	R2-DUP		Hier der Vorgang des Heiratens.
+D0466	1	a2:1025	Nummernschild	A2	automašīnas numura zīme	Car number plate	matrícula	la	f	las matrículas	n	R2-DUP		
+D0466		b1:3525	Kennzeichen	B1	numura zīme	Number plate	matrícula	la	f	las matrículas	n	R2-DUP		
+D0466		c1:38	Autokennzeichen	C1	burti un cipari uz automašīnas numura zīmes	Vehicle registration plate	matrícula	la	f	las matrículas	n			
+D0467	1	a2:1691	Mechaniker	A2	mehāniķis	Mechanic	mecánico	el	m	los mecánicos	n			
+D0467		b1:1856	mechanisch	B1	mehānisks	Mechanical	mecánico				adj			
+D0468	1	a2:923	Medikament	A2	medikaments	Medication	medicamento	el	m	los medicamentos	n	R2-DUP		
+D0468		b1:171	Arznei	B1	zāles	Medicine	medicamento	el	m	los medicamentos	n	R2-DUP		
+D0469	1	a2:924	Medizin	A2	medicīna	Medicine	medicina	la	f	las medicinas	n	R2-DUP		
+D0469		b2:1080	Heilkunde	B2	ārstniecība • medicīna	Medicine • Medical science	medicina	la	f	las medicinas	n	R2-DUP		
+D0470	1	a2:936	messen	A2	mērīt	To measure	medir				v	R2-DUP		
+D0470		b2:1922	vermessen	B2	uzmērīt	To measure	medir				v	R2-DUP		Etwa Maße von Gelände oder einem Grundstück bestimmen.
+D0471	1	a2:179	Backe	A2	vaigs	Cheek	mejilla	la	f	las mejillas	n	R2-DUP		
+D0471		b1:3185	Wange	B1	vaigs	Cheek	mejilla	la	f	las mejillas	n	R2-DUP		
+D0472	1	a2:955	Modell	A2	modelis	Model	modelo	el	m	los modelos	n			
+D0472		b1:1893	Model	B1	fotomodelis	Photo model	modelo	el/la	mf	los/las modelos	n			Hier eine Person, die Modell steht.
+D0473	1	a2:1394	stören	A2	traucēt	Disturb	molestar				v	R2-DUP		
+D0473		b1:1975	nerven	B1	kaitināt	To annoy	molestar				v	R2-DUP		
+D0474	1	a2:840	Kraftrad	A2	motocikls	Motorcycle	motocicleta	la	f	las motocicletas	n	R2-DUP		
+D0474		a2:963	Motorrad	A2	motocikls	Motorcycle	motocicleta	la	f	las motocicletas	n	R2-DUP		
+D0475	1	a2:1493	umziehen	A2	pārvākties	To move	mudarse				v			
+D0475		b2:1776	übersiedeln	B2	pārcelties uz dzīvi citur • mainīt dzīvesvietu	Move to another place • Change residence	mudarse				v			
+D0476	1	a2:997	Nationalität	A2	tautība • nacionalitāte	Nationality	nacionalidad	la	f	las nacionalidades	n	R2-DUP		
+D0476		c2:196	Staatsangehörigkeit	C2	pavalstniecība	Nationality	nacionalidad	la	f	las nacionalidades	n	R2-DUP		Hier die rechtliche Staatszugehörigkeit.
+D0477	1	a2:1020	nötig	A2	nepieciešams	Necessary	necesario				adj	R2-DUP		
+D0477		b1:1997	notwendig	B1	nepieciešams	Necessary	necesario				adj	R2-DUP		
+D0477		c1:63	erforderlich	C1	nepieciešams	Necessary	necesario				adj	R2-DUP		
+D0478	1	a2:1018	Note	A2	atzīme	Grade	nota	la	f	las notas	n	R2-DUP		
+D0478		a2:1021	Notiz	A2	piezīme	Note	nota	la	f	las notas	n	R2-DUP		
+D0478		a2:1759	Zettel	A2	zīmīte	Note	nota	la	f	las notas	n	R2-DUP		Hier eine kurze schriftliche Mitteilung.
+D0479	1	a2:285	brav	A2	paklausīgs	Obedient	obediente				adj	R2-DUP		
+D0479		a2:89	artig	A2	paklausīgs	Obedient	obediente				adj	R2-DUP		
+D0479		b1:1034	gehorsam	B1	paklausīgs	Obedient	obediente				adj	R2-DUP		
+D0480	1	a2:1598	Ziel	A2	mērķis	Purpose	objetivo	el	m	los objetivos	n			
+D0480		b1:2370	sachlich	B1	lietišķs	Practical	objetivo				adj			Sachbezogen und ohne persönliche Wertung.
+D0481	1	a2:1652	Baustelle	A2	būvlaukums	Construction site	obra	la	f	las obras	n	R2-DUP		Hier der Ort laufender Bauarbeiten.
+D0481		b1:3237	Werk	B1	darbs	Work	obra	la	f	las obras	n	R2-DUP		Hier ein geschaffenes Werk.
+D0482	1	a2:508	folgen	A2	sekot	To follow	seguir				v			
+D0482		b1:276	befolgen	B1	ievērot	To observe	seguir				v	R2-SYN		Einer Anweisung oder einem Rat folgen.
+D0482		b2:2213	weitermachen	B2	turpināt	To carry on	seguir				v	R2-SYN		Mit einer begonnenen Tätigkeit weitermachen.
+D0483	1	a2:1045	Ordnung	A2	kārtība	Order	orden	el	m	los órdenes	n		GENDER	El orden ist die Ordnung. La orden ist der Befehl.
+D0483		b1:1570	Kommando	B1	pavēle	Command	orden	la	f	las órdenes	n	R2-DUP	GENDER	La orden ist der Befehl. El orden ist die Ordnung.
+D0483		b1:272	Befehl	B1	pavēle	Command	orden	la	f	las órdenes	n	R2-DUP		
+D0484	1	a2:796	Kinderheim	A2	bērnunams	Orphanage	hogar infantil	el	m	los hogares infantiles	n	R3-EXPR		
+D0484		b1:1230	Kinderheim	B1	bērnunams	Orphanage	hogar infantil	el	m	los hogares infantiles	n	R3-EXPR		
+D0485	1	a2:363	dunkel	A2	tumšs • neskaidrs	Dark • Unclear	oscuro				adj	R2-DUP		Sowohl lichtarm als auch schwer verständlich.
+D0485		b1:899	finster	B1	tumšs	Dark	oscuro				adj	R2-DUP		
+D0486	1	a2:1063	Patient	A2	pacients	The patient	paciente	el/la	mf	los/las pacientes	n			
+D0486		b1:1011	geduldig	B1	pacietīgs	Patient	paciente				adj			
+D0487	1	a2:1052	Paket	A2	paka	Package	paquete	el	m	los paquetes	n	R2-DUP		
+D0487		b1:2049	Pack	B1	paka	Pack • Bundle	paquete	el	m	los paquetes	n	R2-DUP		
+D0488	1	a2:947	mitmachen	A2	piedalīties	To participate	participar				v	R2-DUP		
+D0488		b1:2869	teilnehmen	B1	piedalīties	To participate	participar				v	R2-DUP		
+D0488		b1:401	sich beteiligen	B1	piedalīties	To participate	participar				v	R2-DUP		
+D0489	1	a2:1060	Passagier	A2	pasažieris	Passenger	pasajero	el	m	los pasajeros	n	R2-DUP		
+D0489		a2:450	Fahrgast	A2	pasažieris	Passenger	pasajero	el	m	los pasajeros	n	R2-DUP		
+D0490	1	a2:1061	passieren	A2	notikt	Happen	pasar				v	R2-SYN		
+D0490		a2:1511	verbringen	A2	pavadīt	Spend (time)	pasar				v			Zeit an einem Ort oder mit einer Tätigkeit verbringen.
+D0491	1	a2:1344	Spaziergang	A2	pastaiga	A walk	paseo	el	m	los paseos	n	R2-DUP		
+D0491		b1:2170	Promenade	B1	promenāde	Promenade	paseo	el	m	los paseos	n	R2-DUP		Hier ein zum Flanieren angelegter Weg.
+D0492	1	a2:1251	Schritt	A2	solis	Step	paso	el	m	los pasos	n	R2-DUP		
+D0492		b2:474	Durchfahrt	B2	caurbraukšana • caurbrauktuve	Passage • Thoroughfare	paso	el	m	los pasos	n	R2-DUP		Hier die Durchfahrt oder ein Durchgang für Fahrzeuge.
+D0493	1	a2:525	Frieden	A2	miers	Peace	paz	la	f	las paces	n	R2-DUP		
+D0493		b1:3483	Friede	B1	miers	Peace	paz	la	f	las paces	n	R2-DUP		
+D0494	1	a2:296	Brust	A2	krūts • krūtis	Breast • Chest	pecho	el	m	los pechos	n	R2-DUP		
+D0494		b1:532	Busen	B1	krūtis	Chest	pecho	el	m	los pechos	n	R2-DUP		
+D0495	1	a2:529	frisieren	A2	frizēt	To do hair	peinar				v	R2-DUP		
+D0495		a2:755	kämmen	A2	ķemmēt	To comb	peinar				v	R2-DUP		Die Haare mit einem Kamm ordnen.
+D0496	1	a2:425	erlauben	A2	atļaut • ļaut	Allow	permitir				v	R2-DUP		
+D0496		b1:1094	gestatten	B1	atļaut	Allow	permitir				v	R2-DUP		
+D0497	1	a2:1067	Personal	A2	personāls	Staff	personal	el	m	los personales	n			
+D0497		a2:1070	persönlich	A2	personisks	Personal	personal				adj			
+D0497		c1:219	Belegschaft	C1	kolektīvs • personāls	Workforce • Staff	personal	el	m		n	R2-SYN		
+D0498	1	a2:642	Haut	A2	āda	Skin	piel	la	f	las pieles	n	R2-DUP		
+D0498		b1:2074	Pelz	B1	kažokāda • kažoks	Fur coat	piel	la	f	las pieles	n	R2-DUP		Hier Tierfell, auch verarbeitet.
+D0499	1	a2:495	flach	A2	plakans • sekls	Flat • Shallow	plano				adj	R2-DUP		Eben in der Form. Die Bedeutung seicht bleibt offen.
+D0499		b1:2121	platt	B1	plakans	Flat	plano				adj	R2-DUP		
+D0499		b2:1039	Grundriss	B2	plāns	Plan	plano	el	m	los planos	n			
+D0500	1	a2:417	Erdgeschoss	A2	pirmais stāvs	Ground floor	planta baja	la	f	las plantas bajas	n	R3-EXPR		:Das Erdgeschoss heißt planta baja, nicht primer piso.
+D0500		b1:2063	Parterre	B1	pirmais stāvs	Ground floor	planta baja	la	f	las plantas bajas	n	R3-EXPR		:Das Erdgeschoss heißt planta baja, nicht primer piso.
+D0501	1	a2:1076	pflanzen	A2	stādīt	To plant	plantar				v	R2-DUP		
+D0501		b1:127	anpflanzen	B1	stādīt	To plant	plantar				v	R2-DUP		
+D0502	1	a2:1366	Staub	A2	putekļi	Dust	polvo	el	m	los polvos	n	R2-DUP		
+D0502		b1:2182	Pulver	B1	pulveris	Powder	polvo	el	m	los polvos	n	R2-DUP		Hier pulverförmiger Stoff.
+D0503	1	a2:1095	Politiker	A2	politiķis	A politician	político	el	m	los políticos	n			
+D0503		a2:1096	politisch	A2	politisks	Political	político				adj			
+D0504	1	a2:899	losfahren	A2	sākt braukt	Start driving	ponerse en marcha				v	R3-EXPR		
+D0504		b1:118	anlaufen	B1	iedarbināties	Start up	ponerse en marcha				v	R3-EXPR		
+D0505	1	a2:334	denn	A2	jo	Because	porque				conj	R2-DUP	ACCENT	Porque leitet eine Begründung ein. Por qué steht in Fragen.
+D0505		b1:3328	weil	B1	jo • tāpēc ka	Because	porque				conj	R2-DUP	ACCENT	Porque leitet eine Begründung ein. Por qué steht in Fragen.
+D0506	1	a2:1452	Torwart	A2	vārtsargs	Goalkeeper	portero	el	m	los porteros	n	R2-DUP		Hier im Sport.
+D0506		b1:2103	Pförtner	B1	vārtu sargs	The gatekeeper	portero	el	m	los porteros	n	R2-DUP		Hier am Eingang eines Gebäudes.
+D0507	1	a2:140	aufschieben	A2	atlikt	Put off	posponer				v	R2-DUP		
+D0507		b1:3100	verschieben	B1	pārcelt	To move	posponer				v	R2-DUP		Einen Termin auf später verlegen.
+D0508	1	a2:983	Nachspeise	A2	deserts	Dessert	postre	el	m	los postres	n	R2-DUP		
+D0508		b1:3445	Dessert	B1	deserts	Dessert	postre	el	m	los postres	n	R2-DUP		
+D0508		b2:2709	Nachtisch	B2	deserts	Dessert	postre	el	m	los postres	n	R2-DUP		
+D0509	1	a2:315	dabei	A2	klāt • turklāt	Present	presente				adj	R2-DUP		Die additive Bedeutung außerdem bleibt offen.
+D0509		a2:71	anwesend	A2	klātesošs	Present	presente				adj	R2-DUP		
+D0509		b1:1024	Gegenwart	B1	tagadne	The present	presente	el	m	los presentes	n			
+D0510	1	a2:1638	Ahnung	A2	nojauta	Hunch	presentimiento	el	m	los presentimientos	n	R2-DUP		
+D0510		b2:1983	Vorahnung	B2	priekšnojauta	Foreboding	presentimiento	el	m	los presentimientos	n	R2-DUP		
+D0511	1	a2:1553	wahrscheinlich	A2	droši vien	Probably	probablemente				adv	R2-DUP		
+D0511		b1:3090	vermutlich	B1	laikam	Probably	probablemente				adv	R2-DUP		
+D0512	1	a2:1704	Produkt	A2	produkts	Product	producto	el	m	los productos	n	R2-DUP		
+D0512		b1:836	Erzeugnis	B1	produkts	Product	producto	el	m	los productos	n	R2-DUP		Hier ein hergestelltes Erzeugnis.
+D0513	1	a2:1524	Versprechen	A2	solījums	A promise	promesa	la	f	las promesas	n	R2-DUP		
+D0513		b1:3108	Versprechen	B1	solījums	A promise	promesa	la	f	las promesas	n	R2-DUP		
+D0514	1	a2:1577	Werbung	A2	reklāma	Advertisement	publicidad	la	f	las publicidades	n	R2-DUP		
+D0514		b1:3619	Reklame	B1	reklāma	Advertising	publicidad	la	f	las publicidades	n	R2-DUP		
+D0515	1	a2:260	blass	A2	bāls	Pale	pálido				adj	R2-DUP		
+D0515		b1:459	bleich	B1	bāls	Pale	pálido				adj	R2-DUP		
+D0516	1	a2:1110	Publikum	A2	publika	Audience	público	el	m	los públicos	n			
+D0516		b1:2016	öffentlich	B1	publisks	Public	público				adj			
+D0517	1	a2:800	Kiosk	A2	kiosks	Kiosk	quiosco	el	m	los quioscos	n	R2-DUP		
+D0517		b1:522	Bude	B1	kiosks	Kiosk	quiosco	el	m	los quioscos	n	R2-DUP		
+D0518	1	a2:1180	Rundfunk	A2	radio	Radio	radio	la	f	las radios	n	R2-DUP	GENDER	Radio ist als Rundfunk feminin.
+D0518		a2:1707	Radio	A2	radio	Radio	radio	la	f	las radios	n	R2-DUP	GENDER	In Spanien heißt auch das Empfangsgerät gewöhnlich la radio.
+D0519	1	a2:94	Ast	A2	zars	A branch	rama	la	f	las ramas	n	R2-DUP		
+D0519		b1:3306	Zweig	B1	zars	A branch	rama	la	f	las ramas	n	R2-DUP		
+D0520	1	a2:1398	Strauß	A2	puķu pušķis	A bouquet of flowers	ramo de flores	el	m	los ramos de flores	n	R3-EXPR		
+D0520		a2:267	Blumenstrauß	A2	puķu pušķis	A bouquet of flowers	ramo de flores	el	m	los ramos de flores	n	R3-EXPR		
+D0521	1	a2:606	Grund	A2	iemesls	The reason	motivo	el	m	los motivos	n	R2-SYN		
+D0521		b2:2322	Motiv	B2	motīvs	Motive	motivo	el	m	los motivos	n			
+D0522	1	a2:1161	Rezeption	A2	reģistratūra • recepcija	Reception	recepción	la	f	las recepciones	n	R2-DUP		
+D0522		b1:739	Empfang	B1	saņemšana • pieņemšana • reģistratūra	Receiving	recepción	la	f	las recepciones	n	R2-DUP		:Empfang von Gästen oder Sachen und der Empfangsbereich.
+D0523	1	a2:420	erinnern	A2	atgādināt	To remind	recordar				v	R2-DUP		
+D0523		b2:1279	mahnen	B2	atgādināt	To remind	recordar				v	R2-DUP		Jemanden an eine Verpflichtung erinnern.
+D0524	1	a2:1005	Netz	A2	tīkls	Network	red	la	f	las redes	n	R2-DUP		
+D0524		b1:3583	Netzwerk	B1	tīkls	Network	red	la	f	las redes	n	R2-DUP		
+D0525	1	a2:1215	schenken	A2	dāvināt	To give	regalar				v	R2-DUP		
+D0525		b1:3099	verschenken	B1	uzdāvināt	To present	regalar				v	R2-DUP		
+D0526	1	a2:1615	zurückkommen	A2	atgriezties	To return	volver				v	R2-SYN		
+D0526		b2:2269	wiederkommen	B2	atnākt atpakaļ	To come back	volver				v			
+D0527	1	a2:1156	reparieren	A2	labot	Repair • Mend	reparar				v	R2-DUP		
+D0527		a2:155	ausbessern	A2	izlabot • salabot	To mend • To repair	reparar				v	R2-DUP		Hier einen begrenzten Schaden ausbessern.
+D0527		b1:1167	gutmachen	B1	izlabot	Make amends	reparar				v	R2-SYN		Einen Schaden oder ein Unrecht wiedergutmachen.
+D0528	1	a2:1157	reservieren	A2	rezervēt	To book	reservar				v	R2-DUP		
+D0528		a2:1657	buchen	A2	rezervēt	To book	reservar				v	R2-DUP		
+D0529	1	a2:422	Erkältung	A2	saaukstēšanās	A cold	resfriado	el	m	los resfriados	n			
+D0529		b1:3463	erkältet	B1	saaukstējies	Have a cold	resfriado				adj			
+D0530	1	a2:1292	sich erkälten	A2	saaukstēties	Catch a cold	resfriarse				v	R2-DUP		
+D0530		b1:3342	sich erkälten	B1	saaukstēties	Catch a cold	resfriarse				v	R2-DUP		
+D0531	1	a2:1159	Restaurant	A2	restorāns	Restaurant	restaurante	el	m	los restaurantes	n	R2-DUP		
+D0531		b1:991	Gaststätte	B1	restorāns	Restaurant	restaurante	el	m	los restaurantes	n	R2-DUP		
+D0532	1	a2:1756	Zeitschrift	A2	žurnāls	Magazine	revista	la	f	las revistas	n	R2-DUP		
+D0532		a2:905	Magazin	A2	žurnāls	Magazine	revista	la	f	las revistas	n	R2-DUP		
+D0533	1	a2:1375	stehlen	A2	zagt	To steal	robar				v	R2-DUP		
+D0533		b2:2181	klauen	B2	zagt	To steal	robar				v	R2-DUP		
+D0534	1	a2:863	Lärm	A2	troksnis	Noise	ruido	el	m	los ruidos	n	R2-DUP		
+D0534		b1:1070	Geräusch	B1	troksnis	Noise	ruido	el	m	los ruidos	n	R2-DUP		
+D0535	1	a2:1645	ausgehen	A2	iziet (izklaidēties)	To go out	salir				v	R2-DUP		Zum Vergnügen ausgehen.
+D0535		b1:1248	herauskommen	B1	iznākt	Come out	salir				v	R2-DUP		
+D0535		b1:1267	hinausgehen	B1	iziet	Go out	salir				v	R2-DUP		
+D0535		b2:2193	rauskommen	B2	iznākt ārā	To come out	salir				v	R2-DUP		
+D0535		b2:2324	rausgehen	B2	iziet ārā	To go out	salir				v	R2-DUP		
+D0536	1	a2:1337	Soße	A2	mērce	Sauce	salsa	la	f	las salsas	n	R2-DUP		
+D0536		b1:3628	Sauce	B1	mērce	Sauce	salsa	la	f	las salsas	n	R2-DUP		
+D0537	1	a2:1747	Wohnzimmer	A2	dzīvojamā istaba	Living room	salón	el	m	los salones	n	R2-DUP		
+D0537		b1:2377	Salon	B1	salons	Salon	salón	el	m	los salones	n	R2-DUP		:Hier ein Salon oder größerer Empfangsraum.
+D0538	1	a2:571	Geheimnis	A2	noslēpums	Secret	secreto	el	m	los secretos	n			
+D0538		b1:1029	geheim	B1	slepens	Secret	secreto				adj			
+D0539	1	a2:244	bestimmt	A2	noteikti	Definitely	sin duda				adv	R3-EXPR		
+D0539		b2:2237	definitiv	B2	noteikti	Definitely	sin duda				adv	R3-EXPR		
+D0540	1	a2:1379	Stempel	A2	zīmogs	Stamp	sello	el	m	los sellos	n	R2-DUP		Hier der Stempel oder sein Abdruck.
+D0540		a2:291	Briefmarke	A2	pastmarka	Stamp	sello	el	m	los sellos	n	R2-DUP		Hier die Briefmarke.
+D0540		b1:2617	Siegel	B1	zīmogs	Stamp	sello	el	m	los sellos	n	R2-DUP		Hier ein Siegel zur Beglaubigung.
+D0541	1	a2:1516	Verkehrsampel	A2	luksofors	Traffic light	semáforo	el	m	los semáforos	n	R2-DUP		
+D0541		a2:1640	Ampel	A2	luksofors	Traffic light	semáforo	el	m	los semáforos	n	R2-DUP		
+D0542	1	a2:1299	sich setzen	A2	apsēsties	Sit down	sentarse				v	R2-DUP		
+D0542		b2:2350	hinsetzen	B2	apsēsties	To sit down	sentarse				v	R2-DUP		
+D0543	1	a2:1686	leidtun	A2	būt žēl	To be sorry	lamentar				v	R2-SYN		Bedauern empfinden, oft in der ersten Person.
+D0543		b1:260	bedauern	B1	nožēlot	To regret	lamentar				v	R2-DUP		
+D0544	1	a2:538	fühlen	A2	just • sajust	To feel	sentir				v	R2-DUP		
+D0544		b1:743	empfinden	B1	sajust	To feel	sentir				v	R2-DUP		
+D0545	1	a2:427	ernst	A2	nopietns	Serious	serio				adj	R2-DUP		
+D0545		b1:3465	ernsthaft	B1	nopietns	Serious	serio				adj	R2-DUP		
+D0546	1	a2:1279	Service	A2	serviss	Service	servicio	el	m	los servicios	n	R2-DUP		
+D0546		b1:589	Dienst	B1	dienests	Service	servicio	el	m	los servicios	n	R2-DUP		Hier der Dienst in einer Organisation.
+D0546		c1:266	Dienstleistung	C1	sadzīves pakalpojums	Service	servicio	el	m	los servicios	n	R2-DUP		Hier eine angebotene Dienstleistung.
+D0547	1	a2:214	Bedienung	A2	apkalpošana	Service	atención	la	f	las atenciones	n	R2-SYN		:Betreuung und Bedienung von Kunden.
+D0547		b1:3424	Betreuung	B1	aprūpe	Care	atención	la	f	las atenciones	n	R2-SYN		:Betreuung und Versorgung einer Person.
+D0547		c1:189	Aufmerksamkeit	C1	uzmanība	Attention	atención	la	f	las atenciones	n			
+D0548	1	a2:1280	servieren	A2	pasniegt • servēt	Serve	servir				v	R2-DUP		Ein Gericht auftragen oder am Tisch reichen.
+D0548		b1:588	dienen	B1	kalpot	To serve	servir				v	R2-DUP		Jemandem dienen oder einem Zweck dienen.
+D0548		b1:657	sich eignen	B1	derēt	To be suitable	servir				v			Für einen Zweck geeignet sein.
+D0548		b2:2643	taugen	B2	derēt	To be good for	servir				v	R2-DUP		Für einen Zweck geeignet sein.
+D0549	1	a2:213	bedienen	A2	apkalpot	To serve	atender				v	R2-SYN		Kunden oder Gäste bedienen.
+D0549		b1:3422	betreuen	B1	aprūpēt	To look after	atender				v			
+D0550	1	a2:392	einschenken	A2	ieliet	Pour	verter				v	R2-SYN		Eine Flüssigkeit in ein Gefäß gießen.
+D0550		b1:2531	schütten	B1	[sa]bērt • liet	[to] pour	verter				v			
+D0551	1	a2:1282	Sessel	A2	atzveltnes krēsls	Armchair	sillón	el	m	los sillones	n	R2-DUP		
+D0551		b2:91	Armsessel	B2	atzveltnes krēsls	Armchair	sillón	el	m	los sillones	n	R2-DUP		
+D0552	1	a2:346	doch	A2	tomēr	However	sin embargo				conj	R3-EXPR		
+D0552		a2:727	jedoch	A2	tomēr	However	sin embargo				conj	R3-EXPR		
+D0553	1	a2:325	darüber	A2	par to	About it	sobre eso				expr	R3-EXPR		
+D0553		b1:1261	hierüber	B1	par to	About it	sobre eso				expr	R3-EXPR		
+D0554	1	a2:1338	sozial	A2	sociāls	Social	social				adj	R2-DUP		
+D0554		c2:150	gesellschaftlich	C2	sabiedrisks • sabiedrības	Social • Societal	social				adj	R2-DUP		
+D0555	1	a2:871	ledig	A2	neprecējies	Unmarried	soltero				adj			
+D0555		b1:1434	Junggeselle	B1	vecpuisis	Bachelor	soltero	el	m	los solteros	n	R2-DUP		
+D0555		b2:2441	Single	B2	neprecēts cilvēks	Single	soltero	el	m	los solteros	n	R2-DUP		
+D0556	1	a2:817	klingeln	A2	zvanīt	Ring	sonar				v	R2-DUP		Etwa wenn die Türklingel ertönt.
+D0556		b1:1535	klingen	B1	skanēt	To sound	sonar				v	R2-DUP		
+D0556		b2:716	ertönen	B2	atskanēt • ieskanēties	Resound	sonar				v			
+D0557	1	a2:259	blasen	A2	pūst	To blow	soplar				v	R2-DUP		
+D0557		b1:3212	wehen	B1	pūst	To blow	soplar				v	R2-DUP		Hier vom Wind gesagt.
+D0557		b2:2749	pusten	B2	pūst	To blow	soplar				v	R2-DUP		
+D0558	1	a2:1376	steigen	A2	kāpt • celties	To climb • To rise	subir				v	R2-DUP		
+D0558		a2:394	einsteigen	A2	iekāpt	Get in	subir				v	R2-DUP		In ein Fahrzeug einsteigen, mit a oder en je nach Gebrauch.
+D0558		b1:1266	hinaufgehen	B1	iet augšā	Go up	subir				v	R2-DUP		
+D0558		b1:3509	hochladen	B1	augšupielādēt	To upload	subir				v	R2-DUP		Hier eine Datei ins Internet laden.
+D0558		b2:1096	heraufkommen	B2	uznākt augšā • tikt uz augšu	Come up • Get up	subir				v	R2-DUP		Sich zum höher gelegenen Standort des Sprechers bewegen.
+D0559	1	a2:1224	Schlaf	A2	miegs	Sleep	sueño	el	m	los sueños	n	R2-DUP		Hier das Schlafen.
+D0559		a2:1464	Traum	A2	sapnis	A dream	sueño	el	m	los sueños	n	R2-DUP		Hier das im Schlaf Erlebte.
+D0560	1	a2:876	leiden	A2	ciest	To suffer	sufrir				v	R2-DUP		
+D0560		b2:687	erleiden	B2	ciest • izciest • pārciest • tikt sakautam	Suffer • Endure • Be defeated	sufrir				v	R2-DUP		Auch eine Niederlage erleiden: sufrir una derrota.
+D0561	1	a2:1716	Schweizer	A2	šveicietis	Swiss	suizo	el	m	los suizos	n			
+D0561		a2:1717	schweizerisch	A2	šveiciešu	Swiss	suizo				adj			
+D0562	1	a2:1031	obere	A2	augšējais	The upper one	superior				adj			
+D0562		c1:182	Vorgesetzte	C1	priekšnieks	Supervisor	superior	el/la	mf	los/las superiores	n			
+D0563	1	a2:247	Bettlaken	A2	palags	Bed sheet	sábana	la	f	las sábanas	n	R2-DUP		
+D0563		a2:857	Laken	A2	palags	Bed sheet	sábana	la	f	las sábanas	n	R2-DUP		
+D0564	1	a2:1411	Tabelle	A2	tabula	Table	tabla	la	f	las tablas	n	R2-DUP		Anordnung von Daten in Zeilen und Spalten.
+D0564		b1:503	Brett	B1	dēlis	Board	tabla	la	f	las tablas	n	R2-DUP		Hier ein flaches Holzbrett.
+D0565	1	a2:1579	Werkstatt	A2	darbnīca	Workshop	taller	el	m	los talleres	n	R2-DUP		Hier die Werkstätte.
+D0565		a2:1749	Workshop	A2	darbnīca	Workshop	taller	el	m	los talleres	n	R2-DUP		Hier eine Veranstaltung mit praktischen Übungen.
+D0566	1	a2:1102	Postkarte	A2	pastkarte	Postcard	tarjeta postal	la	f	las tarjetas postales	n	R3-EXPR		
+D0566		b1:146	Ansichtskarte	B1	skatu kartīte	Postcard	tarjeta postal	la	f	las tarjetas postales	n	R3-EXPR		
+D0567	1	a2:1437	Theater	A2	teātris	theatre	teatro	el	m	los teatros	n	R2-DUP		
+D0567		c1:135	Schauspielhaus	C1	teātris	theatre	teatro	el	m	los teatros	n	R2-DUP		
+D0568	1	a2:1186	Saison	A2	sezona	Season	temporada	la	f	las temporadas	n	R2-DUP		
+D0568		b2:2447	Staffel	B2	sezona (seriāla)	Season	temporada	la	f	las temporadas	n	R2-DUP		Hier eine Staffel einer Serie.
+D0569	1	a2:39	angespannt	A2	saspringts	Tense	tenso				adj	R2-DUP		
+D0569		b1:1089	gespannt	B1	saspringts	Tense	tenso				adj	R2-DUP		
+D0570	1	a2:700	Imbiss	A2	uzkoda	Snack	tentempié	el	m	los tentempiés	n	R2-DUP		
+D0570		b1:3639	Snack	B1	uzkoda	Snack	tentempié	el	m	los tentempiés	n	R2-DUP		
+D0571	1	a2:1533	vorbei	A2	garām	Past • Over	de largo				adv	R3-EXPR		In der Wendung pasar de largo für vorbeigehen ohne anzuhalten.
+D0571		b1:3167	vorüber	B1	garām	Over; past	de largo				adv	R3-EXPR		In der Wendung pasar de largo für vorbeigehen ohne anzuhalten.
+D0572	1	a2:1654	beenden	A2	pabeigt	To finish	terminar				v	R2-DUP		
+D0572		a2:408	enden	A2	beigties	End • Finish	terminar				v	R2-DUP		
+D0573	1	a2:1578	werfen	A2	mest	Throw	tirar				v	R2-DUP		
+D0573		b1:2476	schmeißen	B1	mest	Throw	tirar				v	R2-DUP		
+D0574	1	a2:1656	blöd	A2	stulbs	Stupid	tonto				adj	R2-DUP		
+D0574		a2:362	dumm	A2	muļķīgs • dumjš	Foolish • Silly	tonto				adj	R2-DUP		
+D0574		b1:621	Dummkopf	B1	muļķis	Fool	tonto	el	m	los tontos	n			
+D0574		b2:2426	doof	B2	stulbs	Dumb	tonto				adj	R2-DUP		
+D0575	1	a2:1072	Pfannkuchen	A2	pankūka	Pancake	tortita	la	f	las tortitas	n	R2-DUP		
+D0575		b1:651	Eierkuchen	B1	pankūka	Pancake	tortita	la	f	las tortitas	n	R2-DUP		
+D0576	1	a2:1178	ruhig	A2	mierīgs	Calm	tranquilo				adj			
+D0576		b1:953	friedlich	B1	mierīgs	Calm	tranquilo				adj	R2-SYN		
+D0577	1	a2:1397	Straßenverkehr	A2	ielu satiksme	Street traffic	tráfico	el	m	los tráficos	n	R2-DUP		
+D0577		a2:1515	Verkehr	A2	satiksme	Traffic	tráfico	el	m	los tráficos	n	R2-DUP		
+D0578	1	a2:1734	Techniker	A2	tehniķis	Technician	técnico	el	m	los técnicos	n			
+D0578		b2:2341	technisch	B2	tehnisks	Technical	técnico				adj			
+D0579	1	a2:1252	schüchtern	A2	kautrīgs	Shy	tímido				adj	R2-DUP		
+D0579		b1:2424	scheu	B1	kautrīgs	Shy	tímido				adj	R2-DUP		
+D0580	1	a2:382	eineinhalb	A2	pusotra	One and a half	uno y medio				num	R3-EXPR		
+D0580		b2:2847	anderthalb	B2	pusotra	One and a half	uno y medio				num	R3-EXPR		
+D0581	1	a2:972	mutig	A2	drosmīgs	Brave	valiente				adj	R2-DUP		
+D0581		b1:2840	tapfer	B1	drosmīgs	Brave	valiente				adj	R2-DUP		
+D0582	1	a2:976	Nachbar	A2	kaimiņš	neighbour	vecino	el	m	los vecinos	n			
+D0582		b1:340	benachbart	B1	kaimiņu	Neighbouring	vecino				adj			
+D0583	1	a2:791	Kerze	A2	svece	A candle	vela	la	f	las velas	n	R2-DUP		Hier eine Kerze.
+D0583		b1:2577	Segelsport	B1	burāšana	Sailing	vela	la	f		n			
+D0583		b2:2132	Segel	B2	bura	Sail	vela	la	f	las velas	n	R2-DUP		Hier das Segel eines Schiffs.
+D0584	1	a2:1543	Vorteil	A2	priekšrocība	Advantage	ventaja	la	f	las ventajas	n			
+D0584		b2:1391	Oberhand	B2	virsroka	The upper hand	ventaja	la	f	las ventajas	n			
+D0585	1	a2:49	ankleiden	A2	apģērbt	To clothe	vestir				v	R2-DUP		
+D0585		a2:809	kleiden	A2	ģērbt	To dress	vestir				v	R2-DUP		
+D0585		b2:564	einkleiden	B2	ieģērbt • ietērpt	Dress up	vestir				v	R2-DUP		Mit Kleidung ausstatten.
+D0586	1	a2:1145	Reise	A2	ceļojums	Journey	viaje	el	m	los viajes	n	R2-DUP		
+D0586		b1:2897	Tour	B1	brauciens	Trip	viaje	el	m	los viajes	n	R2-DUP		
+D0586		b2:2541	Trip	B2	brauciens	Trip	viaje	el	m	los viajes	n	R2-DUP		
+D0587	1	a2:573	Geige	A2	vijole	The violin	violín	el	m	los violines	n	R2-DUP		
+D0587		b1:3137	Violine	B1	vijole	The violin	violín	el	m	los violines	n	R2-DUP		
+D0588	1	a2:881	Lenkrad	A2	automašīnas stūre	Car steering wheel	volante	el	m	los volantes	n	R2-DUP		
+D0588		b1:3325	Steuer	B1	stūre	Steering wheel	volante	el	m	los volantes	n	R2-DUP		
+D0589	1	a2:1033	Obstsaft	A2	augļu sula	Fruit juice	zumo de frutas	el	m	los zumos de frutas	n	R3-EXPR		
+D0589		a2:535	Fruchtsaft	A2	augļu sula	Fruit juice	zumo de frutas	el	m	los zumos de frutas	n	R3-EXPR		
+D0590	1	a2:419	Erfolg	A2	panākumi	Success	éxito	el	m	los éxitos	n	R2-DUP	FALSE	Éxito bedeutet Erfolg. Ein Ausgang heißt salida.
+D0590		b2:2691	Hit	B2	hits	Hit	éxito	el	m	los éxitos	n	R2-DUP		Hier ein besonders erfolgreiches Lied oder Werk.
+D0591	1	a2:399	einzig	A2	vienīgais	The only one	único				adj	R2-DUP		
+D0591		b2:2410	einzigartig	B2	unikāls	Unique	único				adj	R2-DUP		
+D0592	1	a2:1029	nützlich	A2	noderīgs	Useful	útil				adj	R2-DUP		
+D0592		b1:3637	sinnvoll	B1	jēgpilns	Meaningful	útil				adj	R2-SYN		
+D0592		b2:2392	hilfreich	B2	noderīgs	Helpful	útil				adj	R2-DUP		
+D0593	1	b1:1376	Inserat	B1	sludinājums	Advertisement	anuncio	el	m	los anuncios	n	R2-DUP		Für diese Bedeutung ist dieselbe spanische Entsprechung passend.
+D0593		b1:3379	Annonce	B1	sludinājums	Advertisement	anuncio	el	m	los anuncios	n	R2-DUP		Für diese Bedeutung ist dieselbe spanische Entsprechung passend.
+D0594	1	b1:1185	Halt	B1	atbalsts	Support	apoyo	el	m	los apoyos	n	R2-DUP		
+D0594		b1:3486	Förderung	B1	atbalsts	Support	apoyo	el	m	los apoyos	n	R2-DUP		Zum Beispiel institutionelle Förderung.
+D0594		b1:3709	Unterstützung	B1	atbalsts	Support	apoyo	el	m	los apoyos	n	R2-DUP		
+D0594		b2:164	Beistand	B2	palīdzība	Help	apoyo	el	m	los apoyos	n	R2-SYN		Beistand in einer schwierigen Lage.
+D0595	1	b1:120	anlehnen	B1	piesliet	To lean against	apoyar				v	R2-DUP		
+D0595		b1:1746	lehnen	B1	piesliet	To lean	apoyar				v	R2-DUP		
+D0595		b1:3023	unterstützen	B1	atbalstīt	To support	apoyar				v	R2-DUP		Einer Person oder einem Vorhaben Unterstützung geben.
+D0595		b2:165	beistehen	B2	palīdzēt	To help	apoyar				v	R2-SYN		Jemandem in einer schwierigen Lage beistehen.
+D0596	1	b1:3431	Buffet	B1	bufete	Buffet	bufé	el	m	los bufés	n			
+D0596		c2:115	Erfrischungsraum	C2	bufete	Refreshment room	bufé	el	m	los bufés	n	R2-SYN	FORM	Akzent auch im Plural bufés; gemeint ist der Erfrischungsbereich.
+D0597	1	b1:154	Ansuchen	B1	lūgums	A request	solicitud	la	f	las solicitudes	n	R2-DUP		
+D0597		b1:157	Antrag	B1	iesniegums	Submission	solicitud	la	f	las solicitudes	n	R2-DUP		Förmlicher Antrag.
+D0597		b1:19	Anfrage	B1	pieprasījums	Request	solicitud	la	f	las solicitudes	n	R2-SYN		Anfrage im Sinne eines Ersuchens.
+D0597		b2:966	Gesuch	B2	lūgums • iesniegums	Request • Submission	solicitud	la	f	las solicitudes	n	R2-DUP		
+D0598	1	b1:1885	Mitteilung	B1	paziņojums	Notification	comunicado	el	m	los comunicados	n	R2-SYN		
+D0598		b1:795	Erklärung	B1	paziņojums	Explanation / statement	comunicado	el	m	los comunicados	n	R2-SYN		Eine öffentlich bekannt gegebene Stellungnahme.
+D0599	1	b1:60	ablegen	B1	nolikt	Put down	depositar				v	R2-SYN		Etwas an einem Platz ablegen.
+D0599		b2:379	deponieren	B2	deponēt • noguldīt	Deposit • Store	depositar				v			
+D0600	1	b1:1505	Kinderkrippe	B1	mazbērnu novietne	Day nursery / childcare centre	guardería	la	f	las guarderías	n	R2-DUP		
+D0600		b1:1638	Krippe	B1	mazbērnu novietne	Crèche • Day nursery	guardería	la	f	las guarderías	n	R2-DUP		
+D0600		b1:3527	Kindertagesstätte	B1	bērnudārzs	Day nursery	guardería	la	f	las guarderías	n	R2-SYN		Einrichtung zur Betreuung kleiner Kinder.
+D0601	1	b1:133	anrichten	B1	nodarīt	To do	causar				v			Hier Schaden oder negative Folgen verursachen.
+D0601		b1:3123	verursachen	B1	būt par iemeslu	Be the reason	causar				v			
+D0601		b2:2172	antun	B2	nodarīt	To do to	causar				v	R2-SYN		Jemandem etwas zufügen, etwa Schaden.
+D0602	1	b1:1342	Illustration	B1	ilustrācija	Illustration	ilustración	la	f	las ilustraciones	n			
+D0602		b1:39	Abbildung	B1	attēls	Image	ilustración	la	f	las ilustraciones	n	R2-SYN		Bild zur Veranschaulichung, etwa in einem Buch.
+D0603	1	b1:749	Ensemble	B1	ansamblis	Ensemble	conjunto	el	m	los conjuntos	n			Hier eine Gruppe von Musikern oder Darstellern.
+D0603		b2:2511	Set	B2	komplekts	Set	conjunto	el	m	los conjuntos	n	R2-SYN		Ein Satz zusammengehöriger Gegenstände.
+D0604	1	b1:717	eintreffen	B1	ierasties	To arrive	presentarse				v	R2-SYN		Sich an einem Ort einfinden, etwa zu einem Termin.
+D0604		b1:818	erscheinen	B1	parādīties	Appear	presentarse				v	R2-SYN		
+D0605	1	b1:344	beobachten	B1	novērot	To observe	observar				v			
+D0605		b1:3778	zuschauen	B1	skatīties	To watch	observar				v	R2-SYN		Ein Geschehen als Zuschauer aufmerksam verfolgen.
+D0606	1	b1:310	Behörde	B1	iestāde	Institution	organismo público	el	m	los organismos públicos	n	R3-EXPR		
+D0606		b1:3374	Amt	B1	iestāde	Office	organismo público	el	m	los organismos públicos	n	R2-SYN		Amt im Sinne einer öffentlichen Behörde.
+D0607	1	b1:1075	gering	B1	neliels	Small	escaso				adj	R2-SYN		
+D0607		b1:1471	karg	B1	trūcīgs	Barren • Meagre	escaso				adj			
+D0608	1	b1:198	sich aufhalten	B1	uzturēties	To stay	permanecer				v			
+D0608		b2:1954	verweilen	B2	pakavēties	Linger	permanecer				v			
+D0609	1	b1:164	Appell	B1	aicinājums	Appeal	llamamiento	el	m	los llamamientos	n			
+D0609		b1:178	Aufforderung	B1	aicinājums	Invitation	llamamiento	el	m	los llamamientos	n	R2-SYN		
+D0610	1	b1:1360	infolgedessen	B1	tāpēc	Therefore	en consecuencia				adv	R2-SYN		
+D0610		c1:262	dementsprechend	C1	atbilstoši tam	Accordingly	en consecuencia				adv	R3-EXPR		
+D0611	1	b1:3148	vorführen	B1	demonstrēt	Demonstrate	demostrar				v	R2-SYN		Eine Funktion oder einen Vorgang vor Publikum demonstrieren.
+D0611		b1:424	beweisen	B1	pierādīt	To prove	demostrar				v	R2-SYN		
+D0611		b1:575	demonstrieren	B1	demonstrēt	Demonstrate	demostrar				v			
+D0612	1	b1:2064	Partie	B1	spēle	The game	partida	la	f	las partidas	n	R2-DUP		
+D0612		b1:47	Abgang	B1	aiziešana	Leaving	partida	la	f	las partidas	n	R2-DUP		
+D0612		b2:2514	Abreise	B2	aizbraukšana	Departure	partida	la	f	las partidas	n	R2-SYN		
+D0613	1	b1:1998	nüchtern	B1	neiereibis	Not drunk	sobrio				adj			
+D0613		b1:2463	schlicht	B1	vienkāršs	Simple	sobrio				adj	R2-SYN		Schlicht und ohne Ausschmückung.
+D0614	1	b1:1064	genügend	B1	pietiekams	Sufficient	suficiente				adj	R2-DUP		
+D0614		b1:3403	ausreichend	B1	pietiekams	Sufficient	suficiente				adj	R2-DUP		
+D0615	1	b1:959	frühzeitig	B1	savlaicīgs	Timely	oportuno				adj	R2-SYN		Zum rechten Zeitpunkt, bevor es zu spät ist.
+D0615		b2:18	angebracht	B2	piemērots • iederīgs	Suitable	oportuno				adj	R2-SYN		Passend für den Anlass oder Zeitpunkt.
+D0616	1	b1:386	besetzen	B1	aizņemt	To occupy	tomar				v	R2-SYN		Gemeint ist das Besetzen eines Ortes.
+D0616		b1:695	einnehmen	B1	ieņemt	To take / occupy	tomar				v			Etwa ein Medikament einnehmen.
+D0617	1	b1:3129	verwenden	B1	lietot • izmantot	To use	emplear				v	R2-SYN		
+D0617		c1:42	beschäftigen	C1	nodarbināt	Employ	emplear				v			
+D0618	1	b1:1517	klären	B1	noskaidrot	Find out	aclarar				v			
+D0618		b2:2855	klarmachen	B2	izskaidrot	To make clear	aclarar				v			
+D0618		b2:685	erläutern	B2	izskaidrot • paskaidrot	Explain	aclarar				v	R2-SYN		Durch nähere Erläuterung verständlich machen.
+D0619	1	b1:376	beschäftigt	B1	aizņemts	Busy	atareado				adj	R2-SYN		
+D0619		b2:943	geschäftig	B2	darbīgs • rosīgs	Active • Lively	atareado				adj	R2-SYN		Mit vielen Aufgaben beschäftigt.
+D0620	1	b1:3376	anerkennen	B1	atzīt	To recognise	reconocer				v	R2-DUP		Geltung oder Berechtigung anerkennen.
+D0620		b1:706	einsehen	B1	atzīt	To admit	reconocer				v	R2-SYN		Nach Einsicht einen Sachverhalt anerkennen.
+D0620		b2:2840	wiedererkennen	B2	atpazīt	To recognise	reconocer				v	R2-DUP		Etwas bereits Bekanntes wiedererkennen.
+D0621	1	b1:3717	Vermietung	B1	izīrēšana	Renting out	arrendamiento	el	m	los arrendamientos	n	R2-SYN		Vermietung im Sinn der vertraglichen Überlassung.
+D0621		b2:1420	Pacht	B2	noma	Lease	arrendamiento	el	m	los arrendamientos	n			
+D0622	1	b1:33	anfeuern	B1	uzmundrināt	Cheer up	alentar				v	R2-SYN		Hier jemanden zu einer Leistung anspornen.
+D0622		b1:805	ermutigen	B1	iedrošināt	To encourage	alentar				v			
+D0623	1	b1:1639	Krise	B1	krīze	Crisis	crisis	la	f	las crisis	n			
+D0623		b2:2556	Anfall	B2	lēkme	Fit	crisis	la	f	las crisis	n	R2-SYN		:Plötzlich auftretender Krankheitsanfall.
+D0623		c1:476	Krisensituation	C1	krīzes situācija • krīze	Crisis situation • Crisis	crisis	la	f	las crisis	n		FORM	
+D0624	1	b1:2280	reizvoll	B1	pievilcīgs	Attractive	encantador				adj	R2-SYN		Von besonderem Reiz, etwa eine Landschaft.
+D0624		b2:2430	charmant	B2	burvīgs	Charming	encantador				adj			
+D0625	1	b1:3065	vergrößern	B1	palielināt	Increase	ampliar				v	R2-SYN		
+D0625		b1:831	erweitern	B1	paplašināt	Expand	ampliar				v			
+D0626	1	b1:1718	Landstraße	B1	lauku ceļš • šoseja	Country road	carretera	la	f	las carreteras	n			
+D0626		b2:2701	Highway	B2	šoseja	Highway	carretera	la	f	las carreteras	n	R2-SYN		
+D0627	1	b1:2600	senken	B1	pazemināt	To lower	reducir				v	R2-SYN		Etwa einen Wert oder Pegel senken.
+D0627		b1:3616	reduzieren	B1	samazināt	To reduce	reducir				v			
+D0627		b2:690	ermäßigen	B2	pazemināt	To lower	reducir				v	R2-SYN		
+D0628	1	b1:1063	genügen	B1	pietikt	To be enough	bastar				v	R2-DUP		
+D0628		b1:3402	ausreichen	B1	pietikt	To be enough	bastar				v	R2-DUP		
+D0629	1	b1:1117	glänzen	B1	spīdēt	To shine	brillar				v			Glänzen, etwa durch Lichtreflexion.
+D0629		b1:2778	strahlen	B1	starot	To beam	brillar				v	R2-SYN		
+D0630	1	b1:350	berechnen	B1	aprēķināt	Calculate	calcular				v	R2-DUP		
+D0630		b2:2344	ausrechnen	B2	aprēķināt	To calculate	calcular				v	R2-DUP		
+D0631	1	b1:3043	verbergen	B1	slēpt	Hide	ocultar				v	R2-SYN		
+D0631		c1:512	verheimlichen	C1	slēpt • turēt slepenībā	Hide • Keep secret	ocultar				v			
+D0631		c1:525	verschweigen	C1	noklusēt • neizpaust	Withhold • Not disclose	ocultar				v	R2-SYN		Eine Information bewusst nicht preisgeben.
+D0632	1	b1:3039	Veränderung	B1	pārmaiņa	A change	cambio	el	m	los cambios	n	R2-DUP		
+D0632		b1:3206	Wechsel	B1	maiņa	Shift	cambio	el	m	los cambios	n	R2-DUP		
+D0633	1	b1:216	Austausch	B1	apmaiņa	Exchange	intercambio	el	m	los intercambios	n			
+D0633		b1:3700	Umtausch	B1	apmaiņa	Exchange	intercambio	el	m	los intercambios	n	R2-SYN		
+D0634	1	b1:3269	Zitat	B1	citāts	Quote	cita	la	f	las citas	n	R2-DUP		Wörtlich übernommene Textstelle.
+D0634		b1:3710	Verabredung	B1	tikšanās	Appointment	cita	la	f	las citas	n	R2-DUP		
+D0635	1	b1:3366	absolut	B1	absolūti	Absolutely	absolutamente				adv			
+D0635		b2:468	durchaus	B2	gluži • pavisam • pilnīgi	Quite • Completely	absolutamente				adv	R2-SYN		
+D0636	1	b1:1111	gewohnt	B1	pierasts	Used to	habitual				adj	R2-SYN		Vertraut durch häufige Wiederholung.
+D0636		b1:2962	üblich	B1	parasts	Ordinary	habitual				adj	R2-SYN		Wie es allgemein üblich ist.
+D0637	1	b1:23	Angehörige	B1	piederīgais	Relative	familiar	el/la	mf	los/las familiares	n			Hier Angehöriger einer Familie.
+D0637		b1:3120	vertraut	B1	pazīstams	Known	familiar				adj	R2-SYN		So vertraut, dass man es wiedererkennt.
+D0638	1	b1:246	Bau	B1	celtne	Building	construcción	la	f	las construcciones	n	R2-SYN		:Das errichtete Bauwerk.
+D0638		b2:145	Bauwesen	B2	celtniecība • būvniecība	Construction • Building industry	construcción	la	f	las construcciones	n			:Hier die Baubranche.
+D0639	1	b1:261	bedecken	B1	apklāt	To cover	cubrir				v	R2-DUP		
+D0639		b1:42	abdecken	B1	pārklāt	To cover	cubrir				v	R2-DUP		
+D0639		b1:570	decken	B1	segt	To cover	cubrir				v	R2-DUP		
+D0640	1	b1:2098	pflegen	B1	kopt	To take care of; to tend	cuidar				v			
+D0640		b2:160	behüten	B2	pasargāt • nosargāt	To protect	cuidar				v	R2-SYN		
+D0641	1	b1:2506	schonen	B1	saudzēt	Spare	preservar				v	R2-SYN		Vor Belastung oder Schaden bewahren.
+D0641		b2:2023	wahren	B2	saglabāt	Preserve	preservar				v	R2-SYN		
+D0642	1	b1:1814	mager	B1	kalsns	Skinny	delgado				adj			
+D0642		b1:2450	schlank	B1	slaids	Slim	delgado				adj			
+D0643	1	b1:1762	lenken	B1	vadīt	To lead	manejar				v	R2-SYN		Etwa ein Fahrzeug oder Gerät steuern.
+D0643		b2:1064	hantieren	B2	rīkoties • darboties ar ko	Handle • Work with	manejar				v	R2-SYN		
+D0644	1	b1:2971	umgehen	B1	apieties	To deal with; to bypass	tratar				v			
+D0644		b1:303	behandeln	B1	ārstēt	To treat	tratar				v			Hier medizinisch behandeln.
+D0644		b1:390	besprechen	B1	apspriest	To discuss	tratar				v	R2-SYN		Ein Thema besprechen.
+D0645	1	b1:3768	Zertifikat	B1	sertifikāts	Certificate	certificado	el	m	los certificados	n			
+D0645		b2:1862	Urkunde	B2	dokuments • raksts	Document • Certificate	certificado	el	m	los certificados	n	R2-SYN		Schriftstück, das einen Sachverhalt bescheinigt.
+D0646	1	b1:3283	Zugang	B1	pieeja	Access	acceso	el	m	los accesos	n	R2-DUP		
+D0646		b1:3296	Zutritt	B1	ieeja	Entrance	acceso	el	m	los accesos	n	R2-SYN		Hier der erlaubte Zutritt zu einem Ort.
+D0646		b2:2475	Zugriff	B2	piekļuve	Access	acceso	el	m	los accesos	n	R2-DUP		Etwa Zugriff auf eine Datei oder Datenbank.
+D0647	1	b1:3248	wickeln	B1	ietīt	To wrap	envolver				v	R2-DUP		
+D0647		b1:720	einwickeln	B1	ietīt	To wrap	envolver				v	R2-DUP		
+D0647		b2:560	einhüllen	B2	ietīt • satīt • ievīstīt	Wrap • Envelop	envolver				v	R2-DUP		
+D0648	1	b1:1151	großartig	B1	lielisks	Excellent	extraordinario				adj	R2-SYN		
+D0648		c1:36	außergewöhnlich	C1	neparasts	Unusual	extraordinario				adj	R2-SYN		
+D0648		c1:37	außerordentlich	C1	ārkārtējs	Extraordinary	extraordinario				adj			
+D0649	1	b1:931	fordern	B1	pieprasīt	To request	exigir				v	R2-DUP		
+D0649		b2:2110	fordern	B2	pieprasīt • prasīt	Demand • Require	exigir				v	R2-DUP		
+D0650	1	b1:1869	merkwürdig	B1	savāds	Strange	extraño				adj	R2-DUP		
+D0650		b1:2594	seltsam	B1	savāds	Strange	extraño				adj	R2-DUP		
+D0650		b1:2647	sonderbar	B1	savāds	Strange	extraño				adj	R2-DUP		
+D0650		b2:2399	eigenartig	B2	savāds	Peculiar	extraño				adj	R2-SYN		
+D0651	1	b1:2171	prominent	B1	ievērojams	Remarkable	destacado				adj	R2-SYN		
+D0651		c1:431	namhaft	C1	slavens • ievērojams	Famous • Notable	destacado				adj	R2-SYN		In seinem Bereich bekannt und bedeutend.
+D0652	1	b1:2966	umdrehen	B1	apgriezt	To turn around	dar la vuelta				v	R3-EXPR		
+D0652		b1:2974	umkehren	B1	griezties atpakaļ	Turn back	dar la vuelta				v	R3-EXPR		Hier die Richtung wechseln und zurückgehen.
+D0652		b1:3233	wenden	B1	pagriezt	Turn	dar la vuelta				v	R2-SYN		Etwas umdrehen oder in die Gegenrichtung wenden.
+D0653	1	b1:702	einschlagen	B1	iesist	Hit	dar un golpe				v	R2-DUP		Etwas mit einem Schlag hineintreiben oder beschädigen.
+D0653		b2:2433	zuschlagen	B2	iesist	To strike	dar un golpe				v	R2-DUP		Einen Schlag ausführen.
+D0654	1	b1:0	Kurbad	B1	ārstniecības kūrorts	Medical resort	balneario	el	m	los balnearios	n			
+D0654		b1:233	Badeort	B1	kūrorts	Resort	balneario	el	m	los balnearios	n			
+D0655	1	b1:7	sich erinnern	B1	atcerēties	To remember	acordarse de				v		FORM	Acordarse verlangt de vor dem Gegenstand der Erinnerung.
+D0655		b2:642	sich entsinnen	B2	atminēties • atcerēties	To remember	acordarse de				v	R3-EXPR	FORM	Acordarse verlangt de vor dem Gegenstand der Erinnerung.
+D0656	1	b1:1343	imitieren	B1	imitēt	To imitate	imitar				v	R2-DUP		
+D0656		b1:1939	nachahmen	B1	atdarināt kādu	Imitate someone	imitar				v	R2-DUP		
+D0657	1	b1:1383	integrieren	B1	integrēt • iekļaut	To include	integrar				v			
+D0657		b2:2809	einbauen	B2	iebūvēt	To install	integrar				v	R2-SYN		Ein Bauteil in ein Gerät oder System einbauen.
+D0658	1	b1:1541	klug	B1	gudrs	Clever	sensato				adj	R2-SYN		Klug im Sinne von vernünftig oder urteilsfähig.
+D0658		b1:3091	vernünftig	B1	saprātīgs	Reasonable	sensato				adj			
+D0658		b2:1942	verständig	B2	prātīgs • saprātīgs	Reasonable • Sensible	sensato				adj			
+D0658		b2:579	einsichtig	B2	saprātīgs • prātīgs	Sensible • Reasonable	sensato				adj			
+D0659	1	b1:49	abgehen	B1	aiziet	Leave	irse				v	R2-DUP		
+D0659		b2:2224	weggehen	B2	aiziet	To go away	irse				v	R2-DUP		
+D0659		b2:2507	wegkommen	B2	tikt prom	To get away	irse				v	R2-SYN		
+D0660	1	b1:2241	realisieren	B1	īstenot	Implement	llevar a cabo				v	R3-EXPR		
+D0660		b2:1976	vollbringen	B2	paveikt • izdarīt	To accomplish • To do	llevar a cabo				v	R3-EXPR		
+D0661	1	b1:1351	indessen	B1	pa to laiku	In the meantime	entretanto				adv	R2-DUP		
+D0661		b1:3017	unterdessen	B1	pa to laiku	In the meantime	entretanto				adv	R2-DUP		
+D0661		b2:2633	mittlerweile	B2	pa to laiku	Meanwhile	entretanto				adv			
+D0662	1	b1:3182	Währung	B1	valūta	Currency	unidad monetaria	la	f	las unidades monetarias	n	R3-EXPR		:Hier die Währung eines Landes.
+D0662		c1:280	Währungseinheit	C1	naudas mērvienība	Unit of currency	unidad monetaria	la	f	las unidades monetarias	n	R3-EXPR		
+D0663	1	b1:3683	Tote	B1	mirušais	Dead person	difunto	el	m	los difuntos	n	R2-SYN		
+D0663		b2:1946	Verstorbene	B2	aizgājējs • mirušais	The departed • The deceased	difunto	el	m	los difuntos	n			
+D0664	1	b1:432	Bezeichnung	B1	nosaukums	Name	denominación	la	f	las denominaciones	n	R2-SYN		
+D0664		b2:186	Benennung	B2	nosaukšana • dēvēšana • nosaukums	Naming • Name	denominación	la	f	las denominaciones	n			
+D0665	1	b1:124	Anmerkung	B1	piezīme	Note	observación	la	f	las observaciones	n	R2-SYN		:Hier ein ergänzender Kommentar.
+D0665		b1:338	Bemerkung	B1	piezīme	Note	observación	la	f	las observaciones	n	R2-SYN		:Eine kurze Anmerkung.
+D0665		b2:2751	Ausschau	B2	raudzīšanās	Lookout	observación	la	f	las observaciones	n			
+D0666	1	b1:355	Bereitschaft	B1	gatavība	Readiness	disposición	la	f	las disposiciones	n			:Bereitschaft zu etwas.
+D0666		b2:1887	Verfügung	B2	rīkojums	Order	disposición	la	f	las disposiciones	n	R2-SYN		:Amtliche Anordnung.
+D0667	1	b1:3404	ausrichten	B1	nodot (ziņu)	To pass on	transmitir				v			
+D0667		b2:2690	weitergeben	B2	nodot tālāk	To pass on	transmitir				v	R2-SYN		Eine Nachricht an andere weitergeben.
+D0668	1	b1:2067	Paste	B1	pasta	Paste	pasta	la	f	las pastas	n	R2-DUP		Hier eine dicke, streichfähige Masse.
+D0668		b2:2148	Pasta	B2	pasta (makaroni)	Pasta	pasta	la	f	las pastas	n	R2-DUP		Hier Teigwaren.
+D0669	1	b1:1133	gönnen	B1	atvēlēt	To allow oneself / grant	conceder				v			
+D0669		b2:235	bewilligen	B2	atļaut • atvēlēt • piešķirt	Allow • Allocate • Grant	conceder				v	R2-SYN		Eine Genehmigung oder Mittel offiziell gewähren.
+D0670	1	b1:449	bieten	B1	piedāvāt	To offer	ofrecer				v	R2-DUP		
+D0670		b2:2109	anbieten	B2	piedāvāt	To offer	ofrecer				v	R2-DUP		
+D0670		b2:347	darbieten	B2	sniegt • pasniegt	Provide • Present	ofrecer				v	R2-SYN		Etwas anbieten oder darbieten.
+D0671	1	b1:3746	wohl	B1	laikam	Probably	seguramente				adv	R2-SYN		Drückt hier eine Vermutung aus.
+D0671		b2:2312	sicherlich	B2	noteikti	Certainly	seguramente				adv			
+D0672	1	b1:3036	verabreden	B1	norunāt	To arrange	acordar				v	R2-SYN		
+D0672		b1:3059	vereinbaren	B1	vienoties	To agree	acordar				v	R2-DUP		
+D0672		b1:3362	abmachen	B1	vienoties	To agree	acordar				v	R2-DUP		
+D0672		b1:379	beschließen	B1	nolemt	To decide	acordar				v	R2-SYN		Eine Entscheidung förmlich oder gemeinsam treffen.
+D0673	1	b1:2950	überlegen	B1	apdomāt	To ponder	considerar				v	R2-SYN		Eine Möglichkeit vor einer Entscheidung abwägen.
+D0673		b2:719	erwägen	B2	apsvērt	To consider	considerar				v			
+D0674	1	b1:337	bemerken	B1	pamanīt	To notice	notar				v			
+D0674		b1:3650	spüren	B1	sajust	To feel	notar				v	R2-SYN		Eine Empfindung oder Veränderung bemerken.
+D0675	1	b1:3331	trotzdem	B1	tomēr • tik un tā	However • Anyway	aun así				adv	R3-EXPR		
+D0675		b1:577	dennoch	B1	tomēr	However	aun así				adv	R3-EXPR		
+D0676	1	b1:2981	Umstand	B1	apstāklis	Circumstance	circunstancia	la	f	las circunstancias	n			
+D0676		b2:1541	Sachlage	B2	stāvoklis • apstākļi • situācija	Condition • Circumstances • Situation	circunstancia	la	f	las circunstancias	n	R2-SYN		Umstand, der die Lage mitbestimmt.
+D0677	1	b1:110	angeregt	B1	rosīgs	Lively	animado				adj			
+D0677		c1:103	lebhaft	C1	rosīgs	Lively	animado				adj			
+D0678	1	b1:134	Anruf	B1	zvans	Call	llamada	la	f	las llamadas	n			
+D0678		b1:2352	Ruf	B1	sauciens	A cry	llamada	la	f	las llamadas	n	R2-SYN		Hier ein Ruf nach einer Person.
+D0679	1	b1:148	anspielen	B1	dot mājienu	Give a hint	insinuar				v			
+D0679		b2:84	andeuten	B2	norādīt • dot mājienu	Indicate • Hint	insinuar				v	R2-SYN		
+D0680	1	b1:224	ausziehbar	B1	izvelkams	Extendable / pull-out	extensible				adj			
+D0680		b2:366	dehnbar	B2	stiepjams • staipāms • staipīgs	Stretchable • Stretchy	extensible				adj			
+D0681	1	b1:1586	Kontoauszug	B1	konta izraksts	Account statement	extracto bancario	el	m	los extractos bancarios	n	R3-EXPR		
+D0681		b1:226	Bankauszug	B1	bankas izraksts	Bank statement	extracto bancario	el	m	los extractos bancarios	n	R3-EXPR		
+D0682	1	b1:288	Begegnung	B1	tikšanās	Meeting	encuentro	el	m	los encuentros	n			
+D0682		b1:2907	Treffen	B1	tikšanās	Meeting	encuentro	el	m	los encuentros	n	R2-SYN		
+D0683	1	b1:305	behaupten	B1	apgalvot	Assert	afirmar				v			
+D0683		b2:169	bejahen	B2	apstiprināt • apgalvot	Affirm • Say yes	afirmar				v	R2-SYN		Hier bejahen oder etwas als zutreffend behaupten.
+D0683		b2:221	beteuern	B2	apliecināt	To assure	afirmar				v			
+D0684	1	b1:347	sich beraten	B1	apspriesties	Discuss	deliberar				v			
+D0684		c1:222	beratschlagen	C1	apspriesties	Discuss	deliberar				v			
+D0685	1	b1:3136	Viereck	B1	četrstūris	Quadrilateral	cuadrilátero	el	m	los cuadriláteros	n			
+D0685		b1:487	Boxring	B1	boksa rings	Boxing ring	cuadrilátero	el	m	los cuadriláteros	n			
+D0686	1	b1:40	abbrechen	B1	pārtraukt	To stop	suspender				v	R2-SYN		
+D0686		b1:627	durchfallen	B1	izgāzties	To fail	suspender				v			Hier eine Prüfung nicht bestehen.
+D0687	1	b1:625	durchfahren	B1	izbraukt cauri	Pass through	atravesar				v	R2-SYN		
+D0687		b1:630	durchgehen	B1	iziet cauri	Go through	atravesar				v			
+D0687		b2:481	durchqueren	B2	šķērsot	To cross	atravesar				v	R2-SYN		Ein Gebiet von einer Seite zur anderen durchqueren.
+D0688	1	b1:2411	schattig	B1	ēnains	Shady	sombrío				adj			
+D0688		b1:637	düster	B1	drūms	Gloomy	sombrío				adj			
+D0689	1	b1:685	sich einigen	B1	vienoties	To agree	ponerse de acuerdo				v	R3-EXPR		
+D0689		b1:86	absprechen	B1	vienoties	To agree	ponerse de acuerdo				v	R3-EXPR		
+D0690	1	b1:3056	Verdienst	B1	peļņa	Profit	ingresos	los	m	los ingresos	n	R2-SYN		Hier Einkommen aus Arbeit.
+D0690		b1:694	Einnahme	B1	ieņēmumi	Revenues	ingresos	los	m	los ingresos	n			
+D0691	1	b1:777	erfolglos	B1	neveiksmīgs	Unsuccessful	infructuoso				adj			
+D0691		b2:841	fruchtlos	B2	neauglīgs	Barren	infructuoso				adj	R2-SYN		
+D0692	1	b1:3265	Zipfel	B1	stūris	The corner	extremo	el	m	los extremos	n	R2-SYN		
+D0692		b1:851	extrem	B1	ekstrēms	Extreme	extremo				adj			
+D0692		b2:2359	krass	B2	krass	Extreme	extremo				adj			
+D0693	1	b1:909	Flieder	B1	ceriņi	Lilacs	lila	la	f	las lilas	n			
+D0693		b2:799	fliederfarben	B2	ceriņu krāsā	Lilac colour	lila				adj			
+D0694	1	b1:3158	vorsagen	B1	teikt priekšā	To prompt; to tell someone the answer	apuntar				v	R2-SYN		Jemandem einen Text oder eine Antwort vorsagen.
+D0694		b1:3264	zielen	B1	mērķēt	To aim	apuntar				v	R2-DUP		Auf ein Ziel ausrichten.
+D0694		b1:3391	aufschreiben	B1	pierakstīt	To write down	apuntar				v	R2-DUP		Hier schriftlich festhalten.
+D0695	1	b1:1874	mild	B1	maigs	Soft	suave				adj	R2-DUP		
+D0695		b1:2383	sanft	B1	maigs	Soft	suave				adj	R2-DUP		
+D0696	1	b1:3152	vorkommen	B1	gadīties	To happen	ocurrir				v	R2-DUP		
+D0696		b1:3340	sich ereignen	B1	gadīties	To happen	ocurrir				v	R2-DUP		
+D0696		b1:3771	zugehen	B1	notikt	To happen	ocurrir				v			
+D0697	1	b1:1930	murmeln	B1	murmināt	Mumble	murmurar				v			
+D0697		b1:2237	rauschen	B1	šalkt	Rustle	murmurar				v	R2-SYN		Vom leisen Geräusch des Wassers oder Windes gesagt.
+D0698	1	b1:3699	umso	B1	jo	All the more	tanto más				adv	R3-EXPR	FORM	Die typische Vergleichskonstruktion ist cuanto más..., tanto más...
+D0698		b1:579	desto	B1	jo	The more ... the more ... / all the more	tanto más				adv	R3-EXPR		Zweiter Teil von cuanto más, tanto más.
+D0699	1	b1:3459	entsorgen	B1	utilizēt	To dispose of	desechar				v			
+D0699		b2:2355	wegwerfen	B2	izmest	To throw away	desechar				v	R2-SYN		Etwas wegwerfen, weil es nicht mehr gebraucht wird.
+D0700	1	b1:1961	Narr	B1	muļķis	Fool	necio	el	m	los necios	n	R2-DUP		
+D0700		b2:1735	Tor	B2	muļķis • nelga	Fool	necio	el	m	los necios	n	R2-DUP		
+D0700		b2:2497	Schwachkopf	B2	muļķis	Idiot	necio	el	m	los necios	n			
+D0701	1	b1:2628	sinnlos	B1	bezjēdzīgs	Useless	absurdo				adj			
+D0701		b2:2311	albern	B2	muļķīgs	Silly	absurdo				adj	R2-SYN		Töricht oder unsinnig, etwa eine Idee.
+D0701		b2:70	absurd	B2	absurds • bezjēdzīgs	Absurd • Senseless	absurdo				adj			
+D0702	1	b1:1999	nutzbar	B1	izmantojams	Usable	utilizable				adj			
+D0702		b1:493	brauchbar	B1	lietojams	Usable	utilizable				adj	R2-SYN		Noch oder grundsätzlich verwendbar.
+D0703	1	b1:3358	trotz	B1	neraugoties uz	In spite of	a pesar de				prep	R3-EXPR		
+D0703		b2:1826	ungeachtet	B2	neraugoties uz • lai gan	In spite of • Although	a pesar de				prep	R3-EXPR		Die konjunktionale Form aunque bleibt offen.
+D0704	1	b1:2964	übrigens	B1	starp citu	By the way	por cierto				adv	R3-EXPR		
+D0704		b2:2428	apropos	B2	starp citu	By the way	por cierto				expr	R3-EXPR		
+D0705	1	b1:963	Fülle	B1	pārpilnība	Abundance	abundancia	la	f	las abundancias	n	R2-DUP		
+D0705		b2:1763	Überfluss	B2	pārpilnība	Abundance	abundancia	la	f	las abundancias	n	R2-DUP		
+D0706	1	b1:2262	reichhaltig	B1	bagātīgs	Abundant	abundante				adj	R2-DUP		
+D0706		b2:2679	reichlich	B2	bagātīgs	Plentiful	abundante				adj	R2-DUP		
+D0707	1	b1:1195	Handlung	B1	darbība	Action	acción	la	f	las acciones	n	R2-DUP		:Handlung in einer Geschichte oder Handlung allgemein.
+D0707		b1:9	Aktion	B1	akcija	Action	acción	la	f	las acciones	n	R2-DUP		:Organisierte Aktion oder Maßnahme.
+D0707		c1:33	Aktie	C1	akcija	Share	acción	la	f	las acciones	n	R2-DUP		:Hier ein Wertpapier.
+D0708	1	b1:126	annehmbar	B1	pieņemams	Acceptable	aceptable				adj	R2-DUP		
+D0708		b2:10	akzeptabel	B2	pieņemams	Acceptable	aceptable				adj	R2-DUP		
+D0709	1	b1:1956	sich nähern	B1	tuvoties	To approach	acercarse				v	R2-DUP		
+D0709		b2:1095	herantreten	B2	pieiet	Approach	acercarse				v	R2-DUP		An eine Person oder Stelle herantreten.
+D0709		b2:2248	vorbeikommen	B2	iegriezties	To drop by	acercarse				v	R2-SYN		
+D0710	1	b1:1682	kürzen	B1	saīsināt	Shorten	acortar				v	R2-DUP		
+D0710		b1:3081	verkürzen	B1	saīsināt	Shorten	acortar				v	R2-DUP		
+D0711	1	b1:66	Abmachung	B1	vienošanās	Agreement	acuerdo	el	m	los acuerdos	n	R2-DUP		
+D0711		b1:687	Einigung	B1	vienošanās	Agreement	acuerdo	el	m	los acuerdos	n	R2-DUP		Hier das Ergebnis der Einigung.
+D0711		b2:2189	Deal	B2	darījums	Deal	acuerdo	el	m	los acuerdos	n	R2-SYN		
+D0711		c1:170	Vereinbarung	C1	vienošanās	Agreement	acuerdo	el	m	los acuerdos	n	R2-DUP		
+D0711		c1:198	Abkommen	C1	nolīgums • vienošanās	Agreement • Accord	acuerdo	el	m	los acuerdos	n	R2-DUP		Auch ein Abkommen zwischen Staaten.
+D0712	1	b1:122	anliegend	B1	pielikumā	Attached / enclosed	adjunto				adj	R2-DUP		
+D0712		b2:2756	stellvertretend	B2	vietnieka	Deputy	adjunto				adj	R2-DUP		Hier stellvertretend, etwa director adjunto.
+D0713	1	b1:2410	schärfen	B1	asināt	To sharpen	afilar				v	R2-DUP		
+D0713		b1:2687	spitzen	B1	uzasināt	To sharpen	afilar				v	R2-DUP		Bei Bleistiften auch sacar punta.
+D0714	1	b1:521	sich bücken	B1	pieliekties	Bend down	agacharse				v	R2-DUP		
+D0714		b2:2687	ducken	B2	pieliekties	To duck	agacharse				v	R2-DUP		
+D0715	1	b1:1140	greifen	B1	satvert	To grasp	agarrar				v	R2-DUP		
+D0715		b1:788	ergreifen	B1	satvert	To grasp	agarrar				v	R2-DUP		
+D0716	1	b1:103	alkoholisch	B1	alkoholisks	Alcoholic	alcohólico				adj			
+D0716		b2:2843	Alkoholiker	B2	alkoholiķis	Alcoholic	alcohólico	el	m	los alcohólicos	n			
+D0717	1	b1:3020	Unterkunft	B1	naktsmītne	Accommodation	alojamiento	el	m	los alojamientos	n	R2-DUP		
+D0717		b2:2136	Quartier	B2	mītne	Quarters	alojamiento	el	m	los alojamientos	n	R2-DUP		
+D0718	1	b1:2300	Rettungswagen	B1	ātrās palīdzības auto	An ambulance	ambulancia	la	f	las ambulancias	n	R2-DUP		
+D0718		b1:3543	Krankenwagen	B1	ātrā palīdzība	Ambulance	ambulancia	la	f	las ambulancias	n	R2-DUP		
+D0719	1	b1:266	bedrohen	B1	apdraudēt	Threaten	amenazar				v	R2-DUP		Hier eine Gefahr für jemanden oder etwas darstellen.
+D0719		b1:614	drohen	B1	draudēt	To threaten	amenazar				v	R2-DUP		Hier mit einer Handlung drohen.
+D0720	1	b1:2478	Schmerzmittel	B1	pretsāpju līdzeklis	Pain reliever	analgésico	el	m	los analgésicos	n			
+D0720		c1:465	schmerzstillend	C1	sāpes remdējošs	Pain-relieving	analgésico				adj			
+D0721	1	b1:35	Aal	B1	zutis	Eel	anguila	la	f	las anguilas	n	R2-DUP		
+D0721		c1:18	Aal	C1	zutis	Eel	anguila	la	f	las anguilas	n	R2-DUP		
+D0722	1	b1:1412	Jahrestag	B1	gadadiena	Anniversary	aniversario	el	m	los aniversarios	n	R2-DUP		
+D0722		b1:1429	Jubiläum	B1	jubileja	Anniversary	aniversario	el	m	los aniversarios	n	R2-DUP		Hier ein besonders gefeierter Jahrestag.
+D0723	1	b1:3151	vorig	B1	iepriekšējais	The previous one	anterior				adj			
+D0723		b1:645	ehemalig	B1	bijušais	The former	anterior				adj	R2-SYN		Bezeichnet eine frühere Stellung oder einen früheren Zustand.
+D0724	1	b1:2783	Strauch	B1	krūms	Bush	arbusto	el	m	los arbustos	n	R2-DUP		
+D0724		b1:531	Busch	B1	krūms	Bush	arbusto	el	m	los arbustos	n	R2-DUP		
+D0725	1	b1:1518	klarkommen	B1	tikt galā	To cope	arreglárselas				v	R2-DUP		
+D0725		b1:3776	zurechtkommen	B1	tikt galā	To cope	arreglárselas				v	R2-DUP		
+D0726	1	b1:1556	knüllen	B1	burzīt	To wrinkle	estrujar				v	R2-SYN		Etwa Papier in der Hand zusammenknüllen.
+D0726		b1:2198	quetschen	B1	saspiest	Squeeze	estrujar				v			
+D0727	1	b1:193	Aufzug	B1	lifts	Lift	ascensor	el	m	los ascensores	n	R2-DUP		
+D0727		b1:3551	Lift	B1	lifts	Lift	ascensor	el	m	los ascensores	n	R2-DUP		
+D0728	1	b1:2611	sichern	B1	nodrošināt	To secure	asegurar				v	R2-DUP		
+D0728		b1:3102	versichern	B1	apdrošināt	To insure	asegurar				v	R2-DUP		Hier eine Versicherung abschließen.
+D0728		b1:80	absichern	B1	nodrošināt	To secure / safeguard	asegurar				v	R2-DUP		Gegen ein Risiko absichern.
+D0729	1	b1:3487	garantieren	B1	garantēt	To guarantee	garantizar				v	R2-DUP		
+D0729		b2:2416	sicherstellen	B2	nodrošināt	To ensure	garantizar				v	R2-SYN		Dafür sorgen, dass etwas tatsächlich geschieht.
+D0729		c1:1	gewährleisten	C1	nodrošināt	To ensure	garantizar				v	R2-DUP		
+D0730	1	b1:2451	schlau	B1	viltīgs	Cunning	astuto				adj	R2-DUP		
+D0730		b2:1251	listig	B2	viltīgs	Cunning	astuto				adj	R2-DUP		
+D0731	1	b1:2503	schnüren	B1	sasiet	Bind	atar				v	R2-DUP		
+D0731		b1:446	binden	B1	sasiet	Bind	atar				v	R2-DUP		
+D0732	1	b1:139	Anschlag	B1	atentāts	Assassination	atentado	el	m	los atentados	n	R2-DUP		
+D0732		b2:2781	Attentat	B2	atentāts	Assassination attempt	atentado	el	m	los atentados	n	R2-DUP		
+D0733	1	b1:174	Athletik	B1	atlētika	Athletics	atletismo	el	m		n	R2-DUP		
+D0733		c1:104	Leichtathletik	C1	vieglatlētika	Athletics	atletismo	el	m		n	R2-DUP		
+D0734	1	b1:2188	quälen	B1	mocīt	Torment	atormentar				v	R2-DUP		
+D0734		b2:2634	plagen	B2	mocīt	To torment	atormentar				v	R2-DUP		
+D0735	1	b1:1989	Nordlicht	B1	ziemeļblāzma	Northern lights	aurora boreal	la	f	las auroras boreales	n	R3-EXPR		
+D0735		b1:2135	Polarlicht	B1	ziemeļblāzma	Northern lights	aurora boreal	la	f	las auroras boreales	n	R3-EXPR		
+D0736	1	b1:2746	Stewardess	B1	stjuarte	Flight attendant	auxiliar de vuelo	la	f	las auxiliares de vuelo	n	R3-EXPR		
+D0736		b1:3656	Steward	B1	stjuarts	Steward	auxiliar de vuelo	el	m	los auxiliares de vuelo	n	R3-EXPR		
+D0737	1	b1:452	blamieren	B1	apkaunot	To shame	avergonzar				v	R2-DUP		
+D0737		b2:201	beschämen	B2	apkaunot	To shame	avergonzar				v	R2-DUP		
+D0738	1	b1:2000	Nutzen	B1	labums	Benefit	beneficio	el	m	los beneficios	n			
+D0738		b1:2167	Profit	B1	peļņa	Profit	beneficio	el	m	los beneficios	n	R2-SYN		Finanzieller Überschuss eines Geschäfts.
+D0739	1	b1:1044	Geldschein	B1	naudaszīme	Banknote	billete de banco	el	m	los billetes de banco	n	R3-EXPR		
+D0739		b1:242	Banknote	B1	banknote	Banknote	billete de banco	el	m	los billetes de banco	n	R3-EXPR		
+D0740	1	b1:2681	sperren	B1	bloķēt	To block	bloquear				v	R2-DUP		
+D0740		b1:466	blockieren	B1	bloķēt	To block	bloquear				v	R2-DUP		
+D0741	1	b1:3530	Kloß	B1	klimpa	Dumpling	bola de masa	la	f	las bolas de masa	n	R3-EXPR		
+D0741		b1:3532	Knödel	B1	klimpa	Dumpling	bola de masa	la	f	las bolas de masa	n	R3-EXPR		
+D0742	1	b1:2183	Pumpe	B1	sūknis	Pump	bomba	la	f	las bombas	n	R2-DUP		Hier eine Pumpe.
+D0742		b1:478	Bombe	B1	bumba	Bomb	bomba	la	f	las bombas	n	R2-DUP		Hier ein Sprengkörper.
+D0743	1	b1:3426	betrunken	B1	piedzēries	Drunk	borracho				adj	R2-DUP		
+D0743		b2:2492	besoffen	B2	piedzēries	Drunk	borracho				adj	R2-DUP		
+D0744	1	b1:2912	Tresor	B1	seifs	A safe	caja fuerte	la	f	las cajas fuertes	n	R3-EXPR		
+D0744		b2:2362	Safe	B2	seifs	Safe	caja fuerte	la	f	las cajas fuertes	n	R3-EXPR		
+D0745	1	b1:2521	Schubfach	B1	atvilktne	Drawer	cajón	el	m	los cajones	n	R2-DUP		
+D0745		b2:2524	Schublade	B2	atvilktne	Drawer	cajón	el	m	los cajones	n	R2-DUP		
+D0746	1	b1:3189	sich wärmen	B1	sasildīties	To warm up	calentarse				v	R2-DUP		Hier sich an einer Wärmequelle aufwärmen.
+D0746		b1:792	sich erhitzen	B1	sakarst	Heat up	calentarse				v	R2-DUP		Hier heiß werden, etwa ein Gerät.
+D0746		b1:828	sich erwärmen	B1	sasilt	Warm up	calentarse				v	R2-DUP		Hier langsam wärmer werden.
+D0747	1	b1:2196	Quergasse	B1	šķērsiela	Cross street	calle transversal	la	f	las calles transversales	n	R3-EXPR		
+D0747		b1:2197	Querstraße	B1	šķērsiela	Cross street	calle transversal	la	f	las calles transversales	n	R3-EXPR		
+D0748	1	b1:858	Fahrbahn	B1	ielas braucamā daļa	Carriageway • Roadway	calzada	la	f	las calzadas	n	R2-DUP		
+D0748		b2:752	Fahrdamm	B2	brauktuve	Carriageway • Roadway	calzada	la	f	las calzadas	n	R2-DUP		
+D0749	1	b1:3547	Laster	B1	kravas automašīna	Lorry	camión	el	m	los camiones	n	R2-DUP		
+D0749		c1:102	Lastkraftwagen	C1	smagā automašīna	Lorry	camión	el	m	los camiones	n	R2-DUP		
+D0750	1	b1:1457	Wahlkampagne	B1	vēlēšanu kampaņa	Election campaign	campaña electoral	la	f	las campañas electorales	n	R3-EXPR		
+D0750		b2:2020	Wahlkampf	B2	vēlēšanu cīņa	Election campaign	campaña electoral	la	f	las campañas electorales	n	R3-EXPR		
+D0751	1	b1:857	Fähigkeit	B1	spējas	Ability	capacidad	la	f	las capacidades	n	R2-DUP		
+D0751		b2:1167	Kapazität	B2	ražotspēja • jauda • tilpums • ietilpība	Production capacity • Capacity • Volume	capacidad	la	f	las capacidades	n	R2-DUP		Auch Fassungsvermögen oder Produktionsleistung.
+D0751		b2:1494	Rauminhalt	B2	tilpums	Volume	capacidad	la	f	las capacidades	n	R2-SYN		
+D0752	1	b1:2935	tüchtig	B1	spējīgs	Able	competente				adj	R2-SYN		Tüchtig im Sinn von fachlich fähig.
+D0752		b1:3780	zuständig	B1	atbildīgs	Responsible	competente				adj	R2-SYN		
+D0752		b2:1189	kompetent	B2	kompetents • lietpratīgs	Competent • Proficient	competente				adj			
+D0753	1	b1:856	fähig	B1	spējīgs	Able	capaz				adj	R2-DUP		
+D0753		c2:208	imstande	C2	spējīgs	Able	capaz				adj	R2-DUP		
+D0753		c2:209	im Stande	C2	spējīgs	Able	capaz				adj	R2-DUP		
+D0754	1	b1:1210	Hauptmann	B1	kapteinis	The captain	capitán	el	m	los capitanes	n	R2-DUP		:Hier ein militärischer Rang.
+D0754		b1:1469	Kapitän	B1	kapteinis	The captain	capitán	el	m	los capitanes	n	R2-DUP		:Hier Kapitän eines Schiffs oder einer Mannschaft.
+D0755	1	b1:1702	Ladung	B1	krava	Cargo	carga	la	f	las cargas	n	R2-DUP		
+D0755		b1:1727	Last	B1	slogs	A burden	carga	la	f	las cargas	n	R2-DUP		Hier eine Belastung oder Bürde.
+D0755		b1:328	Belastung	B1	slodze	Load	carga	la	f	las cargas	n	R2-DUP		Hier Belastung, beispielsweise im technischen Sinn.
+D0755		b2:318	Bürde	B2	nasta • slogs	Burden	carga	la	f	las cargas	n	R2-DUP		Hier wörtliche oder übertragene Bürde.
+D0755		b2:844	Fuhre	B2	vezums • krava	Cartload • Load	carga	la	f	las cargas	n	R2-DUP		Hier eine ganze Wagenladung.
+D0756	1	b1:1474	Karneval	B1	karnevāls	Carnival	carnaval	el	m	los carnavales	n	R2-DUP		
+D0756		b1:867	Fasching	B1	karnevāls	Carnival	carnaval	el	m	los carnavales	n	R2-DUP		
+D0757	1	b1:2522	Schubkarren	B1	ķerra	Wheelbarrow	carretilla	la	f	las carretillas	n	R2-DUP		
+D0757		c1:566	Karren	C1	ķerra	Wheelbarrow	carretilla	la	f	las carretillas	n	R2-DUP		
+D0758	1	b1:705	Einschreiben	B1	ierakstīta vēstule	Registered letter	carta certificada	la	f	las cartas certificadas	n	R3-EXPR		
+D0758		c1:285	Einschreibebrief	C1	ierakstīta vēstule	Registered letter	carta certificada	la	f	las cartas certificadas	n	R3-EXPR		
+D0759	1	b1:2776	strafen	B1	sodīt	To punish	castigar				v	R2-DUP		
+D0759		b1:399	bestrafen	B1	sodīt	To punish	castigar				v	R2-DUP		
+D0760	1	b1:2815	Sturz	B1	kritiens	Fall	caída	la	f	las caídas	n	R2-DUP		
+D0760		b2:69	Absturz	B2	nogāšanās • kritiens	Fall	caída	la	f	las caídas	n	R2-DUP		Baulicher oder körperlicher Sturz. Bei einem Flugzeug auch accidente aéreo.
+D0761	1	b1:1609	Kraftwerk	B1	spēkstacija	Power station	central eléctrica	la	f	las centrales eléctricas	n	R3-EXPR		
+D0761		c1:291	Elektrizitätswerk	C1	elektrostacija	Power station	central eléctrica	la	f	las centrales eléctricas	n	R3-EXPR		
+D0762	1	b1:1285	hobeln	B1	ēvelēt	To plane	cepillar				v	R2-DUP		Hier Holz mit einem Hobel glätten.
+D0762		b1:530	bürsten	B1	sukāt	To brush	cepillar				v	R2-DUP		Hier mit einer Bürste bearbeiten.
+D0763	1	b1:2960	sich überzeugen	B1	pārliecināties	Make sure	cerciorarse				v	R2-DUP		
+D0763		c1:507	sich vergewissern	C1	pārliecināties	Make sure	cerciorarse				v	R2-DUP		
+D0764	1	b1:1031	Gehirn	B1	smadzenes	The brain	cerebro	el	m	los cerebros	n	R2-DUP		
+D0764		b1:1279	Hirn	B1	smadzenes	The brain	cerebro	el	m	los cerebros	n	R2-DUP		
+D0765	1	b1:2106	Pfütze	B1	peļķe	A puddle	charco	el	m	los charcos	n	R2-DUP		
+D0765		b1:2252	Regenpfütze	B1	peļķe	A puddle	charco	el	m	los charcos	n	R2-DUP		
+D0766	1	b1:1454	Kamin	B1	kamīns	Fireplace	chimenea	la	f	las chimeneas	n	R2-DUP		Hier der offene Kamin.
+D0766		b1:2508	Schornstein	B1	skurstenis	Chimney	chimenea	la	f	las chimeneas	n	R2-DUP		Hier der Schornstein oder Rauchabzug.
+D0767	1	b1:3745	Wissenschaftler	B1	zinātnieks	Scientist	científico	el	m	los científicos	n			
+D0767		b2:2456	wissenschaftlich	B2	zinātnisks	Scientific	científico				adj			
+D0767		b2:908	Gelehrte	B2	zinātnieks	Scholar	científico	el	m	los científicos	n			
+D0768	1	b1:1631	Kreislauf	B1	cirkulācija	Circulation	circulación	la	f	las circulaciones	n	R2-DUP		
+D0768		b2:1792	Umlauf	B2	riņķošana • cirkulācija	Circling • Circulation	circulación	la	f	las circulaciones	n	R2-DUP		
+D0769	1	b1:3581	national	B1	nacionāls	National	nacional				adj			
+D0769		c1:480	Staatsangehörige	C1	pavalstnieks	Citizen	nacional	el/la	mf	los/las nacionales	n	R2-SYN		Hier eine Person mit der betreffenden Staatsangehörigkeit.
+D0770	1	b1:3272	zivil	B1	civils	Civilian	civil				adj			
+D0770		b2:2505	Zivilist	B2	civiliedzīvotājs	Civilian	civil	el/la	mf	los/las civiles	n			
+D0771	1	b1:1659	Kunde	B1	klients	Customer	cliente	el/la	mf	los/las clientes	n	R2-DUP		
+D0771		b2:2309	Klient	B2	klients	Client	cliente	el/la	mf	los/las clientes	n	R2-DUP		
+D0771		b2:2406	Mandant	B2	klients (advokāta)	Client	cliente	el/la	mf	los/las clientes	n	R2-DUP		Hier der Klient eines Rechtsanwalts.
+D0772	1	b1:880	feige	B1	gļēvs	Cowardly	cobarde				adj			
+D0772		b2:2246	Feigling	B2	gļēvulis	Coward	cobarde	el/la	mf	los/las cobardes	n			
+D0773	1	b1:1272	hinken	B1	klibot	Limp	cojear				v	R2-DUP		
+D0773		b1:1327	humpeln	B1	klibot	Limp	cojear				v	R2-DUP		
+D0774	1	b1:2546	Schwanz	B1	aste	The tail	cola	la	f	las colas	n	R2-DUP		Hier der Schwanz eines Tieres.
+D0774		b1:3439	Cola	B1	kola	Cola	cola	la	f	las colas	n	R2-DUP		Hier das Erfrischungsgetränk.
+D0775	1	b1:1563	Kollektion	B1	kolekcija	Collection	colección	la	f	las colecciones	n	R2-DUP		
+D0775		b1:2379	Sammlung	B1	kolekcija	Collection	colección	la	f	las colecciones	n	R2-DUP		
+D0776	1	b1:1566	Kolonne	B1	kolonna	Column	columna	la	f	las columnas	n	R2-DUP		Hier eine Reihe von Personen oder Fahrzeugen.
+D0776		b1:2394	Säule	B1	kolonna	Column	columna	la	f	las columnas	n	R2-DUP		Hier eine tragende Säule.
+D0776		b1:2661	Spalte	B1	sleja	Column	columna	la	f	las columnas	n	R2-DUP		Hier eine Text- oder Tabellenspalte.
