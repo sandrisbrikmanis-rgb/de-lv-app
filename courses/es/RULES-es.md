@@ -24,6 +24,11 @@ Mērķis: katram vācu lietotnes vārdam (9 995 ieraksti, `data/a1.js` … `data
 - **R2 — vairāki vācu vārdi → viens spāņu vārds:** ieraksti ar vienādu `grp` ir vienā partijā. Vispirms **meklē precīzāku spāņu sinonīmu**, kas atbilst vācu nozīmes niansei (`ansehen → mirar`, `betrachten → contemplar`, `beobachten → observar`). Sinonīmam jābūt parastam, Spānijā lietotam vārdam, ne retam vai mākslīgam. Ja precīzāka vārda nav — atstāj to pašu spāņu vārdu un `rule` = `R2-DUP` (izlemsim vēlāk; parasti paliek ieraksts ar zemāko līmeni).
 - **R3 — nav viena vārda atbilsmes:** dabiska īsa vārdkopa (`Feierabend → fin de la jornada`) → `rule` = `R3-EXPR`. Tīri vācu kultūras vārds bez spāņu atbilsmes → `rule` = `R3-SKIP` (`es` tukšs).
 
+### Precizējumi pēc izmēģinājuma (es-01)
+- `R2-SYN` liek **tikai** rindai, kurā spāņu vārds atšķiras no grupas kopīgā vārda. Rinda, kas patur kopīgo vārdu: tukšs `rule`, ja tagad tikai tai ir šis vārds; `R2-DUP`, ja tas pats vārds paliek vēl citai rindai.
+- `note` atstāj **tukšu**, ja piezīme neko jaunu nepasaka. Nekādu šablona teikumu („Für diese Bedeutung ist dieselbe …”).
+- Pamazināmās formas (bolsita, abuelito) tikai tad, ja vācu vai LV vārds pats ir pamazināms un spāņu valodā tā saka parasti.
+
 ## 5. Skaidrojošo kartīšu kandidāti (kolonna `card`)
 Atzīmē tikai, ja spāņu vārdā ir kaut kas, kur vācietis vai latvietis kļūdīsies:
 - `PAIR` — divu vārdu pāris, kur jāzina, kuru lietot (ser/estar, saber/conocer, pedir/preguntar, por/para).
