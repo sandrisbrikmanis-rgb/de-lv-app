@@ -51,6 +51,15 @@ def check(nn):
     if [r['id'] for r in orows] != [r['id'] for r in irows]:
         E['id secība/skaits'].append(f'ievadē {len(irows)}, izvadē {len(orows)}')
     imap = {r['id']: r for r in irows}
+    # Vai rezultāts nav vienkārši pārkopēts es_old?
+    def norm(s): return re.sub(r'^(el|la|los|las|un|una|unos|unas) ', '', s.strip().lower())
+    same = sum(1 for r in orows if r['id'] in imap and
+               [norm(x) for x in split(r['es'])] == [norm(x) for x in imap[r['id']]['es_old'].split('•')][:len(split(r['es']))] and
+               len(imap[r['id']]['es_old'].split('•')) == len(split(r['es'])))
+    changed_grp = sum(1 for r in orows if r['id'] in imap and imap[r['id']]['grp'] and
+                      norm(split(r['es'])[0] if r['es'] else '') != norm(imap[r['id']]['es_old'].split('•')[0]))
+    ngrp = sum(1 for r in irows if r['grp'])
+    probs.append(f'| es = es_old: {same}/{len(orows)} ({100*same//max(1,len(orows))}%) | grupās mainīti: {changed_grp}/{ngrp}')
     for r in orows:
         k = f"{r['id']} {r['de']}"
         src = imap.get(r['id'])
