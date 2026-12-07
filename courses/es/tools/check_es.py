@@ -68,6 +68,9 @@ def check(nn):
         if r['rule'] not in RULES: E['rule kods'].append(f"{k}: {r['rule']}")
         if r['card'] not in CARDS: E['card kods'].append(f"{k}: {r['card']}")
         if len(r['note']) > 120: W['note > 120'].append(k)
+        for fld in ('es','es_plural','es_article'):
+            if re.search(r"[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ ,/'•¡!¿?.-]", r[fld]): E['neatļautas zīmes '+fld].append(f"{k}: {r[fld]}")
+        if any(len(w.split()) > 4 for w in split(r['es'])): W['garš izteiciens (> 4 vārdi)'].append(f"{k}: {r['es']}")
         if r['rule'] == 'R3-SKIP':
             if r['es']: E['R3-SKIP ar es'].append(k)
             continue
