@@ -1,0 +1,481 @@
+id	de	es	es_article	es_gender	es_plural	pos	rule	card	note
+b1:1350	inbegriffen	incluido				adj	R2-DUP		
+b1:3453	einschließlich	con inclusión de				prep	R3-EXPR		
+b1:3514	inklusive	inclusive				prep	R2-SYN		
+b1:662	einbegriffen	incluido				adj	R2-DUP		
+b2:552	eingerechnet	incluido en el cálculo				adj	R3-EXPR		
+b1:3003	unglaublich	increíble				adj			
+b2:2568	unfassbar	inconcebible				adj	R2-SYN		
+b1:2989	unbequem	incómodo				adj			
+b2:1813	unbehaglich	desasosegado				adj	R2-SYN		
+b1:2591	selbstständig	autónomo				adj	R2-SYN		
+b1:2986	unabhängig	independiente				adj			
+b1:1276	Hinweis	indicación	la	f	las indicaciones	n			
+b1:21	Angabe	referencia	la	f	las referencias	n	R2-SYN		
+b1:22	angeben	indicar				v			
+b1:3221	weisen	señalar				v	R2-SYN		
+b2:84	andeuten	insinuar				v	R2-SYN		
+b1:1354	individuell	individual				adj			
+b1:723	einzeln	separado				adj	R2-SYN		
+b1:665	eindeutig	inequívoco				adj	R2-DUP		
+c2:3	unmissverständlich	inequívoco				adj	R2-DUP		
+b1:2993	unendlich	infinito				adj			
+b1:746	endlos	interminable				adj	R2-SYN		
+b1:1358	Inflation	inflación	la	f		n			
+c1:339	Geldentwertung	depreciación monetaria	la	f	las depreciaciones monetarias	n	R3-EXPR		
+b1:797	sich erkundigen	informarse				v			
+b2:1789	sich umhören	preguntar por ahí				v	R3-EXPR		
+b1:1361	Informatik	informática	la	f		n			
+c2:96	Computerwissenschaft	ciencias de la computación	las	f	las ciencias de la computación	n	R3-EXPR		
+b1:3061	Vergehen	infracción	la	f	las infracciones	n	R2-DUP		
+b2:1890	Vergehen	infracción	la	f	las infracciones	n	R2-DUP		
+b1:3454	einzahlen	ingresar				v			
+b2:568	einliefern	llevar				v	R2-SYN		
+b1:3455	Einzahlung	ingreso	el	m	los ingresos	n			
+b1:689	Einkommen	renta	el	m	los rentas	n	R2-SYN		
+b1:1374	Inschrift	inscripción	la	f	las inscripciones	n			
+b1:186	Aufschrift	rótulo	el	m	los rótulos	n	R2-SYN		
+b1:673	einfügen	insertar				v			
+b1:691	einlegen	meter				v	R2-SYN		
+b1:1378	Inspiration	inspiración	la	f	las inspiraciones	n			
+b2:548	Eingebung	ocurrencia	la	f	las ocurrencias	n	R2-SYN		Die Bedeutung Inspiration bleibt bei diesem Stichwort offen.
+b1:119	Anlage	instalación	la	f	las instalaciones	n			
+b1:700	Einrichtung	equipamiento	el	m	los equipamientos	n	R2-SYN		
+b1:1381	Institut	instituto	el	m	los institutos	n			
+b1:2008	Oberschule	instituto de secundaria	el	m	los institutos de secundaria	n	R3-EXPR		
+b1:160	anweisen	instruir				v	R2-DUP		
+b2:1848	unterweisen	instruir				v	R2-DUP		
+b1:216	Austausch	intercambio	el	m	los intercambios	n			
+b1:2863	Tausch	canje	el	m	los canjes	n	R2-SYN		
+b1:1368	Inland	territorio nacional	el	m	los territorios nacionales	n	R3-EXPR		
+b1:1370	Innere	interior	el	m	los interiores	n			
+b1:1372	innerlich	interior				adj	R2-SYN		
+b1:1386	intern	interno				adj			
+b1:278	befragen	preguntar				v	R2-SYN		
+b2:1898	verhören	interrogar				v			
+b1:3015	unterbrechen	interrumpir				v			
+b1:40	abbrechen	suspender				v	R2-SYN		
+b1:675	Einführung	introducción	la	f	las introducciones	n	R2-DUP		
+b1:692	Einleitung	introducción	la	f	las introducciones	n	R2-DUP		
+b1:2731	stecken	clavar				v	R2-SYN		
+b1:674	einführen	implantar				v	R2-SYN		
+b1:927	Flut	marea alta	la	f	las mareas altas	n	R3-EXPR		
+b2:1144	Hochwasser	crecida	la	f	las crecidas	n	R2-SYN		
+c1:161	Überschwemmung	inundación	la	f	las inundaciones	n			
+b1:3702	ungewöhnlich	inusual				adj			
+c1:36	außergewöhnlich	extraordinario				adj	R2-SYN		
+b1:775	erfinden	inventar				v			
+b2:2352	ausdenken	idear				v	R2-SYN		
+b1:3025	Untersuchung	investigación	la	f	las investigaciones	n	R2-DUP		
+b1:3479	Forschung	investigación	la	f	las investigaciones	n	R2-DUP		
+b1:3613	Recherche	documentación	la	f		n	R2-SYN		
+b1:935	Forscher	investigador	el/la	mf	los/las investigadores	n	R2-DUP		
+b2:2828	Ermittler	investigador	el	m	los investigadores	n	R2-DUP		Hier ist ein Ermittler gemeint, kein Forscher.
+b1:3024	untersuchen	examinar				v	R2-SYN		
+b1:934	forschen	investigar				v			
+b2:2753	recherchieren	documentarse				v	R2-SYN		
+b2:691	ermitteln	averiguar				v	R2-SYN		
+b1:2001	nutzlos	inútil				adj			
+b2:1831	unnütz	innecesario				adj	R2-SYN		Die Bedeutungen unbrauchbar und vergeblich bleiben offen.
+b1:1006	gedankenlos	irreflexivo				adj			
+b2:1810	unbedacht	imprudente • precipitado				adj	R2-DUP		
+b2:1852	unüberlegt	imprudente				adj	R2-DUP		Die Bedeutung leichtfertig bleibt offen.
+b1:3012	unregelmäßig	irregular				adj			
+b2:1507	regellos	desordenado				adj	R2-SYN		Die Bedeutung regellos im Sinne von ungeregelt bleibt offen.
+b1:3313	Chef	jefe • gerente	el • el/la	m • mf	los jefes • los/las gerentes	n	R2-DUP		
+b2:2170	Boss	jefe	el	m	los jefes	n	R2-DUP		
+b1:2569	Schwur	juramento	el	m	los juramentos	n	R2-DUP		
+b2:518	Eid	juramento	el	m	los juramentos	n	R2-DUP		
+b1:2564	schwören	jurar				v	R2-DUP		
+b2:206	beschwören	jurar • implorar				v	R2-DUP		Die erste Entsprechung umfasst auch die Bekräftigung durch einen Eid.
+b1:1072	Gerechtigkeit	justicia	la	f		n			
+c1:401	Justiz	poder judicial	el	m	los poderes judiciales	n	R3-EXPR		
+b1:2243	rechtfertigen	justificar				v			
+b1:300	begründen	fundamentar				v	R2-SYN		
+b1:1692	Labor	laboratorio	el	m	los laboratorios	n	R2-DUP		
+b1:1693	Laboratorium	laboratorio	el	m	los laboratorios	n	R2-DUP		
+b1:3450	Einbrecher	ladrón	el	m	los ladrones	n	R2-DUP		Der deutsche Ausdruck bezeichnet einen Dieb, der in ein Gebäude einbricht.
+b1:586	Dieb	ladrón	el	m	los ladrones	n	R2-DUP		
+b1:260	bedauern	lamentar				v	R2-DUP		
+c1:217	beklagen	lamentar • quejarse				v	R2-DUP		Trauern und jemanden beweinen bleiben offen.
+b1:518	Büchse	lata	la	f	las latas	n	R2-DUP		
+b1:601	Dose	lata	la	f	las latas	n	R2-DUP		
+b1:1744	legal	legal				adj	R2-DUP		
+b2:1497	rechtmäßig	legítimo				adj	R2-SYN		
+c1:76	gesetzlich	legal				adj	R2-DUP		
+b1:2373	Sage	leyenda	la	f	las leyendas	n	R2-DUP		
+b2:2326	Legende	leyenda	la	f	las leyendas	n	R2-DUP		
+b1:280	Befreiung	liberación	la	f	las liberaciones	n			
+b2:618	Entbindung	exención • parto	la • el	f • m	las exenciones • los partos	n	R2-SYN		
+b1:279	befreien	liberar				v	R2-DUP		
+b1:946	freilassen	soltar				v	R2-SYN		
+b2:2821	freigeben	liberar				v	R2-DUP		
+b1:298	begrenzen	limitar				v			
+b1:704	einschränken	restringir				v	R2-SYN		
+b2:558	eingrenzen	delimitar				v	R2-SYN		
+b1:114	angrenzen	lindar con				v	R3-EXPR		
+b1:1141	grenzen	lindar con				v	R3-EXPR		
+b1:1650	Krüppel	discapacitado físico	el	m	los discapacitados físicos	n	R3-EXPR	USAGE	Das deutsche Stichwort ist abwertend.
+c1:567	Krüppel	discapacitado físico	el	m	los discapacitados físicos	n	R3-EXPR	USAGE	Das deutsche Stichwort ist abwertend.
+b1:2641	sogenannt	llamado				adj			
+b2:1360	namens	de nombre • en nombre de				prep	R2-SYN	PAIR	Unterscheidet Namensangabe und Handeln im Auftrag.
+b1:164	Appell	llamamiento	el	m	los llamamientos	n			
+b2:99	Aufruf	convocatoria	la	f	las convocatorias	n	R2-SYN		
+b1:1760	leisten	realizar				v	R2-SYN		
+b1:628	durchführen	ejecutar				v	R2-SYN		
+b2:2364	durchziehen	llevar hasta el final				v	R3-EXPR		
+b1:2043	örtlich	local				adj			
+b1:678	einheimisch	autóctono				adj	R2-SYN		
+b1:2315	Ringen	lucha	la	f		n	R2-SYN		
+b1:2316	Ringkampf	lucha libre	la	f		n	R3-EXPR		
+b1:1460	kämpfen	luchar				v			
+b1:2314	ringen	forcejear				v	R2-SYN		
+b1:914	Flitterwochen	luna de miel	la	f	las lunas de miel	n	R3-EXPR		
+c1:86	Hochzeitsreise	viaje de novios	el	m	los viajes de novios	n	R3-EXPR		
+b1:961	Führer	guía • dirigente	el/la • el	mf • m	los/las guías • los dirigentes	n	R2-SYN		Die sachliche Bedeutung Reiseführer bleibt offen.
+b2:1225	Leader	líder	el/la	mf	los/las líderes	n			
+b1:925	flüssig	líquido				adj			
+b1:926	Flüssigkeit	líquido	el	m	los líquidos	n			
+b1:1815	Magie	magia	la	f		n			
+b2:2281	Zauber	encanto	el	m	los encantos	n	R2-SYN		
+b2:2835	Zauberei	hechicería	la	f		n	R2-SYN		
+b1:919	fluchen	decir palabrotas				v	R3-EXPR		
+b2:2257	verfluchen	maldecir				v			
+b1:1016	gefleckt	moteado				adj	R2-DUP		
+b2:798	fleckig	manchado • moteado				adj	R1		
+b1:1663	Kundgebung	concentración	la	f	las concentraciones	n	R2-SYN		
+b1:574	Demonstration	manifestación	la	f	las manifestaciones	n			
+b1:1191	Handbuch	manual	el	m	los manuales	n			
+b2:1238	Leitfaden	guía	la	f	las guías	n	R2-SYN		
+b1:3045	verblühen	dejar de florecer				v	R3-EXPR		
+b1:3226	welken	marchitarse				v			
+b2:1917	verkümmern	atrofiarse				v	R2-SYN		
+b1:1850	Matrose	marinero	el/la	mf	los/las marineros	n			
+b1:2575	Seemann	marino	el/la	mf	los/las marinos	n	R2-SYN		
+b1:1844	Masse	masa	la	f	las masas	n	R2-DUP		
+b1:2867	Teig	masa	la	f	las masas	n	R2-DUP		
+b1:2896	töten	matar				v	R2-DUP		
+b2:1177	killen	matar				v	R2-DUP		
+b2:2164	umbringen	matar				v	R2-DUP		
+b1:1004	Gebüsch	matorral	el	m	los matorrales	n			
+b2:395	Dickicht	espesura	la	f	las espesuras	n	R2-SYN		
+b2:965	Gestrüpp	maleza	el	m	los malezas	n	R2-SYN		
+b1:1926	mündig	mayor de edad				adj	R3-EXPR		
+b1:3142	volljährig	mayor de edad				adj	R3-EXPR		
+b1:1169	Haarbüschel	mechón de pelo	el	m	los mechones de pelo	n	R3-EXPR		
+b1:2779	Strähne	mechón	el	m	los mechones	n	R2-SYN		
+b1:1843	Maß	medida	la	f	las medidas	n	R2-DUP		
+b1:1848	Maßnahme	medida	la	f	las medidas	n	R2-DUP		
+b1:3326	verbessern	mejorar • corregir				v	R2-DUP		
+b1:391	bessern	mejorar				v	R2-DUP		
+b1:392	sich bessern	mejorarse				v	R2-SYN		
+b1:827	erwähnen	mencionar				v			
+b2:17	anführen	citar • encabezar				v	R2-SYN		
+b1:711	einstecken	meter • insertar				v	R1		
+b2:2526	reinziehen	arrastrar hacia dentro				v	R3-EXPR		
+b1:1878	Mischung	mezcla	la	f	las mezclas	n	R2-DUP		
+b2:917	Gemisch	mezcla	la	f	las mezclas	n	R2-DUP		
+b1:1877	Mine	mina	la	f	las minas	n			
+b2:194	Bergwerk	explotación minera • pozo minero	la • el	f • m	las explotaciones mineras • los pozos mineros	n	R2-SYN		
+b1:1879	miserabel	pésimo				adj	R2-SYN		
+b2:2695	armselig	miserable				adj		USAGE	Bei Sachen bedeutet es auch armselig oder dürftig.
+b1:3634	selber	mismo				pron	R2-DUP		
+b1:578	derselbe	el mismo				pron	R3-EXPR		
+b2:2655	selbe	el mismo				pron	R3-EXPR		
+b1:1906	Moral	moral	la	f		n			
+b2:1647	sittlich	virtuoso				adj	R2-SYN		
+b2:2480	moralisch	moral				adj			
+b1:2741	sterblich	mortal				adj			
+b1:2890	tödlich	letal				adj	R2-SYN		
+b1:421	bewegen	mover				v			
+b2:1934	versetzen	trasladar				v	R2-SYN		
+b1:422	Bewegung	movimiento	el	m	los movimientos	n			
+b2:1511	Regung	impulso • emoción	el • la	m • f	los impulsos • las emociones	n	R2-SYN		Die rein körperliche Bewegung bleibt offen.
+b1:1448	Kai	muelle	el	m	los muelles	n			
+b1:2108	Pier	espigón	el	m	los espigones	n	R2-SYN		
+b1:2705	Sprungfeder	resorte	el	m	los resortes	n	R2-SYN		
+b1:3659	Strafzettel	multa de tráfico	la	f	las multas de tráfico	n	R3-EXPR		
+b2:903	Geldbuße	multa	la	f	las multas	n			
+b1:1992	Not	penuria	la	f	las penurias	n	R2-SYN		
+b1:259	Bedarf	necesidad	la	f	las necesidades	n	R2-DUP		
+b1:268	Bedürfnis	necesidad	la	f	las necesidades	n	R2-DUP		
+b1:1986	Niveau	nivel	el	m	los niveles	n	R2-DUP		
+b2:2138	Level	nivel	el	m	los niveles	n	R2-DUP		
+b1:1991	Norm	norma	la	f	las normas	n			
+b1:3159	Vorschrift	reglamento	el	m	los reglamentos	n	R2-SYN		
+b1:144	ansehnlich	considerable				adj	R2-SYN		
+b1:2171	prominent	destacado				adj	R2-SYN		
+b2:1307	merklich	perceptible				adj	R2-SYN		
+b2:2562	bemerkenswert	notable				adj			
+b2:679	erheblich	importante				adj	R2-SYN		
+c1:207	beachtenswert	reseñable				adj	R2-SYN		
+b1:1660	Kunde	noticia	la	f	las noticias	n			
+b1:1978	Neuigkeit	novedad	la	f	las novedades	n	R2-SYN		
+b1:1862	Meldung	notificación	la	f	las notificaciones	n			
+b1:1885	Mitteilung	comunicado	el	m	los comunicados	n	R2-SYN		
+b1:1977	Neuheit	novedad	la	f	las novedades	n			
+b2:1374	Neuerscheinung	novedad editorial	la	f	las novedades editoriales	n	R3-EXPR		
+b1:1954	Nacken	nuca	la	f	las nucas	n	R2-DUP		
+b2:926	Genick	nuca	la	f	las nucas	n	R2-DUP		
+b1:308	behindern	obstaculizar				v			
+b2:1090	hemmen	frenar • retrasar				v	R2-SYN		
+b1:330	belegt	ocupado				adj			
+b1:376	beschäftigt	atareado				adj	R2-SYN		
+b1:329	belegen	ocupar				v			
+b1:386	besetzen	tomar				v	R2-SYN		Gemeint ist das Besetzen eines Ortes.
+b1:1658	sich kümmern	ocuparse de				v	R3-EXPR		
+b2:149	sich befassen	dedicarse a				v	R3-EXPR		
+b1:2017	offiziell	oficial				adj	R2-DUP		
+b1:2018	Offizier	oficial	el/la	mf	los/las oficiales	n	R2-DUP		
+b2:400	dienstlich	oficial				adj	R2-DUP		
+b2:954	Geselle	oficial • ayudante	el • el/la	m • mf	los oficiales • los/las ayudantes	n	R2-DUP		Junger Mann bleibt offen. Oficial bezeichnet hier den ausgebildeten Handwerker.
+b1:449	bieten	ofrecer				v	R2-DUP		
+b2:2108	bieten	ofrecer • proporcionar				v	R2-DUP		
+b2:2109	anbieten	ofrecer				v	R2-DUP		
+b1:137	Anschauung	concepción	la	f	las concepciones	n	R2-SYN		
+b1:145	Ansicht	opinión	la	f	las opiniones	n	R2-DUP		
+b1:2724	Standpunkt	punto de vista	el	m	los puntos de vista	n	R3-EXPR		
+b1:5	Meinung	opinión	la	f	las opiniones	n	R2-DUP		
+b2:660	Erachten	parecer	el	m	los pareceres	n	R2-SYN		
+b1:170	arrangieren	coordinar				v	R2-SYN		
+b1:3323	organisieren	organizar				v			
+c1:167	veranstalten	celebrar				v	R2-SYN		
+b1:2045	östlich	oriental				adj	R2-DUP		
+b2:1416	orientalisch	oriental				adj	R2-DUP		
+b1:1254	Herkunft	procedencia	la	f	las procedencias	n	R2-SYN		
+b2:1863	Ursprung	origen	el	m	los orígenes	n		FORM	Der Wortakzent verschiebt sich im Plural.
+b2:64	Abstammung	ascendencia	la	f	las ascendencias	n	R2-SYN		
+b1:1976	Nessel	ortiga	la	f	las ortigas	n	R2-DUP		
+b1:501	Brennnessel	ortiga	la	f	las ortigas	n	R2-DUP		
+b1:622	Dunkelheit	oscuridad	la	f		n			
+b2:789	Finsternis	tinieblas	las	f	las tinieblas	n	R2-SYN		Die Bedeutung Finsternis als Eklipse bleibt offen.
+b1:1707	Hörer	oyente	el/la	mf	los/las oyentes	n	R2-DUP		
+b1:3286	Zuhörer	oyente	el/la	mf	los/las oyentes	n	R2-DUP		
+b1:953	friedlich	tranquilo				adj	R2-SYN		
+b2:836	friedfertig	pacífico				adj			Die Bedeutung genügsam bleibt offen.
+b1:2225	Ratenzahlung	pago a plazos	el	m	los pagos a plazos	n	R3-EXPR		
+b1:2873	Teilzahlung	pago fraccionado	el	m	los pagos fraccionados	n	R3-EXPR		
+b1:283	befühlen	palpar				v			
+b1:2844	tasten	tantear				v	R2-SYN		
+b1:1713	Lampenschirm	pantalla de lámpara	la	f	las pantallas de lámpara	n	R3-EXPR		
+b1:443	Bildschirm	pantalla	la	f	las pantallas	n			
+b1:1903	Moor	turbera	la	f	las turberas	n	R2-SYN		
+b2:2696	Sumpf	pantano	el	m	los pantanos	n			
+b1:2871	teils	en parte				adv	R3-EXPR		
+b1:2872	teilweise	parcialmente				adv			
+b1:3126	Verwandte	pariente	el	m	los parientes	n	R2-DUP		
+b1:3127	Verwandte	pariente	la	f	las parientes	n	R2-DUP		
+b1:2064	Partie	partida	la	f	las partidas	n	R2-DUP		
+b1:47	Abgang	partida	la	f	las partidas	n	R2-DUP		
+b1:625	durchfahren	atravesar				v	R2-SYN		
+b2:479	durchmachen	pasar por • completar				v	R1		Die erste Entsprechung bezeichnet das Durchleben einer Erfahrung.
+b1:2954	übersehen	pasar por alto				v	R3-EXPR		
+b2:1766	übergehen	ignorar • omitir				v	R2-SYN		Die unbeabsichtigte Bedeutung übersehen bleibt offen.
+b1:3018	Unterführung	paso subterráneo	el	m	los pasos subterráneos	n	R3-EXPR		
+c2:67	Straßenunterführung	paso inferior peatonal	el	m	los pasos inferiores peatonales	n	R3-EXPR		
+b1:2104	Pfote	pata	la	f	las patas	n			
+b1:2852	Tatze	zarpa	la	f	las zarpas	n	R2-SYN		
+b1:1232	Heimat	tierra natal	la	f	las tierras natales	n	R3-EXPR		
+b1:3034	Vaterland	patria	la	f	las patrias	n			
+b1:2788	Streife	patrulla policial	la	f	las patrullas policiales	n	R3-EXPR		
+b2:2816	Patrouille	patrulla	la	f	las patrullas	n			
+b1:52	Abhang	pendiente	la	f	las pendientes	n			
+b2:289	Böschung	talud • terraplén	el • el	m • m	los taludes • los terraplenes	n	R2-SYN		
+b1:3072	sich verirren	extraviarse				v	R2-SYN		
+b2:2112	sich verlaufen	perderse				v			
+b1:3130	verzeihen	perdonar				v	R2-DUP		
+b2:2182	vergeben	perdonar				v	R2-DUP		
+b2:2435	verschonen	perdonar la vida				v	R3-EXPR		
+b1:2899	träge	indolente				adj	R2-SYN		
+b1:872	faul	perezoso				adj			
+b1:2722	ständig	permanente				adj			
+b2:822	fortwährend	continuo				adj	R2-SYN		
+b1:2953	überreden	persuadir				v			
+b2:2084	zureden	convencer				v	R2-SYN		
+b1:2308	Riegel	pestillo	el	m	los pestillos	n			
+b2:1575	Schieber	corredera • especulador	la • el/la	f • mf	las correderas • los/las especuladores	n	R2-SYN		Ein Schieber als Riegel lässt sich je nach Bauart als pestillo bezeichnen.
+b1:1172	hacken	picar				v	R2-DUP		
+b1:1430	jucken	picar				v	R2-DUP		
+b1:2402	Schädling	organismo nocivo	el	m	los organismos nocivos	n	R3-EXPR		
+b2:1639	Seuche	epidemia	la	f	las epidemias	n	R2-SYN		
+b1:1444	Kader	plantilla • núcleo	la • el	f • m	las plantillas • los núcleos	n	R1		
+c1:219	Belegschaft	personal	el	m		n	R2-SYN		
+b1:2120	Plast	plástico	el	m		n	R2-DUP		
+b1:3545	Kunststoff	material plástico	el	m	los materiales plásticos	n	R3-EXPR		
+b1:3598	Plastik	plástico	el	m		n	R2-DUP		
+b1:2130	Poesie	poesía	la	f	las poesías	n	R2-DUP		
+b2:394	Dichtung	poesía	la	f	las poesías	n	R2-DUP		
+b1:2078	per	por				prep	R2-DUP		
+b1:2163	pro	por				prep	R2-DUP		
+b1:1964	nebenbei	dicho sea de paso				adv	R3-EXPR		
+b1:2964	übrigens	por cierto				adv	R3-EXPR		
+b1:2146	Position	posición	la	f	las posiciones	n			
+b1:2740	Stellung	situación	la	f	las situaciones	n	R2-SYN		
+b1:2400	Schacht	pozo minero	el	m	los pozos mineros	n	R3-EXPR		
+b1:514	Brunnen	pozo	el	m	los pozos	n			
+b1:3161	Vorsicht	precaución	la	f	las precauciones	n			
+b2:1799	Umsicht	prudencia	la	f		n	R2-SYN		
+b1:2155	präzise	preciso				adj			
+b1:843	exakt	exacto				adj	R2-SYN		
+b1:3170	vorziehen	preferir				v	R2-DUP		
+b1:419	bevorzugen	preferir				v	R2-DUP		
+b1:2159	Presse	prensa	la	f		n			
+b2:452	Druckmaschine	prensa de imprimir	la	f	las prensas de imprimir	n	R3-EXPR		
+b1:2729	Staudamm	presa	la	f	las presas	n			
+b2:340	Damm	dique • terraplén	el • el	m • m	los diques • los terraplenes	n	R2-SYN		Ein dique bezeichnet einen Damm oder ein Sperrbauwerk.
+b1:2154	Präsident	presidente	el	m	los presidentes	n	R2-DUP		
+b1:3162	Vorsitzende	presidente	el	m	los presidentes	n	R2-DUP		
+b1:3160	vorsehen	prever				v			
+b2:2212	absehen	anticipar				v	R2-SYN		
+b1:1159	Grundsatz	principio	el	m	los principios	n	R2-DUP		
+b1:2161	Prinzip	principio	el	m	los principios	n	R2-DUP		
+b1:2719	stammen	proceder				v			
+b2:2283	vorgehen	actuar				v	R2-SYN		
+b1:253	bearbeiten	trabajar				v	R2-SYN		
+b1:3040	verarbeiten	procesar				v			
+b1:3149	Vorgang	proceso	el	m	los procesos	n	R2-DUP		
+b1:59	Ablauf	desarrollo	el	m	los desarrollos	n	R2-SYN		
+c1:126	Prozess	proceso • pleito	el • el	m • m	los procesos • los pleitos	n	R2-DUP		
+b1:1255	herstellen	fabricar				v	R2-SYN		
+b1:2166	produzieren	producir				v			
+b1:835	erzeugen	generar				v	R2-SYN		
+b1:3418	beruflich	profesional				adj	R2-DUP		
+b1:3601	Profi	profesional	el/la	mf	los/las profesionales	n			
+b2:2380	professionell	profesional				adj	R2-DUP		
+b1:932	fördern	promover				v			
+b2:2111	fördern	fomentar • apoyar				v	R2-SYN		
+b1:1165	Gut	bien	el	m	los bienes	n	R2-SYN		
+b1:655	Eigentum	propiedad	la	f	las propiedades	n			
+b2:2279	Besitz	posesión	la	f	las posesiones	n	R2-SYN		
+b1:1363	Inhaber	titular	el/la	mf	los/las titulares	n	R2-SYN		
+b1:656	Eigentümer	propietario	el	m	los propietarios	n			
+b1:130	anregen	sugerir				v	R2-SYN		
+b1:3327	vorschlagen	proponer				v			
+b2:1833	unterbreiten	presentar				v	R2-SYN		
+b1:1333	hüten	guardar				v	R2-SYN		
+b1:2537	schützen	proteger				v	R2-DUP		
+b1:381	beschützen	proteger				v	R2-DUP		
+b2:160	behüten	cuidar				v	R2-SYN		
+c1:563	bewahren	preservar • conservar				v	R2-SYN		
+b1:3153	vorläufig	provisional				adj	R2-DUP		
+b2:1474	provisorisch	provisional				adj	R2-DUP		
+b1:1247	herausgeben	editar				v	R2-SYN		
+c2:70	veröffentlichen	publicar				v			
+b1:2686	Spitze	punta	la	f	las puntas	n			
+b1:3265	Zipfel	extremo	el	m	los extremos	n	R2-SYN		
+b1:1771	Lid	párpado	el	m	los párpados	n	R2-DUP		
+b1:203	Augenlid	párpado	el	m	los párpados	n	R2-DUP		
+b1:3076	Verlust	pérdida	la	f	las pérdidas	n	R2-DUP		
+b1:3353	Schaden	daño • pérdida	el • la	m • f	los daños • las pérdidas	n	R2-SYN		
+b1:382	Beschwerde	queja	la	f	las quejas	n			
+c1:97	Klage	reclamación	la	f	las reclamaciones	n	R2-SYN		
+b1:1418	jammern	lamentarse				v	R2-SYN		
+b1:383	sich beschweren	quejarse				v	R2-DUP		
+c1:98	klagen	quejarse				v	R2-DUP		
+b1:2125	Pleite	quiebra	la	f	las quiebras	n	R2-DUP		
+b2:132	Bankrott	quiebra	la	f	las quiebras	n	R2-DUP		
+b1:67	abnehmen	retirar				v	R2-SYN		
+b2:2241	wegnehmen	quitar				v			
+b2:651	entziehen	privar de • sustraerse a				v	R2-SYN		Die erste Entsprechung deckt auch das Entziehen ab.
+b1:2207	Radioamateur	radioaficionado	el	m	los radioaficionados	n	R2-DUP		
+b2:1487	Radiobastler	radioaficionado	el	m	los radioaficionados	n	R2-DUP		
+b1:1200	Harke	rastrillo	el	m	los rastrillos	n	R2-DUP		
+b1:2242	Rechen	rastrillo	el	m	los rastrillos	n	R2-DUP		
+b1:2789	Streifen	franja	la	f	las franjas	n	R2-SYN		
+b1:2795	Strich	raya	la	f	las rayas	n			
+b1:3612	Realität	realidad	la	f	las realidades	n	R2-DUP		
+b2:2333	Wirklichkeit	realidad	la	f	las realidades	n	R2-DUP		
+b1:2241	realisieren	llevar a cabo				v	R3-EXPR		
+b2:1998	vornehmen	efectuar • proponerse				v	R2-SYN		Die Bedeutung sich an etwas machen bleibt offen.
+c1:535	verwirklichen	materializar				v	R2-SYN		
+b1:61	ablehnen	rechazar				v	R2-DUP		
+b2:2087	zurückweisen	rechazar				v	R2-DUP		
+b2:74	abweisen	rechazar				v	R2-DUP		
+b1:1435	jüngst	recientemente				adv			Die adjektivische Bedeutung jüngst bleibt offen.
+b1:1684	kürzlich	hace poco				adv	R3-EXPR		
+b1:302	Behälter	depósito	el	m	los depósitos	n	R2-SYN		
+b2:886	Gefäß	recipiente • vaso sanguíneo	el • el	m • m	los recipientes • los vasos sanguíneos	n	R1		
+b1:2965	Umbau	remodelación	la	f	las remodelaciones	n	R2-SYN		
+b2:2069	Wiederaufbau	reconstrucción	la	f	las reconstrucciones	n	R2-DUP		
+c1:130	Rekonstruktion	reconstrucción	la	f	las reconstrucciones	n	R2-DUP		
+b1:31	Andenken	recuerdo	el	m	los recuerdos	n	R2-DUP		
+b1:3643	Souvenir	recuerdo	el	m	los recuerdos	n	R2-DUP		
+b1:2246	Redakteur	redactor	el	m	los redactores	n			
+b2:1885	Verfasser	autor	el	m	los autores	n	R2-SYN		
+b1:1687	Kürzung	recorte	el	m	los recortes	n	R2-SYN		
+b1:37	Abbau	reducción	la	f	las reducciones	n			
+b2:1320	Minderung	disminución	la	f	las disminuciones	n	R2-SYN		
+b1:3080	verkleinern	reducir el tamaño				v	R3-EXPR		
+b1:3616	reduzieren	reducir				v			
+b1:38	abbauen	recortar				v	R2-SYN		
+b2:1923	vermindern	disminuir				v	R2-SYN		
+b1:64	ablösen	relevar				v	R2-SYN		
+b1:821	ersetzen	sustituir				v	R2-SYN		
+b1:1691	laben	reconfortar				v	R2-SYN		
+b1:782	erfrischen	refrescar				v			
+b1:2003	Obdach	cobijo	el	m		n	R2-SYN		
+b2:2082	Zuflucht	refugio	el	m	los refugios	n			
+b1:716	eintragen	inscribir				v	R2-SYN		
+b2:2219	durchsuchen	registrar				v	R2-DUP		
+b2:2525	registrieren	registrar				v	R2-DUP		
+b1:3069	Verhältnis	relación	la	f	las relaciones	n	R2-DUP		
+b1:3291	Zusammenhang	conexión	la	f	las conexiones	n	R2-SYN		
+b1:434	Beziehung	relación	la	f	las relaciones	n	R2-DUP		
+b2:239	Bezug	vínculo • funda	el • la	m • f	los vínculos • las fundas	n	R2-SYN		
+b1:2347	Ruder	remo	el	m	los remos	n	R2-DUP		
+b1:2350	Rudern	remo	el	m		n	R2-DUP		
+b1:2351	Rudersport	remo deportivo	el	m		n	R3-EXPR		
+b1:1761	Leistung	logro	el	m	los logros	n	R2-SYN		
+b2:1389	Nutzeffekt	rendimiento	el	m	los rendimientos	n	R2-DUP		
+c2:173	Leistungsfähigkeit	capacidad de trabajo • rendimiento	la • el	f • m	las capacidades de trabajo • los rendimientos	n	R2-SYN		Die Bedeutung technische Leistung bleibt offen.
+b1:3117	verteilen	repartir				v	R2-DUP		
+b2:112	austragen	repartir • disputar				v	R2-DUP		
+b2:2721	aufteilen	dividir				v	R2-SYN		
+b1:2831	tadeln	reprender				v			
+b2:1572	schelten	regañar				v	R2-SYN		
+b1:3309	Aufführung	función	la	f	las funciones	n	R2-SYN		
+b2:353	Darstellung	representación • exposición	la • la	f • f	las representaciones • las exposiciones	n	R1		
+b1:196	aufführen	escenificar				v	R2-SYN		
+b1:3121	vertreten	representar				v			
+b1:563	darstellen	plasmar				v	R2-SYN		
+b1:2829	Tadel	reprimenda	la	f	las reprimendas	n	R2-DUP		
+b2:1533	Rüge	reprimenda	la	f	las reprimendas	n	R2-DUP		
+b2:1955	Verweis	amonestación	la	f	las amonestaciones	n	R2-SYN		
+b1:85	abspielen	reproducir				v			
+c1:532	vervielfältigen	copiar • multiplicar				v	R2-SYN		
+b1:779	erfordern	requerir				v			
+b2:1986	voraussetzen	presuponer				v	R2-SYN		
+c1:208	beanspruchen	exigir • reclamar				v	R2-SYN		
+b1:2298	Rettung	rescate	el	m	los rescates	n	R2-DUP		
+b2:1257	Lösegeld	rescate	el	m	los rescates	n	R2-DUP		
+b1:2294	Reserve	reserva	la	f	las reservas	n	R2-DUP		
+b1:3157	Vorrat	provisiones	las	f	las provisiones	n	R2-SYN		
+b1:3621	Reservierung	reserva	la	f	las reservas	n	R2-DUP		
+b2:1987	Vorbehalt	salvedad	la	f	las salvedades	n	R2-SYN		
+b1:1229	Altenheim	residencia para mayores	la	f	las residencias para mayores	n	R3-EXPR		
+b1:15	Altersheim	residencia para mayores	la	f	las residencias para mayores	n	R3-EXPR		
+b1:1800	lösen	resolver				v			
+b1:799	erledigen	tramitar				v	R2-SYN		
+b1:3780	zuständig	competente				adj	R2-SYN		
+c2:68	verantwortlich	responsable				adj			
+b1:2297	Resultat	resultado	el	m	los resultados	n	R2-DUP		
+b1:787	Ergebnis	resultado	el	m	los resultados	n	R2-DUP		
+b1:3210	wegschaffen	retirar				v			
+b2:820	fortschaffen	llevarse				v	R2-SYN		
+b1:3214	weichen	retroceder				v	R2-SYN		
+b2:2631	wegtreten	retirarse				v			
+b1:2144	Porträt	retrato	el	m	los retratos	n	R2-DUP		
+b2:247	Bildnis	retrato • imagen	el • la	m • f	los retratos • las imágenes	n	R2-DUP		
+b1:3096	versammeln	reunir				v			
+b2:2427	aufbringen	conseguir				v	R2-SYN		
+c1:186	zusammenbringen	juntar				v	R2-SYN		
+b1:2907	Treffen	encuentro	el	m	los encuentros	n	R2-SYN		
+b1:3078	Versammlung	asamblea	la	f	las asambleas	n	R2-SYN		
+b1:3420	Besprechung	reunión	la	f	las reuniones	n	R2-DUP		
+b2:2340	Meeting	reunión	la	f	las reuniones	n	R2-DUP		
+b1:2305	Rhythmus	ritmo	el	m	los ritmos	n			
+b1:2878	Tempo	velocidad	el	m	los velocidades	n	R2-SYN		
+b1:1621	kraus	ensortijado				adj	R2-SYN		
+b1:1791	lockig	rizado				adj			
+b1:587	Diebstahl	hurto	el	m	los hurtos	n	R2-SYN	USAGE	Das spanische Rechtswort unterscheidet den Diebstahl vom robo.
+b2:2133	Raub	robo	el	m	los robos	n		PAIR	Im Rechtsgebrauch ist robo vom hurto zu unterscheiden.
