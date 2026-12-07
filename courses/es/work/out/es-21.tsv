@@ -1,5 +1,5 @@
 id	de	es	es_article	es_gender	es_plural	pos	rule	card	note
-b2:2497	Schwachkopf	necio	el	m	los necios	n			
+b2:2497	Schwachkopf	necio	el	m	los necios	n	R2-DUP		
 b2:2499	Unschuld	inocencia	la	f		n			
 b2:2500	Sensor	sensor	el	m	los sensores	n			
 b2:2501	Nachbarschaft	vecindario	el	m	los vecindarios	n			
@@ -19,7 +19,7 @@ b2:2533	Zeremonie	ceremonia	la	f	las ceremonias	n
 b2:2534	Emotion	emoción	la	f	las emociones	n			
 b2:2535	Kokain	cocaína	la	f		n			
 b2:2537	egoistisch	egoísta				adj			
-b2:2543	verdecken	tapar				v			
+b2:2543	verdecken	tapar				v	R2-DUP		
 b2:2547	griechisch	griego				adj			
 b2:2551	zart	tierno				adj			
 b2:2552	genetisch	genético				adj			
@@ -41,7 +41,7 @@ b2:2577	Produzent	productor	el	m	los productores	n
 b2:2578	komplex	complejo				adj			
 b2:2579	kommunizieren	comunicarse				v			
 b2:2581	Orden	condecoración	la	f	las condecoraciones	n			
-b2:2582	Reichweite	alcance	el	m	los alcances	n			
+b2:2582	Reichweite	alcance	el	m	los alcances	n	R2-DUP		
 b2:2583	Statue	estatua	la	f	las estatuas	n			
 b2:2584	Bock	macho cabrío	el	m	los machos cabríos	n	R3-EXPR		
 b2:2585	Kater	gato macho	el	m	los gatos machos	n	R3-EXPR		
@@ -50,7 +50,7 @@ b2:2591	himmlisch	celestial				adj
 b2:2593	Ranch	rancho	el	m	los ranchos	n			
 b2:2595	Abzug	deducción	la	f	las deducciones	n			
 b2:2596	programmieren	programar				v			
-b2:2597	futtern	comer				v			Der umgangssprachliche Ton bleibt offen.
+b2:2597	futtern	comer				v	R2-DUP		Der umgangssprachliche Ton bleibt offen.
 b2:2598	Autopsie	autopsia	la	f	las autopsias	n			
 b2:2600	vorwerfen	reprochar				v			
 b2:2601	vornehm	distinguido				adj			
@@ -68,19 +68,19 @@ b2:2617	verbannen	desterrar				v
 b2:2618	Schuft	canalla	el/la	mf	los/las canallas	n			
 b2:2619	Kommunist	comunista	el/la	mf	los/las comunistas	n			
 b2:2620	basieren	basarse				v			
-b2:2621	vermasseln	estropear				v			
+b2:2621	vermasseln	echar a perder				v	R2-SYN		
 b2:2623	quitt	en paz				adj	R3-EXPR	USAGE	Nach Begleichung einer Schuld: quedar en paz.
 b2:2625	Champion	campeón	el	m	los campeones	n			
 b2:2626	Tower	torre de control	la	f	las torres de control	n	R3-EXPR		
 b2:2628	Fee	hada	el	f	las hadas	n		GENDER	
 b2:2630	zusammenhalten	mantenerse unidos				v	R3-EXPR		
-b2:2633	mittlerweile	entretanto				adv			
+b2:2633	mittlerweile	entretanto				adv	R2-DUP		
 b2:2636	einbringen	aportar				v			
 b2:2637	Standort	ubicación	la	f	las ubicaciones	n			
 b2:2639	Einsamkeit	soledad	la	f	las soledades	n			
 b2:2640	mitfahren	viajar con alguien				v	R3-EXPR		
 b2:2641	Butler	mayordomo	el	m	los mayordomos	n			
-b2:2642	bunkern	almacenar				v			
+b2:2642	bunkern	almacenar				v	R2-DUP		
 b2:2644	Schurke	malvado	el	m	los malvados	n			
 b2:2645	Drohne	dron	el	m	los drones	n			
 b2:2647	Schenke	taberna	la	f	las tabernas	n			
@@ -92,20 +92,20 @@ b2:2652	deaktivieren	desactivar				v
 b2:2659	Formel	fórmula	la	f	las fórmulas	n			
 b2:2661	katholisch	católico				adj			
 b2:2664	Echo	eco	el	m	los ecos	n			
-b2:2665	wimmern	gemir				v			
+b2:2665	wimmern	gemir				v	R2-DUP		
 b2:2666	talentiert	talentoso				adj			
-b2:2667	herrje	¡ay!				interj			
+b2:2667	herrje	¡ay de mí!				interj	R2-SYN		
 b2:2669	Henker	verdugo	el	m	los verdugos	n			
 b2:2672	heimkommen	volver a casa				v	R3-EXPR		
 b2:2673	schmuggeln	traficar de contrabando				v	R3-EXPR		
 b2:2674	auffliegen	quedar al descubierto				v	R3-EXPR		
 b2:2675	Donut	dónut	el	m	los dónuts	n			
-b2:2676	Charme	encanto	el	m	los encantos	n			
+b2:2676	Charme	encanto	el	m	los encantos	n	R2-DUP		
 b2:2677	Depression	depresión	la	f	las depresiones	n			
 b2:2680	Bischof	obispo	el	m	los obispos	n			
 b2:2681	Anwesen	finca	la	f	las fincas	n			
 b2:2682	liebevoll	cariñoso				adj			
-b2:2683	schnallen	entender				v			Der umgangssprachliche Ton bleibt offen.
+b2:2683	schnallen	entender				v	R2-DUP		Der umgangssprachliche Ton bleibt offen.
 b2:2684	Eindringling	intruso	el	m	los intrusos	n			
 b2:2685	psychologisch	psicológico				adj			
 b2:2688	elektronisch	electrónico				adj			
@@ -129,9 +129,9 @@ b2:2718	aufsteigen	ascender				v
 b2:2719	Revolver	revólver	el	m	los revólveres	n			
 b2:2722	psychisch	psíquico				adj			
 b2:2723	massiv	macizo				adj			
-b2:2725	ausstehen	soportar				v			
+b2:2725	ausstehen	soportar				v	R2-DUP		
 b2:2726	Karre	coche viejo	el	m	los coches viejos	n	R3-EXPR		
-b2:2727	schiefgehen	salir mal				v	R3-EXPR		
+b2:2727	schiefgehen	salir mal				v	R2-DUP		
 b2:2729	wiederhaben	recuperar				v			
 b2:2730	Dolch	puñal	el	m	los puñales	n			
 b2:2732	Astronaut	astronauta	el/la	mf	los/las astronautas	n			
@@ -148,11 +148,11 @@ b2:2744	hegen	albergar				v
 b2:2747	durchdrehen	perder los nervios				v	R3-EXPR		
 b2:2748	profitieren	beneficiarse				v			
 b2:2750	Gestank	hedor	el	m	los hedores	n			
-b2:2751	Ausschau	observación	la	f	las observaciones	n			
+b2:2751	Ausschau	observación	la	f	las observaciones	n	R2-DUP		
 b2:2754	Heiligkeit	santidad	la	f		n			
 b2:2755	anschreien	gritar a				v	R3-EXPR		
 b2:2758	wiehern	relinchar				v			
-b2:2761	lausig	pésimo				adj			
+b2:2761	lausig	pésimo				adj	R2-DUP		
 b2:2762	benommen	aturdido				adj			
 b2:2764	irisch	irlandés				adj			
 b2:2766	Dynamit	dinamita	la	f		n			
@@ -161,19 +161,19 @@ b2:2769	staatlich	estatal				adj
 b2:2770	Suite	suite	la	f	las suites	n			
 b2:2771	voreilig	precipitado				adj			
 b2:2772	Website	sitio web	el	m	los sitios web	n	R3-EXPR		
-b2:2774	Privileg	privilegio	el	m	los privilegios	n			
+b2:2774	Privileg	prerrogativa	la	f	las prerrogativas	n	R2-SYN		
 b2:2775	Visier	mira	la	f	las miras	n			
 b2:2776	leidenschaftlich	apasionado				adj			
 b2:2777	Veranda	veranda	la	f	las verandas	n			
-b2:2778	infrage stellen	poner en duda				v			
-b2:2784	anspannen	tensar				v			
+b2:2778	infrage stellen	cuestionar				v	R2-SYN		
+b2:2784	anspannen	poner en tensión				v	R2-SYN		
 b2:2786	primitiv	primitivo				adj			
 b2:2788	Radar	radar	el	m	los radares	n			
 b2:2789	Substanz	sustancia	la	f	las sustancias	n			
 b2:2790	flippen	lanzar una moneda				v	R3-EXPR		
 b2:2792	Karton	caja de cartón	la	f	las cajas de cartón	n	R3-EXPR		
 b2:2794	hierherkommen	venir aquí				v	R3-EXPR		
-b2:2796	Konzentration	concentración	la	f	las concentraciones	n			
+b2:2796	Konzentration	concentración	la	f	las concentraciones	n	R2-DUP		
 b2:2798	Sultan	sultán	el	m	los sultanes	n			
 b2:2799	Farmer	granjero	el	m	los granjeros	n			
 b2:2801	Anhang	anexo	el	m	los anexos	n			
@@ -209,8 +209,8 @@ b2:2848	ihretwegen	por ella				adv	R3-EXPR
 b2:2851	Motto	lema	el	m	los lemas	n		GENDER	
 b2:2852	schwedisch	sueco				adj			
 b2:2853	misstrauisch	desconfiado				adj			
-b2:2855	klarmachen	aclarar				v			
-b2:2856	bedauerlich	lamentable				adj			
+b2:2855	klarmachen	aclarar				v	R2-DUP		
+b2:2856	bedauerlich	lamentable				adj	R2-DUP		
 b2:2858	Chemikalie	sustancia química	la	f	las sustancias químicas	n	R3-EXPR		
 b2:2860	schnattern	parlotear				v			
 b2:2861	Klippe	acantilado	el	m	los acantilados	n			
@@ -230,7 +230,7 @@ c1:10	Aktionsprogramm	programa de acción	el	m	los programas de acción	n	R3-EXP
 c1:11	Alarmbereitschaft	estado de alerta	el	m	los estados de alerta	n	R3-EXPR		
 c1:12	Altweibersommer	veranillo de San Martín	el	m	los veranillos de San Martín	n	R3-EXPR		
 c1:13	anfechten	impugnar				v			
-c1:14	allerseits	por todas partes				adv	R3-EXPR		
+c1:14	allerseits	por todas partes				adv	R2-DUP		
 c1:15	anderweitig	en otro lugar • de otro modo				adv	R1		
 c1:16	Abrüstungsabkommen	acuerdo de desarme	el	m	los acuerdos de desarme	n	R3-EXPR		
 c1:17	Abrüstungsverhandlungen	negociaciones de desarme	las	f	las negociaciones de desarme	n	R3-EXPR		
@@ -248,12 +248,12 @@ c1:30	Kinderschänder	abusador sexual de menores	el	m	los abusadores sexuales de
 c1:31	Kindesmisshandlung	maltrato infantil	el	m		n	R3-EXPR		
 c1:32	Zivilgesetzbuch	código civil	el	m	los códigos civiles	n	R3-EXPR		
 c1:34	Abenddämmerung	crepúsculo vespertino	el	m	los crepúsculos vespertinos	n	R3-EXPR		
-c1:37	außerordentlich	extraordinario				adj			
-c1:38	Autokennzeichen	matrícula	la	f	las matrículas	n			
+c1:37	außerordentlich	extraordinario				adj	R2-DUP		
+c1:38	Autokennzeichen	número de matrícula	el	m	los números de matrícula	n	R2-SYN		Hier die Zeichenfolge auf dem Kennzeichen.
 c1:39	Bäckerhandwerk	oficio de panadero	el	m	los oficios de panadero	n	R3-EXPR		
 c1:41	Bergwanderung	excursión de montaña	la	f	las excursiones de montaña	n	R3-EXPR		
-c1:42	beschäftigen	emplear				v			
-c1:43	sich beschäftigen	ocuparse de				v	R3-EXPR		
+c1:42	beschäftigen	dar empleo				v	R2-SYN		
+c1:43	sich beschäftigen	ocuparse de				v	R2-DUP		
 c1:44	Beschäftigung	ocupación	la	f	las ocupaciones	n			
 c1:45	beschleunigen	acelerar				v			
 c1:48	Autobahnbrücke	puente de autopista	el	m	los puentes de autopista	n	R3-EXPR		
@@ -272,15 +272,15 @@ c1:68	gegeneinander	uno contra otro				pron	R3-EXPR
 c1:69	Gemüsegarten	huerto	el	m	los huertos	n			
 c1:70	Gepäckträger	mozo de equipajes	el	m	los mozos de equipajes	n	R3-EXPR		
 c1:71	geschäftlich	comercial				adj			
-c1:72	Geschäftsmann	empresario	el	m	los empresarios	n			
+c1:72	Geschäftsmann	hombre de negocios	el	m	los hombres de negocios	n	R2-SYN		
 c1:74	geschmacklos	de mal gusto				adj	R3-EXPR		
 c1:75	geschmackvoll	de buen gusto				adj	R3-EXPR		
-c1:77	Gesichtspunkt	punto de vista	el	m	los puntos de vista	n	R3-EXPR		
+c1:77	Gesichtspunkt	punto de vista	el	m	los puntos de vista	n	R2-DUP		
 c1:78	Gewichtheben	halterofilia	la	f		n			
 c1:79	gewissenhaft	concienzudo				adj			
 c1:80	Gipfel	cima	la	f	las cimas	n			
 c1:81	Hausangestellte	empleada doméstica	la	f	las empleadas domésticas	n	R3-EXPR		
-c1:82	hinaufklettern	trepar				v			
+c1:82	hinaufklettern	encaramarse				v	R2-SYN		
 c1:83	hintereinander	uno detrás de otro				adv	R3-EXPR		
 c1:84	Hochzeitsbrauch	costumbre nupcial	la	f	las costumbres nupciales	n	R3-EXPR		
 c1:85	Hochzeitsfeier	celebración de boda	la	f	las celebraciones de boda	n	R3-EXPR		
@@ -289,14 +289,14 @@ c1:88	Inflationsrate	tasa de inflación	la	f	las tasas de inflación	n	R3-EXPR
 c1:89	Schlaginstrument	instrumento de percusión	el	m	los instrumentos de percusión	n	R3-EXPR		
 c1:90	Tasteninstrument	instrumento de teclado	el	m	los instrumentos de teclado	n	R3-EXPR		
 c1:91	Jahreseinkommen	renta anual	la	f	las rentas anuales	n	R3-EXPR		
-c1:92	Kabelanschluss	conexión de televisión por cable	la	f	las conexiones de televisión por cable	n	R3-EXPR		
+c1:92	Kabelanschluss	conexión por cable	la	f	las conexiones por cable	n	R3-EXPR		
 c1:93	Kabelfernsehen	televisión por cable	la	f		n	R3-EXPR		
 c1:94	Kaltwasserhahn	grifo de agua fría	el	m	los grifos de agua fría	n	R3-EXPR		
 c1:95	Pressekampagne	campaña de prensa	la	f	las campañas de prensa	n	R3-EXPR		
 c1:96	Kandidatenliste	lista de candidatos	la	f	las listas de candidatos	n	R3-EXPR		
 c1:100	krampfhaft	espasmódico • forzado				adj	R1		
 c1:101	Krankheitsbild	cuadro clínico	el	m	los cuadros clínicos	n	R3-EXPR		
-c1:103	lebhaft	animado				adj			
+c1:103	lebhaft	animado				adj	R2-DUP		
 c1:105	Mehrwertsteuer	impuesto sobre el valor añadido	el	m	los impuestos sobre el valor añadido	n	R3-EXPR		
 c1:106	Meinungsumfrage	encuesta de opinión	la	f	las encuestas de opinión	n	R3-EXPR		
 c1:107	Menschenrechte	derechos humanos	los	m	los derechos humanos	n	R3-EXPR		
@@ -312,7 +312,7 @@ c1:118	Parlament	parlamento	el	m	los parlamentos	n
 c1:119	Partei	partido • parte	el • la	m • f	los partidos • las partes	n	R1		
 c1:120	Persönlichkeit	personalidad	la	f	las personalidades	n			
 c1:121	Polizeieinheit	unidad policial	la	f	las unidades policiales	n	R3-EXPR		
-c1:122	Polizeistreife	patrulla policial	la	f	las patrullas policiales	n	R3-EXPR		
+c1:122	Polizeistreife	patrulla policial	la	f	las patrullas policiales	n	R2-DUP		
 c1:123	Pollenallergie	alergia al polen	la	f	las alergias al polen	n	R3-EXPR		
 c1:124	Polstergarnitur	juego de muebles tapizados	el	m	los juegos de muebles tapizados	n	R3-EXPR		
 c1:127	Prozessor	procesador	el	m	los procesadores	n			
@@ -358,7 +358,7 @@ c1:184	Wettbewerb	concurso	el	m	los concursos	n
 c1:185	sich zufrieden geben	darse por satisfecho				v			
 c1:187	zusammenfassen	resumir				v			
 c1:188	zusammenhängen	estar relacionado con				v	R3-EXPR		
-c1:189	Aufmerksamkeit	atención	la	f	las atenciones	n			
+c1:189	Aufmerksamkeit	atención	la	f	las atenciones	n	R2-DUP		
 c1:190	Fernsehsendung	programa de televisión	el	m	los programas de televisión	n	R3-EXPR	GENDER	
 c1:191	Landschaft	paisaje	el	m	los paisajes	n			
 c1:192	Rechtschreibung	ortografía	la	f	las ortografías	n			
@@ -373,17 +373,17 @@ c1:206	Basisforschung	investigación básica	la	f	las investigaciones básicas	n
 c1:209	Bedarfsartikel	artículo de consumo	el	m	los artículos de consumo	n	R3-EXPR		
 c1:210	bedingungslos	incondicional				adj			
 c1:211	Befangenheit	turbación	la	f	las turbaciones	n			
-c1:214	beiderseitig	mutuo				adj			
+c1:214	beiderseitig	recíproco				adj	R2-SYN		
 c1:215	Familienbeihilfe	prestación familiar	la	f	las prestaciones familiares	n	R3-EXPR		
 c1:218	Zahnbelag	placa dental	la	f	las placas dentales	n	R3-EXPR		
 c1:220	benachteiligen	perjudicar • discriminar				v	R1		
 c1:221	Berufsberater	orientador profesional	el	m	los orientadores profesionales	n	R3-EXPR		
-c1:222	beratschlagen	deliberar				v			
+c1:222	beratschlagen	deliberar				v	R2-DUP		
 c1:225	Berufsberatung	orientación profesional	la	f		n	R3-EXPR		
 c1:226	Berufsgeheimnis	secreto profesional	el	m	los secretos profesionales	n	R3-EXPR		
 c1:227	Berufung	vocación	la	f	las vocaciones	n			
 c1:228	Besatzungsmacht	potencia ocupante	la	f	las potencias ocupantes	n	R3-EXPR		
-c1:235	beträchtlich	considerable				adj			
+c1:235	beträchtlich	sustancial				adj	R2-SYN		
 c1:236	Betriebskosten	gastos de explotación • costes de producción	los • los	m • m	los gastos de explotación • los costes de producción	n	R1		
 c1:237	Betriebssystem	sistema operativo	el	m	los sistemas operativos	n	R3-EXPR	GENDER	
 c1:239	bevorstehend	inminente				adj			
@@ -397,7 +397,7 @@ c1:246	Finanzblockade	bloqueo financiero	el	m	los bloqueos financieros	n	R3-EXPR
 c1:247	Blutuntersuchung	análisis de sangre	el	m	los análisis de sangre	n	R3-EXPR		
 c1:248	Blutsverwandte	pariente consanguíneo	el/la	mf	los/las parientes consanguíneos	n	R3-EXPR		
 c1:249	Botschafter	embajador	el	m	los embajadores	n			
-c1:250	Bundesdeutsche	ciudadano de la República Federal de Alemania	el	m	los ciudadanos de la República Federal de Alemania	n	R3-EXPR		
+c1:250	Bundesdeutsche					n	R3-SKIP		Bundesrepublik-spezifisch; keine kurze spanische Bezeichnung.
 c1:251	Computersprache	lenguaje informático	el	m	los lenguajes informáticos	n	R3-EXPR		
 c1:252	Dachgepäckträger	baca	la	f	las bacas	n			
 c1:255	dauerhaft	duradero • resistente				adj	R1		
@@ -407,7 +407,7 @@ c1:258	Zolldeklaration	declaración aduanera	la	f	las declaraciones aduaneras	n	
 c1:259	Delegation	delegación	la	f	las delegaciones	n			
 c1:260	Eigentumsdelikt	delito contra la propiedad	el	m	los delitos contra la propiedad	n	R3-EXPR		
 c1:261	Verkehrsdelikt	infracción de tráfico	la	f	las infracciones de tráfico	n	R3-EXPR		
-c1:262	dementsprechend	en consecuencia				adv	R3-EXPR		
+c1:262	dementsprechend	en consecuencia				adv	R2-DUP		
 c1:263	dessen ungeachtet	a pesar de ello				adv			
 c1:264	Nachrichtendienst	servicio de inteligencia	el	m	los servicios de inteligencia	n	R3-EXPR		
 c1:265	Rettungsdienst	servicio de rescate	el	m	los servicios de rescate	n	R3-EXPR		
@@ -421,7 +421,7 @@ c1:274	disqualifizieren	descalificar				v
 c1:275	Durchfuhrverbot	prohibición de tránsito	la	f	las prohibiciones de tránsito	n	R3-EXPR		
 c1:276	Durchgangsverkehr	tráfico de paso	el	m		n	R3-EXPR		
 c1:279	eingeschrieben	certificado • inscrito				adj	R1		Certificado für Postsendungen, inscrito für die Eintragung.
-c1:280	Währungseinheit	unidad monetaria	la	f	las unidades monetarias	n	R3-EXPR		
+c1:280	Währungseinheit	unidad monetaria	la	f	las unidades monetarias	n	R2-DUP		
 c1:281	Einkommensteuer	impuesto sobre la renta	el	m	los impuestos sobre la renta	n	R3-EXPR		
 c1:283	einreden	hacer creer • tratar de convencer				v	R1		
 c1:284	sich einschmeicheln	ganarse el favor				v	R3-EXPR		
@@ -438,7 +438,7 @@ c1:303	Entziehungskur	tratamiento de desintoxicación	el	m	los tratamientos de d
 c1:304	Erbkrankheit	enfermedad hereditaria	la	f	las enfermedades hereditarias	n	R3-EXPR		
 c1:305	Kriegserklärung	declaración de guerra	la	f	las declaraciones de guerra	n	R3-EXPR		
 c1:306	Erntearbeiten	labores de cosecha	las	f	las labores de cosecha	n	R3-EXPR		
-c1:307	Ersatzspieler	suplente	el/la	mf	los/las suplentes	n			
+c1:307	Ersatzspieler	jugador de reserva	el	m	los jugadores de reserva	n	R2-SYN		
 c1:308	Erstaufführung	estreno	el	m	los estrenos	n			
 c1:309	festgesetzt	fijado				adj			
 c1:310	feuergefährlich	inflamable				adj			
@@ -453,7 +453,7 @@ c1:318	Freilichtmuseum	museo al aire libre	el	m	los museos al aire libre	n	R3-EX
 c1:319	Friedensangebot	oferta de paz	la	f	las ofertas de paz	n	R3-EXPR		
 c1:320	Friedensvertrag	tratado de paz	el	m	los tratados de paz	n	R3-EXPR		
 c1:321	Friedenspolitik	política de paz	la	f	las políticas de paz	n	R3-EXPR		
-c1:322	Fuhrunternehmen	empresa de transporte de mercancías	la	f	las empresas de transporte de mercancías	n	R3-EXPR		
+c1:322	Fuhrunternehmen	empresa de transportes	la	f	las empresas de transportes	n	R3-EXPR		
 c1:323	soziale Fürsorge	asistencia social	la	f		n			
 c1:324	Auffassungsgabe	capacidad de comprensión	la	f	las capacidades de comprensión	n	R3-EXPR		
 c1:325	Gebrauchtwaren	artículos de segunda mano	los	m	los artículos de segunda mano	n	R3-EXPR		
@@ -470,7 +470,7 @@ c1:335	geistesabwesend	distraído				adj
 c1:336	geisteskrank	mentalmente enfermo				adj	R3-EXPR		
 c1:337	geistesschwach	con discapacidad intelectual				adj	R3-EXPR		Die spanische Form ist neutral.
 c1:338	Geländefahrt	recorrido todoterreno	el	m	los recorridos todoterreno	n	R3-EXPR		
-c1:340	gelegentlich	a veces				adv	R3-EXPR		Die adjektivische Bedeutung gelegentlich und die Präposition anlässlich bleiben offen.
+c1:340	gelegentlich	esporádicamente				adv	R2-SYN		Die adjektivische Bedeutung und die Präposition anlässlich bleiben offen.
 c1:341	Gemäldegalerie	galería de pintura	la	f	las galerías de pintura	n	R3-EXPR		
 c1:342	Gemäldesammlung	colección de pinturas	la	f	las colecciones de pinturas	n	R3-EXPR		
 c1:343	Gemeineigentum	propiedad colectiva	la	f	las propiedades colectivas	n	R3-EXPR		

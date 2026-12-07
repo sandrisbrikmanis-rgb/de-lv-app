@@ -3,7 +3,7 @@ c1:349	Gepäckschein	resguardo de equipaje	el	m	los resguardos de equipaje	n	R3-
 c1:351	geradebiegen	enderezar • corregir				v	R1		
 c1:352	Schwurgericht	tribunal del jurado	el	m	los tribunales del jurado	n	R3-EXPR		
 c1:353	Gerichtshof	sala judicial • tribunal	la • el	f • m	las salas judiciales • los tribunales	n	R1		
-c1:354	geringschätzig	despectivo				adj			
+c1:354	geringschätzig	desdeñoso				adj	R2-SYN		
 c1:355	Gesamteindruck	impresión general	la	f	las impresiones generales	n	R3-EXPR		
 c1:356	Gesamtergebnis	resultado final	el	m	los resultados finales	n	R3-EXPR		
 c1:357	Gesandtschaft	legación	la	f	las legaciones	n			
@@ -11,7 +11,7 @@ c1:358	Geschäftshaus	edificio comercial	el	m	los edificios comerciales	n	R3-EXP
 c1:359	Geschäftsjahr	ejercicio económico	el	m	los ejercicios económicos	n	R3-EXPR		
 c1:360	geschlechtsreif	sexualmente maduro				adj	R3-EXPR		
 c1:362	gesetzgebend	legislativo				adj			
-c1:363	gesetzlos	ilegal				adj			
+c1:363	gesetzlos	fuera de la ley				adj	R2-SYN		
 c1:364	gesetzmäßig	conforme a la ley • regular				adj	R1		Regular, wenn etwas einer Gesetzmäßigkeit folgt.
 c1:367	Gewinnanteil	participación en los beneficios	la	f	las participaciones en los beneficios	n	R3-EXPR		
 c1:368	Gewissensbisse	remordimientos de conciencia	los	m	los remordimientos de conciencia	n	R3-EXPR		
@@ -45,11 +45,11 @@ c1:399	Intensivstation	unidad de cuidados intensivos	la	f	las unidades de cuidad
 c1:402	Kabinettsitzung	reunión del gabinete	la	f	las reuniones del gabinete	n	R3-EXPR		
 c1:403	Kapitalverbrechen	delito muy grave	el	m	los delitos muy graves	n	R3-EXPR		
 c1:404	Kaution	fianza • depósito de garantía	la • el	f • m	las fianzas • los depósitos de garantía	n	R1		
-c1:405	Koalition	coalición	la	f	las coaliciones	n			
+c1:405	Koalition	coalición	la	f	las coaliciones	n	R2-DUP		
 c1:406	körperbehindert	con discapacidad física				adj	R3-EXPR		
 c1:408	Kriegsbeschädigte	mutilado de guerra	el	m	los mutilados de guerra	n	R3-EXPR		
 c1:409	Kriegsgefangene	prisionero de guerra	el	m	los prisioneros de guerra	n	R3-EXPR		
-c1:410	Kabinettskrise	crisis de gobierno	la	f	las crisis de gobierno	n	R3-EXPR		
+c1:410	Kabinettskrise	crisis de gobierno	la	f	las crisis de gobierno	n	R2-DUP		
 c1:411	Lawinenwarnung	aviso de aludes	el	m	los avisos de aludes	n	R3-EXPR		
 c1:412	Lebenserwartung	esperanza de vida	la	f	las esperanzas de vida	n	R3-EXPR		
 c1:413	lebensgefährlich	potencialmente mortal				adj	R3-EXPR		
@@ -66,7 +66,7 @@ c1:425	Massenherstellung	producción en masa	la	f		n	R3-EXPR
 c1:426	materialistisch	materialista				adj			
 c1:427	Meineid	perjurio	el	m	los perjurios	n			
 c1:428	menschenfeindlich	misántropo				adj			
-c1:429	militärpflichtig	sujeto al servicio militar				adj	R3-EXPR		
+c1:429	militärpflichtig	sujeto al servicio militar				adj	R2-DUP		
 c1:430	Nachschlagewerk	obra de consulta	la	f	las obras de consulta	n	R3-EXPR		
 c1:432	Nichtangriffspakt	pacto de no agresión	el	m	los pactos de no agresión	n	R3-EXPR		
 c1:433	niedergeschlagen	abatido				adj			
@@ -108,7 +108,7 @@ c1:471	Sensationsmeldung	noticia sensacional	la	f	las noticias sensacionales	n	R
 c1:472	sesshaft	sedentario				adj			
 c1:473	Sinfonieorchester	orquesta sinfónica	la	f	las orquestas sinfónicas	n	R3-EXPR		
 c1:475	Konfliktsituation	situación de conflicto	la	f	las situaciones de conflicto	n	R3-EXPR		
-c1:476	Krisensituation	crisis	la	f	las crisis	n		FORM	
+c1:476	Krisensituation	crisis	la	f	las crisis	n	R2-DUP	FORM	
 c1:477	Sommersonnenwende	solsticio de verano	el	m	los solsticios de verano	n	R3-EXPR		
 c1:478	Sonnenfinsternis	eclipse solar	el	m	los eclipses solares	n	R3-EXPR		
 c1:481	Staatsanwalt	fiscal	el/la	mf	los/las fiscales	n			
@@ -123,18 +123,18 @@ c1:492	übereinstimmen	coincidir • estar de acuerdo				v	R1
 c1:493	Überschuss	excedente • superávit	el • el	m • m	los excedentes • los superávits	n	R1		Superávit für einen finanziellen Überschuss.
 c1:494	Umgangssprache	lenguaje coloquial	el	m	los lenguajes coloquiales	n	R3-EXPR		
 c1:495	Unannehmlichkeit	inconveniente	el	m	los inconvenientes	n			
-c1:496	unausgeglichen	desequilibrado				adj			
+c1:496	unausgeglichen	desequilibrado				adj	R2-DUP		
 c1:497	unerschütterlich	inquebrantable				adj			
 c1:498	Unterschätzung	infravaloración	la	f	las infravaloraciones	n			
-c1:499	urteilen	juzgar				v			
+c1:499	urteilen	juzgar				v	R2-DUP		
 c1:501	veränderlich	variable				adj			
 c1:504	Verfallsdatum	fecha de caducidad	la	f	las fechas de caducidad	n	R3-EXPR		
 c1:505	Verfassung	constitución	la	f	las constituciones	n			
 c1:506	vergewaltigen	violar				v			
-c1:509	verhaften	detener				v			
+c1:509	verhaften	arrestar				v	R2-SYN		
 c1:510	verhältnismäßig	relativamente				adv			
 c1:511	Verhandlungen	negociaciones	las	f	las negociaciones	n			
-c1:512	verheimlichen	ocultar				v			
+c1:512	verheimlichen	guardar en secreto				v	R2-SYN		
 c1:513	Verkehrsdichte	densidad del tráfico	la	f	las densidades del tráfico	n	R3-EXPR		
 c1:517	verklagen	demandar				v		FALSE	Im juristischen Sinn jemanden verklagen.
 c1:518	vernachlässigen	descuidar				v			
@@ -152,14 +152,14 @@ c1:534	sich vervollkommnen	perfeccionarse				v
 c1:536	Volksabstimmung	referéndum • plebiscito	el • el	m • m	los referéndums • los plebiscitos	n	R1		
 c1:537	Volksbefragung	consulta popular	la	f	las consultas populares	n	R3-EXPR		
 c1:538	Vollversammlung	pleno • asamblea general	el • la	m • f	los plenos • las asambleas generales	n	R1		
-c1:540	waag[e]recht	horizontal				adj			
+c1:540	waag[e]recht	horizontal				adj	R2-DUP		
 c1:542	Waffenschein	licencia de armas	la	f	las licencias de armas	n	R3-EXPR		
 c1:545	Wäscheschleuder	centrifugadora de ropa	la	f	las centrifugadoras de ropa	n	R3-EXPR		
 c1:546	Wasserheilanstalt	centro de hidroterapia	el	m	los centros de hidroterapia	n	R3-EXPR		
 c1:547	Wasserkraftwerk	central hidroeléctrica	la	f	las centrales hidroeléctricas	n	R3-EXPR		
 c1:548	Wasserversorgung	abastecimiento de agua	el	m	los abastecimientos de agua	n	R3-EXPR		
 c1:549	Wechselbeziehung	interrelación	la	f	las interrelaciones	n			
-c1:550	Wehrersatzdienst	prestación social sustitutoria	la	f	las prestaciones sociales sustitutorias	n	R3-EXPR		
+c1:550	Wehrersatzdienst	prestación social sustitutoria	la	f	las prestaciones sociales sustitutorias	n	R2-DUP		
 c1:551	Weidenkätzchen	amento de sauce	el	m	los amentos de sauce	n	R3-EXPR		
 c1:552	Weltanschauung	cosmovisión	la	f	las cosmovisiones	n			
 c1:553	Wetterleuchten	relámpago lejano	el	m	los relámpagos lejanos	n	R3-EXPR		
@@ -170,7 +170,7 @@ c1:558	Zuschlag	suplemento • recargo	el • el	m • m	los suplementos • los
 c1:559	beziehen auf	relacionar con • referirse a				v	R1		
 c1:560	beabsichtigen	proponerse				v			
 c1:561	unterstellen	achacar • atribuir sin fundamento				v	R1		
-c1:562	voraussetzen	presuponer				v			
+c1:562	voraussetzen	dar por supuesto				v	R2-SYN		
 c1:564	aufrechterhalten	mantener en vigor				v	R3-EXPR		
 c1:565	Hektar	hectárea	la	f	las hectáreas	n			
 c1:568	Matsch	barro • aguanieve	el • la	m • f		n	R1		
@@ -188,14 +188,14 @@ c2:12	Teilnehmerausweis	acreditación de participante	la	f	las acreditaciones de
 c2:13	batteriebetrieben	a pilas				adj	R3-EXPR		
 c2:14	beaufsichtigen	supervisar				v			
 c2:15	Lebensbedingungen	condiciones de vida	las	f	las condiciones de vida	n	R3-EXPR		
-c2:16	Behandlungsraum	consulta médica	la	f	las consultas médicas	n	R3-EXPR		
+c2:16	Behandlungsraum	consultorio	el	m	los consultorios	n	R2-SYN		
 c2:17	beispielsweise	por ejemplo				adv	R3-EXPR		
 c2:18	Mitgliedsbeitrag	cuota de socio	la	f	las cuotas de socio	n	R3-EXPR		
 c2:19	benachrichtigen	notificar				v			
 c2:20	Benzingutschein	vale de gasolina	el	m	los vales de gasolina	n	R3-EXPR		
 c2:21	Benzinkanister	bidón de gasolina	el	m	los bidones de gasolina	n	R3-EXPR		
 c2:22	Benzinverbrauch	consumo de gasolina	el	m	los consumos de gasolina	n	R3-EXPR		
-c2:24	berücksichtigen	tener en cuenta				v	R3-EXPR		
+c2:24	berücksichtigen	tomar en consideración				v	R2-SYN		
 c2:25	Berufsausbildung	formación profesional	la	f	las formaciones profesionales	n	R3-EXPR		
 c2:26	Tintenstrahldrucker	impresora de inyección de tinta	la	f	las impresoras de inyección de tinta	n	R3-EXPR		
 c2:27	Gewichtseinheit	unidad de peso	la	f	las unidades de peso	n	R3-EXPR		
@@ -214,7 +214,7 @@ c2:44	Katastrophendienst	servicio de protección civil	el	m	los servicios de pro
 c2:45	Kostenerstattung	reembolso de gastos	el	m	los reembolsos de gastos	n	R3-EXPR		
 c2:46	Kostensteigerung	aumento de costes	el	m	los aumentos de costes	n	R3-EXPR		
 c2:47	Krankenversicherung	seguro médico	el	m	los seguros médicos	n	R3-EXPR		
-c2:48	Krankheitssymptom	síntoma	el	m	los síntomas	n		GENDER	
+c2:48	Krankheitssymptom	síntoma	el	m	los síntomas	n	R2-DUP	GENDER	
 c2:49	Krankheitsüberträger	vector de transmisión	el	m	los vectores de transmisión	n	R3-EXPR		
 c2:50	Liebenswürdigkeit	amabilidad	la	f	las amabilidades	n			
 c2:51	Luftverschmutzung	contaminación atmosférica	la	f		n	R3-EXPR		
@@ -265,10 +265,10 @@ c2:107	Durchschnittsmensch	persona corriente	la	f	las personas corrientes	n	R3-E
 c2:108	Einfuhrbeschränkung	restricción a la importación	la	f	las restricciones a la importación	n	R3-EXPR		
 c2:110	Empfehlungsschreiben	carta de recomendación	la	f	las cartas de recomendación	n	R3-EXPR		
 c2:111	Entbindungsanstalt	maternidad	la	f	las maternidades	n		USAGE	Hier bezeichnet maternidad eine Geburtsklinik.
-c2:113	Entschlossenheit	determinación	la	f		n			
+c2:113	Entschlossenheit	firmeza	la	f		n	R2-SYN		Hier Entschlossenheit. Zweifelsfreiheit bleibt offen.
 c2:114	Entwicklungsland	país en desarrollo	el	m	los países en desarrollo	n	R3-EXPR		
 c2:116	Regierungserklärung	declaración del Gobierno	la	f	las declaraciones del Gobierno	n	R3-EXPR		
-c2:117	Errungenschaft	logro	el	m	los logros	n			
+c2:117	Errungenschaft	logro	el	m	los logros	n	R2-DUP		
 c2:118	Erwachsenenbildung	educación de adultos	la	f		n	R3-EXPR		
 c2:119	Fallschirmspringen	paracaidismo	el	m		n			
 c2:120	Friedensbedingungen	condiciones de paz	las	f	las condiciones de paz	n	R3-EXPR		
@@ -295,7 +295,7 @@ c2:140	Genossenschaft	cooperativa	la	f	las cooperativas	n
 c2:141	Gerechtigkeitsgefühl	sentido de la justicia	el	m		n	R3-EXPR		
 c2:142	Schiedsgericht	tribunal arbitral	el	m	los tribunales arbitrales	n	R3-EXPR		
 c2:143	Gerichtsverfahren	procedimiento judicial	el	m	los procedimientos judiciales	n	R3-EXPR		
-c2:144	Geschäftsordnung	reglamento	el	m	los reglamentos	n			
+c2:144	Geschäftsordnung	reglamento interno	el	m	los reglamentos internos	n	R2-SYN		
 c2:145	Geschlechtsverkehr	coito	el	m	los coitos	n			
 c2:146	Geschwindigkeitsbegrenzung	límite de velocidad	el	m	los límites de velocidad	n	R3-EXPR		
 c2:147	Geschwindigkeitskontrolle	control de velocidad	el	m	los controles de velocidad	n	R3-EXPR		

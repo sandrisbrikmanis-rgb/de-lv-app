@@ -10,17 +10,17 @@ a2:968	Museum	museo	el	m	los museos	n
 a2:969	Musiker	músico	el	m	los músicos	n			
 a2:970	Muster	muestra	la	f	las muestras	n			
 a2:973	Muttersprache	lengua materna	la	f	las lenguas maternas	n			
-a2:974	na gut	de acuerdo				expr			
+a2:974	na gut	está bien				expr	R2-SYN		
 a2:975	nach außen	hacia fuera				adv			
 a2:978	nacheinander	uno tras otro				adv			
 a2:981	Nachricht	mensaje	el	m	los mensajes	n			
-a2:984	nächst	siguiente				adj			
+a2:984	nächst	siguiente				adj	R2-DUP		
 a2:987	Nadel	aguja	la	f	las agujas	n			
 a2:988	Nagel	uña • clavo	la • el	f • m	las uñas • los clavos	n	R1		Finger- oder Zehennagel oder Metallstift zum Befestigen.
 a2:990	Nähe	proximidad	la	f	las proximidades	n			
 a2:991	nähen	coser				v			
 a2:992	näher	más cercano				adj			
-a2:994	Nahrungsmittel	alimentos	los	m	los alimentos	n			
+a2:994	Nahrungsmittel	producto alimenticio	el	m	los productos alimenticios	n	R2-SYN		
 a2:995	nämlich	a saber				expr			
 a2:996	naschen	comer dulces				v	R3-EXPR		
 a2:998	Nebel	niebla	la	f	las nieblas	n			
@@ -113,7 +113,7 @@ a2:1147	Reiseführer	guía de viaje	la	f	las guías de viaje	n
 a2:1149	Reißverschluss	cremallera	la	f	las cremalleras	n			
 a2:1150	reiten	montar a caballo				v			
 a2:1151	Religion	religión	la	f	las religiones	n			
-a2:1153	Rente	pensión	la	f	las pensiones	n			
+a2:1153	Rente	pensión de jubilación	la	f	las pensiones de jubilación	n	R2-SYN		
 a2:1155	Reparatur	reparación	la	f	las reparaciones	n			
 a2:1163	riechen	oler				v			
 a2:1164	Rindfleisch	carne de vacuno	la	f	las carnes de vacuno	n			
@@ -364,10 +364,10 @@ a2:1588	Wiese	prado	el	m	los prados	n
 a2:1591	Wille	voluntad	la	f	las voluntades	n			
 a2:1592	willkommen	bienvenido				adj			
 a2:1593	windig	ventoso				adj			
-a2:1594	winken	hacer un gesto con la mano				v	R3-EXPR		
+a2:1594	winken	saludar con la mano				v	R3-EXPR		
 a2:1595	zeichnen	dibujar				v			
 a2:1596	Ziege	cabra	la	f	las cabras	n			
-a2:1599	ziemlich	bastante				adv			
+a2:1599	ziemlich	bastante				adv	R2-DUP		
 a2:1600	Ziffer	dígito	el	m	los dígitos	n			
 a2:1601	Zirkus	circo	el	m	los circos	n			
 a2:1602	Zopf	trenza	la	f	las trenzas	n			
@@ -382,7 +382,7 @@ a2:1634	über	sobre • por encima de				prep	R1		Sobre für ein Thema oder eine
 a2:1639	als	como				conj			
 a2:1641	Arbeitstag	día laborable	el	m	los días laborables	n			
 a2:1643	Ausbildung	formación	la	f	las formaciones	n			
-a2:1644	ausgeben	gastar				v			
+a2:1644	ausgeben	gastar				v	R2-DUP		
 a2:1646	auspacken	desempaquetar				v			
 a2:1649	außer	excepto				prep			
 a2:1650	Babysitter	niñera	la	f	las niñeras	n			
@@ -442,7 +442,7 @@ a2:1746	witzig	ingenioso				adj
 a2:1748	Wolke	nube	la	f	las nubes	n			
 a2:1750	Wunsch	deseo	el	m	los deseos	n			
 a2:1751	Wurst	embutido	el	m	los embutidos	n			
-a2:1752	wünschen	desear				v			
+a2:1752	wünschen	desear				v	R2-DUP		
 a2:1754	Zahn	diente	el	m	los dientes	n			
 a2:1757	Zelt	tienda de campaña	la	f	las tiendas de campaña	n			
 a2:1758	Zentrum	centro	el	m	los centros	n			
@@ -457,13 +457,13 @@ b1:11	Alarm	alarma	la	f	las alarmas	n
 b1:12	Alkoholtest	prueba de alcoholemia	la	f	las pruebas de alcoholemia	n			
 b1:14	alltäglich	cotidiano				adj			
 b1:16	Alternative	alternativa	la	f	las alternativas	n			
-b1:17	Amateur	aficionado	el	m	los aficionados	n			
+b1:17	Amateur	aficionado	el	m	los aficionados	n	R2-DUP		
 b1:24	Angel	caña de pescar	la	f	las cañas de pescar	n			
 b1:26	Aktenmappe	carpeta de documentos	la	f	las carpetas de documentos	n			
 b1:27	allergisch	alérgico				adj			
 b1:28	Allergie	alergia	la	f	las alergias	n			
 b1:29	allmählich	gradualmente				adv			
-b1:34	anfangs	al principio				adv			
+b1:34	anfangs	en un principio				adv	R2-SYN		
 b1:36	Räucheraal	anguila ahumada	la	f	las anguilas ahumadas	n			
 b1:41	abbuchen	cargar en cuenta				v			Einen Betrag vom Bankkonto abbuchen.
 b1:45	Abfluss	desagüe	el	m	los desagües	n			
@@ -473,7 +473,7 @@ b1:53	abhängen	depender de				v
 b1:54	abhängig	dependiente				adj			
 b1:55	Abhängigkeit	dependencia	la	f	las dependencias	n			
 b1:56	Abitur	examen final de bachillerato	el	m	los exámenes finales de bachillerato	n			Ungefähre Entsprechung für die deutsche Reifeprüfung.
-b1:57	Abiturient	estudiante que se presenta al examen de bachillerato	el/la	mf	los/las estudiantes que se presentan al examen de bachillerato	n			Umschreibung für Schüler vor der deutschen Reifeprüfung.
+b1:57	Abiturient	bachiller	el/la	mf	los/las bachilleres	n			
 b1:58	Abkürzung	abreviatura	la	f	las abreviaturas	n			
 b1:62	ablenken	distraer				v			
 b1:65	Ablösung	sustitución	la	f	las sustituciones	n			

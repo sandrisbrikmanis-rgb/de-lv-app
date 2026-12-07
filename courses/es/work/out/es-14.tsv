@@ -1,6 +1,6 @@
 id	de	es	es_article	es_gender	es_plural	pos	rule	card	note
 b1:2464	Schließfach	taquilla	la	f	las taquillas	n			
-b1:2465	Schlinge	lazo	el	m	los lazos	n			
+b1:2465	Schlinge	lazo	el	m	los lazos	n	R2-DUP		
 b1:2466	schlingen	entrelazar				v			
 b1:2467	Schlitz	ranura	la	f	las ranuras	n			
 b1:2468	Schlosser	cerrajero	el	m	los cerrajeros	n			
@@ -33,8 +33,8 @@ b1:2505	Schock	conmoción	la	f	las conmociones	n
 b1:2507	schöpfen	sacar agua				v	R3-EXPR		
 b1:2509	Schoß	regazo	el	m	los regazos	n			
 b1:2510	schräg	oblicuo				adj			
-b1:2511	Schramme	rasguño	el	m	los rasguños	n			
-b1:2512	Schranke	barrera	la	f	las barreras	n			
+b1:2511	Schramme	raspadura	la	f	las raspaduras	n	R2-SYN		
+b1:2512	Schranke	barrera	la	f	las barreras	n	R2-DUP		
 b1:2513	Schrankwand	mueble modular de salón	el	m	los muebles modulares de salón	n	R3-EXPR		
 b1:2514	Schraube	tornillo	el	m	los tornillos	n			
 b1:2515	schrauben	atornillar				v			
@@ -47,7 +47,7 @@ b1:2526	schuldig	culpable				adj
 b1:2527	Schuppen	cobertizo	el	m	los cobertizos	n			
 b1:2528	Schuss	disparo	el	m	los disparos	n			
 b1:2529	Schüttelfrost	escalofríos	los	m	los escalofríos	n			
-b1:2531	schütten	verter				v			
+b1:2531	schütten	verter				v	R2-DUP		
 b1:2532	Schutz	protección	la	f	las protecciones	n			
 b1:2533	Schutzbrille	gafas protectoras	las	f	las gafas protectoras	n	R3-EXPR		
 b1:2534	Schutzhelm	casco protector	el	m	los cascos protectores	n	R3-EXPR		
@@ -67,7 +67,7 @@ b1:2550	Schwefel	azufre	el	m		n
 b1:2551	schweigsam	taciturno				adj			
 b1:2552	Schwelle	umbral	el	m	los umbrales	n			
 b1:2554	Schwellung	hinchazón	la	f	las hinchazones	n			
-b1:2555	schwerfallen	costar				v		FORM	Die schwierige Sache ist Subjekt: Me cuesta entenderlo.
+b1:2555	schwerfallen	costar trabajo				v	R2-SYN		
 b1:2556	schwerhörig	hipoacúsico				adj			
 b1:2557	Schwiegersohn	yerno	el	m	los yernos	n			
 b1:2558	Schwiele	callo	el	m	los callos	n			
@@ -81,7 +81,7 @@ b1:2572	Seefahrt	navegación marítima	la	f		n	R3-EXPR
 b1:2573	seekrank	mareado				adj			Hier auf die Schifffahrt bezogen.
 b1:2574	Seele	alma	el	f	las almas	n		GENDER	Im Singular el alma, aber feminines Genus.
 b1:2576	Segelboot	barco de vela	el	m	los barcos de vela	n	R3-EXPR		
-b1:2577	Segelsport	vela	la	f		n			
+b1:2577	Segelsport	deporte de vela	el	m	los deportes de vela	n	R2-SYN		
 b1:2579	Sehne	tendón	el	m	los tendones	n			
 b1:2580	Sehnsucht	anhelo	el	m	los anhelos	n			
 b1:2581	Seide	seda	la	f	las sedas	n			
@@ -102,7 +102,7 @@ b1:2602	senkrecht	vertical				adj
 b1:2604	Sense	guadaña	la	f	las guadañas	n			
 b1:2605	Server	servidor	el	m	los servidores	n			
 b1:2607	seufzen	suspirar				v			
-b1:2608	Sex	sexo	el	m	los sexos	n			
+b1:2608	Sex	relaciones sexuales	las	f		n	R2-SYN		
 b1:2609	sexy	sexi				adj			
 b1:2610	Sichel	hoz	la	f	las hoces	n			
 b1:2612	sichtbar	visible				adj			
@@ -147,7 +147,7 @@ b1:2678	Speisewagen	vagón restaurante	el	m	los vagones restaurante	n	R3-EXPR
 b1:2683	Spielplan	repertorio teatral	el	m	los repertorios teatrales	n	R3-EXPR		
 b1:2684	spinnen	hilar				v			
 b1:2685	spitz	puntiagudo				adj			
-b1:2688	Splitter	astilla	la	f	las astillas	n			
+b1:2688	Splitter	esquirla	la	f	las esquirlas	n	R2-SYN		
 b1:2689	sponsern	patrocinar				v			
 b1:2690	spontan	espontáneo				adj			
 b1:2691	Sportfunk	programas deportivos	los	m	los programas deportivos	n	R3-EXPR		
@@ -156,7 +156,7 @@ b1:2693	Sprecher	hablante	el/la	mf	los/las hablantes	n
 b1:2694	Sprechstunde	horario de consulta	el	m	los horarios de consulta	n	R3-EXPR		
 b1:2695	Sprechzimmer	consulta	la	f	las consultas	n			
 b1:2696	Sprichwort	refrán	el	m	los refranes	n			
-b1:2699	Springer	caballo	el	m	los caballos	n			Schachfigur.
+b1:2699	Springer	caballo	el	m	los caballos	n	R2-DUP		Schachfigur.
 b1:2700	Spritze	jeringuilla	la	f	las jeringuillas	n			
 b1:2701	spritzen	salpicar				v			
 b1:2703	Sprung	salto	el	m	los saltos	n			
@@ -319,7 +319,7 @@ b1:2981	Umstand	circunstancia	la	f	las circunstancias	n
 b1:2982	umstellen	reorganizar				v			
 b1:2983	Umweg	rodeo	el	m	los rodeos	n			
 b1:2984	Umwelt	medio ambiente	el	m	los medios ambientes	n	R3-EXPR		
-b1:2985	umwerfen	volcar				v			
+b1:2985	umwerfen	tumbar				v	R2-SYN		
 b1:2987	unaufmerksam	desatento				adj			
 b1:2988	unbedingt	sin falta				adv	R3-EXPR		
 b1:2990	unbestimmt	indeterminado				adj			
@@ -368,8 +368,8 @@ b1:3075	Verletzung	lesión	la	f	las lesiones	n
 b1:3082	verlängern	prolongar				v			
 b1:3083	sich verlassen	confiar en				v	R3-EXPR		
 b1:3089	vermuten	sospechar				v			
-b1:3091	vernünftig	sensato				adj			
-b1:3092	verpacken	empaquetar				v			
+b1:3091	vernünftig	razonable				adj	R2-SYN		
+b1:3092	verpacken	empaquetar				v	R2-DUP		
 b1:3093	verraten	traicionar				v			
 b1:3094	sich verrechnen	errar el cálculo				v	R3-EXPR		
 b1:3097	sich versammeln	reunirse				v			
@@ -401,7 +401,7 @@ b1:3145	voraus	de antemano				adv	R3-EXPR
 b1:3146	Vorbereitung	preparación	la	f	las preparaciones	n			
 b1:3150	vorhanden	existente • disponible				adj	R1		
 b1:3151	vorig	anterior				adj			
-b1:3154	Vorlesung	clase	la	f	las clases	n			
+b1:3154	Vorlesung	clase	la	f	las clases	n	R2-DUP		
 b1:3155	vorletzt	penúltimo				adj			
 b1:3163	Vorspeise	entrante	el	m	los entrantes	n			
 b1:3171	Vulkan	volcán	el	m	los volcanes	n			
@@ -422,7 +422,7 @@ b1:3198	Wasserfall	cascada	la	f	las cascadas	n
 b1:3199	Wasserleitung	tubería de agua	la	f	las tuberías de agua	n	R3-EXPR		
 b1:3200	Wassersport	deportes acuáticos	los	m	los deportes acuáticos	n	R3-EXPR		
 b1:3201	Wasserski	esquí acuático	el	m		n	R3-EXPR		
-b1:3203	Web	internet	el	m		n			
+b1:3203	Web	internet	el	m		n	R2-DUP		
 b1:3204	Webadresse	dirección de internet	la	f	las direcciones de internet	n	R3-EXPR		
 b1:3208	weder	ni				conj			
 b1:3209	weglegen	apartar				v			
@@ -442,7 +442,7 @@ b1:3230	Weltmeister	campeón mundial	el	m	los campeones mundiales	n	R3-EXPR
 b1:3231	Weltraum	espacio exterior	el	m		n	R3-EXPR		
 b1:3232	Weltteil	continente	el	m	los continentes	n			
 b1:3234	sich wenden	girarse • dirigirse a				v	R1		
-b1:3238	Werktag	día laborable	el	m	los días laborables	n	R3-EXPR	GENDER	Substantiv auf -a mit maskulinem Genus.
+b1:3238	Werktag	día laborable	el	m	los días laborables	n	R2-DUP	GENDER	Substantiv auf -a mit maskulinem Genus.
 b1:3240	wertlos	sin valor				adj	R3-EXPR		
 b1:3242	wesentlich	esencial				adj			
 b1:3244	westlich	occidental				adj			Die präpositionale Bedeutung westlich von bleibt offen.

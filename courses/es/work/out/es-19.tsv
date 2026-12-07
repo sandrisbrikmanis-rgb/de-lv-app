@@ -90,12 +90,12 @@ b2:1152	Hypnose	hipnosis	la	f		n
 b2:1153	Hypothek	hipoteca	la	f	las hipotecas	n			
 b2:1154	Immobilien	bienes inmuebles	los	m	los bienes inmuebles	n	R3-EXPR		
 b2:1155	Immunität	inmunidad	la	f	las inmunidades	n			
-b2:1156	implantieren	implantar				v			
+b2:1156	implantieren	implantar				v	R2-DUP		
 b2:1157	in flagranti	in fraganti				adv			
 b2:1158	inkompatibel	incompatible				adj			
 b2:1159	Innenpolitik	política interior	la	f	las políticas interiores	n	R3-EXPR		
 b2:1160	innewohnen	ser inherente a				v	R3-EXPR		
-b2:1161	inszenieren	escenificar				v			
+b2:1161	inszenieren	poner en escena				v	R2-SYN		
 b2:1163	Investition	inversión	la	f	las inversiones	n			
 b2:1165	Junkie	drogadicto	el	m	los drogadictos	n			
 b2:1166	Kabinettskrise	crisis de gobierno	la	f	las crisis de gobierno	n	R3-EXPR		
@@ -133,7 +133,7 @@ b2:1213	langfristig	a largo plazo • duradero				adj	R1
 b2:1214	länglich	alargado				adj			
 b2:1217	lauern	acechar				v			
 b2:1218	Staffellauf	carrera de relevos	la	f	las carreras de relevos	n	R3-EXPR		
-b2:1219	Laufmasche	carrera	la	f	las carreras	n		USAGE	Laufmasche: carrera en la media.
+b2:1219	Laufmasche	carrera en la media	la	f	las carreras en la media	n	R2-SYN		Eine Laufmasche im Strumpf.
 b2:1220	Laufsteg	pasarela	la	f	las pasarelas	n			
 b2:1221	Laufwerk	unidad de disco	la	f	las unidades de disco	n	R3-EXPR		
 b2:1222	lauschen	escuchar con atención • escuchar a escondidas				v	R1		
@@ -148,7 +148,7 @@ b2:1232	leichtgläubig	crédulo				adj
 b2:1233	leichtsinnig	temerario				adj			
 b2:1235	leidlich	tolerable • aceptable				adj	R1		
 b2:1236	Leistungslohn	pago a destajo	el	m	los pagos a destajo	n	R3-EXPR		
-b2:1237	Leitartikel	editorial	el	m	los editoriales	n		GENDER	Als Leitartikel maskulin. Der Verlag heißt la editorial.
+b2:1237	Leitartikel	editorial	el	m	los editoriales	n	R2-DUP	GENDER	Als Leitartikel maskulin. Der Verlag heißt la editorial.
 b2:1241	lesegeschützt	protegido contra lectura				adj	R3-EXPR		
 b2:1242	Leuchtreklame	publicidad luminosa	la	f		n	R3-EXPR		
 b2:1244	liberal	liberal				adj			
@@ -206,7 +206,7 @@ b2:1312	Milbe	ácaro	el	m	los ácaros	n
 b2:1313	Hausstaubmilbe	ácaro del polvo	el	m	los ácaros del polvo	n	R3-EXPR		
 b2:1314	mildern	mitigar • atenuar				v	R1		
 b2:1315	militant	beligerante				adj			
-b2:1316	Militär	ejército	el	m	los ejércitos	n			
+b2:1316	Militär	ejército	el	m	los ejércitos	n	R2-DUP		
 b2:1318	militärfrei	exento del servicio militar				adj	R3-EXPR		
 b2:1319	minder	menor • menos				adj	R1		
 b2:1321	minderwertig	de baja calidad				adj	R3-EXPR		
@@ -233,7 +233,7 @@ b2:1349	nachdrücklich	enérgico • enfático				adj	R1
 b2:1351	nachgiebig	condescendiente				adj			
 b2:1353	Nachruf	obituario	el	m	los obituarios	n			
 b2:1354	Nachsicht	indulgencia	la	f	las indulgencias	n			
-b2:1355	nachsitzen	quedarse castigado después de clase				v	R3-EXPR		
+b2:1355	nachsitzen	quedarse castigado				v	R3-EXPR		
 b2:1356	nachträglich	posterior • adicional				adj	R1		
 b2:1358	Nachwort	epílogo	el	m	los epílogos	n			
 b2:1359	Nährboden	medio de cultivo	el	m	los medios de cultivo	n	R3-EXPR		
@@ -262,7 +262,7 @@ b2:1386	nötigenfalls	si es necesario				adv	R3-EXPR
 b2:1387	Notstand	estado de emergencia • estado de excepción	el • el	m • m	los estados de emergencia • los estados de excepción	n	R1		
 b2:1388	Notwehr	legítima defensa	la	f		n	R3-EXPR		
 b2:1390	Nutzholz	madera industrial	la	f	las maderas industriales	n	R3-EXPR		
-b2:1391	Oberhand	ventaja	la	f	las ventajas	n			
+b2:1391	Oberhand	ventaja	la	f	las ventajas	n	R2-DUP		
 b2:1392	Oberst	coronel	el/la	mf	los/las coroneles	n			
 b2:1394	Obhut	custodia	la	f	las custodias	n			
 b2:1395	Oboe	oboe	el	m	los oboes	n			
@@ -278,14 +278,14 @@ b2:1406	Ölpflanze	planta oleaginosa	la	f	las plantas oleaginosas	n	R3-EXPR
 b2:1407	Olympiasieger	campeón olímpico	el	m	los campeones olímpicos	n	R3-EXPR		
 b2:1408	Operator	operador informático	el	m	los operadores informáticos	n	R3-EXPR		
 b2:1409	Opposition	oposición	la	f	las oposiciones	n			
-b2:1411	Organempfänger	receptor de un trasplante de órganos	el	m	los receptores de un trasplante de órganos	n	R3-EXPR		
+b2:1411	Organempfänger	receptor de órganos	el	m	los receptores de órganos	n	R3-EXPR		
 b2:1412	Organentnahme	extracción de órganos	la	f	las extracciones de órganos	n	R3-EXPR		
 b2:1413	Organspende	donación de órganos	la	f	las donaciones de órganos	n	R3-EXPR		
 b2:1414	Organist	organista	el/la	mf	los/las organistas	n			
 b2:1415	Orgasmus	orgasmo	el	m	los orgasmos	n			
 b2:1418	Ortszeit	hora local	la	f	las horas locales	n	R3-EXPR		
 b2:1419	sich paaren	aparearse				v			
-b2:1420	Pacht	arrendamiento	el	m	los arrendamientos	n			
+b2:1420	Pacht	arrendamiento	el	m	los arrendamientos	n	R2-DUP		
 b2:1421	Pachtvertrag	contrato de arrendamiento	el	m	los contratos de arrendamiento	n	R3-EXPR		
 b2:1422	pachten	arrendar				v			
 b2:1423	Palmsonntag	Domingo de Ramos	el	m		n	R3-EXPR		
@@ -299,7 +299,7 @@ b2:1433	Partikel	partícula • grano	la • el	f • m	las partículas • los 
 b2:1434	Pater	padre • fraile	el • el	m • m	los padres • los frailes	n	R1		
 b2:1435	Peepshow	espectáculo erótico de cabina	el	m	los espectáculos eróticos de cabina	n	R3-EXPR		
 b2:1437	Pendelverkehr	servicio de cercanías • servicio de lanzadera	el • el	m • m	los servicios de cercanías • los servicios de lanzadera	n	R1		
-b2:1438	penibel	meticuloso				adj			
+b2:1438	penibel	meticuloso				adj	R2-DUP		
 b2:1439	Penis	pene	el	m	los penes	n			
 b2:1440	Personalakte	expediente personal	el	m	los expedientes personales	n	R3-EXPR		
 b2:1441	Pfahlbau	palafito	el	m	los palafitos	n			
@@ -329,14 +329,14 @@ b2:1468	Preisträger	galardonado	el	m	los galardonados	n
 b2:1469	Presseagentur	agencia de noticias	la	f	las agencias de noticias	n	R3-EXPR		
 b2:1470	Pressesprecher	portavoz de prensa	el/la	mf	los/las portavoces de prensa	n	R3-EXPR	FORM	
 b2:1471	Propaganda	propaganda	la	f		n			
-b2:1472	propagieren	promover				v			
+b2:1472	propagieren	promover				v	R2-DUP		
 b2:1473	Prostitution	prostitución	la	f		n			
 b2:1475	PS	caballo de vapor	el	m	los caballos de vapor	n	R3-EXPR		
 b2:1476	Psychoterror	acoso psicológico	el	m	los acosos psicológicos	n	R3-EXPR		
 b2:1478	qualifizieren	cualificar				v			
 b2:1481	querüber	enfrente				adv			
 b2:1482	quittieren	acusar recibo				v	R3-EXPR		
-b2:1483	Quote	cuota	la	f	las cuotas	n			
+b2:1483	Quote	cupo	el	m	los cupos	n	R2-SYN		
 b2:1484	Rabbiner	rabino	el	m	los rabinos	n			
 b2:1485	Radierung	aguafuerte	el	m	los aguafuertes	n		GENDER	Für die Radierung ist das Maskulinum häufiger.
 b2:1486	Radioaktivität	radiactividad	la	f		n			
@@ -352,16 +352,16 @@ b2:1498	Rechtsberater	asesor jurídico	el	m	los asesores jurídicos	n	R3-EXPR
 b2:1499	rechtsfähig	con capacidad jurídica				adj	R3-EXPR		
 b2:1500	Rechtsstaat	Estado de derecho	el	m	los Estados de derecho	n	R3-EXPR		
 b2:1502	Redefreiheit	libertad de expresión	la	f	las libertades de expresión	n	R3-EXPR		
-b2:1503	redigieren	editar				v			
-b2:1504	redselig	hablador				adj			
-b2:1505	Referenz	referencia	la	f	las referencias	n			
+b2:1503	redigieren	editar				v	R2-DUP		
+b2:1504	redselig	hablador				adj	R2-DUP		
+b2:1505	Referenz	referencia	la	f	las referencias	n	R2-DUP		
 b2:1508	Regelverstoß	infracción de las normas	la	f	las infracciones de las normas	n	R3-EXPR		
 b2:1510	Regenfront	frente de lluvia	el	m	los frentes de lluvia	n	R3-EXPR		
 b2:1514	Reifeprüfung	examen de bachillerato	el	m	los exámenes de bachillerato	n	R3-EXPR		
 b2:1515	Reifezeugnis	título de bachiller	el	m	los títulos de bachiller	n	R3-EXPR		
 b2:1516	reizbar	irritable				adj			
 b2:1518	Relief	relieve	el	m	los relieves	n			
-b2:1520	Resolution	resolución	la	f	las resoluciones	n			
+b2:1520	Resolution	resolución	la	f	las resoluciones	n	R2-DUP		
 b2:1521	sich revanchieren	corresponder • desquitarse				v	R1		
 b2:1522	Richtfest						R3-SKIP		Traditionelles Fest beim Abschluss des Rohbaus ohne kurze geläufige spanische Entsprechung.
 b2:1523	Ringbahn	ferrocarril circular	el	m	los ferrocarriles circulares	n	R3-EXPR		
@@ -379,7 +379,7 @@ b2:1538	Sabotage	sabotaje	el	m	los sabotajes	n
 b2:1542	sächlich	neutro				adj			
 b2:1543	Sägewerk	aserradero	el	m	los aserraderos	n			
 b2:1544	Sämaschine	sembradora	la	f	las sembradoras	n			
-b2:1545	sämtlich	todos				pron			
+b2:1545	sämtlich	todos				pron	R2-DUP		
 b2:1546	Sandbank	banco de arena	el	m	los bancos de arena	n	R3-EXPR		
 b2:1547	sanieren	rehabilitar • sanear				v	R1		
 b2:1548	Sanitätsstelle	puesto sanitario	el	m	los puestos sanitarios	n	R3-EXPR		
@@ -408,7 +408,7 @@ b2:1579	schillern	irisarse				v
 b2:1580	Schlachtfeld	campo de batalla	el	m	los campos de batalla	n	R3-EXPR		
 b2:1581	schlafwandeln	caminar dormido				v	R3-EXPR		
 b2:1582	Schlaganfall	accidente cerebrovascular	el	m	los accidentes cerebrovasculares	n	R3-EXPR		
-b2:1583	schlagfertig	ingenioso				adj			
+b2:1583	schlagfertig	ingenioso				adj	R2-DUP		
 b2:1585	Schleudersitz	asiento eyectable	el	m	los asientos eyectables	n	R3-EXPR		
 b2:1587	Schlusswort	palabras de clausura	las	f	las palabras de clausura	n	R3-EXPR		
 b2:1589	Schmarotzer	parásito	el	m	los parásitos	n			
@@ -427,7 +427,7 @@ b2:1604	Schuldschein	pagaré	el	m	los pagarés	n
 b2:1605	Schusswaffe	arma de fuego	el	f	las armas de fuego	n	R3-EXPR	GENDER	
 b2:1606	Schutzfarbe	pintura protectora	la	f	las pinturas protectoras	n	R3-EXPR		
 b2:1607	Schutzimpfung	vacunación preventiva	la	f	las vacunaciones preventivas	n	R3-EXPR		
-b2:1608	schutzlos	indefenso				adj			
+b2:1608	schutzlos	desprotegido				adj	R2-SYN		
 b2:1609	Schwankung	fluctuación	la	f	las fluctuaciones	n			
 b2:1610	Schwarm	enjambre	el	m	los enjambres	n			
 b2:1612	Schwarzarbeit	trabajo no declarado	el	m	los trabajos no declarados	n	R3-EXPR		

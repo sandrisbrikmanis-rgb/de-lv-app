@@ -244,7 +244,7 @@ a1:422	Musik	música	la	f	las músicas	n
 a1:423	müssen	tener que				v			
 a1:424	Mutter	madre	la	f	las madres	n			
 a1:425	Mütze	gorro	el	m	los gorros	n			
-a1:428	nachmittags	por la tarde				adv			
+a1:428	nachmittags	por la tarde				adv	R2-DUP		
 a1:430	Nase	nariz	la	f	las narices	n			
 a1:431	nass	mojado				adj			
 a1:432	Natur	naturaleza	la	f	las naturalezas	n			
@@ -294,7 +294,7 @@ a1:514	Schlüssel	llave	la	f	las llaves	n
 a1:517	Schnee	nieve	la	f	las nieves	n			
 a1:518	schneien	nevar				v			
 a1:520	Schokolade	chocolate	el	m	los chocolates	n			
-a1:522	schön	bonito				adj			
+a1:522	schön	hermoso				adj	R2-SYN		
 a1:523	Schrank	armario	el	m	los armarios	n			
 a1:524	schreiben	escribir				v			
 a1:525	Schuh	zapato	el	m	los zapatos	n			
@@ -414,7 +414,7 @@ a1:693	Obst	fruta	la	f	las frutas	n
 a1:694	Ferien	vacaciones	las	f	las vacaciones	n			Hier die Schulferien.
 a1:696	Stadt	ciudad	la	f	las ciudades	n			
 a1:698	Uhr	reloj	el	m	los relojes	n			
-a1:699	Zeit	tiempo	el	m	los tiempos	n			
+a1:699	Zeit	tiempo	el	m	los tiempos	n	R2-DUP		
 a1:702	abfliegen	despegar				v			
 a1:703	ankreuzen	marcar con una cruz				v	R3-EXPR		
 a1:705	Apartment	apartamento	el	m	los apartamentos	n			
@@ -424,7 +424,7 @@ a1:717	buchstabieren	deletrear				v
 a1:720	danke	gracias				interj			
 a1:722	Deutschland	Alemania	la	f		n			
 a1:724	Doppelzimmer	habitación doble	la	f	las habitaciones dobles	n			
-a1:725	Durchsage	aviso por megafonía	el	m	los avisos por megafonía	n			
+a1:725	Durchsage	anuncio por megafonía	el	m	los anuncios por megafonía	n	R2-SYN		
 a1:726	duschen	ducharse				v			
 a1:729	einkaufen	hacer la compra				v			
 a1:730	Einzelzimmer	habitación individual	la	f	las habitaciones individuales	n			

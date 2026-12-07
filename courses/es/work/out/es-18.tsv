@@ -23,7 +23,7 @@ b2:339	damalig	de entonces				adj	R3-EXPR
 b2:341	dämmern	anochecer • amanecer				v	R1		
 b2:343	dampfen	desprender vapor				v	R3-EXPR		
 b2:344	dämpfen	amortiguar • cocer al vapor				v	R1		Für Dämpfen von Geräuschen und Garen im Dampf. Schmoren bleibt offen.
-b2:345	Dämpfer	amortiguador	el	m	los amortiguadores	n			
+b2:345	Dämpfer	amortiguador	el	m	los amortiguadores	n	R2-DUP		
 b2:346	Dampfheizung	calefacción de vapor	la	f	las calefacciones de vapor	n	R3-EXPR		
 b2:350	Darlehen	préstamo	el	m	los préstamos	n			
 b2:351	Darm	intestino	el	m	los intestinos	n			
@@ -37,17 +37,17 @@ b2:362	Debatte	debate	el	m	los debates	n
 b2:363	Deck	cubierta	la	f	las cubiertas	n			
 b2:364	Defekt	defecto • avería	el • la	m • f	los defectos • las averías	n	R1		
 b2:365	Defizit	déficit	el	m	los déficits	n			
-b2:366	dehnbar	extensible				adj			
+b2:366	dehnbar	elástico				adj	R2-SYN		
 b2:368	deinerseits	por tu parte				adv	R3-EXPR		
 b2:369	deinetwegen	por tu causa				adv	R3-EXPR		
 b2:371	Delegierte	delegado	el	m	los delegados	n			
-b2:373	Delikt	delito	el	m	los delitos	n			
+b2:373	Delikt	delito	el	m	los delitos	n	R2-DUP		
 b2:374	dementieren	desmentir				v			
 b2:375	Demission	dimisión	la	f	las dimisiones	n			
 b2:376	demütigen	humillar				v			
-b2:378	deplatziert	fuera de lugar				adj	R3-EXPR		
+b2:378	deplatziert	fuera de lugar				adj	R2-DUP		
 b2:380	derartig	de ese tipo				adj	R3-EXPR		
-b2:383	Deutung	interpretación	la	f	las interpretaciones	n			
+b2:383	Deutung	interpretación	la	f	las interpretaciones	n	R2-DUP		
 b2:384	Devisen	divisas	las	f	las divisas	n			
 b2:385	Devisenbörse	mercado de divisas	el	m	los mercados de divisas	n	R3-EXPR		
 b2:387	Dezernat	departamento de policía	el	m	los departamentos de policía	n	R3-EXPR		
@@ -56,7 +56,7 @@ b2:389	Dia	diapositiva	la	f	las diapositivas	n
 b2:390	Diagnose	diagnóstico	el	m	los diagnósticos	n			
 b2:392	Diätkost	alimentación dietética	la	f		n	R3-EXPR		
 b2:393	dichten	componer versos				v	R3-EXPR		
-b2:396	dickköpfig	testarudo				adj			
+b2:396	dickköpfig	empecinado				adj	R2-SYN		
 b2:397	diejenige	aquella				pron			
 b2:398	Diele	tabla del suelo • recibidor	la • el	f • m	las tablas del suelo • los recibidores	n	R1		
 b2:399	diensthabend	de servicio				adj	R3-EXPR		
@@ -106,7 +106,7 @@ b2:455	Drüse	glándula	la	f	las glándulas	n
 b2:458	Dumping	dumping	el	m		n			
 b2:459	Dumpingpreis	precio de dumping	el	m	los precios de dumping	n	R3-EXPR		
 b2:461	Düngemittel	fertilizante	el	m	los fertilizantes	n			
-b2:462	düngen	abonar				v			
+b2:462	düngen	fertilizar				v	R2-SYN		
 b2:464	dunkeln	oscurecer				v			
 b2:470	durchbrennen	quemarse				v			
 b2:471	durchbringen	sacar adelante • despilfarrar				v	R1		Durchsetzen und Heilen bleiben offen.
@@ -128,7 +128,7 @@ b2:494	Eberesche	serbal	el	m	los serbales	n
 b2:495	ebnen	nivelar				v			
 b2:496	Echse	lagarto	el	m	los lagartos	n			
 b2:497	edel	noble • excelso				adj	R1		
-b2:498	Edelstein	piedra preciosa	la	f	las piedras preciosas	n	R3-EXPR		
+b2:498	Edelstein	gema	la	f	las gemas	n	R2-SYN		
 b2:499	effektvoll	impactante				adj			
 b2:500	Egge	grada	la	f	las gradas	n			
 b2:501	Eheberatung	asesoramiento matrimonial	el	m		n	R3-EXPR		
@@ -178,11 +178,11 @@ b2:577	Einschreiben	envío certificado	el	m	los envíos certificados	n	R3-EXPR
 b2:578	einschulen	escolarizar				v			
 b2:580	einspeichern	almacenar datos				v	R3-EXPR		
 b2:585	eintauchen	sumergir • sumergirse				v	R1		
-b2:586	eintönig	monótono				adj			
+b2:586	eintönig	monótono				adj	R2-DUP		
 b2:587	Eintracht	concordia	la	f		n			
 b2:592	einweichen	poner en remojo				v	R3-EXPR		
 b2:593	einweihen	inaugurar • poner al corriente				v	R1		
-b2:595	einwilligen	consentir				v			
+b2:595	einwilligen	dar su consentimiento				v	R2-SYN		
 b2:596	Eisblume	flor de hielo	la	f	las flores de hielo	n	R3-EXPR		
 b2:597	Eisbrecher	rompehielos	el	m	los rompehielos	n		FORM	
 b2:598	Eisenbeton	hormigón armado	el	m		n	R3-EXPR		
@@ -223,7 +223,7 @@ b2:648	Entwertung	depreciación • devaluación	la • la	f • f	las depreciac
 b2:650	entwurzeln	desarraigar • erradicar				v	R1		
 b2:656	sich entzünden	prenderse • inflamarse				v	R1		
 b2:657	Entzündung	ignición • inflamación	la • la	f • f	las igniciones • las inflamaciones	n	R1		
-b2:658	Epidemie	epidemia	la	f	las epidemias	n			
+b2:658	Epidemie	epidemia	la	f	las epidemias	n	R2-DUP		
 b2:659	Epoche	época	la	f	las épocas	n			
 b2:661	sich erbarmen	apiadarse				v			
 b2:662	Erbauer	constructor	el	m	los constructores	n			
@@ -231,10 +231,10 @@ b2:663	Erbanspruch	derecho hereditario	el	m	los derechos hereditarios	n	R3-EXPR
 b2:665	Erdgas	gas natural	el	m		n	R3-EXPR		
 b2:666	erdrücken	aplastar • oprimir				v	R1		
 b2:667	Erdrutsch	corrimiento de tierras	el	m	los corrimientos de tierras	n	R3-EXPR		
-b2:668	Erdsatellit	satélite artificial de la Tierra	el	m	los satélites artificiales de la Tierra	n	R3-EXPR		
+b2:668	Erdsatellit	satélite artificial	el	m	los satélites artificiales	n	R3-EXPR		
 b2:669	Erdtrabant	satélite de la Tierra	el	m	los satélites de la Tierra	n	R3-EXPR		
-b2:670	erfassen	captar				v			
-b2:671	erforschen	investigar				v			
+b2:670	erfassen	captar				v	R2-DUP		
+b2:671	erforschen	investigar				v	R2-DUP		
 b2:672	Erfrierung	lesión por congelación	la	f	las lesiones por congelación	n	R3-EXPR		
 b2:673	sich ergeben	derivarse • rendirse				v	R1		
 b2:674	ergiebig	fructífero • rentable				adj	R1		Reichlich bzw. ergiebig im Sinn von abundante bleibt offen.
@@ -256,7 +256,7 @@ b2:712	erstarren	quedarse rígido • solidificarse				v	R1
 b2:713	ersticken	asfixiar • asfixiarse				v	R1		Unterdrücken im übertragenen Sinn bleibt offen.
 b2:714	sich erstrecken	extenderse				v			
 b2:715	ertappen	sorprender in fraganti				v	R3-EXPR		
-b2:716	ertönen	sonar				v			
+b2:716	ertönen	empezar a sonar				v	R2-SYN		
 b2:718	erträglich	soportable				adj			
 b2:721	erweisen	demostrar • hacer				v	R1		Hacer un favor. Demostrar z. B. respeto.
 b2:723	Erwerb	ganancia • adquisición	la • la	f • f	las ganancias • las adquisiciones	n	R1		
@@ -282,7 +282,7 @@ b2:748	Fackel	antorcha	la	f	las antorchas	n
 b2:749	fahl	pálido • apagado				adj	R1		
 b2:751	Fahndungsliste	lista de personas buscadas	la	f	las listas de personas buscadas	n	R3-EXPR		
 b2:753	Fahrerflucht	fuga del lugar del accidente	la	f	las fugas del lugar del accidente	n	R3-EXPR		
-b2:754	fahrlässig	negligente				adj			
+b2:754	fahrlässig	negligente				adj	R2-DUP		
 b2:755	Falke	halcón	el	m	los halcones	n			
 b2:756	Fallschirmturm	torre de paracaidismo	la	f	las torres de paracaidismo	n	R3-EXPR		
 b2:757	Falltür	trampilla	la	f	las trampillas	n			
@@ -319,7 +319,7 @@ b2:793	Lieferfirma	empresa proveedora	la	f	las empresas proveedoras	n	R3-EXPR
 b2:794	Flachs	lino	el	m		n			
 b2:796	flauschig	mullido				adj			
 b2:797	flechten	trenzar				v			
-b2:799	fliederfarben	lila				adj			
+b2:799	fliederfarben	lila				adj	R2-DUP		
 b2:800	flimmern	titilar				v			
 b2:801	Flinte	escopeta	la	f	las escopetas	n			
 b2:802	Flosse	aleta	la	f	las aletas	n			
@@ -333,7 +333,7 @@ b2:812	folgern	inferir				v
 b2:814	Hilfsfonds	fondo de ayuda	el	m	los fondos de ayuda	n	R3-EXPR		
 b2:815	Studienfonds	fondo para estudios	el	m	los fondos para estudios	n	R3-EXPR		
 b2:817	Formsache	formalidad	la	f	las formalidades	n			
-b2:818	Förster	guardabosques	el/la	mf	los/las guardabosques	n		FORM	
+b2:818	Förster	agente forestal	el/la	mf	los/las agentes forestales	n	R2-SYN		
 b2:819	sich fortpflanzen	reproducirse • propagarse				v	R1		
 b2:824	fraglich	discutible				adj			
 b2:826	Fraktion	fracción	la	f	las fracciones	n			
@@ -374,7 +374,7 @@ b2:867	Garnknäuel	ovillo	el	m	los ovillos	n
 b2:868	Garnspule	bobina	la	f	las bobinas	n			
 b2:869	Gasableser	lector del contador de gas	el	m	los lectores del contador de gas	n	R3-EXPR		
 b2:870	Gastarbeiter	trabajador migrante	el	m	los trabajadores migrantes	n	R3-EXPR		
-b2:871	Gatte	marido	el	m	los maridos	n			
+b2:871	Gatte	marido	el	m	los maridos	n	R2-DUP		
 b2:877	gedämpft	amortiguado • cocido al vapor				adj	R1		
 b2:878	Gedeck	cubierto	el	m	los cubiertos	n			
 b2:879	gedeihen	prosperar				v			
@@ -383,7 +383,7 @@ b2:882	Gedenktag	día conmemorativo	el	m	los días conmemorativos	n	R3-EXPR	GEND
 b2:884	Gefallen	agrado	el	m		n			
 b2:887	Gefecht	combate	el	m	los combates	n			
 b2:888	Gefolge	séquito	el	m	los séquitos	n			
-b2:892	Gegenrede	objeción	la	f	las objeciones	n			
+b2:892	Gegenrede	objeción	la	f	las objeciones	n	R2-DUP		
 b2:894	Amtsgeheimnis	secreto oficial	el	m	los secretos oficiales	n	R3-EXPR		
 b2:895	gehörig	perteneciente • debido				adj	R1		
 b2:896	Geiselnahme	toma de rehenes	la	f	las tomas de rehenes	n	R3-EXPR		
@@ -392,7 +392,7 @@ b2:899	Geländelauf	carrera campo a través	la	f	las carreras campo a través	n	
 b2:900	gelassen	sereno				adj			
 b2:902	gelaunt	de humor				adj	R3-EXPR		Normalmente se precisa con buen o mal.
 b2:906	Geldumlauf	circulación monetaria	la	f		n	R3-EXPR		
-b2:908	Gelehrte	científico	el	m	los científicos	n			
+b2:908	Gelehrte	científico	el	m	los científicos	n	R2-DUP		
 b2:909	Geliebte	amante • amado	el/la • el	mf • m	los/las amantes • los amados	n	R1		
 b2:910	Gelöbnis	promesa solemne	la	f	las promesas solemnes	n	R3-EXPR		
 b2:911	Geltung	importancia • validez	la • la	f • f		n	R1		
@@ -409,13 +409,13 @@ b2:932	Gepäcknetz	red portaequipajes	la	f	las redes portaequipajes	n	R3-EXPR
 b2:933	Gepäckwagen	vagón de equipajes	el	m	los vagones de equipajes	n	R3-EXPR		
 b2:934	geraten	acabar en • salir bien				v	R1		
 b2:935	aufs Geratewohl	al azar				adv			
-b2:936	geräuschlos	silencioso				adj			
+b2:936	geräuschlos	sin ruido				adv	R2-SYN		
 b2:938	gerinnen	coagularse • cuajarse				v	R1		Cuajarse etwa für Milch. Gefrieren durch Kälte bleibt offen.
 b2:939	Gerippe	esqueleto • armazón	el • el	m • m	los esqueletos • los armazones	n	R1		
 b2:940	Gerüst	andamio	el	m	los andamios	n			
 b2:941	Gesamtzahl	número total	el	m	los números totales	n	R3-EXPR		
 b2:942	Gesandte	enviado	el	m	los enviados	n			
-b2:944	Geschehnis	suceso	el	m	los sucesos	n			
+b2:944	Geschehnis	suceso	el	m	los sucesos	n	R2-DUP		
 b2:947	Geschoss	proyectil	el	m	los proyectiles	n			
 b2:948	Geschütz	cañón	el	m	los cañones	n			
 b2:950	geschweige	y mucho menos				conj	R3-EXPR		
@@ -429,7 +429,7 @@ b2:967	Getriebe	caja de cambios	la	f	las cajas de cambios	n	R3-EXPR
 b2:968	getüpfelt	punteado				adj			
 b2:971	gewaltsam	por la fuerza				adv	R3-EXPR		
 b2:972	Gewalttat	acto de violencia	el	m	los actos de violencia	n	R3-EXPR		
-b2:973	gewandt	hábil				adj			
+b2:973	gewandt	hábil				adj	R2-DUP		
 b2:974	Gewässer	aguas	las	f	las aguas	n			
 b2:975	Gewebe	tejido	el	m	los tejidos	n		USAGE	Bezeichnet sowohl Textilgewebe als auch biologisches Gewebe.
 b2:976	Gewerbe	oficio • actividad comercial	el • la	m • f	los oficios • las actividades comerciales	n	R1		
@@ -469,7 +469,7 @@ b2:1016	Gottheit	deidad	la	f	las deidades	n
 b2:1017	Götze	ídolo	el	m	los ídolos	n			
 b2:1019	Grabung	excavación	la	f	las excavaciones	n			
 b2:1022	sich grauen	tener miedo de				v	R3-EXPR		
-b2:1024	gravierend	grave				adj			
+b2:1024	gravierend	grave				adj	R2-DUP		
 b2:1025	Greis	anciano	el	m	los ancianos	n			
 b2:1027	Grenzbeamte	agente de fronteras	el/la	mf	los/las agentes de fronteras	n	R3-EXPR		
 b2:1029	Grenzkonflikt	conflicto fronterizo	el	m	los conflictos fronterizos	n	R3-EXPR		

@@ -24,3 +24,8 @@ Lietotājs spāņu valodu nezina (2026-12-07) → spāņu jautājumus izlemj Cla
   - c1:421 Machtergreifung bija „socio comercial” (no blakus rindas Handelspartner) → **toma del poder**, R2-DUP ar Machtübernahme.
 - Pareizi (nelabot): la testigo (Zeugin), la miembro (DPD: miembro — kopdzimtes), Strandkorb R3-SKIP (nav spāņu nosaukuma).
 - check_es papildināts: brīdinājums, ja dzimte neatbilst galotnei; RULES: pēc sinonīma maiņas artikulu/dzimti/daudzskaitli noteikt no jauna.
+
+## 2026-12-07 — es-18…22 (PR #1342) un dublikāti starp partijām (UZDEVUMS357, PR #1343)
+- es-18…22: kļūdu nav; PONS dzimte — pamatoti (aterrizaje m, linde/chinche amb.); wiski (DLE).
+- Dublikāti: 1 165 grupas → 369 precīzāki sinonīmi (R2-SYN; neviens nav jau izmantots, dzimte pārbaudīta ar PONS + galotnēm — kļūdu nav), 1 096 R2-DUP (izlaižami; paliek zemākais līmenis). Spāņu kurss: **8 895 vārdi** (9 995 − 4 R3-SKIP − 1 096 R2-DUP).
+- Garās vārdkopas saīsinātas (DLE/parasts lietojums): Abiturient → el/la bachiller; föhnen → secarse el pelo; winken → saludar con la mano; Erdsatellit → satélite artificial; Organempfänger → receptor de órganos; Viehbestand → cabaña ganadera (DLE cabaña 4); Wasserwerfer → cañón de agua; nachsitzen → quedarse castigado; Kabelanschluss → conexión por cable; Fuhrunternehmen → empresa de transportes; Bundesdeutsche → R3-SKIP. Paliek (oficiāli/parasti nosaukumi): impuesto sobre el valor añadido, billete de ida y vuelta, indemnización por daños y perjuicios, impresora de inyección de tinta u.c.

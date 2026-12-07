@@ -7,14 +7,14 @@ b2:1679	Spruch	dicho • sentencia	el • la	m • f	los dichos • las sentenci
 b2:1680	Spruchband	pancarta	la	f	las pancartas	n			
 b2:1681	Spuk	fantasma • aparición	el • la	m • f	los fantasmas • las apariciones	n	R1		
 b2:1682	spurlos	sin dejar rastro				adv	R3-EXPR		
-b2:1683	Staatenlose	apátrida	el/la	mf	los/las apátridas	n			
+b2:1683	Staatenlose	apátrida	el/la	mf	los/las apátridas	n	R2-DUP		
 b2:1684	Staatsbesuch	visita de Estado	la	f	las visitas de Estado	n	R3-EXPR		
 b2:1685	Staatsexamen	examen estatal	el	m	los exámenes estatales	n	R3-EXPR		
 b2:1686	Staatshaushalt	presupuesto estatal	el	m	los presupuestos estatales	n	R3-EXPR		
 b2:1687	Staatsmann	estadista	el/la	mf	los/las estadistas	n			
 b2:1689	stabilisieren	estabilizar				v			
 b2:1690	Stahlwerk	acería	la	f	las acerías	n			
-b2:1694	starrsinnig	obstinado				adj			
+b2:1694	starrsinnig	obstinado				adj	R2-DUP		
 b2:1697	Steckbrief	cartel de búsqueda	el	m	los carteles de búsqueda	n	R3-EXPR		
 b2:1699	Steuergelder	ingresos tributarios	los	m	los ingresos tributarios	n	R3-EXPR		
 b2:1700	Steuererhöhung	aumento de impuestos	el	m	los aumentos de impuestos	n	R3-EXPR		
@@ -27,7 +27,7 @@ b2:1706	streitbar	combativo				adj
 b2:1707	Streitkräfte	fuerzas armadas	las	f	las fuerzas armadas	n	R3-EXPR		
 b2:1708	strippen	hacer un estriptis				v	R3-EXPR		
 b2:1709	Stripper	estríper	el	m	los estríperes	n			
-b2:1710	Stripperin	estríper	la	f	las estríperes	n			
+b2:1710	Stripperin	bailarina de estriptis	la	f	las bailarinas de estriptis	n	R2-SYN		
 b2:1711	Striptease	estriptis	el	m	los estriptis	n			
 b2:1712	Strolch	vagabundo	el	m	los vagabundos	n			
 b2:1713	Stücklohn	salario a destajo	el	m	los salarios a destajo	n	R3-EXPR		
@@ -48,7 +48,7 @@ b2:1731	Tiefsinn	profundidad de pensamiento	la	f		n	R3-EXPR
 b2:1734	Töpferscheibe	torno de alfarero	el	m	los tornos de alfarero	n	R3-EXPR		
 b2:1736	Totalschaden	siniestro total	el	m	los siniestros totales	n	R3-EXPR		
 b2:1737	Totenschein	certificado de defunción	el	m	los certificados de defunción	n	R3-EXPR		
-b2:1740	Trabant	satélite	el	m	los satélites	n			
+b2:1740	Trabant	satélite natural	el	m	los satélites naturales	n	R2-SYN		
 b2:1741	Tragbahre	camilla	la	f	las camillas	n			
 b2:1742	Trägerrakete	cohete portador	el	m	los cohetes portadores	n	R3-EXPR		
 b2:1744	Transvestit	travesti	el	m	los travestis	n			
@@ -72,13 +72,13 @@ b2:1769	Überlastung	sobrecarga	la	f	las sobrecargas	n
 b2:1770	Überlegung	reflexión	la	f	las reflexiones	n			
 b2:1772	Übermüdung	agotamiento	el	m	los agotamientos	n			
 b2:1773	überschätzen	sobreestimar				v			
-b2:1776	übersiedeln	mudarse				v			
+b2:1776	übersiedeln	trasladarse de domicilio				v	R2-SYN		
 b2:1779	übertreten	infringir • traspasar				v	R1		
 b2:1782	Ultraschall	ultrasonido	el	m	los ultrasonidos	n			
 b2:1783	umarbeiten	reelaborar				v			
 b2:1785	umdenken	replantearse				v			
 b2:1786	umfassen	abarcar • abrazar				v	R1		
-b2:1790	Umkreis	alrededores	los	m	los alrededores	n			
+b2:1790	Umkreis	inmediaciones	las	f		n	R2-SYN		
 b2:1793	Umlaufbahn	órbita	la	f	las órbitas	n			
 b2:1794	Umriss	contorno	el	m	los contornos	n			
 b2:1797	umschulen	recualificar profesionalmente				v	R3-EXPR		
@@ -125,11 +125,11 @@ b2:1858	unzulässig	inadmisible				adj
 b2:1860	Urheber	iniciador • autor	el • el	m • m	los iniciadores • los autores	n	R1		
 b2:1861	Urheberrecht	derechos de autor	los	m	los derechos de autor	n	R3-EXPR		
 b2:1864	ursprünglich	inicial				adj			
-b2:1865	vage	impreciso				adj			
+b2:1865	vage	impreciso				adj	R2-DUP		
 b2:1866	väterlich	paterno • paternal				adj	R1		
 b2:1867	verachten	despreciar				v			
 b2:1868	veraltet	obsoleto				adj			
-b2:1869	Veranlagung	aptitud	la	f	las aptitudes	n			
+b2:1869	Veranlagung	aptitud	la	f	las aptitudes	n	R2-DUP		
 b2:1871	verbittert	amargado				adj			
 b2:1873	verdauen	digerir				v			
 b2:1874	Verdienst	mérito	el	m	los méritos	n			
@@ -139,7 +139,7 @@ b2:1879	sich vereinigen	fusionarse				v
 b2:1881	vererben	legar				v			
 b2:1883	Verfall	derrumbe • decadencia	el • la	m • f	los derrumbes • las decadencias	n	R1		
 b2:1888	verführen	seducir				v			
-b2:1889	vergeblich	vano				adj			
+b2:1889	vergeblich	vano				adj	R2-DUP		
 b2:1892	vergiften	envenenar				v			
 b2:1893	verhandeln	negociar				v			
 b2:1894	verhasst	odiado				adj			
@@ -167,10 +167,10 @@ b2:1936	versiegeln	sellar				v
 b2:1938	versöhnen	reconciliar				v			
 b2:1939	sich versöhnen	reconciliarse				v			
 b2:1940	verspielen	perder en el juego				v	R3-EXPR		
-b2:1942	verständig	sensato				adj			
+b2:1942	verständig	sensato				adj	R2-DUP		
 b2:1943	verstauchen	torcerse				v		USAGE	Z. B. torcerse el tobillo.
 b2:1944	versteigern	subastar				v			
-b2:1946	Verstorbene	difunto	el	m	los difuntos	n			
+b2:1946	Verstorbene	difunto	el	m	los difuntos	n	R2-DUP		
 b2:1947	Versuchung	tentación	la	f	las tentaciones	n			
 b2:1949	vertiefen	profundizar				v			
 b2:1950	Vertretung	sustitución • representación	la • la	f • f	las sustituciones • las representaciones	n	R1		
@@ -181,18 +181,18 @@ b2:1959	Verwirrung	confusión • desconcierto	la • el	f • m	las confusiones
 b2:1960	verwöhnen	mimar				v			
 b2:1961	verwundern	asombrar				v			
 b2:1963	Verwüstung	devastación	la	f	las devastaciones	n			
-b2:1965	verzögern	retrasar				v			
+b2:1965	verzögern	demorar				v	R2-SYN		
 b2:1966	sich verzögern	demorarse				v			
 b2:1967	verzollen	declarar en aduana				v	R3-EXPR		
 b2:1968	verzweifeln	desesperarse				v			
-b2:1970	Viehbestand	número de cabezas de ganado	el	m	los números de cabezas de ganado	n	R3-EXPR		
+b2:1970	Viehbestand	cabaña ganadera	la	f	las cabañas ganaderas	n	R3-EXPR		
 b2:1971	Viehzucht	ganadería	la	f	las ganaderías	n			
 b2:1972	Vielfalt	diversidad	la	f	las diversidades	n			
 b2:1973	vielseitig	versátil				adj			
 b2:1974	visuell	visual				adj			
 b2:1975	Volkszählung	censo de población	el	m	los censos de población	n	R3-EXPR		
 b2:1979	Vollmacht	poder notarial	el	m	los poderes notariales	n	R3-EXPR		
-b2:1985	voraussehen	prever				v			
+b2:1985	voraussehen	prever				v	R2-DUP		
 b2:1988	vorbestraft	con antecedentes penales				adj	R3-EXPR		
 b2:1990	Vorbildung	conocimientos previos • formación previa	los • la	m • f	los conocimientos previos • las formaciones previas	n	R1		
 b2:1992	Vordergrund	primer plano	el	m	los primeros planos	n	R3-EXPR		
@@ -223,13 +223,13 @@ b2:2029	Warenausgabe	entrega de mercancías	la	f	las entregas de mercancías	n	R
 b2:2030	Warnanlage	sistema de alarma	el	m	los sistemas de alarma	n	R3-EXPR	GENDER	
 b2:2031	Wartung	mantenimiento	el	m	los mantenimientos	n			
 b2:2033	Wasserstoff	hidrógeno	el	m		n			
-b2:2034	Wasserwerfer	camión con cañón de agua	el	m	los camiones con cañón de agua	n	R3-EXPR		
+b2:2034	Wasserwerfer	cañón de agua	el	m	los cañones de agua	n	R3-EXPR		
 b2:2035	weben	tejer				v			
 b2:2036	Weber	tejedor	el	m	los tejedores	n			
 b2:2037	Wegstrecke	tramo de camino	el	m	los tramos de camino	n	R3-EXPR		
 b2:2038	Wegwerfware	artículo desechable	el	m	los artículos desechables	n	R3-EXPR		
 b2:2041	Wehrpflicht	servicio militar obligatorio	el	m		n	R3-EXPR		
-b2:2042	Weib	mujer	la	f	las mujeres	n			Die neutrale spanische Form lässt den abwertenden Ton weg.
+b2:2042	Weib	mujer	la	f	las mujeres	n	R2-DUP		Die neutrale spanische Form lässt den abwertenden Ton weg.
 b2:2043	Weinbau	viticultura	la	f		n			
 b2:2045	weitsichtig	previsor • hipermétrope				adj	R1		
 b2:2046	Welpe	cachorro	el	m	los cachorros	n			
@@ -265,7 +265,7 @@ b2:2094	zutrauen	creer capaz				v	R3-EXPR
 b2:2098	Zuwendung	ayuda económica • atención	la • la	f • f	las ayudas económicas • las atenciones	n	R1		
 b2:2099	zuwider	en contra de				prep	R3-EXPR		Die adjektivische Bedeutung abstoßend bleibt offen.
 b2:2100	zwanglos	espontáneo • informal				adj	R1		
-b2:2106	Zwischenraum	hueco	el	m	los huecos	n			
+b2:2106	Zwischenraum	espacio intermedio	el	m	los espacios intermedios	n	R2-SYN		
 b2:2115	zur	a la				prep	R3-EXPR		
 b2:2116	Suche	búsqueda	la	f	las búsquedas	n			
 b2:2118	zehn	diez				num			
@@ -283,7 +283,7 @@ b2:2137	erstatten	reembolsar				v
 b2:2140	Ehrlichkeit	honradez	la	f		n			
 b2:2141	Perspektive	perspectiva	la	f	las perspectivas	n			
 b2:2143	Trompete	trompeta	la	f	las trompetas	n			
-b2:2144	schwindlig	mareado				adj			
+b2:2144	schwindlig	mareado				adj	R2-DUP		
 b2:2146	Knecht	mozo de labor	el	m	los mozos de labor	n	R3-EXPR		
 b2:2149	Magd	criada	la	f	las criadas	n			
 b2:2152	Berliner	berlinés	el	m	los berlineses	n			
@@ -295,11 +295,11 @@ b2:2158	verloren	perdido				adj
 b2:2159	Teufel	diablo	el	m	los diablos	n			
 b2:2162	Papa	papá	el	m	los papás	n		ACCENT	
 b2:2163	Dollar	dólar	el	m	los dólares	n			
-b2:2167	nochmal	otra vez				adv	R3-EXPR		
+b2:2167	nochmal	otra vez				adv	R2-DUP		
 b2:2168	Zeug	cosas	las	f	las cosas	n			
 b2:2173	ermorden	asesinar				v			
 b2:2175	offensichtlich	evidentemente				adv			
-b2:2176	entfernt	lejano				adj			
+b2:2176	entfernt	distante				adj	R2-SYN		
 b2:2179	Schicksal	destino	el	m	los destinos	n			
 b2:2183	abhauen	escaparse				v			
 b2:2184	besorgt	preocupado				adj			
@@ -309,7 +309,7 @@ b2:2187	entspannen	relajarse				v
 b2:2188	Mission	misión	la	f	las misiones	n			
 b2:2196	Prinz	príncipe	el	m	los príncipes	n			
 b2:2197	Prinzessin	princesa	la	f	las princesas	n			
-b2:2198	Scherz	broma	la	f	las bromas	n			
+b2:2198	Scherz	broma	la	f	las bromas	n	R2-DUP		
 b2:2200	Tausend	mil				num			
 b2:2202	englisch	inglés				adj			
 b2:2203	Engel	ángel	el	m	los ángeles	n			
@@ -328,9 +328,9 @@ b2:2226	Riese	gigante	el	m	los gigantes	n
 b2:2228	Jude	judío	el	m	los judíos	n			
 b2:2232	weiterhin	en adelante				adv	R3-EXPR		
 b2:2234	Priester	sacerdote	el	m	los sacerdotes	n			
-b2:2235	immerhin	al menos				adv	R3-EXPR		
-b2:2236	medizinisch	médico				adj			
-b2:2237	definitiv	sin duda				adv	R3-EXPR		
+b2:2235	immerhin	al menos				adv	R2-DUP		
+b2:2236	medizinisch	médico				adj	R2-DUP		
+b2:2237	definitiv	con toda seguridad				adv	R2-SYN		
 b2:2240	betreten	entrar en				v	R3-EXPR		
 b2:2243	segnen	bendecir				v			
 b2:2244	ausreden	hablar largo y tendido				v	R3-EXPR		
@@ -338,16 +338,16 @@ b2:2247	sexuell	sexual				adj
 b2:2249	aktivieren	activar				v			
 b2:2251	erstaunlich	asombroso				adj			
 b2:2252	Cent	céntimo	el	m	los céntimos	n			
-b2:2254	Ross	caballo	el	m	los caballos	n			
+b2:2254	Ross	caballo	el	m	los caballos	n	R2-DUP		
 b2:2258	Geisel	rehén	el/la	mf	los/las rehenes	n			
 b2:2260	Krieger	guerrero	el	m	los guerreros	n			
 b2:2261	Kaiser	emperador	el	m	los emperadores	n			
-b2:2262	dahinter	detrás				adv			
+b2:2262	dahinter	detrás				adv	R2-DUP		
 b2:2263	spanisch	español				adj			
 b2:2264	bestens	de maravilla				adv	R3-EXPR		
 b2:2265	wonach	tras qué				pron	R3-EXPR		
 b2:2268	Inspektor	inspector	el	m	los inspectores	n			
-b2:2269	wiederkommen	volver				v			
+b2:2269	wiederkommen	volver				v	R2-DUP		
 b2:2272	Kommandant	comandante	el/la	mf	los/las comandantes	n			
 b2:2273	hiermit	por la presente				adv	R3-EXPR		
 b2:2275	Experiment	experimento	el	m	los experimentos	n			
@@ -381,10 +381,10 @@ b2:2316	Diamant	diamante	el	m	los diamantes	n
 b2:2317	magisch	mágico				adj			
 b2:2318	hierbleiben	quedarse aquí				v	R3-EXPR		
 b2:2320	Applaus	aplauso	el	m	los aplausos	n			
-b2:2322	Motiv	motivo	el	m	los motivos	n			
+b2:2322	Motiv	motivo	el	m	los motivos	n	R2-DUP		
 b2:2323	pinkeln	orinar				v			
 b2:2327	winzig	diminuto				adj			
-b2:2330	zusammenarbeiten	colaborar				v			
+b2:2330	zusammenarbeiten	colaborar				v	R2-DUP		
 b2:2331	Sicht	visibilidad	la	f		n			
 b2:2334	Junior	júnior	el/la	mf	los/las júniores	n			
 b2:2337	Knall	estallido	el	m	los estallidos	n			
@@ -395,7 +395,7 @@ b2:2349	Roboter	robot	el	m	los robots	n
 b2:2351	verstorben	fallecido				adj			
 b2:2354	aushalten	soportar				v			
 b2:2356	Clown	payaso	el	m	los payasos	n			
-b2:2359	krass	extremo				adj			
+b2:2359	krass	extremo				adj	R2-DUP		
 b2:2360	Kommissar	comisario	el	m	los comisarios	n			
 b2:2361	Phase	fase	la	f	las fases	n			
 b2:2365	verhungern	morir de hambre				v	R3-EXPR		
@@ -420,7 +420,7 @@ b2:2395	Leutnant	teniente	el/la	mf	los/las tenientes	n
 b2:2396	logisch	lógico				adj			
 b2:2397	Cowboy	vaquero	el	m	los vaqueros	n			
 b2:2398	Freak	excéntrico	el	m	los excéntricos	n			
-b2:2400	Verlass	confianza	la	f	las confianzas	n			
+b2:2400	Verlass	confianza	la	f	las confianzas	n	R2-DUP		
 b2:2401	Gebiss	dentadura	la	f	las dentaduras	n			
 b2:2403	Liebhaber	amante	el/la	mf	los/las amantes	n			
 b2:2404	Bande	banda	la	f	las bandas	n			
@@ -439,7 +439,7 @@ b2:2419	Pfeil	flecha	la	f	las flechas	n
 b2:2420	hinweg	por encima				adv	R3-EXPR		
 b2:2424	ausnutzen	aprovechar • aprovecharse de				v	R1		Die zweite Form drückt Ausnutzung zu eigenem Vorteil aus.
 b2:2429	ansonsten	por lo demás				adv	R3-EXPR		
-b2:2434	Anblick	vista	la	f	las vistas	n			
+b2:2434	Anblick	vista	la	f	las vistas	n	R2-DUP		
 b2:2436	aua	¡ay!				interj			
 b2:2438	Teenager	adolescente	el/la	mf	los/las adolescentes	n			
 b2:2440	sacht	suavemente				adv			
@@ -449,7 +449,7 @@ b2:2446	Bandit	bandido	el	m	los bandidos	n
 b2:2448	Timing	elección del momento	la	f	las elecciones del momento	n	R3-EXPR		
 b2:2451	kreischen	chillar				v			
 b2:2452	geheimnisvoll	misterioso				adj			
-b2:2453	Trank	bebida	la	f	las bebidas	n			
+b2:2453	Trank	bebida	la	f	las bebidas	n	R2-DUP		
 b2:2459	Hai	tiburón	el	m	los tiburones	n			
 b2:2460	Sirene	sirena	la	f	las sirenas	n			
 b2:2461	Kutsche	carruaje	el	m	los carruajes	n			

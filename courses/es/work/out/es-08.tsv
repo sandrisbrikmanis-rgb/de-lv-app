@@ -74,16 +74,16 @@ b1:215	sich ausstrecken	estirarse				v
 b1:217	austrocknen	secarse				v			
 b1:218	ausüben	ejercer				v			Etwa einen Beruf oder eine Tätigkeit ausüben.
 b1:219	auswandern	emigrar				v			
-b1:220	Ausweg	salida	la	f	las salidas	n			Hier die Lösung für eine schwierige Lage.
+b1:220	Ausweg	escapatoria	la	f	las escapatorias	n	R2-SYN		
 b1:222	sich ausweisen	identificarse				v			
 b1:224	ausziehbar	extensible				adj			
 b1:225	Auszug	extracto	el	m	los extractos	n			
-b1:226	Bankauszug	extracto bancario	el	m	los extractos bancarios	n	R3-EXPR		
+b1:226	Bankauszug	extracto de cuenta	el	m	los extractos de cuenta	n	R2-SYN		
 b1:227	Autoabgase	gases de escape	los	m	los gases de escape	n	R3-EXPR		
 b1:228	Autogeschäft	concesionario	el	m	los concesionarios	n			
 b1:229	Autorennen	carrera de coches	la	f	las carreras de coches	n	R3-EXPR		
 b1:230	Autoverleih	alquiler de coches	el	m	los alquileres de coches	n	R3-EXPR		
-b1:233	Badeort	balneario	el	m	los balnearios	n			
+b1:233	Badeort	balneario	el	m	los balnearios	n	R2-DUP		
 b1:234	Bagger	excavadora	la	f	las excavadoras	n			
 b1:235	Güterbahnhof	estación de mercancías	la	f	las estaciones de mercancías	n	R3-EXPR		
 b1:236	Balken	viga	la	f	las vigas	n			
@@ -104,7 +104,7 @@ b1:257	Messbecher	vaso medidor	el	m	los vasos medidores	n	R3-EXPR
 b1:264	sich bedienen	servirse				v			
 b1:265	Bedingung	condición	la	f	las condiciones	n			
 b1:267	bedrücken	agobiar				v			
-b1:273	befehlen	mandar				v			
+b1:273	befehlen	dar una orden				v	R2-SYN		
 b1:275	Befinden	estado general	el	m	los estados generales	n	R3-EXPR		:Hier das allgemeine körperliche und seelische Befinden.
 b1:281	sich befreunden	hacerse amigo de				v	R3-EXPR		
 b1:282	befriedigen	satisfacer				v			
@@ -115,7 +115,7 @@ b1:290	begeistern	entusiasmar				v
 b1:293	Begleiter	acompañante	el/la	mf	los/las acompañantes	n			
 b1:294	Begleitung	acompañamiento	el	m	los acompañamientos	n			
 b1:296	Begräbnis	funeral	el	m	los funerales	n			
-b1:303	behandeln	tratar				v			Hier medizinisch behandeln.
+b1:303	behandeln	tratar				v	R2-DUP		Hier medizinisch behandeln.
 b1:305	behaupten	afirmar				v			
 b1:307	behilflich	servicial				adj			
 b1:309	Behinderte	persona con discapacidad	la	f	las personas con discapacidad	n	R3-EXPR		
@@ -153,7 +153,7 @@ b1:367	berufstätig	en activo				adj	R3-EXPR
 b1:369	sich beruhigen	calmarse				v			
 b1:372	sich berühren	tocarse				v			Sich gegenseitig berühren oder aneinanderstoßen.
 b1:378	bescheiden	modesto				adj			
-b1:384	besehen	examinar				v			
+b1:384	besehen	examinar				v	R2-DUP		
 b1:388	besiegen	derrotar				v			
 b1:393	Besserung	mejora	la	f	las mejoras	n			
 b1:394	Bestandteil	componente	el	m	los componentes	n			
@@ -198,14 +198,14 @@ b1:475	Bohnenkaffee	café en grano	el	m	los cafés en grano	n	R3-EXPR
 b1:476	bohren	taladrar				v			
 b1:477	Bohrer	broca	la	f	las brocas	n			Die Bohrspitze heißt broca, die Maschine taladro.
 b1:479	Bon	tique de caja	el	m	los tiques de caja	n	R3-EXPR		
-b1:480	Bootspartie	paseo en barca	el	m	los paseos en barca	n	R3-EXPR		
+b1:480	Bootspartie	paseo en barca	el	m	los paseos en barca	n	R2-DUP		
 b1:481	Bootsverleih	alquiler de barcas	el	m	los alquileres de barcas	n	R3-EXPR		
 b1:482	Botschaft	embajada	la	f	las embajadas	n			
 b1:483	Boutique	tienda de moda	la	f	las tiendas de moda	n	R3-EXPR		
 b1:484	Box	caja con tapa	la	f	las cajas con tapa	n	R3-EXPR		
 b1:485	Amateurboxer	boxeador aficionado	el	m	los boxeadores aficionados	n	R3-EXPR		
 b1:486	Berufsboxer	boxeador profesional	el	m	los boxeadores profesionales	n	R3-EXPR		
-b1:487	Boxring	cuadrilátero	el	m	los cuadriláteros	n			
+b1:487	Boxring	cuadrilátero de boxeo	el	m	los cuadriláteros de boxeo	n	R2-SYN		
 b1:489	Brand	incendio	el	m	los incendios	n			
 b1:490	Brathuhn	pollo asado	el	m	los pollos asados	n	R3-EXPR		
 b1:496	Breite	anchura	la	f	las anchuras	n			
@@ -246,7 +246,7 @@ b1:551	Dachboden	desván	el	m	los desvanes	n
 b1:554	daheim	en casa				adv	R3-EXPR		
 b1:557	Damespiel	damas	las	f	las damas	n			
 b1:560	dankbar	agradecido				adj			
-b1:562	daraus	de eso				expr	R3-EXPR		
+b1:562	daraus	de eso				expr	R2-DUP		
 b1:566	dasselbe	lo mismo				pron	R3-EXPR		
 b1:567	Dauer	duración	la	f	las duraciones	n			
 b1:568	Daumen	pulgar	el	m	los pulgares	n			
@@ -254,7 +254,7 @@ b1:569	dazwischen	en medio				adv	R3-EXPR
 b1:571	Definition	definición	la	f	las definiciones	n			
 b1:572	Demokratie	democracia	la	f	las democracias	n			
 b1:573	demokratisch	democrático				adj			
-b1:575	demonstrieren	demostrar				v			
+b1:575	demonstrieren	demostrar				v	R2-DUP		
 b1:576	Denkmal	monumento	el	m	los monumentos	n			
 b1:581	Detektiv	detective	el/la	mf	los/las detectives	n			
 b1:582	Dialog	diálogo	el	m	los diálogos	n			
@@ -287,15 +287,15 @@ b1:620	Dummheit	estupidez	la	f	las estupideces	n
 b1:623	Duo	dúo	el	m	los dúos	n			
 b1:624	Durcheinander	desorden	el	m	los desordenes	n			
 b1:626	Durchfall	diarrea	la	f	las diarreas	n			
-b1:627	durchfallen	suspender				v			Hier eine Prüfung nicht bestehen.
+b1:627	durchfallen	no aprobar				v	R2-SYN		
 b1:629	Durchgang	pasadizo	el	m	los pasadizos	n			
-b1:630	durchgehen	atravesar				v			
+b1:630	durchgehen	atravesar				v	R2-DUP		
 b1:631	durchhalten	aguantar hasta el final				v	R3-EXPR		
 b1:633	durchlassen	dejar pasar				v	R3-EXPR		
 b1:634	durchlesen	leer entero				v	R3-EXPR		
-b1:635	Durchschnitt	media	la	f	las medias	n			Hier der statistische Mittelwert.
+b1:635	Durchschnitt	valor medio	el	m	los valores medios	n	R2-SYN		
 b1:636	durchsichtig	transparente				adj			
-b1:637	düster	sombrío				adj			
+b1:637	düster	lúgubre				adj	R2-SYN		
 b1:638	Dutzend	docena	la	f	las docenas	n			
 b1:639	duzen	tutear				v			
 b1:640	Ebene	llanura	la	f	las llanuras	n			
@@ -308,7 +308,7 @@ b1:649	Eiche	roble	el	m	los robles	n
 b1:650	Eichhörnchen	ardilla	la	f	las ardillas	n			
 b1:652	Eifersucht	celos	los	m	los celos	n			
 b1:653	eigen	propio				adj			
-b1:657	sich eignen	servir				v			Für einen Zweck geeignet sein.
+b1:657	sich eignen	ser adecuado				v	R2-SYN		
 b1:660	einatmen	inhalar				v			
 b1:661	Einbahnstraße	calle de sentido único	la	f	las calles de sentido único	n	R3-EXPR		
 b1:663	sich einbilden	imaginarse				v			
@@ -322,10 +322,10 @@ b1:672	Einfluss	influencia	la	f	las influencias	n
 b1:676	sich eingewöhnen	acostumbrarse				v			
 b1:680	Längeneinheit	unidad de longitud	la	f	las unidades de longitud	n	R3-EXPR		
 b1:685	sich einigen	ponerse de acuerdo				v	R3-EXPR		
-b1:686	einigermaßen	más o menos				adv	R3-EXPR		
+b1:686	einigermaßen	más o menos				adv	R2-DUP		
 b1:688	einjährig	anual				adj			
 b1:693	sich einmischen	entrometerse				v			
-b1:694	Einnahme	ingresos	los	m	los ingresos	n			
+b1:694	Einnahme	ingresos	los	m	los ingresos	n	R2-DUP		
 b1:699	einrichten	amueblar				v			
 b1:703	einschließen	encerrar • incluir				v	R1		Jemanden einschließen oder etwas einbeziehen.
 b1:707	einseitig	unilateral				adj			
@@ -378,7 +378,7 @@ b1:798	erleben	experimentar				v
 b1:800	erleichtern	facilitar				v			
 b1:802	ermöglichen	posibilitar				v			
 b1:803	ermüden	cansar				v			
-b1:805	ermutigen	alentar				v			
+b1:805	ermutigen	dar ánimos				v	R2-SYN		
 b1:807	sich ernähren	alimentarse				v			
 b1:808	Ernährung	nutrición	la	f	las nutriciones	n			
 b1:810	Ernte	cosecha	la	f	las cosechas	n			
@@ -390,12 +390,12 @@ b1:820	erschrecken	asustarse				v
 b1:822	Erstaunen	asombro	el	m	los asombros	n			
 b1:825	ertrinken	ahogarse				v			
 b1:829	Erwartung	expectativa	la	f	las expectativas	n			
-b1:831	erweitern	ampliar				v			
+b1:831	erweitern	ampliar				v	R2-DUP		
 b1:840	euretwegen	por vosotros				expr	R3-EXPR		
 b1:841	eventuell	posiblemente				adv			
 b1:842	ewig	eterno				adj			
 b1:848	Explosion	explosión	la	f	las explosiones	n			
-b1:851	extrem	extremo				adj			
+b1:851	extrem	extremo				adj	R2-DUP		
 b1:852	Facharbeiter	trabajador cualificado	el	m	los trabajadores cualificados	n	R3-EXPR		
 b1:853	Facharzt	médico especialista	el	m	los médicos especialistas	n	R3-EXPR		
 b1:854	Fachgeschäft	tienda especializada	la	f	las tiendas especializadas	n	R3-EXPR		
@@ -458,7 +458,7 @@ b1:955	Frist	plazo	el	m	los plazos	n
 b1:957	Frost	helada	la	f	las heladas	n			
 b1:958	fruchtbar	fértil				adj			
 b1:960	Fuchsbau	madriguera de zorro	la	f	las madrigueras de zorro	n	R3-EXPR		
-b1:962	Führung	dirección	la	f	las direcciones	n			
+b1:962	Führung	liderazgo	el	m	los liderazgos	n	R2-SYN		
 b1:964	sich füllen	llenarse				v			
 b1:965	Fund	hallazgo	el	m	los hallazgos	n			
 b1:966	Fundbüro	oficina de objetos perdidos	la	f	las oficinas de objetos perdidos	n	R3-EXPR		

@@ -1,10 +1,10 @@
 id	de	es	es_article	es_gender	es_plural	pos	rule	card	note
 b1:990	Gasthaus	posada • taberna	la • la	f • f	las posadas • las tabernas	n	R1		Gasthaus mit Unterkunft oder Schankwirtschaft.
 b1:992	gebären	dar a luz				v	R3-EXPR		
-b1:993	Gebet	oración	la	f	las oraciones	n			
+b1:993	Gebet	plegaria	la	f	las plegarias	n	R2-SYN		
 b1:995	gebildet	culto				adj			
 b1:996	Gebirge	cordillera	la	f	las cordilleras	n			
-b1:997	gebogen	curvo				adj			
+b1:997	gebogen	arqueado				adj	R2-SYN		
 b1:1000	Gebrauchsanweisung	manual de instrucciones	el	m	los manuales de instrucciones	n	R3-EXPR		
 b1:1002	gebunden	atado • encuadernado				adj	R1		Festgebunden oder als Buch gebunden.
 b1:1003	Geburt	nacimiento	el	m	los nacimientos	n			
@@ -33,7 +33,7 @@ b1:1039	geizig	avaro				adj
 b1:1040	Gelächter	risas	las	f	las risas	n			
 b1:1041	Gelände	terreno	el	m	los terrenos	n			
 b1:1042	Geländer	barandilla	la	f	las barandillas	n			
-b1:1043	gelangen	llegar				v			
+b1:1043	gelangen	llegar				v	R2-DUP		
 b1:1045	Geldwechsel	cambio de moneda	el	m	los cambios de moneda	n	R3-EXPR		
 b1:1047	Gelenk	articulación	la	f	las articulaciones	n			
 b1:1049	gelten	estar vigente				v	R3-EXPR		
@@ -58,7 +58,7 @@ b1:1076	Gerste	cebada	la	f	las cebadas	n
 b1:1077	Geruch	olor	el	m	los olores	n			
 b1:1078	Gerücht	rumor	el	m	los rumores	n			
 b1:1079	gesammelt	recopilado				adj			
-b1:1080	gesamt	total				adj			
+b1:1080	gesamt	total				adj	R2-DUP		
 b1:1081	Gesamtsumme	importe total	el	m	los importes totales	n	R3-EXPR		
 b1:1082	Gesang	canto	el	m	los cantos	n			
 b1:1087	Geschwindigkeit	velocidad	la	f	las velocidades	n			
@@ -162,7 +162,7 @@ b1:1241	Helm	casco	el	m	los cascos	n
 b1:1242	Henkel	asa	el	f	las asas	n		GENDER	Asa ist feminin. Im Plural las asas.
 b1:1250	Herdplatte	placa de cocina	la	f	las placas de cocina	n	R3-EXPR		
 b1:1251	Herde	rebaño	el	m	los rebaños	n			
-b1:1256	hervor	hacia fuera				adv	R3-EXPR		
+b1:1256	hervor	hacia fuera				adv	R2-DUP		
 b1:1258	Heu	heno	el	m	los henos	n			
 b1:1259	Heuschrecke	saltamontes	el	m	los saltamontes	n			
 b1:1263	hilflos	indefenso				adj			
@@ -194,7 +194,7 @@ b1:1311	Horn	cuerno	el	m	los cuernos	n
 b1:1312	Hörsaal	aula	el	f	las aulas	n		GENDER	Aula ist feminin. Im Plural las aulas.
 b1:1313	Hörspiel	obra radiofónica	la	f	las obras radiofónicas	n	R3-EXPR		
 b1:1314	Hort	centro extraescolar	el	m	los centros extraescolares	n	R3-EXPR		
-b1:1316	Huf	casco	el	m	los cascos	n			Hier der Huf eines Pferdes.
+b1:1316	Huf	casco	el	m	los cascos	n	R2-DUP		Hier der Huf eines Pferdes.
 b1:1317	Hufeisen	herradura	la	f	las herraduras	n			
 b1:1318	Hüfte	cadera	la	f	las caderas	n			
 b1:1319	Hüftgelenk	articulación de la cadera	la	f	las articulaciones de la cadera	n	R3-EXPR		
@@ -226,7 +226,7 @@ b1:1355	Industrie	industria	la	f	las industrias	n
 b1:1356	industriell	industrial				adj			
 b1:1357	ineinander	uno dentro del otro				expr	R3-EXPR		
 b1:1362	Infrastruktur	infraestructura	la	f	las infraestructuras	n			
-b1:1364	inhaltslos	vacío				adj			Ohne Inhalt oder Substanz.
+b1:1364	inhaltslos	insustancial				adj	R2-SYN		
 b1:1365	inhaltsreich	sustancioso				adj			
 b1:1366	Injektion	inyección	la	f	las inyecciones	n			
 b1:1367	injizieren	inyectar				v			
@@ -251,7 +251,7 @@ b1:1396	irreführen	engañar				v
 b1:1399	Islam	islam	el	m		n			
 b1:1400	isolieren	aislar				v			
 b1:1401	Jacht	yate	el	m	los yates	n			
-b1:1403	Jagdbeute	pieza de caza	la	f	las piezas de caza	n	R3-EXPR		
+b1:1403	Jagdbeute	pieza de caza	la	f	las piezas de caza	n	R2-DUP		
 b1:1404	Jagderlaubnis	permiso de caza	el	m	los permisos de caza	n	R3-EXPR		
 b1:1405	Jagdrevier	coto de caza	el	m	los cotos de caza	n	R3-EXPR		
 b1:1406	jagen	cazar				v			
@@ -393,7 +393,7 @@ b1:1604	Kostensenkung	reducción de costes	la	f	las reducciones de costes	n	R3-E
 b1:1606	krächzen	graznar				v			
 b1:1608	Kraftverkehr	tráfico rodado	el	m		n	R3-EXPR		
 b1:1611	Krähe	corneja	la	f	las cornejas	n			
-b1:1612	krähen	cantar				v			Hier das Krähen eines Hahns.
+b1:1612	krähen	cacarear				v	R2-SYN		
 b1:1613	Krampf	calambre	el	m	los calambres	n			
 b1:1614	Muskelkrampf	calambre muscular	el	m	los calambres musculares	n	R3-EXPR		
 b1:1615	Magenkrampf	espasmo estomacal	el	m	los espasmos estomacales	n	R3-EXPR		
@@ -426,7 +426,7 @@ b1:1661	Kundendienst	servicio al cliente	el	m	los servicios al cliente	n	R3-EXPR
 b1:1664	kündigen	dimitir				v			Hier aus eigenem Entschluss eine Stelle aufgeben.
 b1:1665	Kündigung	rescisión del contrato laboral	la	f	las rescisiones del contrato laboral	n	R3-EXPR		
 b1:1666	Kundschaft	clientela	la	f	las clientelas	n			
-b1:1667	künftig	futuro				adj			
+b1:1667	künftig	futuro				adj	R2-DUP		
 b1:1669	künstlerisch	artístico				adj			
 b1:1671	Kunstseide	seda artificial	la	f	las sedas artificiales	n	R3-EXPR		
 b1:1672	Kunstwerk	obra de arte	la	f	las obras de arte	n	R3-EXPR		

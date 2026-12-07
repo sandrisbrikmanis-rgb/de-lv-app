@@ -1,27 +1,27 @@
 id	de	es	es_article	es_gender	es_plural	pos	rule	card	note
 b1:1573	kompliziert	complicado				adj			
-b2:1183	knifflig	difícil				adj	R2-SYN		Hier schwierig zu lösen, etwa ein Rätsel.
+b2:1183	knifflig	enrevesado				adj	R2-SYN		
 b2:1801	umständlich	engorroso • prolijo				adj	R1		Umständlich oder übermäßig ausführlich. Klein als eigene Bedeutung bleibt offen.
 b1:3068	Verhalten	comportamiento	el	m	los comportamientos	n			
 b1:342	Benehmen	conducta	la	f	las conductas	n	R2-SYN		Hier das beobachtbare Benehmen.
 b2:1882	Verfahren	procedimiento • proceso	el • el	m • m	los procedimientos • los procesos	n	R1		Vorgehensweise oder Rechtsverfahren. Verhalten und Fall als eigene Sinne bleiben offen.
 b1:3067	sich verhalten	comportarse				v	R2-DUP		
-b1:341	sich benehmen	comportarse				v	R2-DUP		
+b1:341	sich benehmen	portarse				v	R2-SYN		
 b2:223	sich betragen	comportarse				v	R2-DUP		
 b1:184	Aufsatz	redacción	la	f	las redacciones	n	R2-SYN		:Hier ein schriftlicher Aufsatz in der Schule.
 b2:211	Bestand	composición • existencias	la • las	f • f	las composiciones • las existencias	n	R1		Zusammensetzung oder Lagerbestand; Inventarliste als eigener Sinn bleibt offen.
 b1:3086	sich verloben	comprometerse				v	R2-DUP		Hier die Verlobung vereinbaren.
-c1:520	sich verpflichten	comprometerse				v	R2-DUP		Sich verbindlich zu etwas bereit erklären.
+c1:520	sich verpflichten	asumir un compromiso				v	R2-SYN		
 b1:2834	Takt	compás	el	m	los compases	n	R2-DUP		:Hier das metrische Schema in der Musik.
-b1:3267	Zirkel	compás	el	m	los compases	n	R2-DUP		:Hier das Zeichengerät für Kreise.
+b1:3267	Zirkel	compás	el	m	los compases	n	R2-DUP		Hier das Zeichengerät für Kreise.
 b1:1133	gönnen	conceder				v			
-b1:823	erteilen	dar				v	R2-SYN		Hier etwa Auskunft oder Unterricht geben.
+b1:823	erteilen	dar				v	R2-DUP		Hier etwa Auskunft oder Unterricht geben.
 b2:2081	zuerkennen	adjudicar				v	R2-SYN		Einen Preis oder Anspruch förmlich zuerkennen.
 b2:970	gewähren	otorgar				v	R2-SYN		Etwas bewilligen oder offiziell gewähren.
 b1:299	Begriff	concepto	el	m	los conceptos	n			
 b2:1196	Konzept	concepto • plan	el • el	m • m	los conceptos • los planes	n	R1		Konzeption oder Vorhaben. Ein bloßer Entwurf bleibt offen.
 b1:73	Abschluss	conclusión	la	f	las conclusiones	n	R2-DUP		:Hier der Abschluss eines Vorgangs.
-c2:6	Schlussfolgerung	conclusión	la	f	las conclusiones	n	R2-DUP		:Hier die Schlussfolgerung aus Fakten oder Überlegungen.
+c2:6	Schlussfolgerung	conclusión	la	f	las conclusiones	n	R2-DUP		Hier die Schlussfolgerung aus Fakten oder Überlegungen.
 b1:140	Anschluss	conexión	la	f	las conexiones	n	R2-DUP		
 b1:3044	Verbindung	conexión	la	f	las conexiones	n	R2-DUP		
 b1:1578	Konferenz	conferencia	la	f	las conferencias	n	R2-DUP		
@@ -30,10 +30,10 @@ b1:3166	Vortrag	conferencia	la	f	las conferencias	n	R2-DUP		Hier ein Vortrag vor
 b1:3355	Vertrauen	confianza	la	f	las confianzas	n	R2-DUP		
 b2:2095	Zuversicht	confianza	la	f	las confianzas	n	R2-DUP		Hier zuversichtliches Vertrauen in einen Ausgang.
 b1:2903	trauen	confiar				v	R2-DUP		
-b1:3356	vertrauen	confiar				v	R2-DUP		
+b1:3356	vertrauen	fiarse				v	R2-SYN		
 b2:2783	anvertrauen	confiar				v	R2-DUP		Jemandem etwas anvertrauen: confiar algo a alguien.
 b1:395	bestätigen	confirmar				v			
-b2:169	bejahen	afirmar				v	R2-SYN		Hier bejahen oder etwas als zutreffend behaupten.
+b2:169	bejahen	contestar que sí				v	R2-SYN		
 b2:172	bekräftigen	ratificar				v	R2-SYN		Eine Aussage oder Entscheidung ausdrücklich bestätigen.
 b1:3128	verwechseln	confundir				v			Eine Person oder Sache mit einer anderen verwechseln.
 b2:1958	verwirren	confundir • desconcertar				v	R1		Gedanklich durcheinanderbringen oder jemanden verunsichern. Physisches Verheddern bleibt offen.
@@ -43,17 +43,17 @@ b2:209	Besinnung	conciencia	la	f	las conciencias	n	R2-DUP		Hier das Bewusstsein,
 b2:236	Bewusstsein	conciencia	la	f	las conciencias	n	R2-DUP		Bewusstseinszustand oder Bewusstsein von etwas.
 b2:681	Erkenntnis	comprensión • conclusión	la • la	f • f	las comprensiones • las conclusiones	n	R1		Verstehen eines Zusammenhangs oder daraus gewonnene Erkenntnis.
 b1:1157	Grundkenntnis	conocimientos básicos	los	m	los conocimientos básicos	n	R3-EXPR		
-c2:28	Elementarkenntnisse	conocimientos básicos	los	m	los conocimientos básicos	n	R3-EXPR		
+c2:28	Elementarkenntnisse	nociones elementales	las	f		n	R2-SYN		
 b1:812	erobern	conquistar				v			
 b2:680	erkämpfen	ganar mediante esfuerzo				v	R3-EXPR		
-b2:701	erringen	conseguir				v	R2-SYN		Etwas durch eigenen Einsatz erringen.
+b2:701	erringen	hacerse con				v	R2-SYN		
 b1:929	Folge	consecuencia	la	f	las consecuencias	n			
 b2:1191	Konsequenz	consecuencia • coherencia	la • la	f • f	las consecuencias • las coherencias	n	R1		Folge oder folgerichtiges Handeln. Reihenfolge und Schlussfolgerung bleiben offen.
 b1:2343	Rücksicht	consideración	la	f	las consideraciones	n	R2-DUP		:Hier Rücksicht auf andere Menschen.
-b2:222	Betracht	consideración	la	f	las consideraciones	n	R2-DUP		:Berücksichtigung eines Umstands.
-b2:720	Erwägung	reflexión	la	f	las reflexiones	n	R2-SYN		:Überlegung vor einer Entscheidung.
+b2:222	Betracht	toma en consideración	la	f	las tomas en consideración	n	R2-SYN		
+b2:720	Erwägung	reflexión	la	f	las reflexiones	n	R2-DUP		Überlegung vor einer Entscheidung.
 b1:262	bedenken	tener en cuenta				v	R3-EXPR		Einen Gesichtspunkt in die Überlegung einbeziehen.
-b2:719	erwägen	considerar				v			
+b2:719	erwägen	sopesar				v	R2-SYN		
 b1:1345	immerfort	constantemente				adv			
 b1:3443	dauernd	sin cesar				adv	R3-EXPR		
 b1:3048	verbrauchen	consumir				v	R2-DUP		
@@ -72,15 +72,15 @@ b1:3537	Kontinent	continente	el	m	los continentes	n	R2-DUP
 b1:773	Erdteil	continente	el	m	los continentes	n	R2-DUP		
 b1:937	fortfahren	continuar				v	R2-DUP		
 b1:940	fortsetzen	continuar				v	R2-DUP		
-b2:2213	weitermachen	seguir				v	R2-SYN		Mit einer begonnenen Tätigkeit weitermachen.
+b2:2213	weitermachen	proseguir				v	R2-SYN		
 b1:3538	kopieren	copiar				v	R2-DUP		
 b1:75	abschreiben	copiar				v	R2-DUP		Hier von einer Vorlage abschreiben.
 b1:1618	Kranz	corona	la	f	las coronas	n	R2-DUP		Kreisförmig gebundene Blumen oder Zweige.
 b1:1644	Krone	corona	la	f	las coronas	n	R2-DUP		Hier eine Krone als Herrschaftszeichen.
 b1:1757	Leine	correa	la	f	las correas	n	R2-DUP		Hier die Leine eines Hundes.
 b1:2309	Riemen	correa	la	f	las correas	n	R2-DUP		Hier ein länglicher Befestigungsriemen.
-b1:2801	Strom	corriente	la	f	las corrientes	n	R2-DUP		Hier elektrischer Strom.
-b1:2803	Strömung	corriente	la	f	las corrientes	n	R2-DUP		Hier Strömung von Wasser oder Luft.
+b1:2801	Strom	corriente eléctrica	la	f	las corrientes eléctricas	n	R2-SYN		
+b1:2803	Strömung	flujo	el	m	los flujos	n	R2-SYN		
 b1:1651	Kruste	corteza	la	f	las cortezas	n	R2-DUP		Hier die harte äußere Schicht von Brot.
 b1:2313	Rinde	corteza	la	f	las cortezas	n	R2-DUP		Hier die Rinde oder Schale.
 b1:2629	Sitte	costumbre	la	f	las costumbres	n	R2-DUP		
@@ -88,55 +88,55 @@ b1:492	Brauch	costumbre	la	f	las costumbres	n	R2-DUP
 c1:350	Gepflogenheit	costumbre	la	f	las costumbres	n	R2-DUP		Brauch oder regelmäßig geübte Gewohnheit.
 b1:1625	Kreation	creación	la	f	las creaciones	n	R2-DUP		
 b2:1556	Schaffen	labor creativa	la	f	las labores creativas	n	R3-EXPR		:Schöpferische Tätigkeit. Arbeit im allgemeinen Sinn bleibt offen.
-b2:1598	Schöpfung	creación	la	f	las creaciones	n	R2-DUP		:Das Schaffen oder sein Ergebnis.
+b2:1598	Schöpfung	creación	la	f	las creaciones	n	R2-DUP		Das Schaffen oder sein Ergebnis.
 b1:1093	gestalten	dar forma				v	R3-EXPR		
 b1:1629	kreieren	crear				v	R2-DUP		
 b2:2245	erschaffen	crear				v	R2-DUP		
-b2:2522	erstellen	elaborar				v	R2-SYN		Zum Beispiel einen Plan, eine Liste oder ein Dokument erstellen.
+b2:2522	erstellen	elaborar				v	R2-DUP		Zum Beispiel einen Plan, eine Liste oder ein Dokument erstellen.
 b1:1626	kreativ	creativo				adj	R2-DUP		
 b2:1597	schöpferisch	creativo				adj	R2-DUP		
 b1:1637	kriminell	criminal				adj			
 b1:2846	Täter	delincuente	el/la	mf	los/las delincuentes	n	R2-SYN		
 b1:545	Christ	cristiano	el	m	los cristianos	n			
-b2:2850	christlich	cristiano				adj			
+b2:2850	christlich	cristiano				adj	R2-DUP		
 b1:1543	knacken	crujir				v	R2-DUP		
 b2:2476	krachen	crujir				v	R2-DUP		
 b1:1275	hinübergehen	cruzar				v	R2-DUP		
 b1:1633	kreuzen	cruzar				v	R2-DUP		
 b1:2952	überqueren	cruzar				v	R2-DUP		
 b2:1125	hinüberfahren	cruzar • transportar				v	R1		Mit einem Fahrzeug hinüberfahren oder jemanden bzw. etwas hinübertransportieren.
-b2:481	durchqueren	atravesar				v	R2-SYN		Ein Gebiet von einer Seite zur anderen durchqueren.
+b2:481	durchqueren	atravesar				v	R2-DUP		Ein Gebiet von einer Seite zur anderen durchqueren.
 b1:2096	Pflege	cuidado	el	m	los cuidados	n			
-b1:3424	Betreuung	atención	la	f	las atenciones	n	R2-SYN		:Betreuung und Versorgung einer Person.
+b1:3424	Betreuung	atención	la	f	las atenciones	n	R2-DUP		Betreuung und Versorgung einer Person.
 b2:855	Fürsorge	cuidado • tutela	el • la	m • f	los cuidados • las tutelas	n	R1		Fürsorge oder rechtliche Aufsicht.
 b1:3423	Betreuer	cuidador	el	m	los cuidadores	n	R2-DUP		
 b1:3595	Pfleger	cuidador	el	m	los cuidadores	n	R2-DUP		
 b1:18	anbauen	cultivar				v			
 b2:146	bebauen	cultivar • edificar				v	R1		Land bewirtschaften oder darauf Gebäude errichten.
-b1:677	einhalten	respetar				v	R2-SYN		Eine Vorgabe oder Frist einhalten.
+b1:677	einhalten	respetar				v	R2-DUP		Eine Vorgabe oder Frist einhalten.
 b1:784	erfüllen	cumplir				v			Eine Pflicht oder einen Auftrag erfüllen.
 b1:1678	Kurs	curso	el	m	los cursos	n			
-b2:1901	Verlauf	desarrollo	el	m	los desarrollos	n	R2-SYN		Ablauf eines Vorgangs.
+b2:1901	Verlauf	desarrollo	el	m	los desarrollos	n	R2-DUP		Ablauf eines Vorgangs.
 b1:1680	Kurve	curva	la	f	las curvas	n			
 b2:243	Biegung	curvatura	la	f	las curvaturas	n	R2-SYN		Form oder Stärke einer Krümmung.
 b1:547	Code	código	el	m	los códigos	n	R2-DUP		
 c1:361	Gesetzbuch	código	el	m	los códigos	n	R2-DUP		Hier ein systematisch geordnetes Gesetzeswerk.
 b1:2966	umdrehen	dar la vuelta				v	R3-EXPR		
-b1:2974	umkehren	dar la vuelta				v	R3-EXPR		Hier die Richtung wechseln und zurückgehen.
-b1:3335	sich beeilen	darse prisa				v	R3-EXPR		
+b1:2974	umkehren	volver atrás				v	R2-SYN		
+b1:3335	sich beeilen	darse prisa				v	R2-DUP		
 b1:658	eilen	apresurarse				v	R2-SYN		
 b1:374	beschädigen	dañar				v			
-b2:1555	schädigen	perjudicar				v	R2-SYN		Jemandem oder einer Sache schaden.
+b2:1555	schädigen	perjudicar				v	R2-DUP		Jemandem oder einer Sache schaden.
 b1:2644	somit	de este modo				adv	R3-EXPR		
-b1:552	dadurch	de este modo				adv	R3-EXPR		
+b1:552	dadurch	de este modo				adv	R2-DUP		
 b1:3750	worum	de qué				expr	R3-EXPR		Etwa de qué trata für worum es geht.
-b2:2119	wovon	de qué				expr	R3-EXPR		Die Präposition richtet sich nach dem Verb, etwa depender de.
-b2:2150	woraus	de qué				expr	R3-EXPR		Etwa de qué material für die Frage nach der Zusammensetzung.
-b2:2363	wovor	de qué				expr	R3-EXPR		Etwa de qué tiene miedo für wovor jemand Angst hat.
+b2:2119	wovon	de qué				expr	R2-DUP		Die Präposition richtet sich nach dem Verb, etwa depender de.
+b2:2150	woraus	de qué				expr	R2-DUP		Etwa de qué material für die Frage nach der Zusammensetzung.
+b2:2363	wovor	de qué				expr	R2-DUP		Etwa de qué tiene miedo für wovor jemand Angst hat.
 b1:2658	sowieso	de todos modos				adv	R3-EXPR		
 b2:2658	ohnehin	de todas formas				adv	R3-EXPR		
 b1:2	entscheiden	decidir				v			
-b1:379	beschließen	acordar				v	R2-SYN		Eine Entscheidung förmlich oder gemeinsam treffen.
+b1:379	beschließen	acordar				v	R2-DUP		Eine Entscheidung förmlich oder gemeinsam treffen.
 b1:3338	sich entschließen	decidirse • resolverse				v	R1		Eine Wahl treffen oder sich zu einer Handlung entschließen.
 b1:757	sich entscheiden	decidirse				v	R2-DUP		
 c1:299	sich entschließen	decidirse				v	R2-DUP		
@@ -152,12 +152,12 @@ b2:2325	wehren	defenderse				v	R2-DUP
 b1:745	endgültig	definitivo				adj			
 b2:1781	ultimativ	tajante				adj	R2-SYN		Kategorisch, ohne Raum für Verhandlungen.
 b1:1252	hereinlassen	dejar entrar				v	R3-EXPR		
-b1:690	einlassen	dejar entrar				v	R3-EXPR		
-b2:2545	reinlassen	dejar entrar				v	R3-EXPR		
+b1:690	einlassen	dejar entrar				v	R2-DUP		
+b2:2545	reinlassen	dejar entrar				v	R2-DUP		
 b1:2813	Stürmer	delantero	el	m	los delanteros	n			
-b2:1991	vorder	delantero				adj			
+b2:1991	vorder	delantero				adj	R2-DUP		
 b1:2838	Tank	depósito	el	m	los depósitos	n	R2-DUP		Hier ein Behälter, etwa für Kraftstoff.
-b2:905	Geldeinlage	depósito	el	m	los depósitos	n	R2-DUP		Hier eingezahltes Geld bei einer Bank.
+b2:905	Geldeinlage	depósito bancario	el	m	los depósitos bancarios	n	R2-SYN		
 c1:282	Einlage	depósito • anexo	el • el	m • m	los depósitos • los anexos	n	R1		Einlage bei einer Bank oder Beilage zu einem Brief.
 b1:714	einstürzen	derrumbarse				v			
 b2:1884	verfallen	derrumbarse • decaer				v	R1		Baulich einstürzen oder nach und nach verfallen.
@@ -182,29 +182,29 @@ b1:2978	Umleitung	desvío	el	m	los desvíos	n
 b2:65	Abstecher	desvío • excursión	el • la	m • f	los desvíos • las excursiones	n	R1		Abweichen von der Route oder kurzer Ausflug.
 b2:78	Abzweigung	bifurcación	la	f	las bifurcaciones	n	R2-SYN		
 b1:580	Detail	detalle	el	m	los detalles	n	R2-DUP		
-b1:721	Einzelheit	detalle	el	m	los detalles	n	R2-DUP		
+b1:721	Einzelheit	pormenor	el	m	los pormenores	n	R2-SYN		
 b1:397	bestimmen	determinar				v			
 b1:890	festlegen	establecer				v	R2-SYN		Einen Rahmen, Termin oder Regeln festlegen.
-b1:892	festsetzen	fijar				v	R2-SYN		Einen konkreten Betrag, Termin oder Grenzwert festsetzen.
+b1:892	festsetzen	fijar				v	R2-DUP		Einen konkreten Betrag, Termin oder Grenzwert festsetzen.
 b2:1886	verfügen	disponer • ordenar				v	R1		Über etwas verfügen, disponer de, oder etwas anordnen.
 b1:1925	Mundart	dialecto	el	m	los dialectos	n	R2-DUP		
 b2:391	Dialekt	dialecto	el	m	los dialectos	n	R2-DUP		
 b1:3022	sich unterscheiden	diferir				v			
 b2:73	abweichen	diferir • desviarse				v	R1		Anders sein oder von einer Route bzw. einem Plan abweichen.
 b1:355	Bereitschaft	disposición	la	f	las disposiciones	n			:Bereitschaft zu etwas.
-b1:398	Bestimmung	norma	la	f	las normas	n	R2-SYN		
+b1:398	Bestimmung	norma	la	f	las normas	n	R2-DUP		
 b1:2302	Revier	demarcación	la	f	las demarcaciones	n	R2-SYN		:Räumlicher Zuständigkeitsbereich, etwa eines Polizeireviers.
 b1:435	Bezirk	distrito	el	m	los distritos	n			
 b1:107	amüsieren	divertir				v	R2-DUP		
 b2:184	belustigen	divertir				v	R2-DUP		
 b1:108	sich amüsieren	divertirse				v	R2-DUP		
-b1:3348	sich vergnügen	divertirse				v	R2-DUP		
-b1:2662	spalten	dividir				v			
+b1:3348	sich vergnügen	recrearse				v	R2-SYN		
+b1:2662	spalten	dividir				v	R2-DUP		
 b1:715	einteilen	distribuir				v	R2-SYN		In Gruppen oder Abschnitte einteilen.
 b1:3492	geschieden	divorciado				adj			
-b2:945	Geschiedene	divorciado	el	m	los divorciados	n			
+b2:945	Geschiedene	divorciado	el	m	los divorciados	n	R2-DUP		
 b1:2418	Scheidung	divorcio	el	m	los divorcios	n	R2-DUP		
-b2:503	Ehescheidung	divorcio	el	m	los divorcios	n	R2-DUP		
+b2:503	Ehescheidung	disolución del matrimonio	la	f	las disoluciones del matrimonio	n	R2-SYN		
 b1:1861	meistern	superar				v	R2-SYN		Eine schwierige Aufgabe oder Hürde bewältigen.
 b1:306	beherrschen	dominar				v			Gefühle oder Reaktionen unter Kontrolle halten.
 b1:2680	Spende	donación	la	f	las donaciones	n			
@@ -215,16 +215,16 @@ b1:3273	zögern	vacilar				v	R2-SYN		Vor einer Handlung oder Entscheidung zöger
 b1:3305	zweifeln	dudar				v			
 b1:436	bezweifeln	poner en duda				v	R3-EXPR		
 b1:1886	Mittelalter	Edad Media	la	f		n	R3-EXPR		
-c2:104	Durchschnittsalter	edad media	la	f	las edades medias	n	R3-EXPR		:Hier der Durchschnitt des Alters. Die Epoche heißt Edad Media.
+c2:104	Durchschnittsalter	promedio de edad	el	m	los promedios de edad	n	R2-SYN		
 b1:444	Bildung	educación	la	f	las educaciones	n			
 b1:838	Erziehung	crianza	la	f	las crianzas	n	R2-SYN		Aufziehen und Erziehen von Kindern.
 b1:3741	Wirkung	efecto	el	m	los efectos	n	R2-DUP		
 b1:642	Effekt	efecto	el	m	los efectos	n	R2-DUP		
-c1:2	Auswirkung	consecuencia	la	f	las consecuencias	n	R2-SYN		Hier eine Folge oder Auswirkung auf etwas.
+c1:2	Auswirkung	repercusión	la	f	las repercusiones	n	R2-SYN		
 b1:1221	Heer	ejército	el	m	los ejércitos	n	R2-DUP		
 b1:168	Armee	ejército	el	m	los ejércitos	n	R2-DUP		
 b1:385	beseitigen	eliminar				v			
-b1:750	entfernen	retirar				v	R2-SYN		Etwas physisch wegnehmen oder entfernen.
+b1:750	entfernen	retirar				v	R2-DUP		Etwas physisch wegnehmen oder entfernen.
 b1:3317	Firma	empresa	la	f	las empresas	n			
 c1:162	Unternehmen	empresa • iniciativa	la • la	f • f	las empresas • las iniciativas	n	R1		Unternehmen oder organisiertes Vorhaben.
 b1:553	dagegen	en cambio				adv	R3-EXPR		
@@ -232,25 +232,25 @@ b2:2304	stattdessen	en su lugar				adv	R3-EXPR
 b1:1377	insofern	en esa medida				adv	R3-EXPR		
 b1:2656	so weit	hasta ese punto				adv	R2-SYN		So weit im Sinn eines erreichten Grades.
 b1:2728	statt	en lugar de				prep	R3-EXPR		
-b1:3332	anstatt ... zu	en lugar de				prep	R2-DUP	FORM	Vor einem Verb steht der Infinitiv.
-b2:2255	anstatt	en lugar de				prep	R3-EXPR		
-b1:2279	reizend	agradable				adj	R2-SYN		Nett und angenehm im Umgang.
-b2:2430	charmant	encantador				adj			
+b1:3332	anstatt ... zu	en vez de				prep	R2-SYN		
+b2:2255	anstatt	en lugar de				prep	R2-DUP		
+b1:2279	reizend	agradable				adj	R2-DUP		Nett und angenehm im Umgang.
+b2:2430	charmant	cautivador				adj	R2-SYN		
 b2:653	entzückend	maravilloso • encantador				adj	R1		Großartig oder bezaubernd.
 b1:3314	Energie	energía	la	f	las energías	n			
 b2:1725	Tatkraft	empuje	el	m	los empujes	n	R2-SYN		Tatkraft beim Beginnen und Durchführen von Vorhaben.
-b1:2864	täuschen	engañar				v	R2-DUP		
+b1:2864	täuschen	inducir a error				v	R2-SYN		
 b1:412	betrügen	estafar				v	R2-SYN		Jemanden durch Betrug schädigen, etwa finanziell.
 b2:1122	hintergehen	engañar • traicionar				v	R1		Täuschen oder das Vertrauen einer Person missbrauchen.
 b2:1755	trügen	engañar				v	R2-DUP		Auch von einem irreführenden Eindruck gesagt.
-b2:2259	reinlegen	engañar				v	R2-DUP		
+b2:2259	reinlegen	engañar con un ardid				v	R2-SYN		
 b1:1102	gewaltig	enorme				adj	R2-DUP		
 b1:2311	riesig	enorme				adj	R2-DUP		
-b1:2997	ungeheuer	enorme				adj	R2-DUP		
-b2:2455	enorm	enorme				adj	R2-DUP		
+b1:2997	ungeheuer	descomunal				adj	R2-SYN		
+b2:2455	enorm	colosal				adj	R2-SYN		
 b1:270	beerdigen	enterrar				v	R2-DUP		
-b1:295	begraben	enterrar				v	R2-DUP		
-b2:2540	vergraben	enterrar				v	R2-DUP		Etwas in der Erde vergraben.
+b1:295	begraben	sepultar				v	R2-SYN		
+b2:2540	vergraben	soterrar				v	R2-SYN		
 b1:6	Umgebung	alrededores	los	m	los alrededores	n	R2-SYN		Hier die räumliche Umgebung.
 b2:1787	Umfeld	entorno	el	m	los entornos	n			Hier das soziale oder politische Umfeld.
 b1:564	darunter	entre ellos				adv	R3-EXPR		Hier darunter im Sinn von einschließlich dieser Beispiele.
@@ -264,8 +264,8 @@ b2:1327	missgönnen	envidiar				v	R2-DUP		Missgönnen betont die Ablehnung des V
 b1:1397	sich irren	equivocarse				v	R2-DUP		
 b2:1933	sich versehen	equivocarse				v	R2-DUP		Sich versehentlich verlesen oder verschauen.
 b1:755	entkommen	escapar				v			
-b2:2375	entgehen	evitar				v	R2-SYN		Einer Gefahr oder negativen Folge entgehen.
-b1:1471	karg	escaso				adj			
+b2:2375	entgehen	evitar				v	R2-DUP		Einer Gefahr oder negativen Folge entgehen.
+b1:1471	karg	escaso				adj	R2-DUP		
 b1:1545	knapp	escaso • justo				adj	R1		Knapp in der Menge oder gerade ausreichend. Die Lesart gerade eben bleibt offen.
 b2:1664	spärlich	escaso • ralo				adj	R1		Gering in der Menge oder spärlich verteilt. Geizig bleibt offen.
 b1:523	Bühne	escenario	el	m	los escenarios	n	R2-DUP		
@@ -273,7 +273,7 @@ b2:1565	Schauplatz	escenario	el	m	los escenarios	n	R2-DUP		Hier der Ort, an dem 
 b1:2674	speien	escupir				v	R2-DUP		
 b1:2707	spucken	escupir				v	R2-DUP		
 b1:152	sich anstrengen	esforzarse				v	R2-DUP		
-b1:339	sich bemühen	esforzarse				v	R2-DUP		
+b1:339	sich bemühen	poner empeño				v	R2-SYN		
 b1:2636	Slalom	eslalon	el	m	los eslálones	n	R2-DUP	FORM	Der Plural eslálones trägt einen Akzent.
 b1:2637	Slalomlauf	eslalon	el	m	los eslálones	n	R2-DUP	FORM	Der Plural eslálones trägt einen Akzent.
 b1:3647	speziell	especial				adj			
@@ -284,27 +284,27 @@ b1:3467	Fachmann	especialista	el/la	mf	los/las especialistas	n	R2-DUP
 b1:1138	Gräte	espina	la	f	las espinas	n			Hier die Fischgräte.
 b2:418	Dorn	espina • aguijón	la • el	f • m	las espinas • los aguijones	n	R1		Pflanzendorn oder tierischer Stachel.
 b1:2150	prächtig	espléndido				adj	R2-DUP		
-b1:2151	prachtvoll	espléndido				adj	R2-DUP		
+b1:2151	prachtvoll	suntuoso				adj	R2-SYN		
 b1:214	ausstrecken	estirar				v	R2-DUP		
 b1:2664	spannen	tensar				v	R2-SYN		Etwas durch Zug straff machen.
-b1:2785	strecken	estirar				v	R2-DUP		
+b1:2785	strecken	extender				v	R2-SYN		
 b2:1501	recken	estirar • estirarse				v	R1		Etwas strecken oder den eigenen Körper strecken.
-b2:367	dehnen	estirar • estirarse				v	R1		Etwas dehnen oder sich strecken. Sich zeitlich hinziehen bleibt offen.
+b2:367	dehnen	estirar • estirarse				v	R2-DUP		Etwas dehnen oder sich strecken. Sich zeitlich hinziehen bleibt offen.
 b1:3660	Struktur	estructura	la	f	las estructuras	n			
 b2:889	Gefüge	estructura • ensamblaje	la • el	f • m	las estructuras • los ensamblajes	n	R1		Aufbau oder Verbindung von Teilen.
 b1:2806	Studie	estudio	el	m	los estudios	n	R2-DUP		Hier eine wissenschaftliche Untersuchung.
 b1:3662	Studio	estudio	el	m	los estudios	n	R2-DUP		Hier der Raum für Aufnahmen oder künstlerische Arbeit.
 b1:2811	stupid	estúpido				adj			
 b2:271	blödsinnig	absurdo • estúpido				adj	R1		Unsinnig oder dumm. Die historischen medizinischen Bedeutungen bleiben offen.
-b1:3239	werten	valorar				v	R2-SYN		
+b1:3239	werten	valorar				v	R2-DUP		
 b1:425	bewerten	evaluar				v			
 b2:119	auswerten	analizar				v	R2-SYN		Ergebnisse auswerten und systematisch prüfen.
 b2:157	begutachten	peritar				v	R2-SYN		Etwas als Sachverständiger begutachten.
 c1:47	beurteilen	juzgar				v	R2-SYN		Sich ein Urteil über jemanden oder etwas bilden.
 b1:221	ausweichen	esquivar				v	R2-SYN		Einem Hindernis oder einer Frage ausweichen.
 b1:3087	vermeiden	evitar				v	R2-DUP		
-b2:1303	meiden	evitar				v	R2-DUP		Etwas oder jemanden bewusst meiden.
-b2:75	abwenden	prevenir				v	R2-SYN		Ein negatives Ereignis im Voraus verhindern.
+b2:1303	meiden	eludir				v	R2-SYN		
+b2:75	abwenden	prevenir				v	R2-DUP		Ein negatives Ereignis im Voraus verhindern.
 b1:565	Dasein	existencia	la	f	las existencias	n	R2-DUP		
 b2:1628	Sein	existencia	la	f	las existencias	n	R2-DUP		
 b2:354	Dasein	existencia	la	f	las existencias	n	R2-DUP		
@@ -316,10 +316,10 @@ b1:3464	Erlebnis	vivencia	la	f	las vivencias	n	R2-SYN		Ein persönlich erlebtes 
 b1:846	Experte	experto	el	m	los expertos	n			
 c2:214	Sachverständige	perito	el	m	los peritos	n	R2-SYN		Sachverständiger, der eine fachliche Beurteilung abgibt.
 b1:847	explodieren	explotar				v	R2-DUP		Hier detonieren.
-b2:2587	hochgehen	estallar				v	R2-SYN		Plötzlich explodieren oder bersten.
+b2:2587	hochgehen	estallar				v	R2-DUP		Plötzlich explodieren oder bersten.
 b2:95	ausbeuten	explotar				v	R2-DUP		Hier jemanden oder Ressourcen ausbeuten.
 b1:2250	Referat	exposición	la	f	las exposiciones	n	R2-DUP		:Hier ein mündliches Referat.
-b1:3311	Ausstellung	exposición	la	f	las exposiciones	n	R2-DUP		:Hier eine öffentliche Ausstellung.
+b1:3311	Ausstellung	exposición	la	f	las exposiciones	n	R2-DUP		Hier eine öffentliche Ausstellung.
 b1:206	äußern	expresar				v			
 b1:212	aussprechen	pronunciar • expresar				v	R1		Laute oder Wörter aussprechen oder etwas in Worte fassen.
 b1:2248	Redensart	locución	la	f	las locuciones	n	R2-SYN		:Feste sprachliche Wendung.
@@ -338,15 +338,15 @@ b2:1042	Gunst	benevolencia	la	f	las benevolencias	n	R2-SYN		Wohlwollen gegenübe
 b1:2874	Telefax	fax	el	m	los faxes	n	R2-DUP		
 b1:875	Fax	fax	el	m	los faxes	n	R2-DUP		
 b1:1416	Jahrmarkt	feria	la	f	las ferias	n	R2-DUP		
-b1:1870	Messe	feria	la	f	las ferias	n	R2-DUP		Hier eine Ausstellung für Handel oder eine Branche.
+b1:1870	Messe	feria de muestras	la	f	las ferias de muestras	n	R2-SYN		
 b1:1222	heften	grapar				v	R2-SYN		Mit Heftklammern befestigen.
 b1:274	befestigen	fijar				v	R2-DUP		
-b1:32	anbringen	colocar				v	R2-SYN		Etwas an einer vorgesehenen Stelle anbringen.
-b2:2602	ansetzen	fijar				v	R2-DUP		Hier eine Uhrzeit oder einen Termin bestimmen.
+b1:32	anbringen	colocar				v	R2-DUP		Etwas an einer vorgesehenen Stelle anbringen.
+b2:2602	ansetzen	señalar una fecha				v	R2-SYN		
 b1:269	beendigen	finalizar				v			
 b2:1977	vollenden	culminar				v	R2-SYN		Ein Werk erfolgreich vollenden.
 b1:3477	flexibel	flexible				adj	R2-DUP		
-b2:242	biegsam	flexible				adj	R2-DUP		
+b2:242	biegsam	maleable				adj	R2-SYN		
 b1:2319	rinnen	correr				v	R2-SYN		Hier vom Rinnen einer Flüssigkeit gesagt.
 b1:2802	strömen	fluir				v	R2-DUP		
 b1:911	fließen	fluir				v	R2-DUP		
@@ -361,19 +361,19 @@ b2:781	festigen	consolidar				v	R2-SYN		Einen Zustand oder eine Position festige
 b1:1588	Kopiergerät	fotocopiadora	la	f	las fotocopiadoras	n	R2-DUP		
 b1:3539	Kopierer	fotocopiadora	la	f	las fotocopiadoras	n	R2-DUP		
 b1:232	Backobst	fruta desecada	la	f	las frutas desecadas	n	R3-EXPR		
-b2:422	Dörrobst	fruta desecada	la	f	las frutas desecadas	n	R3-EXPR		
+b2:422	Dörrobst	fruta deshidratada	la	f	las frutas deshidratadas	n	R2-SYN		
 b1:2194	Quelle	manantial	el	m	los manantiales	n	R2-SYN		Natürliche Wasserquelle.
 b1:2698	Springbrunnen	fuente	la	f	las fuentes	n			Hier ein Brunnen mit aufsteigendem Wasserstrahl.
 b1:3165	Vorstellung	representación • idea	la • la	f • f	las representaciones • las ideas	n	R1		Aufführung oder Vorstellung im Kopf. Persönliches Bekanntmachen bleibt offen.
-b2:2715	Funktion	función	la	f	las funciones	n			
+b2:2715	Funktion	función	la	f	las funciones	n	R2-DUP		
 b1:1154	gründen	fundar				v	R2-DUP		
-b1:2756	stiften	fundar				v	R2-DUP		Etwa eine Stiftung gründen.
+b1:2756	stiften	instituir				v	R2-SYN		
 b1:3278	zornig	enfadado				adj	R2-SYN		
 b1:3755	wütend	furioso				adj			
 b1:1594	körperlich	corporal				adj	R2-SYN		Den Körper betreffend.
 b2:2624	physisch	físico				adj			
 b1:1105	Gewinn	ganancia	la	f	las ganancias	n			
-b1:2167	Profit	beneficio	el	m	los beneficios	n	R2-SYN		Finanzieller Überschuss eines Geschäfts.
+b1:2167	Profit	beneficio	el	m	los beneficios	n	R2-DUP		Finanzieller Überschuss eines Geschäfts.
 b1:3056	Verdienst	ingresos	los	m	los ingresos	n	R2-SYN		Hier Einkommen aus Arbeit.
 b1:824	Ertrag	rendimiento • cosecha	el • la	m • f	los rendimientos • las cosechas	n	R1		Wirtschaftlicher Ertrag oder Ernte.
 b1:3487	garantieren	garantizar				v	R2-DUP		
@@ -388,18 +388,18 @@ c2:36	Geschäftsführer	director general	el	m	los directores generales	n	R3-EXPR
 b1:1095	Geste	gesto	el	m	los gestos	n			
 b2:874	Gebärde	gesto • expresión	el • la	m • f	los gestos • las expresiones	n	R1		Gebärde oder Gesichtsausdruck.
 b1:3235	Wendung	giro	el	m	los giros	n	R2-DUP		
-b2:2768	Wende	giro	el	m	los giros	n	R2-DUP		Hier eine deutliche Veränderung der Richtung oder einer Entwicklung.
+b2:2768	Wende	cambio de rumbo	el	m	los cambios de rumbo	n	R2-SYN		
 b2:439	Drehung	giro • vuelta	el • la	m • f	los giros • las vueltas	n	R1		Drehbewegung oder vollständige Umdrehung.
 b1:2255	regieren	gobernar				v			
 b2:1103	herrschen	reinar				v	R2-SYN		Als Monarch herrschen oder übertragen vorherrschen.
-b1:2352	Ruf	llamada	la	f	las llamadas	n	R2-SYN		Hier ein Ruf nach einer Person.
+b1:2352	Ruf	llamada	la	f	las llamadas	n	R2-DUP		Hier ein Ruf nach einer Person.
 b1:2518	Schrei	grito	el	m	los gritos	n			
 b1:3176	Wächter	vigilante	el/la	mf	los/las vigilantes	n	R2-SYN		
 b1:3192	Wärter	guarda	el/la	mf	los/las guardas	n			
-b1:2673	speichern	guardar				v			Hier eine Datei speichern.
+b1:2673	speichern	guardar				v	R2-DUP		Hier eine Datei speichern.
 b2:2527	aufbewahren	conservar				v	R2-SYN		Etwas für später sicher aufbewahren.
 b1:1505	Kinderkrippe	guardería	la	f	las guarderías	n	R2-DUP		
-b1:1638	Krippe	guardería	la	f	las guarderías	n	R2-DUP		
+b1:1638	Krippe	guardería infantil	la	f	las guarderías infantiles	n	R2-SYN		
 b1:3172	Wache	guardia	la	f	las guardias	n	R2-DUP		Hier Wachdienst oder Wachmannschaft.
 b2:865	Garde	guardia	la	f	las guardias	n	R2-DUP		Hier eine besondere Schutztruppe.
 b1:1062	Genre	género	el	m	los géneros	n			Hier literarische oder künstlerische Gattung.
@@ -408,13 +408,13 @@ b2:873	Gattung	especie • clase	la • la	f • f	las especies • las clases	n
 b1:1583	Können	habilidad	la	f	las habilidades	n			
 b1:888	Fertigkeit	destreza	la	f	las destrezas	n	R2-SYN		Durch Übung erworbene praktische Fertigkeit.
 b1:2640	soeben	ahora mismo				adv	R3-EXPR		In der zeitlichen Lesart gerade eben.
-b1:3731	vorhin	hace un momento				adv	R3-EXPR		
+b1:3731	vorhin	hace un momento				adv	R2-DUP		
 b1:1724	lärmen	hacer ruido				v	R3-EXPR		
 b1:2142	poltern	retumbar				v	R2-SYN		Ein dumpfer lauter Schlag oder Hall.
 b1:231	Axt	hacha	el	f	las hachas	n	R2-DUP	GENDER	Hacha ist feminin. Im Plural las hachas.
 b1:314	Beil	hacha	el	f	las hachas	n	R2-DUP	GENDER	Hacha ist feminin. Im Plural las hachas.
 b1:2489	Schnalle	hebilla	la	f	las hebillas	n			
-b1:2663	Spange	pasador	el	m	los pasadores	n	R2-SYN		Hier eine Schließe, etwa als Haarspange.
+b1:2663	Spange	pasador	el	m	los pasadores	n	R2-DUP		Hier eine Schließe, etwa als Haarspange.
 b1:1315	Hubschrauber	helicóptero	el	m	los helicópteros	n	R2-DUP		
 b2:2705	Helikopter	helicóptero	el	m	los helicópteros	n	R2-DUP		
 b1:3352	Erbe	herencia	la	f	las herencias	n	R2-DUP		
@@ -427,7 +427,7 @@ b2:259	sich blähen	hincharse				v	R2-DUP		Sich aufblähen, etwa durch Luft oder
 b1:1282	historisch	histórico				adj	R2-DUP		
 c1:73	geschichtlich	histórico				adj	R2-DUP		
 b1:1852	Maul	hocico	el	m	los hocicos	n	R2-DUP		
-b1:2492	Schnauze	hocico	el	m	los hocicos	n	R2-DUP		
+b1:2492	Schnauze	morro	el	m	los morros	n	R2-SYN		
 b1:1305	Homosexuelle	homosexual	el/la	mf	los/las homosexuales	n	R2-DUP		
 b1:2565	schwul	homosexual				adj	R2-DUP		
 b1:2566	Schwule	homosexual	el/la	mf	los/las homosexuales	n	R2-DUP		Hier von einem Mann gesagt.
@@ -435,21 +435,21 @@ b2:2834	homosexuell	homosexual				adj	R2-DUP
 b1:1310	Horizont	horizonte	el	m	los horizontes	n			
 c1:366	Gesichtskreis	campo de visión	el	m	los campos de visión	n	R3-EXPR		
 b1:2517	schrecklich	horrible				adj	R2-DUP		
-b1:760	entsetzlich	horrible				adj	R2-DUP		
-b1:969	fürchterlich	terrible				adj	R2-SYN		
+b1:760	entsetzlich	horrendo				adj	R2-SYN		
+b1:969	fürchterlich	terrible				adj	R2-DUP		
 b2:1020	grässlich	espantoso • repugnante				adj	R1		Schrecklich oder Ekel erregend. Unangenehm als schwächerer Sinn bleibt offen.
 b1:982	Gartenbau	horticultura	la	f	las horticulturas	n			
 b2:918	Gemüsebau	cultivo de hortalizas	el	m	los cultivos de hortalizas	n	R3-EXPR		
 b1:881	feindlich	hostil				adj	R2-DUP		
 b2:774	feindselig	hostil				adj	R2-DUP		
 b1:1296	hohl	hueco				adj			
-b1:1806	Lücke	hueco	el	m	los huecos	n			
+b1:1806	Lücke	hueco	el	m	los huecos	n	R2-DUP		
 b1:2709	Spur	huella	la	f	las huellas	n	R2-DUP		
 b2:2425	Abdruck	huella	la	f	las huellas	n	R2-DUP		Hier ein durch Druck entstandener Abdruck.
 b1:910	fliehen	huir				v	R2-DUP		
 b1:938	fortlaufen	salir corriendo				v	R3-EXPR		
-b2:2225	weglaufen	escaparse				v	R2-SYN		
-b2:2780	davonlaufen	huir				v	R2-DUP		
+b2:2225	weglaufen	escaparse				v	R2-DUP		
+b2:2780	davonlaufen	salir huyendo				v	R2-SYN		
 b1:2626	sinken	hundirse • bajar				v	R1		Unter die Oberfläche sinken oder im Wert fallen.
 b2:1937	versinken	hundirse				v	R2-DUP		
 b2:2489	untergehen	hundirse				v	R2-DUP		Hier auf den Grund sinken.
@@ -466,7 +466,7 @@ b2:182	belichten	iluminar • exponer				v	R1		Licht auf etwas richten oder foto
 b1:3470	Fantasie	imaginación	la	f	las imaginaciones	n			
 b2:534	Einbildung	fantasía • presunción	la • la	f • f	las fantasías • las presunciones	n	R1		Vorstellung oder Eingebildetheit.
 b1:2830	tadellos	impecable				adj	R2-DUP		
-b2:591	einwandfrei	impecable				adj	R2-DUP		
+b2:591	einwandfrei	irreprochable				adj	R2-SYN		
 b1:1268	hindern	estorbar				v	R2-SYN		Jemandem bei einer Handlung im Weg sein.
 b1:3071	verhindern	impedir				v			
 b1:51	abhalten	disuadir				v	R2-SYN		Jemanden von einer Handlung abbringen.
@@ -474,6 +474,6 @@ b1:1347	Import	importación	la	f	las importaciones	n	R2-DUP
 b2:544	Einfuhr	importación	la	f	las importaciones	n	R2-DUP		
 b1:3394	ausdrucken	imprimir				v	R2-DUP		
 b1:616	drucken	imprimir				v	R2-DUP		
-b1:2917	Trieb	instinto	el	m	los instintos	n	R2-SYN		
+b1:2917	Trieb	instinto	el	m	los instintos	n	R2-DUP		
 b2:2824	Impuls	impulso	el	m	los impulsos	n			
 b2:433	Drang	impulso • inclinación	el • la	m • f	los impulsos • las inclinaciones	n	R1		Innerer Drang oder Neigung zu etwas.

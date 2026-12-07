@@ -9,7 +9,7 @@ b1:2318	Rinne	canaleta	la	f	las canaletas	n	R2-SYN
 a2:11	absagen	cancelar				v			
 b1:2769	stornieren	anular				v	R2-SYN		
 a2:933	Menge	cantidad	la	f	las cantidades	n	R2-DUP		
-b2:1479	Quantität	cantidad	la	f	las cantidades	n	R2-DUP		
+b2:1479	Quantität	cuantía	la	f	las cuantías	n	R2-SYN		
 a2:274	Bonbon	caramelo	el	m	los caramelos	n	R2-DUP		
 a2:764	Karamelle	caramelo	el	m	los caramelos	n	R2-DUP		
 a2:126	aufladen	cargar				v	R2-DUP		Eine Batterie oder ein Gerät aufladen.
@@ -18,11 +18,11 @@ b1:327	belasten	sobrecargar				v	R2-SYN		Jemandem zu viel Arbeit oder Verantwort
 a2:912	Mappe	carpeta	la	f	las carpetas	n			
 b1:2036	Ordner	archivador	el	m	los archivadores	n	R2-SYN		Ordner zum Abheften von Dokumenten.
 a2:1152	Rennen	carrera	la	f	las carreras	n	R2-DUP		
-b1:1476	Karriere	carrera	la	f	las carreras	n	R2-DUP		Beruflicher Werdegang.
+b1:1476	Karriere	trayectoria profesional	la	f	las trayectorias profesionales	n	R2-SYN		
 b1:1732	Lauf	carrera	la	f	las carreras	n	R2-DUP		
 b1:1733	Laufbahn	trayectoria	la	f	las trayectorias	n	R2-SYN		Berufliche Laufbahn im Rückblick.
 b1:2290	Rennen	carrera	la	f	las carreras	n	R2-DUP		
-b2:2059	Wettlauf	carrera	la	f	las carreras	n	R2-DUP		Wettkampf im Laufen.
+b2:2059	Wettlauf	carrera a pie	la	f	las carreras a pie	n	R2-SYN		
 b2:2060	Wettrennen	carrera	la	f	las carreras	n	R2-DUP		
 a2:771	Kasino	casino	el	m	los casinos	n	R2-DUP		
 b2:2698	Casino	casino	el	m	los casinos	n	R2-DUP		
@@ -42,27 +42,27 @@ b1:3710	Verabredung	cita	la	f	las citas	n	R2-DUP
 a2:340	deutlich	claro				adj	R2-DUP		Die eigenständige adverbiale Form claramente bleibt offen.
 a2:650	hell	luminoso				adj	R2-SYN		Hell durch viel Licht.
 a2:805	klar	claro				adj	R2-DUP		
-b1:1770	Lichtung	claro	el	m	los claros	n			Offene Stelle im Wald.
+b1:1770	Lichtung	claro del bosque	el	m	los claros del bosque	n	R2-SYN		
 b2:1775	übersichtlich	bien organizado				adj	R2-SYN		So angeordnet, dass man sich leicht orientieren kann.
 a2:1336	sortieren	clasificar				v	R2-DUP		
 b1:696	einordnen	ordenar • encuadrar				v	R1		Ordnen oder in eine Kategorie einfügen. Die Bedeutung in eine Reihe stellen bleibt offen.
-b2:1181	klassifizieren	clasificar				v	R2-DUP		
+b2:1181	klassifizieren	agrupar por categorías				v	R2-SYN		
 a2:1659	Club	club	el	m	los clubes	n	R2-DUP		
 a2:819	Klub	club	el	m	los clubes	n	R2-DUP		
 a2:1080	pflücken	recoger				v	R2-SYN		Etwa Obst oder Blumen pflücken.
 a2:460	fangen	atrapar				v	R2-SYN		
 a2:631	hängen	colgar				v	R2-DUP		Kann transitiv oder intransitiv gebraucht werden.
-b2:2348	auflegen	colgar				v	R2-DUP		Hier ein Telefongespräch beenden.
+b2:2348	auflegen	colgar el teléfono				v	R2-SYN		
 a2:300	bunt	colorido • abigarrado				adj	R1		Farbig oder mit vielen uneinheitlichen Farben bzw. Mustern.
 b1:865	farbenfroh	colorido				adj			
 a2:630	Händler	comerciante	el/la	mf	los/las comerciantes	n	R2-DUP		
 b1:1484	Kaufmann	comerciante	el/la	mf	los/las comerciantes	n	R2-DUP		
-a2:581	Geschäft	tienda	la	f	las tiendas	n	R2-SYN		
+a2:581	Geschäft	tienda	la	f	las tiendas	n	R2-DUP		
 b1:1192	Handel	comercio	el	m	los comercios	n			
 a2:1454	total	total				adj	R2-SYN		Die adverbiale Bedeutung vollständig bleibt offen.
 b1:2296	restlos	por completo				adv	R2-SYN		Ohne einen Rest zu lassen.
 b1:3141	völlig	completamente				adv			
-b2:468	durchaus	absolutamente				adv	R2-SYN		
+b2:468	durchaus	enteramente				adv	R2-SYN		
 a2:1108	prüfen	examinar				v	R2-SYN		Einer Prüfung oder Begutachtung unterziehen.
 b1:1947	nachprüfen	comprobar				v	R2-DUP		
 b1:3788	überprüfen	verificar				v	R2-SYN		Die Richtigkeit von etwas feststellen.
@@ -70,25 +70,25 @@ b1:540	checken	comprobar				v	R2-DUP
 b2:2266	nachsehen	comprobar				v	R2-DUP		Beim Nachsehen wird der Sachverhalt durch Hinsehen geprüft.
 a2:574	gemeinsam	común				adj			
 a2:592	gewöhnlich	corriente				adj	R2-SYN		Gewöhnlich im Sinne von nicht besonders.
-b1:2962	üblich	habitual				adj	R2-SYN		Wie es allgemein üblich ist.
+b1:2962	üblich	usual				adj	R2-SYN		
 a2:321	damit	con eso				expr			
 b2:1114	hierdurch	con esto				expr	R2-SYN		
 a2:1202	schalten	cambiar de marcha				v	R2-SYN		
 a2:1509	verbinden	conectar • vendar				v	R1		Gegenstände verbinden oder eine Wunde verbinden.
 b1:3382	anschließen	conectar				v			
-a2:226	Bekannte	conocido	el	m	los conocidos	n			
-b1:3120	vertraut	familiar				adj	R2-SYN		So vertraut, dass man es wiedererkennt.
+a2:226	Bekannte	conocido	el	m	los conocidos	n	R2-DUP		
+b1:3120	vertraut	familiar				adj	R2-DUP		So vertraut, dass man es wiedererkennt.
 b2:901	geläufig	conocido • fluido				adj	R1		Bekannt oder flüssig, etwa bei einer Sprache. Die Bedeutung üblich bleibt offen.
 a2:1735	Tipp	consejo	el	m	los consejos	n	R2-DUP		
 b1:2223	Rat	consejo	el	m	los consejos	n	R2-DUP		
 b1:2227	Ratschlag	consejo	el	m	los consejos	n	R2-DUP		
 a2:106	Aufbau	estructura • creación	la • la	f • f	las estructuras • las creaciones	n	R1		Innerer Aufbau oder Vorgang der Schaffung.
-b2:145	Bauwesen	construcción	la	f	las construcciones	n			:Hier die Baubranche.
+b2:145	Bauwesen	construcción	la	f	las construcciones	n	R2-DUP		Hier die Baubranche.
 a2:206	bauen	construir • fabricar				v	R1		Ein Bauwerk errichten oder einen Gegenstand herstellen.
 b1:815	errichten	erigir				v	R2-SYN		Ein Bauwerk oder Denkmal errichten.
 b2:2227	aufbauen	construir				v			
 a2:829	Kontakt	contacto	el	m	los contactos	n	R2-DUP		
-b1:373	Berührung	contacto	el	m	los contactos	n	R2-DUP		Hier körperliche Berührung.
+b1:373	Berührung	roce	el	m	los roces	n	R2-SYN		
 a2:433	erzählen	contar				v	R2-DUP		Hier etwas erzählen.
 b1:3784	zählen	contar				v	R2-DUP		Hier Zahlen aufsagen oder Einheiten ermitteln.
 a2:1062	Passwort	contraseña	la	f	las contraseñas	n			
@@ -98,11 +98,11 @@ b2:2342	engagieren	contratar				v	R2-DUP
 b2:2466	anheuern	contratar				v	R2-DUP		
 b2:402	dingen	contratar				v	R2-DUP		
 a2:587	Gespräch	conversación	la	f	las conversaciones	n	R2-DUP		
-b1:3705	Unterhaltung	conversación	la	f	las conversaciones	n	R2-DUP		
+b1:3705	Unterhaltung	charla	la	f	las charlas	n	R2-SYN		
 a2:1093	Pokal	trofeo	el	m	los trofeos	n	R2-SYN		Der Pokal als verliehener Preis.
 b1:1493	Kelch	cáliz	el	m	los cálices	n	R2-SYN		
 b1:549	Cup	copa	la	f	las copas	n			Hier der Sportwettbewerb oder sein Pokal.
-b2:2178	Drink	bebida	la	f	las bebidas	n	R2-SYN		
+b2:2178	Drink	bebida	la	f	las bebidas	n	R2-DUP		
 a2:971	Mut	coraje	el	m	los corajes	n			
 b2:1724	Tapferkeit	valentía	la	f	las valentías	n	R2-SYN		Mut in einer gefährlichen Lage.
 a2:1231	Schlips	corbata	la	f	las corbatas	n	R2-DUP		
@@ -120,30 +120,30 @@ b2:2250	aufwachsen	criarse				v	R2-SYN		In einem Umfeld aufwachsen.
 a2:151	aufziehen	criar • fastidiar				v	R1		Ein Kind großziehen oder jemanden ärgern.
 b1:837	erziehen	educar				v	R2-SYN		
 a2:241	Besteck	cubiertos	los	m	los cubiertos	n	R2-DUP		
-a2:435	Essbesteck	cubiertos	los	m	los cubiertos	n	R2-DUP		
+a2:435	Essbesteck	cubertería	la	f	las cuberterías	n	R2-SYN		
 a2:1605	zudecken	tapar				v	R2-SYN		Mit einer Decke oder anderen Abdeckung zudecken.
 b1:261	bedecken	cubrir				v	R2-DUP		
 b1:42	abdecken	cubrir				v	R2-DUP		
 b1:570	decken	cubrir				v	R2-DUP		
 a2:1270	Seil	cuerda	la	f	las cuerdas	n	R2-DUP		
-b1:2375	Saite	cuerda	la	f	las cuerdas	n	R2-DUP		Hier die Saite eines Musikinstruments.
-b1:2797	Strick	cuerda	la	f	las cuerdas	n	R2-DUP		
+b1:2375	Saite	cuerda de instrumento	la	f	las cuerdas de instrumento	n	R2-SYN		
+b1:2797	Strick	soga	la	f	las sogas	n	R2-SYN		
 a2:835	Körper	cuerpo	el	m	los cuerpos	n	R2-DUP		
 b1:1750	Leib	cuerpo	el	m	los cuerpos	n	R2-DUP		
-b2:1197	Korps	cuerpo	el	m	los cuerpos	n	R2-DUP		Hier ein organisierter Verband.
+b2:1197	Korps	cuerpo de ejército	el	m	los cuerpos de ejército	n	R2-SYN		
 a2:1335	sorgen	ocuparse de				v	R2-SYN	FORM	Die Person oder Sache folgt nach de.
 b1:2098	pflegen	cuidar				v			
 b1:2506	schonen	preservar				v	R2-SYN		Vor Belastung oder Schaden bewahren.
 a2:1254	Schuld	culpa	la	f	las culpas	n			
 b1:2525	Schuld	tener la culpa				v	R2-SYN		
 a2:646	heilen	curar				v	R2-DUP		
-b1:1677	kurieren	curar				v	R2-DUP		
+b1:1677	kurieren	sanar				v	R2-SYN		
 a2:374	egal	dar igual				v	R2-DUP		
-b1:667	einerlei	dar igual				v	R2-DUP		
+b1:667	einerlei	lo mismo da				expr	R2-SYN		
 a2:397	einverstanden	de acuerdo				expr	R2-DUP		
 b1:683	einig	de acuerdo				expr	R2-DUP		
 a2:1334	sonst	de lo contrario				adv	R2-DUP		
-b2:24	andernfalls	de lo contrario				adv	R2-DUP		
+b2:24	andernfalls	en caso contrario				adv	R2-SYN		
 a2:784	keinesfalls	de ninguna manera				adv			
 b2:2795	keineswegs	de ningún modo				adv	R2-SYN		
 a2:103	auf einmal	de golpe				adv	R2-SYN		
@@ -158,7 +158,7 @@ a2:1741	vorn	delante				adv	R2-DUP
 a2:329	davor	delante				adv	R2-DUP		
 b1:3733	vorne	delante				adv	R2-DUP		
 a2:364	dünn	fino				adj	R2-SYN		Von geringer Dicke, etwa Papier oder Stoff.
-b1:2450	schlank	delgado				adj			
+b1:2450	schlank	esbelto				adj	R2-SYN		
 a2:1635	drin / drinnen	dentro				adv	R2-DUP		
 a2:357	drinnen	dentro				adv	R2-DUP		
 a2:705	innen	en el interior				adv	R2-SYN		
@@ -183,7 +183,7 @@ a2:235	beschreiben	describir				v
 b1:2432	schildern	relatar				v	R2-SYN		Einen Vorgang oder ein Erlebnis schildern.
 b2:1796	umschreiben	parafrasear • reescribir				v	R1		Mit anderen Worten ausdrücken oder neu schreiben.
 a2:1664	Ermäßigung	descuento	el	m	los descuentos	n	R2-DUP		
-b1:3608	Rabatt	descuento	el	m	los descuentos	n	R2-DUP		
+b1:3608	Rabatt	rebaja	la	f	las rebajas	n	R2-SYN		
 a2:1181	rutschen	resbalar				v	R2-SYN		Auf einem glatten Untergrund wegrutschen.
 b2:998	gleiten	deslizarse • planear				v	R1		Über eine Fläche gleiten oder ohne Antrieb durch die Luft gleiten.
 a2:986	nackt	desnudo				adj			
@@ -195,11 +195,11 @@ a2:322	danach	después				adv	R2-DUP
 b1:1260	hierauf	a continuación				adv	R2-SYN		
 b1:3507	hinterher	después				adv	R2-DUP		
 a2:117	aufhalten	retrasar				v	R2-SYN		
-b2:2270	festnehmen	detener				v			
+b2:2270	festnehmen	apresar				v	R2-SYN		
 a2:1614	zurückgeben	devolver				v			
 b2:2070	wiedergeben	devolver • reproducir				v	R1		Etwas zurückgeben oder wiedergeben bzw. nachbilden.
 a2:599	Gott	dios	el	m	los dioses	n			:Als Eigenname des monotheistischen Gottes großgeschrieben: Dios.
-b2:2242	Herrgott	Dios	el	m		n			:Hier die Anrede bzw. Bezeichnung des monotheistischen Gottes.
+b2:2242	Herrgott	Señor Dios	el	m		n	R2-SYN		Religiöse Anrede.
 a2:344	direkt	directo				adj			Die adverbiale Form directamente bleibt offen.
 b1:3008	unmittelbar	inmediato				adj	R2-SYN		Unmittelbar ohne Zwischenschritt.
 a2:345	Direktor	director	el	m	los directores	n			
@@ -212,13 +212,13 @@ b1:2306	richten	dirigir				v	R2-DUP		Etwas auf ein Ziel richten.
 b1:409	betreiben	gestionar				v	R2-SYN		Einen Betrieb oder eine Einrichtung führen.
 b1:98	adressieren	dirigir a				v	R2-SYN		Eine Sendung an einen Empfänger richten.
 a2:1290	sich entschuldigen	disculparse				v	R2-DUP		
-b1:3339	sich entschuldigen	disculparse				v	R2-DUP		
+b1:3339	sich entschuldigen	pedir disculpas				v	R2-SYN		
 a2:1401	Streit	discusión	la	f	las discusiones	n	R2-DUP		:Hier eine Auseinandersetzung.
-b1:596	Diskussion	discusión	la	f	las discusiones	n	R2-DUP		:Hier der Austausch von Argumenten.
+b1:596	Diskussion	discusión	la	f	las discusiones	n	R2-DUP		Hier der Austausch von Argumenten.
 a2:1661	diskutieren	discutir				v	R2-DUP		Hier Argumente austauschen.
-b1:2792	streiten	discutir				v	R2-DUP		Hier einen Streit austragen.
+b1:2792	streiten	reñir				v	R2-SYN		
 b1:352	bereden	hablar de				v	R2-SYN		Ein Thema gemeinsam durchsprechen.
-b1:390	besprechen	tratar				v	R2-SYN		Ein Thema besprechen.
+b1:390	besprechen	tratar				v	R2-DUP		Ein Thema besprechen.
 b2:696	erörtern	debatir				v	R2-SYN		Argumente zu einer Frage ausführlich erörtern.
 a2:1219	schießen	disparar				v			
 b1:894	feuern	disparar • despedir				v	R1		Einen Schuss abgeben oder jemanden entlassen.
@@ -236,14 +236,14 @@ b1:3303	zweifach	doble				adj	R2-DUP
 a2:347	Doktor	doctor	el	m	los doctores	n			
 a2:91	Arzt	médico	el	m	los médicos	n	R2-SYN		
 a2:348	Dokument	documento	el	m	los documentos	n			
-b2:1862	Urkunde	certificado	el	m	los certificados	n	R2-SYN		Schriftstück, das einen Sachverhalt bescheinigt.
+b2:1862	Urkunde	documento oficial	el	m	los documentos oficiales	n	R2-SYN		
 a2:1569	wehtun	doler				v	R2-DUP	FORM	Die schmerzende Stelle ist das Subjekt. Me duele la cabeza.
 b1:2479	schmerzen	doler				v	R2-DUP	FORM	Die schmerzende Stelle ist das Subjekt. Me duelen las piernas.
 a2:1568	weh	doloroso				adj	R2-DUP		
 b2:1592	schmerzlich	doloroso • triste				adj	R1		Schmerzlich oder traurig, insbesondere bei einem Ereignis.
 c1:139	schmerzhaft	doloroso				adj	R2-DUP		
 a2:1730	Süßigkeiten	dulces	los	m	los dulces	n	R2-DUP		
-b1:1962	Naschwerk	dulces	los	m	los dulces	n	R2-DUP		
+b1:1962	Naschwerk	golosina	la	f	las golosinas	n	R2-SYN		
 a2:1258	schwach	débil				adj			
 b2:876	gebrechlich	achacoso • débil				adj	R1		Kränklich oder schwach. Eine körperliche Fehlbildung als eigener Sinn bleibt offen.
 a2:1703	preiswert	económico				adj	R2-DUP		Hier günstig im Preis.
@@ -271,9 +271,9 @@ b1:3593	pauschal	en conjunto				adv	R2-SYN
 a2:1307	sich verlieben	enamorarse				v	R2-DUP		
 b1:3349	sich verlieben	enamorarse				v	R2-DUP		
 a2:146	auftragen	encargar • aplicar				v	R1		Eine Aufgabe erteilen oder eine Schicht auftragen. Das Servieren bleibt offen.
-b1:254	beauftragen	encargar				v			
+b1:254	beauftragen	encomendar				v	R2-SYN		
 a2:391	einschalten	encender				v	R2-DUP		
-a2:45	anheizen	encender				v	R2-DUP		Ein Feuer oder einen Ofen anmachen.
+a2:45	anheizen	encender el fuego				v	R2-SYN		
 a2:75	anzünden	prender fuego				v	R2-SYN		Etwas in Brand setzen.
 b1:123	anmachen	encender				v	R2-DUP		
 b1:3288	zünden	prender				v	R2-SYN		Hier etwas zum Brennen bringen.
@@ -285,10 +285,10 @@ a2:324	darauf	encima • después				adv	R1		Obendrauf oder danach. Die nicht r�
 b2:2161	drauf	encima				adv			
 a2:1289	sich befinden	hallarse				v	R2-DUP		
 a2:1300	sich treffen	encontrarse				v			Sich mit jemandem treffen.
-b1:287	begegnen	encontrarse con				v	R2-SYN		Jemandem begegnen.
+b1:287	begegnen	cruzarse con				v	R2-SYN		
 b1:3336	sich befinden	hallarse				v	R2-DUP		
 a2:841	krank	enfermo				adj			
-b1:3542	Kranke	enfermo	el	m	los enfermos	n			
+b1:3542	Kranke	enfermo	el	m	los enfermos	n	R2-DUP		
 a2:1501	unterrichten	dar clase				v	R2-SYN		In einer Bildungseinrichtung unterrichten.
 a2:874	lehren	enseñar				v	R2-DUP		
 b1:311	beibringen	enseñar				v	R2-DUP		Jemandem eine Fertigkeit beibringen.
@@ -298,7 +298,7 @@ b2:2663	mitbekommen	captar				v	R2-SYN		Eine Information oder Aussage erfassen.
 a2:383	Eingang	entrada	la	f	las entradas	n	R2-DUP		Hier der bauliche Eingang.
 a2:395	Eintritt	entrada	la	f	las entradas	n	R2-DUP		Hier das Eintreten oder der Eintritt in eine Veranstaltung.
 a2:396	Eintrittskarte	entrada	la	f	las entradas	n	R2-DUP		Hier die Eintrittskarte.
-b1:3296	Zutritt	acceso	el	m	los accesos	n	R2-SYN		Hier der erlaubte Zutritt zu einem Ort.
+b1:3296	Zutritt	acceso	el	m	los accesos	n	R2-DUP		Hier der erlaubte Zutritt zu einem Ort.
 b1:698	Einreise	entrada en el país	la	f	las entradas en el país	n	R2-SYN		
 a2:669	hineingehen	entrar				v	R2-DUP		
 b1:718	eintreten	entrar				v	R2-DUP		
@@ -310,19 +310,19 @@ a2:5	abgeben	entregar • devolver				v	R1		Etwas abgeben oder zurückgeben. Die
 a2:886	liefern	entregar				v	R2-DUP		Etwa eine bestellte Ware liefern.
 b1:2946	übergeben	entregar				v	R2-DUP		
 b1:63	abliefern	entregar				v	R2-DUP		Am vorgesehenen Ort abliefern.
-b1:697	einreichen	presentar				v	R2-SYN		Einen Antrag oder ein Dokument einreichen.
-b2:1117	hingeben	dar				v	R2-SYN		Etwas weggeben. Das zeitweilige Verleihen bleibt offen.
+b1:697	einreichen	presentar				v	R2-DUP		Einen Antrag oder ein Dokument einreichen.
+b2:1117	hingeben	dar				v	R2-DUP		Etwas weggeben. Das zeitweilige Verleihen bleibt offen.
 b2:1759	überbringen	transmitir • entregar				v	R1		Eine Nachricht übermitteln oder einen Brief bzw. ein Geschenk übergeben.
 b2:2432	ausliefern	extraditar				v	R2-SYN		Eine verfolgte Person einem anderen Staat ausliefern.
 a2:1457	Trainer	entrenador	el	m	los entrenadores	n	R2-DUP		
-b2:2439	Coach	entrenador	el	m	los entrenadores	n	R2-DUP		
-a2:389	einpacken	empaquetar				v	R2-SYN		
+b2:2439	Coach	preparador	el	m	los preparadores	n	R2-SYN		
+a2:389	einpacken	embalar				v	R2-SYN		
 b1:3248	wickeln	envolver				v	R2-DUP		
 b1:720	einwickeln	envolver				v	R2-DUP		
 b2:1804	umwickeln	envolver • enrollar				v	R1		Etwas einwickeln oder ein Band darum herumwickeln.
 b2:560	einhüllen	envolver				v	R2-DUP		
 a2:1733	Team	equipo	el	m	los equipos	n	R2-DUP		
-b1:3321	Mannschaft	equipo	el	m	los equipos	n	R2-DUP		
+b1:3321	Mannschaft	equipo deportivo	el	m	los equipos deportivos	n	R2-SYN		
 a2:1172	Rolltreppe	escalera mecánica	la	f	las escaleras mecánicas	n	R2-DUP		
 a2:453	Fahrtreppe	escalera mecánica	la	f	las escaleras mecánicas	n	R2-DUP		
 a2:1525	verstecken	esconder				v			
@@ -335,16 +335,16 @@ b1:192	Aufwand	esfuerzo	el	m	los esfuerzos	n	R2-DUP		Hier der Zeit- oder Arbeits
 a2:240	besonders	especialmente				adv			
 a2:706	insbesondere	en particular				adv	R2-SYN		
 a2:189	Bahnhof	estación de tren	la	f	las estaciones de tren	n	R2-DUP		
-c1:59	Eisenbahnstation	estación de tren	la	f	las estaciones de tren	n	R2-DUP		
+c1:59	Eisenbahnstation	estación ferroviaria	la	f	las estaciones ferroviarias	n	R2-SYN		
 a2:316	dabei sein	estar presente				v			
 b2:167	beiwohnen	asistir a				v	R2-SYN		Bei einer Veranstaltung anwesend sein und daran teilnehmen.
 a2:1383	Stil	estilo	el	m	los estilos	n			
-b2:2724	Look	aspecto	el	m	los aspectos	n	R2-SYN		
+b2:2724	Look	aspecto	el	m	los aspectos	n	R2-DUP		
 a2:1237	schmal	estrecho				adj			
 a2:410	eng	estrecho • apretado				adj	R1		Von geringer Breite oder eng anliegend.
-b2:1300	Meerenge	estrecho	el	m	los estrechos	n			Schmale Wasserverbindung zwischen zwei Meeresgebieten.
+b2:1300	Meerenge	estrecho	el	m	los estrechos	n	R2-DUP		Schmale Wasserverbindung zwischen zwei Meeresgebieten.
 a2:441	Europäer	europeo	el	m	los europeos	n			
-a2:442	europäisch	europeo				adj			
+a2:442	europäisch	europeo				adj	R2-DUP		
 a2:1109	Prüfung	examen	el	m	los exámenes	n	R2-DUP	FORM	Examen erhält im Plural exámenes einen Akzent.
 b1:3528	Klassenarbeit	examen de clase	el	m	los exámenes de clase	n	R2-SYN		
 b1:844	Examen	examen	el	m	los exámenes	n	R2-DUP	FORM	Examen erhält im Plural exámenes einen Akzent.
@@ -361,24 +361,24 @@ b1:931	fordern	exigir				v	R2-DUP
 b2:152	begehren	solicitar • desear				v	R1		Förmlich um etwas bitten oder etwas begehren.
 b2:2110	fordern	exigir				v	R2-DUP		
 a2:424	erklären	explicar				v			
-b2:685	erläutern	aclarar				v	R2-SYN		Durch nähere Erläuterung verständlich machen.
+b2:685	erläutern	aclarar				v	R2-DUP		Durch nähere Erläuterung verständlich machen.
 a2:485	Feuerlöscher	extintor de incendios	el	m	los extintores de incendios	n	R2-DUP		
 b1:1798	Löschapparat	extintor de incendios	el	m	los extintores de incendios	n	R2-DUP		
-a2:520	fremd	desconocido				adj	R2-SYN		
+a2:520	fremd	desconocido				adj	R2-DUP		
 b1:1869	merkwürdig	extraño				adj	R2-DUP		
 b1:2594	seltsam	extraño				adj	R2-DUP		
 b1:2647	sonderbar	extraño				adj	R2-DUP		
-b1:948	Fremde	desconocido	el	m	los desconocidos	n	R2-SYN		
+b1:948	Fremde	desconocido	el	m	los desconocidos	n	R2-DUP		
 a2:467	fehlen	faltar				v	R2-DUP		
-b1:1830	mangeln	faltar				v	R2-DUP		
+b1:1830	mangeln	escasear				v	R2-SYN		
 a2:224	bekannt	conocido				adj	R2-SYN		
 b1:23	Angehörige	familiar	el/la	mf	los/las familiares	n			Hier Angehöriger einer Familie.
 a2:234	berühmt	famoso				adj			
-c1:431	namhaft	destacado				adj	R2-SYN		In seinem Bereich bekannt und bedeutend.
+c1:431	namhaft	de renombre				adj	R2-SYN		
 a2:596	Glückwunsch	felicitación	la	f	las felicitaciones	n	R2-DUP		
-b1:1139	Gratulation	felicitación	la	f	las felicitaciones	n	R2-DUP		
+b1:1139	Gratulation	enhorabuena	la	f	las enhorabuenas	n	R2-SYN		
 a2:602	gratulieren	felicitar				v	R2-DUP		
-c1:213	beglückwünschen	felicitar				v	R2-DUP		
+c1:213	beglückwünschen	dar la enhorabuena				v	R2-SYN		
 a2:187	Bahn	ferrocarril • pista	el • la	m • f	los ferrocarriles • las pistas	n	R1		Bahn im Sinn von Eisenbahn oder Strecke für einen Wettkampf.
 a2:400	Eisenbahn	ferrocarril	el	m	los ferrocarriles	n			
 a2:1668	Festival	festival	el	m	los festivales	n	R2-DUP		
@@ -389,7 +389,7 @@ a2:489	Figur	figura	la	f	las figuras	n
 b1:1092	Gestalt	forma • aspecto	la • el	f • m	las formas • los aspectos	n	R1		Äußere Form oder Erscheinung. Figur als dargestellte Person bleibt offen.
 a2:490	Filet	filete	el	m	los filetes	n			
 b1:3654	Steak	bistec	el	m	los bistecs	n	R2-SYN		
-a2:1236	Schluss	fin	el	m	los fines	n	R2-SYN		
+a2:1236	Schluss	fin	el	m	los fines	n	R2-DUP		
 b2:2731	Finale	final	la	f	las finales	n			Hier die letzte Runde eines Wettbewerbs.
 a2:1229	schließlich	finalmente				adv			
 a2:409	endlich	por fin				adv	R2-SYN		Oft mit Erleichterung nach längerem Warten.
@@ -403,9 +403,9 @@ a2:156	ausbilden	formar				v	R2-DUP
 a2:511	formen	moldear				v	R2-SYN		Einem Material eine bestimmte Form geben.
 b1:451	bilden	formar				v	R2-DUP		
 a2:1388	Stirn	frente	la	f	las frentes	n		GENDER	La frente ist die Stirn. El frente bezeichnet etwa die militärische Front.
-b1:956	Front	frente	el	m	los frentes	n		GENDER	El frente ist etwa die militärische Front. La frente bezeichnet die Stirn.
+b1:956	Front	línea del frente	la	f	las líneas del frente	n	R2-SYN		
 a2:751	kalt	frío				adj			
-a2:752	Kälte	frío	el	m	los fríos	n			
+a2:752	Kälte	frío	el	m	los fríos	n	R2-DUP		
 a2:166	auswärts	fuera de casa • como visitante				adv	R1		Außer Haus oder auswärts bei einem Sportspiel.
 a2:1708	raus	fuera				adv	R2-DUP		
 a2:352	draußen	fuera				adv	R2-DUP		
@@ -413,22 +413,22 @@ b1:3407	außen	por fuera				adv	R2-SYN		An der Außenseite.
 a2:839	Kraft	fuerza	la	f	las fuerzas	n			
 b1:2726	Stärke	intensidad	la	f	las intensidades	n	R2-SYN		Grad der Stärke, etwa eines Geräuschs oder einer Wirkung.
 a2:1609	Zukunft	futuro	el	m	los futuros	n			
-b1:3773	zukünftig	futuro				adj			
+b1:3773	zukünftig	futuro				adj	R2-DUP		
 a2:1313	Sieger	ganador	el	m	los ganadores	n	R2-DUP		
-b2:2437	Gewinner	ganador	el	m	los ganadores	n	R2-DUP		
+b2:2437	Gewinner	vencedor	el	m	los vencedores	n	R2-SYN		
 a2:1512	verdienen	ganar				v	R2-DUP		Hier Geld verdienen.
-a2:591	gewinnen	ganar				v	R2-DUP		Hier einen Wettbewerb gewinnen.
+a2:591	gewinnen	triunfar				v	R2-SYN		
 b1:2618	siegen	vencer				v	R2-SYN		Im Kampf oder Wettkampf den Sieg erringen.
 b2:724	erwerben	adquirir • ganar				v	R1		Etwas erwerben oder verdienen bzw. sich etwas erarbeiten.
 a2:33	allgemein	general				adj			
-b2:2169	General	general	el	m	los generales	n			
+b2:2169	General	general	el	m	los generales	n	R2-DUP		
 a2:1447	toll	estupendo				adj	R2-SYN		
 a2:1725	super	excelente				adj	R2-SYN		
 b1:1059	genial	genial				adj			Hier von außergewöhnlicher schöpferischer Begabung.
 a2:353	drehen	girar				v	R2-DUP		
 b1:1630	kreisen	dar vueltas				v	R2-SYN		Sich auf einer Kreisbahn bewegen.
-b1:3233	wenden	dar la vuelta				v	R2-SYN		Etwas umdrehen oder in die Gegenrichtung wenden.
-b1:3359	abbiegen	girar				v	R2-DUP		An einer Abzweigung die Richtung ändern.
+b1:3233	wenden	dar la vuelta				v	R2-DUP		Etwas umdrehen oder in die Gegenrichtung wenden.
+b1:3359	abbiegen	torcer				v	R2-SYN		
 a2:134	Aufprall	impacto	el	m	los impactos	n	R2-SYN		Zusammenprall oder Stoß beim Aufprallen.
 b1:2446	Schlag	golpe	el	m	los golpes	n			
 b1:2771	Stoß	golpe • empujón	el • el	m • m	los golpes • los empujones	n	R1		Schlag oder Stoß durch Schieben.
@@ -436,28 +436,28 @@ a2:1225	schlagen	golpear				v	R2-DUP
 b1:1207	hauen	golpear				v	R2-DUP		
 b1:2178	prügeln	dar una paliza				v	R2-SYN		Jemanden heftig oder wiederholt schlagen.
 b1:702	einschlagen	dar un golpe				v	R2-DUP		Etwas mit einem Schlag hineintreiben oder beschädigen.
-b2:2433	zuschlagen	dar un golpe				v	R2-DUP		Einen Schlag ausführen.
+b2:2433	zuschlagen	propinar un golpe				v	R2-SYN		
 a2:1473	Tropfen	gota	la	f	las gotas	n	R2-DUP		
 b1:2924	Tropfen	gota	la	f	las gotas	n	R2-DUP		
 a2:150	aufzeichnen	grabar				v	R2-DUP		
-b2:210	bespielen	grabar				v	R2-DUP		Hier auf einem Datenträger aufzeichnen.
+b2:210	bespielen	grabar en cinta				v	R2-SYN		
 a2:780	Kaufhaus	grandes almacenes	los	m	los grandes almacenes	n	R2-DUP		
 b1:3187	Warenhaus	grandes almacenes	los	m	los grandes almacenes	n	R2-DUP		
 a2:463	Farm	granja	la	f	las granjas	n	R2-DUP		
 b1:3410	Bauernhof	granja	la	f	las granjas	n	R2-DUP		
 a2:834	Korn	grano	el	m	los granos	n	R2-DUP		
 b1:1097	Getreide	cereal	el	m	los cereales	n	R2-SYN		
-b1:2107	Pickel	grano	el	m	los granos	n	R2-DUP		Hier ein Pickel auf der Haut.
+b1:2107	Pickel	espinilla	la	f	las espinillas	n	R2-SYN		
 a2:1490	umsonst	gratis • en vano				adv	R1	PAIR	Gratis heißt kostenlos. En vano bezeichnet einen erfolglosen Versuch.
 a2:601	gratis	gratis				adv	R2-DUP		
-a2:837	kostenlos	gratis				adv	R2-DUP		
+a2:837	kostenlos	gratuitamente				adv	R2-SYN		
 a2:323	Dank	gratitud	la	f	las gratitudes	n	R2-DUP		
 b1:559	Dank	gratitud	la	f	las gratitudes	n	R2-DUP		
 b2:2728	Dankbarkeit	agradecimiento	el	m	los agradecimientos	n	R2-SYN		
 a2:737	Johannisbeere	grosella	la	f	las grosellas	n	R2-DUP		
-b1:271	Johannisbeere	grosella	la	f	las grosellas	n	R2-DUP		
+b1:271	Johannisbeere	grosella roja	la	f	las grosellas rojas	n	R2-SYN		
 a2:50	anklicken	hacer clic				v	R2-DUP		Beim Anklicken mit en + Ziel des Klicks.
-a2:815	klicken	hacer clic				v	R2-DUP		
+a2:815	klicken	clicar				v	R2-SYN		
 a2:351	dorthin	hacia allí				adv	R2-DUP		
 a2:666	hin	hacia allí				adv	R2-DUP		
 a2:651	her	hacia aquí				adv	R2-DUP		

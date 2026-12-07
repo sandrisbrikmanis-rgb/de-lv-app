@@ -9,10 +9,10 @@ a2:77	Apparat	aparato	el	m	los aparatos	n
 a2:78	Äquator	ecuador	el	m		n			
 a2:79	Arbeiter	obrero	el	m	los obreros	n			
 a2:80	arbeitslos	desempleado				adj			
-a2:81	Arbeitslose	desempleado	el	m	los desempleados	n			
+a2:81	Arbeitslose	parado	el	m	los parados	n	R2-SYN		
 a2:86	Armband	pulsera	la	f	las pulseras	n			
 a2:87	Ärmel	manga	la	f	las mangas	n			
-a2:88	Art	tipo	el	m	los tipos	n			
+a2:88	Art	modalidad	la	f	las modalidades	n	R2-SYN		
 a2:90	Artikel	artículo	el	m	los artículos	n			
 a2:92	Asche	ceniza	la	f	las cenizas	n			
 a2:93	Aschenputtel	Cenicienta	la	f		n			
@@ -213,7 +213,7 @@ a2:500	Fliese	baldosa	la	f	las baldosas	n
 a2:501	Flohmarkt	mercadillo	el	m	los mercadillos	n			
 a2:502	Flug	vuelo	el	m	los vuelos	n			
 a2:505	Flur	vestíbulo • pasillo	el • el	m • m	los vestíbulos • los pasillos	n	R1		Eingangsbereich oder Flur.
-a2:507	föhnen	secarse el pelo con secador				v	R3-EXPR		
+a2:507	föhnen	secarse el pelo				v	R3-EXPR		
 a2:509	folgend	siguiente				adj			
 a2:512	Formular	formulario	el	m	los formularios	n			
 a2:515	Fotograf	fotógrafo	el	m	los fotógrafos	n			
@@ -222,14 +222,14 @@ a2:518	Freibad	piscina al aire libre	la	f	las piscinas al aire libre	n
 a2:519	Freiheit	libertad	la	f	las libertades	n			
 a2:521	Fremdsprache	lengua extranjera	la	f	las lenguas extranjeras	n			
 a2:522	Freude	alegría	la	f	las alegrías	n			
-a2:523	freuen	alegrar				v			
+a2:523	freuen	alegrar				v	R2-DUP		
 a2:524	Freundschaft	amistad	la	f	las amistades	n			
 a2:526	Friedhof	cementerio	el	m	los cementerios	n			
 a2:527	frieren	tener frío				v			
 a2:528	Friseur	peluquero	el	m	los peluqueros	n			
 a2:530	Frisur	peinado	el	m	los peinados	n			
 a2:533	Frosch	rana	la	f	las ranas	n			
-a2:534	Frucht	fruta	la	f	las frutas	n			
+a2:534	Frucht	fruta	la	f	las frutas	n	R2-DUP		
 a2:537	Fuchs	zorro	el	m	los zorros	n			
 a2:540	füllen	llenar				v			
 a2:541	Füllfederhalter	pluma estilográfica	la	f	las plumas estilográficas	n			
@@ -259,7 +259,7 @@ a2:579	gerade	recto				adj
 a2:582	Geschenk	regalo	el	m	los regalos	n			
 a2:583	Geschirr	vajilla	la	f	las vajillas	n			
 a2:584	Geschmack	sabor • gusto	el • el	m • m	los sabores • los gustos	n	R1	PAIR	Sabor für den Geschmack einer Speise, gusto für persönlichen Geschmack.
-a2:585	Geschwister	hermanos	los	m	los hermanos	n			
+a2:585	Geschwister	hermanos y hermanas	los	m		n	R2-SYN		
 a2:586	Gesetz	ley	la	f	las leyes	n			
 a2:588	gestreift	a rayas				adj			
 a2:589	getrennt	separado				adj			Die adverbiale Form por separado bleibt offen.
@@ -294,7 +294,7 @@ a2:627	Hamster	hámster	el	m	los hámsteres	n
 a2:628	Handball	balonmano	el	m		n			
 a2:629	Handgepäck	equipaje de mano	el	m	los equipajes de mano	n			
 a2:632	Hantel	mancuerna	la	f	las mancuernas	n			
-a2:633	hart	duro				adj			Sowohl materiell hart als auch schwierig.
+a2:633	hart	duro				adj	R2-DUP		Sowohl materiell hart als auch schwierig.
 a2:634	Hase	liebre	la	f	las liebres	n			
 a2:635	hässlich	feo				adj			
 a2:637	Hauptbahnhof	estación principal	la	f	las estaciones principales	n			
@@ -334,7 +334,7 @@ a2:697	Hütte	cabaña	la	f	las cabañas	n
 a2:698	Idee	idea	la	f	las ideas	n			
 a2:699	Igel	erizo	el	m	los erizos	n			
 a2:701	immens	inmenso				adj			
-a2:702	indem	mientras				conj			Bei Gleichzeitigkeit. In der Bedeutung indem man etwas tut steht im Spanischen häufig das Gerundium.
+a2:702	indem	mientras				conj	R2-DUP		Bei Gleichzeitigkeit. In der Bedeutung indem man etwas tut steht im Spanischen häufig das Gerundium.
 a2:707	Insekt	insecto	el	m	los insectos	n			
 a2:708	Insel	isla	la	f	las islas	n			
 a2:710	Instrument	instrumento	el	m	los instrumentos	n			
@@ -353,7 +353,7 @@ a2:733	jobben	trabajar temporalmente				v	R3-EXPR
 a2:735	Jogging	footing	el	m		n			
 a2:736	Joghurt / Jogurt	yogur	el	m	los yogures	n			
 a2:738	Jugend	juventud	la	f	las juventudes	n			
-a2:739	Junge	niño	el	m	los niños	n			
+a2:739	Junge	niño	el	m	los niños	n	R2-DUP		
 a2:740	Kabel	cable	el	m	los cables	n			
 a2:741	Käfer	escarabajo	el	m	los escarabajos	n			
 a2:743	Kaffeebohne	grano de café	el	m	los granos de café	n			
@@ -378,7 +378,7 @@ a2:773	Kassette	casete	el	m	los casetes	n
 a2:774	Kassierer	cajero	el	m	los cajeros	n			
 a2:776	Katalog	catálogo	el	m	los catálogos	n			
 a2:777	kauen	masticar				v			
-a2:778	Kauf	compra	la	f	las compras	n			
+a2:778	Kauf	compra	la	f	las compras	n	R2-DUP		
 a2:779	Käufer	comprador	el	m	los compradores	n			
 a2:781	Kaugummi	chicle	el	m	los chicles	n			
 a2:782	kaum	apenas				adv			
@@ -401,7 +401,7 @@ a2:812	Kleingarten	huerto familiar	el	m	los huertos familiares	n
 a2:813	Kleingeld	calderilla	la	f		n			
 a2:814	klettern	trepar				v			
 a2:816	Klingel	timbre	el	m	los timbres	n			
-a2:818	klopfen	llamar a la puerta				v			
+a2:818	klopfen	llamar a la puerta				v	R2-DUP		
 a2:820	knabbern	mordisquear				v			
 a2:821	Knie	rodilla	la	f	las rodillas	n			
 a2:822	knien	estar de rodillas				v	R3-EXPR		
@@ -453,7 +453,7 @@ a2:902	Lüge	mentira	la	f	las mentiras	n
 a2:904	Lust	ganas	las	f	las ganas	n			Im Ausdruck tener ganas de folgt ein Infinitiv oder Nomen.
 a2:906	Magen	estómago	el	m	los estómagos	n			
 a2:908	Maler	pintor	el	m	los pintores	n			
-a2:909	mancher	alguno				pron			
+a2:909	mancher	alguno				pron	R2-DUP		
 a2:910	männlich	masculino				adj			
 a2:911	Mantel	abrigo	el	m	los abrigos	n			
 a2:913	Märchen	cuento de hadas	el	m	los cuentos de hadas	n			
@@ -475,7 +475,7 @@ a2:940	Mikrowellenherd	microondas	el	m	los microondas	n
 a2:942	mischen	mezclar				v			
 a2:943	Mitarbeiter	colaborador	el	m	los colaboradores	n			
 a2:944	miteinander	unos con otros				pron			
-a2:949	mitteilen	comunicar				v			
+a2:949	mitteilen	comunicar				v	R2-DUP		
 a2:951	Mitternacht	medianoche	la	f	las medianoches	n			
 a2:952	Mixer	batidora	la	f	las batidoras	n			
 a2:953	Möbel	mueble	el	m	los muebles	n			

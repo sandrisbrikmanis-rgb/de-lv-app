@@ -6,7 +6,7 @@ b1:1758	Leinen	tela de lino	la	f	las telas de lino	n	R3-EXPR
 b1:1759	Leinwand	lienzo	el	m	los lienzos	n			
 b1:1763	Lerche	alondra	la	f	las alondras	n			
 b1:1764	lesbar	legible				adj			
-b1:1765	Lesekarte	carné de biblioteca	el	m	los carnés de biblioteca	n	R3-EXPR		
+b1:1765	Lesekarte	carné de biblioteca	el	m	los carnés de biblioteca	n	R2-DUP		
 b1:1766	Lesesaal	sala de lectura	la	f	las salas de lectura	n	R3-EXPR		
 b1:1767	Leuchter	candelero	el	m	los candeleros	n			
 b1:1769	Libelle	libélula	la	f	las libélulas	n			
@@ -27,7 +27,7 @@ b1:1786	Lob	elogio	el	m	los elogios	n
 b1:1787	Locke	rizo	el	m	los rizos	n			
 b1:1788	locken	tentar				v			
 b1:1789	Lockenwickler	rulo	el	m	los rulos	n			
-b1:1790	locker	suelto				adj			
+b1:1790	locker	suelto				adj	R2-DUP		
 b1:1792	Loge	palco	el	m	los palcos	n			
 b1:1793	Loggia	logia	la	f	las logias	n			
 b1:1794	sich lohnen	valer la pena				v	R3-EXPR		
@@ -67,7 +67,7 @@ b1:1837	Mars	Marte	el	m		n
 b1:1838	marschieren	marchar				v			
 b1:1840	Masern	sarampión	el	m		n			
 b1:1841	Maskenball	baile de máscaras	el	m	los bailes de máscaras	n	R3-EXPR		
-b1:1842	Maskenfest	baile de máscaras	el	m	los bailes de máscaras	n	R3-EXPR		
+b1:1842	Maskenfest	baile de máscaras	el	m	los bailes de máscaras	n	R2-DUP		
 b1:1845	Maßeinheit	unidad de medida	la	f	las unidades de medida	n	R3-EXPR		
 b1:1846	Masseur	masajista	el/la	mf	los/las masajistas	n			
 b1:1847	mäßig	moderado				adj			
@@ -288,7 +288,7 @@ b1:2168	Prognose	pronóstico	el	m	los pronósticos	n
 b1:2169	Projektor	proyector	el	m	los proyectores	n			
 b1:2174	protestieren	protestar				v			
 b1:2175	Protokoll	protocolo	el	m	los protocolos	n			
-b1:2176	Prozentsatz	porcentaje	el	m	los porcentajes	n			
+b1:2176	Prozentsatz	tanto por ciento	el	m	los tantos por ciento	n	R2-SYN		
 b1:2177	Prüfzeit	periodo de prueba	el	m	los periodos de prueba	n	R3-EXPR		
 b1:2179	Psychologie	psicología	la	f	las psicologías	n			
 b1:2180	Puder	polvos	los	m	los polvos	n			Hier kosmetischer Puder.
@@ -296,12 +296,12 @@ b1:2181	Puls	pulso	el	m	los pulsos	n
 b1:2184	pumpen	bombear				v			
 b1:2185	Puppentheater	teatro de marionetas	el	m	los teatros de marionetas	n	R3-EXPR		
 b1:2186	Putz	enlucido	el	m	los enlucidos	n			
-b1:2187	Qual	tormento	el	m	los tormentos	n			
+b1:2187	Qual	tormento	el	m	los tormentos	n	R2-DUP		
 b1:2190	Quarantäne	cuarentena	la	f	las cuarentenas	n			
 b1:2191	Quartal	trimestre	el	m	los trimestres	n			
 b1:2192	Quatsch	disparates	los	m	los disparates	n			
 b1:2195	quer	de través				adv	R3-EXPR		
-b1:2198	quetschen	estrujar				v			
+b1:2198	quetschen	comprimir				v	R2-SYN		
 b1:2199	Quirl	batidor de varillas	el	m	los batidores de varillas	n	R3-EXPR		
 b1:2200	Rabe	cuervo	el	m	los cuervos	n			
 b1:2201	Rache	venganza	la	f	las venganzas	n			
@@ -335,7 +335,7 @@ b1:2239	reagieren	reaccionar				v
 b1:2240	Reaktion	reacción	la	f	las reacciones	n			
 b1:2244	rechtzeitig	a tiempo				adv	R3-EXPR		
 b1:2245	Reck	barra fija	la	f	las barras fijas	n	R3-EXPR		
-b1:2247	Redaktion	redacción	la	f	las redacciones	n			
+b1:2247	Redaktion	equipo de redacción	el	m	los equipos de redacción	n	R2-SYN		
 b1:2249	Redner	orador	el	m	los oradores	n			
 b1:2251	regeln	organizar • regular				v	R1		Eine Angelegenheit regeln oder einen Vorgang regulieren.
 b1:2253	Regenschauer	chubasco	el	m	los chubascos	n			
@@ -377,7 +377,7 @@ b1:2304	rezeptfrei	sin receta				adj	R3-EXPR
 b1:2307	Richter	juez	el	m	los jueces	n			
 b1:2310	Riesenrad	noria	la	f	las norias	n			
 b1:2312	Rind	res vacuna	la	f	las reses vacunas	n	R3-EXPR		
-b1:2317	ringsum	alrededor				adv			
+b1:2317	ringsum	alrededor				adv	R2-DUP		
 b1:2320	Rippe	costilla	la	f	las costillas	n			
 b1:2321	Risiko	riesgo	el	m	los riesgos	n			
 b1:2322	riskieren	arriesgarse				v			
@@ -440,7 +440,7 @@ b1:2404	Schale	cáscara	la	f	las cáscaras	n
 b1:2408	Schande	deshonra	la	f	las deshonras	n			
 b1:2409	Schar	bandada • multitud	la • la	f • f	las bandadas • las multitudes	n	R1		Gruppe von Vögeln oder Menschenmenge.
 b1:2411	schattig	sombrío				adj			
-b1:2412	Schau	exposición	la	f	las exposiciones	n			
+b1:2412	Schau	exposición	la	f	las exposiciones	n	R2-DUP		
 b1:2413	schaufeln	palear				v			
 b1:2414	Schaum	espuma	la	f	las espumas	n			
 b1:2415	schäumen	hacer espuma				v	R3-EXPR		
