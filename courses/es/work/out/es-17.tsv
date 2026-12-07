@@ -1,0 +1,58 @@
+id	de	es	es_article	es_gender	es_plural	pos	rule	card	note
+b2:2530	zufolge	según				prep			
+b2:914	gemäß	conforme a				prep	R3-EXPR		
+b2:1317	Militärdienst	servicio militar	el	m	los servicios militares	n	R3-EXPR		
+b2:2040	Wehrdienst	servicio militar	el	m	los servicios militares	n	R3-EXPR		
+b2:2113	verlaufen	transcurrir • desarrollarse				v	R2-DUP		
+b2:2389	ablaufen	transcurrir				v	R2-DUP		
+b2:1788	umgestalten	remodelar				v	R2-SYN		
+b2:1952	verwandeln	transformar				v			
+b2:200	Besatzung	tripulación • fuerzas de ocupación	la • las	f • f	las tripulaciones • las fuerzas de ocupación	n	R2-DUP		
+b2:2239	Crew	tripulación	la	f	las tripulaciones	n	R2-DUP		
+b2:1743	Transit	tránsito	el	m	los tránsitos	n	R2-DUP		
+b2:475	Durchfuhr	transporte en tránsito	el	m	los transportes en tránsito	n	R3-EXPR		
+b2:482	Durchreise	tránsito	el	m	los tránsitos	n	R2-DUP		
+b2:2653	Tumor	tumor	el	m	los tumores	n	R2-DUP		
+b2:952	Geschwulst	tumor	el	m	los tumores	n	R2-DUP		
+b2:570	einmütig	unánime				adj	R2-DUP		
+b2:583	einstimmig	unánime				adj	R2-DUP		
+b2:1626	Sehkraft	vista	la	f	las vistas	n	R2-SYN		
+b2:2303	Vision	visión	la	f	las visiones	n			
+b2:1028	Grenzbezirk	zona fronteriza	la	f	las zonas fronterizas	n	R3-EXPR		
+b2:1031	Grenzbereich	franja fronteriza	la	f	las franjas fronterizas	n	R3-EXPR		
+b2:2550	arabisch	árabe				adj			
+b2:2833	Araber	árabe	el/la	mf	los/las árabes	n			
+b2:153	begierig	ávido				adj			
+b2:981	gierig	codicioso • voraz				adj	R2-SYN		
+c1:129	Rechtsanwalt	abogado	el	m	los abogados	n	R2-DUP		
+c1:35	Anwalt	abogado	el	m	los abogados	n	R2-DUP		
+c1:205	Flottenbasis	base naval	la	f	las bases navales	n	R3-EXPR		
+c1:24	Flottenstützpunkt	base naval	la	f	las bases navales	n	R3-EXPR		
+c1:67	Geburtsschein	certificado de nacimiento	el	m	los certificados de nacimiento	n	R3-EXPR		
+c2:31	Geburtsurkunde	certificado de nacimiento	el	m	los certificados de nacimiento	n	R3-EXPR		
+c1:212	beglaubigen	autenticar				v	R2-SYN		
+c1:230	bescheinigen	certificar				v			
+c1:484	stimmberechtigt	con derecho a voto				adj	R3-EXPR		
+c1:543	wahlberechtigt	con derecho a voto				adj	R3-EXPR		
+c1:271	diplomatisch	diplomático				adj			
+c1:53	Diplomat	diplomático	el	m	los diplomáticos	n			
+c1:223	Einflussbereich	ámbito de influencia	el	m	los ámbitos de influencia	n	R3-EXPR		
+c1:278	Einflusssphäre	esfera de influencia	la	f	las esferas de influencia	n	R3-EXPR		
+c1:302	Gesetzentwurf	proyecto de ley	el	m	los proyectos de ley	n	R3-EXPR		
+c2:152	Gesetzesvorlage	proyecto de ley	el	m	los proyectos de ley	n	R3-EXPR		
+c1:381	Handelspartner	socio comercial	el/la	mf	los/las socios comerciales	n	R3-EXPR		
+c2:37	Geschäftspartner	socio comercial	el	m	los socios comerciales	n	R3-EXPR		
+c1:421	Machtergreifung	socio comercial	el	m	los socios comerciales	n	R3-EXPR		
+c1:422	Machtübernahme	toma del poder	la	f	las tomas del poder	n	R3-EXPR		
+c1:253	Datenübermittlung	transmisión de datos	la	f	las transmisiones de datos	n	R3-EXPR		
+c1:254	Datenübertragung	transmisión de datos	la	f	las transmisiones de datos	n	R3-EXPR		
+c1:541	Waffenruhe	alto el fuego	el	m	los altos el fuego	n	R3-EXPR		
+c2:203	Waffenstillstand	tregua	la	f	las treguas	n			
+c2:71	verschlechtern	empeorar				v			
+c2:72	sich verschlechtern	agravarse				v	R2-SYN		
+c2:210	instand	en buen estado				adv	R3-EXPR		
+c2:211	in Stand	en buen estado				adv	R2-DUP		
+c2:109	Einstellungsgespräch	entrevista de trabajo	la	f	las entrevistas de trabajo	n	R3-EXPR		
+c2:73	Vorstellungsgespräch	entrevista de trabajo	la	f	las entrevistas de trabajo	n	R3-EXPR		
+c2:212	inwiefern	en qué medida				adv	R3-EXPR		
+c2:213	inwieweit	hasta qué punto				adv	R3-EXPR		
