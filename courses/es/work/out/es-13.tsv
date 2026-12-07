@@ -32,7 +32,7 @@ b2:1890	Vergehen	infracción	la	f	las infracciones	n	R2-DUP
 b1:3454	einzahlen	ingresar				v			
 b2:568	einliefern	llevar				v	R2-SYN		
 b1:3455	Einzahlung	ingreso	el	m	los ingresos	n			
-b1:689	Einkommen	renta	el	m	los rentas	n	R2-SYN		
+b1:689	Einkommen	renta	la	f	las rentas	n	R2-SYN		
 b1:1374	Inschrift	inscripción	la	f	las inscripciones	n			
 b1:186	Aufschrift	rótulo	el	m	los rótulos	n	R2-SYN		
 b1:673	einfügen	insertar				v			
@@ -159,7 +159,7 @@ b2:1177	killen	matar				v	R2-DUP
 b2:2164	umbringen	matar				v	R2-DUP		
 b1:1004	Gebüsch	matorral	el	m	los matorrales	n			
 b2:395	Dickicht	espesura	la	f	las espesuras	n	R2-SYN		
-b2:965	Gestrüpp	maleza	el	m	los malezas	n	R2-SYN		
+b2:965	Gestrüpp	maleza	la	f	las malezas	n	R2-SYN		
 b1:1926	mündig	mayor de edad				adj	R3-EXPR		
 b1:3142	volljährig	mayor de edad				adj	R3-EXPR		
 b1:1169	Haarbüschel	mechón de pelo	el	m	los mechones de pelo	n	R3-EXPR		
@@ -474,7 +474,7 @@ b1:3078	Versammlung	asamblea	la	f	las asambleas	n	R2-SYN
 b1:3420	Besprechung	reunión	la	f	las reuniones	n	R2-DUP		
 b2:2340	Meeting	reunión	la	f	las reuniones	n	R2-DUP		
 b1:2305	Rhythmus	ritmo	el	m	los ritmos	n			
-b1:2878	Tempo	velocidad	el	m	los velocidades	n	R2-SYN		
+b1:2878	Tempo	velocidad	la	f	las velocidades	n	R2-SYN		
 b1:1621	kraus	ensortijado				adj	R2-SYN		
 b1:1791	lockig	rizado				adj			
 b1:587	Diebstahl	hurto	el	m	los hurtos	n	R2-SYN	USAGE	Das spanische Rechtswort unterscheidet den Diebstahl vom robo.

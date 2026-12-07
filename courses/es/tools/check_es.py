@@ -24,6 +24,16 @@ def known(tok):
         _hs[tok] = HS.lookup(tok) or HS.lookup(tok.lower())
     return _hs[tok]
 
+F_SUF = ('ción','sión','dad','tad','tud','umbre','eza')
+M_SUF = ('aje','miento','ismo')
+F_O = {'mano','foto','moto','radio','libido','seo','nao','dinamo','polio'}
+def exp_gender(w):
+    w = w.lower().split()[0]
+    if w.endswith(F_SUF): return 'f'
+    if w.endswith(M_SUF): return 'm'
+    if w.endswith('o') and w not in F_O: return 'm'
+    return None
+
 def split(s): return [p.strip() for p in s.split(' • ')] if s else []
 def tokens(s): return [t for t in re.findall(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+(?:-[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+)*", s)]
 
@@ -93,6 +103,8 @@ def check(nn):
                     if not re.match(r'(h?[aá])', w, re.I): E['el + f bez uzsvērta a'].append(f'{k}: {w}')
                     else: W['el + f (pārbaudīt: el agua tips)'].append(f'{k}: {w}')
                 if a == 'el/la' and g != 'mf': E['el/la ≠ mf'].append(f'{k}: {w}')
+                eg = exp_gender(w)
+                if eg and g in ('m', 'f') and eg != g: W['dzimte neatbilst galotnei (pārbaudīt!)'].append(f'{k}: {a} {w} [{g}]')
             if pl:
                 if len(pl) != len(es): E['daudzsk.: nav katram vārdam'].append(f"{k}: {r['es_plural']}")
                 for w, p, g in zip(es, pl, gen):

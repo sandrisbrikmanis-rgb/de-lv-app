@@ -93,7 +93,7 @@ b1:3118	vertragen	tolerar				v
 b2:717	ertragen	soportar				v	R2-SYN		
 b1:3014	Unsinn	tontería	la	f	las tonterías	n			
 b2:1825	Unfug	travesura	la	f	las travesuras	n	R2-SYN		Grobe Ungehörigkeit bleibt offen.
-b2:2328	Schwachsinn	disparate	la	f	las disparates	n	R2-SYN		
+b2:2328	Schwachsinn	disparate	el	m	los disparates	n	R2-SYN		
 b1:1648	krumm	curvo				adj	R2-SYN		
 b1:2427	schief	torcido				adj			
 b1:1108	Gewitter	tormenta eléctrica	la	f	las tormentas eléctricas	n	R3-EXPR		
@@ -208,7 +208,7 @@ b2:248	billigen	consentir				v	R2-SYN
 b2:2811	Archiv	archivo	el	m	los archivos	n			
 b2:356	Datei	fichero	el	m	los ficheros	n	R2-SYN		
 b2:1138	Hochmut	soberbia	la	f	las soberbias	n	R2-SYN		
-b2:463	Dünkel	engreimiento	la	f	las engreimientos	n	R2-SYN		
+b2:463	Dünkel	engreimiento	el	m		n	R2-SYN		
 b2:2387	eklig	repugnante				adj	R2-SYN		
 c1:60	ekelhaft	asqueroso				adj			
 b2:1761	überfahren	atropellar • dar una pasada				v	R1	USAGE	Dar una pasada ist hier auf einen Pinselstrich bezogen.
@@ -238,7 +238,7 @@ b2:1896	verhöhnen	escarnecer				v	R2-SYN
 b2:1941	verspotten	ridiculizar				v	R2-SYN		
 b2:928	Genosse	camarada	el	m	los camaradas	n	R2-DUP		
 b2:929	Genossin	camarada	la	f	las camaradas	n	R2-DUP		
-b2:1784	Umbruch	transformación política	el	m	los transformaciones políticas	n	R3-EXPR		
+b2:1784	Umbruch	transformación política	la	f	las transformaciones políticas	n	R3-EXPR		
 b2:1798	Umschwung	vuelco • giro	el • el	m • m	los vuelcos • los giros	n	R2-SYN		
 b2:1170	Kapitalist	capitalista	el/la	mf	los/las capitalistas	n			
 b2:1171	kapitalistisch	capitalista				adj			
@@ -448,7 +448,7 @@ b2:120	auszeichnen	distinguir • destacar				v	R2-SYN		Das Verleihen einer Ausz
 b2:1465	prämieren	premiar				v			
 b2:2836	Budget	presupuesto	el	m	los presupuestos	n	R2-DUP		
 b2:730	Etat	presupuesto	el	m	los presupuestos	n	R2-DUP		
-c1:99	Kostenanschlag	estimación de costes	el	m	los estimaciones de costes	n	R3-EXPR		
+c1:99	Kostenanschlag	estimación de costes	la	f	las estimaciones de costes	n	R3-EXPR		
 b2:1900	verhüten	evitar • protegerse				v	R2-SYN		
 b2:1989	vorbeugen	prevenir				v			
 b2:2509	Premierminister	primer ministro	el	m	los primeros ministros	n	R3-EXPR		

@@ -29,6 +29,7 @@ Mērķis: katram vācu lietotnes vārdam (9 995 ieraksti, `data/a1.js` … `data
 - `note` atstāj **tukšu**, ja piezīme neko jaunu nepasaka. Nekādu šablona teikumu („Für diese Bedeutung ist dieselbe …”).
 - **Vārdkopas daudzskaitlis** (pēc es-02…06): daudzskaitlī liek tikai galveno lietvārdu un tam saskaņotos īpašības vārdus; papildinātājs paliek kā ir (`el fin de la jornada` → `los fines de la jornada`, `la bola de patata` → `las bolas de patata`). **Nekādas atzīmes** (`@E` u.tml.) — šūnā tikai spāņu teksts. Ja vārdkopu daudzskaitlī nelieto — `es_plural` tukšs.
 - Vārdkopa > 4 vārdiem: ja tas ir **parasts, vārdnīcā lietots nosaukums** (`billete de ida y vuelta`), to patur. Ja tas ir apraksts/skaidrojums (`estudiante que se presenta al examen…`) — saīsini līdz parastam nosaukumam vai `R3-SKIP` ar `note`. Vārdkopai, kas aizstāj vienu vācu vārdu, vienmēr `rule` = `R3-EXPR`.
+- **Mainot vārdu uz sinonīmu, artikulu, dzimti un daudzskaitli nosaka NO JAUNA jaunajam vārdam** (pēc es-13…17: `renta` bija atstāts `el / m / los rentas` no iepriekšējā vārda — kļūda; pareizi `la / f / las rentas`). Pārbaudes skripts tagad brīdina, ja dzimte neatbilst galotnei (-ción, -dad, -eza … = f; -aje, -miento, -ismo, -o = m).
 - Pamazināmās formas (bolsita, abuelito) tikai tad, ja vācu vai LV vārds pats ir pamazināms un spāņu valodā tā saka parasti.
 
 ## 5. Skaidrojošo kartīšu kandidāti (kolonna `card`)

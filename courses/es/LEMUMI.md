@@ -17,3 +17,10 @@ Lietotājs spāņu valodu nezina (2026-12-07) → spāņu jautājumus izlemj Cla
 - R3-EXPR 538 — Codex tā atzīmē saliktos vārdus, kam spāņu atbilsme ir vārdkopa (plato de carne, filtro de aire) — pareizi, tikai atzīme.
 - Labots: b1:2341 Rückfahrkarte R3-SKIP → **billete de ida y vuelta** (parasts nosaukums; RULES > 4 vārdi precizēts); b1:1910 Morgenrot arrebol matutino → **aurora** (PONS, DLE).
 - Regresijas pret PONS (80, bez R2) izskatītas — pārējās pieņemamas (filete ruso = Bulette, matrona, jáquer — Fundéu/DLE pielāgojums); iespējamās sakritības (Panzerschrank armario blindado, Gegenteil opuesto) — kopējā dublikātu solī.
+
+## 2026-12-07 — es-13…17 (PR #1341)
+- check_es 0 kļūdu, BET salīdzinājums ar PONS + galotņu pārbaude atrada **kļūdas, ko Codex neredzēja**: mainot uz sinonīmu, atstāts iepriekšējā vārda artikuls/dzimte/daudzskaitlis. Izlabots (DLE dzimte):
+  - Einkommen la renta (bija el, los rentas); Gestrüpp la maleza; Tempo la velocidad; Aufklärung el esclarecimiento; Dünkel el engreimiento; Umbruch la transformación política; Kostenanschlag la estimación de costes; Abenteuerlust el afán de aventura; Äußerung el enunciado • la expresión; Bügel el asa (f) • la percha; Schwachsinn el disparate.
+  - c1:421 Machtergreifung bija „socio comercial” (no blakus rindas Handelspartner) → **toma del poder**, R2-DUP ar Machtübernahme.
+- Pareizi (nelabot): la testigo (Zeugin), la miembro (DPD: miembro — kopdzimtes), Strandkorb R3-SKIP (nav spāņu nosaukuma).
+- check_es papildināts: brīdinājums, ja dzimte neatbilst galotnei; RULES: pēc sinonīma maiņas artikulu/dzimti/daudzskaitli noteikt no jauna.
