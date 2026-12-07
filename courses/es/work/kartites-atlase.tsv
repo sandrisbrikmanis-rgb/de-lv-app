@@ -1,157 +1,821 @@
-id	de	es	card	note
-a2:1440	Ticket	el • la billete • entrada	PAIR	Billete für die Fahrt, entrada für den Zutritt.
-a1:272	Hauptstadt	la capital	GENDER	La capital ist die Hauptstadt, el capital das Vermögen.
-b1:1468	Kapital	el capital	GENDER	El capital ist das Vermögen, la capital die Hauptstadt.
-a1:109	Brief	la carta	FALSE	Carta bedeutet hier Brief; die deutsche Karte ist meist tarjeta oder mapa.
-a2:1548	Wagen	el • el coche • vagón	PAIR	Coche für das Auto; vagón für den Eisenbahnwagen.
-a1:411	Mittagessen	el almuerzo	USAGE	Als Mittagsmahlzeit; in Teilen Spaniens auch ein Imbiss am Vormittag.
-a1:310	kennen	conocer	PAIR	Conocer bei Vertrautheit mit Personen oder Orten; saber bei Wissen.
-b1:375	beschaffen	procurar	USAGE	Mit direktem Objekt etwas beschaffen; procurar + Infinitiv bedeutet versuchen.
-a1:356	lassen	dejar • permitir	FORM	Dejar + Infinitiv drückt Erlaubnis aus; dejar allein kann zurücklassen bedeuten.
-b1:1777	liegen lassen	dejarse	FORM	Dejarse algo en un lugar kann bedeuten, es dort versehentlich liegen zu lassen.
-a1:642	warten	esperar	PAIR	Esperar kann warten und hoffen heißen; der Kontext entscheidet.
-a2:676	hoffen	esperar	FORM	Esperar que mit Subjuntivo drückt Hoffnung aus.
-a1:697	Staat	el Estado	USAGE	Als politisches Gemeinwesen mit Großbuchstaben.
-a1:711	Ausland	el extranjero	USAGE	Das Ausland als Ort meist in der Wendung en el extranjero.
-a1:195	Foto	la foto	GENDER	Die Kurzform von fotografía ist trotz der Endung -o weiblich.
-a1:225	gefallen	gustar	FORM	Was gefällt, ist das Subjekt; die Person steht im Dativ, etwa me gusta el libro.
-a1:97	Bild	la imagen	FORM	Das Wort erhält im Plural einen Akzent.
-b2:2670	ergehen	ir	FORM	Wie es jemandem ergeht, fragt man mit ¿Cómo te va?
-a1:485	Pullover	el jersey	FORM	Der Plural lautet jerséis.
-a2:337	Jugendliche	el/la joven	FORM	Im Plural bekommt jóvenes einen Akzent.
-a1:183	fertig	listo	USAGE	Listo heißt hier fertig; estar listo und ser listo unterscheiden sich.
-a1:416	Montag	el lunes	FORM	Kleingeschrieben; im Plural bleibt lunes unverändert.
-a2:1693	montags	los lunes	USAGE	Der Plural mit Artikel bezeichnet eine regelmäßige Wiederholung.
-a1:102	Bleistift	el lápiz	FORM	Im Plural wird z zu c.
-a2:277	böse	malvado • enfadado	PAIR	Malvado beschreibt Bosheit, enfadado den Zustand des Ärgers.
-a1:398	Meer	el mar	GENDER	Allgemein meist el mar; in der Seemannssprache auch la mar.
-a1:417	morgen	mañana	USAGE	Ohne Artikel bedeutet mañana morgen; la mañana ist der Morgen.
-a1:85	besser	mejor	FORM	Unregelmäßiger Komparativ von bueno.
-a1:400	mehr	más	ACCENT	Más bezeichnet mehr, mas ohne Akzent bedeutet aber.
-a1:760	plus	más	ACCENT	Bei der Addition mit Akzent: dos más dos.
-a1:308	kein	ninguno	FORM	Vor männlichem Nomen steht ningún, vor weiblichem ninguna.
-a1:18	Abend	la tarde	USAGE	Für den Abend vor Einbruch der Nacht; später sagt man auch noche.
-a1:287	hören	oír • escuchar	PAIR	Oír bezeichnet das Wahrnehmen, escuchar das absichtliche Zuhören.
-a1:494	Regenschirm	el paraguas	FORM	Paraguas bleibt im Plural unverändert.
-a1:2	Wasser	el agua	GENDER	El agua ist feminin. Im Plural las aguas.
-a1:25	Album	el álbum	FORM	Der Plural lautet álbumes.
-a1:130	dass	que	ACCENT	Die Konjunktion que hat keinen Akzent.
-a1:132	dein	tu	ACCENT	Tu ist das Possessivum und trägt keinen Akzent.
-a1:134	der	el	ACCENT	Der Artikel el hat im Gegensatz zum Pronomen él keinen Akzent.
-a1:149	du	tú	ACCENT	Das Personalpronomen tú trägt einen Akzent.
-a1:162	er	él	ACCENT	Das Personalpronomen él trägt einen Akzent.
-a1:189	Fisch	el pez	FORM	Im Plural wird z zu c.
-a1:198	Frau	la mujer	USAGE	Mujer bezeichnet eine Frau und in mi mujer auch die Ehefrau.
-a1:216	für	para • por	PAIR	Para drückt Zweck oder Empfänger aus, por unter anderem einen Grund oder Tausch.
-a1:267	Hand	la mano	GENDER	Mano ist trotz der Endung -o weiblich.
-a1:297	ja	sí	ACCENT	Die bejahende Antwort sí trägt einen Akzent.
-a1:401	mein	mi	ACCENT	Das Possessivum mi hat im Gegensatz zu mí keinen Akzent.
-a1:410	Mittag	el mediodía	GENDER	Mediodía ist trotz der Endung -a männlich.
-a1:483	Problem	el problema	GENDER	Problema ist trotz der Endung -a männlich.
-a1:484	Programm	el programa	GENDER	Programa ist trotz der Endung -a männlich.
-a1:550	Sie	usted	FORM	Usted wird mit der dritten Person des Verbs verwendet.
-a1:574	Sprache	el idioma	GENDER	Idioma ist trotz der Endung -a männlich.
-a1:586	Tag	el día	GENDER	Día ist trotz der Endung -a männlich.
-a1:592	Tee	el té	ACCENT	Das Getränk té trägt im Gegensatz zum Pronomen te einen Akzent.
-a1:634	vom	del	FORM	Del ist die Zusammenziehung aus de und el.
-a1:640	wann	cuándo	ACCENT	Direkte und indirekte Fragen verwenden cuándo mit Akzent.
-a1:644	was	qué	ACCENT	Direkte und indirekte Fragen verwenden qué mit Akzent.
-a1:652	welcher	cuál	ACCENT	Das Fragewort cuál trägt einen Akzent.
-a1:656	wer	quién	ACCENT	Das Fragewort quién trägt einen Akzent.
-a1:657	werden	convertirse en	FORM	Die neue Rolle oder Eigenschaft folgt nach en.
-a2:24	Adler	el águila	GENDER	Águila ist feminin. Im Plural las águilas.
-a2:46	Anker	el ancla	GENDER	Ancla ist feminin. Im Plural las anclas.
-a2:121	aufhören	dejar de	FORM	Dejar de steht vor dem Infinitiv der unterbrochenen Tätigkeit.
-a1:98	bitten	pedir	PAIR	Pedir heißt um etwas bitten. Preguntar heißt eine Frage stellen.
-a1:319	können	poder • saber	PAIR	Poder für Möglichkeit, saber + Infinitiv für eine erlernte Fähigkeit.
-a1:643	warum	por qué	ACCENT	Getrennt und mit Akzent in der Frage, porque in der Antwort.
-a1:311	wissen	saber	PAIR	Saber bei Wissen und Können, conocer bei Vertrautheit mit Personen oder Orten.
-a1:542	sein	ser • estar	PAIR	Ser für Einordnung oder Identität, estar für Zustand oder Aufenthaltsort.
-a1:457	ob	si	ACCENT	Die Konjunktion si hat im Gegensatz zur bejahenden Antwort sí keinen Akzent.
-a2:1631	noch	aún	ACCENT	Mit Akzent in der Bedeutung todavía.
-a2:1622	ansehen	mirar • ver	PAIR	Mirar betont den gerichteten Blick, ver das Ansehen etwa eines Films.
-a2:716	irgendein	alguno	FORM	Vor einem männlichen Singularnomen steht algún.
-a2:95	Asthma	el asma	GENDER	Asma ist trotz el feminin.
-a2:276	borgen	pedir prestado • prestar	PAIR	Pedir prestado heißt ausleihen als Empfänger, prestar heißt verleihen.
-a2:307	Charakter	el carácter	FORM	Im Plural caracteres wandert die Betonung.
-a2:584	Geschmack	el • el sabor • gusto	PAIR	Sabor für den Geschmack einer Speise, gusto für persönlichen Geschmack.
-a2:641	Hausfrau	el ama de casa	GENDER	Ama de casa ist feminin. Im Plural las amas de casa.
-a2:693	Hunger	el hambre	GENDER	Hambre ist trotz el feminin.
-a2:852	Kunst	el arte	FORM	Im Singular gewöhnlich el arte, im Plural meist las artes.
-a2:859	Landkarte	el mapa	GENDER	Mapa ist trotz der Endung -a männlich.
-a2:1335	sorgen	ocuparse de	FORM	Die Person oder Sache folgt nach de.
-a2:1569	wehtun	doler	FORM	Die schmerzende Stelle ist das Subjekt. Me duele la cabeza.
-a2:1109	Prüfung	el examen	FORM	Examen erhält im Plural exámenes einen Akzent.
-a2:1388	Stirn	la frente	GENDER	La frente ist die Stirn. El frente bezeichnet etwa die militärische Front.
-a2:1490	umsonst	gratis • en vano	PAIR	Gratis heißt kostenlos. En vano bezeichnet einen erfolglosen Versuch.
-a2:1089	Planet	el planeta	GENDER	Planeta ist trotz der Endung -a männlich.
-a2:1260	schwanger	embarazada	FALSE	Embarazada bedeutet schwanger, nicht verlegen oder in Verlegenheit.
-a2:1329	sondern	sino	FORM	Sino berichtigt nach einer Verneinung. Pero drückt einen allgemeinen Gegensatz aus.
-a2:1409	System	el sistema	GENDER	Sistema ist trotz der Endung -a männlich.
-a2:1438	Thema	el tema	GENDER	Tema ist trotz der Endung -a männlich.
-a2:1663	Ehepartner	el/la cónyuge	FORM	Cónyuge wird mit g geschrieben und ist für beide Geschlechter gleich.
-a2:1678	hoffentlich	ojalá	FORM	Auf ojalá folgt für einen Wunsch ein Verb im Subjuntivo.
-b1:7	sich erinnern	acordarse de	FORM	Acordarse verlangt de vor dem Gegenstand der Erinnerung.
-a2:297	Buchladen	la librería	FALSE	Librería ist ein Buchladen. Eine Bibliothek heißt biblioteca.
-b1:517	Buchhandlung	la librería	FALSE	Librería ist ein Buchladen. Eine Bibliothek heißt biblioteca.
-a2:1045	Ordnung	el orden	GENDER	El orden ist die Ordnung. La orden ist der Befehl.
-b1:1570	Kommando	la orden	GENDER	La orden ist der Befehl. El orden ist die Ordnung.
-a2:334	denn	porque	ACCENT	Porque leitet eine Begründung ein. Por qué steht in Fragen.
-a2:877	leihen	prestar • pedir prestado	PAIR	Prestar für Verleihen, pedir prestado für Ausleihen als Empfänger.
-a2:1304	sich verabreden	quedar	FORM	Quedar con bezeichnet eine verabredete Begegnung.
-a2:1707	Radio	la radio	GENDER	In Spanien heißt auch das Empfangsgerät gewöhnlich la radio.
-b1:335	beliebig	cualquiera	FORM	Vor einem Singularnomen steht cualquier.
-b1:594	Diplom	el diploma	GENDER	Diploma ist trotz der Endung -a männlich.
-b1:605	Drama	el drama	GENDER	Drama ist trotz der Endung -a männlich.
-b1:613	Drogerie	la droguería	FALSE	Droguería verkauft Haushalts- und Pflegeartikel. Eine Apotheke ist eine farmacia.
-b1:670	einfallen	ocurrirse	FORM	Der Einfall ist Subjekt, etwa se me ocurre una idea.
-b1:778	erfolgreich	exitoso	FALSE	Éxito bedeutet Erfolg. Ein Ausgang heißt salida.
-b1:922	Flügel	el ala	GENDER	Ala ist feminin. Im Plural las alas.
-a2:1597	ziehen	tirar de	FORM	Für das Ziehen an etwas steht tirar de.
-a2:419	Erfolg	el éxito	FALSE	Éxito bedeutet Erfolg. Ein Ausgang heißt salida.
-b1:1569	Komma	la coma	GENDER	La coma ist das Satzzeichen. El coma ist der medizinische Zustand.
-b2:2457	Koma	el coma	GENDER	El coma ist der medizinische Zustand. La coma ist das Satzzeichen.
-b1:1090	Gespenst	el fantasma	GENDER	Fantasma ist hier trotz der Endung -a männlich.
-b1:1112	Gift	el veneno	FALSE	Das deutsche Gift heißt veneno. Ein Geschenk heißt regalo.
-b1:1199	Harfe	el arpa	GENDER	Arpa ist feminin. Im Plural las arpas.
-b1:1242	Henkel	el asa	GENDER	Asa ist feminin. Im Plural las asas.
-b1:1312	Hörsaal	el aula	GENDER	Aula ist feminin. Im Plural las aulas.
-b1:1532	Klima	el clima	GENDER	Clima ist trotz der Endung -a männlich.
-b1:1567	Komet	el cometa	GENDER	El cometa ist der Himmelskörper. La cometa ist der Flugdrachen.
-b1:231	Axt	el hacha	GENDER	Hacha ist feminin. Im Plural las hachas.
-b1:314	Beil	el hacha	GENDER	Hacha ist feminin. Im Plural las hachas.
-b1:2033	Opfer	la víctima	GENDER	Víctima bleibt auch bei einem männlichen Opfer feminin.
-b1:2058	Papst	el papa	GENDER	El papa ist der Papst. La papa bezeichnet in manchen Regionen die Kartoffel.
-b2:1360	namens	de nombre • en nombre de	PAIR	Unterscheidet Namensangabe und Handeln im Auftrag.
-b2:1863	Ursprung	el origen	FORM	Der Wortakzent verschiebt sich im Plural.
-b1:587	Diebstahl	el hurto	USAGE	Das spanische Rechtswort unterscheidet den Diebstahl vom robo.
-b1:2574	Seele	el alma	GENDER	Im Singular el alma, aber feminines Genus.
-b1:2659	sowohl	tanto... como	FORM	Die beiden Glieder stehen in der Konstruktion tanto A como B.
-b1:2826	Symptom	el síntoma	GENDER	Substantiv auf -a mit maskulinem Genus.
-b1:2877	Telegramm	el telegrama	GENDER	Substantiv auf -a mit maskulinem Genus.
-b1:2947	überhaupt	en general • en absoluto	PAIR	En absoluto drückt Verneinung aus.
-b1:3074	Verlag	la editorial	GENDER	Weiblich als Verlag, männlich als Leitartikel.
-b1:3178	Waffe	el arma	GENDER	Im Singular el arma, aber feminines Genus.
-b2:1646	Sinnbild	el emblema	GENDER	Substantiv auf -a mit maskulinem Genus.
-b1:3770	Zeugin	la testigo	GENDER	Für eine Frau ist la testigo üblich.
-b1:3084	verlegen	trasladar • aplazar	PAIR	Trasladar bezieht sich auf den Ort, aplazar schiebt einen Termin auf.
-c2:54	Personenkraftwagen	el turismo	USAGE	Bezeichnet hier einen Pkw, nicht die Reisebranche.
-c1:111	Morgendämmerung	el alba	GENDER	Alba ist feminin. Im Singular steht el vor dem betonten Anfangs-a.
-b1:3333	ohne ... zu	sin	FORM	Die Konstruktion sin + Infinitiv drückt ohne zu aus.
-b1:3636	siezen	tratar de usted	USAGE	Das Verb zum Pronomen usted steht in der dritten Person.
-b1:3699	umso	tanto más	FORM	Die typische Vergleichskonstruktion ist cuanto más..., tanto más...
-b2:44	abgesehen	aparte de • a excepción de	PAIR	Aparte de kann auch einen Zusatz einleiten, a excepción de nur eine Ausnahme.
-b2:89	Areal	el área	GENDER	Im Singular el área, aber feminines Genus.
-b2:329	Cholera	el cólera	GENDER	Die Krankheit ist maskulin.
-b2:332	Chromosom	el cromosoma	GENDER	
-b2:427	Dosis	la dosis	FORM	
-b2:1237	Leitartikel	el editorial	GENDER	Als Leitartikel maskulin. Der Verlag heißt la editorial.
-b2:1401	Ökosystem	el ecosistema	GENDER	
-b2:1665	Sperma	el esperma	GENDER	
-b2:1745	Trauma	el trauma	GENDER	
-b2:2162	Papa	el papá	ACCENT	
-b2:2606	Prophet	el profeta	GENDER	
-b2:2628	Fee	el hada	GENDER	
-b2:2851	Motto	el lema	GENDER	
-c1:414	Lebensgefährte	la pareja de hecho	USAGE	Pareja ist auch für einen männlichen Lebensgefährten feminin.
-c1:517	verklagen	demandar	FALSE	Im juristischen Sinn jemanden verklagen.
+id	level	de	es	source	card	note
+a1:101	A1	bleiben	quedarse	DE		
+a1:102	A1	Bleistift	el lápiz	ES	FORM	Im Plural wird z zu c.
+a1:109	A1	Brief	la carta	ES	FALSE	Carta bedeutet hier Brief; die deutsche Karte ist meist tarjeta oder mapa.
+a1:111	A1	bringen	traer	DE		
+a1:12	A1	an	junto a	DE		
+a1:126	A1	da	ahí	DE		
+a1:129	A1	das	lo	DE		
+a1:130	A1	dass	que	DE+ES	ACCENT	Die Konjunktion que hat keinen Akzent.
+a1:132	A1	dein	tu	ES	ACCENT	Tu ist das Possessivum und trägt keinen Akzent.
+a1:134	A1	der	el	DE+ES	ACCENT	Der Artikel el hat im Gegensatz zum Pronomen él keinen Akzent.
+a1:137	A1	die	la	DE		
+a1:139	A1	dieser	este	DE		
+a1:149	A1	du	tú	ES	ACCENT	Das Personalpronomen tú trägt einen Akzent.
+a1:154	A1	ein	un	DE		
+a1:157	A1	Eis	el • el hielo • helado	DE		
+a1:162	A1	er	él	ES	ACCENT	Das Personalpronomen él trägt einen Akzent.
+a1:165	A1	erst	solo • primero	DE		
+a1:167	A1	es	ello	DE		
+a1:169	A1	etwas	algo	DE		
+a1:17	A1	ab	a partir de	DE		
+a1:170	A1	euch	os • vosotros	DE		
+a1:172	A1	fahren	ir en un vehículo	DE		
+a1:18	A1	Abend	la tarde	ES	USAGE	Für den Abend vor Einbruch der Nacht; später sagt man auch noche.
+a1:183	A1	fertig	listo	ES	USAGE	Listo heißt hier fertig; estar listo und ser listo unterscheiden sich.
+a1:187	A1	finden	encontrar • considerar	DE		
+a1:189	A1	Fisch	el pez	ES	FORM	Im Plural wird z zu c.
+a1:195	A1	Foto	la foto	ES	GENDER	Die Kurzform von fotografía ist trotz der Endung -o weiblich.
+a1:198	A1	Frau	la mujer	DE+ES	USAGE	Mujer bezeichnet eine Frau und in mi mujer auch die Ehefrau.
+a1:2	A1	Wasser	el agua	ES	GENDER	El agua ist feminin. Im Plural las aguas.
+a1:21	A1	aber	pero	DE		
+a1:216	A1	für	para • por	DE+ES	PAIR	Para drückt Zweck oder Empfänger aus, por unter anderem einen Grund oder Tausch.
+a1:218	A1	Fußball	el fútbol	DE		
+a1:219	A1	ganz	entero	DE		
+a1:223	A1	geben	dar	DE		
+a1:225	A1	gefallen	gustar	DE+ES	FORM	Was gefällt, ist das Subjekt; die Person steht im Dativ, etwa me gusta el libro.
+a1:233	A1	Geschichte	la historia	DE		
+a1:234	A1	Geschwister	los hermanos	DE		
+a1:243	A1	gleich	enseguida	DE		
+a1:25	A1	Album	el álbum	ES	FORM	Der Plural lautet álbumes.
+a1:250	A1	groß	grande	DE		
+a1:251	A1	Großeltern	los abuelos	DE		
+a1:259	A1	gut	bueno	DE		
+a1:26	A1	also	por lo tanto	DE		
+a1:261	A1	haben	tener	DE		
+a1:265	A1	halten	sostener	DE		
+a1:267	A1	Hand	la mano	DE+ES	GENDER	Mano ist trotz der Endung -o weiblich.
+a1:272	A1	Hauptstadt	la capital	ES	GENDER	La capital ist die Hauptstadt, el capital das Vermögen.
+a1:276	A1	heißen	llamarse • significar	DE		
+a1:285	A1	hoch	alto	DE		
+a1:287	A1	hören	oír • escuchar	DE+ES	PAIR	Oír bezeichnet das Wahrnehmen, escuchar das absichtliche Zuhören.
+a1:288	A1	hübsch	bonito	DE		
+a1:292	A1	ihr	vosotros	DE		
+a1:293	A1	im	en	DE		
+a1:295	A1	in	en • a	DE		
+a1:296	A1	ins	a • dentro de	DE		
+a1:297	A1	ja	sí	ES	ACCENT	Die bejahende Antwort sí trägt einen Akzent.
+a1:304	A1	jung	joven	DE		
+a1:308	A1	kein	ninguno	DE+ES	FORM	Vor männlichem Nomen steht ningún, vor weiblichem ninguna.
+a1:310	A1	kennen	conocer	DE+ES	PAIR	Conocer bei Vertrautheit mit Personen oder Orten; saber bei Wissen.
+a1:311	A1	wissen	saber	DE+ES	PAIR	Saber bei Wissen und Können, conocer bei Vertrautheit mit Personen oder Orten.
+a1:319	A1	können	poder • saber	DE+ES	PAIR	Poder für Möglichkeit, saber + Infinitiv für eine erlernte Fähigkeit.
+a1:320	A1	kosten	costar	DE		
+a1:349	A1	Laden	la tienda	DE		
+a1:351	A1	Land	el • la país • tierra	DE		
+a1:352	A1	lang	largo	DE		
+a1:356	A1	lassen	dejar • permitir	DE+ES	FORM	Dejar + Infinitiv drückt Erlaubnis aus; dejar allein kann zurücklassen bedeuten.
+a1:357	A1	laufen	correr • funcionar	DE		
+a1:358	A1	laut	ruidoso	DE		
+a1:359	A1	Laut	el sonido	DE		
+a1:363	A1	legen	poner	DE		
+a1:368	A1	leise	silencioso	DE		
+a1:377	A1	liegen	estar situado • estar tumbado	DE		
+a1:382	A1	Liter	el litro	DE		
+a1:386	A1	machen	hacer	DE		
+a1:390	A1	Mal	la vez	DE		
+a1:394	A1	Mann	el • el hombre • marido	DE		
+a1:398	A1	Meer	el mar	ES	GENDER	Allgemein meist el mar; in der Seemannssprache auch la mar.
+a1:400	A1	mehr	más	ES	ACCENT	Más bezeichnet mehr, mas ohne Akzent bedeutet aber.
+a1:401	A1	mein	mi	ES	ACCENT	Das Possessivum mi hat im Gegensatz zu mí keinen Akzent.
+a1:408	A1	mit	con	DE		
+a1:410	A1	Mittag	el mediodía	ES	GENDER	Mediodía ist trotz der Endung -a männlich.
+a1:411	A1	Mittagessen	el almuerzo	ES	USAGE	Als Mittagsmahlzeit; in Teilen Spaniens auch ein Imbiss am Vormittag.
+a1:413	A1	mögen	querer	DE		
+a1:416	A1	Montag	el lunes	ES	FORM	Kleingeschrieben; im Plural bleibt lunes unverändert.
+a1:417	A1	morgen	mañana	DE+ES	USAGE	Ohne Artikel bedeutet mañana morgen; la mañana ist der Morgen.
+a1:423	A1	müssen	tener que	DE		
+a1:426	A1	nach	a • después de	DE		
+a1:433	A1	natürlich	por supuesto	DE		
+a1:435	A1	nehmen	coger	DE		
+a1:439	A1	neu	nuevo	DE		
+a1:451	A1	noch	todavía	DE		
+a1:456	A1	nur	solo	DE		
+a1:457	A1	ob	si	DE+ES	ACCENT	Die Konjunktion si hat im Gegensatz zur bejahenden Antwort sí keinen Akzent.
+a1:459	A1	oder	o	DE		
+a1:471	A1	passen	servir • quedar bien	DE		
+a1:48	A1	auch	también	DE		
+a1:482	A1	probieren	probar	DE		
+a1:483	A1	Problem	el problema	ES	GENDER	Problema ist trotz der Endung -a männlich.
+a1:484	A1	Programm	el programa	ES	GENDER	Programa ist trotz der Endung -a männlich.
+a1:485	A1	Pullover	el jersey	ES	FORM	Der Plural lautet jerséis.
+a1:49	A1	auf	sobre	DE		
+a1:494	A1	Regenschirm	el paraguas	ES	FORM	Paraguas bleibt im Plural unverändert.
+a1:496	A1	Reis	el arroz	DE		
+a1:505	A1	sagen	decir	DE		
+a1:521	A1	schon	ya	DE		
+a1:531	A1	schwimmen	nadar	DE		
+a1:539	A1	sehen	ver	DE		
+a1:542	A1	sein	ser • estar	DE+ES	PAIR	Ser für Einordnung oder Identität, estar für Zustand oder Aufenthaltsort.
+a1:544	A1	Seite	la • el página • lado	DE		
+a1:547	A1	sich	se	DE		
+a1:548	A1	sicher	seguro	DE		
+a1:549	A1	sie	ella • ellos	DE		
+a1:550	A1	Sie	usted	DE+ES	FORM	Usted wird mit der dritten Person des Verbs verwendet.
+a1:558	A1	sitzen	estar sentado	DE		
+a1:564	A1	sollen	deber	DE		
+a1:57	A1	aus	de	DE		
+a1:574	A1	Sprache	el idioma	ES	GENDER	Idioma ist trotz der Endung -a männlich.
+a1:576	A1	stehen	estar de pie	DE		
+a1:586	A1	Tag	el día	ES	GENDER	Día ist trotz der Endung -a männlich.
+a1:592	A1	Tee	el té	ES	ACCENT	Das Getränk té trägt im Gegensatz zum Pronomen te einen Akzent.
+a1:6	A1	klein	pequeño	DE		
+a1:60	A1	aufs	a • sobre	DE		
+a1:611	A1	um	alrededor de • a	DE		
+a1:615	A1	unter	bajo	DE		
+a1:621	A1	verstehen	entender	DE		
+a1:634	A1	vom	del	DE+ES	FORM	Del ist die Zusammenziehung aus de und el.
+a1:636	A1	vor	antes de • delante de	DE		
+a1:640	A1	wann	cuándo	ES	ACCENT	Direkte und indirekte Fragen verwenden cuándo mit Akzent.
+a1:642	A1	warten	esperar	ES	PAIR	Esperar kann warten und hoffen heißen; der Kontext entscheidet.
+a1:643	A1	warum	por qué	ES	ACCENT	Getrennt und mit Akzent in der Frage, porque in der Antwort.
+a1:644	A1	was	qué	DE+ES	ACCENT	Direkte und indirekte Fragen verwenden qué mit Akzent.
+a1:652	A1	welcher	cuál	ES	ACCENT	Das Fragewort cuál trägt einen Akzent.
+a1:655	A1	wenn	si • cuando	DE		
+a1:656	A1	wer	quién	DE+ES	ACCENT	Das Fragewort quién trägt einen Akzent.
+a1:657	A1	werden	convertirse en	DE+ES	FORM	Die neue Rolle oder Eigenschaft folgt nach en.
+a1:658	A1	Wetter	el tiempo	DE		
+a1:660	A1	wie	cómo • cuánto	DE		
+a1:668	A1	zu	a • en	DE		
+a1:671	A1	Zug	el tren	DE		
+a1:672	A1	zum	a	DE		
+a1:68	A1	baden	bañarse	DE		
+a1:687	A1	fernsehen	ver la televisión	DE		
+a1:688	A1	Fernsehen	la televisión	DE		
+a1:689	A1	Appetit	el apetito	DE		
+a1:690	A1	essen	comer	DE		
+a1:691	A1	Essen	el • la alimento • comida	DE		
+a1:692	A1	Gemüse	la verdura	DE		
+a1:693	A1	Obst	la fruta	DE		
+a1:694	A1	Ferien	las vacaciones	DE		
+a1:697	A1	Staat	el Estado	ES	USAGE	Als politisches Gemeinwesen mit Großbuchstaben.
+a1:698	A1	Uhr	el reloj	DE		
+a1:700	A1	einmal	una vez	DE		
+a1:701	A1	noch mal	una vez más	DE		
+a1:711	A1	Ausland	el extranjero	ES	USAGE	Das Ausland als Ort meist in der Wendung en el extranjero.
+a1:760	A1	plus	más	ES	ACCENT	Bei der Addition mit Akzent: dos más dos.
+a1:78	A1	bei	en casa de • cerca de	DE		
+a1:85	A1	besser	mejor	ES	FORM	Unregelmäßiger Komparativ von bueno.
+a1:87	A1	Besuch	la visita	DE		
+a1:89	A1	besuchen	visitar	DE		
+a1:91	A1	bis	hasta	DE		
+a1:93	A1	bitte	por favor	DE		
+a1:94	A1	Bitte	la petición	DE		
+a1:97	A1	Bild	la imagen	ES	FORM	Das Wort erhält im Plural einen Akzent.
+a1:98	A1	bitten	pedir	ES	PAIR	Pedir heißt um etwas bitten. Preguntar heißt eine Frage stellen.
+a2:0	A2	ab und zu	de vez en cuando	DE		
+a2:1018	A2	Note	la nota	DE		
+a2:1025	A2	Nummernschild	la matrícula	DE		
+a2:1028	A2	nutzen	aprovechar	DE		
+a2:1045	A2	Ordnung	el orden	ES	GENDER	El orden ist die Ordnung. La orden ist der Befehl.
+a2:1061	A2	passieren	pasar	DE		
+a2:1063	A2	Patient	el/la paciente	DE		
+a2:1067	A2	Personal	el personal	DE		
+a2:1077	A2	Pflaster	la • el tirita • adoquinado	DE		
+a2:1089	A2	Planet	el planeta	ES	GENDER	Planeta ist trotz der Endung -a männlich.
+a2:11	A2	absagen	cancelar	DE		
+a2:1109	A2	Prüfung	el examen	ES	FORM	Examen erhält im Plural exámenes einen Akzent.
+a2:1118	A2	Rad	la rueda	DE		
+a2:1122	A2	Rasen	el césped	DE		
+a2:1124	A2	raten	aconsejar • adivinar	DE		
+a2:1130	A2	rechnen	hacer cuentas	DE		
+a2:1142	A2	reichen	bastar • pasar	DE		
+a2:1163	A2	riechen	oler	DE		
+a2:1170	A2	Rolle	el • el papel • rollo	DE		
+a2:118	A2	aufheben	levantar • anular	DE		
+a2:1192	A2	Satz	la oración	DE		
+a2:1202	A2	schalten	cambiar de marcha	DE		
+a2:1204	A2	scharf	afilado • picante	DE		
+a2:121	A2	aufhören	dejar de	ES	FORM	Dejar de steht vor dem Infinitiv der unterbrochenen Tätigkeit.
+a2:1214	A2	scheinen	brillar • parecer	DE		
+a2:1227	A2	Schlange	la • la serpiente • cola	DE		
+a2:1228	A2	schließen	clausurar	DE		
+a2:1234	A2	Schloss	el • la castillo • cerradura	DE		
+a2:1254	A2	Schuld	la culpa	DE		
+a2:1260	A2	schwanger	embarazada	ES	FALSE	Embarazada bedeutet schwanger, nicht verlegen oder in Verlegenheit.
+a2:1264	A2	schwer	pesado • difícil	DE		
+a2:127	A2	Auflage	la tirada	DE		
+a2:1289	A2	sich befinden	hallarse	DE		
+a2:13	A2	abschließen	cerrar con llave • concluir	DE		
+a2:1303	A2	sich unterhalten	conversar	DE		
+a2:1304	A2	sich verabreden	quedar	ES	FORM	Quedar con bezeichnet eine verabredete Begegnung.
+a2:1319	A2	setzen	sentar	DE		
+a2:132	A2	Aufnahme	la • la admisión • grabación	DE		
+a2:1323	A2	sobald	en cuanto	DE		
+a2:1329	A2	sondern	sino	ES	FORM	Sino berichtigt nach einer Verneinung. Pero drückt einen allgemeinen Gegensatz aus.
+a2:133	A2	aufnehmen	admitir	DE		
+a2:1334	A2	sonst	de lo contrario	DE		
+a2:1335	A2	sorgen	ocuparse de	ES	FORM	Die Person oder Sache folgt nach de.
+a2:1372	A2	stellen	colocar en posición vertical	DE		
+a2:1376	A2	steigen	subir	DE		
+a2:138	A2	aufrichtig	sincero • franco	DE		
+a2:1386	A2	stimmen	cuadrar • ser correcto	DE		
+a2:1388	A2	Stirn	la frente	ES	GENDER	La frente ist die Stirn. El frente bezeichnet etwa die militärische Front.
+a2:139	A2	aufrufen	llamar • instar	DE		
+a2:1390	A2	Stoff	la • la tela • sustancia	DE		
+a2:1409	A2	System	el sistema	ES	GENDER	Sistema ist trotz der Endung -a männlich.
+a2:1414	A2	Tafel	la • la pizarra • placa	DE		
+a2:1429	A2	Teil	la • la parte • pieza	DE		
+a2:1436	A2	Termin	la • el cita • plazo	DE		
+a2:1438	A2	Thema	el tema	ES	GENDER	Tema ist trotz der Endung -a männlich.
+a2:1440	A2	Ticket	el • la billete • entrada	ES	PAIR	Billete für die Fahrt, entrada für den Zutritt.
+a2:1441	A2	tief	profundo • bajo	DE		
+a2:1447	A2	toll	estupendo	DE		
+a2:1456	A2	tragen	llevar	DE		
+a2:146	A2	auftragen	encargar • aplicar	DE		
+a2:1467	A2	treffen	encontrarse con	DE		
+a2:147	A2	auftreten	aparecer	DE		
+a2:1486	A2	übrig	restante	DE		
+a2:1487	A2	Übung	el • la ejercicio • práctica	DE		
+a2:149	A2	aufwenden	gastar	DE		
+a2:1490	A2	umsonst	gratis • en vano	DE+ES	PAIR	Gratis heißt kostenlos. En vano bezeichnet einen erfolglosen Versuch.
+a2:150	A2	aufzeichnen	grabar	DE		
+a2:1509	A2	verbinden	conectar • vendar	DE		
+a2:1518	A2	verlangen	pedir • exigir	DE		
+a2:1527	A2	Viertel	la cuarta parte	DE		
+a2:1539	A2	vorn[e]	delante	DE		
+a2:1542	A2	vorstellen	presentar	DE		
+a2:1548	A2	Wagen	el • el coche • vagón	DE+ES	PAIR	Coche für das Auto; vagón für den Eisenbahnwagen.
+a2:1549	A2	wählen	elegir	DE		
+a2:1553	A2	wahrscheinlich	probablemente	DE		
+a2:1569	A2	wehtun	doler	ES	FORM	Die schmerzende Stelle ist das Subjekt. Me duele la cabeza.
+a2:1575	A2	weit	lejano • amplio	DE		
+a2:1581	A2	Wert	el valor	DE		
+a2:1587	A2	wiegen	pesar	DE		
+a2:159	A2	aussteigen	bajarse • retirarse	DE		
+a2:1597	A2	ziehen	tirar de	DE+ES	FORM	Für das Ziehen an etwas steht tirar de.
+a2:16	A2	abstellen	colocar • apagar	DE		
+a2:1612	A2	zunehmen	ganar peso	DE		
+a2:1616	A2	zurzeit	actualmente	DE		
+a2:1619	A2	Zwilling	el gemelo	DE		
+a2:1622	A2	ansehen	mirar • ver	DE+ES	PAIR	Mirar betont den gerichteten Blick, ver das Ansehen etwa eines Films.
+a2:1631	A2	noch	aún	DE+ES	ACCENT	Mit Akzent in der Bedeutung todavía.
+a2:1632	A2	erst	apenas • no antes de	DE		
+a2:1634	A2	über	sobre • por encima de	DE		
+a2:1635	A2	drin / drinnen	dentro	DE		
+a2:1636	A2	gleich	igual	DE		
+a2:1637	A2	auch	asimismo	DE		
+a2:165	A2	auswählen	seleccionar	DE		
+a2:1663	A2	Ehepartner	el/la cónyuge	ES	FORM	Cónyuge wird mit g geschrieben und ist für beide Geschlechter gleich.
+a2:1678	A2	hoffentlich	ojalá	ES	FORM	Auf ojalá folgt für einen Wunsch ein Verb im Subjuntivo.
+a2:169	A2	ausziehen	quitarse • mudarse	DE		
+a2:1693	A2	montags	los lunes	ES	USAGE	Der Plural mit Artikel bezeichnet eine regelmäßige Wiederholung.
+a2:1707	A2	Radio	la radio	ES	GENDER	In Spanien heißt auch das Empfangsgerät gewöhnlich la radio.
+a2:187	A2	Bahn	el • la ferrocarril • pista	DE		
+a2:193	A2	Band	la • el cinta • cordón	DE		
+a2:194	A2	Bank	el banco	DE		
+a2:206	A2	bauen	construir • fabricar	DE		
+a2:207	A2	Bauer	el campesino	DE		
+a2:211	A2	Becher	el • la vaso • taza	DE		
+a2:213	A2	bedienen	atender	DE		
+a2:214	A2	Bedienung	la atención	DE		
+a2:221	A2	behalten	conservar • recordar	DE		
+a2:222	A2	beinahe	por poco	DE		
+a2:224	A2	bekannt	conocido	DE		
+a2:24	A2	Adler	el águila	ES	GENDER	Águila ist feminin. Im Plural las águilas.
+a2:242	A2	bestellen	encargar	DE		
+a2:244	A2	bestimmt	sin duda	DE		
+a2:255	A2	Birne	la • la pera • bombilla	DE		
+a2:257	A2	Bitte	el ruego	DE		
+a2:258	A2	bitter	amargo	DE		
+a2:272	A2	Boden	el • la suelo • tierra	DE		
+a2:276	A2	borgen	pedir prestado • prestar	DE+ES	PAIR	Pedir prestado heißt ausleihen als Empfänger, prestar heißt verleihen.
+a2:277	A2	böse	malvado • enfadado	DE+ES	PAIR	Malvado beschreibt Bosheit, enfadado den Zustand des Ärgers.
+a2:285	A2	brav	obediente	DE		
+a2:289	A2	brennen	arder	DE		
+a2:297	A2	Buchladen	la librería	ES	FALSE	Librería ist ein Buchladen. Eine Bibliothek heißt biblioteca.
+a2:307	A2	Charakter	el carácter	ES	FORM	Im Plural caracteres wandert die Betonung.
+a2:315	A2	dabei	presente	DE		
+a2:318	A2	dafür	para eso • en cambio	DE		
+a2:321	A2	damit	con eso	DE		
+a2:323	A2	Dank	la gratitud	DE		
+a2:324	A2	darauf	encima • después	DE		
+a2:325	A2	darüber	sobre eso	DE		
+a2:326	A2	darum	por eso	DE		
+a2:328	A2	davon	de eso	DE		
+a2:330	A2	dazu	para eso	DE		
+a2:331	A2	Decke	la manta	DE		
+a2:334	A2	denn	porque	DE+ES	ACCENT	Porque leitet eine Begründung ein. Por qué steht in Fragen.
+a2:337	A2	Jugendliche	el/la joven	ES	FORM	Im Plural bekommt jóvenes einen Akzent.
+a2:341	A2	dick	grueso	DE		
+a2:346	A2	doch	sin embargo	DE		
+a2:347	A2	Doktor	el doctor	DE		
+a2:35	A2	ändern	modificar • cambiar	DE		
+a2:353	A2	drehen	girar	DE		
+a2:360	A2	drücken	presionar	DE		
+a2:364	A2	dünn	fino	DE		
+a2:365	A2	durch	a través de	DE		
+a2:369	A2	eben	hace un momento	DE		
+a2:377	A2	ehrlich	honesto • sincero	DE		
+a2:378	A2	eigentlich	en realidad	DE		
+a2:387	A2	einladen	invitar	DE		
+a2:391	A2	einschalten	encender	DE		
+a2:393	A2	einschlafen	dormirse • entumecerse	DE		
+a2:41	A2	angewandt	aplicado • práctico	DE		
+a2:410	A2	eng	estrecho • apretado	DE		
+a2:418	A2	erfahren	enterarse • experimentar	DE		
+a2:419	A2	Erfolg	el éxito	ES	FALSE	Éxito bedeutet Erfolg. Ein Ausgang heißt salida.
+a2:42	A2	angreifen	atacar	DE		
+a2:420	A2	erinnern	recordar	DE		
+a2:439	A2	etwa	alrededor de	DE		
+a2:44	A2	Anhänger	el • el remolque • partidario	DE		
+a2:444	A2	Fach	el • la compartimento • asignatura	DE		
+a2:45	A2	anheizen	encender el fuego	DE		
+a2:455	A2	Fall	el caso	DE		
+a2:46	A2	Anker	el ancla	ES	GENDER	Ancla ist feminin. Im Plural las anclas.
+a2:467	A2	fehlen	faltar	DE		
+a2:481	A2	fest	duro	DE		
+a2:484	A2	Feuer	el • el fuego • incendio	DE		
+a2:5	A2	abgeben	entregar • devolver	DE		
+a2:508	A2	folgen	seguir	DE		
+a2:539	A2	führen	guiar	DE		
+a2:55	A2	anlegen	aplicar	DE		
+a2:551	A2	Gang	el • el pasillo • plato	DE		
+a2:553	A2	gar	en absoluto	DE		
+a2:557	A2	Gas	el gas	DE		
+a2:57	A2	anmelden	inscribir • registrar	DE		
+a2:570	A2	gegenüber	frente a • en comparación con	DE		
+a2:572	A2	gehören	pertenecer	DE		
+a2:576	A2	genau	exacto	DE		
+a2:579	A2	gerade	recto	DE		
+a2:584	A2	Geschmack	el • el sabor • gusto	ES	PAIR	Sabor für den Geschmack einer Speise, gusto für persönlichen Geschmack.
+a2:591	A2	gewinnen	triunfar	DE		
+a2:594	A2	gießen	regar • verter	DE		
+a2:599	A2	Gott	el dios	DE		
+a2:606	A2	Grund	el motivo	DE		
+a2:63	A2	anstecken	prender • contagiar	DE		
+a2:631	A2	hängen	colgar	DE		
+a2:641	A2	Hausfrau	el ama de casa	ES	GENDER	Ama de casa ist feminin. Im Plural las amas de casa.
+a2:65	A2	anstellen	encender • contratar	DE		
+a2:67	A2	anstrengend	agotador • estresante	DE		
+a2:676	A2	hoffen	esperar	ES	FORM	Esperar que mit Subjuntivo drückt Hoffnung aus.
+a2:681	A2	Holz	la madera	DE		
+a2:693	A2	Hunger	el hambre	ES	GENDER	Hambre ist trotz el feminin.
+a2:716	A2	irgendein	alguno	ES	FORM	Vor einem männlichen Singularnomen steht algún.
+a2:725	A2	je	alguna vez	DE		
+a2:754	A2	Kamm	el peine	DE		
+a2:782	A2	kaum	apenas	DE		
+a2:785	A2	Keller	el sótano	DE		
+a2:790	A2	Kerl	el hombre	DE		
+a2:791	A2	Kerze	la vela	DE		
+a2:793	A2	Keyboard	el • el sintetizador • teclado	DE		
+a2:794	A2	Kinderarzt	el/la pediatra	DE		
+a2:795	A2	Kinderfunk	el programa infantil de radio	DE		
+a2:797	A2	Kinderwagen	el cochecito de bebé	DE		
+a2:798	A2	Kindheit	la infancia	DE		
+a2:799	A2	Kino	el cine	DE		
+a2:8	A2	holen	traer • ir a buscar	DE		
+a2:800	A2	Kiosk	el quiosco	DE		
+a2:801	A2	Kirsche	la cereza	DE		
+a2:802	A2	Kissen	la • el almohada • cojín	DE		
+a2:803	A2	Kissenbezug	la funda de almohada	DE		
+a2:807	A2	kleben	pegar	DE		
+a2:835	A2	Körper	el cuerpo	DE		
+a2:839	A2	Kraft	la fuerza	DE		
+a2:852	A2	Kunst	el arte	ES	FORM	Im Singular gewöhnlich el arte, im Plural meist las artes.
+a2:854	A2	kurz	corto	DE		
+a2:859	A2	Landkarte	el mapa	ES	GENDER	Mapa ist trotz der Endung -a männlich.
+a2:876	A2	leiden	sufrir	DE		
+a2:877	A2	leihen	prestar • pedir prestado	DE+ES	PAIR	Prestar für Verleihen, pedir prestado für Ausleihen als Empfänger.
+a2:879	A2	Leiter	el jefe	DE		
+a2:88	A2	Art	la modalidad	DE		
+a2:880	A2	Leitung	la jefatura	DE		
+a2:888	A2	liegen	estar tumbado • estar situado	DE		
+a2:889	A2	legen	colocar en posición horizontal	DE		
+a2:898	A2	los	suelto	DE		
+a2:9	A2	bringen	traer • entregar	DE		
+a2:90	A2	Artikel	el artículo	DE		
+a2:927	A2	meinen	opinar	DE		
+a2:93	A2	Aschenputtel	la Cenicienta	DE		
+a2:935	A2	merken	notar • memorizar	DE		
+a2:95	A2	Asthma	el asma	ES	GENDER	Asma ist trotz el feminin.
+a2:974	A2	na gut	está bien	DE		
+a2:988	A2	Nagel	la • el uña • clavo	DE		
+b1:1027	B1	Gehalt	el sueldo	DE		
+b1:1028	B1	Gehalt	el contenido	DE		
+b1:1049	B1	gelten	estar vigente	DE		
+b1:1051	B1	gemein	mezquino	DE		
+b1:1067	B1	Gerät	el dispositivo	DE		
+b1:1086	B1	Geschlecht	el sexo	DE		
+b1:1088	B1	Gesellschaft	la sociedad	DE		
+b1:1090	B1	Gespenst	el fantasma	ES	GENDER	Fantasma ist hier trotz der Endung -a männlich.
+b1:1105	B1	Gewinn	la ganancia	DE		
+b1:1106	B1	gewiss	cierto	DE		
+b1:1110	B1	sich gewöhnen	acostumbrarse a	DE		
+b1:1112	B1	Gift	el veneno	ES	FALSE	Das deutsche Gift heißt veneno. Ein Geschenk heißt regalo.
+b1:1115	B1	Gitter	la • la rejilla • reja	DE		
+b1:1140	B1	greifen	agarrar	DE		
+b1:1144	B1	Griff	el • la mango • asa	DE		
+b1:1165	B1	Gut	el bien	DE		
+b1:119	B1	Anlage	la instalación	DE		
+b1:1193	B1	handeln	actuar	DE		
+b1:1194	B1	Handgriff	la maniobra	DE		
+b1:1199	B1	Harfe	el arpa	ES	GENDER	Arpa ist feminin. Im Plural las arpas.
+b1:1208	B1	Haufen	el montón	DE		
+b1:1242	B1	Henkel	el asa	ES	GENDER	Asa ist feminin. Im Plural las asas.
+b1:1247	B1	herausgeben	editar	DE		
+b1:1276	B1	Hinweis	la indicación	DE		
+b1:1305	B1	Homosexuelle	el/la homosexual	DE		
+b1:1309	B1	horchen	prestar oído	DE		
+b1:1312	B1	Hörsaal	el aula	ES	GENDER	Aula ist feminin. Im Plural las aulas.
+b1:1314	B1	Hort	el centro extraescolar	DE		
+b1:1329	B1	Hupe	el claxon	DE		
+b1:1333	B1	hüten	guardar	DE		
+b1:1371	B1	innerhalb	dentro de	DE		
+b1:139	B1	Anschlag	el atentado	DE		
+b1:1397	B1	sich irren	equivocarse	DE		
+b1:140	B1	Anschluss	la conexión	DE		
+b1:1406	B1	jagen	cazar	DE		
+b1:1414	B1	Jahrgang	el año de publicación	DE		
+b1:143	B1	Ansehen	la reputación	DE		
+b1:1433	B1	Jünger	el • el discípulo • seguidor	DE		
+b1:1444	B1	Kader	la • el plantilla • núcleo	DE		
+b1:1468	B1	Kapital	el capital	ES	GENDER	El capital ist das Vermögen, la capital die Hauptstadt.
+b1:1497	B1	Kern	el núcleo	DE		
+b1:1503	B1	Kiefer	la mandíbula	DE		
+b1:1508	B1	kippen	volcar	DE		
+b1:1532	B1	Klima	el clima	ES	GENDER	Clima ist trotz der Endung -a männlich.
+b1:1545	B1	knapp	escaso • justo	DE		
+b1:1567	B1	Komet	el cometa	ES	GENDER	El cometa ist der Himmelskörper. La cometa ist der Flugdrachen.
+b1:1569	B1	Komma	la coma	ES	GENDER	La coma ist das Satzzeichen. El coma ist der medizinische Zustand.
+b1:157	B1	Antrag	la instancia	DE		
+b1:1570	B1	Kommando	la orden	DE+ES	GENDER	La orden ist der Befehl. El orden ist die Ordnung.
+b1:1583	B1	Können	la habilidad	DE		
+b1:1609	B1	Kraftwerk	la central eléctrica	DE		
+b1:1659	B1	Kunde	el/la cliente	DE		
+b1:1660	B1	Kunde	la noticia	DE		
+b1:1664	B1	kündigen	dimitir	DE		
+b1:1674	B1	kuppeln	acoplar	DE		
+b1:1678	B1	Kurs	el curso	DE		
+b1:1681	B1	Kürze	la brevedad	DE		
+b1:1703	B1	Lager	el almacén	DE		
+b1:1707	B1	Hörer	el/la oyente	DE		
+b1:1709	B1	Kante	la arista	DE		
+b1:1710	B1	Kastanie	el castaño	DE		
+b1:1711	B1	Kosten	los costes	DE		
+b1:1714	B1	landen	aterrizar	DE		
+b1:1735	B1	Laut	el sonido del habla	DE		
+b1:1760	B1	leisten	realizar	DE		
+b1:1761	B1	Leistung	el logro	DE		
+b1:1777	B1	liegen lassen	dejarse	ES	FORM	Dejarse algo en un lugar kann bedeuten, es dort versehentlich liegen zu lassen.
+b1:1797	B1	Los	el • la billete • suerte	DE		
+b1:18	B1	anbauen	cultivar	DE		
+b1:1800	B1	lösen	resolver	DE		
+b1:1802	B1	Lösung	la solución	DE		
+b1:1813	B1	Macht	la potestad	DE		
+b1:1843	B1	Maß	la medida	DE		
+b1:1870	B1	Messe	la feria de muestras	DE		
+b1:191	B1	Auftrag	el encargo	DE		
+b1:1940	B1	nachdem	después de que	DE		
+b1:1942	B1	Nachfrage	la demanda	DE		
+b1:1943	B1	nachgeben	ceder	DE		
+b1:196	B1	aufführen	escenificar	DE		
+b1:1971	B1	neigen	tender a	DE		
+b1:1972	B1	Neigung	la inclinación	DE		
+b1:198	B1	sich aufhalten	permanecer	DE		
+b1:1992	B1	Not	la penuria	DE		
+b1:1998	B1	nüchtern	sobrio	DE		
+b1:2000	B1	Nutzen	el beneficio	DE		
+b1:2009	B1	Objekt	el objeto	DE		
+b1:2020	B1	Ohnmacht	el desmayo	DE		
+b1:2033	B1	Opfer	la víctima	ES	GENDER	Víctima bleibt auch bei einem männlichen Opfer feminin.
+b1:2034	B1	opfern	sacrificar	DE		
+b1:2041	B1	sich orientieren	orientarse	DE		
+b1:2058	B1	Papst	el papa	ES	GENDER	El papa ist der Papst. La papa bezeichnet in manchen Regionen die Kartoffel.
+b1:2079	B1	Periode	el periodo	DE		
+b1:209	B1	Aussicht	la • la vista • perspectiva	DE		
+b1:2098	B1	pflegen	cuidar	DE		
+b1:211	B1	Aussprache	la pronunciación	DE		
+b1:2129	B1	pochen	dar golpes	DE		
+b1:213	B1	ausstellen	expedir • exponer	DE		
+b1:2148	B1	Posten	el puesto	DE		
+b1:2164	B1	Probe	la • el muestra • ensayo	DE		
+b1:218	B1	ausüben	ejercer	DE		
+b1:22	B1	angeben	indicar	DE		
+b1:2212	B1	Rang	el rango	DE		
+b1:2215	B1	rasen	ir a toda velocidad	DE		
+b1:2224	B1	Rate	la cuota	DE		
+b1:2234	B1	räumen	despejar	DE		
+b1:2236	B1	Rausch	la embriaguez	DE		
+b1:225	B1	Auszug	el extracto	DE		
+b1:2251	B1	regeln	organizar • regular	DE		
+b1:2275	B1	reißen	rasgar • rasgarse	DE		
+b1:2278	B1	reizen	irritar	DE		
+b1:231	B1	Axt	el hacha	ES	GENDER	Hacha ist feminin. Im Plural las hachas.
+b1:2330	B1	rollen	rodar	DE		
+b1:2335	B1	rösten	tostar	DE		
+b1:2353	B1	ruhen	reposar	DE		
+b1:2365	B1	rüsten	prepararse • armarse	DE		
+b1:2369	B1	Saat	la • la simiente • siembra	DE		
+b1:2404	B1	Schale	la cáscara	DE		
+b1:2426	B1	Schicht	la capa	DE		
+b1:2435	B1	Schimmel	el moho	DE		
+b1:2446	B1	Schlag	el golpe	DE		
+b1:2457	B1	schleifen	lijar	DE		
+b1:246	B1	Bau	la construcción	DE		
+b1:2477	B1	schmelzen	derretirse	DE		
+b1:2483	B1	schmieren	untar	DE		
+b1:2487	B1	schmücken	adornar	DE		
+b1:2499	B1	Schnitt	el corte	DE		
+b1:2526	B1	schuldig	culpable	DE		
+b1:2537	B1	schützen	proteger	DE		
+b1:2545	B1	schwanken	fluctuar	DE		
+b1:2562	B1	schwindeln	engañar • marearse	DE		
+b1:2574	B1	Seele	el alma	ES	GENDER	Im Singular el alma, aber feminines Genus.
+b1:258	B1	Becken	el vaso de piscina	DE		
+b1:2596	B1	senden	enviar	DE		
+b1:2600	B1	senken	reducir	DE		
+b1:263	B1	bedeutend	significativo	DE		
+b1:2631	B1	Sitz	el asiento	DE		
+b1:264	B1	sich bedienen	servirse	DE		
+b1:2652	B1	sich sorgen	preocuparse	DE		
+b1:2657	B1	sowie	así como	DE		
+b1:2659	B1	sowohl	tanto... como	ES	FORM	Die beiden Glieder stehen in der Konstruktion tanto A como B.
+b1:2665	B1	Spannung	la tensión	DE		
+b1:2681	B1	sperren	bloquear	DE		
+b1:2686	B1	Spitze	la punta	DE		
+b1:2701	B1	spritzen	salpicar	DE		
+b1:2703	B1	Sprung	el salto	DE		
+b1:2755	B1	Stift	el • el lápiz • instrumento de escritura	DE		
+b1:2759	B1	stillen	amamantar	DE		
+b1:2787	B1	streichen	suprimir	DE		
+b1:2801	B1	Strom	la corriente eléctrica	DE		
+b1:2826	B1	Symptom	el síntoma	ES	GENDER	Substantiv auf -a mit maskulinem Genus.
+b1:2827	B1	Szene	la escena	DE		
+b1:2838	B1	Tank	el depósito	DE		
+b1:2853	B1	Tau	el rocío	DE		
+b1:2854	B1	Tau	el cabo	DE		
+b1:2857	B1	tauchen	bucear	DE		
+b1:2860	B1	taufen	bautizar	DE		
+b1:2869	B1	teilnehmen	tomar parte	DE		
+b1:2877	B1	Telegramm	el telegrama	ES	GENDER	Substantiv auf -a mit maskulinem Genus.
+b1:2888	B1	Titel	el título	DE		
+b1:2893	B1	Ton	el tono	DE		
+b1:2903	B1	trauen	confiar	DE		
+b1:2909	B1	treiben	empujar • practicar	DE		
+b1:2911	B1	trennen	separar	DE		
+b1:2947	B1	überhaupt	en general • en absoluto	ES	PAIR	En absoluto drückt Verneinung aus.
+b1:2948	B1	überholen	adelantar	DE		
+b1:2951	B1	übernehmen	asumir	DE		
+b1:2954	B1	übersehen	pasar por alto	DE		
+b1:2971	B1	umgehen	tratar	DE		
+b1:3019	B1	unterhalten	entretener	DE		
+b1:3025	B1	Untersuchung	la investigación	DE		
+b1:3037	B1	verändern	modificar	DE		
+b1:3042	B1	Verband	el • la vendaje • asociación	DE		
+b1:3052	B1	verbrennen	quemar	DE		
+b1:3055	B1	verderben	estropear	DE		
+b1:3060	B1	verfolgen	perseguir	DE		
+b1:3069	B1	Verhältnis	la relación	DE		
+b1:3074	B1	Verlag	la editorial	ES	GENDER	Weiblich als Verlag, männlich als Leitartikel.
+b1:3084	B1	verlegen	trasladar • aplazar	DE+ES	PAIR	Trasladar bezieht sich auf den Ort, aplazar schiebt einen Termin auf.
+b1:3085	B1	verletzen	herir	DE		
+b1:3102	B1	versichern	contratar un seguro	DE		
+b1:3121	B1	vertreten	representar	DE		
+b1:3126	B1	Verwandte	el pariente	DE		
+b1:314	B1	Beil	el hacha	ES	GENDER	Hacha ist feminin. Im Plural las hachas.
+b1:3152	B1	vorkommen	ocurrir	DE		
+b1:3165	B1	Vorstellung	la • la representación • idea	DE		
+b1:3170	B1	vorziehen	preferir	DE		
+b1:3172	B1	Wache	la guardia	DE		
+b1:3173	B1	wachen	estar despierto	DE		
+b1:3178	B1	Waffe	el arma	ES	GENDER	Im Singular el arma, aber feminines Genus.
+b1:3208	B1	weder	ni	DE		
+b1:3227	B1	Welle	la ola	DE		
+b1:3236	B1	werben	publicitar	DE		
+b1:3262	B1	Zeugnis	el • el boletín • testimonio	DE		
+b1:3288	B1	zünden	prender	DE		
+b1:329	B1	belegen	ocupar	DE		
+b1:3291	B1	Zusammenhang	el nexo	DE		
+b1:3312	B1	Beruf	la profesión	DE		
+b1:3324	B1	Steuer	el impuesto	DE		
+b1:3328	B1	weil	puesto que	DE		
+b1:3329	B1	da	ya que	DE		
+b1:3330	B1	obwohl	si bien	DE		
+b1:3331	B1	trotzdem	aun así	DE		
+b1:3332	B1	anstatt ... zu	en vez de	DE		
+b1:3333	B1	ohne ... zu	sin	DE+ES	FORM	Die Konstruktion sin + Infinitiv drückt ohne zu aus.
+b1:335	B1	beliebig	cualquiera	ES	FORM	Vor einem Singularnomen steht cualquier.
+b1:3351	B1	Erbe	el heredero	DE		
+b1:3352	B1	Erbe	la herencia	DE		
+b1:3353	B1	Schaden	el • la daño • pérdida	DE		
+b1:3354	B1	schaden	perjudicar	DE		
+b1:3355	B1	Vertrauen	la confianza	DE		
+b1:3356	B1	vertrauen	fiarse	DE		
+b1:3357	B1	Trotz	la terquedad	DE		
+b1:3358	B1	trotz	a pesar de	DE		
+b1:337	B1	bemerken	notar	DE		
+b1:339	B1	sich bemühen	poner empeño	DE		
+b1:346	B1	beraten	asesorar	DE		
+b1:353	B1	Bereich	el ámbito	DE		
+b1:3636	B1	siezen	tratar de usted	ES	USAGE	Das Verb zum Pronomen usted steht in der dritten Person.
+b1:369	B1	sich beruhigen	calmarse	DE		
+b1:3699	B1	umso	tanto más	ES	FORM	Die typische Vergleichskonstruktion ist cuanto más..., tanto más...
+b1:370	B1	Berühmtheit	la • la fama • celebridad	DE		
+b1:375	B1	beschaffen	procurar	ES	USAGE	Mit direktem Objekt etwas beschaffen; procurar + Infinitiv bedeutet versuchen.
+b1:3770	B1	Zeugin	la testigo	ES	GENDER	Für eine Frau ist la testigo üblich.
+b1:38	B1	abbauen	recortar	DE		
+b1:382	B1	Beschwerde	la queja	DE		
+b1:389	B1	besorgen	proveerse de	DE		
+b1:396	B1	bestehen	aprobar • existir	DE		
+b1:397	B1	bestimmen	determinar	DE		
+b1:40	B1	abbrechen	suspender	DE		
+b1:421	B1	bewegen	mover	DE		
+b1:433	B1	beziehen	recibir • instalarse	DE		
+b1:443	B1	Bildschirm	la pantalla	DE		
+b1:449	B1	bieten	ofrecer	DE		
+b1:455	B1	Blase	la vejiga	DE		
+b1:465	B1	Block	el bloque	DE		
+b1:467	B1	bloß	solamente	DE		
+b1:474	B1	Bogen	el arco	DE		
+b1:482	B1	Botschaft	la embajada	DE		
+b1:489	B1	Brand	el incendio	DE		
+b1:49	B1	abgehen	irse	DE		
+b1:517	B1	Buchhandlung	la librería	ES	FALSE	Librería ist ein Buchladen. Eine Bibliothek heißt biblioteca.
+b1:526	B1	Bund	la alianza	DE		
+b1:53	B1	abhängen	depender de	DE		
+b1:553	B1	dagegen	en cambio	DE		
+b1:555	B1	daher	por ello	DE		
+b1:561	B1	daran	en eso	DE		
+b1:563	B1	darstellen	plasmar	DE		
+b1:564	B1	darunter	entre ellos	DE		
+b1:587	B1	Diebstahl	el hurto	ES	USAGE	Das spanische Rechtswort unterscheidet den Diebstahl vom robo.
+b1:594	B1	Diplom	el diploma	ES	GENDER	Diploma ist trotz der Endung -a männlich.
+b1:60	B1	ablegen	depositar	DE		
+b1:605	B1	Drama	el drama	ES	GENDER	Drama ist trotz der Endung -a männlich.
+b1:610	B1	zu dritt	entre tres	DE		
+b1:613	B1	Drogerie	la droguería	ES	FALSE	Droguería verkauft Haushalts- und Pflegeartikel. Eine Apotheke ist eine farmacia.
+b1:615	B1	Druck	la presión	DE		
+b1:626	B1	Durchfall	la diarrea	DE		
+b1:628	B1	durchführen	ejecutar	DE		
+b1:647	B1	eher	más bien	DE		
+b1:653	B1	eigen	propio	DE		
+b1:664	B1	einbrechen	entrar por la fuerza	DE		
+b1:665	B1	eindeutig	inequívoco	DE		
+b1:666	B1	Eindruck	la impresión	DE		
+b1:667	B1	einerlei	lo mismo da	DE		
+b1:668	B1	einerseits	por un lado	DE		
+b1:669	B1	Einfahrt	el acceso de vehículos	DE		
+b1:670	B1	einfallen	ocurrirse	DE+ES	FORM	Der Einfall ist Subjekt, etwa se me ocurre una idea.
+b1:671	B1	einfarbig	monocromo	DE		
+b1:672	B1	Einfluss	la influencia	DE		
+b1:673	B1	einfügen	insertar	DE		
+b1:674	B1	einführen	implantar	DE		
+b1:675	B1	Einführung	la introducción	DE		
+b1:676	B1	sich eingewöhnen	acostumbrarse	DE		
+b1:678	B1	einheimisch	autóctono	DE		
+b1:679	B1	Einheit	la unidad	DE		
+b1:680	B1	Längeneinheit	la unidad de longitud	DE		
+b1:681	B1	einheitlich	unitario	DE		
+b1:682	B1	einholen	dar alcance	DE		
+b1:7	B1	sich erinnern	acordarse de	ES	FORM	Acordarse verlangt de vor dem Gegenstand der Erinnerung.
+b1:70	B1	Absatz	el párrafo	DE		
+b1:701	B1	Einsatz	el • la uso • apuesta	DE		
+b1:708	B1	einsetzen	utilizar • insertar	DE		
+b1:712	B1	einstellen	ajustar	DE		
+b1:724	B1	einziehen	instalarse	DE		
+b1:73	B1	Abschluss	la conclusión	DE		
+b1:74	B1	Abschnitt	el tramo	DE		
+b1:754	B1	enthalten	contener	DE		
+b1:755	B1	entkommen	escapar	DE		
+b1:756	B1	entlassen	despedir	DE		
+b1:761	B1	entsprechen	corresponder a	DE		
+b1:762	B1	entstehen	originarse	DE		
+b1:778	B1	erfolgreich	exitoso	ES	FALSE	Éxito bedeutet Erfolg. Ein Ausgang heißt salida.
+b1:79	B1	absetzen	dejar	DE		
+b1:813	B1	eröffnen	inaugurar	DE		
+b1:821	B1	ersetzen	sustituir	DE		
+b1:869	B1	fassen	asir	DE		
+b1:872	B1	faul	perezoso	DE		
+b1:889	B1	festhalten	sujetar con firmeza	DE		
+b1:890	B1	festlegen	establecer	DE		
+b1:893	B1	feststellen	constatar	DE		
+b1:922	B1	Flügel	el ala	ES	GENDER	Ala ist feminin. Im Plural las alas.
+b1:929	B1	Folge	la consecuencia	DE		
+b1:932	B1	fördern	promover	DE		
+b1:937	B1	fortfahren	continuar	DE		
+b1:951	B1	fressen	devorar	DE		
+b1:972	B1	Futter	el pienso	DE		
+b1:978	B1	ganztägig	de jornada completa	DE		
+b1:994	B1	Gebiet	el • la ámbito • región	DE		
+b2:1004	B2	Glut	la • el brasa • calor intenso	DE		
+b2:1005	B2	Gnade	la • el misericordia • perdón	DE		
+b2:1022	B2	sich grauen	tener miedo de	DE		
+b2:103	B2	Äußerlichkeit	la afectación	DE		
+b2:105	B2	aussetzen	exponer • oponerse	DE		
+b2:1069	B2	Haube	la • la cofia • cubierta	DE		
+b2:1097	B2	sich herausbilden	formarse	DE		
+b2:1099	B2	sich heraushalten	mantenerse al margen	DE		
+b2:1101	B2	sich herausstellen	resultar	DE		
+b2:1106	B2	sich hervortun	distinguirse	DE		
+b2:111	B2	ausströmen	emanar • irradiar	DE		
+b2:1111	B2	hetzen	azuzar • perseguir	DE		
+b2:1118	B2	sich hingeben	entregarse • dedicarse	DE		
+b2:1120	B2	Hinsicht	el aspecto	DE		
+b2:1136	B2	Hoch	el • el brindis • anticiclón	DE		
+b2:114	B2	austreten	desgastar • darse de baja	DE		
+b2:1144	B2	Hochwasser	la crecida	DE		
+b2:1234	B2	Leiden	la dolencia crónica	DE		
+b2:1237	B2	Leitartikel	el editorial	ES	GENDER	Als Leitartikel maskulin. Der Verlag heißt la editorial.
+b2:1348	B2	Nachdruck	el • la énfasis • reimpresión	DE		
+b2:1356	B2	nachträglich	posterior • adicional	DE		
+b2:1360	B2	namens	de nombre • en nombre de	ES	PAIR	Unterscheidet Namensangabe und Handeln im Auftrag.
+b2:1401	B2	Ökosystem	el ecosistema	ES	GENDER	
+b2:1419	B2	sich paaren	aparearse	DE		
+b2:146	B2	bebauen	cultivar • edificar	DE		
+b2:149	B2	sich befassen	dedicarse a	DE		
+b2:1521	B2	sich revanchieren	corresponder • desquitarse	DE		
+b2:155	B2	sich begnügen	conformarse con	DE		
+b2:1573	B2	sich scheren	preocuparse por	DE		
+b2:1646	B2	Sinnbild	el emblema	ES	GENDER	Substantiv auf -a mit maskulinem Genus.
+b2:1650	B2	sofern	siempre que	DE		
+b2:1665	B2	Sperma	el esperma	ES	GENDER	
+b2:1676	B2	sprengen	hacer estallar • rociar	DE		
+b2:1745	B2	Trauma	el trauma	ES	GENDER	
+b2:1759	B2	überbringen	transmitir • entregar	DE		
+b2:1841	B2	Unterlage	el • la soporte • documentación	DE		
+b2:185	B2	sich bemächtigen	apoderarse de	DE		
+b2:1863	B2	Ursprung	el origen	ES	FORM	Der Wortakzent verschiebt sich im Plural.
+b2:1879	B2	sich vereinigen	fusionarse	DE		
+b2:1886	B2	verfügen	disponer • ordenar	DE		
+b2:1939	B2	sich versöhnen	reconciliarse	DE		
+b2:1945	B2	sich verstellen	hacerse pasar por	DE		
+b2:1962	B2	sich verwundern	extrañarse	DE		
+b2:197	B2	sich berufen	remitirse a	DE		
+b2:200	B2	Besatzung	la • las tripulación • fuerzas de ocupación	DE		
+b2:204	B2	sich beschränken	limitarse a	DE		
+b2:2058	B2	Wesen	el • la ser • esencia	DE		
+b2:2067	B2	sich widersetzen	resistirse a	DE		
+b2:207	B2	besessen	obsesionado	DE		
+b2:2097	B2	zuweisen	asignar • destinar	DE		
+b2:2099	B2	zuwider	en contra de	DE		
+b2:2107	B2	wechseln	cambiar • sustituir	DE		
+b2:2108	B2	bieten	ofrecer • proporcionar	DE		
+b2:2109	B2	anbieten	brindar	DE		
+b2:2111	B2	fördern	fomentar • apoyar	DE		
+b2:2112	B2	sich verlaufen	perderse	DE		
+b2:2113	B2	verlaufen	transcurrir • desarrollarse	DE		
+b2:2162	B2	Papa	el papá	ES	ACCENT	
+b2:219	B2	sich betätigen	dedicarse a • participar	DE		
+b2:2457	B2	Koma	el coma	ES	GENDER	El coma ist der medizinische Zustand. La coma ist das Satzzeichen.
+b2:2606	B2	Prophet	el profeta	ES	GENDER	
+b2:2628	B2	Fee	el hada	ES	GENDER	
+b2:2670	B2	ergehen	ir	ES	FORM	Wie es jemandem ergeht, fragt man mit ¿Cómo te va?
+b2:2851	B2	Motto	el lema	ES	GENDER	
+b2:329	B2	Cholera	el cólera	ES	GENDER	Die Krankheit ist maskulin.
+b2:332	B2	Chromosom	el cromosoma	ES	GENDER	
+b2:353	B2	Darstellung	la • la representación • exposición	DE		
+b2:355	B2	dasjenige	aquello	DE		
+b2:413	B2	donnern	tronar • retumbar	DE		
+b2:427	B2	Dosis	la dosis	ES	FORM	
+b2:43	B2	sich abfinden	resignarse a	DE		
+b2:44	B2	abgesehen	aparte de • a excepción de	DE+ES	PAIR	Aparte de kann auch einen Zusatz einleiten, a excepción de nur eine Ausnahme.
+b2:466	B2	Dunst	la • el bruma • vaho	DE		
+b2:528	B2	eigenwillig	obstinado • arbitrario	DE		
+b2:565	B2	sich einlassen	involucrarse	DE		
+b2:571	B2	sich einprägen	memorizar	DE		
+b2:574	B2	sich einschleichen	colarse	DE		
+b2:576	B2	sich einschränken	limitarse	DE		
+b2:610	B2	sich empfehlen	ser aconsejable	DE		
+b2:613	B2	sich empören	indignarse • sublevarse	DE		
+b2:629	B2	sich enthalten	abstenerse	DE		
+b2:635	B2	sich entledigen	librarse de	DE		
+b2:639	B2	sich entrüsten	indignarse	DE		
+b2:661	B2	sich erbarmen	apiadarse	DE		
+b2:673	B2	sich ergeben	derivarse • rendirse	DE		
+b2:693	B2	sich erniedrigen	rebajarse	DE		
+b2:71	B2	abtragen	desgastar • demoler	DE		
+b2:722	B2	sich erweisen	revelarse como	DE		
+b2:767	B2	sich fassen	serenarse • contenerse	DE		
+b2:77	B2	sich abwenden	apartarse de	DE		
+b2:798	B2	fleckig	manchado • moteado	DE		
+b2:837	B2	fristlos	sin preaviso	DE		
+b2:843	B2	sich fügen	adaptarse • someterse	DE		
+b2:89	B2	Areal	el área	ES	GENDER	Im Singular el área, aber feminines Genus.
+b2:902	B2	gelaunt	de humor	DE		
+b2:927	B2	sich genieren	sentir vergüenza	DE		
+b2:955	B2	sich gesellen	unirse	DE		
+b2:960	B2	sich gestalten	tomar forma	DE		
+c1:111	C1	Morgendämmerung	el alba	ES	GENDER	Alba ist feminin. Im Singular steht el vor dem betonten Anfangs-a.
+c1:117	C1	Öffentlichkeit	el • la público • publicidad	DE		
+c1:119	C1	Partei	el • la partido • parte	DE		
+c1:126	C1	Prozess	el • el proceso • pleito	DE		
+c1:187	C1	zusammenfassen	resumir	DE		
+c1:194	C1	Wahl	la elección	DE		
+c1:211	C1	Befangenheit	la turbación	DE		
+c1:227	C1	Berufung	la vocación	DE		
+c1:309	C1	festgesetzt	fijado	DE		
+c1:340	C1	gelegentlich	esporádicamente	DE		
+c1:414	C1	Lebensgefährte	la pareja de hecho	ES	USAGE	Pareja ist auch für einen männlichen Lebensgefährten feminin.
+c1:500	C1	verabschieden	despedir • aprobar	DE		
+c1:517	C1	verklagen	demandar	ES	FALSE	Im juristischen Sinn jemanden verklagen.
+c1:558	C1	Zuschlag	el • el suplemento • recargo	DE		
+c1:559	C1	beziehen auf	relacionar con • referirse a	DE		
+c1:560	C1	beabsichtigen	proponerse	DE		
+c1:561	C1	unterstellen	achacar • atribuir sin fundamento	DE		
+c1:562	C1	voraussetzen	dar por supuesto	DE		
+c1:563	C1	bewahren	preservar • conservar	DE		
+c1:564	C1	aufrechterhalten	mantener en vigor	DE		
+c1:57	C1	Einfamilienhaus	la vivienda unifamiliar	DE		
+c2:27	C2	Gewichtseinheit	la unidad de peso	DE		
+c2:54	C2	Personenkraftwagen	el turismo	ES	USAGE	Bezeichnet hier einen Pkw, nicht die Reisebranche.
