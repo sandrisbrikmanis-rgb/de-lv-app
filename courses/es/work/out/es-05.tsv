@@ -299,7 +299,7 @@ a2:383	Eingang	entrada	la	f	las entradas	n	R2-DUP		Hier der bauliche Eingang.
 a2:395	Eintritt	entrada	la	f	las entradas	n	R2-DUP		Hier das Eintreten oder der Eintritt in eine Veranstaltung.
 a2:396	Eintrittskarte	entrada	la	f	las entradas	n	R2-DUP		Hier die Eintrittskarte.
 b1:3296	Zutritt	acceso	el	m	los accesos	n	R2-SYN		Hier der erlaubte Zutritt zu einem Ort.
-b1:698	Einreise	entrada en el país	la	f	las entradas en el país@E	n	R2-SYN		
+b1:698	Einreise	entrada en el país	la	f	las entradas en el país	n	R2-SYN		
 a2:669	hineingehen	entrar				v	R2-DUP		
 b1:718	eintreten	entrar				v	R2-DUP		
 b2:2191	reinkommen	entrar				v	R2-DUP		
@@ -346,7 +346,7 @@ b2:1300	Meerenge	estrecho	el	m	los estrechos	n			Schmale Wasserverbindung zwisch
 a2:441	Europäer	europeo	el	m	los europeos	n			
 a2:442	europäisch	europeo				adj			
 a2:1109	Prüfung	examen	el	m	los exámenes	n	R2-DUP	FORM	Examen erhält im Plural exámenes einen Akzent.
-b1:3528	Klassenarbeit	examen de clase	el	m	los exámenes de clase@E	n	R2-SYN		
+b1:3528	Klassenarbeit	examen de clase	el	m	los exámenes de clase	n	R2-SYN		
 b1:844	Examen	examen	el	m	los exámenes	n	R2-DUP	FORM	Examen erhält im Plural exámenes einen Akzent.
 a2:656	herrlich	magnífico				adj	R2-SYN		
 b1:1151	großartig	extraordinario				adj	R2-SYN		
