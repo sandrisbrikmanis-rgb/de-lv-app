@@ -1,0 +1,533 @@
+[
+ {
+  "id": "a1:183",
+  "level": "A1",
+  "de": "fertig",
+  "es": "listo",
+  "type": "SERESTAR",
+  "translation": "gatavs",
+  "explanation": [
+   "Galvenā doma: listo nozīmē gatavs. Nozīmi nosaka darbības vārds: estar listo — būt gatavam, bet ser listo — būt gudram, apķērīgam.",
+   "Formas: listo, lista, listos, listas. Īpašības vārds saskaņojas ar lietvārdu dzimtē un skaitlī: La cena está lista.",
+   "Estar listo para + lietvārds vai infinitīvs nozīmē būt gatavam kaut kam: Estoy listo para salir."
+  ],
+  "examples": [
+   {
+    "es": "¿Estás listo?",
+    "lv": "Vai tu esi gatavs?"
+   },
+   {
+    "es": "La cena está lista.",
+    "lv": "Vakariņas ir gatavas."
+   },
+   {
+    "es": "Estamos listos para salir.",
+    "lv": "Mēs esam gatavi iziet."
+   },
+   {
+    "es": "Tu hermana es muy lista.",
+    "lv": "Tava māsa ir ļoti gudra."
+   },
+   {
+    "es": "¡Listo! Ya podemos empezar.",
+    "lv": "Gatavs! Varam sākt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "preparado",
+    "meaning": "sagatavots, gatavs",
+    "example": "Todo está preparado. – Viss ir sagatavots."
+   },
+   {
+    "word": "inteligente",
+    "meaning": "gudrs",
+    "example": "Es una persona inteligente. – Tas ir gudrs cilvēks."
+   },
+   {
+    "word": "terminado",
+    "meaning": "pabeigts",
+    "example": "El trabajo está terminado. – Darbs ir pabeigts."
+   }
+  ],
+  "tip": [
+   "Iegaumē pārī: estar listo — būt gatavam, ser listo — būt gudram.",
+   "Pirms darbības lieto para: Estoy lista para empezar."
+  ],
+  "important": [
+   "Soy listo nozīmē „Es esmu gudrs”, nevis „Es esmu gatavs”.",
+   "Sieviete saka lista: ¿Estás lista?"
+  ],
+  "forms": [
+   "listo",
+   "lista",
+   "listos"
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:109",
+  "level": "A1",
+  "de": "Brief",
+  "es": "la carta",
+  "type": "FALSE",
+  "translation": "vēstule",
+  "explanation": [
+   "Galvenā doma: la carta nozīmē vēstule. Vārds izskatās pēc „karte”, bet karte spāniski parasti ir la tarjeta (bankas karte, atklātne) vai el mapa (ģeogrāfiskā karte).",
+   "Restorānā la carta ir ēdienkarte, bet spēlē — spēļu kārts: jugar a las cartas.",
+   "Dzimte: la carta, daudzskaitlī las cartas."
+  ],
+  "examples": [
+   {
+    "es": "Te escribo una carta.",
+    "lv": "Es tev rakstu vēstuli."
+   },
+   {
+    "es": "Ha llegado una carta para ti.",
+    "lv": "Tev ir atnākusi vēstule."
+   },
+   {
+    "es": "¿Nos trae la carta, por favor?",
+    "lv": "Lūdzu, atnesiet mums ēdienkarti."
+   },
+   {
+    "es": "Jugamos a las cartas.",
+    "lv": "Mēs spēlējam kārtis."
+   },
+   {
+    "es": "Mándame una tarjeta desde Italia.",
+    "lv": "Atsūti man atklātni no Itālijas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tarjeta",
+    "meaning": "karte (bankas karte), atklātne",
+    "example": "¿Puedo pagar con tarjeta? – Vai varu maksāt ar karti?"
+   },
+   {
+    "word": "el mapa",
+    "meaning": "ģeogrāfiskā karte",
+    "example": "Busco la calle en el mapa. – Es meklēju ielu kartē."
+   },
+   {
+    "word": "el correo",
+    "meaning": "pasts; e-pasts",
+    "example": "Te mando un correo. – Es tev nosūtīšu e-pastu."
+   }
+  ],
+  "tip": [
+   "Vēstule — carta, bankas karte — tarjeta, karte ar ceļiem — mapa.",
+   "Restorānā prasi la carta, ja gribi redzēt ēdienkarti."
+  ],
+  "important": [
+   "Nelieto carta, ja runa ir par bankas karti vai ģeogrāfisko karti.",
+   "El mapa ir vīriešu dzimtē, lai gan beidzas ar -a."
+  ],
+  "forms": [
+   "carta",
+   "cartas"
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:2",
+  "level": "A1",
+  "de": "Wasser",
+  "es": "el agua",
+  "type": "GENDER",
+  "translation": "ūdens",
+  "explanation": [
+   "Galvenā doma: agua nozīmē ūdens. Tas ir sieviešu dzimtes vārds, bet vienskaitlī saka el agua, jo vārds sākas ar uzsvērtu a-. Tā vieglāk izrunāt.",
+   "Īpašības vārds paliek sieviešu dzimtē: el agua fría, el agua está fría.",
+   "Daudzskaitlī atgriežas la: las aguas. Ar citiem noteicējiem arī lieto sieviešu formu: esta agua, mucha agua."
+  ],
+  "examples": [
+   {
+    "es": "El agua está fría.",
+    "lv": "Ūdens ir auksts."
+   },
+   {
+    "es": "¿Me das un vaso de agua?",
+    "lv": "Vai iedosi man glāzi ūdens?"
+   },
+   {
+    "es": "Quiero un agua con gas.",
+    "lv": "Es gribu gāzētu ūdeni."
+   },
+   {
+    "es": "Esta agua no se puede beber.",
+    "lv": "Šo ūdeni nevar dzert."
+   },
+   {
+    "es": "Las aguas del lago son muy claras.",
+    "lv": "Ezera ūdeņi ir ļoti dzidri."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el aula",
+    "meaning": "klase (telpa)",
+    "example": "El aula está vacía. – Klase ir tukša."
+   },
+   {
+    "word": "el hambre",
+    "meaning": "izsalkums",
+    "example": "Tengo mucha hambre. – Esmu ļoti izsalcis."
+   },
+   {
+    "word": "el águila",
+    "meaning": "ērglis",
+    "example": "El águila vuela alto. – Ērglis lido augstu."
+   }
+  ],
+  "tip": [
+   "Iegaumē: el agua, bet agua fría un las aguas.",
+   "El lieto tikai tad, ja uzsvērts ir pirmais a-: el agua, el aula, bet la amiga."
+  ],
+  "important": [
+   "Agua nav vīriešu dzimtē: nesaki el agua frío.",
+   "Ar citiem noteicējiem — sieviešu forma: esta agua, mucha agua, nevis este agua."
+  ],
+  "forms": [
+   "agua",
+   "aguas"
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:310",
+  "level": "A1",
+  "de": "kennen",
+  "es": "conocer",
+  "type": "PAIR",
+  "translation": "pazīt",
+  "explanation": [
+   "Galvenā doma: conocer nozīmē pazīt — būt pazīstamam ar cilvēku, vietu vai lietu. Zināt faktu vai prast kaut ko darīt ir saber.",
+   "Formas: yo conozco (c → zc tikai 1. personā), tú conoces, él conoce; indefinido conocí; participio conocido.",
+   "Ja pazīst cilvēku, lieto a: Conozco a tu hermano. Pagātnē conocer bieži nozīmē iepazīties: La conocí en Madrid."
+  ],
+  "examples": [
+   {
+    "es": "Conozco a tu hermano.",
+    "lv": "Es pazīstu tavu brāli."
+   },
+   {
+    "es": "¿Conoces Barcelona?",
+    "lv": "Vai tu pazīsti Barselonu?"
+   },
+   {
+    "es": "No conozco este restaurante.",
+    "lv": "Es nepazīstu šo restorānu."
+   },
+   {
+    "es": "Nos conocimos en la universidad.",
+    "lv": "Mēs iepazināmies universitātē."
+   },
+   {
+    "es": "Quiero conocer a tus padres.",
+    "lv": "Es gribu iepazīties ar taviem vecākiem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "saber",
+    "meaning": "zināt, prast",
+    "example": "Sé que vienes mañana. – Es zinu, ka tu rīt nāksi."
+   },
+   {
+    "word": "reconocer",
+    "meaning": "atpazīt",
+    "example": "No te he reconocido. – Es tevi neatpazinu."
+   },
+   {
+    "word": "encontrarse con",
+    "meaning": "satikt",
+    "example": "Me encontré con Ana en la calle. – Es satiku Annu uz ielas."
+   }
+  ],
+  "tip": [
+   "Cilvēki, vietas, grāmatas — conocer; fakti un prasmes — saber.",
+   "Iegaumē yo conozco ar zc."
+  ],
+  "important": [
+   "Pirms cilvēka neaizmirsti a: Conozco a María, nevis Conozco María.",
+   "Prasmei lieto saber: Sé nadar (es protu peldēt), nevis Conozco nadar."
+  ],
+  "forms": [
+   "conocer",
+   "conozco",
+   "conoces",
+   "conocimos",
+   "conocí"
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:132",
+  "level": "A1",
+  "de": "dein",
+  "es": "tu",
+  "type": "ACCENT",
+  "translation": "tavs",
+  "explanation": [
+   "Galvenā doma: tu bez akcenta nozīmē tavs, tava. Tú ar akcentu ir vietniekvārds „tu”.",
+   "Formas: tu (vienskaitlis), tus (daudzskaitlis): tu libro, tus libros. Dzimtē tas nemainās: tu casa, tu coche.",
+   "Tu stāv pirms lietvārda bez artikula. Pēc lietvārda vai atsevišķi lieto tuyo, tuya: ¿Es tuyo?"
+  ],
+  "examples": [
+   {
+    "es": "¿Dónde está tu coche?",
+    "lv": "Kur ir tava mašīna?"
+   },
+   {
+    "es": "Tus amigos son muy simpáticos.",
+    "lv": "Tavi draugi ir ļoti jauki."
+   },
+   {
+    "es": "Tú y tu hermana.",
+    "lv": "Tu un tava māsa."
+   },
+   {
+    "es": "¿Es tuyo este libro?",
+    "lv": "Vai šī grāmata ir tava?"
+   },
+   {
+    "es": "Me gusta tu casa.",
+    "lv": "Man patīk tava māja."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tú",
+    "meaning": "tu (vietniekvārds)",
+    "example": "Tú eres mi amigo. – Tu esi mans draugs."
+   },
+   {
+    "word": "su",
+    "meaning": "viņa, viņas; Jūsu (pieklājīgi)",
+    "example": "Su casa es grande. – Viņa māja ir liela."
+   },
+   {
+    "word": "vuestro",
+    "meaning": "jūsu (vairākiem)",
+    "example": "Vuestra casa es bonita. – Jūsu māja ir skaista."
+   }
+  ],
+  "tip": [
+   "Ar akcentu — cilvēks: tú (tu). Bez akcenta — piederība: tu (tavs).",
+   "Daudzskaitlī pievieno -s: tus padres."
+  ],
+  "important": [
+   "Neliec artikulu pirms tu: tu libro, nevis el tu libro.",
+   "Rakstot akcents ir obligāts, jo tas maina nozīmi."
+  ],
+  "forms": [
+   "tu",
+   "tus",
+   "tuyo"
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:216",
+  "level": "A1",
+  "de": "für",
+  "es": "para • por",
+  "type": "PORPARA",
+  "translation": "priekš; par",
+  "explanation": [
+   "Galvenā doma: para un por abi var nozīmēt „priekš” vai „par”. Para norāda mērķi, saņēmēju vai termiņu; por — iemeslu, apmaiņu, cenu, ceļu vai laika posmu.",
+   "Para: es para ti (tas ir tev), estudio para aprender (lai iemācītos), para el lunes (līdz pirmdienai).",
+   "Por: gracias por tu ayuda (paldies par palīdzību), por diez euros (par desmit eiro), por la mañana (no rīta), por el parque (pa parku)."
+  ],
+  "examples": [
+   {
+    "es": "Este regalo es para ti.",
+    "lv": "Šī dāvana ir tev."
+   },
+   {
+    "es": "Estudio español para trabajar en Madrid.",
+    "lv": "Es mācos spāņu valodu, lai strādātu Madridē."
+   },
+   {
+    "es": "Necesito el informe para el lunes.",
+    "lv": "Ziņojums man vajadzīgs līdz pirmdienai."
+   },
+   {
+    "es": "Gracias por tu ayuda.",
+    "lv": "Paldies par tavu palīdzību."
+   },
+   {
+    "es": "Lo he comprado por diez euros.",
+    "lv": "Es to nopirku par desmit eiro."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "a",
+    "meaning": "uz; kam",
+    "example": "Voy a Madrid. – Es braucu uz Madridi."
+   },
+   {
+    "word": "de",
+    "meaning": "no; (kā, kam pieder)",
+    "example": "El libro es de Ana. – Grāmata ir Annas."
+   },
+   {
+    "word": "hacia",
+    "meaning": "virzienā uz",
+    "example": "Camina hacia la playa. – Viņš iet pludmales virzienā."
+   }
+  ],
+  "tip": [
+   "Para skatās uz priekšu — uz mērķi; por skatās atpakaļ — uz iemeslu.",
+   "Paldies vienmēr ar por: Gracias por todo."
+  ],
+  "important": [
+   "Lo hago por ti nozīmē „tevis dēļ”, bet Lo hago para ti — „tev, priekš tevis”.",
+   "Diennakts daļa — por la mañana, por la tarde; precīzs laiks — a las ocho."
+  ],
+  "forms": [
+   "para",
+   "por"
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:225",
+  "level": "A1",
+  "de": "gefallen",
+  "es": "gustar",
+  "type": "FORM,SUBJ",
+  "translation": "patikt",
+  "explanation": [
+   "Galvenā doma: gustar nozīmē patikt, un teikums veidojas tāpat kā latviski: tas, kas patīk, ir teikuma priekšmets, bet cilvēks ir datīvā: me gusta — man patīk.",
+   "Darbības vārds saskaņojas ar to, kas patīk: me gusta el libro, me gustan los libros. Ar darbības vārdu — vienskaitlis: me gusta leer.",
+   "Personas: me, te, le, nos, os, les gusta. Uzsvaram vai skaidrībai pievieno a: A mí me gusta, A Ana le gusta.",
+   "Ja patīk tas, ko dara cits cilvēks, seko que + subjuntivo: Me gusta que vengas."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta el café.",
+    "lv": "Man patīk kafija."
+   },
+   {
+    "es": "Nos gustan los perros.",
+    "lv": "Mums patīk suņi."
+   },
+   {
+    "es": "¿Te gusta bailar?",
+    "lv": "Vai tev patīk dejot?"
+   },
+   {
+    "es": "A mi madre no le gusta el frío.",
+    "lv": "Manai mammai nepatīk aukstums."
+   },
+   {
+    "es": "Me gusta que me llames.",
+    "lv": "Man patīk, ka tu man zvani."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "encantar",
+    "meaning": "ļoti patikt",
+    "example": "Me encanta esta canción. – Man ļoti patīk šī dziesma."
+   },
+   {
+    "word": "querer",
+    "meaning": "gribēt; mīlēt",
+    "example": "Te quiero. – Es tevi mīlu."
+   },
+   {
+    "word": "interesar",
+    "meaning": "interesēt",
+    "example": "Me interesa la historia. – Mani interesē vēsture."
+   }
+  ],
+  "tip": [
+   "Viena lieta — gusta, vairākas lietas — gustan.",
+   "Domā latviski: man patīk → me gusta."
+  ],
+  "important": [
+   "Nesaki yo gusto, ja gribi teikt „man patīk”; pareizi ir me gusta.",
+   "Pēc me gusta que seko subjuntivo: Me gusta que vengas, nevis que vienes."
+  ],
+  "forms": [
+   "gusta",
+   "gustan",
+   "gustar"
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:133",
+  "level": "A1",
+  "de": "denken",
+  "es": "pensar",
+  "type": "IRREG",
+  "translation": "domāt",
+  "explanation": [
+   "Galvenā doma: pensar nozīmē domāt. Tagadnē uzsvērtais e kļūst par ie: pienso, piensas, piensa, piensan; nosotros un vosotros formas paliek bez maiņas: pensamos, pensáis.",
+   "Citos laikos maiņas nav: pensé, pensaba, pensaré, participio pensado. Subjuntivo: que piense.",
+   "Pensar en nozīmē domāt par kādu vai kaut ko; ¿Qué piensas de…? jautā viedokli; pensar + infinitīvs nozīmē plānot: Pienso viajar en verano."
+  ],
+  "examples": [
+   {
+    "es": "Pienso en ti.",
+    "lv": "Es domāju par tevi."
+   },
+   {
+    "es": "¿Qué piensas de esta película?",
+    "lv": "Ko tu domā par šo filmu?"
+   },
+   {
+    "es": "Pensamos que es una buena idea.",
+    "lv": "Mēs domājam, ka tā ir laba ideja."
+   },
+   {
+    "es": "Pienso ir a Sevilla en verano.",
+    "lv": "Vasarā plānoju braukt uz Seviļu."
+   },
+   {
+    "es": "No lo pienses más.",
+    "lv": "Nedomā par to vairs."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "creer",
+    "meaning": "uzskatīt; ticēt",
+    "example": "Creo que tienes razón. – Es domāju, ka tev taisnība."
+   },
+   {
+    "word": "opinar",
+    "meaning": "būt viedoklim",
+    "example": "¿Tú qué opinas? – Ko tu par to domā?"
+   },
+   {
+    "word": "recordar",
+    "meaning": "atcerēties",
+    "example": "No recuerdo su nombre. – Es neatceros viņa vārdu."
+   }
+  ],
+  "tip": [
+   "e → ie tikai tad, ja e ir uzsvērts: pienso, bet pensamos.",
+   "Domāt par kādu — pensar en; viedoklis par kaut ko — pensar de."
+  ],
+  "important": [
+   "Nesaki penso — 1. personā pareizi ir pienso.",
+   "Pēc no pienso que parasti seko subjuntivo: No pienso que sea fácil."
+  ],
+  "forms": [
+   "pensar",
+   "pienso",
+   "piensas",
+   "pensamos",
+   "piense",
+   "pienses"
+  ],
+  "check": ""
+ }
+]
