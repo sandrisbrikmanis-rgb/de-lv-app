@@ -1,17 +1,22 @@
 id	level	de	es	source	card	note
-a1:101	A1	bleiben	quedarse	DE		
+a1:101	A1	bleiben	quedarse	DE+KAT	REFL	Bleiben oder dableiben: Me quedo en casa. Quedar con alguien heißt sich verabreden.
 a1:102	A1	Bleistift	el lápiz	ES	FORM	Im Plural wird z zu c.
+a1:106	A1	brauchen	necesitar	KAT	SUBJ	Bei einem anderen Subjekt: Necesito que me ayudes.
 a1:109	A1	Brief	la carta	ES	FALSE	Carta bedeutet hier Brief; die deutsche Karte ist meist tarjeta oder mapa.
-a1:111	A1	bringen	traer	DE		
+a1:111	A1	bringen	traer	DE+IRREG		
 a1:12	A1	an	junto a	DE		
 a1:126	A1	da	ahí	DE		
+a1:127	A1	danken	agradecer	IRREG		
 a1:129	A1	das	lo	DE		
 a1:130	A1	dass	que	DE+ES	ACCENT	Die Konjunktion que hat keinen Akzent.
 a1:132	A1	dein	tu	ES	ACCENT	Tu ist das Possessivum und trägt keinen Akzent.
+a1:133	A1	denken	pensar	IRREG		
 a1:134	A1	der	el	DE+ES	ACCENT	Der Artikel el hat im Gegensatz zum Pronomen él keinen Akzent.
 a1:137	A1	die	la	DE		
 a1:139	A1	dieser	este	DE		
+a1:14	A1	anfangen	empezar	IRREG		
 a1:149	A1	du	tú	ES	ACCENT	Das Personalpronomen tú trägt einen Akzent.
+a1:150	A1	dürfen	poder	IRREG		
 a1:154	A1	ein	un	DE		
 a1:157	A1	Eis	el • el hielo • helado	DE		
 a1:162	A1	er	él	ES	ACCENT	Das Personalpronomen él trägt einen Akzent.
@@ -22,68 +27,86 @@ a1:17	A1	ab	a partir de	DE
 a1:170	A1	euch	os • vosotros	DE		
 a1:172	A1	fahren	ir en un vehículo	DE		
 a1:18	A1	Abend	la tarde	ES	USAGE	Für den Abend vor Einbruch der Nacht; später sagt man auch noche.
-a1:183	A1	fertig	listo	ES	USAGE	Listo heißt hier fertig; estar listo und ser listo unterscheiden sich.
-a1:187	A1	finden	encontrar • considerar	DE		
+a1:183	A1	fertig	listo	ES+KAT	USAGE,SERESTAR	Listo heißt hier fertig; estar listo und ser listo unterscheiden sich. | Ser listo heißt klug sein, estar listo heißt fertig sein: La cena está lista.
+a1:187	A1	finden	encontrar • considerar	DE+IRREG		
 a1:189	A1	Fisch	el pez	ES	FORM	Im Plural wird z zu c.
+a1:192	A1	fliegen	volar	IRREG		
 a1:195	A1	Foto	la foto	ES	GENDER	Die Kurzform von fotografía ist trotz der Endung -o weiblich.
 a1:198	A1	Frau	la mujer	DE+ES	USAGE	Mujer bezeichnet eine Frau und in mi mujer auch die Ehefrau.
+a1:199	A1	frei	libre	KAT	PREP,SERESTAR	Ser libre heißt frei sein, estar libre verfügbar sein: El asiento está libre. Libre de: Está libre de impuestos.
 a1:2	A1	Wasser	el agua	ES	GENDER	El agua ist feminin. Im Plural las aguas.
+a1:20	A1	abends	por la tarde	KAT	PORPARA	Tagesabschnitt mit por: Estudio por la tarde. Uhrzeit mit a: Empiezo a las seis.
 a1:21	A1	aber	pero	DE		
-a1:216	A1	für	para • por	DE+ES	PAIR	Para drückt Zweck oder Empfänger aus, por unter anderem einen Grund oder Tausch.
+a1:216	A1	für	para • por	DE+ES+KAT	PAIR,PORPARA	Para drückt Zweck oder Empfänger aus, por unter anderem einen Grund oder Tausch. | Para nennt Ziel oder Empfänger (para ti), por den Grund (por tu ayuda) oder den Tausch (por diez euros).
 a1:218	A1	Fußball	el fútbol	DE		
 a1:219	A1	ganz	entero	DE		
-a1:223	A1	geben	dar	DE		
-a1:225	A1	gefallen	gustar	DE+ES	FORM	Was gefällt, ist das Subjekt; die Person steht im Dativ, etwa me gusta el libro.
+a1:223	A1	geben	dar	DE+IRREG		
+a1:225	A1	gefallen	gustar	DE+ES+KAT	FORM,SUBJ	Was gefällt, ist das Subjekt; die Person steht im Dativ, etwa me gusta el libro. | Bei einem anderen Subjekt steht Subjuntivo: Me gusta que vengas.
+a1:227	A1	gehen	ir	IRREG		
 a1:233	A1	Geschichte	la historia	DE		
 a1:234	A1	Geschwister	los hermanos	DE		
+a1:242	A1	glauben	creer	IRREG		
 a1:243	A1	gleich	enseguida	DE		
 a1:25	A1	Album	el álbum	ES	FORM	Der Plural lautet álbumes.
 a1:250	A1	groß	grande	DE		
 a1:251	A1	Großeltern	los abuelos	DE		
-a1:259	A1	gut	bueno	DE		
+a1:254	A1	grün	verde	KAT	SERESTAR	Ser verde bezeichnet die Farbe, estar verde die fehlende Reife: El tomate está verde.
+a1:259	A1	gut	bueno	DE+KAT	SERESTAR	Ser bueno heißt gut sein, estar bueno schmecken: La sopa está buena.
 a1:26	A1	also	por lo tanto	DE		
-a1:261	A1	haben	tener	DE		
-a1:265	A1	halten	sostener	DE		
+a1:261	A1	haben	tener	DE+IRREG		
+a1:265	A1	halten	sostener	DE+IRREG		
 a1:267	A1	Hand	la mano	DE+ES	GENDER	Mano ist trotz der Endung -o weiblich.
 a1:272	A1	Hauptstadt	la capital	ES	GENDER	La capital ist die Hauptstadt, el capital das Vermögen.
-a1:276	A1	heißen	llamarse • significar	DE		
+a1:274	A1	heiraten	casarse	KAT	PREP,REFL	Casarse con alguien heißt jemanden heiraten: Se casa con Ana.
+a1:276	A1	heißen	llamarse • significar	DE+KAT	REFL	Den eigenen Namen nennt man mit llamarse: Me llamo Ana. Llamar heißt etwa anrufen.
+a1:277	A1	helfen	ayudar	KAT	PREP	Ayudar a + Infinitiv: Te ayudo a preparar la cena.
+a1:28	A1	ankommen	llegar	KAT	PREP	Beim Ziel steht a: Llegamos a Madrid.
 a1:285	A1	hoch	alto	DE		
-a1:287	A1	hören	oír • escuchar	DE+ES	PAIR	Oír bezeichnet das Wahrnehmen, escuchar das absichtliche Zuhören.
+a1:287	A1	hören	oír • escuchar	DE+ES+IRREG	PAIR	Oír bezeichnet das Wahrnehmen, escuchar das absichtliche Zuhören.
 a1:288	A1	hübsch	bonito	DE		
 a1:292	A1	ihr	vosotros	DE		
 a1:293	A1	im	en	DE		
 a1:295	A1	in	en • a	DE		
 a1:296	A1	ins	a • dentro de	DE		
 a1:297	A1	ja	sí	ES	ACCENT	Die bejahende Antwort sí trägt einen Akzent.
+a1:30	A1	anziehen	ponerse	IRREG		
 a1:304	A1	jung	joven	DE		
 a1:308	A1	kein	ninguno	DE+ES	FORM	Vor männlichem Nomen steht ningún, vor weiblichem ninguna.
-a1:310	A1	kennen	conocer	DE+ES	PAIR	Conocer bei Vertrautheit mit Personen oder Orten; saber bei Wissen.
-a1:311	A1	wissen	saber	DE+ES	PAIR	Saber bei Wissen und Können, conocer bei Vertrautheit mit Personen oder Orten.
-a1:319	A1	können	poder • saber	DE+ES	PAIR	Poder für Möglichkeit, saber + Infinitiv für eine erlernte Fähigkeit.
-a1:320	A1	kosten	costar	DE		
+a1:310	A1	kennen	conocer	DE+ES+IRREG	PAIR	Conocer bei Vertrautheit mit Personen oder Orten; saber bei Wissen.
+a1:311	A1	wissen	saber	DE+ES+IRREG	PAIR	Saber bei Wissen und Können, conocer bei Vertrautheit mit Personen oder Orten.
+a1:318	A1	kommen	venir	IRREG		
+a1:319	A1	können	poder • saber	DE+ES+IRREG	PAIR	Poder für Möglichkeit, saber + Infinitiv für eine erlernte Fähigkeit.
+a1:320	A1	kosten	costar	DE+IRREG		
+a1:322	A1	lächeln	sonreír	IRREG		
+a1:323	A1	lachen	reír	IRREG		
 a1:349	A1	Laden	la tienda	DE		
 a1:351	A1	Land	el • la país • tierra	DE		
 a1:352	A1	lang	largo	DE		
-a1:356	A1	lassen	dejar • permitir	DE+ES	FORM	Dejar + Infinitiv drückt Erlaubnis aus; dejar allein kann zurücklassen bedeuten.
+a1:355	A1	langweilig	aburrido	KAT	SERESTAR	Ser aburrido heißt langweilig sein, estar aburrido sich langweilen: Estoy aburrido.
+a1:356	A1	lassen	dejar • permitir	DE+ES+KAT	FORM,SUBJ	Dejar + Infinitiv drückt Erlaubnis aus; dejar allein kann zurücklassen bedeuten. | Bei Erlaubnis mit Nebensatz: Deja que los niños jueguen.
 a1:357	A1	laufen	correr • funcionar	DE		
 a1:358	A1	laut	ruidoso	DE		
 a1:359	A1	Laut	el sonido	DE		
-a1:363	A1	legen	poner	DE		
+a1:363	A1	legen	poner	DE+IRREG		
 a1:368	A1	leise	silencioso	DE		
+a1:369	A1	lesen	leer	IRREG		
 a1:377	A1	liegen	estar situado • estar tumbado	DE		
 a1:382	A1	Liter	el litro	DE		
-a1:386	A1	machen	hacer	DE		
+a1:386	A1	machen	hacer	DE+IRREG		
 a1:390	A1	Mal	la vez	DE		
 a1:394	A1	Mann	el • el hombre • marido	DE		
 a1:398	A1	Meer	el mar	ES	GENDER	Allgemein meist el mar; in der Seemannssprache auch la mar.
 a1:400	A1	mehr	más	ES	ACCENT	Más bezeichnet mehr, mas ohne Akzent bedeutet aber.
 a1:401	A1	mein	mi	ES	ACCENT	Das Possessivum mi hat im Gegensatz zu mí keinen Akzent.
 a1:408	A1	mit	con	DE		
+a1:409	A1	mitnehmen	llevarse	KAT	REFL	Llevarse heißt hier mitnehmen: Me llevo el paraguas. Llevar allein heißt etwa tragen.
 a1:410	A1	Mittag	el mediodía	ES	GENDER	Mediodía ist trotz der Endung -a männlich.
 a1:411	A1	Mittagessen	el almuerzo	ES	USAGE	Als Mittagsmahlzeit; in Teilen Spaniens auch ein Imbiss am Vormittag.
-a1:413	A1	mögen	querer	DE		
+a1:413	A1	mögen	querer	DE+IRREG		
 a1:416	A1	Montag	el lunes	ES	FORM	Kleingeschrieben; im Plural bleibt lunes unverändert.
 a1:417	A1	morgen	mañana	DE+ES	USAGE	Ohne Artikel bedeutet mañana morgen; la mañana ist der Morgen.
+a1:419	A1	morgens	por la mañana	KAT	PORPARA	Tagesabschnitt mit por: Trabajo por la mañana. Uhrzeit mit a: Empiezo a las ocho.
+a1:420	A1	müde	cansado	KAT	SERESTAR	Für den Zustand steht estar: Estoy cansado después del viaje.
 a1:423	A1	müssen	tener que	DE		
 a1:426	A1	nach	a • después de	DE		
 a1:433	A1	natürlich	por supuesto	DE		
@@ -93,45 +116,59 @@ a1:451	A1	noch	todavía	DE
 a1:456	A1	nur	solo	DE		
 a1:457	A1	ob	si	DE+ES	ACCENT	Die Konjunktion si hat im Gegensatz zur bejahenden Antwort sí keinen Akzent.
 a1:459	A1	oder	o	DE		
-a1:471	A1	passen	servir • quedar bien	DE		
+a1:460	A1	öffnen	abrir	IRREG		
+a1:471	A1	passen	servir • quedar bien	DE+IRREG		
 a1:48	A1	auch	también	DE		
-a1:482	A1	probieren	probar	DE		
+a1:482	A1	probieren	probar	DE+IRREG		
 a1:483	A1	Problem	el problema	ES	GENDER	Problema ist trotz der Endung -a männlich.
 a1:484	A1	Programm	el programa	ES	GENDER	Programa ist trotz der Endung -a männlich.
 a1:485	A1	Pullover	el jersey	ES	FORM	Der Plural lautet jerséis.
 a1:49	A1	auf	sobre	DE		
 a1:494	A1	Regenschirm	el paraguas	ES	FORM	Paraguas bleibt im Plural unverändert.
+a1:495	A1	regnen	llover	IRREG		
 a1:496	A1	Reis	el arroz	DE		
-a1:505	A1	sagen	decir	DE		
+a1:505	A1	sagen	decir	DE+IRREG		
+a1:512	A1	schlafen	dormir	IRREG		
+a1:513	A1	schlecht	malo	KAT	SERESTAR	Ser malo heißt schlecht sein, estar malo krank sein: El niño está malo.
+a1:518	A1	schneien	nevar	IRREG		
+a1:52	A1	aufstehen	levantarse	KAT	REFL	Levantarse heißt aufstehen: Me levanto a las siete. Levantar heißt heben.
 a1:521	A1	schon	ya	DE		
+a1:524	A1	schreiben	escribir	IRREG		
 a1:531	A1	schwimmen	nadar	DE		
-a1:539	A1	sehen	ver	DE		
-a1:542	A1	sein	ser • estar	DE+ES	PAIR	Ser für Einordnung oder Identität, estar für Zustand oder Aufenthaltsort.
+a1:539	A1	sehen	ver	DE+IRREG		
+a1:542	A1	sein	ser • estar	DE+ES+IRREG	PAIR	Ser für Einordnung oder Identität, estar für Zustand oder Aufenthaltsort.
 a1:544	A1	Seite	la • el página • lado	DE		
 a1:547	A1	sich	se	DE		
-a1:548	A1	sicher	seguro	DE		
+a1:548	A1	sicher	seguro	DE+KAT	SERESTAR	Ser seguro heißt sicher sein (ohne Gefahr), estar seguro bedeutet überzeugt sein: Estoy seguro de que vendrá.
 a1:549	A1	sie	ella • ellos	DE		
 a1:550	A1	Sie	usted	DE+ES	FORM	Usted wird mit der dritten Person des Verbs verwendet.
 a1:558	A1	sitzen	estar sentado	DE		
 a1:564	A1	sollen	deber	DE		
 a1:57	A1	aus	de	DE		
+a1:572	A1	spielen	jugar	IRREG		
 a1:574	A1	Sprache	el idioma	ES	GENDER	Idioma ist trotz der Endung -a männlich.
 a1:576	A1	stehen	estar de pie	DE		
 a1:586	A1	Tag	el día	ES	GENDER	Día ist trotz der Endung -a männlich.
 a1:592	A1	Tee	el té	ES	ACCENT	Das Getränk té trägt im Gegensatz zum Pronomen te einen Akzent.
+a1:594	A1	telefonieren	hablar por teléfono	KAT	PORPARA	Por bezeichnet hier den Kommunikationsweg: Hablamos por teléfono.
 a1:6	A1	klein	pequeño	DE		
 a1:60	A1	aufs	a • sobre	DE		
 a1:611	A1	um	alrededor de • a	DE		
 a1:615	A1	unter	bajo	DE		
-a1:621	A1	verstehen	entender	DE		
+a1:618	A1	verheiratet	casado	KAT	SERESTAR	Den Familienstand drückt man mit estar aus: Está casada con Luis.
+a1:620	A1	verlieren	perder	IRREG		
+a1:621	A1	verstehen	entender	DE+IRREG		
+a1:622	A1	versuchen	intentar	KAT	SUBJ	Bei einem anderen Subjekt: Intenta que todos participen.
+a1:624	A1	vielleicht	tal vez	KAT	SUBJ	Tal vez kann bei Ungewissheit mit Subjuntivo stehen: Tal vez llegue mañana.
+a1:633	A1	voll	lleno	KAT	PREP	Der Inhalt steht mit de: El vaso está lleno de agua.
 a1:634	A1	vom	del	DE+ES	FORM	Del ist die Zusammenziehung aus de und el.
 a1:636	A1	vor	antes de • delante de	DE		
 a1:640	A1	wann	cuándo	ES	ACCENT	Direkte und indirekte Fragen verwenden cuándo mit Akzent.
-a1:642	A1	warten	esperar	ES	PAIR	Esperar kann warten und hoffen heißen; der Kontext entscheidet.
-a1:643	A1	warum	por qué	ES	ACCENT	Getrennt und mit Akzent in der Frage, porque in der Antwort.
+a1:642	A1	warten	esperar	ES+KAT	PAIR,PREP,SUBJ	Esperar kann warten und hoffen heißen; der Kontext entscheidet. | Auf ein Ereignis warten heißt esperar a que + Subjuntivo: Espera a que termine la reunión.
+a1:643	A1	warum	por qué	ES+KAT	ACCENT,PORPARA	Getrennt und mit Akzent in der Frage, porque in der Antwort. | ¿Por qué? fragt nach dem Grund: ¿Por qué llamas? ¿Para qué? fragt nach dem Zweck.
 a1:644	A1	was	qué	DE+ES	ACCENT	Direkte und indirekte Fragen verwenden qué mit Akzent.
 a1:652	A1	welcher	cuál	ES	ACCENT	Das Fragewort cuál trägt einen Akzent.
-a1:655	A1	wenn	si • cuando	DE		
+a1:655	A1	wenn	si • cuando	DE+KAT	SUBJ	Bei zukünftigem cuando steht Subjuntivo: Te aviso cuando llegue.
 a1:656	A1	wer	quién	DE+ES	ACCENT	Das Fragewort quién trägt einen Akzent.
 a1:657	A1	werden	convertirse en	DE+ES	FORM	Die neue Rolle oder Eigenschaft folgt nach en.
 a1:658	A1	Wetter	el tiempo	DE		
@@ -139,7 +176,8 @@ a1:660	A1	wie	cómo • cuánto	DE
 a1:668	A1	zu	a • en	DE		
 a1:671	A1	Zug	el tren	DE		
 a1:672	A1	zum	a	DE		
-a1:68	A1	baden	bañarse	DE		
+a1:673	A1	zumachen	cerrar	IRREG		
+a1:68	A1	baden	bañarse	DE+KAT	REFL	Bañar heißt jemanden baden, bañarse selbst baden: Nos bañamos en el mar.
 a1:687	A1	fernsehen	ver la televisión	DE		
 a1:688	A1	Fernsehen	la televisión	DE		
 a1:689	A1	Appetit	el apetito	DE		
@@ -153,8 +191,15 @@ a1:698	A1	Uhr	el reloj	DE
 a1:700	A1	einmal	una vez	DE		
 a1:701	A1	noch mal	una vez más	DE		
 a1:711	A1	Ausland	el extranjero	ES	USAGE	Das Ausland als Ort meist in der Wendung en el extranjero.
+a1:726	A1	duschen	ducharse	KAT	REFL	Ducharse heißt duschen: Me ducho por la mañana. Duchar heißt jemanden duschen.
+a1:743	A1	geschlossen	cerrado	KAT	SERESTAR	Für den Öffnungszustand steht estar: La tienda está cerrada.
+a1:744	A1	geöffnet	abierto	KAT	SERESTAR	Ser abierto kann aufgeschlossen heißen, estar abierto geöffnet: La tienda está abierta.
+a1:749	A1	kriegen	conseguir	IRREG		
+a1:756	A1	möchten	desear	KAT	SUBJ	Bei einem anderen Subjekt: Deseo que te recuperes pronto.
 a1:760	A1	plus	más	ES	ACCENT	Bei der Addition mit Akzent: dos más dos.
+a1:77	A1	beginnen	comenzar	IRREG		
 a1:78	A1	bei	en casa de • cerca de	DE		
+a1:780	A1	überweisen	transferir	IRREG		
 a1:85	A1	besser	mejor	ES	FORM	Unregelmäßiger Komparativ von bueno.
 a1:87	A1	Besuch	la visita	DE		
 a1:89	A1	besuchen	visitar	DE		
@@ -162,57 +207,91 @@ a1:91	A1	bis	hasta	DE
 a1:93	A1	bitte	por favor	DE		
 a1:94	A1	Bitte	la petición	DE		
 a1:97	A1	Bild	la imagen	ES	FORM	Das Wort erhält im Plural einen Akzent.
-a1:98	A1	bitten	pedir	ES	PAIR	Pedir heißt um etwas bitten. Preguntar heißt eine Frage stellen.
+a1:98	A1	bitten	pedir	ES+IRREG	PAIR	Pedir heißt um etwas bitten. Preguntar heißt eine Frage stellen.
 a2:0	A2	ab und zu	de vez en cuando	DE		
 a2:1018	A2	Note	la nota	DE		
 a2:1025	A2	Nummernschild	la matrícula	DE		
 a2:1028	A2	nutzen	aprovechar	DE		
+a2:1034	A2	obwohl	aunque	KAT	SUBJ	Aunque mit Indikativ stellt einen Fakt fest (aunque llueve), mit Subjuntivo lässt ihn offen (aunque llueva).
 a2:1045	A2	Ordnung	el orden	ES	GENDER	El orden ist die Ordnung. La orden ist der Befehl.
 a2:1061	A2	passieren	pasar	DE		
 a2:1063	A2	Patient	el/la paciente	DE		
 a2:1067	A2	Personal	el personal	DE		
+a2:107	A2	aufbrechen	partir • forzar	IRREG		
 a2:1077	A2	Pflaster	la • el tirita • adoquinado	DE		
+a2:108	A2	aufdrängen	imponer	IRREG		
 a2:1089	A2	Planet	el planeta	ES	GENDER	Planeta ist trotz der Endung -a männlich.
 a2:11	A2	absagen	cancelar	DE		
 a2:1109	A2	Prüfung	el examen	ES	FORM	Examen erhält im Plural exámenes einen Akzent.
 a2:1118	A2	Rad	la rueda	DE		
 a2:1122	A2	Rasen	el césped	DE		
-a2:1124	A2	raten	aconsejar • adivinar	DE		
+a2:1124	A2	raten	aconsejar • adivinar	DE+KAT	SUBJ	Beim Rat an andere steht Subjuntivo: Te aconsejo que descanses.
+a2:113	A2	auffordern	instar	KAT	PREP,SUBJ	Instar a + Infinitiv oder a que + Subjuntivo: Instaron al alcalde a que dimitiera.
 a2:1130	A2	rechnen	hacer cuentas	DE		
 a2:1142	A2	reichen	bastar • pasar	DE		
-a2:1163	A2	riechen	oler	DE		
+a2:115	A2	aufgeben	rendirse • entregar	IRREG		
+a2:116	A2	aufgehen	abrirse • salir	IRREG		
+a2:1163	A2	riechen	oler	DE+IRREG		
 a2:1170	A2	Rolle	el • el papel • rollo	DE		
+a2:1178	A2	ruhig	tranquilo	KAT	SERESTAR	Ser tranquilo beschreibt das Wesen, estar tranquilo den Zustand: Ahora estoy tranquilo.
+a2:1179	A2	rühren	remover	IRREG		
 a2:118	A2	aufheben	levantar • anular	DE		
+a2:1191	A2	satt	saciado	KAT	SERESTAR	Nach dem Essen verwendet man estar: Gracias, ya estoy saciado.
 a2:1192	A2	Satz	la oración	DE		
 a2:1202	A2	schalten	cambiar de marcha	DE		
 a2:1204	A2	scharf	afilado • picante	DE		
-a2:121	A2	aufhören	dejar de	ES	FORM	Dejar de steht vor dem Infinitiv der unterbrochenen Tätigkeit.
-a2:1214	A2	scheinen	brillar • parecer	DE		
+a2:121	A2	aufhören	dejar de	ES+KAT	FORM,PREP	Dejar de steht vor dem Infinitiv der unterbrochenen Tätigkeit. | Dejar de + Infinitiv heißt mit etwas aufhören: Dejó de fumar.
+a2:1214	A2	scheinen	brillar • parecer	DE+IRREG		
+a2:122	A2	aufklären	esclarecer	IRREG		
 a2:1227	A2	Schlange	la • la serpiente • cola	DE		
 a2:1228	A2	schließen	clausurar	DE		
 a2:1234	A2	Schloss	el • la castillo • cerradura	DE		
 a2:1254	A2	Schuld	la culpa	DE		
-a2:1260	A2	schwanger	embarazada	ES	FALSE	Embarazada bedeutet schwanger, nicht verlegen oder in Verlegenheit.
+a2:1260	A2	schwanger	embarazada	ES+KAT	FALSE,SERESTAR	Embarazada bedeutet schwanger, nicht verlegen oder in Verlegenheit. | Für schwanger steht estar: Está embarazada de tres meses.
 a2:1264	A2	schwer	pesado • difícil	DE		
 a2:127	A2	Auflage	la tirada	DE		
+a2:128	A2	auflösen	disolver	IRREG		
+a2:1280	A2	servieren	servir	IRREG		
+a2:1286	A2	sich ausziehen	desvestirse	IRREG		
 a2:1289	A2	sich befinden	hallarse	DE		
+a2:1290	A2	sich entschuldigen	disculparse	KAT	PREP	Die Person steht mit con oder ante, der Grund mit por: Me disculpé con Ana por el retraso.
+a2:1291	A2	sich erholen	descansar • recuperarse	KAT	PREP	Bei recuperarse nennt de die Krankheit: Se recupera de una gripe.
+a2:1293	A2	sich freuen	alegrarse	KAT	PREP,SUBJ	Bei Freude über etwas steht de: Me alegro de tu visita. Vor einem Nebensatz: Me alegro de que vengas.
+a2:1295	A2	sich fühlen	sentirse	IRREG		
+a2:1297	A2	sich interessieren	interesarse por	KAT	PREP	Das Interesse steht mit por: Se interesa por el arte.
+a2:1298	A2	sich schämen	avergonzarse	IRREG		
+a2:1299	A2	sich setzen	sentarse	IRREG		
 a2:13	A2	abschließen	cerrar con llave • concluir	DE		
+a2:130	A2	aufmerksam	atento	KAT	PREP,SERESTAR	Ser atento heißt aufmerksam oder zuvorkommend sein. Estar atento a heißt aufpassen: Está atento a las instrucciones.
+a2:1300	A2	sich treffen	encontrarse	IRREG		
+a2:1302	A2	sich umziehen	cambiarse de ropa	KAT	REFL	Cambiarse de ropa heißt sich umziehen: Me cambio de ropa antes de salir.
 a2:1303	A2	sich unterhalten	conversar	DE		
-a2:1304	A2	sich verabreden	quedar	ES	FORM	Quedar con bezeichnet eine verabredete Begegnung.
-a2:1319	A2	setzen	sentar	DE		
+a2:1304	A2	sich verabreden	quedar	ES+KAT	FORM,PREP	Quedar con bezeichnet eine verabredete Begegnung. | Quedar con alguien heißt sich verabreden: He quedado con Ana a las seis.
+a2:1305	A2	sich verabschieden	despedirse	IRREG		
+a2:1307	A2	sich verlieben	enamorarse	KAT	PREP	Die Person steht mit de: Se enamoró de Ana.
+a2:1309	A2	sich vorbereiten	prepararse	KAT	PREP	Das Ziel steht mit para: Se prepara para el examen.
+a2:1319	A2	setzen	sentar	DE+IRREG		
 a2:132	A2	Aufnahme	la • la admisión • grabación	DE		
-a2:1323	A2	sobald	en cuanto	DE		
+a2:1323	A2	sobald	en cuanto	DE+KAT	SUBJ	Bei einem künftigen Ereignis: En cuanto termine, te llamo.
+a2:1326	A2	solange	mientras	KAT	SUBJ	Mientras + Indikativ bei Gleichzeitigkeit (mientras cocinas), Subjuntivo bei einer Bedingung (mientras no llueva).
 a2:1329	A2	sondern	sino	ES	FORM	Sino berichtigt nach einer Verneinung. Pero drückt einen allgemeinen Gegensatz aus.
 a2:133	A2	aufnehmen	admitir	DE		
 a2:1334	A2	sonst	de lo contrario	DE		
-a2:1335	A2	sorgen	ocuparse de	ES	FORM	Die Person oder Sache folgt nach de.
+a2:1335	A2	sorgen	ocuparse de	ES+KAT	FORM,PREP	Die Person oder Sache folgt nach de. | Ocuparse de heißt sich um etwas kümmern: Me ocupo de los niños.
+a2:1369	A2	staunen	asombrarse	KAT	PREP,REFL	Staunen drückt man mit -se aus: Se asombró de la noticia. Asombrar heißt jemanden erstaunen.
 a2:1372	A2	stellen	colocar en posición vertical	DE		
+a2:1373	A2	stehen bleiben	detenerse	IRREG		
 a2:1376	A2	steigen	subir	DE		
 a2:138	A2	aufrichtig	sincero • franco	DE		
+a2:1380	A2	sterben	morir	IRREG		
+a2:1381	A2	steuern	conducir	IRREG		
 a2:1386	A2	stimmen	cuadrar • ser correcto	DE		
 a2:1388	A2	Stirn	la frente	ES	GENDER	La frente ist die Stirn. El frente bezeichnet etwa die militärische Front.
 a2:139	A2	aufrufen	llamar • instar	DE		
 a2:1390	A2	Stoff	la • la tela • sustancia	DE		
+a2:1391	A2	stolz	orgulloso	KAT	PREP,SERESTAR	Ser orgulloso beschreibt den Charakter, estar orgulloso de den Stolz auf etwas: Está orgullosa de su hijo.
+a2:1392	A2	stoppen	detener	IRREG		
+a2:140	A2	aufschieben	posponer	IRREG		
 a2:1409	A2	System	el sistema	ES	GENDER	Sistema ist trotz der Endung -a männlich.
 a2:1414	A2	Tafel	la • la pizarra • placa	DE		
 a2:1429	A2	Teil	la • la parte • pieza	DE		
@@ -221,77 +300,113 @@ a2:1438	A2	Thema	el tema	ES	GENDER	Tema ist trotz der Endung -a männlich.
 a2:1440	A2	Ticket	el • la billete • entrada	ES	PAIR	Billete für die Fahrt, entrada für den Zutritt.
 a2:1441	A2	tief	profundo • bajo	DE		
 a2:1447	A2	toll	estupendo	DE		
+a2:1453	A2	tot	muerto	KAT	SERESTAR	Für den Zustand tot steht estar: El árbol está muerto.
 a2:1456	A2	tragen	llevar	DE		
+a2:1458	A2	trainieren	entrenarse	KAT	REFL	Entrenarse heißt selbst trainieren: Se entrena cada día. Entrenar kann auch jemanden trainieren heißen.
 a2:146	A2	auftragen	encargar • aplicar	DE		
+a2:1465	A2	träumen	soñar	IRREG		
 a2:1467	A2	treffen	encontrarse con	DE		
-a2:147	A2	auftreten	aparecer	DE		
+a2:147	A2	auftreten	aparecer	DE+IRREG		
+a2:148	A2	aufwärmen	recalentar	IRREG		
+a2:1485	A2	übersetzen	traducir	IRREG		
 a2:1486	A2	übrig	restante	DE		
 a2:1487	A2	Übung	el • la ejercicio • práctica	DE		
 a2:149	A2	aufwenden	gastar	DE		
 a2:1490	A2	umsonst	gratis • en vano	DE+ES	PAIR	Gratis heißt kostenlos. En vano bezeichnet einen erfolglosen Versuch.
+a2:1493	A2	umziehen	mudarse	KAT	REFL	Mudarse heißt umziehen: Nos mudamos a Sevilla.
+a2:1499	A2	unmöglich	imposible	KAT	SUBJ	Bei einem Nebensatz steht Subjuntivo: Es imposible que lleguemos a tiempo.
+a2:15	A2	absteigen	bajarse • alojarse	KAT	PREP,REFL	Bajarse de + Verkehrsmittel heißt aussteigen: Nos bajamos del autobús.
 a2:150	A2	aufzeichnen	grabar	DE		
+a2:1508	A2	verbieten	prohibir	KAT	SUBJ	Bei einem Verbot mit Nebensatz: Prohibieron que entráramos.
 a2:1509	A2	verbinden	conectar • vendar	DE		
-a2:1518	A2	verlangen	pedir • exigir	DE		
+a2:1510	A2	verboten	prohibido	KAT	SERESTAR,SUBJ	Estar prohibido bezeichnet ein Verbot: Está prohibido fumar. Mit Nebensatz: Está prohibido que entren.
+a2:1518	A2	verlangen	pedir • exigir	DE+IRREG		
+a2:1521	A2	verrückt	loco	KAT	SERESTAR	Verrückt oder außer sich sein steht mit estar: Está loco de alegría.
+a2:1523	A2	verschwinden	desaparecer	IRREG		
 a2:1527	A2	Viertel	la cuarta parte	DE		
 a2:1539	A2	vorn[e]	delante	DE		
 a2:1542	A2	vorstellen	presentar	DE		
+a2:1546	A2	wach	despierto	KAT	SERESTAR	Ser despierto heißt aufgeweckt sein, estar despierto wach sein: Los niños ya están despiertos.
+a2:1547	A2	wachsen	crecer	IRREG		
 a2:1548	A2	Wagen	el • el coche • vagón	DE+ES	PAIR	Coche für das Auto; vagón für den Eisenbahnwagen.
-a2:1549	A2	wählen	elegir	DE		
+a2:1549	A2	wählen	elegir	DE+IRREG		
 a2:1553	A2	wahrscheinlich	probablemente	DE		
-a2:1569	A2	wehtun	doler	ES	FORM	Die schmerzende Stelle ist das Subjekt. Me duele la cabeza.
+a2:1557	A2	warnen	advertir	IRREG		
+a2:1563	A2	wecken	despertar	IRREG		
+a2:1566	A2	wegen	por	KAT	PORPARA	Por nennt einen Grund: No salimos por la lluvia. Para nennt ein Ziel: Salimos para comprar pan.
+a2:1569	A2	wehtun	doler	ES+IRREG	FORM	Die schmerzende Stelle ist das Subjekt. Me duele la cabeza.
+a2:157	A2	ausgraben	desenterrar	IRREG		
 a2:1575	A2	weit	lejano • amplio	DE		
 a2:1581	A2	Wert	el valor	DE		
+a2:1585	A2	wiederholen	repetir	IRREG		
 a2:1587	A2	wiegen	pesar	DE		
-a2:159	A2	aussteigen	bajarse • retirarse	DE		
-a2:1597	A2	ziehen	tirar de	DE+ES	FORM	Für das Ziehen an etwas steht tirar de.
+a2:159	A2	aussteigen	bajarse • retirarse	DE+KAT	PREP,REFL	Bajarse de + Verkehrsmittel: Me bajo del tren. Retirarse de heißt sich zurückziehen: Se retiró de la competición.
+a2:1597	A2	ziehen	tirar de	DE+ES+KAT	FORM,PREP	Für das Ziehen an etwas steht tirar de. | Beim Ziehen an etwas steht de: Tira de la cuerda.
 a2:16	A2	abstellen	colocar • apagar	DE		
+a2:1606	A2	zufrieden	satisfecho	KAT	PREP,SERESTAR	Zufriedenheit drückt man mit estar aus, der Bezug steht mit con: Estoy satisfecho con el resultado.
 a2:1612	A2	zunehmen	ganar peso	DE		
+a2:1614	A2	zurückgeben	devolver	IRREG		
+a2:1615	A2	zurückkommen	volver	IRREG		
 a2:1616	A2	zurzeit	actualmente	DE		
 a2:1619	A2	Zwilling	el gemelo	DE		
-a2:1622	A2	ansehen	mirar • ver	DE+ES	PAIR	Mirar betont den gerichteten Blick, ver das Ansehen etwa eines Films.
+a2:162	A2	austrinken	beberse entero	KAT	REFL	Beberse betont hier den vollständigen Konsum: Se bebió todo el vaso de agua.
+a2:1622	A2	ansehen	mirar • ver	DE+ES+IRREG	PAIR	Mirar betont den gerichteten Blick, ver das Ansehen etwa eines Films.
 a2:1631	A2	noch	aún	DE+ES	ACCENT	Mit Akzent in der Bedeutung todavía.
 a2:1632	A2	erst	apenas • no antes de	DE		
 a2:1634	A2	über	sobre • por encima de	DE		
 a2:1635	A2	drin / drinnen	dentro	DE		
 a2:1636	A2	gleich	igual	DE		
 a2:1637	A2	auch	asimismo	DE		
+a2:1645	A2	ausgehen	salir	IRREG		
 a2:165	A2	auswählen	seleccionar	DE		
+a2:1661	A2	diskutieren	discutir	KAT	PREP	Diskutieren mit con für die Person und sobre für das Thema: Discutí con Ana sobre el precio.
 a2:1663	A2	Ehepartner	el/la cónyuge	ES	FORM	Cónyuge wird mit g geschrieben und ist für beide Geschlechter gleich.
 a2:1678	A2	hoffentlich	ojalá	ES	FORM	Auf ojalá folgt für einen Wunsch ein Verb im Subjuntivo.
-a2:169	A2	ausziehen	quitarse • mudarse	DE		
+a2:1680	A2	komisch	raro	KAT	SERESTAR	Ser raro heißt sonderbar sein, estar raro sich ungewohnt verhalten: Hoy estás raro.
+a2:1681	A2	kontrollieren	comprobar	IRREG		
+a2:1686	A2	leidtun	lamentar	KAT	SUBJ	Bedauern über etwas mit Subjuntivo: Lamento que no puedas venir.
+a2:169	A2	ausziehen	quitarse • mudarse	DE+KAT	REFL	Quitarse la chaqueta heißt die Jacke ausziehen. Mudarse heißt den Wohnort wechseln: Me mudo a Bilbao.
 a2:1693	A2	montags	los lunes	ES	USAGE	Der Plural mit Artikel bezeichnet eine regelmäßige Wiederholung.
 a2:1707	A2	Radio	la radio	ES	GENDER	In Spanien heißt auch das Empfangsgerät gewöhnlich la radio.
+a2:1755	A2	zeigen	mostrar	IRREG		
 a2:187	A2	Bahn	el • la ferrocarril • pista	DE		
 a2:193	A2	Band	la • el cinta • cordón	DE		
 a2:194	A2	Bank	el banco	DE		
-a2:206	A2	bauen	construir • fabricar	DE		
+a2:20	A2	abwesend	ausente	KAT	SERESTAR	Estar ausente bezeichnet Abwesenheit: Hoy está ausente. Estuvo ausente toda la semana.
+a2:206	A2	bauen	construir • fabricar	DE+IRREG		
 a2:207	A2	Bauer	el campesino	DE		
 a2:211	A2	Becher	el • la vaso • taza	DE		
-a2:213	A2	bedienen	atender	DE		
+a2:213	A2	bedienen	atender	DE+IRREG		
 a2:214	A2	Bedienung	la atención	DE		
-a2:221	A2	behalten	conservar • recordar	DE		
+a2:221	A2	behalten	conservar • recordar	DE+IRREG		
 a2:222	A2	beinahe	por poco	DE		
+a2:223	A2	beißen	morder	IRREG		
 a2:224	A2	bekannt	conocido	DE		
+a2:235	A2	beschreiben	describir	IRREG		
+a2:238	A2	besitzen	poseer	IRREG		
 a2:24	A2	Adler	el águila	ES	GENDER	Águila ist feminin. Im Plural las águilas.
 a2:242	A2	bestellen	encargar	DE		
 a2:244	A2	bestimmt	sin duda	DE		
+a2:248	A2	bevor	antes de que	KAT	SUBJ	Antes de que verlangt den Subjuntivo: Cierra la ventana antes de que llueva.
 a2:255	A2	Birne	la • la pera • bombilla	DE		
 a2:257	A2	Bitte	el ruego	DE		
 a2:258	A2	bitter	amargo	DE		
+a2:264	A2	blühen	florecer	IRREG		
+a2:27	A2	ähnlich	similar	KAT	PREP	Beim Vergleich steht a: Este modelo es similar al anterior.
 a2:272	A2	Boden	el • la suelo • tierra	DE		
 a2:276	A2	borgen	pedir prestado • prestar	DE+ES	PAIR	Pedir prestado heißt ausleihen als Empfänger, prestar heißt verleihen.
-a2:277	A2	böse	malvado • enfadado	DE+ES	PAIR	Malvado beschreibt Bosheit, enfadado den Zustand des Ärgers.
+a2:277	A2	böse	malvado • enfadado	DE+ES+KAT	PAIR,SERESTAR	Malvado beschreibt Bosheit, enfadado den Zustand des Ärgers. | Charakter und Gefühlszustand haben eigene Formen: Es malvado. Está enfadado con su hermano.
 a2:285	A2	brav	obediente	DE		
 a2:289	A2	brennen	arder	DE		
 a2:297	A2	Buchladen	la librería	ES	FALSE	Librería ist ein Buchladen. Eine Bibliothek heißt biblioteca.
 a2:307	A2	Charakter	el carácter	ES	FORM	Im Plural caracteres wandert die Betonung.
 a2:315	A2	dabei	presente	DE		
-a2:318	A2	dafür	para eso • en cambio	DE		
+a2:318	A2	dafür	para eso • en cambio	DE+KAT	PORPARA	Para eso nennt einen Zweck: Compré una llave para eso. Por eso nennt die Folge: Por eso me fui.
 a2:321	A2	damit	con eso	DE		
 a2:323	A2	Dank	la gratitud	DE		
 a2:324	A2	darauf	encima • después	DE		
 a2:325	A2	darüber	sobre eso	DE		
-a2:326	A2	darum	por eso	DE		
+a2:326	A2	darum	por eso	DE+KAT	PORPARA	Por eso leitet eine Folge ein: Llovía. Por eso nos quedamos en casa. Para eso nennt einen Zweck.
 a2:328	A2	davon	de eso	DE		
 a2:330	A2	dazu	para eso	DE		
 a2:331	A2	Decke	la manta	DE		
@@ -304,56 +419,81 @@ a2:35	A2	ändern	modificar • cambiar	DE
 a2:353	A2	drehen	girar	DE		
 a2:360	A2	drücken	presionar	DE		
 a2:364	A2	dünn	fino	DE		
-a2:365	A2	durch	a través de	DE		
+a2:365	A2	durch	a través de	DE+KAT	PORPARA	Durch einen Ort oder über einen Kanal steht oft por: Pasamos por el túnel. Lo envié por correo.
 a2:369	A2	eben	hace un momento	DE		
 a2:377	A2	ehrlich	honesto • sincero	DE		
 a2:378	A2	eigentlich	en realidad	DE		
-a2:387	A2	einladen	invitar	DE		
-a2:391	A2	einschalten	encender	DE		
-a2:393	A2	einschlafen	dormirse • entumecerse	DE		
+a2:387	A2	einladen	invitar	DE+KAT	PREP	Invitar a + Infinitiv: Te invito a cenar.
+a2:391	A2	einschalten	encender	DE+IRREG		
+a2:392	A2	einschenken	verter	IRREG		
+a2:393	A2	einschlafen	dormirse • entumecerse	DE+IRREG		
+a2:397	A2	einverstanden	de acuerdo	KAT	SERESTAR	Für Zustimmung steht estar: Estoy de acuerdo contigo.
+a2:407	A2	empfehlen	recomendar	IRREG		
 a2:41	A2	angewandt	aplicado • práctico	DE		
 a2:410	A2	eng	estrecho • apretado	DE		
-a2:418	A2	erfahren	enterarse • experimentar	DE		
+a2:412	A2	entdecken	descubrir	IRREG		
+a2:418	A2	erfahren	enterarse • experimentar	DE+KAT	PREP,REFL	Enterarse de heißt von etwas erfahren: Me enteré de la noticia.
 a2:419	A2	Erfolg	el éxito	ES	FALSE	Éxito bedeutet Erfolg. Ein Ausgang heißt salida.
 a2:42	A2	angreifen	atacar	DE		
-a2:420	A2	erinnern	recordar	DE		
+a2:420	A2	erinnern	recordar	DE+IRREG		
+a2:423	A2	erkennen	reconocer • comprender	IRREG		
+a2:425	A2	erlauben	permitir	KAT	SUBJ	Bei einem anderen Subjekt: Permito que los niños jueguen aquí.
+a2:431	A2	erwärmen	calentar	IRREG		
+a2:433	A2	erzählen	contar	IRREG		
 a2:439	A2	etwa	alrededor de	DE		
 a2:44	A2	Anhänger	el • el remolque • partidario	DE		
 a2:444	A2	Fach	el • la compartimento • asignatura	DE		
 a2:45	A2	anheizen	encender el fuego	DE		
 a2:455	A2	Fall	el caso	DE		
+a2:456	A2	fallen	caer	IRREG		
+a2:457	A2	falten	plegar	IRREG		
 a2:46	A2	Anker	el ancla	ES	GENDER	Ancla ist feminin. Im Plural las anclas.
+a2:461	A2	färben	teñir	IRREG		
 a2:467	A2	fehlen	faltar	DE		
+a2:479	A2	bereit	dispuesto	KAT	PREP,SERESTAR	Bereitschaft mit estar dispuesto a: Estoy dispuesta a cambiar de opinión.
+a2:48	A2	anklagen	acusar	KAT	PREP	Der Vorwurf steht mit de: Lo acusaron de fraude.
 a2:481	A2	fest	duro	DE		
 a2:484	A2	Feuer	el • el fuego • incendio	DE		
-a2:5	A2	abgeben	entregar • devolver	DE		
-a2:508	A2	folgen	seguir	DE		
+a2:49	A2	ankleiden	vestir	IRREG		
+a2:5	A2	abgeben	entregar • devolver	DE+IRREG		
+a2:508	A2	folgen	seguir	DE+IRREG		
+a2:514	A2	fortgehen	marcharse	KAT	REFL	Marcharse heißt weggehen: Me marcho a las ocho. Marchar kann marschieren heißen.
+a2:531	A2	froh	contento	KAT	PREP,SERESTAR	Estar contento nennt einen Zustand, mit con steht der Anlass: Estoy contenta con el resultado.
+a2:538	A2	fühlen	sentir	IRREG		
 a2:539	A2	führen	guiar	DE		
 a2:55	A2	anlegen	aplicar	DE		
 a2:551	A2	Gang	el • el pasillo • plato	DE		
 a2:553	A2	gar	en absoluto	DE		
 a2:557	A2	Gas	el gas	DE		
-a2:57	A2	anmelden	inscribir • registrar	DE		
+a2:57	A2	anmelden	inscribir • registrar	DE+IRREG		
 a2:570	A2	gegenüber	frente a • en comparación con	DE		
-a2:572	A2	gehören	pertenecer	DE		
+a2:572	A2	gehören	pertenecer	DE+IRREG		
 a2:576	A2	genau	exacto	DE		
 a2:579	A2	gerade	recto	DE		
 a2:584	A2	Geschmack	el • el sabor • gusto	ES	PAIR	Sabor für den Geschmack einer Speise, gusto für persönlichen Geschmack.
 a2:591	A2	gewinnen	triunfar	DE		
-a2:594	A2	gießen	regar • verter	DE		
+a2:594	A2	gießen	regar • verter	DE+IRREG		
 a2:599	A2	Gott	el dios	DE		
+a2:602	A2	gratulieren	felicitar	KAT	PREP	Der Anlass steht mit por: Te felicito por tu ascenso.
 a2:606	A2	Grund	el motivo	DE		
+a2:62	A2	anpassen	adaptar	KAT	PREP	Adaptar algo a algo: Adaptamos el curso a las necesidades del grupo.
 a2:63	A2	anstecken	prender • contagiar	DE		
-a2:631	A2	hängen	colgar	DE		
+a2:631	A2	hängen	colgar	DE+IRREG		
+a2:635	A2	hässlich	feo	KAT	SERESTAR	Ser feo beschreibt das Aussehen, estar feo den momentanen Eindruck: La fachada está fea.
 a2:641	A2	Hausfrau	el ama de casa	ES	GENDER	Ama de casa ist feminin. Im Plural las amas de casa.
-a2:65	A2	anstellen	encender • contratar	DE		
+a2:65	A2	anstellen	encender • contratar	DE+IRREG		
 a2:67	A2	anstrengend	agotador • estresante	DE		
+a2:670	A2	hinfallen	caerse	IRREG		
 a2:676	A2	hoffen	esperar	ES	FORM	Esperar que mit Subjuntivo drückt Hoffnung aus.
 a2:681	A2	Holz	la madera	DE		
 a2:693	A2	Hunger	el hambre	ES	GENDER	Hambre ist trotz el feminin.
+a2:704	A2	informieren	informar	KAT	PREP	Das Thema steht mit de oder sobre: Nos informaron del cambio de horario.
 a2:716	A2	irgendein	alguno	ES	FORM	Vor einem männlichen Singularnomen steht algún.
 a2:725	A2	je	alguna vez	DE		
+a2:751	A2	kalt	frío	KAT	SERESTAR	Ser frío beschreibt etwa den Charakter, estar frío die Temperatur: El café está frío.
 a2:754	A2	Kamm	el peine	DE		
+a2:762	A2	kaputt	roto	KAT	SERESTAR	Für kaputt steht estar: El móvil está roto.
+a2:763	A2	kaputtgehen	estropearse	KAT	REFL	Estropearse heißt kaputtgehen: Se estropeó la lavadora. Estropear heißt etwas kaputt machen.
 a2:782	A2	kaum	apenas	DE		
 a2:785	A2	Keller	el sótano	DE		
 a2:790	A2	Kerl	el hombre	DE		
@@ -364,76 +504,110 @@ a2:795	A2	Kinderfunk	el programa infantil de radio	DE
 a2:797	A2	Kinderwagen	el cochecito de bebé	DE		
 a2:798	A2	Kindheit	la infancia	DE		
 a2:799	A2	Kino	el cine	DE		
-a2:8	A2	holen	traer • ir a buscar	DE		
+a2:8	A2	holen	traer • ir a buscar	DE+IRREG		
 a2:800	A2	Kiosk	el quiosco	DE		
 a2:801	A2	Kirsche	la cereza	DE		
 a2:802	A2	Kissen	la • el almohada • cojín	DE		
 a2:803	A2	Kissenbezug	la funda de almohada	DE		
 a2:807	A2	kleben	pegar	DE		
+a2:815	A2	klicken	clicar	KAT	PREP	Beim Anklicken steht en: Clica en el enlace.
+a2:817	A2	klingeln	sonar	IRREG		
 a2:835	A2	Körper	el cuerpo	DE		
 a2:839	A2	Kraft	la fuerza	DE		
+a2:841	A2	krank	enfermo	KAT	SERESTAR	Estar enfermo bezeichnet den Krankheitszustand: Estoy enfermo y me quedo en casa.
 a2:852	A2	Kunst	el arte	ES	FORM	Im Singular gewöhnlich el arte, im Plural meist las artes.
 a2:854	A2	kurz	corto	DE		
 a2:859	A2	Landkarte	el mapa	ES	GENDER	Mapa ist trotz der Endung -a männlich.
-a2:876	A2	leiden	sufrir	DE		
+a2:866	A2	lebendig	vivo	KAT	SERESTAR	Ser vivo kann aufgeweckt heißen. Estar vivo bedeutet am Leben sein: El perro todavía está vivo.
+a2:871	A2	ledig	soltero	KAT	SERESTAR	Für den Familienstand ist estar üblich: Está soltero.
+a2:874	A2	lehren	enseñar	KAT	PREP	Die erlernte Handlung steht mit a + Infinitiv: Enseña a los niños a nadar.
+a2:876	A2	leiden	sufrir	DE+KAT	PREP	Bei einer Krankheit steht oft de: Sufre de asma.
 a2:877	A2	leihen	prestar • pedir prestado	DE+ES	PAIR	Prestar für Verleihen, pedir prestado für Ausleihen als Empfänger.
 a2:879	A2	Leiter	el jefe	DE		
 a2:88	A2	Art	la modalidad	DE		
 a2:880	A2	Leitung	la jefatura	DE		
+a2:883	A2	leuchten	lucir	IRREG		
 a2:888	A2	liegen	estar tumbado • estar situado	DE		
 a2:889	A2	legen	colocar en posición horizontal	DE		
 a2:898	A2	los	suelto	DE		
-a2:9	A2	bringen	traer • entregar	DE		
+a2:9	A2	bringen	traer • entregar	DE+IRREG		
 a2:90	A2	Artikel	el artículo	DE		
+a2:903	A2	lügen	mentir	IRREG		
 a2:927	A2	meinen	opinar	DE		
 a2:93	A2	Aschenputtel	la Cenicienta	DE		
 a2:935	A2	merken	notar • memorizar	DE		
+a2:936	A2	messen	medir	IRREG		
+a2:947	A2	mitmachen	participar	KAT	PREP	Die Veranstaltung steht mit en: Participamos en el concurso.
 a2:95	A2	Asthma	el asma	ES	GENDER	Asma ist trotz el feminin.
+a2:957	A2	möglich	posible	KAT	SUBJ	Es posible que verlangt den Subjuntivo: Es posible que nieve mañana.
 a2:974	A2	na gut	está bien	DE		
+a2:977	A2	nachdenken	reflexionar	KAT	PREP	Das Thema steht häufig mit sobre: Reflexionó sobre sus errores.
+a2:985	A2	nachts	por la noche	KAT	PORPARA	Tagesabschnitt mit por: Trabajo por la noche. Uhrzeit mit a: Empiezo a las once.
+a2:986	A2	nackt	desnudo	KAT	SERESTAR	Den Zustand nackt drückt man mit estar aus: El niño estaba desnudo.
 a2:988	A2	Nagel	la • el uña • clavo	DE		
+b1:1021	B1	gefüllt	relleno	KAT	PREP	Die Füllung steht mit de: Es una empanada rellena de atún.
 b1:1027	B1	Gehalt	el sueldo	DE		
 b1:1028	B1	Gehalt	el contenido	DE		
+b1:1033	B1	gehorchen	obedecer	IRREG		
+b1:104	B1	als ob	como si	KAT	SUBJ	Como si steht mit Imperfekt oder Plusquamperfekt des Subjuntivo: Habla como si lo supiera todo.
 b1:1049	B1	gelten	estar vigente	DE		
 b1:1051	B1	gemein	mezquino	DE		
+b1:1061	B1	genießen	disfrutar	KAT	PREP	Beim Genießen ist disfrutar de üblich: Disfrutamos de las vacaciones.
+b1:1064	B1	genügend	suficiente	KAT	SUBJ	Bei einem Nebensatz: Es suficiente que firmes aquí.
 b1:1067	B1	Gerät	el dispositivo	DE		
+b1:107	B1	amüsieren	divertir	IRREG		
+b1:108	B1	sich amüsieren	divertirse	IRREG		
 b1:1086	B1	Geschlecht	el sexo	DE		
 b1:1088	B1	Gesellschaft	la sociedad	DE		
 b1:1090	B1	Gespenst	el fantasma	ES	GENDER	Fantasma ist hier trotz der Endung -a männlich.
 b1:1105	B1	Gewinn	la ganancia	DE		
 b1:1106	B1	gewiss	cierto	DE		
-b1:1110	B1	sich gewöhnen	acostumbrarse a	DE		
+b1:1110	B1	sich gewöhnen	acostumbrarse a	DE+KAT	PREP	Acostumbrarse a + Nomen oder Infinitiv: Se acostumbró a madrugar.
 b1:1112	B1	Gift	el veneno	ES	FALSE	Das deutsche Gift heißt veneno. Ein Geschenk heißt regalo.
 b1:1115	B1	Gitter	la • la rejilla • reja	DE		
+b1:1122	B1	gleichen	parecerse	IRREG		
+b1:114	B1	angrenzen	lindar con	KAT	PREP	Die Grenze steht mit con: España linda con Francia.
 b1:1140	B1	greifen	agarrar	DE		
+b1:1141	B1	grenzen	colindar con	KAT	PREP	Das Nachbargebiet steht mit con: La finca colinda con el bosque.
 b1:1144	B1	Griff	el • la mango • asa	DE		
 b1:1165	B1	Gut	el bien	DE		
 b1:119	B1	Anlage	la instalación	DE		
 b1:1193	B1	handeln	actuar	DE		
 b1:1194	B1	Handgriff	la maniobra	DE		
 b1:1199	B1	Harfe	el arpa	ES	GENDER	Arpa ist feminin. Im Plural las arpas.
+b1:1205	B1	hassen	odiar	KAT	SUBJ	Bei Abneigung mit Nebensatz: Odio que me interrumpan.
 b1:1208	B1	Haufen	el montón	DE		
 b1:1242	B1	Henkel	el asa	ES	GENDER	Asa ist feminin. Im Plural las asas.
 b1:1247	B1	herausgeben	editar	DE		
 b1:1276	B1	Hinweis	la indicación	DE		
+b1:130	B1	anregen	sugerir	IRREG		
 b1:1305	B1	Homosexuelle	el/la homosexual	DE		
 b1:1309	B1	horchen	prestar oído	DE		
 b1:1312	B1	Hörsaal	el aula	ES	GENDER	Aula ist feminin. Im Plural las aulas.
 b1:1314	B1	Hort	el centro extraescolar	DE		
 b1:1329	B1	Hupe	el claxon	DE		
 b1:1333	B1	hüten	guardar	DE		
+b1:1339	B1	ihrerseits	por su parte	KAT	PORPARA	Por su parte leitet den eigenen Beitrag ein: El director, por su parte, pidió más tiempo.
+b1:1346	B1	impfen	vacunar	KAT	PREP	Die Krankheit steht mit contra: Vacunaron a los niños contra el sarampión.
 b1:1371	B1	innerhalb	dentro de	DE		
 b1:139	B1	Anschlag	el atentado	DE		
-b1:1397	B1	sich irren	equivocarse	DE		
+b1:1392	B1	investieren	invertir	IRREG		
+b1:1397	B1	sich irren	equivocarse	DE+KAT	REFL	Sich irren heißt equivocarse: Me equivoqué de número. Equivocar kann verwechseln heißen.
 b1:140	B1	Anschluss	la conexión	DE		
 b1:1406	B1	jagen	cazar	DE		
 b1:1414	B1	Jahrgang	el año de publicación	DE		
+b1:1418	B1	jammern	lamentarse	KAT	REFL	Lamentarse heißt klagen: Se lamenta de su suerte. Lamentar heißt bedauern.
 b1:143	B1	Ansehen	la reputación	DE		
 b1:1433	B1	Jünger	el • el discípulo • seguidor	DE		
 b1:1444	B1	Kader	la • el plantilla • núcleo	DE		
+b1:1460	B1	kämpfen	luchar	KAT	PREP	Das Ziel steht mit por, der Gegner mit contra: Luchan por sus derechos y contra la discriminación.
 b1:1468	B1	Kapital	el capital	ES	GENDER	El capital ist das Vermögen, la capital die Hauptstadt.
+b1:149	B1	anstiften	instigar	KAT	PREP,SUBJ	Instigar a + Infinitiv oder a que + Subjuntivo: Los instigó a que protestaran.
 b1:1497	B1	Kern	el núcleo	DE		
 b1:1503	B1	Kiefer	la mandíbula	DE		
-b1:1508	B1	kippen	volcar	DE		
+b1:1508	B1	kippen	volcar	DE+IRREG		
+b1:1518	B1	klarkommen	arreglárselas	KAT	REFL	Arreglárselas heißt zurechtkommen: Me las arreglo solo. Arreglar heißt etwa reparieren.
+b1:152	B1	sich anstrengen	esforzarse	IRREG		
 b1:1532	B1	Klima	el clima	ES	GENDER	Clima ist trotz der Endung -a männlich.
 b1:1545	B1	knapp	escaso • justo	DE		
 b1:1567	B1	Komet	el cometa	ES	GENDER	El cometa ist der Himmelskörper. La cometa ist der Flugdrachen.
@@ -441,13 +615,17 @@ b1:1569	B1	Komma	la coma	ES	GENDER	La coma ist das Satzzeichen. El coma ist der 
 b1:157	B1	Antrag	la instancia	DE		
 b1:1570	B1	Kommando	la orden	DE+ES	GENDER	La orden ist der Befehl. El orden ist die Ordnung.
 b1:1583	B1	Können	la habilidad	DE		
+b1:160	B1	anweisen	instruir	IRREG		
 b1:1609	B1	Kraftwerk	la central eléctrica	DE		
+b1:1635	B1	kriechen	arrastrarse	KAT	REFL	Für kriechen steht arrastrarse: El bebé se arrastra por el suelo. Arrastrar heißt ziehen oder schleifen.
+b1:1658	B1	sich kümmern	cuidar de	KAT	PREP	Beim Kümmern um jemanden steht cuidar de: Cuida de sus abuelos.
 b1:1659	B1	Kunde	el/la cliente	DE		
 b1:1660	B1	Kunde	la noticia	DE		
 b1:1664	B1	kündigen	dimitir	DE		
 b1:1674	B1	kuppeln	acoplar	DE		
 b1:1678	B1	Kurs	el curso	DE		
 b1:1681	B1	Kürze	la brevedad	DE		
+b1:1689	B1	kuscheln	acurrucarse	KAT	REFL	Sich ankuscheln heißt acurrucarse: El niño se acurrucó junto a su madre.
 b1:1703	B1	Lager	el almacén	DE		
 b1:1707	B1	Hörer	el/la oyente	DE		
 b1:1709	B1	Kante	la arista	DE		
@@ -458,144 +636,253 @@ b1:1735	B1	Laut	el sonido del habla	DE
 b1:1760	B1	leisten	realizar	DE		
 b1:1761	B1	Leistung	el logro	DE		
 b1:1777	B1	liegen lassen	dejarse	ES	FORM	Dejarse algo en un lugar kann bedeuten, es dort versehentlich liegen zu lassen.
+b1:1788	B1	locken	tentar	IRREG		
 b1:1797	B1	Los	el • la billete • suerte	DE		
 b1:18	B1	anbauen	cultivar	DE		
-b1:1800	B1	lösen	resolver	DE		
+b1:1800	B1	lösen	resolver	DE+IRREG		
+b1:1801	B1	loslassen	soltar	IRREG		
 b1:1802	B1	Lösung	la solución	DE		
 b1:1813	B1	Macht	la potestad	DE		
+b1:1816	B1	mähen	segar	IRREG		
+b1:1817	B1	mahlen	moler	IRREG		
 b1:1843	B1	Maß	la medida	DE		
+b1:1860	B1	meinetwegen	por mí	KAT	PORPARA	Por mí heißt hier meinetwegen: Por mí, podemos salir ya. Para mí kennzeichnet eine persönliche Sicht.
 b1:1870	B1	Messe	la feria de muestras	DE		
 b1:191	B1	Auftrag	el encargo	DE		
-b1:1940	B1	nachdem	después de que	DE		
+b1:1913	B1	motivieren	motivar	KAT	PREP	Motivar a + Infinitiv: La profesora motiva a sus alumnos a leer.
+b1:1940	B1	nachdem	después de que	DE+KAT	SUBJ	Bei einem künftigen Ereignis: Salimos después de que termine la reunión.
 b1:1942	B1	Nachfrage	la demanda	DE		
 b1:1943	B1	nachgeben	ceder	DE		
+b1:1955	B1	nagen	roer	IRREG		
+b1:1956	B1	sich nähern	acercarse	KAT	PREP	Beim Ziel der Annäherung steht a: Se acercó a la ventana.
 b1:196	B1	aufführen	escenificar	DE		
+b1:1969	B1	necken	burlarse	KAT	PREP	Die Zielperson des Spotts steht mit de: Se burlaron de él.
 b1:1971	B1	neigen	tender a	DE		
 b1:1972	B1	Neigung	la inclinación	DE		
-b1:198	B1	sich aufhalten	permanecer	DE		
+b1:198	B1	sich aufhalten	permanecer	DE+IRREG		
+b1:1982	B1	niederknien	arrodillarse	KAT	REFL	Arrodillarse heißt niederknien: Se arrodilló. Arrodillar heißt jemanden zum Knien bringen.
 b1:1992	B1	Not	la penuria	DE		
-b1:1998	B1	nüchtern	sobrio	DE		
+b1:1997	B1	notwendig	imprescindible	KAT	SUBJ	Bei einem Nebensatz steht Subjuntivo: Es imprescindible que vengas.
+b1:1998	B1	nüchtern	sobrio	DE+KAT	SERESTAR	Ser sobrio heißt maßvoll oder schlicht sein, estar sobrio nüchtern sein: Ahora está sobrio.
+b1:200	B1	sich aufregen	alterarse	KAT	REFL	Alterarse heißt sich aufregen: No te alteres. Alterar heißt jemanden aufregen oder etwas verändern.
 b1:2000	B1	Nutzen	el beneficio	DE		
 b1:2009	B1	Objekt	el objeto	DE		
 b1:2020	B1	Ohnmacht	el desmayo	DE		
 b1:2033	B1	Opfer	la víctima	ES	GENDER	Víctima bleibt auch bei einem männlichen Opfer feminin.
 b1:2034	B1	opfern	sacrificar	DE		
 b1:2041	B1	sich orientieren	orientarse	DE		
+b1:2048	B1	paarweise	por parejas	KAT	PORPARA	Por drückt hier die Gruppierung aus: Trabajad por parejas.
 b1:2058	B1	Papst	el papa	ES	GENDER	El papa ist der Papst. La papa bezeichnet in manchen Regionen die Kartoffel.
+b1:207	B1	sich äußern	expresarse	KAT	REFL	Expresarse heißt sich ausdrücken: Se expresa con claridad. Expresar heißt etwas ausdrücken.
 b1:2079	B1	Periode	el periodo	DE		
 b1:209	B1	Aussicht	la • la vista • perspectiva	DE		
 b1:2098	B1	pflegen	cuidar	DE		
 b1:211	B1	Aussprache	la pronunciación	DE		
 b1:2129	B1	pochen	dar golpes	DE		
-b1:213	B1	ausstellen	expedir • exponer	DE		
+b1:213	B1	ausstellen	expedir • exponer	DE+IRREG		
 b1:2148	B1	Posten	el puesto	DE		
 b1:2164	B1	Probe	la • el muestra • ensayo	DE		
+b1:2166	B1	produzieren	producir	IRREG		
+b1:2174	B1	protestieren	protestar	KAT	PREP	Der Gegenstand des Protests steht mit contra: Protestaron contra la subida de precios.
 b1:218	B1	ausüben	ejercer	DE		
 b1:22	B1	angeben	indicar	DE		
+b1:2204	B1	sich rächen	vengarse	KAT	PREP	Die Zielperson steht mit de, der Grund mit por: Se vengó de él por la ofensa.
+b1:2210	B1	ragen	sobresalir	IRREG		
 b1:2212	B1	Rang	el rango	DE		
 b1:2215	B1	rasen	ir a toda velocidad	DE		
 b1:2224	B1	Rate	la cuota	DE		
 b1:2234	B1	räumen	despejar	DE		
 b1:2236	B1	Rausch	la embriaguez	DE		
+b1:2239	B1	reagieren	reaccionar	KAT	PREP	Der Auslöser steht mit a oder ante: Reaccionó a la noticia con calma.
 b1:225	B1	Auszug	el extracto	DE		
 b1:2251	B1	regeln	organizar • regular	DE		
-b1:2275	B1	reißen	rasgar • rasgarse	DE		
+b1:2264	B1	reif	maduro	KAT	SERESTAR	Estar maduro bezeichnet reifes Obst, ser maduro persönliche Reife: El melocotón está maduro.
+b1:2275	B1	reißen	rasgar • rasgarse	DE+KAT	REFL	Rasgar heißt zerreißen, rasgarse von selbst oder versehentlich reißen: Se me rasgó la camisa.
 b1:2278	B1	reizen	irritar	DE		
 b1:231	B1	Axt	el hacha	ES	GENDER	Hacha ist feminin. Im Plural las hachas.
-b1:2330	B1	rollen	rodar	DE		
-b1:2335	B1	rösten	tostar	DE		
+b1:2322	B1	riskieren	arriesgarse	KAT	PREP,REFL	Arriesgarse a + Infinitiv heißt etwas riskieren: Se arriesga a perder el empleo.
+b1:2330	B1	rollen	rodar	DE+IRREG		
+b1:2334	B1	rosten	oxidarse	KAT	REFL	Oxidarse heißt rosten: El hierro se oxida. Oxidar heißt eine Oxidation bewirken.
+b1:2335	B1	rösten	tostar	DE+IRREG		
 b1:2353	B1	ruhen	reposar	DE		
 b1:2365	B1	rüsten	prepararse • armarse	DE		
 b1:2369	B1	Saat	la • la simiente • siembra	DE		
+b1:2372	B1	säen	sembrar	IRREG		
+b1:2401	B1	schädlich	dañino	KAT	PREP	Die betroffene Sache steht mit para: Es dañino para la salud.
 b1:2404	B1	Schale	la cáscara	DE		
+b1:2406	B1	schallen	resonar	IRREG		
 b1:2426	B1	Schicht	la capa	DE		
 b1:2435	B1	Schimmel	el moho	DE		
+b1:2436	B1	schimmern	relucir	IRREG		
 b1:2446	B1	Schlag	el golpe	DE		
 b1:2457	B1	schleifen	lijar	DE		
 b1:246	B1	Bau	la construcción	DE		
-b1:2477	B1	schmelzen	derretirse	DE		
+b1:2477	B1	schmelzen	derretirse	DE+IRREG		
 b1:2483	B1	schmieren	untar	DE		
 b1:2487	B1	schmücken	adornar	DE		
 b1:2499	B1	Schnitt	el corte	DE		
-b1:2526	B1	schuldig	culpable	DE		
-b1:2537	B1	schützen	proteger	DE		
+b1:2526	B1	schuldig	culpable	DE+KAT	PREP	Die Tat steht mit de: Es culpable de fraude.
+b1:2537	B1	schützen	proteger	DE+KAT	PREP	Die Gefahr steht mit de oder contra: Esta crema protege la piel del sol.
+b1:254	B1	beauftragen	encomendar	IRREG		
 b1:2545	B1	schwanken	fluctuar	DE		
-b1:2562	B1	schwindeln	engañar • marearse	DE		
+b1:255	B1	beben	estremecerse	IRREG		
+b1:2553	B1	schwellen	hincharse	KAT	REFL	Hincharse heißt anschwellen: Se me hinchó el tobillo. Hinchar heißt etwa aufblasen.
+b1:2562	B1	schwindeln	engañar • marearse	DE+KAT	REFL	Marearse heißt, dass einem schwindlig oder übel wird: Me mareo en el coche. Marear löst das aus.
+b1:2563	B1	schwingen	balancearse	KAT	REFL	Balancearse heißt hin und her schwingen: Se balancea en la hamaca. Balancear heißt etwas schwingen.
+b1:2573	B1	seekrank	mareado	KAT	SERESTAR	Für akuten Schwindel oder Übelkeit steht estar: Estoy mareado por el oleaje.
 b1:2574	B1	Seele	el alma	ES	GENDER	Im Singular el alma, aber feminines Genus.
 b1:258	B1	Becken	el vaso de piscina	DE		
+b1:2587	B1	seinetwegen	por él	KAT	PORPARA	Por él nennt den Grund (Llegué tarde por él) oder Stellvertretung. Para él kennzeichnet den Empfänger.
 b1:2596	B1	senden	enviar	DE		
-b1:2600	B1	senken	reducir	DE		
+b1:260	B1	bedauern	deplorar	KAT	SUBJ	Mit Nebensatz steht Subjuntivo: Deploro que se haya cancelado la reunión.
+b1:2600	B1	senken	reducir	DE+IRREG		
+b1:2601	B1	sich senken	descender	IRREG		
+b1:261	B1	bedecken	cubrir	IRREG		
+b1:2615	B1	sieden	hervir	IRREG		
+b1:2626	B1	sinken	hundirse • bajar	KAT	REFL	Hundirse heißt sinken: El barco se hundió. Hundir heißt etwas versenken.
 b1:263	B1	bedeutend	significativo	DE		
 b1:2631	B1	Sitz	el asiento	DE		
-b1:264	B1	sich bedienen	servirse	DE		
-b1:2652	B1	sich sorgen	preocuparse	DE		
+b1:264	B1	sich bedienen	servirse	DE+IRREG		
+b1:2652	B1	sich sorgen	preocuparse	DE+KAT	PREP	Der Anlass der Sorge steht meist mit por: Me preocupo por ti.
 b1:2657	B1	sowie	así como	DE		
 b1:2659	B1	sowohl	tanto... como	ES	FORM	Die beiden Glieder stehen in der Konstruktion tanto A como B.
 b1:2665	B1	Spannung	la tensión	DE		
 b1:2681	B1	sperren	bloquear	DE		
 b1:2686	B1	Spitze	la punta	DE		
+b1:27	B1	allergisch	alérgico	KAT	PREP	Das Allergen steht mit a: Soy alérgica al polen.
+b1:270	B1	beerdigen	enterrar	IRREG		
 b1:2701	B1	spritzen	salpicar	DE		
 b1:2703	B1	Sprung	el salto	DE		
+b1:2719	B1	stammen	proceder	KAT	PREP	Die Herkunft steht mit de: Este queso procede de Asturias.
+b1:2727	B1	stärken	fortalecer	IRREG		
 b1:2755	B1	Stift	el • el lápiz • instrumento de escritura	DE		
+b1:2756	B1	stiften	instituir	IRREG		
 b1:2759	B1	stillen	amamantar	DE		
+b1:2766	B1	stöhnen	gemir	IRREG		
+b1:2767	B1	stolpern	tropezar	IRREG		
+b1:2785	B1	strecken	extender	IRREG		
 b1:2787	B1	streichen	suprimir	DE		
+b1:2792	B1	streiten	reñir	IRREG		
 b1:2801	B1	Strom	la corriente eléctrica	DE		
+b1:2802	B1	strömen	fluir	IRREG		
+b1:282	B1	befriedigen	satisfacer	IRREG		
 b1:2826	B1	Symptom	el síntoma	ES	GENDER	Substantiv auf -a mit maskulinem Genus.
 b1:2827	B1	Szene	la escena	DE		
 b1:2838	B1	Tank	el depósito	DE		
 b1:2853	B1	Tau	el rocío	DE		
 b1:2854	B1	Tau	el cabo	DE		
 b1:2857	B1	tauchen	bucear	DE		
+b1:286	B1	sich begeben	dirigirse	KAT	PREP,REFL	Dirigirse a + Ziel heißt sich dorthin begeben: Nos dirigimos a la salida.
 b1:2860	B1	taufen	bautizar	DE		
-b1:2869	B1	teilnehmen	tomar parte	DE		
+b1:2861	B1	tauglich	apto	KAT	PREP	Die Eignung für etwas steht mit para: El agua es apta para el consumo.
+b1:2869	B1	teilnehmen	tomar parte	DE+KAT	PREP	Bei tomar parte steht das Ereignis mit en: Tomó parte en el debate.
+b1:287	B1	begegnen	cruzarse con	KAT	PREP,REFL	Cruzarse con alguien heißt jemandem begegnen: Me crucé con Luis. Cruzar heißt etwa überqueren.
 b1:2877	B1	Telegramm	el telegrama	ES	GENDER	Substantiv auf -a mit maskulinem Genus.
 b1:2888	B1	Titel	el título	DE		
 b1:2893	B1	Ton	el tono	DE		
 b1:2903	B1	trauen	confiar	DE		
 b1:2909	B1	treiben	empujar • practicar	DE		
+b1:291	B1	sich begeistern	entusiasmarse	KAT	PREP	Der Anlass steht mit con oder por: Se entusiasmó con la idea.
 b1:2911	B1	trennen	separar	DE		
+b1:2914	B1	treu	fiel	KAT	PREP	Die Person oder Sache steht mit a: Es fiel a sus principios.
+b1:292	B1	begießen	regar	IRREG		
+b1:2926	B1	trösten	consolar	IRREG		
 b1:2947	B1	überhaupt	en general • en absoluto	ES	PAIR	En absoluto drückt Verneinung aus.
 b1:2948	B1	überholen	adelantar	DE		
 b1:2951	B1	übernehmen	asumir	DE		
+b1:2953	B1	überreden	persuadir	KAT	PREP,SUBJ	Persuadir a alguien de algo. Bei gewünschtem Handeln: Lo persuadió de que se quedara.
 b1:2954	B1	übersehen	pasar por alto	DE		
+b1:2959	B1	überzeugen	convencer	KAT	PREP,SUBJ	Convencer a alguien de algo. Bei gewünschtem Handeln: Lo convencí de que viniera.
+b1:2960	B1	sich überzeugen	cerciorarse	KAT	PREP	Der Inhalt steht mit de, auch vor que: Se cercioró de que la puerta estaba cerrada.
+b1:297	B1	begreifen	comprender	IRREG		
 b1:2971	B1	umgehen	tratar	DE		
-b1:3019	B1	unterhalten	entretener	DE		
+b1:2977	B1	umkommen	perecer	IRREG		
+b1:2986	B1	unabhängig	independiente	KAT	PREP	Der Bezug steht mit de: Es independiente de sus padres.
+b1:2994	B1	unentschieden	empatado	KAT	SERESTAR	Bei Spielständen steht estar: Los dos equipos están empatados.
+b1:3003	B1	unglaublich	increíble	KAT	SUBJ	Wertender Ausruf mit Subjuntivo: Es increíble que todavía no haya llegado.
+b1:3009	B1	unnötig	innecesario	KAT	SUBJ	Bei einem Nebensatz: Es innecesario que vengas tan pronto.
+b1:3019	B1	unterhalten	entretener	DE+IRREG		
+b1:3022	B1	sich unterscheiden	diferir	IRREG		
 b1:3025	B1	Untersuchung	la investigación	DE		
+b1:3031	B1	unwohl	indispuesto	KAT	SERESTAR	Bei vorübergehendem Unwohlsein steht estar: Estoy indispuesto y no iré a trabajar.
+b1:3036	B1	verabreden	acordar	IRREG		
 b1:3037	B1	verändern	modificar	DE		
 b1:3042	B1	Verband	el • la vendaje • asociación	DE		
+b1:3051	B1	sich verbreiten	propagarse	KAT	REFL	Propagarse heißt sich ausbreiten: El fuego se propagó rápidamente. Propagar heißt etwas verbreiten.
 b1:3052	B1	verbrennen	quemar	DE		
 b1:3055	B1	verderben	estropear	DE		
-b1:3060	B1	verfolgen	perseguir	DE		
+b1:3060	B1	verfolgen	perseguir	DE+IRREG		
+b1:3067	B1	sich verhalten	comportarse	KAT	REFL	Comportarse heißt sich benehmen: Se comportó muy bien. Comportar heißt mit sich bringen.
 b1:3069	B1	Verhältnis	la relación	DE		
+b1:3071	B1	verhindern	impedir	IRREG		
 b1:3074	B1	Verlag	la editorial	ES	GENDER	Weiblich als Verlag, männlich als Leitartikel.
+b1:3083	B1	sich verlassen	confiar en	KAT	PREP	Confiar en alguien/algo heißt sich auf jemanden verlassen: Confío en ti.
 b1:3084	B1	verlegen	trasladar • aplazar	DE+ES	PAIR	Trasladar bezieht sich auf den Ort, aplazar schiebt einen Termin auf.
-b1:3085	B1	verletzen	herir	DE		
+b1:3085	B1	verletzen	herir	DE+IRREG		
+b1:3086	B1	sich verloben	comprometerse	KAT	PREP,REFL	Comprometerse con alguien kann sich verloben heißen: Se comprometió con Ana.
+b1:3087	B1	vermeiden	evitar	KAT	SUBJ	Vermeiden mit Nebensatz: Evita que el agua entre en el aparato.
+b1:3095	B1	verreisen	irse de viaje	KAT	REFL	Irse de viaje betont die Abreise: Me voy de viaje mañana.
 b1:3102	B1	versichern	contratar un seguro	DE		
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	KAT	PREP	Bei asegurarse oder cerciorarse steht de auch vor que: Asegúrate de que la puerta esté cerrada.
+b1:3104	B1	versorgen	abastecer	IRREG		
+b1:3105	B1	sich versorgen	abastecerse	IRREG		
+b1:3110	B1	verstärken	reforzar	IRREG		
+b1:3115	B1	verteidigen	defender	IRREG		
+b1:3116	B1	sich verteidigen	defenderse	IRREG		
+b1:3119	B1	sich vertragen	llevarse bien	KAT	PREP,REFL	Llevarse bien con alguien heißt sich gut verstehen: Me llevo bien con Ana. Llevar heißt etwa tragen.
 b1:3121	B1	vertreten	representar	DE		
 b1:3126	B1	Verwandte	el pariente	DE		
+b1:3128	B1	verwechseln	confundir	KAT	PREP	Die verwechselte Person oder Sache steht mit con: Lo confundí con su hermano.
+b1:3132	B1	verzichten	renunciar a	KAT	PREP	Renunciar a algo heißt auf etwas verzichten: Renunció al premio.
 b1:314	B1	Beil	el hacha	ES	GENDER	Hacha ist feminin. Im Plural las hachas.
+b1:3148	B1	vorführen	demostrar	IRREG		
+b1:3150	B1	vorhanden	existente • disponible	KAT	SERESTAR	Estar disponible bezeichnet Verfügbarkeit: La sala está disponible esta tarde.
 b1:3152	B1	vorkommen	ocurrir	DE		
+b1:3160	B1	vorsehen	prever	IRREG		
 b1:3165	B1	Vorstellung	la • la representación • idea	DE		
-b1:3170	B1	vorziehen	preferir	DE		
+b1:3170	B1	vorziehen	preferir	DE+IRREG		
 b1:3172	B1	Wache	la guardia	DE		
 b1:3173	B1	wachen	estar despierto	DE		
 b1:3178	B1	Waffe	el arma	ES	GENDER	Im Singular el arma, aber feminines Genus.
+b1:3189	B1	sich wärmen	calentarse	IRREG		
 b1:3208	B1	weder	ni	DE		
+b1:3217	B1	sich weigern	negarse	IRREG		
+b1:322	B1	beitragen	contribuir	IRREG		
 b1:3227	B1	Welle	la ola	DE		
+b1:323	B1	beitreten	afiliarse	KAT	PREP,REFL	Afiliarse a einer Organisation heißt ihr beitreten: Se afilió al sindicato.
+b1:3234	B1	sich wenden	girarse • dirigirse a	KAT	PREP,REFL	Dirigirse a alguien heißt sich an jemanden wenden: Se dirigió a la directora.
 b1:3236	B1	werben	publicitar	DE		
+b1:3246	B1	wetten	apostar	IRREG		
+b1:3248	B1	wickeln	envolver	IRREG		
 b1:3262	B1	Zeugnis	el • el boletín • testimonio	DE		
+b1:3271	B1	zittern	temblar	IRREG		
+b1:3273	B1	zögern	vacilar	KAT	PREP	Vacilar en + Infinitiv heißt zögern: No vaciló en aceptar la propuesta.
+b1:3278	B1	zornig	enfadado	KAT	SERESTAR	Für den Zustand wütend steht estar: Está enfadado con su hermano.
+b1:3280	B1	zucken	contraerse	IRREG		
 b1:3288	B1	zünden	prender	DE		
+b1:3289	B1	zurückbleiben	quedarse atrás	KAT	REFL	Quedarse atrás heißt zurückbleiben: Se quedó atrás durante la carrera.
 b1:329	B1	belegen	ocupar	DE		
 b1:3291	B1	Zusammenhang	el nexo	DE		
+b1:33	B1	anfeuern	alentar	IRREG		
+b1:330	B1	belegt	ocupado	KAT	SERESTAR	Für vorübergehende Belegung steht estar: El asiento está ocupado.
+b1:3305	B1	zweifeln	dudar	KAT	PREP,SUBJ	Dudar de algo heißt an etwas zweifeln. Bejahter Zweifel mit Subjuntivo: Dudo que llegue hoy.
+b1:3307	B1	zwingen	forzar	IRREG		
 b1:3312	B1	Beruf	la profesión	DE		
 b1:3324	B1	Steuer	el impuesto	DE		
+b1:3326	B1	verbessern	mejorar • corregir	IRREG		
+b1:3327	B1	vorschlagen	proponer	IRREG		
 b1:3328	B1	weil	puesto que	DE		
 b1:3329	B1	da	ya que	DE		
 b1:3330	B1	obwohl	si bien	DE		
 b1:3331	B1	trotzdem	aun así	DE		
 b1:3332	B1	anstatt ... zu	en vez de	DE		
 b1:3333	B1	ohne ... zu	sin	DE+ES	FORM	Die Konstruktion sin + Infinitiv drückt ohne zu aus.
+b1:3338	B1	sich entschließen	decidirse • resolverse	IRREG		
+b1:3340	B1	sich ereignen	acontecer	IRREG		
+b1:3344	B1	sich konzentrieren	concentrarse	KAT	PREP	Das Thema der Konzentration steht mit en: Se concentra en el trabajo.
+b1:3345	B1	sich langweilen	aburrirse	KAT	PREP,REFL	Aburrirse heißt sich langweilen, aburrir jemanden langweilen: Me aburro con esta película.
 b1:335	B1	beliebig	cualquiera	ES	FORM	Vor einem Singularnomen steht cualquier.
+b1:3350	B1	sich wundern	sorprenderse	KAT	PREP,SUBJ	Der Grund steht mit de: Se sorprendió de la noticia. Mit Nebensatz: Se sorprendió de que nadie contestara.
 b1:3351	B1	Erbe	el heredero	DE		
 b1:3352	B1	Erbe	la herencia	DE		
 b1:3353	B1	Schaden	el • la daño • pérdida	DE		
@@ -604,38 +891,80 @@ b1:3355	B1	Vertrauen	la confianza	DE
 b1:3356	B1	vertrauen	fiarse	DE		
 b1:3357	B1	Trotz	la terquedad	DE		
 b1:3358	B1	trotz	a pesar de	DE		
+b1:3359	B1	abbiegen	torcer	IRREG		
+b1:3365	B1	abonnieren	suscribirse	IRREG		
 b1:337	B1	bemerken	notar	DE		
+b1:3376	B1	anerkennen	reconocer	IRREG		
+b1:3381	B1	anschaffen	adquirir	IRREG		
+b1:3384	B1	ansprechen	dirigirse a	KAT	PREP,REFL	Dirigirse a alguien heißt jemanden ansprechen: Se dirigió a la recepcionista.
 b1:339	B1	sich bemühen	poner empeño	DE		
+b1:3392	B1	aufwachen	despertarse	IRREG		
+b1:3395	B1	auseinander	por separado	KAT	PORPARA	Por separado bezeichnet getrennte Behandlung: Pagamos por separado.
+b1:3397	B1	ausfallen	suspenderse	KAT	REFL	Suspenderse heißt hier ausfallen: Se suspendió el partido. Suspender heißt absagen.
+b1:3405	B1	ausschließen	excluir	IRREG		
+b1:341	B1	sich benehmen	portarse	KAT	REFL	Portarse heißt sich benehmen: El niño se portó bien. Portar heißt etwa tragen.
+b1:3411	B1	beantragen	solicitar	KAT	SUBJ	Bei einem Antrag mit Nebensatz: Solicitó que se revisara su expediente.
+b1:3414	B1	begeistert	entusiasmado	KAT	PREP,SERESTAR	Der Zustand steht mit estar, der Anlass mit con: Están entusiasmados con el proyecto.
+b1:3426	B1	betrunken	borracho	KAT	SERESTAR	Für akute Trunkenheit steht estar: Está borracho. Ser un borracho bezeichnet gewohnheitsmäßiges Trinken.
 b1:346	B1	beraten	asesorar	DE		
+b1:3463	B1	erkältet	acatarrado	KAT	SERESTAR	Für eine aktuelle Erkältung steht estar: Estoy acatarrado.
+b1:3491	B1	genehmigen	autorizar	KAT	PREP,SUBJ	Autorizar a + Infinitiv oder autorizar que + Subjuntivo: Autorizaron que abriera el comercio.
+b1:3492	B1	geschieden	divorciado	KAT	SERESTAR	Für den Familienstand ist estar üblich: Está divorciada desde 2020.
+b1:3493	B1	gewöhnt	acostumbrado	KAT	PREP,SERESTAR	Estar acostumbrado a + Nomen oder Infinitiv: Estoy acostumbrada a madrugar.
+b1:352	B1	bereden	hablar de	KAT	PREP	Das Thema steht häufig mit de: Hablamos del problema.
+b1:3524	B1	kaputtmachen	romper	IRREG		
 b1:353	B1	Bereich	el ámbito	DE		
+b1:3540	B1	korrigieren	corregir	IRREG		
+b1:356	B1	bereuen	arrepentirse	IRREG		
+b1:3630	B1	schminken	maquillarse	KAT	REFL	Maquillarse heißt sich schminken: Me maquillo en cinco minutos. Maquillar heißt jemanden schminken.
 b1:3636	B1	siezen	tratar de usted	ES	USAGE	Das Verb zum Pronomen usted steht in der dritten Person.
-b1:369	B1	sich beruhigen	calmarse	DE		
+b1:3640	B1	sodass	de modo que	KAT	SUBJ	De modo que steht mit Subjuntivo bei einer Absicht: Colócalo de modo que todos lo vean.
+b1:3672	B1	taub	sordo	KAT	SERESTAR	Ser sordo bezeichnet eine Hörbehinderung, estar sordo kann zeitweilige Taubheit meinen: Está sordo por el ruido.
+b1:369	B1	sich beruhigen	calmarse	DE+KAT	REFL	Calmarse heißt sich beruhigen: Se calmó al oír mi voz. Calmar heißt jemanden beruhigen.
 b1:3699	B1	umso	tanto más	ES	FORM	Die typische Vergleichskonstruktion ist cuanto más..., tanto más...
 b1:370	B1	Berühmtheit	la • la fama • celebridad	DE		
+b1:3715	B1	verliebt	enamorado	KAT	PREP,SERESTAR	Verliebt sein heißt estar enamorado de: Está enamorada de Ana.
 b1:375	B1	beschaffen	procurar	ES	USAGE	Mit direktem Objekt etwas beschaffen; procurar + Infinitiv bedeutet versuchen.
+b1:376	B1	beschäftigt	atareado	KAT	SERESTAR	Für eine momentane Beschäftigung steht estar: Ahora estoy atareada.
+b1:3767	B1	zerstören	destruir	IRREG		
 b1:3770	B1	Zeugin	la testigo	ES	GENDER	Für eine Frau ist la testigo üblich.
+b1:3772	B1	zugänglich	accesible	KAT	PREP	Für die Personengruppe steht a oder para: El museo es accesible para usuarios de silla de ruedas.
+b1:3775	B1	zuordnen	adscribir	IRREG		
+b1:3776	B1	zurechtkommen	desenvolverse	IRREG		
 b1:38	B1	abbauen	recortar	DE		
 b1:382	B1	Beschwerde	la queja	DE		
+b1:383	B1	sich beschweren	quejarse	KAT	PREP,REFL	Quejarse de algo heißt über etwas klagen: Se queja del ruido.
 b1:389	B1	besorgen	proveerse de	DE		
-b1:396	B1	bestehen	aprobar • existir	DE		
+b1:392	B1	sich bessern	mejorarse	KAT	REFL	Mejorarse heißt gesund werden: Espero que te mejores pronto. Mejorar heißt auch etwas verbessern.
+b1:396	B1	bestehen	aprobar • existir	DE+IRREG		
 b1:397	B1	bestimmen	determinar	DE		
+b1:4	B1	vergleichen	comparar	KAT	PREP	Beim Vergleich steht con: Compara estos datos con los del año anterior.
 b1:40	B1	abbrechen	suspender	DE		
-b1:421	B1	bewegen	mover	DE		
-b1:433	B1	beziehen	recibir • instalarse	DE		
+b1:408	B1	betreffen	concernir	IRREG		
+b1:416	B1	beunruhigen	preocupar	KAT	SUBJ	Wenn ein Sachverhalt Sorge bereitet, steht Subjuntivo: Me preocupa que no contesten.
+b1:421	B1	bewegen	mover	DE+IRREG		
+b1:430	B1	bewusst	consciente	KAT	PREP,SERESTAR	Bewusstsein über etwas mit ser consciente de: Soy consciente del riesgo. Estar consciente heißt bei Bewusstsein sein.
+b1:433	B1	beziehen	recibir • instalarse	DE+KAT	REFL	Instalarse heißt sich einrichten oder sich niederlassen: Se instaló en Madrid. Instalar heißt etwas einbauen.
 b1:443	B1	Bildschirm	la pantalla	DE		
-b1:449	B1	bieten	ofrecer	DE		
+b1:449	B1	bieten	ofrecer	DE+IRREG		
+b1:452	B1	blamieren	avergonzar	IRREG		
 b1:455	B1	Blase	la vejiga	DE		
 b1:465	B1	Block	el bloque	DE		
+b1:466	B1	blockieren	obstruir	IRREG		
 b1:467	B1	bloß	solamente	DE		
 b1:474	B1	Bogen	el arco	DE		
 b1:482	B1	Botschaft	la embajada	DE		
 b1:489	B1	Brand	el incendio	DE		
-b1:49	B1	abgehen	irse	DE		
+b1:49	B1	abgehen	irse	DE+IRREG		
+b1:495	B1	brechen	quebrar	IRREG		
+b1:51	B1	abhalten	disuadir	KAT	PREP	Disuadir a alguien de + Infinitiv: La disuadieron de viajar sola.
 b1:517	B1	Buchhandlung	la librería	ES	FALSE	Librería ist ein Buchladen. Eine Bibliothek heißt biblioteca.
 b1:526	B1	Bund	la alianza	DE		
-b1:53	B1	abhängen	depender de	DE		
+b1:53	B1	abhängen	depender de	DE+KAT	PREP	Der Bezug steht mit de: Todo depende del tiempo.
+b1:54	B1	abhängig	dependiente	KAT	PREP	Der Bezug steht mit de: Es dependiente de sus padres.
 b1:553	B1	dagegen	en cambio	DE		
-b1:555	B1	daher	por ello	DE		
+b1:555	B1	daher	por ello	DE+KAT	PORPARA	Por ello leitet eine Folge ein: Perdió el tren. Por ello llegó tarde.
+b1:560	B1	dankbar	agradecido	KAT	PREP,SERESTAR	Mit estar agradecido a alguien por algo nennt man Person und Grund: Estoy agradecida a Ana por su apoyo.
 b1:561	B1	daran	en eso	DE		
 b1:563	B1	darstellen	plasmar	DE		
 b1:564	B1	darunter	entre ellos	DE		
@@ -643,58 +972,97 @@ b1:587	B1	Diebstahl	el hurto	ES	USAGE	Das spanische Rechtswort unterscheidet den
 b1:594	B1	Diplom	el diploma	ES	GENDER	Diploma ist trotz der Endung -a männlich.
 b1:60	B1	ablegen	depositar	DE		
 b1:605	B1	Drama	el drama	ES	GENDER	Drama ist trotz der Endung -a männlich.
+b1:61	B1	ablehnen	rechazar	KAT	SUBJ	Bei Ablehnung mit Nebensatz steht Subjuntivo: Rechazó que se cerrara el centro.
 b1:610	B1	zu dritt	entre tres	DE		
 b1:613	B1	Drogerie	la droguería	ES	FALSE	Droguería verkauft Haushalts- und Pflegeartikel. Eine Apotheke ist eine farmacia.
 b1:615	B1	Druck	la presión	DE		
+b1:62	B1	ablenken	distraer	IRREG		
+b1:625	B1	durchfahren	atravesar	IRREG		
 b1:626	B1	Durchfall	la diarrea	DE		
 b1:628	B1	durchführen	ejecutar	DE		
 b1:647	B1	eher	más bien	DE		
 b1:653	B1	eigen	propio	DE		
+b1:658	B1	eilen	apresurarse	KAT	REFL	Apresurarse heißt sich beeilen: Se apresuró a salir. Apresurar heißt etwas beschleunigen.
+b1:663	B1	sich einbilden	imaginarse	KAT	REFL	Imaginarse kann eine persönliche Annahme ausdrücken: Me imaginaba que no vendrías.
 b1:664	B1	einbrechen	entrar por la fuerza	DE		
 b1:665	B1	eindeutig	inequívoco	DE		
 b1:666	B1	Eindruck	la impresión	DE		
 b1:667	B1	einerlei	lo mismo da	DE		
-b1:668	B1	einerseits	por un lado	DE		
+b1:668	B1	einerseits	por un lado	DE+KAT	PORPARA	Die Gliederungsformel lautet por un lado … por otro: Por un lado es barato, por otro está lejos.
 b1:669	B1	Einfahrt	el acceso de vehículos	DE		
-b1:670	B1	einfallen	ocurrirse	DE+ES	FORM	Der Einfall ist Subjekt, etwa se me ocurre una idea.
+b1:670	B1	einfallen	ocurrirse	DE+ES+KAT	FORM,REFL	Der Einfall ist Subjekt, etwa se me ocurre una idea. | Eine Idee kommt jemandem mit ocurrírsele: Se me ocurrió una idea. Ocurrir heißt geschehen.
 b1:671	B1	einfarbig	monocromo	DE		
 b1:672	B1	Einfluss	la influencia	DE		
 b1:673	B1	einfügen	insertar	DE		
 b1:674	B1	einführen	implantar	DE		
 b1:675	B1	Einführung	la introducción	DE		
-b1:676	B1	sich eingewöhnen	acostumbrarse	DE		
+b1:676	B1	sich eingewöhnen	acostumbrarse	DE+KAT	PREP	Die neue Umgebung steht mit a: Se acostumbraron al nuevo barrio.
 b1:678	B1	einheimisch	autóctono	DE		
 b1:679	B1	Einheit	la unidad	DE		
 b1:680	B1	Längeneinheit	la unidad de longitud	DE		
 b1:681	B1	einheitlich	unitario	DE		
 b1:682	B1	einholen	dar alcance	DE		
+b1:69	B1	abreißen	demoler	IRREG		
+b1:693	B1	sich einmischen	entrometerse	KAT	PREP	Die Angelegenheit steht mit en: No te entrometas en mis asuntos.
 b1:7	B1	sich erinnern	acordarse de	ES	FORM	Acordarse verlangt de vor dem Gegenstand der Erinnerung.
 b1:70	B1	Absatz	el párrafo	DE		
 b1:701	B1	Einsatz	el • la uso • apuesta	DE		
+b1:703	B1	einschließen	encerrar • incluir	IRREG		
 b1:708	B1	einsetzen	utilizar • insertar	DE		
+b1:709	B1	einsperren	encerrar	IRREG		
+b1:71	B1	abschaffen	abolir	IRREG		
 b1:712	B1	einstellen	ajustar	DE		
-b1:724	B1	einziehen	instalarse	DE		
+b1:714	B1	einstürzen	derrumbarse	KAT	REFL	Derrumbarse heißt einstürzen: El edificio se derrumbó. Derrumbar heißt zum Einsturz bringen.
+b1:715	B1	einteilen	distribuir	IRREG		
+b1:716	B1	eintragen	inscribir	IRREG		
+b1:724	B1	einziehen	instalarse	DE+KAT	REFL	Instalarse heißt einziehen oder sich niederlassen: Nos instalamos ayer.
 b1:73	B1	Abschluss	la conclusión	DE		
 b1:74	B1	Abschnitt	el tramo	DE		
-b1:754	B1	enthalten	contener	DE		
+b1:744	B1	empfindlich	sensible	KAT	PREP	Bei Empfindlichkeit gegenüber etwas steht a: Es sensible a la luz.
+b1:751	B1	sich entfernen	alejarse	KAT	PREP,REFL	Beim Entfernen vom Ausgangspunkt steht de: Se alejó de la puerta. Alejar heißt etwas entfernen.
+b1:754	B1	enthalten	contener	DE+IRREG		
 b1:755	B1	entkommen	escapar	DE		
-b1:756	B1	entlassen	despedir	DE		
-b1:761	B1	entsprechen	corresponder a	DE		
+b1:756	B1	entlassen	despedir	DE+IRREG		
+b1:757	B1	sich entscheiden	decidirse	KAT	PREP,REFL	Decidirse por nennt die Wahl: Se decidió por el tren. Decidirse a nennt den Entschluss: Se decidió a viajar.
+b1:761	B1	entsprechen	corresponder a	DE+KAT	PREP	Die Entsprechung steht mit a: Este código corresponde a la provincia.
 b1:762	B1	entstehen	originarse	DE		
 b1:778	B1	erfolgreich	exitoso	ES	FALSE	Éxito bedeutet Erfolg. Ein Ausgang heißt salida.
+b1:779	B1	erfordern	requerir	IRREG		
+b1:780	B1	erfreulich	grato	KAT	SUBJ	Wertender Ausdruck mit Nebensatz: Es grato que nos acompañes.
 b1:79	B1	absetzen	dejar	DE		
+b1:797	B1	sich erkundigen	informarse	KAT	PREP,REFL	Informarse de oder sobre heißt sich erkundigen: Se informó sobre los plazos.
+b1:802	B1	ermöglichen	posibilitar	KAT	SUBJ	Beim ermöglichten Vorgang im Nebensatz steht Subjuntivo: Esto posibilita que todos participen.
+b1:807	B1	sich ernähren	alimentarse	KAT	PREP,REFL	Das Nahrungsmittel steht mit de: El animal se alimenta de insectos. Alimentar heißt jemanden ernähren.
+b1:809	B1	erneuern	renovar	IRREG		
 b1:813	B1	eröffnen	inaugurar	DE		
-b1:821	B1	ersetzen	sustituir	DE		
-b1:869	B1	fassen	asir	DE		
+b1:819	B1	erschöpft	exhausto	KAT	SERESTAR	Für Erschöpfung steht estar: Estaba exhausto tras la carrera.
+b1:820	B1	erschrecken	asustarse	KAT	REFL	Asustarse heißt erschrecken: Me asusté con el ruido. Asustar heißt jemanden erschrecken.
+b1:821	B1	ersetzen	sustituir	DE+IRREG		
+b1:825	B1	ertrinken	ahogarse	KAT	REFL	Ahogarse heißt ertrinken oder ersticken: Casi se ahogó en el río. Ahogar heißt ertränken oder ersticken.
+b1:840	B1	euretwegen	por vosotros	KAT	PORPARA	Por vosotros nennt hier die Ursache: Llegué tarde por vosotros. Para vosotros kennzeichnet den Empfänger.
+b1:841	B1	eventuell	posiblemente	KAT	SUBJ	Posiblemente kann bei Ungewissheit mit Subjuntivo stehen: Posiblemente llegue mañana.
+b1:85	B1	abspielen	reproducir	IRREG		
+b1:855	B1	fade	soso	KAT	SERESTAR	Ser soso beschreibt eine farblose Person, estar soso fehlende Würze: El guiso está soso.
+b1:856	B1	fähig	capaz	KAT	PREP	Capaz de + Infinitiv: Es capaz de resolverlo solo.
+b1:86	B1	absprechen	concertar	IRREG		
+b1:862	B1	falls	en caso de que	KAT	SUBJ	En caso de que verlangt den Subjuntivo: En caso de que llueva, nos quedamos en casa.
+b1:869	B1	fassen	asir	DE+IRREG		
 b1:872	B1	faul	perezoso	DE		
+b1:88	B1	abstürzen	estrellarse	KAT	REFL	Estrellarse heißt abstürzen oder aufprallen: El avión se estrelló. Estrellar heißt etwas zerschmettern.
+b1:881	B1	feindlich	hostil	KAT	PREP	Die Zielperson steht mit a: Se mostró hostil a la propuesta.
 b1:889	B1	festhalten	sujetar con firmeza	DE		
-b1:890	B1	festlegen	establecer	DE		
+b1:890	B1	festlegen	establecer	DE+IRREG		
 b1:893	B1	feststellen	constatar	DE		
+b1:894	B1	feuern	disparar • despedir	IRREG		
+b1:908	B1	flicken	remendar	IRREG		
+b1:910	B1	fliehen	huir	IRREG		
 b1:922	B1	Flügel	el ala	ES	GENDER	Ala ist feminin. Im Plural las alas.
 b1:929	B1	Folge	la consecuencia	DE		
-b1:932	B1	fördern	promover	DE		
+b1:931	B1	fordern	exigir	KAT	SUBJ	Bei einer Forderung mit Nebensatz: Exigió que le devolvieran el dinero.
+b1:932	B1	fördern	promover	DE+IRREG		
 b1:937	B1	fortfahren	continuar	DE		
 b1:951	B1	fressen	devorar	DE		
+b1:964	B1	sich füllen	llenarse	KAT	PREP,REFL	Llenarse de algo heißt sich damit füllen: La sala se llenó de humo. Llenar heißt etwas füllen.
 b1:972	B1	Futter	el pienso	DE		
 b1:978	B1	ganztägig	de jornada completa	DE		
 b1:994	B1	Gebiet	el • la ámbito • región	DE		
@@ -704,50 +1072,89 @@ b2:1022	B2	sich grauen	tener miedo de	DE
 b2:103	B2	Äußerlichkeit	la afectación	DE		
 b2:105	B2	aussetzen	exponer • oponerse	DE		
 b2:1069	B2	Haube	la • la cofia • cubierta	DE		
+b2:107	B2	ausspannen	desenganchar • relajarse	KAT	REFL	Relajarse heißt sich entspannen: Se relajó después del trabajo. Relajar heißt etwas lockern.
+b2:108	B2	ausstatten	equipar • decorar	KAT	PREP	Bei Ausrüstung steht con: Equiparon el laboratorio con ordenadores.
+b2:109	B2	aussterben	extinguirse	KAT	REFL	Extinguirse heißt aussterben: La especie se extinguió. Extinguir heißt etwa löschen.
 b2:1097	B2	sich herausbilden	formarse	DE		
 b2:1099	B2	sich heraushalten	mantenerse al margen	DE		
 b2:1101	B2	sich herausstellen	resultar	DE		
-b2:1106	B2	sich hervortun	distinguirse	DE		
+b2:1106	B2	sich hervortun	distinguirse	DE+KAT	PREP	Der Bereich steht mit en, das Merkmal mit por: Se distingue por su precisión.
 b2:111	B2	ausströmen	emanar • irradiar	DE		
 b2:1111	B2	hetzen	azuzar • perseguir	DE		
-b2:1118	B2	sich hingeben	entregarse • dedicarse	DE		
+b2:1118	B2	sich hingeben	entregarse • dedicarse	DE+KAT	PREP	Die Tätigkeit steht mit a: Se dedica a la enseñanza.
 b2:1120	B2	Hinsicht	el aspecto	DE		
 b2:1136	B2	Hoch	el • el brindis • anticiclón	DE		
 b2:114	B2	austreten	desgastar • darse de baja	DE		
 b2:1144	B2	Hochwasser	la crecida	DE		
+b2:1158	B2	inkompatibel	incompatible	KAT	PREP	Der Gegensatz steht mit con: Este programa es incompatible con mi ordenador.
+b2:1181	B2	klassifizieren	agrupar por categorías	KAT	PORPARA	Por bezeichnet hier die Einteilung: Agrupamos las solicitudes por categorías.
+b2:1188	B2	kompatibel	compatible	KAT	PREP	Das Passende steht mit con: Este cable es compatible con el móvil.
 b2:1234	B2	Leiden	la dolencia crónica	DE		
 b2:1237	B2	Leitartikel	el editorial	ES	GENDER	Als Leitartikel maskulin. Der Verlag heißt la editorial.
+b2:1324	B2	missbrauchen	abusar de	KAT	PREP	Abusar de algo heißt etwas missbrauchen: Abusa de su autoridad.
+b2:1332	B2	mitwirken	colaborar	KAT	PREP	Colaborar con nennt die Beteiligten, colaborar en das Projekt: Colaboro con Ana en la edición.
+b2:1341	B2	münden	desembocar	KAT	PREP	Das Ziel steht mit en: El río desemboca en el mar.
 b2:1348	B2	Nachdruck	el • la énfasis • reimpresión	DE		
+b2:1355	B2	nachsitzen	quedarse castigado	KAT	REFL	Quedarse castigado heißt zur Strafe bleiben: Se quedó castigado después de clase.
 b2:1356	B2	nachträglich	posterior • adicional	DE		
 b2:1360	B2	namens	de nombre • en nombre de	ES	PAIR	Unterscheidet Namensangabe und Handeln im Auftrag.
+b2:1393	B2	obgleich	aun cuando	KAT	SUBJ	Mit Subjuntivo bleibt der Einwand offen: Aun cuando llueva, iremos. Der Indikativ stellt ihn als Fakt dar.
 b2:1401	B2	Ökosystem	el ecosistema	ES	GENDER	
 b2:1419	B2	sich paaren	aparearse	DE		
 b2:146	B2	bebauen	cultivar • edificar	DE		
-b2:149	B2	sich befassen	dedicarse a	DE		
+b2:1464	B2	prahlen	jactarse	KAT	PREP,REFL	Jactarse de algo heißt mit etwas prahlen: Se jactó de sus contactos.
+b2:149	B2	sich befassen	dedicarse a	DE+KAT	PREP	Bei dedicarse steht der Gegenstand mit a: Se dedica a la investigación.
 b2:1521	B2	sich revanchieren	corresponder • desquitarse	DE		
-b2:155	B2	sich begnügen	conformarse con	DE		
-b2:1573	B2	sich scheren	preocuparse por	DE		
+b2:153	B2	begierig	ávido	KAT	PREP	Der Gegenstand des Verlangens steht mit de: Está ávido de noticias.
+b2:1534	B2	rühmen	elogiar • jactarse de	KAT	PREP,REFL	Jactarse de algo heißt mit etwas prahlen: Se jactó de su victoria. Elogiar heißt loben.
+b2:155	B2	sich begnügen	conformarse con	DE+KAT	PREP	Bei conformarse steht das Akzeptierte mit con: Se conformó con la mitad.
+b2:1567	B2	scheiden	separar • divorciarse	KAT	PREP,REFL	Divorciarse de alguien heißt sich von jemandem scheiden lassen: Se divorció de Luis.
+b2:1570	B2	scheitern	fracasar	KAT	PREP	Der Bereich des Scheiterns steht häufig mit en: Fracasó en el primer intento.
+b2:1573	B2	sich scheren	preocuparse por	DE+KAT	PREP	Die Sorge um jemanden steht mit por: Se preocupa por sus hijos.
+b2:1593	B2	schmollen	enfurruñarse	KAT	REFL	Schmollen ist im Spanischen pronominal: Se enfurruñó al oír la respuesta.
 b2:1646	B2	Sinnbild	el emblema	ES	GENDER	Substantiv auf -a mit maskulinem Genus.
-b2:1650	B2	sofern	siempre que	DE		
+b2:1650	B2	sofern	siempre que	DE+KAT	SUBJ	Siempre que als Bedingung verlangt Subjuntivo: Puedes salir siempre que vuelvas antes de las diez.
+b2:1652	B2	solidarisch	solidario	KAT	PREP	Die unterstützte Gruppe steht mit con: Se mostró solidaria con los vecinos.
 b2:1665	B2	Sperma	el esperma	ES	GENDER	
+b2:167	B2	beiwohnen	asistir a	KAT	PREP	Asistir a + Veranstaltung heißt teilnehmen oder beiwohnen: Asistió a la sesión.
+b2:1673	B2	spotten	burlarse de	KAT	PREP	Die Zielperson des Spotts steht mit de: Se burló de su rival.
 b2:1676	B2	sprengen	hacer estallar • rociar	DE		
+b2:1705	B2	streben	aspirar a	KAT	PREP	Aspirar a + Ziel oder Infinitiv: Aspira a dirigir el equipo.
 b2:1745	B2	Trauma	el trauma	ES	GENDER	
 b2:1759	B2	überbringen	transmitir • entregar	DE		
+b2:1785	B2	umdenken	replantearse	KAT	REFL	Replantearse heißt etwas noch einmal grundsätzlich überdenken: Se replanteó sus prioridades.
+b2:1800	B2	umsiedeln	reasentar por la fuerza	KAT	PORPARA	Por la fuerza drückt Zwang als Mittel aus: Los reasentaron por la fuerza.
+b2:1803	B2	umwandeln	transformar	KAT	PREP	Das Ergebnis steht mit en: Transformaron el almacén en un teatro.
 b2:1841	B2	Unterlage	el • la soporte • documentación	DE		
-b2:185	B2	sich bemächtigen	apoderarse de	DE		
+b2:1842	B2	unterlassen	dejar de hacer • omitir	KAT	PREP	Dejar de + Infinitiv drückt ein Aufhören aus: Dejó de publicar.
+b2:185	B2	sich bemächtigen	apoderarse de	DE+KAT	PREP,REFL	Apoderarse de algo heißt sich etwas bemächtigen: Se apoderaron del edificio.
+b2:1850	B2	sich unterwerfen	someterse	KAT	PREP,REFL	Someterse a algo heißt sich etwas unterwerfen: Se sometió a un examen.
 b2:1863	B2	Ursprung	el origen	ES	FORM	Der Wortakzent verschiebt sich im Plural.
+b2:1870	B2	veranlassen	provocar • instar	KAT	PREP,SUBJ	Instar a + Infinitiv oder a que + Subjuntivo: Instaron al ministro a que dimitiera.
 b2:1879	B2	sich vereinigen	fusionarse	DE		
+b2:188	B2	berechtigen	facultar	KAT	PREP	Facultar a alguien para + Infinitiv: La ley los faculta para actuar.
 b2:1886	B2	verfügen	disponer • ordenar	DE		
-b2:1939	B2	sich versöhnen	reconciliarse	DE		
+b2:1893	B2	verhandeln	negociar	KAT	PREP	Die Gegenseite steht mit con, das Thema mit sobre: Negociaron con el sindicato sobre los turnos.
+b2:1900	B2	verhüten	evitar • protegerse	KAT	PREP	Die Gefahr steht mit de oder contra: Se protegió del frío.
+b2:1914	B2	verkommen	deteriorarse • descarriarse	KAT	REFL	Deteriorarse heißt schlechter werden: El edificio se deterioró. Deteriorar heißt etwas verschlechtern.
+b2:1921	B2	sich vermehren	multiplicarse	KAT	REFL	Multiplicarse heißt sich vermehren: Las bacterias se multiplican. Multiplicar heißt etwa vervielfachen.
+b2:1937	B2	versinken	hundirse	KAT	REFL	Hundirse heißt versinken: El bote se hundió. Hundir heißt etwas versenken.
+b2:1939	B2	sich versöhnen	reconciliarse	DE+KAT	PREP	Die Person steht mit con: Se reconcilió con su hermano.
+b2:1941	B2	verspotten	mofarse de	KAT	PREP,REFL	Mofarse de alguien heißt sich über jemanden lustig machen: Se mofó de su rival.
 b2:1945	B2	sich verstellen	hacerse pasar por	DE		
-b2:1962	B2	sich verwundern	extrañarse	DE		
-b2:197	B2	sich berufen	remitirse a	DE		
+b2:1962	B2	sich verwundern	extrañarse	DE+KAT	PREP,SUBJ	Der Grund steht mit de: Se extrañó de su silencio. Als Nebensatz: Se extrañó de que nadie contestara.
+b2:1968	B2	verzweifeln	desesperarse	KAT	PREP,REFL	Desesperarse por algo heißt über etwas verzweifeln: Se desesperó por la falta de noticias.
+b2:197	B2	sich berufen	remitirse a	DE+KAT	PREP,REFL	Remitirse a heißt sich auf eine Quelle beziehen: Se remitió al informe.
+b2:198	B2	beruhen	basarse en	KAT	PREP	Die Grundlage steht mit en: La decisión se basa en los datos.
 b2:200	B2	Besatzung	la • las tripulación • fuerzas de ocupación	DE		
-b2:204	B2	sich beschränken	limitarse a	DE		
+b2:204	B2	sich beschränken	limitarse a	DE+KAT	PREP,REFL	Limitarse a + Infinitiv heißt sich darauf beschränken: Se limitó a observar.
 b2:2058	B2	Wesen	el • la ser • esencia	DE		
-b2:2067	B2	sich widersetzen	resistirse a	DE		
-b2:207	B2	besessen	obsesionado	DE		
-b2:2097	B2	zuweisen	asignar • destinar	DE		
+b2:2067	B2	sich widersetzen	resistirse a	DE+KAT	PREP,REFL	Resistirse a + Infinitiv heißt sich gegen etwas sträuben: Se resistió a aceptar el cambio.
+b2:207	B2	besessen	obsesionado	DE+KAT	PREP,SERESTAR	Bei einer Obsession steht estar obsesionado con: Está obsesionado con el trabajo.
+b2:2077	B2	zollfrei	libre de aranceles	KAT	PREP	Die Befreiung steht mit de: La mercancía está libre de aranceles.
+b2:2078	B2	zollpflichtig	sujeto a aranceles	KAT	PREP	Die Verpflichtung steht mit a: El producto está sujeto a aranceles.
+b2:2085	B2	zürnen	enfadarse	KAT	PREP,REFL	Enfadarse heißt wütend werden, enfadar jemanden wütend machen: Se enfadó con Luis por el retraso.
+b2:2097	B2	zuweisen	asignar • destinar	DE+KAT	PREP	Bei destinar steht der Verwendungszweck mit a: Destinaron el local a actividades culturales.
 b2:2099	B2	zuwider	en contra de	DE		
 b2:2107	B2	wechseln	cambiar • sustituir	DE		
 b2:2108	B2	bieten	ofrecer • proporcionar	DE		
@@ -755,47 +1162,125 @@ b2:2109	B2	anbieten	brindar	DE
 b2:2111	B2	fördern	fomentar • apoyar	DE		
 b2:2112	B2	sich verlaufen	perderse	DE		
 b2:2113	B2	verlaufen	transcurrir • desarrollarse	DE		
+b2:2120	B2	wozu	para qué	KAT	PORPARA	¿Para qué? fragt nach dem Zweck: ¿Para qué sirve esto? ¿Por qué? fragt meist nach dem Grund.
 b2:2162	B2	Papa	el papá	ES	ACCENT	
-b2:219	B2	sich betätigen	dedicarse a • participar	DE		
+b2:2183	B2	abhauen	escaparse	KAT	REFL	Escaparse heißt entwischen oder abhauen: El perro se escapó del jardín.
+b2:2184	B2	besorgt	preocupado	KAT	PREP,SERESTAR	Eine aktuelle Sorge steht mit estar und por: Está preocupada por su hijo.
+b2:2187	B2	entspannen	relajarse	KAT	REFL	Relajarse heißt sich entspannen: Me relajo al escuchar música. Relajar heißt etwas lockern.
+b2:219	B2	sich betätigen	dedicarse a • participar	DE+KAT	PREP	Bei dedicarse steht der Gegenstand mit a, bei participar mit en: Se dedica a la música. Participa en el festival.
+b2:2240	B2	betreten	entrar en	KAT	PREP	Beim Eintreten in einen Raum steht en: Entró en la habitación.
+b2:2273	B2	hiermit	por la presente	KAT	PORPARA	In amtlichen Mitteilungen entspricht hiermit der Formel por la presente: Por la presente, le comunico mi decisión.
+b2:2284	B2	flehen	suplicar	KAT	SUBJ	Bei einer Bitte als Nebensatz: Te suplico que me escuches.
+b2:23	B2	andererseits	por otro lado	KAT	PORPARA	Die Gliederungsformel lautet por un lado … por otro: Por un lado es barato, por otro está lejos.
+b2:2301	B2	beeindruckt	impresionado	KAT	PREP,SERESTAR	Der Zustand steht mit estar, der Anlass mit por: Está impresionado por la actuación.
+b2:2318	B2	hierbleiben	quedarse aquí	KAT	REFL	Quedarse heißt bleiben: Me quedo aquí. Quedar con alguien heißt sich verabreden.
+b2:232	B2	bewandert	versado	KAT	PREP	Das Fachgebiet steht mit en: Está versada en derecho laboral.
+b2:2382	B2	infizieren	infectar	KAT	PREP	Der Erreger steht mit con: Se infectó con el virus.
+b2:2396	B2	logisch	lógico	KAT	SUBJ	Bei einer bewerteten Aussage steht Subjuntivo: Es lógico que quieras descansar.
+b2:2423	B2	ausbrechen	evadirse	KAT	REFL	Evadirse heißt fliehen: El preso se evadió de la cárcel. Evadir heißt etwa etwas umgehen.
+b2:2424	B2	ausnutzen	aprovechar • aprovecharse de	KAT	PREP,REFL	Aprovechar algo heißt etwas nutzen, aprovecharse de alguien jemanden ausnutzen: Se aprovechó de su confianza.
+b2:2450	B2	sichergehen	asegurarse	KAT	PREP	Bei asegurarse steht de auch vor que: Asegúrate de que la puerta esté cerrada.
 b2:2457	B2	Koma	el coma	ES	GENDER	El coma ist der medizinische Zustand. La coma ist das Satzzeichen.
+b2:2458	B2	bewusstlos	inconsciente	KAT	SERESTAR	Bewusstlosigkeit mit estar: El paciente está inconsciente. Ser inconsciente heißt unvernünftig sein.
+b2:2492	B2	besoffen	ebrio	KAT	SERESTAR	Für akute Trunkenheit steht estar: El conductor estaba ebrio.
+b2:2493	B2	beichten	confesarse	KAT	REFL	Confesarse heißt beichten: Se confesó antes de la boda. Confesar heißt auch etwas gestehen.
+b2:2502	B2	bewirken	propiciar	KAT	SUBJ	Beim herbeigeführten Vorgang im Nebensatz steht Subjuntivo: El acuerdo propició que volviera la calma.
+b2:2503	B2	flirten	coquetear	KAT	PREP	Die andere Person steht mit con: Coquetea con su compañero.
+b2:2521	B2	kooperieren	cooperar	KAT	PREP	Der Partner steht mit con, das Projekt mit en: Cooperamos con el ayuntamiento en este proyecto.
+b2:2538	B2	fertigmachen	acabar	KAT	PREP	Acabar de + Infinitiv drückt etwas gerade Geschehenes aus: Acabo de terminar el trabajo.
+b2:2551	B2	zart	tierno	KAT	SERESTAR	Ser tierno kann liebevoll heißen, estar tierno beschreibt etwa die Konsistenz: La carne está tierna.
+b2:2553	B2	verdorben	estropeado	KAT	SERESTAR	Für den Zustand verdorben steht estar: El pescado está estropeado.
+b2:2571	B2	zukommen	aproximarse	KAT	PREP	Beim Ziel der Annäherung steht a: Se aproximó a la puerta.
+b2:2579	B2	kommunizieren	comunicarse	KAT	PREP,REFL	Comunicarse con alguien heißt mit jemandem kommunizieren: Se comunica con sus clientes por correo.
+b2:2600	B2	vorwerfen	reprochar	KAT	SUBJ	Im Nebensatz steht Subjuntivo: Le reprochó que llegara tarde.
+b2:2605	B2	davonkommen	librarse	KAT	PREP,REFL	Librarse de algo heißt etwas entgehen oder loswerden: Se libró de la multa. Librar heißt etwa jemanden befreien.
 b2:2606	B2	Prophet	el profeta	ES	GENDER	
+b2:2614	B2	neidisch	envidioso	KAT	PREP	Envidioso de + Gegenstand des Neides: Es envidioso del éxito ajeno.
+b2:2620	B2	basieren	basarse	KAT	PREP	Die Grundlage steht mit en: La película se basa en hechos reales.
 b2:2628	B2	Fee	el hada	ES	GENDER	
+b2:2631	B2	wegtreten	retirarse	KAT	REFL	Retirarse heißt sich zurückziehen oder weggehen: Se retiró de la sala. Retirar heißt etwas entfernen.
+b2:2656	B2	aufsuchen	acudir a	KAT	PREP	Das Ziel steht mit a: Acudió al médico.
 b2:2670	B2	ergehen	ir	ES	FORM	Wie es jemandem ergeht, fragt man mit ¿Cómo te va?
+b2:2697	B2	klammern	aferrarse	KAT	PREP,REFL	Aferrarse a algo heißt sich daran klammern: Se aferró a la barandilla.
+b2:27	B2	sich anfreunden	trabar amistad	KAT	PREP	Die andere Person steht mit con: Trabó amistad con sus vecinos.
+b2:2748	B2	profitieren	beneficiarse	KAT	PREP,REFL	Beneficiarse de algo heißt von etwas profitieren: Se benefició de la ayuda. Beneficiar heißt jemandem nützen.
+b2:2753	B2	recherchieren	documentarse	KAT	PREP,REFL	Documentarse sobre algo heißt sich einlesen: Se documentó sobre el tema.
+b2:2773	B2	hinsehen	fijarse	KAT	PREP,REFL	Fijarse en algo heißt auf etwas achten: Fíjate en la fecha. Fijar heißt etwa befestigen.
+b2:2776	B2	leidenschaftlich	apasionado	KAT	PREP	Die Leidenschaft für etwas steht mit por: Está apasionada por la música.
+b2:2806	B2	rummachen	besarse	KAT	REFL	Besarse kann Gegenseitigkeit ausdrücken: Se besaron al despedirse.
+b2:2831	B2	zuliebe	por el bien de	KAT	PORPARA	In por el bien de nennt por das Motiv: Lo hizo por el bien de todos.
+b2:2837	B2	vorbeischauen	pasarse	KAT	PREP,REFL	Pasarse por un sitio heißt kurz vorbeischauen: Pásate por casa esta tarde.
+b2:2848	B2	ihretwegen	por ella	KAT	PORPARA	Por ella nennt hier die Ursache: Llegué tarde por ella. Para ella kennzeichnet die Empfängerin.
 b2:2851	B2	Motto	el lema	ES	GENDER	
+b2:2870	B2	identisch	idéntico	KAT	PREP	Der Vergleich steht mit a: Es idéntico al original.
 b2:329	B2	Cholera	el cólera	ES	GENDER	Die Krankheit ist maskulin.
 b2:332	B2	Chromosom	el cromosoma	ES	GENDER	
 b2:353	B2	Darstellung	la • la representación • exposición	DE		
 b2:355	B2	dasjenige	aquello	DE		
+b2:368	B2	deinerseits	por tu parte	KAT	PORPARA	Por tu parte nennt deinen Beitrag: Tú, por tu parte, puedes revisar las cifras.
+b2:369	B2	deinetwegen	por tu causa	KAT	PORPARA	Por tu causa bezeichnet den Grund: Llegamos tarde por tu causa. Para ti bezeichnet etwa den Empfänger.
+b2:377	B2	denkbar	concebible	KAT	SUBJ	Beim möglichen Sachverhalt steht Subjuntivo: Es concebible que funcione.
 b2:413	B2	donnern	tronar • retumbar	DE		
+b2:414	B2	dopen	doparse	KAT	REFL	Doparse heißt Dopingmittel nehmen: El ciclista se dopó. Dopar heißt jemandem Dopingmittel geben.
 b2:427	B2	Dosis	la dosis	ES	FORM	
-b2:43	B2	sich abfinden	resignarse a	DE		
+b2:43	B2	sich abfinden	resignarse a	DE+KAT	PREP	Resignarse a + Infinitiv: Se resignó a esperar.
+b2:434	B2	drängen	presionar • apremiar	KAT	PREP,SUBJ	Presionar a alguien para que + Subjuntivo: Lo presionaron para que firmara.
 b2:44	B2	abgesehen	aparte de • a excepción de	DE+ES	PAIR	Aparte de kann auch einen Zusatz einleiten, a excepción de nur eine Ausnahme.
+b2:443	B2	dringen	irrumpir • exigir	KAT	SUBJ	Bei einer Forderung mit Nebensatz: Exigieron que se repitiera la votación.
+b2:45	B2	abgespannt	agotado	KAT	SERESTAR	Für den Zustand steht estar: Tras el viaje estaba agotada.
 b2:466	B2	Dunst	la • el bruma • vaho	DE		
+b2:47	B2	abgrenzen	delimitar • distanciarse	KAT	PREP	Die Sache, von der man sich distanziert, steht mit de: Se distanció del grupo.
+b2:470	B2	durchbrennen	quemarse	KAT	REFL	Quemarse heißt verbrennen oder sich verbrennen: Se quemó la mano. Quemar heißt etwa etwas verbrennen.
+b2:479	B2	durchmachen	pasar por • completar	KAT	PREP	Pasar por algo heißt auch etwas durchmachen: Pasó por una etapa difícil.
 b2:528	B2	eigenwillig	obstinado • arbitrario	DE		
-b2:565	B2	sich einlassen	involucrarse	DE		
+b2:535	B2	einbürgern	naturalizar • arraigarse	KAT	PREP,REFL	Arraigarse en heißt heimisch oder fest verankert werden: La costumbre se arraigó en la región.
+b2:54	B2	abrichten	adiestrar	KAT	PREP	Das Trainingsziel steht mit para: Adiestraron al perro para buscar personas.
+b2:565	B2	sich einlassen	involucrarse	DE+KAT	PREP	Involucrarse en algo heißt sich in etwas einbringen: Se involucró en el proyecto.
 b2:571	B2	sich einprägen	memorizar	DE		
 b2:574	B2	sich einschleichen	colarse	DE		
-b2:576	B2	sich einschränken	limitarse	DE		
+b2:576	B2	sich einschränken	limitarse	DE+KAT	PREP	Limitarse a + Infinitiv: Se limitó a escuchar.
+b2:583	B2	einstimmig	por unanimidad	KAT	PORPARA	Por unanimidad benennt die Art des Beschlusses: Aprobaron la propuesta por unanimidad.
+b2:585	B2	eintauchen	sumergir • sumergirse	KAT	PREP,REFL	Sumergirse en heißt eintauchen: Se sumergió en el agua. Sumergir heißt etwas eintauchen.
 b2:610	B2	sich empfehlen	ser aconsejable	DE		
-b2:613	B2	sich empören	indignarse • sublevarse	DE		
+b2:613	B2	sich empören	indignarse • sublevarse	DE+KAT	PREP	Bei indignarse steht der Anlass etwa mit por: Se indignó por el trato recibido.
+b2:622	B2	entfallen	omitirse • olvidarse	KAT	PREP,REFL	Olvidarse de algo heißt etwas vergessen: Me olvidé de la cita. Bei olvidar steht das Objekt direkt.
+b2:624	B2	sich entfalten	desplegarse • desarrollarse	KAT	REFL	Desplegarse heißt sich entfalten: Las alas se desplegaron. Desplegar heißt etwas entfalten.
 b2:629	B2	sich enthalten	abstenerse	DE		
-b2:635	B2	sich entledigen	librarse de	DE		
-b2:639	B2	sich entrüsten	indignarse	DE		
-b2:661	B2	sich erbarmen	apiadarse	DE		
+b2:635	B2	sich entledigen	librarse de	DE+KAT	PREP,REFL	Librarse de algo heißt etwas loswerden: Se libró de la carga.
+b2:639	B2	sich entrüsten	indignarse	DE+KAT	PREP	Der Anlass der Empörung steht etwa mit por: Se indignó por la injusticia.
+b2:640	B2	entsagen	renunciar	KAT	PREP	Das Aufgegebene steht mit a: Renunció al cargo.
+b2:654	B2	entzückt	encantado	KAT	PREP,SERESTAR	Für erfreut steht estar: Estoy encantada con el resultado. Bei Tätigkeiten: Encantado de conocerte.
+b2:656	B2	sich entzünden	prenderse • inflamarse	KAT	REFL	Inflamarse heißt sich entzünden: Se le inflamó la rodilla. Inflamar heißt eine Entzündung hervorrufen.
+b2:661	B2	sich erbarmen	apiadarse	DE+KAT	PREP,REFL	Apiadarse de alguien heißt Mitleid mit jemandem haben: Se apiadó del niño.
 b2:673	B2	sich ergeben	derivarse • rendirse	DE		
-b2:693	B2	sich erniedrigen	rebajarse	DE		
+b2:678	B2	sich erheben	levantarse • rebelarse	KAT	REFL	Levantarse heißt aufstehen: Se levantó de la silla. Rebelarse heißt sich auflehnen: Se rebeló contra la orden.
+b2:684	B2	erlassen	promulgar • eximir	KAT	PREP	Bei eximir steht die erlassene Pflicht mit de: Lo eximieron del servicio militar.
+b2:688	B2	erlöschen	apagarse • caducar	KAT	REFL	Apagarse heißt ausgehen oder erlöschen: La vela se apagó. Apagar heißt etwas löschen.
+b2:693	B2	sich erniedrigen	rebajarse	DE+KAT	PREP,REFL	Rebajarse a + Infinitiv heißt sich zu etwas herablassen: Se rebajó a insultarlo.
+b2:702	B2	erröten	ruborizarse	KAT	REFL	Ruborizarse heißt erröten: Se ruborizó al oír su nombre. Ruborizar heißt jemanden erröten lassen.
 b2:71	B2	abtragen	desgastar • demoler	DE		
-b2:722	B2	sich erweisen	revelarse como	DE		
+b2:712	B2	erstarren	quedarse rígido • solidificarse	KAT	REFL	Quedarse rígido heißt erstarren: Se quedó rígido del susto.
+b2:713	B2	ersticken	asfixiar • asfixiarse	KAT	REFL	Asfixiarse heißt ersticken: Casi se asfixia con el humo. Asfixiar heißt jemanden ersticken.
+b2:722	B2	sich erweisen	revelarse como	DE+KAT	PREP,REFL	Revelarse como heißt sich als etwas erweisen: Se reveló como un gran músico. Revelar heißt enthüllen.
+b2:739	B2	expandieren	expandirse	KAT	REFL	Expandirse heißt sich ausbreiten: La empresa se expandió. Expandir heißt etwas ausweiten.
 b2:767	B2	sich fassen	serenarse • contenerse	DE		
-b2:77	B2	sich abwenden	apartarse de	DE		
+b2:77	B2	sich abwenden	apartarse de	DE+KAT	PREP,REFL	Apartarse de algo heißt sich davon abwenden oder entfernen: Se apartó de la puerta.
 b2:798	B2	fleckig	manchado • moteado	DE		
+b2:824	B2	fraglich	discutible	KAT	SUBJ	Bei einem bezweifelten Sachverhalt: Es discutible que la medida sea eficaz.
 b2:837	B2	fristlos	sin preaviso	DE		
-b2:843	B2	sich fügen	adaptarse • someterse	DE		
+b2:843	B2	sich fügen	adaptarse • someterse	DE+KAT	PREP	Adaptarse und someterse stehen mit a: Se adaptó al horario. Se sometió a las normas.
+b2:847	B2	funken	transmitir por radio	KAT	PORPARA	Por bezeichnet hier den Übertragungskanal: Transmitieron el aviso por radio.
 b2:89	B2	Areal	el área	ES	GENDER	Im Singular el área, aber feminines Genus.
-b2:902	B2	gelaunt	de humor	DE		
+b2:902	B2	gelaunt	de humor	DE+KAT	SERESTAR	Die Stimmung steht mit estar de: Hoy está de buen humor.
+b2:924	B2	genesen	recuperarse	KAT	PREP	Die Krankheit steht mit de: Se recuperó de la gripe.
 b2:927	B2	sich genieren	sentir vergüenza	DE		
-b2:955	B2	sich gesellen	unirse	DE		
+b2:938	B2	gerinnen	coagularse • cuajarse	KAT	REFL	Cuajarse heißt fest werden: La leche se cuajó. Cuajar kann auch etwas zum Gerinnen bringen.
+b2:955	B2	sich gesellen	unirse	DE+KAT	PREP,REFL	Unirse a algo heißt sich anschließen: Se unió al grupo. Unir heißt etwa Dinge verbinden.
 b2:960	B2	sich gestalten	tomar forma	DE		
+b2:971	B2	gewaltsam	por la fuerza	KAT	PORPARA	Por la fuerza bezeichnet Zwang als Mittel: Los obligaron a salir por la fuerza.
+b2:982	B2	geldgierig	ávido de dinero	KAT	PREP	Der Gegenstand des Verlangens steht mit de: Mostró que era ávido de dinero.
+b2:983	B2	machtgierig	ávido de poder	KAT	PREP	Der Gegenstand des Verlangens steht mit de: El personaje es ávido de poder.
+b2:998	B2	gleiten	deslizarse • planear	KAT	REFL	Deslizarse heißt gleiten: El patinador se deslizó sobre el hielo. Deslizar heißt auch etwas gleiten lassen.
 c1:111	C1	Morgendämmerung	el alba	ES	GENDER	Alba ist feminin. Im Singular steht el vor dem betonten Anfangs-a.
 c1:117	C1	Öffentlichkeit	el • la público • publicidad	DE		
 c1:119	C1	Partei	el • la partido • parte	DE		
