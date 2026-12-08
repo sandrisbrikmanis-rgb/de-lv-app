@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activează",
     "codeSuccess": "Cod acceptat! Premium este activ.",
     "codeInvalid": "Acest cod nu este valid."
+  },
+  "reminders": {
+    "title": "Mementouri",
+    "off": "Dezactivate",
+    "intro": "Vrei ca aplicația să-ți amintească să înveți și să te verifice la cuvintele învățate în ziua precedentă?",
+    "dailyLabel": "Memento zilnic",
+    "dailyHint": "Dacă ai învățat deja în ziua respectivă, mementoul nu se trimite.",
+    "timeLabel": "Ora",
+    "quizLabel": "Test de cuvinte",
+    "quizCountLabel": "De câte ori pe zi",
+    "quizHint": "Notificarea te întreabă despre un cuvânt învățat în ziua precedentă. Alege traducerea corectă din trei variante.",
+    "permissionDenied": "Notificările sunt dezactivate în setările telefonului. Permite-le ca să primești mementouri.",
+    "dailyTitle": "E timpul să înveți! 📚",
+    "dailyBody": "Câteva minute sunt de ajuns. Continuă să înveți!",
+    "quizTitle": "Îți amintești? 🤔",
+    "quizBody": "Ce înseamnă „{word}”?",
+    "quizQuestion": "Alege traducerea corectă",
+    "quizCorrect": "Corect! 🎉",
+    "quizWrong": "Greșit. Răspunsul corect: {answer}",
+    "quizWrongNote": "Cuvântul a fost adăugat la cuvintele problematice."
   }
 };

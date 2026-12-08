@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivizo",
     "codeSuccess": "Kodi u pranua! Premium është aktivizuar.",
     "codeInvalid": "Ky kod nuk është i vlefshëm."
+  },
+  "reminders": {
+    "title": "Kujtesa",
+    "off": "Të çaktivizuara",
+    "intro": "Dëshiron që aplikacioni të të kujtojë të mësosh dhe të të pyesë për fjalët që mësove një ditë më parë?",
+    "dailyLabel": "Kujtesë ditore",
+    "dailyHint": "Nëse ke mësuar tashmë atë ditë, kujtesa nuk dërgohet.",
+    "timeLabel": "Ora",
+    "quizLabel": "Testi i fjalëve",
+    "quizCountLabel": "Sa herë në ditë",
+    "quizHint": "Njoftimi të pyet për një fjalë që mësove një ditë më parë. Zgjidh përkthimin e saktë nga tre mundësi.",
+    "permissionDenied": "Njoftimet janë të çaktivizuara në cilësimet e telefonit. Lejoji ato për të marrë kujtesa.",
+    "dailyTitle": "Koha për të mësuar! 📚",
+    "dailyBody": "Mjaftojnë disa minuta. Vazhdo të mësosh!",
+    "quizTitle": "A e mban mend? 🤔",
+    "quizBody": "Çfarë do të thotë „{word}“?",
+    "quizQuestion": "Zgjidh përkthimin e saktë",
+    "quizCorrect": "E saktë! 🎉",
+    "quizWrong": "Gabim. Përgjigjja e saktë: {answer}",
+    "quizWrongNote": "Fjala u shtua te fjalët problematike."
   }
 };

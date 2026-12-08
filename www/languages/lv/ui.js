@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivizēt",
     "codeSuccess": "Kods pieņemts! Premium ir aktivizēts.",
     "codeInvalid": "Šis kods nav derīgs."
+  },
+  "reminders": {
+    "title": "Atgādinājumi",
+    "off": "Izslēgti",
+    "intro": "Vai vēlies, lai lietotne atgādina mācīties un pārbauda iepriekšējā dienā iemācītos vārdus?",
+    "dailyLabel": "Ikdienas atgādinājums",
+    "dailyHint": "Ja tajā dienā jau esi mācījies, atgādinājums netiek sūtīts.",
+    "timeLabel": "Laiks",
+    "quizLabel": "Vārdu pārbaude",
+    "quizCountLabel": "Cik reizes dienā",
+    "quizHint": "Paziņojumā tiek jautāts vārds, ko esi iemācījies iepriekšējā dienā. Izvēlies pareizo tulkojumu no trim.",
+    "permissionDenied": "Paziņojumi ir izslēgti telefona iestatījumos. Atļauj tos, lai saņemtu atgādinājumus.",
+    "dailyTitle": "Laiks mācīties! 📚",
+    "dailyBody": "Pietiek ar dažām minūtēm. Turpini mācīties!",
+    "quizTitle": "Vai atceries? 🤔",
+    "quizBody": "Ko nozīmē „{word}”?",
+    "quizQuestion": "Izvēlies pareizo tulkojumu",
+    "quizCorrect": "Pareizi! 🎉",
+    "quizWrong": "Nepareizi. Pareizā atbilde: {answer}",
+    "quizWrongNote": "Vārds pievienots problemātiskajiem vārdiem."
   }
 };

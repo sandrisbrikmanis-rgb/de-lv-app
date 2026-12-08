@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activate",
     "codeSuccess": "Code accepted! Premium is now active.",
     "codeInvalid": "This code is not valid."
+  },
+  "reminders": {
+    "title": "Reminders",
+    "off": "Off",
+    "intro": "Would you like the app to remind you to study and to quiz you on the words you learned the day before?",
+    "dailyLabel": "Daily reminder",
+    "dailyHint": "If you have already studied that day, no reminder is sent.",
+    "timeLabel": "Time",
+    "quizLabel": "Word quiz",
+    "quizCountLabel": "Times per day",
+    "quizHint": "The notification asks about a word you learned the day before. Pick the correct translation out of three.",
+    "permissionDenied": "Notifications are turned off in your phone settings. Allow them to receive reminders.",
+    "dailyTitle": "Time to study! 📚",
+    "dailyBody": "A few minutes are enough. Keep learning!",
+    "quizTitle": "Do you remember? 🤔",
+    "quizBody": "What does “{word}” mean?",
+    "quizQuestion": "Choose the correct translation",
+    "quizCorrect": "Correct! 🎉",
+    "quizWrong": "Not quite. The correct answer: {answer}",
+    "quizWrongNote": "The word has been added to your problem words."
   }
 };

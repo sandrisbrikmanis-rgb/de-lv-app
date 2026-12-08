@@ -4238,6 +4238,9 @@ function markSessionAsLearned() {
   updateSessionCompleteOverlay();
   setNotice(t("notices.sessionMovedToKnown"));
   render();
+  window.AppReminders?.markStudiedToday();
+  window.AppReminders?.reschedule();
+  window.AppReminders?.maybeOfferSetup();
 }
 
 function sessionDoneCount() {
@@ -4887,6 +4890,7 @@ function checkSpellingAnswer() {
   const task = currentSpellingTask(card);
   if (!task) return;
 
+  window.AppReminders?.markStudiedToday();
   state.spellingAnswer = elements.spellingInput.value || "";
   state.spellingChecked = true;
   state.spellingCorrect = typedAnswerIsCorrect(state.spellingAnswer, task.expected);
@@ -6809,6 +6813,7 @@ function markKnown() {
       return;
     }
 
+    window.AppReminders?.markStudiedToday();
     updateLastCorrectTimestamp(idForSessionKey(card, activeGroupKey()));
     nextTimeReviewCard();
     setNotice(currentTimeReviewCard() ? t("notices.continueTimeReview", { label: config.label }) : config.done);
@@ -6824,6 +6829,7 @@ function markKnown() {
       return;
     }
 
+    window.AppReminders?.markStudiedToday();
     const id = idForSessionKey(card, problemCardGroupKey(card));
     const graduated = completeProblemCard(id, problemCardGroupKey(card));
     if (graduated) {
@@ -6843,6 +6849,7 @@ function markKnown() {
       return;
     }
 
+    window.AppReminders?.markStudiedToday();
     completeLastSessionReviewCard(idForSessionKey(card, state.lastCompletedSession.groupKey));
     if (!currentLastSessionCard()) {
       setNotice(t("notices.lastSessionDone"));
@@ -6860,6 +6867,7 @@ function markKnown() {
       return;
     }
 
+    window.AppReminders?.markStudiedToday();
     nextKnownCard();
     if (!currentKnownCard()) {
       setNotice(t("notices.knownReviewDone"));
@@ -6881,6 +6889,7 @@ function markKnown() {
       state.learned.verbs = [];
     }
 
+    window.AppReminders?.markStudiedToday();
     const id = verbId(verb);
     if (!state.learned.verbs.includes(id)) {
       state.learned.verbs.push(id);
@@ -6901,6 +6910,7 @@ function markKnown() {
     return;
   }
 
+  window.AppReminders?.markStudiedToday();
   const id = cardId(card);
   if (!state.learned[state.group].includes(id)) {
     state.learned[state.group].push(id);
@@ -6925,6 +6935,7 @@ function markUnknown() {
       return;
     }
 
+    window.AppReminders?.markStudiedToday();
     updateProblemUnknown(spellingCardId(card));
     updateReviewStatus(spellingCardId(card), false);
     state.spellingChecked = true;
@@ -6944,6 +6955,7 @@ function markUnknown() {
       return;
     }
 
+    window.AppReminders?.markStudiedToday();
     const groupKey = activeGroupKey();
     const id = idForSessionKey(card, groupKey);
     if (!state.learned[groupKey]) {
@@ -6966,6 +6978,7 @@ function markUnknown() {
       return;
     }
 
+    window.AppReminders?.markStudiedToday();
     rotateProblemDeck();
     setNotice(t("notices.leftInProblems"));
     render();
@@ -6980,6 +6993,7 @@ function markUnknown() {
       return;
     }
 
+    window.AppReminders?.markStudiedToday();
     const groupKey = state.lastCompletedSession.groupKey;
     const id = idForSessionKey(card, groupKey);
     if (!state.learned[groupKey]) {
@@ -7007,6 +7021,7 @@ function markUnknown() {
       return;
     }
 
+    window.AppReminders?.markStudiedToday();
     const groupKey = activeGroupKey();
     const id = idForSessionKey(card, groupKey);
     if (!state.learned[groupKey]) {
@@ -7037,6 +7052,7 @@ function markUnknown() {
     }
 
     if (id) {
+      window.AppReminders?.markStudiedToday();
       updateProblemUnknown(id);
       updateReviewStatus(id, false);
     }
@@ -7053,6 +7069,7 @@ function markUnknown() {
     return;
   }
 
+  window.AppReminders?.markStudiedToday();
   const id = cardId(card);
   updateProblemUnknown(id);
   state.learned[state.group] = state.learned[state.group].filter((learnedId) => learnedId !== id);
@@ -7323,7 +7340,7 @@ function closeRestoreAllConfirm() {
   }
 }
 
-function wipeAllProgress() {
+async function wipeAllProgress() {
   store.setItem(storageKey, "{}");
   store.setItem(reviewStorageKey, "{}");
   store.setItem(problemStatsStorageKey, "{}");
@@ -7336,6 +7353,7 @@ function wipeAllProgress() {
   store.setItem(directionStorageKey, "de-native");
   store.setItem(modeStorageKey, "normal");
   closeRestoreAllConfirm();
+  if (window.AppReminders) await window.AppReminders.resetProgress();
   window.location.reload();
 }
 
@@ -8976,6 +8994,7 @@ function applyLocalizedStaticUi() {
   const languageSettingsLabel = document.getElementById("appLanguageSettingsLabel");
   if (languageSettingsLabel) languageSettingsLabel.textContent = t("settings.appLanguage");
   updateAppLanguageSettingsLabel();
+  window.AppReminders?.refreshSettingsButton();
 
   updateKurssStaticLabels();
   updateKnownListBtn();
@@ -9059,6 +9078,7 @@ function refreshAppLanguageUi() {
   } else {
     renderMainMenuButtons();
   }
+  window.AppReminders?.reschedule();
 }
 
 window.refreshAppLanguageUi = refreshAppLanguageUi;
@@ -9102,7 +9122,7 @@ function bootAppUi() {
   }).catch((error) => {
     console.error("Card link failed:", error);
     paintShell();
-  });
+  }).finally(() => window.AppReminders?.onAppReady());
 
   window.addEventListener("hashchange", () => {
     const link = readStudyCardLink();

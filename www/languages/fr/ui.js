@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activer",
     "codeSuccess": "Code accepté ! Premium est activé.",
     "codeInvalid": "Ce code n'est pas valide."
+  },
+  "reminders": {
+    "title": "Rappels",
+    "off": "Désactivés",
+    "intro": "Souhaitez-vous que l'application vous rappelle d'étudier et vous interroge sur les mots appris la veille ?",
+    "dailyLabel": "Rappel quotidien",
+    "dailyHint": "Si vous avez déjà étudié ce jour-là, aucun rappel n'est envoyé.",
+    "timeLabel": "Heure",
+    "quizLabel": "Quiz de vocabulaire",
+    "quizCountLabel": "Nombre de fois par jour",
+    "quizHint": "La notification vous interroge sur un mot appris la veille. Choisissez la bonne traduction parmi trois.",
+    "permissionDenied": "Les notifications sont désactivées dans les réglages du téléphone. Autorisez-les pour recevoir des rappels.",
+    "dailyTitle": "C'est l'heure d'étudier ! 📚",
+    "dailyBody": "Quelques minutes suffisent. Continuez à apprendre !",
+    "quizTitle": "Vous vous en souvenez ? 🤔",
+    "quizBody": "Que signifie « {word} » ?",
+    "quizQuestion": "Choisissez la bonne traduction",
+    "quizCorrect": "Correct ! 🎉",
+    "quizWrong": "Faux. La bonne réponse : {answer}",
+    "quizWrongNote": "Le mot a été ajouté aux mots problématiques."
   }
 };

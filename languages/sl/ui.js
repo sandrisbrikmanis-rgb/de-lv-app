@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiviraj",
     "codeSuccess": "Koda je sprejeta! Premium je aktiviran.",
     "codeInvalid": "Ta koda ni veljavna."
+  },
+  "reminders": {
+    "title": "Opomniki",
+    "off": "Izklopljeni",
+    "intro": "Ali želite, da vas aplikacija opomni na učenje in preveri besede, ki ste se jih naučili prejšnji dan?",
+    "dailyLabel": "Dnevni opomnik",
+    "dailyHint": "Če ste se tisti dan že učili, opomnik ni poslan.",
+    "timeLabel": "Čas",
+    "quizLabel": "Preverjanje besed",
+    "quizCountLabel": "Kolikokrat na dan",
+    "quizHint": "Obvestilo vas vpraša po besedi, ki ste se jo naučili prejšnji dan. Izberite pravilen prevod izmed treh.",
+    "permissionDenied": "Obvestila so izklopljena v nastavitvah telefona. Dovolite jih, da boste prejemali opomnike.",
+    "dailyTitle": "Čas je za učenje! 📚",
+    "dailyBody": "Dovolj je nekaj minut. Učite se naprej!",
+    "quizTitle": "Se spomnite? 🤔",
+    "quizBody": "Kaj pomeni »{word}«?",
+    "quizQuestion": "Izberite pravilen prevod",
+    "quizCorrect": "Pravilno! 🎉",
+    "quizWrong": "Napačno. Pravilni odgovor: {answer}",
+    "quizWrongNote": "Beseda je dodana med težavne besede."
   }
 };

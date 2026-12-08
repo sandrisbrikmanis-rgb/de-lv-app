@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiválás",
     "codeSuccess": "Kód elfogadva! A Premium aktív.",
     "codeInvalid": "Ez a kód nem érvényes."
+  },
+  "reminders": {
+    "title": "Emlékeztetők",
+    "off": "Kikapcsolva",
+    "intro": "Szeretnéd, hogy az alkalmazás emlékeztessen a tanulásra, és kikérdezze az előző nap megtanult szavakat?",
+    "dailyLabel": "Napi emlékeztető",
+    "dailyHint": "Ha aznap már tanultál, nem küldünk emlékeztetőt.",
+    "timeLabel": "Időpont",
+    "quizLabel": "Szókikérdezés",
+    "quizCountLabel": "Naponta hányszor",
+    "quizHint": "Az értesítés egy előző nap megtanult szóra kérdez rá. Válaszd ki a helyes fordítást a három közül.",
+    "permissionDenied": "Az értesítések ki vannak kapcsolva a telefon beállításaiban. Engedélyezd őket, hogy emlékeztetőket kapj.",
+    "dailyTitle": "Ideje tanulni! 📚",
+    "dailyBody": "Néhány perc is elég. Tanulj tovább!",
+    "quizTitle": "Emlékszel? 🤔",
+    "quizBody": "Mit jelent: „{word}”?",
+    "quizQuestion": "Válaszd ki a helyes fordítást",
+    "quizCorrect": "Helyes! 🎉",
+    "quizWrong": "Helytelen. A helyes válasz: {answer}",
+    "quizWrongNote": "A szó bekerült a problémás szavak közé."
   }
 };

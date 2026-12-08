@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activeren",
     "codeSuccess": "Code geaccepteerd! Premium is geactiveerd.",
     "codeInvalid": "Deze code is niet geldig."
+  },
+  "reminders": {
+    "title": "Herinneringen",
+    "off": "Uit",
+    "intro": "Wil je dat de app je eraan herinnert om te leren en je overhoort over de woorden die je de dag ervoor hebt geleerd?",
+    "dailyLabel": "Dagelijkse herinnering",
+    "dailyHint": "Als je die dag al hebt geoefend, wordt er geen herinnering verstuurd.",
+    "timeLabel": "Tijd",
+    "quizLabel": "Woordquiz",
+    "quizCountLabel": "Aantal keer per dag",
+    "quizHint": "De melding vraagt naar een woord dat je de dag ervoor hebt geleerd. Kies de juiste vertaling uit drie opties.",
+    "permissionDenied": "Meldingen staan uit in de instellingen van je telefoon. Sta ze toe om herinneringen te ontvangen.",
+    "dailyTitle": "Tijd om te leren! 📚",
+    "dailyBody": "Een paar minuten is genoeg. Blijf leren!",
+    "quizTitle": "Weet je het nog? 🤔",
+    "quizBody": "Wat betekent ‘{word}’?",
+    "quizQuestion": "Kies de juiste vertaling",
+    "quizCorrect": "Goed! 🎉",
+    "quizWrong": "Fout. Het juiste antwoord: {answer}",
+    "quizWrongNote": "Het woord is toegevoegd aan je probleemwoorden."
   }
 };
