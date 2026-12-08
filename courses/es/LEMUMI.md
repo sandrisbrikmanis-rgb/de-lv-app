@@ -57,3 +57,4 @@ Lietotājs spāņu valodu nezina (2026-12-07) → spāņu jautājumus izlemj Cla
 - Lietotāja lēmumi pēc 1. partijas: a1:60 aufs kartīte IZŅEMTA (kartītes 1 303); a1:94 la petición — paliek; a1:129 lo LV glosa „(neitrālais artikuls); viņu, to” (4. posmā glosām); a1:18, a1:165, a1:167 — kā uzrakstīts.
 - Tāpat kā aufs, izņemtas a1:293 im un a1:296 ins (vācu saplūdušie prievārdi; spāniski skaidro a1:295 en • a). Kartītes: 1 301.
 - reír: indefinido rio bez akcenta zīmes (Ortografía 2010, vienzilbe); sonrió ar zīmi (a1:322, a1:323).
+- a1:243 enseguida: spāņu kursā LV glosa tikai „tūlīt” (lietotājs piekrīt; 4. posmā).
