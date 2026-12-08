@@ -9613,3 +9613,110 @@ html.debug-mobile-menu-layers .menu-button-container button {
   margin-top: 12px;
   margin-bottom: 0;
 }
+
+.reminders-settings-button[hidden],
+.reminders-detail[hidden],
+.word-quiz-continue[hidden] {
+  display: none !important;
+}
+
+.reminders-settings-button {
+  min-height: 44px;
+}
+
+.reminders-overlay {
+  z-index: 1100;
+}
+
+.reminders-body,
+.word-quiz-body {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+}
+
+.reminders-body p,
+.word-quiz-body p {
+  margin: 0;
+}
+
+.reminders-toggle,
+.reminders-detail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+
+.reminders-toggle input {
+  width: 20px;
+  height: 20px;
+  accent-color: #eab308;
+}
+
+.reminders-detail {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-inline-start: 30px;
+}
+
+.reminders-detail input,
+.reminders-detail select,
+.word-quiz-option,
+.word-quiz-continue {
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #64748b;
+  border-radius: 8px;
+  color: #f8fafc;
+  background: #0f172a;
+  color-scheme: dark;
+  font: inherit;
+}
+
+.reminders-hint {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.reminders-error {
+  color: #fecaca;
+}
+
+.word-quiz-word {
+  font-size: 1.65rem;
+}
+
+.word-quiz-options {
+  display: grid;
+  gap: 8px;
+}
+
+.word-quiz-option,
+.word-quiz-continue {
+  cursor: pointer;
+}
+
+.word-quiz-option:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.word-quiz-correct {
+  background: #14532d;
+  border-color: #4ade80;
+}
+
+.word-quiz-wrong {
+  background: #7f1d1d;
+  border-color: #fca5a5;
+}
+
+.word-quiz-result:empty {
+  display: none;
+}
+
+.word-quiz-result p {
+  margin-top: 6px;
+  color: #cbd5e1;
+}

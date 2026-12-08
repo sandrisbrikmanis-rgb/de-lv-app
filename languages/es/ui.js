@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activar",
     "codeSuccess": "¡Código aceptado! Premium está activado.",
     "codeInvalid": "Este código no es válido."
+  },
+  "reminders": {
+    "title": "Recordatorios",
+    "off": "Desactivados",
+    "intro": "¿Quieres que la app te recuerde estudiar y te pregunte las palabras que aprendiste el día anterior?",
+    "dailyLabel": "Recordatorio diario",
+    "dailyHint": "Si ese día ya has estudiado, no se envía el recordatorio.",
+    "timeLabel": "Hora",
+    "quizLabel": "Repaso de palabras",
+    "quizCountLabel": "Veces al día",
+    "quizHint": "La notificación te pregunta por una palabra que aprendiste el día anterior. Elige la traducción correcta entre tres.",
+    "permissionDenied": "Las notificaciones están desactivadas en los ajustes del teléfono. Permítelas para recibir recordatorios.",
+    "dailyTitle": "¡Hora de estudiar! 📚",
+    "dailyBody": "Bastan unos minutos. ¡Sigue aprendiendo!",
+    "quizTitle": "¿Te acuerdas? 🤔",
+    "quizBody": "¿Qué significa «{word}»?",
+    "quizQuestion": "Elige la traducción correcta",
+    "quizCorrect": "¡Correcto! 🎉",
+    "quizWrong": "Incorrecto. La respuesta correcta: {answer}",
+    "quizWrongNote": "La palabra se ha añadido a las palabras problemáticas."
   }
 };

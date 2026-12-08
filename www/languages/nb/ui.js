@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiver",
     "codeSuccess": "Koden er godtatt! Premium er aktivert.",
     "codeInvalid": "Denne koden er ikke gyldig."
+  },
+  "reminders": {
+    "title": "Påminnelser",
+    "off": "Av",
+    "intro": "Vil du at appen skal minne deg på å øve og høre deg i ordene du lærte dagen før?",
+    "dailyLabel": "Daglig påminnelse",
+    "dailyHint": "Hvis du allerede har øvd den dagen, sendes ingen påminnelse.",
+    "timeLabel": "Tidspunkt",
+    "quizLabel": "Ordquiz",
+    "quizCountLabel": "Antall ganger per dag",
+    "quizHint": "Varselet spør om et ord du lærte dagen før. Velg riktig oversettelse blant tre.",
+    "permissionDenied": "Varsler er slått av i telefoninnstillingene. Tillat dem for å få påminnelser.",
+    "dailyTitle": "Tid for å øve! 📚",
+    "dailyBody": "Noen minutter er nok. Fortsett å lære!",
+    "quizTitle": "Husker du? 🤔",
+    "quizBody": "Hva betyr «{word}»?",
+    "quizQuestion": "Velg riktig oversettelse",
+    "quizCorrect": "Riktig! 🎉",
+    "quizWrong": "Feil. Riktig svar: {answer}",
+    "quizWrongNote": "Ordet er lagt til i problemordene."
   }
 };

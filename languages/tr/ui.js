@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Etkinleştir",
     "codeSuccess": "Kod kabul edildi! Premium etkinleştirildi.",
     "codeInvalid": "Bu kod geçerli değil."
+  },
+  "reminders": {
+    "title": "Hatırlatıcılar",
+    "off": "Kapalı",
+    "intro": "Uygulamanın size çalışmayı hatırlatmasını ve bir önceki gün öğrendiğiniz kelimeleri sormasını ister misiniz?",
+    "dailyLabel": "Günlük hatırlatıcı",
+    "dailyHint": "O gün zaten çalıştıysanız hatırlatıcı gönderilmez.",
+    "timeLabel": "Saat",
+    "quizLabel": "Kelime testi",
+    "quizCountLabel": "Günde kaç kez",
+    "quizHint": "Bildirim, bir önceki gün öğrendiğiniz bir kelimeyi sorar. Üç seçenek arasından doğru çeviriyi seçin.",
+    "permissionDenied": "Bildirimler telefon ayarlarında kapalı. Hatırlatıcı almak için bildirimlere izin verin.",
+    "dailyTitle": "Çalışma zamanı! 📚",
+    "dailyBody": "Birkaç dakika yeterli. Öğrenmeye devam edin!",
+    "quizTitle": "Hatırlıyor musunuz? 🤔",
+    "quizBody": "“{word}” ne demek?",
+    "quizQuestion": "Doğru çeviriyi seçin",
+    "quizCorrect": "Doğru! 🎉",
+    "quizWrong": "Yanlış. Doğru cevap: {answer}",
+    "quizWrongNote": "Kelime problemli kelimelere eklendi."
   }
 };

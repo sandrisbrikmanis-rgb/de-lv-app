@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivera",
     "codeSuccess": "Koden godkändes! Premium är aktiverat.",
     "codeInvalid": "Koden är inte giltig."
+  },
+  "reminders": {
+    "title": "Påminnelser",
+    "off": "Av",
+    "intro": "Vill du att appen påminner dig om att plugga och förhör dig på orden du lärde dig dagen innan?",
+    "dailyLabel": "Daglig påminnelse",
+    "dailyHint": "Om du redan har pluggat den dagen skickas ingen påminnelse.",
+    "timeLabel": "Tid",
+    "quizLabel": "Ordförhör",
+    "quizCountLabel": "Antal gånger per dag",
+    "quizHint": "Notisen frågar om ett ord du lärde dig dagen innan. Välj rätt översättning av tre.",
+    "permissionDenied": "Notiser är avstängda i telefonens inställningar. Tillåt dem för att få påminnelser.",
+    "dailyTitle": "Dags att plugga! 📚",
+    "dailyBody": "Några minuter räcker. Fortsätt lära dig!",
+    "quizTitle": "Minns du? 🤔",
+    "quizBody": "Vad betyder ”{word}”?",
+    "quizQuestion": "Välj rätt översättning",
+    "quizCorrect": "Rätt! 🎉",
+    "quizWrong": "Fel. Rätt svar: {answer}",
+    "quizWrongNote": "Ordet har lagts till bland problemorden."
   }
 };

@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiveeri",
     "codeSuccess": "Kood on vastu võetud! Premium on aktiveeritud.",
     "codeInvalid": "See kood ei kehti."
+  },
+  "reminders": {
+    "title": "Meeldetuletused",
+    "off": "Väljas",
+    "intro": "Kas soovid, et rakendus tuletaks sulle meelde õppida ja küsiks eelmisel päeval õpitud sõnu?",
+    "dailyLabel": "Igapäevane meeldetuletus",
+    "dailyHint": "Kui oled sel päeval juba õppinud, meeldetuletust ei saadeta.",
+    "timeLabel": "Kellaaeg",
+    "quizLabel": "Sõnade kontroll",
+    "quizCountLabel": "Mitu korda päevas",
+    "quizHint": "Teavituses küsitakse sõna, mille õppisid eelmisel päeval. Vali kolmest variandist õige tõlge.",
+    "permissionDenied": "Teavitused on telefoni seadetes välja lülitatud. Luba need, et saada meeldetuletusi.",
+    "dailyTitle": "Aeg õppida! 📚",
+    "dailyBody": "Piisab mõnest minutist. Õpi edasi!",
+    "quizTitle": "Kas mäletad? 🤔",
+    "quizBody": "Mida tähendab „{word}“?",
+    "quizQuestion": "Vali õige tõlge",
+    "quizCorrect": "Õige! 🎉",
+    "quizWrong": "Vale. Õige vastus: {answer}",
+    "quizWrongNote": "Sõna lisati probleemsete sõnade hulka."
   }
 };

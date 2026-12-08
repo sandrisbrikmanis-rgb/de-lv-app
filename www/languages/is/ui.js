@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Virkja",
     "codeSuccess": "Kóðinn var samþykktur! Premium er virkt.",
     "codeInvalid": "Þessi kóði er ekki gildur."
+  },
+  "reminders": {
+    "title": "Áminningar",
+    "off": "Slökkt",
+    "intro": "Viltu að forritið minni þig á að læra og prófi þig í orðunum sem þú lærðir daginn áður?",
+    "dailyLabel": "Dagleg áminning",
+    "dailyHint": "Ef þú hefur þegar lært þann dag er engin áminning send.",
+    "timeLabel": "Tími",
+    "quizLabel": "Orðapróf",
+    "quizCountLabel": "Hversu oft á dag",
+    "quizHint": "Tilkynningin spyr um orð sem þú lærðir daginn áður. Veldu rétta þýðingu af þremur.",
+    "permissionDenied": "Slökkt er á tilkynningum í stillingum símans. Leyfðu þær til að fá áminningar.",
+    "dailyTitle": "Tími til að læra! 📚",
+    "dailyBody": "Nokkrar mínútur duga. Haltu áfram að læra!",
+    "quizTitle": "Manstu? 🤔",
+    "quizBody": "Hvað þýðir „{word}“?",
+    "quizQuestion": "Veldu rétta þýðingu",
+    "quizCorrect": "Rétt! 🎉",
+    "quizWrong": "Rangt. Rétt svar: {answer}",
+    "quizWrongNote": "Orðinu hefur verið bætt við erfið orð."
   }
 };

@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktywuj",
     "codeSuccess": "Kod przyjęty! Premium jest aktywne.",
     "codeInvalid": "Ten kod jest nieprawidłowy."
+  },
+  "reminders": {
+    "title": "Przypomnienia",
+    "off": "Wyłączone",
+    "intro": "Czy chcesz, aby aplikacja przypominała ci o nauce i sprawdzała słowa poznane poprzedniego dnia?",
+    "dailyLabel": "Codzienne przypomnienie",
+    "dailyHint": "Przypomnienie nie zostanie wysłane, jeśli tego dnia nauka już się odbyła.",
+    "timeLabel": "Godzina",
+    "quizLabel": "Test słówek",
+    "quizCountLabel": "Ile razy dziennie",
+    "quizHint": "Powiadomienie zapyta o słowo poznane poprzedniego dnia. Wybierz poprawne tłumaczenie spośród trzech.",
+    "permissionDenied": "Powiadomienia są wyłączone w ustawieniach telefonu. Zezwól na nie, aby otrzymywać przypomnienia.",
+    "dailyTitle": "Czas na naukę! 📚",
+    "dailyBody": "Wystarczy kilka minut. Ucz się dalej!",
+    "quizTitle": "Pamiętasz? 🤔",
+    "quizBody": "Co znaczy „{word}”?",
+    "quizQuestion": "Wybierz poprawne tłumaczenie",
+    "quizCorrect": "Dobrze! 🎉",
+    "quizWrong": "Źle. Poprawna odpowiedź: {answer}",
+    "quizWrongNote": "Słowo zostało dodane do problematycznych słów."
   }
 };

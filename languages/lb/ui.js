@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivéieren",
     "codeSuccess": "Code akzeptéiert! Premium ass aktivéiert.",
     "codeInvalid": "Dëse Code ass net valabel."
+  },
+  "reminders": {
+    "title": "Erënnerungen",
+    "off": "Aus",
+    "intro": "Wëlls du, datt d'App dech drun erënnert ze léieren an dech iwwer d'Wierder ofhéiert, déi s du den Dag virdrun geléiert hues?",
+    "dailyLabel": "Deeglech Erënnerung",
+    "dailyHint": "Wann s du deen Dag scho geléiert hues, gëtt keng Erënnerung geschéckt.",
+    "timeLabel": "Zäit",
+    "quizLabel": "Wierderquiz",
+    "quizCountLabel": "Wéi oft pro Dag",
+    "quizHint": "D'Notifikatioun freet no engem Wuert, dat s du den Dag virdrun geléiert hues. Wiel déi richteg Iwwersetzung aus dräi.",
+    "permissionDenied": "D'Notifikatiounen sinn an den Astellunge vum Telefon ausgeschalt. Erlaab se, fir Erënnerungen ze kréien.",
+    "dailyTitle": "Zäit ze léieren! 📚",
+    "dailyBody": "E puer Minutte ginn duer. Léier weider!",
+    "quizTitle": "Erënners du dech? 🤔",
+    "quizBody": "Wat bedeit „{word}“?",
+    "quizQuestion": "Wiel déi richteg Iwwersetzung",
+    "quizCorrect": "Richteg! 🎉",
+    "quizWrong": "Falsch. Déi richteg Äntwert: {answer}",
+    "quizWrongNote": "D'Wuert gouf bei d'Problemwierder bäigesat."
   }
 };

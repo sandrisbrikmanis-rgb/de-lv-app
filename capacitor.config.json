@@ -1,5 +1,11 @@
 {
   "appId": "com.sbcognitio.xde",
   "appName": "X Orbiglot",
-  "webDir": "www"
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_notify",
+      "iconColor": "#C9A100"
+    }
+  }
 }

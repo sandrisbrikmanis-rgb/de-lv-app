@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivovat",
     "codeSuccess": "Kód byl přijat! Premium je aktivní.",
     "codeInvalid": "Tento kód není platný."
+  },
+  "reminders": {
+    "title": "Připomínky",
+    "off": "Vypnuto",
+    "intro": "Chcete, aby vám aplikace připomínala učení a zkoušela vás ze slov, která jste se naučili předchozí den?",
+    "dailyLabel": "Denní připomínka",
+    "dailyHint": "Pokud jste se ten den už učili, připomínka se neodešle.",
+    "timeLabel": "Čas",
+    "quizLabel": "Test slovíček",
+    "quizCountLabel": "Kolikrát denně",
+    "quizHint": "Oznámení se zeptá na slovo, které jste se naučili předchozí den. Vyberte správný překlad ze tří možností.",
+    "permissionDenied": "Oznámení jsou v nastavení telefonu vypnutá. Povolte je, abyste dostávali připomínky.",
+    "dailyTitle": "Čas se učit! 📚",
+    "dailyBody": "Stačí pár minut. Učte se dál!",
+    "quizTitle": "Pamatujete si? 🤔",
+    "quizBody": "Co znamená „{word}“?",
+    "quizQuestion": "Vyberte správný překlad",
+    "quizCorrect": "Správně! 🎉",
+    "quizWrong": "Špatně. Správná odpověď: {answer}",
+    "quizWrongNote": "Slovo bylo přidáno mezi problémová slova."
   }
 };

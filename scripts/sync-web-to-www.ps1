@@ -18,7 +18,8 @@ $rootFiles = @(
     'premium.js',
     'splash-anim.css',
     'splash-anim.js',
-    'wordRain.js'
+    'wordRain.js',
+    'reminders.js'
 )
 
 $assetsSrc = Join-Path $root 'assets'

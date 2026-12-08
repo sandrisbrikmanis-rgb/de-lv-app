@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Ativar",
     "codeSuccess": "Código aceite! O Premium está ativo.",
     "codeInvalid": "Este código não é válido."
+  },
+  "reminders": {
+    "title": "Lembretes",
+    "off": "Desativados",
+    "intro": "Quer que a aplicação o lembre de estudar e lhe pergunte as palavras que aprendeu no dia anterior?",
+    "dailyLabel": "Lembrete diário",
+    "dailyHint": "Se já tiver estudado nesse dia, o lembrete não é enviado.",
+    "timeLabel": "Hora",
+    "quizLabel": "Teste de palavras",
+    "quizCountLabel": "Vezes por dia",
+    "quizHint": "A notificação pergunta por uma palavra que aprendeu no dia anterior. Escolha a tradução correta entre três.",
+    "permissionDenied": "As notificações estão desativadas nas definições do telefone. Permita-as para receber lembretes.",
+    "dailyTitle": "Hora de estudar! 📚",
+    "dailyBody": "Bastam alguns minutos. Continue a aprender!",
+    "quizTitle": "Lembra-se? 🤔",
+    "quizBody": "O que significa «{word}»?",
+    "quizQuestion": "Escolha a tradução correta",
+    "quizCorrect": "Correto! 🎉",
+    "quizWrong": "Errado. A resposta correta: {answer}",
+    "quizWrongNote": "A palavra foi adicionada às palavras problemáticas."
   }
 };

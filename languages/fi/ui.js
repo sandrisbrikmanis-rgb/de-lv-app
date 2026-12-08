@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivoi",
     "codeSuccess": "Koodi hyväksytty! Premium on käytössä.",
     "codeInvalid": "Koodi ei kelpaa."
+  },
+  "reminders": {
+    "title": "Muistutukset",
+    "off": "Pois päältä",
+    "intro": "Haluatko, että sovellus muistuttaa sinua opiskelemaan ja kysyy edellisenä päivänä oppimiasi sanoja?",
+    "dailyLabel": "Päivittäinen muistutus",
+    "dailyHint": "Jos olet jo opiskellut sinä päivänä, muistutusta ei lähetetä.",
+    "timeLabel": "Aika",
+    "quizLabel": "Sanavisa",
+    "quizCountLabel": "Kuinka monta kertaa päivässä",
+    "quizHint": "Ilmoituksessa kysytään sanaa, jonka opit edellisenä päivänä. Valitse oikea käännös kolmesta vaihtoehdosta.",
+    "permissionDenied": "Ilmoitukset on poistettu käytöstä puhelimen asetuksissa. Salli ne, jotta saat muistutuksia.",
+    "dailyTitle": "Aika opiskella! 📚",
+    "dailyBody": "Muutama minuutti riittää. Jatka opiskelua!",
+    "quizTitle": "Muistatko? 🤔",
+    "quizBody": "Mitä tarkoittaa ”{word}”?",
+    "quizQuestion": "Valitse oikea käännös",
+    "quizCorrect": "Oikein! 🎉",
+    "quizWrong": "Väärin. Oikea vastaus: {answer}",
+    "quizWrongNote": "Sana lisättiin ongelmallisiin sanoihin."
   }
 };

@@ -454,5 +454,25 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktyvuoti",
     "codeSuccess": "Kodas priimtas! Premium aktyvuotas.",
     "codeInvalid": "Šis kodas negalioja."
+  },
+  "reminders": {
+    "title": "Priminimai",
+    "off": "Išjungti",
+    "intro": "Ar norite, kad programėlė primintų mokytis ir patikrintų prieš dieną išmoktus žodžius?",
+    "dailyLabel": "Kasdienis priminimas",
+    "dailyHint": "Jei tą dieną jau mokėtės, priminimas nesiunčiamas.",
+    "timeLabel": "Laikas",
+    "quizLabel": "Žodžių patikra",
+    "quizCountLabel": "Kiek kartų per dieną",
+    "quizHint": "Pranešime klausiama žodžio, kurį išmokote prieš dieną. Iš trijų variantų pasirinkite teisingą vertimą.",
+    "permissionDenied": "Pranešimai išjungti telefono nustatymuose. Leiskite juos, kad gautumėte priminimus.",
+    "dailyTitle": "Laikas mokytis! 📚",
+    "dailyBody": "Užtenka kelių minučių. Mokykitės toliau!",
+    "quizTitle": "Ar prisimenate? 🤔",
+    "quizBody": "Ką reiškia „{word}“?",
+    "quizQuestion": "Pasirinkite teisingą vertimą",
+    "quizCorrect": "Teisingai! 🎉",
+    "quizWrong": "Neteisingai. Teisingas atsakymas: {answer}",
+    "quizWrongNote": "Žodis įtrauktas į probleminius žodžius."
   }
 };
