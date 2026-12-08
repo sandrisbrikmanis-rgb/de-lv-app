@@ -70,7 +70,7 @@ def check(path, expect=None):
         if len(set(es_texts)) != len(es_texts): errs.append('dublēts spāņu teikums')
         lv_texts = c.get('explanation', []) + c.get('tip', []) + c.get('important', []) + [e.get('lv', '') for e in c.get('examples', [])]
         for t in lv_texts:
-            if re.search(r'[äöüß]', t): errs.append(f'vācu burti LV tekstā: {t[:60]}')
+            if re.search(r'[äöß]|(?<!g)ü', t): errs.append(f'vācu burti LV tekstā: {t[:60]}')
         alltext = json.dumps({k: c[k] for k in c if k not in ('forms', 'id', 'check')}, ensure_ascii=False).lower()
         for fm in c.get('forms', []):
             if fm.lower() not in alltext: errs.append(f'forma nav tekstā: {fm}')
