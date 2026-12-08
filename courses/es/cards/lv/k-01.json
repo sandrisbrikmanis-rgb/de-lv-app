@@ -394,7 +394,7 @@
    "Spānijā tarde ilgst ilgi — bieži līdz astoņiem vai deviņiem vakarā.",
    "La tarde (lietvārds) un tarde (vēlu) ir viens vārds ar divām nozīmēm."
   ],
-  "check": "LV „vakars” spāniski dalās tarde/noche — vai skaidrojums saprotams?"
+  "check": ""
  },
  {
   "id": "a1:20",
@@ -1062,72 +1062,6 @@
   "check": ""
  },
  {
-  "id": "a1:60",
-  "level": "A1",
-  "de": "aufs",
-  "es": "a • sobre",
-  "type": "DE",
-  "translation": "uz",
-  "forms": [
-   "a",
-   "al",
-   "sobre"
-  ],
-  "explanation": [
-   "Galvenā doma: kustību uz kaut kurieni spāniski izsaka ar a: Voy al cine. Ja kaut ko liek uz virsmas, lieto en vai sobre: Pon el libro en la mesa.",
-   "A + el saplūst: al (al cine, al parque). Ar la, los, las saplūšanas nav: a la playa.",
-   "Latviski abos gadījumos saka „uz” (iet uz parku, grāmata ir uz galda), bet spāniski prievārdi ir dažādi: a — uz kurieni, en — kur."
-  ],
-  "examples": [
-   {
-    "es": "Vamos al parque.",
-    "lv": "Ejam uz parku."
-   },
-   {
-    "es": "Subo al tercer piso.",
-    "lv": "Es kāpju uz trešo stāvu."
-   },
-   {
-    "es": "Pon el vaso en la mesa.",
-    "lv": "Noliec glāzi uz galda."
-   },
-   {
-    "es": "El gato salta sobre la cama.",
-    "lv": "Kaķis uzlec uz gultas."
-   },
-   {
-    "es": "Mañana voy a la playa.",
-    "lv": "Rīt es braucu uz pludmali."
-   }
-  ],
-  "comparison": [
-   {
-    "word": "en",
-    "meaning": "kur? (vieta)",
-    "example": "Estoy en el parque. – Esmu parkā."
-   },
-   {
-    "word": "hacia",
-    "meaning": "virzienā uz",
-    "example": "Vamos hacia el centro. – Ejam centra virzienā."
-   },
-   {
-    "word": "encima de",
-    "meaning": "virspusē",
-    "example": "Deja la carta encima de la mesa. – Atstāj vēstuli uz galda."
-   }
-  ],
-  "tip": [
-   "Uz kurieni? — a; kur? — en.",
-   "Iegaumē: ir al cine, ir a la playa."
-  ],
-  "important": [
-   "Nesaki Voy en el parque; pareizi: Voy al parque.",
-   "A el nekad neraksta atsevišķi: al."
-  ],
-  "check": "Vācu „aufs” (= auf das) spāņu kursā ir maz noderīgs; kartīte skaidro „uz” ar kustību. Varbūt šo vārdu labāk izlaist no kartītēm?"
- },
- {
   "id": "a1:68",
   "level": "A1",
   "de": "baden",
@@ -1720,7 +1654,7 @@
    "Peticiones raksta bez akcenta zīmes.",
    "Pasūtījums veikalā ir el pedido, nevis la petición."
   ],
-  "check": "Vācu „Bitte” (lūgums) ir A1 vārds, bet la petición spāniski skan formāli. Vai atstāt?"
+  "check": ""
  },
  {
   "id": "a1:97",
@@ -2394,7 +2328,7 @@
    "Lo nekad neliek pirms lietvārda: el libro, nevis lo libro.",
    "Kā vietniekvārds lo stāv pirms darbības vārda: Lo compro, nevis Compro lo."
   ],
-  "check": "LV glosa „vidus dzimtes noteiktais artikuls” spāņu lo neder; ieteikta „(neitrālais artikuls); viņu, to”."
+  "check": ""
  },
  {
   "id": "a1:130",
@@ -3202,7 +3136,7 @@
    "Kopš 2010. gada solo raksta bez akcenta zīmes arī nozīmē „tikai”.",
    "Nesaki el primero día; pareizi: el primer día."
   ],
-  "check": "Vācu „erst” ir divdomīgs; kartīte skaidro abas spāņu nozīmes."
+  "check": ""
  },
  {
   "id": "a1:167",
@@ -3269,7 +3203,7 @@
    "Nesaki Ello es importante; pareizi: Es importante.",
    "Ello ikdienas sarunā lieto reti — biežāk eso vai lo."
   ],
-  "check": "Vācu „es” spāņu kursā neder kā atsevišķs vārds (ello reti lietots). Kartīte skaidro, kā izteikt „tas”."
+  "check": ""
  },
  {
   "id": "a1:169",
