@@ -1,0 +1,3457 @@
+[
+ {
+  "id": "a1:701",
+  "level": "A1",
+  "de": "noch mal",
+  "es": "una vez más",
+  "type": "DE",
+  "translation": "vēlreiz",
+  "forms": [
+   "una vez más",
+   "otra vez",
+   "volver a",
+   "veces"
+  ],
+  "explanation": [
+   "Galvenā doma: una vez más nozīmē vēlreiz, vēl vienu reizi. Sarunā biežāk saka otra vez: ¿Puedes repetirlo otra vez?",
+   "Darbības atkārtošanu bieži izsaka ar volver a + infinitīvs: Mañana vuelvo a llamar (Rīt atkal piezvanīšu).",
+   "De nuevo arī nozīmē atkal, no jauna: Empezamos de nuevo."
+  ],
+  "examples": [
+   {
+    "es": "Repite la frase una vez más, por favor.",
+    "lv": "Lūdzu, atkārto teikumu vēlreiz."
+   },
+   {
+    "es": "¿Puedes decirlo otra vez?",
+    "lv": "Vai vari to pateikt vēlreiz?"
+   },
+   {
+    "es": "Mañana vuelvo a llamar.",
+    "lv": "Rīt es atkal piezvanīšu."
+   },
+   {
+    "es": "Lo intentamos una vez más.",
+    "lv": "Mēs pamēģinām vēl vienu reizi."
+   },
+   {
+    "es": "Ha llegado tarde otra vez.",
+    "lv": "Viņš atkal ir nokavējis."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "otra vez",
+    "meaning": "atkal, vēlreiz",
+    "example": "Otra vez llueve. – Atkal līst."
+   },
+   {
+    "word": "de nuevo",
+    "meaning": "no jauna, atkal",
+    "example": "Tengo que escribirlo de nuevo. – Man tas jāuzraksta no jauna."
+   },
+   {
+    "word": "volver a + infinitīvs",
+    "meaning": "atkal darīt",
+    "example": "Nunca volví a verlo. – Es viņu vairs nekad neredzēju."
+   }
+  ],
+  "tip": [
+   "Sarunā visbiežāk: otra vez. Una vez más skan nedaudz uzsvērtāk.",
+   "Volver a + infinitīvs — ērts veids, kā pateikt „atkal darīt”."
+  ],
+  "important": [
+   "Nesaki una otra vez; pareizi: otra vez vai una vez más.",
+   "Vez daudzskaitlī ir veces (z → c): dos veces."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:711",
+  "level": "A1",
+  "de": "Ausland",
+  "es": "el extranjero",
+  "type": "USAGE",
+  "translation": "ārzemes",
+  "forms": [
+   "extranjero",
+   "extranjera",
+   "extranjeros",
+   "en el extranjero",
+   "al extranjero"
+  ],
+  "explanation": [
+   "Galvenā doma: el extranjero nozīmē ārzemes. Lieto ar artikulu un vienskaitlī: vivir en el extranjero (dzīvot ārzemēs), ir al extranjero (braukt uz ārzemēm).",
+   "Tas pats vārds nozīmē arī ārzemnieks: un extranjero, una extranjera. Kā īpašības vārds — ārzemju: una lengua extranjera.",
+   "Atrašanās vietu norāda ar en (en el extranjero), virzienu — ar a (al extranjero), izcelsmi — ar de (del extranjero)."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermana vive en el extranjero.",
+    "lv": "Mana māsa dzīvo ārzemēs."
+   },
+   {
+    "es": "¿Has estado alguna vez en el extranjero?",
+    "lv": "Vai tu kādreiz esi bijis ārzemēs?"
+   },
+   {
+    "es": "Este verano nos vamos al extranjero.",
+    "lv": "Šovasar mēs braucam uz ārzemēm."
+   },
+   {
+    "es": "Muchos productos vienen del extranjero.",
+    "lv": "Daudzi produkti nāk no ārzemēm."
+   },
+   {
+    "es": "En la clase hay tres estudiantes extranjeros.",
+    "lv": "Klasē ir trīs ārzemju studenti."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el extranjero, la extranjera",
+    "meaning": "ārzemnieks, ārzemniece",
+    "example": "Es extranjera, pero habla muy bien español. – Viņa ir ārzemniece, bet ļoti labi runā spāniski."
+   },
+   {
+    "word": "el exterior",
+    "meaning": "ārpuse",
+    "example": "El exterior de la casa es blanco. – Mājas ārpuse ir balta."
+   },
+   {
+    "word": "extraño",
+    "meaning": "dīvains",
+    "example": "Es un ruido extraño. – Tas ir dīvains troksnis."
+   }
+  ],
+  "tip": [
+   "Iegaumē kā frāzes: en el extranjero, al extranjero.",
+   "Svešvaloda — una lengua extranjera."
+  ],
+  "important": [
+   "Ārzemes ir vienskaitlī: en el extranjero, nevis en los extranjeros (tas nozīmētu „pie ārzemniekiem”).",
+   "Extraño nenozīmē ārzemnieks — tas nozīmē dīvains."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:726",
+  "level": "A1",
+  "de": "duschen",
+  "es": "ducharse",
+  "type": "REFL",
+  "translation": "iet dušā",
+  "forms": [
+   "ducharse",
+   "me ducho",
+   "te duchas",
+   "se ducha",
+   "nos duchamos",
+   "ducha",
+   "ducharme"
+  ],
+  "explanation": [
+   "Galvenā doma: ducharse nozīmē iet dušā, nomazgāties dušā. Tas ir atgriezenisks darbības vārds: me ducho, te duchas, se ducha.",
+   "Bez se — duchar a alguien — nomazgāt dušā kādu citu (piem., bērnu). Lietvārds: la ducha — duša.",
+   "Sarunā bieži saka arī darse una ducha: Me doy una ducha rápida."
+  ],
+  "examples": [
+   {
+    "es": "Me ducho por la mañana.",
+    "lv": "Es eju dušā no rīta."
+   },
+   {
+    "es": "¿Te duchas antes o después de desayunar?",
+    "lv": "Vai tu ej dušā pirms vai pēc brokastīm?"
+   },
+   {
+    "es": "Después del partido nos duchamos en el gimnasio.",
+    "lv": "Pēc spēles mēs ejam dušā sporta zālē."
+   },
+   {
+    "es": "Voy a ducharme rápidamente.",
+    "lv": "Es ātri iešu dušā."
+   },
+   {
+    "es": "La madre ducha al bebé.",
+    "lv": "Māte mazgā mazuli dušā."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "bañarse",
+    "meaning": "mazgāties vannā; peldēties",
+    "example": "Los niños se bañan en el mar. – Bērni peldas jūrā."
+   },
+   {
+    "word": "lavarse",
+    "meaning": "mazgāties (ķermeņa daļu)",
+    "example": "Me lavo las manos. – Es nomazgāju rokas."
+   },
+   {
+    "word": "la ducha",
+    "meaning": "duša",
+    "example": "La ducha no funciona. – Duša nedarbojas."
+   }
+  ],
+  "tip": [
+   "Ikdienas rutīnas darbības vārdi bieži ir ar se: levantarse, ducharse, vestirse.",
+   "Darse una ducha = ducharse."
+  ],
+  "important": [
+   "Nesaki Yo ducho por la mañana; pareizi: Me ducho.",
+   "Pie infinitīva se pievieno beigās: Voy a ducharme."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:743",
+  "level": "A1",
+  "de": "geschlossen",
+  "es": "cerrado",
+  "type": "SERESTAR",
+  "translation": "slēgts",
+  "forms": [
+   "cerrado",
+   "cerrada",
+   "cerrados",
+   "cerradas",
+   "cerrar",
+   "cierra"
+  ],
+  "explanation": [
+   "Galvenā doma: cerrado nozīmē slēgts, aizvērts. Stāvokli izsaka ar estar: La tienda está cerrada.",
+   "Formas mainās pēc dzimtes un skaitļa: cerrado, cerrada, cerrados, cerradas. Tas ir divdabis no cerrar (cierro, cierras — e → ie).",
+   "Ser cerrado par cilvēku nozīmē noslēgts, nerunīgs: Es una persona muy cerrada."
+  ],
+  "examples": [
+   {
+    "es": "La farmacia está cerrada los domingos.",
+    "lv": "Aptieka svētdienās ir slēgta."
+   },
+   {
+    "es": "¿Está cerrada la puerta?",
+    "lv": "Vai durvis ir aizvērtas?"
+   },
+   {
+    "es": "Las ventanas están cerradas.",
+    "lv": "Logi ir aizvērti."
+   },
+   {
+    "es": "Mi vecino es muy cerrado y casi no habla.",
+    "lv": "Mans kaimiņš ir ļoti noslēgts un gandrīz nerunā."
+   },
+   {
+    "es": "Hoy cierran a las ocho.",
+    "lv": "Šodien slēdz astoņos."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "abierto",
+    "meaning": "atvērts",
+    "example": "El museo está abierto. – Muzejs ir atvērts."
+   },
+   {
+    "word": "cerrado con llave",
+    "meaning": "aizslēgts",
+    "example": "La puerta está cerrada con llave. – Durvis ir aizslēgtas."
+   },
+   {
+    "word": "cerrar",
+    "meaning": "aizvērt, slēgt",
+    "example": "Cierra la ventana, por favor. – Lūdzu, aizver logu."
+   }
+  ],
+  "tip": [
+   "Atvērts vai slēgts kā stāvoklis — vienmēr estar.",
+   "Uz durvīm bieži rakstīts tikai: Cerrado vai Abierto."
+  ],
+  "important": [
+   "Nesaki La tienda es cerrada; pareizi: está cerrada.",
+   "Saskaņo ar lietvārdu: la puerta está cerrada, los bancos están cerrados."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:744",
+  "level": "A1",
+  "de": "geöffnet",
+  "es": "abierto",
+  "type": "SERESTAR",
+  "translation": "atvērts",
+  "forms": [
+   "abierto",
+   "abierta",
+   "abiertos",
+   "abrir"
+  ],
+  "explanation": [
+   "Galvenā doma: abierto nozīmē atvērts. Stāvoklim lieto estar: La tienda está abierta.",
+   "Tas ir neregulārs divdabis no abrir (atvērt): he abierto, nevis abrido. Formas: abierto, abierta, abiertos, abiertas.",
+   "Ser abierto par cilvēku nozīmē atklāts, sabiedrisks, atvērts jaunam: Es una chica muy abierta."
+  ],
+  "examples": [
+   {
+    "es": "El supermercado está abierto hasta las diez.",
+    "lv": "Lielveikals ir atvērts līdz desmitiem."
+   },
+   {
+    "es": "¿Quién ha abierto la ventana?",
+    "lv": "Kurš atvēra logu?"
+   },
+   {
+    "es": "La puerta estaba abierta.",
+    "lv": "Durvis bija vaļā."
+   },
+   {
+    "es": "Mis padres son muy abiertos.",
+    "lv": "Mani vecāki ir ļoti atvērti."
+   },
+   {
+    "es": "Abierto todos los días.",
+    "lv": "Atvērts katru dienu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cerrado",
+    "meaning": "slēgts",
+    "example": "El banco está cerrado. – Banka ir slēgta."
+   },
+   {
+    "word": "abrir",
+    "meaning": "atvērt",
+    "example": "¿Puedes abrir la puerta? – Vai vari atvērt durvis?"
+   },
+   {
+    "word": "libre",
+    "meaning": "brīvs",
+    "example": "¿Está libre esta silla? – Vai šis krēsls ir brīvs?"
+   }
+  ],
+  "tip": [
+   "Atvērts (veikals, durvis) — estar abierto; atklāts (cilvēks) — ser abierto.",
+   "Abrir participio ir abierto: he abierto, está abierto."
+  ],
+  "important": [
+   "Nesaki abrido; pareizi: abierto.",
+   "Ja domā „veikals ir atvērts”, nesaki La tienda es abierta; pareizi: está abierta."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:749",
+  "level": "A1",
+  "de": "kriegen",
+  "es": "conseguir",
+  "type": "IRREG",
+  "translation": "dabūt",
+  "forms": [
+   "conseguir",
+   "consigo",
+   "consigues",
+   "consigue",
+   "conseguimos",
+   "consiguió",
+   "consiga",
+   "consigas",
+   "consiguiendo"
+  ],
+  "explanation": [
+   "Galvenā doma: conseguir nozīmē dabūt, iegūt, panākt — kaut ko sasniegt ar pūlēm: Conseguí entradas para el concierto.",
+   "Locās kā seguir (e → i): consigo, consigues, consigue, conseguimos, conseguís, consiguen; indefinido consiguió, consiguieron; subjuntivo que consiga; gerundio consiguiendo.",
+   "Conseguir + infinitīvs — izdoties kaut ko izdarīt: Por fin conseguí dormir."
+  ],
+  "examples": [
+   {
+    "es": "Consiguió un trabajo en Madrid.",
+    "lv": "Viņš dabūja darbu Madridē."
+   },
+   {
+    "es": "No consigo abrir esta botella.",
+    "lv": "Man neizdodas atvērt šo pudeli."
+   },
+   {
+    "es": "¿Dónde puedo conseguir un mapa?",
+    "lv": "Kur es varu dabūt karti?"
+   },
+   {
+    "es": "Al final conseguimos entradas.",
+    "lv": "Beigās mēs dabūjām biļetes."
+   },
+   {
+    "es": "Espero que consigas el visado.",
+    "lv": "Ceru, ka tu dabūsi vīzu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "obtener",
+    "meaning": "iegūt (formālāk)",
+    "example": "Obtuvo el primer premio. – Viņš ieguva pirmo balvu."
+   },
+   {
+    "word": "recibir",
+    "meaning": "saņemt",
+    "example": "Recibí tu mensaje. – Es saņēmu tavu ziņu."
+   },
+   {
+    "word": "lograr",
+    "meaning": "panākt, izdoties",
+    "example": "Logramos terminar a tiempo. – Mums izdevās pabeigt laikā."
+   }
+  ],
+  "tip": [
+   "Iegaumē kopā ar seguir: sigo — consigo, siguió — consiguió.",
+   "Ja kaut ko saņem bez pūlēm (vēstuli, dāvanu) — recibir."
+  ],
+  "important": [
+   "Yo formā nav u: consigo, nevis consiguo.",
+   "Subjuntivo: que consiga, nevis que consigua."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:756",
+  "level": "A1",
+  "de": "möchten",
+  "es": "desear",
+  "type": "SUBJ",
+  "translation": "vēlēties",
+  "forms": [
+   "desear",
+   "desea",
+   "deseo",
+   "deseamos",
+   "recuperes"
+  ],
+  "explanation": [
+   "Galvenā doma: desear nozīmē vēlēties, novēlēt. Tas skan pieklājīgāk un formālāk par querer: ¿Qué desea? (Ko vēlaties? — veikalā).",
+   "Ja vēlēšanās attiecas uz pašu runātāju, seko infinitīvs: Deseo viajar. Ja uz citu cilvēku — que + subjuntivo: Deseo que te recuperes pronto.",
+   "Novēlējumos: Te deseo un feliz cumpleaños. Darbības vārds ir regulārs: deseo, deseas, desea."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué desea tomar?",
+    "lv": "Ko jūs vēlētos dzert?"
+   },
+   {
+    "es": "Te deseo mucha suerte.",
+    "lv": "Novēlu tev daudz veiksmes."
+   },
+   {
+    "es": "Deseo que te recuperes pronto.",
+    "lv": "Novēlu, lai tu drīz atveseļotos."
+   },
+   {
+    "es": "Deseamos visitar el museo.",
+    "lv": "Mēs vēlamies apmeklēt muzeju."
+   },
+   {
+    "es": "Les deseamos un buen viaje.",
+    "lv": "Novēlam jums labu ceļu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "querer",
+    "meaning": "gribēt",
+    "example": "Quiero un café. – Es gribu kafiju."
+   },
+   {
+    "word": "me gustaría",
+    "meaning": "es labprāt",
+    "example": "Me gustaría ir contigo. – Es labprāt ietu tev līdzi."
+   },
+   {
+    "word": "esperar que",
+    "meaning": "cerēt, ka",
+    "example": "Espero que vengas. – Ceru, ka tu atnāksi."
+   }
+  ],
+  "tip": [
+   "Ikdienā vēlmi biežāk izsaka ar quiero vai me gustaría; desea dzirdēsi no pārdevēja vai viesmīļa.",
+   "Cits subjekts → que + subjuntivo."
+  ],
+  "important": [
+   "Nesaki Deseo que te recuperas; pareizi: que te recuperes.",
+   "Ja subjekts ir tas pats — infinitīvs: Deseo ir, nevis Deseo que yo vaya."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:760",
+  "level": "A1",
+  "de": "plus",
+  "es": "más",
+  "type": "ACCENT",
+  "translation": "plus",
+  "forms": [
+   "más",
+   "menos",
+   "mas"
+  ],
+  "explanation": [
+   "Galvenā doma: más nozīmē vairāk, vēl, bet rēķinot — plus: dos más dos son cuatro.",
+   "Raksta ar akcenta zīmi á. Bez zīmes mas ir rets, grāmatniecisks saiklis „bet” (= pero); ikdienā to gandrīz nelieto.",
+   "Salīdzinot: más… que (vairāk nekā): Pedro es más alto que yo. Mīnus — menos: diez menos tres."
+  ],
+  "examples": [
+   {
+    "es": "Dos más dos son cuatro.",
+    "lv": "Divi plus divi ir četri."
+   },
+   {
+    "es": "¿Quieres más café?",
+    "lv": "Vai gribi vēl kafiju?"
+   },
+   {
+    "es": "Mi hermano es más alto que yo.",
+    "lv": "Mans brālis ir garāks par mani."
+   },
+   {
+    "es": "Cinco más tres, ocho.",
+    "lv": "Pieci plus trīs — astoņi."
+   },
+   {
+    "es": "No tengo más dinero.",
+    "lv": "Man vairs nav naudas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "menos",
+    "meaning": "mīnus; mazāk",
+    "example": "Diez menos cuatro son seis. – Desmit mīnus četri ir seši."
+   },
+   {
+    "word": "por",
+    "meaning": "reiz (reizinot)",
+    "example": "Tres por dos son seis. – Trīs reiz divi ir seši."
+   },
+   {
+    "word": "entre",
+    "meaning": "dalīts ar",
+    "example": "Ocho entre dos son cuatro. – Astoņi dalīts ar divi ir četri."
+   }
+  ],
+  "tip": [
+   "Plus — más, mīnus — menos, reiz — por, dalīts — entre.",
+   "Rēķinot darbības vārds ir daudzskaitlī: son cuatro."
+  ],
+  "important": [
+   "Más raksta ar zīmi: dos más dos.",
+   "„Vairs ne-” — no… más: No quiero más."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a1:780",
+  "level": "A1",
+  "de": "überweisen",
+  "es": "transferir",
+  "type": "IRREG",
+  "translation": "pārskaitīt",
+  "forms": [
+   "transferir",
+   "transfiero",
+   "transfiere",
+   "transferimos",
+   "transfirió",
+   "transfiramos",
+   "transfiriendo",
+   "transferencia"
+  ],
+  "explanation": [
+   "Galvenā doma: transferir nozīmē pārskaitīt (naudu), arī pārvietot, pārcelt: transferir dinero a una cuenta.",
+   "Locās kā sentir: tagadnē e → ie (transfiero, transfieres, transfiere, transfieren; bet transferimos, transferís); indefinido 3. personā e → i: transfirió, transfirieron; subjuntivo que transfiera, que transfiramos; gerundio transfiriendo.",
+   "Bankā ikdienā bieži saka hacer una transferencia (veikt pārskaitījumu)."
+  ],
+  "examples": [
+   {
+    "es": "Te transfiero el dinero mañana.",
+    "lv": "Es tev rīt pārskaitīšu naudu."
+   },
+   {
+    "es": "Ayer transfirió mil euros a su hijo.",
+    "lv": "Vakar viņš pārskaitīja dēlam tūkstoš eiro."
+   },
+   {
+    "es": "¿Puedes hacer una transferencia hoy?",
+    "lv": "Vai vari šodien veikt pārskaitījumu?"
+   },
+   {
+    "es": "La empresa lo transfirió a otra oficina.",
+    "lv": "Uzņēmums viņu pārcēla uz citu biroju."
+   },
+   {
+    "es": "Quieren que transfiramos el pago antes del lunes.",
+    "lv": "Viņi grib, lai mēs pārskaitām maksājumu līdz pirmdienai."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pagar",
+    "meaning": "maksāt",
+    "example": "Pago con tarjeta. – Es maksāju ar karti."
+   },
+   {
+    "word": "enviar",
+    "meaning": "sūtīt",
+    "example": "Te envío el documento. – Es tev nosūtu dokumentu."
+   },
+   {
+    "word": "ingresar",
+    "meaning": "iemaksāt (kontā)",
+    "example": "Ingresé el dinero en el banco. – Es iemaksāju naudu bankā."
+   }
+  ],
+  "tip": [
+   "Iegaumē kopā ar sentir un preferir: siento — transfiero, sintió — transfirió.",
+   "Bankā: hacer una transferencia."
+  ],
+  "important": [
+   "Mēs formā nav ie: transferimos, nevis transfierimos.",
+   "Indefinido: transfirió, nevis transferió."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:0",
+  "level": "A2",
+  "de": "ab und zu",
+  "es": "de vez en cuando",
+  "type": "DE",
+  "translation": "šad un tad; reizēm",
+  "forms": [
+   "de vez en cuando",
+   "a veces"
+  ],
+  "explanation": [
+   "Galvenā doma: de vez en cuando nozīmē šad un tad, reizēm — ne pārāk bieži: Voy al cine de vez en cuando.",
+   "Tuvs ir a veces (dažreiz). Biežumu izsaka arī ar siempre (vienmēr), a menudo (bieži), casi nunca (gandrīz nekad), nunca (nekad).",
+   "Frāze nemainās; to liek teikuma sākumā vai beigās."
+  ],
+  "examples": [
+   {
+    "es": "De vez en cuando como carne.",
+    "lv": "Šad un tad es ēdu gaļu."
+   },
+   {
+    "es": "Nos llamamos de vez en cuando.",
+    "lv": "Mēs reizēm viens otram piezvanām."
+   },
+   {
+    "es": "Mi abuela viene a vernos de vez en cuando.",
+    "lv": "Vecmāmiņa šad un tad atbrauc mūs apciemot."
+   },
+   {
+    "es": "A veces trabajo desde casa.",
+    "lv": "Dažreiz es strādāju no mājām."
+   },
+   {
+    "es": "De vez en cuando hay que descansar.",
+    "lv": "Šad un tad vajag atpūsties."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "a veces",
+    "meaning": "dažreiz",
+    "example": "A veces llueve en verano. – Vasarā dažreiz līst."
+   },
+   {
+    "word": "a menudo",
+    "meaning": "bieži",
+    "example": "Vamos a menudo a la playa. – Mēs bieži braucam uz pludmali."
+   },
+   {
+    "word": "casi nunca",
+    "meaning": "gandrīz nekad",
+    "example": "Casi nunca veo la tele. – Es gandrīz nekad neskatos televizoru."
+   }
+  ],
+  "tip": [
+   "Biežuma skala: siempre → a menudo → a veces → de vez en cuando → casi nunca → nunca.",
+   "Frāzi iegaumē kopumā: de vez en cuando."
+  ],
+  "important": [
+   "Nesaki de vez a cuando; pareizi: de vez en cuando.",
+   "Vez šeit ir vienskaitlī: de vez, nevis de veces."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:5",
+  "level": "A2",
+  "de": "abgeben",
+  "es": "entregar • devolver",
+  "type": "IRREG",
+  "translation": "nodot; atdot; iesniegt",
+  "forms": [
+   "entregar",
+   "devolver",
+   "devuelvo",
+   "devuelves",
+   "devuelto",
+   "devuelvas",
+   "entregué",
+   "entregue"
+  ],
+  "explanation": [
+   "Galvenā doma: entregar nozīmē nodot, iesniegt (darbu, dokumentu, atslēgas): Entregad los exámenes. Devolver — atdot atpakaļ to, kas paņemts: Te devuelvo el libro.",
+   "Devolver ir neregulārs (o → ue): devuelvo, devuelves, devuelve, devolvemos, devolvéis, devuelven; subjuntivo que devuelva; participio devuelto. Entregar ir regulārs, tikai rakstībā g → gu pirms e: entregué, que entregue.",
+   "Devolver lieto arī veikalā, atdodot preci vai izdodot atlikumu: Me devolvió diez euros."
+  ],
+  "examples": [
+   {
+    "es": "Tengo que entregar el informe el viernes.",
+    "lv": "Man piektdien jāiesniedz atskaite."
+   },
+   {
+    "es": "¿Me devuelves el paraguas mañana?",
+    "lv": "Vai rīt atdosi man lietussargu?"
+   },
+   {
+    "es": "Entregué las llaves en la recepción.",
+    "lv": "Es nodevu atslēgas reģistratūrā."
+   },
+   {
+    "es": "He devuelto los zapatos a la tienda.",
+    "lv": "Es aiznesu kurpes atpakaļ uz veikalu."
+   },
+   {
+    "es": "Quiero que me devuelvas el dinero.",
+    "lv": "Es gribu, lai tu man atdod naudu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dar",
+    "meaning": "dot",
+    "example": "Dame la mano. – Iedod man roku."
+   },
+   {
+    "word": "presentar",
+    "meaning": "iesniegt (oficiāli)",
+    "example": "Presentó la solicitud ayer. – Viņš vakar iesniedza pieteikumu."
+   },
+   {
+    "word": "volver",
+    "meaning": "atgriezties",
+    "example": "Vuelvo a las cinco. – Es atgriezīšos piecos."
+   }
+  ],
+  "tip": [
+   "Atdot atpakaļ — devolver; darbu skolotājam nodot — entregar.",
+   "Veikalā: Quiero devolver esto (Es gribu šo atdot atpakaļ)."
+  ],
+  "important": [
+   "Participio ir devuelto, nevis devolvido.",
+   "Devolver nenozīmē atgriezties pašam — tas ir volver: Vuelvo a casa."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:8",
+  "level": "A2",
+  "de": "holen",
+  "es": "traer • ir a buscar",
+  "type": "IRREG",
+  "translation": "atnest; aiziet pakaļ",
+  "forms": [
+   "traer",
+   "traigo",
+   "traes",
+   "trajo",
+   "traje",
+   "traído",
+   "traiga",
+   "ir a buscar",
+   "recoger"
+  ],
+  "explanation": [
+   "Galvenā doma: „atnest, aiziet pakaļ” spāniski izsaka divējādi: traer — atnest šurp (¿Me traes agua?), ir a buscar — aiziet pakaļ (Voy a buscar a los niños).",
+   "Traer ir neregulārs: traigo, traes, trae; indefinido traje, trajo, trajeron; participio traído; subjuntivo que traiga; gerundio trayendo.",
+   "Kādu savākt vai sagaidīt (stacijā, skolā) — ir a buscar vai recoger: Te recojo en la estación."
+  ],
+  "examples": [
+   {
+    "es": "¿Me traes un vaso de agua?",
+    "lv": "Vai atnesīsi man glāzi ūdens?"
+   },
+   {
+    "es": "Voy a buscar pan.",
+    "lv": "Es aiziešu pakaļ maizei."
+   },
+   {
+    "es": "¿Quién va a buscar a los niños al colegio?",
+    "lv": "Kurš brauks pakaļ bērniem uz skolu?"
+   },
+   {
+    "es": "Trajo una botella de vino.",
+    "lv": "Viņš atnesa vīna pudeli."
+   },
+   {
+    "es": "Ve a buscar al médico, por favor.",
+    "lv": "Lūdzu, aizej pēc ārsta."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "recoger",
+    "meaning": "savākt, atbraukt pakaļ",
+    "example": "Te recojo a las ocho. – Es tev atbraukšu pakaļ astoņos."
+   },
+   {
+    "word": "llevar",
+    "meaning": "aiznest, aizvest",
+    "example": "Llevo a los niños al colegio. – Es aizvedu bērnus uz skolu."
+   },
+   {
+    "word": "buscar",
+    "meaning": "meklēt",
+    "example": "Busco mis gafas. – Es meklēju savas brilles."
+   }
+  ],
+  "tip": [
+   "Atnest šurp — traer; aiziet un atnest — ir a buscar.",
+   "Ja pakaļ ej cilvēkam, pievieno a: ir a buscar a Ana."
+  ],
+  "important": [
+   "Indefinido ir traje, trajo, trajeron — nevis traí vai trajieron.",
+   "Buscar viens pats nozīmē meklēt, nevis atnest."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:9",
+  "level": "A2",
+  "de": "bringen",
+  "es": "traer • entregar",
+  "type": "IRREG",
+  "translation": "atnest; nogādāt",
+  "forms": [
+   "traer",
+   "traigo",
+   "traído",
+   "traiga",
+   "entregar",
+   "entrega",
+   "llevar",
+   "lleva"
+  ],
+  "explanation": [
+   "Galvenā doma: „atnest, atvest” spāniski ir traer, ja virziens ir pie runātāja (šurp): Trae tu guitarra. Ja nes prom no runātāja (turp) — llevar: Lleva el plato a la cocina.",
+   "Entregar nozīmē nogādāt un nodot adresātam: Mañana entregan el sofá (Rīt piegādās dīvānu). Traer formas: traigo, traje, traído; subjuntivo que traiga.",
+   "Izvēle atkarīga no runātāja vietas: saimnieks saka Trae vino, bet viesis pirms ballītes saka Llevo vino."
+  ],
+  "examples": [
+   {
+    "es": "¿Puedes traer el pan cuando vengas?",
+    "lv": "Vai vari atnest maizi, kad nāksi?"
+   },
+   {
+    "es": "Te he traído un regalo.",
+    "lv": "Es tev atnesu dāvanu."
+   },
+   {
+    "es": "Lleva estos platos a la mesa.",
+    "lv": "Aiznes šos šķīvjus uz galdu."
+   },
+   {
+    "es": "El cartero entrega los paquetes por la mañana.",
+    "lv": "Pastnieks piegādā sūtījumus no rīta."
+   },
+   {
+    "es": "Dile que traiga a su novia.",
+    "lv": "Pasaki viņam, lai paņem līdzi savu draudzeni."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llevar",
+    "meaning": "aiznest, aizvest (turp)",
+    "example": "Llevo a mi hija al médico. – Es vedu meitu pie ārsta."
+   },
+   {
+    "word": "enviar",
+    "meaning": "sūtīt",
+    "example": "Te envío una foto. – Es tev nosūtu fotogrāfiju."
+   },
+   {
+    "word": "acompañar",
+    "meaning": "pavadīt",
+    "example": "Te acompaño a casa. – Es tevi pavadīšu līdz mājām."
+   }
+  ],
+  "tip": [
+   "Šurp — traer, turp — llevar (tāpat kā venir un ir).",
+   "Piegāde uz mājām — la entrega a domicilio."
+  ],
+  "important": [
+   "Ja vedīsi kādu prom, nesaki Te traigo al aeropuerto; pareizi: Te llevo al aeropuerto.",
+   "Participio traído raksta ar zīmi uz í."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:11",
+  "level": "A2",
+  "de": "absagen",
+  "es": "cancelar",
+  "type": "DE",
+  "translation": "atcelt",
+  "forms": [
+   "cancelar",
+   "cancelado",
+   "cancelaron",
+   "cancelación"
+  ],
+  "explanation": [
+   "Galvenā doma: cancelar nozīmē atcelt (tikšanos, lidojumu, rezervāciju): Han cancelado el vuelo.",
+   "Regulārs darbības vārds: cancelo, cancelas, cancela. Lietvārds — la cancelación (atcelšana).",
+   "Ja atsaki uzaicinājumu, cancelar nelieto — saka vienkārši, ka nevari: Lo siento, no puedo ir."
+  ],
+  "examples": [
+   {
+    "es": "Han cancelado el concierto por la lluvia.",
+    "lv": "Lietus dēļ koncertu atcēla."
+   },
+   {
+    "es": "Tengo que cancelar la cita con el dentista.",
+    "lv": "Man jāatceļ vizīte pie zobārsta."
+   },
+   {
+    "es": "¿Se puede cancelar la reserva?",
+    "lv": "Vai rezervāciju var atcelt?"
+   },
+   {
+    "es": "Cancelaron el vuelo a última hora.",
+    "lv": "Lidojumu atcēla pēdējā brīdī."
+   },
+   {
+    "es": "Lo siento, no puedo ir a la cena.",
+    "lv": "Piedod, es nevaru atnākt uz vakariņām."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "anular",
+    "meaning": "anulēt (oficiāli)",
+    "example": "Anularon el contrato. – Līgumu anulēja."
+   },
+   {
+    "word": "aplazar",
+    "meaning": "atlikt",
+    "example": "Aplazamos la reunión. – Mēs atliekam sapulci."
+   },
+   {
+    "word": "rechazar",
+    "meaning": "noraidīt",
+    "example": "Rechazó la invitación. – Viņš noraidīja uzaicinājumu."
+   }
+  ],
+  "tip": [
+   "Atcelt — cancelar; atlikt uz vēlāku — aplazar.",
+   "Pieklājīgi atteikties: Lo siento, no puedo."
+  ],
+  "important": [
+   "Bezpersonisku „atcēla” izsaka ar 3. personu daudzskaitlī: Han cancelado el tren.",
+   "Lietvārds la cancelación ir sieviešu dzimtē, ar zīmi uz ó."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:13",
+  "level": "A2",
+  "de": "abschließen",
+  "es": "cerrar con llave • concluir",
+  "type": "DE",
+  "translation": "aizslēgt; noslēgt; pabeigt",
+  "forms": [
+   "cerrar con llave",
+   "cerrado",
+   "cierro",
+   "concluir",
+   "concluyó",
+   "concluyo",
+   "concluido",
+   "terminar"
+  ],
+  "explanation": [
+   "Galvenā doma: aizslēgt (ar atslēgu) spāniski ir cerrar con llave: ¿Has cerrado con llave? Pabeigt, noslēgt (darbu, sarunas) — concluir vai terminar.",
+   "Cerrar locās ar e → ie: cierro, cierras, cierra. Concluir pirms galotnes iestarpina y: concluyo, concluye, concluyó; participio concluido.",
+   "Noslēgt līgumu — firmar un contrato; pabeigt studijas — terminar la carrera."
+  ],
+  "examples": [
+   {
+    "es": "No olvides cerrar la puerta con llave.",
+    "lv": "Neaizmirsti aizslēgt durvis."
+   },
+   {
+    "es": "¿Has cerrado el coche con llave?",
+    "lv": "Vai aizslēdzi mašīnu?"
+   },
+   {
+    "es": "La reunión concluyó a las seis.",
+    "lv": "Sapulce noslēdzās sešos."
+   },
+   {
+    "es": "Mi hija termina la carrera este año.",
+    "lv": "Mana meita šogad pabeidz studijas."
+   },
+   {
+    "es": "Han firmado un contrato nuevo.",
+    "lv": "Viņi noslēdza jaunu līgumu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cerrar",
+    "meaning": "aizvērt",
+    "example": "Cierra los ojos. – Aizver acis."
+   },
+   {
+    "word": "terminar",
+    "meaning": "beigt, pabeigt",
+    "example": "¿Has terminado los deberes? – Vai esi pabeidzis mājasdarbus?"
+   },
+   {
+    "word": "acabar",
+    "meaning": "beigties, pabeigt",
+    "example": "La película acaba a las once. – Filma beidzas vienpadsmitos."
+   }
+  ],
+  "tip": [
+   "Ar atslēgu — cerrar con llave; vienkārši aizvērt — cerrar.",
+   "Ikdienā biežāk saka terminar; concluir skan formālāk."
+  ],
+  "important": [
+   "Concluir formās ir y: concluyo, concluyó, nevis concluio.",
+   "Concluido raksta bez akcenta zīmes."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:15",
+  "level": "A2",
+  "de": "absteigen",
+  "es": "bajarse • alojarse",
+  "type": "REFL",
+  "translation": "nokāpt; apmesties viesnīcā",
+  "forms": [
+   "bajarse",
+   "me bajo",
+   "bajamos",
+   "bájate",
+   "alojarse",
+   "alojáis",
+   "se alojó",
+   "bajar"
+  ],
+  "explanation": [
+   "Galvenā doma: bajarse de nozīmē izkāpt, nokāpt (no transporta, velosipēda, zirga): Nos bajamos del autobús. Alojarse en — apmesties (viesnīcā): Nos alojamos en un hotel.",
+   "Abi ir ar se: me bajo, te bajas, se baja; me alojo, se aloja. Prievārdi: bajarse de (no kā), alojarse en (kur).",
+   "Bajar bez se nozīmē arī iet lejā vai nolaist: Bajo la escalera, baja la voz."
+  ],
+  "examples": [
+   {
+    "es": "Me bajo en la próxima parada.",
+    "lv": "Es izkāpšu nākamajā pieturā."
+   },
+   {
+    "es": "Nos bajamos del autobús en el centro.",
+    "lv": "Mēs izkāpām no autobusa centrā."
+   },
+   {
+    "es": "Bájate de la bici.",
+    "lv": "Nokāp no velosipēda."
+   },
+   {
+    "es": "¿En qué hotel os alojáis?",
+    "lv": "Kurā viesnīcā jūs apmetāties?"
+   },
+   {
+    "es": "Se alojó en casa de unos amigos.",
+    "lv": "Viņš apmetās pie draugiem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "subirse a",
+    "meaning": "iekāpt",
+    "example": "Se subió al tren. – Viņš iekāpa vilcienā."
+   },
+   {
+    "word": "quedarse",
+    "meaning": "palikt",
+    "example": "Nos quedamos tres noches. – Mēs paliekam trīs naktis."
+   },
+   {
+    "word": "bajar",
+    "meaning": "iet lejā; nolaist",
+    "example": "Baja la música, por favor. – Lūdzu, uzliec mūziku klusāk."
+   }
+  ],
+  "tip": [
+   "Iekāpt — subirse a, izkāpt — bajarse de.",
+   "Viesnīcā arī: quedarse en un hotel."
+  ],
+  "important": [
+   "Ja domā „izkāpt no autobusa”, nesaki bajarse en el autobús; pareizi: bajarse del autobús.",
+   "Pieturu, kurā izkāp, norāda ar en: me bajo en la plaza."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:16",
+  "level": "A2",
+  "de": "abstellen",
+  "es": "colocar • apagar",
+  "type": "DE",
+  "translation": "nolikt; novietot; izslēgt",
+  "forms": [
+   "colocar",
+   "coloca",
+   "coloqué",
+   "apagar",
+   "apaga",
+   "apagué",
+   "aparcar"
+  ],
+  "explanation": [
+   "Galvenā doma: novietot, nolikt (kur) — colocar vai dejar: Coloca la maleta aquí. Izslēgt ierīci — apagar: Apaga la tele.",
+   "Rakstībā: colocar → coloqué, que coloque; apagar → apagué, que apague (c → qu, g → gu pirms e).",
+   "Mašīnu novietot — aparcar: ¿Dónde has aparcado? Ūdeni vai gāzi atslēgt — cortar vai cerrar: cerrar el agua."
+  ],
+  "examples": [
+   {
+    "es": "Coloca las botellas en la nevera.",
+    "lv": "Saliec pudeles ledusskapī."
+   },
+   {
+    "es": "¿Puedes apagar la luz?",
+    "lv": "Vai vari izslēgt gaismu?"
+   },
+   {
+    "es": "Apagué el móvil durante la película.",
+    "lv": "Filmas laikā es izslēdzu mobilo."
+   },
+   {
+    "es": "Deja la bicicleta en el patio.",
+    "lv": "Atstāj velosipēdu pagalmā."
+   },
+   {
+    "es": "Han cortado el agua en todo el edificio.",
+    "lv": "Visā ēkā atslēdza ūdeni."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "encender",
+    "meaning": "ieslēgt",
+    "example": "Enciende la luz. – Ieslēdz gaismu."
+   },
+   {
+    "word": "poner",
+    "meaning": "likt; ieslēgt (radio, mūziku)",
+    "example": "Pon la radio. – Ieslēdz radio."
+   },
+   {
+    "word": "aparcar",
+    "meaning": "novietot (auto)",
+    "example": "Aparqué delante de casa. – Es noliku mašīnu pie mājas."
+   }
+  ],
+  "tip": [
+   "Ieslēgt — encender, izslēgt — apagar.",
+   "Mašīnu Spānijā aparcar (Latīņamerikā — estacionar)."
+  ],
+  "important": [
+   "Rakstība pirms e: apagué, coloqué.",
+   "Apagar nenozīmē „nolikt” — to lieto ierīcēm, gaismai, ugunij."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:20",
+  "level": "A2",
+  "de": "abwesend",
+  "es": "ausente",
+  "type": "SERESTAR",
+  "translation": "promesošs",
+  "forms": [
+   "ausente",
+   "ausentes",
+   "ausencia",
+   "estar ausente"
+  ],
+  "explanation": [
+   "Galvenā doma: ausente nozīmē promesošs, tāds, kura nav klāt. Prombūtni kā stāvokli izsaka ar estar: Hoy el jefe está ausente.",
+   "Vārdam ir viena forma abām dzimtēm: ausente, daudzskaitlī ausentes. Lietvārds — la ausencia (prombūtne).",
+   "Estar ausente var nozīmēt arī izklaidīgs, domās citur: Hoy estás muy ausente."
+  ],
+  "examples": [
+   {
+    "es": "Hoy dos alumnos están ausentes.",
+    "lv": "Šodien divu skolēnu nav."
+   },
+   {
+    "es": "Estuvo ausente toda la semana.",
+    "lv": "Viņas visu nedēļu nebija."
+   },
+   {
+    "es": "¿Por qué estás tan ausente?",
+    "lv": "Kāpēc tu esi tik izklaidīgs?"
+   },
+   {
+    "es": "Su ausencia nos preocupa.",
+    "lv": "Viņa prombūtne mūs uztrauc."
+   },
+   {
+    "es": "No puedo firmar, el director está ausente.",
+    "lv": "Es nevaru parakstīt, direktora nav."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "presente",
+    "meaning": "klātesošs",
+    "example": "Todos los alumnos están presentes. – Visi skolēni ir klāt."
+   },
+   {
+    "word": "fuera",
+    "meaning": "prom, ārā",
+    "example": "Mi padre está fuera esta semana. – Tētis šonedēļ ir izbraucis."
+   },
+   {
+    "word": "distraído",
+    "meaning": "izklaidīgs",
+    "example": "Estás muy distraído hoy. – Tu šodien esi ļoti izklaidīgs."
+   }
+  ],
+  "tip": [
+   "Sarunā biežāk: no está (Viņa nav) vai está fuera (Viņš ir izbraucis).",
+   "Pretstats — estar presente."
+  ],
+  "important": [
+   "Prombūtne — estar ausente, nevis ser ausente.",
+   "Ausente nemainās pēc dzimtes: él está ausente, ella está ausente."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:24",
+  "level": "A2",
+  "de": "Adler",
+  "es": "el águila",
+  "type": "GENDER",
+  "translation": "ērglis",
+  "forms": [
+   "águila",
+   "águilas",
+   "un águila",
+   "esta águila"
+  ],
+  "explanation": [
+   "Galvenā doma: el águila nozīmē ērglis. Tas ir sieviešu dzimtes vārds, bet vienskaitlī saka el un un, jo vārds sākas ar uzsvērtu á- (kā el agua).",
+   "Īpašības vārds paliek sieviešu dzimtē: el águila negra. Daudzskaitlī — las águilas.",
+   "Tēviņu vai mātīti izšķir ar macho un hembra: el águila macho."
+  ],
+  "examples": [
+   {
+    "es": "Un águila vuela sobre el valle.",
+    "lv": "Pāri ielejai lido ērglis."
+   },
+   {
+    "es": "El águila real vive en las montañas.",
+    "lv": "Klinšu ērglis dzīvo kalnos."
+   },
+   {
+    "es": "Vimos dos águilas en el parque natural.",
+    "lv": "Dabas parkā mēs redzējām divus ērgļus."
+   },
+   {
+    "es": "Esta águila es muy grande.",
+    "lv": "Šis ērglis ir ļoti liels."
+   },
+   {
+    "es": "El águila blanca es el símbolo de Polonia.",
+    "lv": "Baltais ērglis ir Polijas simbols."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el agua",
+    "meaning": "ūdens",
+    "example": "El agua del mar está fría. – Jūras ūdens ir auksts."
+   },
+   {
+    "word": "el ala",
+    "meaning": "spārns",
+    "example": "El pájaro tiene un ala rota. – Putnam ir lauzts spārns."
+   },
+   {
+    "word": "el halcón",
+    "meaning": "piekūns",
+    "example": "El halcón es más pequeño. – Piekūns ir mazāks."
+   }
+  ],
+  "tip": [
+   "El + uzsvērts a-: el águila, el agua, el ala, el hambre.",
+   "Ar citiem noteicējiem — sieviešu forma: esta águila, mucha agua."
+  ],
+  "important": [
+   "Nesaki el águila negro; pareizi: el águila negra.",
+   "Daudzskaitlī las águilas, nevis los águilas."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:27",
+  "level": "A2",
+  "de": "ähnlich",
+  "es": "similar",
+  "type": "PREP",
+  "translation": "līdzīgs",
+  "forms": [
+   "similar",
+   "similares",
+   "parecido",
+   "pareces"
+  ],
+  "explanation": [
+   "Galvenā doma: similar nozīmē līdzīgs. To, kam līdzīgs, pievieno ar a: Este modelo es similar al anterior.",
+   "Viena forma abām dzimtēm: similar, daudzskaitlī similares. Ikdienā bieži saka parecido a: Es parecido a su padre.",
+   "Būt līdzīgam (izskatā) — parecerse a: Te pareces a tu madre."
+  ],
+  "examples": [
+   {
+    "es": "Tu bolso es similar al mío.",
+    "lv": "Tava soma ir līdzīga manējai."
+   },
+   {
+    "es": "Tenemos gustos similares.",
+    "lv": "Mums ir līdzīgas gaumes."
+   },
+   {
+    "es": "Es un problema similar al del año pasado.",
+    "lv": "Tā ir līdzīga problēma kā pagājušajā gadā."
+   },
+   {
+    "es": "Mi hermano es muy parecido a mi padre.",
+    "lv": "Mans brālis ir ļoti līdzīgs tētim."
+   },
+   {
+    "es": "Te pareces mucho a tu abuela.",
+    "lv": "Tu esi ļoti līdzīga vecmāmiņai."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "parecido",
+    "meaning": "līdzīgs (ikdienā)",
+    "example": "Son muy parecidos. – Viņi ir ļoti līdzīgi."
+   },
+   {
+    "word": "igual",
+    "meaning": "vienāds, tāds pats",
+    "example": "Tu móvil es igual que el mío. – Tavs mobilais ir tieši tāds pats kā manējais."
+   },
+   {
+    "word": "distinto",
+    "meaning": "atšķirīgs",
+    "example": "Este libro es distinto del otro. – Šī grāmata atšķiras no tās otras."
+   }
+  ],
+  "tip": [
+   "Līdzīgs kam — similar a, parecido a.",
+   "Tieši tāds pats — igual que."
+  ],
+  "important": [
+   "Nesaki similar que vai similar con; pareizi: similar a.",
+   "A + el saplūst: similar al anterior."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:35",
+  "level": "A2",
+  "de": "ändern",
+  "es": "modificar • cambiar",
+  "type": "DE",
+  "translation": "mainīt; pārgrozīt; mainīties",
+  "forms": [
+   "cambiar",
+   "cambiado",
+   "me cambio",
+   "modificar",
+   "modificado",
+   "cambio"
+  ],
+  "explanation": [
+   "Galvenā doma: „mainīt” spāniski visbiežāk ir cambiar: He cambiado de opinión. Modificar — pārveidot, grozīt (dokumentu, plānu), skan formālāk.",
+   "Mainīties pašam — cambiar (bez se): La ciudad ha cambiado mucho. Cambiarse — pārģērbties vai pārcelties: Me cambio de ropa.",
+   "Ja nomaina vienu lietu pret citu, lieto cambiar de + lietvārds bez artikula: cambiar de casa, cambiar de trabajo."
+  ],
+  "examples": [
+   {
+    "es": "Has cambiado mucho.",
+    "lv": "Tu esi ļoti mainījies."
+   },
+   {
+    "es": "Quiero cambiar de trabajo.",
+    "lv": "Es gribu mainīt darbu."
+   },
+   {
+    "es": "Hemos modificado el horario.",
+    "lv": "Mēs esam grozījuši grafiku."
+   },
+   {
+    "es": "Espera, me cambio de ropa.",
+    "lv": "Pagaidi, es pārģērbšos."
+   },
+   {
+    "es": "¿Puedo cambiar la fecha del vuelo?",
+    "lv": "Vai varu mainīt lidojuma datumu?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "transformar",
+    "meaning": "pārveidot",
+    "example": "Transformaron la fábrica en un museo. – Fabriku pārveidoja par muzeju."
+   },
+   {
+    "word": "corregir",
+    "meaning": "labot",
+    "example": "Corrige los errores. – Izlabo kļūdas."
+   },
+   {
+    "word": "el cambio",
+    "meaning": "maiņa; atlikums",
+    "example": "Aquí tiene el cambio. – Lūdzu, jūsu atlikums."
+   }
+  ],
+  "tip": [
+   "Ikdienā gandrīz vienmēr pietiek ar cambiar.",
+   "Pārdomāt — cambiar de idea, cambiar de opinión."
+  ],
+  "important": [
+   "Vienu lietu pret citu: cambiar de casa (pārcelties), nevis cambiar la casa (tas nozīmētu mājā kaut ko pārveidot).",
+   "Mainīties pašam — bez se: El tiempo cambia, nevis El tiempo se cambia."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:41",
+  "level": "A2",
+  "de": "angewandt",
+  "es": "aplicado • práctico",
+  "type": "DE",
+  "translation": "lietišķs; praktisks",
+  "forms": [
+   "aplicado",
+   "aplicada",
+   "aplicadas",
+   "práctico",
+   "práctica",
+   "prácticas"
+  ],
+  "explanation": [
+   "Galvenā doma: aplicado nozīmē lietišķs, pielietots: las ciencias aplicadas (lietišķās zinātnes). Práctico — praktisks, ērti lietojams: un consejo práctico.",
+   "Aplicado par cilvēku nozīmē arī čakls, centīgs (par skolēnu): Es un alumno muy aplicado.",
+   "Formas: aplicado, aplicada, aplicados, aplicadas; práctico, práctica, prácticos, prácticas."
+  ],
+  "examples": [
+   {
+    "es": "Estudia matemáticas aplicadas.",
+    "lv": "Viņš studē lietišķo matemātiku."
+   },
+   {
+    "es": "Es un curso muy práctico.",
+    "lv": "Tas ir ļoti praktisks kurss."
+   },
+   {
+    "es": "Mi hija es muy aplicada en el colegio.",
+    "lv": "Mana meita skolā ir ļoti centīga."
+   },
+   {
+    "es": "Necesito una solución práctica.",
+    "lv": "Man vajag praktisku risinājumu."
+   },
+   {
+    "es": "La investigación aplicada busca soluciones concretas.",
+    "lv": "Lietišķie pētījumi meklē konkrētus risinājumus."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "teórico",
+    "meaning": "teorētisks",
+    "example": "Mañana tengo el examen teórico. – Rīt man ir teorijas eksāmens."
+   },
+   {
+    "word": "útil",
+    "meaning": "noderīgs",
+    "example": "Es una aplicación muy útil. – Tā ir ļoti noderīga lietotne."
+   },
+   {
+    "word": "las prácticas",
+    "meaning": "prakse (mācību)",
+    "example": "Hago las prácticas en un hospital. – Es esmu praksē slimnīcā."
+   }
+  ],
+  "tip": [
+   "Zinātnē — aplicado; ikdienā par lietām — práctico.",
+   "Par skolēnu aplicado nozīmē čakls."
+  ],
+  "important": [
+   "Práctico raksta ar zīmi uz á.",
+   "Hacer prácticas nozīmē būt praksē, nevis „darīt praktiskas lietas”."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:42",
+  "level": "A2",
+  "de": "angreifen",
+  "es": "atacar",
+  "type": "DE",
+  "translation": "uzbrukt",
+  "forms": [
+   "atacar",
+   "atacó",
+   "ataca",
+   "atacaron",
+   "ataqué",
+   "ataque"
+  ],
+  "explanation": [
+   "Galvenā doma: atacar nozīmē uzbrukt: El perro atacó al cartero. Ja uzbrūk cilvēkam, priekšā liek a.",
+   "Regulārs, tikai rakstībā c → qu pirms e: ataqué, que ataque. Lietvārds — el ataque (uzbrukums; arī lēkme: un ataque de tos).",
+   "Sportā atacar — uzbrukt (spēlēt uzbrukumā); pretstats — defender."
+  ],
+  "examples": [
+   {
+    "es": "El perro atacó a un niño.",
+    "lv": "Suns uzbruka bērnam."
+   },
+   {
+    "es": "Lo atacaron en la calle por la noche.",
+    "lv": "Viņam naktī uz ielas uzbruka."
+   },
+   {
+    "es": "El equipo ataca por la derecha.",
+    "lv": "Komanda uzbrūk pa labo malu."
+   },
+   {
+    "es": "Tuvo un ataque de tos.",
+    "lv": "Viņam bija klepus lēkme."
+   },
+   {
+    "es": "Los periódicos atacaron al ministro.",
+    "lv": "Laikraksti asi kritizēja ministru."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "defender",
+    "meaning": "aizstāvēt, aizsargāt",
+    "example": "Defiende a su hermano. – Viņš aizstāv savu brāli."
+   },
+   {
+    "word": "agredir",
+    "meaning": "uzbrukt (fiziski)",
+    "example": "Agredió a un policía. – Viņš uzbruka policistam."
+   },
+   {
+    "word": "criticar",
+    "meaning": "kritizēt",
+    "example": "Siempre critica a todos. – Viņš vienmēr visus kritizē."
+   }
+  ],
+  "tip": [
+   "Uzbrukt kādam — atacar a alguien.",
+   "Slimības lēkme — un ataque: un ataque de asma."
+  ],
+  "important": [
+   "Rakstība: ataqué, nevis atacé.",
+   "Ar cilvēku — personālais a: atacar a un turista."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:44",
+  "level": "A2",
+  "de": "Anhänger",
+  "es": "el remolque • el partidario",
+  "type": "DE",
+  "translation": "piekabe; piekritējs; kulons",
+  "forms": [
+   "remolque",
+   "partidario",
+   "partidarios",
+   "colgante",
+   "aficionados"
+  ],
+  "explanation": [
+   "Galvenā doma: latviešu „piekabe”, „piekritējs” un „kulons” spāniski ir dažādi vārdi: el remolque — piekabe (auto), el partidario — piekritējs, atbalstītājs, el colgante — kulons.",
+   "Partidario ir arī īpašības vārds: ser partidario de algo (atbalstīt ko): Soy partidario del cambio. Sieviešu dzimtē — la partidaria.",
+   "Sporta komandas līdzjutējs — el aficionado vai el hincha."
+  ],
+  "examples": [
+   {
+    "es": "El coche lleva un remolque.",
+    "lv": "Mašīnai ir piekabe."
+   },
+   {
+    "es": "Es partidario de bajar los impuestos.",
+    "lv": "Viņš atbalsta nodokļu samazināšanu."
+   },
+   {
+    "es": "Los partidarios del alcalde celebraron la victoria.",
+    "lv": "Mēra atbalstītāji svinēja uzvaru."
+   },
+   {
+    "es": "Me regaló un colgante de plata.",
+    "lv": "Viņš man uzdāvināja sudraba kulonu."
+   },
+   {
+    "es": "Los aficionados cantan en el estadio.",
+    "lv": "Līdzjutēji dzied stadionā."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el seguidor",
+    "meaning": "sekotājs, piekritējs",
+    "example": "Tiene muchos seguidores en las redes. – Viņam ir daudz sekotāju sociālajos tīklos."
+   },
+   {
+    "word": "el hincha",
+    "meaning": "līdzjutējs",
+    "example": "Mi padre es hincha del Madrid. – Mans tētis ir „Madrid” līdzjutējs."
+   },
+   {
+    "word": "la caravana",
+    "meaning": "dzīvojamā piekabe",
+    "example": "Viajamos en caravana. – Mēs ceļojam ar dzīvojamo piekabi."
+   }
+  ],
+  "tip": [
+   "Atbalstīt ideju — ser partidario de.",
+   "Dzīvojamā piekabe — la caravana."
+  ],
+  "important": [
+   "Partidario nenozīmē partijas biedrs; partijas biedrs — miembro del partido.",
+   "Remolque ir vīriešu dzimtē: el remolque."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:45",
+  "level": "A2",
+  "de": "anheizen",
+  "es": "encender el fuego",
+  "type": "DE",
+  "translation": "iekurt",
+  "forms": [
+   "encender",
+   "enciendo",
+   "enciende",
+   "encendemos",
+   "encienda",
+   "calefacción",
+   "chimenea"
+  ],
+  "explanation": [
+   "Galvenā doma: iekurt uguni, krāsni vai kamīnu spāniski ir encender el fuego, encender la chimenea. Apkuri ieslēgt — encender la calefacción vai poner la calefacción.",
+   "Encender locās ar e → ie: enciendo, enciendes, enciende, encendemos, encendéis, encienden; subjuntivo que encienda.",
+   "Pārnestā nozīmē (iekarsēt publiku) saka animar."
+  ],
+  "examples": [
+   {
+    "es": "Vamos a encender el fuego para la barbacoa.",
+    "lv": "Iekursim uguni grilam."
+   },
+   {
+    "es": "En invierno encendemos la chimenea.",
+    "lv": "Ziemā mēs iekuram kamīnu."
+   },
+   {
+    "es": "¿Enciendo la calefacción?",
+    "lv": "Vai ieslēgt apkuri?"
+   },
+   {
+    "es": "Mi abuelo enciende la estufa cada mañana.",
+    "lv": "Vectēvs katru rītu iekur krāsni."
+   },
+   {
+    "es": "El cantante animó al público.",
+    "lv": "Dziedātājs iekarsēja publiku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "apagar",
+    "meaning": "nodzēst",
+    "example": "Apaga el fuego antes de irte. – Pirms aizej, nodzēs uguni."
+   },
+   {
+    "word": "quemar",
+    "meaning": "dedzināt",
+    "example": "Quemamos las hojas secas. – Mēs dedzinām sausās lapas."
+   },
+   {
+    "word": "calentar",
+    "meaning": "sildīt",
+    "example": "Calienta la sopa, por favor. – Lūdzu, uzsildi zupu."
+   }
+  ],
+  "tip": [
+   "Iekurt uguni un ieslēgt gaismu — abiem encender.",
+   "Pretstats — apagar."
+  ],
+  "important": [
+   "Tagadnē ie: enciendo, nevis encendo.",
+   "Mēs un jūs formā nav ie: encendemos, encendéis."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:46",
+  "level": "A2",
+  "de": "Anker",
+  "es": "el ancla",
+  "type": "GENDER",
+  "translation": "enkurs",
+  "forms": [
+   "ancla",
+   "anclas",
+   "un ancla",
+   "el ancla"
+  ],
+  "explanation": [
+   "Galvenā doma: el ancla nozīmē enkurs. Tas ir sieviešu dzimtes vārds, bet vienskaitlī saka el un un, jo vārds sākas ar uzsvērtu a-.",
+   "Īpašības vārds — sieviešu dzimtē: el ancla oxidada. Daudzskaitlī — las anclas.",
+   "Izmest enkuru — echar el ancla; pacelt enkuru — levar anclas."
+  ],
+  "examples": [
+   {
+    "es": "El barco echó el ancla cerca de la costa.",
+    "lv": "Kuģis izmeta enkuru netālu no krasta."
+   },
+   {
+    "es": "El ancla es muy pesada.",
+    "lv": "Enkurs ir ļoti smags."
+   },
+   {
+    "es": "Levaron anclas al amanecer.",
+    "lv": "Rītausmā viņi pacēla enkurus."
+   },
+   {
+    "es": "Tiene un ancla tatuada en el brazo.",
+    "lv": "Viņam uz rokas ir uztetovēts enkurs."
+   },
+   {
+    "es": "Las anclas del puerto están oxidadas.",
+    "lv": "Ostas enkuri ir sarūsējuši."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el arma",
+    "meaning": "ierocis",
+    "example": "El arma estaba cargada. – Ierocis bija pielādēts."
+   },
+   {
+    "word": "el aula",
+    "meaning": "klase (telpa)",
+    "example": "El aula es pequeña. – Klase ir maza."
+   },
+   {
+    "word": "el barco",
+    "meaning": "kuģis",
+    "example": "El barco sale del puerto. – Kuģis iziet no ostas."
+   }
+  ],
+  "tip": [
+   "El + uzsvērts a-: el ancla, el arma, el aula.",
+   "Daudzskaitlī atkal la: las anclas."
+  ],
+  "important": [
+   "Nesaki el ancla pesado; pareizi: el ancla pesada.",
+   "Ar citiem noteicējiem — sieviešu forma: esta ancla, nevis este ancla."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:48",
+  "level": "A2",
+  "de": "anklagen",
+  "es": "acusar",
+  "type": "PREP",
+  "translation": "apsūdzēt",
+  "forms": [
+   "acusar",
+   "acusaron",
+   "acusa",
+   "acusan",
+   "acuses",
+   "acusado",
+   "acusación"
+  ],
+  "explanation": [
+   "Galvenā doma: acusar nozīmē apsūdzēt, vainot. Personu pievieno ar a, vainu — ar de: Acusaron al director de fraude.",
+   "Regulārs darbības vārds: acuso, acusas, acusa. Apsūdzēt par izdarīto — acusar de + infinitīvs: Me acusa de mentir.",
+   "Lietvārdi: la acusación (apsūdzība), el acusado (apsūdzētais)."
+  ],
+  "examples": [
+   {
+    "es": "Lo acusaron de robo.",
+    "lv": "Viņu apsūdzēja zādzībā."
+   },
+   {
+    "es": "Me acusa de mentir.",
+    "lv": "Viņš mani vaino melošanā."
+   },
+   {
+    "es": "¿De qué lo acusan?",
+    "lv": "Kādā lietā viņu apsūdz?"
+   },
+   {
+    "es": "El acusado no dijo nada.",
+    "lv": "Apsūdzētais neko neteica."
+   },
+   {
+    "es": "No acuses a tu hermano sin pruebas.",
+    "lv": "Nevaino brāli bez pierādījumiem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "culpar",
+    "meaning": "vainot",
+    "example": "Siempre me culpa a mí. – Viņš vienmēr vaino mani."
+   },
+   {
+    "word": "denunciar",
+    "meaning": "ziņot policijai, iesniegt sūdzību",
+    "example": "Denunció el robo a la policía. – Viņš ziņoja policijai par zādzību."
+   },
+   {
+    "word": "condenar",
+    "meaning": "notiesāt",
+    "example": "Lo condenaron a dos años. – Viņam piesprieda divus gadus."
+   }
+  ],
+  "tip": [
+   "Acusar a alguien de algo — apsūdzēt kādu par ko.",
+   "Jautājumā prievārds ir priekšā: ¿De qué?"
+  ],
+  "important": [
+   "Nesaki acusar por; pareizi: acusar de.",
+   "Personu pievieno ar a: acusar al vecino."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:49",
+  "level": "A2",
+  "de": "ankleiden",
+  "es": "vestir",
+  "type": "IRREG",
+  "translation": "apģērbt",
+  "forms": [
+   "vestir",
+   "vestirse",
+   "visto",
+   "viste",
+   "vistió",
+   "vistiendo",
+   "vista",
+   "me visto"
+  ],
+  "explanation": [
+   "Galvenā doma: vestir nozīmē apģērbt (kādu): La madre viste al niño. Apģērbties pašam — vestirse: Me visto rápido.",
+   "Locās ar e → i: visto, vistes, viste, vestimos, vestís, visten; indefinido vistió, vistieron; subjuntivo que vista; gerundio vistiendo.",
+   "Vestir(se) de — būt ģērbtam kādā krāsā vai tērpā: Siempre viste de negro."
+  ],
+  "examples": [
+   {
+    "es": "Me visto y salimos.",
+    "lv": "Es apģērbšos, un ejam."
+   },
+   {
+    "es": "¿Puedes vestir a la niña?",
+    "lv": "Vai vari apģērbt meitenīti?"
+   },
+   {
+    "es": "Siempre viste de negro.",
+    "lv": "Viņa vienmēr ģērbjas melnā."
+   },
+   {
+    "es": "Se vistió muy elegante para la boda.",
+    "lv": "Kāzām viņš saģērbās ļoti eleganti."
+   },
+   {
+    "es": "Está vistiendo a los niños.",
+    "lv": "Viņa pašlaik ģērbj bērnus."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ponerse",
+    "meaning": "uzvilkt",
+    "example": "Ponte el abrigo. – Uzvelc mēteli."
+   },
+   {
+    "word": "quitarse",
+    "meaning": "novilkt",
+    "example": "Quítate los zapatos. – Novelc kurpes."
+   },
+   {
+    "word": "llevar",
+    "meaning": "valkāt, būt ģērbtam",
+    "example": "Lleva una camisa azul. – Viņam mugurā ir zils krekls."
+   }
+  ],
+  "tip": [
+   "Konkrētu apģērbu uzvilkt — ponerse; apģērbties vispār — vestirse.",
+   "Viste de blanco — ir ģērbies baltā."
+  ],
+  "important": [
+   "Forma visto (es ģērbju) sakrīt ar ver participio (he visto) — nozīmi saproti pēc konteksta.",
+   "Indefinido: vistió, nevis vestió."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:55",
+  "level": "A2",
+  "de": "anlegen",
+  "es": "aplicar",
+  "type": "DE",
+  "translation": "pielikt; uzklāt; piemērot",
+  "forms": [
+   "aplicar",
+   "aplica",
+   "apliqué",
+   "aplicamos",
+   "aplicarme",
+   "aplique"
+  ],
+  "explanation": [
+   "Galvenā doma: aplicar nozīmē uzklāt, uzlikt (krēmu, pārsēju) un piemērot (noteikumu, metodi): Aplica la crema dos veces al día.",
+   "Rakstībā c → qu pirms e: apliqué, que aplique. Aplicarse — būt centīgam: Tienes que aplicarte más.",
+   "Pieteikties darbam spāniski nav aplicar — Spānijā saka solicitar un puesto."
+  ],
+  "examples": [
+   {
+    "es": "Aplica la crema sobre la piel limpia.",
+    "lv": "Uzklāj krēmu uz tīras ādas."
+   },
+   {
+    "es": "Me apliqué una pomada en la rodilla.",
+    "lv": "Es uzziedu ziedi uz ceļa."
+   },
+   {
+    "es": "Aquí aplicamos otras reglas.",
+    "lv": "Šeit mēs piemērojam citus noteikumus."
+   },
+   {
+    "es": "El profesor dice que tengo que aplicarme más.",
+    "lv": "Skolotājs saka, ka man jāmācās centīgāk."
+   },
+   {
+    "es": "Es importante aplicar la ley a todos.",
+    "lv": "Ir svarīgi piemērot likumu visiem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poner",
+    "meaning": "likt",
+    "example": "Pon una tirita en el dedo. – Uzliec plāksteri uz pirksta."
+   },
+   {
+    "word": "usar",
+    "meaning": "lietot",
+    "example": "Uso esta crema cada día. – Es katru dienu lietoju šo krēmu."
+   },
+   {
+    "word": "solicitar",
+    "meaning": "pieteikties (darbam), lūgt",
+    "example": "Solicité un puesto de camarero. – Es pieteicos oficianta vietai."
+   }
+  ],
+  "tip": [
+   "Krēmu, krāsu, pārsēju — aplicar; ikdienā arī poner(se).",
+   "Aplicado par skolēnu nozīmē centīgs."
+  ],
+  "important": [
+   "Rakstība: apliqué, nevis aplicé.",
+   "Darbam pieteikties — solicitar, nevis aplicar (tas ir anglicisms)."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:57",
+  "level": "A2",
+  "de": "anmelden",
+  "es": "inscribir • registrar",
+  "type": "IRREG",
+  "translation": "pieteikt; reģistrēt",
+  "forms": [
+   "inscribir",
+   "inscrito",
+   "inscritas",
+   "inscribirse",
+   "registrar",
+   "registrarte",
+   "registraron"
+  ],
+  "explanation": [
+   "Galvenā doma: inscribir nozīmē pieteikt, pierakstīt (kursam, skolai, sacensībām): He inscrito a mi hijo en natación. Registrar — reģistrēt oficiāli (dzimšanu, uzņēmumu, lietotāju).",
+   "Pieteikties pašam — inscribirse en: Me he inscrito en un curso. Inscribir neregulārs ir tikai participio: inscrito (nevis inscribido).",
+   "Spānijā dzīvesvietas reģistrācija — empadronarse."
+  ],
+  "examples": [
+   {
+    "es": "Me he inscrito en un curso de español.",
+    "lv": "Es esmu pieteicies spāņu valodas kursam."
+   },
+   {
+    "es": "¿Ya has inscrito a los niños en el colegio?",
+    "lv": "Vai jau pieteici bērnus skolā?"
+   },
+   {
+    "es": "Tienes que registrarte en la página web.",
+    "lv": "Tev jāreģistrējas mājaslapā."
+   },
+   {
+    "es": "Registraron la empresa en enero.",
+    "lv": "Uzņēmumu reģistrēja janvārī."
+   },
+   {
+    "es": "Hay cien personas inscritas en la carrera.",
+    "lv": "Skrējienam pieteikušies simts cilvēku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "apuntarse",
+    "meaning": "pierakstīties (sarunvalodā)",
+    "example": "Me apunto al gimnasio. – Es pierakstos sporta zālē."
+   },
+   {
+    "word": "matricularse",
+    "meaning": "iestāties (mācību iestādē)",
+    "example": "Se matriculó en la universidad. – Viņš iestājās universitātē."
+   },
+   {
+    "word": "empadronarse",
+    "meaning": "deklarēt dzīvesvietu",
+    "example": "Me empadroné en Valencia. – Es deklarēju dzīvesvietu Valensijā."
+   }
+  ],
+  "tip": [
+   "Sarunā Spānijā visbiežāk: apuntarse a algo.",
+   "Kur piesakies — en: inscribirse en un curso."
+  ],
+  "important": [
+   "Participio ir inscrito, nevis inscribido.",
+   "Saskaņo dzimti: personas inscritas, alumnos inscritos."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:62",
+  "level": "A2",
+  "de": "anpassen",
+  "es": "adaptar",
+  "type": "PREP",
+  "translation": "pielāgot",
+  "forms": [
+   "adaptar",
+   "adaptarse",
+   "adaptado",
+   "adaptamos",
+   "adaptan",
+   "adaptación"
+  ],
+  "explanation": [
+   "Galvenā doma: adaptar nozīmē pielāgot. To, kam pielāgo, pievieno ar a: Adaptamos el curso a las necesidades del grupo.",
+   "Pielāgoties pašam — adaptarse a: Los niños se adaptan rápido al nuevo colegio. Darbības vārds ir regulārs.",
+   "Lietvārds — la adaptación (pielāgošanās; arī ekranizācija: la adaptación de una novela)."
+  ],
+  "examples": [
+   {
+    "es": "Me he adaptado bien a la vida en España.",
+    "lv": "Es labi esmu pielāgojies dzīvei Spānijā."
+   },
+   {
+    "es": "Hay que adaptar el texto a los niños.",
+    "lv": "Teksts jāpielāgo bērniem."
+   },
+   {
+    "es": "Es difícil adaptarse a un nuevo trabajo.",
+    "lv": "Ir grūti pielāgoties jaunam darbam."
+   },
+   {
+    "es": "Han adaptado la novela al cine.",
+    "lv": "Romāns ir ekranizēts."
+   },
+   {
+    "es": "Nos adaptamos al horario español.",
+    "lv": "Mēs pielāgojāmies spāņu dienas režīmam."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ajustar",
+    "meaning": "pieregulēt",
+    "example": "Ajusta el asiento. – Pieregulē sēdekli."
+   },
+   {
+    "word": "acostumbrarse a",
+    "meaning": "pierast",
+    "example": "Me acostumbré al calor. – Es pieradu pie karstuma."
+   },
+   {
+    "word": "cambiar",
+    "meaning": "mainīt",
+    "example": "Cambiamos el plan. – Mēs mainām plānu."
+   }
+  ],
+  "tip": [
+   "Pielāgot kam — adaptar a; pielāgoties — adaptarse a.",
+   "Pierast — acostumbrarse a."
+  ],
+  "important": [
+   "Nesaki adaptarse con vai adaptarse en; pareizi: adaptarse a.",
+   "A + el saplūst: adaptarse al clima."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:63",
+  "level": "A2",
+  "de": "anstecken",
+  "es": "prender • contagiar",
+  "type": "DE",
+  "translation": "piespraust; aizdedzināt; inficēt",
+  "forms": [
+   "prender",
+   "prendió",
+   "contagiar",
+   "contagiado",
+   "contagia",
+   "contagioso",
+   "contagiarse"
+  ],
+  "explanation": [
+   "Galvenā doma: prender nozīmē piespraust (ar adatu) un aizdedzināt: prender fuego a algo. Ar slimību aplipināt — contagiar: Me has contagiado el resfriado.",
+   "Abi ir regulāri. Aplipt pašam — contagiarse: Se contagió en el hospital. Lietvārds — el contagio; lipīgs — contagioso.",
+   "Spānijā ierīci ieslēdz ar encender; prender šajā nozīmē lieto Latīņamerikā."
+  ],
+  "examples": [
+   {
+    "es": "Prendió una flor en su vestido.",
+    "lv": "Viņa piesprauda ziedu pie kleitas."
+   },
+   {
+    "es": "Alguien prendió fuego al contenedor.",
+    "lv": "Kāds aizdedzināja atkritumu konteineru."
+   },
+   {
+    "es": "Mi hijo me ha contagiado la gripe.",
+    "lv": "Dēls mani aplipināja ar gripu."
+   },
+   {
+    "es": "La risa se contagia.",
+    "lv": "Smiekli ir lipīgi."
+   },
+   {
+    "es": "Ten cuidado, es muy contagioso.",
+    "lv": "Uzmanies, tas ir ļoti lipīgs."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "encender",
+    "meaning": "ieslēgt; aizdegt",
+    "example": "Enciende una vela. – Aizdedz sveci."
+   },
+   {
+    "word": "infectar",
+    "meaning": "inficēt (brūci, datoru)",
+    "example": "El virus infectó el ordenador. – Vīruss inficēja datoru."
+   },
+   {
+    "word": "sujetar",
+    "meaning": "piestiprināt, turēt",
+    "example": "Sujeta bien la cuerda. – Turi virvi cieši."
+   }
+  ],
+  "tip": [
+   "Slimību, smieklus, entuziasmu — contagiar.",
+   "Aizdedzināt — prender fuego a algo."
+  ],
+  "important": [
+   "Spānijā gaismu un televizoru ieslēdz ar encender, nevis prender.",
+   "Aplipt — contagiarse, ar se."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:65",
+  "level": "A2",
+  "de": "anstellen",
+  "es": "encender • contratar",
+  "type": "IRREG",
+  "translation": "ieslēgt; pieņemt darbā",
+  "forms": [
+   "encender",
+   "enciende",
+   "enciendo",
+   "encienda",
+   "contratar",
+   "contrataron",
+   "contratado"
+  ],
+  "explanation": [
+   "Galvenā doma: encender nozīmē ieslēgt (ierīci, gaismu): Enciende el ordenador. Contratar — pieņemt darbā, nolīgt: Han contratado a dos camareros.",
+   "Encender locās ar e → ie: enciendo, enciendes, enciende, encendemos, encendéis, encienden; subjuntivo que encienda. Contratar ir regulārs.",
+   "Contratar lieto arī pakalpojumiem: contratar un seguro (noslēgt apdrošināšanu), contratar internet."
+  ],
+  "examples": [
+   {
+    "es": "Enciende la tele, empieza el partido.",
+    "lv": "Ieslēdz televizoru, sākas spēle."
+   },
+   {
+    "es": "No enciendo el aire acondicionado por la noche.",
+    "lv": "Naktī es neieslēdzu kondicionieri."
+   },
+   {
+    "es": "La empresa va a contratar a diez personas.",
+    "lv": "Uzņēmums pieņems darbā desmit cilvēkus."
+   },
+   {
+    "es": "Me contrataron como profesor.",
+    "lv": "Mani pieņēma darbā par skolotāju."
+   },
+   {
+    "es": "Hemos contratado un seguro de viaje.",
+    "lv": "Mēs noslēdzām ceļojuma apdrošināšanu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "apagar",
+    "meaning": "izslēgt",
+    "example": "Apaga el móvil. – Izslēdz mobilo."
+   },
+   {
+    "word": "poner",
+    "meaning": "ieslēgt (radio, mūziku)",
+    "example": "Pon música. – Uzliec mūziku."
+   },
+   {
+    "word": "despedir",
+    "meaning": "atlaist no darba",
+    "example": "Lo despidieron ayer. – Viņu vakar atlaida no darba."
+   }
+  ],
+  "tip": [
+   "Ieslēgt — encender, izslēgt — apagar.",
+   "Pieņemt darbā — contratar; atlaist — despedir."
+  ],
+  "important": [
+   "Tagadnē ie: enciendo, enciende; nevis encendo.",
+   "Pieņemot darbā cilvēku, lieto personālo a: contratar a un electricista."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:67",
+  "level": "A2",
+  "de": "anstrengend",
+  "es": "agotador • estresante",
+  "type": "DE",
+  "translation": "nogurdinošs; saspringts",
+  "forms": [
+   "agotador",
+   "agotadora",
+   "agotado",
+   "agotada",
+   "estresante",
+   "estresantes",
+   "estresado"
+  ],
+  "explanation": [
+   "Galvenā doma: agotador nozīmē nogurdinošs, tāds, kas atņem visus spēkus: un viaje agotador. Estresante — saspringts, stresu radošs: un trabajo estresante.",
+   "Formas: agotador, agotadora, agotadores; estresante abām dzimtēm, daudzskaitlī estresantes.",
+   "Par paša stāvokli saka estar agotado (pārguris) vai estar estresado (saspringts)."
+  ],
+  "examples": [
+   {
+    "es": "Ha sido un día agotador.",
+    "lv": "Šī bija nogurdinoša diena."
+   },
+   {
+    "es": "Cuidar a tres niños es agotador.",
+    "lv": "Rūpēties par trim bērniem ir nogurdinoši."
+   },
+   {
+    "es": "Tengo un trabajo muy estresante.",
+    "lv": "Man ir ļoti saspringts darbs."
+   },
+   {
+    "es": "La semana de exámenes fue estresante.",
+    "lv": "Eksāmenu nedēļa bija saspringta."
+   },
+   {
+    "es": "Después del viaje estoy agotada.",
+    "lv": "Pēc ceļojuma esmu pārgurusi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cansado",
+    "meaning": "noguris",
+    "example": "Estoy muy cansado. – Esmu ļoti noguris."
+   },
+   {
+    "word": "duro",
+    "meaning": "smags, grūts",
+    "example": "Es un trabajo duro. – Tas ir smags darbs."
+   },
+   {
+    "word": "difícil",
+    "meaning": "grūts, sarežģīts",
+    "example": "El examen fue difícil. – Eksāmens bija grūts."
+   }
+  ],
+  "tip": [
+   "Kas nogurdina — es agotador; kā jūties — estoy agotado.",
+   "Agotado ir stiprāks nekā cansado."
+  ],
+  "important": [
+   "Nesaki estoy agotador; pareizi: estoy agotado.",
+   "Estresante nemainās pēc dzimtes: un día estresante, una semana estresante."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:88",
+  "level": "A2",
+  "de": "Art",
+  "es": "la modalidad",
+  "type": "DE",
+  "translation": "veids",
+  "forms": [
+   "modalidad",
+   "modalidades",
+   "tipo",
+   "manera",
+   "clase"
+  ],
+  "explanation": [
+   "Galvenā doma: la modalidad nozīmē veids, forma, variants — parasti oficiālā valodā: modalidad de pago (maksājuma veids), modalidad a distancia.",
+   "Ikdienā „veids” biežāk ir el tipo vai la clase (¿Qué tipo de música te gusta?), bet „veids, kā kaut ko dara” — la manera vai el modo: a mi manera.",
+   "Daudzskaitlī — las modalidades. Vārdi ar -dad ir sieviešu dzimtē."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué modalidad de pago prefiere?",
+    "lv": "Kādu maksājuma veidu jūs vēlaties?"
+   },
+   {
+    "es": "El curso tiene dos modalidades: presencial y a distancia.",
+    "lv": "Kursam ir divas formas: klātienē un neklātienē."
+   },
+   {
+    "es": "¿Qué tipo de música te gusta?",
+    "lv": "Kāda mūzika tev patīk?"
+   },
+   {
+    "es": "Lo hago a mi manera.",
+    "lv": "Es to daru pa savam."
+   },
+   {
+    "es": "Hay muchas clases de queso.",
+    "lv": "Ir daudz siera veidu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el tipo",
+    "meaning": "veids, tips",
+    "example": "Es un tipo de pan. – Tas ir maizes veids."
+   },
+   {
+    "word": "la manera",
+    "meaning": "veids (kā)",
+    "example": "No me gusta su manera de hablar. – Man nepatīk viņa runas veids."
+   },
+   {
+    "word": "la especie",
+    "meaning": "suga",
+    "example": "Es una especie protegida. – Tā ir aizsargājama suga."
+   }
+  ],
+  "tip": [
+   "Kāda veida? — ¿Qué tipo de…? Kādā veidā? — ¿De qué manera?",
+   "Modalidad dzirdēsi bankā, sportā un mācību iestādēs."
+  ],
+  "important": [
+   "Modalidad ir sieviešu dzimtē: la modalidad.",
+   "Ikdienā par lietu veidiem saki tipo vai clase, nevis modalidad."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:90",
+  "level": "A2",
+  "de": "Artikel",
+  "es": "el artículo",
+  "type": "DE",
+  "translation": "raksts; artikuls; prece",
+  "forms": [
+   "artículo",
+   "artículos"
+  ],
+  "explanation": [
+   "Galvenā doma: el artículo nozīmē raksts (avīzē, žurnālā), artikuls (gramatikā) un prece (veikalā): un artículo de prensa, el artículo definido, artículos de limpieza.",
+   "Raksta ar zīmi uz í. Daudzskaitlī — los artículos. Likumā artículo ir pants: el artículo 5.",
+   "Spāņu artikuli: noteiktie el, la, los, las un nenoteiktie un, una, unos, unas."
+  ],
+  "examples": [
+   {
+    "es": "He leído un artículo muy interesante.",
+    "lv": "Es izlasīju ļoti interesantu rakstu."
+   },
+   {
+    "es": "Escribe artículos para un periódico.",
+    "lv": "Viņš raksta rakstus laikrakstam."
+   },
+   {
+    "es": "En español el artículo va delante del sustantivo.",
+    "lv": "Spāņu valodā artikuls ir pirms lietvārda."
+   },
+   {
+    "es": "Esta tienda vende artículos deportivos.",
+    "lv": "Šis veikals pārdod sporta preces."
+   },
+   {
+    "es": "Lee el artículo tres de la ley.",
+    "lv": "Izlasi likuma trešo pantu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la noticia",
+    "meaning": "ziņa",
+    "example": "Es una buena noticia. – Tā ir laba ziņa."
+   },
+   {
+    "word": "el producto",
+    "meaning": "produkts, prece",
+    "example": "Es un producto nuevo. – Tas ir jauns produkts."
+   },
+   {
+    "word": "el informe",
+    "meaning": "ziņojums, atskaite",
+    "example": "El informe está listo. – Atskaite ir gatava."
+   }
+  ],
+  "tip": [
+   "Lietvārdu mācies kopā ar artikulu: el libro, la mesa.",
+   "Avīzes raksts — un artículo; ziņa — una noticia."
+  ],
+  "important": [
+   "Artículo raksta ar zīmi uz í.",
+   "Artículo ir vīriešu dzimtē: el artículo."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:93",
+  "level": "A2",
+  "de": "Aschenputtel",
+  "es": "la Cenicienta",
+  "type": "DE",
+  "translation": "Pelnrušķīte",
+  "forms": [
+   "Cenicienta",
+   "cenicienta",
+   "ceniza"
+  ],
+  "explanation": [
+   "Galvenā doma: la Cenicienta ir Pelnrušķīte. Vārds cēlies no ceniza (pelni) — tāpat kā latviski.",
+   "Pasaku varoņus spāniski sauc dažādi: la Cenicienta parasti ar artikulu, bet Blancanieves (Sniegbaltīte) un Caperucita Roja (Sarkangalvīte) — bez tā.",
+   "Pārnestā nozīmē cenicienta ir kāds, kuru neievēro vai kurš ir vājākais: Es la cenicienta del equipo."
+  ],
+  "examples": [
+   {
+    "es": "Mi hija quiere ver la película de la Cenicienta.",
+    "lv": "Mana meita grib skatīties filmu par Pelnrušķīti."
+   },
+   {
+    "es": "La Cenicienta perdió un zapato en el baile.",
+    "lv": "Pelnrušķīte ballē pazaudēja kurpīti."
+   },
+   {
+    "es": "A las doce termina la magia.",
+    "lv": "Divpadsmitos burvība beidzas."
+   },
+   {
+    "es": "Este equipo es la cenicienta de la liga.",
+    "lv": "Šī komanda ir līgas pastarīte."
+   },
+   {
+    "es": "Su abuela le contaba cuentos cada noche.",
+    "lv": "Vecmāmiņa viņai katru vakaru stāstīja pasakas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cuento",
+    "meaning": "pasaka",
+    "example": "Léeme un cuento. – Palasi man pasaku."
+   },
+   {
+    "word": "la ceniza",
+    "meaning": "pelni",
+    "example": "Hay ceniza en la chimenea. – Kamīnā ir pelni."
+   },
+   {
+    "word": "el príncipe",
+    "meaning": "princis",
+    "example": "El príncipe busca a la chica. – Princis meklē meiteni."
+   }
+  ],
+  "tip": [
+   "Iegaumē caur ceniza (pelni) — Cenicienta.",
+   "Pasaka — el cuento; burvju pasaka — el cuento de hadas."
+  ],
+  "important": [
+   "Varones vārdu raksta ar lielo burtu (la Cenicienta), pārnestā nozīmē — ar mazo (la cenicienta del grupo).",
+   "Pasakas sākumā saka Érase una vez vai Había una vez (Reiz sen senos laikos)."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:95",
+  "level": "A2",
+  "de": "Asthma",
+  "es": "el asma",
+  "type": "GENDER",
+  "translation": "astma",
+  "forms": [
+   "asma",
+   "asmático",
+   "asmática"
+  ],
+  "explanation": [
+   "Galvenā doma: el asma nozīmē astma. Tas ir sieviešu dzimtes vārds, bet ar el, jo sākas ar uzsvērtu a- (kā el agua).",
+   "Īpašības vārds paliek sieviešu dzimtē: el asma alérgica, el asma crónica.",
+   "Man ir astma — Tengo asma (bez artikula). Astmas slimnieks — asmático, asmática."
+  ],
+  "examples": [
+   {
+    "es": "Mi hijo tiene asma.",
+    "lv": "Manam dēlam ir astma."
+   },
+   {
+    "es": "El asma alérgica es muy común.",
+    "lv": "Alerģiskā astma ir ļoti izplatīta."
+   },
+   {
+    "es": "Tuvo un ataque de asma en el parque.",
+    "lv": "Parkā viņam bija astmas lēkme."
+   },
+   {
+    "es": "Siempre lleva el inhalador para el asma.",
+    "lv": "Viņa vienmēr nēsā līdzi inhalatoru pret astmu."
+   },
+   {
+    "es": "Es asmático desde pequeño.",
+    "lv": "Viņam ir astma kopš bērnības."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el alma",
+    "meaning": "dvēsele",
+    "example": "El alma no muere. – Dvēsele nemirst."
+   },
+   {
+    "word": "la alergia",
+    "meaning": "alerģija",
+    "example": "Tengo alergia al polen. – Man ir alerģija pret ziedputekšņiem."
+   },
+   {
+    "word": "la tos",
+    "meaning": "klepus",
+    "example": "Tengo mucha tos. – Man ir stiprs klepus."
+   }
+  ],
+  "tip": [
+   "El + uzsvērts a-: el asma, el alma, el agua.",
+   "Tener asma — bez artikula: Tengo asma."
+  ],
+  "important": [
+   "Nesaki el asma crónico; pareizi: el asma crónica.",
+   "Asmático raksta ar zīmi uz á."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:107",
+  "level": "A2",
+  "de": "aufbrechen",
+  "es": "partir • forzar",
+  "type": "IRREG",
+  "translation": "doties ceļā; atlauzt",
+  "forms": [
+   "partir",
+   "parte",
+   "partimos",
+   "forzar",
+   "fuerzo",
+   "forzaron",
+   "forcé",
+   "fuerces",
+   "fuerce"
+  ],
+  "explanation": [
+   "Galvenā doma: partir nozīmē doties ceļā, aizbraukt (formālāk nekā salir): El tren parte a las nueve. Forzar — atlauzt ar spēku (durvis, slēdzeni), arī piespiest.",
+   "Partir ir regulārs. Forzar ir neregulārs: o → ue un z → c pirms e: fuerzo, fuerzas, fuerza, forzamos, forzáis, fuerzan; indefinido forcé; subjuntivo que fuerce.",
+   "Partir nozīmē arī sadalīt, pārlauzt: partir el pan. A partir de — sākot no: a partir del lunes."
+  ],
+  "examples": [
+   {
+    "es": "Partimos mañana temprano.",
+    "lv": "Mēs dodamies ceļā rīt agri."
+   },
+   {
+    "es": "Los ladrones forzaron la puerta.",
+    "lv": "Zagļi atlauza durvis."
+   },
+   {
+    "es": "Parte el pan, por favor.",
+    "lv": "Lūdzu, pārlauz maizi."
+   },
+   {
+    "es": "No me fuerces a decidir ahora.",
+    "lv": "Nespied mani izlemt tūlīt."
+   },
+   {
+    "es": "A partir del lunes trabajo por la tarde.",
+    "lv": "Sākot no pirmdienas, es strādāju pēcpusdienā."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "salir",
+    "meaning": "iziet, atiet",
+    "example": "El autobús sale a las diez. – Autobuss atiet desmitos."
+   },
+   {
+    "word": "romper",
+    "meaning": "salauzt, saplēst",
+    "example": "Rompí el vaso. – Es saplēsu glāzi."
+   },
+   {
+    "word": "obligar",
+    "meaning": "piespiest",
+    "example": "Me obligó a firmar. – Viņš mani piespieda parakstīt."
+   }
+  ],
+  "tip": [
+   "Ikdienā aizbraukt — salir vai irse; partir skan grāmatnieciskāk.",
+   "Sākot no — a partir de."
+  ],
+  "important": [
+   "Forzar: fuerzo, nevis forzo; indefinido forcé, nevis forzé.",
+   "Mēs formā nav ue: forzamos."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:108",
+  "level": "A2",
+  "de": "aufdrängen",
+  "es": "imponer",
+  "type": "IRREG",
+  "translation": "uzspiest",
+  "forms": [
+   "imponer",
+   "impongo",
+   "impone",
+   "impuso",
+   "impusieron",
+   "impondré",
+   "impuesto",
+   "impuestos",
+   "impongas"
+  ],
+  "explanation": [
+   "Galvenā doma: imponer nozīmē uzspiest, noteikt (noteikumus, sodu, savu viedokli): No me impongas tus ideas.",
+   "Locās kā poner: impongo, impones, impone; indefinido impuse, impuso; futuro impondré; participio impuesto; subjuntivo que imponga; pavēles izteiksme impón.",
+   "Imponerse — panākt savu, uzvarēt: El equipo local se impuso por dos a cero. El impuesto — nodoklis (tāda pati forma kā participio)."
+  ],
+  "examples": [
+   {
+    "es": "No quiero imponer mi opinión.",
+    "lv": "Es negribu uzspiest savu viedokli."
+   },
+   {
+    "es": "El gobierno impuso nuevas normas.",
+    "lv": "Valdība noteica jaunus noteikumus."
+   },
+   {
+    "es": "Le impusieron una multa de cien euros.",
+    "lv": "Viņam uzlika simt eiro sodu."
+   },
+   {
+    "es": "Siempre impone sus ideas a los demás.",
+    "lv": "Viņš vienmēr uzspiež savas idejas citiem."
+   },
+   {
+    "es": "Este año hemos pagado muchos impuestos.",
+    "lv": "Šogad mēs samaksājām daudz nodokļu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "obligar",
+    "meaning": "piespiest",
+    "example": "Nadie te obliga. – Neviens tevi nespiež."
+   },
+   {
+    "word": "exigir",
+    "meaning": "pieprasīt",
+    "example": "Exijo una explicación. – Es pieprasu paskaidrojumu."
+   },
+   {
+    "word": "proponer",
+    "meaning": "ierosināt",
+    "example": "Propongo ir al cine. – Es ierosinu iet uz kino."
+   }
+  ],
+  "tip": [
+   "Visi -poner darbības vārdi locās kā poner: imponer, proponer, componer.",
+   "El impuesto — nodoklis."
+  ],
+  "important": [
+   "Indefinido: impuse, impuso — nevis imponí.",
+   "Yo forma: impongo, nevis impono."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:113",
+  "level": "A2",
+  "de": "auffordern",
+  "es": "instar",
+  "type": "SUBJ",
+  "translation": "aicināt; mudināt",
+  "forms": [
+   "instar",
+   "insta",
+   "instaron",
+   "dimitiera",
+   "animo",
+   "intentes"
+  ],
+  "explanation": [
+   "Galvenā doma: instar nozīmē uzstājīgi aicināt, mudināt. Tas ir formāls vārds (ziņās, oficiālos tekstos): La ONU insta a los países a dialogar.",
+   "Konstrukcija: instar a alguien a + infinitīvs vai a que + subjuntivo: Instaron al alcalde a que dimitiera. Darbības vārds ir regulārs.",
+   "Ikdienā tā vietā saka pedir, animar a vai invitar a."
+  ],
+  "examples": [
+   {
+    "es": "El gobierno insta a los ciudadanos a ahorrar agua.",
+    "lv": "Valdība aicina iedzīvotājus taupīt ūdeni."
+   },
+   {
+    "es": "Instaron al alcalde a que dimitiera.",
+    "lv": "Mēru mudināja atkāpties."
+   },
+   {
+    "es": "La policía insta a la población a no salir de casa.",
+    "lv": "Policija aicina iedzīvotājus neiziet no mājām."
+   },
+   {
+    "es": "Te animo a que lo intentes.",
+    "lv": "Es tevi mudinu pamēģināt."
+   },
+   {
+    "es": "Nos invitaron a cenar.",
+    "lv": "Mūs uzaicināja vakariņās."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "animar a",
+    "meaning": "iedrošināt, mudināt",
+    "example": "Me animó a seguir. – Viņš mani iedrošināja turpināt."
+   },
+   {
+    "word": "invitar a",
+    "meaning": "uzaicināt",
+    "example": "Te invito a un café. – Es tevi uzcienāju ar kafiju."
+   },
+   {
+    "word": "exigir",
+    "meaning": "pieprasīt",
+    "example": "Exigen una respuesta. – Viņi pieprasa atbildi."
+   }
+  ],
+  "tip": [
+   "Instar dzirdēsi ziņās; sarunā saki pedir vai animar a.",
+   "Pēc instar a que vienmēr seko subjuntivo."
+  ],
+  "important": [
+   "Nesaki instar que; pareizi: instar a que + subjuntivo.",
+   "Pagātnē — imperfecto de subjuntivo: Lo instaron a que dimitiera."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:115",
+  "level": "A2",
+  "de": "aufgeben",
+  "es": "rendirse • entregar",
+  "type": "IRREG",
+  "translation": "padoties; atteikties; nodot",
+  "forms": [
+   "rendirse",
+   "rindas",
+   "rindo",
+   "rindió",
+   "rendimos",
+   "rindiendo",
+   "entregar"
+  ],
+  "explanation": [
+   "Galvenā doma: padoties spāniski ir rendirse: ¡No te rindas! Nodot (sūtījumu, dokumentus, darbu) — entregar: Entregué el paquete en Correos.",
+   "Rendirse locās ar e → i: me rindo, te rindes, se rinde, nos rendimos; indefinido se rindió, se rindieron; subjuntivo que me rinda; gerundio rindiendo.",
+   "Atteikties no ieraduma (piem., smēķēšanas) — dejar: Dejó el tabaco; atteikties no amata vai plāna — renunciar a."
+  ],
+  "examples": [
+   {
+    "es": "¡No te rindas nunca!",
+    "lv": "Nekad nepadodies!"
+   },
+   {
+    "es": "Al final el equipo se rindió.",
+    "lv": "Beigās komanda padevās."
+   },
+   {
+    "es": "Me rindo, no sé la respuesta.",
+    "lv": "Es padodos, nezinu atbildi."
+   },
+   {
+    "es": "Hay que entregar el paquete antes de las cinco.",
+    "lv": "Sūtījums jānodod līdz pieciem."
+   },
+   {
+    "es": "Dejó el tabaco hace un año.",
+    "lv": "Viņš pirms gada atmeta smēķēšanu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "renunciar a",
+    "meaning": "atteikties no",
+    "example": "Renunció a su puesto. – Viņš atteicās no amata."
+   },
+   {
+    "word": "dejar",
+    "meaning": "atmest, pamest",
+    "example": "Dejé el gimnasio en enero. – Janvārī es pametu sporta zāli."
+   },
+   {
+    "word": "abandonar",
+    "meaning": "pamest",
+    "example": "Abandonó la carrera. – Viņš pameta studijas."
+   }
+  ],
+  "tip": [
+   "Padoties — rendirse; atmest ieradumu — dejar.",
+   "¡No te rindas! — Nepadodies!"
+  ],
+  "important": [
+   "Tagadnē e → i: me rindo, nevis me rendo.",
+   "Bez se rendir nozīmē būt ražīgam: Hoy no rindo nada (Šodien man nekas nepadodas)."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:116",
+  "level": "A2",
+  "de": "aufgehen",
+  "es": "abrirse • salir",
+  "type": "IRREG",
+  "translation": "atvērties; uzlēkt",
+  "forms": [
+   "abrirse",
+   "se abrió",
+   "se abren",
+   "abre",
+   "abierto",
+   "salir",
+   "sale",
+   "salgo",
+   "saldrá"
+  ],
+  "explanation": [
+   "Galvenā doma: atvērties spāniski ir abrirse: La puerta se abrió sola. Par sauli un mēnesi (uzlēkt) — salir: El sol sale a las siete.",
+   "Abrir neregulārs ir tikai participio: abierto. Salir: salgo, sales, sale; futuro saldré; pavēles izteiksme sal; subjuntivo que salga.",
+   "Ziedi atveras — las flores se abren; mīkla uzrūgst — la masa sube."
+  ],
+  "examples": [
+   {
+    "es": "La puerta se abrió de repente.",
+    "lv": "Durvis pēkšņi atvērās."
+   },
+   {
+    "es": "En verano el sol sale muy temprano.",
+    "lv": "Vasarā saule uzlec ļoti agri."
+   },
+   {
+    "es": "Las flores se abren por la mañana.",
+    "lv": "Ziedi atveras no rīta."
+   },
+   {
+    "es": "Esta ventana no se abre.",
+    "lv": "Šis logs neveras vaļā."
+   },
+   {
+    "es": "La luna saldrá a medianoche.",
+    "lv": "Mēness uzlēks pusnaktī."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ponerse",
+    "meaning": "noriet (par sauli)",
+    "example": "El sol se pone a las nueve. – Saule noriet deviņos."
+   },
+   {
+    "word": "amanecer",
+    "meaning": "aust",
+    "example": "En invierno amanece tarde. – Ziemā gaisma aust vēlu."
+   },
+   {
+    "word": "abrir",
+    "meaning": "atvērt",
+    "example": "Abre la ventana. – Atver logu."
+   }
+  ],
+  "tip": [
+   "Kad kaut kas atveras pats — abrirse ar se.",
+   "Saule uzlec — sale; noriet — se pone."
+  ],
+  "important": [
+   "Bez se nozīme mainās: abro la puerta (es atveru), la puerta se abre (durvis atveras).",
+   "Salir yo formā: salgo, nevis salo."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:118",
+  "level": "A2",
+  "de": "aufheben",
+  "es": "levantar • anular",
+  "type": "DE",
+  "translation": "pacelt; atcelt; saglabāt",
+  "forms": [
+   "levantar",
+   "levanta",
+   "levanto",
+   "anular",
+   "anuló",
+   "guardar",
+   "guarda",
+   "recoger",
+   "recoge"
+  ],
+  "explanation": [
+   "Galvenā doma: pacelt (roku, smagumu) spāniski ir levantar: Levanta la mano. Atcelt (aizliegumu, līgumu, lēmumu) — anular vai levantar: Han levantado la prohibición.",
+   "Saglabāt, uzglabāt — guardar: Guarda el recibo. Pacelt kaut ko no grīdas, savākt — recoger: Recoge los juguetes.",
+   "Levantarse — piecelties, celties: Me levanto a las siete. Visi šie darbības vārdi ir regulāri."
+  ],
+  "examples": [
+   {
+    "es": "Levanta la mano si sabes la respuesta.",
+    "lv": "Pacel roku, ja zini atbildi."
+   },
+   {
+    "es": "¿Me ayudas a levantar la mesa?",
+    "lv": "Vai palīdzēsi man pacelt galdu?"
+   },
+   {
+    "es": "El juez anuló la multa.",
+    "lv": "Tiesnesis atcēla sodu."
+   },
+   {
+    "es": "Guarda bien el billete.",
+    "lv": "Labi uzglabā biļeti."
+   },
+   {
+    "es": "Recoge el papel del suelo.",
+    "lv": "Pacel papīru no grīdas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "guardar",
+    "meaning": "uzglabāt, saglabāt",
+    "example": "Guardo las fotos en una caja. – Es glabāju fotogrāfijas kastē."
+   },
+   {
+    "word": "recoger",
+    "meaning": "pacelt, savākt",
+    "example": "Recoge tu ropa. – Savāc savas drēbes."
+   },
+   {
+    "word": "subir",
+    "meaning": "uznest augšā",
+    "example": "Sube las bolsas al tercer piso. – Uznes somas trešajā stāvā."
+   }
+  ],
+  "tip": [
+   "Roku, galvu, smagumu — levantar; no grīdas savākt — recoger.",
+   "Saglabāt arī datorā — guardar: guardar el archivo."
+  ],
+  "important": [
+   "Piecelties ir ar se: Me levanto, nevis Levanto a las siete.",
+   "Atcelt līgumu vai sodu — anular; atcelt koncertu — cancelar."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:121",
+  "level": "A2",
+  "de": "aufhören",
+  "es": "dejar de",
+  "type": "FORM",
+  "translation": "pārtraukt; beigt",
+  "forms": [
+   "dejar de",
+   "dejó de",
+   "dejado de",
+   "deja de",
+   "dejes de",
+   "deja"
+  ],
+  "explanation": [
+   "Galvenā doma: dejar de + infinitīvs nozīmē beigt kaut ko darīt, pārtraukt: Dejó de fumar (Viņš atmeta smēķēšanu).",
+   "Pēc de vienmēr seko infinitīvs: dejar de llover, dejar de trabajar. Noliegumā tas nozīmē nepārtraukti darīt vai noteikti izdarīt: No dejes de llamarme (Noteikti piezvani).",
+   "Dejar bez de nozīmē atstāt, ļaut, pamest: Deja la puerta abierta. Dejar ir regulārs."
+  ],
+  "examples": [
+   {
+    "es": "Mi padre dejó de fumar hace años.",
+    "lv": "Tētis pirms daudziem gadiem atmeta smēķēšanu."
+   },
+   {
+    "es": "Por fin ha dejado de llover.",
+    "lv": "Beidzot ir pārstājis līt."
+   },
+   {
+    "es": "Deja de hablar y escucha.",
+    "lv": "Beidz runāt un klausies."
+   },
+   {
+    "es": "No dejes de visitar el museo.",
+    "lv": "Noteikti apmeklē muzeju."
+   },
+   {
+    "es": "El bebé no deja de llorar.",
+    "lv": "Mazulis raud bez mitas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "parar de",
+    "meaning": "pārstāt (sarunvalodā)",
+    "example": "No para de hablar. – Viņš runā bez apstājas."
+   },
+   {
+    "word": "terminar de",
+    "meaning": "pabeigt",
+    "example": "Terminé de comer. – Es beidzu ēst."
+   },
+   {
+    "word": "dejar",
+    "meaning": "atstāt; ļaut",
+    "example": "Déjame en paz. – Liec mani mierā."
+   }
+  ],
+  "tip": [
+   "Beigt kaut ko darīt — dejar de + infinitīvs.",
+   "No dejes de… — noteikti…!"
+  ],
+  "important": [
+   "Nesaki dejar fumar; pareizi: dejar de fumar.",
+   "Pēc dejar de — infinitīvs, nevis gerundio: dejar de trabajar, nevis dejar de trabajando."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:122",
+  "level": "A2",
+  "de": "aufklären",
+  "es": "esclarecer",
+  "type": "IRREG",
+  "translation": "noskaidrot; izskaidrot",
+  "forms": [
+   "esclarecer",
+   "esclarecido",
+   "esclarezco",
+   "esclarezca",
+   "esclarezcan",
+   "esclareció",
+   "aclarar"
+  ],
+  "explanation": [
+   "Galvenā doma: esclarecer nozīmē noskaidrot, atklāt neskaidrus apstākļus (noziegumu, notikumu): La policía intenta esclarecer el caso. Tas ir formāls vārds.",
+   "Locās kā conocer: yo esclarezco; subjuntivo que esclarezca, que esclarezcan. Pārējās formas ir regulāras: esclareció, esclarecido.",
+   "Ikdienā saka aclarar (noskaidrot, paskaidrot) vai averiguar (uzzināt)."
+  ],
+  "examples": [
+   {
+    "es": "La policía todavía no ha esclarecido el robo.",
+    "lv": "Policija vēl nav atklājusi zādzību."
+   },
+   {
+    "es": "Hay que esclarecer lo que pasó.",
+    "lv": "Jānoskaidro, kas notika."
+   },
+   {
+    "es": "Esperamos que se esclarezcan los hechos.",
+    "lv": "Ceram, ka fakti tiks noskaidroti."
+   },
+   {
+    "es": "¿Puedes aclarar esta duda?",
+    "lv": "Vai vari izskaidrot šo neskaidrību?"
+   },
+   {
+    "es": "Voy a averiguar a qué hora sale el tren.",
+    "lv": "Es noskaidrošu, cikos atiet vilciens."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "aclarar",
+    "meaning": "paskaidrot, noskaidrot",
+    "example": "Te lo aclaro enseguida. – Es tev tūlīt paskaidrošu."
+   },
+   {
+    "word": "averiguar",
+    "meaning": "uzzināt",
+    "example": "Averigua su dirección. – Uzzini viņa adresi."
+   },
+   {
+    "word": "explicar",
+    "meaning": "izskaidrot",
+    "example": "Explícame el ejercicio. – Izskaidro man uzdevumu."
+   }
+  ],
+  "tip": [
+   "Ziņās: esclarecer un crimen; sarunā: aclarar, averiguar.",
+   "Gandrīz visiem -ecer darbības vārdiem yo formā ir -zco: conozco, ofrezco, esclarezco."
+  ],
+  "important": [
+   "Yo forma: esclarezco, nevis esclarezo.",
+   "Subjuntivo: que esclarezca."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:127",
+  "level": "A2",
+  "de": "Auflage",
+  "es": "la tirada",
+  "type": "DE",
+  "translation": "tirāža",
+  "forms": [
+   "tirada",
+   "tirar",
+   "tirado",
+   "ejemplares"
+  ],
+  "explanation": [
+   "Galvenā doma: la tirada nozīmē tirāža — cik eksemplāru iespiež (avīzei, grāmatai): un periódico de gran tirada.",
+   "Tas pats vārds nozīmē arī metienu spēlē: Te toca la tirada. Vārds cēlies no tirar — mest; arī iespiest.",
+   "De una tirada — vienā rāvienā: Leí el libro de una tirada."
+  ],
+  "examples": [
+   {
+    "es": "Es el periódico de mayor tirada del país.",
+    "lv": "Tas ir valsts lielākās tirāžas laikraksts."
+   },
+   {
+    "es": "La primera tirada fue de mil ejemplares.",
+    "lv": "Pirmā tirāža bija tūkstoš eksemplāru."
+   },
+   {
+    "es": "Hicimos el viaje de una tirada.",
+    "lv": "Mēs nobraucām visu ceļu vienā rāvienā."
+   },
+   {
+    "es": "Te toca la tirada.",
+    "lv": "Tagad tavs metiens."
+   },
+   {
+    "es": "Han tirado diez mil ejemplares.",
+    "lv": "Ir iespiesti desmit tūkstoši eksemplāru."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la edición",
+    "meaning": "izdevums",
+    "example": "Es la segunda edición. – Tas ir otrais izdevums."
+   },
+   {
+    "word": "el ejemplar",
+    "meaning": "eksemplārs",
+    "example": "Tengo un ejemplar firmado. – Man ir eksemplārs ar autografu."
+   },
+   {
+    "word": "la tirita",
+    "meaning": "plāksteris",
+    "example": "Ponte una tirita. – Uzliec plāksteri."
+   }
+  ],
+  "tip": [
+   "Lielas tirāžas laikraksts — un periódico de gran tirada.",
+   "De una tirada — bez apstāšanās."
+  ],
+  "important": [
+   "Tirada ir sieviešu dzimtē: la tirada.",
+   "Edición ir izdevums, nevis tirāža — tirāža ir eksemplāru skaits."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:128",
+  "level": "A2",
+  "de": "auflösen",
+  "es": "disolver",
+  "type": "IRREG",
+  "translation": "izšķīdināt",
+  "forms": [
+   "disolver",
+   "disuelve",
+   "disuelvo",
+   "disuelto",
+   "disuelva",
+   "disolvió",
+   "disolverse",
+   "disolvemos"
+  ],
+  "explanation": [
+   "Galvenā doma: disolver nozīmē izšķīdināt (šķidrumā): Disuelve el azúcar en el agua. Izšķīst pašam — disolverse.",
+   "Locās kā volver: disuelvo, disuelves, disuelve, disolvemos, disolvéis, disuelven; subjuntivo que disuelva; participio disuelto.",
+   "Pārnestā nozīmē — izformēt, likvidēt (organizāciju, sapulci, parlamentu): La policía disolvió la manifestación."
+  ],
+  "examples": [
+   {
+    "es": "Disuelve una pastilla en un vaso de agua.",
+    "lv": "Izšķīdini tableti glāzē ūdens."
+   },
+   {
+    "es": "La sal se disuelve rápido en agua caliente.",
+    "lv": "Karstā ūdenī sāls ātri izšķīst."
+   },
+   {
+    "es": "El grupo se disolvió hace diez años.",
+    "lv": "Grupa izjuka pirms desmit gadiem."
+   },
+   {
+    "es": "Han disuelto el parlamento.",
+    "lv": "Parlaments ir atlaists."
+   },
+   {
+    "es": "Remueve hasta que el cacao se disuelva.",
+    "lv": "Maisi, līdz kakao izšķīst."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "derretir",
+    "meaning": "izkausēt",
+    "example": "El sol derrite la nieve. – Saule kausē sniegu."
+   },
+   {
+    "word": "mezclar",
+    "meaning": "sajaukt",
+    "example": "Mezcla la harina con los huevos. – Sajauc miltus ar olām."
+   },
+   {
+    "word": "separar",
+    "meaning": "atdalīt",
+    "example": "Separa la ropa blanca. – Atdali baltās drēbes."
+   }
+  ],
+  "tip": [
+   "Iegaumē kopā ar volver: vuelvo — disuelvo, vuelto — disuelto.",
+   "Ledus un sniegs kūst — derretirse, nevis disolverse."
+  ],
+  "important": [
+   "Participio: disuelto, nevis disolvido.",
+   "Mēs formā nav ue: disolvemos."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:130",
+  "level": "A2",
+  "de": "aufmerksam",
+  "es": "atento",
+  "type": "SERESTAR",
+  "translation": "uzmanīgs; laipns",
+  "forms": [
+   "atento",
+   "atenta",
+   "atentos",
+   "atención",
+   "atentamente"
+  ],
+  "explanation": [
+   "Galvenā doma: estar atento nozīmē būt uzmanīgam, uzmanīgi sekot: Está atento a las instrucciones. Ser atento — būt laipnam, pieklājīgam, gādīgam: Es un camarero muy atento.",
+   "To, kam pievērš uzmanību, pievieno ar a: estar atento a algo. Formas: atento, atenta, atentos, atentas.",
+   "Vēstules beigās: Atentamente (Ar cieņu). Lietvārds — la atención: prestar atención (pievērst uzmanību)."
+  ],
+  "examples": [
+   {
+    "es": "Estad atentos a la pantalla.",
+    "lv": "Uzmanīgi sekojiet ekrānam."
+   },
+   {
+    "es": "Los niños están muy atentos.",
+    "lv": "Bērni ir ļoti uzmanīgi."
+   },
+   {
+    "es": "Es una persona muy atenta.",
+    "lv": "Viņa ir ļoti laipns cilvēks."
+   },
+   {
+    "es": "Gracias, es usted muy atento.",
+    "lv": "Paldies, jūs esat ļoti laipns."
+   },
+   {
+    "es": "Presta atención a lo que dice.",
+    "lv": "Pievērs uzmanību tam, ko viņš saka."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cuidadoso",
+    "meaning": "rūpīgs, saudzīgs",
+    "example": "Es muy cuidadoso con el coche. – Viņš ļoti saudzīgi izturas pret mašīnu."
+   },
+   {
+    "word": "amable",
+    "meaning": "laipns",
+    "example": "La vecina es muy amable. – Kaimiņiene ir ļoti laipna."
+   },
+   {
+    "word": "¡cuidado!",
+    "meaning": "uzmanies!",
+    "example": "¡Cuidado con el perro! – Uzmanieties no suņa!"
+   }
+  ],
+  "tip": [
+   "Uzmanīgs šajā brīdī — estar atento; laipns pēc rakstura — ser atento.",
+   "Brīdinot saka ¡Cuidado! vai ¡Atención!"
+  ],
+  "important": [
+   "Uzmanīgi sekot kam — estar atento a, nevis estar atento de.",
+   "Ser atento nenozīmē „uzmanīgs” — tas nozīmē laipns."
+  ],
+  "check": ""
+ },
+ {
+  "id": "a2:132",
+  "level": "A2",
+  "de": "Aufnahme",
+  "es": "la admisión • la grabación",
+  "type": "DE",
+  "translation": "uzņemšana; ieraksts; fotoattēls",
+  "forms": [
+   "admisión",
+   "admisiones",
+   "grabación",
+   "grabaciones",
+   "admitir",
+   "grabar",
+   "grabando"
+  ],
+  "explanation": [
+   "Galvenā doma: uzņemšana (skolā, slimnīcā, organizācijā) spāniski ir la admisión: el examen de admisión. Ieraksts (skaņas, video) — la grabación.",
+   "Fotoattēls ir la foto vai la fotografía; filmas uzņemšana — el rodaje. Vārdi ar -ción un -sión ir sieviešu dzimtē; daudzskaitlī bez zīmes: admisiones, grabaciones.",
+   "Darbības vārdi: admitir (uzņemt, pieļaut), grabar (ierakstīt): Están grabando un disco."
+  ],
+  "examples": [
+   {
+    "es": "Mañana es el examen de admisión.",
+    "lv": "Rīt ir iestājeksāmens."
+   },
+   {
+    "es": "La admisión de nuevos socios es en mayo.",
+    "lv": "Jaunos biedrus uzņem maijā."
+   },
+   {
+    "es": "La grabación del concierto es excelente.",
+    "lv": "Koncerta ieraksts ir izcils."
+   },
+   {
+    "es": "Escucha esta grabación y responde.",
+    "lv": "Noklausies šo ierakstu un atbildi."
+   },
+   {
+    "es": "Hice una foto del paisaje.",
+    "lv": "Es nofotografēju ainavu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el ingreso",
+    "meaning": "uzņemšana (slimnīcā); iemaksa",
+    "example": "Su ingreso en el hospital fue ayer. – Viņu vakar ievietoja slimnīcā."
+   },
+   {
+    "word": "la foto",
+    "meaning": "fotogrāfija",
+    "example": "La foto ha salido bien. – Fotogrāfija izdevās laba."
+   },
+   {
+    "word": "el rodaje",
+    "meaning": "filmēšana",
+    "example": "El rodaje dura tres meses. – Filmēšana ilgst trīs mēnešus."
+   }
+  ],
+  "tip": [
+   "Ierakstīt — grabar; ieraksts — la grabación.",
+   "Iestājeksāmens — el examen de admisión."
+  ],
+  "important": [
+   "Daudzskaitlī zīme pazūd: la grabación — las grabaciones.",
+   "Fotoattēlam nesaki grabación; pareizi: la foto."
+  ],
+  "check": ""
+ }
+]
