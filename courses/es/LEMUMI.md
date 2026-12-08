@@ -48,3 +48,9 @@ Lietotājs spāņu valodu nezina (2026-12-07) → spāņu jautājumus izlemj Cla
 - **Pārbaude:** Hunspell es_ES — visas formas (izņēmumi pareizi pēc DLE: olamos, oláis); Fred Jehle datubāze — 138 darb. v., atšķirības tikai Jehle kļūdas/nepilnības (tropezéis → pareizi tropecéis; doler tikai 3. pers.); 72 pārējie — salīdzināti ar bāzes darb. v. (contener ← tener u. c.) un pārskatīti ar roku.
 - **Kartīšu atlase:** comprender (b1:297) izņemts no IRREG — regulārs. Kartītes: **1 304**.
 - **Teikumi:** `sentences/sentences-es.tsv` (idx, es, de) — 796; ES = data/es/sentences.js (jau pārbaudīts), DE = vācu oriģināls; 31 teikumam divi varianti ar ` • ` (vācu teikums divdomīgs: heute Nacht → esta noche • anoche, Es dämmert → … • Amanece) — paliek abi. Pārējo valodu teksts — data/<l>/sentences.js tajā pašā indeksā.
+
+## 2026-12-08 — 3. posms (kartīšu teksti)
+- agradecer: Spānijā tranzitīvs (Te agradezco la ayuda); „agradecer por” — Latīņamerikā (RAE DPD „agradecer” 2). Kartītē a1:127.
+- Ortografía 2010: solo un este/ese/aquel bez akcenta zīmes arī kā apstākļa vārds / vietniekvārds (kartītes a1:139, a1:165).
+- Diennakts daļa Spānijā: por la tarde (en la tarde — Latīņamerikā) (a1:20).
+- álbum → álbumes (RAE DPD) (a1:25).
