@@ -7,3 +7,5 @@ Zars `spanu-valoda`. Pašreizējā lietotne šo mapi neielādē — dati tiks pi
 - `work/out/es-NN.tsv` — spāņu atbilsmes (Codex).
 - `tools/check_es.py` — automātiska pārbaude (formāts, artikuls/dzimte/daudzskaitlis, Hunspell es_ES, dublikāti).
 - `UZDEVUMS*.md` — uzdevumi Codex.
+- `verbs/` — darbības vārdu tabulas (2. posms): `saraksts.tsv`, `labojumi.tsv`, `verbs-es.json`; `tools/gen_verbs.py`, `tools/check_verbs.py` (sk. `verbs/README.md`).
+- `sentences/sentences-es.tsv` — kursa teikumi (ES + DE oriģināls); `tools/build_sentences.js`.
