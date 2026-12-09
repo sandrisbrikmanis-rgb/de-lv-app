@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Pārbaudes lapa: visi glosu labojumi vienā valodā (sākotnējā vācu kursa glosa → jaunā).
-Lietošana: python3 tools/review_glosses.py lv izvade.html"""
+Lietošana: python3 tools/review_glosses.py lv izvade.html [filtrs iemeslā, piem. "2. kārta"]"""
 import csv, html, os, sys, collections
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 lang, outp = sys.argv[1], sys.argv[2]
 gl = {r['id']: r for r in csv.DictReader(open(f'{B}/work/glosses.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE)}
 V = {r['id']: r for r in csv.DictReader(open(f'{B}/lang/{lang}/vardi.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE)}
 F = list(csv.DictReader(open(f'{B}/lang/{lang}/labojumi.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE))
+if len(sys.argv) > 3: F = [f for f in F if sys.argv[3] in f['iemesls']]
 grp = collections.OrderedDict()
 for f in F:
     k = f['iemesls'].split(';')[0].split(' (')[0].strip()
