@@ -1194,7 +1194,7 @@ a2:123	A2	aufknöpfen	desabrochar	розстібати • розстебнут�
 a2:127	A2	Auflage	la tirada	тираж	DE
 a2:128	A2	auflösen	disolver	розчиняти • розчинити	DE
 a2:130	A2	aufmerksam	atento	уважний	DE
-a2:132	A2	Aufnahme	la admisión • la grabación	прийом • запис	LAB
+a2:132	A2	Aufnahme	la admisión • la grabación	приймання • запис	LAB
 a2:136	A2	aufregen	alterar	хвилювати • схвилювати	DE
 a2:137	A2	Aufregung	el nerviosismo	хвилювання	DE
 a2:141	A2	Aufschub	el aplazamiento	відстрочка	DE
@@ -2847,7 +2847,7 @@ b1:104	B1	als ob	como si	ніби • наче	DE
 b1:105	B1	altmodisch	anticuado	старомодний	DE
 b1:110	B1	angeregt	animado	жвавий	DE
 b1:111	B1	angesichts	teniendo en cuenta	зважаючи на • з огляду на	DE
-b1:115	B1	Anklang	la acogida	прийом • відгук	LAB
+b1:115	B1	Anklang	la acogida	гостинна зустріч • відгук	LAB
 b1:116	B1	anknüpfen	vincular	пов’язувати • пов’язати	LAB
 b1:117	B1	Anlauf	la carrera de impulso	розбіг	DE
 b1:128	B1	Anprobe	la prueba de ropa	примірка	DE
@@ -3101,7 +3101,7 @@ b1:613	B1	Drogerie	la droguería	магазин побутової хімії	DE
 b1:615	B1	Druck	la presión	тиск	DE
 b1:617	B1	Laserdrucker	la impresora láser	лазерний принтер	DE
 b1:618	B1	Duft	el aroma	аромат	DE
-b1:619	B1	duften	oler bien	приємно пахнути • пахтіти	LAB
+b1:619	B1	duften	oler bien	приємно пахнути • духмяніти	LAB
 b1:620	B1	Dummheit	la estupidez	дурість • безглуздя	DE
 b1:623	B1	Duo	el dúo	дует	DE
 b1:624	B1	Durcheinander	el desorden	безлад • плутанина	DE
@@ -3300,7 +3300,7 @@ b2:234	B2	Bewerbung	la candidatura • la solicitud	кандидатура • �
 b2:546	B2	Eingabe	la solicitud • la introducción	заява • введення даних	DE
 a2:871	A2	ledig	soltero	неодружений	DE
 a2:817	A2	klingeln	sonar	дзвонити • звучати	LAB
-a2:865	A2	läuten	repicar	дзвонити (про дзвони) • теленькати	LAB
+a2:865	A2	läuten	repicar	дзвонити (про дзвони) • бити в дзвони	LAB
 b1:2406	B1	schallen	resonar	звучати • лунати луною	LAB
 b2:1733	B2	tönen	sonar • teñir	звучати • тонувати	LAB
 a2:259	A2	blasen	soplar	дути	DE
@@ -3763,7 +3763,7 @@ b1:1187	B1	Halteverbot	la prohibición de parar	заборона зупинки	
 b1:1189	B1	Hammel	el carnero	баран	DE
 b1:1190	B1	Handarbeit	las labores	рукоділля	DE
 b1:1193	B1	handeln	actuar	діяти	DE
-b1:1194	B1	Handgriff	la maniobra	прийом • спосіб	DE
+b1:1194	B1	Handgriff	la maniobra	маневр • прийом	LAB
 b1:1197	B1	Handwerk	el oficio	ремесло	DE
 b1:1198	B1	Happen	el bocado	шматочок їжі	DE
 b1:1199	B1	Harfe	el arpa	арфа	DE
@@ -5019,7 +5019,7 @@ c1:401	C1	Justiz	el poder judicial	судова влада • юстиція	LA
 b1:2243	B1	rechtfertigen	justificar	виправдовувати • виправдати	DE
 b1:300	B1	begründen	fundamentar	обґрунтовувати • обґрунтувати	DE
 b1:1692	B1	Labor	el laboratorio	лабораторія	DE
-b1:3450	B1	Einbrecher	el ladrón	злодій • зломник	LAB
+b1:3450	B1	Einbrecher	el ladrón	злодій • квартирний злодій	LAB
 b1:260	B1	bedauern	deplorar	шкодувати • пошкодувати	DE
 c1:217	C1	beklagen	lamentar • quejarse	шкодувати • скаржитися	LAB
 b1:518	B1	Büchse	la lata	бляшанка • банка	DE
@@ -5477,7 +5477,7 @@ b1:2690	B1	spontan	espontáneo	спонтанний	DE
 b1:2691	B1	Sportfunk	los programas deportivos	спортивні передачі	DE
 b1:2692	B1	Sprachführer	la guía de conversación	розмовник	DE
 b1:2693	B1	Sprecher	el/la hablante	промовець	DE
-b1:2694	B1	Sprechstunde	el horario de consulta	години прийому	DE
+b1:2694	B1	Sprechstunde	el horario de consulta	приймальні години	LAB
 b1:2695	B1	Sprechzimmer	la consulta	приймальня • кабінет лікаря	DE
 b1:2696	B1	Sprichwort	el refrán	прислів’я	DE
 b1:2700	B1	Spritze	la jeringuilla	шприц	DE
@@ -6062,7 +6062,7 @@ b2:1981	B2	vollziehen	llevar a efecto	виконувати • виконати	
 b2:2566	B2	hinrichten	ajusticiar	страчувати • стратити	DE
 b2:2752	B2	Exemplar	el ejemplar	примірник	DE
 c1:216	C1	beispielhaft	modélico	зразковий • показовий	DE
-b2:467	B2	durcharbeiten	desarrollar • estudiar a fondo	опрацьовувати • опрацювати • ретельно вивчати	LAB
+b2:467	B2	durcharbeiten	desarrollar • estudiar a fondo	розробляти • розробити • ретельно вивчати	LAB
 b2:1338	B2	Müllentsorgung	la eliminación de residuos	утилізація сміття	DE
 b2:1442	B2	pfänden	embargar	описувати майно • описати майно • накладати арешт • накласти арешт	DE
 c1:232	C1	beschlagnahmen	incautarse de • confiscar	конфіскувати • вилучати	LAB
@@ -7544,7 +7544,7 @@ b2:1546	B2	Sandbank	el banco de arena	мілина	DE
 b2:1547	B2	sanieren	rehabilitar • sanear	ремонтувати • оздоровлювати (фінанси)	LAB
 b2:1548	B2	Sanitätsstelle	el puesto sanitario	медичний пункт	DE
 b2:1549	B2	Satellit	el satélite	супутник • сателіт	LAB
-b2:1550	B2	sättigen	saciar • saturar	насичувати • наситити	LAB
+b2:1550	B2	sättigen	saciar • saturar	втамовувати (голод) • насичувати	LAB
 b2:1553	B2	Schädel	el cráneo	череп	DE
 b2:1554	B2	Schadenersatz	la indemnización por daños y perjuicios	відшкодування збитків	DE
 b2:1557	B2	Schalldämmung	el aislamiento acústico	звукоізоляція	DE
@@ -8492,7 +8492,7 @@ c1:276	C1	Durchgangsverkehr	el tráfico de paso	транзитний рух	DE
 c1:279	C1	eingeschrieben	certificado • inscrito	записаний • зареєстрований	DE
 c1:281	C1	Einkommensteuer	el impuesto sobre la renta	податок на доходи	DE
 c1:283	C1	einreden	hacer creer • tratar de convencer	навіювати • навіяти • запевняти • запевнити	DE
-c1:284	C1	sich einschmeicheln	ganarse el favor	домагатися прихильності • запобігати	LAB
+c1:284	C1	sich einschmeicheln	ganarse el favor	домагатися прихильності • запобігати ласки	LAB
 c1:286	C1	Einspruchsrecht	el derecho de objeción • el derecho de veto	право протесту • право вето	DE
 c1:288	C1	Einverständnis	el acuerdo • el consentimiento	порозуміння • одностайність • згода	DE
 c1:289	C1	Eisenbahnunglück	el accidente ferroviario	залізнична катастрофа	DE
