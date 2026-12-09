@@ -15,6 +15,7 @@ dropped = set()
 for p in sorted(glob.glob(f'{B}/work/dup/dup-*-out.tsv')):
     for r in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'):
         if r['rule'] == 'R2-DUP' and r['keep'] != '1': dropped.add(r['id'])
+COL = 'de_gl' if lang == 'de' else lang  # DE: vācu vārds ar artikulu
 gl = {r['id']: r for r in csv.DictReader(open(f'{B}/work/glosses.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE)}
 fix = {}
 fp = f'{B}/lang/{lang}/labojumi.tsv'
@@ -29,7 +30,7 @@ def es_full(r):
 rows, st = [], collections.Counter()
 for r in out:
     if r['rule'] == 'R3-SKIP' or r['id'] in dropped: continue
-    g = gl[r['id']][lang]
+    g = gl[r['id']][COL]
     if r['id'] in fix: g, src = fix[r['id']]['glosa'], 'LAB'
     else: src = 'DE'
     st[src] += 1
