@@ -1,0 +1,6302 @@
+[
+ {
+  "infinitivo": {
+   "es": "haber",
+   "cs": "pomocné sloveso • být (existovat)"
+  },
+  "presente": {
+   "es": "yo he · él hay",
+   "cs": "(+ příčestí) · je (existuje)"
+  },
+  "indefinido": {
+   "es": "él hubo",
+   "cs": "bylo"
+  },
+  "imperfecto": {
+   "es": "él había",
+   "cs": "bylo"
+  },
+  "futuro": {
+   "es": "él habrá",
+   "cs": "bude"
+  },
+  "subjuntivo": {
+   "es": "que él haya",
+   "cs": "aby bylo"
+  },
+  "participio": {
+   "es": "habido",
+   "cs": "existující"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abrir",
+   "cs": "otevírat • otevřít"
+  },
+  "presente": {
+   "es": "yo abro · él abre",
+   "cs": "já otevírám · on otevírá"
+  },
+  "indefinido": {
+   "es": "él abrió",
+   "cs": "on otevřel"
+  },
+  "imperfecto": {
+   "es": "él abría",
+   "cs": "on otevíral"
+  },
+  "futuro": {
+   "es": "él abrirá",
+   "cs": "on otevře"
+  },
+  "subjuntivo": {
+   "es": "que él abra",
+   "cs": "aby otevřel"
+  },
+  "participio": {
+   "es": "abierto",
+   "cs": "otevřený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "agradecer",
+   "cs": "děkovat • poděkovat"
+  },
+  "presente": {
+   "es": "yo agradezco · él agradece",
+   "cs": "já děkuji · on děkuje"
+  },
+  "indefinido": {
+   "es": "él agradeció",
+   "cs": "on poděkoval"
+  },
+  "imperfecto": {
+   "es": "él agradecía",
+   "cs": "on děkoval"
+  },
+  "futuro": {
+   "es": "él agradecerá",
+   "cs": "on poděkuje"
+  },
+  "subjuntivo": {
+   "es": "que él agradezca",
+   "cs": "aby poděkoval"
+  },
+  "participio": {
+   "es": "agradecido",
+   "cs": "vděčný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cerrar",
+   "cs": "zavírat • zavřít"
+  },
+  "presente": {
+   "es": "yo cierro · él cierra",
+   "cs": "já zavírám · on zavírá"
+  },
+  "indefinido": {
+   "es": "él cerró",
+   "cs": "on zavřel"
+  },
+  "imperfecto": {
+   "es": "él cerraba",
+   "cs": "on zavíral"
+  },
+  "futuro": {
+   "es": "él cerrará",
+   "cs": "on zavře"
+  },
+  "subjuntivo": {
+   "es": "que él cierre",
+   "cs": "aby zavřel"
+  },
+  "participio": {
+   "es": "cerrado",
+   "cs": "zavřený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comenzar",
+   "cs": "začínat • začít"
+  },
+  "presente": {
+   "es": "yo comienzo · él comienza",
+   "cs": "já začínám · on začíná"
+  },
+  "indefinido": {
+   "es": "él comenzó",
+   "cs": "on začal"
+  },
+  "imperfecto": {
+   "es": "él comenzaba",
+   "cs": "on začínal"
+  },
+  "futuro": {
+   "es": "él comenzará",
+   "cs": "on začne"
+  },
+  "subjuntivo": {
+   "es": "que él comience",
+   "cs": "aby začal"
+  },
+  "participio": {
+   "es": "comenzado",
+   "cs": "zahájený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comer",
+   "cs": "jíst • sníst"
+  },
+  "presente": {
+   "es": "yo como · él come",
+   "cs": "já jím · on jí"
+  },
+  "indefinido": {
+   "es": "él comió",
+   "cs": "on snědl"
+  },
+  "imperfecto": {
+   "es": "él comía",
+   "cs": "on jedl"
+  },
+  "futuro": {
+   "es": "él comerá",
+   "cs": "on sní"
+  },
+  "subjuntivo": {
+   "es": "que él coma",
+   "cs": "aby snědl"
+  },
+  "participio": {
+   "es": "comido",
+   "cs": "snědený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conocer",
+   "cs": "znát • poznat"
+  },
+  "presente": {
+   "es": "yo conozco · él conoce",
+   "cs": "já znám · on zná"
+  },
+  "indefinido": {
+   "es": "él conoció",
+   "cs": "on poznal"
+  },
+  "imperfecto": {
+   "es": "él conocía",
+   "cs": "on znal"
+  },
+  "futuro": {
+   "es": "él conocerá",
+   "cs": "on pozná"
+  },
+  "subjuntivo": {
+   "es": "que él conozca",
+   "cs": "aby znal"
+  },
+  "participio": {
+   "es": "conocido",
+   "cs": "známý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conseguir",
+   "cs": "dosahovat • dosáhnout • získat"
+  },
+  "presente": {
+   "es": "yo consigo · él consigue",
+   "cs": "já dosahuji · on dosahuje"
+  },
+  "indefinido": {
+   "es": "él consiguió",
+   "cs": "on dosáhl"
+  },
+  "imperfecto": {
+   "es": "él conseguía",
+   "cs": "on dosahoval"
+  },
+  "futuro": {
+   "es": "él conseguirá",
+   "cs": "on dosáhne"
+  },
+  "subjuntivo": {
+   "es": "que él consiga",
+   "cs": "aby dosáhl"
+  },
+  "participio": {
+   "es": "conseguido",
+   "cs": "dosažený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "costar",
+   "cs": "stát (o ceně)"
+  },
+  "presente": {
+   "es": "yo cuesto · él cuesta",
+   "cs": "já stojím · to stojí"
+  },
+  "indefinido": {
+   "es": "él costó",
+   "cs": "to stálo"
+  },
+  "imperfecto": {
+   "es": "él costaba",
+   "cs": "to stálo"
+  },
+  "futuro": {
+   "es": "él costará",
+   "cs": "to bude stát"
+  },
+  "subjuntivo": {
+   "es": "que él cueste",
+   "cs": "aby to stálo"
+  },
+  "participio": {
+   "es": "costado",
+   "cs": "který stál"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "creer",
+   "cs": "věřit • myslet si"
+  },
+  "presente": {
+   "es": "yo creo · él cree",
+   "cs": "já věřím · on věří"
+  },
+  "indefinido": {
+   "es": "él creyó",
+   "cs": "on uvěřil"
+  },
+  "imperfecto": {
+   "es": "él creía",
+   "cs": "on věřil"
+  },
+  "futuro": {
+   "es": "él creerá",
+   "cs": "on uvěří"
+  },
+  "subjuntivo": {
+   "es": "que él crea",
+   "cs": "aby věřil"
+  },
+  "participio": {
+   "es": "creído",
+   "cs": "který uvěřil"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dar",
+   "cs": "dávat • dát"
+  },
+  "presente": {
+   "es": "yo doy · él da",
+   "cs": "já dávám · on dává"
+  },
+  "indefinido": {
+   "es": "él dio",
+   "cs": "on dal"
+  },
+  "imperfecto": {
+   "es": "él daba",
+   "cs": "on dával"
+  },
+  "futuro": {
+   "es": "él dará",
+   "cs": "on dá"
+  },
+  "subjuntivo": {
+   "es": "que él dé",
+   "cs": "aby dal"
+  },
+  "participio": {
+   "es": "dado",
+   "cs": "daný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "decir",
+   "cs": "říkat • říct"
+  },
+  "presente": {
+   "es": "yo digo · él dice",
+   "cs": "já říkám · on říká"
+  },
+  "indefinido": {
+   "es": "él dijo",
+   "cs": "on řekl"
+  },
+  "imperfecto": {
+   "es": "él decía",
+   "cs": "on říkal"
+  },
+  "futuro": {
+   "es": "él dirá",
+   "cs": "on řekne"
+  },
+  "subjuntivo": {
+   "es": "que él diga",
+   "cs": "aby řekl"
+  },
+  "participio": {
+   "es": "dicho",
+   "cs": "řečený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dormir",
+   "cs": "spát"
+  },
+  "presente": {
+   "es": "yo duermo · él duerme",
+   "cs": "já spím · on spí"
+  },
+  "indefinido": {
+   "es": "él durmió",
+   "cs": "on si pospal"
+  },
+  "imperfecto": {
+   "es": "él dormía",
+   "cs": "on spal"
+  },
+  "futuro": {
+   "es": "él dormirá",
+   "cs": "on bude spát"
+  },
+  "subjuntivo": {
+   "es": "que él duerma",
+   "cs": "aby spal"
+  },
+  "participio": {
+   "es": "dormido",
+   "cs": "který spal"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "empezar",
+   "cs": "začínat • začít"
+  },
+  "presente": {
+   "es": "yo empiezo · él empieza",
+   "cs": "já začínám · on začíná"
+  },
+  "indefinido": {
+   "es": "él empezó",
+   "cs": "on začal"
+  },
+  "imperfecto": {
+   "es": "él empezaba",
+   "cs": "on začínal"
+  },
+  "futuro": {
+   "es": "él empezará",
+   "cs": "on začne"
+  },
+  "subjuntivo": {
+   "es": "que él empiece",
+   "cs": "aby začal"
+  },
+  "participio": {
+   "es": "empezado",
+   "cs": "zahájený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encontrar",
+   "cs": "nacházet • najít • potkat"
+  },
+  "presente": {
+   "es": "yo encuentro · él encuentra",
+   "cs": "já nacházím · on nachází"
+  },
+  "indefinido": {
+   "es": "él encontró",
+   "cs": "on našel"
+  },
+  "imperfecto": {
+   "es": "él encontraba",
+   "cs": "on nacházel"
+  },
+  "futuro": {
+   "es": "él encontrará",
+   "cs": "on najde"
+  },
+  "subjuntivo": {
+   "es": "que él encuentre",
+   "cs": "aby našel"
+  },
+  "participio": {
+   "es": "encontrado",
+   "cs": "nalezený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entender",
+   "cs": "rozumět • porozumět"
+  },
+  "presente": {
+   "es": "yo entiendo · él entiende",
+   "cs": "já rozumím · on rozumí"
+  },
+  "indefinido": {
+   "es": "él entendió",
+   "cs": "on porozuměl"
+  },
+  "imperfecto": {
+   "es": "él entendía",
+   "cs": "on rozuměl"
+  },
+  "futuro": {
+   "es": "él entenderá",
+   "cs": "on porozumí"
+  },
+  "subjuntivo": {
+   "es": "que él entienda",
+   "cs": "aby porozuměl"
+  },
+  "participio": {
+   "es": "entendido",
+   "cs": "pochopený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "escribir",
+   "cs": "psát • napsat"
+  },
+  "presente": {
+   "es": "yo escribo · él escribe",
+   "cs": "já píšu · on píše"
+  },
+  "indefinido": {
+   "es": "él escribió",
+   "cs": "on napsal"
+  },
+  "imperfecto": {
+   "es": "él escribía",
+   "cs": "on psal"
+  },
+  "futuro": {
+   "es": "él escribirá",
+   "cs": "on napíše"
+  },
+  "subjuntivo": {
+   "es": "que él escriba",
+   "cs": "aby napsal"
+  },
+  "participio": {
+   "es": "escrito",
+   "cs": "napsaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estar",
+   "cs": "být (o místě, stavu) • nacházet se"
+  },
+  "presente": {
+   "es": "yo estoy · él está",
+   "cs": "já jsem · on je"
+  },
+  "indefinido": {
+   "es": "él estuvo",
+   "cs": "on byl"
+  },
+  "imperfecto": {
+   "es": "él estaba",
+   "cs": "on byl"
+  },
+  "futuro": {
+   "es": "él estará",
+   "cs": "on bude"
+  },
+  "subjuntivo": {
+   "es": "que él esté",
+   "cs": "aby byl"
+  },
+  "participio": {
+   "es": "estado",
+   "cs": "který se nacházel"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hablar",
+   "cs": "mluvit • hovořit"
+  },
+  "presente": {
+   "es": "yo hablo · él habla",
+   "cs": "já mluvím · on mluví"
+  },
+  "indefinido": {
+   "es": "él habló",
+   "cs": "on promluvil"
+  },
+  "imperfecto": {
+   "es": "él hablaba",
+   "cs": "on mluvil"
+  },
+  "futuro": {
+   "es": "él hablará",
+   "cs": "on bude mluvit"
+  },
+  "subjuntivo": {
+   "es": "que él hable",
+   "cs": "aby mluvil"
+  },
+  "participio": {
+   "es": "hablado",
+   "cs": "mluvený (o jazyce)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hacer",
+   "cs": "dělat • udělat"
+  },
+  "presente": {
+   "es": "yo hago · él hace",
+   "cs": "já dělám · on dělá"
+  },
+  "indefinido": {
+   "es": "él hizo",
+   "cs": "on udělal"
+  },
+  "imperfecto": {
+   "es": "él hacía",
+   "cs": "on dělal"
+  },
+  "futuro": {
+   "es": "él hará",
+   "cs": "on udělá"
+  },
+  "subjuntivo": {
+   "es": "que él haga",
+   "cs": "aby udělal"
+  },
+  "participio": {
+   "es": "hecho",
+   "cs": "udělaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ir",
+   "cs": "jít • jet"
+  },
+  "presente": {
+   "es": "yo voy · él va",
+   "cs": "já jdu · on jde"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "cs": "on šel"
+  },
+  "imperfecto": {
+   "es": "él iba",
+   "cs": "on chodil"
+  },
+  "futuro": {
+   "es": "él irá",
+   "cs": "on půjde"
+  },
+  "subjuntivo": {
+   "es": "que él vaya",
+   "cs": "aby šel"
+  },
+  "participio": {
+   "es": "ido",
+   "cs": "který šel"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "jugar",
+   "cs": "hrát • zahrát si"
+  },
+  "presente": {
+   "es": "yo juego · él juega",
+   "cs": "já hraji · on hraje"
+  },
+  "indefinido": {
+   "es": "él jugó",
+   "cs": "on si zahrál"
+  },
+  "imperfecto": {
+   "es": "él jugaba",
+   "cs": "on hrál"
+  },
+  "futuro": {
+   "es": "él jugará",
+   "cs": "on si zahraje"
+  },
+  "subjuntivo": {
+   "es": "que él juegue",
+   "cs": "aby si zahrál"
+  },
+  "participio": {
+   "es": "jugado",
+   "cs": "odehraný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "leer",
+   "cs": "číst • přečíst"
+  },
+  "presente": {
+   "es": "yo leo · él lee",
+   "cs": "já čtu · on čte"
+  },
+  "indefinido": {
+   "es": "él leyó",
+   "cs": "on přečetl"
+  },
+  "imperfecto": {
+   "es": "él leía",
+   "cs": "on četl"
+  },
+  "futuro": {
+   "es": "él leerá",
+   "cs": "on přečte"
+  },
+  "subjuntivo": {
+   "es": "que él lea",
+   "cs": "aby přečetl"
+  },
+  "participio": {
+   "es": "leído",
+   "cs": "přečtený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "llover",
+   "cs": "pršet"
+  },
+  "presente": {
+   "es": "llueve",
+   "cs": "prší"
+  },
+  "indefinido": {
+   "es": "llovió",
+   "cs": "zapršelo"
+  },
+  "imperfecto": {
+   "es": "llovía",
+   "cs": "pršelo"
+  },
+  "futuro": {
+   "es": "lloverá",
+   "cs": "bude pršet"
+  },
+  "subjuntivo": {
+   "es": "que llueva",
+   "cs": "aby pršelo"
+  },
+  "participio": {
+   "es": "llovido",
+   "cs": "který spadl (o dešti)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "nevar",
+   "cs": "sněžit"
+  },
+  "presente": {
+   "es": "nieva",
+   "cs": "sněží"
+  },
+  "indefinido": {
+   "es": "nevó",
+   "cs": "nasněžilo"
+  },
+  "imperfecto": {
+   "es": "nevaba",
+   "cs": "sněžilo"
+  },
+  "futuro": {
+   "es": "nevará",
+   "cs": "bude sněžit"
+  },
+  "subjuntivo": {
+   "es": "que nieve",
+   "cs": "aby sněžilo"
+  },
+  "participio": {
+   "es": "nevado",
+   "cs": "napadaný (o sněhu)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oír",
+   "cs": "slyšet • uslyšet"
+  },
+  "presente": {
+   "es": "yo oigo · él oye",
+   "cs": "já slyším · on slyší"
+  },
+  "indefinido": {
+   "es": "él oyó",
+   "cs": "on uslyšel"
+  },
+  "imperfecto": {
+   "es": "él oía",
+   "cs": "on slyšel"
+  },
+  "futuro": {
+   "es": "él oirá",
+   "cs": "on uslyší"
+  },
+  "subjuntivo": {
+   "es": "que él oiga",
+   "cs": "aby uslyšel"
+  },
+  "participio": {
+   "es": "oído",
+   "cs": "slyšený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pedir",
+   "cs": "prosit • požádat • objednat"
+  },
+  "presente": {
+   "es": "yo pido · él pide",
+   "cs": "já prosím · on prosí"
+  },
+  "indefinido": {
+   "es": "él pidió",
+   "cs": "on požádal"
+  },
+  "imperfecto": {
+   "es": "él pedía",
+   "cs": "on prosil"
+  },
+  "futuro": {
+   "es": "él pedirá",
+   "cs": "on požádá"
+  },
+  "subjuntivo": {
+   "es": "que él pida",
+   "cs": "aby požádal"
+  },
+  "participio": {
+   "es": "pedido",
+   "cs": "objednaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pensar",
+   "cs": "myslet • pomyslet"
+  },
+  "presente": {
+   "es": "yo pienso · él piensa",
+   "cs": "já myslím · on myslí"
+  },
+  "indefinido": {
+   "es": "él pensó",
+   "cs": "on pomyslel"
+  },
+  "imperfecto": {
+   "es": "él pensaba",
+   "cs": "on myslel"
+  },
+  "futuro": {
+   "es": "él pensará",
+   "cs": "on pomyslí"
+  },
+  "subjuntivo": {
+   "es": "que él piense",
+   "cs": "aby pomyslel"
+  },
+  "participio": {
+   "es": "pensado",
+   "cs": "promyšlený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perder",
+   "cs": "ztrácet • ztratit • prohrát"
+  },
+  "presente": {
+   "es": "yo pierdo · él pierde",
+   "cs": "já ztrácím · on ztrácí"
+  },
+  "indefinido": {
+   "es": "él perdió",
+   "cs": "on ztratil"
+  },
+  "imperfecto": {
+   "es": "él perdía",
+   "cs": "on ztrácel"
+  },
+  "futuro": {
+   "es": "él perderá",
+   "cs": "on ztratí"
+  },
+  "subjuntivo": {
+   "es": "que él pierda",
+   "cs": "aby ztratil"
+  },
+  "participio": {
+   "es": "perdido",
+   "cs": "ztracený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poder",
+   "cs": "moci • dokázat"
+  },
+  "presente": {
+   "es": "yo puedo · él puede",
+   "cs": "já mohu · on může"
+  },
+  "indefinido": {
+   "es": "él pudo",
+   "cs": "on dokázal"
+  },
+  "imperfecto": {
+   "es": "él podía",
+   "cs": "on mohl"
+  },
+  "futuro": {
+   "es": "él podrá",
+   "cs": "on bude moci"
+  },
+  "subjuntivo": {
+   "es": "que él pueda",
+   "cs": "aby mohl"
+  },
+  "participio": {
+   "es": "podido",
+   "cs": "který dokázal"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poner",
+   "cs": "klást • položit • postavit"
+  },
+  "presente": {
+   "es": "yo pongo · él pone",
+   "cs": "já kladu · on klade"
+  },
+  "indefinido": {
+   "es": "él puso",
+   "cs": "on položil"
+  },
+  "imperfecto": {
+   "es": "él ponía",
+   "cs": "on kladl"
+  },
+  "futuro": {
+   "es": "él pondrá",
+   "cs": "on položí"
+  },
+  "subjuntivo": {
+   "es": "que él ponga",
+   "cs": "aby položil"
+  },
+  "participio": {
+   "es": "puesto",
+   "cs": "položený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "probar",
+   "cs": "zkoušet • vyzkoušet • ochutnat"
+  },
+  "presente": {
+   "es": "yo pruebo · él prueba",
+   "cs": "já zkouším · on zkouší"
+  },
+  "indefinido": {
+   "es": "él probó",
+   "cs": "on vyzkoušel"
+  },
+  "imperfecto": {
+   "es": "él probaba",
+   "cs": "on zkoušel"
+  },
+  "futuro": {
+   "es": "él probará",
+   "cs": "on vyzkouší"
+  },
+  "subjuntivo": {
+   "es": "que él pruebe",
+   "cs": "aby vyzkoušel"
+  },
+  "participio": {
+   "es": "probado",
+   "cs": "vyzkoušený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "querer",
+   "cs": "chtít • milovat"
+  },
+  "presente": {
+   "es": "yo quiero · él quiere",
+   "cs": "já chci · on chce"
+  },
+  "indefinido": {
+   "es": "él quiso",
+   "cs": "on chtěl (pokusil se)"
+  },
+  "imperfecto": {
+   "es": "él quería",
+   "cs": "on chtěl"
+  },
+  "futuro": {
+   "es": "él querrá",
+   "cs": "on bude chtít"
+  },
+  "subjuntivo": {
+   "es": "que él quiera",
+   "cs": "aby chtěl"
+  },
+  "participio": {
+   "es": "querido",
+   "cs": "milovaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reír",
+   "cs": "smát se"
+  },
+  "presente": {
+   "es": "yo río · él ríe",
+   "cs": "já se směji · on se směje"
+  },
+  "indefinido": {
+   "es": "él rio",
+   "cs": "on se zasmál"
+  },
+  "imperfecto": {
+   "es": "él reía",
+   "cs": "on se smál"
+  },
+  "futuro": {
+   "es": "él reirá",
+   "cs": "on se bude smát"
+  },
+  "subjuntivo": {
+   "es": "que él ría",
+   "cs": "aby se smál"
+  },
+  "participio": {
+   "es": "reído",
+   "cs": "který se smál"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "saber",
+   "cs": "vědět • umět"
+  },
+  "presente": {
+   "es": "yo sé · él sabe",
+   "cs": "já vím · on ví"
+  },
+  "indefinido": {
+   "es": "él supo",
+   "cs": "on se dozvěděl"
+  },
+  "imperfecto": {
+   "es": "él sabía",
+   "cs": "on věděl"
+  },
+  "futuro": {
+   "es": "él sabrá",
+   "cs": "on bude vědět"
+  },
+  "subjuntivo": {
+   "es": "que él sepa",
+   "cs": "aby věděl"
+  },
+  "participio": {
+   "es": "sabido",
+   "cs": "známý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ser",
+   "cs": "být"
+  },
+  "presente": {
+   "es": "yo soy · él es",
+   "cs": "já jsem · on je"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "cs": "on byl"
+  },
+  "imperfecto": {
+   "es": "él era",
+   "cs": "on byl"
+  },
+  "futuro": {
+   "es": "él será",
+   "cs": "on bude"
+  },
+  "subjuntivo": {
+   "es": "que él sea",
+   "cs": "aby byl"
+  },
+  "participio": {
+   "es": "sido",
+   "cs": "který byl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "servir",
+   "cs": "sloužit • podávat (jídlo) • hodit se"
+  },
+  "presente": {
+   "es": "yo sirvo · él sirve",
+   "cs": "já sloužím · on slouží"
+  },
+  "indefinido": {
+   "es": "él sirvió",
+   "cs": "on posloužil"
+  },
+  "imperfecto": {
+   "es": "él servía",
+   "cs": "on sloužil"
+  },
+  "futuro": {
+   "es": "él servirá",
+   "cs": "on poslouží"
+  },
+  "subjuntivo": {
+   "es": "que él sirva",
+   "cs": "aby sloužil"
+  },
+  "participio": {
+   "es": "servido",
+   "cs": "podávaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonreír",
+   "cs": "usmívat se • usmát se"
+  },
+  "presente": {
+   "es": "yo sonrío · él sonríe",
+   "cs": "já se usmívám · on se usmívá"
+  },
+  "indefinido": {
+   "es": "él sonrió",
+   "cs": "on se usmál"
+  },
+  "imperfecto": {
+   "es": "él sonreía",
+   "cs": "on se usmíval"
+  },
+  "futuro": {
+   "es": "él sonreirá",
+   "cs": "on se usměje"
+  },
+  "subjuntivo": {
+   "es": "que él sonría",
+   "cs": "aby se usmál"
+  },
+  "participio": {
+   "es": "sonreído",
+   "cs": "který se usmál"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sostener",
+   "cs": "držet • podpírat"
+  },
+  "presente": {
+   "es": "yo sostengo · él sostiene",
+   "cs": "já držím · on drží"
+  },
+  "indefinido": {
+   "es": "él sostuvo",
+   "cs": "on podržel"
+  },
+  "imperfecto": {
+   "es": "él sostenía",
+   "cs": "on držel"
+  },
+  "futuro": {
+   "es": "él sostendrá",
+   "cs": "on bude držet"
+  },
+  "subjuntivo": {
+   "es": "que él sostenga",
+   "cs": "aby držel"
+  },
+  "participio": {
+   "es": "sostenido",
+   "cs": "podpíraný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tener",
+   "cs": "mít • držet"
+  },
+  "presente": {
+   "es": "yo tengo · él tiene",
+   "cs": "já mám · on má"
+  },
+  "indefinido": {
+   "es": "él tuvo",
+   "cs": "on měl"
+  },
+  "imperfecto": {
+   "es": "él tenía",
+   "cs": "on měl"
+  },
+  "futuro": {
+   "es": "él tendrá",
+   "cs": "on bude mít"
+  },
+  "subjuntivo": {
+   "es": "que él tenga",
+   "cs": "aby měl"
+  },
+  "participio": {
+   "es": "tenido",
+   "cs": "který měl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traer",
+   "cs": "přinášet • přinést"
+  },
+  "presente": {
+   "es": "yo traigo · él trae",
+   "cs": "já přináším · on přináší"
+  },
+  "indefinido": {
+   "es": "él trajo",
+   "cs": "on přinesl"
+  },
+  "imperfecto": {
+   "es": "él traía",
+   "cs": "on přinášel"
+  },
+  "futuro": {
+   "es": "él traerá",
+   "cs": "on přinese"
+  },
+  "subjuntivo": {
+   "es": "que él traiga",
+   "cs": "aby přinesl"
+  },
+  "participio": {
+   "es": "traído",
+   "cs": "přinesený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "transferir",
+   "cs": "převádět • převést (peníze) • přenášet"
+  },
+  "presente": {
+   "es": "yo transfiero · él transfiere",
+   "cs": "já převádím · on převádí"
+  },
+  "indefinido": {
+   "es": "él transfirió",
+   "cs": "on převedl"
+  },
+  "imperfecto": {
+   "es": "él transfería",
+   "cs": "on převáděl"
+  },
+  "futuro": {
+   "es": "él transferirá",
+   "cs": "on převede"
+  },
+  "subjuntivo": {
+   "es": "que él transfiera",
+   "cs": "aby převedl"
+  },
+  "participio": {
+   "es": "transferido",
+   "cs": "převedený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "venir",
+   "cs": "přicházet • přijít"
+  },
+  "presente": {
+   "es": "yo vengo · él viene",
+   "cs": "já přicházím · on přichází"
+  },
+  "indefinido": {
+   "es": "él vino",
+   "cs": "on přišel"
+  },
+  "imperfecto": {
+   "es": "él venía",
+   "cs": "on přicházel"
+  },
+  "futuro": {
+   "es": "él vendrá",
+   "cs": "on přijde"
+  },
+  "subjuntivo": {
+   "es": "que él venga",
+   "cs": "aby přišel"
+  },
+  "participio": {
+   "es": "venido",
+   "cs": "který přišel"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ver",
+   "cs": "vidět • uvidět"
+  },
+  "presente": {
+   "es": "yo veo · él ve",
+   "cs": "já vidím · on vidí"
+  },
+  "indefinido": {
+   "es": "él vio",
+   "cs": "on uviděl"
+  },
+  "imperfecto": {
+   "es": "él veía",
+   "cs": "on viděl"
+  },
+  "futuro": {
+   "es": "él verá",
+   "cs": "on uvidí"
+  },
+  "subjuntivo": {
+   "es": "que él vea",
+   "cs": "aby uviděl"
+  },
+  "participio": {
+   "es": "visto",
+   "cs": "viděný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vivir",
+   "cs": "žít • bydlet"
+  },
+  "presente": {
+   "es": "yo vivo · él vive",
+   "cs": "já žiji · on žije"
+  },
+  "indefinido": {
+   "es": "él vivió",
+   "cs": "on prožil"
+  },
+  "imperfecto": {
+   "es": "él vivía",
+   "cs": "on žil"
+  },
+  "futuro": {
+   "es": "él vivirá",
+   "cs": "on bude žít"
+  },
+  "subjuntivo": {
+   "es": "que él viva",
+   "cs": "aby žil"
+  },
+  "participio": {
+   "es": "vivido",
+   "cs": "prožitý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volar",
+   "cs": "létat • letět"
+  },
+  "presente": {
+   "es": "yo vuelo · él vuela",
+   "cs": "já letím · on letí"
+  },
+  "indefinido": {
+   "es": "él voló",
+   "cs": "on odletěl"
+  },
+  "imperfecto": {
+   "es": "él volaba",
+   "cs": "on letěl"
+  },
+  "futuro": {
+   "es": "él volará",
+   "cs": "on poletí"
+  },
+  "subjuntivo": {
+   "es": "que él vuele",
+   "cs": "aby letěl"
+  },
+  "participio": {
+   "es": "volado",
+   "cs": "který letěl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "advertir",
+   "cs": "upozorňovat • upozornit • všimnout si"
+  },
+  "presente": {
+   "es": "yo advierto · él advierte",
+   "cs": "já upozorňuji · on upozorňuje"
+  },
+  "indefinido": {
+   "es": "él advirtió",
+   "cs": "on upozornil"
+  },
+  "imperfecto": {
+   "es": "él advertía",
+   "cs": "on upozorňoval"
+  },
+  "futuro": {
+   "es": "él advertirá",
+   "cs": "on upozorní"
+  },
+  "subjuntivo": {
+   "es": "que él advierta",
+   "cs": "aby upozornil"
+  },
+  "participio": {
+   "es": "advertido",
+   "cs": "upozorněný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aparecer",
+   "cs": "objevovat se • objevit se"
+  },
+  "presente": {
+   "es": "yo aparezco · él aparece",
+   "cs": "já se objevuji · on se objevuje"
+  },
+  "indefinido": {
+   "es": "él apareció",
+   "cs": "on se objevil"
+  },
+  "imperfecto": {
+   "es": "él aparecía",
+   "cs": "on se objevoval"
+  },
+  "futuro": {
+   "es": "él aparecerá",
+   "cs": "on se objeví"
+  },
+  "subjuntivo": {
+   "es": "que él aparezca",
+   "cs": "aby se objevil"
+  },
+  "participio": {
+   "es": "aparecido",
+   "cs": "který se objevil"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atender",
+   "cs": "obsluhovat • obsloužit • věnovat se"
+  },
+  "presente": {
+   "es": "yo atiendo · él atiende",
+   "cs": "já obsluhuji · on obsluhuje"
+  },
+  "indefinido": {
+   "es": "él atendió",
+   "cs": "on obsloužil"
+  },
+  "imperfecto": {
+   "es": "él atendía",
+   "cs": "on obsluhoval"
+  },
+  "futuro": {
+   "es": "él atenderá",
+   "cs": "on obslouží"
+  },
+  "subjuntivo": {
+   "es": "que él atienda",
+   "cs": "aby obsloužil"
+  },
+  "participio": {
+   "es": "atendido",
+   "cs": "obsloužený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "avergonzarse",
+   "cs": "stydět se • zastydět se"
+  },
+  "presente": {
+   "es": "yo me avergüenzo · él se avergüenza",
+   "cs": "já se stydím · on se stydí"
+  },
+  "indefinido": {
+   "es": "él se avergonzó",
+   "cs": "on se zastyděl"
+  },
+  "imperfecto": {
+   "es": "él se avergonzaba",
+   "cs": "on se styděl"
+  },
+  "futuro": {
+   "es": "él se avergonzará",
+   "cs": "on se bude stydět"
+  },
+  "subjuntivo": {
+   "es": "que él se avergüence",
+   "cs": "aby se styděl"
+  },
+  "participio": {
+   "es": "avergonzado",
+   "cs": "zahanbený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "caer",
+   "cs": "padat • spadnout"
+  },
+  "presente": {
+   "es": "yo caigo · él cae",
+   "cs": "já padám · on padá"
+  },
+  "indefinido": {
+   "es": "él cayó",
+   "cs": "on spadl"
+  },
+  "imperfecto": {
+   "es": "él caía",
+   "cs": "on padal"
+  },
+  "futuro": {
+   "es": "él caerá",
+   "cs": "on spadne"
+  },
+  "subjuntivo": {
+   "es": "que él caiga",
+   "cs": "aby spadl"
+  },
+  "participio": {
+   "es": "caído",
+   "cs": "padlý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "calentar",
+   "cs": "hřát • ohřívat • ohřát"
+  },
+  "presente": {
+   "es": "yo caliento · él calienta",
+   "cs": "já hřeji · on hřeje"
+  },
+  "indefinido": {
+   "es": "él calentó",
+   "cs": "on ohřál"
+  },
+  "imperfecto": {
+   "es": "él calentaba",
+   "cs": "on hřál"
+  },
+  "futuro": {
+   "es": "él calentará",
+   "cs": "on ohřeje"
+  },
+  "subjuntivo": {
+   "es": "que él caliente",
+   "cs": "aby ohřál"
+  },
+  "participio": {
+   "es": "calentado",
+   "cs": "ohřátý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "colgar",
+   "cs": "věšet • pověsit • zavěsit (telefon)"
+  },
+  "presente": {
+   "es": "yo cuelgo · él cuelga",
+   "cs": "já věším · on věší"
+  },
+  "indefinido": {
+   "es": "él colgó",
+   "cs": "on pověsil"
+  },
+  "imperfecto": {
+   "es": "él colgaba",
+   "cs": "on věšel"
+  },
+  "futuro": {
+   "es": "él colgará",
+   "cs": "on pověsí"
+  },
+  "subjuntivo": {
+   "es": "que él cuelgue",
+   "cs": "aby pověsil"
+  },
+  "participio": {
+   "es": "colgado",
+   "cs": "pověšený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comprobar",
+   "cs": "kontrolovat • zkontrolovat"
+  },
+  "presente": {
+   "es": "yo compruebo · él comprueba",
+   "cs": "já kontroluji · on kontroluje"
+  },
+  "indefinido": {
+   "es": "él comprobó",
+   "cs": "on zkontroloval"
+  },
+  "imperfecto": {
+   "es": "él comprobaba",
+   "cs": "on kontroloval"
+  },
+  "futuro": {
+   "es": "él comprobará",
+   "cs": "on zkontroluje"
+  },
+  "subjuntivo": {
+   "es": "que él compruebe",
+   "cs": "aby zkontroloval"
+  },
+  "participio": {
+   "es": "comprobado",
+   "cs": "zkontrolovaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concluir",
+   "cs": "končit • ukončit • vyvodit"
+  },
+  "presente": {
+   "es": "yo concluyo · él concluye",
+   "cs": "já končím · on končí"
+  },
+  "indefinido": {
+   "es": "él concluyó",
+   "cs": "on ukončil"
+  },
+  "imperfecto": {
+   "es": "él concluía",
+   "cs": "on končil"
+  },
+  "futuro": {
+   "es": "él concluirá",
+   "cs": "on ukončí"
+  },
+  "subjuntivo": {
+   "es": "que él concluya",
+   "cs": "aby ukončil"
+  },
+  "participio": {
+   "es": "concluido",
+   "cs": "ukončený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conducir",
+   "cs": "řídit (auto) • vést"
+  },
+  "presente": {
+   "es": "yo conduzco · él conduce",
+   "cs": "já řídím · on řídí"
+  },
+  "indefinido": {
+   "es": "él condujo",
+   "cs": "on řídil"
+  },
+  "imperfecto": {
+   "es": "él conducía",
+   "cs": "on řídil"
+  },
+  "futuro": {
+   "es": "él conducirá",
+   "cs": "on bude řídit"
+  },
+  "subjuntivo": {
+   "es": "que él conduzca",
+   "cs": "aby řídil"
+  },
+  "participio": {
+   "es": "conducido",
+   "cs": "řízený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "construir",
+   "cs": "stavět • postavit"
+  },
+  "presente": {
+   "es": "yo construyo · él construye",
+   "cs": "já stavím · on staví"
+  },
+  "indefinido": {
+   "es": "él construyó",
+   "cs": "on postavil"
+  },
+  "imperfecto": {
+   "es": "él construía",
+   "cs": "on stavěl"
+  },
+  "futuro": {
+   "es": "él construirá",
+   "cs": "on postaví"
+  },
+  "subjuntivo": {
+   "es": "que él construya",
+   "cs": "aby postavil"
+  },
+  "participio": {
+   "es": "construido",
+   "cs": "postavený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contar",
+   "cs": "vyprávět • povědět • počítat"
+  },
+  "presente": {
+   "es": "yo cuento · él cuenta",
+   "cs": "já vyprávím · on vypráví"
+  },
+  "indefinido": {
+   "es": "él contó",
+   "cs": "on pověděl"
+  },
+  "imperfecto": {
+   "es": "él contaba",
+   "cs": "on vyprávěl"
+  },
+  "futuro": {
+   "es": "él contará",
+   "cs": "on poví"
+  },
+  "subjuntivo": {
+   "es": "que él cuente",
+   "cs": "aby pověděl"
+  },
+  "participio": {
+   "es": "contado",
+   "cs": "vyprávěný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "crecer",
+   "cs": "růst • vyrůst"
+  },
+  "presente": {
+   "es": "yo crezco · él crece",
+   "cs": "já rostu · on roste"
+  },
+  "indefinido": {
+   "es": "él creció",
+   "cs": "on vyrostl"
+  },
+  "imperfecto": {
+   "es": "él crecía",
+   "cs": "on rostl"
+  },
+  "futuro": {
+   "es": "él crecerá",
+   "cs": "on vyroste"
+  },
+  "subjuntivo": {
+   "es": "que él crezca",
+   "cs": "aby rostl"
+  },
+  "participio": {
+   "es": "crecido",
+   "cs": "vzrostlý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desaparecer",
+   "cs": "mizet • zmizet"
+  },
+  "presente": {
+   "es": "yo desaparezco · él desaparece",
+   "cs": "já mizím · on mizí"
+  },
+  "indefinido": {
+   "es": "él desapareció",
+   "cs": "on zmizel"
+  },
+  "imperfecto": {
+   "es": "él desaparecía",
+   "cs": "on mizel"
+  },
+  "futuro": {
+   "es": "él desaparecerá",
+   "cs": "on zmizí"
+  },
+  "subjuntivo": {
+   "es": "que él desaparezca",
+   "cs": "aby zmizel"
+  },
+  "participio": {
+   "es": "desaparecido",
+   "cs": "zmizelý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "describir",
+   "cs": "popisovat • popsat"
+  },
+  "presente": {
+   "es": "yo describo · él describe",
+   "cs": "já popisuji · on popisuje"
+  },
+  "indefinido": {
+   "es": "él describió",
+   "cs": "on popsal"
+  },
+  "imperfecto": {
+   "es": "él describía",
+   "cs": "on popisoval"
+  },
+  "futuro": {
+   "es": "él describirá",
+   "cs": "on popíše"
+  },
+  "subjuntivo": {
+   "es": "que él describa",
+   "cs": "aby popsal"
+  },
+  "participio": {
+   "es": "descrito",
+   "cs": "popsaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descubrir",
+   "cs": "objevovat • objevit"
+  },
+  "presente": {
+   "es": "yo descubro · él descubre",
+   "cs": "já objevuji · on objevuje"
+  },
+  "indefinido": {
+   "es": "él descubrió",
+   "cs": "on objevil"
+  },
+  "imperfecto": {
+   "es": "él descubría",
+   "cs": "on objevoval"
+  },
+  "futuro": {
+   "es": "él descubrirá",
+   "cs": "on objeví"
+  },
+  "subjuntivo": {
+   "es": "que él descubra",
+   "cs": "aby objevil"
+  },
+  "participio": {
+   "es": "descubierto",
+   "cs": "objevený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenterrar",
+   "cs": "vykopávat • vykopat"
+  },
+  "presente": {
+   "es": "yo desentierro · él desentierra",
+   "cs": "já vykopávám · on vykopává"
+  },
+  "indefinido": {
+   "es": "él desenterró",
+   "cs": "on vykopal"
+  },
+  "imperfecto": {
+   "es": "él desenterraba",
+   "cs": "on vykopával"
+  },
+  "futuro": {
+   "es": "él desenterrará",
+   "cs": "on vykope"
+  },
+  "subjuntivo": {
+   "es": "que él desentierre",
+   "cs": "aby vykopal"
+  },
+  "participio": {
+   "es": "desenterrado",
+   "cs": "vykopaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despedirse",
+   "cs": "loučit se • rozloučit se"
+  },
+  "presente": {
+   "es": "yo me despido · él se despide",
+   "cs": "já se loučím · on se loučí"
+  },
+  "indefinido": {
+   "es": "él se despidió",
+   "cs": "on se rozloučil"
+  },
+  "imperfecto": {
+   "es": "él se despedía",
+   "cs": "on se loučil"
+  },
+  "futuro": {
+   "es": "él se despedirá",
+   "cs": "on se rozloučí"
+  },
+  "subjuntivo": {
+   "es": "que él se despida",
+   "cs": "aby se rozloučil"
+  },
+  "participio": {
+   "es": "despedido",
+   "cs": "který se rozloučil"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despertar",
+   "cs": "budit • vzbudit"
+  },
+  "presente": {
+   "es": "yo despierto · él despierta",
+   "cs": "já budím · on budí"
+  },
+  "indefinido": {
+   "es": "él despertó",
+   "cs": "on vzbudil"
+  },
+  "imperfecto": {
+   "es": "él despertaba",
+   "cs": "on budil"
+  },
+  "futuro": {
+   "es": "él despertará",
+   "cs": "on vzbudí"
+  },
+  "subjuntivo": {
+   "es": "que él despierte",
+   "cs": "aby vzbudil"
+  },
+  "participio": {
+   "es": "despertado",
+   "cs": "probuzený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desvestirse",
+   "cs": "svlékat se • svléknout se"
+  },
+  "presente": {
+   "es": "yo me desvisto · él se desviste",
+   "cs": "já se svlékám · on se svléká"
+  },
+  "indefinido": {
+   "es": "él se desvistió",
+   "cs": "on se svlékl"
+  },
+  "imperfecto": {
+   "es": "él se desvestía",
+   "cs": "on se svlékal"
+  },
+  "futuro": {
+   "es": "él se desvestirá",
+   "cs": "on se svlékne"
+  },
+  "subjuntivo": {
+   "es": "que él se desvista",
+   "cs": "aby se svlékl"
+  },
+  "participio": {
+   "es": "desvestido",
+   "cs": "svlečený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "detener",
+   "cs": "zastavovat • zastavit • zatknout"
+  },
+  "presente": {
+   "es": "yo detengo · él detiene",
+   "cs": "já zastavuji · on zastavuje"
+  },
+  "indefinido": {
+   "es": "él detuvo",
+   "cs": "on zastavil"
+  },
+  "imperfecto": {
+   "es": "él detenía",
+   "cs": "on zastavoval"
+  },
+  "futuro": {
+   "es": "él detendrá",
+   "cs": "on zastaví"
+  },
+  "subjuntivo": {
+   "es": "que él detenga",
+   "cs": "aby zastavil"
+  },
+  "participio": {
+   "es": "detenido",
+   "cs": "zadržený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "devolver",
+   "cs": "vracet • vrátit"
+  },
+  "presente": {
+   "es": "yo devuelvo · él devuelve",
+   "cs": "já vracím · on vrací"
+  },
+  "indefinido": {
+   "es": "él devolvió",
+   "cs": "on vrátil"
+  },
+  "imperfecto": {
+   "es": "él devolvía",
+   "cs": "on vracel"
+  },
+  "futuro": {
+   "es": "él devolverá",
+   "cs": "on vrátí"
+  },
+  "subjuntivo": {
+   "es": "que él devuelva",
+   "cs": "aby vrátil"
+  },
+  "participio": {
+   "es": "devuelto",
+   "cs": "vrácený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "disolver",
+   "cs": "rozpouštět • rozpustit"
+  },
+  "presente": {
+   "es": "yo disuelvo · él disuelve",
+   "cs": "já rozpouštím · on rozpouští"
+  },
+  "indefinido": {
+   "es": "él disolvió",
+   "cs": "on rozpustil"
+  },
+  "imperfecto": {
+   "es": "él disolvía",
+   "cs": "on rozpouštěl"
+  },
+  "futuro": {
+   "es": "él disolverá",
+   "cs": "on rozpustí"
+  },
+  "subjuntivo": {
+   "es": "que él disuelva",
+   "cs": "aby rozpustil"
+  },
+  "participio": {
+   "es": "disuelto",
+   "cs": "rozpuštěný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "doler",
+   "cs": "bolet"
+  },
+  "presente": {
+   "es": "le duele",
+   "cs": "bolí ho"
+  },
+  "indefinido": {
+   "es": "le dolió",
+   "cs": "rozbolelo ho to"
+  },
+  "imperfecto": {
+   "es": "le dolía",
+   "cs": "bolelo ho to"
+  },
+  "futuro": {
+   "es": "le dolerá",
+   "cs": "bude ho to bolet"
+  },
+  "subjuntivo": {
+   "es": "que le duela",
+   "cs": "aby ho to bolelo"
+  },
+  "participio": {
+   "es": "dolido",
+   "cs": "dotčený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "elegir",
+   "cs": "vybírat • vybrat"
+  },
+  "presente": {
+   "es": "yo elijo · él elige",
+   "cs": "já vybírám · on vybírá"
+  },
+  "indefinido": {
+   "es": "él eligió",
+   "cs": "on vybral"
+  },
+  "imperfecto": {
+   "es": "él elegía",
+   "cs": "on vybíral"
+  },
+  "futuro": {
+   "es": "él elegirá",
+   "cs": "on vybere"
+  },
+  "subjuntivo": {
+   "es": "que él elija",
+   "cs": "aby vybral"
+  },
+  "participio": {
+   "es": "elegido",
+   "cs": "vybraný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encender",
+   "cs": "zapínat • zapnout • zapálit"
+  },
+  "presente": {
+   "es": "yo enciendo · él enciende",
+   "cs": "já zapínám · on zapíná"
+  },
+  "indefinido": {
+   "es": "él encendió",
+   "cs": "on zapnul"
+  },
+  "imperfecto": {
+   "es": "él encendía",
+   "cs": "on zapínal"
+  },
+  "futuro": {
+   "es": "él encenderá",
+   "cs": "on zapne"
+  },
+  "subjuntivo": {
+   "es": "que él encienda",
+   "cs": "aby zapnul"
+  },
+  "participio": {
+   "es": "encendido",
+   "cs": "zapnutý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entumecerse",
+   "cs": "tuhnout • ztuhnout • trnout"
+  },
+  "presente": {
+   "es": "yo me entumezco · él se entumece",
+   "cs": "já tuhnu · on tuhne"
+  },
+  "indefinido": {
+   "es": "él se entumeció",
+   "cs": "on ztuhl"
+  },
+  "imperfecto": {
+   "es": "él se entumecía",
+   "cs": "on tuhl"
+  },
+  "futuro": {
+   "es": "él se entumecerá",
+   "cs": "on ztuhne"
+  },
+  "subjuntivo": {
+   "es": "que él se entumezca",
+   "cs": "aby ztuhl"
+  },
+  "participio": {
+   "es": "entumecido",
+   "cs": "ztuhlý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esclarecer",
+   "cs": "objasňovat • objasnit"
+  },
+  "presente": {
+   "es": "yo esclarezco · él esclarece",
+   "cs": "já objasňuji · on objasňuje"
+  },
+  "indefinido": {
+   "es": "él esclareció",
+   "cs": "on objasnil"
+  },
+  "imperfecto": {
+   "es": "él esclarecía",
+   "cs": "on objasňoval"
+  },
+  "futuro": {
+   "es": "él esclarecerá",
+   "cs": "on objasní"
+  },
+  "subjuntivo": {
+   "es": "que él esclarezca",
+   "cs": "aby objasnil"
+  },
+  "participio": {
+   "es": "esclarecido",
+   "cs": "objasněný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "florecer",
+   "cs": "kvést • rozkvést"
+  },
+  "presente": {
+   "es": "yo florezco · él florece",
+   "cs": "já kvetu · on kvete"
+  },
+  "indefinido": {
+   "es": "él floreció",
+   "cs": "on rozkvetl"
+  },
+  "imperfecto": {
+   "es": "él florecía",
+   "cs": "on kvetl"
+  },
+  "futuro": {
+   "es": "él florecerá",
+   "cs": "on rozkvete"
+  },
+  "subjuntivo": {
+   "es": "que él florezca",
+   "cs": "aby kvetl"
+  },
+  "participio": {
+   "es": "florecido",
+   "cs": "rozkvetlý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "forzar",
+   "cs": "nutit • donutit • vylomit"
+  },
+  "presente": {
+   "es": "yo fuerzo · él fuerza",
+   "cs": "já nutím · on nutí"
+  },
+  "indefinido": {
+   "es": "él forzó",
+   "cs": "on donutil"
+  },
+  "imperfecto": {
+   "es": "él forzaba",
+   "cs": "on nutil"
+  },
+  "futuro": {
+   "es": "él forzará",
+   "cs": "on donutí"
+  },
+  "subjuntivo": {
+   "es": "que él fuerce",
+   "cs": "aby donutil"
+  },
+  "participio": {
+   "es": "forzado",
+   "cs": "vynucený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imponer",
+   "cs": "vnucovat • vnutit • ukládat"
+  },
+  "presente": {
+   "es": "yo impongo · él impone",
+   "cs": "já vnucuji · on vnucuje"
+  },
+  "indefinido": {
+   "es": "él impuso",
+   "cs": "on vnutil"
+  },
+  "imperfecto": {
+   "es": "él imponía",
+   "cs": "on vnucoval"
+  },
+  "futuro": {
+   "es": "él impondrá",
+   "cs": "on vnutí"
+  },
+  "subjuntivo": {
+   "es": "que él imponga",
+   "cs": "aby vnutil"
+  },
+  "participio": {
+   "es": "impuesto",
+   "cs": "vnucený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "inscribir",
+   "cs": "zapisovat • zapsat • registrovat"
+  },
+  "presente": {
+   "es": "yo inscribo · él inscribe",
+   "cs": "já zapisuji · on zapisuje"
+  },
+  "indefinido": {
+   "es": "él inscribió",
+   "cs": "on zapsal"
+  },
+  "imperfecto": {
+   "es": "él inscribía",
+   "cs": "on zapisoval"
+  },
+  "futuro": {
+   "es": "él inscribirá",
+   "cs": "on zapíše"
+  },
+  "subjuntivo": {
+   "es": "que él inscriba",
+   "cs": "aby zapsal"
+  },
+  "participio": {
+   "es": "inscrito",
+   "cs": "zapsaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "lucir",
+   "cs": "zářit • svítit • předvádět se"
+  },
+  "presente": {
+   "es": "yo luzco · él luce",
+   "cs": "já svítím · on svítí"
+  },
+  "indefinido": {
+   "es": "él lució",
+   "cs": "on zazářil"
+  },
+  "imperfecto": {
+   "es": "él lucía",
+   "cs": "on svítil"
+  },
+  "futuro": {
+   "es": "él lucirá",
+   "cs": "on bude svítit"
+  },
+  "subjuntivo": {
+   "es": "que él luzca",
+   "cs": "aby svítil"
+  },
+  "participio": {
+   "es": "lucido",
+   "cs": "který svítil"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "medir",
+   "cs": "měřit • změřit"
+  },
+  "presente": {
+   "es": "yo mido · él mide",
+   "cs": "já měřím · on měří"
+  },
+  "indefinido": {
+   "es": "él midió",
+   "cs": "on změřil"
+  },
+  "imperfecto": {
+   "es": "él medía",
+   "cs": "on měřil"
+  },
+  "futuro": {
+   "es": "él medirá",
+   "cs": "on změří"
+  },
+  "subjuntivo": {
+   "es": "que él mida",
+   "cs": "aby změřil"
+  },
+  "participio": {
+   "es": "medido",
+   "cs": "změřený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mentir",
+   "cs": "lhát • zalhat"
+  },
+  "presente": {
+   "es": "yo miento · él miente",
+   "cs": "já lžu · on lže"
+  },
+  "indefinido": {
+   "es": "él mintió",
+   "cs": "on zalhal"
+  },
+  "imperfecto": {
+   "es": "él mentía",
+   "cs": "on lhal"
+  },
+  "futuro": {
+   "es": "él mentirá",
+   "cs": "on zalže"
+  },
+  "subjuntivo": {
+   "es": "que él mienta",
+   "cs": "aby zalhal"
+  },
+  "participio": {
+   "es": "mentido",
+   "cs": "který lhal"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morder",
+   "cs": "kousat • kousnout"
+  },
+  "presente": {
+   "es": "yo muerdo · él muerde",
+   "cs": "já koušu · on kouše"
+  },
+  "indefinido": {
+   "es": "él mordió",
+   "cs": "on kousl"
+  },
+  "imperfecto": {
+   "es": "él mordía",
+   "cs": "on kousal"
+  },
+  "futuro": {
+   "es": "él morderá",
+   "cs": "on kousne"
+  },
+  "subjuntivo": {
+   "es": "que él muerda",
+   "cs": "aby kousl"
+  },
+  "participio": {
+   "es": "mordido",
+   "cs": "pokousaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morir",
+   "cs": "umírat • umřít"
+  },
+  "presente": {
+   "es": "yo muero · él muere",
+   "cs": "já umírám · on umírá"
+  },
+  "indefinido": {
+   "es": "él murió",
+   "cs": "on umřel"
+  },
+  "imperfecto": {
+   "es": "él moría",
+   "cs": "on umíral"
+  },
+  "futuro": {
+   "es": "él morirá",
+   "cs": "on umře"
+  },
+  "subjuntivo": {
+   "es": "que él muera",
+   "cs": "aby umřel"
+  },
+  "participio": {
+   "es": "muerto",
+   "cs": "zemřelý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mostrar",
+   "cs": "ukazovat • ukázat"
+  },
+  "presente": {
+   "es": "yo muestro · él muestra",
+   "cs": "já ukazuji · on ukazuje"
+  },
+  "indefinido": {
+   "es": "él mostró",
+   "cs": "on ukázal"
+  },
+  "imperfecto": {
+   "es": "él mostraba",
+   "cs": "on ukazoval"
+  },
+  "futuro": {
+   "es": "él mostrará",
+   "cs": "on ukáže"
+  },
+  "subjuntivo": {
+   "es": "que él muestre",
+   "cs": "aby ukázal"
+  },
+  "participio": {
+   "es": "mostrado",
+   "cs": "ukázaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oler",
+   "cs": "čichat • vonět"
+  },
+  "presente": {
+   "es": "yo huelo · él huele",
+   "cs": "já čichám · on čichá"
+  },
+  "indefinido": {
+   "es": "él olió",
+   "cs": "on přičichl"
+  },
+  "imperfecto": {
+   "es": "él olía",
+   "cs": "on čichal"
+  },
+  "futuro": {
+   "es": "él olerá",
+   "cs": "on přičichne"
+  },
+  "subjuntivo": {
+   "es": "que él huela",
+   "cs": "aby přičichl"
+  },
+  "participio": {
+   "es": "olido",
+   "cs": "který přičichl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "parecer",
+   "cs": "zdát se • vypadat"
+  },
+  "presente": {
+   "es": "yo parezco · él parece",
+   "cs": "já se zdám · on se zdá"
+  },
+  "indefinido": {
+   "es": "él pareció",
+   "cs": "on se zdál"
+  },
+  "imperfecto": {
+   "es": "él parecía",
+   "cs": "on se zdál"
+  },
+  "futuro": {
+   "es": "él parecerá",
+   "cs": "on se bude zdát"
+  },
+  "subjuntivo": {
+   "es": "que él parezca",
+   "cs": "aby se zdál"
+  },
+  "participio": {
+   "es": "parecido",
+   "cs": "který se zdál"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pertenecer",
+   "cs": "patřit"
+  },
+  "presente": {
+   "es": "yo pertenezco · él pertenece",
+   "cs": "já patřím · on patří"
+  },
+  "indefinido": {
+   "es": "él perteneció",
+   "cs": "on patřil"
+  },
+  "imperfecto": {
+   "es": "él pertenecía",
+   "cs": "on patřil"
+  },
+  "futuro": {
+   "es": "él pertenecerá",
+   "cs": "on bude patřit"
+  },
+  "subjuntivo": {
+   "es": "que él pertenezca",
+   "cs": "aby patřil"
+  },
+  "participio": {
+   "es": "pertenecido",
+   "cs": "patřící"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "plegar",
+   "cs": "skládat • složit"
+  },
+  "presente": {
+   "es": "yo pliego · él pliega",
+   "cs": "já skládám · on skládá"
+  },
+  "indefinido": {
+   "es": "él plegó",
+   "cs": "on složil"
+  },
+  "imperfecto": {
+   "es": "él plegaba",
+   "cs": "on skládal"
+  },
+  "futuro": {
+   "es": "él plegará",
+   "cs": "on složí"
+  },
+  "subjuntivo": {
+   "es": "que él pliegue",
+   "cs": "aby složil"
+  },
+  "participio": {
+   "es": "plegado",
+   "cs": "složený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poseer",
+   "cs": "vlastnit • mít"
+  },
+  "presente": {
+   "es": "yo poseo · él posee",
+   "cs": "já vlastním · on vlastní"
+  },
+  "indefinido": {
+   "es": "él poseyó",
+   "cs": "on vlastnil"
+  },
+  "imperfecto": {
+   "es": "él poseía",
+   "cs": "on vlastnil"
+  },
+  "futuro": {
+   "es": "él poseerá",
+   "cs": "on bude vlastnit"
+  },
+  "subjuntivo": {
+   "es": "que él posea",
+   "cs": "aby vlastnil"
+  },
+  "participio": {
+   "es": "poseído",
+   "cs": "vlastněný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "posponer",
+   "cs": "odkládat • odložit"
+  },
+  "presente": {
+   "es": "yo pospongo · él pospone",
+   "cs": "já odkládám · on odkládá"
+  },
+  "indefinido": {
+   "es": "él pospuso",
+   "cs": "on odložil"
+  },
+  "imperfecto": {
+   "es": "él posponía",
+   "cs": "on odkládal"
+  },
+  "futuro": {
+   "es": "él pospondrá",
+   "cs": "on odloží"
+  },
+  "subjuntivo": {
+   "es": "que él posponga",
+   "cs": "aby odložil"
+  },
+  "participio": {
+   "es": "pospuesto",
+   "cs": "odložený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prohibir",
+   "cs": "zakazovat • zakázat"
+  },
+  "presente": {
+   "es": "yo prohíbo · él prohíbe",
+   "cs": "já zakazuji · on zakazuje"
+  },
+  "indefinido": {
+   "es": "él prohibió",
+   "cs": "on zakázal"
+  },
+  "imperfecto": {
+   "es": "él prohibía",
+   "cs": "on zakazoval"
+  },
+  "futuro": {
+   "es": "él prohibirá",
+   "cs": "on zakáže"
+  },
+  "subjuntivo": {
+   "es": "que él prohíba",
+   "cs": "aby zakázal"
+  },
+  "participio": {
+   "es": "prohibido",
+   "cs": "zakázaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recalentar",
+   "cs": "ohřívat • ohřát (znovu)"
+  },
+  "presente": {
+   "es": "yo recaliento · él recalienta",
+   "cs": "já ohřívám · on ohřívá"
+  },
+  "indefinido": {
+   "es": "él recalentó",
+   "cs": "on ohřál"
+  },
+  "imperfecto": {
+   "es": "él recalentaba",
+   "cs": "on ohříval"
+  },
+  "futuro": {
+   "es": "él recalentará",
+   "cs": "on ohřeje"
+  },
+  "subjuntivo": {
+   "es": "que él recaliente",
+   "cs": "aby ohřál"
+  },
+  "participio": {
+   "es": "recalentado",
+   "cs": "ohřátý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recomendar",
+   "cs": "doporučovat • doporučit"
+  },
+  "presente": {
+   "es": "yo recomiendo · él recomienda",
+   "cs": "já doporučuji · on doporučuje"
+  },
+  "indefinido": {
+   "es": "él recomendó",
+   "cs": "on doporučil"
+  },
+  "imperfecto": {
+   "es": "él recomendaba",
+   "cs": "on doporučoval"
+  },
+  "futuro": {
+   "es": "él recomendará",
+   "cs": "on doporučí"
+  },
+  "subjuntivo": {
+   "es": "que él recomiende",
+   "cs": "aby doporučil"
+  },
+  "participio": {
+   "es": "recomendado",
+   "cs": "doporučený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reconocer",
+   "cs": "poznávat • poznat • uznat"
+  },
+  "presente": {
+   "es": "yo reconozco · él reconoce",
+   "cs": "já poznávám · on poznává"
+  },
+  "indefinido": {
+   "es": "él reconoció",
+   "cs": "on poznal"
+  },
+  "imperfecto": {
+   "es": "él reconocía",
+   "cs": "on poznával"
+  },
+  "futuro": {
+   "es": "él reconocerá",
+   "cs": "on pozná"
+  },
+  "subjuntivo": {
+   "es": "que él reconozca",
+   "cs": "aby poznal"
+  },
+  "participio": {
+   "es": "reconocido",
+   "cs": "uznaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recordar",
+   "cs": "pamatovat si • vzpomenout si • připomínat"
+  },
+  "presente": {
+   "es": "yo recuerdo · él recuerda",
+   "cs": "já si pamatuji · on si pamatuje"
+  },
+  "indefinido": {
+   "es": "él recordó",
+   "cs": "on si vzpomněl"
+  },
+  "imperfecto": {
+   "es": "él recordaba",
+   "cs": "on si pamatoval"
+  },
+  "futuro": {
+   "es": "él recordará",
+   "cs": "on si vzpomene"
+  },
+  "subjuntivo": {
+   "es": "que él recuerde",
+   "cs": "aby si vzpomněl"
+  },
+  "participio": {
+   "es": "recordado",
+   "cs": "zapamatovaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "regar",
+   "cs": "zalévat • zalít"
+  },
+  "presente": {
+   "es": "yo riego · él riega",
+   "cs": "já zalévám · on zalévá"
+  },
+  "indefinido": {
+   "es": "él regó",
+   "cs": "on zalil"
+  },
+  "imperfecto": {
+   "es": "él regaba",
+   "cs": "on zaléval"
+  },
+  "futuro": {
+   "es": "él regará",
+   "cs": "on zalije"
+  },
+  "subjuntivo": {
+   "es": "que él riegue",
+   "cs": "aby zalil"
+  },
+  "participio": {
+   "es": "regado",
+   "cs": "zalitý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remover",
+   "cs": "míchat • zamíchat • přesouvat"
+  },
+  "presente": {
+   "es": "yo remuevo · él remueve",
+   "cs": "já míchám · on míchá"
+  },
+  "indefinido": {
+   "es": "él removió",
+   "cs": "on zamíchal"
+  },
+  "imperfecto": {
+   "es": "él removía",
+   "cs": "on míchal"
+  },
+  "futuro": {
+   "es": "él removerá",
+   "cs": "on zamíchá"
+  },
+  "subjuntivo": {
+   "es": "que él remueva",
+   "cs": "aby zamíchal"
+  },
+  "participio": {
+   "es": "removido",
+   "cs": "zamíchaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rendirse",
+   "cs": "vzdávat se • vzdát se"
+  },
+  "presente": {
+   "es": "yo me rindo · él se rinde",
+   "cs": "já se vzdávám · on se vzdává"
+  },
+  "indefinido": {
+   "es": "él se rindió",
+   "cs": "on se vzdal"
+  },
+  "imperfecto": {
+   "es": "él se rendía",
+   "cs": "on se vzdával"
+  },
+  "futuro": {
+   "es": "él se rendirá",
+   "cs": "on se vzdá"
+  },
+  "subjuntivo": {
+   "es": "que él se rinda",
+   "cs": "aby se vzdal"
+  },
+  "participio": {
+   "es": "rendido",
+   "cs": "který se vzdal"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "repetir",
+   "cs": "opakovat • zopakovat"
+  },
+  "presente": {
+   "es": "yo repito · él repite",
+   "cs": "já opakuji · on opakuje"
+  },
+  "indefinido": {
+   "es": "él repitió",
+   "cs": "on zopakoval"
+  },
+  "imperfecto": {
+   "es": "él repetía",
+   "cs": "on opakoval"
+  },
+  "futuro": {
+   "es": "él repetirá",
+   "cs": "on zopakuje"
+  },
+  "subjuntivo": {
+   "es": "que él repita",
+   "cs": "aby zopakoval"
+  },
+  "participio": {
+   "es": "repetido",
+   "cs": "zopakovaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "salir",
+   "cs": "vycházet • vyjít • odjíždět"
+  },
+  "presente": {
+   "es": "yo salgo · él sale",
+   "cs": "já vycházím · on vychází"
+  },
+  "indefinido": {
+   "es": "él salió",
+   "cs": "on vyšel"
+  },
+  "imperfecto": {
+   "es": "él salía",
+   "cs": "on vycházel"
+  },
+  "futuro": {
+   "es": "él saldrá",
+   "cs": "on vyjde"
+  },
+  "subjuntivo": {
+   "es": "que él salga",
+   "cs": "aby vyšel"
+  },
+  "participio": {
+   "es": "salido",
+   "cs": "který vyšel"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "seguir",
+   "cs": "jít za • pokračovat"
+  },
+  "presente": {
+   "es": "yo sigo · él sigue",
+   "cs": "já jdu za · on jde za"
+  },
+  "indefinido": {
+   "es": "él siguió",
+   "cs": "on šel za"
+  },
+  "imperfecto": {
+   "es": "él seguía",
+   "cs": "on šel za"
+  },
+  "futuro": {
+   "es": "él seguirá",
+   "cs": "on půjde za"
+  },
+  "subjuntivo": {
+   "es": "que él siga",
+   "cs": "aby šel za"
+  },
+  "participio": {
+   "es": "seguido",
+   "cs": "který šel za"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentarse",
+   "cs": "sedat si • sednout si"
+  },
+  "presente": {
+   "es": "yo me siento · él se sienta",
+   "cs": "já si sedám · on si sedá"
+  },
+  "indefinido": {
+   "es": "él se sentó",
+   "cs": "on si sedl"
+  },
+  "imperfecto": {
+   "es": "él se sentaba",
+   "cs": "on si sedal"
+  },
+  "futuro": {
+   "es": "él se sentará",
+   "cs": "on si sedne"
+  },
+  "subjuntivo": {
+   "es": "que él se siente",
+   "cs": "aby si sedl"
+  },
+  "participio": {
+   "es": "sentado",
+   "cs": "který si sedl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentir",
+   "cs": "cítit • pocítit • litovat"
+  },
+  "presente": {
+   "es": "yo siento · él siente",
+   "cs": "já cítím · on cítí"
+  },
+  "indefinido": {
+   "es": "él sintió",
+   "cs": "on pocítil"
+  },
+  "imperfecto": {
+   "es": "él sentía",
+   "cs": "on cítil"
+  },
+  "futuro": {
+   "es": "él sentirá",
+   "cs": "on pocítí"
+  },
+  "subjuntivo": {
+   "es": "que él sienta",
+   "cs": "aby pocítil"
+  },
+  "participio": {
+   "es": "sentido",
+   "cs": "pociťovaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonar",
+   "cs": "znít • zvonit"
+  },
+  "presente": {
+   "es": "yo sueno · él suena",
+   "cs": "já zním · on zní"
+  },
+  "indefinido": {
+   "es": "él sonó",
+   "cs": "on zazněl"
+  },
+  "imperfecto": {
+   "es": "él sonaba",
+   "cs": "on zněl"
+  },
+  "futuro": {
+   "es": "él sonará",
+   "cs": "on zazní"
+  },
+  "subjuntivo": {
+   "es": "que él suene",
+   "cs": "aby zazněl"
+  },
+  "participio": {
+   "es": "sonado",
+   "cs": "který zazněl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soñar",
+   "cs": "snít • zdát se"
+  },
+  "presente": {
+   "es": "yo sueño · él sueña",
+   "cs": "já sním · on sní"
+  },
+  "indefinido": {
+   "es": "él soñó",
+   "cs": "on si zasnil"
+  },
+  "imperfecto": {
+   "es": "él soñaba",
+   "cs": "on snil"
+  },
+  "futuro": {
+   "es": "él soñará",
+   "cs": "on bude snít"
+  },
+  "subjuntivo": {
+   "es": "que él sueñe",
+   "cs": "aby snil"
+  },
+  "participio": {
+   "es": "soñado",
+   "cs": "vysněný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "teñir",
+   "cs": "barvit • obarvit"
+  },
+  "presente": {
+   "es": "yo tiño · él tiñe",
+   "cs": "já barvím · on barví"
+  },
+  "indefinido": {
+   "es": "él tiñó",
+   "cs": "on obarvil"
+  },
+  "imperfecto": {
+   "es": "él teñía",
+   "cs": "on barvil"
+  },
+  "futuro": {
+   "es": "él teñirá",
+   "cs": "on obarví"
+  },
+  "subjuntivo": {
+   "es": "que él tiña",
+   "cs": "aby obarvil"
+  },
+  "participio": {
+   "es": "teñido",
+   "cs": "obarvený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traducir",
+   "cs": "překládat • přeložit"
+  },
+  "presente": {
+   "es": "yo traduzco · él traduce",
+   "cs": "já překládám · on překládá"
+  },
+  "indefinido": {
+   "es": "él tradujo",
+   "cs": "on přeložil"
+  },
+  "imperfecto": {
+   "es": "él traducía",
+   "cs": "on překládal"
+  },
+  "futuro": {
+   "es": "él traducirá",
+   "cs": "on přeloží"
+  },
+  "subjuntivo": {
+   "es": "que él traduzca",
+   "cs": "aby přeložil"
+  },
+  "participio": {
+   "es": "traducido",
+   "cs": "přeložený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "verter",
+   "cs": "lít • nalít • rozlít"
+  },
+  "presente": {
+   "es": "yo vierto · él vierte",
+   "cs": "já liji · on lije"
+  },
+  "indefinido": {
+   "es": "él vertió",
+   "cs": "on nalil"
+  },
+  "imperfecto": {
+   "es": "él vertía",
+   "cs": "on lil"
+  },
+  "futuro": {
+   "es": "él verterá",
+   "cs": "on nalije"
+  },
+  "subjuntivo": {
+   "es": "que él vierta",
+   "cs": "aby nalil"
+  },
+  "participio": {
+   "es": "vertido",
+   "cs": "nalitý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vestir",
+   "cs": "oblékat • obléknout"
+  },
+  "presente": {
+   "es": "yo visto · él viste",
+   "cs": "já oblékám · on obléká"
+  },
+  "indefinido": {
+   "es": "él vistió",
+   "cs": "on oblékl"
+  },
+  "imperfecto": {
+   "es": "él vestía",
+   "cs": "on oblékal"
+  },
+  "futuro": {
+   "es": "él vestirá",
+   "cs": "on obleče"
+  },
+  "subjuntivo": {
+   "es": "que él vista",
+   "cs": "aby oblékl"
+  },
+  "participio": {
+   "es": "vestido",
+   "cs": "oblečený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volver",
+   "cs": "vracet se • vrátit se"
+  },
+  "presente": {
+   "es": "yo vuelvo · él vuelve",
+   "cs": "já se vracím · on se vrací"
+  },
+  "indefinido": {
+   "es": "él volvió",
+   "cs": "on se vrátil"
+  },
+  "imperfecto": {
+   "es": "él volvía",
+   "cs": "on se vracel"
+  },
+  "futuro": {
+   "es": "él volverá",
+   "cs": "on se vrátí"
+  },
+  "subjuntivo": {
+   "es": "que él vuelva",
+   "cs": "aby se vrátil"
+  },
+  "participio": {
+   "es": "vuelto",
+   "cs": "který se vrátil"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abastecer",
+   "cs": "zásobovat • zásobit"
+  },
+  "presente": {
+   "es": "yo abastezco · él abastece",
+   "cs": "já zásobuji · on zásobuje"
+  },
+  "indefinido": {
+   "es": "él abasteció",
+   "cs": "on zásobil"
+  },
+  "imperfecto": {
+   "es": "él abastecía",
+   "cs": "on zásoboval"
+  },
+  "futuro": {
+   "es": "él abastecerá",
+   "cs": "on zásobí"
+  },
+  "subjuntivo": {
+   "es": "que él abastezca",
+   "cs": "aby zásobil"
+  },
+  "participio": {
+   "es": "abastecido",
+   "cs": "zásobený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "acordar",
+   "cs": "dohadovat se • dohodnout se • rozhodnout"
+  },
+  "presente": {
+   "es": "yo acuerdo · él acuerda",
+   "cs": "já se dohaduji · on se dohaduje"
+  },
+  "indefinido": {
+   "es": "él acordó",
+   "cs": "on se dohodl"
+  },
+  "imperfecto": {
+   "es": "él acordaba",
+   "cs": "on se dohadoval"
+  },
+  "futuro": {
+   "es": "él acordará",
+   "cs": "on se dohodne"
+  },
+  "subjuntivo": {
+   "es": "que él acuerde",
+   "cs": "aby se dohodl"
+  },
+  "participio": {
+   "es": "acordado",
+   "cs": "dohodnutý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adquirir",
+   "cs": "nabývat • nabýt • pořídit"
+  },
+  "presente": {
+   "es": "yo adquiero · él adquiere",
+   "cs": "já nabývám · on nabývá"
+  },
+  "indefinido": {
+   "es": "él adquirió",
+   "cs": "on nabyl"
+  },
+  "imperfecto": {
+   "es": "él adquiría",
+   "cs": "on nabýval"
+  },
+  "futuro": {
+   "es": "él adquirirá",
+   "cs": "on nabude"
+  },
+  "subjuntivo": {
+   "es": "que él adquiera",
+   "cs": "aby nabyl"
+  },
+  "participio": {
+   "es": "adquirido",
+   "cs": "nabytý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adscribir",
+   "cs": "přidělovat • přidělit • připisovat"
+  },
+  "presente": {
+   "es": "yo adscribo · él adscribe",
+   "cs": "já přiděluji · on přiděluje"
+  },
+  "indefinido": {
+   "es": "él adscribió",
+   "cs": "on přidělil"
+  },
+  "imperfecto": {
+   "es": "él adscribía",
+   "cs": "on přiděloval"
+  },
+  "futuro": {
+   "es": "él adscribirá",
+   "cs": "on přidělí"
+  },
+  "subjuntivo": {
+   "es": "que él adscriba",
+   "cs": "aby přidělil"
+  },
+  "participio": {
+   "es": "adscrito",
+   "cs": "přidělený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ahumar",
+   "cs": "udit • vyudit"
+  },
+  "presente": {
+   "es": "yo ahúmo · él ahúma",
+   "cs": "já udím · on udí"
+  },
+  "indefinido": {
+   "es": "él ahumó",
+   "cs": "on vyudil"
+  },
+  "imperfecto": {
+   "es": "él ahumaba",
+   "cs": "on udil"
+  },
+  "futuro": {
+   "es": "él ahumará",
+   "cs": "on vyudí"
+  },
+  "subjuntivo": {
+   "es": "que él ahúme",
+   "cs": "aby vyudil"
+  },
+  "participio": {
+   "es": "ahumado",
+   "cs": "uzený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aislar",
+   "cs": "izolovat • oddělit"
+  },
+  "presente": {
+   "es": "yo aíslo · él aísla",
+   "cs": "já izoluji · on izoluje"
+  },
+  "indefinido": {
+   "es": "él aisló",
+   "cs": "on oddělil"
+  },
+  "imperfecto": {
+   "es": "él aislaba",
+   "cs": "on izoloval"
+  },
+  "futuro": {
+   "es": "él aislará",
+   "cs": "on oddělí"
+  },
+  "subjuntivo": {
+   "es": "que él aísle",
+   "cs": "aby oddělil"
+  },
+  "participio": {
+   "es": "aislado",
+   "cs": "izolovaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "alentar",
+   "cs": "povzbuzovat • povzbudit"
+  },
+  "presente": {
+   "es": "yo aliento · él alienta",
+   "cs": "já povzbuzuji · on povzbuzuje"
+  },
+  "indefinido": {
+   "es": "él alentó",
+   "cs": "on povzbudil"
+  },
+  "imperfecto": {
+   "es": "él alentaba",
+   "cs": "on povzbuzoval"
+  },
+  "futuro": {
+   "es": "él alentará",
+   "cs": "on povzbudí"
+  },
+  "subjuntivo": {
+   "es": "que él aliente",
+   "cs": "aby povzbudil"
+  },
+  "participio": {
+   "es": "alentado",
+   "cs": "povzbuzený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "apostar",
+   "cs": "sázet se • vsadit se • sázet (na něco)"
+  },
+  "presente": {
+   "es": "yo apuesto · él apuesta",
+   "cs": "já se sázím · on se sází"
+  },
+  "indefinido": {
+   "es": "él apostó",
+   "cs": "on se vsadil"
+  },
+  "imperfecto": {
+   "es": "él apostaba",
+   "cs": "on se sázel"
+  },
+  "futuro": {
+   "es": "él apostará",
+   "cs": "on se vsadí"
+  },
+  "subjuntivo": {
+   "es": "que él apueste",
+   "cs": "aby se vsadil"
+  },
+  "participio": {
+   "es": "apostado",
+   "cs": "vsazený (na něco)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aprobar",
+   "cs": "skládat • složit (zkoušku) • schvalovat"
+  },
+  "presente": {
+   "es": "yo apruebo · él aprueba",
+   "cs": "já skládám · on skládá"
+  },
+  "indefinido": {
+   "es": "él aprobó",
+   "cs": "on složil"
+  },
+  "imperfecto": {
+   "es": "él aprobaba",
+   "cs": "on skládal"
+  },
+  "futuro": {
+   "es": "él aprobará",
+   "cs": "on složí"
+  },
+  "subjuntivo": {
+   "es": "que él apruebe",
+   "cs": "aby složil"
+  },
+  "participio": {
+   "es": "aprobado",
+   "cs": "složený • schválený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "arrepentirse",
+   "cs": "litovat • zalitovat • kát se"
+  },
+  "presente": {
+   "es": "yo me arrepiento · él se arrepiente",
+   "cs": "já lituji · on lituje"
+  },
+  "indefinido": {
+   "es": "él se arrepintió",
+   "cs": "on zalitoval"
+  },
+  "imperfecto": {
+   "es": "él se arrepentía",
+   "cs": "on litoval"
+  },
+  "futuro": {
+   "es": "él se arrepentirá",
+   "cs": "on zalituje"
+  },
+  "subjuntivo": {
+   "es": "que él se arrepienta",
+   "cs": "aby zalitoval"
+  },
+  "participio": {
+   "es": "arrepentido",
+   "cs": "kajícný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "asir",
+   "cs": "chytat • chytit"
+  },
+  "presente": {
+   "es": "yo asgo · él ase",
+   "cs": "já chytám · on chytá"
+  },
+  "indefinido": {
+   "es": "él asió",
+   "cs": "on chytil"
+  },
+  "imperfecto": {
+   "es": "él asía",
+   "cs": "on chytal"
+  },
+  "futuro": {
+   "es": "él asirá",
+   "cs": "on chytí"
+  },
+  "subjuntivo": {
+   "es": "que él asga",
+   "cs": "aby chytil"
+  },
+  "participio": {
+   "es": "asido",
+   "cs": "chycený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atravesar",
+   "cs": "přecházet • přejít • překračovat"
+  },
+  "presente": {
+   "es": "yo atravieso · él atraviesa",
+   "cs": "já přecházím · on přechází"
+  },
+  "indefinido": {
+   "es": "él atravesó",
+   "cs": "on přešel"
+  },
+  "imperfecto": {
+   "es": "él atravesaba",
+   "cs": "on přecházel"
+  },
+  "futuro": {
+   "es": "él atravesará",
+   "cs": "on přejde"
+  },
+  "subjuntivo": {
+   "es": "que él atraviese",
+   "cs": "aby přešel"
+  },
+  "participio": {
+   "es": "atravesado",
+   "cs": "překročený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aullar",
+   "cs": "výt • zavýt"
+  },
+  "presente": {
+   "es": "yo aúllo · él aúlla",
+   "cs": "já vyji · on vyje"
+  },
+  "indefinido": {
+   "es": "él aulló",
+   "cs": "on zavyl"
+  },
+  "imperfecto": {
+   "es": "él aullaba",
+   "cs": "on vyl"
+  },
+  "futuro": {
+   "es": "él aullará",
+   "cs": "on zavyje"
+  },
+  "subjuntivo": {
+   "es": "que él aúlle",
+   "cs": "aby vyl"
+  },
+  "participio": {
+   "es": "aullado",
+   "cs": "který zavyl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concertar",
+   "cs": "domlouvat • domluvit (si)"
+  },
+  "presente": {
+   "es": "yo concierto · él concierta",
+   "cs": "já domlouvám · on domlouvá"
+  },
+  "indefinido": {
+   "es": "él concertó",
+   "cs": "on domluvil"
+  },
+  "imperfecto": {
+   "es": "él concertaba",
+   "cs": "on domlouval"
+  },
+  "futuro": {
+   "es": "él concertará",
+   "cs": "on domluví"
+  },
+  "subjuntivo": {
+   "es": "que él concierte",
+   "cs": "aby domluvil"
+  },
+  "participio": {
+   "es": "concertado",
+   "cs": "domluvený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "consolar",
+   "cs": "utěšovat • utěšit"
+  },
+  "presente": {
+   "es": "yo consuelo · él consuela",
+   "cs": "já utěšuji · on utěšuje"
+  },
+  "indefinido": {
+   "es": "él consoló",
+   "cs": "on utěšil"
+  },
+  "imperfecto": {
+   "es": "él consolaba",
+   "cs": "on utěšoval"
+  },
+  "futuro": {
+   "es": "él consolará",
+   "cs": "on utěší"
+  },
+  "subjuntivo": {
+   "es": "que él consuele",
+   "cs": "aby utěšil"
+  },
+  "participio": {
+   "es": "consolado",
+   "cs": "utěšený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contener",
+   "cs": "obsahovat • zadržovat"
+  },
+  "presente": {
+   "es": "yo contengo · él contiene",
+   "cs": "já obsahuji · on obsahuje"
+  },
+  "indefinido": {
+   "es": "él contuvo",
+   "cs": "on zadržel"
+  },
+  "imperfecto": {
+   "es": "él contenía",
+   "cs": "on obsahoval"
+  },
+  "futuro": {
+   "es": "él contendrá",
+   "cs": "on bude obsahovat"
+  },
+  "subjuntivo": {
+   "es": "que él contenga",
+   "cs": "aby obsahoval"
+  },
+  "participio": {
+   "es": "contenido",
+   "cs": "zadržený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contraerse",
+   "cs": "stahovat se • stáhnout se"
+  },
+  "presente": {
+   "es": "yo me contraigo · él se contrae",
+   "cs": "já se stahuji · on se stahuje"
+  },
+  "indefinido": {
+   "es": "él se contrajo",
+   "cs": "on se stáhl"
+  },
+  "imperfecto": {
+   "es": "él se contraía",
+   "cs": "on se stahoval"
+  },
+  "futuro": {
+   "es": "él se contraerá",
+   "cs": "on se stáhne"
+  },
+  "subjuntivo": {
+   "es": "que él se contraiga",
+   "cs": "aby se stáhl"
+  },
+  "participio": {
+   "es": "contraído",
+   "cs": "stažený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contribuir",
+   "cs": "přispívat • přispět"
+  },
+  "presente": {
+   "es": "yo contribuyo · él contribuye",
+   "cs": "já přispívám · on přispívá"
+  },
+  "indefinido": {
+   "es": "él contribuyó",
+   "cs": "on přispěl"
+  },
+  "imperfecto": {
+   "es": "él contribuía",
+   "cs": "on přispíval"
+  },
+  "futuro": {
+   "es": "él contribuirá",
+   "cs": "on přispěje"
+  },
+  "subjuntivo": {
+   "es": "que él contribuya",
+   "cs": "aby přispěl"
+  },
+  "participio": {
+   "es": "contribuido",
+   "cs": "který přispěl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "corregir",
+   "cs": "opravovat • opravit"
+  },
+  "presente": {
+   "es": "yo corrijo · él corrige",
+   "cs": "já opravuji · on opravuje"
+  },
+  "indefinido": {
+   "es": "él corrigió",
+   "cs": "on opravil"
+  },
+  "imperfecto": {
+   "es": "él corregía",
+   "cs": "on opravoval"
+  },
+  "futuro": {
+   "es": "él corregirá",
+   "cs": "on opraví"
+  },
+  "subjuntivo": {
+   "es": "que él corrija",
+   "cs": "aby opravil"
+  },
+  "participio": {
+   "es": "corregido",
+   "cs": "opravený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cubrir",
+   "cs": "přikrývat • přikrýt • pokrývat"
+  },
+  "presente": {
+   "es": "yo cubro · él cubre",
+   "cs": "já přikrývám · on přikrývá"
+  },
+  "indefinido": {
+   "es": "él cubrió",
+   "cs": "on přikryl"
+  },
+  "imperfecto": {
+   "es": "él cubría",
+   "cs": "on přikrýval"
+  },
+  "futuro": {
+   "es": "él cubrirá",
+   "cs": "on přikryje"
+  },
+  "subjuntivo": {
+   "es": "que él cubra",
+   "cs": "aby přikryl"
+  },
+  "participio": {
+   "es": "cubierto",
+   "cs": "pokrytý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "defender",
+   "cs": "bránit • ubránit"
+  },
+  "presente": {
+   "es": "yo defiendo · él defiende",
+   "cs": "já bráním · on brání"
+  },
+  "indefinido": {
+   "es": "él defendió",
+   "cs": "on ubránil"
+  },
+  "imperfecto": {
+   "es": "él defendía",
+   "cs": "on bránil"
+  },
+  "futuro": {
+   "es": "él defenderá",
+   "cs": "on ubrání"
+  },
+  "subjuntivo": {
+   "es": "que él defienda",
+   "cs": "aby ubránil"
+  },
+  "participio": {
+   "es": "defendido",
+   "cs": "bráněný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demoler",
+   "cs": "bourat • zbourat"
+  },
+  "presente": {
+   "es": "yo demuelo · él demuele",
+   "cs": "já bourám · on bourá"
+  },
+  "indefinido": {
+   "es": "él demolió",
+   "cs": "on zbořil"
+  },
+  "imperfecto": {
+   "es": "él demolía",
+   "cs": "on bořil"
+  },
+  "futuro": {
+   "es": "él demolerá",
+   "cs": "on zbourá"
+  },
+  "subjuntivo": {
+   "es": "que él demuela",
+   "cs": "aby zbořil"
+  },
+  "participio": {
+   "es": "demolido",
+   "cs": "zbořený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demostrar",
+   "cs": "dokazovat • dokázat • ukazovat"
+  },
+  "presente": {
+   "es": "yo demuestro · él demuestra",
+   "cs": "já dokazuji · on dokazuje"
+  },
+  "indefinido": {
+   "es": "él demostró",
+   "cs": "on dokázal"
+  },
+  "imperfecto": {
+   "es": "él demostraba",
+   "cs": "on dokazoval"
+  },
+  "futuro": {
+   "es": "él demostrará",
+   "cs": "on dokáže"
+  },
+  "subjuntivo": {
+   "es": "que él demuestre",
+   "cs": "aby dokázal"
+  },
+  "participio": {
+   "es": "demostrado",
+   "cs": "dokázaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "derretirse",
+   "cs": "tát • roztát"
+  },
+  "presente": {
+   "es": "yo me derrito · él se derrite",
+   "cs": "já taji · on taje"
+  },
+  "indefinido": {
+   "es": "él se derritió",
+   "cs": "on roztál"
+  },
+  "imperfecto": {
+   "es": "él se derretía",
+   "cs": "on tál"
+  },
+  "futuro": {
+   "es": "él se derretirá",
+   "cs": "on roztaje"
+  },
+  "subjuntivo": {
+   "es": "que él se derrita",
+   "cs": "aby roztál"
+  },
+  "participio": {
+   "es": "derretido",
+   "cs": "roztátý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descender",
+   "cs": "sestupovat • sestoupit • klesat"
+  },
+  "presente": {
+   "es": "yo desciendo · él desciende",
+   "cs": "já sestupuji · on sestupuje"
+  },
+  "indefinido": {
+   "es": "él descendió",
+   "cs": "on sestoupil"
+  },
+  "imperfecto": {
+   "es": "él descendía",
+   "cs": "on sestupoval"
+  },
+  "futuro": {
+   "es": "él descenderá",
+   "cs": "on sestoupí"
+  },
+  "subjuntivo": {
+   "es": "que él descienda",
+   "cs": "aby sestoupil"
+  },
+  "participio": {
+   "es": "descendido",
+   "cs": "který sestoupil"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenvolverse",
+   "cs": "poradit si • umět si poradit"
+  },
+  "presente": {
+   "es": "yo me desenvuelvo · él se desenvuelve",
+   "cs": "já si poradím · on si poradí"
+  },
+  "indefinido": {
+   "es": "él se desenvolvió",
+   "cs": "on si poradil"
+  },
+  "imperfecto": {
+   "es": "él se desenvolvía",
+   "cs": "on si radil"
+  },
+  "futuro": {
+   "es": "él se desenvolverá",
+   "cs": "on si poradí"
+  },
+  "subjuntivo": {
+   "es": "que él se desenvuelva",
+   "cs": "aby si poradil"
+  },
+  "participio": {
+   "es": "desenvuelto",
+   "cs": "který si poradil"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "destruir",
+   "cs": "ničit • zničit • bourat"
+  },
+  "presente": {
+   "es": "yo destruyo · él destruye",
+   "cs": "já ničím · on ničí"
+  },
+  "indefinido": {
+   "es": "él destruyó",
+   "cs": "on zničil"
+  },
+  "imperfecto": {
+   "es": "él destruía",
+   "cs": "on ničil"
+  },
+  "futuro": {
+   "es": "él destruirá",
+   "cs": "on zničí"
+  },
+  "subjuntivo": {
+   "es": "que él destruya",
+   "cs": "aby zničil"
+  },
+  "participio": {
+   "es": "destruido",
+   "cs": "zničený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "diferir",
+   "cs": "lišit se • odkládat"
+  },
+  "presente": {
+   "es": "yo difiero · él difiere",
+   "cs": "já se liším · on se liší"
+  },
+  "indefinido": {
+   "es": "él difirió",
+   "cs": "on se lišil"
+  },
+  "imperfecto": {
+   "es": "él difería",
+   "cs": "on se lišil"
+  },
+  "futuro": {
+   "es": "él diferirá",
+   "cs": "on se bude lišit"
+  },
+  "subjuntivo": {
+   "es": "que él difiera",
+   "cs": "aby se lišil"
+  },
+  "participio": {
+   "es": "diferido",
+   "cs": "odložený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distraer",
+   "cs": "rozptylovat • rozptýlit • bavit"
+  },
+  "presente": {
+   "es": "yo distraigo · él distrae",
+   "cs": "já rozptyluji · on rozptyluje"
+  },
+  "indefinido": {
+   "es": "él distrajo",
+   "cs": "on rozptýlil"
+  },
+  "imperfecto": {
+   "es": "él distraía",
+   "cs": "on rozptyloval"
+  },
+  "futuro": {
+   "es": "él distraerá",
+   "cs": "on rozptýlí"
+  },
+  "subjuntivo": {
+   "es": "que él distraiga",
+   "cs": "aby rozptýlil"
+  },
+  "participio": {
+   "es": "distraído",
+   "cs": "roztržitý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distribuir",
+   "cs": "rozdělovat • rozdělit • distribuovat"
+  },
+  "presente": {
+   "es": "yo distribuyo · él distribuye",
+   "cs": "já rozděluji · on rozděluje"
+  },
+  "indefinido": {
+   "es": "él distribuyó",
+   "cs": "on rozdělil"
+  },
+  "imperfecto": {
+   "es": "él distribuía",
+   "cs": "on rozděloval"
+  },
+  "futuro": {
+   "es": "él distribuirá",
+   "cs": "on rozdělí"
+  },
+  "subjuntivo": {
+   "es": "que él distribuya",
+   "cs": "aby rozdělil"
+  },
+  "participio": {
+   "es": "distribuido",
+   "cs": "rozdělený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "divertirse",
+   "cs": "bavit se • pobavit se"
+  },
+  "presente": {
+   "es": "yo me divierto · él se divierte",
+   "cs": "já se bavím · on se baví"
+  },
+  "indefinido": {
+   "es": "él se divirtió",
+   "cs": "on se pobavil"
+  },
+  "imperfecto": {
+   "es": "él se divertía",
+   "cs": "on se bavil"
+  },
+  "futuro": {
+   "es": "él se divertirá",
+   "cs": "on se pobaví"
+  },
+  "subjuntivo": {
+   "es": "que él se divierta",
+   "cs": "aby se pobavil"
+  },
+  "participio": {
+   "es": "divertido",
+   "cs": "který se pobavil"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encerrar",
+   "cs": "zavírat • zavřít (dovnitř)"
+  },
+  "presente": {
+   "es": "yo encierro · él encierra",
+   "cs": "já zavírám · on zavírá"
+  },
+  "indefinido": {
+   "es": "él encerró",
+   "cs": "on zavřel"
+  },
+  "imperfecto": {
+   "es": "él encerraba",
+   "cs": "on zavíral"
+  },
+  "futuro": {
+   "es": "él encerrará",
+   "cs": "on zavře"
+  },
+  "subjuntivo": {
+   "es": "que él encierre",
+   "cs": "aby zavřel"
+  },
+  "participio": {
+   "es": "encerrado",
+   "cs": "zavřený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encomendar",
+   "cs": "svěřovat • svěřit"
+  },
+  "presente": {
+   "es": "yo encomiendo · él encomienda",
+   "cs": "já svěřuji · on svěřuje"
+  },
+  "indefinido": {
+   "es": "él encomendó",
+   "cs": "on svěřil"
+  },
+  "imperfecto": {
+   "es": "él encomendaba",
+   "cs": "on svěřoval"
+  },
+  "futuro": {
+   "es": "él encomendará",
+   "cs": "on svěří"
+  },
+  "subjuntivo": {
+   "es": "que él encomiende",
+   "cs": "aby svěřil"
+  },
+  "participio": {
+   "es": "encomendado",
+   "cs": "svěřený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "enterrar",
+   "cs": "pohřbívat • pohřbít • zakopávat"
+  },
+  "presente": {
+   "es": "yo entierro · él entierra",
+   "cs": "já pohřbívám · on pohřbívá"
+  },
+  "indefinido": {
+   "es": "él enterró",
+   "cs": "on pohřbil"
+  },
+  "imperfecto": {
+   "es": "él enterraba",
+   "cs": "on pohřbíval"
+  },
+  "futuro": {
+   "es": "él enterrará",
+   "cs": "on pohřbí"
+  },
+  "subjuntivo": {
+   "es": "que él entierre",
+   "cs": "aby pohřbil"
+  },
+  "participio": {
+   "es": "enterrado",
+   "cs": "pohřbený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entretener",
+   "cs": "bavit • pobavit • zdržovat"
+  },
+  "presente": {
+   "es": "yo entretengo · él entretiene",
+   "cs": "já bavím · on baví"
+  },
+  "indefinido": {
+   "es": "él entretuvo",
+   "cs": "on pobavil"
+  },
+  "imperfecto": {
+   "es": "él entretenía",
+   "cs": "on bavil"
+  },
+  "futuro": {
+   "es": "él entretendrá",
+   "cs": "on pobaví"
+  },
+  "subjuntivo": {
+   "es": "que él entretenga",
+   "cs": "aby pobavil"
+  },
+  "participio": {
+   "es": "entretenido",
+   "cs": "zdržený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "envolver",
+   "cs": "balit • zabalit • obalovat"
+  },
+  "presente": {
+   "es": "yo envuelvo · él envuelve",
+   "cs": "já balím · on balí"
+  },
+  "indefinido": {
+   "es": "él envolvió",
+   "cs": "on zabalil"
+  },
+  "imperfecto": {
+   "es": "él envolvía",
+   "cs": "on balil"
+  },
+  "futuro": {
+   "es": "él envolverá",
+   "cs": "on zabalí"
+  },
+  "subjuntivo": {
+   "es": "que él envuelva",
+   "cs": "aby zabalil"
+  },
+  "participio": {
+   "es": "envuelto",
+   "cs": "zabalený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esforzarse",
+   "cs": "snažit se • vynaložit úsilí"
+  },
+  "presente": {
+   "es": "yo me esfuerzo · él se esfuerza",
+   "cs": "já se snažím · on se snaží"
+  },
+  "indefinido": {
+   "es": "él se esforzó",
+   "cs": "on se vynasnažil"
+  },
+  "imperfecto": {
+   "es": "él se esforzaba",
+   "cs": "on se snažil"
+  },
+  "futuro": {
+   "es": "él se esforzará",
+   "cs": "on se vynasnaží"
+  },
+  "subjuntivo": {
+   "es": "que él se esfuerce",
+   "cs": "aby se vynasnažil"
+  },
+  "participio": {
+   "es": "esforzado",
+   "cs": "který se vynasnažil"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "establecer",
+   "cs": "zakládat • založit • stanovit"
+  },
+  "presente": {
+   "es": "yo establezco · él establece",
+   "cs": "já zakládám · on zakládá"
+  },
+  "indefinido": {
+   "es": "él estableció",
+   "cs": "on založil"
+  },
+  "imperfecto": {
+   "es": "él establecía",
+   "cs": "on zakládal"
+  },
+  "futuro": {
+   "es": "él establecerá",
+   "cs": "on založí"
+  },
+  "subjuntivo": {
+   "es": "que él establezca",
+   "cs": "aby založil"
+  },
+  "participio": {
+   "es": "establecido",
+   "cs": "založený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estremecerse",
+   "cs": "chvět se • zachvět se • otřást se"
+  },
+  "presente": {
+   "es": "yo me estremezco · él se estremece",
+   "cs": "já se chvěji · on se chvěje"
+  },
+  "indefinido": {
+   "es": "él se estremeció",
+   "cs": "on se zachvěl"
+  },
+  "imperfecto": {
+   "es": "él se estremecía",
+   "cs": "on se chvěl"
+  },
+  "futuro": {
+   "es": "él se estremecerá",
+   "cs": "on se zachvěje"
+  },
+  "subjuntivo": {
+   "es": "que él se estremezca",
+   "cs": "aby se zachvěl"
+  },
+  "participio": {
+   "es": "estremecido",
+   "cs": "který se zachvěl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "excluir",
+   "cs": "vylučovat • vyloučit"
+  },
+  "presente": {
+   "es": "yo excluyo · él excluye",
+   "cs": "já vylučuji · on vylučuje"
+  },
+  "indefinido": {
+   "es": "él excluyó",
+   "cs": "on vyloučil"
+  },
+  "imperfecto": {
+   "es": "él excluía",
+   "cs": "on vylučoval"
+  },
+  "futuro": {
+   "es": "él excluirá",
+   "cs": "on vyloučí"
+  },
+  "subjuntivo": {
+   "es": "que él excluya",
+   "cs": "aby vyloučil"
+  },
+  "participio": {
+   "es": "excluido",
+   "cs": "vyloučený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "expedir",
+   "cs": "vydávat • vydat • odesílat"
+  },
+  "presente": {
+   "es": "yo expido · él expide",
+   "cs": "já vydávám · on vydává"
+  },
+  "indefinido": {
+   "es": "él expidió",
+   "cs": "on vydal"
+  },
+  "imperfecto": {
+   "es": "él expedía",
+   "cs": "on vydával"
+  },
+  "futuro": {
+   "es": "él expedirá",
+   "cs": "on vydá"
+  },
+  "subjuntivo": {
+   "es": "que él expida",
+   "cs": "aby vydal"
+  },
+  "participio": {
+   "es": "expedido",
+   "cs": "vydaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "exponer",
+   "cs": "vystavovat • vystavit • vykládat"
+  },
+  "presente": {
+   "es": "yo expongo · él expone",
+   "cs": "já vystavuji · on vystavuje"
+  },
+  "indefinido": {
+   "es": "él expuso",
+   "cs": "on vystavil"
+  },
+  "imperfecto": {
+   "es": "él exponía",
+   "cs": "on vystavoval"
+  },
+  "futuro": {
+   "es": "él expondrá",
+   "cs": "on vystaví"
+  },
+  "subjuntivo": {
+   "es": "que él exponga",
+   "cs": "aby vystavil"
+  },
+  "participio": {
+   "es": "expuesto",
+   "cs": "vystavený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "extender",
+   "cs": "rozšiřovat • rozšířit • rozprostírat"
+  },
+  "presente": {
+   "es": "yo extiendo · él extiende",
+   "cs": "já rozšiřuji · on rozšiřuje"
+  },
+  "indefinido": {
+   "es": "él extendió",
+   "cs": "on rozšířil"
+  },
+  "imperfecto": {
+   "es": "él extendía",
+   "cs": "on rozšiřoval"
+  },
+  "futuro": {
+   "es": "él extenderá",
+   "cs": "on rozšíří"
+  },
+  "subjuntivo": {
+   "es": "que él extienda",
+   "cs": "aby rozšířil"
+  },
+  "participio": {
+   "es": "extendido",
+   "cs": "rozšířený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fluir",
+   "cs": "téct • plynout"
+  },
+  "presente": {
+   "es": "yo fluyo · él fluye",
+   "cs": "já teču · on teče"
+  },
+  "indefinido": {
+   "es": "él fluyó",
+   "cs": "on vytekl"
+  },
+  "imperfecto": {
+   "es": "él fluía",
+   "cs": "on tekl"
+  },
+  "futuro": {
+   "es": "él fluirá",
+   "cs": "on poteče"
+  },
+  "subjuntivo": {
+   "es": "que él fluya",
+   "cs": "aby tekl"
+  },
+  "participio": {
+   "es": "fluido",
+   "cs": "který vytekl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fortalecer",
+   "cs": "posilovat • posílit"
+  },
+  "presente": {
+   "es": "yo fortalezco · él fortalece",
+   "cs": "já posiluji · on posiluje"
+  },
+  "indefinido": {
+   "es": "él fortaleció",
+   "cs": "on posílil"
+  },
+  "imperfecto": {
+   "es": "él fortalecía",
+   "cs": "on posiloval"
+  },
+  "futuro": {
+   "es": "él fortalecerá",
+   "cs": "on posílí"
+  },
+  "subjuntivo": {
+   "es": "que él fortalezca",
+   "cs": "aby posílil"
+  },
+  "participio": {
+   "es": "fortalecido",
+   "cs": "posílený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gemir",
+   "cs": "sténat • zasténat"
+  },
+  "presente": {
+   "es": "yo gimo · él gime",
+   "cs": "já sténám · on sténá"
+  },
+  "indefinido": {
+   "es": "él gimió",
+   "cs": "on zasténal"
+  },
+  "imperfecto": {
+   "es": "él gemía",
+   "cs": "on sténal"
+  },
+  "futuro": {
+   "es": "él gemirá",
+   "cs": "on zasténá"
+  },
+  "subjuntivo": {
+   "es": "que él gima",
+   "cs": "aby sténal"
+  },
+  "participio": {
+   "es": "gemido",
+   "cs": "který sténal"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gobernar",
+   "cs": "vládnout • řídit"
+  },
+  "presente": {
+   "es": "yo gobierno · él gobierna",
+   "cs": "já vládnu · on vládne"
+  },
+  "indefinido": {
+   "es": "él gobernó",
+   "cs": "on vládl"
+  },
+  "imperfecto": {
+   "es": "él gobernaba",
+   "cs": "on vládl"
+  },
+  "futuro": {
+   "es": "él gobernará",
+   "cs": "on bude vládnout"
+  },
+  "subjuntivo": {
+   "es": "que él gobierne",
+   "cs": "aby vládl"
+  },
+  "participio": {
+   "es": "gobernado",
+   "cs": "ovládaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gruñir",
+   "cs": "vrčet • zavrčet • bručet"
+  },
+  "presente": {
+   "es": "yo gruño · él gruñe",
+   "cs": "já vrčím · on vrčí"
+  },
+  "indefinido": {
+   "es": "él gruñó",
+   "cs": "on zavrčel"
+  },
+  "imperfecto": {
+   "es": "él gruñía",
+   "cs": "on vrčel"
+  },
+  "futuro": {
+   "es": "él gruñirá",
+   "cs": "on zavrčí"
+  },
+  "subjuntivo": {
+   "es": "que él gruña",
+   "cs": "aby vrčel"
+  },
+  "participio": {
+   "es": "gruñido",
+   "cs": "který vrčel"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "herir",
+   "cs": "zraňovat • zranit"
+  },
+  "presente": {
+   "es": "yo hiero · él hiere",
+   "cs": "já zraňuji · on zraňuje"
+  },
+  "indefinido": {
+   "es": "él hirió",
+   "cs": "on zranil"
+  },
+  "imperfecto": {
+   "es": "él hería",
+   "cs": "on zraňoval"
+  },
+  "futuro": {
+   "es": "él herirá",
+   "cs": "on zraní"
+  },
+  "subjuntivo": {
+   "es": "que él hiera",
+   "cs": "aby zranil"
+  },
+  "participio": {
+   "es": "herido",
+   "cs": "zraněný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hervir",
+   "cs": "vařit • uvařit • vřít"
+  },
+  "presente": {
+   "es": "yo hiervo · él hierve",
+   "cs": "já vařím · on vaří"
+  },
+  "indefinido": {
+   "es": "él hirvió",
+   "cs": "on uvařil"
+  },
+  "imperfecto": {
+   "es": "él hervía",
+   "cs": "on vařil"
+  },
+  "futuro": {
+   "es": "él hervirá",
+   "cs": "on uvaří"
+  },
+  "subjuntivo": {
+   "es": "que él hierva",
+   "cs": "aby uvařil"
+  },
+  "participio": {
+   "es": "hervido",
+   "cs": "vařený • převařený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "huir",
+   "cs": "utíkat • utéct"
+  },
+  "presente": {
+   "es": "yo huyo · él huye",
+   "cs": "já utíkám · on utíká"
+  },
+  "indefinido": {
+   "es": "él huyó",
+   "cs": "on utekl"
+  },
+  "imperfecto": {
+   "es": "él huía",
+   "cs": "on utíkal"
+  },
+  "futuro": {
+   "es": "él huirá",
+   "cs": "on uteče"
+  },
+  "subjuntivo": {
+   "es": "que él huya",
+   "cs": "aby utekl"
+  },
+  "participio": {
+   "es": "huido",
+   "cs": "uprchlý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "impedir",
+   "cs": "bránit • zabránit • znemožňovat"
+  },
+  "presente": {
+   "es": "yo impido · él impide",
+   "cs": "já bráním · on brání"
+  },
+  "indefinido": {
+   "es": "él impidió",
+   "cs": "on zabránil"
+  },
+  "imperfecto": {
+   "es": "él impedía",
+   "cs": "on bránil"
+  },
+  "futuro": {
+   "es": "él impedirá",
+   "cs": "on zabrání"
+  },
+  "subjuntivo": {
+   "es": "que él impida",
+   "cs": "aby zabránil"
+  },
+  "participio": {
+   "es": "impedido",
+   "cs": "znemožněný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imprimir",
+   "cs": "tisknout • vytisknout"
+  },
+  "presente": {
+   "es": "yo imprimo · él imprime",
+   "cs": "já tisknu · on tiskne"
+  },
+  "indefinido": {
+   "es": "él imprimió",
+   "cs": "on vytiskl"
+  },
+  "imperfecto": {
+   "es": "él imprimía",
+   "cs": "on tiskl"
+  },
+  "futuro": {
+   "es": "él imprimirá",
+   "cs": "on vytiskne"
+  },
+  "subjuntivo": {
+   "es": "que él imprima",
+   "cs": "aby vytiskl"
+  },
+  "participio": {
+   "es": "impreso / imprimido",
+   "cs": "vytištěný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "incluir",
+   "cs": "zahrnovat • zahrnout • zařadit"
+  },
+  "presente": {
+   "es": "yo incluyo · él incluye",
+   "cs": "já zahrnuji · on zahrnuje"
+  },
+  "indefinido": {
+   "es": "él incluyó",
+   "cs": "on zahrnul"
+  },
+  "imperfecto": {
+   "es": "él incluía",
+   "cs": "on zahrnoval"
+  },
+  "futuro": {
+   "es": "él incluirá",
+   "cs": "on zahrne"
+  },
+  "subjuntivo": {
+   "es": "que él incluya",
+   "cs": "aby zahrnul"
+  },
+  "participio": {
+   "es": "incluido",
+   "cs": "zahrnutý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instituir",
+   "cs": "zakládat • založit • ustanovit"
+  },
+  "presente": {
+   "es": "yo instituyo · él instituye",
+   "cs": "já zakládám · on zakládá"
+  },
+  "indefinido": {
+   "es": "él instituyó",
+   "cs": "on založil"
+  },
+  "imperfecto": {
+   "es": "él instituía",
+   "cs": "on zakládal"
+  },
+  "futuro": {
+   "es": "él instituirá",
+   "cs": "on založí"
+  },
+  "subjuntivo": {
+   "es": "que él instituya",
+   "cs": "aby založil"
+  },
+  "participio": {
+   "es": "instituido",
+   "cs": "založený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instruir",
+   "cs": "školit • vyškolit • poučovat"
+  },
+  "presente": {
+   "es": "yo instruyo · él instruye",
+   "cs": "já školím · on školí"
+  },
+  "indefinido": {
+   "es": "él instruyó",
+   "cs": "on vyškolil"
+  },
+  "imperfecto": {
+   "es": "él instruía",
+   "cs": "on školil"
+  },
+  "futuro": {
+   "es": "él instruirá",
+   "cs": "on vyškolí"
+  },
+  "subjuntivo": {
+   "es": "que él instruya",
+   "cs": "aby vyškolil"
+  },
+  "participio": {
+   "es": "instruido",
+   "cs": "vyškolený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "invertir",
+   "cs": "investovat • převrátit"
+  },
+  "presente": {
+   "es": "yo invierto · él invierte",
+   "cs": "já investuji · on investuje"
+  },
+  "indefinido": {
+   "es": "él invirtió",
+   "cs": "on investoval"
+  },
+  "imperfecto": {
+   "es": "él invertía",
+   "cs": "on investoval"
+  },
+  "futuro": {
+   "es": "él invertirá",
+   "cs": "on bude investovat"
+  },
+  "subjuntivo": {
+   "es": "que él invierta",
+   "cs": "aby investoval"
+  },
+  "participio": {
+   "es": "invertido",
+   "cs": "investovaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "moler",
+   "cs": "mlít • semlít"
+  },
+  "presente": {
+   "es": "yo muelo · él muele",
+   "cs": "já melu · on mele"
+  },
+  "indefinido": {
+   "es": "él molió",
+   "cs": "on semlel"
+  },
+  "imperfecto": {
+   "es": "él molía",
+   "cs": "on mlel"
+  },
+  "futuro": {
+   "es": "él molerá",
+   "cs": "on semele"
+  },
+  "subjuntivo": {
+   "es": "que él muela",
+   "cs": "aby semlel"
+  },
+  "participio": {
+   "es": "molido",
+   "cs": "mletý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mover",
+   "cs": "hýbat • pohnout • přesouvat"
+  },
+  "presente": {
+   "es": "yo muevo · él mueve",
+   "cs": "já hýbu · on hýbe"
+  },
+  "indefinido": {
+   "es": "él movió",
+   "cs": "on pohnul"
+  },
+  "imperfecto": {
+   "es": "él movía",
+   "cs": "on hýbal"
+  },
+  "futuro": {
+   "es": "él moverá",
+   "cs": "on pohne"
+  },
+  "subjuntivo": {
+   "es": "que él mueva",
+   "cs": "aby pohnul"
+  },
+  "participio": {
+   "es": "movido",
+   "cs": "přesunutý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "negarse",
+   "cs": "odmítat • odmítnout"
+  },
+  "presente": {
+   "es": "yo me niego · él se niega",
+   "cs": "já odmítám · on odmítá"
+  },
+  "indefinido": {
+   "es": "él se negó",
+   "cs": "on odmítl"
+  },
+  "imperfecto": {
+   "es": "él se negaba",
+   "cs": "on odmítal"
+  },
+  "futuro": {
+   "es": "él se negará",
+   "cs": "on odmítne"
+  },
+  "subjuntivo": {
+   "es": "que él se niegue",
+   "cs": "aby odmítl"
+  },
+  "participio": {
+   "es": "negado",
+   "cs": "který odmítl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obedecer",
+   "cs": "poslouchat • poslechnout • být poslušný"
+  },
+  "presente": {
+   "es": "yo obedezco · él obedece",
+   "cs": "já poslouchám · on poslouchá"
+  },
+  "indefinido": {
+   "es": "él obedeció",
+   "cs": "on poslechl"
+  },
+  "imperfecto": {
+   "es": "él obedecía",
+   "cs": "on poslouchal"
+  },
+  "futuro": {
+   "es": "él obedecerá",
+   "cs": "on poslechne"
+  },
+  "subjuntivo": {
+   "es": "que él obedezca",
+   "cs": "aby poslechl"
+  },
+  "participio": {
+   "es": "obedecido",
+   "cs": "který poslechl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obstruir",
+   "cs": "blokovat • zablokovat • ucpávat"
+  },
+  "presente": {
+   "es": "yo obstruyo · él obstruye",
+   "cs": "já blokuji · on blokuje"
+  },
+  "indefinido": {
+   "es": "él obstruyó",
+   "cs": "on zablokoval"
+  },
+  "imperfecto": {
+   "es": "él obstruía",
+   "cs": "on blokoval"
+  },
+  "futuro": {
+   "es": "él obstruirá",
+   "cs": "on zablokuje"
+  },
+  "subjuntivo": {
+   "es": "que él obstruya",
+   "cs": "aby zablokoval"
+  },
+  "participio": {
+   "es": "obstruido",
+   "cs": "zablokovaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ofrecer",
+   "cs": "nabízet • nabídnout"
+  },
+  "presente": {
+   "es": "yo ofrezco · él ofrece",
+   "cs": "já nabízím · on nabízí"
+  },
+  "indefinido": {
+   "es": "él ofreció",
+   "cs": "on nabídl"
+  },
+  "imperfecto": {
+   "es": "él ofrecía",
+   "cs": "on nabízel"
+  },
+  "futuro": {
+   "es": "él ofrecerá",
+   "cs": "on nabídne"
+  },
+  "subjuntivo": {
+   "es": "que él ofrezca",
+   "cs": "aby nabídl"
+  },
+  "participio": {
+   "es": "ofrecido",
+   "cs": "nabídnutý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perecer",
+   "cs": "hynout • zahynout"
+  },
+  "presente": {
+   "es": "yo perezco · él perece",
+   "cs": "já hynu · on hyne"
+  },
+  "indefinido": {
+   "es": "él pereció",
+   "cs": "on zahynul"
+  },
+  "imperfecto": {
+   "es": "él perecía",
+   "cs": "on hynul"
+  },
+  "futuro": {
+   "es": "él perecerá",
+   "cs": "on zahyne"
+  },
+  "subjuntivo": {
+   "es": "que él perezca",
+   "cs": "aby zahynul"
+  },
+  "participio": {
+   "es": "perecido",
+   "cs": "který zahynul"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "permanecer",
+   "cs": "zůstávat • zůstat"
+  },
+  "presente": {
+   "es": "yo permanezco · él permanece",
+   "cs": "já zůstávám · on zůstává"
+  },
+  "indefinido": {
+   "es": "él permaneció",
+   "cs": "on zůstal"
+  },
+  "imperfecto": {
+   "es": "él permanecía",
+   "cs": "on zůstával"
+  },
+  "futuro": {
+   "es": "él permanecerá",
+   "cs": "on zůstane"
+  },
+  "subjuntivo": {
+   "es": "que él permanezca",
+   "cs": "aby zůstal"
+  },
+  "participio": {
+   "es": "permanecido",
+   "cs": "který zůstal"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perseguir",
+   "cs": "pronásledovat • usilovat o"
+  },
+  "presente": {
+   "es": "yo persigo · él persigue",
+   "cs": "já pronásleduji · on pronásleduje"
+  },
+  "indefinido": {
+   "es": "él persiguió",
+   "cs": "on pronásledoval"
+  },
+  "imperfecto": {
+   "es": "él perseguía",
+   "cs": "on pronásledoval"
+  },
+  "futuro": {
+   "es": "él perseguirá",
+   "cs": "on bude pronásledovat"
+  },
+  "subjuntivo": {
+   "es": "que él persiga",
+   "cs": "aby pronásledoval"
+  },
+  "participio": {
+   "es": "perseguido",
+   "cs": "pronásledovaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "preferir",
+   "cs": "dávat přednost • upřednostňovat"
+  },
+  "presente": {
+   "es": "yo prefiero · él prefiere",
+   "cs": "já dávám přednost · on dává přednost"
+  },
+  "indefinido": {
+   "es": "él prefirió",
+   "cs": "on dal přednost"
+  },
+  "imperfecto": {
+   "es": "él prefería",
+   "cs": "on dával přednost"
+  },
+  "futuro": {
+   "es": "él preferirá",
+   "cs": "on dá přednost"
+  },
+  "subjuntivo": {
+   "es": "que él prefiera",
+   "cs": "aby dal přednost"
+  },
+  "participio": {
+   "es": "preferido",
+   "cs": "upřednostňovaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prever",
+   "cs": "předvídat • předpokládat"
+  },
+  "presente": {
+   "es": "yo preveo · él prevé",
+   "cs": "já předvídám · on předvídá"
+  },
+  "indefinido": {
+   "es": "él previó",
+   "cs": "on předpověděl"
+  },
+  "imperfecto": {
+   "es": "él preveía",
+   "cs": "on předvídal"
+  },
+  "futuro": {
+   "es": "él preverá",
+   "cs": "on předpoví"
+  },
+  "subjuntivo": {
+   "es": "que él prevea",
+   "cs": "aby předpověděl"
+  },
+  "participio": {
+   "es": "previsto",
+   "cs": "předpokládaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "producir",
+   "cs": "vyrábět • vyrobit"
+  },
+  "presente": {
+   "es": "yo produzco · él produce",
+   "cs": "já vyrábím · on vyrábí"
+  },
+  "indefinido": {
+   "es": "él produjo",
+   "cs": "on vyrobil"
+  },
+  "imperfecto": {
+   "es": "él producía",
+   "cs": "on vyráběl"
+  },
+  "futuro": {
+   "es": "él producirá",
+   "cs": "on vyrobí"
+  },
+  "subjuntivo": {
+   "es": "que él produzca",
+   "cs": "aby vyrobil"
+  },
+  "participio": {
+   "es": "producido",
+   "cs": "vyrobený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "promover",
+   "cs": "podporovat • propagovat • povýšit"
+  },
+  "presente": {
+   "es": "yo promuevo · él promueve",
+   "cs": "já podporuji · on podporuje"
+  },
+  "indefinido": {
+   "es": "él promovió",
+   "cs": "on povýšil"
+  },
+  "imperfecto": {
+   "es": "él promovía",
+   "cs": "on podporoval"
+  },
+  "futuro": {
+   "es": "él promoverá",
+   "cs": "on povýší"
+  },
+  "subjuntivo": {
+   "es": "que él promueva",
+   "cs": "aby povýšil"
+  },
+  "participio": {
+   "es": "promovido",
+   "cs": "povýšený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "proponer",
+   "cs": "navrhovat • navrhnout"
+  },
+  "presente": {
+   "es": "yo propongo · él propone",
+   "cs": "já navrhuji · on navrhuje"
+  },
+  "indefinido": {
+   "es": "él propuso",
+   "cs": "on navrhl"
+  },
+  "imperfecto": {
+   "es": "él proponía",
+   "cs": "on navrhoval"
+  },
+  "futuro": {
+   "es": "él propondrá",
+   "cs": "on navrhne"
+  },
+  "subjuntivo": {
+   "es": "que él proponga",
+   "cs": "aby navrhl"
+  },
+  "participio": {
+   "es": "propuesto",
+   "cs": "navržený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "quebrar",
+   "cs": "lámat • zlomit • zbankrotovat"
+  },
+  "presente": {
+   "es": "yo quiebro · él quiebra",
+   "cs": "já lámu · on láme"
+  },
+  "indefinido": {
+   "es": "él quebró",
+   "cs": "on zlomil"
+  },
+  "imperfecto": {
+   "es": "él quebraba",
+   "cs": "on lámal"
+  },
+  "futuro": {
+   "es": "él quebrará",
+   "cs": "on zlomí"
+  },
+  "subjuntivo": {
+   "es": "que él quiebre",
+   "cs": "aby zlomil"
+  },
+  "participio": {
+   "es": "quebrado",
+   "cs": "zlomený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reducir",
+   "cs": "snižovat • snížit • zmenšovat"
+  },
+  "presente": {
+   "es": "yo reduzco · él reduce",
+   "cs": "já snižuji · on snižuje"
+  },
+  "indefinido": {
+   "es": "él redujo",
+   "cs": "on snížil"
+  },
+  "imperfecto": {
+   "es": "él reducía",
+   "cs": "on snižoval"
+  },
+  "futuro": {
+   "es": "él reducirá",
+   "cs": "on sníží"
+  },
+  "subjuntivo": {
+   "es": "que él reduzca",
+   "cs": "aby snížil"
+  },
+  "participio": {
+   "es": "reducido",
+   "cs": "snížený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reforzar",
+   "cs": "posilovat • posílit • zesilovat"
+  },
+  "presente": {
+   "es": "yo refuerzo · él refuerza",
+   "cs": "já posiluji · on posiluje"
+  },
+  "indefinido": {
+   "es": "él reforzó",
+   "cs": "on posílil"
+  },
+  "imperfecto": {
+   "es": "él reforzaba",
+   "cs": "on posiloval"
+  },
+  "futuro": {
+   "es": "él reforzará",
+   "cs": "on posílí"
+  },
+  "subjuntivo": {
+   "es": "que él refuerce",
+   "cs": "aby posílil"
+  },
+  "participio": {
+   "es": "reforzado",
+   "cs": "posílený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "relucir",
+   "cs": "lesknout se • třpytit se"
+  },
+  "presente": {
+   "es": "yo reluzco · él reluce",
+   "cs": "já se lesknu · on se leskne"
+  },
+  "indefinido": {
+   "es": "él relució",
+   "cs": "on se zaleskl"
+  },
+  "imperfecto": {
+   "es": "él relucía",
+   "cs": "on se leskl"
+  },
+  "futuro": {
+   "es": "él relucirá",
+   "cs": "on se bude lesknout"
+  },
+  "subjuntivo": {
+   "es": "que él reluzca",
+   "cs": "aby se leskl"
+  },
+  "participio": {
+   "es": "relucido",
+   "cs": "který se leskl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remendar",
+   "cs": "záplatovat • zalátat • cerovat"
+  },
+  "presente": {
+   "es": "yo remiendo · él remienda",
+   "cs": "já záplatuji · on záplatuje"
+  },
+  "indefinido": {
+   "es": "él remendó",
+   "cs": "on zalátal"
+  },
+  "imperfecto": {
+   "es": "él remendaba",
+   "cs": "on záplatoval"
+  },
+  "futuro": {
+   "es": "él remendará",
+   "cs": "on zalátá"
+  },
+  "subjuntivo": {
+   "es": "que él remiende",
+   "cs": "aby zalátal"
+  },
+  "participio": {
+   "es": "remendado",
+   "cs": "zalátaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "renovar",
+   "cs": "obnovovat • obnovit • renovovat"
+  },
+  "presente": {
+   "es": "yo renuevo · él renueva",
+   "cs": "já obnovuji · on obnovuje"
+  },
+  "indefinido": {
+   "es": "él renovó",
+   "cs": "on obnovil"
+  },
+  "imperfecto": {
+   "es": "él renovaba",
+   "cs": "on obnovoval"
+  },
+  "futuro": {
+   "es": "él renovará",
+   "cs": "on obnoví"
+  },
+  "subjuntivo": {
+   "es": "que él renueve",
+   "cs": "aby obnovil"
+  },
+  "participio": {
+   "es": "renovado",
+   "cs": "obnovený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reproducir",
+   "cs": "reprodukovat • přehrát"
+  },
+  "presente": {
+   "es": "yo reproduzco · él reproduce",
+   "cs": "já přehrávám · on přehrává"
+  },
+  "indefinido": {
+   "es": "él reprodujo",
+   "cs": "on přehrál"
+  },
+  "imperfecto": {
+   "es": "él reproducía",
+   "cs": "on přehrával"
+  },
+  "futuro": {
+   "es": "él reproducirá",
+   "cs": "on přehraje"
+  },
+  "subjuntivo": {
+   "es": "que él reproduzca",
+   "cs": "aby přehrál"
+  },
+  "participio": {
+   "es": "reproducido",
+   "cs": "přehraný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "requerir",
+   "cs": "vyžadovat • požadovat"
+  },
+  "presente": {
+   "es": "yo requiero · él requiere",
+   "cs": "já vyžaduji · on vyžaduje"
+  },
+  "indefinido": {
+   "es": "él requirió",
+   "cs": "on si vyžádal"
+  },
+  "imperfecto": {
+   "es": "él requería",
+   "cs": "on vyžadoval"
+  },
+  "futuro": {
+   "es": "él requerirá",
+   "cs": "on bude vyžadovat"
+  },
+  "subjuntivo": {
+   "es": "que él requiera",
+   "cs": "aby vyžadoval"
+  },
+  "participio": {
+   "es": "requerido",
+   "cs": "vyžadovaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resolver",
+   "cs": "řešit • vyřešit • rozhodnout"
+  },
+  "presente": {
+   "es": "yo resuelvo · él resuelve",
+   "cs": "já řeším · on řeší"
+  },
+  "indefinido": {
+   "es": "él resolvió",
+   "cs": "on vyřešil"
+  },
+  "imperfecto": {
+   "es": "él resolvía",
+   "cs": "on řešil"
+  },
+  "futuro": {
+   "es": "él resolverá",
+   "cs": "on vyřeší"
+  },
+  "subjuntivo": {
+   "es": "que él resuelva",
+   "cs": "aby vyřešil"
+  },
+  "participio": {
+   "es": "resuelto",
+   "cs": "vyřešený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resonar",
+   "cs": "znít • zaznít • rozléhat se"
+  },
+  "presente": {
+   "es": "yo resueno · él resuena",
+   "cs": "já zním · on zní"
+  },
+  "indefinido": {
+   "es": "él resonó",
+   "cs": "on zazněl"
+  },
+  "imperfecto": {
+   "es": "él resonaba",
+   "cs": "on zněl"
+  },
+  "futuro": {
+   "es": "él resonará",
+   "cs": "on zazní"
+  },
+  "subjuntivo": {
+   "es": "que él resuene",
+   "cs": "aby zazněl"
+  },
+  "participio": {
+   "es": "resonado",
+   "cs": "který zazněl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reunir",
+   "cs": "shromažďovat • shromáždit • spojovat"
+  },
+  "presente": {
+   "es": "yo reúno · él reúne",
+   "cs": "já shromažďuji · on shromažďuje"
+  },
+  "indefinido": {
+   "es": "él reunió",
+   "cs": "on shromáždil"
+  },
+  "imperfecto": {
+   "es": "él reunía",
+   "cs": "on shromažďoval"
+  },
+  "futuro": {
+   "es": "él reunirá",
+   "cs": "on shromáždí"
+  },
+  "subjuntivo": {
+   "es": "que él reúna",
+   "cs": "aby shromáždil"
+  },
+  "participio": {
+   "es": "reunido",
+   "cs": "shromážděný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reñir",
+   "cs": "hádat se • pohádat se • hubovat"
+  },
+  "presente": {
+   "es": "yo riño · él riñe",
+   "cs": "já se hádám · on se hádá"
+  },
+  "indefinido": {
+   "es": "él riñó",
+   "cs": "on se pohádal"
+  },
+  "imperfecto": {
+   "es": "él reñía",
+   "cs": "on se hádal"
+  },
+  "futuro": {
+   "es": "él reñirá",
+   "cs": "on se pohádá"
+  },
+  "subjuntivo": {
+   "es": "que él riña",
+   "cs": "aby se pohádal"
+  },
+  "participio": {
+   "es": "reñido",
+   "cs": "který se pohádal"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rodar",
+   "cs": "kutálet se • točit (film)"
+  },
+  "presente": {
+   "es": "yo ruedo · él rueda",
+   "cs": "já se kutálím · on se kutálí"
+  },
+  "indefinido": {
+   "es": "él rodó",
+   "cs": "on se skutálel"
+  },
+  "imperfecto": {
+   "es": "él rodaba",
+   "cs": "on se kutálel"
+  },
+  "futuro": {
+   "es": "él rodará",
+   "cs": "on se skutálí"
+  },
+  "subjuntivo": {
+   "es": "que él ruede",
+   "cs": "aby se skutálel"
+  },
+  "participio": {
+   "es": "rodado",
+   "cs": "natočený (o filmu)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "roer",
+   "cs": "hryzat • ohryzat"
+  },
+  "presente": {
+   "es": "yo roo · él roe",
+   "cs": "já hryžu · on hryže"
+  },
+  "indefinido": {
+   "es": "él royó",
+   "cs": "on ohryzal"
+  },
+  "imperfecto": {
+   "es": "él roía",
+   "cs": "on hryzal"
+  },
+  "futuro": {
+   "es": "él roerá",
+   "cs": "on ohryže"
+  },
+  "subjuntivo": {
+   "es": "que él roa",
+   "cs": "aby ohryzal"
+  },
+  "participio": {
+   "es": "roído",
+   "cs": "ohryzaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "romper",
+   "cs": "rozbíjet • rozbít • trhat • roztrhat"
+  },
+  "presente": {
+   "es": "yo rompo · él rompe",
+   "cs": "já rozbíjím · on rozbíjí"
+  },
+  "indefinido": {
+   "es": "él rompió",
+   "cs": "on rozbil"
+  },
+  "imperfecto": {
+   "es": "él rompía",
+   "cs": "on rozbíjel"
+  },
+  "futuro": {
+   "es": "él romperá",
+   "cs": "on rozbije"
+  },
+  "subjuntivo": {
+   "es": "que él rompa",
+   "cs": "aby rozbil"
+  },
+  "participio": {
+   "es": "roto",
+   "cs": "rozbitý • roztrhaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "satisfacer",
+   "cs": "uspokojovat • uspokojit"
+  },
+  "presente": {
+   "es": "yo satisfago · él satisface",
+   "cs": "já uspokojuji · on uspokojuje"
+  },
+  "indefinido": {
+   "es": "él satisfizo",
+   "cs": "on uspokojil"
+  },
+  "imperfecto": {
+   "es": "él satisfacía",
+   "cs": "on uspokojoval"
+  },
+  "futuro": {
+   "es": "él satisfará",
+   "cs": "on uspokojí"
+  },
+  "subjuntivo": {
+   "es": "que él satisfaga",
+   "cs": "aby uspokojil"
+  },
+  "participio": {
+   "es": "satisfecho",
+   "cs": "spokojený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "segar",
+   "cs": "kosit • posekat • žnout"
+  },
+  "presente": {
+   "es": "yo siego · él siega",
+   "cs": "já kosím · on kosí"
+  },
+  "indefinido": {
+   "es": "él segó",
+   "cs": "on posekal"
+  },
+  "imperfecto": {
+   "es": "él segaba",
+   "cs": "on kosil"
+  },
+  "futuro": {
+   "es": "él segará",
+   "cs": "on poseká"
+  },
+  "subjuntivo": {
+   "es": "que él siegue",
+   "cs": "aby posekal"
+  },
+  "participio": {
+   "es": "segado",
+   "cs": "posekaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sembrar",
+   "cs": "sít • zasít"
+  },
+  "presente": {
+   "es": "yo siembro · él siembra",
+   "cs": "já seji · on seje"
+  },
+  "indefinido": {
+   "es": "él sembró",
+   "cs": "on zasel"
+  },
+  "imperfecto": {
+   "es": "él sembraba",
+   "cs": "on sel"
+  },
+  "futuro": {
+   "es": "él sembrará",
+   "cs": "on zaseje"
+  },
+  "subjuntivo": {
+   "es": "que él siembre",
+   "cs": "aby zasel"
+  },
+  "participio": {
+   "es": "sembrado",
+   "cs": "zasetý"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sobresalir",
+   "cs": "vynikat • vyniknout • vyčnívat"
+  },
+  "presente": {
+   "es": "yo sobresalgo · él sobresale",
+   "cs": "já vynikám · on vyniká"
+  },
+  "indefinido": {
+   "es": "él sobresalió",
+   "cs": "on vynikl"
+  },
+  "imperfecto": {
+   "es": "él sobresalía",
+   "cs": "on vynikal"
+  },
+  "futuro": {
+   "es": "él sobresaldrá",
+   "cs": "on vynikne"
+  },
+  "subjuntivo": {
+   "es": "que él sobresalga",
+   "cs": "aby vynikl"
+  },
+  "participio": {
+   "es": "sobresalido",
+   "cs": "který vynikl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soltar",
+   "cs": "pouštět • pustit • vypouštět"
+  },
+  "presente": {
+   "es": "yo suelto · él suelta",
+   "cs": "já pouštím · on pouští"
+  },
+  "indefinido": {
+   "es": "él soltó",
+   "cs": "on pustil"
+  },
+  "imperfecto": {
+   "es": "él soltaba",
+   "cs": "on pouštěl"
+  },
+  "futuro": {
+   "es": "él soltará",
+   "cs": "on pustí"
+  },
+  "subjuntivo": {
+   "es": "que él suelte",
+   "cs": "aby pustil"
+  },
+  "participio": {
+   "es": "soltado",
+   "cs": "puštěný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sugerir",
+   "cs": "navrhovat • navrhnout • napovídat"
+  },
+  "presente": {
+   "es": "yo sugiero · él sugiere",
+   "cs": "já navrhuji · on navrhuje"
+  },
+  "indefinido": {
+   "es": "él sugirió",
+   "cs": "on navrhl"
+  },
+  "imperfecto": {
+   "es": "él sugería",
+   "cs": "on navrhoval"
+  },
+  "futuro": {
+   "es": "él sugerirá",
+   "cs": "on navrhne"
+  },
+  "subjuntivo": {
+   "es": "que él sugiera",
+   "cs": "aby navrhl"
+  },
+  "participio": {
+   "es": "sugerido",
+   "cs": "navržený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "suscribirse",
+   "cs": "přihlašovat se • přihlásit se • předplatit si"
+  },
+  "presente": {
+   "es": "yo me suscribo · él se suscribe",
+   "cs": "já se přihlašuji · on se přihlašuje"
+  },
+  "indefinido": {
+   "es": "él se suscribió",
+   "cs": "on se přihlásil"
+  },
+  "imperfecto": {
+   "es": "él se suscribía",
+   "cs": "on se přihlašoval"
+  },
+  "futuro": {
+   "es": "él se suscribirá",
+   "cs": "on se přihlásí"
+  },
+  "subjuntivo": {
+   "es": "que él se suscriba",
+   "cs": "aby se přihlásil"
+  },
+  "participio": {
+   "es": "suscrito",
+   "cs": "který se přihlásil"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sustituir",
+   "cs": "nahrazovat • nahradit"
+  },
+  "presente": {
+   "es": "yo sustituyo · él sustituye",
+   "cs": "já nahrazuji · on nahrazuje"
+  },
+  "indefinido": {
+   "es": "él sustituyó",
+   "cs": "on nahradil"
+  },
+  "imperfecto": {
+   "es": "él sustituía",
+   "cs": "on nahrazoval"
+  },
+  "futuro": {
+   "es": "él sustituirá",
+   "cs": "on nahradí"
+  },
+  "subjuntivo": {
+   "es": "que él sustituya",
+   "cs": "aby nahradil"
+  },
+  "participio": {
+   "es": "sustituido",
+   "cs": "nahrazený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "temblar",
+   "cs": "třást se • chvět se"
+  },
+  "presente": {
+   "es": "yo tiemblo · él tiembla",
+   "cs": "já se třesu · on se třese"
+  },
+  "indefinido": {
+   "es": "él tembló",
+   "cs": "on se zachvěl"
+  },
+  "imperfecto": {
+   "es": "él temblaba",
+   "cs": "on se třásl"
+  },
+  "futuro": {
+   "es": "él temblará",
+   "cs": "on se zachvěje"
+  },
+  "subjuntivo": {
+   "es": "que él tiemble",
+   "cs": "aby se třásl"
+  },
+  "participio": {
+   "es": "temblado",
+   "cs": "který se třásl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tentar",
+   "cs": "lákat • zlákat • pokoušet"
+  },
+  "presente": {
+   "es": "yo tiento · él tienta",
+   "cs": "já lákám · on láká"
+  },
+  "indefinido": {
+   "es": "él tentó",
+   "cs": "on zlákal"
+  },
+  "imperfecto": {
+   "es": "él tentaba",
+   "cs": "on lákal"
+  },
+  "futuro": {
+   "es": "él tentará",
+   "cs": "on zláká"
+  },
+  "subjuntivo": {
+   "es": "que él tiente",
+   "cs": "aby zlákal"
+  },
+  "participio": {
+   "es": "tentado",
+   "cs": "zlákaný"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "torcer",
+   "cs": "kroutit • zkroutit • odbočit"
+  },
+  "presente": {
+   "es": "yo tuerzo · él tuerce",
+   "cs": "já kroutím · on kroutí"
+  },
+  "indefinido": {
+   "es": "él torció",
+   "cs": "on zkroutil"
+  },
+  "imperfecto": {
+   "es": "él torcía",
+   "cs": "on kroutil"
+  },
+  "futuro": {
+   "es": "él torcerá",
+   "cs": "on zkroutí"
+  },
+  "subjuntivo": {
+   "es": "que él tuerza",
+   "cs": "aby zkroutil"
+  },
+  "participio": {
+   "es": "torcido",
+   "cs": "zkroucený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tostar",
+   "cs": "opékat • opéct • pražit"
+  },
+  "presente": {
+   "es": "yo tuesto · él tuesta",
+   "cs": "já opékám · on opéká"
+  },
+  "indefinido": {
+   "es": "él tostó",
+   "cs": "on opekl"
+  },
+  "imperfecto": {
+   "es": "él tostaba",
+   "cs": "on opékal"
+  },
+  "futuro": {
+   "es": "él tostará",
+   "cs": "on opeče"
+  },
+  "subjuntivo": {
+   "es": "que él tueste",
+   "cs": "aby opekl"
+  },
+  "participio": {
+   "es": "tostado",
+   "cs": "opečený"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tropezar",
+   "cs": "zakopávat • zakopnout"
+  },
+  "presente": {
+   "es": "yo tropiezo · él tropieza",
+   "cs": "já zakopávám · on zakopává"
+  },
+  "indefinido": {
+   "es": "él tropezó",
+   "cs": "on zakopl"
+  },
+  "imperfecto": {
+   "es": "él tropezaba",
+   "cs": "on zakopával"
+  },
+  "futuro": {
+   "es": "él tropezará",
+   "cs": "on zakopne"
+  },
+  "subjuntivo": {
+   "es": "que él tropiece",
+   "cs": "aby zakopl"
+  },
+  "participio": {
+   "es": "tropezado",
+   "cs": "který zakopl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volcar",
+   "cs": "převracet • převrátit"
+  },
+  "presente": {
+   "es": "yo vuelco · él vuelca",
+   "cs": "já převracím · on převrací"
+  },
+  "indefinido": {
+   "es": "él volcó",
+   "cs": "on převrátil"
+  },
+  "imperfecto": {
+   "es": "él volcaba",
+   "cs": "on převracel"
+  },
+  "futuro": {
+   "es": "él volcará",
+   "cs": "on převrátí"
+  },
+  "subjuntivo": {
+   "es": "que él vuelque",
+   "cs": "aby převrátil"
+  },
+  "participio": {
+   "es": "volcado",
+   "cs": "převrácený"
+  }
+ }
+]
