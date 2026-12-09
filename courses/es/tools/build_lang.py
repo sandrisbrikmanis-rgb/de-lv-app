@@ -39,3 +39,18 @@ os.makedirs(f'{B}/lang/{lang}', exist_ok=True)
 with open(f'{B}/lang/{lang}/vardi.tsv', 'w', encoding='utf-8') as f:
     f.write('id\tlevel\tde\tes\tglosa\tavots\n' + '\n'.join('\t'.join(x) for x in rows) + '\n')
 print(f'{lang}: {len(rows)} vārdi', dict(st), 'labojumi bez vārda:', sorted(unknown))
+# teikumi: sentences/sentences-es.tsv + tās pašas valodas teikums (work/sentences-glosses.tsv) + lang/<l>/teikumi-labojumi.tsv
+sg = {r['idx']: r for r in csv.DictReader(open(f'{B}/work/sentences-glosses.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE)}
+sfix = {}
+sp = f'{B}/lang/{lang}/teikumi-labojumi.tsv'
+if os.path.exists(sp):
+    for r in csv.DictReader(open(sp, encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE): sfix[r['idx']] = r
+srows, sst = [], collections.Counter()
+for r in csv.DictReader(open(f'{B}/sentences/sentences-es.tsv', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+    assert sg[r['idx']]['de'] == r['de'], r['idx']
+    t, src = (sfix[r['idx']]['teikums'], 'LAB') if r['idx'] in sfix else (sg[r['idx']][lang], 'DE')
+    sst[src] += 1
+    srows.append([r['idx'], r['es'], t, src])
+with open(f'{B}/lang/{lang}/teikumi.tsv', 'w', encoding='utf-8') as f:
+    f.write('idx\tes\tteikums\tavots\n' + '\n'.join('\t'.join(x) for x in srows) + '\n')
+print(f'{lang}: {len(srows)} teikumi', dict(sst))

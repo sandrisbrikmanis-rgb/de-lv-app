@@ -9,4 +9,10 @@ const L=['a1','a2','b1','b2','c1','c2'];const rows=[];let mis=0;
 for(const l of L){const base=load(path.join(root,'data',l+'.js'));const other={};for(const g of langs)other[g]=load(path.join(root,'data',g,l+'.js'));
  base.forEach((w,i)=>{const r=[`${l}:${i}`,w.de,w.lv];for(const g of langs){const e=other[g]&&other[g][i];if(e&&e.de!==w.de)mis++;r.push(e?e.lv:'');}rows.push(r.map(s=>String(s==null?'':s).replace(/[\t\n]/g,' ')).join('\t'));});}
 fs.writeFileSync(outp,['id','de','lv',...langs].join('\t')+'\n'+rows.join('\n')+'\n');
+// teikumi: data/sentences.js (lv) + data/<l>/sentences.js, tajā pašā indeksā
+function loadS(f){if(!fs.existsSync(f))return null;const c=vm.createContext({window:{}});vm.runInContext(fs.readFileSync(f,'utf8')+';this.__s=SENTENCE_ENTRIES;',c);return c.__s;}
+const sb=loadS(path.join(root,'data','sentences.js'));const so={};for(const g of langs)so[g]=loadS(path.join(root,'data',g,'sentences.js'));
+const srows=sb.map((s,i)=>[i,s.de,s.lv,...langs.map(g=>so[g]&&so[g][i]?so[g][i].lv:'')].map(x=>String(x==null?'':x).replace(/[\t\n]/g,' ')).join('\t'));
+fs.writeFileSync(path.join(path.dirname(outp),'sentences-glosses.tsv'),['idx','de','lv',...langs].join('\t')+'\n'+srows.join('\n')+'\n');
+console.log('teikumi',srows.length);
 console.log('rindas',rows.length,'valodas',['lv',...langs].length,'de neatbilst',mis);
