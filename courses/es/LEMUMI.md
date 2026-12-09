@@ -59,3 +59,4 @@ Lietotājs spāņu valodu nezina (2026-12-07) → spāņu jautājumus izlemj Cla
 - reír: indefinido rio bez akcenta zīmes (Ortografía 2010, vienzilbe); sonrió ar zīmi (a1:322, a1:323).
 - a1:243 enseguida: spāņu kursā LV glosa tikai „tūlīt” (lietotājs piekrīt; 4. posmā).
 - a1:672 zum izņemts (kā aufs/im/ins). Kartītes: 1 300.
+- 2026-12-09: siev. dz. vārdiem ar uzsvērtu a- vienskaitlī artikuls el (RAE DPD „el” 2.1): labots work/out — b1:1144 Griff „el • el” (mango • asa; bija „el • la”), b1:904 Fläche „la • el” (superficie • área), b2:90 Arie „el” (aria); darbs/k-16 b1:1144 es = „el mango • el asa”. Skripts pārbaudīja visus work/out: citu šādu kļūdu nav.
