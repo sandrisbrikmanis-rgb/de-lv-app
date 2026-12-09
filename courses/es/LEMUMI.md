@@ -60,3 +60,8 @@ Lietotājs spāņu valodu nezina (2026-12-07) → spāņu jautājumus izlemj Cla
 - a1:243 enseguida: spāņu kursā LV glosa tikai „tūlīt” (lietotājs piekrīt; 4. posmā).
 - a1:672 zum izņemts (kā aufs/im/ins). Kartītes: 1 300.
 - 2026-12-09: siev. dz. vārdiem ar uzsvērtu a- vienskaitlī artikuls el (RAE DPD „el” 2.1): labots work/out — b1:1144 Griff „el • el” (mango • asa; bija „el • la”), b1:904 Fläche „la • el” (superficie • área), b2:90 Arie „el” (aria); darbs/k-16 b1:1144 es = „el mango • el asa”. Skripts pārbaudīja visus work/out: citu šādu kļūdu nav.
+
+## 2026-12-09 — 4. posms (izejas valodas; sāk ar LV)
+- **Vācu saplūdušie prievārdi spāņu vārdu sarakstā** (tāpat kā kartītēs): a1:60 aufs, a1:296 ins, a1:293 im, b2:2115 zur → `R3-SKIP` (spāniski tās nav atsevišķas vārdformas; nozīmi sedz a1:295 en • a, a1:426 a, sobre, dentro de). a1:672 zum → **al** (a + el — īsta spāņu saplūdusī forma, tāpat kā a1:634 vom → del). Spāņu kurss: **8 891 vārds** (bija 8 895).
+- Glosas katrā izejas valodā: `lang/<l>/vardi.tsv` = vācu kursa glosa (`work/glosses.tsv`, `tools/dump_glosses.js`) + `lang/<l>/labojumi.tsv` (`tools/build_lang.py <l>`). Labo, ja: (1) vācu glosā ir nozīme, ko spāņu vārds nesedz (`note` „… bleibt offen”) — izņem; (2) izlaistais R2-DUP dublikāts nesa citu nozīmi, ko spāņu vārds sedz (salida — izbrauktuve, cuello — apkakle) — pievieno; (3) R1 — glosu saskaņo ar abiem spāņu vārdiem; (4) LV glosā vācu vārdi (b1:3636 „Sie”, c1:489 „sich ü.”).
+- esperar: gaidīt • cerēt (DLE „esperar” 1., 2.); chimenea: kamīns • skurstenis (DLE 1., 3.); abeto = baltegle (Abies; egle = pícea).

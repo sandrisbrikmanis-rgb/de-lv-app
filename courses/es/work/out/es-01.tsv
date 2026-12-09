@@ -33,9 +33,9 @@ b1:3334	sich bedanken	dar las gracias				v	R2-DUP		Sich ausdrücklich bei jemand
 a1:302	jetzt	ahora				adv	R2-DUP		Für diese Bedeutung ist dieselbe spanische Entsprechung passend.
 a2:1023	im Nu	en un instante				adv	R2-SYN		
 a2:1026	nun	ahora				adv	R2-DUP		
-a1:296	ins	a • dentro de				prep	R1		A bei gerichteter Bewegung, dentro de für ausdrücklich benanntes Inneres; Artikel nach dem spanischen Nomen.
-a1:60	aufs	a • sobre				prep	R1		A beim Ziel, sobre bei Bewegung auf eine Fläche; Artikel nach dem spanischen Nomen.
-a1:672	zum	a				prep	R2-DUP		Vor el entsteht die Zusammenziehung al.
+a1:296	ins					prep	R3-SKIP		Deutsche Zusammenziehung (in + das); spanisch über a, en und dentro de abgedeckt.
+a1:60	aufs					prep	R3-SKIP		Deutsche Zusammenziehung (auf + das); spanisch über a und sobre abgedeckt.
+a1:672	zum	al				prep			Zusammenziehung aus a + el (zu + dem).
 a1:719	daneben	al lado				adv	R2-DUP		Für diese Bedeutung ist dieselbe spanische Entsprechung passend.
 a2:1696	nebenan	en la puerta de al lado				adv	R2-SYN		Beim Nachbarn oder im benachbarten Gebäude.
 a1:135	deutsch	alemán				adj	R2-SYN		
@@ -240,7 +240,7 @@ b2:25	anbrechen	empezar • forzar				v	R1		Ein Zeitraum beginnt; eine verschlos
 b2:2708	loslegen	ponerse manos a la obra				v	R2-SYN		Eine Aufgabe in Angriff nehmen.
 a1:12	an	junto a				prep	R2-SYN		Räumliche Nähe.
 a1:295	in	en • a				prep	R1		Ort im Inneren oder Ziel einer Bewegung; die Wahl hängt vom Verb ab.
-a1:293	im	en				prep	R2-DUP		Ort im Inneren; beim anschließenden Nomen steht der passende bestimmte Artikel.
+a1:293	im					prep	R3-SKIP		Deutsche Zusammenziehung (in + dem); spanisch über en abgedeckt.
 b2:2117	beim	en				prep	R2-DUP		Bei einer Person zuhause en casa de; beim Arzt etwa en la consulta del médico.
 a1:670	zuerst	primero				adv	R2-DUP		
 a2:1611	zunächst	al principio				adv	R2-SYN		Zu Beginn einer Handlung oder eines Zeitraums.
