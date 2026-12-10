@@ -1,0 +1,6302 @@
+[
+ {
+  "infinitivo": {
+   "es": "haber",
+   "mk": "помошен глагол • има (постои)"
+  },
+  "presente": {
+   "es": "yo he · él hay",
+   "mk": "(+ партицип) · има"
+  },
+  "indefinido": {
+   "es": "él hubo",
+   "mk": "имаше"
+  },
+  "imperfecto": {
+   "es": "él había",
+   "mk": "имаше"
+  },
+  "futuro": {
+   "es": "él habrá",
+   "mk": "ќе има"
+  },
+  "subjuntivo": {
+   "es": "que él haya",
+   "mk": "да има"
+  },
+  "participio": {
+   "es": "habido",
+   "mk": "имало"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abrir",
+   "mk": "отвора • отвори"
+  },
+  "presente": {
+   "es": "yo abro · él abre",
+   "mk": "јас отворам · тој отвора"
+  },
+  "indefinido": {
+   "es": "él abrió",
+   "mk": "тој отвори"
+  },
+  "imperfecto": {
+   "es": "él abría",
+   "mk": "тој отвораше"
+  },
+  "futuro": {
+   "es": "él abrirá",
+   "mk": "тој ќе отвори"
+  },
+  "subjuntivo": {
+   "es": "que él abra",
+   "mk": "да отвори"
+  },
+  "participio": {
+   "es": "abierto",
+   "mk": "отворен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "agradecer",
+   "mk": "благодари • се заблагодари"
+  },
+  "presente": {
+   "es": "yo agradezco · él agradece",
+   "mk": "јас благодарам · тој благодари"
+  },
+  "indefinido": {
+   "es": "él agradeció",
+   "mk": "тој се заблагодари"
+  },
+  "imperfecto": {
+   "es": "él agradecía",
+   "mk": "тој благодареше"
+  },
+  "futuro": {
+   "es": "él agradecerá",
+   "mk": "тој ќе се заблагодари"
+  },
+  "subjuntivo": {
+   "es": "que él agradezca",
+   "mk": "да се заблагодари"
+  },
+  "participio": {
+   "es": "agradecido",
+   "mk": "благодарен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cerrar",
+   "mk": "затвора • затвори"
+  },
+  "presente": {
+   "es": "yo cierro · él cierra",
+   "mk": "јас затворам · тој затвора"
+  },
+  "indefinido": {
+   "es": "él cerró",
+   "mk": "тој затвори"
+  },
+  "imperfecto": {
+   "es": "él cerraba",
+   "mk": "тој затвораше"
+  },
+  "futuro": {
+   "es": "él cerrará",
+   "mk": "тој ќе затвори"
+  },
+  "subjuntivo": {
+   "es": "que él cierre",
+   "mk": "да затвори"
+  },
+  "participio": {
+   "es": "cerrado",
+   "mk": "затворен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comenzar",
+   "mk": "почнува • почне"
+  },
+  "presente": {
+   "es": "yo comienzo · él comienza",
+   "mk": "јас почнувам · тој почнува"
+  },
+  "indefinido": {
+   "es": "él comenzó",
+   "mk": "тој почна"
+  },
+  "imperfecto": {
+   "es": "él comenzaba",
+   "mk": "тој почнуваше"
+  },
+  "futuro": {
+   "es": "él comenzará",
+   "mk": "тој ќе почне"
+  },
+  "subjuntivo": {
+   "es": "que él comience",
+   "mk": "да почне"
+  },
+  "participio": {
+   "es": "comenzado",
+   "mk": "почнат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comer",
+   "mk": "јаде • изеде"
+  },
+  "presente": {
+   "es": "yo como · él come",
+   "mk": "јас јадам · тој јаде"
+  },
+  "indefinido": {
+   "es": "él comió",
+   "mk": "тој изеде"
+  },
+  "imperfecto": {
+   "es": "él comía",
+   "mk": "тој јадеше"
+  },
+  "futuro": {
+   "es": "él comerá",
+   "mk": "тој ќе изеде"
+  },
+  "subjuntivo": {
+   "es": "que él coma",
+   "mk": "да изеде"
+  },
+  "participio": {
+   "es": "comido",
+   "mk": "изеден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conocer",
+   "mk": "познава • се запознава"
+  },
+  "presente": {
+   "es": "yo conozco · él conoce",
+   "mk": "јас познавам · тој познава"
+  },
+  "indefinido": {
+   "es": "él conoció",
+   "mk": "тој се запозна"
+  },
+  "imperfecto": {
+   "es": "él conocía",
+   "mk": "тој познаваше"
+  },
+  "futuro": {
+   "es": "él conocerá",
+   "mk": "тој ќе се запознае"
+  },
+  "subjuntivo": {
+   "es": "que él conozca",
+   "mk": "да познава"
+  },
+  "participio": {
+   "es": "conocido",
+   "mk": "познат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conseguir",
+   "mk": "постигнува • постигне • добива"
+  },
+  "presente": {
+   "es": "yo consigo · él consigue",
+   "mk": "јас постигнувам · тој постигнува"
+  },
+  "indefinido": {
+   "es": "él consiguió",
+   "mk": "тој постигна"
+  },
+  "imperfecto": {
+   "es": "él conseguía",
+   "mk": "тој постигнуваше"
+  },
+  "futuro": {
+   "es": "él conseguirá",
+   "mk": "тој ќе постигне"
+  },
+  "subjuntivo": {
+   "es": "que él consiga",
+   "mk": "да постигне"
+  },
+  "participio": {
+   "es": "conseguido",
+   "mk": "постигнат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "costar",
+   "mk": "чини (за цена)"
+  },
+  "presente": {
+   "es": "yo cuesto · él cuesta",
+   "mk": "јас чинам · тоа чини"
+  },
+  "indefinido": {
+   "es": "él costó",
+   "mk": "тоа чинеше"
+  },
+  "imperfecto": {
+   "es": "él costaba",
+   "mk": "тоа чинеше"
+  },
+  "futuro": {
+   "es": "él costará",
+   "mk": "тоа ќе чини"
+  },
+  "subjuntivo": {
+   "es": "que él cueste",
+   "mk": "да чини"
+  },
+  "participio": {
+   "es": "costado",
+   "mk": "чинел (за цена)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "creer",
+   "mk": "верува • мисли"
+  },
+  "presente": {
+   "es": "yo creo · él cree",
+   "mk": "јас верувам · тој верува"
+  },
+  "indefinido": {
+   "es": "él creyó",
+   "mk": "тој поверува"
+  },
+  "imperfecto": {
+   "es": "él creía",
+   "mk": "тој веруваше"
+  },
+  "futuro": {
+   "es": "él creerá",
+   "mk": "тој ќе поверува"
+  },
+  "subjuntivo": {
+   "es": "que él crea",
+   "mk": "да верува"
+  },
+  "participio": {
+   "es": "creído",
+   "mk": "поверувал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dar",
+   "mk": "дава • даде"
+  },
+  "presente": {
+   "es": "yo doy · él da",
+   "mk": "јас давам · тој дава"
+  },
+  "indefinido": {
+   "es": "él dio",
+   "mk": "тој даде"
+  },
+  "imperfecto": {
+   "es": "él daba",
+   "mk": "тој даваше"
+  },
+  "futuro": {
+   "es": "él dará",
+   "mk": "тој ќе даде"
+  },
+  "subjuntivo": {
+   "es": "que él dé",
+   "mk": "да даде"
+  },
+  "participio": {
+   "es": "dado",
+   "mk": "даден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "decir",
+   "mk": "кажува • каже"
+  },
+  "presente": {
+   "es": "yo digo · él dice",
+   "mk": "јас кажувам · тој кажува"
+  },
+  "indefinido": {
+   "es": "él dijo",
+   "mk": "тој кажа"
+  },
+  "imperfecto": {
+   "es": "él decía",
+   "mk": "тој кажуваше"
+  },
+  "futuro": {
+   "es": "él dirá",
+   "mk": "тој ќе каже"
+  },
+  "subjuntivo": {
+   "es": "que él diga",
+   "mk": "да каже"
+  },
+  "participio": {
+   "es": "dicho",
+   "mk": "кажан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dormir",
+   "mk": "спие"
+  },
+  "presente": {
+   "es": "yo duermo · él duerme",
+   "mk": "јас спијам · тој спие"
+  },
+  "indefinido": {
+   "es": "él durmió",
+   "mk": "тој поспа"
+  },
+  "imperfecto": {
+   "es": "él dormía",
+   "mk": "тој спиеше"
+  },
+  "futuro": {
+   "es": "él dormirá",
+   "mk": "тој ќе спие"
+  },
+  "subjuntivo": {
+   "es": "que él duerma",
+   "mk": "да спие"
+  },
+  "participio": {
+   "es": "dormido",
+   "mk": "спиел"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "empezar",
+   "mk": "почнува • почне"
+  },
+  "presente": {
+   "es": "yo empiezo · él empieza",
+   "mk": "јас почнувам · тој почнува"
+  },
+  "indefinido": {
+   "es": "él empezó",
+   "mk": "тој почна"
+  },
+  "imperfecto": {
+   "es": "él empezaba",
+   "mk": "тој почнуваше"
+  },
+  "futuro": {
+   "es": "él empezará",
+   "mk": "тој ќе почне"
+  },
+  "subjuntivo": {
+   "es": "que él empiece",
+   "mk": "да почне"
+  },
+  "participio": {
+   "es": "empezado",
+   "mk": "почнат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encontrar",
+   "mk": "наоѓа • најде • среќава"
+  },
+  "presente": {
+   "es": "yo encuentro · él encuentra",
+   "mk": "јас наоѓам · тој наоѓа"
+  },
+  "indefinido": {
+   "es": "él encontró",
+   "mk": "тој најде"
+  },
+  "imperfecto": {
+   "es": "él encontraba",
+   "mk": "тој наоѓаше"
+  },
+  "futuro": {
+   "es": "él encontrará",
+   "mk": "тој ќе најде"
+  },
+  "subjuntivo": {
+   "es": "que él encuentre",
+   "mk": "да најде"
+  },
+  "participio": {
+   "es": "encontrado",
+   "mk": "најден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entender",
+   "mk": "разбира • разбере"
+  },
+  "presente": {
+   "es": "yo entiendo · él entiende",
+   "mk": "јас разбирам · тој разбира"
+  },
+  "indefinido": {
+   "es": "él entendió",
+   "mk": "тој разбра"
+  },
+  "imperfecto": {
+   "es": "él entendía",
+   "mk": "тој разбираше"
+  },
+  "futuro": {
+   "es": "él entenderá",
+   "mk": "тој ќе разбере"
+  },
+  "subjuntivo": {
+   "es": "que él entienda",
+   "mk": "да разбере"
+  },
+  "participio": {
+   "es": "entendido",
+   "mk": "разбран"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "escribir",
+   "mk": "пишува • напише"
+  },
+  "presente": {
+   "es": "yo escribo · él escribe",
+   "mk": "јас пишувам · тој пишува"
+  },
+  "indefinido": {
+   "es": "él escribió",
+   "mk": "тој напиша"
+  },
+  "imperfecto": {
+   "es": "él escribía",
+   "mk": "тој пишуваше"
+  },
+  "futuro": {
+   "es": "él escribirá",
+   "mk": "тој ќе напише"
+  },
+  "subjuntivo": {
+   "es": "que él escriba",
+   "mk": "да напише"
+  },
+  "participio": {
+   "es": "escrito",
+   "mk": "напишан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estar",
+   "mk": "е (за место, состојба) • се наоѓа"
+  },
+  "presente": {
+   "es": "yo estoy · él está",
+   "mk": "јас сум · тој е"
+  },
+  "indefinido": {
+   "es": "él estuvo",
+   "mk": "тој беше"
+  },
+  "imperfecto": {
+   "es": "él estaba",
+   "mk": "тој беше"
+  },
+  "futuro": {
+   "es": "él estará",
+   "mk": "тој ќе биде"
+  },
+  "subjuntivo": {
+   "es": "que él esté",
+   "mk": "да биде"
+  },
+  "participio": {
+   "es": "estado",
+   "mk": "бил"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hablar",
+   "mk": "зборува • разговара"
+  },
+  "presente": {
+   "es": "yo hablo · él habla",
+   "mk": "јас зборувам · тој зборува"
+  },
+  "indefinido": {
+   "es": "él habló",
+   "mk": "тој поразговара"
+  },
+  "imperfecto": {
+   "es": "él hablaba",
+   "mk": "тој зборуваше"
+  },
+  "futuro": {
+   "es": "él hablará",
+   "mk": "тој ќе зборува"
+  },
+  "subjuntivo": {
+   "es": "que él hable",
+   "mk": "да зборува"
+  },
+  "participio": {
+   "es": "hablado",
+   "mk": "зборуван (за јазик)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hacer",
+   "mk": "прави • направи"
+  },
+  "presente": {
+   "es": "yo hago · él hace",
+   "mk": "јас правам · тој прави"
+  },
+  "indefinido": {
+   "es": "él hizo",
+   "mk": "тој направи"
+  },
+  "imperfecto": {
+   "es": "él hacía",
+   "mk": "тој правеше"
+  },
+  "futuro": {
+   "es": "él hará",
+   "mk": "тој ќе направи"
+  },
+  "subjuntivo": {
+   "es": "que él haga",
+   "mk": "да направи"
+  },
+  "participio": {
+   "es": "hecho",
+   "mk": "направен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ir",
+   "mk": "оди • отиде • патува"
+  },
+  "presente": {
+   "es": "yo voy · él va",
+   "mk": "јас одам · тој оди"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "mk": "тој отиде"
+  },
+  "imperfecto": {
+   "es": "él iba",
+   "mk": "тој одеше"
+  },
+  "futuro": {
+   "es": "él irá",
+   "mk": "тој ќе отиде"
+  },
+  "subjuntivo": {
+   "es": "que él vaya",
+   "mk": "да отиде"
+  },
+  "participio": {
+   "es": "ido",
+   "mk": "отишол"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "jugar",
+   "mk": "игра • одигра"
+  },
+  "presente": {
+   "es": "yo juego · él juega",
+   "mk": "јас играм · тој игра"
+  },
+  "indefinido": {
+   "es": "él jugó",
+   "mk": "тој одигра"
+  },
+  "imperfecto": {
+   "es": "él jugaba",
+   "mk": "тој играше"
+  },
+  "futuro": {
+   "es": "él jugará",
+   "mk": "тој ќе игра"
+  },
+  "subjuntivo": {
+   "es": "que él juegue",
+   "mk": "да игра"
+  },
+  "participio": {
+   "es": "jugado",
+   "mk": "одигран"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "leer",
+   "mk": "чита • прочита"
+  },
+  "presente": {
+   "es": "yo leo · él lee",
+   "mk": "јас читам · тој чита"
+  },
+  "indefinido": {
+   "es": "él leyó",
+   "mk": "тој прочита"
+  },
+  "imperfecto": {
+   "es": "él leía",
+   "mk": "тој читаше"
+  },
+  "futuro": {
+   "es": "él leerá",
+   "mk": "тој ќе прочита"
+  },
+  "subjuntivo": {
+   "es": "que él lea",
+   "mk": "да прочита"
+  },
+  "participio": {
+   "es": "leído",
+   "mk": "прочитан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "llover",
+   "mk": "врне (дожд)"
+  },
+  "presente": {
+   "es": "llueve",
+   "mk": "врне дожд"
+  },
+  "indefinido": {
+   "es": "llovió",
+   "mk": "заврна дожд"
+  },
+  "imperfecto": {
+   "es": "llovía",
+   "mk": "врнеше дожд"
+  },
+  "futuro": {
+   "es": "lloverá",
+   "mk": "ќе врне дожд"
+  },
+  "subjuntivo": {
+   "es": "que llueva",
+   "mk": "да врне дожд"
+  },
+  "participio": {
+   "es": "llovido",
+   "mk": "паднал (за дожд)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "nevar",
+   "mk": "паѓа (снег)"
+  },
+  "presente": {
+   "es": "nieva",
+   "mk": "паѓа снег"
+  },
+  "indefinido": {
+   "es": "nevó",
+   "mk": "падна снег"
+  },
+  "imperfecto": {
+   "es": "nevaba",
+   "mk": "паѓаше снег"
+  },
+  "futuro": {
+   "es": "nevará",
+   "mk": "ќе паѓа снег"
+  },
+  "subjuntivo": {
+   "es": "que nieve",
+   "mk": "да паѓа снег"
+  },
+  "participio": {
+   "es": "nevado",
+   "mk": "паднал (за снег)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oír",
+   "mk": "слуша • слушне"
+  },
+  "presente": {
+   "es": "yo oigo · él oye",
+   "mk": "јас слушам · тој слуша"
+  },
+  "indefinido": {
+   "es": "él oyó",
+   "mk": "тој слушна"
+  },
+  "imperfecto": {
+   "es": "él oía",
+   "mk": "тој слушаше"
+  },
+  "futuro": {
+   "es": "él oirá",
+   "mk": "тој ќе слушне"
+  },
+  "subjuntivo": {
+   "es": "que él oiga",
+   "mk": "да слушне"
+  },
+  "participio": {
+   "es": "oído",
+   "mk": "слушнат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pedir",
+   "mk": "моли • побара • нарачува"
+  },
+  "presente": {
+   "es": "yo pido · él pide",
+   "mk": "јас молам · тој моли"
+  },
+  "indefinido": {
+   "es": "él pidió",
+   "mk": "тој побара"
+  },
+  "imperfecto": {
+   "es": "él pedía",
+   "mk": "тој молеше"
+  },
+  "futuro": {
+   "es": "él pedirá",
+   "mk": "тој ќе побара"
+  },
+  "subjuntivo": {
+   "es": "que él pida",
+   "mk": "да побара"
+  },
+  "participio": {
+   "es": "pedido",
+   "mk": "нарачан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pensar",
+   "mk": "мисли • помисли"
+  },
+  "presente": {
+   "es": "yo pienso · él piensa",
+   "mk": "јас мислам · тој мисли"
+  },
+  "indefinido": {
+   "es": "él pensó",
+   "mk": "тој помисли"
+  },
+  "imperfecto": {
+   "es": "él pensaba",
+   "mk": "тој мислеше"
+  },
+  "futuro": {
+   "es": "él pensará",
+   "mk": "тој ќе помисли"
+  },
+  "subjuntivo": {
+   "es": "que él piense",
+   "mk": "да помисли"
+  },
+  "participio": {
+   "es": "pensado",
+   "mk": "обмислен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perder",
+   "mk": "губи • изгуби"
+  },
+  "presente": {
+   "es": "yo pierdo · él pierde",
+   "mk": "јас губам · тој губи"
+  },
+  "indefinido": {
+   "es": "él perdió",
+   "mk": "тој изгуби"
+  },
+  "imperfecto": {
+   "es": "él perdía",
+   "mk": "тој губеше"
+  },
+  "futuro": {
+   "es": "él perderá",
+   "mk": "тој ќе изгуби"
+  },
+  "subjuntivo": {
+   "es": "que él pierda",
+   "mk": "да изгуби"
+  },
+  "participio": {
+   "es": "perdido",
+   "mk": "изгубен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poder",
+   "mk": "може • успее"
+  },
+  "presente": {
+   "es": "yo puedo · él puede",
+   "mk": "јас можам · тој може"
+  },
+  "indefinido": {
+   "es": "él pudo",
+   "mk": "тој успеа"
+  },
+  "imperfecto": {
+   "es": "él podía",
+   "mk": "тој можеше"
+  },
+  "futuro": {
+   "es": "él podrá",
+   "mk": "тој ќе може"
+  },
+  "subjuntivo": {
+   "es": "que él pueda",
+   "mk": "да може"
+  },
+  "participio": {
+   "es": "podido",
+   "mk": "успеал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poner",
+   "mk": "става • стави • поставува"
+  },
+  "presente": {
+   "es": "yo pongo · él pone",
+   "mk": "јас ставам · тој става"
+  },
+  "indefinido": {
+   "es": "él puso",
+   "mk": "тој стави"
+  },
+  "imperfecto": {
+   "es": "él ponía",
+   "mk": "тој ставаше"
+  },
+  "futuro": {
+   "es": "él pondrá",
+   "mk": "тој ќе стави"
+  },
+  "subjuntivo": {
+   "es": "que él ponga",
+   "mk": "да стави"
+  },
+  "participio": {
+   "es": "puesto",
+   "mk": "ставен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "probar",
+   "mk": "пробува • проба • вкусува"
+  },
+  "presente": {
+   "es": "yo pruebo · él prueba",
+   "mk": "јас пробувам · тој пробува"
+  },
+  "indefinido": {
+   "es": "él probó",
+   "mk": "тој проба"
+  },
+  "imperfecto": {
+   "es": "él probaba",
+   "mk": "тој пробуваше"
+  },
+  "futuro": {
+   "es": "él probará",
+   "mk": "тој ќе проба"
+  },
+  "subjuntivo": {
+   "es": "que él pruebe",
+   "mk": "да проба"
+  },
+  "participio": {
+   "es": "probado",
+   "mk": "пробан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "querer",
+   "mk": "сака • посакува"
+  },
+  "presente": {
+   "es": "yo quiero · él quiere",
+   "mk": "јас сакам · тој сака"
+  },
+  "indefinido": {
+   "es": "él quiso",
+   "mk": "тој посака (се обиде)"
+  },
+  "imperfecto": {
+   "es": "él quería",
+   "mk": "тој сакаше"
+  },
+  "futuro": {
+   "es": "él querrá",
+   "mk": "тој ќе сака"
+  },
+  "subjuntivo": {
+   "es": "que él quiera",
+   "mk": "да сака"
+  },
+  "participio": {
+   "es": "querido",
+   "mk": "сакан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reír",
+   "mk": "се смее"
+  },
+  "presente": {
+   "es": "yo río · él ríe",
+   "mk": "јас се смеам · тој се смее"
+  },
+  "indefinido": {
+   "es": "él rio",
+   "mk": "тој се насмеа"
+  },
+  "imperfecto": {
+   "es": "él reía",
+   "mk": "тој се смееше"
+  },
+  "futuro": {
+   "es": "él reirá",
+   "mk": "тој ќе се смее"
+  },
+  "subjuntivo": {
+   "es": "que él ría",
+   "mk": "да се смее"
+  },
+  "participio": {
+   "es": "reído",
+   "mk": "насмеан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "saber",
+   "mk": "знае • умее"
+  },
+  "presente": {
+   "es": "yo sé · él sabe",
+   "mk": "јас знам · тој знае"
+  },
+  "indefinido": {
+   "es": "él supo",
+   "mk": "тој дозна (научи)"
+  },
+  "imperfecto": {
+   "es": "él sabía",
+   "mk": "тој знаеше"
+  },
+  "futuro": {
+   "es": "él sabrá",
+   "mk": "тој ќе знае"
+  },
+  "subjuntivo": {
+   "es": "que él sepa",
+   "mk": "да знае"
+  },
+  "participio": {
+   "es": "sabido",
+   "mk": "познат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ser",
+   "mk": "е"
+  },
+  "presente": {
+   "es": "yo soy · él es",
+   "mk": "јас сум · тој е"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "mk": "тој беше"
+  },
+  "imperfecto": {
+   "es": "él era",
+   "mk": "тој беше"
+  },
+  "futuro": {
+   "es": "él será",
+   "mk": "тој ќе биде"
+  },
+  "subjuntivo": {
+   "es": "que él sea",
+   "mk": "да биде"
+  },
+  "participio": {
+   "es": "sido",
+   "mk": "бил"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "servir",
+   "mk": "служи • сервира • е погоден (за нешто)"
+  },
+  "presente": {
+   "es": "yo sirvo · él sirve",
+   "mk": "јас служам · тој служи"
+  },
+  "indefinido": {
+   "es": "él sirvió",
+   "mk": "тој послужи"
+  },
+  "imperfecto": {
+   "es": "él servía",
+   "mk": "тој служеше"
+  },
+  "futuro": {
+   "es": "él servirá",
+   "mk": "тој ќе послужи"
+  },
+  "subjuntivo": {
+   "es": "que él sirva",
+   "mk": "да служи"
+  },
+  "participio": {
+   "es": "servido",
+   "mk": "сервиран"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonreír",
+   "mk": "се насмевнува • се насмевне"
+  },
+  "presente": {
+   "es": "yo sonrío · él sonríe",
+   "mk": "јас се насмевнувам · тој се насмевнува"
+  },
+  "indefinido": {
+   "es": "él sonrió",
+   "mk": "тој се насмевна"
+  },
+  "imperfecto": {
+   "es": "él sonreía",
+   "mk": "тој се насмевнуваше"
+  },
+  "futuro": {
+   "es": "él sonreirá",
+   "mk": "тој ќе се насмевне"
+  },
+  "subjuntivo": {
+   "es": "que él sonría",
+   "mk": "да се насмевне"
+  },
+  "participio": {
+   "es": "sonreído",
+   "mk": "насмеан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sostener",
+   "mk": "држи • поддржува"
+  },
+  "presente": {
+   "es": "yo sostengo · él sostiene",
+   "mk": "јас држам · тој држи"
+  },
+  "indefinido": {
+   "es": "él sostuvo",
+   "mk": "тој подржа"
+  },
+  "imperfecto": {
+   "es": "él sostenía",
+   "mk": "тој држеше"
+  },
+  "futuro": {
+   "es": "él sostendrá",
+   "mk": "тој ќе држи"
+  },
+  "subjuntivo": {
+   "es": "que él sostenga",
+   "mk": "да држи"
+  },
+  "participio": {
+   "es": "sostenido",
+   "mk": "поддржан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tener",
+   "mk": "има • држи"
+  },
+  "presente": {
+   "es": "yo tengo · él tiene",
+   "mk": "јас имам · тој има"
+  },
+  "indefinido": {
+   "es": "él tuvo",
+   "mk": "тој имаше"
+  },
+  "imperfecto": {
+   "es": "él tenía",
+   "mk": "тој имаше"
+  },
+  "futuro": {
+   "es": "él tendrá",
+   "mk": "тој ќе има"
+  },
+  "subjuntivo": {
+   "es": "que él tenga",
+   "mk": "да има"
+  },
+  "participio": {
+   "es": "tenido",
+   "mk": "имал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traer",
+   "mk": "носи • донесе"
+  },
+  "presente": {
+   "es": "yo traigo · él trae",
+   "mk": "јас носам · тој носи"
+  },
+  "indefinido": {
+   "es": "él trajo",
+   "mk": "тој донесе"
+  },
+  "imperfecto": {
+   "es": "él traía",
+   "mk": "тој носеше"
+  },
+  "futuro": {
+   "es": "él traerá",
+   "mk": "тој ќе донесе"
+  },
+  "subjuntivo": {
+   "es": "que él traiga",
+   "mk": "да донесе"
+  },
+  "participio": {
+   "es": "traído",
+   "mk": "донесен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "transferir",
+   "mk": "префрла • префрли (пари) • пренесува"
+  },
+  "presente": {
+   "es": "yo transfiero · él transfiere",
+   "mk": "јас префрлам · тој префрла"
+  },
+  "indefinido": {
+   "es": "él transfirió",
+   "mk": "тој префрли"
+  },
+  "imperfecto": {
+   "es": "él transfería",
+   "mk": "тој префрлаше"
+  },
+  "futuro": {
+   "es": "él transferirá",
+   "mk": "тој ќе префрли"
+  },
+  "subjuntivo": {
+   "es": "que él transfiera",
+   "mk": "да префрли"
+  },
+  "participio": {
+   "es": "transferido",
+   "mk": "префрлен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "venir",
+   "mk": "доаѓа • дојде"
+  },
+  "presente": {
+   "es": "yo vengo · él viene",
+   "mk": "јас доаѓам · тој доаѓа"
+  },
+  "indefinido": {
+   "es": "él vino",
+   "mk": "тој дојде"
+  },
+  "imperfecto": {
+   "es": "él venía",
+   "mk": "тој доаѓаше"
+  },
+  "futuro": {
+   "es": "él vendrá",
+   "mk": "тој ќе дојде"
+  },
+  "subjuntivo": {
+   "es": "que él venga",
+   "mk": "да дојде"
+  },
+  "participio": {
+   "es": "venido",
+   "mk": "дошол"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ver",
+   "mk": "гледа • види"
+  },
+  "presente": {
+   "es": "yo veo · él ve",
+   "mk": "јас гледам · тој гледа"
+  },
+  "indefinido": {
+   "es": "él vio",
+   "mk": "тој виде"
+  },
+  "imperfecto": {
+   "es": "él veía",
+   "mk": "тој гледаше"
+  },
+  "futuro": {
+   "es": "él verá",
+   "mk": "тој ќе види"
+  },
+  "subjuntivo": {
+   "es": "que él vea",
+   "mk": "да види"
+  },
+  "participio": {
+   "es": "visto",
+   "mk": "виден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vivir",
+   "mk": "живее"
+  },
+  "presente": {
+   "es": "yo vivo · él vive",
+   "mk": "јас живеам · тој живее"
+  },
+  "indefinido": {
+   "es": "él vivió",
+   "mk": "тој преживеа"
+  },
+  "imperfecto": {
+   "es": "él vivía",
+   "mk": "тој живееше"
+  },
+  "futuro": {
+   "es": "él vivirá",
+   "mk": "тој ќе живее"
+  },
+  "subjuntivo": {
+   "es": "que él viva",
+   "mk": "да живее"
+  },
+  "participio": {
+   "es": "vivido",
+   "mk": "преживеан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volar",
+   "mk": "лета • полета"
+  },
+  "presente": {
+   "es": "yo vuelo · él vuela",
+   "mk": "јас летам · тој лета"
+  },
+  "indefinido": {
+   "es": "él voló",
+   "mk": "тој полета"
+  },
+  "imperfecto": {
+   "es": "él volaba",
+   "mk": "тој леташе"
+  },
+  "futuro": {
+   "es": "él volará",
+   "mk": "тој ќе лета"
+  },
+  "subjuntivo": {
+   "es": "que él vuele",
+   "mk": "да лета"
+  },
+  "participio": {
+   "es": "volado",
+   "mk": "летал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "advertir",
+   "mk": "предупредува • предупреди • забележува"
+  },
+  "presente": {
+   "es": "yo advierto · él advierte",
+   "mk": "јас предупредувам · тој предупредува"
+  },
+  "indefinido": {
+   "es": "él advirtió",
+   "mk": "тој предупреди"
+  },
+  "imperfecto": {
+   "es": "él advertía",
+   "mk": "тој предупредуваше"
+  },
+  "futuro": {
+   "es": "él advertirá",
+   "mk": "тој ќе предупреди"
+  },
+  "subjuntivo": {
+   "es": "que él advierta",
+   "mk": "да предупреди"
+  },
+  "participio": {
+   "es": "advertido",
+   "mk": "предупреден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aparecer",
+   "mk": "се појавува • се појави"
+  },
+  "presente": {
+   "es": "yo aparezco · él aparece",
+   "mk": "јас се појавувам · тој се појавува"
+  },
+  "indefinido": {
+   "es": "él apareció",
+   "mk": "тој се појави"
+  },
+  "imperfecto": {
+   "es": "él aparecía",
+   "mk": "тој се појавуваше"
+  },
+  "futuro": {
+   "es": "él aparecerá",
+   "mk": "тој ќе се појави"
+  },
+  "subjuntivo": {
+   "es": "que él aparezca",
+   "mk": "да се појави"
+  },
+  "participio": {
+   "es": "aparecido",
+   "mk": "се појавил"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atender",
+   "mk": "опслужува • опслужи • обрнува внимание"
+  },
+  "presente": {
+   "es": "yo atiendo · él atiende",
+   "mk": "јас опслужувам · тој опслужува"
+  },
+  "indefinido": {
+   "es": "él atendió",
+   "mk": "тој опслужи"
+  },
+  "imperfecto": {
+   "es": "él atendía",
+   "mk": "тој опслужуваше"
+  },
+  "futuro": {
+   "es": "él atenderá",
+   "mk": "тој ќе опслужи"
+  },
+  "subjuntivo": {
+   "es": "que él atienda",
+   "mk": "да опслужи"
+  },
+  "participio": {
+   "es": "atendido",
+   "mk": "опслужен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "avergonzarse",
+   "mk": "се срами • се засрами"
+  },
+  "presente": {
+   "es": "yo me avergüenzo · él se avergüenza",
+   "mk": "јас се срамам · тој се срами"
+  },
+  "indefinido": {
+   "es": "él se avergonzó",
+   "mk": "тој се засрами"
+  },
+  "imperfecto": {
+   "es": "él se avergonzaba",
+   "mk": "тој се срамеше"
+  },
+  "futuro": {
+   "es": "él se avergonzará",
+   "mk": "тој ќе се срами"
+  },
+  "subjuntivo": {
+   "es": "que él se avergüence",
+   "mk": "да се срами"
+  },
+  "participio": {
+   "es": "avergonzado",
+   "mk": "засрамен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "caer",
+   "mk": "паѓа • падне"
+  },
+  "presente": {
+   "es": "yo caigo · él cae",
+   "mk": "јас паѓам · тој паѓа"
+  },
+  "indefinido": {
+   "es": "él cayó",
+   "mk": "тој падна"
+  },
+  "imperfecto": {
+   "es": "él caía",
+   "mk": "тој паѓаше"
+  },
+  "futuro": {
+   "es": "él caerá",
+   "mk": "тој ќе падне"
+  },
+  "subjuntivo": {
+   "es": "que él caiga",
+   "mk": "да падне"
+  },
+  "participio": {
+   "es": "caído",
+   "mk": "паднат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "calentar",
+   "mk": "топли • загрева • загрее"
+  },
+  "presente": {
+   "es": "yo caliento · él calienta",
+   "mk": "јас топлам · тој топли"
+  },
+  "indefinido": {
+   "es": "él calentó",
+   "mk": "тој загреа"
+  },
+  "imperfecto": {
+   "es": "él calentaba",
+   "mk": "тој топлеше"
+  },
+  "futuro": {
+   "es": "él calentará",
+   "mk": "тој ќе загрее"
+  },
+  "subjuntivo": {
+   "es": "que él caliente",
+   "mk": "да загрее"
+  },
+  "participio": {
+   "es": "calentado",
+   "mk": "загреан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "colgar",
+   "mk": "закачува • закачи • ја спушта (слушалката)"
+  },
+  "presente": {
+   "es": "yo cuelgo · él cuelga",
+   "mk": "јас закачувам · тој закачува"
+  },
+  "indefinido": {
+   "es": "él colgó",
+   "mk": "тој закачи"
+  },
+  "imperfecto": {
+   "es": "él colgaba",
+   "mk": "тој закачуваше"
+  },
+  "futuro": {
+   "es": "él colgará",
+   "mk": "тој ќе закачи"
+  },
+  "subjuntivo": {
+   "es": "que él cuelgue",
+   "mk": "да закачи"
+  },
+  "participio": {
+   "es": "colgado",
+   "mk": "закачен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comprobar",
+   "mk": "проверува • провери"
+  },
+  "presente": {
+   "es": "yo compruebo · él comprueba",
+   "mk": "јас проверувам · тој проверува"
+  },
+  "indefinido": {
+   "es": "él comprobó",
+   "mk": "тој провери"
+  },
+  "imperfecto": {
+   "es": "él comprobaba",
+   "mk": "тој проверуваше"
+  },
+  "futuro": {
+   "es": "él comprobará",
+   "mk": "тој ќе провери"
+  },
+  "subjuntivo": {
+   "es": "que él compruebe",
+   "mk": "да провери"
+  },
+  "participio": {
+   "es": "comprobado",
+   "mk": "проверен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concluir",
+   "mk": "завршува • заврши • заклучува"
+  },
+  "presente": {
+   "es": "yo concluyo · él concluye",
+   "mk": "јас завршувам · тој завршува"
+  },
+  "indefinido": {
+   "es": "él concluyó",
+   "mk": "тој заврши"
+  },
+  "imperfecto": {
+   "es": "él concluía",
+   "mk": "тој завршуваше"
+  },
+  "futuro": {
+   "es": "él concluirá",
+   "mk": "тој ќе заврши"
+  },
+  "subjuntivo": {
+   "es": "que él concluya",
+   "mk": "да заврши"
+  },
+  "participio": {
+   "es": "concluido",
+   "mk": "завршен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conducir",
+   "mk": "вози (кола) • води"
+  },
+  "presente": {
+   "es": "yo conduzco · él conduce",
+   "mk": "јас возам · тој вози"
+  },
+  "indefinido": {
+   "es": "él condujo",
+   "mk": "тој одвезе"
+  },
+  "imperfecto": {
+   "es": "él conducía",
+   "mk": "тој возеше"
+  },
+  "futuro": {
+   "es": "él conducirá",
+   "mk": "тој ќе вози"
+  },
+  "subjuntivo": {
+   "es": "que él conduzca",
+   "mk": "да вози"
+  },
+  "participio": {
+   "es": "conducido",
+   "mk": "воден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "construir",
+   "mk": "гради • изгради"
+  },
+  "presente": {
+   "es": "yo construyo · él construye",
+   "mk": "јас градам · тој гради"
+  },
+  "indefinido": {
+   "es": "él construyó",
+   "mk": "тој изгради"
+  },
+  "imperfecto": {
+   "es": "él construía",
+   "mk": "тој градеше"
+  },
+  "futuro": {
+   "es": "él construirá",
+   "mk": "тој ќе изгради"
+  },
+  "subjuntivo": {
+   "es": "que él construya",
+   "mk": "да изгради"
+  },
+  "participio": {
+   "es": "construido",
+   "mk": "изграден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contar",
+   "mk": "раскажува • раскаже • брои"
+  },
+  "presente": {
+   "es": "yo cuento · él cuenta",
+   "mk": "јас раскажувам · тој раскажува"
+  },
+  "indefinido": {
+   "es": "él contó",
+   "mk": "тој раскажа"
+  },
+  "imperfecto": {
+   "es": "él contaba",
+   "mk": "тој раскажуваше"
+  },
+  "futuro": {
+   "es": "él contará",
+   "mk": "тој ќе раскаже"
+  },
+  "subjuntivo": {
+   "es": "que él cuente",
+   "mk": "да раскаже"
+  },
+  "participio": {
+   "es": "contado",
+   "mk": "изброен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "crecer",
+   "mk": "расте • порасне"
+  },
+  "presente": {
+   "es": "yo crezco · él crece",
+   "mk": "јас растам · тој расте"
+  },
+  "indefinido": {
+   "es": "él creció",
+   "mk": "тој порасна"
+  },
+  "imperfecto": {
+   "es": "él crecía",
+   "mk": "тој растеше"
+  },
+  "futuro": {
+   "es": "él crecerá",
+   "mk": "тој ќе порасне"
+  },
+  "subjuntivo": {
+   "es": "que él crezca",
+   "mk": "да порасне"
+  },
+  "participio": {
+   "es": "crecido",
+   "mk": "пораснат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desaparecer",
+   "mk": "исчезнува • исчезне"
+  },
+  "presente": {
+   "es": "yo desaparezco · él desaparece",
+   "mk": "јас исчезнувам · тој исчезнува"
+  },
+  "indefinido": {
+   "es": "él desapareció",
+   "mk": "тој исчезна"
+  },
+  "imperfecto": {
+   "es": "él desaparecía",
+   "mk": "тој исчезнуваше"
+  },
+  "futuro": {
+   "es": "él desaparecerá",
+   "mk": "тој ќе исчезне"
+  },
+  "subjuntivo": {
+   "es": "que él desaparezca",
+   "mk": "да исчезне"
+  },
+  "participio": {
+   "es": "desaparecido",
+   "mk": "исчезнат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "describir",
+   "mk": "опишува • опише"
+  },
+  "presente": {
+   "es": "yo describo · él describe",
+   "mk": "јас опишувам · тој опишува"
+  },
+  "indefinido": {
+   "es": "él describió",
+   "mk": "тој опиша"
+  },
+  "imperfecto": {
+   "es": "él describía",
+   "mk": "тој опишуваше"
+  },
+  "futuro": {
+   "es": "él describirá",
+   "mk": "тој ќе опише"
+  },
+  "subjuntivo": {
+   "es": "que él describa",
+   "mk": "да опише"
+  },
+  "participio": {
+   "es": "descrito",
+   "mk": "опишан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descubrir",
+   "mk": "открива • открие"
+  },
+  "presente": {
+   "es": "yo descubro · él descubre",
+   "mk": "јас откривам · тој открива"
+  },
+  "indefinido": {
+   "es": "él descubrió",
+   "mk": "тој откри"
+  },
+  "imperfecto": {
+   "es": "él descubría",
+   "mk": "тој откриваше"
+  },
+  "futuro": {
+   "es": "él descubrirá",
+   "mk": "тој ќе открие"
+  },
+  "subjuntivo": {
+   "es": "que él descubra",
+   "mk": "да открие"
+  },
+  "participio": {
+   "es": "descubierto",
+   "mk": "откриен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenterrar",
+   "mk": "ископува • ископа"
+  },
+  "presente": {
+   "es": "yo desentierro · él desentierra",
+   "mk": "јас ископувам · тој ископува"
+  },
+  "indefinido": {
+   "es": "él desenterró",
+   "mk": "тој ископа"
+  },
+  "imperfecto": {
+   "es": "él desenterraba",
+   "mk": "тој ископуваше"
+  },
+  "futuro": {
+   "es": "él desenterrará",
+   "mk": "тој ќе ископа"
+  },
+  "subjuntivo": {
+   "es": "que él desentierre",
+   "mk": "да ископа"
+  },
+  "participio": {
+   "es": "desenterrado",
+   "mk": "ископан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despedirse",
+   "mk": "се збогува • се прости"
+  },
+  "presente": {
+   "es": "yo me despido · él se despide",
+   "mk": "јас се збогувам · тој се збогува"
+  },
+  "indefinido": {
+   "es": "él se despidió",
+   "mk": "тој се прости"
+  },
+  "imperfecto": {
+   "es": "él se despedía",
+   "mk": "тој се збогуваше"
+  },
+  "futuro": {
+   "es": "él se despedirá",
+   "mk": "тој ќе се збогува"
+  },
+  "subjuntivo": {
+   "es": "que él se despida",
+   "mk": "да се збогува"
+  },
+  "participio": {
+   "es": "despedido",
+   "mk": "се збогувал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despertar",
+   "mk": "буди • разбуди"
+  },
+  "presente": {
+   "es": "yo despierto · él despierta",
+   "mk": "јас будам · тој буди"
+  },
+  "indefinido": {
+   "es": "él despertó",
+   "mk": "тој разбуди"
+  },
+  "imperfecto": {
+   "es": "él despertaba",
+   "mk": "тој будеше"
+  },
+  "futuro": {
+   "es": "él despertará",
+   "mk": "тој ќе разбуди"
+  },
+  "subjuntivo": {
+   "es": "que él despierte",
+   "mk": "да разбуди"
+  },
+  "participio": {
+   "es": "despertado",
+   "mk": "разбуден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desvestirse",
+   "mk": "се соблекува • се соблече"
+  },
+  "presente": {
+   "es": "yo me desvisto · él se desviste",
+   "mk": "јас се соблекувам · тој се соблекува"
+  },
+  "indefinido": {
+   "es": "él se desvistió",
+   "mk": "тој се соблече"
+  },
+  "imperfecto": {
+   "es": "él se desvestía",
+   "mk": "тој се соблекуваше"
+  },
+  "futuro": {
+   "es": "él se desvestirá",
+   "mk": "тој ќе се соблече"
+  },
+  "subjuntivo": {
+   "es": "que él se desvista",
+   "mk": "да се соблече"
+  },
+  "participio": {
+   "es": "desvestido",
+   "mk": "соблечен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "detener",
+   "mk": "запира • запре • апси (приведува)"
+  },
+  "presente": {
+   "es": "yo detengo · él detiene",
+   "mk": "јас запирам · тој запира"
+  },
+  "indefinido": {
+   "es": "él detuvo",
+   "mk": "тој запре"
+  },
+  "imperfecto": {
+   "es": "él detenía",
+   "mk": "тој запираше"
+  },
+  "futuro": {
+   "es": "él detendrá",
+   "mk": "тој ќе запре"
+  },
+  "subjuntivo": {
+   "es": "que él detenga",
+   "mk": "да запре"
+  },
+  "participio": {
+   "es": "detenido",
+   "mk": "запрен • уапсен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "devolver",
+   "mk": "враќа • врати"
+  },
+  "presente": {
+   "es": "yo devuelvo · él devuelve",
+   "mk": "јас враќам · тој враќа"
+  },
+  "indefinido": {
+   "es": "él devolvió",
+   "mk": "тој врати"
+  },
+  "imperfecto": {
+   "es": "él devolvía",
+   "mk": "тој враќаше"
+  },
+  "futuro": {
+   "es": "él devolverá",
+   "mk": "тој ќе врати"
+  },
+  "subjuntivo": {
+   "es": "que él devuelva",
+   "mk": "да врати"
+  },
+  "participio": {
+   "es": "devuelto",
+   "mk": "вратен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "disolver",
+   "mk": "раствора • раствори"
+  },
+  "presente": {
+   "es": "yo disuelvo · él disuelve",
+   "mk": "јас растворам · тој раствора"
+  },
+  "indefinido": {
+   "es": "él disolvió",
+   "mk": "тој раствори"
+  },
+  "imperfecto": {
+   "es": "él disolvía",
+   "mk": "тој раствораше"
+  },
+  "futuro": {
+   "es": "él disolverá",
+   "mk": "тој ќе раствори"
+  },
+  "subjuntivo": {
+   "es": "que él disuelva",
+   "mk": "да раствори"
+  },
+  "participio": {
+   "es": "disuelto",
+   "mk": "растворен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "doler",
+   "mk": "боли"
+  },
+  "presente": {
+   "es": "le duele",
+   "mk": "го боли"
+  },
+  "indefinido": {
+   "es": "le dolió",
+   "mk": "го заболе"
+  },
+  "imperfecto": {
+   "es": "le dolía",
+   "mk": "го болеше"
+  },
+  "futuro": {
+   "es": "le dolerá",
+   "mk": "ќе го боли"
+  },
+  "subjuntivo": {
+   "es": "que le duela",
+   "mk": "да го боли"
+  },
+  "participio": {
+   "es": "dolido",
+   "mk": "засегнат (навреден)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "elegir",
+   "mk": "избира • избере"
+  },
+  "presente": {
+   "es": "yo elijo · él elige",
+   "mk": "јас избирам · тој избира"
+  },
+  "indefinido": {
+   "es": "él eligió",
+   "mk": "тој избра"
+  },
+  "imperfecto": {
+   "es": "él elegía",
+   "mk": "тој избираше"
+  },
+  "futuro": {
+   "es": "él elegirá",
+   "mk": "тој ќе избере"
+  },
+  "subjuntivo": {
+   "es": "que él elija",
+   "mk": "да избере"
+  },
+  "participio": {
+   "es": "elegido",
+   "mk": "избран"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encender",
+   "mk": "пали • запали • вклучува"
+  },
+  "presente": {
+   "es": "yo enciendo · él enciende",
+   "mk": "јас палам · тој пали"
+  },
+  "indefinido": {
+   "es": "él encendió",
+   "mk": "тој запали"
+  },
+  "imperfecto": {
+   "es": "él encendía",
+   "mk": "тој палеше"
+  },
+  "futuro": {
+   "es": "él encenderá",
+   "mk": "тој ќе запали"
+  },
+  "subjuntivo": {
+   "es": "que él encienda",
+   "mk": "да запали"
+  },
+  "participio": {
+   "es": "encendido",
+   "mk": "запален"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entumecerse",
+   "mk": "се вкочанува • се вкочани • трне"
+  },
+  "presente": {
+   "es": "yo me entumezco · él se entumece",
+   "mk": "јас се вкочанувам · тој се вкочанува"
+  },
+  "indefinido": {
+   "es": "él se entumeció",
+   "mk": "тој се вкочани"
+  },
+  "imperfecto": {
+   "es": "él se entumecía",
+   "mk": "тој се вкочануваше"
+  },
+  "futuro": {
+   "es": "él se entumecerá",
+   "mk": "тој ќе се вкочани"
+  },
+  "subjuntivo": {
+   "es": "que él se entumezca",
+   "mk": "да се вкочани"
+  },
+  "participio": {
+   "es": "entumecido",
+   "mk": "вкочанет"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esclarecer",
+   "mk": "разјаснува • разјасни"
+  },
+  "presente": {
+   "es": "yo esclarezco · él esclarece",
+   "mk": "јас разјаснувам · тој разјаснува"
+  },
+  "indefinido": {
+   "es": "él esclareció",
+   "mk": "тој разјасни"
+  },
+  "imperfecto": {
+   "es": "él esclarecía",
+   "mk": "тој разјаснуваше"
+  },
+  "futuro": {
+   "es": "él esclarecerá",
+   "mk": "тој ќе разјасни"
+  },
+  "subjuntivo": {
+   "es": "que él esclarezca",
+   "mk": "да разјасни"
+  },
+  "participio": {
+   "es": "esclarecido",
+   "mk": "разјаснет"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "florecer",
+   "mk": "цвета • процвета"
+  },
+  "presente": {
+   "es": "yo florezco · él florece",
+   "mk": "јас цветам · тој цвета"
+  },
+  "indefinido": {
+   "es": "él floreció",
+   "mk": "тој процвета"
+  },
+  "imperfecto": {
+   "es": "él florecía",
+   "mk": "тој цветаше"
+  },
+  "futuro": {
+   "es": "él florecerá",
+   "mk": "тој ќе цвета"
+  },
+  "subjuntivo": {
+   "es": "que él florezca",
+   "mk": "да цвета"
+  },
+  "participio": {
+   "es": "florecido",
+   "mk": "процветан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "forzar",
+   "mk": "принудува • принуди • провалува"
+  },
+  "presente": {
+   "es": "yo fuerzo · él fuerza",
+   "mk": "јас принудувам · тој принудува"
+  },
+  "indefinido": {
+   "es": "él forzó",
+   "mk": "тој принуди"
+  },
+  "imperfecto": {
+   "es": "él forzaba",
+   "mk": "тој принудуваше"
+  },
+  "futuro": {
+   "es": "él forzará",
+   "mk": "тој ќе принуди"
+  },
+  "subjuntivo": {
+   "es": "que él fuerce",
+   "mk": "да принуди"
+  },
+  "participio": {
+   "es": "forzado",
+   "mk": "принуден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imponer",
+   "mk": "наметнува • наметне"
+  },
+  "presente": {
+   "es": "yo impongo · él impone",
+   "mk": "јас наметнувам · тој наметнува"
+  },
+  "indefinido": {
+   "es": "él impuso",
+   "mk": "тој наметна"
+  },
+  "imperfecto": {
+   "es": "él imponía",
+   "mk": "тој наметнуваше"
+  },
+  "futuro": {
+   "es": "él impondrá",
+   "mk": "тој ќе наметне"
+  },
+  "subjuntivo": {
+   "es": "que él imponga",
+   "mk": "да наметне"
+  },
+  "participio": {
+   "es": "impuesto",
+   "mk": "наметнат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "inscribir",
+   "mk": "запишува • запише • регистрира"
+  },
+  "presente": {
+   "es": "yo inscribo · él inscribe",
+   "mk": "јас запишувам · тој запишува"
+  },
+  "indefinido": {
+   "es": "él inscribió",
+   "mk": "тој запиша"
+  },
+  "imperfecto": {
+   "es": "él inscribía",
+   "mk": "тој запишуваше"
+  },
+  "futuro": {
+   "es": "él inscribirá",
+   "mk": "тој ќе запише"
+  },
+  "subjuntivo": {
+   "es": "que él inscriba",
+   "mk": "да запише"
+  },
+  "participio": {
+   "es": "inscrito",
+   "mk": "запишан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "lucir",
+   "mk": "блеска • сјае • се фали"
+  },
+  "presente": {
+   "es": "yo luzco · él luce",
+   "mk": "јас блескам · тој блеска"
+  },
+  "indefinido": {
+   "es": "él lució",
+   "mk": "тој блесна"
+  },
+  "imperfecto": {
+   "es": "él lucía",
+   "mk": "тој блескаше"
+  },
+  "futuro": {
+   "es": "él lucirá",
+   "mk": "тој ќе блеска"
+  },
+  "subjuntivo": {
+   "es": "que él luzca",
+   "mk": "да блеска"
+  },
+  "participio": {
+   "es": "lucido",
+   "mk": "блескал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "medir",
+   "mk": "мери • измери"
+  },
+  "presente": {
+   "es": "yo mido · él mide",
+   "mk": "јас мерам · тој мери"
+  },
+  "indefinido": {
+   "es": "él midió",
+   "mk": "тој измери"
+  },
+  "imperfecto": {
+   "es": "él medía",
+   "mk": "тој мереше"
+  },
+  "futuro": {
+   "es": "él medirá",
+   "mk": "тој ќе измери"
+  },
+  "subjuntivo": {
+   "es": "que él mida",
+   "mk": "да измери"
+  },
+  "participio": {
+   "es": "medido",
+   "mk": "измерен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mentir",
+   "mk": "лаже • излаже"
+  },
+  "presente": {
+   "es": "yo miento · él miente",
+   "mk": "јас лажам · тој лаже"
+  },
+  "indefinido": {
+   "es": "él mintió",
+   "mk": "тој излажа"
+  },
+  "imperfecto": {
+   "es": "él mentía",
+   "mk": "тој лажеше"
+  },
+  "futuro": {
+   "es": "él mentirá",
+   "mk": "тој ќе излаже"
+  },
+  "subjuntivo": {
+   "es": "que él mienta",
+   "mk": "да излаже"
+  },
+  "participio": {
+   "es": "mentido",
+   "mk": "излажал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morder",
+   "mk": "каса • касне"
+  },
+  "presente": {
+   "es": "yo muerdo · él muerde",
+   "mk": "јас касам · тој каса"
+  },
+  "indefinido": {
+   "es": "él mordió",
+   "mk": "тој касна"
+  },
+  "imperfecto": {
+   "es": "él mordía",
+   "mk": "тој касаше"
+  },
+  "futuro": {
+   "es": "él morderá",
+   "mk": "тој ќе касне"
+  },
+  "subjuntivo": {
+   "es": "que él muerda",
+   "mk": "да касне"
+  },
+  "participio": {
+   "es": "mordido",
+   "mk": "каснат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morir",
+   "mk": "умира • умре"
+  },
+  "presente": {
+   "es": "yo muero · él muere",
+   "mk": "јас умирам · тој умира"
+  },
+  "indefinido": {
+   "es": "él murió",
+   "mk": "тој умре"
+  },
+  "imperfecto": {
+   "es": "él moría",
+   "mk": "тој умираше"
+  },
+  "futuro": {
+   "es": "él morirá",
+   "mk": "тој ќе умре"
+  },
+  "subjuntivo": {
+   "es": "que él muera",
+   "mk": "да умре"
+  },
+  "participio": {
+   "es": "muerto",
+   "mk": "умрел"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mostrar",
+   "mk": "покажува • покаже"
+  },
+  "presente": {
+   "es": "yo muestro · él muestra",
+   "mk": "јас покажувам · тој покажува"
+  },
+  "indefinido": {
+   "es": "él mostró",
+   "mk": "тој покажа"
+  },
+  "imperfecto": {
+   "es": "él mostraba",
+   "mk": "тој покажуваше"
+  },
+  "futuro": {
+   "es": "él mostrará",
+   "mk": "тој ќе покаже"
+  },
+  "subjuntivo": {
+   "es": "que él muestre",
+   "mk": "да покаже"
+  },
+  "participio": {
+   "es": "mostrado",
+   "mk": "покажан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oler",
+   "mk": "мириса • помириса"
+  },
+  "presente": {
+   "es": "yo huelo · él huele",
+   "mk": "јас мирисам · тој мириса"
+  },
+  "indefinido": {
+   "es": "él olió",
+   "mk": "тој помириса"
+  },
+  "imperfecto": {
+   "es": "él olía",
+   "mk": "тој мирисаше"
+  },
+  "futuro": {
+   "es": "él olerá",
+   "mk": "тој ќе помириса"
+  },
+  "subjuntivo": {
+   "es": "que él huela",
+   "mk": "да помириса"
+  },
+  "participio": {
+   "es": "olido",
+   "mk": "помирисал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "parecer",
+   "mk": "изгледа • се чини"
+  },
+  "presente": {
+   "es": "yo parezco · él parece",
+   "mk": "јас изгледам · тој изгледа"
+  },
+  "indefinido": {
+   "es": "él pareció",
+   "mk": "тој се причини"
+  },
+  "imperfecto": {
+   "es": "él parecía",
+   "mk": "тој изгледаше"
+  },
+  "futuro": {
+   "es": "él parecerá",
+   "mk": "тој ќе изгледа"
+  },
+  "subjuntivo": {
+   "es": "que él parezca",
+   "mk": "да изгледа"
+  },
+  "participio": {
+   "es": "parecido",
+   "mk": "изгледал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pertenecer",
+   "mk": "припаѓа"
+  },
+  "presente": {
+   "es": "yo pertenezco · él pertenece",
+   "mk": "јас припаѓам · тој припаѓа"
+  },
+  "indefinido": {
+   "es": "él perteneció",
+   "mk": "тој припаѓаше"
+  },
+  "imperfecto": {
+   "es": "él pertenecía",
+   "mk": "тој припаѓаше"
+  },
+  "futuro": {
+   "es": "él pertenecerá",
+   "mk": "тој ќе припаѓа"
+  },
+  "subjuntivo": {
+   "es": "que él pertenezca",
+   "mk": "да припаѓа"
+  },
+  "participio": {
+   "es": "pertenecido",
+   "mk": "припаѓал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "plegar",
+   "mk": "превиткува • превитка"
+  },
+  "presente": {
+   "es": "yo pliego · él pliega",
+   "mk": "јас превиткувам · тој превиткува"
+  },
+  "indefinido": {
+   "es": "él plegó",
+   "mk": "тој превитка"
+  },
+  "imperfecto": {
+   "es": "él plegaba",
+   "mk": "тој превиткуваше"
+  },
+  "futuro": {
+   "es": "él plegará",
+   "mk": "тој ќе превитка"
+  },
+  "subjuntivo": {
+   "es": "que él pliegue",
+   "mk": "да превитка"
+  },
+  "participio": {
+   "es": "plegado",
+   "mk": "превиткан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poseer",
+   "mk": "поседува • има"
+  },
+  "presente": {
+   "es": "yo poseo · él posee",
+   "mk": "јас поседувам · тој поседува"
+  },
+  "indefinido": {
+   "es": "él poseyó",
+   "mk": "тој поседуваше"
+  },
+  "imperfecto": {
+   "es": "él poseía",
+   "mk": "тој поседуваше"
+  },
+  "futuro": {
+   "es": "él poseerá",
+   "mk": "тој ќе поседува"
+  },
+  "subjuntivo": {
+   "es": "que él posea",
+   "mk": "да поседува"
+  },
+  "participio": {
+   "es": "poseído",
+   "mk": "поседуван"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "posponer",
+   "mk": "одложува • одложи"
+  },
+  "presente": {
+   "es": "yo pospongo · él pospone",
+   "mk": "јас одложувам · тој одложува"
+  },
+  "indefinido": {
+   "es": "él pospuso",
+   "mk": "тој одложи"
+  },
+  "imperfecto": {
+   "es": "él posponía",
+   "mk": "тој одложуваше"
+  },
+  "futuro": {
+   "es": "él pospondrá",
+   "mk": "тој ќе одложи"
+  },
+  "subjuntivo": {
+   "es": "que él posponga",
+   "mk": "да одложи"
+  },
+  "participio": {
+   "es": "pospuesto",
+   "mk": "одложен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prohibir",
+   "mk": "забранува • забрани"
+  },
+  "presente": {
+   "es": "yo prohíbo · él prohíbe",
+   "mk": "јас забранувам · тој забранува"
+  },
+  "indefinido": {
+   "es": "él prohibió",
+   "mk": "тој забрани"
+  },
+  "imperfecto": {
+   "es": "él prohibía",
+   "mk": "тој забрануваше"
+  },
+  "futuro": {
+   "es": "él prohibirá",
+   "mk": "тој ќе забрани"
+  },
+  "subjuntivo": {
+   "es": "que él prohíba",
+   "mk": "да забрани"
+  },
+  "participio": {
+   "es": "prohibido",
+   "mk": "забранет"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recalentar",
+   "mk": "подгрева • подгрее"
+  },
+  "presente": {
+   "es": "yo recaliento · él recalienta",
+   "mk": "јас подгревам · тој подгрева"
+  },
+  "indefinido": {
+   "es": "él recalentó",
+   "mk": "тој подгреа"
+  },
+  "imperfecto": {
+   "es": "él recalentaba",
+   "mk": "тој подгреваше"
+  },
+  "futuro": {
+   "es": "él recalentará",
+   "mk": "тој ќе подгрее"
+  },
+  "subjuntivo": {
+   "es": "que él recaliente",
+   "mk": "да подгрее"
+  },
+  "participio": {
+   "es": "recalentado",
+   "mk": "подгреан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recomendar",
+   "mk": "препорачува • препорача"
+  },
+  "presente": {
+   "es": "yo recomiendo · él recomienda",
+   "mk": "јас препорачувам · тој препорачува"
+  },
+  "indefinido": {
+   "es": "él recomendó",
+   "mk": "тој препорача"
+  },
+  "imperfecto": {
+   "es": "él recomendaba",
+   "mk": "тој препорачуваше"
+  },
+  "futuro": {
+   "es": "él recomendará",
+   "mk": "тој ќе препорача"
+  },
+  "subjuntivo": {
+   "es": "que él recomiende",
+   "mk": "да препорача"
+  },
+  "participio": {
+   "es": "recomendado",
+   "mk": "препорачан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reconocer",
+   "mk": "препознава • препознае • признава"
+  },
+  "presente": {
+   "es": "yo reconozco · él reconoce",
+   "mk": "јас препознавам · тој препознава"
+  },
+  "indefinido": {
+   "es": "él reconoció",
+   "mk": "тој препозна"
+  },
+  "imperfecto": {
+   "es": "él reconocía",
+   "mk": "тој препознаваше"
+  },
+  "futuro": {
+   "es": "él reconocerá",
+   "mk": "тој ќе препознае"
+  },
+  "subjuntivo": {
+   "es": "que él reconozca",
+   "mk": "да препознае"
+  },
+  "participio": {
+   "es": "reconocido",
+   "mk": "признат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recordar",
+   "mk": "се сеќава • се сети • потсетува"
+  },
+  "presente": {
+   "es": "yo recuerdo · él recuerda",
+   "mk": "јас се сеќавам · тој се сеќава"
+  },
+  "indefinido": {
+   "es": "él recordó",
+   "mk": "тој се сети"
+  },
+  "imperfecto": {
+   "es": "él recordaba",
+   "mk": "тој се сеќаваше"
+  },
+  "futuro": {
+   "es": "él recordará",
+   "mk": "тој ќе се сети"
+  },
+  "subjuntivo": {
+   "es": "que él recuerde",
+   "mk": "да се сети"
+  },
+  "participio": {
+   "es": "recordado",
+   "mk": "запамтен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "regar",
+   "mk": "полева • полее"
+  },
+  "presente": {
+   "es": "yo riego · él riega",
+   "mk": "јас полевам · тој полева"
+  },
+  "indefinido": {
+   "es": "él regó",
+   "mk": "тој полеа"
+  },
+  "imperfecto": {
+   "es": "él regaba",
+   "mk": "тој полеваше"
+  },
+  "futuro": {
+   "es": "él regará",
+   "mk": "тој ќе полее"
+  },
+  "subjuntivo": {
+   "es": "que él riegue",
+   "mk": "да полее"
+  },
+  "participio": {
+   "es": "regado",
+   "mk": "полеан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remover",
+   "mk": "меша • измеша • преместува"
+  },
+  "presente": {
+   "es": "yo remuevo · él remueve",
+   "mk": "јас мешам · тој меша"
+  },
+  "indefinido": {
+   "es": "él removió",
+   "mk": "тој измеша"
+  },
+  "imperfecto": {
+   "es": "él removía",
+   "mk": "тој мешаше"
+  },
+  "futuro": {
+   "es": "él removerá",
+   "mk": "тој ќе измеша"
+  },
+  "subjuntivo": {
+   "es": "que él remueva",
+   "mk": "да измеша"
+  },
+  "participio": {
+   "es": "removido",
+   "mk": "измешан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rendirse",
+   "mk": "се предава • се предаде"
+  },
+  "presente": {
+   "es": "yo me rindo · él se rinde",
+   "mk": "јас се предавам · тој се предава"
+  },
+  "indefinido": {
+   "es": "él se rindió",
+   "mk": "тој се предаде"
+  },
+  "imperfecto": {
+   "es": "él se rendía",
+   "mk": "тој се предаваше"
+  },
+  "futuro": {
+   "es": "él se rendirá",
+   "mk": "тој ќе се предаде"
+  },
+  "subjuntivo": {
+   "es": "que él se rinda",
+   "mk": "да се предаде"
+  },
+  "participio": {
+   "es": "rendido",
+   "mk": "се предал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "repetir",
+   "mk": "повторува • повтори"
+  },
+  "presente": {
+   "es": "yo repito · él repite",
+   "mk": "јас повторувам · тој повторува"
+  },
+  "indefinido": {
+   "es": "él repitió",
+   "mk": "тој повтори"
+  },
+  "imperfecto": {
+   "es": "él repetía",
+   "mk": "тој повторуваше"
+  },
+  "futuro": {
+   "es": "él repetirá",
+   "mk": "тој ќе повтори"
+  },
+  "subjuntivo": {
+   "es": "que él repita",
+   "mk": "да повтори"
+  },
+  "participio": {
+   "es": "repetido",
+   "mk": "повторен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "salir",
+   "mk": "излегува • излезе • тргнува"
+  },
+  "presente": {
+   "es": "yo salgo · él sale",
+   "mk": "јас излегувам · тој излегува"
+  },
+  "indefinido": {
+   "es": "él salió",
+   "mk": "тој излезе"
+  },
+  "imperfecto": {
+   "es": "él salía",
+   "mk": "тој излегуваше"
+  },
+  "futuro": {
+   "es": "él saldrá",
+   "mk": "тој ќе излезе"
+  },
+  "subjuntivo": {
+   "es": "que él salga",
+   "mk": "да излезе"
+  },
+  "participio": {
+   "es": "salido",
+   "mk": "излегол"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "seguir",
+   "mk": "следи • продолжува"
+  },
+  "presente": {
+   "es": "yo sigo · él sigue",
+   "mk": "јас следам · тој следи"
+  },
+  "indefinido": {
+   "es": "él siguió",
+   "mk": "тој проследи"
+  },
+  "imperfecto": {
+   "es": "él seguía",
+   "mk": "тој следеше"
+  },
+  "futuro": {
+   "es": "él seguirá",
+   "mk": "тој ќе следи"
+  },
+  "subjuntivo": {
+   "es": "que él siga",
+   "mk": "да следи"
+  },
+  "participio": {
+   "es": "seguido",
+   "mk": "следел"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentarse",
+   "mk": "седнува • седне"
+  },
+  "presente": {
+   "es": "yo me siento · él se sienta",
+   "mk": "јас седнувам · тој седнува"
+  },
+  "indefinido": {
+   "es": "él se sentó",
+   "mk": "тој седна"
+  },
+  "imperfecto": {
+   "es": "él se sentaba",
+   "mk": "тој седнуваше"
+  },
+  "futuro": {
+   "es": "él se sentará",
+   "mk": "тој ќе седне"
+  },
+  "subjuntivo": {
+   "es": "que él se siente",
+   "mk": "да седне"
+  },
+  "participio": {
+   "es": "sentado",
+   "mk": "седнат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentir",
+   "mk": "чувствува • почувствува • жали"
+  },
+  "presente": {
+   "es": "yo siento · él siente",
+   "mk": "јас чувствувам · тој чувствува"
+  },
+  "indefinido": {
+   "es": "él sintió",
+   "mk": "тој почувствува"
+  },
+  "imperfecto": {
+   "es": "él sentía",
+   "mk": "тој чувствуваше"
+  },
+  "futuro": {
+   "es": "él sentirá",
+   "mk": "тој ќе почувствува"
+  },
+  "subjuntivo": {
+   "es": "que él sienta",
+   "mk": "да почувствува"
+  },
+  "participio": {
+   "es": "sentido",
+   "mk": "почувствувал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonar",
+   "mk": "звучи • ѕвони"
+  },
+  "presente": {
+   "es": "yo sueno · él suena",
+   "mk": "јас звучам · тој звучи"
+  },
+  "indefinido": {
+   "es": "él sonó",
+   "mk": "тој прозвучи"
+  },
+  "imperfecto": {
+   "es": "él sonaba",
+   "mk": "тој звучеше"
+  },
+  "futuro": {
+   "es": "él sonará",
+   "mk": "тој ќе прозвучи"
+  },
+  "subjuntivo": {
+   "es": "que él suene",
+   "mk": "да прозвучи"
+  },
+  "participio": {
+   "es": "sonado",
+   "mk": "прозвучел"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soñar",
+   "mk": "сонува • мечтае"
+  },
+  "presente": {
+   "es": "yo sueño · él sueña",
+   "mk": "јас сонувам · тој сонува"
+  },
+  "indefinido": {
+   "es": "él soñó",
+   "mk": "тој сонува"
+  },
+  "imperfecto": {
+   "es": "él soñaba",
+   "mk": "тој сонуваше"
+  },
+  "futuro": {
+   "es": "él soñará",
+   "mk": "тој ќе сонува"
+  },
+  "subjuntivo": {
+   "es": "que él sueñe",
+   "mk": "да сонува"
+  },
+  "participio": {
+   "es": "soñado",
+   "mk": "сонуван"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "teñir",
+   "mk": "бојадисува • бојадиса"
+  },
+  "presente": {
+   "es": "yo tiño · él tiñe",
+   "mk": "јас бојадисувам · тој бојадисува"
+  },
+  "indefinido": {
+   "es": "él tiñó",
+   "mk": "тој бојадиса"
+  },
+  "imperfecto": {
+   "es": "él teñía",
+   "mk": "тој бојадисуваше"
+  },
+  "futuro": {
+   "es": "él teñirá",
+   "mk": "тој ќе бојадиса"
+  },
+  "subjuntivo": {
+   "es": "que él tiña",
+   "mk": "да бојадиса"
+  },
+  "participio": {
+   "es": "teñido",
+   "mk": "бојадисан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traducir",
+   "mk": "преведува • преведе"
+  },
+  "presente": {
+   "es": "yo traduzco · él traduce",
+   "mk": "јас преведувам · тој преведува"
+  },
+  "indefinido": {
+   "es": "él tradujo",
+   "mk": "тој преведе"
+  },
+  "imperfecto": {
+   "es": "él traducía",
+   "mk": "тој преведуваше"
+  },
+  "futuro": {
+   "es": "él traducirá",
+   "mk": "тој ќе преведе"
+  },
+  "subjuntivo": {
+   "es": "que él traduzca",
+   "mk": "да преведе"
+  },
+  "participio": {
+   "es": "traducido",
+   "mk": "преведен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "verter",
+   "mk": "налева • налее • истура"
+  },
+  "presente": {
+   "es": "yo vierto · él vierte",
+   "mk": "јас налевам · тој налева"
+  },
+  "indefinido": {
+   "es": "él vertió",
+   "mk": "тој налеа"
+  },
+  "imperfecto": {
+   "es": "él vertía",
+   "mk": "тој налеваше"
+  },
+  "futuro": {
+   "es": "él verterá",
+   "mk": "тој ќе налее"
+  },
+  "subjuntivo": {
+   "es": "que él vierta",
+   "mk": "да налее"
+  },
+  "participio": {
+   "es": "vertido",
+   "mk": "налеан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vestir",
+   "mk": "облекува • облече"
+  },
+  "presente": {
+   "es": "yo visto · él viste",
+   "mk": "јас облекувам · тој облекува"
+  },
+  "indefinido": {
+   "es": "él vistió",
+   "mk": "тој облече"
+  },
+  "imperfecto": {
+   "es": "él vestía",
+   "mk": "тој облекуваше"
+  },
+  "futuro": {
+   "es": "él vestirá",
+   "mk": "тој ќе облече"
+  },
+  "subjuntivo": {
+   "es": "que él vista",
+   "mk": "да облече"
+  },
+  "participio": {
+   "es": "vestido",
+   "mk": "облечен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volver",
+   "mk": "се враќа • се врати"
+  },
+  "presente": {
+   "es": "yo vuelvo · él vuelve",
+   "mk": "јас се враќам · тој се враќа"
+  },
+  "indefinido": {
+   "es": "él volvió",
+   "mk": "тој се врати"
+  },
+  "imperfecto": {
+   "es": "él volvía",
+   "mk": "тој се враќаше"
+  },
+  "futuro": {
+   "es": "él volverá",
+   "mk": "тој ќе се врати"
+  },
+  "subjuntivo": {
+   "es": "que él vuelva",
+   "mk": "да се врати"
+  },
+  "participio": {
+   "es": "vuelto",
+   "mk": "се вратил"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abastecer",
+   "mk": "снабдува • снабди"
+  },
+  "presente": {
+   "es": "yo abastezco · él abastece",
+   "mk": "јас снабдувам · тој снабдува"
+  },
+  "indefinido": {
+   "es": "él abasteció",
+   "mk": "тој снабди"
+  },
+  "imperfecto": {
+   "es": "él abastecía",
+   "mk": "тој снабдуваше"
+  },
+  "futuro": {
+   "es": "él abastecerá",
+   "mk": "тој ќе снабди"
+  },
+  "subjuntivo": {
+   "es": "que él abastezca",
+   "mk": "да снабди"
+  },
+  "participio": {
+   "es": "abastecido",
+   "mk": "снабден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "acordar",
+   "mk": "се договара • се договори • одлучува"
+  },
+  "presente": {
+   "es": "yo acuerdo · él acuerda",
+   "mk": "јас се договарам · тој се договара"
+  },
+  "indefinido": {
+   "es": "él acordó",
+   "mk": "тој се договори"
+  },
+  "imperfecto": {
+   "es": "él acordaba",
+   "mk": "тој се договараше"
+  },
+  "futuro": {
+   "es": "él acordará",
+   "mk": "тој ќе се договори"
+  },
+  "subjuntivo": {
+   "es": "que él acuerde",
+   "mk": "да се договори"
+  },
+  "participio": {
+   "es": "acordado",
+   "mk": "договорен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adquirir",
+   "mk": "стекнува • стекне • купува"
+  },
+  "presente": {
+   "es": "yo adquiero · él adquiere",
+   "mk": "јас стекнувам · тој стекнува"
+  },
+  "indefinido": {
+   "es": "él adquirió",
+   "mk": "тој стекна"
+  },
+  "imperfecto": {
+   "es": "él adquiría",
+   "mk": "тој стекнуваше"
+  },
+  "futuro": {
+   "es": "él adquirirá",
+   "mk": "тој ќе стекне"
+  },
+  "subjuntivo": {
+   "es": "que él adquiera",
+   "mk": "да стекне"
+  },
+  "participio": {
+   "es": "adquirido",
+   "mk": "стекнат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adscribir",
+   "mk": "распоредува • распореди • припишува"
+  },
+  "presente": {
+   "es": "yo adscribo · él adscribe",
+   "mk": "јас распоредувам · тој распоредува"
+  },
+  "indefinido": {
+   "es": "él adscribió",
+   "mk": "тој распореди"
+  },
+  "imperfecto": {
+   "es": "él adscribía",
+   "mk": "тој распоредуваше"
+  },
+  "futuro": {
+   "es": "él adscribirá",
+   "mk": "тој ќе распореди"
+  },
+  "subjuntivo": {
+   "es": "que él adscriba",
+   "mk": "да распореди"
+  },
+  "participio": {
+   "es": "adscrito",
+   "mk": "распореден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ahumar",
+   "mk": "чади (месо, риба)"
+  },
+  "presente": {
+   "es": "yo ahúmo · él ahúma",
+   "mk": "јас чадам · тој чади"
+  },
+  "indefinido": {
+   "es": "él ahumó",
+   "mk": "тој зачади"
+  },
+  "imperfecto": {
+   "es": "él ahumaba",
+   "mk": "тој чадеше"
+  },
+  "futuro": {
+   "es": "él ahumará",
+   "mk": "тој ќе чади"
+  },
+  "subjuntivo": {
+   "es": "que él ahúme",
+   "mk": "да чади"
+  },
+  "participio": {
+   "es": "ahumado",
+   "mk": "чаден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aislar",
+   "mk": "изолира • осамува"
+  },
+  "presente": {
+   "es": "yo aíslo · él aísla",
+   "mk": "јас изолирам · тој изолира"
+  },
+  "indefinido": {
+   "es": "él aisló",
+   "mk": "тој изолира"
+  },
+  "imperfecto": {
+   "es": "él aislaba",
+   "mk": "тој изолираше"
+  },
+  "futuro": {
+   "es": "él aislará",
+   "mk": "тој ќе изолира"
+  },
+  "subjuntivo": {
+   "es": "que él aísle",
+   "mk": "да изолира"
+  },
+  "participio": {
+   "es": "aislado",
+   "mk": "изолиран"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "alentar",
+   "mk": "охрабрува • охрабри • бодри"
+  },
+  "presente": {
+   "es": "yo aliento · él alienta",
+   "mk": "јас охрабрувам · тој охрабрува"
+  },
+  "indefinido": {
+   "es": "él alentó",
+   "mk": "тој охрабри"
+  },
+  "imperfecto": {
+   "es": "él alentaba",
+   "mk": "тој охрабруваше"
+  },
+  "futuro": {
+   "es": "él alentará",
+   "mk": "тој ќе охрабри"
+  },
+  "subjuntivo": {
+   "es": "que él aliente",
+   "mk": "да охрабри"
+  },
+  "participio": {
+   "es": "alentado",
+   "mk": "охрабрен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "apostar",
+   "mk": "се обложува • се обложи • залага"
+  },
+  "presente": {
+   "es": "yo apuesto · él apuesta",
+   "mk": "јас се обложувам · тој се обложува"
+  },
+  "indefinido": {
+   "es": "él apostó",
+   "mk": "тој се обложи"
+  },
+  "imperfecto": {
+   "es": "él apostaba",
+   "mk": "тој се обложуваше"
+  },
+  "futuro": {
+   "es": "él apostará",
+   "mk": "тој ќе се обложи"
+  },
+  "subjuntivo": {
+   "es": "que él apueste",
+   "mk": "да се обложи"
+  },
+  "participio": {
+   "es": "apostado",
+   "mk": "заложен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aprobar",
+   "mk": "положува • положи (испит) • одобрува"
+  },
+  "presente": {
+   "es": "yo apruebo · él aprueba",
+   "mk": "јас положувам · тој положува"
+  },
+  "indefinido": {
+   "es": "él aprobó",
+   "mk": "тој положи (испитот)"
+  },
+  "imperfecto": {
+   "es": "él aprobaba",
+   "mk": "тој положуваше"
+  },
+  "futuro": {
+   "es": "él aprobará",
+   "mk": "тој ќе положи"
+  },
+  "subjuntivo": {
+   "es": "que él apruebe",
+   "mk": "да положи"
+  },
+  "participio": {
+   "es": "aprobado",
+   "mk": "одобрен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "arrepentirse",
+   "mk": "се кае • се покае • жали"
+  },
+  "presente": {
+   "es": "yo me arrepiento · él se arrepiente",
+   "mk": "јас се каам · тој се кае"
+  },
+  "indefinido": {
+   "es": "él se arrepintió",
+   "mk": "тој се покаја"
+  },
+  "imperfecto": {
+   "es": "él se arrepentía",
+   "mk": "тој се каеше"
+  },
+  "futuro": {
+   "es": "él se arrepentirá",
+   "mk": "тој ќе се покае"
+  },
+  "subjuntivo": {
+   "es": "que él se arrepienta",
+   "mk": "да се покае"
+  },
+  "participio": {
+   "es": "arrepentido",
+   "mk": "покаен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "asir",
+   "mk": "фаќа • фати"
+  },
+  "presente": {
+   "es": "yo asgo · él ase",
+   "mk": "јас фаќам · тој фаќа"
+  },
+  "indefinido": {
+   "es": "él asió",
+   "mk": "тој фати"
+  },
+  "imperfecto": {
+   "es": "él asía",
+   "mk": "тој фаќаше"
+  },
+  "futuro": {
+   "es": "él asirá",
+   "mk": "тој ќе фати"
+  },
+  "subjuntivo": {
+   "es": "que él asga",
+   "mk": "да фати"
+  },
+  "participio": {
+   "es": "asido",
+   "mk": "фатен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atravesar",
+   "mk": "преминува • премине • поминува низ"
+  },
+  "presente": {
+   "es": "yo atravieso · él atraviesa",
+   "mk": "јас преминувам · тој преминува"
+  },
+  "indefinido": {
+   "es": "él atravesó",
+   "mk": "тој премина"
+  },
+  "imperfecto": {
+   "es": "él atravesaba",
+   "mk": "тој преминуваше"
+  },
+  "futuro": {
+   "es": "él atravesará",
+   "mk": "тој ќе премине"
+  },
+  "subjuntivo": {
+   "es": "que él atraviese",
+   "mk": "да премине"
+  },
+  "participio": {
+   "es": "atravesado",
+   "mk": "преминат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aullar",
+   "mk": "завива • завие"
+  },
+  "presente": {
+   "es": "yo aúllo · él aúlla",
+   "mk": "јас завивам · тој завива"
+  },
+  "indefinido": {
+   "es": "él aulló",
+   "mk": "тој зави"
+  },
+  "imperfecto": {
+   "es": "él aullaba",
+   "mk": "тој завиваше"
+  },
+  "futuro": {
+   "es": "él aullará",
+   "mk": "тој ќе завие"
+  },
+  "subjuntivo": {
+   "es": "que él aúlle",
+   "mk": "да завие"
+  },
+  "participio": {
+   "es": "aullado",
+   "mk": "завивал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concertar",
+   "mk": "договара • договори • усогласува"
+  },
+  "presente": {
+   "es": "yo concierto · él concierta",
+   "mk": "јас договарам · тој договара"
+  },
+  "indefinido": {
+   "es": "él concertó",
+   "mk": "тој договори"
+  },
+  "imperfecto": {
+   "es": "él concertaba",
+   "mk": "тој договараше"
+  },
+  "futuro": {
+   "es": "él concertará",
+   "mk": "тој ќе договори"
+  },
+  "subjuntivo": {
+   "es": "que él concierte",
+   "mk": "да договори"
+  },
+  "participio": {
+   "es": "concertado",
+   "mk": "договорен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "consolar",
+   "mk": "теши • утеши"
+  },
+  "presente": {
+   "es": "yo consuelo · él consuela",
+   "mk": "јас тешам · тој теши"
+  },
+  "indefinido": {
+   "es": "él consoló",
+   "mk": "тој утеши"
+  },
+  "imperfecto": {
+   "es": "él consolaba",
+   "mk": "тој тешеше"
+  },
+  "futuro": {
+   "es": "él consolará",
+   "mk": "тој ќе утеши"
+  },
+  "subjuntivo": {
+   "es": "que él consuele",
+   "mk": "да утеши"
+  },
+  "participio": {
+   "es": "consolado",
+   "mk": "утешен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contener",
+   "mk": "содржи • задржува"
+  },
+  "presente": {
+   "es": "yo contengo · él contiene",
+   "mk": "јас содржам · тој содржи"
+  },
+  "indefinido": {
+   "es": "él contuvo",
+   "mk": "тој задржа"
+  },
+  "imperfecto": {
+   "es": "él contenía",
+   "mk": "тој содржеше"
+  },
+  "futuro": {
+   "es": "él contendrá",
+   "mk": "тој ќе задржи"
+  },
+  "subjuntivo": {
+   "es": "que él contenga",
+   "mk": "да задржи"
+  },
+  "participio": {
+   "es": "contenido",
+   "mk": "задржан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contraerse",
+   "mk": "се собира • се собере"
+  },
+  "presente": {
+   "es": "yo me contraigo · él se contrae",
+   "mk": "јас се собирам · тој се собира"
+  },
+  "indefinido": {
+   "es": "él se contrajo",
+   "mk": "тој се собра"
+  },
+  "imperfecto": {
+   "es": "él se contraía",
+   "mk": "тој се собираше"
+  },
+  "futuro": {
+   "es": "él se contraerá",
+   "mk": "тој ќе се собере"
+  },
+  "subjuntivo": {
+   "es": "que él se contraiga",
+   "mk": "да се собере"
+  },
+  "participio": {
+   "es": "contraído",
+   "mk": "собран"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contribuir",
+   "mk": "придонесува • придонесе"
+  },
+  "presente": {
+   "es": "yo contribuyo · él contribuye",
+   "mk": "јас придонесувам · тој придонесува"
+  },
+  "indefinido": {
+   "es": "él contribuyó",
+   "mk": "тој придонесе"
+  },
+  "imperfecto": {
+   "es": "él contribuía",
+   "mk": "тој придонесуваше"
+  },
+  "futuro": {
+   "es": "él contribuirá",
+   "mk": "тој ќе придонесе"
+  },
+  "subjuntivo": {
+   "es": "que él contribuya",
+   "mk": "да придонесе"
+  },
+  "participio": {
+   "es": "contribuido",
+   "mk": "придонесол"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "corregir",
+   "mk": "поправа • поправи • исправа"
+  },
+  "presente": {
+   "es": "yo corrijo · él corrige",
+   "mk": "јас поправам · тој поправа"
+  },
+  "indefinido": {
+   "es": "él corrigió",
+   "mk": "тој поправи"
+  },
+  "imperfecto": {
+   "es": "él corregía",
+   "mk": "тој поправаше"
+  },
+  "futuro": {
+   "es": "él corregirá",
+   "mk": "тој ќе поправи"
+  },
+  "subjuntivo": {
+   "es": "que él corrija",
+   "mk": "да поправи"
+  },
+  "participio": {
+   "es": "corregido",
+   "mk": "поправен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cubrir",
+   "mk": "покрива • покрие"
+  },
+  "presente": {
+   "es": "yo cubro · él cubre",
+   "mk": "јас покривам · тој покрива"
+  },
+  "indefinido": {
+   "es": "él cubrió",
+   "mk": "тој покри"
+  },
+  "imperfecto": {
+   "es": "él cubría",
+   "mk": "тој покриваше"
+  },
+  "futuro": {
+   "es": "él cubrirá",
+   "mk": "тој ќе покрие"
+  },
+  "subjuntivo": {
+   "es": "que él cubra",
+   "mk": "да покрие"
+  },
+  "participio": {
+   "es": "cubierto",
+   "mk": "покриен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "defender",
+   "mk": "брани • одбрани • заштитува"
+  },
+  "presente": {
+   "es": "yo defiendo · él defiende",
+   "mk": "јас бранам · тој брани"
+  },
+  "indefinido": {
+   "es": "él defendió",
+   "mk": "тој одбрани"
+  },
+  "imperfecto": {
+   "es": "él defendía",
+   "mk": "тој бранеше"
+  },
+  "futuro": {
+   "es": "él defenderá",
+   "mk": "тој ќе одбрани"
+  },
+  "subjuntivo": {
+   "es": "que él defienda",
+   "mk": "да одбрани"
+  },
+  "participio": {
+   "es": "defendido",
+   "mk": "одбранет"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demoler",
+   "mk": "урива • урне"
+  },
+  "presente": {
+   "es": "yo demuelo · él demuele",
+   "mk": "јас уривам · тој урива"
+  },
+  "indefinido": {
+   "es": "él demolió",
+   "mk": "тој урна"
+  },
+  "imperfecto": {
+   "es": "él demolía",
+   "mk": "тој уриваше"
+  },
+  "futuro": {
+   "es": "él demolerá",
+   "mk": "тој ќе урне"
+  },
+  "subjuntivo": {
+   "es": "que él demuela",
+   "mk": "да урне"
+  },
+  "participio": {
+   "es": "demolido",
+   "mk": "урнат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demostrar",
+   "mk": "докажува • докаже • покажува"
+  },
+  "presente": {
+   "es": "yo demuestro · él demuestra",
+   "mk": "јас докажувам · тој докажува"
+  },
+  "indefinido": {
+   "es": "él demostró",
+   "mk": "тој докажа"
+  },
+  "imperfecto": {
+   "es": "él demostraba",
+   "mk": "тој докажуваше"
+  },
+  "futuro": {
+   "es": "él demostrará",
+   "mk": "тој ќе докаже"
+  },
+  "subjuntivo": {
+   "es": "que él demuestre",
+   "mk": "да докаже"
+  },
+  "participio": {
+   "es": "demostrado",
+   "mk": "докажан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "derretirse",
+   "mk": "се топи • се стопи"
+  },
+  "presente": {
+   "es": "yo me derrito · él se derrite",
+   "mk": "јас се топам · тој се топи"
+  },
+  "indefinido": {
+   "es": "él se derritió",
+   "mk": "тој се стопи"
+  },
+  "imperfecto": {
+   "es": "él se derretía",
+   "mk": "тој се топеше"
+  },
+  "futuro": {
+   "es": "él se derretirá",
+   "mk": "тој ќе се стопи"
+  },
+  "subjuntivo": {
+   "es": "que él se derrita",
+   "mk": "да се стопи"
+  },
+  "participio": {
+   "es": "derretido",
+   "mk": "стопен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descender",
+   "mk": "слегува • слезе • опаѓа"
+  },
+  "presente": {
+   "es": "yo desciendo · él desciende",
+   "mk": "јас слегувам · тој слегува"
+  },
+  "indefinido": {
+   "es": "él descendió",
+   "mk": "тој слезе"
+  },
+  "imperfecto": {
+   "es": "él descendía",
+   "mk": "тој слегуваше"
+  },
+  "futuro": {
+   "es": "él descenderá",
+   "mk": "тој ќе слезе"
+  },
+  "subjuntivo": {
+   "es": "que él descienda",
+   "mk": "да слезе"
+  },
+  "participio": {
+   "es": "descendido",
+   "mk": "слегол"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenvolverse",
+   "mk": "се снаоѓа • се снајде"
+  },
+  "presente": {
+   "es": "yo me desenvuelvo · él se desenvuelve",
+   "mk": "јас се снаоѓам · тој се снаоѓа"
+  },
+  "indefinido": {
+   "es": "él se desenvolvió",
+   "mk": "тој се снајде"
+  },
+  "imperfecto": {
+   "es": "él se desenvolvía",
+   "mk": "тој се снаоѓаше"
+  },
+  "futuro": {
+   "es": "él se desenvolverá",
+   "mk": "тој ќе се снајде"
+  },
+  "subjuntivo": {
+   "es": "que él se desenvuelva",
+   "mk": "да се снајде"
+  },
+  "participio": {
+   "es": "desenvuelto",
+   "mk": "се снашол"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "destruir",
+   "mk": "уништува • уништи • руши"
+  },
+  "presente": {
+   "es": "yo destruyo · él destruye",
+   "mk": "јас уништувам · тој уништува"
+  },
+  "indefinido": {
+   "es": "él destruyó",
+   "mk": "тој уништи"
+  },
+  "imperfecto": {
+   "es": "él destruía",
+   "mk": "тој уништуваше"
+  },
+  "futuro": {
+   "es": "él destruirá",
+   "mk": "тој ќе уништи"
+  },
+  "subjuntivo": {
+   "es": "que él destruya",
+   "mk": "да уништи"
+  },
+  "participio": {
+   "es": "destruido",
+   "mk": "уништен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "diferir",
+   "mk": "се разликува • одложува"
+  },
+  "presente": {
+   "es": "yo difiero · él difiere",
+   "mk": "јас се разликувам · тој се разликува"
+  },
+  "indefinido": {
+   "es": "él difirió",
+   "mk": "тој се разликуваше"
+  },
+  "imperfecto": {
+   "es": "él difería",
+   "mk": "тој се разликуваше"
+  },
+  "futuro": {
+   "es": "él diferirá",
+   "mk": "тој ќе се разликува"
+  },
+  "subjuntivo": {
+   "es": "que él difiera",
+   "mk": "да се разликува"
+  },
+  "participio": {
+   "es": "diferido",
+   "mk": "одложен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distraer",
+   "mk": "одвлекува (вниманието) • одвлече • забавува"
+  },
+  "presente": {
+   "es": "yo distraigo · él distrae",
+   "mk": "јас одвлекувам · тој одвлекува"
+  },
+  "indefinido": {
+   "es": "él distrajo",
+   "mk": "тој одвлече"
+  },
+  "imperfecto": {
+   "es": "él distraía",
+   "mk": "тој одвлекуваше"
+  },
+  "futuro": {
+   "es": "él distraerá",
+   "mk": "тој ќе одвлече"
+  },
+  "subjuntivo": {
+   "es": "que él distraiga",
+   "mk": "да одвлече"
+  },
+  "participio": {
+   "es": "distraído",
+   "mk": "расеан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distribuir",
+   "mk": "распределува • распредели • дистрибуира"
+  },
+  "presente": {
+   "es": "yo distribuyo · él distribuye",
+   "mk": "јас распределувам · тој распределува"
+  },
+  "indefinido": {
+   "es": "él distribuyó",
+   "mk": "тој распредели"
+  },
+  "imperfecto": {
+   "es": "él distribuía",
+   "mk": "тој распределуваше"
+  },
+  "futuro": {
+   "es": "él distribuirá",
+   "mk": "тој ќе распредели"
+  },
+  "subjuntivo": {
+   "es": "que él distribuya",
+   "mk": "да распредели"
+  },
+  "participio": {
+   "es": "distribuido",
+   "mk": "распределен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "divertirse",
+   "mk": "се забавува • се позабави"
+  },
+  "presente": {
+   "es": "yo me divierto · él se divierte",
+   "mk": "јас се забавувам · тој се забавува"
+  },
+  "indefinido": {
+   "es": "él se divirtió",
+   "mk": "тој се позабави"
+  },
+  "imperfecto": {
+   "es": "él se divertía",
+   "mk": "тој се забавуваше"
+  },
+  "futuro": {
+   "es": "él se divertirá",
+   "mk": "тој ќе се забавува"
+  },
+  "subjuntivo": {
+   "es": "que él se divierta",
+   "mk": "да се забавува"
+  },
+  "participio": {
+   "es": "divertido",
+   "mk": "се забавувал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encerrar",
+   "mk": "затвора • затвори (внатре) • заклучува"
+  },
+  "presente": {
+   "es": "yo encierro · él encierra",
+   "mk": "јас затворам · тој затвора"
+  },
+  "indefinido": {
+   "es": "él encerró",
+   "mk": "тој затвори"
+  },
+  "imperfecto": {
+   "es": "él encerraba",
+   "mk": "тој затвораше"
+  },
+  "futuro": {
+   "es": "él encerrará",
+   "mk": "тој ќе затвори"
+  },
+  "subjuntivo": {
+   "es": "que él encierre",
+   "mk": "да затвори"
+  },
+  "participio": {
+   "es": "encerrado",
+   "mk": "затворен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encomendar",
+   "mk": "доверува • довери • задолжува"
+  },
+  "presente": {
+   "es": "yo encomiendo · él encomienda",
+   "mk": "јас доверувам · тој доверува"
+  },
+  "indefinido": {
+   "es": "él encomendó",
+   "mk": "тој довери"
+  },
+  "imperfecto": {
+   "es": "él encomendaba",
+   "mk": "тој доверуваше"
+  },
+  "futuro": {
+   "es": "él encomendará",
+   "mk": "тој ќе довери"
+  },
+  "subjuntivo": {
+   "es": "que él encomiende",
+   "mk": "да довери"
+  },
+  "participio": {
+   "es": "encomendado",
+   "mk": "доверен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "enterrar",
+   "mk": "погребува • погреба • закопува"
+  },
+  "presente": {
+   "es": "yo entierro · él entierra",
+   "mk": "јас погребувам · тој погребува"
+  },
+  "indefinido": {
+   "es": "él enterró",
+   "mk": "тој погреба"
+  },
+  "imperfecto": {
+   "es": "él enterraba",
+   "mk": "тој погребуваше"
+  },
+  "futuro": {
+   "es": "él enterrará",
+   "mk": "тој ќе погреба"
+  },
+  "subjuntivo": {
+   "es": "que él entierre",
+   "mk": "да погреба"
+  },
+  "participio": {
+   "es": "enterrado",
+   "mk": "погребан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entretener",
+   "mk": "забавува • задржува"
+  },
+  "presente": {
+   "es": "yo entretengo · él entretiene",
+   "mk": "јас забавувам · тој забавува"
+  },
+  "indefinido": {
+   "es": "él entretuvo",
+   "mk": "тој позабави"
+  },
+  "imperfecto": {
+   "es": "él entretenía",
+   "mk": "тој забавуваше"
+  },
+  "futuro": {
+   "es": "él entretendrá",
+   "mk": "тој ќе забавува"
+  },
+  "subjuntivo": {
+   "es": "que él entretenga",
+   "mk": "да забавува"
+  },
+  "participio": {
+   "es": "entretenido",
+   "mk": "задржан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "envolver",
+   "mk": "завиткува • завитка • пакува"
+  },
+  "presente": {
+   "es": "yo envuelvo · él envuelve",
+   "mk": "јас завиткувам · тој завиткува"
+  },
+  "indefinido": {
+   "es": "él envolvió",
+   "mk": "тој завитка"
+  },
+  "imperfecto": {
+   "es": "él envolvía",
+   "mk": "тој завиткуваше"
+  },
+  "futuro": {
+   "es": "él envolverá",
+   "mk": "тој ќе завитка"
+  },
+  "subjuntivo": {
+   "es": "que él envuelva",
+   "mk": "да завитка"
+  },
+  "participio": {
+   "es": "envuelto",
+   "mk": "завиткан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esforzarse",
+   "mk": "се труди • се потруди"
+  },
+  "presente": {
+   "es": "yo me esfuerzo · él se esfuerza",
+   "mk": "јас се трудам · тој се труди"
+  },
+  "indefinido": {
+   "es": "él se esforzó",
+   "mk": "тој се потруди"
+  },
+  "imperfecto": {
+   "es": "él se esforzaba",
+   "mk": "тој се трудеше"
+  },
+  "futuro": {
+   "es": "él se esforzará",
+   "mk": "тој ќе се потруди"
+  },
+  "subjuntivo": {
+   "es": "que él se esfuerce",
+   "mk": "да се потруди"
+  },
+  "participio": {
+   "es": "esforzado",
+   "mk": "се потрудил"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "establecer",
+   "mk": "утврдува • утврди • основа"
+  },
+  "presente": {
+   "es": "yo establezco · él establece",
+   "mk": "јас утврдувам · тој утврдува"
+  },
+  "indefinido": {
+   "es": "él estableció",
+   "mk": "тој утврди"
+  },
+  "imperfecto": {
+   "es": "él establecía",
+   "mk": "тој утврдуваше"
+  },
+  "futuro": {
+   "es": "él establecerá",
+   "mk": "тој ќе утврди"
+  },
+  "subjuntivo": {
+   "es": "que él establezca",
+   "mk": "да утврди"
+  },
+  "participio": {
+   "es": "establecido",
+   "mk": "утврден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estremecerse",
+   "mk": "се стресува • се стресе • трепери"
+  },
+  "presente": {
+   "es": "yo me estremezco · él se estremece",
+   "mk": "јас се стресувам · тој се стресува"
+  },
+  "indefinido": {
+   "es": "él se estremeció",
+   "mk": "тој се стресе"
+  },
+  "imperfecto": {
+   "es": "él se estremecía",
+   "mk": "тој се стресуваше"
+  },
+  "futuro": {
+   "es": "él se estremecerá",
+   "mk": "тој ќе се стресе"
+  },
+  "subjuntivo": {
+   "es": "que él se estremezca",
+   "mk": "да се стресе"
+  },
+  "participio": {
+   "es": "estremecido",
+   "mk": "стресен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "excluir",
+   "mk": "исклучува • исклучи"
+  },
+  "presente": {
+   "es": "yo excluyo · él excluye",
+   "mk": "јас исклучувам · тој исклучува"
+  },
+  "indefinido": {
+   "es": "él excluyó",
+   "mk": "тој исклучи"
+  },
+  "imperfecto": {
+   "es": "él excluía",
+   "mk": "тој исклучуваше"
+  },
+  "futuro": {
+   "es": "él excluirá",
+   "mk": "тој ќе исклучи"
+  },
+  "subjuntivo": {
+   "es": "que él excluya",
+   "mk": "да исклучи"
+  },
+  "participio": {
+   "es": "excluido",
+   "mk": "исклучен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "expedir",
+   "mk": "издава • издаде • испраќа"
+  },
+  "presente": {
+   "es": "yo expido · él expide",
+   "mk": "јас издавам · тој издава"
+  },
+  "indefinido": {
+   "es": "él expidió",
+   "mk": "тој издаде"
+  },
+  "imperfecto": {
+   "es": "él expedía",
+   "mk": "тој издаваше"
+  },
+  "futuro": {
+   "es": "él expedirá",
+   "mk": "тој ќе издаде"
+  },
+  "subjuntivo": {
+   "es": "que él expida",
+   "mk": "да издаде"
+  },
+  "participio": {
+   "es": "expedido",
+   "mk": "издаден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "exponer",
+   "mk": "изложува • изложи"
+  },
+  "presente": {
+   "es": "yo expongo · él expone",
+   "mk": "јас изложувам · тој изложува"
+  },
+  "indefinido": {
+   "es": "él expuso",
+   "mk": "тој изложи"
+  },
+  "imperfecto": {
+   "es": "él exponía",
+   "mk": "тој изложуваше"
+  },
+  "futuro": {
+   "es": "él expondrá",
+   "mk": "тој ќе изложи"
+  },
+  "subjuntivo": {
+   "es": "que él exponga",
+   "mk": "да изложи"
+  },
+  "participio": {
+   "es": "expuesto",
+   "mk": "изложен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "extender",
+   "mk": "проширува • прошири • раширува"
+  },
+  "presente": {
+   "es": "yo extiendo · él extiende",
+   "mk": "јас проширувам · тој проширува"
+  },
+  "indefinido": {
+   "es": "él extendió",
+   "mk": "тој прошири"
+  },
+  "imperfecto": {
+   "es": "él extendía",
+   "mk": "тој прошируваше"
+  },
+  "futuro": {
+   "es": "él extenderá",
+   "mk": "тој ќе прошири"
+  },
+  "subjuntivo": {
+   "es": "que él extienda",
+   "mk": "да прошири"
+  },
+  "participio": {
+   "es": "extendido",
+   "mk": "проширен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fluir",
+   "mk": "тече • протече"
+  },
+  "presente": {
+   "es": "yo fluyo · él fluye",
+   "mk": "јас течам · тој тече"
+  },
+  "indefinido": {
+   "es": "él fluyó",
+   "mk": "тој протече"
+  },
+  "imperfecto": {
+   "es": "él fluía",
+   "mk": "тој течеше"
+  },
+  "futuro": {
+   "es": "él fluirá",
+   "mk": "тој ќе протече"
+  },
+  "subjuntivo": {
+   "es": "que él fluya",
+   "mk": "да протече"
+  },
+  "participio": {
+   "es": "fluido",
+   "mk": "протекол"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fortalecer",
+   "mk": "зајакнува • зајакне"
+  },
+  "presente": {
+   "es": "yo fortalezco · él fortalece",
+   "mk": "јас зајакнувам · тој зајакнува"
+  },
+  "indefinido": {
+   "es": "él fortaleció",
+   "mk": "тој зајакна"
+  },
+  "imperfecto": {
+   "es": "él fortalecía",
+   "mk": "тој зајакнуваше"
+  },
+  "futuro": {
+   "es": "él fortalecerá",
+   "mk": "тој ќе зајакне"
+  },
+  "subjuntivo": {
+   "es": "que él fortalezca",
+   "mk": "да зајакне"
+  },
+  "participio": {
+   "es": "fortalecido",
+   "mk": "зајакнат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gemir",
+   "mk": "стенка • застенка"
+  },
+  "presente": {
+   "es": "yo gimo · él gime",
+   "mk": "јас стенкам · тој стенка"
+  },
+  "indefinido": {
+   "es": "él gimió",
+   "mk": "тој застенка"
+  },
+  "imperfecto": {
+   "es": "él gemía",
+   "mk": "тој стенкаше"
+  },
+  "futuro": {
+   "es": "él gemirá",
+   "mk": "тој ќе застенка"
+  },
+  "subjuntivo": {
+   "es": "que él gima",
+   "mk": "да застенка"
+  },
+  "participio": {
+   "es": "gemido",
+   "mk": "стенкал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gobernar",
+   "mk": "управува • владее"
+  },
+  "presente": {
+   "es": "yo gobierno · él gobierna",
+   "mk": "јас управувам · тој управува"
+  },
+  "indefinido": {
+   "es": "él gobernó",
+   "mk": "тој управуваше"
+  },
+  "imperfecto": {
+   "es": "él gobernaba",
+   "mk": "тој управуваше"
+  },
+  "futuro": {
+   "es": "él gobernará",
+   "mk": "тој ќе управува"
+  },
+  "subjuntivo": {
+   "es": "que él gobierne",
+   "mk": "да управува"
+  },
+  "participio": {
+   "es": "gobernado",
+   "mk": "управуван"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gruñir",
+   "mk": "ржи • заржи • мрмори"
+  },
+  "presente": {
+   "es": "yo gruño · él gruñe",
+   "mk": "јас ржам · тој ржи"
+  },
+  "indefinido": {
+   "es": "él gruñó",
+   "mk": "тој заржа"
+  },
+  "imperfecto": {
+   "es": "él gruñía",
+   "mk": "тој ржеше"
+  },
+  "futuro": {
+   "es": "él gruñirá",
+   "mk": "тој ќе заржи"
+  },
+  "subjuntivo": {
+   "es": "que él gruña",
+   "mk": "да заржи"
+  },
+  "participio": {
+   "es": "gruñido",
+   "mk": "ржел"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "herir",
+   "mk": "ранува • рани"
+  },
+  "presente": {
+   "es": "yo hiero · él hiere",
+   "mk": "јас ранувам · тој ранува"
+  },
+  "indefinido": {
+   "es": "él hirió",
+   "mk": "тој рани"
+  },
+  "imperfecto": {
+   "es": "él hería",
+   "mk": "тој рануваше"
+  },
+  "futuro": {
+   "es": "él herirá",
+   "mk": "тој ќе рани"
+  },
+  "subjuntivo": {
+   "es": "que él hiera",
+   "mk": "да рани"
+  },
+  "participio": {
+   "es": "herido",
+   "mk": "ранет"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hervir",
+   "mk": "вари • свари • врие"
+  },
+  "presente": {
+   "es": "yo hiervo · él hierve",
+   "mk": "јас варам · тој вари"
+  },
+  "indefinido": {
+   "es": "él hirvió",
+   "mk": "тој свари"
+  },
+  "imperfecto": {
+   "es": "él hervía",
+   "mk": "тој вареше"
+  },
+  "futuro": {
+   "es": "él hervirá",
+   "mk": "тој ќе свари"
+  },
+  "subjuntivo": {
+   "es": "que él hierva",
+   "mk": "да свари"
+  },
+  "participio": {
+   "es": "hervido",
+   "mk": "сварен • преварен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "huir",
+   "mk": "бега • избега"
+  },
+  "presente": {
+   "es": "yo huyo · él huye",
+   "mk": "јас бегам · тој бега"
+  },
+  "indefinido": {
+   "es": "él huyó",
+   "mk": "тој избега"
+  },
+  "imperfecto": {
+   "es": "él huía",
+   "mk": "тој бегаше"
+  },
+  "futuro": {
+   "es": "él huirá",
+   "mk": "тој ќе избега"
+  },
+  "subjuntivo": {
+   "es": "que él huya",
+   "mk": "да избега"
+  },
+  "participio": {
+   "es": "huido",
+   "mk": "избегал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "impedir",
+   "mk": "спречува • спречи • попречува"
+  },
+  "presente": {
+   "es": "yo impido · él impide",
+   "mk": "јас спречувам · тој спречува"
+  },
+  "indefinido": {
+   "es": "él impidió",
+   "mk": "тој спречи"
+  },
+  "imperfecto": {
+   "es": "él impedía",
+   "mk": "тој спречуваше"
+  },
+  "futuro": {
+   "es": "él impedirá",
+   "mk": "тој ќе спречи"
+  },
+  "subjuntivo": {
+   "es": "que él impida",
+   "mk": "да спречи"
+  },
+  "participio": {
+   "es": "impedido",
+   "mk": "спречен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imprimir",
+   "mk": "печати • испечати"
+  },
+  "presente": {
+   "es": "yo imprimo · él imprime",
+   "mk": "јас печатам · тој печати"
+  },
+  "indefinido": {
+   "es": "él imprimió",
+   "mk": "тој испечати"
+  },
+  "imperfecto": {
+   "es": "él imprimía",
+   "mk": "тој печатеше"
+  },
+  "futuro": {
+   "es": "él imprimirá",
+   "mk": "тој ќе испечати"
+  },
+  "subjuntivo": {
+   "es": "que él imprima",
+   "mk": "да испечати"
+  },
+  "participio": {
+   "es": "impreso / imprimido",
+   "mk": "испечатен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "incluir",
+   "mk": "вклучува • вклучи"
+  },
+  "presente": {
+   "es": "yo incluyo · él incluye",
+   "mk": "јас вклучувам · тој вклучува"
+  },
+  "indefinido": {
+   "es": "él incluyó",
+   "mk": "тој вклучи"
+  },
+  "imperfecto": {
+   "es": "él incluía",
+   "mk": "тој вклучуваше"
+  },
+  "futuro": {
+   "es": "él incluirá",
+   "mk": "тој ќе вклучи"
+  },
+  "subjuntivo": {
+   "es": "que él incluya",
+   "mk": "да вклучи"
+  },
+  "participio": {
+   "es": "incluido",
+   "mk": "вклучен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instituir",
+   "mk": "основува • основа • воведува"
+  },
+  "presente": {
+   "es": "yo instituyo · él instituye",
+   "mk": "јас основувам · тој основува"
+  },
+  "indefinido": {
+   "es": "él instituyó",
+   "mk": "тој основа"
+  },
+  "imperfecto": {
+   "es": "él instituía",
+   "mk": "тој основуваше"
+  },
+  "futuro": {
+   "es": "él instituirá",
+   "mk": "тој ќе основа"
+  },
+  "subjuntivo": {
+   "es": "que él instituya",
+   "mk": "да основа"
+  },
+  "participio": {
+   "es": "instituido",
+   "mk": "основан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instruir",
+   "mk": "обучува • обучи • инструира"
+  },
+  "presente": {
+   "es": "yo instruyo · él instruye",
+   "mk": "јас обучувам · тој обучува"
+  },
+  "indefinido": {
+   "es": "él instruyó",
+   "mk": "тој обучи"
+  },
+  "imperfecto": {
+   "es": "él instruía",
+   "mk": "тој обучуваше"
+  },
+  "futuro": {
+   "es": "él instruirá",
+   "mk": "тој ќе обучи"
+  },
+  "subjuntivo": {
+   "es": "que él instruya",
+   "mk": "да обучи"
+  },
+  "participio": {
+   "es": "instruido",
+   "mk": "обучен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "invertir",
+   "mk": "вложува • вложи • инвестира"
+  },
+  "presente": {
+   "es": "yo invierto · él invierte",
+   "mk": "јас вложувам · тој вложува"
+  },
+  "indefinido": {
+   "es": "él invirtió",
+   "mk": "тој вложи"
+  },
+  "imperfecto": {
+   "es": "él invertía",
+   "mk": "тој вложуваше"
+  },
+  "futuro": {
+   "es": "él invertirá",
+   "mk": "тој ќе вложи"
+  },
+  "subjuntivo": {
+   "es": "que él invierta",
+   "mk": "да вложи"
+  },
+  "participio": {
+   "es": "invertido",
+   "mk": "вложен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "moler",
+   "mk": "мели • измели"
+  },
+  "presente": {
+   "es": "yo muelo · él muele",
+   "mk": "јас мелам · тој мели"
+  },
+  "indefinido": {
+   "es": "él molió",
+   "mk": "тој измели"
+  },
+  "imperfecto": {
+   "es": "él molía",
+   "mk": "тој мелеше"
+  },
+  "futuro": {
+   "es": "él molerá",
+   "mk": "тој ќе измели"
+  },
+  "subjuntivo": {
+   "es": "que él muela",
+   "mk": "да измели"
+  },
+  "participio": {
+   "es": "molido",
+   "mk": "измелен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mover",
+   "mk": "движи • мрдне • преместува"
+  },
+  "presente": {
+   "es": "yo muevo · él mueve",
+   "mk": "јас движам · тој движи"
+  },
+  "indefinido": {
+   "es": "él movió",
+   "mk": "тој мрдна"
+  },
+  "imperfecto": {
+   "es": "él movía",
+   "mk": "тој движеше"
+  },
+  "futuro": {
+   "es": "él moverá",
+   "mk": "тој ќе мрдне"
+  },
+  "subjuntivo": {
+   "es": "que él mueva",
+   "mk": "да мрдне"
+  },
+  "participio": {
+   "es": "movido",
+   "mk": "преместен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "negarse",
+   "mk": "одбива • одбие"
+  },
+  "presente": {
+   "es": "yo me niego · él se niega",
+   "mk": "јас одбивам · тој одбива"
+  },
+  "indefinido": {
+   "es": "él se negó",
+   "mk": "тој одби"
+  },
+  "imperfecto": {
+   "es": "él se negaba",
+   "mk": "тој одбиваше"
+  },
+  "futuro": {
+   "es": "él se negará",
+   "mk": "тој ќе одбие"
+  },
+  "subjuntivo": {
+   "es": "que él se niegue",
+   "mk": "да одбие"
+  },
+  "participio": {
+   "es": "negado",
+   "mk": "одбил"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obedecer",
+   "mk": "слуша • послуша • се покорува"
+  },
+  "presente": {
+   "es": "yo obedezco · él obedece",
+   "mk": "јас слушам · тој слуша"
+  },
+  "indefinido": {
+   "es": "él obedeció",
+   "mk": "тој послуша"
+  },
+  "imperfecto": {
+   "es": "él obedecía",
+   "mk": "тој слушаше"
+  },
+  "futuro": {
+   "es": "él obedecerá",
+   "mk": "тој ќе послуша"
+  },
+  "subjuntivo": {
+   "es": "que él obedezca",
+   "mk": "да послуша"
+  },
+  "participio": {
+   "es": "obedecido",
+   "mk": "послушал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obstruir",
+   "mk": "запушува • запуши • блокира"
+  },
+  "presente": {
+   "es": "yo obstruyo · él obstruye",
+   "mk": "јас запушувам · тој запушува"
+  },
+  "indefinido": {
+   "es": "él obstruyó",
+   "mk": "тој запуши"
+  },
+  "imperfecto": {
+   "es": "él obstruía",
+   "mk": "тој запушуваше"
+  },
+  "futuro": {
+   "es": "él obstruirá",
+   "mk": "тој ќе запуши"
+  },
+  "subjuntivo": {
+   "es": "que él obstruya",
+   "mk": "да запуши"
+  },
+  "participio": {
+   "es": "obstruido",
+   "mk": "запушен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ofrecer",
+   "mk": "нуди • понуди"
+  },
+  "presente": {
+   "es": "yo ofrezco · él ofrece",
+   "mk": "јас нудам · тој нуди"
+  },
+  "indefinido": {
+   "es": "él ofreció",
+   "mk": "тој понуди"
+  },
+  "imperfecto": {
+   "es": "él ofrecía",
+   "mk": "тој нудеше"
+  },
+  "futuro": {
+   "es": "él ofrecerá",
+   "mk": "тој ќе понуди"
+  },
+  "subjuntivo": {
+   "es": "que él ofrezca",
+   "mk": "да понуди"
+  },
+  "participio": {
+   "es": "ofrecido",
+   "mk": "понуден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perecer",
+   "mk": "загинува • загине"
+  },
+  "presente": {
+   "es": "yo perezco · él perece",
+   "mk": "јас загинувам · тој загинува"
+  },
+  "indefinido": {
+   "es": "él pereció",
+   "mk": "тој загина"
+  },
+  "imperfecto": {
+   "es": "él perecía",
+   "mk": "тој загинуваше"
+  },
+  "futuro": {
+   "es": "él perecerá",
+   "mk": "тој ќе загине"
+  },
+  "subjuntivo": {
+   "es": "que él perezca",
+   "mk": "да загине"
+  },
+  "participio": {
+   "es": "perecido",
+   "mk": "загинат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "permanecer",
+   "mk": "останува • остане • престојува"
+  },
+  "presente": {
+   "es": "yo permanezco · él permanece",
+   "mk": "јас останувам · тој останува"
+  },
+  "indefinido": {
+   "es": "él permaneció",
+   "mk": "тој остана"
+  },
+  "imperfecto": {
+   "es": "él permanecía",
+   "mk": "тој остануваше"
+  },
+  "futuro": {
+   "es": "él permanecerá",
+   "mk": "тој ќе остане"
+  },
+  "subjuntivo": {
+   "es": "que él permanezca",
+   "mk": "да остане"
+  },
+  "participio": {
+   "es": "permanecido",
+   "mk": "останат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perseguir",
+   "mk": "гони • прогонува • се стреми кон"
+  },
+  "presente": {
+   "es": "yo persigo · él persigue",
+   "mk": "јас гонам · тој гони"
+  },
+  "indefinido": {
+   "es": "él persiguió",
+   "mk": "тој погна"
+  },
+  "imperfecto": {
+   "es": "él perseguía",
+   "mk": "тој гонеше"
+  },
+  "futuro": {
+   "es": "él perseguirá",
+   "mk": "тој ќе гони"
+  },
+  "subjuntivo": {
+   "es": "que él persiga",
+   "mk": "да гони"
+  },
+  "participio": {
+   "es": "perseguido",
+   "mk": "прогонуван"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "preferir",
+   "mk": "претпочита"
+  },
+  "presente": {
+   "es": "yo prefiero · él prefiere",
+   "mk": "јас претпочитам · тој претпочита"
+  },
+  "indefinido": {
+   "es": "él prefirió",
+   "mk": "тој претпочиташе"
+  },
+  "imperfecto": {
+   "es": "él prefería",
+   "mk": "тој претпочиташе"
+  },
+  "futuro": {
+   "es": "él preferirá",
+   "mk": "тој ќе претпочита"
+  },
+  "subjuntivo": {
+   "es": "que él prefiera",
+   "mk": "да претпочита"
+  },
+  "participio": {
+   "es": "preferido",
+   "mk": "претпочитан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prever",
+   "mk": "предвидува • предвиди"
+  },
+  "presente": {
+   "es": "yo preveo · él prevé",
+   "mk": "јас предвидувам · тој предвидува"
+  },
+  "indefinido": {
+   "es": "él previó",
+   "mk": "тој предвиде"
+  },
+  "imperfecto": {
+   "es": "él preveía",
+   "mk": "тој предвидуваше"
+  },
+  "futuro": {
+   "es": "él preverá",
+   "mk": "тој ќе предвиди"
+  },
+  "subjuntivo": {
+   "es": "que él prevea",
+   "mk": "да предвиди"
+  },
+  "participio": {
+   "es": "previsto",
+   "mk": "предвиден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "producir",
+   "mk": "произведува • произведе"
+  },
+  "presente": {
+   "es": "yo produzco · él produce",
+   "mk": "јас произведувам · тој произведува"
+  },
+  "indefinido": {
+   "es": "él produjo",
+   "mk": "тој произведе"
+  },
+  "imperfecto": {
+   "es": "él producía",
+   "mk": "тој произведуваше"
+  },
+  "futuro": {
+   "es": "él producirá",
+   "mk": "тој ќе произведе"
+  },
+  "subjuntivo": {
+   "es": "que él produzca",
+   "mk": "да произведе"
+  },
+  "participio": {
+   "es": "producido",
+   "mk": "произведен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "promover",
+   "mk": "поттикнува • поттикне • унапредува (на работа)"
+  },
+  "presente": {
+   "es": "yo promuevo · él promueve",
+   "mk": "јас поттикнувам · тој поттикнува"
+  },
+  "indefinido": {
+   "es": "él promovió",
+   "mk": "тој поттикна"
+  },
+  "imperfecto": {
+   "es": "él promovía",
+   "mk": "тој поттикнуваше"
+  },
+  "futuro": {
+   "es": "él promoverá",
+   "mk": "тој ќе поттикне"
+  },
+  "subjuntivo": {
+   "es": "que él promueva",
+   "mk": "да поттикне"
+  },
+  "participio": {
+   "es": "promovido",
+   "mk": "унапреден"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "proponer",
+   "mk": "предлага • предложи"
+  },
+  "presente": {
+   "es": "yo propongo · él propone",
+   "mk": "јас предлагам · тој предлага"
+  },
+  "indefinido": {
+   "es": "él propuso",
+   "mk": "тој предложи"
+  },
+  "imperfecto": {
+   "es": "él proponía",
+   "mk": "тој предлагаше"
+  },
+  "futuro": {
+   "es": "él propondrá",
+   "mk": "тој ќе предложи"
+  },
+  "subjuntivo": {
+   "es": "que él proponga",
+   "mk": "да предложи"
+  },
+  "participio": {
+   "es": "propuesto",
+   "mk": "предложен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "quebrar",
+   "mk": "крши • скрши • банкротира"
+  },
+  "presente": {
+   "es": "yo quiebro · él quiebra",
+   "mk": "јас кршам · тој крши"
+  },
+  "indefinido": {
+   "es": "él quebró",
+   "mk": "тој скрши"
+  },
+  "imperfecto": {
+   "es": "él quebraba",
+   "mk": "тој кршеше"
+  },
+  "futuro": {
+   "es": "él quebrará",
+   "mk": "тој ќе скрши"
+  },
+  "subjuntivo": {
+   "es": "que él quiebre",
+   "mk": "да скрши"
+  },
+  "participio": {
+   "es": "quebrado",
+   "mk": "скршен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reducir",
+   "mk": "намалува • намали • скратува"
+  },
+  "presente": {
+   "es": "yo reduzco · él reduce",
+   "mk": "јас намалувам · тој намалува"
+  },
+  "indefinido": {
+   "es": "él redujo",
+   "mk": "тој намали"
+  },
+  "imperfecto": {
+   "es": "él reducía",
+   "mk": "тој намалуваше"
+  },
+  "futuro": {
+   "es": "él reducirá",
+   "mk": "тој ќе намали"
+  },
+  "subjuntivo": {
+   "es": "que él reduzca",
+   "mk": "да намали"
+  },
+  "participio": {
+   "es": "reducido",
+   "mk": "намален"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reforzar",
+   "mk": "засилува • засили • зајакнува"
+  },
+  "presente": {
+   "es": "yo refuerzo · él refuerza",
+   "mk": "јас засилувам · тој засилува"
+  },
+  "indefinido": {
+   "es": "él reforzó",
+   "mk": "тој засили"
+  },
+  "imperfecto": {
+   "es": "él reforzaba",
+   "mk": "тој засилуваше"
+  },
+  "futuro": {
+   "es": "él reforzará",
+   "mk": "тој ќе засили"
+  },
+  "subjuntivo": {
+   "es": "que él refuerce",
+   "mk": "да засили"
+  },
+  "participio": {
+   "es": "reforzado",
+   "mk": "засилен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "relucir",
+   "mk": "блеска • светнува"
+  },
+  "presente": {
+   "es": "yo reluzco · él reluce",
+   "mk": "јас блескам · тој блеска"
+  },
+  "indefinido": {
+   "es": "él relució",
+   "mk": "тој блесна"
+  },
+  "imperfecto": {
+   "es": "él relucía",
+   "mk": "тој блескаше"
+  },
+  "futuro": {
+   "es": "él relucirá",
+   "mk": "тој ќе блесне"
+  },
+  "subjuntivo": {
+   "es": "que él reluzca",
+   "mk": "да блесне"
+  },
+  "participio": {
+   "es": "relucido",
+   "mk": "блескал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remendar",
+   "mk": "крпи • закрпи"
+  },
+  "presente": {
+   "es": "yo remiendo · él remienda",
+   "mk": "јас крпам · тој крпи"
+  },
+  "indefinido": {
+   "es": "él remendó",
+   "mk": "тој закрпи"
+  },
+  "imperfecto": {
+   "es": "él remendaba",
+   "mk": "тој крпеше"
+  },
+  "futuro": {
+   "es": "él remendará",
+   "mk": "тој ќе закрпи"
+  },
+  "subjuntivo": {
+   "es": "que él remiende",
+   "mk": "да закрпи"
+  },
+  "participio": {
+   "es": "remendado",
+   "mk": "закрпен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "renovar",
+   "mk": "обновува • обнови • продолжува (договор)"
+  },
+  "presente": {
+   "es": "yo renuevo · él renueva",
+   "mk": "јас обновувам · тој обновува"
+  },
+  "indefinido": {
+   "es": "él renovó",
+   "mk": "тој обнови"
+  },
+  "imperfecto": {
+   "es": "él renovaba",
+   "mk": "тој обновуваше"
+  },
+  "futuro": {
+   "es": "él renovará",
+   "mk": "тој ќе обнови"
+  },
+  "subjuntivo": {
+   "es": "que él renueve",
+   "mk": "да обнови"
+  },
+  "participio": {
+   "es": "renovado",
+   "mk": "обновен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reproducir",
+   "mk": "репродуцира • повторно создава"
+  },
+  "presente": {
+   "es": "yo reproduzco · él reproduce",
+   "mk": "јас репродуцирам · тој репродуцира"
+  },
+  "indefinido": {
+   "es": "él reprodujo",
+   "mk": "тој репродуцира"
+  },
+  "imperfecto": {
+   "es": "él reproducía",
+   "mk": "тој репродуцираше"
+  },
+  "futuro": {
+   "es": "él reproducirá",
+   "mk": "тој ќе репродуцира"
+  },
+  "subjuntivo": {
+   "es": "que él reproduzca",
+   "mk": "да репродуцира"
+  },
+  "participio": {
+   "es": "reproducido",
+   "mk": "репродуциран"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "requerir",
+   "mk": "бара • побара • има потреба од"
+  },
+  "presente": {
+   "es": "yo requiero · él requiere",
+   "mk": "јас барам · тој бара"
+  },
+  "indefinido": {
+   "es": "él requirió",
+   "mk": "тој побара"
+  },
+  "imperfecto": {
+   "es": "él requería",
+   "mk": "тој бараше"
+  },
+  "futuro": {
+   "es": "él requerirá",
+   "mk": "тој ќе побара"
+  },
+  "subjuntivo": {
+   "es": "que él requiera",
+   "mk": "да побара"
+  },
+  "participio": {
+   "es": "requerido",
+   "mk": "баран"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resolver",
+   "mk": "решава • реши"
+  },
+  "presente": {
+   "es": "yo resuelvo · él resuelve",
+   "mk": "јас решавам · тој решава"
+  },
+  "indefinido": {
+   "es": "él resolvió",
+   "mk": "тој реши"
+  },
+  "imperfecto": {
+   "es": "él resolvía",
+   "mk": "тој решаваше"
+  },
+  "futuro": {
+   "es": "él resolverá",
+   "mk": "тој ќе реши"
+  },
+  "subjuntivo": {
+   "es": "que él resuelva",
+   "mk": "да реши"
+  },
+  "participio": {
+   "es": "resuelto",
+   "mk": "решен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resonar",
+   "mk": "одекнува • одекне • ечи"
+  },
+  "presente": {
+   "es": "yo resueno · él resuena",
+   "mk": "јас одекнувам · тој одекнува"
+  },
+  "indefinido": {
+   "es": "él resonó",
+   "mk": "тој одекна"
+  },
+  "imperfecto": {
+   "es": "él resonaba",
+   "mk": "тој одекнуваше"
+  },
+  "futuro": {
+   "es": "él resonará",
+   "mk": "тој ќе одекне"
+  },
+  "subjuntivo": {
+   "es": "que él resuene",
+   "mk": "да одекне"
+  },
+  "participio": {
+   "es": "resonado",
+   "mk": "одекнал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reunir",
+   "mk": "собира • собере • обединува"
+  },
+  "presente": {
+   "es": "yo reúno · él reúne",
+   "mk": "јас собирам · тој собира"
+  },
+  "indefinido": {
+   "es": "él reunió",
+   "mk": "тој собра"
+  },
+  "imperfecto": {
+   "es": "él reunía",
+   "mk": "тој собираше"
+  },
+  "futuro": {
+   "es": "él reunirá",
+   "mk": "тој ќе собере"
+  },
+  "subjuntivo": {
+   "es": "que él reúna",
+   "mk": "да собере"
+  },
+  "participio": {
+   "es": "reunido",
+   "mk": "собран"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reñir",
+   "mk": "се кара • се скара • кара (некого)"
+  },
+  "presente": {
+   "es": "yo riño · él riñe",
+   "mk": "јас се карам · тој се кара"
+  },
+  "indefinido": {
+   "es": "él riñó",
+   "mk": "тој се скара"
+  },
+  "imperfecto": {
+   "es": "él reñía",
+   "mk": "тој се караше"
+  },
+  "futuro": {
+   "es": "él reñirá",
+   "mk": "тој ќе се скара"
+  },
+  "subjuntivo": {
+   "es": "que él riña",
+   "mk": "да се скара"
+  },
+  "participio": {
+   "es": "reñido",
+   "mk": "се скарал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rodar",
+   "mk": "се тркала • снима (филм)"
+  },
+  "presente": {
+   "es": "yo ruedo · él rueda",
+   "mk": "јас се тркалам · тој се тркала"
+  },
+  "indefinido": {
+   "es": "él rodó",
+   "mk": "тој се затркала"
+  },
+  "imperfecto": {
+   "es": "él rodaba",
+   "mk": "тој се тркалаше"
+  },
+  "futuro": {
+   "es": "él rodará",
+   "mk": "тој ќе се тркала"
+  },
+  "subjuntivo": {
+   "es": "que él ruede",
+   "mk": "да се тркала"
+  },
+  "participio": {
+   "es": "rodado",
+   "mk": "снимен (за филм)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "roer",
+   "mk": "гризе • изгризе"
+  },
+  "presente": {
+   "es": "yo roo · él roe",
+   "mk": "јас гризам · тој гризе"
+  },
+  "indefinido": {
+   "es": "él royó",
+   "mk": "тој изгриза"
+  },
+  "imperfecto": {
+   "es": "él roía",
+   "mk": "тој гризеше"
+  },
+  "futuro": {
+   "es": "él roerá",
+   "mk": "тој ќе изгризе"
+  },
+  "subjuntivo": {
+   "es": "que él roa",
+   "mk": "да изгризе"
+  },
+  "participio": {
+   "es": "roído",
+   "mk": "изгризан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "romper",
+   "mk": "крши • скрши • кине • скине"
+  },
+  "presente": {
+   "es": "yo rompo · él rompe",
+   "mk": "јас кршам · тој крши"
+  },
+  "indefinido": {
+   "es": "él rompió",
+   "mk": "тој скрши"
+  },
+  "imperfecto": {
+   "es": "él rompía",
+   "mk": "тој кршеше"
+  },
+  "futuro": {
+   "es": "él romperá",
+   "mk": "тој ќе скрши"
+  },
+  "subjuntivo": {
+   "es": "que él rompa",
+   "mk": "да скрши"
+  },
+  "participio": {
+   "es": "roto",
+   "mk": "скршен • скинат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "satisfacer",
+   "mk": "задоволува • задоволи"
+  },
+  "presente": {
+   "es": "yo satisfago · él satisface",
+   "mk": "јас задоволувам · тој задоволува"
+  },
+  "indefinido": {
+   "es": "él satisfizo",
+   "mk": "тој задоволи"
+  },
+  "imperfecto": {
+   "es": "él satisfacía",
+   "mk": "тој задоволуваше"
+  },
+  "futuro": {
+   "es": "él satisfará",
+   "mk": "тој ќе задоволи"
+  },
+  "subjuntivo": {
+   "es": "que él satisfaga",
+   "mk": "да задоволи"
+  },
+  "participio": {
+   "es": "satisfecho",
+   "mk": "задоволен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "segar",
+   "mk": "коси • искоси • жнее"
+  },
+  "presente": {
+   "es": "yo siego · él siega",
+   "mk": "јас косам · тој коси"
+  },
+  "indefinido": {
+   "es": "él segó",
+   "mk": "тој искоси"
+  },
+  "imperfecto": {
+   "es": "él segaba",
+   "mk": "тој косеше"
+  },
+  "futuro": {
+   "es": "él segará",
+   "mk": "тој ќе искоси"
+  },
+  "subjuntivo": {
+   "es": "que él siegue",
+   "mk": "да искоси"
+  },
+  "participio": {
+   "es": "segado",
+   "mk": "искосен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sembrar",
+   "mk": "сее • посее"
+  },
+  "presente": {
+   "es": "yo siembro · él siembra",
+   "mk": "јас сеам · тој сее"
+  },
+  "indefinido": {
+   "es": "él sembró",
+   "mk": "тој посеа"
+  },
+  "imperfecto": {
+   "es": "él sembraba",
+   "mk": "тој сееше"
+  },
+  "futuro": {
+   "es": "él sembrará",
+   "mk": "тој ќе посее"
+  },
+  "subjuntivo": {
+   "es": "que él siembre",
+   "mk": "да посее"
+  },
+  "participio": {
+   "es": "sembrado",
+   "mk": "посеан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sobresalir",
+   "mk": "се истакнува • се издвојува • штрчи"
+  },
+  "presente": {
+   "es": "yo sobresalgo · él sobresale",
+   "mk": "јас се истакнувам · тој се истакнува"
+  },
+  "indefinido": {
+   "es": "él sobresalió",
+   "mk": "тој се истакна"
+  },
+  "imperfecto": {
+   "es": "él sobresalía",
+   "mk": "тој се истакнуваше"
+  },
+  "futuro": {
+   "es": "él sobresaldrá",
+   "mk": "тој ќе се истакне"
+  },
+  "subjuntivo": {
+   "es": "que él sobresalga",
+   "mk": "да се истакне"
+  },
+  "participio": {
+   "es": "sobresalido",
+   "mk": "истакнат"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soltar",
+   "mk": "пушта • пушти • ослободува"
+  },
+  "presente": {
+   "es": "yo suelto · él suelta",
+   "mk": "јас пуштам · тој пушта"
+  },
+  "indefinido": {
+   "es": "él soltó",
+   "mk": "тој пушти"
+  },
+  "imperfecto": {
+   "es": "él soltaba",
+   "mk": "тој пушташе"
+  },
+  "futuro": {
+   "es": "él soltará",
+   "mk": "тој ќе пушти"
+  },
+  "subjuntivo": {
+   "es": "que él suelte",
+   "mk": "да пушти"
+  },
+  "participio": {
+   "es": "soltado",
+   "mk": "пуштен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sugerir",
+   "mk": "предлага • предложи • дошепнува"
+  },
+  "presente": {
+   "es": "yo sugiero · él sugiere",
+   "mk": "јас предлагам · тој предлага"
+  },
+  "indefinido": {
+   "es": "él sugirió",
+   "mk": "тој предложи"
+  },
+  "imperfecto": {
+   "es": "él sugería",
+   "mk": "тој предлагаше"
+  },
+  "futuro": {
+   "es": "él sugerirá",
+   "mk": "тој ќе предложи"
+  },
+  "subjuntivo": {
+   "es": "que él sugiera",
+   "mk": "да предложи"
+  },
+  "participio": {
+   "es": "sugerido",
+   "mk": "предложен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "suscribirse",
+   "mk": "се претплатува • се претплати • се запишува"
+  },
+  "presente": {
+   "es": "yo me suscribo · él se suscribe",
+   "mk": "јас се претплатувам · тој се претплатува"
+  },
+  "indefinido": {
+   "es": "él se suscribió",
+   "mk": "тој се претплати"
+  },
+  "imperfecto": {
+   "es": "él se suscribía",
+   "mk": "тој се претплатуваше"
+  },
+  "futuro": {
+   "es": "él se suscribirá",
+   "mk": "тој ќе се претплати"
+  },
+  "subjuntivo": {
+   "es": "que él se suscriba",
+   "mk": "да се претплати"
+  },
+  "participio": {
+   "es": "suscrito",
+   "mk": "претплатен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sustituir",
+   "mk": "заменува • замени"
+  },
+  "presente": {
+   "es": "yo sustituyo · él sustituye",
+   "mk": "јас заменувам · тој заменува"
+  },
+  "indefinido": {
+   "es": "él sustituyó",
+   "mk": "тој замени"
+  },
+  "imperfecto": {
+   "es": "él sustituía",
+   "mk": "тој заменуваше"
+  },
+  "futuro": {
+   "es": "él sustituirá",
+   "mk": "тој ќе замени"
+  },
+  "subjuntivo": {
+   "es": "que él sustituya",
+   "mk": "да замени"
+  },
+  "participio": {
+   "es": "sustituido",
+   "mk": "заменет"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "temblar",
+   "mk": "трепери • затрепери"
+  },
+  "presente": {
+   "es": "yo tiemblo · él tiembla",
+   "mk": "јас треперам · тој трепери"
+  },
+  "indefinido": {
+   "es": "él tembló",
+   "mk": "тој затрепери"
+  },
+  "imperfecto": {
+   "es": "él temblaba",
+   "mk": "тој трепереше"
+  },
+  "futuro": {
+   "es": "él temblará",
+   "mk": "тој ќе затрепери"
+  },
+  "subjuntivo": {
+   "es": "que él tiemble",
+   "mk": "да затрепери"
+  },
+  "participio": {
+   "es": "temblado",
+   "mk": "треперел"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tentar",
+   "mk": "искушува • искуша • заведува"
+  },
+  "presente": {
+   "es": "yo tiento · él tienta",
+   "mk": "јас искушувам · тој искушува"
+  },
+  "indefinido": {
+   "es": "él tentó",
+   "mk": "тој искуша"
+  },
+  "imperfecto": {
+   "es": "él tentaba",
+   "mk": "тој искушуваше"
+  },
+  "futuro": {
+   "es": "él tentará",
+   "mk": "тој ќе искуша"
+  },
+  "subjuntivo": {
+   "es": "que él tiente",
+   "mk": "да искуша"
+  },
+  "participio": {
+   "es": "tentado",
+   "mk": "искушен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "torcer",
+   "mk": "свиткува • свитка • извиткува • свртува"
+  },
+  "presente": {
+   "es": "yo tuerzo · él tuerce",
+   "mk": "јас свиткувам · тој свиткува"
+  },
+  "indefinido": {
+   "es": "él torció",
+   "mk": "тој свитка"
+  },
+  "imperfecto": {
+   "es": "él torcía",
+   "mk": "тој свиткуваше"
+  },
+  "futuro": {
+   "es": "él torcerá",
+   "mk": "тој ќе свитка"
+  },
+  "subjuntivo": {
+   "es": "que él tuerza",
+   "mk": "да свитка"
+  },
+  "participio": {
+   "es": "torcido",
+   "mk": "свиткан"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tostar",
+   "mk": "пече • испече • препечува"
+  },
+  "presente": {
+   "es": "yo tuesto · él tuesta",
+   "mk": "јас печам · тој пече"
+  },
+  "indefinido": {
+   "es": "él tostó",
+   "mk": "тој испече"
+  },
+  "imperfecto": {
+   "es": "él tostaba",
+   "mk": "тој печеше"
+  },
+  "futuro": {
+   "es": "él tostará",
+   "mk": "тој ќе испече"
+  },
+  "subjuntivo": {
+   "es": "que él tueste",
+   "mk": "да испече"
+  },
+  "participio": {
+   "es": "tostado",
+   "mk": "испечен • препечен"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tropezar",
+   "mk": "се сопнува • се сопне"
+  },
+  "presente": {
+   "es": "yo tropiezo · él tropieza",
+   "mk": "јас се сопнувам · тој се сопнува"
+  },
+  "indefinido": {
+   "es": "él tropezó",
+   "mk": "тој се сопна"
+  },
+  "imperfecto": {
+   "es": "él tropezaba",
+   "mk": "тој се сопнуваше"
+  },
+  "futuro": {
+   "es": "él tropezará",
+   "mk": "тој ќе се сопне"
+  },
+  "subjuntivo": {
+   "es": "que él tropiece",
+   "mk": "да се сопне"
+  },
+  "participio": {
+   "es": "tropezado",
+   "mk": "се сопнал"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volcar",
+   "mk": "превртува • преврти"
+  },
+  "presente": {
+   "es": "yo vuelco · él vuelca",
+   "mk": "јас превртувам · тој превртува"
+  },
+  "indefinido": {
+   "es": "él volcó",
+   "mk": "тој преврти"
+  },
+  "imperfecto": {
+   "es": "él volcaba",
+   "mk": "тој превртуваше"
+  },
+  "futuro": {
+   "es": "él volcará",
+   "mk": "тој ќе преврти"
+  },
+  "subjuntivo": {
+   "es": "que él vuelque",
+   "mk": "да преврти"
+  },
+  "participio": {
+   "es": "volcado",
+   "mk": "превртен"
+  }
+ }
+]
