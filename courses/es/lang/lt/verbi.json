@@ -1,0 +1,6302 @@
+[
+ {
+  "infinitivo": {
+   "es": "haber",
+   "lt": "būti (pagalbinis veiksmažodis) • būti (yra)"
+  },
+  "presente": {
+   "es": "yo he · él hay",
+   "lt": "aš esu (+ dalyvis) · yra"
+  },
+  "indefinido": {
+   "es": "él hubo",
+   "lt": "buvo"
+  },
+  "imperfecto": {
+   "es": "él había",
+   "lt": "buvo"
+  },
+  "futuro": {
+   "es": "él habrá",
+   "lt": "bus"
+  },
+  "subjuntivo": {
+   "es": "que él haya",
+   "lt": "kad būtų"
+  },
+  "participio": {
+   "es": "habido",
+   "lt": "buvęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abrir",
+   "lt": "atidaryti"
+  },
+  "presente": {
+   "es": "yo abro · él abre",
+   "lt": "aš atidarau · jis atidaro"
+  },
+  "indefinido": {
+   "es": "él abrió",
+   "lt": "jis atidarė"
+  },
+  "imperfecto": {
+   "es": "él abría",
+   "lt": "jis atidarinėjo"
+  },
+  "futuro": {
+   "es": "él abrirá",
+   "lt": "jis atidarys"
+  },
+  "subjuntivo": {
+   "es": "que él abra",
+   "lt": "kad jis atidarytų"
+  },
+  "participio": {
+   "es": "abierto",
+   "lt": "atidarytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "agradecer",
+   "lt": "dėkoti • padėkoti"
+  },
+  "presente": {
+   "es": "yo agradezco · él agradece",
+   "lt": "aš dėkoju · jis dėkoja"
+  },
+  "indefinido": {
+   "es": "él agradeció",
+   "lt": "jis padėkojo"
+  },
+  "imperfecto": {
+   "es": "él agradecía",
+   "lt": "jis dėkojo"
+  },
+  "futuro": {
+   "es": "él agradecerá",
+   "lt": "jis dėkos"
+  },
+  "subjuntivo": {
+   "es": "que él agradezca",
+   "lt": "kad jis dėkotų"
+  },
+  "participio": {
+   "es": "agradecido",
+   "lt": "padėkojęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cerrar",
+   "lt": "uždaryti"
+  },
+  "presente": {
+   "es": "yo cierro · él cierra",
+   "lt": "aš uždarau · jis uždaro"
+  },
+  "indefinido": {
+   "es": "él cerró",
+   "lt": "jis uždarė"
+  },
+  "imperfecto": {
+   "es": "él cerraba",
+   "lt": "jis uždarinėjo"
+  },
+  "futuro": {
+   "es": "él cerrará",
+   "lt": "jis uždarys"
+  },
+  "subjuntivo": {
+   "es": "que él cierre",
+   "lt": "kad jis uždarytų"
+  },
+  "participio": {
+   "es": "cerrado",
+   "lt": "uždarytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comenzar",
+   "lt": "pradėti"
+  },
+  "presente": {
+   "es": "yo comienzo · él comienza",
+   "lt": "aš pradedu · jis pradeda"
+  },
+  "indefinido": {
+   "es": "él comenzó",
+   "lt": "jis pradėjo"
+  },
+  "imperfecto": {
+   "es": "él comenzaba",
+   "lt": "jis pradėjo"
+  },
+  "futuro": {
+   "es": "él comenzará",
+   "lt": "jis pradės"
+  },
+  "subjuntivo": {
+   "es": "que él comience",
+   "lt": "kad jis pradėtų"
+  },
+  "participio": {
+   "es": "comenzado",
+   "lt": "pradėtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comer",
+   "lt": "valgyti"
+  },
+  "presente": {
+   "es": "yo como · él come",
+   "lt": "aš valgau · jis valgo"
+  },
+  "indefinido": {
+   "es": "él comió",
+   "lt": "jis suvalgė"
+  },
+  "imperfecto": {
+   "es": "él comía",
+   "lt": "jis valgė"
+  },
+  "futuro": {
+   "es": "él comerá",
+   "lt": "jis valgys"
+  },
+  "subjuntivo": {
+   "es": "que él coma",
+   "lt": "kad jis valgytų"
+  },
+  "participio": {
+   "es": "comido",
+   "lt": "suvalgytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conocer",
+   "lt": "pažinoti • susipažinti"
+  },
+  "presente": {
+   "es": "yo conozco · él conoce",
+   "lt": "aš pažįstu · jis pažįsta"
+  },
+  "indefinido": {
+   "es": "él conoció",
+   "lt": "jis susipažino"
+  },
+  "imperfecto": {
+   "es": "él conocía",
+   "lt": "jis pažinojo"
+  },
+  "futuro": {
+   "es": "él conocerá",
+   "lt": "jis pažinos"
+  },
+  "subjuntivo": {
+   "es": "que él conozca",
+   "lt": "kad jis pažinotų"
+  },
+  "participio": {
+   "es": "conocido",
+   "lt": "pažintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conseguir",
+   "lt": "gauti • pasiekti"
+  },
+  "presente": {
+   "es": "yo consigo · él consigue",
+   "lt": "aš gaunu · jis gauna"
+  },
+  "indefinido": {
+   "es": "él consiguió",
+   "lt": "jis gavo"
+  },
+  "imperfecto": {
+   "es": "él conseguía",
+   "lt": "jis gavo"
+  },
+  "futuro": {
+   "es": "él conseguirá",
+   "lt": "jis gaus"
+  },
+  "subjuntivo": {
+   "es": "que él consiga",
+   "lt": "kad jis gautų"
+  },
+  "participio": {
+   "es": "conseguido",
+   "lt": "gautas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "costar",
+   "lt": "kainuoti"
+  },
+  "presente": {
+   "es": "yo cuesto · él cuesta",
+   "lt": "aš kainuoju · tai kainuoja"
+  },
+  "indefinido": {
+   "es": "él costó",
+   "lt": "tai kainavo"
+  },
+  "imperfecto": {
+   "es": "él costaba",
+   "lt": "tai kainavo"
+  },
+  "futuro": {
+   "es": "él costará",
+   "lt": "tai kainuos"
+  },
+  "subjuntivo": {
+   "es": "que él cueste",
+   "lt": "kad tai kainuotų"
+  },
+  "participio": {
+   "es": "costado",
+   "lt": "kainavęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "creer",
+   "lt": "tikėti • manyti"
+  },
+  "presente": {
+   "es": "yo creo · él cree",
+   "lt": "aš tikiu · jis tiki"
+  },
+  "indefinido": {
+   "es": "él creyó",
+   "lt": "jis patikėjo"
+  },
+  "imperfecto": {
+   "es": "él creía",
+   "lt": "jis tikėjo"
+  },
+  "futuro": {
+   "es": "él creerá",
+   "lt": "jis tikės"
+  },
+  "subjuntivo": {
+   "es": "que él crea",
+   "lt": "kad jis tikėtų"
+  },
+  "participio": {
+   "es": "creído",
+   "lt": "patikėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dar",
+   "lt": "duoti"
+  },
+  "presente": {
+   "es": "yo doy · él da",
+   "lt": "aš duodu · jis duoda"
+  },
+  "indefinido": {
+   "es": "él dio",
+   "lt": "jis davė"
+  },
+  "imperfecto": {
+   "es": "él daba",
+   "lt": "jis davė"
+  },
+  "futuro": {
+   "es": "él dará",
+   "lt": "jis duos"
+  },
+  "subjuntivo": {
+   "es": "que él dé",
+   "lt": "kad jis duotų"
+  },
+  "participio": {
+   "es": "dado",
+   "lt": "duotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "decir",
+   "lt": "sakyti • pasakyti"
+  },
+  "presente": {
+   "es": "yo digo · él dice",
+   "lt": "aš sakau · jis sako"
+  },
+  "indefinido": {
+   "es": "él dijo",
+   "lt": "jis pasakė"
+  },
+  "imperfecto": {
+   "es": "él decía",
+   "lt": "jis sakė"
+  },
+  "futuro": {
+   "es": "él dirá",
+   "lt": "jis sakys"
+  },
+  "subjuntivo": {
+   "es": "que él diga",
+   "lt": "kad jis sakytų"
+  },
+  "participio": {
+   "es": "dicho",
+   "lt": "pasakytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dormir",
+   "lt": "miegoti"
+  },
+  "presente": {
+   "es": "yo duermo · él duerme",
+   "lt": "aš miegu · jis miega"
+  },
+  "indefinido": {
+   "es": "él durmió",
+   "lt": "jis pamiegojo"
+  },
+  "imperfecto": {
+   "es": "él dormía",
+   "lt": "jis miegojo"
+  },
+  "futuro": {
+   "es": "él dormirá",
+   "lt": "jis miegos"
+  },
+  "subjuntivo": {
+   "es": "que él duerma",
+   "lt": "kad jis miegotų"
+  },
+  "participio": {
+   "es": "dormido",
+   "lt": "miegojęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "empezar",
+   "lt": "pradėti"
+  },
+  "presente": {
+   "es": "yo empiezo · él empieza",
+   "lt": "aš pradedu · jis pradeda"
+  },
+  "indefinido": {
+   "es": "él empezó",
+   "lt": "jis pradėjo"
+  },
+  "imperfecto": {
+   "es": "él empezaba",
+   "lt": "jis pradėjo"
+  },
+  "futuro": {
+   "es": "él empezará",
+   "lt": "jis pradės"
+  },
+  "subjuntivo": {
+   "es": "que él empiece",
+   "lt": "kad jis pradėtų"
+  },
+  "participio": {
+   "es": "empezado",
+   "lt": "pradėtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encontrar",
+   "lt": "rasti • sutikti"
+  },
+  "presente": {
+   "es": "yo encuentro · él encuentra",
+   "lt": "aš randu · jis randa"
+  },
+  "indefinido": {
+   "es": "él encontró",
+   "lt": "jis rado"
+  },
+  "imperfecto": {
+   "es": "él encontraba",
+   "lt": "jis rado"
+  },
+  "futuro": {
+   "es": "él encontrará",
+   "lt": "jis ras"
+  },
+  "subjuntivo": {
+   "es": "que él encuentre",
+   "lt": "kad jis rastų"
+  },
+  "participio": {
+   "es": "encontrado",
+   "lt": "rastas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entender",
+   "lt": "suprasti"
+  },
+  "presente": {
+   "es": "yo entiendo · él entiende",
+   "lt": "aš suprantu · jis supranta"
+  },
+  "indefinido": {
+   "es": "él entendió",
+   "lt": "jis suprato"
+  },
+  "imperfecto": {
+   "es": "él entendía",
+   "lt": "jis suprato"
+  },
+  "futuro": {
+   "es": "él entenderá",
+   "lt": "jis supras"
+  },
+  "subjuntivo": {
+   "es": "que él entienda",
+   "lt": "kad jis suprastų"
+  },
+  "participio": {
+   "es": "entendido",
+   "lt": "suprastas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "escribir",
+   "lt": "rašyti"
+  },
+  "presente": {
+   "es": "yo escribo · él escribe",
+   "lt": "aš rašau · jis rašo"
+  },
+  "indefinido": {
+   "es": "él escribió",
+   "lt": "jis parašė"
+  },
+  "imperfecto": {
+   "es": "él escribía",
+   "lt": "jis rašė"
+  },
+  "futuro": {
+   "es": "él escribirá",
+   "lt": "jis rašys"
+  },
+  "subjuntivo": {
+   "es": "que él escriba",
+   "lt": "kad jis rašytų"
+  },
+  "participio": {
+   "es": "escrito",
+   "lt": "parašytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estar",
+   "lt": "būti (vieta, būsena)"
+  },
+  "presente": {
+   "es": "yo estoy · él está",
+   "lt": "aš esu · jis yra"
+  },
+  "indefinido": {
+   "es": "él estuvo",
+   "lt": "jis buvo"
+  },
+  "imperfecto": {
+   "es": "él estaba",
+   "lt": "jis buvo"
+  },
+  "futuro": {
+   "es": "él estará",
+   "lt": "jis bus"
+  },
+  "subjuntivo": {
+   "es": "que él esté",
+   "lt": "kad jis būtų"
+  },
+  "participio": {
+   "es": "estado",
+   "lt": "buvęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hablar",
+   "lt": "kalbėti"
+  },
+  "presente": {
+   "es": "yo hablo · él habla",
+   "lt": "aš kalbu · jis kalba"
+  },
+  "indefinido": {
+   "es": "él habló",
+   "lt": "jis pakalbėjo"
+  },
+  "imperfecto": {
+   "es": "él hablaba",
+   "lt": "jis kalbėjo"
+  },
+  "futuro": {
+   "es": "él hablará",
+   "lt": "jis kalbės"
+  },
+  "subjuntivo": {
+   "es": "que él hable",
+   "lt": "kad jis kalbėtų"
+  },
+  "participio": {
+   "es": "hablado",
+   "lt": "kalbėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hacer",
+   "lt": "daryti"
+  },
+  "presente": {
+   "es": "yo hago · él hace",
+   "lt": "aš darau · jis daro"
+  },
+  "indefinido": {
+   "es": "él hizo",
+   "lt": "jis padarė"
+  },
+  "imperfecto": {
+   "es": "él hacía",
+   "lt": "jis darė"
+  },
+  "futuro": {
+   "es": "él hará",
+   "lt": "jis darys"
+  },
+  "subjuntivo": {
+   "es": "que él haga",
+   "lt": "kad jis darytų"
+  },
+  "participio": {
+   "es": "hecho",
+   "lt": "padarytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ir",
+   "lt": "eiti • važiuoti"
+  },
+  "presente": {
+   "es": "yo voy · él va",
+   "lt": "aš einu · jis eina"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "lt": "jis nuėjo"
+  },
+  "imperfecto": {
+   "es": "él iba",
+   "lt": "jis ėjo"
+  },
+  "futuro": {
+   "es": "él irá",
+   "lt": "jis eis"
+  },
+  "subjuntivo": {
+   "es": "que él vaya",
+   "lt": "kad jis eitų"
+  },
+  "participio": {
+   "es": "ido",
+   "lt": "ėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "jugar",
+   "lt": "žaisti"
+  },
+  "presente": {
+   "es": "yo juego · él juega",
+   "lt": "aš žaidžiu · jis žaidžia"
+  },
+  "indefinido": {
+   "es": "él jugó",
+   "lt": "jis sužaidė"
+  },
+  "imperfecto": {
+   "es": "él jugaba",
+   "lt": "jis žaidė"
+  },
+  "futuro": {
+   "es": "él jugará",
+   "lt": "jis žais"
+  },
+  "subjuntivo": {
+   "es": "que él juegue",
+   "lt": "kad jis žaistų"
+  },
+  "participio": {
+   "es": "jugado",
+   "lt": "sužaistas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "leer",
+   "lt": "skaityti"
+  },
+  "presente": {
+   "es": "yo leo · él lee",
+   "lt": "aš skaitau · jis skaito"
+  },
+  "indefinido": {
+   "es": "él leyó",
+   "lt": "jis perskaitė"
+  },
+  "imperfecto": {
+   "es": "él leía",
+   "lt": "jis skaitė"
+  },
+  "futuro": {
+   "es": "él leerá",
+   "lt": "jis skaitys"
+  },
+  "subjuntivo": {
+   "es": "que él lea",
+   "lt": "kad jis skaitytų"
+  },
+  "participio": {
+   "es": "leído",
+   "lt": "perskaitytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "llover",
+   "lt": "lyti"
+  },
+  "presente": {
+   "es": "llueve",
+   "lt": "lyja"
+  },
+  "indefinido": {
+   "es": "llovió",
+   "lt": "lijo"
+  },
+  "imperfecto": {
+   "es": "llovía",
+   "lt": "lijo"
+  },
+  "futuro": {
+   "es": "lloverá",
+   "lt": "lis"
+  },
+  "subjuntivo": {
+   "es": "que llueva",
+   "lt": "kad lytų"
+  },
+  "participio": {
+   "es": "llovido",
+   "lt": "lijęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "nevar",
+   "lt": "snigti"
+  },
+  "presente": {
+   "es": "nieva",
+   "lt": "sninga"
+  },
+  "indefinido": {
+   "es": "nevó",
+   "lt": "snigo"
+  },
+  "imperfecto": {
+   "es": "nevaba",
+   "lt": "snigo"
+  },
+  "futuro": {
+   "es": "nevará",
+   "lt": "snigs"
+  },
+  "subjuntivo": {
+   "es": "que nieve",
+   "lt": "kad snigtų"
+  },
+  "participio": {
+   "es": "nevado",
+   "lt": "snigęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oír",
+   "lt": "girdėti"
+  },
+  "presente": {
+   "es": "yo oigo · él oye",
+   "lt": "aš girdžiu · jis girdi"
+  },
+  "indefinido": {
+   "es": "él oyó",
+   "lt": "jis išgirdo"
+  },
+  "imperfecto": {
+   "es": "él oía",
+   "lt": "jis girdėjo"
+  },
+  "futuro": {
+   "es": "él oirá",
+   "lt": "jis girdės"
+  },
+  "subjuntivo": {
+   "es": "que él oiga",
+   "lt": "kad jis girdėtų"
+  },
+  "participio": {
+   "es": "oído",
+   "lt": "išgirstas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pedir",
+   "lt": "prašyti • užsisakyti"
+  },
+  "presente": {
+   "es": "yo pido · él pide",
+   "lt": "aš prašau · jis prašo"
+  },
+  "indefinido": {
+   "es": "él pidió",
+   "lt": "jis paprašė"
+  },
+  "imperfecto": {
+   "es": "él pedía",
+   "lt": "jis prašė"
+  },
+  "futuro": {
+   "es": "él pedirá",
+   "lt": "jis prašys"
+  },
+  "subjuntivo": {
+   "es": "que él pida",
+   "lt": "kad jis prašytų"
+  },
+  "participio": {
+   "es": "pedido",
+   "lt": "paprašytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pensar",
+   "lt": "galvoti • manyti"
+  },
+  "presente": {
+   "es": "yo pienso · él piensa",
+   "lt": "aš galvoju · jis galvoja"
+  },
+  "indefinido": {
+   "es": "él pensó",
+   "lt": "jis pagalvojo"
+  },
+  "imperfecto": {
+   "es": "él pensaba",
+   "lt": "jis galvojo"
+  },
+  "futuro": {
+   "es": "él pensará",
+   "lt": "jis galvos"
+  },
+  "subjuntivo": {
+   "es": "que él piense",
+   "lt": "kad jis galvotų"
+  },
+  "participio": {
+   "es": "pensado",
+   "lt": "pagalvojęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perder",
+   "lt": "prarasti • pamesti"
+  },
+  "presente": {
+   "es": "yo pierdo · él pierde",
+   "lt": "aš prarandu · jis praranda"
+  },
+  "indefinido": {
+   "es": "él perdió",
+   "lt": "jis prarado"
+  },
+  "imperfecto": {
+   "es": "él perdía",
+   "lt": "jis prarado"
+  },
+  "futuro": {
+   "es": "él perderá",
+   "lt": "jis praras"
+  },
+  "subjuntivo": {
+   "es": "que él pierda",
+   "lt": "kad jis prarastų"
+  },
+  "participio": {
+   "es": "perdido",
+   "lt": "prarastas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poder",
+   "lt": "galėti"
+  },
+  "presente": {
+   "es": "yo puedo · él puede",
+   "lt": "aš galiu · jis gali"
+  },
+  "indefinido": {
+   "es": "él pudo",
+   "lt": "jis sugebėjo"
+  },
+  "imperfecto": {
+   "es": "él podía",
+   "lt": "jis galėjo"
+  },
+  "futuro": {
+   "es": "él podrá",
+   "lt": "jis galės"
+  },
+  "subjuntivo": {
+   "es": "que él pueda",
+   "lt": "kad jis galėtų"
+  },
+  "participio": {
+   "es": "podido",
+   "lt": "galėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poner",
+   "lt": "dėti • padėti"
+  },
+  "presente": {
+   "es": "yo pongo · él pone",
+   "lt": "aš dedu · jis deda"
+  },
+  "indefinido": {
+   "es": "él puso",
+   "lt": "jis padėjo"
+  },
+  "imperfecto": {
+   "es": "él ponía",
+   "lt": "jis dėjo"
+  },
+  "futuro": {
+   "es": "él pondrá",
+   "lt": "jis dės"
+  },
+  "subjuntivo": {
+   "es": "que él ponga",
+   "lt": "kad jis dėtų"
+  },
+  "participio": {
+   "es": "puesto",
+   "lt": "padėtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "probar",
+   "lt": "bandyti • išbandyti • paragauti"
+  },
+  "presente": {
+   "es": "yo pruebo · él prueba",
+   "lt": "aš bandau · jis bando"
+  },
+  "indefinido": {
+   "es": "él probó",
+   "lt": "jis išbandė"
+  },
+  "imperfecto": {
+   "es": "él probaba",
+   "lt": "jis bandė"
+  },
+  "futuro": {
+   "es": "él probará",
+   "lt": "jis bandys"
+  },
+  "subjuntivo": {
+   "es": "que él pruebe",
+   "lt": "kad jis bandytų"
+  },
+  "participio": {
+   "es": "probado",
+   "lt": "išbandytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "querer",
+   "lt": "norėti • mylėti"
+  },
+  "presente": {
+   "es": "yo quiero · él quiere",
+   "lt": "aš noriu · jis nori"
+  },
+  "indefinido": {
+   "es": "él quiso",
+   "lt": "jis norėjo"
+  },
+  "imperfecto": {
+   "es": "él quería",
+   "lt": "jis norėjo"
+  },
+  "futuro": {
+   "es": "él querrá",
+   "lt": "jis norės"
+  },
+  "subjuntivo": {
+   "es": "que él quiera",
+   "lt": "kad jis norėtų"
+  },
+  "participio": {
+   "es": "querido",
+   "lt": "mylėtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reír",
+   "lt": "juoktis"
+  },
+  "presente": {
+   "es": "yo río · él ríe",
+   "lt": "aš juokiuosi · jis juokiasi"
+  },
+  "indefinido": {
+   "es": "él rio",
+   "lt": "jis nusijuokė"
+  },
+  "imperfecto": {
+   "es": "él reía",
+   "lt": "jis juokėsi"
+  },
+  "futuro": {
+   "es": "él reirá",
+   "lt": "jis juoksis"
+  },
+  "subjuntivo": {
+   "es": "que él ría",
+   "lt": "kad jis juoktųsi"
+  },
+  "participio": {
+   "es": "reído",
+   "lt": "juokęsis"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "saber",
+   "lt": "žinoti • mokėti"
+  },
+  "presente": {
+   "es": "yo sé · él sabe",
+   "lt": "aš žinau · jis žino"
+  },
+  "indefinido": {
+   "es": "él supo",
+   "lt": "jis sužinojo"
+  },
+  "imperfecto": {
+   "es": "él sabía",
+   "lt": "jis žinojo"
+  },
+  "futuro": {
+   "es": "él sabrá",
+   "lt": "jis žinos"
+  },
+  "subjuntivo": {
+   "es": "que él sepa",
+   "lt": "kad jis žinotų"
+  },
+  "participio": {
+   "es": "sabido",
+   "lt": "žinotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ser",
+   "lt": "būti"
+  },
+  "presente": {
+   "es": "yo soy · él es",
+   "lt": "aš esu · jis yra"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "lt": "jis buvo"
+  },
+  "imperfecto": {
+   "es": "él era",
+   "lt": "jis buvo"
+  },
+  "futuro": {
+   "es": "él será",
+   "lt": "jis bus"
+  },
+  "subjuntivo": {
+   "es": "que él sea",
+   "lt": "kad jis būtų"
+  },
+  "participio": {
+   "es": "sido",
+   "lt": "buvęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "servir",
+   "lt": "tarnauti • praversti • patiekti"
+  },
+  "presente": {
+   "es": "yo sirvo · él sirve",
+   "lt": "aš tarnauju · jis tarnauja"
+  },
+  "indefinido": {
+   "es": "él sirvió",
+   "lt": "jis patarnavo"
+  },
+  "imperfecto": {
+   "es": "él servía",
+   "lt": "jis tarnavo"
+  },
+  "futuro": {
+   "es": "él servirá",
+   "lt": "jis tarnaus"
+  },
+  "subjuntivo": {
+   "es": "que él sirva",
+   "lt": "kad jis tarnautų"
+  },
+  "participio": {
+   "es": "servido",
+   "lt": "patiektas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonreír",
+   "lt": "šypsotis"
+  },
+  "presente": {
+   "es": "yo sonrío · él sonríe",
+   "lt": "aš šypsausi · jis šypsosi"
+  },
+  "indefinido": {
+   "es": "él sonrió",
+   "lt": "jis nusišypsojo"
+  },
+  "imperfecto": {
+   "es": "él sonreía",
+   "lt": "jis šypsojosi"
+  },
+  "futuro": {
+   "es": "él sonreirá",
+   "lt": "jis šypsosis"
+  },
+  "subjuntivo": {
+   "es": "que él sonría",
+   "lt": "kad jis šypsotųsi"
+  },
+  "participio": {
+   "es": "sonreído",
+   "lt": "šypsojęsis"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sostener",
+   "lt": "laikyti • palaikyti"
+  },
+  "presente": {
+   "es": "yo sostengo · él sostiene",
+   "lt": "aš laikau · jis laiko"
+  },
+  "indefinido": {
+   "es": "él sostuvo",
+   "lt": "jis išlaikė"
+  },
+  "imperfecto": {
+   "es": "él sostenía",
+   "lt": "jis laikė"
+  },
+  "futuro": {
+   "es": "él sostendrá",
+   "lt": "jis laikys"
+  },
+  "subjuntivo": {
+   "es": "que él sostenga",
+   "lt": "kad jis laikytų"
+  },
+  "participio": {
+   "es": "sostenido",
+   "lt": "laikytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tener",
+   "lt": "turėti"
+  },
+  "presente": {
+   "es": "yo tengo · él tiene",
+   "lt": "aš turiu · jis turi"
+  },
+  "indefinido": {
+   "es": "él tuvo",
+   "lt": "jis turėjo"
+  },
+  "imperfecto": {
+   "es": "él tenía",
+   "lt": "jis turėjo"
+  },
+  "futuro": {
+   "es": "él tendrá",
+   "lt": "jis turės"
+  },
+  "subjuntivo": {
+   "es": "que él tenga",
+   "lt": "kad jis turėtų"
+  },
+  "participio": {
+   "es": "tenido",
+   "lt": "turėtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traer",
+   "lt": "atnešti"
+  },
+  "presente": {
+   "es": "yo traigo · él trae",
+   "lt": "aš atnešu · jis atneša"
+  },
+  "indefinido": {
+   "es": "él trajo",
+   "lt": "jis atnešė"
+  },
+  "imperfecto": {
+   "es": "él traía",
+   "lt": "jis nešė"
+  },
+  "futuro": {
+   "es": "él traerá",
+   "lt": "jis atneš"
+  },
+  "subjuntivo": {
+   "es": "que él traiga",
+   "lt": "kad jis atneštų"
+  },
+  "participio": {
+   "es": "traído",
+   "lt": "atneštas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "transferir",
+   "lt": "pervesti • perkelti"
+  },
+  "presente": {
+   "es": "yo transfiero · él transfiere",
+   "lt": "aš pervedu · jis perveda"
+  },
+  "indefinido": {
+   "es": "él transfirió",
+   "lt": "jis pervedė"
+  },
+  "imperfecto": {
+   "es": "él transfería",
+   "lt": "jis pervedė"
+  },
+  "futuro": {
+   "es": "él transferirá",
+   "lt": "jis perves"
+  },
+  "subjuntivo": {
+   "es": "que él transfiera",
+   "lt": "kad jis pervestų"
+  },
+  "participio": {
+   "es": "transferido",
+   "lt": "pervestas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "venir",
+   "lt": "ateiti"
+  },
+  "presente": {
+   "es": "yo vengo · él viene",
+   "lt": "aš ateinu · jis ateina"
+  },
+  "indefinido": {
+   "es": "él vino",
+   "lt": "jis atėjo"
+  },
+  "imperfecto": {
+   "es": "él venía",
+   "lt": "jis atėjo"
+  },
+  "futuro": {
+   "es": "él vendrá",
+   "lt": "jis ateis"
+  },
+  "subjuntivo": {
+   "es": "que él venga",
+   "lt": "kad jis ateitų"
+  },
+  "participio": {
+   "es": "venido",
+   "lt": "atėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ver",
+   "lt": "matyti"
+  },
+  "presente": {
+   "es": "yo veo · él ve",
+   "lt": "aš matau · jis mato"
+  },
+  "indefinido": {
+   "es": "él vio",
+   "lt": "jis pamatė"
+  },
+  "imperfecto": {
+   "es": "él veía",
+   "lt": "jis matė"
+  },
+  "futuro": {
+   "es": "él verá",
+   "lt": "jis matys"
+  },
+  "subjuntivo": {
+   "es": "que él vea",
+   "lt": "kad jis matytų"
+  },
+  "participio": {
+   "es": "visto",
+   "lt": "matytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vivir",
+   "lt": "gyventi"
+  },
+  "presente": {
+   "es": "yo vivo · él vive",
+   "lt": "aš gyvenu · jis gyvena"
+  },
+  "indefinido": {
+   "es": "él vivió",
+   "lt": "jis pragyveno"
+  },
+  "imperfecto": {
+   "es": "él vivía",
+   "lt": "jis gyveno"
+  },
+  "futuro": {
+   "es": "él vivirá",
+   "lt": "jis gyvens"
+  },
+  "subjuntivo": {
+   "es": "que él viva",
+   "lt": "kad jis gyventų"
+  },
+  "participio": {
+   "es": "vivido",
+   "lt": "gyvenęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volar",
+   "lt": "skristi"
+  },
+  "presente": {
+   "es": "yo vuelo · él vuela",
+   "lt": "aš skrendu · jis skrenda"
+  },
+  "indefinido": {
+   "es": "él voló",
+   "lt": "jis nuskrido"
+  },
+  "imperfecto": {
+   "es": "él volaba",
+   "lt": "jis skrido"
+  },
+  "futuro": {
+   "es": "él volará",
+   "lt": "jis skris"
+  },
+  "subjuntivo": {
+   "es": "que él vuele",
+   "lt": "kad jis skristų"
+  },
+  "participio": {
+   "es": "volado",
+   "lt": "skridęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "advertir",
+   "lt": "įspėti • pastebėti"
+  },
+  "presente": {
+   "es": "yo advierto · él advierte",
+   "lt": "aš įspėju · jis įspėja"
+  },
+  "indefinido": {
+   "es": "él advirtió",
+   "lt": "jis įspėjo"
+  },
+  "imperfecto": {
+   "es": "él advertía",
+   "lt": "jis įspėjo"
+  },
+  "futuro": {
+   "es": "él advertirá",
+   "lt": "jis įspės"
+  },
+  "subjuntivo": {
+   "es": "que él advierta",
+   "lt": "kad jis įspėtų"
+  },
+  "participio": {
+   "es": "advertido",
+   "lt": "įspėtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aparecer",
+   "lt": "pasirodyti"
+  },
+  "presente": {
+   "es": "yo aparezco · él aparece",
+   "lt": "aš pasirodau · jis pasirodo"
+  },
+  "indefinido": {
+   "es": "él apareció",
+   "lt": "jis pasirodė"
+  },
+  "imperfecto": {
+   "es": "él aparecía",
+   "lt": "jis rodėsi"
+  },
+  "futuro": {
+   "es": "él aparecerá",
+   "lt": "jis pasirodys"
+  },
+  "subjuntivo": {
+   "es": "que él aparezca",
+   "lt": "kad jis pasirodytų"
+  },
+  "participio": {
+   "es": "aparecido",
+   "lt": "pasirodęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atender",
+   "lt": "aptarnauti • atkreipti dėmesį"
+  },
+  "presente": {
+   "es": "yo atiendo · él atiende",
+   "lt": "aš aptarnauju · jis aptarnauja"
+  },
+  "indefinido": {
+   "es": "él atendió",
+   "lt": "jis aptarnavo"
+  },
+  "imperfecto": {
+   "es": "él atendía",
+   "lt": "jis aptarnavo"
+  },
+  "futuro": {
+   "es": "él atenderá",
+   "lt": "jis aptarnaus"
+  },
+  "subjuntivo": {
+   "es": "que él atienda",
+   "lt": "kad jis aptarnautų"
+  },
+  "participio": {
+   "es": "atendido",
+   "lt": "aptarnautas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "avergonzarse",
+   "lt": "gėdytis"
+  },
+  "presente": {
+   "es": "yo me avergüenzo · él se avergüenza",
+   "lt": "aš gėdijuosi · jis gėdijasi"
+  },
+  "indefinido": {
+   "es": "él se avergonzó",
+   "lt": "jis susigėdo"
+  },
+  "imperfecto": {
+   "es": "él se avergonzaba",
+   "lt": "jis gėdijosi"
+  },
+  "futuro": {
+   "es": "él se avergonzará",
+   "lt": "jis gėdysis"
+  },
+  "subjuntivo": {
+   "es": "que él se avergüence",
+   "lt": "kad jis gėdytųsi"
+  },
+  "participio": {
+   "es": "avergonzado",
+   "lt": "susigėdęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "caer",
+   "lt": "kristi • nukristi"
+  },
+  "presente": {
+   "es": "yo caigo · él cae",
+   "lt": "aš krentu · jis krenta"
+  },
+  "indefinido": {
+   "es": "él cayó",
+   "lt": "jis nukrito"
+  },
+  "imperfecto": {
+   "es": "él caía",
+   "lt": "jis krito"
+  },
+  "futuro": {
+   "es": "él caerá",
+   "lt": "jis kris"
+  },
+  "subjuntivo": {
+   "es": "que él caiga",
+   "lt": "kad jis kristų"
+  },
+  "participio": {
+   "es": "caído",
+   "lt": "kritęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "calentar",
+   "lt": "šildyti • pašildyti"
+  },
+  "presente": {
+   "es": "yo caliento · él calienta",
+   "lt": "aš šildau · jis šildo"
+  },
+  "indefinido": {
+   "es": "él calentó",
+   "lt": "jis pašildė"
+  },
+  "imperfecto": {
+   "es": "él calentaba",
+   "lt": "jis šildė"
+  },
+  "futuro": {
+   "es": "él calentará",
+   "lt": "jis šildys"
+  },
+  "subjuntivo": {
+   "es": "que él caliente",
+   "lt": "kad jis šildytų"
+  },
+  "participio": {
+   "es": "calentado",
+   "lt": "pašildytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "colgar",
+   "lt": "kabinti • pakabinti • padėti ragelį"
+  },
+  "presente": {
+   "es": "yo cuelgo · él cuelga",
+   "lt": "aš kabinu · jis kabina"
+  },
+  "indefinido": {
+   "es": "él colgó",
+   "lt": "jis pakabino"
+  },
+  "imperfecto": {
+   "es": "él colgaba",
+   "lt": "jis kabino"
+  },
+  "futuro": {
+   "es": "él colgará",
+   "lt": "jis kabins"
+  },
+  "subjuntivo": {
+   "es": "que él cuelgue",
+   "lt": "kad jis kabintų"
+  },
+  "participio": {
+   "es": "colgado",
+   "lt": "pakabintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comprobar",
+   "lt": "tikrinti • patikrinti"
+  },
+  "presente": {
+   "es": "yo compruebo · él comprueba",
+   "lt": "aš tikrinu · jis tikrina"
+  },
+  "indefinido": {
+   "es": "él comprobó",
+   "lt": "jis patikrino"
+  },
+  "imperfecto": {
+   "es": "él comprobaba",
+   "lt": "jis tikrino"
+  },
+  "futuro": {
+   "es": "él comprobará",
+   "lt": "jis tikrins"
+  },
+  "subjuntivo": {
+   "es": "que él compruebe",
+   "lt": "kad jis tikrintų"
+  },
+  "participio": {
+   "es": "comprobado",
+   "lt": "patikrintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concluir",
+   "lt": "baigti • daryti išvadą"
+  },
+  "presente": {
+   "es": "yo concluyo · él concluye",
+   "lt": "aš baigiu · jis baigia"
+  },
+  "indefinido": {
+   "es": "él concluyó",
+   "lt": "jis baigė"
+  },
+  "imperfecto": {
+   "es": "él concluía",
+   "lt": "jis baigė"
+  },
+  "futuro": {
+   "es": "él concluirá",
+   "lt": "jis baigs"
+  },
+  "subjuntivo": {
+   "es": "que él concluya",
+   "lt": "kad jis baigtų"
+  },
+  "participio": {
+   "es": "concluido",
+   "lt": "baigtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conducir",
+   "lt": "vairuoti • vesti"
+  },
+  "presente": {
+   "es": "yo conduzco · él conduce",
+   "lt": "aš vairuoju · jis vairuoja"
+  },
+  "indefinido": {
+   "es": "él condujo",
+   "lt": "jis vairavo"
+  },
+  "imperfecto": {
+   "es": "él conducía",
+   "lt": "jis vairavo"
+  },
+  "futuro": {
+   "es": "él conducirá",
+   "lt": "jis vairuos"
+  },
+  "subjuntivo": {
+   "es": "que él conduzca",
+   "lt": "kad jis vairuotų"
+  },
+  "participio": {
+   "es": "conducido",
+   "lt": "vairuotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "construir",
+   "lt": "statyti"
+  },
+  "presente": {
+   "es": "yo construyo · él construye",
+   "lt": "aš statau · jis stato"
+  },
+  "indefinido": {
+   "es": "él construyó",
+   "lt": "jis pastatė"
+  },
+  "imperfecto": {
+   "es": "él construía",
+   "lt": "jis statė"
+  },
+  "futuro": {
+   "es": "él construirá",
+   "lt": "jis statys"
+  },
+  "subjuntivo": {
+   "es": "que él construya",
+   "lt": "kad jis statytų"
+  },
+  "participio": {
+   "es": "construido",
+   "lt": "pastatytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contar",
+   "lt": "pasakoti • skaičiuoti"
+  },
+  "presente": {
+   "es": "yo cuento · él cuenta",
+   "lt": "aš pasakoju · jis pasakoja"
+  },
+  "indefinido": {
+   "es": "él contó",
+   "lt": "jis papasakojo"
+  },
+  "imperfecto": {
+   "es": "él contaba",
+   "lt": "jis pasakojo"
+  },
+  "futuro": {
+   "es": "él contará",
+   "lt": "jis pasakos"
+  },
+  "subjuntivo": {
+   "es": "que él cuente",
+   "lt": "kad jis pasakotų"
+  },
+  "participio": {
+   "es": "contado",
+   "lt": "papasakotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "crecer",
+   "lt": "augti"
+  },
+  "presente": {
+   "es": "yo crezco · él crece",
+   "lt": "aš augu · jis auga"
+  },
+  "indefinido": {
+   "es": "él creció",
+   "lt": "jis užaugo"
+  },
+  "imperfecto": {
+   "es": "él crecía",
+   "lt": "jis augo"
+  },
+  "futuro": {
+   "es": "él crecerá",
+   "lt": "jis augs"
+  },
+  "subjuntivo": {
+   "es": "que él crezca",
+   "lt": "kad jis augtų"
+  },
+  "participio": {
+   "es": "crecido",
+   "lt": "užaugęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desaparecer",
+   "lt": "dingti"
+  },
+  "presente": {
+   "es": "yo desaparezco · él desaparece",
+   "lt": "aš dingstu · jis dingsta"
+  },
+  "indefinido": {
+   "es": "él desapareció",
+   "lt": "jis dingo"
+  },
+  "imperfecto": {
+   "es": "él desaparecía",
+   "lt": "jis nyko"
+  },
+  "futuro": {
+   "es": "él desaparecerá",
+   "lt": "jis dings"
+  },
+  "subjuntivo": {
+   "es": "que él desaparezca",
+   "lt": "kad jis dingtų"
+  },
+  "participio": {
+   "es": "desaparecido",
+   "lt": "dingęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "describir",
+   "lt": "aprašyti"
+  },
+  "presente": {
+   "es": "yo describo · él describe",
+   "lt": "aš aprašau · jis aprašo"
+  },
+  "indefinido": {
+   "es": "él describió",
+   "lt": "jis aprašė"
+  },
+  "imperfecto": {
+   "es": "él describía",
+   "lt": "jis aprašė"
+  },
+  "futuro": {
+   "es": "él describirá",
+   "lt": "jis aprašys"
+  },
+  "subjuntivo": {
+   "es": "que él describa",
+   "lt": "kad jis aprašytų"
+  },
+  "participio": {
+   "es": "descrito",
+   "lt": "aprašytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descubrir",
+   "lt": "atrasti • atskleisti"
+  },
+  "presente": {
+   "es": "yo descubro · él descubre",
+   "lt": "aš atrandu · jis atranda"
+  },
+  "indefinido": {
+   "es": "él descubrió",
+   "lt": "jis atrado"
+  },
+  "imperfecto": {
+   "es": "él descubría",
+   "lt": "jis atrado"
+  },
+  "futuro": {
+   "es": "él descubrirá",
+   "lt": "jis atras"
+  },
+  "subjuntivo": {
+   "es": "que él descubra",
+   "lt": "kad jis atrastų"
+  },
+  "participio": {
+   "es": "descubierto",
+   "lt": "atrastas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenterrar",
+   "lt": "atkasti • iškasti"
+  },
+  "presente": {
+   "es": "yo desentierro · él desentierra",
+   "lt": "aš atkasu · jis atkasa"
+  },
+  "indefinido": {
+   "es": "él desenterró",
+   "lt": "jis atkasė"
+  },
+  "imperfecto": {
+   "es": "él desenterraba",
+   "lt": "jis kasė"
+  },
+  "futuro": {
+   "es": "él desenterrará",
+   "lt": "jis atkas"
+  },
+  "subjuntivo": {
+   "es": "que él desentierre",
+   "lt": "kad jis atkastų"
+  },
+  "participio": {
+   "es": "desenterrado",
+   "lt": "atkastas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despedirse",
+   "lt": "atsisveikinti"
+  },
+  "presente": {
+   "es": "yo me despido · él se despide",
+   "lt": "aš atsisveikinu · jis atsisveikina"
+  },
+  "indefinido": {
+   "es": "él se despidió",
+   "lt": "jis atsisveikino"
+  },
+  "imperfecto": {
+   "es": "él se despedía",
+   "lt": "jis atsisveikino"
+  },
+  "futuro": {
+   "es": "él se despedirá",
+   "lt": "jis atsisveikins"
+  },
+  "subjuntivo": {
+   "es": "que él se despida",
+   "lt": "kad jis atsisveikintų"
+  },
+  "participio": {
+   "es": "despedido",
+   "lt": "atsisveikinęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despertar",
+   "lt": "žadinti • pažadinti"
+  },
+  "presente": {
+   "es": "yo despierto · él despierta",
+   "lt": "aš žadinu · jis žadina"
+  },
+  "indefinido": {
+   "es": "él despertó",
+   "lt": "jis pažadino"
+  },
+  "imperfecto": {
+   "es": "él despertaba",
+   "lt": "jis žadino"
+  },
+  "futuro": {
+   "es": "él despertará",
+   "lt": "jis žadins"
+  },
+  "subjuntivo": {
+   "es": "que él despierte",
+   "lt": "kad jis žadintų"
+  },
+  "participio": {
+   "es": "despertado",
+   "lt": "pažadintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desvestirse",
+   "lt": "nusirengti"
+  },
+  "presente": {
+   "es": "yo me desvisto · él se desviste",
+   "lt": "aš nusirengiu · jis nusirengia"
+  },
+  "indefinido": {
+   "es": "él se desvistió",
+   "lt": "jis nusirengė"
+  },
+  "imperfecto": {
+   "es": "él se desvestía",
+   "lt": "jis nusirengė"
+  },
+  "futuro": {
+   "es": "él se desvestirá",
+   "lt": "jis nusirengs"
+  },
+  "subjuntivo": {
+   "es": "que él se desvista",
+   "lt": "kad jis nusirengtų"
+  },
+  "participio": {
+   "es": "desvestido",
+   "lt": "nusirengęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "detener",
+   "lt": "sustabdyti • sulaikyti"
+  },
+  "presente": {
+   "es": "yo detengo · él detiene",
+   "lt": "aš sustabdau · jis sustabdo"
+  },
+  "indefinido": {
+   "es": "él detuvo",
+   "lt": "jis sustabdė"
+  },
+  "imperfecto": {
+   "es": "él detenía",
+   "lt": "jis stabdė"
+  },
+  "futuro": {
+   "es": "él detendrá",
+   "lt": "jis sustabdys"
+  },
+  "subjuntivo": {
+   "es": "que él detenga",
+   "lt": "kad jis sustabdytų"
+  },
+  "participio": {
+   "es": "detenido",
+   "lt": "sustabdytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "devolver",
+   "lt": "grąžinti"
+  },
+  "presente": {
+   "es": "yo devuelvo · él devuelve",
+   "lt": "aš grąžinu · jis grąžina"
+  },
+  "indefinido": {
+   "es": "él devolvió",
+   "lt": "jis grąžino"
+  },
+  "imperfecto": {
+   "es": "él devolvía",
+   "lt": "jis grąžino"
+  },
+  "futuro": {
+   "es": "él devolverá",
+   "lt": "jis grąžins"
+  },
+  "subjuntivo": {
+   "es": "que él devuelva",
+   "lt": "kad jis grąžintų"
+  },
+  "participio": {
+   "es": "devuelto",
+   "lt": "grąžintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "disolver",
+   "lt": "tirpinti • ištirpinti"
+  },
+  "presente": {
+   "es": "yo disuelvo · él disuelve",
+   "lt": "aš tirpinu · jis tirpina"
+  },
+  "indefinido": {
+   "es": "él disolvió",
+   "lt": "jis ištirpino"
+  },
+  "imperfecto": {
+   "es": "él disolvía",
+   "lt": "jis tirpino"
+  },
+  "futuro": {
+   "es": "él disolverá",
+   "lt": "jis tirpins"
+  },
+  "subjuntivo": {
+   "es": "que él disuelva",
+   "lt": "kad jis tirpintų"
+  },
+  "participio": {
+   "es": "disuelto",
+   "lt": "ištirpintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "doler",
+   "lt": "skaudėti"
+  },
+  "presente": {
+   "es": "le duele",
+   "lt": "jam skauda"
+  },
+  "indefinido": {
+   "es": "le dolió",
+   "lt": "jam skaudėjo"
+  },
+  "imperfecto": {
+   "es": "le dolía",
+   "lt": "jam skaudėjo"
+  },
+  "futuro": {
+   "es": "le dolerá",
+   "lt": "jam skaudės"
+  },
+  "subjuntivo": {
+   "es": "que le duela",
+   "lt": "kad jam skaudėtų"
+  },
+  "participio": {
+   "es": "dolido",
+   "lt": "skaudėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "elegir",
+   "lt": "rinktis • išrinkti"
+  },
+  "presente": {
+   "es": "yo elijo · él elige",
+   "lt": "aš renkuosi · jis renkasi"
+  },
+  "indefinido": {
+   "es": "él eligió",
+   "lt": "jis išsirinko"
+  },
+  "imperfecto": {
+   "es": "él elegía",
+   "lt": "jis rinkosi"
+  },
+  "futuro": {
+   "es": "él elegirá",
+   "lt": "jis rinksis"
+  },
+  "subjuntivo": {
+   "es": "que él elija",
+   "lt": "kad jis rinktųsi"
+  },
+  "participio": {
+   "es": "elegido",
+   "lt": "išrinktas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encender",
+   "lt": "įjungti • uždegti"
+  },
+  "presente": {
+   "es": "yo enciendo · él enciende",
+   "lt": "aš įjungiu · jis įjungia"
+  },
+  "indefinido": {
+   "es": "él encendió",
+   "lt": "jis įjungė"
+  },
+  "imperfecto": {
+   "es": "él encendía",
+   "lt": "jis įjungė"
+  },
+  "futuro": {
+   "es": "él encenderá",
+   "lt": "jis įjungs"
+  },
+  "subjuntivo": {
+   "es": "que él encienda",
+   "lt": "kad jis įjungtų"
+  },
+  "participio": {
+   "es": "encendido",
+   "lt": "įjungtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entumecerse",
+   "lt": "nutirpti • sustingti"
+  },
+  "presente": {
+   "es": "yo me entumezco · él se entumece",
+   "lt": "aš tirpstu · jis tirpsta"
+  },
+  "indefinido": {
+   "es": "él se entumeció",
+   "lt": "jis nutirpo"
+  },
+  "imperfecto": {
+   "es": "él se entumecía",
+   "lt": "jis tirpo"
+  },
+  "futuro": {
+   "es": "él se entumecerá",
+   "lt": "jis nutirps"
+  },
+  "subjuntivo": {
+   "es": "que él se entumezca",
+   "lt": "kad jis nutirptų"
+  },
+  "participio": {
+   "es": "entumecido",
+   "lt": "nutirpęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esclarecer",
+   "lt": "išaiškinti"
+  },
+  "presente": {
+   "es": "yo esclarezco · él esclarece",
+   "lt": "aš išaiškinu · jis išaiškina"
+  },
+  "indefinido": {
+   "es": "él esclareció",
+   "lt": "jis išaiškino"
+  },
+  "imperfecto": {
+   "es": "él esclarecía",
+   "lt": "jis aiškino"
+  },
+  "futuro": {
+   "es": "él esclarecerá",
+   "lt": "jis išaiškins"
+  },
+  "subjuntivo": {
+   "es": "que él esclarezca",
+   "lt": "kad jis išaiškintų"
+  },
+  "participio": {
+   "es": "esclarecido",
+   "lt": "išaiškintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "florecer",
+   "lt": "žydėti • klestėti"
+  },
+  "presente": {
+   "es": "yo florezco · él florece",
+   "lt": "aš žydžiu · jis žydi"
+  },
+  "indefinido": {
+   "es": "él floreció",
+   "lt": "jis pražydo"
+  },
+  "imperfecto": {
+   "es": "él florecía",
+   "lt": "jis žydėjo"
+  },
+  "futuro": {
+   "es": "él florecerá",
+   "lt": "jis žydės"
+  },
+  "subjuntivo": {
+   "es": "que él florezca",
+   "lt": "kad jis žydėtų"
+  },
+  "participio": {
+   "es": "florecido",
+   "lt": "pražydęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "forzar",
+   "lt": "priversti • išlaužti"
+  },
+  "presente": {
+   "es": "yo fuerzo · él fuerza",
+   "lt": "aš priverčiu · jis priverčia"
+  },
+  "indefinido": {
+   "es": "él forzó",
+   "lt": "jis privertė"
+  },
+  "imperfecto": {
+   "es": "él forzaba",
+   "lt": "jis vertė"
+  },
+  "futuro": {
+   "es": "él forzará",
+   "lt": "jis privers"
+  },
+  "subjuntivo": {
+   "es": "que él fuerce",
+   "lt": "kad jis priverstų"
+  },
+  "participio": {
+   "es": "forzado",
+   "lt": "priverstas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imponer",
+   "lt": "primesti • nustatyti"
+  },
+  "presente": {
+   "es": "yo impongo · él impone",
+   "lt": "aš primetu · jis primeta"
+  },
+  "indefinido": {
+   "es": "él impuso",
+   "lt": "jis primetė"
+  },
+  "imperfecto": {
+   "es": "él imponía",
+   "lt": "jis primetė"
+  },
+  "futuro": {
+   "es": "él impondrá",
+   "lt": "jis primes"
+  },
+  "subjuntivo": {
+   "es": "que él imponga",
+   "lt": "kad jis primestų"
+  },
+  "participio": {
+   "es": "impuesto",
+   "lt": "primestas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "inscribir",
+   "lt": "įrašyti • užregistruoti"
+  },
+  "presente": {
+   "es": "yo inscribo · él inscribe",
+   "lt": "aš įrašau · jis įrašo"
+  },
+  "indefinido": {
+   "es": "él inscribió",
+   "lt": "jis įrašė"
+  },
+  "imperfecto": {
+   "es": "él inscribía",
+   "lt": "jis įrašė"
+  },
+  "futuro": {
+   "es": "él inscribirá",
+   "lt": "jis įrašys"
+  },
+  "subjuntivo": {
+   "es": "que él inscriba",
+   "lt": "kad jis įrašytų"
+  },
+  "participio": {
+   "es": "inscrito",
+   "lt": "įrašytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "lucir",
+   "lt": "spindėti • puikuotis"
+  },
+  "presente": {
+   "es": "yo luzco · él luce",
+   "lt": "aš spindžiu · jis spindi"
+  },
+  "indefinido": {
+   "es": "él lució",
+   "lt": "jis spindėjo"
+  },
+  "imperfecto": {
+   "es": "él lucía",
+   "lt": "jis spindėjo"
+  },
+  "futuro": {
+   "es": "él lucirá",
+   "lt": "jis spindės"
+  },
+  "subjuntivo": {
+   "es": "que él luzca",
+   "lt": "kad jis spindėtų"
+  },
+  "participio": {
+   "es": "lucido",
+   "lt": "spindėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "medir",
+   "lt": "matuoti"
+  },
+  "presente": {
+   "es": "yo mido · él mide",
+   "lt": "aš matuoju · jis matuoja"
+  },
+  "indefinido": {
+   "es": "él midió",
+   "lt": "jis išmatavo"
+  },
+  "imperfecto": {
+   "es": "él medía",
+   "lt": "jis matavo"
+  },
+  "futuro": {
+   "es": "él medirá",
+   "lt": "jis matuos"
+  },
+  "subjuntivo": {
+   "es": "que él mida",
+   "lt": "kad jis matuotų"
+  },
+  "participio": {
+   "es": "medido",
+   "lt": "išmatuotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mentir",
+   "lt": "meluoti"
+  },
+  "presente": {
+   "es": "yo miento · él miente",
+   "lt": "aš meluoju · jis meluoja"
+  },
+  "indefinido": {
+   "es": "él mintió",
+   "lt": "jis pamelavo"
+  },
+  "imperfecto": {
+   "es": "él mentía",
+   "lt": "jis melavo"
+  },
+  "futuro": {
+   "es": "él mentirá",
+   "lt": "jis meluos"
+  },
+  "subjuntivo": {
+   "es": "que él mienta",
+   "lt": "kad jis meluotų"
+  },
+  "participio": {
+   "es": "mentido",
+   "lt": "melavęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morder",
+   "lt": "kąsti • įkąsti"
+  },
+  "presente": {
+   "es": "yo muerdo · él muerde",
+   "lt": "aš kandu · jis kanda"
+  },
+  "indefinido": {
+   "es": "él mordió",
+   "lt": "jis įkando"
+  },
+  "imperfecto": {
+   "es": "él mordía",
+   "lt": "jis kando"
+  },
+  "futuro": {
+   "es": "él morderá",
+   "lt": "jis kąs"
+  },
+  "subjuntivo": {
+   "es": "que él muerda",
+   "lt": "kad jis kąstų"
+  },
+  "participio": {
+   "es": "mordido",
+   "lt": "įkąstas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morir",
+   "lt": "mirti"
+  },
+  "presente": {
+   "es": "yo muero · él muere",
+   "lt": "aš mirštu · jis miršta"
+  },
+  "indefinido": {
+   "es": "él murió",
+   "lt": "jis mirė"
+  },
+  "imperfecto": {
+   "es": "él moría",
+   "lt": "jis mirė"
+  },
+  "futuro": {
+   "es": "él morirá",
+   "lt": "jis mirs"
+  },
+  "subjuntivo": {
+   "es": "que él muera",
+   "lt": "kad jis mirtų"
+  },
+  "participio": {
+   "es": "muerto",
+   "lt": "miręs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mostrar",
+   "lt": "rodyti • parodyti"
+  },
+  "presente": {
+   "es": "yo muestro · él muestra",
+   "lt": "aš rodau · jis rodo"
+  },
+  "indefinido": {
+   "es": "él mostró",
+   "lt": "jis parodė"
+  },
+  "imperfecto": {
+   "es": "él mostraba",
+   "lt": "jis rodė"
+  },
+  "futuro": {
+   "es": "él mostrará",
+   "lt": "jis rodys"
+  },
+  "subjuntivo": {
+   "es": "que él muestre",
+   "lt": "kad jis rodytų"
+  },
+  "participio": {
+   "es": "mostrado",
+   "lt": "parodytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oler",
+   "lt": "uostyti • kvepėti"
+  },
+  "presente": {
+   "es": "yo huelo · él huele",
+   "lt": "aš uostau · jis uosto"
+  },
+  "indefinido": {
+   "es": "él olió",
+   "lt": "jis pauostė"
+  },
+  "imperfecto": {
+   "es": "él olía",
+   "lt": "jis uostė"
+  },
+  "futuro": {
+   "es": "él olerá",
+   "lt": "jis uostys"
+  },
+  "subjuntivo": {
+   "es": "que él huela",
+   "lt": "kad jis uostytų"
+  },
+  "participio": {
+   "es": "olido",
+   "lt": "pauostytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "parecer",
+   "lt": "atrodyti"
+  },
+  "presente": {
+   "es": "yo parezco · él parece",
+   "lt": "aš atrodau · jis atrodo"
+  },
+  "indefinido": {
+   "es": "él pareció",
+   "lt": "jis atrodė"
+  },
+  "imperfecto": {
+   "es": "él parecía",
+   "lt": "jis atrodė"
+  },
+  "futuro": {
+   "es": "él parecerá",
+   "lt": "jis atrodys"
+  },
+  "subjuntivo": {
+   "es": "que él parezca",
+   "lt": "kad jis atrodytų"
+  },
+  "participio": {
+   "es": "parecido",
+   "lt": "atrodęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pertenecer",
+   "lt": "priklausyti"
+  },
+  "presente": {
+   "es": "yo pertenezco · él pertenece",
+   "lt": "aš priklausau · jis priklauso"
+  },
+  "indefinido": {
+   "es": "él perteneció",
+   "lt": "jis priklausė"
+  },
+  "imperfecto": {
+   "es": "él pertenecía",
+   "lt": "jis priklausė"
+  },
+  "futuro": {
+   "es": "él pertenecerá",
+   "lt": "jis priklausys"
+  },
+  "subjuntivo": {
+   "es": "que él pertenezca",
+   "lt": "kad jis priklausytų"
+  },
+  "participio": {
+   "es": "pertenecido",
+   "lt": "priklausęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "plegar",
+   "lt": "lankstyti • sulankstyti"
+  },
+  "presente": {
+   "es": "yo pliego · él pliega",
+   "lt": "aš lankstau · jis lanksto"
+  },
+  "indefinido": {
+   "es": "él plegó",
+   "lt": "jis sulankstė"
+  },
+  "imperfecto": {
+   "es": "él plegaba",
+   "lt": "jis lankstė"
+  },
+  "futuro": {
+   "es": "él plegará",
+   "lt": "jis lankstys"
+  },
+  "subjuntivo": {
+   "es": "que él pliegue",
+   "lt": "kad jis lankstytų"
+  },
+  "participio": {
+   "es": "plegado",
+   "lt": "sulankstytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poseer",
+   "lt": "turėti • valdyti"
+  },
+  "presente": {
+   "es": "yo poseo · él posee",
+   "lt": "aš turiu · jis turi"
+  },
+  "indefinido": {
+   "es": "él poseyó",
+   "lt": "jis turėjo"
+  },
+  "imperfecto": {
+   "es": "él poseía",
+   "lt": "jis turėjo"
+  },
+  "futuro": {
+   "es": "él poseerá",
+   "lt": "jis turės"
+  },
+  "subjuntivo": {
+   "es": "que él posea",
+   "lt": "kad jis turėtų"
+  },
+  "participio": {
+   "es": "poseído",
+   "lt": "turėtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "posponer",
+   "lt": "atidėti"
+  },
+  "presente": {
+   "es": "yo pospongo · él pospone",
+   "lt": "aš atidedu · jis atideda"
+  },
+  "indefinido": {
+   "es": "él pospuso",
+   "lt": "jis atidėjo"
+  },
+  "imperfecto": {
+   "es": "él posponía",
+   "lt": "jis atidėjo"
+  },
+  "futuro": {
+   "es": "él pospondrá",
+   "lt": "jis atidės"
+  },
+  "subjuntivo": {
+   "es": "que él posponga",
+   "lt": "kad jis atidėtų"
+  },
+  "participio": {
+   "es": "pospuesto",
+   "lt": "atidėtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prohibir",
+   "lt": "drausti • uždrausti"
+  },
+  "presente": {
+   "es": "yo prohíbo · él prohíbe",
+   "lt": "aš draudžiu · jis draudžia"
+  },
+  "indefinido": {
+   "es": "él prohibió",
+   "lt": "jis uždraudė"
+  },
+  "imperfecto": {
+   "es": "él prohibía",
+   "lt": "jis draudė"
+  },
+  "futuro": {
+   "es": "él prohibirá",
+   "lt": "jis draus"
+  },
+  "subjuntivo": {
+   "es": "que él prohíba",
+   "lt": "kad jis draustų"
+  },
+  "participio": {
+   "es": "prohibido",
+   "lt": "uždraustas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recalentar",
+   "lt": "pašildyti"
+  },
+  "presente": {
+   "es": "yo recaliento · él recalienta",
+   "lt": "aš pašildau · jis pašildo"
+  },
+  "indefinido": {
+   "es": "él recalentó",
+   "lt": "jis pašildė"
+  },
+  "imperfecto": {
+   "es": "él recalentaba",
+   "lt": "jis šildė"
+  },
+  "futuro": {
+   "es": "él recalentará",
+   "lt": "jis pašildys"
+  },
+  "subjuntivo": {
+   "es": "que él recaliente",
+   "lt": "kad jis pašildytų"
+  },
+  "participio": {
+   "es": "recalentado",
+   "lt": "pašildytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recomendar",
+   "lt": "rekomenduoti • patarti"
+  },
+  "presente": {
+   "es": "yo recomiendo · él recomienda",
+   "lt": "aš rekomenduoju · jis rekomenduoja"
+  },
+  "indefinido": {
+   "es": "él recomendó",
+   "lt": "jis rekomendavo"
+  },
+  "imperfecto": {
+   "es": "él recomendaba",
+   "lt": "jis rekomendavo"
+  },
+  "futuro": {
+   "es": "él recomendará",
+   "lt": "jis rekomenduos"
+  },
+  "subjuntivo": {
+   "es": "que él recomiende",
+   "lt": "kad jis rekomenduotų"
+  },
+  "participio": {
+   "es": "recomendado",
+   "lt": "rekomenduotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reconocer",
+   "lt": "atpažinti • pripažinti"
+  },
+  "presente": {
+   "es": "yo reconozco · él reconoce",
+   "lt": "aš atpažįstu · jis atpažįsta"
+  },
+  "indefinido": {
+   "es": "él reconoció",
+   "lt": "jis atpažino"
+  },
+  "imperfecto": {
+   "es": "él reconocía",
+   "lt": "jis atpažino"
+  },
+  "futuro": {
+   "es": "él reconocerá",
+   "lt": "jis atpažins"
+  },
+  "subjuntivo": {
+   "es": "que él reconozca",
+   "lt": "kad jis atpažintų"
+  },
+  "participio": {
+   "es": "reconocido",
+   "lt": "atpažintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recordar",
+   "lt": "prisiminti • priminti"
+  },
+  "presente": {
+   "es": "yo recuerdo · él recuerda",
+   "lt": "aš prisimenu · jis prisimena"
+  },
+  "indefinido": {
+   "es": "él recordó",
+   "lt": "jis prisiminė"
+  },
+  "imperfecto": {
+   "es": "él recordaba",
+   "lt": "jis prisiminė"
+  },
+  "futuro": {
+   "es": "él recordará",
+   "lt": "jis prisimins"
+  },
+  "subjuntivo": {
+   "es": "que él recuerde",
+   "lt": "kad jis prisimintų"
+  },
+  "participio": {
+   "es": "recordado",
+   "lt": "prisimintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "regar",
+   "lt": "laistyti"
+  },
+  "presente": {
+   "es": "yo riego · él riega",
+   "lt": "aš laistau · jis laisto"
+  },
+  "indefinido": {
+   "es": "él regó",
+   "lt": "jis palaistė"
+  },
+  "imperfecto": {
+   "es": "él regaba",
+   "lt": "jis laistė"
+  },
+  "futuro": {
+   "es": "él regará",
+   "lt": "jis laistys"
+  },
+  "subjuntivo": {
+   "es": "que él riegue",
+   "lt": "kad jis laistytų"
+  },
+  "participio": {
+   "es": "regado",
+   "lt": "palaistytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remover",
+   "lt": "maišyti • perkelti"
+  },
+  "presente": {
+   "es": "yo remuevo · él remueve",
+   "lt": "aš maišau · jis maišo"
+  },
+  "indefinido": {
+   "es": "él removió",
+   "lt": "jis išmaišė"
+  },
+  "imperfecto": {
+   "es": "él removía",
+   "lt": "jis maišė"
+  },
+  "futuro": {
+   "es": "él removerá",
+   "lt": "jis maišys"
+  },
+  "subjuntivo": {
+   "es": "que él remueva",
+   "lt": "kad jis maišytų"
+  },
+  "participio": {
+   "es": "removido",
+   "lt": "išmaišytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rendirse",
+   "lt": "pasiduoti"
+  },
+  "presente": {
+   "es": "yo me rindo · él se rinde",
+   "lt": "aš pasiduodu · jis pasiduoda"
+  },
+  "indefinido": {
+   "es": "él se rindió",
+   "lt": "jis pasidavė"
+  },
+  "imperfecto": {
+   "es": "él se rendía",
+   "lt": "jis pasidavė"
+  },
+  "futuro": {
+   "es": "él se rendirá",
+   "lt": "jis pasiduos"
+  },
+  "subjuntivo": {
+   "es": "que él se rinda",
+   "lt": "kad jis pasiduotų"
+  },
+  "participio": {
+   "es": "rendido",
+   "lt": "pasidavęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "repetir",
+   "lt": "kartoti • pakartoti"
+  },
+  "presente": {
+   "es": "yo repito · él repite",
+   "lt": "aš kartoju · jis kartoja"
+  },
+  "indefinido": {
+   "es": "él repitió",
+   "lt": "jis pakartojo"
+  },
+  "imperfecto": {
+   "es": "él repetía",
+   "lt": "jis kartojo"
+  },
+  "futuro": {
+   "es": "él repetirá",
+   "lt": "jis kartos"
+  },
+  "subjuntivo": {
+   "es": "que él repita",
+   "lt": "kad jis kartotų"
+  },
+  "participio": {
+   "es": "repetido",
+   "lt": "pakartotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "salir",
+   "lt": "išeiti • išvykti • patekėti (saulei)"
+  },
+  "presente": {
+   "es": "yo salgo · él sale",
+   "lt": "aš išeinu · jis išeina"
+  },
+  "indefinido": {
+   "es": "él salió",
+   "lt": "jis išėjo"
+  },
+  "imperfecto": {
+   "es": "él salía",
+   "lt": "jis išėjo"
+  },
+  "futuro": {
+   "es": "él saldrá",
+   "lt": "jis išeis"
+  },
+  "subjuntivo": {
+   "es": "que él salga",
+   "lt": "kad jis išeitų"
+  },
+  "participio": {
+   "es": "salido",
+   "lt": "išėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "seguir",
+   "lt": "sekti • tęsti"
+  },
+  "presente": {
+   "es": "yo sigo · él sigue",
+   "lt": "aš seku · jis seka"
+  },
+  "indefinido": {
+   "es": "él siguió",
+   "lt": "jis pasekė"
+  },
+  "imperfecto": {
+   "es": "él seguía",
+   "lt": "jis sekė"
+  },
+  "futuro": {
+   "es": "él seguirá",
+   "lt": "jis seks"
+  },
+  "subjuntivo": {
+   "es": "que él siga",
+   "lt": "kad jis sektų"
+  },
+  "participio": {
+   "es": "seguido",
+   "lt": "sekęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentarse",
+   "lt": "sėstis • atsisėsti"
+  },
+  "presente": {
+   "es": "yo me siento · él se sienta",
+   "lt": "aš sėduosi · jis sėdasi"
+  },
+  "indefinido": {
+   "es": "él se sentó",
+   "lt": "jis atsisėdo"
+  },
+  "imperfecto": {
+   "es": "él se sentaba",
+   "lt": "jis sėdosi"
+  },
+  "futuro": {
+   "es": "él se sentará",
+   "lt": "jis sėsis"
+  },
+  "subjuntivo": {
+   "es": "que él se siente",
+   "lt": "kad jis sėstųsi"
+  },
+  "participio": {
+   "es": "sentado",
+   "lt": "atsisėdęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentir",
+   "lt": "jausti • pajusti • gailėtis"
+  },
+  "presente": {
+   "es": "yo siento · él siente",
+   "lt": "aš jaučiu · jis jaučia"
+  },
+  "indefinido": {
+   "es": "él sintió",
+   "lt": "jis pajuto"
+  },
+  "imperfecto": {
+   "es": "él sentía",
+   "lt": "jis jautė"
+  },
+  "futuro": {
+   "es": "él sentirá",
+   "lt": "jis jaus"
+  },
+  "subjuntivo": {
+   "es": "que él sienta",
+   "lt": "kad jis jaustų"
+  },
+  "participio": {
+   "es": "sentido",
+   "lt": "pajustas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonar",
+   "lt": "skambėti • skambinti"
+  },
+  "presente": {
+   "es": "yo sueno · él suena",
+   "lt": "aš skambu · tai skamba"
+  },
+  "indefinido": {
+   "es": "él sonó",
+   "lt": "tai nuskambėjo"
+  },
+  "imperfecto": {
+   "es": "él sonaba",
+   "lt": "tai skambėjo"
+  },
+  "futuro": {
+   "es": "él sonará",
+   "lt": "tai skambės"
+  },
+  "subjuntivo": {
+   "es": "que él suene",
+   "lt": "kad tai skambėtų"
+  },
+  "participio": {
+   "es": "sonado",
+   "lt": "skambėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soñar",
+   "lt": "sapnuoti • svajoti"
+  },
+  "presente": {
+   "es": "yo sueño · él sueña",
+   "lt": "aš sapnuoju · jis sapnuoja"
+  },
+  "indefinido": {
+   "es": "él soñó",
+   "lt": "jis susapnavo"
+  },
+  "imperfecto": {
+   "es": "él soñaba",
+   "lt": "jis sapnavo"
+  },
+  "futuro": {
+   "es": "él soñará",
+   "lt": "jis sapnuos"
+  },
+  "subjuntivo": {
+   "es": "que él sueñe",
+   "lt": "kad jis sapnuotų"
+  },
+  "participio": {
+   "es": "soñado",
+   "lt": "sapnavęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "teñir",
+   "lt": "dažyti • nudažyti"
+  },
+  "presente": {
+   "es": "yo tiño · él tiñe",
+   "lt": "aš dažau · jis dažo"
+  },
+  "indefinido": {
+   "es": "él tiñó",
+   "lt": "jis nudažė"
+  },
+  "imperfecto": {
+   "es": "él teñía",
+   "lt": "jis dažė"
+  },
+  "futuro": {
+   "es": "él teñirá",
+   "lt": "jis dažys"
+  },
+  "subjuntivo": {
+   "es": "que él tiña",
+   "lt": "kad jis dažytų"
+  },
+  "participio": {
+   "es": "teñido",
+   "lt": "nudažytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traducir",
+   "lt": "versti • išversti"
+  },
+  "presente": {
+   "es": "yo traduzco · él traduce",
+   "lt": "aš verčiu · jis verčia"
+  },
+  "indefinido": {
+   "es": "él tradujo",
+   "lt": "jis išvertė"
+  },
+  "imperfecto": {
+   "es": "él traducía",
+   "lt": "jis vertė"
+  },
+  "futuro": {
+   "es": "él traducirá",
+   "lt": "jis vers"
+  },
+  "subjuntivo": {
+   "es": "que él traduzca",
+   "lt": "kad jis verstų"
+  },
+  "participio": {
+   "es": "traducido",
+   "lt": "išverstas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "verter",
+   "lt": "pilti • išpilti"
+  },
+  "presente": {
+   "es": "yo vierto · él vierte",
+   "lt": "aš pilu · jis pila"
+  },
+  "indefinido": {
+   "es": "él vertió",
+   "lt": "jis išpylė"
+  },
+  "imperfecto": {
+   "es": "él vertía",
+   "lt": "jis pylė"
+  },
+  "futuro": {
+   "es": "él verterá",
+   "lt": "jis pils"
+  },
+  "subjuntivo": {
+   "es": "que él vierta",
+   "lt": "kad jis piltų"
+  },
+  "participio": {
+   "es": "vertido",
+   "lt": "išpiltas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vestir",
+   "lt": "rengti • aprengti"
+  },
+  "presente": {
+   "es": "yo visto · él viste",
+   "lt": "aš rengiu · jis rengia"
+  },
+  "indefinido": {
+   "es": "él vistió",
+   "lt": "jis aprengė"
+  },
+  "imperfecto": {
+   "es": "él vestía",
+   "lt": "jis rengė"
+  },
+  "futuro": {
+   "es": "él vestirá",
+   "lt": "jis rengs"
+  },
+  "subjuntivo": {
+   "es": "que él vista",
+   "lt": "kad jis rengtų"
+  },
+  "participio": {
+   "es": "vestido",
+   "lt": "aprengtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volver",
+   "lt": "grįžti"
+  },
+  "presente": {
+   "es": "yo vuelvo · él vuelve",
+   "lt": "aš grįžtu · jis grįžta"
+  },
+  "indefinido": {
+   "es": "él volvió",
+   "lt": "jis grįžo"
+  },
+  "imperfecto": {
+   "es": "él volvía",
+   "lt": "jis grįžo"
+  },
+  "futuro": {
+   "es": "él volverá",
+   "lt": "jis grįš"
+  },
+  "subjuntivo": {
+   "es": "que él vuelva",
+   "lt": "kad jis grįžtų"
+  },
+  "participio": {
+   "es": "vuelto",
+   "lt": "grįžęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abastecer",
+   "lt": "aprūpinti"
+  },
+  "presente": {
+   "es": "yo abastezco · él abastece",
+   "lt": "aš aprūpinu · jis aprūpina"
+  },
+  "indefinido": {
+   "es": "él abasteció",
+   "lt": "jis aprūpino"
+  },
+  "imperfecto": {
+   "es": "él abastecía",
+   "lt": "jis aprūpino"
+  },
+  "futuro": {
+   "es": "él abastecerá",
+   "lt": "jis aprūpins"
+  },
+  "subjuntivo": {
+   "es": "que él abastezca",
+   "lt": "kad jis aprūpintų"
+  },
+  "participio": {
+   "es": "abastecido",
+   "lt": "aprūpintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "acordar",
+   "lt": "susitarti • nuspręsti"
+  },
+  "presente": {
+   "es": "yo acuerdo · él acuerda",
+   "lt": "aš susitariu · jis susitaria"
+  },
+  "indefinido": {
+   "es": "él acordó",
+   "lt": "jis susitarė"
+  },
+  "imperfecto": {
+   "es": "él acordaba",
+   "lt": "jis susitarė"
+  },
+  "futuro": {
+   "es": "él acordará",
+   "lt": "jis susitars"
+  },
+  "subjuntivo": {
+   "es": "que él acuerde",
+   "lt": "kad jis susitartų"
+  },
+  "participio": {
+   "es": "acordado",
+   "lt": "susitaręs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adquirir",
+   "lt": "įsigyti • įgyti"
+  },
+  "presente": {
+   "es": "yo adquiero · él adquiere",
+   "lt": "aš įsigyju · jis įsigyja"
+  },
+  "indefinido": {
+   "es": "él adquirió",
+   "lt": "jis įsigijo"
+  },
+  "imperfecto": {
+   "es": "él adquiría",
+   "lt": "jis įsigijo"
+  },
+  "futuro": {
+   "es": "él adquirirá",
+   "lt": "jis įsigis"
+  },
+  "subjuntivo": {
+   "es": "que él adquiera",
+   "lt": "kad jis įsigytų"
+  },
+  "participio": {
+   "es": "adquirido",
+   "lt": "įsigytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adscribir",
+   "lt": "priskirti"
+  },
+  "presente": {
+   "es": "yo adscribo · él adscribe",
+   "lt": "aš priskiriu · jis priskiria"
+  },
+  "indefinido": {
+   "es": "él adscribió",
+   "lt": "jis priskyrė"
+  },
+  "imperfecto": {
+   "es": "él adscribía",
+   "lt": "jis priskyrė"
+  },
+  "futuro": {
+   "es": "él adscribirá",
+   "lt": "jis priskirs"
+  },
+  "subjuntivo": {
+   "es": "que él adscriba",
+   "lt": "kad jis priskirtų"
+  },
+  "participio": {
+   "es": "adscrito",
+   "lt": "priskirtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ahumar",
+   "lt": "rūkyti • išrūkyti"
+  },
+  "presente": {
+   "es": "yo ahúmo · él ahúma",
+   "lt": "aš rūkau · jis rūko"
+  },
+  "indefinido": {
+   "es": "él ahumó",
+   "lt": "jis išrūkė"
+  },
+  "imperfecto": {
+   "es": "él ahumaba",
+   "lt": "jis rūkė"
+  },
+  "futuro": {
+   "es": "él ahumará",
+   "lt": "jis rūkys"
+  },
+  "subjuntivo": {
+   "es": "que él ahúme",
+   "lt": "kad jis rūkytų"
+  },
+  "participio": {
+   "es": "ahumado",
+   "lt": "išrūkytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aislar",
+   "lt": "izoliuoti"
+  },
+  "presente": {
+   "es": "yo aíslo · él aísla",
+   "lt": "aš izoliuoju · jis izoliuoja"
+  },
+  "indefinido": {
+   "es": "él aisló",
+   "lt": "jis izoliavo"
+  },
+  "imperfecto": {
+   "es": "él aislaba",
+   "lt": "jis izoliavo"
+  },
+  "futuro": {
+   "es": "él aislará",
+   "lt": "jis izoliuos"
+  },
+  "subjuntivo": {
+   "es": "que él aísle",
+   "lt": "kad jis izoliuotų"
+  },
+  "participio": {
+   "es": "aislado",
+   "lt": "izoliuotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "alentar",
+   "lt": "drąsinti • padrąsinti"
+  },
+  "presente": {
+   "es": "yo aliento · él alienta",
+   "lt": "aš drąsinu · jis drąsina"
+  },
+  "indefinido": {
+   "es": "él alentó",
+   "lt": "jis padrąsino"
+  },
+  "imperfecto": {
+   "es": "él alentaba",
+   "lt": "jis drąsino"
+  },
+  "futuro": {
+   "es": "él alentará",
+   "lt": "jis drąsins"
+  },
+  "subjuntivo": {
+   "es": "que él aliente",
+   "lt": "kad jis drąsintų"
+  },
+  "participio": {
+   "es": "alentado",
+   "lt": "padrąsintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "apostar",
+   "lt": "lažintis"
+  },
+  "presente": {
+   "es": "yo apuesto · él apuesta",
+   "lt": "aš lažinuosi · jis lažinasi"
+  },
+  "indefinido": {
+   "es": "él apostó",
+   "lt": "jis susilažino"
+  },
+  "imperfecto": {
+   "es": "él apostaba",
+   "lt": "jis lažinosi"
+  },
+  "futuro": {
+   "es": "él apostará",
+   "lt": "jis lažinsis"
+  },
+  "subjuntivo": {
+   "es": "que él apueste",
+   "lt": "kad jis lažintųsi"
+  },
+  "participio": {
+   "es": "apostado",
+   "lt": "susilažinęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aprobar",
+   "lt": "išlaikyti (egzaminą) • patvirtinti"
+  },
+  "presente": {
+   "es": "yo apruebo · él aprueba",
+   "lt": "aš išlaikau · jis išlaiko"
+  },
+  "indefinido": {
+   "es": "él aprobó",
+   "lt": "jis išlaikė"
+  },
+  "imperfecto": {
+   "es": "él aprobaba",
+   "lt": "jis išlaikė"
+  },
+  "futuro": {
+   "es": "él aprobará",
+   "lt": "jis išlaikys"
+  },
+  "subjuntivo": {
+   "es": "que él apruebe",
+   "lt": "kad jis išlaikytų"
+  },
+  "participio": {
+   "es": "aprobado",
+   "lt": "patvirtintas • išlaikytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "arrepentirse",
+   "lt": "gailėtis"
+  },
+  "presente": {
+   "es": "yo me arrepiento · él se arrepiente",
+   "lt": "aš gailiuosi · jis gailisi"
+  },
+  "indefinido": {
+   "es": "él se arrepintió",
+   "lt": "jis pasigailėjo"
+  },
+  "imperfecto": {
+   "es": "él se arrepentía",
+   "lt": "jis gailėjosi"
+  },
+  "futuro": {
+   "es": "él se arrepentirá",
+   "lt": "jis gailėsis"
+  },
+  "subjuntivo": {
+   "es": "que él se arrepienta",
+   "lt": "kad jis gailėtųsi"
+  },
+  "participio": {
+   "es": "arrepentido",
+   "lt": "gailėjęsis"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "asir",
+   "lt": "sugriebti"
+  },
+  "presente": {
+   "es": "yo asgo · él ase",
+   "lt": "aš griebiu · jis griebia"
+  },
+  "indefinido": {
+   "es": "él asió",
+   "lt": "jis sugriebė"
+  },
+  "imperfecto": {
+   "es": "él asía",
+   "lt": "jis griebė"
+  },
+  "futuro": {
+   "es": "él asirá",
+   "lt": "jis sugriebs"
+  },
+  "subjuntivo": {
+   "es": "que él asga",
+   "lt": "kad jis sugriebtų"
+  },
+  "participio": {
+   "es": "asido",
+   "lt": "sugriebtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atravesar",
+   "lt": "kirsti • pereiti"
+  },
+  "presente": {
+   "es": "yo atravieso · él atraviesa",
+   "lt": "aš kertu · jis kerta"
+  },
+  "indefinido": {
+   "es": "él atravesó",
+   "lt": "jis perkirto"
+  },
+  "imperfecto": {
+   "es": "él atravesaba",
+   "lt": "jis kirto"
+  },
+  "futuro": {
+   "es": "él atravesará",
+   "lt": "jis kirs"
+  },
+  "subjuntivo": {
+   "es": "que él atraviese",
+   "lt": "kad jis kirstų"
+  },
+  "participio": {
+   "es": "atravesado",
+   "lt": "perkirstas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aullar",
+   "lt": "kaukti"
+  },
+  "presente": {
+   "es": "yo aúllo · él aúlla",
+   "lt": "aš kaukiu · jis kaukia"
+  },
+  "indefinido": {
+   "es": "él aulló",
+   "lt": "jis sukaukė"
+  },
+  "imperfecto": {
+   "es": "él aullaba",
+   "lt": "jis kaukė"
+  },
+  "futuro": {
+   "es": "él aullará",
+   "lt": "jis kauks"
+  },
+  "subjuntivo": {
+   "es": "que él aúlle",
+   "lt": "kad jis kauktų"
+  },
+  "participio": {
+   "es": "aullado",
+   "lt": "kaukęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concertar",
+   "lt": "susitarti • suderinti"
+  },
+  "presente": {
+   "es": "yo concierto · él concierta",
+   "lt": "aš susitariu · jis susitaria"
+  },
+  "indefinido": {
+   "es": "él concertó",
+   "lt": "jis susitarė"
+  },
+  "imperfecto": {
+   "es": "él concertaba",
+   "lt": "jis tarėsi"
+  },
+  "futuro": {
+   "es": "él concertará",
+   "lt": "jis susitars"
+  },
+  "subjuntivo": {
+   "es": "que él concierte",
+   "lt": "kad jis susitartų"
+  },
+  "participio": {
+   "es": "concertado",
+   "lt": "suderintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "consolar",
+   "lt": "guosti • paguosti"
+  },
+  "presente": {
+   "es": "yo consuelo · él consuela",
+   "lt": "aš guodžiu · jis guodžia"
+  },
+  "indefinido": {
+   "es": "él consoló",
+   "lt": "jis paguodė"
+  },
+  "imperfecto": {
+   "es": "él consolaba",
+   "lt": "jis guodė"
+  },
+  "futuro": {
+   "es": "él consolará",
+   "lt": "jis guos"
+  },
+  "subjuntivo": {
+   "es": "que él consuele",
+   "lt": "kad jis guostų"
+  },
+  "participio": {
+   "es": "consolado",
+   "lt": "paguostas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contener",
+   "lt": "turėti (savyje) • sulaikyti"
+  },
+  "presente": {
+   "es": "yo contengo · él contiene",
+   "lt": "aš turiu · tai turi"
+  },
+  "indefinido": {
+   "es": "él contuvo",
+   "lt": "tai turėjo"
+  },
+  "imperfecto": {
+   "es": "él contenía",
+   "lt": "tai turėjo"
+  },
+  "futuro": {
+   "es": "él contendrá",
+   "lt": "tai turės"
+  },
+  "subjuntivo": {
+   "es": "que él contenga",
+   "lt": "kad tai turėtų"
+  },
+  "participio": {
+   "es": "contenido",
+   "lt": "sulaikytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contraerse",
+   "lt": "susitraukti"
+  },
+  "presente": {
+   "es": "yo me contraigo · él se contrae",
+   "lt": "aš susitraukiu · jis susitraukia"
+  },
+  "indefinido": {
+   "es": "él se contrajo",
+   "lt": "jis susitraukė"
+  },
+  "imperfecto": {
+   "es": "él se contraía",
+   "lt": "jis traukėsi"
+  },
+  "futuro": {
+   "es": "él se contraerá",
+   "lt": "jis susitrauks"
+  },
+  "subjuntivo": {
+   "es": "que él se contraiga",
+   "lt": "kad jis susitrauktų"
+  },
+  "participio": {
+   "es": "contraído",
+   "lt": "susitraukęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contribuir",
+   "lt": "prisidėti • skatinti"
+  },
+  "presente": {
+   "es": "yo contribuyo · él contribuye",
+   "lt": "aš prisidedu · jis prisideda"
+  },
+  "indefinido": {
+   "es": "él contribuyó",
+   "lt": "jis prisidėjo"
+  },
+  "imperfecto": {
+   "es": "él contribuía",
+   "lt": "jis prisidėjo"
+  },
+  "futuro": {
+   "es": "él contribuirá",
+   "lt": "jis prisidės"
+  },
+  "subjuntivo": {
+   "es": "que él contribuya",
+   "lt": "kad jis prisidėtų"
+  },
+  "participio": {
+   "es": "contribuido",
+   "lt": "prisidėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "corregir",
+   "lt": "taisyti • ištaisyti"
+  },
+  "presente": {
+   "es": "yo corrijo · él corrige",
+   "lt": "aš taisau · jis taiso"
+  },
+  "indefinido": {
+   "es": "él corrigió",
+   "lt": "jis ištaisė"
+  },
+  "imperfecto": {
+   "es": "él corregía",
+   "lt": "jis taisė"
+  },
+  "futuro": {
+   "es": "él corregirá",
+   "lt": "jis taisys"
+  },
+  "subjuntivo": {
+   "es": "que él corrija",
+   "lt": "kad jis taisytų"
+  },
+  "participio": {
+   "es": "corregido",
+   "lt": "ištaisytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cubrir",
+   "lt": "dengti • uždengti"
+  },
+  "presente": {
+   "es": "yo cubro · él cubre",
+   "lt": "aš dengiu · jis dengia"
+  },
+  "indefinido": {
+   "es": "él cubrió",
+   "lt": "jis uždengė"
+  },
+  "imperfecto": {
+   "es": "él cubría",
+   "lt": "jis dengė"
+  },
+  "futuro": {
+   "es": "él cubrirá",
+   "lt": "jis dengs"
+  },
+  "subjuntivo": {
+   "es": "que él cubra",
+   "lt": "kad jis dengtų"
+  },
+  "participio": {
+   "es": "cubierto",
+   "lt": "uždengtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "defender",
+   "lt": "ginti"
+  },
+  "presente": {
+   "es": "yo defiendo · él defiende",
+   "lt": "aš ginu · jis gina"
+  },
+  "indefinido": {
+   "es": "él defendió",
+   "lt": "jis apgynė"
+  },
+  "imperfecto": {
+   "es": "él defendía",
+   "lt": "jis gynė"
+  },
+  "futuro": {
+   "es": "él defenderá",
+   "lt": "jis gins"
+  },
+  "subjuntivo": {
+   "es": "que él defienda",
+   "lt": "kad jis gintų"
+  },
+  "participio": {
+   "es": "defendido",
+   "lt": "apgintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demoler",
+   "lt": "griauti • nugriauti"
+  },
+  "presente": {
+   "es": "yo demuelo · él demuele",
+   "lt": "aš griaunu · jis griauna"
+  },
+  "indefinido": {
+   "es": "él demolió",
+   "lt": "jis nugriovė"
+  },
+  "imperfecto": {
+   "es": "él demolía",
+   "lt": "jis griovė"
+  },
+  "futuro": {
+   "es": "él demolerá",
+   "lt": "jis griaus"
+  },
+  "subjuntivo": {
+   "es": "que él demuela",
+   "lt": "kad jis griautų"
+  },
+  "participio": {
+   "es": "demolido",
+   "lt": "nugriautas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demostrar",
+   "lt": "įrodyti • parodyti"
+  },
+  "presente": {
+   "es": "yo demuestro · él demuestra",
+   "lt": "aš įrodau · jis įrodo"
+  },
+  "indefinido": {
+   "es": "él demostró",
+   "lt": "jis įrodė"
+  },
+  "imperfecto": {
+   "es": "él demostraba",
+   "lt": "jis įrodinėjo"
+  },
+  "futuro": {
+   "es": "él demostrará",
+   "lt": "jis įrodys"
+  },
+  "subjuntivo": {
+   "es": "que él demuestre",
+   "lt": "kad jis įrodytų"
+  },
+  "participio": {
+   "es": "demostrado",
+   "lt": "įrodytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "derretirse",
+   "lt": "tirpti • ištirpti"
+  },
+  "presente": {
+   "es": "yo me derrito · él se derrite",
+   "lt": "aš tirpstu · jis tirpsta"
+  },
+  "indefinido": {
+   "es": "él se derritió",
+   "lt": "jis ištirpo"
+  },
+  "imperfecto": {
+   "es": "él se derretía",
+   "lt": "jis tirpo"
+  },
+  "futuro": {
+   "es": "él se derretirá",
+   "lt": "jis tirps"
+  },
+  "subjuntivo": {
+   "es": "que él se derrita",
+   "lt": "kad jis tirptų"
+  },
+  "participio": {
+   "es": "derretido",
+   "lt": "ištirpęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descender",
+   "lt": "leistis • nusileisti"
+  },
+  "presente": {
+   "es": "yo desciendo · él desciende",
+   "lt": "aš leidžiuosi · jis leidžiasi"
+  },
+  "indefinido": {
+   "es": "él descendió",
+   "lt": "jis nusileido"
+  },
+  "imperfecto": {
+   "es": "él descendía",
+   "lt": "jis leidosi"
+  },
+  "futuro": {
+   "es": "él descenderá",
+   "lt": "jis leisis"
+  },
+  "subjuntivo": {
+   "es": "que él descienda",
+   "lt": "kad jis leistųsi"
+  },
+  "participio": {
+   "es": "descendido",
+   "lt": "nusileidęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenvolverse",
+   "lt": "susitvarkyti"
+  },
+  "presente": {
+   "es": "yo me desenvuelvo · él se desenvuelve",
+   "lt": "aš susitvarkau · jis susitvarko"
+  },
+  "indefinido": {
+   "es": "él se desenvolvió",
+   "lt": "jis susitvarkė"
+  },
+  "imperfecto": {
+   "es": "él se desenvolvía",
+   "lt": "jis tvarkėsi"
+  },
+  "futuro": {
+   "es": "él se desenvolverá",
+   "lt": "jis susitvarkys"
+  },
+  "subjuntivo": {
+   "es": "que él se desenvuelva",
+   "lt": "kad jis susitvarkytų"
+  },
+  "participio": {
+   "es": "desenvuelto",
+   "lt": "susitvarkęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "destruir",
+   "lt": "naikinti • sunaikinti"
+  },
+  "presente": {
+   "es": "yo destruyo · él destruye",
+   "lt": "aš naikinu · jis naikina"
+  },
+  "indefinido": {
+   "es": "él destruyó",
+   "lt": "jis sunaikino"
+  },
+  "imperfecto": {
+   "es": "él destruía",
+   "lt": "jis naikino"
+  },
+  "futuro": {
+   "es": "él destruirá",
+   "lt": "jis naikins"
+  },
+  "subjuntivo": {
+   "es": "que él destruya",
+   "lt": "kad jis naikintų"
+  },
+  "participio": {
+   "es": "destruido",
+   "lt": "sunaikintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "diferir",
+   "lt": "skirtis • atidėti"
+  },
+  "presente": {
+   "es": "yo difiero · él difiere",
+   "lt": "aš skiriuosi · jis skiriasi"
+  },
+  "indefinido": {
+   "es": "él difirió",
+   "lt": "jis skyrėsi"
+  },
+  "imperfecto": {
+   "es": "él difería",
+   "lt": "jis skyrėsi"
+  },
+  "futuro": {
+   "es": "él diferirá",
+   "lt": "jis skirsis"
+  },
+  "subjuntivo": {
+   "es": "que él difiera",
+   "lt": "kad jis skirtųsi"
+  },
+  "participio": {
+   "es": "diferido",
+   "lt": "atidėtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distraer",
+   "lt": "blaškyti • išblaškyti • linksminti"
+  },
+  "presente": {
+   "es": "yo distraigo · él distrae",
+   "lt": "aš blaškau · jis blaško"
+  },
+  "indefinido": {
+   "es": "él distrajo",
+   "lt": "jis išblaškė"
+  },
+  "imperfecto": {
+   "es": "él distraía",
+   "lt": "jis blaškė"
+  },
+  "futuro": {
+   "es": "él distraerá",
+   "lt": "jis blaškys"
+  },
+  "subjuntivo": {
+   "es": "que él distraiga",
+   "lt": "kad jis blaškytų"
+  },
+  "participio": {
+   "es": "distraído",
+   "lt": "išblaškytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distribuir",
+   "lt": "skirstyti • paskirstyti • platinti"
+  },
+  "presente": {
+   "es": "yo distribuyo · él distribuye",
+   "lt": "aš skirstau · jis skirsto"
+  },
+  "indefinido": {
+   "es": "él distribuyó",
+   "lt": "jis paskirstė"
+  },
+  "imperfecto": {
+   "es": "él distribuía",
+   "lt": "jis skirstė"
+  },
+  "futuro": {
+   "es": "él distribuirá",
+   "lt": "jis skirstys"
+  },
+  "subjuntivo": {
+   "es": "que él distribuya",
+   "lt": "kad jis skirstytų"
+  },
+  "participio": {
+   "es": "distribuido",
+   "lt": "paskirstytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "divertirse",
+   "lt": "linksmintis"
+  },
+  "presente": {
+   "es": "yo me divierto · él se divierte",
+   "lt": "aš linksminuosi · jis linksminasi"
+  },
+  "indefinido": {
+   "es": "él se divirtió",
+   "lt": "jis pasilinksmino"
+  },
+  "imperfecto": {
+   "es": "él se divertía",
+   "lt": "jis linksminosi"
+  },
+  "futuro": {
+   "es": "él se divertirá",
+   "lt": "jis linksminsis"
+  },
+  "subjuntivo": {
+   "es": "que él se divierta",
+   "lt": "kad jis linksmintųsi"
+  },
+  "participio": {
+   "es": "divertido",
+   "lt": "pasilinksminęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encerrar",
+   "lt": "uždaryti • įkalinti"
+  },
+  "presente": {
+   "es": "yo encierro · él encierra",
+   "lt": "aš uždarau · jis uždaro"
+  },
+  "indefinido": {
+   "es": "él encerró",
+   "lt": "jis uždarė"
+  },
+  "imperfecto": {
+   "es": "él encerraba",
+   "lt": "jis uždarinėjo"
+  },
+  "futuro": {
+   "es": "él encerrará",
+   "lt": "jis uždarys"
+  },
+  "subjuntivo": {
+   "es": "que él encierre",
+   "lt": "kad jis uždarytų"
+  },
+  "participio": {
+   "es": "encerrado",
+   "lt": "uždarytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encomendar",
+   "lt": "patikėti • pavesti"
+  },
+  "presente": {
+   "es": "yo encomiendo · él encomienda",
+   "lt": "aš patikiu · jis patiki"
+  },
+  "indefinido": {
+   "es": "él encomendó",
+   "lt": "jis patikėjo"
+  },
+  "imperfecto": {
+   "es": "él encomendaba",
+   "lt": "jis patikėjo"
+  },
+  "futuro": {
+   "es": "él encomendará",
+   "lt": "jis patikės"
+  },
+  "subjuntivo": {
+   "es": "que él encomiende",
+   "lt": "kad jis patikėtų"
+  },
+  "participio": {
+   "es": "encomendado",
+   "lt": "patikėtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "enterrar",
+   "lt": "laidoti • palaidoti • užkasti"
+  },
+  "presente": {
+   "es": "yo entierro · él entierra",
+   "lt": "aš laidoju · jis laidoja"
+  },
+  "indefinido": {
+   "es": "él enterró",
+   "lt": "jis palaidojo"
+  },
+  "imperfecto": {
+   "es": "él enterraba",
+   "lt": "jis laidojo"
+  },
+  "futuro": {
+   "es": "él enterrará",
+   "lt": "jis laidos"
+  },
+  "subjuntivo": {
+   "es": "que él entierre",
+   "lt": "kad jis laidotų"
+  },
+  "participio": {
+   "es": "enterrado",
+   "lt": "palaidotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entretener",
+   "lt": "linksminti • užlaikyti"
+  },
+  "presente": {
+   "es": "yo entretengo · él entretiene",
+   "lt": "aš linksminu · jis linksmina"
+  },
+  "indefinido": {
+   "es": "él entretuvo",
+   "lt": "jis palinksmino"
+  },
+  "imperfecto": {
+   "es": "él entretenía",
+   "lt": "jis linksmino"
+  },
+  "futuro": {
+   "es": "él entretendrá",
+   "lt": "jis linksmins"
+  },
+  "subjuntivo": {
+   "es": "que él entretenga",
+   "lt": "kad jis linksmintų"
+  },
+  "participio": {
+   "es": "entretenido",
+   "lt": "palinksmintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "envolver",
+   "lt": "vynioti • suvynioti"
+  },
+  "presente": {
+   "es": "yo envuelvo · él envuelve",
+   "lt": "aš vynioju · jis vynioja"
+  },
+  "indefinido": {
+   "es": "él envolvió",
+   "lt": "jis suvyniojo"
+  },
+  "imperfecto": {
+   "es": "él envolvía",
+   "lt": "jis vyniojo"
+  },
+  "futuro": {
+   "es": "él envolverá",
+   "lt": "jis vynios"
+  },
+  "subjuntivo": {
+   "es": "que él envuelva",
+   "lt": "kad jis vyniotų"
+  },
+  "participio": {
+   "es": "envuelto",
+   "lt": "suvyniotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esforzarse",
+   "lt": "stengtis • pasistengti"
+  },
+  "presente": {
+   "es": "yo me esfuerzo · él se esfuerza",
+   "lt": "aš stengiuosi · jis stengiasi"
+  },
+  "indefinido": {
+   "es": "él se esforzó",
+   "lt": "jis pasistengė"
+  },
+  "imperfecto": {
+   "es": "él se esforzaba",
+   "lt": "jis stengėsi"
+  },
+  "futuro": {
+   "es": "él se esforzará",
+   "lt": "jis stengsis"
+  },
+  "subjuntivo": {
+   "es": "que él se esfuerce",
+   "lt": "kad jis stengtųsi"
+  },
+  "participio": {
+   "es": "esforzado",
+   "lt": "pasistengęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "establecer",
+   "lt": "nustatyti • įkurti"
+  },
+  "presente": {
+   "es": "yo establezco · él establece",
+   "lt": "aš nustatau · jis nustato"
+  },
+  "indefinido": {
+   "es": "él estableció",
+   "lt": "jis nustatė"
+  },
+  "imperfecto": {
+   "es": "él establecía",
+   "lt": "jis nustatė"
+  },
+  "futuro": {
+   "es": "él establecerá",
+   "lt": "jis nustatys"
+  },
+  "subjuntivo": {
+   "es": "que él establezca",
+   "lt": "kad jis nustatytų"
+  },
+  "participio": {
+   "es": "establecido",
+   "lt": "nustatytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estremecerse",
+   "lt": "drebėti • suvirpėti"
+  },
+  "presente": {
+   "es": "yo me estremezco · él se estremece",
+   "lt": "aš drebu · jis dreba"
+  },
+  "indefinido": {
+   "es": "él se estremeció",
+   "lt": "jis suvirpėjo"
+  },
+  "imperfecto": {
+   "es": "él se estremecía",
+   "lt": "jis drebėjo"
+  },
+  "futuro": {
+   "es": "él se estremecerá",
+   "lt": "jis drebės"
+  },
+  "subjuntivo": {
+   "es": "que él se estremezca",
+   "lt": "kad jis drebėtų"
+  },
+  "participio": {
+   "es": "estremecido",
+   "lt": "suvirpėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "excluir",
+   "lt": "pašalinti • neįtraukti"
+  },
+  "presente": {
+   "es": "yo excluyo · él excluye",
+   "lt": "aš pašalinu · jis pašalina"
+  },
+  "indefinido": {
+   "es": "él excluyó",
+   "lt": "jis pašalino"
+  },
+  "imperfecto": {
+   "es": "él excluía",
+   "lt": "jis šalino"
+  },
+  "futuro": {
+   "es": "él excluirá",
+   "lt": "jis pašalins"
+  },
+  "subjuntivo": {
+   "es": "que él excluya",
+   "lt": "kad jis pašalintų"
+  },
+  "participio": {
+   "es": "excluido",
+   "lt": "pašalintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "expedir",
+   "lt": "išduoti • išsiųsti"
+  },
+  "presente": {
+   "es": "yo expido · él expide",
+   "lt": "aš išduodu · jis išduoda"
+  },
+  "indefinido": {
+   "es": "él expidió",
+   "lt": "jis išdavė"
+  },
+  "imperfecto": {
+   "es": "él expedía",
+   "lt": "jis išdavė"
+  },
+  "futuro": {
+   "es": "él expedirá",
+   "lt": "jis išduos"
+  },
+  "subjuntivo": {
+   "es": "que él expida",
+   "lt": "kad jis išduotų"
+  },
+  "participio": {
+   "es": "expedido",
+   "lt": "išduotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "exponer",
+   "lt": "eksponuoti • išdėstyti"
+  },
+  "presente": {
+   "es": "yo expongo · él expone",
+   "lt": "aš eksponuoju · jis eksponuoja"
+  },
+  "indefinido": {
+   "es": "él expuso",
+   "lt": "jis eksponavo"
+  },
+  "imperfecto": {
+   "es": "él exponía",
+   "lt": "jis eksponavo"
+  },
+  "futuro": {
+   "es": "él expondrá",
+   "lt": "jis eksponuos"
+  },
+  "subjuntivo": {
+   "es": "que él exponga",
+   "lt": "kad jis eksponuotų"
+  },
+  "participio": {
+   "es": "expuesto",
+   "lt": "eksponuotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "extender",
+   "lt": "ištiesti • išplėsti"
+  },
+  "presente": {
+   "es": "yo extiendo · él extiende",
+   "lt": "aš tiesiu · jis tiesia"
+  },
+  "indefinido": {
+   "es": "él extendió",
+   "lt": "jis ištiesė"
+  },
+  "imperfecto": {
+   "es": "él extendía",
+   "lt": "jis tiesė"
+  },
+  "futuro": {
+   "es": "él extenderá",
+   "lt": "jis ties"
+  },
+  "subjuntivo": {
+   "es": "que él extienda",
+   "lt": "kad jis tiestų"
+  },
+  "participio": {
+   "es": "extendido",
+   "lt": "ištiestas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fluir",
+   "lt": "tekėti"
+  },
+  "presente": {
+   "es": "yo fluyo · él fluye",
+   "lt": "aš teku · tai teka"
+  },
+  "indefinido": {
+   "es": "él fluyó",
+   "lt": "tai tekėjo"
+  },
+  "imperfecto": {
+   "es": "él fluía",
+   "lt": "tai tekėjo"
+  },
+  "futuro": {
+   "es": "él fluirá",
+   "lt": "tai tekės"
+  },
+  "subjuntivo": {
+   "es": "que él fluya",
+   "lt": "kad tai tekėtų"
+  },
+  "participio": {
+   "es": "fluido",
+   "lt": "tekėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fortalecer",
+   "lt": "stiprinti • sustiprinti"
+  },
+  "presente": {
+   "es": "yo fortalezco · él fortalece",
+   "lt": "aš stiprinu · jis stiprina"
+  },
+  "indefinido": {
+   "es": "él fortaleció",
+   "lt": "jis sustiprino"
+  },
+  "imperfecto": {
+   "es": "él fortalecía",
+   "lt": "jis stiprino"
+  },
+  "futuro": {
+   "es": "él fortalecerá",
+   "lt": "jis stiprins"
+  },
+  "subjuntivo": {
+   "es": "que él fortalezca",
+   "lt": "kad jis stiprintų"
+  },
+  "participio": {
+   "es": "fortalecido",
+   "lt": "sustiprintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gemir",
+   "lt": "dejuoti • aimanuoti"
+  },
+  "presente": {
+   "es": "yo gimo · él gime",
+   "lt": "aš dejuoju · jis dejuoja"
+  },
+  "indefinido": {
+   "es": "él gimió",
+   "lt": "jis sudejavo"
+  },
+  "imperfecto": {
+   "es": "él gemía",
+   "lt": "jis dejavo"
+  },
+  "futuro": {
+   "es": "él gemirá",
+   "lt": "jis dejuos"
+  },
+  "subjuntivo": {
+   "es": "que él gima",
+   "lt": "kad jis dejuotų"
+  },
+  "participio": {
+   "es": "gemido",
+   "lt": "dejavęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gobernar",
+   "lt": "valdyti"
+  },
+  "presente": {
+   "es": "yo gobierno · él gobierna",
+   "lt": "aš valdau · jis valdo"
+  },
+  "indefinido": {
+   "es": "él gobernó",
+   "lt": "jis valdė"
+  },
+  "imperfecto": {
+   "es": "él gobernaba",
+   "lt": "jis valdė"
+  },
+  "futuro": {
+   "es": "él gobernará",
+   "lt": "jis valdys"
+  },
+  "subjuntivo": {
+   "es": "que él gobierne",
+   "lt": "kad jis valdytų"
+  },
+  "participio": {
+   "es": "gobernado",
+   "lt": "valdytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gruñir",
+   "lt": "urgzti • burbėti"
+  },
+  "presente": {
+   "es": "yo gruño · él gruñe",
+   "lt": "aš urzgiu · jis urzgia"
+  },
+  "indefinido": {
+   "es": "él gruñó",
+   "lt": "jis suurzgė"
+  },
+  "imperfecto": {
+   "es": "él gruñía",
+   "lt": "jis urzgė"
+  },
+  "futuro": {
+   "es": "él gruñirá",
+   "lt": "jis urgs"
+  },
+  "subjuntivo": {
+   "es": "que él gruña",
+   "lt": "kad jis urgztų"
+  },
+  "participio": {
+   "es": "gruñido",
+   "lt": "urzgęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "herir",
+   "lt": "sužeisti"
+  },
+  "presente": {
+   "es": "yo hiero · él hiere",
+   "lt": "aš sužeidžiu · jis sužeidžia"
+  },
+  "indefinido": {
+   "es": "él hirió",
+   "lt": "jis sužeidė"
+  },
+  "imperfecto": {
+   "es": "él hería",
+   "lt": "jis žeidė"
+  },
+  "futuro": {
+   "es": "él herirá",
+   "lt": "jis sužeis"
+  },
+  "subjuntivo": {
+   "es": "que él hiera",
+   "lt": "kad jis sužeistų"
+  },
+  "participio": {
+   "es": "herido",
+   "lt": "sužeistas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hervir",
+   "lt": "virti • užvirti"
+  },
+  "presente": {
+   "es": "yo hiervo · él hierve",
+   "lt": "aš verdu · tai verda"
+  },
+  "indefinido": {
+   "es": "él hirvió",
+   "lt": "tai užvirė"
+  },
+  "imperfecto": {
+   "es": "él hervía",
+   "lt": "tai virė"
+  },
+  "futuro": {
+   "es": "él hervirá",
+   "lt": "tai virs"
+  },
+  "subjuntivo": {
+   "es": "que él hierva",
+   "lt": "kad tai virtų"
+  },
+  "participio": {
+   "es": "hervido",
+   "lt": "užviręs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "huir",
+   "lt": "bėgti • pabėgti"
+  },
+  "presente": {
+   "es": "yo huyo · él huye",
+   "lt": "aš bėgu · jis bėga"
+  },
+  "indefinido": {
+   "es": "él huyó",
+   "lt": "jis pabėgo"
+  },
+  "imperfecto": {
+   "es": "él huía",
+   "lt": "jis bėgo"
+  },
+  "futuro": {
+   "es": "él huirá",
+   "lt": "jis bėgs"
+  },
+  "subjuntivo": {
+   "es": "que él huya",
+   "lt": "kad jis bėgtų"
+  },
+  "participio": {
+   "es": "huido",
+   "lt": "pabėgęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "impedir",
+   "lt": "trukdyti • sutrukdyti"
+  },
+  "presente": {
+   "es": "yo impido · él impide",
+   "lt": "aš trukdau · jis trukdo"
+  },
+  "indefinido": {
+   "es": "él impidió",
+   "lt": "jis sutrukdė"
+  },
+  "imperfecto": {
+   "es": "él impedía",
+   "lt": "jis trukdė"
+  },
+  "futuro": {
+   "es": "él impedirá",
+   "lt": "jis trukdys"
+  },
+  "subjuntivo": {
+   "es": "que él impida",
+   "lt": "kad jis trukdytų"
+  },
+  "participio": {
+   "es": "impedido",
+   "lt": "sutrukdytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imprimir",
+   "lt": "spausdinti • atspausdinti"
+  },
+  "presente": {
+   "es": "yo imprimo · él imprime",
+   "lt": "aš spausdinu · jis spausdina"
+  },
+  "indefinido": {
+   "es": "él imprimió",
+   "lt": "jis atspausdino"
+  },
+  "imperfecto": {
+   "es": "él imprimía",
+   "lt": "jis spausdino"
+  },
+  "futuro": {
+   "es": "él imprimirá",
+   "lt": "jis spausdins"
+  },
+  "subjuntivo": {
+   "es": "que él imprima",
+   "lt": "kad jis spausdintų"
+  },
+  "participio": {
+   "es": "impreso / imprimido",
+   "lt": "atspausdintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "incluir",
+   "lt": "įtraukti • įskaityti"
+  },
+  "presente": {
+   "es": "yo incluyo · él incluye",
+   "lt": "aš įtraukiu · jis įtraukia"
+  },
+  "indefinido": {
+   "es": "él incluyó",
+   "lt": "jis įtraukė"
+  },
+  "imperfecto": {
+   "es": "él incluía",
+   "lt": "jis įtraukė"
+  },
+  "futuro": {
+   "es": "él incluirá",
+   "lt": "jis įtrauks"
+  },
+  "subjuntivo": {
+   "es": "que él incluya",
+   "lt": "kad jis įtrauktų"
+  },
+  "participio": {
+   "es": "incluido",
+   "lt": "įtrauktas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instituir",
+   "lt": "įsteigti • nustatyti"
+  },
+  "presente": {
+   "es": "yo instituyo · él instituye",
+   "lt": "aš steigiu · jis steigia"
+  },
+  "indefinido": {
+   "es": "él instituyó",
+   "lt": "jis įsteigė"
+  },
+  "imperfecto": {
+   "es": "él instituía",
+   "lt": "jis steigė"
+  },
+  "futuro": {
+   "es": "él instituirá",
+   "lt": "jis steigs"
+  },
+  "subjuntivo": {
+   "es": "que él instituya",
+   "lt": "kad jis steigtų"
+  },
+  "participio": {
+   "es": "instituido",
+   "lt": "įsteigtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instruir",
+   "lt": "mokyti • instruktuoti"
+  },
+  "presente": {
+   "es": "yo instruyo · él instruye",
+   "lt": "aš mokau · jis moko"
+  },
+  "indefinido": {
+   "es": "él instruyó",
+   "lt": "jis išmokė"
+  },
+  "imperfecto": {
+   "es": "él instruía",
+   "lt": "jis mokė"
+  },
+  "futuro": {
+   "es": "él instruirá",
+   "lt": "jis mokys"
+  },
+  "subjuntivo": {
+   "es": "que él instruya",
+   "lt": "kad jis mokytų"
+  },
+  "participio": {
+   "es": "instruido",
+   "lt": "apmokytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "invertir",
+   "lt": "investuoti"
+  },
+  "presente": {
+   "es": "yo invierto · él invierte",
+   "lt": "aš investuoju · jis investuoja"
+  },
+  "indefinido": {
+   "es": "él invirtió",
+   "lt": "jis investavo"
+  },
+  "imperfecto": {
+   "es": "él invertía",
+   "lt": "jis investavo"
+  },
+  "futuro": {
+   "es": "él invertirá",
+   "lt": "jis investuos"
+  },
+  "subjuntivo": {
+   "es": "que él invierta",
+   "lt": "kad jis investuotų"
+  },
+  "participio": {
+   "es": "invertido",
+   "lt": "investuotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "moler",
+   "lt": "malti • sumalti"
+  },
+  "presente": {
+   "es": "yo muelo · él muele",
+   "lt": "aš malu · jis mala"
+  },
+  "indefinido": {
+   "es": "él molió",
+   "lt": "jis sumalė"
+  },
+  "imperfecto": {
+   "es": "él molía",
+   "lt": "jis malė"
+  },
+  "futuro": {
+   "es": "él molerá",
+   "lt": "jis mals"
+  },
+  "subjuntivo": {
+   "es": "que él muela",
+   "lt": "kad jis maltų"
+  },
+  "participio": {
+   "es": "molido",
+   "lt": "sumaltas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mover",
+   "lt": "judinti • pajudinti • perkelti"
+  },
+  "presente": {
+   "es": "yo muevo · él mueve",
+   "lt": "aš judinu · jis judina"
+  },
+  "indefinido": {
+   "es": "él movió",
+   "lt": "jis pajudino"
+  },
+  "imperfecto": {
+   "es": "él movía",
+   "lt": "jis judino"
+  },
+  "futuro": {
+   "es": "él moverá",
+   "lt": "jis judins"
+  },
+  "subjuntivo": {
+   "es": "que él mueva",
+   "lt": "kad jis judintų"
+  },
+  "participio": {
+   "es": "movido",
+   "lt": "perkeltas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "negarse",
+   "lt": "atsisakyti"
+  },
+  "presente": {
+   "es": "yo me niego · él se niega",
+   "lt": "aš atsisakau · jis atsisako"
+  },
+  "indefinido": {
+   "es": "él se negó",
+   "lt": "jis atsisakė"
+  },
+  "imperfecto": {
+   "es": "él se negaba",
+   "lt": "jis atsisakė"
+  },
+  "futuro": {
+   "es": "él se negará",
+   "lt": "jis atsisakys"
+  },
+  "subjuntivo": {
+   "es": "que él se niegue",
+   "lt": "kad jis atsisakytų"
+  },
+  "participio": {
+   "es": "negado",
+   "lt": "atsisakęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obedecer",
+   "lt": "paklusti"
+  },
+  "presente": {
+   "es": "yo obedezco · él obedece",
+   "lt": "aš paklūstu · jis paklūsta"
+  },
+  "indefinido": {
+   "es": "él obedeció",
+   "lt": "jis pakluso"
+  },
+  "imperfecto": {
+   "es": "él obedecía",
+   "lt": "jis klausė"
+  },
+  "futuro": {
+   "es": "él obedecerá",
+   "lt": "jis paklus"
+  },
+  "subjuntivo": {
+   "es": "que él obedezca",
+   "lt": "kad jis paklustų"
+  },
+  "participio": {
+   "es": "obedecido",
+   "lt": "paklusęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obstruir",
+   "lt": "blokuoti • užkimšti"
+  },
+  "presente": {
+   "es": "yo obstruyo · él obstruye",
+   "lt": "aš blokuoju · jis blokuoja"
+  },
+  "indefinido": {
+   "es": "él obstruyó",
+   "lt": "jis užblokavo"
+  },
+  "imperfecto": {
+   "es": "él obstruía",
+   "lt": "jis blokavo"
+  },
+  "futuro": {
+   "es": "él obstruirá",
+   "lt": "jis blokuos"
+  },
+  "subjuntivo": {
+   "es": "que él obstruya",
+   "lt": "kad jis blokuotų"
+  },
+  "participio": {
+   "es": "obstruido",
+   "lt": "užblokuotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ofrecer",
+   "lt": "siūlyti • pasiūlyti"
+  },
+  "presente": {
+   "es": "yo ofrezco · él ofrece",
+   "lt": "aš siūlau · jis siūlo"
+  },
+  "indefinido": {
+   "es": "él ofreció",
+   "lt": "jis pasiūlė"
+  },
+  "imperfecto": {
+   "es": "él ofrecía",
+   "lt": "jis siūlė"
+  },
+  "futuro": {
+   "es": "él ofrecerá",
+   "lt": "jis siūlys"
+  },
+  "subjuntivo": {
+   "es": "que él ofrezca",
+   "lt": "kad jis siūlytų"
+  },
+  "participio": {
+   "es": "ofrecido",
+   "lt": "pasiūlytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perecer",
+   "lt": "žūti"
+  },
+  "presente": {
+   "es": "yo perezco · él perece",
+   "lt": "aš žūstu · jis žūsta"
+  },
+  "indefinido": {
+   "es": "él pereció",
+   "lt": "jis žuvo"
+  },
+  "imperfecto": {
+   "es": "él perecía",
+   "lt": "jis žuvo"
+  },
+  "futuro": {
+   "es": "él perecerá",
+   "lt": "jis žus"
+  },
+  "subjuntivo": {
+   "es": "que él perezca",
+   "lt": "kad jis žūtų"
+  },
+  "participio": {
+   "es": "perecido",
+   "lt": "žuvęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "permanecer",
+   "lt": "likti • pasilikti"
+  },
+  "presente": {
+   "es": "yo permanezco · él permanece",
+   "lt": "aš lieku · jis lieka"
+  },
+  "indefinido": {
+   "es": "él permaneció",
+   "lt": "jis liko"
+  },
+  "imperfecto": {
+   "es": "él permanecía",
+   "lt": "jis liko"
+  },
+  "futuro": {
+   "es": "él permanecerá",
+   "lt": "jis liks"
+  },
+  "subjuntivo": {
+   "es": "que él permanezca",
+   "lt": "kad jis liktų"
+  },
+  "participio": {
+   "es": "permanecido",
+   "lt": "likęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perseguir",
+   "lt": "persekioti • siekti"
+  },
+  "presente": {
+   "es": "yo persigo · él persigue",
+   "lt": "aš persekioju · jis persekioja"
+  },
+  "indefinido": {
+   "es": "él persiguió",
+   "lt": "jis persekiojo"
+  },
+  "imperfecto": {
+   "es": "él perseguía",
+   "lt": "jis persekiojo"
+  },
+  "futuro": {
+   "es": "él perseguirá",
+   "lt": "jis persekios"
+  },
+  "subjuntivo": {
+   "es": "que él persiga",
+   "lt": "kad jis persekiotų"
+  },
+  "participio": {
+   "es": "perseguido",
+   "lt": "persekiotas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "preferir",
+   "lt": "teikti pirmenybę • labiau norėti"
+  },
+  "presente": {
+   "es": "yo prefiero · él prefiere",
+   "lt": "aš teikiu pirmenybę · jis teikia pirmenybę"
+  },
+  "indefinido": {
+   "es": "él prefirió",
+   "lt": "jis teikė pirmenybę"
+  },
+  "imperfecto": {
+   "es": "él prefería",
+   "lt": "jis teikė pirmenybę"
+  },
+  "futuro": {
+   "es": "él preferirá",
+   "lt": "jis teiks pirmenybę"
+  },
+  "subjuntivo": {
+   "es": "que él prefiera",
+   "lt": "kad jis teiktų pirmenybę"
+  },
+  "participio": {
+   "es": "preferido",
+   "lt": "pamėgtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prever",
+   "lt": "numatyti"
+  },
+  "presente": {
+   "es": "yo preveo · él prevé",
+   "lt": "aš numatau · jis numato"
+  },
+  "indefinido": {
+   "es": "él previó",
+   "lt": "jis numatė"
+  },
+  "imperfecto": {
+   "es": "él preveía",
+   "lt": "jis numatė"
+  },
+  "futuro": {
+   "es": "él preverá",
+   "lt": "jis numatys"
+  },
+  "subjuntivo": {
+   "es": "que él prevea",
+   "lt": "kad jis numatytų"
+  },
+  "participio": {
+   "es": "previsto",
+   "lt": "numatytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "producir",
+   "lt": "gaminti • sukurti"
+  },
+  "presente": {
+   "es": "yo produzco · él produce",
+   "lt": "aš gaminu · jis gamina"
+  },
+  "indefinido": {
+   "es": "él produjo",
+   "lt": "jis pagamino"
+  },
+  "imperfecto": {
+   "es": "él producía",
+   "lt": "jis gamino"
+  },
+  "futuro": {
+   "es": "él producirá",
+   "lt": "jis gamins"
+  },
+  "subjuntivo": {
+   "es": "que él produzca",
+   "lt": "kad jis gamintų"
+  },
+  "participio": {
+   "es": "producido",
+   "lt": "pagamintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "promover",
+   "lt": "skatinti"
+  },
+  "presente": {
+   "es": "yo promuevo · él promueve",
+   "lt": "aš skatinu · jis skatina"
+  },
+  "indefinido": {
+   "es": "él promovió",
+   "lt": "jis paskatino"
+  },
+  "imperfecto": {
+   "es": "él promovía",
+   "lt": "jis skatino"
+  },
+  "futuro": {
+   "es": "él promoverá",
+   "lt": "jis skatins"
+  },
+  "subjuntivo": {
+   "es": "que él promueva",
+   "lt": "kad jis skatintų"
+  },
+  "participio": {
+   "es": "promovido",
+   "lt": "paskatintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "proponer",
+   "lt": "pasiūlyti • iškelti"
+  },
+  "presente": {
+   "es": "yo propongo · él propone",
+   "lt": "aš siūlau · jis siūlo"
+  },
+  "indefinido": {
+   "es": "él propuso",
+   "lt": "jis pasiūlė"
+  },
+  "imperfecto": {
+   "es": "él proponía",
+   "lt": "jis siūlė"
+  },
+  "futuro": {
+   "es": "él propondrá",
+   "lt": "jis siūlys"
+  },
+  "subjuntivo": {
+   "es": "que él proponga",
+   "lt": "kad jis siūlytų"
+  },
+  "participio": {
+   "es": "propuesto",
+   "lt": "pasiūlytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "quebrar",
+   "lt": "laužti • bankrutuoti"
+  },
+  "presente": {
+   "es": "yo quiebro · él quiebra",
+   "lt": "aš laužiu · jis laužia"
+  },
+  "indefinido": {
+   "es": "él quebró",
+   "lt": "jis sulaužė"
+  },
+  "imperfecto": {
+   "es": "él quebraba",
+   "lt": "jis laužė"
+  },
+  "futuro": {
+   "es": "él quebrará",
+   "lt": "jis lauš"
+  },
+  "subjuntivo": {
+   "es": "que él quiebre",
+   "lt": "kad jis laužtų"
+  },
+  "participio": {
+   "es": "quebrado",
+   "lt": "sulaužtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reducir",
+   "lt": "mažinti • sumažinti"
+  },
+  "presente": {
+   "es": "yo reduzco · él reduce",
+   "lt": "aš mažinu · jis mažina"
+  },
+  "indefinido": {
+   "es": "él redujo",
+   "lt": "jis sumažino"
+  },
+  "imperfecto": {
+   "es": "él reducía",
+   "lt": "jis mažino"
+  },
+  "futuro": {
+   "es": "él reducirá",
+   "lt": "jis mažins"
+  },
+  "subjuntivo": {
+   "es": "que él reduzca",
+   "lt": "kad jis mažintų"
+  },
+  "participio": {
+   "es": "reducido",
+   "lt": "sumažintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reforzar",
+   "lt": "sustiprinti • įtvirtinti"
+  },
+  "presente": {
+   "es": "yo refuerzo · él refuerza",
+   "lt": "aš stiprinu · jis stiprina"
+  },
+  "indefinido": {
+   "es": "él reforzó",
+   "lt": "jis sustiprino"
+  },
+  "imperfecto": {
+   "es": "él reforzaba",
+   "lt": "jis stiprino"
+  },
+  "futuro": {
+   "es": "él reforzará",
+   "lt": "jis stiprins"
+  },
+  "subjuntivo": {
+   "es": "que él refuerce",
+   "lt": "kad jis stiprintų"
+  },
+  "participio": {
+   "es": "reforzado",
+   "lt": "sustiprintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "relucir",
+   "lt": "blizgėti • žvilgėti"
+  },
+  "presente": {
+   "es": "yo reluzco · él reluce",
+   "lt": "aš blizgu · jis blizga"
+  },
+  "indefinido": {
+   "es": "él relució",
+   "lt": "jis sublizgėjo"
+  },
+  "imperfecto": {
+   "es": "él relucía",
+   "lt": "jis blizgėjo"
+  },
+  "futuro": {
+   "es": "él relucirá",
+   "lt": "jis blizgės"
+  },
+  "subjuntivo": {
+   "es": "que él reluzca",
+   "lt": "kad jis blizgėtų"
+  },
+  "participio": {
+   "es": "relucido",
+   "lt": "blizgėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remendar",
+   "lt": "lopyti • sulopyti"
+  },
+  "presente": {
+   "es": "yo remiendo · él remienda",
+   "lt": "aš lopau · jis lopo"
+  },
+  "indefinido": {
+   "es": "él remendó",
+   "lt": "jis sulopė"
+  },
+  "imperfecto": {
+   "es": "él remendaba",
+   "lt": "jis lopė"
+  },
+  "futuro": {
+   "es": "él remendará",
+   "lt": "jis lopys"
+  },
+  "subjuntivo": {
+   "es": "que él remiende",
+   "lt": "kad jis lopytų"
+  },
+  "participio": {
+   "es": "remendado",
+   "lt": "sulopytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "renovar",
+   "lt": "atnaujinti"
+  },
+  "presente": {
+   "es": "yo renuevo · él renueva",
+   "lt": "aš atnaujinu · jis atnaujina"
+  },
+  "indefinido": {
+   "es": "él renovó",
+   "lt": "jis atnaujino"
+  },
+  "imperfecto": {
+   "es": "él renovaba",
+   "lt": "jis atnaujino"
+  },
+  "futuro": {
+   "es": "él renovará",
+   "lt": "jis atnaujins"
+  },
+  "subjuntivo": {
+   "es": "que él renueve",
+   "lt": "kad jis atnaujintų"
+  },
+  "participio": {
+   "es": "renovado",
+   "lt": "atnaujintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reproducir",
+   "lt": "atkurti • groti (įrašą)"
+  },
+  "presente": {
+   "es": "yo reproduzco · él reproduce",
+   "lt": "aš atkuriu · jis atkuria"
+  },
+  "indefinido": {
+   "es": "él reprodujo",
+   "lt": "jis atkūrė"
+  },
+  "imperfecto": {
+   "es": "él reproducía",
+   "lt": "jis atkūrė"
+  },
+  "futuro": {
+   "es": "él reproducirá",
+   "lt": "jis atkurs"
+  },
+  "subjuntivo": {
+   "es": "que él reproduzca",
+   "lt": "kad jis atkurtų"
+  },
+  "participio": {
+   "es": "reproducido",
+   "lt": "atkurtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "requerir",
+   "lt": "reikalauti"
+  },
+  "presente": {
+   "es": "yo requiero · él requiere",
+   "lt": "aš reikalauju · jis reikalauja"
+  },
+  "indefinido": {
+   "es": "él requirió",
+   "lt": "jis pareikalavo"
+  },
+  "imperfecto": {
+   "es": "él requería",
+   "lt": "jis reikalavo"
+  },
+  "futuro": {
+   "es": "él requerirá",
+   "lt": "jis reikalaus"
+  },
+  "subjuntivo": {
+   "es": "que él requiera",
+   "lt": "kad jis reikalautų"
+  },
+  "participio": {
+   "es": "requerido",
+   "lt": "pareikalautas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resolver",
+   "lt": "spręsti • išspręsti"
+  },
+  "presente": {
+   "es": "yo resuelvo · él resuelve",
+   "lt": "aš sprendžiu · jis sprendžia"
+  },
+  "indefinido": {
+   "es": "él resolvió",
+   "lt": "jis išsprendė"
+  },
+  "imperfecto": {
+   "es": "él resolvía",
+   "lt": "jis sprendė"
+  },
+  "futuro": {
+   "es": "él resolverá",
+   "lt": "jis spręs"
+  },
+  "subjuntivo": {
+   "es": "que él resuelva",
+   "lt": "kad jis spręstų"
+  },
+  "participio": {
+   "es": "resuelto",
+   "lt": "išspręstas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resonar",
+   "lt": "skambėti • aidėti"
+  },
+  "presente": {
+   "es": "yo resueno · él resuena",
+   "lt": "aš aidžiu · tai aidi"
+  },
+  "indefinido": {
+   "es": "él resonó",
+   "lt": "tai nuaidėjo"
+  },
+  "imperfecto": {
+   "es": "él resonaba",
+   "lt": "tai aidėjo"
+  },
+  "futuro": {
+   "es": "él resonará",
+   "lt": "tai aidės"
+  },
+  "subjuntivo": {
+   "es": "que él resuene",
+   "lt": "kad tai aidėtų"
+  },
+  "participio": {
+   "es": "resonado",
+   "lt": "aidėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reunir",
+   "lt": "rinkti • surinkti • suburti"
+  },
+  "presente": {
+   "es": "yo reúno · él reúne",
+   "lt": "aš renku · jis renka"
+  },
+  "indefinido": {
+   "es": "él reunió",
+   "lt": "jis surinko"
+  },
+  "imperfecto": {
+   "es": "él reunía",
+   "lt": "jis rinko"
+  },
+  "futuro": {
+   "es": "él reunirá",
+   "lt": "jis rinks"
+  },
+  "subjuntivo": {
+   "es": "que él reúna",
+   "lt": "kad jis rinktų"
+  },
+  "participio": {
+   "es": "reunido",
+   "lt": "surinktas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reñir",
+   "lt": "bartis • barti"
+  },
+  "presente": {
+   "es": "yo riño · él riñe",
+   "lt": "aš baruosi · jis barasi"
+  },
+  "indefinido": {
+   "es": "él riñó",
+   "lt": "jis susibarė"
+  },
+  "imperfecto": {
+   "es": "él reñía",
+   "lt": "jis barėsi"
+  },
+  "futuro": {
+   "es": "él reñirá",
+   "lt": "jis barsis"
+  },
+  "subjuntivo": {
+   "es": "que él riña",
+   "lt": "kad jis bartųsi"
+  },
+  "participio": {
+   "es": "reñido",
+   "lt": "susibaręs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rodar",
+   "lt": "riedėti • filmuoti"
+  },
+  "presente": {
+   "es": "yo ruedo · él rueda",
+   "lt": "aš riedu · tai rieda"
+  },
+  "indefinido": {
+   "es": "él rodó",
+   "lt": "tai nuriedėjo"
+  },
+  "imperfecto": {
+   "es": "él rodaba",
+   "lt": "tai riedėjo"
+  },
+  "futuro": {
+   "es": "él rodará",
+   "lt": "tai riedės"
+  },
+  "subjuntivo": {
+   "es": "que él ruede",
+   "lt": "kad tai riedėtų"
+  },
+  "participio": {
+   "es": "rodado",
+   "lt": "riedėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "roer",
+   "lt": "graužti"
+  },
+  "presente": {
+   "es": "yo roo · él roe",
+   "lt": "aš graužiu · jis graužia"
+  },
+  "indefinido": {
+   "es": "él royó",
+   "lt": "jis sugraužė"
+  },
+  "imperfecto": {
+   "es": "él roía",
+   "lt": "jis graužė"
+  },
+  "futuro": {
+   "es": "él roerá",
+   "lt": "jis grauš"
+  },
+  "subjuntivo": {
+   "es": "que él roa",
+   "lt": "kad jis graužtų"
+  },
+  "participio": {
+   "es": "roído",
+   "lt": "sugraužtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "romper",
+   "lt": "laužyti • sulaužyti • suplėšyti"
+  },
+  "presente": {
+   "es": "yo rompo · él rompe",
+   "lt": "aš laužau · jis laužo"
+  },
+  "indefinido": {
+   "es": "él rompió",
+   "lt": "jis sulaužė"
+  },
+  "imperfecto": {
+   "es": "él rompía",
+   "lt": "jis laužė"
+  },
+  "futuro": {
+   "es": "él romperá",
+   "lt": "jis laužys"
+  },
+  "subjuntivo": {
+   "es": "que él rompa",
+   "lt": "kad jis laužytų"
+  },
+  "participio": {
+   "es": "roto",
+   "lt": "sulaužytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "satisfacer",
+   "lt": "patenkinti"
+  },
+  "presente": {
+   "es": "yo satisfago · él satisface",
+   "lt": "aš tenkinu · jis tenkina"
+  },
+  "indefinido": {
+   "es": "él satisfizo",
+   "lt": "jis patenkino"
+  },
+  "imperfecto": {
+   "es": "él satisfacía",
+   "lt": "jis tenkino"
+  },
+  "futuro": {
+   "es": "él satisfará",
+   "lt": "jis tenkins"
+  },
+  "subjuntivo": {
+   "es": "que él satisfaga",
+   "lt": "kad jis tenkintų"
+  },
+  "participio": {
+   "es": "satisfecho",
+   "lt": "patenkintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "segar",
+   "lt": "pjauti • nupjauti"
+  },
+  "presente": {
+   "es": "yo siego · él siega",
+   "lt": "aš pjaunu · jis pjauna"
+  },
+  "indefinido": {
+   "es": "él segó",
+   "lt": "jis nupjovė"
+  },
+  "imperfecto": {
+   "es": "él segaba",
+   "lt": "jis pjovė"
+  },
+  "futuro": {
+   "es": "él segará",
+   "lt": "jis pjaus"
+  },
+  "subjuntivo": {
+   "es": "que él siegue",
+   "lt": "kad jis pjautų"
+  },
+  "participio": {
+   "es": "segado",
+   "lt": "nupjautas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sembrar",
+   "lt": "sėti • pasėti"
+  },
+  "presente": {
+   "es": "yo siembro · él siembra",
+   "lt": "aš sėju · jis sėja"
+  },
+  "indefinido": {
+   "es": "él sembró",
+   "lt": "jis pasėjo"
+  },
+  "imperfecto": {
+   "es": "él sembraba",
+   "lt": "jis sėjo"
+  },
+  "futuro": {
+   "es": "él sembrará",
+   "lt": "jis sės"
+  },
+  "subjuntivo": {
+   "es": "que él siembre",
+   "lt": "kad jis sėtų"
+  },
+  "participio": {
+   "es": "sembrado",
+   "lt": "pasėtas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sobresalir",
+   "lt": "išsiskirti • kyšoti"
+  },
+  "presente": {
+   "es": "yo sobresalgo · él sobresale",
+   "lt": "aš išsiskiriu · jis išsiskiria"
+  },
+  "indefinido": {
+   "es": "él sobresalió",
+   "lt": "jis išsiskyrė"
+  },
+  "imperfecto": {
+   "es": "él sobresalía",
+   "lt": "jis išsiskyrė"
+  },
+  "futuro": {
+   "es": "él sobresaldrá",
+   "lt": "jis išsiskirs"
+  },
+  "subjuntivo": {
+   "es": "que él sobresalga",
+   "lt": "kad jis išsiskirtų"
+  },
+  "participio": {
+   "es": "sobresalido",
+   "lt": "išsiskyręs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soltar",
+   "lt": "paleisti"
+  },
+  "presente": {
+   "es": "yo suelto · él suelta",
+   "lt": "aš paleidžiu · jis paleidžia"
+  },
+  "indefinido": {
+   "es": "él soltó",
+   "lt": "jis paleido"
+  },
+  "imperfecto": {
+   "es": "él soltaba",
+   "lt": "jis paleido"
+  },
+  "futuro": {
+   "es": "él soltará",
+   "lt": "jis paleis"
+  },
+  "subjuntivo": {
+   "es": "que él suelte",
+   "lt": "kad jis paleistų"
+  },
+  "participio": {
+   "es": "soltado",
+   "lt": "paleistas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sugerir",
+   "lt": "siūlyti • patarti"
+  },
+  "presente": {
+   "es": "yo sugiero · él sugiere",
+   "lt": "aš siūlau · jis siūlo"
+  },
+  "indefinido": {
+   "es": "él sugirió",
+   "lt": "jis pasiūlė"
+  },
+  "imperfecto": {
+   "es": "él sugería",
+   "lt": "jis siūlė"
+  },
+  "futuro": {
+   "es": "él sugerirá",
+   "lt": "jis siūlys"
+  },
+  "subjuntivo": {
+   "es": "que él sugiera",
+   "lt": "kad jis siūlytų"
+  },
+  "participio": {
+   "es": "sugerido",
+   "lt": "pasiūlytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "suscribirse",
+   "lt": "užsiprenumeruoti • užsiregistruoti"
+  },
+  "presente": {
+   "es": "yo me suscribo · él se suscribe",
+   "lt": "aš užsiprenumeruoju · jis užsiprenumeruoja"
+  },
+  "indefinido": {
+   "es": "él se suscribió",
+   "lt": "jis užsiprenumeravo"
+  },
+  "imperfecto": {
+   "es": "él se suscribía",
+   "lt": "jis užsiprenumeravo"
+  },
+  "futuro": {
+   "es": "él se suscribirá",
+   "lt": "jis užsiprenumeruos"
+  },
+  "subjuntivo": {
+   "es": "que él se suscriba",
+   "lt": "kad jis užsiprenumeruotų"
+  },
+  "participio": {
+   "es": "suscrito",
+   "lt": "užsiprenumeravęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sustituir",
+   "lt": "pakeisti"
+  },
+  "presente": {
+   "es": "yo sustituyo · él sustituye",
+   "lt": "aš pakeičiu · jis pakeičia"
+  },
+  "indefinido": {
+   "es": "él sustituyó",
+   "lt": "jis pakeitė"
+  },
+  "imperfecto": {
+   "es": "él sustituía",
+   "lt": "jis keitė"
+  },
+  "futuro": {
+   "es": "él sustituirá",
+   "lt": "jis pakeis"
+  },
+  "subjuntivo": {
+   "es": "que él sustituya",
+   "lt": "kad jis pakeistų"
+  },
+  "participio": {
+   "es": "sustituido",
+   "lt": "pakeistas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "temblar",
+   "lt": "drebėti"
+  },
+  "presente": {
+   "es": "yo tiemblo · él tiembla",
+   "lt": "aš drebu · jis dreba"
+  },
+  "indefinido": {
+   "es": "él tembló",
+   "lt": "jis sudrebėjo"
+  },
+  "imperfecto": {
+   "es": "él temblaba",
+   "lt": "jis drebėjo"
+  },
+  "futuro": {
+   "es": "él temblará",
+   "lt": "jis drebės"
+  },
+  "subjuntivo": {
+   "es": "que él tiemble",
+   "lt": "kad jis drebėtų"
+  },
+  "participio": {
+   "es": "temblado",
+   "lt": "drebėjęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tentar",
+   "lt": "gundyti • vilioti"
+  },
+  "presente": {
+   "es": "yo tiento · él tienta",
+   "lt": "aš gundau · jis gundo"
+  },
+  "indefinido": {
+   "es": "él tentó",
+   "lt": "jis sugundė"
+  },
+  "imperfecto": {
+   "es": "él tentaba",
+   "lt": "jis gundė"
+  },
+  "futuro": {
+   "es": "él tentará",
+   "lt": "jis gundys"
+  },
+  "subjuntivo": {
+   "es": "que él tiente",
+   "lt": "kad jis gundytų"
+  },
+  "participio": {
+   "es": "tentado",
+   "lt": "sugundytas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "torcer",
+   "lt": "pasukti • susukti"
+  },
+  "presente": {
+   "es": "yo tuerzo · él tuerce",
+   "lt": "aš suku · jis suka"
+  },
+  "indefinido": {
+   "es": "él torció",
+   "lt": "jis pasuko"
+  },
+  "imperfecto": {
+   "es": "él torcía",
+   "lt": "jis suko"
+  },
+  "futuro": {
+   "es": "él torcerá",
+   "lt": "jis suks"
+  },
+  "subjuntivo": {
+   "es": "que él tuerza",
+   "lt": "kad jis suktų"
+  },
+  "participio": {
+   "es": "torcido",
+   "lt": "susuktas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tostar",
+   "lt": "skrudinti • kepinti"
+  },
+  "presente": {
+   "es": "yo tuesto · él tuesta",
+   "lt": "aš skrudinu · jis skrudina"
+  },
+  "indefinido": {
+   "es": "él tostó",
+   "lt": "jis paskrudino"
+  },
+  "imperfecto": {
+   "es": "él tostaba",
+   "lt": "jis skrudino"
+  },
+  "futuro": {
+   "es": "él tostará",
+   "lt": "jis skrudins"
+  },
+  "subjuntivo": {
+   "es": "que él tueste",
+   "lt": "kad jis skrudintų"
+  },
+  "participio": {
+   "es": "tostado",
+   "lt": "paskrudintas"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tropezar",
+   "lt": "klupti • suklupti"
+  },
+  "presente": {
+   "es": "yo tropiezo · él tropieza",
+   "lt": "aš klumpu · jis klumpa"
+  },
+  "indefinido": {
+   "es": "él tropezó",
+   "lt": "jis suklupo"
+  },
+  "imperfecto": {
+   "es": "él tropezaba",
+   "lt": "jis klupo"
+  },
+  "futuro": {
+   "es": "él tropezará",
+   "lt": "jis klups"
+  },
+  "subjuntivo": {
+   "es": "que él tropiece",
+   "lt": "kad jis kluptų"
+  },
+  "participio": {
+   "es": "tropezado",
+   "lt": "suklupęs"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volcar",
+   "lt": "apversti"
+  },
+  "presente": {
+   "es": "yo vuelco · él vuelca",
+   "lt": "aš apverčiu · jis apverčia"
+  },
+  "indefinido": {
+   "es": "él volcó",
+   "lt": "jis apvertė"
+  },
+  "imperfecto": {
+   "es": "él volcaba",
+   "lt": "jis vertė"
+  },
+  "futuro": {
+   "es": "él volcará",
+   "lt": "jis apvers"
+  },
+  "subjuntivo": {
+   "es": "que él vuelque",
+   "lt": "kad jis apverstų"
+  },
+  "participio": {
+   "es": "volcado",
+   "lt": "apverstas"
+  }
+ }
+]
