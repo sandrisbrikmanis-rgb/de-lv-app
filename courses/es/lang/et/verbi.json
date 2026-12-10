@@ -1,0 +1,6302 @@
+[
+ {
+  "infinitivo": {
+   "es": "haber",
+   "et": "olema (abiverb) • olemas olema"
+  },
+  "presente": {
+   "es": "yo he · él hay",
+   "et": "ma olen (+ nud-kesksõna) · on olemas"
+  },
+  "indefinido": {
+   "es": "él hubo",
+   "et": "oli olemas"
+  },
+  "imperfecto": {
+   "es": "él había",
+   "et": "oli olemas"
+  },
+  "futuro": {
+   "es": "él habrá",
+   "et": "on olemas (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él haya",
+   "et": "et oleks olemas"
+  },
+  "participio": {
+   "es": "habido",
+   "et": "olnud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abrir",
+   "et": "avama"
+  },
+  "presente": {
+   "es": "yo abro · él abre",
+   "et": "ma avan · ta avab"
+  },
+  "indefinido": {
+   "es": "él abrió",
+   "et": "ta avas"
+  },
+  "imperfecto": {
+   "es": "él abría",
+   "et": "ta oli avamas"
+  },
+  "futuro": {
+   "es": "él abrirá",
+   "et": "ta avab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él abra",
+   "et": "et ta avaks"
+  },
+  "participio": {
+   "es": "abierto",
+   "et": "avatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "agradecer",
+   "et": "tänama • tänulik olema"
+  },
+  "presente": {
+   "es": "yo agradezco · él agradece",
+   "et": "ma tänan · ta tänab"
+  },
+  "indefinido": {
+   "es": "él agradeció",
+   "et": "ta tänas"
+  },
+  "imperfecto": {
+   "es": "él agradecía",
+   "et": "ta oli tänamas"
+  },
+  "futuro": {
+   "es": "él agradecerá",
+   "et": "ta tänab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él agradezca",
+   "et": "et ta tänaks"
+  },
+  "participio": {
+   "es": "agradecido",
+   "et": "tänatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cerrar",
+   "et": "sulgema"
+  },
+  "presente": {
+   "es": "yo cierro · él cierra",
+   "et": "ma sulgen · ta sulgeb"
+  },
+  "indefinido": {
+   "es": "él cerró",
+   "et": "ta sulges"
+  },
+  "imperfecto": {
+   "es": "él cerraba",
+   "et": "ta oli sulgemas"
+  },
+  "futuro": {
+   "es": "él cerrará",
+   "et": "ta sulgeb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él cierre",
+   "et": "et ta sulgeks"
+  },
+  "participio": {
+   "es": "cerrado",
+   "et": "suletud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comenzar",
+   "et": "alustama • algama"
+  },
+  "presente": {
+   "es": "yo comienzo · él comienza",
+   "et": "ma alustan · ta alustab"
+  },
+  "indefinido": {
+   "es": "él comenzó",
+   "et": "ta alustas"
+  },
+  "imperfecto": {
+   "es": "él comenzaba",
+   "et": "ta oli alustamas"
+  },
+  "futuro": {
+   "es": "él comenzará",
+   "et": "ta alustab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él comience",
+   "et": "et ta alustaks"
+  },
+  "participio": {
+   "es": "comenzado",
+   "et": "alustatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comer",
+   "et": "sööma"
+  },
+  "presente": {
+   "es": "yo como · él come",
+   "et": "ma söön · ta sööb"
+  },
+  "indefinido": {
+   "es": "él comió",
+   "et": "ta sõi"
+  },
+  "imperfecto": {
+   "es": "él comía",
+   "et": "ta oli söömas"
+  },
+  "futuro": {
+   "es": "él comerá",
+   "et": "ta sööb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él coma",
+   "et": "et ta sööks"
+  },
+  "participio": {
+   "es": "comido",
+   "et": "söödud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conocer",
+   "et": "tundma • tutvuma"
+  },
+  "presente": {
+   "es": "yo conozco · él conoce",
+   "et": "ma tunnen · ta tunneb"
+  },
+  "indefinido": {
+   "es": "él conoció",
+   "et": "ta tutvus"
+  },
+  "imperfecto": {
+   "es": "él conocía",
+   "et": "ta tundis"
+  },
+  "futuro": {
+   "es": "él conocerá",
+   "et": "ta tunneb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él conozca",
+   "et": "et ta tunneks"
+  },
+  "participio": {
+   "es": "conocido",
+   "et": "tuntud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conseguir",
+   "et": "saama • saavutama"
+  },
+  "presente": {
+   "es": "yo consigo · él consigue",
+   "et": "ma saavutan · ta saavutab"
+  },
+  "indefinido": {
+   "es": "él consiguió",
+   "et": "ta saavutas"
+  },
+  "imperfecto": {
+   "es": "él conseguía",
+   "et": "ta oli saavutamas"
+  },
+  "futuro": {
+   "es": "él conseguirá",
+   "et": "ta saavutab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él consiga",
+   "et": "et ta saavutaks"
+  },
+  "participio": {
+   "es": "conseguido",
+   "et": "saavutatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "costar",
+   "et": "maksma (hind)"
+  },
+  "presente": {
+   "es": "yo cuesto · él cuesta",
+   "et": "ma maksan · see maksab"
+  },
+  "indefinido": {
+   "es": "él costó",
+   "et": "see maksis"
+  },
+  "imperfecto": {
+   "es": "él costaba",
+   "et": "see maksis"
+  },
+  "futuro": {
+   "es": "él costará",
+   "et": "see maksab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él cueste",
+   "et": "et see maksaks"
+  },
+  "participio": {
+   "es": "costado",
+   "et": "maksnud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "creer",
+   "et": "uskuma • arvama"
+  },
+  "presente": {
+   "es": "yo creo · él cree",
+   "et": "ma usun · ta usub"
+  },
+  "indefinido": {
+   "es": "él creyó",
+   "et": "ta uskus"
+  },
+  "imperfecto": {
+   "es": "él creía",
+   "et": "ta uskus"
+  },
+  "futuro": {
+   "es": "él creerá",
+   "et": "ta usub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él crea",
+   "et": "et ta usuks"
+  },
+  "participio": {
+   "es": "creído",
+   "et": "usutud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dar",
+   "et": "andma"
+  },
+  "presente": {
+   "es": "yo doy · él da",
+   "et": "ma annan · ta annab"
+  },
+  "indefinido": {
+   "es": "él dio",
+   "et": "ta andis"
+  },
+  "imperfecto": {
+   "es": "él daba",
+   "et": "ta oli andmas"
+  },
+  "futuro": {
+   "es": "él dará",
+   "et": "ta annab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él dé",
+   "et": "et ta annaks"
+  },
+  "participio": {
+   "es": "dado",
+   "et": "antud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "decir",
+   "et": "ütlema"
+  },
+  "presente": {
+   "es": "yo digo · él dice",
+   "et": "ma ütlen · ta ütleb"
+  },
+  "indefinido": {
+   "es": "él dijo",
+   "et": "ta ütles"
+  },
+  "imperfecto": {
+   "es": "él decía",
+   "et": "ta oli ütlemas"
+  },
+  "futuro": {
+   "es": "él dirá",
+   "et": "ta ütleb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él diga",
+   "et": "et ta ütleks"
+  },
+  "participio": {
+   "es": "dicho",
+   "et": "öeldud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dormir",
+   "et": "magama"
+  },
+  "presente": {
+   "es": "yo duermo · él duerme",
+   "et": "ma magan · ta magab"
+  },
+  "indefinido": {
+   "es": "él durmió",
+   "et": "ta magas"
+  },
+  "imperfecto": {
+   "es": "él dormía",
+   "et": "ta oli magamas"
+  },
+  "futuro": {
+   "es": "él dormirá",
+   "et": "ta magab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él duerma",
+   "et": "et ta magaks"
+  },
+  "participio": {
+   "es": "dormido",
+   "et": "maganud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "empezar",
+   "et": "alustama • algama"
+  },
+  "presente": {
+   "es": "yo empiezo · él empieza",
+   "et": "ma alustan · ta alustab"
+  },
+  "indefinido": {
+   "es": "él empezó",
+   "et": "ta alustas"
+  },
+  "imperfecto": {
+   "es": "él empezaba",
+   "et": "ta oli alustamas"
+  },
+  "futuro": {
+   "es": "él empezará",
+   "et": "ta alustab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él empiece",
+   "et": "et ta alustaks"
+  },
+  "participio": {
+   "es": "empezado",
+   "et": "alustatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encontrar",
+   "et": "leidma • kohtama"
+  },
+  "presente": {
+   "es": "yo encuentro · él encuentra",
+   "et": "ma leian · ta leiab"
+  },
+  "indefinido": {
+   "es": "él encontró",
+   "et": "ta leidis"
+  },
+  "imperfecto": {
+   "es": "él encontraba",
+   "et": "ta oli leidmas"
+  },
+  "futuro": {
+   "es": "él encontrará",
+   "et": "ta leiab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él encuentre",
+   "et": "et ta leiaks"
+  },
+  "participio": {
+   "es": "encontrado",
+   "et": "leitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entender",
+   "et": "aru saama"
+  },
+  "presente": {
+   "es": "yo entiendo · él entiende",
+   "et": "ma saan aru · ta saab aru"
+  },
+  "indefinido": {
+   "es": "él entendió",
+   "et": "ta sai aru"
+  },
+  "imperfecto": {
+   "es": "él entendía",
+   "et": "ta sai aru"
+  },
+  "futuro": {
+   "es": "él entenderá",
+   "et": "ta saab aru (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él entienda",
+   "et": "et ta aru saaks"
+  },
+  "participio": {
+   "es": "entendido",
+   "et": "aru saadud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "escribir",
+   "et": "kirjutama"
+  },
+  "presente": {
+   "es": "yo escribo · él escribe",
+   "et": "ma kirjutan · ta kirjutab"
+  },
+  "indefinido": {
+   "es": "él escribió",
+   "et": "ta kirjutas"
+  },
+  "imperfecto": {
+   "es": "él escribía",
+   "et": "ta oli kirjutamas"
+  },
+  "futuro": {
+   "es": "él escribirá",
+   "et": "ta kirjutab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él escriba",
+   "et": "et ta kirjutaks"
+  },
+  "participio": {
+   "es": "escrito",
+   "et": "kirjutatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estar",
+   "et": "olema (asukoht, seisund)"
+  },
+  "presente": {
+   "es": "yo estoy · él está",
+   "et": "ma olen · ta on"
+  },
+  "indefinido": {
+   "es": "él estuvo",
+   "et": "ta oli"
+  },
+  "imperfecto": {
+   "es": "él estaba",
+   "et": "ta oli"
+  },
+  "futuro": {
+   "es": "él estará",
+   "et": "ta on (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él esté",
+   "et": "et ta oleks"
+  },
+  "participio": {
+   "es": "estado",
+   "et": "olnud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hablar",
+   "et": "rääkima"
+  },
+  "presente": {
+   "es": "yo hablo · él habla",
+   "et": "ma räägin · ta räägib"
+  },
+  "indefinido": {
+   "es": "él habló",
+   "et": "ta rääkis"
+  },
+  "imperfecto": {
+   "es": "él hablaba",
+   "et": "ta oli rääkimas"
+  },
+  "futuro": {
+   "es": "él hablará",
+   "et": "ta räägib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él hable",
+   "et": "et ta räägiks"
+  },
+  "participio": {
+   "es": "hablado",
+   "et": "räägitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hacer",
+   "et": "tegema"
+  },
+  "presente": {
+   "es": "yo hago · él hace",
+   "et": "ma teen · ta teeb"
+  },
+  "indefinido": {
+   "es": "él hizo",
+   "et": "ta tegi"
+  },
+  "imperfecto": {
+   "es": "él hacía",
+   "et": "ta oli tegemas"
+  },
+  "futuro": {
+   "es": "él hará",
+   "et": "ta teeb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él haga",
+   "et": "et ta teeks"
+  },
+  "participio": {
+   "es": "hecho",
+   "et": "tehtud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ir",
+   "et": "minema"
+  },
+  "presente": {
+   "es": "yo voy · él va",
+   "et": "ma lähen · ta läheb"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "et": "ta läks"
+  },
+  "imperfecto": {
+   "es": "él iba",
+   "et": "ta oli minemas"
+  },
+  "futuro": {
+   "es": "él irá",
+   "et": "ta läheb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él vaya",
+   "et": "et ta läheks"
+  },
+  "participio": {
+   "es": "ido",
+   "et": "läinud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "jugar",
+   "et": "mängima"
+  },
+  "presente": {
+   "es": "yo juego · él juega",
+   "et": "ma mängin · ta mängib"
+  },
+  "indefinido": {
+   "es": "él jugó",
+   "et": "ta mängis"
+  },
+  "imperfecto": {
+   "es": "él jugaba",
+   "et": "ta oli mängimas"
+  },
+  "futuro": {
+   "es": "él jugará",
+   "et": "ta mängib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él juegue",
+   "et": "et ta mängiks"
+  },
+  "participio": {
+   "es": "jugado",
+   "et": "mängitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "leer",
+   "et": "lugema"
+  },
+  "presente": {
+   "es": "yo leo · él lee",
+   "et": "ma loen · ta loeb"
+  },
+  "indefinido": {
+   "es": "él leyó",
+   "et": "ta luges"
+  },
+  "imperfecto": {
+   "es": "él leía",
+   "et": "ta oli lugemas"
+  },
+  "futuro": {
+   "es": "él leerá",
+   "et": "ta loeb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él lea",
+   "et": "et ta loeks"
+  },
+  "participio": {
+   "es": "leído",
+   "et": "loetud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "llover",
+   "et": "sadama (vihma)"
+  },
+  "presente": {
+   "es": "llueve",
+   "et": "sajab vihma"
+  },
+  "indefinido": {
+   "es": "llovió",
+   "et": "sadas vihma"
+  },
+  "imperfecto": {
+   "es": "llovía",
+   "et": "sadas vihma"
+  },
+  "futuro": {
+   "es": "lloverá",
+   "et": "sajab vihma (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que llueva",
+   "et": "et sajaks vihma"
+  },
+  "participio": {
+   "es": "llovido",
+   "et": "sadanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "nevar",
+   "et": "sadama (lund)"
+  },
+  "presente": {
+   "es": "nieva",
+   "et": "sajab lund"
+  },
+  "indefinido": {
+   "es": "nevó",
+   "et": "sadas lund"
+  },
+  "imperfecto": {
+   "es": "nevaba",
+   "et": "sadas lund"
+  },
+  "futuro": {
+   "es": "nevará",
+   "et": "sajab lund (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que nieve",
+   "et": "et sajaks lund"
+  },
+  "participio": {
+   "es": "nevado",
+   "et": "sadanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oír",
+   "et": "kuulma"
+  },
+  "presente": {
+   "es": "yo oigo · él oye",
+   "et": "ma kuulen · ta kuuleb"
+  },
+  "indefinido": {
+   "es": "él oyó",
+   "et": "ta kuulis"
+  },
+  "imperfecto": {
+   "es": "él oía",
+   "et": "ta kuulis"
+  },
+  "futuro": {
+   "es": "él oirá",
+   "et": "ta kuuleb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él oiga",
+   "et": "et ta kuuleks"
+  },
+  "participio": {
+   "es": "oído",
+   "et": "kuuldud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pedir",
+   "et": "paluma • tellima"
+  },
+  "presente": {
+   "es": "yo pido · él pide",
+   "et": "ma palun · ta palub"
+  },
+  "indefinido": {
+   "es": "él pidió",
+   "et": "ta palus"
+  },
+  "imperfecto": {
+   "es": "él pedía",
+   "et": "ta oli palumas"
+  },
+  "futuro": {
+   "es": "él pedirá",
+   "et": "ta palub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él pida",
+   "et": "et ta paluks"
+  },
+  "participio": {
+   "es": "pedido",
+   "et": "palutud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pensar",
+   "et": "mõtlema"
+  },
+  "presente": {
+   "es": "yo pienso · él piensa",
+   "et": "ma mõtlen · ta mõtleb"
+  },
+  "indefinido": {
+   "es": "él pensó",
+   "et": "ta mõtles"
+  },
+  "imperfecto": {
+   "es": "él pensaba",
+   "et": "ta oli mõtlemas"
+  },
+  "futuro": {
+   "es": "él pensará",
+   "et": "ta mõtleb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él piense",
+   "et": "et ta mõtleks"
+  },
+  "participio": {
+   "es": "pensado",
+   "et": "mõeldud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perder",
+   "et": "kaotama"
+  },
+  "presente": {
+   "es": "yo pierdo · él pierde",
+   "et": "ma kaotan · ta kaotab"
+  },
+  "indefinido": {
+   "es": "él perdió",
+   "et": "ta kaotas"
+  },
+  "imperfecto": {
+   "es": "él perdía",
+   "et": "ta oli kaotamas"
+  },
+  "futuro": {
+   "es": "él perderá",
+   "et": "ta kaotab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él pierda",
+   "et": "et ta kaotaks"
+  },
+  "participio": {
+   "es": "perdido",
+   "et": "kaotatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poder",
+   "et": "võima • suutma"
+  },
+  "presente": {
+   "es": "yo puedo · él puede",
+   "et": "ma võin · ta võib"
+  },
+  "indefinido": {
+   "es": "él pudo",
+   "et": "ta suutis"
+  },
+  "imperfecto": {
+   "es": "él podía",
+   "et": "ta võis"
+  },
+  "futuro": {
+   "es": "él podrá",
+   "et": "ta võib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él pueda",
+   "et": "et ta võiks"
+  },
+  "participio": {
+   "es": "podido",
+   "et": "võinud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poner",
+   "et": "panema"
+  },
+  "presente": {
+   "es": "yo pongo · él pone",
+   "et": "ma panen · ta paneb"
+  },
+  "indefinido": {
+   "es": "él puso",
+   "et": "ta pani"
+  },
+  "imperfecto": {
+   "es": "él ponía",
+   "et": "ta oli panemas"
+  },
+  "futuro": {
+   "es": "él pondrá",
+   "et": "ta paneb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él ponga",
+   "et": "et ta paneks"
+  },
+  "participio": {
+   "es": "puesto",
+   "et": "pandud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "probar",
+   "et": "proovima • maitsma"
+  },
+  "presente": {
+   "es": "yo pruebo · él prueba",
+   "et": "ma proovin · ta proovib"
+  },
+  "indefinido": {
+   "es": "él probó",
+   "et": "ta proovis"
+  },
+  "imperfecto": {
+   "es": "él probaba",
+   "et": "ta oli proovimas"
+  },
+  "futuro": {
+   "es": "él probará",
+   "et": "ta proovib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él pruebe",
+   "et": "et ta prooviks"
+  },
+  "participio": {
+   "es": "probado",
+   "et": "proovitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "querer",
+   "et": "tahtma • armastama"
+  },
+  "presente": {
+   "es": "yo quiero · él quiere",
+   "et": "ma tahan · ta tahab"
+  },
+  "indefinido": {
+   "es": "él quiso",
+   "et": "ta tahtis"
+  },
+  "imperfecto": {
+   "es": "él quería",
+   "et": "ta tahtis"
+  },
+  "futuro": {
+   "es": "él querrá",
+   "et": "ta tahab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él quiera",
+   "et": "et ta tahaks"
+  },
+  "participio": {
+   "es": "querido",
+   "et": "tahetud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reír",
+   "et": "naerma"
+  },
+  "presente": {
+   "es": "yo río · él ríe",
+   "et": "ma naeran · ta naerab"
+  },
+  "indefinido": {
+   "es": "él rio",
+   "et": "ta naeris"
+  },
+  "imperfecto": {
+   "es": "él reía",
+   "et": "ta oli naermas"
+  },
+  "futuro": {
+   "es": "él reirá",
+   "et": "ta naerab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él ría",
+   "et": "et ta naeraks"
+  },
+  "participio": {
+   "es": "reído",
+   "et": "naernud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "saber",
+   "et": "teadma • oskama"
+  },
+  "presente": {
+   "es": "yo sé · él sabe",
+   "et": "ma tean · ta teab"
+  },
+  "indefinido": {
+   "es": "él supo",
+   "et": "ta sai teada"
+  },
+  "imperfecto": {
+   "es": "él sabía",
+   "et": "ta teadis"
+  },
+  "futuro": {
+   "es": "él sabrá",
+   "et": "ta teab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él sepa",
+   "et": "et ta teaks"
+  },
+  "participio": {
+   "es": "sabido",
+   "et": "teatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ser",
+   "et": "olema"
+  },
+  "presente": {
+   "es": "yo soy · él es",
+   "et": "ma olen · ta on"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "et": "ta oli"
+  },
+  "imperfecto": {
+   "es": "él era",
+   "et": "ta oli"
+  },
+  "futuro": {
+   "es": "él será",
+   "et": "ta on (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él sea",
+   "et": "et ta oleks"
+  },
+  "participio": {
+   "es": "sido",
+   "et": "olnud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "servir",
+   "et": "teenima • kõlbama"
+  },
+  "presente": {
+   "es": "yo sirvo · él sirve",
+   "et": "ma teenin · ta teenib"
+  },
+  "indefinido": {
+   "es": "él sirvió",
+   "et": "ta teenis"
+  },
+  "imperfecto": {
+   "es": "él servía",
+   "et": "ta oli teenimas"
+  },
+  "futuro": {
+   "es": "él servirá",
+   "et": "ta teenib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él sirva",
+   "et": "et ta teeniks"
+  },
+  "participio": {
+   "es": "servido",
+   "et": "teenitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonreír",
+   "et": "naeratama"
+  },
+  "presente": {
+   "es": "yo sonrío · él sonríe",
+   "et": "ma naeratan · ta naeratab"
+  },
+  "indefinido": {
+   "es": "él sonrió",
+   "et": "ta naeratas"
+  },
+  "imperfecto": {
+   "es": "él sonreía",
+   "et": "ta oli naeratamas"
+  },
+  "futuro": {
+   "es": "él sonreirá",
+   "et": "ta naeratab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él sonría",
+   "et": "et ta naerataks"
+  },
+  "participio": {
+   "es": "sonreído",
+   "et": "naeratanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sostener",
+   "et": "hoidma • toetama"
+  },
+  "presente": {
+   "es": "yo sostengo · él sostiene",
+   "et": "ma hoian · ta hoiab"
+  },
+  "indefinido": {
+   "es": "él sostuvo",
+   "et": "ta hoidis"
+  },
+  "imperfecto": {
+   "es": "él sostenía",
+   "et": "ta oli hoidmas"
+  },
+  "futuro": {
+   "es": "él sostendrá",
+   "et": "ta hoiab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él sostenga",
+   "et": "et ta hoiaks"
+  },
+  "participio": {
+   "es": "sostenido",
+   "et": "hoitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tener",
+   "et": "(kellelgi) olema • omama"
+  },
+  "presente": {
+   "es": "yo tengo · él tiene",
+   "et": "mul on · tal on"
+  },
+  "indefinido": {
+   "es": "él tuvo",
+   "et": "tal oli"
+  },
+  "imperfecto": {
+   "es": "él tenía",
+   "et": "tal oli"
+  },
+  "futuro": {
+   "es": "él tendrá",
+   "et": "tal on (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él tenga",
+   "et": "et tal oleks"
+  },
+  "participio": {
+   "es": "tenido",
+   "et": "olnud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traer",
+   "et": "tooma"
+  },
+  "presente": {
+   "es": "yo traigo · él trae",
+   "et": "ma toon · ta toob"
+  },
+  "indefinido": {
+   "es": "él trajo",
+   "et": "ta tõi"
+  },
+  "imperfecto": {
+   "es": "él traía",
+   "et": "ta oli toomas"
+  },
+  "futuro": {
+   "es": "él traerá",
+   "et": "ta toob (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él traiga",
+   "et": "et ta tooks"
+  },
+  "participio": {
+   "es": "traído",
+   "et": "toodud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "transferir",
+   "et": "üle kandma"
+  },
+  "presente": {
+   "es": "yo transfiero · él transfiere",
+   "et": "ma kannan üle · ta kannab üle"
+  },
+  "indefinido": {
+   "es": "él transfirió",
+   "et": "ta kandis üle"
+  },
+  "imperfecto": {
+   "es": "él transfería",
+   "et": "ta oli üle kandmas"
+  },
+  "futuro": {
+   "es": "él transferirá",
+   "et": "ta kannab üle (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él transfiera",
+   "et": "et ta üle kannaks"
+  },
+  "participio": {
+   "es": "transferido",
+   "et": "üle kantud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "venir",
+   "et": "tulema"
+  },
+  "presente": {
+   "es": "yo vengo · él viene",
+   "et": "ma tulen · ta tuleb"
+  },
+  "indefinido": {
+   "es": "él vino",
+   "et": "ta tuli"
+  },
+  "imperfecto": {
+   "es": "él venía",
+   "et": "ta oli tulemas"
+  },
+  "futuro": {
+   "es": "él vendrá",
+   "et": "ta tuleb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él venga",
+   "et": "et ta tuleks"
+  },
+  "participio": {
+   "es": "venido",
+   "et": "tulnud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ver",
+   "et": "nägema"
+  },
+  "presente": {
+   "es": "yo veo · él ve",
+   "et": "ma näen · ta näeb"
+  },
+  "indefinido": {
+   "es": "él vio",
+   "et": "ta nägi"
+  },
+  "imperfecto": {
+   "es": "él veía",
+   "et": "ta oli nägemas"
+  },
+  "futuro": {
+   "es": "él verá",
+   "et": "ta näeb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él vea",
+   "et": "et ta näeks"
+  },
+  "participio": {
+   "es": "visto",
+   "et": "nähtud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vivir",
+   "et": "elama"
+  },
+  "presente": {
+   "es": "yo vivo · él vive",
+   "et": "ma elan · ta elab"
+  },
+  "indefinido": {
+   "es": "él vivió",
+   "et": "ta elas"
+  },
+  "imperfecto": {
+   "es": "él vivía",
+   "et": "ta oli elamas"
+  },
+  "futuro": {
+   "es": "él vivirá",
+   "et": "ta elab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él viva",
+   "et": "et ta elaks"
+  },
+  "participio": {
+   "es": "vivido",
+   "et": "elanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volar",
+   "et": "lendama"
+  },
+  "presente": {
+   "es": "yo vuelo · él vuela",
+   "et": "ma lendan · ta lendab"
+  },
+  "indefinido": {
+   "es": "él voló",
+   "et": "ta lendas"
+  },
+  "imperfecto": {
+   "es": "él volaba",
+   "et": "ta oli lendamas"
+  },
+  "futuro": {
+   "es": "él volará",
+   "et": "ta lendab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él vuele",
+   "et": "et ta lendaks"
+  },
+  "participio": {
+   "es": "volado",
+   "et": "lennanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "advertir",
+   "et": "hoiatama • märkama"
+  },
+  "presente": {
+   "es": "yo advierto · él advierte",
+   "et": "ma hoiatan · ta hoiatab"
+  },
+  "indefinido": {
+   "es": "él advirtió",
+   "et": "ta hoiatas"
+  },
+  "imperfecto": {
+   "es": "él advertía",
+   "et": "ta oli hoiatamas"
+  },
+  "futuro": {
+   "es": "él advertirá",
+   "et": "ta hoiatab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él advierta",
+   "et": "et ta hoiataks"
+  },
+  "participio": {
+   "es": "advertido",
+   "et": "hoiatatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aparecer",
+   "et": "ilmuma"
+  },
+  "presente": {
+   "es": "yo aparezco · él aparece",
+   "et": "ma ilmun · ta ilmub"
+  },
+  "indefinido": {
+   "es": "él apareció",
+   "et": "ta ilmus"
+  },
+  "imperfecto": {
+   "es": "él aparecía",
+   "et": "ta oli ilmumas"
+  },
+  "futuro": {
+   "es": "él aparecerá",
+   "et": "ta ilmub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él aparezca",
+   "et": "et ta ilmuks"
+  },
+  "participio": {
+   "es": "aparecido",
+   "et": "ilmunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atender",
+   "et": "teenindama • tegelema"
+  },
+  "presente": {
+   "es": "yo atiendo · él atiende",
+   "et": "ma teenindan · ta teenindab"
+  },
+  "indefinido": {
+   "es": "él atendió",
+   "et": "ta teenindas"
+  },
+  "imperfecto": {
+   "es": "él atendía",
+   "et": "ta oli teenindamas"
+  },
+  "futuro": {
+   "es": "él atenderá",
+   "et": "ta teenindab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él atienda",
+   "et": "et ta teenindaks"
+  },
+  "participio": {
+   "es": "atendido",
+   "et": "teenindatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "avergonzarse",
+   "et": "häbenema"
+  },
+  "presente": {
+   "es": "yo me avergüenzo · él se avergüenza",
+   "et": "ma häbenen · ta häbeneb"
+  },
+  "indefinido": {
+   "es": "él se avergonzó",
+   "et": "ta häbenes"
+  },
+  "imperfecto": {
+   "es": "él se avergonzaba",
+   "et": "ta häbenes"
+  },
+  "futuro": {
+   "es": "él se avergonzará",
+   "et": "ta häbeneb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se avergüence",
+   "et": "et ta häbeneks"
+  },
+  "participio": {
+   "es": "avergonzado",
+   "et": "häbenenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "caer",
+   "et": "kukkuma"
+  },
+  "presente": {
+   "es": "yo caigo · él cae",
+   "et": "ma kukun · ta kukub"
+  },
+  "indefinido": {
+   "es": "él cayó",
+   "et": "ta kukkus"
+  },
+  "imperfecto": {
+   "es": "él caía",
+   "et": "ta oli kukkumas"
+  },
+  "futuro": {
+   "es": "él caerá",
+   "et": "ta kukub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él caiga",
+   "et": "et ta kukuks"
+  },
+  "participio": {
+   "es": "caído",
+   "et": "kukkunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "calentar",
+   "et": "soojendama"
+  },
+  "presente": {
+   "es": "yo caliento · él calienta",
+   "et": "ma soojendan · ta soojendab"
+  },
+  "indefinido": {
+   "es": "él calentó",
+   "et": "ta soojendas"
+  },
+  "imperfecto": {
+   "es": "él calentaba",
+   "et": "ta oli soojendamas"
+  },
+  "futuro": {
+   "es": "él calentará",
+   "et": "ta soojendab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él caliente",
+   "et": "et ta soojendaks"
+  },
+  "participio": {
+   "es": "calentado",
+   "et": "soojendatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "colgar",
+   "et": "riputama • toru ära panema"
+  },
+  "presente": {
+   "es": "yo cuelgo · él cuelga",
+   "et": "ma riputan · ta riputab"
+  },
+  "indefinido": {
+   "es": "él colgó",
+   "et": "ta riputas"
+  },
+  "imperfecto": {
+   "es": "él colgaba",
+   "et": "ta oli riputamas"
+  },
+  "futuro": {
+   "es": "él colgará",
+   "et": "ta riputab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él cuelgue",
+   "et": "et ta riputaks"
+  },
+  "participio": {
+   "es": "colgado",
+   "et": "riputatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comprobar",
+   "et": "kontrollima"
+  },
+  "presente": {
+   "es": "yo compruebo · él comprueba",
+   "et": "ma kontrollin · ta kontrollib"
+  },
+  "indefinido": {
+   "es": "él comprobó",
+   "et": "ta kontrollis"
+  },
+  "imperfecto": {
+   "es": "él comprobaba",
+   "et": "ta oli kontrollimas"
+  },
+  "futuro": {
+   "es": "él comprobará",
+   "et": "ta kontrollib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él compruebe",
+   "et": "et ta kontrolliks"
+  },
+  "participio": {
+   "es": "comprobado",
+   "et": "kontrollitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concluir",
+   "et": "lõpetama • järeldama"
+  },
+  "presente": {
+   "es": "yo concluyo · él concluye",
+   "et": "ma lõpetan · ta lõpetab"
+  },
+  "indefinido": {
+   "es": "él concluyó",
+   "et": "ta lõpetas"
+  },
+  "imperfecto": {
+   "es": "él concluía",
+   "et": "ta oli lõpetamas"
+  },
+  "futuro": {
+   "es": "él concluirá",
+   "et": "ta lõpetab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él concluya",
+   "et": "et ta lõpetaks"
+  },
+  "participio": {
+   "es": "concluido",
+   "et": "lõpetatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conducir",
+   "et": "(autot) juhtima • juhtima"
+  },
+  "presente": {
+   "es": "yo conduzco · él conduce",
+   "et": "ma juhin · ta juhib"
+  },
+  "indefinido": {
+   "es": "él condujo",
+   "et": "ta juhtis"
+  },
+  "imperfecto": {
+   "es": "él conducía",
+   "et": "ta oli juhtimas"
+  },
+  "futuro": {
+   "es": "él conducirá",
+   "et": "ta juhib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él conduzca",
+   "et": "et ta juhiks"
+  },
+  "participio": {
+   "es": "conducido",
+   "et": "juhitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "construir",
+   "et": "ehitama"
+  },
+  "presente": {
+   "es": "yo construyo · él construye",
+   "et": "ma ehitan · ta ehitab"
+  },
+  "indefinido": {
+   "es": "él construyó",
+   "et": "ta ehitas"
+  },
+  "imperfecto": {
+   "es": "él construía",
+   "et": "ta oli ehitamas"
+  },
+  "futuro": {
+   "es": "él construirá",
+   "et": "ta ehitab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él construya",
+   "et": "et ta ehitaks"
+  },
+  "participio": {
+   "es": "construido",
+   "et": "ehitatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contar",
+   "et": "jutustama • loendama"
+  },
+  "presente": {
+   "es": "yo cuento · él cuenta",
+   "et": "ma jutustan · ta jutustab"
+  },
+  "indefinido": {
+   "es": "él contó",
+   "et": "ta jutustas"
+  },
+  "imperfecto": {
+   "es": "él contaba",
+   "et": "ta oli jutustamas"
+  },
+  "futuro": {
+   "es": "él contará",
+   "et": "ta jutustab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él cuente",
+   "et": "et ta jutustaks"
+  },
+  "participio": {
+   "es": "contado",
+   "et": "jutustatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "crecer",
+   "et": "kasvama"
+  },
+  "presente": {
+   "es": "yo crezco · él crece",
+   "et": "ma kasvan · ta kasvab"
+  },
+  "indefinido": {
+   "es": "él creció",
+   "et": "ta kasvas"
+  },
+  "imperfecto": {
+   "es": "él crecía",
+   "et": "ta oli kasvamas"
+  },
+  "futuro": {
+   "es": "él crecerá",
+   "et": "ta kasvab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él crezca",
+   "et": "et ta kasvaks"
+  },
+  "participio": {
+   "es": "crecido",
+   "et": "kasvanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desaparecer",
+   "et": "kaduma"
+  },
+  "presente": {
+   "es": "yo desaparezco · él desaparece",
+   "et": "ma kaon · ta kaob"
+  },
+  "indefinido": {
+   "es": "él desapareció",
+   "et": "ta kadus"
+  },
+  "imperfecto": {
+   "es": "él desaparecía",
+   "et": "ta oli kadumas"
+  },
+  "futuro": {
+   "es": "él desaparecerá",
+   "et": "ta kaob (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él desaparezca",
+   "et": "et ta kaoks"
+  },
+  "participio": {
+   "es": "desaparecido",
+   "et": "kadunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "describir",
+   "et": "kirjeldama"
+  },
+  "presente": {
+   "es": "yo describo · él describe",
+   "et": "ma kirjeldan · ta kirjeldab"
+  },
+  "indefinido": {
+   "es": "él describió",
+   "et": "ta kirjeldas"
+  },
+  "imperfecto": {
+   "es": "él describía",
+   "et": "ta oli kirjeldamas"
+  },
+  "futuro": {
+   "es": "él describirá",
+   "et": "ta kirjeldab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él describa",
+   "et": "et ta kirjeldaks"
+  },
+  "participio": {
+   "es": "descrito",
+   "et": "kirjeldatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descubrir",
+   "et": "avastama"
+  },
+  "presente": {
+   "es": "yo descubro · él descubre",
+   "et": "ma avastan · ta avastab"
+  },
+  "indefinido": {
+   "es": "él descubrió",
+   "et": "ta avastas"
+  },
+  "imperfecto": {
+   "es": "él descubría",
+   "et": "ta oli avastamas"
+  },
+  "futuro": {
+   "es": "él descubrirá",
+   "et": "ta avastab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él descubra",
+   "et": "et ta avastaks"
+  },
+  "participio": {
+   "es": "descubierto",
+   "et": "avastatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenterrar",
+   "et": "välja kaevama"
+  },
+  "presente": {
+   "es": "yo desentierro · él desentierra",
+   "et": "ma kaevan välja · ta kaevab välja"
+  },
+  "indefinido": {
+   "es": "él desenterró",
+   "et": "ta kaevas välja"
+  },
+  "imperfecto": {
+   "es": "él desenterraba",
+   "et": "ta oli välja kaevamas"
+  },
+  "futuro": {
+   "es": "él desenterrará",
+   "et": "ta kaevab välja (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él desentierre",
+   "et": "et ta välja kaevaks"
+  },
+  "participio": {
+   "es": "desenterrado",
+   "et": "välja kaevatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despedirse",
+   "et": "hüvasti jätma"
+  },
+  "presente": {
+   "es": "yo me despido · él se despide",
+   "et": "ma jätan hüvasti · ta jätab hüvasti"
+  },
+  "indefinido": {
+   "es": "él se despidió",
+   "et": "ta jättis hüvasti"
+  },
+  "imperfecto": {
+   "es": "él se despedía",
+   "et": "ta oli hüvasti jätmas"
+  },
+  "futuro": {
+   "es": "él se despedirá",
+   "et": "ta jätab hüvasti (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se despida",
+   "et": "et ta hüvasti jätaks"
+  },
+  "participio": {
+   "es": "despedido",
+   "et": "hüvasti jätnud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despertar",
+   "et": "äratama"
+  },
+  "presente": {
+   "es": "yo despierto · él despierta",
+   "et": "ma äratan · ta äratab"
+  },
+  "indefinido": {
+   "es": "él despertó",
+   "et": "ta äratas"
+  },
+  "imperfecto": {
+   "es": "él despertaba",
+   "et": "ta oli äratamas"
+  },
+  "futuro": {
+   "es": "él despertará",
+   "et": "ta äratab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él despierte",
+   "et": "et ta ärataks"
+  },
+  "participio": {
+   "es": "despertado",
+   "et": "äratatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desvestirse",
+   "et": "lahti riietuma"
+  },
+  "presente": {
+   "es": "yo me desvisto · él se desviste",
+   "et": "ma riietun lahti · ta riietub lahti"
+  },
+  "indefinido": {
+   "es": "él se desvistió",
+   "et": "ta riietus lahti"
+  },
+  "imperfecto": {
+   "es": "él se desvestía",
+   "et": "ta oli lahti riietumas"
+  },
+  "futuro": {
+   "es": "él se desvestirá",
+   "et": "ta riietub lahti (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se desvista",
+   "et": "et ta lahti riietuks"
+  },
+  "participio": {
+   "es": "desvestido",
+   "et": "lahti riietunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "detener",
+   "et": "peatama • kinni pidama"
+  },
+  "presente": {
+   "es": "yo detengo · él detiene",
+   "et": "ma peatan · ta peatab"
+  },
+  "indefinido": {
+   "es": "él detuvo",
+   "et": "ta peatas"
+  },
+  "imperfecto": {
+   "es": "él detenía",
+   "et": "ta oli peatamas"
+  },
+  "futuro": {
+   "es": "él detendrá",
+   "et": "ta peatab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él detenga",
+   "et": "et ta peataks"
+  },
+  "participio": {
+   "es": "detenido",
+   "et": "peatatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "devolver",
+   "et": "tagasi andma"
+  },
+  "presente": {
+   "es": "yo devuelvo · él devuelve",
+   "et": "ma annan tagasi · ta annab tagasi"
+  },
+  "indefinido": {
+   "es": "él devolvió",
+   "et": "ta andis tagasi"
+  },
+  "imperfecto": {
+   "es": "él devolvía",
+   "et": "ta oli tagasi andmas"
+  },
+  "futuro": {
+   "es": "él devolverá",
+   "et": "ta annab tagasi (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él devuelva",
+   "et": "et ta tagasi annaks"
+  },
+  "participio": {
+   "es": "devuelto",
+   "et": "tagasi antud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "disolver",
+   "et": "lahustama • laiali saatma"
+  },
+  "presente": {
+   "es": "yo disuelvo · él disuelve",
+   "et": "ma lahustan · ta lahustab"
+  },
+  "indefinido": {
+   "es": "él disolvió",
+   "et": "ta lahustas"
+  },
+  "imperfecto": {
+   "es": "él disolvía",
+   "et": "ta oli lahustamas"
+  },
+  "futuro": {
+   "es": "él disolverá",
+   "et": "ta lahustab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él disuelva",
+   "et": "et ta lahustaks"
+  },
+  "participio": {
+   "es": "disuelto",
+   "et": "lahustatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "doler",
+   "et": "valutama • haiget tegema"
+  },
+  "presente": {
+   "es": "le duele",
+   "et": "tal valutab"
+  },
+  "indefinido": {
+   "es": "le dolió",
+   "et": "tal valutas"
+  },
+  "imperfecto": {
+   "es": "le dolía",
+   "et": "tal valutas"
+  },
+  "futuro": {
+   "es": "le dolerá",
+   "et": "tal valutab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que le duela",
+   "et": "et tal valutaks"
+  },
+  "participio": {
+   "es": "dolido",
+   "et": "valutanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "elegir",
+   "et": "valima"
+  },
+  "presente": {
+   "es": "yo elijo · él elige",
+   "et": "ma valin · ta valib"
+  },
+  "indefinido": {
+   "es": "él eligió",
+   "et": "ta valis"
+  },
+  "imperfecto": {
+   "es": "él elegía",
+   "et": "ta oli valimas"
+  },
+  "futuro": {
+   "es": "él elegirá",
+   "et": "ta valib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él elija",
+   "et": "et ta valiks"
+  },
+  "participio": {
+   "es": "elegido",
+   "et": "valitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encender",
+   "et": "süütama • sisse lülitama"
+  },
+  "presente": {
+   "es": "yo enciendo · él enciende",
+   "et": "ma süütan · ta süütab"
+  },
+  "indefinido": {
+   "es": "él encendió",
+   "et": "ta süütas"
+  },
+  "imperfecto": {
+   "es": "él encendía",
+   "et": "ta oli süütamas"
+  },
+  "futuro": {
+   "es": "él encenderá",
+   "et": "ta süütab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él encienda",
+   "et": "et ta süütaks"
+  },
+  "participio": {
+   "es": "encendido",
+   "et": "süüdatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entumecerse",
+   "et": "kangestuma • tuimaks minema"
+  },
+  "presente": {
+   "es": "yo me entumezco · él se entumece",
+   "et": "ma kangestun · ta kangestub"
+  },
+  "indefinido": {
+   "es": "él se entumeció",
+   "et": "ta kangestus"
+  },
+  "imperfecto": {
+   "es": "él se entumecía",
+   "et": "ta oli kangestumas"
+  },
+  "futuro": {
+   "es": "él se entumecerá",
+   "et": "ta kangestub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se entumezca",
+   "et": "et ta kangestuks"
+  },
+  "participio": {
+   "es": "entumecido",
+   "et": "kangestunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esclarecer",
+   "et": "selgitama • välja selgitama"
+  },
+  "presente": {
+   "es": "yo esclarezco · él esclarece",
+   "et": "ma selgitan · ta selgitab"
+  },
+  "indefinido": {
+   "es": "él esclareció",
+   "et": "ta selgitas"
+  },
+  "imperfecto": {
+   "es": "él esclarecía",
+   "et": "ta oli selgitamas"
+  },
+  "futuro": {
+   "es": "él esclarecerá",
+   "et": "ta selgitab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él esclarezca",
+   "et": "et ta selgitaks"
+  },
+  "participio": {
+   "es": "esclarecido",
+   "et": "selgitatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "florecer",
+   "et": "õitsema"
+  },
+  "presente": {
+   "es": "yo florezco · él florece",
+   "et": "ma õitsen · see õitseb"
+  },
+  "indefinido": {
+   "es": "él floreció",
+   "et": "see õitses"
+  },
+  "imperfecto": {
+   "es": "él florecía",
+   "et": "see oli õitsemas"
+  },
+  "futuro": {
+   "es": "él florecerá",
+   "et": "see õitseb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él florezca",
+   "et": "et see õitseks"
+  },
+  "participio": {
+   "es": "florecido",
+   "et": "õitsenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "forzar",
+   "et": "sundima • lahti murdma"
+  },
+  "presente": {
+   "es": "yo fuerzo · él fuerza",
+   "et": "ma sunnin · ta sunnib"
+  },
+  "indefinido": {
+   "es": "él forzó",
+   "et": "ta sundis"
+  },
+  "imperfecto": {
+   "es": "él forzaba",
+   "et": "ta oli sundimas"
+  },
+  "futuro": {
+   "es": "él forzará",
+   "et": "ta sunnib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él fuerce",
+   "et": "et ta sunniks"
+  },
+  "participio": {
+   "es": "forzado",
+   "et": "sunnitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imponer",
+   "et": "peale suruma • kehtestama"
+  },
+  "presente": {
+   "es": "yo impongo · él impone",
+   "et": "ma surun peale · ta surub peale"
+  },
+  "indefinido": {
+   "es": "él impuso",
+   "et": "ta surus peale"
+  },
+  "imperfecto": {
+   "es": "él imponía",
+   "et": "ta oli peale surumas"
+  },
+  "futuro": {
+   "es": "él impondrá",
+   "et": "ta surub peale (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él imponga",
+   "et": "et ta peale suruks"
+  },
+  "participio": {
+   "es": "impuesto",
+   "et": "peale surutud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "inscribir",
+   "et": "registreerima • kirja panema"
+  },
+  "presente": {
+   "es": "yo inscribo · él inscribe",
+   "et": "ma registreerin · ta registreerib"
+  },
+  "indefinido": {
+   "es": "él inscribió",
+   "et": "ta registreeris"
+  },
+  "imperfecto": {
+   "es": "él inscribía",
+   "et": "ta oli registreerimas"
+  },
+  "futuro": {
+   "es": "él inscribirá",
+   "et": "ta registreerib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él inscriba",
+   "et": "et ta registreeriks"
+  },
+  "participio": {
+   "es": "inscrito",
+   "et": "registreeritud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "lucir",
+   "et": "särama • uhkeldama"
+  },
+  "presente": {
+   "es": "yo luzco · él luce",
+   "et": "ma säran · ta särab"
+  },
+  "indefinido": {
+   "es": "él lució",
+   "et": "ta säras"
+  },
+  "imperfecto": {
+   "es": "él lucía",
+   "et": "ta oli säramas"
+  },
+  "futuro": {
+   "es": "él lucirá",
+   "et": "ta särab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él luzca",
+   "et": "et ta säraks"
+  },
+  "participio": {
+   "es": "lucido",
+   "et": "säranud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "medir",
+   "et": "mõõtma"
+  },
+  "presente": {
+   "es": "yo mido · él mide",
+   "et": "ma mõõdan · ta mõõdab"
+  },
+  "indefinido": {
+   "es": "él midió",
+   "et": "ta mõõtis"
+  },
+  "imperfecto": {
+   "es": "él medía",
+   "et": "ta oli mõõtmas"
+  },
+  "futuro": {
+   "es": "él medirá",
+   "et": "ta mõõdab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él mida",
+   "et": "et ta mõõdaks"
+  },
+  "participio": {
+   "es": "medido",
+   "et": "mõõdetud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mentir",
+   "et": "valetama"
+  },
+  "presente": {
+   "es": "yo miento · él miente",
+   "et": "ma valetan · ta valetab"
+  },
+  "indefinido": {
+   "es": "él mintió",
+   "et": "ta valetas"
+  },
+  "imperfecto": {
+   "es": "él mentía",
+   "et": "ta oli valetamas"
+  },
+  "futuro": {
+   "es": "él mentirá",
+   "et": "ta valetab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él mienta",
+   "et": "et ta valetaks"
+  },
+  "participio": {
+   "es": "mentido",
+   "et": "valetanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morder",
+   "et": "hammustama"
+  },
+  "presente": {
+   "es": "yo muerdo · él muerde",
+   "et": "ma hammustan · ta hammustab"
+  },
+  "indefinido": {
+   "es": "él mordió",
+   "et": "ta hammustas"
+  },
+  "imperfecto": {
+   "es": "él mordía",
+   "et": "ta oli hammustamas"
+  },
+  "futuro": {
+   "es": "él morderá",
+   "et": "ta hammustab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él muerda",
+   "et": "et ta hammustaks"
+  },
+  "participio": {
+   "es": "mordido",
+   "et": "hammustatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morir",
+   "et": "surema"
+  },
+  "presente": {
+   "es": "yo muero · él muere",
+   "et": "ma suren · ta sureb"
+  },
+  "indefinido": {
+   "es": "él murió",
+   "et": "ta suri"
+  },
+  "imperfecto": {
+   "es": "él moría",
+   "et": "ta oli suremas"
+  },
+  "futuro": {
+   "es": "él morirá",
+   "et": "ta sureb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él muera",
+   "et": "et ta sureks"
+  },
+  "participio": {
+   "es": "muerto",
+   "et": "surnud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mostrar",
+   "et": "näitama"
+  },
+  "presente": {
+   "es": "yo muestro · él muestra",
+   "et": "ma näitan · ta näitab"
+  },
+  "indefinido": {
+   "es": "él mostró",
+   "et": "ta näitas"
+  },
+  "imperfecto": {
+   "es": "él mostraba",
+   "et": "ta oli näitamas"
+  },
+  "futuro": {
+   "es": "él mostrará",
+   "et": "ta näitab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él muestre",
+   "et": "et ta näitaks"
+  },
+  "participio": {
+   "es": "mostrado",
+   "et": "näidatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oler",
+   "et": "haistma • lõhnama"
+  },
+  "presente": {
+   "es": "yo huelo · él huele",
+   "et": "ma haistan · ta haistab"
+  },
+  "indefinido": {
+   "es": "él olió",
+   "et": "ta haistis"
+  },
+  "imperfecto": {
+   "es": "él olía",
+   "et": "ta haistis"
+  },
+  "futuro": {
+   "es": "él olerá",
+   "et": "ta haistab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él huela",
+   "et": "et ta haistaks"
+  },
+  "participio": {
+   "es": "olido",
+   "et": "haistetud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "parecer",
+   "et": "tunduma • näima"
+  },
+  "presente": {
+   "es": "yo parezco · él parece",
+   "et": "ma tundun · ta tundub"
+  },
+  "indefinido": {
+   "es": "él pareció",
+   "et": "ta tundus"
+  },
+  "imperfecto": {
+   "es": "él parecía",
+   "et": "ta tundus"
+  },
+  "futuro": {
+   "es": "él parecerá",
+   "et": "ta tundub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él parezca",
+   "et": "et ta tunduks"
+  },
+  "participio": {
+   "es": "parecido",
+   "et": "tundunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pertenecer",
+   "et": "kuuluma"
+  },
+  "presente": {
+   "es": "yo pertenezco · él pertenece",
+   "et": "ma kuulun · ta kuulub"
+  },
+  "indefinido": {
+   "es": "él perteneció",
+   "et": "ta kuulus"
+  },
+  "imperfecto": {
+   "es": "él pertenecía",
+   "et": "ta kuulus"
+  },
+  "futuro": {
+   "es": "él pertenecerá",
+   "et": "ta kuulub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él pertenezca",
+   "et": "et ta kuuluks"
+  },
+  "participio": {
+   "es": "pertenecido",
+   "et": "kuulunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "plegar",
+   "et": "voltima • kokku murdma"
+  },
+  "presente": {
+   "es": "yo pliego · él pliega",
+   "et": "ma voldin · ta voldib"
+  },
+  "indefinido": {
+   "es": "él plegó",
+   "et": "ta voltis"
+  },
+  "imperfecto": {
+   "es": "él plegaba",
+   "et": "ta oli voltimas"
+  },
+  "futuro": {
+   "es": "él plegará",
+   "et": "ta voldib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él pliegue",
+   "et": "et ta voldiks"
+  },
+  "participio": {
+   "es": "plegado",
+   "et": "volditud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poseer",
+   "et": "omama"
+  },
+  "presente": {
+   "es": "yo poseo · él posee",
+   "et": "ma oman · ta omab"
+  },
+  "indefinido": {
+   "es": "él poseyó",
+   "et": "ta omas"
+  },
+  "imperfecto": {
+   "es": "él poseía",
+   "et": "ta omas"
+  },
+  "futuro": {
+   "es": "él poseerá",
+   "et": "ta omab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él posea",
+   "et": "et ta omaks"
+  },
+  "participio": {
+   "es": "poseído",
+   "et": "omatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "posponer",
+   "et": "edasi lükkama"
+  },
+  "presente": {
+   "es": "yo pospongo · él pospone",
+   "et": "ma lükkan edasi · ta lükkab edasi"
+  },
+  "indefinido": {
+   "es": "él pospuso",
+   "et": "ta lükkas edasi"
+  },
+  "imperfecto": {
+   "es": "él posponía",
+   "et": "ta oli edasi lükkamas"
+  },
+  "futuro": {
+   "es": "él pospondrá",
+   "et": "ta lükkab edasi (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él posponga",
+   "et": "et ta edasi lükkaks"
+  },
+  "participio": {
+   "es": "pospuesto",
+   "et": "edasi lükatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prohibir",
+   "et": "keelama"
+  },
+  "presente": {
+   "es": "yo prohíbo · él prohíbe",
+   "et": "ma keelan · ta keelab"
+  },
+  "indefinido": {
+   "es": "él prohibió",
+   "et": "ta keelas"
+  },
+  "imperfecto": {
+   "es": "él prohibía",
+   "et": "ta oli keelamas"
+  },
+  "futuro": {
+   "es": "él prohibirá",
+   "et": "ta keelab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él prohíba",
+   "et": "et ta keelaks"
+  },
+  "participio": {
+   "es": "prohibido",
+   "et": "keelatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recalentar",
+   "et": "üles soojendama"
+  },
+  "presente": {
+   "es": "yo recaliento · él recalienta",
+   "et": "ma soojendan üles · ta soojendab üles"
+  },
+  "indefinido": {
+   "es": "él recalentó",
+   "et": "ta soojendas üles"
+  },
+  "imperfecto": {
+   "es": "él recalentaba",
+   "et": "ta oli üles soojendamas"
+  },
+  "futuro": {
+   "es": "él recalentará",
+   "et": "ta soojendab üles (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él recaliente",
+   "et": "et ta üles soojendaks"
+  },
+  "participio": {
+   "es": "recalentado",
+   "et": "üles soojendatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recomendar",
+   "et": "soovitama"
+  },
+  "presente": {
+   "es": "yo recomiendo · él recomienda",
+   "et": "ma soovitan · ta soovitab"
+  },
+  "indefinido": {
+   "es": "él recomendó",
+   "et": "ta soovitas"
+  },
+  "imperfecto": {
+   "es": "él recomendaba",
+   "et": "ta oli soovitamas"
+  },
+  "futuro": {
+   "es": "él recomendará",
+   "et": "ta soovitab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él recomiende",
+   "et": "et ta soovitaks"
+  },
+  "participio": {
+   "es": "recomendado",
+   "et": "soovitatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reconocer",
+   "et": "ära tundma • tunnistama"
+  },
+  "presente": {
+   "es": "yo reconozco · él reconoce",
+   "et": "ma tunnen ära · ta tunneb ära"
+  },
+  "indefinido": {
+   "es": "él reconoció",
+   "et": "ta tundis ära"
+  },
+  "imperfecto": {
+   "es": "él reconocía",
+   "et": "ta oli ära tundmas"
+  },
+  "futuro": {
+   "es": "él reconocerá",
+   "et": "ta tunneb ära (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él reconozca",
+   "et": "et ta ära tunneks"
+  },
+  "participio": {
+   "es": "reconocido",
+   "et": "ära tuntud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recordar",
+   "et": "mäletama • meelde tuletama"
+  },
+  "presente": {
+   "es": "yo recuerdo · él recuerda",
+   "et": "ma mäletan · ta mäletab"
+  },
+  "indefinido": {
+   "es": "él recordó",
+   "et": "ta mäletas"
+  },
+  "imperfecto": {
+   "es": "él recordaba",
+   "et": "ta mäletas"
+  },
+  "futuro": {
+   "es": "él recordará",
+   "et": "ta mäletab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él recuerde",
+   "et": "et ta mäletaks"
+  },
+  "participio": {
+   "es": "recordado",
+   "et": "mäletatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "regar",
+   "et": "kastma"
+  },
+  "presente": {
+   "es": "yo riego · él riega",
+   "et": "ma kastan · ta kastab"
+  },
+  "indefinido": {
+   "es": "él regó",
+   "et": "ta kastis"
+  },
+  "imperfecto": {
+   "es": "él regaba",
+   "et": "ta oli kastmas"
+  },
+  "futuro": {
+   "es": "él regará",
+   "et": "ta kastab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él riegue",
+   "et": "et ta kastaks"
+  },
+  "participio": {
+   "es": "regado",
+   "et": "kastetud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remover",
+   "et": "segama • nihutama"
+  },
+  "presente": {
+   "es": "yo remuevo · él remueve",
+   "et": "ma segan · ta segab"
+  },
+  "indefinido": {
+   "es": "él removió",
+   "et": "ta segas"
+  },
+  "imperfecto": {
+   "es": "él removía",
+   "et": "ta oli segamas"
+  },
+  "futuro": {
+   "es": "él removerá",
+   "et": "ta segab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él remueva",
+   "et": "et ta segaks"
+  },
+  "participio": {
+   "es": "removido",
+   "et": "segatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rendirse",
+   "et": "alla andma"
+  },
+  "presente": {
+   "es": "yo me rindo · él se rinde",
+   "et": "ma annan alla · ta annab alla"
+  },
+  "indefinido": {
+   "es": "él se rindió",
+   "et": "ta andis alla"
+  },
+  "imperfecto": {
+   "es": "él se rendía",
+   "et": "ta oli alla andmas"
+  },
+  "futuro": {
+   "es": "él se rendirá",
+   "et": "ta annab alla (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se rinda",
+   "et": "et ta alla annaks"
+  },
+  "participio": {
+   "es": "rendido",
+   "et": "alla andnud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "repetir",
+   "et": "kordama"
+  },
+  "presente": {
+   "es": "yo repito · él repite",
+   "et": "ma kordan · ta kordab"
+  },
+  "indefinido": {
+   "es": "él repitió",
+   "et": "ta kordas"
+  },
+  "imperfecto": {
+   "es": "él repetía",
+   "et": "ta oli kordamas"
+  },
+  "futuro": {
+   "es": "él repetirá",
+   "et": "ta kordab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él repita",
+   "et": "et ta kordaks"
+  },
+  "participio": {
+   "es": "repetido",
+   "et": "korratud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "salir",
+   "et": "väljuma • lahkuma"
+  },
+  "presente": {
+   "es": "yo salgo · él sale",
+   "et": "ma väljun · ta väljub"
+  },
+  "indefinido": {
+   "es": "él salió",
+   "et": "ta väljus"
+  },
+  "imperfecto": {
+   "es": "él salía",
+   "et": "ta oli väljumas"
+  },
+  "futuro": {
+   "es": "él saldrá",
+   "et": "ta väljub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él salga",
+   "et": "et ta väljuks"
+  },
+  "participio": {
+   "es": "salido",
+   "et": "väljunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "seguir",
+   "et": "järgnema • jätkama"
+  },
+  "presente": {
+   "es": "yo sigo · él sigue",
+   "et": "ma järgnen · ta järgneb"
+  },
+  "indefinido": {
+   "es": "él siguió",
+   "et": "ta järgnes"
+  },
+  "imperfecto": {
+   "es": "él seguía",
+   "et": "ta oli järgnemas"
+  },
+  "futuro": {
+   "es": "él seguirá",
+   "et": "ta järgneb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él siga",
+   "et": "et ta järgneks"
+  },
+  "participio": {
+   "es": "seguido",
+   "et": "järgnenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentarse",
+   "et": "maha istuma"
+  },
+  "presente": {
+   "es": "yo me siento · él se sienta",
+   "et": "ma istun maha · ta istub maha"
+  },
+  "indefinido": {
+   "es": "él se sentó",
+   "et": "ta istus maha"
+  },
+  "imperfecto": {
+   "es": "él se sentaba",
+   "et": "ta oli maha istumas"
+  },
+  "futuro": {
+   "es": "él se sentará",
+   "et": "ta istub maha (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se siente",
+   "et": "et ta maha istuks"
+  },
+  "participio": {
+   "es": "sentado",
+   "et": "maha istunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentir",
+   "et": "tundma • kahetsema"
+  },
+  "presente": {
+   "es": "yo siento · él siente",
+   "et": "ma tunnen · ta tunneb"
+  },
+  "indefinido": {
+   "es": "él sintió",
+   "et": "ta tundis"
+  },
+  "imperfecto": {
+   "es": "él sentía",
+   "et": "ta tundis"
+  },
+  "futuro": {
+   "es": "él sentirá",
+   "et": "ta tunneb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él sienta",
+   "et": "et ta tunneks"
+  },
+  "participio": {
+   "es": "sentido",
+   "et": "tuntud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonar",
+   "et": "helisema • kõlama"
+  },
+  "presente": {
+   "es": "yo sueno · él suena",
+   "et": "ma helisen · see heliseb"
+  },
+  "indefinido": {
+   "es": "él sonó",
+   "et": "see helises"
+  },
+  "imperfecto": {
+   "es": "él sonaba",
+   "et": "see oli helisemas"
+  },
+  "futuro": {
+   "es": "él sonará",
+   "et": "see heliseb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él suene",
+   "et": "et see heliseks"
+  },
+  "participio": {
+   "es": "sonado",
+   "et": "helisenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soñar",
+   "et": "und nägema • unistama"
+  },
+  "presente": {
+   "es": "yo sueño · él sueña",
+   "et": "ma näen und · ta näeb und"
+  },
+  "indefinido": {
+   "es": "él soñó",
+   "et": "ta nägi und"
+  },
+  "imperfecto": {
+   "es": "él soñaba",
+   "et": "ta oli und nägemas"
+  },
+  "futuro": {
+   "es": "él soñará",
+   "et": "ta näeb und (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él sueñe",
+   "et": "et ta und näeks"
+  },
+  "participio": {
+   "es": "soñado",
+   "et": "und näinud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "teñir",
+   "et": "värvima"
+  },
+  "presente": {
+   "es": "yo tiño · él tiñe",
+   "et": "ma värvin · ta värvib"
+  },
+  "indefinido": {
+   "es": "él tiñó",
+   "et": "ta värvis"
+  },
+  "imperfecto": {
+   "es": "él teñía",
+   "et": "ta oli värvimas"
+  },
+  "futuro": {
+   "es": "él teñirá",
+   "et": "ta värvib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él tiña",
+   "et": "et ta värviks"
+  },
+  "participio": {
+   "es": "teñido",
+   "et": "värvitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traducir",
+   "et": "tõlkima"
+  },
+  "presente": {
+   "es": "yo traduzco · él traduce",
+   "et": "ma tõlgin · ta tõlgib"
+  },
+  "indefinido": {
+   "es": "él tradujo",
+   "et": "ta tõlkis"
+  },
+  "imperfecto": {
+   "es": "él traducía",
+   "et": "ta oli tõlkimas"
+  },
+  "futuro": {
+   "es": "él traducirá",
+   "et": "ta tõlgib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él traduzca",
+   "et": "et ta tõlgiks"
+  },
+  "participio": {
+   "es": "traducido",
+   "et": "tõlgitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "verter",
+   "et": "valama"
+  },
+  "presente": {
+   "es": "yo vierto · él vierte",
+   "et": "ma valan · ta valab"
+  },
+  "indefinido": {
+   "es": "él vertió",
+   "et": "ta valas"
+  },
+  "imperfecto": {
+   "es": "él vertía",
+   "et": "ta oli valamas"
+  },
+  "futuro": {
+   "es": "él verterá",
+   "et": "ta valab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él vierta",
+   "et": "et ta valaks"
+  },
+  "participio": {
+   "es": "vertido",
+   "et": "valatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vestir",
+   "et": "riietama"
+  },
+  "presente": {
+   "es": "yo visto · él viste",
+   "et": "ma riietan · ta riietab"
+  },
+  "indefinido": {
+   "es": "él vistió",
+   "et": "ta riietas"
+  },
+  "imperfecto": {
+   "es": "él vestía",
+   "et": "ta oli riietamas"
+  },
+  "futuro": {
+   "es": "él vestirá",
+   "et": "ta riietab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él vista",
+   "et": "et ta riietaks"
+  },
+  "participio": {
+   "es": "vestido",
+   "et": "riietatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volver",
+   "et": "tagasi tulema"
+  },
+  "presente": {
+   "es": "yo vuelvo · él vuelve",
+   "et": "ma tulen tagasi · ta tuleb tagasi"
+  },
+  "indefinido": {
+   "es": "él volvió",
+   "et": "ta tuli tagasi"
+  },
+  "imperfecto": {
+   "es": "él volvía",
+   "et": "ta oli tagasi tulemas"
+  },
+  "futuro": {
+   "es": "él volverá",
+   "et": "ta tuleb tagasi (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él vuelva",
+   "et": "et ta tagasi tuleks"
+  },
+  "participio": {
+   "es": "vuelto",
+   "et": "tagasi tulnud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abastecer",
+   "et": "varustama"
+  },
+  "presente": {
+   "es": "yo abastezco · él abastece",
+   "et": "ma varustan · ta varustab"
+  },
+  "indefinido": {
+   "es": "él abasteció",
+   "et": "ta varustas"
+  },
+  "imperfecto": {
+   "es": "él abastecía",
+   "et": "ta oli varustamas"
+  },
+  "futuro": {
+   "es": "él abastecerá",
+   "et": "ta varustab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él abastezca",
+   "et": "et ta varustaks"
+  },
+  "participio": {
+   "es": "abastecido",
+   "et": "varustatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "acordar",
+   "et": "kokku leppima"
+  },
+  "presente": {
+   "es": "yo acuerdo · él acuerda",
+   "et": "ma lepin kokku · ta lepib kokku"
+  },
+  "indefinido": {
+   "es": "él acordó",
+   "et": "ta leppis kokku"
+  },
+  "imperfecto": {
+   "es": "él acordaba",
+   "et": "ta oli kokku leppimas"
+  },
+  "futuro": {
+   "es": "él acordará",
+   "et": "ta lepib kokku (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él acuerde",
+   "et": "et ta kokku lepiks"
+  },
+  "participio": {
+   "es": "acordado",
+   "et": "kokku lepitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adquirir",
+   "et": "omandama • soetama"
+  },
+  "presente": {
+   "es": "yo adquiero · él adquiere",
+   "et": "ma omandan · ta omandab"
+  },
+  "indefinido": {
+   "es": "él adquirió",
+   "et": "ta omandas"
+  },
+  "imperfecto": {
+   "es": "él adquiría",
+   "et": "ta oli omandamas"
+  },
+  "futuro": {
+   "es": "él adquirirá",
+   "et": "ta omandab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él adquiera",
+   "et": "et ta omandaks"
+  },
+  "participio": {
+   "es": "adquirido",
+   "et": "omandatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adscribir",
+   "et": "määrama • omistama"
+  },
+  "presente": {
+   "es": "yo adscribo · él adscribe",
+   "et": "ma määran · ta määrab"
+  },
+  "indefinido": {
+   "es": "él adscribió",
+   "et": "ta määras"
+  },
+  "imperfecto": {
+   "es": "él adscribía",
+   "et": "ta oli määramas"
+  },
+  "futuro": {
+   "es": "él adscribirá",
+   "et": "ta määrab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él adscriba",
+   "et": "et ta määraks"
+  },
+  "participio": {
+   "es": "adscrito",
+   "et": "määratud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ahumar",
+   "et": "suitsutama"
+  },
+  "presente": {
+   "es": "yo ahúmo · él ahúma",
+   "et": "ma suitsutan · ta suitsutab"
+  },
+  "indefinido": {
+   "es": "él ahumó",
+   "et": "ta suitsutas"
+  },
+  "imperfecto": {
+   "es": "él ahumaba",
+   "et": "ta oli suitsutamas"
+  },
+  "futuro": {
+   "es": "él ahumará",
+   "et": "ta suitsutab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él ahúme",
+   "et": "et ta suitsutaks"
+  },
+  "participio": {
+   "es": "ahumado",
+   "et": "suitsutatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aislar",
+   "et": "isoleerima"
+  },
+  "presente": {
+   "es": "yo aíslo · él aísla",
+   "et": "ma isoleerin · ta isoleerib"
+  },
+  "indefinido": {
+   "es": "él aisló",
+   "et": "ta isoleeris"
+  },
+  "imperfecto": {
+   "es": "él aislaba",
+   "et": "ta oli isoleerimas"
+  },
+  "futuro": {
+   "es": "él aislará",
+   "et": "ta isoleerib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él aísle",
+   "et": "et ta isoleeriks"
+  },
+  "participio": {
+   "es": "aislado",
+   "et": "isoleeritud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "alentar",
+   "et": "julgustama"
+  },
+  "presente": {
+   "es": "yo aliento · él alienta",
+   "et": "ma julgustan · ta julgustab"
+  },
+  "indefinido": {
+   "es": "él alentó",
+   "et": "ta julgustas"
+  },
+  "imperfecto": {
+   "es": "él alentaba",
+   "et": "ta oli julgustamas"
+  },
+  "futuro": {
+   "es": "él alentará",
+   "et": "ta julgustab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él aliente",
+   "et": "et ta julgustaks"
+  },
+  "participio": {
+   "es": "alentado",
+   "et": "julgustatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "apostar",
+   "et": "kihla vedama • panustama"
+  },
+  "presente": {
+   "es": "yo apuesto · él apuesta",
+   "et": "ma vean kihla · ta veab kihla"
+  },
+  "indefinido": {
+   "es": "él apostó",
+   "et": "ta vedas kihla"
+  },
+  "imperfecto": {
+   "es": "él apostaba",
+   "et": "ta oli kihla vedamas"
+  },
+  "futuro": {
+   "es": "él apostará",
+   "et": "ta veab kihla (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él apueste",
+   "et": "et ta kihla veaks"
+  },
+  "participio": {
+   "es": "apostado",
+   "et": "kihla vedanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aprobar",
+   "et": "sooritama • heaks kiitma"
+  },
+  "presente": {
+   "es": "yo apruebo · él aprueba",
+   "et": "ma sooritan · ta sooritab"
+  },
+  "indefinido": {
+   "es": "él aprobó",
+   "et": "ta sooritas"
+  },
+  "imperfecto": {
+   "es": "él aprobaba",
+   "et": "ta oli sooritamas"
+  },
+  "futuro": {
+   "es": "él aprobará",
+   "et": "ta sooritab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él apruebe",
+   "et": "et ta sooritaks"
+  },
+  "participio": {
+   "es": "aprobado",
+   "et": "sooritatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "arrepentirse",
+   "et": "kahetsema"
+  },
+  "presente": {
+   "es": "yo me arrepiento · él se arrepiente",
+   "et": "ma kahetsen · ta kahetseb"
+  },
+  "indefinido": {
+   "es": "él se arrepintió",
+   "et": "ta kahetses"
+  },
+  "imperfecto": {
+   "es": "él se arrepentía",
+   "et": "ta kahetses"
+  },
+  "futuro": {
+   "es": "él se arrepentirá",
+   "et": "ta kahetseb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se arrepienta",
+   "et": "et ta kahetseks"
+  },
+  "participio": {
+   "es": "arrepentido",
+   "et": "kahetsenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "asir",
+   "et": "haarama"
+  },
+  "presente": {
+   "es": "yo asgo · él ase",
+   "et": "ma haaran · ta haarab"
+  },
+  "indefinido": {
+   "es": "él asió",
+   "et": "ta haaras"
+  },
+  "imperfecto": {
+   "es": "él asía",
+   "et": "ta oli haaramas"
+  },
+  "futuro": {
+   "es": "él asirá",
+   "et": "ta haarab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él asga",
+   "et": "et ta haaraks"
+  },
+  "participio": {
+   "es": "asido",
+   "et": "haaratud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atravesar",
+   "et": "ületama • läbima"
+  },
+  "presente": {
+   "es": "yo atravieso · él atraviesa",
+   "et": "ma ületan · ta ületab"
+  },
+  "indefinido": {
+   "es": "él atravesó",
+   "et": "ta ületas"
+  },
+  "imperfecto": {
+   "es": "él atravesaba",
+   "et": "ta oli ületamas"
+  },
+  "futuro": {
+   "es": "él atravesará",
+   "et": "ta ületab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él atraviese",
+   "et": "et ta ületaks"
+  },
+  "participio": {
+   "es": "atravesado",
+   "et": "ületatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aullar",
+   "et": "ulguma"
+  },
+  "presente": {
+   "es": "yo aúllo · él aúlla",
+   "et": "ma ulun · ta ulub"
+  },
+  "indefinido": {
+   "es": "él aulló",
+   "et": "ta ulgus"
+  },
+  "imperfecto": {
+   "es": "él aullaba",
+   "et": "ta oli ulgumas"
+  },
+  "futuro": {
+   "es": "él aullará",
+   "et": "ta ulub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él aúlle",
+   "et": "et ta uluks"
+  },
+  "participio": {
+   "es": "aullado",
+   "et": "ulgunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concertar",
+   "et": "korraldama • kokku leppima"
+  },
+  "presente": {
+   "es": "yo concierto · él concierta",
+   "et": "ma korraldan · ta korraldab"
+  },
+  "indefinido": {
+   "es": "él concertó",
+   "et": "ta korraldas"
+  },
+  "imperfecto": {
+   "es": "él concertaba",
+   "et": "ta oli korraldamas"
+  },
+  "futuro": {
+   "es": "él concertará",
+   "et": "ta korraldab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él concierte",
+   "et": "et ta korraldaks"
+  },
+  "participio": {
+   "es": "concertado",
+   "et": "korraldatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "consolar",
+   "et": "lohutama"
+  },
+  "presente": {
+   "es": "yo consuelo · él consuela",
+   "et": "ma lohutan · ta lohutab"
+  },
+  "indefinido": {
+   "es": "él consoló",
+   "et": "ta lohutas"
+  },
+  "imperfecto": {
+   "es": "él consolaba",
+   "et": "ta oli lohutamas"
+  },
+  "futuro": {
+   "es": "él consolará",
+   "et": "ta lohutab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él consuele",
+   "et": "et ta lohutaks"
+  },
+  "participio": {
+   "es": "consolado",
+   "et": "lohutatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contener",
+   "et": "sisaldama • tagasi hoidma"
+  },
+  "presente": {
+   "es": "yo contengo · él contiene",
+   "et": "ma sisaldan · see sisaldab"
+  },
+  "indefinido": {
+   "es": "él contuvo",
+   "et": "see sisaldas"
+  },
+  "imperfecto": {
+   "es": "él contenía",
+   "et": "see sisaldas"
+  },
+  "futuro": {
+   "es": "él contendrá",
+   "et": "see sisaldab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él contenga",
+   "et": "et see sisaldaks"
+  },
+  "participio": {
+   "es": "contenido",
+   "et": "sisaldanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contraerse",
+   "et": "kokku tõmbuma"
+  },
+  "presente": {
+   "es": "yo me contraigo · él se contrae",
+   "et": "ma tõmbun kokku · see tõmbub kokku"
+  },
+  "indefinido": {
+   "es": "él se contrajo",
+   "et": "see tõmbus kokku"
+  },
+  "imperfecto": {
+   "es": "él se contraía",
+   "et": "see oli kokku tõmbumas"
+  },
+  "futuro": {
+   "es": "él se contraerá",
+   "et": "see tõmbub kokku (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se contraiga",
+   "et": "et see kokku tõmbuks"
+  },
+  "participio": {
+   "es": "contraído",
+   "et": "kokku tõmbunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contribuir",
+   "et": "kaasa aitama"
+  },
+  "presente": {
+   "es": "yo contribuyo · él contribuye",
+   "et": "ma aitan kaasa · ta aitab kaasa"
+  },
+  "indefinido": {
+   "es": "él contribuyó",
+   "et": "ta aitas kaasa"
+  },
+  "imperfecto": {
+   "es": "él contribuía",
+   "et": "ta oli kaasa aitamas"
+  },
+  "futuro": {
+   "es": "él contribuirá",
+   "et": "ta aitab kaasa (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él contribuya",
+   "et": "et ta kaasa aitaks"
+  },
+  "participio": {
+   "es": "contribuido",
+   "et": "kaasa aidanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "corregir",
+   "et": "parandama"
+  },
+  "presente": {
+   "es": "yo corrijo · él corrige",
+   "et": "ma parandan · ta parandab"
+  },
+  "indefinido": {
+   "es": "él corrigió",
+   "et": "ta parandas"
+  },
+  "imperfecto": {
+   "es": "él corregía",
+   "et": "ta oli parandamas"
+  },
+  "futuro": {
+   "es": "él corregirá",
+   "et": "ta parandab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él corrija",
+   "et": "et ta parandaks"
+  },
+  "participio": {
+   "es": "corregido",
+   "et": "parandatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cubrir",
+   "et": "katma"
+  },
+  "presente": {
+   "es": "yo cubro · él cubre",
+   "et": "ma katan · ta katab"
+  },
+  "indefinido": {
+   "es": "él cubrió",
+   "et": "ta kattis"
+  },
+  "imperfecto": {
+   "es": "él cubría",
+   "et": "ta oli katmas"
+  },
+  "futuro": {
+   "es": "él cubrirá",
+   "et": "ta katab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él cubra",
+   "et": "et ta kataks"
+  },
+  "participio": {
+   "es": "cubierto",
+   "et": "kaetud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "defender",
+   "et": "kaitsma"
+  },
+  "presente": {
+   "es": "yo defiendo · él defiende",
+   "et": "ma kaitsen · ta kaitseb"
+  },
+  "indefinido": {
+   "es": "él defendió",
+   "et": "ta kaitses"
+  },
+  "imperfecto": {
+   "es": "él defendía",
+   "et": "ta oli kaitsmas"
+  },
+  "futuro": {
+   "es": "él defenderá",
+   "et": "ta kaitseb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él defienda",
+   "et": "et ta kaitseks"
+  },
+  "participio": {
+   "es": "defendido",
+   "et": "kaitstud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demoler",
+   "et": "lammutama"
+  },
+  "presente": {
+   "es": "yo demuelo · él demuele",
+   "et": "ma lammutan · ta lammutab"
+  },
+  "indefinido": {
+   "es": "él demolió",
+   "et": "ta lammutas"
+  },
+  "imperfecto": {
+   "es": "él demolía",
+   "et": "ta oli lammutamas"
+  },
+  "futuro": {
+   "es": "él demolerá",
+   "et": "ta lammutab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él demuela",
+   "et": "et ta lammutaks"
+  },
+  "participio": {
+   "es": "demolido",
+   "et": "lammutatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demostrar",
+   "et": "tõestama • näitama"
+  },
+  "presente": {
+   "es": "yo demuestro · él demuestra",
+   "et": "ma tõestan · ta tõestab"
+  },
+  "indefinido": {
+   "es": "él demostró",
+   "et": "ta tõestas"
+  },
+  "imperfecto": {
+   "es": "él demostraba",
+   "et": "ta oli tõestamas"
+  },
+  "futuro": {
+   "es": "él demostrará",
+   "et": "ta tõestab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él demuestre",
+   "et": "et ta tõestaks"
+  },
+  "participio": {
+   "es": "demostrado",
+   "et": "tõestatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "derretirse",
+   "et": "sulama"
+  },
+  "presente": {
+   "es": "yo me derrito · él se derrite",
+   "et": "ma sulan · see sulab"
+  },
+  "indefinido": {
+   "es": "él se derritió",
+   "et": "see sulas"
+  },
+  "imperfecto": {
+   "es": "él se derretía",
+   "et": "see oli sulamas"
+  },
+  "futuro": {
+   "es": "él se derretirá",
+   "et": "see sulab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se derrita",
+   "et": "et see sulaks"
+  },
+  "participio": {
+   "es": "derretido",
+   "et": "sulanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descender",
+   "et": "laskuma"
+  },
+  "presente": {
+   "es": "yo desciendo · él desciende",
+   "et": "ma laskun · ta laskub"
+  },
+  "indefinido": {
+   "es": "él descendió",
+   "et": "ta laskus"
+  },
+  "imperfecto": {
+   "es": "él descendía",
+   "et": "ta oli laskumas"
+  },
+  "futuro": {
+   "es": "él descenderá",
+   "et": "ta laskub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él descienda",
+   "et": "et ta laskuks"
+  },
+  "participio": {
+   "es": "descendido",
+   "et": "laskunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenvolverse",
+   "et": "hakkama saama"
+  },
+  "presente": {
+   "es": "yo me desenvuelvo · él se desenvuelve",
+   "et": "ma saan hakkama · ta saab hakkama"
+  },
+  "indefinido": {
+   "es": "él se desenvolvió",
+   "et": "ta sai hakkama"
+  },
+  "imperfecto": {
+   "es": "él se desenvolvía",
+   "et": "ta oli hakkama saamas"
+  },
+  "futuro": {
+   "es": "él se desenvolverá",
+   "et": "ta saab hakkama (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se desenvuelva",
+   "et": "et ta hakkama saaks"
+  },
+  "participio": {
+   "es": "desenvuelto",
+   "et": "hakkama saanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "destruir",
+   "et": "hävitama"
+  },
+  "presente": {
+   "es": "yo destruyo · él destruye",
+   "et": "ma hävitan · ta hävitab"
+  },
+  "indefinido": {
+   "es": "él destruyó",
+   "et": "ta hävitas"
+  },
+  "imperfecto": {
+   "es": "él destruía",
+   "et": "ta oli hävitamas"
+  },
+  "futuro": {
+   "es": "él destruirá",
+   "et": "ta hävitab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él destruya",
+   "et": "et ta hävitaks"
+  },
+  "participio": {
+   "es": "destruido",
+   "et": "hävitatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "diferir",
+   "et": "erinema • edasi lükkama"
+  },
+  "presente": {
+   "es": "yo difiero · él difiere",
+   "et": "ma erinen · ta erineb"
+  },
+  "indefinido": {
+   "es": "él difirió",
+   "et": "ta erines"
+  },
+  "imperfecto": {
+   "es": "él difería",
+   "et": "ta erines"
+  },
+  "futuro": {
+   "es": "él diferirá",
+   "et": "ta erineb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él difiera",
+   "et": "et ta erineks"
+  },
+  "participio": {
+   "es": "diferido",
+   "et": "erinenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distraer",
+   "et": "segama • lõbustama"
+  },
+  "presente": {
+   "es": "yo distraigo · él distrae",
+   "et": "ma segan · ta segab"
+  },
+  "indefinido": {
+   "es": "él distrajo",
+   "et": "ta segas"
+  },
+  "imperfecto": {
+   "es": "él distraía",
+   "et": "ta oli segamas"
+  },
+  "futuro": {
+   "es": "él distraerá",
+   "et": "ta segab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él distraiga",
+   "et": "et ta segaks"
+  },
+  "participio": {
+   "es": "distraído",
+   "et": "segatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distribuir",
+   "et": "jagama"
+  },
+  "presente": {
+   "es": "yo distribuyo · él distribuye",
+   "et": "ma jagan · ta jagab"
+  },
+  "indefinido": {
+   "es": "él distribuyó",
+   "et": "ta jagas"
+  },
+  "imperfecto": {
+   "es": "él distribuía",
+   "et": "ta oli jagamas"
+  },
+  "futuro": {
+   "es": "él distribuirá",
+   "et": "ta jagab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él distribuya",
+   "et": "et ta jagaks"
+  },
+  "participio": {
+   "es": "distribuido",
+   "et": "jagatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "divertirse",
+   "et": "lõbutsema"
+  },
+  "presente": {
+   "es": "yo me divierto · él se divierte",
+   "et": "ma lõbutsen · ta lõbutseb"
+  },
+  "indefinido": {
+   "es": "él se divirtió",
+   "et": "ta lõbutses"
+  },
+  "imperfecto": {
+   "es": "él se divertía",
+   "et": "ta oli lõbutsemas"
+  },
+  "futuro": {
+   "es": "él se divertirá",
+   "et": "ta lõbutseb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se divierta",
+   "et": "et ta lõbutseks"
+  },
+  "participio": {
+   "es": "divertido",
+   "et": "lõbutsenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encerrar",
+   "et": "sisse lukustama"
+  },
+  "presente": {
+   "es": "yo encierro · él encierra",
+   "et": "ma lukustan sisse · ta lukustab sisse"
+  },
+  "indefinido": {
+   "es": "él encerró",
+   "et": "ta lukustas sisse"
+  },
+  "imperfecto": {
+   "es": "él encerraba",
+   "et": "ta oli sisse lukustamas"
+  },
+  "futuro": {
+   "es": "él encerrará",
+   "et": "ta lukustab sisse (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él encierre",
+   "et": "et ta sisse lukustaks"
+  },
+  "participio": {
+   "es": "encerrado",
+   "et": "sisse lukustatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encomendar",
+   "et": "usaldama • ülesandeks tegema"
+  },
+  "presente": {
+   "es": "yo encomiendo · él encomienda",
+   "et": "ma usaldan · ta usaldab"
+  },
+  "indefinido": {
+   "es": "él encomendó",
+   "et": "ta usaldas"
+  },
+  "imperfecto": {
+   "es": "él encomendaba",
+   "et": "ta oli usaldamas"
+  },
+  "futuro": {
+   "es": "él encomendará",
+   "et": "ta usaldab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él encomiende",
+   "et": "et ta usaldaks"
+  },
+  "participio": {
+   "es": "encomendado",
+   "et": "usaldatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "enterrar",
+   "et": "matma"
+  },
+  "presente": {
+   "es": "yo entierro · él entierra",
+   "et": "ma matan · ta matab"
+  },
+  "indefinido": {
+   "es": "él enterró",
+   "et": "ta mattis"
+  },
+  "imperfecto": {
+   "es": "él enterraba",
+   "et": "ta oli matmas"
+  },
+  "futuro": {
+   "es": "él enterrará",
+   "et": "ta matab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él entierre",
+   "et": "et ta mataks"
+  },
+  "participio": {
+   "es": "enterrado",
+   "et": "maetud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entretener",
+   "et": "lõbustama • kinni pidama"
+  },
+  "presente": {
+   "es": "yo entretengo · él entretiene",
+   "et": "ma lõbustan · ta lõbustab"
+  },
+  "indefinido": {
+   "es": "él entretuvo",
+   "et": "ta lõbustas"
+  },
+  "imperfecto": {
+   "es": "él entretenía",
+   "et": "ta oli lõbustamas"
+  },
+  "futuro": {
+   "es": "él entretendrá",
+   "et": "ta lõbustab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él entretenga",
+   "et": "et ta lõbustaks"
+  },
+  "participio": {
+   "es": "entretenido",
+   "et": "lõbustatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "envolver",
+   "et": "mähkima"
+  },
+  "presente": {
+   "es": "yo envuelvo · él envuelve",
+   "et": "ma mähin · ta mähib"
+  },
+  "indefinido": {
+   "es": "él envolvió",
+   "et": "ta mähkis"
+  },
+  "imperfecto": {
+   "es": "él envolvía",
+   "et": "ta oli mähkimas"
+  },
+  "futuro": {
+   "es": "él envolverá",
+   "et": "ta mähib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él envuelva",
+   "et": "et ta mähiks"
+  },
+  "participio": {
+   "es": "envuelto",
+   "et": "mähitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esforzarse",
+   "et": "pingutama"
+  },
+  "presente": {
+   "es": "yo me esfuerzo · él se esfuerza",
+   "et": "ma pingutan · ta pingutab"
+  },
+  "indefinido": {
+   "es": "él se esforzó",
+   "et": "ta pingutas"
+  },
+  "imperfecto": {
+   "es": "él se esforzaba",
+   "et": "ta oli pingutamas"
+  },
+  "futuro": {
+   "es": "él se esforzará",
+   "et": "ta pingutab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se esfuerce",
+   "et": "et ta pingutaks"
+  },
+  "participio": {
+   "es": "esforzado",
+   "et": "pingutanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "establecer",
+   "et": "rajama • kehtestama"
+  },
+  "presente": {
+   "es": "yo establezco · él establece",
+   "et": "ma rajan · ta rajab"
+  },
+  "indefinido": {
+   "es": "él estableció",
+   "et": "ta rajas"
+  },
+  "imperfecto": {
+   "es": "él establecía",
+   "et": "ta oli rajamas"
+  },
+  "futuro": {
+   "es": "él establecerá",
+   "et": "ta rajab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él establezca",
+   "et": "et ta rajaks"
+  },
+  "participio": {
+   "es": "establecido",
+   "et": "rajatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estremecerse",
+   "et": "võpatama • värisema"
+  },
+  "presente": {
+   "es": "yo me estremezco · él se estremece",
+   "et": "ma võpatan · ta võpatab"
+  },
+  "indefinido": {
+   "es": "él se estremeció",
+   "et": "ta võpatas"
+  },
+  "imperfecto": {
+   "es": "él se estremecía",
+   "et": "ta oli võpatamas"
+  },
+  "futuro": {
+   "es": "él se estremecerá",
+   "et": "ta võpatab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se estremezca",
+   "et": "et ta võpataks"
+  },
+  "participio": {
+   "es": "estremecido",
+   "et": "võpatanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "excluir",
+   "et": "välja jätma"
+  },
+  "presente": {
+   "es": "yo excluyo · él excluye",
+   "et": "ma jätan välja · ta jätab välja"
+  },
+  "indefinido": {
+   "es": "él excluyó",
+   "et": "ta jättis välja"
+  },
+  "imperfecto": {
+   "es": "él excluía",
+   "et": "ta oli välja jätmas"
+  },
+  "futuro": {
+   "es": "él excluirá",
+   "et": "ta jätab välja (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él excluya",
+   "et": "et ta välja jätaks"
+  },
+  "participio": {
+   "es": "excluido",
+   "et": "välja jäetud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "expedir",
+   "et": "välja andma • saatma"
+  },
+  "presente": {
+   "es": "yo expido · él expide",
+   "et": "ma annan välja · ta annab välja"
+  },
+  "indefinido": {
+   "es": "él expidió",
+   "et": "ta andis välja"
+  },
+  "imperfecto": {
+   "es": "él expedía",
+   "et": "ta oli välja andmas"
+  },
+  "futuro": {
+   "es": "él expedirá",
+   "et": "ta annab välja (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él expida",
+   "et": "et ta välja annaks"
+  },
+  "participio": {
+   "es": "expedido",
+   "et": "välja antud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "exponer",
+   "et": "välja panema • esitama"
+  },
+  "presente": {
+   "es": "yo expongo · él expone",
+   "et": "ma panen välja · ta paneb välja"
+  },
+  "indefinido": {
+   "es": "él expuso",
+   "et": "ta pani välja"
+  },
+  "imperfecto": {
+   "es": "él exponía",
+   "et": "ta oli välja panemas"
+  },
+  "futuro": {
+   "es": "él expondrá",
+   "et": "ta paneb välja (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él exponga",
+   "et": "et ta välja paneks"
+  },
+  "participio": {
+   "es": "expuesto",
+   "et": "välja pandud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "extender",
+   "et": "laiendama • laotama"
+  },
+  "presente": {
+   "es": "yo extiendo · él extiende",
+   "et": "ma laiendan · ta laiendab"
+  },
+  "indefinido": {
+   "es": "él extendió",
+   "et": "ta laiendas"
+  },
+  "imperfecto": {
+   "es": "él extendía",
+   "et": "ta oli laiendamas"
+  },
+  "futuro": {
+   "es": "él extenderá",
+   "et": "ta laiendab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él extienda",
+   "et": "et ta laiendaks"
+  },
+  "participio": {
+   "es": "extendido",
+   "et": "laiendatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fluir",
+   "et": "voolama"
+  },
+  "presente": {
+   "es": "yo fluyo · él fluye",
+   "et": "ma voolan · see voolab"
+  },
+  "indefinido": {
+   "es": "él fluyó",
+   "et": "see voolas"
+  },
+  "imperfecto": {
+   "es": "él fluía",
+   "et": "see oli voolamas"
+  },
+  "futuro": {
+   "es": "él fluirá",
+   "et": "see voolab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él fluya",
+   "et": "et see voolaks"
+  },
+  "participio": {
+   "es": "fluido",
+   "et": "voolanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fortalecer",
+   "et": "tugevdama"
+  },
+  "presente": {
+   "es": "yo fortalezco · él fortalece",
+   "et": "ma tugevdan · ta tugevdab"
+  },
+  "indefinido": {
+   "es": "él fortaleció",
+   "et": "ta tugevdas"
+  },
+  "imperfecto": {
+   "es": "él fortalecía",
+   "et": "ta oli tugevdamas"
+  },
+  "futuro": {
+   "es": "él fortalecerá",
+   "et": "ta tugevdab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él fortalezca",
+   "et": "et ta tugevdaks"
+  },
+  "participio": {
+   "es": "fortalecido",
+   "et": "tugevdatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gemir",
+   "et": "oigama"
+  },
+  "presente": {
+   "es": "yo gimo · él gime",
+   "et": "ma oigan · ta oigab"
+  },
+  "indefinido": {
+   "es": "él gimió",
+   "et": "ta oigas"
+  },
+  "imperfecto": {
+   "es": "él gemía",
+   "et": "ta oli oigamas"
+  },
+  "futuro": {
+   "es": "él gemirá",
+   "et": "ta oigab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él gima",
+   "et": "et ta oigaks"
+  },
+  "participio": {
+   "es": "gemido",
+   "et": "oianud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gobernar",
+   "et": "valitsema"
+  },
+  "presente": {
+   "es": "yo gobierno · él gobierna",
+   "et": "ma valitsen · ta valitseb"
+  },
+  "indefinido": {
+   "es": "él gobernó",
+   "et": "ta valitses"
+  },
+  "imperfecto": {
+   "es": "él gobernaba",
+   "et": "ta oli valitsemas"
+  },
+  "futuro": {
+   "es": "él gobernará",
+   "et": "ta valitseb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él gobierne",
+   "et": "et ta valitseks"
+  },
+  "participio": {
+   "es": "gobernado",
+   "et": "valitsetud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gruñir",
+   "et": "urisema"
+  },
+  "presente": {
+   "es": "yo gruño · él gruñe",
+   "et": "ma urisen · ta uriseb"
+  },
+  "indefinido": {
+   "es": "él gruñó",
+   "et": "ta urises"
+  },
+  "imperfecto": {
+   "es": "él gruñía",
+   "et": "ta oli urisemas"
+  },
+  "futuro": {
+   "es": "él gruñirá",
+   "et": "ta uriseb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él gruña",
+   "et": "et ta uriseks"
+  },
+  "participio": {
+   "es": "gruñido",
+   "et": "urisenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "herir",
+   "et": "haavama"
+  },
+  "presente": {
+   "es": "yo hiero · él hiere",
+   "et": "ma haavan · ta haavab"
+  },
+  "indefinido": {
+   "es": "él hirió",
+   "et": "ta haavas"
+  },
+  "imperfecto": {
+   "es": "él hería",
+   "et": "ta oli haavamas"
+  },
+  "futuro": {
+   "es": "él herirá",
+   "et": "ta haavab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él hiera",
+   "et": "et ta haavaks"
+  },
+  "participio": {
+   "es": "herido",
+   "et": "haavatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hervir",
+   "et": "keema"
+  },
+  "presente": {
+   "es": "yo hiervo · él hierve",
+   "et": "ma keen · see keeb"
+  },
+  "indefinido": {
+   "es": "él hirvió",
+   "et": "see kees"
+  },
+  "imperfecto": {
+   "es": "él hervía",
+   "et": "see oli keemas"
+  },
+  "futuro": {
+   "es": "él hervirá",
+   "et": "see keeb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él hierva",
+   "et": "et see keeks"
+  },
+  "participio": {
+   "es": "hervido",
+   "et": "keenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "huir",
+   "et": "põgenema"
+  },
+  "presente": {
+   "es": "yo huyo · él huye",
+   "et": "ma põgenen · ta põgeneb"
+  },
+  "indefinido": {
+   "es": "él huyó",
+   "et": "ta põgenes"
+  },
+  "imperfecto": {
+   "es": "él huía",
+   "et": "ta oli põgenemas"
+  },
+  "futuro": {
+   "es": "él huirá",
+   "et": "ta põgeneb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él huya",
+   "et": "et ta põgeneks"
+  },
+  "participio": {
+   "es": "huido",
+   "et": "põgenenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "impedir",
+   "et": "takistama"
+  },
+  "presente": {
+   "es": "yo impido · él impide",
+   "et": "ma takistan · ta takistab"
+  },
+  "indefinido": {
+   "es": "él impidió",
+   "et": "ta takistas"
+  },
+  "imperfecto": {
+   "es": "él impedía",
+   "et": "ta oli takistamas"
+  },
+  "futuro": {
+   "es": "él impedirá",
+   "et": "ta takistab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él impida",
+   "et": "et ta takistaks"
+  },
+  "participio": {
+   "es": "impedido",
+   "et": "takistatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imprimir",
+   "et": "trükkima • välja printima"
+  },
+  "presente": {
+   "es": "yo imprimo · él imprime",
+   "et": "ma trükin · ta trükib"
+  },
+  "indefinido": {
+   "es": "él imprimió",
+   "et": "ta trükkis"
+  },
+  "imperfecto": {
+   "es": "él imprimía",
+   "et": "ta oli trükkimas"
+  },
+  "futuro": {
+   "es": "él imprimirá",
+   "et": "ta trükib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él imprima",
+   "et": "et ta trükiks"
+  },
+  "participio": {
+   "es": "impreso / imprimido",
+   "et": "trükitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "incluir",
+   "et": "lisama • hõlmama"
+  },
+  "presente": {
+   "es": "yo incluyo · él incluye",
+   "et": "ma lisan · ta lisab"
+  },
+  "indefinido": {
+   "es": "él incluyó",
+   "et": "ta lisas"
+  },
+  "imperfecto": {
+   "es": "él incluía",
+   "et": "ta oli lisamas"
+  },
+  "futuro": {
+   "es": "él incluirá",
+   "et": "ta lisab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él incluya",
+   "et": "et ta lisaks"
+  },
+  "participio": {
+   "es": "incluido",
+   "et": "lisatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instituir",
+   "et": "asutama"
+  },
+  "presente": {
+   "es": "yo instituyo · él instituye",
+   "et": "ma asutan · ta asutab"
+  },
+  "indefinido": {
+   "es": "él instituyó",
+   "et": "ta asutas"
+  },
+  "imperfecto": {
+   "es": "él instituía",
+   "et": "ta oli asutamas"
+  },
+  "futuro": {
+   "es": "él instituirá",
+   "et": "ta asutab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él instituya",
+   "et": "et ta asutaks"
+  },
+  "participio": {
+   "es": "instituido",
+   "et": "asutatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instruir",
+   "et": "õpetama • juhendama"
+  },
+  "presente": {
+   "es": "yo instruyo · él instruye",
+   "et": "ma õpetan · ta õpetab"
+  },
+  "indefinido": {
+   "es": "él instruyó",
+   "et": "ta õpetas"
+  },
+  "imperfecto": {
+   "es": "él instruía",
+   "et": "ta oli õpetamas"
+  },
+  "futuro": {
+   "es": "él instruirá",
+   "et": "ta õpetab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él instruya",
+   "et": "et ta õpetaks"
+  },
+  "participio": {
+   "es": "instruido",
+   "et": "õpetatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "invertir",
+   "et": "investeerima"
+  },
+  "presente": {
+   "es": "yo invierto · él invierte",
+   "et": "ma investeerin · ta investeerib"
+  },
+  "indefinido": {
+   "es": "él invirtió",
+   "et": "ta investeeris"
+  },
+  "imperfecto": {
+   "es": "él invertía",
+   "et": "ta oli investeerimas"
+  },
+  "futuro": {
+   "es": "él invertirá",
+   "et": "ta investeerib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él invierta",
+   "et": "et ta investeeriks"
+  },
+  "participio": {
+   "es": "invertido",
+   "et": "investeeritud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "moler",
+   "et": "jahvatama"
+  },
+  "presente": {
+   "es": "yo muelo · él muele",
+   "et": "ma jahvatan · ta jahvatab"
+  },
+  "indefinido": {
+   "es": "él molió",
+   "et": "ta jahvatas"
+  },
+  "imperfecto": {
+   "es": "él molía",
+   "et": "ta oli jahvatamas"
+  },
+  "futuro": {
+   "es": "él molerá",
+   "et": "ta jahvatab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él muela",
+   "et": "et ta jahvataks"
+  },
+  "participio": {
+   "es": "molido",
+   "et": "jahvatatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mover",
+   "et": "liigutama"
+  },
+  "presente": {
+   "es": "yo muevo · él mueve",
+   "et": "ma liigutan · ta liigutab"
+  },
+  "indefinido": {
+   "es": "él movió",
+   "et": "ta liigutas"
+  },
+  "imperfecto": {
+   "es": "él movía",
+   "et": "ta oli liigutamas"
+  },
+  "futuro": {
+   "es": "él moverá",
+   "et": "ta liigutab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él mueva",
+   "et": "et ta liigutaks"
+  },
+  "participio": {
+   "es": "movido",
+   "et": "liigutatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "negarse",
+   "et": "keelduma"
+  },
+  "presente": {
+   "es": "yo me niego · él se niega",
+   "et": "ma keeldun · ta keeldub"
+  },
+  "indefinido": {
+   "es": "él se negó",
+   "et": "ta keeldus"
+  },
+  "imperfecto": {
+   "es": "él se negaba",
+   "et": "ta oli keeldumas"
+  },
+  "futuro": {
+   "es": "él se negará",
+   "et": "ta keeldub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se niegue",
+   "et": "et ta keelduks"
+  },
+  "participio": {
+   "es": "negado",
+   "et": "keeldunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obedecer",
+   "et": "kuuletuma"
+  },
+  "presente": {
+   "es": "yo obedezco · él obedece",
+   "et": "ma kuuletun · ta kuuletub"
+  },
+  "indefinido": {
+   "es": "él obedeció",
+   "et": "ta kuuletus"
+  },
+  "imperfecto": {
+   "es": "él obedecía",
+   "et": "ta oli kuuletumas"
+  },
+  "futuro": {
+   "es": "él obedecerá",
+   "et": "ta kuuletub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él obedezca",
+   "et": "et ta kuuletuks"
+  },
+  "participio": {
+   "es": "obedecido",
+   "et": "kuuletunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obstruir",
+   "et": "ummistama • takistama"
+  },
+  "presente": {
+   "es": "yo obstruyo · él obstruye",
+   "et": "ma ummistan · ta ummistab"
+  },
+  "indefinido": {
+   "es": "él obstruyó",
+   "et": "ta ummistas"
+  },
+  "imperfecto": {
+   "es": "él obstruía",
+   "et": "ta oli ummistamas"
+  },
+  "futuro": {
+   "es": "él obstruirá",
+   "et": "ta ummistab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él obstruya",
+   "et": "et ta ummistaks"
+  },
+  "participio": {
+   "es": "obstruido",
+   "et": "ummistatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ofrecer",
+   "et": "pakkuma"
+  },
+  "presente": {
+   "es": "yo ofrezco · él ofrece",
+   "et": "ma pakun · ta pakub"
+  },
+  "indefinido": {
+   "es": "él ofreció",
+   "et": "ta pakkus"
+  },
+  "imperfecto": {
+   "es": "él ofrecía",
+   "et": "ta oli pakkumas"
+  },
+  "futuro": {
+   "es": "él ofrecerá",
+   "et": "ta pakub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él ofrezca",
+   "et": "et ta pakuks"
+  },
+  "participio": {
+   "es": "ofrecido",
+   "et": "pakutud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perecer",
+   "et": "hukkuma"
+  },
+  "presente": {
+   "es": "yo perezco · él perece",
+   "et": "ma hukkun · ta hukkub"
+  },
+  "indefinido": {
+   "es": "él pereció",
+   "et": "ta hukkus"
+  },
+  "imperfecto": {
+   "es": "él perecía",
+   "et": "ta oli hukkumas"
+  },
+  "futuro": {
+   "es": "él perecerá",
+   "et": "ta hukkub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él perezca",
+   "et": "et ta hukkuks"
+  },
+  "participio": {
+   "es": "perecido",
+   "et": "hukkunud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "permanecer",
+   "et": "jääma • viibima"
+  },
+  "presente": {
+   "es": "yo permanezco · él permanece",
+   "et": "ma jään · ta jääb"
+  },
+  "indefinido": {
+   "es": "él permaneció",
+   "et": "ta jäi"
+  },
+  "imperfecto": {
+   "es": "él permanecía",
+   "et": "ta jäi"
+  },
+  "futuro": {
+   "es": "él permanecerá",
+   "et": "ta jääb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él permanezca",
+   "et": "et ta jääks"
+  },
+  "participio": {
+   "es": "permanecido",
+   "et": "jäänud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perseguir",
+   "et": "jälitama • taga ajama"
+  },
+  "presente": {
+   "es": "yo persigo · él persigue",
+   "et": "ma jälitan · ta jälitab"
+  },
+  "indefinido": {
+   "es": "él persiguió",
+   "et": "ta jälitas"
+  },
+  "imperfecto": {
+   "es": "él perseguía",
+   "et": "ta oli jälitamas"
+  },
+  "futuro": {
+   "es": "él perseguirá",
+   "et": "ta jälitab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él persiga",
+   "et": "et ta jälitaks"
+  },
+  "participio": {
+   "es": "perseguido",
+   "et": "jälitatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "preferir",
+   "et": "eelistama"
+  },
+  "presente": {
+   "es": "yo prefiero · él prefiere",
+   "et": "ma eelistan · ta eelistab"
+  },
+  "indefinido": {
+   "es": "él prefirió",
+   "et": "ta eelistas"
+  },
+  "imperfecto": {
+   "es": "él prefería",
+   "et": "ta eelistas"
+  },
+  "futuro": {
+   "es": "él preferirá",
+   "et": "ta eelistab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él prefiera",
+   "et": "et ta eelistaks"
+  },
+  "participio": {
+   "es": "preferido",
+   "et": "eelistatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prever",
+   "et": "ette nägema"
+  },
+  "presente": {
+   "es": "yo preveo · él prevé",
+   "et": "ma näen ette · ta näeb ette"
+  },
+  "indefinido": {
+   "es": "él previó",
+   "et": "ta nägi ette"
+  },
+  "imperfecto": {
+   "es": "él preveía",
+   "et": "ta oli ette nägemas"
+  },
+  "futuro": {
+   "es": "él preverá",
+   "et": "ta näeb ette (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él prevea",
+   "et": "et ta ette näeks"
+  },
+  "participio": {
+   "es": "previsto",
+   "et": "ette nähtud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "producir",
+   "et": "tootma"
+  },
+  "presente": {
+   "es": "yo produzco · él produce",
+   "et": "ma toodan · ta toodab"
+  },
+  "indefinido": {
+   "es": "él produjo",
+   "et": "ta tootis"
+  },
+  "imperfecto": {
+   "es": "él producía",
+   "et": "ta oli tootmas"
+  },
+  "futuro": {
+   "es": "él producirá",
+   "et": "ta toodab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él produzca",
+   "et": "et ta toodaks"
+  },
+  "participio": {
+   "es": "producido",
+   "et": "toodetud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "promover",
+   "et": "edendama"
+  },
+  "presente": {
+   "es": "yo promuevo · él promueve",
+   "et": "ma edendan · ta edendab"
+  },
+  "indefinido": {
+   "es": "él promovió",
+   "et": "ta edendas"
+  },
+  "imperfecto": {
+   "es": "él promovía",
+   "et": "ta oli edendamas"
+  },
+  "futuro": {
+   "es": "él promoverá",
+   "et": "ta edendab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él promueva",
+   "et": "et ta edendaks"
+  },
+  "participio": {
+   "es": "promovido",
+   "et": "edendatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "proponer",
+   "et": "ette panema • pakkuma"
+  },
+  "presente": {
+   "es": "yo propongo · él propone",
+   "et": "ma panen ette · ta paneb ette"
+  },
+  "indefinido": {
+   "es": "él propuso",
+   "et": "ta pani ette"
+  },
+  "imperfecto": {
+   "es": "él proponía",
+   "et": "ta oli ette panemas"
+  },
+  "futuro": {
+   "es": "él propondrá",
+   "et": "ta paneb ette (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él proponga",
+   "et": "et ta ette paneks"
+  },
+  "participio": {
+   "es": "propuesto",
+   "et": "ette pandud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "quebrar",
+   "et": "murdma • pankrotti minema"
+  },
+  "presente": {
+   "es": "yo quiebro · él quiebra",
+   "et": "ma murran · ta murrab"
+  },
+  "indefinido": {
+   "es": "él quebró",
+   "et": "ta murdis"
+  },
+  "imperfecto": {
+   "es": "él quebraba",
+   "et": "ta oli murdmas"
+  },
+  "futuro": {
+   "es": "él quebrará",
+   "et": "ta murrab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él quiebre",
+   "et": "et ta murraks"
+  },
+  "participio": {
+   "es": "quebrado",
+   "et": "murtud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reducir",
+   "et": "vähendama"
+  },
+  "presente": {
+   "es": "yo reduzco · él reduce",
+   "et": "ma vähendan · ta vähendab"
+  },
+  "indefinido": {
+   "es": "él redujo",
+   "et": "ta vähendas"
+  },
+  "imperfecto": {
+   "es": "él reducía",
+   "et": "ta oli vähendamas"
+  },
+  "futuro": {
+   "es": "él reducirá",
+   "et": "ta vähendab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él reduzca",
+   "et": "et ta vähendaks"
+  },
+  "participio": {
+   "es": "reducido",
+   "et": "vähendatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reforzar",
+   "et": "tugevdama"
+  },
+  "presente": {
+   "es": "yo refuerzo · él refuerza",
+   "et": "ma tugevdan · ta tugevdab"
+  },
+  "indefinido": {
+   "es": "él reforzó",
+   "et": "ta tugevdas"
+  },
+  "imperfecto": {
+   "es": "él reforzaba",
+   "et": "ta oli tugevdamas"
+  },
+  "futuro": {
+   "es": "él reforzará",
+   "et": "ta tugevdab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él refuerce",
+   "et": "et ta tugevdaks"
+  },
+  "participio": {
+   "es": "reforzado",
+   "et": "tugevdatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "relucir",
+   "et": "helkima"
+  },
+  "presente": {
+   "es": "yo reluzco · él reluce",
+   "et": "ma helgin · see helgib"
+  },
+  "indefinido": {
+   "es": "él relució",
+   "et": "see helkis"
+  },
+  "imperfecto": {
+   "es": "él relucía",
+   "et": "see oli helkimas"
+  },
+  "futuro": {
+   "es": "él relucirá",
+   "et": "see helgib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él reluzca",
+   "et": "et see helgiks"
+  },
+  "participio": {
+   "es": "relucido",
+   "et": "helkinud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remendar",
+   "et": "lappima"
+  },
+  "presente": {
+   "es": "yo remiendo · él remienda",
+   "et": "ma lapin · ta lapib"
+  },
+  "indefinido": {
+   "es": "él remendó",
+   "et": "ta lappis"
+  },
+  "imperfecto": {
+   "es": "él remendaba",
+   "et": "ta oli lappimas"
+  },
+  "futuro": {
+   "es": "él remendará",
+   "et": "ta lapib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él remiende",
+   "et": "et ta lapiks"
+  },
+  "participio": {
+   "es": "remendado",
+   "et": "lapitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "renovar",
+   "et": "uuendama"
+  },
+  "presente": {
+   "es": "yo renuevo · él renueva",
+   "et": "ma uuendan · ta uuendab"
+  },
+  "indefinido": {
+   "es": "él renovó",
+   "et": "ta uuendas"
+  },
+  "imperfecto": {
+   "es": "él renovaba",
+   "et": "ta oli uuendamas"
+  },
+  "futuro": {
+   "es": "él renovará",
+   "et": "ta uuendab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él renueve",
+   "et": "et ta uuendaks"
+  },
+  "participio": {
+   "es": "renovado",
+   "et": "uuendatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reproducir",
+   "et": "taasesitama • paljundama"
+  },
+  "presente": {
+   "es": "yo reproduzco · él reproduce",
+   "et": "ma taasesitan · ta taasesitab"
+  },
+  "indefinido": {
+   "es": "él reprodujo",
+   "et": "ta taasesitas"
+  },
+  "imperfecto": {
+   "es": "él reproducía",
+   "et": "ta oli taasesitamas"
+  },
+  "futuro": {
+   "es": "él reproducirá",
+   "et": "ta taasesitab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él reproduzca",
+   "et": "et ta taasesitaks"
+  },
+  "participio": {
+   "es": "reproducido",
+   "et": "taasesitatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "requerir",
+   "et": "nõudma"
+  },
+  "presente": {
+   "es": "yo requiero · él requiere",
+   "et": "ma nõuan · ta nõuab"
+  },
+  "indefinido": {
+   "es": "él requirió",
+   "et": "ta nõudis"
+  },
+  "imperfecto": {
+   "es": "él requería",
+   "et": "ta nõudis"
+  },
+  "futuro": {
+   "es": "él requerirá",
+   "et": "ta nõuab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él requiera",
+   "et": "et ta nõuaks"
+  },
+  "participio": {
+   "es": "requerido",
+   "et": "nõutud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resolver",
+   "et": "lahendama"
+  },
+  "presente": {
+   "es": "yo resuelvo · él resuelve",
+   "et": "ma lahendan · ta lahendab"
+  },
+  "indefinido": {
+   "es": "él resolvió",
+   "et": "ta lahendas"
+  },
+  "imperfecto": {
+   "es": "él resolvía",
+   "et": "ta oli lahendamas"
+  },
+  "futuro": {
+   "es": "él resolverá",
+   "et": "ta lahendab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él resuelva",
+   "et": "et ta lahendaks"
+  },
+  "participio": {
+   "es": "resuelto",
+   "et": "lahendatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resonar",
+   "et": "kajama"
+  },
+  "presente": {
+   "es": "yo resueno · él resuena",
+   "et": "ma kajan · see kajab"
+  },
+  "indefinido": {
+   "es": "él resonó",
+   "et": "see kajas"
+  },
+  "imperfecto": {
+   "es": "él resonaba",
+   "et": "see oli kajamas"
+  },
+  "futuro": {
+   "es": "él resonará",
+   "et": "see kajab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él resuene",
+   "et": "et see kajaks"
+  },
+  "participio": {
+   "es": "resonado",
+   "et": "kajanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reunir",
+   "et": "koguma"
+  },
+  "presente": {
+   "es": "yo reúno · él reúne",
+   "et": "ma kogun · ta kogub"
+  },
+  "indefinido": {
+   "es": "él reunió",
+   "et": "ta kogus"
+  },
+  "imperfecto": {
+   "es": "él reunía",
+   "et": "ta oli kogumas"
+  },
+  "futuro": {
+   "es": "él reunirá",
+   "et": "ta kogub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él reúna",
+   "et": "et ta koguks"
+  },
+  "participio": {
+   "es": "reunido",
+   "et": "kogutud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reñir",
+   "et": "tülitsema • noomima"
+  },
+  "presente": {
+   "es": "yo riño · él riñe",
+   "et": "ma tülitsen · ta tülitseb"
+  },
+  "indefinido": {
+   "es": "él riñó",
+   "et": "ta tülitses"
+  },
+  "imperfecto": {
+   "es": "él reñía",
+   "et": "ta oli tülitsemas"
+  },
+  "futuro": {
+   "es": "él reñirá",
+   "et": "ta tülitseb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él riña",
+   "et": "et ta tülitseks"
+  },
+  "participio": {
+   "es": "reñido",
+   "et": "tülitsenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rodar",
+   "et": "veerema • filmima"
+  },
+  "presente": {
+   "es": "yo ruedo · él rueda",
+   "et": "ma veeren · ta veereb"
+  },
+  "indefinido": {
+   "es": "él rodó",
+   "et": "ta veeres"
+  },
+  "imperfecto": {
+   "es": "él rodaba",
+   "et": "ta oli veeremas"
+  },
+  "futuro": {
+   "es": "él rodará",
+   "et": "ta veereb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él ruede",
+   "et": "et ta veereks"
+  },
+  "participio": {
+   "es": "rodado",
+   "et": "veerenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "roer",
+   "et": "närima"
+  },
+  "presente": {
+   "es": "yo roo · él roe",
+   "et": "ma närin · ta närib"
+  },
+  "indefinido": {
+   "es": "él royó",
+   "et": "ta näris"
+  },
+  "imperfecto": {
+   "es": "él roía",
+   "et": "ta oli närimas"
+  },
+  "futuro": {
+   "es": "él roerá",
+   "et": "ta närib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él roa",
+   "et": "et ta näriks"
+  },
+  "participio": {
+   "es": "roído",
+   "et": "näritud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "romper",
+   "et": "lõhkuma • rebima"
+  },
+  "presente": {
+   "es": "yo rompo · él rompe",
+   "et": "ma lõhun · ta lõhub"
+  },
+  "indefinido": {
+   "es": "él rompió",
+   "et": "ta lõhkus"
+  },
+  "imperfecto": {
+   "es": "él rompía",
+   "et": "ta oli lõhkumas"
+  },
+  "futuro": {
+   "es": "él romperá",
+   "et": "ta lõhub (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él rompa",
+   "et": "et ta lõhuks"
+  },
+  "participio": {
+   "es": "roto",
+   "et": "lõhutud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "satisfacer",
+   "et": "rahuldama"
+  },
+  "presente": {
+   "es": "yo satisfago · él satisface",
+   "et": "ma rahuldan · ta rahuldab"
+  },
+  "indefinido": {
+   "es": "él satisfizo",
+   "et": "ta rahuldas"
+  },
+  "imperfecto": {
+   "es": "él satisfacía",
+   "et": "ta oli rahuldamas"
+  },
+  "futuro": {
+   "es": "él satisfará",
+   "et": "ta rahuldab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él satisfaga",
+   "et": "et ta rahuldaks"
+  },
+  "participio": {
+   "es": "satisfecho",
+   "et": "rahuldatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "segar",
+   "et": "niitma"
+  },
+  "presente": {
+   "es": "yo siego · él siega",
+   "et": "ma niidan · ta niidab"
+  },
+  "indefinido": {
+   "es": "él segó",
+   "et": "ta niitis"
+  },
+  "imperfecto": {
+   "es": "él segaba",
+   "et": "ta oli niitmas"
+  },
+  "futuro": {
+   "es": "él segará",
+   "et": "ta niidab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él siegue",
+   "et": "et ta niidaks"
+  },
+  "participio": {
+   "es": "segado",
+   "et": "niidetud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sembrar",
+   "et": "külvama"
+  },
+  "presente": {
+   "es": "yo siembro · él siembra",
+   "et": "ma külvan · ta külvab"
+  },
+  "indefinido": {
+   "es": "él sembró",
+   "et": "ta külvas"
+  },
+  "imperfecto": {
+   "es": "él sembraba",
+   "et": "ta oli külvamas"
+  },
+  "futuro": {
+   "es": "él sembrará",
+   "et": "ta külvab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él siembre",
+   "et": "et ta külvaks"
+  },
+  "participio": {
+   "es": "sembrado",
+   "et": "külvatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sobresalir",
+   "et": "silma paistma • esile ulatuma"
+  },
+  "presente": {
+   "es": "yo sobresalgo · él sobresale",
+   "et": "ma paistan silma · ta paistab silma"
+  },
+  "indefinido": {
+   "es": "él sobresalió",
+   "et": "ta paistis silma"
+  },
+  "imperfecto": {
+   "es": "él sobresalía",
+   "et": "ta oli silma paistmas"
+  },
+  "futuro": {
+   "es": "él sobresaldrá",
+   "et": "ta paistab silma (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él sobresalga",
+   "et": "et ta silma paistaks"
+  },
+  "participio": {
+   "es": "sobresalido",
+   "et": "silma paistnud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soltar",
+   "et": "lahti laskma"
+  },
+  "presente": {
+   "es": "yo suelto · él suelta",
+   "et": "ma lasen lahti · ta laseb lahti"
+  },
+  "indefinido": {
+   "es": "él soltó",
+   "et": "ta lasi lahti"
+  },
+  "imperfecto": {
+   "es": "él soltaba",
+   "et": "ta oli lahti laskmas"
+  },
+  "futuro": {
+   "es": "él soltará",
+   "et": "ta laseb lahti (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él suelte",
+   "et": "et ta lahti laseks"
+  },
+  "participio": {
+   "es": "soltado",
+   "et": "lahti lastud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sugerir",
+   "et": "soovitama • vihjama"
+  },
+  "presente": {
+   "es": "yo sugiero · él sugiere",
+   "et": "ma soovitan · ta soovitab"
+  },
+  "indefinido": {
+   "es": "él sugirió",
+   "et": "ta soovitas"
+  },
+  "imperfecto": {
+   "es": "él sugería",
+   "et": "ta oli soovitamas"
+  },
+  "futuro": {
+   "es": "él sugerirá",
+   "et": "ta soovitab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él sugiera",
+   "et": "et ta soovitaks"
+  },
+  "participio": {
+   "es": "sugerido",
+   "et": "soovitatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "suscribirse",
+   "et": "tellima • liituma"
+  },
+  "presente": {
+   "es": "yo me suscribo · él se suscribe",
+   "et": "ma tellin · ta tellib"
+  },
+  "indefinido": {
+   "es": "él se suscribió",
+   "et": "ta tellis"
+  },
+  "imperfecto": {
+   "es": "él se suscribía",
+   "et": "ta oli tellimas"
+  },
+  "futuro": {
+   "es": "él se suscribirá",
+   "et": "ta tellib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él se suscriba",
+   "et": "et ta telliks"
+  },
+  "participio": {
+   "es": "suscrito",
+   "et": "tellinud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sustituir",
+   "et": "asendama"
+  },
+  "presente": {
+   "es": "yo sustituyo · él sustituye",
+   "et": "ma asendan · ta asendab"
+  },
+  "indefinido": {
+   "es": "él sustituyó",
+   "et": "ta asendas"
+  },
+  "imperfecto": {
+   "es": "él sustituía",
+   "et": "ta oli asendamas"
+  },
+  "futuro": {
+   "es": "él sustituirá",
+   "et": "ta asendab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él sustituya",
+   "et": "et ta asendaks"
+  },
+  "participio": {
+   "es": "sustituido",
+   "et": "asendatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "temblar",
+   "et": "värisema"
+  },
+  "presente": {
+   "es": "yo tiemblo · él tiembla",
+   "et": "ma värisen · ta väriseb"
+  },
+  "indefinido": {
+   "es": "él tembló",
+   "et": "ta värises"
+  },
+  "imperfecto": {
+   "es": "él temblaba",
+   "et": "ta oli värisemas"
+  },
+  "futuro": {
+   "es": "él temblará",
+   "et": "ta väriseb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él tiemble",
+   "et": "et ta väriseks"
+  },
+  "participio": {
+   "es": "temblado",
+   "et": "värisenud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tentar",
+   "et": "ahvatlema • katsuma"
+  },
+  "presente": {
+   "es": "yo tiento · él tienta",
+   "et": "ma ahvatlen · ta ahvatleb"
+  },
+  "indefinido": {
+   "es": "él tentó",
+   "et": "ta ahvatles"
+  },
+  "imperfecto": {
+   "es": "él tentaba",
+   "et": "ta oli ahvatlemas"
+  },
+  "futuro": {
+   "es": "él tentará",
+   "et": "ta ahvatleb (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él tiente",
+   "et": "et ta ahvatleks"
+  },
+  "participio": {
+   "es": "tentado",
+   "et": "ahvatletud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "torcer",
+   "et": "väänama • keerama"
+  },
+  "presente": {
+   "es": "yo tuerzo · él tuerce",
+   "et": "ma väänan · ta väänab"
+  },
+  "indefinido": {
+   "es": "él torció",
+   "et": "ta väänas"
+  },
+  "imperfecto": {
+   "es": "él torcía",
+   "et": "ta oli väänamas"
+  },
+  "futuro": {
+   "es": "él torcerá",
+   "et": "ta väänab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él tuerza",
+   "et": "et ta väänaks"
+  },
+  "participio": {
+   "es": "torcido",
+   "et": "väänatud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tostar",
+   "et": "röstima"
+  },
+  "presente": {
+   "es": "yo tuesto · él tuesta",
+   "et": "ma röstin · ta röstib"
+  },
+  "indefinido": {
+   "es": "él tostó",
+   "et": "ta röstis"
+  },
+  "imperfecto": {
+   "es": "él tostaba",
+   "et": "ta oli röstimas"
+  },
+  "futuro": {
+   "es": "él tostará",
+   "et": "ta röstib (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él tueste",
+   "et": "et ta röstiks"
+  },
+  "participio": {
+   "es": "tostado",
+   "et": "röstitud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tropezar",
+   "et": "komistama"
+  },
+  "presente": {
+   "es": "yo tropiezo · él tropieza",
+   "et": "ma komistan · ta komistab"
+  },
+  "indefinido": {
+   "es": "él tropezó",
+   "et": "ta komistas"
+  },
+  "imperfecto": {
+   "es": "él tropezaba",
+   "et": "ta oli komistamas"
+  },
+  "futuro": {
+   "es": "él tropezará",
+   "et": "ta komistab (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él tropiece",
+   "et": "et ta komistaks"
+  },
+  "participio": {
+   "es": "tropezado",
+   "et": "komistanud"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volcar",
+   "et": "ümber lükkama • ümber minema"
+  },
+  "presente": {
+   "es": "yo vuelco · él vuelca",
+   "et": "ma lükkan ümber · ta lükkab ümber"
+  },
+  "indefinido": {
+   "es": "él volcó",
+   "et": "ta lükkas ümber"
+  },
+  "imperfecto": {
+   "es": "él volcaba",
+   "et": "ta oli ümber lükkamas"
+  },
+  "futuro": {
+   "es": "él volcará",
+   "et": "ta lükkab ümber (tulevikus)"
+  },
+  "subjuntivo": {
+   "es": "que él vuelque",
+   "et": "et ta ümber lükkaks"
+  },
+  "participio": {
+   "es": "volcado",
+   "et": "ümber lükatud"
+  }
+ }
+]
