@@ -1,0 +1,6302 @@
+[
+ {
+  "infinitivo": {
+   "es": "haber",
+   "fi": "olla (apuverbi) • olla olemassa"
+  },
+  "presente": {
+   "es": "yo he · él hay",
+   "fi": "minä olen (+ -nut) · on olemassa"
+  },
+  "indefinido": {
+   "es": "él hubo",
+   "fi": "oli olemassa"
+  },
+  "imperfecto": {
+   "es": "él había",
+   "fi": "oli olemassa"
+  },
+  "futuro": {
+   "es": "él habrá",
+   "fi": "tulee olemaan"
+  },
+  "subjuntivo": {
+   "es": "que él haya",
+   "fi": "että olisi"
+  },
+  "participio": {
+   "es": "habido",
+   "fi": "ollut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abrir",
+   "fi": "avata"
+  },
+  "presente": {
+   "es": "yo abro · él abre",
+   "fi": "minä avaan · hän avaa"
+  },
+  "indefinido": {
+   "es": "él abrió",
+   "fi": "hän avasi"
+  },
+  "imperfecto": {
+   "es": "él abría",
+   "fi": "hän oli avaamassa"
+  },
+  "futuro": {
+   "es": "él abrirá",
+   "fi": "hän tulee avaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él abra",
+   "fi": "että hän avaisi"
+  },
+  "participio": {
+   "es": "abierto",
+   "fi": "avattu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "agradecer",
+   "fi": "kiittää • olla kiitollinen"
+  },
+  "presente": {
+   "es": "yo agradezco · él agradece",
+   "fi": "minä kiitän · hän kiittää"
+  },
+  "indefinido": {
+   "es": "él agradeció",
+   "fi": "hän kiitti"
+  },
+  "imperfecto": {
+   "es": "él agradecía",
+   "fi": "hän oli kiittämässä"
+  },
+  "futuro": {
+   "es": "él agradecerá",
+   "fi": "hän tulee kiittämään"
+  },
+  "subjuntivo": {
+   "es": "que él agradezca",
+   "fi": "että hän kiittäisi"
+  },
+  "participio": {
+   "es": "agradecido",
+   "fi": "kiitetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cerrar",
+   "fi": "sulkea"
+  },
+  "presente": {
+   "es": "yo cierro · él cierra",
+   "fi": "minä suljen · hän sulkee"
+  },
+  "indefinido": {
+   "es": "él cerró",
+   "fi": "hän sulki"
+  },
+  "imperfecto": {
+   "es": "él cerraba",
+   "fi": "hän oli sulkemassa"
+  },
+  "futuro": {
+   "es": "él cerrará",
+   "fi": "hän tulee sulkemaan"
+  },
+  "subjuntivo": {
+   "es": "que él cierre",
+   "fi": "että hän sulkisi"
+  },
+  "participio": {
+   "es": "cerrado",
+   "fi": "suljettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comenzar",
+   "fi": "aloittaa • alkaa"
+  },
+  "presente": {
+   "es": "yo comienzo · él comienza",
+   "fi": "minä aloitan · hän aloittaa"
+  },
+  "indefinido": {
+   "es": "él comenzó",
+   "fi": "hän aloitti"
+  },
+  "imperfecto": {
+   "es": "él comenzaba",
+   "fi": "hän oli aloittamassa"
+  },
+  "futuro": {
+   "es": "él comenzará",
+   "fi": "hän tulee aloittamaan"
+  },
+  "subjuntivo": {
+   "es": "que él comience",
+   "fi": "että hän aloittaisi"
+  },
+  "participio": {
+   "es": "comenzado",
+   "fi": "aloitettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comer",
+   "fi": "syödä"
+  },
+  "presente": {
+   "es": "yo como · él come",
+   "fi": "minä syön · hän syö"
+  },
+  "indefinido": {
+   "es": "él comió",
+   "fi": "hän söi"
+  },
+  "imperfecto": {
+   "es": "él comía",
+   "fi": "hän oli syömässä"
+  },
+  "futuro": {
+   "es": "él comerá",
+   "fi": "hän tulee syömään"
+  },
+  "subjuntivo": {
+   "es": "que él coma",
+   "fi": "että hän söisi"
+  },
+  "participio": {
+   "es": "comido",
+   "fi": "syöty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conocer",
+   "fi": "tuntea • tutustua"
+  },
+  "presente": {
+   "es": "yo conozco · él conoce",
+   "fi": "minä tunnen · hän tuntee"
+  },
+  "indefinido": {
+   "es": "él conoció",
+   "fi": "hän tutustui"
+  },
+  "imperfecto": {
+   "es": "él conocía",
+   "fi": "hän tunsi"
+  },
+  "futuro": {
+   "es": "él conocerá",
+   "fi": "hän tulee tuntemaan"
+  },
+  "subjuntivo": {
+   "es": "que él conozca",
+   "fi": "että hän tuntisi"
+  },
+  "participio": {
+   "es": "conocido",
+   "fi": "tunnettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conseguir",
+   "fi": "saada • saavuttaa"
+  },
+  "presente": {
+   "es": "yo consigo · él consigue",
+   "fi": "minä saan · hän saa"
+  },
+  "indefinido": {
+   "es": "él consiguió",
+   "fi": "hän sai"
+  },
+  "imperfecto": {
+   "es": "él conseguía",
+   "fi": "hän oli saamassa"
+  },
+  "futuro": {
+   "es": "él conseguirá",
+   "fi": "hän tulee saamaan"
+  },
+  "subjuntivo": {
+   "es": "que él consiga",
+   "fi": "että hän saisi"
+  },
+  "participio": {
+   "es": "conseguido",
+   "fi": "saatu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "costar",
+   "fi": "maksaa (hinta)"
+  },
+  "presente": {
+   "es": "yo cuesto · él cuesta",
+   "fi": "minä maksan · se maksaa"
+  },
+  "indefinido": {
+   "es": "él costó",
+   "fi": "se maksoi"
+  },
+  "imperfecto": {
+   "es": "él costaba",
+   "fi": "se maksoi"
+  },
+  "futuro": {
+   "es": "él costará",
+   "fi": "se tulee maksamaan"
+  },
+  "subjuntivo": {
+   "es": "que él cueste",
+   "fi": "että se maksaisi"
+  },
+  "participio": {
+   "es": "costado",
+   "fi": "maksanut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "creer",
+   "fi": "uskoa • luulla"
+  },
+  "presente": {
+   "es": "yo creo · él cree",
+   "fi": "minä uskon · hän uskoo"
+  },
+  "indefinido": {
+   "es": "él creyó",
+   "fi": "hän uskoi"
+  },
+  "imperfecto": {
+   "es": "él creía",
+   "fi": "hän uskoi"
+  },
+  "futuro": {
+   "es": "él creerá",
+   "fi": "hän tulee uskomaan"
+  },
+  "subjuntivo": {
+   "es": "que él crea",
+   "fi": "että hän uskoisi"
+  },
+  "participio": {
+   "es": "creído",
+   "fi": "uskottu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dar",
+   "fi": "antaa"
+  },
+  "presente": {
+   "es": "yo doy · él da",
+   "fi": "minä annan · hän antaa"
+  },
+  "indefinido": {
+   "es": "él dio",
+   "fi": "hän antoi"
+  },
+  "imperfecto": {
+   "es": "él daba",
+   "fi": "hän oli antamassa"
+  },
+  "futuro": {
+   "es": "él dará",
+   "fi": "hän tulee antamaan"
+  },
+  "subjuntivo": {
+   "es": "que él dé",
+   "fi": "että hän antaisi"
+  },
+  "participio": {
+   "es": "dado",
+   "fi": "annettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "decir",
+   "fi": "sanoa • kertoa"
+  },
+  "presente": {
+   "es": "yo digo · él dice",
+   "fi": "minä sanon · hän sanoo"
+  },
+  "indefinido": {
+   "es": "él dijo",
+   "fi": "hän sanoi"
+  },
+  "imperfecto": {
+   "es": "él decía",
+   "fi": "hän oli sanomassa"
+  },
+  "futuro": {
+   "es": "él dirá",
+   "fi": "hän tulee sanomaan"
+  },
+  "subjuntivo": {
+   "es": "que él diga",
+   "fi": "että hän sanoisi"
+  },
+  "participio": {
+   "es": "dicho",
+   "fi": "sanottu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dormir",
+   "fi": "nukkua"
+  },
+  "presente": {
+   "es": "yo duermo · él duerme",
+   "fi": "minä nukun · hän nukkuu"
+  },
+  "indefinido": {
+   "es": "él durmió",
+   "fi": "hän nukkui"
+  },
+  "imperfecto": {
+   "es": "él dormía",
+   "fi": "hän oli nukkumassa"
+  },
+  "futuro": {
+   "es": "él dormirá",
+   "fi": "hän tulee nukkumaan"
+  },
+  "subjuntivo": {
+   "es": "que él duerma",
+   "fi": "että hän nukkuisi"
+  },
+  "participio": {
+   "es": "dormido",
+   "fi": "nukkunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "empezar",
+   "fi": "aloittaa • alkaa"
+  },
+  "presente": {
+   "es": "yo empiezo · él empieza",
+   "fi": "minä aloitan · hän aloittaa"
+  },
+  "indefinido": {
+   "es": "él empezó",
+   "fi": "hän aloitti"
+  },
+  "imperfecto": {
+   "es": "él empezaba",
+   "fi": "hän oli aloittamassa"
+  },
+  "futuro": {
+   "es": "él empezará",
+   "fi": "hän tulee aloittamaan"
+  },
+  "subjuntivo": {
+   "es": "que él empiece",
+   "fi": "että hän aloittaisi"
+  },
+  "participio": {
+   "es": "empezado",
+   "fi": "aloitettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encontrar",
+   "fi": "löytää • tavata"
+  },
+  "presente": {
+   "es": "yo encuentro · él encuentra",
+   "fi": "minä löydän · hän löytää"
+  },
+  "indefinido": {
+   "es": "él encontró",
+   "fi": "hän löysi"
+  },
+  "imperfecto": {
+   "es": "él encontraba",
+   "fi": "hän oli löytämässä"
+  },
+  "futuro": {
+   "es": "él encontrará",
+   "fi": "hän tulee löytämään"
+  },
+  "subjuntivo": {
+   "es": "que él encuentre",
+   "fi": "että hän löytäisi"
+  },
+  "participio": {
+   "es": "encontrado",
+   "fi": "löydetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entender",
+   "fi": "ymmärtää"
+  },
+  "presente": {
+   "es": "yo entiendo · él entiende",
+   "fi": "minä ymmärrän · hän ymmärtää"
+  },
+  "indefinido": {
+   "es": "él entendió",
+   "fi": "hän ymmärsi"
+  },
+  "imperfecto": {
+   "es": "él entendía",
+   "fi": "hän ymmärsi"
+  },
+  "futuro": {
+   "es": "él entenderá",
+   "fi": "hän tulee ymmärtämään"
+  },
+  "subjuntivo": {
+   "es": "que él entienda",
+   "fi": "että hän ymmärtäisi"
+  },
+  "participio": {
+   "es": "entendido",
+   "fi": "ymmärretty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "escribir",
+   "fi": "kirjoittaa"
+  },
+  "presente": {
+   "es": "yo escribo · él escribe",
+   "fi": "minä kirjoitan · hän kirjoittaa"
+  },
+  "indefinido": {
+   "es": "él escribió",
+   "fi": "hän kirjoitti"
+  },
+  "imperfecto": {
+   "es": "él escribía",
+   "fi": "hän oli kirjoittamassa"
+  },
+  "futuro": {
+   "es": "él escribirá",
+   "fi": "hän tulee kirjoittamaan"
+  },
+  "subjuntivo": {
+   "es": "que él escriba",
+   "fi": "että hän kirjoittaisi"
+  },
+  "participio": {
+   "es": "escrito",
+   "fi": "kirjoitettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estar",
+   "fi": "olla (sijainti, tila)"
+  },
+  "presente": {
+   "es": "yo estoy · él está",
+   "fi": "minä olen · hän on"
+  },
+  "indefinido": {
+   "es": "él estuvo",
+   "fi": "hän oli"
+  },
+  "imperfecto": {
+   "es": "él estaba",
+   "fi": "hän oli"
+  },
+  "futuro": {
+   "es": "él estará",
+   "fi": "hän tulee olemaan"
+  },
+  "subjuntivo": {
+   "es": "que él esté",
+   "fi": "että hän olisi"
+  },
+  "participio": {
+   "es": "estado",
+   "fi": "ollut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hablar",
+   "fi": "puhua"
+  },
+  "presente": {
+   "es": "yo hablo · él habla",
+   "fi": "minä puhun · hän puhuu"
+  },
+  "indefinido": {
+   "es": "él habló",
+   "fi": "hän puhui"
+  },
+  "imperfecto": {
+   "es": "él hablaba",
+   "fi": "hän oli puhumassa"
+  },
+  "futuro": {
+   "es": "él hablará",
+   "fi": "hän tulee puhumaan"
+  },
+  "subjuntivo": {
+   "es": "que él hable",
+   "fi": "että hän puhuisi"
+  },
+  "participio": {
+   "es": "hablado",
+   "fi": "puhuttu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hacer",
+   "fi": "tehdä"
+  },
+  "presente": {
+   "es": "yo hago · él hace",
+   "fi": "minä teen · hän tekee"
+  },
+  "indefinido": {
+   "es": "él hizo",
+   "fi": "hän teki"
+  },
+  "imperfecto": {
+   "es": "él hacía",
+   "fi": "hän oli tekemässä"
+  },
+  "futuro": {
+   "es": "él hará",
+   "fi": "hän tulee tekemään"
+  },
+  "subjuntivo": {
+   "es": "que él haga",
+   "fi": "että hän tekisi"
+  },
+  "participio": {
+   "es": "hecho",
+   "fi": "tehty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ir",
+   "fi": "mennä"
+  },
+  "presente": {
+   "es": "yo voy · él va",
+   "fi": "minä menen · hän menee"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "fi": "hän meni"
+  },
+  "imperfecto": {
+   "es": "él iba",
+   "fi": "hän oli menemässä"
+  },
+  "futuro": {
+   "es": "él irá",
+   "fi": "hän tulee menemään"
+  },
+  "subjuntivo": {
+   "es": "que él vaya",
+   "fi": "että hän menisi"
+  },
+  "participio": {
+   "es": "ido",
+   "fi": "mennyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "jugar",
+   "fi": "pelata • leikkiä"
+  },
+  "presente": {
+   "es": "yo juego · él juega",
+   "fi": "minä pelaan · hän pelaa"
+  },
+  "indefinido": {
+   "es": "él jugó",
+   "fi": "hän pelasi"
+  },
+  "imperfecto": {
+   "es": "él jugaba",
+   "fi": "hän oli pelaamassa"
+  },
+  "futuro": {
+   "es": "él jugará",
+   "fi": "hän tulee pelaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él juegue",
+   "fi": "että hän pelaisi"
+  },
+  "participio": {
+   "es": "jugado",
+   "fi": "pelattu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "leer",
+   "fi": "lukea"
+  },
+  "presente": {
+   "es": "yo leo · él lee",
+   "fi": "minä luen · hän lukee"
+  },
+  "indefinido": {
+   "es": "él leyó",
+   "fi": "hän luki"
+  },
+  "imperfecto": {
+   "es": "él leía",
+   "fi": "hän oli lukemassa"
+  },
+  "futuro": {
+   "es": "él leerá",
+   "fi": "hän tulee lukemaan"
+  },
+  "subjuntivo": {
+   "es": "que él lea",
+   "fi": "että hän lukisi"
+  },
+  "participio": {
+   "es": "leído",
+   "fi": "luettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "llover",
+   "fi": "sataa (vettä)"
+  },
+  "presente": {
+   "es": "llueve",
+   "fi": "sataa"
+  },
+  "indefinido": {
+   "es": "llovió",
+   "fi": "satoi"
+  },
+  "imperfecto": {
+   "es": "llovía",
+   "fi": "satoi"
+  },
+  "futuro": {
+   "es": "lloverá",
+   "fi": "tulee satamaan"
+  },
+  "subjuntivo": {
+   "es": "que llueva",
+   "fi": "että sataisi"
+  },
+  "participio": {
+   "es": "llovido",
+   "fi": "satanut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "nevar",
+   "fi": "sataa lunta"
+  },
+  "presente": {
+   "es": "nieva",
+   "fi": "sataa lunta"
+  },
+  "indefinido": {
+   "es": "nevó",
+   "fi": "satoi lunta"
+  },
+  "imperfecto": {
+   "es": "nevaba",
+   "fi": "satoi lunta"
+  },
+  "futuro": {
+   "es": "nevará",
+   "fi": "tulee satamaan lunta"
+  },
+  "subjuntivo": {
+   "es": "que nieve",
+   "fi": "että sataisi lunta"
+  },
+  "participio": {
+   "es": "nevado",
+   "fi": "satanut lunta"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oír",
+   "fi": "kuulla"
+  },
+  "presente": {
+   "es": "yo oigo · él oye",
+   "fi": "minä kuulen · hän kuulee"
+  },
+  "indefinido": {
+   "es": "él oyó",
+   "fi": "hän kuuli"
+  },
+  "imperfecto": {
+   "es": "él oía",
+   "fi": "hän kuuli"
+  },
+  "futuro": {
+   "es": "él oirá",
+   "fi": "hän tulee kuulemaan"
+  },
+  "subjuntivo": {
+   "es": "que él oiga",
+   "fi": "että hän kuulisi"
+  },
+  "participio": {
+   "es": "oído",
+   "fi": "kuultu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pedir",
+   "fi": "pyytää • tilata"
+  },
+  "presente": {
+   "es": "yo pido · él pide",
+   "fi": "minä pyydän · hän pyytää"
+  },
+  "indefinido": {
+   "es": "él pidió",
+   "fi": "hän pyysi"
+  },
+  "imperfecto": {
+   "es": "él pedía",
+   "fi": "hän oli pyytämässä"
+  },
+  "futuro": {
+   "es": "él pedirá",
+   "fi": "hän tulee pyytämään"
+  },
+  "subjuntivo": {
+   "es": "que él pida",
+   "fi": "että hän pyytäisi"
+  },
+  "participio": {
+   "es": "pedido",
+   "fi": "pyydetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pensar",
+   "fi": "ajatella • miettiä"
+  },
+  "presente": {
+   "es": "yo pienso · él piensa",
+   "fi": "minä ajattelen · hän ajattelee"
+  },
+  "indefinido": {
+   "es": "él pensó",
+   "fi": "hän ajatteli"
+  },
+  "imperfecto": {
+   "es": "él pensaba",
+   "fi": "hän oli ajattelemassa"
+  },
+  "futuro": {
+   "es": "él pensará",
+   "fi": "hän tulee ajattelemaan"
+  },
+  "subjuntivo": {
+   "es": "que él piense",
+   "fi": "että hän ajattelisi"
+  },
+  "participio": {
+   "es": "pensado",
+   "fi": "ajateltu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perder",
+   "fi": "menettää • hävitä"
+  },
+  "presente": {
+   "es": "yo pierdo · él pierde",
+   "fi": "minä menetän · hän menettää"
+  },
+  "indefinido": {
+   "es": "él perdió",
+   "fi": "hän menetti"
+  },
+  "imperfecto": {
+   "es": "él perdía",
+   "fi": "hän oli menettämässä"
+  },
+  "futuro": {
+   "es": "él perderá",
+   "fi": "hän tulee menettämään"
+  },
+  "subjuntivo": {
+   "es": "que él pierda",
+   "fi": "että hän menettäisi"
+  },
+  "participio": {
+   "es": "perdido",
+   "fi": "menetetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poder",
+   "fi": "voida • pystyä"
+  },
+  "presente": {
+   "es": "yo puedo · él puede",
+   "fi": "minä voin · hän voi"
+  },
+  "indefinido": {
+   "es": "él pudo",
+   "fi": "hän pystyi (onnistui)"
+  },
+  "imperfecto": {
+   "es": "él podía",
+   "fi": "hän pystyi"
+  },
+  "futuro": {
+   "es": "él podrá",
+   "fi": "hän tulee pystymään"
+  },
+  "subjuntivo": {
+   "es": "que él pueda",
+   "fi": "että hän voisi"
+  },
+  "participio": {
+   "es": "podido",
+   "fi": "voinut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poner",
+   "fi": "panna • laittaa"
+  },
+  "presente": {
+   "es": "yo pongo · él pone",
+   "fi": "minä panen · hän panee"
+  },
+  "indefinido": {
+   "es": "él puso",
+   "fi": "hän pani"
+  },
+  "imperfecto": {
+   "es": "él ponía",
+   "fi": "hän oli panemassa"
+  },
+  "futuro": {
+   "es": "él pondrá",
+   "fi": "hän tulee panemaan"
+  },
+  "subjuntivo": {
+   "es": "que él ponga",
+   "fi": "että hän panisi"
+  },
+  "participio": {
+   "es": "puesto",
+   "fi": "pantu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "probar",
+   "fi": "kokeilla • maistaa"
+  },
+  "presente": {
+   "es": "yo pruebo · él prueba",
+   "fi": "minä kokeilen · hän kokeilee"
+  },
+  "indefinido": {
+   "es": "él probó",
+   "fi": "hän kokeili"
+  },
+  "imperfecto": {
+   "es": "él probaba",
+   "fi": "hän oli kokeilemassa"
+  },
+  "futuro": {
+   "es": "él probará",
+   "fi": "hän tulee kokeilemaan"
+  },
+  "subjuntivo": {
+   "es": "que él pruebe",
+   "fi": "että hän kokeilisi"
+  },
+  "participio": {
+   "es": "probado",
+   "fi": "kokeiltu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "querer",
+   "fi": "haluta • rakastaa"
+  },
+  "presente": {
+   "es": "yo quiero · él quiere",
+   "fi": "minä haluan · hän haluaa"
+  },
+  "indefinido": {
+   "es": "él quiso",
+   "fi": "hän halusi"
+  },
+  "imperfecto": {
+   "es": "él quería",
+   "fi": "hän halusi"
+  },
+  "futuro": {
+   "es": "él querrá",
+   "fi": "hän tulee haluamaan"
+  },
+  "subjuntivo": {
+   "es": "que él quiera",
+   "fi": "että hän haluaisi"
+  },
+  "participio": {
+   "es": "querido",
+   "fi": "haluttu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reír",
+   "fi": "nauraa"
+  },
+  "presente": {
+   "es": "yo río · él ríe",
+   "fi": "minä nauran · hän nauraa"
+  },
+  "indefinido": {
+   "es": "él rio",
+   "fi": "hän nauroi"
+  },
+  "imperfecto": {
+   "es": "él reía",
+   "fi": "hän oli nauramassa"
+  },
+  "futuro": {
+   "es": "él reirá",
+   "fi": "hän tulee nauramaan"
+  },
+  "subjuntivo": {
+   "es": "que él ría",
+   "fi": "että hän nauraisi"
+  },
+  "participio": {
+   "es": "reído",
+   "fi": "nauranut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "saber",
+   "fi": "tietää • osata"
+  },
+  "presente": {
+   "es": "yo sé · él sabe",
+   "fi": "minä tiedän · hän tietää"
+  },
+  "indefinido": {
+   "es": "él supo",
+   "fi": "hän sai tietää"
+  },
+  "imperfecto": {
+   "es": "él sabía",
+   "fi": "hän tiesi"
+  },
+  "futuro": {
+   "es": "él sabrá",
+   "fi": "hän tulee tietämään"
+  },
+  "subjuntivo": {
+   "es": "que él sepa",
+   "fi": "että hän tietäisi"
+  },
+  "participio": {
+   "es": "sabido",
+   "fi": "tiedetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ser",
+   "fi": "olla"
+  },
+  "presente": {
+   "es": "yo soy · él es",
+   "fi": "minä olen · hän on"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "fi": "hän oli"
+  },
+  "imperfecto": {
+   "es": "él era",
+   "fi": "hän oli"
+  },
+  "futuro": {
+   "es": "él será",
+   "fi": "hän tulee olemaan"
+  },
+  "subjuntivo": {
+   "es": "que él sea",
+   "fi": "että hän olisi"
+  },
+  "participio": {
+   "es": "sido",
+   "fi": "ollut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "servir",
+   "fi": "palvella • kelvata"
+  },
+  "presente": {
+   "es": "yo sirvo · él sirve",
+   "fi": "minä palvelen · hän palvelee"
+  },
+  "indefinido": {
+   "es": "él sirvió",
+   "fi": "hän palveli"
+  },
+  "imperfecto": {
+   "es": "él servía",
+   "fi": "hän oli palvelemassa"
+  },
+  "futuro": {
+   "es": "él servirá",
+   "fi": "hän tulee palvelemaan"
+  },
+  "subjuntivo": {
+   "es": "que él sirva",
+   "fi": "että hän palvelisi"
+  },
+  "participio": {
+   "es": "servido",
+   "fi": "palveltu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonreír",
+   "fi": "hymyillä"
+  },
+  "presente": {
+   "es": "yo sonrío · él sonríe",
+   "fi": "minä hymyilen · hän hymyilee"
+  },
+  "indefinido": {
+   "es": "él sonrió",
+   "fi": "hän hymyili"
+  },
+  "imperfecto": {
+   "es": "él sonreía",
+   "fi": "hän oli hymyilemässä"
+  },
+  "futuro": {
+   "es": "él sonreirá",
+   "fi": "hän tulee hymyilemään"
+  },
+  "subjuntivo": {
+   "es": "que él sonría",
+   "fi": "että hän hymyilisi"
+  },
+  "participio": {
+   "es": "sonreído",
+   "fi": "hymyillyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sostener",
+   "fi": "pitää (kiinni) • tukea"
+  },
+  "presente": {
+   "es": "yo sostengo · él sostiene",
+   "fi": "minä pidän · hän pitää"
+  },
+  "indefinido": {
+   "es": "él sostuvo",
+   "fi": "hän piti"
+  },
+  "imperfecto": {
+   "es": "él sostenía",
+   "fi": "hän oli pitämässä"
+  },
+  "futuro": {
+   "es": "él sostendrá",
+   "fi": "hän tulee pitämään"
+  },
+  "subjuntivo": {
+   "es": "que él sostenga",
+   "fi": "että hän pitäisi"
+  },
+  "participio": {
+   "es": "sostenido",
+   "fi": "pidetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tener",
+   "fi": "olla jollakulla • pitää"
+  },
+  "presente": {
+   "es": "yo tengo · él tiene",
+   "fi": "minulla on · hänellä on"
+  },
+  "indefinido": {
+   "es": "él tuvo",
+   "fi": "hänellä oli"
+  },
+  "imperfecto": {
+   "es": "él tenía",
+   "fi": "hänellä oli"
+  },
+  "futuro": {
+   "es": "él tendrá",
+   "fi": "hänellä tulee olemaan"
+  },
+  "subjuntivo": {
+   "es": "que él tenga",
+   "fi": "että hänellä olisi"
+  },
+  "participio": {
+   "es": "tenido",
+   "fi": "ollut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traer",
+   "fi": "tuoda"
+  },
+  "presente": {
+   "es": "yo traigo · él trae",
+   "fi": "minä tuon · hän tuo"
+  },
+  "indefinido": {
+   "es": "él trajo",
+   "fi": "hän toi"
+  },
+  "imperfecto": {
+   "es": "él traía",
+   "fi": "hän oli tuomassa"
+  },
+  "futuro": {
+   "es": "él traerá",
+   "fi": "hän tulee tuomaan"
+  },
+  "subjuntivo": {
+   "es": "que él traiga",
+   "fi": "että hän toisi"
+  },
+  "participio": {
+   "es": "traído",
+   "fi": "tuotu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "transferir",
+   "fi": "siirtää"
+  },
+  "presente": {
+   "es": "yo transfiero · él transfiere",
+   "fi": "minä siirrän · hän siirtää"
+  },
+  "indefinido": {
+   "es": "él transfirió",
+   "fi": "hän siirsi"
+  },
+  "imperfecto": {
+   "es": "él transfería",
+   "fi": "hän oli siirtämässä"
+  },
+  "futuro": {
+   "es": "él transferirá",
+   "fi": "hän tulee siirtämään"
+  },
+  "subjuntivo": {
+   "es": "que él transfiera",
+   "fi": "että hän siirtäisi"
+  },
+  "participio": {
+   "es": "transferido",
+   "fi": "siirretty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "venir",
+   "fi": "tulla"
+  },
+  "presente": {
+   "es": "yo vengo · él viene",
+   "fi": "minä tulen · hän tulee"
+  },
+  "indefinido": {
+   "es": "él vino",
+   "fi": "hän tuli"
+  },
+  "imperfecto": {
+   "es": "él venía",
+   "fi": "hän oli tulemassa"
+  },
+  "futuro": {
+   "es": "él vendrá",
+   "fi": "hän tulee tulemaan"
+  },
+  "subjuntivo": {
+   "es": "que él venga",
+   "fi": "että hän tulisi"
+  },
+  "participio": {
+   "es": "venido",
+   "fi": "tullut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ver",
+   "fi": "nähdä"
+  },
+  "presente": {
+   "es": "yo veo · él ve",
+   "fi": "minä näen · hän näkee"
+  },
+  "indefinido": {
+   "es": "él vio",
+   "fi": "hän näki"
+  },
+  "imperfecto": {
+   "es": "él veía",
+   "fi": "hän oli näkemässä"
+  },
+  "futuro": {
+   "es": "él verá",
+   "fi": "hän tulee näkemään"
+  },
+  "subjuntivo": {
+   "es": "que él vea",
+   "fi": "että hän näkisi"
+  },
+  "participio": {
+   "es": "visto",
+   "fi": "nähty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vivir",
+   "fi": "elää • asua"
+  },
+  "presente": {
+   "es": "yo vivo · él vive",
+   "fi": "minä elän · hän elää"
+  },
+  "indefinido": {
+   "es": "él vivió",
+   "fi": "hän eli"
+  },
+  "imperfecto": {
+   "es": "él vivía",
+   "fi": "hän oli elämässä"
+  },
+  "futuro": {
+   "es": "él vivirá",
+   "fi": "hän tulee elämään"
+  },
+  "subjuntivo": {
+   "es": "que él viva",
+   "fi": "että hän eläisi"
+  },
+  "participio": {
+   "es": "vivido",
+   "fi": "elänyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volar",
+   "fi": "lentää"
+  },
+  "presente": {
+   "es": "yo vuelo · él vuela",
+   "fi": "minä lennän · hän lentää"
+  },
+  "indefinido": {
+   "es": "él voló",
+   "fi": "hän lensi"
+  },
+  "imperfecto": {
+   "es": "él volaba",
+   "fi": "hän oli lentämässä"
+  },
+  "futuro": {
+   "es": "él volará",
+   "fi": "hän tulee lentämään"
+  },
+  "subjuntivo": {
+   "es": "que él vuele",
+   "fi": "että hän lentäisi"
+  },
+  "participio": {
+   "es": "volado",
+   "fi": "lentänyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "advertir",
+   "fi": "varoittaa • huomata"
+  },
+  "presente": {
+   "es": "yo advierto · él advierte",
+   "fi": "minä varoitan · hän varoittaa"
+  },
+  "indefinido": {
+   "es": "él advirtió",
+   "fi": "hän varoitti"
+  },
+  "imperfecto": {
+   "es": "él advertía",
+   "fi": "hän oli varoittamassa"
+  },
+  "futuro": {
+   "es": "él advertirá",
+   "fi": "hän tulee varoittamaan"
+  },
+  "subjuntivo": {
+   "es": "que él advierta",
+   "fi": "että hän varoittaisi"
+  },
+  "participio": {
+   "es": "advertido",
+   "fi": "varoitettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aparecer",
+   "fi": "ilmestyä"
+  },
+  "presente": {
+   "es": "yo aparezco · él aparece",
+   "fi": "minä ilmestyn · hän ilmestyy"
+  },
+  "indefinido": {
+   "es": "él apareció",
+   "fi": "hän ilmestyi"
+  },
+  "imperfecto": {
+   "es": "él aparecía",
+   "fi": "hän oli ilmestymässä"
+  },
+  "futuro": {
+   "es": "él aparecerá",
+   "fi": "hän tulee ilmestymään"
+  },
+  "subjuntivo": {
+   "es": "que él aparezca",
+   "fi": "että hän ilmestyisi"
+  },
+  "participio": {
+   "es": "aparecido",
+   "fi": "ilmestynyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atender",
+   "fi": "palvella (asiakkaita) • hoitaa"
+  },
+  "presente": {
+   "es": "yo atiendo · él atiende",
+   "fi": "minä palvelen · hän palvelee"
+  },
+  "indefinido": {
+   "es": "él atendió",
+   "fi": "hän palveli"
+  },
+  "imperfecto": {
+   "es": "él atendía",
+   "fi": "hän oli palvelemassa"
+  },
+  "futuro": {
+   "es": "él atenderá",
+   "fi": "hän tulee palvelemaan"
+  },
+  "subjuntivo": {
+   "es": "que él atienda",
+   "fi": "että hän palvelisi"
+  },
+  "participio": {
+   "es": "atendido",
+   "fi": "palveltu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "avergonzarse",
+   "fi": "hävetä"
+  },
+  "presente": {
+   "es": "yo me avergüenzo · él se avergüenza",
+   "fi": "minä häpeän · hän häpeää"
+  },
+  "indefinido": {
+   "es": "él se avergonzó",
+   "fi": "hän häpesi"
+  },
+  "imperfecto": {
+   "es": "él se avergonzaba",
+   "fi": "hän häpesi"
+  },
+  "futuro": {
+   "es": "él se avergonzará",
+   "fi": "hän tulee häpeämään"
+  },
+  "subjuntivo": {
+   "es": "que él se avergüence",
+   "fi": "että hän häpeäisi"
+  },
+  "participio": {
+   "es": "avergonzado",
+   "fi": "hävennyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "caer",
+   "fi": "pudota • kaatua"
+  },
+  "presente": {
+   "es": "yo caigo · él cae",
+   "fi": "minä putoan · hän putoaa"
+  },
+  "indefinido": {
+   "es": "él cayó",
+   "fi": "hän putosi"
+  },
+  "imperfecto": {
+   "es": "él caía",
+   "fi": "hän oli putoamassa"
+  },
+  "futuro": {
+   "es": "él caerá",
+   "fi": "hän tulee putoamaan"
+  },
+  "subjuntivo": {
+   "es": "que él caiga",
+   "fi": "että hän putoaisi"
+  },
+  "participio": {
+   "es": "caído",
+   "fi": "pudonnut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "calentar",
+   "fi": "lämmittää"
+  },
+  "presente": {
+   "es": "yo caliento · él calienta",
+   "fi": "minä lämmitän · hän lämmittää"
+  },
+  "indefinido": {
+   "es": "él calentó",
+   "fi": "hän lämmitti"
+  },
+  "imperfecto": {
+   "es": "él calentaba",
+   "fi": "hän oli lämmittämässä"
+  },
+  "futuro": {
+   "es": "él calentará",
+   "fi": "hän tulee lämmittämään"
+  },
+  "subjuntivo": {
+   "es": "que él caliente",
+   "fi": "että hän lämmittäisi"
+  },
+  "participio": {
+   "es": "calentado",
+   "fi": "lämmitetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "colgar",
+   "fi": "ripustaa • lopettaa puhelu"
+  },
+  "presente": {
+   "es": "yo cuelgo · él cuelga",
+   "fi": "minä ripustan · hän ripustaa"
+  },
+  "indefinido": {
+   "es": "él colgó",
+   "fi": "hän ripusti"
+  },
+  "imperfecto": {
+   "es": "él colgaba",
+   "fi": "hän oli ripustamassa"
+  },
+  "futuro": {
+   "es": "él colgará",
+   "fi": "hän tulee ripustamaan"
+  },
+  "subjuntivo": {
+   "es": "que él cuelgue",
+   "fi": "että hän ripustaisi"
+  },
+  "participio": {
+   "es": "colgado",
+   "fi": "ripustettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comprobar",
+   "fi": "tarkistaa"
+  },
+  "presente": {
+   "es": "yo compruebo · él comprueba",
+   "fi": "minä tarkistan · hän tarkistaa"
+  },
+  "indefinido": {
+   "es": "él comprobó",
+   "fi": "hän tarkisti"
+  },
+  "imperfecto": {
+   "es": "él comprobaba",
+   "fi": "hän oli tarkistamassa"
+  },
+  "futuro": {
+   "es": "él comprobará",
+   "fi": "hän tulee tarkistamaan"
+  },
+  "subjuntivo": {
+   "es": "que él compruebe",
+   "fi": "että hän tarkistaisi"
+  },
+  "participio": {
+   "es": "comprobado",
+   "fi": "tarkistettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concluir",
+   "fi": "päättää • saattaa loppuun"
+  },
+  "presente": {
+   "es": "yo concluyo · él concluye",
+   "fi": "minä päätän · hän päättää"
+  },
+  "indefinido": {
+   "es": "él concluyó",
+   "fi": "hän päätti"
+  },
+  "imperfecto": {
+   "es": "él concluía",
+   "fi": "hän oli päättämässä"
+  },
+  "futuro": {
+   "es": "él concluirá",
+   "fi": "hän tulee päättämään"
+  },
+  "subjuntivo": {
+   "es": "que él concluya",
+   "fi": "että hän päättäisi"
+  },
+  "participio": {
+   "es": "concluido",
+   "fi": "päätetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conducir",
+   "fi": "ajaa • johtaa"
+  },
+  "presente": {
+   "es": "yo conduzco · él conduce",
+   "fi": "minä ajan · hän ajaa"
+  },
+  "indefinido": {
+   "es": "él condujo",
+   "fi": "hän ajoi"
+  },
+  "imperfecto": {
+   "es": "él conducía",
+   "fi": "hän oli ajamassa"
+  },
+  "futuro": {
+   "es": "él conducirá",
+   "fi": "hän tulee ajamaan"
+  },
+  "subjuntivo": {
+   "es": "que él conduzca",
+   "fi": "että hän ajaisi"
+  },
+  "participio": {
+   "es": "conducido",
+   "fi": "ajettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "construir",
+   "fi": "rakentaa"
+  },
+  "presente": {
+   "es": "yo construyo · él construye",
+   "fi": "minä rakennan · hän rakentaa"
+  },
+  "indefinido": {
+   "es": "él construyó",
+   "fi": "hän rakensi"
+  },
+  "imperfecto": {
+   "es": "él construía",
+   "fi": "hän oli rakentamassa"
+  },
+  "futuro": {
+   "es": "él construirá",
+   "fi": "hän tulee rakentamaan"
+  },
+  "subjuntivo": {
+   "es": "que él construya",
+   "fi": "että hän rakentaisi"
+  },
+  "participio": {
+   "es": "construido",
+   "fi": "rakennettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contar",
+   "fi": "kertoa • laskea"
+  },
+  "presente": {
+   "es": "yo cuento · él cuenta",
+   "fi": "minä kerron · hän kertoo"
+  },
+  "indefinido": {
+   "es": "él contó",
+   "fi": "hän kertoi"
+  },
+  "imperfecto": {
+   "es": "él contaba",
+   "fi": "hän oli kertomassa"
+  },
+  "futuro": {
+   "es": "él contará",
+   "fi": "hän tulee kertomaan"
+  },
+  "subjuntivo": {
+   "es": "que él cuente",
+   "fi": "että hän kertoisi"
+  },
+  "participio": {
+   "es": "contado",
+   "fi": "kerrottu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "crecer",
+   "fi": "kasvaa"
+  },
+  "presente": {
+   "es": "yo crezco · él crece",
+   "fi": "minä kasvan · hän kasvaa"
+  },
+  "indefinido": {
+   "es": "él creció",
+   "fi": "hän kasvoi"
+  },
+  "imperfecto": {
+   "es": "él crecía",
+   "fi": "hän oli kasvamassa"
+  },
+  "futuro": {
+   "es": "él crecerá",
+   "fi": "hän tulee kasvamaan"
+  },
+  "subjuntivo": {
+   "es": "que él crezca",
+   "fi": "että hän kasvaisi"
+  },
+  "participio": {
+   "es": "crecido",
+   "fi": "kasvanut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desaparecer",
+   "fi": "kadota"
+  },
+  "presente": {
+   "es": "yo desaparezco · él desaparece",
+   "fi": "minä katoan · hän katoaa"
+  },
+  "indefinido": {
+   "es": "él desapareció",
+   "fi": "hän katosi"
+  },
+  "imperfecto": {
+   "es": "él desaparecía",
+   "fi": "hän oli katoamassa"
+  },
+  "futuro": {
+   "es": "él desaparecerá",
+   "fi": "hän tulee katoamaan"
+  },
+  "subjuntivo": {
+   "es": "que él desaparezca",
+   "fi": "että hän katoaisi"
+  },
+  "participio": {
+   "es": "desaparecido",
+   "fi": "kadonnut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "describir",
+   "fi": "kuvata • kuvailla"
+  },
+  "presente": {
+   "es": "yo describo · él describe",
+   "fi": "minä kuvaan · hän kuvaa"
+  },
+  "indefinido": {
+   "es": "él describió",
+   "fi": "hän kuvasi"
+  },
+  "imperfecto": {
+   "es": "él describía",
+   "fi": "hän oli kuvaamassa"
+  },
+  "futuro": {
+   "es": "él describirá",
+   "fi": "hän tulee kuvaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él describa",
+   "fi": "että hän kuvaisi"
+  },
+  "participio": {
+   "es": "descrito",
+   "fi": "kuvattu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descubrir",
+   "fi": "löytää • paljastaa"
+  },
+  "presente": {
+   "es": "yo descubro · él descubre",
+   "fi": "minä löydän · hän löytää"
+  },
+  "indefinido": {
+   "es": "él descubrió",
+   "fi": "hän löysi"
+  },
+  "imperfecto": {
+   "es": "él descubría",
+   "fi": "hän oli löytämässä"
+  },
+  "futuro": {
+   "es": "él descubrirá",
+   "fi": "hän tulee löytämään"
+  },
+  "subjuntivo": {
+   "es": "que él descubra",
+   "fi": "että hän löytäisi"
+  },
+  "participio": {
+   "es": "descubierto",
+   "fi": "löydetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenterrar",
+   "fi": "kaivaa esiin"
+  },
+  "presente": {
+   "es": "yo desentierro · él desentierra",
+   "fi": "minä kaivan esiin · hän kaivaa esiin"
+  },
+  "indefinido": {
+   "es": "él desenterró",
+   "fi": "hän kaivoi esiin"
+  },
+  "imperfecto": {
+   "es": "él desenterraba",
+   "fi": "hän oli kaivamassa esiin"
+  },
+  "futuro": {
+   "es": "él desenterrará",
+   "fi": "hän tulee kaivamaan esiin"
+  },
+  "subjuntivo": {
+   "es": "que él desentierre",
+   "fi": "että hän kaivaisi esiin"
+  },
+  "participio": {
+   "es": "desenterrado",
+   "fi": "esiin kaivettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despedirse",
+   "fi": "hyvästellä • sanoa näkemiin"
+  },
+  "presente": {
+   "es": "yo me despido · él se despide",
+   "fi": "minä hyvästelen · hän hyvästelee"
+  },
+  "indefinido": {
+   "es": "él se despidió",
+   "fi": "hän hyvästeli"
+  },
+  "imperfecto": {
+   "es": "él se despedía",
+   "fi": "hän oli hyvästelemässä"
+  },
+  "futuro": {
+   "es": "él se despedirá",
+   "fi": "hän tulee hyvästelemään"
+  },
+  "subjuntivo": {
+   "es": "que él se despida",
+   "fi": "että hän hyvästelisi"
+  },
+  "participio": {
+   "es": "despedido",
+   "fi": "hyvästellyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despertar",
+   "fi": "herättää"
+  },
+  "presente": {
+   "es": "yo despierto · él despierta",
+   "fi": "minä herätän · hän herättää"
+  },
+  "indefinido": {
+   "es": "él despertó",
+   "fi": "hän herätti"
+  },
+  "imperfecto": {
+   "es": "él despertaba",
+   "fi": "hän oli herättämässä"
+  },
+  "futuro": {
+   "es": "él despertará",
+   "fi": "hän tulee herättämään"
+  },
+  "subjuntivo": {
+   "es": "que él despierte",
+   "fi": "että hän herättäisi"
+  },
+  "participio": {
+   "es": "despertado",
+   "fi": "herätetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desvestirse",
+   "fi": "riisuutua"
+  },
+  "presente": {
+   "es": "yo me desvisto · él se desviste",
+   "fi": "minä riisuudun · hän riisuutuu"
+  },
+  "indefinido": {
+   "es": "él se desvistió",
+   "fi": "hän riisuutui"
+  },
+  "imperfecto": {
+   "es": "él se desvestía",
+   "fi": "hän oli riisuutumassa"
+  },
+  "futuro": {
+   "es": "él se desvestirá",
+   "fi": "hän tulee riisuutumaan"
+  },
+  "subjuntivo": {
+   "es": "que él se desvista",
+   "fi": "että hän riisuutuisi"
+  },
+  "participio": {
+   "es": "desvestido",
+   "fi": "riisuutunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "detener",
+   "fi": "pysäyttää • pidättää"
+  },
+  "presente": {
+   "es": "yo detengo · él detiene",
+   "fi": "minä pysäytän · hän pysäyttää"
+  },
+  "indefinido": {
+   "es": "él detuvo",
+   "fi": "hän pysäytti"
+  },
+  "imperfecto": {
+   "es": "él detenía",
+   "fi": "hän oli pysäyttämässä"
+  },
+  "futuro": {
+   "es": "él detendrá",
+   "fi": "hän tulee pysäyttämään"
+  },
+  "subjuntivo": {
+   "es": "que él detenga",
+   "fi": "että hän pysäyttäisi"
+  },
+  "participio": {
+   "es": "detenido",
+   "fi": "pysäytetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "devolver",
+   "fi": "palauttaa • antaa takaisin"
+  },
+  "presente": {
+   "es": "yo devuelvo · él devuelve",
+   "fi": "minä palautan · hän palauttaa"
+  },
+  "indefinido": {
+   "es": "él devolvió",
+   "fi": "hän palautti"
+  },
+  "imperfecto": {
+   "es": "él devolvía",
+   "fi": "hän oli palauttamassa"
+  },
+  "futuro": {
+   "es": "él devolverá",
+   "fi": "hän tulee palauttamaan"
+  },
+  "subjuntivo": {
+   "es": "que él devuelva",
+   "fi": "että hän palauttaisi"
+  },
+  "participio": {
+   "es": "devuelto",
+   "fi": "palautettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "disolver",
+   "fi": "liuottaa • hajottaa"
+  },
+  "presente": {
+   "es": "yo disuelvo · él disuelve",
+   "fi": "minä liuotan · hän liuottaa"
+  },
+  "indefinido": {
+   "es": "él disolvió",
+   "fi": "hän liuotti"
+  },
+  "imperfecto": {
+   "es": "él disolvía",
+   "fi": "hän oli liuottamassa"
+  },
+  "futuro": {
+   "es": "él disolverá",
+   "fi": "hän tulee liuottamaan"
+  },
+  "subjuntivo": {
+   "es": "que él disuelva",
+   "fi": "että hän liuottaisi"
+  },
+  "participio": {
+   "es": "disuelto",
+   "fi": "liuotettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "doler",
+   "fi": "sattua • särkeä"
+  },
+  "presente": {
+   "es": "le duele",
+   "fi": "häneen sattuu"
+  },
+  "indefinido": {
+   "es": "le dolió",
+   "fi": "häneen sattui"
+  },
+  "imperfecto": {
+   "es": "le dolía",
+   "fi": "häneen sattui"
+  },
+  "futuro": {
+   "es": "le dolerá",
+   "fi": "häneen tulee sattumaan"
+  },
+  "subjuntivo": {
+   "es": "que le duela",
+   "fi": "että häneen sattuisi"
+  },
+  "participio": {
+   "es": "dolido",
+   "fi": "sattunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "elegir",
+   "fi": "valita"
+  },
+  "presente": {
+   "es": "yo elijo · él elige",
+   "fi": "minä valitsen · hän valitsee"
+  },
+  "indefinido": {
+   "es": "él eligió",
+   "fi": "hän valitsi"
+  },
+  "imperfecto": {
+   "es": "él elegía",
+   "fi": "hän oli valitsemassa"
+  },
+  "futuro": {
+   "es": "él elegirá",
+   "fi": "hän tulee valitsemaan"
+  },
+  "subjuntivo": {
+   "es": "que él elija",
+   "fi": "että hän valitsisi"
+  },
+  "participio": {
+   "es": "elegido",
+   "fi": "valittu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encender",
+   "fi": "sytyttää • laittaa päälle"
+  },
+  "presente": {
+   "es": "yo enciendo · él enciende",
+   "fi": "minä sytytän · hän sytyttää"
+  },
+  "indefinido": {
+   "es": "él encendió",
+   "fi": "hän sytytti"
+  },
+  "imperfecto": {
+   "es": "él encendía",
+   "fi": "hän oli sytyttämässä"
+  },
+  "futuro": {
+   "es": "él encenderá",
+   "fi": "hän tulee sytyttämään"
+  },
+  "subjuntivo": {
+   "es": "que él encienda",
+   "fi": "että hän sytyttäisi"
+  },
+  "participio": {
+   "es": "encendido",
+   "fi": "sytytetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entumecerse",
+   "fi": "puutua • kangistua"
+  },
+  "presente": {
+   "es": "yo me entumezco · él se entumece",
+   "fi": "minä puudun · hän puutuu"
+  },
+  "indefinido": {
+   "es": "él se entumeció",
+   "fi": "hän puutui"
+  },
+  "imperfecto": {
+   "es": "él se entumecía",
+   "fi": "hän oli puutumassa"
+  },
+  "futuro": {
+   "es": "él se entumecerá",
+   "fi": "hän tulee puutumaan"
+  },
+  "subjuntivo": {
+   "es": "que él se entumezca",
+   "fi": "että hän puutuisi"
+  },
+  "participio": {
+   "es": "entumecido",
+   "fi": "puutunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esclarecer",
+   "fi": "selvittää"
+  },
+  "presente": {
+   "es": "yo esclarezco · él esclarece",
+   "fi": "minä selvitän · hän selvittää"
+  },
+  "indefinido": {
+   "es": "él esclareció",
+   "fi": "hän selvitti"
+  },
+  "imperfecto": {
+   "es": "él esclarecía",
+   "fi": "hän oli selvittämässä"
+  },
+  "futuro": {
+   "es": "él esclarecerá",
+   "fi": "hän tulee selvittämään"
+  },
+  "subjuntivo": {
+   "es": "que él esclarezca",
+   "fi": "että hän selvittäisi"
+  },
+  "participio": {
+   "es": "esclarecido",
+   "fi": "selvitetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "florecer",
+   "fi": "kukkia • kukoistaa"
+  },
+  "presente": {
+   "es": "yo florezco · él florece",
+   "fi": "minä kukin · se kukkii"
+  },
+  "indefinido": {
+   "es": "él floreció",
+   "fi": "se kukki"
+  },
+  "imperfecto": {
+   "es": "él florecía",
+   "fi": "se oli kukkimassa"
+  },
+  "futuro": {
+   "es": "él florecerá",
+   "fi": "se tulee kukkimaan"
+  },
+  "subjuntivo": {
+   "es": "que él florezca",
+   "fi": "että se kukkisi"
+  },
+  "participio": {
+   "es": "florecido",
+   "fi": "kukkinut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "forzar",
+   "fi": "pakottaa • murtaa"
+  },
+  "presente": {
+   "es": "yo fuerzo · él fuerza",
+   "fi": "minä pakotan · hän pakottaa"
+  },
+  "indefinido": {
+   "es": "él forzó",
+   "fi": "hän pakotti"
+  },
+  "imperfecto": {
+   "es": "él forzaba",
+   "fi": "hän oli pakottamassa"
+  },
+  "futuro": {
+   "es": "él forzará",
+   "fi": "hän tulee pakottamaan"
+  },
+  "subjuntivo": {
+   "es": "que él fuerce",
+   "fi": "että hän pakottaisi"
+  },
+  "participio": {
+   "es": "forzado",
+   "fi": "pakotettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imponer",
+   "fi": "määrätä • asettaa"
+  },
+  "presente": {
+   "es": "yo impongo · él impone",
+   "fi": "minä määrään · hän määrää"
+  },
+  "indefinido": {
+   "es": "él impuso",
+   "fi": "hän määräsi"
+  },
+  "imperfecto": {
+   "es": "él imponía",
+   "fi": "hän oli määräämässä"
+  },
+  "futuro": {
+   "es": "él impondrá",
+   "fi": "hän tulee määräämään"
+  },
+  "subjuntivo": {
+   "es": "que él imponga",
+   "fi": "että hän määräisi"
+  },
+  "participio": {
+   "es": "impuesto",
+   "fi": "määrätty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "inscribir",
+   "fi": "kirjata • ilmoittaa (kurssille)"
+  },
+  "presente": {
+   "es": "yo inscribo · él inscribe",
+   "fi": "minä kirjaan · hän kirjaa"
+  },
+  "indefinido": {
+   "es": "él inscribió",
+   "fi": "hän kirjasi"
+  },
+  "imperfecto": {
+   "es": "él inscribía",
+   "fi": "hän oli kirjaamassa"
+  },
+  "futuro": {
+   "es": "él inscribirá",
+   "fi": "hän tulee kirjaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él inscriba",
+   "fi": "että hän kirjaisi"
+  },
+  "participio": {
+   "es": "inscrito",
+   "fi": "kirjattu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "lucir",
+   "fi": "loistaa • esitellä"
+  },
+  "presente": {
+   "es": "yo luzco · él luce",
+   "fi": "minä loistan · hän loistaa"
+  },
+  "indefinido": {
+   "es": "él lució",
+   "fi": "hän loisti"
+  },
+  "imperfecto": {
+   "es": "él lucía",
+   "fi": "hän oli loistamassa"
+  },
+  "futuro": {
+   "es": "él lucirá",
+   "fi": "hän tulee loistamaan"
+  },
+  "subjuntivo": {
+   "es": "que él luzca",
+   "fi": "että hän loistaisi"
+  },
+  "participio": {
+   "es": "lucido",
+   "fi": "loistanut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "medir",
+   "fi": "mitata"
+  },
+  "presente": {
+   "es": "yo mido · él mide",
+   "fi": "minä mittaan · hän mittaa"
+  },
+  "indefinido": {
+   "es": "él midió",
+   "fi": "hän mittasi"
+  },
+  "imperfecto": {
+   "es": "él medía",
+   "fi": "hän oli mittaamassa"
+  },
+  "futuro": {
+   "es": "él medirá",
+   "fi": "hän tulee mittaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él mida",
+   "fi": "että hän mittaisi"
+  },
+  "participio": {
+   "es": "medido",
+   "fi": "mitattu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mentir",
+   "fi": "valehdella"
+  },
+  "presente": {
+   "es": "yo miento · él miente",
+   "fi": "minä valehtelen · hän valehtelee"
+  },
+  "indefinido": {
+   "es": "él mintió",
+   "fi": "hän valehteli"
+  },
+  "imperfecto": {
+   "es": "él mentía",
+   "fi": "hän oli valehtelemassa"
+  },
+  "futuro": {
+   "es": "él mentirá",
+   "fi": "hän tulee valehtelemaan"
+  },
+  "subjuntivo": {
+   "es": "que él mienta",
+   "fi": "että hän valehtelisi"
+  },
+  "participio": {
+   "es": "mentido",
+   "fi": "valehdellut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morder",
+   "fi": "purra"
+  },
+  "presente": {
+   "es": "yo muerdo · él muerde",
+   "fi": "minä puren · hän puree"
+  },
+  "indefinido": {
+   "es": "él mordió",
+   "fi": "hän puri"
+  },
+  "imperfecto": {
+   "es": "él mordía",
+   "fi": "hän oli puremassa"
+  },
+  "futuro": {
+   "es": "él morderá",
+   "fi": "hän tulee puremaan"
+  },
+  "subjuntivo": {
+   "es": "que él muerda",
+   "fi": "että hän purisi"
+  },
+  "participio": {
+   "es": "mordido",
+   "fi": "purtu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morir",
+   "fi": "kuolla"
+  },
+  "presente": {
+   "es": "yo muero · él muere",
+   "fi": "minä kuolen · hän kuolee"
+  },
+  "indefinido": {
+   "es": "él murió",
+   "fi": "hän kuoli"
+  },
+  "imperfecto": {
+   "es": "él moría",
+   "fi": "hän oli kuolemassa"
+  },
+  "futuro": {
+   "es": "él morirá",
+   "fi": "hän tulee kuolemaan"
+  },
+  "subjuntivo": {
+   "es": "que él muera",
+   "fi": "että hän kuolisi"
+  },
+  "participio": {
+   "es": "muerto",
+   "fi": "kuollut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mostrar",
+   "fi": "näyttää"
+  },
+  "presente": {
+   "es": "yo muestro · él muestra",
+   "fi": "minä näytän · hän näyttää"
+  },
+  "indefinido": {
+   "es": "él mostró",
+   "fi": "hän näytti"
+  },
+  "imperfecto": {
+   "es": "él mostraba",
+   "fi": "hän oli näyttämässä"
+  },
+  "futuro": {
+   "es": "él mostrará",
+   "fi": "hän tulee näyttämään"
+  },
+  "subjuntivo": {
+   "es": "que él muestre",
+   "fi": "että hän näyttäisi"
+  },
+  "participio": {
+   "es": "mostrado",
+   "fi": "näytetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oler",
+   "fi": "haistaa • tuoksua"
+  },
+  "presente": {
+   "es": "yo huelo · él huele",
+   "fi": "minä haistan · hän haistaa"
+  },
+  "indefinido": {
+   "es": "él olió",
+   "fi": "hän haistoi"
+  },
+  "imperfecto": {
+   "es": "él olía",
+   "fi": "hän haistoi"
+  },
+  "futuro": {
+   "es": "él olerá",
+   "fi": "hän tulee haistamaan"
+  },
+  "subjuntivo": {
+   "es": "que él huela",
+   "fi": "että hän haistaisi"
+  },
+  "participio": {
+   "es": "olido",
+   "fi": "haistettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "parecer",
+   "fi": "näyttää (joltakin) • vaikuttaa"
+  },
+  "presente": {
+   "es": "yo parezco · él parece",
+   "fi": "minä näytän · hän näyttää"
+  },
+  "indefinido": {
+   "es": "él pareció",
+   "fi": "hän näytti"
+  },
+  "imperfecto": {
+   "es": "él parecía",
+   "fi": "hän näytti"
+  },
+  "futuro": {
+   "es": "él parecerá",
+   "fi": "hän tulee näyttämään"
+  },
+  "subjuntivo": {
+   "es": "que él parezca",
+   "fi": "että hän näyttäisi"
+  },
+  "participio": {
+   "es": "parecido",
+   "fi": "näyttänyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pertenecer",
+   "fi": "kuulua"
+  },
+  "presente": {
+   "es": "yo pertenezco · él pertenece",
+   "fi": "minä kuulun · hän kuuluu"
+  },
+  "indefinido": {
+   "es": "él perteneció",
+   "fi": "hän kuului"
+  },
+  "imperfecto": {
+   "es": "él pertenecía",
+   "fi": "hän kuului"
+  },
+  "futuro": {
+   "es": "él pertenecerá",
+   "fi": "hän tulee kuulumaan"
+  },
+  "subjuntivo": {
+   "es": "que él pertenezca",
+   "fi": "että hän kuuluisi"
+  },
+  "participio": {
+   "es": "pertenecido",
+   "fi": "kuulunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "plegar",
+   "fi": "taittaa"
+  },
+  "presente": {
+   "es": "yo pliego · él pliega",
+   "fi": "minä taitan · hän taittaa"
+  },
+  "indefinido": {
+   "es": "él plegó",
+   "fi": "hän taittoi"
+  },
+  "imperfecto": {
+   "es": "él plegaba",
+   "fi": "hän oli taittamassa"
+  },
+  "futuro": {
+   "es": "él plegará",
+   "fi": "hän tulee taittamaan"
+  },
+  "subjuntivo": {
+   "es": "que él pliegue",
+   "fi": "että hän taittaisi"
+  },
+  "participio": {
+   "es": "plegado",
+   "fi": "taitettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poseer",
+   "fi": "omistaa"
+  },
+  "presente": {
+   "es": "yo poseo · él posee",
+   "fi": "minä omistan · hän omistaa"
+  },
+  "indefinido": {
+   "es": "él poseyó",
+   "fi": "hän omisti"
+  },
+  "imperfecto": {
+   "es": "él poseía",
+   "fi": "hän omisti"
+  },
+  "futuro": {
+   "es": "él poseerá",
+   "fi": "hän tulee omistamaan"
+  },
+  "subjuntivo": {
+   "es": "que él posea",
+   "fi": "että hän omistaisi"
+  },
+  "participio": {
+   "es": "poseído",
+   "fi": "omistettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "posponer",
+   "fi": "lykätä"
+  },
+  "presente": {
+   "es": "yo pospongo · él pospone",
+   "fi": "minä lykkään · hän lykkää"
+  },
+  "indefinido": {
+   "es": "él pospuso",
+   "fi": "hän lykkäsi"
+  },
+  "imperfecto": {
+   "es": "él posponía",
+   "fi": "hän oli lykkäämässä"
+  },
+  "futuro": {
+   "es": "él pospondrá",
+   "fi": "hän tulee lykkäämään"
+  },
+  "subjuntivo": {
+   "es": "que él posponga",
+   "fi": "että hän lykkäisi"
+  },
+  "participio": {
+   "es": "pospuesto",
+   "fi": "lykätty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prohibir",
+   "fi": "kieltää"
+  },
+  "presente": {
+   "es": "yo prohíbo · él prohíbe",
+   "fi": "minä kiellän · hän kieltää"
+  },
+  "indefinido": {
+   "es": "él prohibió",
+   "fi": "hän kielsi"
+  },
+  "imperfecto": {
+   "es": "él prohibía",
+   "fi": "hän oli kieltämässä"
+  },
+  "futuro": {
+   "es": "él prohibirá",
+   "fi": "hän tulee kieltämään"
+  },
+  "subjuntivo": {
+   "es": "que él prohíba",
+   "fi": "että hän kieltäisi"
+  },
+  "participio": {
+   "es": "prohibido",
+   "fi": "kielletty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recalentar",
+   "fi": "lämmittää uudelleen"
+  },
+  "presente": {
+   "es": "yo recaliento · él recalienta",
+   "fi": "minä lämmitän uudelleen · hän lämmittää uudelleen"
+  },
+  "indefinido": {
+   "es": "él recalentó",
+   "fi": "hän lämmitti uudelleen"
+  },
+  "imperfecto": {
+   "es": "él recalentaba",
+   "fi": "hän oli lämmittämässä uudelleen"
+  },
+  "futuro": {
+   "es": "él recalentará",
+   "fi": "hän tulee lämmittämään uudelleen"
+  },
+  "subjuntivo": {
+   "es": "que él recaliente",
+   "fi": "että hän lämmittäisi uudelleen"
+  },
+  "participio": {
+   "es": "recalentado",
+   "fi": "uudelleen lämmitetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recomendar",
+   "fi": "suositella"
+  },
+  "presente": {
+   "es": "yo recomiendo · él recomienda",
+   "fi": "minä suosittelen · hän suosittelee"
+  },
+  "indefinido": {
+   "es": "él recomendó",
+   "fi": "hän suositteli"
+  },
+  "imperfecto": {
+   "es": "él recomendaba",
+   "fi": "hän oli suosittelemassa"
+  },
+  "futuro": {
+   "es": "él recomendará",
+   "fi": "hän tulee suosittelemaan"
+  },
+  "subjuntivo": {
+   "es": "que él recomiende",
+   "fi": "että hän suosittelisi"
+  },
+  "participio": {
+   "es": "recomendado",
+   "fi": "suositeltu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reconocer",
+   "fi": "tunnistaa • myöntää"
+  },
+  "presente": {
+   "es": "yo reconozco · él reconoce",
+   "fi": "minä tunnistan · hän tunnistaa"
+  },
+  "indefinido": {
+   "es": "él reconoció",
+   "fi": "hän tunnisti"
+  },
+  "imperfecto": {
+   "es": "él reconocía",
+   "fi": "hän oli tunnistamassa"
+  },
+  "futuro": {
+   "es": "él reconocerá",
+   "fi": "hän tulee tunnistamaan"
+  },
+  "subjuntivo": {
+   "es": "que él reconozca",
+   "fi": "että hän tunnistaisi"
+  },
+  "participio": {
+   "es": "reconocido",
+   "fi": "tunnistettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recordar",
+   "fi": "muistaa • muistuttaa"
+  },
+  "presente": {
+   "es": "yo recuerdo · él recuerda",
+   "fi": "minä muistan · hän muistaa"
+  },
+  "indefinido": {
+   "es": "él recordó",
+   "fi": "hän muisti"
+  },
+  "imperfecto": {
+   "es": "él recordaba",
+   "fi": "hän muisti"
+  },
+  "futuro": {
+   "es": "él recordará",
+   "fi": "hän tulee muistamaan"
+  },
+  "subjuntivo": {
+   "es": "que él recuerde",
+   "fi": "että hän muistaisi"
+  },
+  "participio": {
+   "es": "recordado",
+   "fi": "muistettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "regar",
+   "fi": "kastella"
+  },
+  "presente": {
+   "es": "yo riego · él riega",
+   "fi": "minä kastelen · hän kastelee"
+  },
+  "indefinido": {
+   "es": "él regó",
+   "fi": "hän kasteli"
+  },
+  "imperfecto": {
+   "es": "él regaba",
+   "fi": "hän oli kastelemassa"
+  },
+  "futuro": {
+   "es": "él regará",
+   "fi": "hän tulee kastelemaan"
+  },
+  "subjuntivo": {
+   "es": "que él riegue",
+   "fi": "että hän kastelisi"
+  },
+  "participio": {
+   "es": "regado",
+   "fi": "kasteltu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remover",
+   "fi": "sekoittaa • siirtää"
+  },
+  "presente": {
+   "es": "yo remuevo · él remueve",
+   "fi": "minä sekoitan · hän sekoittaa"
+  },
+  "indefinido": {
+   "es": "él removió",
+   "fi": "hän sekoitti"
+  },
+  "imperfecto": {
+   "es": "él removía",
+   "fi": "hän oli sekoittamassa"
+  },
+  "futuro": {
+   "es": "él removerá",
+   "fi": "hän tulee sekoittamaan"
+  },
+  "subjuntivo": {
+   "es": "que él remueva",
+   "fi": "että hän sekoittaisi"
+  },
+  "participio": {
+   "es": "removido",
+   "fi": "sekoitettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rendirse",
+   "fi": "antautua • luovuttaa"
+  },
+  "presente": {
+   "es": "yo me rindo · él se rinde",
+   "fi": "minä antaudun · hän antautuu"
+  },
+  "indefinido": {
+   "es": "él se rindió",
+   "fi": "hän antautui"
+  },
+  "imperfecto": {
+   "es": "él se rendía",
+   "fi": "hän oli antautumassa"
+  },
+  "futuro": {
+   "es": "él se rendirá",
+   "fi": "hän tulee antautumaan"
+  },
+  "subjuntivo": {
+   "es": "que él se rinda",
+   "fi": "että hän antautuisi"
+  },
+  "participio": {
+   "es": "rendido",
+   "fi": "antautunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "repetir",
+   "fi": "toistaa"
+  },
+  "presente": {
+   "es": "yo repito · él repite",
+   "fi": "minä toistan · hän toistaa"
+  },
+  "indefinido": {
+   "es": "él repitió",
+   "fi": "hän toisti"
+  },
+  "imperfecto": {
+   "es": "él repetía",
+   "fi": "hän oli toistamassa"
+  },
+  "futuro": {
+   "es": "él repetirá",
+   "fi": "hän tulee toistamaan"
+  },
+  "subjuntivo": {
+   "es": "que él repita",
+   "fi": "että hän toistaisi"
+  },
+  "participio": {
+   "es": "repetido",
+   "fi": "toistettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "salir",
+   "fi": "lähteä • mennä ulos"
+  },
+  "presente": {
+   "es": "yo salgo · él sale",
+   "fi": "minä lähden · hän lähtee"
+  },
+  "indefinido": {
+   "es": "él salió",
+   "fi": "hän lähti"
+  },
+  "imperfecto": {
+   "es": "él salía",
+   "fi": "hän oli lähtemässä"
+  },
+  "futuro": {
+   "es": "él saldrá",
+   "fi": "hän tulee lähtemään"
+  },
+  "subjuntivo": {
+   "es": "que él salga",
+   "fi": "että hän lähtisi"
+  },
+  "participio": {
+   "es": "salido",
+   "fi": "lähtenyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "seguir",
+   "fi": "seurata • jatkaa"
+  },
+  "presente": {
+   "es": "yo sigo · él sigue",
+   "fi": "minä seuraan · hän seuraa"
+  },
+  "indefinido": {
+   "es": "él siguió",
+   "fi": "hän seurasi"
+  },
+  "imperfecto": {
+   "es": "él seguía",
+   "fi": "hän oli seuraamassa"
+  },
+  "futuro": {
+   "es": "él seguirá",
+   "fi": "hän tulee seuraamaan"
+  },
+  "subjuntivo": {
+   "es": "que él siga",
+   "fi": "että hän seuraisi"
+  },
+  "participio": {
+   "es": "seguido",
+   "fi": "seurattu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentarse",
+   "fi": "istuutua"
+  },
+  "presente": {
+   "es": "yo me siento · él se sienta",
+   "fi": "minä istuudun · hän istuutuu"
+  },
+  "indefinido": {
+   "es": "él se sentó",
+   "fi": "hän istuutui"
+  },
+  "imperfecto": {
+   "es": "él se sentaba",
+   "fi": "hän oli istuutumassa"
+  },
+  "futuro": {
+   "es": "él se sentará",
+   "fi": "hän tulee istuutumaan"
+  },
+  "subjuntivo": {
+   "es": "que él se siente",
+   "fi": "että hän istuutuisi"
+  },
+  "participio": {
+   "es": "sentado",
+   "fi": "istuutunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentir",
+   "fi": "tuntea • olla pahoillaan"
+  },
+  "presente": {
+   "es": "yo siento · él siente",
+   "fi": "minä tunnen · hän tuntee"
+  },
+  "indefinido": {
+   "es": "él sintió",
+   "fi": "hän tunsi"
+  },
+  "imperfecto": {
+   "es": "él sentía",
+   "fi": "hän tunsi"
+  },
+  "futuro": {
+   "es": "él sentirá",
+   "fi": "hän tulee tuntemaan"
+  },
+  "subjuntivo": {
+   "es": "que él sienta",
+   "fi": "että hän tuntisi"
+  },
+  "participio": {
+   "es": "sentido",
+   "fi": "tunnettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonar",
+   "fi": "soida • kuulostaa"
+  },
+  "presente": {
+   "es": "yo sueno · él suena",
+   "fi": "minä soin · se soi"
+  },
+  "indefinido": {
+   "es": "él sonó",
+   "fi": "se soi"
+  },
+  "imperfecto": {
+   "es": "él sonaba",
+   "fi": "se oli soimassa"
+  },
+  "futuro": {
+   "es": "él sonará",
+   "fi": "se tulee soimaan"
+  },
+  "subjuntivo": {
+   "es": "que él suene",
+   "fi": "että se soisi"
+  },
+  "participio": {
+   "es": "sonado",
+   "fi": "soinut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soñar",
+   "fi": "uneksia • nähdä unta"
+  },
+  "presente": {
+   "es": "yo sueño · él sueña",
+   "fi": "minä uneksin · hän uneksii"
+  },
+  "indefinido": {
+   "es": "él soñó",
+   "fi": "hän uneksi"
+  },
+  "imperfecto": {
+   "es": "él soñaba",
+   "fi": "hän oli uneksimassa"
+  },
+  "futuro": {
+   "es": "él soñará",
+   "fi": "hän tulee uneksimaan"
+  },
+  "subjuntivo": {
+   "es": "que él sueñe",
+   "fi": "että hän uneksisi"
+  },
+  "participio": {
+   "es": "soñado",
+   "fi": "uneksinut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "teñir",
+   "fi": "värjätä"
+  },
+  "presente": {
+   "es": "yo tiño · él tiñe",
+   "fi": "minä värjään · hän värjää"
+  },
+  "indefinido": {
+   "es": "él tiñó",
+   "fi": "hän värjäsi"
+  },
+  "imperfecto": {
+   "es": "él teñía",
+   "fi": "hän oli värjäämässä"
+  },
+  "futuro": {
+   "es": "él teñirá",
+   "fi": "hän tulee värjäämään"
+  },
+  "subjuntivo": {
+   "es": "que él tiña",
+   "fi": "että hän värjäisi"
+  },
+  "participio": {
+   "es": "teñido",
+   "fi": "värjätty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traducir",
+   "fi": "kääntää"
+  },
+  "presente": {
+   "es": "yo traduzco · él traduce",
+   "fi": "minä käännän · hän kääntää"
+  },
+  "indefinido": {
+   "es": "él tradujo",
+   "fi": "hän käänsi"
+  },
+  "imperfecto": {
+   "es": "él traducía",
+   "fi": "hän oli kääntämässä"
+  },
+  "futuro": {
+   "es": "él traducirá",
+   "fi": "hän tulee kääntämään"
+  },
+  "subjuntivo": {
+   "es": "que él traduzca",
+   "fi": "että hän kääntäisi"
+  },
+  "participio": {
+   "es": "traducido",
+   "fi": "käännetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "verter",
+   "fi": "kaataa • läikyttää"
+  },
+  "presente": {
+   "es": "yo vierto · él vierte",
+   "fi": "minä kaadan · hän kaataa"
+  },
+  "indefinido": {
+   "es": "él vertió",
+   "fi": "hän kaatoi"
+  },
+  "imperfecto": {
+   "es": "él vertía",
+   "fi": "hän oli kaatamassa"
+  },
+  "futuro": {
+   "es": "él verterá",
+   "fi": "hän tulee kaatamaan"
+  },
+  "subjuntivo": {
+   "es": "que él vierta",
+   "fi": "että hän kaataisi"
+  },
+  "participio": {
+   "es": "vertido",
+   "fi": "kaadettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vestir",
+   "fi": "pukea"
+  },
+  "presente": {
+   "es": "yo visto · él viste",
+   "fi": "minä puen · hän pukee"
+  },
+  "indefinido": {
+   "es": "él vistió",
+   "fi": "hän puki"
+  },
+  "imperfecto": {
+   "es": "él vestía",
+   "fi": "hän oli pukemassa"
+  },
+  "futuro": {
+   "es": "él vestirá",
+   "fi": "hän tulee pukemaan"
+  },
+  "subjuntivo": {
+   "es": "que él vista",
+   "fi": "että hän pukisi"
+  },
+  "participio": {
+   "es": "vestido",
+   "fi": "puettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volver",
+   "fi": "palata"
+  },
+  "presente": {
+   "es": "yo vuelvo · él vuelve",
+   "fi": "minä palaan · hän palaa"
+  },
+  "indefinido": {
+   "es": "él volvió",
+   "fi": "hän palasi"
+  },
+  "imperfecto": {
+   "es": "él volvía",
+   "fi": "hän oli palaamassa"
+  },
+  "futuro": {
+   "es": "él volverá",
+   "fi": "hän tulee palaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él vuelva",
+   "fi": "että hän palaisi"
+  },
+  "participio": {
+   "es": "vuelto",
+   "fi": "palannut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abastecer",
+   "fi": "toimittaa • huoltaa"
+  },
+  "presente": {
+   "es": "yo abastezco · él abastece",
+   "fi": "minä toimitan · hän toimittaa"
+  },
+  "indefinido": {
+   "es": "él abasteció",
+   "fi": "hän toimitti"
+  },
+  "imperfecto": {
+   "es": "él abastecía",
+   "fi": "hän oli toimittamassa"
+  },
+  "futuro": {
+   "es": "él abastecerá",
+   "fi": "hän tulee toimittamaan"
+  },
+  "subjuntivo": {
+   "es": "que él abastezca",
+   "fi": "että hän toimittaisi"
+  },
+  "participio": {
+   "es": "abastecido",
+   "fi": "toimitettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "acordar",
+   "fi": "sopia • päättää"
+  },
+  "presente": {
+   "es": "yo acuerdo · él acuerda",
+   "fi": "minä sovin · hän sopii"
+  },
+  "indefinido": {
+   "es": "él acordó",
+   "fi": "hän sopi"
+  },
+  "imperfecto": {
+   "es": "él acordaba",
+   "fi": "hän oli sopimassa"
+  },
+  "futuro": {
+   "es": "él acordará",
+   "fi": "hän tulee sopimaan"
+  },
+  "subjuntivo": {
+   "es": "que él acuerde",
+   "fi": "että hän sopisi"
+  },
+  "participio": {
+   "es": "acordado",
+   "fi": "sovittu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adquirir",
+   "fi": "hankkia • ostaa"
+  },
+  "presente": {
+   "es": "yo adquiero · él adquiere",
+   "fi": "minä hankin · hän hankkii"
+  },
+  "indefinido": {
+   "es": "él adquirió",
+   "fi": "hän hankki"
+  },
+  "imperfecto": {
+   "es": "él adquiría",
+   "fi": "hän oli hankkimassa"
+  },
+  "futuro": {
+   "es": "él adquirirá",
+   "fi": "hän tulee hankkimaan"
+  },
+  "subjuntivo": {
+   "es": "que él adquiera",
+   "fi": "että hän hankkisi"
+  },
+  "participio": {
+   "es": "adquirido",
+   "fi": "hankittu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adscribir",
+   "fi": "liittää • osoittaa (johonkin)"
+  },
+  "presente": {
+   "es": "yo adscribo · él adscribe",
+   "fi": "minä liitän · hän liittää"
+  },
+  "indefinido": {
+   "es": "él adscribió",
+   "fi": "hän liitti"
+  },
+  "imperfecto": {
+   "es": "él adscribía",
+   "fi": "hän oli liittämässä"
+  },
+  "futuro": {
+   "es": "él adscribirá",
+   "fi": "hän tulee liittämään"
+  },
+  "subjuntivo": {
+   "es": "que él adscriba",
+   "fi": "että hän liittäisi"
+  },
+  "participio": {
+   "es": "adscrito",
+   "fi": "liitetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ahumar",
+   "fi": "savustaa"
+  },
+  "presente": {
+   "es": "yo ahúmo · él ahúma",
+   "fi": "minä savustan · hän savustaa"
+  },
+  "indefinido": {
+   "es": "él ahumó",
+   "fi": "hän savusti"
+  },
+  "imperfecto": {
+   "es": "él ahumaba",
+   "fi": "hän oli savustamassa"
+  },
+  "futuro": {
+   "es": "él ahumará",
+   "fi": "hän tulee savustamaan"
+  },
+  "subjuntivo": {
+   "es": "que él ahúme",
+   "fi": "että hän savustaisi"
+  },
+  "participio": {
+   "es": "ahumado",
+   "fi": "savustettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aislar",
+   "fi": "eristää"
+  },
+  "presente": {
+   "es": "yo aíslo · él aísla",
+   "fi": "minä eristän · hän eristää"
+  },
+  "indefinido": {
+   "es": "él aisló",
+   "fi": "hän eristi"
+  },
+  "imperfecto": {
+   "es": "él aislaba",
+   "fi": "hän oli eristämässä"
+  },
+  "futuro": {
+   "es": "él aislará",
+   "fi": "hän tulee eristämään"
+  },
+  "subjuntivo": {
+   "es": "que él aísle",
+   "fi": "että hän eristäisi"
+  },
+  "participio": {
+   "es": "aislado",
+   "fi": "eristetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "alentar",
+   "fi": "rohkaista"
+  },
+  "presente": {
+   "es": "yo aliento · él alienta",
+   "fi": "minä rohkaisen · hän rohkaisee"
+  },
+  "indefinido": {
+   "es": "él alentó",
+   "fi": "hän rohkaisi"
+  },
+  "imperfecto": {
+   "es": "él alentaba",
+   "fi": "hän oli rohkaisemassa"
+  },
+  "futuro": {
+   "es": "él alentará",
+   "fi": "hän tulee rohkaisemaan"
+  },
+  "subjuntivo": {
+   "es": "que él aliente",
+   "fi": "että hän rohkaisisi"
+  },
+  "participio": {
+   "es": "alentado",
+   "fi": "rohkaistu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "apostar",
+   "fi": "lyödä vetoa • panostaa"
+  },
+  "presente": {
+   "es": "yo apuesto · él apuesta",
+   "fi": "minä lyön vetoa · hän lyö vetoa"
+  },
+  "indefinido": {
+   "es": "él apostó",
+   "fi": "hän löi vetoa"
+  },
+  "imperfecto": {
+   "es": "él apostaba",
+   "fi": "hän oli lyömässä vetoa"
+  },
+  "futuro": {
+   "es": "él apostará",
+   "fi": "hän tulee lyömään vetoa"
+  },
+  "subjuntivo": {
+   "es": "que él apueste",
+   "fi": "että hän löisi vetoa"
+  },
+  "participio": {
+   "es": "apostado",
+   "fi": "lyönyt vetoa"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aprobar",
+   "fi": "läpäistä • hyväksyä"
+  },
+  "presente": {
+   "es": "yo apruebo · él aprueba",
+   "fi": "minä läpäisen · hän läpäisee"
+  },
+  "indefinido": {
+   "es": "él aprobó",
+   "fi": "hän läpäisi"
+  },
+  "imperfecto": {
+   "es": "él aprobaba",
+   "fi": "hän oli läpäisemässä"
+  },
+  "futuro": {
+   "es": "él aprobará",
+   "fi": "hän tulee läpäisemään"
+  },
+  "subjuntivo": {
+   "es": "que él apruebe",
+   "fi": "että hän läpäisisi"
+  },
+  "participio": {
+   "es": "aprobado",
+   "fi": "läpäisty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "arrepentirse",
+   "fi": "katua"
+  },
+  "presente": {
+   "es": "yo me arrepiento · él se arrepiente",
+   "fi": "minä kadun · hän katuu"
+  },
+  "indefinido": {
+   "es": "él se arrepintió",
+   "fi": "hän katui"
+  },
+  "imperfecto": {
+   "es": "él se arrepentía",
+   "fi": "hän katui"
+  },
+  "futuro": {
+   "es": "él se arrepentirá",
+   "fi": "hän tulee katumaan"
+  },
+  "subjuntivo": {
+   "es": "que él se arrepienta",
+   "fi": "että hän katuisi"
+  },
+  "participio": {
+   "es": "arrepentido",
+   "fi": "katunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "asir",
+   "fi": "tarttua • ottaa kiinni"
+  },
+  "presente": {
+   "es": "yo asgo · él ase",
+   "fi": "minä tartun · hän tarttuu"
+  },
+  "indefinido": {
+   "es": "él asió",
+   "fi": "hän tarttui"
+  },
+  "imperfecto": {
+   "es": "él asía",
+   "fi": "hän oli tarttumassa"
+  },
+  "futuro": {
+   "es": "él asirá",
+   "fi": "hän tulee tarttumaan"
+  },
+  "subjuntivo": {
+   "es": "que él asga",
+   "fi": "että hän tarttuisi"
+  },
+  "participio": {
+   "es": "asido",
+   "fi": "tarttunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atravesar",
+   "fi": "ylittää • kulkea läpi"
+  },
+  "presente": {
+   "es": "yo atravieso · él atraviesa",
+   "fi": "minä ylitän · hän ylittää"
+  },
+  "indefinido": {
+   "es": "él atravesó",
+   "fi": "hän ylitti"
+  },
+  "imperfecto": {
+   "es": "él atravesaba",
+   "fi": "hän oli ylittämässä"
+  },
+  "futuro": {
+   "es": "él atravesará",
+   "fi": "hän tulee ylittämään"
+  },
+  "subjuntivo": {
+   "es": "que él atraviese",
+   "fi": "että hän ylittäisi"
+  },
+  "participio": {
+   "es": "atravesado",
+   "fi": "ylitetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aullar",
+   "fi": "ulvoa"
+  },
+  "presente": {
+   "es": "yo aúllo · él aúlla",
+   "fi": "minä ulvon · hän ulvoo"
+  },
+  "indefinido": {
+   "es": "él aulló",
+   "fi": "hän ulvoi"
+  },
+  "imperfecto": {
+   "es": "él aullaba",
+   "fi": "hän oli ulvomassa"
+  },
+  "futuro": {
+   "es": "él aullará",
+   "fi": "hän tulee ulvomaan"
+  },
+  "subjuntivo": {
+   "es": "que él aúlle",
+   "fi": "että hän ulvoisi"
+  },
+  "participio": {
+   "es": "aullado",
+   "fi": "ulvonut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concertar",
+   "fi": "järjestää • sopia"
+  },
+  "presente": {
+   "es": "yo concierto · él concierta",
+   "fi": "minä järjestän · hän järjestää"
+  },
+  "indefinido": {
+   "es": "él concertó",
+   "fi": "hän järjesti"
+  },
+  "imperfecto": {
+   "es": "él concertaba",
+   "fi": "hän oli järjestämässä"
+  },
+  "futuro": {
+   "es": "él concertará",
+   "fi": "hän tulee järjestämään"
+  },
+  "subjuntivo": {
+   "es": "que él concierte",
+   "fi": "että hän järjestäisi"
+  },
+  "participio": {
+   "es": "concertado",
+   "fi": "järjestetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "consolar",
+   "fi": "lohduttaa"
+  },
+  "presente": {
+   "es": "yo consuelo · él consuela",
+   "fi": "minä lohdutan · hän lohduttaa"
+  },
+  "indefinido": {
+   "es": "él consoló",
+   "fi": "hän lohdutti"
+  },
+  "imperfecto": {
+   "es": "él consolaba",
+   "fi": "hän oli lohduttamassa"
+  },
+  "futuro": {
+   "es": "él consolará",
+   "fi": "hän tulee lohduttamaan"
+  },
+  "subjuntivo": {
+   "es": "que él consuele",
+   "fi": "että hän lohduttaisi"
+  },
+  "participio": {
+   "es": "consolado",
+   "fi": "lohdutettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contener",
+   "fi": "sisältää • pidättää"
+  },
+  "presente": {
+   "es": "yo contengo · él contiene",
+   "fi": "minä sisällän · hän sisältää"
+  },
+  "indefinido": {
+   "es": "él contuvo",
+   "fi": "hän sisälsi"
+  },
+  "imperfecto": {
+   "es": "él contenía",
+   "fi": "hän sisälsi"
+  },
+  "futuro": {
+   "es": "él contendrá",
+   "fi": "hän tulee sisältämään"
+  },
+  "subjuntivo": {
+   "es": "que él contenga",
+   "fi": "että hän sisältäisi"
+  },
+  "participio": {
+   "es": "contenido",
+   "fi": "pidätetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contraerse",
+   "fi": "supistua • kutistua"
+  },
+  "presente": {
+   "es": "yo me contraigo · él se contrae",
+   "fi": "minä supistun · se supistuu"
+  },
+  "indefinido": {
+   "es": "él se contrajo",
+   "fi": "se supistui"
+  },
+  "imperfecto": {
+   "es": "él se contraía",
+   "fi": "se oli supistumassa"
+  },
+  "futuro": {
+   "es": "él se contraerá",
+   "fi": "se tulee supistumaan"
+  },
+  "subjuntivo": {
+   "es": "que él se contraiga",
+   "fi": "että se supistuisi"
+  },
+  "participio": {
+   "es": "contraído",
+   "fi": "supistunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contribuir",
+   "fi": "osallistua • edistää"
+  },
+  "presente": {
+   "es": "yo contribuyo · él contribuye",
+   "fi": "minä osallistun · hän osallistuu"
+  },
+  "indefinido": {
+   "es": "él contribuyó",
+   "fi": "hän osallistui"
+  },
+  "imperfecto": {
+   "es": "él contribuía",
+   "fi": "hän oli osallistumassa"
+  },
+  "futuro": {
+   "es": "él contribuirá",
+   "fi": "hän tulee osallistumaan"
+  },
+  "subjuntivo": {
+   "es": "que él contribuya",
+   "fi": "että hän osallistuisi"
+  },
+  "participio": {
+   "es": "contribuido",
+   "fi": "osallistunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "corregir",
+   "fi": "korjata"
+  },
+  "presente": {
+   "es": "yo corrijo · él corrige",
+   "fi": "minä korjaan · hän korjaa"
+  },
+  "indefinido": {
+   "es": "él corrigió",
+   "fi": "hän korjasi"
+  },
+  "imperfecto": {
+   "es": "él corregía",
+   "fi": "hän oli korjaamassa"
+  },
+  "futuro": {
+   "es": "él corregirá",
+   "fi": "hän tulee korjaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él corrija",
+   "fi": "että hän korjaisi"
+  },
+  "participio": {
+   "es": "corregido",
+   "fi": "korjattu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cubrir",
+   "fi": "peittää"
+  },
+  "presente": {
+   "es": "yo cubro · él cubre",
+   "fi": "minä peitän · hän peittää"
+  },
+  "indefinido": {
+   "es": "él cubrió",
+   "fi": "hän peitti"
+  },
+  "imperfecto": {
+   "es": "él cubría",
+   "fi": "hän oli peittämässä"
+  },
+  "futuro": {
+   "es": "él cubrirá",
+   "fi": "hän tulee peittämään"
+  },
+  "subjuntivo": {
+   "es": "que él cubra",
+   "fi": "että hän peittäisi"
+  },
+  "participio": {
+   "es": "cubierto",
+   "fi": "peitetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "defender",
+   "fi": "puolustaa"
+  },
+  "presente": {
+   "es": "yo defiendo · él defiende",
+   "fi": "minä puolustan · hän puolustaa"
+  },
+  "indefinido": {
+   "es": "él defendió",
+   "fi": "hän puolusti"
+  },
+  "imperfecto": {
+   "es": "él defendía",
+   "fi": "hän oli puolustamassa"
+  },
+  "futuro": {
+   "es": "él defenderá",
+   "fi": "hän tulee puolustamaan"
+  },
+  "subjuntivo": {
+   "es": "que él defienda",
+   "fi": "että hän puolustaisi"
+  },
+  "participio": {
+   "es": "defendido",
+   "fi": "puolustettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demoler",
+   "fi": "purkaa"
+  },
+  "presente": {
+   "es": "yo demuelo · él demuele",
+   "fi": "minä puran · hän purkaa"
+  },
+  "indefinido": {
+   "es": "él demolió",
+   "fi": "hän purki"
+  },
+  "imperfecto": {
+   "es": "él demolía",
+   "fi": "hän oli purkamassa"
+  },
+  "futuro": {
+   "es": "él demolerá",
+   "fi": "hän tulee purkamaan"
+  },
+  "subjuntivo": {
+   "es": "que él demuela",
+   "fi": "että hän purkaisi"
+  },
+  "participio": {
+   "es": "demolido",
+   "fi": "purettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demostrar",
+   "fi": "todistaa • osoittaa"
+  },
+  "presente": {
+   "es": "yo demuestro · él demuestra",
+   "fi": "minä todistan · hän todistaa"
+  },
+  "indefinido": {
+   "es": "él demostró",
+   "fi": "hän todisti"
+  },
+  "imperfecto": {
+   "es": "él demostraba",
+   "fi": "hän oli todistamassa"
+  },
+  "futuro": {
+   "es": "él demostrará",
+   "fi": "hän tulee todistamaan"
+  },
+  "subjuntivo": {
+   "es": "que él demuestre",
+   "fi": "että hän todistaisi"
+  },
+  "participio": {
+   "es": "demostrado",
+   "fi": "todistettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "derretirse",
+   "fi": "sulaa"
+  },
+  "presente": {
+   "es": "yo me derrito · él se derrite",
+   "fi": "minä sulan · se sulaa"
+  },
+  "indefinido": {
+   "es": "él se derritió",
+   "fi": "se suli"
+  },
+  "imperfecto": {
+   "es": "él se derretía",
+   "fi": "se oli sulamassa"
+  },
+  "futuro": {
+   "es": "él se derretirá",
+   "fi": "se tulee sulamaan"
+  },
+  "subjuntivo": {
+   "es": "que él se derrita",
+   "fi": "että se sulaisi"
+  },
+  "participio": {
+   "es": "derretido",
+   "fi": "sulanut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descender",
+   "fi": "laskeutua • mennä alas"
+  },
+  "presente": {
+   "es": "yo desciendo · él desciende",
+   "fi": "minä laskeudun · hän laskeutuu"
+  },
+  "indefinido": {
+   "es": "él descendió",
+   "fi": "hän laskeutui"
+  },
+  "imperfecto": {
+   "es": "él descendía",
+   "fi": "hän oli laskeutumassa"
+  },
+  "futuro": {
+   "es": "él descenderá",
+   "fi": "hän tulee laskeutumaan"
+  },
+  "subjuntivo": {
+   "es": "que él descienda",
+   "fi": "että hän laskeutuisi"
+  },
+  "participio": {
+   "es": "descendido",
+   "fi": "laskeutunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenvolverse",
+   "fi": "selviytyä • pärjätä"
+  },
+  "presente": {
+   "es": "yo me desenvuelvo · él se desenvuelve",
+   "fi": "minä selviydyn · hän selviytyy"
+  },
+  "indefinido": {
+   "es": "él se desenvolvió",
+   "fi": "hän selviytyi"
+  },
+  "imperfecto": {
+   "es": "él se desenvolvía",
+   "fi": "hän oli selviytymässä"
+  },
+  "futuro": {
+   "es": "él se desenvolverá",
+   "fi": "hän tulee selviytymään"
+  },
+  "subjuntivo": {
+   "es": "que él se desenvuelva",
+   "fi": "että hän selviytyisi"
+  },
+  "participio": {
+   "es": "desenvuelto",
+   "fi": "selviytynyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "destruir",
+   "fi": "tuhota"
+  },
+  "presente": {
+   "es": "yo destruyo · él destruye",
+   "fi": "minä tuhoan · hän tuhoaa"
+  },
+  "indefinido": {
+   "es": "él destruyó",
+   "fi": "hän tuhosi"
+  },
+  "imperfecto": {
+   "es": "él destruía",
+   "fi": "hän oli tuhoamassa"
+  },
+  "futuro": {
+   "es": "él destruirá",
+   "fi": "hän tulee tuhoamaan"
+  },
+  "subjuntivo": {
+   "es": "que él destruya",
+   "fi": "että hän tuhoaisi"
+  },
+  "participio": {
+   "es": "destruido",
+   "fi": "tuhottu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "diferir",
+   "fi": "erota (toisistaan) • lykätä"
+  },
+  "presente": {
+   "es": "yo difiero · él difiere",
+   "fi": "minä eroan · hän eroaa"
+  },
+  "indefinido": {
+   "es": "él difirió",
+   "fi": "hän erosi"
+  },
+  "imperfecto": {
+   "es": "él difería",
+   "fi": "hän erosi"
+  },
+  "futuro": {
+   "es": "él diferirá",
+   "fi": "hän tulee eroamaan"
+  },
+  "subjuntivo": {
+   "es": "que él difiera",
+   "fi": "että hän eroaisi"
+  },
+  "participio": {
+   "es": "diferido",
+   "fi": "eronnut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distraer",
+   "fi": "häiritä • viihdyttää"
+  },
+  "presente": {
+   "es": "yo distraigo · él distrae",
+   "fi": "minä häiritsen · hän häiritsee"
+  },
+  "indefinido": {
+   "es": "él distrajo",
+   "fi": "hän häiritsi"
+  },
+  "imperfecto": {
+   "es": "él distraía",
+   "fi": "hän oli häiritsemässä"
+  },
+  "futuro": {
+   "es": "él distraerá",
+   "fi": "hän tulee häiritsemään"
+  },
+  "subjuntivo": {
+   "es": "que él distraiga",
+   "fi": "että hän häiritsisi"
+  },
+  "participio": {
+   "es": "distraído",
+   "fi": "häiritty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distribuir",
+   "fi": "jakaa"
+  },
+  "presente": {
+   "es": "yo distribuyo · él distribuye",
+   "fi": "minä jaan · hän jakaa"
+  },
+  "indefinido": {
+   "es": "él distribuyó",
+   "fi": "hän jakoi"
+  },
+  "imperfecto": {
+   "es": "él distribuía",
+   "fi": "hän oli jakamassa"
+  },
+  "futuro": {
+   "es": "él distribuirá",
+   "fi": "hän tulee jakamaan"
+  },
+  "subjuntivo": {
+   "es": "que él distribuya",
+   "fi": "että hän jakaisi"
+  },
+  "participio": {
+   "es": "distribuido",
+   "fi": "jaettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "divertirse",
+   "fi": "huvitella • pitää hauskaa"
+  },
+  "presente": {
+   "es": "yo me divierto · él se divierte",
+   "fi": "minä huvittelen · hän huvittelee"
+  },
+  "indefinido": {
+   "es": "él se divirtió",
+   "fi": "hän huvitteli"
+  },
+  "imperfecto": {
+   "es": "él se divertía",
+   "fi": "hän oli huvittelemassa"
+  },
+  "futuro": {
+   "es": "él se divertirá",
+   "fi": "hän tulee huvittelemaan"
+  },
+  "subjuntivo": {
+   "es": "que él se divierta",
+   "fi": "että hän huvittelisi"
+  },
+  "participio": {
+   "es": "divertido",
+   "fi": "huvitellut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encerrar",
+   "fi": "teljetä • sulkea sisään"
+  },
+  "presente": {
+   "es": "yo encierro · él encierra",
+   "fi": "minä telkeän · hän telkeää"
+  },
+  "indefinido": {
+   "es": "él encerró",
+   "fi": "hän telkesi"
+  },
+  "imperfecto": {
+   "es": "él encerraba",
+   "fi": "hän oli telkeämässä"
+  },
+  "futuro": {
+   "es": "él encerrará",
+   "fi": "hän tulee telkeämään"
+  },
+  "subjuntivo": {
+   "es": "que él encierre",
+   "fi": "että hän telkeäisi"
+  },
+  "participio": {
+   "es": "encerrado",
+   "fi": "teljetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encomendar",
+   "fi": "uskoa (jonkun hoitoon) • antaa tehtäväksi"
+  },
+  "presente": {
+   "es": "yo encomiendo · él encomienda",
+   "fi": "minä uskon · hän uskoo"
+  },
+  "indefinido": {
+   "es": "él encomendó",
+   "fi": "hän uskoi"
+  },
+  "imperfecto": {
+   "es": "él encomendaba",
+   "fi": "hän oli uskomassa"
+  },
+  "futuro": {
+   "es": "él encomendará",
+   "fi": "hän tulee uskomaan"
+  },
+  "subjuntivo": {
+   "es": "que él encomiende",
+   "fi": "että hän uskoisi"
+  },
+  "participio": {
+   "es": "encomendado",
+   "fi": "uskottu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "enterrar",
+   "fi": "haudata"
+  },
+  "presente": {
+   "es": "yo entierro · él entierra",
+   "fi": "minä hautaan · hän hautaa"
+  },
+  "indefinido": {
+   "es": "él enterró",
+   "fi": "hän hautasi"
+  },
+  "imperfecto": {
+   "es": "él enterraba",
+   "fi": "hän oli hautaamassa"
+  },
+  "futuro": {
+   "es": "él enterrará",
+   "fi": "hän tulee hautaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él entierre",
+   "fi": "että hän hautaisi"
+  },
+  "participio": {
+   "es": "enterrado",
+   "fi": "haudattu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entretener",
+   "fi": "viihdyttää • viivyttää"
+  },
+  "presente": {
+   "es": "yo entretengo · él entretiene",
+   "fi": "minä viihdytän · hän viihdyttää"
+  },
+  "indefinido": {
+   "es": "él entretuvo",
+   "fi": "hän viihdytti"
+  },
+  "imperfecto": {
+   "es": "él entretenía",
+   "fi": "hän oli viihdyttämässä"
+  },
+  "futuro": {
+   "es": "él entretendrá",
+   "fi": "hän tulee viihdyttämään"
+  },
+  "subjuntivo": {
+   "es": "que él entretenga",
+   "fi": "että hän viihdyttäisi"
+  },
+  "participio": {
+   "es": "entretenido",
+   "fi": "viihdytetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "envolver",
+   "fi": "kääriä"
+  },
+  "presente": {
+   "es": "yo envuelvo · él envuelve",
+   "fi": "minä käärin · hän käärii"
+  },
+  "indefinido": {
+   "es": "él envolvió",
+   "fi": "hän kääri"
+  },
+  "imperfecto": {
+   "es": "él envolvía",
+   "fi": "hän oli käärimässä"
+  },
+  "futuro": {
+   "es": "él envolverá",
+   "fi": "hän tulee käärimään"
+  },
+  "subjuntivo": {
+   "es": "que él envuelva",
+   "fi": "että hän käärisi"
+  },
+  "participio": {
+   "es": "envuelto",
+   "fi": "kääritty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esforzarse",
+   "fi": "ponnistella • yrittää kovasti"
+  },
+  "presente": {
+   "es": "yo me esfuerzo · él se esfuerza",
+   "fi": "minä ponnistelen · hän ponnistelee"
+  },
+  "indefinido": {
+   "es": "él se esforzó",
+   "fi": "hän ponnisteli"
+  },
+  "imperfecto": {
+   "es": "él se esforzaba",
+   "fi": "hän oli ponnistelemassa"
+  },
+  "futuro": {
+   "es": "él se esforzará",
+   "fi": "hän tulee ponnistelemaan"
+  },
+  "subjuntivo": {
+   "es": "que él se esfuerce",
+   "fi": "että hän ponnistelisi"
+  },
+  "participio": {
+   "es": "esforzado",
+   "fi": "ponnistellut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "establecer",
+   "fi": "perustaa • määrätä"
+  },
+  "presente": {
+   "es": "yo establezco · él establece",
+   "fi": "minä perustan · hän perustaa"
+  },
+  "indefinido": {
+   "es": "él estableció",
+   "fi": "hän perusti"
+  },
+  "imperfecto": {
+   "es": "él establecía",
+   "fi": "hän oli perustamassa"
+  },
+  "futuro": {
+   "es": "él establecerá",
+   "fi": "hän tulee perustamaan"
+  },
+  "subjuntivo": {
+   "es": "que él establezca",
+   "fi": "että hän perustaisi"
+  },
+  "participio": {
+   "es": "establecido",
+   "fi": "perustettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estremecerse",
+   "fi": "vapista • värähtää"
+  },
+  "presente": {
+   "es": "yo me estremezco · él se estremece",
+   "fi": "minä vapisen · hän vapisee"
+  },
+  "indefinido": {
+   "es": "él se estremeció",
+   "fi": "hän vapisi"
+  },
+  "imperfecto": {
+   "es": "él se estremecía",
+   "fi": "hän oli vapisemassa"
+  },
+  "futuro": {
+   "es": "él se estremecerá",
+   "fi": "hän tulee vapisemaan"
+  },
+  "subjuntivo": {
+   "es": "que él se estremezca",
+   "fi": "että hän vapisisi"
+  },
+  "participio": {
+   "es": "estremecido",
+   "fi": "vapissut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "excluir",
+   "fi": "sulkea pois"
+  },
+  "presente": {
+   "es": "yo excluyo · él excluye",
+   "fi": "minä suljen pois · hän sulkee pois"
+  },
+  "indefinido": {
+   "es": "él excluyó",
+   "fi": "hän sulki pois"
+  },
+  "imperfecto": {
+   "es": "él excluía",
+   "fi": "hän oli sulkemassa pois"
+  },
+  "futuro": {
+   "es": "él excluirá",
+   "fi": "hän tulee sulkemaan pois"
+  },
+  "subjuntivo": {
+   "es": "que él excluya",
+   "fi": "että hän sulkisi pois"
+  },
+  "participio": {
+   "es": "excluido",
+   "fi": "poissuljettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "expedir",
+   "fi": "myöntää (asiakirja) • lähettää"
+  },
+  "presente": {
+   "es": "yo expido · él expide",
+   "fi": "minä myönnän · hän myöntää"
+  },
+  "indefinido": {
+   "es": "él expidió",
+   "fi": "hän myönsi"
+  },
+  "imperfecto": {
+   "es": "él expedía",
+   "fi": "hän oli myöntämässä"
+  },
+  "futuro": {
+   "es": "él expedirá",
+   "fi": "hän tulee myöntämään"
+  },
+  "subjuntivo": {
+   "es": "que él expida",
+   "fi": "että hän myöntäisi"
+  },
+  "participio": {
+   "es": "expedido",
+   "fi": "myönnetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "exponer",
+   "fi": "esitellä • asettaa näytteille"
+  },
+  "presente": {
+   "es": "yo expongo · él expone",
+   "fi": "minä esittelen · hän esittelee"
+  },
+  "indefinido": {
+   "es": "él expuso",
+   "fi": "hän esitteli"
+  },
+  "imperfecto": {
+   "es": "él exponía",
+   "fi": "hän oli esittelemässä"
+  },
+  "futuro": {
+   "es": "él expondrá",
+   "fi": "hän tulee esittelemään"
+  },
+  "subjuntivo": {
+   "es": "que él exponga",
+   "fi": "että hän esittelisi"
+  },
+  "participio": {
+   "es": "expuesto",
+   "fi": "esitelty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "extender",
+   "fi": "levittää • laajentaa"
+  },
+  "presente": {
+   "es": "yo extiendo · él extiende",
+   "fi": "minä levitän · hän levittää"
+  },
+  "indefinido": {
+   "es": "él extendió",
+   "fi": "hän levitti"
+  },
+  "imperfecto": {
+   "es": "él extendía",
+   "fi": "hän oli levittämässä"
+  },
+  "futuro": {
+   "es": "él extenderá",
+   "fi": "hän tulee levittämään"
+  },
+  "subjuntivo": {
+   "es": "que él extienda",
+   "fi": "että hän levittäisi"
+  },
+  "participio": {
+   "es": "extendido",
+   "fi": "levitetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fluir",
+   "fi": "virrata"
+  },
+  "presente": {
+   "es": "yo fluyo · él fluye",
+   "fi": "minä virtaan · se virtaa"
+  },
+  "indefinido": {
+   "es": "él fluyó",
+   "fi": "se virtasi"
+  },
+  "imperfecto": {
+   "es": "él fluía",
+   "fi": "se oli virtaamassa"
+  },
+  "futuro": {
+   "es": "él fluirá",
+   "fi": "se tulee virtaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él fluya",
+   "fi": "että se virtaisi"
+  },
+  "participio": {
+   "es": "fluido",
+   "fi": "virrannut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fortalecer",
+   "fi": "vahvistaa"
+  },
+  "presente": {
+   "es": "yo fortalezco · él fortalece",
+   "fi": "minä vahvistan · hän vahvistaa"
+  },
+  "indefinido": {
+   "es": "él fortaleció",
+   "fi": "hän vahvisti"
+  },
+  "imperfecto": {
+   "es": "él fortalecía",
+   "fi": "hän oli vahvistamassa"
+  },
+  "futuro": {
+   "es": "él fortalecerá",
+   "fi": "hän tulee vahvistamaan"
+  },
+  "subjuntivo": {
+   "es": "que él fortalezca",
+   "fi": "että hän vahvistaisi"
+  },
+  "participio": {
+   "es": "fortalecido",
+   "fi": "vahvistettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gemir",
+   "fi": "voihkia • valittaa"
+  },
+  "presente": {
+   "es": "yo gimo · él gime",
+   "fi": "minä voihkin · hän voihkii"
+  },
+  "indefinido": {
+   "es": "él gimió",
+   "fi": "hän voihki"
+  },
+  "imperfecto": {
+   "es": "él gemía",
+   "fi": "hän oli voihkimassa"
+  },
+  "futuro": {
+   "es": "él gemirá",
+   "fi": "hän tulee voihkimaan"
+  },
+  "subjuntivo": {
+   "es": "que él gima",
+   "fi": "että hän voihkisi"
+  },
+  "participio": {
+   "es": "gemido",
+   "fi": "voihkinut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gobernar",
+   "fi": "hallita"
+  },
+  "presente": {
+   "es": "yo gobierno · él gobierna",
+   "fi": "minä hallitsen · hän hallitsee"
+  },
+  "indefinido": {
+   "es": "él gobernó",
+   "fi": "hän hallitsi"
+  },
+  "imperfecto": {
+   "es": "él gobernaba",
+   "fi": "hän oli hallitsemassa"
+  },
+  "futuro": {
+   "es": "él gobernará",
+   "fi": "hän tulee hallitsemaan"
+  },
+  "subjuntivo": {
+   "es": "que él gobierne",
+   "fi": "että hän hallitsisi"
+  },
+  "participio": {
+   "es": "gobernado",
+   "fi": "hallittu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gruñir",
+   "fi": "murista • nurista"
+  },
+  "presente": {
+   "es": "yo gruño · él gruñe",
+   "fi": "minä murisen · hän murisee"
+  },
+  "indefinido": {
+   "es": "él gruñó",
+   "fi": "hän murisi"
+  },
+  "imperfecto": {
+   "es": "él gruñía",
+   "fi": "hän oli murisemassa"
+  },
+  "futuro": {
+   "es": "él gruñirá",
+   "fi": "hän tulee murisemaan"
+  },
+  "subjuntivo": {
+   "es": "que él gruña",
+   "fi": "että hän murisisi"
+  },
+  "participio": {
+   "es": "gruñido",
+   "fi": "murissut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "herir",
+   "fi": "haavoittaa"
+  },
+  "presente": {
+   "es": "yo hiero · él hiere",
+   "fi": "minä haavoitan · hän haavoittaa"
+  },
+  "indefinido": {
+   "es": "él hirió",
+   "fi": "hän haavoitti"
+  },
+  "imperfecto": {
+   "es": "él hería",
+   "fi": "hän oli haavoittamassa"
+  },
+  "futuro": {
+   "es": "él herirá",
+   "fi": "hän tulee haavoittamaan"
+  },
+  "subjuntivo": {
+   "es": "que él hiera",
+   "fi": "että hän haavoittaisi"
+  },
+  "participio": {
+   "es": "herido",
+   "fi": "haavoitettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hervir",
+   "fi": "kiehua • keittää"
+  },
+  "presente": {
+   "es": "yo hiervo · él hierve",
+   "fi": "minä kiehun · se kiehuu"
+  },
+  "indefinido": {
+   "es": "él hirvió",
+   "fi": "se kiehui"
+  },
+  "imperfecto": {
+   "es": "él hervía",
+   "fi": "se oli kiehumassa"
+  },
+  "futuro": {
+   "es": "él hervirá",
+   "fi": "se tulee kiehumaan"
+  },
+  "subjuntivo": {
+   "es": "que él hierva",
+   "fi": "että se kiehuisi"
+  },
+  "participio": {
+   "es": "hervido",
+   "fi": "kiehunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "huir",
+   "fi": "paeta"
+  },
+  "presente": {
+   "es": "yo huyo · él huye",
+   "fi": "minä pakenen · hän pakenee"
+  },
+  "indefinido": {
+   "es": "él huyó",
+   "fi": "hän pakeni"
+  },
+  "imperfecto": {
+   "es": "él huía",
+   "fi": "hän oli pakenemassa"
+  },
+  "futuro": {
+   "es": "él huirá",
+   "fi": "hän tulee pakenemaan"
+  },
+  "subjuntivo": {
+   "es": "que él huya",
+   "fi": "että hän pakenisi"
+  },
+  "participio": {
+   "es": "huido",
+   "fi": "paennut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "impedir",
+   "fi": "estää"
+  },
+  "presente": {
+   "es": "yo impido · él impide",
+   "fi": "minä estän · hän estää"
+  },
+  "indefinido": {
+   "es": "él impidió",
+   "fi": "hän esti"
+  },
+  "imperfecto": {
+   "es": "él impedía",
+   "fi": "hän oli estämässä"
+  },
+  "futuro": {
+   "es": "él impedirá",
+   "fi": "hän tulee estämään"
+  },
+  "subjuntivo": {
+   "es": "que él impida",
+   "fi": "että hän estäisi"
+  },
+  "participio": {
+   "es": "impedido",
+   "fi": "estetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imprimir",
+   "fi": "tulostaa • painaa"
+  },
+  "presente": {
+   "es": "yo imprimo · él imprime",
+   "fi": "minä tulostan · hän tulostaa"
+  },
+  "indefinido": {
+   "es": "él imprimió",
+   "fi": "hän tulosti"
+  },
+  "imperfecto": {
+   "es": "él imprimía",
+   "fi": "hän oli tulostamassa"
+  },
+  "futuro": {
+   "es": "él imprimirá",
+   "fi": "hän tulee tulostamaan"
+  },
+  "subjuntivo": {
+   "es": "que él imprima",
+   "fi": "että hän tulostaisi"
+  },
+  "participio": {
+   "es": "impreso / imprimido",
+   "fi": "tulostettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "incluir",
+   "fi": "sisällyttää"
+  },
+  "presente": {
+   "es": "yo incluyo · él incluye",
+   "fi": "minä sisällytän · hän sisällyttää"
+  },
+  "indefinido": {
+   "es": "él incluyó",
+   "fi": "hän sisällytti"
+  },
+  "imperfecto": {
+   "es": "él incluía",
+   "fi": "hän oli sisällyttämässä"
+  },
+  "futuro": {
+   "es": "él incluirá",
+   "fi": "hän tulee sisällyttämään"
+  },
+  "subjuntivo": {
+   "es": "que él incluya",
+   "fi": "että hän sisällyttäisi"
+  },
+  "participio": {
+   "es": "incluido",
+   "fi": "sisällytetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instituir",
+   "fi": "perustaa • asettaa"
+  },
+  "presente": {
+   "es": "yo instituyo · él instituye",
+   "fi": "minä perustan · hän perustaa"
+  },
+  "indefinido": {
+   "es": "él instituyó",
+   "fi": "hän perusti"
+  },
+  "imperfecto": {
+   "es": "él instituía",
+   "fi": "hän oli perustamassa"
+  },
+  "futuro": {
+   "es": "él instituirá",
+   "fi": "hän tulee perustamaan"
+  },
+  "subjuntivo": {
+   "es": "que él instituya",
+   "fi": "että hän perustaisi"
+  },
+  "participio": {
+   "es": "instituido",
+   "fi": "perustettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instruir",
+   "fi": "opettaa • kouluttaa"
+  },
+  "presente": {
+   "es": "yo instruyo · él instruye",
+   "fi": "minä opetan · hän opettaa"
+  },
+  "indefinido": {
+   "es": "él instruyó",
+   "fi": "hän opetti"
+  },
+  "imperfecto": {
+   "es": "él instruía",
+   "fi": "hän oli opettamassa"
+  },
+  "futuro": {
+   "es": "él instruirá",
+   "fi": "hän tulee opettamaan"
+  },
+  "subjuntivo": {
+   "es": "que él instruya",
+   "fi": "että hän opettaisi"
+  },
+  "participio": {
+   "es": "instruido",
+   "fi": "opetettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "invertir",
+   "fi": "sijoittaa • investoida"
+  },
+  "presente": {
+   "es": "yo invierto · él invierte",
+   "fi": "minä sijoitan · hän sijoittaa"
+  },
+  "indefinido": {
+   "es": "él invirtió",
+   "fi": "hän sijoitti"
+  },
+  "imperfecto": {
+   "es": "él invertía",
+   "fi": "hän oli sijoittamassa"
+  },
+  "futuro": {
+   "es": "él invertirá",
+   "fi": "hän tulee sijoittamaan"
+  },
+  "subjuntivo": {
+   "es": "que él invierta",
+   "fi": "että hän sijoittaisi"
+  },
+  "participio": {
+   "es": "invertido",
+   "fi": "sijoitettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "moler",
+   "fi": "jauhaa"
+  },
+  "presente": {
+   "es": "yo muelo · él muele",
+   "fi": "minä jauhan · hän jauhaa"
+  },
+  "indefinido": {
+   "es": "él molió",
+   "fi": "hän jauhoi"
+  },
+  "imperfecto": {
+   "es": "él molía",
+   "fi": "hän oli jauhamassa"
+  },
+  "futuro": {
+   "es": "él molerá",
+   "fi": "hän tulee jauhamaan"
+  },
+  "subjuntivo": {
+   "es": "que él muela",
+   "fi": "että hän jauhaisi"
+  },
+  "participio": {
+   "es": "molido",
+   "fi": "jauhettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mover",
+   "fi": "liikuttaa • siirtää"
+  },
+  "presente": {
+   "es": "yo muevo · él mueve",
+   "fi": "minä liikutan · hän liikuttaa"
+  },
+  "indefinido": {
+   "es": "él movió",
+   "fi": "hän liikutti"
+  },
+  "imperfecto": {
+   "es": "él movía",
+   "fi": "hän oli liikuttamassa"
+  },
+  "futuro": {
+   "es": "él moverá",
+   "fi": "hän tulee liikuttamaan"
+  },
+  "subjuntivo": {
+   "es": "que él mueva",
+   "fi": "että hän liikuttaisi"
+  },
+  "participio": {
+   "es": "movido",
+   "fi": "liikutettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "negarse",
+   "fi": "kieltäytyä"
+  },
+  "presente": {
+   "es": "yo me niego · él se niega",
+   "fi": "minä kieltäydyn · hän kieltäytyy"
+  },
+  "indefinido": {
+   "es": "él se negó",
+   "fi": "hän kieltäytyi"
+  },
+  "imperfecto": {
+   "es": "él se negaba",
+   "fi": "hän oli kieltäytymässä"
+  },
+  "futuro": {
+   "es": "él se negará",
+   "fi": "hän tulee kieltäytymään"
+  },
+  "subjuntivo": {
+   "es": "que él se niegue",
+   "fi": "että hän kieltäytyisi"
+  },
+  "participio": {
+   "es": "negado",
+   "fi": "kieltäytynyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obedecer",
+   "fi": "totella"
+  },
+  "presente": {
+   "es": "yo obedezco · él obedece",
+   "fi": "minä tottelen · hän tottelee"
+  },
+  "indefinido": {
+   "es": "él obedeció",
+   "fi": "hän totteli"
+  },
+  "imperfecto": {
+   "es": "él obedecía",
+   "fi": "hän oli tottelemassa"
+  },
+  "futuro": {
+   "es": "él obedecerá",
+   "fi": "hän tulee tottelemaan"
+  },
+  "subjuntivo": {
+   "es": "que él obedezca",
+   "fi": "että hän tottelisi"
+  },
+  "participio": {
+   "es": "obedecido",
+   "fi": "toteltu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obstruir",
+   "fi": "tukkia • estää"
+  },
+  "presente": {
+   "es": "yo obstruyo · él obstruye",
+   "fi": "minä tukin · hän tukkii"
+  },
+  "indefinido": {
+   "es": "él obstruyó",
+   "fi": "hän tukki"
+  },
+  "imperfecto": {
+   "es": "él obstruía",
+   "fi": "hän oli tukkimassa"
+  },
+  "futuro": {
+   "es": "él obstruirá",
+   "fi": "hän tulee tukkimaan"
+  },
+  "subjuntivo": {
+   "es": "que él obstruya",
+   "fi": "että hän tukkisi"
+  },
+  "participio": {
+   "es": "obstruido",
+   "fi": "tukittu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ofrecer",
+   "fi": "tarjota"
+  },
+  "presente": {
+   "es": "yo ofrezco · él ofrece",
+   "fi": "minä tarjoan · hän tarjoaa"
+  },
+  "indefinido": {
+   "es": "él ofreció",
+   "fi": "hän tarjosi"
+  },
+  "imperfecto": {
+   "es": "él ofrecía",
+   "fi": "hän oli tarjoamassa"
+  },
+  "futuro": {
+   "es": "él ofrecerá",
+   "fi": "hän tulee tarjoamaan"
+  },
+  "subjuntivo": {
+   "es": "que él ofrezca",
+   "fi": "että hän tarjoaisi"
+  },
+  "participio": {
+   "es": "ofrecido",
+   "fi": "tarjottu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perecer",
+   "fi": "menehtyä • tuhoutua"
+  },
+  "presente": {
+   "es": "yo perezco · él perece",
+   "fi": "minä menehdyn · hän menehtyy"
+  },
+  "indefinido": {
+   "es": "él pereció",
+   "fi": "hän menehtyi"
+  },
+  "imperfecto": {
+   "es": "él perecía",
+   "fi": "hän oli menehtymässä"
+  },
+  "futuro": {
+   "es": "él perecerá",
+   "fi": "hän tulee menehtymään"
+  },
+  "subjuntivo": {
+   "es": "que él perezca",
+   "fi": "että hän menehtyisi"
+  },
+  "participio": {
+   "es": "perecido",
+   "fi": "menehtynyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "permanecer",
+   "fi": "pysyä • jäädä"
+  },
+  "presente": {
+   "es": "yo permanezco · él permanece",
+   "fi": "minä pysyn · hän pysyy"
+  },
+  "indefinido": {
+   "es": "él permaneció",
+   "fi": "hän pysyi"
+  },
+  "imperfecto": {
+   "es": "él permanecía",
+   "fi": "hän pysyi"
+  },
+  "futuro": {
+   "es": "él permanecerá",
+   "fi": "hän tulee pysymään"
+  },
+  "subjuntivo": {
+   "es": "que él permanezca",
+   "fi": "että hän pysyisi"
+  },
+  "participio": {
+   "es": "permanecido",
+   "fi": "pysynyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perseguir",
+   "fi": "ajaa takaa • vainota • tavoitella"
+  },
+  "presente": {
+   "es": "yo persigo · él persigue",
+   "fi": "minä ajan takaa · hän ajaa takaa"
+  },
+  "indefinido": {
+   "es": "él persiguió",
+   "fi": "hän ajoi takaa"
+  },
+  "imperfecto": {
+   "es": "él perseguía",
+   "fi": "hän oli ajamassa takaa"
+  },
+  "futuro": {
+   "es": "él perseguirá",
+   "fi": "hän tulee ajamaan takaa"
+  },
+  "subjuntivo": {
+   "es": "que él persiga",
+   "fi": "että hän ajaisi takaa"
+  },
+  "participio": {
+   "es": "perseguido",
+   "fi": "takaa ajettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "preferir",
+   "fi": "pitää parempana"
+  },
+  "presente": {
+   "es": "yo prefiero · él prefiere",
+   "fi": "minä pidän parempana · hän pitää parempana"
+  },
+  "indefinido": {
+   "es": "él prefirió",
+   "fi": "hän piti parempana"
+  },
+  "imperfecto": {
+   "es": "él prefería",
+   "fi": "hän piti parempana"
+  },
+  "futuro": {
+   "es": "él preferirá",
+   "fi": "hän tulee pitämään parempana"
+  },
+  "subjuntivo": {
+   "es": "que él prefiera",
+   "fi": "että hän pitäisi parempana"
+  },
+  "participio": {
+   "es": "preferido",
+   "fi": "parempana pidetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prever",
+   "fi": "ennakoida • ennustaa"
+  },
+  "presente": {
+   "es": "yo preveo · él prevé",
+   "fi": "minä ennakoin · hän ennakoi"
+  },
+  "indefinido": {
+   "es": "él previó",
+   "fi": "hän ennakoi"
+  },
+  "imperfecto": {
+   "es": "él preveía",
+   "fi": "hän oli ennakoimassa"
+  },
+  "futuro": {
+   "es": "él preverá",
+   "fi": "hän tulee ennakoimaan"
+  },
+  "subjuntivo": {
+   "es": "que él prevea",
+   "fi": "että hän ennakoisi"
+  },
+  "participio": {
+   "es": "previsto",
+   "fi": "ennakoitu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "producir",
+   "fi": "tuottaa • valmistaa"
+  },
+  "presente": {
+   "es": "yo produzco · él produce",
+   "fi": "minä tuotan · hän tuottaa"
+  },
+  "indefinido": {
+   "es": "él produjo",
+   "fi": "hän tuotti"
+  },
+  "imperfecto": {
+   "es": "él producía",
+   "fi": "hän oli tuottamassa"
+  },
+  "futuro": {
+   "es": "él producirá",
+   "fi": "hän tulee tuottamaan"
+  },
+  "subjuntivo": {
+   "es": "que él produzca",
+   "fi": "että hän tuottaisi"
+  },
+  "participio": {
+   "es": "producido",
+   "fi": "tuotettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "promover",
+   "fi": "edistää"
+  },
+  "presente": {
+   "es": "yo promuevo · él promueve",
+   "fi": "minä edistän · hän edistää"
+  },
+  "indefinido": {
+   "es": "él promovió",
+   "fi": "hän edisti"
+  },
+  "imperfecto": {
+   "es": "él promovía",
+   "fi": "hän oli edistämässä"
+  },
+  "futuro": {
+   "es": "él promoverá",
+   "fi": "hän tulee edistämään"
+  },
+  "subjuntivo": {
+   "es": "que él promueva",
+   "fi": "että hän edistäisi"
+  },
+  "participio": {
+   "es": "promovido",
+   "fi": "edistetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "proponer",
+   "fi": "ehdottaa"
+  },
+  "presente": {
+   "es": "yo propongo · él propone",
+   "fi": "minä ehdotan · hän ehdottaa"
+  },
+  "indefinido": {
+   "es": "él propuso",
+   "fi": "hän ehdotti"
+  },
+  "imperfecto": {
+   "es": "él proponía",
+   "fi": "hän oli ehdottamassa"
+  },
+  "futuro": {
+   "es": "él propondrá",
+   "fi": "hän tulee ehdottamaan"
+  },
+  "subjuntivo": {
+   "es": "que él proponga",
+   "fi": "että hän ehdottaisi"
+  },
+  "participio": {
+   "es": "propuesto",
+   "fi": "ehdotettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "quebrar",
+   "fi": "rikkoa • tehdä konkurssi"
+  },
+  "presente": {
+   "es": "yo quiebro · él quiebra",
+   "fi": "minä rikon · hän rikkoo"
+  },
+  "indefinido": {
+   "es": "él quebró",
+   "fi": "hän rikkoi"
+  },
+  "imperfecto": {
+   "es": "él quebraba",
+   "fi": "hän oli rikkomassa"
+  },
+  "futuro": {
+   "es": "él quebrará",
+   "fi": "hän tulee rikkomaan"
+  },
+  "subjuntivo": {
+   "es": "que él quiebre",
+   "fi": "että hän rikkoisi"
+  },
+  "participio": {
+   "es": "quebrado",
+   "fi": "rikottu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reducir",
+   "fi": "vähentää • pienentää"
+  },
+  "presente": {
+   "es": "yo reduzco · él reduce",
+   "fi": "minä vähennän · hän vähentää"
+  },
+  "indefinido": {
+   "es": "él redujo",
+   "fi": "hän vähensi"
+  },
+  "imperfecto": {
+   "es": "él reducía",
+   "fi": "hän oli vähentämässä"
+  },
+  "futuro": {
+   "es": "él reducirá",
+   "fi": "hän tulee vähentämään"
+  },
+  "subjuntivo": {
+   "es": "que él reduzca",
+   "fi": "että hän vähentäisi"
+  },
+  "participio": {
+   "es": "reducido",
+   "fi": "vähennetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reforzar",
+   "fi": "vahvistaa • lujittaa"
+  },
+  "presente": {
+   "es": "yo refuerzo · él refuerza",
+   "fi": "minä vahvistan · hän vahvistaa"
+  },
+  "indefinido": {
+   "es": "él reforzó",
+   "fi": "hän vahvisti"
+  },
+  "imperfecto": {
+   "es": "él reforzaba",
+   "fi": "hän oli vahvistamassa"
+  },
+  "futuro": {
+   "es": "él reforzará",
+   "fi": "hän tulee vahvistamaan"
+  },
+  "subjuntivo": {
+   "es": "que él refuerce",
+   "fi": "että hän vahvistaisi"
+  },
+  "participio": {
+   "es": "reforzado",
+   "fi": "vahvistettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "relucir",
+   "fi": "kimallella • kiiltää"
+  },
+  "presente": {
+   "es": "yo reluzco · él reluce",
+   "fi": "minä kimaltelen · se kimaltelee"
+  },
+  "indefinido": {
+   "es": "él relució",
+   "fi": "se kimalteli"
+  },
+  "imperfecto": {
+   "es": "él relucía",
+   "fi": "se oli kimaltelemassa"
+  },
+  "futuro": {
+   "es": "él relucirá",
+   "fi": "se tulee kimaltelemaan"
+  },
+  "subjuntivo": {
+   "es": "que él reluzca",
+   "fi": "että se kimaltelisi"
+  },
+  "participio": {
+   "es": "relucido",
+   "fi": "kimallellut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remendar",
+   "fi": "paikata"
+  },
+  "presente": {
+   "es": "yo remiendo · él remienda",
+   "fi": "minä paikkaan · hän paikkaa"
+  },
+  "indefinido": {
+   "es": "él remendó",
+   "fi": "hän paikkasi"
+  },
+  "imperfecto": {
+   "es": "él remendaba",
+   "fi": "hän oli paikkaamassa"
+  },
+  "futuro": {
+   "es": "él remendará",
+   "fi": "hän tulee paikkaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él remiende",
+   "fi": "että hän paikkaisi"
+  },
+  "participio": {
+   "es": "remendado",
+   "fi": "paikattu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "renovar",
+   "fi": "uusia • kunnostaa"
+  },
+  "presente": {
+   "es": "yo renuevo · él renueva",
+   "fi": "minä uusin · hän uusii"
+  },
+  "indefinido": {
+   "es": "él renovó",
+   "fi": "hän uusi"
+  },
+  "imperfecto": {
+   "es": "él renovaba",
+   "fi": "hän oli uusimassa"
+  },
+  "futuro": {
+   "es": "él renovará",
+   "fi": "hän tulee uusimaan"
+  },
+  "subjuntivo": {
+   "es": "que él renueve",
+   "fi": "että hän uusisi"
+  },
+  "participio": {
+   "es": "renovado",
+   "fi": "uusittu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reproducir",
+   "fi": "jäljentää • toistaa (tallenne)"
+  },
+  "presente": {
+   "es": "yo reproduzco · él reproduce",
+   "fi": "minä jäljennän · hän jäljentää"
+  },
+  "indefinido": {
+   "es": "él reprodujo",
+   "fi": "hän jäljensi"
+  },
+  "imperfecto": {
+   "es": "él reproducía",
+   "fi": "hän oli jäljentämässä"
+  },
+  "futuro": {
+   "es": "él reproducirá",
+   "fi": "hän tulee jäljentämään"
+  },
+  "subjuntivo": {
+   "es": "que él reproduzca",
+   "fi": "että hän jäljentäisi"
+  },
+  "participio": {
+   "es": "reproducido",
+   "fi": "jäljennetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "requerir",
+   "fi": "vaatia"
+  },
+  "presente": {
+   "es": "yo requiero · él requiere",
+   "fi": "minä vaadin · hän vaatii"
+  },
+  "indefinido": {
+   "es": "él requirió",
+   "fi": "hän vaati"
+  },
+  "imperfecto": {
+   "es": "él requería",
+   "fi": "hän vaati"
+  },
+  "futuro": {
+   "es": "él requerirá",
+   "fi": "hän tulee vaatimaan"
+  },
+  "subjuntivo": {
+   "es": "que él requiera",
+   "fi": "että hän vaatisi"
+  },
+  "participio": {
+   "es": "requerido",
+   "fi": "vaadittu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resolver",
+   "fi": "ratkaista"
+  },
+  "presente": {
+   "es": "yo resuelvo · él resuelve",
+   "fi": "minä ratkaisen · hän ratkaisee"
+  },
+  "indefinido": {
+   "es": "él resolvió",
+   "fi": "hän ratkaisi"
+  },
+  "imperfecto": {
+   "es": "él resolvía",
+   "fi": "hän oli ratkaisemassa"
+  },
+  "futuro": {
+   "es": "él resolverá",
+   "fi": "hän tulee ratkaisemaan"
+  },
+  "subjuntivo": {
+   "es": "que él resuelva",
+   "fi": "että hän ratkaisisi"
+  },
+  "participio": {
+   "es": "resuelto",
+   "fi": "ratkaistu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resonar",
+   "fi": "kaikua"
+  },
+  "presente": {
+   "es": "yo resueno · él resuena",
+   "fi": "minä kaiun · se kaikuu"
+  },
+  "indefinido": {
+   "es": "él resonó",
+   "fi": "se kaikui"
+  },
+  "imperfecto": {
+   "es": "él resonaba",
+   "fi": "se oli kaikumassa"
+  },
+  "futuro": {
+   "es": "él resonará",
+   "fi": "se tulee kaikumaan"
+  },
+  "subjuntivo": {
+   "es": "que él resuene",
+   "fi": "että se kaikuisi"
+  },
+  "participio": {
+   "es": "resonado",
+   "fi": "kaikunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reunir",
+   "fi": "koota • kerätä"
+  },
+  "presente": {
+   "es": "yo reúno · él reúne",
+   "fi": "minä kokoan · hän kokoaa"
+  },
+  "indefinido": {
+   "es": "él reunió",
+   "fi": "hän kokosi"
+  },
+  "imperfecto": {
+   "es": "él reunía",
+   "fi": "hän oli kokoamassa"
+  },
+  "futuro": {
+   "es": "él reunirá",
+   "fi": "hän tulee kokoamaan"
+  },
+  "subjuntivo": {
+   "es": "que él reúna",
+   "fi": "että hän kokoaisi"
+  },
+  "participio": {
+   "es": "reunido",
+   "fi": "koottu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reñir",
+   "fi": "riidellä • nuhdella"
+  },
+  "presente": {
+   "es": "yo riño · él riñe",
+   "fi": "minä riitelen · hän riitelee"
+  },
+  "indefinido": {
+   "es": "él riñó",
+   "fi": "hän riiteli"
+  },
+  "imperfecto": {
+   "es": "él reñía",
+   "fi": "hän oli riitelemässä"
+  },
+  "futuro": {
+   "es": "él reñirá",
+   "fi": "hän tulee riitelemään"
+  },
+  "subjuntivo": {
+   "es": "que él riña",
+   "fi": "että hän riitelisi"
+  },
+  "participio": {
+   "es": "reñido",
+   "fi": "riidellyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rodar",
+   "fi": "vieriä • kuvata (elokuvaa)"
+  },
+  "presente": {
+   "es": "yo ruedo · él rueda",
+   "fi": "minä vierin · hän vierii"
+  },
+  "indefinido": {
+   "es": "él rodó",
+   "fi": "hän vieri"
+  },
+  "imperfecto": {
+   "es": "él rodaba",
+   "fi": "hän oli vierimässä"
+  },
+  "futuro": {
+   "es": "él rodará",
+   "fi": "hän tulee vierimään"
+  },
+  "subjuntivo": {
+   "es": "que él ruede",
+   "fi": "että hän vierisi"
+  },
+  "participio": {
+   "es": "rodado",
+   "fi": "vierinyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "roer",
+   "fi": "jyrsiä"
+  },
+  "presente": {
+   "es": "yo roo · él roe",
+   "fi": "minä jyrsin · hän jyrsii"
+  },
+  "indefinido": {
+   "es": "él royó",
+   "fi": "hän jyrsi"
+  },
+  "imperfecto": {
+   "es": "él roía",
+   "fi": "hän oli jyrsimässä"
+  },
+  "futuro": {
+   "es": "él roerá",
+   "fi": "hän tulee jyrsimään"
+  },
+  "subjuntivo": {
+   "es": "que él roa",
+   "fi": "että hän jyrsisi"
+  },
+  "participio": {
+   "es": "roído",
+   "fi": "jyrsitty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "romper",
+   "fi": "rikkoa • repiä"
+  },
+  "presente": {
+   "es": "yo rompo · él rompe",
+   "fi": "minä rikon · hän rikkoo"
+  },
+  "indefinido": {
+   "es": "él rompió",
+   "fi": "hän rikkoi"
+  },
+  "imperfecto": {
+   "es": "él rompía",
+   "fi": "hän oli rikkomassa"
+  },
+  "futuro": {
+   "es": "él romperá",
+   "fi": "hän tulee rikkomaan"
+  },
+  "subjuntivo": {
+   "es": "que él rompa",
+   "fi": "että hän rikkoisi"
+  },
+  "participio": {
+   "es": "roto",
+   "fi": "rikottu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "satisfacer",
+   "fi": "tyydyttää"
+  },
+  "presente": {
+   "es": "yo satisfago · él satisface",
+   "fi": "minä tyydytän · hän tyydyttää"
+  },
+  "indefinido": {
+   "es": "él satisfizo",
+   "fi": "hän tyydytti"
+  },
+  "imperfecto": {
+   "es": "él satisfacía",
+   "fi": "hän oli tyydyttämässä"
+  },
+  "futuro": {
+   "es": "él satisfará",
+   "fi": "hän tulee tyydyttämään"
+  },
+  "subjuntivo": {
+   "es": "que él satisfaga",
+   "fi": "että hän tyydyttäisi"
+  },
+  "participio": {
+   "es": "satisfecho",
+   "fi": "tyydytetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "segar",
+   "fi": "niittää • leikata"
+  },
+  "presente": {
+   "es": "yo siego · él siega",
+   "fi": "minä niitän · hän niittää"
+  },
+  "indefinido": {
+   "es": "él segó",
+   "fi": "hän niitti"
+  },
+  "imperfecto": {
+   "es": "él segaba",
+   "fi": "hän oli niittämässä"
+  },
+  "futuro": {
+   "es": "él segará",
+   "fi": "hän tulee niittämään"
+  },
+  "subjuntivo": {
+   "es": "que él siegue",
+   "fi": "että hän niittäisi"
+  },
+  "participio": {
+   "es": "segado",
+   "fi": "niitetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sembrar",
+   "fi": "kylvää"
+  },
+  "presente": {
+   "es": "yo siembro · él siembra",
+   "fi": "minä kylvän · hän kylvää"
+  },
+  "indefinido": {
+   "es": "él sembró",
+   "fi": "hän kylvi"
+  },
+  "imperfecto": {
+   "es": "él sembraba",
+   "fi": "hän oli kylvämässä"
+  },
+  "futuro": {
+   "es": "él sembrará",
+   "fi": "hän tulee kylvämään"
+  },
+  "subjuntivo": {
+   "es": "que él siembre",
+   "fi": "että hän kylväisi"
+  },
+  "participio": {
+   "es": "sembrado",
+   "fi": "kylvetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sobresalir",
+   "fi": "erottua • työntyä esiin"
+  },
+  "presente": {
+   "es": "yo sobresalgo · él sobresale",
+   "fi": "minä erotun · hän erottuu"
+  },
+  "indefinido": {
+   "es": "él sobresalió",
+   "fi": "hän erottui"
+  },
+  "imperfecto": {
+   "es": "él sobresalía",
+   "fi": "hän oli erottumassa"
+  },
+  "futuro": {
+   "es": "él sobresaldrá",
+   "fi": "hän tulee erottumaan"
+  },
+  "subjuntivo": {
+   "es": "que él sobresalga",
+   "fi": "että hän erottuisi"
+  },
+  "participio": {
+   "es": "sobresalido",
+   "fi": "erottunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soltar",
+   "fi": "irrottaa • päästää irti"
+  },
+  "presente": {
+   "es": "yo suelto · él suelta",
+   "fi": "minä irrotan · hän irrottaa"
+  },
+  "indefinido": {
+   "es": "él soltó",
+   "fi": "hän irrotti"
+  },
+  "imperfecto": {
+   "es": "él soltaba",
+   "fi": "hän oli irrottamassa"
+  },
+  "futuro": {
+   "es": "él soltará",
+   "fi": "hän tulee irrottamaan"
+  },
+  "subjuntivo": {
+   "es": "que él suelte",
+   "fi": "että hän irrottaisi"
+  },
+  "participio": {
+   "es": "soltado",
+   "fi": "irrotettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sugerir",
+   "fi": "ehdottaa • vihjata"
+  },
+  "presente": {
+   "es": "yo sugiero · él sugiere",
+   "fi": "minä ehdotan · hän ehdottaa"
+  },
+  "indefinido": {
+   "es": "él sugirió",
+   "fi": "hän ehdotti"
+  },
+  "imperfecto": {
+   "es": "él sugería",
+   "fi": "hän oli ehdottamassa"
+  },
+  "futuro": {
+   "es": "él sugerirá",
+   "fi": "hän tulee ehdottamaan"
+  },
+  "subjuntivo": {
+   "es": "que él sugiera",
+   "fi": "että hän ehdottaisi"
+  },
+  "participio": {
+   "es": "sugerido",
+   "fi": "ehdotettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "suscribirse",
+   "fi": "tilata • liittyä jäseneksi"
+  },
+  "presente": {
+   "es": "yo me suscribo · él se suscribe",
+   "fi": "minä tilaan · hän tilaa"
+  },
+  "indefinido": {
+   "es": "él se suscribió",
+   "fi": "hän tilasi"
+  },
+  "imperfecto": {
+   "es": "él se suscribía",
+   "fi": "hän oli tilaamassa"
+  },
+  "futuro": {
+   "es": "él se suscribirá",
+   "fi": "hän tulee tilaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él se suscriba",
+   "fi": "että hän tilaisi"
+  },
+  "participio": {
+   "es": "suscrito",
+   "fi": "tilannut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sustituir",
+   "fi": "korvata"
+  },
+  "presente": {
+   "es": "yo sustituyo · él sustituye",
+   "fi": "minä korvaan · hän korvaa"
+  },
+  "indefinido": {
+   "es": "él sustituyó",
+   "fi": "hän korvasi"
+  },
+  "imperfecto": {
+   "es": "él sustituía",
+   "fi": "hän oli korvaamassa"
+  },
+  "futuro": {
+   "es": "él sustituirá",
+   "fi": "hän tulee korvaamaan"
+  },
+  "subjuntivo": {
+   "es": "que él sustituya",
+   "fi": "että hän korvaisi"
+  },
+  "participio": {
+   "es": "sustituido",
+   "fi": "korvattu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "temblar",
+   "fi": "vapista • täristä"
+  },
+  "presente": {
+   "es": "yo tiemblo · él tiembla",
+   "fi": "minä vapisen · hän vapisee"
+  },
+  "indefinido": {
+   "es": "él tembló",
+   "fi": "hän vapisi"
+  },
+  "imperfecto": {
+   "es": "él temblaba",
+   "fi": "hän oli vapisemassa"
+  },
+  "futuro": {
+   "es": "él temblará",
+   "fi": "hän tulee vapisemaan"
+  },
+  "subjuntivo": {
+   "es": "que él tiemble",
+   "fi": "että hän vapisisi"
+  },
+  "participio": {
+   "es": "temblado",
+   "fi": "vapissut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tentar",
+   "fi": "houkutella • kokeilla"
+  },
+  "presente": {
+   "es": "yo tiento · él tienta",
+   "fi": "minä houkuttelen · hän houkuttelee"
+  },
+  "indefinido": {
+   "es": "él tentó",
+   "fi": "hän houkutteli"
+  },
+  "imperfecto": {
+   "es": "él tentaba",
+   "fi": "hän oli houkuttelemassa"
+  },
+  "futuro": {
+   "es": "él tentará",
+   "fi": "hän tulee houkuttelemaan"
+  },
+  "subjuntivo": {
+   "es": "que él tiente",
+   "fi": "että hän houkuttelisi"
+  },
+  "participio": {
+   "es": "tentado",
+   "fi": "houkuteltu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "torcer",
+   "fi": "vääntää • kääntyä"
+  },
+  "presente": {
+   "es": "yo tuerzo · él tuerce",
+   "fi": "minä väännän · hän vääntää"
+  },
+  "indefinido": {
+   "es": "él torció",
+   "fi": "hän väänsi"
+  },
+  "imperfecto": {
+   "es": "él torcía",
+   "fi": "hän oli vääntämässä"
+  },
+  "futuro": {
+   "es": "él torcerá",
+   "fi": "hän tulee vääntämään"
+  },
+  "subjuntivo": {
+   "es": "que él tuerza",
+   "fi": "että hän vääntäisi"
+  },
+  "participio": {
+   "es": "torcido",
+   "fi": "väännetty"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tostar",
+   "fi": "paahtaa"
+  },
+  "presente": {
+   "es": "yo tuesto · él tuesta",
+   "fi": "minä paahdan · hän paahtaa"
+  },
+  "indefinido": {
+   "es": "él tostó",
+   "fi": "hän paahtoi"
+  },
+  "imperfecto": {
+   "es": "él tostaba",
+   "fi": "hän oli paahtamassa"
+  },
+  "futuro": {
+   "es": "él tostará",
+   "fi": "hän tulee paahtamaan"
+  },
+  "subjuntivo": {
+   "es": "que él tueste",
+   "fi": "että hän paahtaisi"
+  },
+  "participio": {
+   "es": "tostado",
+   "fi": "paahdettu"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tropezar",
+   "fi": "kompastua"
+  },
+  "presente": {
+   "es": "yo tropiezo · él tropieza",
+   "fi": "minä kompastun · hän kompastuu"
+  },
+  "indefinido": {
+   "es": "él tropezó",
+   "fi": "hän kompastui"
+  },
+  "imperfecto": {
+   "es": "él tropezaba",
+   "fi": "hän oli kompastumassa"
+  },
+  "futuro": {
+   "es": "él tropezará",
+   "fi": "hän tulee kompastumaan"
+  },
+  "subjuntivo": {
+   "es": "que él tropiece",
+   "fi": "että hän kompastuisi"
+  },
+  "participio": {
+   "es": "tropezado",
+   "fi": "kompastunut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volcar",
+   "fi": "kaataa • kaatua (nurin)"
+  },
+  "presente": {
+   "es": "yo vuelco · él vuelca",
+   "fi": "minä kaadan · hän kaataa"
+  },
+  "indefinido": {
+   "es": "él volcó",
+   "fi": "hän kaatoi"
+  },
+  "imperfecto": {
+   "es": "él volcaba",
+   "fi": "hän oli kaatamassa"
+  },
+  "futuro": {
+   "es": "él volcará",
+   "fi": "hän tulee kaatamaan"
+  },
+  "subjuntivo": {
+   "es": "que él vuelque",
+   "fi": "että hän kaataisi"
+  },
+  "participio": {
+   "es": "volcado",
+   "fi": "kaadettu"
+  }
+ }
+]
