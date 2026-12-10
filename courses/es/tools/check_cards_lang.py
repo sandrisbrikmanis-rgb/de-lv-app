@@ -134,6 +134,7 @@ def norm_alts(s):
 
 
 def check_file(l, path, cfg, SP, ES, G, report):
+    globals()['ES'] = ES
     lvpath = os.path.join(ROOT, 'cards', 'lv', os.path.basename(path))
     lvc = json.load(open(lvpath, encoding='utf-8'))
     try:
@@ -165,7 +166,11 @@ def check_file(l, path, cfg, SP, ES, G, report):
             if e.get('es') != le['es']: R('E', f'examples[{i}].es mainīts: {e.get("es")!r}')
         for i, (x, lx) in enumerate(zip(c['comparison'], L['comparison'])):
             if set(x) != {'word', 'meaning', 'example'}: R('E', f'comparison[{i}] atslēgas {sorted(x)}')
-            if x.get('word') != lx['word']: R('E', f'comparison[{i}].word mainīts: {x.get("word")!r}')
+            if x.get('word') != lx['word']:
+                # atļauts tulkot tikai LV daļas (iekavās vai LV termins, piem. „volver a + infinitīvs”)
+                sw = lambda w: [t for t in toks(re.sub(r'\(.*?\)', ' ', w)) if ES(t) and not re.search('[āčēģīķļņšūž]', t.lower())]
+                if sw(x.get('word', '')) != sw(lx['word']) or not re.search(r'[\(āčēģīķļņšūž]', lx['word'], re.I):
+                    R('E', f'comparison[{i}].word mainīts: {x.get("word")!r}')
             if x.get('example', '').count(' – ') != 1: R('E', f'comparison[{i}].example: jābūt vienai „ – ”')
             if es_part(x.get('example', ''))[0] != es_part(lx['example'])[0]:
                 R('E', f'comparison[{i}].example ES daļa mainīta: {es_part(x.get("example", ""))[0]!r}')
@@ -200,7 +205,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
             unk = [w for w in toks(t) if not SP(w) and w.lower() not in S and w.lower() not in lv_es and w not in lv_same]
             if unk: R('W', f'{k}: Hunspell {l} nepazīst {unk}')
             # spāņu vārdi no LV teksta jāpatur
-            lost = [w for w in toks(lt) if len(w) > 3 and w.lower() in S and not SP(w) and not whole(t, w)]
+            lost = [w for w in toks(lt) if len(w) > 3 and w.lower() in S and not SP(w) and not whole(t, w) and not whole(t, w.lower())]
             if lost and not k.startswith(('translation', 'comparison')):
                 R('W', f'{k}: pazuduši spāņu vārdi {sorted(set(lost))}')
         # 3. saskaņa ar 4. posma glosu

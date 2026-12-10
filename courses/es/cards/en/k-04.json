@@ -257,7 +257,7 @@
    "están"
   ],
   "explanation": [
-   "Main idea: Spanish has two verbs for English to be. Use Ser for identity, origin, occupation or a characteristic (Soy Ana, Soy de Riga, Es médico). Use Estar for location or condition (Estoy en casa, Estoy cansado).",
+   "Main idea: Spanish has two verbs for English to be. Use ser for identity, origin, occupation or a characteristic (Soy Ana, Soy de Riga, Es médico). Use estar for location or condition (Estoy en casa, Estoy cansado).",
    "Both are irregular. Ser: soy, eres, es, somos, sois, son; fui; era. Estar: estoy, estás, está, estamos, estáis, están; estuve.",
    "Some adjectives change meaning: ser listo (to be clever), estar listo (to be ready), ser aburrido (to be boring), estar aburrido (to be bored)."
   ],
@@ -313,8 +313,8 @@
     {
      "blue": [
       "Estoy",
-      "Estar",
-      "Ser",
+      "estar",
+      "ser",
       "Soy",
       "Es"
      ],
@@ -977,7 +977,7 @@
   "explanation": [
    "Main idea: ser seguro means to be safe: Este barrio es seguro. Estar seguro means to be sure: Estoy seguro de que viene.",
    "Forms: seguro, segura, seguros, seguras. To be sure about something, use estar seguro de algo.",
-   "Seguro que means definitely: Seguro que te gusta. The noun El seguro means insurance."
+   "Seguro que means definitely: Seguro que te gusta. The noun el seguro means insurance."
   ],
   "examples": [
    {
@@ -1906,7 +1906,7 @@
   "explanation": [
    "Main idea: deber + infinitive expresses duty or advice: Debes descansar. For gentler advice, use debería / deberías (should or ought to).",
    "The verb is regular: debo, debes, debe; debí; debería.",
-   "Without an infinitive, Deber means to owe: Te debo diez euros. Los deberes means homework."
+   "Without an infinitive, deber means to owe: Te debo diez euros. Los deberes means homework."
   ],
   "examples": [
    {
@@ -1979,7 +1979,7 @@
     },
     {
      "blue": [
-      "Deber",
+      "deber",
       "debo"
      ],
      "purple": [
@@ -2350,7 +2350,7 @@
    "lengua"
   ],
   "explanation": [
-   "Main idea: el idioma means language, such as Spanish or Latvian. It is masculine even though it ends in -a, like el problema and el tema.",
+   "Main idea: el idioma means language, such as Spanish or English. It is masculine even though it ends in -a, like el problema and el tema.",
    "The synonym la lengua also means tongue. Your mother tongue is la lengua materna.",
    "Language names are masculine and start with a lower-case letter in Spanish: el español, el letón, el inglés."
   ],
@@ -5689,7 +5689,7 @@
   ],
   "explanation": [
    "Main idea: cuándo with an accent asks “when?”: ¿Cuándo vienes? It keeps the accent in indirect questions: No sé cuándo llega.",
-   "Without an accent, Cuando links clauses and means when: Cuando llueve, me quedo en casa.",
+   "Without an accent, cuando links clauses and means when: Cuando llueve, me quedo en casa.",
    "Cuando takes the subjuntivo for a future event: Cuando llegues, llámame."
   ],
   "examples": [
@@ -5736,7 +5736,7 @@
    "For an exact time, ask ¿A qué hora?"
   ],
   "important": [
-   "For future events, use Cuando + subjuntivo: cuando vengas. Avoid cuando vendrás.",
+   "For future events, use cuando + subjuntivo: cuando vengas. Avoid cuando vendrás.",
    "Keep the accent in indirect questions: No sé cuándo."
   ],
   "sectionAccents": {
@@ -5880,7 +5880,6 @@
    "important": [
     {
      "blue": [
-      "Cuando",
       "cuando"
      ]
     },
@@ -6140,7 +6139,7 @@
   "explanation": [
    "Main idea: the question “why?” is por qué, two words and an accent: ¿Por qué no vienes?",
    "The reply uses porque, meaning because, one word without an accent: Porque estoy cansado.",
-   "The noun El porqué means reason: No entiendo el porqué."
+   "The noun el porqué means reason: No entiendo el porqué."
   ],
   "examples": [
    {
@@ -6211,7 +6210,6 @@
     },
     {
      "blue": [
-      "El porqué",
       "el porqué",
       "porqué"
      ],
@@ -6858,7 +6856,7 @@
   ],
   "tip": [
    "Use si for a condition and cuando for time.",
-   "For a future event, use Cuando + subjuntivo: cuando vengas."
+   "For a future event, use cuando + subjuntivo: cuando vengas."
   ],
   "important": [
    "Use cuando llegue. Avoid cuando llegaré.",
@@ -7007,7 +7005,6 @@
     },
     {
      "blue": [
-      "Cuando",
       "cuando"
      ]
     }
@@ -8216,7 +8213,7 @@
    {
     "word": "el metro",
     "meaning": "underground",
-    "example": "Cojo el metro. – I take the underground."
+    "example": "Cojo el metro. – I take the metro."
    },
    {
     "word": "el autobús",
