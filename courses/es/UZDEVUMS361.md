@@ -72,6 +72,7 @@ Darba gaita:
    `python3 courses/es/tools/gen_accents.py courses/es/cards/en/k-NN.json courses/es/cards/en/k-NN.json` (katram failam)
    — tas ieliek zilos (spāņu) akcentus droši un mēģina atrast violetos (atrod tikai daļu).
 2. **Pārskati violetos KATRAI kartītei ar roku:**
+   - **ja spāņu piemērā ir zilais akcents (arī salīdzinājuma vārds, piem. `reforzado`, `tambaleaba`, `Negó`), tulkojumā OBLIGĀTI jābūt violetajam — tā vārda angļu atbilsmei** (`stepped up`, `staggered`, `denied`); skripts to tagad uzskata par kļūdu E. Tikai ja angļu teikumā atbilsmes tiešām nav (piem. `No lo sé.` → `I don’t know.`), raksti `"lv": {"none": true}` un uzskaiti PR. Pēdiņas un apostrofs — kā k-01 (’ “ ”).
    - **katram `examples[].lv` jābūt violetajam** — angļu vārdam/frāzei, kas tulko kartītes spāņu vārdu tajā teikumā (`I have a small problem.` → `small`; `This is my younger brother.` → `younger`). Ja teikumā tas izteikts citādi, iekrāso to izteicienu; tukšs tikai tad, ja angļu teikumā tiešām nav atbilsmes.
    - `explanation`, `tip`, `important`: violetie tur, kur tekstā ir `translation` nozīmes vai salīdzinājuma vārdu nozīmes angliski.
    - izņem nepareizos (spāņu vārdi violetajā, palīgvārdi vieni paši — `a`, `the`, `to` — un vārdi, kas neattiecas uz kartītes vārdu).

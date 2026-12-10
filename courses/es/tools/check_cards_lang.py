@@ -219,6 +219,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
             if rules in (None, {}): return
             if not isinstance(rules, dict): R('E', f'{where}: akcenti nav objekts'); return
             for col, terms in rules.items():
+                if col == 'none' and terms is True: continue
                 if col not in allowed: R('E', f'{where}: krāsa {col} nav atļauta'); continue
                 if not isinstance(terms, list) or not terms: R('E', f'{where}.{col}: tukšs/nav saraksts'); continue
                 for term in terms:
@@ -247,7 +248,12 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     acc_check(w + '.es', r.get('es'), c['examples'][i]['es'], {'blue'})
                     acc_check(w + '.lv', r.get('lv'), c['examples'][i]['lv'], {'purple'})
                     if not (r.get('es') or {}).get('blue'): R('W', f'{w}.es: nav zilā akcenta')
-                    if not (r.get('lv') or {}).get('purple'): R('W', f'{w}.lv: nav violetā akcenta')
+                    if not (r.get('lv') or {}).get('purple'):
+                        if (r.get('lv') or {}).get('none') is True:
+                            R('W', f'{w}.lv: violetā nav (none: true — tulkojumā tiešām nav atbilsmes)')
+                        elif (r.get('es') or {}).get('blue'):
+                            R('E', f'{w}.lv: spāņu teikumā ir zilais {r["es"]["blue"]}, bet tulkojumā nav violetā — iekrāso tā atbilsmi')
+                        else: R('W', f'{w}.lv: nav violetā akcenta')
                 elif sec == 'comparison':
                     if not isinstance(r, dict) or set(r) - {'word', 'meaning'}: R('E', f'{w}: jābūt {{word, meaning}}'); continue
                     if (r.get('word') or {}).get('green') != [c['comparison'][i]['word']]:

@@ -7868,7 +7868,9 @@
        "lo"
       ]
      },
-     "lv": {}
+     "lv": {
+      "none": true
+     }
     }
    ],
    "comparison": [
@@ -8785,7 +8787,11 @@
        "del"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "from"
+      ]
+     }
     }
    ],
    "comparison": [
