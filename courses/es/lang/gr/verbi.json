@@ -1,0 +1,6302 @@
+[
+ {
+  "infinitivo": {
+   "es": "haber",
+   "gr": "έχω (βοηθητικό ρήμα) • υπάρχει"
+  },
+  "presente": {
+   "es": "yo he · él hay",
+   "gr": "εγώ έχω (+ απαρέμφατο) · υπάρχει"
+  },
+  "indefinido": {
+   "es": "él hubo",
+   "gr": "υπήρξε"
+  },
+  "imperfecto": {
+   "es": "él había",
+   "gr": "υπήρχε"
+  },
+  "futuro": {
+   "es": "él habrá",
+   "gr": "θα υπάρξει"
+  },
+  "subjuntivo": {
+   "es": "que él haya",
+   "gr": "να υπάρξει"
+  },
+  "participio": {
+   "es": "habido",
+   "gr": "έχει υπάρξει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abrir",
+   "gr": "ανοίγω"
+  },
+  "presente": {
+   "es": "yo abro · él abre",
+   "gr": "εγώ ανοίγω · αυτός ανοίγει"
+  },
+  "indefinido": {
+   "es": "él abrió",
+   "gr": "αυτός άνοιξε"
+  },
+  "imperfecto": {
+   "es": "él abría",
+   "gr": "αυτός άνοιγε"
+  },
+  "futuro": {
+   "es": "él abrirá",
+   "gr": "αυτός θα ανοίξει"
+  },
+  "subjuntivo": {
+   "es": "que él abra",
+   "gr": "να ανοίξει"
+  },
+  "participio": {
+   "es": "abierto",
+   "gr": "ανοιγμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "agradecer",
+   "gr": "ευχαριστώ • είμαι ευγνώμων"
+  },
+  "presente": {
+   "es": "yo agradezco · él agradece",
+   "gr": "εγώ ευχαριστώ · αυτός ευχαριστεί"
+  },
+  "indefinido": {
+   "es": "él agradeció",
+   "gr": "αυτός ευχαρίστησε"
+  },
+  "imperfecto": {
+   "es": "él agradecía",
+   "gr": "αυτός ευχαριστούσε"
+  },
+  "futuro": {
+   "es": "él agradecerá",
+   "gr": "αυτός θα ευχαριστήσει"
+  },
+  "subjuntivo": {
+   "es": "que él agradezca",
+   "gr": "να ευχαριστήσει"
+  },
+  "participio": {
+   "es": "agradecido",
+   "gr": "ευγνώμων"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cerrar",
+   "gr": "κλείνω"
+  },
+  "presente": {
+   "es": "yo cierro · él cierra",
+   "gr": "εγώ κλείνω · αυτός κλείνει"
+  },
+  "indefinido": {
+   "es": "él cerró",
+   "gr": "αυτός έκλεισε"
+  },
+  "imperfecto": {
+   "es": "él cerraba",
+   "gr": "αυτός έκλεινε"
+  },
+  "futuro": {
+   "es": "él cerrará",
+   "gr": "αυτός θα κλείσει"
+  },
+  "subjuntivo": {
+   "es": "que él cierre",
+   "gr": "να κλείσει"
+  },
+  "participio": {
+   "es": "cerrado",
+   "gr": "κλεισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comenzar",
+   "gr": "αρχίζω"
+  },
+  "presente": {
+   "es": "yo comienzo · él comienza",
+   "gr": "εγώ αρχίζω · αυτός αρχίζει"
+  },
+  "indefinido": {
+   "es": "él comenzó",
+   "gr": "αυτός άρχισε"
+  },
+  "imperfecto": {
+   "es": "él comenzaba",
+   "gr": "αυτός άρχιζε"
+  },
+  "futuro": {
+   "es": "él comenzará",
+   "gr": "αυτός θα αρχίσει"
+  },
+  "subjuntivo": {
+   "es": "que él comience",
+   "gr": "να αρχίσει"
+  },
+  "participio": {
+   "es": "comenzado",
+   "gr": "έχει αρχίσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comer",
+   "gr": "τρώω"
+  },
+  "presente": {
+   "es": "yo como · él come",
+   "gr": "εγώ τρώω · αυτός τρώει"
+  },
+  "indefinido": {
+   "es": "él comió",
+   "gr": "αυτός έφαγε"
+  },
+  "imperfecto": {
+   "es": "él comía",
+   "gr": "αυτός έτρωγε"
+  },
+  "futuro": {
+   "es": "él comerá",
+   "gr": "αυτός θα φάει"
+  },
+  "subjuntivo": {
+   "es": "que él coma",
+   "gr": "να φάει"
+  },
+  "participio": {
+   "es": "comido",
+   "gr": "φαγωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conocer",
+   "gr": "γνωρίζω • γνωρίζομαι με"
+  },
+  "presente": {
+   "es": "yo conozco · él conoce",
+   "gr": "εγώ γνωρίζω · αυτός γνωρίζει"
+  },
+  "indefinido": {
+   "es": "él conoció",
+   "gr": "αυτός γνώρισε"
+  },
+  "imperfecto": {
+   "es": "él conocía",
+   "gr": "αυτός γνώριζε"
+  },
+  "futuro": {
+   "es": "él conocerá",
+   "gr": "αυτός θα γνωρίσει"
+  },
+  "subjuntivo": {
+   "es": "que él conozca",
+   "gr": "να γνωρίσει"
+  },
+  "participio": {
+   "es": "conocido",
+   "gr": "γνωστός"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conseguir",
+   "gr": "πετυχαίνω • αποκτώ"
+  },
+  "presente": {
+   "es": "yo consigo · él consigue",
+   "gr": "εγώ πετυχαίνω · αυτός πετυχαίνει"
+  },
+  "indefinido": {
+   "es": "él consiguió",
+   "gr": "αυτός πέτυχε"
+  },
+  "imperfecto": {
+   "es": "él conseguía",
+   "gr": "αυτός πετύχαινε"
+  },
+  "futuro": {
+   "es": "él conseguirá",
+   "gr": "αυτός θα πετύχει"
+  },
+  "subjuntivo": {
+   "es": "que él consiga",
+   "gr": "να πετύχει"
+  },
+  "participio": {
+   "es": "conseguido",
+   "gr": "έχει πετύχει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "costar",
+   "gr": "κοστίζω"
+  },
+  "presente": {
+   "es": "yo cuesto · él cuesta",
+   "gr": "εγώ κοστίζω · αυτό κοστίζει"
+  },
+  "indefinido": {
+   "es": "él costó",
+   "gr": "αυτό κόστισε"
+  },
+  "imperfecto": {
+   "es": "él costaba",
+   "gr": "αυτό κόστιζε"
+  },
+  "futuro": {
+   "es": "él costará",
+   "gr": "αυτό θα κοστίσει"
+  },
+  "subjuntivo": {
+   "es": "que él cueste",
+   "gr": "να κοστίσει"
+  },
+  "participio": {
+   "es": "costado",
+   "gr": "έχει κοστίσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "creer",
+   "gr": "πιστεύω • νομίζω"
+  },
+  "presente": {
+   "es": "yo creo · él cree",
+   "gr": "εγώ πιστεύω · αυτός πιστεύει"
+  },
+  "indefinido": {
+   "es": "él creyó",
+   "gr": "αυτός πίστεψε"
+  },
+  "imperfecto": {
+   "es": "él creía",
+   "gr": "αυτός πίστευε"
+  },
+  "futuro": {
+   "es": "él creerá",
+   "gr": "αυτός θα πιστέψει"
+  },
+  "subjuntivo": {
+   "es": "que él crea",
+   "gr": "να πιστέψει"
+  },
+  "participio": {
+   "es": "creído",
+   "gr": "έχει πιστέψει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dar",
+   "gr": "δίνω"
+  },
+  "presente": {
+   "es": "yo doy · él da",
+   "gr": "εγώ δίνω · αυτός δίνει"
+  },
+  "indefinido": {
+   "es": "él dio",
+   "gr": "αυτός έδωσε"
+  },
+  "imperfecto": {
+   "es": "él daba",
+   "gr": "αυτός έδινε"
+  },
+  "futuro": {
+   "es": "él dará",
+   "gr": "αυτός θα δώσει"
+  },
+  "subjuntivo": {
+   "es": "que él dé",
+   "gr": "να δώσει"
+  },
+  "participio": {
+   "es": "dado",
+   "gr": "δοσμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "decir",
+   "gr": "λέω"
+  },
+  "presente": {
+   "es": "yo digo · él dice",
+   "gr": "εγώ λέω · αυτός λέει"
+  },
+  "indefinido": {
+   "es": "él dijo",
+   "gr": "αυτός είπε"
+  },
+  "imperfecto": {
+   "es": "él decía",
+   "gr": "αυτός έλεγε"
+  },
+  "futuro": {
+   "es": "él dirá",
+   "gr": "αυτός θα πει"
+  },
+  "subjuntivo": {
+   "es": "que él diga",
+   "gr": "να πει"
+  },
+  "participio": {
+   "es": "dicho",
+   "gr": "ειπωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dormir",
+   "gr": "κοιμάμαι"
+  },
+  "presente": {
+   "es": "yo duermo · él duerme",
+   "gr": "εγώ κοιμάμαι · αυτός κοιμάται"
+  },
+  "indefinido": {
+   "es": "él durmió",
+   "gr": "αυτός κοιμήθηκε"
+  },
+  "imperfecto": {
+   "es": "él dormía",
+   "gr": "αυτός κοιμόταν"
+  },
+  "futuro": {
+   "es": "él dormirá",
+   "gr": "αυτός θα κοιμηθεί"
+  },
+  "subjuntivo": {
+   "es": "que él duerma",
+   "gr": "να κοιμηθεί"
+  },
+  "participio": {
+   "es": "dormido",
+   "gr": "έχει κοιμηθεί"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "empezar",
+   "gr": "ξεκινώ • αρχίζω"
+  },
+  "presente": {
+   "es": "yo empiezo · él empieza",
+   "gr": "εγώ ξεκινώ · αυτός ξεκινά"
+  },
+  "indefinido": {
+   "es": "él empezó",
+   "gr": "αυτός ξεκίνησε"
+  },
+  "imperfecto": {
+   "es": "él empezaba",
+   "gr": "αυτός ξεκινούσε"
+  },
+  "futuro": {
+   "es": "él empezará",
+   "gr": "αυτός θα ξεκινήσει"
+  },
+  "subjuntivo": {
+   "es": "que él empiece",
+   "gr": "να ξεκινήσει"
+  },
+  "participio": {
+   "es": "empezado",
+   "gr": "έχει ξεκινήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encontrar",
+   "gr": "βρίσκω • συναντώ"
+  },
+  "presente": {
+   "es": "yo encuentro · él encuentra",
+   "gr": "εγώ βρίσκω · αυτός βρίσκει"
+  },
+  "indefinido": {
+   "es": "él encontró",
+   "gr": "αυτός βρήκε"
+  },
+  "imperfecto": {
+   "es": "él encontraba",
+   "gr": "αυτός έβρισκε"
+  },
+  "futuro": {
+   "es": "él encontrará",
+   "gr": "αυτός θα βρει"
+  },
+  "subjuntivo": {
+   "es": "que él encuentre",
+   "gr": "να βρει"
+  },
+  "participio": {
+   "es": "encontrado",
+   "gr": "έχει βρει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entender",
+   "gr": "καταλαβαίνω"
+  },
+  "presente": {
+   "es": "yo entiendo · él entiende",
+   "gr": "εγώ καταλαβαίνω · αυτός καταλαβαίνει"
+  },
+  "indefinido": {
+   "es": "él entendió",
+   "gr": "αυτός κατάλαβε"
+  },
+  "imperfecto": {
+   "es": "él entendía",
+   "gr": "αυτός καταλάβαινε"
+  },
+  "futuro": {
+   "es": "él entenderá",
+   "gr": "αυτός θα καταλάβει"
+  },
+  "subjuntivo": {
+   "es": "que él entienda",
+   "gr": "να καταλάβει"
+  },
+  "participio": {
+   "es": "entendido",
+   "gr": "έχει καταλάβει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "escribir",
+   "gr": "γράφω"
+  },
+  "presente": {
+   "es": "yo escribo · él escribe",
+   "gr": "εγώ γράφω · αυτός γράφει"
+  },
+  "indefinido": {
+   "es": "él escribió",
+   "gr": "αυτός έγραψε"
+  },
+  "imperfecto": {
+   "es": "él escribía",
+   "gr": "αυτός έγραφε"
+  },
+  "futuro": {
+   "es": "él escribirá",
+   "gr": "αυτός θα γράψει"
+  },
+  "subjuntivo": {
+   "es": "que él escriba",
+   "gr": "να γράψει"
+  },
+  "participio": {
+   "es": "escrito",
+   "gr": "γραμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estar",
+   "gr": "είμαι (για τόπο, κατάσταση) • βρίσκομαι"
+  },
+  "presente": {
+   "es": "yo estoy · él está",
+   "gr": "εγώ είμαι · αυτός είναι"
+  },
+  "indefinido": {
+   "es": "él estuvo",
+   "gr": "αυτός βρέθηκε"
+  },
+  "imperfecto": {
+   "es": "él estaba",
+   "gr": "αυτός ήταν"
+  },
+  "futuro": {
+   "es": "él estará",
+   "gr": "αυτός θα είναι"
+  },
+  "subjuntivo": {
+   "es": "que él esté",
+   "gr": "να είναι"
+  },
+  "participio": {
+   "es": "estado",
+   "gr": "έχει βρεθεί"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hablar",
+   "gr": "μιλώ"
+  },
+  "presente": {
+   "es": "yo hablo · él habla",
+   "gr": "εγώ μιλώ · αυτός μιλά"
+  },
+  "indefinido": {
+   "es": "él habló",
+   "gr": "αυτός μίλησε"
+  },
+  "imperfecto": {
+   "es": "él hablaba",
+   "gr": "αυτός μιλούσε"
+  },
+  "futuro": {
+   "es": "él hablará",
+   "gr": "αυτός θα μιλήσει"
+  },
+  "subjuntivo": {
+   "es": "que él hable",
+   "gr": "να μιλήσει"
+  },
+  "participio": {
+   "es": "hablado",
+   "gr": "ομιλούμενος (για γλώσσα)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hacer",
+   "gr": "κάνω • φτιάχνω"
+  },
+  "presente": {
+   "es": "yo hago · él hace",
+   "gr": "εγώ κάνω · αυτός κάνει"
+  },
+  "indefinido": {
+   "es": "él hizo",
+   "gr": "αυτός έκανε"
+  },
+  "imperfecto": {
+   "es": "él hacía",
+   "gr": "αυτός έκανε"
+  },
+  "futuro": {
+   "es": "él hará",
+   "gr": "αυτός θα κάνει"
+  },
+  "subjuntivo": {
+   "es": "que él haga",
+   "gr": "να κάνει"
+  },
+  "participio": {
+   "es": "hecho",
+   "gr": "φτιαγμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ir",
+   "gr": "πηγαίνω • πάω"
+  },
+  "presente": {
+   "es": "yo voy · él va",
+   "gr": "εγώ πηγαίνω · αυτός πηγαίνει"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "gr": "αυτός πήγε"
+  },
+  "imperfecto": {
+   "es": "él iba",
+   "gr": "αυτός πήγαινε"
+  },
+  "futuro": {
+   "es": "él irá",
+   "gr": "αυτός θα πάει"
+  },
+  "subjuntivo": {
+   "es": "que él vaya",
+   "gr": "να πάει"
+  },
+  "participio": {
+   "es": "ido",
+   "gr": "έχει πάει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "jugar",
+   "gr": "παίζω"
+  },
+  "presente": {
+   "es": "yo juego · él juega",
+   "gr": "εγώ παίζω · αυτός παίζει"
+  },
+  "indefinido": {
+   "es": "él jugó",
+   "gr": "αυτός έπαιξε"
+  },
+  "imperfecto": {
+   "es": "él jugaba",
+   "gr": "αυτός έπαιζε"
+  },
+  "futuro": {
+   "es": "él jugará",
+   "gr": "αυτός θα παίξει"
+  },
+  "subjuntivo": {
+   "es": "que él juegue",
+   "gr": "να παίξει"
+  },
+  "participio": {
+   "es": "jugado",
+   "gr": "παιγμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "leer",
+   "gr": "διαβάζω"
+  },
+  "presente": {
+   "es": "yo leo · él lee",
+   "gr": "εγώ διαβάζω · αυτός διαβάζει"
+  },
+  "indefinido": {
+   "es": "él leyó",
+   "gr": "αυτός διάβασε"
+  },
+  "imperfecto": {
+   "es": "él leía",
+   "gr": "αυτός διάβαζε"
+  },
+  "futuro": {
+   "es": "él leerá",
+   "gr": "αυτός θα διαβάσει"
+  },
+  "subjuntivo": {
+   "es": "que él lea",
+   "gr": "να διαβάσει"
+  },
+  "participio": {
+   "es": "leído",
+   "gr": "διαβασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "llover",
+   "gr": "βρέχει"
+  },
+  "presente": {
+   "es": "llueve",
+   "gr": "βρέχει"
+  },
+  "indefinido": {
+   "es": "llovió",
+   "gr": "έβρεξε"
+  },
+  "imperfecto": {
+   "es": "llovía",
+   "gr": "έβρεχε"
+  },
+  "futuro": {
+   "es": "lloverá",
+   "gr": "θα βρέξει"
+  },
+  "subjuntivo": {
+   "es": "que llueva",
+   "gr": "να βρέξει"
+  },
+  "participio": {
+   "es": "llovido",
+   "gr": "έχει βρέξει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "nevar",
+   "gr": "χιονίζει"
+  },
+  "presente": {
+   "es": "nieva",
+   "gr": "χιονίζει"
+  },
+  "indefinido": {
+   "es": "nevó",
+   "gr": "χιόνισε"
+  },
+  "imperfecto": {
+   "es": "nevaba",
+   "gr": "χιόνιζε"
+  },
+  "futuro": {
+   "es": "nevará",
+   "gr": "θα χιονίσει"
+  },
+  "subjuntivo": {
+   "es": "que nieve",
+   "gr": "να χιονίσει"
+  },
+  "participio": {
+   "es": "nevado",
+   "gr": "έχει χιονίσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oír",
+   "gr": "ακούω"
+  },
+  "presente": {
+   "es": "yo oigo · él oye",
+   "gr": "εγώ ακούω · αυτός ακούει"
+  },
+  "indefinido": {
+   "es": "él oyó",
+   "gr": "αυτός άκουσε"
+  },
+  "imperfecto": {
+   "es": "él oía",
+   "gr": "αυτός άκουγε"
+  },
+  "futuro": {
+   "es": "él oirá",
+   "gr": "αυτός θα ακούσει"
+  },
+  "subjuntivo": {
+   "es": "que él oiga",
+   "gr": "να ακούσει"
+  },
+  "participio": {
+   "es": "oído",
+   "gr": "ακουσμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pedir",
+   "gr": "ζητώ • παραγγέλνω"
+  },
+  "presente": {
+   "es": "yo pido · él pide",
+   "gr": "εγώ ζητώ · αυτός ζητά"
+  },
+  "indefinido": {
+   "es": "él pidió",
+   "gr": "αυτός ζήτησε"
+  },
+  "imperfecto": {
+   "es": "él pedía",
+   "gr": "αυτός ζητούσε"
+  },
+  "futuro": {
+   "es": "él pedirá",
+   "gr": "αυτός θα ζητήσει"
+  },
+  "subjuntivo": {
+   "es": "que él pida",
+   "gr": "να ζητήσει"
+  },
+  "participio": {
+   "es": "pedido",
+   "gr": "ζητημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pensar",
+   "gr": "σκέφτομαι"
+  },
+  "presente": {
+   "es": "yo pienso · él piensa",
+   "gr": "εγώ σκέφτομαι · αυτός σκέφτεται"
+  },
+  "indefinido": {
+   "es": "él pensó",
+   "gr": "αυτός σκέφτηκε"
+  },
+  "imperfecto": {
+   "es": "él pensaba",
+   "gr": "αυτός σκεφτόταν"
+  },
+  "futuro": {
+   "es": "él pensará",
+   "gr": "αυτός θα σκεφτεί"
+  },
+  "subjuntivo": {
+   "es": "que él piense",
+   "gr": "να σκεφτεί"
+  },
+  "participio": {
+   "es": "pensado",
+   "gr": "έχει σκεφτεί"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perder",
+   "gr": "χάνω"
+  },
+  "presente": {
+   "es": "yo pierdo · él pierde",
+   "gr": "εγώ χάνω · αυτός χάνει"
+  },
+  "indefinido": {
+   "es": "él perdió",
+   "gr": "αυτός έχασε"
+  },
+  "imperfecto": {
+   "es": "él perdía",
+   "gr": "αυτός έχανε"
+  },
+  "futuro": {
+   "es": "él perderá",
+   "gr": "αυτός θα χάσει"
+  },
+  "subjuntivo": {
+   "es": "que él pierda",
+   "gr": "να χάσει"
+  },
+  "participio": {
+   "es": "perdido",
+   "gr": "χαμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poder",
+   "gr": "μπορώ"
+  },
+  "presente": {
+   "es": "yo puedo · él puede",
+   "gr": "εγώ μπορώ · αυτός μπορεί"
+  },
+  "indefinido": {
+   "es": "él pudo",
+   "gr": "αυτός μπόρεσε (κατάφερε)"
+  },
+  "imperfecto": {
+   "es": "él podía",
+   "gr": "αυτός μπορούσε"
+  },
+  "futuro": {
+   "es": "él podrá",
+   "gr": "αυτός θα μπορέσει"
+  },
+  "subjuntivo": {
+   "es": "que él pueda",
+   "gr": "να μπορέσει"
+  },
+  "participio": {
+   "es": "podido",
+   "gr": "έχει μπορέσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poner",
+   "gr": "βάζω • τοποθετώ"
+  },
+  "presente": {
+   "es": "yo pongo · él pone",
+   "gr": "εγώ βάζω · αυτός βάζει"
+  },
+  "indefinido": {
+   "es": "él puso",
+   "gr": "αυτός έβαλε"
+  },
+  "imperfecto": {
+   "es": "él ponía",
+   "gr": "αυτός έβαζε"
+  },
+  "futuro": {
+   "es": "él pondrá",
+   "gr": "αυτός θα βάλει"
+  },
+  "subjuntivo": {
+   "es": "que él ponga",
+   "gr": "να βάλει"
+  },
+  "participio": {
+   "es": "puesto",
+   "gr": "βαλμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "probar",
+   "gr": "δοκιμάζω"
+  },
+  "presente": {
+   "es": "yo pruebo · él prueba",
+   "gr": "εγώ δοκιμάζω · αυτός δοκιμάζει"
+  },
+  "indefinido": {
+   "es": "él probó",
+   "gr": "αυτός δοκίμασε"
+  },
+  "imperfecto": {
+   "es": "él probaba",
+   "gr": "αυτός δοκίμαζε"
+  },
+  "futuro": {
+   "es": "él probará",
+   "gr": "αυτός θα δοκιμάσει"
+  },
+  "subjuntivo": {
+   "es": "que él pruebe",
+   "gr": "να δοκιμάσει"
+  },
+  "participio": {
+   "es": "probado",
+   "gr": "δοκιμασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "querer",
+   "gr": "θέλω • αγαπώ"
+  },
+  "presente": {
+   "es": "yo quiero · él quiere",
+   "gr": "εγώ θέλω · αυτός θέλει"
+  },
+  "indefinido": {
+   "es": "él quiso",
+   "gr": "αυτός θέλησε"
+  },
+  "imperfecto": {
+   "es": "él quería",
+   "gr": "αυτός ήθελε"
+  },
+  "futuro": {
+   "es": "él querrá",
+   "gr": "αυτός θα θελήσει"
+  },
+  "subjuntivo": {
+   "es": "que él quiera",
+   "gr": "να θελήσει"
+  },
+  "participio": {
+   "es": "querido",
+   "gr": "αγαπημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reír",
+   "gr": "γελώ"
+  },
+  "presente": {
+   "es": "yo río · él ríe",
+   "gr": "εγώ γελώ · αυτός γελά"
+  },
+  "indefinido": {
+   "es": "él rio",
+   "gr": "αυτός γέλασε"
+  },
+  "imperfecto": {
+   "es": "él reía",
+   "gr": "αυτός γελούσε"
+  },
+  "futuro": {
+   "es": "él reirá",
+   "gr": "αυτός θα γελάσει"
+  },
+  "subjuntivo": {
+   "es": "que él ría",
+   "gr": "να γελάσει"
+  },
+  "participio": {
+   "es": "reído",
+   "gr": "έχει γελάσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "saber",
+   "gr": "ξέρω • γνωρίζω"
+  },
+  "presente": {
+   "es": "yo sé · él sabe",
+   "gr": "εγώ ξέρω · αυτός ξέρει"
+  },
+  "indefinido": {
+   "es": "él supo",
+   "gr": "αυτός έμαθε"
+  },
+  "imperfecto": {
+   "es": "él sabía",
+   "gr": "αυτός ήξερε"
+  },
+  "futuro": {
+   "es": "él sabrá",
+   "gr": "αυτός θα ξέρει"
+  },
+  "subjuntivo": {
+   "es": "que él sepa",
+   "gr": "να ξέρει"
+  },
+  "participio": {
+   "es": "sabido",
+   "gr": "γνωστός"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ser",
+   "gr": "είμαι"
+  },
+  "presente": {
+   "es": "yo soy · él es",
+   "gr": "εγώ είμαι · αυτός είναι"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "gr": "αυτός ήταν"
+  },
+  "imperfecto": {
+   "es": "él era",
+   "gr": "αυτός ήταν"
+  },
+  "futuro": {
+   "es": "él será",
+   "gr": "αυτός θα είναι"
+  },
+  "subjuntivo": {
+   "es": "que él sea",
+   "gr": "να είναι"
+  },
+  "participio": {
+   "es": "sido",
+   "gr": "έχει υπάρξει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "servir",
+   "gr": "σερβίρω • χρησιμεύω"
+  },
+  "presente": {
+   "es": "yo sirvo · él sirve",
+   "gr": "εγώ σερβίρω · αυτός σερβίρει"
+  },
+  "indefinido": {
+   "es": "él sirvió",
+   "gr": "αυτός σέρβιρε"
+  },
+  "imperfecto": {
+   "es": "él servía",
+   "gr": "αυτός σέρβιρε"
+  },
+  "futuro": {
+   "es": "él servirá",
+   "gr": "αυτός θα σερβίρει"
+  },
+  "subjuntivo": {
+   "es": "que él sirva",
+   "gr": "να σερβίρει"
+  },
+  "participio": {
+   "es": "servido",
+   "gr": "σερβιρισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonreír",
+   "gr": "χαμογελώ"
+  },
+  "presente": {
+   "es": "yo sonrío · él sonríe",
+   "gr": "εγώ χαμογελώ · αυτός χαμογελά"
+  },
+  "indefinido": {
+   "es": "él sonrió",
+   "gr": "αυτός χαμογέλασε"
+  },
+  "imperfecto": {
+   "es": "él sonreía",
+   "gr": "αυτός χαμογελούσε"
+  },
+  "futuro": {
+   "es": "él sonreirá",
+   "gr": "αυτός θα χαμογελάσει"
+  },
+  "subjuntivo": {
+   "es": "que él sonría",
+   "gr": "να χαμογελάσει"
+  },
+  "participio": {
+   "es": "sonreído",
+   "gr": "έχει χαμογελάσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sostener",
+   "gr": "κρατώ • στηρίζω"
+  },
+  "presente": {
+   "es": "yo sostengo · él sostiene",
+   "gr": "εγώ κρατώ · αυτός κρατά"
+  },
+  "indefinido": {
+   "es": "él sostuvo",
+   "gr": "αυτός κράτησε"
+  },
+  "imperfecto": {
+   "es": "él sostenía",
+   "gr": "αυτός κρατούσε"
+  },
+  "futuro": {
+   "es": "él sostendrá",
+   "gr": "αυτός θα κρατήσει"
+  },
+  "subjuntivo": {
+   "es": "que él sostenga",
+   "gr": "να κρατήσει"
+  },
+  "participio": {
+   "es": "sostenido",
+   "gr": "στηριγμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tener",
+   "gr": "έχω • κρατώ"
+  },
+  "presente": {
+   "es": "yo tengo · él tiene",
+   "gr": "εγώ έχω · αυτός έχει"
+  },
+  "indefinido": {
+   "es": "él tuvo",
+   "gr": "αυτός είχε"
+  },
+  "imperfecto": {
+   "es": "él tenía",
+   "gr": "αυτός είχε"
+  },
+  "futuro": {
+   "es": "él tendrá",
+   "gr": "αυτός θα έχει"
+  },
+  "subjuntivo": {
+   "es": "que él tenga",
+   "gr": "να έχει"
+  },
+  "participio": {
+   "es": "tenido",
+   "gr": "έχοντας"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traer",
+   "gr": "φέρνω"
+  },
+  "presente": {
+   "es": "yo traigo · él trae",
+   "gr": "εγώ φέρνω · αυτός φέρνει"
+  },
+  "indefinido": {
+   "es": "él trajo",
+   "gr": "αυτός έφερε"
+  },
+  "imperfecto": {
+   "es": "él traía",
+   "gr": "αυτός έφερνε"
+  },
+  "futuro": {
+   "es": "él traerá",
+   "gr": "αυτός θα φέρει"
+  },
+  "subjuntivo": {
+   "es": "que él traiga",
+   "gr": "να φέρει"
+  },
+  "participio": {
+   "es": "traído",
+   "gr": "φερμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "transferir",
+   "gr": "μεταφέρω • μεταβιβάζω"
+  },
+  "presente": {
+   "es": "yo transfiero · él transfiere",
+   "gr": "εγώ μεταφέρω · αυτός μεταφέρει"
+  },
+  "indefinido": {
+   "es": "él transfirió",
+   "gr": "αυτός μετέφερε"
+  },
+  "imperfecto": {
+   "es": "él transfería",
+   "gr": "αυτός μετέφερε"
+  },
+  "futuro": {
+   "es": "él transferirá",
+   "gr": "αυτός θα μεταφέρει"
+  },
+  "subjuntivo": {
+   "es": "que él transfiera",
+   "gr": "να μεταφέρει"
+  },
+  "participio": {
+   "es": "transferido",
+   "gr": "μεταφερμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "venir",
+   "gr": "έρχομαι"
+  },
+  "presente": {
+   "es": "yo vengo · él viene",
+   "gr": "εγώ έρχομαι · αυτός έρχεται"
+  },
+  "indefinido": {
+   "es": "él vino",
+   "gr": "αυτός ήρθε"
+  },
+  "imperfecto": {
+   "es": "él venía",
+   "gr": "αυτός ερχόταν"
+  },
+  "futuro": {
+   "es": "él vendrá",
+   "gr": "αυτός θα έρθει"
+  },
+  "subjuntivo": {
+   "es": "que él venga",
+   "gr": "να έρθει"
+  },
+  "participio": {
+   "es": "venido",
+   "gr": "έχει έρθει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ver",
+   "gr": "βλέπω"
+  },
+  "presente": {
+   "es": "yo veo · él ve",
+   "gr": "εγώ βλέπω · αυτός βλέπει"
+  },
+  "indefinido": {
+   "es": "él vio",
+   "gr": "αυτός είδε"
+  },
+  "imperfecto": {
+   "es": "él veía",
+   "gr": "αυτός έβλεπε"
+  },
+  "futuro": {
+   "es": "él verá",
+   "gr": "αυτός θα δει"
+  },
+  "subjuntivo": {
+   "es": "que él vea",
+   "gr": "να δει"
+  },
+  "participio": {
+   "es": "visto",
+   "gr": "έχει δει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vivir",
+   "gr": "ζω • μένω"
+  },
+  "presente": {
+   "es": "yo vivo · él vive",
+   "gr": "εγώ ζω · αυτός ζει"
+  },
+  "indefinido": {
+   "es": "él vivió",
+   "gr": "αυτός έζησε"
+  },
+  "imperfecto": {
+   "es": "él vivía",
+   "gr": "αυτός ζούσε"
+  },
+  "futuro": {
+   "es": "él vivirá",
+   "gr": "αυτός θα ζήσει"
+  },
+  "subjuntivo": {
+   "es": "que él viva",
+   "gr": "να ζήσει"
+  },
+  "participio": {
+   "es": "vivido",
+   "gr": "έχει ζήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volar",
+   "gr": "πετώ"
+  },
+  "presente": {
+   "es": "yo vuelo · él vuela",
+   "gr": "εγώ πετώ · αυτός πετά"
+  },
+  "indefinido": {
+   "es": "él voló",
+   "gr": "αυτός πέταξε"
+  },
+  "imperfecto": {
+   "es": "él volaba",
+   "gr": "αυτός πετούσε"
+  },
+  "futuro": {
+   "es": "él volará",
+   "gr": "αυτός θα πετάξει"
+  },
+  "subjuntivo": {
+   "es": "que él vuele",
+   "gr": "να πετάξει"
+  },
+  "participio": {
+   "es": "volado",
+   "gr": "έχει πετάξει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "advertir",
+   "gr": "προειδοποιώ • παρατηρώ"
+  },
+  "presente": {
+   "es": "yo advierto · él advierte",
+   "gr": "εγώ προειδοποιώ · αυτός προειδοποιεί"
+  },
+  "indefinido": {
+   "es": "él advirtió",
+   "gr": "αυτός προειδοποίησε"
+  },
+  "imperfecto": {
+   "es": "él advertía",
+   "gr": "αυτός προειδοποιούσε"
+  },
+  "futuro": {
+   "es": "él advertirá",
+   "gr": "αυτός θα προειδοποιήσει"
+  },
+  "subjuntivo": {
+   "es": "que él advierta",
+   "gr": "να προειδοποιήσει"
+  },
+  "participio": {
+   "es": "advertido",
+   "gr": "προειδοποιημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aparecer",
+   "gr": "εμφανίζομαι"
+  },
+  "presente": {
+   "es": "yo aparezco · él aparece",
+   "gr": "εγώ εμφανίζομαι · αυτός εμφανίζεται"
+  },
+  "indefinido": {
+   "es": "él apareció",
+   "gr": "αυτός εμφανίστηκε"
+  },
+  "imperfecto": {
+   "es": "él aparecía",
+   "gr": "αυτός εμφανιζόταν"
+  },
+  "futuro": {
+   "es": "él aparecerá",
+   "gr": "αυτός θα εμφανιστεί"
+  },
+  "subjuntivo": {
+   "es": "que él aparezca",
+   "gr": "να εμφανιστεί"
+  },
+  "participio": {
+   "es": "aparecido",
+   "gr": "έχει εμφανιστεί"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atender",
+   "gr": "εξυπηρετώ • προσέχω"
+  },
+  "presente": {
+   "es": "yo atiendo · él atiende",
+   "gr": "εγώ εξυπηρετώ · αυτός εξυπηρετεί"
+  },
+  "indefinido": {
+   "es": "él atendió",
+   "gr": "αυτός εξυπηρέτησε"
+  },
+  "imperfecto": {
+   "es": "él atendía",
+   "gr": "αυτός εξυπηρετούσε"
+  },
+  "futuro": {
+   "es": "él atenderá",
+   "gr": "αυτός θα εξυπηρετήσει"
+  },
+  "subjuntivo": {
+   "es": "que él atienda",
+   "gr": "να εξυπηρετήσει"
+  },
+  "participio": {
+   "es": "atendido",
+   "gr": "εξυπηρετημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "avergonzarse",
+   "gr": "ντρέπομαι"
+  },
+  "presente": {
+   "es": "yo me avergüenzo · él se avergüenza",
+   "gr": "εγώ ντρέπομαι · αυτός ντρέπεται"
+  },
+  "indefinido": {
+   "es": "él se avergonzó",
+   "gr": "αυτός ντράπηκε"
+  },
+  "imperfecto": {
+   "es": "él se avergonzaba",
+   "gr": "αυτός ντρεπόταν"
+  },
+  "futuro": {
+   "es": "él se avergonzará",
+   "gr": "αυτός θα ντραπεί"
+  },
+  "subjuntivo": {
+   "es": "que él se avergüence",
+   "gr": "να ντραπεί"
+  },
+  "participio": {
+   "es": "avergonzado",
+   "gr": "ντροπιασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "caer",
+   "gr": "πέφτω"
+  },
+  "presente": {
+   "es": "yo caigo · él cae",
+   "gr": "εγώ πέφτω · αυτός πέφτει"
+  },
+  "indefinido": {
+   "es": "él cayó",
+   "gr": "αυτός έπεσε"
+  },
+  "imperfecto": {
+   "es": "él caía",
+   "gr": "αυτός έπεφτε"
+  },
+  "futuro": {
+   "es": "él caerá",
+   "gr": "αυτός θα πέσει"
+  },
+  "subjuntivo": {
+   "es": "que él caiga",
+   "gr": "να πέσει"
+  },
+  "participio": {
+   "es": "caído",
+   "gr": "πεσμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "calentar",
+   "gr": "ζεσταίνω"
+  },
+  "presente": {
+   "es": "yo caliento · él calienta",
+   "gr": "εγώ ζεσταίνω · αυτός ζεσταίνει"
+  },
+  "indefinido": {
+   "es": "él calentó",
+   "gr": "αυτός ζέστανε"
+  },
+  "imperfecto": {
+   "es": "él calentaba",
+   "gr": "αυτός ζέσταινε"
+  },
+  "futuro": {
+   "es": "él calentará",
+   "gr": "αυτός θα ζεστάνει"
+  },
+  "subjuntivo": {
+   "es": "que él caliente",
+   "gr": "να ζεστάνει"
+  },
+  "participio": {
+   "es": "calentado",
+   "gr": "ζεσταμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "colgar",
+   "gr": "κρεμώ • κλείνω (το τηλέφωνο)"
+  },
+  "presente": {
+   "es": "yo cuelgo · él cuelga",
+   "gr": "εγώ κρεμώ · αυτός κρεμά"
+  },
+  "indefinido": {
+   "es": "él colgó",
+   "gr": "αυτός κρέμασε"
+  },
+  "imperfecto": {
+   "es": "él colgaba",
+   "gr": "αυτός κρεμούσε"
+  },
+  "futuro": {
+   "es": "él colgará",
+   "gr": "αυτός θα κρεμάσει"
+  },
+  "subjuntivo": {
+   "es": "que él cuelgue",
+   "gr": "να κρεμάσει"
+  },
+  "participio": {
+   "es": "colgado",
+   "gr": "κρεμασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comprobar",
+   "gr": "ελέγχω"
+  },
+  "presente": {
+   "es": "yo compruebo · él comprueba",
+   "gr": "εγώ ελέγχω · αυτός ελέγχει"
+  },
+  "indefinido": {
+   "es": "él comprobó",
+   "gr": "αυτός έλεγξε"
+  },
+  "imperfecto": {
+   "es": "él comprobaba",
+   "gr": "αυτός έλεγχε"
+  },
+  "futuro": {
+   "es": "él comprobará",
+   "gr": "αυτός θα ελέγξει"
+  },
+  "subjuntivo": {
+   "es": "que él compruebe",
+   "gr": "να ελέγξει"
+  },
+  "participio": {
+   "es": "comprobado",
+   "gr": "ελεγμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concluir",
+   "gr": "ολοκληρώνω • συμπεραίνω"
+  },
+  "presente": {
+   "es": "yo concluyo · él concluye",
+   "gr": "εγώ ολοκληρώνω · αυτός ολοκληρώνει"
+  },
+  "indefinido": {
+   "es": "él concluyó",
+   "gr": "αυτός ολοκλήρωσε"
+  },
+  "imperfecto": {
+   "es": "él concluía",
+   "gr": "αυτός ολοκλήρωνε"
+  },
+  "futuro": {
+   "es": "él concluirá",
+   "gr": "αυτός θα ολοκληρώσει"
+  },
+  "subjuntivo": {
+   "es": "que él concluya",
+   "gr": "να ολοκληρώσει"
+  },
+  "participio": {
+   "es": "concluido",
+   "gr": "ολοκληρωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conducir",
+   "gr": "οδηγώ"
+  },
+  "presente": {
+   "es": "yo conduzco · él conduce",
+   "gr": "εγώ οδηγώ · αυτός οδηγεί"
+  },
+  "indefinido": {
+   "es": "él condujo",
+   "gr": "αυτός οδήγησε"
+  },
+  "imperfecto": {
+   "es": "él conducía",
+   "gr": "αυτός οδηγούσε"
+  },
+  "futuro": {
+   "es": "él conducirá",
+   "gr": "αυτός θα οδηγήσει"
+  },
+  "subjuntivo": {
+   "es": "que él conduzca",
+   "gr": "να οδηγήσει"
+  },
+  "participio": {
+   "es": "conducido",
+   "gr": "έχει οδηγήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "construir",
+   "gr": "χτίζω • κατασκευάζω"
+  },
+  "presente": {
+   "es": "yo construyo · él construye",
+   "gr": "εγώ χτίζω · αυτός χτίζει"
+  },
+  "indefinido": {
+   "es": "él construyó",
+   "gr": "αυτός έχτισε"
+  },
+  "imperfecto": {
+   "es": "él construía",
+   "gr": "αυτός έχτιζε"
+  },
+  "futuro": {
+   "es": "él construirá",
+   "gr": "αυτός θα χτίσει"
+  },
+  "subjuntivo": {
+   "es": "que él construya",
+   "gr": "να χτίσει"
+  },
+  "participio": {
+   "es": "construido",
+   "gr": "χτισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contar",
+   "gr": "διηγούμαι • μετρώ"
+  },
+  "presente": {
+   "es": "yo cuento · él cuenta",
+   "gr": "εγώ διηγούμαι · αυτός διηγείται"
+  },
+  "indefinido": {
+   "es": "él contó",
+   "gr": "αυτός διηγήθηκε"
+  },
+  "imperfecto": {
+   "es": "él contaba",
+   "gr": "αυτός διηγούνταν"
+  },
+  "futuro": {
+   "es": "él contará",
+   "gr": "αυτός θα διηγηθεί"
+  },
+  "subjuntivo": {
+   "es": "que él cuente",
+   "gr": "να διηγηθεί"
+  },
+  "participio": {
+   "es": "contado",
+   "gr": "έχει διηγηθεί"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "crecer",
+   "gr": "μεγαλώνω • αυξάνομαι"
+  },
+  "presente": {
+   "es": "yo crezco · él crece",
+   "gr": "εγώ μεγαλώνω · αυτός μεγαλώνει"
+  },
+  "indefinido": {
+   "es": "él creció",
+   "gr": "αυτός μεγάλωσε"
+  },
+  "imperfecto": {
+   "es": "él crecía",
+   "gr": "αυτός μεγάλωνε"
+  },
+  "futuro": {
+   "es": "él crecerá",
+   "gr": "αυτός θα μεγαλώσει"
+  },
+  "subjuntivo": {
+   "es": "que él crezca",
+   "gr": "να μεγαλώσει"
+  },
+  "participio": {
+   "es": "crecido",
+   "gr": "έχει μεγαλώσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desaparecer",
+   "gr": "εξαφανίζομαι"
+  },
+  "presente": {
+   "es": "yo desaparezco · él desaparece",
+   "gr": "εγώ εξαφανίζομαι · αυτός εξαφανίζεται"
+  },
+  "indefinido": {
+   "es": "él desapareció",
+   "gr": "αυτός εξαφανίστηκε"
+  },
+  "imperfecto": {
+   "es": "él desaparecía",
+   "gr": "αυτός εξαφανιζόταν"
+  },
+  "futuro": {
+   "es": "él desaparecerá",
+   "gr": "αυτός θα εξαφανιστεί"
+  },
+  "subjuntivo": {
+   "es": "que él desaparezca",
+   "gr": "να εξαφανιστεί"
+  },
+  "participio": {
+   "es": "desaparecido",
+   "gr": "εξαφανισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "describir",
+   "gr": "περιγράφω"
+  },
+  "presente": {
+   "es": "yo describo · él describe",
+   "gr": "εγώ περιγράφω · αυτός περιγράφει"
+  },
+  "indefinido": {
+   "es": "él describió",
+   "gr": "αυτός περιέγραψε"
+  },
+  "imperfecto": {
+   "es": "él describía",
+   "gr": "αυτός περιέγραφε"
+  },
+  "futuro": {
+   "es": "él describirá",
+   "gr": "αυτός θα περιγράψει"
+  },
+  "subjuntivo": {
+   "es": "que él describa",
+   "gr": "να περιγράψει"
+  },
+  "participio": {
+   "es": "descrito",
+   "gr": "περιγραμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descubrir",
+   "gr": "ανακαλύπτω"
+  },
+  "presente": {
+   "es": "yo descubro · él descubre",
+   "gr": "εγώ ανακαλύπτω · αυτός ανακαλύπτει"
+  },
+  "indefinido": {
+   "es": "él descubrió",
+   "gr": "αυτός ανακάλυψε"
+  },
+  "imperfecto": {
+   "es": "él descubría",
+   "gr": "αυτός ανακάλυπτε"
+  },
+  "futuro": {
+   "es": "él descubrirá",
+   "gr": "αυτός θα ανακαλύψει"
+  },
+  "subjuntivo": {
+   "es": "que él descubra",
+   "gr": "να ανακαλύψει"
+  },
+  "participio": {
+   "es": "descubierto",
+   "gr": "ανακαλυμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenterrar",
+   "gr": "ξεθάβω"
+  },
+  "presente": {
+   "es": "yo desentierro · él desentierra",
+   "gr": "εγώ ξεθάβω · αυτός ξεθάβει"
+  },
+  "indefinido": {
+   "es": "él desenterró",
+   "gr": "αυτός ξέθαψε"
+  },
+  "imperfecto": {
+   "es": "él desenterraba",
+   "gr": "αυτός ξέθαβε"
+  },
+  "futuro": {
+   "es": "él desenterrará",
+   "gr": "αυτός θα ξεθάψει"
+  },
+  "subjuntivo": {
+   "es": "que él desentierre",
+   "gr": "να ξεθάψει"
+  },
+  "participio": {
+   "es": "desenterrado",
+   "gr": "ξεθαμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despedirse",
+   "gr": "αποχαιρετώ"
+  },
+  "presente": {
+   "es": "yo me despido · él se despide",
+   "gr": "εγώ αποχαιρετώ · αυτός αποχαιρετά"
+  },
+  "indefinido": {
+   "es": "él se despidió",
+   "gr": "αυτός αποχαιρέτησε"
+  },
+  "imperfecto": {
+   "es": "él se despedía",
+   "gr": "αυτός αποχαιρετούσε"
+  },
+  "futuro": {
+   "es": "él se despedirá",
+   "gr": "αυτός θα αποχαιρετήσει"
+  },
+  "subjuntivo": {
+   "es": "que él se despida",
+   "gr": "να αποχαιρετήσει"
+  },
+  "participio": {
+   "es": "despedido",
+   "gr": "έχει αποχαιρετήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despertar",
+   "gr": "ξυπνώ (κάποιον)"
+  },
+  "presente": {
+   "es": "yo despierto · él despierta",
+   "gr": "εγώ ξυπνώ · αυτός ξυπνά"
+  },
+  "indefinido": {
+   "es": "él despertó",
+   "gr": "αυτός ξύπνησε"
+  },
+  "imperfecto": {
+   "es": "él despertaba",
+   "gr": "αυτός ξυπνούσε"
+  },
+  "futuro": {
+   "es": "él despertará",
+   "gr": "αυτός θα ξυπνήσει"
+  },
+  "subjuntivo": {
+   "es": "que él despierte",
+   "gr": "να ξυπνήσει"
+  },
+  "participio": {
+   "es": "despertado",
+   "gr": "ξυπνημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desvestirse",
+   "gr": "γδύνομαι"
+  },
+  "presente": {
+   "es": "yo me desvisto · él se desviste",
+   "gr": "εγώ γδύνομαι · αυτός γδύνεται"
+  },
+  "indefinido": {
+   "es": "él se desvistió",
+   "gr": "αυτός γδύθηκε"
+  },
+  "imperfecto": {
+   "es": "él se desvestía",
+   "gr": "αυτός γδυνόταν"
+  },
+  "futuro": {
+   "es": "él se desvestirá",
+   "gr": "αυτός θα γδυθεί"
+  },
+  "subjuntivo": {
+   "es": "que él se desvista",
+   "gr": "να γδυθεί"
+  },
+  "participio": {
+   "es": "desvestido",
+   "gr": "γδυμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "detener",
+   "gr": "σταματώ • συλλαμβάνω"
+  },
+  "presente": {
+   "es": "yo detengo · él detiene",
+   "gr": "εγώ σταματώ · αυτός σταματά"
+  },
+  "indefinido": {
+   "es": "él detuvo",
+   "gr": "αυτός σταμάτησε"
+  },
+  "imperfecto": {
+   "es": "él detenía",
+   "gr": "αυτός σταματούσε"
+  },
+  "futuro": {
+   "es": "él detendrá",
+   "gr": "αυτός θα σταματήσει"
+  },
+  "subjuntivo": {
+   "es": "que él detenga",
+   "gr": "να σταματήσει"
+  },
+  "participio": {
+   "es": "detenido",
+   "gr": "σταματημένος • συλληφθείς"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "devolver",
+   "gr": "επιστρέφω • δίνω πίσω"
+  },
+  "presente": {
+   "es": "yo devuelvo · él devuelve",
+   "gr": "εγώ επιστρέφω · αυτός επιστρέφει"
+  },
+  "indefinido": {
+   "es": "él devolvió",
+   "gr": "αυτός επέστρεψε"
+  },
+  "imperfecto": {
+   "es": "él devolvía",
+   "gr": "αυτός επέστρεφε"
+  },
+  "futuro": {
+   "es": "él devolverá",
+   "gr": "αυτός θα επιστρέψει"
+  },
+  "subjuntivo": {
+   "es": "que él devuelva",
+   "gr": "να επιστρέψει"
+  },
+  "participio": {
+   "es": "devuelto",
+   "gr": "επιστραμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "disolver",
+   "gr": "διαλύω"
+  },
+  "presente": {
+   "es": "yo disuelvo · él disuelve",
+   "gr": "εγώ διαλύω · αυτός διαλύει"
+  },
+  "indefinido": {
+   "es": "él disolvió",
+   "gr": "αυτός διέλυσε"
+  },
+  "imperfecto": {
+   "es": "él disolvía",
+   "gr": "αυτός διέλυε"
+  },
+  "futuro": {
+   "es": "él disolverá",
+   "gr": "αυτός θα διαλύσει"
+  },
+  "subjuntivo": {
+   "es": "que él disuelva",
+   "gr": "να διαλύσει"
+  },
+  "participio": {
+   "es": "disuelto",
+   "gr": "διαλυμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "doler",
+   "gr": "πονώ"
+  },
+  "presente": {
+   "es": "le duele",
+   "gr": "τον πονάει"
+  },
+  "indefinido": {
+   "es": "le dolió",
+   "gr": "τον πόνεσε"
+  },
+  "imperfecto": {
+   "es": "le dolía",
+   "gr": "τον πονούσε"
+  },
+  "futuro": {
+   "es": "le dolerá",
+   "gr": "θα τον πονέσει"
+  },
+  "subjuntivo": {
+   "es": "que le duela",
+   "gr": "να τον πονέσει"
+  },
+  "participio": {
+   "es": "dolido",
+   "gr": "πληγωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "elegir",
+   "gr": "επιλέγω • εκλέγω"
+  },
+  "presente": {
+   "es": "yo elijo · él elige",
+   "gr": "εγώ επιλέγω · αυτός επιλέγει"
+  },
+  "indefinido": {
+   "es": "él eligió",
+   "gr": "αυτός επέλεξε"
+  },
+  "imperfecto": {
+   "es": "él elegía",
+   "gr": "αυτός επέλεγε"
+  },
+  "futuro": {
+   "es": "él elegirá",
+   "gr": "αυτός θα επιλέξει"
+  },
+  "subjuntivo": {
+   "es": "que él elija",
+   "gr": "να επιλέξει"
+  },
+  "participio": {
+   "es": "elegido",
+   "gr": "εκλεγμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encender",
+   "gr": "ανάβω • ανοίγω (συσκευή)"
+  },
+  "presente": {
+   "es": "yo enciendo · él enciende",
+   "gr": "εγώ ανάβω · αυτός ανάβει"
+  },
+  "indefinido": {
+   "es": "él encendió",
+   "gr": "αυτός άναψε"
+  },
+  "imperfecto": {
+   "es": "él encendía",
+   "gr": "αυτός άναβε"
+  },
+  "futuro": {
+   "es": "él encenderá",
+   "gr": "αυτός θα ανάψει"
+  },
+  "subjuntivo": {
+   "es": "que él encienda",
+   "gr": "να ανάψει"
+  },
+  "participio": {
+   "es": "encendido",
+   "gr": "αναμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entumecerse",
+   "gr": "μουδιάζω"
+  },
+  "presente": {
+   "es": "yo me entumezco · él se entumece",
+   "gr": "εγώ μουδιάζω · αυτός μουδιάζει"
+  },
+  "indefinido": {
+   "es": "él se entumeció",
+   "gr": "αυτός μούδιασε"
+  },
+  "imperfecto": {
+   "es": "él se entumecía",
+   "gr": "αυτός μούδιαζε"
+  },
+  "futuro": {
+   "es": "él se entumecerá",
+   "gr": "αυτός θα μουδιάσει"
+  },
+  "subjuntivo": {
+   "es": "que él se entumezca",
+   "gr": "να μουδιάσει"
+  },
+  "participio": {
+   "es": "entumecido",
+   "gr": "μουδιασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esclarecer",
+   "gr": "διευκρινίζω • διαλευκαίνω"
+  },
+  "presente": {
+   "es": "yo esclarezco · él esclarece",
+   "gr": "εγώ διευκρινίζω · αυτός διευκρινίζει"
+  },
+  "indefinido": {
+   "es": "él esclareció",
+   "gr": "αυτός διευκρίνισε"
+  },
+  "imperfecto": {
+   "es": "él esclarecía",
+   "gr": "αυτός διευκρίνιζε"
+  },
+  "futuro": {
+   "es": "él esclarecerá",
+   "gr": "αυτός θα διευκρινίσει"
+  },
+  "subjuntivo": {
+   "es": "que él esclarezca",
+   "gr": "να διευκρινίσει"
+  },
+  "participio": {
+   "es": "esclarecido",
+   "gr": "διευκρινισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "florecer",
+   "gr": "ανθίζω"
+  },
+  "presente": {
+   "es": "yo florezco · él florece",
+   "gr": "εγώ ανθίζω · αυτό ανθίζει"
+  },
+  "indefinido": {
+   "es": "él floreció",
+   "gr": "αυτό άνθισε"
+  },
+  "imperfecto": {
+   "es": "él florecía",
+   "gr": "αυτό άνθιζε"
+  },
+  "futuro": {
+   "es": "él florecerá",
+   "gr": "αυτό θα ανθίσει"
+  },
+  "subjuntivo": {
+   "es": "que él florezca",
+   "gr": "να ανθίσει"
+  },
+  "participio": {
+   "es": "florecido",
+   "gr": "ανθισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "forzar",
+   "gr": "αναγκάζω • παραβιάζω"
+  },
+  "presente": {
+   "es": "yo fuerzo · él fuerza",
+   "gr": "εγώ αναγκάζω · αυτός αναγκάζει"
+  },
+  "indefinido": {
+   "es": "él forzó",
+   "gr": "αυτός ανάγκασε"
+  },
+  "imperfecto": {
+   "es": "él forzaba",
+   "gr": "αυτός ανάγκαζε"
+  },
+  "futuro": {
+   "es": "él forzará",
+   "gr": "αυτός θα αναγκάσει"
+  },
+  "subjuntivo": {
+   "es": "que él fuerce",
+   "gr": "να αναγκάσει"
+  },
+  "participio": {
+   "es": "forzado",
+   "gr": "αναγκασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imponer",
+   "gr": "επιβάλλω"
+  },
+  "presente": {
+   "es": "yo impongo · él impone",
+   "gr": "εγώ επιβάλλω · αυτός επιβάλλει"
+  },
+  "indefinido": {
+   "es": "él impuso",
+   "gr": "αυτός επέβαλε"
+  },
+  "imperfecto": {
+   "es": "él imponía",
+   "gr": "αυτός επέβαλλε"
+  },
+  "futuro": {
+   "es": "él impondrá",
+   "gr": "αυτός θα επιβάλει"
+  },
+  "subjuntivo": {
+   "es": "que él imponga",
+   "gr": "να επιβάλει"
+  },
+  "participio": {
+   "es": "impuesto",
+   "gr": "επιβεβλημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "inscribir",
+   "gr": "εγγράφω • καταχωρίζω"
+  },
+  "presente": {
+   "es": "yo inscribo · él inscribe",
+   "gr": "εγώ εγγράφω · αυτός εγγράφει"
+  },
+  "indefinido": {
+   "es": "él inscribió",
+   "gr": "αυτός ενέγραψε"
+  },
+  "imperfecto": {
+   "es": "él inscribía",
+   "gr": "αυτός ενέγραφε"
+  },
+  "futuro": {
+   "es": "él inscribirá",
+   "gr": "αυτός θα εγγράψει"
+  },
+  "subjuntivo": {
+   "es": "que él inscriba",
+   "gr": "να εγγράψει"
+  },
+  "participio": {
+   "es": "inscrito",
+   "gr": "εγγεγραμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "lucir",
+   "gr": "λάμπω • επιδεικνύω"
+  },
+  "presente": {
+   "es": "yo luzco · él luce",
+   "gr": "εγώ λάμπω · αυτός λάμπει"
+  },
+  "indefinido": {
+   "es": "él lució",
+   "gr": "αυτός έλαμψε"
+  },
+  "imperfecto": {
+   "es": "él lucía",
+   "gr": "αυτός έλαμπε"
+  },
+  "futuro": {
+   "es": "él lucirá",
+   "gr": "αυτός θα λάμψει"
+  },
+  "subjuntivo": {
+   "es": "que él luzca",
+   "gr": "να λάμψει"
+  },
+  "participio": {
+   "es": "lucido",
+   "gr": "έχει λάμψει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "medir",
+   "gr": "μετρώ"
+  },
+  "presente": {
+   "es": "yo mido · él mide",
+   "gr": "εγώ μετρώ · αυτός μετρά"
+  },
+  "indefinido": {
+   "es": "él midió",
+   "gr": "αυτός μέτρησε"
+  },
+  "imperfecto": {
+   "es": "él medía",
+   "gr": "αυτός μετρούσε"
+  },
+  "futuro": {
+   "es": "él medirá",
+   "gr": "αυτός θα μετρήσει"
+  },
+  "subjuntivo": {
+   "es": "que él mida",
+   "gr": "να μετρήσει"
+  },
+  "participio": {
+   "es": "medido",
+   "gr": "μετρημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mentir",
+   "gr": "λέω ψέματα"
+  },
+  "presente": {
+   "es": "yo miento · él miente",
+   "gr": "εγώ λέω ψέματα · αυτός λέει ψέματα"
+  },
+  "indefinido": {
+   "es": "él mintió",
+   "gr": "αυτός είπε ψέματα"
+  },
+  "imperfecto": {
+   "es": "él mentía",
+   "gr": "αυτός έλεγε ψέματα"
+  },
+  "futuro": {
+   "es": "él mentirá",
+   "gr": "αυτός θα πει ψέματα"
+  },
+  "subjuntivo": {
+   "es": "que él mienta",
+   "gr": "να πει ψέματα"
+  },
+  "participio": {
+   "es": "mentido",
+   "gr": "έχει πει ψέματα"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morder",
+   "gr": "δαγκώνω"
+  },
+  "presente": {
+   "es": "yo muerdo · él muerde",
+   "gr": "εγώ δαγκώνω · αυτός δαγκώνει"
+  },
+  "indefinido": {
+   "es": "él mordió",
+   "gr": "αυτός δάγκωσε"
+  },
+  "imperfecto": {
+   "es": "él mordía",
+   "gr": "αυτός δάγκωνε"
+  },
+  "futuro": {
+   "es": "él morderá",
+   "gr": "αυτός θα δαγκώσει"
+  },
+  "subjuntivo": {
+   "es": "que él muerda",
+   "gr": "να δαγκώσει"
+  },
+  "participio": {
+   "es": "mordido",
+   "gr": "δαγκωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morir",
+   "gr": "πεθαίνω"
+  },
+  "presente": {
+   "es": "yo muero · él muere",
+   "gr": "εγώ πεθαίνω · αυτός πεθαίνει"
+  },
+  "indefinido": {
+   "es": "él murió",
+   "gr": "αυτός πέθανε"
+  },
+  "imperfecto": {
+   "es": "él moría",
+   "gr": "αυτός πέθαινε"
+  },
+  "futuro": {
+   "es": "él morirá",
+   "gr": "αυτός θα πεθάνει"
+  },
+  "subjuntivo": {
+   "es": "que él muera",
+   "gr": "να πεθάνει"
+  },
+  "participio": {
+   "es": "muerto",
+   "gr": "πεθαμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mostrar",
+   "gr": "δείχνω"
+  },
+  "presente": {
+   "es": "yo muestro · él muestra",
+   "gr": "εγώ δείχνω · αυτός δείχνει"
+  },
+  "indefinido": {
+   "es": "él mostró",
+   "gr": "αυτός έδειξε"
+  },
+  "imperfecto": {
+   "es": "él mostraba",
+   "gr": "αυτός έδειχνε"
+  },
+  "futuro": {
+   "es": "él mostrará",
+   "gr": "αυτός θα δείξει"
+  },
+  "subjuntivo": {
+   "es": "que él muestre",
+   "gr": "να δείξει"
+  },
+  "participio": {
+   "es": "mostrado",
+   "gr": "έχει δείξει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oler",
+   "gr": "μυρίζω"
+  },
+  "presente": {
+   "es": "yo huelo · él huele",
+   "gr": "εγώ μυρίζω · αυτός μυρίζει"
+  },
+  "indefinido": {
+   "es": "él olió",
+   "gr": "αυτός μύρισε"
+  },
+  "imperfecto": {
+   "es": "él olía",
+   "gr": "αυτός μύριζε"
+  },
+  "futuro": {
+   "es": "él olerá",
+   "gr": "αυτός θα μυρίσει"
+  },
+  "subjuntivo": {
+   "es": "que él huela",
+   "gr": "να μυρίσει"
+  },
+  "participio": {
+   "es": "olido",
+   "gr": "έχει μυρίσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "parecer",
+   "gr": "φαίνομαι"
+  },
+  "presente": {
+   "es": "yo parezco · él parece",
+   "gr": "εγώ φαίνομαι · αυτός φαίνεται"
+  },
+  "indefinido": {
+   "es": "él pareció",
+   "gr": "αυτός φάνηκε"
+  },
+  "imperfecto": {
+   "es": "él parecía",
+   "gr": "αυτός φαινόταν"
+  },
+  "futuro": {
+   "es": "él parecerá",
+   "gr": "αυτός θα φανεί"
+  },
+  "subjuntivo": {
+   "es": "que él parezca",
+   "gr": "να φανεί"
+  },
+  "participio": {
+   "es": "parecido",
+   "gr": "έχει φανεί"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pertenecer",
+   "gr": "ανήκω"
+  },
+  "presente": {
+   "es": "yo pertenezco · él pertenece",
+   "gr": "εγώ ανήκω · αυτό ανήκει"
+  },
+  "indefinido": {
+   "es": "él perteneció",
+   "gr": "αυτό ανήκε"
+  },
+  "imperfecto": {
+   "es": "él pertenecía",
+   "gr": "αυτό ανήκε"
+  },
+  "futuro": {
+   "es": "él pertenecerá",
+   "gr": "αυτό θα ανήκει"
+  },
+  "subjuntivo": {
+   "es": "que él pertenezca",
+   "gr": "να ανήκει"
+  },
+  "participio": {
+   "es": "pertenecido",
+   "gr": "ανήκοντας"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "plegar",
+   "gr": "διπλώνω"
+  },
+  "presente": {
+   "es": "yo pliego · él pliega",
+   "gr": "εγώ διπλώνω · αυτός διπλώνει"
+  },
+  "indefinido": {
+   "es": "él plegó",
+   "gr": "αυτός δίπλωσε"
+  },
+  "imperfecto": {
+   "es": "él plegaba",
+   "gr": "αυτός δίπλωνε"
+  },
+  "futuro": {
+   "es": "él plegará",
+   "gr": "αυτός θα διπλώσει"
+  },
+  "subjuntivo": {
+   "es": "que él pliegue",
+   "gr": "να διπλώσει"
+  },
+  "participio": {
+   "es": "plegado",
+   "gr": "διπλωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poseer",
+   "gr": "κατέχω • έχω"
+  },
+  "presente": {
+   "es": "yo poseo · él posee",
+   "gr": "εγώ κατέχω · αυτός κατέχει"
+  },
+  "indefinido": {
+   "es": "él poseyó",
+   "gr": "αυτός κατείχε"
+  },
+  "imperfecto": {
+   "es": "él poseía",
+   "gr": "αυτός κατείχε"
+  },
+  "futuro": {
+   "es": "él poseerá",
+   "gr": "αυτός θα κατέχει"
+  },
+  "subjuntivo": {
+   "es": "que él posea",
+   "gr": "να κατέχει"
+  },
+  "participio": {
+   "es": "poseído",
+   "gr": "κατεχόμενος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "posponer",
+   "gr": "αναβάλλω"
+  },
+  "presente": {
+   "es": "yo pospongo · él pospone",
+   "gr": "εγώ αναβάλλω · αυτός αναβάλλει"
+  },
+  "indefinido": {
+   "es": "él pospuso",
+   "gr": "αυτός ανέβαλε"
+  },
+  "imperfecto": {
+   "es": "él posponía",
+   "gr": "αυτός ανέβαλλε"
+  },
+  "futuro": {
+   "es": "él pospondrá",
+   "gr": "αυτός θα αναβάλει"
+  },
+  "subjuntivo": {
+   "es": "que él posponga",
+   "gr": "να αναβάλει"
+  },
+  "participio": {
+   "es": "pospuesto",
+   "gr": "έχει αναβάλει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prohibir",
+   "gr": "απαγορεύω"
+  },
+  "presente": {
+   "es": "yo prohíbo · él prohíbe",
+   "gr": "εγώ απαγορεύω · αυτός απαγορεύει"
+  },
+  "indefinido": {
+   "es": "él prohibió",
+   "gr": "αυτός απαγόρευσε"
+  },
+  "imperfecto": {
+   "es": "él prohibía",
+   "gr": "αυτός απαγόρευε"
+  },
+  "futuro": {
+   "es": "él prohibirá",
+   "gr": "αυτός θα απαγορεύσει"
+  },
+  "subjuntivo": {
+   "es": "que él prohíba",
+   "gr": "να απαγορεύσει"
+  },
+  "participio": {
+   "es": "prohibido",
+   "gr": "απαγορευμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recalentar",
+   "gr": "ξαναζεσταίνω"
+  },
+  "presente": {
+   "es": "yo recaliento · él recalienta",
+   "gr": "εγώ ξαναζεσταίνω · αυτός ξαναζεσταίνει"
+  },
+  "indefinido": {
+   "es": "él recalentó",
+   "gr": "αυτός ξαναζέστανε"
+  },
+  "imperfecto": {
+   "es": "él recalentaba",
+   "gr": "αυτός ξαναζέσταινε"
+  },
+  "futuro": {
+   "es": "él recalentará",
+   "gr": "αυτός θα ξαναζεστάνει"
+  },
+  "subjuntivo": {
+   "es": "que él recaliente",
+   "gr": "να ξαναζεστάνει"
+  },
+  "participio": {
+   "es": "recalentado",
+   "gr": "ξαναζεσταμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recomendar",
+   "gr": "συνιστώ • προτείνω"
+  },
+  "presente": {
+   "es": "yo recomiendo · él recomienda",
+   "gr": "εγώ συνιστώ · αυτός συνιστά"
+  },
+  "indefinido": {
+   "es": "él recomendó",
+   "gr": "αυτός σύστησε"
+  },
+  "imperfecto": {
+   "es": "él recomendaba",
+   "gr": "αυτός συνιστούσε"
+  },
+  "futuro": {
+   "es": "él recomendará",
+   "gr": "αυτός θα συστήσει"
+  },
+  "subjuntivo": {
+   "es": "que él recomiende",
+   "gr": "να συστήσει"
+  },
+  "participio": {
+   "es": "recomendado",
+   "gr": "συστημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reconocer",
+   "gr": "αναγνωρίζω • παραδέχομαι"
+  },
+  "presente": {
+   "es": "yo reconozco · él reconoce",
+   "gr": "εγώ αναγνωρίζω · αυτός αναγνωρίζει"
+  },
+  "indefinido": {
+   "es": "él reconoció",
+   "gr": "αυτός αναγνώρισε"
+  },
+  "imperfecto": {
+   "es": "él reconocía",
+   "gr": "αυτός αναγνώριζε"
+  },
+  "futuro": {
+   "es": "él reconocerá",
+   "gr": "αυτός θα αναγνωρίσει"
+  },
+  "subjuntivo": {
+   "es": "que él reconozca",
+   "gr": "να αναγνωρίσει"
+  },
+  "participio": {
+   "es": "reconocido",
+   "gr": "αναγνωρισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recordar",
+   "gr": "θυμάμαι • θυμίζω"
+  },
+  "presente": {
+   "es": "yo recuerdo · él recuerda",
+   "gr": "εγώ θυμάμαι · αυτός θυμάται"
+  },
+  "indefinido": {
+   "es": "él recordó",
+   "gr": "αυτός θυμήθηκε"
+  },
+  "imperfecto": {
+   "es": "él recordaba",
+   "gr": "αυτός θυμόταν"
+  },
+  "futuro": {
+   "es": "él recordará",
+   "gr": "αυτός θα θυμηθεί"
+  },
+  "subjuntivo": {
+   "es": "que él recuerde",
+   "gr": "να θυμηθεί"
+  },
+  "participio": {
+   "es": "recordado",
+   "gr": "έχει θυμηθεί"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "regar",
+   "gr": "ποτίζω"
+  },
+  "presente": {
+   "es": "yo riego · él riega",
+   "gr": "εγώ ποτίζω · αυτός ποτίζει"
+  },
+  "indefinido": {
+   "es": "él regó",
+   "gr": "αυτός πότισε"
+  },
+  "imperfecto": {
+   "es": "él regaba",
+   "gr": "αυτός πότιζε"
+  },
+  "futuro": {
+   "es": "él regará",
+   "gr": "αυτός θα ποτίσει"
+  },
+  "subjuntivo": {
+   "es": "que él riegue",
+   "gr": "να ποτίσει"
+  },
+  "participio": {
+   "es": "regado",
+   "gr": "ποτισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remover",
+   "gr": "ανακατεύω • μετακινώ"
+  },
+  "presente": {
+   "es": "yo remuevo · él remueve",
+   "gr": "εγώ ανακατεύω · αυτός ανακατεύει"
+  },
+  "indefinido": {
+   "es": "él removió",
+   "gr": "αυτός ανακάτεψε"
+  },
+  "imperfecto": {
+   "es": "él removía",
+   "gr": "αυτός ανακάτευε"
+  },
+  "futuro": {
+   "es": "él removerá",
+   "gr": "αυτός θα ανακατέψει"
+  },
+  "subjuntivo": {
+   "es": "que él remueva",
+   "gr": "να ανακατέψει"
+  },
+  "participio": {
+   "es": "removido",
+   "gr": "ανακατεμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rendirse",
+   "gr": "παραδίνομαι"
+  },
+  "presente": {
+   "es": "yo me rindo · él se rinde",
+   "gr": "εγώ παραδίνομαι · αυτός παραδίνεται"
+  },
+  "indefinido": {
+   "es": "él se rindió",
+   "gr": "αυτός παραδόθηκε"
+  },
+  "imperfecto": {
+   "es": "él se rendía",
+   "gr": "αυτός παραδινόταν"
+  },
+  "futuro": {
+   "es": "él se rendirá",
+   "gr": "αυτός θα παραδοθεί"
+  },
+  "subjuntivo": {
+   "es": "que él se rinda",
+   "gr": "να παραδοθεί"
+  },
+  "participio": {
+   "es": "rendido",
+   "gr": "έχει παραδοθεί"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "repetir",
+   "gr": "επαναλαμβάνω"
+  },
+  "presente": {
+   "es": "yo repito · él repite",
+   "gr": "εγώ επαναλαμβάνω · αυτός επαναλαμβάνει"
+  },
+  "indefinido": {
+   "es": "él repitió",
+   "gr": "αυτός επανέλαβε"
+  },
+  "imperfecto": {
+   "es": "él repetía",
+   "gr": "αυτός επαναλάμβανε"
+  },
+  "futuro": {
+   "es": "él repetirá",
+   "gr": "αυτός θα επαναλάβει"
+  },
+  "subjuntivo": {
+   "es": "que él repita",
+   "gr": "να επαναλάβει"
+  },
+  "participio": {
+   "es": "repetido",
+   "gr": "έχει επαναλάβει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "salir",
+   "gr": "βγαίνω • φεύγω"
+  },
+  "presente": {
+   "es": "yo salgo · él sale",
+   "gr": "εγώ βγαίνω · αυτός βγαίνει"
+  },
+  "indefinido": {
+   "es": "él salió",
+   "gr": "αυτός βγήκε"
+  },
+  "imperfecto": {
+   "es": "él salía",
+   "gr": "αυτός έβγαινε"
+  },
+  "futuro": {
+   "es": "él saldrá",
+   "gr": "αυτός θα βγει"
+  },
+  "subjuntivo": {
+   "es": "que él salga",
+   "gr": "να βγει"
+  },
+  "participio": {
+   "es": "salido",
+   "gr": "έχει βγει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "seguir",
+   "gr": "ακολουθώ • συνεχίζω"
+  },
+  "presente": {
+   "es": "yo sigo · él sigue",
+   "gr": "εγώ ακολουθώ · αυτός ακολουθεί"
+  },
+  "indefinido": {
+   "es": "él siguió",
+   "gr": "αυτός ακολούθησε"
+  },
+  "imperfecto": {
+   "es": "él seguía",
+   "gr": "αυτός ακολουθούσε"
+  },
+  "futuro": {
+   "es": "él seguirá",
+   "gr": "αυτός θα ακολουθήσει"
+  },
+  "subjuntivo": {
+   "es": "que él siga",
+   "gr": "να ακολουθήσει"
+  },
+  "participio": {
+   "es": "seguido",
+   "gr": "έχει ακολουθήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentarse",
+   "gr": "κάθομαι"
+  },
+  "presente": {
+   "es": "yo me siento · él se sienta",
+   "gr": "εγώ κάθομαι · αυτός κάθεται"
+  },
+  "indefinido": {
+   "es": "él se sentó",
+   "gr": "αυτός κάθισε"
+  },
+  "imperfecto": {
+   "es": "él se sentaba",
+   "gr": "αυτός καθόταν"
+  },
+  "futuro": {
+   "es": "él se sentará",
+   "gr": "αυτός θα καθίσει"
+  },
+  "subjuntivo": {
+   "es": "que él se siente",
+   "gr": "να καθίσει"
+  },
+  "participio": {
+   "es": "sentado",
+   "gr": "καθισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentir",
+   "gr": "νιώθω • λυπάμαι"
+  },
+  "presente": {
+   "es": "yo siento · él siente",
+   "gr": "εγώ νιώθω · αυτός νιώθει"
+  },
+  "indefinido": {
+   "es": "él sintió",
+   "gr": "αυτός ένιωσε"
+  },
+  "imperfecto": {
+   "es": "él sentía",
+   "gr": "αυτός ένιωθε"
+  },
+  "futuro": {
+   "es": "él sentirá",
+   "gr": "αυτός θα νιώσει"
+  },
+  "subjuntivo": {
+   "es": "que él sienta",
+   "gr": "να νιώσει"
+  },
+  "participio": {
+   "es": "sentido",
+   "gr": "έχει νιώσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonar",
+   "gr": "ηχώ • χτυπώ"
+  },
+  "presente": {
+   "es": "yo sueno · él suena",
+   "gr": "εγώ ηχώ · αυτό ηχεί"
+  },
+  "indefinido": {
+   "es": "él sonó",
+   "gr": "αυτό ήχησε"
+  },
+  "imperfecto": {
+   "es": "él sonaba",
+   "gr": "αυτό ηχούσε"
+  },
+  "futuro": {
+   "es": "él sonará",
+   "gr": "αυτό θα ηχήσει"
+  },
+  "subjuntivo": {
+   "es": "que él suene",
+   "gr": "να ηχήσει"
+  },
+  "participio": {
+   "es": "sonado",
+   "gr": "έχει ηχήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soñar",
+   "gr": "ονειρεύομαι"
+  },
+  "presente": {
+   "es": "yo sueño · él sueña",
+   "gr": "εγώ ονειρεύομαι · αυτός ονειρεύεται"
+  },
+  "indefinido": {
+   "es": "él soñó",
+   "gr": "αυτός ονειρεύτηκε"
+  },
+  "imperfecto": {
+   "es": "él soñaba",
+   "gr": "αυτός ονειρευόταν"
+  },
+  "futuro": {
+   "es": "él soñará",
+   "gr": "αυτός θα ονειρευτεί"
+  },
+  "subjuntivo": {
+   "es": "que él sueñe",
+   "gr": "να ονειρευτεί"
+  },
+  "participio": {
+   "es": "soñado",
+   "gr": "ονειρεμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "teñir",
+   "gr": "βάφω"
+  },
+  "presente": {
+   "es": "yo tiño · él tiñe",
+   "gr": "εγώ βάφω · αυτός βάφει"
+  },
+  "indefinido": {
+   "es": "él tiñó",
+   "gr": "αυτός έβαψε"
+  },
+  "imperfecto": {
+   "es": "él teñía",
+   "gr": "αυτός έβαφε"
+  },
+  "futuro": {
+   "es": "él teñirá",
+   "gr": "αυτός θα βάψει"
+  },
+  "subjuntivo": {
+   "es": "que él tiña",
+   "gr": "να βάψει"
+  },
+  "participio": {
+   "es": "teñido",
+   "gr": "βαμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traducir",
+   "gr": "μεταφράζω"
+  },
+  "presente": {
+   "es": "yo traduzco · él traduce",
+   "gr": "εγώ μεταφράζω · αυτός μεταφράζει"
+  },
+  "indefinido": {
+   "es": "él tradujo",
+   "gr": "αυτός μετέφρασε"
+  },
+  "imperfecto": {
+   "es": "él traducía",
+   "gr": "αυτός μετέφραζε"
+  },
+  "futuro": {
+   "es": "él traducirá",
+   "gr": "αυτός θα μεταφράσει"
+  },
+  "subjuntivo": {
+   "es": "que él traduzca",
+   "gr": "να μεταφράσει"
+  },
+  "participio": {
+   "es": "traducido",
+   "gr": "μεταφρασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "verter",
+   "gr": "χύνω • βάζω (ποτό)"
+  },
+  "presente": {
+   "es": "yo vierto · él vierte",
+   "gr": "εγώ χύνω · αυτός χύνει"
+  },
+  "indefinido": {
+   "es": "él vertió",
+   "gr": "αυτός έχυσε"
+  },
+  "imperfecto": {
+   "es": "él vertía",
+   "gr": "αυτός έχυνε"
+  },
+  "futuro": {
+   "es": "él verterá",
+   "gr": "αυτός θα χύσει"
+  },
+  "subjuntivo": {
+   "es": "que él vierta",
+   "gr": "να χύσει"
+  },
+  "participio": {
+   "es": "vertido",
+   "gr": "χυμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vestir",
+   "gr": "ντύνω"
+  },
+  "presente": {
+   "es": "yo visto · él viste",
+   "gr": "εγώ ντύνω · αυτός ντύνει"
+  },
+  "indefinido": {
+   "es": "él vistió",
+   "gr": "αυτός έντυσε"
+  },
+  "imperfecto": {
+   "es": "él vestía",
+   "gr": "αυτός έντυνε"
+  },
+  "futuro": {
+   "es": "él vestirá",
+   "gr": "αυτός θα ντύσει"
+  },
+  "subjuntivo": {
+   "es": "que él vista",
+   "gr": "να ντύσει"
+  },
+  "participio": {
+   "es": "vestido",
+   "gr": "ντυμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volver",
+   "gr": "γυρίζω • επιστρέφω"
+  },
+  "presente": {
+   "es": "yo vuelvo · él vuelve",
+   "gr": "εγώ γυρίζω · αυτός γυρίζει"
+  },
+  "indefinido": {
+   "es": "él volvió",
+   "gr": "αυτός γύρισε"
+  },
+  "imperfecto": {
+   "es": "él volvía",
+   "gr": "αυτός γύριζε"
+  },
+  "futuro": {
+   "es": "él volverá",
+   "gr": "αυτός θα γυρίσει"
+  },
+  "subjuntivo": {
+   "es": "que él vuelva",
+   "gr": "να γυρίσει"
+  },
+  "participio": {
+   "es": "vuelto",
+   "gr": "έχει γυρίσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abastecer",
+   "gr": "εφοδιάζω • προμηθεύω"
+  },
+  "presente": {
+   "es": "yo abastezco · él abastece",
+   "gr": "εγώ εφοδιάζω · αυτός εφοδιάζει"
+  },
+  "indefinido": {
+   "es": "él abasteció",
+   "gr": "αυτός εφοδίασε"
+  },
+  "imperfecto": {
+   "es": "él abastecía",
+   "gr": "αυτός εφοδίαζε"
+  },
+  "futuro": {
+   "es": "él abastecerá",
+   "gr": "αυτός θα εφοδιάσει"
+  },
+  "subjuntivo": {
+   "es": "que él abastezca",
+   "gr": "να εφοδιάσει"
+  },
+  "participio": {
+   "es": "abastecido",
+   "gr": "εφοδιασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "acordar",
+   "gr": "συμφωνώ • αποφασίζω"
+  },
+  "presente": {
+   "es": "yo acuerdo · él acuerda",
+   "gr": "εγώ συμφωνώ · αυτός συμφωνεί"
+  },
+  "indefinido": {
+   "es": "él acordó",
+   "gr": "αυτός συμφώνησε"
+  },
+  "imperfecto": {
+   "es": "él acordaba",
+   "gr": "αυτός συμφωνούσε"
+  },
+  "futuro": {
+   "es": "él acordará",
+   "gr": "αυτός θα συμφωνήσει"
+  },
+  "subjuntivo": {
+   "es": "que él acuerde",
+   "gr": "να συμφωνήσει"
+  },
+  "participio": {
+   "es": "acordado",
+   "gr": "συμφωνημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adquirir",
+   "gr": "αποκτώ • αγοράζω"
+  },
+  "presente": {
+   "es": "yo adquiero · él adquiere",
+   "gr": "εγώ αποκτώ · αυτός αποκτά"
+  },
+  "indefinido": {
+   "es": "él adquirió",
+   "gr": "αυτός απέκτησε"
+  },
+  "imperfecto": {
+   "es": "él adquiría",
+   "gr": "αυτός αποκτούσε"
+  },
+  "futuro": {
+   "es": "él adquirirá",
+   "gr": "αυτός θα αποκτήσει"
+  },
+  "subjuntivo": {
+   "es": "que él adquiera",
+   "gr": "να αποκτήσει"
+  },
+  "participio": {
+   "es": "adquirido",
+   "gr": "αποκτημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adscribir",
+   "gr": "τοποθετώ (σε θέση) • αποδίδω"
+  },
+  "presente": {
+   "es": "yo adscribo · él adscribe",
+   "gr": "εγώ τοποθετώ · αυτός τοποθετεί"
+  },
+  "indefinido": {
+   "es": "él adscribió",
+   "gr": "αυτός τοποθέτησε"
+  },
+  "imperfecto": {
+   "es": "él adscribía",
+   "gr": "αυτός τοποθετούσε"
+  },
+  "futuro": {
+   "es": "él adscribirá",
+   "gr": "αυτός θα τοποθετήσει"
+  },
+  "subjuntivo": {
+   "es": "que él adscriba",
+   "gr": "να τοποθετήσει"
+  },
+  "participio": {
+   "es": "adscrito",
+   "gr": "τοποθετημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ahumar",
+   "gr": "καπνίζω (τρόφιμα)"
+  },
+  "presente": {
+   "es": "yo ahúmo · él ahúma",
+   "gr": "εγώ καπνίζω · αυτός καπνίζει"
+  },
+  "indefinido": {
+   "es": "él ahumó",
+   "gr": "αυτός κάπνισε"
+  },
+  "imperfecto": {
+   "es": "él ahumaba",
+   "gr": "αυτός κάπνιζε"
+  },
+  "futuro": {
+   "es": "él ahumará",
+   "gr": "αυτός θα καπνίσει"
+  },
+  "subjuntivo": {
+   "es": "que él ahúme",
+   "gr": "να καπνίσει"
+  },
+  "participio": {
+   "es": "ahumado",
+   "gr": "καπνιστός"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aislar",
+   "gr": "απομονώνω"
+  },
+  "presente": {
+   "es": "yo aíslo · él aísla",
+   "gr": "εγώ απομονώνω · αυτός απομονώνει"
+  },
+  "indefinido": {
+   "es": "él aisló",
+   "gr": "αυτός απομόνωσε"
+  },
+  "imperfecto": {
+   "es": "él aislaba",
+   "gr": "αυτός απομόνωνε"
+  },
+  "futuro": {
+   "es": "él aislará",
+   "gr": "αυτός θα απομονώσει"
+  },
+  "subjuntivo": {
+   "es": "que él aísle",
+   "gr": "να απομονώσει"
+  },
+  "participio": {
+   "es": "aislado",
+   "gr": "απομονωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "alentar",
+   "gr": "εμψυχώνω • ενθαρρύνω"
+  },
+  "presente": {
+   "es": "yo aliento · él alienta",
+   "gr": "εγώ εμψυχώνω · αυτός εμψυχώνει"
+  },
+  "indefinido": {
+   "es": "él alentó",
+   "gr": "αυτός εμψύχωσε"
+  },
+  "imperfecto": {
+   "es": "él alentaba",
+   "gr": "αυτός εμψύχωνε"
+  },
+  "futuro": {
+   "es": "él alentará",
+   "gr": "αυτός θα εμψυχώσει"
+  },
+  "subjuntivo": {
+   "es": "que él aliente",
+   "gr": "να εμψυχώσει"
+  },
+  "participio": {
+   "es": "alentado",
+   "gr": "εμψυχωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "apostar",
+   "gr": "στοιχηματίζω"
+  },
+  "presente": {
+   "es": "yo apuesto · él apuesta",
+   "gr": "εγώ στοιχηματίζω · αυτός στοιχηματίζει"
+  },
+  "indefinido": {
+   "es": "él apostó",
+   "gr": "αυτός στοιχημάτισε"
+  },
+  "imperfecto": {
+   "es": "él apostaba",
+   "gr": "αυτός στοιχημάτιζε"
+  },
+  "futuro": {
+   "es": "él apostará",
+   "gr": "αυτός θα στοιχηματίσει"
+  },
+  "subjuntivo": {
+   "es": "que él apueste",
+   "gr": "να στοιχηματίσει"
+  },
+  "participio": {
+   "es": "apostado",
+   "gr": "έχει στοιχηματίσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aprobar",
+   "gr": "περνώ (εξετάσεις) • εγκρίνω"
+  },
+  "presente": {
+   "es": "yo apruebo · él aprueba",
+   "gr": "εγώ περνώ · αυτός περνά"
+  },
+  "indefinido": {
+   "es": "él aprobó",
+   "gr": "αυτός πέρασε"
+  },
+  "imperfecto": {
+   "es": "él aprobaba",
+   "gr": "αυτός περνούσε"
+  },
+  "futuro": {
+   "es": "él aprobará",
+   "gr": "αυτός θα περάσει"
+  },
+  "subjuntivo": {
+   "es": "que él apruebe",
+   "gr": "να περάσει"
+  },
+  "participio": {
+   "es": "aprobado",
+   "gr": "εγκεκριμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "arrepentirse",
+   "gr": "μετανιώνω"
+  },
+  "presente": {
+   "es": "yo me arrepiento · él se arrepiente",
+   "gr": "εγώ μετανιώνω · αυτός μετανιώνει"
+  },
+  "indefinido": {
+   "es": "él se arrepintió",
+   "gr": "αυτός μετάνιωσε"
+  },
+  "imperfecto": {
+   "es": "él se arrepentía",
+   "gr": "αυτός μετάνιωνε"
+  },
+  "futuro": {
+   "es": "él se arrepentirá",
+   "gr": "αυτός θα μετανιώσει"
+  },
+  "subjuntivo": {
+   "es": "que él se arrepienta",
+   "gr": "να μετανιώσει"
+  },
+  "participio": {
+   "es": "arrepentido",
+   "gr": "μετανιωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "asir",
+   "gr": "πιάνω • αρπάζω"
+  },
+  "presente": {
+   "es": "yo asgo · él ase",
+   "gr": "εγώ πιάνω · αυτός πιάνει"
+  },
+  "indefinido": {
+   "es": "él asió",
+   "gr": "αυτός έπιασε"
+  },
+  "imperfecto": {
+   "es": "él asía",
+   "gr": "αυτός έπιανε"
+  },
+  "futuro": {
+   "es": "él asirá",
+   "gr": "αυτός θα πιάσει"
+  },
+  "subjuntivo": {
+   "es": "que él asga",
+   "gr": "να πιάσει"
+  },
+  "participio": {
+   "es": "asido",
+   "gr": "πιασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atravesar",
+   "gr": "διασχίζω • περνώ"
+  },
+  "presente": {
+   "es": "yo atravieso · él atraviesa",
+   "gr": "εγώ διασχίζω · αυτός διασχίζει"
+  },
+  "indefinido": {
+   "es": "él atravesó",
+   "gr": "αυτός διέσχισε"
+  },
+  "imperfecto": {
+   "es": "él atravesaba",
+   "gr": "αυτός διέσχιζε"
+  },
+  "futuro": {
+   "es": "él atravesará",
+   "gr": "αυτός θα διασχίσει"
+  },
+  "subjuntivo": {
+   "es": "que él atraviese",
+   "gr": "να διασχίσει"
+  },
+  "participio": {
+   "es": "atravesado",
+   "gr": "έχει διασχίσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aullar",
+   "gr": "ουρλιάζω"
+  },
+  "presente": {
+   "es": "yo aúllo · él aúlla",
+   "gr": "εγώ ουρλιάζω · αυτός ουρλιάζει"
+  },
+  "indefinido": {
+   "es": "él aulló",
+   "gr": "αυτός ούρλιαξε"
+  },
+  "imperfecto": {
+   "es": "él aullaba",
+   "gr": "αυτός ούρλιαζε"
+  },
+  "futuro": {
+   "es": "él aullará",
+   "gr": "αυτός θα ουρλιάξει"
+  },
+  "subjuntivo": {
+   "es": "que él aúlle",
+   "gr": "να ουρλιάξει"
+  },
+  "participio": {
+   "es": "aullado",
+   "gr": "έχει ουρλιάξει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concertar",
+   "gr": "κανονίζω • συμφωνώ"
+  },
+  "presente": {
+   "es": "yo concierto · él concierta",
+   "gr": "εγώ κανονίζω · αυτός κανονίζει"
+  },
+  "indefinido": {
+   "es": "él concertó",
+   "gr": "αυτός κανόνισε"
+  },
+  "imperfecto": {
+   "es": "él concertaba",
+   "gr": "αυτός κανόνιζε"
+  },
+  "futuro": {
+   "es": "él concertará",
+   "gr": "αυτός θα κανονίσει"
+  },
+  "subjuntivo": {
+   "es": "que él concierte",
+   "gr": "να κανονίσει"
+  },
+  "participio": {
+   "es": "concertado",
+   "gr": "κανονισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "consolar",
+   "gr": "παρηγορώ"
+  },
+  "presente": {
+   "es": "yo consuelo · él consuela",
+   "gr": "εγώ παρηγορώ · αυτός παρηγορεί"
+  },
+  "indefinido": {
+   "es": "él consoló",
+   "gr": "αυτός παρηγόρησε"
+  },
+  "imperfecto": {
+   "es": "él consolaba",
+   "gr": "αυτός παρηγορούσε"
+  },
+  "futuro": {
+   "es": "él consolará",
+   "gr": "αυτός θα παρηγορήσει"
+  },
+  "subjuntivo": {
+   "es": "que él consuele",
+   "gr": "να παρηγορήσει"
+  },
+  "participio": {
+   "es": "consolado",
+   "gr": "παρηγορημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contener",
+   "gr": "περιέχω • συγκρατώ"
+  },
+  "presente": {
+   "es": "yo contengo · él contiene",
+   "gr": "εγώ περιέχω · αυτό περιέχει"
+  },
+  "indefinido": {
+   "es": "él contuvo",
+   "gr": "αυτό περιείχε"
+  },
+  "imperfecto": {
+   "es": "él contenía",
+   "gr": "αυτό περιείχε"
+  },
+  "futuro": {
+   "es": "él contendrá",
+   "gr": "αυτό θα περιέχει"
+  },
+  "subjuntivo": {
+   "es": "que él contenga",
+   "gr": "να περιέχει"
+  },
+  "participio": {
+   "es": "contenido",
+   "gr": "συγκρατημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contraerse",
+   "gr": "συστέλλομαι • μαζεύω"
+  },
+  "presente": {
+   "es": "yo me contraigo · él se contrae",
+   "gr": "εγώ συστέλλομαι · αυτό συστέλλεται"
+  },
+  "indefinido": {
+   "es": "él se contrajo",
+   "gr": "αυτό συστάλθηκε"
+  },
+  "imperfecto": {
+   "es": "él se contraía",
+   "gr": "αυτό συστελλόταν"
+  },
+  "futuro": {
+   "es": "él se contraerá",
+   "gr": "αυτό θα συσταλεί"
+  },
+  "subjuntivo": {
+   "es": "que él se contraiga",
+   "gr": "να συσταλεί"
+  },
+  "participio": {
+   "es": "contraído",
+   "gr": "συσταλμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contribuir",
+   "gr": "συμβάλλω • συνεισφέρω"
+  },
+  "presente": {
+   "es": "yo contribuyo · él contribuye",
+   "gr": "εγώ συμβάλλω · αυτός συμβάλλει"
+  },
+  "indefinido": {
+   "es": "él contribuyó",
+   "gr": "αυτός συνέβαλε"
+  },
+  "imperfecto": {
+   "es": "él contribuía",
+   "gr": "αυτός συνέβαλλε"
+  },
+  "futuro": {
+   "es": "él contribuirá",
+   "gr": "αυτός θα συμβάλει"
+  },
+  "subjuntivo": {
+   "es": "que él contribuya",
+   "gr": "να συμβάλει"
+  },
+  "participio": {
+   "es": "contribuido",
+   "gr": "έχει συμβάλει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "corregir",
+   "gr": "διορθώνω"
+  },
+  "presente": {
+   "es": "yo corrijo · él corrige",
+   "gr": "εγώ διορθώνω · αυτός διορθώνει"
+  },
+  "indefinido": {
+   "es": "él corrigió",
+   "gr": "αυτός διόρθωσε"
+  },
+  "imperfecto": {
+   "es": "él corregía",
+   "gr": "αυτός διόρθωνε"
+  },
+  "futuro": {
+   "es": "él corregirá",
+   "gr": "αυτός θα διορθώσει"
+  },
+  "subjuntivo": {
+   "es": "que él corrija",
+   "gr": "να διορθώσει"
+  },
+  "participio": {
+   "es": "corregido",
+   "gr": "διορθωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cubrir",
+   "gr": "καλύπτω • σκεπάζω"
+  },
+  "presente": {
+   "es": "yo cubro · él cubre",
+   "gr": "εγώ καλύπτω · αυτός καλύπτει"
+  },
+  "indefinido": {
+   "es": "él cubrió",
+   "gr": "αυτός κάλυψε"
+  },
+  "imperfecto": {
+   "es": "él cubría",
+   "gr": "αυτός κάλυπτε"
+  },
+  "futuro": {
+   "es": "él cubrirá",
+   "gr": "αυτός θα καλύψει"
+  },
+  "subjuntivo": {
+   "es": "que él cubra",
+   "gr": "να καλύψει"
+  },
+  "participio": {
+   "es": "cubierto",
+   "gr": "καλυμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "defender",
+   "gr": "υπερασπίζομαι • αμύνομαι"
+  },
+  "presente": {
+   "es": "yo defiendo · él defiende",
+   "gr": "εγώ υπερασπίζομαι · αυτός υπερασπίζεται"
+  },
+  "indefinido": {
+   "es": "él defendió",
+   "gr": "αυτός υπερασπίστηκε"
+  },
+  "imperfecto": {
+   "es": "él defendía",
+   "gr": "αυτός υπερασπιζόταν"
+  },
+  "futuro": {
+   "es": "él defenderá",
+   "gr": "αυτός θα υπερασπιστεί"
+  },
+  "subjuntivo": {
+   "es": "que él defienda",
+   "gr": "να υπερασπιστεί"
+  },
+  "participio": {
+   "es": "defendido",
+   "gr": "έχει υπερασπιστεί"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demoler",
+   "gr": "κατεδαφίζω"
+  },
+  "presente": {
+   "es": "yo demuelo · él demuele",
+   "gr": "εγώ κατεδαφίζω · αυτός κατεδαφίζει"
+  },
+  "indefinido": {
+   "es": "él demolió",
+   "gr": "αυτός κατεδάφισε"
+  },
+  "imperfecto": {
+   "es": "él demolía",
+   "gr": "αυτός κατεδάφιζε"
+  },
+  "futuro": {
+   "es": "él demolerá",
+   "gr": "αυτός θα κατεδαφίσει"
+  },
+  "subjuntivo": {
+   "es": "que él demuela",
+   "gr": "να κατεδαφίσει"
+  },
+  "participio": {
+   "es": "demolido",
+   "gr": "κατεδαφισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demostrar",
+   "gr": "αποδεικνύω"
+  },
+  "presente": {
+   "es": "yo demuestro · él demuestra",
+   "gr": "εγώ αποδεικνύω · αυτός αποδεικνύει"
+  },
+  "indefinido": {
+   "es": "él demostró",
+   "gr": "αυτός απέδειξε"
+  },
+  "imperfecto": {
+   "es": "él demostraba",
+   "gr": "αυτός απεδείκνυε"
+  },
+  "futuro": {
+   "es": "él demostrará",
+   "gr": "αυτός θα αποδείξει"
+  },
+  "subjuntivo": {
+   "es": "que él demuestre",
+   "gr": "να αποδείξει"
+  },
+  "participio": {
+   "es": "demostrado",
+   "gr": "αποδεδειγμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "derretirse",
+   "gr": "λιώνω"
+  },
+  "presente": {
+   "es": "yo me derrito · él se derrite",
+   "gr": "εγώ λιώνω · αυτό λιώνει"
+  },
+  "indefinido": {
+   "es": "él se derritió",
+   "gr": "αυτό έλιωσε"
+  },
+  "imperfecto": {
+   "es": "él se derretía",
+   "gr": "αυτό έλιωνε"
+  },
+  "futuro": {
+   "es": "él se derretirá",
+   "gr": "αυτό θα λιώσει"
+  },
+  "subjuntivo": {
+   "es": "que él se derrita",
+   "gr": "να λιώσει"
+  },
+  "participio": {
+   "es": "derretido",
+   "gr": "λιωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descender",
+   "gr": "κατεβαίνω • μειώνομαι"
+  },
+  "presente": {
+   "es": "yo desciendo · él desciende",
+   "gr": "εγώ κατεβαίνω · αυτός κατεβαίνει"
+  },
+  "indefinido": {
+   "es": "él descendió",
+   "gr": "αυτός κατέβηκε"
+  },
+  "imperfecto": {
+   "es": "él descendía",
+   "gr": "αυτός κατέβαινε"
+  },
+  "futuro": {
+   "es": "él descenderá",
+   "gr": "αυτός θα κατέβει"
+  },
+  "subjuntivo": {
+   "es": "que él descienda",
+   "gr": "να κατέβει"
+  },
+  "participio": {
+   "es": "descendido",
+   "gr": "έχει κατέβει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenvolverse",
+   "gr": "τα βγάζω πέρα"
+  },
+  "presente": {
+   "es": "yo me desenvuelvo · él se desenvuelve",
+   "gr": "εγώ τα βγάζω πέρα · αυτός τα βγάζει πέρα"
+  },
+  "indefinido": {
+   "es": "él se desenvolvió",
+   "gr": "αυτός τα έβγαλε πέρα"
+  },
+  "imperfecto": {
+   "es": "él se desenvolvía",
+   "gr": "αυτός τα έβγαζε πέρα"
+  },
+  "futuro": {
+   "es": "él se desenvolverá",
+   "gr": "αυτός θα τα βγάλει πέρα"
+  },
+  "subjuntivo": {
+   "es": "que él se desenvuelva",
+   "gr": "να τα βγάλει πέρα"
+  },
+  "participio": {
+   "es": "desenvuelto",
+   "gr": "τα έχει βγάλει πέρα"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "destruir",
+   "gr": "καταστρέφω"
+  },
+  "presente": {
+   "es": "yo destruyo · él destruye",
+   "gr": "εγώ καταστρέφω · αυτός καταστρέφει"
+  },
+  "indefinido": {
+   "es": "él destruyó",
+   "gr": "αυτός κατέστρεψε"
+  },
+  "imperfecto": {
+   "es": "él destruía",
+   "gr": "αυτός κατέστρεφε"
+  },
+  "futuro": {
+   "es": "él destruirá",
+   "gr": "αυτός θα καταστρέψει"
+  },
+  "subjuntivo": {
+   "es": "que él destruya",
+   "gr": "να καταστρέψει"
+  },
+  "participio": {
+   "es": "destruido",
+   "gr": "κατεστραμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "diferir",
+   "gr": "διαφέρω • αναβάλλω"
+  },
+  "presente": {
+   "es": "yo difiero · él difiere",
+   "gr": "εγώ διαφέρω · αυτό διαφέρει"
+  },
+  "indefinido": {
+   "es": "él difirió",
+   "gr": "αυτό διέφερε"
+  },
+  "imperfecto": {
+   "es": "él difería",
+   "gr": "αυτό διέφερε"
+  },
+  "futuro": {
+   "es": "él diferirá",
+   "gr": "αυτό θα διαφέρει"
+  },
+  "subjuntivo": {
+   "es": "que él difiera",
+   "gr": "να διαφέρει"
+  },
+  "participio": {
+   "es": "diferido",
+   "gr": "αναβεβλημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distraer",
+   "gr": "αποσπώ την προσοχή • διασκεδάζω"
+  },
+  "presente": {
+   "es": "yo distraigo · él distrae",
+   "gr": "εγώ αποσπώ την προσοχή · αυτός αποσπά την προσοχή"
+  },
+  "indefinido": {
+   "es": "él distrajo",
+   "gr": "αυτός απέσπασε την προσοχή"
+  },
+  "imperfecto": {
+   "es": "él distraía",
+   "gr": "αυτός αποσπούσε την προσοχή"
+  },
+  "futuro": {
+   "es": "él distraerá",
+   "gr": "αυτός θα αποσπάσει την προσοχή"
+  },
+  "subjuntivo": {
+   "es": "que él distraiga",
+   "gr": "να αποσπάσει την προσοχή"
+  },
+  "participio": {
+   "es": "distraído",
+   "gr": "αφηρημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distribuir",
+   "gr": "μοιράζω • διανέμω"
+  },
+  "presente": {
+   "es": "yo distribuyo · él distribuye",
+   "gr": "εγώ μοιράζω · αυτός μοιράζει"
+  },
+  "indefinido": {
+   "es": "él distribuyó",
+   "gr": "αυτός μοίρασε"
+  },
+  "imperfecto": {
+   "es": "él distribuía",
+   "gr": "αυτός μοίραζε"
+  },
+  "futuro": {
+   "es": "él distribuirá",
+   "gr": "αυτός θα μοιράσει"
+  },
+  "subjuntivo": {
+   "es": "que él distribuya",
+   "gr": "να μοιράσει"
+  },
+  "participio": {
+   "es": "distribuido",
+   "gr": "μοιρασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "divertirse",
+   "gr": "διασκεδάζω"
+  },
+  "presente": {
+   "es": "yo me divierto · él se divierte",
+   "gr": "εγώ διασκεδάζω · αυτός διασκεδάζει"
+  },
+  "indefinido": {
+   "es": "él se divirtió",
+   "gr": "αυτός διασκέδασε"
+  },
+  "imperfecto": {
+   "es": "él se divertía",
+   "gr": "αυτός διασκέδαζε"
+  },
+  "futuro": {
+   "es": "él se divertirá",
+   "gr": "αυτός θα διασκεδάσει"
+  },
+  "subjuntivo": {
+   "es": "que él se divierta",
+   "gr": "να διασκεδάσει"
+  },
+  "participio": {
+   "es": "divertido",
+   "gr": "έχει διασκεδάσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encerrar",
+   "gr": "κλειδώνω μέσα • κλείνω"
+  },
+  "presente": {
+   "es": "yo encierro · él encierra",
+   "gr": "εγώ κλειδώνω · αυτός κλειδώνει"
+  },
+  "indefinido": {
+   "es": "él encerró",
+   "gr": "αυτός κλείδωσε"
+  },
+  "imperfecto": {
+   "es": "él encerraba",
+   "gr": "αυτός κλείδωνε"
+  },
+  "futuro": {
+   "es": "él encerrará",
+   "gr": "αυτός θα κλειδώσει"
+  },
+  "subjuntivo": {
+   "es": "que él encierre",
+   "gr": "να κλειδώσει"
+  },
+  "participio": {
+   "es": "encerrado",
+   "gr": "κλειδωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encomendar",
+   "gr": "αναθέτω • εμπιστεύομαι"
+  },
+  "presente": {
+   "es": "yo encomiendo · él encomienda",
+   "gr": "εγώ αναθέτω · αυτός αναθέτει"
+  },
+  "indefinido": {
+   "es": "él encomendó",
+   "gr": "αυτός ανέθεσε"
+  },
+  "imperfecto": {
+   "es": "él encomendaba",
+   "gr": "αυτός ανέθετε"
+  },
+  "futuro": {
+   "es": "él encomendará",
+   "gr": "αυτός θα αναθέσει"
+  },
+  "subjuntivo": {
+   "es": "que él encomiende",
+   "gr": "να αναθέσει"
+  },
+  "participio": {
+   "es": "encomendado",
+   "gr": "έχει αναθέσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "enterrar",
+   "gr": "θάβω"
+  },
+  "presente": {
+   "es": "yo entierro · él entierra",
+   "gr": "εγώ θάβω · αυτός θάβει"
+  },
+  "indefinido": {
+   "es": "él enterró",
+   "gr": "αυτός έθαψε"
+  },
+  "imperfecto": {
+   "es": "él enterraba",
+   "gr": "αυτός έθαβε"
+  },
+  "futuro": {
+   "es": "él enterrará",
+   "gr": "αυτός θα θάψει"
+  },
+  "subjuntivo": {
+   "es": "que él entierre",
+   "gr": "να θάψει"
+  },
+  "participio": {
+   "es": "enterrado",
+   "gr": "θαμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entretener",
+   "gr": "ψυχαγωγώ • καθυστερώ"
+  },
+  "presente": {
+   "es": "yo entretengo · él entretiene",
+   "gr": "εγώ ψυχαγωγώ · αυτός ψυχαγωγεί"
+  },
+  "indefinido": {
+   "es": "él entretuvo",
+   "gr": "αυτός ψυχαγώγησε"
+  },
+  "imperfecto": {
+   "es": "él entretenía",
+   "gr": "αυτός ψυχαγωγούσε"
+  },
+  "futuro": {
+   "es": "él entretendrá",
+   "gr": "αυτός θα ψυχαγωγήσει"
+  },
+  "subjuntivo": {
+   "es": "que él entretenga",
+   "gr": "να ψυχαγωγήσει"
+  },
+  "participio": {
+   "es": "entretenido",
+   "gr": "έχει ψυχαγωγήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "envolver",
+   "gr": "τυλίγω"
+  },
+  "presente": {
+   "es": "yo envuelvo · él envuelve",
+   "gr": "εγώ τυλίγω · αυτός τυλίγει"
+  },
+  "indefinido": {
+   "es": "él envolvió",
+   "gr": "αυτός τύλιξε"
+  },
+  "imperfecto": {
+   "es": "él envolvía",
+   "gr": "αυτός τύλιγε"
+  },
+  "futuro": {
+   "es": "él envolverá",
+   "gr": "αυτός θα τυλίξει"
+  },
+  "subjuntivo": {
+   "es": "que él envuelva",
+   "gr": "να τυλίξει"
+  },
+  "participio": {
+   "es": "envuelto",
+   "gr": "τυλιγμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esforzarse",
+   "gr": "προσπαθώ • κοπιάζω"
+  },
+  "presente": {
+   "es": "yo me esfuerzo · él se esfuerza",
+   "gr": "εγώ προσπαθώ · αυτός προσπαθεί"
+  },
+  "indefinido": {
+   "es": "él se esforzó",
+   "gr": "αυτός προσπάθησε"
+  },
+  "imperfecto": {
+   "es": "él se esforzaba",
+   "gr": "αυτός προσπαθούσε"
+  },
+  "futuro": {
+   "es": "él se esforzará",
+   "gr": "αυτός θα προσπαθήσει"
+  },
+  "subjuntivo": {
+   "es": "que él se esfuerce",
+   "gr": "να προσπαθήσει"
+  },
+  "participio": {
+   "es": "esforzado",
+   "gr": "έχει προσπαθήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "establecer",
+   "gr": "καθορίζω • ιδρύω"
+  },
+  "presente": {
+   "es": "yo establezco · él establece",
+   "gr": "εγώ καθορίζω · αυτός καθορίζει"
+  },
+  "indefinido": {
+   "es": "él estableció",
+   "gr": "αυτός καθόρισε"
+  },
+  "imperfecto": {
+   "es": "él establecía",
+   "gr": "αυτός καθόριζε"
+  },
+  "futuro": {
+   "es": "él establecerá",
+   "gr": "αυτός θα καθορίσει"
+  },
+  "subjuntivo": {
+   "es": "que él establezca",
+   "gr": "να καθορίσει"
+  },
+  "participio": {
+   "es": "establecido",
+   "gr": "καθορισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estremecerse",
+   "gr": "ανατριχιάζω • τρέμω"
+  },
+  "presente": {
+   "es": "yo me estremezco · él se estremece",
+   "gr": "εγώ ανατριχιάζω · αυτός ανατριχιάζει"
+  },
+  "indefinido": {
+   "es": "él se estremeció",
+   "gr": "αυτός ανατρίχιασε"
+  },
+  "imperfecto": {
+   "es": "él se estremecía",
+   "gr": "αυτός ανατρίχιαζε"
+  },
+  "futuro": {
+   "es": "él se estremecerá",
+   "gr": "αυτός θα ανατριχιάσει"
+  },
+  "subjuntivo": {
+   "es": "que él se estremezca",
+   "gr": "να ανατριχιάσει"
+  },
+  "participio": {
+   "es": "estremecido",
+   "gr": "ανατριχιασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "excluir",
+   "gr": "αποκλείω"
+  },
+  "presente": {
+   "es": "yo excluyo · él excluye",
+   "gr": "εγώ αποκλείω · αυτός αποκλείει"
+  },
+  "indefinido": {
+   "es": "él excluyó",
+   "gr": "αυτός απέκλεισε"
+  },
+  "imperfecto": {
+   "es": "él excluía",
+   "gr": "αυτός απέκλειε"
+  },
+  "futuro": {
+   "es": "él excluirá",
+   "gr": "αυτός θα αποκλείσει"
+  },
+  "subjuntivo": {
+   "es": "que él excluya",
+   "gr": "να αποκλείσει"
+  },
+  "participio": {
+   "es": "excluido",
+   "gr": "αποκλεισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "expedir",
+   "gr": "εκδίδω • αποστέλλω"
+  },
+  "presente": {
+   "es": "yo expido · él expide",
+   "gr": "εγώ εκδίδω · αυτός εκδίδει"
+  },
+  "indefinido": {
+   "es": "él expidió",
+   "gr": "αυτός εξέδωσε"
+  },
+  "imperfecto": {
+   "es": "él expedía",
+   "gr": "αυτός εξέδιδε"
+  },
+  "futuro": {
+   "es": "él expedirá",
+   "gr": "αυτός θα εκδώσει"
+  },
+  "subjuntivo": {
+   "es": "que él expida",
+   "gr": "να εκδώσει"
+  },
+  "participio": {
+   "es": "expedido",
+   "gr": "έχει εκδώσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "exponer",
+   "gr": "εκθέτω"
+  },
+  "presente": {
+   "es": "yo expongo · él expone",
+   "gr": "εγώ εκθέτω · αυτός εκθέτει"
+  },
+  "indefinido": {
+   "es": "él expuso",
+   "gr": "αυτός εξέθεσε"
+  },
+  "imperfecto": {
+   "es": "él exponía",
+   "gr": "αυτός εξέθετε"
+  },
+  "futuro": {
+   "es": "él expondrá",
+   "gr": "αυτός θα εκθέσει"
+  },
+  "subjuntivo": {
+   "es": "que él exponga",
+   "gr": "να εκθέσει"
+  },
+  "participio": {
+   "es": "expuesto",
+   "gr": "εκτεθειμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "extender",
+   "gr": "απλώνω • επεκτείνω"
+  },
+  "presente": {
+   "es": "yo extiendo · él extiende",
+   "gr": "εγώ απλώνω · αυτός απλώνει"
+  },
+  "indefinido": {
+   "es": "él extendió",
+   "gr": "αυτός άπλωσε"
+  },
+  "imperfecto": {
+   "es": "él extendía",
+   "gr": "αυτός άπλωνε"
+  },
+  "futuro": {
+   "es": "él extenderá",
+   "gr": "αυτός θα απλώσει"
+  },
+  "subjuntivo": {
+   "es": "que él extienda",
+   "gr": "να απλώσει"
+  },
+  "participio": {
+   "es": "extendido",
+   "gr": "απλωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fluir",
+   "gr": "ρέω • κυλώ"
+  },
+  "presente": {
+   "es": "yo fluyo · él fluye",
+   "gr": "εγώ κυλώ · αυτό κυλά"
+  },
+  "indefinido": {
+   "es": "él fluyó",
+   "gr": "αυτό κύλησε"
+  },
+  "imperfecto": {
+   "es": "él fluía",
+   "gr": "αυτό κυλούσε"
+  },
+  "futuro": {
+   "es": "él fluirá",
+   "gr": "αυτό θα κυλήσει"
+  },
+  "subjuntivo": {
+   "es": "que él fluya",
+   "gr": "να κυλήσει"
+  },
+  "participio": {
+   "es": "fluido",
+   "gr": "έχει κυλήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fortalecer",
+   "gr": "δυναμώνω • ενισχύω"
+  },
+  "presente": {
+   "es": "yo fortalezco · él fortalece",
+   "gr": "εγώ δυναμώνω · αυτός δυναμώνει"
+  },
+  "indefinido": {
+   "es": "él fortaleció",
+   "gr": "αυτός δυνάμωσε"
+  },
+  "imperfecto": {
+   "es": "él fortalecía",
+   "gr": "αυτός δυνάμωνε"
+  },
+  "futuro": {
+   "es": "él fortalecerá",
+   "gr": "αυτός θα δυναμώσει"
+  },
+  "subjuntivo": {
+   "es": "que él fortalezca",
+   "gr": "να δυναμώσει"
+  },
+  "participio": {
+   "es": "fortalecido",
+   "gr": "δυναμωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gemir",
+   "gr": "βογκώ"
+  },
+  "presente": {
+   "es": "yo gimo · él gime",
+   "gr": "εγώ βογκώ · αυτός βογκά"
+  },
+  "indefinido": {
+   "es": "él gimió",
+   "gr": "αυτός βόγκηξε"
+  },
+  "imperfecto": {
+   "es": "él gemía",
+   "gr": "αυτός βογκούσε"
+  },
+  "futuro": {
+   "es": "él gemirá",
+   "gr": "αυτός θα βογκήξει"
+  },
+  "subjuntivo": {
+   "es": "que él gima",
+   "gr": "να βογκήξει"
+  },
+  "participio": {
+   "es": "gemido",
+   "gr": "έχει βογκήξει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gobernar",
+   "gr": "κυβερνώ"
+  },
+  "presente": {
+   "es": "yo gobierno · él gobierna",
+   "gr": "εγώ κυβερνώ · αυτός κυβερνά"
+  },
+  "indefinido": {
+   "es": "él gobernó",
+   "gr": "αυτός κυβέρνησε"
+  },
+  "imperfecto": {
+   "es": "él gobernaba",
+   "gr": "αυτός κυβερνούσε"
+  },
+  "futuro": {
+   "es": "él gobernará",
+   "gr": "αυτός θα κυβερνήσει"
+  },
+  "subjuntivo": {
+   "es": "que él gobierne",
+   "gr": "να κυβερνήσει"
+  },
+  "participio": {
+   "es": "gobernado",
+   "gr": "έχει κυβερνήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gruñir",
+   "gr": "γρυλίζω • γκρινιάζω"
+  },
+  "presente": {
+   "es": "yo gruño · él gruñe",
+   "gr": "εγώ γρυλίζω · αυτός γρυλίζει"
+  },
+  "indefinido": {
+   "es": "él gruñó",
+   "gr": "αυτός γρύλισε"
+  },
+  "imperfecto": {
+   "es": "él gruñía",
+   "gr": "αυτός γρύλιζε"
+  },
+  "futuro": {
+   "es": "él gruñirá",
+   "gr": "αυτός θα γρυλίσει"
+  },
+  "subjuntivo": {
+   "es": "que él gruña",
+   "gr": "να γρυλίσει"
+  },
+  "participio": {
+   "es": "gruñido",
+   "gr": "έχει γρυλίσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "herir",
+   "gr": "τραυματίζω • πληγώνω"
+  },
+  "presente": {
+   "es": "yo hiero · él hiere",
+   "gr": "εγώ τραυματίζω · αυτός τραυματίζει"
+  },
+  "indefinido": {
+   "es": "él hirió",
+   "gr": "αυτός τραυμάτισε"
+  },
+  "imperfecto": {
+   "es": "él hería",
+   "gr": "αυτός τραυμάτιζε"
+  },
+  "futuro": {
+   "es": "él herirá",
+   "gr": "αυτός θα τραυματίσει"
+  },
+  "subjuntivo": {
+   "es": "que él hiera",
+   "gr": "να τραυματίσει"
+  },
+  "participio": {
+   "es": "herido",
+   "gr": "τραυματισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hervir",
+   "gr": "βράζω"
+  },
+  "presente": {
+   "es": "yo hiervo · él hierve",
+   "gr": "εγώ βράζω · αυτός βράζει"
+  },
+  "indefinido": {
+   "es": "él hirvió",
+   "gr": "αυτός έβρασε"
+  },
+  "imperfecto": {
+   "es": "él hervía",
+   "gr": "αυτός έβραζε"
+  },
+  "futuro": {
+   "es": "él hervirá",
+   "gr": "αυτός θα βράσει"
+  },
+  "subjuntivo": {
+   "es": "que él hierva",
+   "gr": "να βράσει"
+  },
+  "participio": {
+   "es": "hervido",
+   "gr": "βρασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "huir",
+   "gr": "δραπετεύω • το σκάω"
+  },
+  "presente": {
+   "es": "yo huyo · él huye",
+   "gr": "εγώ δραπετεύω · αυτός δραπετεύει"
+  },
+  "indefinido": {
+   "es": "él huyó",
+   "gr": "αυτός δραπέτευσε"
+  },
+  "imperfecto": {
+   "es": "él huía",
+   "gr": "αυτός δραπέτευε"
+  },
+  "futuro": {
+   "es": "él huirá",
+   "gr": "αυτός θα δραπετεύσει"
+  },
+  "subjuntivo": {
+   "es": "que él huya",
+   "gr": "να δραπετεύσει"
+  },
+  "participio": {
+   "es": "huido",
+   "gr": "έχει δραπετεύσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "impedir",
+   "gr": "εμποδίζω • αποτρέπω"
+  },
+  "presente": {
+   "es": "yo impido · él impide",
+   "gr": "εγώ εμποδίζω · αυτός εμποδίζει"
+  },
+  "indefinido": {
+   "es": "él impidió",
+   "gr": "αυτός εμπόδισε"
+  },
+  "imperfecto": {
+   "es": "él impedía",
+   "gr": "αυτός εμπόδιζε"
+  },
+  "futuro": {
+   "es": "él impedirá",
+   "gr": "αυτός θα εμποδίσει"
+  },
+  "subjuntivo": {
+   "es": "que él impida",
+   "gr": "να εμποδίσει"
+  },
+  "participio": {
+   "es": "impedido",
+   "gr": "εμποδισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imprimir",
+   "gr": "εκτυπώνω"
+  },
+  "presente": {
+   "es": "yo imprimo · él imprime",
+   "gr": "εγώ εκτυπώνω · αυτός εκτυπώνει"
+  },
+  "indefinido": {
+   "es": "él imprimió",
+   "gr": "αυτός εκτύπωσε"
+  },
+  "imperfecto": {
+   "es": "él imprimía",
+   "gr": "αυτός εκτύπωνε"
+  },
+  "futuro": {
+   "es": "él imprimirá",
+   "gr": "αυτός θα εκτυπώσει"
+  },
+  "subjuntivo": {
+   "es": "que él imprima",
+   "gr": "να εκτυπώσει"
+  },
+  "participio": {
+   "es": "impreso / imprimido",
+   "gr": "εκτυπωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "incluir",
+   "gr": "συμπεριλαμβάνω • περιλαμβάνω"
+  },
+  "presente": {
+   "es": "yo incluyo · él incluye",
+   "gr": "εγώ συμπεριλαμβάνω · αυτός συμπεριλαμβάνει"
+  },
+  "indefinido": {
+   "es": "él incluyó",
+   "gr": "αυτός συμπεριέλαβε"
+  },
+  "imperfecto": {
+   "es": "él incluía",
+   "gr": "αυτός συμπεριλάμβανε"
+  },
+  "futuro": {
+   "es": "él incluirá",
+   "gr": "αυτός θα συμπεριλάβει"
+  },
+  "subjuntivo": {
+   "es": "que él incluya",
+   "gr": "να συμπεριλάβει"
+  },
+  "participio": {
+   "es": "incluido",
+   "gr": "συμπεριλαμβανόμενος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instituir",
+   "gr": "θεσπίζω • ιδρύω"
+  },
+  "presente": {
+   "es": "yo instituyo · él instituye",
+   "gr": "εγώ θεσπίζω · αυτός θεσπίζει"
+  },
+  "indefinido": {
+   "es": "él instituyó",
+   "gr": "αυτός θέσπισε"
+  },
+  "imperfecto": {
+   "es": "él instituía",
+   "gr": "αυτός θέσπιζε"
+  },
+  "futuro": {
+   "es": "él instituirá",
+   "gr": "αυτός θα θεσπίσει"
+  },
+  "subjuntivo": {
+   "es": "que él instituya",
+   "gr": "να θεσπίσει"
+  },
+  "participio": {
+   "es": "instituido",
+   "gr": "θεσπισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instruir",
+   "gr": "εκπαιδεύω • διδάσκω"
+  },
+  "presente": {
+   "es": "yo instruyo · él instruye",
+   "gr": "εγώ εκπαιδεύω · αυτός εκπαιδεύει"
+  },
+  "indefinido": {
+   "es": "él instruyó",
+   "gr": "αυτός εκπαίδευσε"
+  },
+  "imperfecto": {
+   "es": "él instruía",
+   "gr": "αυτός εκπαίδευε"
+  },
+  "futuro": {
+   "es": "él instruirá",
+   "gr": "αυτός θα εκπαιδεύσει"
+  },
+  "subjuntivo": {
+   "es": "que él instruya",
+   "gr": "να εκπαιδεύσει"
+  },
+  "participio": {
+   "es": "instruido",
+   "gr": "εκπαιδευμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "invertir",
+   "gr": "επενδύω"
+  },
+  "presente": {
+   "es": "yo invierto · él invierte",
+   "gr": "εγώ επενδύω · αυτός επενδύει"
+  },
+  "indefinido": {
+   "es": "él invirtió",
+   "gr": "αυτός επένδυσε"
+  },
+  "imperfecto": {
+   "es": "él invertía",
+   "gr": "αυτός επένδυε"
+  },
+  "futuro": {
+   "es": "él invertirá",
+   "gr": "αυτός θα επενδύσει"
+  },
+  "subjuntivo": {
+   "es": "que él invierta",
+   "gr": "να επενδύσει"
+  },
+  "participio": {
+   "es": "invertido",
+   "gr": "επενδυμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "moler",
+   "gr": "αλέθω"
+  },
+  "presente": {
+   "es": "yo muelo · él muele",
+   "gr": "εγώ αλέθω · αυτός αλέθει"
+  },
+  "indefinido": {
+   "es": "él molió",
+   "gr": "αυτός άλεσε"
+  },
+  "imperfecto": {
+   "es": "él molía",
+   "gr": "αυτός άλεθε"
+  },
+  "futuro": {
+   "es": "él molerá",
+   "gr": "αυτός θα αλέσει"
+  },
+  "subjuntivo": {
+   "es": "que él muela",
+   "gr": "να αλέσει"
+  },
+  "participio": {
+   "es": "molido",
+   "gr": "αλεσμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mover",
+   "gr": "κινώ • μετακινώ"
+  },
+  "presente": {
+   "es": "yo muevo · él mueve",
+   "gr": "εγώ μετακινώ · αυτός μετακινεί"
+  },
+  "indefinido": {
+   "es": "él movió",
+   "gr": "αυτός μετακίνησε"
+  },
+  "imperfecto": {
+   "es": "él movía",
+   "gr": "αυτός μετακινούσε"
+  },
+  "futuro": {
+   "es": "él moverá",
+   "gr": "αυτός θα μετακινήσει"
+  },
+  "subjuntivo": {
+   "es": "que él mueva",
+   "gr": "να μετακινήσει"
+  },
+  "participio": {
+   "es": "movido",
+   "gr": "μετακινημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "negarse",
+   "gr": "αρνούμαι"
+  },
+  "presente": {
+   "es": "yo me niego · él se niega",
+   "gr": "εγώ αρνούμαι · αυτός αρνείται"
+  },
+  "indefinido": {
+   "es": "él se negó",
+   "gr": "αυτός αρνήθηκε"
+  },
+  "imperfecto": {
+   "es": "él se negaba",
+   "gr": "αυτός αρνιόταν"
+  },
+  "futuro": {
+   "es": "él se negará",
+   "gr": "αυτός θα αρνηθεί"
+  },
+  "subjuntivo": {
+   "es": "que él se niegue",
+   "gr": "να αρνηθεί"
+  },
+  "participio": {
+   "es": "negado",
+   "gr": "έχει αρνηθεί"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obedecer",
+   "gr": "υπακούω"
+  },
+  "presente": {
+   "es": "yo obedezco · él obedece",
+   "gr": "εγώ υπακούω · αυτός υπακούει"
+  },
+  "indefinido": {
+   "es": "él obedeció",
+   "gr": "αυτός υπάκουσε"
+  },
+  "imperfecto": {
+   "es": "él obedecía",
+   "gr": "αυτός υπάκουε"
+  },
+  "futuro": {
+   "es": "él obedecerá",
+   "gr": "αυτός θα υπακούσει"
+  },
+  "subjuntivo": {
+   "es": "que él obedezca",
+   "gr": "να υπακούσει"
+  },
+  "participio": {
+   "es": "obedecido",
+   "gr": "έχει υπακούσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obstruir",
+   "gr": "φράζω • μπλοκάρω"
+  },
+  "presente": {
+   "es": "yo obstruyo · él obstruye",
+   "gr": "εγώ φράζω · αυτός φράζει"
+  },
+  "indefinido": {
+   "es": "él obstruyó",
+   "gr": "αυτός έφραξε"
+  },
+  "imperfecto": {
+   "es": "él obstruía",
+   "gr": "αυτός έφραζε"
+  },
+  "futuro": {
+   "es": "él obstruirá",
+   "gr": "αυτός θα φράξει"
+  },
+  "subjuntivo": {
+   "es": "que él obstruya",
+   "gr": "να φράξει"
+  },
+  "participio": {
+   "es": "obstruido",
+   "gr": "φραγμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ofrecer",
+   "gr": "προσφέρω"
+  },
+  "presente": {
+   "es": "yo ofrezco · él ofrece",
+   "gr": "εγώ προσφέρω · αυτός προσφέρει"
+  },
+  "indefinido": {
+   "es": "él ofreció",
+   "gr": "αυτός πρόσφερε"
+  },
+  "imperfecto": {
+   "es": "él ofrecía",
+   "gr": "αυτός πρόσφερε"
+  },
+  "futuro": {
+   "es": "él ofrecerá",
+   "gr": "αυτός θα προσφέρει"
+  },
+  "subjuntivo": {
+   "es": "que él ofrezca",
+   "gr": "να προσφέρει"
+  },
+  "participio": {
+   "es": "ofrecido",
+   "gr": "προσφερμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perecer",
+   "gr": "χάνομαι • πεθαίνω"
+  },
+  "presente": {
+   "es": "yo perezco · él perece",
+   "gr": "εγώ χάνομαι · αυτός χάνεται"
+  },
+  "indefinido": {
+   "es": "él pereció",
+   "gr": "αυτός χάθηκε"
+  },
+  "imperfecto": {
+   "es": "él perecía",
+   "gr": "αυτός χανόταν"
+  },
+  "futuro": {
+   "es": "él perecerá",
+   "gr": "αυτός θα χαθεί"
+  },
+  "subjuntivo": {
+   "es": "que él perezca",
+   "gr": "να χαθεί"
+  },
+  "participio": {
+   "es": "perecido",
+   "gr": "χαμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "permanecer",
+   "gr": "παραμένω"
+  },
+  "presente": {
+   "es": "yo permanezco · él permanece",
+   "gr": "εγώ παραμένω · αυτός παραμένει"
+  },
+  "indefinido": {
+   "es": "él permaneció",
+   "gr": "αυτός παρέμεινε"
+  },
+  "imperfecto": {
+   "es": "él permanecía",
+   "gr": "αυτός παρέμενε"
+  },
+  "futuro": {
+   "es": "él permanecerá",
+   "gr": "αυτός θα παραμείνει"
+  },
+  "subjuntivo": {
+   "es": "que él permanezca",
+   "gr": "να παραμείνει"
+  },
+  "participio": {
+   "es": "permanecido",
+   "gr": "έχει παραμείνει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perseguir",
+   "gr": "καταδιώκω • επιδιώκω"
+  },
+  "presente": {
+   "es": "yo persigo · él persigue",
+   "gr": "εγώ καταδιώκω · αυτός καταδιώκει"
+  },
+  "indefinido": {
+   "es": "él persiguió",
+   "gr": "αυτός καταδίωξε"
+  },
+  "imperfecto": {
+   "es": "él perseguía",
+   "gr": "αυτός καταδίωκε"
+  },
+  "futuro": {
+   "es": "él perseguirá",
+   "gr": "αυτός θα καταδιώξει"
+  },
+  "subjuntivo": {
+   "es": "que él persiga",
+   "gr": "να καταδιώξει"
+  },
+  "participio": {
+   "es": "perseguido",
+   "gr": "καταδιωκόμενος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "preferir",
+   "gr": "προτιμώ"
+  },
+  "presente": {
+   "es": "yo prefiero · él prefiere",
+   "gr": "εγώ προτιμώ · αυτός προτιμά"
+  },
+  "indefinido": {
+   "es": "él prefirió",
+   "gr": "αυτός προτίμησε"
+  },
+  "imperfecto": {
+   "es": "él prefería",
+   "gr": "αυτός προτιμούσε"
+  },
+  "futuro": {
+   "es": "él preferirá",
+   "gr": "αυτός θα προτιμήσει"
+  },
+  "subjuntivo": {
+   "es": "que él prefiera",
+   "gr": "να προτιμήσει"
+  },
+  "participio": {
+   "es": "preferido",
+   "gr": "έχει προτιμήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prever",
+   "gr": "προβλέπω"
+  },
+  "presente": {
+   "es": "yo preveo · él prevé",
+   "gr": "εγώ προβλέπω · αυτός προβλέπει"
+  },
+  "indefinido": {
+   "es": "él previó",
+   "gr": "αυτός προέβλεψε"
+  },
+  "imperfecto": {
+   "es": "él preveía",
+   "gr": "αυτός προέβλεπε"
+  },
+  "futuro": {
+   "es": "él preverá",
+   "gr": "αυτός θα προβλέψει"
+  },
+  "subjuntivo": {
+   "es": "que él prevea",
+   "gr": "να προβλέψει"
+  },
+  "participio": {
+   "es": "previsto",
+   "gr": "προβλεπόμενος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "producir",
+   "gr": "παράγω"
+  },
+  "presente": {
+   "es": "yo produzco · él produce",
+   "gr": "εγώ παράγω · αυτός παράγει"
+  },
+  "indefinido": {
+   "es": "él produjo",
+   "gr": "αυτός παρήγαγε"
+  },
+  "imperfecto": {
+   "es": "él producía",
+   "gr": "αυτός παρήγε"
+  },
+  "futuro": {
+   "es": "él producirá",
+   "gr": "αυτός θα παραγάγει"
+  },
+  "subjuntivo": {
+   "es": "que él produzca",
+   "gr": "να παραγάγει"
+  },
+  "participio": {
+   "es": "producido",
+   "gr": "έχει παραγάγει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "promover",
+   "gr": "προωθώ • προάγω"
+  },
+  "presente": {
+   "es": "yo promuevo · él promueve",
+   "gr": "εγώ προωθώ · αυτός προωθεί"
+  },
+  "indefinido": {
+   "es": "él promovió",
+   "gr": "αυτός προώθησε"
+  },
+  "imperfecto": {
+   "es": "él promovía",
+   "gr": "αυτός προωθούσε"
+  },
+  "futuro": {
+   "es": "él promoverá",
+   "gr": "αυτός θα προωθήσει"
+  },
+  "subjuntivo": {
+   "es": "que él promueva",
+   "gr": "να προωθήσει"
+  },
+  "participio": {
+   "es": "promovido",
+   "gr": "έχει προωθήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "proponer",
+   "gr": "προτείνω"
+  },
+  "presente": {
+   "es": "yo propongo · él propone",
+   "gr": "εγώ προτείνω · αυτός προτείνει"
+  },
+  "indefinido": {
+   "es": "él propuso",
+   "gr": "αυτός πρότεινε"
+  },
+  "imperfecto": {
+   "es": "él proponía",
+   "gr": "αυτός πρότεινε"
+  },
+  "futuro": {
+   "es": "él propondrá",
+   "gr": "αυτός θα προτείνει"
+  },
+  "subjuntivo": {
+   "es": "que él proponga",
+   "gr": "να προτείνει"
+  },
+  "participio": {
+   "es": "propuesto",
+   "gr": "προτεινόμενος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "quebrar",
+   "gr": "σπάζω • χρεοκοπώ"
+  },
+  "presente": {
+   "es": "yo quiebro · él quiebra",
+   "gr": "εγώ σπάζω · αυτός σπάζει"
+  },
+  "indefinido": {
+   "es": "él quebró",
+   "gr": "αυτός έσπασε"
+  },
+  "imperfecto": {
+   "es": "él quebraba",
+   "gr": "αυτός έσπαζε"
+  },
+  "futuro": {
+   "es": "él quebrará",
+   "gr": "αυτός θα σπάσει"
+  },
+  "subjuntivo": {
+   "es": "que él quiebre",
+   "gr": "να σπάσει"
+  },
+  "participio": {
+   "es": "quebrado",
+   "gr": "σπασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reducir",
+   "gr": "μειώνω"
+  },
+  "presente": {
+   "es": "yo reduzco · él reduce",
+   "gr": "εγώ μειώνω · αυτός μειώνει"
+  },
+  "indefinido": {
+   "es": "él redujo",
+   "gr": "αυτός μείωσε"
+  },
+  "imperfecto": {
+   "es": "él reducía",
+   "gr": "αυτός μείωνε"
+  },
+  "futuro": {
+   "es": "él reducirá",
+   "gr": "αυτός θα μειώσει"
+  },
+  "subjuntivo": {
+   "es": "que él reduzca",
+   "gr": "να μειώσει"
+  },
+  "participio": {
+   "es": "reducido",
+   "gr": "μειωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reforzar",
+   "gr": "ενισχύω"
+  },
+  "presente": {
+   "es": "yo refuerzo · él refuerza",
+   "gr": "εγώ ενισχύω · αυτός ενισχύει"
+  },
+  "indefinido": {
+   "es": "él reforzó",
+   "gr": "αυτός ενίσχυσε"
+  },
+  "imperfecto": {
+   "es": "él reforzaba",
+   "gr": "αυτός ενίσχυε"
+  },
+  "futuro": {
+   "es": "él reforzará",
+   "gr": "αυτός θα ενισχύσει"
+  },
+  "subjuntivo": {
+   "es": "que él refuerce",
+   "gr": "να ενισχύσει"
+  },
+  "participio": {
+   "es": "reforzado",
+   "gr": "ενισχυμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "relucir",
+   "gr": "αστράφτω • λαμπυρίζω"
+  },
+  "presente": {
+   "es": "yo reluzco · él reluce",
+   "gr": "εγώ αστράφτω · αυτό αστράφτει"
+  },
+  "indefinido": {
+   "es": "él relució",
+   "gr": "αυτό άστραψε"
+  },
+  "imperfecto": {
+   "es": "él relucía",
+   "gr": "αυτό άστραφτε"
+  },
+  "futuro": {
+   "es": "él relucirá",
+   "gr": "αυτό θα αστράψει"
+  },
+  "subjuntivo": {
+   "es": "que él reluzca",
+   "gr": "να αστράψει"
+  },
+  "participio": {
+   "es": "relucido",
+   "gr": "έχει αστράψει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remendar",
+   "gr": "μπαλώνω"
+  },
+  "presente": {
+   "es": "yo remiendo · él remienda",
+   "gr": "εγώ μπαλώνω · αυτός μπαλώνει"
+  },
+  "indefinido": {
+   "es": "él remendó",
+   "gr": "αυτός μπάλωσε"
+  },
+  "imperfecto": {
+   "es": "él remendaba",
+   "gr": "αυτός μπάλωνε"
+  },
+  "futuro": {
+   "es": "él remendará",
+   "gr": "αυτός θα μπαλώσει"
+  },
+  "subjuntivo": {
+   "es": "que él remiende",
+   "gr": "να μπαλώσει"
+  },
+  "participio": {
+   "es": "remendado",
+   "gr": "μπαλωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "renovar",
+   "gr": "ανανεώνω • ανακαινίζω"
+  },
+  "presente": {
+   "es": "yo renuevo · él renueva",
+   "gr": "εγώ ανανεώνω · αυτός ανανεώνει"
+  },
+  "indefinido": {
+   "es": "él renovó",
+   "gr": "αυτός ανανέωσε"
+  },
+  "imperfecto": {
+   "es": "él renovaba",
+   "gr": "αυτός ανανέωνε"
+  },
+  "futuro": {
+   "es": "él renovará",
+   "gr": "αυτός θα ανανεώσει"
+  },
+  "subjuntivo": {
+   "es": "que él renueve",
+   "gr": "να ανανεώσει"
+  },
+  "participio": {
+   "es": "renovado",
+   "gr": "ανανεωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reproducir",
+   "gr": "αναπαράγω"
+  },
+  "presente": {
+   "es": "yo reproduzco · él reproduce",
+   "gr": "εγώ αναπαράγω · αυτός αναπαράγει"
+  },
+  "indefinido": {
+   "es": "él reprodujo",
+   "gr": "αυτός αναπαρήγαγε"
+  },
+  "imperfecto": {
+   "es": "él reproducía",
+   "gr": "αυτός αναπαρήγε"
+  },
+  "futuro": {
+   "es": "él reproducirá",
+   "gr": "αυτός θα αναπαραγάγει"
+  },
+  "subjuntivo": {
+   "es": "que él reproduzca",
+   "gr": "να αναπαραγάγει"
+  },
+  "participio": {
+   "es": "reproducido",
+   "gr": "έχει αναπαραγάγει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "requerir",
+   "gr": "απαιτώ"
+  },
+  "presente": {
+   "es": "yo requiero · él requiere",
+   "gr": "εγώ απαιτώ · αυτός απαιτεί"
+  },
+  "indefinido": {
+   "es": "él requirió",
+   "gr": "αυτός απαίτησε"
+  },
+  "imperfecto": {
+   "es": "él requería",
+   "gr": "αυτός απαιτούσε"
+  },
+  "futuro": {
+   "es": "él requerirá",
+   "gr": "αυτός θα απαιτήσει"
+  },
+  "subjuntivo": {
+   "es": "que él requiera",
+   "gr": "να απαιτήσει"
+  },
+  "participio": {
+   "es": "requerido",
+   "gr": "απαιτούμενος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resolver",
+   "gr": "λύνω • επιλύω"
+  },
+  "presente": {
+   "es": "yo resuelvo · él resuelve",
+   "gr": "εγώ λύνω · αυτός λύνει"
+  },
+  "indefinido": {
+   "es": "él resolvió",
+   "gr": "αυτός έλυσε"
+  },
+  "imperfecto": {
+   "es": "él resolvía",
+   "gr": "αυτός έλυνε"
+  },
+  "futuro": {
+   "es": "él resolverá",
+   "gr": "αυτός θα λύσει"
+  },
+  "subjuntivo": {
+   "es": "que él resuelva",
+   "gr": "να λύσει"
+  },
+  "participio": {
+   "es": "resuelto",
+   "gr": "λυμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resonar",
+   "gr": "αντηχώ"
+  },
+  "presente": {
+   "es": "yo resueno · él resuena",
+   "gr": "εγώ αντηχώ · αυτό αντηχεί"
+  },
+  "indefinido": {
+   "es": "él resonó",
+   "gr": "αυτό αντήχησε"
+  },
+  "imperfecto": {
+   "es": "él resonaba",
+   "gr": "αυτό αντηχούσε"
+  },
+  "futuro": {
+   "es": "él resonará",
+   "gr": "αυτό θα αντηχήσει"
+  },
+  "subjuntivo": {
+   "es": "que él resuene",
+   "gr": "να αντηχήσει"
+  },
+  "participio": {
+   "es": "resonado",
+   "gr": "έχει αντηχήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reunir",
+   "gr": "συγκεντρώνω • μαζεύω"
+  },
+  "presente": {
+   "es": "yo reúno · él reúne",
+   "gr": "εγώ συγκεντρώνω · αυτός συγκεντρώνει"
+  },
+  "indefinido": {
+   "es": "él reunió",
+   "gr": "αυτός συγκέντρωσε"
+  },
+  "imperfecto": {
+   "es": "él reunía",
+   "gr": "αυτός συγκέντρωνε"
+  },
+  "futuro": {
+   "es": "él reunirá",
+   "gr": "αυτός θα συγκεντρώσει"
+  },
+  "subjuntivo": {
+   "es": "que él reúna",
+   "gr": "να συγκεντρώσει"
+  },
+  "participio": {
+   "es": "reunido",
+   "gr": "συγκεντρωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reñir",
+   "gr": "μαλώνω"
+  },
+  "presente": {
+   "es": "yo riño · él riñe",
+   "gr": "εγώ μαλώνω · αυτός μαλώνει"
+  },
+  "indefinido": {
+   "es": "él riñó",
+   "gr": "αυτός μάλωσε"
+  },
+  "imperfecto": {
+   "es": "él reñía",
+   "gr": "αυτός μάλωνε"
+  },
+  "futuro": {
+   "es": "él reñirá",
+   "gr": "αυτός θα μαλώσει"
+  },
+  "subjuntivo": {
+   "es": "que él riña",
+   "gr": "να μαλώσει"
+  },
+  "participio": {
+   "es": "reñido",
+   "gr": "μαλωμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rodar",
+   "gr": "κυλώ • γυρίζω (ταινία)"
+  },
+  "presente": {
+   "es": "yo ruedo · él rueda",
+   "gr": "εγώ κυλώ · αυτό κυλά"
+  },
+  "indefinido": {
+   "es": "él rodó",
+   "gr": "αυτό κύλησε"
+  },
+  "imperfecto": {
+   "es": "él rodaba",
+   "gr": "αυτό κυλούσε"
+  },
+  "futuro": {
+   "es": "él rodará",
+   "gr": "αυτό θα κυλήσει"
+  },
+  "subjuntivo": {
+   "es": "que él ruede",
+   "gr": "να κυλήσει"
+  },
+  "participio": {
+   "es": "rodado",
+   "gr": "γυρισμένος (για ταινία)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "roer",
+   "gr": "ροκανίζω"
+  },
+  "presente": {
+   "es": "yo roo · él roe",
+   "gr": "εγώ ροκανίζω · αυτός ροκανίζει"
+  },
+  "indefinido": {
+   "es": "él royó",
+   "gr": "αυτός ροκάνισε"
+  },
+  "imperfecto": {
+   "es": "él roía",
+   "gr": "αυτός ροκάνιζε"
+  },
+  "futuro": {
+   "es": "él roerá",
+   "gr": "αυτός θα ροκανίσει"
+  },
+  "subjuntivo": {
+   "es": "que él roa",
+   "gr": "να ροκανίσει"
+  },
+  "participio": {
+   "es": "roído",
+   "gr": "ροκανισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "romper",
+   "gr": "σπάω • σκίζω"
+  },
+  "presente": {
+   "es": "yo rompo · él rompe",
+   "gr": "εγώ σπάω · αυτός σπάει"
+  },
+  "indefinido": {
+   "es": "él rompió",
+   "gr": "αυτός έσπασε"
+  },
+  "imperfecto": {
+   "es": "él rompía",
+   "gr": "αυτός έσπαγε"
+  },
+  "futuro": {
+   "es": "él romperá",
+   "gr": "αυτός θα σπάσει"
+  },
+  "subjuntivo": {
+   "es": "que él rompa",
+   "gr": "να σπάσει"
+  },
+  "participio": {
+   "es": "roto",
+   "gr": "σπασμένος • σκισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "satisfacer",
+   "gr": "ικανοποιώ"
+  },
+  "presente": {
+   "es": "yo satisfago · él satisface",
+   "gr": "εγώ ικανοποιώ · αυτός ικανοποιεί"
+  },
+  "indefinido": {
+   "es": "él satisfizo",
+   "gr": "αυτός ικανοποίησε"
+  },
+  "imperfecto": {
+   "es": "él satisfacía",
+   "gr": "αυτός ικανοποιούσε"
+  },
+  "futuro": {
+   "es": "él satisfará",
+   "gr": "αυτός θα ικανοποιήσει"
+  },
+  "subjuntivo": {
+   "es": "que él satisfaga",
+   "gr": "να ικανοποιήσει"
+  },
+  "participio": {
+   "es": "satisfecho",
+   "gr": "ικανοποιημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "segar",
+   "gr": "θερίζω • κουρεύω (γρασίδι)"
+  },
+  "presente": {
+   "es": "yo siego · él siega",
+   "gr": "εγώ θερίζω · αυτός θερίζει"
+  },
+  "indefinido": {
+   "es": "él segó",
+   "gr": "αυτός θέρισε"
+  },
+  "imperfecto": {
+   "es": "él segaba",
+   "gr": "αυτός θέριζε"
+  },
+  "futuro": {
+   "es": "él segará",
+   "gr": "αυτός θα θερίσει"
+  },
+  "subjuntivo": {
+   "es": "que él siegue",
+   "gr": "να θερίσει"
+  },
+  "participio": {
+   "es": "segado",
+   "gr": "θερισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sembrar",
+   "gr": "σπέρνω"
+  },
+  "presente": {
+   "es": "yo siembro · él siembra",
+   "gr": "εγώ σπέρνω · αυτός σπέρνει"
+  },
+  "indefinido": {
+   "es": "él sembró",
+   "gr": "αυτός έσπειρε"
+  },
+  "imperfecto": {
+   "es": "él sembraba",
+   "gr": "αυτός έσπερνε"
+  },
+  "futuro": {
+   "es": "él sembrará",
+   "gr": "αυτός θα σπείρει"
+  },
+  "subjuntivo": {
+   "es": "que él siembre",
+   "gr": "να σπείρει"
+  },
+  "participio": {
+   "es": "sembrado",
+   "gr": "σπαρμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sobresalir",
+   "gr": "ξεχωρίζω • προεξέχω"
+  },
+  "presente": {
+   "es": "yo sobresalgo · él sobresale",
+   "gr": "εγώ ξεχωρίζω · αυτός ξεχωρίζει"
+  },
+  "indefinido": {
+   "es": "él sobresalió",
+   "gr": "αυτός ξεχώρισε"
+  },
+  "imperfecto": {
+   "es": "él sobresalía",
+   "gr": "αυτός ξεχώριζε"
+  },
+  "futuro": {
+   "es": "él sobresaldrá",
+   "gr": "αυτός θα ξεχωρίσει"
+  },
+  "subjuntivo": {
+   "es": "que él sobresalga",
+   "gr": "να ξεχωρίσει"
+  },
+  "participio": {
+   "es": "sobresalido",
+   "gr": "έχει ξεχωρίσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soltar",
+   "gr": "αφήνω • ελευθερώνω"
+  },
+  "presente": {
+   "es": "yo suelto · él suelta",
+   "gr": "εγώ αφήνω · αυτός αφήνει"
+  },
+  "indefinido": {
+   "es": "él soltó",
+   "gr": "αυτός άφησε"
+  },
+  "imperfecto": {
+   "es": "él soltaba",
+   "gr": "αυτός άφηνε"
+  },
+  "futuro": {
+   "es": "él soltará",
+   "gr": "αυτός θα αφήσει"
+  },
+  "subjuntivo": {
+   "es": "que él suelte",
+   "gr": "να αφήσει"
+  },
+  "participio": {
+   "es": "soltado",
+   "gr": "αφημένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sugerir",
+   "gr": "υποδεικνύω • προτείνω"
+  },
+  "presente": {
+   "es": "yo sugiero · él sugiere",
+   "gr": "εγώ υποδεικνύω · αυτός υποδεικνύει"
+  },
+  "indefinido": {
+   "es": "él sugirió",
+   "gr": "αυτός υπέδειξε"
+  },
+  "imperfecto": {
+   "es": "él sugería",
+   "gr": "αυτός υπεδείκνυε"
+  },
+  "futuro": {
+   "es": "él sugerirá",
+   "gr": "αυτός θα υποδείξει"
+  },
+  "subjuntivo": {
+   "es": "que él sugiera",
+   "gr": "να υποδείξει"
+  },
+  "participio": {
+   "es": "sugerido",
+   "gr": "έχει υποδείξει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "suscribirse",
+   "gr": "γίνομαι συνδρομητής • εγγράφομαι"
+  },
+  "presente": {
+   "es": "yo me suscribo · él se suscribe",
+   "gr": "εγώ γίνομαι συνδρομητής · αυτός γίνεται συνδρομητής"
+  },
+  "indefinido": {
+   "es": "él se suscribió",
+   "gr": "αυτός έγινε συνδρομητής"
+  },
+  "imperfecto": {
+   "es": "él se suscribía",
+   "gr": "αυτός γινόταν συνδρομητής"
+  },
+  "futuro": {
+   "es": "él se suscribirá",
+   "gr": "αυτός θα γίνει συνδρομητής"
+  },
+  "subjuntivo": {
+   "es": "que él se suscriba",
+   "gr": "να γίνει συνδρομητής"
+  },
+  "participio": {
+   "es": "suscrito",
+   "gr": "εγγεγραμμένος (συνδρομητής)"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sustituir",
+   "gr": "αντικαθιστώ"
+  },
+  "presente": {
+   "es": "yo sustituyo · él sustituye",
+   "gr": "εγώ αντικαθιστώ · αυτός αντικαθιστά"
+  },
+  "indefinido": {
+   "es": "él sustituyó",
+   "gr": "αυτός αντικατέστησε"
+  },
+  "imperfecto": {
+   "es": "él sustituía",
+   "gr": "αυτός αντικαθιστούσε"
+  },
+  "futuro": {
+   "es": "él sustituirá",
+   "gr": "αυτός θα αντικαταστήσει"
+  },
+  "subjuntivo": {
+   "es": "que él sustituya",
+   "gr": "να αντικαταστήσει"
+  },
+  "participio": {
+   "es": "sustituido",
+   "gr": "έχει αντικαταστήσει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "temblar",
+   "gr": "τρέμω"
+  },
+  "presente": {
+   "es": "yo tiemblo · él tiembla",
+   "gr": "εγώ τρέμω · αυτός τρέμει"
+  },
+  "indefinido": {
+   "es": "él tembló",
+   "gr": "αυτός έτρεμε"
+  },
+  "imperfecto": {
+   "es": "él temblaba",
+   "gr": "αυτός έτρεμε"
+  },
+  "futuro": {
+   "es": "él temblará",
+   "gr": "αυτός θα τρέμει"
+  },
+  "subjuntivo": {
+   "es": "que él tiemble",
+   "gr": "να τρέμει"
+  },
+  "participio": {
+   "es": "temblado",
+   "gr": "τρέμοντας"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tentar",
+   "gr": "δελεάζω • πειράζω"
+  },
+  "presente": {
+   "es": "yo tiento · él tienta",
+   "gr": "εγώ δελεάζω · αυτός δελεάζει"
+  },
+  "indefinido": {
+   "es": "él tentó",
+   "gr": "αυτός δελέασε"
+  },
+  "imperfecto": {
+   "es": "él tentaba",
+   "gr": "αυτός δελέαζε"
+  },
+  "futuro": {
+   "es": "él tentará",
+   "gr": "αυτός θα δελεάσει"
+  },
+  "subjuntivo": {
+   "es": "que él tiente",
+   "gr": "να δελεάσει"
+  },
+  "participio": {
+   "es": "tentado",
+   "gr": "δελεασμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "torcer",
+   "gr": "στρίβω • στραβώνω"
+  },
+  "presente": {
+   "es": "yo tuerzo · él tuerce",
+   "gr": "εγώ στρίβω · αυτός στρίβει"
+  },
+  "indefinido": {
+   "es": "él torció",
+   "gr": "αυτός έστριψε"
+  },
+  "imperfecto": {
+   "es": "él torcía",
+   "gr": "αυτός έστριβε"
+  },
+  "futuro": {
+   "es": "él torcerá",
+   "gr": "αυτός θα στρίψει"
+  },
+  "subjuntivo": {
+   "es": "que él tuerza",
+   "gr": "να στρίψει"
+  },
+  "participio": {
+   "es": "torcido",
+   "gr": "στριμμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tostar",
+   "gr": "φρυγανίζω • καβουρδίζω"
+  },
+  "presente": {
+   "es": "yo tuesto · él tuesta",
+   "gr": "εγώ φρυγανίζω · αυτός φρυγανίζει"
+  },
+  "indefinido": {
+   "es": "él tostó",
+   "gr": "αυτός φρυγάνισε"
+  },
+  "imperfecto": {
+   "es": "él tostaba",
+   "gr": "αυτός φρυγάνιζε"
+  },
+  "futuro": {
+   "es": "él tostará",
+   "gr": "αυτός θα φρυγανίσει"
+  },
+  "subjuntivo": {
+   "es": "que él tueste",
+   "gr": "να φρυγανίσει"
+  },
+  "participio": {
+   "es": "tostado",
+   "gr": "φρυγανισμένος • καβουρδισμένος"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tropezar",
+   "gr": "σκοντάφτω"
+  },
+  "presente": {
+   "es": "yo tropiezo · él tropieza",
+   "gr": "εγώ σκοντάφτω · αυτός σκοντάφτει"
+  },
+  "indefinido": {
+   "es": "él tropezó",
+   "gr": "αυτός σκόνταψε"
+  },
+  "imperfecto": {
+   "es": "él tropezaba",
+   "gr": "αυτός σκόνταφτε"
+  },
+  "futuro": {
+   "es": "él tropezará",
+   "gr": "αυτός θα σκοντάψει"
+  },
+  "subjuntivo": {
+   "es": "que él tropiece",
+   "gr": "να σκοντάψει"
+  },
+  "participio": {
+   "es": "tropezado",
+   "gr": "έχει σκοντάψει"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volcar",
+   "gr": "αναποδογυρίζω"
+  },
+  "presente": {
+   "es": "yo vuelco · él vuelca",
+   "gr": "εγώ αναποδογυρίζω · αυτός αναποδογυρίζει"
+  },
+  "indefinido": {
+   "es": "él volcó",
+   "gr": "αυτός αναποδογύρισε"
+  },
+  "imperfecto": {
+   "es": "él volcaba",
+   "gr": "αυτός αναποδογύριζε"
+  },
+  "futuro": {
+   "es": "él volcará",
+   "gr": "αυτός θα αναποδογυρίσει"
+  },
+  "subjuntivo": {
+   "es": "que él vuelque",
+   "gr": "να αναποδογυρίσει"
+  },
+  "participio": {
+   "es": "volcado",
+   "gr": "αναποδογυρισμένος"
+  }
+ }
+]
