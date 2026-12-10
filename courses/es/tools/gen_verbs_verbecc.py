@@ -12,6 +12,23 @@ logging.disable(logging.CRITICAL)
 from verbecc import CompleteConjugator
 l = sys.argv[1]
 cg = CompleteConjugator(lang=l)
+if l == 'fr':
+    # FR stils kā data/fr/verbs.js: „je … · il …”, passé simple „il écrivit”, „il écrivait”, „il écrira”, „qu'il écrive”, „écrit”.
+    # Atgriezeniskie: spec 3. kolonnā „se lever” (verbecc konjugē ar se/s'); participe bez „étant”. SPECIAL/IMP rindas — ar roku.
+    def c3(m, mood, tense, pr='il'):
+        for x in m[mood][tense]:
+            if x.get('pr') == pr: return x['c'][0]
+        return '?'  # defektīvs (piem. dissoudre bez passé simple) — ar roku
+    for line in open(sys.argv[2], encoding='utf-8'):
+        p = line.rstrip('\n').split('\t'); es, disp, v = p[:3]
+        if v in ('SPECIAL', 'IMP'):
+            print('\t'.join([es, disp] + ['?'] * 6)); continue
+        m = json.loads(cg.conjugate(v).to_json())['moods']
+        part = m['participe']['participe-passé'][0]['c'][0].replace('étant ', '')
+        row = [f"{c3(m, 'indicatif', 'présent', 'je')} · {c3(m, 'indicatif', 'présent')}", c3(m, 'indicatif', 'passé-simple'),
+               c3(m, 'indicatif', 'imparfait'), c3(m, 'indicatif', 'futur-simple'), c3(m, 'subjonctif', 'présent'), part]
+        print('\t'.join([es, disp] + row))
+    sys.exit()
 T = {'pt': dict(pr=('indicativo', 'presente'), perf=('indicativo', 'pretérito-perfeito'), imp=('indicativo', 'pretérito-imperfeito'),
                 fut=('indicativo', 'futuro-do-presente'), conj=('subjuntivo', 'presente'), part=('particípio', 'particípio'),
                 p1='eu', p3='ele', que='que ele', refl=('me', 'se'))}[l]

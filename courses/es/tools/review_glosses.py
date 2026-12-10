@@ -15,7 +15,7 @@ for f in F:
     k = f['iemesls'].split(';')[0].split(' (')[0].strip()
     grp.setdefault(k, []).append(f)
 e = html.escape
-NAME = {'lv': 'latviešu', 'en': 'angļu', 'de': 'vācu', 'ru': 'krievu', 'uk': 'ukraiņu', 'pl': 'poļu', 'cs': 'čehu', 'sk': 'slovāku', 'hr': 'horvātu', 'sr': 'serbu', 'bs': 'bosniešu', 'sl': 'slovēņu', 'bg': 'bulgāru', 'mk': 'maķedoniešu', 'gr': 'grieķu', 'tr': 'turku', 'fi': 'somu', 'sv': 'zviedru', 'da': 'dāņu', 'nb': 'norvēģu (bukmols)', 'nn': 'norvēģu (nīnoršks)', 'nl': 'nīderlandiešu', 'is': 'islandiešu', 'lt': 'lietuviešu', 'et': 'igauņu', 'hu': 'ungāru', 'ro': 'rumāņu', 'pt': 'portugāļu', 'it': 'itāļu'}.get(lang, lang.upper())
+NAME = {'lv': 'latviešu', 'en': 'angļu', 'de': 'vācu', 'ru': 'krievu', 'uk': 'ukraiņu', 'pl': 'poļu', 'cs': 'čehu', 'sk': 'slovāku', 'hr': 'horvātu', 'sr': 'serbu', 'bs': 'bosniešu', 'sl': 'slovēņu', 'bg': 'bulgāru', 'mk': 'maķedoniešu', 'gr': 'grieķu', 'tr': 'turku', 'fi': 'somu', 'sv': 'zviedru', 'da': 'dāņu', 'nb': 'norvēģu (bukmols)', 'nn': 'norvēģu (nīnoršks)', 'nl': 'nīderlandiešu', 'is': 'islandiešu', 'lt': 'lietuviešu', 'et': 'igauņu', 'hu': 'ungāru', 'ro': 'rumāņu', 'pt': 'portugāļu', 'it': 'itāļu', 'fr': 'franču'}.get(lang, lang.upper())
 h = ['<!DOCTYPE html><html lang="lv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
      f'<title>Spāņu kurss — {lang.upper()} glosu labojumi</title><style>body{{font-family:system-ui,sans-serif;margin:16px;line-height:1.4;color:#222}}',
      'h1{font-size:1.3em}h2{font-size:1.05em;margin-top:28px;border-bottom:1px solid #ccc}table{border-collapse:collapse;width:100%;font-size:.92em}',
