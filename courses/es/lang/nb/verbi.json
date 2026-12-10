@@ -1,0 +1,6302 @@
+[
+ {
+  "infinitivo": {
+   "es": "haber",
+   "nb": "å ha (hjelpeverb) • å være (det er)"
+  },
+  "presente": {
+   "es": "yo he · él hay",
+   "nb": "jeg har (+ partisipp) · det er"
+  },
+  "indefinido": {
+   "es": "él hubo",
+   "nb": "det var"
+  },
+  "imperfecto": {
+   "es": "él había",
+   "nb": "det var"
+  },
+  "futuro": {
+   "es": "él habrá",
+   "nb": "det kommer til å være"
+  },
+  "subjuntivo": {
+   "es": "que él haya",
+   "nb": "at det er"
+  },
+  "participio": {
+   "es": "habido",
+   "nb": "hatt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abrir",
+   "nb": "å åpne"
+  },
+  "presente": {
+   "es": "yo abro · él abre",
+   "nb": "jeg åpner · han åpner"
+  },
+  "indefinido": {
+   "es": "él abrió",
+   "nb": "han åpnet"
+  },
+  "imperfecto": {
+   "es": "él abría",
+   "nb": "han holdt på å åpne"
+  },
+  "futuro": {
+   "es": "él abrirá",
+   "nb": "han kommer til å åpne"
+  },
+  "subjuntivo": {
+   "es": "que él abra",
+   "nb": "at han åpner"
+  },
+  "participio": {
+   "es": "abierto",
+   "nb": "åpnet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "agradecer",
+   "nb": "å takke • å være takknemlig for"
+  },
+  "presente": {
+   "es": "yo agradezco · él agradece",
+   "nb": "jeg takker · han takker"
+  },
+  "indefinido": {
+   "es": "él agradeció",
+   "nb": "han takket"
+  },
+  "imperfecto": {
+   "es": "él agradecía",
+   "nb": "han holdt på å takke"
+  },
+  "futuro": {
+   "es": "él agradecerá",
+   "nb": "han kommer til å takke"
+  },
+  "subjuntivo": {
+   "es": "que él agradezca",
+   "nb": "at han takker"
+  },
+  "participio": {
+   "es": "agradecido",
+   "nb": "takket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cerrar",
+   "nb": "å lukke • å stenge"
+  },
+  "presente": {
+   "es": "yo cierro · él cierra",
+   "nb": "jeg lukker · han lukker"
+  },
+  "indefinido": {
+   "es": "él cerró",
+   "nb": "han lukket"
+  },
+  "imperfecto": {
+   "es": "él cerraba",
+   "nb": "han holdt på å lukke"
+  },
+  "futuro": {
+   "es": "él cerrará",
+   "nb": "han kommer til å lukke"
+  },
+  "subjuntivo": {
+   "es": "que él cierre",
+   "nb": "at han lukker"
+  },
+  "participio": {
+   "es": "cerrado",
+   "nb": "lukket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comenzar",
+   "nb": "å begynne • å innlede"
+  },
+  "presente": {
+   "es": "yo comienzo · él comienza",
+   "nb": "jeg begynner · han begynner"
+  },
+  "indefinido": {
+   "es": "él comenzó",
+   "nb": "han begynte"
+  },
+  "imperfecto": {
+   "es": "él comenzaba",
+   "nb": "han holdt på å begynne"
+  },
+  "futuro": {
+   "es": "él comenzará",
+   "nb": "han kommer til å begynne"
+  },
+  "subjuntivo": {
+   "es": "que él comience",
+   "nb": "at han begynner"
+  },
+  "participio": {
+   "es": "comenzado",
+   "nb": "begynt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comer",
+   "nb": "å spise"
+  },
+  "presente": {
+   "es": "yo como · él come",
+   "nb": "jeg spiser · han spiser"
+  },
+  "indefinido": {
+   "es": "él comió",
+   "nb": "han spiste"
+  },
+  "imperfecto": {
+   "es": "él comía",
+   "nb": "han holdt på å spise"
+  },
+  "futuro": {
+   "es": "él comerá",
+   "nb": "han kommer til å spise"
+  },
+  "subjuntivo": {
+   "es": "que él coma",
+   "nb": "at han spiser"
+  },
+  "participio": {
+   "es": "comido",
+   "nb": "spist"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conocer",
+   "nb": "å kjenne • å bli kjent med"
+  },
+  "presente": {
+   "es": "yo conozco · él conoce",
+   "nb": "jeg kjenner · han kjenner"
+  },
+  "indefinido": {
+   "es": "él conoció",
+   "nb": "han ble kjent med"
+  },
+  "imperfecto": {
+   "es": "él conocía",
+   "nb": "han kjente"
+  },
+  "futuro": {
+   "es": "él conocerá",
+   "nb": "han kommer til å kjenne"
+  },
+  "subjuntivo": {
+   "es": "que él conozca",
+   "nb": "at han kjenner"
+  },
+  "participio": {
+   "es": "conocido",
+   "nb": "kjent"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conseguir",
+   "nb": "å få tak i • å oppnå"
+  },
+  "presente": {
+   "es": "yo consigo · él consigue",
+   "nb": "jeg får tak i · han får tak i"
+  },
+  "indefinido": {
+   "es": "él consiguió",
+   "nb": "han fikk tak i"
+  },
+  "imperfecto": {
+   "es": "él conseguía",
+   "nb": "han holdt på å få tak i"
+  },
+  "futuro": {
+   "es": "él conseguirá",
+   "nb": "han kommer til å få tak i"
+  },
+  "subjuntivo": {
+   "es": "que él consiga",
+   "nb": "at han får tak i"
+  },
+  "participio": {
+   "es": "conseguido",
+   "nb": "fått tak i"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "costar",
+   "nb": "å koste"
+  },
+  "presente": {
+   "es": "yo cuesto · él cuesta",
+   "nb": "jeg koster · det koster"
+  },
+  "indefinido": {
+   "es": "él costó",
+   "nb": "det kostet"
+  },
+  "imperfecto": {
+   "es": "él costaba",
+   "nb": "det kostet"
+  },
+  "futuro": {
+   "es": "él costará",
+   "nb": "det kommer til å koste"
+  },
+  "subjuntivo": {
+   "es": "que él cueste",
+   "nb": "at det koster"
+  },
+  "participio": {
+   "es": "costado",
+   "nb": "kostet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "creer",
+   "nb": "å tro"
+  },
+  "presente": {
+   "es": "yo creo · él cree",
+   "nb": "jeg tror · han tror"
+  },
+  "indefinido": {
+   "es": "él creyó",
+   "nb": "han trodde"
+  },
+  "imperfecto": {
+   "es": "él creía",
+   "nb": "han trodde"
+  },
+  "futuro": {
+   "es": "él creerá",
+   "nb": "han kommer til å tro"
+  },
+  "subjuntivo": {
+   "es": "que él crea",
+   "nb": "at han tror"
+  },
+  "participio": {
+   "es": "creído",
+   "nb": "trodd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dar",
+   "nb": "å gi"
+  },
+  "presente": {
+   "es": "yo doy · él da",
+   "nb": "jeg gir · han gir"
+  },
+  "indefinido": {
+   "es": "él dio",
+   "nb": "han ga"
+  },
+  "imperfecto": {
+   "es": "él daba",
+   "nb": "han holdt på å gi"
+  },
+  "futuro": {
+   "es": "él dará",
+   "nb": "han kommer til å gi"
+  },
+  "subjuntivo": {
+   "es": "que él dé",
+   "nb": "at han gir"
+  },
+  "participio": {
+   "es": "dado",
+   "nb": "gitt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "decir",
+   "nb": "å si"
+  },
+  "presente": {
+   "es": "yo digo · él dice",
+   "nb": "jeg sier · han sier"
+  },
+  "indefinido": {
+   "es": "él dijo",
+   "nb": "han sa"
+  },
+  "imperfecto": {
+   "es": "él decía",
+   "nb": "han holdt på å si"
+  },
+  "futuro": {
+   "es": "él dirá",
+   "nb": "han kommer til å si"
+  },
+  "subjuntivo": {
+   "es": "que él diga",
+   "nb": "at han sier"
+  },
+  "participio": {
+   "es": "dicho",
+   "nb": "sagt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dormir",
+   "nb": "å sove"
+  },
+  "presente": {
+   "es": "yo duermo · él duerme",
+   "nb": "jeg sover · han sover"
+  },
+  "indefinido": {
+   "es": "él durmió",
+   "nb": "han sov"
+  },
+  "imperfecto": {
+   "es": "él dormía",
+   "nb": "han holdt på å sove"
+  },
+  "futuro": {
+   "es": "él dormirá",
+   "nb": "han kommer til å sove"
+  },
+  "subjuntivo": {
+   "es": "que él duerma",
+   "nb": "at han sover"
+  },
+  "participio": {
+   "es": "dormido",
+   "nb": "sovet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "empezar",
+   "nb": "å begynne • å starte"
+  },
+  "presente": {
+   "es": "yo empiezo · él empieza",
+   "nb": "jeg begynner · han begynner"
+  },
+  "indefinido": {
+   "es": "él empezó",
+   "nb": "han begynte"
+  },
+  "imperfecto": {
+   "es": "él empezaba",
+   "nb": "han holdt på å begynne"
+  },
+  "futuro": {
+   "es": "él empezará",
+   "nb": "han kommer til å begynne"
+  },
+  "subjuntivo": {
+   "es": "que él empiece",
+   "nb": "at han begynner"
+  },
+  "participio": {
+   "es": "empezado",
+   "nb": "begynt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encontrar",
+   "nb": "å finne • å møte"
+  },
+  "presente": {
+   "es": "yo encuentro · él encuentra",
+   "nb": "jeg finner · han finner"
+  },
+  "indefinido": {
+   "es": "él encontró",
+   "nb": "han fant"
+  },
+  "imperfecto": {
+   "es": "él encontraba",
+   "nb": "han holdt på å finne"
+  },
+  "futuro": {
+   "es": "él encontrará",
+   "nb": "han kommer til å finne"
+  },
+  "subjuntivo": {
+   "es": "que él encuentre",
+   "nb": "at han finner"
+  },
+  "participio": {
+   "es": "encontrado",
+   "nb": "funnet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entender",
+   "nb": "å forstå"
+  },
+  "presente": {
+   "es": "yo entiendo · él entiende",
+   "nb": "jeg forstår · han forstår"
+  },
+  "indefinido": {
+   "es": "él entendió",
+   "nb": "han forstod"
+  },
+  "imperfecto": {
+   "es": "él entendía",
+   "nb": "han forstod"
+  },
+  "futuro": {
+   "es": "él entenderá",
+   "nb": "han kommer til å forstå"
+  },
+  "subjuntivo": {
+   "es": "que él entienda",
+   "nb": "at han forstår"
+  },
+  "participio": {
+   "es": "entendido",
+   "nb": "forstått"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "escribir",
+   "nb": "å skrive"
+  },
+  "presente": {
+   "es": "yo escribo · él escribe",
+   "nb": "jeg skriver · han skriver"
+  },
+  "indefinido": {
+   "es": "él escribió",
+   "nb": "han skrev"
+  },
+  "imperfecto": {
+   "es": "él escribía",
+   "nb": "han holdt på å skrive"
+  },
+  "futuro": {
+   "es": "él escribirá",
+   "nb": "han kommer til å skrive"
+  },
+  "subjuntivo": {
+   "es": "que él escriba",
+   "nb": "at han skriver"
+  },
+  "participio": {
+   "es": "escrito",
+   "nb": "skrevet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estar",
+   "nb": "å være (sted, tilstand)"
+  },
+  "presente": {
+   "es": "yo estoy · él está",
+   "nb": "jeg er · han er"
+  },
+  "indefinido": {
+   "es": "él estuvo",
+   "nb": "han var"
+  },
+  "imperfecto": {
+   "es": "él estaba",
+   "nb": "han var"
+  },
+  "futuro": {
+   "es": "él estará",
+   "nb": "han kommer til å være"
+  },
+  "subjuntivo": {
+   "es": "que él esté",
+   "nb": "at han er"
+  },
+  "participio": {
+   "es": "estado",
+   "nb": "vært"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hablar",
+   "nb": "å snakke • å tale"
+  },
+  "presente": {
+   "es": "yo hablo · él habla",
+   "nb": "jeg snakker · han snakker"
+  },
+  "indefinido": {
+   "es": "él habló",
+   "nb": "han snakket"
+  },
+  "imperfecto": {
+   "es": "él hablaba",
+   "nb": "han holdt på å snakke"
+  },
+  "futuro": {
+   "es": "él hablará",
+   "nb": "han kommer til å snakke"
+  },
+  "subjuntivo": {
+   "es": "que él hable",
+   "nb": "at han snakker"
+  },
+  "participio": {
+   "es": "hablado",
+   "nb": "snakket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hacer",
+   "nb": "å gjøre • å lage"
+  },
+  "presente": {
+   "es": "yo hago · él hace",
+   "nb": "jeg gjør · han gjør"
+  },
+  "indefinido": {
+   "es": "él hizo",
+   "nb": "han gjorde"
+  },
+  "imperfecto": {
+   "es": "él hacía",
+   "nb": "han holdt på å gjøre"
+  },
+  "futuro": {
+   "es": "él hará",
+   "nb": "han kommer til å gjøre"
+  },
+  "subjuntivo": {
+   "es": "que él haga",
+   "nb": "at han gjør"
+  },
+  "participio": {
+   "es": "hecho",
+   "nb": "gjort"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ir",
+   "nb": "å gå • å dra"
+  },
+  "presente": {
+   "es": "yo voy · él va",
+   "nb": "jeg går · han går"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "nb": "han gikk"
+  },
+  "imperfecto": {
+   "es": "él iba",
+   "nb": "han holdt på å gå"
+  },
+  "futuro": {
+   "es": "él irá",
+   "nb": "han kommer til å gå"
+  },
+  "subjuntivo": {
+   "es": "que él vaya",
+   "nb": "at han går"
+  },
+  "participio": {
+   "es": "ido",
+   "nb": "gått"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "jugar",
+   "nb": "å spille • å leke"
+  },
+  "presente": {
+   "es": "yo juego · él juega",
+   "nb": "jeg spiller · han spiller"
+  },
+  "indefinido": {
+   "es": "él jugó",
+   "nb": "han spilte"
+  },
+  "imperfecto": {
+   "es": "él jugaba",
+   "nb": "han holdt på å spille"
+  },
+  "futuro": {
+   "es": "él jugará",
+   "nb": "han kommer til å spille"
+  },
+  "subjuntivo": {
+   "es": "que él juegue",
+   "nb": "at han spiller"
+  },
+  "participio": {
+   "es": "jugado",
+   "nb": "spilt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "leer",
+   "nb": "å lese"
+  },
+  "presente": {
+   "es": "yo leo · él lee",
+   "nb": "jeg leser · han leser"
+  },
+  "indefinido": {
+   "es": "él leyó",
+   "nb": "han leste"
+  },
+  "imperfecto": {
+   "es": "él leía",
+   "nb": "han holdt på å lese"
+  },
+  "futuro": {
+   "es": "él leerá",
+   "nb": "han kommer til å lese"
+  },
+  "subjuntivo": {
+   "es": "que él lea",
+   "nb": "at han leser"
+  },
+  "participio": {
+   "es": "leído",
+   "nb": "lest"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "llover",
+   "nb": "å regne"
+  },
+  "presente": {
+   "es": "llueve",
+   "nb": "det regner"
+  },
+  "indefinido": {
+   "es": "llovió",
+   "nb": "det regnet"
+  },
+  "imperfecto": {
+   "es": "llovía",
+   "nb": "det regnet"
+  },
+  "futuro": {
+   "es": "lloverá",
+   "nb": "det kommer til å regne"
+  },
+  "subjuntivo": {
+   "es": "que llueva",
+   "nb": "at det regner"
+  },
+  "participio": {
+   "es": "llovido",
+   "nb": "regnet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "nevar",
+   "nb": "å snø"
+  },
+  "presente": {
+   "es": "nieva",
+   "nb": "det snør"
+  },
+  "indefinido": {
+   "es": "nevó",
+   "nb": "det snødde"
+  },
+  "imperfecto": {
+   "es": "nevaba",
+   "nb": "det snødde"
+  },
+  "futuro": {
+   "es": "nevará",
+   "nb": "det kommer til å snø"
+  },
+  "subjuntivo": {
+   "es": "que nieve",
+   "nb": "at det snør"
+  },
+  "participio": {
+   "es": "nevado",
+   "nb": "snødd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oír",
+   "nb": "å høre"
+  },
+  "presente": {
+   "es": "yo oigo · él oye",
+   "nb": "jeg hører · han hører"
+  },
+  "indefinido": {
+   "es": "él oyó",
+   "nb": "han hørte"
+  },
+  "imperfecto": {
+   "es": "él oía",
+   "nb": "han hørte"
+  },
+  "futuro": {
+   "es": "él oirá",
+   "nb": "han kommer til å høre"
+  },
+  "subjuntivo": {
+   "es": "que él oiga",
+   "nb": "at han hører"
+  },
+  "participio": {
+   "es": "oído",
+   "nb": "hørt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pedir",
+   "nb": "å be om • å bestille"
+  },
+  "presente": {
+   "es": "yo pido · él pide",
+   "nb": "jeg ber om · han ber om"
+  },
+  "indefinido": {
+   "es": "él pidió",
+   "nb": "han ba om"
+  },
+  "imperfecto": {
+   "es": "él pedía",
+   "nb": "han holdt på å be om"
+  },
+  "futuro": {
+   "es": "él pedirá",
+   "nb": "han kommer til å be om"
+  },
+  "subjuntivo": {
+   "es": "que él pida",
+   "nb": "at han ber om"
+  },
+  "participio": {
+   "es": "pedido",
+   "nb": "bedt om"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pensar",
+   "nb": "å tenke"
+  },
+  "presente": {
+   "es": "yo pienso · él piensa",
+   "nb": "jeg tenker · han tenker"
+  },
+  "indefinido": {
+   "es": "él pensó",
+   "nb": "han tenkte"
+  },
+  "imperfecto": {
+   "es": "él pensaba",
+   "nb": "han holdt på å tenke"
+  },
+  "futuro": {
+   "es": "él pensará",
+   "nb": "han kommer til å tenke"
+  },
+  "subjuntivo": {
+   "es": "que él piense",
+   "nb": "at han tenker"
+  },
+  "participio": {
+   "es": "pensado",
+   "nb": "tenkt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perder",
+   "nb": "å miste • å tape"
+  },
+  "presente": {
+   "es": "yo pierdo · él pierde",
+   "nb": "jeg mister · han mister"
+  },
+  "indefinido": {
+   "es": "él perdió",
+   "nb": "han mistet"
+  },
+  "imperfecto": {
+   "es": "él perdía",
+   "nb": "han holdt på å miste"
+  },
+  "futuro": {
+   "es": "él perderá",
+   "nb": "han kommer til å miste"
+  },
+  "subjuntivo": {
+   "es": "que él pierda",
+   "nb": "at han mister"
+  },
+  "participio": {
+   "es": "perdido",
+   "nb": "mistet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poder",
+   "nb": "å kunne"
+  },
+  "presente": {
+   "es": "yo puedo · él puede",
+   "nb": "jeg kan · han kan"
+  },
+  "indefinido": {
+   "es": "él pudo",
+   "nb": "han kunne (det lyktes)"
+  },
+  "imperfecto": {
+   "es": "él podía",
+   "nb": "han kunne"
+  },
+  "futuro": {
+   "es": "él podrá",
+   "nb": "han kommer til å kunne"
+  },
+  "subjuntivo": {
+   "es": "que él pueda",
+   "nb": "at han kan"
+  },
+  "participio": {
+   "es": "podido",
+   "nb": "kunnet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poner",
+   "nb": "å legge • å sette • å stille"
+  },
+  "presente": {
+   "es": "yo pongo · él pone",
+   "nb": "jeg legger · han legger"
+  },
+  "indefinido": {
+   "es": "él puso",
+   "nb": "han la"
+  },
+  "imperfecto": {
+   "es": "él ponía",
+   "nb": "han holdt på å legge"
+  },
+  "futuro": {
+   "es": "él pondrá",
+   "nb": "han kommer til å legge"
+  },
+  "subjuntivo": {
+   "es": "que él ponga",
+   "nb": "at han legger"
+  },
+  "participio": {
+   "es": "puesto",
+   "nb": "lagt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "probar",
+   "nb": "å prøve • å smake"
+  },
+  "presente": {
+   "es": "yo pruebo · él prueba",
+   "nb": "jeg prøver · han prøver"
+  },
+  "indefinido": {
+   "es": "él probó",
+   "nb": "han prøvde"
+  },
+  "imperfecto": {
+   "es": "él probaba",
+   "nb": "han holdt på å prøve"
+  },
+  "futuro": {
+   "es": "él probará",
+   "nb": "han kommer til å prøve"
+  },
+  "subjuntivo": {
+   "es": "que él pruebe",
+   "nb": "at han prøver"
+  },
+  "participio": {
+   "es": "probado",
+   "nb": "prøvd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "querer",
+   "nb": "å ville • å elske"
+  },
+  "presente": {
+   "es": "yo quiero · él quiere",
+   "nb": "jeg vil · han vil"
+  },
+  "indefinido": {
+   "es": "él quiso",
+   "nb": "han ville"
+  },
+  "imperfecto": {
+   "es": "él quería",
+   "nb": "han ville"
+  },
+  "futuro": {
+   "es": "él querrá",
+   "nb": "han kommer til å ville"
+  },
+  "subjuntivo": {
+   "es": "que él quiera",
+   "nb": "at han vil"
+  },
+  "participio": {
+   "es": "querido",
+   "nb": "villet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reír",
+   "nb": "å le"
+  },
+  "presente": {
+   "es": "yo río · él ríe",
+   "nb": "jeg ler · han ler"
+  },
+  "indefinido": {
+   "es": "él rio",
+   "nb": "han lo"
+  },
+  "imperfecto": {
+   "es": "él reía",
+   "nb": "han holdt på å le"
+  },
+  "futuro": {
+   "es": "él reirá",
+   "nb": "han kommer til å le"
+  },
+  "subjuntivo": {
+   "es": "que él ría",
+   "nb": "at han ler"
+  },
+  "participio": {
+   "es": "reído",
+   "nb": "ledd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "saber",
+   "nb": "å vite • å kunne"
+  },
+  "presente": {
+   "es": "yo sé · él sabe",
+   "nb": "jeg vet · han vet"
+  },
+  "indefinido": {
+   "es": "él supo",
+   "nb": "han fikk vite"
+  },
+  "imperfecto": {
+   "es": "él sabía",
+   "nb": "han visste"
+  },
+  "futuro": {
+   "es": "él sabrá",
+   "nb": "han kommer til å vite"
+  },
+  "subjuntivo": {
+   "es": "que él sepa",
+   "nb": "at han vet"
+  },
+  "participio": {
+   "es": "sabido",
+   "nb": "visst"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ser",
+   "nb": "å være"
+  },
+  "presente": {
+   "es": "yo soy · él es",
+   "nb": "jeg er · han er"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "nb": "han var"
+  },
+  "imperfecto": {
+   "es": "él era",
+   "nb": "han var"
+  },
+  "futuro": {
+   "es": "él será",
+   "nb": "han kommer til å være"
+  },
+  "subjuntivo": {
+   "es": "que él sea",
+   "nb": "at han er"
+  },
+  "participio": {
+   "es": "sido",
+   "nb": "vært"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "servir",
+   "nb": "å servere • å duge"
+  },
+  "presente": {
+   "es": "yo sirvo · él sirve",
+   "nb": "jeg serverer · han serverer"
+  },
+  "indefinido": {
+   "es": "él sirvió",
+   "nb": "han serverte"
+  },
+  "imperfecto": {
+   "es": "él servía",
+   "nb": "han holdt på å servere"
+  },
+  "futuro": {
+   "es": "él servirá",
+   "nb": "han kommer til å servere"
+  },
+  "subjuntivo": {
+   "es": "que él sirva",
+   "nb": "at han serverer"
+  },
+  "participio": {
+   "es": "servido",
+   "nb": "servert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonreír",
+   "nb": "å smile"
+  },
+  "presente": {
+   "es": "yo sonrío · él sonríe",
+   "nb": "jeg smiler · han smiler"
+  },
+  "indefinido": {
+   "es": "él sonrió",
+   "nb": "han smilte"
+  },
+  "imperfecto": {
+   "es": "él sonreía",
+   "nb": "han holdt på å smile"
+  },
+  "futuro": {
+   "es": "él sonreirá",
+   "nb": "han kommer til å smile"
+  },
+  "subjuntivo": {
+   "es": "que él sonría",
+   "nb": "at han smiler"
+  },
+  "participio": {
+   "es": "sonreído",
+   "nb": "smilt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sostener",
+   "nb": "å holde • å støtte"
+  },
+  "presente": {
+   "es": "yo sostengo · él sostiene",
+   "nb": "jeg holder · han holder"
+  },
+  "indefinido": {
+   "es": "él sostuvo",
+   "nb": "han holdt"
+  },
+  "imperfecto": {
+   "es": "él sostenía",
+   "nb": "han holdt på å holde"
+  },
+  "futuro": {
+   "es": "él sostendrá",
+   "nb": "han kommer til å holde"
+  },
+  "subjuntivo": {
+   "es": "que él sostenga",
+   "nb": "at han holder"
+  },
+  "participio": {
+   "es": "sostenido",
+   "nb": "holdt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tener",
+   "nb": "å ha"
+  },
+  "presente": {
+   "es": "yo tengo · él tiene",
+   "nb": "jeg har · han har"
+  },
+  "indefinido": {
+   "es": "él tuvo",
+   "nb": "han hadde"
+  },
+  "imperfecto": {
+   "es": "él tenía",
+   "nb": "han hadde"
+  },
+  "futuro": {
+   "es": "él tendrá",
+   "nb": "han kommer til å ha"
+  },
+  "subjuntivo": {
+   "es": "que él tenga",
+   "nb": "at han har"
+  },
+  "participio": {
+   "es": "tenido",
+   "nb": "hatt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traer",
+   "nb": "å ta med • å komme med"
+  },
+  "presente": {
+   "es": "yo traigo · él trae",
+   "nb": "jeg tar med · han tar med"
+  },
+  "indefinido": {
+   "es": "él trajo",
+   "nb": "han tok med"
+  },
+  "imperfecto": {
+   "es": "él traía",
+   "nb": "han holdt på å ta med"
+  },
+  "futuro": {
+   "es": "él traerá",
+   "nb": "han kommer til å ta med"
+  },
+  "subjuntivo": {
+   "es": "que él traiga",
+   "nb": "at han tar med"
+  },
+  "participio": {
+   "es": "traído",
+   "nb": "tatt med"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "transferir",
+   "nb": "å overføre"
+  },
+  "presente": {
+   "es": "yo transfiero · él transfiere",
+   "nb": "jeg overfører · han overfører"
+  },
+  "indefinido": {
+   "es": "él transfirió",
+   "nb": "han overførte"
+  },
+  "imperfecto": {
+   "es": "él transfería",
+   "nb": "han holdt på å overføre"
+  },
+  "futuro": {
+   "es": "él transferirá",
+   "nb": "han kommer til å overføre"
+  },
+  "subjuntivo": {
+   "es": "que él transfiera",
+   "nb": "at han overfører"
+  },
+  "participio": {
+   "es": "transferido",
+   "nb": "overført"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "venir",
+   "nb": "å komme"
+  },
+  "presente": {
+   "es": "yo vengo · él viene",
+   "nb": "jeg kommer · han kommer"
+  },
+  "indefinido": {
+   "es": "él vino",
+   "nb": "han kom"
+  },
+  "imperfecto": {
+   "es": "él venía",
+   "nb": "han holdt på å komme"
+  },
+  "futuro": {
+   "es": "él vendrá",
+   "nb": "han kommer til å komme"
+  },
+  "subjuntivo": {
+   "es": "que él venga",
+   "nb": "at han kommer"
+  },
+  "participio": {
+   "es": "venido",
+   "nb": "kommet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ver",
+   "nb": "å se"
+  },
+  "presente": {
+   "es": "yo veo · él ve",
+   "nb": "jeg ser · han ser"
+  },
+  "indefinido": {
+   "es": "él vio",
+   "nb": "han så"
+  },
+  "imperfecto": {
+   "es": "él veía",
+   "nb": "han så"
+  },
+  "futuro": {
+   "es": "él verá",
+   "nb": "han kommer til å se"
+  },
+  "subjuntivo": {
+   "es": "que él vea",
+   "nb": "at han ser"
+  },
+  "participio": {
+   "es": "visto",
+   "nb": "sett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vivir",
+   "nb": "å leve • å bo"
+  },
+  "presente": {
+   "es": "yo vivo · él vive",
+   "nb": "jeg lever · han lever"
+  },
+  "indefinido": {
+   "es": "él vivió",
+   "nb": "han levde"
+  },
+  "imperfecto": {
+   "es": "él vivía",
+   "nb": "han holdt på å leve"
+  },
+  "futuro": {
+   "es": "él vivirá",
+   "nb": "han kommer til å leve"
+  },
+  "subjuntivo": {
+   "es": "que él viva",
+   "nb": "at han lever"
+  },
+  "participio": {
+   "es": "vivido",
+   "nb": "levd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volar",
+   "nb": "å fly"
+  },
+  "presente": {
+   "es": "yo vuelo · él vuela",
+   "nb": "jeg flyr · han flyr"
+  },
+  "indefinido": {
+   "es": "él voló",
+   "nb": "han fløy"
+  },
+  "imperfecto": {
+   "es": "él volaba",
+   "nb": "han holdt på å fly"
+  },
+  "futuro": {
+   "es": "él volará",
+   "nb": "han kommer til å fly"
+  },
+  "subjuntivo": {
+   "es": "que él vuele",
+   "nb": "at han flyr"
+  },
+  "participio": {
+   "es": "volado",
+   "nb": "fløyet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "advertir",
+   "nb": "å advare • å merke"
+  },
+  "presente": {
+   "es": "yo advierto · él advierte",
+   "nb": "jeg advarer · han advarer"
+  },
+  "indefinido": {
+   "es": "él advirtió",
+   "nb": "han advarte"
+  },
+  "imperfecto": {
+   "es": "él advertía",
+   "nb": "han holdt på å advare"
+  },
+  "futuro": {
+   "es": "él advertirá",
+   "nb": "han kommer til å advare"
+  },
+  "subjuntivo": {
+   "es": "que él advierta",
+   "nb": "at han advarer"
+  },
+  "participio": {
+   "es": "advertido",
+   "nb": "advart"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aparecer",
+   "nb": "å dukke opp • å vise seg"
+  },
+  "presente": {
+   "es": "yo aparezco · él aparece",
+   "nb": "jeg dukker opp · han dukker opp"
+  },
+  "indefinido": {
+   "es": "él apareció",
+   "nb": "han dukket opp"
+  },
+  "imperfecto": {
+   "es": "él aparecía",
+   "nb": "han holdt på å dukke opp"
+  },
+  "futuro": {
+   "es": "él aparecerá",
+   "nb": "han kommer til å dukke opp"
+  },
+  "subjuntivo": {
+   "es": "que él aparezca",
+   "nb": "at han dukker opp"
+  },
+  "participio": {
+   "es": "aparecido",
+   "nb": "dukket opp"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atender",
+   "nb": "å betjene • å ta seg av"
+  },
+  "presente": {
+   "es": "yo atiendo · él atiende",
+   "nb": "jeg betjener · han betjener"
+  },
+  "indefinido": {
+   "es": "él atendió",
+   "nb": "han betjente"
+  },
+  "imperfecto": {
+   "es": "él atendía",
+   "nb": "han holdt på å betjene"
+  },
+  "futuro": {
+   "es": "él atenderá",
+   "nb": "han kommer til å betjene"
+  },
+  "subjuntivo": {
+   "es": "que él atienda",
+   "nb": "at han betjener"
+  },
+  "participio": {
+   "es": "atendido",
+   "nb": "betjent"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "avergonzarse",
+   "nb": "å skamme seg"
+  },
+  "presente": {
+   "es": "yo me avergüenzo · él se avergüenza",
+   "nb": "jeg skammer meg · han skammer seg"
+  },
+  "indefinido": {
+   "es": "él se avergonzó",
+   "nb": "han skammet seg"
+  },
+  "imperfecto": {
+   "es": "él se avergonzaba",
+   "nb": "han skammet seg"
+  },
+  "futuro": {
+   "es": "él se avergonzará",
+   "nb": "han kommer til å skamme seg"
+  },
+  "subjuntivo": {
+   "es": "que él se avergüence",
+   "nb": "at han skammer seg"
+  },
+  "participio": {
+   "es": "avergonzado",
+   "nb": "skammet seg"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "caer",
+   "nb": "å falle"
+  },
+  "presente": {
+   "es": "yo caigo · él cae",
+   "nb": "jeg faller · han faller"
+  },
+  "indefinido": {
+   "es": "él cayó",
+   "nb": "han falt"
+  },
+  "imperfecto": {
+   "es": "él caía",
+   "nb": "han holdt på å falle"
+  },
+  "futuro": {
+   "es": "él caerá",
+   "nb": "han kommer til å falle"
+  },
+  "subjuntivo": {
+   "es": "que él caiga",
+   "nb": "at han faller"
+  },
+  "participio": {
+   "es": "caído",
+   "nb": "falt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "calentar",
+   "nb": "å varme • å varme opp"
+  },
+  "presente": {
+   "es": "yo caliento · él calienta",
+   "nb": "jeg varmer · han varmer"
+  },
+  "indefinido": {
+   "es": "él calentó",
+   "nb": "han varmet"
+  },
+  "imperfecto": {
+   "es": "él calentaba",
+   "nb": "han holdt på å varme"
+  },
+  "futuro": {
+   "es": "él calentará",
+   "nb": "han kommer til å varme"
+  },
+  "subjuntivo": {
+   "es": "que él caliente",
+   "nb": "at han varmer"
+  },
+  "participio": {
+   "es": "calentado",
+   "nb": "varmet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "colgar",
+   "nb": "å henge • å legge på (røret)"
+  },
+  "presente": {
+   "es": "yo cuelgo · él cuelga",
+   "nb": "jeg henger · han henger"
+  },
+  "indefinido": {
+   "es": "él colgó",
+   "nb": "han hengte"
+  },
+  "imperfecto": {
+   "es": "él colgaba",
+   "nb": "han holdt på å henge"
+  },
+  "futuro": {
+   "es": "él colgará",
+   "nb": "han kommer til å henge"
+  },
+  "subjuntivo": {
+   "es": "que él cuelgue",
+   "nb": "at han henger"
+  },
+  "participio": {
+   "es": "colgado",
+   "nb": "hengt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comprobar",
+   "nb": "å kontrollere • å sjekke"
+  },
+  "presente": {
+   "es": "yo compruebo · él comprueba",
+   "nb": "jeg kontrollerer · han kontrollerer"
+  },
+  "indefinido": {
+   "es": "él comprobó",
+   "nb": "han kontrollerte"
+  },
+  "imperfecto": {
+   "es": "él comprobaba",
+   "nb": "han holdt på å kontrollere"
+  },
+  "futuro": {
+   "es": "él comprobará",
+   "nb": "han kommer til å kontrollere"
+  },
+  "subjuntivo": {
+   "es": "que él compruebe",
+   "nb": "at han kontrollerer"
+  },
+  "participio": {
+   "es": "comprobado",
+   "nb": "kontrollert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concluir",
+   "nb": "å avslutte • å konkludere"
+  },
+  "presente": {
+   "es": "yo concluyo · él concluye",
+   "nb": "jeg avslutter · han avslutter"
+  },
+  "indefinido": {
+   "es": "él concluyó",
+   "nb": "han avsluttet"
+  },
+  "imperfecto": {
+   "es": "él concluía",
+   "nb": "han holdt på å avslutte"
+  },
+  "futuro": {
+   "es": "él concluirá",
+   "nb": "han kommer til å avslutte"
+  },
+  "subjuntivo": {
+   "es": "que él concluya",
+   "nb": "at han avslutter"
+  },
+  "participio": {
+   "es": "concluido",
+   "nb": "avsluttet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conducir",
+   "nb": "å kjøre • å lede"
+  },
+  "presente": {
+   "es": "yo conduzco · él conduce",
+   "nb": "jeg kjører · han kjører"
+  },
+  "indefinido": {
+   "es": "él condujo",
+   "nb": "han kjørte"
+  },
+  "imperfecto": {
+   "es": "él conducía",
+   "nb": "han holdt på å kjøre"
+  },
+  "futuro": {
+   "es": "él conducirá",
+   "nb": "han kommer til å kjøre"
+  },
+  "subjuntivo": {
+   "es": "que él conduzca",
+   "nb": "at han kjører"
+  },
+  "participio": {
+   "es": "conducido",
+   "nb": "kjørt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "construir",
+   "nb": "å bygge"
+  },
+  "presente": {
+   "es": "yo construyo · él construye",
+   "nb": "jeg bygger · han bygger"
+  },
+  "indefinido": {
+   "es": "él construyó",
+   "nb": "han bygde"
+  },
+  "imperfecto": {
+   "es": "él construía",
+   "nb": "han holdt på å bygge"
+  },
+  "futuro": {
+   "es": "él construirá",
+   "nb": "han kommer til å bygge"
+  },
+  "subjuntivo": {
+   "es": "que él construya",
+   "nb": "at han bygger"
+  },
+  "participio": {
+   "es": "construido",
+   "nb": "bygd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contar",
+   "nb": "å fortelle • å telle"
+  },
+  "presente": {
+   "es": "yo cuento · él cuenta",
+   "nb": "jeg forteller · han forteller"
+  },
+  "indefinido": {
+   "es": "él contó",
+   "nb": "han fortalte"
+  },
+  "imperfecto": {
+   "es": "él contaba",
+   "nb": "han holdt på å fortelle"
+  },
+  "futuro": {
+   "es": "él contará",
+   "nb": "han kommer til å fortelle"
+  },
+  "subjuntivo": {
+   "es": "que él cuente",
+   "nb": "at han forteller"
+  },
+  "participio": {
+   "es": "contado",
+   "nb": "fortalt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "crecer",
+   "nb": "å vokse"
+  },
+  "presente": {
+   "es": "yo crezco · él crece",
+   "nb": "jeg vokser · han vokser"
+  },
+  "indefinido": {
+   "es": "él creció",
+   "nb": "han vokste"
+  },
+  "imperfecto": {
+   "es": "él crecía",
+   "nb": "han holdt på å vokse"
+  },
+  "futuro": {
+   "es": "él crecerá",
+   "nb": "han kommer til å vokse"
+  },
+  "subjuntivo": {
+   "es": "que él crezca",
+   "nb": "at han vokser"
+  },
+  "participio": {
+   "es": "crecido",
+   "nb": "vokst"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desaparecer",
+   "nb": "å forsvinne"
+  },
+  "presente": {
+   "es": "yo desaparezco · él desaparece",
+   "nb": "jeg forsvinner · han forsvinner"
+  },
+  "indefinido": {
+   "es": "él desapareció",
+   "nb": "han forsvant"
+  },
+  "imperfecto": {
+   "es": "él desaparecía",
+   "nb": "han holdt på å forsvinne"
+  },
+  "futuro": {
+   "es": "él desaparecerá",
+   "nb": "han kommer til å forsvinne"
+  },
+  "subjuntivo": {
+   "es": "que él desaparezca",
+   "nb": "at han forsvinner"
+  },
+  "participio": {
+   "es": "desaparecido",
+   "nb": "forsvunnet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "describir",
+   "nb": "å beskrive"
+  },
+  "presente": {
+   "es": "yo describo · él describe",
+   "nb": "jeg beskriver · han beskriver"
+  },
+  "indefinido": {
+   "es": "él describió",
+   "nb": "han beskrev"
+  },
+  "imperfecto": {
+   "es": "él describía",
+   "nb": "han holdt på å beskrive"
+  },
+  "futuro": {
+   "es": "él describirá",
+   "nb": "han kommer til å beskrive"
+  },
+  "subjuntivo": {
+   "es": "que él describa",
+   "nb": "at han beskriver"
+  },
+  "participio": {
+   "es": "descrito",
+   "nb": "beskrevet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descubrir",
+   "nb": "å oppdage"
+  },
+  "presente": {
+   "es": "yo descubro · él descubre",
+   "nb": "jeg oppdager · han oppdager"
+  },
+  "indefinido": {
+   "es": "él descubrió",
+   "nb": "han oppdaget"
+  },
+  "imperfecto": {
+   "es": "él descubría",
+   "nb": "han holdt på å oppdage"
+  },
+  "futuro": {
+   "es": "él descubrirá",
+   "nb": "han kommer til å oppdage"
+  },
+  "subjuntivo": {
+   "es": "que él descubra",
+   "nb": "at han oppdager"
+  },
+  "participio": {
+   "es": "descubierto",
+   "nb": "oppdaget"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenterrar",
+   "nb": "å grave opp"
+  },
+  "presente": {
+   "es": "yo desentierro · él desentierra",
+   "nb": "jeg graver opp · han graver opp"
+  },
+  "indefinido": {
+   "es": "él desenterró",
+   "nb": "han gravde opp"
+  },
+  "imperfecto": {
+   "es": "él desenterraba",
+   "nb": "han holdt på å grave opp"
+  },
+  "futuro": {
+   "es": "él desenterrará",
+   "nb": "han kommer til å grave opp"
+  },
+  "subjuntivo": {
+   "es": "que él desentierre",
+   "nb": "at han graver opp"
+  },
+  "participio": {
+   "es": "desenterrado",
+   "nb": "gravd opp"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despedirse",
+   "nb": "å si farvel • å ta avskjed"
+  },
+  "presente": {
+   "es": "yo me despido · él se despide",
+   "nb": "jeg sier farvel · han sier farvel"
+  },
+  "indefinido": {
+   "es": "él se despidió",
+   "nb": "han sa farvel"
+  },
+  "imperfecto": {
+   "es": "él se despedía",
+   "nb": "han holdt på å si farvel"
+  },
+  "futuro": {
+   "es": "él se despedirá",
+   "nb": "han kommer til å si farvel"
+  },
+  "subjuntivo": {
+   "es": "que él se despida",
+   "nb": "at han sier farvel"
+  },
+  "participio": {
+   "es": "despedido",
+   "nb": "sagt farvel"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despertar",
+   "nb": "å vekke"
+  },
+  "presente": {
+   "es": "yo despierto · él despierta",
+   "nb": "jeg vekker · han vekker"
+  },
+  "indefinido": {
+   "es": "él despertó",
+   "nb": "han vekket"
+  },
+  "imperfecto": {
+   "es": "él despertaba",
+   "nb": "han holdt på å vekke"
+  },
+  "futuro": {
+   "es": "él despertará",
+   "nb": "han kommer til å vekke"
+  },
+  "subjuntivo": {
+   "es": "que él despierte",
+   "nb": "at han vekker"
+  },
+  "participio": {
+   "es": "despertado",
+   "nb": "vekket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desvestirse",
+   "nb": "å kle av seg"
+  },
+  "presente": {
+   "es": "yo me desvisto · él se desviste",
+   "nb": "jeg kler av meg · han kler av seg"
+  },
+  "indefinido": {
+   "es": "él se desvistió",
+   "nb": "han kledde av seg"
+  },
+  "imperfecto": {
+   "es": "él se desvestía",
+   "nb": "han holdt på å kle av seg"
+  },
+  "futuro": {
+   "es": "él se desvestirá",
+   "nb": "han kommer til å kle av seg"
+  },
+  "subjuntivo": {
+   "es": "que él se desvista",
+   "nb": "at han kler av seg"
+  },
+  "participio": {
+   "es": "desvestido",
+   "nb": "kledd av seg"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "detener",
+   "nb": "å stoppe • å arrestere"
+  },
+  "presente": {
+   "es": "yo detengo · él detiene",
+   "nb": "jeg stopper · han stopper"
+  },
+  "indefinido": {
+   "es": "él detuvo",
+   "nb": "han stoppet"
+  },
+  "imperfecto": {
+   "es": "él detenía",
+   "nb": "han holdt på å stoppe"
+  },
+  "futuro": {
+   "es": "él detendrá",
+   "nb": "han kommer til å stoppe"
+  },
+  "subjuntivo": {
+   "es": "que él detenga",
+   "nb": "at han stopper"
+  },
+  "participio": {
+   "es": "detenido",
+   "nb": "stoppet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "devolver",
+   "nb": "å gi tilbake • å levere tilbake"
+  },
+  "presente": {
+   "es": "yo devuelvo · él devuelve",
+   "nb": "jeg gir tilbake · han gir tilbake"
+  },
+  "indefinido": {
+   "es": "él devolvió",
+   "nb": "han ga tilbake"
+  },
+  "imperfecto": {
+   "es": "él devolvía",
+   "nb": "han holdt på å gi tilbake"
+  },
+  "futuro": {
+   "es": "él devolverá",
+   "nb": "han kommer til å gi tilbake"
+  },
+  "subjuntivo": {
+   "es": "que él devuelva",
+   "nb": "at han gir tilbake"
+  },
+  "participio": {
+   "es": "devuelto",
+   "nb": "gitt tilbake"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "disolver",
+   "nb": "å løse opp"
+  },
+  "presente": {
+   "es": "yo disuelvo · él disuelve",
+   "nb": "jeg løser opp · han løser opp"
+  },
+  "indefinido": {
+   "es": "él disolvió",
+   "nb": "han løste opp"
+  },
+  "imperfecto": {
+   "es": "él disolvía",
+   "nb": "han holdt på å løse opp"
+  },
+  "futuro": {
+   "es": "él disolverá",
+   "nb": "han kommer til å løse opp"
+  },
+  "subjuntivo": {
+   "es": "que él disuelva",
+   "nb": "at han løser opp"
+  },
+  "participio": {
+   "es": "disuelto",
+   "nb": "løst opp"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "doler",
+   "nb": "å gjøre vondt • å verke"
+  },
+  "presente": {
+   "es": "le duele",
+   "nb": "det gjør vondt"
+  },
+  "indefinido": {
+   "es": "le dolió",
+   "nb": "det gjorde vondt"
+  },
+  "imperfecto": {
+   "es": "le dolía",
+   "nb": "det gjorde vondt"
+  },
+  "futuro": {
+   "es": "le dolerá",
+   "nb": "det kommer til å gjøre vondt"
+  },
+  "subjuntivo": {
+   "es": "que le duela",
+   "nb": "at det gjør vondt"
+  },
+  "participio": {
+   "es": "dolido",
+   "nb": "gjort vondt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "elegir",
+   "nb": "å velge"
+  },
+  "presente": {
+   "es": "yo elijo · él elige",
+   "nb": "jeg velger · han velger"
+  },
+  "indefinido": {
+   "es": "él eligió",
+   "nb": "han valgte"
+  },
+  "imperfecto": {
+   "es": "él elegía",
+   "nb": "han holdt på å velge"
+  },
+  "futuro": {
+   "es": "él elegirá",
+   "nb": "han kommer til å velge"
+  },
+  "subjuntivo": {
+   "es": "que él elija",
+   "nb": "at han velger"
+  },
+  "participio": {
+   "es": "elegido",
+   "nb": "valgt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encender",
+   "nb": "å tenne • å slå på"
+  },
+  "presente": {
+   "es": "yo enciendo · él enciende",
+   "nb": "jeg tenner · han tenner"
+  },
+  "indefinido": {
+   "es": "él encendió",
+   "nb": "han tente"
+  },
+  "imperfecto": {
+   "es": "él encendía",
+   "nb": "han holdt på å tenne"
+  },
+  "futuro": {
+   "es": "él encenderá",
+   "nb": "han kommer til å tenne"
+  },
+  "subjuntivo": {
+   "es": "que él encienda",
+   "nb": "at han tenner"
+  },
+  "participio": {
+   "es": "encendido",
+   "nb": "tent"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entumecerse",
+   "nb": "å bli nummen • å stivne"
+  },
+  "presente": {
+   "es": "yo me entumezco · él se entumece",
+   "nb": "jeg blir nummen · han blir nummen"
+  },
+  "indefinido": {
+   "es": "él se entumeció",
+   "nb": "han ble nummen"
+  },
+  "imperfecto": {
+   "es": "él se entumecía",
+   "nb": "han holdt på å bli nummen"
+  },
+  "futuro": {
+   "es": "él se entumecerá",
+   "nb": "han kommer til å bli nummen"
+  },
+  "subjuntivo": {
+   "es": "que él se entumezca",
+   "nb": "at han blir nummen"
+  },
+  "participio": {
+   "es": "entumecido",
+   "nb": "blitt nummen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esclarecer",
+   "nb": "å oppklare • å klarlegge"
+  },
+  "presente": {
+   "es": "yo esclarezco · él esclarece",
+   "nb": "jeg oppklarer · han oppklarer"
+  },
+  "indefinido": {
+   "es": "él esclareció",
+   "nb": "han oppklarte"
+  },
+  "imperfecto": {
+   "es": "él esclarecía",
+   "nb": "han holdt på å oppklare"
+  },
+  "futuro": {
+   "es": "él esclarecerá",
+   "nb": "han kommer til å oppklare"
+  },
+  "subjuntivo": {
+   "es": "que él esclarezca",
+   "nb": "at han oppklarer"
+  },
+  "participio": {
+   "es": "esclarecido",
+   "nb": "oppklart"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "florecer",
+   "nb": "å blomstre"
+  },
+  "presente": {
+   "es": "yo florezco · él florece",
+   "nb": "jeg blomstrer · den blomstrer"
+  },
+  "indefinido": {
+   "es": "él floreció",
+   "nb": "den blomstret"
+  },
+  "imperfecto": {
+   "es": "él florecía",
+   "nb": "den holdt på å blomstre"
+  },
+  "futuro": {
+   "es": "él florecerá",
+   "nb": "den kommer til å blomstre"
+  },
+  "subjuntivo": {
+   "es": "que él florezca",
+   "nb": "at den blomstrer"
+  },
+  "participio": {
+   "es": "florecido",
+   "nb": "blomstret"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "forzar",
+   "nb": "å tvinge • å bryte opp"
+  },
+  "presente": {
+   "es": "yo fuerzo · él fuerza",
+   "nb": "jeg tvinger · han tvinger"
+  },
+  "indefinido": {
+   "es": "él forzó",
+   "nb": "han tvang"
+  },
+  "imperfecto": {
+   "es": "él forzaba",
+   "nb": "han holdt på å tvinge"
+  },
+  "futuro": {
+   "es": "él forzará",
+   "nb": "han kommer til å tvinge"
+  },
+  "subjuntivo": {
+   "es": "que él fuerce",
+   "nb": "at han tvinger"
+  },
+  "participio": {
+   "es": "forzado",
+   "nb": "tvunget"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imponer",
+   "nb": "å pålegge • å påtvinge"
+  },
+  "presente": {
+   "es": "yo impongo · él impone",
+   "nb": "jeg pålegger · han pålegger"
+  },
+  "indefinido": {
+   "es": "él impuso",
+   "nb": "han påla"
+  },
+  "imperfecto": {
+   "es": "él imponía",
+   "nb": "han holdt på å pålegge"
+  },
+  "futuro": {
+   "es": "él impondrá",
+   "nb": "han kommer til å pålegge"
+  },
+  "subjuntivo": {
+   "es": "que él imponga",
+   "nb": "at han pålegger"
+  },
+  "participio": {
+   "es": "impuesto",
+   "nb": "pålagt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "inscribir",
+   "nb": "å melde på • å registrere"
+  },
+  "presente": {
+   "es": "yo inscribo · él inscribe",
+   "nb": "jeg melder på · han melder på"
+  },
+  "indefinido": {
+   "es": "él inscribió",
+   "nb": "han meldte på"
+  },
+  "imperfecto": {
+   "es": "él inscribía",
+   "nb": "han holdt på å melde på"
+  },
+  "futuro": {
+   "es": "él inscribirá",
+   "nb": "han kommer til å melde på"
+  },
+  "subjuntivo": {
+   "es": "que él inscriba",
+   "nb": "at han melder på"
+  },
+  "participio": {
+   "es": "inscrito",
+   "nb": "meldt på"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "lucir",
+   "nb": "å lyse • å vise fram"
+  },
+  "presente": {
+   "es": "yo luzco · él luce",
+   "nb": "jeg lyser · han lyser"
+  },
+  "indefinido": {
+   "es": "él lució",
+   "nb": "han lyste"
+  },
+  "imperfecto": {
+   "es": "él lucía",
+   "nb": "han holdt på å lyse"
+  },
+  "futuro": {
+   "es": "él lucirá",
+   "nb": "han kommer til å lyse"
+  },
+  "subjuntivo": {
+   "es": "que él luzca",
+   "nb": "at han lyser"
+  },
+  "participio": {
+   "es": "lucido",
+   "nb": "lyst"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "medir",
+   "nb": "å måle"
+  },
+  "presente": {
+   "es": "yo mido · él mide",
+   "nb": "jeg måler · han måler"
+  },
+  "indefinido": {
+   "es": "él midió",
+   "nb": "han målte"
+  },
+  "imperfecto": {
+   "es": "él medía",
+   "nb": "han holdt på å måle"
+  },
+  "futuro": {
+   "es": "él medirá",
+   "nb": "han kommer til å måle"
+  },
+  "subjuntivo": {
+   "es": "que él mida",
+   "nb": "at han måler"
+  },
+  "participio": {
+   "es": "medido",
+   "nb": "målt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mentir",
+   "nb": "å lyve"
+  },
+  "presente": {
+   "es": "yo miento · él miente",
+   "nb": "jeg lyver · han lyver"
+  },
+  "indefinido": {
+   "es": "él mintió",
+   "nb": "han løy"
+  },
+  "imperfecto": {
+   "es": "él mentía",
+   "nb": "han holdt på å lyve"
+  },
+  "futuro": {
+   "es": "él mentirá",
+   "nb": "han kommer til å lyve"
+  },
+  "subjuntivo": {
+   "es": "que él mienta",
+   "nb": "at han lyver"
+  },
+  "participio": {
+   "es": "mentido",
+   "nb": "løyet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morder",
+   "nb": "å bite"
+  },
+  "presente": {
+   "es": "yo muerdo · él muerde",
+   "nb": "jeg biter · han biter"
+  },
+  "indefinido": {
+   "es": "él mordió",
+   "nb": "han bet"
+  },
+  "imperfecto": {
+   "es": "él mordía",
+   "nb": "han holdt på å bite"
+  },
+  "futuro": {
+   "es": "él morderá",
+   "nb": "han kommer til å bite"
+  },
+  "subjuntivo": {
+   "es": "que él muerda",
+   "nb": "at han biter"
+  },
+  "participio": {
+   "es": "mordido",
+   "nb": "bitt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morir",
+   "nb": "å dø"
+  },
+  "presente": {
+   "es": "yo muero · él muere",
+   "nb": "jeg dør · han dør"
+  },
+  "indefinido": {
+   "es": "él murió",
+   "nb": "han døde"
+  },
+  "imperfecto": {
+   "es": "él moría",
+   "nb": "han holdt på å dø"
+  },
+  "futuro": {
+   "es": "él morirá",
+   "nb": "han kommer til å dø"
+  },
+  "subjuntivo": {
+   "es": "que él muera",
+   "nb": "at han dør"
+  },
+  "participio": {
+   "es": "muerto",
+   "nb": "dødd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mostrar",
+   "nb": "å vise"
+  },
+  "presente": {
+   "es": "yo muestro · él muestra",
+   "nb": "jeg viser · han viser"
+  },
+  "indefinido": {
+   "es": "él mostró",
+   "nb": "han viste"
+  },
+  "imperfecto": {
+   "es": "él mostraba",
+   "nb": "han holdt på å vise"
+  },
+  "futuro": {
+   "es": "él mostrará",
+   "nb": "han kommer til å vise"
+  },
+  "subjuntivo": {
+   "es": "que él muestre",
+   "nb": "at han viser"
+  },
+  "participio": {
+   "es": "mostrado",
+   "nb": "vist"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oler",
+   "nb": "å lukte • å dufte"
+  },
+  "presente": {
+   "es": "yo huelo · él huele",
+   "nb": "jeg lukter · han lukter"
+  },
+  "indefinido": {
+   "es": "él olió",
+   "nb": "han luktet"
+  },
+  "imperfecto": {
+   "es": "él olía",
+   "nb": "han holdt på å lukte"
+  },
+  "futuro": {
+   "es": "él olerá",
+   "nb": "han kommer til å lukte"
+  },
+  "subjuntivo": {
+   "es": "que él huela",
+   "nb": "at han lukter"
+  },
+  "participio": {
+   "es": "olido",
+   "nb": "luktet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "parecer",
+   "nb": "å virke • å se ut"
+  },
+  "presente": {
+   "es": "yo parezco · él parece",
+   "nb": "jeg virker · han virker"
+  },
+  "indefinido": {
+   "es": "él pareció",
+   "nb": "han virket"
+  },
+  "imperfecto": {
+   "es": "él parecía",
+   "nb": "han virket"
+  },
+  "futuro": {
+   "es": "él parecerá",
+   "nb": "han kommer til å virke"
+  },
+  "subjuntivo": {
+   "es": "que él parezca",
+   "nb": "at han virker"
+  },
+  "participio": {
+   "es": "parecido",
+   "nb": "virket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pertenecer",
+   "nb": "å tilhøre"
+  },
+  "presente": {
+   "es": "yo pertenezco · él pertenece",
+   "nb": "jeg tilhører · det tilhører"
+  },
+  "indefinido": {
+   "es": "él perteneció",
+   "nb": "det tilhørte"
+  },
+  "imperfecto": {
+   "es": "él pertenecía",
+   "nb": "det tilhørte"
+  },
+  "futuro": {
+   "es": "él pertenecerá",
+   "nb": "det kommer til å tilhøre"
+  },
+  "subjuntivo": {
+   "es": "que él pertenezca",
+   "nb": "at det tilhører"
+  },
+  "participio": {
+   "es": "pertenecido",
+   "nb": "tilhørt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "plegar",
+   "nb": "å brette • å folde"
+  },
+  "presente": {
+   "es": "yo pliego · él pliega",
+   "nb": "jeg bretter · han bretter"
+  },
+  "indefinido": {
+   "es": "él plegó",
+   "nb": "han brettet"
+  },
+  "imperfecto": {
+   "es": "él plegaba",
+   "nb": "han holdt på å brette"
+  },
+  "futuro": {
+   "es": "él plegará",
+   "nb": "han kommer til å brette"
+  },
+  "subjuntivo": {
+   "es": "que él pliegue",
+   "nb": "at han bretter"
+  },
+  "participio": {
+   "es": "plegado",
+   "nb": "brettet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poseer",
+   "nb": "å eie"
+  },
+  "presente": {
+   "es": "yo poseo · él posee",
+   "nb": "jeg eier · han eier"
+  },
+  "indefinido": {
+   "es": "él poseyó",
+   "nb": "han eide"
+  },
+  "imperfecto": {
+   "es": "él poseía",
+   "nb": "han eide"
+  },
+  "futuro": {
+   "es": "él poseerá",
+   "nb": "han kommer til å eie"
+  },
+  "subjuntivo": {
+   "es": "que él posea",
+   "nb": "at han eier"
+  },
+  "participio": {
+   "es": "poseído",
+   "nb": "eid"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "posponer",
+   "nb": "å utsette"
+  },
+  "presente": {
+   "es": "yo pospongo · él pospone",
+   "nb": "jeg utsetter · han utsetter"
+  },
+  "indefinido": {
+   "es": "él pospuso",
+   "nb": "han utsatte"
+  },
+  "imperfecto": {
+   "es": "él posponía",
+   "nb": "han holdt på å utsette"
+  },
+  "futuro": {
+   "es": "él pospondrá",
+   "nb": "han kommer til å utsette"
+  },
+  "subjuntivo": {
+   "es": "que él posponga",
+   "nb": "at han utsetter"
+  },
+  "participio": {
+   "es": "pospuesto",
+   "nb": "utsatt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prohibir",
+   "nb": "å forby"
+  },
+  "presente": {
+   "es": "yo prohíbo · él prohíbe",
+   "nb": "jeg forbyr · han forbyr"
+  },
+  "indefinido": {
+   "es": "él prohibió",
+   "nb": "han forbød"
+  },
+  "imperfecto": {
+   "es": "él prohibía",
+   "nb": "han holdt på å forby"
+  },
+  "futuro": {
+   "es": "él prohibirá",
+   "nb": "han kommer til å forby"
+  },
+  "subjuntivo": {
+   "es": "que él prohíba",
+   "nb": "at han forbyr"
+  },
+  "participio": {
+   "es": "prohibido",
+   "nb": "forbudt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recalentar",
+   "nb": "å varme opp"
+  },
+  "presente": {
+   "es": "yo recaliento · él recalienta",
+   "nb": "jeg varmer opp · han varmer opp"
+  },
+  "indefinido": {
+   "es": "él recalentó",
+   "nb": "han varmet opp"
+  },
+  "imperfecto": {
+   "es": "él recalentaba",
+   "nb": "han holdt på å varme opp"
+  },
+  "futuro": {
+   "es": "él recalentará",
+   "nb": "han kommer til å varme opp"
+  },
+  "subjuntivo": {
+   "es": "que él recaliente",
+   "nb": "at han varmer opp"
+  },
+  "participio": {
+   "es": "recalentado",
+   "nb": "varmet opp"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recomendar",
+   "nb": "å anbefale"
+  },
+  "presente": {
+   "es": "yo recomiendo · él recomienda",
+   "nb": "jeg anbefaler · han anbefaler"
+  },
+  "indefinido": {
+   "es": "él recomendó",
+   "nb": "han anbefalte"
+  },
+  "imperfecto": {
+   "es": "él recomendaba",
+   "nb": "han holdt på å anbefale"
+  },
+  "futuro": {
+   "es": "él recomendará",
+   "nb": "han kommer til å anbefale"
+  },
+  "subjuntivo": {
+   "es": "que él recomiende",
+   "nb": "at han anbefaler"
+  },
+  "participio": {
+   "es": "recomendado",
+   "nb": "anbefalt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reconocer",
+   "nb": "å kjenne igjen • å anerkjenne"
+  },
+  "presente": {
+   "es": "yo reconozco · él reconoce",
+   "nb": "jeg kjenner igjen · han kjenner igjen"
+  },
+  "indefinido": {
+   "es": "él reconoció",
+   "nb": "han kjente igjen"
+  },
+  "imperfecto": {
+   "es": "él reconocía",
+   "nb": "han kjente igjen"
+  },
+  "futuro": {
+   "es": "él reconocerá",
+   "nb": "han kommer til å kjenne igjen"
+  },
+  "subjuntivo": {
+   "es": "que él reconozca",
+   "nb": "at han kjenner igjen"
+  },
+  "participio": {
+   "es": "reconocido",
+   "nb": "kjent igjen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recordar",
+   "nb": "å huske • å minne om"
+  },
+  "presente": {
+   "es": "yo recuerdo · él recuerda",
+   "nb": "jeg husker · han husker"
+  },
+  "indefinido": {
+   "es": "él recordó",
+   "nb": "han husket"
+  },
+  "imperfecto": {
+   "es": "él recordaba",
+   "nb": "han husket"
+  },
+  "futuro": {
+   "es": "él recordará",
+   "nb": "han kommer til å huske"
+  },
+  "subjuntivo": {
+   "es": "que él recuerde",
+   "nb": "at han husker"
+  },
+  "participio": {
+   "es": "recordado",
+   "nb": "husket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "regar",
+   "nb": "å vanne"
+  },
+  "presente": {
+   "es": "yo riego · él riega",
+   "nb": "jeg vanner · han vanner"
+  },
+  "indefinido": {
+   "es": "él regó",
+   "nb": "han vannet"
+  },
+  "imperfecto": {
+   "es": "él regaba",
+   "nb": "han holdt på å vanne"
+  },
+  "futuro": {
+   "es": "él regará",
+   "nb": "han kommer til å vanne"
+  },
+  "subjuntivo": {
+   "es": "que él riegue",
+   "nb": "at han vanner"
+  },
+  "participio": {
+   "es": "regado",
+   "nb": "vannet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remover",
+   "nb": "å røre om • å flytte"
+  },
+  "presente": {
+   "es": "yo remuevo · él remueve",
+   "nb": "jeg rører om · han rører om"
+  },
+  "indefinido": {
+   "es": "él removió",
+   "nb": "han rørte om"
+  },
+  "imperfecto": {
+   "es": "él removía",
+   "nb": "han holdt på å røre om"
+  },
+  "futuro": {
+   "es": "él removerá",
+   "nb": "han kommer til å røre om"
+  },
+  "subjuntivo": {
+   "es": "que él remueva",
+   "nb": "at han rører om"
+  },
+  "participio": {
+   "es": "removido",
+   "nb": "rørt om"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rendirse",
+   "nb": "å gi opp • å overgi seg"
+  },
+  "presente": {
+   "es": "yo me rindo · él se rinde",
+   "nb": "jeg gir opp · han gir opp"
+  },
+  "indefinido": {
+   "es": "él se rindió",
+   "nb": "han ga opp"
+  },
+  "imperfecto": {
+   "es": "él se rendía",
+   "nb": "han holdt på å gi opp"
+  },
+  "futuro": {
+   "es": "él se rendirá",
+   "nb": "han kommer til å gi opp"
+  },
+  "subjuntivo": {
+   "es": "que él se rinda",
+   "nb": "at han gir opp"
+  },
+  "participio": {
+   "es": "rendido",
+   "nb": "gitt opp"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "repetir",
+   "nb": "å gjenta"
+  },
+  "presente": {
+   "es": "yo repito · él repite",
+   "nb": "jeg gjentar · han gjentar"
+  },
+  "indefinido": {
+   "es": "él repitió",
+   "nb": "han gjentok"
+  },
+  "imperfecto": {
+   "es": "él repetía",
+   "nb": "han holdt på å gjenta"
+  },
+  "futuro": {
+   "es": "él repetirá",
+   "nb": "han kommer til å gjenta"
+  },
+  "subjuntivo": {
+   "es": "que él repita",
+   "nb": "at han gjentar"
+  },
+  "participio": {
+   "es": "repetido",
+   "nb": "gjentatt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "salir",
+   "nb": "å gå ut • å forlate"
+  },
+  "presente": {
+   "es": "yo salgo · él sale",
+   "nb": "jeg går ut · han går ut"
+  },
+  "indefinido": {
+   "es": "él salió",
+   "nb": "han gikk ut"
+  },
+  "imperfecto": {
+   "es": "él salía",
+   "nb": "han holdt på å gå ut"
+  },
+  "futuro": {
+   "es": "él saldrá",
+   "nb": "han kommer til å gå ut"
+  },
+  "subjuntivo": {
+   "es": "que él salga",
+   "nb": "at han går ut"
+  },
+  "participio": {
+   "es": "salido",
+   "nb": "gått ut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "seguir",
+   "nb": "å følge • å fortsette"
+  },
+  "presente": {
+   "es": "yo sigo · él sigue",
+   "nb": "jeg følger · han følger"
+  },
+  "indefinido": {
+   "es": "él siguió",
+   "nb": "han fulgte"
+  },
+  "imperfecto": {
+   "es": "él seguía",
+   "nb": "han holdt på å følge"
+  },
+  "futuro": {
+   "es": "él seguirá",
+   "nb": "han kommer til å følge"
+  },
+  "subjuntivo": {
+   "es": "que él siga",
+   "nb": "at han følger"
+  },
+  "participio": {
+   "es": "seguido",
+   "nb": "fulgt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentarse",
+   "nb": "å sette seg"
+  },
+  "presente": {
+   "es": "yo me siento · él se sienta",
+   "nb": "jeg setter meg · han setter seg"
+  },
+  "indefinido": {
+   "es": "él se sentó",
+   "nb": "han satte seg"
+  },
+  "imperfecto": {
+   "es": "él se sentaba",
+   "nb": "han holdt på å sette seg"
+  },
+  "futuro": {
+   "es": "él se sentará",
+   "nb": "han kommer til å sette seg"
+  },
+  "subjuntivo": {
+   "es": "que él se siente",
+   "nb": "at han setter seg"
+  },
+  "participio": {
+   "es": "sentado",
+   "nb": "satt seg"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentir",
+   "nb": "å føle • å beklage"
+  },
+  "presente": {
+   "es": "yo siento · él siente",
+   "nb": "jeg føler · han føler"
+  },
+  "indefinido": {
+   "es": "él sintió",
+   "nb": "han følte"
+  },
+  "imperfecto": {
+   "es": "él sentía",
+   "nb": "han holdt på å føle"
+  },
+  "futuro": {
+   "es": "él sentirá",
+   "nb": "han kommer til å føle"
+  },
+  "subjuntivo": {
+   "es": "que él sienta",
+   "nb": "at han føler"
+  },
+  "participio": {
+   "es": "sentido",
+   "nb": "følt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonar",
+   "nb": "å lyde • å ringe"
+  },
+  "presente": {
+   "es": "yo sueno · él suena",
+   "nb": "jeg lyder · det lyder"
+  },
+  "indefinido": {
+   "es": "él sonó",
+   "nb": "det lød"
+  },
+  "imperfecto": {
+   "es": "él sonaba",
+   "nb": "det holdt på å lyde"
+  },
+  "futuro": {
+   "es": "él sonará",
+   "nb": "det kommer til å lyde"
+  },
+  "subjuntivo": {
+   "es": "que él suene",
+   "nb": "at det lyder"
+  },
+  "participio": {
+   "es": "sonado",
+   "nb": "lydt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soñar",
+   "nb": "å drømme"
+  },
+  "presente": {
+   "es": "yo sueño · él sueña",
+   "nb": "jeg drømmer · han drømmer"
+  },
+  "indefinido": {
+   "es": "él soñó",
+   "nb": "han drømte"
+  },
+  "imperfecto": {
+   "es": "él soñaba",
+   "nb": "han holdt på å drømme"
+  },
+  "futuro": {
+   "es": "él soñará",
+   "nb": "han kommer til å drømme"
+  },
+  "subjuntivo": {
+   "es": "que él sueñe",
+   "nb": "at han drømmer"
+  },
+  "participio": {
+   "es": "soñado",
+   "nb": "drømt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "teñir",
+   "nb": "å farge"
+  },
+  "presente": {
+   "es": "yo tiño · él tiñe",
+   "nb": "jeg farger · han farger"
+  },
+  "indefinido": {
+   "es": "él tiñó",
+   "nb": "han farget"
+  },
+  "imperfecto": {
+   "es": "él teñía",
+   "nb": "han holdt på å farge"
+  },
+  "futuro": {
+   "es": "él teñirá",
+   "nb": "han kommer til å farge"
+  },
+  "subjuntivo": {
+   "es": "que él tiña",
+   "nb": "at han farger"
+  },
+  "participio": {
+   "es": "teñido",
+   "nb": "farget"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traducir",
+   "nb": "å oversette"
+  },
+  "presente": {
+   "es": "yo traduzco · él traduce",
+   "nb": "jeg oversetter · han oversetter"
+  },
+  "indefinido": {
+   "es": "él tradujo",
+   "nb": "han oversatte"
+  },
+  "imperfecto": {
+   "es": "él traducía",
+   "nb": "han holdt på å oversette"
+  },
+  "futuro": {
+   "es": "él traducirá",
+   "nb": "han kommer til å oversette"
+  },
+  "subjuntivo": {
+   "es": "que él traduzca",
+   "nb": "at han oversetter"
+  },
+  "participio": {
+   "es": "traducido",
+   "nb": "oversatt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "verter",
+   "nb": "å helle • å søle"
+  },
+  "presente": {
+   "es": "yo vierto · él vierte",
+   "nb": "jeg heller · han heller"
+  },
+  "indefinido": {
+   "es": "él vertió",
+   "nb": "han helte"
+  },
+  "imperfecto": {
+   "es": "él vertía",
+   "nb": "han holdt på å helle"
+  },
+  "futuro": {
+   "es": "él verterá",
+   "nb": "han kommer til å helle"
+  },
+  "subjuntivo": {
+   "es": "que él vierta",
+   "nb": "at han heller"
+  },
+  "participio": {
+   "es": "vertido",
+   "nb": "helt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vestir",
+   "nb": "å kle • å kle på"
+  },
+  "presente": {
+   "es": "yo visto · él viste",
+   "nb": "jeg kler på · han kler på"
+  },
+  "indefinido": {
+   "es": "él vistió",
+   "nb": "han kledde på"
+  },
+  "imperfecto": {
+   "es": "él vestía",
+   "nb": "han holdt på å kle på"
+  },
+  "futuro": {
+   "es": "él vestirá",
+   "nb": "han kommer til å kle på"
+  },
+  "subjuntivo": {
+   "es": "que él vista",
+   "nb": "at han kler på"
+  },
+  "participio": {
+   "es": "vestido",
+   "nb": "kledd på"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volver",
+   "nb": "å komme tilbake • å vende tilbake"
+  },
+  "presente": {
+   "es": "yo vuelvo · él vuelve",
+   "nb": "jeg kommer tilbake · han kommer tilbake"
+  },
+  "indefinido": {
+   "es": "él volvió",
+   "nb": "han kom tilbake"
+  },
+  "imperfecto": {
+   "es": "él volvía",
+   "nb": "han holdt på å komme tilbake"
+  },
+  "futuro": {
+   "es": "él volverá",
+   "nb": "han kommer til å komme tilbake"
+  },
+  "subjuntivo": {
+   "es": "que él vuelva",
+   "nb": "at han kommer tilbake"
+  },
+  "participio": {
+   "es": "vuelto",
+   "nb": "kommet tilbake"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abastecer",
+   "nb": "å forsyne • å forsørge"
+  },
+  "presente": {
+   "es": "yo abastezco · él abastece",
+   "nb": "jeg forsyner · han forsyner"
+  },
+  "indefinido": {
+   "es": "él abasteció",
+   "nb": "han forsynte"
+  },
+  "imperfecto": {
+   "es": "él abastecía",
+   "nb": "han holdt på å forsyne"
+  },
+  "futuro": {
+   "es": "él abastecerá",
+   "nb": "han kommer til å forsyne"
+  },
+  "subjuntivo": {
+   "es": "que él abastezca",
+   "nb": "at han forsyner"
+  },
+  "participio": {
+   "es": "abastecido",
+   "nb": "forsynt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "acordar",
+   "nb": "å avtale • å bestemme"
+  },
+  "presente": {
+   "es": "yo acuerdo · él acuerda",
+   "nb": "jeg avtaler · han avtaler"
+  },
+  "indefinido": {
+   "es": "él acordó",
+   "nb": "han avtalte"
+  },
+  "imperfecto": {
+   "es": "él acordaba",
+   "nb": "han holdt på å avtale"
+  },
+  "futuro": {
+   "es": "él acordará",
+   "nb": "han kommer til å avtale"
+  },
+  "subjuntivo": {
+   "es": "que él acuerde",
+   "nb": "at han avtaler"
+  },
+  "participio": {
+   "es": "acordado",
+   "nb": "avtalt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adquirir",
+   "nb": "å erverve • å anskaffe"
+  },
+  "presente": {
+   "es": "yo adquiero · él adquiere",
+   "nb": "jeg erverver · han erverver"
+  },
+  "indefinido": {
+   "es": "él adquirió",
+   "nb": "han ervervet"
+  },
+  "imperfecto": {
+   "es": "él adquiría",
+   "nb": "han holdt på å erverve"
+  },
+  "futuro": {
+   "es": "él adquirirá",
+   "nb": "han kommer til å erverve"
+  },
+  "subjuntivo": {
+   "es": "que él adquiera",
+   "nb": "at han erverver"
+  },
+  "participio": {
+   "es": "adquirido",
+   "nb": "ervervet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adscribir",
+   "nb": "å tildele • å plassere"
+  },
+  "presente": {
+   "es": "yo adscribo · él adscribe",
+   "nb": "jeg tildeler · han tildeler"
+  },
+  "indefinido": {
+   "es": "él adscribió",
+   "nb": "han tildelte"
+  },
+  "imperfecto": {
+   "es": "él adscribía",
+   "nb": "han holdt på å tildele"
+  },
+  "futuro": {
+   "es": "él adscribirá",
+   "nb": "han kommer til å tildele"
+  },
+  "subjuntivo": {
+   "es": "que él adscriba",
+   "nb": "at han tildeler"
+  },
+  "participio": {
+   "es": "adscrito",
+   "nb": "tildelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ahumar",
+   "nb": "å røyke (mat)"
+  },
+  "presente": {
+   "es": "yo ahúmo · él ahúma",
+   "nb": "jeg røyker · han røyker"
+  },
+  "indefinido": {
+   "es": "él ahumó",
+   "nb": "han røykte"
+  },
+  "imperfecto": {
+   "es": "él ahumaba",
+   "nb": "han holdt på å røyke"
+  },
+  "futuro": {
+   "es": "él ahumará",
+   "nb": "han kommer til å røyke"
+  },
+  "subjuntivo": {
+   "es": "que él ahúme",
+   "nb": "at han røyker"
+  },
+  "participio": {
+   "es": "ahumado",
+   "nb": "røykt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aislar",
+   "nb": "å isolere"
+  },
+  "presente": {
+   "es": "yo aíslo · él aísla",
+   "nb": "jeg isolerer · han isolerer"
+  },
+  "indefinido": {
+   "es": "él aisló",
+   "nb": "han isolerte"
+  },
+  "imperfecto": {
+   "es": "él aislaba",
+   "nb": "han holdt på å isolere"
+  },
+  "futuro": {
+   "es": "él aislará",
+   "nb": "han kommer til å isolere"
+  },
+  "subjuntivo": {
+   "es": "que él aísle",
+   "nb": "at han isolerer"
+  },
+  "participio": {
+   "es": "aislado",
+   "nb": "isolert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "alentar",
+   "nb": "å oppmuntre"
+  },
+  "presente": {
+   "es": "yo aliento · él alienta",
+   "nb": "jeg oppmuntrer · han oppmuntrer"
+  },
+  "indefinido": {
+   "es": "él alentó",
+   "nb": "han oppmuntret"
+  },
+  "imperfecto": {
+   "es": "él alentaba",
+   "nb": "han holdt på å oppmuntre"
+  },
+  "futuro": {
+   "es": "él alentará",
+   "nb": "han kommer til å oppmuntre"
+  },
+  "subjuntivo": {
+   "es": "que él aliente",
+   "nb": "at han oppmuntrer"
+  },
+  "participio": {
+   "es": "alentado",
+   "nb": "oppmuntret"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "apostar",
+   "nb": "å vedde • å satse"
+  },
+  "presente": {
+   "es": "yo apuesto · él apuesta",
+   "nb": "jeg vedder · han vedder"
+  },
+  "indefinido": {
+   "es": "él apostó",
+   "nb": "han veddet"
+  },
+  "imperfecto": {
+   "es": "él apostaba",
+   "nb": "han holdt på å vedde"
+  },
+  "futuro": {
+   "es": "él apostará",
+   "nb": "han kommer til å vedde"
+  },
+  "subjuntivo": {
+   "es": "que él apueste",
+   "nb": "at han vedder"
+  },
+  "participio": {
+   "es": "apostado",
+   "nb": "veddet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aprobar",
+   "nb": "å bestå (eksamen) • å godkjenne"
+  },
+  "presente": {
+   "es": "yo apruebo · él aprueba",
+   "nb": "jeg består · han består"
+  },
+  "indefinido": {
+   "es": "él aprobó",
+   "nb": "han bestod"
+  },
+  "imperfecto": {
+   "es": "él aprobaba",
+   "nb": "han holdt på å bestå"
+  },
+  "futuro": {
+   "es": "él aprobará",
+   "nb": "han kommer til å bestå"
+  },
+  "subjuntivo": {
+   "es": "que él apruebe",
+   "nb": "at han består"
+  },
+  "participio": {
+   "es": "aprobado",
+   "nb": "bestått"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "arrepentirse",
+   "nb": "å angre • å angre seg"
+  },
+  "presente": {
+   "es": "yo me arrepiento · él se arrepiente",
+   "nb": "jeg angrer · han angrer"
+  },
+  "indefinido": {
+   "es": "él se arrepintió",
+   "nb": "han angret"
+  },
+  "imperfecto": {
+   "es": "él se arrepentía",
+   "nb": "han angret"
+  },
+  "futuro": {
+   "es": "él se arrepentirá",
+   "nb": "han kommer til å angre"
+  },
+  "subjuntivo": {
+   "es": "que él se arrepienta",
+   "nb": "at han angrer"
+  },
+  "participio": {
+   "es": "arrepentido",
+   "nb": "angret"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "asir",
+   "nb": "å gripe • å ta tak i"
+  },
+  "presente": {
+   "es": "yo asgo · él ase",
+   "nb": "jeg griper · han griper"
+  },
+  "indefinido": {
+   "es": "él asió",
+   "nb": "han grep"
+  },
+  "imperfecto": {
+   "es": "él asía",
+   "nb": "han holdt på å gripe"
+  },
+  "futuro": {
+   "es": "él asirá",
+   "nb": "han kommer til å gripe"
+  },
+  "subjuntivo": {
+   "es": "que él asga",
+   "nb": "at han griper"
+  },
+  "participio": {
+   "es": "asido",
+   "nb": "grepet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atravesar",
+   "nb": "å krysse • å gå gjennom"
+  },
+  "presente": {
+   "es": "yo atravieso · él atraviesa",
+   "nb": "jeg krysser · han krysser"
+  },
+  "indefinido": {
+   "es": "él atravesó",
+   "nb": "han krysset"
+  },
+  "imperfecto": {
+   "es": "él atravesaba",
+   "nb": "han holdt på å krysse"
+  },
+  "futuro": {
+   "es": "él atravesará",
+   "nb": "han kommer til å krysse"
+  },
+  "subjuntivo": {
+   "es": "que él atraviese",
+   "nb": "at han krysser"
+  },
+  "participio": {
+   "es": "atravesado",
+   "nb": "krysset"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aullar",
+   "nb": "å hyle"
+  },
+  "presente": {
+   "es": "yo aúllo · él aúlla",
+   "nb": "jeg hyler · han hyler"
+  },
+  "indefinido": {
+   "es": "él aulló",
+   "nb": "han hylte"
+  },
+  "imperfecto": {
+   "es": "él aullaba",
+   "nb": "han holdt på å hyle"
+  },
+  "futuro": {
+   "es": "él aullará",
+   "nb": "han kommer til å hyle"
+  },
+  "subjuntivo": {
+   "es": "que él aúlle",
+   "nb": "at han hyler"
+  },
+  "participio": {
+   "es": "aullado",
+   "nb": "hylt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concertar",
+   "nb": "å avtale • å arrangere"
+  },
+  "presente": {
+   "es": "yo concierto · él concierta",
+   "nb": "jeg avtaler · han avtaler"
+  },
+  "indefinido": {
+   "es": "él concertó",
+   "nb": "han avtalte"
+  },
+  "imperfecto": {
+   "es": "él concertaba",
+   "nb": "han holdt på å avtale"
+  },
+  "futuro": {
+   "es": "él concertará",
+   "nb": "han kommer til å avtale"
+  },
+  "subjuntivo": {
+   "es": "que él concierte",
+   "nb": "at han avtaler"
+  },
+  "participio": {
+   "es": "concertado",
+   "nb": "avtalt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "consolar",
+   "nb": "å trøste"
+  },
+  "presente": {
+   "es": "yo consuelo · él consuela",
+   "nb": "jeg trøster · han trøster"
+  },
+  "indefinido": {
+   "es": "él consoló",
+   "nb": "han trøstet"
+  },
+  "imperfecto": {
+   "es": "él consolaba",
+   "nb": "han holdt på å trøste"
+  },
+  "futuro": {
+   "es": "él consolará",
+   "nb": "han kommer til å trøste"
+  },
+  "subjuntivo": {
+   "es": "que él consuele",
+   "nb": "at han trøster"
+  },
+  "participio": {
+   "es": "consolado",
+   "nb": "trøstet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contener",
+   "nb": "å inneholde"
+  },
+  "presente": {
+   "es": "yo contengo · él contiene",
+   "nb": "jeg inneholder · den inneholder"
+  },
+  "indefinido": {
+   "es": "él contuvo",
+   "nb": "den inneholdt"
+  },
+  "imperfecto": {
+   "es": "él contenía",
+   "nb": "den inneholdt"
+  },
+  "futuro": {
+   "es": "él contendrá",
+   "nb": "den kommer til å inneholde"
+  },
+  "subjuntivo": {
+   "es": "que él contenga",
+   "nb": "at den inneholder"
+  },
+  "participio": {
+   "es": "contenido",
+   "nb": "inneholdt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contraerse",
+   "nb": "å trekke seg sammen"
+  },
+  "presente": {
+   "es": "yo me contraigo · él se contrae",
+   "nb": "jeg trekker meg sammen · den trekker seg sammen"
+  },
+  "indefinido": {
+   "es": "él se contrajo",
+   "nb": "den trakk seg sammen"
+  },
+  "imperfecto": {
+   "es": "él se contraía",
+   "nb": "den holdt på å trekke seg sammen"
+  },
+  "futuro": {
+   "es": "él se contraerá",
+   "nb": "den kommer til å trekke seg sammen"
+  },
+  "subjuntivo": {
+   "es": "que él se contraiga",
+   "nb": "at den trekker seg sammen"
+  },
+  "participio": {
+   "es": "contraído",
+   "nb": "trukket seg sammen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contribuir",
+   "nb": "å bidra"
+  },
+  "presente": {
+   "es": "yo contribuyo · él contribuye",
+   "nb": "jeg bidrar · han bidrar"
+  },
+  "indefinido": {
+   "es": "él contribuyó",
+   "nb": "han bidro"
+  },
+  "imperfecto": {
+   "es": "él contribuía",
+   "nb": "han holdt på å bidra"
+  },
+  "futuro": {
+   "es": "él contribuirá",
+   "nb": "han kommer til å bidra"
+  },
+  "subjuntivo": {
+   "es": "que él contribuya",
+   "nb": "at han bidrar"
+  },
+  "participio": {
+   "es": "contribuido",
+   "nb": "bidratt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "corregir",
+   "nb": "å rette • å korrigere"
+  },
+  "presente": {
+   "es": "yo corrijo · él corrige",
+   "nb": "jeg retter · han retter"
+  },
+  "indefinido": {
+   "es": "él corrigió",
+   "nb": "han rettet"
+  },
+  "imperfecto": {
+   "es": "él corregía",
+   "nb": "han holdt på å rette"
+  },
+  "futuro": {
+   "es": "él corregirá",
+   "nb": "han kommer til å rette"
+  },
+  "subjuntivo": {
+   "es": "que él corrija",
+   "nb": "at han retter"
+  },
+  "participio": {
+   "es": "corregido",
+   "nb": "rettet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cubrir",
+   "nb": "å dekke"
+  },
+  "presente": {
+   "es": "yo cubro · él cubre",
+   "nb": "jeg dekker · han dekker"
+  },
+  "indefinido": {
+   "es": "él cubrió",
+   "nb": "han dekket"
+  },
+  "imperfecto": {
+   "es": "él cubría",
+   "nb": "han holdt på å dekke"
+  },
+  "futuro": {
+   "es": "él cubrirá",
+   "nb": "han kommer til å dekke"
+  },
+  "subjuntivo": {
+   "es": "que él cubra",
+   "nb": "at han dekker"
+  },
+  "participio": {
+   "es": "cubierto",
+   "nb": "dekket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "defender",
+   "nb": "å forsvare"
+  },
+  "presente": {
+   "es": "yo defiendo · él defiende",
+   "nb": "jeg forsvarer · han forsvarer"
+  },
+  "indefinido": {
+   "es": "él defendió",
+   "nb": "han forsvarte"
+  },
+  "imperfecto": {
+   "es": "él defendía",
+   "nb": "han holdt på å forsvare"
+  },
+  "futuro": {
+   "es": "él defenderá",
+   "nb": "han kommer til å forsvare"
+  },
+  "subjuntivo": {
+   "es": "que él defienda",
+   "nb": "at han forsvarer"
+  },
+  "participio": {
+   "es": "defendido",
+   "nb": "forsvart"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demoler",
+   "nb": "å rive ned"
+  },
+  "presente": {
+   "es": "yo demuelo · él demuele",
+   "nb": "jeg river ned · han river ned"
+  },
+  "indefinido": {
+   "es": "él demolió",
+   "nb": "han rev ned"
+  },
+  "imperfecto": {
+   "es": "él demolía",
+   "nb": "han holdt på å rive ned"
+  },
+  "futuro": {
+   "es": "él demolerá",
+   "nb": "han kommer til å rive ned"
+  },
+  "subjuntivo": {
+   "es": "que él demuela",
+   "nb": "at han river ned"
+  },
+  "participio": {
+   "es": "demolido",
+   "nb": "revet ned"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demostrar",
+   "nb": "å bevise • å vise"
+  },
+  "presente": {
+   "es": "yo demuestro · él demuestra",
+   "nb": "jeg beviser · han beviser"
+  },
+  "indefinido": {
+   "es": "él demostró",
+   "nb": "han beviste"
+  },
+  "imperfecto": {
+   "es": "él demostraba",
+   "nb": "han holdt på å bevise"
+  },
+  "futuro": {
+   "es": "él demostrará",
+   "nb": "han kommer til å bevise"
+  },
+  "subjuntivo": {
+   "es": "que él demuestre",
+   "nb": "at han beviser"
+  },
+  "participio": {
+   "es": "demostrado",
+   "nb": "bevist"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "derretirse",
+   "nb": "å smelte"
+  },
+  "presente": {
+   "es": "yo me derrito · él se derrite",
+   "nb": "jeg smelter · den smelter"
+  },
+  "indefinido": {
+   "es": "él se derritió",
+   "nb": "den smeltet"
+  },
+  "imperfecto": {
+   "es": "él se derretía",
+   "nb": "den holdt på å smelte"
+  },
+  "futuro": {
+   "es": "él se derretirá",
+   "nb": "den kommer til å smelte"
+  },
+  "subjuntivo": {
+   "es": "que él se derrita",
+   "nb": "at den smelter"
+  },
+  "participio": {
+   "es": "derretido",
+   "nb": "smeltet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descender",
+   "nb": "å gå ned • å synke"
+  },
+  "presente": {
+   "es": "yo desciendo · él desciende",
+   "nb": "jeg går ned · han går ned"
+  },
+  "indefinido": {
+   "es": "él descendió",
+   "nb": "han gikk ned"
+  },
+  "imperfecto": {
+   "es": "él descendía",
+   "nb": "han holdt på å gå ned"
+  },
+  "futuro": {
+   "es": "él descenderá",
+   "nb": "han kommer til å gå ned"
+  },
+  "subjuntivo": {
+   "es": "que él descienda",
+   "nb": "at han går ned"
+  },
+  "participio": {
+   "es": "descendido",
+   "nb": "gått ned"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenvolverse",
+   "nb": "å klare seg"
+  },
+  "presente": {
+   "es": "yo me desenvuelvo · él se desenvuelve",
+   "nb": "jeg klarer meg · han klarer seg"
+  },
+  "indefinido": {
+   "es": "él se desenvolvió",
+   "nb": "han klarte seg"
+  },
+  "imperfecto": {
+   "es": "él se desenvolvía",
+   "nb": "han holdt på å klare seg"
+  },
+  "futuro": {
+   "es": "él se desenvolverá",
+   "nb": "han kommer til å klare seg"
+  },
+  "subjuntivo": {
+   "es": "que él se desenvuelva",
+   "nb": "at han klarer seg"
+  },
+  "participio": {
+   "es": "desenvuelto",
+   "nb": "klart seg"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "destruir",
+   "nb": "å ødelegge"
+  },
+  "presente": {
+   "es": "yo destruyo · él destruye",
+   "nb": "jeg ødelegger · han ødelegger"
+  },
+  "indefinido": {
+   "es": "él destruyó",
+   "nb": "han ødela"
+  },
+  "imperfecto": {
+   "es": "él destruía",
+   "nb": "han holdt på å ødelegge"
+  },
+  "futuro": {
+   "es": "él destruirá",
+   "nb": "han kommer til å ødelegge"
+  },
+  "subjuntivo": {
+   "es": "que él destruya",
+   "nb": "at han ødelegger"
+  },
+  "participio": {
+   "es": "destruido",
+   "nb": "ødelagt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "diferir",
+   "nb": "å skille seg • å utsette"
+  },
+  "presente": {
+   "es": "yo difiero · él difiere",
+   "nb": "jeg skiller meg · det skiller seg"
+  },
+  "indefinido": {
+   "es": "él difirió",
+   "nb": "det skilte seg"
+  },
+  "imperfecto": {
+   "es": "él difería",
+   "nb": "det skilte seg"
+  },
+  "futuro": {
+   "es": "él diferirá",
+   "nb": "det kommer til å skille seg"
+  },
+  "subjuntivo": {
+   "es": "que él difiera",
+   "nb": "at det skiller seg"
+  },
+  "participio": {
+   "es": "diferido",
+   "nb": "skilt seg"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distraer",
+   "nb": "å distrahere • å underholde"
+  },
+  "presente": {
+   "es": "yo distraigo · él distrae",
+   "nb": "jeg distraherer · han distraherer"
+  },
+  "indefinido": {
+   "es": "él distrajo",
+   "nb": "han distraherte"
+  },
+  "imperfecto": {
+   "es": "él distraía",
+   "nb": "han holdt på å distrahere"
+  },
+  "futuro": {
+   "es": "él distraerá",
+   "nb": "han kommer til å distrahere"
+  },
+  "subjuntivo": {
+   "es": "que él distraiga",
+   "nb": "at han distraherer"
+  },
+  "participio": {
+   "es": "distraído",
+   "nb": "distrahert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distribuir",
+   "nb": "å fordele • å dele ut"
+  },
+  "presente": {
+   "es": "yo distribuyo · él distribuye",
+   "nb": "jeg fordeler · han fordeler"
+  },
+  "indefinido": {
+   "es": "él distribuyó",
+   "nb": "han fordelte"
+  },
+  "imperfecto": {
+   "es": "él distribuía",
+   "nb": "han holdt på å fordele"
+  },
+  "futuro": {
+   "es": "él distribuirá",
+   "nb": "han kommer til å fordele"
+  },
+  "subjuntivo": {
+   "es": "que él distribuya",
+   "nb": "at han fordeler"
+  },
+  "participio": {
+   "es": "distribuido",
+   "nb": "fordelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "divertirse",
+   "nb": "å more seg • å ha det gøy"
+  },
+  "presente": {
+   "es": "yo me divierto · él se divierte",
+   "nb": "jeg morer meg · han morer seg"
+  },
+  "indefinido": {
+   "es": "él se divirtió",
+   "nb": "han moret seg"
+  },
+  "imperfecto": {
+   "es": "él se divertía",
+   "nb": "han holdt på å more seg"
+  },
+  "futuro": {
+   "es": "él se divertirá",
+   "nb": "han kommer til å more seg"
+  },
+  "subjuntivo": {
+   "es": "que él se divierta",
+   "nb": "at han morer seg"
+  },
+  "participio": {
+   "es": "divertido",
+   "nb": "moret seg"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encerrar",
+   "nb": "å låse inne • å stenge inne"
+  },
+  "presente": {
+   "es": "yo encierro · él encierra",
+   "nb": "jeg låser inne · han låser inne"
+  },
+  "indefinido": {
+   "es": "él encerró",
+   "nb": "han låste inne"
+  },
+  "imperfecto": {
+   "es": "él encerraba",
+   "nb": "han holdt på å låse inne"
+  },
+  "futuro": {
+   "es": "él encerrará",
+   "nb": "han kommer til å låse inne"
+  },
+  "subjuntivo": {
+   "es": "que él encierre",
+   "nb": "at han låser inne"
+  },
+  "participio": {
+   "es": "encerrado",
+   "nb": "låst inne"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encomendar",
+   "nb": "å betro"
+  },
+  "presente": {
+   "es": "yo encomiendo · él encomienda",
+   "nb": "jeg betror · han betror"
+  },
+  "indefinido": {
+   "es": "él encomendó",
+   "nb": "han betrodde"
+  },
+  "imperfecto": {
+   "es": "él encomendaba",
+   "nb": "han holdt på å betro"
+  },
+  "futuro": {
+   "es": "él encomendará",
+   "nb": "han kommer til å betro"
+  },
+  "subjuntivo": {
+   "es": "que él encomiende",
+   "nb": "at han betror"
+  },
+  "participio": {
+   "es": "encomendado",
+   "nb": "betrodd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "enterrar",
+   "nb": "å begrave"
+  },
+  "presente": {
+   "es": "yo entierro · él entierra",
+   "nb": "jeg begraver · han begraver"
+  },
+  "indefinido": {
+   "es": "él enterró",
+   "nb": "han begravde"
+  },
+  "imperfecto": {
+   "es": "él enterraba",
+   "nb": "han holdt på å begrave"
+  },
+  "futuro": {
+   "es": "él enterrará",
+   "nb": "han kommer til å begrave"
+  },
+  "subjuntivo": {
+   "es": "que él entierre",
+   "nb": "at han begraver"
+  },
+  "participio": {
+   "es": "enterrado",
+   "nb": "begravd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entretener",
+   "nb": "å underholde • å oppholde"
+  },
+  "presente": {
+   "es": "yo entretengo · él entretiene",
+   "nb": "jeg underholder · han underholder"
+  },
+  "indefinido": {
+   "es": "él entretuvo",
+   "nb": "han underholdt"
+  },
+  "imperfecto": {
+   "es": "él entretenía",
+   "nb": "han holdt på å underholde"
+  },
+  "futuro": {
+   "es": "él entretendrá",
+   "nb": "han kommer til å underholde"
+  },
+  "subjuntivo": {
+   "es": "que él entretenga",
+   "nb": "at han underholder"
+  },
+  "participio": {
+   "es": "entretenido",
+   "nb": "underholdt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "envolver",
+   "nb": "å pakke inn"
+  },
+  "presente": {
+   "es": "yo envuelvo · él envuelve",
+   "nb": "jeg pakker inn · han pakker inn"
+  },
+  "indefinido": {
+   "es": "él envolvió",
+   "nb": "han pakket inn"
+  },
+  "imperfecto": {
+   "es": "él envolvía",
+   "nb": "han holdt på å pakke inn"
+  },
+  "futuro": {
+   "es": "él envolverá",
+   "nb": "han kommer til å pakke inn"
+  },
+  "subjuntivo": {
+   "es": "que él envuelva",
+   "nb": "at han pakker inn"
+  },
+  "participio": {
+   "es": "envuelto",
+   "nb": "pakket inn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esforzarse",
+   "nb": "å anstrenge seg"
+  },
+  "presente": {
+   "es": "yo me esfuerzo · él se esfuerza",
+   "nb": "jeg anstrenger meg · han anstrenger seg"
+  },
+  "indefinido": {
+   "es": "él se esforzó",
+   "nb": "han anstrengte seg"
+  },
+  "imperfecto": {
+   "es": "él se esforzaba",
+   "nb": "han holdt på å anstrenge seg"
+  },
+  "futuro": {
+   "es": "él se esforzará",
+   "nb": "han kommer til å anstrenge seg"
+  },
+  "subjuntivo": {
+   "es": "que él se esfuerce",
+   "nb": "at han anstrenger seg"
+  },
+  "participio": {
+   "es": "esforzado",
+   "nb": "anstrengt seg"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "establecer",
+   "nb": "å etablere • å fastsette"
+  },
+  "presente": {
+   "es": "yo establezco · él establece",
+   "nb": "jeg etablerer · han etablerer"
+  },
+  "indefinido": {
+   "es": "él estableció",
+   "nb": "han etablerte"
+  },
+  "imperfecto": {
+   "es": "él establecía",
+   "nb": "han holdt på å etablere"
+  },
+  "futuro": {
+   "es": "él establecerá",
+   "nb": "han kommer til å etablere"
+  },
+  "subjuntivo": {
+   "es": "que él establezca",
+   "nb": "at han etablerer"
+  },
+  "participio": {
+   "es": "establecido",
+   "nb": "etablert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estremecerse",
+   "nb": "å grøsse • å skjelve"
+  },
+  "presente": {
+   "es": "yo me estremezco · él se estremece",
+   "nb": "jeg grøsser · han grøsser"
+  },
+  "indefinido": {
+   "es": "él se estremeció",
+   "nb": "han grøsset"
+  },
+  "imperfecto": {
+   "es": "él se estremecía",
+   "nb": "han holdt på å grøsse"
+  },
+  "futuro": {
+   "es": "él se estremecerá",
+   "nb": "han kommer til å grøsse"
+  },
+  "subjuntivo": {
+   "es": "que él se estremezca",
+   "nb": "at han grøsser"
+  },
+  "participio": {
+   "es": "estremecido",
+   "nb": "grøsset"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "excluir",
+   "nb": "å utelukke"
+  },
+  "presente": {
+   "es": "yo excluyo · él excluye",
+   "nb": "jeg utelukker · han utelukker"
+  },
+  "indefinido": {
+   "es": "él excluyó",
+   "nb": "han utelukket"
+  },
+  "imperfecto": {
+   "es": "él excluía",
+   "nb": "han holdt på å utelukke"
+  },
+  "futuro": {
+   "es": "él excluirá",
+   "nb": "han kommer til å utelukke"
+  },
+  "subjuntivo": {
+   "es": "que él excluya",
+   "nb": "at han utelukker"
+  },
+  "participio": {
+   "es": "excluido",
+   "nb": "utelukket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "expedir",
+   "nb": "å utstede • å sende"
+  },
+  "presente": {
+   "es": "yo expido · él expide",
+   "nb": "jeg utsteder · han utsteder"
+  },
+  "indefinido": {
+   "es": "él expidió",
+   "nb": "han utstedte"
+  },
+  "imperfecto": {
+   "es": "él expedía",
+   "nb": "han holdt på å utstede"
+  },
+  "futuro": {
+   "es": "él expedirá",
+   "nb": "han kommer til å utstede"
+  },
+  "subjuntivo": {
+   "es": "que él expida",
+   "nb": "at han utsteder"
+  },
+  "participio": {
+   "es": "expedido",
+   "nb": "utstedt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "exponer",
+   "nb": "å stille ut • å legge fram"
+  },
+  "presente": {
+   "es": "yo expongo · él expone",
+   "nb": "jeg stiller ut · han stiller ut"
+  },
+  "indefinido": {
+   "es": "él expuso",
+   "nb": "han stilte ut"
+  },
+  "imperfecto": {
+   "es": "él exponía",
+   "nb": "han holdt på å stille ut"
+  },
+  "futuro": {
+   "es": "él expondrá",
+   "nb": "han kommer til å stille ut"
+  },
+  "subjuntivo": {
+   "es": "que él exponga",
+   "nb": "at han stiller ut"
+  },
+  "participio": {
+   "es": "expuesto",
+   "nb": "stilt ut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "extender",
+   "nb": "å spre • å strekke ut"
+  },
+  "presente": {
+   "es": "yo extiendo · él extiende",
+   "nb": "jeg sprer · han sprer"
+  },
+  "indefinido": {
+   "es": "él extendió",
+   "nb": "han spredte"
+  },
+  "imperfecto": {
+   "es": "él extendía",
+   "nb": "han holdt på å spre"
+  },
+  "futuro": {
+   "es": "él extenderá",
+   "nb": "han kommer til å spre"
+  },
+  "subjuntivo": {
+   "es": "que él extienda",
+   "nb": "at han sprer"
+  },
+  "participio": {
+   "es": "extendido",
+   "nb": "spredt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fluir",
+   "nb": "å flyte • å strømme"
+  },
+  "presente": {
+   "es": "yo fluyo · él fluye",
+   "nb": "jeg flyter · det flyter"
+  },
+  "indefinido": {
+   "es": "él fluyó",
+   "nb": "det fløt"
+  },
+  "imperfecto": {
+   "es": "él fluía",
+   "nb": "det holdt på å flyte"
+  },
+  "futuro": {
+   "es": "él fluirá",
+   "nb": "det kommer til å flyte"
+  },
+  "subjuntivo": {
+   "es": "que él fluya",
+   "nb": "at det flyter"
+  },
+  "participio": {
+   "es": "fluido",
+   "nb": "flytt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fortalecer",
+   "nb": "å styrke"
+  },
+  "presente": {
+   "es": "yo fortalezco · él fortalece",
+   "nb": "jeg styrker · han styrker"
+  },
+  "indefinido": {
+   "es": "él fortaleció",
+   "nb": "han styrket"
+  },
+  "imperfecto": {
+   "es": "él fortalecía",
+   "nb": "han holdt på å styrke"
+  },
+  "futuro": {
+   "es": "él fortalecerá",
+   "nb": "han kommer til å styrke"
+  },
+  "subjuntivo": {
+   "es": "que él fortalezca",
+   "nb": "at han styrker"
+  },
+  "participio": {
+   "es": "fortalecido",
+   "nb": "styrket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gemir",
+   "nb": "å stønne • å jamre"
+  },
+  "presente": {
+   "es": "yo gimo · él gime",
+   "nb": "jeg stønner · han stønner"
+  },
+  "indefinido": {
+   "es": "él gimió",
+   "nb": "han stønnet"
+  },
+  "imperfecto": {
+   "es": "él gemía",
+   "nb": "han holdt på å stønne"
+  },
+  "futuro": {
+   "es": "él gemirá",
+   "nb": "han kommer til å stønne"
+  },
+  "subjuntivo": {
+   "es": "que él gima",
+   "nb": "at han stønner"
+  },
+  "participio": {
+   "es": "gemido",
+   "nb": "stønnet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gobernar",
+   "nb": "å styre • å regjere"
+  },
+  "presente": {
+   "es": "yo gobierno · él gobierna",
+   "nb": "jeg styrer · han styrer"
+  },
+  "indefinido": {
+   "es": "él gobernó",
+   "nb": "han styrte"
+  },
+  "imperfecto": {
+   "es": "él gobernaba",
+   "nb": "han holdt på å styre"
+  },
+  "futuro": {
+   "es": "él gobernará",
+   "nb": "han kommer til å styre"
+  },
+  "subjuntivo": {
+   "es": "que él gobierne",
+   "nb": "at han styrer"
+  },
+  "participio": {
+   "es": "gobernado",
+   "nb": "styrt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gruñir",
+   "nb": "å knurre • å brumme"
+  },
+  "presente": {
+   "es": "yo gruño · él gruñe",
+   "nb": "jeg knurrer · han knurrer"
+  },
+  "indefinido": {
+   "es": "él gruñó",
+   "nb": "han knurret"
+  },
+  "imperfecto": {
+   "es": "él gruñía",
+   "nb": "han holdt på å knurre"
+  },
+  "futuro": {
+   "es": "él gruñirá",
+   "nb": "han kommer til å knurre"
+  },
+  "subjuntivo": {
+   "es": "que él gruña",
+   "nb": "at han knurrer"
+  },
+  "participio": {
+   "es": "gruñido",
+   "nb": "knurret"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "herir",
+   "nb": "å såre • å skade"
+  },
+  "presente": {
+   "es": "yo hiero · él hiere",
+   "nb": "jeg sårer · han sårer"
+  },
+  "indefinido": {
+   "es": "él hirió",
+   "nb": "han såret"
+  },
+  "imperfecto": {
+   "es": "él hería",
+   "nb": "han holdt på å såre"
+  },
+  "futuro": {
+   "es": "él herirá",
+   "nb": "han kommer til å såre"
+  },
+  "subjuntivo": {
+   "es": "que él hiera",
+   "nb": "at han sårer"
+  },
+  "participio": {
+   "es": "herido",
+   "nb": "såret"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hervir",
+   "nb": "å koke"
+  },
+  "presente": {
+   "es": "yo hiervo · él hierve",
+   "nb": "jeg koker · det koker"
+  },
+  "indefinido": {
+   "es": "él hirvió",
+   "nb": "det kokte"
+  },
+  "imperfecto": {
+   "es": "él hervía",
+   "nb": "det holdt på å koke"
+  },
+  "futuro": {
+   "es": "él hervirá",
+   "nb": "det kommer til å koke"
+  },
+  "subjuntivo": {
+   "es": "que él hierva",
+   "nb": "at det koker"
+  },
+  "participio": {
+   "es": "hervido",
+   "nb": "kokt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "huir",
+   "nb": "å flykte"
+  },
+  "presente": {
+   "es": "yo huyo · él huye",
+   "nb": "jeg flykter · han flykter"
+  },
+  "indefinido": {
+   "es": "él huyó",
+   "nb": "han flyktet"
+  },
+  "imperfecto": {
+   "es": "él huía",
+   "nb": "han holdt på å flykte"
+  },
+  "futuro": {
+   "es": "él huirá",
+   "nb": "han kommer til å flykte"
+  },
+  "subjuntivo": {
+   "es": "que él huya",
+   "nb": "at han flykter"
+  },
+  "participio": {
+   "es": "huido",
+   "nb": "flyktet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "impedir",
+   "nb": "å hindre • å forhindre"
+  },
+  "presente": {
+   "es": "yo impido · él impide",
+   "nb": "jeg hindrer · han hindrer"
+  },
+  "indefinido": {
+   "es": "él impidió",
+   "nb": "han hindret"
+  },
+  "imperfecto": {
+   "es": "él impedía",
+   "nb": "han holdt på å hindre"
+  },
+  "futuro": {
+   "es": "él impedirá",
+   "nb": "han kommer til å hindre"
+  },
+  "subjuntivo": {
+   "es": "que él impida",
+   "nb": "at han hindrer"
+  },
+  "participio": {
+   "es": "impedido",
+   "nb": "hindret"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imprimir",
+   "nb": "å skrive ut • å trykke"
+  },
+  "presente": {
+   "es": "yo imprimo · él imprime",
+   "nb": "jeg skriver ut · han skriver ut"
+  },
+  "indefinido": {
+   "es": "él imprimió",
+   "nb": "han skrev ut"
+  },
+  "imperfecto": {
+   "es": "él imprimía",
+   "nb": "han holdt på å skrive ut"
+  },
+  "futuro": {
+   "es": "él imprimirá",
+   "nb": "han kommer til å skrive ut"
+  },
+  "subjuntivo": {
+   "es": "que él imprima",
+   "nb": "at han skriver ut"
+  },
+  "participio": {
+   "es": "impreso / imprimido",
+   "nb": "skrevet ut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "incluir",
+   "nb": "å inkludere • å omfatte"
+  },
+  "presente": {
+   "es": "yo incluyo · él incluye",
+   "nb": "jeg inkluderer · han inkluderer"
+  },
+  "indefinido": {
+   "es": "él incluyó",
+   "nb": "han inkluderte"
+  },
+  "imperfecto": {
+   "es": "él incluía",
+   "nb": "han holdt på å inkludere"
+  },
+  "futuro": {
+   "es": "él incluirá",
+   "nb": "han kommer til å inkludere"
+  },
+  "subjuntivo": {
+   "es": "que él incluya",
+   "nb": "at han inkluderer"
+  },
+  "participio": {
+   "es": "incluido",
+   "nb": "inkludert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instituir",
+   "nb": "å innstifte • å opprette"
+  },
+  "presente": {
+   "es": "yo instituyo · él instituye",
+   "nb": "jeg innstifter · han innstifter"
+  },
+  "indefinido": {
+   "es": "él instituyó",
+   "nb": "han innstiftet"
+  },
+  "imperfecto": {
+   "es": "él instituía",
+   "nb": "han holdt på å innstifte"
+  },
+  "futuro": {
+   "es": "él instituirá",
+   "nb": "han kommer til å innstifte"
+  },
+  "subjuntivo": {
+   "es": "que él instituya",
+   "nb": "at han innstifter"
+  },
+  "participio": {
+   "es": "instituido",
+   "nb": "innstiftet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instruir",
+   "nb": "å undervise • å instruere"
+  },
+  "presente": {
+   "es": "yo instruyo · él instruye",
+   "nb": "jeg underviser · han underviser"
+  },
+  "indefinido": {
+   "es": "él instruyó",
+   "nb": "han underviste"
+  },
+  "imperfecto": {
+   "es": "él instruía",
+   "nb": "han holdt på å undervise"
+  },
+  "futuro": {
+   "es": "él instruirá",
+   "nb": "han kommer til å undervise"
+  },
+  "subjuntivo": {
+   "es": "que él instruya",
+   "nb": "at han underviser"
+  },
+  "participio": {
+   "es": "instruido",
+   "nb": "undervist"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "invertir",
+   "nb": "å investere"
+  },
+  "presente": {
+   "es": "yo invierto · él invierte",
+   "nb": "jeg investerer · han investerer"
+  },
+  "indefinido": {
+   "es": "él invirtió",
+   "nb": "han investerte"
+  },
+  "imperfecto": {
+   "es": "él invertía",
+   "nb": "han holdt på å investere"
+  },
+  "futuro": {
+   "es": "él invertirá",
+   "nb": "han kommer til å investere"
+  },
+  "subjuntivo": {
+   "es": "que él invierta",
+   "nb": "at han investerer"
+  },
+  "participio": {
+   "es": "invertido",
+   "nb": "investert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "moler",
+   "nb": "å male (korn, kaffe)"
+  },
+  "presente": {
+   "es": "yo muelo · él muele",
+   "nb": "jeg maler · han maler"
+  },
+  "indefinido": {
+   "es": "él molió",
+   "nb": "han malte"
+  },
+  "imperfecto": {
+   "es": "él molía",
+   "nb": "han holdt på å male"
+  },
+  "futuro": {
+   "es": "él molerá",
+   "nb": "han kommer til å male"
+  },
+  "subjuntivo": {
+   "es": "que él muela",
+   "nb": "at han maler"
+  },
+  "participio": {
+   "es": "molido",
+   "nb": "malt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mover",
+   "nb": "å flytte • å bevege"
+  },
+  "presente": {
+   "es": "yo muevo · él mueve",
+   "nb": "jeg flytter · han flytter"
+  },
+  "indefinido": {
+   "es": "él movió",
+   "nb": "han flyttet"
+  },
+  "imperfecto": {
+   "es": "él movía",
+   "nb": "han holdt på å flytte"
+  },
+  "futuro": {
+   "es": "él moverá",
+   "nb": "han kommer til å flytte"
+  },
+  "subjuntivo": {
+   "es": "que él mueva",
+   "nb": "at han flytter"
+  },
+  "participio": {
+   "es": "movido",
+   "nb": "flyttet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "negarse",
+   "nb": "å nekte"
+  },
+  "presente": {
+   "es": "yo me niego · él se niega",
+   "nb": "jeg nekter · han nekter"
+  },
+  "indefinido": {
+   "es": "él se negó",
+   "nb": "han nektet"
+  },
+  "imperfecto": {
+   "es": "él se negaba",
+   "nb": "han holdt på å nekte"
+  },
+  "futuro": {
+   "es": "él se negará",
+   "nb": "han kommer til å nekte"
+  },
+  "subjuntivo": {
+   "es": "que él se niegue",
+   "nb": "at han nekter"
+  },
+  "participio": {
+   "es": "negado",
+   "nb": "nektet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obedecer",
+   "nb": "å adlyde"
+  },
+  "presente": {
+   "es": "yo obedezco · él obedece",
+   "nb": "jeg adlyder · han adlyder"
+  },
+  "indefinido": {
+   "es": "él obedeció",
+   "nb": "han adlød"
+  },
+  "imperfecto": {
+   "es": "él obedecía",
+   "nb": "han holdt på å adlyde"
+  },
+  "futuro": {
+   "es": "él obedecerá",
+   "nb": "han kommer til å adlyde"
+  },
+  "subjuntivo": {
+   "es": "que él obedezca",
+   "nb": "at han adlyder"
+  },
+  "participio": {
+   "es": "obedecido",
+   "nb": "adlydt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obstruir",
+   "nb": "å blokkere • å tette til"
+  },
+  "presente": {
+   "es": "yo obstruyo · él obstruye",
+   "nb": "jeg blokkerer · han blokkerer"
+  },
+  "indefinido": {
+   "es": "él obstruyó",
+   "nb": "han blokkerte"
+  },
+  "imperfecto": {
+   "es": "él obstruía",
+   "nb": "han holdt på å blokkere"
+  },
+  "futuro": {
+   "es": "él obstruirá",
+   "nb": "han kommer til å blokkere"
+  },
+  "subjuntivo": {
+   "es": "que él obstruya",
+   "nb": "at han blokkerer"
+  },
+  "participio": {
+   "es": "obstruido",
+   "nb": "blokkert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ofrecer",
+   "nb": "å tilby"
+  },
+  "presente": {
+   "es": "yo ofrezco · él ofrece",
+   "nb": "jeg tilbyr · han tilbyr"
+  },
+  "indefinido": {
+   "es": "él ofreció",
+   "nb": "han tilbød"
+  },
+  "imperfecto": {
+   "es": "él ofrecía",
+   "nb": "han holdt på å tilby"
+  },
+  "futuro": {
+   "es": "él ofrecerá",
+   "nb": "han kommer til å tilby"
+  },
+  "subjuntivo": {
+   "es": "que él ofrezca",
+   "nb": "at han tilbyr"
+  },
+  "participio": {
+   "es": "ofrecido",
+   "nb": "tilbudt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perecer",
+   "nb": "å omkomme • å gå til grunne"
+  },
+  "presente": {
+   "es": "yo perezco · él perece",
+   "nb": "jeg omkommer · han omkommer"
+  },
+  "indefinido": {
+   "es": "él pereció",
+   "nb": "han omkom"
+  },
+  "imperfecto": {
+   "es": "él perecía",
+   "nb": "han holdt på å omkomme"
+  },
+  "futuro": {
+   "es": "él perecerá",
+   "nb": "han kommer til å omkomme"
+  },
+  "subjuntivo": {
+   "es": "que él perezca",
+   "nb": "at han omkommer"
+  },
+  "participio": {
+   "es": "perecido",
+   "nb": "omkommet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "permanecer",
+   "nb": "å bli igjen • å forbli"
+  },
+  "presente": {
+   "es": "yo permanezco · él permanece",
+   "nb": "jeg blir igjen · han blir igjen"
+  },
+  "indefinido": {
+   "es": "él permaneció",
+   "nb": "han ble igjen"
+  },
+  "imperfecto": {
+   "es": "él permanecía",
+   "nb": "han holdt på å bli igjen"
+  },
+  "futuro": {
+   "es": "él permanecerá",
+   "nb": "han kommer til å bli igjen"
+  },
+  "subjuntivo": {
+   "es": "que él permanezca",
+   "nb": "at han blir igjen"
+  },
+  "participio": {
+   "es": "permanecido",
+   "nb": "blitt igjen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perseguir",
+   "nb": "å forfølge • å jage"
+  },
+  "presente": {
+   "es": "yo persigo · él persigue",
+   "nb": "jeg forfølger · han forfølger"
+  },
+  "indefinido": {
+   "es": "él persiguió",
+   "nb": "han forfulgte"
+  },
+  "imperfecto": {
+   "es": "él perseguía",
+   "nb": "han holdt på å forfølge"
+  },
+  "futuro": {
+   "es": "él perseguirá",
+   "nb": "han kommer til å forfølge"
+  },
+  "subjuntivo": {
+   "es": "que él persiga",
+   "nb": "at han forfølger"
+  },
+  "participio": {
+   "es": "perseguido",
+   "nb": "forfulgt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "preferir",
+   "nb": "å foretrekke"
+  },
+  "presente": {
+   "es": "yo prefiero · él prefiere",
+   "nb": "jeg foretrekker · han foretrekker"
+  },
+  "indefinido": {
+   "es": "él prefirió",
+   "nb": "han foretrakk"
+  },
+  "imperfecto": {
+   "es": "él prefería",
+   "nb": "han foretrakk"
+  },
+  "futuro": {
+   "es": "él preferirá",
+   "nb": "han kommer til å foretrekke"
+  },
+  "subjuntivo": {
+   "es": "que él prefiera",
+   "nb": "at han foretrekker"
+  },
+  "participio": {
+   "es": "preferido",
+   "nb": "foretrukket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prever",
+   "nb": "å forutse"
+  },
+  "presente": {
+   "es": "yo preveo · él prevé",
+   "nb": "jeg forutser · han forutser"
+  },
+  "indefinido": {
+   "es": "él previó",
+   "nb": "han forutså"
+  },
+  "imperfecto": {
+   "es": "él preveía",
+   "nb": "han forutså"
+  },
+  "futuro": {
+   "es": "él preverá",
+   "nb": "han kommer til å forutse"
+  },
+  "subjuntivo": {
+   "es": "que él prevea",
+   "nb": "at han forutser"
+  },
+  "participio": {
+   "es": "previsto",
+   "nb": "forutsett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "producir",
+   "nb": "å produsere • å framstille"
+  },
+  "presente": {
+   "es": "yo produzco · él produce",
+   "nb": "jeg produserer · han produserer"
+  },
+  "indefinido": {
+   "es": "él produjo",
+   "nb": "han produserte"
+  },
+  "imperfecto": {
+   "es": "él producía",
+   "nb": "han holdt på å produsere"
+  },
+  "futuro": {
+   "es": "él producirá",
+   "nb": "han kommer til å produsere"
+  },
+  "subjuntivo": {
+   "es": "que él produzca",
+   "nb": "at han produserer"
+  },
+  "participio": {
+   "es": "producido",
+   "nb": "produsert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "promover",
+   "nb": "å fremme"
+  },
+  "presente": {
+   "es": "yo promuevo · él promueve",
+   "nb": "jeg fremmer · han fremmer"
+  },
+  "indefinido": {
+   "es": "él promovió",
+   "nb": "han fremmet"
+  },
+  "imperfecto": {
+   "es": "él promovía",
+   "nb": "han holdt på å fremme"
+  },
+  "futuro": {
+   "es": "él promoverá",
+   "nb": "han kommer til å fremme"
+  },
+  "subjuntivo": {
+   "es": "que él promueva",
+   "nb": "at han fremmer"
+  },
+  "participio": {
+   "es": "promovido",
+   "nb": "fremmet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "proponer",
+   "nb": "å foreslå • å legge fram"
+  },
+  "presente": {
+   "es": "yo propongo · él propone",
+   "nb": "jeg foreslår · han foreslår"
+  },
+  "indefinido": {
+   "es": "él propuso",
+   "nb": "han foreslo"
+  },
+  "imperfecto": {
+   "es": "él proponía",
+   "nb": "han holdt på å foreslå"
+  },
+  "futuro": {
+   "es": "él propondrá",
+   "nb": "han kommer til å foreslå"
+  },
+  "subjuntivo": {
+   "es": "que él proponga",
+   "nb": "at han foreslår"
+  },
+  "participio": {
+   "es": "propuesto",
+   "nb": "foreslått"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "quebrar",
+   "nb": "å brekke • å gå konkurs"
+  },
+  "presente": {
+   "es": "yo quiebro · él quiebra",
+   "nb": "jeg brekker · han brekker"
+  },
+  "indefinido": {
+   "es": "él quebró",
+   "nb": "han brakk"
+  },
+  "imperfecto": {
+   "es": "él quebraba",
+   "nb": "han holdt på å brekke"
+  },
+  "futuro": {
+   "es": "él quebrará",
+   "nb": "han kommer til å brekke"
+  },
+  "subjuntivo": {
+   "es": "que él quiebre",
+   "nb": "at han brekker"
+  },
+  "participio": {
+   "es": "quebrado",
+   "nb": "brukket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reducir",
+   "nb": "å redusere • å senke"
+  },
+  "presente": {
+   "es": "yo reduzco · él reduce",
+   "nb": "jeg reduserer · han reduserer"
+  },
+  "indefinido": {
+   "es": "él redujo",
+   "nb": "han reduserte"
+  },
+  "imperfecto": {
+   "es": "él reducía",
+   "nb": "han holdt på å redusere"
+  },
+  "futuro": {
+   "es": "él reducirá",
+   "nb": "han kommer til å redusere"
+  },
+  "subjuntivo": {
+   "es": "que él reduzca",
+   "nb": "at han reduserer"
+  },
+  "participio": {
+   "es": "reducido",
+   "nb": "redusert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reforzar",
+   "nb": "å forsterke"
+  },
+  "presente": {
+   "es": "yo refuerzo · él refuerza",
+   "nb": "jeg forsterker · han forsterker"
+  },
+  "indefinido": {
+   "es": "él reforzó",
+   "nb": "han forsterket"
+  },
+  "imperfecto": {
+   "es": "él reforzaba",
+   "nb": "han holdt på å forsterke"
+  },
+  "futuro": {
+   "es": "él reforzará",
+   "nb": "han kommer til å forsterke"
+  },
+  "subjuntivo": {
+   "es": "que él refuerce",
+   "nb": "at han forsterker"
+  },
+  "participio": {
+   "es": "reforzado",
+   "nb": "forsterket"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "relucir",
+   "nb": "å skinne • å glimte"
+  },
+  "presente": {
+   "es": "yo reluzco · él reluce",
+   "nb": "jeg skinner · det skinner"
+  },
+  "indefinido": {
+   "es": "él relució",
+   "nb": "det skinte"
+  },
+  "imperfecto": {
+   "es": "él relucía",
+   "nb": "det holdt på å skinne"
+  },
+  "futuro": {
+   "es": "él relucirá",
+   "nb": "det kommer til å skinne"
+  },
+  "subjuntivo": {
+   "es": "que él reluzca",
+   "nb": "at det skinner"
+  },
+  "participio": {
+   "es": "relucido",
+   "nb": "skint"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remendar",
+   "nb": "å lappe • å reparere"
+  },
+  "presente": {
+   "es": "yo remiendo · él remienda",
+   "nb": "jeg lapper · han lapper"
+  },
+  "indefinido": {
+   "es": "él remendó",
+   "nb": "han lappet"
+  },
+  "imperfecto": {
+   "es": "él remendaba",
+   "nb": "han holdt på å lappe"
+  },
+  "futuro": {
+   "es": "él remendará",
+   "nb": "han kommer til å lappe"
+  },
+  "subjuntivo": {
+   "es": "que él remiende",
+   "nb": "at han lapper"
+  },
+  "participio": {
+   "es": "remendado",
+   "nb": "lappet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "renovar",
+   "nb": "å fornye • å renovere"
+  },
+  "presente": {
+   "es": "yo renuevo · él renueva",
+   "nb": "jeg fornyer · han fornyer"
+  },
+  "indefinido": {
+   "es": "él renovó",
+   "nb": "han fornyet"
+  },
+  "imperfecto": {
+   "es": "él renovaba",
+   "nb": "han holdt på å fornye"
+  },
+  "futuro": {
+   "es": "él renovará",
+   "nb": "han kommer til å fornye"
+  },
+  "subjuntivo": {
+   "es": "que él renueve",
+   "nb": "at han fornyer"
+  },
+  "participio": {
+   "es": "renovado",
+   "nb": "fornyet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reproducir",
+   "nb": "å spille av • å gjengi"
+  },
+  "presente": {
+   "es": "yo reproduzco · él reproduce",
+   "nb": "jeg spiller av · han spiller av"
+  },
+  "indefinido": {
+   "es": "él reprodujo",
+   "nb": "han spilte av"
+  },
+  "imperfecto": {
+   "es": "él reproducía",
+   "nb": "han holdt på å spille av"
+  },
+  "futuro": {
+   "es": "él reproducirá",
+   "nb": "han kommer til å spille av"
+  },
+  "subjuntivo": {
+   "es": "que él reproduzca",
+   "nb": "at han spiller av"
+  },
+  "participio": {
+   "es": "reproducido",
+   "nb": "spilt av"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "requerir",
+   "nb": "å kreve"
+  },
+  "presente": {
+   "es": "yo requiero · él requiere",
+   "nb": "jeg krever · han krever"
+  },
+  "indefinido": {
+   "es": "él requirió",
+   "nb": "han krevde"
+  },
+  "imperfecto": {
+   "es": "él requería",
+   "nb": "han krevde"
+  },
+  "futuro": {
+   "es": "él requerirá",
+   "nb": "han kommer til å kreve"
+  },
+  "subjuntivo": {
+   "es": "que él requiera",
+   "nb": "at han krever"
+  },
+  "participio": {
+   "es": "requerido",
+   "nb": "krevd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resolver",
+   "nb": "å løse"
+  },
+  "presente": {
+   "es": "yo resuelvo · él resuelve",
+   "nb": "jeg løser · han løser"
+  },
+  "indefinido": {
+   "es": "él resolvió",
+   "nb": "han løste"
+  },
+  "imperfecto": {
+   "es": "él resolvía",
+   "nb": "han holdt på å løse"
+  },
+  "futuro": {
+   "es": "él resolverá",
+   "nb": "han kommer til å løse"
+  },
+  "subjuntivo": {
+   "es": "que él resuelva",
+   "nb": "at han løser"
+  },
+  "participio": {
+   "es": "resuelto",
+   "nb": "løst"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resonar",
+   "nb": "å runge • å gi gjenlyd"
+  },
+  "presente": {
+   "es": "yo resueno · él resuena",
+   "nb": "jeg runger · det runger"
+  },
+  "indefinido": {
+   "es": "él resonó",
+   "nb": "det runget"
+  },
+  "imperfecto": {
+   "es": "él resonaba",
+   "nb": "det holdt på å runge"
+  },
+  "futuro": {
+   "es": "él resonará",
+   "nb": "det kommer til å runge"
+  },
+  "subjuntivo": {
+   "es": "que él resuene",
+   "nb": "at det runger"
+  },
+  "participio": {
+   "es": "resonado",
+   "nb": "runget"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reunir",
+   "nb": "å samle"
+  },
+  "presente": {
+   "es": "yo reúno · él reúne",
+   "nb": "jeg samler · han samler"
+  },
+  "indefinido": {
+   "es": "él reunió",
+   "nb": "han samlet"
+  },
+  "imperfecto": {
+   "es": "él reunía",
+   "nb": "han holdt på å samle"
+  },
+  "futuro": {
+   "es": "él reunirá",
+   "nb": "han kommer til å samle"
+  },
+  "subjuntivo": {
+   "es": "que él reúna",
+   "nb": "at han samler"
+  },
+  "participio": {
+   "es": "reunido",
+   "nb": "samlet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reñir",
+   "nb": "å krangle • å skjelle ut"
+  },
+  "presente": {
+   "es": "yo riño · él riñe",
+   "nb": "jeg krangler · han krangler"
+  },
+  "indefinido": {
+   "es": "él riñó",
+   "nb": "han kranglet"
+  },
+  "imperfecto": {
+   "es": "él reñía",
+   "nb": "han holdt på å krangle"
+  },
+  "futuro": {
+   "es": "él reñirá",
+   "nb": "han kommer til å krangle"
+  },
+  "subjuntivo": {
+   "es": "que él riña",
+   "nb": "at han krangler"
+  },
+  "participio": {
+   "es": "reñido",
+   "nb": "kranglet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rodar",
+   "nb": "å rulle • å filme"
+  },
+  "presente": {
+   "es": "yo ruedo · él rueda",
+   "nb": "jeg ruller · den ruller"
+  },
+  "indefinido": {
+   "es": "él rodó",
+   "nb": "den rullet"
+  },
+  "imperfecto": {
+   "es": "él rodaba",
+   "nb": "den holdt på å rulle"
+  },
+  "futuro": {
+   "es": "él rodará",
+   "nb": "den kommer til å rulle"
+  },
+  "subjuntivo": {
+   "es": "que él ruede",
+   "nb": "at den ruller"
+  },
+  "participio": {
+   "es": "rodado",
+   "nb": "rullet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "roer",
+   "nb": "å gnage"
+  },
+  "presente": {
+   "es": "yo roo · él roe",
+   "nb": "jeg gnager · han gnager"
+  },
+  "indefinido": {
+   "es": "él royó",
+   "nb": "han gnaget"
+  },
+  "imperfecto": {
+   "es": "él roía",
+   "nb": "han holdt på å gnage"
+  },
+  "futuro": {
+   "es": "él roerá",
+   "nb": "han kommer til å gnage"
+  },
+  "subjuntivo": {
+   "es": "que él roa",
+   "nb": "at han gnager"
+  },
+  "participio": {
+   "es": "roído",
+   "nb": "gnaget"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "romper",
+   "nb": "å knuse • å brekke"
+  },
+  "presente": {
+   "es": "yo rompo · él rompe",
+   "nb": "jeg knuser · han knuser"
+  },
+  "indefinido": {
+   "es": "él rompió",
+   "nb": "han knuste"
+  },
+  "imperfecto": {
+   "es": "él rompía",
+   "nb": "han holdt på å knuse"
+  },
+  "futuro": {
+   "es": "él romperá",
+   "nb": "han kommer til å knuse"
+  },
+  "subjuntivo": {
+   "es": "que él rompa",
+   "nb": "at han knuser"
+  },
+  "participio": {
+   "es": "roto",
+   "nb": "knust"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "satisfacer",
+   "nb": "å tilfredsstille"
+  },
+  "presente": {
+   "es": "yo satisfago · él satisface",
+   "nb": "jeg tilfredsstiller · han tilfredsstiller"
+  },
+  "indefinido": {
+   "es": "él satisfizo",
+   "nb": "han tilfredsstilte"
+  },
+  "imperfecto": {
+   "es": "él satisfacía",
+   "nb": "han holdt på å tilfredsstille"
+  },
+  "futuro": {
+   "es": "él satisfará",
+   "nb": "han kommer til å tilfredsstille"
+  },
+  "subjuntivo": {
+   "es": "que él satisfaga",
+   "nb": "at han tilfredsstiller"
+  },
+  "participio": {
+   "es": "satisfecho",
+   "nb": "tilfredsstilt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "segar",
+   "nb": "å slå (gress) • å meie"
+  },
+  "presente": {
+   "es": "yo siego · él siega",
+   "nb": "jeg slår · han slår"
+  },
+  "indefinido": {
+   "es": "él segó",
+   "nb": "han slo"
+  },
+  "imperfecto": {
+   "es": "él segaba",
+   "nb": "han holdt på å slå"
+  },
+  "futuro": {
+   "es": "él segará",
+   "nb": "han kommer til å slå"
+  },
+  "subjuntivo": {
+   "es": "que él siegue",
+   "nb": "at han slår"
+  },
+  "participio": {
+   "es": "segado",
+   "nb": "slått"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sembrar",
+   "nb": "å så"
+  },
+  "presente": {
+   "es": "yo siembro · él siembra",
+   "nb": "jeg sår · han sår"
+  },
+  "indefinido": {
+   "es": "él sembró",
+   "nb": "han sådde"
+  },
+  "imperfecto": {
+   "es": "él sembraba",
+   "nb": "han holdt på å så"
+  },
+  "futuro": {
+   "es": "él sembrará",
+   "nb": "han kommer til å så"
+  },
+  "subjuntivo": {
+   "es": "que él siembre",
+   "nb": "at han sår"
+  },
+  "participio": {
+   "es": "sembrado",
+   "nb": "sådd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sobresalir",
+   "nb": "å stikke ut • å utmerke seg"
+  },
+  "presente": {
+   "es": "yo sobresalgo · él sobresale",
+   "nb": "jeg stikker ut · han stikker ut"
+  },
+  "indefinido": {
+   "es": "él sobresalió",
+   "nb": "han stakk ut"
+  },
+  "imperfecto": {
+   "es": "él sobresalía",
+   "nb": "han stakk ut"
+  },
+  "futuro": {
+   "es": "él sobresaldrá",
+   "nb": "han kommer til å stikke ut"
+  },
+  "subjuntivo": {
+   "es": "que él sobresalga",
+   "nb": "at han stikker ut"
+  },
+  "participio": {
+   "es": "sobresalido",
+   "nb": "stukket ut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soltar",
+   "nb": "å slippe"
+  },
+  "presente": {
+   "es": "yo suelto · él suelta",
+   "nb": "jeg slipper · han slipper"
+  },
+  "indefinido": {
+   "es": "él soltó",
+   "nb": "han slapp"
+  },
+  "imperfecto": {
+   "es": "él soltaba",
+   "nb": "han holdt på å slippe"
+  },
+  "futuro": {
+   "es": "él soltará",
+   "nb": "han kommer til å slippe"
+  },
+  "subjuntivo": {
+   "es": "que él suelte",
+   "nb": "at han slipper"
+  },
+  "participio": {
+   "es": "soltado",
+   "nb": "sluppet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sugerir",
+   "nb": "å foreslå • å antyde"
+  },
+  "presente": {
+   "es": "yo sugiero · él sugiere",
+   "nb": "jeg foreslår · han foreslår"
+  },
+  "indefinido": {
+   "es": "él sugirió",
+   "nb": "han foreslo"
+  },
+  "imperfecto": {
+   "es": "él sugería",
+   "nb": "han holdt på å foreslå"
+  },
+  "futuro": {
+   "es": "él sugerirá",
+   "nb": "han kommer til å foreslå"
+  },
+  "subjuntivo": {
+   "es": "que él sugiera",
+   "nb": "at han foreslår"
+  },
+  "participio": {
+   "es": "sugerido",
+   "nb": "foreslått"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "suscribirse",
+   "nb": "å abonnere • å melde seg på"
+  },
+  "presente": {
+   "es": "yo me suscribo · él se suscribe",
+   "nb": "jeg abonnerer · han abonnerer"
+  },
+  "indefinido": {
+   "es": "él se suscribió",
+   "nb": "han abonnerte"
+  },
+  "imperfecto": {
+   "es": "él se suscribía",
+   "nb": "han holdt på å abonnere"
+  },
+  "futuro": {
+   "es": "él se suscribirá",
+   "nb": "han kommer til å abonnere"
+  },
+  "subjuntivo": {
+   "es": "que él se suscriba",
+   "nb": "at han abonnerer"
+  },
+  "participio": {
+   "es": "suscrito",
+   "nb": "abonnert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sustituir",
+   "nb": "å erstatte"
+  },
+  "presente": {
+   "es": "yo sustituyo · él sustituye",
+   "nb": "jeg erstatter · han erstatter"
+  },
+  "indefinido": {
+   "es": "él sustituyó",
+   "nb": "han erstattet"
+  },
+  "imperfecto": {
+   "es": "él sustituía",
+   "nb": "han holdt på å erstatte"
+  },
+  "futuro": {
+   "es": "él sustituirá",
+   "nb": "han kommer til å erstatte"
+  },
+  "subjuntivo": {
+   "es": "que él sustituya",
+   "nb": "at han erstatter"
+  },
+  "participio": {
+   "es": "sustituido",
+   "nb": "erstattet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "temblar",
+   "nb": "å skjelve • å riste"
+  },
+  "presente": {
+   "es": "yo tiemblo · él tiembla",
+   "nb": "jeg skjelver · han skjelver"
+  },
+  "indefinido": {
+   "es": "él tembló",
+   "nb": "han skalv"
+  },
+  "imperfecto": {
+   "es": "él temblaba",
+   "nb": "han holdt på å skjelve"
+  },
+  "futuro": {
+   "es": "él temblará",
+   "nb": "han kommer til å skjelve"
+  },
+  "subjuntivo": {
+   "es": "que él tiemble",
+   "nb": "at han skjelver"
+  },
+  "participio": {
+   "es": "temblado",
+   "nb": "skjelvet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tentar",
+   "nb": "å friste"
+  },
+  "presente": {
+   "es": "yo tiento · él tienta",
+   "nb": "jeg frister · han frister"
+  },
+  "indefinido": {
+   "es": "él tentó",
+   "nb": "han fristet"
+  },
+  "imperfecto": {
+   "es": "él tentaba",
+   "nb": "han holdt på å friste"
+  },
+  "futuro": {
+   "es": "él tentará",
+   "nb": "han kommer til å friste"
+  },
+  "subjuntivo": {
+   "es": "que él tiente",
+   "nb": "at han frister"
+  },
+  "participio": {
+   "es": "tentado",
+   "nb": "fristet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "torcer",
+   "nb": "å vri • å svinge"
+  },
+  "presente": {
+   "es": "yo tuerzo · él tuerce",
+   "nb": "jeg vrir · han vrir"
+  },
+  "indefinido": {
+   "es": "él torció",
+   "nb": "han vred"
+  },
+  "imperfecto": {
+   "es": "él torcía",
+   "nb": "han holdt på å vri"
+  },
+  "futuro": {
+   "es": "él torcerá",
+   "nb": "han kommer til å vri"
+  },
+  "subjuntivo": {
+   "es": "que él tuerza",
+   "nb": "at han vrir"
+  },
+  "participio": {
+   "es": "torcido",
+   "nb": "vridd"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tostar",
+   "nb": "å riste"
+  },
+  "presente": {
+   "es": "yo tuesto · él tuesta",
+   "nb": "jeg rister · han rister"
+  },
+  "indefinido": {
+   "es": "él tostó",
+   "nb": "han ristet"
+  },
+  "imperfecto": {
+   "es": "él tostaba",
+   "nb": "han holdt på å riste"
+  },
+  "futuro": {
+   "es": "él tostará",
+   "nb": "han kommer til å riste"
+  },
+  "subjuntivo": {
+   "es": "que él tueste",
+   "nb": "at han rister"
+  },
+  "participio": {
+   "es": "tostado",
+   "nb": "ristet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tropezar",
+   "nb": "å snuble"
+  },
+  "presente": {
+   "es": "yo tropiezo · él tropieza",
+   "nb": "jeg snubler · han snubler"
+  },
+  "indefinido": {
+   "es": "él tropezó",
+   "nb": "han snublet"
+  },
+  "imperfecto": {
+   "es": "él tropezaba",
+   "nb": "han holdt på å snuble"
+  },
+  "futuro": {
+   "es": "él tropezará",
+   "nb": "han kommer til å snuble"
+  },
+  "subjuntivo": {
+   "es": "que él tropiece",
+   "nb": "at han snubler"
+  },
+  "participio": {
+   "es": "tropezado",
+   "nb": "snublet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volcar",
+   "nb": "å velte"
+  },
+  "presente": {
+   "es": "yo vuelco · él vuelca",
+   "nb": "jeg velter · han velter"
+  },
+  "indefinido": {
+   "es": "él volcó",
+   "nb": "han veltet"
+  },
+  "imperfecto": {
+   "es": "él volcaba",
+   "nb": "han holdt på å velte"
+  },
+  "futuro": {
+   "es": "él volcará",
+   "nb": "han kommer til å velte"
+  },
+  "subjuntivo": {
+   "es": "que él vuelque",
+   "nb": "at han velter"
+  },
+  "participio": {
+   "es": "volcado",
+   "nb": "veltet"
+  }
+ }
+]
