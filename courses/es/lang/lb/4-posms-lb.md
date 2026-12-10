@@ -1,4 +1,4 @@
-# Spāņu kurss — 4. posms LB (luksemburgiešu kā izejas valoda)
+# Spāņu kurss — 4. posms LB (luksemburgiešu kā izejas valoda) — PABEIGTS 2026-12-10 (lietotājs 18:43: „Piekritu”)
 
 - Lietotājs 2026-12-10 18:14: „Sāc 4. posmu nākamajai valodai — LB”. LB = 32. (pēdējā) izejas valoda.
 - Avoti: PONS ES–DE (X - Orbiglot), Hunspell lb_LU (spellchecker.lu, caur wooorm/dictionaries — LibreOffice repo lb_LU nav), LOD.lu (Lëtzebuergeschen Online Dictionnaire, API lod.lu/api/lb/search?query=…&lang=lb|de|en, /api/lb/entry/<ID> — nozīmes un konjugācijas tabulas).
