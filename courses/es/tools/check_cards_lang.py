@@ -1,0 +1,280 @@
+#!/usr/bin/env python3
+"""Pārbauda skaidrojošo kartīšu tulkojumu izejas valodā (cards/<l>/k-NN.json) pret LV oriģinālu (cards/lv/k-NN.json).
+
+Lietošana:
+  python3 tools/check_cards_lang.py <l> cards/<l>/k-01.json [...]          — pārbaude (kļūdas + aizdomīgais)
+  python3 tools/check_cards_lang.py <l> --sample 10 --seed 1 cards/<l>/k-01.json [...]  — + nejauša izlase (%) ar roku lasīšanai
+
+Pārbauda:
+  E (kļūda)  — struktūra/lauki/skaits; spāņu lauki mainīti (id, level, de, es, type, forms, examples[].es,
+               comparison[].word, comparison[].example ES daļa); netulkots teksts (= LV, LV burti, LV vārdi);
+               explanation[0] prefikss; sectionAccents struktūra; akcents nav savā tekstā kā vesels vārds;
+               zilais/zaļais akcents nav spāņu; violetais akcents nav mērķvalodā (Hunspell); zaļais ≠ comparison.word.
+  W (aizdomīgi) — Hunspell nepazīst vārdu; spāņu vārds no LV teksta pazudis; garums pret LV (<0,5 vai >2,0);
+               atkārtots teksts kartītē; vārds divreiz pēc kārtas; translation nesaskan ar 4. posma glosu
+               (lang/<l>/vardi.tsv); piemēram nav zilā/violetā akcenta; LV oriģināls piemin latviešu/vācu/angļu valodu
+               (jāpielāgo); mērķvalodas tekstā min latviešu valodu; nepareizas pēdiņas.
+Vajag: pip install --break-system-packages spylls; Hunspell vārdnīcas no
+  https://raw.githubusercontent.com/LibreOffice/dictionaries/master/en/en_GB.{dic,aff} → $HUNSPELL_CACHE/en/
+  https://raw.githubusercontent.com/LibreOffice/dictionaries/master/es/es_ES.{dic,aff} → $ES_HUNSPELL (bez paplašinājuma)
+Ja Hunspell nav pieejams, pārējās pārbaudes notiek (Hunspell izlaista; ar zilo/violeto pārbaudi daļēji).
+"""
+import csv, json, os, random, re, sys
+from collections import Counter
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)  # courses/es
+CACHE = os.environ.get('HUNSPELL_CACHE', '/home/claude/cache')  # <CACHE>/<l>/<xx_YY>.{dic,aff}
+ES_HUN = os.environ.get('ES_HUNSPELL', '/home/claude/es/cache/es_ES')
+
+# Mērķvalodu iestatījumi. hun — Hunspell ceļš bez paplašinājuma (LibreOffice/dictionaries);
+# main — explanation[0] prefikss; quotes — atļautās pēdiņas; letters — mērķvalodā atļautie LV/DE burti;
+# lvname — vārdi, kas nozīmē „latviešu” (mērķvalodas tekstā tiem parasti nav jābūt).
+LANG = {
+    'en': dict(hun=CACHE + '/en/en_GB', main='Main idea:', quotes='“”‘’', letters='',
+               lvname=r'\bLatvian\b'),
+}
+
+WORD = re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
+LV_LETTERS = set('āčēģīķļņšūžĀČĒĢĪĶĻŅŠŪŽ')
+DE_LETTERS = set('äößÄÖ')
+LV_WORDS = {'un', 'ir', 'nav', 'arī', 'kas', 'vai', 'bet', 'tikai', 'nozīmē', 'piemēram', 'lai', 'jo', 'ar', 'uz',
+            'kā', 'tā', 'ja', 'pēc', 'no', 'par', 'to', 'šis', 'tas', 'viņš', 'viņa', 'mēs', 'jūs', 'kad', 'kur'}
+LV_MENTION = re.compile(r'latvie|vācu|vāciski|angļu|angliski|Latvij', re.I)
+SECTIONS = (('explanation', None), ('examples', 5), ('comparison', 3), ('tip', 2), ('important', 2))
+
+
+def load_dict(path):
+    from spylls.hunspell import Dictionary
+    return Dictionary.from_files(path)
+
+
+class Spell:
+    def __init__(self, path, ok=()):
+        try:
+            self.D = load_dict(path)
+        except Exception as e:  # noqa — bez Hunspell pārējās pārbaudes tik un tā notiek
+            print(f'! Hunspell {path} nav pieejams ({e}) — Hunspell pārbaude izlaista')
+            self.D = None
+        self.ok = set(ok)
+        self.cache = {}
+
+    def __call__(self, w):
+        if w in self.ok or w.lower() in self.ok:
+            return True
+        if self.D is None:
+            return True
+        if w not in self.cache:
+            D = self.D
+            r = bool(D.lookup(w) or D.lookup(w.lower()) or D.lookup(w.capitalize()))
+            if not r and '-' in w:
+                r = all(D.lookup(x) or D.lookup(x.lower()) for x in w.split('-') if x)
+            if not r and ("'" in w or '’' in w):
+                base = re.split(r"['’]", w)[0]
+                r = bool(base) and bool(D.lookup(base) or D.lookup(base.lower()))
+            self.cache[w] = r
+        return self.cache[w]
+
+
+def toks(t):
+    return WORD.findall(t or '')
+
+
+def whole(text, term):
+    return re.search(r'(?<![^\W\d_])' + re.escape(term) + r'(?![^\W\d_])', text) is not None
+
+
+def es_part(ex):
+    """„ES teikums. – LV teikums.” → (ES, LV)"""
+    p = ex.split(' – ', 1)
+    return (p[0], p[1]) if len(p) == 2 else (ex, '')
+
+
+def texts(c):
+    """(ceļš, LV/ mērķvalodas teksts) visiem tulkojamajiem laukiem"""
+    out = [('translation', c.get('translation', ''))]
+    for i, t in enumerate(c.get('explanation', [])): out.append((f'explanation[{i}]', t))
+    for i, e in enumerate(c.get('examples', [])): out.append((f'examples[{i}].lv', e.get('lv', '')))
+    for i, x in enumerate(c.get('comparison', [])):
+        out.append((f'comparison[{i}].meaning', x.get('meaning', '')))
+        out.append((f'comparison[{i}].example', es_part(x.get('example', ''))[1]))
+    for i, t in enumerate(c.get('tip', [])): out.append((f'tip[{i}]', t))
+    for i, t in enumerate(c.get('important', [])): out.append((f'important[{i}]', t))
+    return out
+
+
+def spanish_tokens(c):
+    s = set()
+    for t in [c['es'], *c.get('forms', []), *[e['es'] for e in c['examples']],
+              *[x['word'] for x in c['comparison']], *[es_part(x['example'])[0] for x in c['comparison']]]:
+        s |= {w.lower() for w in toks(t)}
+    return s
+
+
+def glosses(l):
+    by_id, by_es = {}, {}
+    p = os.path.join(ROOT, 'lang', l, 'vardi.tsv')
+    if not os.path.exists(p): return by_id, by_es
+    for r in csv.DictReader(open(p, encoding='utf-8'), delimiter='\t'):
+        by_id[r['id']] = r['glosa']; by_es.setdefault(r['es'], r['glosa'])
+    return by_id, by_es
+
+
+def norm_alts(s):
+    s = re.sub(r'\(.*?\)', ' ', s.lower())
+    out = set()
+    for a in re.split(r'[•;,/]', s):
+        a = re.sub(r'^\s*(to|a|an|the)\s+', '', a.strip()).strip(' .!?')
+        if a: out.add(a)
+    return out
+
+
+def check_file(l, path, cfg, SP, ES, G, report):
+    lvpath = os.path.join(ROOT, 'cards', 'lv', os.path.basename(path))
+    lvc = json.load(open(lvpath, encoding='utf-8'))
+    try:
+        tc = json.load(open(path, encoding='utf-8'))
+    except Exception as e:
+        report('E', path, '-', f'JSON nelasāms: {e}'); return []
+    if [c.get('id') for c in tc] != [c['id'] for c in lvc]:
+        report('E', path, '-', f'id saraksts/secība nesakrīt ar LV ({len(tc)} pret {len(lvc)})')
+    lvmap = {c['id']: c for c in lvc}
+    gid, ges = G
+    for c in tc:
+        cid = c.get('id'); L = lvmap.get(cid)
+        if not L:
+            report('E', path, cid, 'nav LV kartītes'); continue
+        R = lambda kind, msg: report(kind, path, cid, msg)
+        # 1. struktūra un spāņu lauki
+        want = set(L) - {'check'} | {'sectionAccents'}
+        if set(c) != want:
+            R('E', f'lauki: trūkst {sorted(want - set(c))}, lieki {sorted(set(c) - want)}')
+        for k in ('id', 'level', 'de', 'es', 'type', 'forms'):
+            if c.get(k) != L.get(k): R('E', f'{k} mainīts: {c.get(k)!r} ≠ {L.get(k)!r}')
+        ok = True
+        for k, _ in SECTIONS:
+            if not isinstance(c.get(k), list) or len(c[k]) != len(L[k]):
+                R('E', f'{k}: {len(c.get(k) or [])} ≠ LV {len(L[k])}'); ok = False
+        if not ok: continue
+        for i, (e, le) in enumerate(zip(c['examples'], L['examples'])):
+            if set(e) != {'es', 'lv'}: R('E', f'examples[{i}] atslēgas {sorted(e)} (jābūt es, lv)')
+            if e.get('es') != le['es']: R('E', f'examples[{i}].es mainīts: {e.get("es")!r}')
+        for i, (x, lx) in enumerate(zip(c['comparison'], L['comparison'])):
+            if set(x) != {'word', 'meaning', 'example'}: R('E', f'comparison[{i}] atslēgas {sorted(x)}')
+            if x.get('word') != lx['word']: R('E', f'comparison[{i}].word mainīts: {x.get("word")!r}')
+            if x.get('example', '').count(' – ') != 1: R('E', f'comparison[{i}].example: jābūt vienai „ – ”')
+            if es_part(x.get('example', ''))[0] != es_part(lx['example'])[0]:
+                R('E', f'comparison[{i}].example ES daļa mainīta: {es_part(x.get("example", ""))[0]!r}')
+        if not c['explanation'][0].startswith(cfg['main']):
+            R('E', f'explanation[0] nesākas ar „{cfg["main"]}”')
+        # 2. teksti
+        S = spanish_tokens(c)
+        T = dict(texts(c)); LT = dict(texts(L))
+        seen = Counter(v.strip() for k, v in T.items() if len(v) > 20)
+        for k, v in seen.items():
+            if v2 := [x for x in T if T[x].strip() == k] if v > 1 else None:
+                if len({LT[x] for x in v2}) > 1: R('W', f'atkārtots teksts {v2}: {k[:60]}')
+        if LV_MENTION.search(' '.join(LT.values())):
+            R('W', 'LV oriģināls piemin latviešu/vācu/angļu valodu — pārbaudīt pielāgojumu')
+        for k, t in T.items():
+            lt = LT.get(k, '')
+            if not t.strip(): R('E', f'{k}: tukšs'); continue
+            if t == lt and toks(lt) and any(w.lower() not in S for w in toks(lt)):
+                R('E', f'{k}: netulkots (= LV): {t[:70]}')
+            bad_l = {ch for ch in t if (ch in LV_LETTERS or ch in DE_LETTERS) and ch not in cfg['letters']}
+            if bad_l: R('E', f'{k}: LV/DE burti {"".join(sorted(bad_l))}: {t[:70]}')
+            lvs = [w for w in toks(t) if w.lower() in LV_WORDS and w.lower() not in S and not SP(w)]
+            if lvs: R('E', f'{k}: LV vārdi {lvs}')
+            if '„' in t and '„' not in cfg['quotes']: R('W', f'{k}: pēdiņas „ (jābūt {cfg["quotes"]})')
+            if re.search(cfg['lvname'], t): R('W', f'{k}: min latviešu valodu: {t[:80]}')
+            if re.search(r'\b(\w+) \1\b', t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
+            if len(lt) >= 25 and not (0.5 <= len(t) / len(lt) <= 2.0):
+                R('W', f'{k}: garums {len(t)}/{len(lt)}: {t[:70]}')
+            # Hunspell: mērķvalodas vārds vai spāņu vārds no kartītes / LV teksta
+            lv_es = {w.lower() for w in toks(lt) if ES(w)}
+            unk = [w for w in toks(t) if not SP(w) and w.lower() not in S and w.lower() not in lv_es]
+            if unk: R('W', f'{k}: Hunspell {l} nepazīst {unk}')
+            # spāņu vārdi no LV teksta jāpatur
+            lost = [w for w in toks(lt) if len(w) > 3 and w.lower() in S and not SP(w) and not whole(t, w)]
+            if lost and not k.startswith(('translation', 'comparison')):
+                R('W', f'{k}: pazuduši spāņu vārdi {sorted(set(lost))}')
+        # 3. saskaņa ar 4. posma glosu
+        g = gid.get(cid) or ges.get(c['es'])
+        if g and not (norm_alts(g) & norm_alts(c['translation'])):
+            R('W', f'translation „{c["translation"]}” ≠ glosa „{g}”')
+        # 4. akcenti
+        A = c.get('sectionAccents')
+        if not isinstance(A, dict): R('E', 'nav sectionAccents'); continue
+        def acc_check(where, rules, text, allowed):
+            if rules in (None, {}): return
+            if not isinstance(rules, dict): R('E', f'{where}: akcenti nav objekts'); return
+            for col, terms in rules.items():
+                if col not in allowed: R('E', f'{where}: krāsa {col} nav atļauta'); continue
+                if not isinstance(terms, list) or not terms: R('E', f'{where}.{col}: tukšs/nav saraksts'); continue
+                for term in terms:
+                    if not isinstance(term, str) or not term.strip(): R('E', f'{where}.{col}: tukšs termins'); continue
+                    if not whole(text, term): R('E', f'{where}.{col}: „{term}” nav tekstā kā vesels vārds'); continue
+                    tw = toks(term)
+                    if col in ('blue', 'green'):
+                        nes = [w for w in tw if w.lower() not in S and not ES(w)]
+                        if nes: R('E', f'{where}.{col}: „{term}” nav spāņu ({nes})')
+                    if col == 'purple':
+                        if all(w.lower() in S for w in tw) and not all(SP(w) for w in tw):
+                            R('E', f'{where}.purple: „{term}” ir spāņu, nevis {l}')
+                        else:
+                            un = [w for w in tw if not SP(w)]
+                            if un: R('W', f'{where}.purple: Hunspell nepazīst {un}')
+        for sec, _ in SECTIONS:
+            v = A.get(sec)
+            if not isinstance(v, list) or len(v) != len(c[sec]):
+                R('E', f'sectionAccents.{sec}: jābūt sarakstam ar {len(c[sec])} elementiem'); continue
+            for i, r in enumerate(v):
+                w = f'sectionAccents.{sec}[{i}]'
+                if sec == 'examples':
+                    if not isinstance(r, dict) or set(r) - {'es', 'lv'}: R('E', f'{w}: jābūt {{es, lv}}'); continue
+                    acc_check(w + '.es', r.get('es'), c['examples'][i]['es'], {'blue'})
+                    acc_check(w + '.lv', r.get('lv'), c['examples'][i]['lv'], {'purple'})
+                    if not (r.get('es') or {}).get('blue'): R('W', f'{w}.es: nav zilā akcenta')
+                    if not (r.get('lv') or {}).get('purple'): R('W', f'{w}.lv: nav violetā akcenta')
+                elif sec == 'comparison':
+                    if not isinstance(r, dict) or set(r) - {'word', 'meaning'}: R('E', f'{w}: jābūt {{word, meaning}}'); continue
+                    if (r.get('word') or {}).get('green') != [c['comparison'][i]['word']]:
+                        R('E', f'{w}.word: green jābūt [{c["comparison"][i]["word"]!r}]')
+                    acc_check(w + '.meaning', r.get('meaning'), c['comparison'][i]['meaning'], {'purple'})
+                    if not (r.get('meaning') or {}).get('purple'): R('W', f'{w}.meaning: nav violetā akcenta')
+                else:
+                    acc_check(w, r, c[sec][i], {'blue', 'green', 'purple'})
+    return tc
+
+
+def main():
+    a = sys.argv[1:]
+    if not a or a[0] not in LANG:
+        sys.exit(__doc__ + f'\nValodas: {", ".join(LANG)}')
+    l = a.pop(0); cfg = LANG[l]
+    sample = seed = None
+    while a and a[0].startswith('--'):
+        o = a.pop(0)
+        if o == '--sample': sample = float(a.pop(0))
+        elif o == '--seed': seed = int(a.pop(0))
+    okp = os.path.join(HERE, 'check_cards_lang_ok', f'{l}.txt')
+    ok = {w.strip() for w in open(okp, encoding='utf-8')} if os.path.exists(okp) else set()
+    es_ok = {w.strip() for w in open(os.path.join(HERE, 'check_cards_ok.txt'), encoding='utf-8')} \
+        if os.path.exists(os.path.join(HERE, 'check_cards_ok.txt')) else set()
+    SP = Spell(cfg['hun'], ok); ES = Spell(ES_HUN, es_ok); G = glosses(l)
+    cnt = Counter(); flagged = set(); allc = []
+    def report(kind, path, cid, msg):
+        cnt[kind] += 1; flagged.add(cid)
+        print(f'{kind} {os.path.basename(path)} {cid}: {msg}')
+    for p in a:
+        allc += [(p, c) for c in check_file(l, p, cfg, SP, ES, G, report)]
+    print(f'\nKOPĀ: {len(allc)} kartītes; kļūdas E {cnt["E"]}; aizdomīgi W {cnt["W"]}; atzīmētas kartītes {len(flagged - {"-"})}')
+    if sample:
+        rnd = random.Random(seed)
+        pool = [x for x in allc if x[1].get('id') not in flagged]
+        pick = rnd.sample(pool, max(1, round(len(allc) * sample / 100))) if pool else []
+        print(f'\nIZLASE ({sample} %, seed {seed}): ' + ', '.join(c['id'] for _, c in pick))
+
+
+if __name__ == '__main__':
+    main()

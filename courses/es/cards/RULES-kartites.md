@@ -32,3 +32,9 @@ Lietotāja lēmumi 2026-12-08: formāts kā vācu kartītēm; **raksta Claude pa
 
 ## Pārbaude (`tools/check_cards.py`)
 Struktūra un skaits, `Galvenā doma:` sākums, ¿/¡ pāri, Hunspell es_ES spāņu teikumiem, `forms` atrodamas tekstā, dublēti piemēri, vācu atlikumi LV tekstā.
+
+## Tulkojumi citās izejas valodās (no 2026-12-10)
+- Codex tulko no `cards/lv/k-NN.json` uz `cards/<l>/k-NN.json` (UZDEVUMS359 — EN k-01 izmēģinājums); Claude pārbauda ar `tools/check_cards_lang.py <l> …` (+ nejauša izlase ~10 % ar roku) un apvieno PR.
+- Tie paši lauki kā LV, bez `check`, ar `sectionAccents`; piemēru atslēgas paliek `es`/`lv` (`lv` = izejas valodas teksts, kā vācu kursa `data/<l>/`). Spāņu lauki nemainīti.
+- Akcenti: `tools/gen_accents.py` (zilie droši, violetie daļēji) → tulkotājs pārskata violetos ar roku. Paraugs EN: `cards/paraugs-en.json`.
+- Jaunai valodai `check_cards_lang.py` `LANG` vārdnīcā pievieno iestatījumus (Hunspell, `main` prefikss kā vācu kursa `data/<l>/a1.js`, pēdiņas, atļautie burti).

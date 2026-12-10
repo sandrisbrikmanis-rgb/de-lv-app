@@ -67,10 +67,15 @@ def card_accents(c, lk='lv'):
     B = es_terms(c)
     comp_words = {ART.sub('', x['word']).strip() for x in c.get('comparison', [])} | {x['word'] for x in c.get('comparison', [])}
     P = lv_terms([x.strip() for x in re.split(r'[•;]', c['translation'])])
-    PM = lv_terms([x['meaning'] for x in c.get('comparison', [])])
+    PM = lv_terms([y.strip() for x in c.get('comparison', []) for y in re.split(r'[•;,]', x['meaning'])])
+    def uniq(xs):
+        out = []
+        for x in xs:
+            if x not in out: out.append(x)
+        return out
     def text_acc(t, with_comp=True):
         b = find(t, B | (comp_words if with_comp else set()))
-        return acc(b, find_lv(t, P) + [x for x in find_lv(t, PM) if with_comp])
+        return acc(b, uniq(find_lv(t, P) + (find_lv(t, PM) if with_comp else [])))
     sa = {'explanation': [text_acc(t) for t in c['explanation']],
           'examples': [{'es': acc(find(e['es'], B)), lk: acc(purple=find_lv(e[lk], P))} for e in c['examples']],
           'comparison': [{'word': acc(green=[x['word']]), 'meaning': acc(purple=[x['meaning']])} for x in c.get('comparison', [])],

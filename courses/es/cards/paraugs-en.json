@@ -1,0 +1,450 @@
+[
+ {
+  "id": "a1:2",
+  "level": "A1",
+  "de": "Wasser",
+  "es": "el agua",
+  "type": "GENDER",
+  "translation": "water",
+  "forms": [
+   "agua",
+   "aguas"
+  ],
+  "explanation": [
+   "Main idea: agua means water. It is a feminine noun, but in the singular you say el agua because the word begins with a stressed a-. This makes it easier to pronounce.",
+   "Adjectives stay feminine: el agua fría, el agua está fría.",
+   "In the plural la comes back: las aguas. Other determiners also take the feminine form: esta agua, mucha agua."
+  ],
+  "examples": [
+   {
+    "es": "El agua está fría.",
+    "lv": "The water is cold."
+   },
+   {
+    "es": "¿Me das un vaso de agua?",
+    "lv": "Will you give me a glass of water?"
+   },
+   {
+    "es": "Quiero un agua con gas.",
+    "lv": "I'd like a sparkling water."
+   },
+   {
+    "es": "Esta agua no se puede beber.",
+    "lv": "You can't drink this water."
+   },
+   {
+    "es": "Las aguas del lago son muy claras.",
+    "lv": "The waters of the lake are very clear."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el aula",
+    "meaning": "classroom",
+    "example": "El aula está vacía. – The classroom is empty."
+   },
+   {
+    "word": "el hambre",
+    "meaning": "hunger",
+    "example": "Tengo mucha hambre. – I'm very hungry."
+   },
+   {
+    "word": "el águila",
+    "meaning": "eagle",
+    "example": "El águila vuela alto. – The eagle flies high."
+   }
+  ],
+  "tip": [
+   "Remember: el agua, but agua fría and las aguas.",
+   "El is used only when the first a- is stressed: el agua, el aula, but la amiga."
+  ],
+  "important": [
+   "Agua is not masculine: don't say el agua frío.",
+   "Other determiners take the feminine form: esta agua, mucha agua, not este agua."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el agua",
+      "agua"
+     ],
+     "purple": [
+      "water"
+     ]
+    },
+    {
+     "blue": [
+      "el agua",
+      "agua"
+     ]
+    },
+    {
+     "blue": [
+      "aguas",
+      "agua"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "El agua",
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "water"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "water"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "water"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "water"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aguas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "waters"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el aula"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "classroom"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hambre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hunger"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el águila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eagle"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el agua",
+      "aguas",
+      "agua"
+     ]
+    },
+    {
+     "blue": [
+      "el aula",
+      "el agua",
+      "aula",
+      "agua"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el agua",
+      "Agua",
+      "agua"
+     ]
+    },
+    {
+     "blue": [
+      "agua"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:6",
+  "level": "A1",
+  "de": "klein",
+  "es": "pequeño",
+  "type": "DE",
+  "translation": "small; little",
+  "forms": [
+   "pequeño",
+   "pequeña",
+   "pequeños",
+   "pequeñas"
+  ],
+  "explanation": [
+   "Main idea: pequeño means small or little — in size, age or importance.",
+   "Forms: pequeño, pequeña, pequeños, pequeñas. The adjective agrees with the noun in gender and number: una casa pequeña.",
+   "Said of people, pequeño often means “young, a child”: Cuando era pequeño… (when I was little…). A younger brother is el hermano pequeño or el hermano menor."
+  ],
+  "examples": [
+   {
+    "es": "Vivimos en un piso pequeño.",
+    "lv": "We live in a small flat."
+   },
+   {
+    "es": "Mi hija es muy pequeña.",
+    "lv": "My daughter is very little."
+   },
+   {
+    "es": "Cuando era pequeño, vivía en Valencia.",
+    "lv": "When I was little, I lived in Valencia."
+   },
+   {
+    "es": "Es mi hermano pequeño.",
+    "lv": "This is my younger brother."
+   },
+   {
+    "es": "Tengo un pequeño problema.",
+    "lv": "I have a small problem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poco",
+    "meaning": "little (amount)",
+    "example": "Tengo poco tiempo. – I have little time."
+   },
+   {
+    "word": "menor",
+    "meaning": "smaller; younger",
+    "example": "Mi hermana menor tiene diez años. – My younger sister is ten years old."
+   },
+   {
+    "word": "grande",
+    "meaning": "big",
+    "example": "La cocina es grande. – The kitchen is big."
+   }
+  ],
+  "tip": [
+   "Small in size — pequeño; little in amount — poco.",
+   "Diminutive with -ito: pequeño → pequeñito (tiny)."
+  ],
+  "important": [
+   "Don't say poco coche; the correct form is un coche pequeño.",
+   "Before a noun, pequeño often means “minor, insignificant”: un pequeño problema."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pequeño"
+     ],
+     "purple": [
+      "small",
+      "little"
+     ]
+    },
+    {
+     "blue": [
+      "pequeñas",
+      "pequeños",
+      "pequeña",
+      "pequeño"
+     ]
+    },
+    {
+     "blue": [
+      "pequeño",
+      "menor"
+     ],
+     "purple": [
+      "little",
+      "younger"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "small"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "little"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "little"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "younger"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "small"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "little (amount)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "menor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "smaller; younger"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "grande"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "big"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pequeño",
+      "poco"
+     ],
+     "purple": [
+      "Small",
+      "little"
+     ]
+    },
+    {
+     "blue": [
+      "pequeño"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pequeño",
+      "poco"
+     ]
+    },
+    {
+     "blue": [
+      "pequeño"
+     ]
+    }
+   ]
+  }
+ }
+]
