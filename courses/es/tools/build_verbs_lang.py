@@ -14,7 +14,7 @@ out, errs = [], []
 for v, r in zip(ES, rows):
     for k in ['infinitivo'] + T:
         if not r[k].strip(): errs.append(f"{v['infinitivo']}: tukšs {k}")
-        if l != 'de' and re.search('[öüßÖÜ]' if l == 'sk' else '[äßÄ]' if l == 'tr' else '[üßÜ]' if l in ('fi', 'sv') else '[ß]' if l == 'et' else '[äüßÄÜ]' if l == 'is' else '[äöüßÄÖÜ]', r[k]): errs.append(f"{v['infinitivo']}: vācu burts {k}")
+        if l != 'de' and re.search('[öüßÖÜ]' if l == 'sk' else '[äßÄ]' if l in ('tr', 'hu') else '[üßÜ]' if l in ('fi', 'sv') else '[ß]' if l == 'et' else '[äüßÄÜ]' if l == 'is' else '[äöüßÄÖÜ]', r[k]): errs.append(f"{v['infinitivo']}: vācu burts {k}")
     # personu skaits presente: „yo … · él …” ↔ divas daļas
     if (' · ' in v['forms']['presente']) != (' · ' in r['presente']): errs.append(f"{v['infinitivo']}: presente personu skaits")
     e = {'infinitivo': {'es': v['infinitivo'], l: r['infinitivo']}}

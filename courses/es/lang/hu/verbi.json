@@ -1,0 +1,6302 @@
+[
+ {
+  "infinitivo": {
+   "es": "haber",
+   "hu": "(segédige; magyarul múlt idő) • lenni (van)"
+  },
+  "presente": {
+   "es": "yo he · él hay",
+   "hu": "én (+ múlt idő) · van"
+  },
+  "indefinido": {
+   "es": "él hubo",
+   "hu": "volt"
+  },
+  "imperfecto": {
+   "es": "él había",
+   "hu": "volt"
+  },
+  "futuro": {
+   "es": "él habrá",
+   "hu": "lesz"
+  },
+  "subjuntivo": {
+   "es": "que él haya",
+   "hu": "hogy legyen"
+  },
+  "participio": {
+   "es": "habido",
+   "hu": "volt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abrir",
+   "hu": "nyitni • kinyitni"
+  },
+  "presente": {
+   "es": "yo abro · él abre",
+   "hu": "én nyitok · ő nyit"
+  },
+  "indefinido": {
+   "es": "él abrió",
+   "hu": "ő kinyitott"
+  },
+  "imperfecto": {
+   "es": "él abría",
+   "hu": "ő nyitott"
+  },
+  "futuro": {
+   "es": "él abrirá",
+   "hu": "ő nyitni fog"
+  },
+  "subjuntivo": {
+   "es": "que él abra",
+   "hu": "hogy ő nyisson"
+  },
+  "participio": {
+   "es": "abierto",
+   "hu": "kinyitott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "agradecer",
+   "hu": "megköszönni • hálásnak lenni"
+  },
+  "presente": {
+   "es": "yo agradezco · él agradece",
+   "hu": "én köszönök · ő köszön"
+  },
+  "indefinido": {
+   "es": "él agradeció",
+   "hu": "ő megköszönt"
+  },
+  "imperfecto": {
+   "es": "él agradecía",
+   "hu": "ő köszönt"
+  },
+  "futuro": {
+   "es": "él agradecerá",
+   "hu": "ő köszönni fog"
+  },
+  "subjuntivo": {
+   "es": "que él agradezca",
+   "hu": "hogy ő köszönjön"
+  },
+  "participio": {
+   "es": "agradecido",
+   "hu": "megköszönt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cerrar",
+   "hu": "zárni • becsukni"
+  },
+  "presente": {
+   "es": "yo cierro · él cierra",
+   "hu": "én zárok · ő zár"
+  },
+  "indefinido": {
+   "es": "él cerró",
+   "hu": "ő bezárt"
+  },
+  "imperfecto": {
+   "es": "él cerraba",
+   "hu": "ő zárt"
+  },
+  "futuro": {
+   "es": "él cerrará",
+   "hu": "ő zárni fog"
+  },
+  "subjuntivo": {
+   "es": "que él cierre",
+   "hu": "hogy ő zárjon"
+  },
+  "participio": {
+   "es": "cerrado",
+   "hu": "bezárt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comenzar",
+   "hu": "kezdeni • elkezdeni"
+  },
+  "presente": {
+   "es": "yo comienzo · él comienza",
+   "hu": "én kezdek · ő kezd"
+  },
+  "indefinido": {
+   "es": "él comenzó",
+   "hu": "ő elkezdett"
+  },
+  "imperfecto": {
+   "es": "él comenzaba",
+   "hu": "ő kezdett"
+  },
+  "futuro": {
+   "es": "él comenzará",
+   "hu": "ő kezdeni fog"
+  },
+  "subjuntivo": {
+   "es": "que él comience",
+   "hu": "hogy ő kezdjen"
+  },
+  "participio": {
+   "es": "comenzado",
+   "hu": "elkezdett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comer",
+   "hu": "enni"
+  },
+  "presente": {
+   "es": "yo como · él come",
+   "hu": "én eszem · ő eszik"
+  },
+  "indefinido": {
+   "es": "él comió",
+   "hu": "ő megevett"
+  },
+  "imperfecto": {
+   "es": "él comía",
+   "hu": "ő evett"
+  },
+  "futuro": {
+   "es": "él comerá",
+   "hu": "ő enni fog"
+  },
+  "subjuntivo": {
+   "es": "que él coma",
+   "hu": "hogy ő egyen"
+  },
+  "participio": {
+   "es": "comido",
+   "hu": "megevett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conocer",
+   "hu": "ismerni • megismerni"
+  },
+  "presente": {
+   "es": "yo conozco · él conoce",
+   "hu": "én ismerek · ő ismer"
+  },
+  "indefinido": {
+   "es": "él conoció",
+   "hu": "ő megismert"
+  },
+  "imperfecto": {
+   "es": "él conocía",
+   "hu": "ő ismert"
+  },
+  "futuro": {
+   "es": "él conocerá",
+   "hu": "ő ismerni fog"
+  },
+  "subjuntivo": {
+   "es": "que él conozca",
+   "hu": "hogy ő ismerjen"
+  },
+  "participio": {
+   "es": "conocido",
+   "hu": "megismert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conseguir",
+   "hu": "elérni • megszerezni"
+  },
+  "presente": {
+   "es": "yo consigo · él consigue",
+   "hu": "én elérek · ő elér"
+  },
+  "indefinido": {
+   "es": "él consiguió",
+   "hu": "ő elért"
+  },
+  "imperfecto": {
+   "es": "él conseguía",
+   "hu": "ő elért"
+  },
+  "futuro": {
+   "es": "él conseguirá",
+   "hu": "ő el fog érni"
+  },
+  "subjuntivo": {
+   "es": "que él consiga",
+   "hu": "hogy ő érjen el"
+  },
+  "participio": {
+   "es": "conseguido",
+   "hu": "elért"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "costar",
+   "hu": "kerülni (valamibe)"
+  },
+  "presente": {
+   "es": "yo cuesto · él cuesta",
+   "hu": "én kerülök · ez kerül"
+  },
+  "indefinido": {
+   "es": "él costó",
+   "hu": "ez került"
+  },
+  "imperfecto": {
+   "es": "él costaba",
+   "hu": "ez került"
+  },
+  "futuro": {
+   "es": "él costará",
+   "hu": "ez kerülni fog"
+  },
+  "subjuntivo": {
+   "es": "que él cueste",
+   "hu": "hogy ez kerüljön"
+  },
+  "participio": {
+   "es": "costado",
+   "hu": "került"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "creer",
+   "hu": "hinni • gondolni"
+  },
+  "presente": {
+   "es": "yo creo · él cree",
+   "hu": "én hiszek · ő hisz"
+  },
+  "indefinido": {
+   "es": "él creyó",
+   "hu": "ő elhitt"
+  },
+  "imperfecto": {
+   "es": "él creía",
+   "hu": "ő hitt"
+  },
+  "futuro": {
+   "es": "él creerá",
+   "hu": "ő hinni fog"
+  },
+  "subjuntivo": {
+   "es": "que él crea",
+   "hu": "hogy ő higgyen"
+  },
+  "participio": {
+   "es": "creído",
+   "hu": "elhitt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dar",
+   "hu": "adni"
+  },
+  "presente": {
+   "es": "yo doy · él da",
+   "hu": "én adok · ő ad"
+  },
+  "indefinido": {
+   "es": "él dio",
+   "hu": "ő odaadott"
+  },
+  "imperfecto": {
+   "es": "él daba",
+   "hu": "ő adott"
+  },
+  "futuro": {
+   "es": "él dará",
+   "hu": "ő adni fog"
+  },
+  "subjuntivo": {
+   "es": "que él dé",
+   "hu": "hogy ő adjon"
+  },
+  "participio": {
+   "es": "dado",
+   "hu": "adott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "decir",
+   "hu": "mondani"
+  },
+  "presente": {
+   "es": "yo digo · él dice",
+   "hu": "én mondok · ő mond"
+  },
+  "indefinido": {
+   "es": "él dijo",
+   "hu": "ő mondott"
+  },
+  "imperfecto": {
+   "es": "él decía",
+   "hu": "ő mondott"
+  },
+  "futuro": {
+   "es": "él dirá",
+   "hu": "ő mondani fog"
+  },
+  "subjuntivo": {
+   "es": "que él diga",
+   "hu": "hogy ő mondjon"
+  },
+  "participio": {
+   "es": "dicho",
+   "hu": "mondott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dormir",
+   "hu": "aludni"
+  },
+  "presente": {
+   "es": "yo duermo · él duerme",
+   "hu": "én alszom · ő alszik"
+  },
+  "indefinido": {
+   "es": "él durmió",
+   "hu": "ő aludt"
+  },
+  "imperfecto": {
+   "es": "él dormía",
+   "hu": "ő aludt"
+  },
+  "futuro": {
+   "es": "él dormirá",
+   "hu": "ő aludni fog"
+  },
+  "subjuntivo": {
+   "es": "que él duerma",
+   "hu": "hogy ő aludjon"
+  },
+  "participio": {
+   "es": "dormido",
+   "hu": "aludt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "empezar",
+   "hu": "kezdeni • elkezdeni"
+  },
+  "presente": {
+   "es": "yo empiezo · él empieza",
+   "hu": "én kezdek · ő kezd"
+  },
+  "indefinido": {
+   "es": "él empezó",
+   "hu": "ő elkezdett"
+  },
+  "imperfecto": {
+   "es": "él empezaba",
+   "hu": "ő kezdett"
+  },
+  "futuro": {
+   "es": "él empezará",
+   "hu": "ő kezdeni fog"
+  },
+  "subjuntivo": {
+   "es": "que él empiece",
+   "hu": "hogy ő kezdjen"
+  },
+  "participio": {
+   "es": "empezado",
+   "hu": "elkezdett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encontrar",
+   "hu": "találni • megtalálni"
+  },
+  "presente": {
+   "es": "yo encuentro · él encuentra",
+   "hu": "én találok · ő talál"
+  },
+  "indefinido": {
+   "es": "él encontró",
+   "hu": "ő megtalált"
+  },
+  "imperfecto": {
+   "es": "él encontraba",
+   "hu": "ő talált"
+  },
+  "futuro": {
+   "es": "él encontrará",
+   "hu": "ő találni fog"
+  },
+  "subjuntivo": {
+   "es": "que él encuentre",
+   "hu": "hogy ő találjon"
+  },
+  "participio": {
+   "es": "encontrado",
+   "hu": "megtalált"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entender",
+   "hu": "érteni • megérteni"
+  },
+  "presente": {
+   "es": "yo entiendo · él entiende",
+   "hu": "én értek · ő ért"
+  },
+  "indefinido": {
+   "es": "él entendió",
+   "hu": "ő megértett"
+  },
+  "imperfecto": {
+   "es": "él entendía",
+   "hu": "ő értett"
+  },
+  "futuro": {
+   "es": "él entenderá",
+   "hu": "ő érteni fog"
+  },
+  "subjuntivo": {
+   "es": "que él entienda",
+   "hu": "hogy ő értsen"
+  },
+  "participio": {
+   "es": "entendido",
+   "hu": "megértett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "escribir",
+   "hu": "írni"
+  },
+  "presente": {
+   "es": "yo escribo · él escribe",
+   "hu": "én írok · ő ír"
+  },
+  "indefinido": {
+   "es": "él escribió",
+   "hu": "ő megírt"
+  },
+  "imperfecto": {
+   "es": "él escribía",
+   "hu": "ő írt"
+  },
+  "futuro": {
+   "es": "él escribirá",
+   "hu": "ő írni fog"
+  },
+  "subjuntivo": {
+   "es": "que él escriba",
+   "hu": "hogy ő írjon"
+  },
+  "participio": {
+   "es": "escrito",
+   "hu": "megírt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estar",
+   "hu": "lenni (valahol, valamilyen állapotban)"
+  },
+  "presente": {
+   "es": "yo estoy · él está",
+   "hu": "én vagyok · ő van"
+  },
+  "indefinido": {
+   "es": "él estuvo",
+   "hu": "ő volt"
+  },
+  "imperfecto": {
+   "es": "él estaba",
+   "hu": "ő volt"
+  },
+  "futuro": {
+   "es": "él estará",
+   "hu": "ő lesz"
+  },
+  "subjuntivo": {
+   "es": "que él esté",
+   "hu": "hogy ő legyen"
+  },
+  "participio": {
+   "es": "estado",
+   "hu": "volt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hablar",
+   "hu": "beszélni"
+  },
+  "presente": {
+   "es": "yo hablo · él habla",
+   "hu": "én beszélek · ő beszél"
+  },
+  "indefinido": {
+   "es": "él habló",
+   "hu": "ő beszélt"
+  },
+  "imperfecto": {
+   "es": "él hablaba",
+   "hu": "ő beszélt"
+  },
+  "futuro": {
+   "es": "él hablará",
+   "hu": "ő beszélni fog"
+  },
+  "subjuntivo": {
+   "es": "que él hable",
+   "hu": "hogy ő beszéljen"
+  },
+  "participio": {
+   "es": "hablado",
+   "hu": "beszélt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hacer",
+   "hu": "csinálni • tenni"
+  },
+  "presente": {
+   "es": "yo hago · él hace",
+   "hu": "én csinálok · ő csinál"
+  },
+  "indefinido": {
+   "es": "él hizo",
+   "hu": "ő megcsinált"
+  },
+  "imperfecto": {
+   "es": "él hacía",
+   "hu": "ő csinált"
+  },
+  "futuro": {
+   "es": "él hará",
+   "hu": "ő csinálni fog"
+  },
+  "subjuntivo": {
+   "es": "que él haga",
+   "hu": "hogy ő csináljon"
+  },
+  "participio": {
+   "es": "hecho",
+   "hu": "megcsinált"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ir",
+   "hu": "menni"
+  },
+  "presente": {
+   "es": "yo voy · él va",
+   "hu": "én megyek · ő megy"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "hu": "ő ment"
+  },
+  "imperfecto": {
+   "es": "él iba",
+   "hu": "ő ment"
+  },
+  "futuro": {
+   "es": "él irá",
+   "hu": "ő menni fog"
+  },
+  "subjuntivo": {
+   "es": "que él vaya",
+   "hu": "hogy ő menjen"
+  },
+  "participio": {
+   "es": "ido",
+   "hu": "elment"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "jugar",
+   "hu": "játszani"
+  },
+  "presente": {
+   "es": "yo juego · él juega",
+   "hu": "én játszom · ő játszik"
+  },
+  "indefinido": {
+   "es": "él jugó",
+   "hu": "ő játszott"
+  },
+  "imperfecto": {
+   "es": "él jugaba",
+   "hu": "ő játszott"
+  },
+  "futuro": {
+   "es": "él jugará",
+   "hu": "ő játszani fog"
+  },
+  "subjuntivo": {
+   "es": "que él juegue",
+   "hu": "hogy ő játsszon"
+  },
+  "participio": {
+   "es": "jugado",
+   "hu": "játszott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "leer",
+   "hu": "olvasni"
+  },
+  "presente": {
+   "es": "yo leo · él lee",
+   "hu": "én olvasok · ő olvas"
+  },
+  "indefinido": {
+   "es": "él leyó",
+   "hu": "ő elolvasott"
+  },
+  "imperfecto": {
+   "es": "él leía",
+   "hu": "ő olvasott"
+  },
+  "futuro": {
+   "es": "él leerá",
+   "hu": "ő olvasni fog"
+  },
+  "subjuntivo": {
+   "es": "que él lea",
+   "hu": "hogy ő olvasson"
+  },
+  "participio": {
+   "es": "leído",
+   "hu": "elolvasott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "llover",
+   "hu": "esni (az eső)"
+  },
+  "presente": {
+   "es": "llueve",
+   "hu": "esik az eső"
+  },
+  "indefinido": {
+   "es": "llovió",
+   "hu": "esett az eső"
+  },
+  "imperfecto": {
+   "es": "llovía",
+   "hu": "esett az eső"
+  },
+  "futuro": {
+   "es": "lloverá",
+   "hu": "esni fog az eső"
+  },
+  "subjuntivo": {
+   "es": "que llueva",
+   "hu": "hogy essen az eső"
+  },
+  "participio": {
+   "es": "llovido",
+   "hu": "esett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "nevar",
+   "hu": "havazni"
+  },
+  "presente": {
+   "es": "nieva",
+   "hu": "havazik"
+  },
+  "indefinido": {
+   "es": "nevó",
+   "hu": "havazott"
+  },
+  "imperfecto": {
+   "es": "nevaba",
+   "hu": "havazott"
+  },
+  "futuro": {
+   "es": "nevará",
+   "hu": "havazni fog"
+  },
+  "subjuntivo": {
+   "es": "que nieve",
+   "hu": "hogy havazzon"
+  },
+  "participio": {
+   "es": "nevado",
+   "hu": "havazott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oír",
+   "hu": "hallani"
+  },
+  "presente": {
+   "es": "yo oigo · él oye",
+   "hu": "én hallok · ő hall"
+  },
+  "indefinido": {
+   "es": "él oyó",
+   "hu": "ő meghallott"
+  },
+  "imperfecto": {
+   "es": "él oía",
+   "hu": "ő hallott"
+  },
+  "futuro": {
+   "es": "él oirá",
+   "hu": "ő hallani fog"
+  },
+  "subjuntivo": {
+   "es": "que él oiga",
+   "hu": "hogy ő halljon"
+  },
+  "participio": {
+   "es": "oído",
+   "hu": "hallott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pedir",
+   "hu": "kérni • rendelni"
+  },
+  "presente": {
+   "es": "yo pido · él pide",
+   "hu": "én kérek · ő kér"
+  },
+  "indefinido": {
+   "es": "él pidió",
+   "hu": "ő kért"
+  },
+  "imperfecto": {
+   "es": "él pedía",
+   "hu": "ő kért"
+  },
+  "futuro": {
+   "es": "él pedirá",
+   "hu": "ő kérni fog"
+  },
+  "subjuntivo": {
+   "es": "que él pida",
+   "hu": "hogy ő kérjen"
+  },
+  "participio": {
+   "es": "pedido",
+   "hu": "kért"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pensar",
+   "hu": "gondolni • gondolkodni"
+  },
+  "presente": {
+   "es": "yo pienso · él piensa",
+   "hu": "én gondolok · ő gondol"
+  },
+  "indefinido": {
+   "es": "él pensó",
+   "hu": "ő gondolt"
+  },
+  "imperfecto": {
+   "es": "él pensaba",
+   "hu": "ő gondolt"
+  },
+  "futuro": {
+   "es": "él pensará",
+   "hu": "ő gondolni fog"
+  },
+  "subjuntivo": {
+   "es": "que él piense",
+   "hu": "hogy ő gondoljon"
+  },
+  "participio": {
+   "es": "pensado",
+   "hu": "gondolt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perder",
+   "hu": "elveszíteni • veszíteni"
+  },
+  "presente": {
+   "es": "yo pierdo · él pierde",
+   "hu": "én veszítek · ő veszít"
+  },
+  "indefinido": {
+   "es": "él perdió",
+   "hu": "ő elveszített"
+  },
+  "imperfecto": {
+   "es": "él perdía",
+   "hu": "ő veszített"
+  },
+  "futuro": {
+   "es": "él perderá",
+   "hu": "ő veszíteni fog"
+  },
+  "subjuntivo": {
+   "es": "que él pierda",
+   "hu": "hogy ő veszítsen"
+  },
+  "participio": {
+   "es": "perdido",
+   "hu": "elveszített"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poder",
+   "hu": "tudni • -hat/-het"
+  },
+  "presente": {
+   "es": "yo puedo · él puede",
+   "hu": "én tudok · ő tud"
+  },
+  "indefinido": {
+   "es": "él pudo",
+   "hu": "ő tudott"
+  },
+  "imperfecto": {
+   "es": "él podía",
+   "hu": "ő tudott"
+  },
+  "futuro": {
+   "es": "él podrá",
+   "hu": "ő tudni fog"
+  },
+  "subjuntivo": {
+   "es": "que él pueda",
+   "hu": "hogy ő tudjon"
+  },
+  "participio": {
+   "es": "podido",
+   "hu": "tudott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poner",
+   "hu": "tenni • helyezni"
+  },
+  "presente": {
+   "es": "yo pongo · él pone",
+   "hu": "én teszek · ő tesz"
+  },
+  "indefinido": {
+   "es": "él puso",
+   "hu": "ő odatett"
+  },
+  "imperfecto": {
+   "es": "él ponía",
+   "hu": "ő tett"
+  },
+  "futuro": {
+   "es": "él pondrá",
+   "hu": "ő tenni fog"
+  },
+  "subjuntivo": {
+   "es": "que él ponga",
+   "hu": "hogy ő tegyen"
+  },
+  "participio": {
+   "es": "puesto",
+   "hu": "odatett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "probar",
+   "hu": "kipróbálni • megkóstolni"
+  },
+  "presente": {
+   "es": "yo pruebo · él prueba",
+   "hu": "én próbálok · ő próbál"
+  },
+  "indefinido": {
+   "es": "él probó",
+   "hu": "ő kipróbált"
+  },
+  "imperfecto": {
+   "es": "él probaba",
+   "hu": "ő próbált"
+  },
+  "futuro": {
+   "es": "él probará",
+   "hu": "ő próbálni fog"
+  },
+  "subjuntivo": {
+   "es": "que él pruebe",
+   "hu": "hogy ő próbáljon"
+  },
+  "participio": {
+   "es": "probado",
+   "hu": "kipróbált"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "querer",
+   "hu": "akarni • szeretni"
+  },
+  "presente": {
+   "es": "yo quiero · él quiere",
+   "hu": "én akarok · ő akar"
+  },
+  "indefinido": {
+   "es": "él quiso",
+   "hu": "ő akart"
+  },
+  "imperfecto": {
+   "es": "él quería",
+   "hu": "ő akart"
+  },
+  "futuro": {
+   "es": "él querrá",
+   "hu": "ő akarni fog"
+  },
+  "subjuntivo": {
+   "es": "que él quiera",
+   "hu": "hogy ő akarjon"
+  },
+  "participio": {
+   "es": "querido",
+   "hu": "akart"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reír",
+   "hu": "nevetni"
+  },
+  "presente": {
+   "es": "yo río · él ríe",
+   "hu": "én nevetek · ő nevet"
+  },
+  "indefinido": {
+   "es": "él rio",
+   "hu": "ő nevetett"
+  },
+  "imperfecto": {
+   "es": "él reía",
+   "hu": "ő nevetett"
+  },
+  "futuro": {
+   "es": "él reirá",
+   "hu": "ő nevetni fog"
+  },
+  "subjuntivo": {
+   "es": "que él ría",
+   "hu": "hogy ő nevessen"
+  },
+  "participio": {
+   "es": "reído",
+   "hu": "nevetett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "saber",
+   "hu": "tudni • tudni (valamit csinálni)"
+  },
+  "presente": {
+   "es": "yo sé · él sabe",
+   "hu": "én tudok · ő tud"
+  },
+  "indefinido": {
+   "es": "él supo",
+   "hu": "ő megtudott"
+  },
+  "imperfecto": {
+   "es": "él sabía",
+   "hu": "ő tudott"
+  },
+  "futuro": {
+   "es": "él sabrá",
+   "hu": "ő tudni fog"
+  },
+  "subjuntivo": {
+   "es": "que él sepa",
+   "hu": "hogy ő tudjon"
+  },
+  "participio": {
+   "es": "sabido",
+   "hu": "tudott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ser",
+   "hu": "lenni"
+  },
+  "presente": {
+   "es": "yo soy · él es",
+   "hu": "én vagyok · ő (van)"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "hu": "ő volt"
+  },
+  "imperfecto": {
+   "es": "él era",
+   "hu": "ő volt"
+  },
+  "futuro": {
+   "es": "él será",
+   "hu": "ő lesz"
+  },
+  "subjuntivo": {
+   "es": "que él sea",
+   "hu": "hogy ő legyen"
+  },
+  "participio": {
+   "es": "sido",
+   "hu": "volt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "servir",
+   "hu": "szolgálni • felszolgálni"
+  },
+  "presente": {
+   "es": "yo sirvo · él sirve",
+   "hu": "én szolgálok · ő szolgál"
+  },
+  "indefinido": {
+   "es": "él sirvió",
+   "hu": "ő felszolgált"
+  },
+  "imperfecto": {
+   "es": "él servía",
+   "hu": "ő szolgált"
+  },
+  "futuro": {
+   "es": "él servirá",
+   "hu": "ő szolgálni fog"
+  },
+  "subjuntivo": {
+   "es": "que él sirva",
+   "hu": "hogy ő szolgáljon"
+  },
+  "participio": {
+   "es": "servido",
+   "hu": "felszolgált"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonreír",
+   "hu": "mosolyogni"
+  },
+  "presente": {
+   "es": "yo sonrío · él sonríe",
+   "hu": "én mosolygok · ő mosolyog"
+  },
+  "indefinido": {
+   "es": "él sonrió",
+   "hu": "ő elmosolyodott"
+  },
+  "imperfecto": {
+   "es": "él sonreía",
+   "hu": "ő mosolygott"
+  },
+  "futuro": {
+   "es": "él sonreirá",
+   "hu": "ő mosolyogni fog"
+  },
+  "subjuntivo": {
+   "es": "que él sonría",
+   "hu": "hogy ő mosolyogjon"
+  },
+  "participio": {
+   "es": "sonreído",
+   "hu": "mosolygott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sostener",
+   "hu": "tartani • fenntartani"
+  },
+  "presente": {
+   "es": "yo sostengo · él sostiene",
+   "hu": "én tartok · ő tart"
+  },
+  "indefinido": {
+   "es": "él sostuvo",
+   "hu": "ő tartott"
+  },
+  "imperfecto": {
+   "es": "él sostenía",
+   "hu": "ő tartott"
+  },
+  "futuro": {
+   "es": "él sostendrá",
+   "hu": "ő tartani fog"
+  },
+  "subjuntivo": {
+   "es": "que él sostenga",
+   "hu": "hogy ő tartson"
+  },
+  "participio": {
+   "es": "sostenido",
+   "hu": "tartott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tener",
+   "hu": "(valakinek) van • birtokolni"
+  },
+  "presente": {
+   "es": "yo tengo · él tiene",
+   "hu": "nekem van · neki van"
+  },
+  "indefinido": {
+   "es": "él tuvo",
+   "hu": "neki volt"
+  },
+  "imperfecto": {
+   "es": "él tenía",
+   "hu": "neki volt"
+  },
+  "futuro": {
+   "es": "él tendrá",
+   "hu": "neki lesz"
+  },
+  "subjuntivo": {
+   "es": "que él tenga",
+   "hu": "hogy neki legyen"
+  },
+  "participio": {
+   "es": "tenido",
+   "hu": "volt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traer",
+   "hu": "hozni"
+  },
+  "presente": {
+   "es": "yo traigo · él trae",
+   "hu": "én hozok · ő hoz"
+  },
+  "indefinido": {
+   "es": "él trajo",
+   "hu": "ő elhozott"
+  },
+  "imperfecto": {
+   "es": "él traía",
+   "hu": "ő hozott"
+  },
+  "futuro": {
+   "es": "él traerá",
+   "hu": "ő hozni fog"
+  },
+  "subjuntivo": {
+   "es": "que él traiga",
+   "hu": "hogy ő hozzon"
+  },
+  "participio": {
+   "es": "traído",
+   "hu": "elhozott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "transferir",
+   "hu": "átutalni • átvinni"
+  },
+  "presente": {
+   "es": "yo transfiero · él transfiere",
+   "hu": "én átutalok · ő átutal"
+  },
+  "indefinido": {
+   "es": "él transfirió",
+   "hu": "ő átutalt"
+  },
+  "imperfecto": {
+   "es": "él transfería",
+   "hu": "ő átutalt"
+  },
+  "futuro": {
+   "es": "él transferirá",
+   "hu": "ő át fog utalni"
+  },
+  "subjuntivo": {
+   "es": "que él transfiera",
+   "hu": "hogy ő utaljon át"
+  },
+  "participio": {
+   "es": "transferido",
+   "hu": "átutalt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "venir",
+   "hu": "jönni"
+  },
+  "presente": {
+   "es": "yo vengo · él viene",
+   "hu": "én jövök · ő jön"
+  },
+  "indefinido": {
+   "es": "él vino",
+   "hu": "ő eljött"
+  },
+  "imperfecto": {
+   "es": "él venía",
+   "hu": "ő jött"
+  },
+  "futuro": {
+   "es": "él vendrá",
+   "hu": "ő jönni fog"
+  },
+  "subjuntivo": {
+   "es": "que él venga",
+   "hu": "hogy ő jöjjön"
+  },
+  "participio": {
+   "es": "venido",
+   "hu": "eljött"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ver",
+   "hu": "látni"
+  },
+  "presente": {
+   "es": "yo veo · él ve",
+   "hu": "én látok · ő lát"
+  },
+  "indefinido": {
+   "es": "él vio",
+   "hu": "ő meglátott"
+  },
+  "imperfecto": {
+   "es": "él veía",
+   "hu": "ő látott"
+  },
+  "futuro": {
+   "es": "él verá",
+   "hu": "ő látni fog"
+  },
+  "subjuntivo": {
+   "es": "que él vea",
+   "hu": "hogy ő lásson"
+  },
+  "participio": {
+   "es": "visto",
+   "hu": "látott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vivir",
+   "hu": "élni • lakni"
+  },
+  "presente": {
+   "es": "yo vivo · él vive",
+   "hu": "én élek · ő él"
+  },
+  "indefinido": {
+   "es": "él vivió",
+   "hu": "ő élt"
+  },
+  "imperfecto": {
+   "es": "él vivía",
+   "hu": "ő élt"
+  },
+  "futuro": {
+   "es": "él vivirá",
+   "hu": "ő élni fog"
+  },
+  "subjuntivo": {
+   "es": "que él viva",
+   "hu": "hogy ő éljen"
+  },
+  "participio": {
+   "es": "vivido",
+   "hu": "élt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volar",
+   "hu": "repülni"
+  },
+  "presente": {
+   "es": "yo vuelo · él vuela",
+   "hu": "én repülök · ő repül"
+  },
+  "indefinido": {
+   "es": "él voló",
+   "hu": "ő elrepült"
+  },
+  "imperfecto": {
+   "es": "él volaba",
+   "hu": "ő repült"
+  },
+  "futuro": {
+   "es": "él volará",
+   "hu": "ő repülni fog"
+  },
+  "subjuntivo": {
+   "es": "que él vuele",
+   "hu": "hogy ő repüljön"
+  },
+  "participio": {
+   "es": "volado",
+   "hu": "repült"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "advertir",
+   "hu": "figyelmeztetni • észrevenni"
+  },
+  "presente": {
+   "es": "yo advierto · él advierte",
+   "hu": "én figyelmeztetek · ő figyelmeztet"
+  },
+  "indefinido": {
+   "es": "él advirtió",
+   "hu": "ő figyelmeztetett"
+  },
+  "imperfecto": {
+   "es": "él advertía",
+   "hu": "ő figyelmeztetett"
+  },
+  "futuro": {
+   "es": "él advertirá",
+   "hu": "ő figyelmeztetni fog"
+  },
+  "subjuntivo": {
+   "es": "que él advierta",
+   "hu": "hogy ő figyelmeztessen"
+  },
+  "participio": {
+   "es": "advertido",
+   "hu": "figyelmeztetett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aparecer",
+   "hu": "megjelenni"
+  },
+  "presente": {
+   "es": "yo aparezco · él aparece",
+   "hu": "én megjelenek · ő megjelenik"
+  },
+  "indefinido": {
+   "es": "él apareció",
+   "hu": "ő megjelent"
+  },
+  "imperfecto": {
+   "es": "él aparecía",
+   "hu": "ő megjelent"
+  },
+  "futuro": {
+   "es": "él aparecerá",
+   "hu": "ő meg fog jelenni"
+  },
+  "subjuntivo": {
+   "es": "que él aparezca",
+   "hu": "hogy ő jelenjen meg"
+  },
+  "participio": {
+   "es": "aparecido",
+   "hu": "megjelent"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atender",
+   "hu": "kiszolgálni • foglalkozni (valakivel)"
+  },
+  "presente": {
+   "es": "yo atiendo · él atiende",
+   "hu": "én kiszolgálok · ő kiszolgál"
+  },
+  "indefinido": {
+   "es": "él atendió",
+   "hu": "ő kiszolgált"
+  },
+  "imperfecto": {
+   "es": "él atendía",
+   "hu": "ő kiszolgált"
+  },
+  "futuro": {
+   "es": "él atenderá",
+   "hu": "ő ki fog szolgálni"
+  },
+  "subjuntivo": {
+   "es": "que él atienda",
+   "hu": "hogy ő szolgáljon ki"
+  },
+  "participio": {
+   "es": "atendido",
+   "hu": "kiszolgált"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "avergonzarse",
+   "hu": "szégyellni magát"
+  },
+  "presente": {
+   "es": "yo me avergüenzo · él se avergüenza",
+   "hu": "én szégyellem magam · ő szégyelli magát"
+  },
+  "indefinido": {
+   "es": "él se avergonzó",
+   "hu": "ő elszégyellte magát"
+  },
+  "imperfecto": {
+   "es": "él se avergonzaba",
+   "hu": "ő szégyellte magát"
+  },
+  "futuro": {
+   "es": "él se avergonzará",
+   "hu": "ő szégyellni fogja magát"
+  },
+  "subjuntivo": {
+   "es": "que él se avergüence",
+   "hu": "hogy ő szégyellje magát"
+  },
+  "participio": {
+   "es": "avergonzado",
+   "hu": "megszégyenült"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "caer",
+   "hu": "esni • leesni"
+  },
+  "presente": {
+   "es": "yo caigo · él cae",
+   "hu": "én esek · ő esik"
+  },
+  "indefinido": {
+   "es": "él cayó",
+   "hu": "ő leesett"
+  },
+  "imperfecto": {
+   "es": "él caía",
+   "hu": "ő esett"
+  },
+  "futuro": {
+   "es": "él caerá",
+   "hu": "ő esni fog"
+  },
+  "subjuntivo": {
+   "es": "que él caiga",
+   "hu": "hogy ő essen"
+  },
+  "participio": {
+   "es": "caído",
+   "hu": "leesett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "calentar",
+   "hu": "melegíteni • felmelegíteni"
+  },
+  "presente": {
+   "es": "yo caliento · él calienta",
+   "hu": "én melegítek · ő melegít"
+  },
+  "indefinido": {
+   "es": "él calentó",
+   "hu": "ő felmelegített"
+  },
+  "imperfecto": {
+   "es": "él calentaba",
+   "hu": "ő melegített"
+  },
+  "futuro": {
+   "es": "él calentará",
+   "hu": "ő melegíteni fog"
+  },
+  "subjuntivo": {
+   "es": "que él caliente",
+   "hu": "hogy ő melegítsen"
+  },
+  "participio": {
+   "es": "calentado",
+   "hu": "felmelegített"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "colgar",
+   "hu": "akasztani • letenni (a telefont)"
+  },
+  "presente": {
+   "es": "yo cuelgo · él cuelga",
+   "hu": "én akasztok · ő akaszt"
+  },
+  "indefinido": {
+   "es": "él colgó",
+   "hu": "ő felakasztott"
+  },
+  "imperfecto": {
+   "es": "él colgaba",
+   "hu": "ő akasztott"
+  },
+  "futuro": {
+   "es": "él colgará",
+   "hu": "ő akasztani fog"
+  },
+  "subjuntivo": {
+   "es": "que él cuelgue",
+   "hu": "hogy ő akasszon"
+  },
+  "participio": {
+   "es": "colgado",
+   "hu": "felakasztott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comprobar",
+   "hu": "ellenőrizni"
+  },
+  "presente": {
+   "es": "yo compruebo · él comprueba",
+   "hu": "én ellenőrizek · ő ellenőriz"
+  },
+  "indefinido": {
+   "es": "él comprobó",
+   "hu": "ő ellenőrzött"
+  },
+  "imperfecto": {
+   "es": "él comprobaba",
+   "hu": "ő ellenőrzött"
+  },
+  "futuro": {
+   "es": "él comprobará",
+   "hu": "ő ellenőrizni fog"
+  },
+  "subjuntivo": {
+   "es": "que él compruebe",
+   "hu": "hogy ő ellenőrizzen"
+  },
+  "participio": {
+   "es": "comprobado",
+   "hu": "ellenőrzött"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concluir",
+   "hu": "befejezni • következtetni"
+  },
+  "presente": {
+   "es": "yo concluyo · él concluye",
+   "hu": "én befejezek · ő befejez"
+  },
+  "indefinido": {
+   "es": "él concluyó",
+   "hu": "ő befejezett"
+  },
+  "imperfecto": {
+   "es": "él concluía",
+   "hu": "ő befejezett"
+  },
+  "futuro": {
+   "es": "él concluirá",
+   "hu": "ő be fog fejezni"
+  },
+  "subjuntivo": {
+   "es": "que él concluya",
+   "hu": "hogy ő fejezzen be"
+  },
+  "participio": {
+   "es": "concluido",
+   "hu": "befejezett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conducir",
+   "hu": "vezetni"
+  },
+  "presente": {
+   "es": "yo conduzco · él conduce",
+   "hu": "én vezetek · ő vezet"
+  },
+  "indefinido": {
+   "es": "él condujo",
+   "hu": "ő vezetett"
+  },
+  "imperfecto": {
+   "es": "él conducía",
+   "hu": "ő vezetett"
+  },
+  "futuro": {
+   "es": "él conducirá",
+   "hu": "ő vezetni fog"
+  },
+  "subjuntivo": {
+   "es": "que él conduzca",
+   "hu": "hogy ő vezessen"
+  },
+  "participio": {
+   "es": "conducido",
+   "hu": "vezetett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "construir",
+   "hu": "építeni"
+  },
+  "presente": {
+   "es": "yo construyo · él construye",
+   "hu": "én építek · ő épít"
+  },
+  "indefinido": {
+   "es": "él construyó",
+   "hu": "ő felépített"
+  },
+  "imperfecto": {
+   "es": "él construía",
+   "hu": "ő épített"
+  },
+  "futuro": {
+   "es": "él construirá",
+   "hu": "ő építeni fog"
+  },
+  "subjuntivo": {
+   "es": "que él construya",
+   "hu": "hogy ő építsen"
+  },
+  "participio": {
+   "es": "construido",
+   "hu": "felépített"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contar",
+   "hu": "mesélni • számolni"
+  },
+  "presente": {
+   "es": "yo cuento · él cuenta",
+   "hu": "én mesélek · ő mesél"
+  },
+  "indefinido": {
+   "es": "él contó",
+   "hu": "ő elmesélt"
+  },
+  "imperfecto": {
+   "es": "él contaba",
+   "hu": "ő mesélt"
+  },
+  "futuro": {
+   "es": "él contará",
+   "hu": "ő mesélni fog"
+  },
+  "subjuntivo": {
+   "es": "que él cuente",
+   "hu": "hogy ő meséljen"
+  },
+  "participio": {
+   "es": "contado",
+   "hu": "elmesélt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "crecer",
+   "hu": "nőni"
+  },
+  "presente": {
+   "es": "yo crezco · él crece",
+   "hu": "én növök · ő nő"
+  },
+  "indefinido": {
+   "es": "él creció",
+   "hu": "ő megnőtt"
+  },
+  "imperfecto": {
+   "es": "él crecía",
+   "hu": "ő nőtt"
+  },
+  "futuro": {
+   "es": "él crecerá",
+   "hu": "ő nőni fog"
+  },
+  "subjuntivo": {
+   "es": "que él crezca",
+   "hu": "hogy ő nőjön"
+  },
+  "participio": {
+   "es": "crecido",
+   "hu": "megnőtt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desaparecer",
+   "hu": "eltűnni"
+  },
+  "presente": {
+   "es": "yo desaparezco · él desaparece",
+   "hu": "én eltűnök · ő eltűnik"
+  },
+  "indefinido": {
+   "es": "él desapareció",
+   "hu": "ő eltűnt"
+  },
+  "imperfecto": {
+   "es": "él desaparecía",
+   "hu": "ő eltűnt"
+  },
+  "futuro": {
+   "es": "él desaparecerá",
+   "hu": "ő el fog tűnni"
+  },
+  "subjuntivo": {
+   "es": "que él desaparezca",
+   "hu": "hogy ő tűnjön el"
+  },
+  "participio": {
+   "es": "desaparecido",
+   "hu": "eltűnt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "describir",
+   "hu": "leírni"
+  },
+  "presente": {
+   "es": "yo describo · él describe",
+   "hu": "én leírok · ő leír"
+  },
+  "indefinido": {
+   "es": "él describió",
+   "hu": "ő leírt"
+  },
+  "imperfecto": {
+   "es": "él describía",
+   "hu": "ő leírt"
+  },
+  "futuro": {
+   "es": "él describirá",
+   "hu": "ő le fog írni"
+  },
+  "subjuntivo": {
+   "es": "que él describa",
+   "hu": "hogy ő írjon le"
+  },
+  "participio": {
+   "es": "descrito",
+   "hu": "leírt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descubrir",
+   "hu": "felfedezni"
+  },
+  "presente": {
+   "es": "yo descubro · él descubre",
+   "hu": "én felfedezek · ő felfedez"
+  },
+  "indefinido": {
+   "es": "él descubrió",
+   "hu": "ő felfedezett"
+  },
+  "imperfecto": {
+   "es": "él descubría",
+   "hu": "ő felfedezett"
+  },
+  "futuro": {
+   "es": "él descubrirá",
+   "hu": "ő fel fog fedezni"
+  },
+  "subjuntivo": {
+   "es": "que él descubra",
+   "hu": "hogy ő fedezzen fel"
+  },
+  "participio": {
+   "es": "descubierto",
+   "hu": "felfedezett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenterrar",
+   "hu": "kiásni"
+  },
+  "presente": {
+   "es": "yo desentierro · él desentierra",
+   "hu": "én kiások · ő kiás"
+  },
+  "indefinido": {
+   "es": "él desenterró",
+   "hu": "ő kiásott"
+  },
+  "imperfecto": {
+   "es": "él desenterraba",
+   "hu": "ő kiásott"
+  },
+  "futuro": {
+   "es": "él desenterrará",
+   "hu": "ő ki fog ásni"
+  },
+  "subjuntivo": {
+   "es": "que él desentierre",
+   "hu": "hogy ő ásson ki"
+  },
+  "participio": {
+   "es": "desenterrado",
+   "hu": "kiásott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despedirse",
+   "hu": "elbúcsúzni"
+  },
+  "presente": {
+   "es": "yo me despido · él se despide",
+   "hu": "én elbúcsúzom · ő elbúcsúzik"
+  },
+  "indefinido": {
+   "es": "él se despidió",
+   "hu": "ő elbúcsúzott"
+  },
+  "imperfecto": {
+   "es": "él se despedía",
+   "hu": "ő búcsúzott"
+  },
+  "futuro": {
+   "es": "él se despedirá",
+   "hu": "ő el fog búcsúzni"
+  },
+  "subjuntivo": {
+   "es": "que él se despida",
+   "hu": "hogy ő búcsúzzon el"
+  },
+  "participio": {
+   "es": "despedido",
+   "hu": "elbúcsúzott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despertar",
+   "hu": "felébreszteni"
+  },
+  "presente": {
+   "es": "yo despierto · él despierta",
+   "hu": "én felébresztek · ő felébreszt"
+  },
+  "indefinido": {
+   "es": "él despertó",
+   "hu": "ő felébresztett"
+  },
+  "imperfecto": {
+   "es": "él despertaba",
+   "hu": "ő ébresztett"
+  },
+  "futuro": {
+   "es": "él despertará",
+   "hu": "ő fel fog ébreszteni"
+  },
+  "subjuntivo": {
+   "es": "que él despierte",
+   "hu": "hogy ő ébresszen fel"
+  },
+  "participio": {
+   "es": "despertado",
+   "hu": "felébresztett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desvestirse",
+   "hu": "levetkőzni"
+  },
+  "presente": {
+   "es": "yo me desvisto · él se desviste",
+   "hu": "én levetkőzöm · ő levetkőzik"
+  },
+  "indefinido": {
+   "es": "él se desvistió",
+   "hu": "ő levetkőzött"
+  },
+  "imperfecto": {
+   "es": "él se desvestía",
+   "hu": "ő vetkőzött"
+  },
+  "futuro": {
+   "es": "él se desvestirá",
+   "hu": "ő le fog vetkőzni"
+  },
+  "subjuntivo": {
+   "es": "que él se desvista",
+   "hu": "hogy ő vetkőzzön le"
+  },
+  "participio": {
+   "es": "desvestido",
+   "hu": "levetkőzött"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "detener",
+   "hu": "megállítani • letartóztatni"
+  },
+  "presente": {
+   "es": "yo detengo · él detiene",
+   "hu": "én megállítok · ő megállít"
+  },
+  "indefinido": {
+   "es": "él detuvo",
+   "hu": "ő megállított"
+  },
+  "imperfecto": {
+   "es": "él detenía",
+   "hu": "ő megállított"
+  },
+  "futuro": {
+   "es": "él detendrá",
+   "hu": "ő meg fog állítani"
+  },
+  "subjuntivo": {
+   "es": "que él detenga",
+   "hu": "hogy ő állítson meg"
+  },
+  "participio": {
+   "es": "detenido",
+   "hu": "megállított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "devolver",
+   "hu": "visszaadni"
+  },
+  "presente": {
+   "es": "yo devuelvo · él devuelve",
+   "hu": "én visszaadok · ő visszaad"
+  },
+  "indefinido": {
+   "es": "él devolvió",
+   "hu": "ő visszaadott"
+  },
+  "imperfecto": {
+   "es": "él devolvía",
+   "hu": "ő visszaadott"
+  },
+  "futuro": {
+   "es": "él devolverá",
+   "hu": "ő vissza fog adni"
+  },
+  "subjuntivo": {
+   "es": "que él devuelva",
+   "hu": "hogy ő adjon vissza"
+  },
+  "participio": {
+   "es": "devuelto",
+   "hu": "visszaadott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "disolver",
+   "hu": "feloldani"
+  },
+  "presente": {
+   "es": "yo disuelvo · él disuelve",
+   "hu": "én feloldok · ő felold"
+  },
+  "indefinido": {
+   "es": "él disolvió",
+   "hu": "ő feloldott"
+  },
+  "imperfecto": {
+   "es": "él disolvía",
+   "hu": "ő feloldott"
+  },
+  "futuro": {
+   "es": "él disolverá",
+   "hu": "ő fel fog oldani"
+  },
+  "subjuntivo": {
+   "es": "que él disuelva",
+   "hu": "hogy ő oldjon fel"
+  },
+  "participio": {
+   "es": "disuelto",
+   "hu": "feloldott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "doler",
+   "hu": "fájni"
+  },
+  "presente": {
+   "es": "le duele",
+   "hu": "fáj neki"
+  },
+  "indefinido": {
+   "es": "le dolió",
+   "hu": "fájt neki"
+  },
+  "imperfecto": {
+   "es": "le dolía",
+   "hu": "fájt neki"
+  },
+  "futuro": {
+   "es": "le dolerá",
+   "hu": "fájni fog neki"
+  },
+  "subjuntivo": {
+   "es": "que le duela",
+   "hu": "hogy fájjon neki"
+  },
+  "participio": {
+   "es": "dolido",
+   "hu": "fájt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "elegir",
+   "hu": "választani • megválasztani"
+  },
+  "presente": {
+   "es": "yo elijo · él elige",
+   "hu": "én választok · ő választ"
+  },
+  "indefinido": {
+   "es": "él eligió",
+   "hu": "ő kiválasztott"
+  },
+  "imperfecto": {
+   "es": "él elegía",
+   "hu": "ő választott"
+  },
+  "futuro": {
+   "es": "él elegirá",
+   "hu": "ő választani fog"
+  },
+  "subjuntivo": {
+   "es": "que él elija",
+   "hu": "hogy ő válasszon"
+  },
+  "participio": {
+   "es": "elegido",
+   "hu": "megválasztott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encender",
+   "hu": "bekapcsolni • meggyújtani"
+  },
+  "presente": {
+   "es": "yo enciendo · él enciende",
+   "hu": "én bekapcsolok · ő bekapcsol"
+  },
+  "indefinido": {
+   "es": "él encendió",
+   "hu": "ő bekapcsolt"
+  },
+  "imperfecto": {
+   "es": "él encendía",
+   "hu": "ő bekapcsolt"
+  },
+  "futuro": {
+   "es": "él encenderá",
+   "hu": "ő be fog kapcsolni"
+  },
+  "subjuntivo": {
+   "es": "que él encienda",
+   "hu": "hogy ő kapcsoljon be"
+  },
+  "participio": {
+   "es": "encendido",
+   "hu": "bekapcsolt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entumecerse",
+   "hu": "elzsibbadni • megmerevedni"
+  },
+  "presente": {
+   "es": "yo me entumezco · él se entumece",
+   "hu": "én elzsibbadok · ő elzsibbad"
+  },
+  "indefinido": {
+   "es": "él se entumeció",
+   "hu": "ő elzsibbadt"
+  },
+  "imperfecto": {
+   "es": "él se entumecía",
+   "hu": "ő zsibbadt"
+  },
+  "futuro": {
+   "es": "él se entumecerá",
+   "hu": "ő el fog zsibbadni"
+  },
+  "subjuntivo": {
+   "es": "que él se entumezca",
+   "hu": "hogy ő zsibbadjon el"
+  },
+  "participio": {
+   "es": "entumecido",
+   "hu": "elzsibbadt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esclarecer",
+   "hu": "tisztázni • felderíteni"
+  },
+  "presente": {
+   "es": "yo esclarezco · él esclarece",
+   "hu": "én tisztázok · ő tisztáz"
+  },
+  "indefinido": {
+   "es": "él esclareció",
+   "hu": "ő tisztázott"
+  },
+  "imperfecto": {
+   "es": "él esclarecía",
+   "hu": "ő tisztázott"
+  },
+  "futuro": {
+   "es": "él esclarecerá",
+   "hu": "ő tisztázni fog"
+  },
+  "subjuntivo": {
+   "es": "que él esclarezca",
+   "hu": "hogy ő tisztázzon"
+  },
+  "participio": {
+   "es": "esclarecido",
+   "hu": "tisztázott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "florecer",
+   "hu": "virágozni • virágzani"
+  },
+  "presente": {
+   "es": "yo florezco · él florece",
+   "hu": "én virágzom · ez virágzik"
+  },
+  "indefinido": {
+   "es": "él floreció",
+   "hu": "ez kivirágzott"
+  },
+  "imperfecto": {
+   "es": "él florecía",
+   "hu": "ez virágzott"
+  },
+  "futuro": {
+   "es": "él florecerá",
+   "hu": "ez virágozni fog"
+  },
+  "subjuntivo": {
+   "es": "que él florezca",
+   "hu": "hogy ez virágozzon"
+  },
+  "participio": {
+   "es": "florecido",
+   "hu": "virágzott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "forzar",
+   "hu": "kényszeríteni • feltörni"
+  },
+  "presente": {
+   "es": "yo fuerzo · él fuerza",
+   "hu": "én kényszerítek · ő kényszerít"
+  },
+  "indefinido": {
+   "es": "él forzó",
+   "hu": "ő kényszerített"
+  },
+  "imperfecto": {
+   "es": "él forzaba",
+   "hu": "ő kényszerített"
+  },
+  "futuro": {
+   "es": "él forzará",
+   "hu": "ő kényszeríteni fog"
+  },
+  "subjuntivo": {
+   "es": "que él fuerce",
+   "hu": "hogy ő kényszerítsen"
+  },
+  "participio": {
+   "es": "forzado",
+   "hu": "feltört"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imponer",
+   "hu": "kiróni • rákényszeríteni"
+  },
+  "presente": {
+   "es": "yo impongo · él impone",
+   "hu": "én rákényszerítek · ő rákényszerít"
+  },
+  "indefinido": {
+   "es": "él impuso",
+   "hu": "ő rákényszerített"
+  },
+  "imperfecto": {
+   "es": "él imponía",
+   "hu": "ő rákényszerített"
+  },
+  "futuro": {
+   "es": "él impondrá",
+   "hu": "ő rá fog kényszeríteni"
+  },
+  "subjuntivo": {
+   "es": "que él imponga",
+   "hu": "hogy ő kényszerítsen rá"
+  },
+  "participio": {
+   "es": "impuesto",
+   "hu": "rákényszerített"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "inscribir",
+   "hu": "beírni • beíratni"
+  },
+  "presente": {
+   "es": "yo inscribo · él inscribe",
+   "hu": "én beírok · ő beír"
+  },
+  "indefinido": {
+   "es": "él inscribió",
+   "hu": "ő beírt"
+  },
+  "imperfecto": {
+   "es": "él inscribía",
+   "hu": "ő beírt"
+  },
+  "futuro": {
+   "es": "él inscribirá",
+   "hu": "ő be fog írni"
+  },
+  "subjuntivo": {
+   "es": "que él inscriba",
+   "hu": "hogy ő írjon be"
+  },
+  "participio": {
+   "es": "inscrito",
+   "hu": "beírt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "lucir",
+   "hu": "ragyogni • fitogtatni"
+  },
+  "presente": {
+   "es": "yo luzco · él luce",
+   "hu": "én ragyogok · ő ragyog"
+  },
+  "indefinido": {
+   "es": "él lució",
+   "hu": "ő ragyogott"
+  },
+  "imperfecto": {
+   "es": "él lucía",
+   "hu": "ő ragyogott"
+  },
+  "futuro": {
+   "es": "él lucirá",
+   "hu": "ő ragyogni fog"
+  },
+  "subjuntivo": {
+   "es": "que él luzca",
+   "hu": "hogy ő ragyogjon"
+  },
+  "participio": {
+   "es": "lucido",
+   "hu": "ragyogott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "medir",
+   "hu": "mérni"
+  },
+  "presente": {
+   "es": "yo mido · él mide",
+   "hu": "én mérek · ő mér"
+  },
+  "indefinido": {
+   "es": "él midió",
+   "hu": "ő megmért"
+  },
+  "imperfecto": {
+   "es": "él medía",
+   "hu": "ő mért"
+  },
+  "futuro": {
+   "es": "él medirá",
+   "hu": "ő mérni fog"
+  },
+  "subjuntivo": {
+   "es": "que él mida",
+   "hu": "hogy ő mérjen"
+  },
+  "participio": {
+   "es": "medido",
+   "hu": "megmért"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mentir",
+   "hu": "hazudni"
+  },
+  "presente": {
+   "es": "yo miento · él miente",
+   "hu": "én hazudok · ő hazudik"
+  },
+  "indefinido": {
+   "es": "él mintió",
+   "hu": "ő hazudott"
+  },
+  "imperfecto": {
+   "es": "él mentía",
+   "hu": "ő hazudott"
+  },
+  "futuro": {
+   "es": "él mentirá",
+   "hu": "ő hazudni fog"
+  },
+  "subjuntivo": {
+   "es": "que él mienta",
+   "hu": "hogy ő hazudjon"
+  },
+  "participio": {
+   "es": "mentido",
+   "hu": "hazudott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morder",
+   "hu": "harapni • megharapni"
+  },
+  "presente": {
+   "es": "yo muerdo · él muerde",
+   "hu": "én harapok · ő harap"
+  },
+  "indefinido": {
+   "es": "él mordió",
+   "hu": "ő megharapott"
+  },
+  "imperfecto": {
+   "es": "él mordía",
+   "hu": "ő harapott"
+  },
+  "futuro": {
+   "es": "él morderá",
+   "hu": "ő harapni fog"
+  },
+  "subjuntivo": {
+   "es": "que él muerda",
+   "hu": "hogy ő harapjon"
+  },
+  "participio": {
+   "es": "mordido",
+   "hu": "megharapott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morir",
+   "hu": "meghalni"
+  },
+  "presente": {
+   "es": "yo muero · él muere",
+   "hu": "én meghalok · ő meghal"
+  },
+  "indefinido": {
+   "es": "él murió",
+   "hu": "ő meghalt"
+  },
+  "imperfecto": {
+   "es": "él moría",
+   "hu": "ő meghalt"
+  },
+  "futuro": {
+   "es": "él morirá",
+   "hu": "ő meg fog halni"
+  },
+  "subjuntivo": {
+   "es": "que él muera",
+   "hu": "hogy ő haljon meg"
+  },
+  "participio": {
+   "es": "muerto",
+   "hu": "meghalt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mostrar",
+   "hu": "mutatni • megmutatni"
+  },
+  "presente": {
+   "es": "yo muestro · él muestra",
+   "hu": "én mutatok · ő mutat"
+  },
+  "indefinido": {
+   "es": "él mostró",
+   "hu": "ő megmutatott"
+  },
+  "imperfecto": {
+   "es": "él mostraba",
+   "hu": "ő mutatott"
+  },
+  "futuro": {
+   "es": "él mostrará",
+   "hu": "ő mutatni fog"
+  },
+  "subjuntivo": {
+   "es": "que él muestre",
+   "hu": "hogy ő mutasson"
+  },
+  "participio": {
+   "es": "mostrado",
+   "hu": "megmutatott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oler",
+   "hu": "szagolni • illatozni"
+  },
+  "presente": {
+   "es": "yo huelo · él huele",
+   "hu": "én szagolok · ő szagol"
+  },
+  "indefinido": {
+   "es": "él olió",
+   "hu": "ő megszagolt"
+  },
+  "imperfecto": {
+   "es": "él olía",
+   "hu": "ő szagolt"
+  },
+  "futuro": {
+   "es": "él olerá",
+   "hu": "ő szagolni fog"
+  },
+  "subjuntivo": {
+   "es": "que él huela",
+   "hu": "hogy ő szagoljon"
+  },
+  "participio": {
+   "es": "olido",
+   "hu": "szagolt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "parecer",
+   "hu": "látszani • tűnni"
+  },
+  "presente": {
+   "es": "yo parezco · él parece",
+   "hu": "én látszom · ő látszik"
+  },
+  "indefinido": {
+   "es": "él pareció",
+   "hu": "ő látszott"
+  },
+  "imperfecto": {
+   "es": "él parecía",
+   "hu": "ő látszott"
+  },
+  "futuro": {
+   "es": "él parecerá",
+   "hu": "ő látszani fog"
+  },
+  "subjuntivo": {
+   "es": "que él parezca",
+   "hu": "hogy ő látsszon"
+  },
+  "participio": {
+   "es": "parecido",
+   "hu": "látszott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pertenecer",
+   "hu": "tartozni"
+  },
+  "presente": {
+   "es": "yo pertenezco · él pertenece",
+   "hu": "én tartozom · ő tartozik"
+  },
+  "indefinido": {
+   "es": "él perteneció",
+   "hu": "ő tartozott"
+  },
+  "imperfecto": {
+   "es": "él pertenecía",
+   "hu": "ő tartozott"
+  },
+  "futuro": {
+   "es": "él pertenecerá",
+   "hu": "ő tartozni fog"
+  },
+  "subjuntivo": {
+   "es": "que él pertenezca",
+   "hu": "hogy ő tartozzon"
+  },
+  "participio": {
+   "es": "pertenecido",
+   "hu": "tartozott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "plegar",
+   "hu": "hajtogatni • összehajtani"
+  },
+  "presente": {
+   "es": "yo pliego · él pliega",
+   "hu": "én hajtogatok · ő hajtogat"
+  },
+  "indefinido": {
+   "es": "él plegó",
+   "hu": "ő összehajtott"
+  },
+  "imperfecto": {
+   "es": "él plegaba",
+   "hu": "ő hajtogatott"
+  },
+  "futuro": {
+   "es": "él plegará",
+   "hu": "ő hajtogatni fog"
+  },
+  "subjuntivo": {
+   "es": "que él pliegue",
+   "hu": "hogy ő hajtogasson"
+  },
+  "participio": {
+   "es": "plegado",
+   "hu": "összehajtott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poseer",
+   "hu": "birtokolni"
+  },
+  "presente": {
+   "es": "yo poseo · él posee",
+   "hu": "én birtokolok · ő birtokol"
+  },
+  "indefinido": {
+   "es": "él poseyó",
+   "hu": "ő birtokolt"
+  },
+  "imperfecto": {
+   "es": "él poseía",
+   "hu": "ő birtokolt"
+  },
+  "futuro": {
+   "es": "él poseerá",
+   "hu": "ő birtokolni fog"
+  },
+  "subjuntivo": {
+   "es": "que él posea",
+   "hu": "hogy ő birtokoljon"
+  },
+  "participio": {
+   "es": "poseído",
+   "hu": "birtokolt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "posponer",
+   "hu": "elhalasztani"
+  },
+  "presente": {
+   "es": "yo pospongo · él pospone",
+   "hu": "én elhalasztok · ő elhalaszt"
+  },
+  "indefinido": {
+   "es": "él pospuso",
+   "hu": "ő elhalasztott"
+  },
+  "imperfecto": {
+   "es": "él posponía",
+   "hu": "ő elhalasztott"
+  },
+  "futuro": {
+   "es": "él pospondrá",
+   "hu": "ő el fog halasztani"
+  },
+  "subjuntivo": {
+   "es": "que él posponga",
+   "hu": "hogy ő halasszon el"
+  },
+  "participio": {
+   "es": "pospuesto",
+   "hu": "elhalasztott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prohibir",
+   "hu": "megtiltani • tiltani"
+  },
+  "presente": {
+   "es": "yo prohíbo · él prohíbe",
+   "hu": "én tiltok · ő tilt"
+  },
+  "indefinido": {
+   "es": "él prohibió",
+   "hu": "ő megtiltott"
+  },
+  "imperfecto": {
+   "es": "él prohibía",
+   "hu": "ő tiltott"
+  },
+  "futuro": {
+   "es": "él prohibirá",
+   "hu": "ő tiltani fog"
+  },
+  "subjuntivo": {
+   "es": "que él prohíba",
+   "hu": "hogy ő tiltson"
+  },
+  "participio": {
+   "es": "prohibido",
+   "hu": "megtiltott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recalentar",
+   "hu": "felmelegíteni"
+  },
+  "presente": {
+   "es": "yo recaliento · él recalienta",
+   "hu": "én felmelegítek · ő felmelegít"
+  },
+  "indefinido": {
+   "es": "él recalentó",
+   "hu": "ő felmelegített"
+  },
+  "imperfecto": {
+   "es": "él recalentaba",
+   "hu": "ő felmelegített"
+  },
+  "futuro": {
+   "es": "él recalentará",
+   "hu": "ő fel fog melegíteni"
+  },
+  "subjuntivo": {
+   "es": "que él recaliente",
+   "hu": "hogy ő melegítsen fel"
+  },
+  "participio": {
+   "es": "recalentado",
+   "hu": "felmelegített"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recomendar",
+   "hu": "ajánlani"
+  },
+  "presente": {
+   "es": "yo recomiendo · él recomienda",
+   "hu": "én ajánlok · ő ajánl"
+  },
+  "indefinido": {
+   "es": "él recomendó",
+   "hu": "ő ajánlott"
+  },
+  "imperfecto": {
+   "es": "él recomendaba",
+   "hu": "ő ajánlott"
+  },
+  "futuro": {
+   "es": "él recomendará",
+   "hu": "ő ajánlani fog"
+  },
+  "subjuntivo": {
+   "es": "que él recomiende",
+   "hu": "hogy ő ajánljon"
+  },
+  "participio": {
+   "es": "recomendado",
+   "hu": "ajánlott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reconocer",
+   "hu": "felismerni • elismerni"
+  },
+  "presente": {
+   "es": "yo reconozco · él reconoce",
+   "hu": "én felismerek · ő felismer"
+  },
+  "indefinido": {
+   "es": "él reconoció",
+   "hu": "ő felismert"
+  },
+  "imperfecto": {
+   "es": "él reconocía",
+   "hu": "ő felismert"
+  },
+  "futuro": {
+   "es": "él reconocerá",
+   "hu": "ő fel fog ismerni"
+  },
+  "subjuntivo": {
+   "es": "que él reconozca",
+   "hu": "hogy ő ismerjen fel"
+  },
+  "participio": {
+   "es": "reconocido",
+   "hu": "felismert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recordar",
+   "hu": "emlékezni • emlékeztetni"
+  },
+  "presente": {
+   "es": "yo recuerdo · él recuerda",
+   "hu": "én emlékszem · ő emlékszik"
+  },
+  "indefinido": {
+   "es": "él recordó",
+   "hu": "ő emlékezett"
+  },
+  "imperfecto": {
+   "es": "él recordaba",
+   "hu": "ő emlékezett"
+  },
+  "futuro": {
+   "es": "él recordará",
+   "hu": "ő emlékezni fog"
+  },
+  "subjuntivo": {
+   "es": "que él recuerde",
+   "hu": "hogy ő emlékezzen"
+  },
+  "participio": {
+   "es": "recordado",
+   "hu": "felidézett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "regar",
+   "hu": "locsolni • öntözni"
+  },
+  "presente": {
+   "es": "yo riego · él riega",
+   "hu": "én locsolok · ő locsol"
+  },
+  "indefinido": {
+   "es": "él regó",
+   "hu": "ő meglocsolt"
+  },
+  "imperfecto": {
+   "es": "él regaba",
+   "hu": "ő locsolt"
+  },
+  "futuro": {
+   "es": "él regará",
+   "hu": "ő locsolni fog"
+  },
+  "subjuntivo": {
+   "es": "que él riegue",
+   "hu": "hogy ő locsoljon"
+  },
+  "participio": {
+   "es": "regado",
+   "hu": "meglocsolt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remover",
+   "hu": "keverni • elmozdítani"
+  },
+  "presente": {
+   "es": "yo remuevo · él remueve",
+   "hu": "én keverek · ő kever"
+  },
+  "indefinido": {
+   "es": "él removió",
+   "hu": "ő megkevert"
+  },
+  "imperfecto": {
+   "es": "él removía",
+   "hu": "ő kevert"
+  },
+  "futuro": {
+   "es": "él removerá",
+   "hu": "ő keverni fog"
+  },
+  "subjuntivo": {
+   "es": "que él remueva",
+   "hu": "hogy ő keverjen"
+  },
+  "participio": {
+   "es": "removido",
+   "hu": "megkevert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rendirse",
+   "hu": "megadni magát • feladni"
+  },
+  "presente": {
+   "es": "yo me rindo · él se rinde",
+   "hu": "én megadom magam · ő megadja magát"
+  },
+  "indefinido": {
+   "es": "él se rindió",
+   "hu": "ő megadta magát"
+  },
+  "imperfecto": {
+   "es": "él se rendía",
+   "hu": "ő megadta magát"
+  },
+  "futuro": {
+   "es": "él se rendirá",
+   "hu": "ő meg fogja adni magát"
+  },
+  "subjuntivo": {
+   "es": "que él se rinda",
+   "hu": "hogy ő adja meg magát"
+  },
+  "participio": {
+   "es": "rendido",
+   "hu": "feladott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "repetir",
+   "hu": "ismételni • megismételni"
+  },
+  "presente": {
+   "es": "yo repito · él repite",
+   "hu": "én ismétlek · ő ismétel"
+  },
+  "indefinido": {
+   "es": "él repitió",
+   "hu": "ő megismételt"
+  },
+  "imperfecto": {
+   "es": "él repetía",
+   "hu": "ő ismételt"
+  },
+  "futuro": {
+   "es": "él repetirá",
+   "hu": "ő ismételni fog"
+  },
+  "subjuntivo": {
+   "es": "que él repita",
+   "hu": "hogy ő ismételjen"
+  },
+  "participio": {
+   "es": "repetido",
+   "hu": "megismételt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "salir",
+   "hu": "kimenni • elindulni"
+  },
+  "presente": {
+   "es": "yo salgo · él sale",
+   "hu": "én kimegyek · ő kimegy"
+  },
+  "indefinido": {
+   "es": "él salió",
+   "hu": "ő kiment"
+  },
+  "imperfecto": {
+   "es": "él salía",
+   "hu": "ő kiment"
+  },
+  "futuro": {
+   "es": "él saldrá",
+   "hu": "ő ki fog menni"
+  },
+  "subjuntivo": {
+   "es": "que él salga",
+   "hu": "hogy ő menjen ki"
+  },
+  "participio": {
+   "es": "salido",
+   "hu": "kiment"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "seguir",
+   "hu": "követni • folytatni"
+  },
+  "presente": {
+   "es": "yo sigo · él sigue",
+   "hu": "én követek · ő követ"
+  },
+  "indefinido": {
+   "es": "él siguió",
+   "hu": "ő követett"
+  },
+  "imperfecto": {
+   "es": "él seguía",
+   "hu": "ő követett"
+  },
+  "futuro": {
+   "es": "él seguirá",
+   "hu": "ő követni fog"
+  },
+  "subjuntivo": {
+   "es": "que él siga",
+   "hu": "hogy ő kövessen"
+  },
+  "participio": {
+   "es": "seguido",
+   "hu": "követett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentarse",
+   "hu": "leülni"
+  },
+  "presente": {
+   "es": "yo me siento · él se sienta",
+   "hu": "én leülök · ő leül"
+  },
+  "indefinido": {
+   "es": "él se sentó",
+   "hu": "ő leült"
+  },
+  "imperfecto": {
+   "es": "él se sentaba",
+   "hu": "ő leült"
+  },
+  "futuro": {
+   "es": "él se sentará",
+   "hu": "ő le fog ülni"
+  },
+  "subjuntivo": {
+   "es": "que él se siente",
+   "hu": "hogy ő üljön le"
+  },
+  "participio": {
+   "es": "sentado",
+   "hu": "leült"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentir",
+   "hu": "érezni • sajnálni"
+  },
+  "presente": {
+   "es": "yo siento · él siente",
+   "hu": "én érzek · ő érez"
+  },
+  "indefinido": {
+   "es": "él sintió",
+   "hu": "ő megérzett"
+  },
+  "imperfecto": {
+   "es": "él sentía",
+   "hu": "ő érzett"
+  },
+  "futuro": {
+   "es": "él sentirá",
+   "hu": "ő érezni fog"
+  },
+  "subjuntivo": {
+   "es": "que él sienta",
+   "hu": "hogy ő érezzen"
+  },
+  "participio": {
+   "es": "sentido",
+   "hu": "érzett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonar",
+   "hu": "szólni • csengeni"
+  },
+  "presente": {
+   "es": "yo sueno · él suena",
+   "hu": "én szólok · ez szól"
+  },
+  "indefinido": {
+   "es": "él sonó",
+   "hu": "ez megszólalt"
+  },
+  "imperfecto": {
+   "es": "él sonaba",
+   "hu": "ez szólt"
+  },
+  "futuro": {
+   "es": "él sonará",
+   "hu": "ez szólni fog"
+  },
+  "subjuntivo": {
+   "es": "que él suene",
+   "hu": "hogy ez szóljon"
+  },
+  "participio": {
+   "es": "sonado",
+   "hu": "szólt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soñar",
+   "hu": "álmodni"
+  },
+  "presente": {
+   "es": "yo sueño · él sueña",
+   "hu": "én álmodom · ő álmodik"
+  },
+  "indefinido": {
+   "es": "él soñó",
+   "hu": "ő álmodott"
+  },
+  "imperfecto": {
+   "es": "él soñaba",
+   "hu": "ő álmodott"
+  },
+  "futuro": {
+   "es": "él soñará",
+   "hu": "ő álmodni fog"
+  },
+  "subjuntivo": {
+   "es": "que él sueñe",
+   "hu": "hogy ő álmodjon"
+  },
+  "participio": {
+   "es": "soñado",
+   "hu": "álmodott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "teñir",
+   "hu": "festeni • befesteni"
+  },
+  "presente": {
+   "es": "yo tiño · él tiñe",
+   "hu": "én festek · ő fest"
+  },
+  "indefinido": {
+   "es": "él tiñó",
+   "hu": "ő befestett"
+  },
+  "imperfecto": {
+   "es": "él teñía",
+   "hu": "ő festett"
+  },
+  "futuro": {
+   "es": "él teñirá",
+   "hu": "ő festeni fog"
+  },
+  "subjuntivo": {
+   "es": "que él tiña",
+   "hu": "hogy ő fessen"
+  },
+  "participio": {
+   "es": "teñido",
+   "hu": "befestett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traducir",
+   "hu": "fordítani • lefordítani"
+  },
+  "presente": {
+   "es": "yo traduzco · él traduce",
+   "hu": "én fordítok · ő fordít"
+  },
+  "indefinido": {
+   "es": "él tradujo",
+   "hu": "ő lefordított"
+  },
+  "imperfecto": {
+   "es": "él traducía",
+   "hu": "ő fordított"
+  },
+  "futuro": {
+   "es": "él traducirá",
+   "hu": "ő fordítani fog"
+  },
+  "subjuntivo": {
+   "es": "que él traduzca",
+   "hu": "hogy ő fordítson"
+  },
+  "participio": {
+   "es": "traducido",
+   "hu": "lefordított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "verter",
+   "hu": "önteni • kiönteni"
+  },
+  "presente": {
+   "es": "yo vierto · él vierte",
+   "hu": "én öntök · ő önt"
+  },
+  "indefinido": {
+   "es": "él vertió",
+   "hu": "ő kiöntött"
+  },
+  "imperfecto": {
+   "es": "él vertía",
+   "hu": "ő öntött"
+  },
+  "futuro": {
+   "es": "él verterá",
+   "hu": "ő önteni fog"
+  },
+  "subjuntivo": {
+   "es": "que él vierta",
+   "hu": "hogy ő öntsön"
+  },
+  "participio": {
+   "es": "vertido",
+   "hu": "kiöntött"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vestir",
+   "hu": "öltöztetni • felöltöztetni"
+  },
+  "presente": {
+   "es": "yo visto · él viste",
+   "hu": "én öltöztetek · ő öltöztet"
+  },
+  "indefinido": {
+   "es": "él vistió",
+   "hu": "ő felöltöztetett"
+  },
+  "imperfecto": {
+   "es": "él vestía",
+   "hu": "ő öltöztetett"
+  },
+  "futuro": {
+   "es": "él vestirá",
+   "hu": "ő öltöztetni fog"
+  },
+  "subjuntivo": {
+   "es": "que él vista",
+   "hu": "hogy ő öltöztessen"
+  },
+  "participio": {
+   "es": "vestido",
+   "hu": "felöltöztetett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volver",
+   "hu": "visszatérni • visszajönni"
+  },
+  "presente": {
+   "es": "yo vuelvo · él vuelve",
+   "hu": "én visszatérek · ő visszatér"
+  },
+  "indefinido": {
+   "es": "él volvió",
+   "hu": "ő visszatért"
+  },
+  "imperfecto": {
+   "es": "él volvía",
+   "hu": "ő visszatért"
+  },
+  "futuro": {
+   "es": "él volverá",
+   "hu": "ő vissza fog térni"
+  },
+  "subjuntivo": {
+   "es": "que él vuelva",
+   "hu": "hogy ő térjen vissza"
+  },
+  "participio": {
+   "es": "vuelto",
+   "hu": "visszatért"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abastecer",
+   "hu": "ellátni"
+  },
+  "presente": {
+   "es": "yo abastezco · él abastece",
+   "hu": "én ellátok · ő ellát"
+  },
+  "indefinido": {
+   "es": "él abasteció",
+   "hu": "ő ellátott"
+  },
+  "imperfecto": {
+   "es": "él abastecía",
+   "hu": "ő ellátott"
+  },
+  "futuro": {
+   "es": "él abastecerá",
+   "hu": "ő el fog látni"
+  },
+  "subjuntivo": {
+   "es": "que él abastezca",
+   "hu": "hogy ő lásson el"
+  },
+  "participio": {
+   "es": "abastecido",
+   "hu": "ellátott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "acordar",
+   "hu": "megegyezni • elhatározni"
+  },
+  "presente": {
+   "es": "yo acuerdo · él acuerda",
+   "hu": "én megegyezem · ő megegyezik"
+  },
+  "indefinido": {
+   "es": "él acordó",
+   "hu": "ő megegyezett"
+  },
+  "imperfecto": {
+   "es": "él acordaba",
+   "hu": "ő megegyezett"
+  },
+  "futuro": {
+   "es": "él acordará",
+   "hu": "ő meg fog egyezni"
+  },
+  "subjuntivo": {
+   "es": "que él acuerde",
+   "hu": "hogy ő egyezzen meg"
+  },
+  "participio": {
+   "es": "acordado",
+   "hu": "megegyezett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adquirir",
+   "hu": "megszerezni • megvásárolni"
+  },
+  "presente": {
+   "es": "yo adquiero · él adquiere",
+   "hu": "én megszerzek · ő megszerez"
+  },
+  "indefinido": {
+   "es": "él adquirió",
+   "hu": "ő megszerzett"
+  },
+  "imperfecto": {
+   "es": "él adquiría",
+   "hu": "ő megszerzett"
+  },
+  "futuro": {
+   "es": "él adquirirá",
+   "hu": "ő meg fog szerezni"
+  },
+  "subjuntivo": {
+   "es": "que él adquiera",
+   "hu": "hogy ő szerezzen meg"
+  },
+  "participio": {
+   "es": "adquirido",
+   "hu": "megszerzett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adscribir",
+   "hu": "beosztani • hozzárendelni"
+  },
+  "presente": {
+   "es": "yo adscribo · él adscribe",
+   "hu": "én beosztok · ő beoszt"
+  },
+  "indefinido": {
+   "es": "él adscribió",
+   "hu": "ő beosztott"
+  },
+  "imperfecto": {
+   "es": "él adscribía",
+   "hu": "ő beosztott"
+  },
+  "futuro": {
+   "es": "él adscribirá",
+   "hu": "ő be fog osztani"
+  },
+  "subjuntivo": {
+   "es": "que él adscriba",
+   "hu": "hogy ő osszon be"
+  },
+  "participio": {
+   "es": "adscrito",
+   "hu": "beosztott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ahumar",
+   "hu": "füstölni"
+  },
+  "presente": {
+   "es": "yo ahúmo · él ahúma",
+   "hu": "én füstölök · ő füstöl"
+  },
+  "indefinido": {
+   "es": "él ahumó",
+   "hu": "ő megfüstölt"
+  },
+  "imperfecto": {
+   "es": "él ahumaba",
+   "hu": "ő füstölt"
+  },
+  "futuro": {
+   "es": "él ahumará",
+   "hu": "ő füstölni fog"
+  },
+  "subjuntivo": {
+   "es": "que él ahúme",
+   "hu": "hogy ő füstöljön"
+  },
+  "participio": {
+   "es": "ahumado",
+   "hu": "füstölt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aislar",
+   "hu": "elszigetelni • szigetelni"
+  },
+  "presente": {
+   "es": "yo aíslo · él aísla",
+   "hu": "én elszigetelek · ő elszigetel"
+  },
+  "indefinido": {
+   "es": "él aisló",
+   "hu": "ő elszigetelt"
+  },
+  "imperfecto": {
+   "es": "él aislaba",
+   "hu": "ő elszigetelt"
+  },
+  "futuro": {
+   "es": "él aislará",
+   "hu": "ő el fog szigetelni"
+  },
+  "subjuntivo": {
+   "es": "que él aísle",
+   "hu": "hogy ő szigeteljen el"
+  },
+  "participio": {
+   "es": "aislado",
+   "hu": "elszigetelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "alentar",
+   "hu": "bátorítani"
+  },
+  "presente": {
+   "es": "yo aliento · él alienta",
+   "hu": "én bátorítok · ő bátorít"
+  },
+  "indefinido": {
+   "es": "él alentó",
+   "hu": "ő bátorított"
+  },
+  "imperfecto": {
+   "es": "él alentaba",
+   "hu": "ő bátorított"
+  },
+  "futuro": {
+   "es": "él alentará",
+   "hu": "ő bátorítani fog"
+  },
+  "subjuntivo": {
+   "es": "que él aliente",
+   "hu": "hogy ő bátorítson"
+  },
+  "participio": {
+   "es": "alentado",
+   "hu": "bátorított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "apostar",
+   "hu": "fogadni"
+  },
+  "presente": {
+   "es": "yo apuesto · él apuesta",
+   "hu": "én fogadok · ő fogad"
+  },
+  "indefinido": {
+   "es": "él apostó",
+   "hu": "ő fogadott"
+  },
+  "imperfecto": {
+   "es": "él apostaba",
+   "hu": "ő fogadott"
+  },
+  "futuro": {
+   "es": "él apostará",
+   "hu": "ő fogadni fog"
+  },
+  "subjuntivo": {
+   "es": "que él apueste",
+   "hu": "hogy ő fogadjon"
+  },
+  "participio": {
+   "es": "apostado",
+   "hu": "fogadott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aprobar",
+   "hu": "jóváhagyni • átmenni (vizsgán)"
+  },
+  "presente": {
+   "es": "yo apruebo · él aprueba",
+   "hu": "én jóváhagyok · ő jóváhagy"
+  },
+  "indefinido": {
+   "es": "él aprobó",
+   "hu": "ő jóváhagyott"
+  },
+  "imperfecto": {
+   "es": "él aprobaba",
+   "hu": "ő jóváhagyott"
+  },
+  "futuro": {
+   "es": "él aprobará",
+   "hu": "ő jóvá fog hagyni"
+  },
+  "subjuntivo": {
+   "es": "que él apruebe",
+   "hu": "hogy ő hagyjon jóvá"
+  },
+  "participio": {
+   "es": "aprobado",
+   "hu": "jóváhagyott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "arrepentirse",
+   "hu": "megbánni"
+  },
+  "presente": {
+   "es": "yo me arrepiento · él se arrepiente",
+   "hu": "én megbánom · ő megbánja"
+  },
+  "indefinido": {
+   "es": "él se arrepintió",
+   "hu": "ő megbánta"
+  },
+  "imperfecto": {
+   "es": "él se arrepentía",
+   "hu": "ő bánta"
+  },
+  "futuro": {
+   "es": "él se arrepentirá",
+   "hu": "ő meg fogja bánni"
+  },
+  "subjuntivo": {
+   "es": "que él se arrepienta",
+   "hu": "hogy ő bánja meg"
+  },
+  "participio": {
+   "es": "arrepentido",
+   "hu": "bűnbánó"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "asir",
+   "hu": "megragadni"
+  },
+  "presente": {
+   "es": "yo asgo · él ase",
+   "hu": "én megragadok · ő megragad"
+  },
+  "indefinido": {
+   "es": "él asió",
+   "hu": "ő megragadott"
+  },
+  "imperfecto": {
+   "es": "él asía",
+   "hu": "ő megragadott"
+  },
+  "futuro": {
+   "es": "él asirá",
+   "hu": "ő meg fog ragadni"
+  },
+  "subjuntivo": {
+   "es": "que él asga",
+   "hu": "hogy ő ragadjon meg"
+  },
+  "participio": {
+   "es": "asido",
+   "hu": "megragadott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atravesar",
+   "hu": "átkelni • áthaladni"
+  },
+  "presente": {
+   "es": "yo atravieso · él atraviesa",
+   "hu": "én átkelek · ő átkel"
+  },
+  "indefinido": {
+   "es": "él atravesó",
+   "hu": "ő átkelt"
+  },
+  "imperfecto": {
+   "es": "él atravesaba",
+   "hu": "ő átkelt"
+  },
+  "futuro": {
+   "es": "él atravesará",
+   "hu": "ő át fog kelni"
+  },
+  "subjuntivo": {
+   "es": "que él atraviese",
+   "hu": "hogy ő keljen át"
+  },
+  "participio": {
+   "es": "atravesado",
+   "hu": "átkelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aullar",
+   "hu": "üvölteni • vonyítani"
+  },
+  "presente": {
+   "es": "yo aúllo · él aúlla",
+   "hu": "én üvöltök · ő üvölt"
+  },
+  "indefinido": {
+   "es": "él aulló",
+   "hu": "ő felüvöltött"
+  },
+  "imperfecto": {
+   "es": "él aullaba",
+   "hu": "ő üvöltött"
+  },
+  "futuro": {
+   "es": "él aullará",
+   "hu": "ő üvölteni fog"
+  },
+  "subjuntivo": {
+   "es": "que él aúlle",
+   "hu": "hogy ő üvöltsön"
+  },
+  "participio": {
+   "es": "aullado",
+   "hu": "üvöltött"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concertar",
+   "hu": "megbeszélni • egyeztetni"
+  },
+  "presente": {
+   "es": "yo concierto · él concierta",
+   "hu": "én megbeszélek · ő megbeszél"
+  },
+  "indefinido": {
+   "es": "él concertó",
+   "hu": "ő megbeszélt"
+  },
+  "imperfecto": {
+   "es": "él concertaba",
+   "hu": "ő megbeszélt"
+  },
+  "futuro": {
+   "es": "él concertará",
+   "hu": "ő meg fog beszélni"
+  },
+  "subjuntivo": {
+   "es": "que él concierte",
+   "hu": "hogy ő beszéljen meg"
+  },
+  "participio": {
+   "es": "concertado",
+   "hu": "megbeszélt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "consolar",
+   "hu": "vigasztalni • megvigasztalni"
+  },
+  "presente": {
+   "es": "yo consuelo · él consuela",
+   "hu": "én vigasztalok · ő vigasztal"
+  },
+  "indefinido": {
+   "es": "él consoló",
+   "hu": "ő megvigasztalt"
+  },
+  "imperfecto": {
+   "es": "él consolaba",
+   "hu": "ő vigasztalt"
+  },
+  "futuro": {
+   "es": "él consolará",
+   "hu": "ő vigasztalni fog"
+  },
+  "subjuntivo": {
+   "es": "que él consuele",
+   "hu": "hogy ő vigasztaljon"
+  },
+  "participio": {
+   "es": "consolado",
+   "hu": "megvigasztalt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contener",
+   "hu": "tartalmazni • visszatartani"
+  },
+  "presente": {
+   "es": "yo contengo · él contiene",
+   "hu": "én tartalmazok · ez tartalmaz"
+  },
+  "indefinido": {
+   "es": "él contuvo",
+   "hu": "ez tartalmazott"
+  },
+  "imperfecto": {
+   "es": "él contenía",
+   "hu": "ez tartalmazott"
+  },
+  "futuro": {
+   "es": "él contendrá",
+   "hu": "ez tartalmazni fog"
+  },
+  "subjuntivo": {
+   "es": "que él contenga",
+   "hu": "hogy ez tartalmazzon"
+  },
+  "participio": {
+   "es": "contenido",
+   "hu": "tartalmazott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contraerse",
+   "hu": "összehúzódni"
+  },
+  "presente": {
+   "es": "yo me contraigo · él se contrae",
+   "hu": "én összehúzódom · ez összehúzódik"
+  },
+  "indefinido": {
+   "es": "él se contrajo",
+   "hu": "ez összehúzódott"
+  },
+  "imperfecto": {
+   "es": "él se contraía",
+   "hu": "ez összehúzódott"
+  },
+  "futuro": {
+   "es": "él se contraerá",
+   "hu": "ez össze fog húzódni"
+  },
+  "subjuntivo": {
+   "es": "que él se contraiga",
+   "hu": "hogy ez húzódjon össze"
+  },
+  "participio": {
+   "es": "contraído",
+   "hu": "összehúzódott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contribuir",
+   "hu": "hozzájárulni"
+  },
+  "presente": {
+   "es": "yo contribuyo · él contribuye",
+   "hu": "én hozzájárulok · ő hozzájárul"
+  },
+  "indefinido": {
+   "es": "él contribuyó",
+   "hu": "ő hozzájárult"
+  },
+  "imperfecto": {
+   "es": "él contribuía",
+   "hu": "ő hozzájárult"
+  },
+  "futuro": {
+   "es": "él contribuirá",
+   "hu": "ő hozzá fog járulni"
+  },
+  "subjuntivo": {
+   "es": "que él contribuya",
+   "hu": "hogy ő járuljon hozzá"
+  },
+  "participio": {
+   "es": "contribuido",
+   "hu": "hozzájárult"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "corregir",
+   "hu": "javítani • kijavítani"
+  },
+  "presente": {
+   "es": "yo corrijo · él corrige",
+   "hu": "én javítok · ő javít"
+  },
+  "indefinido": {
+   "es": "él corrigió",
+   "hu": "ő kijavított"
+  },
+  "imperfecto": {
+   "es": "él corregía",
+   "hu": "ő javított"
+  },
+  "futuro": {
+   "es": "él corregirá",
+   "hu": "ő javítani fog"
+  },
+  "subjuntivo": {
+   "es": "que él corrija",
+   "hu": "hogy ő javítson"
+  },
+  "participio": {
+   "es": "corregido",
+   "hu": "kijavított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cubrir",
+   "hu": "takarni • befedni"
+  },
+  "presente": {
+   "es": "yo cubro · él cubre",
+   "hu": "én takarok · ő takar"
+  },
+  "indefinido": {
+   "es": "él cubrió",
+   "hu": "ő betakart"
+  },
+  "imperfecto": {
+   "es": "él cubría",
+   "hu": "ő takart"
+  },
+  "futuro": {
+   "es": "él cubrirá",
+   "hu": "ő takarni fog"
+  },
+  "subjuntivo": {
+   "es": "que él cubra",
+   "hu": "hogy ő takarjon"
+  },
+  "participio": {
+   "es": "cubierto",
+   "hu": "betakart"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "defender",
+   "hu": "védeni • megvédeni"
+  },
+  "presente": {
+   "es": "yo defiendo · él defiende",
+   "hu": "én védek · ő véd"
+  },
+  "indefinido": {
+   "es": "él defendió",
+   "hu": "ő megvédett"
+  },
+  "imperfecto": {
+   "es": "él defendía",
+   "hu": "ő védett"
+  },
+  "futuro": {
+   "es": "él defenderá",
+   "hu": "ő védeni fog"
+  },
+  "subjuntivo": {
+   "es": "que él defienda",
+   "hu": "hogy ő védjen"
+  },
+  "participio": {
+   "es": "defendido",
+   "hu": "megvédett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demoler",
+   "hu": "lebontani"
+  },
+  "presente": {
+   "es": "yo demuelo · él demuele",
+   "hu": "én lebontok · ő lebont"
+  },
+  "indefinido": {
+   "es": "él demolió",
+   "hu": "ő lebontott"
+  },
+  "imperfecto": {
+   "es": "él demolía",
+   "hu": "ő bontott"
+  },
+  "futuro": {
+   "es": "él demolerá",
+   "hu": "ő le fog bontani"
+  },
+  "subjuntivo": {
+   "es": "que él demuela",
+   "hu": "hogy ő bontson le"
+  },
+  "participio": {
+   "es": "demolido",
+   "hu": "lebontott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demostrar",
+   "hu": "bizonyítani • bemutatni"
+  },
+  "presente": {
+   "es": "yo demuestro · él demuestra",
+   "hu": "én bizonyítok · ő bizonyít"
+  },
+  "indefinido": {
+   "es": "él demostró",
+   "hu": "ő bebizonyított"
+  },
+  "imperfecto": {
+   "es": "él demostraba",
+   "hu": "ő bizonyított"
+  },
+  "futuro": {
+   "es": "él demostrará",
+   "hu": "ő bizonyítani fog"
+  },
+  "subjuntivo": {
+   "es": "que él demuestre",
+   "hu": "hogy ő bizonyítson"
+  },
+  "participio": {
+   "es": "demostrado",
+   "hu": "bebizonyított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "derretirse",
+   "hu": "olvadni • elolvadni"
+  },
+  "presente": {
+   "es": "yo me derrito · él se derrite",
+   "hu": "én olvadok · ez olvad"
+  },
+  "indefinido": {
+   "es": "él se derritió",
+   "hu": "ez elolvadt"
+  },
+  "imperfecto": {
+   "es": "él se derretía",
+   "hu": "ez olvadt"
+  },
+  "futuro": {
+   "es": "él se derretirá",
+   "hu": "ez olvadni fog"
+  },
+  "subjuntivo": {
+   "es": "que él se derrita",
+   "hu": "hogy ez olvadjon"
+  },
+  "participio": {
+   "es": "derretido",
+   "hu": "elolvadt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descender",
+   "hu": "lemenni • leereszkedni"
+  },
+  "presente": {
+   "es": "yo desciendo · él desciende",
+   "hu": "én lemegyek · ő lemegy"
+  },
+  "indefinido": {
+   "es": "él descendió",
+   "hu": "ő lement"
+  },
+  "imperfecto": {
+   "es": "él descendía",
+   "hu": "ő lement"
+  },
+  "futuro": {
+   "es": "él descenderá",
+   "hu": "ő le fog menni"
+  },
+  "subjuntivo": {
+   "es": "que él descienda",
+   "hu": "hogy ő menjen le"
+  },
+  "participio": {
+   "es": "descendido",
+   "hu": "lement"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenvolverse",
+   "hu": "boldogulni"
+  },
+  "presente": {
+   "es": "yo me desenvuelvo · él se desenvuelve",
+   "hu": "én boldogulok · ő boldogul"
+  },
+  "indefinido": {
+   "es": "él se desenvolvió",
+   "hu": "ő boldogult"
+  },
+  "imperfecto": {
+   "es": "él se desenvolvía",
+   "hu": "ő boldogult"
+  },
+  "futuro": {
+   "es": "él se desenvolverá",
+   "hu": "ő boldogulni fog"
+  },
+  "subjuntivo": {
+   "es": "que él se desenvuelva",
+   "hu": "hogy ő boldoguljon"
+  },
+  "participio": {
+   "es": "desenvuelto",
+   "hu": "boldogult"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "destruir",
+   "hu": "lerombolni • elpusztítani"
+  },
+  "presente": {
+   "es": "yo destruyo · él destruye",
+   "hu": "én lerombolok · ő lerombol"
+  },
+  "indefinido": {
+   "es": "él destruyó",
+   "hu": "ő lerombolt"
+  },
+  "imperfecto": {
+   "es": "él destruía",
+   "hu": "ő rombolt"
+  },
+  "futuro": {
+   "es": "él destruirá",
+   "hu": "ő le fog rombolni"
+  },
+  "subjuntivo": {
+   "es": "que él destruya",
+   "hu": "hogy ő romboljon le"
+  },
+  "participio": {
+   "es": "destruido",
+   "hu": "lerombolt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "diferir",
+   "hu": "különbözni • elhalasztani"
+  },
+  "presente": {
+   "es": "yo difiero · él difiere",
+   "hu": "én különbözöm · ő különbözik"
+  },
+  "indefinido": {
+   "es": "él difirió",
+   "hu": "ő különbözött"
+  },
+  "imperfecto": {
+   "es": "él difería",
+   "hu": "ő különbözött"
+  },
+  "futuro": {
+   "es": "él diferirá",
+   "hu": "ő különbözni fog"
+  },
+  "subjuntivo": {
+   "es": "que él difiera",
+   "hu": "hogy ő különbözzön"
+  },
+  "participio": {
+   "es": "diferido",
+   "hu": "elhalasztott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distraer",
+   "hu": "elterelni (a figyelmet) • szórakoztatni"
+  },
+  "presente": {
+   "es": "yo distraigo · él distrae",
+   "hu": "én elterelek · ő elterel"
+  },
+  "indefinido": {
+   "es": "él distrajo",
+   "hu": "ő elterelt"
+  },
+  "imperfecto": {
+   "es": "él distraía",
+   "hu": "ő terelt"
+  },
+  "futuro": {
+   "es": "él distraerá",
+   "hu": "ő el fog terelni"
+  },
+  "subjuntivo": {
+   "es": "que él distraiga",
+   "hu": "hogy ő tereljen el"
+  },
+  "participio": {
+   "es": "distraído",
+   "hu": "elterelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distribuir",
+   "hu": "elosztani • szétosztani"
+  },
+  "presente": {
+   "es": "yo distribuyo · él distribuye",
+   "hu": "én elosztok · ő eloszt"
+  },
+  "indefinido": {
+   "es": "él distribuyó",
+   "hu": "ő elosztott"
+  },
+  "imperfecto": {
+   "es": "él distribuía",
+   "hu": "ő osztott"
+  },
+  "futuro": {
+   "es": "él distribuirá",
+   "hu": "ő el fog osztani"
+  },
+  "subjuntivo": {
+   "es": "que él distribuya",
+   "hu": "hogy ő osszon el"
+  },
+  "participio": {
+   "es": "distribuido",
+   "hu": "elosztott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "divertirse",
+   "hu": "szórakozni • jól érezni magát"
+  },
+  "presente": {
+   "es": "yo me divierto · él se divierte",
+   "hu": "én szórakozom · ő szórakozik"
+  },
+  "indefinido": {
+   "es": "él se divirtió",
+   "hu": "ő jól szórakozott"
+  },
+  "imperfecto": {
+   "es": "él se divertía",
+   "hu": "ő szórakozott"
+  },
+  "futuro": {
+   "es": "él se divertirá",
+   "hu": "ő szórakozni fog"
+  },
+  "subjuntivo": {
+   "es": "que él se divierta",
+   "hu": "hogy ő szórakozzon"
+  },
+  "participio": {
+   "es": "divertido",
+   "hu": "szórakozott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encerrar",
+   "hu": "bezárni"
+  },
+  "presente": {
+   "es": "yo encierro · él encierra",
+   "hu": "én bezárok · ő bezár"
+  },
+  "indefinido": {
+   "es": "él encerró",
+   "hu": "ő bezárt"
+  },
+  "imperfecto": {
+   "es": "él encerraba",
+   "hu": "ő bezárt"
+  },
+  "futuro": {
+   "es": "él encerrará",
+   "hu": "ő be fog zárni"
+  },
+  "subjuntivo": {
+   "es": "que él encierre",
+   "hu": "hogy ő zárjon be"
+  },
+  "participio": {
+   "es": "encerrado",
+   "hu": "bezárt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encomendar",
+   "hu": "rábízni"
+  },
+  "presente": {
+   "es": "yo encomiendo · él encomienda",
+   "hu": "én rábízok · ő rábíz"
+  },
+  "indefinido": {
+   "es": "él encomendó",
+   "hu": "ő rábízott"
+  },
+  "imperfecto": {
+   "es": "él encomendaba",
+   "hu": "ő rábízott"
+  },
+  "futuro": {
+   "es": "él encomendará",
+   "hu": "ő rá fog bízni"
+  },
+  "subjuntivo": {
+   "es": "que él encomiende",
+   "hu": "hogy ő bízzon rá"
+  },
+  "participio": {
+   "es": "encomendado",
+   "hu": "rábízott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "enterrar",
+   "hu": "eltemetni • elásni"
+  },
+  "presente": {
+   "es": "yo entierro · él entierra",
+   "hu": "én eltemetek · ő eltemet"
+  },
+  "indefinido": {
+   "es": "él enterró",
+   "hu": "ő eltemetett"
+  },
+  "imperfecto": {
+   "es": "él enterraba",
+   "hu": "ő temetett"
+  },
+  "futuro": {
+   "es": "él enterrará",
+   "hu": "ő el fog temetni"
+  },
+  "subjuntivo": {
+   "es": "que él entierre",
+   "hu": "hogy ő temessen el"
+  },
+  "participio": {
+   "es": "enterrado",
+   "hu": "eltemetett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entretener",
+   "hu": "szórakoztatni • feltartani"
+  },
+  "presente": {
+   "es": "yo entretengo · él entretiene",
+   "hu": "én szórakoztatok · ő szórakoztat"
+  },
+  "indefinido": {
+   "es": "él entretuvo",
+   "hu": "ő szórakoztatott"
+  },
+  "imperfecto": {
+   "es": "él entretenía",
+   "hu": "ő szórakoztatott"
+  },
+  "futuro": {
+   "es": "él entretendrá",
+   "hu": "ő szórakoztatni fog"
+  },
+  "subjuntivo": {
+   "es": "que él entretenga",
+   "hu": "hogy ő szórakoztasson"
+  },
+  "participio": {
+   "es": "entretenido",
+   "hu": "szórakoztatott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "envolver",
+   "hu": "becsomagolni"
+  },
+  "presente": {
+   "es": "yo envuelvo · él envuelve",
+   "hu": "én becsomagolok · ő becsomagol"
+  },
+  "indefinido": {
+   "es": "él envolvió",
+   "hu": "ő becsomagolt"
+  },
+  "imperfecto": {
+   "es": "él envolvía",
+   "hu": "ő csomagolt"
+  },
+  "futuro": {
+   "es": "él envolverá",
+   "hu": "ő be fog csomagolni"
+  },
+  "subjuntivo": {
+   "es": "que él envuelva",
+   "hu": "hogy ő csomagoljon be"
+  },
+  "participio": {
+   "es": "envuelto",
+   "hu": "becsomagolt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esforzarse",
+   "hu": "igyekezni • erőlködni"
+  },
+  "presente": {
+   "es": "yo me esfuerzo · él se esfuerza",
+   "hu": "én igyekszem · ő igyekszik"
+  },
+  "indefinido": {
+   "es": "él se esforzó",
+   "hu": "ő igyekezett"
+  },
+  "imperfecto": {
+   "es": "él se esforzaba",
+   "hu": "ő igyekezett"
+  },
+  "futuro": {
+   "es": "él se esforzará",
+   "hu": "ő igyekezni fog"
+  },
+  "subjuntivo": {
+   "es": "que él se esfuerce",
+   "hu": "hogy ő igyekezzen"
+  },
+  "participio": {
+   "es": "esforzado",
+   "hu": "igyekezett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "establecer",
+   "hu": "létrehozni • megállapítani"
+  },
+  "presente": {
+   "es": "yo establezco · él establece",
+   "hu": "én létrehozok · ő létrehoz"
+  },
+  "indefinido": {
+   "es": "él estableció",
+   "hu": "ő létrehozott"
+  },
+  "imperfecto": {
+   "es": "él establecía",
+   "hu": "ő létrehozott"
+  },
+  "futuro": {
+   "es": "él establecerá",
+   "hu": "ő létre fog hozni"
+  },
+  "subjuntivo": {
+   "es": "que él establezca",
+   "hu": "hogy ő hozzon létre"
+  },
+  "participio": {
+   "es": "establecido",
+   "hu": "létrehozott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estremecerse",
+   "hu": "megborzongani • összerezzenni"
+  },
+  "presente": {
+   "es": "yo me estremezco · él se estremece",
+   "hu": "én borzongok · ő borzong"
+  },
+  "indefinido": {
+   "es": "él se estremeció",
+   "hu": "ő megborzongott"
+  },
+  "imperfecto": {
+   "es": "él se estremecía",
+   "hu": "ő borzongott"
+  },
+  "futuro": {
+   "es": "él se estremecerá",
+   "hu": "ő borzongani fog"
+  },
+  "subjuntivo": {
+   "es": "que él se estremezca",
+   "hu": "hogy ő borzongjon"
+  },
+  "participio": {
+   "es": "estremecido",
+   "hu": "megborzongott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "excluir",
+   "hu": "kizárni"
+  },
+  "presente": {
+   "es": "yo excluyo · él excluye",
+   "hu": "én kizárok · ő kizár"
+  },
+  "indefinido": {
+   "es": "él excluyó",
+   "hu": "ő kizárt"
+  },
+  "imperfecto": {
+   "es": "él excluía",
+   "hu": "ő kizárt"
+  },
+  "futuro": {
+   "es": "él excluirá",
+   "hu": "ő ki fog zárni"
+  },
+  "subjuntivo": {
+   "es": "que él excluya",
+   "hu": "hogy ő zárjon ki"
+  },
+  "participio": {
+   "es": "excluido",
+   "hu": "kizárt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "expedir",
+   "hu": "kiállítani • elküldeni"
+  },
+  "presente": {
+   "es": "yo expido · él expide",
+   "hu": "én kiállítok · ő kiállít"
+  },
+  "indefinido": {
+   "es": "él expidió",
+   "hu": "ő kiállított"
+  },
+  "imperfecto": {
+   "es": "él expedía",
+   "hu": "ő kiállított"
+  },
+  "futuro": {
+   "es": "él expedirá",
+   "hu": "ő ki fog állítani"
+  },
+  "subjuntivo": {
+   "es": "que él expida",
+   "hu": "hogy ő állítson ki"
+  },
+  "participio": {
+   "es": "expedido",
+   "hu": "kiállított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "exponer",
+   "hu": "kiállítani • kifejteni"
+  },
+  "presente": {
+   "es": "yo expongo · él expone",
+   "hu": "én kiállítok · ő kiállít"
+  },
+  "indefinido": {
+   "es": "él expuso",
+   "hu": "ő kiállított"
+  },
+  "imperfecto": {
+   "es": "él exponía",
+   "hu": "ő kiállított"
+  },
+  "futuro": {
+   "es": "él expondrá",
+   "hu": "ő ki fog állítani"
+  },
+  "subjuntivo": {
+   "es": "que él exponga",
+   "hu": "hogy ő állítson ki"
+  },
+  "participio": {
+   "es": "expuesto",
+   "hu": "kiállított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "extender",
+   "hu": "kiterjeszteni • szétteríteni"
+  },
+  "presente": {
+   "es": "yo extiendo · él extiende",
+   "hu": "én kiterjesztek · ő kiterjeszt"
+  },
+  "indefinido": {
+   "es": "él extendió",
+   "hu": "ő kiterjesztett"
+  },
+  "imperfecto": {
+   "es": "él extendía",
+   "hu": "ő kiterjesztett"
+  },
+  "futuro": {
+   "es": "él extenderá",
+   "hu": "ő ki fog terjeszteni"
+  },
+  "subjuntivo": {
+   "es": "que él extienda",
+   "hu": "hogy ő terjesszen ki"
+  },
+  "participio": {
+   "es": "extendido",
+   "hu": "kiterjesztett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fluir",
+   "hu": "folyni • áramlani"
+  },
+  "presente": {
+   "es": "yo fluyo · él fluye",
+   "hu": "én folyok · ez folyik"
+  },
+  "indefinido": {
+   "es": "él fluyó",
+   "hu": "ez folyt"
+  },
+  "imperfecto": {
+   "es": "él fluía",
+   "hu": "ez folyt"
+  },
+  "futuro": {
+   "es": "él fluirá",
+   "hu": "ez folyni fog"
+  },
+  "subjuntivo": {
+   "es": "que él fluya",
+   "hu": "hogy ez folyjon"
+  },
+  "participio": {
+   "es": "fluido",
+   "hu": "folyt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fortalecer",
+   "hu": "erősíteni • megerősíteni"
+  },
+  "presente": {
+   "es": "yo fortalezco · él fortalece",
+   "hu": "én erősítek · ő erősít"
+  },
+  "indefinido": {
+   "es": "él fortaleció",
+   "hu": "ő megerősített"
+  },
+  "imperfecto": {
+   "es": "él fortalecía",
+   "hu": "ő erősített"
+  },
+  "futuro": {
+   "es": "él fortalecerá",
+   "hu": "ő erősíteni fog"
+  },
+  "subjuntivo": {
+   "es": "que él fortalezca",
+   "hu": "hogy ő erősítsen"
+  },
+  "participio": {
+   "es": "fortalecido",
+   "hu": "megerősített"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gemir",
+   "hu": "nyögni • sóhajtozni"
+  },
+  "presente": {
+   "es": "yo gimo · él gime",
+   "hu": "én nyögök · ő nyög"
+  },
+  "indefinido": {
+   "es": "él gimió",
+   "hu": "ő felnyögött"
+  },
+  "imperfecto": {
+   "es": "él gemía",
+   "hu": "ő nyögött"
+  },
+  "futuro": {
+   "es": "él gemirá",
+   "hu": "ő nyögni fog"
+  },
+  "subjuntivo": {
+   "es": "que él gima",
+   "hu": "hogy ő nyögjön"
+  },
+  "participio": {
+   "es": "gemido",
+   "hu": "nyögött"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gobernar",
+   "hu": "kormányozni • uralkodni"
+  },
+  "presente": {
+   "es": "yo gobierno · él gobierna",
+   "hu": "én kormányzok · ő kormányoz"
+  },
+  "indefinido": {
+   "es": "él gobernó",
+   "hu": "ő kormányzott"
+  },
+  "imperfecto": {
+   "es": "él gobernaba",
+   "hu": "ő kormányzott"
+  },
+  "futuro": {
+   "es": "él gobernará",
+   "hu": "ő kormányozni fog"
+  },
+  "subjuntivo": {
+   "es": "que él gobierne",
+   "hu": "hogy ő kormányozzon"
+  },
+  "participio": {
+   "es": "gobernado",
+   "hu": "kormányzott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gruñir",
+   "hu": "morogni"
+  },
+  "presente": {
+   "es": "yo gruño · él gruñe",
+   "hu": "én morgok · ő morog"
+  },
+  "indefinido": {
+   "es": "él gruñó",
+   "hu": "ő felmordult"
+  },
+  "imperfecto": {
+   "es": "él gruñía",
+   "hu": "ő morgott"
+  },
+  "futuro": {
+   "es": "él gruñirá",
+   "hu": "ő morogni fog"
+  },
+  "subjuntivo": {
+   "es": "que él gruña",
+   "hu": "hogy ő morogjon"
+  },
+  "participio": {
+   "es": "gruñido",
+   "hu": "morgott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "herir",
+   "hu": "megsebesíteni • megsérteni"
+  },
+  "presente": {
+   "es": "yo hiero · él hiere",
+   "hu": "én megsebesítek · ő megsebesít"
+  },
+  "indefinido": {
+   "es": "él hirió",
+   "hu": "ő megsebesített"
+  },
+  "imperfecto": {
+   "es": "él hería",
+   "hu": "ő megsebesített"
+  },
+  "futuro": {
+   "es": "él herirá",
+   "hu": "ő meg fog sebesíteni"
+  },
+  "subjuntivo": {
+   "es": "que él hiera",
+   "hu": "hogy ő sebesítsen meg"
+  },
+  "participio": {
+   "es": "herido",
+   "hu": "megsebesített"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hervir",
+   "hu": "forrni • forralni"
+  },
+  "presente": {
+   "es": "yo hiervo · él hierve",
+   "hu": "én forrok · ez forr"
+  },
+  "indefinido": {
+   "es": "él hirvió",
+   "hu": "ez felforrt"
+  },
+  "imperfecto": {
+   "es": "él hervía",
+   "hu": "ez forrt"
+  },
+  "futuro": {
+   "es": "él hervirá",
+   "hu": "ez forrni fog"
+  },
+  "subjuntivo": {
+   "es": "que él hierva",
+   "hu": "hogy ez forrjon"
+  },
+  "participio": {
+   "es": "hervido",
+   "hu": "felforralt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "huir",
+   "hu": "menekülni • elmenekülni"
+  },
+  "presente": {
+   "es": "yo huyo · él huye",
+   "hu": "én menekülök · ő menekül"
+  },
+  "indefinido": {
+   "es": "él huyó",
+   "hu": "ő elmenekült"
+  },
+  "imperfecto": {
+   "es": "él huía",
+   "hu": "ő menekült"
+  },
+  "futuro": {
+   "es": "él huirá",
+   "hu": "ő menekülni fog"
+  },
+  "subjuntivo": {
+   "es": "que él huya",
+   "hu": "hogy ő meneküljön"
+  },
+  "participio": {
+   "es": "huido",
+   "hu": "elmenekült"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "impedir",
+   "hu": "megakadályozni"
+  },
+  "presente": {
+   "es": "yo impido · él impide",
+   "hu": "én megakadályozok · ő megakadályoz"
+  },
+  "indefinido": {
+   "es": "él impidió",
+   "hu": "ő megakadályozott"
+  },
+  "imperfecto": {
+   "es": "él impedía",
+   "hu": "ő megakadályozott"
+  },
+  "futuro": {
+   "es": "él impedirá",
+   "hu": "ő meg fog akadályozni"
+  },
+  "subjuntivo": {
+   "es": "que él impida",
+   "hu": "hogy ő akadályozzon meg"
+  },
+  "participio": {
+   "es": "impedido",
+   "hu": "megakadályozott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imprimir",
+   "hu": "nyomtatni • kinyomtatni"
+  },
+  "presente": {
+   "es": "yo imprimo · él imprime",
+   "hu": "én nyomtatok · ő nyomtat"
+  },
+  "indefinido": {
+   "es": "él imprimió",
+   "hu": "ő kinyomtatott"
+  },
+  "imperfecto": {
+   "es": "él imprimía",
+   "hu": "ő nyomtatott"
+  },
+  "futuro": {
+   "es": "él imprimirá",
+   "hu": "ő nyomtatni fog"
+  },
+  "subjuntivo": {
+   "es": "que él imprima",
+   "hu": "hogy ő nyomtasson"
+  },
+  "participio": {
+   "es": "impreso / imprimido",
+   "hu": "kinyomtatott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "incluir",
+   "hu": "belefoglalni • tartalmazni"
+  },
+  "presente": {
+   "es": "yo incluyo · él incluye",
+   "hu": "én belefoglalok · ő belefoglal"
+  },
+  "indefinido": {
+   "es": "él incluyó",
+   "hu": "ő belefoglalt"
+  },
+  "imperfecto": {
+   "es": "él incluía",
+   "hu": "ő belefoglalt"
+  },
+  "futuro": {
+   "es": "él incluirá",
+   "hu": "ő bele fog foglalni"
+  },
+  "subjuntivo": {
+   "es": "que él incluya",
+   "hu": "hogy ő foglaljon bele"
+  },
+  "participio": {
+   "es": "incluido",
+   "hu": "belefoglalt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instituir",
+   "hu": "alapítani • létesíteni"
+  },
+  "presente": {
+   "es": "yo instituyo · él instituye",
+   "hu": "én alapítok · ő alapít"
+  },
+  "indefinido": {
+   "es": "él instituyó",
+   "hu": "ő megalapított"
+  },
+  "imperfecto": {
+   "es": "él instituía",
+   "hu": "ő alapított"
+  },
+  "futuro": {
+   "es": "él instituirá",
+   "hu": "ő alapítani fog"
+  },
+  "subjuntivo": {
+   "es": "que él instituya",
+   "hu": "hogy ő alapítson"
+  },
+  "participio": {
+   "es": "instituido",
+   "hu": "megalapított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instruir",
+   "hu": "oktatni • kiképezni"
+  },
+  "presente": {
+   "es": "yo instruyo · él instruye",
+   "hu": "én oktatok · ő oktat"
+  },
+  "indefinido": {
+   "es": "él instruyó",
+   "hu": "ő kiképzett"
+  },
+  "imperfecto": {
+   "es": "él instruía",
+   "hu": "ő oktatott"
+  },
+  "futuro": {
+   "es": "él instruirá",
+   "hu": "ő oktatni fog"
+  },
+  "subjuntivo": {
+   "es": "que él instruya",
+   "hu": "hogy ő oktasson"
+  },
+  "participio": {
+   "es": "instruido",
+   "hu": "kiképzett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "invertir",
+   "hu": "befektetni"
+  },
+  "presente": {
+   "es": "yo invierto · él invierte",
+   "hu": "én befektetek · ő befektet"
+  },
+  "indefinido": {
+   "es": "él invirtió",
+   "hu": "ő befektetett"
+  },
+  "imperfecto": {
+   "es": "él invertía",
+   "hu": "ő befektetett"
+  },
+  "futuro": {
+   "es": "él invertirá",
+   "hu": "ő be fog fektetni"
+  },
+  "subjuntivo": {
+   "es": "que él invierta",
+   "hu": "hogy ő fektessen be"
+  },
+  "participio": {
+   "es": "invertido",
+   "hu": "befektetett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "moler",
+   "hu": "őrölni • megőrölni"
+  },
+  "presente": {
+   "es": "yo muelo · él muele",
+   "hu": "én őrölök · ő őröl"
+  },
+  "indefinido": {
+   "es": "él molió",
+   "hu": "ő megőrölt"
+  },
+  "imperfecto": {
+   "es": "él molía",
+   "hu": "ő őrölt"
+  },
+  "futuro": {
+   "es": "él molerá",
+   "hu": "ő őrölni fog"
+  },
+  "subjuntivo": {
+   "es": "que él muela",
+   "hu": "hogy ő őröljön"
+  },
+  "participio": {
+   "es": "molido",
+   "hu": "megőrölt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mover",
+   "hu": "mozgatni • elmozdítani"
+  },
+  "presente": {
+   "es": "yo muevo · él mueve",
+   "hu": "én mozgatok · ő mozgat"
+  },
+  "indefinido": {
+   "es": "él movió",
+   "hu": "ő elmozdított"
+  },
+  "imperfecto": {
+   "es": "él movía",
+   "hu": "ő mozgatott"
+  },
+  "futuro": {
+   "es": "él moverá",
+   "hu": "ő mozgatni fog"
+  },
+  "subjuntivo": {
+   "es": "que él mueva",
+   "hu": "hogy ő mozgasson"
+  },
+  "participio": {
+   "es": "movido",
+   "hu": "elmozdított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "negarse",
+   "hu": "megtagadni • nem hajlandó (valamire)"
+  },
+  "presente": {
+   "es": "yo me niego · él se niega",
+   "hu": "én megtagadok · ő megtagad"
+  },
+  "indefinido": {
+   "es": "él se negó",
+   "hu": "ő megtagadott"
+  },
+  "imperfecto": {
+   "es": "él se negaba",
+   "hu": "ő megtagadott"
+  },
+  "futuro": {
+   "es": "él se negará",
+   "hu": "ő meg fog tagadni"
+  },
+  "subjuntivo": {
+   "es": "que él se niegue",
+   "hu": "hogy ő tagadjon meg"
+  },
+  "participio": {
+   "es": "negado",
+   "hu": "megtagadott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obedecer",
+   "hu": "engedelmeskedni"
+  },
+  "presente": {
+   "es": "yo obedezco · él obedece",
+   "hu": "én engedelmeskedem · ő engedelmeskedik"
+  },
+  "indefinido": {
+   "es": "él obedeció",
+   "hu": "ő engedelmeskedett"
+  },
+  "imperfecto": {
+   "es": "él obedecía",
+   "hu": "ő engedelmeskedett"
+  },
+  "futuro": {
+   "es": "él obedecerá",
+   "hu": "ő engedelmeskedni fog"
+  },
+  "subjuntivo": {
+   "es": "que él obedezca",
+   "hu": "hogy ő engedelmeskedjen"
+  },
+  "participio": {
+   "es": "obedecido",
+   "hu": "engedelmeskedett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obstruir",
+   "hu": "elzárni • eltorlaszolni"
+  },
+  "presente": {
+   "es": "yo obstruyo · él obstruye",
+   "hu": "én elzárok · ő elzár"
+  },
+  "indefinido": {
+   "es": "él obstruyó",
+   "hu": "ő elzárt"
+  },
+  "imperfecto": {
+   "es": "él obstruía",
+   "hu": "ő elzárt"
+  },
+  "futuro": {
+   "es": "él obstruirá",
+   "hu": "ő el fog zárni"
+  },
+  "subjuntivo": {
+   "es": "que él obstruya",
+   "hu": "hogy ő zárjon el"
+  },
+  "participio": {
+   "es": "obstruido",
+   "hu": "elzárt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ofrecer",
+   "hu": "kínálni • felajánlani"
+  },
+  "presente": {
+   "es": "yo ofrezco · él ofrece",
+   "hu": "én kínálok · ő kínál"
+  },
+  "indefinido": {
+   "es": "él ofreció",
+   "hu": "ő felajánlott"
+  },
+  "imperfecto": {
+   "es": "él ofrecía",
+   "hu": "ő kínált"
+  },
+  "futuro": {
+   "es": "él ofrecerá",
+   "hu": "ő kínálni fog"
+  },
+  "subjuntivo": {
+   "es": "que él ofrezca",
+   "hu": "hogy ő kínáljon"
+  },
+  "participio": {
+   "es": "ofrecido",
+   "hu": "felajánlott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perecer",
+   "hu": "elpusztulni • meghalni"
+  },
+  "presente": {
+   "es": "yo perezco · él perece",
+   "hu": "én elpusztulok · ő elpusztul"
+  },
+  "indefinido": {
+   "es": "él pereció",
+   "hu": "ő elpusztult"
+  },
+  "imperfecto": {
+   "es": "él perecía",
+   "hu": "ő pusztult"
+  },
+  "futuro": {
+   "es": "él perecerá",
+   "hu": "ő el fog pusztulni"
+  },
+  "subjuntivo": {
+   "es": "que él perezca",
+   "hu": "hogy ő pusztuljon el"
+  },
+  "participio": {
+   "es": "perecido",
+   "hu": "elpusztult"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "permanecer",
+   "hu": "maradni"
+  },
+  "presente": {
+   "es": "yo permanezco · él permanece",
+   "hu": "én maradok · ő marad"
+  },
+  "indefinido": {
+   "es": "él permaneció",
+   "hu": "ő maradt"
+  },
+  "imperfecto": {
+   "es": "él permanecía",
+   "hu": "ő maradt"
+  },
+  "futuro": {
+   "es": "él permanecerá",
+   "hu": "ő maradni fog"
+  },
+  "subjuntivo": {
+   "es": "que él permanezca",
+   "hu": "hogy ő maradjon"
+  },
+  "participio": {
+   "es": "permanecido",
+   "hu": "maradt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perseguir",
+   "hu": "üldözni"
+  },
+  "presente": {
+   "es": "yo persigo · él persigue",
+   "hu": "én üldözök · ő üldöz"
+  },
+  "indefinido": {
+   "es": "él persiguió",
+   "hu": "ő üldözött"
+  },
+  "imperfecto": {
+   "es": "él perseguía",
+   "hu": "ő üldözött"
+  },
+  "futuro": {
+   "es": "él perseguirá",
+   "hu": "ő üldözni fog"
+  },
+  "subjuntivo": {
+   "es": "que él persiga",
+   "hu": "hogy ő üldözzön"
+  },
+  "participio": {
+   "es": "perseguido",
+   "hu": "üldözött"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "preferir",
+   "hu": "jobban szeretni • előnyben részesíteni"
+  },
+  "presente": {
+   "es": "yo prefiero · él prefiere",
+   "hu": "én jobban szeretek · ő jobban szeret"
+  },
+  "indefinido": {
+   "es": "él prefirió",
+   "hu": "ő jobban szeretett"
+  },
+  "imperfecto": {
+   "es": "él prefería",
+   "hu": "ő jobban szeretett"
+  },
+  "futuro": {
+   "es": "él preferirá",
+   "hu": "ő jobban fog szeretni"
+  },
+  "subjuntivo": {
+   "es": "que él prefiera",
+   "hu": "hogy ő jobban szeressen"
+  },
+  "participio": {
+   "es": "preferido",
+   "hu": "előnyben részesített"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prever",
+   "hu": "előre látni"
+  },
+  "presente": {
+   "es": "yo preveo · él prevé",
+   "hu": "én előre látok · ő előre lát"
+  },
+  "indefinido": {
+   "es": "él previó",
+   "hu": "ő előre látott"
+  },
+  "imperfecto": {
+   "es": "él preveía",
+   "hu": "ő előre látott"
+  },
+  "futuro": {
+   "es": "él preverá",
+   "hu": "ő előre fog látni"
+  },
+  "subjuntivo": {
+   "es": "que él prevea",
+   "hu": "hogy ő lásson előre"
+  },
+  "participio": {
+   "es": "previsto",
+   "hu": "előre látott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "producir",
+   "hu": "termelni • előállítani"
+  },
+  "presente": {
+   "es": "yo produzco · él produce",
+   "hu": "én termelek · ő termel"
+  },
+  "indefinido": {
+   "es": "él produjo",
+   "hu": "ő megtermelt"
+  },
+  "imperfecto": {
+   "es": "él producía",
+   "hu": "ő termelt"
+  },
+  "futuro": {
+   "es": "él producirá",
+   "hu": "ő termelni fog"
+  },
+  "subjuntivo": {
+   "es": "que él produzca",
+   "hu": "hogy ő termeljen"
+  },
+  "participio": {
+   "es": "producido",
+   "hu": "megtermelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "promover",
+   "hu": "előmozdítani • támogatni"
+  },
+  "presente": {
+   "es": "yo promuevo · él promueve",
+   "hu": "én előmozdítok · ő előmozdít"
+  },
+  "indefinido": {
+   "es": "él promovió",
+   "hu": "ő előmozdított"
+  },
+  "imperfecto": {
+   "es": "él promovía",
+   "hu": "ő előmozdított"
+  },
+  "futuro": {
+   "es": "él promoverá",
+   "hu": "ő elő fog mozdítani"
+  },
+  "subjuntivo": {
+   "es": "que él promueva",
+   "hu": "hogy ő mozdítson elő"
+  },
+  "participio": {
+   "es": "promovido",
+   "hu": "előmozdított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "proponer",
+   "hu": "javasolni"
+  },
+  "presente": {
+   "es": "yo propongo · él propone",
+   "hu": "én javasolok · ő javasol"
+  },
+  "indefinido": {
+   "es": "él propuso",
+   "hu": "ő javasolt"
+  },
+  "imperfecto": {
+   "es": "él proponía",
+   "hu": "ő javasolt"
+  },
+  "futuro": {
+   "es": "él propondrá",
+   "hu": "ő javasolni fog"
+  },
+  "subjuntivo": {
+   "es": "que él proponga",
+   "hu": "hogy ő javasoljon"
+  },
+  "participio": {
+   "es": "propuesto",
+   "hu": "javasolt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "quebrar",
+   "hu": "eltörni • csődbe menni"
+  },
+  "presente": {
+   "es": "yo quiebro · él quiebra",
+   "hu": "én eltörök · ő eltör"
+  },
+  "indefinido": {
+   "es": "él quebró",
+   "hu": "ő eltört"
+  },
+  "imperfecto": {
+   "es": "él quebraba",
+   "hu": "ő tört"
+  },
+  "futuro": {
+   "es": "él quebrará",
+   "hu": "ő el fog törni"
+  },
+  "subjuntivo": {
+   "es": "que él quiebre",
+   "hu": "hogy ő törjön el"
+  },
+  "participio": {
+   "es": "quebrado",
+   "hu": "eltört"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reducir",
+   "hu": "csökkenteni"
+  },
+  "presente": {
+   "es": "yo reduzco · él reduce",
+   "hu": "én csökkentek · ő csökkent"
+  },
+  "indefinido": {
+   "es": "él redujo",
+   "hu": "ő csökkentett"
+  },
+  "imperfecto": {
+   "es": "él reducía",
+   "hu": "ő csökkentett"
+  },
+  "futuro": {
+   "es": "él reducirá",
+   "hu": "ő csökkenteni fog"
+  },
+  "subjuntivo": {
+   "es": "que él reduzca",
+   "hu": "hogy ő csökkentsen"
+  },
+  "participio": {
+   "es": "reducido",
+   "hu": "csökkentett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reforzar",
+   "hu": "megerősíteni"
+  },
+  "presente": {
+   "es": "yo refuerzo · él refuerza",
+   "hu": "én megerősítek · ő megerősít"
+  },
+  "indefinido": {
+   "es": "él reforzó",
+   "hu": "ő megerősített"
+  },
+  "imperfecto": {
+   "es": "él reforzaba",
+   "hu": "ő megerősített"
+  },
+  "futuro": {
+   "es": "él reforzará",
+   "hu": "ő meg fog erősíteni"
+  },
+  "subjuntivo": {
+   "es": "que él refuerce",
+   "hu": "hogy ő erősítsen meg"
+  },
+  "participio": {
+   "es": "reforzado",
+   "hu": "megerősített"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "relucir",
+   "hu": "csillogni • ragyogni"
+  },
+  "presente": {
+   "es": "yo reluzco · él reluce",
+   "hu": "én csillogok · ez csillog"
+  },
+  "indefinido": {
+   "es": "él relució",
+   "hu": "ez felcsillant"
+  },
+  "imperfecto": {
+   "es": "él relucía",
+   "hu": "ez csillogott"
+  },
+  "futuro": {
+   "es": "él relucirá",
+   "hu": "ez csillogni fog"
+  },
+  "subjuntivo": {
+   "es": "que él reluzca",
+   "hu": "hogy ez csillogjon"
+  },
+  "participio": {
+   "es": "relucido",
+   "hu": "csillogott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remendar",
+   "hu": "foltozni • megfoltozni"
+  },
+  "presente": {
+   "es": "yo remiendo · él remienda",
+   "hu": "én foltozok · ő foltoz"
+  },
+  "indefinido": {
+   "es": "él remendó",
+   "hu": "ő megfoltozott"
+  },
+  "imperfecto": {
+   "es": "él remendaba",
+   "hu": "ő foltozott"
+  },
+  "futuro": {
+   "es": "él remendará",
+   "hu": "ő foltozni fog"
+  },
+  "subjuntivo": {
+   "es": "que él remiende",
+   "hu": "hogy ő foltozzon"
+  },
+  "participio": {
+   "es": "remendado",
+   "hu": "megfoltozott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "renovar",
+   "hu": "megújítani • felújítani"
+  },
+  "presente": {
+   "es": "yo renuevo · él renueva",
+   "hu": "én megújítok · ő megújít"
+  },
+  "indefinido": {
+   "es": "él renovó",
+   "hu": "ő megújított"
+  },
+  "imperfecto": {
+   "es": "él renovaba",
+   "hu": "ő megújított"
+  },
+  "futuro": {
+   "es": "él renovará",
+   "hu": "ő meg fog újítani"
+  },
+  "subjuntivo": {
+   "es": "que él renueve",
+   "hu": "hogy ő újítson meg"
+  },
+  "participio": {
+   "es": "renovado",
+   "hu": "megújított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reproducir",
+   "hu": "lejátszani • reprodukálni"
+  },
+  "presente": {
+   "es": "yo reproduzco · él reproduce",
+   "hu": "én lejátszom · ő lejátszik"
+  },
+  "indefinido": {
+   "es": "él reprodujo",
+   "hu": "ő lejátszott"
+  },
+  "imperfecto": {
+   "es": "él reproducía",
+   "hu": "ő lejátszott"
+  },
+  "futuro": {
+   "es": "él reproducirá",
+   "hu": "ő le fog játszani"
+  },
+  "subjuntivo": {
+   "es": "que él reproduzca",
+   "hu": "hogy ő játsszon le"
+  },
+  "participio": {
+   "es": "reproducido",
+   "hu": "lejátszott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "requerir",
+   "hu": "igényelni • megkövetelni"
+  },
+  "presente": {
+   "es": "yo requiero · él requiere",
+   "hu": "én igényelek · ő igényel"
+  },
+  "indefinido": {
+   "es": "él requirió",
+   "hu": "ő igényelt"
+  },
+  "imperfecto": {
+   "es": "él requería",
+   "hu": "ő igényelt"
+  },
+  "futuro": {
+   "es": "él requerirá",
+   "hu": "ő igényelni fog"
+  },
+  "subjuntivo": {
+   "es": "que él requiera",
+   "hu": "hogy ő igényeljen"
+  },
+  "participio": {
+   "es": "requerido",
+   "hu": "igényelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resolver",
+   "hu": "megoldani"
+  },
+  "presente": {
+   "es": "yo resuelvo · él resuelve",
+   "hu": "én megoldok · ő megold"
+  },
+  "indefinido": {
+   "es": "él resolvió",
+   "hu": "ő megoldott"
+  },
+  "imperfecto": {
+   "es": "él resolvía",
+   "hu": "ő megoldott"
+  },
+  "futuro": {
+   "es": "él resolverá",
+   "hu": "ő meg fog oldani"
+  },
+  "subjuntivo": {
+   "es": "que él resuelva",
+   "hu": "hogy ő oldjon meg"
+  },
+  "participio": {
+   "es": "resuelto",
+   "hu": "megoldott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resonar",
+   "hu": "visszhangozni • zengeni"
+  },
+  "presente": {
+   "es": "yo resueno · él resuena",
+   "hu": "én visszhangzom · ez visszhangzik"
+  },
+  "indefinido": {
+   "es": "él resonó",
+   "hu": "ez visszhangzott"
+  },
+  "imperfecto": {
+   "es": "él resonaba",
+   "hu": "ez visszhangzott"
+  },
+  "futuro": {
+   "es": "él resonará",
+   "hu": "ez visszhangozni fog"
+  },
+  "subjuntivo": {
+   "es": "que él resuene",
+   "hu": "hogy ez visszhangozzon"
+  },
+  "participio": {
+   "es": "resonado",
+   "hu": "visszhangzott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reunir",
+   "hu": "összegyűjteni • egyesíteni"
+  },
+  "presente": {
+   "es": "yo reúno · él reúne",
+   "hu": "én összegyűjtök · ő összegyűjt"
+  },
+  "indefinido": {
+   "es": "él reunió",
+   "hu": "ő összegyűjtött"
+  },
+  "imperfecto": {
+   "es": "él reunía",
+   "hu": "ő gyűjtött"
+  },
+  "futuro": {
+   "es": "él reunirá",
+   "hu": "ő össze fog gyűjteni"
+  },
+  "subjuntivo": {
+   "es": "que él reúna",
+   "hu": "hogy ő gyűjtsön össze"
+  },
+  "participio": {
+   "es": "reunido",
+   "hu": "összegyűjtött"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reñir",
+   "hu": "veszekedni • megszidni"
+  },
+  "presente": {
+   "es": "yo riño · él riñe",
+   "hu": "én veszekszem · ő veszekszik"
+  },
+  "indefinido": {
+   "es": "él riñó",
+   "hu": "ő összeveszett"
+  },
+  "imperfecto": {
+   "es": "él reñía",
+   "hu": "ő veszekedett"
+  },
+  "futuro": {
+   "es": "él reñirá",
+   "hu": "ő veszekedni fog"
+  },
+  "subjuntivo": {
+   "es": "que él riña",
+   "hu": "hogy ő veszekedjen"
+  },
+  "participio": {
+   "es": "reñido",
+   "hu": "veszekedett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rodar",
+   "hu": "gurulni • forgatni (filmet)"
+  },
+  "presente": {
+   "es": "yo ruedo · él rueda",
+   "hu": "én gurulok · ez gurul"
+  },
+  "indefinido": {
+   "es": "él rodó",
+   "hu": "ez elgurult"
+  },
+  "imperfecto": {
+   "es": "él rodaba",
+   "hu": "ez gurult"
+  },
+  "futuro": {
+   "es": "él rodará",
+   "hu": "ez gurulni fog"
+  },
+  "subjuntivo": {
+   "es": "que él ruede",
+   "hu": "hogy ez guruljon"
+  },
+  "participio": {
+   "es": "rodado",
+   "hu": "gurult"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "roer",
+   "hu": "rágni"
+  },
+  "presente": {
+   "es": "yo roo · él roe",
+   "hu": "én rágok · ő rág"
+  },
+  "indefinido": {
+   "es": "él royó",
+   "hu": "ő megrágott"
+  },
+  "imperfecto": {
+   "es": "él roía",
+   "hu": "ő rágott"
+  },
+  "futuro": {
+   "es": "él roerá",
+   "hu": "ő rágni fog"
+  },
+  "subjuntivo": {
+   "es": "que él roa",
+   "hu": "hogy ő rágjon"
+  },
+  "participio": {
+   "es": "roído",
+   "hu": "megrágott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "romper",
+   "hu": "eltörni • széttépni"
+  },
+  "presente": {
+   "es": "yo rompo · él rompe",
+   "hu": "én eltörök · ő eltör"
+  },
+  "indefinido": {
+   "es": "él rompió",
+   "hu": "ő eltört"
+  },
+  "imperfecto": {
+   "es": "él rompía",
+   "hu": "ő tört"
+  },
+  "futuro": {
+   "es": "él romperá",
+   "hu": "ő el fog törni"
+  },
+  "subjuntivo": {
+   "es": "que él rompa",
+   "hu": "hogy ő törjön el"
+  },
+  "participio": {
+   "es": "roto",
+   "hu": "eltört"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "satisfacer",
+   "hu": "kielégíteni • teljesíteni"
+  },
+  "presente": {
+   "es": "yo satisfago · él satisface",
+   "hu": "én kielégítek · ő kielégít"
+  },
+  "indefinido": {
+   "es": "él satisfizo",
+   "hu": "ő kielégített"
+  },
+  "imperfecto": {
+   "es": "él satisfacía",
+   "hu": "ő kielégített"
+  },
+  "futuro": {
+   "es": "él satisfará",
+   "hu": "ő ki fog elégíteni"
+  },
+  "subjuntivo": {
+   "es": "que él satisfaga",
+   "hu": "hogy ő elégítsen ki"
+  },
+  "participio": {
+   "es": "satisfecho",
+   "hu": "kielégített"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "segar",
+   "hu": "kaszálni • aratni"
+  },
+  "presente": {
+   "es": "yo siego · él siega",
+   "hu": "én kaszálok · ő kaszál"
+  },
+  "indefinido": {
+   "es": "él segó",
+   "hu": "ő lekaszált"
+  },
+  "imperfecto": {
+   "es": "él segaba",
+   "hu": "ő kaszált"
+  },
+  "futuro": {
+   "es": "él segará",
+   "hu": "ő kaszálni fog"
+  },
+  "subjuntivo": {
+   "es": "que él siegue",
+   "hu": "hogy ő kaszáljon"
+  },
+  "participio": {
+   "es": "segado",
+   "hu": "lekaszált"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sembrar",
+   "hu": "vetni • elvetni"
+  },
+  "presente": {
+   "es": "yo siembro · él siembra",
+   "hu": "én vetek · ő vet"
+  },
+  "indefinido": {
+   "es": "él sembró",
+   "hu": "ő elvetett"
+  },
+  "imperfecto": {
+   "es": "él sembraba",
+   "hu": "ő vetett"
+  },
+  "futuro": {
+   "es": "él sembrará",
+   "hu": "ő vetni fog"
+  },
+  "subjuntivo": {
+   "es": "que él siembre",
+   "hu": "hogy ő vessen"
+  },
+  "participio": {
+   "es": "sembrado",
+   "hu": "elvetett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sobresalir",
+   "hu": "kiemelkedni • kiállni"
+  },
+  "presente": {
+   "es": "yo sobresalgo · él sobresale",
+   "hu": "én kiemelkedem · ő kiemelkedik"
+  },
+  "indefinido": {
+   "es": "él sobresalió",
+   "hu": "ő kiemelkedett"
+  },
+  "imperfecto": {
+   "es": "él sobresalía",
+   "hu": "ő kiemelkedett"
+  },
+  "futuro": {
+   "es": "él sobresaldrá",
+   "hu": "ő ki fog emelkedni"
+  },
+  "subjuntivo": {
+   "es": "que él sobresalga",
+   "hu": "hogy ő emelkedjen ki"
+  },
+  "participio": {
+   "es": "sobresalido",
+   "hu": "kiemelkedett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soltar",
+   "hu": "elengedni • kiengedni"
+  },
+  "presente": {
+   "es": "yo suelto · él suelta",
+   "hu": "én elengedek · ő elenged"
+  },
+  "indefinido": {
+   "es": "él soltó",
+   "hu": "ő elengedett"
+  },
+  "imperfecto": {
+   "es": "él soltaba",
+   "hu": "ő elengedett"
+  },
+  "futuro": {
+   "es": "él soltará",
+   "hu": "ő el fog engedni"
+  },
+  "subjuntivo": {
+   "es": "que él suelte",
+   "hu": "hogy ő engedjen el"
+  },
+  "participio": {
+   "es": "soltado",
+   "hu": "elengedett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sugerir",
+   "hu": "javasolni • sugallni"
+  },
+  "presente": {
+   "es": "yo sugiero · él sugiere",
+   "hu": "én javasolok · ő javasol"
+  },
+  "indefinido": {
+   "es": "él sugirió",
+   "hu": "ő javasolt"
+  },
+  "imperfecto": {
+   "es": "él sugería",
+   "hu": "ő javasolt"
+  },
+  "futuro": {
+   "es": "él sugerirá",
+   "hu": "ő javasolni fog"
+  },
+  "subjuntivo": {
+   "es": "que él sugiera",
+   "hu": "hogy ő javasoljon"
+  },
+  "participio": {
+   "es": "sugerido",
+   "hu": "javasolt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "suscribirse",
+   "hu": "előfizetni • feliratkozni"
+  },
+  "presente": {
+   "es": "yo me suscribo · él se suscribe",
+   "hu": "én előfizetek · ő előfizet"
+  },
+  "indefinido": {
+   "es": "él se suscribió",
+   "hu": "ő előfizetett"
+  },
+  "imperfecto": {
+   "es": "él se suscribía",
+   "hu": "ő előfizetett"
+  },
+  "futuro": {
+   "es": "él se suscribirá",
+   "hu": "ő elő fog fizetni"
+  },
+  "subjuntivo": {
+   "es": "que él se suscriba",
+   "hu": "hogy ő fizessen elő"
+  },
+  "participio": {
+   "es": "suscrito",
+   "hu": "előfizetett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sustituir",
+   "hu": "helyettesíteni • pótolni"
+  },
+  "presente": {
+   "es": "yo sustituyo · él sustituye",
+   "hu": "én helyettesítek · ő helyettesít"
+  },
+  "indefinido": {
+   "es": "él sustituyó",
+   "hu": "ő helyettesített"
+  },
+  "imperfecto": {
+   "es": "él sustituía",
+   "hu": "ő helyettesített"
+  },
+  "futuro": {
+   "es": "él sustituirá",
+   "hu": "ő helyettesíteni fog"
+  },
+  "subjuntivo": {
+   "es": "que él sustituya",
+   "hu": "hogy ő helyettesítsen"
+  },
+  "participio": {
+   "es": "sustituido",
+   "hu": "helyettesített"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "temblar",
+   "hu": "remegni • reszketni"
+  },
+  "presente": {
+   "es": "yo tiemblo · él tiembla",
+   "hu": "én remegek · ő remeg"
+  },
+  "indefinido": {
+   "es": "él tembló",
+   "hu": "ő megremegett"
+  },
+  "imperfecto": {
+   "es": "él temblaba",
+   "hu": "ő remegett"
+  },
+  "futuro": {
+   "es": "él temblará",
+   "hu": "ő remegni fog"
+  },
+  "subjuntivo": {
+   "es": "que él tiemble",
+   "hu": "hogy ő remegjen"
+  },
+  "participio": {
+   "es": "temblado",
+   "hu": "remegett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tentar",
+   "hu": "kísérteni • csábítani"
+  },
+  "presente": {
+   "es": "yo tiento · él tienta",
+   "hu": "én kísértek · ő kísért"
+  },
+  "indefinido": {
+   "es": "él tentó",
+   "hu": "ő megkísértett"
+  },
+  "imperfecto": {
+   "es": "él tentaba",
+   "hu": "ő kísértett"
+  },
+  "futuro": {
+   "es": "él tentará",
+   "hu": "ő kísérteni fog"
+  },
+  "subjuntivo": {
+   "es": "que él tiente",
+   "hu": "hogy ő kísértsen"
+  },
+  "participio": {
+   "es": "tentado",
+   "hu": "megkísértett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "torcer",
+   "hu": "csavarni • elcsavarni • befordulni"
+  },
+  "presente": {
+   "es": "yo tuerzo · él tuerce",
+   "hu": "én csavarok · ő csavar"
+  },
+  "indefinido": {
+   "es": "él torció",
+   "hu": "ő elcsavart"
+  },
+  "imperfecto": {
+   "es": "él torcía",
+   "hu": "ő csavart"
+  },
+  "futuro": {
+   "es": "él torcerá",
+   "hu": "ő csavarni fog"
+  },
+  "subjuntivo": {
+   "es": "que él tuerza",
+   "hu": "hogy ő csavarjon"
+  },
+  "participio": {
+   "es": "torcido",
+   "hu": "elcsavart"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tostar",
+   "hu": "pirítani • pörkölni"
+  },
+  "presente": {
+   "es": "yo tuesto · él tuesta",
+   "hu": "én pirítok · ő pirít"
+  },
+  "indefinido": {
+   "es": "él tostó",
+   "hu": "ő megpirított"
+  },
+  "imperfecto": {
+   "es": "él tostaba",
+   "hu": "ő pirított"
+  },
+  "futuro": {
+   "es": "él tostará",
+   "hu": "ő pirítani fog"
+  },
+  "subjuntivo": {
+   "es": "que él tueste",
+   "hu": "hogy ő pirítson"
+  },
+  "participio": {
+   "es": "tostado",
+   "hu": "megpirított"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tropezar",
+   "hu": "megbotlani • botladozni"
+  },
+  "presente": {
+   "es": "yo tropiezo · él tropieza",
+   "hu": "én megbotlok · ő megbotlik"
+  },
+  "indefinido": {
+   "es": "él tropezó",
+   "hu": "ő megbotlott"
+  },
+  "imperfecto": {
+   "es": "él tropezaba",
+   "hu": "ő botlott"
+  },
+  "futuro": {
+   "es": "él tropezará",
+   "hu": "ő meg fog botlani"
+  },
+  "subjuntivo": {
+   "es": "que él tropiece",
+   "hu": "hogy ő botoljon meg"
+  },
+  "participio": {
+   "es": "tropezado",
+   "hu": "megbotlott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volcar",
+   "hu": "felborítani • felborulni"
+  },
+  "presente": {
+   "es": "yo vuelco · él vuelca",
+   "hu": "én felborítok · ő felborít"
+  },
+  "indefinido": {
+   "es": "él volcó",
+   "hu": "ő felborított"
+  },
+  "imperfecto": {
+   "es": "él volcaba",
+   "hu": "ő borított"
+  },
+  "futuro": {
+   "es": "él volcará",
+   "hu": "ő fel fog borítani"
+  },
+  "subjuntivo": {
+   "es": "que él vuelque",
+   "hu": "hogy ő borítson fel"
+  },
+  "participio": {
+   "es": "volcado",
+   "hu": "felborított"
+  }
+ }
+]
