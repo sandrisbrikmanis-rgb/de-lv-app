@@ -1,0 +1,6302 @@
+[
+ {
+  "infinitivo": {
+   "es": "haber",
+   "pt": "haver • ter (verbo auxiliar)"
+  },
+  "presente": {
+   "es": "yo he · él hay",
+   "pt": "eu tenho (+ particípio) · há"
+  },
+  "indefinido": {
+   "es": "él hubo",
+   "pt": "houve"
+  },
+  "imperfecto": {
+   "es": "él había",
+   "pt": "havia"
+  },
+  "futuro": {
+   "es": "él habrá",
+   "pt": "haverá"
+  },
+  "subjuntivo": {
+   "es": "que él haya",
+   "pt": "que haja"
+  },
+  "participio": {
+   "es": "habido",
+   "pt": "havido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abrir",
+   "pt": "abrir"
+  },
+  "presente": {
+   "es": "yo abro · él abre",
+   "pt": "eu abro · ele abre"
+  },
+  "indefinido": {
+   "es": "él abrió",
+   "pt": "ele abriu"
+  },
+  "imperfecto": {
+   "es": "él abría",
+   "pt": "ele abria"
+  },
+  "futuro": {
+   "es": "él abrirá",
+   "pt": "ele abrirá"
+  },
+  "subjuntivo": {
+   "es": "que él abra",
+   "pt": "que ele abra"
+  },
+  "participio": {
+   "es": "abierto",
+   "pt": "aberto"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "agradecer",
+   "pt": "agradecer • estar grato"
+  },
+  "presente": {
+   "es": "yo agradezco · él agradece",
+   "pt": "eu agradeço · ele agradece"
+  },
+  "indefinido": {
+   "es": "él agradeció",
+   "pt": "ele agradeceu"
+  },
+  "imperfecto": {
+   "es": "él agradecía",
+   "pt": "ele agradecia"
+  },
+  "futuro": {
+   "es": "él agradecerá",
+   "pt": "ele agradecerá"
+  },
+  "subjuntivo": {
+   "es": "que él agradezca",
+   "pt": "que ele agradeça"
+  },
+  "participio": {
+   "es": "agradecido",
+   "pt": "agradecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cerrar",
+   "pt": "fechar"
+  },
+  "presente": {
+   "es": "yo cierro · él cierra",
+   "pt": "eu fecho · ele fecha"
+  },
+  "indefinido": {
+   "es": "él cerró",
+   "pt": "ele fechou"
+  },
+  "imperfecto": {
+   "es": "él cerraba",
+   "pt": "ele fechava"
+  },
+  "futuro": {
+   "es": "él cerrará",
+   "pt": "ele fechará"
+  },
+  "subjuntivo": {
+   "es": "que él cierre",
+   "pt": "que ele feche"
+  },
+  "participio": {
+   "es": "cerrado",
+   "pt": "fechado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comenzar",
+   "pt": "começar"
+  },
+  "presente": {
+   "es": "yo comienzo · él comienza",
+   "pt": "eu começo · ele começa"
+  },
+  "indefinido": {
+   "es": "él comenzó",
+   "pt": "ele começou"
+  },
+  "imperfecto": {
+   "es": "él comenzaba",
+   "pt": "ele começava"
+  },
+  "futuro": {
+   "es": "él comenzará",
+   "pt": "ele começará"
+  },
+  "subjuntivo": {
+   "es": "que él comience",
+   "pt": "que ele comece"
+  },
+  "participio": {
+   "es": "comenzado",
+   "pt": "começado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comer",
+   "pt": "comer"
+  },
+  "presente": {
+   "es": "yo como · él come",
+   "pt": "eu como · ele come"
+  },
+  "indefinido": {
+   "es": "él comió",
+   "pt": "ele comeu"
+  },
+  "imperfecto": {
+   "es": "él comía",
+   "pt": "ele comia"
+  },
+  "futuro": {
+   "es": "él comerá",
+   "pt": "ele comerá"
+  },
+  "subjuntivo": {
+   "es": "que él coma",
+   "pt": "que ele coma"
+  },
+  "participio": {
+   "es": "comido",
+   "pt": "comido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conocer",
+   "pt": "conhecer"
+  },
+  "presente": {
+   "es": "yo conozco · él conoce",
+   "pt": "eu conheço · ele conhece"
+  },
+  "indefinido": {
+   "es": "él conoció",
+   "pt": "ele conheceu"
+  },
+  "imperfecto": {
+   "es": "él conocía",
+   "pt": "ele conhecia"
+  },
+  "futuro": {
+   "es": "él conocerá",
+   "pt": "ele conhecerá"
+  },
+  "subjuntivo": {
+   "es": "que él conozca",
+   "pt": "que ele conheça"
+  },
+  "participio": {
+   "es": "conocido",
+   "pt": "conhecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conseguir",
+   "pt": "conseguir • obter"
+  },
+  "presente": {
+   "es": "yo consigo · él consigue",
+   "pt": "eu consigo · ele consegue"
+  },
+  "indefinido": {
+   "es": "él consiguió",
+   "pt": "ele conseguiu"
+  },
+  "imperfecto": {
+   "es": "él conseguía",
+   "pt": "ele conseguia"
+  },
+  "futuro": {
+   "es": "él conseguirá",
+   "pt": "ele conseguirá"
+  },
+  "subjuntivo": {
+   "es": "que él consiga",
+   "pt": "que ele consiga"
+  },
+  "participio": {
+   "es": "conseguido",
+   "pt": "conseguido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "costar",
+   "pt": "custar"
+  },
+  "presente": {
+   "es": "yo cuesto · él cuesta",
+   "pt": "eu custo · ele custa"
+  },
+  "indefinido": {
+   "es": "él costó",
+   "pt": "ele custou"
+  },
+  "imperfecto": {
+   "es": "él costaba",
+   "pt": "ele custava"
+  },
+  "futuro": {
+   "es": "él costará",
+   "pt": "ele custará"
+  },
+  "subjuntivo": {
+   "es": "que él cueste",
+   "pt": "que ele custe"
+  },
+  "participio": {
+   "es": "costado",
+   "pt": "custado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "creer",
+   "pt": "acreditar • achar"
+  },
+  "presente": {
+   "es": "yo creo · él cree",
+   "pt": "eu acredito · ele acredita"
+  },
+  "indefinido": {
+   "es": "él creyó",
+   "pt": "ele acreditou"
+  },
+  "imperfecto": {
+   "es": "él creía",
+   "pt": "ele acreditava"
+  },
+  "futuro": {
+   "es": "él creerá",
+   "pt": "ele acreditará"
+  },
+  "subjuntivo": {
+   "es": "que él crea",
+   "pt": "que ele acredite"
+  },
+  "participio": {
+   "es": "creído",
+   "pt": "acreditado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dar",
+   "pt": "dar"
+  },
+  "presente": {
+   "es": "yo doy · él da",
+   "pt": "eu dou · ele dá"
+  },
+  "indefinido": {
+   "es": "él dio",
+   "pt": "ele deu"
+  },
+  "imperfecto": {
+   "es": "él daba",
+   "pt": "ele dava"
+  },
+  "futuro": {
+   "es": "él dará",
+   "pt": "ele dará"
+  },
+  "subjuntivo": {
+   "es": "que él dé",
+   "pt": "que ele dê"
+  },
+  "participio": {
+   "es": "dado",
+   "pt": "dado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "decir",
+   "pt": "dizer"
+  },
+  "presente": {
+   "es": "yo digo · él dice",
+   "pt": "eu digo · ele diz"
+  },
+  "indefinido": {
+   "es": "él dijo",
+   "pt": "ele disse"
+  },
+  "imperfecto": {
+   "es": "él decía",
+   "pt": "ele dizia"
+  },
+  "futuro": {
+   "es": "él dirá",
+   "pt": "ele dirá"
+  },
+  "subjuntivo": {
+   "es": "que él diga",
+   "pt": "que ele diga"
+  },
+  "participio": {
+   "es": "dicho",
+   "pt": "dito"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dormir",
+   "pt": "dormir"
+  },
+  "presente": {
+   "es": "yo duermo · él duerme",
+   "pt": "eu durmo · ele dorme"
+  },
+  "indefinido": {
+   "es": "él durmió",
+   "pt": "ele dormiu"
+  },
+  "imperfecto": {
+   "es": "él dormía",
+   "pt": "ele dormia"
+  },
+  "futuro": {
+   "es": "él dormirá",
+   "pt": "ele dormirá"
+  },
+  "subjuntivo": {
+   "es": "que él duerma",
+   "pt": "que ele durma"
+  },
+  "participio": {
+   "es": "dormido",
+   "pt": "dormido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "empezar",
+   "pt": "começar"
+  },
+  "presente": {
+   "es": "yo empiezo · él empieza",
+   "pt": "eu começo · ele começa"
+  },
+  "indefinido": {
+   "es": "él empezó",
+   "pt": "ele começou"
+  },
+  "imperfecto": {
+   "es": "él empezaba",
+   "pt": "ele começava"
+  },
+  "futuro": {
+   "es": "él empezará",
+   "pt": "ele começará"
+  },
+  "subjuntivo": {
+   "es": "que él empiece",
+   "pt": "que ele comece"
+  },
+  "participio": {
+   "es": "empezado",
+   "pt": "começado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encontrar",
+   "pt": "encontrar"
+  },
+  "presente": {
+   "es": "yo encuentro · él encuentra",
+   "pt": "eu encontro · ele encontra"
+  },
+  "indefinido": {
+   "es": "él encontró",
+   "pt": "ele encontrou"
+  },
+  "imperfecto": {
+   "es": "él encontraba",
+   "pt": "ele encontrava"
+  },
+  "futuro": {
+   "es": "él encontrará",
+   "pt": "ele encontrará"
+  },
+  "subjuntivo": {
+   "es": "que él encuentre",
+   "pt": "que ele encontre"
+  },
+  "participio": {
+   "es": "encontrado",
+   "pt": "encontrado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entender",
+   "pt": "entender • perceber"
+  },
+  "presente": {
+   "es": "yo entiendo · él entiende",
+   "pt": "eu entendo · ele entende"
+  },
+  "indefinido": {
+   "es": "él entendió",
+   "pt": "ele entendeu"
+  },
+  "imperfecto": {
+   "es": "él entendía",
+   "pt": "ele entendia"
+  },
+  "futuro": {
+   "es": "él entenderá",
+   "pt": "ele entenderá"
+  },
+  "subjuntivo": {
+   "es": "que él entienda",
+   "pt": "que ele entenda"
+  },
+  "participio": {
+   "es": "entendido",
+   "pt": "entendido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "escribir",
+   "pt": "escrever"
+  },
+  "presente": {
+   "es": "yo escribo · él escribe",
+   "pt": "eu escrevo · ele escreve"
+  },
+  "indefinido": {
+   "es": "él escribió",
+   "pt": "ele escreveu"
+  },
+  "imperfecto": {
+   "es": "él escribía",
+   "pt": "ele escrevia"
+  },
+  "futuro": {
+   "es": "él escribirá",
+   "pt": "ele escreverá"
+  },
+  "subjuntivo": {
+   "es": "que él escriba",
+   "pt": "que ele escreva"
+  },
+  "participio": {
+   "es": "escrito",
+   "pt": "escrito"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estar",
+   "pt": "estar"
+  },
+  "presente": {
+   "es": "yo estoy · él está",
+   "pt": "eu estou · ele está"
+  },
+  "indefinido": {
+   "es": "él estuvo",
+   "pt": "ele esteve"
+  },
+  "imperfecto": {
+   "es": "él estaba",
+   "pt": "ele estava"
+  },
+  "futuro": {
+   "es": "él estará",
+   "pt": "ele estará"
+  },
+  "subjuntivo": {
+   "es": "que él esté",
+   "pt": "que ele esteja"
+  },
+  "participio": {
+   "es": "estado",
+   "pt": "estado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hablar",
+   "pt": "falar"
+  },
+  "presente": {
+   "es": "yo hablo · él habla",
+   "pt": "eu falo · ele fala"
+  },
+  "indefinido": {
+   "es": "él habló",
+   "pt": "ele falou"
+  },
+  "imperfecto": {
+   "es": "él hablaba",
+   "pt": "ele falava"
+  },
+  "futuro": {
+   "es": "él hablará",
+   "pt": "ele falará"
+  },
+  "subjuntivo": {
+   "es": "que él hable",
+   "pt": "que ele fale"
+  },
+  "participio": {
+   "es": "hablado",
+   "pt": "falado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hacer",
+   "pt": "fazer"
+  },
+  "presente": {
+   "es": "yo hago · él hace",
+   "pt": "eu faço · ele faz"
+  },
+  "indefinido": {
+   "es": "él hizo",
+   "pt": "ele fez"
+  },
+  "imperfecto": {
+   "es": "él hacía",
+   "pt": "ele fazia"
+  },
+  "futuro": {
+   "es": "él hará",
+   "pt": "ele fará"
+  },
+  "subjuntivo": {
+   "es": "que él haga",
+   "pt": "que ele faça"
+  },
+  "participio": {
+   "es": "hecho",
+   "pt": "feito"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ir",
+   "pt": "ir"
+  },
+  "presente": {
+   "es": "yo voy · él va",
+   "pt": "eu vou · ele vai"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "pt": "ele foi"
+  },
+  "imperfecto": {
+   "es": "él iba",
+   "pt": "ele ia"
+  },
+  "futuro": {
+   "es": "él irá",
+   "pt": "ele irá"
+  },
+  "subjuntivo": {
+   "es": "que él vaya",
+   "pt": "que ele vá"
+  },
+  "participio": {
+   "es": "ido",
+   "pt": "ido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "jugar",
+   "pt": "jogar • brincar"
+  },
+  "presente": {
+   "es": "yo juego · él juega",
+   "pt": "eu jogo · ele joga"
+  },
+  "indefinido": {
+   "es": "él jugó",
+   "pt": "ele jogou"
+  },
+  "imperfecto": {
+   "es": "él jugaba",
+   "pt": "ele jogava"
+  },
+  "futuro": {
+   "es": "él jugará",
+   "pt": "ele jogará"
+  },
+  "subjuntivo": {
+   "es": "que él juegue",
+   "pt": "que ele jogue"
+  },
+  "participio": {
+   "es": "jugado",
+   "pt": "jogado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "leer",
+   "pt": "ler"
+  },
+  "presente": {
+   "es": "yo leo · él lee",
+   "pt": "eu leio · ele lê"
+  },
+  "indefinido": {
+   "es": "él leyó",
+   "pt": "ele leu"
+  },
+  "imperfecto": {
+   "es": "él leía",
+   "pt": "ele lia"
+  },
+  "futuro": {
+   "es": "él leerá",
+   "pt": "ele lerá"
+  },
+  "subjuntivo": {
+   "es": "que él lea",
+   "pt": "que ele leia"
+  },
+  "participio": {
+   "es": "leído",
+   "pt": "lido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "llover",
+   "pt": "chover"
+  },
+  "presente": {
+   "es": "llueve",
+   "pt": "chove"
+  },
+  "indefinido": {
+   "es": "llovió",
+   "pt": "choveu"
+  },
+  "imperfecto": {
+   "es": "llovía",
+   "pt": "chovia"
+  },
+  "futuro": {
+   "es": "lloverá",
+   "pt": "choverá"
+  },
+  "subjuntivo": {
+   "es": "que llueva",
+   "pt": "que chova"
+  },
+  "participio": {
+   "es": "llovido",
+   "pt": "chovido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "nevar",
+   "pt": "nevar"
+  },
+  "presente": {
+   "es": "nieva",
+   "pt": "neva"
+  },
+  "indefinido": {
+   "es": "nevó",
+   "pt": "nevou"
+  },
+  "imperfecto": {
+   "es": "nevaba",
+   "pt": "nevava"
+  },
+  "futuro": {
+   "es": "nevará",
+   "pt": "nevará"
+  },
+  "subjuntivo": {
+   "es": "que nieve",
+   "pt": "que neve"
+  },
+  "participio": {
+   "es": "nevado",
+   "pt": "nevado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oír",
+   "pt": "ouvir"
+  },
+  "presente": {
+   "es": "yo oigo · él oye",
+   "pt": "eu ouço · ele ouve"
+  },
+  "indefinido": {
+   "es": "él oyó",
+   "pt": "ele ouviu"
+  },
+  "imperfecto": {
+   "es": "él oía",
+   "pt": "ele ouvia"
+  },
+  "futuro": {
+   "es": "él oirá",
+   "pt": "ele ouvirá"
+  },
+  "subjuntivo": {
+   "es": "que él oiga",
+   "pt": "que ele ouça"
+  },
+  "participio": {
+   "es": "oído",
+   "pt": "ouvido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pedir",
+   "pt": "pedir • encomendar"
+  },
+  "presente": {
+   "es": "yo pido · él pide",
+   "pt": "eu peço · ele pede"
+  },
+  "indefinido": {
+   "es": "él pidió",
+   "pt": "ele pediu"
+  },
+  "imperfecto": {
+   "es": "él pedía",
+   "pt": "ele pedia"
+  },
+  "futuro": {
+   "es": "él pedirá",
+   "pt": "ele pedirá"
+  },
+  "subjuntivo": {
+   "es": "que él pida",
+   "pt": "que ele peça"
+  },
+  "participio": {
+   "es": "pedido",
+   "pt": "pedido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pensar",
+   "pt": "pensar"
+  },
+  "presente": {
+   "es": "yo pienso · él piensa",
+   "pt": "eu penso · ele pensa"
+  },
+  "indefinido": {
+   "es": "él pensó",
+   "pt": "ele pensou"
+  },
+  "imperfecto": {
+   "es": "él pensaba",
+   "pt": "ele pensava"
+  },
+  "futuro": {
+   "es": "él pensará",
+   "pt": "ele pensará"
+  },
+  "subjuntivo": {
+   "es": "que él piense",
+   "pt": "que ele pense"
+  },
+  "participio": {
+   "es": "pensado",
+   "pt": "pensado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perder",
+   "pt": "perder"
+  },
+  "presente": {
+   "es": "yo pierdo · él pierde",
+   "pt": "eu perco · ele perde"
+  },
+  "indefinido": {
+   "es": "él perdió",
+   "pt": "ele perdeu"
+  },
+  "imperfecto": {
+   "es": "él perdía",
+   "pt": "ele perdia"
+  },
+  "futuro": {
+   "es": "él perderá",
+   "pt": "ele perderá"
+  },
+  "subjuntivo": {
+   "es": "que él pierda",
+   "pt": "que ele perca"
+  },
+  "participio": {
+   "es": "perdido",
+   "pt": "perdido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poder",
+   "pt": "poder"
+  },
+  "presente": {
+   "es": "yo puedo · él puede",
+   "pt": "eu posso · ele pode"
+  },
+  "indefinido": {
+   "es": "él pudo",
+   "pt": "ele pôde"
+  },
+  "imperfecto": {
+   "es": "él podía",
+   "pt": "ele podia"
+  },
+  "futuro": {
+   "es": "él podrá",
+   "pt": "ele poderá"
+  },
+  "subjuntivo": {
+   "es": "que él pueda",
+   "pt": "que ele possa"
+  },
+  "participio": {
+   "es": "podido",
+   "pt": "podido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poner",
+   "pt": "pôr • colocar"
+  },
+  "presente": {
+   "es": "yo pongo · él pone",
+   "pt": "eu ponho · ele põe"
+  },
+  "indefinido": {
+   "es": "él puso",
+   "pt": "ele pôs"
+  },
+  "imperfecto": {
+   "es": "él ponía",
+   "pt": "ele punha"
+  },
+  "futuro": {
+   "es": "él pondrá",
+   "pt": "ele porá"
+  },
+  "subjuntivo": {
+   "es": "que él ponga",
+   "pt": "que ele ponha"
+  },
+  "participio": {
+   "es": "puesto",
+   "pt": "posto"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "probar",
+   "pt": "provar • experimentar"
+  },
+  "presente": {
+   "es": "yo pruebo · él prueba",
+   "pt": "eu provo · ele prova"
+  },
+  "indefinido": {
+   "es": "él probó",
+   "pt": "ele provou"
+  },
+  "imperfecto": {
+   "es": "él probaba",
+   "pt": "ele provava"
+  },
+  "futuro": {
+   "es": "él probará",
+   "pt": "ele provará"
+  },
+  "subjuntivo": {
+   "es": "que él pruebe",
+   "pt": "que ele prove"
+  },
+  "participio": {
+   "es": "probado",
+   "pt": "provado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "querer",
+   "pt": "querer • amar"
+  },
+  "presente": {
+   "es": "yo quiero · él quiere",
+   "pt": "eu quero · ele quer"
+  },
+  "indefinido": {
+   "es": "él quiso",
+   "pt": "ele quis"
+  },
+  "imperfecto": {
+   "es": "él quería",
+   "pt": "ele queria"
+  },
+  "futuro": {
+   "es": "él querrá",
+   "pt": "ele quererá"
+  },
+  "subjuntivo": {
+   "es": "que él quiera",
+   "pt": "que ele queira"
+  },
+  "participio": {
+   "es": "querido",
+   "pt": "querido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reír",
+   "pt": "rir"
+  },
+  "presente": {
+   "es": "yo río · él ríe",
+   "pt": "eu rio · ele ri"
+  },
+  "indefinido": {
+   "es": "él rio",
+   "pt": "ele riu"
+  },
+  "imperfecto": {
+   "es": "él reía",
+   "pt": "ele ria"
+  },
+  "futuro": {
+   "es": "él reirá",
+   "pt": "ele rirá"
+  },
+  "subjuntivo": {
+   "es": "que él ría",
+   "pt": "que ele ria"
+  },
+  "participio": {
+   "es": "reído",
+   "pt": "rido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "saber",
+   "pt": "saber"
+  },
+  "presente": {
+   "es": "yo sé · él sabe",
+   "pt": "eu sei · ele sabe"
+  },
+  "indefinido": {
+   "es": "él supo",
+   "pt": "ele soube"
+  },
+  "imperfecto": {
+   "es": "él sabía",
+   "pt": "ele sabia"
+  },
+  "futuro": {
+   "es": "él sabrá",
+   "pt": "ele saberá"
+  },
+  "subjuntivo": {
+   "es": "que él sepa",
+   "pt": "que ele saiba"
+  },
+  "participio": {
+   "es": "sabido",
+   "pt": "sabido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ser",
+   "pt": "ser"
+  },
+  "presente": {
+   "es": "yo soy · él es",
+   "pt": "eu sou · ele é"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "pt": "ele foi"
+  },
+  "imperfecto": {
+   "es": "él era",
+   "pt": "ele era"
+  },
+  "futuro": {
+   "es": "él será",
+   "pt": "ele será"
+  },
+  "subjuntivo": {
+   "es": "que él sea",
+   "pt": "que ele seja"
+  },
+  "participio": {
+   "es": "sido",
+   "pt": "sido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "servir",
+   "pt": "servir"
+  },
+  "presente": {
+   "es": "yo sirvo · él sirve",
+   "pt": "eu sirvo · ele serve"
+  },
+  "indefinido": {
+   "es": "él sirvió",
+   "pt": "ele serviu"
+  },
+  "imperfecto": {
+   "es": "él servía",
+   "pt": "ele servia"
+  },
+  "futuro": {
+   "es": "él servirá",
+   "pt": "ele servirá"
+  },
+  "subjuntivo": {
+   "es": "que él sirva",
+   "pt": "que ele sirva"
+  },
+  "participio": {
+   "es": "servido",
+   "pt": "servido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonreír",
+   "pt": "sorrir"
+  },
+  "presente": {
+   "es": "yo sonrío · él sonríe",
+   "pt": "eu sorrio · ele sorri"
+  },
+  "indefinido": {
+   "es": "él sonrió",
+   "pt": "ele sorriu"
+  },
+  "imperfecto": {
+   "es": "él sonreía",
+   "pt": "ele sorria"
+  },
+  "futuro": {
+   "es": "él sonreirá",
+   "pt": "ele sorrirá"
+  },
+  "subjuntivo": {
+   "es": "que él sonría",
+   "pt": "que ele sorria"
+  },
+  "participio": {
+   "es": "sonreído",
+   "pt": "sorrido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sostener",
+   "pt": "segurar • sustentar"
+  },
+  "presente": {
+   "es": "yo sostengo · él sostiene",
+   "pt": "eu seguro · ele segura"
+  },
+  "indefinido": {
+   "es": "él sostuvo",
+   "pt": "ele segurou"
+  },
+  "imperfecto": {
+   "es": "él sostenía",
+   "pt": "ele segurava"
+  },
+  "futuro": {
+   "es": "él sostendrá",
+   "pt": "ele segurará"
+  },
+  "subjuntivo": {
+   "es": "que él sostenga",
+   "pt": "que ele segure"
+  },
+  "participio": {
+   "es": "sostenido",
+   "pt": "segurado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tener",
+   "pt": "ter"
+  },
+  "presente": {
+   "es": "yo tengo · él tiene",
+   "pt": "eu tenho · ele tem"
+  },
+  "indefinido": {
+   "es": "él tuvo",
+   "pt": "ele teve"
+  },
+  "imperfecto": {
+   "es": "él tenía",
+   "pt": "ele tinha"
+  },
+  "futuro": {
+   "es": "él tendrá",
+   "pt": "ele terá"
+  },
+  "subjuntivo": {
+   "es": "que él tenga",
+   "pt": "que ele tenha"
+  },
+  "participio": {
+   "es": "tenido",
+   "pt": "tido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traer",
+   "pt": "trazer"
+  },
+  "presente": {
+   "es": "yo traigo · él trae",
+   "pt": "eu trago · ele traz"
+  },
+  "indefinido": {
+   "es": "él trajo",
+   "pt": "ele trouxe"
+  },
+  "imperfecto": {
+   "es": "él traía",
+   "pt": "ele trazia"
+  },
+  "futuro": {
+   "es": "él traerá",
+   "pt": "ele trará"
+  },
+  "subjuntivo": {
+   "es": "que él traiga",
+   "pt": "que ele traga"
+  },
+  "participio": {
+   "es": "traído",
+   "pt": "trazido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "transferir",
+   "pt": "transferir"
+  },
+  "presente": {
+   "es": "yo transfiero · él transfiere",
+   "pt": "eu transfiro · ele transfere"
+  },
+  "indefinido": {
+   "es": "él transfirió",
+   "pt": "ele transferiu"
+  },
+  "imperfecto": {
+   "es": "él transfería",
+   "pt": "ele transferia"
+  },
+  "futuro": {
+   "es": "él transferirá",
+   "pt": "ele transferirá"
+  },
+  "subjuntivo": {
+   "es": "que él transfiera",
+   "pt": "que ele transfira"
+  },
+  "participio": {
+   "es": "transferido",
+   "pt": "transferido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "venir",
+   "pt": "vir"
+  },
+  "presente": {
+   "es": "yo vengo · él viene",
+   "pt": "eu venho · ele vem"
+  },
+  "indefinido": {
+   "es": "él vino",
+   "pt": "ele veio"
+  },
+  "imperfecto": {
+   "es": "él venía",
+   "pt": "ele vinha"
+  },
+  "futuro": {
+   "es": "él vendrá",
+   "pt": "ele virá"
+  },
+  "subjuntivo": {
+   "es": "que él venga",
+   "pt": "que ele venha"
+  },
+  "participio": {
+   "es": "venido",
+   "pt": "vindo"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ver",
+   "pt": "ver"
+  },
+  "presente": {
+   "es": "yo veo · él ve",
+   "pt": "eu vejo · ele vê"
+  },
+  "indefinido": {
+   "es": "él vio",
+   "pt": "ele viu"
+  },
+  "imperfecto": {
+   "es": "él veía",
+   "pt": "ele via"
+  },
+  "futuro": {
+   "es": "él verá",
+   "pt": "ele verá"
+  },
+  "subjuntivo": {
+   "es": "que él vea",
+   "pt": "que ele veja"
+  },
+  "participio": {
+   "es": "visto",
+   "pt": "visto"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vivir",
+   "pt": "viver • morar"
+  },
+  "presente": {
+   "es": "yo vivo · él vive",
+   "pt": "eu vivo · ele vive"
+  },
+  "indefinido": {
+   "es": "él vivió",
+   "pt": "ele viveu"
+  },
+  "imperfecto": {
+   "es": "él vivía",
+   "pt": "ele vivia"
+  },
+  "futuro": {
+   "es": "él vivirá",
+   "pt": "ele viverá"
+  },
+  "subjuntivo": {
+   "es": "que él viva",
+   "pt": "que ele viva"
+  },
+  "participio": {
+   "es": "vivido",
+   "pt": "vivido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volar",
+   "pt": "voar"
+  },
+  "presente": {
+   "es": "yo vuelo · él vuela",
+   "pt": "eu voo · ele voa"
+  },
+  "indefinido": {
+   "es": "él voló",
+   "pt": "ele voou"
+  },
+  "imperfecto": {
+   "es": "él volaba",
+   "pt": "ele voava"
+  },
+  "futuro": {
+   "es": "él volará",
+   "pt": "ele voará"
+  },
+  "subjuntivo": {
+   "es": "que él vuele",
+   "pt": "que ele voe"
+  },
+  "participio": {
+   "es": "volado",
+   "pt": "voado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "advertir",
+   "pt": "avisar • reparar"
+  },
+  "presente": {
+   "es": "yo advierto · él advierte",
+   "pt": "eu aviso · ele avisa"
+  },
+  "indefinido": {
+   "es": "él advirtió",
+   "pt": "ele avisou"
+  },
+  "imperfecto": {
+   "es": "él advertía",
+   "pt": "ele avisava"
+  },
+  "futuro": {
+   "es": "él advertirá",
+   "pt": "ele avisará"
+  },
+  "subjuntivo": {
+   "es": "que él advierta",
+   "pt": "que ele avise"
+  },
+  "participio": {
+   "es": "advertido",
+   "pt": "avisado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aparecer",
+   "pt": "aparecer"
+  },
+  "presente": {
+   "es": "yo aparezco · él aparece",
+   "pt": "eu apareço · ele aparece"
+  },
+  "indefinido": {
+   "es": "él apareció",
+   "pt": "ele apareceu"
+  },
+  "imperfecto": {
+   "es": "él aparecía",
+   "pt": "ele aparecia"
+  },
+  "futuro": {
+   "es": "él aparecerá",
+   "pt": "ele aparecerá"
+  },
+  "subjuntivo": {
+   "es": "que él aparezca",
+   "pt": "que ele apareça"
+  },
+  "participio": {
+   "es": "aparecido",
+   "pt": "aparecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atender",
+   "pt": "atender"
+  },
+  "presente": {
+   "es": "yo atiendo · él atiende",
+   "pt": "eu atendo · ele atende"
+  },
+  "indefinido": {
+   "es": "él atendió",
+   "pt": "ele atendeu"
+  },
+  "imperfecto": {
+   "es": "él atendía",
+   "pt": "ele atendia"
+  },
+  "futuro": {
+   "es": "él atenderá",
+   "pt": "ele atenderá"
+  },
+  "subjuntivo": {
+   "es": "que él atienda",
+   "pt": "que ele atenda"
+  },
+  "participio": {
+   "es": "atendido",
+   "pt": "atendido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "avergonzarse",
+   "pt": "envergonhar-se"
+  },
+  "presente": {
+   "es": "yo me avergüenzo · él se avergüenza",
+   "pt": "eu envergonho-me · ele envergonha-se"
+  },
+  "indefinido": {
+   "es": "él se avergonzó",
+   "pt": "ele envergonhou-se"
+  },
+  "imperfecto": {
+   "es": "él se avergonzaba",
+   "pt": "ele envergonhava-se"
+  },
+  "futuro": {
+   "es": "él se avergonzará",
+   "pt": "ele envergonhar-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se avergüence",
+   "pt": "que ele se envergonhe"
+  },
+  "participio": {
+   "es": "avergonzado",
+   "pt": "envergonhado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "caer",
+   "pt": "cair"
+  },
+  "presente": {
+   "es": "yo caigo · él cae",
+   "pt": "eu caio · ele cai"
+  },
+  "indefinido": {
+   "es": "él cayó",
+   "pt": "ele caiu"
+  },
+  "imperfecto": {
+   "es": "él caía",
+   "pt": "ele caía"
+  },
+  "futuro": {
+   "es": "él caerá",
+   "pt": "ele cairá"
+  },
+  "subjuntivo": {
+   "es": "que él caiga",
+   "pt": "que ele caia"
+  },
+  "participio": {
+   "es": "caído",
+   "pt": "caído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "calentar",
+   "pt": "aquecer"
+  },
+  "presente": {
+   "es": "yo caliento · él calienta",
+   "pt": "eu aqueço · ele aquece"
+  },
+  "indefinido": {
+   "es": "él calentó",
+   "pt": "ele aqueceu"
+  },
+  "imperfecto": {
+   "es": "él calentaba",
+   "pt": "ele aquecia"
+  },
+  "futuro": {
+   "es": "él calentará",
+   "pt": "ele aquecerá"
+  },
+  "subjuntivo": {
+   "es": "que él caliente",
+   "pt": "que ele aqueça"
+  },
+  "participio": {
+   "es": "calentado",
+   "pt": "aquecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "colgar",
+   "pt": "pendurar • desligar (o telefone)"
+  },
+  "presente": {
+   "es": "yo cuelgo · él cuelga",
+   "pt": "eu penduro · ele pendura"
+  },
+  "indefinido": {
+   "es": "él colgó",
+   "pt": "ele pendurou"
+  },
+  "imperfecto": {
+   "es": "él colgaba",
+   "pt": "ele pendurava"
+  },
+  "futuro": {
+   "es": "él colgará",
+   "pt": "ele pendurará"
+  },
+  "subjuntivo": {
+   "es": "que él cuelgue",
+   "pt": "que ele pendure"
+  },
+  "participio": {
+   "es": "colgado",
+   "pt": "pendurado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comprobar",
+   "pt": "verificar"
+  },
+  "presente": {
+   "es": "yo compruebo · él comprueba",
+   "pt": "eu verifico · ele verifica"
+  },
+  "indefinido": {
+   "es": "él comprobó",
+   "pt": "ele verificou"
+  },
+  "imperfecto": {
+   "es": "él comprobaba",
+   "pt": "ele verificava"
+  },
+  "futuro": {
+   "es": "él comprobará",
+   "pt": "ele verificará"
+  },
+  "subjuntivo": {
+   "es": "que él compruebe",
+   "pt": "que ele verifique"
+  },
+  "participio": {
+   "es": "comprobado",
+   "pt": "verificado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concluir",
+   "pt": "concluir • terminar"
+  },
+  "presente": {
+   "es": "yo concluyo · él concluye",
+   "pt": "eu concluo · ele conclui"
+  },
+  "indefinido": {
+   "es": "él concluyó",
+   "pt": "ele concluiu"
+  },
+  "imperfecto": {
+   "es": "él concluía",
+   "pt": "ele concluía"
+  },
+  "futuro": {
+   "es": "él concluirá",
+   "pt": "ele concluirá"
+  },
+  "subjuntivo": {
+   "es": "que él concluya",
+   "pt": "que ele conclua"
+  },
+  "participio": {
+   "es": "concluido",
+   "pt": "concluído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conducir",
+   "pt": "conduzir"
+  },
+  "presente": {
+   "es": "yo conduzco · él conduce",
+   "pt": "eu conduzo · ele conduz"
+  },
+  "indefinido": {
+   "es": "él condujo",
+   "pt": "ele conduziu"
+  },
+  "imperfecto": {
+   "es": "él conducía",
+   "pt": "ele conduzia"
+  },
+  "futuro": {
+   "es": "él conducirá",
+   "pt": "ele conduzirá"
+  },
+  "subjuntivo": {
+   "es": "que él conduzca",
+   "pt": "que ele conduza"
+  },
+  "participio": {
+   "es": "conducido",
+   "pt": "conduzido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "construir",
+   "pt": "construir"
+  },
+  "presente": {
+   "es": "yo construyo · él construye",
+   "pt": "eu construo · ele constrói"
+  },
+  "indefinido": {
+   "es": "él construyó",
+   "pt": "ele construiu"
+  },
+  "imperfecto": {
+   "es": "él construía",
+   "pt": "ele construía"
+  },
+  "futuro": {
+   "es": "él construirá",
+   "pt": "ele construirá"
+  },
+  "subjuntivo": {
+   "es": "que él construya",
+   "pt": "que ele construa"
+  },
+  "participio": {
+   "es": "construido",
+   "pt": "construído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contar",
+   "pt": "contar"
+  },
+  "presente": {
+   "es": "yo cuento · él cuenta",
+   "pt": "eu conto · ele conta"
+  },
+  "indefinido": {
+   "es": "él contó",
+   "pt": "ele contou"
+  },
+  "imperfecto": {
+   "es": "él contaba",
+   "pt": "ele contava"
+  },
+  "futuro": {
+   "es": "él contará",
+   "pt": "ele contará"
+  },
+  "subjuntivo": {
+   "es": "que él cuente",
+   "pt": "que ele conte"
+  },
+  "participio": {
+   "es": "contado",
+   "pt": "contado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "crecer",
+   "pt": "crescer"
+  },
+  "presente": {
+   "es": "yo crezco · él crece",
+   "pt": "eu cresço · ele cresce"
+  },
+  "indefinido": {
+   "es": "él creció",
+   "pt": "ele cresceu"
+  },
+  "imperfecto": {
+   "es": "él crecía",
+   "pt": "ele crescia"
+  },
+  "futuro": {
+   "es": "él crecerá",
+   "pt": "ele crescerá"
+  },
+  "subjuntivo": {
+   "es": "que él crezca",
+   "pt": "que ele cresça"
+  },
+  "participio": {
+   "es": "crecido",
+   "pt": "crescido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desaparecer",
+   "pt": "desaparecer"
+  },
+  "presente": {
+   "es": "yo desaparezco · él desaparece",
+   "pt": "eu desapareço · ele desaparece"
+  },
+  "indefinido": {
+   "es": "él desapareció",
+   "pt": "ele desapareceu"
+  },
+  "imperfecto": {
+   "es": "él desaparecía",
+   "pt": "ele desaparecia"
+  },
+  "futuro": {
+   "es": "él desaparecerá",
+   "pt": "ele desaparecerá"
+  },
+  "subjuntivo": {
+   "es": "que él desaparezca",
+   "pt": "que ele desapareça"
+  },
+  "participio": {
+   "es": "desaparecido",
+   "pt": "desaparecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "describir",
+   "pt": "descrever"
+  },
+  "presente": {
+   "es": "yo describo · él describe",
+   "pt": "eu descrevo · ele descreve"
+  },
+  "indefinido": {
+   "es": "él describió",
+   "pt": "ele descreveu"
+  },
+  "imperfecto": {
+   "es": "él describía",
+   "pt": "ele descrevia"
+  },
+  "futuro": {
+   "es": "él describirá",
+   "pt": "ele descreverá"
+  },
+  "subjuntivo": {
+   "es": "que él describa",
+   "pt": "que ele descreva"
+  },
+  "participio": {
+   "es": "descrito",
+   "pt": "descrito"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descubrir",
+   "pt": "descobrir"
+  },
+  "presente": {
+   "es": "yo descubro · él descubre",
+   "pt": "eu descubro · ele descobre"
+  },
+  "indefinido": {
+   "es": "él descubrió",
+   "pt": "ele descobriu"
+  },
+  "imperfecto": {
+   "es": "él descubría",
+   "pt": "ele descobria"
+  },
+  "futuro": {
+   "es": "él descubrirá",
+   "pt": "ele descobrirá"
+  },
+  "subjuntivo": {
+   "es": "que él descubra",
+   "pt": "que ele descubra"
+  },
+  "participio": {
+   "es": "descubierto",
+   "pt": "descoberto"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenterrar",
+   "pt": "desenterrar"
+  },
+  "presente": {
+   "es": "yo desentierro · él desentierra",
+   "pt": "eu desenterro · ele desenterra"
+  },
+  "indefinido": {
+   "es": "él desenterró",
+   "pt": "ele desenterrou"
+  },
+  "imperfecto": {
+   "es": "él desenterraba",
+   "pt": "ele desenterrava"
+  },
+  "futuro": {
+   "es": "él desenterrará",
+   "pt": "ele desenterrará"
+  },
+  "subjuntivo": {
+   "es": "que él desentierre",
+   "pt": "que ele desenterre"
+  },
+  "participio": {
+   "es": "desenterrado",
+   "pt": "desenterrado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despedirse",
+   "pt": "despedir-se"
+  },
+  "presente": {
+   "es": "yo me despido · él se despide",
+   "pt": "eu despeço-me · ele despede-se"
+  },
+  "indefinido": {
+   "es": "él se despidió",
+   "pt": "ele despediu-se"
+  },
+  "imperfecto": {
+   "es": "él se despedía",
+   "pt": "ele despedia-se"
+  },
+  "futuro": {
+   "es": "él se despedirá",
+   "pt": "ele despedir-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se despida",
+   "pt": "que ele se despeça"
+  },
+  "participio": {
+   "es": "despedido",
+   "pt": "despedido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despertar",
+   "pt": "acordar • despertar"
+  },
+  "presente": {
+   "es": "yo despierto · él despierta",
+   "pt": "eu acordo · ele acorda"
+  },
+  "indefinido": {
+   "es": "él despertó",
+   "pt": "ele acordou"
+  },
+  "imperfecto": {
+   "es": "él despertaba",
+   "pt": "ele acordava"
+  },
+  "futuro": {
+   "es": "él despertará",
+   "pt": "ele acordará"
+  },
+  "subjuntivo": {
+   "es": "que él despierte",
+   "pt": "que ele acorde"
+  },
+  "participio": {
+   "es": "despertado",
+   "pt": "acordado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desvestirse",
+   "pt": "despir-se"
+  },
+  "presente": {
+   "es": "yo me desvisto · él se desviste",
+   "pt": "eu dispo-me · ele despe-se"
+  },
+  "indefinido": {
+   "es": "él se desvistió",
+   "pt": "ele despiu-se"
+  },
+  "imperfecto": {
+   "es": "él se desvestía",
+   "pt": "ele despia-se"
+  },
+  "futuro": {
+   "es": "él se desvestirá",
+   "pt": "ele despir-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se desvista",
+   "pt": "que ele se dispa"
+  },
+  "participio": {
+   "es": "desvestido",
+   "pt": "despido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "detener",
+   "pt": "deter • parar"
+  },
+  "presente": {
+   "es": "yo detengo · él detiene",
+   "pt": "eu detenho · ele detém"
+  },
+  "indefinido": {
+   "es": "él detuvo",
+   "pt": "ele deteve"
+  },
+  "imperfecto": {
+   "es": "él detenía",
+   "pt": "ele detinha"
+  },
+  "futuro": {
+   "es": "él detendrá",
+   "pt": "ele deterá"
+  },
+  "subjuntivo": {
+   "es": "que él detenga",
+   "pt": "que ele detenha"
+  },
+  "participio": {
+   "es": "detenido",
+   "pt": "detido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "devolver",
+   "pt": "devolver"
+  },
+  "presente": {
+   "es": "yo devuelvo · él devuelve",
+   "pt": "eu devolvo · ele devolve"
+  },
+  "indefinido": {
+   "es": "él devolvió",
+   "pt": "ele devolveu"
+  },
+  "imperfecto": {
+   "es": "él devolvía",
+   "pt": "ele devolvia"
+  },
+  "futuro": {
+   "es": "él devolverá",
+   "pt": "ele devolverá"
+  },
+  "subjuntivo": {
+   "es": "que él devuelva",
+   "pt": "que ele devolva"
+  },
+  "participio": {
+   "es": "devuelto",
+   "pt": "devolvido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "disolver",
+   "pt": "dissolver"
+  },
+  "presente": {
+   "es": "yo disuelvo · él disuelve",
+   "pt": "eu dissolvo · ele dissolve"
+  },
+  "indefinido": {
+   "es": "él disolvió",
+   "pt": "ele dissolveu"
+  },
+  "imperfecto": {
+   "es": "él disolvía",
+   "pt": "ele dissolvia"
+  },
+  "futuro": {
+   "es": "él disolverá",
+   "pt": "ele dissolverá"
+  },
+  "subjuntivo": {
+   "es": "que él disuelva",
+   "pt": "que ele dissolva"
+  },
+  "participio": {
+   "es": "disuelto",
+   "pt": "dissolvido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "doler",
+   "pt": "doer"
+  },
+  "presente": {
+   "es": "le duele",
+   "pt": "dói-lhe"
+  },
+  "indefinido": {
+   "es": "le dolió",
+   "pt": "doeu-lhe"
+  },
+  "imperfecto": {
+   "es": "le dolía",
+   "pt": "doía-lhe"
+  },
+  "futuro": {
+   "es": "le dolerá",
+   "pt": "doer-lhe-á"
+  },
+  "subjuntivo": {
+   "es": "que le duela",
+   "pt": "que lhe doa"
+  },
+  "participio": {
+   "es": "dolido",
+   "pt": "doído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "elegir",
+   "pt": "escolher • eleger"
+  },
+  "presente": {
+   "es": "yo elijo · él elige",
+   "pt": "eu escolho · ele escolhe"
+  },
+  "indefinido": {
+   "es": "él eligió",
+   "pt": "ele escolheu"
+  },
+  "imperfecto": {
+   "es": "él elegía",
+   "pt": "ele escolhia"
+  },
+  "futuro": {
+   "es": "él elegirá",
+   "pt": "ele escolherá"
+  },
+  "subjuntivo": {
+   "es": "que él elija",
+   "pt": "que ele escolha"
+  },
+  "participio": {
+   "es": "elegido",
+   "pt": "escolhido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encender",
+   "pt": "acender • ligar"
+  },
+  "presente": {
+   "es": "yo enciendo · él enciende",
+   "pt": "eu acendo · ele acende"
+  },
+  "indefinido": {
+   "es": "él encendió",
+   "pt": "ele acendeu"
+  },
+  "imperfecto": {
+   "es": "él encendía",
+   "pt": "ele acendia"
+  },
+  "futuro": {
+   "es": "él encenderá",
+   "pt": "ele acenderá"
+  },
+  "subjuntivo": {
+   "es": "que él encienda",
+   "pt": "que ele acenda"
+  },
+  "participio": {
+   "es": "encendido",
+   "pt": "acendido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entumecerse",
+   "pt": "entorpecer-se • ficar dormente"
+  },
+  "presente": {
+   "es": "yo me entumezco · él se entumece",
+   "pt": "eu entorpeço-me · ele entorpece-se"
+  },
+  "indefinido": {
+   "es": "él se entumeció",
+   "pt": "ele entorpeceu-se"
+  },
+  "imperfecto": {
+   "es": "él se entumecía",
+   "pt": "ele entorpecia-se"
+  },
+  "futuro": {
+   "es": "él se entumecerá",
+   "pt": "ele entorpecer-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se entumezca",
+   "pt": "que ele se entorpeça"
+  },
+  "participio": {
+   "es": "entumecido",
+   "pt": "entorpecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esclarecer",
+   "pt": "esclarecer"
+  },
+  "presente": {
+   "es": "yo esclarezco · él esclarece",
+   "pt": "eu esclareço · ele esclarece"
+  },
+  "indefinido": {
+   "es": "él esclareció",
+   "pt": "ele esclareceu"
+  },
+  "imperfecto": {
+   "es": "él esclarecía",
+   "pt": "ele esclarecia"
+  },
+  "futuro": {
+   "es": "él esclarecerá",
+   "pt": "ele esclarecerá"
+  },
+  "subjuntivo": {
+   "es": "que él esclarezca",
+   "pt": "que ele esclareça"
+  },
+  "participio": {
+   "es": "esclarecido",
+   "pt": "esclarecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "florecer",
+   "pt": "florescer • florir"
+  },
+  "presente": {
+   "es": "yo florezco · él florece",
+   "pt": "eu floresço · ele floresce"
+  },
+  "indefinido": {
+   "es": "él floreció",
+   "pt": "ele floresceu"
+  },
+  "imperfecto": {
+   "es": "él florecía",
+   "pt": "ele florescia"
+  },
+  "futuro": {
+   "es": "él florecerá",
+   "pt": "ele florescerá"
+  },
+  "subjuntivo": {
+   "es": "que él florezca",
+   "pt": "que ele floresça"
+  },
+  "participio": {
+   "es": "florecido",
+   "pt": "florescido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "forzar",
+   "pt": "forçar • arrombar"
+  },
+  "presente": {
+   "es": "yo fuerzo · él fuerza",
+   "pt": "eu forço · ele força"
+  },
+  "indefinido": {
+   "es": "él forzó",
+   "pt": "ele forçou"
+  },
+  "imperfecto": {
+   "es": "él forzaba",
+   "pt": "ele forçava"
+  },
+  "futuro": {
+   "es": "él forzará",
+   "pt": "ele forçará"
+  },
+  "subjuntivo": {
+   "es": "que él fuerce",
+   "pt": "que ele force"
+  },
+  "participio": {
+   "es": "forzado",
+   "pt": "forçado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imponer",
+   "pt": "impor"
+  },
+  "presente": {
+   "es": "yo impongo · él impone",
+   "pt": "eu imponho · ele impõe"
+  },
+  "indefinido": {
+   "es": "él impuso",
+   "pt": "ele impôs"
+  },
+  "imperfecto": {
+   "es": "él imponía",
+   "pt": "ele impunha"
+  },
+  "futuro": {
+   "es": "él impondrá",
+   "pt": "ele imporá"
+  },
+  "subjuntivo": {
+   "es": "que él imponga",
+   "pt": "que ele imponha"
+  },
+  "participio": {
+   "es": "impuesto",
+   "pt": "imposto"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "inscribir",
+   "pt": "inscrever • registar"
+  },
+  "presente": {
+   "es": "yo inscribo · él inscribe",
+   "pt": "eu inscrevo · ele inscreve"
+  },
+  "indefinido": {
+   "es": "él inscribió",
+   "pt": "ele inscreveu"
+  },
+  "imperfecto": {
+   "es": "él inscribía",
+   "pt": "ele inscrevia"
+  },
+  "futuro": {
+   "es": "él inscribirá",
+   "pt": "ele inscreverá"
+  },
+  "subjuntivo": {
+   "es": "que él inscriba",
+   "pt": "que ele inscreva"
+  },
+  "participio": {
+   "es": "inscrito",
+   "pt": "inscrito"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "lucir",
+   "pt": "brilhar • exibir"
+  },
+  "presente": {
+   "es": "yo luzco · él luce",
+   "pt": "eu brilho · ele brilha"
+  },
+  "indefinido": {
+   "es": "él lució",
+   "pt": "ele brilhou"
+  },
+  "imperfecto": {
+   "es": "él lucía",
+   "pt": "ele brilhava"
+  },
+  "futuro": {
+   "es": "él lucirá",
+   "pt": "ele brilhará"
+  },
+  "subjuntivo": {
+   "es": "que él luzca",
+   "pt": "que ele brilhe"
+  },
+  "participio": {
+   "es": "lucido",
+   "pt": "brilhado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "medir",
+   "pt": "medir"
+  },
+  "presente": {
+   "es": "yo mido · él mide",
+   "pt": "eu meço · ele mede"
+  },
+  "indefinido": {
+   "es": "él midió",
+   "pt": "ele mediu"
+  },
+  "imperfecto": {
+   "es": "él medía",
+   "pt": "ele media"
+  },
+  "futuro": {
+   "es": "él medirá",
+   "pt": "ele medirá"
+  },
+  "subjuntivo": {
+   "es": "que él mida",
+   "pt": "que ele meça"
+  },
+  "participio": {
+   "es": "medido",
+   "pt": "medido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mentir",
+   "pt": "mentir"
+  },
+  "presente": {
+   "es": "yo miento · él miente",
+   "pt": "eu minto · ele mente"
+  },
+  "indefinido": {
+   "es": "él mintió",
+   "pt": "ele mentiu"
+  },
+  "imperfecto": {
+   "es": "él mentía",
+   "pt": "ele mentia"
+  },
+  "futuro": {
+   "es": "él mentirá",
+   "pt": "ele mentirá"
+  },
+  "subjuntivo": {
+   "es": "que él mienta",
+   "pt": "que ele minta"
+  },
+  "participio": {
+   "es": "mentido",
+   "pt": "mentido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morder",
+   "pt": "morder"
+  },
+  "presente": {
+   "es": "yo muerdo · él muerde",
+   "pt": "eu mordo · ele morde"
+  },
+  "indefinido": {
+   "es": "él mordió",
+   "pt": "ele mordeu"
+  },
+  "imperfecto": {
+   "es": "él mordía",
+   "pt": "ele mordia"
+  },
+  "futuro": {
+   "es": "él morderá",
+   "pt": "ele morderá"
+  },
+  "subjuntivo": {
+   "es": "que él muerda",
+   "pt": "que ele morda"
+  },
+  "participio": {
+   "es": "mordido",
+   "pt": "mordido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morir",
+   "pt": "morrer"
+  },
+  "presente": {
+   "es": "yo muero · él muere",
+   "pt": "eu morro · ele morre"
+  },
+  "indefinido": {
+   "es": "él murió",
+   "pt": "ele morreu"
+  },
+  "imperfecto": {
+   "es": "él moría",
+   "pt": "ele morria"
+  },
+  "futuro": {
+   "es": "él morirá",
+   "pt": "ele morrerá"
+  },
+  "subjuntivo": {
+   "es": "que él muera",
+   "pt": "que ele morra"
+  },
+  "participio": {
+   "es": "muerto",
+   "pt": "morrido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mostrar",
+   "pt": "mostrar"
+  },
+  "presente": {
+   "es": "yo muestro · él muestra",
+   "pt": "eu mostro · ele mostra"
+  },
+  "indefinido": {
+   "es": "él mostró",
+   "pt": "ele mostrou"
+  },
+  "imperfecto": {
+   "es": "él mostraba",
+   "pt": "ele mostrava"
+  },
+  "futuro": {
+   "es": "él mostrará",
+   "pt": "ele mostrará"
+  },
+  "subjuntivo": {
+   "es": "que él muestre",
+   "pt": "que ele mostre"
+  },
+  "participio": {
+   "es": "mostrado",
+   "pt": "mostrado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oler",
+   "pt": "cheirar"
+  },
+  "presente": {
+   "es": "yo huelo · él huele",
+   "pt": "eu cheiro · ele cheira"
+  },
+  "indefinido": {
+   "es": "él olió",
+   "pt": "ele cheirou"
+  },
+  "imperfecto": {
+   "es": "él olía",
+   "pt": "ele cheirava"
+  },
+  "futuro": {
+   "es": "él olerá",
+   "pt": "ele cheirará"
+  },
+  "subjuntivo": {
+   "es": "que él huela",
+   "pt": "que ele cheire"
+  },
+  "participio": {
+   "es": "olido",
+   "pt": "cheirado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "parecer",
+   "pt": "parecer"
+  },
+  "presente": {
+   "es": "yo parezco · él parece",
+   "pt": "eu pareço · ele parece"
+  },
+  "indefinido": {
+   "es": "él pareció",
+   "pt": "ele pareceu"
+  },
+  "imperfecto": {
+   "es": "él parecía",
+   "pt": "ele parecia"
+  },
+  "futuro": {
+   "es": "él parecerá",
+   "pt": "ele parecerá"
+  },
+  "subjuntivo": {
+   "es": "que él parezca",
+   "pt": "que ele pareça"
+  },
+  "participio": {
+   "es": "parecido",
+   "pt": "parecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pertenecer",
+   "pt": "pertencer"
+  },
+  "presente": {
+   "es": "yo pertenezco · él pertenece",
+   "pt": "eu pertenço · ele pertence"
+  },
+  "indefinido": {
+   "es": "él perteneció",
+   "pt": "ele pertenceu"
+  },
+  "imperfecto": {
+   "es": "él pertenecía",
+   "pt": "ele pertencia"
+  },
+  "futuro": {
+   "es": "él pertenecerá",
+   "pt": "ele pertencerá"
+  },
+  "subjuntivo": {
+   "es": "que él pertenezca",
+   "pt": "que ele pertença"
+  },
+  "participio": {
+   "es": "pertenecido",
+   "pt": "pertencido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "plegar",
+   "pt": "dobrar"
+  },
+  "presente": {
+   "es": "yo pliego · él pliega",
+   "pt": "eu dobro · ele dobra"
+  },
+  "indefinido": {
+   "es": "él plegó",
+   "pt": "ele dobrou"
+  },
+  "imperfecto": {
+   "es": "él plegaba",
+   "pt": "ele dobrava"
+  },
+  "futuro": {
+   "es": "él plegará",
+   "pt": "ele dobrará"
+  },
+  "subjuntivo": {
+   "es": "que él pliegue",
+   "pt": "que ele dobre"
+  },
+  "participio": {
+   "es": "plegado",
+   "pt": "dobrado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poseer",
+   "pt": "possuir"
+  },
+  "presente": {
+   "es": "yo poseo · él posee",
+   "pt": "eu possuo · ele possui"
+  },
+  "indefinido": {
+   "es": "él poseyó",
+   "pt": "ele possuiu"
+  },
+  "imperfecto": {
+   "es": "él poseía",
+   "pt": "ele possuía"
+  },
+  "futuro": {
+   "es": "él poseerá",
+   "pt": "ele possuirá"
+  },
+  "subjuntivo": {
+   "es": "que él posea",
+   "pt": "que ele possua"
+  },
+  "participio": {
+   "es": "poseído",
+   "pt": "possuído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "posponer",
+   "pt": "adiar"
+  },
+  "presente": {
+   "es": "yo pospongo · él pospone",
+   "pt": "eu adio · ele adia"
+  },
+  "indefinido": {
+   "es": "él pospuso",
+   "pt": "ele adiou"
+  },
+  "imperfecto": {
+   "es": "él posponía",
+   "pt": "ele adiava"
+  },
+  "futuro": {
+   "es": "él pospondrá",
+   "pt": "ele adiará"
+  },
+  "subjuntivo": {
+   "es": "que él posponga",
+   "pt": "que ele adie"
+  },
+  "participio": {
+   "es": "pospuesto",
+   "pt": "adiado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prohibir",
+   "pt": "proibir"
+  },
+  "presente": {
+   "es": "yo prohíbo · él prohíbe",
+   "pt": "eu proíbo · ele proíbe"
+  },
+  "indefinido": {
+   "es": "él prohibió",
+   "pt": "ele proibiu"
+  },
+  "imperfecto": {
+   "es": "él prohibía",
+   "pt": "ele proibia"
+  },
+  "futuro": {
+   "es": "él prohibirá",
+   "pt": "ele proibirá"
+  },
+  "subjuntivo": {
+   "es": "que él prohíba",
+   "pt": "que ele proíba"
+  },
+  "participio": {
+   "es": "prohibido",
+   "pt": "proibido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recalentar",
+   "pt": "reaquecer"
+  },
+  "presente": {
+   "es": "yo recaliento · él recalienta",
+   "pt": "eu reaqueço · ele reaquece"
+  },
+  "indefinido": {
+   "es": "él recalentó",
+   "pt": "ele reaqueceu"
+  },
+  "imperfecto": {
+   "es": "él recalentaba",
+   "pt": "ele reaquecia"
+  },
+  "futuro": {
+   "es": "él recalentará",
+   "pt": "ele reaquecerá"
+  },
+  "subjuntivo": {
+   "es": "que él recaliente",
+   "pt": "que ele reaqueça"
+  },
+  "participio": {
+   "es": "recalentado",
+   "pt": "reaquecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recomendar",
+   "pt": "recomendar"
+  },
+  "presente": {
+   "es": "yo recomiendo · él recomienda",
+   "pt": "eu recomendo · ele recomenda"
+  },
+  "indefinido": {
+   "es": "él recomendó",
+   "pt": "ele recomendou"
+  },
+  "imperfecto": {
+   "es": "él recomendaba",
+   "pt": "ele recomendava"
+  },
+  "futuro": {
+   "es": "él recomendará",
+   "pt": "ele recomendará"
+  },
+  "subjuntivo": {
+   "es": "que él recomiende",
+   "pt": "que ele recomende"
+  },
+  "participio": {
+   "es": "recomendado",
+   "pt": "recomendado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reconocer",
+   "pt": "reconhecer"
+  },
+  "presente": {
+   "es": "yo reconozco · él reconoce",
+   "pt": "eu reconheço · ele reconhece"
+  },
+  "indefinido": {
+   "es": "él reconoció",
+   "pt": "ele reconheceu"
+  },
+  "imperfecto": {
+   "es": "él reconocía",
+   "pt": "ele reconhecia"
+  },
+  "futuro": {
+   "es": "él reconocerá",
+   "pt": "ele reconhecerá"
+  },
+  "subjuntivo": {
+   "es": "que él reconozca",
+   "pt": "que ele reconheça"
+  },
+  "participio": {
+   "es": "reconocido",
+   "pt": "reconhecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recordar",
+   "pt": "recordar • lembrar"
+  },
+  "presente": {
+   "es": "yo recuerdo · él recuerda",
+   "pt": "eu recordo · ele recorda"
+  },
+  "indefinido": {
+   "es": "él recordó",
+   "pt": "ele recordou"
+  },
+  "imperfecto": {
+   "es": "él recordaba",
+   "pt": "ele recordava"
+  },
+  "futuro": {
+   "es": "él recordará",
+   "pt": "ele recordará"
+  },
+  "subjuntivo": {
+   "es": "que él recuerde",
+   "pt": "que ele recorde"
+  },
+  "participio": {
+   "es": "recordado",
+   "pt": "recordado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "regar",
+   "pt": "regar"
+  },
+  "presente": {
+   "es": "yo riego · él riega",
+   "pt": "eu rego · ele rega"
+  },
+  "indefinido": {
+   "es": "él regó",
+   "pt": "ele regou"
+  },
+  "imperfecto": {
+   "es": "él regaba",
+   "pt": "ele regava"
+  },
+  "futuro": {
+   "es": "él regará",
+   "pt": "ele regará"
+  },
+  "subjuntivo": {
+   "es": "que él riegue",
+   "pt": "que ele regue"
+  },
+  "participio": {
+   "es": "regado",
+   "pt": "regado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remover",
+   "pt": "mexer • remexer"
+  },
+  "presente": {
+   "es": "yo remuevo · él remueve",
+   "pt": "eu mexo · ele mexe"
+  },
+  "indefinido": {
+   "es": "él removió",
+   "pt": "ele mexeu"
+  },
+  "imperfecto": {
+   "es": "él removía",
+   "pt": "ele mexia"
+  },
+  "futuro": {
+   "es": "él removerá",
+   "pt": "ele mexerá"
+  },
+  "subjuntivo": {
+   "es": "que él remueva",
+   "pt": "que ele mexa"
+  },
+  "participio": {
+   "es": "removido",
+   "pt": "mexido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rendirse",
+   "pt": "render-se • desistir"
+  },
+  "presente": {
+   "es": "yo me rindo · él se rinde",
+   "pt": "eu rendo-me · ele rende-se"
+  },
+  "indefinido": {
+   "es": "él se rindió",
+   "pt": "ele rendeu-se"
+  },
+  "imperfecto": {
+   "es": "él se rendía",
+   "pt": "ele rendia-se"
+  },
+  "futuro": {
+   "es": "él se rendirá",
+   "pt": "ele render-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se rinda",
+   "pt": "que ele se renda"
+  },
+  "participio": {
+   "es": "rendido",
+   "pt": "rendido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "repetir",
+   "pt": "repetir"
+  },
+  "presente": {
+   "es": "yo repito · él repite",
+   "pt": "eu repito · ele repete"
+  },
+  "indefinido": {
+   "es": "él repitió",
+   "pt": "ele repetiu"
+  },
+  "imperfecto": {
+   "es": "él repetía",
+   "pt": "ele repetia"
+  },
+  "futuro": {
+   "es": "él repetirá",
+   "pt": "ele repetirá"
+  },
+  "subjuntivo": {
+   "es": "que él repita",
+   "pt": "que ele repita"
+  },
+  "participio": {
+   "es": "repetido",
+   "pt": "repetido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "salir",
+   "pt": "sair"
+  },
+  "presente": {
+   "es": "yo salgo · él sale",
+   "pt": "eu saio · ele sai"
+  },
+  "indefinido": {
+   "es": "él salió",
+   "pt": "ele saiu"
+  },
+  "imperfecto": {
+   "es": "él salía",
+   "pt": "ele saía"
+  },
+  "futuro": {
+   "es": "él saldrá",
+   "pt": "ele sairá"
+  },
+  "subjuntivo": {
+   "es": "que él salga",
+   "pt": "que ele saia"
+  },
+  "participio": {
+   "es": "salido",
+   "pt": "saído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "seguir",
+   "pt": "seguir • continuar"
+  },
+  "presente": {
+   "es": "yo sigo · él sigue",
+   "pt": "eu sigo · ele segue"
+  },
+  "indefinido": {
+   "es": "él siguió",
+   "pt": "ele seguiu"
+  },
+  "imperfecto": {
+   "es": "él seguía",
+   "pt": "ele seguia"
+  },
+  "futuro": {
+   "es": "él seguirá",
+   "pt": "ele seguirá"
+  },
+  "subjuntivo": {
+   "es": "que él siga",
+   "pt": "que ele siga"
+  },
+  "participio": {
+   "es": "seguido",
+   "pt": "seguido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentarse",
+   "pt": "sentar-se"
+  },
+  "presente": {
+   "es": "yo me siento · él se sienta",
+   "pt": "eu sento-me · ele senta-se"
+  },
+  "indefinido": {
+   "es": "él se sentó",
+   "pt": "ele sentou-se"
+  },
+  "imperfecto": {
+   "es": "él se sentaba",
+   "pt": "ele sentava-se"
+  },
+  "futuro": {
+   "es": "él se sentará",
+   "pt": "ele sentar-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se siente",
+   "pt": "que ele se sente"
+  },
+  "participio": {
+   "es": "sentado",
+   "pt": "sentado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentir",
+   "pt": "sentir • lamentar"
+  },
+  "presente": {
+   "es": "yo siento · él siente",
+   "pt": "eu sinto · ele sente"
+  },
+  "indefinido": {
+   "es": "él sintió",
+   "pt": "ele sentiu"
+  },
+  "imperfecto": {
+   "es": "él sentía",
+   "pt": "ele sentia"
+  },
+  "futuro": {
+   "es": "él sentirá",
+   "pt": "ele sentirá"
+  },
+  "subjuntivo": {
+   "es": "que él sienta",
+   "pt": "que ele sinta"
+  },
+  "participio": {
+   "es": "sentido",
+   "pt": "sentido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonar",
+   "pt": "soar • tocar"
+  },
+  "presente": {
+   "es": "yo sueno · él suena",
+   "pt": "eu soo · ele soa"
+  },
+  "indefinido": {
+   "es": "él sonó",
+   "pt": "ele soou"
+  },
+  "imperfecto": {
+   "es": "él sonaba",
+   "pt": "ele soava"
+  },
+  "futuro": {
+   "es": "él sonará",
+   "pt": "ele soará"
+  },
+  "subjuntivo": {
+   "es": "que él suene",
+   "pt": "que ele soe"
+  },
+  "participio": {
+   "es": "sonado",
+   "pt": "soado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soñar",
+   "pt": "sonhar"
+  },
+  "presente": {
+   "es": "yo sueño · él sueña",
+   "pt": "eu sonho · ele sonha"
+  },
+  "indefinido": {
+   "es": "él soñó",
+   "pt": "ele sonhou"
+  },
+  "imperfecto": {
+   "es": "él soñaba",
+   "pt": "ele sonhava"
+  },
+  "futuro": {
+   "es": "él soñará",
+   "pt": "ele sonhará"
+  },
+  "subjuntivo": {
+   "es": "que él sueñe",
+   "pt": "que ele sonhe"
+  },
+  "participio": {
+   "es": "soñado",
+   "pt": "sonhado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "teñir",
+   "pt": "tingir"
+  },
+  "presente": {
+   "es": "yo tiño · él tiñe",
+   "pt": "eu tinjo · ele tinge"
+  },
+  "indefinido": {
+   "es": "él tiñó",
+   "pt": "ele tingiu"
+  },
+  "imperfecto": {
+   "es": "él teñía",
+   "pt": "ele tingia"
+  },
+  "futuro": {
+   "es": "él teñirá",
+   "pt": "ele tingirá"
+  },
+  "subjuntivo": {
+   "es": "que él tiña",
+   "pt": "que ele tinja"
+  },
+  "participio": {
+   "es": "teñido",
+   "pt": "tingido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traducir",
+   "pt": "traduzir"
+  },
+  "presente": {
+   "es": "yo traduzco · él traduce",
+   "pt": "eu traduzo · ele traduz"
+  },
+  "indefinido": {
+   "es": "él tradujo",
+   "pt": "ele traduziu"
+  },
+  "imperfecto": {
+   "es": "él traducía",
+   "pt": "ele traduzia"
+  },
+  "futuro": {
+   "es": "él traducirá",
+   "pt": "ele traduzirá"
+  },
+  "subjuntivo": {
+   "es": "que él traduzca",
+   "pt": "que ele traduza"
+  },
+  "participio": {
+   "es": "traducido",
+   "pt": "traduzido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "verter",
+   "pt": "verter • entornar"
+  },
+  "presente": {
+   "es": "yo vierto · él vierte",
+   "pt": "eu verto · ele verte"
+  },
+  "indefinido": {
+   "es": "él vertió",
+   "pt": "ele verteu"
+  },
+  "imperfecto": {
+   "es": "él vertía",
+   "pt": "ele vertia"
+  },
+  "futuro": {
+   "es": "él verterá",
+   "pt": "ele verterá"
+  },
+  "subjuntivo": {
+   "es": "que él vierta",
+   "pt": "que ele verta"
+  },
+  "participio": {
+   "es": "vertido",
+   "pt": "vertido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vestir",
+   "pt": "vestir"
+  },
+  "presente": {
+   "es": "yo visto · él viste",
+   "pt": "eu visto · ele veste"
+  },
+  "indefinido": {
+   "es": "él vistió",
+   "pt": "ele vestiu"
+  },
+  "imperfecto": {
+   "es": "él vestía",
+   "pt": "ele vestia"
+  },
+  "futuro": {
+   "es": "él vestirá",
+   "pt": "ele vestirá"
+  },
+  "subjuntivo": {
+   "es": "que él vista",
+   "pt": "que ele vista"
+  },
+  "participio": {
+   "es": "vestido",
+   "pt": "vestido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volver",
+   "pt": "voltar • regressar"
+  },
+  "presente": {
+   "es": "yo vuelvo · él vuelve",
+   "pt": "eu volto · ele volta"
+  },
+  "indefinido": {
+   "es": "él volvió",
+   "pt": "ele voltou"
+  },
+  "imperfecto": {
+   "es": "él volvía",
+   "pt": "ele voltava"
+  },
+  "futuro": {
+   "es": "él volverá",
+   "pt": "ele voltará"
+  },
+  "subjuntivo": {
+   "es": "que él vuelva",
+   "pt": "que ele volte"
+  },
+  "participio": {
+   "es": "vuelto",
+   "pt": "voltado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abastecer",
+   "pt": "abastecer"
+  },
+  "presente": {
+   "es": "yo abastezco · él abastece",
+   "pt": "eu abasteço · ele abastece"
+  },
+  "indefinido": {
+   "es": "él abasteció",
+   "pt": "ele abasteceu"
+  },
+  "imperfecto": {
+   "es": "él abastecía",
+   "pt": "ele abastecia"
+  },
+  "futuro": {
+   "es": "él abastecerá",
+   "pt": "ele abastecerá"
+  },
+  "subjuntivo": {
+   "es": "que él abastezca",
+   "pt": "que ele abasteça"
+  },
+  "participio": {
+   "es": "abastecido",
+   "pt": "abastecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "acordar",
+   "pt": "combinar • decidir"
+  },
+  "presente": {
+   "es": "yo acuerdo · él acuerda",
+   "pt": "eu combino · ele combina"
+  },
+  "indefinido": {
+   "es": "él acordó",
+   "pt": "ele combinou"
+  },
+  "imperfecto": {
+   "es": "él acordaba",
+   "pt": "ele combinava"
+  },
+  "futuro": {
+   "es": "él acordará",
+   "pt": "ele combinará"
+  },
+  "subjuntivo": {
+   "es": "que él acuerde",
+   "pt": "que ele combine"
+  },
+  "participio": {
+   "es": "acordado",
+   "pt": "combinado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adquirir",
+   "pt": "adquirir"
+  },
+  "presente": {
+   "es": "yo adquiero · él adquiere",
+   "pt": "eu adquiro · ele adquire"
+  },
+  "indefinido": {
+   "es": "él adquirió",
+   "pt": "ele adquiriu"
+  },
+  "imperfecto": {
+   "es": "él adquiría",
+   "pt": "ele adquiria"
+  },
+  "futuro": {
+   "es": "él adquirirá",
+   "pt": "ele adquirirá"
+  },
+  "subjuntivo": {
+   "es": "que él adquiera",
+   "pt": "que ele adquira"
+  },
+  "participio": {
+   "es": "adquirido",
+   "pt": "adquirido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adscribir",
+   "pt": "atribuir • adscrever"
+  },
+  "presente": {
+   "es": "yo adscribo · él adscribe",
+   "pt": "eu atribuo · ele atribui"
+  },
+  "indefinido": {
+   "es": "él adscribió",
+   "pt": "ele atribuiu"
+  },
+  "imperfecto": {
+   "es": "él adscribía",
+   "pt": "ele atribuía"
+  },
+  "futuro": {
+   "es": "él adscribirá",
+   "pt": "ele atribuirá"
+  },
+  "subjuntivo": {
+   "es": "que él adscriba",
+   "pt": "que ele atribua"
+  },
+  "participio": {
+   "es": "adscrito",
+   "pt": "atribuído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ahumar",
+   "pt": "defumar"
+  },
+  "presente": {
+   "es": "yo ahúmo · él ahúma",
+   "pt": "eu defumo · ele defuma"
+  },
+  "indefinido": {
+   "es": "él ahumó",
+   "pt": "ele defumou"
+  },
+  "imperfecto": {
+   "es": "él ahumaba",
+   "pt": "ele defumava"
+  },
+  "futuro": {
+   "es": "él ahumará",
+   "pt": "ele defumará"
+  },
+  "subjuntivo": {
+   "es": "que él ahúme",
+   "pt": "que ele defume"
+  },
+  "participio": {
+   "es": "ahumado",
+   "pt": "defumado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aislar",
+   "pt": "isolar"
+  },
+  "presente": {
+   "es": "yo aíslo · él aísla",
+   "pt": "eu isolo · ele isola"
+  },
+  "indefinido": {
+   "es": "él aisló",
+   "pt": "ele isolou"
+  },
+  "imperfecto": {
+   "es": "él aislaba",
+   "pt": "ele isolava"
+  },
+  "futuro": {
+   "es": "él aislará",
+   "pt": "ele isolará"
+  },
+  "subjuntivo": {
+   "es": "que él aísle",
+   "pt": "que ele isole"
+  },
+  "participio": {
+   "es": "aislado",
+   "pt": "isolado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "alentar",
+   "pt": "encorajar • animar"
+  },
+  "presente": {
+   "es": "yo aliento · él alienta",
+   "pt": "eu encorajo · ele encoraja"
+  },
+  "indefinido": {
+   "es": "él alentó",
+   "pt": "ele encorajou"
+  },
+  "imperfecto": {
+   "es": "él alentaba",
+   "pt": "ele encorajava"
+  },
+  "futuro": {
+   "es": "él alentará",
+   "pt": "ele encorajará"
+  },
+  "subjuntivo": {
+   "es": "que él aliente",
+   "pt": "que ele encoraje"
+  },
+  "participio": {
+   "es": "alentado",
+   "pt": "encorajado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "apostar",
+   "pt": "apostar"
+  },
+  "presente": {
+   "es": "yo apuesto · él apuesta",
+   "pt": "eu aposto · ele aposta"
+  },
+  "indefinido": {
+   "es": "él apostó",
+   "pt": "ele apostou"
+  },
+  "imperfecto": {
+   "es": "él apostaba",
+   "pt": "ele apostava"
+  },
+  "futuro": {
+   "es": "él apostará",
+   "pt": "ele apostará"
+  },
+  "subjuntivo": {
+   "es": "que él apueste",
+   "pt": "que ele aposte"
+  },
+  "participio": {
+   "es": "apostado",
+   "pt": "apostado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aprobar",
+   "pt": "aprovar • passar (num exame)"
+  },
+  "presente": {
+   "es": "yo apruebo · él aprueba",
+   "pt": "eu aprovo · ele aprova"
+  },
+  "indefinido": {
+   "es": "él aprobó",
+   "pt": "ele aprovou"
+  },
+  "imperfecto": {
+   "es": "él aprobaba",
+   "pt": "ele aprovava"
+  },
+  "futuro": {
+   "es": "él aprobará",
+   "pt": "ele aprovará"
+  },
+  "subjuntivo": {
+   "es": "que él apruebe",
+   "pt": "que ele aprove"
+  },
+  "participio": {
+   "es": "aprobado",
+   "pt": "aprovado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "arrepentirse",
+   "pt": "arrepender-se"
+  },
+  "presente": {
+   "es": "yo me arrepiento · él se arrepiente",
+   "pt": "eu arrependo-me · ele arrepende-se"
+  },
+  "indefinido": {
+   "es": "él se arrepintió",
+   "pt": "ele arrependeu-se"
+  },
+  "imperfecto": {
+   "es": "él se arrepentía",
+   "pt": "ele arrependia-se"
+  },
+  "futuro": {
+   "es": "él se arrepentirá",
+   "pt": "ele arrepender-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se arrepienta",
+   "pt": "que ele se arrependa"
+  },
+  "participio": {
+   "es": "arrepentido",
+   "pt": "arrependido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "asir",
+   "pt": "agarrar • segurar"
+  },
+  "presente": {
+   "es": "yo asgo · él ase",
+   "pt": "eu agarro · ele agarra"
+  },
+  "indefinido": {
+   "es": "él asió",
+   "pt": "ele agarrou"
+  },
+  "imperfecto": {
+   "es": "él asía",
+   "pt": "ele agarrava"
+  },
+  "futuro": {
+   "es": "él asirá",
+   "pt": "ele agarrará"
+  },
+  "subjuntivo": {
+   "es": "que él asga",
+   "pt": "que ele agarre"
+  },
+  "participio": {
+   "es": "asido",
+   "pt": "agarrado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atravesar",
+   "pt": "atravessar"
+  },
+  "presente": {
+   "es": "yo atravieso · él atraviesa",
+   "pt": "eu atravesso · ele atravessa"
+  },
+  "indefinido": {
+   "es": "él atravesó",
+   "pt": "ele atravessou"
+  },
+  "imperfecto": {
+   "es": "él atravesaba",
+   "pt": "ele atravessava"
+  },
+  "futuro": {
+   "es": "él atravesará",
+   "pt": "ele atravessará"
+  },
+  "subjuntivo": {
+   "es": "que él atraviese",
+   "pt": "que ele atravesse"
+  },
+  "participio": {
+   "es": "atravesado",
+   "pt": "atravessado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aullar",
+   "pt": "uivar"
+  },
+  "presente": {
+   "es": "yo aúllo · él aúlla",
+   "pt": "eu uivo · ele uiva"
+  },
+  "indefinido": {
+   "es": "él aulló",
+   "pt": "ele uivou"
+  },
+  "imperfecto": {
+   "es": "él aullaba",
+   "pt": "ele uivava"
+  },
+  "futuro": {
+   "es": "él aullará",
+   "pt": "ele uivará"
+  },
+  "subjuntivo": {
+   "es": "que él aúlle",
+   "pt": "que ele uive"
+  },
+  "participio": {
+   "es": "aullado",
+   "pt": "uivado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concertar",
+   "pt": "combinar • acordar"
+  },
+  "presente": {
+   "es": "yo concierto · él concierta",
+   "pt": "eu combino · ele combina"
+  },
+  "indefinido": {
+   "es": "él concertó",
+   "pt": "ele combinou"
+  },
+  "imperfecto": {
+   "es": "él concertaba",
+   "pt": "ele combinava"
+  },
+  "futuro": {
+   "es": "él concertará",
+   "pt": "ele combinará"
+  },
+  "subjuntivo": {
+   "es": "que él concierte",
+   "pt": "que ele combine"
+  },
+  "participio": {
+   "es": "concertado",
+   "pt": "combinado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "consolar",
+   "pt": "consolar"
+  },
+  "presente": {
+   "es": "yo consuelo · él consuela",
+   "pt": "eu consolo · ele consola"
+  },
+  "indefinido": {
+   "es": "él consoló",
+   "pt": "ele consolou"
+  },
+  "imperfecto": {
+   "es": "él consolaba",
+   "pt": "ele consolava"
+  },
+  "futuro": {
+   "es": "él consolará",
+   "pt": "ele consolará"
+  },
+  "subjuntivo": {
+   "es": "que él consuele",
+   "pt": "que ele console"
+  },
+  "participio": {
+   "es": "consolado",
+   "pt": "consolado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contener",
+   "pt": "conter"
+  },
+  "presente": {
+   "es": "yo contengo · él contiene",
+   "pt": "eu contenho · ele contém"
+  },
+  "indefinido": {
+   "es": "él contuvo",
+   "pt": "ele conteve"
+  },
+  "imperfecto": {
+   "es": "él contenía",
+   "pt": "ele continha"
+  },
+  "futuro": {
+   "es": "él contendrá",
+   "pt": "ele conterá"
+  },
+  "subjuntivo": {
+   "es": "que él contenga",
+   "pt": "que ele contenha"
+  },
+  "participio": {
+   "es": "contenido",
+   "pt": "contido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contraerse",
+   "pt": "contrair-se"
+  },
+  "presente": {
+   "es": "yo me contraigo · él se contrae",
+   "pt": "eu contraio-me · ele contrai-se"
+  },
+  "indefinido": {
+   "es": "él se contrajo",
+   "pt": "ele contraiu-se"
+  },
+  "imperfecto": {
+   "es": "él se contraía",
+   "pt": "ele contraía-se"
+  },
+  "futuro": {
+   "es": "él se contraerá",
+   "pt": "ele contrair-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se contraiga",
+   "pt": "que ele se contraia"
+  },
+  "participio": {
+   "es": "contraído",
+   "pt": "contraído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contribuir",
+   "pt": "contribuir"
+  },
+  "presente": {
+   "es": "yo contribuyo · él contribuye",
+   "pt": "eu contribuo · ele contribui"
+  },
+  "indefinido": {
+   "es": "él contribuyó",
+   "pt": "ele contribuiu"
+  },
+  "imperfecto": {
+   "es": "él contribuía",
+   "pt": "ele contribuía"
+  },
+  "futuro": {
+   "es": "él contribuirá",
+   "pt": "ele contribuirá"
+  },
+  "subjuntivo": {
+   "es": "que él contribuya",
+   "pt": "que ele contribua"
+  },
+  "participio": {
+   "es": "contribuido",
+   "pt": "contribuído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "corregir",
+   "pt": "corrigir"
+  },
+  "presente": {
+   "es": "yo corrijo · él corrige",
+   "pt": "eu corrijo · ele corrige"
+  },
+  "indefinido": {
+   "es": "él corrigió",
+   "pt": "ele corrigiu"
+  },
+  "imperfecto": {
+   "es": "él corregía",
+   "pt": "ele corrigia"
+  },
+  "futuro": {
+   "es": "él corregirá",
+   "pt": "ele corrigirá"
+  },
+  "subjuntivo": {
+   "es": "que él corrija",
+   "pt": "que ele corrija"
+  },
+  "participio": {
+   "es": "corregido",
+   "pt": "corrigido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cubrir",
+   "pt": "cobrir"
+  },
+  "presente": {
+   "es": "yo cubro · él cubre",
+   "pt": "eu cubro · ele cobre"
+  },
+  "indefinido": {
+   "es": "él cubrió",
+   "pt": "ele cobriu"
+  },
+  "imperfecto": {
+   "es": "él cubría",
+   "pt": "ele cobria"
+  },
+  "futuro": {
+   "es": "él cubrirá",
+   "pt": "ele cobrirá"
+  },
+  "subjuntivo": {
+   "es": "que él cubra",
+   "pt": "que ele cubra"
+  },
+  "participio": {
+   "es": "cubierto",
+   "pt": "coberto"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "defender",
+   "pt": "defender"
+  },
+  "presente": {
+   "es": "yo defiendo · él defiende",
+   "pt": "eu defendo · ele defende"
+  },
+  "indefinido": {
+   "es": "él defendió",
+   "pt": "ele defendeu"
+  },
+  "imperfecto": {
+   "es": "él defendía",
+   "pt": "ele defendia"
+  },
+  "futuro": {
+   "es": "él defenderá",
+   "pt": "ele defenderá"
+  },
+  "subjuntivo": {
+   "es": "que él defienda",
+   "pt": "que ele defenda"
+  },
+  "participio": {
+   "es": "defendido",
+   "pt": "defendido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demoler",
+   "pt": "deitar abaixo • demolir"
+  },
+  "presente": {
+   "es": "yo demuelo · él demuele",
+   "pt": "eu deito abaixo · ele deita abaixo"
+  },
+  "indefinido": {
+   "es": "él demolió",
+   "pt": "ele deitou abaixo"
+  },
+  "imperfecto": {
+   "es": "él demolía",
+   "pt": "ele deitava abaixo"
+  },
+  "futuro": {
+   "es": "él demolerá",
+   "pt": "ele deitará abaixo"
+  },
+  "subjuntivo": {
+   "es": "que él demuela",
+   "pt": "que ele deite abaixo"
+  },
+  "participio": {
+   "es": "demolido",
+   "pt": "deitado abaixo"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demostrar",
+   "pt": "demonstrar • provar"
+  },
+  "presente": {
+   "es": "yo demuestro · él demuestra",
+   "pt": "eu demonstro · ele demonstra"
+  },
+  "indefinido": {
+   "es": "él demostró",
+   "pt": "ele demonstrou"
+  },
+  "imperfecto": {
+   "es": "él demostraba",
+   "pt": "ele demonstrava"
+  },
+  "futuro": {
+   "es": "él demostrará",
+   "pt": "ele demonstrará"
+  },
+  "subjuntivo": {
+   "es": "que él demuestre",
+   "pt": "que ele demonstre"
+  },
+  "participio": {
+   "es": "demostrado",
+   "pt": "demonstrado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "derretirse",
+   "pt": "derreter-se"
+  },
+  "presente": {
+   "es": "yo me derrito · él se derrite",
+   "pt": "eu derreto-me · ele derrete-se"
+  },
+  "indefinido": {
+   "es": "él se derritió",
+   "pt": "ele derreteu-se"
+  },
+  "imperfecto": {
+   "es": "él se derretía",
+   "pt": "ele derretia-se"
+  },
+  "futuro": {
+   "es": "él se derretirá",
+   "pt": "ele derreter-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se derrita",
+   "pt": "que ele se derreta"
+  },
+  "participio": {
+   "es": "derretido",
+   "pt": "derretido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descender",
+   "pt": "descer"
+  },
+  "presente": {
+   "es": "yo desciendo · él desciende",
+   "pt": "eu desço · ele desce"
+  },
+  "indefinido": {
+   "es": "él descendió",
+   "pt": "ele desceu"
+  },
+  "imperfecto": {
+   "es": "él descendía",
+   "pt": "ele descia"
+  },
+  "futuro": {
+   "es": "él descenderá",
+   "pt": "ele descerá"
+  },
+  "subjuntivo": {
+   "es": "que él descienda",
+   "pt": "que ele desça"
+  },
+  "participio": {
+   "es": "descendido",
+   "pt": "descido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenvolverse",
+   "pt": "desembaraçar-se • sair-se bem"
+  },
+  "presente": {
+   "es": "yo me desenvuelvo · él se desenvuelve",
+   "pt": "eu desembaraço-me · ele desembaraça-se"
+  },
+  "indefinido": {
+   "es": "él se desenvolvió",
+   "pt": "ele desembaraçou-se"
+  },
+  "imperfecto": {
+   "es": "él se desenvolvía",
+   "pt": "ele desembaraçava-se"
+  },
+  "futuro": {
+   "es": "él se desenvolverá",
+   "pt": "ele desembaraçar-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se desenvuelva",
+   "pt": "que ele se desembarace"
+  },
+  "participio": {
+   "es": "desenvuelto",
+   "pt": "desembaraçado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "destruir",
+   "pt": "destruir"
+  },
+  "presente": {
+   "es": "yo destruyo · él destruye",
+   "pt": "eu destruo · ele destrói"
+  },
+  "indefinido": {
+   "es": "él destruyó",
+   "pt": "ele destruiu"
+  },
+  "imperfecto": {
+   "es": "él destruía",
+   "pt": "ele destruía"
+  },
+  "futuro": {
+   "es": "él destruirá",
+   "pt": "ele destruirá"
+  },
+  "subjuntivo": {
+   "es": "que él destruya",
+   "pt": "que ele destrua"
+  },
+  "participio": {
+   "es": "destruido",
+   "pt": "destruído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "diferir",
+   "pt": "diferir • adiar"
+  },
+  "presente": {
+   "es": "yo difiero · él difiere",
+   "pt": "eu difiro · ele difere"
+  },
+  "indefinido": {
+   "es": "él difirió",
+   "pt": "ele diferiu"
+  },
+  "imperfecto": {
+   "es": "él difería",
+   "pt": "ele diferia"
+  },
+  "futuro": {
+   "es": "él diferirá",
+   "pt": "ele diferirá"
+  },
+  "subjuntivo": {
+   "es": "que él difiera",
+   "pt": "que ele difira"
+  },
+  "participio": {
+   "es": "diferido",
+   "pt": "diferido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distraer",
+   "pt": "distrair • divertir"
+  },
+  "presente": {
+   "es": "yo distraigo · él distrae",
+   "pt": "eu distraio · ele distrai"
+  },
+  "indefinido": {
+   "es": "él distrajo",
+   "pt": "ele distraiu"
+  },
+  "imperfecto": {
+   "es": "él distraía",
+   "pt": "ele distraía"
+  },
+  "futuro": {
+   "es": "él distraerá",
+   "pt": "ele distrairá"
+  },
+  "subjuntivo": {
+   "es": "que él distraiga",
+   "pt": "que ele distraia"
+  },
+  "participio": {
+   "es": "distraído",
+   "pt": "distraído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distribuir",
+   "pt": "distribuir"
+  },
+  "presente": {
+   "es": "yo distribuyo · él distribuye",
+   "pt": "eu distribuo · ele distribui"
+  },
+  "indefinido": {
+   "es": "él distribuyó",
+   "pt": "ele distribuiu"
+  },
+  "imperfecto": {
+   "es": "él distribuía",
+   "pt": "ele distribuía"
+  },
+  "futuro": {
+   "es": "él distribuirá",
+   "pt": "ele distribuirá"
+  },
+  "subjuntivo": {
+   "es": "que él distribuya",
+   "pt": "que ele distribua"
+  },
+  "participio": {
+   "es": "distribuido",
+   "pt": "distribuído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "divertirse",
+   "pt": "divertir-se"
+  },
+  "presente": {
+   "es": "yo me divierto · él se divierte",
+   "pt": "eu divirto-me · ele diverte-se"
+  },
+  "indefinido": {
+   "es": "él se divirtió",
+   "pt": "ele divertiu-se"
+  },
+  "imperfecto": {
+   "es": "él se divertía",
+   "pt": "ele divertia-se"
+  },
+  "futuro": {
+   "es": "él se divertirá",
+   "pt": "ele divertir-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se divierta",
+   "pt": "que ele se divirta"
+  },
+  "participio": {
+   "es": "divertido",
+   "pt": "divertido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encerrar",
+   "pt": "fechar • encerrar"
+  },
+  "presente": {
+   "es": "yo encierro · él encierra",
+   "pt": "eu fecho · ele fecha"
+  },
+  "indefinido": {
+   "es": "él encerró",
+   "pt": "ele fechou"
+  },
+  "imperfecto": {
+   "es": "él encerraba",
+   "pt": "ele fechava"
+  },
+  "futuro": {
+   "es": "él encerrará",
+   "pt": "ele fechará"
+  },
+  "subjuntivo": {
+   "es": "que él encierre",
+   "pt": "que ele feche"
+  },
+  "participio": {
+   "es": "encerrado",
+   "pt": "fechado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encomendar",
+   "pt": "confiar • encarregar"
+  },
+  "presente": {
+   "es": "yo encomiendo · él encomienda",
+   "pt": "eu confio · ele confia"
+  },
+  "indefinido": {
+   "es": "él encomendó",
+   "pt": "ele confiou"
+  },
+  "imperfecto": {
+   "es": "él encomendaba",
+   "pt": "ele confiava"
+  },
+  "futuro": {
+   "es": "él encomendará",
+   "pt": "ele confiará"
+  },
+  "subjuntivo": {
+   "es": "que él encomiende",
+   "pt": "que ele confie"
+  },
+  "participio": {
+   "es": "encomendado",
+   "pt": "confiado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "enterrar",
+   "pt": "enterrar"
+  },
+  "presente": {
+   "es": "yo entierro · él entierra",
+   "pt": "eu enterro · ele enterra"
+  },
+  "indefinido": {
+   "es": "él enterró",
+   "pt": "ele enterrou"
+  },
+  "imperfecto": {
+   "es": "él enterraba",
+   "pt": "ele enterrava"
+  },
+  "futuro": {
+   "es": "él enterrará",
+   "pt": "ele enterrará"
+  },
+  "subjuntivo": {
+   "es": "que él entierre",
+   "pt": "que ele enterre"
+  },
+  "participio": {
+   "es": "enterrado",
+   "pt": "enterrado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entretener",
+   "pt": "entreter • distrair"
+  },
+  "presente": {
+   "es": "yo entretengo · él entretiene",
+   "pt": "eu entretenho · ele entretém"
+  },
+  "indefinido": {
+   "es": "él entretuvo",
+   "pt": "ele entreteve"
+  },
+  "imperfecto": {
+   "es": "él entretenía",
+   "pt": "ele entretinha"
+  },
+  "futuro": {
+   "es": "él entretendrá",
+   "pt": "ele entreterá"
+  },
+  "subjuntivo": {
+   "es": "que él entretenga",
+   "pt": "que ele entretenha"
+  },
+  "participio": {
+   "es": "entretenido",
+   "pt": "entretido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "envolver",
+   "pt": "embrulhar • envolver"
+  },
+  "presente": {
+   "es": "yo envuelvo · él envuelve",
+   "pt": "eu embrulho · ele embrulha"
+  },
+  "indefinido": {
+   "es": "él envolvió",
+   "pt": "ele embrulhou"
+  },
+  "imperfecto": {
+   "es": "él envolvía",
+   "pt": "ele embrulhava"
+  },
+  "futuro": {
+   "es": "él envolverá",
+   "pt": "ele embrulhará"
+  },
+  "subjuntivo": {
+   "es": "que él envuelva",
+   "pt": "que ele embrulhe"
+  },
+  "participio": {
+   "es": "envuelto",
+   "pt": "embrulhado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esforzarse",
+   "pt": "esforçar-se"
+  },
+  "presente": {
+   "es": "yo me esfuerzo · él se esfuerza",
+   "pt": "eu esforço-me · ele esforça-se"
+  },
+  "indefinido": {
+   "es": "él se esforzó",
+   "pt": "ele esforçou-se"
+  },
+  "imperfecto": {
+   "es": "él se esforzaba",
+   "pt": "ele esforçava-se"
+  },
+  "futuro": {
+   "es": "él se esforzará",
+   "pt": "ele esforçar-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se esfuerce",
+   "pt": "que ele se esforce"
+  },
+  "participio": {
+   "es": "esforzado",
+   "pt": "esforçado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "establecer",
+   "pt": "estabelecer"
+  },
+  "presente": {
+   "es": "yo establezco · él establece",
+   "pt": "eu estabeleço · ele estabelece"
+  },
+  "indefinido": {
+   "es": "él estableció",
+   "pt": "ele estabeleceu"
+  },
+  "imperfecto": {
+   "es": "él establecía",
+   "pt": "ele estabelecia"
+  },
+  "futuro": {
+   "es": "él establecerá",
+   "pt": "ele estabelecerá"
+  },
+  "subjuntivo": {
+   "es": "que él establezca",
+   "pt": "que ele estabeleça"
+  },
+  "participio": {
+   "es": "establecido",
+   "pt": "estabelecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estremecerse",
+   "pt": "estremecer"
+  },
+  "presente": {
+   "es": "yo me estremezco · él se estremece",
+   "pt": "eu estremeço · ele estremece"
+  },
+  "indefinido": {
+   "es": "él se estremeció",
+   "pt": "ele estremeceu"
+  },
+  "imperfecto": {
+   "es": "él se estremecía",
+   "pt": "ele estremecia"
+  },
+  "futuro": {
+   "es": "él se estremecerá",
+   "pt": "ele estremecerá"
+  },
+  "subjuntivo": {
+   "es": "que él se estremezca",
+   "pt": "que ele estremeça"
+  },
+  "participio": {
+   "es": "estremecido",
+   "pt": "estremecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "excluir",
+   "pt": "excluir"
+  },
+  "presente": {
+   "es": "yo excluyo · él excluye",
+   "pt": "eu excluo · ele exclui"
+  },
+  "indefinido": {
+   "es": "él excluyó",
+   "pt": "ele excluiu"
+  },
+  "imperfecto": {
+   "es": "él excluía",
+   "pt": "ele excluía"
+  },
+  "futuro": {
+   "es": "él excluirá",
+   "pt": "ele excluirá"
+  },
+  "subjuntivo": {
+   "es": "que él excluya",
+   "pt": "que ele exclua"
+  },
+  "participio": {
+   "es": "excluido",
+   "pt": "excluído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "expedir",
+   "pt": "emitir • expedir"
+  },
+  "presente": {
+   "es": "yo expido · él expide",
+   "pt": "eu emito · ele emite"
+  },
+  "indefinido": {
+   "es": "él expidió",
+   "pt": "ele emitiu"
+  },
+  "imperfecto": {
+   "es": "él expedía",
+   "pt": "ele emitia"
+  },
+  "futuro": {
+   "es": "él expedirá",
+   "pt": "ele emitirá"
+  },
+  "subjuntivo": {
+   "es": "que él expida",
+   "pt": "que ele emita"
+  },
+  "participio": {
+   "es": "expedido",
+   "pt": "emitido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "exponer",
+   "pt": "expor"
+  },
+  "presente": {
+   "es": "yo expongo · él expone",
+   "pt": "eu exponho · ele expõe"
+  },
+  "indefinido": {
+   "es": "él expuso",
+   "pt": "ele expôs"
+  },
+  "imperfecto": {
+   "es": "él exponía",
+   "pt": "ele expunha"
+  },
+  "futuro": {
+   "es": "él expondrá",
+   "pt": "ele exporá"
+  },
+  "subjuntivo": {
+   "es": "que él exponga",
+   "pt": "que ele exponha"
+  },
+  "participio": {
+   "es": "expuesto",
+   "pt": "exposto"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "extender",
+   "pt": "estender"
+  },
+  "presente": {
+   "es": "yo extiendo · él extiende",
+   "pt": "eu estendo · ele estende"
+  },
+  "indefinido": {
+   "es": "él extendió",
+   "pt": "ele estendeu"
+  },
+  "imperfecto": {
+   "es": "él extendía",
+   "pt": "ele estendia"
+  },
+  "futuro": {
+   "es": "él extenderá",
+   "pt": "ele estenderá"
+  },
+  "subjuntivo": {
+   "es": "que él extienda",
+   "pt": "que ele estenda"
+  },
+  "participio": {
+   "es": "extendido",
+   "pt": "estendido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fluir",
+   "pt": "fluir • correr"
+  },
+  "presente": {
+   "es": "yo fluyo · él fluye",
+   "pt": "eu fluo · ele flui"
+  },
+  "indefinido": {
+   "es": "él fluyó",
+   "pt": "ele fluiu"
+  },
+  "imperfecto": {
+   "es": "él fluía",
+   "pt": "ele fluía"
+  },
+  "futuro": {
+   "es": "él fluirá",
+   "pt": "ele fluirá"
+  },
+  "subjuntivo": {
+   "es": "que él fluya",
+   "pt": "que ele flua"
+  },
+  "participio": {
+   "es": "fluido",
+   "pt": "fluído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fortalecer",
+   "pt": "fortalecer"
+  },
+  "presente": {
+   "es": "yo fortalezco · él fortalece",
+   "pt": "eu fortaleço · ele fortalece"
+  },
+  "indefinido": {
+   "es": "él fortaleció",
+   "pt": "ele fortaleceu"
+  },
+  "imperfecto": {
+   "es": "él fortalecía",
+   "pt": "ele fortalecia"
+  },
+  "futuro": {
+   "es": "él fortalecerá",
+   "pt": "ele fortalecerá"
+  },
+  "subjuntivo": {
+   "es": "que él fortalezca",
+   "pt": "que ele fortaleça"
+  },
+  "participio": {
+   "es": "fortalecido",
+   "pt": "fortalecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gemir",
+   "pt": "gemer"
+  },
+  "presente": {
+   "es": "yo gimo · él gime",
+   "pt": "eu gemo · ele geme"
+  },
+  "indefinido": {
+   "es": "él gimió",
+   "pt": "ele gemeu"
+  },
+  "imperfecto": {
+   "es": "él gemía",
+   "pt": "ele gemia"
+  },
+  "futuro": {
+   "es": "él gemirá",
+   "pt": "ele gemerá"
+  },
+  "subjuntivo": {
+   "es": "que él gima",
+   "pt": "que ele gema"
+  },
+  "participio": {
+   "es": "gemido",
+   "pt": "gemido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gobernar",
+   "pt": "governar"
+  },
+  "presente": {
+   "es": "yo gobierno · él gobierna",
+   "pt": "eu governo · ele governa"
+  },
+  "indefinido": {
+   "es": "él gobernó",
+   "pt": "ele governou"
+  },
+  "imperfecto": {
+   "es": "él gobernaba",
+   "pt": "ele governava"
+  },
+  "futuro": {
+   "es": "él gobernará",
+   "pt": "ele governará"
+  },
+  "subjuntivo": {
+   "es": "que él gobierne",
+   "pt": "que ele governe"
+  },
+  "participio": {
+   "es": "gobernado",
+   "pt": "governado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gruñir",
+   "pt": "rosnar • resmungar"
+  },
+  "presente": {
+   "es": "yo gruño · él gruñe",
+   "pt": "eu rosno · ele rosna"
+  },
+  "indefinido": {
+   "es": "él gruñó",
+   "pt": "ele rosnou"
+  },
+  "imperfecto": {
+   "es": "él gruñía",
+   "pt": "ele rosnava"
+  },
+  "futuro": {
+   "es": "él gruñirá",
+   "pt": "ele rosnará"
+  },
+  "subjuntivo": {
+   "es": "que él gruña",
+   "pt": "que ele rosne"
+  },
+  "participio": {
+   "es": "gruñido",
+   "pt": "rosnado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "herir",
+   "pt": "ferir"
+  },
+  "presente": {
+   "es": "yo hiero · él hiere",
+   "pt": "eu firo · ele fere"
+  },
+  "indefinido": {
+   "es": "él hirió",
+   "pt": "ele feriu"
+  },
+  "imperfecto": {
+   "es": "él hería",
+   "pt": "ele feria"
+  },
+  "futuro": {
+   "es": "él herirá",
+   "pt": "ele ferirá"
+  },
+  "subjuntivo": {
+   "es": "que él hiera",
+   "pt": "que ele fira"
+  },
+  "participio": {
+   "es": "herido",
+   "pt": "ferido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hervir",
+   "pt": "ferver"
+  },
+  "presente": {
+   "es": "yo hiervo · él hierve",
+   "pt": "eu fervo · ele ferve"
+  },
+  "indefinido": {
+   "es": "él hirvió",
+   "pt": "ele ferveu"
+  },
+  "imperfecto": {
+   "es": "él hervía",
+   "pt": "ele fervia"
+  },
+  "futuro": {
+   "es": "él hervirá",
+   "pt": "ele ferverá"
+  },
+  "subjuntivo": {
+   "es": "que él hierva",
+   "pt": "que ele ferva"
+  },
+  "participio": {
+   "es": "hervido",
+   "pt": "fervido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "huir",
+   "pt": "fugir"
+  },
+  "presente": {
+   "es": "yo huyo · él huye",
+   "pt": "eu fujo · ele foge"
+  },
+  "indefinido": {
+   "es": "él huyó",
+   "pt": "ele fugiu"
+  },
+  "imperfecto": {
+   "es": "él huía",
+   "pt": "ele fugia"
+  },
+  "futuro": {
+   "es": "él huirá",
+   "pt": "ele fugirá"
+  },
+  "subjuntivo": {
+   "es": "que él huya",
+   "pt": "que ele fuja"
+  },
+  "participio": {
+   "es": "huido",
+   "pt": "fugido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "impedir",
+   "pt": "impedir"
+  },
+  "presente": {
+   "es": "yo impido · él impide",
+   "pt": "eu impeço · ele impede"
+  },
+  "indefinido": {
+   "es": "él impidió",
+   "pt": "ele impediu"
+  },
+  "imperfecto": {
+   "es": "él impedía",
+   "pt": "ele impedia"
+  },
+  "futuro": {
+   "es": "él impedirá",
+   "pt": "ele impedirá"
+  },
+  "subjuntivo": {
+   "es": "que él impida",
+   "pt": "que ele impeça"
+  },
+  "participio": {
+   "es": "impedido",
+   "pt": "impedido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imprimir",
+   "pt": "imprimir"
+  },
+  "presente": {
+   "es": "yo imprimo · él imprime",
+   "pt": "eu imprimo · ele imprime"
+  },
+  "indefinido": {
+   "es": "él imprimió",
+   "pt": "ele imprimiu"
+  },
+  "imperfecto": {
+   "es": "él imprimía",
+   "pt": "ele imprimia"
+  },
+  "futuro": {
+   "es": "él imprimirá",
+   "pt": "ele imprimirá"
+  },
+  "subjuntivo": {
+   "es": "que él imprima",
+   "pt": "que ele imprima"
+  },
+  "participio": {
+   "es": "impreso / imprimido",
+   "pt": "imprimido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "incluir",
+   "pt": "incluir"
+  },
+  "presente": {
+   "es": "yo incluyo · él incluye",
+   "pt": "eu incluo · ele inclui"
+  },
+  "indefinido": {
+   "es": "él incluyó",
+   "pt": "ele incluiu"
+  },
+  "imperfecto": {
+   "es": "él incluía",
+   "pt": "ele incluía"
+  },
+  "futuro": {
+   "es": "él incluirá",
+   "pt": "ele incluirá"
+  },
+  "subjuntivo": {
+   "es": "que él incluya",
+   "pt": "que ele inclua"
+  },
+  "participio": {
+   "es": "incluido",
+   "pt": "incluído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instituir",
+   "pt": "instituir"
+  },
+  "presente": {
+   "es": "yo instituyo · él instituye",
+   "pt": "eu instituo · ele institui"
+  },
+  "indefinido": {
+   "es": "él instituyó",
+   "pt": "ele instituiu"
+  },
+  "imperfecto": {
+   "es": "él instituía",
+   "pt": "ele instituía"
+  },
+  "futuro": {
+   "es": "él instituirá",
+   "pt": "ele instituirá"
+  },
+  "subjuntivo": {
+   "es": "que él instituya",
+   "pt": "que ele institua"
+  },
+  "participio": {
+   "es": "instituido",
+   "pt": "instituído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instruir",
+   "pt": "instruir"
+  },
+  "presente": {
+   "es": "yo instruyo · él instruye",
+   "pt": "eu instruo · ele instrui"
+  },
+  "indefinido": {
+   "es": "él instruyó",
+   "pt": "ele instruiu"
+  },
+  "imperfecto": {
+   "es": "él instruía",
+   "pt": "ele instruía"
+  },
+  "futuro": {
+   "es": "él instruirá",
+   "pt": "ele instruirá"
+  },
+  "subjuntivo": {
+   "es": "que él instruya",
+   "pt": "que ele instrua"
+  },
+  "participio": {
+   "es": "instruido",
+   "pt": "instruído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "invertir",
+   "pt": "investir"
+  },
+  "presente": {
+   "es": "yo invierto · él invierte",
+   "pt": "eu invisto · ele investe"
+  },
+  "indefinido": {
+   "es": "él invirtió",
+   "pt": "ele investiu"
+  },
+  "imperfecto": {
+   "es": "él invertía",
+   "pt": "ele investia"
+  },
+  "futuro": {
+   "es": "él invertirá",
+   "pt": "ele investirá"
+  },
+  "subjuntivo": {
+   "es": "que él invierta",
+   "pt": "que ele invista"
+  },
+  "participio": {
+   "es": "invertido",
+   "pt": "investido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "moler",
+   "pt": "moer"
+  },
+  "presente": {
+   "es": "yo muelo · él muele",
+   "pt": "eu moo · ele mói"
+  },
+  "indefinido": {
+   "es": "él molió",
+   "pt": "ele moeu"
+  },
+  "imperfecto": {
+   "es": "él molía",
+   "pt": "ele moía"
+  },
+  "futuro": {
+   "es": "él molerá",
+   "pt": "ele moerá"
+  },
+  "subjuntivo": {
+   "es": "que él muela",
+   "pt": "que ele moa"
+  },
+  "participio": {
+   "es": "molido",
+   "pt": "moído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mover",
+   "pt": "mover • mexer"
+  },
+  "presente": {
+   "es": "yo muevo · él mueve",
+   "pt": "eu movo · ele move"
+  },
+  "indefinido": {
+   "es": "él movió",
+   "pt": "ele moveu"
+  },
+  "imperfecto": {
+   "es": "él movía",
+   "pt": "ele movia"
+  },
+  "futuro": {
+   "es": "él moverá",
+   "pt": "ele moverá"
+  },
+  "subjuntivo": {
+   "es": "que él mueva",
+   "pt": "que ele mova"
+  },
+  "participio": {
+   "es": "movido",
+   "pt": "movido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "negarse",
+   "pt": "recusar-se"
+  },
+  "presente": {
+   "es": "yo me niego · él se niega",
+   "pt": "eu recuso-me · ele recusa-se"
+  },
+  "indefinido": {
+   "es": "él se negó",
+   "pt": "ele recusou-se"
+  },
+  "imperfecto": {
+   "es": "él se negaba",
+   "pt": "ele recusava-se"
+  },
+  "futuro": {
+   "es": "él se negará",
+   "pt": "ele recusar-se-á"
+  },
+  "subjuntivo": {
+   "es": "que él se niegue",
+   "pt": "que ele se recuse"
+  },
+  "participio": {
+   "es": "negado",
+   "pt": "recusado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obedecer",
+   "pt": "obedecer"
+  },
+  "presente": {
+   "es": "yo obedezco · él obedece",
+   "pt": "eu obedeço · ele obedece"
+  },
+  "indefinido": {
+   "es": "él obedeció",
+   "pt": "ele obedeceu"
+  },
+  "imperfecto": {
+   "es": "él obedecía",
+   "pt": "ele obedecia"
+  },
+  "futuro": {
+   "es": "él obedecerá",
+   "pt": "ele obedecerá"
+  },
+  "subjuntivo": {
+   "es": "que él obedezca",
+   "pt": "que ele obedeça"
+  },
+  "participio": {
+   "es": "obedecido",
+   "pt": "obedecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obstruir",
+   "pt": "obstruir"
+  },
+  "presente": {
+   "es": "yo obstruyo · él obstruye",
+   "pt": "eu obstruo · ele obstrui"
+  },
+  "indefinido": {
+   "es": "él obstruyó",
+   "pt": "ele obstruiu"
+  },
+  "imperfecto": {
+   "es": "él obstruía",
+   "pt": "ele obstruía"
+  },
+  "futuro": {
+   "es": "él obstruirá",
+   "pt": "ele obstruirá"
+  },
+  "subjuntivo": {
+   "es": "que él obstruya",
+   "pt": "que ele obstrua"
+  },
+  "participio": {
+   "es": "obstruido",
+   "pt": "obstruído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ofrecer",
+   "pt": "oferecer"
+  },
+  "presente": {
+   "es": "yo ofrezco · él ofrece",
+   "pt": "eu ofereço · ele oferece"
+  },
+  "indefinido": {
+   "es": "él ofreció",
+   "pt": "ele ofereceu"
+  },
+  "imperfecto": {
+   "es": "él ofrecía",
+   "pt": "ele oferecia"
+  },
+  "futuro": {
+   "es": "él ofrecerá",
+   "pt": "ele oferecerá"
+  },
+  "subjuntivo": {
+   "es": "que él ofrezca",
+   "pt": "que ele ofereça"
+  },
+  "participio": {
+   "es": "ofrecido",
+   "pt": "oferecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perecer",
+   "pt": "perecer"
+  },
+  "presente": {
+   "es": "yo perezco · él perece",
+   "pt": "eu pereço · ele perece"
+  },
+  "indefinido": {
+   "es": "él pereció",
+   "pt": "ele pereceu"
+  },
+  "imperfecto": {
+   "es": "él perecía",
+   "pt": "ele perecia"
+  },
+  "futuro": {
+   "es": "él perecerá",
+   "pt": "ele perecerá"
+  },
+  "subjuntivo": {
+   "es": "que él perezca",
+   "pt": "que ele pereça"
+  },
+  "participio": {
+   "es": "perecido",
+   "pt": "perecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "permanecer",
+   "pt": "permanecer • ficar"
+  },
+  "presente": {
+   "es": "yo permanezco · él permanece",
+   "pt": "eu permaneço · ele permanece"
+  },
+  "indefinido": {
+   "es": "él permaneció",
+   "pt": "ele permaneceu"
+  },
+  "imperfecto": {
+   "es": "él permanecía",
+   "pt": "ele permanecia"
+  },
+  "futuro": {
+   "es": "él permanecerá",
+   "pt": "ele permanecerá"
+  },
+  "subjuntivo": {
+   "es": "que él permanezca",
+   "pt": "que ele permaneça"
+  },
+  "participio": {
+   "es": "permanecido",
+   "pt": "permanecido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perseguir",
+   "pt": "perseguir"
+  },
+  "presente": {
+   "es": "yo persigo · él persigue",
+   "pt": "eu persigo · ele persegue"
+  },
+  "indefinido": {
+   "es": "él persiguió",
+   "pt": "ele perseguiu"
+  },
+  "imperfecto": {
+   "es": "él perseguía",
+   "pt": "ele perseguia"
+  },
+  "futuro": {
+   "es": "él perseguirá",
+   "pt": "ele perseguirá"
+  },
+  "subjuntivo": {
+   "es": "que él persiga",
+   "pt": "que ele persiga"
+  },
+  "participio": {
+   "es": "perseguido",
+   "pt": "perseguido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "preferir",
+   "pt": "preferir"
+  },
+  "presente": {
+   "es": "yo prefiero · él prefiere",
+   "pt": "eu prefiro · ele prefere"
+  },
+  "indefinido": {
+   "es": "él prefirió",
+   "pt": "ele preferiu"
+  },
+  "imperfecto": {
+   "es": "él prefería",
+   "pt": "ele preferia"
+  },
+  "futuro": {
+   "es": "él preferirá",
+   "pt": "ele preferirá"
+  },
+  "subjuntivo": {
+   "es": "que él prefiera",
+   "pt": "que ele prefira"
+  },
+  "participio": {
+   "es": "preferido",
+   "pt": "preferido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prever",
+   "pt": "prever"
+  },
+  "presente": {
+   "es": "yo preveo · él prevé",
+   "pt": "eu prevejo · ele prevê"
+  },
+  "indefinido": {
+   "es": "él previó",
+   "pt": "ele previu"
+  },
+  "imperfecto": {
+   "es": "él preveía",
+   "pt": "ele previa"
+  },
+  "futuro": {
+   "es": "él preverá",
+   "pt": "ele preverá"
+  },
+  "subjuntivo": {
+   "es": "que él prevea",
+   "pt": "que ele preveja"
+  },
+  "participio": {
+   "es": "previsto",
+   "pt": "previsto"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "producir",
+   "pt": "produzir"
+  },
+  "presente": {
+   "es": "yo produzco · él produce",
+   "pt": "eu produzo · ele produz"
+  },
+  "indefinido": {
+   "es": "él produjo",
+   "pt": "ele produziu"
+  },
+  "imperfecto": {
+   "es": "él producía",
+   "pt": "ele produzia"
+  },
+  "futuro": {
+   "es": "él producirá",
+   "pt": "ele produzirá"
+  },
+  "subjuntivo": {
+   "es": "que él produzca",
+   "pt": "que ele produza"
+  },
+  "participio": {
+   "es": "producido",
+   "pt": "produzido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "promover",
+   "pt": "promover"
+  },
+  "presente": {
+   "es": "yo promuevo · él promueve",
+   "pt": "eu promovo · ele promove"
+  },
+  "indefinido": {
+   "es": "él promovió",
+   "pt": "ele promoveu"
+  },
+  "imperfecto": {
+   "es": "él promovía",
+   "pt": "ele promovia"
+  },
+  "futuro": {
+   "es": "él promoverá",
+   "pt": "ele promoverá"
+  },
+  "subjuntivo": {
+   "es": "que él promueva",
+   "pt": "que ele promova"
+  },
+  "participio": {
+   "es": "promovido",
+   "pt": "promovido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "proponer",
+   "pt": "propor"
+  },
+  "presente": {
+   "es": "yo propongo · él propone",
+   "pt": "eu proponho · ele propõe"
+  },
+  "indefinido": {
+   "es": "él propuso",
+   "pt": "ele propôs"
+  },
+  "imperfecto": {
+   "es": "él proponía",
+   "pt": "ele propunha"
+  },
+  "futuro": {
+   "es": "él propondrá",
+   "pt": "ele proporá"
+  },
+  "subjuntivo": {
+   "es": "que él proponga",
+   "pt": "que ele proponha"
+  },
+  "participio": {
+   "es": "propuesto",
+   "pt": "proposto"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "quebrar",
+   "pt": "partir • falir"
+  },
+  "presente": {
+   "es": "yo quiebro · él quiebra",
+   "pt": "eu parto · ele parte"
+  },
+  "indefinido": {
+   "es": "él quebró",
+   "pt": "ele partiu"
+  },
+  "imperfecto": {
+   "es": "él quebraba",
+   "pt": "ele partia"
+  },
+  "futuro": {
+   "es": "él quebrará",
+   "pt": "ele partirá"
+  },
+  "subjuntivo": {
+   "es": "que él quiebre",
+   "pt": "que ele parta"
+  },
+  "participio": {
+   "es": "quebrado",
+   "pt": "partido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reducir",
+   "pt": "reduzir"
+  },
+  "presente": {
+   "es": "yo reduzco · él reduce",
+   "pt": "eu reduzo · ele reduz"
+  },
+  "indefinido": {
+   "es": "él redujo",
+   "pt": "ele reduziu"
+  },
+  "imperfecto": {
+   "es": "él reducía",
+   "pt": "ele reduzia"
+  },
+  "futuro": {
+   "es": "él reducirá",
+   "pt": "ele reduzirá"
+  },
+  "subjuntivo": {
+   "es": "que él reduzca",
+   "pt": "que ele reduza"
+  },
+  "participio": {
+   "es": "reducido",
+   "pt": "reduzido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reforzar",
+   "pt": "reforçar"
+  },
+  "presente": {
+   "es": "yo refuerzo · él refuerza",
+   "pt": "eu reforço · ele reforça"
+  },
+  "indefinido": {
+   "es": "él reforzó",
+   "pt": "ele reforçou"
+  },
+  "imperfecto": {
+   "es": "él reforzaba",
+   "pt": "ele reforçava"
+  },
+  "futuro": {
+   "es": "él reforzará",
+   "pt": "ele reforçará"
+  },
+  "subjuntivo": {
+   "es": "que él refuerce",
+   "pt": "que ele reforce"
+  },
+  "participio": {
+   "es": "reforzado",
+   "pt": "reforçado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "relucir",
+   "pt": "reluzir • brilhar"
+  },
+  "presente": {
+   "es": "yo reluzco · él reluce",
+   "pt": "eu reluzo · ele reluz"
+  },
+  "indefinido": {
+   "es": "él relució",
+   "pt": "ele reluziu"
+  },
+  "imperfecto": {
+   "es": "él relucía",
+   "pt": "ele reluzia"
+  },
+  "futuro": {
+   "es": "él relucirá",
+   "pt": "ele reluzirá"
+  },
+  "subjuntivo": {
+   "es": "que él reluzca",
+   "pt": "que ele reluza"
+  },
+  "participio": {
+   "es": "relucido",
+   "pt": "reluzido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remendar",
+   "pt": "remendar"
+  },
+  "presente": {
+   "es": "yo remiendo · él remienda",
+   "pt": "eu remendo · ele remenda"
+  },
+  "indefinido": {
+   "es": "él remendó",
+   "pt": "ele remendou"
+  },
+  "imperfecto": {
+   "es": "él remendaba",
+   "pt": "ele remendava"
+  },
+  "futuro": {
+   "es": "él remendará",
+   "pt": "ele remendará"
+  },
+  "subjuntivo": {
+   "es": "que él remiende",
+   "pt": "que ele remende"
+  },
+  "participio": {
+   "es": "remendado",
+   "pt": "remendado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "renovar",
+   "pt": "renovar"
+  },
+  "presente": {
+   "es": "yo renuevo · él renueva",
+   "pt": "eu renovo · ele renova"
+  },
+  "indefinido": {
+   "es": "él renovó",
+   "pt": "ele renovou"
+  },
+  "imperfecto": {
+   "es": "él renovaba",
+   "pt": "ele renovava"
+  },
+  "futuro": {
+   "es": "él renovará",
+   "pt": "ele renovará"
+  },
+  "subjuntivo": {
+   "es": "que él renueve",
+   "pt": "que ele renove"
+  },
+  "participio": {
+   "es": "renovado",
+   "pt": "renovado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reproducir",
+   "pt": "reproduzir"
+  },
+  "presente": {
+   "es": "yo reproduzco · él reproduce",
+   "pt": "eu reproduzo · ele reproduz"
+  },
+  "indefinido": {
+   "es": "él reprodujo",
+   "pt": "ele reproduziu"
+  },
+  "imperfecto": {
+   "es": "él reproducía",
+   "pt": "ele reproduzia"
+  },
+  "futuro": {
+   "es": "él reproducirá",
+   "pt": "ele reproduzirá"
+  },
+  "subjuntivo": {
+   "es": "que él reproduzca",
+   "pt": "que ele reproduza"
+  },
+  "participio": {
+   "es": "reproducido",
+   "pt": "reproduzido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "requerir",
+   "pt": "requerer • exigir"
+  },
+  "presente": {
+   "es": "yo requiero · él requiere",
+   "pt": "eu requeiro · ele requer"
+  },
+  "indefinido": {
+   "es": "él requirió",
+   "pt": "ele requereu"
+  },
+  "imperfecto": {
+   "es": "él requería",
+   "pt": "ele requeria"
+  },
+  "futuro": {
+   "es": "él requerirá",
+   "pt": "ele requererá"
+  },
+  "subjuntivo": {
+   "es": "que él requiera",
+   "pt": "que ele requeira"
+  },
+  "participio": {
+   "es": "requerido",
+   "pt": "requerido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resolver",
+   "pt": "resolver"
+  },
+  "presente": {
+   "es": "yo resuelvo · él resuelve",
+   "pt": "eu resolvo · ele resolve"
+  },
+  "indefinido": {
+   "es": "él resolvió",
+   "pt": "ele resolveu"
+  },
+  "imperfecto": {
+   "es": "él resolvía",
+   "pt": "ele resolvia"
+  },
+  "futuro": {
+   "es": "él resolverá",
+   "pt": "ele resolverá"
+  },
+  "subjuntivo": {
+   "es": "que él resuelva",
+   "pt": "que ele resolva"
+  },
+  "participio": {
+   "es": "resuelto",
+   "pt": "resolvido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resonar",
+   "pt": "ressoar"
+  },
+  "presente": {
+   "es": "yo resueno · él resuena",
+   "pt": "eu ressoo · ele ressoa"
+  },
+  "indefinido": {
+   "es": "él resonó",
+   "pt": "ele ressoou"
+  },
+  "imperfecto": {
+   "es": "él resonaba",
+   "pt": "ele ressoava"
+  },
+  "futuro": {
+   "es": "él resonará",
+   "pt": "ele ressoará"
+  },
+  "subjuntivo": {
+   "es": "que él resuene",
+   "pt": "que ele ressoe"
+  },
+  "participio": {
+   "es": "resonado",
+   "pt": "ressoado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reunir",
+   "pt": "reunir"
+  },
+  "presente": {
+   "es": "yo reúno · él reúne",
+   "pt": "eu reúno · ele reúne"
+  },
+  "indefinido": {
+   "es": "él reunió",
+   "pt": "ele reuniu"
+  },
+  "imperfecto": {
+   "es": "él reunía",
+   "pt": "ele reunia"
+  },
+  "futuro": {
+   "es": "él reunirá",
+   "pt": "ele reunirá"
+  },
+  "subjuntivo": {
+   "es": "que él reúna",
+   "pt": "que ele reúna"
+  },
+  "participio": {
+   "es": "reunido",
+   "pt": "reunido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reñir",
+   "pt": "discutir • repreender"
+  },
+  "presente": {
+   "es": "yo riño · él riñe",
+   "pt": "eu discuto · ele discute"
+  },
+  "indefinido": {
+   "es": "él riñó",
+   "pt": "ele discutiu"
+  },
+  "imperfecto": {
+   "es": "él reñía",
+   "pt": "ele discutia"
+  },
+  "futuro": {
+   "es": "él reñirá",
+   "pt": "ele discutirá"
+  },
+  "subjuntivo": {
+   "es": "que él riña",
+   "pt": "que ele discuta"
+  },
+  "participio": {
+   "es": "reñido",
+   "pt": "discutido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rodar",
+   "pt": "rolar • filmar"
+  },
+  "presente": {
+   "es": "yo ruedo · él rueda",
+   "pt": "eu rolo · ele rola"
+  },
+  "indefinido": {
+   "es": "él rodó",
+   "pt": "ele rolou"
+  },
+  "imperfecto": {
+   "es": "él rodaba",
+   "pt": "ele rolava"
+  },
+  "futuro": {
+   "es": "él rodará",
+   "pt": "ele rolará"
+  },
+  "subjuntivo": {
+   "es": "que él ruede",
+   "pt": "que ele role"
+  },
+  "participio": {
+   "es": "rodado",
+   "pt": "rolado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "roer",
+   "pt": "roer"
+  },
+  "presente": {
+   "es": "yo roo · él roe",
+   "pt": "eu roo · ele rói"
+  },
+  "indefinido": {
+   "es": "él royó",
+   "pt": "ele roeu"
+  },
+  "imperfecto": {
+   "es": "él roía",
+   "pt": "ele roía"
+  },
+  "futuro": {
+   "es": "él roerá",
+   "pt": "ele roerá"
+  },
+  "subjuntivo": {
+   "es": "que él roa",
+   "pt": "que ele roa"
+  },
+  "participio": {
+   "es": "roído",
+   "pt": "roído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "romper",
+   "pt": "partir • rasgar"
+  },
+  "presente": {
+   "es": "yo rompo · él rompe",
+   "pt": "eu parto · ele parte"
+  },
+  "indefinido": {
+   "es": "él rompió",
+   "pt": "ele partiu"
+  },
+  "imperfecto": {
+   "es": "él rompía",
+   "pt": "ele partia"
+  },
+  "futuro": {
+   "es": "él romperá",
+   "pt": "ele partirá"
+  },
+  "subjuntivo": {
+   "es": "que él rompa",
+   "pt": "que ele parta"
+  },
+  "participio": {
+   "es": "roto",
+   "pt": "partido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "satisfacer",
+   "pt": "satisfazer"
+  },
+  "presente": {
+   "es": "yo satisfago · él satisface",
+   "pt": "eu satisfaço · ele satisfaz"
+  },
+  "indefinido": {
+   "es": "él satisfizo",
+   "pt": "ele satisfez"
+  },
+  "imperfecto": {
+   "es": "él satisfacía",
+   "pt": "ele satisfazia"
+  },
+  "futuro": {
+   "es": "él satisfará",
+   "pt": "ele satisfará"
+  },
+  "subjuntivo": {
+   "es": "que él satisfaga",
+   "pt": "que ele satisfaça"
+  },
+  "participio": {
+   "es": "satisfecho",
+   "pt": "satisfeito"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "segar",
+   "pt": "ceifar • cortar"
+  },
+  "presente": {
+   "es": "yo siego · él siega",
+   "pt": "eu ceifo · ele ceifa"
+  },
+  "indefinido": {
+   "es": "él segó",
+   "pt": "ele ceifou"
+  },
+  "imperfecto": {
+   "es": "él segaba",
+   "pt": "ele ceifava"
+  },
+  "futuro": {
+   "es": "él segará",
+   "pt": "ele ceifará"
+  },
+  "subjuntivo": {
+   "es": "que él siegue",
+   "pt": "que ele ceife"
+  },
+  "participio": {
+   "es": "segado",
+   "pt": "ceifado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sembrar",
+   "pt": "semear"
+  },
+  "presente": {
+   "es": "yo siembro · él siembra",
+   "pt": "eu semeio · ele semeia"
+  },
+  "indefinido": {
+   "es": "él sembró",
+   "pt": "ele semeou"
+  },
+  "imperfecto": {
+   "es": "él sembraba",
+   "pt": "ele semeava"
+  },
+  "futuro": {
+   "es": "él sembrará",
+   "pt": "ele semeará"
+  },
+  "subjuntivo": {
+   "es": "que él siembre",
+   "pt": "que ele semeie"
+  },
+  "participio": {
+   "es": "sembrado",
+   "pt": "semeado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sobresalir",
+   "pt": "sobressair"
+  },
+  "presente": {
+   "es": "yo sobresalgo · él sobresale",
+   "pt": "eu sobressaio · ele sobressai"
+  },
+  "indefinido": {
+   "es": "él sobresalió",
+   "pt": "ele sobressaiu"
+  },
+  "imperfecto": {
+   "es": "él sobresalía",
+   "pt": "ele sobressaía"
+  },
+  "futuro": {
+   "es": "él sobresaldrá",
+   "pt": "ele sobressairá"
+  },
+  "subjuntivo": {
+   "es": "que él sobresalga",
+   "pt": "que ele sobressaia"
+  },
+  "participio": {
+   "es": "sobresalido",
+   "pt": "sobressaído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soltar",
+   "pt": "soltar • largar"
+  },
+  "presente": {
+   "es": "yo suelto · él suelta",
+   "pt": "eu solto · ele solta"
+  },
+  "indefinido": {
+   "es": "él soltó",
+   "pt": "ele soltou"
+  },
+  "imperfecto": {
+   "es": "él soltaba",
+   "pt": "ele soltava"
+  },
+  "futuro": {
+   "es": "él soltará",
+   "pt": "ele soltará"
+  },
+  "subjuntivo": {
+   "es": "que él suelte",
+   "pt": "que ele solte"
+  },
+  "participio": {
+   "es": "soltado",
+   "pt": "soltado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sugerir",
+   "pt": "sugerir"
+  },
+  "presente": {
+   "es": "yo sugiero · él sugiere",
+   "pt": "eu sugiro · ele sugere"
+  },
+  "indefinido": {
+   "es": "él sugirió",
+   "pt": "ele sugeriu"
+  },
+  "imperfecto": {
+   "es": "él sugería",
+   "pt": "ele sugeria"
+  },
+  "futuro": {
+   "es": "él sugerirá",
+   "pt": "ele sugerirá"
+  },
+  "subjuntivo": {
+   "es": "que él sugiera",
+   "pt": "que ele sugira"
+  },
+  "participio": {
+   "es": "sugerido",
+   "pt": "sugerido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "suscribirse",
+   "pt": "subscrever • inscrever-se"
+  },
+  "presente": {
+   "es": "yo me suscribo · él se suscribe",
+   "pt": "eu subscrevo · ele subscreve"
+  },
+  "indefinido": {
+   "es": "él se suscribió",
+   "pt": "ele subscreveu"
+  },
+  "imperfecto": {
+   "es": "él se suscribía",
+   "pt": "ele subscrevia"
+  },
+  "futuro": {
+   "es": "él se suscribirá",
+   "pt": "ele subscreverá"
+  },
+  "subjuntivo": {
+   "es": "que él se suscriba",
+   "pt": "que ele subscreva"
+  },
+  "participio": {
+   "es": "suscrito",
+   "pt": "subscrito"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sustituir",
+   "pt": "substituir"
+  },
+  "presente": {
+   "es": "yo sustituyo · él sustituye",
+   "pt": "eu substituo · ele substitui"
+  },
+  "indefinido": {
+   "es": "él sustituyó",
+   "pt": "ele substituiu"
+  },
+  "imperfecto": {
+   "es": "él sustituía",
+   "pt": "ele substituía"
+  },
+  "futuro": {
+   "es": "él sustituirá",
+   "pt": "ele substituirá"
+  },
+  "subjuntivo": {
+   "es": "que él sustituya",
+   "pt": "que ele substitua"
+  },
+  "participio": {
+   "es": "sustituido",
+   "pt": "substituído"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "temblar",
+   "pt": "tremer"
+  },
+  "presente": {
+   "es": "yo tiemblo · él tiembla",
+   "pt": "eu tremo · ele treme"
+  },
+  "indefinido": {
+   "es": "él tembló",
+   "pt": "ele tremeu"
+  },
+  "imperfecto": {
+   "es": "él temblaba",
+   "pt": "ele tremia"
+  },
+  "futuro": {
+   "es": "él temblará",
+   "pt": "ele tremerá"
+  },
+  "subjuntivo": {
+   "es": "que él tiemble",
+   "pt": "que ele trema"
+  },
+  "participio": {
+   "es": "temblado",
+   "pt": "tremido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tentar",
+   "pt": "tentar • seduzir"
+  },
+  "presente": {
+   "es": "yo tiento · él tienta",
+   "pt": "eu tento · ele tenta"
+  },
+  "indefinido": {
+   "es": "él tentó",
+   "pt": "ele tentou"
+  },
+  "imperfecto": {
+   "es": "él tentaba",
+   "pt": "ele tentava"
+  },
+  "futuro": {
+   "es": "él tentará",
+   "pt": "ele tentará"
+  },
+  "subjuntivo": {
+   "es": "que él tiente",
+   "pt": "que ele tente"
+  },
+  "participio": {
+   "es": "tentado",
+   "pt": "tentado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "torcer",
+   "pt": "torcer • virar"
+  },
+  "presente": {
+   "es": "yo tuerzo · él tuerce",
+   "pt": "eu torço · ele torce"
+  },
+  "indefinido": {
+   "es": "él torció",
+   "pt": "ele torceu"
+  },
+  "imperfecto": {
+   "es": "él torcía",
+   "pt": "ele torcia"
+  },
+  "futuro": {
+   "es": "él torcerá",
+   "pt": "ele torcerá"
+  },
+  "subjuntivo": {
+   "es": "que él tuerza",
+   "pt": "que ele torça"
+  },
+  "participio": {
+   "es": "torcido",
+   "pt": "torcido"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tostar",
+   "pt": "torrar • tostar"
+  },
+  "presente": {
+   "es": "yo tuesto · él tuesta",
+   "pt": "eu torro · ele torra"
+  },
+  "indefinido": {
+   "es": "él tostó",
+   "pt": "ele torrou"
+  },
+  "imperfecto": {
+   "es": "él tostaba",
+   "pt": "ele torrava"
+  },
+  "futuro": {
+   "es": "él tostará",
+   "pt": "ele torrará"
+  },
+  "subjuntivo": {
+   "es": "que él tueste",
+   "pt": "que ele torre"
+  },
+  "participio": {
+   "es": "tostado",
+   "pt": "torrado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tropezar",
+   "pt": "tropeçar"
+  },
+  "presente": {
+   "es": "yo tropiezo · él tropieza",
+   "pt": "eu tropeço · ele tropeça"
+  },
+  "indefinido": {
+   "es": "él tropezó",
+   "pt": "ele tropeçou"
+  },
+  "imperfecto": {
+   "es": "él tropezaba",
+   "pt": "ele tropeçava"
+  },
+  "futuro": {
+   "es": "él tropezará",
+   "pt": "ele tropeçará"
+  },
+  "subjuntivo": {
+   "es": "que él tropiece",
+   "pt": "que ele tropece"
+  },
+  "participio": {
+   "es": "tropezado",
+   "pt": "tropeçado"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volcar",
+   "pt": "tombar • virar"
+  },
+  "presente": {
+   "es": "yo vuelco · él vuelca",
+   "pt": "eu tombo · ele tomba"
+  },
+  "indefinido": {
+   "es": "él volcó",
+   "pt": "ele tombou"
+  },
+  "imperfecto": {
+   "es": "él volcaba",
+   "pt": "ele tombava"
+  },
+  "futuro": {
+   "es": "él volcará",
+   "pt": "ele tombará"
+  },
+  "subjuntivo": {
+   "es": "que él vuelque",
+   "pt": "que ele tombe"
+  },
+  "participio": {
+   "es": "volcado",
+   "pt": "tombado"
+  }
+ }
+]
