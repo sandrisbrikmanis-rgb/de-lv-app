@@ -1,4 +1,4 @@
-# Spāņu kurss — 4. posms FR (franču kā izejas valoda) — GAIDA APSTIPRINĀJUMU
+# Spāņu kurss — 4. posms FR (franču kā izejas valoda) — PABEIGTS 2026-12-10 (lietotājs 17:17: „Piekritu”)
 
 - Lietotājs 2026-12-10 16:56: „Sāc 4. posmu nākamajai valodai — FR”. FR = 30. izejas valoda; atlikušas SQ, LB.
 - Avoti: PONS ES–DE (X - Orbiglot), Hunspell fr_FR (LibreOffice + spylls), CNRTL/TLFi no čaulas (`curl -sL https://www.cnrtl.fr/definition/<vārds>`; jaunais formāts — JSON `"header":{"form":…}`, skripts /home/claude/cnrtl.sh), FranceTerme/OQLF (WebSearch), verbecc fr. Nav pieejami no čaulas: Larousse, fr.wiktionary, Académie, le-conjugueur.
@@ -8,5 +8,6 @@
 - Normas lēmumi: b1:3509 subir a la red — „téléverser” (OQLF, Kvebeka) aizstāts ar „mettre en ligne • télécharger vers un serveur” (FranceTerme); c1:469 „autogouvernement” nav TLFi → „autonomie gouvernementale”. CNRTL pārbaudīti: défleurir, coresponsable, souffreteux, tasseau, vélivole, criailler, sélect, dévoyer.
 - Teikumi `teikumi-labojumi.tsv`: 44 (40 precizēti pēc spāņu teikuma, 4 — spāņu teikumam divi varianti); pārējie 752 = data/fr/sentences.js.
 - Darbības vārdi `verbi.tsv` → `verbi.json` (210, 0 kļūdu, Hunspell 0); spec `verbs/spec-fr.tsv`, ģenerators `tools/gen_verbs_verbecc.py` (pievienots FR zars). Stils kā data/fr/verbs.js: „j'écris · il écrit”, passé simple „il écrivit”, „il écrivait”, „il écrira”, „qu'il écrive”, „écrit”; atgriezeniskie „je m'assieds · il s'assied”, „il s'assit”, „qu'il s'asseye”. Ar roku: haber „j'ai (+ participe) · il y a”, llover/nevar bezpersonas, doler „cela lui fait mal”, avergonzarse „avoir honte”, despedirse „prendre congé”, aullar „je hurle” (h aspiré), dissoudre/distraire — passé simple nav (defektīvi) → „il a dissous”, „il a distrait”.
-- Pārbaudes lapas „Spanu kurss FR glosu labojumi.html”, „Spanu darbibas vardi un teikumi FR.html” — nosūtītas lietotājam 2026-12-10.
+- Pārbaudes lapas „Spanu kurss FR glosu labojumi.html”, „Spanu darbibas vardi un teikumi FR.html” — nosūtītas lietotājam 2026-12-10, apstiprinātas 17:17.
 - Nākamā valoda: SQ (sq_AL Hunspell — pārbaudīt LibreOffice repo; formas ar roku).
+- Pabeigtas izejas valodas (30): LV, EN, DE, RU, UK, PL, CS, SK, HR, SR, BS, SL, BG, MK, GR, TR, FI, SV, DA, NB, NN, NL, IS, LT, ET, HU, RO, PT, IT, FR. Atlikušas 2: SQ, LB.
