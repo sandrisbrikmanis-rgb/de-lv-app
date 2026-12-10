@@ -80,6 +80,10 @@ def toks(t):
     return WORD.findall(t or '')
 
 
+def nwhole(text, term):
+    return len(re.findall(r'(?<![^\W\d_])' + re.escape(term) + r'(?![^\W\d_])', text or ''))
+
+
 def whole(text, term):
     return re.search(r'(?<![^\W\d_])' + re.escape(term) + r'(?![^\W\d_])', text) is not None
 
@@ -183,7 +187,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 R('E', f'{k}: netulkots (= LV): {t[:70]}')
             bad_l = {ch for ch in t if (ch in LV_LETTERS or ch in DE_LETTERS) and ch not in cfg['letters']}
             if bad_l: R('E', f'{k}: LV/DE burti {"".join(sorted(bad_l))}: {t[:70]}')
-            lvs = [w for w in toks(t) if w.lower() in LV_WORDS and w.lower() not in S and not SP(w)]
+            lvs = [w for w in toks(t) if w.lower() in LV_WORDS and w.lower() not in S and not SP(w) and not ES(w)]
             if lvs: R('E', f'{k}: LV vārdi {lvs}')
             if '„' in t and '„' not in cfg['quotes']: R('W', f'{k}: pēdiņas „ (jābūt {cfg["quotes"]})')
             if re.search(cfg['lvname'], t): R('W', f'{k}: min latviešu valodu: {t[:80]}')
@@ -192,7 +196,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 R('W', f'{k}: garums {len(t)}/{len(lt)}: {t[:70]}')
             # Hunspell: mērķvalodas vārds vai spāņu vārds no kartītes / LV teksta
             lv_es = {w.lower() for w in toks(lt) if ES(w)}
-            unk = [w for w in toks(t) if not SP(w) and w.lower() not in S and w.lower() not in lv_es]
+            lv_same = set(toks(lt))  # burtiski no LV teksta (spāņu kļūdainās formas, zilbes) — LV vārdus ķer LV burtu/vārdu pārbaude
+            unk = [w for w in toks(t) if not SP(w) and w.lower() not in S and w.lower() not in lv_es and w not in lv_same]
             if unk: R('W', f'{k}: Hunspell {l} nepazīst {unk}')
             # spāņu vārdi no LV teksta jāpatur
             lost = [w for w in toks(lt) if len(w) > 3 and w.lower() in S and not SP(w) and not whole(t, w)]
@@ -205,7 +210,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
         # 4. akcenti
         A = c.get('sectionAccents')
         if not isinstance(A, dict): R('E', 'nav sectionAccents'); continue
-        def acc_check(where, rules, text, allowed):
+        def acc_check(where, rules, text, allowed, src=None):
             if rules in (None, {}): return
             if not isinstance(rules, dict): R('E', f'{where}: akcenti nav objekts'); return
             for col, terms in rules.items():
@@ -218,6 +223,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     if col in ('blue', 'green'):
                         nes = [w for w in tw if w.lower() not in S and not ES(w)]
                         if nes: R('E', f'{where}.{col}: „{term}” nav spāņu ({nes})')
+                        elif all(SP(w) for w in tw) and src is not None and nwhole(text, term) > nwhole(src, term):
+                            R('W', f'{where}.{col}: „{term}” ir arī {l} vārds un tekstā ir biežāk nekā LV — vai neiekrāso {l} vārdu?')
                     if col == 'purple':
                         if all(w.lower() in S for w in tw) and not all(SP(w) for w in tw):
                             R('E', f'{where}.purple: „{term}” ir spāņu, nevis {l}')
@@ -243,7 +250,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     acc_check(w + '.meaning', r.get('meaning'), c['comparison'][i]['meaning'], {'purple'})
                     if not (r.get('meaning') or {}).get('purple'): R('W', f'{w}.meaning: nav violetā akcenta')
                 else:
-                    acc_check(w, r, c[sec][i], {'blue', 'green', 'purple'})
+                    acc_check(w, r, c[sec][i], {'blue', 'green', 'purple'}, L[sec][i])
     return tc
 
 
