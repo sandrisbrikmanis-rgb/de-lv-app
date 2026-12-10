@@ -1,0 +1,6302 @@
+[
+ {
+  "infinitivo": {
+   "es": "haber",
+   "is": "að hafa (hjálparsögn) • að vera til (það er)"
+  },
+  "presente": {
+   "es": "yo he · él hay",
+   "is": "ég hef (+ lýsingarháttur þátíðar) · það er"
+  },
+  "indefinido": {
+   "es": "él hubo",
+   "is": "það var"
+  },
+  "imperfecto": {
+   "es": "él había",
+   "is": "það var"
+  },
+  "futuro": {
+   "es": "él habrá",
+   "is": "það mun vera"
+  },
+  "subjuntivo": {
+   "es": "que él haya",
+   "is": "að það sé"
+  },
+  "participio": {
+   "es": "habido",
+   "is": "haft"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abrir",
+   "is": "að opna"
+  },
+  "presente": {
+   "es": "yo abro · él abre",
+   "is": "ég opna · hann opnar"
+  },
+  "indefinido": {
+   "es": "él abrió",
+   "is": "hann opnaði"
+  },
+  "imperfecto": {
+   "es": "él abría",
+   "is": "hann var að opna"
+  },
+  "futuro": {
+   "es": "él abrirá",
+   "is": "hann mun opna"
+  },
+  "subjuntivo": {
+   "es": "que él abra",
+   "is": "að hann opni"
+  },
+  "participio": {
+   "es": "abierto",
+   "is": "opnað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "agradecer",
+   "is": "að þakka • að vera þakklátur fyrir"
+  },
+  "presente": {
+   "es": "yo agradezco · él agradece",
+   "is": "ég þakka · hann þakkar"
+  },
+  "indefinido": {
+   "es": "él agradeció",
+   "is": "hann þakkaði"
+  },
+  "imperfecto": {
+   "es": "él agradecía",
+   "is": "hann var að þakka"
+  },
+  "futuro": {
+   "es": "él agradecerá",
+   "is": "hann mun þakka"
+  },
+  "subjuntivo": {
+   "es": "que él agradezca",
+   "is": "að hann þakki"
+  },
+  "participio": {
+   "es": "agradecido",
+   "is": "þakkað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cerrar",
+   "is": "að loka"
+  },
+  "presente": {
+   "es": "yo cierro · él cierra",
+   "is": "ég loka · hann lokar"
+  },
+  "indefinido": {
+   "es": "él cerró",
+   "is": "hann lokaði"
+  },
+  "imperfecto": {
+   "es": "él cerraba",
+   "is": "hann var að loka"
+  },
+  "futuro": {
+   "es": "él cerrará",
+   "is": "hann mun loka"
+  },
+  "subjuntivo": {
+   "es": "que él cierre",
+   "is": "að hann loki"
+  },
+  "participio": {
+   "es": "cerrado",
+   "is": "lokað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comenzar",
+   "is": "að byrja • að hefja"
+  },
+  "presente": {
+   "es": "yo comienzo · él comienza",
+   "is": "ég byrja · hann byrjar"
+  },
+  "indefinido": {
+   "es": "él comenzó",
+   "is": "hann byrjaði"
+  },
+  "imperfecto": {
+   "es": "él comenzaba",
+   "is": "hann var að byrja"
+  },
+  "futuro": {
+   "es": "él comenzará",
+   "is": "hann mun byrja"
+  },
+  "subjuntivo": {
+   "es": "que él comience",
+   "is": "að hann byrji"
+  },
+  "participio": {
+   "es": "comenzado",
+   "is": "byrjað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comer",
+   "is": "að borða"
+  },
+  "presente": {
+   "es": "yo como · él come",
+   "is": "ég borða · hann borðar"
+  },
+  "indefinido": {
+   "es": "él comió",
+   "is": "hann borðaði"
+  },
+  "imperfecto": {
+   "es": "él comía",
+   "is": "hann var að borða"
+  },
+  "futuro": {
+   "es": "él comerá",
+   "is": "hann mun borða"
+  },
+  "subjuntivo": {
+   "es": "que él coma",
+   "is": "að hann borði"
+  },
+  "participio": {
+   "es": "comido",
+   "is": "borðað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conocer",
+   "is": "að þekkja • að kynnast"
+  },
+  "presente": {
+   "es": "yo conozco · él conoce",
+   "is": "ég þekki · hann þekkir"
+  },
+  "indefinido": {
+   "es": "él conoció",
+   "is": "hann kynntist"
+  },
+  "imperfecto": {
+   "es": "él conocía",
+   "is": "hann þekkti"
+  },
+  "futuro": {
+   "es": "él conocerá",
+   "is": "hann mun þekkja"
+  },
+  "subjuntivo": {
+   "es": "que él conozca",
+   "is": "að hann þekki"
+  },
+  "participio": {
+   "es": "conocido",
+   "is": "þekkt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conseguir",
+   "is": "að fá • að ná"
+  },
+  "presente": {
+   "es": "yo consigo · él consigue",
+   "is": "ég fæ · hann fær"
+  },
+  "indefinido": {
+   "es": "él consiguió",
+   "is": "hann fékk"
+  },
+  "imperfecto": {
+   "es": "él conseguía",
+   "is": "hann fékk"
+  },
+  "futuro": {
+   "es": "él conseguirá",
+   "is": "hann mun fá"
+  },
+  "subjuntivo": {
+   "es": "que él consiga",
+   "is": "að hann fái"
+  },
+  "participio": {
+   "es": "conseguido",
+   "is": "fengið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "costar",
+   "is": "að kosta"
+  },
+  "presente": {
+   "es": "yo cuesto · él cuesta",
+   "is": "ég kosta · það kostar"
+  },
+  "indefinido": {
+   "es": "él costó",
+   "is": "það kostaði"
+  },
+  "imperfecto": {
+   "es": "él costaba",
+   "is": "það kostaði"
+  },
+  "futuro": {
+   "es": "él costará",
+   "is": "það mun kosta"
+  },
+  "subjuntivo": {
+   "es": "que él cueste",
+   "is": "að það kosti"
+  },
+  "participio": {
+   "es": "costado",
+   "is": "kostað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "creer",
+   "is": "að trúa • að halda"
+  },
+  "presente": {
+   "es": "yo creo · él cree",
+   "is": "ég trúi · hann trúir"
+  },
+  "indefinido": {
+   "es": "él creyó",
+   "is": "hann trúði"
+  },
+  "imperfecto": {
+   "es": "él creía",
+   "is": "hann trúði"
+  },
+  "futuro": {
+   "es": "él creerá",
+   "is": "hann mun trúa"
+  },
+  "subjuntivo": {
+   "es": "que él crea",
+   "is": "að hann trúi"
+  },
+  "participio": {
+   "es": "creído",
+   "is": "trúað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dar",
+   "is": "að gefa"
+  },
+  "presente": {
+   "es": "yo doy · él da",
+   "is": "ég gef · hann gefur"
+  },
+  "indefinido": {
+   "es": "él dio",
+   "is": "hann gaf"
+  },
+  "imperfecto": {
+   "es": "él daba",
+   "is": "hann var að gefa"
+  },
+  "futuro": {
+   "es": "él dará",
+   "is": "hann mun gefa"
+  },
+  "subjuntivo": {
+   "es": "que él dé",
+   "is": "að hann gefi"
+  },
+  "participio": {
+   "es": "dado",
+   "is": "gefið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "decir",
+   "is": "að segja"
+  },
+  "presente": {
+   "es": "yo digo · él dice",
+   "is": "ég segi · hann segir"
+  },
+  "indefinido": {
+   "es": "él dijo",
+   "is": "hann sagði"
+  },
+  "imperfecto": {
+   "es": "él decía",
+   "is": "hann var að segja"
+  },
+  "futuro": {
+   "es": "él dirá",
+   "is": "hann mun segja"
+  },
+  "subjuntivo": {
+   "es": "que él diga",
+   "is": "að hann segi"
+  },
+  "participio": {
+   "es": "dicho",
+   "is": "sagt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dormir",
+   "is": "að sofa"
+  },
+  "presente": {
+   "es": "yo duermo · él duerme",
+   "is": "ég sef · hann sefur"
+  },
+  "indefinido": {
+   "es": "él durmió",
+   "is": "hann svaf"
+  },
+  "imperfecto": {
+   "es": "él dormía",
+   "is": "hann var að sofa"
+  },
+  "futuro": {
+   "es": "él dormirá",
+   "is": "hann mun sofa"
+  },
+  "subjuntivo": {
+   "es": "que él duerma",
+   "is": "að hann sofi"
+  },
+  "participio": {
+   "es": "dormido",
+   "is": "sofið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "empezar",
+   "is": "að byrja • að hefja"
+  },
+  "presente": {
+   "es": "yo empiezo · él empieza",
+   "is": "ég byrja · hann byrjar"
+  },
+  "indefinido": {
+   "es": "él empezó",
+   "is": "hann byrjaði"
+  },
+  "imperfecto": {
+   "es": "él empezaba",
+   "is": "hann var að byrja"
+  },
+  "futuro": {
+   "es": "él empezará",
+   "is": "hann mun byrja"
+  },
+  "subjuntivo": {
+   "es": "que él empiece",
+   "is": "að hann byrji"
+  },
+  "participio": {
+   "es": "empezado",
+   "is": "byrjað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encontrar",
+   "is": "að finna • að hitta"
+  },
+  "presente": {
+   "es": "yo encuentro · él encuentra",
+   "is": "ég finn · hann finnur"
+  },
+  "indefinido": {
+   "es": "él encontró",
+   "is": "hann fann"
+  },
+  "imperfecto": {
+   "es": "él encontraba",
+   "is": "hann var að finna"
+  },
+  "futuro": {
+   "es": "él encontrará",
+   "is": "hann mun finna"
+  },
+  "subjuntivo": {
+   "es": "que él encuentre",
+   "is": "að hann finni"
+  },
+  "participio": {
+   "es": "encontrado",
+   "is": "fundið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entender",
+   "is": "að skilja"
+  },
+  "presente": {
+   "es": "yo entiendo · él entiende",
+   "is": "ég skil · hann skilur"
+  },
+  "indefinido": {
+   "es": "él entendió",
+   "is": "hann skildi"
+  },
+  "imperfecto": {
+   "es": "él entendía",
+   "is": "hann skildi"
+  },
+  "futuro": {
+   "es": "él entenderá",
+   "is": "hann mun skilja"
+  },
+  "subjuntivo": {
+   "es": "que él entienda",
+   "is": "að hann skilji"
+  },
+  "participio": {
+   "es": "entendido",
+   "is": "skilið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "escribir",
+   "is": "að skrifa"
+  },
+  "presente": {
+   "es": "yo escribo · él escribe",
+   "is": "ég skrifa · hann skrifar"
+  },
+  "indefinido": {
+   "es": "él escribió",
+   "is": "hann skrifaði"
+  },
+  "imperfecto": {
+   "es": "él escribía",
+   "is": "hann var að skrifa"
+  },
+  "futuro": {
+   "es": "él escribirá",
+   "is": "hann mun skrifa"
+  },
+  "subjuntivo": {
+   "es": "que él escriba",
+   "is": "að hann skrifi"
+  },
+  "participio": {
+   "es": "escrito",
+   "is": "skrifað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estar",
+   "is": "að vera (staður, ástand)"
+  },
+  "presente": {
+   "es": "yo estoy · él está",
+   "is": "ég er · hann er"
+  },
+  "indefinido": {
+   "es": "él estuvo",
+   "is": "hann var"
+  },
+  "imperfecto": {
+   "es": "él estaba",
+   "is": "hann var"
+  },
+  "futuro": {
+   "es": "él estará",
+   "is": "hann mun vera"
+  },
+  "subjuntivo": {
+   "es": "que él esté",
+   "is": "að hann sé"
+  },
+  "participio": {
+   "es": "estado",
+   "is": "verið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hablar",
+   "is": "að tala"
+  },
+  "presente": {
+   "es": "yo hablo · él habla",
+   "is": "ég tala · hann talar"
+  },
+  "indefinido": {
+   "es": "él habló",
+   "is": "hann talaði"
+  },
+  "imperfecto": {
+   "es": "él hablaba",
+   "is": "hann var að tala"
+  },
+  "futuro": {
+   "es": "él hablará",
+   "is": "hann mun tala"
+  },
+  "subjuntivo": {
+   "es": "que él hable",
+   "is": "að hann tali"
+  },
+  "participio": {
+   "es": "hablado",
+   "is": "talað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hacer",
+   "is": "að gera • að búa til"
+  },
+  "presente": {
+   "es": "yo hago · él hace",
+   "is": "ég geri · hann gerir"
+  },
+  "indefinido": {
+   "es": "él hizo",
+   "is": "hann gerði"
+  },
+  "imperfecto": {
+   "es": "él hacía",
+   "is": "hann var að gera"
+  },
+  "futuro": {
+   "es": "él hará",
+   "is": "hann mun gera"
+  },
+  "subjuntivo": {
+   "es": "que él haga",
+   "is": "að hann geri"
+  },
+  "participio": {
+   "es": "hecho",
+   "is": "gert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ir",
+   "is": "að fara"
+  },
+  "presente": {
+   "es": "yo voy · él va",
+   "is": "ég fer · hann fer"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "is": "hann fór"
+  },
+  "imperfecto": {
+   "es": "él iba",
+   "is": "hann var að fara"
+  },
+  "futuro": {
+   "es": "él irá",
+   "is": "hann mun fara"
+  },
+  "subjuntivo": {
+   "es": "que él vaya",
+   "is": "að hann fari"
+  },
+  "participio": {
+   "es": "ido",
+   "is": "farið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "jugar",
+   "is": "að spila • að leika"
+  },
+  "presente": {
+   "es": "yo juego · él juega",
+   "is": "ég spila · hann spilar"
+  },
+  "indefinido": {
+   "es": "él jugó",
+   "is": "hann spilaði"
+  },
+  "imperfecto": {
+   "es": "él jugaba",
+   "is": "hann var að spila"
+  },
+  "futuro": {
+   "es": "él jugará",
+   "is": "hann mun spila"
+  },
+  "subjuntivo": {
+   "es": "que él juegue",
+   "is": "að hann spili"
+  },
+  "participio": {
+   "es": "jugado",
+   "is": "spilað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "leer",
+   "is": "að lesa"
+  },
+  "presente": {
+   "es": "yo leo · él lee",
+   "is": "ég les · hann les"
+  },
+  "indefinido": {
+   "es": "él leyó",
+   "is": "hann las"
+  },
+  "imperfecto": {
+   "es": "él leía",
+   "is": "hann var að lesa"
+  },
+  "futuro": {
+   "es": "él leerá",
+   "is": "hann mun lesa"
+  },
+  "subjuntivo": {
+   "es": "que él lea",
+   "is": "að hann lesi"
+  },
+  "participio": {
+   "es": "leído",
+   "is": "lesið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "llover",
+   "is": "að rigna"
+  },
+  "presente": {
+   "es": "llueve",
+   "is": "það rignir"
+  },
+  "indefinido": {
+   "es": "llovió",
+   "is": "það rigndi"
+  },
+  "imperfecto": {
+   "es": "llovía",
+   "is": "það rigndi"
+  },
+  "futuro": {
+   "es": "lloverá",
+   "is": "það mun rigna"
+  },
+  "subjuntivo": {
+   "es": "que llueva",
+   "is": "að það rigni"
+  },
+  "participio": {
+   "es": "llovido",
+   "is": "rignt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "nevar",
+   "is": "að snjóa"
+  },
+  "presente": {
+   "es": "nieva",
+   "is": "það snjóar"
+  },
+  "indefinido": {
+   "es": "nevó",
+   "is": "það snjóaði"
+  },
+  "imperfecto": {
+   "es": "nevaba",
+   "is": "það snjóaði"
+  },
+  "futuro": {
+   "es": "nevará",
+   "is": "það mun snjóa"
+  },
+  "subjuntivo": {
+   "es": "que nieve",
+   "is": "að það snjói"
+  },
+  "participio": {
+   "es": "nevado",
+   "is": "snjóað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oír",
+   "is": "að heyra"
+  },
+  "presente": {
+   "es": "yo oigo · él oye",
+   "is": "ég heyri · hann heyrir"
+  },
+  "indefinido": {
+   "es": "él oyó",
+   "is": "hann heyrði"
+  },
+  "imperfecto": {
+   "es": "él oía",
+   "is": "hann heyrði"
+  },
+  "futuro": {
+   "es": "él oirá",
+   "is": "hann mun heyra"
+  },
+  "subjuntivo": {
+   "es": "que él oiga",
+   "is": "að hann heyri"
+  },
+  "participio": {
+   "es": "oído",
+   "is": "heyrt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pedir",
+   "is": "að biðja um • að panta"
+  },
+  "presente": {
+   "es": "yo pido · él pide",
+   "is": "ég bið um · hann biður um"
+  },
+  "indefinido": {
+   "es": "él pidió",
+   "is": "hann bað um"
+  },
+  "imperfecto": {
+   "es": "él pedía",
+   "is": "hann var að biðja um"
+  },
+  "futuro": {
+   "es": "él pedirá",
+   "is": "hann mun biðja um"
+  },
+  "subjuntivo": {
+   "es": "que él pida",
+   "is": "að hann biðji um"
+  },
+  "participio": {
+   "es": "pedido",
+   "is": "beðið um"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pensar",
+   "is": "að hugsa"
+  },
+  "presente": {
+   "es": "yo pienso · él piensa",
+   "is": "ég hugsa · hann hugsar"
+  },
+  "indefinido": {
+   "es": "él pensó",
+   "is": "hann hugsaði"
+  },
+  "imperfecto": {
+   "es": "él pensaba",
+   "is": "hann var að hugsa"
+  },
+  "futuro": {
+   "es": "él pensará",
+   "is": "hann mun hugsa"
+  },
+  "subjuntivo": {
+   "es": "que él piense",
+   "is": "að hann hugsi"
+  },
+  "participio": {
+   "es": "pensado",
+   "is": "hugsað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perder",
+   "is": "að tapa • að missa"
+  },
+  "presente": {
+   "es": "yo pierdo · él pierde",
+   "is": "ég tapa · hann tapar"
+  },
+  "indefinido": {
+   "es": "él perdió",
+   "is": "hann tapaði"
+  },
+  "imperfecto": {
+   "es": "él perdía",
+   "is": "hann var að tapa"
+  },
+  "futuro": {
+   "es": "él perderá",
+   "is": "hann mun tapa"
+  },
+  "subjuntivo": {
+   "es": "que él pierda",
+   "is": "að hann tapi"
+  },
+  "participio": {
+   "es": "perdido",
+   "is": "tapað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poder",
+   "is": "að geta"
+  },
+  "presente": {
+   "es": "yo puedo · él puede",
+   "is": "ég get · hann getur"
+  },
+  "indefinido": {
+   "es": "él pudo",
+   "is": "hann gat"
+  },
+  "imperfecto": {
+   "es": "él podía",
+   "is": "hann gat"
+  },
+  "futuro": {
+   "es": "él podrá",
+   "is": "hann mun geta"
+  },
+  "subjuntivo": {
+   "es": "que él pueda",
+   "is": "að hann geti"
+  },
+  "participio": {
+   "es": "podido",
+   "is": "getað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poner",
+   "is": "að setja • að leggja"
+  },
+  "presente": {
+   "es": "yo pongo · él pone",
+   "is": "ég set · hann setur"
+  },
+  "indefinido": {
+   "es": "él puso",
+   "is": "hann setti"
+  },
+  "imperfecto": {
+   "es": "él ponía",
+   "is": "hann var að setja"
+  },
+  "futuro": {
+   "es": "él pondrá",
+   "is": "hann mun setja"
+  },
+  "subjuntivo": {
+   "es": "que él ponga",
+   "is": "að hann setji"
+  },
+  "participio": {
+   "es": "puesto",
+   "is": "sett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "probar",
+   "is": "að prófa • að smakka"
+  },
+  "presente": {
+   "es": "yo pruebo · él prueba",
+   "is": "ég prófa · hann prófar"
+  },
+  "indefinido": {
+   "es": "él probó",
+   "is": "hann prófaði"
+  },
+  "imperfecto": {
+   "es": "él probaba",
+   "is": "hann var að prófa"
+  },
+  "futuro": {
+   "es": "él probará",
+   "is": "hann mun prófa"
+  },
+  "subjuntivo": {
+   "es": "que él pruebe",
+   "is": "að hann prófi"
+  },
+  "participio": {
+   "es": "probado",
+   "is": "prófað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "querer",
+   "is": "að vilja • að elska"
+  },
+  "presente": {
+   "es": "yo quiero · él quiere",
+   "is": "ég vil · hann vill"
+  },
+  "indefinido": {
+   "es": "él quiso",
+   "is": "hann vildi"
+  },
+  "imperfecto": {
+   "es": "él quería",
+   "is": "hann vildi"
+  },
+  "futuro": {
+   "es": "él querrá",
+   "is": "hann mun vilja"
+  },
+  "subjuntivo": {
+   "es": "que él quiera",
+   "is": "að hann vilji"
+  },
+  "participio": {
+   "es": "querido",
+   "is": "viljað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reír",
+   "is": "að hlæja"
+  },
+  "presente": {
+   "es": "yo río · él ríe",
+   "is": "ég hlæ · hann hlær"
+  },
+  "indefinido": {
+   "es": "él rio",
+   "is": "hann hló"
+  },
+  "imperfecto": {
+   "es": "él reía",
+   "is": "hann var að hlæja"
+  },
+  "futuro": {
+   "es": "él reirá",
+   "is": "hann mun hlæja"
+  },
+  "subjuntivo": {
+   "es": "que él ría",
+   "is": "að hann hlæi"
+  },
+  "participio": {
+   "es": "reído",
+   "is": "hlegið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "saber",
+   "is": "að vita • að kunna"
+  },
+  "presente": {
+   "es": "yo sé · él sabe",
+   "is": "ég veit · hann veit"
+  },
+  "indefinido": {
+   "es": "él supo",
+   "is": "hann komst að því"
+  },
+  "imperfecto": {
+   "es": "él sabía",
+   "is": "hann vissi"
+  },
+  "futuro": {
+   "es": "él sabrá",
+   "is": "hann mun vita"
+  },
+  "subjuntivo": {
+   "es": "que él sepa",
+   "is": "að hann viti"
+  },
+  "participio": {
+   "es": "sabido",
+   "is": "vitað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ser",
+   "is": "að vera"
+  },
+  "presente": {
+   "es": "yo soy · él es",
+   "is": "ég er · hann er"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "is": "hann var"
+  },
+  "imperfecto": {
+   "es": "él era",
+   "is": "hann var"
+  },
+  "futuro": {
+   "es": "él será",
+   "is": "hann mun vera"
+  },
+  "subjuntivo": {
+   "es": "que él sea",
+   "is": "að hann sé"
+  },
+  "participio": {
+   "es": "sido",
+   "is": "verið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "servir",
+   "is": "að þjóna • að bera fram • að duga"
+  },
+  "presente": {
+   "es": "yo sirvo · él sirve",
+   "is": "ég þjóna · hann þjónar"
+  },
+  "indefinido": {
+   "es": "él sirvió",
+   "is": "hann þjónaði"
+  },
+  "imperfecto": {
+   "es": "él servía",
+   "is": "hann var að þjóna"
+  },
+  "futuro": {
+   "es": "él servirá",
+   "is": "hann mun þjóna"
+  },
+  "subjuntivo": {
+   "es": "que él sirva",
+   "is": "að hann þjóni"
+  },
+  "participio": {
+   "es": "servido",
+   "is": "þjónað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonreír",
+   "is": "að brosa"
+  },
+  "presente": {
+   "es": "yo sonrío · él sonríe",
+   "is": "ég brosi · hann brosir"
+  },
+  "indefinido": {
+   "es": "él sonrió",
+   "is": "hann brosti"
+  },
+  "imperfecto": {
+   "es": "él sonreía",
+   "is": "hann var að brosa"
+  },
+  "futuro": {
+   "es": "él sonreirá",
+   "is": "hann mun brosa"
+  },
+  "subjuntivo": {
+   "es": "que él sonría",
+   "is": "að hann brosi"
+  },
+  "participio": {
+   "es": "sonreído",
+   "is": "brosað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sostener",
+   "is": "að halda • að styðja"
+  },
+  "presente": {
+   "es": "yo sostengo · él sostiene",
+   "is": "ég held · hann heldur"
+  },
+  "indefinido": {
+   "es": "él sostuvo",
+   "is": "hann hélt"
+  },
+  "imperfecto": {
+   "es": "él sostenía",
+   "is": "hann var að halda"
+  },
+  "futuro": {
+   "es": "él sostendrá",
+   "is": "hann mun halda"
+  },
+  "subjuntivo": {
+   "es": "que él sostenga",
+   "is": "að hann haldi"
+  },
+  "participio": {
+   "es": "sostenido",
+   "is": "haldið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tener",
+   "is": "að hafa • að eiga"
+  },
+  "presente": {
+   "es": "yo tengo · él tiene",
+   "is": "ég hef · hann hefur"
+  },
+  "indefinido": {
+   "es": "él tuvo",
+   "is": "hann hafði"
+  },
+  "imperfecto": {
+   "es": "él tenía",
+   "is": "hann hafði"
+  },
+  "futuro": {
+   "es": "él tendrá",
+   "is": "hann mun hafa"
+  },
+  "subjuntivo": {
+   "es": "que él tenga",
+   "is": "að hann hafi"
+  },
+  "participio": {
+   "es": "tenido",
+   "is": "haft"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traer",
+   "is": "að koma með • að færa"
+  },
+  "presente": {
+   "es": "yo traigo · él trae",
+   "is": "ég kem með · hann kemur með"
+  },
+  "indefinido": {
+   "es": "él trajo",
+   "is": "hann kom með"
+  },
+  "imperfecto": {
+   "es": "él traía",
+   "is": "hann var að koma með"
+  },
+  "futuro": {
+   "es": "él traerá",
+   "is": "hann mun koma með"
+  },
+  "subjuntivo": {
+   "es": "que él traiga",
+   "is": "að hann komi með"
+  },
+  "participio": {
+   "es": "traído",
+   "is": "komið með"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "transferir",
+   "is": "að flytja • að millifæra"
+  },
+  "presente": {
+   "es": "yo transfiero · él transfiere",
+   "is": "ég flyt · hann flytur"
+  },
+  "indefinido": {
+   "es": "él transfirió",
+   "is": "hann flutti"
+  },
+  "imperfecto": {
+   "es": "él transfería",
+   "is": "hann var að flytja"
+  },
+  "futuro": {
+   "es": "él transferirá",
+   "is": "hann mun flytja"
+  },
+  "subjuntivo": {
+   "es": "que él transfiera",
+   "is": "að hann flytji"
+  },
+  "participio": {
+   "es": "transferido",
+   "is": "flutt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "venir",
+   "is": "að koma"
+  },
+  "presente": {
+   "es": "yo vengo · él viene",
+   "is": "ég kem · hann kemur"
+  },
+  "indefinido": {
+   "es": "él vino",
+   "is": "hann kom"
+  },
+  "imperfecto": {
+   "es": "él venía",
+   "is": "hann var að koma"
+  },
+  "futuro": {
+   "es": "él vendrá",
+   "is": "hann mun koma"
+  },
+  "subjuntivo": {
+   "es": "que él venga",
+   "is": "að hann komi"
+  },
+  "participio": {
+   "es": "venido",
+   "is": "komið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ver",
+   "is": "að sjá"
+  },
+  "presente": {
+   "es": "yo veo · él ve",
+   "is": "ég sé · hann sér"
+  },
+  "indefinido": {
+   "es": "él vio",
+   "is": "hann sá"
+  },
+  "imperfecto": {
+   "es": "él veía",
+   "is": "hann sá"
+  },
+  "futuro": {
+   "es": "él verá",
+   "is": "hann mun sjá"
+  },
+  "subjuntivo": {
+   "es": "que él vea",
+   "is": "að hann sjái"
+  },
+  "participio": {
+   "es": "visto",
+   "is": "séð"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vivir",
+   "is": "að lifa • að búa"
+  },
+  "presente": {
+   "es": "yo vivo · él vive",
+   "is": "ég lifi · hann lifir"
+  },
+  "indefinido": {
+   "es": "él vivió",
+   "is": "hann lifði"
+  },
+  "imperfecto": {
+   "es": "él vivía",
+   "is": "hann lifði"
+  },
+  "futuro": {
+   "es": "él vivirá",
+   "is": "hann mun lifa"
+  },
+  "subjuntivo": {
+   "es": "que él viva",
+   "is": "að hann lifi"
+  },
+  "participio": {
+   "es": "vivido",
+   "is": "lifað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volar",
+   "is": "að fljúga"
+  },
+  "presente": {
+   "es": "yo vuelo · él vuela",
+   "is": "ég flýg · hann flýgur"
+  },
+  "indefinido": {
+   "es": "él voló",
+   "is": "hann flaug"
+  },
+  "imperfecto": {
+   "es": "él volaba",
+   "is": "hann var að fljúga"
+  },
+  "futuro": {
+   "es": "él volará",
+   "is": "hann mun fljúga"
+  },
+  "subjuntivo": {
+   "es": "que él vuele",
+   "is": "að hann fljúgi"
+  },
+  "participio": {
+   "es": "volado",
+   "is": "flogið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "advertir",
+   "is": "að vara við • að taka eftir"
+  },
+  "presente": {
+   "es": "yo advierto · él advierte",
+   "is": "ég vara við · hann varar við"
+  },
+  "indefinido": {
+   "es": "él advirtió",
+   "is": "hann varaði við"
+  },
+  "imperfecto": {
+   "es": "él advertía",
+   "is": "hann var að vara við"
+  },
+  "futuro": {
+   "es": "él advertirá",
+   "is": "hann mun vara við"
+  },
+  "subjuntivo": {
+   "es": "que él advierta",
+   "is": "að hann vari við"
+  },
+  "participio": {
+   "es": "advertido",
+   "is": "varað við"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aparecer",
+   "is": "að birtast • að koma í ljós"
+  },
+  "presente": {
+   "es": "yo aparezco · él aparece",
+   "is": "ég birtist · hann birtist"
+  },
+  "indefinido": {
+   "es": "él apareció",
+   "is": "hann birtist"
+  },
+  "imperfecto": {
+   "es": "él aparecía",
+   "is": "hann birtist"
+  },
+  "futuro": {
+   "es": "él aparecerá",
+   "is": "hann mun birtast"
+  },
+  "subjuntivo": {
+   "es": "que él aparezca",
+   "is": "að hann birtist"
+  },
+  "participio": {
+   "es": "aparecido",
+   "is": "birst"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atender",
+   "is": "að afgreiða • að sinna"
+  },
+  "presente": {
+   "es": "yo atiendo · él atiende",
+   "is": "ég afgreiði · hann afgreiðir"
+  },
+  "indefinido": {
+   "es": "él atendió",
+   "is": "hann afgreiddi"
+  },
+  "imperfecto": {
+   "es": "él atendía",
+   "is": "hann var að afgreiða"
+  },
+  "futuro": {
+   "es": "él atenderá",
+   "is": "hann mun afgreiða"
+  },
+  "subjuntivo": {
+   "es": "que él atienda",
+   "is": "að hann afgreiði"
+  },
+  "participio": {
+   "es": "atendido",
+   "is": "afgreitt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "avergonzarse",
+   "is": "að skammast sín"
+  },
+  "presente": {
+   "es": "yo me avergüenzo · él se avergüenza",
+   "is": "ég skammast mín · hann skammast sín"
+  },
+  "indefinido": {
+   "es": "él se avergonzó",
+   "is": "hann skammaðist sín"
+  },
+  "imperfecto": {
+   "es": "él se avergonzaba",
+   "is": "hann skammaðist sín"
+  },
+  "futuro": {
+   "es": "él se avergonzará",
+   "is": "hann mun skammast sín"
+  },
+  "subjuntivo": {
+   "es": "que él se avergüence",
+   "is": "að hann skammist sín"
+  },
+  "participio": {
+   "es": "avergonzado",
+   "is": "skammast sín"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "caer",
+   "is": "að detta • að falla"
+  },
+  "presente": {
+   "es": "yo caigo · él cae",
+   "is": "ég dett · hann dettur"
+  },
+  "indefinido": {
+   "es": "él cayó",
+   "is": "hann datt"
+  },
+  "imperfecto": {
+   "es": "él caía",
+   "is": "hann var að detta"
+  },
+  "futuro": {
+   "es": "él caerá",
+   "is": "hann mun detta"
+  },
+  "subjuntivo": {
+   "es": "que él caiga",
+   "is": "að hann detti"
+  },
+  "participio": {
+   "es": "caído",
+   "is": "dottið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "calentar",
+   "is": "að hita • að hita upp"
+  },
+  "presente": {
+   "es": "yo caliento · él calienta",
+   "is": "ég hita · hann hitar"
+  },
+  "indefinido": {
+   "es": "él calentó",
+   "is": "hann hitaði"
+  },
+  "imperfecto": {
+   "es": "él calentaba",
+   "is": "hann var að hita"
+  },
+  "futuro": {
+   "es": "él calentará",
+   "is": "hann mun hita"
+  },
+  "subjuntivo": {
+   "es": "que él caliente",
+   "is": "að hann hiti"
+  },
+  "participio": {
+   "es": "calentado",
+   "is": "hitað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "colgar",
+   "is": "að hengja • að leggja á (símann)"
+  },
+  "presente": {
+   "es": "yo cuelgo · él cuelga",
+   "is": "ég hengi · hann hengir"
+  },
+  "indefinido": {
+   "es": "él colgó",
+   "is": "hann hengdi"
+  },
+  "imperfecto": {
+   "es": "él colgaba",
+   "is": "hann var að hengja"
+  },
+  "futuro": {
+   "es": "él colgará",
+   "is": "hann mun hengja"
+  },
+  "subjuntivo": {
+   "es": "que él cuelgue",
+   "is": "að hann hengi"
+  },
+  "participio": {
+   "es": "colgado",
+   "is": "hengt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comprobar",
+   "is": "að athuga • að kanna"
+  },
+  "presente": {
+   "es": "yo compruebo · él comprueba",
+   "is": "ég athuga · hann athugar"
+  },
+  "indefinido": {
+   "es": "él comprobó",
+   "is": "hann athugaði"
+  },
+  "imperfecto": {
+   "es": "él comprobaba",
+   "is": "hann var að athuga"
+  },
+  "futuro": {
+   "es": "él comprobará",
+   "is": "hann mun athuga"
+  },
+  "subjuntivo": {
+   "es": "que él compruebe",
+   "is": "að hann athugi"
+  },
+  "participio": {
+   "es": "comprobado",
+   "is": "athugað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concluir",
+   "is": "að ljúka • að álykta"
+  },
+  "presente": {
+   "es": "yo concluyo · él concluye",
+   "is": "ég lýk · hann lýkur"
+  },
+  "indefinido": {
+   "es": "él concluyó",
+   "is": "hann lauk"
+  },
+  "imperfecto": {
+   "es": "él concluía",
+   "is": "hann var að ljúka"
+  },
+  "futuro": {
+   "es": "él concluirá",
+   "is": "hann mun ljúka"
+  },
+  "subjuntivo": {
+   "es": "que él concluya",
+   "is": "að hann ljúki"
+  },
+  "participio": {
+   "es": "concluido",
+   "is": "lokið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conducir",
+   "is": "að aka • að leiða"
+  },
+  "presente": {
+   "es": "yo conduzco · él conduce",
+   "is": "ég ek · hann ekur"
+  },
+  "indefinido": {
+   "es": "él condujo",
+   "is": "hann ók"
+  },
+  "imperfecto": {
+   "es": "él conducía",
+   "is": "hann var að aka"
+  },
+  "futuro": {
+   "es": "él conducirá",
+   "is": "hann mun aka"
+  },
+  "subjuntivo": {
+   "es": "que él conduzca",
+   "is": "að hann aki"
+  },
+  "participio": {
+   "es": "conducido",
+   "is": "ekið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "construir",
+   "is": "að byggja"
+  },
+  "presente": {
+   "es": "yo construyo · él construye",
+   "is": "ég byggi · hann byggir"
+  },
+  "indefinido": {
+   "es": "él construyó",
+   "is": "hann byggði"
+  },
+  "imperfecto": {
+   "es": "él construía",
+   "is": "hann var að byggja"
+  },
+  "futuro": {
+   "es": "él construirá",
+   "is": "hann mun byggja"
+  },
+  "subjuntivo": {
+   "es": "que él construya",
+   "is": "að hann byggi"
+  },
+  "participio": {
+   "es": "construido",
+   "is": "byggt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contar",
+   "is": "að segja frá • að telja"
+  },
+  "presente": {
+   "es": "yo cuento · él cuenta",
+   "is": "ég segi frá · hann segir frá"
+  },
+  "indefinido": {
+   "es": "él contó",
+   "is": "hann sagði frá"
+  },
+  "imperfecto": {
+   "es": "él contaba",
+   "is": "hann var að segja frá"
+  },
+  "futuro": {
+   "es": "él contará",
+   "is": "hann mun segja frá"
+  },
+  "subjuntivo": {
+   "es": "que él cuente",
+   "is": "að hann segi frá"
+  },
+  "participio": {
+   "es": "contado",
+   "is": "sagt frá"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "crecer",
+   "is": "að vaxa"
+  },
+  "presente": {
+   "es": "yo crezco · él crece",
+   "is": "ég vex · hann vex"
+  },
+  "indefinido": {
+   "es": "él creció",
+   "is": "hann óx"
+  },
+  "imperfecto": {
+   "es": "él crecía",
+   "is": "hann var að vaxa"
+  },
+  "futuro": {
+   "es": "él crecerá",
+   "is": "hann mun vaxa"
+  },
+  "subjuntivo": {
+   "es": "que él crezca",
+   "is": "að hann vaxi"
+  },
+  "participio": {
+   "es": "crecido",
+   "is": "vaxið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desaparecer",
+   "is": "að hverfa"
+  },
+  "presente": {
+   "es": "yo desaparezco · él desaparece",
+   "is": "ég hverf · hann hverfur"
+  },
+  "indefinido": {
+   "es": "él desapareció",
+   "is": "hann hvarf"
+  },
+  "imperfecto": {
+   "es": "él desaparecía",
+   "is": "hann var að hverfa"
+  },
+  "futuro": {
+   "es": "él desaparecerá",
+   "is": "hann mun hverfa"
+  },
+  "subjuntivo": {
+   "es": "que él desaparezca",
+   "is": "að hann hverfi"
+  },
+  "participio": {
+   "es": "desaparecido",
+   "is": "horfið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "describir",
+   "is": "að lýsa"
+  },
+  "presente": {
+   "es": "yo describo · él describe",
+   "is": "ég lýsi · hann lýsir"
+  },
+  "indefinido": {
+   "es": "él describió",
+   "is": "hann lýsti"
+  },
+  "imperfecto": {
+   "es": "él describía",
+   "is": "hann var að lýsa"
+  },
+  "futuro": {
+   "es": "él describirá",
+   "is": "hann mun lýsa"
+  },
+  "subjuntivo": {
+   "es": "que él describa",
+   "is": "að hann lýsi"
+  },
+  "participio": {
+   "es": "descrito",
+   "is": "lýst"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descubrir",
+   "is": "að uppgötva"
+  },
+  "presente": {
+   "es": "yo descubro · él descubre",
+   "is": "ég uppgötva · hann uppgötvar"
+  },
+  "indefinido": {
+   "es": "él descubrió",
+   "is": "hann uppgötvaði"
+  },
+  "imperfecto": {
+   "es": "él descubría",
+   "is": "hann var að uppgötva"
+  },
+  "futuro": {
+   "es": "él descubrirá",
+   "is": "hann mun uppgötva"
+  },
+  "subjuntivo": {
+   "es": "que él descubra",
+   "is": "að hann uppgötvi"
+  },
+  "participio": {
+   "es": "descubierto",
+   "is": "uppgötvað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenterrar",
+   "is": "að grafa upp"
+  },
+  "presente": {
+   "es": "yo desentierro · él desentierra",
+   "is": "ég gref upp · hann grefur upp"
+  },
+  "indefinido": {
+   "es": "él desenterró",
+   "is": "hann gróf upp"
+  },
+  "imperfecto": {
+   "es": "él desenterraba",
+   "is": "hann var að grafa upp"
+  },
+  "futuro": {
+   "es": "él desenterrará",
+   "is": "hann mun grafa upp"
+  },
+  "subjuntivo": {
+   "es": "que él desentierre",
+   "is": "að hann grafi upp"
+  },
+  "participio": {
+   "es": "desenterrado",
+   "is": "grafið upp"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despedirse",
+   "is": "að kveðja"
+  },
+  "presente": {
+   "es": "yo me despido · él se despide",
+   "is": "ég kveð · hann kveður"
+  },
+  "indefinido": {
+   "es": "él se despidió",
+   "is": "hann kvaddi"
+  },
+  "imperfecto": {
+   "es": "él se despedía",
+   "is": "hann var að kveðja"
+  },
+  "futuro": {
+   "es": "él se despedirá",
+   "is": "hann mun kveðja"
+  },
+  "subjuntivo": {
+   "es": "que él se despida",
+   "is": "að hann kveðji"
+  },
+  "participio": {
+   "es": "despedido",
+   "is": "kvatt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despertar",
+   "is": "að vekja"
+  },
+  "presente": {
+   "es": "yo despierto · él despierta",
+   "is": "ég vek · hann vekur"
+  },
+  "indefinido": {
+   "es": "él despertó",
+   "is": "hann vakti"
+  },
+  "imperfecto": {
+   "es": "él despertaba",
+   "is": "hann var að vekja"
+  },
+  "futuro": {
+   "es": "él despertará",
+   "is": "hann mun vekja"
+  },
+  "subjuntivo": {
+   "es": "que él despierte",
+   "is": "að hann veki"
+  },
+  "participio": {
+   "es": "despertado",
+   "is": "vakið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desvestirse",
+   "is": "að klæða sig úr"
+  },
+  "presente": {
+   "es": "yo me desvisto · él se desviste",
+   "is": "ég klæði mig úr · hann klæðir sig úr"
+  },
+  "indefinido": {
+   "es": "él se desvistió",
+   "is": "hann klæddi sig úr"
+  },
+  "imperfecto": {
+   "es": "él se desvestía",
+   "is": "hann var að klæða sig úr"
+  },
+  "futuro": {
+   "es": "él se desvestirá",
+   "is": "hann mun klæða sig úr"
+  },
+  "subjuntivo": {
+   "es": "que él se desvista",
+   "is": "að hann klæði sig úr"
+  },
+  "participio": {
+   "es": "desvestido",
+   "is": "klætt sig úr"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "detener",
+   "is": "að stöðva • að handtaka"
+  },
+  "presente": {
+   "es": "yo detengo · él detiene",
+   "is": "ég stöðva · hann stöðvar"
+  },
+  "indefinido": {
+   "es": "él detuvo",
+   "is": "hann stöðvaði"
+  },
+  "imperfecto": {
+   "es": "él detenía",
+   "is": "hann var að stöðva"
+  },
+  "futuro": {
+   "es": "él detendrá",
+   "is": "hann mun stöðva"
+  },
+  "subjuntivo": {
+   "es": "que él detenga",
+   "is": "að hann stöðvi"
+  },
+  "participio": {
+   "es": "detenido",
+   "is": "stöðvað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "devolver",
+   "is": "að skila"
+  },
+  "presente": {
+   "es": "yo devuelvo · él devuelve",
+   "is": "ég skila · hann skilar"
+  },
+  "indefinido": {
+   "es": "él devolvió",
+   "is": "hann skilaði"
+  },
+  "imperfecto": {
+   "es": "él devolvía",
+   "is": "hann var að skila"
+  },
+  "futuro": {
+   "es": "él devolverá",
+   "is": "hann mun skila"
+  },
+  "subjuntivo": {
+   "es": "que él devuelva",
+   "is": "að hann skili"
+  },
+  "participio": {
+   "es": "devuelto",
+   "is": "skilað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "disolver",
+   "is": "að leysa upp"
+  },
+  "presente": {
+   "es": "yo disuelvo · él disuelve",
+   "is": "ég leysi upp · hann leysir upp"
+  },
+  "indefinido": {
+   "es": "él disolvió",
+   "is": "hann leysti upp"
+  },
+  "imperfecto": {
+   "es": "él disolvía",
+   "is": "hann var að leysa upp"
+  },
+  "futuro": {
+   "es": "él disolverá",
+   "is": "hann mun leysa upp"
+  },
+  "subjuntivo": {
+   "es": "que él disuelva",
+   "is": "að hann leysi upp"
+  },
+  "participio": {
+   "es": "disuelto",
+   "is": "leyst upp"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "doler",
+   "is": "að verkja • að vera sárt"
+  },
+  "presente": {
+   "es": "le duele",
+   "is": "hann verkjar"
+  },
+  "indefinido": {
+   "es": "le dolió",
+   "is": "hann verkjaði"
+  },
+  "imperfecto": {
+   "es": "le dolía",
+   "is": "hann verkjaði"
+  },
+  "futuro": {
+   "es": "le dolerá",
+   "is": "hann mun verkja"
+  },
+  "subjuntivo": {
+   "es": "que le duela",
+   "is": "að hann verki"
+  },
+  "participio": {
+   "es": "dolido",
+   "is": "verkjað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "elegir",
+   "is": "að velja • að kjósa"
+  },
+  "presente": {
+   "es": "yo elijo · él elige",
+   "is": "ég vel · hann velur"
+  },
+  "indefinido": {
+   "es": "él eligió",
+   "is": "hann valdi"
+  },
+  "imperfecto": {
+   "es": "él elegía",
+   "is": "hann var að velja"
+  },
+  "futuro": {
+   "es": "él elegirá",
+   "is": "hann mun velja"
+  },
+  "subjuntivo": {
+   "es": "que él elija",
+   "is": "að hann velji"
+  },
+  "participio": {
+   "es": "elegido",
+   "is": "valið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encender",
+   "is": "að kveikja á • að kveikja"
+  },
+  "presente": {
+   "es": "yo enciendo · él enciende",
+   "is": "ég kveiki á · hann kveikir á"
+  },
+  "indefinido": {
+   "es": "él encendió",
+   "is": "hann kveikti á"
+  },
+  "imperfecto": {
+   "es": "él encendía",
+   "is": "hann var að kveikja á"
+  },
+  "futuro": {
+   "es": "él encenderá",
+   "is": "hann mun kveikja á"
+  },
+  "subjuntivo": {
+   "es": "que él encienda",
+   "is": "að hann kveiki á"
+  },
+  "participio": {
+   "es": "encendido",
+   "is": "kveikt á"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entumecerse",
+   "is": "að dofna"
+  },
+  "presente": {
+   "es": "yo me entumezco · él se entumece",
+   "is": "ég dofna · hann dofnar"
+  },
+  "indefinido": {
+   "es": "él se entumeció",
+   "is": "hann dofnaði"
+  },
+  "imperfecto": {
+   "es": "él se entumecía",
+   "is": "hann var að dofna"
+  },
+  "futuro": {
+   "es": "él se entumecerá",
+   "is": "hann mun dofna"
+  },
+  "subjuntivo": {
+   "es": "que él se entumezca",
+   "is": "að hann dofni"
+  },
+  "participio": {
+   "es": "entumecido",
+   "is": "dofnað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esclarecer",
+   "is": "að upplýsa • að skýra"
+  },
+  "presente": {
+   "es": "yo esclarezco · él esclarece",
+   "is": "ég upplýsi · hann upplýsir"
+  },
+  "indefinido": {
+   "es": "él esclareció",
+   "is": "hann upplýsti"
+  },
+  "imperfecto": {
+   "es": "él esclarecía",
+   "is": "hann var að upplýsa"
+  },
+  "futuro": {
+   "es": "él esclarecerá",
+   "is": "hann mun upplýsa"
+  },
+  "subjuntivo": {
+   "es": "que él esclarezca",
+   "is": "að hann upplýsi"
+  },
+  "participio": {
+   "es": "esclarecido",
+   "is": "upplýst"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "florecer",
+   "is": "að blómstra"
+  },
+  "presente": {
+   "es": "yo florezco · él florece",
+   "is": "ég blómstra · það blómstrar"
+  },
+  "indefinido": {
+   "es": "él floreció",
+   "is": "það blómstraði"
+  },
+  "imperfecto": {
+   "es": "él florecía",
+   "is": "það var að blómstra"
+  },
+  "futuro": {
+   "es": "él florecerá",
+   "is": "það mun blómstra"
+  },
+  "subjuntivo": {
+   "es": "que él florezca",
+   "is": "að það blómstri"
+  },
+  "participio": {
+   "es": "florecido",
+   "is": "blómstrað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "forzar",
+   "is": "að neyða • að brjóta upp"
+  },
+  "presente": {
+   "es": "yo fuerzo · él fuerza",
+   "is": "ég neyði · hann neyðir"
+  },
+  "indefinido": {
+   "es": "él forzó",
+   "is": "hann neyddi"
+  },
+  "imperfecto": {
+   "es": "él forzaba",
+   "is": "hann var að neyða"
+  },
+  "futuro": {
+   "es": "él forzará",
+   "is": "hann mun neyða"
+  },
+  "subjuntivo": {
+   "es": "que él fuerce",
+   "is": "að hann neyði"
+  },
+  "participio": {
+   "es": "forzado",
+   "is": "neytt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imponer",
+   "is": "að leggja á • að þröngva"
+  },
+  "presente": {
+   "es": "yo impongo · él impone",
+   "is": "ég legg á · hann leggur á"
+  },
+  "indefinido": {
+   "es": "él impuso",
+   "is": "hann lagði á"
+  },
+  "imperfecto": {
+   "es": "él imponía",
+   "is": "hann var að leggja á"
+  },
+  "futuro": {
+   "es": "él impondrá",
+   "is": "hann mun leggja á"
+  },
+  "subjuntivo": {
+   "es": "que él imponga",
+   "is": "að hann leggi á"
+  },
+  "participio": {
+   "es": "impuesto",
+   "is": "lagt á"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "inscribir",
+   "is": "að skrá • að innrita"
+  },
+  "presente": {
+   "es": "yo inscribo · él inscribe",
+   "is": "ég skrái · hann skráir"
+  },
+  "indefinido": {
+   "es": "él inscribió",
+   "is": "hann skráði"
+  },
+  "imperfecto": {
+   "es": "él inscribía",
+   "is": "hann var að skrá"
+  },
+  "futuro": {
+   "es": "él inscribirá",
+   "is": "hann mun skrá"
+  },
+  "subjuntivo": {
+   "es": "que él inscriba",
+   "is": "að hann skrái"
+  },
+  "participio": {
+   "es": "inscrito",
+   "is": "skráð"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "lucir",
+   "is": "að skína • að skarta"
+  },
+  "presente": {
+   "es": "yo luzco · él luce",
+   "is": "ég skín · hann skín"
+  },
+  "indefinido": {
+   "es": "él lució",
+   "is": "hann skein"
+  },
+  "imperfecto": {
+   "es": "él lucía",
+   "is": "hann var að skína"
+  },
+  "futuro": {
+   "es": "él lucirá",
+   "is": "hann mun skína"
+  },
+  "subjuntivo": {
+   "es": "que él luzca",
+   "is": "að hann skíni"
+  },
+  "participio": {
+   "es": "lucido",
+   "is": "skinið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "medir",
+   "is": "að mæla"
+  },
+  "presente": {
+   "es": "yo mido · él mide",
+   "is": "ég mæli · hann mælir"
+  },
+  "indefinido": {
+   "es": "él midió",
+   "is": "hann mældi"
+  },
+  "imperfecto": {
+   "es": "él medía",
+   "is": "hann var að mæla"
+  },
+  "futuro": {
+   "es": "él medirá",
+   "is": "hann mun mæla"
+  },
+  "subjuntivo": {
+   "es": "que él mida",
+   "is": "að hann mæli"
+  },
+  "participio": {
+   "es": "medido",
+   "is": "mælt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mentir",
+   "is": "að ljúga"
+  },
+  "presente": {
+   "es": "yo miento · él miente",
+   "is": "ég lýg · hann lýgur"
+  },
+  "indefinido": {
+   "es": "él mintió",
+   "is": "hann laug"
+  },
+  "imperfecto": {
+   "es": "él mentía",
+   "is": "hann var að ljúga"
+  },
+  "futuro": {
+   "es": "él mentirá",
+   "is": "hann mun ljúga"
+  },
+  "subjuntivo": {
+   "es": "que él mienta",
+   "is": "að hann ljúgi"
+  },
+  "participio": {
+   "es": "mentido",
+   "is": "logið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morder",
+   "is": "að bíta"
+  },
+  "presente": {
+   "es": "yo muerdo · él muerde",
+   "is": "ég bít · hann bítur"
+  },
+  "indefinido": {
+   "es": "él mordió",
+   "is": "hann beit"
+  },
+  "imperfecto": {
+   "es": "él mordía",
+   "is": "hann var að bíta"
+  },
+  "futuro": {
+   "es": "él morderá",
+   "is": "hann mun bíta"
+  },
+  "subjuntivo": {
+   "es": "que él muerda",
+   "is": "að hann bíti"
+  },
+  "participio": {
+   "es": "mordido",
+   "is": "bitið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morir",
+   "is": "að deyja"
+  },
+  "presente": {
+   "es": "yo muero · él muere",
+   "is": "ég dey · hann deyr"
+  },
+  "indefinido": {
+   "es": "él murió",
+   "is": "hann dó"
+  },
+  "imperfecto": {
+   "es": "él moría",
+   "is": "hann var að deyja"
+  },
+  "futuro": {
+   "es": "él morirá",
+   "is": "hann mun deyja"
+  },
+  "subjuntivo": {
+   "es": "que él muera",
+   "is": "að hann deyi"
+  },
+  "participio": {
+   "es": "muerto",
+   "is": "dáið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mostrar",
+   "is": "að sýna"
+  },
+  "presente": {
+   "es": "yo muestro · él muestra",
+   "is": "ég sýni · hann sýnir"
+  },
+  "indefinido": {
+   "es": "él mostró",
+   "is": "hann sýndi"
+  },
+  "imperfecto": {
+   "es": "él mostraba",
+   "is": "hann var að sýna"
+  },
+  "futuro": {
+   "es": "él mostrará",
+   "is": "hann mun sýna"
+  },
+  "subjuntivo": {
+   "es": "que él muestre",
+   "is": "að hann sýni"
+  },
+  "participio": {
+   "es": "mostrado",
+   "is": "sýnt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oler",
+   "is": "að lykta • að ilma"
+  },
+  "presente": {
+   "es": "yo huelo · él huele",
+   "is": "ég lykta · hann lyktar"
+  },
+  "indefinido": {
+   "es": "él olió",
+   "is": "hann lyktaði"
+  },
+  "imperfecto": {
+   "es": "él olía",
+   "is": "hann var að lykta"
+  },
+  "futuro": {
+   "es": "él olerá",
+   "is": "hann mun lykta"
+  },
+  "subjuntivo": {
+   "es": "que él huela",
+   "is": "að hann lykti"
+  },
+  "participio": {
+   "es": "olido",
+   "is": "lyktað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "parecer",
+   "is": "að virðast • að líta út"
+  },
+  "presente": {
+   "es": "yo parezco · él parece",
+   "is": "ég virðist · hann virðist"
+  },
+  "indefinido": {
+   "es": "él pareció",
+   "is": "hann virtist"
+  },
+  "imperfecto": {
+   "es": "él parecía",
+   "is": "hann virtist"
+  },
+  "futuro": {
+   "es": "él parecerá",
+   "is": "hann mun virðast"
+  },
+  "subjuntivo": {
+   "es": "que él parezca",
+   "is": "að hann virðist"
+  },
+  "participio": {
+   "es": "parecido",
+   "is": "virst"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pertenecer",
+   "is": "að tilheyra"
+  },
+  "presente": {
+   "es": "yo pertenezco · él pertenece",
+   "is": "ég tilheyri · það tilheyrir"
+  },
+  "indefinido": {
+   "es": "él perteneció",
+   "is": "það tilheyrði"
+  },
+  "imperfecto": {
+   "es": "él pertenecía",
+   "is": "það tilheyrði"
+  },
+  "futuro": {
+   "es": "él pertenecerá",
+   "is": "það mun tilheyra"
+  },
+  "subjuntivo": {
+   "es": "que él pertenezca",
+   "is": "að það tilheyri"
+  },
+  "participio": {
+   "es": "pertenecido",
+   "is": "tilheyrt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "plegar",
+   "is": "að brjóta saman"
+  },
+  "presente": {
+   "es": "yo pliego · él pliega",
+   "is": "ég brýt saman · hann brýtur saman"
+  },
+  "indefinido": {
+   "es": "él plegó",
+   "is": "hann braut saman"
+  },
+  "imperfecto": {
+   "es": "él plegaba",
+   "is": "hann var að brjóta saman"
+  },
+  "futuro": {
+   "es": "él plegará",
+   "is": "hann mun brjóta saman"
+  },
+  "subjuntivo": {
+   "es": "que él pliegue",
+   "is": "að hann brjóti saman"
+  },
+  "participio": {
+   "es": "plegado",
+   "is": "brotið saman"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poseer",
+   "is": "að eiga"
+  },
+  "presente": {
+   "es": "yo poseo · él posee",
+   "is": "ég á · hann á"
+  },
+  "indefinido": {
+   "es": "él poseyó",
+   "is": "hann átti"
+  },
+  "imperfecto": {
+   "es": "él poseía",
+   "is": "hann átti"
+  },
+  "futuro": {
+   "es": "él poseerá",
+   "is": "hann mun eiga"
+  },
+  "subjuntivo": {
+   "es": "que él posea",
+   "is": "að hann eigi"
+  },
+  "participio": {
+   "es": "poseído",
+   "is": "átt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "posponer",
+   "is": "að fresta"
+  },
+  "presente": {
+   "es": "yo pospongo · él pospone",
+   "is": "ég fresta · hann frestar"
+  },
+  "indefinido": {
+   "es": "él pospuso",
+   "is": "hann frestaði"
+  },
+  "imperfecto": {
+   "es": "él posponía",
+   "is": "hann var að fresta"
+  },
+  "futuro": {
+   "es": "él pospondrá",
+   "is": "hann mun fresta"
+  },
+  "subjuntivo": {
+   "es": "que él posponga",
+   "is": "að hann fresti"
+  },
+  "participio": {
+   "es": "pospuesto",
+   "is": "frestað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prohibir",
+   "is": "að banna"
+  },
+  "presente": {
+   "es": "yo prohíbo · él prohíbe",
+   "is": "ég banna · hann bannar"
+  },
+  "indefinido": {
+   "es": "él prohibió",
+   "is": "hann bannaði"
+  },
+  "imperfecto": {
+   "es": "él prohibía",
+   "is": "hann var að banna"
+  },
+  "futuro": {
+   "es": "él prohibirá",
+   "is": "hann mun banna"
+  },
+  "subjuntivo": {
+   "es": "que él prohíba",
+   "is": "að hann banni"
+  },
+  "participio": {
+   "es": "prohibido",
+   "is": "bannað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recalentar",
+   "is": "að hita upp"
+  },
+  "presente": {
+   "es": "yo recaliento · él recalienta",
+   "is": "ég hita upp · hann hitar upp"
+  },
+  "indefinido": {
+   "es": "él recalentó",
+   "is": "hann hitaði upp"
+  },
+  "imperfecto": {
+   "es": "él recalentaba",
+   "is": "hann var að hita upp"
+  },
+  "futuro": {
+   "es": "él recalentará",
+   "is": "hann mun hita upp"
+  },
+  "subjuntivo": {
+   "es": "que él recaliente",
+   "is": "að hann hiti upp"
+  },
+  "participio": {
+   "es": "recalentado",
+   "is": "hitað upp"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recomendar",
+   "is": "að mæla með"
+  },
+  "presente": {
+   "es": "yo recomiendo · él recomienda",
+   "is": "ég mæli með · hann mælir með"
+  },
+  "indefinido": {
+   "es": "él recomendó",
+   "is": "hann mælti með"
+  },
+  "imperfecto": {
+   "es": "él recomendaba",
+   "is": "hann var að mæla með"
+  },
+  "futuro": {
+   "es": "él recomendará",
+   "is": "hann mun mæla með"
+  },
+  "subjuntivo": {
+   "es": "que él recomiende",
+   "is": "að hann mæli með"
+  },
+  "participio": {
+   "es": "recomendado",
+   "is": "mælt með"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reconocer",
+   "is": "að þekkja aftur • að viðurkenna"
+  },
+  "presente": {
+   "es": "yo reconozco · él reconoce",
+   "is": "ég þekki aftur · hann þekkir aftur"
+  },
+  "indefinido": {
+   "es": "él reconoció",
+   "is": "hann þekkti aftur"
+  },
+  "imperfecto": {
+   "es": "él reconocía",
+   "is": "hann þekkti aftur"
+  },
+  "futuro": {
+   "es": "él reconocerá",
+   "is": "hann mun þekkja aftur"
+  },
+  "subjuntivo": {
+   "es": "que él reconozca",
+   "is": "að hann þekki aftur"
+  },
+  "participio": {
+   "es": "reconocido",
+   "is": "þekkt aftur"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recordar",
+   "is": "að muna • að minna á"
+  },
+  "presente": {
+   "es": "yo recuerdo · él recuerda",
+   "is": "ég man · hann man"
+  },
+  "indefinido": {
+   "es": "él recordó",
+   "is": "hann mundi"
+  },
+  "imperfecto": {
+   "es": "él recordaba",
+   "is": "hann mundi"
+  },
+  "futuro": {
+   "es": "él recordará",
+   "is": "hann mun muna"
+  },
+  "subjuntivo": {
+   "es": "que él recuerde",
+   "is": "að hann muni"
+  },
+  "participio": {
+   "es": "recordado",
+   "is": "munað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "regar",
+   "is": "að vökva"
+  },
+  "presente": {
+   "es": "yo riego · él riega",
+   "is": "ég vökva · hann vökvar"
+  },
+  "indefinido": {
+   "es": "él regó",
+   "is": "hann vökvaði"
+  },
+  "imperfecto": {
+   "es": "él regaba",
+   "is": "hann var að vökva"
+  },
+  "futuro": {
+   "es": "él regará",
+   "is": "hann mun vökva"
+  },
+  "subjuntivo": {
+   "es": "que él riegue",
+   "is": "að hann vökvi"
+  },
+  "participio": {
+   "es": "regado",
+   "is": "vökvað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remover",
+   "is": "að hræra • að færa til"
+  },
+  "presente": {
+   "es": "yo remuevo · él remueve",
+   "is": "ég hræri · hann hrærir"
+  },
+  "indefinido": {
+   "es": "él removió",
+   "is": "hann hrærði"
+  },
+  "imperfecto": {
+   "es": "él removía",
+   "is": "hann var að hræra"
+  },
+  "futuro": {
+   "es": "él removerá",
+   "is": "hann mun hræra"
+  },
+  "subjuntivo": {
+   "es": "que él remueva",
+   "is": "að hann hræri"
+  },
+  "participio": {
+   "es": "removido",
+   "is": "hrært"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rendirse",
+   "is": "að gefast upp"
+  },
+  "presente": {
+   "es": "yo me rindo · él se rinde",
+   "is": "ég gefst upp · hann gefst upp"
+  },
+  "indefinido": {
+   "es": "él se rindió",
+   "is": "hann gafst upp"
+  },
+  "imperfecto": {
+   "es": "él se rendía",
+   "is": "hann var að gefast upp"
+  },
+  "futuro": {
+   "es": "él se rendirá",
+   "is": "hann mun gefast upp"
+  },
+  "subjuntivo": {
+   "es": "que él se rinda",
+   "is": "að hann gefist upp"
+  },
+  "participio": {
+   "es": "rendido",
+   "is": "gefist upp"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "repetir",
+   "is": "að endurtaka"
+  },
+  "presente": {
+   "es": "yo repito · él repite",
+   "is": "ég endurtek · hann endurtekur"
+  },
+  "indefinido": {
+   "es": "él repitió",
+   "is": "hann endurtók"
+  },
+  "imperfecto": {
+   "es": "él repetía",
+   "is": "hann var að endurtaka"
+  },
+  "futuro": {
+   "es": "él repetirá",
+   "is": "hann mun endurtaka"
+  },
+  "subjuntivo": {
+   "es": "que él repita",
+   "is": "að hann endurtaki"
+  },
+  "participio": {
+   "es": "repetido",
+   "is": "endurtekið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "salir",
+   "is": "að fara út • að fara"
+  },
+  "presente": {
+   "es": "yo salgo · él sale",
+   "is": "ég fer út · hann fer út"
+  },
+  "indefinido": {
+   "es": "él salió",
+   "is": "hann fór út"
+  },
+  "imperfecto": {
+   "es": "él salía",
+   "is": "hann var að fara út"
+  },
+  "futuro": {
+   "es": "él saldrá",
+   "is": "hann mun fara út"
+  },
+  "subjuntivo": {
+   "es": "que él salga",
+   "is": "að hann fari út"
+  },
+  "participio": {
+   "es": "salido",
+   "is": "farið út"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "seguir",
+   "is": "að fylgja • að halda áfram"
+  },
+  "presente": {
+   "es": "yo sigo · él sigue",
+   "is": "ég fylgi · hann fylgir"
+  },
+  "indefinido": {
+   "es": "él siguió",
+   "is": "hann fylgdi"
+  },
+  "imperfecto": {
+   "es": "él seguía",
+   "is": "hann var að fylgja"
+  },
+  "futuro": {
+   "es": "él seguirá",
+   "is": "hann mun fylgja"
+  },
+  "subjuntivo": {
+   "es": "que él siga",
+   "is": "að hann fylgi"
+  },
+  "participio": {
+   "es": "seguido",
+   "is": "fylgt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentarse",
+   "is": "að setjast"
+  },
+  "presente": {
+   "es": "yo me siento · él se sienta",
+   "is": "ég sest · hann sest"
+  },
+  "indefinido": {
+   "es": "él se sentó",
+   "is": "hann settist"
+  },
+  "imperfecto": {
+   "es": "él se sentaba",
+   "is": "hann var að setjast"
+  },
+  "futuro": {
+   "es": "él se sentará",
+   "is": "hann mun setjast"
+  },
+  "subjuntivo": {
+   "es": "que él se siente",
+   "is": "að hann setjist"
+  },
+  "participio": {
+   "es": "sentado",
+   "is": "sest"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentir",
+   "is": "að finna • að sjá eftir"
+  },
+  "presente": {
+   "es": "yo siento · él siente",
+   "is": "ég finn · hann finnur"
+  },
+  "indefinido": {
+   "es": "él sintió",
+   "is": "hann fann"
+  },
+  "imperfecto": {
+   "es": "él sentía",
+   "is": "hann fann"
+  },
+  "futuro": {
+   "es": "él sentirá",
+   "is": "hann mun finna"
+  },
+  "subjuntivo": {
+   "es": "que él sienta",
+   "is": "að hann finni"
+  },
+  "participio": {
+   "es": "sentido",
+   "is": "fundið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonar",
+   "is": "að hljóma • að hringja"
+  },
+  "presente": {
+   "es": "yo sueno · él suena",
+   "is": "ég hljóma · það hljómar"
+  },
+  "indefinido": {
+   "es": "él sonó",
+   "is": "það hljómaði"
+  },
+  "imperfecto": {
+   "es": "él sonaba",
+   "is": "það var að hljóma"
+  },
+  "futuro": {
+   "es": "él sonará",
+   "is": "það mun hljóma"
+  },
+  "subjuntivo": {
+   "es": "que él suene",
+   "is": "að það hljómi"
+  },
+  "participio": {
+   "es": "sonado",
+   "is": "hljómað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soñar",
+   "is": "að dreyma"
+  },
+  "presente": {
+   "es": "yo sueño · él sueña",
+   "is": "mig dreymir · hann dreymir"
+  },
+  "indefinido": {
+   "es": "él soñó",
+   "is": "hann dreymdi"
+  },
+  "imperfecto": {
+   "es": "él soñaba",
+   "is": "hann var að dreyma"
+  },
+  "futuro": {
+   "es": "él soñará",
+   "is": "hann mun dreyma"
+  },
+  "subjuntivo": {
+   "es": "que él sueñe",
+   "is": "að hann dreymi"
+  },
+  "participio": {
+   "es": "soñado",
+   "is": "dreymt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "teñir",
+   "is": "að lita"
+  },
+  "presente": {
+   "es": "yo tiño · él tiñe",
+   "is": "ég lita · hann litar"
+  },
+  "indefinido": {
+   "es": "él tiñó",
+   "is": "hann litaði"
+  },
+  "imperfecto": {
+   "es": "él teñía",
+   "is": "hann var að lita"
+  },
+  "futuro": {
+   "es": "él teñirá",
+   "is": "hann mun lita"
+  },
+  "subjuntivo": {
+   "es": "que él tiña",
+   "is": "að hann liti"
+  },
+  "participio": {
+   "es": "teñido",
+   "is": "litað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traducir",
+   "is": "að þýða"
+  },
+  "presente": {
+   "es": "yo traduzco · él traduce",
+   "is": "ég þýði · hann þýðir"
+  },
+  "indefinido": {
+   "es": "él tradujo",
+   "is": "hann þýddi"
+  },
+  "imperfecto": {
+   "es": "él traducía",
+   "is": "hann var að þýða"
+  },
+  "futuro": {
+   "es": "él traducirá",
+   "is": "hann mun þýða"
+  },
+  "subjuntivo": {
+   "es": "que él traduzca",
+   "is": "að hann þýði"
+  },
+  "participio": {
+   "es": "traducido",
+   "is": "þýtt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "verter",
+   "is": "að hella • að sulla"
+  },
+  "presente": {
+   "es": "yo vierto · él vierte",
+   "is": "ég helli · hann hellir"
+  },
+  "indefinido": {
+   "es": "él vertió",
+   "is": "hann hellti"
+  },
+  "imperfecto": {
+   "es": "él vertía",
+   "is": "hann var að hella"
+  },
+  "futuro": {
+   "es": "él verterá",
+   "is": "hann mun hella"
+  },
+  "subjuntivo": {
+   "es": "que él vierta",
+   "is": "að hann helli"
+  },
+  "participio": {
+   "es": "vertido",
+   "is": "hellt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vestir",
+   "is": "að klæða"
+  },
+  "presente": {
+   "es": "yo visto · él viste",
+   "is": "ég klæði · hann klæðir"
+  },
+  "indefinido": {
+   "es": "él vistió",
+   "is": "hann klæddi"
+  },
+  "imperfecto": {
+   "es": "él vestía",
+   "is": "hann var að klæða"
+  },
+  "futuro": {
+   "es": "él vestirá",
+   "is": "hann mun klæða"
+  },
+  "subjuntivo": {
+   "es": "que él vista",
+   "is": "að hann klæði"
+  },
+  "participio": {
+   "es": "vestido",
+   "is": "klætt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volver",
+   "is": "að koma aftur • að snúa aftur"
+  },
+  "presente": {
+   "es": "yo vuelvo · él vuelve",
+   "is": "ég kem aftur · hann kemur aftur"
+  },
+  "indefinido": {
+   "es": "él volvió",
+   "is": "hann kom aftur"
+  },
+  "imperfecto": {
+   "es": "él volvía",
+   "is": "hann var að koma aftur"
+  },
+  "futuro": {
+   "es": "él volverá",
+   "is": "hann mun koma aftur"
+  },
+  "subjuntivo": {
+   "es": "que él vuelva",
+   "is": "að hann komi aftur"
+  },
+  "participio": {
+   "es": "vuelto",
+   "is": "komið aftur"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abastecer",
+   "is": "að birgja • að sjá fyrir"
+  },
+  "presente": {
+   "es": "yo abastezco · él abastece",
+   "is": "ég birgi · hann birgir"
+  },
+  "indefinido": {
+   "es": "él abasteció",
+   "is": "hann birgði"
+  },
+  "imperfecto": {
+   "es": "él abastecía",
+   "is": "hann var að birgja"
+  },
+  "futuro": {
+   "es": "él abastecerá",
+   "is": "hann mun birgja"
+  },
+  "subjuntivo": {
+   "es": "que él abastezca",
+   "is": "að hann birgi"
+  },
+  "participio": {
+   "es": "abastecido",
+   "is": "birgt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "acordar",
+   "is": "að semja um • að ákveða"
+  },
+  "presente": {
+   "es": "yo acuerdo · él acuerda",
+   "is": "ég sem um · hann semur um"
+  },
+  "indefinido": {
+   "es": "él acordó",
+   "is": "hann samdi um"
+  },
+  "imperfecto": {
+   "es": "él acordaba",
+   "is": "hann var að semja um"
+  },
+  "futuro": {
+   "es": "él acordará",
+   "is": "hann mun semja um"
+  },
+  "subjuntivo": {
+   "es": "que él acuerde",
+   "is": "að hann semji um"
+  },
+  "participio": {
+   "es": "acordado",
+   "is": "samið um"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adquirir",
+   "is": "að eignast • að kaupa"
+  },
+  "presente": {
+   "es": "yo adquiero · él adquiere",
+   "is": "ég eignast · hann eignast"
+  },
+  "indefinido": {
+   "es": "él adquirió",
+   "is": "hann eignaðist"
+  },
+  "imperfecto": {
+   "es": "él adquiría",
+   "is": "hann var að eignast"
+  },
+  "futuro": {
+   "es": "él adquirirá",
+   "is": "hann mun eignast"
+  },
+  "subjuntivo": {
+   "es": "que él adquiera",
+   "is": "að hann eignist"
+  },
+  "participio": {
+   "es": "adquirido",
+   "is": "eignast"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adscribir",
+   "is": "að úthluta • að skipa"
+  },
+  "presente": {
+   "es": "yo adscribo · él adscribe",
+   "is": "ég úthluta · hann úthlutar"
+  },
+  "indefinido": {
+   "es": "él adscribió",
+   "is": "hann úthlutaði"
+  },
+  "imperfecto": {
+   "es": "él adscribía",
+   "is": "hann var að úthluta"
+  },
+  "futuro": {
+   "es": "él adscribirá",
+   "is": "hann mun úthluta"
+  },
+  "subjuntivo": {
+   "es": "que él adscriba",
+   "is": "að hann úthluti"
+  },
+  "participio": {
+   "es": "adscrito",
+   "is": "úthlutað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ahumar",
+   "is": "að reykja (mat)"
+  },
+  "presente": {
+   "es": "yo ahúmo · él ahúma",
+   "is": "ég reyki · hann reykir"
+  },
+  "indefinido": {
+   "es": "él ahumó",
+   "is": "hann reykti"
+  },
+  "imperfecto": {
+   "es": "él ahumaba",
+   "is": "hann var að reykja"
+  },
+  "futuro": {
+   "es": "él ahumará",
+   "is": "hann mun reykja"
+  },
+  "subjuntivo": {
+   "es": "que él ahúme",
+   "is": "að hann reyki"
+  },
+  "participio": {
+   "es": "ahumado",
+   "is": "reykt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aislar",
+   "is": "að einangra"
+  },
+  "presente": {
+   "es": "yo aíslo · él aísla",
+   "is": "ég einangra · hann einangrar"
+  },
+  "indefinido": {
+   "es": "él aisló",
+   "is": "hann einangraði"
+  },
+  "imperfecto": {
+   "es": "él aislaba",
+   "is": "hann var að einangra"
+  },
+  "futuro": {
+   "es": "él aislará",
+   "is": "hann mun einangra"
+  },
+  "subjuntivo": {
+   "es": "que él aísle",
+   "is": "að hann einangri"
+  },
+  "participio": {
+   "es": "aislado",
+   "is": "einangrað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "alentar",
+   "is": "að hvetja"
+  },
+  "presente": {
+   "es": "yo aliento · él alienta",
+   "is": "ég hvet · hann hvetur"
+  },
+  "indefinido": {
+   "es": "él alentó",
+   "is": "hann hvatti"
+  },
+  "imperfecto": {
+   "es": "él alentaba",
+   "is": "hann var að hvetja"
+  },
+  "futuro": {
+   "es": "él alentará",
+   "is": "hann mun hvetja"
+  },
+  "subjuntivo": {
+   "es": "que él aliente",
+   "is": "að hann hvetji"
+  },
+  "participio": {
+   "es": "alentado",
+   "is": "hvatt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "apostar",
+   "is": "að veðja"
+  },
+  "presente": {
+   "es": "yo apuesto · él apuesta",
+   "is": "ég veðja · hann veðjar"
+  },
+  "indefinido": {
+   "es": "él apostó",
+   "is": "hann veðjaði"
+  },
+  "imperfecto": {
+   "es": "él apostaba",
+   "is": "hann var að veðja"
+  },
+  "futuro": {
+   "es": "él apostará",
+   "is": "hann mun veðja"
+  },
+  "subjuntivo": {
+   "es": "que él apueste",
+   "is": "að hann veðji"
+  },
+  "participio": {
+   "es": "apostado",
+   "is": "veðjað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aprobar",
+   "is": "að standast (próf) • að samþykkja"
+  },
+  "presente": {
+   "es": "yo apruebo · él aprueba",
+   "is": "ég stenst · hann stenst"
+  },
+  "indefinido": {
+   "es": "él aprobó",
+   "is": "hann stóðst"
+  },
+  "imperfecto": {
+   "es": "él aprobaba",
+   "is": "hann var að standast"
+  },
+  "futuro": {
+   "es": "él aprobará",
+   "is": "hann mun standast"
+  },
+  "subjuntivo": {
+   "es": "que él apruebe",
+   "is": "að hann standist"
+  },
+  "participio": {
+   "es": "aprobado",
+   "is": "staðist"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "arrepentirse",
+   "is": "að iðrast • að sjá eftir"
+  },
+  "presente": {
+   "es": "yo me arrepiento · él se arrepiente",
+   "is": "ég iðrast · hann iðrast"
+  },
+  "indefinido": {
+   "es": "él se arrepintió",
+   "is": "hann iðraðist"
+  },
+  "imperfecto": {
+   "es": "él se arrepentía",
+   "is": "hann iðraðist"
+  },
+  "futuro": {
+   "es": "él se arrepentirá",
+   "is": "hann mun iðrast"
+  },
+  "subjuntivo": {
+   "es": "que él se arrepienta",
+   "is": "að hann iðrist"
+  },
+  "participio": {
+   "es": "arrepentido",
+   "is": "iðrast"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "asir",
+   "is": "að grípa"
+  },
+  "presente": {
+   "es": "yo asgo · él ase",
+   "is": "ég gríp · hann grípur"
+  },
+  "indefinido": {
+   "es": "él asió",
+   "is": "hann greip"
+  },
+  "imperfecto": {
+   "es": "él asía",
+   "is": "hann var að grípa"
+  },
+  "futuro": {
+   "es": "él asirá",
+   "is": "hann mun grípa"
+  },
+  "subjuntivo": {
+   "es": "que él asga",
+   "is": "að hann grípi"
+  },
+  "participio": {
+   "es": "asido",
+   "is": "gripið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atravesar",
+   "is": "að fara yfir • að fara í gegnum"
+  },
+  "presente": {
+   "es": "yo atravieso · él atraviesa",
+   "is": "ég fer yfir · hann fer yfir"
+  },
+  "indefinido": {
+   "es": "él atravesó",
+   "is": "hann fór yfir"
+  },
+  "imperfecto": {
+   "es": "él atravesaba",
+   "is": "hann var að fara yfir"
+  },
+  "futuro": {
+   "es": "él atravesará",
+   "is": "hann mun fara yfir"
+  },
+  "subjuntivo": {
+   "es": "que él atraviese",
+   "is": "að hann fari yfir"
+  },
+  "participio": {
+   "es": "atravesado",
+   "is": "farið yfir"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aullar",
+   "is": "að ýlfra • að spangóla"
+  },
+  "presente": {
+   "es": "yo aúllo · él aúlla",
+   "is": "ég ýlfra · hann ýlfrar"
+  },
+  "indefinido": {
+   "es": "él aulló",
+   "is": "hann ýlfraði"
+  },
+  "imperfecto": {
+   "es": "él aullaba",
+   "is": "hann var að ýlfra"
+  },
+  "futuro": {
+   "es": "él aullará",
+   "is": "hann mun ýlfra"
+  },
+  "subjuntivo": {
+   "es": "que él aúlle",
+   "is": "að hann ýlfri"
+  },
+  "participio": {
+   "es": "aullado",
+   "is": "ýlfrað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concertar",
+   "is": "að semja um • að skipuleggja"
+  },
+  "presente": {
+   "es": "yo concierto · él concierta",
+   "is": "ég sem um · hann semur um"
+  },
+  "indefinido": {
+   "es": "él concertó",
+   "is": "hann samdi um"
+  },
+  "imperfecto": {
+   "es": "él concertaba",
+   "is": "hann var að semja um"
+  },
+  "futuro": {
+   "es": "él concertará",
+   "is": "hann mun semja um"
+  },
+  "subjuntivo": {
+   "es": "que él concierte",
+   "is": "að hann semji um"
+  },
+  "participio": {
+   "es": "concertado",
+   "is": "samið um"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "consolar",
+   "is": "að hugga"
+  },
+  "presente": {
+   "es": "yo consuelo · él consuela",
+   "is": "ég hugga · hann huggar"
+  },
+  "indefinido": {
+   "es": "él consoló",
+   "is": "hann huggaði"
+  },
+  "imperfecto": {
+   "es": "él consolaba",
+   "is": "hann var að hugga"
+  },
+  "futuro": {
+   "es": "él consolará",
+   "is": "hann mun hugga"
+  },
+  "subjuntivo": {
+   "es": "que él consuele",
+   "is": "að hann huggi"
+  },
+  "participio": {
+   "es": "consolado",
+   "is": "huggað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contener",
+   "is": "að innihalda"
+  },
+  "presente": {
+   "es": "yo contengo · él contiene",
+   "is": "ég inniheld · það inniheldur"
+  },
+  "indefinido": {
+   "es": "él contuvo",
+   "is": "það innihélt"
+  },
+  "imperfecto": {
+   "es": "él contenía",
+   "is": "það innihélt"
+  },
+  "futuro": {
+   "es": "él contendrá",
+   "is": "það mun innihalda"
+  },
+  "subjuntivo": {
+   "es": "que él contenga",
+   "is": "að það innihaldi"
+  },
+  "participio": {
+   "es": "contenido",
+   "is": "innihaldið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contraerse",
+   "is": "að dragast saman"
+  },
+  "presente": {
+   "es": "yo me contraigo · él se contrae",
+   "is": "ég dregst saman · það dregst saman"
+  },
+  "indefinido": {
+   "es": "él se contrajo",
+   "is": "það dróst saman"
+  },
+  "imperfecto": {
+   "es": "él se contraía",
+   "is": "það var að dragast saman"
+  },
+  "futuro": {
+   "es": "él se contraerá",
+   "is": "það mun dragast saman"
+  },
+  "subjuntivo": {
+   "es": "que él se contraiga",
+   "is": "að það dragist saman"
+  },
+  "participio": {
+   "es": "contraído",
+   "is": "dregist saman"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contribuir",
+   "is": "að stuðla að • að leggja af mörkum"
+  },
+  "presente": {
+   "es": "yo contribuyo · él contribuye",
+   "is": "ég stuðla að · hann stuðlar að"
+  },
+  "indefinido": {
+   "es": "él contribuyó",
+   "is": "hann stuðlaði að"
+  },
+  "imperfecto": {
+   "es": "él contribuía",
+   "is": "hann var að stuðla að"
+  },
+  "futuro": {
+   "es": "él contribuirá",
+   "is": "hann mun stuðla að"
+  },
+  "subjuntivo": {
+   "es": "que él contribuya",
+   "is": "að hann stuðli að"
+  },
+  "participio": {
+   "es": "contribuido",
+   "is": "stuðlað að"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "corregir",
+   "is": "að leiðrétta"
+  },
+  "presente": {
+   "es": "yo corrijo · él corrige",
+   "is": "ég leiðrétti · hann leiðréttir"
+  },
+  "indefinido": {
+   "es": "él corrigió",
+   "is": "hann leiðrétti"
+  },
+  "imperfecto": {
+   "es": "él corregía",
+   "is": "hann var að leiðrétta"
+  },
+  "futuro": {
+   "es": "él corregirá",
+   "is": "hann mun leiðrétta"
+  },
+  "subjuntivo": {
+   "es": "que él corrija",
+   "is": "að hann leiðrétti"
+  },
+  "participio": {
+   "es": "corregido",
+   "is": "leiðrétt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cubrir",
+   "is": "að hylja • að þekja"
+  },
+  "presente": {
+   "es": "yo cubro · él cubre",
+   "is": "ég hyl · hann hylur"
+  },
+  "indefinido": {
+   "es": "él cubrió",
+   "is": "hann huldi"
+  },
+  "imperfecto": {
+   "es": "él cubría",
+   "is": "hann var að hylja"
+  },
+  "futuro": {
+   "es": "él cubrirá",
+   "is": "hann mun hylja"
+  },
+  "subjuntivo": {
+   "es": "que él cubra",
+   "is": "að hann hylji"
+  },
+  "participio": {
+   "es": "cubierto",
+   "is": "hulið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "defender",
+   "is": "að verja"
+  },
+  "presente": {
+   "es": "yo defiendo · él defiende",
+   "is": "ég ver · hann ver"
+  },
+  "indefinido": {
+   "es": "él defendió",
+   "is": "hann varði"
+  },
+  "imperfecto": {
+   "es": "él defendía",
+   "is": "hann var að verja"
+  },
+  "futuro": {
+   "es": "él defenderá",
+   "is": "hann mun verja"
+  },
+  "subjuntivo": {
+   "es": "que él defienda",
+   "is": "að hann verji"
+  },
+  "participio": {
+   "es": "defendido",
+   "is": "varið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demoler",
+   "is": "að rífa niður"
+  },
+  "presente": {
+   "es": "yo demuelo · él demuele",
+   "is": "ég ríf niður · hann rífur niður"
+  },
+  "indefinido": {
+   "es": "él demolió",
+   "is": "hann reif niður"
+  },
+  "imperfecto": {
+   "es": "él demolía",
+   "is": "hann var að rífa niður"
+  },
+  "futuro": {
+   "es": "él demolerá",
+   "is": "hann mun rífa niður"
+  },
+  "subjuntivo": {
+   "es": "que él demuela",
+   "is": "að hann rífi niður"
+  },
+  "participio": {
+   "es": "demolido",
+   "is": "rifið niður"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demostrar",
+   "is": "að sanna • að sýna"
+  },
+  "presente": {
+   "es": "yo demuestro · él demuestra",
+   "is": "ég sanna · hann sannar"
+  },
+  "indefinido": {
+   "es": "él demostró",
+   "is": "hann sannaði"
+  },
+  "imperfecto": {
+   "es": "él demostraba",
+   "is": "hann var að sanna"
+  },
+  "futuro": {
+   "es": "él demostrará",
+   "is": "hann mun sanna"
+  },
+  "subjuntivo": {
+   "es": "que él demuestre",
+   "is": "að hann sanni"
+  },
+  "participio": {
+   "es": "demostrado",
+   "is": "sannað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "derretirse",
+   "is": "að bráðna"
+  },
+  "presente": {
+   "es": "yo me derrito · él se derrite",
+   "is": "ég bráðna · það bráðnar"
+  },
+  "indefinido": {
+   "es": "él se derritió",
+   "is": "það bráðnaði"
+  },
+  "imperfecto": {
+   "es": "él se derretía",
+   "is": "það var að bráðna"
+  },
+  "futuro": {
+   "es": "él se derretirá",
+   "is": "það mun bráðna"
+  },
+  "subjuntivo": {
+   "es": "que él se derrita",
+   "is": "að það bráðni"
+  },
+  "participio": {
+   "es": "derretido",
+   "is": "bráðnað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descender",
+   "is": "að fara niður • að lækka"
+  },
+  "presente": {
+   "es": "yo desciendo · él desciende",
+   "is": "ég fer niður · hann fer niður"
+  },
+  "indefinido": {
+   "es": "él descendió",
+   "is": "hann fór niður"
+  },
+  "imperfecto": {
+   "es": "él descendía",
+   "is": "hann var að fara niður"
+  },
+  "futuro": {
+   "es": "él descenderá",
+   "is": "hann mun fara niður"
+  },
+  "subjuntivo": {
+   "es": "que él descienda",
+   "is": "að hann fari niður"
+  },
+  "participio": {
+   "es": "descendido",
+   "is": "farið niður"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenvolverse",
+   "is": "að bjarga sér"
+  },
+  "presente": {
+   "es": "yo me desenvuelvo · él se desenvuelve",
+   "is": "ég bjarga mér · hann bjargar sér"
+  },
+  "indefinido": {
+   "es": "él se desenvolvió",
+   "is": "hann bjargaði sér"
+  },
+  "imperfecto": {
+   "es": "él se desenvolvía",
+   "is": "hann var að bjarga sér"
+  },
+  "futuro": {
+   "es": "él se desenvolverá",
+   "is": "hann mun bjarga sér"
+  },
+  "subjuntivo": {
+   "es": "que él se desenvuelva",
+   "is": "að hann bjargi sér"
+  },
+  "participio": {
+   "es": "desenvuelto",
+   "is": "bjargað sér"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "destruir",
+   "is": "að eyðileggja"
+  },
+  "presente": {
+   "es": "yo destruyo · él destruye",
+   "is": "ég eyðilegg · hann eyðileggur"
+  },
+  "indefinido": {
+   "es": "él destruyó",
+   "is": "hann eyðilagði"
+  },
+  "imperfecto": {
+   "es": "él destruía",
+   "is": "hann var að eyðileggja"
+  },
+  "futuro": {
+   "es": "él destruirá",
+   "is": "hann mun eyðileggja"
+  },
+  "subjuntivo": {
+   "es": "que él destruya",
+   "is": "að hann eyðileggi"
+  },
+  "participio": {
+   "es": "destruido",
+   "is": "eyðilagt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "diferir",
+   "is": "að vera frábrugðinn • að fresta"
+  },
+  "presente": {
+   "es": "yo difiero · él difiere",
+   "is": "ég er frábrugðinn · hann er frábrugðinn"
+  },
+  "indefinido": {
+   "es": "él difirió",
+   "is": "hann var frábrugðinn"
+  },
+  "imperfecto": {
+   "es": "él difería",
+   "is": "hann var frábrugðinn"
+  },
+  "futuro": {
+   "es": "él diferirá",
+   "is": "hann mun vera frábrugðinn"
+  },
+  "subjuntivo": {
+   "es": "que él difiera",
+   "is": "að hann sé frábrugðinn"
+  },
+  "participio": {
+   "es": "diferido",
+   "is": "verið frábrugðinn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distraer",
+   "is": "að trufla • að skemmta"
+  },
+  "presente": {
+   "es": "yo distraigo · él distrae",
+   "is": "ég trufla · hann truflar"
+  },
+  "indefinido": {
+   "es": "él distrajo",
+   "is": "hann truflaði"
+  },
+  "imperfecto": {
+   "es": "él distraía",
+   "is": "hann var að trufla"
+  },
+  "futuro": {
+   "es": "él distraerá",
+   "is": "hann mun trufla"
+  },
+  "subjuntivo": {
+   "es": "que él distraiga",
+   "is": "að hann trufli"
+  },
+  "participio": {
+   "es": "distraído",
+   "is": "truflað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distribuir",
+   "is": "að dreifa • að úthluta"
+  },
+  "presente": {
+   "es": "yo distribuyo · él distribuye",
+   "is": "ég dreifi · hann dreifir"
+  },
+  "indefinido": {
+   "es": "él distribuyó",
+   "is": "hann dreifði"
+  },
+  "imperfecto": {
+   "es": "él distribuía",
+   "is": "hann var að dreifa"
+  },
+  "futuro": {
+   "es": "él distribuirá",
+   "is": "hann mun dreifa"
+  },
+  "subjuntivo": {
+   "es": "que él distribuya",
+   "is": "að hann dreifi"
+  },
+  "participio": {
+   "es": "distribuido",
+   "is": "dreift"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "divertirse",
+   "is": "að skemmta sér"
+  },
+  "presente": {
+   "es": "yo me divierto · él se divierte",
+   "is": "ég skemmti mér · hann skemmtir sér"
+  },
+  "indefinido": {
+   "es": "él se divirtió",
+   "is": "hann skemmti sér"
+  },
+  "imperfecto": {
+   "es": "él se divertía",
+   "is": "hann var að skemmta sér"
+  },
+  "futuro": {
+   "es": "él se divertirá",
+   "is": "hann mun skemmta sér"
+  },
+  "subjuntivo": {
+   "es": "que él se divierta",
+   "is": "að hann skemmti sér"
+  },
+  "participio": {
+   "es": "divertido",
+   "is": "skemmt sér"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encerrar",
+   "is": "að loka inni"
+  },
+  "presente": {
+   "es": "yo encierro · él encierra",
+   "is": "ég loka inni · hann lokar inni"
+  },
+  "indefinido": {
+   "es": "él encerró",
+   "is": "hann lokaði inni"
+  },
+  "imperfecto": {
+   "es": "él encerraba",
+   "is": "hann var að loka inni"
+  },
+  "futuro": {
+   "es": "él encerrará",
+   "is": "hann mun loka inni"
+  },
+  "subjuntivo": {
+   "es": "que él encierre",
+   "is": "að hann loki inni"
+  },
+  "participio": {
+   "es": "encerrado",
+   "is": "lokað inni"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encomendar",
+   "is": "að fela • að treysta fyrir"
+  },
+  "presente": {
+   "es": "yo encomiendo · él encomienda",
+   "is": "ég fel · hann felur"
+  },
+  "indefinido": {
+   "es": "él encomendó",
+   "is": "hann faldi"
+  },
+  "imperfecto": {
+   "es": "él encomendaba",
+   "is": "hann var að fela"
+  },
+  "futuro": {
+   "es": "él encomendará",
+   "is": "hann mun fela"
+  },
+  "subjuntivo": {
+   "es": "que él encomiende",
+   "is": "að hann feli"
+  },
+  "participio": {
+   "es": "encomendado",
+   "is": "falið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "enterrar",
+   "is": "að jarða • að grafa"
+  },
+  "presente": {
+   "es": "yo entierro · él entierra",
+   "is": "ég jarða · hann jarðar"
+  },
+  "indefinido": {
+   "es": "él enterró",
+   "is": "hann jarðaði"
+  },
+  "imperfecto": {
+   "es": "él enterraba",
+   "is": "hann var að jarða"
+  },
+  "futuro": {
+   "es": "él enterrará",
+   "is": "hann mun jarða"
+  },
+  "subjuntivo": {
+   "es": "que él entierre",
+   "is": "að hann jarði"
+  },
+  "participio": {
+   "es": "enterrado",
+   "is": "jarðað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entretener",
+   "is": "að skemmta • að tefja"
+  },
+  "presente": {
+   "es": "yo entretengo · él entretiene",
+   "is": "ég skemmti · hann skemmtir"
+  },
+  "indefinido": {
+   "es": "él entretuvo",
+   "is": "hann skemmti"
+  },
+  "imperfecto": {
+   "es": "él entretenía",
+   "is": "hann var að skemmta"
+  },
+  "futuro": {
+   "es": "él entretendrá",
+   "is": "hann mun skemmta"
+  },
+  "subjuntivo": {
+   "es": "que él entretenga",
+   "is": "að hann skemmti"
+  },
+  "participio": {
+   "es": "entretenido",
+   "is": "skemmt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "envolver",
+   "is": "að pakka inn • að vefja"
+  },
+  "presente": {
+   "es": "yo envuelvo · él envuelve",
+   "is": "ég pakka inn · hann pakkar inn"
+  },
+  "indefinido": {
+   "es": "él envolvió",
+   "is": "hann pakkaði inn"
+  },
+  "imperfecto": {
+   "es": "él envolvía",
+   "is": "hann var að pakka inn"
+  },
+  "futuro": {
+   "es": "él envolverá",
+   "is": "hann mun pakka inn"
+  },
+  "subjuntivo": {
+   "es": "que él envuelva",
+   "is": "að hann pakki inn"
+  },
+  "participio": {
+   "es": "envuelto",
+   "is": "pakkað inn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esforzarse",
+   "is": "að leggja sig fram"
+  },
+  "presente": {
+   "es": "yo me esfuerzo · él se esfuerza",
+   "is": "ég legg mig fram · hann leggur sig fram"
+  },
+  "indefinido": {
+   "es": "él se esforzó",
+   "is": "hann lagði sig fram"
+  },
+  "imperfecto": {
+   "es": "él se esforzaba",
+   "is": "hann var að leggja sig fram"
+  },
+  "futuro": {
+   "es": "él se esforzará",
+   "is": "hann mun leggja sig fram"
+  },
+  "subjuntivo": {
+   "es": "que él se esfuerce",
+   "is": "að hann leggi sig fram"
+  },
+  "participio": {
+   "es": "esforzado",
+   "is": "lagt sig fram"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "establecer",
+   "is": "að stofna • að ákveða"
+  },
+  "presente": {
+   "es": "yo establezco · él establece",
+   "is": "ég stofna · hann stofnar"
+  },
+  "indefinido": {
+   "es": "él estableció",
+   "is": "hann stofnaði"
+  },
+  "imperfecto": {
+   "es": "él establecía",
+   "is": "hann var að stofna"
+  },
+  "futuro": {
+   "es": "él establecerá",
+   "is": "hann mun stofna"
+  },
+  "subjuntivo": {
+   "es": "que él establezca",
+   "is": "að hann stofni"
+  },
+  "participio": {
+   "es": "establecido",
+   "is": "stofnað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estremecerse",
+   "is": "að skjálfa • að fá hroll"
+  },
+  "presente": {
+   "es": "yo me estremezco · él se estremece",
+   "is": "ég skelf · hann skelfur"
+  },
+  "indefinido": {
+   "es": "él se estremeció",
+   "is": "hann skalf"
+  },
+  "imperfecto": {
+   "es": "él se estremecía",
+   "is": "hann var að skjálfa"
+  },
+  "futuro": {
+   "es": "él se estremecerá",
+   "is": "hann mun skjálfa"
+  },
+  "subjuntivo": {
+   "es": "que él se estremezca",
+   "is": "að hann skjálfi"
+  },
+  "participio": {
+   "es": "estremecido",
+   "is": "skolfið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "excluir",
+   "is": "að útiloka"
+  },
+  "presente": {
+   "es": "yo excluyo · él excluye",
+   "is": "ég útiloka · hann útilokar"
+  },
+  "indefinido": {
+   "es": "él excluyó",
+   "is": "hann útilokaði"
+  },
+  "imperfecto": {
+   "es": "él excluía",
+   "is": "hann var að útiloka"
+  },
+  "futuro": {
+   "es": "él excluirá",
+   "is": "hann mun útiloka"
+  },
+  "subjuntivo": {
+   "es": "que él excluya",
+   "is": "að hann útiloki"
+  },
+  "participio": {
+   "es": "excluido",
+   "is": "útilokað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "expedir",
+   "is": "að gefa út • að senda"
+  },
+  "presente": {
+   "es": "yo expido · él expide",
+   "is": "ég gef út · hann gefur út"
+  },
+  "indefinido": {
+   "es": "él expidió",
+   "is": "hann gaf út"
+  },
+  "imperfecto": {
+   "es": "él expedía",
+   "is": "hann var að gefa út"
+  },
+  "futuro": {
+   "es": "él expedirá",
+   "is": "hann mun gefa út"
+  },
+  "subjuntivo": {
+   "es": "que él expida",
+   "is": "að hann gefi út"
+  },
+  "participio": {
+   "es": "expedido",
+   "is": "gefið út"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "exponer",
+   "is": "að sýna • að setja fram"
+  },
+  "presente": {
+   "es": "yo expongo · él expone",
+   "is": "ég sýni · hann sýnir"
+  },
+  "indefinido": {
+   "es": "él expuso",
+   "is": "hann sýndi"
+  },
+  "imperfecto": {
+   "es": "él exponía",
+   "is": "hann var að sýna"
+  },
+  "futuro": {
+   "es": "él expondrá",
+   "is": "hann mun sýna"
+  },
+  "subjuntivo": {
+   "es": "que él exponga",
+   "is": "að hann sýni"
+  },
+  "participio": {
+   "es": "expuesto",
+   "is": "sýnt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "extender",
+   "is": "að breiða út • að teygja"
+  },
+  "presente": {
+   "es": "yo extiendo · él extiende",
+   "is": "ég breiði út · hann breiðir út"
+  },
+  "indefinido": {
+   "es": "él extendió",
+   "is": "hann breiddi út"
+  },
+  "imperfecto": {
+   "es": "él extendía",
+   "is": "hann var að breiða út"
+  },
+  "futuro": {
+   "es": "él extenderá",
+   "is": "hann mun breiða út"
+  },
+  "subjuntivo": {
+   "es": "que él extienda",
+   "is": "að hann breiði út"
+  },
+  "participio": {
+   "es": "extendido",
+   "is": "breitt út"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fluir",
+   "is": "að renna • að streyma"
+  },
+  "presente": {
+   "es": "yo fluyo · él fluye",
+   "is": "ég renn · það rennur"
+  },
+  "indefinido": {
+   "es": "él fluyó",
+   "is": "það rann"
+  },
+  "imperfecto": {
+   "es": "él fluía",
+   "is": "það var að renna"
+  },
+  "futuro": {
+   "es": "él fluirá",
+   "is": "það mun renna"
+  },
+  "subjuntivo": {
+   "es": "que él fluya",
+   "is": "að það renni"
+  },
+  "participio": {
+   "es": "fluido",
+   "is": "runnið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fortalecer",
+   "is": "að styrkja"
+  },
+  "presente": {
+   "es": "yo fortalezco · él fortalece",
+   "is": "ég styrki · hann styrkir"
+  },
+  "indefinido": {
+   "es": "él fortaleció",
+   "is": "hann styrkti"
+  },
+  "imperfecto": {
+   "es": "él fortalecía",
+   "is": "hann var að styrkja"
+  },
+  "futuro": {
+   "es": "él fortalecerá",
+   "is": "hann mun styrkja"
+  },
+  "subjuntivo": {
+   "es": "que él fortalezca",
+   "is": "að hann styrki"
+  },
+  "participio": {
+   "es": "fortalecido",
+   "is": "styrkt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gemir",
+   "is": "að stynja"
+  },
+  "presente": {
+   "es": "yo gimo · él gime",
+   "is": "ég styn · hann stynur"
+  },
+  "indefinido": {
+   "es": "él gimió",
+   "is": "hann stundi"
+  },
+  "imperfecto": {
+   "es": "él gemía",
+   "is": "hann var að stynja"
+  },
+  "futuro": {
+   "es": "él gemirá",
+   "is": "hann mun stynja"
+  },
+  "subjuntivo": {
+   "es": "que él gima",
+   "is": "að hann stynji"
+  },
+  "participio": {
+   "es": "gemido",
+   "is": "stunið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gobernar",
+   "is": "að stjórna • að ríkja"
+  },
+  "presente": {
+   "es": "yo gobierno · él gobierna",
+   "is": "ég stjórna · hann stjórnar"
+  },
+  "indefinido": {
+   "es": "él gobernó",
+   "is": "hann stjórnaði"
+  },
+  "imperfecto": {
+   "es": "él gobernaba",
+   "is": "hann var að stjórna"
+  },
+  "futuro": {
+   "es": "él gobernará",
+   "is": "hann mun stjórna"
+  },
+  "subjuntivo": {
+   "es": "que él gobierne",
+   "is": "að hann stjórni"
+  },
+  "participio": {
+   "es": "gobernado",
+   "is": "stjórnað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gruñir",
+   "is": "að urra • að nöldra"
+  },
+  "presente": {
+   "es": "yo gruño · él gruñe",
+   "is": "ég urra · hann urrar"
+  },
+  "indefinido": {
+   "es": "él gruñó",
+   "is": "hann urraði"
+  },
+  "imperfecto": {
+   "es": "él gruñía",
+   "is": "hann var að urra"
+  },
+  "futuro": {
+   "es": "él gruñirá",
+   "is": "hann mun urra"
+  },
+  "subjuntivo": {
+   "es": "que él gruña",
+   "is": "að hann urri"
+  },
+  "participio": {
+   "es": "gruñido",
+   "is": "urrað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "herir",
+   "is": "að særa • að meiða"
+  },
+  "presente": {
+   "es": "yo hiero · él hiere",
+   "is": "ég særi · hann særir"
+  },
+  "indefinido": {
+   "es": "él hirió",
+   "is": "hann særði"
+  },
+  "imperfecto": {
+   "es": "él hería",
+   "is": "hann var að særa"
+  },
+  "futuro": {
+   "es": "él herirá",
+   "is": "hann mun særa"
+  },
+  "subjuntivo": {
+   "es": "que él hiera",
+   "is": "að hann særi"
+  },
+  "participio": {
+   "es": "herido",
+   "is": "sært"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hervir",
+   "is": "að sjóða"
+  },
+  "presente": {
+   "es": "yo hiervo · él hierve",
+   "is": "ég sýð · það sýður"
+  },
+  "indefinido": {
+   "es": "él hirvió",
+   "is": "það sauð"
+  },
+  "imperfecto": {
+   "es": "él hervía",
+   "is": "það var að sjóða"
+  },
+  "futuro": {
+   "es": "él hervirá",
+   "is": "það mun sjóða"
+  },
+  "subjuntivo": {
+   "es": "que él hierva",
+   "is": "að það sjóði"
+  },
+  "participio": {
+   "es": "hervido",
+   "is": "soðið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "huir",
+   "is": "að flýja"
+  },
+  "presente": {
+   "es": "yo huyo · él huye",
+   "is": "ég flý · hann flýr"
+  },
+  "indefinido": {
+   "es": "él huyó",
+   "is": "hann flúði"
+  },
+  "imperfecto": {
+   "es": "él huía",
+   "is": "hann var að flýja"
+  },
+  "futuro": {
+   "es": "él huirá",
+   "is": "hann mun flýja"
+  },
+  "subjuntivo": {
+   "es": "que él huya",
+   "is": "að hann flýi"
+  },
+  "participio": {
+   "es": "huido",
+   "is": "flúið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "impedir",
+   "is": "að hindra • að koma í veg fyrir"
+  },
+  "presente": {
+   "es": "yo impido · él impide",
+   "is": "ég hindra · hann hindrar"
+  },
+  "indefinido": {
+   "es": "él impidió",
+   "is": "hann hindraði"
+  },
+  "imperfecto": {
+   "es": "él impedía",
+   "is": "hann var að hindra"
+  },
+  "futuro": {
+   "es": "él impedirá",
+   "is": "hann mun hindra"
+  },
+  "subjuntivo": {
+   "es": "que él impida",
+   "is": "að hann hindri"
+  },
+  "participio": {
+   "es": "impedido",
+   "is": "hindrað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imprimir",
+   "is": "að prenta"
+  },
+  "presente": {
+   "es": "yo imprimo · él imprime",
+   "is": "ég prenta · hann prentar"
+  },
+  "indefinido": {
+   "es": "él imprimió",
+   "is": "hann prentaði"
+  },
+  "imperfecto": {
+   "es": "él imprimía",
+   "is": "hann var að prenta"
+  },
+  "futuro": {
+   "es": "él imprimirá",
+   "is": "hann mun prenta"
+  },
+  "subjuntivo": {
+   "es": "que él imprima",
+   "is": "að hann prenti"
+  },
+  "participio": {
+   "es": "impreso / imprimido",
+   "is": "prentað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "incluir",
+   "is": "að taka með • að fela í sér"
+  },
+  "presente": {
+   "es": "yo incluyo · él incluye",
+   "is": "ég tek með · hann tekur með"
+  },
+  "indefinido": {
+   "es": "él incluyó",
+   "is": "hann tók með"
+  },
+  "imperfecto": {
+   "es": "él incluía",
+   "is": "hann var að taka með"
+  },
+  "futuro": {
+   "es": "él incluirá",
+   "is": "hann mun taka með"
+  },
+  "subjuntivo": {
+   "es": "que él incluya",
+   "is": "að hann taki með"
+  },
+  "participio": {
+   "es": "incluido",
+   "is": "tekið með"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instituir",
+   "is": "að stofna • að koma á"
+  },
+  "presente": {
+   "es": "yo instituyo · él instituye",
+   "is": "ég stofna · hann stofnar"
+  },
+  "indefinido": {
+   "es": "él instituyó",
+   "is": "hann stofnaði"
+  },
+  "imperfecto": {
+   "es": "él instituía",
+   "is": "hann var að stofna"
+  },
+  "futuro": {
+   "es": "él instituirá",
+   "is": "hann mun stofna"
+  },
+  "subjuntivo": {
+   "es": "que él instituya",
+   "is": "að hann stofni"
+  },
+  "participio": {
+   "es": "instituido",
+   "is": "stofnað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instruir",
+   "is": "að kenna • að leiðbeina"
+  },
+  "presente": {
+   "es": "yo instruyo · él instruye",
+   "is": "ég kenni · hann kennir"
+  },
+  "indefinido": {
+   "es": "él instruyó",
+   "is": "hann kenndi"
+  },
+  "imperfecto": {
+   "es": "él instruía",
+   "is": "hann var að kenna"
+  },
+  "futuro": {
+   "es": "él instruirá",
+   "is": "hann mun kenna"
+  },
+  "subjuntivo": {
+   "es": "que él instruya",
+   "is": "að hann kenni"
+  },
+  "participio": {
+   "es": "instruido",
+   "is": "kennt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "invertir",
+   "is": "að fjárfesta"
+  },
+  "presente": {
+   "es": "yo invierto · él invierte",
+   "is": "ég fjárfesti · hann fjárfestir"
+  },
+  "indefinido": {
+   "es": "él invirtió",
+   "is": "hann fjárfesti"
+  },
+  "imperfecto": {
+   "es": "él invertía",
+   "is": "hann var að fjárfesta"
+  },
+  "futuro": {
+   "es": "él invertirá",
+   "is": "hann mun fjárfesta"
+  },
+  "subjuntivo": {
+   "es": "que él invierta",
+   "is": "að hann fjárfesti"
+  },
+  "participio": {
+   "es": "invertido",
+   "is": "fjárfest"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "moler",
+   "is": "að mala"
+  },
+  "presente": {
+   "es": "yo muelo · él muele",
+   "is": "ég mala · hann malar"
+  },
+  "indefinido": {
+   "es": "él molió",
+   "is": "hann malaði"
+  },
+  "imperfecto": {
+   "es": "él molía",
+   "is": "hann var að mala"
+  },
+  "futuro": {
+   "es": "él molerá",
+   "is": "hann mun mala"
+  },
+  "subjuntivo": {
+   "es": "que él muela",
+   "is": "að hann mali"
+  },
+  "participio": {
+   "es": "molido",
+   "is": "malað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mover",
+   "is": "að hreyfa • að færa"
+  },
+  "presente": {
+   "es": "yo muevo · él mueve",
+   "is": "ég hreyfi · hann hreyfir"
+  },
+  "indefinido": {
+   "es": "él movió",
+   "is": "hann hreyfði"
+  },
+  "imperfecto": {
+   "es": "él movía",
+   "is": "hann var að hreyfa"
+  },
+  "futuro": {
+   "es": "él moverá",
+   "is": "hann mun hreyfa"
+  },
+  "subjuntivo": {
+   "es": "que él mueva",
+   "is": "að hann hreyfi"
+  },
+  "participio": {
+   "es": "movido",
+   "is": "hreyft"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "negarse",
+   "is": "að neita"
+  },
+  "presente": {
+   "es": "yo me niego · él se niega",
+   "is": "ég neita · hann neitar"
+  },
+  "indefinido": {
+   "es": "él se negó",
+   "is": "hann neitaði"
+  },
+  "imperfecto": {
+   "es": "él se negaba",
+   "is": "hann var að neita"
+  },
+  "futuro": {
+   "es": "él se negará",
+   "is": "hann mun neita"
+  },
+  "subjuntivo": {
+   "es": "que él se niegue",
+   "is": "að hann neiti"
+  },
+  "participio": {
+   "es": "negado",
+   "is": "neitað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obedecer",
+   "is": "að hlýða"
+  },
+  "presente": {
+   "es": "yo obedezco · él obedece",
+   "is": "ég hlýði · hann hlýðir"
+  },
+  "indefinido": {
+   "es": "él obedeció",
+   "is": "hann hlýddi"
+  },
+  "imperfecto": {
+   "es": "él obedecía",
+   "is": "hann var að hlýða"
+  },
+  "futuro": {
+   "es": "él obedecerá",
+   "is": "hann mun hlýða"
+  },
+  "subjuntivo": {
+   "es": "que él obedezca",
+   "is": "að hann hlýði"
+  },
+  "participio": {
+   "es": "obedecido",
+   "is": "hlýtt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obstruir",
+   "is": "að stífla • að hindra"
+  },
+  "presente": {
+   "es": "yo obstruyo · él obstruye",
+   "is": "ég stífla · hann stíflar"
+  },
+  "indefinido": {
+   "es": "él obstruyó",
+   "is": "hann stíflaði"
+  },
+  "imperfecto": {
+   "es": "él obstruía",
+   "is": "hann var að stífla"
+  },
+  "futuro": {
+   "es": "él obstruirá",
+   "is": "hann mun stífla"
+  },
+  "subjuntivo": {
+   "es": "que él obstruya",
+   "is": "að hann stífli"
+  },
+  "participio": {
+   "es": "obstruido",
+   "is": "stíflað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ofrecer",
+   "is": "að bjóða"
+  },
+  "presente": {
+   "es": "yo ofrezco · él ofrece",
+   "is": "ég býð · hann býður"
+  },
+  "indefinido": {
+   "es": "él ofreció",
+   "is": "hann bauð"
+  },
+  "imperfecto": {
+   "es": "él ofrecía",
+   "is": "hann var að bjóða"
+  },
+  "futuro": {
+   "es": "él ofrecerá",
+   "is": "hann mun bjóða"
+  },
+  "subjuntivo": {
+   "es": "que él ofrezca",
+   "is": "að hann bjóði"
+  },
+  "participio": {
+   "es": "ofrecido",
+   "is": "boðið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perecer",
+   "is": "að farast • að deyja"
+  },
+  "presente": {
+   "es": "yo perezco · él perece",
+   "is": "ég ferst · hann ferst"
+  },
+  "indefinido": {
+   "es": "él pereció",
+   "is": "hann fórst"
+  },
+  "imperfecto": {
+   "es": "él perecía",
+   "is": "hann var að farast"
+  },
+  "futuro": {
+   "es": "él perecerá",
+   "is": "hann mun farast"
+  },
+  "subjuntivo": {
+   "es": "que él perezca",
+   "is": "að hann farist"
+  },
+  "participio": {
+   "es": "perecido",
+   "is": "farist"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "permanecer",
+   "is": "að vera áfram • að dvelja"
+  },
+  "presente": {
+   "es": "yo permanezco · él permanece",
+   "is": "ég er áfram · hann er áfram"
+  },
+  "indefinido": {
+   "es": "él permaneció",
+   "is": "hann var áfram"
+  },
+  "imperfecto": {
+   "es": "él permanecía",
+   "is": "hann var áfram"
+  },
+  "futuro": {
+   "es": "él permanecerá",
+   "is": "hann mun vera áfram"
+  },
+  "subjuntivo": {
+   "es": "que él permanezca",
+   "is": "að hann sé áfram"
+  },
+  "participio": {
+   "es": "permanecido",
+   "is": "verið áfram"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perseguir",
+   "is": "að elta • að ofsækja"
+  },
+  "presente": {
+   "es": "yo persigo · él persigue",
+   "is": "ég elti · hann eltir"
+  },
+  "indefinido": {
+   "es": "él persiguió",
+   "is": "hann elti"
+  },
+  "imperfecto": {
+   "es": "él perseguía",
+   "is": "hann var að elta"
+  },
+  "futuro": {
+   "es": "él perseguirá",
+   "is": "hann mun elta"
+  },
+  "subjuntivo": {
+   "es": "que él persiga",
+   "is": "að hann elti"
+  },
+  "participio": {
+   "es": "perseguido",
+   "is": "elt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "preferir",
+   "is": "að kjósa frekar • að vilja heldur"
+  },
+  "presente": {
+   "es": "yo prefiero · él prefiere",
+   "is": "ég kýs frekar · hann kýs frekar"
+  },
+  "indefinido": {
+   "es": "él prefirió",
+   "is": "hann kaus frekar"
+  },
+  "imperfecto": {
+   "es": "él prefería",
+   "is": "hann kaus frekar"
+  },
+  "futuro": {
+   "es": "él preferirá",
+   "is": "hann mun kjósa frekar"
+  },
+  "subjuntivo": {
+   "es": "que él prefiera",
+   "is": "að hann kjósi frekar"
+  },
+  "participio": {
+   "es": "preferido",
+   "is": "kosið frekar"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prever",
+   "is": "að sjá fyrir"
+  },
+  "presente": {
+   "es": "yo preveo · él prevé",
+   "is": "ég sé fyrir · hann sér fyrir"
+  },
+  "indefinido": {
+   "es": "él previó",
+   "is": "hann sá fyrir"
+  },
+  "imperfecto": {
+   "es": "él preveía",
+   "is": "hann sá fyrir"
+  },
+  "futuro": {
+   "es": "él preverá",
+   "is": "hann mun sjá fyrir"
+  },
+  "subjuntivo": {
+   "es": "que él prevea",
+   "is": "að hann sjái fyrir"
+  },
+  "participio": {
+   "es": "previsto",
+   "is": "séð fyrir"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "producir",
+   "is": "að framleiða"
+  },
+  "presente": {
+   "es": "yo produzco · él produce",
+   "is": "ég framleiði · hann framleiðir"
+  },
+  "indefinido": {
+   "es": "él produjo",
+   "is": "hann framleiddi"
+  },
+  "imperfecto": {
+   "es": "él producía",
+   "is": "hann var að framleiða"
+  },
+  "futuro": {
+   "es": "él producirá",
+   "is": "hann mun framleiða"
+  },
+  "subjuntivo": {
+   "es": "que él produzca",
+   "is": "að hann framleiði"
+  },
+  "participio": {
+   "es": "producido",
+   "is": "framleitt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "promover",
+   "is": "að efla • að stuðla að"
+  },
+  "presente": {
+   "es": "yo promuevo · él promueve",
+   "is": "ég efli · hann eflir"
+  },
+  "indefinido": {
+   "es": "él promovió",
+   "is": "hann efldi"
+  },
+  "imperfecto": {
+   "es": "él promovía",
+   "is": "hann var að efla"
+  },
+  "futuro": {
+   "es": "él promoverá",
+   "is": "hann mun efla"
+  },
+  "subjuntivo": {
+   "es": "que él promueva",
+   "is": "að hann efli"
+  },
+  "participio": {
+   "es": "promovido",
+   "is": "eflt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "proponer",
+   "is": "að leggja til • að stinga upp á"
+  },
+  "presente": {
+   "es": "yo propongo · él propone",
+   "is": "ég legg til · hann leggur til"
+  },
+  "indefinido": {
+   "es": "él propuso",
+   "is": "hann lagði til"
+  },
+  "imperfecto": {
+   "es": "él proponía",
+   "is": "hann var að leggja til"
+  },
+  "futuro": {
+   "es": "él propondrá",
+   "is": "hann mun leggja til"
+  },
+  "subjuntivo": {
+   "es": "que él proponga",
+   "is": "að hann leggi til"
+  },
+  "participio": {
+   "es": "propuesto",
+   "is": "lagt til"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "quebrar",
+   "is": "að brjóta • að verða gjaldþrota"
+  },
+  "presente": {
+   "es": "yo quiebro · él quiebra",
+   "is": "ég brýt · hann brýtur"
+  },
+  "indefinido": {
+   "es": "él quebró",
+   "is": "hann braut"
+  },
+  "imperfecto": {
+   "es": "él quebraba",
+   "is": "hann var að brjóta"
+  },
+  "futuro": {
+   "es": "él quebrará",
+   "is": "hann mun brjóta"
+  },
+  "subjuntivo": {
+   "es": "que él quiebre",
+   "is": "að hann brjóti"
+  },
+  "participio": {
+   "es": "quebrado",
+   "is": "brotið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reducir",
+   "is": "að minnka • að lækka"
+  },
+  "presente": {
+   "es": "yo reduzco · él reduce",
+   "is": "ég minnka · hann minnkar"
+  },
+  "indefinido": {
+   "es": "él redujo",
+   "is": "hann minnkaði"
+  },
+  "imperfecto": {
+   "es": "él reducía",
+   "is": "hann var að minnka"
+  },
+  "futuro": {
+   "es": "él reducirá",
+   "is": "hann mun minnka"
+  },
+  "subjuntivo": {
+   "es": "que él reduzca",
+   "is": "að hann minnki"
+  },
+  "participio": {
+   "es": "reducido",
+   "is": "minnkað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reforzar",
+   "is": "að styrkja • að efla"
+  },
+  "presente": {
+   "es": "yo refuerzo · él refuerza",
+   "is": "ég styrki · hann styrkir"
+  },
+  "indefinido": {
+   "es": "él reforzó",
+   "is": "hann styrkti"
+  },
+  "imperfecto": {
+   "es": "él reforzaba",
+   "is": "hann var að styrkja"
+  },
+  "futuro": {
+   "es": "él reforzará",
+   "is": "hann mun styrkja"
+  },
+  "subjuntivo": {
+   "es": "que él refuerce",
+   "is": "að hann styrki"
+  },
+  "participio": {
+   "es": "reforzado",
+   "is": "styrkt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "relucir",
+   "is": "að glitra • að ljóma"
+  },
+  "presente": {
+   "es": "yo reluzco · él reluce",
+   "is": "ég glitra · það glitrar"
+  },
+  "indefinido": {
+   "es": "él relució",
+   "is": "það glitraði"
+  },
+  "imperfecto": {
+   "es": "él relucía",
+   "is": "það var að glitra"
+  },
+  "futuro": {
+   "es": "él relucirá",
+   "is": "það mun glitra"
+  },
+  "subjuntivo": {
+   "es": "que él reluzca",
+   "is": "að það glitri"
+  },
+  "participio": {
+   "es": "relucido",
+   "is": "glitrað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remendar",
+   "is": "að bæta • að staga"
+  },
+  "presente": {
+   "es": "yo remiendo · él remienda",
+   "is": "ég bæti · hann bætir"
+  },
+  "indefinido": {
+   "es": "él remendó",
+   "is": "hann bætti"
+  },
+  "imperfecto": {
+   "es": "él remendaba",
+   "is": "hann var að bæta"
+  },
+  "futuro": {
+   "es": "él remendará",
+   "is": "hann mun bæta"
+  },
+  "subjuntivo": {
+   "es": "que él remiende",
+   "is": "að hann bæti"
+  },
+  "participio": {
+   "es": "remendado",
+   "is": "bætt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "renovar",
+   "is": "að endurnýja"
+  },
+  "presente": {
+   "es": "yo renuevo · él renueva",
+   "is": "ég endurnýja · hann endurnýjar"
+  },
+  "indefinido": {
+   "es": "él renovó",
+   "is": "hann endurnýjaði"
+  },
+  "imperfecto": {
+   "es": "él renovaba",
+   "is": "hann var að endurnýja"
+  },
+  "futuro": {
+   "es": "él renovará",
+   "is": "hann mun endurnýja"
+  },
+  "subjuntivo": {
+   "es": "que él renueve",
+   "is": "að hann endurnýi"
+  },
+  "participio": {
+   "es": "renovado",
+   "is": "endurnýjað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reproducir",
+   "is": "að spila • að endurgera"
+  },
+  "presente": {
+   "es": "yo reproduzco · él reproduce",
+   "is": "ég spila · hann spilar"
+  },
+  "indefinido": {
+   "es": "él reprodujo",
+   "is": "hann spilaði"
+  },
+  "imperfecto": {
+   "es": "él reproducía",
+   "is": "hann var að spila"
+  },
+  "futuro": {
+   "es": "él reproducirá",
+   "is": "hann mun spila"
+  },
+  "subjuntivo": {
+   "es": "que él reproduzca",
+   "is": "að hann spili"
+  },
+  "participio": {
+   "es": "reproducido",
+   "is": "spilað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "requerir",
+   "is": "að krefjast"
+  },
+  "presente": {
+   "es": "yo requiero · él requiere",
+   "is": "ég krefst · hann krefst"
+  },
+  "indefinido": {
+   "es": "él requirió",
+   "is": "hann krafðist"
+  },
+  "imperfecto": {
+   "es": "él requería",
+   "is": "hann krafðist"
+  },
+  "futuro": {
+   "es": "él requerirá",
+   "is": "hann mun krefjast"
+  },
+  "subjuntivo": {
+   "es": "que él requiera",
+   "is": "að hann krefjist"
+  },
+  "participio": {
+   "es": "requerido",
+   "is": "krafist"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resolver",
+   "is": "að leysa"
+  },
+  "presente": {
+   "es": "yo resuelvo · él resuelve",
+   "is": "ég leysi · hann leysir"
+  },
+  "indefinido": {
+   "es": "él resolvió",
+   "is": "hann leysti"
+  },
+  "imperfecto": {
+   "es": "él resolvía",
+   "is": "hann var að leysa"
+  },
+  "futuro": {
+   "es": "él resolverá",
+   "is": "hann mun leysa"
+  },
+  "subjuntivo": {
+   "es": "que él resuelva",
+   "is": "að hann leysi"
+  },
+  "participio": {
+   "es": "resuelto",
+   "is": "leyst"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resonar",
+   "is": "að óma • að bergmála"
+  },
+  "presente": {
+   "es": "yo resueno · él resuena",
+   "is": "ég óma · það ómar"
+  },
+  "indefinido": {
+   "es": "él resonó",
+   "is": "það ómaði"
+  },
+  "imperfecto": {
+   "es": "él resonaba",
+   "is": "það var að óma"
+  },
+  "futuro": {
+   "es": "él resonará",
+   "is": "það mun óma"
+  },
+  "subjuntivo": {
+   "es": "que él resuene",
+   "is": "að það ómi"
+  },
+  "participio": {
+   "es": "resonado",
+   "is": "ómað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reunir",
+   "is": "að safna saman"
+  },
+  "presente": {
+   "es": "yo reúno · él reúne",
+   "is": "ég safna saman · hann safnar saman"
+  },
+  "indefinido": {
+   "es": "él reunió",
+   "is": "hann safnaði saman"
+  },
+  "imperfecto": {
+   "es": "él reunía",
+   "is": "hann var að safna saman"
+  },
+  "futuro": {
+   "es": "él reunirá",
+   "is": "hann mun safna saman"
+  },
+  "subjuntivo": {
+   "es": "que él reúna",
+   "is": "að hann safni saman"
+  },
+  "participio": {
+   "es": "reunido",
+   "is": "safnað saman"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reñir",
+   "is": "að rífast • að skamma"
+  },
+  "presente": {
+   "es": "yo riño · él riñe",
+   "is": "ég rífst · hann rífst"
+  },
+  "indefinido": {
+   "es": "él riñó",
+   "is": "hann reifst"
+  },
+  "imperfecto": {
+   "es": "él reñía",
+   "is": "hann var að rífast"
+  },
+  "futuro": {
+   "es": "él reñirá",
+   "is": "hann mun rífast"
+  },
+  "subjuntivo": {
+   "es": "que él riña",
+   "is": "að hann rífist"
+  },
+  "participio": {
+   "es": "reñido",
+   "is": "rifist"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rodar",
+   "is": "að rúlla • að kvikmynda"
+  },
+  "presente": {
+   "es": "yo ruedo · él rueda",
+   "is": "ég rúlla · það rúllar"
+  },
+  "indefinido": {
+   "es": "él rodó",
+   "is": "það rúllaði"
+  },
+  "imperfecto": {
+   "es": "él rodaba",
+   "is": "það var að rúlla"
+  },
+  "futuro": {
+   "es": "él rodará",
+   "is": "það mun rúlla"
+  },
+  "subjuntivo": {
+   "es": "que él ruede",
+   "is": "að það rúlli"
+  },
+  "participio": {
+   "es": "rodado",
+   "is": "rúllað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "roer",
+   "is": "að naga"
+  },
+  "presente": {
+   "es": "yo roo · él roe",
+   "is": "ég naga · hann nagar"
+  },
+  "indefinido": {
+   "es": "él royó",
+   "is": "hann nagaði"
+  },
+  "imperfecto": {
+   "es": "él roía",
+   "is": "hann var að naga"
+  },
+  "futuro": {
+   "es": "él roerá",
+   "is": "hann mun naga"
+  },
+  "subjuntivo": {
+   "es": "que él roa",
+   "is": "að hann nagi"
+  },
+  "participio": {
+   "es": "roído",
+   "is": "nagað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "romper",
+   "is": "að brjóta • að rífa"
+  },
+  "presente": {
+   "es": "yo rompo · él rompe",
+   "is": "ég brýt · hann brýtur"
+  },
+  "indefinido": {
+   "es": "él rompió",
+   "is": "hann braut"
+  },
+  "imperfecto": {
+   "es": "él rompía",
+   "is": "hann var að brjóta"
+  },
+  "futuro": {
+   "es": "él romperá",
+   "is": "hann mun brjóta"
+  },
+  "subjuntivo": {
+   "es": "que él rompa",
+   "is": "að hann brjóti"
+  },
+  "participio": {
+   "es": "roto",
+   "is": "brotið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "satisfacer",
+   "is": "að fullnægja • að uppfylla"
+  },
+  "presente": {
+   "es": "yo satisfago · él satisface",
+   "is": "ég fullnægi · hann fullnægir"
+  },
+  "indefinido": {
+   "es": "él satisfizo",
+   "is": "hann fullnægði"
+  },
+  "imperfecto": {
+   "es": "él satisfacía",
+   "is": "hann var að fullnægja"
+  },
+  "futuro": {
+   "es": "él satisfará",
+   "is": "hann mun fullnægja"
+  },
+  "subjuntivo": {
+   "es": "que él satisfaga",
+   "is": "að hann fullnægi"
+  },
+  "participio": {
+   "es": "satisfecho",
+   "is": "fullnægt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "segar",
+   "is": "að slá • að skera upp"
+  },
+  "presente": {
+   "es": "yo siego · él siega",
+   "is": "ég slæ · hann slær"
+  },
+  "indefinido": {
+   "es": "él segó",
+   "is": "hann sló"
+  },
+  "imperfecto": {
+   "es": "él segaba",
+   "is": "hann var að slá"
+  },
+  "futuro": {
+   "es": "él segará",
+   "is": "hann mun slá"
+  },
+  "subjuntivo": {
+   "es": "que él siegue",
+   "is": "að hann slái"
+  },
+  "participio": {
+   "es": "segado",
+   "is": "slegið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sembrar",
+   "is": "að sá"
+  },
+  "presente": {
+   "es": "yo siembro · él siembra",
+   "is": "ég sái · hann sáir"
+  },
+  "indefinido": {
+   "es": "él sembró",
+   "is": "hann sáði"
+  },
+  "imperfecto": {
+   "es": "él sembraba",
+   "is": "hann var að sá"
+  },
+  "futuro": {
+   "es": "él sembrará",
+   "is": "hann mun sá"
+  },
+  "subjuntivo": {
+   "es": "que él siembre",
+   "is": "að hann sái"
+  },
+  "participio": {
+   "es": "sembrado",
+   "is": "sáð"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sobresalir",
+   "is": "að skara fram úr • að standa út"
+  },
+  "presente": {
+   "es": "yo sobresalgo · él sobresale",
+   "is": "ég skara fram úr · hann skarar fram úr"
+  },
+  "indefinido": {
+   "es": "él sobresalió",
+   "is": "hann skaraði fram úr"
+  },
+  "imperfecto": {
+   "es": "él sobresalía",
+   "is": "hann skaraði fram úr"
+  },
+  "futuro": {
+   "es": "él sobresaldrá",
+   "is": "hann mun skara fram úr"
+  },
+  "subjuntivo": {
+   "es": "que él sobresalga",
+   "is": "að hann skari fram úr"
+  },
+  "participio": {
+   "es": "sobresalido",
+   "is": "skarað fram úr"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soltar",
+   "is": "að sleppa"
+  },
+  "presente": {
+   "es": "yo suelto · él suelta",
+   "is": "ég sleppi · hann sleppir"
+  },
+  "indefinido": {
+   "es": "él soltó",
+   "is": "hann sleppti"
+  },
+  "imperfecto": {
+   "es": "él soltaba",
+   "is": "hann var að sleppa"
+  },
+  "futuro": {
+   "es": "él soltará",
+   "is": "hann mun sleppa"
+  },
+  "subjuntivo": {
+   "es": "que él suelte",
+   "is": "að hann sleppi"
+  },
+  "participio": {
+   "es": "soltado",
+   "is": "sleppt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sugerir",
+   "is": "að stinga upp á • að gefa í skyn"
+  },
+  "presente": {
+   "es": "yo sugiero · él sugiere",
+   "is": "ég sting upp á · hann stingur upp á"
+  },
+  "indefinido": {
+   "es": "él sugirió",
+   "is": "hann stakk upp á"
+  },
+  "imperfecto": {
+   "es": "él sugería",
+   "is": "hann var að stinga upp á"
+  },
+  "futuro": {
+   "es": "él sugerirá",
+   "is": "hann mun stinga upp á"
+  },
+  "subjuntivo": {
+   "es": "que él sugiera",
+   "is": "að hann stingi upp á"
+  },
+  "participio": {
+   "es": "sugerido",
+   "is": "stungið upp á"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "suscribirse",
+   "is": "að gerast áskrifandi"
+  },
+  "presente": {
+   "es": "yo me suscribo · él se suscribe",
+   "is": "ég gerist áskrifandi · hann gerist áskrifandi"
+  },
+  "indefinido": {
+   "es": "él se suscribió",
+   "is": "hann gerðist áskrifandi"
+  },
+  "imperfecto": {
+   "es": "él se suscribía",
+   "is": "hann var að gerast áskrifandi"
+  },
+  "futuro": {
+   "es": "él se suscribirá",
+   "is": "hann mun gerast áskrifandi"
+  },
+  "subjuntivo": {
+   "es": "que él se suscriba",
+   "is": "að hann gerist áskrifandi"
+  },
+  "participio": {
+   "es": "suscrito",
+   "is": "gerst áskrifandi"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sustituir",
+   "is": "að skipta út • að koma í staðinn"
+  },
+  "presente": {
+   "es": "yo sustituyo · él sustituye",
+   "is": "ég skipti út · hann skiptir út"
+  },
+  "indefinido": {
+   "es": "él sustituyó",
+   "is": "hann skipti út"
+  },
+  "imperfecto": {
+   "es": "él sustituía",
+   "is": "hann var að skipta út"
+  },
+  "futuro": {
+   "es": "él sustituirá",
+   "is": "hann mun skipta út"
+  },
+  "subjuntivo": {
+   "es": "que él sustituya",
+   "is": "að hann skipti út"
+  },
+  "participio": {
+   "es": "sustituido",
+   "is": "skipt út"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "temblar",
+   "is": "að skjálfa"
+  },
+  "presente": {
+   "es": "yo tiemblo · él tiembla",
+   "is": "ég skelf · hann skelfur"
+  },
+  "indefinido": {
+   "es": "él tembló",
+   "is": "hann skalf"
+  },
+  "imperfecto": {
+   "es": "él temblaba",
+   "is": "hann var að skjálfa"
+  },
+  "futuro": {
+   "es": "él temblará",
+   "is": "hann mun skjálfa"
+  },
+  "subjuntivo": {
+   "es": "que él tiemble",
+   "is": "að hann skjálfi"
+  },
+  "participio": {
+   "es": "temblado",
+   "is": "skolfið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tentar",
+   "is": "að freista"
+  },
+  "presente": {
+   "es": "yo tiento · él tienta",
+   "is": "ég freista · hann freistar"
+  },
+  "indefinido": {
+   "es": "él tentó",
+   "is": "hann freistaði"
+  },
+  "imperfecto": {
+   "es": "él tentaba",
+   "is": "hann var að freista"
+  },
+  "futuro": {
+   "es": "él tentará",
+   "is": "hann mun freista"
+  },
+  "subjuntivo": {
+   "es": "que él tiente",
+   "is": "að hann freisti"
+  },
+  "participio": {
+   "es": "tentado",
+   "is": "freistað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "torcer",
+   "is": "að snúa • að beygja"
+  },
+  "presente": {
+   "es": "yo tuerzo · él tuerce",
+   "is": "ég sný · hann snýr"
+  },
+  "indefinido": {
+   "es": "él torció",
+   "is": "hann sneri"
+  },
+  "imperfecto": {
+   "es": "él torcía",
+   "is": "hann var að snúa"
+  },
+  "futuro": {
+   "es": "él torcerá",
+   "is": "hann mun snúa"
+  },
+  "subjuntivo": {
+   "es": "que él tuerza",
+   "is": "að hann snúi"
+  },
+  "participio": {
+   "es": "torcido",
+   "is": "snúið"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tostar",
+   "is": "að rista"
+  },
+  "presente": {
+   "es": "yo tuesto · él tuesta",
+   "is": "ég risti · hann ristir"
+  },
+  "indefinido": {
+   "es": "él tostó",
+   "is": "hann risti"
+  },
+  "imperfecto": {
+   "es": "él tostaba",
+   "is": "hann var að rista"
+  },
+  "futuro": {
+   "es": "él tostará",
+   "is": "hann mun rista"
+  },
+  "subjuntivo": {
+   "es": "que él tueste",
+   "is": "að hann risti"
+  },
+  "participio": {
+   "es": "tostado",
+   "is": "rist"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tropezar",
+   "is": "að hrasa • að detta um"
+  },
+  "presente": {
+   "es": "yo tropiezo · él tropieza",
+   "is": "ég hrasa · hann hrasar"
+  },
+  "indefinido": {
+   "es": "él tropezó",
+   "is": "hann hrasaði"
+  },
+  "imperfecto": {
+   "es": "él tropezaba",
+   "is": "hann var að hrasa"
+  },
+  "futuro": {
+   "es": "él tropezará",
+   "is": "hann mun hrasa"
+  },
+  "subjuntivo": {
+   "es": "que él tropiece",
+   "is": "að hann hrasi"
+  },
+  "participio": {
+   "es": "tropezado",
+   "is": "hrasað"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volcar",
+   "is": "að velta • að hvolfa"
+  },
+  "presente": {
+   "es": "yo vuelco · él vuelca",
+   "is": "ég velti · hann veltir"
+  },
+  "indefinido": {
+   "es": "él volcó",
+   "is": "hann velti"
+  },
+  "imperfecto": {
+   "es": "él volcaba",
+   "is": "hann var að velta"
+  },
+  "futuro": {
+   "es": "él volcará",
+   "is": "hann mun velta"
+  },
+  "subjuntivo": {
+   "es": "que él vuelque",
+   "is": "að hann velti"
+  },
+  "participio": {
+   "es": "volcado",
+   "is": "velt"
+  }
+ }
+]
