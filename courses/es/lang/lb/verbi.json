@@ -1,0 +1,6302 @@
+[
+ {
+  "infinitivo": {
+   "es": "haber",
+   "lb": "hunn (Hëllefsverb) • et gëtt"
+  },
+  "presente": {
+   "es": "yo he · él hay",
+   "lb": "ech hunn (+ Participe passé) · et gëtt"
+  },
+  "indefinido": {
+   "es": "él hubo",
+   "lb": "et gouf"
+  },
+  "imperfecto": {
+   "es": "él había",
+   "lb": "et gouf"
+  },
+  "futuro": {
+   "es": "él habrá",
+   "lb": "et wäert ginn"
+  },
+  "subjuntivo": {
+   "es": "que él haya",
+   "lb": "datt et gëtt"
+  },
+  "participio": {
+   "es": "habido",
+   "lb": "gehat"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abrir",
+   "lb": "opmaachen"
+  },
+  "presente": {
+   "es": "yo abro · él abre",
+   "lb": "ech maachen op · hie mécht op"
+  },
+  "indefinido": {
+   "es": "él abrió",
+   "lb": "hien huet opgemaach"
+  },
+  "imperfecto": {
+   "es": "él abría",
+   "lb": "hie mouch op"
+  },
+  "futuro": {
+   "es": "él abrirá",
+   "lb": "hie wäert opmaachen"
+  },
+  "subjuntivo": {
+   "es": "que él abra",
+   "lb": "datt hien opmécht"
+  },
+  "participio": {
+   "es": "abierto",
+   "lb": "opgemaach"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "agradecer",
+   "lb": "sech bedanken • merci soen"
+  },
+  "presente": {
+   "es": "yo agradezco · él agradece",
+   "lb": "ech bedanke mech · hie bedankt sech"
+  },
+  "indefinido": {
+   "es": "él agradeció",
+   "lb": "hien huet sech bedankt"
+  },
+  "imperfecto": {
+   "es": "él agradecía",
+   "lb": "hie war amgaang sech ze bedanken"
+  },
+  "futuro": {
+   "es": "él agradecerá",
+   "lb": "hie wäert sech bedanken"
+  },
+  "subjuntivo": {
+   "es": "que él agradezca",
+   "lb": "datt hie sech bedankt"
+  },
+  "participio": {
+   "es": "agradecido",
+   "lb": "bedankt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cerrar",
+   "lb": "zoumaachen • schléissen"
+  },
+  "presente": {
+   "es": "yo cierro · él cierra",
+   "lb": "ech maachen zou · hie mécht zou"
+  },
+  "indefinido": {
+   "es": "él cerró",
+   "lb": "hien huet zougemaach"
+  },
+  "imperfecto": {
+   "es": "él cerraba",
+   "lb": "hie mouch zou"
+  },
+  "futuro": {
+   "es": "él cerrará",
+   "lb": "hie wäert zoumaachen"
+  },
+  "subjuntivo": {
+   "es": "que él cierre",
+   "lb": "datt hien zoumécht"
+  },
+  "participio": {
+   "es": "cerrado",
+   "lb": "zougemaach"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comenzar",
+   "lb": "ufänken"
+  },
+  "presente": {
+   "es": "yo comienzo · él comienza",
+   "lb": "ech fänken un · hie fänkt un"
+  },
+  "indefinido": {
+   "es": "él comenzó",
+   "lb": "hien huet ugefaangen"
+  },
+  "imperfecto": {
+   "es": "él comenzaba",
+   "lb": "hie war amgaang unzefänken"
+  },
+  "futuro": {
+   "es": "él comenzará",
+   "lb": "hie wäert ufänken"
+  },
+  "subjuntivo": {
+   "es": "que él comience",
+   "lb": "datt hien ufänkt"
+  },
+  "participio": {
+   "es": "comenzado",
+   "lb": "ugefaangen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comer",
+   "lb": "iessen"
+  },
+  "presente": {
+   "es": "yo como · él come",
+   "lb": "ech iessen · hien ësst"
+  },
+  "indefinido": {
+   "es": "él comió",
+   "lb": "hien huet giess"
+  },
+  "imperfecto": {
+   "es": "él comía",
+   "lb": "hie war amgaang z'iessen"
+  },
+  "futuro": {
+   "es": "él comerá",
+   "lb": "hie wäert iessen"
+  },
+  "subjuntivo": {
+   "es": "que él coma",
+   "lb": "datt hien ësst"
+  },
+  "participio": {
+   "es": "comido",
+   "lb": "giess"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conocer",
+   "lb": "kennen • kenne léieren"
+  },
+  "presente": {
+   "es": "yo conozco · él conoce",
+   "lb": "ech kennen · hie kennt"
+  },
+  "indefinido": {
+   "es": "él conoció",
+   "lb": "hien huet kannt"
+  },
+  "imperfecto": {
+   "es": "él conocía",
+   "lb": "hien huet kannt"
+  },
+  "futuro": {
+   "es": "él conocerá",
+   "lb": "hie wäert kennen"
+  },
+  "subjuntivo": {
+   "es": "que él conozca",
+   "lb": "datt hie kennt"
+  },
+  "participio": {
+   "es": "conocido",
+   "lb": "kannt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conseguir",
+   "lb": "erreechen • kréien"
+  },
+  "presente": {
+   "es": "yo consigo · él consigue",
+   "lb": "ech erreechen · hien erreecht"
+  },
+  "indefinido": {
+   "es": "él consiguió",
+   "lb": "hien huet erreecht"
+  },
+  "imperfecto": {
+   "es": "él conseguía",
+   "lb": "hie war amgaang z'erreechen"
+  },
+  "futuro": {
+   "es": "él conseguirá",
+   "lb": "hie wäert erreechen"
+  },
+  "subjuntivo": {
+   "es": "que él consiga",
+   "lb": "datt hien erreecht"
+  },
+  "participio": {
+   "es": "conseguido",
+   "lb": "erreecht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "costar",
+   "lb": "kaschten"
+  },
+  "presente": {
+   "es": "yo cuesto · él cuesta",
+   "lb": "ech kaschten · et kascht"
+  },
+  "indefinido": {
+   "es": "él costó",
+   "lb": "et huet kascht"
+  },
+  "imperfecto": {
+   "es": "él costaba",
+   "lb": "et huet kascht"
+  },
+  "futuro": {
+   "es": "él costará",
+   "lb": "et wäert kaschten"
+  },
+  "subjuntivo": {
+   "es": "que él cueste",
+   "lb": "datt et kascht"
+  },
+  "participio": {
+   "es": "costado",
+   "lb": "kascht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "creer",
+   "lb": "gleewen • mengen"
+  },
+  "presente": {
+   "es": "yo creo · él cree",
+   "lb": "ech gleewen · hie gleeft"
+  },
+  "indefinido": {
+   "es": "él creyó",
+   "lb": "hien huet gegleeft"
+  },
+  "imperfecto": {
+   "es": "él creía",
+   "lb": "hien huet gegleeft"
+  },
+  "futuro": {
+   "es": "él creerá",
+   "lb": "hie wäert gleewen"
+  },
+  "subjuntivo": {
+   "es": "que él crea",
+   "lb": "datt hie gleeft"
+  },
+  "participio": {
+   "es": "creído",
+   "lb": "gegleeft"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dar",
+   "lb": "ginn"
+  },
+  "presente": {
+   "es": "yo doy · él da",
+   "lb": "ech ginn · hie gëtt"
+  },
+  "indefinido": {
+   "es": "él dio",
+   "lb": "hien huet ginn"
+  },
+  "imperfecto": {
+   "es": "él daba",
+   "lb": "hie gouf"
+  },
+  "futuro": {
+   "es": "él dará",
+   "lb": "hie wäert ginn"
+  },
+  "subjuntivo": {
+   "es": "que él dé",
+   "lb": "datt hie gëtt"
+  },
+  "participio": {
+   "es": "dado",
+   "lb": "ginn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "decir",
+   "lb": "soen"
+  },
+  "presente": {
+   "es": "yo digo · él dice",
+   "lb": "ech soen · hie seet"
+  },
+  "indefinido": {
+   "es": "él dijo",
+   "lb": "hien huet gesot"
+  },
+  "imperfecto": {
+   "es": "él decía",
+   "lb": "hie sot"
+  },
+  "futuro": {
+   "es": "él dirá",
+   "lb": "hie wäert soen"
+  },
+  "subjuntivo": {
+   "es": "que él diga",
+   "lb": "datt hie seet"
+  },
+  "participio": {
+   "es": "dicho",
+   "lb": "gesot"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "dormir",
+   "lb": "schlofen"
+  },
+  "presente": {
+   "es": "yo duermo · él duerme",
+   "lb": "ech schlofen · hie schléift"
+  },
+  "indefinido": {
+   "es": "él durmió",
+   "lb": "hien huet geschlof"
+  },
+  "imperfecto": {
+   "es": "él dormía",
+   "lb": "hie war amgaang ze schlofen"
+  },
+  "futuro": {
+   "es": "él dormirá",
+   "lb": "hie wäert schlofen"
+  },
+  "subjuntivo": {
+   "es": "que él duerma",
+   "lb": "datt hie schléift"
+  },
+  "participio": {
+   "es": "dormido",
+   "lb": "geschlof"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "empezar",
+   "lb": "ufänken"
+  },
+  "presente": {
+   "es": "yo empiezo · él empieza",
+   "lb": "ech fänken un · hie fänkt un"
+  },
+  "indefinido": {
+   "es": "él empezó",
+   "lb": "hien huet ugefaangen"
+  },
+  "imperfecto": {
+   "es": "él empezaba",
+   "lb": "hie war amgaang unzefänken"
+  },
+  "futuro": {
+   "es": "él empezará",
+   "lb": "hie wäert ufänken"
+  },
+  "subjuntivo": {
+   "es": "que él empiece",
+   "lb": "datt hien ufänkt"
+  },
+  "participio": {
+   "es": "empezado",
+   "lb": "ugefaangen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encontrar",
+   "lb": "fannen • treffen"
+  },
+  "presente": {
+   "es": "yo encuentro · él encuentra",
+   "lb": "ech fannen · hie fënnt"
+  },
+  "indefinido": {
+   "es": "él encontró",
+   "lb": "hien huet fonnt"
+  },
+  "imperfecto": {
+   "es": "él encontraba",
+   "lb": "hie war amgaang ze fannen"
+  },
+  "futuro": {
+   "es": "él encontrará",
+   "lb": "hie wäert fannen"
+  },
+  "subjuntivo": {
+   "es": "que él encuentre",
+   "lb": "datt hie fënnt"
+  },
+  "participio": {
+   "es": "encontrado",
+   "lb": "fonnt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entender",
+   "lb": "verstoen"
+  },
+  "presente": {
+   "es": "yo entiendo · él entiende",
+   "lb": "ech verstinn · hie versteet"
+  },
+  "indefinido": {
+   "es": "él entendió",
+   "lb": "hien huet verstanen"
+  },
+  "imperfecto": {
+   "es": "él entendía",
+   "lb": "hie verstoung"
+  },
+  "futuro": {
+   "es": "él entenderá",
+   "lb": "hie wäert verstoen"
+  },
+  "subjuntivo": {
+   "es": "que él entienda",
+   "lb": "datt hie versteet"
+  },
+  "participio": {
+   "es": "entendido",
+   "lb": "verstanen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "escribir",
+   "lb": "schreiwen"
+  },
+  "presente": {
+   "es": "yo escribo · él escribe",
+   "lb": "ech schreiwen · hie schreift"
+  },
+  "indefinido": {
+   "es": "él escribió",
+   "lb": "hien huet geschriwwen"
+  },
+  "imperfecto": {
+   "es": "él escribía",
+   "lb": "hie war amgaang ze schreiwen"
+  },
+  "futuro": {
+   "es": "él escribirá",
+   "lb": "hie wäert schreiwen"
+  },
+  "subjuntivo": {
+   "es": "que él escriba",
+   "lb": "datt hie schreift"
+  },
+  "participio": {
+   "es": "escrito",
+   "lb": "geschriwwen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estar",
+   "lb": "sinn (Plaz, Zoustand)"
+  },
+  "presente": {
+   "es": "yo estoy · él está",
+   "lb": "ech sinn · hien ass"
+  },
+  "indefinido": {
+   "es": "él estuvo",
+   "lb": "hien ass gewiescht"
+  },
+  "imperfecto": {
+   "es": "él estaba",
+   "lb": "hie war"
+  },
+  "futuro": {
+   "es": "él estará",
+   "lb": "hie wäert sinn"
+  },
+  "subjuntivo": {
+   "es": "que él esté",
+   "lb": "datt hien ass"
+  },
+  "participio": {
+   "es": "estado",
+   "lb": "gewiescht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hablar",
+   "lb": "schwätzen"
+  },
+  "presente": {
+   "es": "yo hablo · él habla",
+   "lb": "ech schwätzen · hie schwätzt"
+  },
+  "indefinido": {
+   "es": "él habló",
+   "lb": "hien huet geschwat"
+  },
+  "imperfecto": {
+   "es": "él hablaba",
+   "lb": "hie war amgaang ze schwätzen"
+  },
+  "futuro": {
+   "es": "él hablará",
+   "lb": "hie wäert schwätzen"
+  },
+  "subjuntivo": {
+   "es": "que él hable",
+   "lb": "datt hie schwätzt"
+  },
+  "participio": {
+   "es": "hablado",
+   "lb": "geschwat"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hacer",
+   "lb": "maachen • doen"
+  },
+  "presente": {
+   "es": "yo hago · él hace",
+   "lb": "ech maachen · hie mécht"
+  },
+  "indefinido": {
+   "es": "él hizo",
+   "lb": "hien huet gemaach"
+  },
+  "imperfecto": {
+   "es": "él hacía",
+   "lb": "hie mouch"
+  },
+  "futuro": {
+   "es": "él hará",
+   "lb": "hie wäert maachen"
+  },
+  "subjuntivo": {
+   "es": "que él haga",
+   "lb": "datt hie mécht"
+  },
+  "participio": {
+   "es": "hecho",
+   "lb": "gemaach"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ir",
+   "lb": "goen • fueren"
+  },
+  "presente": {
+   "es": "yo voy · él va",
+   "lb": "ech ginn · hie geet"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "lb": "hien ass gaangen"
+  },
+  "imperfecto": {
+   "es": "él iba",
+   "lb": "hie goung"
+  },
+  "futuro": {
+   "es": "él irá",
+   "lb": "hie wäert goen"
+  },
+  "subjuntivo": {
+   "es": "que él vaya",
+   "lb": "datt hie geet"
+  },
+  "participio": {
+   "es": "ido",
+   "lb": "gaangen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "jugar",
+   "lb": "spillen"
+  },
+  "presente": {
+   "es": "yo juego · él juega",
+   "lb": "ech spillen · hie spillt"
+  },
+  "indefinido": {
+   "es": "él jugó",
+   "lb": "hien huet gespillt"
+  },
+  "imperfecto": {
+   "es": "él jugaba",
+   "lb": "hie war amgaang ze spillen"
+  },
+  "futuro": {
+   "es": "él jugará",
+   "lb": "hie wäert spillen"
+  },
+  "subjuntivo": {
+   "es": "que él juegue",
+   "lb": "datt hie spillt"
+  },
+  "participio": {
+   "es": "jugado",
+   "lb": "gespillt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "leer",
+   "lb": "liesen"
+  },
+  "presente": {
+   "es": "yo leo · él lee",
+   "lb": "ech liesen · hie liest"
+  },
+  "indefinido": {
+   "es": "él leyó",
+   "lb": "hien huet gelies"
+  },
+  "imperfecto": {
+   "es": "él leía",
+   "lb": "hie war amgaang ze liesen"
+  },
+  "futuro": {
+   "es": "él leerá",
+   "lb": "hie wäert liesen"
+  },
+  "subjuntivo": {
+   "es": "que él lea",
+   "lb": "datt hie liest"
+  },
+  "participio": {
+   "es": "leído",
+   "lb": "gelies"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "llover",
+   "lb": "reenen"
+  },
+  "presente": {
+   "es": "llueve",
+   "lb": "et reent"
+  },
+  "indefinido": {
+   "es": "llovió",
+   "lb": "et huet gereent"
+  },
+  "imperfecto": {
+   "es": "llovía",
+   "lb": "et huet gereent"
+  },
+  "futuro": {
+   "es": "lloverá",
+   "lb": "et wäert reenen"
+  },
+  "subjuntivo": {
+   "es": "que llueva",
+   "lb": "datt et reent"
+  },
+  "participio": {
+   "es": "llovido",
+   "lb": "gereent"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "nevar",
+   "lb": "schneien"
+  },
+  "presente": {
+   "es": "nieva",
+   "lb": "et schneit"
+  },
+  "indefinido": {
+   "es": "nevó",
+   "lb": "et huet geschneit"
+  },
+  "imperfecto": {
+   "es": "nevaba",
+   "lb": "et huet geschneit"
+  },
+  "futuro": {
+   "es": "nevará",
+   "lb": "et wäert schneien"
+  },
+  "subjuntivo": {
+   "es": "que nieve",
+   "lb": "datt et schneit"
+  },
+  "participio": {
+   "es": "nevado",
+   "lb": "geschneit"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oír",
+   "lb": "héieren"
+  },
+  "presente": {
+   "es": "yo oigo · él oye",
+   "lb": "ech héieren · hien héiert"
+  },
+  "indefinido": {
+   "es": "él oyó",
+   "lb": "hien huet héieren"
+  },
+  "imperfecto": {
+   "es": "él oía",
+   "lb": "hien huet héieren"
+  },
+  "futuro": {
+   "es": "él oirá",
+   "lb": "hie wäert héieren"
+  },
+  "subjuntivo": {
+   "es": "que él oiga",
+   "lb": "datt hien héiert"
+  },
+  "participio": {
+   "es": "oído",
+   "lb": "héieren"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pedir",
+   "lb": "bieden • bestellen"
+  },
+  "presente": {
+   "es": "yo pido · él pide",
+   "lb": "ech bieden · hie biet"
+  },
+  "indefinido": {
+   "es": "él pidió",
+   "lb": "hien huet gebieden"
+  },
+  "imperfecto": {
+   "es": "él pedía",
+   "lb": "hie war amgaang ze bieden"
+  },
+  "futuro": {
+   "es": "él pedirá",
+   "lb": "hie wäert bieden"
+  },
+  "subjuntivo": {
+   "es": "que él pida",
+   "lb": "datt hie biet"
+  },
+  "participio": {
+   "es": "pedido",
+   "lb": "gebieden"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pensar",
+   "lb": "denken"
+  },
+  "presente": {
+   "es": "yo pienso · él piensa",
+   "lb": "ech denken · hien denkt"
+  },
+  "indefinido": {
+   "es": "él pensó",
+   "lb": "hien huet geduecht"
+  },
+  "imperfecto": {
+   "es": "él pensaba",
+   "lb": "hien duecht"
+  },
+  "futuro": {
+   "es": "él pensará",
+   "lb": "hie wäert denken"
+  },
+  "subjuntivo": {
+   "es": "que él piense",
+   "lb": "datt hien denkt"
+  },
+  "participio": {
+   "es": "pensado",
+   "lb": "geduecht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perder",
+   "lb": "verléieren"
+  },
+  "presente": {
+   "es": "yo pierdo · él pierde",
+   "lb": "ech verléieren · hie verléiert"
+  },
+  "indefinido": {
+   "es": "él perdió",
+   "lb": "hien huet verluer"
+  },
+  "imperfecto": {
+   "es": "él perdía",
+   "lb": "hie war amgaang ze verléieren"
+  },
+  "futuro": {
+   "es": "él perderá",
+   "lb": "hie wäert verléieren"
+  },
+  "subjuntivo": {
+   "es": "que él pierda",
+   "lb": "datt hie verléiert"
+  },
+  "participio": {
+   "es": "perdido",
+   "lb": "verluer"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poder",
+   "lb": "kënnen • däerfen"
+  },
+  "presente": {
+   "es": "yo puedo · él puede",
+   "lb": "ech kann · hie kann"
+  },
+  "indefinido": {
+   "es": "él pudo",
+   "lb": "hien huet kënnen"
+  },
+  "imperfecto": {
+   "es": "él podía",
+   "lb": "hie konnt"
+  },
+  "futuro": {
+   "es": "él podrá",
+   "lb": "hie wäert kënnen"
+  },
+  "subjuntivo": {
+   "es": "que él pueda",
+   "lb": "datt hie kann"
+  },
+  "participio": {
+   "es": "podido",
+   "lb": "kënnen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poner",
+   "lb": "stellen • leeën"
+  },
+  "presente": {
+   "es": "yo pongo · él pone",
+   "lb": "ech stellen · hie stellt"
+  },
+  "indefinido": {
+   "es": "él puso",
+   "lb": "hien huet gestallt"
+  },
+  "imperfecto": {
+   "es": "él ponía",
+   "lb": "hie war amgaang ze stellen"
+  },
+  "futuro": {
+   "es": "él pondrá",
+   "lb": "hie wäert stellen"
+  },
+  "subjuntivo": {
+   "es": "que él ponga",
+   "lb": "datt hie stellt"
+  },
+  "participio": {
+   "es": "puesto",
+   "lb": "gestallt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "probar",
+   "lb": "probéieren • testen"
+  },
+  "presente": {
+   "es": "yo pruebo · él prueba",
+   "lb": "ech probéieren · hie probéiert"
+  },
+  "indefinido": {
+   "es": "él probó",
+   "lb": "hien huet probéiert"
+  },
+  "imperfecto": {
+   "es": "él probaba",
+   "lb": "hie war amgaang ze probéieren"
+  },
+  "futuro": {
+   "es": "él probará",
+   "lb": "hie wäert probéieren"
+  },
+  "subjuntivo": {
+   "es": "que él pruebe",
+   "lb": "datt hie probéiert"
+  },
+  "participio": {
+   "es": "probado",
+   "lb": "probéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "querer",
+   "lb": "wëllen • gär hunn"
+  },
+  "presente": {
+   "es": "yo quiero · él quiere",
+   "lb": "ech wëll · hie wëllt"
+  },
+  "indefinido": {
+   "es": "él quiso",
+   "lb": "hien huet wëllen"
+  },
+  "imperfecto": {
+   "es": "él quería",
+   "lb": "hie wollt"
+  },
+  "futuro": {
+   "es": "él querrá",
+   "lb": "hie wäert wëllen"
+  },
+  "subjuntivo": {
+   "es": "que él quiera",
+   "lb": "datt hie wëllt"
+  },
+  "participio": {
+   "es": "querido",
+   "lb": "wëllen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reír",
+   "lb": "laachen"
+  },
+  "presente": {
+   "es": "yo río · él ríe",
+   "lb": "ech laachen · hie laacht"
+  },
+  "indefinido": {
+   "es": "él rio",
+   "lb": "hien huet gelaacht"
+  },
+  "imperfecto": {
+   "es": "él reía",
+   "lb": "hie war amgaang ze laachen"
+  },
+  "futuro": {
+   "es": "él reirá",
+   "lb": "hie wäert laachen"
+  },
+  "subjuntivo": {
+   "es": "que él ría",
+   "lb": "datt hie laacht"
+  },
+  "participio": {
+   "es": "reído",
+   "lb": "gelaacht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "saber",
+   "lb": "wëssen • kënnen"
+  },
+  "presente": {
+   "es": "yo sé · él sabe",
+   "lb": "ech weess · hie weess"
+  },
+  "indefinido": {
+   "es": "él supo",
+   "lb": "hien huet gewosst"
+  },
+  "imperfecto": {
+   "es": "él sabía",
+   "lb": "hie wousst"
+  },
+  "futuro": {
+   "es": "él sabrá",
+   "lb": "hie wäert wëssen"
+  },
+  "subjuntivo": {
+   "es": "que él sepa",
+   "lb": "datt hie weess"
+  },
+  "participio": {
+   "es": "sabido",
+   "lb": "gewosst"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ser",
+   "lb": "sinn"
+  },
+  "presente": {
+   "es": "yo soy · él es",
+   "lb": "ech sinn · hien ass"
+  },
+  "indefinido": {
+   "es": "él fue",
+   "lb": "hien ass gewiescht"
+  },
+  "imperfecto": {
+   "es": "él era",
+   "lb": "hie war"
+  },
+  "futuro": {
+   "es": "él será",
+   "lb": "hie wäert sinn"
+  },
+  "subjuntivo": {
+   "es": "que él sea",
+   "lb": "datt hien ass"
+  },
+  "participio": {
+   "es": "sido",
+   "lb": "gewiescht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "servir",
+   "lb": "déngen • notzen"
+  },
+  "presente": {
+   "es": "yo sirvo · él sirve",
+   "lb": "ech déngen · hien déngt"
+  },
+  "indefinido": {
+   "es": "él sirvió",
+   "lb": "hien huet gedéngt"
+  },
+  "imperfecto": {
+   "es": "él servía",
+   "lb": "hie war amgaang ze déngen"
+  },
+  "futuro": {
+   "es": "él servirá",
+   "lb": "hie wäert déngen"
+  },
+  "subjuntivo": {
+   "es": "que él sirva",
+   "lb": "datt hien déngt"
+  },
+  "participio": {
+   "es": "servido",
+   "lb": "gedéngt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonreír",
+   "lb": "schmunzelen • laachen"
+  },
+  "presente": {
+   "es": "yo sonrío · él sonríe",
+   "lb": "ech schmunzelen · hie schmunzelt"
+  },
+  "indefinido": {
+   "es": "él sonrió",
+   "lb": "hien huet geschmunzelt"
+  },
+  "imperfecto": {
+   "es": "él sonreía",
+   "lb": "hie war amgaang ze schmunzelen"
+  },
+  "futuro": {
+   "es": "él sonreirá",
+   "lb": "hie wäert schmunzelen"
+  },
+  "subjuntivo": {
+   "es": "que él sonría",
+   "lb": "datt hie schmunzelt"
+  },
+  "participio": {
+   "es": "sonreído",
+   "lb": "geschmunzelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sostener",
+   "lb": "halen • stäipen"
+  },
+  "presente": {
+   "es": "yo sostengo · él sostiene",
+   "lb": "ech halen · hien hält"
+  },
+  "indefinido": {
+   "es": "él sostuvo",
+   "lb": "hien huet gehalen"
+  },
+  "imperfecto": {
+   "es": "él sostenía",
+   "lb": "hien houl"
+  },
+  "futuro": {
+   "es": "él sostendrá",
+   "lb": "hie wäert halen"
+  },
+  "subjuntivo": {
+   "es": "que él sostenga",
+   "lb": "datt hien hält"
+  },
+  "participio": {
+   "es": "sostenido",
+   "lb": "gehalen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tener",
+   "lb": "hunn • halen"
+  },
+  "presente": {
+   "es": "yo tengo · él tiene",
+   "lb": "ech hunn · hien huet"
+  },
+  "indefinido": {
+   "es": "él tuvo",
+   "lb": "hien huet gehat"
+  },
+  "imperfecto": {
+   "es": "él tenía",
+   "lb": "hien hat"
+  },
+  "futuro": {
+   "es": "él tendrá",
+   "lb": "hie wäert hunn"
+  },
+  "subjuntivo": {
+   "es": "que él tenga",
+   "lb": "datt hien huet"
+  },
+  "participio": {
+   "es": "tenido",
+   "lb": "gehat"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traer",
+   "lb": "bréngen"
+  },
+  "presente": {
+   "es": "yo traigo · él trae",
+   "lb": "ech bréngen · hie bréngt"
+  },
+  "indefinido": {
+   "es": "él trajo",
+   "lb": "hien huet bruecht"
+  },
+  "imperfecto": {
+   "es": "él traía",
+   "lb": "hie war amgaang ze bréngen"
+  },
+  "futuro": {
+   "es": "él traerá",
+   "lb": "hie wäert bréngen"
+  },
+  "subjuntivo": {
+   "es": "que él traiga",
+   "lb": "datt hie bréngt"
+  },
+  "participio": {
+   "es": "traído",
+   "lb": "bruecht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "transferir",
+   "lb": "iwwerdroen • iwwerweisen"
+  },
+  "presente": {
+   "es": "yo transfiero · él transfiere",
+   "lb": "ech iwwerdroen · hien iwwerdréit"
+  },
+  "indefinido": {
+   "es": "él transfirió",
+   "lb": "hien huet iwwerdroen"
+  },
+  "imperfecto": {
+   "es": "él transfería",
+   "lb": "hie war amgaang z'iwwerdroen"
+  },
+  "futuro": {
+   "es": "él transferirá",
+   "lb": "hie wäert iwwerdroen"
+  },
+  "subjuntivo": {
+   "es": "que él transfiera",
+   "lb": "datt hien iwwerdréit"
+  },
+  "participio": {
+   "es": "transferido",
+   "lb": "iwwerdroen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "venir",
+   "lb": "kommen"
+  },
+  "presente": {
+   "es": "yo vengo · él viene",
+   "lb": "ech kommen · hie kënnt"
+  },
+  "indefinido": {
+   "es": "él vino",
+   "lb": "hien ass komm"
+  },
+  "imperfecto": {
+   "es": "él venía",
+   "lb": "hie koum"
+  },
+  "futuro": {
+   "es": "él vendrá",
+   "lb": "hie wäert kommen"
+  },
+  "subjuntivo": {
+   "es": "que él venga",
+   "lb": "datt hie kënnt"
+  },
+  "participio": {
+   "es": "venido",
+   "lb": "komm"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ver",
+   "lb": "gesinn"
+  },
+  "presente": {
+   "es": "yo veo · él ve",
+   "lb": "ech gesinn · hie gesäit"
+  },
+  "indefinido": {
+   "es": "él vio",
+   "lb": "hien huet gesinn"
+  },
+  "imperfecto": {
+   "es": "él veía",
+   "lb": "hie gesouch"
+  },
+  "futuro": {
+   "es": "él verá",
+   "lb": "hie wäert gesinn"
+  },
+  "subjuntivo": {
+   "es": "que él vea",
+   "lb": "datt hie gesäit"
+  },
+  "participio": {
+   "es": "visto",
+   "lb": "gesinn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vivir",
+   "lb": "liewen • wunnen"
+  },
+  "presente": {
+   "es": "yo vivo · él vive",
+   "lb": "ech liewen · hie lieft"
+  },
+  "indefinido": {
+   "es": "él vivió",
+   "lb": "hien huet gelieft"
+  },
+  "imperfecto": {
+   "es": "él vivía",
+   "lb": "hie war amgaang ze liewen"
+  },
+  "futuro": {
+   "es": "él vivirá",
+   "lb": "hie wäert liewen"
+  },
+  "subjuntivo": {
+   "es": "que él viva",
+   "lb": "datt hie lieft"
+  },
+  "participio": {
+   "es": "vivido",
+   "lb": "gelieft"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volar",
+   "lb": "fléien"
+  },
+  "presente": {
+   "es": "yo vuelo · él vuela",
+   "lb": "ech fléien · hie flitt"
+  },
+  "indefinido": {
+   "es": "él voló",
+   "lb": "hien ass geflunn"
+  },
+  "imperfecto": {
+   "es": "él volaba",
+   "lb": "hie war amgaang ze fléien"
+  },
+  "futuro": {
+   "es": "él volará",
+   "lb": "hie wäert fléien"
+  },
+  "subjuntivo": {
+   "es": "que él vuele",
+   "lb": "datt hie flitt"
+  },
+  "participio": {
+   "es": "volado",
+   "lb": "geflunn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "advertir",
+   "lb": "warnen • bemierken"
+  },
+  "presente": {
+   "es": "yo advierto · él advierte",
+   "lb": "ech warnen · hie warnt"
+  },
+  "indefinido": {
+   "es": "él advirtió",
+   "lb": "hien huet gewarnt"
+  },
+  "imperfecto": {
+   "es": "él advertía",
+   "lb": "hie war amgaang ze warnen"
+  },
+  "futuro": {
+   "es": "él advertirá",
+   "lb": "hie wäert warnen"
+  },
+  "subjuntivo": {
+   "es": "que él advierta",
+   "lb": "datt hie warnt"
+  },
+  "participio": {
+   "es": "advertido",
+   "lb": "gewarnt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aparecer",
+   "lb": "erschéngen • optauchen"
+  },
+  "presente": {
+   "es": "yo aparezco · él aparece",
+   "lb": "ech erschéngen · hien erschéngt"
+  },
+  "indefinido": {
+   "es": "él apareció",
+   "lb": "hien ass erschéngen"
+  },
+  "imperfecto": {
+   "es": "él aparecía",
+   "lb": "hie war amgaang z'erschéngen"
+  },
+  "futuro": {
+   "es": "él aparecerá",
+   "lb": "hie wäert erschéngen"
+  },
+  "subjuntivo": {
+   "es": "que él aparezca",
+   "lb": "datt hien erschéngt"
+  },
+  "participio": {
+   "es": "aparecido",
+   "lb": "erschéngen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atender",
+   "lb": "zerwéieren • sech këmmeren ëm"
+  },
+  "presente": {
+   "es": "yo atiendo · él atiende",
+   "lb": "ech zerwéieren · hien zerwéiert"
+  },
+  "indefinido": {
+   "es": "él atendió",
+   "lb": "hien huet zerwéiert"
+  },
+  "imperfecto": {
+   "es": "él atendía",
+   "lb": "hie war amgaang ze zerwéieren"
+  },
+  "futuro": {
+   "es": "él atenderá",
+   "lb": "hie wäert zerwéieren"
+  },
+  "subjuntivo": {
+   "es": "que él atienda",
+   "lb": "datt hien zerwéiert"
+  },
+  "participio": {
+   "es": "atendido",
+   "lb": "zerwéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "avergonzarse",
+   "lb": "sech schummen"
+  },
+  "presente": {
+   "es": "yo me avergüenzo · él se avergüenza",
+   "lb": "ech schumme mech · hie schummt sech"
+  },
+  "indefinido": {
+   "es": "él se avergonzó",
+   "lb": "hien huet sech geschummt"
+  },
+  "imperfecto": {
+   "es": "él se avergonzaba",
+   "lb": "hien huet sech geschummt"
+  },
+  "futuro": {
+   "es": "él se avergonzará",
+   "lb": "hie wäert sech schummen"
+  },
+  "subjuntivo": {
+   "es": "que él se avergüence",
+   "lb": "datt hie sech schummt"
+  },
+  "participio": {
+   "es": "avergonzado",
+   "lb": "geschummt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "caer",
+   "lb": "falen"
+  },
+  "presente": {
+   "es": "yo caigo · él cae",
+   "lb": "ech falen · hie fält"
+  },
+  "indefinido": {
+   "es": "él cayó",
+   "lb": "hien ass gefall"
+  },
+  "imperfecto": {
+   "es": "él caía",
+   "lb": "hie foul"
+  },
+  "futuro": {
+   "es": "él caerá",
+   "lb": "hie wäert falen"
+  },
+  "subjuntivo": {
+   "es": "que él caiga",
+   "lb": "datt hie fält"
+  },
+  "participio": {
+   "es": "caído",
+   "lb": "gefall"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "calentar",
+   "lb": "hëtzen • opwiermen"
+  },
+  "presente": {
+   "es": "yo caliento · él calienta",
+   "lb": "ech hëtzen · hien hëtzt"
+  },
+  "indefinido": {
+   "es": "él calentó",
+   "lb": "hien huet gehëtzt"
+  },
+  "imperfecto": {
+   "es": "él calentaba",
+   "lb": "hie war amgaang ze hëtzen"
+  },
+  "futuro": {
+   "es": "él calentará",
+   "lb": "hie wäert hëtzen"
+  },
+  "subjuntivo": {
+   "es": "que él caliente",
+   "lb": "datt hien hëtzt"
+  },
+  "participio": {
+   "es": "calentado",
+   "lb": "gehëtzt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "colgar",
+   "lb": "ophänken"
+  },
+  "presente": {
+   "es": "yo cuelgo · él cuelga",
+   "lb": "ech hänken op · hien hänkt op"
+  },
+  "indefinido": {
+   "es": "él colgó",
+   "lb": "hien huet opgehaangen"
+  },
+  "imperfecto": {
+   "es": "él colgaba",
+   "lb": "hien houng op"
+  },
+  "futuro": {
+   "es": "él colgará",
+   "lb": "hie wäert ophänken"
+  },
+  "subjuntivo": {
+   "es": "que él cuelgue",
+   "lb": "datt hien ophänkt"
+  },
+  "participio": {
+   "es": "colgado",
+   "lb": "opgehaangen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "comprobar",
+   "lb": "iwwerpréiwen"
+  },
+  "presente": {
+   "es": "yo compruebo · él comprueba",
+   "lb": "ech iwwerpréiwen · hien iwwerpréift"
+  },
+  "indefinido": {
+   "es": "él comprobó",
+   "lb": "hien huet iwwerpréift"
+  },
+  "imperfecto": {
+   "es": "él comprobaba",
+   "lb": "hie war amgaang z'iwwerpréiwen"
+  },
+  "futuro": {
+   "es": "él comprobará",
+   "lb": "hie wäert iwwerpréiwen"
+  },
+  "subjuntivo": {
+   "es": "que él compruebe",
+   "lb": "datt hien iwwerpréift"
+  },
+  "participio": {
+   "es": "comprobado",
+   "lb": "iwwerpréift"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concluir",
+   "lb": "ofschléissen • clôturéieren"
+  },
+  "presente": {
+   "es": "yo concluyo · él concluye",
+   "lb": "ech schléissen of · hie schléisst of"
+  },
+  "indefinido": {
+   "es": "él concluyó",
+   "lb": "hien huet ofgeschloss"
+  },
+  "imperfecto": {
+   "es": "él concluía",
+   "lb": "hie war amgaang ofzeschléissen"
+  },
+  "futuro": {
+   "es": "él concluirá",
+   "lb": "hie wäert ofschléissen"
+  },
+  "subjuntivo": {
+   "es": "que él concluya",
+   "lb": "datt hien ofschléisst"
+  },
+  "participio": {
+   "es": "concluido",
+   "lb": "ofgeschloss"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "conducir",
+   "lb": "fueren • féieren"
+  },
+  "presente": {
+   "es": "yo conduzco · él conduce",
+   "lb": "ech fueren · hie fiert"
+  },
+  "indefinido": {
+   "es": "él condujo",
+   "lb": "hien ass gefuer"
+  },
+  "imperfecto": {
+   "es": "él conducía",
+   "lb": "hie war amgaang ze fueren"
+  },
+  "futuro": {
+   "es": "él conducirá",
+   "lb": "hie wäert fueren"
+  },
+  "subjuntivo": {
+   "es": "que él conduzca",
+   "lb": "datt hie fiert"
+  },
+  "participio": {
+   "es": "conducido",
+   "lb": "gefuer"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "construir",
+   "lb": "bauen"
+  },
+  "presente": {
+   "es": "yo construyo · él construye",
+   "lb": "ech bauen · hie baut"
+  },
+  "indefinido": {
+   "es": "él construyó",
+   "lb": "hien huet gebaut"
+  },
+  "imperfecto": {
+   "es": "él construía",
+   "lb": "hie war amgaang ze bauen"
+  },
+  "futuro": {
+   "es": "él construirá",
+   "lb": "hie wäert bauen"
+  },
+  "subjuntivo": {
+   "es": "que él construya",
+   "lb": "datt hie baut"
+  },
+  "participio": {
+   "es": "construido",
+   "lb": "gebaut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contar",
+   "lb": "erzielen • zielen"
+  },
+  "presente": {
+   "es": "yo cuento · él cuenta",
+   "lb": "ech erzielen · hien erzielt"
+  },
+  "indefinido": {
+   "es": "él contó",
+   "lb": "hien huet erzielt"
+  },
+  "imperfecto": {
+   "es": "él contaba",
+   "lb": "hie war amgaang z'erzielen"
+  },
+  "futuro": {
+   "es": "él contará",
+   "lb": "hie wäert erzielen"
+  },
+  "subjuntivo": {
+   "es": "que él cuente",
+   "lb": "datt hien erzielt"
+  },
+  "participio": {
+   "es": "contado",
+   "lb": "erzielt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "crecer",
+   "lb": "wuessen"
+  },
+  "presente": {
+   "es": "yo crezco · él crece",
+   "lb": "ech wuessen · hie wiisst"
+  },
+  "indefinido": {
+   "es": "él creció",
+   "lb": "hien ass gewuess"
+  },
+  "imperfecto": {
+   "es": "él crecía",
+   "lb": "hie war amgaang ze wuessen"
+  },
+  "futuro": {
+   "es": "él crecerá",
+   "lb": "hie wäert wuessen"
+  },
+  "subjuntivo": {
+   "es": "que él crezca",
+   "lb": "datt hie wiisst"
+  },
+  "participio": {
+   "es": "crecido",
+   "lb": "gewuess"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desaparecer",
+   "lb": "verschwannen"
+  },
+  "presente": {
+   "es": "yo desaparezco · él desaparece",
+   "lb": "ech verschwannen · hie verschwënnt"
+  },
+  "indefinido": {
+   "es": "él desapareció",
+   "lb": "hien ass verschwonnen"
+  },
+  "imperfecto": {
+   "es": "él desaparecía",
+   "lb": "hie war amgaang ze verschwannen"
+  },
+  "futuro": {
+   "es": "él desaparecerá",
+   "lb": "hie wäert verschwannen"
+  },
+  "subjuntivo": {
+   "es": "que él desaparezca",
+   "lb": "datt hie verschwënnt"
+  },
+  "participio": {
+   "es": "desaparecido",
+   "lb": "verschwonnen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "describir",
+   "lb": "beschreiwen"
+  },
+  "presente": {
+   "es": "yo describo · él describe",
+   "lb": "ech beschreiwen · hie beschreift"
+  },
+  "indefinido": {
+   "es": "él describió",
+   "lb": "hien huet beschriwwen"
+  },
+  "imperfecto": {
+   "es": "él describía",
+   "lb": "hie war amgaang ze beschreiwen"
+  },
+  "futuro": {
+   "es": "él describirá",
+   "lb": "hie wäert beschreiwen"
+  },
+  "subjuntivo": {
+   "es": "que él describa",
+   "lb": "datt hie beschreift"
+  },
+  "participio": {
+   "es": "descrito",
+   "lb": "beschriwwen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descubrir",
+   "lb": "entdecken"
+  },
+  "presente": {
+   "es": "yo descubro · él descubre",
+   "lb": "ech entdecken · hien entdeckt"
+  },
+  "indefinido": {
+   "es": "él descubrió",
+   "lb": "hien huet entdeckt"
+  },
+  "imperfecto": {
+   "es": "él descubría",
+   "lb": "hie war amgaang z'entdecken"
+  },
+  "futuro": {
+   "es": "él descubrirá",
+   "lb": "hie wäert entdecken"
+  },
+  "subjuntivo": {
+   "es": "que él descubra",
+   "lb": "datt hien entdeckt"
+  },
+  "participio": {
+   "es": "descubierto",
+   "lb": "entdeckt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenterrar",
+   "lb": "ausgruewen"
+  },
+  "presente": {
+   "es": "yo desentierro · él desentierra",
+   "lb": "ech gruewen aus · hie grueft aus"
+  },
+  "indefinido": {
+   "es": "él desenterró",
+   "lb": "hien huet ausgegruewen"
+  },
+  "imperfecto": {
+   "es": "él desenterraba",
+   "lb": "hie war amgaang auszegruewen"
+  },
+  "futuro": {
+   "es": "él desenterrará",
+   "lb": "hie wäert ausgruewen"
+  },
+  "subjuntivo": {
+   "es": "que él desentierre",
+   "lb": "datt hien ausgrueft"
+  },
+  "participio": {
+   "es": "desenterrado",
+   "lb": "ausgegruewen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despedirse",
+   "lb": "Äddi soen"
+  },
+  "presente": {
+   "es": "yo me despido · él se despide",
+   "lb": "ech soen Äddi · hie seet Äddi"
+  },
+  "indefinido": {
+   "es": "él se despidió",
+   "lb": "hien huet Äddi gesot"
+  },
+  "imperfecto": {
+   "es": "él se despedía",
+   "lb": "hie sot Äddi"
+  },
+  "futuro": {
+   "es": "él se despedirá",
+   "lb": "hie wäert Äddi soen"
+  },
+  "subjuntivo": {
+   "es": "que él se despida",
+   "lb": "datt hien Äddi seet"
+  },
+  "participio": {
+   "es": "despedido",
+   "lb": "Äddi gesot"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "despertar",
+   "lb": "erwächen"
+  },
+  "presente": {
+   "es": "yo despierto · él despierta",
+   "lb": "ech erwächen · hien erwächt"
+  },
+  "indefinido": {
+   "es": "él despertó",
+   "lb": "hien huet erwächt"
+  },
+  "imperfecto": {
+   "es": "él despertaba",
+   "lb": "hie war amgaang z'erwächen"
+  },
+  "futuro": {
+   "es": "él despertará",
+   "lb": "hie wäert erwächen"
+  },
+  "subjuntivo": {
+   "es": "que él despierte",
+   "lb": "datt hien erwächt"
+  },
+  "participio": {
+   "es": "despertado",
+   "lb": "erwächt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desvestirse",
+   "lb": "sech ausdoen"
+  },
+  "presente": {
+   "es": "yo me desvisto · él se desviste",
+   "lb": "ech doe mech aus · hien deet sech aus"
+  },
+  "indefinido": {
+   "es": "él se desvistió",
+   "lb": "hien huet sech ausgedoen"
+  },
+  "imperfecto": {
+   "es": "él se desvestía",
+   "lb": "hien doung sech aus"
+  },
+  "futuro": {
+   "es": "él se desvestirá",
+   "lb": "hie wäert sech ausdoen"
+  },
+  "subjuntivo": {
+   "es": "que él se desvista",
+   "lb": "datt hie sech ausdeet"
+  },
+  "participio": {
+   "es": "desvestido",
+   "lb": "ausgedoen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "detener",
+   "lb": "unhalen • festhuelen"
+  },
+  "presente": {
+   "es": "yo detengo · él detiene",
+   "lb": "ech halen un · hien hält un"
+  },
+  "indefinido": {
+   "es": "él detuvo",
+   "lb": "hien huet ugehalen"
+  },
+  "imperfecto": {
+   "es": "él detenía",
+   "lb": "hien houl un"
+  },
+  "futuro": {
+   "es": "él detendrá",
+   "lb": "hie wäert unhalen"
+  },
+  "subjuntivo": {
+   "es": "que él detenga",
+   "lb": "datt hien unhält"
+  },
+  "participio": {
+   "es": "detenido",
+   "lb": "ugehalen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "devolver",
+   "lb": "zeréckginn"
+  },
+  "presente": {
+   "es": "yo devuelvo · él devuelve",
+   "lb": "ech ginn zeréck · hie gëtt zeréck"
+  },
+  "indefinido": {
+   "es": "él devolvió",
+   "lb": "hien huet zeréckginn"
+  },
+  "imperfecto": {
+   "es": "él devolvía",
+   "lb": "hie gouf zeréck"
+  },
+  "futuro": {
+   "es": "él devolverá",
+   "lb": "hie wäert zeréckginn"
+  },
+  "subjuntivo": {
+   "es": "que él devuelva",
+   "lb": "datt hien zeréckgëtt"
+  },
+  "participio": {
+   "es": "devuelto",
+   "lb": "zeréckginn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "disolver",
+   "lb": "opléisen"
+  },
+  "presente": {
+   "es": "yo disuelvo · él disuelve",
+   "lb": "ech léisen op · hie léist op"
+  },
+  "indefinido": {
+   "es": "él disolvió",
+   "lb": "hien huet opgeléist"
+  },
+  "imperfecto": {
+   "es": "él disolvía",
+   "lb": "hie war amgaang opzeléisen"
+  },
+  "futuro": {
+   "es": "él disolverá",
+   "lb": "hie wäert opléisen"
+  },
+  "subjuntivo": {
+   "es": "que él disuelva",
+   "lb": "datt hien opléist"
+  },
+  "participio": {
+   "es": "disuelto",
+   "lb": "opgeléist"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "doler",
+   "lb": "wéidoen"
+  },
+  "presente": {
+   "es": "le duele",
+   "lb": "et deet him wéi"
+  },
+  "indefinido": {
+   "es": "le dolió",
+   "lb": "et huet him wéigedoen"
+  },
+  "imperfecto": {
+   "es": "le dolía",
+   "lb": "et doung him wéi"
+  },
+  "futuro": {
+   "es": "le dolerá",
+   "lb": "et wäert him wéidoen"
+  },
+  "subjuntivo": {
+   "es": "que le duela",
+   "lb": "datt et him wéideet"
+  },
+  "participio": {
+   "es": "dolido",
+   "lb": "wéigedoen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "elegir",
+   "lb": "wielen • auswielen"
+  },
+  "presente": {
+   "es": "yo elijo · él elige",
+   "lb": "ech wielen · hie wielt"
+  },
+  "indefinido": {
+   "es": "él eligió",
+   "lb": "hien huet gewielt"
+  },
+  "imperfecto": {
+   "es": "él elegía",
+   "lb": "hie war amgaang ze wielen"
+  },
+  "futuro": {
+   "es": "él elegirá",
+   "lb": "hie wäert wielen"
+  },
+  "subjuntivo": {
+   "es": "que él elija",
+   "lb": "datt hie wielt"
+  },
+  "participio": {
+   "es": "elegido",
+   "lb": "gewielt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encender",
+   "lb": "umaachen"
+  },
+  "presente": {
+   "es": "yo enciendo · él enciende",
+   "lb": "ech maachen un · hie mécht un"
+  },
+  "indefinido": {
+   "es": "él encendió",
+   "lb": "hien huet ugemaach"
+  },
+  "imperfecto": {
+   "es": "él encendía",
+   "lb": "hie mouch un"
+  },
+  "futuro": {
+   "es": "él encenderá",
+   "lb": "hie wäert umaachen"
+  },
+  "subjuntivo": {
+   "es": "que él encienda",
+   "lb": "datt hien umécht"
+  },
+  "participio": {
+   "es": "encendido",
+   "lb": "ugemaach"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entumecerse",
+   "lb": "steif ginn"
+  },
+  "presente": {
+   "es": "yo me entumezco · él se entumece",
+   "lb": "ech gi steif · hie gëtt steif"
+  },
+  "indefinido": {
+   "es": "él se entumeció",
+   "lb": "hien ass steif ginn"
+  },
+  "imperfecto": {
+   "es": "él se entumecía",
+   "lb": "hie gouf steif"
+  },
+  "futuro": {
+   "es": "él se entumecerá",
+   "lb": "hie wäert steif ginn"
+  },
+  "subjuntivo": {
+   "es": "que él se entumezca",
+   "lb": "datt hie steif gëtt"
+  },
+  "participio": {
+   "es": "entumecido",
+   "lb": "steif ginn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esclarecer",
+   "lb": "opklären"
+  },
+  "presente": {
+   "es": "yo esclarezco · él esclarece",
+   "lb": "ech klären op · hie kläert op"
+  },
+  "indefinido": {
+   "es": "él esclareció",
+   "lb": "hien huet opgekläert"
+  },
+  "imperfecto": {
+   "es": "él esclarecía",
+   "lb": "hie war amgaang opzeklären"
+  },
+  "futuro": {
+   "es": "él esclarecerá",
+   "lb": "hie wäert opklären"
+  },
+  "subjuntivo": {
+   "es": "que él esclarezca",
+   "lb": "datt hien opkläert"
+  },
+  "participio": {
+   "es": "esclarecido",
+   "lb": "opgekläert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "florecer",
+   "lb": "bléien"
+  },
+  "presente": {
+   "es": "yo florezco · él florece",
+   "lb": "ech bléien · et bléit"
+  },
+  "indefinido": {
+   "es": "él floreció",
+   "lb": "et huet gebléit"
+  },
+  "imperfecto": {
+   "es": "él florecía",
+   "lb": "et huet gebléit"
+  },
+  "futuro": {
+   "es": "él florecerá",
+   "lb": "et wäert bléien"
+  },
+  "subjuntivo": {
+   "es": "que él florezca",
+   "lb": "datt et bléit"
+  },
+  "participio": {
+   "es": "florecido",
+   "lb": "gebléit"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "forzar",
+   "lb": "zwéngen • opbriechen"
+  },
+  "presente": {
+   "es": "yo fuerzo · él fuerza",
+   "lb": "ech zwéngen · hien zwéngt"
+  },
+  "indefinido": {
+   "es": "él forzó",
+   "lb": "hien huet gezwongen"
+  },
+  "imperfecto": {
+   "es": "él forzaba",
+   "lb": "hie war amgaang ze zwéngen"
+  },
+  "futuro": {
+   "es": "él forzará",
+   "lb": "hie wäert zwéngen"
+  },
+  "subjuntivo": {
+   "es": "que él fuerce",
+   "lb": "datt hien zwéngt"
+  },
+  "participio": {
+   "es": "forzado",
+   "lb": "gezwongen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imponer",
+   "lb": "opzwéngen • duerchsetzen"
+  },
+  "presente": {
+   "es": "yo impongo · él impone",
+   "lb": "ech zwéngen op · hien zwéngt op"
+  },
+  "indefinido": {
+   "es": "él impuso",
+   "lb": "hien huet opgezwongen"
+  },
+  "imperfecto": {
+   "es": "él imponía",
+   "lb": "hie war amgaang opzezwéngen"
+  },
+  "futuro": {
+   "es": "él impondrá",
+   "lb": "hie wäert opzwéngen"
+  },
+  "subjuntivo": {
+   "es": "que él imponga",
+   "lb": "datt hien opzwéngt"
+  },
+  "participio": {
+   "es": "impuesto",
+   "lb": "opgezwongen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "inscribir",
+   "lb": "umellen • aschreiwen"
+  },
+  "presente": {
+   "es": "yo inscribo · él inscribe",
+   "lb": "ech mellen un · hie mellt un"
+  },
+  "indefinido": {
+   "es": "él inscribió",
+   "lb": "hien huet ugemellt"
+  },
+  "imperfecto": {
+   "es": "él inscribía",
+   "lb": "hie war amgaang unzemellen"
+  },
+  "futuro": {
+   "es": "él inscribirá",
+   "lb": "hie wäert umellen"
+  },
+  "subjuntivo": {
+   "es": "que él inscriba",
+   "lb": "datt hien umellt"
+  },
+  "participio": {
+   "es": "inscrito",
+   "lb": "ugemellt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "lucir",
+   "lb": "liichten"
+  },
+  "presente": {
+   "es": "yo luzco · él luce",
+   "lb": "ech liichten · hie liicht"
+  },
+  "indefinido": {
+   "es": "él lució",
+   "lb": "hien huet geliicht"
+  },
+  "imperfecto": {
+   "es": "él lucía",
+   "lb": "hie war amgaang ze liichten"
+  },
+  "futuro": {
+   "es": "él lucirá",
+   "lb": "hie wäert liichten"
+  },
+  "subjuntivo": {
+   "es": "que él luzca",
+   "lb": "datt hie liicht"
+  },
+  "participio": {
+   "es": "lucido",
+   "lb": "geliicht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "medir",
+   "lb": "moossen"
+  },
+  "presente": {
+   "es": "yo mido · él mide",
+   "lb": "ech moossen · hie moosst"
+  },
+  "indefinido": {
+   "es": "él midió",
+   "lb": "hien huet gemooss"
+  },
+  "imperfecto": {
+   "es": "él medía",
+   "lb": "hie war amgaang ze moossen"
+  },
+  "futuro": {
+   "es": "él medirá",
+   "lb": "hie wäert moossen"
+  },
+  "subjuntivo": {
+   "es": "que él mida",
+   "lb": "datt hie moosst"
+  },
+  "participio": {
+   "es": "medido",
+   "lb": "gemooss"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mentir",
+   "lb": "léien"
+  },
+  "presente": {
+   "es": "yo miento · él miente",
+   "lb": "ech léien · hie litt"
+  },
+  "indefinido": {
+   "es": "él mintió",
+   "lb": "hien huet gelunn"
+  },
+  "imperfecto": {
+   "es": "él mentía",
+   "lb": "hie war amgaang ze léien"
+  },
+  "futuro": {
+   "es": "él mentirá",
+   "lb": "hie wäert léien"
+  },
+  "subjuntivo": {
+   "es": "que él mienta",
+   "lb": "datt hie litt"
+  },
+  "participio": {
+   "es": "mentido",
+   "lb": "gelunn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morder",
+   "lb": "bäissen"
+  },
+  "presente": {
+   "es": "yo muerdo · él muerde",
+   "lb": "ech bäissen · hie bäisst"
+  },
+  "indefinido": {
+   "es": "él mordió",
+   "lb": "hien huet gebass"
+  },
+  "imperfecto": {
+   "es": "él mordía",
+   "lb": "hie war amgaang ze bäissen"
+  },
+  "futuro": {
+   "es": "él morderá",
+   "lb": "hie wäert bäissen"
+  },
+  "subjuntivo": {
+   "es": "que él muerda",
+   "lb": "datt hie bäisst"
+  },
+  "participio": {
+   "es": "mordido",
+   "lb": "gebass"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "morir",
+   "lb": "stierwen"
+  },
+  "presente": {
+   "es": "yo muero · él muere",
+   "lb": "ech stierwen · hie stierft"
+  },
+  "indefinido": {
+   "es": "él murió",
+   "lb": "hien ass gestuerwen"
+  },
+  "imperfecto": {
+   "es": "él moría",
+   "lb": "hie war amgaang ze stierwen"
+  },
+  "futuro": {
+   "es": "él morirá",
+   "lb": "hie wäert stierwen"
+  },
+  "subjuntivo": {
+   "es": "que él muera",
+   "lb": "datt hie stierft"
+  },
+  "participio": {
+   "es": "muerto",
+   "lb": "gestuerwen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mostrar",
+   "lb": "weisen"
+  },
+  "presente": {
+   "es": "yo muestro · él muestra",
+   "lb": "ech weisen · hie weist"
+  },
+  "indefinido": {
+   "es": "él mostró",
+   "lb": "hien huet gewisen"
+  },
+  "imperfecto": {
+   "es": "él mostraba",
+   "lb": "hie war amgaang ze weisen"
+  },
+  "futuro": {
+   "es": "él mostrará",
+   "lb": "hie wäert weisen"
+  },
+  "subjuntivo": {
+   "es": "que él muestre",
+   "lb": "datt hie weist"
+  },
+  "participio": {
+   "es": "mostrado",
+   "lb": "gewisen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "oler",
+   "lb": "richen"
+  },
+  "presente": {
+   "es": "yo huelo · él huele",
+   "lb": "ech richen · hie richt"
+  },
+  "indefinido": {
+   "es": "él olió",
+   "lb": "hien huet gericht"
+  },
+  "imperfecto": {
+   "es": "él olía",
+   "lb": "hie war amgaang ze richen"
+  },
+  "futuro": {
+   "es": "él olerá",
+   "lb": "hie wäert richen"
+  },
+  "subjuntivo": {
+   "es": "que él huela",
+   "lb": "datt hie richt"
+  },
+  "participio": {
+   "es": "olido",
+   "lb": "gericht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "parecer",
+   "lb": "schéngen • ausgesinn"
+  },
+  "presente": {
+   "es": "yo parezco · él parece",
+   "lb": "ech schéngen · hie schéngt"
+  },
+  "indefinido": {
+   "es": "él pareció",
+   "lb": "hien huet geschéngt"
+  },
+  "imperfecto": {
+   "es": "él parecía",
+   "lb": "hien huet geschéngt"
+  },
+  "futuro": {
+   "es": "él parecerá",
+   "lb": "hie wäert schéngen"
+  },
+  "subjuntivo": {
+   "es": "que él parezca",
+   "lb": "datt hie schéngt"
+  },
+  "participio": {
+   "es": "parecido",
+   "lb": "geschéngt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "pertenecer",
+   "lb": "gehéieren"
+  },
+  "presente": {
+   "es": "yo pertenezco · él pertenece",
+   "lb": "ech gehéieren · et gehéiert"
+  },
+  "indefinido": {
+   "es": "él perteneció",
+   "lb": "et huet gehéiert"
+  },
+  "imperfecto": {
+   "es": "él pertenecía",
+   "lb": "et huet gehéiert"
+  },
+  "futuro": {
+   "es": "él pertenecerá",
+   "lb": "et wäert gehéieren"
+  },
+  "subjuntivo": {
+   "es": "que él pertenezca",
+   "lb": "datt et gehéiert"
+  },
+  "participio": {
+   "es": "pertenecido",
+   "lb": "gehéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "plegar",
+   "lb": "zesummeleeën • falen"
+  },
+  "presente": {
+   "es": "yo pliego · él pliega",
+   "lb": "ech leeën zesummen · hie leet zesummen"
+  },
+  "indefinido": {
+   "es": "él plegó",
+   "lb": "hien huet zesummegeluecht"
+  },
+  "imperfecto": {
+   "es": "él plegaba",
+   "lb": "hie war amgaang zesummenzeleeën"
+  },
+  "futuro": {
+   "es": "él plegará",
+   "lb": "hie wäert zesummeleeën"
+  },
+  "subjuntivo": {
+   "es": "que él pliegue",
+   "lb": "datt hien zesummeleet"
+  },
+  "participio": {
+   "es": "plegado",
+   "lb": "zesummegeluecht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "poseer",
+   "lb": "besëtzen"
+  },
+  "presente": {
+   "es": "yo poseo · él posee",
+   "lb": "ech besëtzen · hie besëtzt"
+  },
+  "indefinido": {
+   "es": "él poseyó",
+   "lb": "hien huet besiess"
+  },
+  "imperfecto": {
+   "es": "él poseía",
+   "lb": "hie besouz"
+  },
+  "futuro": {
+   "es": "él poseerá",
+   "lb": "hie wäert besëtzen"
+  },
+  "subjuntivo": {
+   "es": "que él posea",
+   "lb": "datt hie besëtzt"
+  },
+  "participio": {
+   "es": "poseído",
+   "lb": "besiess"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "posponer",
+   "lb": "verréckelen"
+  },
+  "presente": {
+   "es": "yo pospongo · él pospone",
+   "lb": "ech verréckelen · hie verréckelt"
+  },
+  "indefinido": {
+   "es": "él pospuso",
+   "lb": "hien huet verréckelt"
+  },
+  "imperfecto": {
+   "es": "él posponía",
+   "lb": "hie war amgaang ze verréckelen"
+  },
+  "futuro": {
+   "es": "él pospondrá",
+   "lb": "hie wäert verréckelen"
+  },
+  "subjuntivo": {
+   "es": "que él posponga",
+   "lb": "datt hie verréckelt"
+  },
+  "participio": {
+   "es": "pospuesto",
+   "lb": "verréckelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prohibir",
+   "lb": "verbidden"
+  },
+  "presente": {
+   "es": "yo prohíbo · él prohíbe",
+   "lb": "ech verbidden · hie verbitt"
+  },
+  "indefinido": {
+   "es": "él prohibió",
+   "lb": "hien huet verbueden"
+  },
+  "imperfecto": {
+   "es": "él prohibía",
+   "lb": "hie war amgaang ze verbidden"
+  },
+  "futuro": {
+   "es": "él prohibirá",
+   "lb": "hie wäert verbidden"
+  },
+  "subjuntivo": {
+   "es": "que él prohíba",
+   "lb": "datt hie verbitt"
+  },
+  "participio": {
+   "es": "prohibido",
+   "lb": "verbueden"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recalentar",
+   "lb": "opwiermen"
+  },
+  "presente": {
+   "es": "yo recaliento · él recalienta",
+   "lb": "ech wiermen op · hie wiermt op"
+  },
+  "indefinido": {
+   "es": "él recalentó",
+   "lb": "hien huet opgewiermt"
+  },
+  "imperfecto": {
+   "es": "él recalentaba",
+   "lb": "hie war amgaang opzewiermen"
+  },
+  "futuro": {
+   "es": "él recalentará",
+   "lb": "hie wäert opwiermen"
+  },
+  "subjuntivo": {
+   "es": "que él recaliente",
+   "lb": "datt hien opwiermt"
+  },
+  "participio": {
+   "es": "recalentado",
+   "lb": "opgewiermt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recomendar",
+   "lb": "recommandéieren • empfeelen"
+  },
+  "presente": {
+   "es": "yo recomiendo · él recomienda",
+   "lb": "ech recommandéieren · hie recommandéiert"
+  },
+  "indefinido": {
+   "es": "él recomendó",
+   "lb": "hien huet recommandéiert"
+  },
+  "imperfecto": {
+   "es": "él recomendaba",
+   "lb": "hie war amgaang ze recommandéieren"
+  },
+  "futuro": {
+   "es": "él recomendará",
+   "lb": "hie wäert recommandéieren"
+  },
+  "subjuntivo": {
+   "es": "que él recomiende",
+   "lb": "datt hie recommandéiert"
+  },
+  "participio": {
+   "es": "recomendado",
+   "lb": "recommandéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reconocer",
+   "lb": "erkennen • zouginn"
+  },
+  "presente": {
+   "es": "yo reconozco · él reconoce",
+   "lb": "ech erkennen · hien erkennt"
+  },
+  "indefinido": {
+   "es": "él reconoció",
+   "lb": "hien huet erkannt"
+  },
+  "imperfecto": {
+   "es": "él reconocía",
+   "lb": "hien huet erkannt"
+  },
+  "futuro": {
+   "es": "él reconocerá",
+   "lb": "hie wäert erkennen"
+  },
+  "subjuntivo": {
+   "es": "que él reconozca",
+   "lb": "datt hien erkennt"
+  },
+  "participio": {
+   "es": "reconocido",
+   "lb": "erkannt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "recordar",
+   "lb": "sech erënneren • erënneren un"
+  },
+  "presente": {
+   "es": "yo recuerdo · él recuerda",
+   "lb": "ech erënnere mech · hien erënnert sech"
+  },
+  "indefinido": {
+   "es": "él recordó",
+   "lb": "hien huet sech erënnert"
+  },
+  "imperfecto": {
+   "es": "él recordaba",
+   "lb": "hien huet sech erënnert"
+  },
+  "futuro": {
+   "es": "él recordará",
+   "lb": "hie wäert sech erënneren"
+  },
+  "subjuntivo": {
+   "es": "que él recuerde",
+   "lb": "datt hie sech erënnert"
+  },
+  "participio": {
+   "es": "recordado",
+   "lb": "erënnert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "regar",
+   "lb": "nätzen • begéissen"
+  },
+  "presente": {
+   "es": "yo riego · él riega",
+   "lb": "ech nätzen · hien nätzt"
+  },
+  "indefinido": {
+   "es": "él regó",
+   "lb": "hien huet genat"
+  },
+  "imperfecto": {
+   "es": "él regaba",
+   "lb": "hie war amgaang ze nätzen"
+  },
+  "futuro": {
+   "es": "él regará",
+   "lb": "hie wäert nätzen"
+  },
+  "subjuntivo": {
+   "es": "que él riegue",
+   "lb": "datt hien nätzt"
+  },
+  "participio": {
+   "es": "regado",
+   "lb": "genat"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remover",
+   "lb": "réieren • beweegen"
+  },
+  "presente": {
+   "es": "yo remuevo · él remueve",
+   "lb": "ech réieren · hie réiert"
+  },
+  "indefinido": {
+   "es": "él removió",
+   "lb": "hien huet geréiert"
+  },
+  "imperfecto": {
+   "es": "él removía",
+   "lb": "hie war amgaang ze réieren"
+  },
+  "futuro": {
+   "es": "él removerá",
+   "lb": "hie wäert réieren"
+  },
+  "subjuntivo": {
+   "es": "que él remueva",
+   "lb": "datt hie réiert"
+  },
+  "participio": {
+   "es": "removido",
+   "lb": "geréiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rendirse",
+   "lb": "sech erginn • opginn"
+  },
+  "presente": {
+   "es": "yo me rindo · él se rinde",
+   "lb": "ech ergi mech · hien ergëtt sech"
+  },
+  "indefinido": {
+   "es": "él se rindió",
+   "lb": "hien huet sech erginn"
+  },
+  "imperfecto": {
+   "es": "él se rendía",
+   "lb": "hien ergouf sech"
+  },
+  "futuro": {
+   "es": "él se rendirá",
+   "lb": "hie wäert sech erginn"
+  },
+  "subjuntivo": {
+   "es": "que él se rinda",
+   "lb": "datt hie sech ergëtt"
+  },
+  "participio": {
+   "es": "rendido",
+   "lb": "erginn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "repetir",
+   "lb": "widderhuelen"
+  },
+  "presente": {
+   "es": "yo repito · él repite",
+   "lb": "ech widderhuelen · hie widderhëlt"
+  },
+  "indefinido": {
+   "es": "él repitió",
+   "lb": "hien huet widderholl"
+  },
+  "imperfecto": {
+   "es": "él repetía",
+   "lb": "hie war amgaang ze widderhuelen"
+  },
+  "futuro": {
+   "es": "él repetirá",
+   "lb": "hie wäert widderhuelen"
+  },
+  "subjuntivo": {
+   "es": "que él repita",
+   "lb": "datt hie widderhëlt"
+  },
+  "participio": {
+   "es": "repetido",
+   "lb": "widderholl"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "salir",
+   "lb": "erausgoen • ausgoen"
+  },
+  "presente": {
+   "es": "yo salgo · él sale",
+   "lb": "ech ginn eraus · hie geet eraus"
+  },
+  "indefinido": {
+   "es": "él salió",
+   "lb": "hien ass erausgaangen"
+  },
+  "imperfecto": {
+   "es": "él salía",
+   "lb": "hie goung eraus"
+  },
+  "futuro": {
+   "es": "él saldrá",
+   "lb": "hie wäert erausgoen"
+  },
+  "subjuntivo": {
+   "es": "que él salga",
+   "lb": "datt hien erausgeet"
+  },
+  "participio": {
+   "es": "salido",
+   "lb": "erausgaangen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "seguir",
+   "lb": "follegen • weidermaachen"
+  },
+  "presente": {
+   "es": "yo sigo · él sigue",
+   "lb": "ech follegen · hie follegt"
+  },
+  "indefinido": {
+   "es": "él siguió",
+   "lb": "hien huet gefollegt"
+  },
+  "imperfecto": {
+   "es": "él seguía",
+   "lb": "hie war amgaang ze follegen"
+  },
+  "futuro": {
+   "es": "él seguirá",
+   "lb": "hie wäert follegen"
+  },
+  "subjuntivo": {
+   "es": "que él siga",
+   "lb": "datt hie follegt"
+  },
+  "participio": {
+   "es": "seguido",
+   "lb": "gefollegt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentarse",
+   "lb": "sech setzen"
+  },
+  "presente": {
+   "es": "yo me siento · él se sienta",
+   "lb": "ech setze mech · hie setzt sech"
+  },
+  "indefinido": {
+   "es": "él se sentó",
+   "lb": "hien huet sech gesat"
+  },
+  "imperfecto": {
+   "es": "él se sentaba",
+   "lb": "hie war amgaang sech ze setzen"
+  },
+  "futuro": {
+   "es": "él se sentará",
+   "lb": "hie wäert sech setzen"
+  },
+  "subjuntivo": {
+   "es": "que él se siente",
+   "lb": "datt hie sech setzt"
+  },
+  "participio": {
+   "es": "sentado",
+   "lb": "gesat"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sentir",
+   "lb": "spieren • bedaueren"
+  },
+  "presente": {
+   "es": "yo siento · él siente",
+   "lb": "ech spieren · hie spiert"
+  },
+  "indefinido": {
+   "es": "él sintió",
+   "lb": "hien huet gespiert"
+  },
+  "imperfecto": {
+   "es": "él sentía",
+   "lb": "hien huet gespiert"
+  },
+  "futuro": {
+   "es": "él sentirá",
+   "lb": "hie wäert spieren"
+  },
+  "subjuntivo": {
+   "es": "que él sienta",
+   "lb": "datt hie spiert"
+  },
+  "participio": {
+   "es": "sentido",
+   "lb": "gespiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sonar",
+   "lb": "kléngen • schellen"
+  },
+  "presente": {
+   "es": "yo sueno · él suena",
+   "lb": "ech kléngen · et kléngt"
+  },
+  "indefinido": {
+   "es": "él sonó",
+   "lb": "et huet geklongen"
+  },
+  "imperfecto": {
+   "es": "él sonaba",
+   "lb": "et huet geklongen"
+  },
+  "futuro": {
+   "es": "él sonará",
+   "lb": "et wäert kléngen"
+  },
+  "subjuntivo": {
+   "es": "que él suene",
+   "lb": "datt et kléngt"
+  },
+  "participio": {
+   "es": "sonado",
+   "lb": "geklongen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soñar",
+   "lb": "dreemen"
+  },
+  "presente": {
+   "es": "yo sueño · él sueña",
+   "lb": "ech dreemen · hien dreemt"
+  },
+  "indefinido": {
+   "es": "él soñó",
+   "lb": "hien huet gedreemt"
+  },
+  "imperfecto": {
+   "es": "él soñaba",
+   "lb": "hie war amgaang ze dreemen"
+  },
+  "futuro": {
+   "es": "él soñará",
+   "lb": "hie wäert dreemen"
+  },
+  "subjuntivo": {
+   "es": "que él sueñe",
+   "lb": "datt hien dreemt"
+  },
+  "participio": {
+   "es": "soñado",
+   "lb": "gedreemt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "teñir",
+   "lb": "fierwen"
+  },
+  "presente": {
+   "es": "yo tiño · él tiñe",
+   "lb": "ech fierwen · hie fierft"
+  },
+  "indefinido": {
+   "es": "él tiñó",
+   "lb": "hien huet gefierft"
+  },
+  "imperfecto": {
+   "es": "él teñía",
+   "lb": "hie war amgaang ze fierwen"
+  },
+  "futuro": {
+   "es": "él teñirá",
+   "lb": "hie wäert fierwen"
+  },
+  "subjuntivo": {
+   "es": "que él tiña",
+   "lb": "datt hie fierft"
+  },
+  "participio": {
+   "es": "teñido",
+   "lb": "gefierft"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "traducir",
+   "lb": "iwwersetzen"
+  },
+  "presente": {
+   "es": "yo traduzco · él traduce",
+   "lb": "ech iwwersetzen · hien iwwersetzt"
+  },
+  "indefinido": {
+   "es": "él tradujo",
+   "lb": "hien huet iwwersat"
+  },
+  "imperfecto": {
+   "es": "él traducía",
+   "lb": "hie war amgaang z'iwwersetzen"
+  },
+  "futuro": {
+   "es": "él traducirá",
+   "lb": "hie wäert iwwersetzen"
+  },
+  "subjuntivo": {
+   "es": "que él traduzca",
+   "lb": "datt hien iwwersetzt"
+  },
+  "participio": {
+   "es": "traducido",
+   "lb": "iwwersat"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "verter",
+   "lb": "schëdden • verschëdden"
+  },
+  "presente": {
+   "es": "yo vierto · él vierte",
+   "lb": "ech schëdden · hie schëtt"
+  },
+  "indefinido": {
+   "es": "él vertió",
+   "lb": "hien huet geschott"
+  },
+  "imperfecto": {
+   "es": "él vertía",
+   "lb": "hie war amgaang ze schëdden"
+  },
+  "futuro": {
+   "es": "él verterá",
+   "lb": "hie wäert schëdden"
+  },
+  "subjuntivo": {
+   "es": "que él vierta",
+   "lb": "datt hie schëtt"
+  },
+  "participio": {
+   "es": "vertido",
+   "lb": "geschott"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "vestir",
+   "lb": "undoen • kleeden"
+  },
+  "presente": {
+   "es": "yo visto · él viste",
+   "lb": "ech doen un · hien deet un"
+  },
+  "indefinido": {
+   "es": "él vistió",
+   "lb": "hien huet ugedoen"
+  },
+  "imperfecto": {
+   "es": "él vestía",
+   "lb": "hien doung un"
+  },
+  "futuro": {
+   "es": "él vestirá",
+   "lb": "hie wäert undoen"
+  },
+  "subjuntivo": {
+   "es": "que él vista",
+   "lb": "datt hien undeet"
+  },
+  "participio": {
+   "es": "vestido",
+   "lb": "ugedoen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volver",
+   "lb": "zeréckkommen • zeréckgoen"
+  },
+  "presente": {
+   "es": "yo vuelvo · él vuelve",
+   "lb": "ech kommen zeréck · hie kënnt zeréck"
+  },
+  "indefinido": {
+   "es": "él volvió",
+   "lb": "hien ass zeréckkomm"
+  },
+  "imperfecto": {
+   "es": "él volvía",
+   "lb": "hie koum zeréck"
+  },
+  "futuro": {
+   "es": "él volverá",
+   "lb": "hie wäert zeréckkommen"
+  },
+  "subjuntivo": {
+   "es": "que él vuelva",
+   "lb": "datt hien zeréckkënnt"
+  },
+  "participio": {
+   "es": "vuelto",
+   "lb": "zeréckkomm"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "abastecer",
+   "lb": "versuergen"
+  },
+  "presente": {
+   "es": "yo abastezco · él abastece",
+   "lb": "ech versuergen · hie versuergt"
+  },
+  "indefinido": {
+   "es": "él abasteció",
+   "lb": "hien huet versuergt"
+  },
+  "imperfecto": {
+   "es": "él abastecía",
+   "lb": "hie war amgaang ze versuergen"
+  },
+  "futuro": {
+   "es": "él abastecerá",
+   "lb": "hie wäert versuergen"
+  },
+  "subjuntivo": {
+   "es": "que él abastezca",
+   "lb": "datt hie versuergt"
+  },
+  "participio": {
+   "es": "abastecido",
+   "lb": "versuergt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "acordar",
+   "lb": "ofmaachen • beschléissen"
+  },
+  "presente": {
+   "es": "yo acuerdo · él acuerda",
+   "lb": "ech maachen of · hie mécht of"
+  },
+  "indefinido": {
+   "es": "él acordó",
+   "lb": "hien huet ofgemaach"
+  },
+  "imperfecto": {
+   "es": "él acordaba",
+   "lb": "hie mouch of"
+  },
+  "futuro": {
+   "es": "él acordará",
+   "lb": "hie wäert ofmaachen"
+  },
+  "subjuntivo": {
+   "es": "que él acuerde",
+   "lb": "datt hien ofmécht"
+  },
+  "participio": {
+   "es": "acordado",
+   "lb": "ofgemaach"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adquirir",
+   "lb": "kafen • uschafen"
+  },
+  "presente": {
+   "es": "yo adquiero · él adquiere",
+   "lb": "ech kafen · hie keeft"
+  },
+  "indefinido": {
+   "es": "él adquirió",
+   "lb": "hien huet kaaft"
+  },
+  "imperfecto": {
+   "es": "él adquiría",
+   "lb": "hie war amgaang ze kafen"
+  },
+  "futuro": {
+   "es": "él adquirirá",
+   "lb": "hie wäert kafen"
+  },
+  "subjuntivo": {
+   "es": "que él adquiera",
+   "lb": "datt hie keeft"
+  },
+  "participio": {
+   "es": "adquirido",
+   "lb": "kaaft"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "adscribir",
+   "lb": "zouuerdnen"
+  },
+  "presente": {
+   "es": "yo adscribo · él adscribe",
+   "lb": "ech uerdnen zou · hien uerdent zou"
+  },
+  "indefinido": {
+   "es": "él adscribió",
+   "lb": "hien huet zougeuerdent"
+  },
+  "imperfecto": {
+   "es": "él adscribía",
+   "lb": "hie war amgaang zouzeuerdnen"
+  },
+  "futuro": {
+   "es": "él adscribirá",
+   "lb": "hie wäert zouuerdnen"
+  },
+  "subjuntivo": {
+   "es": "que él adscriba",
+   "lb": "datt hien zouuerdent"
+  },
+  "participio": {
+   "es": "adscrito",
+   "lb": "zougeuerdent"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ahumar",
+   "lb": "fëmmen"
+  },
+  "presente": {
+   "es": "yo ahúmo · él ahúma",
+   "lb": "ech fëmmen · hie fëmmt"
+  },
+  "indefinido": {
+   "es": "él ahumó",
+   "lb": "hien huet gefëmmt"
+  },
+  "imperfecto": {
+   "es": "él ahumaba",
+   "lb": "hie war amgaang ze fëmmen"
+  },
+  "futuro": {
+   "es": "él ahumará",
+   "lb": "hie wäert fëmmen"
+  },
+  "subjuntivo": {
+   "es": "que él ahúme",
+   "lb": "datt hie fëmmt"
+  },
+  "participio": {
+   "es": "ahumado",
+   "lb": "gefëmmt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aislar",
+   "lb": "isoléieren"
+  },
+  "presente": {
+   "es": "yo aíslo · él aísla",
+   "lb": "ech isoléieren · hien isoléiert"
+  },
+  "indefinido": {
+   "es": "él aisló",
+   "lb": "hien huet isoléiert"
+  },
+  "imperfecto": {
+   "es": "él aislaba",
+   "lb": "hie war amgaang z'isoléieren"
+  },
+  "futuro": {
+   "es": "él aislará",
+   "lb": "hie wäert isoléieren"
+  },
+  "subjuntivo": {
+   "es": "que él aísle",
+   "lb": "datt hien isoléiert"
+  },
+  "participio": {
+   "es": "aislado",
+   "lb": "isoléiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "alentar",
+   "lb": "encouragéieren"
+  },
+  "presente": {
+   "es": "yo aliento · él alienta",
+   "lb": "ech encouragéieren · hien encouragéiert"
+  },
+  "indefinido": {
+   "es": "él alentó",
+   "lb": "hien huet encouragéiert"
+  },
+  "imperfecto": {
+   "es": "él alentaba",
+   "lb": "hie war amgaang z'encouragéieren"
+  },
+  "futuro": {
+   "es": "él alentará",
+   "lb": "hie wäert encouragéieren"
+  },
+  "subjuntivo": {
+   "es": "que él aliente",
+   "lb": "datt hien encouragéiert"
+  },
+  "participio": {
+   "es": "alentado",
+   "lb": "encouragéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "apostar",
+   "lb": "wetten"
+  },
+  "presente": {
+   "es": "yo apuesto · él apuesta",
+   "lb": "ech wetten · hie wett"
+  },
+  "indefinido": {
+   "es": "él apostó",
+   "lb": "hien huet gewett"
+  },
+  "imperfecto": {
+   "es": "él apostaba",
+   "lb": "hie war amgaang ze wetten"
+  },
+  "futuro": {
+   "es": "él apostará",
+   "lb": "hie wäert wetten"
+  },
+  "subjuntivo": {
+   "es": "que él apueste",
+   "lb": "datt hie wett"
+  },
+  "participio": {
+   "es": "apostado",
+   "lb": "gewett"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aprobar",
+   "lb": "bestoen • approuvéieren"
+  },
+  "presente": {
+   "es": "yo apruebo · él aprueba",
+   "lb": "ech bestinn · hie besteet"
+  },
+  "indefinido": {
+   "es": "él aprobó",
+   "lb": "hien huet bestanen"
+  },
+  "imperfecto": {
+   "es": "él aprobaba",
+   "lb": "hie bestoung"
+  },
+  "futuro": {
+   "es": "él aprobará",
+   "lb": "hie wäert bestoen"
+  },
+  "subjuntivo": {
+   "es": "que él apruebe",
+   "lb": "datt hie besteet"
+  },
+  "participio": {
+   "es": "aprobado",
+   "lb": "bestanen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "arrepentirse",
+   "lb": "bereien"
+  },
+  "presente": {
+   "es": "yo me arrepiento · él se arrepiente",
+   "lb": "ech bereien · hie bereit"
+  },
+  "indefinido": {
+   "es": "él se arrepintió",
+   "lb": "hien huet bereit"
+  },
+  "imperfecto": {
+   "es": "él se arrepentía",
+   "lb": "hien huet bereit"
+  },
+  "futuro": {
+   "es": "él se arrepentirá",
+   "lb": "hie wäert bereien"
+  },
+  "subjuntivo": {
+   "es": "que él se arrepienta",
+   "lb": "datt hie bereit"
+  },
+  "participio": {
+   "es": "arrepentido",
+   "lb": "bereit"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "asir",
+   "lb": "gräifen • faassen"
+  },
+  "presente": {
+   "es": "yo asgo · él ase",
+   "lb": "ech gräifen · hie gräift"
+  },
+  "indefinido": {
+   "es": "él asió",
+   "lb": "hien huet gegraff"
+  },
+  "imperfecto": {
+   "es": "él asía",
+   "lb": "hie war amgaang ze gräifen"
+  },
+  "futuro": {
+   "es": "él asirá",
+   "lb": "hie wäert gräifen"
+  },
+  "subjuntivo": {
+   "es": "que él asga",
+   "lb": "datt hie gräift"
+  },
+  "participio": {
+   "es": "asido",
+   "lb": "gegraff"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "atravesar",
+   "lb": "duerchfueren • duerchgoen"
+  },
+  "presente": {
+   "es": "yo atravieso · él atraviesa",
+   "lb": "ech fueren duerch · hie fiert duerch"
+  },
+  "indefinido": {
+   "es": "él atravesó",
+   "lb": "hien ass duerchgefuer"
+  },
+  "imperfecto": {
+   "es": "él atravesaba",
+   "lb": "hie war amgaang duerchzefueren"
+  },
+  "futuro": {
+   "es": "él atravesará",
+   "lb": "hie wäert duerchfueren"
+  },
+  "subjuntivo": {
+   "es": "que él atraviese",
+   "lb": "datt hien duerchfiert"
+  },
+  "participio": {
+   "es": "atravesado",
+   "lb": "duerchgefuer"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "aullar",
+   "lb": "jaulen"
+  },
+  "presente": {
+   "es": "yo aúllo · él aúlla",
+   "lb": "ech jaulen · hie jault"
+  },
+  "indefinido": {
+   "es": "él aulló",
+   "lb": "hien huet gejault"
+  },
+  "imperfecto": {
+   "es": "él aullaba",
+   "lb": "hie war amgaang ze jaulen"
+  },
+  "futuro": {
+   "es": "él aullará",
+   "lb": "hie wäert jaulen"
+  },
+  "subjuntivo": {
+   "es": "que él aúlle",
+   "lb": "datt hie jault"
+  },
+  "participio": {
+   "es": "aullado",
+   "lb": "gejault"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "concertar",
+   "lb": "ofmaachen • ofschwätzen"
+  },
+  "presente": {
+   "es": "yo concierto · él concierta",
+   "lb": "ech maachen of · hie mécht of"
+  },
+  "indefinido": {
+   "es": "él concertó",
+   "lb": "hien huet ofgemaach"
+  },
+  "imperfecto": {
+   "es": "él concertaba",
+   "lb": "hie mouch of"
+  },
+  "futuro": {
+   "es": "él concertará",
+   "lb": "hie wäert ofmaachen"
+  },
+  "subjuntivo": {
+   "es": "que él concierte",
+   "lb": "datt hien ofmécht"
+  },
+  "participio": {
+   "es": "concertado",
+   "lb": "ofgemaach"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "consolar",
+   "lb": "tréischten"
+  },
+  "presente": {
+   "es": "yo consuelo · él consuela",
+   "lb": "ech tréischten · hien tréischt"
+  },
+  "indefinido": {
+   "es": "él consoló",
+   "lb": "hien huet getréischt"
+  },
+  "imperfecto": {
+   "es": "él consolaba",
+   "lb": "hie war amgaang ze tréischten"
+  },
+  "futuro": {
+   "es": "él consolará",
+   "lb": "hie wäert tréischten"
+  },
+  "subjuntivo": {
+   "es": "que él consuele",
+   "lb": "datt hien tréischt"
+  },
+  "participio": {
+   "es": "consolado",
+   "lb": "getréischt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contener",
+   "lb": "enthalen"
+  },
+  "presente": {
+   "es": "yo contengo · él contiene",
+   "lb": "ech enthalen · et enthält"
+  },
+  "indefinido": {
+   "es": "él contuvo",
+   "lb": "et huet enthalen"
+  },
+  "imperfecto": {
+   "es": "él contenía",
+   "lb": "et huet enthalen"
+  },
+  "futuro": {
+   "es": "él contendrá",
+   "lb": "et wäert enthalen"
+  },
+  "subjuntivo": {
+   "es": "que él contenga",
+   "lb": "datt et enthält"
+  },
+  "participio": {
+   "es": "contenido",
+   "lb": "enthalen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contraerse",
+   "lb": "sech zesummenzéien"
+  },
+  "presente": {
+   "es": "yo me contraigo · él se contrae",
+   "lb": "ech zéie mech zesummen · et zitt sech zesummen"
+  },
+  "indefinido": {
+   "es": "él se contrajo",
+   "lb": "et huet sech zesummegezunn"
+  },
+  "imperfecto": {
+   "es": "él se contraía",
+   "lb": "et huet sech zesummegezunn"
+  },
+  "futuro": {
+   "es": "él se contraerá",
+   "lb": "et wäert sech zesummenzéien"
+  },
+  "subjuntivo": {
+   "es": "que él se contraiga",
+   "lb": "datt et sech zesummenzitt"
+  },
+  "participio": {
+   "es": "contraído",
+   "lb": "zesummegezunn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "contribuir",
+   "lb": "bäidroen"
+  },
+  "presente": {
+   "es": "yo contribuyo · él contribuye",
+   "lb": "ech droe bäi · hien dréit bäi"
+  },
+  "indefinido": {
+   "es": "él contribuyó",
+   "lb": "hien huet bäigedroen"
+  },
+  "imperfecto": {
+   "es": "él contribuía",
+   "lb": "hie war amgaang bäizedroen"
+  },
+  "futuro": {
+   "es": "él contribuirá",
+   "lb": "hie wäert bäidroen"
+  },
+  "subjuntivo": {
+   "es": "que él contribuya",
+   "lb": "datt hie bäidréit"
+  },
+  "participio": {
+   "es": "contribuido",
+   "lb": "bäigedroen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "corregir",
+   "lb": "korrigéieren • verbesseren"
+  },
+  "presente": {
+   "es": "yo corrijo · él corrige",
+   "lb": "ech korrigéieren · hie korrigéiert"
+  },
+  "indefinido": {
+   "es": "él corrigió",
+   "lb": "hien huet korrigéiert"
+  },
+  "imperfecto": {
+   "es": "él corregía",
+   "lb": "hie war amgaang ze korrigéieren"
+  },
+  "futuro": {
+   "es": "él corregirá",
+   "lb": "hie wäert korrigéieren"
+  },
+  "subjuntivo": {
+   "es": "que él corrija",
+   "lb": "datt hie korrigéiert"
+  },
+  "participio": {
+   "es": "corregido",
+   "lb": "korrigéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "cubrir",
+   "lb": "bedecken • decken"
+  },
+  "presente": {
+   "es": "yo cubro · él cubre",
+   "lb": "ech bedecken · hie bedeckt"
+  },
+  "indefinido": {
+   "es": "él cubrió",
+   "lb": "hien huet bedeckt"
+  },
+  "imperfecto": {
+   "es": "él cubría",
+   "lb": "hie war amgaang ze bedecken"
+  },
+  "futuro": {
+   "es": "él cubrirá",
+   "lb": "hie wäert bedecken"
+  },
+  "subjuntivo": {
+   "es": "que él cubra",
+   "lb": "datt hie bedeckt"
+  },
+  "participio": {
+   "es": "cubierto",
+   "lb": "bedeckt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "defender",
+   "lb": "verdeedegen"
+  },
+  "presente": {
+   "es": "yo defiendo · él defiende",
+   "lb": "ech verdeedegen · hie verdeedegt"
+  },
+  "indefinido": {
+   "es": "él defendió",
+   "lb": "hien huet verdeedegt"
+  },
+  "imperfecto": {
+   "es": "él defendía",
+   "lb": "hie war amgaang ze verdeedegen"
+  },
+  "futuro": {
+   "es": "él defenderá",
+   "lb": "hie wäert verdeedegen"
+  },
+  "subjuntivo": {
+   "es": "que él defienda",
+   "lb": "datt hie verdeedegt"
+  },
+  "participio": {
+   "es": "defendido",
+   "lb": "verdeedegt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demoler",
+   "lb": "ofrappen"
+  },
+  "presente": {
+   "es": "yo demuelo · él demuele",
+   "lb": "ech rappen of · hie rappt of"
+  },
+  "indefinido": {
+   "es": "él demolió",
+   "lb": "hien huet ofgerappt"
+  },
+  "imperfecto": {
+   "es": "él demolía",
+   "lb": "hie war amgaang ofzerappen"
+  },
+  "futuro": {
+   "es": "él demolerá",
+   "lb": "hie wäert ofrappen"
+  },
+  "subjuntivo": {
+   "es": "que él demuela",
+   "lb": "datt hien ofrappt"
+  },
+  "participio": {
+   "es": "demolido",
+   "lb": "ofgerappt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "demostrar",
+   "lb": "beweisen • virféieren"
+  },
+  "presente": {
+   "es": "yo demuestro · él demuestra",
+   "lb": "ech beweisen · hie beweist"
+  },
+  "indefinido": {
+   "es": "él demostró",
+   "lb": "hien huet bewisen"
+  },
+  "imperfecto": {
+   "es": "él demostraba",
+   "lb": "hie war amgaang ze beweisen"
+  },
+  "futuro": {
+   "es": "él demostrará",
+   "lb": "hie wäert beweisen"
+  },
+  "subjuntivo": {
+   "es": "que él demuestre",
+   "lb": "datt hie beweist"
+  },
+  "participio": {
+   "es": "demostrado",
+   "lb": "bewisen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "derretirse",
+   "lb": "schmëlzen"
+  },
+  "presente": {
+   "es": "yo me derrito · él se derrite",
+   "lb": "ech schmëlzen · et schmëlzt"
+  },
+  "indefinido": {
+   "es": "él se derritió",
+   "lb": "et huet geschmolt"
+  },
+  "imperfecto": {
+   "es": "él se derretía",
+   "lb": "et huet geschmolt"
+  },
+  "futuro": {
+   "es": "él se derretirá",
+   "lb": "et wäert schmëlzen"
+  },
+  "subjuntivo": {
+   "es": "que él se derrita",
+   "lb": "datt et schmëlzt"
+  },
+  "participio": {
+   "es": "derretido",
+   "lb": "geschmolt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "descender",
+   "lb": "erofgoen"
+  },
+  "presente": {
+   "es": "yo desciendo · él desciende",
+   "lb": "ech ginn erof · hie geet erof"
+  },
+  "indefinido": {
+   "es": "él descendió",
+   "lb": "hien ass erofgaangen"
+  },
+  "imperfecto": {
+   "es": "él descendía",
+   "lb": "hie goung erof"
+  },
+  "futuro": {
+   "es": "él descenderá",
+   "lb": "hie wäert erofgoen"
+  },
+  "subjuntivo": {
+   "es": "que él descienda",
+   "lb": "datt hien erofgeet"
+  },
+  "participio": {
+   "es": "descendido",
+   "lb": "erofgaangen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "desenvolverse",
+   "lb": "eens ginn"
+  },
+  "presente": {
+   "es": "yo me desenvuelvo · él se desenvuelve",
+   "lb": "ech gi mat eppes eens · hie gëtt mat eppes eens"
+  },
+  "indefinido": {
+   "es": "él se desenvolvió",
+   "lb": "hien ass eens ginn"
+  },
+  "imperfecto": {
+   "es": "él se desenvolvía",
+   "lb": "hie gouf eens"
+  },
+  "futuro": {
+   "es": "él se desenvolverá",
+   "lb": "hie wäert eens ginn"
+  },
+  "subjuntivo": {
+   "es": "que él se desenvuelva",
+   "lb": "datt hien eens gëtt"
+  },
+  "participio": {
+   "es": "desenvuelto",
+   "lb": "eens ginn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "destruir",
+   "lb": "zerstéieren"
+  },
+  "presente": {
+   "es": "yo destruyo · él destruye",
+   "lb": "ech zerstéieren · hien zerstéiert"
+  },
+  "indefinido": {
+   "es": "él destruyó",
+   "lb": "hien huet zerstéiert"
+  },
+  "imperfecto": {
+   "es": "él destruía",
+   "lb": "hie war amgaang ze zerstéieren"
+  },
+  "futuro": {
+   "es": "él destruirá",
+   "lb": "hie wäert zerstéieren"
+  },
+  "subjuntivo": {
+   "es": "que él destruya",
+   "lb": "datt hien zerstéiert"
+  },
+  "participio": {
+   "es": "destruido",
+   "lb": "zerstéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "diferir",
+   "lb": "sech ënnerscheeden • verréckelen"
+  },
+  "presente": {
+   "es": "yo difiero · él difiere",
+   "lb": "ech ënnerscheede mech · et ënnerscheet sech"
+  },
+  "indefinido": {
+   "es": "él difirió",
+   "lb": "et huet sech ënnerscheet"
+  },
+  "imperfecto": {
+   "es": "él difería",
+   "lb": "et huet sech ënnerscheet"
+  },
+  "futuro": {
+   "es": "él diferirá",
+   "lb": "et wäert sech ënnerscheeden"
+  },
+  "subjuntivo": {
+   "es": "que él difiera",
+   "lb": "datt et sech ënnerscheet"
+  },
+  "participio": {
+   "es": "diferido",
+   "lb": "ënnerscheet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distraer",
+   "lb": "oflenken • ënnerhalen"
+  },
+  "presente": {
+   "es": "yo distraigo · él distrae",
+   "lb": "ech lenken of · hie lenkt of"
+  },
+  "indefinido": {
+   "es": "él distrajo",
+   "lb": "hien huet ofgelenkt"
+  },
+  "imperfecto": {
+   "es": "él distraía",
+   "lb": "hie war amgaang ofzelenken"
+  },
+  "futuro": {
+   "es": "él distraerá",
+   "lb": "hie wäert oflenken"
+  },
+  "subjuntivo": {
+   "es": "que él distraiga",
+   "lb": "datt hien oflenkt"
+  },
+  "participio": {
+   "es": "distraído",
+   "lb": "ofgelenkt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "distribuir",
+   "lb": "verdeelen"
+  },
+  "presente": {
+   "es": "yo distribuyo · él distribuye",
+   "lb": "ech verdeelen · hie verdeelt"
+  },
+  "indefinido": {
+   "es": "él distribuyó",
+   "lb": "hien huet verdeelt"
+  },
+  "imperfecto": {
+   "es": "él distribuía",
+   "lb": "hie war amgaang ze verdeelen"
+  },
+  "futuro": {
+   "es": "él distribuirá",
+   "lb": "hie wäert verdeelen"
+  },
+  "subjuntivo": {
+   "es": "que él distribuya",
+   "lb": "datt hie verdeelt"
+  },
+  "participio": {
+   "es": "distribuido",
+   "lb": "verdeelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "divertirse",
+   "lb": "sech amuséieren"
+  },
+  "presente": {
+   "es": "yo me divierto · él se divierte",
+   "lb": "ech amuséiere mech · hien amuséiert sech"
+  },
+  "indefinido": {
+   "es": "él se divirtió",
+   "lb": "hien huet sech amuséiert"
+  },
+  "imperfecto": {
+   "es": "él se divertía",
+   "lb": "hie war amgaang sech z'amuséieren"
+  },
+  "futuro": {
+   "es": "él se divertirá",
+   "lb": "hie wäert sech amuséieren"
+  },
+  "subjuntivo": {
+   "es": "que él se divierta",
+   "lb": "datt hie sech amuséiert"
+  },
+  "participio": {
+   "es": "divertido",
+   "lb": "amuséiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encerrar",
+   "lb": "aspären • aschléissen"
+  },
+  "presente": {
+   "es": "yo encierro · él encierra",
+   "lb": "ech spären an · hie späert an"
+  },
+  "indefinido": {
+   "es": "él encerró",
+   "lb": "hien huet agespaart"
+  },
+  "imperfecto": {
+   "es": "él encerraba",
+   "lb": "hie war amgaang anzespären"
+  },
+  "futuro": {
+   "es": "él encerrará",
+   "lb": "hie wäert aspären"
+  },
+  "subjuntivo": {
+   "es": "que él encierre",
+   "lb": "datt hien aspäert"
+  },
+  "participio": {
+   "es": "encerrado",
+   "lb": "agespaart"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "encomendar",
+   "lb": "uvertrauen"
+  },
+  "presente": {
+   "es": "yo encomiendo · él encomienda",
+   "lb": "ech vertrauen un · hie vertraut un"
+  },
+  "indefinido": {
+   "es": "él encomendó",
+   "lb": "hien huet uvertraut"
+  },
+  "imperfecto": {
+   "es": "él encomendaba",
+   "lb": "hie war amgaang unzevertrauen"
+  },
+  "futuro": {
+   "es": "él encomendará",
+   "lb": "hie wäert uvertrauen"
+  },
+  "subjuntivo": {
+   "es": "que él encomiende",
+   "lb": "datt hien uvertraut"
+  },
+  "participio": {
+   "es": "encomendado",
+   "lb": "uvertraut"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "enterrar",
+   "lb": "begruewen"
+  },
+  "presente": {
+   "es": "yo entierro · él entierra",
+   "lb": "ech begruewen · hie begrueft"
+  },
+  "indefinido": {
+   "es": "él enterró",
+   "lb": "hien huet begruewen"
+  },
+  "imperfecto": {
+   "es": "él enterraba",
+   "lb": "hie war amgaang ze begruewen"
+  },
+  "futuro": {
+   "es": "él enterrará",
+   "lb": "hie wäert begruewen"
+  },
+  "subjuntivo": {
+   "es": "que él entierre",
+   "lb": "datt hie begrueft"
+  },
+  "participio": {
+   "es": "enterrado",
+   "lb": "begruewen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "entretener",
+   "lb": "ënnerhalen • ophalen"
+  },
+  "presente": {
+   "es": "yo entretengo · él entretiene",
+   "lb": "ech ënnerhalen · hien ënnerhält"
+  },
+  "indefinido": {
+   "es": "él entretuvo",
+   "lb": "hien huet ënnerhalen"
+  },
+  "imperfecto": {
+   "es": "él entretenía",
+   "lb": "hie war amgaang z'ënnerhalen"
+  },
+  "futuro": {
+   "es": "él entretendrá",
+   "lb": "hie wäert ënnerhalen"
+  },
+  "subjuntivo": {
+   "es": "que él entretenga",
+   "lb": "datt hien ënnerhält"
+  },
+  "participio": {
+   "es": "entretenido",
+   "lb": "ënnerhalen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "envolver",
+   "lb": "awéckelen • apaken"
+  },
+  "presente": {
+   "es": "yo envuelvo · él envuelve",
+   "lb": "ech wéckelen an · hie wéckelt an"
+  },
+  "indefinido": {
+   "es": "él envolvió",
+   "lb": "hien huet agewéckelt"
+  },
+  "imperfecto": {
+   "es": "él envolvía",
+   "lb": "hie war amgaang anzewéckelen"
+  },
+  "futuro": {
+   "es": "él envolverá",
+   "lb": "hie wäert awéckelen"
+  },
+  "subjuntivo": {
+   "es": "que él envuelva",
+   "lb": "datt hien awéckelt"
+  },
+  "participio": {
+   "es": "envuelto",
+   "lb": "agewéckelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "esforzarse",
+   "lb": "sech ustrengen • sech Méi ginn"
+  },
+  "presente": {
+   "es": "yo me esfuerzo · él se esfuerza",
+   "lb": "ech strenge mech un · hie strengt sech un"
+  },
+  "indefinido": {
+   "es": "él se esforzó",
+   "lb": "hien huet sech ugestrengt"
+  },
+  "imperfecto": {
+   "es": "él se esforzaba",
+   "lb": "hie war amgaang sech unzestrengen"
+  },
+  "futuro": {
+   "es": "él se esforzará",
+   "lb": "hie wäert sech ustrengen"
+  },
+  "subjuntivo": {
+   "es": "que él se esfuerce",
+   "lb": "datt hie sech ustrengt"
+  },
+  "participio": {
+   "es": "esforzado",
+   "lb": "ugestrengt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "establecer",
+   "lb": "grënnen • festleeën"
+  },
+  "presente": {
+   "es": "yo establezco · él establece",
+   "lb": "ech grënnen · hie grënnt"
+  },
+  "indefinido": {
+   "es": "él estableció",
+   "lb": "hien huet gegrënnt"
+  },
+  "imperfecto": {
+   "es": "él establecía",
+   "lb": "hie war amgaang ze grënnen"
+  },
+  "futuro": {
+   "es": "él establecerá",
+   "lb": "hie wäert grënnen"
+  },
+  "subjuntivo": {
+   "es": "que él establezca",
+   "lb": "datt hie grënnt"
+  },
+  "participio": {
+   "es": "establecido",
+   "lb": "gegrënnt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "estremecerse",
+   "lb": "zidderen • biewen"
+  },
+  "presente": {
+   "es": "yo me estremezco · él se estremece",
+   "lb": "ech zidderen · hien ziddert"
+  },
+  "indefinido": {
+   "es": "él se estremeció",
+   "lb": "hien huet geziddert"
+  },
+  "imperfecto": {
+   "es": "él se estremecía",
+   "lb": "hie war amgaang ze zidderen"
+  },
+  "futuro": {
+   "es": "él se estremecerá",
+   "lb": "hie wäert zidderen"
+  },
+  "subjuntivo": {
+   "es": "que él se estremezca",
+   "lb": "datt hien ziddert"
+  },
+  "participio": {
+   "es": "estremecido",
+   "lb": "geziddert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "excluir",
+   "lb": "ausschléissen"
+  },
+  "presente": {
+   "es": "yo excluyo · él excluye",
+   "lb": "ech schléissen aus · hie schléisst aus"
+  },
+  "indefinido": {
+   "es": "él excluyó",
+   "lb": "hien huet ausgeschloss"
+  },
+  "imperfecto": {
+   "es": "él excluía",
+   "lb": "hie war amgaang auszeschléissen"
+  },
+  "futuro": {
+   "es": "él excluirá",
+   "lb": "hie wäert ausschléissen"
+  },
+  "subjuntivo": {
+   "es": "que él excluya",
+   "lb": "datt hien ausschléisst"
+  },
+  "participio": {
+   "es": "excluido",
+   "lb": "ausgeschloss"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "expedir",
+   "lb": "ausstellen • verschécken"
+  },
+  "presente": {
+   "es": "yo expido · él expide",
+   "lb": "ech stellen aus · hie stellt aus"
+  },
+  "indefinido": {
+   "es": "él expidió",
+   "lb": "hien huet ausgestallt"
+  },
+  "imperfecto": {
+   "es": "él expedía",
+   "lb": "hie war amgaang auszestellen"
+  },
+  "futuro": {
+   "es": "él expedirá",
+   "lb": "hie wäert ausstellen"
+  },
+  "subjuntivo": {
+   "es": "que él expida",
+   "lb": "datt hien ausstellt"
+  },
+  "participio": {
+   "es": "expedido",
+   "lb": "ausgestallt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "exponer",
+   "lb": "ausstellen • duerleeën"
+  },
+  "presente": {
+   "es": "yo expongo · él expone",
+   "lb": "ech stellen aus · hie stellt aus"
+  },
+  "indefinido": {
+   "es": "él expuso",
+   "lb": "hien huet ausgestallt"
+  },
+  "imperfecto": {
+   "es": "él exponía",
+   "lb": "hie war amgaang auszestellen"
+  },
+  "futuro": {
+   "es": "él expondrá",
+   "lb": "hie wäert ausstellen"
+  },
+  "subjuntivo": {
+   "es": "que él exponga",
+   "lb": "datt hien ausstellt"
+  },
+  "participio": {
+   "es": "expuesto",
+   "lb": "ausgestallt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "extender",
+   "lb": "ausbreeden • strecken"
+  },
+  "presente": {
+   "es": "yo extiendo · él extiende",
+   "lb": "ech breeden aus · hie breet aus"
+  },
+  "indefinido": {
+   "es": "él extendió",
+   "lb": "hien huet ausgebreet"
+  },
+  "imperfecto": {
+   "es": "él extendía",
+   "lb": "hie war amgaang auszebreeden"
+  },
+  "futuro": {
+   "es": "él extenderá",
+   "lb": "hie wäert ausbreeden"
+  },
+  "subjuntivo": {
+   "es": "que él extienda",
+   "lb": "datt hien ausbreet"
+  },
+  "participio": {
+   "es": "extendido",
+   "lb": "ausgebreet"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fluir",
+   "lb": "fléissen"
+  },
+  "presente": {
+   "es": "yo fluyo · él fluye",
+   "lb": "ech fléissen · et fléisst"
+  },
+  "indefinido": {
+   "es": "él fluyó",
+   "lb": "et ass gefloss"
+  },
+  "imperfecto": {
+   "es": "él fluía",
+   "lb": "et ass gefloss"
+  },
+  "futuro": {
+   "es": "él fluirá",
+   "lb": "et wäert fléissen"
+  },
+  "subjuntivo": {
+   "es": "que él fluya",
+   "lb": "datt et fléisst"
+  },
+  "participio": {
+   "es": "fluido",
+   "lb": "gefloss"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "fortalecer",
+   "lb": "stäerken"
+  },
+  "presente": {
+   "es": "yo fortalezco · él fortalece",
+   "lb": "ech stäerken · hie stäerkt"
+  },
+  "indefinido": {
+   "es": "él fortaleció",
+   "lb": "hien huet gestäerkt"
+  },
+  "imperfecto": {
+   "es": "él fortalecía",
+   "lb": "hie war amgaang ze stäerken"
+  },
+  "futuro": {
+   "es": "él fortalecerá",
+   "lb": "hie wäert stäerken"
+  },
+  "subjuntivo": {
+   "es": "que él fortalezca",
+   "lb": "datt hie stäerkt"
+  },
+  "participio": {
+   "es": "fortalecido",
+   "lb": "gestäerkt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gemir",
+   "lb": "jéimeren • keimen"
+  },
+  "presente": {
+   "es": "yo gimo · él gime",
+   "lb": "ech jéimeren · hie jéimert"
+  },
+  "indefinido": {
+   "es": "él gimió",
+   "lb": "hien huet gejéimert"
+  },
+  "imperfecto": {
+   "es": "él gemía",
+   "lb": "hie war amgaang ze jéimeren"
+  },
+  "futuro": {
+   "es": "él gemirá",
+   "lb": "hie wäert jéimeren"
+  },
+  "subjuntivo": {
+   "es": "que él gima",
+   "lb": "datt hie jéimert"
+  },
+  "participio": {
+   "es": "gemido",
+   "lb": "gejéimert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gobernar",
+   "lb": "regéieren"
+  },
+  "presente": {
+   "es": "yo gobierno · él gobierna",
+   "lb": "ech regéieren · hie regéiert"
+  },
+  "indefinido": {
+   "es": "él gobernó",
+   "lb": "hien huet regéiert"
+  },
+  "imperfecto": {
+   "es": "él gobernaba",
+   "lb": "hie war amgaang ze regéieren"
+  },
+  "futuro": {
+   "es": "él gobernará",
+   "lb": "hie wäert regéieren"
+  },
+  "subjuntivo": {
+   "es": "que él gobierne",
+   "lb": "datt hie regéiert"
+  },
+  "participio": {
+   "es": "gobernado",
+   "lb": "regéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "gruñir",
+   "lb": "grommelen • knurren"
+  },
+  "presente": {
+   "es": "yo gruño · él gruñe",
+   "lb": "ech grommelen · hie grommelt"
+  },
+  "indefinido": {
+   "es": "él gruñó",
+   "lb": "hien huet gegrommelt"
+  },
+  "imperfecto": {
+   "es": "él gruñía",
+   "lb": "hie war amgaang ze grommelen"
+  },
+  "futuro": {
+   "es": "él gruñirá",
+   "lb": "hie wäert grommelen"
+  },
+  "subjuntivo": {
+   "es": "que él gruña",
+   "lb": "datt hie grommelt"
+  },
+  "participio": {
+   "es": "gruñido",
+   "lb": "gegrommelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "herir",
+   "lb": "verletzen • blesséieren"
+  },
+  "presente": {
+   "es": "yo hiero · él hiere",
+   "lb": "ech verletzen · hie verletzt"
+  },
+  "indefinido": {
+   "es": "él hirió",
+   "lb": "hien huet verletzt"
+  },
+  "imperfecto": {
+   "es": "él hería",
+   "lb": "hie war amgaang ze verletzen"
+  },
+  "futuro": {
+   "es": "él herirá",
+   "lb": "hie wäert verletzen"
+  },
+  "subjuntivo": {
+   "es": "que él hiera",
+   "lb": "datt hie verletzt"
+  },
+  "participio": {
+   "es": "herido",
+   "lb": "verletzt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "hervir",
+   "lb": "kachen"
+  },
+  "presente": {
+   "es": "yo hiervo · él hierve",
+   "lb": "ech kachen · et kacht"
+  },
+  "indefinido": {
+   "es": "él hirvió",
+   "lb": "et huet gekacht"
+  },
+  "imperfecto": {
+   "es": "él hervía",
+   "lb": "et huet gekacht"
+  },
+  "futuro": {
+   "es": "él hervirá",
+   "lb": "et wäert kachen"
+  },
+  "subjuntivo": {
+   "es": "que él hierva",
+   "lb": "datt et kacht"
+  },
+  "participio": {
+   "es": "hervido",
+   "lb": "gekacht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "huir",
+   "lb": "flüchten • fortlafen"
+  },
+  "presente": {
+   "es": "yo huyo · él huye",
+   "lb": "ech flüchten · hie flücht"
+  },
+  "indefinido": {
+   "es": "él huyó",
+   "lb": "hien ass geflücht"
+  },
+  "imperfecto": {
+   "es": "él huía",
+   "lb": "hie war amgaang ze flüchten"
+  },
+  "futuro": {
+   "es": "él huirá",
+   "lb": "hie wäert flüchten"
+  },
+  "subjuntivo": {
+   "es": "que él huya",
+   "lb": "datt hie flücht"
+  },
+  "participio": {
+   "es": "huido",
+   "lb": "geflücht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "impedir",
+   "lb": "verhënneren"
+  },
+  "presente": {
+   "es": "yo impido · él impide",
+   "lb": "ech verhënneren · hie verhënnert"
+  },
+  "indefinido": {
+   "es": "él impidió",
+   "lb": "hien huet verhënnert"
+  },
+  "imperfecto": {
+   "es": "él impedía",
+   "lb": "hie war amgaang ze verhënneren"
+  },
+  "futuro": {
+   "es": "él impedirá",
+   "lb": "hie wäert verhënneren"
+  },
+  "subjuntivo": {
+   "es": "que él impida",
+   "lb": "datt hie verhënnert"
+  },
+  "participio": {
+   "es": "impedido",
+   "lb": "verhënnert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "imprimir",
+   "lb": "drécken"
+  },
+  "presente": {
+   "es": "yo imprimo · él imprime",
+   "lb": "ech drécken · hien dréckt"
+  },
+  "indefinido": {
+   "es": "él imprimió",
+   "lb": "hien huet gedréckt"
+  },
+  "imperfecto": {
+   "es": "él imprimía",
+   "lb": "hie war amgaang ze drécken"
+  },
+  "futuro": {
+   "es": "él imprimirá",
+   "lb": "hie wäert drécken"
+  },
+  "subjuntivo": {
+   "es": "que él imprima",
+   "lb": "datt hien dréckt"
+  },
+  "participio": {
+   "es": "impreso / imprimido",
+   "lb": "gedréckt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "incluir",
+   "lb": "aschléissen • ophuelen"
+  },
+  "presente": {
+   "es": "yo incluyo · él incluye",
+   "lb": "ech schléissen an · hie schléisst an"
+  },
+  "indefinido": {
+   "es": "él incluyó",
+   "lb": "hien huet ageschloss"
+  },
+  "imperfecto": {
+   "es": "él incluía",
+   "lb": "hie war amgaang anzeschléissen"
+  },
+  "futuro": {
+   "es": "él incluirá",
+   "lb": "hie wäert aschléissen"
+  },
+  "subjuntivo": {
+   "es": "que él incluya",
+   "lb": "datt hien aschléisst"
+  },
+  "participio": {
+   "es": "incluido",
+   "lb": "ageschloss"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instituir",
+   "lb": "aféieren • grënnen"
+  },
+  "presente": {
+   "es": "yo instituyo · él instituye",
+   "lb": "ech féieren an · hie féiert an"
+  },
+  "indefinido": {
+   "es": "él instituyó",
+   "lb": "hien huet ageféiert"
+  },
+  "imperfecto": {
+   "es": "él instituía",
+   "lb": "hie war amgaang anzeféieren"
+  },
+  "futuro": {
+   "es": "él instituirá",
+   "lb": "hie wäert aféieren"
+  },
+  "subjuntivo": {
+   "es": "que él instituya",
+   "lb": "datt hien aféiert"
+  },
+  "participio": {
+   "es": "instituido",
+   "lb": "ageféiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "instruir",
+   "lb": "ënnerriichten • ausbilden"
+  },
+  "presente": {
+   "es": "yo instruyo · él instruye",
+   "lb": "ech ënnerriichten · hien ënnerriicht"
+  },
+  "indefinido": {
+   "es": "él instruyó",
+   "lb": "hien huet ënnerriicht"
+  },
+  "imperfecto": {
+   "es": "él instruía",
+   "lb": "hie war amgaang z'ënnerriichten"
+  },
+  "futuro": {
+   "es": "él instruirá",
+   "lb": "hie wäert ënnerriichten"
+  },
+  "subjuntivo": {
+   "es": "que él instruya",
+   "lb": "datt hien ënnerriicht"
+  },
+  "participio": {
+   "es": "instruido",
+   "lb": "ënnerriicht"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "invertir",
+   "lb": "investéieren"
+  },
+  "presente": {
+   "es": "yo invierto · él invierte",
+   "lb": "ech investéieren · hien investéiert"
+  },
+  "indefinido": {
+   "es": "él invirtió",
+   "lb": "hien huet investéiert"
+  },
+  "imperfecto": {
+   "es": "él invertía",
+   "lb": "hie war amgaang z'investéieren"
+  },
+  "futuro": {
+   "es": "él invertirá",
+   "lb": "hie wäert investéieren"
+  },
+  "subjuntivo": {
+   "es": "que él invierta",
+   "lb": "datt hien investéiert"
+  },
+  "participio": {
+   "es": "invertido",
+   "lb": "investéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "moler",
+   "lb": "muelen"
+  },
+  "presente": {
+   "es": "yo muelo · él muele",
+   "lb": "ech muelen · hie muelt"
+  },
+  "indefinido": {
+   "es": "él molió",
+   "lb": "hien huet gemuel"
+  },
+  "imperfecto": {
+   "es": "él molía",
+   "lb": "hie war amgaang ze muelen"
+  },
+  "futuro": {
+   "es": "él molerá",
+   "lb": "hie wäert muelen"
+  },
+  "subjuntivo": {
+   "es": "que él muela",
+   "lb": "datt hie muelt"
+  },
+  "participio": {
+   "es": "molido",
+   "lb": "gemuel"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "mover",
+   "lb": "beweegen"
+  },
+  "presente": {
+   "es": "yo muevo · él mueve",
+   "lb": "ech beweegen · hie beweegt"
+  },
+  "indefinido": {
+   "es": "él movió",
+   "lb": "hien huet beweegt"
+  },
+  "imperfecto": {
+   "es": "él movía",
+   "lb": "hie war amgaang ze beweegen"
+  },
+  "futuro": {
+   "es": "él moverá",
+   "lb": "hie wäert beweegen"
+  },
+  "subjuntivo": {
+   "es": "que él mueva",
+   "lb": "datt hie beweegt"
+  },
+  "participio": {
+   "es": "movido",
+   "lb": "beweegt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "negarse",
+   "lb": "sech weigeren"
+  },
+  "presente": {
+   "es": "yo me niego · él se niega",
+   "lb": "ech weigere mech · hie weigert sech"
+  },
+  "indefinido": {
+   "es": "él se negó",
+   "lb": "hien huet sech geweigert"
+  },
+  "imperfecto": {
+   "es": "él se negaba",
+   "lb": "hie war amgaang sech ze weigeren"
+  },
+  "futuro": {
+   "es": "él se negará",
+   "lb": "hie wäert sech weigeren"
+  },
+  "subjuntivo": {
+   "es": "que él se niegue",
+   "lb": "datt hie sech weigert"
+  },
+  "participio": {
+   "es": "negado",
+   "lb": "geweigert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obedecer",
+   "lb": "follegen • paréieren"
+  },
+  "presente": {
+   "es": "yo obedezco · él obedece",
+   "lb": "ech follegen · hie follegt"
+  },
+  "indefinido": {
+   "es": "él obedeció",
+   "lb": "hien huet gefollegt"
+  },
+  "imperfecto": {
+   "es": "él obedecía",
+   "lb": "hie war amgaang ze follegen"
+  },
+  "futuro": {
+   "es": "él obedecerá",
+   "lb": "hie wäert follegen"
+  },
+  "subjuntivo": {
+   "es": "que él obedezca",
+   "lb": "datt hie follegt"
+  },
+  "participio": {
+   "es": "obedecido",
+   "lb": "gefollegt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "obstruir",
+   "lb": "blockéieren • spären"
+  },
+  "presente": {
+   "es": "yo obstruyo · él obstruye",
+   "lb": "ech blockéieren · hie blockéiert"
+  },
+  "indefinido": {
+   "es": "él obstruyó",
+   "lb": "hien huet blockéiert"
+  },
+  "imperfecto": {
+   "es": "él obstruía",
+   "lb": "hie war amgaang ze blockéieren"
+  },
+  "futuro": {
+   "es": "él obstruirá",
+   "lb": "hie wäert blockéieren"
+  },
+  "subjuntivo": {
+   "es": "que él obstruya",
+   "lb": "datt hie blockéiert"
+  },
+  "participio": {
+   "es": "obstruido",
+   "lb": "blockéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "ofrecer",
+   "lb": "ubidden"
+  },
+  "presente": {
+   "es": "yo ofrezco · él ofrece",
+   "lb": "ech bidden un · hie bitt un"
+  },
+  "indefinido": {
+   "es": "él ofreció",
+   "lb": "hien huet ugebueden"
+  },
+  "imperfecto": {
+   "es": "él ofrecía",
+   "lb": "hie war amgaang unzebidden"
+  },
+  "futuro": {
+   "es": "él ofrecerá",
+   "lb": "hie wäert ubidden"
+  },
+  "subjuntivo": {
+   "es": "que él ofrezca",
+   "lb": "datt hien ubitt"
+  },
+  "participio": {
+   "es": "ofrecido",
+   "lb": "ugebueden"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perecer",
+   "lb": "ëmkommen"
+  },
+  "presente": {
+   "es": "yo perezco · él perece",
+   "lb": "ech kommen ëm · hie kënnt ëm"
+  },
+  "indefinido": {
+   "es": "él pereció",
+   "lb": "hien ass ëmkomm"
+  },
+  "imperfecto": {
+   "es": "él perecía",
+   "lb": "hie koum ëm"
+  },
+  "futuro": {
+   "es": "él perecerá",
+   "lb": "hie wäert ëmkommen"
+  },
+  "subjuntivo": {
+   "es": "que él perezca",
+   "lb": "datt hien ëmkënnt"
+  },
+  "participio": {
+   "es": "perecido",
+   "lb": "ëmkomm"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "permanecer",
+   "lb": "bleiwen"
+  },
+  "presente": {
+   "es": "yo permanezco · él permanece",
+   "lb": "ech bleiwen · hie bleift"
+  },
+  "indefinido": {
+   "es": "él permaneció",
+   "lb": "hien ass bliwwen"
+  },
+  "imperfecto": {
+   "es": "él permanecía",
+   "lb": "hie blouf"
+  },
+  "futuro": {
+   "es": "él permanecerá",
+   "lb": "hie wäert bleiwen"
+  },
+  "subjuntivo": {
+   "es": "que él permanezca",
+   "lb": "datt hie bleift"
+  },
+  "participio": {
+   "es": "permanecido",
+   "lb": "bliwwen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "perseguir",
+   "lb": "verfollegen"
+  },
+  "presente": {
+   "es": "yo persigo · él persigue",
+   "lb": "ech verfollegen · hie verfollegt"
+  },
+  "indefinido": {
+   "es": "él persiguió",
+   "lb": "hien huet verfollegt"
+  },
+  "imperfecto": {
+   "es": "él perseguía",
+   "lb": "hie war amgaang ze verfollegen"
+  },
+  "futuro": {
+   "es": "él perseguirá",
+   "lb": "hie wäert verfollegen"
+  },
+  "subjuntivo": {
+   "es": "que él persiga",
+   "lb": "datt hie verfollegt"
+  },
+  "participio": {
+   "es": "perseguido",
+   "lb": "verfollegt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "preferir",
+   "lb": "virzéien • léiwer hunn"
+  },
+  "presente": {
+   "es": "yo prefiero · él prefiere",
+   "lb": "ech zéie vir · hien zitt vir"
+  },
+  "indefinido": {
+   "es": "él prefirió",
+   "lb": "hien huet virgezunn"
+  },
+  "imperfecto": {
+   "es": "él prefería",
+   "lb": "hien huet virgezunn"
+  },
+  "futuro": {
+   "es": "él preferirá",
+   "lb": "hie wäert virzéien"
+  },
+  "subjuntivo": {
+   "es": "que él prefiera",
+   "lb": "datt hie virzitt"
+  },
+  "participio": {
+   "es": "preferido",
+   "lb": "virgezunn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "prever",
+   "lb": "virausgesinn"
+  },
+  "presente": {
+   "es": "yo preveo · él prevé",
+   "lb": "ech gesi viraus · hie gesäit viraus"
+  },
+  "indefinido": {
+   "es": "él previó",
+   "lb": "hien huet virausgesinn"
+  },
+  "imperfecto": {
+   "es": "él preveía",
+   "lb": "hie gesouch viraus"
+  },
+  "futuro": {
+   "es": "él preverá",
+   "lb": "hie wäert virausgesinn"
+  },
+  "subjuntivo": {
+   "es": "que él prevea",
+   "lb": "datt hie virausgesäit"
+  },
+  "participio": {
+   "es": "previsto",
+   "lb": "virausgesinn"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "producir",
+   "lb": "produzéieren • hierstellen"
+  },
+  "presente": {
+   "es": "yo produzco · él produce",
+   "lb": "ech produzéieren · hie produzéiert"
+  },
+  "indefinido": {
+   "es": "él produjo",
+   "lb": "hien huet produzéiert"
+  },
+  "imperfecto": {
+   "es": "él producía",
+   "lb": "hie war amgaang ze produzéieren"
+  },
+  "futuro": {
+   "es": "él producirá",
+   "lb": "hie wäert produzéieren"
+  },
+  "subjuntivo": {
+   "es": "que él produzca",
+   "lb": "datt hie produzéiert"
+  },
+  "participio": {
+   "es": "producido",
+   "lb": "produzéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "promover",
+   "lb": "fërderen"
+  },
+  "presente": {
+   "es": "yo promuevo · él promueve",
+   "lb": "ech fërderen · hie fërdert"
+  },
+  "indefinido": {
+   "es": "él promovió",
+   "lb": "hien huet gefërdert"
+  },
+  "imperfecto": {
+   "es": "él promovía",
+   "lb": "hie war amgaang ze fërderen"
+  },
+  "futuro": {
+   "es": "él promoverá",
+   "lb": "hie wäert fërderen"
+  },
+  "subjuntivo": {
+   "es": "que él promueva",
+   "lb": "datt hie fërdert"
+  },
+  "participio": {
+   "es": "promovido",
+   "lb": "gefërdert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "proponer",
+   "lb": "virschloen • proposéieren"
+  },
+  "presente": {
+   "es": "yo propongo · él propone",
+   "lb": "ech schloe vir · hie schléit vir"
+  },
+  "indefinido": {
+   "es": "él propuso",
+   "lb": "hien huet virgeschloen"
+  },
+  "imperfecto": {
+   "es": "él proponía",
+   "lb": "hie war amgaang virzeschloen"
+  },
+  "futuro": {
+   "es": "él propondrá",
+   "lb": "hie wäert virschloen"
+  },
+  "subjuntivo": {
+   "es": "que él proponga",
+   "lb": "datt hie virschléit"
+  },
+  "participio": {
+   "es": "propuesto",
+   "lb": "virgeschloen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "quebrar",
+   "lb": "briechen • Faillite goen"
+  },
+  "presente": {
+   "es": "yo quiebro · él quiebra",
+   "lb": "ech briechen · hie brécht"
+  },
+  "indefinido": {
+   "es": "él quebró",
+   "lb": "hien huet gebrach"
+  },
+  "imperfecto": {
+   "es": "él quebraba",
+   "lb": "hie war amgaang ze briechen"
+  },
+  "futuro": {
+   "es": "él quebrará",
+   "lb": "hie wäert briechen"
+  },
+  "subjuntivo": {
+   "es": "que él quiebre",
+   "lb": "datt hie brécht"
+  },
+  "participio": {
+   "es": "quebrado",
+   "lb": "gebrach"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reducir",
+   "lb": "reduzéieren"
+  },
+  "presente": {
+   "es": "yo reduzco · él reduce",
+   "lb": "ech reduzéieren · hie reduzéiert"
+  },
+  "indefinido": {
+   "es": "él redujo",
+   "lb": "hien huet reduzéiert"
+  },
+  "imperfecto": {
+   "es": "él reducía",
+   "lb": "hie war amgaang ze reduzéieren"
+  },
+  "futuro": {
+   "es": "él reducirá",
+   "lb": "hie wäert reduzéieren"
+  },
+  "subjuntivo": {
+   "es": "que él reduzca",
+   "lb": "datt hie reduzéiert"
+  },
+  "participio": {
+   "es": "reducido",
+   "lb": "reduzéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reforzar",
+   "lb": "verstäerken"
+  },
+  "presente": {
+   "es": "yo refuerzo · él refuerza",
+   "lb": "ech verstäerken · hie verstäerkt"
+  },
+  "indefinido": {
+   "es": "él reforzó",
+   "lb": "hien huet verstäerkt"
+  },
+  "imperfecto": {
+   "es": "él reforzaba",
+   "lb": "hie war amgaang ze verstäerken"
+  },
+  "futuro": {
+   "es": "él reforzará",
+   "lb": "hie wäert verstäerken"
+  },
+  "subjuntivo": {
+   "es": "que él refuerce",
+   "lb": "datt hie verstäerkt"
+  },
+  "participio": {
+   "es": "reforzado",
+   "lb": "verstäerkt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "relucir",
+   "lb": "blénken • glänzen"
+  },
+  "presente": {
+   "es": "yo reluzco · él reluce",
+   "lb": "ech blénken · et blénkt"
+  },
+  "indefinido": {
+   "es": "él relució",
+   "lb": "et huet geblénkt"
+  },
+  "imperfecto": {
+   "es": "él relucía",
+   "lb": "et huet geblénkt"
+  },
+  "futuro": {
+   "es": "él relucirá",
+   "lb": "et wäert blénken"
+  },
+  "subjuntivo": {
+   "es": "que él reluzca",
+   "lb": "datt et blénkt"
+  },
+  "participio": {
+   "es": "relucido",
+   "lb": "geblénkt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "remendar",
+   "lb": "flécken"
+  },
+  "presente": {
+   "es": "yo remiendo · él remienda",
+   "lb": "ech flécken · hie fléckt"
+  },
+  "indefinido": {
+   "es": "él remendó",
+   "lb": "hien huet gefléckt"
+  },
+  "imperfecto": {
+   "es": "él remendaba",
+   "lb": "hie war amgaang ze flécken"
+  },
+  "futuro": {
+   "es": "él remendará",
+   "lb": "hie wäert flécken"
+  },
+  "subjuntivo": {
+   "es": "que él remiende",
+   "lb": "datt hie fléckt"
+  },
+  "participio": {
+   "es": "remendado",
+   "lb": "gefléckt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "renovar",
+   "lb": "erneieren • renovéieren"
+  },
+  "presente": {
+   "es": "yo renuevo · él renueva",
+   "lb": "ech erneieren · hien erneiert"
+  },
+  "indefinido": {
+   "es": "él renovó",
+   "lb": "hien huet erneiert"
+  },
+  "imperfecto": {
+   "es": "él renovaba",
+   "lb": "hie war amgaang z'erneieren"
+  },
+  "futuro": {
+   "es": "él renovará",
+   "lb": "hie wäert erneieren"
+  },
+  "subjuntivo": {
+   "es": "que él renueve",
+   "lb": "datt hien erneiert"
+  },
+  "participio": {
+   "es": "renovado",
+   "lb": "erneiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reproducir",
+   "lb": "ofspillen • erëmginn"
+  },
+  "presente": {
+   "es": "yo reproduzco · él reproduce",
+   "lb": "ech spillen of · hie spillt of"
+  },
+  "indefinido": {
+   "es": "él reprodujo",
+   "lb": "hien huet ofgespillt"
+  },
+  "imperfecto": {
+   "es": "él reproducía",
+   "lb": "hie war amgaang ofzespillen"
+  },
+  "futuro": {
+   "es": "él reproducirá",
+   "lb": "hie wäert ofspillen"
+  },
+  "subjuntivo": {
+   "es": "que él reproduzca",
+   "lb": "datt hien ofspillt"
+  },
+  "participio": {
+   "es": "reproducido",
+   "lb": "ofgespillt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "requerir",
+   "lb": "erfuerderen • brauchen"
+  },
+  "presente": {
+   "es": "yo requiero · él requiere",
+   "lb": "ech erfuerderen · hien erfuerdert"
+  },
+  "indefinido": {
+   "es": "él requirió",
+   "lb": "hien huet erfuerdert"
+  },
+  "imperfecto": {
+   "es": "él requería",
+   "lb": "hien huet erfuerdert"
+  },
+  "futuro": {
+   "es": "él requerirá",
+   "lb": "hie wäert erfuerderen"
+  },
+  "subjuntivo": {
+   "es": "que él requiera",
+   "lb": "datt hien erfuerdert"
+  },
+  "participio": {
+   "es": "requerido",
+   "lb": "erfuerdert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resolver",
+   "lb": "léisen"
+  },
+  "presente": {
+   "es": "yo resuelvo · él resuelve",
+   "lb": "ech léisen · hie léist"
+  },
+  "indefinido": {
+   "es": "él resolvió",
+   "lb": "hien huet geléist"
+  },
+  "imperfecto": {
+   "es": "él resolvía",
+   "lb": "hie war amgaang ze léisen"
+  },
+  "futuro": {
+   "es": "él resolverá",
+   "lb": "hie wäert léisen"
+  },
+  "subjuntivo": {
+   "es": "que él resuelva",
+   "lb": "datt hie léist"
+  },
+  "participio": {
+   "es": "resuelto",
+   "lb": "geléist"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "resonar",
+   "lb": "schalen"
+  },
+  "presente": {
+   "es": "yo resueno · él resuena",
+   "lb": "ech schalen · et schaalt"
+  },
+  "indefinido": {
+   "es": "él resonó",
+   "lb": "et huet geschaalt"
+  },
+  "imperfecto": {
+   "es": "él resonaba",
+   "lb": "et huet geschaalt"
+  },
+  "futuro": {
+   "es": "él resonará",
+   "lb": "et wäert schalen"
+  },
+  "subjuntivo": {
+   "es": "que él resuene",
+   "lb": "datt et schaalt"
+  },
+  "participio": {
+   "es": "resonado",
+   "lb": "geschaalt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reunir",
+   "lb": "versammelen • sammelen"
+  },
+  "presente": {
+   "es": "yo reúno · él reúne",
+   "lb": "ech versammelen · hie versammelt"
+  },
+  "indefinido": {
+   "es": "él reunió",
+   "lb": "hien huet versammelt"
+  },
+  "imperfecto": {
+   "es": "él reunía",
+   "lb": "hie war amgaang ze versammelen"
+  },
+  "futuro": {
+   "es": "él reunirá",
+   "lb": "hie wäert versammelen"
+  },
+  "subjuntivo": {
+   "es": "que él reúna",
+   "lb": "datt hie versammelt"
+  },
+  "participio": {
+   "es": "reunido",
+   "lb": "versammelt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "reñir",
+   "lb": "sech streiden • vernennen"
+  },
+  "presente": {
+   "es": "yo riño · él riñe",
+   "lb": "ech streide mech · hie streit sech"
+  },
+  "indefinido": {
+   "es": "él riñó",
+   "lb": "hien huet sech gestridden"
+  },
+  "imperfecto": {
+   "es": "él reñía",
+   "lb": "hie war amgaang sech ze streiden"
+  },
+  "futuro": {
+   "es": "él reñirá",
+   "lb": "hie wäert sech streiden"
+  },
+  "subjuntivo": {
+   "es": "que él riña",
+   "lb": "datt hie sech streit"
+  },
+  "participio": {
+   "es": "reñido",
+   "lb": "gestridden"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "rodar",
+   "lb": "rullen • dréinen"
+  },
+  "presente": {
+   "es": "yo ruedo · él rueda",
+   "lb": "ech rullen · et rullt"
+  },
+  "indefinido": {
+   "es": "él rodó",
+   "lb": "et huet gerullt"
+  },
+  "imperfecto": {
+   "es": "él rodaba",
+   "lb": "et huet gerullt"
+  },
+  "futuro": {
+   "es": "él rodará",
+   "lb": "et wäert rullen"
+  },
+  "subjuntivo": {
+   "es": "que él ruede",
+   "lb": "datt et rullt"
+  },
+  "participio": {
+   "es": "rodado",
+   "lb": "gerullt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "roer",
+   "lb": "knabberen"
+  },
+  "presente": {
+   "es": "yo roo · él roe",
+   "lb": "ech knabberen · hie knabbert"
+  },
+  "indefinido": {
+   "es": "él royó",
+   "lb": "hien huet geknabbert"
+  },
+  "imperfecto": {
+   "es": "él roía",
+   "lb": "hie war amgaang ze knabberen"
+  },
+  "futuro": {
+   "es": "él roerá",
+   "lb": "hie wäert knabberen"
+  },
+  "subjuntivo": {
+   "es": "que él roa",
+   "lb": "datt hie knabbert"
+  },
+  "participio": {
+   "es": "roído",
+   "lb": "geknabbert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "romper",
+   "lb": "briechen • zerräissen"
+  },
+  "presente": {
+   "es": "yo rompo · él rompe",
+   "lb": "ech briechen · hie brécht"
+  },
+  "indefinido": {
+   "es": "él rompió",
+   "lb": "hien huet gebrach"
+  },
+  "imperfecto": {
+   "es": "él rompía",
+   "lb": "hie war amgaang ze briechen"
+  },
+  "futuro": {
+   "es": "él romperá",
+   "lb": "hie wäert briechen"
+  },
+  "subjuntivo": {
+   "es": "que él rompa",
+   "lb": "datt hie brécht"
+  },
+  "participio": {
+   "es": "roto",
+   "lb": "gebrach"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "satisfacer",
+   "lb": "zefriddestellen • befriddegen"
+  },
+  "presente": {
+   "es": "yo satisfago · él satisface",
+   "lb": "ech stellen zefridden · hie stellt zefridden"
+  },
+  "indefinido": {
+   "es": "él satisfizo",
+   "lb": "hien huet zefriddegestallt"
+  },
+  "imperfecto": {
+   "es": "él satisfacía",
+   "lb": "hie war amgaang zefriddenzestellen"
+  },
+  "futuro": {
+   "es": "él satisfará",
+   "lb": "hie wäert zefriddestellen"
+  },
+  "subjuntivo": {
+   "es": "que él satisfaga",
+   "lb": "datt hien zefriddestellt"
+  },
+  "participio": {
+   "es": "satisfecho",
+   "lb": "zefriddegestallt"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "segar",
+   "lb": "méien"
+  },
+  "presente": {
+   "es": "yo siego · él siega",
+   "lb": "ech méien · hie méit"
+  },
+  "indefinido": {
+   "es": "él segó",
+   "lb": "hien huet geméit"
+  },
+  "imperfecto": {
+   "es": "él segaba",
+   "lb": "hie war amgaang ze méien"
+  },
+  "futuro": {
+   "es": "él segará",
+   "lb": "hie wäert méien"
+  },
+  "subjuntivo": {
+   "es": "que él siegue",
+   "lb": "datt hie méit"
+  },
+  "participio": {
+   "es": "segado",
+   "lb": "geméit"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sembrar",
+   "lb": "séien"
+  },
+  "presente": {
+   "es": "yo siembro · él siembra",
+   "lb": "ech séien · hie séit"
+  },
+  "indefinido": {
+   "es": "él sembró",
+   "lb": "hien huet geséit"
+  },
+  "imperfecto": {
+   "es": "él sembraba",
+   "lb": "hie war amgaang ze séien"
+  },
+  "futuro": {
+   "es": "él sembrará",
+   "lb": "hie wäert séien"
+  },
+  "subjuntivo": {
+   "es": "que él siembre",
+   "lb": "datt hie séit"
+  },
+  "participio": {
+   "es": "sembrado",
+   "lb": "geséit"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sobresalir",
+   "lb": "ervirstiechen • erausstoen"
+  },
+  "presente": {
+   "es": "yo sobresalgo · él sobresale",
+   "lb": "ech stiechen ervir · hie stécht ervir"
+  },
+  "indefinido": {
+   "es": "él sobresalió",
+   "lb": "hien huet ervirgestach"
+  },
+  "imperfecto": {
+   "es": "él sobresalía",
+   "lb": "hie stouch ervir"
+  },
+  "futuro": {
+   "es": "él sobresaldrá",
+   "lb": "hie wäert ervirstiechen"
+  },
+  "subjuntivo": {
+   "es": "que él sobresalga",
+   "lb": "datt hien ervirstécht"
+  },
+  "participio": {
+   "es": "sobresalido",
+   "lb": "ervirgestach"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "soltar",
+   "lb": "lassloossen"
+  },
+  "presente": {
+   "es": "yo suelto · él suelta",
+   "lb": "ech loosse lass · hie léisst lass"
+  },
+  "indefinido": {
+   "es": "él soltó",
+   "lb": "hien huet lassgelooss"
+  },
+  "imperfecto": {
+   "es": "él soltaba",
+   "lb": "hie war amgaang lasszeloossen"
+  },
+  "futuro": {
+   "es": "él soltará",
+   "lb": "hie wäert lassloossen"
+  },
+  "subjuntivo": {
+   "es": "que él suelte",
+   "lb": "datt hie lassléisst"
+  },
+  "participio": {
+   "es": "soltado",
+   "lb": "lassgelooss"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sugerir",
+   "lb": "virschloen • ureegen"
+  },
+  "presente": {
+   "es": "yo sugiero · él sugiere",
+   "lb": "ech schloe vir · hie schléit vir"
+  },
+  "indefinido": {
+   "es": "él sugirió",
+   "lb": "hien huet virgeschloen"
+  },
+  "imperfecto": {
+   "es": "él sugería",
+   "lb": "hie war amgaang virzeschloen"
+  },
+  "futuro": {
+   "es": "él sugerirá",
+   "lb": "hie wäert virschloen"
+  },
+  "subjuntivo": {
+   "es": "que él sugiera",
+   "lb": "datt hie virschléit"
+  },
+  "participio": {
+   "es": "sugerido",
+   "lb": "virgeschloen"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "suscribirse",
+   "lb": "abonéieren • sech umellen"
+  },
+  "presente": {
+   "es": "yo me suscribo · él se suscribe",
+   "lb": "ech abonéieren · hien abonéiert"
+  },
+  "indefinido": {
+   "es": "él se suscribió",
+   "lb": "hien huet abonéiert"
+  },
+  "imperfecto": {
+   "es": "él se suscribía",
+   "lb": "hie war amgaang z'abonéieren"
+  },
+  "futuro": {
+   "es": "él se suscribirá",
+   "lb": "hie wäert abonéieren"
+  },
+  "subjuntivo": {
+   "es": "que él se suscriba",
+   "lb": "datt hien abonéiert"
+  },
+  "participio": {
+   "es": "suscrito",
+   "lb": "abonéiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "sustituir",
+   "lb": "ersetzen"
+  },
+  "presente": {
+   "es": "yo sustituyo · él sustituye",
+   "lb": "ech ersetzen · hien ersetzt"
+  },
+  "indefinido": {
+   "es": "él sustituyó",
+   "lb": "hien huet ersat"
+  },
+  "imperfecto": {
+   "es": "él sustituía",
+   "lb": "hie war amgaang z'ersetzen"
+  },
+  "futuro": {
+   "es": "él sustituirá",
+   "lb": "hie wäert ersetzen"
+  },
+  "subjuntivo": {
+   "es": "que él sustituya",
+   "lb": "datt hien ersetzt"
+  },
+  "participio": {
+   "es": "sustituido",
+   "lb": "ersat"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "temblar",
+   "lb": "zidderen • biewen"
+  },
+  "presente": {
+   "es": "yo tiemblo · él tiembla",
+   "lb": "ech zidderen · hien ziddert"
+  },
+  "indefinido": {
+   "es": "él tembló",
+   "lb": "hien huet geziddert"
+  },
+  "imperfecto": {
+   "es": "él temblaba",
+   "lb": "hie war amgaang ze zidderen"
+  },
+  "futuro": {
+   "es": "él temblará",
+   "lb": "hie wäert zidderen"
+  },
+  "subjuntivo": {
+   "es": "que él tiemble",
+   "lb": "datt hien ziddert"
+  },
+  "participio": {
+   "es": "temblado",
+   "lb": "geziddert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tentar",
+   "lb": "verféieren • ulackelen"
+  },
+  "presente": {
+   "es": "yo tiento · él tienta",
+   "lb": "ech verféieren · hie verféiert"
+  },
+  "indefinido": {
+   "es": "él tentó",
+   "lb": "hien huet verféiert"
+  },
+  "imperfecto": {
+   "es": "él tentaba",
+   "lb": "hie war amgaang ze verféieren"
+  },
+  "futuro": {
+   "es": "él tentará",
+   "lb": "hie wäert verféieren"
+  },
+  "subjuntivo": {
+   "es": "que él tiente",
+   "lb": "datt hie verféiert"
+  },
+  "participio": {
+   "es": "tentado",
+   "lb": "verféiert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "torcer",
+   "lb": "ofbéien • verdréinen"
+  },
+  "presente": {
+   "es": "yo tuerzo · él tuerce",
+   "lb": "ech béien of · hie béit of"
+  },
+  "indefinido": {
+   "es": "él torció",
+   "lb": "hien ass ofgebéit"
+  },
+  "imperfecto": {
+   "es": "él torcía",
+   "lb": "hie war amgaang ofzebéien"
+  },
+  "futuro": {
+   "es": "él torcerá",
+   "lb": "hie wäert ofbéien"
+  },
+  "subjuntivo": {
+   "es": "que él tuerza",
+   "lb": "datt hien ofbéit"
+  },
+  "participio": {
+   "es": "torcido",
+   "lb": "ofgebéit"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tostar",
+   "lb": "réischteren • toasten"
+  },
+  "presente": {
+   "es": "yo tuesto · él tuesta",
+   "lb": "ech réischteren · hie réischtert"
+  },
+  "indefinido": {
+   "es": "él tostó",
+   "lb": "hien huet geréischtert"
+  },
+  "imperfecto": {
+   "es": "él tostaba",
+   "lb": "hie war amgaang ze réischteren"
+  },
+  "futuro": {
+   "es": "él tostará",
+   "lb": "hie wäert réischteren"
+  },
+  "subjuntivo": {
+   "es": "que él tueste",
+   "lb": "datt hie réischtert"
+  },
+  "participio": {
+   "es": "tostado",
+   "lb": "geréischtert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "tropezar",
+   "lb": "stolperen"
+  },
+  "presente": {
+   "es": "yo tropiezo · él tropieza",
+   "lb": "ech stolperen · hie stolpert"
+  },
+  "indefinido": {
+   "es": "él tropezó",
+   "lb": "hien ass gestolpert"
+  },
+  "imperfecto": {
+   "es": "él tropezaba",
+   "lb": "hie war amgaang ze stolperen"
+  },
+  "futuro": {
+   "es": "él tropezará",
+   "lb": "hie wäert stolperen"
+  },
+  "subjuntivo": {
+   "es": "que él tropiece",
+   "lb": "datt hie stolpert"
+  },
+  "participio": {
+   "es": "tropezado",
+   "lb": "gestolpert"
+  }
+ },
+ {
+  "infinitivo": {
+   "es": "volcar",
+   "lb": "ëmkippen • ëmwerfen"
+  },
+  "presente": {
+   "es": "yo vuelco · él vuelca",
+   "lb": "ech kippen ëm · hie kippt ëm"
+  },
+  "indefinido": {
+   "es": "él volcó",
+   "lb": "hien huet ëmgekippt"
+  },
+  "imperfecto": {
+   "es": "él volcaba",
+   "lb": "hie war amgaang ëmzekippen"
+  },
+  "futuro": {
+   "es": "él volcará",
+   "lb": "hie wäert ëmkippen"
+  },
+  "subjuntivo": {
+   "es": "que él vuelque",
+   "lb": "datt hien ëmkippt"
+  },
+  "participio": {
+   "es": "volcado",
+   "lb": "ëmgekippt"
+  }
+ }
+]
