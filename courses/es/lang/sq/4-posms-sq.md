@@ -1,4 +1,4 @@
-# Spāņu kurss — 4. posms SQ (albāņu kā izejas valoda) — GAIDA APSTIPRINĀJUMU
+# Spāņu kurss — 4. posms SQ (albāņu kā izejas valoda) — PABEIGTS 2026-12-10 (lietotājs 18:12: „Piekritu”)
 
 - Lietotājs 2026-12-10 17:18: „Sāc 4. posmu nākamajai valodai — SQ”. SQ = 31. izejas valoda; atlikusi LB.
 - Avoti: PONS ES–DE (X - Orbiglot), Hunspell sq_AL (LibreOffice + spylls), FGJSH/FGJSSH caur fjalorthi.com (`/prod/define/<vārds>` — šķirklis; `/prod/conjugateverb/<verbs>` — pilnas konjugācijas tabulas), fjalori.shkenca.org un fjale.al pieejami kontrolei.
@@ -10,4 +10,4 @@
 - Darbības vārdi `verbi.tsv` → `verbi.json` (210, 0 kļūdu; Hunspell — tikai „u abonua”, kas ir FGJSH tabulā). Spec `verbs/spec-sq.txt`, ģenerators `tools/gen_verbs_sq.py` (FGJSH konjugācijas tabulas no fjalorthi.com). Stils kā data/sq/verbs.js: „unë shkruaj · ai shkruan”, aorists „ai shkroi”, „ai shkruante”, „ai do të shkruajë”, „që ai të shkruajë”, „shkruar”; mediopasīvs „unë ulem · ai ulet”, „ai u ul”. Ar roku: haber „unë kam (+ pjesore) · ka”, llover „bie shi”, nevar „bie borë”, doler „i dhemb … do t'i dhembë”; vdes konj. „të vdesë” (fjalorthi tabulā kļūdaini „të vdes”); sonar → „dëgjohem • tingëllon” (tingëllon normā tikai 3. pers.).
 - Pārbaudes lapas „Spanu kurss SQ glosu labojumi.html”, „Spanu darbibas vardi un teikumi SQ.html”.
 - Nākamā valoda: LB (lb_LU Hunspell — pārbaudīt LibreOffice repo; formas ar roku; vācu burtu izņēmums kā DE).
-- Pabeigtas izejas valodas (31, pēc apstiprinājuma): LV, EN, DE, RU, UK, PL, CS, SK, HR, SR, BS, SL, BG, MK, GR, TR, FI, SV, DA, NB, NN, NL, IS, LT, ET, HU, RO, PT, IT, FR, SQ. Atlikusi 1: LB.
+- Pabeigtas izejas valodas (31): LV, EN, DE, RU, UK, PL, CS, SK, HR, SR, BS, SL, BG, MK, GR, TR, FI, SV, DA, NB, NN, NL, IS, LT, ET, HU, RO, PT, IT, FR, SQ. Atlikusi 1: LB.
