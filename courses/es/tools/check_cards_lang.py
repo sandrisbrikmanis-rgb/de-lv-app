@@ -17,11 +17,13 @@ Pārbauda:
   Kirilicas valodām (ru, uk): E — jaukti kirilicas/latīņu burti vienā vārdā, teksts bez kirilicas (netulkots);
                uk: krievu burti ы э ъ ё; W — latīņu vārds, kas nav spāņu; lielais burts pēc „Главное:”/„Головна думка:”;
                uk: apostrofs ' vai ʼ (jābūt ’).
+               pl: kirilica vai čehu/slovāku/franču burti → E; W — pēdiņas “ " ‚ ‘ (jābūt „…” un «…»), lielais burts pēc „Główna myśl:”.
 Vajag: pip install --break-system-packages spylls; Hunspell vārdnīcas no
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/en/en_GB.{dic,aff} → $HUNSPELL_CACHE/en/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/de/de_DE_frami.{dic,aff} → $HUNSPELL_CACHE/de/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/ru_RU/ru_RU.{dic,aff} → $HUNSPELL_CACHE/ru/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/uk_UA/uk_UA.{dic,aff} → $HUNSPELL_CACHE/uk/
+  https://raw.githubusercontent.com/LibreOffice/dictionaries/master/pl_PL/pl_PL.{dic,aff} → $HUNSPELL_CACHE/pl/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/es/es_ES.{dic,aff} → $ES_HUNSPELL (bez paplašinājuma)
 Ja Hunspell nav pieejams, pārējās pārbaudes notiek (Hunspell izlaista; ar zilo/violeto pārbaudi daļēji).
 """
@@ -40,6 +42,7 @@ ES_HUN = os.environ.get('ES_HUNSPELL', '/home/claude/es/cache/es_ES')
 # script='cyr' — kirilicas valoda: latīņu vārdi drīkst būt tikai spāņu (W), jaukti burti vienā vārdā (E).
 # main_lower — pēc prefiksa „…:” mazais burts (W, ja lielais); foreign — citas valodas burti (uk: krievu ы э ъ ё → E);
 # apos — vienīgais pareizais apostrofs kirilicas vārda iekšā (uk ’ U+2019; ' un ʼ → W).
+# script='lat' — latīņu rakstības valoda: kirilicas burti tekstā → E; foreign arī latīņu burtiem (pl: čehu/slovāku/franču → E).
 LANG = {
     'en': dict(hun=CACHE + '/en/en_GB', main='Main idea:', quotes='“”‘’', letters='',
                lvname=r'\bLatvian\b'),
@@ -50,6 +53,9 @@ LANG = {
     'uk': dict(hun=CACHE + '/uk/uk_UA', main='Головна думка:', quotes='«»„“', letters='',
                lvname=r'[Лл]атис|[Лл]атві', strip=r'(?!)', badquotes='”"‘‚', script='cyr', main_lower=True,
                foreign='ыэъёЫЭЪЁ', apos='’'),
+    'pl': dict(hun=CACHE + '/pl/pl_PL', main='Główna myśl:', quotes='„”«»', letters='ąćęłńóśźżĄĆĘŁŃÓŚŹŻ',
+               lvname=r'[Łł]otewsk|[Łł]otw', strip=r'(?!)', badquotes='“"‚‘', main_lower=True, script='lat',
+               foreign='ěřůťďňľĺŕôàèùâêîûçœĚŘŮŤĎŇĽĹŔÔ'),
 }
 CYR = re.compile('[\u0400-\u04FF]'); LAT = re.compile('[A-Za-z\u00C0-\u024F]')
 
@@ -231,8 +237,10 @@ def check_file(l, path, cfg, SP, ES, G, report):
                        and not re.search(r'-' + re.escape(w) + r'\b', t)  # -ito, -mente (piedēkļi)
                        and w not in set(toks(lt))]  # burtiski no LV (mijas ie/ue/zc, kļūdainās formas, zilbes)
                 if lat: R('W', f'{k}: latīņu burtiem, bet nav spāņu vārds {lat}')
+            if cfg.get('script') == 'lat' and CYR.search(t):
+                R('E', f'{k}: kirilicas burti latīņu rakstības valodā {[w for w in toks(t) if CYR.search(w)]}')
             if cfg.get('foreign'):
-                fw = [w for w in toks(t) if CYR.search(w) and set(w) & set(cfg['foreign'])]
+                fw = [w for w in toks(t) if set(w) & set(cfg['foreign']) and not ES(w)]
                 if fw: R('E', f'{k}: citas valodas burti ({cfg["foreign"]}) {fw}')
             if cfg.get('apos'):
                 ba = re.findall(r"[\u0400-\u04FF]['\u02BC][\u0400-\u04FF]", t)
