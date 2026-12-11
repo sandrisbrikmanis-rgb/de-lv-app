@@ -14,9 +14,12 @@ Pārbauda:
                atkārtots teksts kartītē; vārds divreiz pēc kārtas; translation nesaskan ar 4. posma glosu
                (lang/<l>/vardi.tsv); piemēram nav zilā/violetā akcenta; LV oriģināls piemin latviešu/vācu/angļu valodu
                (jāpielāgo); mērķvalodas tekstā min latviešu valodu; nepareizas pēdiņas.
+  Kirilicas valodām (ru): E — jaukti kirilicas/latīņu burti vienā vārdā, teksts bez kirilicas (netulkots);
+               W — latīņu vārds, kas nav spāņu.
 Vajag: pip install --break-system-packages spylls; Hunspell vārdnīcas no
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/en/en_GB.{dic,aff} → $HUNSPELL_CACHE/en/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/de/de_DE_frami.{dic,aff} → $HUNSPELL_CACHE/de/
+  https://raw.githubusercontent.com/LibreOffice/dictionaries/master/ru_RU/ru_RU.{dic,aff} → $HUNSPELL_CACHE/ru/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/es/es_ES.{dic,aff} → $ES_HUNSPELL (bez paplašinājuma)
 Ja Hunspell nav pieejams, pārējās pārbaudes notiek (Hunspell izlaista; ar zilo/violeto pārbaudi daļēji).
 """
@@ -30,13 +33,18 @@ ES_HUN = os.environ.get('ES_HUNSPELL', '/home/claude/es/cache/es_ES')
 
 # Mērķvalodu iestatījumi. hun — Hunspell ceļš bez paplašinājuma (LibreOffice/dictionaries);
 # main — explanation[0] prefikss; quotes — atļautās pēdiņas; letters — mērķvalodā atļautie LV/DE burti;
-# lvname — vārdi, kas nozīmē „latviešu” (mērķvalodas tekstā tiem parasti nav jābūt).
+# lvname — vārdi, kas nozīmē „latviešu” (mērķvalodas tekstā tiem parasti nav jābūt);
+# strip — palīgvārdi glosas salīdzinājumam; badquotes — pēdiņas, kas mērķvalodā nav pareizas (W);
+# script='cyr' — kirilicas valoda: latīņu vārdi drīkst būt tikai spāņu (W), jaukti burti vienā vārdā (E).
 LANG = {
     'en': dict(hun=CACHE + '/en/en_GB', main='Main idea:', quotes='“”‘’', letters='',
                lvname=r'\bLatvian\b'),
     'de': dict(hun=CACHE + '/de/de_DE_frami', main='Hauptgedanke:', quotes='„“‚‘', letters='äöüßÄÖÜ',
                lvname=r'\b(?:[Ll]ettisch|Lettland)', strip=r'(der|die|das|ein|eine|sich)'),
+    'ru': dict(hun=CACHE + '/ru/ru_RU', main='Главное:', quotes='«»„“', letters='',
+               lvname=r'[Лл]атыш|[Лл]атви', strip=r'(?!)', badquotes='”"‘’‚', script='cyr'),
 }
+CYR = re.compile('[\u0400-\u04FF]'); LAT = re.compile('[A-Za-z\u00C0-\u024F]')
 
 WORD = re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
 LV_LETTERS = set('āčēģīķļņšūžĀČĒĢĪĶĻŅŠŪŽ')
@@ -128,7 +136,7 @@ def glosses(l):
 
 
 def norm_alts(s, strip=r'(to|a|an|the)'):
-    s = re.sub(r'\(.*?\)', ' ', s.lower().replace("'", '’'))
+    s = re.sub(r'\(.*?\)', ' ', s.lower().replace("'", '’').replace('ё', 'е'))
     out = set()
     for a in re.split(r'[•;,/]', s):
         a = re.sub(r'^\s*' + strip + r'\s+', '', a.strip()).strip(' .!?')
@@ -198,6 +206,17 @@ def check_file(l, path, cfg, SP, ES, G, report):
             lvs = [w for w in toks(t) if w.lower() in LV_WORDS and w.lower() not in S and not SP(w) and not ES(w)]
             if lvs: R('E', f'{k}: LV vārdi {lvs}')
             if '„' in t and '„' not in cfg['quotes']: R('W', f'{k}: pēdiņas „ (jābūt {cfg["quotes"]})')
+            if bq := sorted({ch for ch in t if ch in cfg.get('badquotes', '')}):
+                R('W', f'{k}: pēdiņas {"".join(bq)} (jābūt {cfg["quotes"]})')
+            if cfg.get('script') == 'cyr':
+                mix = [w for w in toks(t) if CYR.search(w) and LAT.search(w)]
+                if mix: R('E', f'{k}: jaukti kirilicas un latīņu burti vienā vārdā {mix}')
+                if toks(t) and not CYR.search(t) and any(w.lower() not in S and not ES(w) for w in toks(lt)):
+                    R('E', f'{k}: nav neviena kirilicas burta — netulkots? {t[:70]}')
+                lat = [w for w in toks(t) if LAT.search(w) and not CYR.search(w) and w.lower() not in S
+                       and not ES(w) and w not in SP.ok and w.lower() not in SP.ok
+                       and not re.search(r'-' + re.escape(w) + r'\b', t)]  # -ito, -mente (piedēkļi)
+                if lat: R('W', f'{k}: latīņu burtiem, bet nav spāņu vārds {lat}')
             if re.search(cfg['lvname'], t): R('W', f'{k}: min latviešu valodu: {t[:80]}')
             if re.search(r'\b(\w+) \1\b', t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
             if len(lt) >= 25 and not (0.5 <= len(t) / len(lt) <= 2.0):
