@@ -16,6 +16,7 @@ Pārbauda:
                (jāpielāgo); mērķvalodas tekstā min latviešu valodu; nepareizas pēdiņas.
 Vajag: pip install --break-system-packages spylls; Hunspell vārdnīcas no
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/en/en_GB.{dic,aff} → $HUNSPELL_CACHE/en/
+  https://raw.githubusercontent.com/LibreOffice/dictionaries/master/de/de_DE_frami.{dic,aff} → $HUNSPELL_CACHE/de/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/es/es_ES.{dic,aff} → $ES_HUNSPELL (bez paplašinājuma)
 Ja Hunspell nav pieejams, pārējās pārbaudes notiek (Hunspell izlaista; ar zilo/violeto pārbaudi daļēji).
 """
@@ -33,6 +34,8 @@ ES_HUN = os.environ.get('ES_HUNSPELL', '/home/claude/es/cache/es_ES')
 LANG = {
     'en': dict(hun=CACHE + '/en/en_GB', main='Main idea:', quotes='“”‘’', letters='',
                lvname=r'\bLatvian\b'),
+    'de': dict(hun=CACHE + '/de/de_DE_frami', main='Hauptgedanke:', quotes='„“‚‘', letters='äöüßÄÖÜ',
+               lvname=r'\b(?:[Ll]ettisch|Lettland)', strip=r'(der|die|das|ein|eine|sich)'),
 }
 
 WORD = re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
@@ -124,11 +127,11 @@ def glosses(l):
     return by_id, by_es
 
 
-def norm_alts(s):
+def norm_alts(s, strip=r'(to|a|an|the)'):
     s = re.sub(r'\(.*?\)', ' ', s.lower().replace("'", '’'))
     out = set()
     for a in re.split(r'[•;,/]', s):
-        a = re.sub(r'^\s*(to|a|an|the)\s+', '', a.strip()).strip(' .!?')
+        a = re.sub(r'^\s*' + strip + r'\s+', '', a.strip()).strip(' .!?')
         if a: out.add(a)
     return out
 
@@ -210,7 +213,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 R('W', f'{k}: pazuduši spāņu vārdi {sorted(set(lost))}')
         # 3. saskaņa ar 4. posma glosu
         g = gid.get(cid) or ges.get(c['es'])
-        if g and not (norm_alts(g) & norm_alts(c['translation'])):
+        st = cfg.get('strip', r'(to|a|an|the)')
+        if g and not (norm_alts(g, st) & norm_alts(c['translation'], st)):
             R('W', f'translation „{c["translation"]}” ≠ glosa „{g}”')
         # 4. akcenti
         A = c.get('sectionAccents')
