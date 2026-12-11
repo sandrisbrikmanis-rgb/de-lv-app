@@ -215,7 +215,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     R('E', f'{k}: nav neviena kirilicas burta — netulkots? {t[:70]}')
                 lat = [w for w in toks(t) if LAT.search(w) and not CYR.search(w) and w.lower() not in S
                        and not ES(w) and w not in SP.ok and w.lower() not in SP.ok
-                       and not re.search(r'-' + re.escape(w) + r'\b', t)]  # -ito, -mente (piedēkļi)
+                       and not re.search(r'-' + re.escape(w) + r'\b', t)  # -ito, -mente (piedēkļi)
+                       and w not in set(toks(lt))]  # burtiski no LV (mijas ie/ue/zc, kļūdainās formas, zilbes)
                 if lat: R('W', f'{k}: latīņu burtiem, bet nav spāņu vārds {lat}')
             if re.search(cfg['lvname'], t): R('W', f'{k}: min latviešu valodu: {t[:80]}')
             if re.search(r'\b(\w+) \1\b', t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
