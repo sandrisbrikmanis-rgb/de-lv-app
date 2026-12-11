@@ -218,7 +218,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
         for k, t in T.items():
             lt = LT.get(k, '')
             if not t.strip(): R('E', f'{k}: tukšs'); continue
-            if t == lt and toks(lt) and any(w.lower() not in S for w in toks(lt)):
+            if t == lt and toks(lt) and any(w.lower() not in S for w in toks(lt)) \
+                    and not all(SP(w) for w in toks(t)):  # pl „astma” = LV „astma”
                 R('E', f'{k}: netulkots (= LV): {t[:70]}')
             bad_l = {ch for ch in t if (ch in LV_LETTERS or ch in DE_LETTERS) and ch not in cfg['letters']}
             if bad_l: R('E', f'{k}: LV/DE burti {"".join(sorted(bad_l))}: {t[:70]}')
