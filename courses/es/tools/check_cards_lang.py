@@ -68,7 +68,8 @@ def load_dict(path):
 
 
 class Spell:
-    def __init__(self, path, ok=()):
+    def __init__(self, path, ok=(), cyr=False):
+        self.cyr = cyr  # kirilicas valodai vārds bez kirilicas nav mērķvalodas vārds (uk_UA spylls pieņem jebkuru latīņu vārdu)
         try:
             self.D = load_dict(path)
         except Exception as e:  # noqa — bez Hunspell pārējās pārbaudes tik un tā notiek
@@ -82,6 +83,8 @@ class Spell:
             return True
         if self.D is None:
             return True
+        if self.cyr and not CYR.search(w):
+            return False
         if w not in self.cache:
             D = self.D
             r = bool(D.lookup(w) or D.lookup(w.lower()) or D.lookup(w.capitalize()))
@@ -319,7 +322,7 @@ def main():
     ok = {w.strip() for w in open(okp, encoding='utf-8')} if os.path.exists(okp) else set()
     es_ok = {w.strip() for w in open(os.path.join(HERE, 'check_cards_ok.txt'), encoding='utf-8')} \
         if os.path.exists(os.path.join(HERE, 'check_cards_ok.txt')) else set()
-    SP = Spell(cfg['hun'], ok); ES = Spell(ES_HUN, es_ok); G = glosses(l)
+    SP = Spell(cfg['hun'], ok, cyr=cfg.get('script') == 'cyr'); ES = Spell(ES_HUN, es_ok); G = glosses(l)
     cnt = Counter(); flagged = set(); allc = []
     def report(kind, path, cid, msg):
         cnt[kind] += 1; flagged.add(cid)
