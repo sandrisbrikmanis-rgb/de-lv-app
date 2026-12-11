@@ -125,7 +125,7 @@ def glosses(l):
 
 
 def norm_alts(s):
-    s = re.sub(r'\(.*?\)', ' ', s.lower())
+    s = re.sub(r'\(.*?\)', ' ', s.lower().replace("'", '’'))
     out = set()
     for a in re.split(r'[•;,/]', s):
         a = re.sub(r'^\s*(to|a|an|the)\s+', '', a.strip()).strip(' .!?')
