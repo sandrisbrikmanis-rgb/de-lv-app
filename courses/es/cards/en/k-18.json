@@ -3600,10 +3600,10 @@
   ],
   "tip": [
    "To say you’ll sort it out, use Yo lo arreglo.",
-   "The reply regular means “so-so”."
+   "As a reply, regular means “so-so”."
   ],
   "important": [
-   "In a reply, regular means “average”. To describe frequency, use a different form.",
+   "As a reply, regular doesn’t mean “regularly” but “average, so-so”.",
    "In the first person of the indefinido, write organicé (z → c)."
   ],
   "sectionAccents": {
@@ -3746,6 +3746,9 @@
     {
      "blue": [
       "regular"
+     ],
+     "purple": [
+      "so-so"
      ]
     }
    ],
@@ -3753,6 +3756,9 @@
     {
      "blue": [
       "regular"
+     ],
+     "purple": [
+      "average, so-so"
      ]
     },
     {
@@ -9070,7 +9076,7 @@
   ],
   "important": [
    "A cut is el corte and a royal court is la corte.",
-   "Use de media for “on average”. The noun corte means “cut” in the masculine."
+   "For “on average”, use de media, not corte."
   ],
   "sectionAccents": {
    "explanation": [
@@ -9249,7 +9255,6 @@
       "corte"
      ],
      "purple": [
-      "cut",
       "on average"
      ]
     }

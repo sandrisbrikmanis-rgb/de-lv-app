@@ -1041,7 +1041,11 @@
        "debajo"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "under"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -1719,7 +1723,11 @@
        "sistema"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "system"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -2036,7 +2044,7 @@
   "de": "Drogerie",
   "es": "la droguería",
   "type": "FALSE",
-  "translation": "household goods shop; chemist's (toiletries only)",
+  "translation": "household goods shop; chemist’s (toiletries only)",
   "forms": [
    "droguería",
    "droguerías",
@@ -2181,7 +2189,11 @@
        "drogas"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "Drugs"
+      ]
+     }
     }
    ],
    "comparison": [

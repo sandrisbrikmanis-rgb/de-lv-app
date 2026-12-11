@@ -1830,7 +1830,7 @@
    },
    {
     "es": "Se escribe con la a mayúscula.",
-    "lv": "It’s written with a capital a."
+    "lv": "It’s written with a capital A."
    }
   ],
   "comparison": [
@@ -1914,7 +1914,11 @@
        "aula"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "classroom"
+      ]
+     }
     },
     {
      "es": {
@@ -1923,7 +1927,11 @@
        "armas"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "Weapons"
+      ]
+     }
     },
     {
      "es": {
@@ -1943,7 +1951,11 @@
        "la a"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "capital A"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -9590,7 +9602,11 @@
        "a simple vista"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "with the naked eye"
+      ]
+     }
     },
     {
      "es": {
@@ -9598,7 +9614,11 @@
        "desnudo"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "bare-chested"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -9817,7 +9837,11 @@
        "hoja"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "sheet"
+      ]
+     }
     },
     {
      "es": {
@@ -10996,7 +11020,11 @@
        "manojo"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "bunch"
+      ]
+     }
     }
    ],
    "comparison": [
