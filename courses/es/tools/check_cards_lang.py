@@ -14,12 +14,14 @@ Pārbauda:
                atkārtots teksts kartītē; vārds divreiz pēc kārtas; translation nesaskan ar 4. posma glosu
                (lang/<l>/vardi.tsv); piemēram nav zilā/violetā akcenta; LV oriģināls piemin latviešu/vācu/angļu valodu
                (jāpielāgo); mērķvalodas tekstā min latviešu valodu; nepareizas pēdiņas.
-  Kirilicas valodām (ru): E — jaukti kirilicas/latīņu burti vienā vārdā, teksts bez kirilicas (netulkots);
-               W — latīņu vārds, kas nav spāņu.
+  Kirilicas valodām (ru, uk): E — jaukti kirilicas/latīņu burti vienā vārdā, teksts bez kirilicas (netulkots);
+               uk: krievu burti ы э ъ ё; W — latīņu vārds, kas nav spāņu; lielais burts pēc „Главное:”/„Головна думка:”;
+               uk: apostrofs ' vai ʼ (jābūt ’).
 Vajag: pip install --break-system-packages spylls; Hunspell vārdnīcas no
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/en/en_GB.{dic,aff} → $HUNSPELL_CACHE/en/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/de/de_DE_frami.{dic,aff} → $HUNSPELL_CACHE/de/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/ru_RU/ru_RU.{dic,aff} → $HUNSPELL_CACHE/ru/
+  https://raw.githubusercontent.com/LibreOffice/dictionaries/master/uk_UA/uk_UA.{dic,aff} → $HUNSPELL_CACHE/uk/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/es/es_ES.{dic,aff} → $ES_HUNSPELL (bez paplašinājuma)
 Ja Hunspell nav pieejams, pārējās pārbaudes notiek (Hunspell izlaista; ar zilo/violeto pārbaudi daļēji).
 """
@@ -36,13 +38,18 @@ ES_HUN = os.environ.get('ES_HUNSPELL', '/home/claude/es/cache/es_ES')
 # lvname — vārdi, kas nozīmē „latviešu” (mērķvalodas tekstā tiem parasti nav jābūt);
 # strip — palīgvārdi glosas salīdzinājumam; badquotes — pēdiņas, kas mērķvalodā nav pareizas (W);
 # script='cyr' — kirilicas valoda: latīņu vārdi drīkst būt tikai spāņu (W), jaukti burti vienā vārdā (E).
+# main_lower — pēc prefiksa „…:” mazais burts (W, ja lielais); foreign — citas valodas burti (uk: krievu ы э ъ ё → E);
+# apos — vienīgais pareizais apostrofs kirilicas vārda iekšā (uk ’ U+2019; ' un ʼ → W).
 LANG = {
     'en': dict(hun=CACHE + '/en/en_GB', main='Main idea:', quotes='“”‘’', letters='',
                lvname=r'\bLatvian\b'),
     'de': dict(hun=CACHE + '/de/de_DE_frami', main='Hauptgedanke:', quotes='„“‚‘', letters='äöüßÄÖÜ',
                lvname=r'\b(?:[Ll]ettisch|Lettland)', strip=r'(der|die|das|ein|eine|sich)'),
     'ru': dict(hun=CACHE + '/ru/ru_RU', main='Главное:', quotes='«»„“', letters='',
-               lvname=r'[Лл]атыш|[Лл]атви', strip=r'(?!)', badquotes='”"‘’‚', script='cyr'),
+               lvname=r'[Лл]атыш|[Лл]атви', strip=r'(?!)', badquotes='”"‘’‚', script='cyr', main_lower=True),
+    'uk': dict(hun=CACHE + '/uk/uk_UA', main='Головна думка:', quotes='«»„“', letters='',
+               lvname=r'[Лл]атис|[Лл]атві', strip=r'(?!)', badquotes='”"‘‚', script='cyr', main_lower=True,
+               foreign='ыэъёЫЭЪЁ', apos='’'),
 }
 CYR = re.compile('[\u0400-\u04FF]'); LAT = re.compile('[A-Za-z\u00C0-\u024F]')
 
@@ -187,6 +194,9 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 R('E', f'comparison[{i}].example ES daļa mainīta: {es_part(x.get("example", ""))[0]!r}')
         if not c['explanation'][0].startswith(cfg['main']):
             R('E', f'explanation[0] nesākas ar „{cfg["main"]}”')
+        elif cfg.get('main_lower') and re.match(r'\s*[^\W\d_]', c['explanation'][0][len(cfg['main']):]) \
+                and c['explanation'][0][len(cfg['main']):].lstrip()[:1].isupper():
+            R('W', f'explanation[0]: pēc „{cfg["main"]}” lielais burts (jābūt mazajam, ja nav īpašvārds)')
         # 2. teksti
         S = spanish_tokens(c)
         T = dict(texts(c)); LT = dict(texts(L))
@@ -218,6 +228,12 @@ def check_file(l, path, cfg, SP, ES, G, report):
                        and not re.search(r'-' + re.escape(w) + r'\b', t)  # -ito, -mente (piedēkļi)
                        and w not in set(toks(lt))]  # burtiski no LV (mijas ie/ue/zc, kļūdainās formas, zilbes)
                 if lat: R('W', f'{k}: latīņu burtiem, bet nav spāņu vārds {lat}')
+            if cfg.get('foreign'):
+                fw = [w for w in toks(t) if CYR.search(w) and set(w) & set(cfg['foreign'])]
+                if fw: R('E', f'{k}: citas valodas burti ({cfg["foreign"]}) {fw}')
+            if cfg.get('apos'):
+                ba = re.findall(r"[\u0400-\u04FF]['\u02BC][\u0400-\u04FF]", t)
+                if ba: R('W', f'{k}: apostrofs jābūt {cfg["apos"]} {ba}')
             if re.search(cfg['lvname'], t): R('W', f'{k}: min latviešu valodu: {t[:80]}')
             if re.search(r'\b(\w+) \1\b', t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
             if len(lt) >= 25 and not (0.5 <= len(t) / len(lt) <= 2.0):
