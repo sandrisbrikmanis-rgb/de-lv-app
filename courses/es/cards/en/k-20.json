@@ -38,11 +38,11 @@
    },
    {
     "es": "Iremos, independientemente del tiempo que haga.",
-    "lv": "We'll go regardless of the weather."
+    "lv": "We’ll go regardless of the weather."
    },
    {
     "es": "Trabaja como autónomo desde hace años.",
-    "lv": "He's been self-employed for years."
+    "lv": "He’s been self-employed for years."
    }
   ],
   "comparison": [
@@ -54,12 +54,12 @@
    {
     "word": "autónomo",
     "meaning": "autonomous; self-employed",
-    "example": "Es una región autónoma. – It's an autonomous region."
+    "example": "Es una región autónoma. – It’s an autonomous region."
    },
    {
     "word": "libre",
     "meaning": "free",
-    "example": "Soy libre de decidir. – I'm free to decide."
+    "example": "Soy libre de decidir. – I’m free to decide."
    }
   ],
   "tip": [
@@ -157,7 +157,11 @@
        "autónomo"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "self-employed"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -249,7 +253,7 @@
   "explanation": [
    "Main idea: Use estar empatado when the score is level: Los dos equipos están empatados. Use estar because it describes the score at a specific time.",
    "The forms are empatado, empatada, empatados, empatadas. To draw is empatar and a draw is el empate: un empate a uno (1:1).",
-   "For someone who hasn't decided, use estar indeciso: Todavía estoy indeciso. To win is ganar and to lose is perder."
+   "For someone who hasn’t decided, use estar indeciso: Todavía estoy indeciso. To win is ganar and to lose is perder."
   ],
   "examples": [
    {
@@ -270,7 +274,7 @@
    },
    {
     "es": "Todavía estoy indeciso, no sé qué elegir.",
-    "lv": "I still haven't decided. I don't know which to choose."
+    "lv": "I still haven’t decided. I don’t know which to choose."
    }
   ],
   "comparison": [
@@ -282,7 +286,7 @@
    {
     "word": "indeciso",
     "meaning": "undecided; indecisive",
-    "example": "Es una persona muy indecisa. – She's very indecisive."
+    "example": "Es una persona muy indecisa. – She’s very indecisive."
    },
    {
     "word": "ganar",
@@ -387,7 +391,11 @@
        "indeciso"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "haven’t decided"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -487,12 +495,12 @@
   "explanation": [
    "Main idea: Use increíble for something unbelievable: una historia increíble. Before a clause, use es increíble que + subjuntivo: Es increíble que todavía no haya llegado.",
    "The form is the same in both genders and the plural is increíbles. As an exclamation, use ¡Increíble! In conversation you can also say ¡No me lo puedo creer!",
-   "Use the subjuntivo after parece mentira que (it's hard to believe that…) and es raro que. Informally, alucinante means “amazing”."
+   "Use the subjuntivo after parece mentira que (it’s hard to believe that…) and es raro que. Informally, alucinante means “amazing”."
   ],
   "examples": [
    {
     "es": "Es increíble que hayas aprobado sin estudiar.",
-    "lv": "It's unbelievable you passed without studying."
+    "lv": "It’s unbelievable you passed without studying."
    },
    {
     "es": "Hemos visto un paisaje increíble.",
@@ -500,11 +508,11 @@
    },
    {
     "es": "Parece mentira que ya sea diciembre.",
-    "lv": "It's hard to believe it's already December."
+    "lv": "It’s hard to believe it’s already December."
    },
    {
     "es": "¡No me lo puedo creer! ¡Hemos ganado!",
-    "lv": "I can't believe it! We won!"
+    "lv": "I can’t believe it! We won!"
    },
    {
     "es": "El concierto fue alucinante.",
@@ -515,22 +523,22 @@
    {
     "word": "parece mentira",
     "meaning": "hard to believe",
-    "example": "Parece mentira que tenga cuarenta años. – It's hard to believe he's forty."
+    "example": "Parece mentira que tenga cuarenta años. – It’s hard to believe he’s forty."
    },
    {
     "word": "asombroso",
     "meaning": "amazing",
-    "example": "Es un resultado asombroso. – It's an amazing result."
+    "example": "Es un resultado asombroso. – It’s an amazing result."
    },
    {
     "word": "alucinante",
     "meaning": "amazing (informal)",
-    "example": "¡Es alucinante! – That's incredible!"
+    "example": "¡Es alucinante! – That’s incredible!"
    }
   ],
   "tip": [
    "To say “Incredible!”, use ¡Increíble!",
-   "For “It's hard to believe that…”, use Parece mentira que + subjuntivo."
+   "For “It’s hard to believe that…”, use Parece mentira que + subjuntivo."
   ],
   "important": [
    "After es increíble, use que haya llegado and avoid es increíble que ha llegado.",
@@ -614,7 +622,7 @@
      },
      "lv": {
       "purple": [
-       "can't believe it"
+       "can’t believe it"
       ]
      }
     },
@@ -624,7 +632,11 @@
        "alucinante"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "amazing"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -718,13 +730,13 @@
   ],
   "explanation": [
    "Main idea: Use innecesario for unnecessary or needless things: un gasto innecesario. Before a clause, use es innecesario que + subjuntivo: Es innecesario que vengas tan pronto.",
-   "The forms are innecesario, innecesaria, innecesarios, innecesarias. Write two n's: in + necesario.",
+   "The forms are innecesario, innecesaria, innecesarios, innecesarias. Write two n’s: in + necesario.",
    "In conversation, no hace falta que is more common: No hace falta que vengas. To be surplus is sobrar: Sobran dos sillas."
   ],
   "examples": [
    {
     "es": "Es innecesario que me lo repitas.",
-    "lv": "There's no need to repeat it to me."
+    "lv": "There’s no need to repeat it to me."
    },
    {
     "es": "Fue un riesgo innecesario.",
@@ -732,7 +744,7 @@
    },
    {
     "es": "No hace falta que traigas nada.",
-    "lv": "You don't need to bring anything."
+    "lv": "You don’t need to bring anything."
    },
    {
     "es": "Evita las compras innecesarias.",
@@ -740,28 +752,28 @@
    },
    {
     "es": "Aquí sobra una silla.",
-    "lv": "There's a spare chair here."
+    "lv": "There’s a spare chair here."
    }
   ],
   "comparison": [
    {
     "word": "no hace falta",
-    "meaning": "there's no need",
-    "example": "No hace falta que me esperes. – You don't need to wait for me."
+    "meaning": "there’s no need",
+    "example": "No hace falta que me esperes. – You don’t need to wait for me."
    },
    {
     "word": "sobrar",
     "meaning": "to be left over",
-    "example": "Sobra comida. – There's food left over."
+    "example": "Sobra comida. – There’s food left over."
    },
    {
     "word": "inútil",
     "meaning": "pointless",
-    "example": "Es inútil discutir. – There's no point in arguing."
+    "example": "Es inútil discutir. – There’s no point in arguing."
    }
   ],
   "tip": [
-   "To say there's no need, use No hace falta que + subjuntivo.",
+   "To say there’s no need, use No hace falta que + subjuntivo.",
    "An unnecessary expense is un gasto innecesario."
   ],
   "important": [
@@ -830,7 +842,7 @@
      },
      "lv": {
       "purple": [
-       "don't need"
+       "don’t need"
       ]
      }
     },
@@ -852,7 +864,11 @@
        "sobra"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "spare"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -864,7 +880,7 @@
      },
      "meaning": {
       "purple": [
-       "there's no need"
+       "there’s no need"
       ]
      }
     },
@@ -899,7 +915,7 @@
       "No hace falta"
      ],
      "purple": [
-      "there's no need"
+      "there’s no need"
      ]
     },
     {
@@ -949,7 +965,7 @@
    "divertir"
   ],
   "explanation": [
-   "Main idea: Use entretener for entertaining or keeping someone occupied: El payaso entretiene a los niños. It also means to hold someone up: No te entretengo más (I won't keep you any longer).",
+   "Main idea: Use entretener for entertaining or keeping someone occupied: El payaso entretiene a los niños. It also means to hold someone up: No te entretengo más (I won’t keep you any longer).",
    "It follows tener: entretengo, entretienes, entretiene, indefinido entretuve, entretuvo, futuro entretendré, and subjuntivo que entretenga.",
    "The verb entretenerse means to amuse yourself or get held up: Me entretuve hablando. To chat is charlar or conversar. Entertainment is el entretenimiento."
   ],
@@ -960,7 +976,7 @@
    },
    {
     "es": "Bueno, no te entretengo más.",
-    "lv": "All right, I won't keep you any longer."
+    "lv": "All right, I won’t keep you any longer."
    },
    {
     "es": "Me entretuve en una tienda y perdí el autobús.",
@@ -989,11 +1005,11 @@
    {
     "word": "el entretenimiento",
     "meaning": "entertainment",
-    "example": "Es puro entretenimiento. – It's pure entertainment."
+    "example": "Es puro entretenimiento. – It’s pure entertainment."
    }
   ],
   "tip": [
-   "To say you won't keep someone any longer, use No te entretengo más.",
+   "To say you won’t keep someone any longer, use No te entretengo más.",
    "To chat, use charlar or conversar."
   ],
   "important": [
@@ -1090,7 +1106,11 @@
        "charlando"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "chatted"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -1201,11 +1221,11 @@
    },
    {
     "es": "No distingo entre estos dos colores.",
-    "lv": "I can't tell these two colours apart."
+    "lv": "I can’t tell these two colours apart."
    },
    {
     "es": "¿Cuál es la diferencia entre los dos?",
-    "lv": "What's the difference between the two?"
+    "lv": "What’s the difference between the two?"
    }
   ],
   "comparison": [
@@ -1217,12 +1237,12 @@
    {
     "word": "diferenciarse",
     "meaning": "to differ",
-    "example": "Se diferencia por el color. – It's different in colour."
+    "example": "Se diferencia por el color. – It’s different in colour."
    },
    {
     "word": "la diferencia",
     "meaning": "difference",
-    "example": "No veo la diferencia. – I can't see the difference."
+    "example": "No veo la diferencia. – I can’t see the difference."
    }
   ],
   "tip": [
@@ -1311,7 +1331,12 @@
        "distingo"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "tell",
+       "apart"
+      ]
+     }
     },
     {
      "es": {
@@ -1319,7 +1344,11 @@
        "diferencia"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "difference"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -1407,7 +1436,7 @@
   ],
   "explanation": [
    "Main idea: Use la investigación for a police or court investigation or for scientific research: La policía abrió una investigación.",
-   "It's feminine and the plural is las investigaciones, with no accent on the o. To investigate or research is investigar.",
+   "It’s feminine and the plural is las investigaciones, with no accent on the o. To investigate or research is investigar.",
    "A medical examination is el reconocimiento médico or la revisión. Tests are los análisis."
   ],
   "examples": [
@@ -1436,17 +1465,17 @@
    {
     "word": "el estudio",
     "meaning": "study; research",
-    "example": "Es un estudio reciente. – It's a recent study."
+    "example": "Es un estudio reciente. – It’s a recent study."
    },
    {
     "word": "el reconocimiento médico",
     "meaning": "medical examination",
-    "example": "Hay un reconocimiento médico anual. – There's an annual medical check-up."
+    "example": "Hay un reconocimiento médico anual. – There’s an annual medical check-up."
    },
    {
     "word": "la encuesta",
     "meaning": "survey",
-    "example": "Es una encuesta de opinión. – It's an opinion poll."
+    "example": "Es una encuesta de opinión. – It’s an opinion poll."
    }
   ],
   "tip": [
@@ -1454,7 +1483,7 @@
    "A medical check-up is una revisión médica."
   ],
   "important": [
-   "Use revisión or reconocimiento for a doctor's examination and investigación for an investigation.",
+   "Use revisión or reconocimiento for a doctor’s examination and investigación for an investigation.",
    "Write the plural investigaciones without an accent."
   ],
   "sectionAccents": {
@@ -1534,7 +1563,11 @@
        "revisión"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "check-up"
+      ]
+     }
     },
     {
      "es": {
@@ -1542,7 +1575,11 @@
        "análisis"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "tests"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -1635,14 +1672,14 @@
    "enfermo"
   ],
   "explanation": [
-   "Main idea: Use estar indispuesto for feeling unwell temporarily: Estoy indispuesto y no iré a trabajar. It's polite and formal.",
+   "Main idea: Use estar indispuesto for feeling unwell temporarily: Estoy indispuesto y no iré a trabajar. It’s polite and formal.",
    "The forms are indispuesto, indispuesta, indispuestos, indispuestas. Always use estar for this temporary state.",
    "Everyday alternatives are encontrarse mal and sentirse mal. In Spain, estar malo is conversational. Ill is enfermo."
   ],
   "examples": [
    {
     "es": "El director está indispuesto y no vendrá hoy.",
-    "lv": "The director is unwell and won't be in today."
+    "lv": "The director is unwell and won’t be in today."
    },
    {
     "es": "Se sintió indispuesta durante la cena.",
@@ -1650,7 +1687,7 @@
    },
    {
     "es": "Me encuentro mal, me voy a casa.",
-    "lv": "I feel unwell, so I'm going home."
+    "lv": "I feel unwell, so I’m going home."
    },
    {
     "es": "El niño está malo, tiene fiebre.",
@@ -1658,7 +1695,7 @@
    },
    {
     "es": "Lleva una semana enfermo.",
-    "lv": "He's been ill for a week."
+    "lv": "He’s been ill for a week."
    }
   ],
   "comparison": [
@@ -1670,12 +1707,12 @@
    {
     "word": "estar malo",
     "meaning": "to be ill (informal)",
-    "example": "Hoy estoy malo. – I'm ill today."
+    "example": "Hoy estoy malo. – I’m ill today."
    },
    {
     "word": "enfermo",
     "meaning": "ill",
-    "example": "Está enfermo de gripe. – He's got the flu."
+    "example": "Está enfermo de gripe. – He’s got the flu."
    }
   ],
   "tip": [
@@ -1887,7 +1924,7 @@
    },
    {
     "es": "He quedado con Marta para cenar.",
-    "lv": "I've arranged to have dinner with Marta."
+    "lv": "I’ve arranged to have dinner with Marta."
    },
    {
     "es": "Llegaron a un acuerdo.",
@@ -1903,7 +1940,7 @@
    {
     "word": "acordarse de",
     "meaning": "to remember",
-    "example": "No me acuerdo. – I don't remember."
+    "example": "No me acuerdo. – I don’t remember."
    },
    {
     "word": "el acuerdo",
@@ -1983,7 +2020,11 @@
        "acuerdas"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "remember"
+      ]
+     }
     },
     {
      "es": {
@@ -2110,7 +2151,7 @@
   ],
   "explanation": [
    "Main idea: Use modificar for amending or modifying a document, law or plan: Hay que modificar el contrato. In everyday speech, use cambiar.",
-   "It's regular, with c → qu before e: modifiqué, que modifique. An amendment is la modificación.",
+   "It’s regular, with c → qu before e: modifiqué, que modifique. An amendment is la modificación.",
    "For a change, often undesirable, use alterar: El calor altera los alimentos. To renovate a house, use reformar. To transform is transformar."
   ],
   "examples": [
@@ -2128,18 +2169,18 @@
    },
    {
     "es": "Estamos reformando la cocina.",
-    "lv": "We're renovating the kitchen."
+    "lv": "We’re renovating the kitchen."
    },
    {
     "es": "No alteres el orden de las hojas.",
-    "lv": "Don't change the order of the pages."
+    "lv": "Don’t change the order of the pages."
    }
   ],
   "comparison": [
    {
     "word": "cambiar",
     "meaning": "to change",
-    "example": "He cambiado de idea. – I've changed my mind."
+    "example": "He cambiado de idea. – I’ve changed my mind."
    },
    {
     "word": "alterar",
@@ -2230,7 +2271,11 @@
        "reformando"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "renovating"
+      ]
+     }
     },
     {
      "es": {
@@ -2356,7 +2401,7 @@
    },
    {
     "es": "Es miembro de una asociación de vecinos.",
-    "lv": "He's a member of the residents' association."
+    "lv": "He’s a member of the residents’ association."
    },
    {
     "es": "La federación de fútbol ha cambiado las normas.",
@@ -2367,7 +2412,7 @@
    {
     "word": "la venda",
     "meaning": "bandage",
-    "example": "Es una venda elástica. – It's an elastic bandage."
+    "example": "Es una venda elástica. – It’s an elastic bandage."
    },
    {
     "word": "la tirita",
@@ -2377,12 +2422,12 @@
    {
     "word": "la federación",
     "meaning": "federation; union",
-    "example": "Es la federación de tenis. – It's a tennis federation."
+    "example": "Es la federación de tenis. – It’s a tennis federation."
    }
   ],
   "tip": [
    "A plaster is la tirita.",
-   "A residents' association is asociación de vecinos."
+   "A residents’ association is asociación de vecinos."
   ],
   "important": [
    "The noun vendaje is masculine and asociación is feminine.",
@@ -2463,7 +2508,11 @@
        "tirita"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "plaster"
+      ]
+     }
     },
     {
      "es": {
@@ -2484,7 +2533,11 @@
        "federación"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "federation"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -2584,7 +2637,7 @@
   ],
   "explanation": [
    "Main idea: Use propagarse when fire, disease or rumours spread: El fuego se propagó rápidamente. Use se when the subject spreads by itself.",
-   "It's regular, with g → gu before e: que se propague. Without se, propagar means to spread something: propagar rumores.",
+   "It’s regular, with g → gu before e: que se propague. Without se, propagar means to spread something: propagar rumores.",
    "To disseminate information is difundir, to infect someone is contagiar and to spread out is extenderse."
   ],
   "examples": [
@@ -2598,7 +2651,7 @@
    },
    {
     "es": "Alguien está propagando mentiras sobre él.",
-    "lv": "Someone's spreading lies about him."
+    "lv": "Someone’s spreading lies about him."
    },
    {
     "es": "La noticia se difundió por las redes.",
@@ -2613,7 +2666,7 @@
    {
     "word": "difundir",
     "meaning": "to spread (news)",
-    "example": "Difunden el vídeo. – They're sharing the video."
+    "example": "Difunden el vídeo. – They’re sharing the video."
    },
    {
     "word": "contagiar",
@@ -2721,7 +2774,11 @@
        "contagiado"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "gave"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -2808,7 +2865,7 @@
   ],
   "explanation": [
    "Main idea: Use quemar for burning something: Quemaron las hojas secas. Use quemarse when you burn yourself or food burns: Me quemé con el horno.",
-   "It's regular: quemo, quemas, quema, and indefinido quemé. A burn is la quemadura.",
+   "It’s regular: quemo, quemas, quema, and indefinido quemé. A burn is la quemadura.",
    "Use “se me…” for an accident: Se me ha quemado el arroz (I burnt the rice). To be burning is arder. To get sunburnt, use quemarse con el sol."
   ],
   "examples": [
@@ -2830,7 +2887,7 @@
    },
    {
     "es": "Tiene una quemadura en el brazo.",
-    "lv": "He's got a burn on his arm."
+    "lv": "He’s got a burn on his arm."
    }
   ],
   "comparison": [
@@ -2842,7 +2899,7 @@
    {
     "word": "la quemadura",
     "meaning": "burn",
-    "example": "Es una quemadura leve. – It's a minor burn."
+    "example": "Es una quemadura leve. – It’s a minor burn."
    },
    {
     "word": "incendiar",
@@ -3050,13 +3107,13 @@
   ],
   "explanation": [
    "Main idea: Use estropear for spoiling plans, the mood or an object: La lluvia estropeó el día de playa.",
-   "It's regular. Food goes off with se echa a perder or se estropea. To rot is pudrirse.",
+   "It’s regular. Food goes off with se echa a perder or se estropea. To rot is pudrirse.",
    "To spoil the fun is aguar la fiesta. To spoil a child is malcriar. To ruin completely is arruinar."
   ],
   "examples": [
    {
     "es": "No le cuentes el final, que le estropeas la película.",
-    "lv": "Don't tell him the ending. You'll spoil the film for him."
+    "lv": "Don’t tell him the ending. You’ll spoil the film for him."
    },
    {
     "es": "La humedad ha estropeado los libros.",
@@ -3064,7 +3121,7 @@
    },
    {
     "es": "Si no la metes en la nevera, la carne se echa a perder.",
-    "lv": "If you don't put the meat in the fridge, it'll go off."
+    "lv": "If you don’t put the meat in the fridge, it’ll go off."
    },
    {
     "es": "Siento aguar la fiesta, pero tengo que irme.",
@@ -3089,7 +3146,7 @@
    {
     "word": "malcriar",
     "meaning": "to spoil a child",
-    "example": "Es un niño malcriado. – That's a spoilt child."
+    "example": "Es un niño malcriado. – That’s a spoilt child."
    }
   ],
   "tip": [
@@ -3182,7 +3239,11 @@
        "malcrían"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "spoil"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -3280,7 +3341,7 @@
    },
    {
     "es": "Persigo un objetivo muy claro.",
-    "lv": "I'm pursuing a very clear goal."
+    "lv": "I’m pursuing a very clear goal."
    },
    {
     "es": "Esa idea me persigue desde hace días.",
@@ -3295,7 +3356,7 @@
    {
     "word": "seguir",
     "meaning": "to follow",
-    "example": "Te sigo en la moto. – I'll follow you on my motorbike."
+    "example": "Te sigo en la moto. – I’ll follow you on my motorbike."
    },
    {
     "word": "acosar",
@@ -3408,7 +3469,11 @@
        "Sigo"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "watch"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -3510,8 +3575,8 @@
    "actuar"
   ],
   "explanation": [
-   "Main idea: Use comportarse to mean behave: Se comportó muy bien. It's more formal than portarse.",
-   "It's regular and takes se. Without se, comportar can mean to entail consequences: Este trabajo comporta muchos riesgos. It is equivalent to conllevar.",
+   "Main idea: Use comportarse to mean behave: Se comportó muy bien. It’s more formal than portarse.",
+   "It’s regular and takes se. Without se, comportar can mean to entail consequences: Este trabajo comporta muchos riesgos. It is equivalent to conllevar.",
    "Behaviour is el comportamiento or la conducta. To act is actuar: Actuó con prudencia."
   ],
   "examples": [
@@ -3521,7 +3586,7 @@
    },
    {
     "es": "No sé por qué te comportas así.",
-    "lv": "I don't know why you're behaving like that."
+    "lv": "I don’t know why you’re behaving like that."
    },
    {
     "es": "El coche se comporta bien en la nieve.",
@@ -3550,7 +3615,7 @@
    {
     "word": "la conducta",
     "meaning": "behaviour",
-    "example": "Es una conducta ejemplar. – That's exemplary behaviour."
+    "example": "Es una conducta ejemplar. – That’s exemplary behaviour."
    }
   ],
   "tip": [
@@ -3753,7 +3818,7 @@
   ],
   "explanation": [
    "Main idea: Use la relación for a relationship: Tengo buena relación con mis vecinos. A romantic relationship is una relación (de pareja).",
-   "It's feminine and the plural is las relaciones, with no accent. In relation to is en relación con. To link is relacionar.",
+   "It’s feminine and the plural is las relaciones, with no accent. In relation to is en relación con. To link is relacionar.",
    "A proportion is la proporción. In comparison with is en comparación con. A brief affair is una aventura."
   ],
   "examples": [
@@ -3763,7 +3828,7 @@
    },
    {
     "es": "Llevan tres años de relación.",
-    "lv": "They've been together for three years."
+    "lv": "They’ve been together for three years."
    },
    {
     "es": "No veo la relación entre las dos cosas.",
@@ -3775,14 +3840,14 @@
    },
    {
     "es": "Es caro en comparación con otros.",
-    "lv": "It's expensive compared with others."
+    "lv": "It’s expensive compared with others."
    }
   ],
   "comparison": [
    {
     "word": "la proporción",
     "meaning": "proportion",
-    "example": "En proporción, es poco. – Proportionally, it's a small amount."
+    "example": "En proporción, es poco. – Proportionally, it’s a small amount."
    },
    {
     "word": "el vínculo",
@@ -3895,7 +3960,11 @@
        "en comparación con"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "compared with"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -3989,7 +4058,7 @@
   "explanation": [
    "Main idea: Use impedir for preventing, blocking or stopping something: La nieve impidió el paso. With a clause, use impedir que + subjuntivo: Nadie te impide que vayas.",
    "The stem changes from e to i: impido, impides, impide, impedimos, impedís, impiden, indefinido impidió, impidieron, gerundio impidiendo, and subjuntivo que impida.",
-   "It's often used with an infinitive: El ruido me impide dormir. To avoid or prevent is evitar. To forbid is prohibir. An obstacle is el impedimento."
+   "It’s often used with an infinitive: El ruido me impide dormir. To avoid or prevent is evitar. To forbid is prohibir. An obstacle is el impedimento."
   ],
   "examples": [
    {
@@ -4027,7 +4096,7 @@
    {
     "word": "el impedimento",
     "meaning": "obstacle",
-    "example": "Es un impedimento serio. – It's a significant obstacle."
+    "example": "Es un impedimento serio. – It’s a significant obstacle."
    }
   ],
   "tip": [
@@ -4228,11 +4297,11 @@
    },
    {
     "es": "Trabajo en una editorial de libros infantiles.",
-    "lv": "I work at a children's book publisher."
+    "lv": "I work at a children’s book publisher."
    },
    {
     "es": "El editorial de hoy critica al Gobierno.",
-    "lv": "Today's editorial criticises the government."
+    "lv": "Today’s editorial criticises the government."
    },
    {
     "es": "El editor revisó el texto.",
@@ -4247,7 +4316,7 @@
    {
     "word": "el editorial",
     "meaning": "editorial",
-    "example": "Leí el editorial del periódico. – I read the newspaper's editorial."
+    "example": "Leí el editorial del periódico. – I read the newspaper’s editorial."
    },
    {
     "word": "el editor",
@@ -4257,7 +4326,7 @@
    {
     "word": "la cometa",
     "meaning": "kite (toy)",
-    "example": "Es una cometa de colores. – It's a colourful kite."
+    "example": "Es una cometa de colores. – It’s a colourful kite."
    }
   ],
   "tip": [
@@ -4333,7 +4402,11 @@
        "editorial"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "editorial"
+      ]
+     }
     },
     {
      "es": {
@@ -4341,7 +4414,11 @@
        "editor"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "editor"
+      ]
+     }
     },
     {
      "es": {
@@ -4349,7 +4426,11 @@
        "cometa"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "kite"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -4446,7 +4527,7 @@
   ],
   "explanation": [
    "Main idea: Use confiar en for relying on someone or something: Puedes confiar en mí. Use en for who or what you rely on.",
-   "In everyday speech, use contar con for counting on someone: Cuento contigo (I'm counting on you). The stem of contar changes from o to ue: cuento, cuentas.",
+   "In everyday speech, use contar con for counting on someone: Cuento contigo (I’m counting on you). The stem of contar changes from o to ue: cuento, cuentas.",
    "Use confiar en que for hoping or trusting that something will happen: Confío en que todo salga bien, often with the subjuntivo. To depend on is depender de."
   ],
   "examples": [
@@ -4460,15 +4541,15 @@
    },
    {
     "es": "Confío en que lleguen a tiempo.",
-    "lv": "I hope they'll arrive on time."
+    "lv": "I hope they’ll arrive on time."
    },
    {
     "es": "No dependas de los demás.",
-    "lv": "Don't rely on others."
+    "lv": "Don’t rely on others."
    },
    {
     "es": "Cuento con tu ayuda.",
-    "lv": "I'm counting on your help."
+    "lv": "I’m counting on your help."
    }
   ],
   "comparison": [
@@ -4480,7 +4561,7 @@
    {
     "word": "fiarse de",
     "meaning": "to trust",
-    "example": "No me fío. – I don't trust them."
+    "example": "No me fío. – I don’t trust them."
    },
    {
     "word": "depender de",
@@ -4699,11 +4780,11 @@
    },
    {
     "es": "Aplacé la cita con el dentista.",
-    "lv": "I postponed my dentist's appointment."
+    "lv": "I postponed my dentist’s appointment."
    },
    {
     "es": "He extraviado las llaves en algún sitio.",
-    "lv": "I've mislaid my keys and can't find them."
+    "lv": "I’ve mislaid my keys and can’t find them."
    }
   ],
   "comparison": [
@@ -4827,7 +4908,11 @@
        "extraviado"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "mislaid"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -4925,7 +5010,7 @@
    "ofender"
   ],
   "explanation": [
-   "Main idea: Use herir for injuring someone: Hirieron a dos policías. It also means to hurt someone's feelings: Sus palabras me hirieron.",
+   "Main idea: Use herir for injuring someone: Hirieron a dos policías. It also means to hurt someone’s feelings: Sus palabras me hirieron.",
    "The stem changes from e to ie or i: hiero, hieres, hiere, herimos, herís, hieren, indefinido hirió, hirieron, gerundio hiriendo, and subjuntivo que hiera.",
    "An injured person is el herido and a wound is la herida. For a sports injury, use lesionarse: Se lesionó la rodilla. To hurt yourself, use hacerse daño."
   ],
@@ -4940,7 +5025,7 @@
    },
    {
     "es": "No quería herir tus sentimientos.",
-    "lv": "I didn't mean to hurt your feelings."
+    "lv": "I didn’t mean to hurt your feelings."
    },
    {
     "es": "Se lesionó en el último partido.",
@@ -4948,7 +5033,7 @@
    },
    {
     "es": "Me he hecho daño en la espalda.",
-    "lv": "I've hurt my back."
+    "lv": "I’ve hurt my back."
    }
   ],
   "comparison": [
@@ -4965,11 +5050,11 @@
    {
     "word": "ofender",
     "meaning": "to offend",
-    "example": "No te ofendas. – Don't take offence."
+    "example": "No te ofendas. – Don’t take offence."
    }
   ],
   "tip": [
-   "To hurt someone's feelings, use herir los sentimientos.",
+   "To hurt someone’s feelings, use herir los sentimientos.",
    "Injured people are los heridos."
   ],
   "important": [
@@ -5183,7 +5268,7 @@
    },
    {
     "es": "Tengo un compromiso y no puedo ir.",
-    "lv": "I have other commitments and can't come."
+    "lv": "I have other commitments and can’t come."
    }
   ],
   "comparison": [
@@ -5195,12 +5280,12 @@
    {
     "word": "el compromiso",
     "meaning": "engagement; commitment",
-    "example": "Es un gran compromiso. – It's a big responsibility."
+    "example": "Es un gran compromiso. – It’s a big responsibility."
    },
    {
     "word": "casarse",
     "meaning": "to get married",
-    "example": "Se casan en mayo. – They're getting married in May."
+    "example": "Se casan en mayo. – They’re getting married in May."
    }
   ],
   "tip": [
@@ -5399,8 +5484,8 @@
   ],
   "explanation": [
    "Main idea: Use evitar to mean avoid or prevent: Evito las horas punta. Before a clause, use evitar que + subjuntivo: Evita que el agua entre en el aparato.",
-   "It's regular. Use an infinitive for something you avoid doing: Evito comer tarde. Unavoidable is inevitable.",
-   "When you can't help something, say No lo puedo evitar. To escape from is escapar de and to dodge a blow is esquivar."
+   "It’s regular. Use an infinitive for something you avoid doing: Evito comer tarde. Unavoidable is inevitable.",
+   "When you can’t help something, say No lo puedo evitar. To escape from is escapar de and to dodge a blow is esquivar."
   ],
   "examples": [
    {
@@ -5417,7 +5502,7 @@
    },
    {
     "es": "Lo siento, no lo puedo evitar.",
-    "lv": "Sorry, I can't help it."
+    "lv": "Sorry, I can’t help it."
    },
    {
     "es": "El accidente era inevitable.",
@@ -5438,12 +5523,12 @@
    {
     "word": "inevitable",
     "meaning": "unavoidable",
-    "example": "Es inevitable. – It's unavoidable."
+    "example": "Es inevitable. – It’s unavoidable."
    }
   ],
   "tip": [
    "To prevent something happening, use para evitar que + subjuntivo.",
-   "To say you can't help it, use No lo puedo evitar."
+   "To say you can’t help it, use No lo puedo evitar."
   ],
   "important": [
    "After evitar que, use the subjuntivo: que entren.",
@@ -5528,7 +5613,7 @@
      },
      "lv": {
       "purple": [
-       "can't help it"
+       "can’t help it"
       ]
      }
     },
@@ -5645,7 +5730,7 @@
   "examples": [
    {
     "es": "Nos vamos de viaje a Italia en agosto.",
-    "lv": "We're going on a trip to Italy in August."
+    "lv": "We’re going on a trip to Italy in August."
    },
    {
     "es": "Mis padres están de viaje esta semana.",
@@ -5673,12 +5758,12 @@
    {
     "word": "estar de viaje",
     "meaning": "to be away on a trip",
-    "example": "Está de viaje. – He's away on a trip."
+    "example": "Está de viaje. – He’s away on a trip."
    },
    {
     "word": "irse de vacaciones",
     "meaning": "to go on holiday",
-    "example": "Nos vamos de vacaciones. – We're going on holiday."
+    "example": "Nos vamos de vacaciones. – We’re going on holiday."
    }
   ],
   "tip": [
@@ -5765,7 +5850,11 @@
        "viajar"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "travelling"
+      ]
+     }
     },
     {
      "es": {
@@ -5895,7 +5984,7 @@
    },
    {
     "es": "Te aseguro que no lo sabía.",
-    "lv": "I assure you I didn't know."
+    "lv": "I assure you I didn’t know."
    }
   ],
   "comparison": [
@@ -5912,7 +6001,7 @@
    {
     "word": "la aseguradora",
     "meaning": "insurer",
-    "example": "Cambié de aseguradora. – I've changed insurers."
+    "example": "Cambié de aseguradora. – I’ve changed insurers."
    }
   ],
   "tip": [
@@ -6023,7 +6112,11 @@
        "aseguro"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "assure"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -6137,7 +6230,7 @@
    },
    {
     "es": "Nos hemos asegurado contra robos.",
-    "lv": "We've insured ourselves against theft."
+    "lv": "We’ve insured ourselves against theft."
    },
    {
     "es": "¿Has comprobado la hora del tren?",
@@ -6345,7 +6438,7 @@
   ],
   "explanation": [
    "Main idea: Use abastecer for supplying water, food or goods: Este embalse abastece de agua a la ciudad. Introduce the supplies with de.",
-   "It's irregular only before o and a: abastezco, subjuntivo que abastezca. Other forms are regular: abastece, abasteció.",
+   "It’s irregular only before o and a: abastezco, subjuntivo que abastezca. Other forms are regular: abastece, abasteció.",
    "The supply is el abastecimiento. The formal verb for supplying is suministrar. To care for someone is cuidar a alguien."
   ],
   "examples": [
@@ -6388,7 +6481,7 @@
    }
   ],
   "tip": [
-   "Use de for what's supplied: abastecer de agua.",
+   "Use de for what’s supplied: abastecer de agua.",
    "Water supply is abastecimiento de agua."
   ],
   "important": [
@@ -6576,7 +6669,7 @@
    "suministro"
   ],
   "explanation": [
-   "Main idea: Use abastecerse for stocking up: Nos abastecemos de leña para el invierno. Use de for what you're stocking up on.",
+   "Main idea: Use abastecerse for stocking up: Nos abastecemos de leña para el invierno. Use de for what you’re stocking up on.",
    "It follows abastecer: me abastezco, te abasteces, se abastece, and subjuntivo que me abastezca.",
    "The formal alternative is proveerse de. In conversation, use hacer la compra (do the shopping) and llenar la despensa (stock the pantry)."
   ],
@@ -6595,7 +6688,7 @@
    },
    {
     "es": "Los sábados hacemos la compra para toda la semana.",
-    "lv": "We do the week's shopping on Saturdays."
+    "lv": "We do the week’s shopping on Saturdays."
    },
    {
     "es": "Hay que llenar la despensa antes de Navidad.",
@@ -6694,7 +6787,7 @@
      },
      "lv": {
       "purple": [
-       "do the week's shopping"
+       "do the week’s shopping"
       ]
      }
     },
@@ -6824,7 +6917,7 @@
    },
    {
     "es": "Sube el volumen, no oigo nada.",
-    "lv": "Turn it up. I can't hear a thing."
+    "lv": "Turn it up. I can’t hear a thing."
    }
   ],
   "comparison": [
@@ -7035,7 +7128,7 @@
    },
    {
     "es": "Mañana defiendo mi tesis doctoral.",
-    "lv": "I'm defending my doctoral thesis tomorrow."
+    "lv": "I’m defending my doctoral thesis tomorrow."
    },
    {
     "es": "El abogado defendió muy bien a su cliente.",
@@ -7043,7 +7136,7 @@
    },
    {
     "es": "No hace falta que me defiendas.",
-    "lv": "You don't have to defend me."
+    "lv": "You don’t have to defend me."
    },
    {
     "es": "Juega en la defensa del equipo.",
@@ -7059,7 +7152,7 @@
    {
     "word": "la defensa",
     "meaning": "defence",
-    "example": "Es la mejor defensa. – That's the best defence."
+    "example": "Es la mejor defensa. – That’s the best defence."
    },
    {
     "word": "atacar",
@@ -7272,11 +7365,11 @@
    },
    {
     "es": "Hace un curso para aprender a defenderse.",
-    "lv": "She's taking a course to learn to defend herself."
+    "lv": "She’s taking a course to learn to defend herself."
    },
    {
     "es": "No hablo bien alemán, pero me defiendo.",
-    "lv": "I don't speak German well, but I get by."
+    "lv": "I don’t speak German well, but I get by."
    },
    {
     "es": "Se defiende bien en la cocina.",
@@ -7291,7 +7384,7 @@
    {
     "word": "arreglárselas",
     "meaning": "to manage; to get by",
-    "example": "Ya me las arreglaré. – I'll manage somehow."
+    "example": "Ya me las arreglaré. – I’ll manage somehow."
    },
    {
     "word": "protegerse",
@@ -7301,7 +7394,7 @@
    {
     "word": "rendirse",
     "meaning": "to give up",
-    "example": "No se rindió. – He didn't give up."
+    "example": "No se rindió. – He didn’t give up."
    }
   ],
   "tip": [
@@ -7492,7 +7585,7 @@
   ],
   "explanation": [
    "Main idea: Use llevarse bien con alguien for getting on well with someone: Me llevo bien con mis compañeros. Use con for the other person.",
-   "The verb llevar is regular: me llevo, te llevas, se llevan. The opposite is llevarse mal: Se llevan fatal (they can't stand each other).",
+   "The verb llevar is regular: me llevo, te llevas, se llevan. The opposite is llevarse mal: Se llevan fatal (they can’t stand each other).",
    "To like someone, use caer bien: Tu amiga me cae bien. In conversation, you can also say entenderse or hacer buenas migas."
   ],
   "examples": [
@@ -7502,7 +7595,7 @@
    },
    {
     "es": "Los dos hermanos se llevan muy mal.",
-    "lv": "The two brothers don't get on at all."
+    "lv": "The two brothers don’t get on at all."
    },
    {
     "es": "El perro y el gato se llevan bien.",
@@ -7521,7 +7614,7 @@
    {
     "word": "caer bien",
     "meaning": "to like someone",
-    "example": "Me cae mal. – I don't like him."
+    "example": "Me cae mal. – I don’t like him."
    },
    {
     "word": "entenderse",
@@ -7588,7 +7681,7 @@
      },
      "lv": {
       "purple": [
-       "don't get on"
+       "don’t get on"
       ]
      }
     },
@@ -7610,7 +7703,11 @@
        "cae muy bien"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "really like"
+      ]
+     }
     },
     {
      "es": {},
@@ -7699,7 +7796,7 @@
   ],
   "explanation": [
    "Main idea: Use representar for representing someone or something: Representa a su país en los Juegos. It also means depict or stand for: ¿Qué representa este cuadro?",
-   "It's regular. A representative is el representante or la representante. To perform a play, use representar una obra.",
+   "It’s regular. A representative is el representante or la representante. To perform a play, use representar una obra.",
    "To cover for an absent colleague, use sustituir: Hoy sustituyo a la profesora."
   ],
   "examples": [
@@ -7709,7 +7806,7 @@
    },
    {
     "es": "Ella representará a España en el festival.",
-    "lv": "She'll represent Spain at the festival."
+    "lv": "She’ll represent Spain at the festival."
    },
    {
     "es": "Este símbolo representa la paz.",
@@ -7717,23 +7814,23 @@
    },
    {
     "es": "Esta semana sustituyo a mi jefe.",
-    "lv": "I'm covering for my boss this week."
+    "lv": "I’m covering for my boss this week."
    },
    {
     "es": "Habla con el representante de la empresa.",
-    "lv": "Speak to the company's representative."
+    "lv": "Speak to the company’s representative."
    }
   ],
   "comparison": [
    {
     "word": "sustituir",
     "meaning": "to stand in for; to replace",
-    "example": "Sustituye al profesor enfermo. – He's standing in for the teacher who's ill."
+    "example": "Sustituye al profesor enfermo. – He’s standing in for the teacher who’s ill."
    },
    {
     "word": "el representante",
     "meaning": "representative",
-    "example": "Es el representante de ventas. – He's a sales representative."
+    "example": "Es el representante de ventas. – He’s a sales representative."
    },
    {
     "word": "significar",
@@ -7821,7 +7918,11 @@
        "sustituyo"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "covering for"
+      ]
+     }
     },
     {
      "es": {
@@ -7934,11 +8035,11 @@
   "examples": [
    {
     "es": "Tengo parientes en Argentina.",
-    "lv": "I've got relatives in Argentina."
+    "lv": "I’ve got relatives in Argentina."
    },
    {
     "es": "Es un pariente lejano de mi madre.",
-    "lv": "He's a distant relative of Mum's."
+    "lv": "He’s a distant relative of Mum’s."
    },
    {
     "es": "En Navidad vienen todos los familiares.",
@@ -7967,7 +8068,7 @@
    {
     "word": "la familia",
     "meaning": "family",
-    "example": "Tengo una familia grande. – I've got a big family."
+    "example": "Tengo una familia grande. – I’ve got a big family."
    }
   ],
   "tip": [
@@ -8061,7 +8162,11 @@
        "padres"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "parents"
+      ]
+     }
     },
     {
      "es": {
@@ -8169,7 +8274,7 @@
   ],
   "explanation": [
    "Main idea: Use confundir for mixing one thing up with another: Lo confundí con su hermano. Use con for the other person or thing.",
-   "It's regular. Use confundirse for making a mistake or getting something mixed up: Me confundí de calle (I got the wrong street). Confusion or a misunderstanding is la confusión and unclear is confuso.",
+   "It’s regular. Use confundirse for making a mistake or getting something mixed up: Me confundí de calle (I got the wrong street). Confusion or a misunderstanding is la confusión and unclear is confuso.",
    "To make a mistake is equivocarse. To confuse someone is confundir a alguien: Me confunden tantas instrucciones."
   ],
   "examples": [
@@ -8179,11 +8284,11 @@
    },
    {
     "es": "No confundas la sal con el azúcar.",
-    "lv": "Don't confuse salt with sugar."
+    "lv": "Don’t confuse salt with sugar."
    },
    {
     "es": "Perdón, me he confundido de mesa.",
-    "lv": "Sorry, I've got the wrong table."
+    "lv": "Sorry, I’ve got the wrong table."
    },
    {
     "es": "Hubo mucha confusión con los horarios.",
@@ -8398,13 +8503,13 @@
   ],
   "explanation": [
    "Main idea: Use renunciar a for giving something up: Renunció al premio. Use a for what you give up.",
-   "It's regular. With an infinitive: Renuncié a viajar este año. Renunciation or resignation is la renuncia.",
+   "It’s regular. With an infinitive: Renuncié a viajar este año. Renunciation or resignation is la renuncia.",
    "To do without, use prescindir de: No puedo prescindir del coche. To stop doing something, use dejar de."
   ],
   "examples": [
    {
     "es": "No pienso renunciar a mis sueños.",
-    "lv": "I'm not giving up on my dreams."
+    "lv": "I’m not giving up on my dreams."
    },
    {
     "es": "Renunció a la herencia de su tío.",
@@ -8412,15 +8517,15 @@
    },
    {
     "es": "Este año he renunciado a las vacaciones.",
-    "lv": "I've given up my holiday this year."
+    "lv": "I’ve given up my holiday this year."
    },
    {
     "es": "No puedo prescindir del café por la mañana.",
-    "lv": "I can't do without coffee in the morning."
+    "lv": "I can’t do without coffee in the morning."
    },
    {
     "es": "He dejado de fumar.",
-    "lv": "I've given up smoking."
+    "lv": "I’ve given up smoking."
    }
   ],
   "comparison": [
@@ -8642,11 +8747,11 @@
    },
    {
     "es": "Quiero que me demuestres que es verdad.",
-    "lv": "I want you to prove to me that it's true."
+    "lv": "I want you to prove to me that it’s true."
    },
    {
     "es": "Te enseño las fotos del viaje.",
-    "lv": "I'll show you the photos from the trip."
+    "lv": "I’ll show you the photos from the trip."
    }
   ],
   "comparison": [
@@ -8658,7 +8763,7 @@
    {
     "word": "probar",
     "meaning": "to prove; to try",
-    "example": "No pueden probar nada. – They can't prove anything."
+    "example": "No pueden probar nada. – They can’t prove anything."
    },
    {
     "word": "la demostración",
@@ -8763,7 +8868,11 @@
        "enseño"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "show"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -8859,7 +8968,7 @@
   "explanation": [
    "Main idea: Use existente for “existing”: los edificios existentes. For something available or free to use, say disponible: La sala está disponible esta tarde.",
    "Use disponible with estar for availability at a given moment: ¿Está disponible el señor López? Both adjectives have the same form in both genders.",
-   "In everyday speech, use hay for “there is”: ¿Hay leche? To ask what's left, use quedar: ¿Quedan entradas? Sold out is agotado."
+   "In everyday speech, use hay for “there is”: ¿Hay leche? To ask what’s left, use quedar: ¿Quedan entradas? Sold out is agotado."
   ],
   "examples": [
    {
@@ -8868,7 +8977,7 @@
    },
    {
     "es": "La habitación estará disponible a partir de las dos.",
-    "lv": "The room will be available from two o'clock."
+    "lv": "The room will be available from two o’clock."
    },
    {
     "es": "Lo siento, el doctor no está disponible ahora.",
@@ -8892,7 +9001,7 @@
    {
     "word": "quedar",
     "meaning": "to be left",
-    "example": "No queda pan. – There's no bread left."
+    "example": "No queda pan. – There’s no bread left."
    },
    {
     "word": "agotado",
@@ -8990,7 +9099,11 @@
        "Quedan"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "left"
+      ]
+     }
     },
     {
      "es": {
@@ -8998,7 +9111,11 @@
        "agotado"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "sold out"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -9104,8 +9221,8 @@
    "se me ocurrió"
   ],
   "explanation": [
-   "Main idea: Use ocurrir to mean happen or occur: Esto ocurre muy pocas veces. It's more formal than pasar.",
-   "It's regular and often used in the third person: ocurre, ocurrió. The verb suceder is similar.",
+   "Main idea: Use ocurrir to mean happen or occur: Esto ocurre muy pocas veces. It’s more formal than pasar.",
+   "It’s regular and often used in the third person: ocurre, ocurrió. The verb suceder is similar.",
    "To appear in a text or film, use aparecer: Esta palabra aparece dos veces. To seem is parecer: Me parece raro."
   ],
   "examples": [
@@ -9123,18 +9240,18 @@
    },
    {
     "es": "Este nombre no aparece en la lista.",
-    "lv": "This word isn't on the list."
+    "lv": "This word isn’t on the list."
    },
    {
     "es": "Me parece que tienes razón.",
-    "lv": "I think you're right."
+    "lv": "I think you’re right."
    }
   ],
   "comparison": [
    {
     "word": "pasar",
     "meaning": "to happen (informal)",
-    "example": "¿Qué te pasa? – What's going on with you?"
+    "example": "¿Qué te pasa? – What’s going on with you?"
    },
    {
     "word": "suceder",
@@ -9230,7 +9347,11 @@
        "aparece"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "isn’t on"
+      ]
+     }
     },
     {
      "es": {
@@ -9238,7 +9359,11 @@
        "parece"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "I think"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -9349,7 +9474,7 @@
    },
    {
     "es": "Según la previsión, mañana lloverá.",
-    "lv": "According to the forecast, it'll rain tomorrow."
+    "lv": "According to the forecast, it’ll rain tomorrow."
    },
    {
     "es": "Los expertos prevén una subida de precios.",
@@ -9360,7 +9485,7 @@
    {
     "word": "planear",
     "meaning": "to plan",
-    "example": "Planeamos un viaje. – We're planning a trip."
+    "example": "Planeamos un viaje. – We’re planning a trip."
    },
    {
     "word": "la previsión",
@@ -9571,11 +9696,11 @@
    },
    {
     "es": "Compramos entradas para la función de las ocho.",
-    "lv": "We bought tickets for the eight o'clock performance."
+    "lv": "We bought tickets for the eight o’clock performance."
    },
    {
     "es": "No tengo ni idea de dónde está.",
-    "lv": "I've no idea where he is."
+    "lv": "I’ve no idea where he is."
    },
    {
     "es": "Tenía otra idea de la ciudad.",
@@ -9702,7 +9827,11 @@
        "presentaciones"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "introductions"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -9815,18 +9944,18 @@
    },
    {
     "es": "Prefiero que me lo digas a la cara.",
-    "lv": "I'd rather you told me to my face."
+    "lv": "I’d rather you told me to my face."
    },
    {
     "es": "Es mi canción preferida.",
-    "lv": "That's my favourite song."
+    "lv": "That’s my favourite song."
    }
   ],
   "comparison": [
    {
     "word": "más bien",
     "meaning": "rather",
-    "example": "Es más bien tímido. – He's rather shy."
+    "example": "Es más bien tímido. – He’s rather shy."
    },
    {
     "word": "favorito",
@@ -9836,12 +9965,12 @@
    {
     "word": "la preferencia",
     "meaning": "preference",
-    "example": "No tengo ninguna preferencia. – I don't mind."
+    "example": "No tengo ninguna preferencia. – I don’t mind."
    }
   ],
   "tip": [
    "To prefer A to B, use preferir A a B.",
-   "For “I'd rather you…”, use Prefiero que + subjuntivo."
+   "For “I’d rather you…”, use Prefiero que + subjuntivo."
   ],
   "important": [
    "Say prefiero el té al café. Use a and avoid que for this comparison.",
@@ -10029,13 +10158,13 @@
   ],
   "explanation": [
    "Main idea: Use la guardia for watch or duty: hacer guardia (stand guard). To be on duty, use estar de guardia: El médico está de guardia esta noche.",
-   "A duty pharmacy is la farmacia de guardia. Spain's la Guardia Civil is a police force with military status. A person who guards or polices is el guardia or la guardia.",
+   "A duty pharmacy is la farmacia de guardia. Spain’s la Guardia Civil is a police force with military status. A person who guards or polices is el guardia or la guardia.",
    "A security guard is el vigilante or el guardia de seguridad. To be on your guard, use estar en guardia."
   ],
   "examples": [
    {
     "es": "¿Dónde está la farmacia de guardia?",
-    "lv": "Where's the duty pharmacy?"
+    "lv": "Where’s the duty pharmacy?"
    },
    {
     "es": "Mi hermana está de guardia en el hospital.",
@@ -10063,12 +10192,12 @@
    {
     "word": "el turno",
     "meaning": "shift",
-    "example": "Tengo turno de noche. – I'm on the night shift."
+    "example": "Tengo turno de noche. – I’m on the night shift."
    },
    {
     "word": "la vigilancia",
     "meaning": "surveillance",
-    "example": "Hay vigilancia las veinticuatro horas. – There's round-the-clock surveillance."
+    "example": "Hay vigilancia las veinticuatro horas. – There’s round-the-clock surveillance."
    }
   ],
   "tip": [
@@ -10290,7 +10419,7 @@
   ],
   "explanation": [
    "Main idea: To be awake, use estar despierto: A las seis ya estaba despierto. Use estar because it describes a state.",
-   "To stay awake by someone's sickbed, use velar: Veló a su madre toda la noche. To watch or look after is vigilar: Vigila que nadie entre.",
+   "To stay awake by someone’s sickbed, use velar: Veló a su madre toda la noche. To watch or look after is vigilar: Vigila que nadie entre.",
    "To stay up late is trasnochar. To be unable to sleep is no poder dormir and insomnia is el insomnio."
   ],
   "examples": [
@@ -10308,11 +10437,11 @@
    },
    {
     "es": "No me gusta trasnochar.",
-    "lv": "I don't like going to bed late."
+    "lv": "I don’t like going to bed late."
    },
    {
     "es": "Últimamente tengo insomnio.",
-    "lv": "I've had insomnia lately."
+    "lv": "I’ve had insomnia lately."
    }
   ],
   "comparison": [
@@ -10403,7 +10532,11 @@
        "vigila"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "guards"
+      ]
+     }
     },
     {
      "es": {
@@ -10411,7 +10544,11 @@
        "trasnochar"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "going to bed late"
+      ]
+     }
     },
     {
      "es": {
@@ -10419,7 +10556,11 @@
        "insomnio"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "insomnia"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -10517,7 +10658,7 @@
    "armarse"
   ],
   "explanation": [
-   "Main idea: Use el arma for a weapon. It's feminine, with el or un in the singular because it begins with stressed a: el arma, un arma.",
+   "Main idea: Use el arma for a weapon. It’s feminine, with el or un in the singular because it begins with stressed a: el arma, un arma.",
    "Other forms stay feminine: el arma cargada, esta arma, las armas. If an adjective intervenes, use la: la única arma.",
    "A bladed weapon is arma blanca and a firearm is arma de fuego. To arm yourself is armarse and the army is el ejército."
   ],
@@ -10792,7 +10933,7 @@
    {
     "word": "entrar en calor",
     "meaning": "to warm up",
-    "example": "Ya he entrado en calor. – I've warmed up now."
+    "example": "Ya he entrado en calor. – I’ve warmed up now."
    },
    {
     "word": "abrigarse",
@@ -11004,7 +11145,7 @@
    },
    {
     "es": "Ni siquiera me dio las gracias.",
-    "lv": "He didn't even thank me."
+    "lv": "He didn’t even thank me."
    },
    {
     "es": "¿Vas a pagar tú? ¡Ni hablar!",
@@ -11012,19 +11153,19 @@
    },
    {
     "es": "No me gusta el frío. Ni a mí.",
-    "lv": "I don't like the cold. Me neither."
+    "lv": "I don’t like the cold. Me neither."
    }
   ],
   "comparison": [
    {
     "word": "tampoco",
     "meaning": "me neither; not either",
-    "example": "Yo tampoco lo sé. – I don't know either."
+    "example": "Yo tampoco lo sé. – I don’t know either."
    },
    {
     "word": "ni siquiera",
     "meaning": "not even",
-    "example": "Ni siquiera lo intentó. – He didn't even try."
+    "example": "Ni siquiera lo intentó. – He didn’t even try."
    },
    {
     "word": "o… o",
@@ -11268,7 +11409,7 @@
    {
     "word": "negar",
     "meaning": "to deny",
-    "example": "No lo niego. – I don't deny it."
+    "example": "No lo niego. – I don’t deny it."
    },
    {
     "word": "rechazar",
@@ -11366,7 +11507,11 @@
        "Negó"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "denied"
+      ]
+     }
     },
     {
      "es": {
@@ -11474,7 +11619,7 @@
   ],
   "explanation": [
    "Main idea: Use la ola for a sea wave: Hoy hay olas muy grandes. A heatwave is ola de calor and a cold snap is ola de frío.",
-   "It's feminine and the plural is las olas. Write it without h. The word hola means hello.",
+   "It’s feminine and the plural is las olas. Write it without h. The word hola means hello.",
    "In physics or radio, use la onda: onda de radio. For a sudden surge of people or complaints, use la oleada."
   ],
   "examples": [
@@ -11503,7 +11648,7 @@
    {
     "word": "la onda",
     "meaning": "wave (physics or radio)",
-    "example": "Son ondas de radio. – They're radio waves."
+    "example": "Son ondas de radio. – They’re radio waves."
    },
    {
     "word": "la oleada",
@@ -11603,7 +11748,11 @@
        "onda"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "wave"
+      ]
+     }
     },
     {
      "es": {

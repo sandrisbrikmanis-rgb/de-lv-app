@@ -20,7 +20,7 @@
    "asciende"
   ],
   "explanation": [
-   "Main idea: Use descender for going down, falling or decreasing: Las temperaturas descienden por la noche. It's more formal than the everyday bajar.",
+   "Main idea: Use descender for going down, falling or decreasing: Las temperaturas descienden por la noche. It’s more formal than the everyday bajar.",
    "In the presente, e → ie: desciendo, desciendes, desciende, descendemos, descendéis, descienden, and in the subjuntivo, que descienda. The indefinido is regular: descendió.",
    "A fall or descent is el descenso. A descendant is el descendiente: Es descendiente de italianos."
   ],
@@ -39,7 +39,7 @@
    },
    {
     "es": "Es descendiente de una familia gallega.",
-    "lv": "He's descended from a Galician family."
+    "lv": "He’s descended from a Galician family."
    },
    {
     "es": "Bajamos por la escalera.",
@@ -60,7 +60,7 @@
    {
     "word": "caer",
     "meaning": "to fall",
-    "example": "Cae la nieve. – It's snowing."
+    "example": "Cae la nieve. – It’s snowing."
    }
   ],
   "tip": [
@@ -147,7 +147,11 @@
        "descendiente"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "descended"
+      ]
+     }
     },
     {
      "es": {
@@ -278,7 +282,7 @@
    },
    {
     "es": "Hervía de rabia, pero no dijo nada.",
-    "lv": "He was boiling with rage but didn't say anything."
+    "lv": "He was boiling with rage but didn’t say anything."
    }
   ],
   "comparison": [
@@ -719,8 +723,8 @@
   ],
   "explanation": [
    "Main idea: Use el asiento for a seat: el asiento del coche, un asiento junto a la ventana.",
-   "It's masculine and the plural is los asientos. The polite expression Tome asiento means “Take a seat”. A front or rear seat is asiento delantero or asiento trasero.",
-   "An organisation's headquarters is la sede: La sede está en Madrid. A chair is la silla."
+   "It’s masculine and the plural is los asientos. The polite expression Tome asiento means “Take a seat”. A front or rear seat is asiento delantero or asiento trasero.",
+   "An organisation’s headquarters is la sede: La sede está en Madrid. A chair is la silla."
   ],
   "examples": [
    {
@@ -741,7 +745,7 @@
    },
    {
     "es": "La sede de la empresa está en Bilbao.",
-    "lv": "The company's headquarters are in Bilbao."
+    "lv": "The company’s headquarters are in Bilbao."
    }
   ],
   "comparison": [
@@ -758,7 +762,7 @@
    {
     "word": "la sede",
     "meaning": "headquarters; seat",
-    "example": "Es la sede del Gobierno. – It's the seat of government."
+    "example": "Es la sede del Gobierno. – It’s the seat of government."
    }
   ],
   "tip": [
@@ -766,7 +770,7 @@
    "A window seat is asiento de ventanilla."
   ],
   "important": [
-   "Use sede for a company's headquarters and asiento for a seat.",
+   "Use sede for a company’s headquarters and asiento for a seat.",
    "For the number of places left, use plazas: No quedan plazas."
   ],
   "sectionAccents": {
@@ -864,7 +868,11 @@
        "sede"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "headquarters"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -964,8 +972,8 @@
   ],
   "explanation": [
    "Main idea: Use preocuparse to mean worry. What you worry about usually follows por: Me preocupo por ti.",
-   "It's regular and takes se. The phrase preocuparse de can also mean to make sure: Se preocupa de que no falte nada. Use the subjuntivo after que.",
-   "To calm down is tranquilizarse. To say “Don't worry!”, use ¡No te preocupes!"
+   "It’s regular and takes se. The phrase preocuparse de can also mean to make sure: Se preocupa de que no falte nada. Use the subjuntivo after que.",
+   "To calm down is tranquilizarse. To say “Don’t worry!”, use ¡No te preocupes!"
   ],
   "examples": [
    {
@@ -974,11 +982,11 @@
    },
    {
     "es": "No te preocupes por el dinero.",
-    "lv": "Don't worry about money."
+    "lv": "Don’t worry about money."
    },
    {
     "es": "Nos preocupamos mucho cuando no llamaste.",
-    "lv": "We were really worried when you didn't ring."
+    "lv": "We were really worried when you didn’t ring."
    },
    {
     "es": "Él se preocupa de que los niños coman bien.",
@@ -986,14 +994,14 @@
    },
    {
     "es": "Tranquila, no pasa nada.",
-    "lv": "Relax, nothing's happening."
+    "lv": "Relax, nothing’s happening."
    }
   ],
   "comparison": [
    {
     "word": "preocupar",
     "meaning": "to worry someone (like gustar)",
-    "example": "Nos preocupa el examen. – We're worried about the exam."
+    "example": "Nos preocupa el examen. – We’re worried about the exam."
    },
    {
     "word": "tranquilizarse",
@@ -1003,12 +1011,12 @@
    {
     "word": "inquietarse",
     "meaning": "to worry",
-    "example": "No hay que inquietarse. – There's no need to worry."
+    "example": "No hay que inquietarse. – There’s no need to worry."
    }
   ],
   "tip": [
    "Use por for what you worry about: preocuparse por alguien.",
-   "To say “Don't worry!”, use ¡No te preocupes!"
+   "To say “Don’t worry!”, use ¡No te preocupes!"
   ],
   "important": [
    "To make sure something happens, use preocuparse de que + subjuntivo.",
@@ -1208,24 +1216,24 @@
    },
    {
     "es": "En cuanto termine, te aviso.",
-    "lv": "I'll let you know as soon as I finish."
+    "lv": "I’ll let you know as soon as I finish."
    }
   ],
   "comparison": [
    {
     "word": "además de",
     "meaning": "besides; in addition",
-    "example": "Además de guapo, es listo. – He's not only good-looking but clever too."
+    "example": "Además de guapo, es listo. – He’s not only good-looking but clever too."
    },
    {
     "word": "también",
     "meaning": "also; too",
-    "example": "Yo también voy. – I'll go too."
+    "example": "Yo también voy. – I’ll go too."
    },
    {
     "word": "en cuanto",
     "meaning": "as soon as",
-    "example": "En cuanto llegue, te llamo. – I'll ring you as soon as I arrive."
+    "example": "En cuanto llegue, te llamo. – I’ll ring you as soon as I arrive."
    }
   ],
   "tip": [
@@ -1322,7 +1330,11 @@
        "En cuanto"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "as soon as"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -1644,7 +1656,7 @@
   ],
   "explanation": [
    "Main idea: Use la tensión for tension between people or countries, or nervous tension: Hay mucha tensión en la oficina.",
-   "It's feminine and the plural is las tensiones. In electricity it means voltage: alta tensión (high voltage). In Spain it also means blood pressure in conversation.",
+   "It’s feminine and the plural is las tensiones. In electricity it means voltage: alta tensión (high voltage). In Spain it also means blood pressure in conversation.",
    "The suspense in a film or book is often el suspense or la intriga: una película de suspense. Excitement is la emoción."
   ],
   "examples": [
@@ -1658,7 +1670,7 @@
    },
    {
     "es": "La película tiene mucho suspense.",
-    "lv": "There's a lot of suspense in the film."
+    "lv": "There’s a lot of suspense in the film."
    },
    {
     "es": "Esperamos el resultado con mucha emoción.",
@@ -1673,17 +1685,17 @@
    {
     "word": "el estrés",
     "meaning": "mental stress",
-    "example": "Tengo mucho estrés. – I'm under a lot of stress."
+    "example": "Tengo mucho estrés. – I’m under a lot of stress."
    },
    {
     "word": "el suspense",
     "meaning": "suspense (in a film or book)",
-    "example": "Es una novela de suspense. – It's a thriller."
+    "example": "Es una novela de suspense. – It’s a thriller."
    },
    {
     "word": "el voltaje",
     "meaning": "voltage",
-    "example": "¿Qué voltaje tiene? – What's the voltage?"
+    "example": "¿Qué voltaje tiene? – What’s the voltage?"
    }
   ],
   "tip": [
@@ -1768,7 +1780,11 @@
        "emoción"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "excitement"
+      ]
+     }
     },
     {
      "es": {
@@ -1877,7 +1893,7 @@
   ],
   "explanation": [
    "Main idea: Use bloquear for blocking something or barring the way: Un camión bloquea la calle. It also applies to a card, phone or account: He bloqueado la tarjeta.",
-   "It's regular. To unblock something, use desbloquear. With se it means to jam or freeze: Se me ha bloqueado el móvil.",
+   "It’s regular. To unblock something, use desbloquear. With se it means to jam or freeze: Se me ha bloqueado el móvil.",
    "To close a street to traffic, use cortar: Han cortado la calle. To suspend a player, use sancionar."
   ],
   "examples": [
@@ -1924,7 +1940,7 @@
    "To say your computer froze, use Se me ha bloqueado el ordenador."
   ],
   "important": [
-   "In the first person of the indefinido, write bloqueé with two e's.",
+   "In the first person of the indefinido, write bloqueé with two e’s.",
    "To close a street, use cortar la calle."
   ],
   "sectionAccents": {
@@ -1999,7 +2015,11 @@
        "cortan"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "closed"
+      ]
+     }
     },
     {
      "es": {
@@ -2007,7 +2027,11 @@
        "sancionaron"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "banned"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -2102,7 +2126,7 @@
   ],
   "explanation": [
    "Main idea: Use la punta for a tip or point: la punta del lápiz, la punta de la nariz. On tiptoe is de puntillas.",
-   "It's feminine. In Spain, rush hour is la hora punta and cutting-edge technology is tecnología punta. On the tip of your tongue is en la punta de la lengua.",
+   "It’s feminine. In Spain, rush hour is la hora punta and cutting-edge technology is tecnología punta. On the tip of your tongue is en la punta de la lengua.",
    "A mountain summit is la cima or la cumbre. Lace is el encaje. To say “Great!” in conversation, use ¡Genial!"
   ],
   "examples": [
@@ -2112,15 +2136,15 @@
    },
    {
     "es": "Lo tengo en la punta de la lengua.",
-    "lv": "It's on the tip of my tongue."
+    "lv": "It’s on the tip of my tongue."
    },
    {
     "es": "Evita salir en hora punta.",
-    "lv": "Don't set off in rush hour."
+    "lv": "Don’t set off in rush hour."
    },
    {
     "es": "Entré de puntillas para no despertarlo.",
-    "lv": "I came in on tiptoe so I wouldn't wake him."
+    "lv": "I came in on tiptoe so I wouldn’t wake him."
    },
    {
     "es": "Llegamos a la cima a mediodía.",
@@ -2251,7 +2275,11 @@
        "cima"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "summit"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -2349,7 +2377,7 @@
   ],
   "explanation": [
    "Main idea: Use salpicar to mean splash: El coche me salpicó al pasar. Use de or con for what splashes onto someone: Me salpicó de barro.",
-   "It's regular, with c → qu before e: salpiqué, que salpique. Splashes are las salpicaduras.",
+   "It’s regular, with c → qu before e: salpiqué, que salpique. Splashes are las salpicaduras.",
    "To spray plants or use an aerosol, use rociar. A jet of water is el chorro. To give an injection, use poner una inyección."
   ],
   "examples": [
@@ -2363,7 +2391,7 @@
    },
    {
     "es": "No salpiques, que mojas el suelo.",
-    "lv": "Don't splash. You're getting the floor wet."
+    "lv": "Don’t splash. You’re getting the floor wet."
    },
    {
     "es": "Rocía las plantas con agua.",
@@ -2383,7 +2411,7 @@
    {
     "word": "mojar",
     "meaning": "to get wet",
-    "example": "No mojes el libro. – Don't get the book wet."
+    "example": "No mojes el libro. – Don’t get the book wet."
    },
    {
     "word": "el chorro",
@@ -2472,7 +2500,11 @@
        "Rocía"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "Spray"
+      ]
+     }
     },
     {
      "es": {
@@ -2480,7 +2512,11 @@
        "inyección"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "injection"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -2571,7 +2607,7 @@
   ],
   "explanation": [
    "Main idea: Use el salto for a jump: dar un salto (to jump). In sport, salto de longitud is long jump and salto de altura is high jump.",
-   "It's masculine and the plural is los saltos. To jump is saltar. In one leap is de un salto.",
+   "It’s masculine and the plural is los saltos. To jump is saltar. In one leap is de un salto.",
    "A crack in glass or a cup is la grieta or la raja. A waterfall is salto de agua or la cascada."
   ],
   "examples": [
@@ -2589,7 +2625,7 @@
    },
    {
     "es": "La taza tiene una grieta.",
-    "lv": "There's a crack in the cup."
+    "lv": "There’s a crack in the cup."
    },
    {
     "es": "Los niños saltan en la cama.",
@@ -2610,7 +2646,7 @@
    {
     "word": "la grieta",
     "meaning": "crack",
-    "example": "Hay una grieta en la pared. – There's a crack in the wall."
+    "example": "Hay una grieta en la pared. – There’s a crack in the wall."
    }
   ],
   "tip": [
@@ -2706,7 +2742,11 @@
        "grieta"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "crack"
+      ]
+     }
     },
     {
      "es": {
@@ -2822,7 +2862,7 @@
   ],
   "explanation": [
    "Main idea: Use proceder de for origins: Este queso procede de Asturias. Introduce the source with de.",
-   "It's regular. Origin is la procedencia. Use procedente de for a train or plane from somewhere: el tren procedente de Sevilla.",
+   "It’s regular. Origin is la procedencia. Use procedente de for a train or plane from somewhere: el tren procedente de Sevilla.",
    "Formally, proceder a + infinitive means to proceed to do something: Procedemos a votar. In conversation, use ser de or venir de for origins."
   ],
   "examples": [
@@ -2840,7 +2880,7 @@
    },
    {
     "es": "A continuación procedemos a votar.",
-    "lv": "We'll now proceed to the vote."
+    "lv": "We’ll now proceed to the vote."
    },
    {
     "es": "Mis abuelos son de un pueblo de Cuenca.",
@@ -2856,7 +2896,7 @@
    {
     "word": "la procedencia",
     "meaning": "origin",
-    "example": "Es un producto de procedencia local. – It's a locally sourced product."
+    "example": "Es un producto de procedencia local. – It’s a locally sourced product."
    },
    {
     "word": "originarse",
@@ -3059,7 +3099,7 @@
   ],
   "explanation": [
    "Main idea: Use fortalecer for strengthening something: El deporte fortalece los músculos. With se it means to grow stronger.",
-   "It's irregular only before o and a: fortalezco, subjuntivo que fortalezca. Other forms are regular: fortaleces, fortaleció.",
+   "It’s irregular only before o and a: fortalezco, subjuntivo que fortalezca. Other forms are regular: fortaleces, fortaleció.",
    "To reinforce a structure or increase security, use reforzar (o → ue: refuerzo). Strong is fuerte and strength is la fuerza."
   ],
   "examples": [
@@ -3077,7 +3117,7 @@
    },
    {
     "es": "Es importante que el niño fortalezca los músculos.",
-    "lv": "It's important for the child to strengthen their muscles."
+    "lv": "It’s important for the child to strengthen their muscles."
    },
    {
     "es": "Han reforzado la seguridad en el aeropuerto.",
@@ -3093,7 +3133,7 @@
    {
     "word": "fuerte",
     "meaning": "strong",
-    "example": "Es muy fuerte. – He's very strong."
+    "example": "Es muy fuerte. – He’s very strong."
    },
    {
     "word": "debilitar",
@@ -3194,7 +3234,11 @@
        "reforzado"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "stepped up"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -3318,7 +3362,7 @@
    {
     "word": "el rotulador",
     "meaning": "felt-tip pen",
-    "example": "Son rotuladores de colores. – They're coloured felt-tips."
+    "example": "Son rotuladores de colores. – They’re coloured felt-tips."
    },
    {
     "word": "el portaminas",
@@ -3650,7 +3694,11 @@
        "Fundó"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "founded"
+      ]
+     }
     },
     {
      "es": {
@@ -3659,7 +3707,12 @@
        "Donó"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "donated",
+       "foundation"
+      ]
+     }
     },
     {
      "es": {
@@ -3667,7 +3720,11 @@
        "institución"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "institution"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -3768,7 +3825,7 @@
   ],
   "explanation": [
    "Main idea: Use amamantar to mean breastfeed a child: Amamanta a su bebé. In conversation, use dar el pecho or dar de mamar.",
-   "It's regular. Breastfeeding is la lactancia: la lactancia materna. A feeding bottle is el biberón.",
+   "It’s regular. Breastfeeding is la lactancia: la lactancia materna. A feeding bottle is el biberón.",
    "To quench thirst, use calmar la sed. To stop bleeding, use detener la hemorragia."
   ],
   "examples": [
@@ -3797,7 +3854,7 @@
    {
     "word": "dar el pecho",
     "meaning": "to breastfeed",
-    "example": "Todavía le da el pecho. – She's still breastfeeding."
+    "example": "Todavía le da el pecho. – She’s still breastfeeding."
    },
    {
     "word": "el biberón",
@@ -3879,7 +3936,11 @@
        "biberón"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "bottle"
+      ]
+     }
     },
     {
      "es": {
@@ -3900,7 +3961,11 @@
        "calmar"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "quench my thirst"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -4137,7 +4202,11 @@
        "Suspiró"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "sighed"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -4250,7 +4319,7 @@
    },
    {
     "es": "Cuidado, no tropieces con los cables.",
-    "lv": "Careful you don't trip over the cables."
+    "lv": "Careful you don’t trip over the cables."
    },
    {
     "es": "Ayer tropecé con tu hermano en el mercado.",
@@ -4258,7 +4327,7 @@
    },
    {
     "es": "Hemos tropezado con varios problemas.",
-    "lv": "We've run into a few problems."
+    "lv": "We’ve run into a few problems."
    },
    {
     "es": "Resbalé en el hielo.",
@@ -4380,7 +4449,11 @@
        "Resbalé"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "slipped"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -4600,7 +4673,11 @@
        "estiro"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "stretch"
+      ]
+     }
     },
     {
      "es": {
@@ -4708,7 +4785,7 @@
   ],
   "explanation": [
    "Main idea: Use suprimir to mean delete, remove or abolish: Han suprimido dos párrafos del texto. It is formal.",
-   "It's regular. For crossing something out with a line, use tachar: Tacha la palabra incorrecta. To erase is borrar.",
+   "It’s regular. For crossing something out with a line, use tachar: Tacha la palabra incorrecta. To erase is borrar.",
    "To cancel a flight or event, use cancelar or suspender. To paint a wall is pintar."
   ],
   "examples": [
@@ -4730,7 +4807,7 @@
    },
    {
     "es": "Este fin de semana pintamos la cocina.",
-    "lv": "We're painting the kitchen this weekend."
+    "lv": "We’re painting the kitchen this weekend."
    }
   ],
   "comparison": [
@@ -4834,7 +4911,11 @@
        "Cancelaron"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "cancelled"
+      ]
+     }
     },
     {
      "es": {
@@ -4842,7 +4923,11 @@
        "pintamos"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "painting"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -4956,7 +5041,7 @@
    },
    {
     "es": "No discutas con tu padre.",
-    "lv": "Don't argue with your dad."
+    "lv": "Don’t argue with your dad."
    },
    {
     "es": "Se pelearon en la calle.",
@@ -4972,7 +5057,7 @@
    {
     "word": "regañar",
     "meaning": "to tell off",
-    "example": "No me regañes. – Don't tell me off."
+    "example": "No me regañes. – Don’t tell me off."
    },
    {
     "word": "pelearse",
@@ -5074,7 +5159,11 @@
        "pelearon"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "had a fight"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -5177,7 +5266,7 @@
   "examples": [
    {
     "es": "No toques los cables, hay corriente.",
-    "lv": "Don't touch the wires. They're live."
+    "lv": "Don’t touch the wires. They’re live."
    },
    {
     "es": "Este mes la factura de la luz es muy alta.",
@@ -5185,7 +5274,7 @@
    },
    {
     "es": "Cierra la ventana, que hay corriente.",
-    "lv": "Shut the window. There's a draught."
+    "lv": "Shut the window. There’s a draught."
    },
    {
     "es": "La corriente del río es muy fuerte.",
@@ -5205,7 +5294,7 @@
    {
     "word": "el enchufe",
     "meaning": "socket",
-    "example": "¿Dónde hay un enchufe? – Where's the socket?"
+    "example": "¿Dónde hay un enchufe? – Where’s the socket?"
    },
    {
     "word": "la electricidad",
@@ -5454,7 +5543,7 @@
    {
     "word": "el flujo",
     "meaning": "flow",
-    "example": "Hay un gran flujo de turistas. – There's a large flow of tourists."
+    "example": "Hay un gran flujo de turistas. – There’s a large flow of tourists."
    },
    {
     "word": "brotar",
@@ -5643,7 +5732,7 @@
    "edema"
   ],
   "explanation": [
-   "Main idea: Use el síntoma for a symptom or sign. It's masculine despite ending in -a: un síntoma claro, los síntomas.",
+   "Main idea: Use el síntoma for a symptom or sign. It’s masculine despite ending in -a: un síntoma claro, los síntomas.",
    "Use masculine adjectives: síntomas leves, un síntoma raro. Write the accent on í.",
    "Other Greek-derived medical terms are also masculine: el trauma, el edema and el coma (coma). The punctuation mark is la coma."
   ],
@@ -5673,7 +5762,7 @@
    {
     "word": "la señal",
     "meaning": "sign",
-    "example": "Es buena señal. – That's a good sign."
+    "example": "Es buena señal. – That’s a good sign."
    },
    {
     "word": "el coma",
@@ -5777,7 +5866,11 @@
        "coma"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "coma"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -5874,7 +5967,7 @@
   ],
   "explanation": [
    "Main idea: Use la escena for a scene in a film, play or real life: la última escena de la película.",
-   "It's feminine and the plural is las escenas. To make a scene in public, use montar una escena. The staging is la puesta en escena.",
+   "It’s feminine and the plural is las escenas. To make a scene in public, use montar una escena. The staging is la puesta en escena.",
    "A stage is el escenario. The music or art scene is el ambiente or la escena: la escena musical de Madrid."
   ],
   "examples": [
@@ -5888,7 +5981,7 @@
    },
    {
     "es": "No me montes una escena delante de todos.",
-    "lv": "Don't make a scene in front of everyone."
+    "lv": "Don’t make a scene in front of everyone."
    },
    {
     "es": "Los actores salieron al escenario.",
@@ -5908,7 +6001,7 @@
    {
     "word": "el ambiente",
     "meaning": "atmosphere; scene",
-    "example": "Hay buen ambiente. – There's a good atmosphere."
+    "example": "Hay buen ambiente. – There’s a good atmosphere."
    },
    {
     "word": "el episodio",
@@ -6007,7 +6100,11 @@
        "escenario"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "stage"
+      ]
+     }
     },
     {
      "es": {
@@ -6122,13 +6219,13 @@
   ],
   "explanation": [
    "Main idea: Use el depósito for a tank: el depósito de gasolina, el depósito de agua.",
-   "It's masculine and the plural is los depósitos. To fill the tank, use llenar el depósito. In Latin America a tank is also el tanque, which is the word for a military tank.",
+   "It’s masculine and the plural is los depósitos. To fill the tank, use llenar el depósito. In Latin America a tank is also el tanque, which is the word for a military tank.",
    "The noun el depósito also means a security deposit: dejar un depósito. A rental deposit is la fianza."
   ],
   "examples": [
    {
     "es": "El depósito del coche está casi vacío.",
-    "lv": "The car's tank is nearly empty."
+    "lv": "The car’s tank is nearly empty."
    },
    {
     "es": "¿Cuántos litros caben en el depósito?",
@@ -6136,7 +6233,7 @@
    },
    {
     "es": "En el tejado hay un depósito de agua.",
-    "lv": "There's a water tank on the roof."
+    "lv": "There’s a water tank on the roof."
    },
    {
     "es": "Para alquilar la bici hay que dejar un depósito.",
@@ -6151,7 +6248,7 @@
    {
     "word": "el tanque",
     "meaning": "tank; container",
-    "example": "Es un tanque de oxígeno. – It's an oxygen cylinder."
+    "example": "Es un tanque de oxígeno. – It’s an oxygen cylinder."
    },
    {
     "word": "la bombona",
@@ -6161,7 +6258,7 @@
    {
     "word": "la fianza",
     "meaning": "security deposit",
-    "example": "Pagamos dos meses de fianza. – We paid a deposit of two months' rent."
+    "example": "Pagamos dos meses de fianza. – We paid a deposit of two months’ rent."
    }
   ],
   "tip": [
@@ -6169,7 +6266,7 @@
    "A water tank is depósito de agua."
   ],
   "important": [
-   "In Spain, use depósito for a car's fuel tank. The form tanque is common in Latin America.",
+   "In Spain, use depósito for a car’s fuel tank. The form tanque is common in Latin America.",
    "The noun depósito also means a deposit."
   ],
   "sectionAccents": {
@@ -6268,7 +6365,11 @@
        "tanques"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "Tanks"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -6369,7 +6470,7 @@
   ],
   "explanation": [
    "Main idea: Use el rocío for dew: Por la mañana la hierba está cubierta de rocío.",
-   "It's masculine and almost always singular. The name Rocío is also common for women in Spain.",
+   "It’s masculine and almost always singular. The name Rocío is also common for women in Spain.",
    "Hoarfrost is la escarcha, frost is la helada and fog is la niebla. To sprinkle is rociar."
   ],
   "examples": [
@@ -6391,7 +6492,7 @@
    },
    {
     "es": "Hay mucha niebla en la carretera.",
-    "lv": "There's thick fog on the road."
+    "lv": "There’s thick fog on the road."
    }
   ],
   "comparison": [
@@ -6408,7 +6509,7 @@
    {
     "word": "la niebla",
     "meaning": "fog",
-    "example": "Es una niebla espesa. – It's thick fog."
+    "example": "Es una niebla espesa. – It’s thick fog."
    }
   ],
   "tip": [
@@ -6485,7 +6586,11 @@
        "escarcha"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "frost"
+      ]
+     }
     },
     {
      "es": {
@@ -6493,7 +6598,11 @@
        "helada"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "frost"
+      ]
+     }
     },
     {
      "es": {
@@ -6501,7 +6610,11 @@
        "niebla"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "fog"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -6590,7 +6703,7 @@
   ],
   "explanation": [
    "Main idea: At sea, use el cabo for a rope or line: Lanza el cabo al muelle. The everyday word for rope is la cuerda.",
-   "It's masculine and the plural is los cabos. A cape is el cabo (Cabo de Gata), as is a corporal. A mooring line is la amarra.",
+   "It’s masculine and the plural is los cabos. A cape is el cabo (Cabo de Gata), as is a corporal. A mooring line is la amarra.",
    "Learn al cabo de for “after” a length of time (al cabo de una hora) and llevar a cabo for “carry out”."
   ],
   "examples": [
@@ -6624,7 +6737,7 @@
    {
     "word": "la soga",
     "meaning": "thick rope",
-    "example": "Es una soga gruesa. – It's a thick rope."
+    "example": "Es una soga gruesa. – It’s a thick rope."
    },
    {
     "word": "al cabo de",
@@ -6697,7 +6810,11 @@
        "cuerda"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "rope"
+      ]
+     }
     },
     {
      "es": {
@@ -6835,7 +6952,7 @@
   ],
   "explanation": [
    "Main idea: Use bucear for diving and swimming underwater, including scuba diving: Me encanta bucear en el Mediterráneo.",
-   "It's regular: buceo, buceas, bucea. Diving is el buceo and a diver is el buceador.",
+   "It’s regular: buceo, buceas, bucea. Diving is el buceo and a diver is el buceador.",
    "To dive in head first is tirarse de cabeza or zambullirse. To submerge yourself is sumergirse. To dip bread in coffee, use mojar."
   ],
   "examples": [
@@ -6845,7 +6962,7 @@
    },
    {
     "es": "Está haciendo un curso de buceo.",
-    "lv": "He's taking a diving course."
+    "lv": "He’s taking a diving course."
    },
    {
     "es": "Se tiró de cabeza a la piscina.",
@@ -6956,7 +7073,11 @@
        "sumergió"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "submerged"
+      ]
+     }
     },
     {
      "es": {
@@ -6964,7 +7085,11 @@
        "mojar"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "dipping"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -7060,7 +7185,7 @@
   ],
   "explanation": [
    "Main idea: Use bautizar for baptising: Bautizaron al niño en junio. It can also mean to name something: Bautizaron el barco con su nombre.",
-   "It's regular, with z → c before e: bauticé, que bautice. The baptism celebration is el bautizo and the sacrament is el bautismo.",
+   "It’s regular, with z → c before e: bauticé, que bautice. The baptism celebration is el bautizo and the sacrament is el bautismo.",
    "A godfather is el padrino and a godmother is la madrina. To give someone a name, use poner nombre: ¿Qué nombre le vais a poner?"
   ],
   "examples": [
@@ -7070,7 +7195,7 @@
    },
    {
     "es": "Fuimos al bautizo de su hijo.",
-    "lv": "We went to his son's christening."
+    "lv": "We went to his son’s christening."
    },
    {
     "es": "Mi tío es mi padrino.",
@@ -7094,7 +7219,7 @@
    {
     "word": "el padrino",
     "meaning": "godfather",
-    "example": "Será el padrino del niño. – He's going to be the little boy's godfather."
+    "example": "Será el padrino del niño. – He’s going to be the little boy’s godfather."
    },
    {
     "word": "poner nombre",
@@ -7174,7 +7299,11 @@
        "padrino"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "godfather"
+      ]
+     }
     },
     {
      "es": {
@@ -7299,7 +7428,7 @@
    },
    {
     "es": "Agua no apta para el consumo.",
-    "lv": "The water isn't safe to drink."
+    "lv": "The water isn’t safe to drink."
    },
    {
     "es": "Lo declararon apto para el servicio.",
@@ -7318,17 +7447,17 @@
    {
     "word": "adecuado",
     "meaning": "suitable",
-    "example": "Es el momento adecuado. – It's a good moment."
+    "example": "Es el momento adecuado. – It’s a good moment."
    },
    {
     "word": "capaz",
     "meaning": "capable",
-    "example": "Es capaz de hacerlo. – He's capable of it."
+    "example": "Es capaz de hacerlo. – He’s capable of it."
    },
    {
     "word": "útil",
     "meaning": "useful",
-    "example": "Es una herramienta útil. – It's a useful tool."
+    "example": "Es una herramienta útil. – It’s a useful tool."
    }
   ],
   "tip": [
@@ -7541,11 +7670,11 @@
    },
    {
     "es": "Formo parte del coro desde hace años.",
-    "lv": "I've been singing in the choir for years."
+    "lv": "I’ve been singing in the choir for years."
    },
    {
     "es": "No quiero tomar partido en vuestra discusión.",
-    "lv": "I don't want to take sides in your argument."
+    "lv": "I don’t want to take sides in your argument."
    },
    {
     "es": "Participó en una película famosa.",
@@ -7561,12 +7690,12 @@
    {
     "word": "formar parte de",
     "meaning": "to be part of",
-    "example": "Formas parte de la familia. – You're part of the family."
+    "example": "Formas parte de la familia. – You’re part of the family."
    },
    {
     "word": "tomar partido",
     "meaning": "to take sides",
-    "example": "Siempre toma partido por su hija. – She always takes her daughter's side."
+    "example": "Siempre toma partido por su hija. – She always takes her daughter’s side."
    }
   ],
   "tip": [
@@ -7634,7 +7763,11 @@
        "Formo parte"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "singing in the choir"
+      ]
+     }
     },
     {
      "es": {
@@ -7642,7 +7775,11 @@
        "tomar partido"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "take sides"
+      ]
+     }
     },
     {
      "es": {
@@ -7742,7 +7879,7 @@
    "mensaje"
   ],
   "explanation": [
-   "Main idea: Use el telegrama for a telegram. It's masculine despite ending in -a: un telegrama urgente.",
+   "Main idea: Use el telegrama for a telegram. It’s masculine despite ending in -a: un telegrama urgente.",
    "The plural is los telegramas. Other words ending in -grama are also masculine: el programa, el diagrama, el crucigrama (crossword).",
    "People rarely send telegrams now. They send a message, un mensaje. For a terse, clipped style, use en estilo telegráfico."
   ],
@@ -7772,17 +7909,17 @@
    {
     "word": "el programa",
     "meaning": "programme",
-    "example": "Es un programa de radio. – It's a radio programme."
+    "example": "Es un programa de radio. – It’s a radio programme."
    },
    {
     "word": "el crucigrama",
     "meaning": "crossword",
-    "example": "Es un crucigrama difícil. – It's a difficult crossword."
+    "example": "Es un crucigrama difícil. – It’s a difficult crossword."
    },
    {
     "word": "el mensaje",
     "meaning": "message",
-    "example": "Te dejo un mensaje. – I'll leave you a message."
+    "example": "Te dejo un mensaje. – I’ll leave you a message."
    }
   ],
   "tip": [
@@ -7859,7 +7996,11 @@
        "crucigramas"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "crosswords"
+      ]
+     }
     },
     {
      "es": {
@@ -7867,7 +8008,11 @@
        "programa"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "programme"
+      ]
+     }
     },
     {
      "es": {
@@ -7875,7 +8020,11 @@
        "diagrama"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "diagram"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -7958,13 +8107,13 @@
   ],
   "explanation": [
    "Main idea: Use el título for the title of a book, film or song: ¿Cuál es el título del libro?",
-   "It's masculine and the plural is los títulos. A sporting title is also título: ganar el título. A university degree is el título universitario.",
+   "It’s masculine and the plural is los títulos. A sporting title is also título: ganar el título. A university degree is el título universitario.",
    "A newspaper headline is el titular. A document heading is el encabezamiento. A form of address (Dr., Mr) is el tratamiento."
   ],
   "examples": [
    {
     "es": "No recuerdo el título de la canción.",
-    "lv": "I can't remember the title of the song."
+    "lv": "I can’t remember the title of the song."
    },
    {
     "es": "La película tiene un título muy largo.",
@@ -7976,7 +8125,7 @@
    },
    {
     "es": "Los titulares de hoy hablan de la crisis.",
-    "lv": "Today's headlines are about the crisis."
+    "lv": "Today’s headlines are about the crisis."
    },
    {
     "es": "Pon un título a tu redacción.",
@@ -7992,7 +8141,7 @@
    {
     "word": "el nombre",
     "meaning": "name",
-    "example": "Es el nombre de la calle. – It's the name of a street."
+    "example": "Es el nombre de la calle. – It’s the name of a street."
    },
    {
     "word": "el título universitario",
@@ -8089,7 +8238,11 @@
        "titulares"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "headlines"
+      ]
+     }
     },
     {
      "es": {
@@ -8199,7 +8352,7 @@
   ],
   "explanation": [
    "Main idea: Use el tono for a tone of voice, musical tone or shade of colour: No me hables en ese tono. Un tono más claro (a lighter shade).",
-   "It's masculine and the plural is los tonos. A ringtone is el tono de llamada. A musical note is la nota.",
+   "It’s masculine and the plural is los tonos. A ringtone is el tono de llamada. A musical note is la nota.",
    "Clay is la arcilla or el barro: una vasija de barro. Sound in general is el sonido."
   ],
   "examples": [
@@ -8238,11 +8391,11 @@
    {
     "word": "la arcilla",
     "meaning": "clay",
-    "example": "Es un jarrón de arcilla. – It's a clay vase."
+    "example": "Es un jarrón de arcilla. – It’s a clay vase."
    }
   ],
   "tip": [
-   "To say “Don't speak to me in that tone!”, use ¡No me hables en ese tono!",
+   "To say “Don’t speak to me in that tone!”, use ¡No me hables en ese tono!",
    "A ringtone is tono de llamada."
   ],
   "important": [
@@ -8332,7 +8485,11 @@
        "nota"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "note"
+      ]
+     }
     },
     {
      "es": {
@@ -8340,7 +8497,11 @@
        "arcilla"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "clay"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -8443,17 +8604,17 @@
   ],
   "explanation": [
    "Main idea: Use confiar en for trusting someone: Confío en ti. That person follows en. Avoid a here.",
-   "It's regular, with an accent on í in the singular and third-person plural: confío, confías, confía, confiamos, confiáis, confían. To entrust something to someone, use confiar algo a alguien.",
+   "It’s regular, with an accent on í in the singular and third-person plural: confío, confías, confía, confiamos, confiáis, confían. To entrust something to someone, use confiar algo a alguien.",
    "The conversational form is fiarse de: No me fío de él. To dare is atreverse a and to get married is casarse."
   ],
   "examples": [
    {
     "es": "Confía en mí, todo saldrá bien.",
-    "lv": "Trust me, it'll be fine."
+    "lv": "Trust me, it’ll be fine."
    },
    {
     "es": "No confío en los bancos.",
-    "lv": "I don't trust banks."
+    "lv": "I don’t trust banks."
    },
    {
     "es": "Le confió su secreto a su mejor amiga.",
@@ -8465,14 +8626,14 @@
    },
    {
     "es": "No me atrevo a decirle la verdad.",
-    "lv": "I don't dare tell him the truth."
+    "lv": "I don’t dare tell him the truth."
    }
   ],
   "comparison": [
    {
     "word": "fiarse de",
     "meaning": "to trust (informal)",
-    "example": "No me fío de él. – I don't trust him."
+    "example": "No me fío de él. – I don’t trust him."
    },
    {
     "word": "la confianza",
@@ -8487,7 +8648,7 @@
   ],
   "tip": [
    "To say “Trust me”, use Confía en mí.",
-   "To say you don't trust him, use No me fío de él."
+   "To say you don’t trust him, use No me fío de él."
   ],
   "important": [
    "Use confiar en for trusting someone. Avoid confiar a in that sense.",
@@ -8680,7 +8841,7 @@
   "examples": [
    {
     "es": "Empuja la puerta, está abierta.",
-    "lv": "Push the door. It's open."
+    "lv": "Push the door. It’s open."
    },
    {
     "es": "El viento empujaba las nubes hacia el norte.",
@@ -8790,7 +8951,12 @@
        "arrastró"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "carried",
+       "away"
+      ]
+     }
     },
     {
      "es": {
@@ -8798,7 +8964,11 @@
        "a la deriva"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "drifting"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -8893,7 +9063,7 @@
   ],
   "explanation": [
    "Main idea: Use separar to mean separate: Separa las yemas de las claras. To sort rubbish, use separar la basura.",
-   "It's regular. When a couple splits up, use separarse: Se separaron el año pasado. Separated is separado and separation is la separación.",
+   "It’s regular. When a couple splits up, use separarse: Se separaron el año pasado. Separated is separado and separation is la separación.",
    "To divide into parts, use dividir. To disconnect a device, use desconectar. Divorce is el divorcio."
   ],
   "examples": [
@@ -9020,7 +9190,11 @@
        "Dividimos"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "cut"
+      ]
+     }
     },
     {
      "es": {},
@@ -9126,7 +9300,7 @@
    },
    {
     "es": "Siempre ha sido fiel a su pareja.",
-    "lv": "He's always been faithful to his partner."
+    "lv": "He’s always been faithful to his partner."
    },
    {
     "es": "Es fiel a sus ideas hasta el final.",
@@ -9134,18 +9308,18 @@
    },
    {
     "es": "Es una traducción muy fiel al original.",
-    "lv": "It's a very accurate translation."
+    "lv": "It’s a very accurate translation."
    },
    {
     "es": "Un amigo leal no te abandona.",
-    "lv": "A loyal friend won't abandon you."
+    "lv": "A loyal friend won’t abandon you."
    }
   ],
   "comparison": [
    {
     "word": "leal",
     "meaning": "loyal",
-    "example": "Es leal a la empresa. – He's loyal to the company."
+    "example": "Es leal a la empresa. – He’s loyal to the company."
    },
    {
     "word": "infiel",
@@ -9259,7 +9433,11 @@
        "leal"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "loyal"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -9361,19 +9539,19 @@
    },
    {
     "es": "No encuentro palabras para consolar a su familia.",
-    "lv": "I can't find the words to comfort his family."
+    "lv": "I can’t find the words to comfort his family."
    },
    {
     "es": "Me consuela saber que estás bien.",
-    "lv": "It comforts me to know you're all right."
+    "lv": "It comforts me to know you’re all right."
    },
    {
     "es": "Es un pequeño consuelo.",
-    "lv": "That's a small comfort."
+    "lv": "That’s a small comfort."
    },
    {
     "es": "Vamos a animar a Pedro, está triste.",
-    "lv": "Let's cheer Pedro up. He's sad."
+    "lv": "Let’s cheer Pedro up. He’s sad."
    }
   ],
   "comparison": [
@@ -9390,7 +9568,7 @@
    {
     "word": "el consuelo",
     "meaning": "comfort",
-    "example": "Es un consuelo para mí. – That's a comfort to me."
+    "example": "Es un consuelo para mí. – That’s a comfort to me."
    }
   ],
   "tip": [
@@ -9489,7 +9667,12 @@
        "animar"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "cheer",
+       "up"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -9596,7 +9779,7 @@
    },
    {
     "es": "No estoy cansado en absoluto.",
-    "lv": "I'm not tired at all."
+    "lv": "I’m not tired at all."
    },
    {
     "es": "¿Sabes siquiera cómo se llama?",
@@ -9611,17 +9794,17 @@
    {
     "word": "por lo general",
     "meaning": "usually",
-    "example": "Por lo general llueve poco. – It doesn't usually rain much."
+    "example": "Por lo general llueve poco. – It doesn’t usually rain much."
    },
    {
     "word": "para nada",
     "meaning": "not at all (informal)",
-    "example": "No me gusta para nada. – I don't like it at all."
+    "example": "No me gusta para nada. – I don’t like it at all."
    },
    {
     "word": "absolutamente",
     "meaning": "completely",
-    "example": "Tienes absolutamente razón. – You're absolutely right."
+    "example": "Tienes absolutamente razón. – You’re absolutely right."
    }
   ],
   "tip": [
@@ -9828,7 +10011,7 @@
   ],
   "explanation": [
    "Main idea: Use adelantar for overtaking on the road: No adelantes en la curva. On signs, look for Prohibido adelantar.",
-   "It's regular. It can mean to move something earlier: Han adelantado la reunión. A clock that runs fast is el reloj adelanta.",
+   "It’s regular. It can mean to move something earlier: Han adelantado la reunión. A clock that runs fast is el reloj adelanta.",
    "Use adelantarse for getting ahead of someone: Se me adelantó. To check or service a car is revisar and a service is la revisión."
   ],
   "examples": [
@@ -9961,7 +10144,11 @@
        "revisión"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "service"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -10058,7 +10245,7 @@
   ],
   "explanation": [
    "Main idea: Use asumir for taking on responsibility, a post or costs: Asumo la responsabilidad. Asumió el cargo en enero.",
-   "It's regular. It can also mean to accept or come to terms with something: Tiene que asumir que se ha terminado.",
+   "It’s regular. It can also mean to accept or come to terms with something: Tiene que asumir que se ha terminado.",
    "To take charge in everyday speech, use hacerse cargo de: Me hago cargo de la tienda. For “assume that” as in supposing, use suponer instead of asumir."
   ],
   "examples": [
@@ -10080,14 +10267,14 @@
    },
    {
     "es": "Supongo que vendrá más tarde.",
-    "lv": "I assume he'll come later."
+    "lv": "I assume he’ll come later."
    }
   ],
   "comparison": [
    {
     "word": "hacerse cargo de",
     "meaning": "to take charge; to take care of",
-    "example": "Yo me hago cargo. – I'll take care of it."
+    "example": "Yo me hago cargo. – I’ll take care of it."
    },
    {
     "word": "encargarse de",
@@ -10102,7 +10289,7 @@
   ],
   "tip": [
    "To take responsibility, use asumir la responsabilidad.",
-   "To say you'll take care of it, use Yo me hago cargo."
+   "To say you’ll take care of it, use Yo me hago cargo."
   ],
   "important": [
    "Use suponer for an assumption and asumir for accepting or taking on something.",
@@ -10191,7 +10378,11 @@
        "Supongo"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "assume"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -10300,7 +10491,7 @@
    },
    {
     "es": "Es un vendedor muy persuasivo.",
-    "lv": "He's a very persuasive salesman."
+    "lv": "He’s a very persuasive salesman."
    },
    {
     "es": "Nadie consiguió disuadir a mi hermano.",
@@ -10321,7 +10512,7 @@
    {
     "word": "persuasivo",
     "meaning": "persuasive; convincing",
-    "example": "Es un argumento persuasivo. – It's a convincing argument."
+    "example": "Es un argumento persuasivo. – It’s a convincing argument."
    }
   ],
   "tip": [
@@ -10420,7 +10611,11 @@
        "disuadir"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "dissuade"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -10523,15 +10718,15 @@
    },
    {
     "es": "No podemos pasar por alto este problema.",
-    "lv": "We can't overlook this problem."
+    "lv": "We can’t overlook this problem."
    },
    {
     "es": "Por esta vez lo paso por alto.",
-    "lv": "I'll let it go this time."
+    "lv": "I’ll let it go this time."
    },
    {
     "es": "No me di cuenta de que había llegado.",
-    "lv": "I didn't notice he'd arrived."
+    "lv": "I didn’t notice he’d arrived."
    },
    {
     "es": "Desde el castillo se domina todo el valle.",
@@ -10542,7 +10737,7 @@
    {
     "word": "no darse cuenta",
     "meaning": "to fail to notice",
-    "example": "No me di cuenta de la hora. – I didn't notice the time."
+    "example": "No me di cuenta de la hora. – I didn’t notice the time."
    },
    {
     "word": "ignorar",
@@ -10635,7 +10830,11 @@
        "domina"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "overlooks"
+      ]
+     }
     }
    ],
    "comparison": [
@@ -10730,7 +10929,7 @@
   "examples": [
    {
     "es": "Me has convencido, vamos al cine.",
-    "lv": "You've convinced me. Let's go to the cinema."
+    "lv": "You’ve convinced me. Let’s go to the cinema."
    },
    {
     "es": "Lo convencí de que viniera a la fiesta.",
@@ -10738,15 +10937,15 @@
    },
    {
     "es": "No consigo convencer a mi madre.",
-    "lv": "I can't convince Mum."
+    "lv": "I can’t convince Mum."
    },
    {
     "es": "Estoy convencida de que es la mejor opción.",
-    "lv": "I'm convinced it's the best choice."
+    "lv": "I’m convinced it’s the best choice."
    },
    {
     "es": "Su explicación no fue muy convincente.",
-    "lv": "His explanation wasn't very convincing."
+    "lv": "His explanation wasn’t very convincing."
    }
   ],
   "comparison": [
@@ -10758,17 +10957,17 @@
    {
     "word": "convincente",
     "meaning": "convincing",
-    "example": "Es una razón convincente. – That's a convincing reason."
+    "example": "Es una razón convincente. – That’s a convincing reason."
    },
    {
     "word": "estar seguro",
     "meaning": "to be sure",
-    "example": "Estoy seguro. – I'm sure."
+    "example": "Estoy seguro. – I’m sure."
    }
   ],
   "tip": [
-   "To say “You've convinced me”, use Me has convencido.",
-   "To say “I'm convinced that…”, use Estoy convencido de que…"
+   "To say “You’ve convinced me”, use Me has convencido.",
+   "To say “I’m convinced that…”, use Estoy convencido de que…"
   ],
   "important": [
    "Use de que + subjuntivo when persuading someone to act and de que + indicative when someone is convinced of a fact.",
@@ -10944,7 +11143,7 @@
   ],
   "explanation": [
    "Main idea: Use cerciorarse to mean make sure or satisfy yourself: Se cercioró de que la puerta estaba cerrada. Use de, including before que.",
-   "It's a regular reflexive verb and is formal. In conversation, use asegurarse de or comprobar.",
+   "It’s a regular reflexive verb and is formal. In conversation, use asegurarse de or comprobar.",
    "For a fact already checked, use the indicative: Me aseguré de que estaba apagado. In commands and future contexts, the subjuntivo is usual: Asegúrate de que esté apagado."
   ],
   "examples": [
@@ -10962,11 +11161,11 @@
    },
    {
     "es": "Comprueba que tienes el pasaporte.",
-    "lv": "Check you've got your passport."
+    "lv": "Check you’ve got your passport."
    },
    {
     "es": "¿Estás seguro de que es aquí?",
-    "lv": "Are you sure it's here?"
+    "lv": "Are you sure it’s here?"
    }
   ],
   "comparison": [
@@ -11163,8 +11362,8 @@
   ],
   "explanation": [
    "Main idea: Use tratar for how you treat someone: Me trata muy bien. Use tratar con for dealing with someone: Trato con clientes cada día.",
-   "It's regular. To handle things, money or equipment, use manejar: Sabe manejar el dinero.",
-   "Use tratar de + infinitive for trying, and se trata de for “it's about”. To avoid or get around something, use evitar or eludir."
+   "It’s regular. To handle things, money or equipment, use manejar: Sabe manejar el dinero.",
+   "Use tratar de + infinitive for trying, and se trata de for “it’s about”. To avoid or get around something, use evitar or eludir."
   ],
   "examples": [
    {
@@ -11177,7 +11376,7 @@
    },
    {
     "es": "No sabe manejar el estrés.",
-    "lv": "He can't cope with stress."
+    "lv": "He can’t cope with stress."
    },
    {
     "es": "Con los niños hay que tener mucha paciencia.",
@@ -11192,12 +11391,12 @@
    {
     "word": "manejar",
     "meaning": "to handle; to operate",
-    "example": "Maneja bien el ordenador. – He's good at using a computer."
+    "example": "Maneja bien el ordenador. – He’s good at using a computer."
    },
    {
     "word": "tratarse de",
     "meaning": "to be about",
-    "example": "Se trata de un error. – It's about a mistake."
+    "example": "Se trata de un error. – It’s about a mistake."
    },
    {
     "word": "evitar",
@@ -11207,7 +11406,7 @@
   ],
   "tip": [
    "To treat someone well, use tratar bien a alguien.",
-   "For “it's about…”, use Se trata de…"
+   "For “it’s about…”, use Se trata de…"
   ],
   "important": [
    "Use a before the person: trata bien a sus empleados.",
@@ -11396,8 +11595,8 @@
    "perecedero"
   ],
   "explanation": [
-   "Main idea: Use perecer for dying in a disaster: Tres personas perecieron en el incendio. It's a formal word, common in news reports.",
-   "It's irregular only before o and a: perezco, and subjuntivo que perezca. Other forms are regular: perece, pereció, perecieron.",
+   "Main idea: Use perecer for dying in a disaster: Tres personas perecieron en el incendio. It’s a formal word, common in news reports.",
+   "It’s irregular only before o and a: perezco, and subjuntivo que perezca. Other forms are regular: perece, pereció, perecieron.",
    "In everyday speech, use morir. A polite term is fallecer. You can also use perder la vida (lose your life). Perishable food is perecedero."
   ],
   "examples": [
@@ -11519,7 +11718,11 @@
        "falleció"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "died"
+      ]
+     }
     },
     {
      "es": {
