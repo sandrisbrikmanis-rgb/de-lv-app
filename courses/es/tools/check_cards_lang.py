@@ -169,6 +169,7 @@ CYR = re.compile('[\u0400-\u04FF]'); LAT = re.compile('[A-Za-z\u00C0-\u024F]')
 GRK = re.compile('[\u0370-\u03FF\u1F00-\u1FFF]')
 POLY = re.compile('[\u1F00-\u1FFF\u0313\u0314\u0342\u0345]')  # politoniskās zīmes (monotoniskajā ortogrāfijā nav)
 SCRIPT_RE = {'cyr': CYR, 'grk': GRK}
+GR_LETTERS = {'ch', 'll', 'rr', 'qu', 'gu', 'gü', 'zc', 'ie', 'ue', 'ui', 'ei', 'ai', 'oi', 'ia', 'io', 'ña', 'ño', 'hi', 'ho', 'ge', 'gi', 'ce', 'ci', 'ca', 'co', 'cu', 'ga', 'go', 'ja', 'je', 'ji', 'jo', 'ju', 'ya', 'ye', 'yo-', 'au', 'eu', 'güe', 'güi', 'gue', 'gui', 'que', 'qui'}  # burti/zilbes (gr W prievārds + spāņu vārds)
 
 WORD = re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
 LV_LETTERS = set('āčēģīķļņšūžĀČĒĢĪĶĻŅŠŪŽ')
@@ -362,7 +363,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 if bs := [w for w in toks(t) if re.search('ς(?=[\u0370-\u03FF])', w)]: R('E', f'{k}: ς vārda vidū {bs}')
                 if bs := [w for w in toks(t) if GRK.search(w) and len(w) > 1 and w.endswith('σ')]: R('W', f'{k}: σ vārda beigās (ς?) {bs}')
                 for m in re.finditer(r'(?<![^\W\d_])(?:σε|σ’|με|για|από|απ’|χωρίς|μετά|πριν|ως|προς|κατά|αντί|μέχρι|σαν|εκτός)\s+[«“]?([A-Za-zÁÉÍÓÚÜÑáéíóúüñ][^\s,.;:»”)]*)', t, flags=re.I):
-                    if len(m.group(1)) > 2 and not re.search(r'-\W*$|/', m.group(1)):
+                    if len(m.group(1)) > 1 and m.group(1).lower() not in GR_LETTERS and not re.search(r'-\W*$|/', m.group(1)):
                         R('W', f'{k}: grieķu prievārds tieši pirms spāņu vārda (vajag artikulu/vārdu: „με το …”, „με την πρόθεση …”): …{t[max(0, m.start() - 20):m.end() + 15]}…')
                 if re.search('[\u0370-\u03FF\u1F00-\u1FFF][»”)]?\\?', t): R('W', f'{k}: grieķu jautājuma zīme ir „;”, ne „?”: {t[:70]}')
             if cfg.get('script') == 'lat' and CYR.search(t):
