@@ -70,7 +70,49 @@ LANG = {
                lvname=r'[Ll]atvij|[Ll]etons', strip=r'(?!)', badquotes='“"«»‘', main_lower=True, script='lat',
                foreign='ěřůäôľĺŕťďňąęłśźżńàèùâêîûçœĚŘŮÄÔĽĹŔŤĎŇĄĘŁŚŹŻŃ',
                badwords=r'(?<![^\W\d_])(?:[Hh]iljad\w*|[Šš]ta|[Pp]orodic\w*|[Ss]edmic\w*|[Dd]a li|[Tt]reba da|[Mm]oraš da|[Mm]oram da|[Mm]ožeš da|[Mm]ogu da)(?![^\W\d_])'),
+    # sr: latīņu raksts, ekavica (kā data/sr un 4. posms lang/sr). sr-Latn Hunspell pieņem arī ijekavicu un horvātu vārdus →
+    # badwords (kroātismi, ijekavica, „pisat ću”) + ijek=True (vārds ar ije/je, kura ekavisks variants arī ir vārds → W).
+    'sr': dict(hun=CACHE + '/sr/sr-Latn', main='Glavna ideja:', quotes='„”‚’', letters='čšžČŠŽ',
+               lvname=r'[Ll]etonsk|[Ll]atvij', strip=r'(?!)', badquotes='“"«»‘', main_lower=True, script='lat',
+               foreign='ěřůäôľĺŕťďňąęłśźżńàèùâêîûçœĚŘŮÄÔĽĹŔŤĎŇĄĘŁŚŹŻŃ', ijek=True,
+               badwords=r'(?<![^\W\d_])(?:[Tt]ko|[Nn]etko|[Nn]itko|[Ii]tko|[Ss]vatko|[Kk]ruh\w*|[Vv]lak(?:a|u|om|ovi|ove|ova)?'
+                        r'|[Tt]isuć\w*|[Tt]očn\w*|[Tt]očk\w*|[Uu]opće|[Kk]av(?:a|u|e|om)|[Pp]ovijest\w*|[Zz]nanost\w*|[Kk]emij\w*'
+                        r'|[Ee]urop\w*|[Oo]bitelj\w*|[Tt]jed\w*|[Uu]vjet\w*|[Ll]iječni\w*|[Ll]jekarn\w*|[Kk]azališt\w*|[Oo]pćin\w*'
+                        r'|[Nn]avečer|[Kk]rumpir\w*|[Rr]ajčic\w*|[Šš]panjolsk\w*|[Gg]lazb\w*|[Ss]retan|[Ss]retn\w*|[Jj]uh[aeiu]'
+                        r'|[Žž]lic\w*|[Nn]ogomet\w*|[Ss]veučiliš\w*|[Rr]ačunal\w*|[Zz]rakoplov\w*|[Tt]vrtk\w*|[Pp]oduzeć\w*'
+                        r'|[Tt]ijekom|u tijeku|[Tt]akođer|[Dd]ojam|[Dd]ojm\w*|[Pp]ogrešk\w*|[Ss]udjelov\w*|[Gg]lede|[Nn]azoč\w*'
+                        r'|[Uu]porab\w*|[Vv]jerojatn\w*|[Tt]rebam|[Tt]rebaš|[Tt]rebamo|[Tt]rebate|[Ii]spričav\w*|[Oo]dgojitelj\w*'
+                        r'|[Ss]iječ\w*|[Vv]eljač\w*|[Oo]žuj\w*|[Tt]ravanj|[Tt]ravnj(?:a|u|em)|[Ss]vib\w*|[Ll]ipanj|[Ll]ipnj\w*|[Ss]rpanj|[Ss]rpnj\w*'
+                        r'|[Rr]ujan|[Rr]ujn\w*|[Pp]rosin\w*|[Oo]rganizira\w*|[Dd]efinira\w*'
+                        r'|\w+t (?:ću|ćeš|će|ćemo|ćete)|\w+ti (?:ću|ćeš|ćemo|ćete)'
+                        r'|[Rr]iječ\w*|[Pp]rijedlog\w*|[Zz]amjenic\w*|[Pp]ridjev\w*|[Vv]rijem\w*|[Mm]jest\w*|[Uu]vijek|[Pp]rije|[Pp]oslije'
+                        r'|[Gg]dje|[Oo]vdje|[Oo]ndje|[Nn]igdje|[Ss]vugdje|[Dd]ijete|[Dd]jec\w*|[Ll]ijep\w*|[Vv]idje\w*|[Hh]tje\w*'
+                        r'|[Mm]lijek\w*|[Bb]ijel\w*|[Rr]ijek\w*|[Cc]ijen\w*|[Ss]vijet\w*|[Vv]jer\w*|[Mm]jesec\w*|[Mm]jer\w*|[Pp]rimjer\w*'
+                        r'|[Pp]romjen\w*|[Zz]amjen\w*|[Rr]azumje\w*|[Žž]elje(?:ti|la|lo|li)|[Dd]jevoj\w*|[Dd]jel\w*|[Ss]jeti\w*|[Cc]vijet\w*)(?![^\W\d_])'),
 }
+# sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
+IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
+           'vije', 'razvije', 'linije', 'objekat', 'subjekat', 'projekat', 'objekti', 'subjekti', 'projekti',
+           'injekcija', 'trajekt'}
+IJEK = re.compile(r'(?<=[bcčćdđfghklmnprsštvzž])(?:ije|je)')
+
+
+def ijek_words(t, SP):
+    """sr: vārdi ar ije/je pēc līdzskaņa, kuru ekavisks variants (ije/je → e) arī ir vārds — iespējama ijekavica"""
+    out = []
+    for w in toks(t):
+        lw = w.lower()
+        if lw in IJEK_OK or lw.startswith(('lj', 'nj')) and lw.count('je') == 1 and 'ije' not in lw:
+            continue
+        for m in IJEK.finditer(lw):
+            if m.group() == 'je' and lw[m.start() - 1] in 'ln' and (m.start() < 2 or lw[m.start() - 2] != lw[m.start() - 1]):
+                continue  # lj/nj + e — nav ijekavica (polje, znanje)
+            if m.group() == 'ije' and m.end() == len(lw):
+                continue  # -ije beigās: kasnije, ranije, partije (komparatīvs, ģen. -ija)
+            e = lw[:m.start()] + 'e' + lw[m.end():]
+            if len(e) > 2 and SP(e):
+                out.append(w); break
+    return out
 CYR = re.compile('[\u0400-\u04FF]'); LAT = re.compile('[A-Za-z\u00C0-\u024F]')
 
 WORD = re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
@@ -263,6 +305,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
             if re.search(cfg['lvname'], t): R('W', f'{k}: min latviešu valodu: {t[:80]}')
             if cfg.get('badwords') and (bw := re.findall(cfg['badwords'], t)):
                 R('W', f'{k}: nevēlami vārdi/konstrukcijas (citas valodas normas) {bw}')
+            if cfg.get('ijek') and (ij := ijek_words(t, SP)):
+                R('W', f'{k}: iespējama ijekavica (ekavisks variants arī ir vārds) {ij}')
             if re.search(r'\b(\w+) \1\b', t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
             if len(lt) >= 25 and not (0.5 <= len(t) / len(lt) <= 2.0):
                 R('W', f'{k}: garums {len(t)}/{len(lt)}: {t[:70]}')
