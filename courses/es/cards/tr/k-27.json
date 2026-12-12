@@ -1,0 +1,1028 @@
+[
+ {
+  "id": "c1:563",
+  "level": "C1",
+  "de": "bewahren",
+  "es": "preservar • conservar",
+  "type": "DE",
+  "translation": "korumak; muhafaza etmek; saklamak",
+  "forms": [
+   "preservar",
+   "preservar de",
+   "conservar",
+   "conserva",
+   "las conservas",
+   "conservas",
+   "el conservante",
+   "guardar",
+   "guardo",
+   "mantener",
+   "mantener la calma",
+   "mantiene"
+  ],
+  "explanation": [
+   "Temel anlam: preservar (zarardan, tehlikeden) „korumak” demektir: preservar el medio ambiente. Neyden — de: preservar de la humedad.",
+   "Conservar — bozulmasın, kalsın diye muhafaza etmek, saklamak: Consérvese en lugar fresco (ambalaj üzerinde). Konserveler — las conservas; koruyucu madde — el conservante.",
+   "(Bir eşyayı, sırrı) saklamak — guardar. Sakin kalmak — mantener la calma."
+  ],
+  "examples": [
+   {
+    "es": "Hay que preservar los bosques para las futuras generaciones.",
+    "lv": "Ormanları gelecek nesiller için korumak gerekir."
+   },
+   {
+    "es": "Preservar de la luz y la humedad.",
+    "lv": "Işıktan ve nemden koruyunuz."
+   },
+   {
+    "es": "El pueblo conserva su arquitectura tradicional.",
+    "lv": "Köy geleneksel mimarisini koruyor."
+   },
+   {
+    "es": "Mi abuela todavía conserva las cartas de su novio.",
+    "lv": "Büyükannem nişanlısının mektuplarını hâlâ saklıyor."
+   },
+   {
+    "es": "Intenta mantener la calma.",
+    "lv": "Sakin kalmaya çalış."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "guardar",
+    "meaning": "saklamak, tutmak",
+    "example": "Guardo un recuerdo precioso de aquel viaje. – O yolculuğa dair çok güzel bir anı saklıyorum."
+   },
+   {
+    "word": "las conservas",
+    "meaning": "konserve",
+    "example": "Compramos conservas de atún. – Ton balığı konservesi aldık."
+   },
+   {
+    "word": "mantener",
+    "meaning": "sürdürmek, tutmak",
+    "example": "Siempre mantiene su palabra. – Sözünü her zaman tutar."
+   }
+  ],
+  "tip": [
+   "Ambalaj üzerinde: Consérvese en lugar fresco — Serin yerde muhafaza ediniz.",
+   "Doğayı korumak — preservar la naturaleza."
+  ],
+  "important": [
+   "Preservar de (neyden) — de ile.",
+   "Conservar düzenli çekimlenir; mantener, tener gibi çekimlenir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "preservar de",
+      "preservar"
+     ],
+     "purple": [
+      "korumak"
+     ]
+    },
+    {
+     "blue": [
+      "el conservante",
+      "las conservas",
+      "conservante",
+      "conservas",
+      "Conservar"
+     ],
+     "purple": [
+      "muhafaza etmek",
+      "Konserveler",
+      "koruyucu madde"
+     ]
+    },
+    {
+     "blue": [
+      "mantener la calma",
+      "mantener",
+      "guardar"
+     ],
+     "purple": [
+      "saklamak",
+      "Sakin kalmak"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "korumak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Preservar de",
+       "Preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koruyunuz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koruyor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saklıyor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantener la calma",
+       "mantener"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sakin kalmaya"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "guardar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saklamak",
+       "tutmak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las conservas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "konserve"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sürdürmek",
+       "tutmak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "muhafaza ediniz"
+     ]
+    },
+    {
+     "blue": [
+      "preservar"
+     ],
+     "purple": [
+      "korumak"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Preservar de",
+      "Preservar"
+     ]
+    },
+    {
+     "blue": [
+      "Conservar",
+      "mantener"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:564",
+  "level": "C1",
+  "de": "aufrechterhalten",
+  "es": "mantener en vigor",
+  "type": "DE",
+  "translation": "yürürlükte tutmak; sürdürmek",
+  "forms": [
+   "mantener en vigor",
+   "mantiene en vigor",
+   "mantuvo en vigor",
+   "mantener",
+   "mantengo",
+   "mantuvo",
+   "en vigor",
+   "estar en vigor",
+   "entrar en vigor",
+   "entrará en vigor",
+   "entra en vigor",
+   "la vigencia",
+   "vigencia",
+   "mantener el contacto",
+   "manteniendo el contacto",
+   "mantener el orden"
+  ],
+  "explanation": [
+   "Temel anlam: mantener en vigor (yasayı, sözleşmeyi, yasağı) „yürürlükte tutmak” demektir: El Gobierno mantiene en vigor las restricciones. Mantener, tener gibi çekimlenir: mantengo, mantuvo.",
+   "Yürürlükte olmak — estar en vigor; yürürlüğe girmek — entrar en vigor. Geçerlilik süresi — la vigencia.",
+   "(İletişimi, düzeni, görüşü) sürdürmek, korumak — mantener: mantener el contacto, mantener el orden, mantener su postura."
+  ],
+  "examples": [
+   {
+    "es": "El tribunal mantuvo en vigor la sentencia.",
+    "lv": "Mahkeme kararı yürürlükte tuttu."
+   },
+   {
+    "es": "La prohibición sigue en vigor hasta junio.",
+    "lv": "Yasak hazirana kadar yürürlükte."
+   },
+   {
+    "es": "La nueva ley entrará en vigor el uno de enero.",
+    "lv": "Yeni yasa 1 Ocak'ta yürürlüğe girecek."
+   },
+   {
+    "es": "Seguimos manteniendo el contacto después de tantos años.",
+    "lv": "Bunca yıl sonra hâlâ görüşmeyi sürdürüyoruz."
+   },
+   {
+    "es": "A pesar de las críticas, mantuvo su postura.",
+    "lv": "Eleştirilere rağmen görüşünden vazgeçmedi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entrar en vigor",
+    "meaning": "yürürlüğe girmek",
+    "example": "El acuerdo entra en vigor hoy. – Anlaşma bugün yürürlüğe giriyor."
+   },
+   {
+    "word": "la vigencia",
+    "meaning": "geçerlilik",
+    "example": "El contrato tiene una vigencia de un año. – Sözleşme bir yıl geçerli."
+   },
+   {
+    "word": "mantener el orden",
+    "meaning": "düzeni sağlamak",
+    "example": "La policía mantiene el orden. – Polis düzeni sağlar."
+   }
+  ],
+  "tip": [
+   "Yürürlüğe girmek — entrar en vigor.",
+   "İletişimi sürdürmek — mantener el contacto."
+  ],
+  "important": [
+   "Mantener: mantengo, mantuvo (tener gibi).",
+   "En vigor — artikelsiz."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mantiene en vigor",
+      "mantener en vigor",
+      "en vigor",
+      "mantengo",
+      "mantener",
+      "Mantener",
+      "mantuvo"
+     ],
+     "purple": [
+      "yürürlükte tutmak"
+     ]
+    },
+    {
+     "blue": [
+      "entrar en vigor",
+      "estar en vigor",
+      "la vigencia",
+      "vigencia",
+      "en vigor"
+     ],
+     "purple": [
+      "Yürürlükte olmak",
+      "yürürlüğe girmek",
+      "Geçerlilik"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener el orden",
+      "mantener"
+     ],
+     "purple": [
+      "sürdürmek"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mantuvo en vigor",
+       "en vigor",
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yürürlükte tuttu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yürürlükte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrará en vigor",
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yürürlüğe girecek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manteniendo el contacto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "görüşmeyi sürdürüyoruz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vazgeçmedi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entrar en vigor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "yürürlüğe girmek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vigencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "geçerlilik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener el orden"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "düzeni sağlamak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entrar en vigor",
+      "en vigor"
+     ],
+     "purple": [
+      "Yürürlüğe girmek"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener"
+     ],
+     "purple": [
+      "sürdürmek"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "mantengo",
+      "Mantener",
+      "mantuvo"
+     ]
+    },
+    {
+     "blue": [
+      "En vigor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:27",
+  "level": "C2",
+  "de": "Gewichtseinheit",
+  "es": "la unidad de peso",
+  "type": "DE",
+  "translation": "ağırlık birimi",
+  "forms": [
+   "la unidad de peso",
+   "unidad de peso",
+   "las unidades de peso",
+   "el kilogramo",
+   "kilogramo",
+   "el kilo",
+   "kilo",
+   "el gramo",
+   "gramos",
+   "la tonelada",
+   "toneladas",
+   "la libra",
+   "la báscula",
+   "la balanza",
+   "la unidad de volumen",
+   "unidad de volumen",
+   "el litro"
+  ],
+  "explanation": [
+   "Temel anlam: la unidad de peso „ağırlık birimi” (kütle birimi) demektir: El kilogramo es la unidad de peso más usada. Çoğulda — las unidades de peso.",
+   "Birimler: el gramo (gram), el kilo (el kilogramo), la tonelada (ton); İngiltere'de ve ABD'de — la libra (libre).",
+   "Tartı — la báscula (insanlar için, büyük), la balanza (terazi; mutfakta, dükkânda). Hacim birimi — la unidad de volumen: el litro."
+  ],
+  "examples": [
+   {
+    "es": "El kilogramo es la unidad de peso del sistema internacional.",
+    "lv": "Kilogram, uluslararası sistemin ağırlık birimidir."
+   },
+   {
+    "es": "En Estados Unidos usan la libra como unidad de peso.",
+    "lv": "ABD'de ağırlık birimi olarak libre kullanılıyor."
+   },
+   {
+    "es": "El camión lleva veinte toneladas de arena.",
+    "lv": "Kamyon yirmi ton kum taşıyor."
+   },
+   {
+    "es": "Quería medio kilo de tomates, por favor.",
+    "lv": "Yarım kilo domates alabilir miyim, lütfen?"
+   },
+   {
+    "es": "El litro es una unidad de volumen.",
+    "lv": "Litre bir hacim birimidir."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tonelada",
+    "meaning": "ton",
+    "example": "La piedra pesa una tonelada. – Taş bir ton çekiyor."
+   },
+   {
+    "word": "la balanza",
+    "meaning": "terazi, mutfak tartısı",
+    "example": "Pon la harina en la balanza. – Unu teraziye koy."
+   },
+   {
+    "word": "el gramo",
+    "meaning": "gram",
+    "example": "Cien gramos de jamón, por favor. – Yüz gram jambon, lütfen."
+   }
+  ],
+  "tip": [
+   "Yarım kilogram — medio kilo.",
+   "Ağırlık birimi — unidad de peso."
+  ],
+  "important": [
+   "La unidad — dişil; çoğulda las unidades.",
+   "Konuşma dilinde el kilo, el kilogramo sözcüğünden daha sık kullanılır."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "las unidades de peso",
+      "la unidad de peso",
+      "unidades de peso",
+      "unidad de peso",
+      "El kilogramo",
+      "kilogramo"
+     ],
+     "purple": [
+      "ağırlık birimi"
+     ]
+    },
+    {
+     "blue": [
+      "el kilogramo",
+      "la tonelada",
+      "kilogramo",
+      "el gramo",
+      "tonelada",
+      "la libra",
+      "el kilo",
+      "libra",
+      "gramo",
+      "kilo"
+     ],
+     "purple": [
+      "gram",
+      "ton"
+     ]
+    },
+    {
+     "blue": [
+      "la unidad de volumen",
+      "unidad de volumen",
+      "la báscula",
+      "la balanza",
+      "el litro",
+      "balanza",
+      "báscula",
+      "litro"
+     ],
+     "purple": [
+      "terazi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la unidad de peso",
+       "unidad de peso",
+       "El kilogramo",
+       "kilogramo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ağırlık birimidir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de peso",
+       "la libra",
+       "libra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ağırlık birimi",
+       "libre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "toneladas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ton"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "kilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kilo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de volumen",
+       "El litro",
+       "litro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hacim birimidir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tonelada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ton"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la balanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "terazi",
+       "mutfak tartısı"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gramo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gram"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "kilo"
+     ]
+    },
+    {
+     "blue": [
+      "unidad de peso"
+     ],
+     "purple": [
+      "Ağırlık birimi"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "el kilogramo",
+      "kilogramo",
+      "el kilo",
+      "kilo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:54",
+  "level": "C2",
+  "de": "Personenkraftwagen",
+  "es": "el turismo",
+  "type": "USAGE",
+  "translation": "binek otomobil",
+  "forms": [
+   "el turismo",
+   "turismo",
+   "turismos",
+   "el coche",
+   "coche",
+   "el turista",
+   "turistas",
+   "el camión",
+   "camión",
+   "la furgoneta",
+   "furgoneta",
+   "el todoterreno",
+   "el vehículo",
+   "vehículos"
+  ],
+  "explanation": [
+   "Temel anlam: el turismo resmî dilde (trafik, istatistik, sigorta) „binek otomobil” demektir: Chocaron un camión y un turismo. Günlük dilde — el coche (araba).",
+   "El turismo sözcüğünün olağan anlamı — turizm: El turismo es clave para la economía. Turist — el turista. Anlamı bağlam gösterir.",
+   "Başka taşıtlar: el camión (kamyon), la furgoneta (kamyonet), el todoterreno (arazi aracı). Resmî dilde taşıt — el vehículo."
+  ],
+  "examples": [
+   {
+    "es": "El accidente fue entre un camión y un turismo.",
+    "lv": "Kazada bir kamyon ile bir binek otomobil çarpıştı."
+   },
+   {
+    "es": "Las ventas de turismos han bajado este año.",
+    "lv": "Bu yıl binek otomobil satışları düştü."
+   },
+   {
+    "es": "He dejado el coche en el garaje.",
+    "lv": "Arabayı garajda bıraktım."
+   },
+   {
+    "es": "El turismo es muy importante para las islas.",
+    "lv": "Turizm adalar için çok önemli."
+   },
+   {
+    "es": "Alquilamos una furgoneta para la mudanza.",
+    "lv": "Taşınmak için bir kamyonet kiraladık."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el vehículo",
+    "meaning": "taşıt, araç",
+    "example": "Los vehículos deben circular despacio. – Araçlar yavaş gitmeli."
+   },
+   {
+    "word": "el turista",
+    "meaning": "turist",
+    "example": "Hay muchos turistas en verano. – Yazın çok turist olur."
+   },
+   {
+    "word": "el todoterreno",
+    "meaning": "arazi aracı",
+    "example": "Para el campo necesitas un todoterreno. – Kırsal bölge için bir arazi aracına ihtiyacın var."
+   }
+  ],
+  "tip": [
+   "Günlük dilde binek otomobil — el coche.",
+   "Haberlerde „un turismo” — binek otomobil, turizm değil."
+  ],
+  "important": [
+   "El turismo (otomobil) — yalnızca resmî dilde.",
+   "Çoğulda — los turismos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el turismo",
+      "el coche",
+      "turismo",
+      "camión",
+      "coche"
+     ],
+     "purple": [
+      "binek otomobil",
+      "araba"
+     ]
+    },
+    {
+     "blue": [
+      "El turismo",
+      "el turista",
+      "turismo",
+      "turista"
+     ],
+     "purple": [
+      "turizm",
+      "Turist"
+     ]
+    },
+    {
+     "blue": [
+      "el todoterreno",
+      "la furgoneta",
+      "el vehículo",
+      "todoterreno",
+      "el camión",
+      "furgoneta",
+      "vehículo",
+      "camión"
+     ],
+     "purple": [
+      "kamyon",
+      "kamyonet",
+      "arazi aracı",
+      "taşıt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "turismo",
+       "camión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kamyon",
+       "binek otomobil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "turismos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "binek otomobil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el coche",
+       "coche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Arabayı"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El turismo",
+       "turismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Turizm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "furgoneta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kamyonet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vehículo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "taşıt",
+       "araç"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el turista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "turist"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el todoterreno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "arazi aracı"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el coche",
+      "coche"
+     ],
+     "purple": [
+      "binek otomobil"
+     ]
+    },
+    {
+     "blue": [
+      "turismo"
+     ],
+     "purple": [
+      "binek otomobil"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El turismo",
+      "turismo"
+     ]
+    },
+    {
+     "blue": [
+      "turismos"
+     ]
+    }
+   ]
+  }
+ }
+]
