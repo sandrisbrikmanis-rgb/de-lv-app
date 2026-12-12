@@ -14,6 +14,8 @@ Pārbauda:
                atkārtots teksts kartītē; vārds divreiz pēc kārtas; translation nesaskan ar 4. posma glosu
                (lang/<l>/vardi.tsv); piemēram nav zilā/violetā akcenta; LV oriģināls piemin latviešu/vācu/angļu valodu
                (jāpielāgo); mērķvalodas tekstā min latviešu valodu; nepareizas pēdiņas.
+  Grieķu (gr, script='grk'): tas pats kā kirilicai, bet ar grieķu burtiem; kirilica, politoniskās zīmes, ς vārda vidū → E;
+               W — „?” aiz grieķu vārda (jābūt „;”), σ vārda beigās.
   Kirilicas valodām (ru, uk, bg): E — jaukti kirilicas/latīņu burti vienā vārdā, teksts bez kirilicas (netulkots);
                uk: krievu burti ы э ъ ё; W — latīņu vārds, kas nav spāņu; lielais burts pēc „Главное:”/„Головна думка:”;
                uk: apostrofs ' vai ʼ (jābūt ’).
@@ -133,6 +135,12 @@ LANG = {
                badwords=r'(?<![^\W\d_])(?:[Кк]е|[Мм]ного|[Тт]огава|[Кк]огато|[Чч]е|[Кк]оито|[Оо]знача\w*|[Ии]зполз\w*|[Вв]инаги|[Сс]лед'
                         r'|[Пп]реди|[Мм]ежду|[Вв]место|[Дд]окато|[Дд]ума|[Дд]умата|[Дд]уми|[Дд]умите|[Оо]тговор\w*|[Ии]зречени\w*|[Пп]рилагателн\w*'
                         r'|[Нн]аречи\w*|[Мм]естоимени\w*|[Уу]дарени\w*|[Нн]акратко|[Шш]та|[Кк]оји|[Дд]а ли|[Вв]еома|[Нн]е ќе|[Сс]пряг\w*)(?![^\W\d_])'),
+    # gr: grieķu raksts, monotoniskā ortogrāfija (Νέα Ελληνικά, Τριανταφυλλίδη), „Βασική ιδέα:” (kā visas 802 data/gr kartītes),
+    # pēdiņas «…» (iekšējās “…”), jautājuma zīme „;”. Hunspell el_GR (LibreOffice, ISO-8859-7 → UTF-8: /home/claude/cache/el/el).
+    # badwords — katharevousa/arhaismi un nepareizas futūra/nolieguma konstrukcijas.
+    'gr': dict(hun=CACHE + '/el/el', main='Βασική ιδέα:', quotes='«»“”', letters='',
+               lvname=r'(?<![^\W\d_])(?:[Λλ]ετον|[Λλ]εττον)', strip=r'(?!)', badquotes='„"‚‘', script='grk', main_lower=True,
+               badwords=r'(?<![^\W\d_])(?:[Οο]υχί|[Εε]ιμί|[Εε]στί|[Θθ]α να|[Νν]α θα|[Δδ]εν να|[Μμ]η θα|[Εε]ις|[Ττ]ην αυτήν|[Δδ]ιά|[Ώώ]στε να μη|[Ττ]ω|[Ττ]οις)(?![^\W\d_])'),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -158,6 +166,9 @@ def ijek_words(t, SP):
                 out.append(w); break
     return out
 CYR = re.compile('[\u0400-\u04FF]'); LAT = re.compile('[A-Za-z\u00C0-\u024F]')
+GRK = re.compile('[\u0370-\u03FF\u1F00-\u1FFF]')
+POLY = re.compile('[\u1F00-\u1FFF\u0313\u0314\u0342\u0345]')  # politoniskās zīmes (monotoniskajā ortogrāfijā nav)
+SCRIPT_RE = {'cyr': CYR, 'grk': GRK}
 
 WORD = re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
 LV_LETTERS = set('āčēģīķļņšūžĀČĒĢĪĶĻŅŠŪŽ')
@@ -180,7 +191,7 @@ class _Multi:
 
 class Spell:
     def __init__(self, path, ok=(), cyr=False):
-        self.cyr = cyr  # kirilicas valodai vārds bez kirilicas nav mērķvalodas vārds (uk_UA spylls pieņem jebkuru latīņu vārdu)
+        self.cyr = cyr if hasattr(cyr, 'search') else (CYR if cyr else None)  # kirilicas/grieķu valodai vārds bez kirilicas nav mērķvalodas vārds (uk_UA spylls pieņem jebkuru latīņu vārdu)
         try:  # vairākas vārdnīcas ar „|” (bs: bs_BA|hr_HR) — vārds der, ja to pieņem kāda no tām
             Ds = [load_dict(x) for x in path.split('|')]
             self.D = Ds[0] if len(Ds) == 1 else _Multi(Ds)
@@ -195,7 +206,7 @@ class Spell:
             return True
         if self.D is None:
             return True
-        if self.cyr and not CYR.search(w):
+        if self.cyr and not self.cyr.search(w):
             return False
         if w not in self.cache:
             D = self.D
@@ -334,19 +345,26 @@ def check_file(l, path, cfg, SP, ES, G, report):
             if '„' in t and '„' not in cfg['quotes']: R('W', f'{k}: pēdiņas „ (jābūt {cfg["quotes"]})')
             if bq := sorted({ch for ch in t if ch in cfg.get('badquotes', '')}):
                 R('W', f'{k}: pēdiņas {"".join(bq)} (jābūt {cfg["quotes"]})')
-            if cfg.get('script') == 'cyr':
-                mix = [w for w in toks(t) if CYR.search(w) and LAT.search(w)]
-                if mix: R('E', f'{k}: jaukti kirilicas un latīņu burti vienā vārdā {mix}')
-                if toks(t) and not CYR.search(t) and any(w.lower() not in S and not ES(w) for w in toks(lt)):
-                    R('E', f'{k}: nav neviena kirilicas burta — netulkots? {t[:70]}')
-                lat = [w for w in toks(t) if LAT.search(w) and not CYR.search(w) and w.lower() not in S
+            if cfg.get('script') in SCRIPT_RE:
+                NAT = SCRIPT_RE[cfg['script']]
+                mix = [w for w in toks(t) if NAT.search(w) and LAT.search(w)]
+                if mix: R('E', f'{k}: jaukti {cfg["script"]} un latīņu burti vienā vārdā {mix}')
+                if toks(t) and not NAT.search(t) and any(w.lower() not in S and not ES(w) for w in toks(lt)):
+                    R('E', f'{k}: nav neviena {cfg["script"]} burta — netulkots? {t[:70]}')
+                lat = [w for w in toks(t) if LAT.search(w) and not NAT.search(w) and w.lower() not in S
                        and not ES(w) and w not in SP.ok and w.lower() not in SP.ok
                        and not re.search(r'-' + re.escape(w) + r'\b', t)  # -ito, -mente (piedēkļi)
                        and w not in set(toks(lt))]  # burtiski no LV (mijas ie/ue/zc, kļūdainās formas, zilbes)
                 if lat: R('W', f'{k}: latīņu burtiem, bet nav spāņu vārds {lat}')
+            if cfg.get('script') == 'grk':
+                if CYR.search(t): R('E', f'{k}: kirilicas burti grieķu tekstā {[w for w in toks(t) if CYR.search(w)]}')
+                if POLY.search(t): R('E', f'{k}: politoniskās zīmes (jābūt monotoniskajai ortogrāfijai) {[w for w in toks(t) if POLY.search(w)]}')
+                if bs := [w for w in toks(t) if re.search('ς(?=[\u0370-\u03FF])', w)]: R('E', f'{k}: ς vārda vidū {bs}')
+                if bs := [w for w in toks(t) if GRK.search(w) and len(w) > 1 and w.endswith('σ')]: R('W', f'{k}: σ vārda beigās (ς?) {bs}')
+                if re.search('[\u0370-\u03FF\u1F00-\u1FFF][»”)]?\\?', t): R('W', f'{k}: grieķu jautājuma zīme ir „;”, ne „?”: {t[:70]}')
             if cfg.get('script') == 'lat' and CYR.search(t):
                 R('E', f'{k}: kirilicas burti latīņu rakstības valodā {[w for w in toks(t) if CYR.search(w)]}')
-            if cfg.get('foreign'):
+            if cfg.get('foreign') and cfg.get('script') != 'grk':
                 fw = [w for w in toks(t) if set(w) & set(cfg['foreign']) and not ES(w)]
                 if fw: R('E', f'{k}: citas valodas burti ({cfg["foreign"]}) {fw}')
             if cfg.get('apos'):
@@ -441,7 +459,7 @@ def main():
     ok = {w.strip() for w in open(okp, encoding='utf-8')} if os.path.exists(okp) else set()
     es_ok = {w.strip() for w in open(os.path.join(HERE, 'check_cards_ok.txt'), encoding='utf-8')} \
         if os.path.exists(os.path.join(HERE, 'check_cards_ok.txt')) else set()
-    SP = Spell(cfg['hun'], ok, cyr=cfg.get('script') == 'cyr'); ES = Spell(ES_HUN, es_ok); G = glosses(l)
+    SP = Spell(cfg['hun'], ok, cyr=SCRIPT_RE.get(cfg.get('script'))); ES = Spell(ES_HUN, es_ok); G = glosses(l)
     cnt = Counter(); flagged = set(); allc = []
     def report(kind, path, cid, msg):
         cnt[kind] += 1; flagged.add(cid)
