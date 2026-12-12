@@ -361,6 +361,9 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 if POLY.search(t): R('E', f'{k}: politoniskās zīmes (jābūt monotoniskajai ortogrāfijai) {[w for w in toks(t) if POLY.search(w)]}')
                 if bs := [w for w in toks(t) if re.search('ς(?=[\u0370-\u03FF])', w)]: R('E', f'{k}: ς vārda vidū {bs}')
                 if bs := [w for w in toks(t) if GRK.search(w) and len(w) > 1 and w.endswith('σ')]: R('W', f'{k}: σ vārda beigās (ς?) {bs}')
+                for m in re.finditer(r'(?<![^\W\d_])(?:σε|σ’|με|για|από|απ’|χωρίς|μετά|πριν|ως|προς|κατά|αντί|μέχρι|σαν|εκτός)\s+[«“]?([A-Za-zÁÉÍÓÚÜÑáéíóúüñ][^\s,.;:»”)]*)', t, flags=re.I):
+                    if len(m.group(1)) > 2 and not re.search(r'-\W*$|/', m.group(1)):
+                        R('W', f'{k}: grieķu prievārds tieši pirms spāņu vārda (vajag artikulu/vārdu: „με το …”, „με την πρόθεση …”): …{t[max(0, m.start() - 20):m.end() + 15]}…')
                 if re.search('[\u0370-\u03FF\u1F00-\u1FFF][»”)]?\\?', t): R('W', f'{k}: grieķu jautājuma zīme ir „;”, ne „?”: {t[:70]}')
             if cfg.get('script') == 'lat' and CYR.search(t):
                 R('E', f'{k}: kirilicas burti latīņu rakstības valodā {[w for w in toks(t) if CYR.search(w)]}')
