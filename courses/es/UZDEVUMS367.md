@@ -67,6 +67,12 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 37. Neliec blakus slovāku `sa` un spāņu `si`/`a`/`no` („sa si”, „sa a”) — pirms spāņu vārda raksti „slovo”, „zápor”, „spojka”.
 38. Violetajā darbības vārdam vienmēr ar `sa`/`si`, ja tas ir blakus (`učím sa`, `páči sa`) — k-01…03 izlaists ~18×.
 
+### Mācības no SK k-08…k-11 pārbaudes
+39. Imperatīvu tulko tieši pēc spāņu personas (`Pesa` → `Odváž, prosím, …`), bez liekiem „mi”, „vy”.
+40. Bohemismi/kalki: `v zdravom tele` (ne „vo zdravom”), `zobúdzať sa na budík` (ne „s budíkom”); enklītiķis `zatiaľ čo sa brat hrá`.
+41. Ja slovāku vārds rakstās tāpat kā spāņu forma (`pacienta`), violetajā to neliek.
+42. **Piemēros salīdzinājuma vārdiem (comparison[].word formas examples[].es) zilais + violetais obligāti, kā CS** — k-08…11, k-16…19 tulkotāji tos izlaida (~150 piemēru); labots ar skriptu (zilie no cards/cs) + violetie ar roku.
+
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS365/366
 - `python3 courses/es/tools/gen_accents.py cards/sk/k-NN.json cards/sk/k-NN.json` ieliek zilos un daļu violeto; **violetos pārskati katrai kartītei ar roku**.
 - **blue** = spāņu vārds/formas; **purple** = slovāku atbilsme tieši tādā formā, kā tekstā (`malom`, `mladší`, `napísal`); **green** = `comparison[].word`. Katrs termins = precīza apakšvirkne savā tekstā kā vesels vārds, bez dublikātiem, tukšas krāsas neraksta.
