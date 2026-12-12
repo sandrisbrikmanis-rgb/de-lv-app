@@ -116,6 +116,15 @@ LANG = {
                badwords=r'(?<![^\W\d_])(?:[Кк]огда|[Сс]ейчас|[Тт]олько|[Оо]чень|[Хх]орошо|[Ее]сли|[Кк]отор\w*|[Тт]акже|[Вв]сегда'
                         r'|[Яя]вля\w*|[Бб]ыл\w*|[Бб]ыть|[Сс]егодня|[Зз]автра|[Мм]ожно|[Нн]ельзя|[Сс]лишком'
                         r'|[Нн]е ще|[Тт]ут же|[Пп]очему|[Пп]отому|[Чч]тобы|[Чч]то|[Гг]де|[Кк]уда|[Мм]ежду прочим)(?![^\W\d_])'),
+    # sl: slovēņu (kā data/sl un 4. posms lang/sl): „Glavna misel:”, pēdiņas »…« (iekšējās „…“), č š ž; ć đ → E.
+    # sl_SI Hunspell lielāko daļu kroātismu/srbismu nepazīst (W); badwords — tie, ko pieņem vai kas ir citā nozīmē (kad, sada, nego, glavna ideja …).
+    'sl': dict(hun=CACHE + '/sl/sl_SI', main='Glavna misel:', quotes='»«„“', letters='čšžČŠŽ',
+               lvname=r'[Ll]atvijsk|[Ll]atvij|[Ll]etonsk|[Ll]atvijšč', strip=r'(?!)', badquotes='”"‘’‚', main_lower=True, script='lat',
+               foreign='ćđěřůäôľĺŕťďňąęłśźżńàèùâêîûçœĆĐĚŘŮÄÔĽĹŔŤĎŇĄĘŁŚŹŻŃ',
+               badwords=r'(?<![^\W\d_])(?:[Kk]ad|[Ss]ada|[Nn]ego|[Gg]lavna ideja|[Mm]olim|[Dd]a li|[Šš]pansk[aou]|[Šš]panjol\w*'
+                        r'|[Rr]iječ\w*|[Zz]nači|[Šš]to|[Šš]ta|[Jj]er|[Tt]akođer|[Uu]vijek|[Gg]dje|[Ss]a|[Tt]ko|[Zz]amjenic\w*|[Pp]rijedlog\w*'
+                        r'|[Ii]menic\w*|[Pp]ridjev\w*|[Rr]ečenic\w*|[Vv]eoma|[Pp]uno|[Zz]bog|[Kk]roz|[Ii]li|[Vv]eć|[Bb]aš|[Kk]ao|[Ss]ve|[Ss]vi'
+                        r'|[Nn]ešto|[Nn]išta|[Nn]aglasak\w*|[Aa]kcenat\w*|[Hh]iljad\w*|[Ss]edmic\w*|[Pp]orodic\w*|[Tt]ačn\w*)(?![^\W\d_])'),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
