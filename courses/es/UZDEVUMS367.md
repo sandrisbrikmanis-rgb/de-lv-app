@@ -73,6 +73,11 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 41. Ja slovāku vārds rakstās tāpat kā spāņu forma (`pacienta`), violetajā to neliek.
 42. **Piemēros salīdzinājuma vārdiem (comparison[].word formas examples[].es) zilais + violetais obligāti, kā CS** — k-08…11, k-16…19 tulkotāji tos izlaida (~150 piemēru); labots ar skriptu (zilie no cards/cs) + violetie ar roku.
 
+### Mācības no SK k-24…k-27 pārbaudes
+43. Bohemismi: `zjednávať cenu` (ne „jednať o cene”), `tváriť sa, akoby` (ne „robiť, akoby”), `do skorého videnia`, `deklarovať` (ne „precleniť”). `z povolania` = pēc profesijas; por vocación = `z presvedčenia`.
+44. Rekcija: `napomáhať rozvoju` (datīvs), `povahy — pováh`; komats pirms salīdzinājuma „ako” tikai, ja seko teikums ar darbības vārdu; `ktorý` (ne „taký, kto”).
+45. Zilā slazda dēļ nepārveido teikumu negramatiski (b2:1745) — labāk izņem vārdu no zilā.
+
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS365/366
 - `python3 courses/es/tools/gen_accents.py cards/sk/k-NN.json cards/sk/k-NN.json` ieliek zilos un daļu violeto; **violetos pārskati katrai kartītei ar roku**.
 - **blue** = spāņu vārds/formas; **purple** = slovāku atbilsme tieši tādā formā, kā tekstā (`malom`, `mladší`, `napísal`); **green** = `comparison[].word`. Katrs termins = precīza apakšvirkne savā tekstā kā vesels vārds, bez dublikātiem, tukšas krāsas neraksta.
