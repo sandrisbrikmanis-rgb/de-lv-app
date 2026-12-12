@@ -26,6 +26,7 @@ Vajag: pip install --break-system-packages spylls; Hunspell vārdnīcas no
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/pl_PL/pl_PL.{dic,aff} → $HUNSPELL_CACHE/pl/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/cs_CZ/cs_CZ.{dic,aff} → $HUNSPELL_CACHE/cs/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/sk_SK/sk_SK.{dic,aff} → $HUNSPELL_CACHE/sk/
+  https://raw.githubusercontent.com/LibreOffice/dictionaries/master/hr_HR/hr_HR.{dic,aff} → $HUNSPELL_CACHE/hr/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/es/es_ES.{dic,aff} → $ES_HUNSPELL (bez paplašinājuma)
 Ja Hunspell nav pieejams, pārējās pārbaudes notiek (Hunspell izlaista; ar zilo/violeto pārbaudi daļēji).
 """
@@ -44,6 +45,7 @@ ES_HUN = os.environ.get('ES_HUNSPELL', '/home/claude/es/cache/es_ES')
 # script='cyr' — kirilicas valoda: latīņu vārdi drīkst būt tikai spāņu (W), jaukti burti vienā vārdā (E).
 # main_lower — pēc prefiksa „…:” mazais burts (W, ja lielais); foreign — citas valodas burti (uk: krievu ы э ъ ё → E);
 # apos — vienīgais pareizais apostrofs kirilicas vārda iekšā (uk ’ U+2019; ' un ʼ → W).
+# badwords — regex vārdiem, kas nav mērķvalodas normā (hr: srbizmi hiljada, šta, da li, treba da …) → W.
 # script='lat' — latīņu rakstības valoda: kirilicas burti tekstā → E; foreign arī latīņu burtiem (pl: čehu/slovāku/franču → E).
 LANG = {
     'en': dict(hun=CACHE + '/en/en_GB', main='Main idea:', quotes='“”‘’', letters='',
@@ -64,6 +66,10 @@ LANG = {
     'sk': dict(hun=CACHE + '/sk/sk_SK', main='Hlavná myšlienka:', quotes='„“‚‘', letters='čšžäČŠŽÄ',
                lvname=r'[Ll]otyš', strip=r'(?!)', badquotes='”"«»', main_lower=True, script='lat',
                foreign='ěřůąęłśźżńćàèùâêîûçœĚŘŮĄĘŁŚŹŻŃĆ'),
+    'hr': dict(hun=CACHE + '/hr/hr_HR', main='Glavna ideja:', quotes='„”‚’', letters='čšžČŠŽ',
+               lvname=r'[Ll]atvij|[Ll]etons', strip=r'(?!)', badquotes='“"«»‘', main_lower=True, script='lat',
+               foreign='ěřůäôľĺŕťďňąęłśźżńàèùâêîûçœĚŘŮÄÔĽĹŔŤĎŇĄĘŁŚŹŻŃ',
+               badwords=r'(?<![^\W\d_])(?:[Hh]iljad\w*|[Šš]ta|[Pp]orodic\w*|[Ss]edmic\w*|[Dd]a li|[Tt]reba da|[Mm]oraš da|[Mm]oram da|[Mm]ožeš da|[Mm]ogu da)(?![^\W\d_])'),
 }
 CYR = re.compile('[\u0400-\u04FF]'); LAT = re.compile('[A-Za-z\u00C0-\u024F]')
 
@@ -255,6 +261,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 ba = re.findall(r"[\u0400-\u04FF]['\u02BC][\u0400-\u04FF]", t)
                 if ba: R('W', f'{k}: apostrofs jābūt {cfg["apos"]} {ba}')
             if re.search(cfg['lvname'], t): R('W', f'{k}: min latviešu valodu: {t[:80]}')
+            if cfg.get('badwords') and (bw := re.findall(cfg['badwords'], t)):
+                R('W', f'{k}: nevēlami vārdi/konstrukcijas (citas valodas normas) {bw}')
             if re.search(r'\b(\w+) \1\b', t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
             if len(lt) >= 25 and not (0.5 <= len(t) / len(lt) <= 2.0):
                 R('W', f'{k}: garums {len(t)}/{len(lt)}: {t[:70]}')
