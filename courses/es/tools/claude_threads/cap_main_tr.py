@@ -23,7 +23,7 @@ for f in sys.argv[1:]:
         if not t.startswith(MAIN): continue
         m = re.match(r'(\s*)([^\W\d_]+)', t[len(MAIN):])
         if not m or not m.group(2)[0].islower() or m.group(2).lower() in S: continue
-        if ESD.lookup(m.group(2)) and not TR.lookup(m.group(2)): continue  # spāņu vārds (estar) — kā LV
+        if ESD.lookup(m.group(2)) and (not TR.lookup(m.group(2)) or m.group(2) in ('ser', 'estar', 'hay', 'tener', 'para', 'de', 'en', 'a', 'o', 'y', 'ya', 'su', 'mi', 'hasta', 'son', 'al', 'ama', 'ten')): continue  # spāņu vārds (estar) — kā LV
         w = m.group(2); W = tr_upper1(w)
         c['explanation'][0] = t[:len(MAIN)] + m.group(1) + W + t[len(MAIN) + m.end():]
         a = c['sectionAccents'].get('explanation', [{}])[0]
