@@ -2013,7 +2013,7 @@
    "enterrar"
   ],
   "explanation": [
-   "Perusajatus: desenterrar tarkoittaa ’kaivaa esiin’ maasta (se, mikä oli haudattu): El perro desenterró un hueso.",
+   "Perusajatus: desenterrar tarkoittaa ’kaivaa esiin’ maasta (sen, mikä oli haudattu): El perro desenterró un hueso.",
    "Taipuu kuten cerrar (e → ie): desentierro, desentierras, desentierra, desenterramos, desenterráis, desentierran; subjuntivo que desentierre.",
    "Vastakohta — enterrar (haudata). Kuopan kaivaminen — cavar: cavar un agujero. Kuvaannollisesti — tuoda taas päivänvaloon: desenterrar el pasado."
   ],
@@ -6528,7 +6528,7 @@
    },
    {
     "es": "Vendrá, sin duda.",
-    "lv": "Hän tulee ehdottomasti."
+    "lv": "Hän tulee epäilemättä."
    },
    {
     "es": "Seguro que te gusta.",
@@ -6612,7 +6612,11 @@
        "sin duda"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "epäilemättä"
+      ]
+     }
     },
     {
      "es": {
@@ -8106,7 +8110,7 @@
    "dejas"
   ],
   "explanation": [
-   "Perusajatus: ’lainata’ joltakulta (saada käyttöön) on espanjaksi pedir prestado: Le pedí prestado el coche a mi hermano. Lainata jollekulle (antaa käyttöön) — prestar: ¿Me prestas tu bici? Suomen ’lainata’ kattaa molemmat suunnat, espanjassa verbit ovat eri.",
+   "Perusajatus: ’lainata’ joltakulta (saada käyttöön) on espanjaksi pedir prestado: Le pedí prestado el coche a mi hermano. Lainata jollekulle (antaa käyttöön) — prestar: ¿Me prestas tu bici? Suomen ’lainata’ kattaa molemmat suunnat, espanjassa niille on eri verbit.",
    "Prestar on säännöllinen. Pedir taipuu e → i: pido, pides; indefinido pidió.",
    "Puhekielessä kysytään usein näin: ¿Me prestas…? tai ¿Me dejas…? (Lainaatko minulle…?). Dejar tarkoittaa tässä ’lainata’."
   ],
@@ -8154,7 +8158,7 @@
    "Arkikielessä: ¿Me dejas…? — Lainaatko…?"
   ],
   "important": [
-   "Jos haluat lainata itse, älä sano ¿Puedo prestar tu coche?; oikein on ¿Me prestas tu coche?",
+   "Jos haluat lainata joltakulta, älä sano ¿Puedo prestar tu coche?; oikein on ¿Me prestas tu coche?",
    "Keneltä lainataan — a alguien: Se lo pedí prestado a Ana."
   ],
   "sectionAccents": {
@@ -8595,7 +8599,7 @@
    {
     "word": "bueno",
     "meaning": "kiltti; hyvä",
-    "example": "Hoy has sido muy bueno. – Olit tänään tosi kiltti."
+    "example": "Hoy has sido muy bueno. – Olit tänään hyvin kiltti."
    },
    {
     "word": "educado",
@@ -10358,7 +10362,7 @@
   "comparison": [
    {
     "word": "sobre",
-    "meaning": "yllä",
+    "meaning": "päällä; yllä",
     "example": "El gato duerme sobre el sofá. – Kissa nukkuu sohvalla."
    },
    {
@@ -10480,6 +10484,7 @@
      },
      "meaning": {
       "purple": [
+       "päällä",
        "yllä"
       ]
      }

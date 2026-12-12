@@ -13,6 +13,7 @@ def whole(t, w): return re.search(r'(?<![^\W\d_])' + re.escape(w) + r'(?![^\W\d_
 def fix_acc(rules, text):
     if not isinstance(rules, dict): return
     for col in list(rules):
+        if not isinstance(rules[col], list): continue  # {'none': true}
         out = []
         for t in rules[col]:
             if not whole(text, t):

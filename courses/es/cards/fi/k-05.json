@@ -2499,7 +2499,7 @@
    },
    {
     "es": "Trajo una botella de vino.",
-    "lv": "Hän otti mukaansa viinipullon."
+    "lv": "Hän toi viinipullon."
    },
    {
     "es": "Ve a buscar al médico, por favor.",
@@ -2607,7 +2607,11 @@
        "Trajo"
       ]
      },
-     "lv": {}
+     "lv": {
+      "purple": [
+       "toi"
+      ]
+     }
     },
     {
      "es": {
@@ -8757,7 +8761,7 @@
    "impongas"
   ],
   "explanation": [
-   "Perusajatus: imponer tarkoittaa ’tyrkyttää’, ’määrätä’ (sääntöjä, rangaistus, oma mielipide): No me impongas tus ideas.",
+   "Perusajatus: imponer tarkoittaa ’tyrkyttää’, ’määrätä’ (säännöt, rangaistus, oma mielipide): No me impongas tus ideas.",
    "Taipuu kuten poner: impongo, impones, impone; indefinido impuse, impuso; futuro impondré; participio impuesto; subjuntivo que imponga; imperatiivi impón.",
    "Imponerse — saada tahtonsa läpi, voittaa: El equipo local se impuso por dos a cero. El impuesto — vero (sama muoto kuin participio)."
   ],
@@ -10593,7 +10597,7 @@
    },
    {
     "es": "Han disuelto el parlamento.",
-    "lv": "Eduskunta on hajotettu."
+    "lv": "Parlamentti on hajotettu."
    },
    {
     "es": "Remueve hasta que el cacao se disuelva.",
@@ -11054,7 +11058,7 @@
   "comparison": [
    {
     "word": "el ingreso",
-    "meaning": "sairaalaan otto; talletus",
+    "meaning": "sairaalaan ottaminen; talletus",
     "example": "Su ingreso en el hospital fue ayer. – Hänet otettiin sairaalaan eilen."
    },
    {
@@ -11182,6 +11186,7 @@
      },
      "meaning": {
       "purple": [
+       "sairaalaan ottaminen",
        "talletus"
       ]
      }

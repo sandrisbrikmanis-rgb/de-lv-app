@@ -12,7 +12,8 @@ with open(rev, encoding='utf-8') as a, open(fx, 'w', encoding='utf-8') as b:
     for line in a:
         p = line.rstrip('\n').split('\t')
         if len(p) >= 4 and re.match(r'^[abc][12]:\d+$', p[0]): b.write('\t'.join(p[:4]) + '\n')
-print(subprocess.run(['python3', T + '/tools/fix_cards_text.py', L, fx], capture_output=True, text=True).stdout.strip())
+_r = subprocess.run(['python3', T + '/tools/fix_cards_text.py', L, fx], capture_output=True, text=True); print(_r.stdout.strip())
+if _r.returncode: sys.exit('fix_cards_text KĻŪDA — nekas nav ierakstīts:\n' + _r.stderr.strip()[-800:])
 D = {f: json.load(open(f'{T}/cards/{L}/{f}.json', encoding='utf-8')) for f in files}
 C = {c['id']: c for d in D.values() for c in d}
 def whole(t, w): return re.search(r'(?<![^\W\d_])' + re.escape(w) + r'(?![^\W\d_])', t) is not None

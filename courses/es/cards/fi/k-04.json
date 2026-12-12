@@ -2315,7 +2315,7 @@
   ],
   "explanation": [
    "Perusajatus: el idioma tarkoittaa ’kieltä’ (esimerkiksi espanja, suomi). Sana on espanjassa maskuliini, vaikka se päättyy a-kirjaimeen — kuten el problema, el tema.",
-   "Synonyymi la lengua tarkoittaa samoin kuin suomen kieli sekä puhuttua kieltä että kieltä suussa. Äidinkieli — la lengua materna.",
+   "Synonyymi la lengua tarkoittaa samoin kuin suomen sana kieli sekä puhuttua kieltä että kieltä suussa. Äidinkieli — la lengua materna.",
    "Kielten nimet ovat espanjassa maskuliineja ja kirjoitetaan pienellä alkukirjaimella: el español, el letón, el inglés."
   ],
   "examples": [
@@ -2776,7 +2776,7 @@
    },
    {
     "es": "El otro día vi a tu hermano.",
-    "lv": "Eräänä päivänä äskettäin näin veljesi."
+    "lv": "Näin veljesi tässä eräänä päivänä."
    }
   ],
   "comparison": [
@@ -3444,7 +3444,7 @@
    },
    {
     "word": "hacia",
-    "meaning": "noin (kellonajasta); kohti",
+    "meaning": "jonkin maissa (kellonajasta); kohti",
     "example": "Llegó hacia las cinco. – Hän saapui viiden maissa."
    }
   ],
@@ -3453,7 +3453,7 @@
    "Mihin aikaan? — ¿A qué hora?"
   ],
   "important": [
-   "Tunnin edellä tarvitaan artikkeli: a las ocho, ei a ocho.",
+   "Tuntiluvun edellä tarvitaan artikkeli: a las ocho, ei a ocho.",
    "Kello yhdeltä — a la una (yksikössä)."
   ],
   "sectionAccents": {
@@ -3579,6 +3579,7 @@
      },
      "meaning": {
       "purple": [
+       "jonkin maissa",
        "kohti"
       ]
      }
@@ -7153,7 +7154,7 @@
   "explanation": [
    "Perusajatus: espanjassa ei ole yhtä verbiä, joka vastaisi suomen ’tulla joksikin’. Ilmaus convertirse en tarkoittaa ’muuttua joksikin’, tulla joksikin muuksi: El agua se convierte en hielo.",
    "Ammatti tai asema omalla työllä — hacerse: Se hizo médico; ohimenevä tunne — ponerse: Se puso triste; pitkä tie päämäärään — llegar a ser.",
-   "Verbissä convertir e vaihtuu: ie / i: se convierte, se convirtió. Suomen ’huomenna tulee kylmä’ ilmaistaan espanjassa futuro-muodolla: Mañana hará frío."
+   "Verbissä convertir vokaali vaihtelee e → ie / i: se convierte, se convirtió. Suomen ’huomenna tulee kylmä’ ilmaistaan espanjassa futuro-muodolla: Mañana hará frío."
   ],
   "examples": [
    {
@@ -7610,7 +7611,7 @@
   "examples": [
    {
     "es": "¿Cómo te llamas?",
-    "lv": "- Mikä sinun nimesi on?"
+    "lv": "Mikä sinun nimesi on?"
    },
    {
     "es": "¿Cómo se dice esto en español?",
@@ -8549,7 +8550,7 @@
    {
     "word": "las noticias",
     "meaning": "uutiset",
-    "example": "Veo las noticias. – Katson uutiset."
+    "example": "Veo las noticias. – Katson uutisia."
    }
   ],
   "tip": [
