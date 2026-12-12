@@ -164,7 +164,7 @@ LANG = {
                foreign='ãõåøæœàèìòùäëïšžćđčřůęąłńśźżÃÕÅØÆŒÀÈÌÒÙÄËÏŠŽĆĐČŘŮĘĄŁŃŚŹŻ',
                badwords=r"(?<![^\W\d_])(?:[Hh]erşey\w*|[Bb]irşey\w*|[Hh]içbirşey\w*|[Hh]iç bir|[Hh]er hangi|[Bb]ir çok|[Bb]ir kaç|[Yy]anlız|[Yy]alnış\w*"
                         r"|[Hh]erkez|[Mm]alesef|[Yy]ada|[Pp]ekçok|[Bb]irsürü|[Dd]ahil\w*|(?:Türkçe|İspanyolca|İngilizce|Almanca|Letonca|Fransızca|İtalyanca|Latince|Portekizce)'\w+"
-                        r"|[Ss]paince|[Ii]spanyolca|[Ii]spanya\w*|[Ii]spanyol\w*)(?![^\W\d_])"),
+                        r"|[Ss]paince|[Ii]spanyolca|[Ii]spanya\w*|[Ii]spanyol\w*|[Kk]onuşmada|[Ss]ohbette)(?![^\W\d_])"),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -365,6 +365,10 @@ def check_file(l, path, cfg, SP, ES, G, report):
         elif cfg.get('main_lower') and re.match(r'\s*[^\W\d_]', c['explanation'][0][len(cfg['main']):]) \
                 and c['explanation'][0][len(cfg['main']):].lstrip()[:1].isupper():
             R('W', f'explanation[0]: pēc „{cfg["main"]}” lielais burts (jābūt mazajam, ja nav īpašvārds)')
+        if cfg.get('agglut'):  # tr: pēc „Temel anlam:” turku vārds — lielais burts (TDK), spāņu vārds — kā LV
+            m0 = re.match(r'\s*([^\W\d_]+)', c['explanation'][0][len(cfg['main']):])
+            if m0 and m0.group(1)[:1].islower() and m0.group(1).lower() not in spanish_tokens(c) and not ES(m0.group(1)):
+                R('W', f'explanation[0]: pēc „{cfg["main"]}” turku vārds ar mazo burtu (TDK — lielais): {m0.group(1)}')
         # 2. teksti
         S = spanish_tokens(c)
         T = dict(texts(c)); LT = dict(texts(L))
