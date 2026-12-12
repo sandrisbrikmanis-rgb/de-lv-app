@@ -14,6 +14,8 @@ Pārbauda:
                atkārtots teksts kartītē; vārds divreiz pēc kārtas; translation nesaskan ar 4. posma glosu
                (lang/<l>/vardi.tsv); piemēram nav zilā/violetā akcenta; LV oriģināls piemin latviešu/vācu/angļu valodu
                (jāpielāgo); mērķvalodas tekstā min latviešu valodu; nepareizas pēdiņas.
+  Somu (fi): pareizrakstība ar Voikko (hun='voikko:fi'); W — galotne ar kolu pie spāņu vārda (ser:n), spāņu vārds + postpozīcija
+               bez somu ģenitīva (ser jälkeen), prepozīcija + spāņu vārds (ilman se), puhekieli (mä, sä, tää), kalki (tulla olemaan, omata).
   Grieķu (gr, script='grk'): tas pats kā kirilicai, bet ar grieķu burtiem; kirilica, politoniskās zīmes, ς vārda vidū → E;
                W — „?” aiz grieķu vārda (jābūt „;”), σ vārda beigās.
   Kirilicas valodām (ru, uk, bg): E — jaukti kirilicas/latīņu burti vienā vārdā, teksts bez kirilicas (netulkots);
@@ -141,6 +143,19 @@ LANG = {
     'gr': dict(hun=CACHE + '/el/el', main='Βασική ιδέα:', quotes='«»“”', letters='',
                lvname=r'(?<![^\W\d_])(?:[Λλ]ετον|[Λλ]εττον)', strip=r'(?!)', badquotes='„"‚‘', script='grk', main_lower=True,
                badwords=r'(?<![^\W\d_])(?:[Οο]υχί|[Εε]ιμί|[Εε]στί|[Θθ]α να|[Νν]α θα|[Δδ]εν να|[Μμ]η θα|[Εε]ις|[Ττ]ην αυτήν|[Δδ]ιά|[Ώώ]στε να μη|[Ττ]ω|[Ττ]ίνος|[Ττ]ίνα|[Εε]πί μακρόν|[Εε]πλήγη)(?![^\W\d_])'),
+    # fi: somu kirjakieli (Kielitoimiston sanakirja), „Perusajatus:” (kā data/fi 679×), „Muodot:”, pēdiņas ”…” (nozīmēm ’…’).
+    # Pareizrakstība — Voikko (hun='voikko:fi'). foreign — igauņu õ un citu valodu burti → E. badwords — puhekieli, kalki,
+    # galotne ar kolu pie spāņu vārda („ser:n”, „agua:ta” → „verbin ser”, „sanaa agua”). postpos — spāņu vārds + postpozīcija
+    # bez somu ģenitīva pirms tā („ser jälkeen” → „verbin ser jälkeen”), prepos — prepozīcija + spāņu vārds („ilman se” → „ilman pronominia se”).
+    'fi': dict(hun='voikko:fi', main='Perusajatus:', quotes='”’', letters='äöåÄÖÅšžŠŽ',
+               lvname=r'(?<![^\W\d_])[Ll]atvi', strip=r'(?!)', badquotes='“„«»"‘‚', main_lower=True, script='lat',
+               foreign='õøæßčćđěřůąęłśźżńľĺŕťďňàèùâêîûçœÕØÆČĆĐĚŘŮĄĘŁŚŹŻŃĽĹŔŤĎŇ',
+               badwords=r'(?<![^\W\d_])(?:[Mm]ä|[Ss]ä|[Mm]un|[Ss]un|[Mm]ulla|[Ss]ulla|[Mm]ulle|[Ss]ulle|[Mm]ulta|[Ss]ulta|[Mm]ua|[Ss]ua'
+                        r'|[Tt]ää|[Nn]ää|[Tt]oi|[Nn]oi|[Nn]iinku|[Kk]ans|[Jj]oo|[Mm]e \w+(?:aan|ään)|[Tt]ule\w* olemaan|[Oo]ma(?:ta|a|avat|si|ttu)'
+                        r'|\w+ toimesta'
+                        r'|[A-Za-zÁÉÍÓÚÑáéíóúñü]+:(?:n|a|ä|ta|tä|ssa|ssä|sta|stä|lla|llä|lle|lta|ltä|na|nä|ksi|in|iin|ihin|t|ään|aan))(?![^\W\d_])',
+               postpos=r'jälkeen|kanssa|edessä|edellä|takana|sijaan|asemesta|avulla|mukaan|takia|vuoksi|kautta|yhteydessä|lisäksi|perässä|välillä|sisällä|luona|puolesta|tilalla|tilalle',
+               prepos=r'ennen|ilman|paitsi|kohti'),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -180,7 +195,21 @@ LV_MENTION = re.compile(r'latvie|vācu|vāciski|angļu|angliski|Latvij', re.I)
 SECTIONS = (('explanation', None), ('examples', 5), ('comparison', 3), ('tip', 2), ('important', 2))
 
 
+class _Voikko:
+    """fi: Voikko (apt install libvoikko1 voikko-fi python3-libvoikko) — LibreOffice somu Hunspell nav.
+    Defises salikteni (ser-verbi, indefinido-aikamuoto): der, ja pēdējā daļa ir somu vārds."""
+    def __init__(self, lang):
+        import libvoikko
+        self.v = libvoikko.Voikko(lang)
+    def lookup(self, w):
+        if self.v.spell(w): return True
+        p = [x for x in w.split('-') if x]
+        return len(p) > 1 and bool(self.v.spell(p[-1]))
+
+
 def load_dict(path):
+    if path.startswith('voikko:'):
+        return _Voikko(path.split(':', 1)[1])
     from spylls.hunspell import Dictionary
     return Dictionary.from_files(path)
 
@@ -377,6 +406,13 @@ def check_file(l, path, cfg, SP, ES, G, report):
             if re.search(cfg['lvname'], t): R('W', f'{k}: min latviešu valodu: {t[:80]}')
             if cfg.get('badwords') and (bw := [x for x in re.findall(cfg['badwords'], t) if x.lower() not in S]):
                 R('W', f'{k}: nevēlami vārdi/konstrukcijas (citas valodas normas) {bw}')
+            if cfg.get('postpos'):  # fi: spāņu vārdam galotni nevar pielikt → vajag somu vārdu ģenitīvā/partitīvā (verbin ser jälkeen, ilman pronominia se)
+                for m in re.finditer(r'(?<![^\W\d_])([^\W\d_]+(?:-[^\W\d_]+)*)\s+([^\W\d_]+)\s+(?:' + cfg['postpos'] + r')(?![^\W\d_])', t):
+                    if m.group(2).lower() in S and not SP(m.group(2)) and not m.group(1).lower().endswith('n'):
+                        R('W', f'{k}: spāņu vārds + postpozīcija bez somu vārda ģenitīvā („verbin ser jälkeen”): …{m.group()}…')
+                for m in re.finditer(r'(?<![^\W\d_])(?:' + cfg['prepos'] + r')\s+([^\W\d_]+)(?![^\W\d_])', t, flags=re.I):
+                    if m.group(1).lower() in S and not SP(m.group(1)):
+                        R('W', f'{k}: prepozīcija + spāņu vārds bez somu vārda („ilman pronominia se”, „ennen verbiä ser”): …{m.group()}…')
             if cfg.get('ijek') and (ij := ijek_words(t, SP)):
                 R('W', f'{k}: iespējama ijekavica (ekavisks variants arī ir vārds) {ij}')
             if re.search(r'\b(\w+) \1\b', t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
