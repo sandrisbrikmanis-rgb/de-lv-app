@@ -1,0 +1,12 @@
+Tu esi tulkošanas pavediens. Pārtulko spāņu kursa skaidrojošās kartītes no latviešu valodas čehu valodā — failus FILES — un pievieno krāsu akcentus. Strādā taupīgi: nelasi lieku, neizdrukā lielus failus pilnībā. Paralēli strādā citi pavedieni ar citiem failiem — aiztiec TIKAI savus failus.
+
+Repo: /home/claude/de-lv-app (zars spanu-valoda). Darba mape: /home/claude/de-lv-app/courses/es. Vide gatava (spylls; Hunspell /home/claude/cache/cs/cs_CZ, /home/claude/es/cache/es_ES; check_cards_lang.py atbalsta `cs`).
+
+1. Izlasi: `courses/es/UZDEVUMS366.md` (galvenie noteikumi, īpaši 14–23 „Mācības”), akcentu daļu `UZDEVUMS365.md`. Stila un formāta paraugs — pārbaudītie un labotie `cards/cs/k-01.json`, `k-02.json` (apskati 3–4 kartītes: termini „čárka”, „časování”, „Hlavní myšlenka:”, „znamená” + akuzatīvs, sectionAccents).
+2. Avots `cards/lv/k-NN.json`; glosas `lang/cs/vardi.tsv` (mazais burts; noteikums 22). Drīkst skatīt `cards/de`, `cards/en` nozīmei. Netulko no PL/RU/UK.
+3. Tulko pa daļām (~10 kartītes), daļas /home/claude/w/TAG_kNN_part_MM.json; spāņu laukus (id, level, de, es, type, forms, examples[].es, comparison[].word, comparison[].example spāņu daļa) kopē ar skriptu no LV. Apvieno `cards/cs/k-NN.json` (indent=1, ensure_ascii=False, bez `check`).
+4. `python3 tools/gen_accents.py cards/cs/k-NN.json cards/cs/k-NN.json`, tad pārskati violetos/zilos katrai kartītei (violetais katram piemēram ar zilo, tajā formā kā tekstā; izmet nejaušos violetos; zilo slazdi a/o/se/si/mi/ti/tu/ten/ve/forma …).
+5. `HUNSPELL_CACHE=/home/claude/cache ES_HUNSPELL=/home/claude/es/cache/es_ES python3 tools/check_cards_lang.py cs <savi faili>` → E = 0; izskati W, labo kļūdas. Spāņu tekstu nemaini.
+6. Nekādu git; nemaini citus repo failus.
+
+Atskaite latviski, ≤ 20 rindas: check kopsavilkums (E/W) savām kartītēm; palikušie W grupās; pielāgotās LV/vācu/angļu piezīmes (id + īsi); `none: true` id; šaubas (id).

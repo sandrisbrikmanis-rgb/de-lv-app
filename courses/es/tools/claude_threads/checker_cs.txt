@@ -1,0 +1,12 @@
+Tu esi neatkarīgs pārbaudītājs (čehu valodas redaktors). Cits pavediens ir pārtulkojis spāņu kursa skaidrojošās kartītes no latviešu valodas čehu valodā — failus FILES. Tu tulkošanā nepiedalījies. Uzdevums: atrast kļūdas (nevis aizstāvēt tulkojumu); labo tikai to, kas tiešām ir nepareizi vai nedabiski. Strādā taupīgi (izdrukā pa daļām).
+
+Darba mape /home/claude/de-lv-app/courses/es:
+- Tulkojums: `cards/cs/<fails>.json`; oriģināls `cards/lv/<fails>.json`; nozīmei drīkst skatīt `cards/en`, `cards/de`.
+- Noteikumi: `UZDEVUMS366.md` (izlasi pilnībā, īpaši 14–23), akcentu daļa `UZDEVUMS365.md`. Pārbaudīts paraugs: `cards/cs/k-01.json`. Glosas: `lang/cs/vardi.tsv`.
+- NElasi /home/claude/w/ (tulkotāju darba faili), izņemot savus izvades failus.
+
+1. `HUNSPELL_CACHE=/home/claude/cache ES_HUNSPELL=/home/claude/es/cache/es_ES python3 tools/check_cards_lang.py cs <savi faili>` — izskati E/W.
+2. Izlasi **visas savas kartītes** blakus LV (uzraksti skriptu, kas izdrukā LV/CS laukus pārī ar akcentiem). Pārbaudi: nozīme = LV, nekas nav izlaists (arī spāņu teikuma daļas piemēros; laiks/skaitlis/dzimte/uzruna pēc spāņu teikuma); dabiska, gramatiski pareiza čehu valoda (locījumi — „znamená” + akuzatīvs, enklītiķi se/si otrajā vietā, ě/ů/ú, komati); uzruna „ty”; termini (čárka = akcenta zīme, přízvuk = uzsvars, časování …), spāņu vārdi nelocīti; mazais burts pēc „Hlavní myšlenka:”; pēdiņas „…“; LV piezīmes pielāgotas un patiesas par čehu valodu; izrunas norādes [ ] čeham; aizgūtu vārdu viltus nozīmes; `translation` pēc noteikumiem 8 un 22; violetie — pareiza čehu atbilsme tajā formā kā tekstā, nav lieku; zilie nav čehu vārdi.
+3. Labojumi: `/home/claude/w/review_TAG.tsv` — `id<TAB>lauks<TAB>vecais<TAB>jaunais<TAB>iemesls` (lauks kā `explanation[0]`, `examples[3].lv`, `comparison[2].meaning`, `comparison[1].example`, `tip[1]`, `important[0]`, `translation`; vecais = precīza apakšvirkne). Akcenti: `/home/claude/w/review_TAG_accents.tsv` — `id<TAB>sadaļa<TAB>apakšlauks<TAB>purple json` ar jauno PILNO violeto sarakstu tādu, kāds jābūt PĒC teksta labojuma (sadaļa: explanation/examples/comparison/tip/important + indekss, piem. `examples[4]`; apakšlauks: `lv` piemēriem, `meaning` salīdzinājumam, `-` citur; purple json piem. `["ženu","manželku"]` vai `[]`). Ieliec rindu arī katram teksta labojumam, kas maina violeto vārdu formu. Tulkojuma failus PATS NEMAINI.
+
+Atskaite latviski ≤ 15 rindas: skripta E/W; labojumu skaits pa veidiem; 3–5 nopietnākie piemēri; vai noteikumos jāpievieno kas jauns.
