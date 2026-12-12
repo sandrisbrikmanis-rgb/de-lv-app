@@ -125,6 +125,14 @@ LANG = {
                         r'|[Rr]iječ\w*|[Zz]nači|[Šš]to|[Šš]ta|[Jj]er|[Tt]akođer|[Uu]vijek|[Gg]dje|[Ss]a|[Tt]ko|[Zz]amjenic\w*|[Pp]rijedlog\w*'
                         r'|[Ii]menic\w*|[Pp]ridjev\w*|[Rr]ečenic\w*|[Vv]eoma|[Pp]uno|[Zz]bog|[Kk]roz|[Ii]li|[Vv]eć|[Bb]aš|[Kk]ao|[Ss]ve|[Ss]vi'
                         r'|[Nn]ešto|[Nn]išta|[Nn]aglasak\w*|[Aa]kcenat\w*|[Hh]iljad\w*|[Ss]edmic\w*|[Pp]orodic\w*|[Tt]ačn\w*)(?![^\W\d_])'),
+    # mk: maķedoniešu (kā data/mk un 4. posms lang/mk): kirilica, „Главна идеја:”, „Форми:”, pēdiņas „…“ (iekšējās «…»), ѓ ќ ѕ љ њ џ ј ѐ ѝ.
+    # foreign — bulgāru ъ щ ю я й ь, krievu ы э ё, ukraiņu і ї є ґ, serbu ђ ћ → E; badwords — bulgārismi/serbismi, ko mk Hunspell pieņem vai kas nav MK norma.
+    'mk': dict(hun=CACHE + '/mk/mk_MK', main='Главна идеја:', quotes='„“«»', letters='',
+               lvname=r'(?<![^\W\d_])(?:[Лл]атвиј|[Лл]атвиск|[Лл]атиш)', strip=r'(?!)', badquotes='”"‘’‚', script='cyr', main_lower=True,
+               foreign='ъщюяйьыэёіїєґђћЪЩЮЯЙЬЫЭЁІЇЄҐЂЋ',
+               badwords=r'(?<![^\W\d_])(?:[Кк]е|[Мм]ного|[Тт]огава|[Кк]огато|[Чч]е|[Кк]оито|[Оо]знача\w*|[Ии]зполз\w*|[Вв]инаги|[Сс]лед'
+                        r'|[Пп]реди|[Мм]ежду|[Вв]место|[Дд]окато|[Дд]ума|[Дд]умата|[Дд]уми|[Дд]умите|[Оо]тговор\w*|[Ии]зречени\w*|[Пп]рилагателн\w*'
+                        r'|[Нн]аречи\w*|[Мм]естоимени\w*|[Уу]дарени\w*|[Нн]акратко|[Шш]та|[Кк]оји|[Дд]а ли|[Вв]еома|[Нн]е ќе|[Сс]пряг\w*)(?![^\W\d_])'),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
