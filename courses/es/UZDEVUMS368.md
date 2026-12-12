@@ -94,3 +94,9 @@ HUNSPELL_CACHE=/home/claude/cache ES_HUNSPELL=/home/claude/es/cache/es_ES python
 
 ## Neatkarīgā pārbaude (otrs pavediens)
 Pārbaudes pavediens tulkošanā nepiedalās un tulkotāja atskaiti neredz. Tas palaiž skriptu, salīdzina **katru** kartīti ar LV oriģinālu (nozīme, nekas nav izlaists, dabiska standarta horvātu valoda bez srbizmiem un ekavicas, uzruna, termini, vids/laiks, violeto pareizība, zilo slazdi) un raksta labojumus `id<TAB>lauks<TAB>vecais<TAB>jaunais<TAB>iemesls` + akcentu labojumus. Labojumus ievieš `tools/claude_threads/apply_review.py hr TAG k-NN …`.
+
+### Mācības no HR k-01…k-03 pārbaudes (2026-12-12)
+51. Emfāze = `isticanje` (`Tú dolazi za isticanje`), ne „naglasak” (noteikums 14). `obvezan` (ne „obavezan”).
+52. Enklītiķis otrajā vietā arī pēc garas pirmās frāzes: `Nedjeljom poslijepodne se odmaram`, `Poslije ručka se malo odmaram`; `Koliko te je stajao auto?` (palīgverbs neizkrīt). Horvātu `se`/`u`/`mi` nestāv tieši blakus tādam pašam spāņu vārdam („o prelazi u u” → pārfrāzē).
+53. Ierastu darbību — nesvršeni (`Zaspivam gledajući televiziju`, ne „Zaspim”); presente ar skaidru nākotnes nozīmi (`Te lo digo luego`, `Te escribo cuando llegue`) drīkst tulkot ar futur I (`Reći ću ti`, `Napisat ću ti`). Violetais uz `je`/`su` saliktā formā pieļaujams (kā SK/CS).
+54. Pēc noliegta `imati` — ģenitīvs (`Nemam nikakve ideje`).
