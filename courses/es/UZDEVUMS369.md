@@ -76,6 +76,11 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 45. Noteikums 30 attiecas uz **visiem** serbu prievārdiem tieši pirms spāņu vārda: `od`, `u`, `uz`, `za`, `posle`, `bez`, `iz` (`spaja se u oblik al`, `uz predlog por`, `za lice vosotros`, `izveden od imenice el día`).
 46. Salīdzinājuma `meaning` violetajā neliek spāņu vārdus un iekavās citētus spāņu vārdus. `desde hace dos años` = `već dve godine` (ne „od pre dve godine”). `ni … ni` (ne „ne …, ne …”).
 
+### Mācības no SR k-16…k-19 pārbaudes
+47. Darbības vārda mijas: „**Konjuguje se sa e → ie**” (ne „Menja se e → ie”, 8×); dzimtei: „X se ne menja po rodu” (ne „ne menja rod”).
+48. Violetajā nekad nav spāņu vārda, apstākļa vārdu (juče, savršeno), gramatikas terminu („znakom”, „objekat”) vai vārdu ar citu nozīmi.
+49. Enklītiķis otrajā vietā arī pēc laika apstākļa: `Ove godine je kiša bila…`, `Posle pobede su svi…`. „Ako će se događaj tek desiti” (ne „Ako se događaj tek desiti”).
+
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS365/368
 - `python3 courses/es/tools/gen_accents.py cards/sr/k-NN.json cards/sr/k-NN.json` ieliek zilos un daļu violeto; tad `python3 courses/es/tools/claude_threads/copy_es_blue.py sr hr k-NN …`; **violetos pārskati katrai kartītei ar roku**.
 - **blue** = spāņu vārds/formas; **purple** = serbu atbilsme tieši tādā formā, kā tekstā (`malom`, `mlađi`, `napisao`); **green** = `comparison[].word`. Katrs termins = precīza apakšvirkne savā tekstā kā vesels vārds, bez dublikātiem, tukšas krāsas neraksta.
