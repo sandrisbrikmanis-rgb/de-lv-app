@@ -159,7 +159,7 @@ LANG = {
     # tr: turku (Türkiye Türkçesi, TDK Yazım Kılavuzu; kā data/tr un 4. posms lang/tr): „Temel anlam:” (data/tr 82× pret „Kısaca:” 42×),
     # „Biçimler:”, pēdiņas „…” (data/tr 243× pret “…” 161×), iekšējās ‘…’; apostrofs ' tikai īpašvārdiem (İspanya'da, Juan'ın), NEKAD spāņu vārdam.
     # Hunspell tr_TR (LibreOffice) — cirkumfleksu (hâlâ, dâhil, resmî) nepazīst → circ=True (pārbauda bez ^).
-    'tr': dict(hun=CACHE + '/tr/tr_TR', main='Temel anlam:', quotes='„”‘’', letters='', circ=True, agglut=True,
+    'tr': dict(hun=CACHE + '/tr/tr_TR', main='Temel anlam:', quotes='„”‘’', letters='öÖ', circ=True, agglut=True,
                lvname=r'(?<![^\W\d_])(?:[Ll]eton)', strip=r'(?!)', badquotes='“«»"‚', main_lower=False, script='lat',
                foreign='ãõåøæœàèìòùäëïšžćđčřůęąłńśźżÃÕÅØÆŒÀÈÌÒÙÄËÏŠŽĆĐČŘŮĘĄŁŃŚŹŻ',
                badwords=r"(?<![^\W\d_])(?:[Hh]erşey\w*|[Bb]irşey\w*|[Hh]içbirşey\w*|[Hh]iç bir|[Hh]er hangi|[Bb]ir çok|[Bb]ir kaç|[Yy]anlız|[Yy]alnış\w*"
