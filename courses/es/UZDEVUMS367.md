@@ -61,6 +61,12 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 33. Saliktā pagātne: `urobil som`, `začala si`, `prišli sme` (palīgverbs pēc pirmā akcentētā vārda: `Včera som začal…`); 3. personā bez palīgverba (`začal`).
 34. Ievadvārdus un palīgteikumus atdala ar komatiem (`že`, `ktorý`, `keď`, `ak`, `aby`, `lebo`; pirms `a` komatu neliek, izņemot pretstatu/secību pēc Pravidiel).
 
+### Mācības no SK k-01…k-03 pārbaudes (2026-12-12)
+35. `translation`: glosas vārdu, kas tajā pašā kartītē ir **cita salīdzinājuma vārda nozīme** (a1:413 „milovať” = amar, a1:435 „chytiť” = agarrar, a1:358 „hlasný” = alto), neliek.
+36. `učiť sa španielčinu` (ne „učiť sa po španielsky”); `zdá sa mi, že je to dobrý nápad` (ne „zdá sa mi to dobrý nápad”); `znamená rodičov` (akuzatīvs arī daudzskaitlī dzīvajiem).
+37. Neliec blakus slovāku `sa` un spāņu `si`/`a`/`no` („sa si”, „sa a”) — pirms spāņu vārda raksti „slovo”, „zápor”, „spojka”.
+38. Violetajā darbības vārdam vienmēr ar `sa`/`si`, ja tas ir blakus (`učím sa`, `páči sa`) — k-01…03 izlaists ~18×.
+
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS365/366
 - `python3 courses/es/tools/gen_accents.py cards/sk/k-NN.json cards/sk/k-NN.json` ieliek zilos un daļu violeto; **violetos pārskati katrai kartītei ar roku**.
 - **blue** = spāņu vārds/formas; **purple** = slovāku atbilsme tieši tādā formā, kā tekstā (`malom`, `mladší`, `napísal`); **green** = `comparison[].word`. Katrs termins = precīza apakšvirkne savā tekstā kā vesels vārds, bez dublikātiem, tukšas krāsas neraksta.

@@ -2,7 +2,7 @@ Tu esi tulkošanas pavediens. Pārtulko spāņu kursa skaidrojošās kartītes n
 
 Repo: /home/claude/de-lv-app (zars spanu-valoda). Darba mape: /home/claude/de-lv-app/courses/es. Vide gatava (spylls; Hunspell /home/claude/cache/sk/sk_SK, /home/claude/es/cache/es_ES; check_cards_lang.py atbalsta `sk`).
 
-1. Izlasi: `courses/es/UZDEVUMS367.md` (galvenie noteikumi, īpaši 14–34), akcentu daļu `UZDEVUMS365.md`. Formāta/akcentu paraugs — apstiprinātās čehu `cards/cs/k-01.json` (apskati 2–3 kartītes; NEtulko no čehu — bohemismi!). Slovāku stilam — 2–3 `study` kartītes no `../../data/sk/a1.js` (grep „Hlavná myšlienka”).
+1. Izlasi: `courses/es/UZDEVUMS367.md` (galvenie noteikumi, īpaši 14–38), akcentu daļu `UZDEVUMS365.md`. Formāta/akcentu paraugs — apstiprinātās čehu `cards/cs/k-01.json` (apskati 2–3 kartītes; NEtulko no čehu — bohemismi!). Slovāku stilam — 2–3 `study` kartītes no `../../data/sk/a1.js` (grep „Hlavná myšlienka”).
 2. Avots `cards/lv/k-NN.json`; glosas `lang/sk/vardi.tsv` (noteikumi 8, 22, 25). Drīkst skatīt `cards/de`, `cards/en` nozīmei. Netulko no CS/PL/RU/UK.
 3. Tulko pa daļām (~10 kartītes), daļas /home/claude/w/TAG_kNN_part_MM.json; spāņu laukus (id, level, de, es, type, forms, examples[].es, comparison[].word, comparison[].example spāņu daļa) kopē ar skriptu no LV. Apvieno `cards/sk/k-NN.json` (indent=1, ensure_ascii=False, bez `check`).
 4. `python3 tools/gen_accents.py cards/sk/k-NN.json cards/sk/k-NN.json`, tad pārskati violetos/zilos katrai kartītei (violetais katram piemēram ar zilo, tajā formā kā tekstā; izmet nejaušos violetos; zilo slazdi a/o/u/si/mi/ti/tu/ten/no/so/forma …).
