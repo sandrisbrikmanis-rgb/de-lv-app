@@ -1,0 +1,10620 @@
+[
+ {
+  "id": "a1:170",
+  "level": "A1",
+  "de": "euch",
+  "es": "os • vosotros",
+  "type": "DE",
+  "translation": "te; teitä; teille",
+  "forms": [
+   "os",
+   "vosotros",
+   "vosotras"
+  ],
+  "explanation": [
+   "Perusajatus: vosotros tarkoittaa ’te’ – kun puhut useammalle ihmiselle, joita sinuttelet. Jos kaikki ovat naisia – vosotras. Os on ’teitä, teille’ objektina verbin edellä: Os veo (näen teidät), Os doy… (annan teille…).",
+   "Preposition jälkeen käytetään muotoa vosotros: con vosotros, para vosotras.",
+   "Sanaa vosotros käytetään Espanjassa. Kohteliaasti useammalle ihmiselle sanotaan ustedes (verbi monikon 3. persoonassa)."
+  ],
+  "examples": [
+   {
+    "es": "¿Vosotros sois de aquí?",
+    "lv": "Oletteko te täältä kotoisin?"
+   },
+   {
+    "es": "Os espero en la estación.",
+    "lv": "Odotan teitä asemalla."
+   },
+   {
+    "es": "Os traigo un regalo.",
+    "lv": "Tuon teille lahjan."
+   },
+   {
+    "es": "Este pastel es para vosotras.",
+    "lv": "Tämä kakku on teille."
+   },
+   {
+    "es": "¿Venís con nosotros?",
+    "lv": "Tuletteko meidän kanssamme?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ustedes",
+    "meaning": "te (kohteliaasti, useammalle)",
+    "example": "¿Ustedes quieren algo más? – Haluatteko te vielä jotakin?"
+   },
+   {
+    "word": "nosotros",
+    "meaning": "me",
+    "example": "Nosotros vivimos en Riga. – Me asumme Riiassa."
+   },
+   {
+    "word": "vuestro",
+    "meaning": "teidän",
+    "example": "¿Es vuestro coche? – Onko se teidän autonne?"
+   }
+  ],
+  "tip": [
+   "Vosotros-muodon verbipäätteet: -áis, -éis, -ís: habláis, coméis, vivís.",
+   "Sana os on verbin edellä: Os quiero mucho."
+  ],
+  "important": [
+   "Subjektina sana vosotros jätetään usein pois: ¿Venís? = ¿Vosotros venís?",
+   "Preposition jälkeen älä sano os: para vosotros, ei para os."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vosotros",
+      "vosotras",
+      "Os"
+     ],
+     "purple": [
+      "te",
+      "teitä",
+      "teille"
+     ]
+    },
+    {
+     "blue": [
+      "vosotros",
+      "vosotras"
+     ]
+    },
+    {
+     "blue": [
+      "vosotros",
+      "ustedes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Vosotros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "te"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Os"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teitä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Os"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teille"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vosotras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teille"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nosotros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "meidän kanssamme"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ustedes"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "te"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "nosotros"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "me"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vuestro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "teidän"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Vosotros"
+     ]
+    },
+    {
+     "blue": [
+      "os",
+      "Os"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vosotros",
+      "Vosotros"
+     ]
+    },
+    {
+     "blue": [
+      "vosotros",
+      "os"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:172",
+  "level": "A1",
+  "de": "fahren",
+  "es": "ir en coche",
+  "type": "DE",
+  "translation": "mennä autolla; kulkea (kulkuneuvolla)",
+  "forms": [
+   "ir en",
+   "conducir",
+   "conduces"
+  ],
+  "explanation": [
+   "Perusajatus: espanjassa kulkemisesta kulkuneuvolla sanotaan yleensä ir (mennä) + en + kulkuneuvo: ir en coche, ir en tren, ir en bici – kuten suomessa ’mennä autolla, junalla’. Jalan – ir a pie.",
+   "Auton ajaminen on conducir (Espanjassa): ¿Sabes conducir? Määränpää ilmaistaan prepositiolla a: Voy a Madrid en tren.",
+   "Verbi conducir on epäsäännöllinen: conduzco, conduje, condujeron."
+  ],
+  "examples": [
+   {
+    "es": "Voy al trabajo en coche.",
+    "lv": "Menen töihin autolla."
+   },
+   {
+    "es": "Mañana vamos a Sevilla en tren.",
+    "lv": "Huomenna menemme Sevillaan junalla."
+   },
+   {
+    "es": "Mis hijos van al colegio en bici.",
+    "lv": "Lapseni menevät kouluun pyörällä."
+   },
+   {
+    "es": "¿Conduces tú o conduzco yo?",
+    "lv": "Ajatko sinä vai ajanko minä?"
+   },
+   {
+    "es": "Hoy voy a pie.",
+    "lv": "Tänään menen jalan."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "conducir",
+    "meaning": "ajaa (autoa)",
+    "example": "No sé conducir. – En osaa ajaa autoa."
+   },
+   {
+    "word": "viajar",
+    "meaning": "matkustaa",
+    "example": "Me gusta viajar. – Pidän matkustamisesta."
+   },
+   {
+    "word": "coger",
+    "meaning": "ottaa; mennä (kulkuneuvolla)",
+    "example": "Cojo el autobús. – Menen bussilla."
+   }
+  ],
+  "tip": [
+   "Millä? – en: en coche, en avión; mutta a pie, a caballo.",
+   "Espanjassa sanotaan usein coger el tren / el autobús."
+  ],
+  "important": [
+   "Älä sano ir con el coche; oikein: ir en coche.",
+   "Suomen ’ajaa’ ei ole espanjassa yksi verbi – ir en … tai conducir merkityksen mukaan."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ir en coche",
+      "ir en"
+     ],
+     "purple": [
+      "mennä autolla"
+     ]
+    },
+    {
+     "blue": [
+      "conducir"
+     ]
+    },
+    {
+     "blue": [
+      "conducir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en coche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "autolla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en tren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "junalla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en bici"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pyörällä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Conduces",
+       "conduzco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ajatko",
+       "ajanko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "a pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jalan"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "conducir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ajaa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "viajar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "matkustaa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ottaa",
+       "mennä"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {
+     "blue": [
+      "coger"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ir en coche",
+      "ir en"
+     ]
+    },
+    {
+     "blue": [
+      "conducir",
+      "ir en"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:183",
+  "level": "A1",
+  "de": "fertig",
+  "es": "listo",
+  "type": "SERESTAR",
+  "translation": "valmis",
+  "forms": [
+   "listo",
+   "lista",
+   "listos"
+  ],
+  "explanation": [
+   "Perusajatus: listo tarkoittaa ’valmis’. Merkityksen ratkaisee verbi: estar listo – olla valmis, mutta ser listo – olla fiksu, nokkela.",
+   "Muodot: listo, lista, listos, listas. Adjektiivi mukautuu substantiiviin suvussa ja luvussa: La cena está lista.",
+   "Rakenne estar listo para + substantiivi tai infinitiivi tarkoittaa ’olla valmis johonkin’: Estoy listo para salir."
+  ],
+  "examples": [
+   {
+    "es": "¿Estás listo?",
+    "lv": "Oletko valmis?"
+   },
+   {
+    "es": "La cena está lista.",
+    "lv": "Illallinen on valmis."
+   },
+   {
+    "es": "Estamos listos para salir.",
+    "lv": "Olemme valmiita lähtemään."
+   },
+   {
+    "es": "Tu hermana es muy lista.",
+    "lv": "Siskosi on todella fiksu."
+   },
+   {
+    "es": "¡Listo! Ya podemos empezar.",
+    "lv": "Valmista! Nyt voimme aloittaa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "preparado",
+    "meaning": "valmisteltu, valmiina",
+    "example": "Todo está preparado. – Kaikki on valmisteltu."
+   },
+   {
+    "word": "inteligente",
+    "meaning": "älykäs",
+    "example": "Es una persona inteligente. – Hän on älykäs ihminen."
+   },
+   {
+    "word": "terminado",
+    "meaning": "loppuun tehty",
+    "example": "El trabajo está terminado. – Työ on tehty loppuun."
+   }
+  ],
+  "tip": [
+   "Opettele parina: estar listo – olla valmis, ser listo – olla fiksu.",
+   "Toiminnan edellä käytetään prepositiota para: Estoy lista para empezar."
+  ],
+  "important": [
+   "Lause Soy listo tarkoittaa ’olen fiksu’, ei ’olen valmis’.",
+   "Nainen sanoo lista: ¿Estás lista?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "listo"
+     ],
+     "purple": [
+      "valmis"
+     ]
+    },
+    {
+     "blue": [
+      "listos",
+      "lista",
+      "listo"
+     ]
+    },
+    {
+     "blue": [
+      "listo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "listo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valmis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valmis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valmiita"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fiksu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Listo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Valmista"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "preparado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "valmisteltu",
+       "valmiina"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "inteligente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "älykäs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "terminado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "loppuun tehty"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "listo"
+     ],
+     "purple": [
+      "valmis"
+     ]
+    },
+    {
+     "blue": [
+      "lista"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "listo"
+     ]
+    },
+    {
+     "blue": [
+      "lista"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:187",
+  "level": "A1",
+  "de": "finden",
+  "es": "encontrar • considerar",
+  "type": "IRREG",
+  "translation": "löytää; pitää (jonakin)",
+  "forms": [
+   "encontrar",
+   "encuentro",
+   "encuentras",
+   "encontré",
+   "considero",
+   "parece"
+  ],
+  "explanation": [
+   "Perusajatus: encontrar tarkoittaa ’löytää’: No encuentro las llaves. ’Pitää jonakin’, olla jotakin mieltä on considerar tai puheessa useammin me parece: Me parece interesante.",
+   "Verbissä encontrar o → ue: encuentro, encuentras, encuentra, encuentran; mutta encontramos, encontráis. Indefinido-muoto encontré; subjuntivo-muoto que encuentre.",
+   "Ilmaus encontrarse con tarkoittaa ’tavata sattumalta’: Me encontré con Luis."
+  ],
+  "examples": [
+   {
+    "es": "No encuentro mi móvil.",
+    "lv": "En löydä puhelintani."
+   },
+   {
+    "es": "¿Has encontrado piso?",
+    "lv": "Oletko löytänyt asunnon?"
+   },
+   {
+    "es": "Me parece una buena idea.",
+    "lv": "Mielestäni se on hyvä idea."
+   },
+   {
+    "es": "Considero que es demasiado caro.",
+    "lv": "Pidän sitä liian kalliina."
+   },
+   {
+    "es": "Ayer me encontré con tu madre.",
+    "lv": "Eilen tapasin äitisi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "buscar",
+    "meaning": "etsiä",
+    "example": "Busco trabajo. – Etsin työtä."
+   },
+   {
+    "word": "parecer",
+    "meaning": "näyttää joltakin, tuntua",
+    "example": "¿Qué te parece? – Mitä mieltä olet siitä?"
+   },
+   {
+    "word": "hallar",
+    "meaning": "löytää (kirjakielinen)",
+    "example": "Hallaron una solución. – He löysivät ratkaisun."
+   }
+  ],
+  "tip": [
+   "Etsin – busco; löysin – encontré.",
+   "Mielipiteeseen puheessa: Me parece bien / mal."
+  ],
+  "important": [
+   "Älä sano encontro; oikein: encuentro.",
+   "’Mitä mieltä olet siitä?’ asiasta kysyttäessä – ¿Qué te parece?, ei ¿Cómo lo encuentras?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "considerar",
+      "encuentro",
+      "encontrar",
+      "parece"
+     ],
+     "purple": [
+      "löytää",
+      "Pitää"
+     ]
+    },
+    {
+     "blue": [
+      "encuentras",
+      "encuentro",
+      "encontrar",
+      "encontré"
+     ]
+    },
+    {
+     "blue": [
+      "encontré"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encuentro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "löydä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Has encontrado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Oletko löytänyt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mielestäni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Considero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pidän"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encontré"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tapasin"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "buscar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "etsiä"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "parecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "näyttää joltakin",
+       "tuntua"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hallar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "löytää"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "encontré"
+     ],
+     "purple": [
+      "löysin"
+     ]
+    },
+    {
+     "blue": [
+      "parece"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "encuentro"
+     ]
+    },
+    {
+     "blue": [
+      "encuentras",
+      "parece"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:189",
+  "level": "A1",
+  "de": "Fisch",
+  "es": "el pez",
+  "type": "FORM",
+  "translation": "kala",
+  "forms": [
+   "pez",
+   "peces",
+   "pescado"
+  ],
+  "explanation": [
+   "Perusajatus: el pez on elävä kala vedessä. Kala ruokana on el pescado.",
+   "Monikossa kirjain z vaihtuu kirjaimeksi c: los peces.",
+   "Sana pez on maskuliini: un pez pequeño."
+  ],
+  "examples": [
+   {
+    "es": "En el río hay muchos peces.",
+    "lv": "Joessa on paljon kaloja."
+   },
+   {
+    "es": "Mi hijo tiene un pez rojo.",
+    "lv": "Pojallani on kultakala."
+   },
+   {
+    "es": "Hoy cenamos pescado.",
+    "lv": "Tänään syömme illalliseksi kalaa."
+   },
+   {
+    "es": "Los peces nadan en el agua.",
+    "lv": "Kalat uivat vedessä."
+   },
+   {
+    "es": "¿Prefieres carne o pescado?",
+    "lv": "Otatko mieluummin lihaa vai kalaa?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el pescado",
+    "meaning": "kala (ruokana)",
+    "example": "El pescado está fresco. – Kala on tuoretta."
+   },
+   {
+    "word": "el marisco",
+    "meaning": "äyriäiset; meren antimet",
+    "example": "Me encanta el marisco. – Rakastan äyriäisiä."
+   },
+   {
+    "word": "pescar",
+    "meaning": "kalastaa",
+    "example": "Vamos a pescar. – Mennään kalastamaan."
+   }
+  ],
+  "tip": [
+   "Vedessä – pez, lautasella – pescado.",
+   "Muista: -z → -ces: pez → peces, lápiz → lápices."
+  ],
+  "important": [
+   "Ravintolassa älä sano pez; oikein: pescado.",
+   "Älä kirjoita pezes; oikein: peces."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el pescado",
+      "pescado",
+      "el pez",
+      "pez"
+     ],
+     "purple": [
+      "kala"
+     ]
+    },
+    {
+     "blue": [
+      "peces"
+     ]
+    },
+    {
+     "blue": [
+      "pez"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "peces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaloja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kultakala"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pescado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalaa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kalat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pescado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalaa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el pescado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kala"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el marisco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "äyriäiset",
+       "meren antimet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pescar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kalastaa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pescado",
+      "pez"
+     ]
+    },
+    {
+     "blue": [
+      "peces",
+      "pez"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pescado",
+      "pez"
+     ]
+    },
+    {
+     "blue": [
+      "peces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:192",
+  "level": "A1",
+  "de": "fliegen",
+  "es": "volar",
+  "type": "IRREG",
+  "translation": "lentää",
+  "forms": [
+   "volar",
+   "vuelo",
+   "vuela",
+   "vuelan",
+   "volamos",
+   "volé",
+   "vuele"
+  ],
+  "explanation": [
+   "Perusajatus: volar tarkoittaa ’lentää’ – lintu, lentokone tai ihminen lentokoneella.",
+   "Presente-aikamuodossa o → ue: vuelo, vuelas, vuela, vuelan; mutta volamos, voláis. Subjuntivo-muoto que vuele. Muut aikamuodot ovat säännöllisiä: volé, volaba, volaré.",
+   "Sana el vuelo tarkoittaa ’lentoa, lentovuoroa’: El vuelo sale a las ocho."
+  ],
+  "examples": [
+   {
+    "es": "Los pájaros vuelan alto.",
+    "lv": "Linnut lentävät korkealla."
+   },
+   {
+    "es": "Mañana vuelo a Barcelona.",
+    "lv": "Huomenna lennän Barcelonaan."
+   },
+   {
+    "es": "Nunca he volado en avión.",
+    "lv": "En ole koskaan lentänyt lentokoneella."
+   },
+   {
+    "es": "El tiempo vuela.",
+    "lv": "Aika lentää."
+   },
+   {
+    "es": "Nuestro vuelo tiene retraso.",
+    "lv": "Lentomme on myöhässä."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el vuelo",
+    "meaning": "lento, lentovuoro",
+    "example": "¿A qué hora es el vuelo? – Mihin aikaan lento lähtee?"
+   },
+   {
+    "word": "viajar",
+    "meaning": "matkustaa",
+    "example": "Viajamos en avión. – Matkustamme lentokoneella."
+   },
+   {
+    "word": "aterrizar",
+    "meaning": "laskeutua",
+    "example": "El avión aterriza a las tres. – Lentokone laskeutuu kello kolme."
+   }
+  ],
+  "tip": [
+   "Painollinen o → ue: vuelo; painoton pysyy: volamos.",
+   "Määränpää – a: volar a Roma."
+  ],
+  "important": [
+   "Älä sano volo; oikein: vuelo.",
+   "Sanat el vuelo (’lento’) ja vuelo (’lennän’) kirjoitetaan samalla tavalla."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "volar"
+     ],
+     "purple": [
+      "lentää"
+     ]
+    },
+    {
+     "blue": [
+      "volamos",
+      "vuelan",
+      "vuela",
+      "vuele",
+      "vuelo",
+      "volé"
+     ]
+    },
+    {
+     "blue": [
+      "el vuelo",
+      "El vuelo",
+      "vuelo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vuelan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lentävät"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vuelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lennän"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "he volado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lentänyt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vuela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lentää"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vuelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lentomme"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vuelo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lento",
+       "lentovuoro"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "viajar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "matkustaa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aterrizar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "laskeutua"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "volamos",
+      "vuelo"
+     ]
+    },
+    {
+     "blue": [
+      "volar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vuelo"
+     ]
+    },
+    {
+     "blue": [
+      "el vuelo",
+      "vuelo"
+     ],
+     "purple": [
+      "lennän"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:195",
+  "level": "A1",
+  "de": "Foto",
+  "es": "la foto",
+  "type": "GENDER",
+  "translation": "valokuva",
+  "forms": [
+   "foto",
+   "fotos",
+   "fotografía"
+  ],
+  "explanation": [
+   "Perusajatus: la foto on ’valokuva’. Sana on lyhenne sanasta la fotografía, joten se pysyy feminiininä, vaikka päättyy -o.",
+   "Monikossa las fotos. Adjektiivi on feminiinissä: una foto bonita.",
+   "Valokuvata – hacer una foto tai sacar una foto."
+  ],
+  "examples": [
+   {
+    "es": "Mira esta foto.",
+    "lv": "Katso tätä valokuvaa."
+   },
+   {
+    "es": "¿Nos haces una foto?",
+    "lv": "Otatko meistä valokuvan?"
+   },
+   {
+    "es": "Las fotos del viaje son preciosas.",
+    "lv": "Matkan valokuvat ovat upeita."
+   },
+   {
+    "es": "Es una foto antigua de mis abuelos.",
+    "lv": "Se on vanha valokuva isovanhemmistani."
+   },
+   {
+    "es": "Necesito una foto para el pasaporte.",
+    "lv": "Tarvitsen passikuvan."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la moto",
+    "meaning": "moottoripyörä (la motocicleta)",
+    "example": "La moto es nueva. – Moottoripyörä on uusi."
+   },
+   {
+    "word": "la mano",
+    "meaning": "käsi (myös -o, feminiini)",
+    "example": "Tengo las manos frías. – Käteni ovat kylmät."
+   },
+   {
+    "word": "la imagen",
+    "meaning": "kuva",
+    "example": "La imagen es clara. – Kuva on selkeä."
+   }
+  ],
+  "tip": [
+   "Lyhenteet säilyttävät alkuperäisen sanan suvun: la foto (fotografía), la moto (motocicleta).",
+   "Hacer una foto – valokuvata."
+  ],
+  "important": [
+   "Älä sano el foto tai una foto bonito.",
+   "Monikko on fotos, ei fotoes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fotografía",
+      "la foto",
+      "foto"
+     ],
+     "purple": [
+      "valokuva"
+     ]
+    },
+    {
+     "blue": [
+      "fotos",
+      "foto"
+     ]
+    },
+    {
+     "blue": [
+      "foto"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "foto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valokuvaa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "foto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valokuvan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fotos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valokuvat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "foto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valokuva"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "foto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "passikuvan"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la moto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "moottoripyörä"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "käsi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la imagen"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kuva"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fotografía",
+      "la foto",
+      "la moto",
+      "foto",
+      "moto"
+     ]
+    },
+    {
+     "blue": [
+      "foto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "foto"
+     ]
+    },
+    {
+     "blue": [
+      "fotos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:198",
+  "level": "A1",
+  "de": "Frau",
+  "es": "la mujer",
+  "type": "USAGE",
+  "translation": "nainen; vaimo",
+  "forms": [
+   "mujer",
+   "mujeres"
+  ],
+  "explanation": [
+   "Perusajatus: la mujer tarkoittaa ’naista’. Possessiivipronominin kanssa se tarkoittaa ’vaimoa’: mi mujer (vaimoni).",
+   "Muodollisemmin vaimo on la esposa. Aviomies on el marido tai el esposo.",
+   "Monikko: las mujeres."
+  ],
+  "examples": [
+   {
+    "es": "Esa mujer es mi profesora.",
+    "lv": "Tuo nainen on opettajani."
+   },
+   {
+    "es": "Te presento a mi mujer.",
+    "lv": "Esittelen sinulle vaimoni."
+   },
+   {
+    "es": "En la oficina trabajan muchas mujeres.",
+    "lv": "Toimistossa työskentelee paljon naisia."
+   },
+   {
+    "es": "Mi mujer y yo vivimos en Valencia.",
+    "lv": "Vaimoni ja minä asumme Valenciassa."
+   },
+   {
+    "es": "¿Cómo se llama tu mujer?",
+    "lv": "Mikä vaimosi nimi on?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la esposa",
+    "meaning": "puoliso (muodollisempi)",
+    "example": "El presidente llegó con su esposa. – Presidentti saapui puolisonsa kanssa."
+   },
+   {
+    "word": "el marido",
+    "meaning": "aviomies",
+    "example": "Mi marido es médico. – Mieheni on lääkäri."
+   },
+   {
+    "word": "la señora",
+    "meaning": "rouva",
+    "example": "La señora García está aquí. – Rouva García on täällä."
+   }
+  ],
+  "tip": [
+   "mujer – nainen; mi mujer – vaimoni.",
+   "Tuntematonta naista puhutellaan sanalla señora, ei mujer."
+  ],
+  "important": [
+   "Kun puhuttelet jotakuta tai puhut hänestä, sanotaan la señora + sukunimi: la señora García (rouva García).",
+   "Mies on el hombre, mutta aviomies – el marido."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la mujer",
+      "mujer"
+     ],
+     "purple": [
+      "naista",
+      "vaimoa",
+      "vaimoni"
+     ]
+    },
+    {
+     "blue": [
+      "el marido",
+      "la esposa",
+      "esposa",
+      "marido"
+     ]
+    },
+    {
+     "blue": [
+      "mujeres"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mujer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nainen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mujer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaimoni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mujeres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "naisia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mujer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vaimoni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mujer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaimosi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la esposa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "puoliso"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el marido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aviomies"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la señora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rouva"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mujer"
+     ],
+     "purple": [
+      "nainen",
+      "vaimoni"
+     ]
+    },
+    {
+     "blue": [
+      "señora",
+      "mujer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la señora",
+      "señora"
+     ]
+    },
+    {
+     "blue": [
+      "el marido",
+      "marido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:199",
+  "level": "A1",
+  "de": "frei",
+  "es": "libre",
+  "type": "SERESTAR",
+  "translation": "vapaa",
+  "forms": [
+   "libre",
+   "libres"
+  ],
+  "explanation": [
+   "Perusajatus: libre tarkoittaa ’vapaa’. Verbin estar kanssa sana tarkoittaa ’vapaana juuri nyt, ei varattu’: ¿Está libre esta silla? Verbin ser kanssa – vapaa yleensä, itsenäinen: Somos libres.",
+   "Sana libre ei taivu suvussa, vain luvussa: libre, libres.",
+   "Ilmaus libre de tarkoittaa ’ilman jotakin’: libre de impuestos (verovapaa). Vapaa-aika – el tiempo libre."
+  ],
+  "examples": [
+   {
+    "es": "¿Está libre este asiento?",
+    "lv": "Onko tämä paikka vapaa?"
+   },
+   {
+    "es": "Mañana estoy libre.",
+    "lv": "Huomenna olen vapaa."
+   },
+   {
+    "es": "En mi tiempo libre leo mucho.",
+    "lv": "Vapaa-aikanani luen paljon."
+   },
+   {
+    "es": "Todos somos libres de opinar.",
+    "lv": "Meillä kaikilla on vapaus sanoa mielipiteemme."
+   },
+   {
+    "es": "Este producto está libre de gluten.",
+    "lv": "Tämä tuote on gluteeniton."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "gratis",
+    "meaning": "ilmainen",
+    "example": "La entrada es gratis. – Sisäänpääsy on ilmainen."
+   },
+   {
+    "word": "ocupado",
+    "meaning": "varattu",
+    "example": "El baño está ocupado. – Vessa on varattu."
+   },
+   {
+    "word": "vacío",
+    "meaning": "tyhjä",
+    "example": "El cine está vacío. – Elokuvateatteri on tyhjä."
+   }
+  ],
+  "tip": [
+   "Paikka tai ihminen on juuri nyt vapaa – estar libre.",
+   "Ilmainen – gratis, ei libre."
+  ],
+  "important": [
+   "Ilmaus entrada libre tarkoittaa ’vapaa pääsy’ (usein myös ilmainen), mutta ’maksuton’ on yleensä gratis.",
+   "Vapaapäivä – el día libre: Hoy es mi día libre."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "libres",
+      "libre"
+     ],
+     "purple": [
+      "vapaa"
+     ]
+    },
+    {
+     "blue": [
+      "libres",
+      "libre"
+     ]
+    },
+    {
+     "blue": [
+      "libre"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "libre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vapaa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "libre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vapaa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "libre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vapaa-aikanani"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "libres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vapaus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "libre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gluteeniton"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "gratis"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ilmainen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ocupado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "varattu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vacío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tyhjä"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "libre"
+     ]
+    },
+    {
+     "blue": [
+      "gratis",
+      "libre"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "gratis",
+      "libre"
+     ]
+    },
+    {
+     "blue": [
+      "libre"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:216",
+  "level": "A1",
+  "de": "für",
+  "es": "para • por",
+  "type": "PORPARA",
+  "translation": "varten; puolesta",
+  "forms": [
+   "para",
+   "por"
+  ],
+  "explanation": [
+   "Perusajatus: para ja por voivat molemmat vastata suomen sanoja ’varten’, ’puolesta’ tai ’jostakin’. Para ilmaisee tarkoitusta, vastaanottajaa tai määräaikaa; por – syytä, vaihtoa, hintaa, reittiä tai ajanjaksoa.",
+   "Para: es para ti (tämä on sinulle), estudio para aprender (jotta oppisin), para el lunes (maanantaiksi).",
+   "Por: gracias por tu ayuda (kiitos avustasi), por diez euros (kymmenellä eurolla), por la mañana (aamulla), por el parque (puiston läpi)."
+  ],
+  "examples": [
+   {
+    "es": "Este regalo es para ti.",
+    "lv": "Tämä lahja on sinulle."
+   },
+   {
+    "es": "Estudio español para trabajar en Madrid.",
+    "lv": "Opiskelen espanjaa, jotta voisin työskennellä Madridissa."
+   },
+   {
+    "es": "Necesito el informe para el lunes.",
+    "lv": "Tarvitsen raportin maanantaiksi."
+   },
+   {
+    "es": "Gracias por tu ayuda.",
+    "lv": "Kiitos avustasi."
+   },
+   {
+    "es": "Lo he comprado por diez euros.",
+    "lv": "Ostin sen kymmenellä eurolla."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "a",
+    "meaning": "johonkin; jollekulle",
+    "example": "Voy a Madrid. – Menen Madridiin."
+   },
+   {
+    "word": "de",
+    "meaning": "jostakin; (omistaja)",
+    "example": "El libro es de Ana. – Kirja on Anan."
+   },
+   {
+    "word": "hacia",
+    "meaning": "kohti",
+    "example": "Camina hacia la playa. – Hän kävelee kohti rantaa."
+   }
+  ],
+  "tip": [
+   "Para katsoo eteenpäin – päämäärään; por katsoo taaksepäin – syyhyn.",
+   "Kiitos aina prepositiolla por: Gracias por todo."
+  ],
+  "important": [
+   "Lo hago por ti tarkoittaa ’teen sen sinun vuoksesi’, mutta Lo hago para ti – ’teen sen sinulle’.",
+   "Vuorokaudenaika – por la mañana, por la tarde; tarkka kellonaika – a las ocho."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "para",
+      "Para",
+      "por"
+     ],
+     "purple": [
+      "varten",
+      "puolesta"
+     ]
+    },
+    {
+     "blue": [
+      "Para",
+      "para"
+     ]
+    },
+    {
+     "blue": [
+      "Por",
+      "por"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "para"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sinulle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "para"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jotta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "para"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maanantaiksi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "avustasi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kymmenellä eurolla"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "johonkin",
+       "jollekulle"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jostakin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kohti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Para",
+      "por"
+     ]
+    },
+    {
+     "blue": [
+      "por"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "para",
+      "por"
+     ]
+    },
+    {
+     "blue": [
+      "por",
+      "a"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:218",
+  "level": "A1",
+  "de": "Fußball",
+  "es": "el fútbol",
+  "type": "DE",
+  "translation": "jalkapallo",
+  "forms": [
+   "fútbol",
+   "futbolista"
+  ],
+  "explanation": [
+   "Perusajatus: el fútbol on ’jalkapallo’. Sanassa on aksenttimerkki: fútbol (paino tavulla fú-).",
+   "Jalkapallon pelaamisesta sanotaan Espanjassa jugar al fútbol (muodolla al).",
+   "Jalkapalloilija on el futbolista / la futbolista; jalkapallokenttä – el campo de fútbol."
+  ],
+  "examples": [
+   {
+    "es": "Los sábados juego al fútbol.",
+    "lv": "Lauantaisin pelaan jalkapalloa."
+   },
+   {
+    "es": "¿Te gusta el fútbol?",
+    "lv": "Pidätkö jalkapallosta?"
+   },
+   {
+    "es": "Vemos el partido de fútbol en el bar.",
+    "lv": "Katsomme jalkapallo-ottelua baarissa."
+   },
+   {
+    "es": "Mi hermana es futbolista.",
+    "lv": "Siskoni on jalkapalloilija."
+   },
+   {
+    "es": "El estadio está lleno.",
+    "lv": "Stadion on täynnä."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el partido",
+    "meaning": "ottelu, peli",
+    "example": "El partido empieza a las nueve. – Ottelu alkaa kello yhdeksän."
+   },
+   {
+    "word": "el equipo",
+    "meaning": "joukkue",
+    "example": "Mi equipo ha ganado. – Joukkueeni on voittanut."
+   },
+   {
+    "word": "el baloncesto",
+    "meaning": "koripallo",
+    "example": "Juego al baloncesto. – Pelaan koripalloa."
+   }
+  ],
+  "tip": [
+   "Pallopelit: jugar al fútbol, jugar al tenis.",
+   "Älä unohda aksenttimerkkiä: fútbol."
+  ],
+  "important": [
+   "Espanjassa sanotaan jugar al fútbol, ei jugar fútbol.",
+   "Ottelu on el partido, ei el juego."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el fútbol",
+      "fútbol"
+     ],
+     "purple": [
+      "jalkapallo"
+     ]
+    },
+    {
+     "blue": [
+      "fútbol"
+     ]
+    },
+    {
+     "blue": [
+      "futbolista",
+      "fútbol"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fútbol"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jalkapalloa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el fútbol",
+       "fútbol"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jalkapallosta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fútbol"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jalkapallo-ottelua"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "futbolista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jalkapalloilija"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el partido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ottelu",
+       "peli"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el equipo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "joukkue"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el baloncesto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "koripallo"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fútbol"
+     ]
+    },
+    {
+     "blue": [
+      "fútbol"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fútbol"
+     ]
+    },
+    {
+     "blue": [
+      "el partido",
+      "partido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:219",
+  "level": "A1",
+  "de": "ganz",
+  "es": "entero",
+  "type": "DE",
+  "translation": "kokonainen; koko",
+  "forms": [
+   "entero",
+   "entera",
+   "enteros",
+   "todo",
+   "toda"
+  ],
+  "explanation": [
+   "Perusajatus: entero tarkoittaa ’kokonainen’, jakamaton: una pizza entera (kokonainen pizza). Arkikielessä ’koko, kaikki’ ilmaistaan useammin sanalla todo: todo el día (koko päivän).",
+   "Muodot: entero, entera, enteros, enteras.",
+   "’Täysin’ on espanjaksi completamente tai totalmente; ’melko’ – bastante: Es bastante caro."
+  ],
+  "examples": [
+   {
+    "es": "Me he comido la pizza entera.",
+    "lv": "Söin kokonaisen pizzan."
+   },
+   {
+    "es": "He trabajado todo el día.",
+    "lv": "Olen tehnyt töitä koko päivän."
+   },
+   {
+    "es": "Toda la familia está aquí.",
+    "lv": "Koko perhe on täällä."
+   },
+   {
+    "es": "Estoy completamente de acuerdo.",
+    "lv": "Olen täysin samaa mieltä."
+   },
+   {
+    "es": "El hotel es bastante bueno.",
+    "lv": "Hotelli on melko hyvä."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "todo",
+    "meaning": "kaikki, koko",
+    "example": "Todo el mundo lo sabe. – Kaikki tietävät sen."
+   },
+   {
+    "word": "completo",
+    "meaning": "täysi, täynnä; valmis",
+    "example": "El hotel está completo. – Hotelli on täynnä."
+   },
+   {
+    "word": "bastante",
+    "meaning": "melko, aika",
+    "example": "Hace bastante frío. – On melko kylmä."
+   }
+  ],
+  "tip": [
+   "Arkikielessä: todo el día, toda la semana.",
+   "Sana entero korostaa, että mitään ei ole jaettu eikä mitään puutu."
+  ],
+  "important": [
+   "Todo + artikkeli + substantiivi: todo el día, ei todo día.",
+   "Ilmaukset el mundo entero ja todo el mundo: ensimmäinen on ’koko maailma’, toinen ’kaikki ihmiset’."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "entera",
+      "entero",
+      "todo"
+     ],
+     "purple": [
+      "kokonainen"
+     ]
+    },
+    {
+     "blue": [
+      "enteros",
+      "entera",
+      "entero"
+     ]
+    },
+    {
+     "blue": [
+      "bastante"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "entera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kokonaisen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "todo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Toda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Koko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "completamente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "täysin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bastante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "melko"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "todo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaikki",
+       "koko"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "completo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "täysi",
+       "täynnä",
+       "valmis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bastante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "melko",
+       "aika"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "toda",
+      "todo"
+     ]
+    },
+    {
+     "blue": [
+      "entero"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Todo",
+      "todo"
+     ]
+    },
+    {
+     "blue": [
+      "entero",
+      "todo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:223",
+  "level": "A1",
+  "de": "geben",
+  "es": "dar",
+  "type": "IRREG",
+  "translation": "antaa",
+  "forms": [
+   "dar",
+   "doy",
+   "das",
+   "da",
+   "di",
+   "dio",
+   "dado",
+   "dé",
+   "dame"
+  ],
+  "explanation": [
+   "Perusajatus: dar tarkoittaa ’antaa’. Verbi esiintyy hyvin usein ilmauksissa: dar las gracias (kiittää), dar un paseo (käydä kävelyllä), dar igual (olla yhdentekevää).",
+   "Muodot: doy, das, da, damos, dais, dan; indefinido-muodot di, diste, dio, dimos, disteis, dieron; participio-muoto dado; subjuntivo-muoto que dé; imperatiivi da, dame.",
+   "Vastaanottaja ilmaistaan prepositiolla a ja pronominilla: Le doy el libro a Ana."
+  ],
+  "examples": [
+   {
+    "es": "Dame la mano.",
+    "lv": "Anna minulle kätesi."
+   },
+   {
+    "es": "Te doy mi número.",
+    "lv": "Annan sinulle numeroni."
+   },
+   {
+    "es": "Ayer me dio un regalo.",
+    "lv": "Eilen hän antoi minulle lahjan."
+   },
+   {
+    "es": "¿Damos un paseo?",
+    "lv": "Lähdetäänkö kävelylle?"
+   },
+   {
+    "es": "Me da igual.",
+    "lv": "Se on minulle yhdentekevää."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "regalar",
+    "meaning": "lahjoittaa",
+    "example": "Le regalo flores. – Annan hänelle kukkia."
+   },
+   {
+    "word": "pasar",
+    "meaning": "ojentaa",
+    "example": "¿Me pasas la sal? – Ojennatko minulle suolan?"
+   },
+   {
+    "word": "dejar",
+    "meaning": "lainata; jättää",
+    "example": "¿Me dejas tu bici? – Lainaatko minulle pyöräsi?"
+   }
+  ],
+  "tip": [
+   "Muista: yo doy, yo di.",
+   "Ilmauksia: dar miedo (pelottaa), dar pena (säälittää), dar igual."
+  ],
+  "important": [
+   "Muodot di ja dio kirjoitetaan ilman aksenttimerkkiä, mutta subjuntivo-muoto dé merkin kanssa (erotukseksi sanasta de).",
+   "Älä kirjoita dí tai dió."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dar"
+     ],
+     "purple": [
+      "antaa"
+     ]
+    },
+    {
+     "blue": [
+      "dame",
+      "dado",
+      "doy",
+      "das",
+      "dio",
+      "dé",
+      "da",
+      "di"
+     ]
+    },
+    {
+     "blue": [
+      "doy"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Dame"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Anna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "doy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Annan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "antoi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Damos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lähdetäänkö kävelylle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "da"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yhdentekevää"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "regalar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lahjoittaa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ojentaa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dejar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lainata",
+       "jättää"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "doy",
+      "di"
+     ]
+    },
+    {
+     "blue": [
+      "dar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dio",
+      "dé",
+      "di"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:225",
+  "level": "A1",
+  "de": "gefallen",
+  "es": "gustar",
+  "type": "FORM,SUBJ",
+  "translation": "miellyttää; pitää jostakin",
+  "forms": [
+   "gusta",
+   "gustan",
+   "gustar"
+  ],
+  "explanation": [
+   "Perusajatus: gustar tarkoittaa ’pitää jostakin’, mutta lause rakentuu kuten suomen ’miellyttää’: se, mikä miellyttää, on subjekti, ja ihminen on epäsuora objekti: me gusta – pidän (minua miellyttää).",
+   "Verbi mukautuu siihen, mistä pidetään: me gusta el libro, me gustan los libros. Verbin kanssa – yksikkö: me gusta leer.",
+   "Persoonat: me, te, le, nos, os, les gusta. Korostukseen tai selvyyteen lisätään a: A mí me gusta, A Ana le gusta.",
+   "Jos pidät siitä, mitä toinen ihminen tekee, seuraa que + subjuntivo: Me gusta que vengas."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta el café.",
+    "lv": "Pidän kahvista."
+   },
+   {
+    "es": "Nos gustan los perros.",
+    "lv": "Pidämme koirista."
+   },
+   {
+    "es": "¿Te gusta bailar?",
+    "lv": "Pidätkö tanssimisesta?"
+   },
+   {
+    "es": "A mi madre no le gusta el frío.",
+    "lv": "Äitini ei pidä kylmästä."
+   },
+   {
+    "es": "Me gusta que me llames.",
+    "lv": "Pidän siitä, että soitat minulle."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "encantar",
+    "meaning": "ihastuttaa (pitää kovasti)",
+    "example": "Me encanta esta canción. – Rakastan tätä laulua."
+   },
+   {
+    "word": "querer",
+    "meaning": "haluta; rakastaa",
+    "example": "Te quiero. – Rakastan sinua."
+   },
+   {
+    "word": "interesar",
+    "meaning": "kiinnostaa",
+    "example": "Me interesa la historia. – Historia kiinnostaa minua."
+   }
+  ],
+  "tip": [
+   "Yksi asia – gusta, monta asiaa – gustan.",
+   "Ajattele ’minua miellyttää’ → me gusta."
+  ],
+  "important": [
+   "Älä sano yo gusto, kun tarkoitat ’pidän’; oikein: me gusta.",
+   "Ilmausta me gusta que seuraa subjuntivo-muoto: Me gusta que vengas, ei que vienes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "gustar",
+      "gusta"
+     ],
+     "purple": [
+      "pitää",
+      "miellyttää"
+     ]
+    },
+    {
+     "blue": [
+      "gustan",
+      "gusta"
+     ]
+    },
+    {
+     "blue": [
+      "gusta"
+     ]
+    },
+    {
+     "blue": [
+      "gusta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "gusta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pidän"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gustan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pidämme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gusta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pidätkö"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gusta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pidä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gusta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pidän"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "encantar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ihastuttaa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "querer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "haluta",
+       "rakastaa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "interesar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kiinnostaa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "gustan",
+      "gusta"
+     ]
+    },
+    {
+     "blue": [
+      "gusta"
+     ],
+     "purple": [
+      "miellyttää"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "gusta"
+     ]
+    },
+    {
+     "blue": [
+      "gusta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:227",
+  "level": "A1",
+  "de": "gehen",
+  "es": "ir",
+  "type": "IRREG",
+  "translation": "mennä",
+  "forms": [
+   "ir",
+   "voy",
+   "vas",
+   "va",
+   "vamos",
+   "van",
+   "fui",
+   "fue",
+   "iba",
+   "ido",
+   "vaya",
+   "ve"
+  ],
+  "explanation": [
+   "Perusajatus: ir tarkoittaa ’mennä’, ’lähteä’ – millä tavalla tahansa: ir a casa, ir en tren. Määränpää – a.",
+   "Verbi on hyvin epäsäännöllinen: voy, vas, va, vamos, vais, van; indefinido-muodot fui, fue, fueron (samat kuin verbillä ser); imperfecto-muoto iba; participio-muoto ido; subjuntivo-muoto que vaya; imperatiivi ve.",
+   "Rakenne ir a + infinitiivi ilmaisee lähitulevaisuutta: Voy a comer (syön kohta)."
+  ],
+  "examples": [
+   {
+    "es": "Voy a la playa.",
+    "lv": "Menen rannalle."
+   },
+   {
+    "es": "¿Vamos al cine?",
+    "lv": "Mennäänkö elokuviin?"
+   },
+   {
+    "es": "Ayer fui al médico.",
+    "lv": "Eilen kävin lääkärissä."
+   },
+   {
+    "es": "Esta tarde voy a estudiar.",
+    "lv": "Tänään iltapäivällä aion opiskella."
+   },
+   {
+    "es": "De niño iba al colegio a pie.",
+    "lv": "Lapsena kuljin kouluun jalan."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "irse",
+    "meaning": "lähteä pois",
+    "example": "Me voy. – Minä lähden."
+   },
+   {
+    "word": "venir",
+    "meaning": "tulla (tänne)",
+    "example": "¿Vienes conmigo? – Tuletko kanssani?"
+   },
+   {
+    "word": "andar",
+    "meaning": "kävellä",
+    "example": "Me gusta andar. – Pidän kävelemisestä."
+   }
+  ],
+  "tip": [
+   "Voy a + infinitiivi = aion, teen kohta.",
+   "¡Vamos! – Mennään! / Lähdetään!"
+  ],
+  "important": [
+   "Muoto fui voi tarkoittaa ’menin’ (ir) ja ’olin’ (ser) – merkityksen ratkaisee asiayhteys.",
+   "Kun lähdet pois, sanotaan me voy, ei voy."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ir"
+     ],
+     "purple": [
+      "mennä"
+     ]
+    },
+    {
+     "blue": [
+      "vamos",
+      "vaya",
+      "voy",
+      "iba",
+      "fui",
+      "van",
+      "vas",
+      "fue",
+      "ido",
+      "va",
+      "ve"
+     ]
+    },
+    {
+     "blue": [
+      "Voy",
+      "ir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Voy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Menen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Vamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mennäänkö"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fui"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kävin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "voy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aion"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "iba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kuljin"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "irse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lähteä pois"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "venir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tulla"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "andar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kävellä"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Voy"
+     ]
+    },
+    {
+     "blue": [
+      "Vamos"
+     ],
+     "purple": [
+      "Mennään"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fui",
+      "ir"
+     ]
+    },
+    {
+     "blue": [
+      "voy"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:233",
+  "level": "A1",
+  "de": "Geschichte",
+  "es": "la historia",
+  "type": "DE",
+  "translation": "tarina; historia",
+  "forms": [
+   "historia"
+  ],
+  "explanation": [
+   "Perusajatus: la historia tarkoittaa sekä ’tarinaa’ (kerrottua tapahtumaa) että ’historiaa’ (tiedettä, menneisyyttä).",
+   "Lasten satu on el cuento; kertomus kirjallisena teoksena – el relato.",
+   "Ilmaus contar una historia – ’kertoa tarina’."
+  ],
+  "examples": [
+   {
+    "es": "Te voy a contar una historia.",
+    "lv": "Kerron sinulle tarinan."
+   },
+   {
+    "es": "Me gusta mucho la historia.",
+    "lv": "Pidän kovasti historiasta."
+   },
+   {
+    "es": "Es una historia muy triste.",
+    "lv": "Se on hyvin surullinen tarina."
+   },
+   {
+    "es": "Estudio Historia en la universidad.",
+    "lv": "Opiskelen yliopistossa historiaa."
+   },
+   {
+    "es": "La abuela nos lee un cuento.",
+    "lv": "Isoäiti lukee meille sadun."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cuento",
+    "meaning": "satu; novelli",
+    "example": "Es un cuento para niños. – Se on lastensatu."
+   },
+   {
+    "word": "contar",
+    "meaning": "kertoa; laskea",
+    "example": "Cuéntame qué pasó. – Kerro minulle, mitä tapahtui."
+   },
+   {
+    "word": "la novela",
+    "meaning": "romaani",
+    "example": "Leo una novela. – Luen romaania."
+   }
+  ],
+  "tip": [
+   "Sana historia tarkoittaa sekä tarinaa että historiaa; merkityksen näyttää asiayhteys.",
+   "Lapsille ennen nukkumaanmenoa – un cuento."
+  ],
+  "important": [
+   "Sanassa on h, jota ei äännetä: historia [istoria].",
+   "Oppiaine kirjoitetaan usein isolla alkukirjaimella: Historia."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la historia",
+      "historia"
+     ],
+     "purple": [
+      "tarinaa",
+      "historiaa"
+     ]
+    },
+    {
+     "blue": [
+      "el cuento",
+      "cuento"
+     ]
+    },
+    {
+     "blue": [
+      "historia",
+      "contar"
+     ],
+     "purple": [
+      "tarina"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "historia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tarinan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la historia",
+       "historia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "historiasta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "historia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tarina"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Historia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "historiaa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sadun"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el cuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "satu",
+       "novelli"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "contar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kertoa",
+       "laskea"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la novela"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "romaani"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "historia"
+     ],
+     "purple": [
+      "tarinaa"
+     ]
+    },
+    {
+     "blue": [
+      "cuento"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "historia"
+     ]
+    },
+    {
+     "blue": [
+      "Historia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:234",
+  "level": "A1",
+  "de": "Geschwister",
+  "es": "los hermanos",
+  "type": "DE",
+  "translation": "sisarukset",
+  "forms": [
+   "hermanos",
+   "hermano",
+   "hermana",
+   "hermanas"
+  ],
+  "explanation": [
+   "Perusajatus: los hermanos tarkoittaa ’sisaruksia’ (veljiä ja siskoja yhdessä) tai pelkkiä veljiä. Espanjassa sekaryhmä ilmaistaan maskuliinin monikolla.",
+   "el hermano – veli, la hermana – sisko, las hermanas – siskot (vain naisia).",
+   "Kysymys: ¿Tienes hermanos? – Onko sinulla sisaruksia?"
+  ],
+  "examples": [
+   {
+    "es": "¿Tienes hermanos?",
+    "lv": "Onko sinulla sisaruksia?"
+   },
+   {
+    "es": "Tengo dos hermanos: un chico y una chica.",
+    "lv": "Minulla on kaksi sisarusta: poika ja tyttö."
+   },
+   {
+    "es": "Mis hermanas viven en Bilbao.",
+    "lv": "Siskoni asuvat Bilbaossa."
+   },
+   {
+    "es": "Soy hijo único.",
+    "lv": "Olen ainoa lapsi."
+   },
+   {
+    "es": "Mi hermano mayor tiene treinta años.",
+    "lv": "Isoveljeni on kolmekymmentävuotias."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "los padres",
+    "meaning": "vanhemmat",
+    "example": "Mis padres son de Cádiz. – Vanhempani ovat kotoisin Cádizista."
+   },
+   {
+    "word": "los hijos",
+    "meaning": "lapset (pojat ja tyttäret)",
+    "example": "Tienen tres hijos. – Heillä on kolme lasta."
+   },
+   {
+    "word": "los primos",
+    "meaning": "serkut",
+    "example": "Mis primos viven en Francia. – Serkkuni asuvat Ranskassa."
+   }
+  ],
+  "tip": [
+   "Samoin: padres (vanhemmat), hijos (lapset), abuelos (isovanhemmat).",
+   "Isoveli – hermano mayor, pikkuveli – hermano menor / pequeño."
+  ],
+  "important": [
+   "Lause Tengo dos hermanos voi tarkoittaa myös ’minulla on kaksi veljeä’ – tarkenna selvyyden vuoksi.",
+   "Sana los padres tarkoittaa ’vanhempia’, ei ’isiä’."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "los hermanos",
+      "hermanos"
+     ],
+     "purple": [
+      "sisaruksia"
+     ]
+    },
+    {
+     "blue": [
+      "hermanas",
+      "hermana",
+      "hermano"
+     ]
+    },
+    {
+     "blue": [
+      "hermanos"
+     ],
+     "purple": [
+      "sisaruksia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hermanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sisaruksia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sisarusta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermanas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Siskoni"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "hermano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Isoveljeni"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "los padres"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vanhemmat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los hijos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lapset"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los primos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "serkut"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "padres",
+      "hijos"
+     ]
+    },
+    {
+     "blue": [
+      "hermano"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hermanos"
+     ]
+    },
+    {
+     "blue": [
+      "los padres",
+      "padres"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:242",
+  "level": "A1",
+  "de": "glauben",
+  "es": "creer",
+  "type": "IRREG",
+  "translation": "uskoa; luulla",
+  "forms": [
+   "creer",
+   "creo",
+   "crees",
+   "cree",
+   "creyó",
+   "creyeron",
+   "creído"
+  ],
+  "explanation": [
+   "Perusajatus: creer tarkoittaa ’uskoa’ tai ’luulla’, olla jotakin mieltä: Creo que sí (luulen niin). Ilmaus creer en tarkoittaa ’uskoa johonkuhun tai johonkin’: Creo en ti.",
+   "Presente-aikamuoto on säännöllinen: creo, crees, cree. Indefinido-muodon 3. persoonassa i → y: creyó, creyeron; gerundio-muoto creyendo; participio-muoto creído.",
+   "Ilmausta no creo que seuraa subjuntivo-muoto: No creo que venga."
+  ],
+  "examples": [
+   {
+    "es": "Creo que tienes razón.",
+    "lv": "Luulen, että olet oikeassa."
+   },
+   {
+    "es": "—¿Viene Ana? —Creo que no.",
+    "lv": "– Tuleeko Ana? – Luulen, ettei tule."
+   },
+   {
+    "es": "No te creo.",
+    "lv": "En usko sinua."
+   },
+   {
+    "es": "No creo que llueva mañana.",
+    "lv": "En usko, että huomenna sataa."
+   },
+   {
+    "es": "Nadie le creyó.",
+    "lv": "Kukaan ei uskonut häntä."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pensar",
+    "meaning": "ajatella",
+    "example": "Pienso en ti. – Ajattelen sinua."
+   },
+   {
+    "word": "parecer",
+    "meaning": "tuntua, vaikuttaa",
+    "example": "Me parece bien. – Minusta se on hyvä."
+   },
+   {
+    "word": "confiar",
+    "meaning": "luottaa",
+    "example": "Confío en ti. – Luotan sinuun."
+   }
+  ],
+  "tip": [
+   "Creo que sí / Creo que no – lyhyt vastaus ’luulen niin / tuskin’.",
+   "Uskoa jotakuta – creer a alguien; uskoa johonkin (Jumalaan, aatteeseen) – creer en."
+  ],
+  "important": [
+   "Älä kirjoita creió; oikein: creyó.",
+   "Rakenne no creo que + subjuntivo: No creo que sea verdad."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "creer",
+      "Creo"
+     ],
+     "purple": [
+      "uskoa",
+      "luulla"
+     ]
+    },
+    {
+     "blue": [
+      "creyeron",
+      "creído",
+      "creyó",
+      "crees",
+      "cree",
+      "creo"
+     ]
+    },
+    {
+     "blue": [
+      "creo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Creo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Luulen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Creo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Luulen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "creo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "usko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "creo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "usko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "creyó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uskonut"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pensar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ajatella"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "parecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tuntua",
+       "vaikuttaa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "confiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "luottaa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Creo"
+     ],
+     "purple": [
+      "luulen"
+     ]
+    },
+    {
+     "blue": [
+      "creer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "creyó"
+     ]
+    },
+    {
+     "blue": [
+      "creo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:243",
+  "level": "A1",
+  "de": "gleich",
+  "es": "enseguida",
+  "type": "DE",
+  "translation": "heti; kohta",
+  "forms": [
+   "enseguida",
+   "ahora mismo",
+   "igual"
+  ],
+  "explanation": [
+   "Perusajatus: enseguida tarkoittaa ’heti’, ’saman tien’: Vuelvo enseguida. Sana kirjoitetaan myös kahtena sanana – en seguida; molemmat ovat oikein.",
+   "Puheessa samaan tapaan sanotaan ahora mismo (juuri nyt) ja ahora (heti, kohta): Ahora voy.",
+   "Samanlainen, sama – igual: Son iguales."
+  ],
+  "examples": [
+   {
+    "es": "Vuelvo enseguida.",
+    "lv": "Palaan heti."
+   },
+   {
+    "es": "El médico la atiende enseguida.",
+    "lv": "Lääkäri ottaa teidät vastaan heti."
+   },
+   {
+    "es": "Lo hago ahora mismo.",
+    "lv": "Teen sen heti paikalla."
+   },
+   {
+    "es": "Los dos coches son iguales.",
+    "lv": "Molemmat autot ovat samanlaisia."
+   },
+   {
+    "es": "Llamó y vine enseguida.",
+    "lv": "Hän soitti ja tulin heti."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ahora mismo",
+    "meaning": "juuri nyt",
+    "example": "Ahora mismo no puedo. – Juuri nyt en voi."
+   },
+   {
+    "word": "pronto",
+    "meaning": "pian",
+    "example": "Nos vemos pronto. – Nähdään pian."
+   },
+   {
+    "word": "igual",
+    "meaning": "samanlainen",
+    "example": "Tu móvil es igual que el mío. – Puhelimesi on samanlainen kuin minun."
+   }
+  ],
+  "tip": [
+   "Enseguida = heti; pronto = pian (mutta ei heti).",
+   "Me da igual – minulle on yhdentekevää."
+  ],
+  "important": [
+   "Sana pronto ei tarkoita ’heti’: Llega pronto – hän tulee pian / hän tulee aikaisin.",
+   "Kirjoitusasut enseguida ja en seguida ovat molemmat oikein."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "enseguida"
+     ],
+     "purple": [
+      "heti"
+     ]
+    },
+    {
+     "blue": [
+      "ahora mismo"
+     ],
+     "purple": [
+      "kohta"
+     ]
+    },
+    {
+     "blue": [
+      "igual"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "enseguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "heti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enseguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "heti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ahora mismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "heti paikalla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "iguales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "samanlaisia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enseguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "heti"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ahora mismo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "juuri nyt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pronto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pian"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "igual"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "samanlainen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Enseguida",
+      "pronto"
+     ],
+     "purple": [
+      "heti"
+     ]
+    },
+    {
+     "blue": [
+      "igual"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pronto"
+     ]
+    },
+    {
+     "blue": [
+      "enseguida"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:250",
+  "level": "A1",
+  "de": "groß",
+  "es": "grande",
+  "type": "DE",
+  "translation": "iso; suuri",
+  "forms": [
+   "grande",
+   "grandes",
+   "gran"
+  ],
+  "explanation": [
+   "Perusajatus: grande tarkoittaa ’iso, suuri’. Sana ei taivu suvussa: un coche grande, una casa grande; monikossa grandes.",
+   "Yksikkömuotoisen substantiivin edellä grande lyhenee muotoon gran ja tarkoittaa silloin usein ’erinomainen, merkittävä’: un gran hombre (suuri mies), mutta un hombre grande (isokokoinen mies).",
+   "Vertailu: más grande tai mayor (isompi; vanhempi)."
+  ],
+  "examples": [
+   {
+    "es": "Vivimos en una casa grande.",
+    "lv": "Asumme isossa talossa."
+   },
+   {
+    "es": "Madrid es una ciudad muy grande.",
+    "lv": "Madrid on hyvin suuri kaupunki."
+   },
+   {
+    "es": "Es un gran amigo.",
+    "lv": "Hän on loistava ystävä."
+   },
+   {
+    "es": "Estos zapatos me quedan grandes.",
+    "lv": "Nämä kengät ovat minulle liian isot."
+   },
+   {
+    "es": "Mi hermano es más grande que yo.",
+    "lv": "Veljeni on isompi kuin minä."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mayor",
+    "meaning": "suurempi; vanhempi",
+    "example": "Mi hermana mayor vive en Roma. – Isosiskoni asuu Roomassa."
+   },
+   {
+    "word": "alto",
+    "meaning": "korkea, pitkä",
+    "example": "Mi padre es muy alto. – Isäni on hyvin pitkä."
+   },
+   {
+    "word": "pequeño",
+    "meaning": "pieni",
+    "example": "El piso es pequeño. – Asunto on pieni."
+   }
+  ],
+  "tip": [
+   "Substantiivin edellä – gran: un gran día.",
+   "Vaatteista: me queda grande – se on minulle liian iso."
+  ],
+  "important": [
+   "Un gran hombre ≠ un hombre grande: ensimmäinen on suuri ihmisenä, toinen kooltaan iso.",
+   "Monikossa muotoa gran ei käytetä: grandes ciudades."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "grandes",
+      "grande"
+     ],
+     "purple": [
+      "iso",
+      "suuri"
+     ]
+    },
+    {
+     "blue": [
+      "grande",
+      "gran"
+     ]
+    },
+    {
+     "blue": [
+      "grande",
+      "mayor"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "grande"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "isossa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grande"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suuri"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "loistava"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grandes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "isot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grande"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "isompi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mayor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "suurempi",
+       "vanhempi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "alto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "korkea",
+       "pitkä"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pequeño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pieni"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "gran"
+     ]
+    },
+    {
+     "blue": [
+      "grande"
+     ],
+     "purple": [
+      "iso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "grande",
+      "gran"
+     ]
+    },
+    {
+     "blue": [
+      "grandes",
+      "gran"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:251",
+  "level": "A1",
+  "de": "Großeltern",
+  "es": "los abuelos",
+  "type": "DE",
+  "translation": "isovanhemmat",
+  "forms": [
+   "abuelos",
+   "abuelo",
+   "abuela"
+  ],
+  "explanation": [
+   "Perusajatus: los abuelos tarkoittaa ’isovanhempia’ – isoäitiä ja isoisää yhdessä. Sekaryhmä ilmaistaan maskuliinin monikolla.",
+   "el abuelo – isoisä, la abuela – isoäiti. Lapsenlapset – los nietos.",
+   "Puheessa sanotaan usein hellästi el abuelito, la abuelita."
+  ],
+  "examples": [
+   {
+    "es": "Mis abuelos viven en el pueblo.",
+    "lv": "Isovanhempani asuvat maalla."
+   },
+   {
+    "es": "Los domingos comemos con los abuelos.",
+    "lv": "Sunnuntaisin syömme lounasta isovanhempien kanssa."
+   },
+   {
+    "es": "Mi abuela cocina muy bien.",
+    "lv": "Isoäitini laittaa ruokaa todella hyvin."
+   },
+   {
+    "es": "Mi abuelo tiene ochenta años.",
+    "lv": "Isoisäni on kahdeksankymmentävuotias."
+   },
+   {
+    "es": "Tienen cinco nietos.",
+    "lv": "Heillä on viisi lastenlasta."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "los nietos",
+    "meaning": "lapsenlapset",
+    "example": "Mis nietos me visitan. – Lapsenlapseni käyvät luonani."
+   },
+   {
+    "word": "los padres",
+    "meaning": "vanhemmat",
+    "example": "Mis padres trabajan. – Vanhempani käyvät töissä."
+   },
+   {
+    "word": "los tíos",
+    "meaning": "sedät ja tädit",
+    "example": "Mis tíos viven cerca. – Setäni ja tätini asuvat lähellä."
+   }
+  ],
+  "tip": [
+   "Perhesanojen maskuliinimonikko tarkoittaa molempia: abuelos, padres, hermanos, tíos.",
+   "El pueblo – kylä, pikkukaupunki (usein paikka, jossa isovanhemmat asuvat)."
+  ],
+  "important": [
+   "Las abuelas – vain isoäidit.",
+   "Isoäitini – mi abuela, ilman artikkelia sanan mi edellä."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "los abuelos",
+      "abuelos"
+     ],
+     "purple": [
+      "isovanhempia"
+     ]
+    },
+    {
+     "blue": [
+      "los nietos",
+      "abuelo",
+      "abuela",
+      "nietos"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "abuelos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Isovanhempani"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "los abuelos",
+       "abuelos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "isovanhempien"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abuela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Isoäitini"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abuelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Isoisäni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nietos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lastenlasta"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "los nietos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lapsenlapset"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los padres"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vanhemmat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los tíos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sedät ja tädit"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "abuelos",
+      "padres",
+      "tíos"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "abuela"
+     ],
+     "purple": [
+      "Isoäitini"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:254",
+  "level": "A1",
+  "de": "grün",
+  "es": "verde",
+  "type": "SERESTAR",
+  "translation": "vihreä",
+  "forms": [
+   "verde",
+   "verdes"
+  ],
+  "explanation": [
+   "Perusajatus: verde tarkoittaa ’vihreä’. Verbin ser kanssa kyse on väristä: La hierba es verde. Verbin estar kanssa – raaka (hedelmä) tai valmistautumaton (ihminen): El tomate está verde.",
+   "Sana verde ei taivu suvussa: un coche verde, una camisa verde; monikossa verdes.",
+   "Puhekielessä ilmaus estar verde en algo tarkoittaa ’olla heikko jossakin, osata huonosti’: Estoy verde en matemáticas."
+  ],
+  "examples": [
+   {
+    "es": "Mi color favorito es el verde.",
+    "lv": "Lempivärini on vihreä."
+   },
+   {
+    "es": "Tiene los ojos verdes.",
+    "lv": "Hänellä on vihreät silmät."
+   },
+   {
+    "es": "No comas la fruta, está verde.",
+    "lv": "Älä syö hedelmää, se on raaka."
+   },
+   {
+    "es": "El semáforo está en verde.",
+    "lv": "Liikennevaloissa palaa vihreä."
+   },
+   {
+    "es": "Todavía estoy verde en inglés.",
+    "lv": "Olen vielä aloittelija englannissa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "maduro",
+    "meaning": "kypsä (hedelmä)",
+    "example": "El plátano está maduro. – Banaani on kypsä."
+   },
+   {
+    "word": "azul",
+    "meaning": "sininen",
+    "example": "El mar es azul. – Meri on sininen."
+   },
+   {
+    "word": "rojo",
+    "meaning": "punainen",
+    "example": "El tomate es rojo. – Tomaatti on punainen."
+   }
+  ],
+  "tip": [
+   "Väri – ser verde; raaka – estar verde.",
+   "Värin nimi substantiivina – el verde."
+  ],
+  "important": [
+   "Lause El tomate está verde tarkoittaa ’tomaatti ei ole vielä kypsä’, ei vain ’on vihreä’.",
+   "Värit, jotka päättyvät -e tai konsonanttiin, eivät taivu suvussa: verde, azul, gris."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "verde"
+     ],
+     "purple": [
+      "vihreä"
+     ]
+    },
+    {
+     "blue": [
+      "verdes",
+      "verde"
+     ]
+    },
+    {
+     "blue": [
+      "verde"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "verde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vihreä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verdes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vihreät"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "raaka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vihreä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aloittelija"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "maduro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kypsä"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "azul"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sininen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rojo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "punainen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "verde"
+     ]
+    },
+    {
+     "blue": [
+      "verde"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "verde"
+     ],
+     "purple": [
+      "vihreä"
+     ]
+    },
+    {
+     "blue": [
+      "verde",
+      "azul"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:259",
+  "level": "A1",
+  "de": "gut",
+  "es": "bueno",
+  "type": "SERESTAR",
+  "translation": "hyvä",
+  "forms": [
+   "bueno",
+   "buena",
+   "buenos",
+   "buen",
+   "buenas"
+  ],
+  "explanation": [
+   "Perusajatus: bueno tarkoittaa ’hyvä’. Verbin ser kanssa – laatu tai luonne: Es un buen libro, Es buena persona. Verbin estar kanssa – maukas: La sopa está buena.",
+   "Maskuliinin yksikkömuotoisen substantiivin edellä bueno → buen: un buen día. Muodot: buena, buenos, buenas.",
+   "Puheessa sana bueno tarkoittaa myös ’no, hyvä on’: Bueno, nos vemos mañana. Parempi – mejor."
+  ],
+  "examples": [
+   {
+    "es": "Es un buen restaurante.",
+    "lv": "Se on hyvä ravintola."
+   },
+   {
+    "es": "¡Qué buena está la paella!",
+    "lv": "Onpa paella hyvää!"
+   },
+   {
+    "es": "Mi vecino es muy buena persona.",
+    "lv": "Naapurini on todella hyvä ihminen."
+   },
+   {
+    "es": "¡Buenos días!",
+    "lv": "Hyvää huomenta!"
+   },
+   {
+    "es": "Bueno, me voy a casa.",
+    "lv": "No niin, minä lähden kotiin."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "bien",
+    "meaning": "hyvin",
+    "example": "Hablas muy bien. – Puhut todella hyvin."
+   },
+   {
+    "word": "rico",
+    "meaning": "herkullinen; rikas",
+    "example": "El pastel está muy rico. – Kakku on todella herkullinen."
+   },
+   {
+    "word": "mejor",
+    "meaning": "parempi",
+    "example": "Este es mejor. – Tämä on parempi."
+   }
+  ],
+  "tip": [
+   "Ruoka: está bueno / está rico – on hyvää, maukasta.",
+   "Substantiivin edellä: buen tiempo, buen viaje."
+  ],
+  "important": [
+   "Ihmisestä estar bueno tarkoittaa puhekielessä ’on viehättävä’ – ihmisestä sano mieluummin es bueno.",
+   "Hyvin (adverbi) on bien: Estoy bien, ei Estoy bueno."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bueno",
+      "buena",
+      "buen"
+     ],
+     "purple": [
+      "hyvä"
+     ]
+    },
+    {
+     "blue": [
+      "buenos",
+      "buenas",
+      "bueno",
+      "buena",
+      "buen"
+     ]
+    },
+    {
+     "blue": [
+      "mejor",
+      "bueno",
+      "Bueno"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "buen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hyvä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hyvää"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hyvä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Buenos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hyvää"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Bueno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "No niin"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "bien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hyvin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "herkullinen",
+       "rikas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mejor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "parempi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "bueno",
+      "rico"
+     ],
+     "purple": [
+      "hyvää"
+     ]
+    },
+    {
+     "blue": [
+      "buen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "bueno"
+     ]
+    },
+    {
+     "blue": [
+      "bueno",
+      "bien"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:261",
+  "level": "A1",
+  "de": "haben",
+  "es": "tener",
+  "type": "IRREG",
+  "translation": "olla (jollakulla); omistaa",
+  "forms": [
+   "tener",
+   "tengo",
+   "tienes",
+   "tiene",
+   "tenemos",
+   "tienen",
+   "tuve",
+   "tendré",
+   "tenido",
+   "tenga"
+  ],
+  "explanation": [
+   "Perusajatus: tener tarkoittaa ’minulla on’: Tengo un perro (minulla on koira). Suomessa sanotaan ’minulla on’, espanjassa kirjaimellisesti ’minä pidän hallussani’.",
+   "Verbi on hyvin epäsäännöllinen: tengo, tienes, tiene, tenemos, tenéis, tienen; indefinido-muodot tuve, tuvo; futuro-muoto tendré; participio-muoto tenido; subjuntivo-muoto que tenga; imperatiivi ten.",
+   "Verbillä tener ilmaistaan ikä ja tuntemukset: tengo veinte años, tengo hambre, tengo frío. Tener que + infinitiivi – ’täytyä’: Tengo que trabajar."
+  ],
+  "examples": [
+   {
+    "es": "Tengo dos hijos.",
+    "lv": "Minulla on kaksi lasta."
+   },
+   {
+    "es": "¿Cuántos años tienes?",
+    "lv": "Kuinka vanha olet?"
+   },
+   {
+    "es": "Tenemos hambre.",
+    "lv": "Meillä on nälkä."
+   },
+   {
+    "es": "Mañana tengo que trabajar.",
+    "lv": "Huomenna minun täytyy tehdä töitä."
+   },
+   {
+    "es": "Ayer tuve mucho trabajo.",
+    "lv": "Eilen minulla oli paljon töitä."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "haber",
+    "meaning": "olla olemassa (hay – on)",
+    "example": "Hay un problema. – Tässä on ongelma."
+   },
+   {
+    "word": "estar",
+    "meaning": "olla (jossakin); voida (jotenkin)",
+    "example": "Estoy cansado. – Olen väsynyt."
+   },
+   {
+    "word": "llevar",
+    "meaning": "olla mukana; pitää yllään",
+    "example": "¿Llevas dinero? – Onko sinulla rahaa mukana?"
+   }
+  ],
+  "tip": [
+   "Ikä: Tengo 30 años, ei Soy 30 años.",
+   "Tuntemukset: tener frío, calor, hambre, sed, sueño, miedo."
+  ],
+  "important": [
+   "Nälkä – tener hambre, ei estar hambre.",
+   "Kun jossakin ’on’ jotakin (olemassaolo), käytetään muotoa hay, ei tiene: Hay un bar aquí."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tener",
+      "Tengo"
+     ],
+     "purple": [
+      "minulla on"
+     ]
+    },
+    {
+     "blue": [
+      "tenemos",
+      "tienes",
+      "tendré",
+      "tenido",
+      "tienen",
+      "tiene",
+      "tengo",
+      "tenga",
+      "tuve"
+     ]
+    },
+    {
+     "blue": [
+      "tener",
+      "Tener",
+      "tengo",
+      "Tengo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Tengo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Minulla on"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "olet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tenemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Meillä on"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tengo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "minun täytyy"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tuve"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "minulla oli"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "haber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "olla olemassa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "olla",
+       "voida"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llevar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "olla mukana",
+       "pitää yllään"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Tengo"
+     ]
+    },
+    {
+     "blue": [
+      "tener"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tener",
+      "estar"
+     ]
+    },
+    {
+     "blue": [
+      "tiene"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:265",
+  "level": "A1",
+  "de": "halten",
+  "es": "sostener",
+  "type": "IRREG",
+  "translation": "pitää (kädessä); kannatella",
+  "forms": [
+   "sostener",
+   "sostengo",
+   "sostiene",
+   "sujeta",
+   "sujetar"
+  ],
+  "explanation": [
+   "Perusajatus: sostener tarkoittaa ’pitää, kannatella’ (jottei putoa): sostener al bebé, sostener el techo. Puheessa sanotaan useammin sujetar: Sujeta la puerta.",
+   "Verbi sostener taipuu kuten tener: sostengo, sostienes, sostiene; indefinido-muoto sostuve; futuro-muoto sostendré; imperatiivi sostén.",
+   "Muissa merkityksissä: pysähtyä – parar, pitää lupaus – cumplir, pitää jonakin – considerar."
+  ],
+  "examples": [
+   {
+    "es": "¿Me sujetas el bolso un momento?",
+    "lv": "Pidätkö laukkuani hetken?"
+   },
+   {
+    "es": "Sostengo al niño en brazos.",
+    "lv": "Pidän lasta sylissä."
+   },
+   {
+    "es": "Las columnas sostienen el techo.",
+    "lv": "Pylväät kannattelevat kattoa."
+   },
+   {
+    "es": "El autobús para aquí.",
+    "lv": "Bussi pysähtyy tässä."
+   },
+   {
+    "es": "Siempre cumple sus promesas.",
+    "lv": "Hän pitää aina lupauksensa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sujetar",
+    "meaning": "pitää kiinni, pidellä",
+    "example": "Sujeta bien la escalera. – Pidä tikkaista hyvin kiinni."
+   },
+   {
+    "word": "parar",
+    "meaning": "pysähtyä; pysäyttää",
+    "example": "Para el coche. – Pysäytä auto."
+   },
+   {
+    "word": "agarrar",
+    "meaning": "tarttua",
+    "example": "Agárrate fuerte. – Pidä tiukasti kiinni."
+   }
+  ],
+  "tip": [
+   "Käsissä pitäminen – sujetar tai sostener; tarttuminen – agarrar.",
+   "Opettele verbin sostener muodot kuten tener: sostengo – tengo."
+  ],
+  "important": [
+   "Pysähtyminen ei ole sostener: El tren para en Toledo.",
+   "Älä sano sostené; imperatiivi on sostén."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sostener",
+      "sujetar",
+      "Sujeta"
+     ],
+     "purple": [
+      "pitää",
+      "kannatella"
+     ]
+    },
+    {
+     "blue": [
+      "sostiene",
+      "sostener",
+      "sostengo"
+     ]
+    },
+    {
+     "blue": [
+      "parar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sujetas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pidätkö"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sostengo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pidän"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sostienen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kannattelevat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "para"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pysähtyy"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sujetar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pitää kiinni",
+       "pidellä"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "parar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pysähtyä",
+       "pysäyttää"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "agarrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tarttua"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sostener",
+      "sujetar",
+      "agarrar"
+     ]
+    },
+    {
+     "blue": [
+      "sostener",
+      "sostengo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sostener"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:267",
+  "level": "A1",
+  "de": "Hand",
+  "es": "la mano",
+  "type": "GENDER",
+  "translation": "käsi; kämmen",
+  "forms": [
+   "mano",
+   "manos"
+  ],
+  "explanation": [
+   "Perusajatus: la mano tarkoittaa ’kättä’ (kämmen ja sormet). Sana on feminiini, vaikka päättyy -o.",
+   "Adjektiivi on feminiinissä: la mano derecha, las manos frías.",
+   "Koko käsivarsi olkapäästä on el brazo. Ilmauksia on paljon: dar la mano (kätellä), de segunda mano (käytetty)."
+  ],
+  "examples": [
+   {
+    "es": "Lávate las manos antes de comer.",
+    "lv": "Pese kätesi ennen syömistä."
+   },
+   {
+    "es": "Escribo con la mano izquierda.",
+    "lv": "Kirjoitan vasemmalla kädellä."
+   },
+   {
+    "es": "Nos damos la mano.",
+    "lv": "Kättelemme."
+   },
+   {
+    "es": "Tengo las manos frías.",
+    "lv": "Käteni ovat kylmät."
+   },
+   {
+    "es": "Compré un coche de segunda mano.",
+    "lv": "Ostin käytetyn auton."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el brazo",
+    "meaning": "käsivarsi",
+    "example": "Me duele el brazo. – Käsivarteeni sattuu."
+   },
+   {
+    "word": "el dedo",
+    "meaning": "sormi",
+    "example": "Me corté el dedo. – Leikkasin sormeni."
+   },
+   {
+    "word": "la foto",
+    "meaning": "valokuva (myös -o, feminiini)",
+    "example": "La foto es bonita. – Valokuva on kaunis."
+   }
+  ],
+  "tip": [
+   "Opettele sana yhdessä artikkelin kanssa: la mano.",
+   "Ruumiinosien kanssa käytetään yleensä artikkelia, ei possessiivipronominia: Me duele la mano."
+  ],
+  "important": [
+   "Älä sano el mano tai la mano frío.",
+   "Monikko on manos, artikkelin kanssa las manos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la mano",
+      "mano"
+     ],
+     "purple": [
+      "kättä"
+     ]
+    },
+    {
+     "blue": [
+      "la mano",
+      "manos",
+      "mano"
+     ]
+    },
+    {
+     "blue": [
+      "el brazo",
+      "la mano",
+      "brazo",
+      "mano"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "manos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kätesi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la mano",
+       "mano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kädellä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la mano",
+       "mano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kättelemme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Käteni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "käytetyn"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el brazo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "käsivarsi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el dedo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sormi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la foto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "valokuva"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la mano",
+      "mano"
+     ]
+    },
+    {
+     "blue": [
+      "la mano",
+      "mano"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la mano",
+      "mano"
+     ]
+    },
+    {
+     "blue": [
+      "manos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:272",
+  "level": "A1",
+  "de": "Hauptstadt",
+  "es": "la capital",
+  "type": "GENDER",
+  "translation": "pääkaupunki",
+  "forms": [
+   "capital",
+   "capitales"
+  ],
+  "explanation": [
+   "Perusajatus: la capital tarkoittaa ’pääkaupunkia’: Madrid es la capital de España.",
+   "Maskuliiniartikkelin kanssa el capital on pääoma, raha: el capital de una empresa.",
+   "Monikko: las capitales."
+  ],
+  "examples": [
+   {
+    "es": "Riga es la capital de Letonia.",
+    "lv": "Riika on Latvian pääkaupunki."
+   },
+   {
+    "es": "Vivo en la capital.",
+    "lv": "Asun pääkaupungissa."
+   },
+   {
+    "es": "¿Cuál es la capital de Portugal?",
+    "lv": "Mikä on Portugalin pääkaupunki?"
+   },
+   {
+    "es": "Visitamos varias capitales europeas.",
+    "lv": "Kävimme useissa Euroopan pääkaupungeissa."
+   },
+   {
+    "es": "La empresa necesita más capital.",
+    "lv": "Yritys tarvitsee lisää pääomaa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el capital",
+    "meaning": "pääoma",
+    "example": "El capital es de un banco. – Pääoma kuuluu pankille."
+   },
+   {
+    "word": "la ciudad",
+    "meaning": "kaupunki",
+    "example": "Es una ciudad bonita. – Se on kaunis kaupunki."
+   },
+   {
+    "word": "el pueblo",
+    "meaning": "kylä, pikkukaupunki",
+    "example": "Vivo en un pueblo. – Asun kylässä."
+   }
+  ],
+  "tip": [
+   "la capital – kaupunki; el capital – raha.",
+   "Kysy sanalla cuál: ¿Cuál es la capital…?"
+  ],
+  "important": [
+   "Artikkeli muuttaa merkityksen – älä sekoita artikkeleita el ja la.",
+   "Kysymyksessä ’mikä on … pääkaupunki’ sanotaan ¿Cuál…?, ei ¿Qué es la capital…?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la capital",
+      "capital"
+     ],
+     "purple": [
+      "pääkaupunkia"
+     ]
+    },
+    {
+     "blue": [
+      "el capital",
+      "capital"
+     ]
+    },
+    {
+     "blue": [
+      "capitales"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la capital",
+       "capital"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pääkaupunki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la capital",
+       "capital"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pääkaupungissa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la capital",
+       "capital"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pääkaupunki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "capitales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pääkaupungeissa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "capital"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pääomaa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el capital"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pääoma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ciudad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaupunki"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pueblo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kylä",
+       "pikkukaupunki"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la capital",
+      "el capital",
+      "capital"
+     ]
+    },
+    {
+     "blue": [
+      "la capital",
+      "capital"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "la capital",
+      "capital"
+     ],
+     "purple": [
+      "pääkaupunki"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:274",
+  "level": "A1",
+  "de": "heiraten",
+  "es": "casarse",
+  "type": "REFL",
+  "translation": "mennä naimisiin",
+  "forms": [
+   "casarse",
+   "se casa",
+   "nos casamos",
+   "se casaron",
+   "casado",
+   "casada"
+  ],
+  "explanation": [
+   "Perusajatus: casarse tarkoittaa ’mennä naimisiin’. Kenen kanssa – con: Se casa con Ana.",
+   "Muodot ovat säännöllisiä: me caso, te casas, se casa, nos casamos, os casáis, se casan.",
+   "Naimisissa – estar casado / casada: Estoy casada."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermana se casa en junio.",
+    "lv": "Siskoni menee naimisiin kesäkuussa."
+   },
+   {
+    "es": "Nos casamos hace diez años.",
+    "lv": "Menimme naimisiin kymmenen vuotta sitten."
+   },
+   {
+    "es": "Luis se casó con una chica de Valencia.",
+    "lv": "Luis meni naimisiin valencialaisen tytön kanssa."
+   },
+   {
+    "es": "¿Estás casado?",
+    "lv": "Oletko naimisissa?"
+   },
+   {
+    "es": "Se casaron en la playa.",
+    "lv": "He menivät naimisiin rannalla."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la boda",
+    "meaning": "häät",
+    "example": "La boda es el sábado. – Häät ovat lauantaina."
+   },
+   {
+    "word": "soltero",
+    "meaning": "naimaton",
+    "example": "Sigo soltero. – Olen yhä naimaton."
+   },
+   {
+    "word": "divorciarse",
+    "meaning": "erota",
+    "example": "Se divorciaron el año pasado. – He erosivat viime vuonna."
+   }
+  ],
+  "tip": [
+   "Mennä naimisiin jonkun kanssa – casarse con alguien.",
+   "Siviilisääty ilmaistaan verbillä estar: estar casado, estar divorciado."
+  ],
+  "important": [
+   "Älä sano casar a alguien, kun tarkoitat ’mennä naimisiin jonkun kanssa’; oikein: casarse con alguien.",
+   "Ilman refleksiivipronominia casar tarkoittaa ’vihkiä’: El cura los casó."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "casarse",
+      "Se casa"
+     ],
+     "purple": [
+      "mennä naimisiin"
+     ]
+    },
+    {
+     "blue": [
+      "nos casamos",
+      "se casa"
+     ]
+    },
+    {
+     "blue": [
+      "casado",
+      "casada"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se casa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "menee naimisiin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Nos casamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Menimme naimisiin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se casó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "meni naimisiin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "naimisissa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se casaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "menivät naimisiin"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la boda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "häät"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soltero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "naimaton"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "divorciarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "erota"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "casarse"
+     ],
+     "purple": [
+      "Mennä naimisiin"
+     ]
+    },
+    {
+     "blue": [
+      "casado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "casarse"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:276",
+  "level": "A1",
+  "de": "heißen",
+  "es": "llamarse • significar",
+  "type": "REFL",
+  "translation": "olla nimeltään; tarkoittaa",
+  "forms": [
+   "llamarse",
+   "me llamo",
+   "te llamas",
+   "se llama",
+   "llamar",
+   "significa",
+   "significar"
+  ],
+  "explanation": [
+   "Perusajatus: jonkun nimi ilmaistaan verbillä llamarse: Me llamo Ana (nimeni on Ana). Sanan merkitys – significar: ¿Qué significa esto? (mitä tämä tarkoittaa?)",
+   "Ilman refleksiivipronominia llamar on ’soittaa’ tai ’kutsua’ jotakuta: Te llamo mañana (soitan sinulle huomenna).",
+   "Muodot ovat säännöllisiä: me llamo, te llamas, se llama; significa, significan."
+  ],
+  "examples": [
+   {
+    "es": "¿Cómo te llamas?",
+    "lv": "Mikä nimesi on?"
+   },
+   {
+    "es": "Me llamo Pedro.",
+    "lv": "Nimeni on Pedro."
+   },
+   {
+    "es": "¿Cómo se llama esta calle?",
+    "lv": "Mikä tämän kadun nimi on?"
+   },
+   {
+    "es": "¿Qué significa esta palabra?",
+    "lv": "Mitä tämä sana tarkoittaa?"
+   },
+   {
+    "es": "Te llamo esta tarde.",
+    "lv": "Soitan sinulle tänään iltapäivällä."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llamar",
+    "meaning": "soittaa; kutsua",
+    "example": "Llama a tu madre. – Soita äidillesi."
+   },
+   {
+    "word": "querer decir",
+    "meaning": "tarkoittaa (puheessa)",
+    "example": "¿Qué quiere decir eso? – Mitä tuo tarkoittaa?"
+   },
+   {
+    "word": "el nombre",
+    "meaning": "nimi",
+    "example": "Mi nombre es Ana. – Nimeni on Ana."
+   }
+  ],
+  "tip": [
+   "Nimeni on – me llamo; nimesi on – te llamas.",
+   "Puheessa ’tarkoittaa’ sanotaan usein querer decir."
+  ],
+  "important": [
+   "Älä sano Yo llamo Ana; oikein: Me llamo Ana.",
+   "Llamar a alguien – soittaa jollekulle (prepositiolla a)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "significar",
+      "significa",
+      "llamarse",
+      "Me llamo"
+     ],
+     "purple": [
+      "nimeni on",
+      "tarkoittaa"
+     ]
+    },
+    {
+     "blue": [
+      "llamar"
+     ]
+    },
+    {
+     "blue": [
+      "significa",
+      "te llamas",
+      "se llama",
+      "me llamo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "te llamas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nimesi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me llamo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nimeni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se llama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nimi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "significa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tarkoittaa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Te llamo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Soitan"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llamar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "soittaa",
+       "kutsua"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "querer decir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tarkoittaa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el nombre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nimi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "te llamas",
+      "me llamo"
+     ],
+     "purple": [
+      "Nimeni on"
+     ]
+    },
+    {
+     "blue": [
+      "querer decir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me llamo"
+     ]
+    },
+    {
+     "blue": [
+      "Llamar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:277",
+  "level": "A1",
+  "de": "helfen",
+  "es": "ayudar",
+  "type": "PREP",
+  "translation": "auttaa",
+  "forms": [
+   "ayudar",
+   "ayudo",
+   "ayudas",
+   "ayuda",
+   "ayudes"
+  ],
+  "explanation": [
+   "Perusajatus: ayudar tarkoittaa ’auttaa’. Kuten suomessa (auttaa jotakuta), autettava on espanjassa objekti: Ayudo a mi madre; pronominilla: La ayudo / Le ayudo.",
+   "Missä autetaan – a + infinitiivi: Te ayudo a preparar la cena; tai con + substantiivi: ¿Me ayudas con la maleta?",
+   "Verbi on säännöllinen. La ayuda – apu."
+  ],
+  "examples": [
+   {
+    "es": "¿Me ayudas?",
+    "lv": "Autatko minua?"
+   },
+   {
+    "es": "Te ayudo a llevar las bolsas.",
+    "lv": "Autan sinua kantamaan kassit."
+   },
+   {
+    "es": "Ayudo a mi hijo con los deberes.",
+    "lv": "Autan poikaani läksyissä."
+   },
+   {
+    "es": "Gracias por tu ayuda.",
+    "lv": "Kiitos avustasi."
+   },
+   {
+    "es": "Necesito que me ayudes.",
+    "lv": "Tarvitsen, että autat minua."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la ayuda",
+    "meaning": "apu",
+    "example": "¿Necesitas ayuda? – Tarvitsetko apua?"
+   },
+   {
+    "word": "echar una mano",
+    "meaning": "olla avuksi (puheessa)",
+    "example": "¿Me echas una mano? – Voitko auttaa minua?"
+   },
+   {
+    "word": "apoyar",
+    "meaning": "tukea",
+    "example": "Mis padres me apoyan. – Vanhempani tukevat minua."
+   }
+  ],
+  "tip": [
+   "Auttaa tekemään jotakin – ayudar a + infinitiivi.",
+   "Puheessa: ¿Me echas una mano? – Autatko minua?"
+  ],
+  "important": [
+   "Älä sano Te ayudo preparar; tarvitaan a: Te ayudo a preparar.",
+   "¡Ayuda! – Apua!"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ayudar",
+      "Ayudo",
+      "ayudo"
+     ],
+     "purple": [
+      "auttaa"
+     ]
+    },
+    {
+     "blue": [
+      "ayudas",
+      "ayudo"
+     ]
+    },
+    {
+     "blue": [
+      "La ayuda",
+      "ayuda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ayudas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Autatko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ayudo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Autan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ayudo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Autan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ayuda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "avustasi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ayudes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "autat"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la ayuda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "echar una mano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "olla avuksi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "apoyar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tukea"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ayudar"
+     ]
+    },
+    {
+     "purple": [
+      "Autatko"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ayudo"
+     ]
+    },
+    {
+     "blue": [
+      "Ayuda"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:285",
+  "level": "A1",
+  "de": "hoch",
+  "es": "alto",
+  "type": "DE",
+  "translation": "korkea; pitkä (ihminen); seis! (huudahdus)",
+  "forms": [
+   "alto",
+   "alta",
+   "altos",
+   "altas"
+  ],
+  "explanation": [
+   "Perusajatus: alto tarkoittaa ’korkea’ (vuori, rakennus) ja ’pitkä’ (ihminen): un edificio alto, una chica alta.",
+   "Muodot: alto, alta, altos, altas. Äänestä alto tarkoittaa ’kova, äänekäs’: Habla más alto (puhu kovempaa).",
+   "Huudahdus ¡Alto! tarkoittaa ’Seis!’. Pitkä mitaltaan tai kestoltaan (tie, elokuva) on largo."
+  ],
+  "examples": [
+   {
+    "es": "Mi padre es muy alto.",
+    "lv": "Isäni on hyvin pitkä."
+   },
+   {
+    "es": "Es el edificio más alto de la ciudad.",
+    "lv": "Se on kaupungin korkein rakennus."
+   },
+   {
+    "es": "La montaña es muy alta.",
+    "lv": "Vuori on hyvin korkea."
+   },
+   {
+    "es": "Habla más alto, por favor.",
+    "lv": "Puhu kovempaa, kiitos."
+   },
+   {
+    "es": "La música está demasiado alta.",
+    "lv": "Musiikki soi liian kovalla."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "bajo",
+    "meaning": "matala; lyhyt (ihminen)",
+    "example": "Mi madre es baja. – Äitini on lyhyt."
+   },
+   {
+    "word": "largo",
+    "meaning": "pitkä (mitta, kesto)",
+    "example": "El río es muy largo. – Joki on hyvin pitkä."
+   },
+   {
+    "word": "grande",
+    "meaning": "iso, suuri",
+    "example": "Es una casa grande. – Se on iso talo."
+   }
+  ],
+  "tip": [
+   "Pitkä ihminen – alto; pitkä tie – largo.",
+   "Puhua kovaa – hablar alto."
+  ],
+  "important": [
+   "Älä sano Mi hermano es largo; oikein: Mi hermano es alto.",
+   "Sana bajo tarkoittaa myös ’hiljaa’: Habla bajo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alta",
+      "alto"
+     ],
+     "purple": [
+      "korkea",
+      "pitkä"
+     ]
+    },
+    {
+     "blue": [
+      "altas",
+      "altos",
+      "alta",
+      "alto"
+     ]
+    },
+    {
+     "blue": [
+      "largo",
+      "Alto"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "alto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pitkä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "korkein"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "korkea"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kovempaa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kovalla"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "bajo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "matala",
+       "lyhyt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "largo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pitkä"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "grande"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iso",
+       "suuri"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "largo",
+      "alto"
+     ]
+    },
+    {
+     "blue": [
+      "alto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "largo",
+      "alto"
+     ]
+    },
+    {
+     "blue": [
+      "bajo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:287",
+  "level": "A1",
+  "de": "hören",
+  "es": "oír • escuchar",
+  "type": "PAIR",
+  "translation": "kuulla; kuunnella",
+  "forms": [
+   "oír",
+   "oigo",
+   "oyes",
+   "oye",
+   "oímos",
+   "oyó",
+   "escuchar",
+   "escucho",
+   "escucha"
+  ],
+  "explanation": [
+   "Perusajatus: oír tarkoittaa ’kuulla’ (ääni tulee korviin), escuchar – ’kuunnella’ (tarkkaavaisesti, tarkoituksella): Oigo un ruido. Escucho música.",
+   "Verbi oír on epäsäännöllinen: oigo, oyes, oye, oímos, oís, oyen; indefinido-muodot oyó, oyeron; participio-muoto oído; subjuntivo-muoto que oiga. Escuchar on säännöllinen.",
+   "Huudahduksia ¡Oye! (sinä) ja ¡Oiga! (te) käytetään huomion herättämiseen – ’Kuule!’, ’Anteeksi!’."
+  ],
+  "examples": [
+   {
+    "es": "¿Me oyes bien?",
+    "lv": "Kuuletko minua hyvin?"
+   },
+   {
+    "es": "No oigo nada.",
+    "lv": "En kuule mitään."
+   },
+   {
+    "es": "Escucho la radio por la mañana.",
+    "lv": "Kuuntelen radiota aamulla."
+   },
+   {
+    "es": "Escúchame, por favor.",
+    "lv": "Kuuntele minua, ole kiltti."
+   },
+   {
+    "es": "Oye, ¿tienes un momento?",
+    "lv": "Kuule, onko sinulla hetki aikaa?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ver",
+    "meaning": "nähdä",
+    "example": "No veo bien. – En näe hyvin."
+   },
+   {
+    "word": "mirar",
+    "meaning": "katsoa",
+    "example": "Mira esto. – Katso tätä."
+   },
+   {
+    "word": "entender",
+    "meaning": "ymmärtää",
+    "example": "No te entiendo. – En ymmärrä sinua."
+   }
+  ],
+  "tip": [
+   "Parit: oír – escuchar samoin kuin ver – mirar.",
+   "Musiikkia ja radiota – escuchar."
+  ],
+  "important": [
+   "Älä sano oyo; oikein: oigo.",
+   "Verbi oír kirjoitetaan aksenttimerkillä í-kirjaimen päällä: oír, oímos, oído."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "escuchar",
+      "Escucho",
+      "Oigo",
+      "oír"
+     ],
+     "purple": [
+      "kuulla",
+      "kuunnella"
+     ]
+    },
+    {
+     "blue": [
+      "Escuchar",
+      "oímos",
+      "oigo",
+      "oyes",
+      "oyó",
+      "oír",
+      "oye"
+     ]
+    },
+    {
+     "blue": [
+      "Oye"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "oyes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kuuletko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kuule"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Escucho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kuuntelen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Escúchame"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kuuntele"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Oye"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kuule"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ver"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nähdä"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "katsoa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ymmärtää"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "escuchar",
+      "mirar",
+      "oír",
+      "ver"
+     ]
+    },
+    {
+     "blue": [
+      "escuchar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "oigo"
+     ]
+    },
+    {
+     "blue": [
+      "oímos",
+      "oír"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:288",
+  "level": "A1",
+  "de": "hübsch",
+  "es": "bonito",
+  "type": "DE",
+  "translation": "kaunis; sievä",
+  "forms": [
+   "bonito",
+   "bonita",
+   "bonitos",
+   "bonitas"
+  ],
+  "explanation": [
+   "Perusajatus: bonito tarkoittaa ’kaunis, sievä’ – esineistä, paikoista, ihmisistä: una ciudad bonita.",
+   "Muodot: bonito, bonita, bonitos, bonitas.",
+   "Ihmisestä sanotaan useammin guapo / guapa: ¡Qué guapa estás! Hyvin kaunis, ihana – precioso."
+  ],
+  "examples": [
+   {
+    "es": "¡Qué vestido tan bonito!",
+    "lv": "Onpa kaunis mekko!"
+   },
+   {
+    "es": "Granada es una ciudad muy bonita.",
+    "lv": "Granada on hyvin kaunis kaupunki."
+   },
+   {
+    "es": "Tienes una casa muy bonita.",
+    "lv": "Sinulla on todella sievä talo."
+   },
+   {
+    "es": "Tu novia es muy guapa.",
+    "lv": "Tyttöystäväsi on todella nätti."
+   },
+   {
+    "es": "Las vistas son preciosas.",
+    "lv": "Näkymät ovat upeat."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "guapo",
+    "meaning": "komea, nätti (ihminen)",
+    "example": "Tu hermano es muy guapo. – Veljesi on todella komea."
+   },
+   {
+    "word": "precioso",
+    "meaning": "ihana, upea",
+    "example": "Es un día precioso. – On ihana päivä."
+   },
+   {
+    "word": "feo",
+    "meaning": "ruma",
+    "example": "El edificio es feo. – Rakennus on ruma."
+   }
+  ],
+  "tip": [
+   "Esineet ja paikat – bonito; ihmiset – guapo.",
+   "Huudahduksessa: ¡Qué bonito!"
+  ],
+  "important": [
+   "Sana el bonito on myös kalalaji (eräs tonnikala), mutta merkityksen näyttää asiayhteys.",
+   "Verbin estar kanssa guapo tarkoittaa ’näytät tänään hyvältä’: ¡Qué guapo estás hoy!"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bonita",
+      "bonito"
+     ],
+     "purple": [
+      "kaunis",
+      "sievä"
+     ]
+    },
+    {
+     "blue": [
+      "bonitas",
+      "bonitos",
+      "bonita",
+      "bonito"
+     ]
+    },
+    {
+     "blue": [
+      "precioso",
+      "guapo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "bonito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaunis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bonita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaunis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bonita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sievä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guapa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nätti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "preciosas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "upeat"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "guapo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "komea",
+       "nätti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "precioso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ihana",
+       "upea"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "feo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ruma"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "bonito",
+      "guapo"
+     ]
+    },
+    {
+     "blue": [
+      "bonito"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "bonito"
+     ]
+    },
+    {
+     "blue": [
+      "guapo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:292",
+  "level": "A1",
+  "de": "ihr",
+  "es": "vosotros",
+  "type": "DE",
+  "translation": "te",
+  "forms": [
+   "vosotros",
+   "vosotras",
+   "habláis",
+   "coméis",
+   "vivís",
+   "sois",
+   "estáis",
+   "venid"
+  ],
+  "explanation": [
+   "Perusajatus: vosotros on ’te’, kun puhut useammalle ihmiselle, joista jokaista sinuttelet – ystäville, perheelle, työtovereille. Naisista – vosotras.",
+   "Verbipäätteet: habláis (-áis), coméis (-éis), vivís (-ís); sois, estáis, tenéis. Imperatiivi: hablad, comed, venid.",
+   "Kohtelias ’te’ useammalle on ustedes ja verbin 3. persoona: ¿Ustedes son de aquí? Latinalaisessa Amerikassa muotoa ustedes käytetään myös ystäville."
+  ],
+  "examples": [
+   {
+    "es": "¿Vosotros habláis inglés?",
+    "lv": "Puhutteko te englantia?"
+   },
+   {
+    "es": "¿De dónde sois?",
+    "lv": "Mistä olette kotoisin?"
+   },
+   {
+    "es": "¿Estáis cansadas, chicas?",
+    "lv": "Tytöt, oletteko väsyneitä?"
+   },
+   {
+    "es": "Venid a cenar mañana.",
+    "lv": "Tulkaa huomenna illalliselle."
+   },
+   {
+    "es": "¿Ustedes tienen reserva?",
+    "lv": "Onko teillä varaus?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ustedes",
+    "meaning": "te (kohteliaasti, useammalle)",
+    "example": "¿Qué desean ustedes? – Mitä te haluatte?"
+   },
+   {
+    "word": "os",
+    "meaning": "teitä, teille (objekti)",
+    "example": "Os llamo mañana. – Soitan teille huomenna."
+   },
+   {
+    "word": "vuestro",
+    "meaning": "teidän",
+    "example": "¿Dónde está vuestra casa? – Missä teidän talonne on?"
+   }
+  ],
+  "tip": [
+   "Ystäville – vosotros; tuntemattomille tai virallisesti – ustedes.",
+   "Sana vosotros jätetään usein pois: ¿Venís? – Tuletteko?"
+  ],
+  "important": [
+   "Muodon ustedes kanssa verbi on 3. persoonassa: ustedes hablan, ei ustedes habláis.",
+   "Imperatiivin pääte on -d: venid, comed – puheessa kuulee myös venir, mutta oikein on venid."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vosotros",
+      "vosotras"
+     ],
+     "purple": [
+      "te"
+     ]
+    },
+    {
+     "blue": [
+      "habláis",
+      "estáis",
+      "coméis",
+      "vivís",
+      "venid",
+      "sois"
+     ]
+    },
+    {
+     "blue": [
+      "ustedes",
+      "Ustedes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Vosotros",
+       "habláis"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "te"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sois"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "olette"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estáis"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oletteko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Venid"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tulkaa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ustedes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teillä"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ustedes"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "te"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "os"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "teitä",
+       "teille"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vuestro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "teidän"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vosotros",
+      "ustedes"
+     ]
+    },
+    {
+     "blue": [
+      "vosotros"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "habláis",
+      "ustedes"
+     ]
+    },
+    {
+     "blue": [
+      "venid"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:295",
+  "level": "A1",
+  "de": "in",
+  "es": "en • a",
+  "type": "DE",
+  "translation": "sisällä; sisään; jossakin; johonkin",
+  "forms": [
+   "en",
+   "a",
+   "al"
+  ],
+  "explanation": [
+   "Perusajatus: en vastaa kysymykseen ’missä?’ (paikka): Estoy en casa, Vivo en Madrid. Prepositio a vastaa kysymykseen ’mihin?’ (suunta): Voy a casa, Voy a Madrid.",
+   "A + el sulautuvat: al: Voy al banco. Prepositiot en ja a eivät taivu suvussa eivätkä luvussa.",
+   "Prepositiota en käytetään myös kulkuneuvojen ja ajan kanssa: en tren, en verano, en 2025."
+  ],
+  "examples": [
+   {
+    "es": "Estoy en el supermercado.",
+    "lv": "Olen supermarketissa."
+   },
+   {
+    "es": "Voy al supermercado.",
+    "lv": "Menen supermarkettiin."
+   },
+   {
+    "es": "Vivimos en Málaga.",
+    "lv": "Asumme Málagassa."
+   },
+   {
+    "es": "En verano vamos a la playa.",
+    "lv": "Kesällä menemme rannalle."
+   },
+   {
+    "es": "Las llaves están en la mesa.",
+    "lv": "Avaimet ovat pöydällä."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dentro de",
+    "meaning": "sisäpuolella; kuluttua (aika)",
+    "example": "Está dentro de la caja. – Se on laatikon sisällä."
+   },
+   {
+    "word": "de",
+    "meaning": "jostakin (mistä?)",
+    "example": "Vengo de casa. – Tulen kotoa."
+   },
+   {
+    "word": "hacia",
+    "meaning": "kohti",
+    "example": "Vamos hacia el norte. – Ajamme kohti pohjoista."
+   }
+  ],
+  "tip": [
+   "Missä? – en; mihin? – a; mistä? – de.",
+   "Verbien ir, venir, llegar kanssa – a; verbien estar, vivir, trabajar kanssa – en."
+  ],
+  "important": [
+   "Älä sano Voy en Madrid; oikein: Voy a Madrid.",
+   "Myös verbin llegar kanssa a: Llegamos a casa, ei en casa."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "al"
+     ]
+    },
+    {
+     "blue": [
+      "en"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "supermarketissa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "al"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "supermarkettiin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Málagassa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kesällä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pöydällä"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dentro de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sisäpuolella",
+       "kuluttua"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jostakin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kohti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en",
+      "de"
+     ]
+    },
+    {
+     "blue": [
+      "en"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en"
+     ]
+    },
+    {
+     "blue": [
+      "en"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:297",
+  "level": "A1",
+  "de": "ja",
+  "es": "sí",
+  "type": "ACCENT",
+  "translation": "kyllä",
+  "forms": [
+   "sí",
+   "si"
+  ],
+  "explanation": [
+   "Perusajatus: sí aksenttimerkillä tarkoittaa ’kyllä’. Sana si ilman merkkiä on konjunktio ’jos’: Si llueve, no salgo.",
+   "Sanaa sí käytetään myös myöntämisen korostamiseen: Yo sí quiero (minä kyllä haluan).",
+   "Kohteliaasti vastataan sí, gracias; kieltävästi – no, gracias."
+  ],
+  "examples": [
+   {
+    "es": "—¿Eres español? —Sí.",
+    "lv": "– Oletko espanjalainen? – Kyllä."
+   },
+   {
+    "es": "Sí, claro.",
+    "lv": "Kyllä, tietysti."
+   },
+   {
+    "es": "Si quieres, te ayudo.",
+    "lv": "Jos haluat, autan sinua."
+   },
+   {
+    "es": "Creo que sí.",
+    "lv": "Luulen niin."
+   },
+   {
+    "es": "Ella no viene, pero yo sí.",
+    "lv": "Hän ei tule, mutta minä kyllä tulen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "si",
+    "meaning": "jos",
+    "example": "Si tengo tiempo, voy. – Jos minulla on aikaa, menen."
+   },
+   {
+    "word": "no",
+    "meaning": "ei",
+    "example": "No, gracias. – Ei kiitos."
+   },
+   {
+    "word": "claro",
+    "meaning": "tietysti",
+    "example": "¡Claro que sí! – Totta kai!"
+   }
+  ],
+  "tip": [
+   "Kyllä – sí (merkin kanssa); jos – si (ilman merkkiä).",
+   "Creo que sí / Creo que no – lyhyet vastaukset."
+  ],
+  "important": [
+   "Älä kirjoita Si vastaukseksi ’kyllä’ – tarvitaan merkki: Sí.",
+   "Sana sí on myös ’itse, itsensä’ preposition jälkeen: Habla de sí mismo (hän puhuu itsestään)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "si",
+      "Si",
+      "no",
+      "sí"
+     ],
+     "purple": [
+      "kyllä"
+     ]
+    },
+    {
+     "blue": [
+      "sí"
+     ],
+     "purple": [
+      "kyllä"
+     ]
+    },
+    {
+     "blue": [
+      "no",
+      "sí"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Sí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kyllä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kyllä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Si"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "niin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kyllä"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "si"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jos"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "no"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ei"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "claro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tietysti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "si",
+      "sí"
+     ],
+     "purple": [
+      "Kyllä"
+     ]
+    },
+    {
+     "blue": [
+      "no",
+      "sí"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Si",
+      "Sí"
+     ],
+     "purple": [
+      "kyllä"
+     ]
+    },
+    {
+     "blue": [
+      "sí"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:304",
+  "level": "A1",
+  "de": "jung",
+  "es": "joven",
+  "type": "FORM",
+  "translation": "nuori",
+  "forms": [
+   "joven",
+   "jóvenes"
+  ],
+  "explanation": [
+   "Perusajatus: joven tarkoittaa ’nuori’ – ihmisistä ja eläimistä: un chico joven. Uusi (tuore, käyttämätön) esineistä on nuevo.",
+   "Sana joven ei taivu suvussa: un hombre joven, una mujer joven. Monikkoon tulee aksenttimerkki: jóvenes.",
+   "Substantiivina: el joven / la joven – nuori mies, nuori nainen; los jóvenes – nuoret."
+  ],
+  "examples": [
+   {
+    "es": "Mi profesora es muy joven.",
+    "lv": "Opettajani on hyvin nuori."
+   },
+   {
+    "es": "Los jóvenes salen mucho.",
+    "lv": "Nuoret käyvät paljon ulkona."
+   },
+   {
+    "es": "Tengo un coche nuevo.",
+    "lv": "Minulla on uusi auto."
+   },
+   {
+    "es": "De joven vivía en Londres.",
+    "lv": "Nuorena asuin Lontoossa."
+   },
+   {
+    "es": "Es la más joven de la familia.",
+    "lv": "Hän on perheen nuorin."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "nuevo",
+    "meaning": "uusi",
+    "example": "Este móvil es nuevo. – Tämä puhelin on uusi."
+   },
+   {
+    "word": "viejo",
+    "meaning": "vanha",
+    "example": "Mi coche es viejo. – Autoni on vanha."
+   },
+   {
+    "word": "mayor",
+    "meaning": "vanhempi; iäkäs",
+    "example": "Mi abuelo es mayor. – Isoisäni on iäkäs."
+   }
+  ],
+  "tip": [
+   "Ihminen – joven; esine – nuevo.",
+   "joven → jóvenes (kuten examen → exámenes)."
+  ],
+  "important": [
+   "Älä sano un coche joven; oikein: un coche nuevo.",
+   "Älä kirjoita monikkoon jovenes ilman merkkiä."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "nuevo",
+      "joven"
+     ],
+     "purple": [
+      "nuori"
+     ]
+    },
+    {
+     "blue": [
+      "jóvenes",
+      "joven"
+     ]
+    },
+    {
+     "blue": [
+      "jóvenes",
+      "joven"
+     ],
+     "purple": [
+      "nuoret"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "joven"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nuori"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "jóvenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nuoret"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nuevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uusi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "joven"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nuorena"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "joven"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nuorin"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "nuevo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uusi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "viejo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vanha"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mayor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vanhempi",
+       "iäkäs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "nuevo",
+      "joven"
+     ]
+    },
+    {
+     "blue": [
+      "jóvenes",
+      "joven"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "nuevo",
+      "joven"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:308",
+  "level": "A1",
+  "de": "kein",
+  "es": "ninguno",
+  "type": "FORM",
+  "translation": "ei mikään; ei yhtään; ei kukaan",
+  "forms": [
+   "ninguno",
+   "ningún",
+   "ninguna",
+   "nadie"
+  ],
+  "explanation": [
+   "Perusajatus: ninguno tarkoittaa ’ei kukaan, ei mikään’ (useasta asiasta tai ihmisestä). Maskuliinisubstantiivin edellä – ningún: ningún problema; feminiinin edellä – ninguna: ninguna idea.",
+   "Jos sana ninguno on verbin jäljessä, verbin edelle tarvitaan no: No tengo ningún libro. Lauseen alussa kieltosanaa no ei tarvita: Ninguno vino.",
+   "Monikkoa ei juuri käytetä: No tengo ninguna pregunta (ei ningunas)."
+  ],
+  "examples": [
+   {
+    "es": "No hay ningún problema.",
+    "lv": "Ei ole minkäänlaista ongelmaa."
+   },
+   {
+    "es": "No tengo ninguna idea.",
+    "lv": "Minulla ei ole aavistustakaan."
+   },
+   {
+    "es": "Ninguno de mis amigos habla ruso.",
+    "lv": "Kukaan ystävistäni ei puhu venäjää."
+   },
+   {
+    "es": "—¿Cuál quieres? —Ninguno.",
+    "lv": "– Minkä haluat? – En mitään."
+   },
+   {
+    "es": "No conozco a nadie aquí.",
+    "lv": "En tunne täällä ketään."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "nadie",
+    "meaning": "ei kukaan (ihminen ylipäätään)",
+    "example": "No hay nadie en casa. – Kotona ei ole ketään."
+   },
+   {
+    "word": "nada",
+    "meaning": "ei mitään",
+    "example": "No quiero nada. – En halua mitään."
+   },
+   {
+    "word": "alguno",
+    "meaning": "jokin, joku",
+    "example": "¿Tienes alguna pregunta? – Onko sinulla jokin kysymys?"
+   }
+  ],
+  "tip": [
+   "ningún + maskuliini, ninguna + feminiini, ninguno – ilman substantiivia.",
+   "Kaksinkertainen kielto on oikein: No tengo ningún…"
+  ],
+  "important": [
+   "Älä sano ninguno problema; oikein: ningún problema.",
+   "Ihmisistä yleensä – nadie; tietystä joukosta – ninguno: ninguno de ellos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ninguno",
+      "ninguna",
+      "ningún"
+     ],
+     "purple": [
+      "ei kukaan",
+      "ei mikään"
+     ]
+    },
+    {
+     "blue": [
+      "ninguno",
+      "Ninguno",
+      "ningún"
+     ]
+    },
+    {
+     "blue": [
+      "ninguna"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ningún"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "minkäänlaista"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ninguna"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aavistustakaan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ninguno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kukaan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ninguno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "En mitään"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nadie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ketään"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "nadie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ei kukaan"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "nada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ei mitään"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "alguno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jokin",
+       "joku"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ninguno",
+      "ninguna",
+      "ningún"
+     ]
+    },
+    {
+     "blue": [
+      "ningún"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ninguno",
+      "ningún"
+     ]
+    },
+    {
+     "blue": [
+      "ninguno",
+      "nadie"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:310",
+  "level": "A1",
+  "de": "kennen",
+  "es": "conocer",
+  "type": "PAIR",
+  "translation": "tuntea; tutustua",
+  "forms": [
+   "conocer",
+   "conozco",
+   "conoces",
+   "conocimos",
+   "conocí"
+  ],
+  "explanation": [
+   "Perusajatus: conocer tarkoittaa ’tuntea’ – olla tuttu ihmisen, paikan tai asian kanssa. Tosiasian tietäminen tai taito on saber.",
+   "Muodot: yo conozco (c → zc vain yksikön 1. persoonassa), tú conoces, él conoce; indefinido-muoto conocí; participio-muoto conocido.",
+   "Ihmisen edellä käytetään prepositiota a: Conozco a tu hermano. Menneessä ajassa conocer tarkoittaa usein ’tutustua’: La conocí en Madrid."
+  ],
+  "examples": [
+   {
+    "es": "Conozco a tu hermano.",
+    "lv": "Tunnen veljesi."
+   },
+   {
+    "es": "¿Conoces Barcelona?",
+    "lv": "Tunnetko Barcelonan?"
+   },
+   {
+    "es": "No conozco este restaurante.",
+    "lv": "En tunne tätä ravintolaa."
+   },
+   {
+    "es": "Nos conocimos en la universidad.",
+    "lv": "Tutustuimme yliopistossa."
+   },
+   {
+    "es": "Quiero conocer a tus padres.",
+    "lv": "Haluan tutustua vanhempiisi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "saber",
+    "meaning": "tietää, osata",
+    "example": "Sé que vienes mañana. – Tiedän, että tulet huomenna."
+   },
+   {
+    "word": "reconocer",
+    "meaning": "tunnistaa",
+    "example": "No te he reconocido. – En tunnistanut sinua."
+   },
+   {
+    "word": "encontrarse con",
+    "meaning": "tavata (sattumalta)",
+    "example": "Me encontré con Ana en la calle. – Tapasin Anan kadulla."
+   }
+  ],
+  "tip": [
+   "Ihmiset, paikat, kirjat – conocer; tosiasiat ja taidot – saber.",
+   "Muista muoto yo conozco, jossa on zc."
+  ],
+  "important": [
+   "Älä unohda prepositiota a ihmisen edellä: Conozco a María, ei Conozco María.",
+   "Taidosta käytetään verbiä saber: Sé nadar (osaan uida), ei Conozco nadar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conocer",
+      "saber"
+     ],
+     "purple": [
+      "tuntea"
+     ]
+    },
+    {
+     "blue": [
+      "conozco",
+      "conoces",
+      "conocí"
+     ]
+    },
+    {
+     "blue": [
+      "Conozco",
+      "conocer",
+      "conocí"
+     ],
+     "purple": [
+      "tutustua"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Conozco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tunnen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Conoces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tunnetko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conozco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tunne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conocimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tutustuimme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conocer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tutustua"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "saber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tietää",
+       "osata"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "reconocer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tunnistaa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encontrarse con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tavata"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "conocer",
+      "saber"
+     ]
+    },
+    {
+     "blue": [
+      "conozco"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Conozco"
+     ]
+    },
+    {
+     "blue": [
+      "Conozco",
+      "saber"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:311",
+  "level": "A1",
+  "de": "wissen",
+  "es": "saber",
+  "type": "PAIR",
+  "translation": "tietää; osata",
+  "forms": [
+   "saber",
+   "sé",
+   "sabes",
+   "sabe",
+   "sabemos",
+   "supe",
+   "sabré",
+   "sepa"
+  ],
+  "explanation": [
+   "Perusajatus: saber tarkoittaa ’tietää’ (tosiasia, tieto) ja ’osata’ (+ infinitiivi): Sé su nombre. Sé nadar. Ihmisen tai paikan tunteminen on conocer.",
+   "Muodot: sé (merkin kanssa), sabes, sabe, sabemos, sabéis, saben; indefinido-muodot supe, supo; futuro-muoto sabré; subjuntivo-muoto que sepa.",
+   "Ilmaus saber a tarkoittaa ’maistua joltakin’: Sabe a limón."
+  ],
+  "examples": [
+   {
+    "es": "No sé dónde está.",
+    "lv": "En tiedä, missä hän on."
+   },
+   {
+    "es": "¿Sabes nadar?",
+    "lv": "Osaatko uida?"
+   },
+   {
+    "es": "Sabemos que es difícil.",
+    "lv": "Tiedämme, että se on vaikeaa."
+   },
+   {
+    "es": "Ayer supe la noticia.",
+    "lv": "Eilen kuulin uutisen."
+   },
+   {
+    "es": "Esta sopa sabe muy bien.",
+    "lv": "Tämä keitto maistuu todella hyvältä."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "conocer",
+    "meaning": "tuntea",
+    "example": "Conozco a tu padre. – Tunnen isäsi."
+   },
+   {
+    "word": "poder",
+    "meaning": "voida, saada",
+    "example": "Hoy no puedo nadar. – Tänään en voi uida."
+   },
+   {
+    "word": "enterarse",
+    "meaning": "saada tietää",
+    "example": "Me enteré ayer. – Sain tietää eilen."
+   }
+  ],
+  "tip": [
+   "Tosiasia tai taito – saber; ihminen tai paikka – conocer.",
+   "Muista: yo sé, yo supe."
+  ],
+  "important": [
+   "Muoto sé (’tiedän’) kirjoitetaan merkin kanssa, pronomini se – ilman.",
+   "Indefinido-muoto supe tarkoittaa usein ’sain tietää’."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conocer",
+      "saber",
+      "Sé"
+     ],
+     "purple": [
+      "tietää",
+      "osata"
+     ]
+    },
+    {
+     "blue": [
+      "sabemos",
+      "sabré",
+      "sabes",
+      "sepa",
+      "sabe",
+      "supe",
+      "sé"
+     ]
+    },
+    {
+     "blue": [
+      "saber",
+      "Sabe"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tiedä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sabes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Osaatko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sabemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tiedämme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "supe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kuulin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sabe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maistuu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "conocer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tuntea"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "poder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "voida",
+       "saada"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enterarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saada tietää"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "conocer",
+      "saber"
+     ]
+    },
+    {
+     "blue": [
+      "supe",
+      "sé"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sé"
+     ],
+     "purple": [
+      "tiedän"
+     ]
+    },
+    {
+     "blue": [
+      "supe"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:318",
+  "level": "A1",
+  "de": "kommen",
+  "es": "venir",
+  "type": "IRREG",
+  "translation": "tulla",
+  "forms": [
+   "venir",
+   "vengo",
+   "vienes",
+   "viene",
+   "venimos",
+   "vienen",
+   "vine",
+   "vino",
+   "vendré",
+   "venga",
+   "ven"
+  ],
+  "explanation": [
+   "Perusajatus: venir tarkoittaa ’tulla’ – sinne, missä puhuja on: Ven aquí. Muualle mennään verbillä ir.",
+   "Verbi on hyvin epäsäännöllinen: vengo, vienes, viene, venimos, venís, vienen; indefinido-muodot vine, vino, vinieron; futuro-muoto vendré; subjuntivo-muoto que venga; imperatiivi ven.",
+   "Ilmaus venir de tarkoittaa ’tulla jostakin’: Vengo de la oficina. Que viene tarkoittaa ’seuraava, ensi’: la semana que viene."
+  ],
+  "examples": [
+   {
+    "es": "¿Vienes a la fiesta?",
+    "lv": "Tuletko juhliin?"
+   },
+   {
+    "es": "Ven aquí, por favor.",
+    "lv": "Tule tänne, kiitos."
+   },
+   {
+    "es": "Vengo del trabajo.",
+    "lv": "Tulen töistä."
+   },
+   {
+    "es": "Ayer no vino a clase.",
+    "lv": "Eilen hän ei tullut tunnille."
+   },
+   {
+    "es": "La semana que viene tengo vacaciones.",
+    "lv": "Ensi viikolla minulla on loma."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ir",
+    "meaning": "mennä (täältä pois)",
+    "example": "Voy a tu casa. – Tulen luoksesi."
+   },
+   {
+    "word": "llegar",
+    "meaning": "saapua",
+    "example": "Llego a las ocho. – Saavun kello kahdeksan."
+   },
+   {
+    "word": "volver",
+    "meaning": "palata",
+    "example": "Vuelvo mañana. – Palaan huomenna."
+   }
+  ],
+  "tip": [
+   "Kun menet kuulijan luo, espanjaksi sanotaan voy: ¡Ya voy! – Tulen heti!",
+   "Muista imperatiivi: ¡Ven!"
+  ],
+  "important": [
+   "Älä sano ¡Ya vengo!, kun sinua kutsutaan; oikein: ¡Ya voy!",
+   "Sana vino tarkoittaa sekä ’hän tuli’ että ’viini’."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "venir",
+      "Ven",
+      "ir"
+     ],
+     "purple": [
+      "tulla"
+     ]
+    },
+    {
+     "blue": [
+      "venimos",
+      "vienen",
+      "vendré",
+      "vienes",
+      "viene",
+      "venga",
+      "vengo",
+      "vine",
+      "vino",
+      "ven"
+     ]
+    },
+    {
+     "blue": [
+      "viene",
+      "Vengo",
+      "venir"
+     ],
+     "purple": [
+      "tulla"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Vienes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tuletko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ven"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tule"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Vengo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tulen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tullut"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "viene"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ensi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mennä"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llegar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saapua"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "volver"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "palata"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {
+     "blue": [
+      "Ven"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vengo"
+     ]
+    },
+    {
+     "blue": [
+      "vino"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:319",
+  "level": "A1",
+  "de": "können",
+  "es": "poder • saber",
+  "type": "PAIR",
+  "translation": "voida; osata",
+  "forms": [
+   "poder",
+   "saber",
+   "puedo",
+   "puedes",
+   "sé",
+   "sabes",
+   "sabe",
+   "puede"
+  ],
+  "explanation": [
+   "Perusajatus: poder ja saber vastaavat suomen sanoja ’voida’ ja ’osata’. Poder – mahdollisuus tai lupa: Hoy no puedo venir. Saber + infinitiivi – opittu taito: Sé conducir.",
+   "Jos osaat jotakin, mutta et juuri nyt voi: Sé nadar, pero hoy no puedo (osaan uida, mutta tänään en voi).",
+   "Kielitaito ilmaistaan yleensä verbillä hablar: Hablo español (ei Sé español)."
+  ],
+  "examples": [
+   {
+    "es": "¿Puedes ayudarme?",
+    "lv": "Voitko auttaa minua?"
+   },
+   {
+    "es": "Mi hijo ya sabe leer.",
+    "lv": "Poikani osaa jo lukea."
+   },
+   {
+    "es": "No puedo dormir con ruido.",
+    "lv": "En pysty nukkumaan melussa."
+   },
+   {
+    "es": "¿Sabes tocar la guitarra?",
+    "lv": "Osaatko soittaa kitaraa?"
+   },
+   {
+    "es": "Sé esquiar, pero hoy no puedo.",
+    "lv": "Osaan hiihtää, mutta tänään en voi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poder",
+    "meaning": "voida, saada",
+    "example": "¿Puedo pasar? – Saanko tulla sisään?"
+   },
+   {
+    "word": "saber",
+    "meaning": "tietää, osata",
+    "example": "No sé cocinar. – En osaa laittaa ruokaa."
+   },
+   {
+    "word": "conseguir",
+    "meaning": "onnistua, saavuttaa",
+    "example": "Conseguí el trabajo. – Sain työpaikan."
+   }
+  ],
+  "tip": [
+   "Oletko oppinut sen? – saber. Onko mahdollisuus tai lupa? – poder.",
+   "Molemmilla on epäsäännölliset presente-muodot: puedo, sé."
+  ],
+  "important": [
+   "Älä sano Puedo nadar, kun tarkoitat, että osaat uida; oikein: Sé nadar.",
+   "Kielet: Hablo inglés tai Sé hablar inglés, ei Puedo inglés."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "saber",
+      "Saber",
+      "puedo",
+      "poder",
+      "Poder",
+      "Sé"
+     ],
+     "purple": [
+      "voida",
+      "osata"
+     ]
+    },
+    {
+     "blue": [
+      "puedo",
+      "Sé"
+     ]
+    },
+    {
+     "blue": [
+      "Sé"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Puedes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Voitko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sabe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "osaa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puedo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pysty"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sabes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Osaatko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puedo",
+       "Sé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Osaan",
+       "voi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "voida",
+       "saada"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "saber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tietää",
+       "osata"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conseguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "onnistua",
+       "saavuttaa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "saber",
+      "poder"
+     ]
+    },
+    {
+     "blue": [
+      "puedo",
+      "sé"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Puedo",
+      "Sé"
+     ],
+     "purple": [
+      "osaat"
+     ]
+    },
+    {
+     "blue": [
+      "Puedo",
+      "Sé"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:320",
+  "level": "A1",
+  "de": "kosten",
+  "es": "costar",
+  "type": "IRREG",
+  "translation": "maksaa",
+  "forms": [
+   "costar",
+   "cuesta",
+   "cuestan",
+   "costó",
+   "cueste"
+  ],
+  "explanation": [
+   "Perusajatus: costar tarkoittaa ’maksaa’ (hinta): ¿Cuánto cuesta? Verbi mukautuu siihen, mikä maksaa: El libro cuesta diez euros, los libros cuestan…",
+   "Presente-aikamuodossa o → ue: cuesta, cuestan (useimmiten käytetään 3. persoonaa); indefinido-muoto costó; subjuntivo-muoto que cueste.",
+   "Verbi costar tarkoittaa myös ’olla vaikeaa’: Me cuesta entenderlo (minun on vaikea ymmärtää sitä)."
+  ],
+  "examples": [
+   {
+    "es": "¿Cuánto cuesta este vestido?",
+    "lv": "Paljonko tämä mekko maksaa?"
+   },
+   {
+    "es": "Las entradas cuestan veinte euros.",
+    "lv": "Liput maksavat kaksikymmentä euroa."
+   },
+   {
+    "es": "¿Cuánto te costó el coche?",
+    "lv": "Paljonko auto maksoi sinulle?"
+   },
+   {
+    "es": "Me cuesta levantarme temprano.",
+    "lv": "Minun on vaikea nousta aikaisin."
+   },
+   {
+    "es": "¿Cuánto es?",
+    "lv": "Paljonko se maksaa?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pagar",
+    "meaning": "suorittaa maksu",
+    "example": "Pago con tarjeta. – Maksan kortilla."
+   },
+   {
+    "word": "valer",
+    "meaning": "olla jonkin arvoinen, maksaa",
+    "example": "¿Cuánto vale? – Paljonko se maksaa?"
+   },
+   {
+    "word": "el precio",
+    "meaning": "hinta",
+    "example": "El precio es alto. – Hinta on korkea."
+   }
+  ],
+  "tip": [
+   "Suomen ’maksaa’ ilmaistaan espanjassa eri verbeillä: hinta – costar / valer; maksaminen – pagar.",
+   "Kaupassa lyhyesti: ¿Cuánto es?"
+  ],
+  "important": [
+   "Älä sano Yo cuesto diez euros, kun sinä maksat; oikein: Pago diez euros.",
+   "Useampi asia – cuestan: Las manzanas cuestan dos euros."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuestan",
+      "cuesta",
+      "costar"
+     ],
+     "purple": [
+      "maksaa"
+     ]
+    },
+    {
+     "blue": [
+      "cuestan",
+      "cuesta",
+      "cueste",
+      "costó"
+     ]
+    },
+    {
+     "blue": [
+      "cuesta",
+      "costar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maksaa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuestan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maksavat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "costó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maksoi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaikea"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pagar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "suorittaa maksu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "valer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "olla jonkin arvoinen",
+       "maksaa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el precio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hinta"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "costar",
+      "valer",
+      "pagar"
+     ],
+     "purple": [
+      "maksaa"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "cuestan"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:322",
+  "level": "A1",
+  "de": "lächeln",
+  "es": "sonreír",
+  "type": "IRREG",
+  "translation": "hymyillä",
+  "forms": [
+   "sonreír",
+   "sonrío",
+   "sonríe",
+   "sonríen",
+   "sonreímos",
+   "sonrió",
+   "sonriendo",
+   "sonrisa"
+  ],
+  "explanation": [
+   "Perusajatus: sonreír tarkoittaa ’hymyillä’. Kenelle hymyillään – a: Me sonríe (hän hymyilee minulle).",
+   "Muodot (kuten reír): sonrío, sonríes, sonríe, sonreímos, sonreís, sonríen; indefinido-muodot sonrió, sonrieron; gerundio-muoto sonriendo; subjuntivo-muoto que sonría.",
+   "La sonrisa – hymy."
+  ],
+  "examples": [
+   {
+    "es": "¡Sonríe! Te hago una foto.",
+    "lv": "Hymyile! Otan sinusta kuvan."
+   },
+   {
+    "es": "El niño siempre sonríe.",
+    "lv": "Lapsi hymyilee aina."
+   },
+   {
+    "es": "Me sonrió y se fue.",
+    "lv": "Hän hymyili minulle ja lähti."
+   },
+   {
+    "es": "Tiene una sonrisa muy bonita.",
+    "lv": "Hänellä on todella kaunis hymy."
+   },
+   {
+    "es": "Entró sonriendo.",
+    "lv": "Hän tuli sisään hymyillen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "reír",
+    "meaning": "nauraa",
+    "example": "Nos reímos mucho. – Nauroimme paljon."
+   },
+   {
+    "word": "la sonrisa",
+    "meaning": "hymy",
+    "example": "¡Qué sonrisa tan bonita! – Onpa kaunis hymy!"
+   },
+   {
+    "word": "llorar",
+    "meaning": "itkeä",
+    "example": "El bebé llora. – Vauva itkee."
+   }
+  ],
+  "tip": [
+   "Aksenttimerkki í-kirjaimen päällä, kun se on painollinen: sonrío, sonríes.",
+   "Hymyillä jollekulle – sonreír a alguien."
+  ],
+  "important": [
+   "Älä sano sonreo; oikein: sonrío.",
+   "Indefinido-muodon 3. persoona on sonrió (merkin kanssa), monikossa sonrieron."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sonreír",
+      "sonríe"
+     ],
+     "purple": [
+      "hymyillä"
+     ]
+    },
+    {
+     "blue": [
+      "sonriendo",
+      "sonreímos",
+      "sonríen",
+      "sonrío",
+      "sonríe",
+      "sonrió",
+      "reír"
+     ]
+    },
+    {
+     "blue": [
+      "La sonrisa",
+      "sonrisa"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Sonríe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hymyile"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sonríe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hymyilee"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sonrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hymyili"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sonrisa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hymy"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sonriendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hymyillen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "reír"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nauraa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sonrisa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hymy"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llorar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "itkeä"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sonrío"
+     ]
+    },
+    {
+     "blue": [
+      "sonreír"
+     ],
+     "purple": [
+      "Hymyillä"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sonrío"
+     ]
+    },
+    {
+     "blue": [
+      "sonrió"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:323",
+  "level": "A1",
+  "de": "lachen",
+  "es": "reír",
+  "type": "IRREG",
+  "translation": "nauraa",
+  "forms": [
+   "reír",
+   "reírse",
+   "río",
+   "ríe",
+   "ríen",
+   "reímos",
+   "rio",
+   "rieron",
+   "riendo",
+   "ría"
+  ],
+  "explanation": [
+   "Perusajatus: reír tai useammin reírse tarkoittaa ’nauraa’. Mille nauretaan – de: Nos reímos de la película.",
+   "Muodot: río, ríes, ríe, reímos, reís, ríen; indefinido-muodot reí, rio, rieron; gerundio-muoto riendo; subjuntivo-muoto que ría.",
+   "Vuodesta 2010 lähtien rio (hän nauroi) kirjoitetaan ilman aksenttimerkkiä, koska sana on yksitavuinen; río (nauran; joki) – merkin kanssa."
+  ],
+  "examples": [
+   {
+    "es": "¿De qué te ríes?",
+    "lv": "Mille naurat?"
+   },
+   {
+    "es": "Nos reímos mucho con él.",
+    "lv": "Nauramme paljon hänen kanssaan."
+   },
+   {
+    "es": "Se rio de mi chiste.",
+    "lv": "Hän nauroi vitsilleni."
+   },
+   {
+    "es": "Los niños están riendo.",
+    "lv": "Lapset nauravat."
+   },
+   {
+    "es": "No te rías de mí.",
+    "lv": "Älä naura minulle."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sonreír",
+    "meaning": "hymyillä",
+    "example": "Sonríe a la cámara. – Hymyile kameralle."
+   },
+   {
+    "word": "la risa",
+    "meaning": "nauru",
+    "example": "Me da risa. – Minua naurattaa."
+   },
+   {
+    "word": "el chiste",
+    "meaning": "vitsi",
+    "example": "Cuéntame un chiste. – Kerro minulle vitsi."
+   }
+  ],
+  "tip": [
+   "Nauraa jollekulle – reírse de alguien.",
+   "Aksenttimerkki í-kirjaimen päällä: río, ríes, ríe."
+  ],
+  "important": [
+   "Älä sano reo; oikein: río.",
+   "Menneessä ajassa: se rio (ilman merkkiä), se rieron."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reírse",
+      "reímos",
+      "reír"
+     ],
+     "purple": [
+      "nauraa"
+     ]
+    },
+    {
+     "blue": [
+      "riendo",
+      "rieron",
+      "reímos",
+      "ríen",
+      "ríe",
+      "río",
+      "ría",
+      "rio"
+     ]
+    },
+    {
+     "blue": [
+      "río",
+      "rio"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "te ríes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "naurat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reímos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nauramme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nauroi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "riendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nauravat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "te rías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "naura"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sonreír"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hymyillä"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la risa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nauru"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el chiste"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vitsi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "reírse"
+     ],
+     "purple": [
+      "Nauraa"
+     ]
+    },
+    {
+     "blue": [
+      "ríe",
+      "río"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "río"
+     ]
+    },
+    {
+     "blue": [
+      "rieron",
+      "rio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:349",
+  "level": "A1",
+  "de": "Laden",
+  "es": "la tienda",
+  "type": "DE",
+  "translation": "kauppa; myymälä",
+  "forms": [
+   "tienda",
+   "tiendas"
+  ],
+  "explanation": [
+   "Perusajatus: la tienda tarkoittaa ’kauppaa’ (yleensä pientä): una tienda de ropa (vaatekauppa).",
+   "Supermarket on el supermercado, kauppakeskus – el centro comercial. Käydä ostoksilla – ir de compras.",
+   "Ilmaus la tienda de campaña tarkoittaa telttaa."
+  ],
+  "examples": [
+   {
+    "es": "Hay una tienda en la esquina.",
+    "lv": "Kulmassa on kauppa."
+   },
+   {
+    "es": "¿A qué hora cierran las tiendas?",
+    "lv": "Mihin aikaan kaupat sulkeutuvat?"
+   },
+   {
+    "es": "Trabajo en una tienda de zapatos.",
+    "lv": "Työskentelen kenkäkaupassa."
+   },
+   {
+    "es": "El sábado vamos de compras.",
+    "lv": "Lauantaina menemme ostoksille."
+   },
+   {
+    "es": "Dormimos en una tienda de campaña.",
+    "lv": "Nukuimme teltassa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el supermercado",
+    "meaning": "supermarket",
+    "example": "Compro en el supermercado. – Teen ostokset supermarketissa."
+   },
+   {
+    "word": "el mercado",
+    "meaning": "tori",
+    "example": "El mercado abre los lunes. – Tori on auki maanantaisin."
+   },
+   {
+    "word": "la farmacia",
+    "meaning": "apteekki",
+    "example": "La farmacia está cerrada. – Apteekki on kiinni."
+   }
+  ],
+  "tip": [
+   "Kaupan laji ilmaistaan prepositiolla de: tienda de ropa, tienda de muebles.",
+   "Käydä ostoksilla – ir de compras; ostaa – comprar."
+  ],
+  "important": [
+   "Monet kauppojen nimet päättyvät espanjassa -ería: panadería (leipomo), librería (kirjakauppa).",
+   "Sanalla tienda ei ole yhteyttä verbiin tener, vaikka se muistuttaa muotoa tiene."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la tienda",
+      "tienda"
+     ],
+     "purple": [
+      "kauppaa"
+     ]
+    },
+    {
+     "blue": [
+      "el supermercado",
+      "supermercado"
+     ]
+    },
+    {
+     "blue": [
+      "la tienda",
+      "tienda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kauppa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiendas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaupat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kenkäkaupassa"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teltassa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el supermercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "supermarket"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tori"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la farmacia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apteekki"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tienda"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "tienda"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:351",
+  "level": "A1",
+  "de": "Land",
+  "es": "el país • la tierra",
+  "type": "DE",
+  "translation": "maa; valtio; maaperä",
+  "forms": [
+   "país",
+   "países",
+   "tierra"
+  ],
+  "explanation": [
+   "Perusajatus: el país tarkoittaa ’maata, valtiota’: España es un país bonito. La tierra tarkoittaa maata maaperänä tai kuivana maana; la Tierra (isolla alkukirjaimella) – planeetta Maa.",
+   "Maaseutu kaupungin vastakohtana on el campo: Vivo en el campo.",
+   "Sana país kirjoitetaan aksenttimerkillä: pa-ís; monikossa países."
+  ],
+  "examples": [
+   {
+    "es": "¿De qué país eres?",
+    "lv": "Mistä maasta olet kotoisin?"
+   },
+   {
+    "es": "Letonia es un país pequeño.",
+    "lv": "Latvia on pieni maa."
+   },
+   {
+    "es": "La tierra está seca.",
+    "lv": "Maaperä on kuiva."
+   },
+   {
+    "es": "Mis abuelos viven en el campo.",
+    "lv": "Isovanhempani asuvat maalla."
+   },
+   {
+    "es": "La Tierra gira alrededor del Sol.",
+    "lv": "Maa kiertää Aurinkoa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el campo",
+    "meaning": "maaseutu",
+    "example": "Me gusta el campo. – Pidän maaseudusta."
+   },
+   {
+    "word": "el suelo",
+    "meaning": "lattia, maa (jalkojen alla)",
+    "example": "El libro está en el suelo. – Kirja on lattialla."
+   },
+   {
+    "word": "el estado",
+    "meaning": "valtio (instituutiot); tila",
+    "example": "Es una empresa del Estado. – Se on valtionyhtiö."
+   }
+  ],
+  "tip": [
+   "Valtio kartalla – país; maaperä – tierra; maaseutu – campo.",
+   "Putosi lattialle – se cayó al suelo."
+  ],
+  "important": [
+   "Älä sano Letonia es una tierra pequeña, kun tarkoitat valtiota; oikein: un país pequeño.",
+   "Sana país on maskuliini, tierra – feminiini."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "La tierra",
+      "la Tierra",
+      "el país",
+      "tierra",
+      "Tierra",
+      "país"
+     ],
+     "purple": [
+      "maata",
+      "valtiota"
+     ]
+    },
+    {
+     "blue": [
+      "el campo",
+      "campo"
+     ]
+    },
+    {
+     "blue": [
+      "países",
+      "país"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "país"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maasta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "país"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La tierra",
+       "tierra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Maaperä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el campo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maalla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La Tierra",
+       "Tierra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Maa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el campo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "maaseutu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el suelo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lattia",
+       "maa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el estado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "valtio",
+       "tila"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tierra",
+      "campo",
+      "país"
+     ]
+    },
+    {
+     "blue": [
+      "suelo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tierra",
+      "país"
+     ]
+    },
+    {
+     "blue": [
+      "tierra",
+      "país"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:352",
+  "level": "A1",
+  "de": "lang",
+  "es": "largo",
+  "type": "FALSE",
+  "translation": "pitkä",
+  "forms": [
+   "largo",
+   "larga",
+   "largos",
+   "largas"
+  ],
+  "explanation": [
+   "Perusajatus: largo tarkoittaa ’pitkä’ mitaltaan tai ajaltaan: una calle larga, un viaje largo. Sana muistuttaa englannin sanaa large, mutta ei tarkoita ’suurta’ – suuri on grande.",
+   "Muodot: largo, larga, largos, largas.",
+   "Huomaa: suomen ’pitkä’ ihmisestä on espanjaksi alto, ei largo."
+  ],
+  "examples": [
+   {
+    "es": "Tiene el pelo largo.",
+    "lv": "Hänellä on pitkät hiukset."
+   },
+   {
+    "es": "Fue un viaje muy largo.",
+    "lv": "Se oli hyvin pitkä matka."
+   },
+   {
+    "es": "Esta falda es demasiado larga.",
+    "lv": "Tämä hame on liian pitkä."
+   },
+   {
+    "es": "Es una historia larga.",
+    "lv": "Se on pitkä tarina."
+   },
+   {
+    "es": "Mi casa es grande.",
+    "lv": "Taloni on iso."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "corto",
+    "meaning": "lyhyt",
+    "example": "El vestido es corto. – Mekko on lyhyt."
+   },
+   {
+    "word": "alto",
+    "meaning": "pitkä (ihminen), korkea",
+    "example": "Es un chico alto. – Hän on pitkä poika."
+   },
+   {
+    "word": "grande",
+    "meaning": "iso, suuri",
+    "example": "Es un hotel grande. – Se on iso hotelli."
+   }
+  ],
+  "tip": [
+   "Mitta tai kesto – largo; ihmisen pituus – alto; koko – grande.",
+   "A lo largo de – koko matkalta, pitkin: a lo largo del río."
+  ],
+  "important": [
+   "Sana largo ei tarkoita ’suurta’.",
+   "Ihminen ei ole largo: Mi hermano es alto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "grande",
+      "larga",
+      "largo"
+     ],
+     "purple": [
+      "pitkä"
+     ]
+    },
+    {
+     "blue": [
+      "largas",
+      "largos",
+      "larga",
+      "largo"
+     ]
+    },
+    {
+     "blue": [
+      "largo",
+      "alto"
+     ],
+     "purple": [
+      "pitkä"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "largo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pitkät"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "largo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pitkä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "larga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pitkä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "larga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pitkä"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grande"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iso"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "corto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lyhyt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "alto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pitkä",
+       "korkea"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "grande"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iso",
+       "suuri"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "grande",
+      "largo",
+      "alto"
+     ]
+    },
+    {
+     "blue": [
+      "largo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "largo"
+     ]
+    },
+    {
+     "blue": [
+      "largo",
+      "alto"
+     ]
+    }
+   ]
+  }
+ }
+]

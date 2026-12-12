@@ -78,6 +78,9 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 43. Ja spāņu teikuma teicējs izlaists, somiski 1./2. personā arī izlaid (`Puhun espanjaa`), 3. personā vietniekvārds obligāts (`Hän puhuu`). `hän` cilvēkam, `se` dzīvniekam/lietai (rakstu valodā; ne „se” par cilvēku).
 44. Pēc nolieguma un pēc skaitļa — partitīvs (16); `paljon`, `vähän`, `enemmän` + partitīvs (`paljon ihmisiä`, `vähän aikaa`); `jokin/joku` / `mikään/kukaan` noliegumā un jautājumā (`Onko kukaan nähnyt …?`).
 
+### Mācības no FI pārbaudēm
+45. (c1, k-01…k-03: 21 teksta + 6 akcentu labojumi) Nozīmes kļūdas biežākas par gramatiku: `pitää yllä` = uzturēt ≠ `pitää yllään` (apģērbu); `päällimmäisenä` = kaudzē augšējais. **Piezīmēm par somu valodu jābūt patiesām:** somiski `avata radio/televisio` ir pareizi → piezīmi par encender raksti par spāņu valodu. **Glosas artefaktu (DE `erst` → „vasta”, kas = hasta; „matkustaa” = viajar) no `translation` izņem** — nevis pielāgo salīdzinājuma nozīmi, lai izvairītos no sakritības. Salīdzinājuma nozīme nedrīkst sakrist ar citu salīdzinājumu tajā pašā kartītē (a1:319 „saada”).
+
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS365/371
 - `python3 courses/es/tools/gen_accents.py cards/fi/k-NN.json cards/fi/k-NN.json` ieliek zilos un daļu violeto; tad `python3 courses/es/tools/claude_threads/copy_es_blue.py fi mk k-NN …`; **violetos pārskati katrai kartītei ar roku**.
 - **blue** = spāņu vārds/formas; **purple** = somu atbilsme tieši tādā formā, kā tekstā (`vettä`, `nuorempi`, `kirjoitti`, `olen kirjoittanut`, `minulla on kiire`); **green** = `comparison[].word`. Katrs termins = precīza apakšvirkne savā tekstā kā vesels vārds, bez dublikātiem, tukšas krāsas neraksta. Defises saliktenī `ser-verbin` zilais `ser` atrodas kā vesels vārds — tas ir pareizi.
