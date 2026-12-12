@@ -976,7 +976,7 @@
   ],
   "important": [
    "Velelnik: vete (Pojdi stran!), ne vaste.",
-   "Vámonos se piše brez s pred nos: ne vámosnos."
+   "Vámonos se piše brez s pred zaimkom nos: ne vámosnos."
   ],
   "sectionAccents": {
    "explanation": [
@@ -2325,7 +2325,7 @@
    "Raztresen — distraído."
   ],
   "important": [
-   "Oblika za yo: distraigo, ne distrao; indefinido: distrajo, ne distraió.",
+   "Oblika za osebo yo: distraigo, ne distrao; indefinido: distrajo, ne distraió.",
    "Odvrniti pozornost komu — distraer; sam se zamotiti, odklopiti — distraerse."
   ],
   "sectionAccents": {
@@ -3002,7 +3002,7 @@
    "Odprava — la abolición."
   ],
   "important": [
-   "Glagol abolir se uporablja predvsem v oblikah z i v končnici: abolió, abolido.",
+   "Glagol abolir se uporablja predvsem v oblikah s črko i v končnici: abolió, abolido.",
    "V vsakdanjem govoru se pogosteje reče suprimir ali eliminar."
   ],
   "sectionAccents": {
@@ -3914,7 +3914,7 @@
   ],
   "important": [
    "Indefinido: reprodujo, ne reprodució.",
-   "Oblika za yo: reproduzco, s črko z."
+   "Oblika za osebo yo: reproduzco, s črko z."
   ],
   "sectionAccents": {
    "explanation": [
@@ -6851,7 +6851,7 @@
   ],
   "important": [
    "V sedanjiku ue: me esfuerzo, ne me esforzo.",
-   "Indefinido za yo: me esforcé (s c)."
+   "Indefinido za osebo yo: me esforcé (s črko c)."
   ],
   "sectionAccents": {
    "explanation": [
@@ -7262,7 +7262,7 @@
   ],
   "explanation": [
    "Glavna misel: instruir pomeni poučiti, usposobiti, dati navodila: Instruyó al personal sobre las normas.",
-   "Sprega se kot construir — pred a, e, o se pojavi y: instruyo, instruyes, instruye, instruimos, instruyen; indefinido instruyó, instruyeron; gerundio instruyendo.",
+   "Sprega se kot construir — pred samoglasniki a, e, o se pojavi y: instruyo, instruyes, instruye, instruimos, instruyen; indefinido instruyó, instruyeron; gerundio instruyendo.",
    "V vsakdanjem govoru »naročiti, reči« — decir que + subjuntivo ali ordenar: Me dijo que esperara. Navodila — las instrucciones."
   ],
   "examples": [
@@ -7989,7 +7989,7 @@
    "Sprega se kot conocer: permanezco."
   ],
   "important": [
-   "Oblika za yo: permanezco, s črko z.",
+   "Oblika za osebo yo: permanezco, s črko z.",
    "Na napisih: Permanezcan en sus asientos — Ostanite na svojih sedežih."
   ],
   "sectionAccents": {
@@ -8896,7 +8896,7 @@
    "Naglas — el acento."
   ],
   "important": [
-   "Beseda pronunciación se piše s c pred i in z ostrivcem na ó.",
+   "Beseda pronunciación se piše s črko c pred i in z ostrivcem na ó.",
    "El acento pomeni tudi ostrivec: lleva acento."
   ],
   "sectionAccents": {
@@ -9309,7 +9309,7 @@
   ],
   "explanation": [
    "Glavna misel: ejercer pomeni opravljati poklic, funkcijo, izvajati (pravice, vpliv): Ejerce de médico en un pueblo. Ejercer presión — izvajati pritisk.",
-   "Glagol je pravilen, v pisavi c → z pred a, o: ejerzo, que ejerza. V poklicu — ejercer de ali ejercer como.",
+   "Glagol je pravilen, v pisavi c → z pred samoglasnikoma a in o: ejerzo, que ejerza. V poklicu — ejercer de ali ejercer como.",
    "Ukvarjati se s športom — practicar: Practica yoga. Vaja — el ejercicio."
   ],
   "examples": [
@@ -9353,10 +9353,10 @@
   ],
   "tip": [
    "V poklicu — ejercer de; pri športu — practicar.",
-   "Oblika za yo: ejerzo."
+   "Oblika za osebo yo: ejerzo."
   ],
   "important": [
-   "Pisava: ejerzo, que ejerza (z pred a, o).",
+   "Pisava: ejerzo, que ejerza (z pred samoglasnikoma a in o).",
    "No ejerce — ne opravlja svojega poklica (čeprav ga ima)."
   ],
   "sectionAccents": {
@@ -10500,7 +10500,7 @@
    "Sprega se kot conocer: me estremezco."
   ],
   "important": [
-   "Oblika za yo: me estremezco, s črko z.",
+   "Oblika za osebo yo: me estremezco, s črko z.",
    "Zemlja se trese — tiembla la tierra; potres — el terremoto."
   ],
   "sectionAccents": {
@@ -11189,6 +11189,7 @@
       "cubre"
      ],
      "purple": [
+      "pokriti se",
       "pokriti",
       "prekriti"
      ]
