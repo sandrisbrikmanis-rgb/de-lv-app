@@ -81,6 +81,13 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 48. Violetajā nekad nav spāņu vārda, apstākļa vārdu (juče, savršeno), gramatikas terminu („znakom”, „objekat”) vai vārdu ar citu nozīmi.
 49. Enklītiķis otrajā vietā arī pēc laika apstākļa: `Ove godine je kiša bila…`, `Posle pobede su svi…`. „Ako će se događaj tek desiti” (ne „Ako se događaj tek desiti”).
 
+### Mācības no SR k-04…k-27 pārbaudēm
+50. LV „ikdienā” = `u svakodnevnom govoru` (ne „svakodnevno” = katru dienu; c2 32×). Personālais a = `lični predlog a`. Habituālai darbībai nesvršeni (`Za doručak pijem`, ne „popijem”; `Možda ću doći`, ne „Možda dođem”).
+51. „Za vreme” nelieto nozīmē „par laikapstākļiem” (lasās „laikā”) → `kad je reč o vremenu`. Spāņu burtus sauc `slovo u`. Viltus draugi: `reklamirati` = reklamēt (pretenzija → `uložiti reklamaciju`), `okrečiti` = balsināt (krāsot → `ofarbati`), `pretvarati se` = izlikties (pārvērsties → `pretvoriti se u`). „Samo se …” teikuma sākumā lasās „tikai” → `samo od sebe`. `hiljade ljudi su poginule`.
+52. Spāņu z/ce/ci personvārdos un vietvārdos serbu transkripcijā → s (`Kadis`, `Lopes`, `Ruis`). Serbu „strana” = arī lappuse — LV pretstatu nekopē (noteikums 37).
+53. Enklītiķis pēc izvirzītas frāzes (`Posle deset godina dali su joj otkaz`) pieļaujams; labo tikai, ja tas stāv aiz diviem locekļiem. Violetajā `se` arī pasīvā/bezpersonas nozīmē (`se pokreće`).
+54. **Pēc visām pārbaudēm ar skriptu (SR, 2026-12-12):** „menja se e → ie / kao tener” → `konjuguje se sa e → ie / kao tener` (26×); „svakodnevno” → `u svakodnevnom govoru` (3×); prievārds tieši pirms spāņu vārda → `od glagola hacer`, `posle reči tanto`, `kod glagola organizar` u. c. (16×). Salīdzinājumu nobīde (trigrammas pret cards/hr) — nav.
+
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS365/368
 - `python3 courses/es/tools/gen_accents.py cards/sr/k-NN.json cards/sr/k-NN.json` ieliek zilos un daļu violeto; tad `python3 courses/es/tools/claude_threads/copy_es_blue.py sr hr k-NN …`; **violetos pārskati katrai kartītei ar roku**.
 - **blue** = spāņu vārds/formas; **purple** = serbu atbilsme tieši tādā formā, kā tekstā (`malom`, `mlađi`, `napisao`); **green** = `comparison[].word`. Katrs termins = precīza apakšvirkne savā tekstā kā vesels vārds, bez dublikātiem, tukšas krāsas neraksta.
