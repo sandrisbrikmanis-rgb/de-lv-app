@@ -1,0 +1,10879 @@
+[
+ {
+  "id": "a1:2",
+  "level": "A1",
+  "de": "Wasser",
+  "es": "el agua",
+  "type": "GENDER",
+  "translation": "voda",
+  "forms": [
+   "agua",
+   "aguas"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: agua znamená vodu. Je to podstatné jméno ženského rodu, ale v jednotném čísle se říká el agua, protože slovo začíná přízvučným a-. Tak se to lépe vyslovuje.",
+   "Přídavné jméno zůstává v ženském rodě: el agua fría, el agua está fría.",
+   "V množném čísle se vrací la: las aguas. I s dalšími určovacími slovy používej ženský tvar: esta agua, mucha agua."
+  ],
+  "examples": [
+   {
+    "es": "El agua está fría.",
+    "lv": "Voda je studená."
+   },
+   {
+    "es": "¿Me das un vaso de agua?",
+    "lv": "Dáš mi sklenici vody?"
+   },
+   {
+    "es": "Quiero un agua con gas.",
+    "lv": "Chci perlivou vodu."
+   },
+   {
+    "es": "Esta agua no se puede beber.",
+    "lv": "Tahle voda se nedá pít."
+   },
+   {
+    "es": "Las aguas del lago son muy claras.",
+    "lv": "Vody jezera jsou velmi průzračné."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el aula",
+    "meaning": "učebna",
+    "example": "El aula está vacía. – Učebna je prázdná."
+   },
+   {
+    "word": "el hambre",
+    "meaning": "hlad",
+    "example": "Tengo mucha hambre. – Mám velký hlad."
+   },
+   {
+    "word": "el águila",
+    "meaning": "orel",
+    "example": "El águila vuela alto. – Orel létá vysoko."
+   }
+  ],
+  "tip": [
+   "Zapamatuj si: el agua, ale agua fría a las aguas.",
+   "Člen el používej jen tehdy, když je první a- přízvučné: el agua, el aula, ale la amiga."
+  ],
+  "important": [
+   "Slovo agua není mužského rodu: neříkej el agua frío.",
+   "S dalšími určovacími slovy používej ženský tvar: esta agua, mucha agua, ne este agua."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el agua",
+      "agua"
+     ],
+     "purple": [
+      "vodu"
+     ]
+    },
+    {
+     "blue": [
+      "el agua",
+      "agua"
+     ]
+    },
+    {
+     "blue": [
+      "aguas",
+      "agua"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "El agua",
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Voda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vody"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vodu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "voda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aguas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vody"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el aula"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "učebna"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hambre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hlad"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el águila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "orel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el agua",
+      "aguas",
+      "agua"
+     ]
+    },
+    {
+     "blue": [
+      "el aula",
+      "el agua",
+      "agua",
+      "aula"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el agua",
+      "agua"
+     ]
+    },
+    {
+     "blue": [
+      "agua"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:6",
+  "level": "A1",
+  "de": "klein",
+  "es": "pequeño",
+  "type": "DE",
+  "translation": "malý",
+  "forms": [
+   "pequeño",
+   "pequeña",
+   "pequeños",
+   "pequeñas"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: pequeño znamená malý – velikostí, věkem nebo významem.",
+   "Tvary: pequeño, pequeña, pequeños, pequeñas. Přídavné jméno se shoduje s podstatným jménem v rodě a čísle: una casa pequeña.",
+   "U lidí pequeño často znamená „mladý, dítě“: Cuando era pequeño… (když jsem byl malý…). Mladší bratr je el hermano pequeño nebo el hermano menor."
+  ],
+  "examples": [
+   {
+    "es": "Vivimos en un piso pequeño.",
+    "lv": "Bydlíme v malém bytě."
+   },
+   {
+    "es": "Mi hija es muy pequeña.",
+    "lv": "Moje dcera je velmi malá."
+   },
+   {
+    "es": "Cuando era pequeño, vivía en Valencia.",
+    "lv": "Když jsem byl malý, bydlel jsem ve Valencii."
+   },
+   {
+    "es": "Es mi hermano pequeño.",
+    "lv": "To je můj mladší bratr."
+   },
+   {
+    "es": "Tengo un pequeño problema.",
+    "lv": "Mám drobný problém."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poco",
+    "meaning": "málo (množství)",
+    "example": "Tengo poco tiempo. – Mám málo času."
+   },
+   {
+    "word": "menor",
+    "meaning": "menší; mladší",
+    "example": "Mi hermana menor tiene diez años. – Moje mladší sestra má deset let."
+   },
+   {
+    "word": "grande",
+    "meaning": "velký",
+    "example": "La cocina es grande. – Kuchyně je velká."
+   }
+  ],
+  "tip": [
+   "Malý velikostí – pequeño; málo co do množství – poco.",
+   "Zdrobnělina s -ito: pequeño → pequeñito (maličký)."
+  ],
+  "important": [
+   "Neříkej poco coche; správně je un coche pequeño.",
+   "Před podstatným jménem pequeño často znamená „drobný, nevýznamný“: un pequeño problema."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pequeño"
+     ],
+     "purple": [
+      "malý"
+     ]
+    },
+    {
+     "blue": [
+      "pequeños",
+      "pequeñas",
+      "pequeño",
+      "pequeña"
+     ]
+    },
+    {
+     "blue": [
+      "pequeño",
+      "menor"
+     ],
+     "purple": [
+      "malý",
+      "mladý",
+      "Mladší"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "malém"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "malá"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "malý"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mladší"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drobný"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "málo (množství)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "menor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "menší",
+       "mladší"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "grande"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "velký"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pequeño",
+      "poco"
+     ],
+     "purple": [
+      "Malý",
+      "málo"
+     ]
+    },
+    {
+     "blue": [
+      "pequeño"
+     ],
+     "purple": [
+      "maličký"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pequeño",
+      "poco"
+     ]
+    },
+    {
+     "blue": [
+      "pequeño"
+     ],
+     "purple": [
+      "drobný",
+      "nevýznamný"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:12",
+  "level": "A1",
+  "de": "an",
+  "es": "junto a",
+  "type": "DE",
+  "translation": "u; vedle",
+  "forms": [
+   "junto a",
+   "junto al"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: junto a znamená u, vedle – velmi blízko něčeho: junto a la ventana (u okna).",
+   "Před členem el se předložka slučuje: junto al (a + el): junto al río.",
+   "V běžné řeči se v podobném významu používá také al lado de (vedle) a cerca de (blízko). Když jde o to, že je něco uvnitř nebo na něčem, používá se en."
+  ],
+  "examples": [
+   {
+    "es": "La mesa está junto a la ventana.",
+    "lv": "Stůl je u okna."
+   },
+   {
+    "es": "Vivimos junto al río.",
+    "lv": "Bydlíme u řeky."
+   },
+   {
+    "es": "Siéntate junto a mí.",
+    "lv": "Sedni si vedle mě."
+   },
+   {
+    "es": "El banco está junto a la farmacia.",
+    "lv": "Banka je vedle lékárny."
+   },
+   {
+    "es": "Te espero en la puerta.",
+    "lv": "Počkám na tebe u dveří."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "al lado de",
+    "meaning": "vedle",
+    "example": "El bar está al lado del hotel. – Bar je vedle hotelu."
+   },
+   {
+    "word": "cerca de",
+    "meaning": "blízko",
+    "example": "Vivo cerca de la playa. – Bydlím blízko pláže."
+   },
+   {
+    "word": "en",
+    "meaning": "v, na, u",
+    "example": "Estoy en la parada. – Jsem na zastávce."
+   }
+  ],
+  "tip": [
+   "Zapamatuj si dohromady: junto a = al lado de = vedle.",
+   "S členem el: junto al, al lado del."
+  ],
+  "important": [
+   "Slovo junto bez a znamená „spolu“: Vivimos juntos – bydlíme spolu.",
+   "U dveří, na zastávce nebo v práci se španělsky obvykle říká en: en la puerta, en el trabajo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "junto a"
+     ],
+     "purple": [
+      "u",
+      "vedle"
+     ]
+    },
+    {
+     "blue": [
+      "junto al"
+     ]
+    },
+    {
+     "blue": [
+      "al lado de",
+      "cerca de",
+      "en"
+     ],
+     "purple": [
+      "vedle",
+      "blízko"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "junto a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "u okna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "junto al"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "u řeky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "junto a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vedle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "junto a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vedle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "u dveří"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "al lado de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vedle"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cerca de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blízko"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "v, na, u"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "al lado de",
+      "junto a"
+     ],
+     "purple": [
+      "vedle"
+     ]
+    },
+    {
+     "blue": [
+      "junto al"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "en"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:14",
+  "level": "A1",
+  "de": "anfangen",
+  "es": "empezar",
+  "type": "IRREG",
+  "translation": "začít",
+  "forms": [
+   "empezar",
+   "empiezo",
+   "empieza",
+   "empiezan",
+   "empecé",
+   "empezamos",
+   "empiece"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: empezar znamená začít či začínat – i o ději, který začíná sám. V čase presente se přízvučné e mění na ie: empiezo, empiezas, empieza, empiezan; ale empezamos, empezáis.",
+   "Před e se z mění na c: v čase indefinido yo empecé, ve způsobu subjuntivo que empiece. Ostatní tvary jsou pravidelné: empezó, empezaba, empezaré, empezado.",
+   "Vazba empezar a + infinitiv znamená začít něco dělat: Empiezo a trabajar a las ocho."
+  ],
+  "examples": [
+   {
+    "es": "La clase empieza a las nueve.",
+    "lv": "Hodina začíná v devět."
+   },
+   {
+    "es": "Empiezo a trabajar mañana.",
+    "lv": "Zítra začínám pracovat."
+   },
+   {
+    "es": "¿Cuándo empezamos?",
+    "lv": "Kdy začneme?"
+   },
+   {
+    "es": "Ayer empecé un libro nuevo.",
+    "lv": "Včera jsem začal novou knihu."
+   },
+   {
+    "es": "Ha empezado a llover.",
+    "lv": "Začalo pršet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "comenzar",
+    "meaning": "začít (trochu formálněji)",
+    "example": "La reunión comienza a las diez. – Schůze začíná v deset."
+   },
+   {
+    "word": "terminar",
+    "meaning": "skončit, končit",
+    "example": "La película termina tarde. – Film končí pozdě."
+   },
+   {
+    "word": "empezar por",
+    "meaning": "začít čím",
+    "example": "Empezamos por la cocina. – Začneme kuchyní."
+   }
+  ],
+  "tip": [
+   "Změna e → ie jen v přízvučné slabice: empiezo, ale empezamos.",
+   "Před infinitivem vždy a: empezar a estudiar."
+  ],
+  "important": [
+   "V čase indefinido se v 1. osobě píše empecé (s c), ne empezé.",
+   "Neříkej empezar estudiar – musí tam být a: empezar a estudiar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "empezamos",
+      "empiezan",
+      "empiezo",
+      "empieza",
+      "empezar"
+     ],
+     "purple": [
+      "začít",
+      "začínat",
+      "začíná"
+     ]
+    },
+    {
+     "blue": [
+      "empiece",
+      "empecé"
+     ]
+    },
+    {
+     "blue": [
+      "Empiezo",
+      "empezar"
+     ],
+     "purple": [
+      "začít"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "empieza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "začíná"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Empiezo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "začínám"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empezamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "začneme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empecé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "začal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empezado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Začalo"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "comenzar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "začít (trochu formálněji)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "terminar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skončit, končit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "empezar por"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "začít čím"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "empezamos",
+      "empiezo"
+     ]
+    },
+    {
+     "blue": [
+      "empezar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "empecé"
+     ]
+    },
+    {
+     "blue": [
+      "empezar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:17",
+  "level": "A1",
+  "de": "ab",
+  "es": "a partir de",
+  "type": "DE",
+  "translation": "od; počínaje",
+  "forms": [
+   "a partir de",
+   "a partir del"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: a partir de znamená počínaje, od – výchozí bod v čase nebo v počtu: a partir del lunes (od pondělí).",
+   "Před členem el se de slučuje: a partir del: a partir del día cinco.",
+   "Pro prosté „od … do“ se používá de … a nebo desde … hasta: de nueve a cinco, desde enero hasta marzo."
+  ],
+  "examples": [
+   {
+    "es": "A partir del lunes trabajo en casa.",
+    "lv": "Od pondělí pracuji z domova."
+   },
+   {
+    "es": "La tienda abre a partir de las diez.",
+    "lv": "Obchod má otevřeno od deseti."
+   },
+   {
+    "es": "A partir de ahora, hablamos en español.",
+    "lv": "Od teď mluvíme španělsky."
+   },
+   {
+    "es": "Las entradas cuestan diez euros a partir de mayo.",
+    "lv": "Od května stojí vstupenky deset eur."
+   },
+   {
+    "es": "Trabajo de nueve a cinco.",
+    "lv": "Pracuji od devíti do pěti."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "desde",
+    "meaning": "od (doposud); od té doby",
+    "example": "Vivo aquí desde 2020. – Bydlím tady od roku 2020."
+   },
+   {
+    "word": "de … a",
+    "meaning": "od … do",
+    "example": "Abrimos de lunes a viernes. – Máme otevřeno od pondělí do pátku."
+   },
+   {
+    "word": "hasta",
+    "meaning": "do",
+    "example": "Hasta mañana. – Na shledanou zítra."
+   }
+  ],
+  "tip": [
+   "Výchozí bod do budoucna – a partir de; výchozí bod v minulosti, od kterého děj trvá dodnes – desde.",
+   "Zapamatuj si frázi: a partir de ahora – od teď."
+  ],
+  "important": [
+   "Vivo aquí desde 2020, ne a partir de 2020, pokud děj trvá dodnes.",
+   "S členem el: a partir del lunes, ne a partir de el lunes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "a partir del",
+      "a partir de"
+     ],
+     "purple": [
+      "od",
+      "počínaje"
+     ]
+    },
+    {
+     "blue": [
+      "a partir del"
+     ]
+    },
+    {
+     "blue": [
+      "de … a",
+      "desde",
+      "hasta"
+     ],
+     "purple": [
+      "od",
+      "do"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "A partir del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Od"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "a partir de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "od"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "A partir de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Od"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "a partir de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Od"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {
+      "purple": [
+       "od devíti do pěti"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "desde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "od (doposud); od té doby"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de … a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "od … do"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hasta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "do"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a partir de",
+      "desde"
+     ]
+    },
+    {
+     "blue": [
+      "a partir de"
+     ],
+     "purple": [
+      "od teď"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a partir de",
+      "desde"
+     ]
+    },
+    {
+     "blue": [
+      "a partir del",
+      "a partir de"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:18",
+  "level": "A1",
+  "de": "Abend",
+  "es": "la tarde",
+  "type": "USAGE",
+  "translation": "odpoledne; večer",
+  "forms": [
+   "tarde",
+   "tardes"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: la tarde je doba od oběda do setmění – česky odpoledne i časný večer. Když se setmí, začíná la noche.",
+   "Pozdrav: buenas tardes (odpoledne dobrý den, do setmění dobrý večer), později buenas noches.",
+   "Slovo tarde bez členu je příslovce „pozdě“: Llego tarde (jdu pozdě)."
+  ],
+  "examples": [
+   {
+    "es": "Buenas tardes, ¿qué desea?",
+    "lv": "Dobré odpoledne, co si přejete?"
+   },
+   {
+    "es": "Esta tarde voy al cine.",
+    "lv": "Dnes večer jdu do kina."
+   },
+   {
+    "es": "Trabajo por la tarde.",
+    "lv": "Pracuji odpoledne."
+   },
+   {
+    "es": "El sábado por la noche salimos.",
+    "lv": "V sobotu večer jdeme ven."
+   },
+   {
+    "es": "Perdona, llego tarde.",
+    "lv": "Promiň, jdu pozdě."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la noche",
+    "meaning": "večer (po setmění); noc",
+    "example": "Cenamos a las diez de la noche. – Večeříme v deset večer."
+   },
+   {
+    "word": "la mañana",
+    "meaning": "ráno; dopoledne",
+    "example": "Me levanto por la mañana. – Vstávám ráno."
+   },
+   {
+    "word": "tarde",
+    "meaning": "pozdě",
+    "example": "Es tarde. – Je pozdě."
+   }
+  ],
+  "tip": [
+   "Dokud je světlo – tarde, když je tma – noche.",
+   "Výraz esta tarde znamená dnes odpoledne nebo dnes večer (ještě za světla)."
+  ],
+  "important": [
+   "Ve Španělsku trvá tarde dlouho – často do osmi nebo devíti večer.",
+   "Podstatné jméno la tarde a příslovce tarde (pozdě) jsou jedno slovo se dvěma významy."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la tarde",
+      "la noche",
+      "noche",
+      "tarde"
+     ],
+     "purple": [
+      "odpoledne",
+      "večer"
+     ]
+    },
+    {
+     "blue": [
+      "tardes"
+     ],
+     "purple": [
+      "odpoledne",
+      "večer"
+     ]
+    },
+    {
+     "blue": [
+      "tarde"
+     ],
+     "purple": [
+      "pozdě"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tardes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odpoledne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "večer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la tarde",
+       "tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odpoledne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la noche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "večer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pozdě"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la noche"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "večer (po setmění); noc"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mañana"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ráno; dopoledne"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tarde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pozdě"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "noche",
+      "tarde"
+     ]
+    },
+    {
+     "blue": [
+      "tarde"
+     ],
+     "purple": [
+      "odpoledne",
+      "večer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tarde"
+     ]
+    },
+    {
+     "blue": [
+      "la tarde",
+      "tarde"
+     ],
+     "purple": [
+      "pozdě"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:20",
+  "level": "A1",
+  "de": "abends",
+  "es": "por la tarde",
+  "type": "PORPARA",
+  "translation": "odpoledne; večer",
+  "forms": [
+   "por la tarde",
+   "por la mañana",
+   "por la noche"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: por la tarde znamená odpoledne nebo večer (dokud je ještě světlo). Část dne se vyjadřuje pomocí por: por la mañana, por la tarde, por la noche.",
+   "Když je uveden přesný čas, používá se de: a las seis de la tarde (v šest večer).",
+   "Výraz esta tarde znamená dnes odpoledne nebo dnes večer, bez por."
+  ],
+  "examples": [
+   {
+    "es": "Estudio por la tarde.",
+    "lv": "Učím se odpoledne."
+   },
+   {
+    "es": "Por la tarde vamos al parque.",
+    "lv": "Odpoledne jdeme do parku."
+   },
+   {
+    "es": "La reunión es a las cinco de la tarde.",
+    "lv": "Schůze je v pět odpoledne."
+   },
+   {
+    "es": "¿Nos vemos esta tarde?",
+    "lv": "Uvidíme se dnes večer?"
+   },
+   {
+    "es": "Los domingos por la tarde descanso.",
+    "lv": "V neděli odpoledne odpočívám."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "por la mañana",
+    "meaning": "ráno",
+    "example": "Corro por la mañana. – Běhám ráno."
+   },
+   {
+    "word": "por la noche",
+    "meaning": "večer, v noci",
+    "example": "Leo por la noche. – Čtu si večer."
+   },
+   {
+    "word": "a las … de la tarde",
+    "meaning": "(v) … odpoledne",
+    "example": "Llego a las cuatro de la tarde. – Přijedu ve čtyři odpoledne."
+   }
+  ],
+  "tip": [
+   "Část dne – por la …; hodiny – a las … de la …",
+   "Dnes – esta tarde, bez por."
+  ],
+  "important": [
+   "Neříkej en la tarde – ve Španělsku je správně por la tarde.",
+   "S časovým údajem nepoužívej por, ale de: a las ocho de la tarde."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por la mañana",
+      "por la noche",
+      "por la tarde"
+     ],
+     "purple": [
+      "odpoledne",
+      "večer"
+     ]
+    },
+    {
+     "purple": [
+      "večer"
+     ]
+    },
+    {
+     "purple": [
+      "odpoledne",
+      "večer"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por la tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odpoledne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por la tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Odpoledne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de la tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odpoledne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "esta tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dnes večer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por la tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odpoledne"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "por la mañana"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ráno"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "por la noche"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "večer, v noci"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a las … de la tarde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "(v) … odpoledne"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "por la tarde"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:21",
+  "level": "A1",
+  "de": "aber",
+  "es": "pero",
+  "type": "DE",
+  "translation": "ale",
+  "forms": [
+   "pero",
+   "sino"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: pero znamená ale – připojuje protiklad nebo omezení: Es caro, pero bueno.",
+   "Když je v první části zápor a druhá část ho opravuje („ne …, nýbrž …“), používá se sino: No es rojo, sino azul.",
+   "Před pero se obvykle píše čárka."
+  ],
+  "examples": [
+   {
+    "es": "Es caro, pero muy bueno.",
+    "lv": "Je to drahé, ale velmi dobré."
+   },
+   {
+    "es": "Quiero ir, pero no tengo tiempo.",
+    "lv": "Chci jít, ale nemám čas."
+   },
+   {
+    "es": "Hablo inglés, pero no muy bien.",
+    "lv": "Mluvím anglicky, ale ne moc dobře."
+   },
+   {
+    "es": "No es mi hermano, sino mi primo.",
+    "lv": "Není to můj bratr, nýbrž bratranec."
+   },
+   {
+    "es": "Pero ¿qué dices?",
+    "lv": "Ale co to říkáš?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sino",
+    "meaning": "nýbrž, ale (ne …, nýbrž …)",
+    "example": "No vivo en Madrid, sino en Toledo. – Nebydlím v Madridu, ale v Toledu."
+   },
+   {
+    "word": "aunque",
+    "meaning": "i když, ačkoli",
+    "example": "Salgo aunque llueve. – Jdu ven, i když prší."
+   },
+   {
+    "word": "sin embargo",
+    "meaning": "však, přesto",
+    "example": "Es difícil; sin embargo, es posible. – Je to těžké; přesto je to možné."
+   }
+  ],
+  "tip": [
+   "Když předtím stojí no a ty to opravuješ – sino; jinak – pero.",
+   "České „ale“ může odpovídat oběma slovům: vyzkoušej, jestli jde říct „ne …, nýbrž …“."
+  ],
+  "important": [
+   "Neříkej No es rojo, pero azul; správně je No es rojo, sino azul.",
+   "Slovo pero může stát i na začátku věty a vyjadřovat překvapení: Pero ¿por qué?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pero"
+     ],
+     "purple": [
+      "ale"
+     ]
+    },
+    {
+     "blue": [
+      "sino"
+     ],
+     "purple": [
+      "nýbrž"
+     ]
+    },
+    {
+     "blue": [
+      "pero"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ale"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ale"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ale"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nýbrž"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ale"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nýbrž, ale (ne …, nýbrž …)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aunque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i když, ačkoli"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sin embargo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "však, přesto"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sino",
+      "pero"
+     ]
+    },
+    {
+     "purple": [
+      "ale",
+      "nýbrž"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sino",
+      "pero"
+     ]
+    },
+    {
+     "blue": [
+      "pero",
+      "Pero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:25",
+  "level": "A1",
+  "de": "Album",
+  "es": "el álbum",
+  "type": "FORM",
+  "translation": "album",
+  "forms": [
+   "álbum",
+   "álbumes"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: el álbum znamená album – fotoalbum nebo hudební album.",
+   "Množné číslo je álbumes: ke slovům zakončeným na souhlásku se přidává -es.",
+   "Přízvuk zůstává na stejné slabice: ál-bum → ál-bu-mes, proto se čárka nad á píše i v množném čísle."
+  ],
+  "examples": [
+   {
+    "es": "Mira este álbum de fotos.",
+    "lv": "Podívej se na tohle fotoalbum."
+   },
+   {
+    "es": "El grupo ha sacado un álbum nuevo.",
+    "lv": "Skupina vydala nové album."
+   },
+   {
+    "es": "Tengo muchos álbumes en casa.",
+    "lv": "Doma mám hodně alb."
+   },
+   {
+    "es": "¿Te gusta su último álbum?",
+    "lv": "Líbí se ti jejich poslední album?"
+   },
+   {
+    "es": "Guardo los álbumes en el armario.",
+    "lv": "Alba mám uložená ve skříni."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la foto",
+    "meaning": "fotografie",
+    "example": "Esta foto es preciosa. – Tahle fotografie je nádherná."
+   },
+   {
+    "word": "el disco",
+    "meaning": "deska, nahrávka",
+    "example": "Compré un disco antiguo. – Koupil jsem starou desku."
+   },
+   {
+    "word": "la canción",
+    "meaning": "píseň",
+    "example": "Es mi canción favorita. – To je moje oblíbená píseň."
+   }
+  ],
+  "tip": [
+   "Souhláska na konci → v množném čísle -es: álbum → álbumes.",
+   "Přízvuk se nemění: ÁLbum, ÁLbumes."
+  ],
+  "important": [
+   "Neříkej álbums – RAE doporučuje álbumes.",
+   "Nezapomeň na čárku nad á: álbum, ne album."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el álbum",
+      "álbum"
+     ],
+     "purple": [
+      "album",
+      "fotoalbum"
+     ]
+    },
+    {
+     "blue": [
+      "álbumes"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "álbum"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fotoalbum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "álbum"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "album"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "álbumes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "alb"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "álbum"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "album"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "álbumes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Alba"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la foto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fotografie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el disco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "deska, nahrávka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la canción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "píseň"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "álbumes",
+      "álbum"
+     ]
+    },
+    {
+     "blue": [
+      "ÁLbumes",
+      "ÁLbum"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "álbumes"
+     ]
+    },
+    {
+     "blue": [
+      "álbum"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:26",
+  "level": "A1",
+  "de": "also",
+  "es": "por lo tanto",
+  "type": "DE",
+  "translation": "tedy; takže; proto",
+  "forms": [
+   "por lo tanto",
+   "así que",
+   "entonces"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: por lo tanto znamená proto, tedy – uvádí závěr. Zní trochu formálně.",
+   "V mluvené řeči se častěji říká así que (takže) nebo entonces (pak, tedy): Llueve, así que me quedo en casa.",
+   "Výraz por lo tanto se obvykle odděluje čárkami: Es tarde; por lo tanto, nos vamos."
+  ],
+  "examples": [
+   {
+    "es": "Estoy enfermo; por lo tanto, no voy a trabajar.",
+    "lv": "Jsem nemocný, proto nepůjdu do práce."
+   },
+   {
+    "es": "No tengo dinero, así que no salgo.",
+    "lv": "Nemám peníze, takže nikam nejdu."
+   },
+   {
+    "es": "Entonces, ¿vienes o no?",
+    "lv": "Tak co, půjdeš, nebo ne?"
+   },
+   {
+    "es": "Hace frío, así que ponte el abrigo.",
+    "lv": "Je zima, tak si vezmi kabát."
+   },
+   {
+    "es": "El tren sale a las ocho; por lo tanto, tenemos tiempo.",
+    "lv": "Vlak odjíždí v osm, takže máme čas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "así que",
+    "meaning": "takže",
+    "example": "Es tarde, así que me voy. – Je pozdě, takže jdu."
+   },
+   {
+    "word": "entonces",
+    "meaning": "pak; tedy",
+    "example": "Entonces, nos vemos mañana. – Tak se tedy uvidíme zítra."
+   },
+   {
+    "word": "porque",
+    "meaning": "protože",
+    "example": "No salgo porque llueve. – Nejdu ven, protože prší."
+   }
+  ],
+  "tip": [
+   "V rozhovoru – así que, v psaném textu – por lo tanto.",
+   "Slovo porque udává důvod, por lo tanto následek."
+  ],
+  "important": [
+   "Nepleť si por lo tanto (proto) a sin embargo (však).",
+   "Výraz así que není otázka: znamená „takže“, ne „jak to“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por lo tanto"
+     ],
+     "purple": [
+      "tedy",
+      "proto"
+     ]
+    },
+    {
+     "blue": [
+      "entonces",
+      "así que"
+     ],
+     "purple": [
+      "tedy",
+      "takže",
+      "pak"
+     ]
+    },
+    {
+     "blue": [
+      "por lo tanto"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por lo tanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "proto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "así que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "takže"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Entonces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "así que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por lo tanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "takže"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "así que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "takže"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entonces"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pak; tedy"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "porque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "protože"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por lo tanto",
+      "así que"
+     ]
+    },
+    {
+     "blue": [
+      "por lo tanto",
+      "porque"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "por lo tanto"
+     ],
+     "purple": [
+      "proto"
+     ]
+    },
+    {
+     "blue": [
+      "así que"
+     ],
+     "purple": [
+      "takže"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:28",
+  "level": "A1",
+  "de": "ankommen",
+  "es": "llegar",
+  "type": "PREP",
+  "translation": "dorazit; přijet",
+  "forms": [
+   "llegar",
+   "llega",
+   "llegamos",
+   "llegué",
+   "llegue"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: llegar znamená dorazit, přijet, přijít – dostat se do cíle. Cíl se uvádí s a: Llegamos a Madrid.",
+   "Před e se g mění na gu: v čase indefinido yo llegué, ve způsobu subjuntivo que llegue. Jinak je sloveso pravidelné.",
+   "Výraz llegar tarde znamená přijít pozdě, zpozdit se; llegar a + infinitiv – nakonec něco stihnout, dokázat."
+  ],
+  "examples": [
+   {
+    "es": "El tren llega a las diez.",
+    "lv": "Vlak přijíždí v deset."
+   },
+   {
+    "es": "Llegamos a Madrid por la noche.",
+    "lv": "Do Madridu jsme přijeli večer."
+   },
+   {
+    "es": "Siempre llegas tarde.",
+    "lv": "Vždycky chodíš pozdě."
+   },
+   {
+    "es": "Ayer llegué a casa muy tarde.",
+    "lv": "Včera jsem přišel domů hodně pozdě."
+   },
+   {
+    "es": "Avísame cuando llegues.",
+    "lv": "Dej mi vědět, až dorazíš."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "venir",
+    "meaning": "přijít (sem)",
+    "example": "¿Vienes a la fiesta? – Přijdeš na oslavu?"
+   },
+   {
+    "word": "ir",
+    "meaning": "jít, jet",
+    "example": "Voy a la playa. – Jdu na pláž."
+   },
+   {
+    "word": "salir",
+    "meaning": "vyjít, odjet",
+    "example": "El avión sale a las seis. – Letadlo odlétá v šest."
+   }
+  ],
+  "tip": [
+   "Cíl vždy s a: llegar a casa, llegar al hotel.",
+   "Zapamatuj si pravopis: llegué, que llegue."
+  ],
+  "important": [
+   "Neříkej llegar en Madrid; správně je llegar a Madrid.",
+   "Po cuando ve významu budoucnosti následuje subjuntivo: cuando llegues."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Llegamos",
+      "llegar"
+     ],
+     "purple": [
+      "dorazit",
+      "přijet",
+      "přijít"
+     ]
+    },
+    {
+     "blue": [
+      "llegue",
+      "llegué"
+     ]
+    },
+    {
+     "blue": [
+      "llegar"
+     ],
+     "purple": [
+      "přijít"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "llega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "přijíždí"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llegamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "přijeli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llegas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "chodíš"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llegué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "přišel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llegues"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dorazíš"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "venir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "přijít (sem)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jít, jet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "salir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vyjít, odjet"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "llegar"
+     ]
+    },
+    {
+     "blue": [
+      "llegue",
+      "llegué"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "llegar"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:30",
+  "level": "A1",
+  "de": "anziehen",
+  "es": "ponerse",
+  "type": "IRREG",
+  "translation": "obléknout si; nasadit si",
+  "forms": [
+   "ponerse",
+   "me pongo",
+   "ponte",
+   "me puse",
+   "se pone",
+   "puesto"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: ponerse znamená obléknout si, nasadit si (oblečení, čepici, brýle): Me pongo el abrigo. Sloveso poner bez se znamená položit, dát někam.",
+   "Sloveso poner je nepravidelné: yo pongo (ostatní tvary v čase presente jsou pravidelné: pones, pone…), v čase indefinido puse, puso, pusieron; v čase futuro pondré; participio puesto; rozkazovací způsob ponte; subjuntivo que ponga.",
+   "Vazba ponerse + přídavné jméno znamená (na chvíli) stát se nějakým: ponerse nervioso, ponerse rojo."
+  ],
+  "examples": [
+   {
+    "es": "Me pongo la chaqueta y salgo.",
+    "lv": "Obleču si bundu a jdu ven."
+   },
+   {
+    "es": "Ponte el abrigo, hace frío.",
+    "lv": "Vezmi si kabát, je zima."
+   },
+   {
+    "es": "Ayer me puse el vestido nuevo.",
+    "lv": "Včera jsem si oblékla nové šaty."
+   },
+   {
+    "es": "Mi hijo se pone nervioso antes de los exámenes.",
+    "lv": "Můj syn před zkouškami znervózní."
+   },
+   {
+    "es": "¿Dónde pongo las llaves?",
+    "lv": "Kam mám dát klíče?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quitarse",
+    "meaning": "sundat si, svléknout si",
+    "example": "Quítate los zapatos. – Zuj si boty."
+   },
+   {
+    "word": "vestirse",
+    "meaning": "obléknout se",
+    "example": "Me visto en cinco minutos. – Obléknu se za pět minut."
+   },
+   {
+    "word": "llevar",
+    "meaning": "nosit, mít na sobě",
+    "example": "Hoy llevo vaqueros. – Dnes mám na sobě džíny."
+   }
+  ],
+  "tip": [
+   "U oblečení se nepoužívá přivlastňovací zájmeno: Me pongo la chaqueta, ne mi chaqueta.",
+   "Zapamatuj si tři slovesa: ponerse (obléknout si), llevar (nosit), quitarse (sundat si)."
+  ],
+  "important": [
+   "Yo pongo, ne yo pono; puse, ne poní.",
+   "Bez zvratného zájmena má sloveso jiný význam: Pongo la mesa – prostírám stůl."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Me pongo",
+      "ponerse"
+     ],
+     "purple": [
+      "obléknout si",
+      "nasadit si"
+     ]
+    },
+    {
+     "blue": [
+      "puesto",
+      "ponte"
+     ]
+    },
+    {
+     "blue": [
+      "ponerse"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Me pongo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Obleču si"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ponte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vezmi si"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "me puse"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "si oblékla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se pone"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "znervózní"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pongo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mám dát"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quitarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sundat si, svléknout si"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vestirse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "obléknout se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llevar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nosit, mít na sobě"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Me pongo"
+     ]
+    },
+    {
+     "blue": [
+      "quitarse",
+      "ponerse",
+      "llevar"
+     ],
+     "purple": [
+      "obléknout si",
+      "sundat si",
+      "nosit"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:48",
+  "level": "A1",
+  "de": "auch",
+  "es": "también",
+  "type": "DE",
+  "translation": "také",
+  "forms": [
+   "también",
+   "tampoco"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: también znamená také – souhlasí s kladným tvrzením: Yo también.",
+   "V záporu se používá tampoco (také ne): —No me gusta. —A mí tampoco.",
+   "Slovo también obvykle stojí před slovesem nebo na konci věty: Ana también viene / Ana viene también."
+  ],
+  "examples": [
+   {
+    "es": "Yo también hablo inglés.",
+    "lv": "Já také mluvím anglicky."
+   },
+   {
+    "es": "—Tengo hambre. —Yo también.",
+    "lv": "— Mám hlad. — Já taky."
+   },
+   {
+    "es": "Mi hermana viene también.",
+    "lv": "Moje sestra přijde taky."
+   },
+   {
+    "es": "—No tengo tiempo. —Yo tampoco.",
+    "lv": "— Nemám čas. — Já taky ne."
+   },
+   {
+    "es": "También quiero un café, por favor.",
+    "lv": "Pro mě taky kávu, prosím."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tampoco",
+    "meaning": "také ne",
+    "example": "Yo tampoco lo sé. – Já to taky nevím."
+   },
+   {
+    "word": "además",
+    "meaning": "navíc",
+    "example": "Es barato y, además, bueno. – Je to levné a navíc dobré."
+   },
+   {
+    "word": "incluso",
+    "meaning": "dokonce",
+    "example": "Incluso mi abuela usa el móvil. – Dokonce i moje babička používá mobil."
+   }
+  ],
+  "tip": [
+   "Kladná věta – también, záporná věta – tampoco.",
+   "Se slovesem gustar: A mí también / A mí tampoco."
+  ],
+  "important": [
+   "Neříkej Yo también no; správně je Yo tampoco.",
+   "Když tampoco stojí před slovesem, zápor no se nepřidává: Yo tampoco voy."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "también"
+     ],
+     "purple": [
+      "také"
+     ]
+    },
+    {
+     "blue": [
+      "tampoco"
+     ],
+     "purple": [
+      "také ne"
+     ]
+    },
+    {
+     "blue": [
+      "también"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "también"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "také"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "también"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "taky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "también"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "taky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tampoco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "taky ne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "También"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "taky"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tampoco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "také ne"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "además"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "navíc"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "incluso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dokonce"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "también",
+      "tampoco"
+     ]
+    },
+    {
+     "blue": [
+      "también",
+      "tampoco"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "también",
+      "tampoco"
+     ]
+    },
+    {
+     "blue": [
+      "tampoco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:49",
+  "level": "A1",
+  "de": "auf",
+  "es": "sobre",
+  "type": "DE",
+  "translation": "na; nad; o",
+  "forms": [
+   "sobre",
+   "encima de",
+   "en"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: sobre znamená na, nad – něco je na povrchu nebo nad ním: sobre la mesa.",
+   "V běžné řeči se o tom, že něco je na něčem, nejčastěji říká prostě en: El libro está en la mesa. Výraz encima de zdůrazňuje, že je to přímo navrchu.",
+   "Slovo sobre znamená také o (téma) a kolem (čas): un libro sobre España, sobre las ocho."
+  ],
+  "examples": [
+   {
+    "es": "Las llaves están sobre la mesa.",
+    "lv": "Klíče jsou na stole."
+   },
+   {
+    "es": "El gato duerme encima del sofá.",
+    "lv": "Kočka spí na gauči."
+   },
+   {
+    "es": "Hay un cuadro en la pared.",
+    "lv": "Na stěně visí obraz."
+   },
+   {
+    "es": "Es un libro sobre la historia de España.",
+    "lv": "Je to kniha o historii Španělska."
+   },
+   {
+    "es": "Llegamos sobre las ocho.",
+    "lv": "Přijedeme kolem osmé."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "en",
+    "meaning": "na, v, u",
+    "example": "El vaso está en la mesa. – Sklenice je na stole."
+   },
+   {
+    "word": "encima de",
+    "meaning": "navrchu, na",
+    "example": "Pon la caja encima de la silla. – Dej krabici na židli."
+   },
+   {
+    "word": "debajo de",
+    "meaning": "pod",
+    "example": "El perro está debajo de la mesa. – Pes je pod stolem."
+   }
+  ],
+  "tip": [
+   "Když si nejsi jistý, řekni en: en la mesa, en la pared.",
+   "Slovo sobre + čas = přibližně: sobre las diez."
+  ],
+  "important": [
+   "Předložka en znamená „na“ i „v“: en la caja – v krabici, en la mesa – na stole.",
+   "Výrazy hablar sobre algo i hablar de algo znamenají mluvit o něčem."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sobre"
+     ],
+     "purple": [
+      "na",
+      "nad"
+     ]
+    },
+    {
+     "blue": [
+      "encima de",
+      "en"
+     ],
+     "purple": [
+      "navrchu"
+     ]
+    },
+    {
+     "blue": [
+      "sobre"
+     ],
+     "purple": [
+      "o",
+      "kolem"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sobre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "na stole"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encima del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "na gauči"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Na stěně"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "o historii"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kolem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "en"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "na, v, u"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encima de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "navrchu, na"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "debajo de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pod"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en"
+     ]
+    },
+    {
+     "blue": [
+      "sobre"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en"
+     ],
+     "purple": [
+      "na",
+      "v"
+     ]
+    },
+    {
+     "blue": [
+      "sobre"
+     ],
+     "purple": [
+      "o něčem"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:52",
+  "level": "A1",
+  "de": "aufstehen",
+  "es": "levantarse",
+  "type": "REFL",
+  "translation": "vstát",
+  "forms": [
+   "levantarse",
+   "me levanto",
+   "levántate",
+   "se levanta",
+   "levantar",
+   "levanta"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: levantarse znamená vstát – z postele nebo ze židle. Zvratné zájmeno ukazuje, že se děj týká toho, kdo ho dělá.",
+   "Sloveso levantar bez se znamená zvednout něco: levantar la mano (zvednout ruku).",
+   "Tvary jsou pravidelné: me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan; rozkazovací způsob levántate."
+  ],
+  "examples": [
+   {
+    "es": "Me levanto a las siete.",
+    "lv": "Vstávám v sedm."
+   },
+   {
+    "es": "¿A qué hora te levantas?",
+    "lv": "V kolik vstáváš?"
+   },
+   {
+    "es": "Levántate, ya es tarde.",
+    "lv": "Vstávej, už je pozdě."
+   },
+   {
+    "es": "Los domingos nos levantamos tarde.",
+    "lv": "V neděli vstáváme pozdě."
+   },
+   {
+    "es": "Levanta la mano si sabes la respuesta.",
+    "lv": "Zvedni ruku, jestli znáš odpověď."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "despertarse",
+    "meaning": "probudit se",
+    "example": "Me despierto a las seis. – Budím se v šest."
+   },
+   {
+    "word": "acostarse",
+    "meaning": "jít spát",
+    "example": "Me acuesto a las once. – Chodím spát v jedenáct."
+   },
+   {
+    "word": "levantar",
+    "meaning": "zvednout",
+    "example": "No puedo levantar la maleta. – Nemůžu zvednout kufr."
+   }
+  ],
+  "tip": [
+   "Česky říkáš „vstávat“ bez zvratného zájmena, ale španělské levantarse je zvratné.",
+   "Ranní pořadí: despertarse → levantarse → ducharse."
+  ],
+  "important": [
+   "Neříkej Levanto a las siete; správně je Me levanto a las siete.",
+   "Zájmeno se mění podle osoby: me, te, se, nos, os, se."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "levantarse"
+     ],
+     "purple": [
+      "vstát"
+     ]
+    },
+    {
+     "blue": [
+      "levantar"
+     ],
+     "purple": [
+      "zvednout"
+     ]
+    },
+    {
+     "blue": [
+      "se levanta",
+      "me levanto",
+      "levántate",
+      "levanta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Me levanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vstávám"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "te levantas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vstáváš"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Levántate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vstávej"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nos levantamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vstáváme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Levanta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zvedni"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "despertarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "probudit se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "acostarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jít spát"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "levantar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zvednout"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "levantarse"
+     ],
+     "purple": [
+      "vstávat"
+     ]
+    },
+    {
+     "blue": [
+      "despertarse",
+      "levantarse"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me levanto"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:57",
+  "level": "A1",
+  "de": "aus",
+  "es": "de",
+  "type": "DE",
+  "translation": "z; od",
+  "forms": [
+   "de",
+   "del",
+   "desde"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: de znamená z, od – původ nebo místo, odkud něco pochází: Soy de Riga, Salgo de casa.",
+   "Před el se de slučuje: del (de + el): Vengo del trabajo. S la, los, las ke sloučení nedochází.",
+   "Předložka de vyjadřuje také vlastnictví a materiál: el coche de Ana (auto Any), una mesa de madera (dřevěný stůl)."
+  ],
+  "examples": [
+   {
+    "es": "Soy de Letonia.",
+    "lv": "Jsem z Lotyšska."
+   },
+   {
+    "es": "Salgo de casa a las ocho.",
+    "lv": "Z domu odcházím v osm."
+   },
+   {
+    "es": "Vengo del supermercado.",
+    "lv": "Jdu ze supermarketu."
+   },
+   {
+    "es": "Saca el móvil de la bolsa.",
+    "lv": "Vyndej mobil z tašky."
+   },
+   {
+    "es": "Es el libro de mi hermano.",
+    "lv": "To je kniha mého bratra."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "desde",
+    "meaning": "z, od (výchozí bod); od (kdy)",
+    "example": "Te llamo desde el tren. – Volám ti z vlaku."
+   },
+   {
+    "word": "a",
+    "meaning": "do, na, k",
+    "example": "Voy a casa. – Jdu domů."
+   },
+   {
+    "word": "en",
+    "meaning": "v, na",
+    "example": "Estoy en casa. – Jsem doma."
+   }
+  ],
+  "tip": [
+   "Odkud? – de; kam? – a; kde? – en.",
+   "Zapamatuj si: de + el = del, a + el = al."
+  ],
+  "important": [
+   "Neříkej de el trabajo; správně je del trabajo.",
+   "Před slovem s velkým písmenem (El Salvador) ke sloučení nedochází: de El Salvador."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "de"
+     ],
+     "purple": [
+      "z",
+      "od"
+     ]
+    },
+    {
+     "blue": [
+      "del",
+      "de"
+     ]
+    },
+    {
+     "blue": [
+      "de"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "z Lotyšska"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Z domu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ze supermarketu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "z tašky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mého bratra"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "desde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "z, od (výchozí bod); od (kdy)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "do, na, k"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "v, na"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "en",
+      "a"
+     ]
+    },
+    {
+     "blue": [
+      "del",
+      "de",
+      "a"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "del",
+      "de"
+     ]
+    },
+    {
+     "blue": [
+      "de"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:68",
+  "level": "A1",
+  "de": "baden",
+  "es": "bañarse",
+  "type": "REFL",
+  "translation": "koupat se",
+  "forms": [
+   "bañarse",
+   "bañar",
+   "nos bañamos",
+   "me baño",
+   "te bañas",
+   "baña"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: bañarse znamená koupat se – v moři, v bazénu i ve vaně. Zvratné zájmeno ukazuje, že to člověk dělá sám se sebou.",
+   "Sloveso bañar bez se znamená koupat někoho jiného: Baño al bebé.",
+   "Tvary jsou pravidelné: me baño, te bañas, se baña, nos bañamos, os bañáis, se bañan."
+  ],
+  "examples": [
+   {
+    "es": "En verano nos bañamos en el mar.",
+    "lv": "V létě se koupeme v moři."
+   },
+   {
+    "es": "¿Te bañas o te duchas?",
+    "lv": "Koupeš se, nebo se sprchuješ?"
+   },
+   {
+    "es": "Me baño en la piscina todos los días.",
+    "lv": "Každý den se koupu v bazénu."
+   },
+   {
+    "es": "Ana baña al niño por la noche.",
+    "lv": "Ana večer koupe dítě."
+   },
+   {
+    "es": "Aquí está prohibido bañarse.",
+    "lv": "Koupání je tady zakázáno."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "nadar",
+    "meaning": "plavat (jako sport)",
+    "example": "Sé nadar muy bien. – Umím moc dobře plavat."
+   },
+   {
+    "word": "ducharse",
+    "meaning": "sprchovat se",
+    "example": "Me ducho por la mañana. – Ráno se sprchuji."
+   },
+   {
+    "word": "lavarse",
+    "meaning": "umýt se, umýt si",
+    "example": "Lávate las manos. – Umyj si ruce."
+   }
+  ],
+  "tip": [
+   "Odpočinek ve vodě – bañarse; plavání jako dovednost – nadar.",
+   "Se zájmenem se – sám sebe, bez něj – někoho jiného."
+  ],
+  "important": [
+   "Baño al bebé: před osobou stojí a.",
+   "Slovo el baño znamená také koupelnu nebo záchod: ¿Dónde está el baño?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bañarse"
+     ],
+     "purple": [
+      "koupat se"
+     ]
+    },
+    {
+     "blue": [
+      "bañar"
+     ],
+     "purple": [
+      "koupat"
+     ]
+    },
+    {
+     "blue": [
+      "nos bañamos",
+      "te bañas",
+      "me baño",
+      "baña"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "nos bañamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se koupeme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Te bañas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Koupeš se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me baño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se koupu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "baña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koupe"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bañarse"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Koupání"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "nadar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plavat (jako sport)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ducharse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sprchovat se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lavarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "umýt se, umýt si"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "bañarse",
+      "nadar"
+     ],
+     "purple": [
+      "plavání"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {},
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:77",
+  "level": "A1",
+  "de": "beginnen",
+  "es": "comenzar",
+  "type": "IRREG",
+  "translation": "začít",
+  "forms": [
+   "comenzar",
+   "comienza",
+   "comienzo",
+   "comencé",
+   "comenzamos",
+   "comience"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: comenzar znamená začít, začínat – totéž co empezar, jen trochu formálněji.",
+   "V čase presente se přízvučné e mění na ie: comienzo, comienzas, comienza, comienzan; ale comenzamos, comenzáis. Před e se z mění na c: comencé, que comience.",
+   "Vazba comenzar a + infinitiv znamená začít něco dělat: Comenzó a llover."
+  ],
+  "examples": [
+   {
+    "es": "El concierto comienza a las nueve.",
+    "lv": "Koncert začíná v devět."
+   },
+   {
+    "es": "Comienzo el curso en septiembre.",
+    "lv": "V září začínám kurz."
+   },
+   {
+    "es": "Comenzamos la reunión ahora.",
+    "lv": "Schůzi začneme teď."
+   },
+   {
+    "es": "Ayer comencé a leer este libro.",
+    "lv": "Včera jsem začal číst tuhle knihu."
+   },
+   {
+    "es": "Comenzó a llover por la tarde.",
+    "lv": "Odpoledne začalo pršet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "empezar",
+    "meaning": "začít (častější v hovoru)",
+    "example": "¿Empezamos? – Začneme?"
+   },
+   {
+    "word": "iniciar",
+    "meaning": "zahájit (oficiálně)",
+    "example": "La empresa inicia un proyecto. – Firma zahajuje projekt."
+   },
+   {
+    "word": "acabar",
+    "meaning": "skončit, dokončit",
+    "example": "Acabo a las cinco. – Končím v pět."
+   }
+  ],
+  "tip": [
+   "Slovesa comenzar i empezar se časují stejně: comienzo / empiezo, comencé / empecé.",
+   "Před infinitivem vždy a: comenzar a trabajar."
+  ],
+  "important": [
+   "Piš comencé, ne comenzé.",
+   "Neříkej comenzar trabajar – musí tam být a."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comenzar",
+      "empezar"
+     ],
+     "purple": [
+      "začít",
+      "začínat"
+     ]
+    },
+    {
+     "blue": [
+      "comenzamos",
+      "comience",
+      "comienza",
+      "comienzo",
+      "comencé"
+     ]
+    },
+    {
+     "blue": [
+      "comenzar"
+     ],
+     "purple": [
+      "začít"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "comienza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "začíná"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Comienzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "začínám"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Comenzamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "začneme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comencé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "začal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Comenzó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "začalo"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "empezar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "začít (častější v hovoru)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "iniciar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zahájit (oficiálně)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "acabar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skončit, dokončit"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comenzar",
+      "comienzo",
+      "comencé",
+      "empezar"
+     ]
+    },
+    {
+     "blue": [
+      "comenzar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "comencé"
+     ]
+    },
+    {
+     "blue": [
+      "comenzar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:78",
+  "level": "A1",
+  "de": "bei",
+  "es": "en casa de • cerca de",
+  "type": "DE",
+  "translation": "u; blízko",
+  "forms": [
+   "en casa de",
+   "cerca de",
+   "cerca del"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: české „u“ se španělsky vyjadřuje podle významu. U někoho doma – en casa de: Estoy en casa de mis padres. Blízko něčeho – cerca de: cerca de la estación.",
+   "Jít k lékaři nebo ke kadeřnici – ir al médico, ir a la peluquería; být u lékaře – estar en el médico.",
+   "Ve spojení cerca de + el dochází ke sloučení: cerca del centro."
+  ],
+  "examples": [
+   {
+    "es": "Esta noche duermo en casa de Ana.",
+    "lv": "Dnes v noci spím u Any."
+   },
+   {
+    "es": "Vivimos cerca de la estación.",
+    "lv": "Bydlíme u nádraží."
+   },
+   {
+    "es": "El hotel está cerca del centro.",
+    "lv": "Hotel je blízko centra."
+   },
+   {
+    "es": "Mañana voy al médico.",
+    "lv": "Zítra jdu k lékaři."
+   },
+   {
+    "es": "Trabajo en una empresa alemana.",
+    "lv": "Pracuji v německé firmě."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "junto a",
+    "meaning": "vedle, u",
+    "example": "Siéntate junto a la ventana. – Sedni si k oknu."
+   },
+   {
+    "word": "al lado de",
+    "meaning": "vedle",
+    "example": "La farmacia está al lado del banco. – Lékárna je vedle banky."
+   },
+   {
+    "word": "lejos de",
+    "meaning": "daleko od",
+    "example": "Vivo lejos del trabajo. – Bydlím daleko od práce."
+   }
+  ],
+  "tip": [
+   "U někoho doma – en casa de; blízko – cerca de.",
+   "Jít k lékaři – ir al médico."
+  ],
+  "important": [
+   "Neříkej cerca Ana, když myslíš „u Any doma“; správně je en casa de Ana.",
+   "Výraz cerca de znamená „nedaleko“, ne „hned vedle“ – na to je junto a."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "u",
+      "U",
+      "Blízko"
+     ]
+    },
+    {},
+    {
+     "blue": [
+      "cerca del",
+      "cerca de"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en casa de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "u Any"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "u nádraží"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "blízko"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {}
+    },
+    {
+     "es": {},
+     "lv": {}
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "junto a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vedle, u"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "al lado de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vedle"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lejos de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "daleko od"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "U",
+      "blízko"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "en casa de"
+     ],
+     "purple": [
+      "u"
+     ]
+    },
+    {
+     "blue": [
+      "cerca de",
+      "junto a"
+     ],
+     "purple": [
+      "nedaleko",
+      "vedle"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:85",
+  "level": "A1",
+  "de": "besser",
+  "es": "mejor",
+  "type": "FORM",
+  "translation": "lepší; lépe",
+  "forms": [
+   "mejor",
+   "mejores",
+   "el mejor"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: mejor znamená lepší (2. stupeň od bueno) a také lépe (2. stupeň od bien). Je to nepravidelný tvar.",
+   "Slovo mejor se nemění podle rodu, jen podle čísla: mejor, mejores. Třetí stupeň se tvoří se členem: el mejor, la mejor, los mejores (nejlepší).",
+   "Srovnává se pomocí que: Este es mejor que el otro."
+  ],
+  "examples": [
+   {
+    "es": "Este café es mejor que el otro.",
+    "lv": "Tahle káva je lepší než ta druhá."
+   },
+   {
+    "es": "Hoy me siento mejor.",
+    "lv": "Dnes se cítím lépe."
+   },
+   {
+    "es": "Es la mejor película del año.",
+    "lv": "Je to nejlepší film roku."
+   },
+   {
+    "es": "Mis mejores amigos viven en Sevilla.",
+    "lv": "Moji nejlepší přátelé bydlí v Seville."
+   },
+   {
+    "es": "Mejor vamos mañana.",
+    "lv": "Raději pojďme zítra."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "peor",
+    "meaning": "horší; hůř",
+    "example": "El tiempo está peor que ayer. – Počasí je horší než včera."
+   },
+   {
+    "word": "bueno",
+    "meaning": "dobrý",
+    "example": "Es un buen libro. – Je to dobrá kniha."
+   },
+   {
+    "word": "más",
+    "meaning": "více; více …",
+    "example": "Es más grande que mi casa. – Je větší než můj dům."
+   }
+  ],
+  "tip": [
+   "Stupňování: bueno / bien → mejor; malo / mal → peor.",
+   "„Než“ při srovnání – que: mejor que tú."
+  ],
+  "important": [
+   "Neříkej más bueno o kvalitě; správně je mejor.",
+   "Slovo mejor se nemění podle rodu: el mejor amigo, la mejor amiga."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bueno",
+      "mejor"
+     ],
+     "purple": [
+      "lepší",
+      "lépe"
+     ]
+    },
+    {
+     "blue": [
+      "el mejor",
+      "mejores",
+      "mejor"
+     ],
+     "purple": [
+      "nejlepší"
+     ]
+    },
+    {
+     "blue": [
+      "mejor"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mejor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lepší"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mejor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lépe"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mejor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nejlepší"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mejores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nejlepší"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Mejor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Raději"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "peor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "horší; hůř"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bueno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dobrý"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "más"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "více; více …"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "bueno",
+      "mejor",
+      "peor"
+     ]
+    },
+    {
+     "blue": [
+      "mejor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "bueno",
+      "mejor",
+      "más"
+     ]
+    },
+    {
+     "blue": [
+      "el mejor",
+      "mejor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:87",
+  "level": "A1",
+  "de": "Besuch",
+  "es": "la visita",
+  "type": "DE",
+  "translation": "návštěva",
+  "forms": [
+   "visita"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: la visita znamená návštěvu: una visita al museo. Může znamenat i hosty: Tenemos visita (máme návštěvu).",
+   "Výraz hacer una visita znamená navštívit někoho, zajít na návštěvu: Hacemos una visita a los abuelos.",
+   "Prohlídka s průvodcem je una visita guiada."
+  ],
+  "examples": [
+   {
+    "es": "Gracias por la visita.",
+    "lv": "Díky za návštěvu."
+   },
+   {
+    "es": "Esta tarde tenemos visita.",
+    "lv": "Dnes večer budeme mít návštěvu."
+   },
+   {
+    "es": "Mañana hacemos una visita a mi tía.",
+    "lv": "Zítra navštívíme tetu."
+   },
+   {
+    "es": "La visita al museo dura dos horas.",
+    "lv": "Návštěva muzea trvá dvě hodiny."
+   },
+   {
+    "es": "Hay una visita guiada a las once.",
+    "lv": "V jedenáct je prohlídka s průvodcem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "visitar",
+    "meaning": "navštívit, navštěvovat",
+    "example": "Visito a mis padres. – Navštěvuji rodiče."
+   },
+   {
+    "word": "el invitado",
+    "meaning": "host (pozvaný)",
+    "example": "Los invitados llegan a las ocho. – Hosté přicházejí v osm."
+   },
+   {
+    "word": "la excursión",
+    "meaning": "výlet, exkurze",
+    "example": "Mañana vamos de excursión. – Zítra jedeme na výlet."
+   }
+  ],
+  "tip": [
+   "Tener visita – mít návštěvu (v jednotném čísle, bez členu).",
+   "Hacer una visita a + osoba – navštívit někoho."
+  ],
+  "important": [
+   "Návštěva u lékaře je la cita (domluvený termín), ne la visita.",
+   "Před osobou se dává a: una visita a mi abuela."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la visita",
+      "visita"
+     ],
+     "purple": [
+      "návštěvu",
+      "hosty"
+     ]
+    },
+    {
+     "blue": [
+      "visita"
+     ],
+     "purple": [
+      "návštěvu",
+      "navštívit"
+     ]
+    },
+    {
+     "blue": [
+      "visita"
+     ],
+     "purple": [
+      "Prohlídka"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la visita",
+       "visita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "návštěvu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "návštěvu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "navštívíme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La visita",
+       "visita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Návštěva"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prohlídka"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "visitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "navštívit, navštěvovat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el invitado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "host (pozvaný)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la excursión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "výlet, exkurze"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "visita"
+     ],
+     "purple": [
+      "návštěvu"
+     ]
+    },
+    {
+     "blue": [
+      "visita"
+     ],
+     "purple": [
+      "navštívit"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la visita",
+      "visita"
+     ],
+     "purple": [
+      "Návštěva"
+     ]
+    },
+    {
+     "blue": [
+      "visita"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:89",
+  "level": "A1",
+  "de": "besuchen",
+  "es": "visitar",
+  "type": "DE",
+  "translation": "navštívit",
+  "forms": [
+   "visitar",
+   "visito",
+   "visitamos",
+   "visité"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: visitar znamená navštívit místo nebo člověka: visitar Madrid, visitar a un amigo.",
+   "Když navštěvuješ člověka, dává se před něj a: Visito a mi abuela. Před místem a nestojí: Visitamos el museo.",
+   "Sloveso je pravidelné: visito, visité, visitaba, visitaré."
+  ],
+  "examples": [
+   {
+    "es": "Este verano visitamos Granada.",
+    "lv": "Letos v létě jsme navštívili Granadu."
+   },
+   {
+    "es": "Los domingos visito a mis padres.",
+    "lv": "V neděli navštěvuji rodiče."
+   },
+   {
+    "es": "¿Has visitado el Museo del Prado?",
+    "lv": "Navštívil jsi už muzeum Prado?"
+   },
+   {
+    "es": "Quiero visitar a mi amigo en el hospital.",
+    "lv": "Chci navštívit kamaráda v nemocnici."
+   },
+   {
+    "es": "Muchos turistas visitan la ciudad.",
+    "lv": "Město navštěvuje hodně turistů."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ver",
+    "meaning": "vidět; vidět se",
+    "example": "Voy a ver a mi abuela. – Půjdu se podívat za babičkou."
+   },
+   {
+    "word": "conocer",
+    "meaning": "poznat",
+    "example": "Quiero conocer Andalucía. – Chci poznat Andalusii."
+   },
+   {
+    "word": "ir a",
+    "meaning": "jít do, na",
+    "example": "Vamos al museo. – Jdeme do muzea."
+   }
+  ],
+  "tip": [
+   "Osoba – visitar a; místo – visitar bez a.",
+   "V hovoru se často říká ir a ver a alguien – zajít za někým."
+  ],
+  "important": [
+   "Neříkej Visito mi abuela; správně je Visito a mi abuela.",
+   "Lékař navštěvuje pacienta – el médico visita al paciente; i tady je a."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "visitar"
+     ],
+     "purple": [
+      "navštívit"
+     ]
+    },
+    {
+     "blue": [
+      "Visitamos",
+      "Visito"
+     ],
+     "purple": [
+      "navštěvuješ"
+     ]
+    },
+    {
+     "blue": [
+      "visito",
+      "visité"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "visitamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "navštívili"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "navštěvuji"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visitado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Navštívil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visitar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "navštívit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visitan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "navštěvuje"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ver"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vidět; vidět se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conocer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poznat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ir a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jít do, na"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "visitar"
+     ]
+    },
+    {
+     "blue": [
+      "ir a",
+      "ver"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Visito"
+     ]
+    },
+    {
+     "blue": [
+      "visita"
+     ],
+     "purple": [
+      "navštěvuje"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:91",
+  "level": "A1",
+  "de": "bis",
+  "es": "hasta",
+  "type": "DE",
+  "translation": "do; až",
+  "forms": [
+   "hasta",
+   "hasta que"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: hasta znamená do, až – hranice v čase nebo v prostoru: hasta las cinco, hasta la plaza.",
+   "Při loučení: hasta luego (na shledanou), hasta mañana (na shledanou zítra), hasta pronto (brzy na viděnou).",
+   "Výraz hasta que znamená dokud, než: když jde o budoucnost, následuje subjuntivo: Espera hasta que vuelva."
+  ],
+  "examples": [
+   {
+    "es": "Trabajo hasta las cinco.",
+    "lv": "Pracuji do pěti."
+   },
+   {
+    "es": "¡Hasta mañana!",
+    "lv": "Tak do zítřka!"
+   },
+   {
+    "es": "Camina hasta la plaza y gira a la derecha.",
+    "lv": "Jdi až na náměstí a zahni doprava."
+   },
+   {
+    "es": "Espera aquí hasta que vuelva.",
+    "lv": "Počkej tady, dokud se nevrátím."
+   },
+   {
+    "es": "Hasta los niños lo saben.",
+    "lv": "Dokonce i děti to vědí."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "desde",
+    "meaning": "od; od té doby",
+    "example": "Desde aquí hasta allí hay un kilómetro. – Odsud až tam je kilometr."
+   },
+   {
+    "word": "a",
+    "meaning": "do (ve dvojici s de)",
+    "example": "De lunes a viernes. – Od pondělí do pátku."
+   },
+   {
+    "word": "incluso",
+    "meaning": "dokonce",
+    "example": "Incluso llueve en agosto. – Dokonce i v srpnu prší."
+   }
+  ],
+  "tip": [
+   "Ve dvojici: desde … hasta nebo de … a.",
+   "Hasta luego – nejčastější rozloučení."
+  ],
+  "important": [
+   "Po hasta que s výhledem do budoucnosti – subjuntivo: hasta que llegues, ne hasta que llegas.",
+   "Slovo hasta může znamenat i „dokonce“: Hasta yo lo sé."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hasta"
+     ],
+     "purple": [
+      "do",
+      "až"
+     ]
+    },
+    {
+     "blue": [
+      "hasta"
+     ]
+    },
+    {
+     "blue": [
+      "hasta que",
+      "hasta"
+     ],
+     "purple": [
+      "dokud",
+      "než"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "do pěti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "do zítřka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "až na"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hasta que",
+       "hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dokud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Dokonce"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "desde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "od; od té doby"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "do"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "incluso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dokonce"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "desde",
+      "hasta",
+      "a"
+     ]
+    },
+    {
+     "blue": [
+      "Hasta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hasta que",
+      "hasta"
+     ]
+    },
+    {
+     "blue": [
+      "hasta",
+      "Hasta"
+     ],
+     "purple": [
+      "dokonce"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:93",
+  "level": "A1",
+  "de": "bitte",
+  "es": "por favor",
+  "type": "DE",
+  "translation": "prosím",
+  "forms": [
+   "por favor"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: por favor znamená prosím, když o něco žádáš: Un café, por favor.",
+   "Když něco podáváš, říká se tome (vezměte si) nebo aquí tiene (prosím, tady máte); na poděkování se odpovídá de nada (prosím, není zač).",
+   "Zdvořilou prosbu často vyjadřuje i otázka: ¿Me pasas la sal, por favor?"
+  ],
+  "examples": [
+   {
+    "es": "Un café con leche, por favor.",
+    "lv": "Kávu s mlékem, prosím."
+   },
+   {
+    "es": "¿Me ayudas, por favor?",
+    "lv": "Pomůžeš mi, prosím?"
+   },
+   {
+    "es": "—Gracias. —De nada.",
+    "lv": "— Děkuji. — Prosím."
+   },
+   {
+    "es": "Aquí tiene su billete.",
+    "lv": "Prosím, vaše jízdenka."
+   },
+   {
+    "es": "Por favor, cierra la puerta.",
+    "lv": "Prosím, zavři dveře."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "de nada",
+    "meaning": "prosím (na poděkování), není zač",
+    "example": "—Muchas gracias. —De nada. – — Moc děkuji. — Není zač."
+   },
+   {
+    "word": "aquí tiene",
+    "meaning": "prosím (při podávání)",
+    "example": "Aquí tiene el cambio. – Prosím, tady máte drobné."
+   },
+   {
+    "word": "perdón",
+    "meaning": "promiňte",
+    "example": "Perdón, ¿dónde está el baño? – Promiňte, kde je toaleta?"
+   }
+  ],
+  "tip": [
+   "České „prosím“ má ve španělštině tři podoby: por favor (když žádáš), de nada (když odpovídáš na poděkování), aquí tiene (když něco podáváš).",
+   "Výraz por favor může stát na začátku i na konci věty."
+  ],
+  "important": [
+   "Na gracias se neodpovídá por favor; správně je de nada.",
+   "Když něco podáváš, neříkej por favor; říká se aquí tiene nebo toma."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por favor"
+     ],
+     "purple": [
+      "prosím"
+     ]
+    },
+    {
+     "blue": [
+      "aquí tiene",
+      "de nada"
+     ],
+     "purple": [
+      "prosím",
+      "není zač"
+     ]
+    },
+    {
+     "blue": [
+      "por favor"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por favor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prosím"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por favor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prosím"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "De nada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prosím"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Aquí tiene"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prosím"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por favor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prosím"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "de nada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prosím (na poděkování), není zač"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aquí tiene"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prosím (při podávání)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "perdón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "promiňte"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aquí tiene",
+      "por favor",
+      "de nada"
+     ],
+     "purple": [
+      "prosím"
+     ]
+    },
+    {
+     "blue": [
+      "por favor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "por favor",
+      "de nada"
+     ]
+    },
+    {
+     "blue": [
+      "aquí tiene",
+      "por favor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:94",
+  "level": "A1",
+  "de": "Bitte",
+  "es": "la petición",
+  "type": "DE",
+  "translation": "žádost; prosba",
+  "forms": [
+   "petición",
+   "peticiones"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: la petición znamená prosbu nebo žádost: una petición de ayuda.",
+   "V množném čísle čárka zmizí: peticiones. Přízvuk je teď na předposlední slabice a v takovém případě se čárka nepíše.",
+   "V běžné řeči se prosba častěji vyjadřuje slovesem pedir: Te quiero pedir un favor."
+  ],
+  "examples": [
+   {
+    "es": "Tengo una petición.",
+    "lv": "Mám prosbu."
+   },
+   {
+    "es": "Hemos recibido muchas peticiones.",
+    "lv": "Dostali jsme hodně žádostí."
+   },
+   {
+    "es": "A petición del cliente, cambiamos la fecha.",
+    "lv": "Na žádost klienta jsme změnili datum."
+   },
+   {
+    "es": "¿Puedo pedirte un favor?",
+    "lv": "Můžu tě o něco poprosit?"
+   },
+   {
+    "es": "Rechazaron mi petición.",
+    "lv": "Moji žádost zamítli."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el favor",
+    "meaning": "laskavost, služba",
+    "example": "¿Me haces un favor? – Uděláš mi laskavost?"
+   },
+   {
+    "word": "la solicitud",
+    "meaning": "žádost (úřední), přihláška",
+    "example": "Envío la solicitud hoy. – Žádost posílám dnes."
+   },
+   {
+    "word": "el pedido",
+    "meaning": "objednávka",
+    "example": "El pedido llega mañana. – Objednávka přijde zítra."
+   }
+  ],
+  "tip": [
+   "V běžné řeči: pedir un favor – poprosit o laskavost.",
+   "Úřední žádost – la solicitud."
+  ],
+  "important": [
+   "Slovo peticiones se píše bez čárky.",
+   "Objednávka v obchodě je el pedido, ne la petición."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la petición",
+      "petición"
+     ],
+     "purple": [
+      "žádost",
+      "prosbu"
+     ]
+    },
+    {
+     "blue": [
+      "peticiones"
+     ]
+    },
+    {
+     "blue": [
+      "favor"
+     ],
+     "purple": [
+      "prosba"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "petición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prosbu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peticiones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žádostí"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "petición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žádost"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "petición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žádost"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el favor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "laskavost, služba"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la solicitud"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žádost (úřední), přihláška"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pedido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "objednávka"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "favor"
+     ],
+     "purple": [
+      "laskavost"
+     ]
+    },
+    {
+     "blue": [
+      "la solicitud",
+      "solicitud"
+     ],
+     "purple": [
+      "žádost"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "peticiones"
+     ]
+    },
+    {
+     "blue": [
+      "la petición",
+      "el pedido",
+      "petición",
+      "pedido"
+     ],
+     "purple": [
+      "Objednávka"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:97",
+  "level": "A1",
+  "de": "Bild",
+  "es": "la imagen",
+  "type": "FORM",
+  "translation": "obraz; obrázek",
+  "forms": [
+   "imagen",
+   "imágenes"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: la imagen znamená obraz, obrázek. Je to podstatné jméno ženského rodu, i když končí na -en.",
+   "V množném čísle přibude čárka: imágenes. Přízvuk zůstává na -ma-, ale teď je to třetí slabika od konce, takže čárka je nutná.",
+   "Slovo la imagen znamená také pověst, image: la imagen de la empresa."
+  ],
+  "examples": [
+   {
+    "es": "Esta imagen es muy bonita.",
+    "lv": "Tenhle obrázek je moc hezký."
+   },
+   {
+    "es": "Mira las imágenes del viaje.",
+    "lv": "Podívej se na obrázky z cesty."
+   },
+   {
+    "es": "La imagen no se ve bien.",
+    "lv": "Obraz není dobře vidět."
+   },
+   {
+    "es": "Busco imágenes para mi presentación.",
+    "lv": "Hledám obrázky do své prezentace."
+   },
+   {
+    "es": "La empresa cuida su imagen.",
+    "lv": "Firma dbá na svou pověst."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la foto",
+    "meaning": "fotografie",
+    "example": "Hazme una foto. – Vyfoť mě."
+   },
+   {
+    "word": "el dibujo",
+    "meaning": "kresba",
+    "example": "Mi hija hace un dibujo. – Moje dcera něco kreslí."
+   },
+   {
+    "word": "el cuadro",
+    "meaning": "obraz (malba)",
+    "example": "El cuadro es de Goya. – Ten obraz je od Goyi."
+   }
+  ],
+  "tip": [
+   "V jednotném čísle bez čárky, v množném s čárkou: imagen → imágenes.",
+   "Stejně: el examen → los exámenes, el joven → los jóvenes."
+  ],
+  "important": [
+   "Slovo imagen je ženského rodu: una imagen bonita, ne un imagen.",
+   "Nepiš imágen v jednotném čísle."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la imagen",
+      "imagen"
+     ],
+     "purple": [
+      "obraz",
+      "obrázek"
+     ]
+    },
+    {
+     "blue": [
+      "imágenes"
+     ]
+    },
+    {
+     "blue": [
+      "la imagen",
+      "imagen"
+     ],
+     "purple": [
+      "pověst",
+      "image"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "imagen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "obrázek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "imágenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "obrázky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La imagen",
+       "imagen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Obraz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "imágenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "obrázky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "imagen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pověst"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la foto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fotografie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el dibujo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kresba"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuadro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "obraz (malba)"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "imágenes",
+      "imagen"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "imagen"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:98",
+  "level": "A1",
+  "de": "bitten",
+  "es": "pedir",
+  "type": "PAIR",
+  "translation": "požádat; prosit; objednat si",
+  "forms": [
+   "pedir",
+   "pido",
+   "pides",
+   "pide",
+   "pedimos",
+   "pidió",
+   "pida"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: pedir znamená prosit, žádat o něco nebo si objednat (v restauraci). Položit otázku je preguntar.",
+   "Sloveso pedir mění e → i: pido, pides, pide, pedimos, pedís, piden; v čase indefinido pidió, pidieron; subjuntivo que pida.",
+   "Vazba pedir que + subjuntivo znamená žádat, aby někdo něco udělal: Te pido que vengas."
+  ],
+  "examples": [
+   {
+    "es": "Pido un café, por favor.",
+    "lv": "Objednám si kávu, prosím."
+   },
+   {
+    "es": "¿Qué vas a pedir?",
+    "lv": "Co si objednáš?"
+   },
+   {
+    "es": "Mi hermano siempre me pide dinero.",
+    "lv": "Brácha mě pořád žádá o peníze."
+   },
+   {
+    "es": "Ana pidió ayuda a su vecino.",
+    "lv": "Ana požádala souseda o pomoc."
+   },
+   {
+    "es": "Te pido que me llames mañana.",
+    "lv": "Prosím tě, zavolej mi zítra."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "preguntar",
+    "meaning": "ptát se",
+    "example": "Te quiero preguntar algo. – Chci se tě na něco zeptat."
+   },
+   {
+    "word": "rogar",
+    "meaning": "snažně prosit (formálně)",
+    "example": "Les rogamos silencio. – Prosíme o klid."
+   },
+   {
+    "word": "encargar",
+    "meaning": "objednat (zboží)",
+    "example": "He encargado un libro. – Objednal jsem knihu."
+   }
+  ],
+  "tip": [
+   "Chci něco dostat – pedir; chci něco zjistit – preguntar.",
+   "V restauraci: ¿Qué pedimos? – Co si objednáme?"
+  ],
+  "important": [
+   "Neříkej Te pido una pregunta; správně je Te hago una pregunta.",
+   "Po pedir que následuje subjuntivo: Te pido que vengas, ne que vienes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "preguntar",
+      "pedir"
+     ],
+     "purple": [
+      "prosit",
+      "žádat",
+      "objednat"
+     ]
+    },
+    {
+     "blue": [
+      "pedimos",
+      "pides",
+      "pidió",
+      "pedir",
+      "pide",
+      "pida",
+      "pido"
+     ]
+    },
+    {
+     "blue": [
+      "pedir",
+      "pido"
+     ],
+     "purple": [
+      "žádat"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Pido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Objednám si"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pedir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "si objednáš"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pide"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žádá"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pidió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "požádala"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prosím"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "preguntar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ptát se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rogar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "snažně prosit (formálně)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encargar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "objednat (zboží)"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "preguntar",
+      "pedir"
+     ]
+    },
+    {
+     "blue": [
+      "pedimos"
+     ],
+     "purple": [
+      "objednáme"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pido"
+     ]
+    },
+    {
+     "blue": [
+      "pedir",
+      "pido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:101",
+  "level": "A1",
+  "de": "bleiben",
+  "es": "quedarse",
+  "type": "REFL",
+  "translation": "zůstat",
+  "forms": [
+   "quedarse",
+   "me quedo",
+   "nos quedamos",
+   "quédate",
+   "quedar",
+   "quedamos",
+   "queda"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: quedarse znamená zůstat – někde nebo v nějakém stavu: Me quedo en casa.",
+   "Sloveso quedar bez se znamená zbývat (Queda pan – ještě je chleba) nebo domluvit si schůzku: quedar con alguien (sejít se s někým).",
+   "Tvary jsou pravidelné: me quedo, te quedas, se queda; rozkazovací způsob quédate."
+  ],
+  "examples": [
+   {
+    "es": "Hoy me quedo en casa.",
+    "lv": "Dnes zůstávám doma."
+   },
+   {
+    "es": "Nos quedamos tres días en Málaga.",
+    "lv": "Zůstali jsme v Málaze tři dny."
+   },
+   {
+    "es": "Quédate un poco más.",
+    "lv": "Zůstaň ještě chvíli."
+   },
+   {
+    "es": "¿Queda leche?",
+    "lv": "Zbylo ještě mléko?"
+   },
+   {
+    "es": "He quedado con Marta a las seis.",
+    "lv": "S Martou jsem se domluvil na šestou."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quedar",
+    "meaning": "zbývat; domluvit si schůzku",
+    "example": "¿Quedamos mañana? – Uvidíme se zítra?"
+   },
+   {
+    "word": "estar",
+    "meaning": "být, nacházet se",
+    "example": "Estoy en casa. – Jsem doma."
+   },
+   {
+    "word": "seguir",
+    "meaning": "pokračovat; pořád (být)",
+    "example": "Sigue lloviendo. – Pořád prší."
+   }
+  ],
+  "tip": [
+   "Zůstat někde – quedarse; sejít se – quedar con.",
+   "Věta Me quedo con este znamená „vezmu si tohle“ (v obchodě)."
+  ],
+  "important": [
+   "Bez zájmena má sloveso jiný význam: Quedo con Ana – scházím se s Anou; Me quedo con Ana – zůstávám s Anou.",
+   "Výraz quedarse sin znamená zůstat bez něčeho: Me he quedado sin batería."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Me quedo",
+      "quedarse"
+     ],
+     "purple": [
+      "zůstat"
+     ]
+    },
+    {
+     "blue": [
+      "quedar",
+      "Queda"
+     ],
+     "purple": [
+      "zbývat",
+      "domluvit si schůzku"
+     ]
+    },
+    {
+     "blue": [
+      "me quedo",
+      "quédate",
+      "queda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "me quedo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zůstávám"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Nos quedamos",
+       "quedamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zůstali"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Quédate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zůstaň"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Queda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zbylo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quedado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jsem se domluvil"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quedar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zbývat; domluvit si schůzku"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "být, nacházet se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "seguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pokračovat; pořád (být)"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "quedarse",
+      "quedar"
+     ],
+     "purple": [
+      "Zůstat"
+     ]
+    },
+    {
+     "blue": [
+      "Me quedo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me quedo"
+     ],
+     "purple": [
+      "scházím se",
+      "zůstávám"
+     ]
+    },
+    {
+     "blue": [
+      "quedarse"
+     ],
+     "purple": [
+      "zůstat"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:102",
+  "level": "A1",
+  "de": "Bleistift",
+  "es": "el lápiz",
+  "type": "FORM",
+  "translation": "tužka",
+  "forms": [
+   "lápiz",
+   "lápices"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: el lápiz znamená tužku.",
+   "V množném čísle se z mění na c: lápices. Ve španělštině se před e a i píše c, ne z.",
+   "Čárka zůstává v obou tvarech: lápiz, lápices."
+  ],
+  "examples": [
+   {
+    "es": "¿Me dejas un lápiz?",
+    "lv": "Půjčíš mi tužku?"
+   },
+   {
+    "es": "Escribe con lápiz, no con bolígrafo.",
+    "lv": "Piš tužkou, ne propiskou."
+   },
+   {
+    "es": "Los niños tienen lápices de colores.",
+    "lv": "Děti mají pastelky."
+   },
+   {
+    "es": "El lápiz está en la mesa.",
+    "lv": "Tužka je na stole."
+   },
+   {
+    "es": "Necesito dos lápices nuevos.",
+    "lv": "Potřebuju dvě nové tužky."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el bolígrafo",
+    "meaning": "propiska",
+    "example": "Firma con bolígrafo. – Podepiš se propiskou."
+   },
+   {
+    "word": "la goma",
+    "meaning": "guma",
+    "example": "¿Tienes una goma? – Máš gumu?"
+   },
+   {
+    "word": "el pez",
+    "meaning": "ryba (z → c: peces)",
+    "example": "Hay muchos peces. – Je tu hodně ryb."
+   }
+  ],
+  "tip": [
+   "Koncovka -z v množném čísle → -ces: lápiz → lápices, vez → veces.",
+   "Výraz lápiz de labios – rtěnka."
+  ],
+  "important": [
+   "Nepiš lápizes ani lapices.",
+   "Čárka je nad a: LÁ-piz."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el lápiz",
+      "lápiz"
+     ],
+     "purple": [
+      "tužku"
+     ]
+    },
+    {
+     "blue": [
+      "lápices"
+     ]
+    },
+    {
+     "blue": [
+      "lápices",
+      "lápiz"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lápiz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tužku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lápiz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tužkou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lápices"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pastelky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El lápiz",
+       "lápiz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tužka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lápices"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tužky"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el bolígrafo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "propiska"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la goma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "guma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ryba"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "lápices",
+      "lápiz"
+     ]
+    },
+    {
+     "blue": [
+      "lápiz"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:106",
+  "level": "A1",
+  "de": "brauchen",
+  "es": "necesitar",
+  "type": "SUBJ",
+  "translation": "potřebovat",
+  "forms": [
+   "necesitar",
+   "necesito",
+   "necesitas",
+   "necesitamos",
+   "necesita"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: necesitar znamená potřebovat. Podmětem je člověk, který něco potřebuje: Necesito agua (potřebuji vodu).",
+   "Vazba necesitar + infinitiv: Necesito dormir. Když to má udělat někdo jiný, následuje que + subjuntivo: Necesito que me ayudes.",
+   "Sloveso je pravidelné: necesito, necesité, necesitaba, necesitaré."
+  ],
+  "examples": [
+   {
+    "es": "Necesito un médico.",
+    "lv": "Potřebuji lékaře."
+   },
+   {
+    "es": "¿Necesitas algo?",
+    "lv": "Potřebuješ něco?"
+   },
+   {
+    "es": "Necesitamos dormir más.",
+    "lv": "Potřebujeme víc spát."
+   },
+   {
+    "es": "Necesito que me ayudes con esto.",
+    "lv": "Potřebuji, abys mi s tím pomohl."
+   },
+   {
+    "es": "Se necesita camarero.",
+    "lv": "Hledá se číšník."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tener que",
+    "meaning": "muset",
+    "example": "Tengo que trabajar. – Musím pracovat."
+   },
+   {
+    "word": "hacer falta",
+    "meaning": "být potřeba",
+    "example": "Hace falta más tiempo. – Je potřeba víc času."
+   },
+   {
+    "word": "querer",
+    "meaning": "chtít",
+    "example": "Quiero un café. – Chci kávu."
+   }
+  ],
+  "tip": [
+   "Potřebuji → (yo) necesito; potřebuješ → necesitas.",
+   "Povinnost něco udělat – častěji tener que."
+  ],
+  "important": [
+   "Neříkej Me necesita agua; správně je Necesito agua.",
+   "Když to udělá jiný člověk – que + subjuntivo: Necesito que vengas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "necesitar",
+      "Necesito"
+     ],
+     "purple": [
+      "potřebovat",
+      "potřebuji"
+     ]
+    },
+    {
+     "blue": [
+      "necesitar",
+      "Necesito"
+     ]
+    },
+    {
+     "blue": [
+      "necesito"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Necesito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Potřebuji"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Necesitas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Potřebuješ"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Necesitamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Potřebujeme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Necesito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Potřebuji"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "necesita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hledá se"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tener que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "muset"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacer falta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "být potřeba"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "querer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "chtít"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "necesitas",
+      "necesito"
+     ],
+     "purple": [
+      "Potřebuji",
+      "potřebuješ"
+     ]
+    },
+    {
+     "blue": [
+      "tener que"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "necesita",
+      "Necesito"
+     ]
+    },
+    {
+     "blue": [
+      "Necesito"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:109",
+  "level": "A1",
+  "de": "Brief",
+  "es": "la carta",
+  "type": "FALSE",
+  "translation": "dopis",
+  "forms": [
+   "carta",
+   "cartas"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: la carta znamená dopis. Slovo připomíná české „karta“, ale platební karta nebo pohlednice je španělsky obvykle la tarjeta a zeměpisnou mapu označuje el mapa.",
+   "V restauraci je la carta jídelní lístek a ve hře hrací karta: jugar a las cartas.",
+   "Rod: la carta, v množném čísle las cartas."
+  ],
+  "examples": [
+   {
+    "es": "Te escribo una carta.",
+    "lv": "Píšu ti dopis."
+   },
+   {
+    "es": "Ha llegado una carta para ti.",
+    "lv": "Přišel ti dopis."
+   },
+   {
+    "es": "¿Nos trae la carta, por favor?",
+    "lv": "Přinesete nám jídelní lístek, prosím?"
+   },
+   {
+    "es": "Jugamos a las cartas.",
+    "lv": "Hrajeme karty."
+   },
+   {
+    "es": "Mándame una tarjeta desde Italia.",
+    "lv": "Pošli mi pohled z Itálie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tarjeta",
+    "meaning": "karta (platební), pohlednice",
+    "example": "¿Puedo pagar con tarjeta? – Můžu platit kartou?"
+   },
+   {
+    "word": "el mapa",
+    "meaning": "mapa (zeměpisná)",
+    "example": "Busco la calle en el mapa. – Hledám ulici na mapě."
+   },
+   {
+    "word": "el correo",
+    "meaning": "pošta; e-mail",
+    "example": "Te mando un correo. – Pošlu ti e-mail."
+   }
+  ],
+  "tip": [
+   "Dopis – carta, platební karta – tarjeta, cesty na mapě – mapa.",
+   "V restauraci řekni la carta, když chceš vidět jídelní lístek."
+  ],
+  "important": [
+   "Nepoužívej carta, když jde o platební kartu nebo o zeměpisnou mapu.",
+   "Slovo el mapa je mužského rodu, i když končí na -a."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la tarjeta",
+      "la carta",
+      "el mapa",
+      "tarjeta",
+      "carta",
+      "mapa"
+     ],
+     "purple": [
+      "dopis",
+      "karta",
+      "pohlednice",
+      "mapu"
+     ]
+    },
+    {
+     "blue": [
+      "la carta",
+      "cartas",
+      "carta"
+     ],
+     "purple": [
+      "jídelní lístek",
+      "hrací karta"
+     ]
+    },
+    {
+     "blue": [
+      "la carta",
+      "cartas",
+      "carta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dopis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dopis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la carta",
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jídelní lístek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cartas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "karty"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tarjeta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pohled"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "karta (platební), pohlednice"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mapa (zeměpisná)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el correo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pošta; e-mail"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tarjeta",
+      "carta",
+      "mapa"
+     ],
+     "purple": [
+      "Dopis",
+      "karta",
+      "mapě"
+     ]
+    },
+    {
+     "blue": [
+      "la carta",
+      "carta"
+     ],
+     "purple": [
+      "jídelní lístek"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "carta"
+     ],
+     "purple": [
+      "kartu",
+      "mapu"
+     ]
+    },
+    {
+     "blue": [
+      "el mapa",
+      "mapa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:111",
+  "level": "A1",
+  "de": "bringen",
+  "es": "traer",
+  "type": "IRREG",
+  "translation": "přinést; přivézt",
+  "forms": [
+   "traer",
+   "traigo",
+   "traes",
+   "trae",
+   "traje",
+   "trajo",
+   "traído",
+   "traiga",
+   "trae"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: traer znamená přinést nebo přivézt – sem, k mluvčímu. Odnést jinam je llevar.",
+   "Tvary: yo traigo (ostatní tvary v čase presente jsou pravidelné: traes, trae…), v čase indefinido traje, trajo, trajeron; participio traído; subjuntivo que traiga.",
+   "V restauraci: ¿Me trae la cuenta? – Přinesete mi účet?"
+  ],
+  "examples": [
+   {
+    "es": "¿Me traes un vaso de agua?",
+    "lv": "Přineseš mi sklenici vody?"
+   },
+   {
+    "es": "Traigo pan para la cena.",
+    "lv": "Přinesu chleba k večeři."
+   },
+   {
+    "es": "Ayer mi padre me trajo un regalo.",
+    "lv": "Včera mi táta přinesl dárek."
+   },
+   {
+    "es": "¿Nos trae la cuenta, por favor?",
+    "lv": "Přinesete nám účet, prosím?"
+   },
+   {
+    "es": "Lleva estos libros a la biblioteca.",
+    "lv": "Odnes tyhle knihy do knihovny."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llevar",
+    "meaning": "odnést, odvézt; vzít s sebou",
+    "example": "Te llevo al aeropuerto. – Odvezu tě na letiště."
+   },
+   {
+    "word": "venir",
+    "meaning": "přijít (sem)",
+    "example": "Ven aquí. – Pojď sem."
+   },
+   {
+    "word": "dar",
+    "meaning": "dát",
+    "example": "Dame la mano. – Dej mi ruku."
+   }
+  ],
+  "tip": [
+   "Ke mně – traer; ode mě pryč – llevar.",
+   "Zapamatuj si yo traigo, yo traje."
+  ],
+  "important": [
+   "Neříkej trayo ani traí; správně je traigo, traje.",
+   "V čase indefinido ve 3. osobě množného čísla – trajeron, ne trajieron."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llevar",
+      "traer"
+     ],
+     "purple": [
+      "přinést",
+      "přivézt",
+      "Odnést"
+     ]
+    },
+    {
+     "blue": [
+      "traigo",
+      "traiga",
+      "traído",
+      "traes",
+      "trajo",
+      "traje",
+      "trae"
+     ]
+    },
+    {
+     "blue": [
+      "trae"
+     ],
+     "purple": [
+      "Přinesete"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "traes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Přineseš"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Traigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Přinesu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "přinesl"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trae"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Přinesete"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Odnes"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llevar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "odnést, odvézt; vzít s sebou"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "venir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "přijít (sem)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dát"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "llevar",
+      "traer"
+     ]
+    },
+    {
+     "blue": [
+      "traigo",
+      "traje"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "traigo",
+      "traje"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:126",
+  "level": "A1",
+  "de": "da",
+  "es": "ahí",
+  "type": "DE",
+  "translation": "tam",
+  "forms": [
+   "ahí",
+   "aquí",
+   "allí"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: ahí znamená tam – blízko posluchače nebo kousek od mluvčího: Ponlo ahí.",
+   "Španělština rozlišuje tři místa: aquí (tady, u mě), ahí (tam, u tebe, nedaleko), allí (tam, daleko).",
+   "Čárka nad í je povinná: ahí. Bez ní je ay citoslovce a hay – „je, existuje“."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué tienes ahí?",
+    "lv": "Co tam máš?"
+   },
+   {
+    "es": "Deja la maleta ahí.",
+    "lv": "Nech kufr tam."
+   },
+   {
+    "es": "Ven aquí, por favor.",
+    "lv": "Pojď sem, prosím."
+   },
+   {
+    "es": "Mis abuelos viven allí, en el pueblo.",
+    "lv": "Moji prarodiče bydlí tam, na vesnici."
+   },
+   {
+    "es": "Ahí está el autobús.",
+    "lv": "Tamhle je autobus."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "aquí",
+    "meaning": "tady, zde",
+    "example": "Estoy aquí. – Jsem tady."
+   },
+   {
+    "word": "allí",
+    "meaning": "tam (daleko)",
+    "example": "Allí hay un castillo. – Tam je hrad."
+   },
+   {
+    "word": "hay",
+    "meaning": "je, nachází se",
+    "example": "Hay un bar cerca. – Nedaleko je bar."
+   }
+  ],
+  "tip": [
+   "aquí – já, ahí – ty, allí – daleko.",
+   "Podobně je to s este, ese, aquel (tento, ten, tamten)."
+  ],
+  "important": [
+   "Nepleť si ahí (tam), hay (je) a ay (ach!) – výslovnost je podobná, význam jiný.",
+   "Nepiš ahi bez čárky."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ahí"
+     ],
+     "purple": [
+      "tam"
+     ]
+    },
+    {
+     "blue": [
+      "allí",
+      "aquí",
+      "ahí"
+     ],
+     "purple": [
+      "tam",
+      "tady"
+     ]
+    },
+    {
+     "blue": [
+      "ahí",
+      "hay"
+     ],
+     "purple": [
+      "existuje"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ahí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ahí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aquí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "allí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ahí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tamhle"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "aquí"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tady, zde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "allí"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tam (daleko)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hay"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "je, nachází se"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "allí",
+      "aquí",
+      "ahí"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "ahí",
+      "hay"
+     ],
+     "purple": [
+      "tam"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:127",
+  "level": "A1",
+  "de": "danken",
+  "es": "agradecer",
+  "type": "IRREG",
+  "translation": "děkovat; být vděčný",
+  "forms": [
+   "agradecer",
+   "agradezco",
+   "agradece",
+   "agradecemos",
+   "agradezca"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: agradecer znamená děkovat nebo být za něco vděčný. V běžné řeči se prostě říká gracias.",
+   "Tvary: yo agradezco (c → zc jen v 1. osobě), tú agradeces, él agradece; subjuntivo que agradezca. Ostatní časy jsou pravidelné: agradecí, agradecido.",
+   "To, za co děkuješ, se připojuje bez předložky: Te agradezco la ayuda (děkuji ti za pomoc)."
+  ],
+  "examples": [
+   {
+    "es": "Te agradezco mucho la ayuda.",
+    "lv": "Moc ti děkuji za pomoc."
+   },
+   {
+    "es": "Le agradecemos su visita.",
+    "lv": "Děkujeme vám za návštěvu."
+   },
+   {
+    "es": "Gracias por todo.",
+    "lv": "Díky za všechno."
+   },
+   {
+    "es": "Se agradece la información.",
+    "lv": "Za informaci děkujeme."
+   },
+   {
+    "es": "Te lo agradezco.",
+    "lv": "Jsem ti vděčný."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "gracias",
+    "meaning": "díky, děkuji",
+    "example": "Muchas gracias. – Moc děkuji."
+   },
+   {
+    "word": "dar las gracias",
+    "meaning": "poděkovat",
+    "example": "Quiero darte las gracias. – Chci ti poděkovat."
+   },
+   {
+    "word": "agradecido",
+    "meaning": "vděčný",
+    "example": "Estoy muy agradecido. – Jsem moc vděčný."
+   }
+  ],
+  "tip": [
+   "Gracias por + podstatné jméno, ale agradecer + podstatné jméno bez předložky.",
+   "Zapamatuj si yo agradezco se zc."
+  ],
+  "important": [
+   "Ve Španělsku se říká Te agradezco la ayuda; agradecer por la ayuda se častěji slyší v Latinské Americe (RAE DPD).",
+   "Po agradecer que následuje subjuntivo: Agradezco que vengas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "agradecer",
+      "gracias"
+     ],
+     "purple": [
+      "děkovat",
+      "vděčný"
+     ]
+    },
+    {
+     "blue": [
+      "agradecido",
+      "agradezco",
+      "agradezca",
+      "agradece"
+     ]
+    },
+    {
+     "blue": [
+      "agradezco"
+     ],
+     "purple": [
+      "děkuješ",
+      "děkuji"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "agradezco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "děkuji"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agradecemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Děkujeme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Gracias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Díky"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agradece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "děkujeme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agradezco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vděčný"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "gracias"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "díky, děkuji"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dar las gracias"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poděkovat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "agradecido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vděčný"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "agradecer",
+      "Gracias"
+     ]
+    },
+    {
+     "blue": [
+      "agradezco"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "agradecer",
+      "agradezco"
+     ]
+    },
+    {
+     "blue": [
+      "agradecer",
+      "Agradezco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:129",
+  "level": "A1",
+  "de": "das",
+  "es": "lo",
+  "type": "DE",
+  "translation": "(střední rod: lo bueno – to dobré); ho; to",
+  "forms": [
+   "lo",
+   "lo que"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: lo je slovo středního rodu – španělská podstatná jména střední rod nemají, ale lo mění přídavné jméno nebo část věty v pojem: lo bueno (to dobré), lo importante (to hlavní).",
+   "Výraz lo que znamená to, co: Lo que dices es verdad.",
+   "Slovo lo je také zájmeno „ho, to“ (mužský rod) před slovesem: Lo veo (vidím ho), No lo sé (nevím to)."
+  ],
+  "examples": [
+   {
+    "es": "Lo importante es la salud.",
+    "lv": "Hlavní je zdraví."
+   },
+   {
+    "es": "Lo mejor del viaje fue la comida.",
+    "lv": "To nejlepší na cestě bylo jídlo."
+   },
+   {
+    "es": "No entiendo lo que dices.",
+    "lv": "Nerozumím tomu, co říkáš."
+   },
+   {
+    "es": "¿El libro? Lo tengo yo.",
+    "lv": "Kniha? Tu mám u sebe."
+   },
+   {
+    "es": "No lo sé.",
+    "lv": "To nevím."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el",
+    "meaning": "určitý člen mužského rodu",
+    "example": "El libro es bueno. – Kniha je dobrá."
+   },
+   {
+    "word": "la",
+    "meaning": "určitý člen ženského rodu; ji",
+    "example": "La veo. – Vidím ji."
+   },
+   {
+    "word": "esto",
+    "meaning": "tohle, to (střední rod)",
+    "example": "¿Qué es esto? – Co je tohle?"
+   }
+  ],
+  "tip": [
+   "lo + přídavné jméno = „to …“: lo nuevo – to nové.",
+   "Výraz lo que = to, co: Haz lo que quieras."
+  ],
+  "important": [
+   "Slovo lo nikdy nestojí před podstatným jménem: el libro, ne lo libro.",
+   "Jako zájmeno stojí lo před slovesem: Lo compro, ne Compro lo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lo"
+     ],
+     "purple": [
+      "to dobré",
+      "to hlavní"
+     ]
+    },
+    {
+     "blue": [
+      "lo que",
+      "Lo que",
+      "que",
+      "lo",
+      "Lo"
+     ],
+     "purple": [
+      "to, co"
+     ]
+    },
+    {
+     "blue": [
+      "lo",
+      "Lo"
+     ],
+     "purple": [
+      "ho",
+      "to"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hlavní"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "To nejlepší"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lo que",
+       "que",
+       "lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tomu, co"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "To"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "určitý člen mužského rodu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "určitý člen ženského rodu; ji"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "esto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tohle, to (střední rod)"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "lo"
+     ],
+     "purple": [
+      "to"
+     ]
+    },
+    {
+     "blue": [
+      "lo que",
+      "que",
+      "lo"
+     ],
+     "purple": [
+      "to, co"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "lo",
+      "el"
+     ]
+    },
+    {
+     "blue": [
+      "lo",
+      "Lo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:130",
+  "level": "A1",
+  "de": "dass",
+  "es": "que",
+  "type": "ACCENT",
+  "translation": "že; který; co",
+  "forms": [
+   "que",
+   "qué"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: que bez čárky znamená že (spojka) nebo který, co (spojuje věty): Creo que viene. El chico que canta.",
+   "Tvar qué s čárkou je tázací nebo zvolací slovo: ¿Qué quieres? ¡Qué bonito!",
+   "Čárka se píše i v nepřímé otázce: No sé qué hacer (nevím, co dělat)."
+  ],
+  "examples": [
+   {
+    "es": "Creo que tienes razón.",
+    "lv": "Myslím, že máš pravdu."
+   },
+   {
+    "es": "El chico que canta es mi hermano.",
+    "lv": "Kluk, který zpívá, je můj bratr."
+   },
+   {
+    "es": "¿Qué hora es?",
+    "lv": "Kolik je hodin?"
+   },
+   {
+    "es": "¡Qué calor hace hoy!",
+    "lv": "Jaké je dnes horko!"
+   },
+   {
+    "es": "No sé qué decir.",
+    "lv": "Nevím, co říct."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "qué",
+    "meaning": "co? jaký?",
+    "example": "¿Qué haces? – Co děláš?"
+   },
+   {
+    "word": "porque",
+    "meaning": "protože",
+    "example": "Como porque tengo hambre. – Jím, protože mám hlad."
+   },
+   {
+    "word": "quien",
+    "meaning": "kdo, který (o osobě)",
+    "example": "Ella es quien me ayudó. – Ona je ta, která mi pomohla."
+   }
+  ],
+  "tip": [
+   "Otázka nebo zvolání – qué; spojuje věty – que.",
+   "Test: když se můžeš zeptat „co?“, piš čárku."
+  ],
+  "important": [
+   "Nepiš Creo qué viene – spojka se píše bez čárky.",
+   "Spojku que nelze vynechat, stejně jako české „že“: Dice que viene, ne Dice viene."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "que"
+     ],
+     "purple": [
+      "že",
+      "který",
+      "co"
+     ]
+    },
+    {
+     "blue": [
+      "qué",
+      "Qué"
+     ]
+    },
+    {
+     "blue": [
+      "qué"
+     ],
+     "purple": [
+      "co"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "že"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "který"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kolik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jaké"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "co"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "qué"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "co? jaký?"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "porque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "protože"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kdo, který (o osobě)"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "que",
+      "qué"
+     ]
+    },
+    {
+     "purple": [
+      "co"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "qué"
+     ]
+    },
+    {
+     "blue": [
+      "que"
+     ],
+     "purple": [
+      "že"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:132",
+  "level": "A1",
+  "de": "dein",
+  "es": "tu",
+  "type": "ACCENT",
+  "translation": "tvůj",
+  "forms": [
+   "tu",
+   "tus",
+   "tuyo"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: tu bez čárky znamená tvůj, tvoje. Tvar tú s čárkou je zájmeno „ty“.",
+   "Tvary: tu (jednotné číslo), tus (množné číslo): tu libro, tus libros. Podle rodu se nemění: tu casa, tu coche.",
+   "Slovo tu stojí před podstatným jménem bez členu. Za podstatným jménem nebo samostatně se používá tuyo, tuya: ¿Es tuyo?"
+  ],
+  "examples": [
+   {
+    "es": "¿Dónde está tu coche?",
+    "lv": "Kde je tvoje auto?"
+   },
+   {
+    "es": "Tus amigos son muy simpáticos.",
+    "lv": "Tvoji přátelé jsou moc milí."
+   },
+   {
+    "es": "Tú y tu hermana.",
+    "lv": "Ty a tvoje sestra."
+   },
+   {
+    "es": "¿Es tuyo este libro?",
+    "lv": "Je tahle kniha tvoje?"
+   },
+   {
+    "es": "Me gusta tu casa.",
+    "lv": "Líbí se mi tvůj dům."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tú",
+    "meaning": "ty (zájmeno)",
+    "example": "Tú eres mi amigo. – Ty jsi můj přítel."
+   },
+   {
+    "word": "su",
+    "meaning": "jeho, její; váš (zdvořile)",
+    "example": "Su casa es grande. – Jeho dům je velký."
+   },
+   {
+    "word": "vuestro",
+    "meaning": "váš (více lidem)",
+    "example": "Vuestra casa es bonita. – Váš dům je krásný."
+   }
+  ],
+  "tip": [
+   "S čárkou – osoba: tú (ty). Bez čárky – přivlastnění: tu (tvůj).",
+   "V množném čísle se přidává -s: tus padres."
+  ],
+  "important": [
+   "Před tu nedávej člen: tu libro, ne el tu libro.",
+   "V psaní je čárka povinná, protože mění význam."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tu",
+      "tú"
+     ],
+     "purple": [
+      "tvůj",
+      "tvoje",
+      "ty"
+     ]
+    },
+    {
+     "blue": [
+      "tus",
+      "tu"
+     ]
+    },
+    {
+     "blue": [
+      "tuyo",
+      "tu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tu"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tvoje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tus"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tvoji"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tu"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tvoje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tuyo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tvoje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tu"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tvůj"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ty (zájmeno)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "su"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jeho, její; váš (zdvořile)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vuestro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "váš (více lidem)"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tu",
+      "tú"
+     ],
+     "purple": [
+      "tvůj",
+      "ty"
+     ]
+    },
+    {
+     "blue": [
+      "tus"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tu"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:133",
+  "level": "A1",
+  "de": "denken",
+  "es": "pensar",
+  "type": "IRREG",
+  "translation": "myslet; přemýšlet",
+  "forms": [
+   "pensar",
+   "pienso",
+   "piensas",
+   "pensamos",
+   "piense",
+   "pienses"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: pensar znamená myslet. V čase presente se přízvučné e mění na ie: pienso, piensas, piensa, piensan; tvary pro nosotros a vosotros zůstávají beze změny: pensamos, pensáis.",
+   "V ostatních časech ke změně nedochází: pensé, pensaba, pensaré, participio pensado. Subjuntivo: que piense.",
+   "Vazba pensar en znamená myslet na někoho nebo na něco; ¿Qué piensas de…? je otázka na názor; pensar + infinitiv znamená plánovat: Pienso viajar en verano."
+  ],
+  "examples": [
+   {
+    "es": "Pienso en ti.",
+    "lv": "Myslím na tebe."
+   },
+   {
+    "es": "¿Qué piensas de esta película?",
+    "lv": "Co si myslíš o tomhle filmu?"
+   },
+   {
+    "es": "Pensamos que es una buena idea.",
+    "lv": "Myslíme si, že je to dobrý nápad."
+   },
+   {
+    "es": "Pienso ir a Sevilla en verano.",
+    "lv": "V létě plánuji jet do Sevilly."
+   },
+   {
+    "es": "No lo pienses más.",
+    "lv": "Už o tom nepřemýšlej."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "creer",
+    "meaning": "myslet si; věřit",
+    "example": "Creo que tienes razón. – Myslím, že máš pravdu."
+   },
+   {
+    "word": "opinar",
+    "meaning": "mít názor",
+    "example": "¿Tú qué opinas? – Co si o tom myslíš ty?"
+   },
+   {
+    "word": "recordar",
+    "meaning": "pamatovat si",
+    "example": "No recuerdo su nombre. – Nepamatuji si jeho jméno."
+   }
+  ],
+  "tip": [
+   "Změna e → ie jen tehdy, když je e přízvučné: pienso, ale pensamos.",
+   "Myslet na někoho – pensar en; názor na něco – pensar de."
+  ],
+  "important": [
+   "Neříkej penso – v 1. osobě je správně pienso.",
+   "Po no pienso que obvykle následuje subjuntivo: No pienso que sea fácil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pensamos",
+      "piensas",
+      "pensar",
+      "pienso"
+     ],
+     "purple": [
+      "myslet"
+     ]
+    },
+    {
+     "blue": [
+      "piense"
+     ]
+    },
+    {
+     "blue": [
+      "piensas",
+      "pensar",
+      "Pienso"
+     ],
+     "purple": [
+      "myslet",
+      "plánovat"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Pienso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Myslím"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "piensas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "myslíš"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pensamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Myslíme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pienso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plánuji"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pienses"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nepřemýšlej"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "creer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "myslet si; věřit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "opinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mít názor"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recordar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pamatovat si"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pensamos",
+      "pienso"
+     ]
+    },
+    {
+     "blue": [
+      "pensar"
+     ],
+     "purple": [
+      "Myslet"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pienso"
+     ]
+    },
+    {
+     "blue": [
+      "pienso"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:134",
+  "level": "A1",
+  "de": "der",
+  "es": "el",
+  "type": "ACCENT",
+  "translation": "určitý člen mužského rodu",
+  "forms": [
+   "el",
+   "él",
+   "los",
+   "al",
+   "del"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: el je určitý člen mužského rodu v jednotném čísle: el libro, el perro. V množném čísle – los.",
+   "Tvar él s čárkou je zájmeno „on“: Él es mi hermano.",
+   "Člen el se slučuje s předložkami a, de: a + el = al, de + el = del. S él ke sloučení nedochází: de él (jeho)."
+  ],
+  "examples": [
+   {
+    "es": "El perro está en el jardín.",
+    "lv": "Pes je na zahradě."
+   },
+   {
+    "es": "Él vive en Madrid.",
+    "lv": "On bydlí v Madridu."
+   },
+   {
+    "es": "Voy al cine con él.",
+    "lv": "Jdu s ním do kina."
+   },
+   {
+    "es": "Los niños juegan en el parque.",
+    "lv": "Děti si hrají v parku."
+   },
+   {
+    "es": "Vengo del trabajo.",
+    "lv": "Jdu z práce."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "él",
+    "meaning": "on",
+    "example": "Él no lo sabe. – On to neví."
+   },
+   {
+    "word": "la",
+    "meaning": "určitý člen ženského rodu",
+    "example": "La casa es nueva. – Dům je nový."
+   },
+   {
+    "word": "un",
+    "meaning": "neurčitý člen",
+    "example": "Tengo un perro. – Mám psa."
+   }
+  ],
+  "tip": [
+   "S čárkou – osoba (él, on); bez čárky – člen (el).",
+   "Zapamatuj si: al = a + el, del = de + el."
+  ],
+  "important": [
+   "Nepiš a el ani de el, pokud jde o člen; správně je al, del.",
+   "Některá podstatná jména ženského rodu mají el: el agua, el aula."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "los",
+      "el"
+     ],
+     "purple": [
+      "určitý člen mužského rodu"
+     ]
+    },
+    {
+     "blue": [
+      "él",
+      "Él"
+     ],
+     "purple": [
+      "on"
+     ]
+    },
+    {
+     "blue": [
+      "del",
+      "al",
+      "él",
+      "el"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "El",
+       "el"
+      ]
+     },
+     "lv": {
+      "none": true
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Él"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "On"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "él",
+       "al"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s ním"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Los",
+       "el"
+      ]
+     },
+     "lv": {
+      "none": true
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "z práce"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "él"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "on"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "určitý člen ženského rodu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "un"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "neurčitý člen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "él",
+      "el"
+     ],
+     "purple": [
+      "on"
+     ]
+    },
+    {
+     "blue": [
+      "del",
+      "al",
+      "el"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "del",
+      "al",
+      "el"
+     ]
+    },
+    {
+     "blue": [
+      "el"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:137",
+  "level": "A1",
+  "de": "die",
+  "es": "la",
+  "type": "DE",
+  "translation": "ženský určitý člen",
+  "forms": [
+   "la",
+   "las"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: la je určitý člen ženského rodu v jednotném čísle: la casa, la mesa. V množném čísle – las.",
+   "Člen la se s předložkou a ani s de neslučuje: a la playa, de la casa.",
+   "Slovo la je také zájmeno „ji“ (ženský rod): La veo – vidím ji."
+  ],
+  "examples": [
+   {
+    "es": "La casa es muy grande.",
+    "lv": "Dům je velmi velký."
+   },
+   {
+    "es": "Las chicas hablan español.",
+    "lv": "Dívky mluví španělsky."
+   },
+   {
+    "es": "Vamos a la playa.",
+    "lv": "Jdeme na pláž."
+   },
+   {
+    "es": "¿Conoces a Marta? —Sí, la conozco.",
+    "lv": "Znáš Martu? — Ano, znám ji."
+   },
+   {
+    "es": "¿La llave? No la encuentro.",
+    "lv": "Klíč? Nemůžu ho najít."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el",
+    "meaning": "určitý člen mužského rodu",
+    "example": "El coche es rojo. – Auto je červené."
+   },
+   {
+    "word": "una",
+    "meaning": "neurčitý člen (ženský rod)",
+    "example": "Tengo una pregunta. – Mám otázku."
+   },
+   {
+    "word": "lo",
+    "meaning": "člen středního rodu; ho (mužský rod)",
+    "example": "Lo veo. – Vidím ho."
+   }
+  ],
+  "tip": [
+   "Podstatná jména se uč spolu se členem: la mano, el día.",
+   "Slova na -ción, -dad jsou obvykle ženského rodu: la canción, la ciudad."
+  ],
+  "important": [
+   "Rod ve španělštině a v češtině se ne vždy shoduje: la leche, ale české mléko je středního rodu.",
+   "Před přízvučným a- se v jednotném čísle používá el: el agua (ale las aguas)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "las",
+      "la"
+     ],
+     "purple": [
+      "určitý člen ženského rodu"
+     ]
+    },
+    {
+     "blue": [
+      "la"
+     ]
+    },
+    {
+     "blue": [
+      "la",
+      "La"
+     ],
+     "purple": [
+      "ji"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "La"
+      ]
+     },
+     "lv": {
+      "none": true
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Las"
+      ]
+     },
+     "lv": {
+      "none": true
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la"
+      ]
+     },
+     "lv": {
+      "none": true
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ji"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La",
+       "la"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ho"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "určitý člen mužského rodu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "una"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "neurčitý člen (ženský rod)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "člen středního rodu",
+       "ho"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "la"
+     ]
+    },
+    {
+     "blue": [
+      "la"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la"
+     ]
+    },
+    {
+     "blue": [
+      "las",
+      "el"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:139",
+  "level": "A1",
+  "de": "dieser",
+  "es": "este",
+  "type": "DE",
+  "translation": "tento; tenhle",
+  "forms": [
+   "este",
+   "esta",
+   "estos",
+   "estas",
+   "esto"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: este znamená tento, tenhle – něco blízko mluvčího: este libro.",
+   "Tvary: este, esta, estos, estas. Střední tvar esto odkazuje na něco nepojmenovaného: ¿Qué es esto?",
+   "Španělština má tři stupně: este (tento, u mě), ese (ten, u tebe), aquel (tamten, daleko)."
+  ],
+  "examples": [
+   {
+    "es": "Este libro es muy interesante.",
+    "lv": "Tahle kniha je velmi zajímavá."
+   },
+   {
+    "es": "Esta semana tengo mucho trabajo.",
+    "lv": "Tento týden mám hodně práce."
+   },
+   {
+    "es": "¿Qué es esto?",
+    "lv": "Co je tohle?"
+   },
+   {
+    "es": "Estos zapatos son nuevos.",
+    "lv": "Tyhle boty jsou nové."
+   },
+   {
+    "es": "Me quedo con este.",
+    "lv": "Vezmu si tenhle."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ese",
+    "meaning": "ten (nedaleko)",
+    "example": "¿Me das ese vaso? – Podáš mi tu sklenici?"
+   },
+   {
+    "word": "aquel",
+    "meaning": "tamten (daleko)",
+    "example": "Aquel edificio es antiguo. – Tamta budova je stará."
+   },
+   {
+    "word": "esto",
+    "meaning": "tohle (střední rod)",
+    "example": "Esto es para ti. – Tohle je pro tebe."
+   }
+  ],
+  "tip": [
+   "aquí – este, ahí – ese, allí – aquel.",
+   "U časových výrazů: esta mañana (dnes ráno), este año (letos)."
+  ],
+  "important": [
+   "Tvar esto nikdy nestojí před podstatným jménem: este libro, ne esto libro.",
+   "Od roku 2010 se este bez podstatného jména píše bez čárky: Quiero este."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "este"
+     ],
+     "purple": [
+      "tento",
+      "tenhle"
+     ]
+    },
+    {
+     "blue": [
+      "estas",
+      "estos",
+      "este",
+      "esta",
+      "esto"
+     ]
+    },
+    {
+     "blue": [
+      "aquel",
+      "este",
+      "ese"
+     ],
+     "purple": [
+      "tento",
+      "ten",
+      "tamten"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Este"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tahle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Esta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tento"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "esto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tohle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tyhle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "este"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tenhle"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ese"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ten (nedaleko)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aquel"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tamten (daleko)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "esto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tohle (střední rod)"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aquel",
+      "este",
+      "ese"
+     ]
+    },
+    {
+     "blue": [
+      "este",
+      "esta"
+     ],
+     "purple": [
+      "dnes ráno",
+      "letos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "este",
+      "esto"
+     ]
+    },
+    {
+     "blue": [
+      "este"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:149",
+  "level": "A1",
+  "de": "du",
+  "es": "tú",
+  "type": "ACCENT",
+  "translation": "ty",
+  "forms": [
+   "tú",
+   "tu",
+   "te",
+   "ti",
+   "contigo"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: tú znamená ty. Čárka ho odlišuje od tu (tvůj).",
+   "Ve španělštině se zájmeno často vynechává, protože osobu ukazuje koncovka slovesa: ¿Hablas español? Tvar tú se používá pro důraz nebo kontrast: Tú tienes razón.",
+   "Další tvary: te (tě, tobě), ti (po předložce: para ti), contigo (s tebou)."
+  ],
+  "examples": [
+   {
+    "es": "¿Tú eres Ana?",
+    "lv": "Ty jsi Ana?"
+   },
+   {
+    "es": "¿De dónde eres?",
+    "lv": "Odkud jsi?"
+   },
+   {
+    "es": "Yo trabajo y tú estudias.",
+    "lv": "Já pracuji a ty studuješ."
+   },
+   {
+    "es": "Este regalo es para ti.",
+    "lv": "Tenhle dárek je pro tebe."
+   },
+   {
+    "es": "¿Puedo ir contigo?",
+    "lv": "Můžu jít s tebou?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tu",
+    "meaning": "tvůj, tvoje",
+    "example": "Tu casa es bonita. – Tvůj dům je krásný."
+   },
+   {
+    "word": "usted",
+    "meaning": "vy (zdvořile)",
+    "example": "¿Usted es el médico? – Vy jste lékař?"
+   },
+   {
+    "word": "vosotros",
+    "meaning": "vy (více lidem)",
+    "example": "¿Vosotros venís? – Vy přijdete?"
+   }
+  ],
+  "tip": [
+   "tú (ty) – s čárkou; tu (tvůj) – bez ní.",
+   "Ve Španělsku se tú používá velmi široce, i s neznámými mladými lidmi a s kolegy."
+  ],
+  "important": [
+   "Po předložce se říká ti: para ti, sin ti; „s tebou“ je contigo.",
+   "Tvar ti se píše bez čárky."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tu",
+      "tú"
+     ],
+     "purple": [
+      "ty",
+      "tvůj"
+     ]
+    },
+    {
+     "blue": [
+      "tú",
+      "Tú"
+     ]
+    },
+    {
+     "blue": [
+      "contigo",
+      "ti",
+      "te"
+     ],
+     "purple": [
+      "tě",
+      "tobě",
+      "s tebou"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Tú"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ty"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "tú"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ty"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ti"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pro tebe"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s tebou"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tu"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tvůj, tvoje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "usted"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vy (zdvořile)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vosotros"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vy (více lidem)"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tu",
+      "tú"
+     ],
+     "purple": [
+      "ty",
+      "tvůj"
+     ]
+    },
+    {
+     "blue": [
+      "tú"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "contigo",
+      "ti"
+     ],
+     "purple": [
+      "s tebou"
+     ]
+    },
+    {
+     "blue": [
+      "ti"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:150",
+  "level": "A1",
+  "de": "dürfen",
+  "es": "poder",
+  "type": "IRREG",
+  "translation": "smět; moci",
+  "forms": [
+   "poder",
+   "puedo",
+   "puedes",
+   "puede",
+   "podemos",
+   "pude",
+   "podré",
+   "pueda"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: poder znamená moci i smět – schopnost i svolení: ¿Puedo entrar? (Smím dál?)",
+   "V čase presente o → ue: puedo, puedes, puede, pueden; ale podemos, podéis. V čase indefinido pude, pudo; v čase futuro podré; subjuntivo que pueda.",
+   "Zákaz se vyjadřuje pomocí no se puede (nesmí se): Aquí no se puede fumar."
+  ],
+  "examples": [
+   {
+    "es": "¿Puedo abrir la ventana?",
+    "lv": "Můžu otevřít okno?"
+   },
+   {
+    "es": "No puedo ir mañana.",
+    "lv": "Zítra nemůžu přijít."
+   },
+   {
+    "es": "Aquí no se puede aparcar.",
+    "lv": "Tady se nesmí parkovat."
+   },
+   {
+    "es": "Ayer no pude dormir.",
+    "lv": "Včera jsem nemohl usnout."
+   },
+   {
+    "es": "¿Podemos hablar un momento?",
+    "lv": "Můžeme si chvíli promluvit?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "saber",
+    "meaning": "umět",
+    "example": "Sé conducir. – Umím řídit."
+   },
+   {
+    "word": "deber",
+    "meaning": "muset (povinnost)",
+    "example": "Debes descansar. – Musíš si odpočinout."
+   },
+   {
+    "word": "permitir",
+    "meaning": "dovolit",
+    "example": "No está permitido fumar. – Kouřit není dovoleno."
+   }
+  ],
+  "tip": [
+   "Svolení a možnost – poder; dovednost – saber.",
+   "Zdvořileji: ¿Podría…? – Mohl bych…?"
+  ],
+  "important": [
+   "Neříkej ¿Sé nadar aquí?, když se ptáš na svolení; správně je ¿Puedo nadar aquí?",
+   "Tvary podemos a podéis jsou beze změny – ue jen v přízvučné slabice."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "poder",
+      "Puedo"
+     ],
+     "purple": [
+      "smět",
+      "moci"
+     ]
+    },
+    {
+     "blue": [
+      "podemos",
+      "puedes",
+      "puede",
+      "puedo",
+      "podré",
+      "pueda",
+      "pude"
+     ]
+    },
+    {
+     "blue": [
+      "puede"
+     ],
+     "purple": [
+      "nesmí se"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Puedo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Můžu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puedo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nemůžu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puede"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se nesmí"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pude"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nemohl"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Podemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Můžeme"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "saber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "umět"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "deber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "muset (povinnost)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "permitir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dovolit"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "poder",
+      "saber"
+     ]
+    },
+    {
+     "blue": [
+      "Podría"
+     ],
+     "purple": [
+      "Mohl bych"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Puedo"
+     ]
+    },
+    {
+     "blue": [
+      "podemos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:154",
+  "level": "A1",
+  "de": "ein",
+  "es": "un",
+  "type": "DE",
+  "translation": "neurčitý člen; jeden",
+  "forms": [
+   "un",
+   "una",
+   "uno",
+   "unos",
+   "unas"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: un je neurčitý člen mužského rodu (nějaký, jeden): un libro. V ženském rodě – una: una casa.",
+   "V množném čísle unos, unas znamenají několik, asi: unos amigos, unos diez euros.",
+   "Při počítání nebo bez podstatného jména se v mužském rodě říká uno: —¿Cuántos? —Uno. Před podstatným jménem – un: un café."
+  ],
+  "examples": [
+   {
+    "es": "Tengo un hermano y una hermana.",
+    "lv": "Mám jednoho bratra a jednu sestru."
+   },
+   {
+    "es": "¿Quieres un café?",
+    "lv": "Dáš si kávu?"
+   },
+   {
+    "es": "Vienen unos amigos a cenar.",
+    "lv": "Na večeři přijde pár přátel."
+   },
+   {
+    "es": "—¿Cuántos billetes? —Uno, por favor.",
+    "lv": "— Kolik jízdenek? — Jednu, prosím."
+   },
+   {
+    "es": "Cuesta unos veinte euros.",
+    "lv": "Stojí to asi dvacet eur."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el",
+    "meaning": "určitý člen",
+    "example": "El libro está aquí. – Kniha je tady."
+   },
+   {
+    "word": "uno",
+    "meaning": "jeden (při počítání)",
+    "example": "Solo quiero uno. – Chci jen jeden."
+   },
+   {
+    "word": "algún",
+    "meaning": "nějaký",
+    "example": "¿Tienes algún problema? – Máš nějaký problém?"
+   }
+  ],
+  "tip": [
+   "un + podstatné jméno mužského rodu, una + podstatné jméno ženského rodu.",
+   "U povolání se po slovese ser člen nepoužívá: Soy médico."
+  ],
+  "important": [
+   "Neříkej uno café; před podstatným jménem – un café.",
+   "Před přízvučným a- se i v ženském rodě říká un: un agua, un aula."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "una",
+      "un"
+     ],
+     "purple": [
+      "neurčitý člen",
+      "jeden",
+      "nějaký"
+     ]
+    },
+    {
+     "blue": [
+      "unas",
+      "unos"
+     ],
+     "purple": [
+      "několik",
+      "asi"
+     ]
+    },
+    {
+     "blue": [
+      "uno",
+      "Uno",
+      "un"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "una",
+       "un"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jednoho",
+       "jednu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "un"
+      ]
+     },
+     "lv": {
+      "none": true
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pár"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Uno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jednu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "asi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "určitý člen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "uno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jeden (při počítání)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "algún"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nějaký"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "una",
+      "un"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "uno",
+      "un"
+     ]
+    },
+    {
+     "blue": [
+      "un"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:157",
+  "level": "A1",
+  "de": "Eis",
+  "es": "el hielo • el helado",
+  "type": "DE",
+  "translation": "led; zmrzlina",
+  "forms": [
+   "hielo",
+   "helado",
+   "helados"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: španělština má dvě slova: el hielo – led (zmrzlá voda), el helado – zmrzlina.",
+   "Obě jsou mužského rodu: el hielo, el helado; v množném čísle los hielos, los helados.",
+   "Slovo helado je také přídavné jméno „ledový, zmrzlý“: Tengo las manos heladas."
+  ],
+  "examples": [
+   {
+    "es": "Un helado de chocolate, por favor.",
+    "lv": "Čokoládovou zmrzlinu, prosím."
+   },
+   {
+    "es": "¿Quieres hielo en el refresco?",
+    "lv": "Chceš do limonády led?"
+   },
+   {
+    "es": "En invierno hay hielo en la calle.",
+    "lv": "V zimě je na ulici led."
+   },
+   {
+    "es": "A los niños les encantan los helados.",
+    "lv": "Děti zbožňují zmrzlinu."
+   },
+   {
+    "es": "El agua está helada.",
+    "lv": "Voda je ledová."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la heladería",
+    "meaning": "zmrzlinárna",
+    "example": "Vamos a la heladería. – Jdeme do zmrzlinárny."
+   },
+   {
+    "word": "frío",
+    "meaning": "studený; zima",
+    "example": "Hace mucho frío. – Je velká zima."
+   },
+   {
+    "word": "congelado",
+    "meaning": "mražený",
+    "example": "Compro pescado congelado. – Kupuji mražené ryby."
+   }
+  ],
+  "tip": [
+   "Led – hielo (s h-, ie); zmrzlina – helado (s h-, e).",
+   "K pití: con hielo – s ledem."
+  ],
+  "important": [
+   "Zmrzlině se neříká hielo: un helado, ne un hielo.",
+   "Písmeno h se ve španělštině nevyslovuje: hielo [jelo], helado [elado]."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el helado",
+      "el hielo",
+      "helado",
+      "hielo"
+     ],
+     "purple": [
+      "led",
+      "zmrzlina"
+     ]
+    },
+    {
+     "blue": [
+      "el helado",
+      "el hielo",
+      "helados",
+      "helado",
+      "hielo"
+     ]
+    },
+    {
+     "blue": [
+      "helado"
+     ],
+     "purple": [
+      "ledový",
+      "zmrzlý"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "helado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zmrzlinu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hielo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "led"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hielo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "led"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "helados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zmrzlinu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "helada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ledová"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la heladería"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zmrzlinárna"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "frío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "studený; zima"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "congelado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mražený"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "helado",
+      "hielo"
+     ],
+     "purple": [
+      "Led",
+      "zmrzlina"
+     ]
+    },
+    {
+     "blue": [
+      "hielo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "helado",
+      "hielo"
+     ],
+     "purple": [
+      "Zmrzlině"
+     ]
+    },
+    {
+     "blue": [
+      "helado",
+      "hielo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:162",
+  "level": "A1",
+  "de": "er",
+  "es": "él",
+  "type": "ACCENT",
+  "translation": "on",
+  "forms": [
+   "él",
+   "el",
+   "lo",
+   "le"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: él s čárkou znamená on. Tvar el bez čárky je člen.",
+   "Ve španělštině se él často vynechává, protože osobu ukazuje sloveso: Vive en Madrid. Zájmeno él se používá pro důraz nebo pro jasnost.",
+   "Po předložce zůstává él: con él, para él. Přímý předmět je lo (ho), nepřímý le (mu)."
+  ],
+  "examples": [
+   {
+    "es": "Él es mi hermano.",
+    "lv": "On je můj bratr."
+   },
+   {
+    "es": "Vive en Sevilla y trabaja en un hotel.",
+    "lv": "Bydlí v Seville a pracuje v hotelu."
+   },
+   {
+    "es": "Voy al cine con él.",
+    "lv": "Jdu s ním do kina."
+   },
+   {
+    "es": "Este regalo es para él.",
+    "lv": "Tenhle dárek je pro něj."
+   },
+   {
+    "es": "No lo conozco.",
+    "lv": "Neznám ho."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el",
+    "meaning": "člen",
+    "example": "El chico es alto. – Kluk je vysoký."
+   },
+   {
+    "word": "ella",
+    "meaning": "ona",
+    "example": "Ella es profesora. – Ona je učitelka."
+   },
+   {
+    "word": "ellos",
+    "meaning": "oni",
+    "example": "Ellos viven aquí. – Oni bydlí tady."
+   }
+  ],
+  "tip": [
+   "S čárkou – osoba (él); bez čárky – člen (el).",
+   "S tvarem él se předložky de ani a neslučují: el libro de él."
+  ],
+  "important": [
+   "Čárka se píše i nad velkým písmenem: Él es…",
+   "Nepiš del, když myslíš „od něj, jeho“; správně je de él."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "él",
+      "el"
+     ],
+     "purple": [
+      "on",
+      "člen"
+     ]
+    },
+    {
+     "blue": [
+      "él"
+     ]
+    },
+    {
+     "blue": [
+      "lo",
+      "él",
+      "le"
+     ],
+     "purple": [
+      "ho",
+      "mu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Él"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "On"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "él"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s ním"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "él"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pro něj"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ho"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "člen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ella"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ona"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ellos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oni"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "él",
+      "el"
+     ],
+     "purple": [
+      "člen"
+     ]
+    },
+    {
+     "blue": [
+      "él",
+      "el"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Él"
+     ]
+    },
+    {
+     "blue": [
+      "él"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:165",
+  "level": "A1",
+  "de": "erst",
+  "es": "solo • primero",
+  "type": "DE",
+  "translation": "jen; nejprve; teprve",
+  "forms": [
+   "solo",
+   "primero",
+   "primer",
+   "sola"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: solo znamená jen (Solo tengo cinco euros), primero znamená nejprve, napřed (Primero comemos).",
+   "„Teprve teď, teprve včera“ (ne dříve) se říká s hasta: No llegó hasta las diez (přišel teprve v deset).",
+   "Slovo solo může být i přídavné jméno „sám“: Vivo solo, Ana vive sola."
+  ],
+  "examples": [
+   {
+    "es": "Solo tengo cinco euros.",
+    "lv": "Mám jen pět eur."
+   },
+   {
+    "es": "Primero estudio y luego salgo.",
+    "lv": "Nejdřív se učím, pak jdu ven."
+   },
+   {
+    "es": "Es mi primer viaje a España.",
+    "lv": "Je to moje první cesta do Španělska."
+   },
+   {
+    "es": "No llegó hasta las once.",
+    "lv": "Přišel teprve v jedenáct."
+   },
+   {
+    "es": "Mi abuela vive sola.",
+    "lv": "Moje babička bydlí sama."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "solamente",
+    "meaning": "jen, jenom (delší tvar)",
+    "example": "Solamente quiero agua. – Chci jenom vodu."
+   },
+   {
+    "word": "luego",
+    "meaning": "potom",
+    "example": "Luego te llamo. – Potom ti zavolám."
+   },
+   {
+    "word": "todavía",
+    "meaning": "ještě, stále",
+    "example": "Todavía no ha llegado. – Ještě nepřišel."
+   }
+  ],
+  "tip": [
+   "Pořadí: primero … luego … al final.",
+   "Před podstatným jménem mužského rodu primero → primer: el primer día."
+  ],
+  "important": [
+   "Od roku 2010 se solo píše bez čárky i ve významu „jen“.",
+   "Neříkej el primero día; správně je el primer día."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "primero",
+      "Primero",
+      "solo",
+      "Solo"
+     ],
+     "purple": [
+      "jen",
+      "nejprve"
+     ]
+    },
+    {
+     "blue": [
+      "hasta"
+     ],
+     "purple": [
+      "Teprve",
+      "teprve"
+     ]
+    },
+    {
+     "blue": [
+      "solo",
+      "sola"
+     ],
+     "purple": [
+      "sám"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Solo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Primero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nejdřív"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "primer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "první"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teprve"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sama"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "solamente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jen, jenom (delší tvar)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "luego"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "potom"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "todavía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ještě, stále"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "primero",
+      "luego"
+     ]
+    },
+    {
+     "blue": [
+      "primero",
+      "primer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "solo"
+     ],
+     "purple": [
+      "jen"
+     ]
+    },
+    {
+     "blue": [
+      "primero",
+      "primer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:167",
+  "level": "A1",
+  "de": "es",
+  "es": "ello",
+  "type": "DE",
+  "translation": "ono; to",
+  "forms": [
+   "ello",
+   "lo",
+   "esto",
+   "eso"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: české „to“ jako podmět se španělsky obvykle vůbec neříká: Es importante (to je důležité), Llueve (prší).",
+   "Když je „to“ předmětem, používá se lo: No lo sé (nevím to). Když na něco ukazuje, používá se esto, eso: Eso es verdad.",
+   "Slovo ello je knižní a obvykle stojí po předložce: por ello (proto), para ello (k tomu účelu)."
+  ],
+  "examples": [
+   {
+    "es": "Es muy fácil.",
+    "lv": "Je to velmi snadné."
+   },
+   {
+    "es": "Hace frío hoy.",
+    "lv": "Dnes je zima."
+   },
+   {
+    "es": "No lo entiendo.",
+    "lv": "Nerozumím tomu."
+   },
+   {
+    "es": "Eso no es verdad.",
+    "lv": "To není pravda."
+   },
+   {
+    "es": "Estaba cansado y por ello no salí.",
+    "lv": "Byl jsem unavený, a proto jsem nešel ven."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "lo",
+    "meaning": "to (předmět)",
+    "example": "Lo sé. – Vím to."
+   },
+   {
+    "word": "eso",
+    "meaning": "to (ukazovací)",
+    "example": "¿Qué es eso? – Co je to?"
+   },
+   {
+    "word": "esto",
+    "meaning": "tohle",
+    "example": "Esto es mío. – Tohle je moje."
+   }
+  ],
+  "tip": [
+   "Španělsky se „to“ jako podmět nevyjadřuje: Es tarde – je pozdě.",
+   "Počasí bez zájmena: Llueve, Hace calor."
+  ],
+  "important": [
+   "Neříkej Ello es importante; správně je Es importante.",
+   "Slovo ello se v běžné řeči používá zřídka – častěji eso nebo lo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "purple": [
+      "to"
+     ]
+    },
+    {
+     "blue": [
+      "esto",
+      "eso",
+      "Eso",
+      "lo"
+     ],
+     "purple": [
+      "to"
+     ]
+    },
+    {
+     "blue": [
+      "ello"
+     ],
+     "purple": [
+      "proto"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {},
+     "lv": {
+      "purple": [
+       "to"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tomu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Eso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "To"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "proto"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "lo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "to (předmět)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "eso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "to (ukazovací)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "esto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tohle"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "to"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "Ello"
+     ]
+    },
+    {
+     "blue": [
+      "ello",
+      "eso",
+      "lo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:169",
+  "level": "A1",
+  "de": "etwas",
+  "es": "algo",
+  "type": "DE",
+  "translation": "něco; trochu",
+  "forms": [
+   "algo",
+   "nada"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: algo znamená něco: ¿Quieres algo? V záporu se používá nada (nic): No quiero nada.",
+   "Spojení algo + přídavné jméno znamená trochu, docela: Estoy algo cansado (jsem trochu unavený).",
+   "Spojení algo de + podstatné jméno znamená trochu něčeho: algo de dinero."
+  ],
+  "examples": [
+   {
+    "es": "¿Quieres algo de beber?",
+    "lv": "Chceš se něčeho napít?"
+   },
+   {
+    "es": "Tengo algo para ti.",
+    "lv": "Mám pro tebe něco."
+   },
+   {
+    "es": "No veo nada.",
+    "lv": "Nic nevidím."
+   },
+   {
+    "es": "Hoy estoy algo cansada.",
+    "lv": "Dnes jsem trochu unavená."
+   },
+   {
+    "es": "¿Pasa algo?",
+    "lv": "Děje se něco?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "nada",
+    "meaning": "nic",
+    "example": "No pasa nada. – Nic se neděje."
+   },
+   {
+    "word": "alguien",
+    "meaning": "někdo",
+    "example": "¿Hay alguien en casa? – Je někdo doma?"
+   },
+   {
+    "word": "un poco",
+    "meaning": "trochu",
+    "example": "Habla un poco más alto. – Mluv trochu hlasitěji."
+   }
+  ],
+  "tip": [
+   "Věc – algo / nada; člověk – alguien / nadie.",
+   "Dvojí zápor je ve španělštině správně, stejně jako v češtině: No quiero nada."
+  ],
+  "important": [
+   "V záporu neříkej No quiero algo; správně je No quiero nada.",
+   "Slovo algo se nemění podle rodu ani čísla."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "nada",
+      "algo"
+     ],
+     "purple": [
+      "něco",
+      "nic"
+     ]
+    },
+    {
+     "blue": [
+      "algo"
+     ],
+     "purple": [
+      "trochu"
+     ]
+    },
+    {
+     "blue": [
+      "algo"
+     ],
+     "purple": [
+      "trochu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "algo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "něčeho"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "algo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "něco"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nic"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "algo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trochu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "algo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "něco"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "nada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nic"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "alguien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "někdo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "un poco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "trochu"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "alguien",
+      "nada",
+      "algo"
+     ]
+    },
+    {
+     "blue": [
+      "nada"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "nada",
+      "algo"
+     ]
+    },
+    {
+     "blue": [
+      "algo"
+     ]
+    }
+   ]
+  }
+ }
+]

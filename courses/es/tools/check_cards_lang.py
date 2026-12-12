@@ -56,6 +56,9 @@ LANG = {
     'pl': dict(hun=CACHE + '/pl/pl_PL', main='Główna myśl:', quotes='„”«»', letters='ąćęłńóśźżĄĆĘŁŃÓŚŹŻ',
                lvname=r'[Łł]otewsk|[Łł]otw', strip=r'(?!)', badquotes='“"‚‘', main_lower=True, script='lat',
                foreign='ěřůťďňľĺŕôàèùâêîûçœĚŘŮŤĎŇĽĹŔÔ'),
+    'cs': dict(hun=CACHE + '/cs/cs_CZ', main='Hlavní myšlenka:', quotes='„“‚‘', letters='čšžČŠŽ',
+               lvname=r'[Ll]otyš', strip=r'(?!)', badquotes='”"«»', main_lower=True, script='lat',
+               foreign='ąęłśźżńćľĺŕôäàèùâêîûçœĄĘŁŚŹŻŃĆĽĹŔÔÄ'),
 }
 CYR = re.compile('[\u0400-\u04FF]'); LAT = re.compile('[A-Za-z\u00C0-\u024F]')
 
