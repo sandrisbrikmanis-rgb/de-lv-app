@@ -140,7 +140,7 @@ LANG = {
     # badwords — katharevousa/arhaismi un nepareizas futūra/nolieguma konstrukcijas.
     'gr': dict(hun=CACHE + '/el/el', main='Βασική ιδέα:', quotes='«»“”', letters='',
                lvname=r'(?<![^\W\d_])(?:[Λλ]ετον|[Λλ]εττον)', strip=r'(?!)', badquotes='„"‚‘', script='grk', main_lower=True,
-               badwords=r'(?<![^\W\d_])(?:[Οο]υχί|[Εε]ιμί|[Εε]στί|[Θθ]α να|[Νν]α θα|[Δδ]εν να|[Μμ]η θα|[Εε]ις|[Ττ]ην αυτήν|[Δδ]ιά|[Ώώ]στε να μη|[Ττ]ω)(?![^\W\d_])'),
+               badwords=r'(?<![^\W\d_])(?:[Οο]υχί|[Εε]ιμί|[Εε]στί|[Θθ]α να|[Νν]α θα|[Δδ]εν να|[Μμ]η θα|[Εε]ις|[Ττ]ην αυτήν|[Δδ]ιά|[Ώώ]στε να μη|[Ττ]ω|[Ττ]ίνος|[Ττ]ίνα|[Εε]πί μακρόν|[Εε]πλήγη)(?![^\W\d_])'),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -169,7 +169,7 @@ CYR = re.compile('[\u0400-\u04FF]'); LAT = re.compile('[A-Za-z\u00C0-\u024F]')
 GRK = re.compile('[\u0370-\u03FF\u1F00-\u1FFF]')
 POLY = re.compile('[\u1F00-\u1FFF\u0313\u0314\u0342\u0345]')  # politoniskās zīmes (monotoniskajā ortogrāfijā nav)
 SCRIPT_RE = {'cyr': CYR, 'grk': GRK}
-GR_LETTERS = {'ch', 'll', 'rr', 'qu', 'gu', 'gü', 'zc', 'ie', 'ue', 'ui', 'ei', 'ai', 'oi', 'ia', 'io', 'ña', 'ño', 'hi', 'ho', 'ge', 'gi', 'ce', 'ci', 'ca', 'co', 'cu', 'ga', 'go', 'ja', 'je', 'ji', 'jo', 'ju', 'ya', 'ye', 'yo-', 'au', 'eu', 'güe', 'güi', 'gue', 'gui', 'que', 'qui'}  # burti/zilbes (gr W prievārds + spāņu vārds)
+GR_LETTERS = {'ch', 'll', 'rr', 'qu', 'gu', 'gü', 'zc', 'ie', 'ue', 'ui', 'ei', 'ai', 'oi', 'ia', 'io', 'ña', 'ño', 'hi', 'ho', 'ge', 'gi', 'ce', 'ci', 'ca', 'co', 'cu', 'ga', 'go', 'ja', 'je', 'ji', 'jo', 'ju', 'ya', 'ye', 'yo-', 'au', 'eu', 'güe', 'güi', 'gue', 'gui', 'qui'}  # burti/zilbes (gr W prievārds + spāņu vārds)
 
 WORD = re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
 LV_LETTERS = set('āčēģīķļņšūžĀČĒĢĪĶĻŅŠŪŽ')
