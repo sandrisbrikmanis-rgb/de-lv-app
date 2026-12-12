@@ -249,7 +249,7 @@
   "explanation": [
    "Hlavná myšlienka: el extranjero znamená zahraničie. Používa sa s členom a v jednotnom čísle: vivir en el extranjero (žiť v zahraničí), ir al extranjero (cestovať do zahraničia).",
    "To isté slovo znamená aj cudzinca: un extranjero, una extranjera. Ako prídavné meno — zahraničný, cudzí: una lengua extranjera.",
-   "Miesto sa vyjadruje pomocou en (en el extranjero), smer — pomocou a (al extranjero), pôvod — pomocou de (del extranjero)."
+   "Miesto sa vyjadruje predložkou en (en el extranjero), smer — predložkou a (al extranjero), pôvod — predložkou de (del extranjero)."
   ],
   "examples": [
    {
@@ -529,7 +529,7 @@
    },
    {
     "word": "lavarse",
-    "meaning": "umývať sa (časť tela)",
+    "meaning": "umývať si (časť tela)",
     "example": "Me lavo las manos. – Umývam si ruky."
    },
    {
@@ -539,7 +539,7 @@
    }
   ],
   "tip": [
-   "Slovesá každodennej rutiny sú často so se: levantarse, ducharse, vestirse.",
+   "Slovesá každodennej rutiny sú často so zámenom se: levantarse, ducharse, vestirse.",
    "Darse una ducha znamená to isté ako ducharse."
   ],
   "important": [
@@ -659,7 +659,7 @@
      },
      "meaning": {
       "purple": [
-       "umývať sa (časť tela)"
+       "umývať si (časť tela)"
       ]
      }
     },
@@ -942,7 +942,7 @@
   "explanation": [
    "Hlavná myšlienka: abierto znamená otvorený. Pre stav sa používa estar: La tienda está abierta.",
    "Je to nepravidelné participio od abrir (otvoriť): he abierto, nie abrido. Tvary: abierto, abierta, abiertos, abiertas.",
-   "Ser abierto o človeku znamená otvorený, spoločenský, otvorený novému: Es una chica muy abierta."
+   "Ser abierto o človeku znamená úprimný, spoločenský, otvorený novým veciam: Es una chica muy abierta."
   ],
   "examples": [
    {
@@ -1392,7 +1392,7 @@
   "de": "möchten",
   "es": "desear",
   "type": "SUBJ",
-  "translation": "priať si; chcieť; priať",
+  "translation": "priať si; priať",
   "forms": [
    "desear",
    "desea",
@@ -2567,7 +2567,7 @@
   ],
   "tip": [
    "Priniesť sem — traer; zájsť po niečo — ir a buscar.",
-   "Ak ideš po človeka, pridaj a: ir a buscar a Ana."
+   "Ak ideš po človeka, pridaj predložku a: ir a buscar a Ana."
   ],
   "important": [
    "Indefinido je traje, trajo, trajeron — nie traí ani trajieron.",
@@ -3456,7 +3456,7 @@
   ],
   "explanation": [
    "Hlavná myšlienka: bajarse de znamená vystúpiť, zosadnúť (z dopravného prostriedku, bicykla, koňa): Nos bajamos del autobús. Alojarse en — ubytovať sa (v hoteli): Nos alojamos en un hotel.",
-   "Obe sú so se: me bajo, te bajas, se baja; me alojo, se aloja. Predložky: bajarse de (z čoho), alojarse en (kde).",
+   "Obe sú so zámenom se: me bajo, te bajas, se baja; me alojo, se aloja. Predložky: bajarse de (z čoho), alojarse en (kde).",
    "Bajar bez se znamená aj ísť dole alebo stlmiť: Bajo la escalera, baja la voz."
   ],
   "examples": [
@@ -3677,7 +3677,7 @@
   "de": "abstellen",
   "es": "colocar • apagar",
   "type": "DE",
-  "translation": "umiestniť; odložiť; odstaviť; vypnúť",
+  "translation": "umiestniť; odložiť; vypnúť",
   "forms": [
    "colocar",
    "coloca",
@@ -4193,7 +4193,7 @@
   ],
   "tip": [
    "El + prízvučné a-: el águila, el agua, el ala, el hambre.",
-   "Po iných slovách pred podstatným menom — ženský tvar: esta águila, mucha agua."
+   "S inými určujúcimi slovami — ženský tvar: esta águila, mucha agua."
   ],
   "important": [
    "Nehovor el águila negro; správne je el águila negra.",
@@ -4378,7 +4378,7 @@
    "pareces"
   ],
   "explanation": [
-   "Hlavná myšlienka: similar znamená podobný. To, čomu je niečo podobné, pripojíš pomocou a: Este modelo es similar al anterior.",
+   "Hlavná myšlienka: similar znamená podobný. To, čomu je niečo podobné, pripojíš pomocou predložky a: Este modelo es similar al anterior.",
    "Jeden tvar pre oba rody: similar, v množnom čísle similares. V bežnej reči sa často povie parecido a: Es parecido a su padre.",
    "Podobať sa (výzorom) — parecerse a: Te pareces a tu madre."
   ],
@@ -4452,7 +4452,7 @@
       "pareces"
      ],
      "purple": [
-      "Podobať"
+      "Podobať sa"
      ]
     }
    ],
@@ -4677,7 +4677,7 @@
       "cambio"
      ],
      "purple": [
-      "Zmeniť"
+      "Zmeniť sa"
      ]
     },
     {
@@ -4807,7 +4807,7 @@
     },
     {
      "purple": [
-      "Zmeniť"
+      "Zmeniť sa"
      ]
     }
    ]
@@ -5060,7 +5060,7 @@
    "ataque"
   ],
   "explanation": [
-   "Hlavná myšlienka: atacar znamená zaútočiť, napadnúť: El perro atacó al cartero. Pri útoku na človeka sa pred neho dáva a.",
+   "Hlavná myšlienka: atacar znamená zaútočiť, napadnúť: El perro atacó al cartero. Pri útoku na človeka sa pred neho dáva predložka a.",
    "Pravidelné, iba v písaní c → qu pred e: ataqué, que ataque. Podstatné meno — el ataque (útok; aj záchvat: un ataque de tos).",
    "V športe atacar — útočiť (hrať v útoku); opak — defender."
   ],
@@ -5784,7 +5784,7 @@
   ],
   "important": [
    "Nehovor el ancla pesado; správne je el ancla pesada.",
-   "Po iných slovách pred podstatným menom — ženský tvar: esta ancla, nie este ancla."
+   "S inými určujúcimi slovami — ženský tvar: esta ancla, nie este ancla."
   ],
   "sectionAccents": {
    "explanation": [
@@ -5968,7 +5968,7 @@
    "acusación"
   ],
   "explanation": [
-   "Hlavná myšlienka: acusar znamená obviniť, obžalovať. Osobu pripojíš pomocou a, vinu — pomocou de: Acusaron al director de fraude.",
+   "Hlavná myšlienka: acusar znamená obviniť, obžalovať. Osobu pripojíš predložkou a, vinu — predložkou de: Acusaron al director de fraude.",
    "Pravidelné sloveso: acuso, acusas, acusa. Obviniť z toho, čo niekto urobil — acusar de + infinitív: Me acusa de mentir.",
    "Podstatné mená: la acusación (obvinenie), el acusado (obžalovaný)."
   ],
@@ -6017,7 +6017,7 @@
   ],
   "important": [
    "Nehovor acusar por; správne je acusar de.",
-   "Osobu pripojíš pomocou a: acusar al vecino."
+   "Osobu pripojíš predložkou a: acusar al vecino."
   ],
   "sectionAccents": {
    "explanation": [
@@ -6257,7 +6257,7 @@
      ],
      "purple": [
       "obliecť",
-      "Obliecť"
+      "Obliecť sa"
      ]
     },
     {
@@ -6384,7 +6384,8 @@
       "ponerse"
      ],
      "purple": [
-      "obliecť"
+      "si obliecť",
+      "obliecť sa"
      ]
     },
     {
@@ -6720,7 +6721,7 @@
       "inscrito"
      ],
      "purple": [
-      "Prihlásiť"
+      "Prihlásiť sa"
      ]
     },
     {
@@ -6874,7 +6875,7 @@
    "adaptación"
   ],
   "explanation": [
-   "Hlavná myšlienka: adaptar znamená prispôsobiť. To, čomu prispôsobuješ, pripojíš pomocou a: Adaptamos el curso a las necesidades del grupo.",
+   "Hlavná myšlienka: adaptar znamená prispôsobiť. To, čomu prispôsobuješ, pripojíš pomocou predložky a: Adaptamos el curso a las necesidades del grupo.",
    "Prispôsobiť sa (sám) — adaptarse a: Los niños se adaptan rápido al nuevo colegio. Sloveso je pravidelné.",
    "Podstatné meno — la adaptación (prispôsobenie; aj adaptácia, sfilmovanie: la adaptación de una novela)."
   ],
@@ -6943,7 +6944,7 @@
       "adaptan"
      ],
      "purple": [
-      "Prispôsobiť"
+      "Prispôsobiť sa"
      ]
     },
     {
@@ -6964,7 +6965,7 @@
      },
      "lv": {
       "purple": [
-       "prispôsobil"
+       "sa prispôsobil"
       ]
      }
     },
@@ -7063,7 +7064,7 @@
      ],
      "purple": [
       "Prispôsobiť",
-      "prispôsobiť"
+      "prispôsobiť sa"
      ]
     },
     {
@@ -7155,7 +7156,7 @@
   ],
   "important": [
    "V Španielsku svetlo či televízor zapínaš pomocou encender, nie prender.",
-   "Nakaziť sa — contagiarse, so se."
+   "Nakaziť sa — contagiarse, so zámenom se."
   ],
   "sectionAccents": {
    "explanation": [
@@ -7177,7 +7178,7 @@
       "contagioso"
      ],
      "purple": [
-      "Nakaziť"
+      "Nakaziť sa"
      ]
     },
     {
@@ -7314,7 +7315,7 @@
       "contagiarse"
      ],
      "purple": [
-      "Nakaziť"
+      "Nakaziť sa"
      ]
     }
    ]
@@ -7798,7 +7799,7 @@
    "clase"
   ],
   "explanation": [
-   "Hlavná myšlienka: la modalidad znamená druh, forma, variant — zvyčajne v úradnom jazyku: modalidad de pago (spôsob platby), modalidad a distancia.",
+   "Hlavná myšlienka: la modalidad znamená druh, formu, variant — zvyčajne v úradnom jazyku: modalidad de pago (spôsob platby), modalidad a distancia.",
    "V bežnej reči sa „druh“ povie skôr el tipo alebo la clase (¿Qué tipo de música te gusta?), ale „spôsob, ako niečo robíš“ — la manera alebo el modo: a mi manera.",
    "V množnom čísle — las modalidades. Slová na -dad sú ženského rodu."
   ],
@@ -9668,7 +9669,7 @@
    }
   ],
   "tip": [
-   "Keď sa niečo otvára samo — abrirse so se.",
+   "Keď sa niečo otvára samo — abrirse so zámenom se.",
    "Slnko vychádza — sale; zapadá — se pone."
   ],
   "important": [
@@ -9902,7 +9903,7 @@
    "Uložiť aj v počítači — guardar: guardar el archivo."
   ],
   "important": [
-   "Vstať je so se: Me levanto, nie Levanto a las siete.",
+   "Vstať je so zámenom se: Me levanto, nie Levanto a las siete.",
    "Zrušiť zmluvu alebo pokutu — anular; zrušiť koncert — cancelar."
   ],
   "sectionAccents": {
@@ -9982,7 +9983,7 @@
      },
      "lv": {
       "purple": [
-       "uschovaj"
+       "si uschovaj"
       ]
      }
     },
@@ -10842,7 +10843,7 @@
      ],
      "purple": [
       "rozpustiť",
-      "Rozpustiť"
+      "Rozpustiť sa"
      ]
     },
     {
@@ -11006,7 +11007,7 @@
   ],
   "explanation": [
    "Hlavná myšlienka: estar atento znamená byť pozorný, pozorne sledovať: Está atento a las instrucciones. Ser atento — byť milý, zdvorilý, ohľaduplný: Es un camarero muy atento.",
-   "To, čomu venuješ pozornosť, pripojíš pomocou a: estar atento a algo. Tvary: atento, atenta, atentos, atentas.",
+   "To, čomu venuješ pozornosť, pripojíš pomocou predložky a: estar atento a algo. Tvary: atento, atenta, atentos, atentas.",
    "Na konci listu: Atentamente (S úctou). Podstatné meno — la atención: prestar atención (venovať pozornosť)."
   ],
   "examples": [

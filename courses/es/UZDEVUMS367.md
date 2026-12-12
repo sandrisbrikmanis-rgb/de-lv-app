@@ -80,6 +80,7 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 47. Bohemismi: `nápoveď` (ne „nápoveda”), `štuchnúť` (ne „šťuchnúť”); `počas` = tā laikā, kamēr (ne termiņš „do týždňa”/en una semana); `dvojimi šatami`.
 48. (k-12…15) Noteikums 23 attiecas arī uz `comparison[].example`: spāņu presente ≠ slovāku dokonavá forma (`nedovoľuje`, ne „nedovolí”). Nepievieno „vždy/hneď/ešte”, ja spāņu teikumā to nav. Noteikums 38 (sa/si violetajā) — k-12…15 izlaists ~55×.
 49. (k-20…23) Bohemismi: `v poslednom čase` (ne „poslednú dobu”), `ostávať/byť navyše` (ne „prebývať”), `bez ostychu` (ne „bez hanby” = nekaunīgi), `neodvratná` (ne „nevyhnutná” = nepieciešama), seansa = spiritisma seanss. Vispārīgu/ierastu presente — nedokonavý (`nedovoľuje`, `oddychujem`, `rozvíja`). sa/si violetajā arī explanation/tip/important (`spáliť sa`) — k-20…23 izlaists 113×.
+50. (k-04…07) Slovāku prievārds tieši pirms spāņu vārda — `so zámenom se`, `s predložkou a`, `so slovesom estar` (ne „so se”, „s a”, „s estar”); „so se” → „so zámenom se” visos SK failos aizstāts ar skriptu (191×). `rád/rada` bez papildinātāja ≠ „priecīgs” → `mám radosť`. Ja slovāku vārds aptver abas spāņu nozīmes (strana, jazyk), LV pretstatu nekopē mehāniski.
 45. Zilā slazda dēļ nepārveido teikumu negramatiski (b2:1745) — labāk izņem vārdu no zilā.
 
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS365/366
