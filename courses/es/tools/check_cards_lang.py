@@ -156,6 +156,15 @@ LANG = {
                         r'|[A-Za-zÁÉÍÓÚÑáéíóúñü]+:(?:n|a|ä|ta|tä|ssa|ssä|sta|stä|lla|llä|lle|lta|ltä|na|nä|ksi|in|iin|ihin|t|ään|aan))(?![^\W\d_])',
                postpos=r'jälkeen|kanssa|edessä|edellä|takana|sijaan|asemesta|avulla|mukaan|takia|vuoksi|kautta|yhteydessä|lisäksi|perässä|välillä|sisällä|luona|puolesta|tilalla|tilalle',
                prepos=r'ennen|ilman|paitsi|kohti'),
+    # tr: turku (Türkiye Türkçesi, TDK Yazım Kılavuzu; kā data/tr un 4. posms lang/tr): „Temel anlam:” (data/tr 82× pret „Kısaca:” 42×),
+    # „Biçimler:”, pēdiņas „…” (data/tr 243× pret “…” 161×), iekšējās ‘…’; apostrofs ' tikai īpašvārdiem (İspanya'da, Juan'ın), NEKAD spāņu vārdam.
+    # Hunspell tr_TR (LibreOffice) — cirkumfleksu (hâlâ, dâhil, resmî) nepazīst → circ=True (pārbauda bez ^).
+    'tr': dict(hun=CACHE + '/tr/tr_TR', main='Temel anlam:', quotes='„”‘’', letters='', circ=True, agglut=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]eton)', strip=r'(?!)', badquotes='“«»"‚', main_lower=False, script='lat',
+               foreign='ãõåøæœàèìòùäëïšžćđčřůęąłńśźżÃÕÅØÆŒÀÈÌÒÙÄËÏŠŽĆĐČŘŮĘĄŁŃŚŹŻ',
+               badwords=r"(?<![^\W\d_])(?:[Hh]erşey\w*|[Bb]irşey\w*|[Hh]içbirşey\w*|[Hh]iç bir|[Hh]er hangi|[Bb]ir çok|[Bb]ir kaç|[Yy]anlız|[Yy]alnış\w*"
+                        r"|[Hh]erkez|[Mm]alesef|[Yy]ada|[Pp]ekçok|[Bb]irsürü|[Dd]ahil\w*|(?:Türkçe|İspanyolca|İngilizce|Almanca|Letonca|Fransızca|İtalyanca|Latince|Portekizce)'\w+"
+                        r"|[Ss]paince|[Ii]spanyolca|[Ii]spanya\w*|[Ii]spanyol\w*)(?![^\W\d_])"),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -243,6 +252,9 @@ class Spell:
             r = bool(D.lookup(w) or D.lookup(w.lower()) or D.lookup(w.capitalize()))
             if not r and '-' in w:
                 r = all(D.lookup(x) or D.lookup(x.lower()) for x in w.split('-') if x)
+            if not r and getattr(self, 'circ', False) and re.search('[âîûÂÎÛ]', w):  # tr: TDK cirkumflekss (hâlâ, dâhil, resmî)
+                w2 = w.translate(str.maketrans('âîûÂÎÛ', 'aiuAIU'))
+                r = bool(D.lookup(w2) or D.lookup(w2.lower()))
             if not r and ("'" in w or '’' in w):
                 base = re.split(r"['’]", w)[0]
                 r = bool(base) and bool(D.lookup(base) or D.lookup(base.lower()))
@@ -413,6 +425,15 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 for m in re.finditer(r'(?<![^\W\d_])(?:' + cfg['prepos'] + r')\s+([^\W\d_]+)(?![^\W\d_])', t, flags=re.I):
                     if m.group(1).lower() in S and not SP(m.group(1)):
                         R('W', f'{k}: prepozīcija + spāņu vārds bez somu vārda („ilman pronominia se”, „ennen verbiä ser”): …{m.group()}…')
+            if cfg.get('agglut'):  # tr: turku galotnes spāņu vārdam nepievieno („ser'i” → „ser fiilini”)
+                for m in re.finditer(r"(?<![^\W\d_])([^\W\d_]+)['’-]([a-zçğıöşüâîû]+)(?![^\W\d_])", t):
+                    b = m.group(1)
+                    if b[:1].islower() and b.lower() in S and len(b) > 1 and b.lower() not in GR_LETTERS \
+                            and (m.group()[len(b)] != '-' or not (ES(m.group(2)) or m.group(2) in S)):
+                        R('E', f'{k}: turku galotne pie spāņu vārda „{m.group()}” (vajag turku vārdu ar galotni: „{b} fiilini”, „{b} sözcüğünden”)')
+                for m in re.finditer(r"(?<![^\W\d_])([a-záéíóúüñ]+)\s+(sonra|önce|göre|beri|itibaren|dolayı|ötürü|başka|karşın|rağmen|doğru)(?![^\W\d_])", t):
+                    if m.group(1) in S and not SP(m.group(1)) and len(m.group(1)) > 1 and m.group(1) not in GR_LETTERS:
+                        R('W', f'{k}: spāņu vārds bez turku vārda pirms „{m.group(2)}” (vajag: „{m.group(1)} fiilinden {m.group(2)}”): …{t[max(0, m.start() - 15):m.end() + 10]}…')
             if cfg.get('ijek') and (ij := ijek_words(t, SP)):
                 R('W', f'{k}: iespējama ijekavica (ekavisks variants arī ir vārds) {ij}')
             if re.search(r'\b(\w+) \1\b', t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
@@ -421,7 +442,9 @@ def check_file(l, path, cfg, SP, ES, G, report):
             # Hunspell: mērķvalodas vārds vai spāņu vārds no kartītes / LV teksta
             lv_es = {w.lower() for w in toks(lt) if ES(w)}
             lv_same = set(toks(lt))  # burtiski no LV teksta (spāņu kļūdainās formas, zilbes) — LV vārdus ķer LV burtu/vārdu pārbaude
-            unk = [w for w in toks(t) if not SP(w) and w.lower() not in S and w.lower() not in lv_es and w not in lv_same]
+            unk = [w for w in toks(t) if not SP(w) and w.lower() not in S and w.lower() not in lv_es and w not in lv_same
+                   and not (cfg.get('agglut') and re.search(r"['’]", w) and w[:1].isupper()
+                            and (re.split(r"['’]", w)[0].lower() in S or ES(re.split(r"['’]", w)[0])))]
             if unk: R('W', f'{k}: Hunspell {l} nepazīst {unk}')
             # spāņu vārdi no LV teksta jāpatur
             lost = [w for w in toks(lt) if len(w) > 3 and w.lower() in S and not SP(w) and not whole(t, w) and not whole(t, w.lower())]
@@ -500,6 +523,7 @@ def main():
     es_ok = {w.strip() for w in open(os.path.join(HERE, 'check_cards_ok.txt'), encoding='utf-8')} \
         if os.path.exists(os.path.join(HERE, 'check_cards_ok.txt')) else set()
     SP = Spell(cfg['hun'], ok, cyr=SCRIPT_RE.get(cfg.get('script'))); ES = Spell(ES_HUN, es_ok); G = glosses(l)
+    SP.circ = cfg.get('circ', False)
     cnt = Counter(); flagged = set(); allc = []
     def report(kind, path, cid, msg):
         cnt[kind] += 1; flagged.add(cid)
