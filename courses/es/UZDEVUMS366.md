@@ -47,7 +47,17 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 20. Aizgūtiem vārdiem pārbaudi čehu nozīmi (`vizita` = ārstu apgaita, ne vizīte → `návštěva`); `claras` (ūdens) = `průzračné`, ne „čisté”.
 21. Termins darbības vārda formām: `časují se` (ne „mění se”).
 22. `translation`: ja glosa satur viena vārda dzimtes formas (`žádný • žádná • žádné`), liec tikai pamatformu; ja glosas nozīme nāk no vācu vārda un kartītei neder (a1:351 `el país` — DE „Land” → „venkov” = el campo), to nelikt. Galvenā nozīme vienmēr pirmā.
-23. Laika nozīme piemēros pēc spāņu teikuma: `El sábado … vamos` = `jdeme` (vienreiz), ne „chodíme” (regulāri = los sábados).
+23. Laika nozīme piemēros pēc spāņu teikuma: `El sábado … vamos` = `jdeme` (vienreiz), ne „chodíme” (regulāri = los sábados). Čehu dokonavá tagadne (`odpočine`, `zazpívá`) = nākotne — spāņu presente tulko ar nedokonavý.
+
+### Mācības no k-04…k-27 pārbaudes (6 pārbaudītāji, 2026-12-12)
+24. Noteikums 15 attiecas arī uz dzīvajiem vīriešu dzimtes (`znamená tátu, proroka, partnera, strýce`) — atkārtojās katrā daļā.
+25. `translation`: glosu, kas atrasta pēc `es` (cita kartīte, cits DE vārds), neliek, ja tā neatbilst LV `translation`; DE daudznozīmju artefakti arī LV `translation` (stimmen → „hlasovat” pie cuadrar) — izņemt. Glosas precizējumus iekavās nemet ārā. `translation` nedrīkst būt pretrunā ar kartītes piezīmēm (b1:951: „hltat; žrát”, ne „žrát” pirmais). Glosas „mající …” pārveido dabiski.
+26. Nepievieno jaunu saturu (b1:1312 „nebo el aula magna”) un neizlaid LV ierobežotājus („ikdienā”, „parasti”).
+27. Pārbaudi, vai čehu darbības vārds tiešām ir atgriezenisks (`zbrojit`, `unášet` — bez se); `všimnout si` + ģenitīvs; `dívat se na zprávy`; `je mi zle`; `poté, co` ar komatu; pomnožná jména ar druhové číslovky (`dvoje šaty`).
+28. Pirms locījuma vai vārda maiņas pārbaudi, vai jaunais čehu vārds nesakrīt ar zilo (mapa, planeta, nota, gen); violetais nedrīkst būt tas pats vārds, kas zilajā.
+29. Čehu noliegums: ne- pie darbības vārda + dubultais noliegums (`ani nejí, ani nepije`), nevis atsevišķs „no” — piezīmēm jābūt patiesām.
+31. Glosas vārdu, ko kartīte pati pretstata citam spāņu vārdam, `translation` nelikt (vystupovat = actuar). Ja spāņu vārds sakrīt ar čehu (hora, a), raksti „slovem hora”, ne „s hora”. Cilmei: „je odvozeno od”, ne „pochází od”. `právě teď` = tieši tagad (ne „tikko”); „Před hodinou” = pirms stundas.
+30. Reālijas: alus `stupně` čeham = ekstrakts, ne alkohols (`Kolik procent alkoholu má…`); `la frutería` = obchod s ovocem; LV „jo” = jo/tāpēc ka (ne „čím… tím”).
 
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS365
 - `python3 courses/es/tools/gen_accents.py cards/cs/k-NN.json cards/cs/k-NN.json` ieliek zilos un daļu violeto; **violetos pārskati katrai kartītei ar roku**.
