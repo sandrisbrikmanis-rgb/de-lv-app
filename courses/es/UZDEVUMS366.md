@@ -39,13 +39,15 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 
 ### Mācības no k-01 izmēģinājuma (neatkarīgā pārbaude, 2026-12-12)
 14. **Spāņu ortogrāfiskā akcenta zīme = „čárka”** (`píše se s čárkou`, `bez čárky`, kā `data/cs`). **„přízvuk” = tikai uzsvars** (výslovnost, přízvučná slabika). Nekad „piš přízvuk”.
-15. **„znamená” + akuzatīvs:** `znamená prosbu`, `znamená návštěvu` (ne „prosba”).
+15. **„znamená” / „neznamená” + akuzatīvs** — visiem sieviešu dzimtes un dzīvajiem vīriešu dzimtes lietvārdiem: `znamená prosbu, ženu, zemi, rýži, muže` (ne „prosba”, „žena”, „země”, „muž”). (k-02/03: atkārtojās 8×.) Pēc locījuma maiņas pārliec arī violeto.
 16. **Enklītiķi se/si otrajā vietā:** `…, že se děj týká …` (ne „že děj se”). Izvairies no „zájmeno se …” (lasās kā „vietniekvārds parādās”) → „zvratné zájmeno ukazuje, že …”.
 17. Nav čehu termina „střední člen” → „člen středního rodu”, „střední rod”; `translation` vārdus ņem no glosas.
 18. **Izrunas norādes [ … ] pārraksti čeham**, nekopē no LV: hielo [jelo] (LV „ie” ir divskanis, čehu nav).
 19. **Piemēra tulkojumā neizlaid nevienu spāņu teikuma daļu** (arī `por favor` → `prosím`), pat ja LV to izlaidusi.
 20. Aizgūtiem vārdiem pārbaudi čehu nozīmi (`vizita` = ārstu apgaita, ne vizīte → `návštěva`); `claras` (ūdens) = `průzračné`, ne „čisté”.
 21. Termins darbības vārda formām: `časují se` (ne „mění se”).
+22. `translation`: ja glosa satur viena vārda dzimtes formas (`žádný • žádná • žádné`), liec tikai pamatformu; ja glosas nozīme nāk no vācu vārda un kartītei neder (a1:351 `el país` — DE „Land” → „venkov” = el campo), to nelikt. Galvenā nozīme vienmēr pirmā.
+23. Laika nozīme piemēros pēc spāņu teikuma: `El sábado … vamos` = `jdeme` (vienreiz), ne „chodíme” (regulāri = los sábados).
 
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS365
 - `python3 courses/es/tools/gen_accents.py cards/cs/k-NN.json cards/cs/k-NN.json` ieliek zilos un daļu violeto; **violetos pārskati katrai kartītei ar roku**.
