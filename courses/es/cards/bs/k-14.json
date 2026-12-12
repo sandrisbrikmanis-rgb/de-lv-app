@@ -490,12 +490,12 @@
   "comparison": [
    {
     "word": "de eso",
-    "meaning": "o tome (sa de)",
+    "meaning": "o tome (sa prijedlogom de)",
     "example": "Hablamos de eso. – Razgovarali smo o tome."
    },
    {
     "word": "a eso",
-    "meaning": "na to (sa a)",
+    "meaning": "na to (sa prijedlogom a)",
     "example": "Voy a eso. – Prelazim na to."
    },
    {
@@ -611,7 +611,7 @@
      },
      "meaning": {
       "purple": [
-       "o tome (sa de)"
+       "o tome"
       ]
      }
     },
@@ -623,7 +623,7 @@
      },
      "meaning": {
       "purple": [
-       "na to (sa a)"
+       "na to"
       ]
      }
     },
@@ -686,7 +686,7 @@
   ],
   "explanation": [
    "Glavna ideja: plasmar znači prikazati, izraziti, oblikovati (u djelu, tekstu, slici): El pintor plasmó la vida del pueblo.",
-   "Pravilan glagol. Često sa en: plasmar una idea en un papel (staviti ideju na papir).",
+   "Pravilan glagol. Često sa prijedlogom en: plasmar una idea en un papel (staviti ideju na papir).",
    "U drugim značenjima: prikazivati, predstavljati — representar; značiti, predstavljati (problem, rizik) — suponer: Esto supone un riesgo."
   ],
   "examples": [
@@ -1190,7 +1190,7 @@
    "Ukrali su mi… — Me han robado…"
   ],
   "important": [
-   "Uz robar se onaj kome je ukradeno uvodi sa a: Le robaron el bolso a mi madre.",
+   "Uz glagol robar se onaj kome je ukradeno uvodi sa prijedlogom a: Le robaron el bolso a mi madre.",
    "Hurto je samo imenica u pravnom jeziku; u govoru se kaže robo."
   ],
   "sectionAccents": {
@@ -3944,7 +3944,7 @@
   ],
   "explanation": [
    "Glavna ideja: imaginarse znači zamisliti, pretpostaviti: Me imaginaba que no vendrías. Me imagino que sí (Mislim da hoće).",
-   "Pravilan glagol; sa se izražava ličnu pretpostavku. Poslije izraza me imagino que — indicativo.",
+   "Pravilan glagol; sa zamjenicom se izražava ličnu pretpostavku. Poslije izraza me imagino que — indicativo.",
    "„Umisliti sebi“ (uobraženo) — creerse: Se cree muy listo. To ti se samo čini — Son imaginaciones tuyas."
   ],
   "examples": [
@@ -3992,7 +3992,7 @@
   ],
   "important": [
    "Poslije izraza me imagino que — indicativo: Me imagino que está bien.",
-   "Sa no — subjuntivo: No me imagino que sea verdad."
+   "Sa negacijom no — subjuntivo: No me imagino que sea verdad."
   ],
   "sectionAccents": {
    "explanation": [
@@ -5151,8 +5151,8 @@
    "Isto: por una parte … por otra."
   ],
   "important": [
-   "Sa por, a ne de: por un lado, a ne de un lado.",
-   "Parovi se moraju slagati: lado uz lado, parte uz parte."
+   "Sa prijedlogom por, a ne de: por un lado, a ne de un lado.",
+   "Parovi se moraju slagati: lado — lado, parte — parte."
   ],
   "sectionAccents": {
    "explanation": [
@@ -9736,7 +9736,7 @@
    "Brod tone — se hunde."
   ],
   "important": [
-   "Sa se — srušiti se sam; bez se — nešto srušiti.",
+   "Sa zamjenicom se — srušiti se sam; bez nje — nešto srušiti.",
    "Emotivno se slomiti — derrumbarse."
   ],
   "sectionAccents": {
@@ -9907,7 +9907,7 @@
   ],
   "explanation": [
    "Glavna ideja: distribuir znači rasporediti, raspodijeliti (u grupe, dijelove, prostorije): Distribuyó a los alumnos en cuatro grupos.",
-   "Konjugira se kao construir — ispred a, e, o pojavljuje se y: distribuyo, distribuye, distribuyen; indefinido distribuyó.",
+   "Konjugira se kao construir — ispred slova a, e, o pojavljuje se y: distribuyo, distribuye, distribuyen; indefinido distribuyó.",
    "U svakodnevnom govoru — repartir (podijeliti), dividir en (podijeliti na). Planirati svoje vrijeme — organizarse."
   ],
   "examples": [
@@ -9954,7 +9954,7 @@
    "Konjugira se kao construir: distribuye."
   ],
   "important": [
-   "Ispred a, e, o — y: distribuye, a ne distribue.",
+   "Ispred slova a, e, o — y: distribuye, a ne distribue.",
    "U grupe — en: distribuir en grupos."
   ],
   "sectionAccents": {
@@ -10851,7 +10851,7 @@
    "Suprotno — acercarse a."
   ],
   "important": [
-   "Sa se — sam se udaljavaš; bez se — udaljavaš nešto.",
+   "Sa zamjenicom se — sam se udaljavaš; bez nje — udaljavaš nešto.",
    "U imperativu je akcenatski znak: aléjate."
   ],
   "sectionAccents": {
