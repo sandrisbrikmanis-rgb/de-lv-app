@@ -121,7 +121,7 @@ LANG = {
     'sl': dict(hun=CACHE + '/sl/sl_SI', main='Glavna misel:', quotes='»«„“', letters='čšžČŠŽ',
                lvname=r'[Ll]atvijsk|[Ll]atvij|[Ll]etonsk|[Ll]atvijšč', strip=r'(?!)', badquotes='”"‘’‚', main_lower=True, script='lat',
                foreign='ćđěřůäôľĺŕťďňąęłśźżńàèùâêîûçœĆĐĚŘŮÄÔĽĹŔŤĎŇĄĘŁŚŹŻŃ',
-               badwords=r'(?<![^\W\d_])(?:[Kk]ad|[Ss]ada|[Nn]ego|[Gg]lavna ideja|[Mm]olim|[Dd]a li|[Šš]pansk[aou]|[Šš]panjol\w*'
+               badwords=r'(?<![^\W\d_])(?:[Kk]ad|[Ss]ada|[Nn]ego|[Gg]lavna ideja|[Mm]olim|[Dd]a li|[Šš]panjol\w*'
                         r'|[Rr]iječ\w*|[Zz]nači|[Šš]to|[Šš]ta|[Jj]er|[Tt]akođer|[Uu]vijek|[Gg]dje|[Ss]a|[Tt]ko|[Zz]amjenic\w*|[Pp]rijedlog\w*'
                         r'|[Ii]menic\w*|[Pp]ridjev\w*|[Rr]ečenic\w*|[Vv]eoma|[Pp]uno|[Zz]bog|[Kk]roz|[Ii]li|[Vv]eć|[Bb]aš|[Kk]ao|[Ss]ve|[Ss]vi'
                         r'|[Nn]ešto|[Nn]išta|[Nn]aglasak\w*|[Aa]kcenat\w*|[Hh]iljad\w*|[Ss]edmic\w*|[Pp]orodic\w*|[Tt]ačn\w*)(?![^\W\d_])'),
