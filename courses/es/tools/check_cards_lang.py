@@ -14,7 +14,7 @@ Pārbauda:
                atkārtots teksts kartītē; vārds divreiz pēc kārtas; translation nesaskan ar 4. posma glosu
                (lang/<l>/vardi.tsv); piemēram nav zilā/violetā akcenta; LV oriģināls piemin latviešu/vācu/angļu valodu
                (jāpielāgo); mērķvalodas tekstā min latviešu valodu; nepareizas pēdiņas.
-  Kirilicas valodām (ru, uk): E — jaukti kirilicas/latīņu burti vienā vārdā, teksts bez kirilicas (netulkots);
+  Kirilicas valodām (ru, uk, bg): E — jaukti kirilicas/latīņu burti vienā vārdā, teksts bez kirilicas (netulkots);
                uk: krievu burti ы э ъ ё; W — latīņu vārds, kas nav spāņu; lielais burts pēc „Главное:”/„Головна думка:”;
                uk: apostrofs ' vai ʼ (jābūt ’).
                pl: kirilica vai čehu/slovāku/franču burti → E; W — pēdiņas “ " ‚ ‘ (jābūt „…” un «…»), lielais burts pēc „Główna myśl:”.
@@ -108,6 +108,14 @@ LANG = {
                         r'|[Vv]ide(?:ti|o|la|lo|li)|[Hh]te(?:ti|o|la|lo|li)|[Mm]lek\w*|[Pp]rimer\w*|[Pp]romen\w*|[Zz]amen\w*|[Mm]esec\w*'
                         r'|[Dd]evojk\w*|[Rr]azume(?:ti|o|la|li)|[Žž]ele(?:ti|o|la|li)|[Ss]eti(?:ti|o|la|li) se|[Pp]eva(?:ti|o|la|li)'
                         r'|(?![Nn]e(?:ćeš|ćemo|ćete)(?!\w))\w+(?:aćeš|aćemo|aćete|ićeš|ićemo|ićete|ećeš|ećemo|ećete)|\w+ti (?:ću|ćeš|ćemo|ćete))(?![^\W\d_])'),
+    # bg: kirilica (kā data/bg un 4. posms lang/bg), „Накратко:”, pēdiņas „…“ (iekšējās «…»). foreign — krievu/ukraiņu/serbu/maķedoniešu burti.
+    # badwords — rusismi (когда, сейчас, только, очень, который, также, всегда, является, была …) un „не ще” (jābūt „няма да”).
+    'bg': dict(hun=CACHE + '/bg/bg_BG', main='Накратко:', quotes='„“«»', letters='',
+               lvname=r'[Лл]атвий|[Лл]атвия|[Лл]атиш', strip=r'(?!)', badquotes='”"‘’‚', script='cyr', main_lower=True,
+               foreign='ыэёіїєґђјљњћџѓќѕЫЭЁІЇЄҐЂЈЉЊЋЏЃЌЅ',
+               badwords=r'(?<![^\W\d_])(?:[Кк]огда|[Сс]ейчас|[Тт]олько|[Оо]чень|[Хх]орошо|[Ее]сли|[Кк]отор\w*|[Тт]акже|[Вв]сегда'
+                        r'|[Яя]вля\w*|[Бб]ыл\w*|[Бб]ыть|[Сс]егодня|[Зз]автра|[Мм]ожно|[Нн]ельзя|[Сс]лишком'
+                        r'|[Нн]е ще|[Тт]ут же|[Пп]очему|[Пп]отому|[Чч]тобы|[Чч]то|[Гг]де|[Кк]уда|[Мм]ежду прочим)(?![^\W\d_])'),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
