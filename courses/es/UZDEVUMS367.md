@@ -76,6 +76,8 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 ### Mācības no SK k-24…k-27 pārbaudes
 43. Bohemismi: `zjednávať cenu` (ne „jednať o cene”), `tváriť sa, akoby` (ne „robiť, akoby”), `do skorého videnia`, `deklarovať` (ne „precleniť”). `z povolania` = pēc profesijas; por vocación = `z presvedčenia`.
 44. Rekcija: `napomáhať rozvoju` (datīvs), `povahy — pováh`; komats pirms salīdzinājuma „ako” tikai, ja seko teikums ar darbības vārdu; `ktorý` (ne „taký, kto”).
+46. (k-16…19) Neraksti „Bez se znamená X <slovāku infinitīvs>” → „Sloveso X bez se znamená …”; neraksti „sa pečie s asar” (= kopā ar) → „… sa povie asar, nie tostar”.
+47. Bohemismi: `nápoveď` (ne „nápoveda”), `štuchnúť` (ne „šťuchnúť”); `počas` = tā laikā, kamēr (ne termiņš „do týždňa”/en una semana); `dvojimi šatami`.
 45. Zilā slazda dēļ nepārveido teikumu negramatiski (b2:1745) — labāk izņem vārdu no zilā.
 
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS365/366
