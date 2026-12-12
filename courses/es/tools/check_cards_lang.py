@@ -111,7 +111,7 @@ LANG = {
     # bg: kirilica (kā data/bg un 4. posms lang/bg), „Накратко:”, pēdiņas „…“ (iekšējās «…»). foreign — krievu/ukraiņu/serbu/maķedoniešu burti.
     # badwords — rusismi (когда, сейчас, только, очень, который, также, всегда, является, была …) un „не ще” (jābūt „няма да”).
     'bg': dict(hun=CACHE + '/bg/bg_BG', main='Накратко:', quotes='„“«»', letters='',
-               lvname=r'[Лл]атвий|[Лл]атвия|[Лл]атиш', strip=r'(?!)', badquotes='”"‘’‚', script='cyr', main_lower=True,
+               lvname=r'(?<![^\W\d_])(?:[Лл]атвий|[Лл]атвия|[Лл]атиш)', strip=r'(?!)', badquotes='”"‘’‚', script='cyr', main_lower=True,
                foreign='ыэёіїєґђјљњћџѓќѕЫЭЁІЇЄҐЂЈЉЊЋЏЃЌЅ',
                badwords=r'(?<![^\W\d_])(?:[Кк]огда|[Сс]ейчас|[Тт]олько|[Оо]чень|[Хх]орошо|[Ее]сли|[Кк]отор\w*|[Тт]акже|[Вв]сегда'
                         r'|[Яя]вля\w*|[Бб]ыл\w*|[Бб]ыть|[Сс]егодня|[Зз]автра|[Мм]ожно|[Нн]ельзя|[Сс]лишком'
