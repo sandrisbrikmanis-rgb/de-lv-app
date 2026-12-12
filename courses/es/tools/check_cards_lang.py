@@ -89,6 +89,25 @@ LANG = {
                         r'|[Gg]dje|[Oo]vdje|[Oo]ndje|[Nn]igdje|[Ss]vugdje|[Dd]ijete|[Dd]jec\w*|[Ll]ijep\w*|[Vv]idje\w*|[Hh]tje\w*'
                         r'|[Mm]lijek\w*|[Bb]ijel\w*|[Rr]ijek\w*|[Cc]ijen\w*|[Ss]vijet\w*|[Vv]jer\w*|[Mm]jesec\w*|[Mm]jer\w*|[Pp]rimjer\w*'
                         r'|[Pp]romjen\w*|[Zz]amjen\w*|[Rr]azumje\w*|[Žž]elje(?:ti|la|lo|li)|[Dd]jevoj\w*|[Dd]jel\w*|[Ss]jeti\w*|[Cc]vijet\w*)(?![^\W\d_])'),
+    # bs: latīņu raksts, ijekavica, bosniešu leksika (kā data/bs un 4. posms lang/bs). Hunspell bs_BA + hr_HR (bs_BA mazs).
+    # badwords — kroātismi (tko, kruh, vlak, tisuća, tjedan, obitelj, povijest …), ekavica/srbismi (reč, predlog, lep, videti …),
+    # serbu futūrs (pisaćemo), „pisati ću”.
+    'bs': dict(hun=CACHE + '/bs/bs_BA|' + CACHE + '/hr/hr_HR', main='Glavna ideja:', quotes='„“‚‘', letters='čšžČŠŽ',
+               lvname=r'[Ll]atvijsk|[Ll]etonsk|[Ll]atvij', strip=r'(?!)', badquotes='”"«»’', main_lower=True, script='lat',
+               foreign='ěřůäôľĺŕťďňąęłśźżńàèùâêîûçœĚŘŮÄÔĽĹŔŤĎŇĄĘŁŚŹŻŃ',
+               badwords=r'(?<![^\W\d_])(?:[Tt]ko|[Nn]etko|[Nn]itko|[Ii]tko|[Ss]vatko|[Kk]ruh\w*|[Vv]lak(?:a|u|om|ovi|ove|ova)?'
+                        r'|[Tt]isuć\w*|[Tt]očn\w*|[Tt]očk\w*|[Kk]av(?:a|u|e|om)|[Pp]ovijest\w*|[Zz]nanost\w*|[Kk]emij\w*'
+                        r'|[Ee]urop\w*|[Oo]bitelj\w*|[Tt]jed(?:an|na|nu|nom|ni|ne|nima)|[Uu]vjet\w*|[Ll]iječni\w*|[Kk]azališt\w*'
+                        r'|[Nn]ogomet\w*|[Ss]veučiliš\w*|[Rr]ačunal\w*|[Zz]rakoplov\w*|[Tt]vrtk\w*|[Pp]oduzeć\w*|[Šš]panjolsk\w*|[Gg]lazb\w*'
+                        r'|[Jj]uh[aeiu]|[Žž]lic\w*|[Tt]ijekom|u tijeku|[Gg]lede|[Nn]azoč\w*|[Uu]porab\w*|[Vv]jerojatn\w*|[Pp]ogrešk\w*'
+                        r'|[Ss]udjelov\w*|[Dd]ojam|[Dd]ojm\w*|[Oo]bvez\w*|[Ii]zravn\w*|[Nn]eizravn\w*|[Ss]prež\w*|[Ss]prezanj\w*'
+                        r'|[Ss]iječ\w*|[Vv]eljač\w*|[Oo]žuj\w*|[Tt]ravanj|[Tt]ravnj(?:a|u|em)|[Ss]vib\w*|[Ll]ipanj|[Ll]ipnj\w*|[Ss]rpanj|[Ss]rpnj\w*'
+                        r'|[Rr]ujan|[Rr]ujn\w*|[Pp]rosin\w*|[Ss]rećan\w*|[Ss]rećn\w*|[Hh]leb\w*|[Ll]ekar\w*|[Nn]edelj\w*'
+                        r'|[Rr]eč|[Rr]eči|[Rr]ečju|[Rr]ečima|[Pp]redlog\w*|[Zz]amenic\w*|[Pp]ridev\w*|[Vv]reme|[Mm]est[aoue]'
+                        r'|[Uu]vek|[Pp]re|[Pp]osle|[Gg]de|[Oo]vde|[Oo]nde|[Nn]igde|[Dd]ete|[Dd]ec[aeiu]|[Ll]ep(?:a|o|i|e|u|ih|im|og|om)?'
+                        r'|[Vv]ide(?:ti|o|la|lo|li)|[Hh]te(?:ti|o|la|lo|li)|[Mm]lek\w*|[Pp]rimer\w*|[Pp]romen\w*|[Zz]amen\w*|[Mm]esec\w*'
+                        r'|[Dd]evojk\w*|[Rr]azume(?:ti|o|la|li)|[Žž]ele(?:ti|o|la|li)|[Ss]eti(?:ti|o|la|li) se|[Pp]eva(?:ti|o|la|li)'
+                        r'|\w+(?:aćeš|aćemo|aćete|ićeš|ićemo|ićete|ećeš|ećemo|ećete)|\w+ti (?:ću|ćeš|ćemo|ćete))(?![^\W\d_])'),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -129,11 +148,17 @@ def load_dict(path):
     return Dictionary.from_files(path)
 
 
+class _Multi:
+    def __init__(self, Ds): self.Ds = Ds
+    def lookup(self, w): return any(D.lookup(w) for D in self.Ds)
+
+
 class Spell:
     def __init__(self, path, ok=(), cyr=False):
         self.cyr = cyr  # kirilicas valodai vārds bez kirilicas nav mērķvalodas vārds (uk_UA spylls pieņem jebkuru latīņu vārdu)
-        try:
-            self.D = load_dict(path)
+        try:  # vairākas vārdnīcas ar „|” (bs: bs_BA|hr_HR) — vārds der, ja to pieņem kāda no tām
+            Ds = [load_dict(x) for x in path.split('|')]
+            self.D = Ds[0] if len(Ds) == 1 else _Multi(Ds)
         except Exception as e:  # noqa — bez Hunspell pārējās pārbaudes tik un tā notiek
             print(f'! Hunspell {path} nav pieejams ({e}) — Hunspell pārbaude izlaista')
             self.D = None

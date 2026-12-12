@@ -1,0 +1,12 @@
+Tu esi tulkošanas pavediens. Pārtulko spāņu kursa skaidrojošās kartītes no latviešu valodas bosniešu valodā (standardni bosanski jezik, LATINICA, IJEKAVICA, bosniešu leksika) — failus FILES — un pievieno krāsu akcentus. Strādā taupīgi: nelasi lieku, neizdrukā lielus failus pilnībā. Paralēli strādā citi pavedieni ar citiem failiem — aiztiec TIKAI savus failus.
+
+Repo: /home/claude/de-lv-app (zars spanu-valoda). Darba mape: /home/claude/de-lv-app/courses/es. Vide gatava (spylls; Hunspell /home/claude/cache/bs/bs_BA + /home/claude/cache/hr/hr_HR, /home/claude/es/cache/es_ES; check_cards_lang.py atbalsta `bs`).
+
+1. Izlasi: `courses/es/UZDEVUMS370.md` pilnībā (galvenie noteikumi; īpaši 14–50: ijekavica, bosniešu leksika — ko, hiljada, hljeb, voz, tačno, historija, porodica, sedmica, španski, tokom, također; futur „pisat ću”; pēdiņas „…“; „sa prijedlogom de”), akcentu daļu `UZDEVUMS365.md`. Formāta/akcentu paraugs — apstiprinātās serbu `cards/sr/k-01.json` (apskati 2–3 kartītes; NEtulko no serbu vai horvātu — ekavica, „pisaću” un kroātismi bosniešu valodā ir kļūdas!). Bosniešu stilam — 2–3 `study` teksti no `../../data/bs/a1.js` (grep „Glavna ideja”).
+2. Avots `cards/lv/k-NN.json`; glosas `lang/bs/vardi.tsv` (noteikumi 8, 23). Drīkst skatīt `cards/de`, `cards/en` nozīmei. Netulko no SR/HR/SK/CS/PL/RU/UK.
+3. Tulko pa daļām (~10 kartītes), daļas /home/claude/w/TAG_kNN_part_MM.json; spāņu laukus (id, level, de, es, type, forms, examples[].es, comparison[].word, comparison[].example spāņu daļa) kopē ar skriptu no LV. Apvieno `cards/bs/k-NN.json` (indent=1, ensure_ascii=False, bez `check`).
+4. `python3 tools/gen_accents.py cards/bs/k-NN.json cards/bs/k-NN.json`, tad `python3 tools/claude_threads/copy_es_blue.py bs sr k-NN …` (savi faili), tad pārskati violetos/zilos katrai kartītei (violetais katram piemēram ar zilo, tajā formā kā tekstā, ar se/si, ja tieši blakus; futūrs kopā ar ću; izmet nejaušos violetos; zilo slazdi a/o/u/da/se/si/mi/ti/tu/te/no/ni/para/forma/malo/nada/sin/sol/red/cena …).
+5. `HUNSPELL_CACHE=/home/claude/cache ES_HUNSPELL=/home/claude/es/cache/es_ES python3 tools/check_cards_lang.py bs <savi faili>` → E = 0. Izskati W, labo kļūdas (īpaši „nevēlami vārdi” — kroātismi, ekavica, serbu futūrs; Hunspell bs_BA+hr_HR pieņem arī kroātismus — paļaujies uz noteikumu 38–39 sarakstu). Spāņu tekstu nemaini.
+6. Nekādu git; nemaini citus repo failus.
+
+Atskaite latviski, ≤ 20 rindas: check kopsavilkums (E/W) savām kartītēm; palikušie W grupās; pielāgotās LV/vācu/angļu piezīmes (id + īsi); `none: true` id; šaubas (id).
