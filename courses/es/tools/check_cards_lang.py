@@ -96,7 +96,7 @@ LANG = {
                lvname=r'[Ll]atvijsk|[Ll]etonsk|[Ll]atvij', strip=r'(?!)', badquotes='”"«»’', main_lower=True, script='lat',
                foreign='ěřůäôľĺŕťďňąęłśźżńàèùâêîûçœĚŘŮÄÔĽĹŔŤĎŇĄĘŁŚŹŻŃ',
                badwords=r'(?<![^\W\d_])(?:[Tt]ko|[Nn]etko|[Nn]itko|[Ii]tko|[Ss]vatko|[Kk]ruh\w*|[Vv]lak(?:a|u|om|ovi|ove|ova)?'
-                        r'|[Tt]isuć\w*|[Tt]očn\w*|[Tt]očk\w*|[Kk]av(?:a|u|e|om)|[Pp]ovijest\w*|[Zz]nanost\w*|[Kk]emij\w*'
+                        r'|[Tt]isuć\w*|[Tt]očn\w*|[Tt]očk(?!ov)\w*|[Kk]av(?:a|u|e|om)|[Pp]ovijest\w*|[Zz]nanost\w*|[Kk]emij\w*'
                         r'|[Ee]urop\w*|[Oo]bitelj\w*|[Tt]jed(?:an|na|nu|nom|ni|ne|nima)|[Uu]vjet\w*|[Ll]iječni\w*|[Kk]azališt\w*'
                         r'|[Nn]ogomet\w*|[Ss]veučiliš\w*|[Rr]ačunal\w*|[Zz]rakoplov\w*|[Tt]vrtk\w*|[Pp]oduzeć\w*|[Šš]panjolsk\w*|[Gg]lazb\w*'
                         r'|[Jj]uh[aeiu]|[Žž]lic\w*|[Tt]ijekom|u tijeku|[Gg]lede|[Nn]azoč\w*|[Uu]porab\w*|[Vv]jerojatn\w*|[Pp]ogrešk\w*'
@@ -107,7 +107,7 @@ LANG = {
                         r'|[Uu]vek|[Pp]re|[Pp]osle|[Gg]de|[Oo]vde|[Oo]nde|[Nn]igde|[Dd]ete|[Dd]ec[aeiu]|[Ll]ep(?:a|o|i|e|u|ih|im|og|om)?'
                         r'|[Vv]ide(?:ti|o|la|lo|li)|[Hh]te(?:ti|o|la|lo|li)|[Mm]lek\w*|[Pp]rimer\w*|[Pp]romen\w*|[Zz]amen\w*|[Mm]esec\w*'
                         r'|[Dd]evojk\w*|[Rr]azume(?:ti|o|la|li)|[Žž]ele(?:ti|o|la|li)|[Ss]eti(?:ti|o|la|li) se|[Pp]eva(?:ti|o|la|li)'
-                        r'|\w+(?:aćeš|aćemo|aćete|ićeš|ićemo|ićete|ećeš|ećemo|ećete)|\w+ti (?:ću|ćeš|ćemo|ćete))(?![^\W\d_])'),
+                        r'|(?![Nn]e(?:ćeš|ćemo|ćete)(?!\w))\w+(?:aćeš|aćemo|aćete|ićeš|ićemo|ićete|ećeš|ećemo|ećete)|\w+ti (?:ću|ćeš|ćemo|ćete))(?![^\W\d_])'),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -328,7 +328,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 ba = re.findall(r"[\u0400-\u04FF]['\u02BC][\u0400-\u04FF]", t)
                 if ba: R('W', f'{k}: apostrofs jābūt {cfg["apos"]} {ba}')
             if re.search(cfg['lvname'], t): R('W', f'{k}: min latviešu valodu: {t[:80]}')
-            if cfg.get('badwords') and (bw := re.findall(cfg['badwords'], t)):
+            if cfg.get('badwords') and (bw := [x for x in re.findall(cfg['badwords'], t) if x.lower() not in S]):
                 R('W', f'{k}: nevēlami vārdi/konstrukcijas (citas valodas normas) {bw}')
             if cfg.get('ijek') and (ij := ijek_words(t, SP)):
                 R('W', f'{k}: iespējama ijekavica (ekavisks variants arī ir vārds) {ij}')
