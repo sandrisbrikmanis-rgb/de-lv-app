@@ -1,0 +1,11637 @@
+[
+ {
+  "id": "a2:579",
+  "level": "A2",
+  "de": "gerade",
+  "es": "recto",
+  "type": "DE",
+  "translation": "прав",
+  "forms": [
+   "recto",
+   "recta",
+   "todo recto",
+   "derecho",
+   "ahora mismo"
+  ],
+  "explanation": [
+   "Главна идеја: recto значи „прав“ (линија, пат, грб): una línea recta. Во упатствата за патот todo recto — право напред: Siga todo recto.",
+   "Форми: recto, recta, rectos, rectas. Прав агол — el ángulo recto.",
+   "„Токму сега, во моментов“ на шпански е ahora mismo или estar + gerundio: Estoy comiendo. Парен број — un número par."
+  ],
+  "examples": [
+   {
+    "es": "Siga todo recto y luego a la derecha.",
+    "lv": "Продолжете право, а потоа надесно."
+   },
+   {
+    "es": "Dibuja una línea recta.",
+    "lv": "Нацртај права линија."
+   },
+   {
+    "es": "Siéntate recto.",
+    "lv": "Седи право."
+   },
+   {
+    "es": "Ahora mismo no puedo, estoy cocinando.",
+    "lv": "Токму сега не можам, готвам."
+   },
+   {
+    "es": "El cuatro es un número par.",
+    "lv": "Четири е парен број."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "derecho",
+    "meaning": "исправен; десен",
+    "example": "Ponte derecho. – Исправи се."
+   },
+   {
+    "word": "directo",
+    "meaning": "директен",
+    "example": "Es un vuelo directo. – Тоа е директен лет."
+   },
+   {
+    "word": "ahora mismo",
+    "meaning": "токму сега",
+    "example": "Lo hago ahora mismo. – Ќе го направам веднаш."
+   }
+  ],
+  "tip": [
+   "Во упатствата за патот: todo recto — право напред.",
+   "Токму сега правам нешто — estar + gerundio: Estoy leyendo."
+  ],
+  "important": [
+   "A la derecha значи „надесно“, а todo recto — „право“; не ги мешај!",
+   "Recto се согласува со именката: una calle recta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "todo recto",
+      "recto",
+      "recta"
+     ],
+     "purple": [
+      "прав",
+      "право"
+     ]
+    },
+    {
+     "blue": [
+      "recto",
+      "recta"
+     ],
+     "purple": [
+      "Прав"
+     ]
+    },
+    {
+     "blue": [
+      "ahora mismo"
+     ],
+     "purple": [
+      "Токму сега"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "todo recto",
+       "recto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "право"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "recta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "права"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "recto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "право"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ahora mismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Токму сега"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "derecho"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "исправен",
+       "десен"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "directo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "директен"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ahora mismo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "токму сега"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "todo recto",
+      "recto"
+     ],
+     "purple": [
+      "право"
+     ]
+    },
+    {
+     "purple": [
+      "Токму сега"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "todo recto",
+      "recto"
+     ],
+     "purple": [
+      "право"
+     ]
+    },
+    {
+     "blue": [
+      "Recto",
+      "recta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:584",
+  "level": "A2",
+  "de": "Geschmack",
+  "es": "el sabor • el gusto",
+  "type": "PAIR",
+  "translation": "вкус",
+  "forms": [
+   "sabor",
+   "gusto",
+   "sabe a",
+   "saber a",
+   "gustar"
+  ],
+  "explanation": [
+   "Главна идеја: вкусот на храната на шпански е el sabor: un helado con sabor a fresa. Естетскиот вкус на човекот и сетилото за вкус — el gusto: Tiene buen gusto.",
+   "Кога нешто има некаков вкус — saber a: Sabe a limón. Се допаѓа — gustar: Me gusta.",
+   "Со задоволство — con mucho gusto; Мило ми е (при запознавање) — Mucho gusto."
+  ],
+  "examples": [
+   {
+    "es": "¿De qué sabor quieres el helado?",
+    "lv": "Со кој вкус сакаш сладолед?"
+   },
+   {
+    "es": "Esta sopa no tiene sabor.",
+    "lv": "Оваа супа нема вкус."
+   },
+   {
+    "es": "Tu hermana tiene muy buen gusto.",
+    "lv": "Твојата сестра има многу добар вкус."
+   },
+   {
+    "es": "Sabe a chocolate.",
+    "lv": "Има вкус на чоколадо."
+   },
+   {
+    "es": "Mucho gusto, soy Laura.",
+    "lv": "Мило ми е, јас сум Лаура."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "saber a",
+    "meaning": "има вкус на",
+    "example": "El agua sabe a cloro. – Водата има вкус на хлор."
+   },
+   {
+    "word": "gustar",
+    "meaning": "се допаѓа; е вкусно",
+    "example": "Me gusta el café. – Ми се допаѓа кафето."
+   },
+   {
+    "word": "el olor",
+    "meaning": "мирис",
+    "example": "Me encanta el olor del pan. – Многу ми се допаѓа мирисот на лебот."
+   }
+  ],
+  "tip": [
+   "За храна — sabor; за човек — gusto.",
+   "Mucho gusto — мило ми е (при запознавање)."
+  ],
+  "important": [
+   "Не кажувај El helado tiene buen gusto; правилно е: tiene buen sabor.",
+   "Има вкус на нешто — saber a, а не saber como."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el gusto",
+      "el sabor",
+      "sabor",
+      "gusto"
+     ],
+     "purple": [
+      "вкусот",
+      "вкус"
+     ]
+    },
+    {
+     "blue": [
+      "saber a",
+      "gustar",
+      "Sabe a"
+     ],
+     "purple": [
+      "има некаков вкус",
+      "Се допаѓа"
+     ]
+    },
+    {
+     "blue": [
+      "gusto"
+     ],
+     "purple": [
+      "Мило ми е",
+      "задоволство"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sabor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вкус"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sabor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вкус"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gusto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вкус"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sabe a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Има вкус на"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gusto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Мило ми е"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "saber a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "има вкус на"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "gustar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "се допаѓа",
+       "е вкусно"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el olor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мирис"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sabor",
+      "gusto"
+     ]
+    },
+    {
+     "blue": [
+      "gusto"
+     ],
+     "purple": [
+      "мило ми е"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sabor",
+      "gusto"
+     ]
+    },
+    {
+     "blue": [
+      "saber a"
+     ],
+     "purple": [
+      "Има вкус на"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:591",
+  "level": "A2",
+  "de": "gewinnen",
+  "es": "triunfar",
+  "type": "DE",
+  "translation": "победува; победи; успева; успее",
+  "forms": [
+   "triunfar",
+   "triunfó",
+   "ganar",
+   "ganó",
+   "ganamos",
+   "tocó"
+  ],
+  "explanation": [
+   "Главна идеја: triunfar значи „триумфира, постигнува голем успех“: Triunfó como actriz. Победува во игра — ganar: Ganamos el partido.",
+   "Двата глагола се правилни. Ganar значи и „заработува пари“: Gana mucho dinero.",
+   "Добивка на лотарија често се изразува со tocar: Me ha tocado la lotería."
+  ],
+  "examples": [
+   {
+    "es": "El equipo local ganó tres a uno.",
+    "lv": "Домашниот тим победи со три спрема еден."
+   },
+   {
+    "es": "¿Quién ganó las elecciones?",
+    "lv": "Кој победи на изборите?"
+   },
+   {
+    "es": "La película triunfó en todo el mundo.",
+    "lv": "Филмот постигна успех во целиот свет."
+   },
+   {
+    "es": "Quiere triunfar como cantante.",
+    "lv": "Таа сака да успее како пејачка."
+   },
+   {
+    "es": "Le tocó la lotería.",
+    "lv": "Тој доби на лотарија."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ganar",
+    "meaning": "победува; заработува",
+    "example": "Gano poco dinero. – Заработувам малку пари."
+   },
+   {
+    "word": "vencer",
+    "meaning": "совладува; поразува",
+    "example": "Vencieron al campeón. – Го поразија шампионот."
+   },
+   {
+    "word": "perder",
+    "meaning": "губи",
+    "example": "Perdimos el partido. – Го изгубивме натпреварот."
+   }
+  ],
+  "tip": [
+   "Во игра, облог — ganar; во животот, кариерата — triunfar.",
+   "Победува некого — ganar a alguien: Ganamos a Francia."
+  ],
+  "important": [
+   "Со лице или тим — личниот предлог a: ganar al Real Madrid.",
+   "Постигнува успех — tener éxito или triunfar, а не ganar éxito."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "triunfar",
+      "Ganamos",
+      "Triunfó",
+      "ganar"
+     ],
+     "purple": [
+      "триумфира",
+      "постигнува голем успех",
+      "Победува"
+     ]
+    },
+    {
+     "blue": [
+      "Ganar"
+     ],
+     "purple": [
+      "заработува"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ganó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "победи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ganó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "победи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "triunfó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "постигна успех"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "triunfar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "да успее"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tocó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "доби"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ganar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "победува",
+       "заработува"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vencer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "совладува",
+       "поразува"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "perder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "губи"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "triunfar",
+      "ganar"
+     ]
+    },
+    {
+     "blue": [
+      "Ganamos",
+      "ganar"
+     ],
+     "purple": [
+      "Победува"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ganar"
+     ]
+    },
+    {
+     "blue": [
+      "triunfar",
+      "ganar"
+     ],
+     "purple": [
+      "Постигнува успех"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:594",
+  "level": "A2",
+  "de": "gießen",
+  "es": "regar • verter",
+  "type": "IRREG",
+  "translation": "полева; полее; истура; истури",
+  "forms": [
+   "regar",
+   "riego",
+   "riega",
+   "regado",
+   "riegue",
+   "verter",
+   "vierte"
+  ],
+  "explanation": [
+   "Главна идеја: полевање растенија на шпански е regar: Riega las plantas. Истурање течност во сад — verter или echar: Vierte el agua en el vaso.",
+   "Regar се конјугира со e → ie: riego, riegas, riega, regamos, regáis, riegan; indefinido regué (g → gu); subjuntivo que riegue.",
+   "Врне дожд — llover: Llueve mucho. И кога полеваш јадење со сос, се вели regar."
+  ],
+  "examples": [
+   {
+    "es": "Riego el jardín por la tarde.",
+    "lv": "Ја полевам градината попладне."
+   },
+   {
+    "es": "¿Has regado las plantas?",
+    "lv": "Дали ги полеа растенијата?"
+   },
+   {
+    "es": "Vierte la mezcla en el molde.",
+    "lv": "Истури ја смесата во калапот."
+   },
+   {
+    "es": "Está lloviendo a cántaros.",
+    "lv": "Врне како од кофа."
+   },
+   {
+    "es": "Riega la carne con un poco de vino.",
+    "lv": "Полеј го месото со малку вино."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llover",
+    "meaning": "врне (дожд)",
+    "example": "Mañana va a llover. – Утре ќе врне."
+   },
+   {
+    "word": "echar",
+    "meaning": "налева; става",
+    "example": "Échame un poco de agua. – Налеј ми малку вода."
+   },
+   {
+    "word": "mojar",
+    "meaning": "наквасува; намокрува",
+    "example": "No mojes el suelo. – Не го мокри подот."
+   }
+  ],
+  "tip": [
+   "Растенија — regar; пијалак — echar или servir.",
+   "Врне дожд — llueve."
+  ],
+  "important": [
+   "Во сегашно време ie: riego, riega; а не rego.",
+   "Во indefinido формата за yo е со u: regué."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "verter",
+      "Vierte",
+      "Riega",
+      "echar",
+      "regar"
+     ],
+     "purple": [
+      "полевање",
+      "Истурање"
+     ]
+    },
+    {
+     "blue": [
+      "riegue",
+      "riega",
+      "riego",
+      "Regar"
+     ]
+    },
+    {
+     "blue": [
+      "llover",
+      "regar"
+     ],
+     "purple": [
+      "полеваш",
+      "Врне"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Riego"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "полевам"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "regado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "полеа"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Vierte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Истури"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "Riega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Полеј"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llover"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "врне"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "echar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "налева",
+       "става"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mojar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "наквасува",
+       "намокрува"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "echar",
+      "regar"
+     ]
+    },
+    {
+     "purple": [
+      "Врне"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "riega",
+      "riego"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a2:599",
+  "level": "A2",
+  "de": "Gott",
+  "es": "el dios",
+  "type": "DE",
+  "translation": "бог",
+  "forms": [
+   "dios",
+   "Dios",
+   "dioses",
+   "diosa"
+  ],
+  "explanation": [
+   "Главна идеја: el dios значи „бог“ (во митологијата): los dioses griegos. Во христијанството и во другите монотеистички религии Бог се пишува со голема буква и без член: Dios.",
+   "Во женски род — la diosa; во множина los dioses.",
+   "Изрази: ¡Dios mío! (Боже мој!), gracias a Dios (фала му на Бога), si Dios quiere (ако Бог даде)."
+  ],
+  "examples": [
+   {
+    "es": "Los romanos tenían muchos dioses.",
+    "lv": "Римјаните имаа многу богови."
+   },
+   {
+    "es": "Creen en Dios.",
+    "lv": "Тие веруваат во Бог."
+   },
+   {
+    "es": "¡Dios mío, qué susto!",
+    "lv": "Боже мој, како се исплашив!"
+   },
+   {
+    "es": "Gracias a Dios, no pasó nada.",
+    "lv": "Фала му на Бога, ништо не се случи."
+   },
+   {
+    "es": "Era la diosa del amor.",
+    "lv": "Таа беше божица на љубовта."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la diosa",
+    "meaning": "божица",
+    "example": "Es una diosa griega. – Тоа е грчка божица."
+   },
+   {
+    "word": "el cielo",
+    "meaning": "небо",
+    "example": "Está en el cielo. – Тој е на небото."
+   },
+   {
+    "word": "la iglesia",
+    "meaning": "црква",
+    "example": "Vamos a la iglesia. – Одиме во црква."
+   }
+  ],
+  "tip": [
+   "Во религијата — Dios со голема буква, без член.",
+   "Боже мој! — ¡Dios mío!"
+  ],
+  "important": [
+   "Кога зборуваш за единствениот Бог, не кажувај el Dios; правилно е: Dios.",
+   "Верува во нешто — creer en: creer en Dios."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el dios",
+      "dioses",
+      "dios",
+      "Dios"
+     ],
+     "purple": [
+      "бог",
+      "Бог"
+     ]
+    },
+    {
+     "blue": [
+      "la diosa",
+      "dioses",
+      "diosa"
+     ]
+    },
+    {
+     "blue": [
+      "Dios"
+     ],
+     "purple": [
+      "Бог"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dioses"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "богови"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Dios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Бог"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Dios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Боже"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Dios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Бога"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "божица"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la diosa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "божица"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cielo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "небо"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la iglesia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "црква"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Dios"
+     ]
+    },
+    {
+     "blue": [
+      "Dios"
+     ],
+     "purple": [
+      "Боже мој"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el Dios",
+      "Dios"
+     ],
+     "purple": [
+      "Бог"
+     ]
+    },
+    {
+     "blue": [
+      "Dios"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:602",
+  "level": "A2",
+  "de": "gratulieren",
+  "es": "felicitar",
+  "type": "PREP",
+  "translation": "честита",
+  "forms": [
+   "felicitar",
+   "felicito",
+   "felicitaron",
+   "felicidades",
+   "enhorabuena",
+   "felicitaciones"
+  ],
+  "explanation": [
+   "Главна идеја: felicitar значи „честита“. Причината се додава со por: Te felicito por tu ascenso.",
+   "За роденден — felicitar a alguien por su cumpleaños или само felicitar: Llamé a mi madre para felicitarla.",
+   "Честитам! — ¡Felicidades! или ¡Enhorabuena! (за успех). Честитка — la felicitación."
+  ],
+  "examples": [
+   {
+    "es": "Te felicito por el nuevo trabajo.",
+    "lv": "Ти честитам за новата работа."
+   },
+   {
+    "es": "Todos lo felicitaron por su boda.",
+    "lv": "Сите му честитаа за свадбата."
+   },
+   {
+    "es": "¡Felicidades por tu cumpleaños!",
+    "lv": "Честитки за роденденот!"
+   },
+   {
+    "es": "¡Enhorabuena! Has aprobado.",
+    "lv": "Честитам! Положи."
+   },
+   {
+    "es": "Recibí muchas felicitaciones.",
+    "lv": "Добив многу честитки."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "¡felicidades!",
+    "meaning": "честитки!; сѐ најдобро!",
+    "example": "¡Felicidades, abuela! – Сѐ најдобро, бабо!"
+   },
+   {
+    "word": "¡enhorabuena!",
+    "meaning": "честитам! (за успех)",
+    "example": "¡Enhorabuena por el premio! – Честитки за наградата!"
+   },
+   {
+    "word": "agradecer",
+    "meaning": "заблагодарува",
+    "example": "Te agradezco el regalo. – Ти благодарам за подарокот."
+   }
+  ],
+  "tip": [
+   "За роденден — ¡Felicidades!; за успех — ¡Enhorabuena!",
+   "Честита за нешто — felicitar por."
+  ],
+  "important": [
+   "Не кажувај felicitar con; правилно е: felicitar por.",
+   "Лицето се додава со a: felicitar a Ana."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "felicitar",
+      "felicito"
+     ],
+     "purple": [
+      "честита"
+     ]
+    },
+    {
+     "blue": [
+      "felicitar"
+     ]
+    },
+    {
+     "blue": [
+      "¡Felicidades!",
+      "¡Enhorabuena!",
+      "Felicidades",
+      "Enhorabuena"
+     ],
+     "purple": [
+      "Честитам",
+      "Честитка"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "felicito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "честитам"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "felicitaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "честитаа"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Felicidades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Честитки"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Enhorabuena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Честитам"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "felicitaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "честитки"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "¡felicidades!"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "честитки",
+       "сѐ најдобро"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "¡enhorabuena!"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "честитам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "agradecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "заблагодарува"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "¡Felicidades!",
+      "¡Enhorabuena!",
+      "Felicidades",
+      "Enhorabuena"
+     ]
+    },
+    {
+     "blue": [
+      "felicitar"
+     ],
+     "purple": [
+      "Честита"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "felicitar"
+     ]
+    },
+    {
+     "blue": [
+      "felicitar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:606",
+  "level": "A2",
+  "de": "Grund",
+  "es": "el motivo",
+  "type": "DE",
+  "translation": "причина; мотив",
+  "forms": [
+   "motivo",
+   "motivos",
+   "razón",
+   "causa",
+   "fondo"
+  ],
+  "explanation": [
+   "Главна идеја: el motivo значи „причина, мотив“: ¿Cuál es el motivo de tu visita?",
+   "Синоними: la razón, la causa. Од некоја причина — por algún motivo; без причина — sin motivo.",
+   "Земја, почва — la tierra; во суштина — en el fondo."
+  ],
+  "examples": [
+   {
+    "es": "No sé el motivo de su enfado.",
+    "lv": "Не ја знам причината за неговата лутина."
+   },
+   {
+    "es": "Se fue sin motivo.",
+    "lv": "Си отиде без причина."
+   },
+   {
+    "es": "Por motivos personales, no puedo ir.",
+    "lv": "Од лични причини не можам да дојдам."
+   },
+   {
+    "es": "¿Cuál es la razón?",
+    "lv": "Кој е разлогот?"
+   },
+   {
+    "es": "En el fondo, es buena persona.",
+    "lv": "Во суштина, тој е добар човек."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la razón",
+    "meaning": "разлог; право",
+    "example": "Tienes razón. – Во право си."
+   },
+   {
+    "word": "la causa",
+    "meaning": "причина (на настан)",
+    "example": "La causa del accidente fue la lluvia. – Причината за несреќата беше дождот."
+   },
+   {
+    "word": "el fondo",
+    "meaning": "дно; суштина",
+    "example": "Está en el fondo del cajón. – Тоа е на дното на фиоката."
+   }
+  ],
+  "tip": [
+   "Од некоја причина — por motivos de: por motivos de salud.",
+   "Од која причина? — ¿Por qué motivo?"
+  ],
+  "important": [
+   "Motivo е во машки род: el motivo.",
+   "Razón значи и „право“: tener razón (да си во право)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el motivo",
+      "motivo"
+     ],
+     "purple": [
+      "причина",
+      "мотив"
+     ]
+    },
+    {
+     "blue": [
+      "la causa",
+      "la razón",
+      "motivo",
+      "razón",
+      "causa"
+     ],
+     "purple": [
+      "причина"
+     ]
+    },
+    {
+     "blue": [
+      "el fondo",
+      "fondo"
+     ],
+     "purple": [
+      "суштина"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "el motivo",
+       "motivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "причината"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "motivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "причина"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "motivos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "причини"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "razón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "разлогот"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fondo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Во суштина"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la razón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "разлог",
+       "право"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la causa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "причина"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fondo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дно",
+       "суштина"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "motivos"
+     ],
+     "purple": [
+      "причина"
+     ]
+    },
+    {
+     "blue": [
+      "motivo"
+     ],
+     "purple": [
+      "причина"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el motivo",
+      "Motivo",
+      "motivo"
+     ]
+    },
+    {
+     "blue": [
+      "Razón",
+      "razón"
+     ],
+     "purple": [
+      "право"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:631",
+  "level": "A2",
+  "de": "hängen",
+  "es": "colgar",
+  "type": "IRREG",
+  "translation": "виси; закачува; закачи",
+  "forms": [
+   "colgar",
+   "cuelga",
+   "cuelgo",
+   "cuelgues",
+   "colgado",
+   "colgué",
+   "descolgar"
+  ],
+  "explanation": [
+   "Главна идеја: colgar значи „закачува, обесува“ (Cuelga el abrigo aquí) и „виси“ (La lámpara cuelga del techo). На телефон — спушта слушалка: No cuelgues.",
+   "Се конјугира со o → ue: cuelgo, cuelgas, cuelga, colgamos, colgáis, cuelgan; indefinido colgué; subjuntivo que cuelgue.",
+   "Состојбата „виси“ — estar colgado: El cuadro está colgado en la pared. Објавува на интернет — colgar una foto."
+  ],
+  "examples": [
+   {
+    "es": "Cuelga la chaqueta en el armario.",
+    "lv": "Закачи ја јакната во плакарот."
+   },
+   {
+    "es": "Hay un cuadro colgado en la pared.",
+    "lv": "На ѕидот виси слика."
+   },
+   {
+    "es": "La ropa cuelga en el balcón.",
+    "lv": "Облеката виси на балконот."
+   },
+   {
+    "es": "No cuelgues, ahora vuelvo.",
+    "lv": "Не ја спуштај слушалката, веднаш се враќам."
+   },
+   {
+    "es": "Colgué las fotos en internet.",
+    "lv": "Ги објавив фотографиите на интернет."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poner",
+    "meaning": "става",
+    "example": "Pon el cuadro aquí. – Стави ја сликата тука."
+   },
+   {
+    "word": "la percha",
+    "meaning": "закачалка",
+    "example": "Usa una percha. – Користи закачалка."
+   },
+   {
+    "word": "descolgar",
+    "meaning": "откачува; крева слушалка",
+    "example": "Descuelga el teléfono. – Крени ја слушалката."
+   }
+  ],
+  "tip": [
+   "Закачува — colgar; виси — está colgado или cuelga.",
+   "На телефон: colgar — спушта слушалка, descolgar — ја крева."
+  ],
+  "important": [
+   "Во сегашно време ue: cuelgo, cuelga; а не colgo.",
+   "Во indefinido формата за yo е со u: colgué."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuelgues",
+      "colgar",
+      "Cuelga",
+      "cuelga"
+     ],
+     "purple": [
+      "виси",
+      "закачува",
+      "обесува",
+      "спушта слушалка"
+     ]
+    },
+    {
+     "blue": [
+      "colgué",
+      "cuelga",
+      "cuelgo"
+     ]
+    },
+    {
+     "blue": [
+      "colgado",
+      "colgar"
+     ],
+     "purple": [
+      "виси",
+      "Објавува"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cuelga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Закачи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colgado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "виси"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuelga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "виси"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuelgues"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "спуштај"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Colgué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "објавив"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poner"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "става"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la percha"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "закачалка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "descolgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "откачува",
+       "крева слушалка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "colgado",
+      "colgar",
+      "cuelga"
+     ],
+     "purple": [
+      "виси",
+      "Закачува"
+     ]
+    },
+    {
+     "blue": [
+      "descolgar",
+      "colgar"
+     ],
+     "purple": [
+      "спушта слушалка"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cuelga",
+      "cuelgo"
+     ]
+    },
+    {
+     "blue": [
+      "colgué"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:635",
+  "level": "A2",
+  "de": "hässlich",
+  "es": "feo",
+  "type": "SERESTAR",
+  "translation": "грд",
+  "forms": [
+   "feo",
+   "fea",
+   "bonito",
+   "guapo"
+  ],
+  "explanation": [
+   "Главна идеја: feo значи „грд“. Ser feo — изглед, особина: Es un edificio feo. Estar feo — моментално изгледа лошо или ситуацијата е непријатна: La cosa está fea.",
+   "Форми: feo, fea, feos, feas. Спротивно — bonito, за човек — guapo.",
+   "И постапка може да биде „грда“: Eso fue muy feo (Тоа беше многу грдо)."
+  ],
+  "examples": [
+   {
+    "es": "Ese edificio es muy feo.",
+    "lv": "Таа зграда е многу грда."
+   },
+   {
+    "es": "Este jersey es un poco feo.",
+    "lv": "Овој џемпер е малку грд."
+   },
+   {
+    "es": "Con esta lluvia, el parque está feo.",
+    "lv": "Со овој дожд паркот изгледа грдо."
+   },
+   {
+    "es": "El tiempo se ha puesto feo.",
+    "lv": "Времето се расипа."
+   },
+   {
+    "es": "Eso que hiciste fue muy feo.",
+    "lv": "Тоа што го направи беше многу грдо."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "bonito",
+    "meaning": "убав",
+    "example": "Es una casa bonita. – Тоа е убава куќа."
+   },
+   {
+    "word": "guapo",
+    "meaning": "згоден (за човек)",
+    "example": "Tu novio es muy guapo. – Твоето момче е многу згодно."
+   },
+   {
+    "word": "horrible",
+    "meaning": "ужасен",
+    "example": "Hace un tiempo horrible. – Времето е ужасно."
+   }
+  ],
+  "tip": [
+   "Грд по природа — ser feo; сега изгледа лошо — estar feo.",
+   "Спротивности: feo — bonito, guapo."
+  ],
+  "important": [
+   "За човек feo може да навреди; поучтиво е — no es muy guapo.",
+   "Се согласува со именката: una casa fea."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "feo",
+      "fea"
+     ],
+     "purple": [
+      "грд"
+     ]
+    },
+    {
+     "blue": [
+      "bonito",
+      "guapo",
+      "feo",
+      "fea"
+     ]
+    },
+    {
+     "blue": [
+      "feo"
+     ],
+     "purple": [
+      "грда",
+      "грдо"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "feo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "грда"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "feo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "грд"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "feo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "грдо"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "feo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "се расипа"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "feo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "грдо"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "bonito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "убав"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "guapo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "згоден"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "horrible"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ужасен"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "feo"
+     ],
+     "purple": [
+      "Грд"
+     ]
+    },
+    {
+     "blue": [
+      "bonito",
+      "guapo",
+      "feo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "guapo",
+      "feo"
+     ]
+    },
+    {
+     "blue": [
+      "fea"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:641",
+  "level": "A2",
+  "de": "Hausfrau",
+  "es": "el ama de casa",
+  "type": "GENDER",
+  "translation": "домаќинка",
+  "forms": [
+   "ama de casa",
+   "amas de casa",
+   "un ama",
+   "amo de casa"
+  ],
+  "explanation": [
+   "Главна идеја: el ama de casa значи „домаќинка“. Ama е именка од женски род, но во еднина се вели el и un, бидејќи зборот почнува со нагласено a- (како el agua).",
+   "Придавката останува во женски род: un ama de casa muy organizada. Во множина — las amas de casa.",
+   "Маж домаќин — el amo de casa. El ama значи и „газдарица“."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuela era ama de casa.",
+    "lv": "Баба ми беше домаќинка."
+   },
+   {
+    "es": "Es un ama de casa muy organizada.",
+    "lv": "Таа е многу уредна домаќинка."
+   },
+   {
+    "es": "Las amas de casa trabajan mucho.",
+    "lv": "Домаќинките работат многу."
+   },
+   {
+    "es": "El ama de casa nos abrió la puerta.",
+    "lv": "Домаќинката ни ја отвори вратата."
+   },
+   {
+    "es": "Mi padre es amo de casa y cuida a los niños.",
+    "lv": "Татко ми е домаќин и се грижи за децата."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el agua",
+    "meaning": "вода",
+    "example": "El agua está caliente. – Водата е жешка."
+   },
+   {
+    "word": "el aula",
+    "meaning": "училница",
+    "example": "El aula está limpia. – Училницата е чиста."
+   },
+   {
+    "word": "la dueña",
+    "meaning": "сопственичка",
+    "example": "La dueña del bar es simpática. – Сопственичката на барот е симпатична."
+   }
+  ],
+  "tip": [
+   "El + нагласено a-: el ama, el agua, el aula, el hambre.",
+   "Во множина повторно las: las amas de casa."
+  ],
+  "important": [
+   "Не кажувај un ama de casa organizado; правилно е: organizada.",
+   "Во множина las amas, а не los amas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el ama de casa",
+      "ama de casa",
+      "el agua",
+      "agua",
+      "ama",
+      "Ama"
+     ],
+     "purple": [
+      "домаќинка"
+     ]
+    },
+    {
+     "blue": [
+      "amas de casa",
+      "ama de casa",
+      "un ama",
+      "ama"
+     ]
+    },
+    {
+     "blue": [
+      "amo de casa",
+      "ama"
+     ],
+     "purple": [
+      "домаќин",
+      "газдарица"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ama de casa",
+       "ama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "домаќинка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ama de casa",
+       "un ama",
+       "ama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "домаќинка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amas de casa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Домаќинките"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El ama de casa",
+       "ama de casa",
+       "ama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Домаќинката"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amo de casa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "домаќин"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el agua"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вода"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el aula"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "училница"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la dueña"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сопственичка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el agua",
+      "el aula",
+      "agua",
+      "aula",
+      "ama"
+     ]
+    },
+    {
+     "blue": [
+      "amas de casa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ama de casa",
+      "un ama",
+      "ama"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a2:670",
+  "level": "A2",
+  "de": "hinfallen",
+  "es": "caerse",
+  "type": "IRREG",
+  "translation": "паѓа; падне",
+  "forms": [
+   "caerse",
+   "cayó",
+   "caí",
+   "cayeron",
+   "caigo",
+   "caiga",
+   "caes",
+   "cae"
+  ],
+  "explanation": [
+   "Главна идеја: caerse значи „паѓа, падне“ (за човек или предмет што испаѓа): Me caí de la bici.",
+   "Се конјугира како caer: me caigo, te caes, se cae; indefinido me caí, se cayó, se cayeron; gerundio cayéndose; subjuntivo que me caiga.",
+   "Од каде — de: caerse de la cama; каде — al suelo. Кога нешто случајно ти паѓа од рацете — se me cae: Se me cae todo."
+  ],
+  "examples": [
+   {
+    "es": "El niño se cayó del columpio.",
+    "lv": "Детето падна од лулашката."
+   },
+   {
+    "es": "Me caí al suelo y me hice daño.",
+    "lv": "Паднав на земја и се повредив."
+   },
+   {
+    "es": "Se le cayeron las gafas al agua.",
+    "lv": "Му паднаа очилата во водата."
+   },
+   {
+    "es": "Hoy se me cae todo de las manos.",
+    "lv": "Денеска сѐ ми паѓа од рацете."
+   },
+   {
+    "es": "Agárrate bien, que te caes.",
+    "lv": "Држи се добро, инаку ќе паднеш."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "caer",
+    "meaning": "паѓа (дожд, снег, лисја)",
+    "example": "Cae la nieve. – Паѓа снег."
+   },
+   {
+    "word": "tropezar",
+    "meaning": "се сопнува",
+    "example": "Tropezó en la escalera. – Тој се сопна на скалите."
+   },
+   {
+    "word": "resbalar",
+    "meaning": "се лизга; се лизне",
+    "example": "Resbalé en el hielo. – Се лизнав на мразот."
+   }
+  ],
+  "tip": [
+   "Човек паѓа — caerse; снег паѓа — caer.",
+   "Од велосипед — caerse de la bici."
+  ],
+  "important": [
+   "Кога зборуваш за своето паѓање, треба se: Me caí, а не Caí.",
+   "Indefinido со y: se cayó, se cayeron."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "caerse",
+      "caí"
+     ],
+     "purple": [
+      "паѓа",
+      "падне"
+     ]
+    },
+    {
+     "blue": [
+      "cayeron",
+      "caigo",
+      "caiga",
+      "cayó",
+      "caes",
+      "caer",
+      "caí",
+      "cae"
+     ]
+    },
+    {
+     "blue": [
+      "caerse",
+      "cae"
+     ],
+     "purple": [
+      "паѓа"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cayó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "падна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Паднав"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cayeron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "паднаа"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cae"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "паѓа"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ќе паднеш"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "caer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "паѓа"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tropezar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "се сопнува"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "resbalar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "се лизга",
+       "се лизне"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "caerse",
+      "caer"
+     ],
+     "purple": [
+      "паѓа"
+     ]
+    },
+    {
+     "blue": [
+      "caerse"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "caí",
+      "Caí"
+     ],
+     "purple": [
+      "паѓање"
+     ]
+    },
+    {
+     "blue": [
+      "cayeron",
+      "cayó"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:676",
+  "level": "A2",
+  "de": "hoffen",
+  "es": "esperar",
+  "type": "FORM",
+  "translation": "се надева; чека; почека",
+  "forms": [
+   "esperar",
+   "espero",
+   "esperamos",
+   "espero que",
+   "tengas",
+   "esperanza"
+  ],
+  "explanation": [
+   "Главна идеја: esperar значи и „се надева“ и „чека“. Кога се надеваш дека некому друг ќе му се случи нешто — esperar que + subjuntivo: Espero que te guste.",
+   "Ако се надеваш за себе, следува инфинитив: Espero aprobar (Се надевам дека ќе положам). Чека некого — esperar a alguien: Te espero en la puerta.",
+   "Се надевам дека да — Espero que sí; се надевам дека не — Espero que no. Надеж — la esperanza."
+  ],
+  "examples": [
+   {
+    "es": "Espero que tengas un buen viaje.",
+    "lv": "Се надевам дека ќе имаш добро патување."
+   },
+   {
+    "es": "Espero verte pronto.",
+    "lv": "Се надевам дека наскоро ќе те видам."
+   },
+   {
+    "es": "¿Vendrá mañana? Espero que sí.",
+    "lv": "Ќе дојде ли утре? Се надевам дека да."
+   },
+   {
+    "es": "Te espero en la parada.",
+    "lv": "Те чекам на постојката."
+   },
+   {
+    "es": "Esperamos que os guste la comida.",
+    "lv": "Се надеваме дека ќе ви се допадне храната."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ojalá",
+    "meaning": "барем; да даде Бог",
+    "example": "Ojalá haga sol mañana. – Барем утре да биде сончево."
+   },
+   {
+    "word": "aguardar",
+    "meaning": "причекува (формално)",
+    "example": "Aguarde un momento. – Причекајте момент."
+   },
+   {
+    "word": "creer",
+    "meaning": "мисли; верува",
+    "example": "Creo que viene. – Мислам дека ќе дојде."
+   }
+  ],
+  "tip": [
+   "Се надеваш за друг — espero que + subjuntivo.",
+   "По creo que — indicativo; по espero que — subjuntivo."
+  ],
+  "important": [
+   "Не кажувај Espero que tienes; правилно е: Espero que tengas.",
+   "Чека човек — esperar a: Espero a mi hermano."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Espero que",
+      "esperar",
+      "Espero"
+     ],
+     "purple": [
+      "се надева",
+      "се надеваш",
+      "чека"
+     ]
+    },
+    {
+     "blue": [
+      "esperar",
+      "Espero",
+      "espero"
+     ],
+     "purple": [
+      "се надеваш",
+      "Се надевам",
+      "Чека"
+     ]
+    },
+    {
+     "blue": [
+      "Espero que",
+      "esperanza",
+      "Espero"
+     ],
+     "purple": [
+      "Се надевам",
+      "се надевам"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Espero que",
+       "Espero",
+       "tengas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Се надевам"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Espero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Се надевам"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Espero que",
+       "Espero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Се надевам"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чекам"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Esperamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Се надеваме"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ojalá"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "барем",
+       "да даде Бог"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aguardar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "причекува"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "creer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мисли",
+       "верува"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "espero que",
+      "espero"
+     ],
+     "purple": [
+      "Се надеваш"
+     ]
+    },
+    {
+     "blue": [
+      "espero que",
+      "espero"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Espero que",
+      "Espero",
+      "tengas"
+     ]
+    },
+    {
+     "blue": [
+      "esperar",
+      "Espero"
+     ],
+     "purple": [
+      "Чека"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:681",
+  "level": "A2",
+  "de": "Holz",
+  "es": "la madera",
+  "type": "DE",
+  "translation": "дрво (материјал)",
+  "forms": [
+   "madera",
+   "leña",
+   "árbol",
+   "bosque"
+  ],
+  "explanation": [
+   "Главна идеја: la madera значи „дрво“ како материјал: una mesa de madera. Дрва за огрев — la leña; дрво (растение) — el árbol.",
+   "Од што е направено — de: de madera, de metal, de plástico.",
+   "За да не урочиш — ¡Toco madera! (чукам во дрво)."
+  ],
+  "examples": [
+   {
+    "es": "Tenemos una mesa de madera.",
+    "lv": "Имаме дрвена маса."
+   },
+   {
+    "es": "Esta madera es muy dura.",
+    "lv": "Ова дрво е многу тврдо."
+   },
+   {
+    "es": "Necesitamos leña para la chimenea.",
+    "lv": "Ни требаат дрва за каминот."
+   },
+   {
+    "es": "En el jardín hay un árbol muy alto.",
+    "lv": "Во градината има многу високо дрво."
+   },
+   {
+    "es": "Hasta ahora todo va bien, ¡toco madera!",
+    "lv": "Засега сѐ оди добро, да чукнам во дрво!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la leña",
+    "meaning": "дрва за огрев",
+    "example": "Corta la leña. – Исцепи ги дрвата."
+   },
+   {
+    "word": "el árbol",
+    "meaning": "дрво (растение)",
+    "example": "Ese árbol tiene cien años. – Тоа дрво е старо сто години."
+   },
+   {
+    "word": "el bosque",
+    "meaning": "шума",
+    "example": "Paseamos por el bosque. – Се шетаме низ шумата."
+   }
+  ],
+  "tip": [
+   "Материјал — madera; за огрев — leña; растение — árbol.",
+   "Од што — de: una silla de madera."
+  ],
+  "important": [
+   "Дрво што расте не се вика madera — тоа е el árbol.",
+   "Madera е во женски род: la madera."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la madera",
+      "el árbol",
+      "la leña",
+      "madera",
+      "árbol",
+      "leña"
+     ],
+     "purple": [
+      "дрво",
+      "Дрва за огрев"
+     ]
+    },
+    {
+     "blue": [
+      "madera"
+     ]
+    },
+    {
+     "blue": [
+      "madera"
+     ],
+     "purple": [
+      "дрво"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "madera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дрвена"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "madera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дрво"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "leña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дрва"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "árbol"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дрво"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "madera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "да чукнам во дрво"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la leña"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дрва за огрев"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el árbol"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дрво"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el bosque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "шума"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "madera",
+      "árbol",
+      "leña"
+     ]
+    },
+    {
+     "blue": [
+      "madera"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el árbol",
+      "madera",
+      "árbol"
+     ],
+     "purple": [
+      "Дрво"
+     ]
+    },
+    {
+     "blue": [
+      "la madera",
+      "Madera",
+      "madera"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:693",
+  "level": "A2",
+  "de": "Hunger",
+  "es": "el hambre",
+  "type": "GENDER",
+  "translation": "глад",
+  "forms": [
+   "hambre",
+   "mucha hambre",
+   "tengo hambre",
+   "sed",
+   "hambriento"
+  ],
+  "explanation": [
+   "Главна идеја: el hambre значи „глад“. Во шпанскиот зборот е од женски род, но се вели el, бидејќи почнува со нагласено (h)a-.",
+   "Придавката е во женски род: Tengo mucha hambre (а не mucho). Гладен е — tener hambre: ¿Tienes hambre?",
+   "И гладот како несреќа е el hambre: el hambre en el mundo. Гладен — hambriento (поретко во секојдневниот говор)."
+  ],
+  "examples": [
+   {
+    "es": "Tengo mucha hambre.",
+    "lv": "Многу сум гладен."
+   },
+   {
+    "es": "¿Tienes hambre? Hay pizza.",
+    "lv": "Гладен ли си? Има пица."
+   },
+   {
+    "es": "Los niños tienen hambre.",
+    "lv": "Децата се гладни."
+   },
+   {
+    "es": "Se me ha quitado el hambre.",
+    "lv": "Ми помина гладот."
+   },
+   {
+    "es": "Mucha gente pasa hambre.",
+    "lv": "Многу луѓе гладуваат."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la sed",
+    "meaning": "жед",
+    "example": "Tengo mucha sed. – Многу сум жеден."
+   },
+   {
+    "word": "el apetito",
+    "meaning": "апетит",
+    "example": "No tengo apetito. – Немам апетит."
+   },
+   {
+    "word": "el águila",
+    "meaning": "орел (истото правило)",
+    "example": "El águila es grande. – Орелот е голем."
+   }
+  ],
+  "tip": [
+   "Гладен сум — Tengo hambre (со tener, а не со estar).",
+   "Многу гладен — mucha hambre."
+  ],
+  "important": [
+   "Не кажувај mucho hambre; правилно е: mucha hambre.",
+   "Не кажувај Estoy hambre; правилно е: Tengo hambre."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el hambre",
+      "hambre"
+     ],
+     "purple": [
+      "глад"
+     ]
+    },
+    {
+     "blue": [
+      "mucha hambre",
+      "hambre"
+     ],
+     "purple": [
+      "Гладен"
+     ]
+    },
+    {
+     "blue": [
+      "hambriento",
+      "el hambre",
+      "hambre"
+     ],
+     "purple": [
+      "гладот",
+      "Гладен"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mucha hambre",
+       "hambre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "гладен"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hambre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Гладен"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hambre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "гладни"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el hambre",
+       "hambre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "гладот"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hambre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "гладуваат"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la sed"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "жед"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el apetito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "апетит"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el águila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "орел"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Tengo hambre",
+      "hambre"
+     ],
+     "purple": [
+      "Гладен"
+     ]
+    },
+    {
+     "blue": [
+      "mucha hambre",
+      "hambre"
+     ],
+     "purple": [
+      "гладен"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "mucha hambre",
+      "hambre"
+     ]
+    },
+    {
+     "blue": [
+      "Tengo hambre",
+      "hambre"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:704",
+  "level": "A2",
+  "de": "informieren",
+  "es": "informar",
+  "type": "PREP",
+  "translation": "информира; известува; извести",
+  "forms": [
+   "informar",
+   "informaron",
+   "infórmate",
+   "informamos",
+   "información"
+  ],
+  "explanation": [
+   "Главна идеја: informar значи „информира, известува“. За што — de или sobre: Nos informaron del cambio de horario.",
+   "Самиот да се информираш — informarse: Me he informado sobre el curso. Правилен глагол.",
+   "Информација — la información (обично во еднина); вести — las noticias."
+  ],
+  "examples": [
+   {
+    "es": "Le informamos de que el vuelo sale con retraso.",
+    "lv": "Ве известуваме дека летот доцни."
+   },
+   {
+    "es": "Nos informaron del accidente.",
+    "lv": "Нѐ известија за несреќата."
+   },
+   {
+    "es": "Infórmate bien antes de comprar.",
+    "lv": "Добро информирај се пред да купиш."
+   },
+   {
+    "es": "Necesito información sobre los horarios.",
+    "lv": "Ми треба информација за возниот ред."
+   },
+   {
+    "es": "¿Dónde está la oficina de información?",
+    "lv": "Каде е канцеларијата за информации?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "avisar",
+    "meaning": "предупредува; јавува",
+    "example": "Avísame cuando llegues. – Јави ми кога ќе стигнеш."
+   },
+   {
+    "word": "comunicar",
+    "meaning": "соопштува",
+    "example": "Nos comunicaron la decisión. – Ни ја соопштија одлуката."
+   },
+   {
+    "word": "enterarse",
+    "meaning": "дознава",
+    "example": "Me enteré tarde. – Дознав доцна."
+   }
+  ],
+  "tip": [
+   "Известува за нешто — informar de или sobre.",
+   "Официјално: Le informamos de que… — Ве известуваме дека…"
+  ],
+  "important": [
+   "Información обично е во еднина: mucha información, а не muchas informaciones.",
+   "По informar во официјалниот јазик се користи de que: Le informo de que…"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "informaron",
+      "informar"
+     ],
+     "purple": [
+      "информира",
+      "известува"
+     ]
+    },
+    {
+     "purple": [
+      "да се информираш"
+     ]
+    },
+    {
+     "blue": [
+      "información"
+     ],
+     "purple": [
+      "Информација"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "informamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "известуваме"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "informaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "известија"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Infórmate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "информирај се"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "información"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "информација"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "información"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "информации"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "avisar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "предупредува",
+       "јавува"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "comunicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "соопштува"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enterarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дознава"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "informar"
+     ],
+     "purple": [
+      "Известува"
+     ]
+    },
+    {
+     "blue": [
+      "informamos"
+     ],
+     "purple": [
+      "известуваме"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Información",
+      "información"
+     ]
+    },
+    {
+     "blue": [
+      "informar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:716",
+  "level": "A2",
+  "de": "irgendein",
+  "es": "alguno",
+  "type": "FORM",
+  "translation": "некој; каков било",
+  "forms": [
+   "alguno",
+   "algún",
+   "alguna",
+   "algunos",
+   "ninguno",
+   "ningún",
+   "alguien"
+  ],
+  "explanation": [
+   "Главна идеја: alguno значи „некој, каков било“: ¿Tienes alguna pregunta? Во машки род еднина пред именка -o отпаѓа: algún libro.",
+   "Форми: algún (пред именка од машки род), alguno (без именка), alguna, algunos, algunas: ¿Hay algún problema? — No, ninguno.",
+   "Во негација — ninguno (ningún): No tengo ningún problema. Некој човек — alguien; нешто — algo."
+  ],
+  "examples": [
+   {
+    "es": "¿Hay algún banco por aquí?",
+    "lv": "Има ли некоја банка тука во близина?"
+   },
+   {
+    "es": "¿Tienes alguna idea?",
+    "lv": "Имаш ли некоја идеја?"
+   },
+   {
+    "es": "Algunos amigos vienen a cenar.",
+    "lv": "Некои пријатели доаѓаат на вечера."
+   },
+   {
+    "es": "¿Quieres un libro? Toma alguno.",
+    "lv": "Сакаш книга? Земи некоја."
+   },
+   {
+    "es": "No tengo ningún problema.",
+    "lv": "Немам никаков проблем."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "alguien",
+    "meaning": "некој човек",
+    "example": "¿Hay alguien en casa? – Има ли некој дома?"
+   },
+   {
+    "word": "algo",
+    "meaning": "нешто",
+    "example": "¿Quieres algo? – Сакаш ли нешто?"
+   },
+   {
+    "word": "ninguno",
+    "meaning": "никој; никаков",
+    "example": "No vino ninguno. – Никој не дојде."
+   }
+  ],
+  "tip": [
+   "Пред именка од машки род — algún, ningún.",
+   "Некој човек — alguien; некој од… — alguno."
+  ],
+  "important": [
+   "Не кажувај alguno problema; правилно е: algún problema.",
+   "Algún се пишува со знак за акцент на ú."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alguno",
+      "alguna",
+      "algún"
+     ],
+     "purple": [
+      "некој",
+      "каков било"
+     ]
+    },
+    {
+     "blue": [
+      "algunos",
+      "ninguno",
+      "alguno",
+      "alguna",
+      "algún"
+     ]
+    },
+    {
+     "blue": [
+      "ninguno",
+      "alguien",
+      "ningún",
+      "algo"
+     ],
+     "purple": [
+      "Некој човек",
+      "нешто"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "algún"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "некоја"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alguna"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "некоја"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Algunos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Некои"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alguno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "некоја"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ningún"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "никаков"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "alguien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "некој човек"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "algo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "нешто"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ninguno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "никој",
+       "никаков"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ningún",
+      "algún"
+     ]
+    },
+    {
+     "blue": [
+      "alguien",
+      "alguno"
+     ],
+     "purple": [
+      "Некој човек",
+      "некој"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "alguno",
+      "algún"
+     ]
+    },
+    {
+     "blue": [
+      "Algún"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:725",
+  "level": "A2",
+  "de": "je",
+  "es": "alguna vez",
+  "type": "DE",
+  "translation": "некогаш; по (за секого)",
+  "forms": [
+   "alguna vez",
+   "nunca",
+   "por persona",
+   "cada uno",
+   "jamás"
+  ],
+  "explanation": [
+   "Главна идеја: alguna vez значи „некогаш, било кога“ — обично во прашање: ¿Has estado alguna vez en México?",
+   "Често се користи со pretérito perfecto: ¿Alguna vez has comido pulpo? Одговор — nunca (никогаш) или una vez (еднаш).",
+   "„По“ (за секого) — por или cada: tres euros por persona, uno cada uno."
+  ],
+  "examples": [
+   {
+    "es": "¿Has viajado alguna vez en avión?",
+    "lv": "Дали некогаш си летал со авион?"
+   },
+   {
+    "es": "¿Alguna vez has visto nieve?",
+    "lv": "Дали некогаш си видел снег?"
+   },
+   {
+    "es": "Nunca he estado en Japón.",
+    "lv": "Никогаш не сум бил во Јапонија."
+   },
+   {
+    "es": "La entrada cuesta diez euros por persona.",
+    "lv": "Влезот чини десет евра по лице."
+   },
+   {
+    "es": "Hay dos galletas para cada uno.",
+    "lv": "Има по два колачи за секого."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "nunca",
+    "meaning": "никогаш",
+    "example": "Nunca llego tarde. – Никогаш не доцнам."
+   },
+   {
+    "word": "a veces",
+    "meaning": "понекогаш",
+    "example": "A veces voy al cine. – Понекогаш одам на кино."
+   },
+   {
+    "word": "jamás",
+    "meaning": "воопшто никогаш (посилно)",
+    "example": "Jamás lo olvidaré. – Никогаш нема да го заборавам."
+   }
+  ],
+  "tip": [
+   "Во прашање за искуство — ¿Alguna vez has…?",
+   "По за секого — por persona, cada uno."
+  ],
+  "important": [
+   "Vez е во женски род: alguna vez, а не alguno vez.",
+   "Во негација се користи nunca: Nunca he ido, а не No he ido alguna vez."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alguna vez"
+     ],
+     "purple": [
+      "некогаш"
+     ]
+    },
+    {
+     "blue": [
+      "Alguna vez",
+      "nunca"
+     ],
+     "purple": [
+      "никогаш"
+     ]
+    },
+    {
+     "blue": [
+      "por persona",
+      "cada uno"
+     ],
+     "purple": [
+      "По"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "alguna vez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "некогаш"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Alguna vez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "некогаш"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Nunca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Никогаш"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por persona"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "по лице"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cada uno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "за секого"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "nunca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "никогаш"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a veces"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "понекогаш"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "jamás"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "воопшто никогаш"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Alguna vez"
+     ]
+    },
+    {
+     "blue": [
+      "por persona",
+      "cada uno"
+     ],
+     "purple": [
+      "По"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "alguna vez"
+     ]
+    },
+    {
+     "blue": [
+      "alguna vez",
+      "nunca",
+      "Nunca"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:751",
+  "level": "A2",
+  "de": "kalt",
+  "es": "frío",
+  "type": "SERESTAR",
+  "translation": "студен",
+  "forms": [
+   "frío",
+   "fría",
+   "hace frío",
+   "tengo frío",
+   "fresco",
+   "caliente"
+  ],
+  "explanation": [
+   "Главна идеја: frío значи „студен“. Температурата на храна или предмет сега се изразува со estar: El café está frío. Карактерот на човекот — ser frío (ладен, воздржан).",
+   "Времето — hace frío (студено е); на човекот му е студено — tener frío (ми е студено). Именката el frío — студ.",
+   "Форми: frío, fría, fríos, frías."
+  ],
+  "examples": [
+   {
+    "es": "La sopa está fría.",
+    "lv": "Супата е ладна."
+   },
+   {
+    "es": "Hoy hace mucho frío.",
+    "lv": "Денеска е многу студено."
+   },
+   {
+    "es": "¿Tienes frío? Toma mi chaqueta.",
+    "lv": "Студено ли ти е? Земи ја мојата јакна."
+   },
+   {
+    "es": "Es una persona muy fría.",
+    "lv": "Тоа е многу ладна личност."
+   },
+   {
+    "es": "Prefiero el agua fría.",
+    "lv": "Повеќе сакам ладна вода."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fresco",
+    "meaning": "свеж; свежо (време)",
+    "example": "Hace fresco por la noche. – Ноќе е свежо."
+   },
+   {
+    "word": "helado",
+    "meaning": "леден",
+    "example": "Tengo las manos heladas. – Рацете ми се ледени."
+   },
+   {
+    "word": "caliente",
+    "meaning": "топол; жежок",
+    "example": "Cuidado, el plato está caliente. – Внимавај, чинијата е жешка."
+   }
+  ],
+  "tip": [
+   "Време — hace frío; мене ми е студено — tengo frío; супата е ладна — está fría.",
+   "Карактер — ser frío."
+  ],
+  "important": [
+   "Ако ти е студено, не кажувај Estoy frío; правилно е: Tengo frío.",
+   "За времето не кажувај Es frío; правилно е: Hace frío."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "frío"
+     ],
+     "purple": [
+      "студен",
+      "ладен"
+     ]
+    },
+    {
+     "blue": [
+      "hace frío",
+      "frío"
+     ],
+     "purple": [
+      "студено",
+      "студ"
+     ]
+    },
+    {
+     "blue": [
+      "fría",
+      "frío"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fría"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ладна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "студено"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Студено"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fría"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ладна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fría"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ладна"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fresco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "свеж",
+       "свежо"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "helado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "леден"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "caliente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "топол",
+       "жежок"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tengo frío",
+      "hace frío",
+      "fría",
+      "frío"
+     ],
+     "purple": [
+      "студено",
+      "ладна"
+     ]
+    },
+    {
+     "blue": [
+      "frío"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Tengo frío",
+      "frío"
+     ],
+     "purple": [
+      "студено"
+     ]
+    },
+    {
+     "blue": [
+      "Hace frío",
+      "frío"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:754",
+  "level": "A2",
+  "de": "Kamm",
+  "es": "el peine",
+  "type": "DE",
+  "translation": "чешел",
+  "forms": [
+   "peine",
+   "peinarse",
+   "peino",
+   "péinate",
+   "peinado",
+   "cepillo"
+  ],
+  "explanation": [
+   "Главна идеја: el peine значи „чешел“. Се чешла — peinarse: Me peino por la mañana.",
+   "Машки род: el peine, los peines. Четка за коса — el cepillo.",
+   "Фризура — el peinado; фризер — el peluquero, la peluquera."
+  ],
+  "examples": [
+   {
+    "es": "¿Me dejas tu peine?",
+    "lv": "Ќе ми го позајмиш ли чешелот?"
+   },
+   {
+    "es": "Siempre llevo un peine en el bolso.",
+    "lv": "Секогаш носам чешел во ташната."
+   },
+   {
+    "es": "Péinate antes de salir.",
+    "lv": "Исчешлај се пред да излезеш."
+   },
+   {
+    "es": "Uso un cepillo para el pelo largo.",
+    "lv": "За долга коса користам четка."
+   },
+   {
+    "es": "Me gusta tu peinado.",
+    "lv": "Ми се допаѓа твојата фризура."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cepillo",
+    "meaning": "четка",
+    "example": "El cepillo de dientes está en el baño. – Четката за заби е во бањата."
+   },
+   {
+    "word": "peinarse",
+    "meaning": "се чешла",
+    "example": "Mi hija tarda mucho en peinarse. – Ќерка ми долго се чешла."
+   },
+   {
+    "word": "el peinado",
+    "meaning": "фризура",
+    "example": "Llevas un peinado nuevo. – Имаш нова фризура."
+   }
+  ],
+  "tip": [
+   "Чешел — peine; четка — cepillo.",
+   "Се чешла — peinarse."
+  ],
+  "important": [
+   "Peine е во машки род: el peine.",
+   "Кога ја чешлаш својата коса, треба se: Me peino, а не Peino."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "peinarse",
+      "el peine",
+      "peine",
+      "peino"
+     ],
+     "purple": [
+      "чешел",
+      "Се чешла"
+     ]
+    },
+    {
+     "blue": [
+      "el cepillo",
+      "el peine",
+      "cepillo",
+      "peine"
+     ],
+     "purple": [
+      "Четка"
+     ]
+    },
+    {
+     "blue": [
+      "el peinado",
+      "peinado"
+     ],
+     "purple": [
+      "Фризура"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "peine"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чешелот"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peine"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чешел"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Péinate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Исчешлај се"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cepillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "четка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peinado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "фризура"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el cepillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "четка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "peinarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "се чешла"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el peinado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "фризура"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cepillo",
+      "peine"
+     ],
+     "purple": [
+      "Чешел",
+      "четка"
+     ]
+    },
+    {
+     "blue": [
+      "peinarse"
+     ],
+     "purple": [
+      "Се чешла"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el peine",
+      "Peine",
+      "peine"
+     ]
+    },
+    {
+     "blue": [
+      "peino",
+      "Peino"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:762",
+  "level": "A2",
+  "de": "kaputt",
+  "es": "roto",
+  "type": "SERESTAR",
+  "translation": "скршен; расипан",
+  "forms": [
+   "roto",
+   "rota",
+   "rotos",
+   "romper",
+   "estropeado",
+   "funciona"
+  ],
+  "explanation": [
+   "Главна идеја: roto значи „скршен, искинат, расипан“: El móvil está roto. За состојба се користи estar.",
+   "Тоа е неправилен participio од romper (крши, кине): he roto, а не rompido. Форми: roto, rota, rotos, rotas.",
+   "Уредот не работи — no funciona или está estropeado; во разговорниот јазик estar roto значи и „многу уморен“."
+  ],
+  "examples": [
+   {
+    "es": "La lavadora está rota.",
+    "lv": "Машината за перење е расипана."
+   },
+   {
+    "es": "Tengo los pantalones rotos.",
+    "lv": "Панталоните ми се искинати."
+   },
+   {
+    "es": "¿Quién ha roto la ventana?",
+    "lv": "Кој го скрши прозорецот?"
+   },
+   {
+    "es": "El ascensor no funciona.",
+    "lv": "Лифтот не работи."
+   },
+   {
+    "es": "Después del viaje estoy roto.",
+    "lv": "По патувањето сум скршен."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estropeado",
+    "meaning": "неисправен",
+    "example": "El coche está estropeado. – Колата е неисправна."
+   },
+   {
+    "word": "romper",
+    "meaning": "крши; кине",
+    "example": "Rompí un plato. – Скршив чинија."
+   },
+   {
+    "word": "funcionar",
+    "meaning": "работи (за уред)",
+    "example": "La tele no funciona. – Телевизорот не работи."
+   }
+  ],
+  "tip": [
+   "Нешто е скршено — está roto.",
+   "Participio од romper — roto: he roto."
+  ],
+  "important": [
+   "Не кажувај rompido; правилно е: roto.",
+   "За скршен предмет не кажувај Es roto; правилно е: Está roto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "roto"
+     ],
+     "purple": [
+      "скршен",
+      "расипан"
+     ]
+    },
+    {
+     "blue": [
+      "romper",
+      "rotos",
+      "rota",
+      "roto"
+     ],
+     "purple": [
+      "крши",
+      "кине"
+     ]
+    },
+    {
+     "blue": [
+      "estropeado",
+      "funciona",
+      "roto"
+     ],
+     "purple": [
+      "работи"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "расипана"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rotos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "искинати"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "roto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "скрши"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "funciona"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "работи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "roto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "скршен"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estropeado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "неисправен"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "romper"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "крши",
+       "кине"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "funcionar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "работи"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "roto"
+     ],
+     "purple": [
+      "скршено"
+     ]
+    },
+    {
+     "blue": [
+      "romper",
+      "roto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "roto"
+     ]
+    },
+    {
+     "blue": [
+      "roto"
+     ],
+     "purple": [
+      "скршен"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:763",
+  "level": "A2",
+  "de": "kaputtgehen",
+  "es": "estropearse",
+  "type": "REFL",
+  "translation": "се расипува; се расипе; се крши; се скрши",
+  "forms": [
+   "estropearse",
+   "estropeado",
+   "estropeó",
+   "estropear",
+   "estropea",
+   "arreglar"
+  ],
+  "explanation": [
+   "Главна идеја: estropearse значи „се расипува, се крши“ (уред, машина), исто така „се расипува“ (храна, планови): Se estropeó la lavadora.",
+   "Со se — се расипува само од себе; без se — estropear algo (расипува нешто): Has estropeado la sorpresa. Правилен глагол.",
+   "Резултатот се изразува со estar: estar estropeado или estar roto."
+  ],
+  "examples": [
+   {
+    "es": "Se ha estropeado el coche.",
+    "lv": "Се расипа колата."
+   },
+   {
+    "es": "Se estropeó la tele justo antes del partido.",
+    "lv": "Телевизорот се расипа токму пред натпреварот."
+   },
+   {
+    "es": "La lluvia estropeó la excursión.",
+    "lv": "Дождот ја расипа екскурзијата."
+   },
+   {
+    "es": "No toques eso, lo vas a estropear.",
+    "lv": "Не го допирај тоа, ќе го расипеш."
+   },
+   {
+    "es": "Si no la guardas en la nevera, la leche se estropea.",
+    "lv": "Ако не го чуваш во фрижидер, млекото се расипува."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "romperse",
+    "meaning": "пука; се кине",
+    "example": "Se rompió el vaso. – Чашата пукна."
+   },
+   {
+    "word": "averiarse",
+    "meaning": "добива дефект (техника)",
+    "example": "El tren se averió. – Возот доби дефект."
+   },
+   {
+    "word": "arreglar",
+    "meaning": "поправа",
+    "example": "Hay que arreglar la puerta. – Вратата треба да се поправи."
+   }
+  ],
+  "tip": [
+   "Се расипа само од себе — se estropeó; ти го расипа — estropeaste.",
+   "Поправа — arreglar."
+  ],
+  "important": [
+   "Ако нешто се расипало само, треба se: Se estropeó la nevera.",
+   "За предмети што пукаат (чаша, чинија) почесто се вели romperse."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estropearse",
+      "estropeó"
+     ],
+     "purple": [
+      "се расипува",
+      "се крши"
+     ]
+    },
+    {
+     "blue": [
+      "estropeado",
+      "estropear"
+     ],
+     "purple": [
+      "се расипува"
+     ]
+    },
+    {
+     "blue": [
+      "estropeado"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estropeado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Се расипа"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estropeó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "се расипа"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estropeó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "расипа"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estropear"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "расипеш"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estropea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "се расипува"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "romperse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пука",
+       "се кине"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "averiarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "добива дефект"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "arreglar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "поправа"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estropeó"
+     ],
+     "purple": [
+      "Се расипа",
+      "расипа"
+     ]
+    },
+    {
+     "blue": [
+      "arreglar"
+     ],
+     "purple": [
+      "Поправа"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estropeó"
+     ],
+     "purple": [
+      "се расипало"
+     ]
+    },
+    {
+     "blue": [
+      "romperse"
+     ],
+     "purple": [
+      "пукаат"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:782",
+  "level": "A2",
+  "de": "kaum",
+  "es": "apenas",
+  "type": "DE",
+  "translation": "едвај; речиси не",
+  "forms": [
+   "apenas",
+   "casi no",
+   "en cuanto",
+   "solo"
+  ],
+  "explanation": [
+   "Главна идеја: apenas значи „речиси не, едвај“: Apenas duermo (Речиси не спијам). Пред глаголот тоа веќе е негација — no не е потребно.",
+   "Ако apenas стои по глаголот, треба no: No duermo apenas. Со број — само, едвај: Tiene apenas tres años.",
+   "Штом — en cuanto (или формално apenas): En cuanto llegó, se fue a dormir."
+  ],
+  "examples": [
+   {
+    "es": "Apenas tengo tiempo libre.",
+    "lv": "Речиси немам слободно време."
+   },
+   {
+    "es": "No veo apenas nada sin gafas.",
+    "lv": "Без очила речиси ништо не гледам."
+   },
+   {
+    "es": "Apenas hablamos en la cena.",
+    "lv": "На вечерата речиси не зборувавме."
+   },
+   {
+    "es": "Tiene apenas dos meses.",
+    "lv": "Тој има едвај два месеци."
+   },
+   {
+    "es": "En cuanto llegues, llámame.",
+    "lv": "Штом ќе стигнеш, јави ми се."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "casi no",
+    "meaning": "скоро не",
+    "example": "Casi no como carne. – Скоро не јадам месо."
+   },
+   {
+    "word": "solo",
+    "meaning": "само",
+    "example": "Solo tengo cinco euros. – Имам само пет евра."
+   },
+   {
+    "word": "en cuanto",
+    "meaning": "штом",
+    "example": "En cuanto pueda, te ayudo. – Штом ќе можам, ќе ти помогнам."
+   }
+  ],
+  "tip": [
+   "Apenas пред глаголот — без no: Apenas duermo.",
+   "По глаголот — со no: No duermo apenas."
+  ],
+  "important": [
+   "Не кажувај No apenas duermo; правилно е: Apenas duermo.",
+   "Apenas не значи „штотуку направив“ — тоа се изразува со acabo de."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "apenas",
+      "Apenas"
+     ],
+     "purple": [
+      "едвај",
+      "речиси не",
+      "Речиси не"
+     ]
+    },
+    {
+     "blue": [
+      "apenas"
+     ],
+     "purple": [
+      "едвај",
+      "само"
+     ]
+    },
+    {
+     "blue": [
+      "en cuanto",
+      "En cuanto",
+      "apenas"
+     ],
+     "purple": [
+      "Штом"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Apenas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Речиси"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apenas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "речиси"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Apenas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "речиси не"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apenas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "едвај"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En cuanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Штом"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "casi no"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "скоро не"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "solo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "само"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en cuanto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "штом"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Apenas"
+     ]
+    },
+    {
+     "blue": [
+      "apenas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "apenas",
+      "Apenas"
+     ]
+    },
+    {
+     "blue": [
+      "Apenas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:785",
+  "level": "A2",
+  "de": "Keller",
+  "es": "el sótano",
+  "type": "DE",
+  "translation": "подрум",
+  "forms": [
+   "sótano",
+   "bodega",
+   "trastero",
+   "desván"
+  ],
+  "explanation": [
+   "Главна идеја: el sótano значи „подрум“ (под куќата): Guardamos las bicis en el sótano.",
+   "Машки род; акцентот е на првиот слог: SÓ-ta-no. Подземниот кат во продавница или паркинг исто така е el sótano.",
+   "Винска визба — la bodega; остава во куќата — el trastero; таван — el desván."
+  ],
+  "examples": [
+   {
+    "es": "Las bicicletas están en el sótano.",
+    "lv": "Велосипедите се во подрумот."
+   },
+   {
+    "es": "Baja al sótano a por agua.",
+    "lv": "Слези во подрумот по вода."
+   },
+   {
+    "es": "El aparcamiento está en el sótano.",
+    "lv": "Паркингот е на подземниот кат."
+   },
+   {
+    "es": "Tenemos un trastero en el edificio.",
+    "lv": "Имаме остава во зградата."
+   },
+   {
+    "es": "Visitamos una bodega muy antigua.",
+    "lv": "Посетивме многу стара винска визба."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la bodega",
+    "meaning": "винска визба; винарија",
+    "example": "La bodega está fresca. – Во винската визба е свежо."
+   },
+   {
+    "word": "el trastero",
+    "meaning": "остава",
+    "example": "Guarda la maleta en el trastero. – Стави го куферот во оставата."
+   },
+   {
+    "word": "el desván",
+    "meaning": "таван",
+    "example": "Hay cajas en el desván. – На таванот има кутии."
+   }
+  ],
+  "tip": [
+   "Подрум — sótano; таван — desván.",
+   "Во лифтот копчето S или -1 значи sótano."
+  ],
+  "important": [
+   "Sótano се пишува со знак за акцент на ó.",
+   "Во Шпанија bodega значи винска визба или винарија."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el sótano",
+      "sótano"
+     ],
+     "purple": [
+      "подрум"
+     ]
+    },
+    {
+     "blue": [
+      "el sótano",
+      "sótano"
+     ],
+     "purple": [
+      "Подземниот кат"
+     ]
+    },
+    {
+     "blue": [
+      "el trastero",
+      "la bodega",
+      "el desván",
+      "trastero",
+      "bodega",
+      "desván"
+     ],
+     "purple": [
+      "Винска визба",
+      "остава",
+      "таван"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "el sótano",
+       "sótano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "подрумот"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sótano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "подрумот"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el sótano",
+       "sótano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "подземниот кат"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trastero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "остава"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bodega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "винска визба"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la bodega"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "винска визба",
+       "винарија"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el trastero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "остава"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el desván"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "таван"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sótano",
+      "desván"
+     ],
+     "purple": [
+      "Подрум",
+      "таван"
+     ]
+    },
+    {
+     "blue": [
+      "sótano"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Sótano"
+     ]
+    },
+    {
+     "blue": [
+      "bodega"
+     ],
+     "purple": [
+      "винска визба",
+      "винарија"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:790",
+  "level": "A2",
+  "de": "Kerl",
+  "es": "el hombre",
+  "type": "DE",
+  "translation": "маж; човек; момче",
+  "forms": [
+   "hombre",
+   "chico",
+   "tío",
+   "tipo",
+   "señor"
+  ],
+  "explanation": [
+   "Главна идеја: неутрално „маж, момче“ на шпански е el hombre или el chico: Es un hombre simpático.",
+   "Во разговорниот јазик во Шпанија често се вели el tío (фраер) или el tipo (тип): Es un tío muy majo. Тоа се разговорни зборови.",
+   "Tío значи и „чичко“; при обраќање меѓу пријатели — ¡Tío! (Брат!)."
+  ],
+  "examples": [
+   {
+    "es": "Es un hombre muy amable.",
+    "lv": "Тој е многу љубезен маж."
+   },
+   {
+    "es": "¿Quién es ese chico?",
+    "lv": "Кое е тоа момче?"
+   },
+   {
+    "es": "Tu primo es un tío muy majo.",
+    "lv": "Твојот братучед е многу симпатичен фраер."
+   },
+   {
+    "es": "Había un tipo raro en la puerta.",
+    "lv": "Пред вратата имаше некој чуден тип."
+   },
+   {
+    "es": "¡Tío, qué bien juegas!",
+    "lv": "Брат, колку добро играш!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el chico",
+    "meaning": "момче",
+    "example": "Los chicos juegan al fútbol. – Момчињата играат фудбал."
+   },
+   {
+    "word": "el tío",
+    "meaning": "фраер (разговорно); чичко",
+    "example": "Mi tío vive en Cádiz. – Чичко ми живее во Кадис."
+   },
+   {
+    "word": "el señor",
+    "meaning": "господин",
+    "example": "Ese señor es mi vecino. – Тој господин е мој сосед."
+   }
+  ],
+  "tip": [
+   "Неутрално — hombre, chico; во разговорниот јазик — tío, tipo.",
+   "Учтиво за постар маж — señor."
+  ],
+  "important": [
+   "Tío и tipo се разговорни зборови; во официјален текст се користи hombre.",
+   "Tío значи и „чичко“ — сфати го од контекстот."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el hombre",
+      "el chico",
+      "hombre",
+      "chico"
+     ],
+     "purple": [
+      "маж",
+      "момче"
+     ]
+    },
+    {
+     "blue": [
+      "el tío",
+      "tipo",
+      "tío"
+     ],
+     "purple": [
+      "фраер",
+      "тип"
+     ]
+    },
+    {
+     "blue": [
+      "Tío"
+     ],
+     "purple": [
+      "чичко",
+      "Брат"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hombre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "маж"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "chico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "момче"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "фраер"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tipo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тип"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Брат"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el chico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "момче"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "фраер",
+       "чичко"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el señor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "господин"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hombre",
+      "chico",
+      "tipo",
+      "tío"
+     ]
+    },
+    {
+     "blue": [
+      "señor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hombre",
+      "tipo",
+      "Tío"
+     ]
+    },
+    {
+     "blue": [
+      "Tío"
+     ],
+     "purple": [
+      "чичко"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:791",
+  "level": "A2",
+  "de": "Kerze",
+  "es": "la vela",
+  "type": "DE",
+  "translation": "свеќа; едро",
+  "forms": [
+   "vela",
+   "velas",
+   "velero"
+  ],
+  "explanation": [
+   "Главна идеја: la vela значи „свеќа“: Enciende una vela. Истиот збор значи и „едро“: un barco de vela.",
+   "Женски род; во множина las velas. Пали свеќа — encender una vela; дува свеќички (за роденден) — soplar las velas.",
+   "Pasar la noche en vela — ја поминува ноќта без сон."
+  ],
+  "examples": [
+   {
+    "es": "Sopla las velas y pide un deseo.",
+    "lv": "Дувни ги свеќичките и замисли желба."
+   },
+   {
+    "es": "Cenamos a la luz de las velas.",
+    "lv": "Вечеравме под светлината на свеќите."
+   },
+   {
+    "es": "Se fue la luz y encendimos velas.",
+    "lv": "Снема струја и запаливме свеќи."
+   },
+   {
+    "es": "Me gusta navegar a vela.",
+    "lv": "Ми се допаѓа едрењето."
+   },
+   {
+    "es": "Pasé la noche en vela.",
+    "lv": "Ја поминав ноќта без сон."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la luz",
+    "meaning": "светлина; струја",
+    "example": "Apaga la luz. – Изгасни го светлото."
+   },
+   {
+    "word": "la lámpara",
+    "meaning": "ламба",
+    "example": "La lámpara es nueva. – Ламбата е нова."
+   },
+   {
+    "word": "el velero",
+    "meaning": "едрилица",
+    "example": "Vimos un velero en el mar. – Видовме едрилица на морето."
+   }
+  ],
+  "tip": [
+   "Свеќа и едро — и двете vela.",
+   "За роденден: soplar las velas."
+  ],
+  "important": [
+   "Vela е во женски род: la vela.",
+   "En vela — без сон."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la vela",
+      "vela"
+     ],
+     "purple": [
+      "свеќа",
+      "едро"
+     ]
+    },
+    {
+     "blue": [
+      "velas",
+      "vela"
+     ],
+     "purple": [
+      "свеќа",
+      "свеќички"
+     ]
+    },
+    {
+     "blue": [
+      "vela"
+     ],
+     "purple": [
+      "без сон"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "свеќичките"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "свеќите"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "свеќи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "едрењето"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "без сон"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la luz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "светлина",
+       "струја"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la lámpara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ламба"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el velero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "едрилица"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vela"
+     ],
+     "purple": [
+      "Свеќа",
+      "едро"
+     ]
+    },
+    {
+     "blue": [
+      "velas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vela",
+      "Vela",
+      "vela"
+     ]
+    },
+    {
+     "blue": [
+      "vela"
+     ],
+     "purple": [
+      "без сон"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:793",
+  "level": "A2",
+  "de": "Keyboard",
+  "es": "el sintetizador • el teclado",
+  "type": "DE",
+  "translation": "синтисајзер; тастатура",
+  "forms": [
+   "sintetizador",
+   "teclado",
+   "tecla",
+   "tocar",
+   "toca"
+  ],
+  "explanation": [
+   "Главна идеја: електронскиот музички инструмент е el sintetizador или, во разговорниот јазик, el teclado: Toca el teclado en un grupo. Тастатурата на компјутерот — el teclado.",
+   "Копче (клавиш) — la tecla. Двата збора се од машки род; во множина sintetizadores, teclados.",
+   "Свири на инструмент — tocar: tocar el piano, tocar el teclado."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermano toca el teclado.",
+    "lv": "Брат ми свири на синтисајзер."
+   },
+   {
+    "es": "El teclado del ordenador no funciona.",
+    "lv": "Тастатурата на компјутерот не работи."
+   },
+   {
+    "es": "Pulsa esta tecla.",
+    "lv": "Притисни го ова копче."
+   },
+   {
+    "es": "Compré un sintetizador de segunda mano.",
+    "lv": "Купив половен синтисајзер."
+   },
+   {
+    "es": "¿Sabes tocar el piano?",
+    "lv": "Знаеш ли да свириш пијано?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el piano",
+    "meaning": "пијано",
+    "example": "Toca el piano muy bien. – Таа многу добро свири пијано."
+   },
+   {
+    "word": "la tecla",
+    "meaning": "копче; клавиш",
+    "example": "Esta tecla está rota. – Ова копче е скршено."
+   },
+   {
+    "word": "el ratón",
+    "meaning": "глувче (за компјутер)",
+    "example": "El ratón no funciona. – Глувчето не работи."
+   }
+  ],
+  "tip": [
+   "Инструментот и тастатурата на компјутерот — и двете teclado.",
+   "Свири на инструмент — tocar, а не jugar."
+  ],
+  "important": [
+   "Не кажувај jugar el teclado; правилно е: tocar el teclado.",
+   "Копче — la tecla (во шпанскиот — женски род)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el sintetizador",
+      "sintetizador",
+      "el teclado",
+      "teclado",
+      "Toca"
+     ],
+     "purple": [
+      "Тастатурата"
+     ]
+    },
+    {
+     "blue": [
+      "la tecla",
+      "tecla"
+     ],
+     "purple": [
+      "Копче",
+      "клавиш"
+     ]
+    },
+    {
+     "blue": [
+      "el teclado",
+      "el piano",
+      "teclado",
+      "tocar",
+      "piano"
+     ],
+     "purple": [
+      "Свири"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "el teclado",
+       "teclado",
+       "toca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "синтисајзер"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El teclado",
+       "teclado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Тастатурата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tecla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "копче"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sintetizador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "синтисајзер"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tocar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "да свириш"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el piano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пијано"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tecla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "копче",
+       "клавиш"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ratón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "глувче"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "teclado"
+     ],
+     "purple": [
+      "тастатурата"
+     ]
+    },
+    {
+     "blue": [
+      "tocar"
+     ],
+     "purple": [
+      "Свири"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el teclado",
+      "teclado",
+      "tocar"
+     ]
+    },
+    {
+     "blue": [
+      "la tecla",
+      "tecla"
+     ],
+     "purple": [
+      "Копче"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:794",
+  "level": "A2",
+  "de": "Kinderarzt",
+  "es": "el/la pediatra",
+  "type": "DE",
+  "translation": "педијатар; детски лекар",
+  "forms": [
+   "pediatra",
+   "pediatras",
+   "dentista",
+   "pediatría"
+  ],
+  "explanation": [
+   "Главна идеја: el pediatra, la pediatra значи „детски лекар, педијатар“. Зборот завршува на -a, но важи за двата рода — родот го покажува членот.",
+   "Исто така: el/la dentista, el/la psiquiatra, el/la taxista. Во множина — los pediatras, las pediatras.",
+   "Оди кај педијатар — ir al pediatra. Областа — la pediatría."
+  ],
+  "examples": [
+   {
+    "es": "Mañana llevo a la niña al pediatra.",
+    "lv": "Утре ќе ја однесам ќерката кај педијатар."
+   },
+   {
+    "es": "Nuestra pediatra es muy simpática.",
+    "lv": "Нашата педијатарка е многу симпатична."
+   },
+   {
+    "es": "El pediatra le puso una vacuna.",
+    "lv": "Педијатарот ѝ даде вакцина."
+   },
+   {
+    "es": "Hay dos pediatras en el centro de salud.",
+    "lv": "Во здравствениот дом има двајца педијатри."
+   },
+   {
+    "es": "Mi madre es dentista.",
+    "lv": "Мајка ми е стоматолог."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el/la dentista",
+    "meaning": "стоматолог; забар",
+    "example": "Tengo cita con la dentista. – Имам закажано кај забарката."
+   },
+   {
+    "word": "el médico de familia",
+    "meaning": "матичен лекар",
+    "example": "Llama al médico de familia. – Јави му се на матичниот лекар."
+   },
+   {
+    "word": "el centro de salud",
+    "meaning": "здравствен дом",
+    "example": "Voy al centro de salud. – Одам во здравствениот дом."
+   }
+  ],
+  "tip": [
+   "Кај професиите на -ista и -iatra родот го покажува само членот: el/la.",
+   "Матичен лекар во Шпанија — el médico de familia или de cabecera."
+  ],
+  "important": [
+   "И за маж е -a: el pediatra, а не el pediatro.",
+   "La pediatría е гранка на медицината, а не лекарка."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pediatra"
+     ],
+     "purple": [
+      "педијатар",
+      "детски лекар"
+     ]
+    },
+    {
+     "blue": [
+      "el/la dentista",
+      "pediatras",
+      "dentista"
+     ]
+    },
+    {
+     "blue": [
+      "pediatría",
+      "pediatra"
+     ],
+     "purple": [
+      "педијатар"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pediatra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "педијатар"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pediatra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "педијатарка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pediatra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Педијатарот"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pediatras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "педијатри"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dentista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "стоматолог"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el/la dentista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "стоматолог",
+       "забар"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el médico de familia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "матичен лекар"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el centro de salud"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "здравствен дом"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {
+     "blue": [
+      "el médico de familia",
+      "médico de familia"
+     ],
+     "purple": [
+      "Матичен лекар"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pediatra"
+     ]
+    },
+    {
+     "blue": [
+      "pediatría"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:795",
+  "level": "A2",
+  "de": "Kinderfunk",
+  "es": "el programa infantil de radio",
+  "type": "DE",
+  "translation": "детска радиоемисија",
+  "forms": [
+   "programa",
+   "programas",
+   "infantil",
+   "infantiles",
+   "emisora"
+  ],
+  "explanation": [
+   "Главна идеја: el programa infantil de radio значи „детска радиоемисија“. Infantil — детски, наменет за деца.",
+   "Programa е од машки род, иако завршува на -a: el programa, los programas. Во множина — los programas infantiles.",
+   "Телевизиска емисија — un programa de televisión; детски песни — canciones infantiles."
+  ],
+  "examples": [
+   {
+    "es": "Mi hija escucha un programa infantil de radio.",
+    "lv": "Ќерка ми слуша детска радиоемисија."
+   },
+   {
+    "es": "Este programa es muy divertido.",
+    "lv": "Оваа емисија е многу забавна."
+   },
+   {
+    "es": "Los domingos hay programas infantiles.",
+    "lv": "Во недела има детски емисии."
+   },
+   {
+    "es": "Ponen dibujos animados por la mañana.",
+    "lv": "Наутро даваат цртани филмови."
+   },
+   {
+    "es": "Es un libro infantil.",
+    "lv": "Тоа е детска книга."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "infantil",
+    "meaning": "детски",
+    "example": "Hay una zona infantil en el parque. – Во паркот има детско игралиште."
+   },
+   {
+    "word": "la emisora",
+    "meaning": "радиостаница",
+    "example": "¿Qué emisora escuchas? – Која радиостаница ја слушаш?"
+   },
+   {
+    "word": "los dibujos animados",
+    "meaning": "цртани филмови",
+    "example": "Le encantan los dibujos animados. – Тој ги обожава цртаните филмови."
+   }
+  ],
+  "tip": [
+   "Programa е од машки род, исто како el problema.",
+   "Детски — infantil."
+  ],
+  "important": [
+   "Не кажувај la programa; правилно е: el programa.",
+   "Infantil во множина — infantiles: programas infantiles."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el programa infantil de radio",
+      "programa infantil de radio",
+      "programa",
+      "infantil",
+      "Infantil"
+     ],
+     "purple": [
+      "детска радиоемисија",
+      "детска",
+      "детски"
+     ]
+    },
+    {
+     "blue": [
+      "infantiles",
+      "programas",
+      "Programa",
+      "programa"
+     ]
+    },
+    {
+     "blue": [
+      "infantiles",
+      "programa"
+     ],
+     "purple": [
+      "детски"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "programa infantil de radio",
+       "programa",
+       "infantil"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "детска радиоемисија"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "programa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "емисија"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "infantiles",
+       "programas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "детски емисии"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "infantil"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "детска"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "infantil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "детски"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la emisora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "радиостаница"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los dibujos animados"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "цртани филмови"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Programa"
+     ]
+    },
+    {
+     "blue": [
+      "infantil"
+     ],
+     "purple": [
+      "Детски"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "programa"
+     ]
+    },
+    {
+     "blue": [
+      "infantiles",
+      "programas",
+      "Infantil"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:797",
+  "level": "A2",
+  "de": "Kinderwagen",
+  "es": "el cochecito de bebé",
+  "type": "DE",
+  "translation": "детска количка",
+  "forms": [
+   "cochecito",
+   "cochecitos",
+   "silla de paseo",
+   "coche",
+   "casita"
+  ],
+  "explanation": [
+   "Главна идеја: детската количка на шпански е el cochecito de bebé или само el cochecito. Тоа е деминутив од el coche (автомобил, кола).",
+   "Количка за седење — la silla de paseo. Во множина — los cochecitos.",
+   "Деминутиви со -ito, -ita: coche → cochecito, casa → casita."
+  ],
+  "examples": [
+   {
+    "es": "Paseamos al bebé en el cochecito.",
+    "lv": "Го шетаме бебето во количката."
+   },
+   {
+    "es": "El cochecito no cabe en el ascensor.",
+    "lv": "Количката не собира во лифтот."
+   },
+   {
+    "es": "Necesitamos una silla de paseo ligera.",
+    "lv": "Ни треба лесна количка за седење."
+   },
+   {
+    "es": "Hay sitio para cochecitos en el autobús.",
+    "lv": "Во автобусот има место за колички."
+   },
+   {
+    "es": "Vivimos en una casita junto al mar.",
+    "lv": "Живееме во куќичка покрај морето."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el coche",
+    "meaning": "кола; автомобил",
+    "example": "Aparca el coche aquí. – Паркирај ја колата тука."
+   },
+   {
+    "word": "la silla de paseo",
+    "meaning": "количка за седење",
+    "example": "Lleva al niño en la silla de paseo. – Таа го вози детето во количката за седење."
+   },
+   {
+    "word": "la silla de ruedas",
+    "meaning": "инвалидска количка",
+    "example": "Va en silla de ruedas. – Тој се движи со инвалидска количка."
+   }
+  ],
+  "tip": [
+   "-ito го прави помало: coche → cochecito.",
+   "Количка за седење — silla de paseo."
+  ],
+  "important": [
+   "Инвалидската количка не е cochecito — тоа е la silla de ruedas.",
+   "Cochecito е во еднина: el cochecito, во множина los cochecitos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el cochecito de bebé",
+      "cochecito de bebé",
+      "cochecito",
+      "el coche",
+      "coche"
+     ],
+     "purple": [
+      "детската количка",
+      "количка",
+      "кола",
+      "автомобил"
+     ]
+    },
+    {
+     "blue": [
+      "la silla de paseo",
+      "silla de paseo",
+      "cochecitos"
+     ],
+     "purple": [
+      "Количка за седење"
+     ]
+    },
+    {
+     "blue": [
+      "cochecito",
+      "casita",
+      "coche"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cochecito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "количката"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cochecito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Количката"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "silla de paseo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "количка за седење"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cochecitos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "колички"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "куќичка"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el coche"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "кола",
+       "автомобил"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la silla de paseo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "количка за седење"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la silla de ruedas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "инвалидска количка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cochecito",
+      "coche"
+     ]
+    },
+    {
+     "blue": [
+      "silla de paseo"
+     ],
+     "purple": [
+      "Количка за седење"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la silla de ruedas",
+      "silla de ruedas",
+      "cochecito"
+     ],
+     "purple": [
+      "Инвалидската количка"
+     ]
+    },
+    {
+     "blue": [
+      "cochecitos",
+      "Cochecito",
+      "cochecito"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:798",
+  "level": "A2",
+  "de": "Kindheit",
+  "es": "la infancia",
+  "type": "DE",
+  "translation": "детство",
+  "forms": [
+   "infancia",
+   "de pequeño",
+   "de pequeña",
+   "niñez",
+   "juventud"
+  ],
+  "explanation": [
+   "Главна идеја: la infancia значи „детство“: Tuve una infancia feliz.",
+   "Во детството — en mi infancia или de pequeño, de pequeña (кога бев мал): De pequeño vivía en el campo.",
+   "Синоним — la niñez. Младост — la juventud."
+  ],
+  "examples": [
+   {
+    "es": "Pasé mi infancia en un pueblo.",
+    "lv": "Детството го поминав во едно село."
+   },
+   {
+    "es": "Tuvo una infancia muy feliz.",
+    "lv": "Таа имаше многу среќно детство."
+   },
+   {
+    "es": "De pequeña me encantaba dibujar.",
+    "lv": "Како мала многу сакав да цртам."
+   },
+   {
+    "es": "Son amigos desde la infancia.",
+    "lv": "Пријатели се од детството."
+   },
+   {
+    "es": "La juventud pasa muy rápido.",
+    "lv": "Младоста минува многу брзо."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la niñez",
+    "meaning": "детски години",
+    "example": "Recuerdo poco de mi niñez. – Малку се сеќавам од моите детски години."
+   },
+   {
+    "word": "la juventud",
+    "meaning": "младост",
+    "example": "Disfruta tu juventud. – Уживај во својата младост."
+   },
+   {
+    "word": "la vejez",
+    "meaning": "старост",
+    "example": "Vive su vejez tranquilo. – Тој мирно ја поминува својата старост."
+   }
+  ],
+  "tip": [
+   "Кога бев мал — de pequeño, de pequeña.",
+   "Детство — infancia или niñez."
+  ],
+  "important": [
+   "Infancia е во женски род: la infancia.",
+   "La infantería е пешадија во војската, а не детство."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la infancia",
+      "infancia"
+     ],
+     "purple": [
+      "детство"
+     ]
+    },
+    {
+     "blue": [
+      "de pequeño",
+      "De pequeño",
+      "de pequeña",
+      "infancia"
+     ],
+     "purple": [
+      "детството",
+      "кога бев мал"
+     ]
+    },
+    {
+     "blue": [
+      "la juventud",
+      "juventud",
+      "la niñez",
+      "niñez"
+     ],
+     "purple": [
+      "Младост"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "infancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Детството"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "infancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "детство"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "De pequeña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Како мала"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la infancia",
+       "infancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "детството"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "juventud"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Младоста"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la niñez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "детски години"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la juventud"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "младост"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vejez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "старост"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de pequeño",
+      "de pequeña"
+     ],
+     "purple": [
+      "Кога бев мал"
+     ]
+    },
+    {
+     "blue": [
+      "infancia",
+      "niñez"
+     ],
+     "purple": [
+      "Детство"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la infancia",
+      "Infancia",
+      "infancia"
+     ]
+    },
+    {
+     "purple": [
+      "детство"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:799",
+  "level": "A2",
+  "de": "Kino",
+  "es": "el cine",
+  "type": "DE",
+  "translation": "кино",
+  "forms": [
+   "cine",
+   "cines",
+   "película",
+   "entrada"
+  ],
+  "explanation": [
+   "Главна идеја: el cine значи и „кино“ (салата) и „кинематографија“ (филмот како уметност): Vamos al cine. Me gusta el cine español.",
+   "Филмот е la película (а не el cine). Што даваат во киното? — ¿Qué ponen en el cine?",
+   "Машки род; во множина los cines."
+  ],
+  "examples": [
+   {
+    "es": "¿Vamos al cine esta noche?",
+    "lv": "Одиме ли вечерва во кино?"
+   },
+   {
+    "es": "Hemos visto una película muy buena.",
+    "lv": "Гледавме многу добар филм."
+   },
+   {
+    "es": "Me encanta el cine francés.",
+    "lv": "Многу ја сакам француската кинематографија."
+   },
+   {
+    "es": "¿Qué ponen hoy en el cine?",
+    "lv": "Што даваат денеска во киното?"
+   },
+   {
+    "es": "El cine está en el centro comercial.",
+    "lv": "Киното е во трговскиот центар."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la película",
+    "meaning": "филм",
+    "example": "La película dura dos horas. – Филмот трае два часа."
+   },
+   {
+    "word": "la entrada",
+    "meaning": "влезница (за настан)",
+    "example": "Compré dos entradas. – Купив две влезници."
+   },
+   {
+    "word": "la pantalla",
+    "meaning": "екран",
+    "example": "La pantalla es enorme. – Екранот е огромен."
+   }
+  ],
+  "tip": [
+   "Оди во кино — ir al cine.",
+   "Влезница за кино — la entrada, а не el billete."
+  ],
+  "important": [
+   "Филмот не е cine — тоа е la película.",
+   "Cine е од машки род: el cine."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el cine",
+      "cine"
+     ],
+     "purple": [
+      "кино",
+      "кинематографија"
+     ]
+    },
+    {
+     "blue": [
+      "la película",
+      "película",
+      "el cine",
+      "cine"
+     ],
+     "purple": [
+      "киното",
+      "Филмот"
+     ]
+    },
+    {
+     "blue": [
+      "cines"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cine"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "кино"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "película"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "филм"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el cine",
+       "cine"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "кинематографија"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el cine",
+       "cine"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "киното"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El cine",
+       "cine"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Киното"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la película"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "филм"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la entrada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "влезница"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pantalla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "екран"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cine"
+     ],
+     "purple": [
+      "кино"
+     ]
+    },
+    {
+     "blue": [
+      "la entrada",
+      "entrada"
+     ],
+     "purple": [
+      "кино",
+      "Влезница"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la película",
+      "película",
+      "cine"
+     ],
+     "purple": [
+      "Филмот"
+     ]
+    },
+    {
+     "blue": [
+      "el cine",
+      "Cine",
+      "cine"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:800",
+  "level": "A2",
+  "de": "Kiosk",
+  "es": "el quiosco",
+  "type": "DE",
+  "translation": "киоск",
+  "forms": [
+   "quiosco",
+   "kiosco",
+   "periódico",
+   "revista",
+   "estanco"
+  ],
+  "explanation": [
+   "Главна идеја: el quiosco значи „киоск“ (за весници, списанија, сладолед): Compro el periódico en el quiosco.",
+   "Се пишува со qu: quiosco. Постои и пишувањето kiosco, но во Шпанија почесто се користи quiosco.",
+   "Поштенски марки и тутун во Шпанија се продаваат во el estanco."
+  ],
+  "examples": [
+   {
+    "es": "Hay un quiosco en la esquina.",
+    "lv": "На аголот има киоск."
+   },
+   {
+    "es": "Compré una revista en el quiosco.",
+    "lv": "Купив списание на киоскот."
+   },
+   {
+    "es": "El quiosco de helados abre en verano.",
+    "lv": "Киоскот за сладолед се отвора во лето."
+   },
+   {
+    "es": "¿Venden sellos en el quiosco?",
+    "lv": "Дали на киоскот продаваат поштенски марки?"
+   },
+   {
+    "es": "Leo el periódico cada mañana.",
+    "lv": "Секое утро читам весник."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el periódico",
+    "meaning": "весник",
+    "example": "¿Has leído el periódico? – Дали го прочита весникот?"
+   },
+   {
+    "word": "la revista",
+    "meaning": "списание",
+    "example": "Es una revista de cocina. – Тоа е списание за готвење."
+   },
+   {
+    "word": "el estanco",
+    "meaning": "продавница за тутун",
+    "example": "Los sellos se venden en el estanco. – Марките се продаваат во продавницата за тутун."
+   }
+  ],
+  "tip": [
+   "На киоск во Шпанија се купуваат весници и списанија.",
+   "Поштенски марки често се купуваат во el estanco."
+  ],
+  "important": [
+   "Quiosco се пишува со qu, а не со k.",
+   "Quiosco е од машки род: el quiosco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el periódico",
+      "el quiosco",
+      "periódico",
+      "quiosco"
+     ],
+     "purple": [
+      "киоск",
+      "весници",
+      "списанија"
+     ]
+    },
+    {
+     "blue": [
+      "quiosco",
+      "kiosco"
+     ]
+    },
+    {
+     "blue": [
+      "el estanco",
+      "estanco"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "quiosco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "киоск"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el quiosco",
+       "quiosco",
+       "revista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "киоскот"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El quiosco",
+       "quiosco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Киоскот"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el quiosco",
+       "quiosco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "киоскот"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "periódico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "весник"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el periódico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "весник"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la revista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "списание"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el estanco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "продавница за тутун"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "киоск",
+      "весници",
+      "списанија"
+     ]
+    },
+    {
+     "blue": [
+      "el estanco",
+      "estanco"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Quiosco"
+     ]
+    },
+    {
+     "blue": [
+      "el quiosco",
+      "Quiosco",
+      "quiosco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:801",
+  "level": "A2",
+  "de": "Kirsche",
+  "es": "la cereza",
+  "type": "DE",
+  "translation": "цреша; вишна",
+  "forms": [
+   "cereza",
+   "cerezas",
+   "cerezo",
+   "fresa",
+   "ciruela"
+  ],
+  "explanation": [
+   "Главна идеја: la cereza значи „цреша“ (плодот); дрвото цреша — el cerezo.",
+   "Женски род; во множина las cerezas.",
+   "Овошјето на шпански често е од женски род, а дрвјата — од машки: la cereza — el cerezo, la manzana — el manzano."
+  ],
+  "examples": [
+   {
+    "es": "Me encantan las cerezas.",
+    "lv": "Многу ги сакам црешите."
+   },
+   {
+    "es": "Compré un kilo de cerezas.",
+    "lv": "Купив килограм цреши."
+   },
+   {
+    "es": "El cerezo está en flor.",
+    "lv": "Дрвото цреша цвета."
+   },
+   {
+    "es": "Es una tarta de cereza.",
+    "lv": "Тоа е торта со цреши."
+   },
+   {
+    "es": "Las cerezas están muy dulces este año.",
+    "lv": "Оваа година црешите се многу слатки."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cerezo",
+    "meaning": "дрво цреша",
+    "example": "Plantamos un cerezo. – Засадивме дрво цреша."
+   },
+   {
+    "word": "la fresa",
+    "meaning": "јагода",
+    "example": "Quiero fresas con nata. – Сакам јагоди со шлаг."
+   },
+   {
+    "word": "la ciruela",
+    "meaning": "слива",
+    "example": "Esta ciruela está madura. – Оваа слива е зрела."
+   }
+  ],
+  "tip": [
+   "Плодот — женски род, дрвото — машки: la cereza — el cerezo.",
+   "Исто така: la manzana — el manzano, la naranja — el naranjo."
+  ],
+  "important": [
+   "Не ги мешај cereza (цреша) и cerveza (пиво).",
+   "Дрвото цреша не е cereza — тоа е el cerezo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el cerezo",
+      "la cereza",
+      "cerezo",
+      "cereza"
+     ],
+     "purple": [
+      "цреша",
+      "дрвото цреша"
+     ]
+    },
+    {
+     "blue": [
+      "cerezas"
+     ]
+    },
+    {
+     "blue": [
+      "el cerezo",
+      "la cereza",
+      "cerezo",
+      "cereza"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cerezas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "црешите"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerezas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "цреши"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerezo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Дрвото цреша"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cereza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "цреши"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerezas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "црешите"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el cerezo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дрво цреша"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la fresa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "јагода"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ciruela"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "слива"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el cerezo",
+      "la cereza",
+      "cerezo",
+      "cereza"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "cereza"
+     ],
+     "purple": [
+      "цреша"
+     ]
+    },
+    {
+     "blue": [
+      "el cerezo",
+      "cerezo",
+      "cereza"
+     ],
+     "purple": [
+      "цреша",
+      "Дрвото цреша"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:802",
+  "level": "A2",
+  "de": "Kissen",
+  "es": "la almohada • el cojín",
+  "type": "DE",
+  "translation": "перница",
+  "forms": [
+   "almohada",
+   "cojín",
+   "cojines",
+   "colchón"
+  ],
+  "explanation": [
+   "Главна идеја: перницата во креветот, под главата, на шпански е la almohada. Перниче за кауч или фотелја — el cojín.",
+   "Almohada е од женски род, cojín — од машки. Во множина — almohadas, cojines (без знак за акцент).",
+   "Да преспиеш на нешто (да размислиш до утре) — consultarlo con la almohada."
+  ],
+  "examples": [
+   {
+    "es": "Necesito otra almohada.",
+    "lv": "Ми треба уште една перница."
+   },
+   {
+    "es": "Esta almohada es muy dura.",
+    "lv": "Оваа перница е многу тврда."
+   },
+   {
+    "es": "Pon unos cojines en el sofá.",
+    "lv": "Стави неколку перничиња на каучот."
+   },
+   {
+    "es": "El gato duerme sobre un cojín.",
+    "lv": "Мачката спие на перниче."
+   },
+   {
+    "es": "Lo consultaré con la almohada.",
+    "lv": "Ќе преспијам на тоа."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cojín",
+    "meaning": "перниче (за кауч)",
+    "example": "Los cojines son de colores. – Перничињата се шарени."
+   },
+   {
+    "word": "la manta",
+    "meaning": "ќебе",
+    "example": "Tráeme una manta. – Донеси ми ќебе."
+   },
+   {
+    "word": "el colchón",
+    "meaning": "душек",
+    "example": "El colchón es nuevo. – Душекот е нов."
+   }
+  ],
+  "tip": [
+   "Во креветот под главата — almohada; на каучот — cojín.",
+   "Размислува до утре — consultarlo con la almohada."
+  ],
+  "important": [
+   "Almohada се пишува со h во средината: almohada.",
+   "Во множина знакот за акцент исчезнува: cojín — cojines."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la almohada",
+      "el cojín",
+      "almohada",
+      "cojín"
+     ],
+     "purple": [
+      "перницата",
+      "Перниче"
+     ]
+    },
+    {
+     "blue": [
+      "Almohada",
+      "cojines",
+      "cojín"
+     ]
+    },
+    {
+     "blue": [
+      "la almohada",
+      "almohada"
+     ],
+     "purple": [
+      "Да преспиеш"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "almohada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "перница"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "almohada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "перница"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cojines"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "перничиња"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cojín"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "перниче"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la almohada",
+       "almohada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ќе преспијам"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el cojín"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "перниче"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la manta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ќебе"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el colchón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "душек"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "almohada",
+      "cojín"
+     ]
+    },
+    {
+     "blue": [
+      "la almohada",
+      "almohada"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Almohada",
+      "almohada"
+     ]
+    },
+    {
+     "blue": [
+      "cojines",
+      "cojín"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:803",
+  "level": "A2",
+  "de": "Kissenbezug",
+  "es": "la funda de almohada",
+  "type": "DE",
+  "translation": "навлака за перница",
+  "forms": [
+   "funda de almohada",
+   "fundas de almohada",
+   "funda",
+   "sábana",
+   "ropa de cama"
+  ],
+  "explanation": [
+   "Главна идеја: la funda de almohada значи „навлака за перница“. La funda е навлака, футрола: la funda del móvil (футрола за телефон).",
+   "Постелнина — la ropa de cama: la sábana (чаршаф), la funda nórdica (навлака за јорган), la funda de almohada.",
+   "Во множина — las fundas de almohada (се менува само првиот збор)."
+  ],
+  "examples": [
+   {
+    "es": "Cambia las fundas de almohada.",
+    "lv": "Смени ги навлаките за перници."
+   },
+   {
+    "es": "Esta funda de almohada es de algodón.",
+    "lv": "Оваа навлака за перница е од памук."
+   },
+   {
+    "es": "Necesito una funda para el móvil.",
+    "lv": "Ми треба футрола за телефонот."
+   },
+   {
+    "es": "Hay que lavar las sábanas.",
+    "lv": "Треба да се исперат чаршафите."
+   },
+   {
+    "es": "Compramos ropa de cama nueva.",
+    "lv": "Купивме нова постелнина."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la sábana",
+    "meaning": "чаршаф",
+    "example": "La sábana está limpia. – Чаршафот е чист."
+   },
+   {
+    "word": "la funda nórdica",
+    "meaning": "навлака за јорган",
+    "example": "Me gusta esta funda nórdica. – Ми се допаѓа оваа навлака за јорган."
+   },
+   {
+    "word": "la ropa de cama",
+    "meaning": "постелнина",
+    "example": "Cambio la ropa de cama los domingos. – Ја менувам постелнината секоја недела."
+   }
+  ],
+  "tip": [
+   "Funda — навлака, капак, футрола.",
+   "Во множина се менува само funda: fundas de almohada."
+  ],
+  "important": [
+   "Не кажувај fundas de almohadas; правилно е: fundas de almohada.",
+   "Funda е од женски род: la funda."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la funda de almohada",
+      "funda de almohada",
+      "funda"
+     ],
+     "purple": [
+      "навлака за перница",
+      "навлака",
+      "футрола"
+     ]
+    },
+    {
+     "blue": [
+      "la funda de almohada",
+      "funda de almohada",
+      "la funda nórdica",
+      "la ropa de cama",
+      "funda nórdica",
+      "ropa de cama",
+      "la sábana",
+      "sábana",
+      "funda"
+     ],
+     "purple": [
+      "чаршаф",
+      "навлака за јорган",
+      "Постелнина"
+     ]
+    },
+    {
+     "blue": [
+      "fundas de almohada"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fundas de almohada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "навлаките за перници"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "funda de almohada",
+       "funda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "навлака за перница"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "funda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "футрола"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "ropa de cama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "постелнина"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la sábana"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "чаршаф"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la funda nórdica"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "навлака за јорган"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ropa de cama"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "постелнина"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Funda"
+     ],
+     "purple": [
+      "навлака",
+      "футрола"
+     ]
+    },
+    {
+     "blue": [
+      "fundas de almohada",
+      "funda"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fundas de almohada"
+     ]
+    },
+    {
+     "blue": [
+      "Funda",
+      "funda"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:807",
+  "level": "A2",
+  "de": "kleben",
+  "es": "pegar",
+  "type": "DE",
+  "translation": "лепи; залепи",
+  "forms": [
+   "pegar",
+   "pega",
+   "pégalo",
+   "pegues",
+   "pegado",
+   "pegamento"
+  ],
+  "explanation": [
+   "Главна идеја: pegar значи „лепи, залепува“: Pega la foto en el cuaderno. Во разговорниот јазик значи и „тепа“: No le pegues a tu hermano.",
+   "Правилен, во пишувањето g → gu пред e: pegué, que pegue. На компјутер копира и залепува — copiar y pegar.",
+   "Pegarse — се лепи, загорува: El arroz se ha pegado. Лепак — el pegamento."
+  ],
+  "examples": [
+   {
+    "es": "Pega el sello en el sobre.",
+    "lv": "Залепи ја марката на пликот."
+   },
+   {
+    "es": "Copia el texto y pégalo aquí.",
+    "lv": "Копирај го текстот и залепи го тука."
+   },
+   {
+    "es": "No pegues a tu hermano.",
+    "lv": "Не го тепај брат ти."
+   },
+   {
+    "es": "El arroz se ha pegado a la sartén.",
+    "lv": "Оризот се залепи за тавата."
+   },
+   {
+    "es": "Necesito pegamento.",
+    "lv": "Ми треба лепак."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el pegamento",
+    "meaning": "лепак",
+    "example": "El pegamento está en el cajón. – Лепакот е во фиоката."
+   },
+   {
+    "word": "golpear",
+    "meaning": "удира",
+    "example": "Golpeó la puerta. – Тој удри по вратата."
+   },
+   {
+    "word": "unir",
+    "meaning": "спојува; поврзува",
+    "example": "Une las dos piezas. – Спој ги двата дела."
+   }
+  ],
+  "tip": [
+   "На компјутер: copiar y pegar — копира и залепува.",
+   "Лепак — pegamento."
+  ],
+  "important": [
+   "Тепа некого — pegar a alguien (со a).",
+   "Пишување пред e: pegué, pegue."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pegues",
+      "pegar",
+      "Pega"
+     ],
+     "purple": [
+      "лепи",
+      "залепува",
+      "тепа"
+     ]
+    },
+    {
+     "blue": [
+      "pegar"
+     ],
+     "purple": [
+      "залепува"
+     ]
+    },
+    {
+     "blue": [
+      "el pegamento",
+      "pegamento",
+      "pegado"
+     ],
+     "purple": [
+      "се лепи",
+      "Лепак"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Pega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Залепи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pégalo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "залепи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pegues"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тепај"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pegado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "се залепи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pegamento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "лепак"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el pegamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "лепак"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "golpear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "удира"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "unir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "спојува",
+       "поврзува"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pegar"
+     ],
+     "purple": [
+      "залепува"
+     ]
+    },
+    {
+     "blue": [
+      "pegamento"
+     ],
+     "purple": [
+      "Лепак"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pegar"
+     ],
+     "purple": [
+      "Тепа"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a2:815",
+  "level": "A2",
+  "de": "klicken",
+  "es": "clicar",
+  "type": "PREP",
+  "translation": "кликнува; кликне",
+  "forms": [
+   "clicar",
+   "clica",
+   "cliqué",
+   "clic",
+   "hacer clic",
+   "descarga"
+  ],
+  "explanation": [
+   "Главна идеја: clicar значи „кликнува“ (со глувчето). На што — en: Clica en el enlace.",
+   "Почесто се вели hacer clic en. Во пишувањето c → qu пред e: cliqué, que clique.",
+   "Симнува (од интернет) — descargar; линк — el enlace."
+  ],
+  "examples": [
+   {
+    "es": "Clica en el botón verde.",
+    "lv": "Кликни на зеленото копче."
+   },
+   {
+    "es": "Haz clic aquí para continuar.",
+    "lv": "Кликни тука за да продолжиш."
+   },
+   {
+    "es": "Cliqué en el enlace, pero no se abre.",
+    "lv": "Кликнав на линкот, но не се отвора."
+   },
+   {
+    "es": "Haz doble clic en el icono.",
+    "lv": "Кликни двапати на иконата."
+   },
+   {
+    "es": "Descarga el archivo y ábrelo.",
+    "lv": "Симни ја датотеката и отвори ја."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hacer clic",
+    "meaning": "прави клик",
+    "example": "Haz clic en «Aceptar». – Кликни на „Прифати“."
+   },
+   {
+    "word": "pulsar",
+    "meaning": "притиска",
+    "example": "Pulsa la tecla. – Притисни го тастерот."
+   },
+   {
+    "word": "descargar",
+    "meaning": "симнува; презема",
+    "example": "Descarga la aplicación. – Симни ја апликацијата."
+   }
+  ],
+  "tip": [
+   "На што — en: clicar en, hacer clic en.",
+   "Двоен клик — doble clic."
+  ],
+  "important": [
+   "Не кажувај clicar el enlace; правилно е: clicar en el enlace.",
+   "Пишување: cliqué, а не clicé."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "clicar",
+      "Clica"
+     ],
+     "purple": [
+      "кликнува"
+     ]
+    },
+    {
+     "blue": [
+      "hacer clic",
+      "cliqué",
+      "clic"
+     ]
+    },
+    {
+     "blue": [
+      "descargar"
+     ],
+     "purple": [
+      "Симнува"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Clica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Кликни"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clic"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Кликни"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cliqué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Кликнав"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clic"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Кликни"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Descarga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Симни"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hacer clic"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "прави клик"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pulsar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "притиска"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "descargar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "симнува",
+       "презема"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer clic",
+      "clicar",
+      "clic"
+     ]
+    },
+    {
+     "blue": [
+      "clic"
+     ],
+     "purple": [
+      "клик"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "clicar"
+     ]
+    },
+    {
+     "blue": [
+      "cliqué"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:817",
+  "level": "A2",
+  "de": "klingeln",
+  "es": "sonar",
+  "type": "IRREG",
+  "translation": "ѕвони; звучи",
+  "forms": [
+   "sonar",
+   "suena",
+   "sonando",
+   "sonó",
+   "sueno",
+   "suene",
+   "soñar"
+  ],
+  "explanation": [
+   "Главна идеја: sonar значи „звучи, ѕвони“ (за ѕвонче, телефон, будилник): Suena el teléfono. Некој ѕвони на вратата — Llaman a la puerta.",
+   "Се конјугира со o → ue: sueno, suenas, suena, sonamos, sonáis, suenan; subjuntivo que suene.",
+   "Нешто ти звучи познато — me suena: Su cara me suena. Се јавува некому по телефон — llamar."
+  ],
+  "examples": [
+   {
+    "es": "Está sonando tu móvil.",
+    "lv": "Ти ѕвони мобилниот."
+   },
+   {
+    "es": "El despertador sonó a las seis.",
+    "lv": "Будилникот заѕвони во шест."
+   },
+   {
+    "es": "Llaman a la puerta, ¿abres tú?",
+    "lv": "Некој ѕвони на вратата, ќе отвориш ли ти?"
+   },
+   {
+    "es": "Ese nombre me suena.",
+    "lv": "Тоа име ми звучи познато."
+   },
+   {
+    "es": "Esta canción suena muy bien.",
+    "lv": "Оваа песна звучи многу добро."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llamar",
+    "meaning": "се јавува (некому)",
+    "example": "Te llamo luego. – Ќе ти се јавам подоцна."
+   },
+   {
+    "word": "el timbre",
+    "meaning": "ѕвонче на врата",
+    "example": "Toca el timbre. – Притисни го ѕвончето."
+   },
+   {
+    "word": "soñar",
+    "meaning": "сонува",
+    "example": "Sueño con viajar. – Сонувам да патувам."
+   }
+  ],
+  "tip": [
+   "Уред ѕвони — suena; човек се јавува или ѕвони на врата — llama.",
+   "Me suena — ми звучи познато."
+  ],
+  "important": [
+   "Во сегашно време ue: suena, а не sona.",
+   "Не ги мешај sonar (звучи) и soñar (сонува): suena — sueña."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sonar",
+      "Suena"
+     ],
+     "purple": [
+      "звучи",
+      "ѕвони"
+     ]
+    },
+    {
+     "blue": [
+      "sueno",
+      "suena",
+      "suene"
+     ]
+    },
+    {
+     "blue": [
+      "llamar",
+      "suena"
+     ],
+     "purple": [
+      "звучи",
+      "Се јавува"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sonando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ѕвони"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sonó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "заѕвони"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "suena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "звучи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "звучи"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llamar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "се јавува"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el timbre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ѕвонче на врата"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сонува"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "suena"
+     ],
+     "purple": [
+      "ѕвони",
+      "се јавува"
+     ]
+    },
+    {
+     "blue": [
+      "suena"
+     ],
+     "purple": [
+      "звучи"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "suena"
+     ]
+    },
+    {
+     "blue": [
+      "soñar",
+      "sonar",
+      "suena"
+     ],
+     "purple": [
+      "звучи",
+      "сонува"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:835",
+  "level": "A2",
+  "de": "Körper",
+  "es": "el cuerpo",
+  "type": "DE",
+  "translation": "тело",
+  "forms": [
+   "cuerpo",
+   "cuerpos",
+   "salud",
+   "mente"
+  ],
+  "explanation": [
+   "Главна идеја: el cuerpo значи „тело“: Me duele todo el cuerpo.",
+   "Машки род; во множина los cuerpos. Делови на телото — las partes del cuerpo.",
+   "Израз: en cuerpo y alma (со душа и тело, со сето срце)."
+  ],
+  "examples": [
+   {
+    "es": "Me duele todo el cuerpo.",
+    "lv": "Ме боли целото тело."
+   },
+   {
+    "es": "El ejercicio es bueno para el cuerpo.",
+    "lv": "Вежбањето е добро за телото."
+   },
+   {
+    "es": "Los niños aprenden las partes del cuerpo.",
+    "lv": "Децата ги учат деловите на телото."
+   },
+   {
+    "es": "Se dedica a su trabajo en cuerpo y alma.",
+    "lv": "Тој се посветува на својата работа со душа и тело."
+   },
+   {
+    "es": "Cuida tu salud.",
+    "lv": "Грижи се за своето здравје."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la salud",
+    "meaning": "здравје",
+    "example": "La salud es lo primero. – Здравјето е најважно."
+   },
+   {
+    "word": "la mente",
+    "meaning": "ум",
+    "example": "Cuerpo sano, mente sana. – Во здраво тело здрав дух."
+   },
+   {
+    "word": "la figura",
+    "meaning": "фигура; линија",
+    "example": "Tiene buena figura. – Таа има добра фигура."
+   }
+  ],
+  "tip": [
+   "Ме боли целото тело — Me duele todo el cuerpo.",
+   "En cuerpo y alma — со сето срце."
+  ],
+  "important": [
+   "Cuerpo е од машки род: el cuerpo.",
+   "Се пишува со ue: cuerpo, а не corpo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el cuerpo",
+      "cuerpo"
+     ],
+     "purple": [
+      "тело"
+     ]
+    },
+    {
+     "blue": [
+      "cuerpos",
+      "cuerpo"
+     ],
+     "purple": [
+      "телото"
+     ]
+    },
+    {
+     "blue": [
+      "cuerpo"
+     ],
+     "purple": [
+      "тело"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "el cuerpo",
+       "cuerpo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тело"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el cuerpo",
+       "cuerpo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "телото"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuerpo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "телото"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuerpo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тело"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salud"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "здравје"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la salud"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "здравје"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ум"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la figura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "фигура",
+       "линија"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el cuerpo",
+      "cuerpo"
+     ],
+     "purple": [
+      "тело"
+     ]
+    },
+    {
+     "blue": [
+      "cuerpo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el cuerpo",
+      "Cuerpo",
+      "cuerpo"
+     ]
+    },
+    {
+     "blue": [
+      "cuerpo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:839",
+  "level": "A2",
+  "de": "Kraft",
+  "es": "la fuerza",
+  "type": "DE",
+  "translation": "сила",
+  "forms": [
+   "fuerza",
+   "fuerzas",
+   "a la fuerza",
+   "fuerte",
+   "poder",
+   "energía"
+  ],
+  "explanation": [
+   "Главна идеја: la fuerza значи „сила“: No tengo fuerza para levantarlo.",
+   "Женски род; во множина las fuerzas. Со сила, присилно — a la fuerza: Entraron a la fuerza.",
+   "Силен — fuerte; енергија — la energía; власт, моќ — el poder."
+  ],
+  "examples": [
+   {
+    "es": "No tengo fuerzas para seguir.",
+    "lv": "Немам сила да продолжам."
+   },
+   {
+    "es": "Empuja con más fuerza.",
+    "lv": "Туркај со повеќе сила."
+   },
+   {
+    "es": "Lo hizo a la fuerza.",
+    "lv": "Тој го направи тоа под присила."
+   },
+   {
+    "es": "Hoy me siento sin energía.",
+    "lv": "Денеска се чувствувам без енергија."
+   },
+   {
+    "es": "Mucha fuerza en estos momentos difíciles.",
+    "lv": "Многу сила во овие тешки моменти."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fuerte",
+    "meaning": "силен; јак",
+    "example": "Es muy fuerte. – Тој е многу силен."
+   },
+   {
+    "word": "el poder",
+    "meaning": "власт; моќ",
+    "example": "Tiene mucho poder. – Тој има голема моќ."
+   },
+   {
+    "word": "la energía",
+    "meaning": "енергија",
+    "example": "Los niños tienen mucha energía. – Децата имаат многу енергија."
+   }
+  ],
+  "tip": [
+   "Сила — fuerza; силен — fuerte.",
+   "A la fuerza — со сила, против волја."
+  ],
+  "important": [
+   "Fuerza е од женски род: la fuerza.",
+   "Политичката власт не е fuerza — тоа е el poder."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la fuerza",
+      "fuerza"
+     ],
+     "purple": [
+      "сила"
+     ]
+    },
+    {
+     "blue": [
+      "a la fuerza",
+      "la fuerza",
+      "fuerzas",
+      "fuerza"
+     ],
+     "purple": [
+      "сила"
+     ]
+    },
+    {
+     "blue": [
+      "la energía",
+      "el poder",
+      "energía",
+      "fuerte",
+      "poder"
+     ],
+     "purple": [
+      "Силен",
+      "власт",
+      "моќ",
+      "енергија"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fuerzas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сила"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fuerza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сила"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "a la fuerza",
+       "la fuerza",
+       "fuerza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "под присила"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "energía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "енергија"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fuerza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сила"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fuerte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "силен",
+       "јак"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el poder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "власт",
+       "моќ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la energía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "енергија"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fuerte",
+      "fuerza"
+     ],
+     "purple": [
+      "Сила",
+      "силен"
+     ]
+    },
+    {
+     "blue": [
+      "A la fuerza",
+      "la fuerza",
+      "fuerza"
+     ],
+     "purple": [
+      "сила"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fuerza",
+      "Fuerza",
+      "fuerza"
+     ]
+    },
+    {
+     "blue": [
+      "el poder",
+      "fuerza",
+      "poder"
+     ],
+     "purple": [
+      "власт"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:841",
+  "level": "A2",
+  "de": "krank",
+  "es": "enfermo",
+  "type": "SERESTAR",
+  "translation": "болен",
+  "forms": [
+   "enfermo",
+   "enferma",
+   "enfermos",
+   "enfermedad",
+   "sano",
+   "malo"
+  ],
+  "explanation": [
+   "Главна идеја: estar enfermo значи „да си болен“ (состојба): Estoy enfermo y me quedo en casa.",
+   "Форми: enfermo, enferma, enfermos, enfermas. Како именка — болен човек: el enfermo, la enferma. Се разболува — ponerse enfermo.",
+   "Болест — la enfermedad. Во Шпанија во разговорниот јазик се вели и Estoy malo (Болен сум)."
+  ],
+  "examples": [
+   {
+    "es": "Hoy no voy a trabajar, estoy enfermo.",
+    "lv": "Денеска нема да одам на работа, болен сум."
+   },
+   {
+    "es": "Mi hija está enferma, tiene fiebre.",
+    "lv": "Ќерка ми е болна, има температура."
+   },
+   {
+    "es": "Me puse enfermo en las vacaciones.",
+    "lv": "Се разболев на одмор."
+   },
+   {
+    "es": "El médico visita a los enfermos.",
+    "lv": "Лекарот ги посетува болните."
+   },
+   {
+    "es": "Es una enfermedad muy rara.",
+    "lv": "Тоа е многу ретка болест."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sano",
+    "meaning": "здрав",
+    "example": "Está sano y fuerte. – Тој е здрав и силен."
+   },
+   {
+    "word": "malo",
+    "meaning": "лошо му е (разговорно)",
+    "example": "Estoy malo, me duele la cabeza. – Лошо ми е, ме боли главата."
+   },
+   {
+    "word": "la enfermera",
+    "meaning": "медицинска сестра",
+    "example": "La enfermera es muy amable. – Медицинската сестра е многу љубезна."
+   }
+  ],
+  "tip": [
+   "Болен е — estar enfermo; се разболува — ponerse enfermo.",
+   "Во Шпанија во разговорниот јазик и: Estoy malo."
+  ],
+  "important": [
+   "За минлива болест не кажувај Soy enfermo; правилно е: Estoy enfermo.",
+   "Се согласува по род: ella está enferma."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "enfermo"
+     ],
+     "purple": [
+      "болен"
+     ]
+    },
+    {
+     "blue": [
+      "enfermos",
+      "enferma",
+      "enfermo"
+     ],
+     "purple": [
+      "болен"
+     ]
+    },
+    {
+     "blue": [
+      "enfermedad",
+      "malo"
+     ],
+     "purple": [
+      "Болест",
+      "Болен"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "enfermo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "болен"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enferma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "болна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enfermo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Се разболев"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enfermos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "болните"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enfermedad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "болест"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "здрав"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "malo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "лошо му е"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la enfermera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "медицинска сестра"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "enfermo"
+     ],
+     "purple": [
+      "Болен"
+     ]
+    },
+    {
+     "blue": [
+      "malo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "enfermo"
+     ]
+    },
+    {
+     "blue": [
+      "enferma"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:852",
+  "level": "A2",
+  "de": "Kunst",
+  "es": "el arte",
+  "type": "FORM",
+  "translation": "уметност",
+  "forms": [
+   "arte",
+   "artes",
+   "artista",
+   "obra de arte",
+   "artístico"
+  ],
+  "explanation": [
+   "Главна идеја: el arte значи „уметност“: el arte moderno. Во еднина обично е од машки род, во множина — од женски: las artes.",
+   "Во еднина придавката обично е во машки род: el arte contemporáneo. Во множина — во женски: las artes plásticas, las bellas artes.",
+   "Уметник — el/la artista; уметничко дело — la obra de arte; уметнички — artístico."
+  ],
+  "examples": [
+   {
+    "es": "Me interesa mucho el arte moderno.",
+    "lv": "Многу ме интересира модерната уметност."
+   },
+   {
+    "es": "Estudia Bellas Artes en Madrid.",
+    "lv": "Таа студира ликовни уметности во Мадрид."
+   },
+   {
+    "es": "Este cuadro es una obra de arte.",
+    "lv": "Оваа слика е уметничко дело."
+   },
+   {
+    "es": "Las artes marciales son muy populares.",
+    "lv": "Боречките вештини се многу популарни."
+   },
+   {
+    "es": "Mi tío es artista.",
+    "lv": "Чичко ми е уметник."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el/la artista",
+    "meaning": "уметник; уметничка",
+    "example": "Es una artista famosa. – Таа е позната уметничка."
+   },
+   {
+    "word": "la obra",
+    "meaning": "дело",
+    "example": "Es su mejor obra. – Тоа е неговото најдобро дело."
+   },
+   {
+    "word": "artístico",
+    "meaning": "уметнички",
+    "example": "Tiene talento artístico. – Тој има уметнички талент."
+   }
+  ],
+  "tip": [
+   "Во еднина — el arte (машки род); во множина — las artes (женски род).",
+   "Уметничко дело — una obra de arte."
+  ],
+  "important": [
+   "Во еднина обично не кажувај la arte; кажи el arte.",
+   "Во множина — las artes, а не los artes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el arte",
+      "artes",
+      "arte"
+     ],
+     "purple": [
+      "уметност"
+     ]
+    },
+    {
+     "blue": [
+      "el arte",
+      "artes",
+      "arte"
+     ]
+    },
+    {
+     "blue": [
+      "el/la artista",
+      "obra de arte",
+      "artístico",
+      "artista",
+      "la obra",
+      "obra",
+      "arte"
+     ],
+     "purple": [
+      "Уметник",
+      "уметничко",
+      "уметнички",
+      "дело"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "el arte",
+       "arte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "уметност"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Artes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "уметности"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "obra de arte",
+       "arte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "уметничко дело"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "artes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вештини"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "artista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "уметник"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el/la artista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "уметник",
+       "уметничка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la obra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дело"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "artístico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "уметнички"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el arte",
+      "artes",
+      "arte"
+     ]
+    },
+    {
+     "blue": [
+      "obra de arte",
+      "obra",
+      "arte"
+     ],
+     "purple": [
+      "Уметничко",
+      "дело"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el arte",
+      "arte"
+     ]
+    },
+    {
+     "blue": [
+      "artes"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:854",
+  "level": "A2",
+  "de": "kurz",
+  "es": "corto",
+  "type": "DE",
+  "translation": "краток",
+  "forms": [
+   "corto",
+   "corta",
+   "cortos",
+   "bajo",
+   "largo",
+   "breve"
+  ],
+  "explanation": [
+   "Главна идеја: corto значи „краток“ (по должина или времетраење): una falda corta, un viaje corto.",
+   "Форми: corto, corta, cortos, cortas. За човек со низок раст се вели bajo, а не corto: Es bajo (Тој е низок).",
+   "Накусо — en resumen. Глаголот cortar — сече."
+  ],
+  "examples": [
+   {
+    "es": "Me he cortado el pelo corto.",
+    "lv": "Се потстрижав кратко."
+   },
+   {
+    "es": "Fue un viaje muy corto.",
+    "lv": "Тоа беше многу кратко патување."
+   },
+   {
+    "es": "Llevo pantalones cortos en verano.",
+    "lv": "Во лето носам кратки панталони."
+   },
+   {
+    "es": "Mi hermano es más bajo que yo.",
+    "lv": "Брат ми е понизок од мене."
+   },
+   {
+    "es": "En resumen, todo salió bien.",
+    "lv": "Накусо, сѐ заврши добро."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "bajo",
+    "meaning": "низок",
+    "example": "Es una mujer baja. – Таа е ниска жена."
+   },
+   {
+    "word": "largo",
+    "meaning": "долг",
+    "example": "El río es muy largo. – Реката е многу долга."
+   },
+   {
+    "word": "breve",
+    "meaning": "краткотраен; кус (формално)",
+    "example": "Fue una reunión breve. – Состанокот беше краткотраен."
+   }
+  ],
+  "tip": [
+   "Предмети и време — corto; растот на човекот — bajo.",
+   "Шорцеви — pantalones cortos."
+  ],
+  "important": [
+   "За човек со низок раст не кажувај corto; правилно е: bajo.",
+   "Спротивно од corto е largo, а не grande."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "corta",
+      "corto"
+     ],
+     "purple": [
+      "краток"
+     ]
+    },
+    {
+     "blue": [
+      "cortos",
+      "corta",
+      "corto",
+      "bajo"
+     ],
+     "purple": [
+      "низок"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "corto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "кратко"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "corto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "кратко"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cortos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "кратки"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "понизок"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "bajo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "низок"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "largo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "долг"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "breve"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "краткотраен",
+       "кус"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "corto",
+      "bajo"
+     ]
+    },
+    {
+     "blue": [
+      "cortos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "corto",
+      "bajo"
+     ],
+     "purple": [
+      "низок"
+     ]
+    },
+    {
+     "blue": [
+      "corto",
+      "largo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:859",
+  "level": "A2",
+  "de": "Landkarte",
+  "es": "el mapa",
+  "type": "GENDER",
+  "translation": "географска карта",
+  "forms": [
+   "mapa",
+   "mapas",
+   "plano",
+   "tarjeta",
+   "carta"
+  ],
+  "explanation": [
+   "Главна идеја: el mapa значи „географска карта“. Иако завршува на -a, е од машки род: el mapa, un mapa nuevo.",
+   "Во множина — los mapas. Од машки род се и el día, el problema, el idioma, el sistema.",
+   "План на град — el plano; банкарска картичка — la tarjeta; мени и писмо — la carta."
+  ],
+  "examples": [
+   {
+    "es": "¿Tienes un mapa de España?",
+    "lv": "Имаш ли карта на Шпанија?"
+   },
+   {
+    "es": "Mira el mapa en el móvil.",
+    "lv": "Погледни ја картата на телефонот."
+   },
+   {
+    "es": "Compré un plano de la ciudad.",
+    "lv": "Купив план на градот."
+   },
+   {
+    "es": "Este mapa es muy antiguo.",
+    "lv": "Оваа карта е многу стара."
+   },
+   {
+    "es": "¿Puedo pagar con tarjeta?",
+    "lv": "Може ли да платам со картичка?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el plano",
+    "meaning": "план; шема",
+    "example": "Necesito un plano del metro. – Ми треба шема на метрото."
+   },
+   {
+    "word": "la tarjeta",
+    "meaning": "картичка (банкарска)",
+    "example": "He perdido la tarjeta. – Ја изгубив картичката."
+   },
+   {
+    "word": "la carta",
+    "meaning": "писмо; мени",
+    "example": "¿Nos trae la carta? – Ќе ни го донесете ли менито?"
+   }
+  ],
+  "tip": [
+   "Географска карта — el mapa; банкарска картичка — la tarjeta.",
+   "Машки род со -a: el mapa, el día, el problema."
+  ],
+  "important": [
+   "Не кажувај la mapa; правилно е: el mapa.",
+   "Придавката — во машки род: un mapa antiguo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el mapa",
+      "mapa"
+     ],
+     "purple": [
+      "географска карта"
+     ]
+    },
+    {
+     "blue": [
+      "mapas"
+     ]
+    },
+    {
+     "blue": [
+      "la tarjeta",
+      "la carta",
+      "el plano",
+      "tarjeta",
+      "plano",
+      "carta"
+     ],
+     "purple": [
+      "План",
+      "картичка",
+      "писмо",
+      "мени"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mapa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "карта"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el mapa",
+       "mapa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "картата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "план"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mapa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "карта"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tarjeta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "картичка"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el plano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "план",
+       "шема"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "картичка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la carta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "писмо",
+       "мени"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la tarjeta",
+      "el mapa",
+      "tarjeta",
+      "mapa"
+     ],
+     "purple": [
+      "Географска карта",
+      "картичка"
+     ]
+    },
+    {
+     "blue": [
+      "el mapa",
+      "mapa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el mapa",
+      "mapa"
+     ]
+    },
+    {
+     "blue": [
+      "mapa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:866",
+  "level": "A2",
+  "de": "lebendig",
+  "es": "vivo",
+  "type": "SERESTAR",
+  "translation": "жив",
+  "forms": [
+   "vivo",
+   "viva",
+   "vivos",
+   "muerto",
+   "muerta",
+   "en vivo",
+   "vivir"
+  ],
+  "explanation": [
+   "Главна идеја: estar vivo значи „да си жив“: El perro todavía está vivo. Ser vivo значи „да си живахен, досетлив“: Es un niño muy vivo.",
+   "Форми: vivo, viva, vivos, vivas. Жива, светла боја — un color vivo.",
+   "Музика во живо, директен пренос — en vivo или en directo. Живее — vivir."
+  ],
+  "examples": [
+   {
+    "es": "Por suerte, todos están vivos.",
+    "lv": "За среќа, сите се живи."
+   },
+   {
+    "es": "Mi abuela todavía está viva.",
+    "lv": "Баба ми е сѐ уште жива."
+   },
+   {
+    "es": "Es una niña muy viva y lista.",
+    "lv": "Таа е многу живо и паметно девојче."
+   },
+   {
+    "es": "Me gustan los colores vivos.",
+    "lv": "Ми се допаѓаат живите бои."
+   },
+   {
+    "es": "Hay música en vivo en el bar.",
+    "lv": "Во барот има музика во живо."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "muerto",
+    "meaning": "мртов",
+    "example": "La planta está muerta. – Растението е исушено."
+   },
+   {
+    "word": "vivir",
+    "meaning": "живее",
+    "example": "Vivo en Riga. – Живеам во Рига."
+   },
+   {
+    "word": "en directo",
+    "meaning": "во директен пренос",
+    "example": "Lo vimos en directo. – Го гледавме во директен пренос."
+   }
+  ],
+  "tip": [
+   "Жив (не е мртов) — estar vivo; живахен — ser vivo.",
+   "Музика во живо — música en vivo."
+  ],
+  "important": [
+   "Ако мислиш „тој е жив“, не кажувај Es vivo; правилно е: Está vivo.",
+   "И спротивното се кажува со estar: está muerto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vivo"
+     ],
+     "purple": [
+      "жив"
+     ]
+    },
+    {
+     "blue": [
+      "vivos",
+      "vivo",
+      "viva"
+     ],
+     "purple": [
+      "Жива"
+     ]
+    },
+    {
+     "blue": [
+      "en directo",
+      "en vivo",
+      "vivir",
+      "vivo"
+     ],
+     "purple": [
+      "Живее",
+      "во живо"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vivos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "живи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "viva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "жива"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "viva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "живо"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vivos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "живите"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en vivo",
+       "vivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "во живо"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "muerto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мртов"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vivir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "живее"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en directo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "во директен пренос"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vivo"
+     ],
+     "purple": [
+      "Жив",
+      "мртов"
+     ]
+    },
+    {
+     "blue": [
+      "en vivo",
+      "vivo"
+     ],
+     "purple": [
+      "во живо"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vivo"
+     ],
+     "purple": [
+      "жив"
+     ]
+    },
+    {
+     "blue": [
+      "muerto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:871",
+  "level": "A2",
+  "de": "ledig",
+  "es": "soltero",
+  "type": "SERESTAR",
+  "translation": "неженет; немажена",
+  "forms": [
+   "soltero",
+   "soltera",
+   "casado",
+   "casada",
+   "divorciado",
+   "viudo"
+  ],
+  "explanation": [
+   "Главна идеја: soltero значи „неженет“, soltera — „немажена“. Брачната состојба често се изразува со estar: Está soltero. Подеднакво е правилно ser soltero.",
+   "Форми: soltero, soltera, solteros, solteras. Како именка — ерген: un soltero.",
+   "Други брачни состојби: casado (оженет, мажена), divorciado (разведен), viudo (вдовец): Está casada desde hace diez años."
+  ],
+  "examples": [
+   {
+    "es": "¿Estás casado o soltero?",
+    "lv": "Оженет ли си или неженет?"
+   },
+   {
+    "es": "Mi hermano sigue soltero.",
+    "lv": "Брат ми е сѐ уште неженет."
+   },
+   {
+    "es": "Es madre soltera.",
+    "lv": "Таа е самохрана мајка."
+   },
+   {
+    "es": "Mis padres están casados desde hace treinta años.",
+    "lv": "Моите родители се во брак веќе триесет години."
+   },
+   {
+    "es": "Se quedó viudo muy joven.",
+    "lv": "Тој остана вдовец многу млад."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "casado",
+    "meaning": "оженет; мажена",
+    "example": "Está casada con un español. – Таа е мажена за Шпанец."
+   },
+   {
+    "word": "divorciado",
+    "meaning": "разведен",
+    "example": "Están divorciados. – Тие се разведени."
+   },
+   {
+    "word": "la pareja",
+    "meaning": "пар; партнер",
+    "example": "Vive con su pareja. – Тој живее со партнерот."
+   }
+  ],
+  "tip": [
+   "Брачна состојба — estar soltero, estar casado (и со ser е правилно).",
+   "Оженет/мажена за некого — casado con."
+  ],
+  "important": [
+   "Се венчава со некого — casarse con, а не casarse a.",
+   "Се согласува по род: ella está soltera."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "soltero",
+      "soltera"
+     ],
+     "purple": [
+      "неженет",
+      "немажена"
+     ]
+    },
+    {
+     "blue": [
+      "soltero",
+      "soltera"
+     ],
+     "purple": [
+      "ерген"
+     ]
+    },
+    {
+     "blue": [
+      "divorciado",
+      "casado",
+      "casada",
+      "viudo"
+     ],
+     "purple": [
+      "оженет",
+      "мажена",
+      "разведен"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "soltero",
+       "casado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "неженет"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "soltero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "неженет"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "soltera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "самохрана"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "во брак"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "viudo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вдовец"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "casado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "оженет",
+       "мажена"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "divorciado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "разведен"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pareja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пар",
+       "партнер"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "soltero",
+      "casado"
+     ]
+    },
+    {
+     "blue": [
+      "casado"
+     ],
+     "purple": [
+      "Оженет",
+      "мажена"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "soltera"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:874",
+  "level": "A2",
+  "de": "lehren",
+  "es": "enseñar",
+  "type": "PREP",
+  "translation": "учи (некого); подучува",
+  "forms": [
+   "enseñar",
+   "enseña",
+   "enseñas",
+   "enseñó",
+   "enseño",
+   "aprender",
+   "enseñanza"
+  ],
+  "explanation": [
+   "Главна идеја: enseñar значи „учи (некого), подучува“: Enseña español en un instituto. Учи некого да прави нешто — enseñar a alguien a + инфинитив: Enseña a los niños a nadar.",
+   "Enseñar значи и „покажува“: Te enseño mi casa. Глаголот е правилен.",
+   "Се учи (самиот) — aprender (a + инфинитив): Aprendo a conducir. Образование, настава — la enseñanza."
+  ],
+  "examples": [
+   {
+    "es": "Mi madre enseña matemáticas.",
+    "lv": "Мајка ми предава математика."
+   },
+   {
+    "es": "¿Me enseñas a bailar?",
+    "lv": "Ќе ме научиш ли да танцувам?"
+   },
+   {
+    "es": "Mi padre me enseñó a nadar.",
+    "lv": "Татко ми ме научи да пливам."
+   },
+   {
+    "es": "Te enseño las fotos del viaje.",
+    "lv": "Ќе ти ги покажам фотографиите од патувањето."
+   },
+   {
+    "es": "Estoy aprendiendo a cocinar.",
+    "lv": "Се учам да готвам."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "aprender",
+    "meaning": "се учи; научува",
+    "example": "Aprendo español. – Учам шпански."
+   },
+   {
+    "word": "mostrar",
+    "meaning": "прикажува; посочува",
+    "example": "Muéstrame el camino. – Покажи ми го патот."
+   },
+   {
+    "word": "estudiar",
+    "meaning": "студира; изучува",
+    "example": "Estudia Medicina. – Тој студира медицина."
+   }
+  ],
+  "tip": [
+   "Учи некого — enseñar; се учи самиот — aprender.",
+   "Учи некого да прави нешто — enseñar a + инфинитив."
+  ],
+  "important": [
+   "Не кажувај enseñar nadar; правилно е: enseñar a nadar.",
+   "Лицето се додава со a: enseñar a los alumnos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "enseñar",
+      "Enseña"
+     ],
+     "purple": [
+      "учи",
+      "Учи",
+      "подучува"
+     ]
+    },
+    {
+     "blue": [
+      "Enseñar",
+      "enseño"
+     ],
+     "purple": [
+      "покажува"
+     ]
+    },
+    {
+     "blue": [
+      "enseñanza",
+      "aprender"
+     ],
+     "purple": [
+      "Се учи"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "enseña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "предава"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enseñas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "научиш"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enseñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "научи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enseño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "покажам"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "aprender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "се учи",
+       "научува"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "прикажува",
+       "посочува"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estudiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "студира",
+       "изучува"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aprender",
+      "enseñar"
+     ],
+     "purple": [
+      "Учи",
+      "се учи"
+     ]
+    },
+    {
+     "blue": [
+      "enseñar"
+     ],
+     "purple": [
+      "Учи"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "enseñar"
+     ]
+    },
+    {
+     "blue": [
+      "enseñar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:876",
+  "level": "A2",
+  "de": "leiden",
+  "es": "sufrir",
+  "type": "PREP",
+  "translation": "страда",
+  "forms": [
+   "sufrir",
+   "sufre",
+   "sufrió",
+   "sufras",
+   "sufrimos",
+   "soporto",
+   "sufrimiento"
+  ],
+  "explanation": [
+   "Главна идеја: sufrir значи „страда“ (болка, тешкотии): Sufre mucho por su hijo. Кога станува збор за болест, често се користи de: Sufre de asma.",
+   "Правилен глагол: sufro, sufres, sufre. Претрпува несреќа — sufrir un accidente.",
+   "Не може да поднесе (не му се допаѓа) — no soportar, no aguantar: No soporto el ruido. Страдање — el sufrimiento."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuelo sufre de diabetes.",
+    "lv": "Дедо ми страда од дијабетес."
+   },
+   {
+    "es": "Sufrió un accidente de coche.",
+    "lv": "Тој претрпе сообраќајна несреќа."
+   },
+   {
+    "es": "No quiero que sufras.",
+    "lv": "Не сакам да страдаш."
+   },
+   {
+    "es": "No soporto el calor.",
+    "lv": "Не можам да ја поднесам жештината."
+   },
+   {
+    "es": "Sufrimos mucho en el último partido.",
+    "lv": "Многу страдавме на последниот натпревар."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "soportar",
+    "meaning": "поднесува; трпи",
+    "example": "No soporto a ese chico. – Не можам да го поднесам тоа момче."
+   },
+   {
+    "word": "aguantar",
+    "meaning": "издржува",
+    "example": "Aguanta un poco más. – Издржи уште малку."
+   },
+   {
+    "word": "padecer",
+    "meaning": "боледува (формално)",
+    "example": "Padece una enfermedad grave. – Тој боледува од тешка болест."
+   }
+  ],
+  "tip": [
+   "Боледува од нешто — sufrir de: sufrir de asma.",
+   "Не можам да поднесам — no soporto."
+  ],
+  "important": [
+   "„Не можам да поднесам“ (не ми се допаѓа) не е no sufro — се вели no soporto.",
+   "Со болест — de: sufre de migrañas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sufrir",
+      "Sufre"
+     ],
+     "purple": [
+      "страда"
+     ]
+    },
+    {
+     "blue": [
+      "sufrir",
+      "sufre"
+     ],
+     "purple": [
+      "Претрпува"
+     ]
+    },
+    {
+     "blue": [
+      "sufrimiento",
+      "aguantar",
+      "soportar",
+      "soporto"
+     ],
+     "purple": [
+      "Страдање",
+      "да поднесе"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sufre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "страда"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sufrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "претрпе"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sufras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "да страдаш"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "soporto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "поднесам"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sufrimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "страдавме"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "soportar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "поднесува",
+       "трпи"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aguantar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "издржува"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "padecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "боледува"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sufrir"
+     ],
+     "purple": [
+      "Боледува"
+     ]
+    },
+    {
+     "blue": [
+      "soporto"
+     ],
+     "purple": [
+      "да поднесам"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "soporto"
+     ],
+     "purple": [
+      "да поднесам"
+     ]
+    },
+    {
+     "blue": [
+      "sufre"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:877",
+  "level": "A2",
+  "de": "leihen",
+  "es": "prestar • pedir prestado",
+  "type": "PAIR",
+  "translation": "позајмува; позајми",
+  "forms": [
+   "prestar",
+   "presta",
+   "pedir prestado",
+   "tomé prestado",
+   "préstamo",
+   "alquilar",
+   "alquilamos"
+  ],
+  "explanation": [
+   "Главна идеја: дава на заем (на некое време) — prestar: Le presté mi coche. Зема на заем (на некое време) — pedir prestado или tomar prestado: Tomé prestado un libro de la biblioteca.",
+   "Кога за пари се зема стан или кола — alquilar (изнајмува): Alquilamos un coche.",
+   "Prestar значи и „дава, посветува“: prestar atención (обрнува внимание), prestar ayuda (дава помош). Заем — el préstamo."
+  ],
+  "examples": [
+   {
+    "es": "La biblioteca presta libros gratis.",
+    "lv": "Библиотеката бесплатно позајмува книги."
+   },
+   {
+    "es": "Tomé prestado un diccionario.",
+    "lv": "Позајмив речник."
+   },
+   {
+    "es": "Alquilamos una bici para el fin de semana.",
+    "lv": "Изнајмивме велосипед за викендот."
+   },
+   {
+    "es": "Presta atención a la explicación.",
+    "lv": "Обрни внимание на објаснувањето."
+   },
+   {
+    "es": "El banco nos dio un préstamo.",
+    "lv": "Банката ни даде заем."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "alquilar",
+    "meaning": "изнајмува",
+    "example": "Alquilo un piso en el centro. – Изнајмувам стан во центарот."
+   },
+   {
+    "word": "devolver",
+    "meaning": "враќа",
+    "example": "Devuelve los libros a tiempo. – Врати ги книгите навреме."
+   },
+   {
+    "word": "dejar",
+    "meaning": "дава за кратко (разговорно)",
+    "example": "¿Me dejas un boli? – Ќе ми позајмиш ли пенкало?"
+   }
+  ],
+  "tip": [
+   "Бесплатно, на некое време — prestar или pedir prestado; за пари — alquilar.",
+   "Обрнува внимание — prestar atención."
+  ],
+  "important": [
+   "Кола за пари се зема со alquilar, а не со prestar.",
+   "Давам — prestar; добивам — pedir prestado или tomar prestado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pedir prestado",
+      "Tomé prestado",
+      "prestar"
+     ],
+     "purple": [
+      "дава на заем",
+      "Зема на заем"
+     ]
+    },
+    {
+     "blue": [
+      "Alquilamos",
+      "alquilar"
+     ],
+     "purple": [
+      "изнајмува"
+     ]
+    },
+    {
+     "blue": [
+      "préstamo",
+      "Prestar",
+      "prestar"
+     ],
+     "purple": [
+      "дава",
+      "посветува",
+      "обрнува внимание",
+      "Заем"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "presta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "позајмува"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tomé prestado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Позајмив"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Alquilamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Изнајмивме"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Presta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Обрни внимание"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "préstamo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "заем"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "alquilar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "изнајмува"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "devolver"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "враќа"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dejar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дава за кратко"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pedir prestado",
+      "alquilar",
+      "prestar"
+     ]
+    },
+    {
+     "blue": [
+      "prestar"
+     ],
+     "purple": [
+      "Обрнува внимание"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "alquilar",
+      "prestar"
+     ]
+    },
+    {
+     "blue": [
+      "pedir prestado",
+      "prestar"
+     ],
+     "purple": [
+      "Давам",
+      "добивам"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:879",
+  "level": "A2",
+  "de": "Leiter",
+  "es": "el jefe",
+  "type": "DE",
+  "translation": "шеф; раководител; началник",
+  "forms": [
+   "jefe",
+   "jefa",
+   "director",
+   "líder",
+   "responsable"
+  ],
+  "explanation": [
+   "Главна идеја: el jefe, la jefa значи „шеф, раководител“: Mi jefe es muy simpático.",
+   "Поофицијално: el director, la directora (директор), el responsable (одговорно лице). Раководител на оддел — el jefe de departamento.",
+   "Лидер на тим — el líder; главен готвач — el jefe de cocina."
+  ],
+  "examples": [
+   {
+    "es": "Tengo que hablar con mi jefe.",
+    "lv": "Морам да зборувам со шефот."
+   },
+   {
+    "es": "La jefa está en una reunión.",
+    "lv": "Шефицата е на состанок."
+   },
+   {
+    "es": "Es el jefe de cocina del restaurante.",
+    "lv": "Тој е главниот готвач на ресторанот."
+   },
+   {
+    "es": "El director de la escuela nos recibió.",
+    "lv": "Директорот на училиштето нѐ прими."
+   },
+   {
+    "es": "¿Quién es el responsable del proyecto?",
+    "lv": "Кој е одговорен за проектот?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el director",
+    "meaning": "директор",
+    "example": "El director firma los documentos. – Директорот ги потпишува документите."
+   },
+   {
+    "word": "el líder",
+    "meaning": "лидер",
+    "example": "Es el líder del grupo. – Тој е лидерот на групата."
+   },
+   {
+    "word": "el responsable",
+    "meaning": "одговорно лице",
+    "example": "Habla con el responsable. – Зборувај со одговорното лице."
+   }
+  ],
+  "tip": [
+   "Секојдневно на работа — el jefe, la jefa.",
+   "Главен готвач — el jefe de cocina."
+  ],
+  "important": [
+   "Во женски род — la jefa.",
+   "На шефот му се обраќаш со usted, ако не е договорено поинаку."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el jefe",
+      "jefa",
+      "jefe"
+     ],
+     "purple": [
+      "шеф",
+      "раководител"
+     ]
+    },
+    {
+     "blue": [
+      "el responsable",
+      "el director",
+      "responsable",
+      "director",
+      "el jefe",
+      "jefe"
+     ],
+     "purple": [
+      "Раководител",
+      "директор",
+      "одговорно лице"
+     ]
+    },
+    {
+     "blue": [
+      "el líder",
+      "el jefe",
+      "líder",
+      "jefe"
+     ],
+     "purple": [
+      "Лидер",
+      "главен готвач"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "jefe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "шефот"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "jefa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Шефицата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el jefe",
+       "jefe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "главниот готвач"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "director"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Директорот"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "responsable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "одговорен"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el director"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "директор"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el líder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "лидер"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el responsable"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "одговорно лице"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el jefe",
+      "jefa",
+      "jefe"
+     ]
+    },
+    {
+     "blue": [
+      "el jefe",
+      "jefe"
+     ],
+     "purple": [
+      "Главен готвач"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "jefa"
+     ]
+    },
+    {}
+   ]
+  }
+ }
+]
