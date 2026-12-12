@@ -84,6 +84,9 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 
 ### Mācības no MK pārbaudēm
 (papildina darba gaitā; numurē no 53)
+53. (c1, k-01…k-03: 14 teksta + 81 akcentu labojums, no tiem 62 — `meaning` violetie, kas bija kopā ar „, ”/„; ”) **Salīdzinājuma `meaning` violetie — katra nozīme atsevišķi, arī ja atdalītas ar komatu** (`["подготвува", "готви"]`, ne `["подготвува, готви"]`). explanation/tip/important violetajā neiekrāso metavalodu: „значи” (= nozīmē), „става”, saikli „или”, vienu pašu „се”. Trūkstošais `се` blakus darbības vārdam — iekrāso (`се отвора`, `се досадува`).
+54. LV slazdus („jau nē”, „pieturēt/pietura”, „lekcija”) pārbaudi maķedoniski — burtiskais maķedoniešu tulkojums bieži ir pareizs (`веќе не` = ya no), tad piezīmei jābūt neitrālai, ne pretrunā ar citu punktu kartītē.
+55. **Indefinido arī no nesvršena darbības vārda — aorists** (`Вчера врна цел ден`, `работив`), ne imperfekts („врнеше”) un ne tagadne. Violetais nedrīkst būt cita salīdzinājuma vārda nozīme arī piemērā (a1:242 pensar: `Мислам` → `Сметам`); `се вози` ≠ tomar el metro → `одам со метро`.
 
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS364/365/372
 - `python3 courses/es/tools/gen_accents.py cards/mk/k-NN.json cards/mk/k-NN.json` ieliek zilos un daļu violeto; tad `python3 courses/es/tools/claude_threads/copy_es_blue.py mk bg k-NN …`; **violetos pārskati katrai kartītei ar roku**.
