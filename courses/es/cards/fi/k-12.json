@@ -691,7 +691,7 @@
   "de": "abbrechen",
   "es": "suspender",
   "type": "DE",
-  "translation": "keskeyttää; lykätä; reputtaa",
+  "translation": "keskeyttää; lykätä; hylätä (kokeessa)",
   "forms": [
    "suspender",
    "suspendido",
@@ -704,7 +704,7 @@
   ],
   "explanation": [
    "Perusajatus: suspender tarkoittaa ’keskeyttää, lykätä’ (tapahtuma, ottelu): Suspendieron el partido por la lluvia.",
-   "Espanjassa suspender tarkoittaa myös ’reputtaa kokeessa’: He suspendido Matemáticas. Hylätty arvosana – un suspenso.",
+   "Espanjassa suspender tarkoittaa myös ’hylätä kokeessa, saada hylätty’: He suspendido Matemáticas. Hylätty arvosana – un suspenso.",
    "Puhujan tai työn keskeyttäminen – interrumpir; peruminen kokonaan – cancelar; katkaista – romper."
   ],
   "examples": [
@@ -747,11 +747,11 @@
    }
   ],
   "tip": [
-   "Kokeessa: aprobar – läpäistä, suspender – reputtaa.",
+   "Kokeessa: aprobar – läpäistä, suspender – saada hylätty.",
    "Tapahtuma – suspender; puhuja – interrumpir."
   ],
   "important": [
-   "Espanjassa suspender tarkoittaa usein kokeessa reputtamista – katso asiayhteyttä.",
+   "Espanjassa suspender tarkoittaa usein kokeen hylkäämistä – katso asiayhteyttä.",
    "Puheen keskeyttäminen ilmaistaan verbillä interrumpir, ei verbillä suspender."
   ],
   "sectionAccents": {
@@ -773,7 +773,8 @@
       "suspenso"
      ],
      "purple": [
-      "reputtaa"
+      "hylätä",
+      "saada hylätty"
      ]
     },
     {
@@ -896,8 +897,8 @@
       "aprobar"
      ],
      "purple": [
-      "reputtaa",
-      "läpäistä"
+      "läpäistä",
+      "saada hylätty"
      ]
     },
     {

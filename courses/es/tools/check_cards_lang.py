@@ -151,7 +151,7 @@ LANG = {
                lvname=r'(?<![^\W\d_])[Ll]atvi', strip=r'(?!)', badquotes='“„«»"‘‚', main_lower=True, script='lat',
                foreign='õøæßčćđěřůąęłśźżńľĺŕťďňàèùâêîûçœÕØÆČĆĐĚŘŮĄĘŁŚŹŻŃĽĹŔŤĎŇ',
                badwords=r'(?<![^\W\d_])(?:[Mm]ä|[Ss]ä|[Mm]un|[Ss]un|[Mm]ulla|[Ss]ulla|[Mm]ulle|[Ss]ulle|[Mm]ulta|[Ss]ulta|[Mm]ua|[Ss]ua'
-                        r'|[Tt]ää|[Nn]ää|[Nn]oi|[Nn]iinku|[Kk]ans|[Jj]oo|[Tt]ienat\w*|[Tt]ienaa\w*|[Ll]äppär\w*|[Ee]duskun\w*|[Kk]ännyk\w*|[Ff]iksu\w*|[Tt]osi (?:hyvä|paljon|kiva)\w*|olkaa hyvä(?=[.?])|[Mm]e \w+(?:aan|ään)|[Tt]ule\w* olemaan|[Oo]ma(?:ta|a|avat|si|ttu)'
+                        r'|[Tt]ää|[Nn]ää|[Nn]oi|[Nn]iinku|[Kk]ans|[Jj]oo|[Tt]ienat\w*|[Tt]ienaa\w*|[Ll]äppär\w*|[Rr]eput(?:taa|ti|tanut|tamista|in|it|tavat|taminen)\w*|[Ee]duskun\w*|[Kk]ännyk\w*|[Ff]iksu\w*|[Tt]osi (?:hyvä|paljon|kiva)\w*|olkaa hyvä(?=[.?])|[Mm]e \w+(?:aan|ään)|[Tt]ule\w* olemaan|[Oo]ma(?:ta|a|avat|si|ttu)'
                         r'|\w+ toimesta'
                         r'|(?![Nn]o )[^\W\d_]+ (?:ennen kuin|vaan|mutta|jotta|koska)'  # komats pirms palīgteikuma/mutta/vaan (noteikums 38)
                         r'|[A-Za-zÁÉÍÓÚÑáéíóúñü]+:(?:n|a|ä|ta|tä|ssa|ssä|sta|stä|lla|llä|lle|lta|ltä|na|nä|ksi|in|iin|ihin|t|ään|aan))(?![^\W\d_])',
