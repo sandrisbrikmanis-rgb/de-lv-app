@@ -8,3 +8,5 @@
 
 
 SK (2026-12-12, UZDEVUMS367): translator_sk.txt / checker_sk.txt; bez k-01 izmēģinājuma — 7 tulkotāji paralēli (k-01–03 + 6×4), tad 7 pārbaudītāji. ~3,3 milj. tokenu tulkošana + ~2,7 milj. pārbaude. Pēc pārbaudēm: (1) salīdzināt examples[].es zilos ar cards/cs (CS ir zilais, jaunajai valodai nav → pārnest zilos + violetie ar atsevišķu pavedienu); (2) grep sistemātiskiem kalkiem visos failos (SK: „so se” → „so zámenom se”). **Commit tikai pārbaudītos failus pa vārdam** (ne `git add courses/es`).
+
+HR (2026-12-12, UZDEVUMS368): translator_hr.txt / checker_hr.txt; 7 tulkotāji (k-01–03 + 6×4) — 5 st. limits pārtrauca 6 no tiem pēc ~25 min, turpināti ar SendMessage pēc atiestatīšanas (darbs nepazūd). Tulkotājiem uzreiz `copy_es_blue.py hr sk k-NN` (salīdzinājuma vārdu zilie piemēros no SK). Pēc pārbaudēm: `s/sa` + spāņu vārds ar skriptu visos failos; salīdzinājumu nobīde — trigrammu salīdzinājums ar cards/sk. check_cards_lang `badwords` (srbizmi → W).
