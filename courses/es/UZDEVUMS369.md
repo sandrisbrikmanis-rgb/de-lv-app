@@ -71,6 +71,11 @@ Formāts, lauki, akcentu struktūra un vispārīgie noteikumi — **tieši kā `
 42. **Komati pēc Pravopisa MS:** palīgteikums **pēc** galvenā ar `da`, `jer`, `kad`, `ako`, `što`, `dok` parasti **bez komata** (`Mislim da je to dobro.`, `Ne dolazim jer sam bolestan.`); palīgteikums **pirms** galvenā (inversija) — ar komatu (`Kad dođeš, pozovi me.`); komats pirms `a`, `ali`, `nego`, `već` (pretstats); paskaidrojošais `koji` — ar komatiem, ierobežojošais — bez. Salīdzinājuma „kao” — komats tikai, ja seko teikums ar darbības vārdu.
 43. Sadzīves vārdi: `cenkati se` (ne „pregovarati o ceni”), `praviti se da` / `pretvarati se da`, `do skorog viđenja`, `prijaviti (na carini)`, `po zanimanju`; por vocación = `iz ubeđenja / iz poziva`; `flertovati` (serbiski pareizi); `pleh` (sarunvalodā) → `pleh za pečenje` / `tepsija`; `uzvratiti uslugu` (pateicībai), `vratiti milo za drago` (atriebties).
 
+### Mācības no SR k-01…k-03 pārbaudes (2026-12-12)
+44. **LV piezīmi par „latviešu X” pārnesot uz serbu vārdu, pārbaudi, vai tā par serbu vārdu ir patiesa** (LV „turēt” → serbu „držati” ≠ „zaustaviti se”; pasniedzot kaut ko — `izvolite`, ne „molim”; bankas karte = `kartica`, ne „karta”). Ja nav patiesa — neitrāls skaidrojums par spāņu vārdu.
+45. Noteikums 30 attiecas uz **visiem** serbu prievārdiem tieši pirms spāņu vārda: `od`, `u`, `uz`, `za`, `posle`, `bez`, `iz` (`spaja se u oblik al`, `uz predlog por`, `za lice vosotros`, `izveden od imenice el día`).
+46. Salīdzinājuma `meaning` violetajā neliek spāņu vārdus un iekavās citētus spāņu vārdus. `desde hace dos años` = `već dve godine` (ne „od pre dve godine”). `ni … ni` (ne „ne …, ne …”).
+
 ## Krāsu akcenti (`sectionAccents`) — kā UZDEVUMS365/368
 - `python3 courses/es/tools/gen_accents.py cards/sr/k-NN.json cards/sr/k-NN.json` ieliek zilos un daļu violeto; tad `python3 courses/es/tools/claude_threads/copy_es_blue.py sr hr k-NN …`; **violetos pārskati katrai kartītei ar roku**.
 - **blue** = spāņu vārds/formas; **purple** = serbu atbilsme tieši tādā formā, kā tekstā (`malom`, `mlađi`, `napisao`); **green** = `comparison[].word`. Katrs termins = precīza apakšvirkne savā tekstā kā vesels vārds, bez dublikātiem, tukšas krāsas neraksta.

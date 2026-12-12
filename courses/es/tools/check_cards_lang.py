@@ -93,7 +93,7 @@ LANG = {
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
            'vije', 'razvije', 'linije', 'objekat', 'subjekat', 'projekat', 'objekti', 'subjekti', 'projekti',
-           'injekcija', 'trajekt'}
+           'injekcija', 'trajekt', 'oružje', 'ptičje', 'popijete', 'piješ', 'dijeti', 'dijeta', 'dijetu'}
 IJEK = re.compile(r'(?<=[bcčćdđfghklmnprsštvzž])(?:ije|je)')
 
 
