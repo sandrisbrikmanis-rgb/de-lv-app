@@ -1,0 +1,1036 @@
+[
+ {
+  "id": "c1:563",
+  "level": "C1",
+  "de": "bewahren",
+  "es": "preservar • conservar",
+  "type": "DE",
+  "translation": "chránit; zachovat",
+  "forms": [
+   "preservar",
+   "preservar de",
+   "conservar",
+   "conserva",
+   "las conservas",
+   "conservas",
+   "el conservante",
+   "guardar",
+   "guardo",
+   "mantener",
+   "mantener la calma",
+   "mantiene"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: preservar znamená chránit, uchovat (před poškozením, nebezpečím): preservar el medio ambiente. Před čím – de: preservar de la humedad.",
+   "Conservar – uchovávat, skladovat (aby se nezkazilo, aby zůstalo): Consérvese en lugar fresco (na obalu). Konzervy – las conservas; konzervant – el conservante.",
+   "Schovávat (věc, tajemství) – guardar. Zachovat klid – mantener la calma."
+  ],
+  "examples": [
+   {
+    "es": "Hay que preservar los bosques para las futuras generaciones.",
+    "lv": "Lesy je třeba zachovat pro příští generace."
+   },
+   {
+    "es": "Preservar de la luz y la humedad.",
+    "lv": "Chraňte před světlem a vlhkem."
+   },
+   {
+    "es": "El pueblo conserva su arquitectura tradicional.",
+    "lv": "Vesnice si zachovala tradiční architekturu."
+   },
+   {
+    "es": "Mi abuela todavía conserva las cartas de su novio.",
+    "lv": "Moje babička si dodnes schovává dopisy od svého snoubence."
+   },
+   {
+    "es": "Intenta mantener la calma.",
+    "lv": "Snaž se zachovat klid."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "guardar",
+    "meaning": "schovávat, uchovat",
+    "example": "Guardo un recuerdo precioso de aquel viaje. – Na tu cestu mám nádherné vzpomínky."
+   },
+   {
+    "word": "las conservas",
+    "meaning": "konzervy",
+    "example": "Compramos conservas de atún. – Koupili jsme tuňákové konzervy."
+   },
+   {
+    "word": "mantener",
+    "meaning": "udržovat, dodržet",
+    "example": "Siempre mantiene su palabra. – Vždy dodrží slovo."
+   }
+  ],
+  "tip": [
+   "Na obalu: Consérvese en lugar fresco – Skladujte v chladu.",
+   "Chránit přírodu – preservar la naturaleza."
+  ],
+  "important": [
+   "Preservar de (před čím) – s předložkou de.",
+   "Conservar – pravidelné; mantener se časuje jako tener."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "preservar de",
+      "preservar"
+     ],
+     "purple": [
+      "chránit",
+      "uchovat"
+     ]
+    },
+    {
+     "blue": [
+      "el conservante",
+      "las conservas",
+      "conservante",
+      "Conservar",
+      "conservas"
+     ],
+     "purple": [
+      "uchovávat",
+      "skladovat",
+      "Konzervy",
+      "konzervant"
+     ]
+    },
+    {
+     "blue": [
+      "mantener la calma",
+      "mantener",
+      "guardar"
+     ],
+     "purple": [
+      "Schovávat",
+      "Zachovat klid"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zachovat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Preservar de",
+       "Preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Chraňte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zachovala"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "schovává"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantener la calma",
+       "mantener"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zachovat klid"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "guardar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "schovávat, uchovat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las conservas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "konzervy"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "udržovat, dodržet"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Consérvese"
+     ],
+     "purple": [
+      "Skladujte v chladu"
+     ]
+    },
+    {
+     "blue": [
+      "preservar"
+     ],
+     "purple": [
+      "Chránit přírodu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Preservar de",
+      "Preservar"
+     ]
+    },
+    {
+     "blue": [
+      "Conservar",
+      "mantener"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:564",
+  "level": "C1",
+  "de": "aufrechterhalten",
+  "es": "mantener en vigor",
+  "type": "DE",
+  "translation": "zachovat v platnosti",
+  "forms": [
+   "mantener en vigor",
+   "mantiene en vigor",
+   "mantuvo en vigor",
+   "mantener",
+   "mantengo",
+   "mantuvo",
+   "en vigor",
+   "estar en vigor",
+   "entrar en vigor",
+   "entrará en vigor",
+   "entra en vigor",
+   "la vigencia",
+   "vigencia",
+   "mantener el contacto",
+   "manteniendo el contacto",
+   "mantener el orden"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: mantener en vigor znamená ponechat v platnosti (zákon, smlouvu, zákaz): El Gobierno mantiene en vigor las restricciones. Mantener se časuje jako tener: mantengo, mantuvo.",
+   "Být v platnosti – estar en vigor; vstoupit v platnost – entrar en vigor. Doba platnosti – la vigencia.",
+   "Udržovat (kontakty, pořádek, názor) – mantener: mantener el contacto, mantener el orden, mantener su postura."
+  ],
+  "examples": [
+   {
+    "es": "El tribunal mantuvo en vigor la sentencia.",
+    "lv": "Soud ponechal rozsudek v platnosti."
+   },
+   {
+    "es": "La prohibición sigue en vigor hasta junio.",
+    "lv": "Zákaz platí do června."
+   },
+   {
+    "es": "La nueva ley entrará en vigor el uno de enero.",
+    "lv": "Nový zákon vstoupí v platnost prvního ledna."
+   },
+   {
+    "es": "Seguimos manteniendo el contacto después de tantos años.",
+    "lv": "Po tolika letech spolu stále udržujeme kontakt."
+   },
+   {
+    "es": "A pesar de las críticas, mantuvo su postura.",
+    "lv": "Navzdory kritice si stál za svým názorem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entrar en vigor",
+    "meaning": "vstoupit v platnost",
+    "example": "El acuerdo entra en vigor hoy. – Dohoda vstupuje v platnost dnes."
+   },
+   {
+    "word": "la vigencia",
+    "meaning": "platnost",
+    "example": "El contrato tiene una vigencia de un año. – Smlouva platí jeden rok."
+   },
+   {
+    "word": "mantener el orden",
+    "meaning": "udržovat pořádek",
+    "example": "La policía mantiene el orden. – Policie udržuje pořádek."
+   }
+  ],
+  "tip": [
+   "Vstoupit v platnost – entrar en vigor.",
+   "Udržovat kontakt – mantener el contacto."
+  ],
+  "important": [
+   "Mantener se časuje jako tener: mantengo, mantuvo.",
+   "En vigor – bez členu."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mantener en vigor",
+      "mantiene en vigor",
+      "mantengo",
+      "mantener",
+      "Mantener",
+      "en vigor",
+      "mantuvo"
+     ],
+     "purple": [
+      "ponechat v platnosti"
+     ]
+    },
+    {
+     "blue": [
+      "entrar en vigor",
+      "estar en vigor",
+      "la vigencia",
+      "vigencia",
+      "en vigor"
+     ],
+     "purple": [
+      "Být v platnosti",
+      "vstoupit v platnost",
+      "Doba platnosti"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener el orden",
+      "mantener"
+     ],
+     "purple": [
+      "Udržovat"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mantuvo en vigor",
+       "en vigor",
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ponechal rozsudek v platnosti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "platí"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrará en vigor",
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vstoupí v platnost"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manteniendo el contacto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "udržujeme kontakt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stál za svým názorem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entrar en vigor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vstoupit v platnost"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vigencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "platnost"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener el orden"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "udržovat pořádek"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entrar en vigor",
+      "en vigor"
+     ],
+     "purple": [
+      "Vstoupit v platnost",
+      "platnost"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener"
+     ],
+     "purple": [
+      "Udržovat kontakt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "mantengo",
+      "Mantener",
+      "mantuvo"
+     ]
+    },
+    {
+     "blue": [
+      "En vigor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:27",
+  "level": "C2",
+  "de": "Gewichtseinheit",
+  "es": "la unidad de peso",
+  "type": "DE",
+  "translation": "jednotka hmotnosti",
+  "forms": [
+   "la unidad de peso",
+   "unidad de peso",
+   "las unidades de peso",
+   "el kilogramo",
+   "kilogramo",
+   "el kilo",
+   "kilo",
+   "el gramo",
+   "gramos",
+   "la tonelada",
+   "toneladas",
+   "la libra",
+   "la báscula",
+   "la balanza",
+   "la unidad de volumen",
+   "unidad de volumen",
+   "el litro"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: la unidad de peso znamená jednotku hmotnosti (váhy): El kilogramo es la unidad de peso más usada. V množném čísle – las unidades de peso.",
+   "Jednotky: el gramo, el kilo (el kilogramo), la tonelada; ve Velké Británii a USA – la libra.",
+   "Váha – la báscula (osobní, velká), la balanza (kuchyňská, v obchodě). Jednotka objemu – la unidad de volumen: el litro."
+  ],
+  "examples": [
+   {
+    "es": "El kilogramo es la unidad de peso del sistema internacional.",
+    "lv": "Kilogram je jednotka hmotnosti mezinárodní soustavy."
+   },
+   {
+    "es": "En Estados Unidos usan la libra como unidad de peso.",
+    "lv": "V USA se jako jednotka hmotnosti používá libra."
+   },
+   {
+    "es": "El camión lleva veinte toneladas de arena.",
+    "lv": "Nákladní auto veze dvacet tun písku."
+   },
+   {
+    "es": "Quería medio kilo de tomates, por favor.",
+    "lv": "Chtěl bych půl kila rajčat, prosím."
+   },
+   {
+    "es": "El litro es una unidad de volumen.",
+    "lv": "Litr je jednotka objemu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tonelada",
+    "meaning": "tuna",
+    "example": "La piedra pesa una tonelada. – Ten kámen váží tunu."
+   },
+   {
+    "word": "la balanza",
+    "meaning": "váha (kuchyňská)",
+    "example": "Pon la harina en la balanza. – Dej mouku na váhu."
+   },
+   {
+    "word": "el gramo",
+    "meaning": "gram",
+    "example": "Cien gramos de jamón, por favor. – Sto gramů šunky, prosím."
+   }
+  ],
+  "tip": [
+   "Půl kila – medio kilo.",
+   "Jednotka hmotnosti – unidad de peso."
+  ],
+  "important": [
+   "La unidad – ženský rod; v množném čísle las unidades.",
+   "El kilo – v běžné řeči častěji než el kilogramo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "las unidades de peso",
+      "la unidad de peso",
+      "unidades de peso",
+      "unidad de peso",
+      "El kilogramo",
+      "kilogramo"
+     ],
+     "purple": [
+      "jednotku hmotnosti",
+      "váhy"
+     ]
+    },
+    {
+     "blue": [
+      "el kilogramo",
+      "la tonelada",
+      "kilogramo",
+      "tonelada",
+      "la libra",
+      "el gramo",
+      "el kilo",
+      "libra",
+      "gramo",
+      "kilo"
+     ],
+     "purple": [
+      "Jednotky"
+     ]
+    },
+    {
+     "blue": [
+      "la unidad de volumen",
+      "unidad de volumen",
+      "la báscula",
+      "la balanza",
+      "el litro",
+      "báscula",
+      "balanza",
+      "litro"
+     ],
+     "purple": [
+      "Váha",
+      "Jednotka objemu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la unidad de peso",
+       "unidad de peso",
+       "El kilogramo",
+       "kilogramo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jednotka hmotnosti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de peso",
+       "la libra",
+       "libra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jednotka hmotnosti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "toneladas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tun"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "kilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "půl kila"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de volumen",
+       "El litro",
+       "litro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jednotka objemu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tonelada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tuna"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la balanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "váha (kuchyňská)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gramo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gram"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "kilo"
+     ],
+     "purple": [
+      "Půl kila"
+     ]
+    },
+    {
+     "blue": [
+      "unidad de peso"
+     ],
+     "purple": [
+      "Jednotka hmotnosti"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "el kilogramo",
+      "kilogramo",
+      "El kilo",
+      "kilo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:54",
+  "level": "C2",
+  "de": "Personenkraftwagen",
+  "es": "el turismo",
+  "type": "USAGE",
+  "translation": "osobní automobil",
+  "forms": [
+   "el turismo",
+   "turismo",
+   "turismos",
+   "el coche",
+   "coche",
+   "el turista",
+   "turistas",
+   "el camión",
+   "camión",
+   "la furgoneta",
+   "furgoneta",
+   "el todoterreno",
+   "el vehículo",
+   "vehículos"
+  ],
+  "explanation": [
+   "Hlavní myšlenka: el turismo v úřední řeči (doprava, statistika, pojišťovnictví) znamená osobní automobil: Chocaron un camión y un turismo. V běžné řeči – el coche.",
+   "Běžný význam slova el turismo – cestovní ruch: El turismo es clave para la economía. Kdo cestuje – el turista. Význam ukáže kontext.",
+   "Další vozidla: el camión (nákladní auto), la furgoneta (dodávka), el todoterreno (terénní auto). Formálně vozidlo – el vehículo."
+  ],
+  "examples": [
+   {
+    "es": "El accidente fue entre un camión y un turismo.",
+    "lv": "Při nehodě se srazilo nákladní a osobní auto."
+   },
+   {
+    "es": "Las ventas de turismos han bajado este año.",
+    "lv": "Prodej osobních automobilů letos klesl."
+   },
+   {
+    "es": "He dejado el coche en el garaje.",
+    "lv": "Nechal jsem auto v garáži."
+   },
+   {
+    "es": "El turismo es muy importante para las islas.",
+    "lv": "Cestovní ruch je pro ostrovy velmi důležitý."
+   },
+   {
+    "es": "Alquilamos una furgoneta para la mudanza.",
+    "lv": "Na stěhování jsme si půjčili dodávku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el vehículo",
+    "meaning": "vozidlo",
+    "example": "Los vehículos deben circular despacio. – Vozidla musí jezdit pomalu."
+   },
+   {
+    "word": "el turista",
+    "meaning": "turista",
+    "example": "Hay muchos turistas en verano. – V létě je tu spousta turistů."
+   },
+   {
+    "word": "el todoterreno",
+    "meaning": "terénní auto",
+    "example": "Para el campo necesitas un todoterreno. – Na venkov potřebuješ terénní auto."
+   }
+  ],
+  "tip": [
+   "Osobní auto v běžné řeči – el coche.",
+   "Ve zprávách „un turismo“ – osobní automobil, ne cestovní ruch."
+  ],
+  "important": [
+   "El turismo (auto) – jen v úřední řeči.",
+   "V množném čísle – los turismos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el turismo",
+      "el coche",
+      "turismo",
+      "camión",
+      "coche"
+     ],
+     "purple": [
+      "osobní automobil"
+     ]
+    },
+    {
+     "blue": [
+      "el turista",
+      "el turismo",
+      "El turismo",
+      "turismo",
+      "turista"
+     ],
+     "purple": [
+      "cestovní ruch",
+      "Kdo cestuje"
+     ]
+    },
+    {
+     "blue": [
+      "el todoterreno",
+      "la furgoneta",
+      "el vehículo",
+      "todoterreno",
+      "el camión",
+      "furgoneta",
+      "vehículo",
+      "camión"
+     ],
+     "purple": [
+      "nákladní auto",
+      "dodávka",
+      "terénní auto",
+      "vozidlo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "turismo",
+       "camión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "osobní auto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "turismos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "osobních automobilů"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el coche",
+       "coche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "auto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El turismo",
+       "turismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Cestovní ruch"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "furgoneta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dodávku"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vehículo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vozidlo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el turista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "turista"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el todoterreno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "terénní auto"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el coche",
+      "coche"
+     ],
+     "purple": [
+      "Osobní auto"
+     ]
+    },
+    {
+     "blue": [
+      "turismo"
+     ],
+     "purple": [
+      "osobní automobil",
+      "cestovní ruch"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El turismo",
+      "turismo"
+     ],
+     "purple": [
+      "auto"
+     ]
+    },
+    {
+     "blue": [
+      "turismos"
+     ]
+    }
+   ]
+  }
+ }
+]
