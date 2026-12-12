@@ -39,7 +39,7 @@ for line in open(tsv, encoding='utf-8'):
     else: obj[sub] = val
     A = c['sectionAccents']
     if sec == 'comparison' and sub == 'word': A['comparison'][int(i)]['word'] = {'green': [val]}
-    elif sec == 'comparison' and sub == 'meaning': fix_acc(A['comparison'][int(i)]['meaning'], val)
+    elif sec == 'comparison' and sub == 'meaning': fix_acc(A['comparison'][int(i)].get('meaning'), val)
     elif sec == 'comparison': pass  # example — akcentus ģenerē renderētājs
     elif sec == 'examples': fix_acc(A['examples'][int(i)].get(sub), val)
     elif i is not None and sec in A: fix_acc(A[sec][int(i)], val)
