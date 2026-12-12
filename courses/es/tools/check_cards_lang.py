@@ -140,7 +140,7 @@ LANG = {
     # badwords — katharevousa/arhaismi un nepareizas futūra/nolieguma konstrukcijas.
     'gr': dict(hun=CACHE + '/el/el', main='Βασική ιδέα:', quotes='«»“”', letters='',
                lvname=r'(?<![^\W\d_])(?:[Λλ]ετον|[Λλ]εττον)', strip=r'(?!)', badquotes='„"‚‘', script='grk', main_lower=True,
-               badwords=r'(?<![^\W\d_])(?:[Οο]υχί|[Εε]ιμί|[Εε]στί|[Θθ]α να|[Νν]α θα|[Δδ]εν να|[Μμ]η θα|[Εε]ις|[Ττ]ην αυτήν|[Δδ]ιά|[Ώώ]στε να μη|[Ττ]ω|[Ττ]οις)(?![^\W\d_])'),
+               badwords=r'(?<![^\W\d_])(?:[Οο]υχί|[Εε]ιμί|[Εε]στί|[Θθ]α να|[Νν]α θα|[Δδ]εν να|[Μμ]η θα|[Εε]ις|[Ττ]ην αυτήν|[Δδ]ιά|[Ώώ]στε να μη|[Ττ]ω)(?![^\W\d_])'),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
