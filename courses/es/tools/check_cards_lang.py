@@ -24,6 +24,8 @@ Vajag: pip install --break-system-packages spylls; Hunspell vārdnīcas no
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/ru_RU/ru_RU.{dic,aff} → $HUNSPELL_CACHE/ru/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/uk_UA/uk_UA.{dic,aff} → $HUNSPELL_CACHE/uk/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/pl_PL/pl_PL.{dic,aff} → $HUNSPELL_CACHE/pl/
+  https://raw.githubusercontent.com/LibreOffice/dictionaries/master/cs_CZ/cs_CZ.{dic,aff} → $HUNSPELL_CACHE/cs/
+  https://raw.githubusercontent.com/LibreOffice/dictionaries/master/sk_SK/sk_SK.{dic,aff} → $HUNSPELL_CACHE/sk/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/es/es_ES.{dic,aff} → $ES_HUNSPELL (bez paplašinājuma)
 Ja Hunspell nav pieejams, pārējās pārbaudes notiek (Hunspell izlaista; ar zilo/violeto pārbaudi daļēji).
 """
@@ -59,6 +61,9 @@ LANG = {
     'cs': dict(hun=CACHE + '/cs/cs_CZ', main='Hlavní myšlenka:', quotes='„“‚‘', letters='čšžČŠŽ',
                lvname=r'[Ll]otyš', strip=r'(?!)', badquotes='”"«»', main_lower=True, script='lat',
                foreign='ąęłśźżńćľĺŕôäàèùâêîûçœĄĘŁŚŹŻŃĆĽĹŔÔÄ'),
+    'sk': dict(hun=CACHE + '/sk/sk_SK', main='Hlavná myšlienka:', quotes='„“‚‘', letters='čšžäČŠŽÄ',
+               lvname=r'[Ll]otyš', strip=r'(?!)', badquotes='”"«»', main_lower=True, script='lat',
+               foreign='ěřůąęłśźżńćàèùâêîûçœĚŘŮĄĘŁŚŹŻŃĆ'),
 }
 CYR = re.compile('[\u0400-\u04FF]'); LAT = re.compile('[A-Za-z\u00C0-\u024F]')
 
