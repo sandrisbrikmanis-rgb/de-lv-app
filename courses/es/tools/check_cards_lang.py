@@ -489,6 +489,12 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     if len(w) > 2 and w.endswith('s') and w[:1].islower() and w[:-1].lower() in S \
                             and w.lower() not in S and not ES(w) and not SP(w):
                         R('E', f'{k}: dāņu ģenitīvs -s pie spāņu vārda „{w}” (vajag: „bøjningen af verbet {w[:-1]}”)')
+            if cfg.get('svsuf'):  # sv: V2 — pēc teikuma sākumā stāvoša apstākļa vajag inversiju („I går såg jag”, ne „I går jag såg”); perfekt + noteikts pagātnes laiks
+                for m in re.finditer(r'(?:^|[.!?»”]\s+|:\s+)((?:I går|I dag|I morgon|I kväll|I förrgår|Nu|Ofta|Därför|Ibland|Alltid|Aldrig|Efter det|Förra året|Förra veckan|I fjol|Snart|Redan|Här|Där|Tyvärr|Kanske|Plötsligt|Till slut|Först|Senare)\s+(?:jag|du|han|hon|vi|ni|de|det|man|den)\s+[a-zåäö]+)', t):
+                    R('W', f'{k}: V2 — pēc apstākļa teikuma sākumā vajag inversiju („I går såg jag”): „{m.group(1)}”')
+                if re.search(r'(?<![^\W\d_])(?:har|hade inte|har inte)(?![^\W\d_])[^.!?;]{0,40}(?<![^\W\d_])(?:i går|i förrgår|förra (?:året|veckan|månaden|sommaren)|i fjol|för \w+ \w+ sedan|år \d{4}|i \d{4})(?![^\W\d_])', t, flags=re.I) \
+                        or re.search(r'(?:I går|I förrgår|Förra (?:året|veckan|månaden)|I fjol)\s+har\s', t):
+                    R('W', f'{k}: perfekt (har + supinum) ar noteiktu pagātnes laika apstākli — zviedriski preteritum („I går åt jag”): {t[:80]}')
             if cfg.get('ijek') and (ij := ijek_words(t, SP)):
                 R('W', f'{k}: iespējama ijekavica (ekavisks variants arī ir vārds) {ij}')
             if re.search(r'\b(\w+) \1\b', t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
