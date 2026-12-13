@@ -487,7 +487,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         R('W', f'{k}: saliktenis ar spāņu vārdu „{m.group()}” — raksti „…et {b}” (verbet {b}, ordet {b})')
                 for w in toks(t):
                     if len(w) > 2 and w.endswith('s') and w[:1].islower() and w[:-1].lower() in S \
-                            and w.lower() not in S and not ES(w) and not SP(w):
+                            and w.lower() not in S and not ES(w) and not SP(w) and w not in set(toks(lt)):  # LV citē kļūdainu spāņu formu (álbums)
                         R('E', f'{k}: dāņu ģenitīvs -s pie spāņu vārda „{w}” (vajag: „bøjningen af verbet {w[:-1]}”)')
             if cfg.get('svsuf'):  # sv: V2 — pēc teikuma sākumā stāvoša apstākļa vajag inversiju („I går såg jag”, ne „I går jag såg”); perfekt + noteikts pagātnes laiks
                 for m in re.finditer(r'(?:^|[.!?»”]\s+|:\s+)((?:I går|I dag|I morgon|I kväll|I förrgår|Nu|Ofta|Därför|Ibland|Alltid|Aldrig|Efter det|Förra året|Förra veckan|I fjol|Snart|Redan|Här|Där|Tyvärr|Kanske|Plötsligt|Till slut|Först|Senare)\s+(?:jag|du|han|hon|vi|ni|de|det|man|den)\s+[a-zåäö]+)', t):
