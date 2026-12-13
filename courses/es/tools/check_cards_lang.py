@@ -179,6 +179,18 @@ LANG = {
                         r'|\w+, att(?= )'  # komma före att-sats (Svenska skrivregler: inget komma)
                         r'|(?<=[a-zåäö,;] )(?:Spansk\w*|Svensk\w*|Engelsk\w*|Lettisk\w*|Tysk\w*|Fransk\w*|Spanjor\w*|Måndag\w*|Tisdag\w*|Onsdag\w*|Torsdag\w*|Fredag\w*|Lördag\w*|Söndag\w*'
                         r'|Januari|Februari|April|Maj|Juni|Juli|Augusti|September|Oktober|November|December))(?![^\W\d_])'),
+    # da: dāņu rigsdansk (Retskrivningsordbogen, Dansk Sprognævn, Den Danske Ordbog; kā data/da un 4. posms lang/da): „Hovedidé:” (data/da 310×),
+    # „Former:” (202× pret „Bøjning:” 51×), pēdiņas »…« (iekšējās ›…‹), komati UDEN startkomma (komats pēc palīgteikuma, ne pirms tā).
+    # Hunspell da_DK (LibreOffice). dan=True — spāņu vārdam dāņu galotne/ģenitīvs/artikuls nav pieļaujams („sers”, „ser'et”, „agua-en” → E;
+    # „ser-verbet” → W, jābūt „verbet ser”). badwords — norvēģu/zviedru formas, startkomma (W), lielais burts valodām/tautībām/dienām/mēnešiem teikuma vidū.
+    'da': dict(hun=CACHE + '/da/da_DK', main='Hovedidé:', quotes='»«›‹', letters='æøåÆØÅ', dan=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]ettisk\w*|Letland\w*)', strip=r'(at)', badquotes='“”„"‘’‚', main_lower=False, script='lat',
+               foreign='äöõßðþčšžćđěřůąęłśźżńľĺŕťďňâêîôûçœãÄÖÕÐÞČŠŽĆĐĚŘŮĄĘŁŚŹŻŃ',
+               badwords=r"(?<![^\W\d_])(?:[Hh]va|[Nn]oe|[Mm]ye|[Hh]verandre|[Kk]anskje|[Vv]eldig\w*|[Ii]kkje|[Gg]jerne|[Ss]pørsmål\w*|[Ss]pråk\w*|[Uu]ke|[Uu]ken|[Uu]ker"
+                        r"|[Mm]ellom|[Dd]eg|[Mm]eg|[Ss]eg|[Ss]ånn|[Mm]ulighet\w*|[^\W\d_]+het(?:en|er|ene)?|[Oo]ch|[Ii]nte|[Oo]ckså|[Mm]ycket|[Kk]anske|[Vv]arför|[Ss]pråket"
+                        r"|[^\W\d_]+, (?:at|som|hvis|når|fordi|om|selvom|mens|hvorfor|hvordan|hvem|hvad|hvilke[nt]?|hvor|eftersom|idet|skønt)"  # startkomma (uden startkomma)
+                        r"|(?<=[a-zæøå,] )(?:Spansk\w*|Dansk\w*|Engelsk\w*|Tysk\w*|Lettisk\w*|Fransk\w*|Spanier\w*|Dansker\w*|Mandag|Tirsdag|Onsdag|Torsdag|Fredag|Lørdag|Søndag"
+                        r"|Januar|Februar|Marts|April|Maj|Juni|Juli|August|September|Oktober|November|December)|[Ii] samtale\w*)(?![^\W\d_])"),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -464,6 +476,19 @@ def check_file(l, path, cfg, SP, ES, G, report):
                             if w.lower().endswith(suf) and len(b) > 1 and b.lower() in S and b.lower() not in GR_LETTERS \
                                     and not (suf == 's' and w[:1].isupper()):  # īpašvārda ģenitīvs (Juans, Marías) — pareizi
                                 R('E', f'{k}: zviedru galotne pie spāņu vārda „{w}” = {b} + -{suf} (vajag: „verbet {b}”, „formerna av verbet {b}”)'); break
+            if cfg.get('dan'):  # da: spāņu vārdam dāņu galotni/ģenitīvu/artikulu nepievieno („sers”, „ser'et” → „verbet ser”, „bøjningen af verbet ser”)
+                for m in re.finditer(r"(?<![^\W\d_\-])([^\W\d_]+)(['’\-])([a-zæøå]+)(?![^\W\d_])", t):
+                    b, sep, suf = m.groups()
+                    if not (b[:1].islower() and b.lower() in S and len(b) > 1 and b.lower() not in GR_LETTERS):
+                        continue
+                    if sep != '-' or suf in ('s', 'en', 'et', 'ens', 'ets', 'ne', 'erne', 'ene', 'er', 'e', 'n', 't'):
+                        R('E', f'{k}: dāņu galotne/artikuls pie spāņu vārda „{m.group()}” (vajag: „verbet {b}”, „ordet {b}”)')
+                    elif not (ES(suf) or suf in S):
+                        R('W', f'{k}: saliktenis ar spāņu vārdu „{m.group()}” — raksti „…et {b}” (verbet {b}, ordet {b})')
+                for w in toks(t):
+                    if len(w) > 2 and w.endswith('s') and w[:1].islower() and w[:-1].lower() in S \
+                            and w.lower() not in S and not ES(w) and not SP(w):
+                        R('E', f'{k}: dāņu ģenitīvs -s pie spāņu vārda „{w}” (vajag: „bøjningen af verbet {w[:-1]}”)')
             if cfg.get('ijek') and (ij := ijek_words(t, SP)):
                 R('W', f'{k}: iespējama ijekavica (ekavisks variants arī ir vārds) {ij}')
             if re.search(r'\b(\w+) \1\b', t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
