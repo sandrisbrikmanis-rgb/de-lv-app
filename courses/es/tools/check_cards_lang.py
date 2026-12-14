@@ -208,7 +208,7 @@ LANG = {
                         r"|[Oo]ch|[Ii]nte|[Oo]ckså|[Mm]ycket|[Vv]arför"  # svensk
                         r"|[^\W\d_]+, (?:at(?= (?:jeg|du|han|hun|den|det|vi|dere|de|De|man|ingen|noen|noe|alle|alt|hans|hennes|min|mitt|din|ditt|sin|sitt|vår|deres|ikke|[A-ZÆØÅ]\w*)\b)|hvis|dersom|når|fordi|om|selv om|før|etter at|så snart)"  # komma foran leddsetning til slutt
                         r"|[a-zæøå]+ men(?= [^\W\d_])"  # alltid komma foran men
-                        r"|[a-zñ]-en|[Ii]ndikativ\w*|[Ss]ubjunktiv\w*|[Hh]vem tilhører|[Hh]vor hen|[Hh]vor fra|[Hh]vor til(?= [a-zæøå]+ (?:du|han|hun|vi|de|jeg)\b)|[Ss]var på en bønn|(?:sette|setter|satte|legge|legger|la|kle|kler|vaske|vasker) seg selv"  # hvorhen; bønn = lūgšana (Dievam) → forespørsel/anmodning
+                        r"|[Bb]ygd som|[a-zñ]-en|[Ii]ndikativ\w*|[Ss]ubjunktiv\w*|[Hh]vem tilhører|[Hh]vor hen|[Hh]vor fra|[Hh]vor til(?= [a-zæøå]+ (?:du|han|hun|vi|de|jeg)\b)|[Ss]var på en bønn|(?:sette|setter|satte|legge|legger|la|kle|kler|vaske|vasker) seg selv"  # hvorhen; bønn = lūgšana (Dievam) → forespørsel/anmodning
                         r"|(?:liker|prøver|prøvde|begynner|begynte|slutter|sluttet|pleier|pleide|fortsetter|elsker|hater|glemmer|glemte|husker|håper|lærer|lærte) og(?= [a-zæøå]+e(?![^\W\d_]))"  # og → å
                         r"|(?<=[a-zæøå,] )(?:Spansk\w*|Norsk\w*|Engelsk\w*|Tysk\w*|Latvisk\w*|Fransk\w*|Spanjol\w*|Nordm[ae]nn\w*|Mandag|Tirsdag|Onsdag|Torsdag|Fredag|Lørdag|Søndag"
                         r"|Januar|Februar|Mars|April|Mai|Juni|Juli|August|September|Oktober|November|Desember)|[Ii] samtale\w*)(?![^\W\d_])"),

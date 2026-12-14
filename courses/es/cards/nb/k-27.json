@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "c1:563",
+  "level": "C1",
+  "de": "bewahren",
+  "es": "preservar • conservar",
+  "type": "DE",
+  "translation": "å bevare; å beskytte",
+  "forms": [
+   "preservar",
+   "preservar de",
+   "conservar",
+   "conserva",
+   "las conservas",
+   "conservas",
+   "el conservante",
+   "guardar",
+   "guardo",
+   "mantener",
+   "mantener la calma",
+   "mantiene"
+  ],
+  "explanation": [
+   "Hovedpoeng: preservar betyr å beskytte, å bevare (mot skade, fare): preservar el medio ambiente. Mot hva — med preposisjonen de: preservar de la humedad.",
+   "Conservar — å bevare, å oppbevare (så det ikke blir ødelagt, så det blir værende): Consérvese en lugar fresco (på emballasjen). Hermetikk — las conservas; konserveringsmiddel — el conservante.",
+   "Å oppbevare (en ting, en hemmelighet) — guardar. Å holde seg rolig — mantener la calma."
+  ],
+  "examples": [
+   {
+    "es": "Hay que preservar los bosques para las futuras generaciones.",
+    "lv": "Vi må bevare skogene for kommende generasjoner."
+   },
+   {
+    "es": "Preservar de la luz y la humedad.",
+    "lv": "Beskyttes mot lys og fuktighet."
+   },
+   {
+    "es": "El pueblo conserva su arquitectura tradicional.",
+    "lv": "Landsbyen har bevart sin tradisjonelle arkitektur."
+   },
+   {
+    "es": "Mi abuela todavía conserva las cartas de su novio.",
+    "lv": "Bestemor har ennå brevene fra kjæresten sin i behold."
+   },
+   {
+    "es": "Intenta mantener la calma.",
+    "lv": "Prøv å holde deg rolig."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "guardar",
+    "meaning": "å oppbevare, å ta vare på",
+    "example": "Guardo un recuerdo precioso de aquel viaje. – Jeg har et fantastisk minne fra den reisen."
+   },
+   {
+    "word": "las conservas",
+    "meaning": "hermetikk",
+    "example": "Compramos conservas de atún. – Vi kjøpte tunfisk på boks."
+   },
+   {
+    "word": "mantener",
+    "meaning": "å holde, å opprettholde",
+    "example": "Siempre mantiene su palabra. – Han holder alltid ord."
+   }
+  ],
+  "tip": [
+   "På emballasjen: Consérvese en lugar fresco — Oppbevares kjølig.",
+   "Å bevare naturen — preservar la naturaleza."
+  ],
+  "important": [
+   "Preservar de (mot hva) — med preposisjonen de.",
+   "Conservar — regelmessig; mantener bøyes som tener."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "preservar de",
+      "preservar"
+     ],
+     "purple": [
+      "å bevare",
+      "å beskytte"
+     ]
+    },
+    {
+     "blue": [
+      "el conservante",
+      "las conservas",
+      "conservante",
+      "Conservar",
+      "conservas"
+     ],
+     "purple": [
+      "å bevare",
+      "å oppbevare",
+      "Hermetikk"
+     ]
+    },
+    {
+     "blue": [
+      "mantener la calma",
+      "mantener",
+      "guardar"
+     ],
+     "purple": [
+      "Å oppbevare",
+      "Å holde"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bevare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Preservar de",
+       "Preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Beskyttes mot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bevart"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "i behold"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantener la calma",
+       "mantener"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "holde deg rolig"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "guardar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "å oppbevare",
+       "å ta vare på"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las conservas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hermetikk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "å holde",
+       "å opprettholde"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {
+     "blue": [
+      "preservar"
+     ],
+     "purple": [
+      "Å bevare"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Preservar de",
+      "Preservar"
+     ]
+    },
+    {
+     "blue": [
+      "Conservar",
+      "mantener"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:564",
+  "level": "C1",
+  "de": "aufrechterhalten",
+  "es": "mantener en vigor",
+  "type": "DE",
+  "translation": "å opprettholde; å holde i kraft",
+  "forms": [
+   "mantener en vigor",
+   "mantiene en vigor",
+   "mantuvo en vigor",
+   "mantener",
+   "mantengo",
+   "mantuvo",
+   "en vigor",
+   "estar en vigor",
+   "entrar en vigor",
+   "entrará en vigor",
+   "entra en vigor",
+   "la vigencia",
+   "vigencia",
+   "mantener el contacto",
+   "manteniendo el contacto",
+   "mantener el orden"
+  ],
+  "explanation": [
+   "Hovedpoeng: mantener en vigor betyr å opprettholde, å holde i kraft (en lov, en avtale, et forbud): El Gobierno mantiene en vigor las restricciones. Mantener bøyes som tener: mantengo, mantuvo.",
+   "Å være i kraft — estar en vigor; å tre i kraft — entrar en vigor. Gyldighetstid — la vigencia.",
+   "Å opprettholde (kontakt, ro og orden, et standpunkt) — mantener: mantener el contacto, mantener el orden, mantener su postura."
+  ],
+  "examples": [
+   {
+    "es": "El tribunal mantuvo en vigor la sentencia.",
+    "lv": "Retten opprettholdt dommen."
+   },
+   {
+    "es": "La prohibición sigue en vigor hasta junio.",
+    "lv": "Forbudet er fortsatt i kraft fram til juni."
+   },
+   {
+    "es": "La nueva ley entrará en vigor el uno de enero.",
+    "lv": "Den nye loven trer i kraft første januar."
+   },
+   {
+    "es": "Seguimos manteniendo el contacto después de tantos años.",
+    "lv": "Etter så mange år holder vi kontakten ennå."
+   },
+   {
+    "es": "A pesar de las críticas, mantuvo su postura.",
+    "lv": "Til tross for kritikken holdt han fast ved standpunktet sitt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entrar en vigor",
+    "meaning": "å tre i kraft",
+    "example": "El acuerdo entra en vigor hoy. – Avtalen trer i kraft i dag."
+   },
+   {
+    "word": "la vigencia",
+    "meaning": "gyldighet",
+    "example": "El contrato tiene una vigencia de un año. – Kontrakten gjelder i ett år."
+   },
+   {
+    "word": "mantener el orden",
+    "meaning": "å opprettholde ro og orden",
+    "example": "La policía mantiene el orden. – Politiet opprettholder ro og orden."
+   }
+  ],
+  "tip": [
+   "Å tre i kraft — entrar en vigor.",
+   "Å holde kontakten — mantener el contacto."
+  ],
+  "important": [
+   "Mantener: mantengo, mantuvo (som tener).",
+   "En vigor — uten artikkel."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mantiene en vigor",
+      "mantener en vigor",
+      "en vigor",
+      "mantener",
+      "Mantener",
+      "mantengo",
+      "mantuvo"
+     ],
+     "purple": [
+      "å opprettholde",
+      "å holde i kraft"
+     ]
+    },
+    {
+     "blue": [
+      "entrar en vigor",
+      "estar en vigor",
+      "la vigencia",
+      "en vigor",
+      "vigencia"
+     ],
+     "purple": [
+      "å tre i kraft"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener el orden",
+      "mantener"
+     ],
+     "purple": [
+      "Å opprettholde"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mantuvo en vigor",
+       "en vigor",
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opprettholdt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "i kraft"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrará en vigor",
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trer i kraft"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manteniendo el contacto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "holder vi kontakten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "holdt han fast ved"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entrar en vigor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "å tre i kraft"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vigencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gyldighet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener el orden"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "å opprettholde ro og orden"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entrar en vigor",
+      "en vigor"
+     ],
+     "purple": [
+      "Å tre i kraft"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Mantener",
+      "mantengo",
+      "mantuvo"
+     ]
+    },
+    {
+     "blue": [
+      "En vigor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:27",
+  "level": "C2",
+  "de": "Gewichtseinheit",
+  "es": "la unidad de peso",
+  "type": "DE",
+  "translation": "vektenhet; masseenhet",
+  "forms": [
+   "la unidad de peso",
+   "unidad de peso",
+   "las unidades de peso",
+   "el kilogramo",
+   "kilogramo",
+   "el kilo",
+   "kilo",
+   "el gramo",
+   "gramos",
+   "la tonelada",
+   "toneladas",
+   "la libra",
+   "la báscula",
+   "la balanza",
+   "la unidad de volumen",
+   "unidad de volumen",
+   "el litro"
+  ],
+  "explanation": [
+   "Hovedpoeng: la unidad de peso betyr vektenhet (masseenhet): El kilogramo es la unidad de peso más usada. I flertall — las unidades de peso.",
+   "Enheter: el gramo, el kilo (el kilogramo), la tonelada; i Storbritannia og USA — la libra (pund).",
+   "Vekt (som man veier noe på) — la báscula (for personer, store), la balanza (på kjøkkenet, i butikken). Volumenhet — la unidad de volumen: el litro."
+  ],
+  "examples": [
+   {
+    "es": "El kilogramo es la unidad de peso del sistema internacional.",
+    "lv": "Kilogram er masseenheten i det internasjonale enhetssystemet."
+   },
+   {
+    "es": "En Estados Unidos usan la libra como unidad de peso.",
+    "lv": "I USA bruker de pund som vektenhet."
+   },
+   {
+    "es": "El camión lleva veinte toneladas de arena.",
+    "lv": "Lastebilen frakter tjue tonn sand."
+   },
+   {
+    "es": "Quería medio kilo de tomates, por favor.",
+    "lv": "Jeg vil gjerne ha et halvt kilo tomater, takk."
+   },
+   {
+    "es": "El litro es una unidad de volumen.",
+    "lv": "Liter er en volumenhet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tonelada",
+    "meaning": "tonn",
+    "example": "La piedra pesa una tonelada. – Steinen veier ett tonn."
+   },
+   {
+    "word": "la balanza",
+    "meaning": "vekt (på kjøkkenet)",
+    "example": "Pon la harina en la balanza. – Legg melet på vekta."
+   },
+   {
+    "word": "el gramo",
+    "meaning": "gram",
+    "example": "Cien gramos de jamón, por favor. – Hundre gram skinke, takk."
+   }
+  ],
+  "tip": [
+   "Et halvt kilogram — medio kilo.",
+   "Vektenhet — unidad de peso."
+  ],
+  "important": [
+   "La unidad er hunkjønn; i flertall las unidades.",
+   "El kilo — i dagligtale oftere enn el kilogramo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "las unidades de peso",
+      "la unidad de peso",
+      "unidades de peso",
+      "unidad de peso",
+      "El kilogramo",
+      "kilogramo"
+     ],
+     "purple": [
+      "vektenhet",
+      "masseenhet"
+     ]
+    },
+    {
+     "blue": [
+      "el kilogramo",
+      "la tonelada",
+      "kilogramo",
+      "tonelada",
+      "la libra",
+      "el gramo",
+      "el kilo",
+      "libra",
+      "gramo",
+      "kilo"
+     ]
+    },
+    {
+     "blue": [
+      "la unidad de volumen",
+      "unidad de volumen",
+      "la báscula",
+      "la balanza",
+      "el litro",
+      "balanza",
+      "báscula",
+      "litro"
+     ],
+     "purple": [
+      "Vekt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la unidad de peso",
+       "unidad de peso",
+       "El kilogramo",
+       "kilogramo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "masseenheten",
+       "Kilogram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de peso",
+       "la libra",
+       "libra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vektenhet",
+       "pund"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "toneladas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tonn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "kilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kilo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de volumen",
+       "El litro",
+       "litro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "volumenhet",
+       "Liter"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tonelada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tonn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la balanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vekt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gramo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gram"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "kilo"
+     ]
+    },
+    {
+     "blue": [
+      "unidad de peso"
+     ],
+     "purple": [
+      "Vektenhet"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "el kilogramo",
+      "kilogramo",
+      "El kilo",
+      "kilo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:54",
+  "level": "C2",
+  "de": "Personenkraftwagen",
+  "es": "el turismo",
+  "type": "USAGE",
+  "translation": "personbil",
+  "forms": [
+   "el turismo",
+   "turismo",
+   "turismos",
+   "el coche",
+   "coche",
+   "el turista",
+   "turistas",
+   "el camión",
+   "camión",
+   "la furgoneta",
+   "furgoneta",
+   "el todoterreno",
+   "el vehículo",
+   "vehículos"
+  ],
+  "explanation": [
+   "Hovedpoeng: I offisielt språk (trafikk, statistikk, forsikring) betyr el turismo personbil: Chocaron un camión y un turismo. Til daglig — el coche.",
+   "Den vanlige betydningen av el turismo er turisme: El turismo es clave para la economía. Turist — el turista. Sammenhengen viser betydningen.",
+   "Andre kjøretøy: el camión (lastebil), la furgoneta (varebil), el todoterreno (terrengbil). Formelt kjøretøy — el vehículo."
+  ],
+  "examples": [
+   {
+    "es": "El accidente fue entre un camión y un turismo.",
+    "lv": "Ulykken var en kollisjon mellom en lastebil og en personbil."
+   },
+   {
+    "es": "Las ventas de turismos han bajado este año.",
+    "lv": "Salget av personbiler har gått ned i år."
+   },
+   {
+    "es": "He dejado el coche en el garaje.",
+    "lv": "Jeg har satt bilen i garasjen."
+   },
+   {
+    "es": "El turismo es muy importante para las islas.",
+    "lv": "Turisme er svært viktig for øyene."
+   },
+   {
+    "es": "Alquilamos una furgoneta para la mudanza.",
+    "lv": "Vi leide en varebil til flyttingen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el vehículo",
+    "meaning": "kjøretøy",
+    "example": "Los vehículos deben circular despacio. – Kjøretøyene må kjøre sakte."
+   },
+   {
+    "word": "el turista",
+    "meaning": "turist",
+    "example": "Hay muchos turistas en verano. – Det er mange turister om sommeren."
+   },
+   {
+    "word": "el todoterreno",
+    "meaning": "terrengbil",
+    "example": "Para el campo necesitas un todoterreno. – På landet trenger du en terrengbil."
+   }
+  ],
+  "tip": [
+   "Til daglig personbil — el coche.",
+   "I nyhetene betyr «un turismo» en personbil, ikke turisme."
+  ],
+  "important": [
+   "El turismo (bil) — bare i offisielt språk.",
+   "I flertall — los turismos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el turismo",
+      "el coche",
+      "turismo",
+      "camión",
+      "coche"
+     ],
+     "purple": [
+      "personbil"
+     ]
+    },
+    {
+     "blue": [
+      "el turista",
+      "el turismo",
+      "El turismo",
+      "turismo",
+      "turista"
+     ],
+     "purple": [
+      "turisme",
+      "Turist"
+     ]
+    },
+    {
+     "blue": [
+      "el todoterreno",
+      "la furgoneta",
+      "el vehículo",
+      "todoterreno",
+      "el camión",
+      "furgoneta",
+      "vehículo",
+      "camión"
+     ],
+     "purple": [
+      "kjøretøy",
+      "terrengbil"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "turismo",
+       "camión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "personbil",
+       "lastebil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "turismos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "personbiler"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el coche",
+       "coche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bilen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El turismo",
+       "turismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Turisme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "furgoneta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "varebil"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vehículo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kjøretøy"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el turista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "turist"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el todoterreno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "terrengbil"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el coche",
+      "coche"
+     ],
+     "purple": [
+      "personbil"
+     ]
+    },
+    {
+     "blue": [
+      "turismo"
+     ],
+     "purple": [
+      "personbil",
+      "turisme"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El turismo",
+      "turismo"
+     ]
+    },
+    {
+     "blue": [
+      "turismos"
+     ]
+    }
+   ]
+  }
+ }
+]
