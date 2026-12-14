@@ -191,6 +191,26 @@ LANG = {
                         r"|[^\W\d_]+, (?:at(?= (?:jeg|du|han|hun|den|det|vi|I|de|De|man|der|en|et|ingen|nogen|noget|alle|alt|hans|hendes|min|mit|din|dit|sin|sit|vores|jeres|deres|ikke|[A-ZÆØÅ]\w*)\b)|som|hvis|når|fordi|om|selvom|mens|hvorfor|hvordan|hvem|hvad|hvilke[nt]?|hvor|eftersom|idet|skønt|før|inden|efter at|så snart)"  # startkomma (uden startkomma)
                         r"|(?<=[a-zæøå,] )(?:Spansk\w*|Dansk\w*|Engelsk\w*|Tysk\w*|Lettisk\w*|Fransk\w*|Spanier\w*|Dansker\w*|Mandag|Tirsdag|Onsdag|Torsdag|Fredag|Lørdag|Søndag"
                         r"|Januar|Februar|Marts|April|Maj|Juni|Juli|August|September|Oktober|November|December)|[Ii] samtale\w*)(?![^\W\d_])"),
+    # nb: norvēģu bokmål (Språkrådet, Bokmålsordboka, NAOB; kā data/nb un 4. posms lang/nb): „Hovedpoeng:” (data/nb 270× pret Hovedbetydning 180×,
+    # Hovedtanke 150×, Hovedidé 52×), „Former:” (158×), pēdiņas «…» (data/nb 514 pāri), iekšējās ‘…’; komati pēc Språkrådet (komats pēc palīgteikuma,
+    # kas stāv pirmais, pirms men, starp galvenajiem teikumiem; nav komata pirms at/som/hvis … teikuma beigās); usted → „du”.
+    # Hunspell nb_NO (LibreOffice no/nb_NO) pieņem daļu dāņu (meget, efter, sprog, mig, blev, hedder) un nynorsk (kven, ho, frå, heile, kjem, gjekk) formu → badwords.
+    # dan=True — norvēģu galotne/ģenitīvs/artikuls pie spāņu vārda (sers, ser-en, agua-a) → E; nbv2 — V2 bez inversijas, perfektum + noteikts pagātnes laiks,
+    # kails spāņu de/se/en/som aiz prievārda/iekavās (lasās kā norvēģu vārds) → W.
+    'nb': dict(hun=CACHE + '/nb/nb_NO', main='Hovedpoeng:', quotes='«»‘’', letters='æøåÆØÅ', dan=True, nbv2=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]atvisk\w*|Latvia\w*|[Ll]atvier\w*|[Ll]ettisk\w*|Lettland\w*)', strip=r'(å)', badquotes='“”„"‚›‹',
+               main_lower=False, script='lat',
+               foreign='äöõßðþčšžćđěřůąęłśźżńľĺŕťďňâêîôûçœãÄÖÕÐÞČŠŽĆĐĚŘŮĄĘŁŚŹŻŃ',
+               badwords=r"(?<![^\W\d_])(?:[Hh]vad|[Nn]oget|[Mm]eget|[Ee]fter|[Ss]prog\w*|[Mm]ig|[Dd]ig|[Ss]ig|[Ll]idt|[Hh]edder|[Hh]edde|[Ss]ige|[Bb]liver|[Bb]lev|[Bb]levet"
+                        r"|[Nn]ogle|[Hh]inanden|[Mm]åske|[Uu]ge|[Uu]gen|[Uu]ger|[Ss]pørgsmål\w*|[Hh]vornår|[Nn]æste|[Nn]æsten"  # dansk
+                        r"|[Ii]kkje|[Ee]g|[Kk]va|[Kk]orleis|[Kk]vifor|[Kk]ven|[Kk]var|[Bb]erre|[Ee]in|[Ee]it|[Vv]ere|[Gg]jere|[Mm]eir|[Mm]ykje|[Nn]oko|[Nn]okon|[Ss]jølv"
+                        r"|[Dd]ei|[Dd]eira|[Kk]ome|[Kk]jem|[Gg]jekk|[Ff]ekk|[Ff]rå|[Hh]eile|[Hh]o|[Mm]ånad\w*"  # nynorsk
+                        r"|[Oo]ch|[Ii]nte|[Oo]ckså|[Mm]ycket|[Vv]arför"  # svensk
+                        r"|[^\W\d_]+, (?:at(?= (?:jeg|du|han|hun|den|det|vi|dere|de|De|man|ingen|noen|noe|alle|alt|hans|hennes|min|mitt|din|ditt|sin|sitt|vår|deres|ikke|[A-ZÆØÅ]\w*)\b)|hvis|dersom|når|fordi|om|selv om|mens|før|etter at|så snart)"  # komma foran leddsetning til slutt
+                        r"|[a-zæøå]+ men(?= [^\W\d_])"  # alltid komma foran men
+                        r"|(?:liker|prøver|prøvde|begynner|begynte|slutter|sluttet|pleier|pleide|fortsetter|elsker|hater|glemmer|glemte|husker|håper|lærer|lærte) og(?= [a-zæøå]+e(?![^\W\d_]))"  # og → å
+                        r"|(?<=[a-zæøå,] )(?:Spansk\w*|Norsk\w*|Engelsk\w*|Tysk\w*|Latvisk\w*|Fransk\w*|Spanjol\w*|Nordm[ae]nn\w*|Mandag|Tirsdag|Onsdag|Torsdag|Fredag|Lørdag|Søndag"
+                        r"|Januar|Februar|Mars|April|Mai|Juni|Juli|August|September|Oktober|November|Desember)|[Ii] samtale\w*)(?![^\W\d_])"),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -481,14 +501,26 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     b, sep, suf = m.groups()
                     if not (b[:1].islower() and b.lower() in S and len(b) > 1 and b.lower() not in GR_LETTERS):
                         continue
-                    if sep != '-' or suf in ('s', 'en', 'et', 'ens', 'ets', 'ne', 'erne', 'ene', 'er', 'e', 'n', 't'):
-                        R('E', f'{k}: dāņu galotne/artikuls pie spāņu vārda „{m.group()}” (vajag: „verbet {b}”, „ordet {b}”)')
+                    if sep != '-' or suf in ('s', 'en', 'et', 'ens', 'ets', 'ne', 'erne', 'ene', 'er', 'e', 'n', 't', 'a', 'as'):
+                        R('E', f'{k}: {l} galotne/artikuls pie spāņu vārda „{m.group()}” (vajag: „verbet {b}”, „ordet {b}”)')
                     elif not (ES(suf) or suf in S):
                         R('W', f'{k}: saliktenis ar spāņu vārdu „{m.group()}” — raksti „…et {b}” (verbet {b}, ordet {b})')
                 for w in toks(t):
                     if len(w) > 2 and w.endswith('s') and w[:1].islower() and w[:-1].lower() in S \
                             and w.lower() not in S and not ES(w) and not SP(w) and w not in set(toks(lt)):  # LV citē kļūdainu spāņu formu (álbums)
-                        R('E', f'{k}: dāņu ģenitīvs -s pie spāņu vārda „{w}” (vajag: „bøjningen af verbet {w[:-1]}”)')
+                        R('E', f'{k}: {l} ģenitīvs -s pie spāņu vārda „{w}” (vajag: „bøjningen af verbet {w[:-1]}” / „bøyingen av verbet {w[:-1]}”)')
+            if cfg.get('nbv2'):  # nb: V2 inversija pēc apstākļa; perfektum + noteikts pagātnes laiks; kails spāņu de/se/en/som lasās kā norvēģu vārds
+                for m in re.finditer(r'(?:^|[.!?»]\s+|:\s+)((?:I går|I dag|I morgen|I kveld|I forgårs|Nå|Ofte|Derfor|Noen ganger|Av og til|Alltid|Aldri|Etterpå|I fjor|Snart|Allerede|Her|Der|Dessverre|Kanskje|Plutselig|Til slutt|Først|Senere|Hver dag|I helgen)\s+(?:jeg|du|han|hun|vi|dere|de|det|man|den)\s+[a-zæøå]+)', t):
+                    if not re.search(r'\s(?:ikke|aldri|alltid|også|bare|ofte|nettopp|egentlig)$', m.group(1)):
+                        R('W', f'{k}: V2 — pēc apstākļa teikuma sākumā vajag inversiju („I går spiste jeg”): „{m.group(1)}”')
+                if re.search(r'(?<![^\W\d_])(?:har|hadde)(?: ikke)?(?![^\W\d_])[^.!?;]{0,40}(?<![^\W\d_])(?<!siden )(?:i går|i forgårs|i fjor|forrige (?:uke|måned|år|sommer|vinter)|for \w+ \w+ siden|i \d{4})(?![^\W\d_])', t, flags=re.I) \
+                        or re.search(r'(?:I går|I forgårs|I fjor|Forrige (?:uke|måned|år))\s+(?:har|er)\s', t):
+                    R('W', f'{k}: perfektum ar noteiktu pagātnes laika apstākli — norvēģiski preteritum („I går skrev jeg”): {t[:80]}')
+                if not k.startswith('examples'):
+                    for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Mm]ed|[Ee]tter|[Ff]ør|[Uu]ten|[Aa]v|[Ff]ra|[Tt]il|[Ii]kke|[Ee]nn|[Ss]om|[Oo]g|[Ee]ller|[Ii]|[Pp]å|[Oo]m)\s+|\()'
+                                         r'(de|se|en|som|man|far|sol|vi|han|den|da|del|sin|te|le|ti|tal|fin|me|el|la|lo|y|o|a|que|un|al)(?=[.:,;)!?]|\s[—–]|$)', t):
+                        if m.group(1) in S:
+                            R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā norvēģu vārds — raksti „preposisjonen {m.group(1)}”, „pronomenet {m.group(1)}”, „ordet {m.group(1)}”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
             if cfg.get('svsuf'):  # sv: V2 — pēc teikuma sākumā stāvoša apstākļa vajag inversiju („I går såg jag”, ne „I går jag såg”); perfekt + noteikts pagātnes laiks
                 for m in re.finditer(r'(?:^|[.!?»”]\s+|:\s+)((?:I går|I dag|I morgon|I kväll|I förrgår|Nu|Ofta|Därför|Ibland|Alltid|Aldrig|Efter det|Förra året|Förra veckan|I fjol|Snart|Redan|Här|Där|Tyvärr|Kanske|Plötsligt|Till slut|Först|Senare)\s+(?:jag|du|han|hon|vi|ni|de|det|man|den)\s+[a-zåäö]+)', t):
                     R('W', f'{k}: V2 — pēc apstākļa teikuma sākumā vajag inversiju („I går såg jag”): „{m.group(1)}”')
