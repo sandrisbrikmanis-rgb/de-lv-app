@@ -16,6 +16,10 @@ for f in sys.argv[1:]:
         S = {x.lower() for x in re.findall(r'\w+', ' '.join([c['es'], *c.get('forms', [])]))}
         if w.lower() in S or (esd.lookup(w) and not dad.lookup(w)): continue
         if w in ('estar', 'ser', 'haber', 'tener'): continue
+        first = re.split(r'(?<=[.:!?])\s', e[len(pre):].strip(), maxsplit=1)[0]
+        head = first.split(' — ')[0]
+        if ' — ' in first and not re.search(r'\b(hedder|er|betyder|siger|bruger|bruges|udtrykkes|dækker|svarer|findes|angives|lyder|har|kan|skal)\b', head):
+            continue  # fragments („At se tv — ver la televisión”) — mazais burts
         e2 = e[:m.start(2)] + w[0].upper() + w[1:] + e[m.end(2):]
         # sync accents: purple/blue terms that start the text
         A = c['sectionAccents']['explanation'][0]
