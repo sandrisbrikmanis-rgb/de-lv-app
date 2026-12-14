@@ -224,7 +224,7 @@ LANG = {
                badwords=r"(?<![^\W\d_])(?:[Ii]kke|[Jj]eg|[Hh]va|[Hh]vem|[Hh]vor\w*|[Hh]vilk\w*|[Hh]vis|[Bb]are|[Nn]oen|[Nn]oe|[Mm]ye|[Hh]ele|[Ss]elv|[Hh]verandre|[Ff]ra|[Uu]ten"
                         r"|[Ss]ammen|[Hh]jem|[Hh]jemme|[Ff]ortsatt|[Uu]ke|[Uu]ka|[Uu]ken|[Uu]ker|[Vv]ann|[Vv]annet|[Bb]le|[Ff]ikk|[Gg]ikk|[Kk]ommer|[Ss]ier|[Gg]jør|[Vv]ære|[Ss]pise\w*"
                         r"|[Dd]ere|[Dd]eres|[Hh]ennes|[Dd]em|[Hh]un|[Mm]an|[Kk]un|[Mm]er|[Ff]lere|[Hh]eter|[Vv]et|[Ss]jelden|[Ee]n|[Ee]t|[Ss]kriver|[Ll]eser|[Ll]iker|[Ss]nakker|[Jj]obber"
-                        r"|[^\W\d_]+lig(?:e|t|ere|ste)?|[^\W\d_]+het(?:en|er|ene)?|[Ee]i[nt] [^\W\d_]+heit|[Ee]it (?:augeblink|auksjon)|[Ee]i[nt] (?:leilegheit|norm|tid|sak|bok|veke|klokke)|[Ee]i (?:augeblink|auksjon)|[Bb]od(?:en)?"  # bokmål (nn: -leg, -heit); dzimtes slazdi (c1, c3, c4): -heit = hokjønn, ein augeblink, ein auksjon; bod → bu
+                        r"|[^\W\d_]+lig(?:e|t|ere|ste)?|[^\W\d_]+het(?:en|er|ene)?|[Ee]i[nt] [^\W\d_]+heit|[Ee]it (?:augeblink|auksjon)|[Ee]i[nt] (?:leilegheit|norm|tid|sak|bok|veke|klokke)|[Ee]i (?:augeblink|auksjon)|[Bb]od(?:en)?|[Uu]tstrål\w*|[Uu]bebygd\w*|[Ff]ørestell\w*|[Ii] morges|[Aa]lbog\w*|[Bb]lødning\w*|[Uu]testeng\w*|[Ss]trømspenning\w*|[Hh]øyrdest"  # bokmål (nn: -leg, -heit); dzimtes slazdi (c1, c3, c4): -heit = hokjønn, ein augeblink, ein auksjon; bod → bu
                         r"|[Hh]vad|[Nn]oget|[Mm]eget|[Ee]fter|[Ss]prog\w*|[Mm]ig|[Dd]ig|[Ss]ig|[Ll]idt|[Hh]edder|[Hh]edde|[Ss]ige|[Bb]liver|[Bb]lev|[Bb]levet"
                         r"|[Nn]ogle|[Hh]inanden|[Mm]åske|[Uu]ge|[Uu]gen|[Uu]ger|[Ss]pørgsmål\w*|[Hh]vornår|[Nn]æste|[Nn]æsten"  # dansk
                         r"|[Oo]ch|[Ii]nte|[Oo]ckså|[Mm]ycket|[Vv]arför"  # svensk
