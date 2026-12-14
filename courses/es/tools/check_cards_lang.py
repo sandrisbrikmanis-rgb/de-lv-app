@@ -212,6 +212,28 @@ LANG = {
                         r"|(?:liker|prøver|prøvde|begynner|begynte|slutter|sluttet|pleier|pleide|fortsetter|elsker|hater|glemmer|glemte|husker|håper|lærer|lærte) og(?= [a-zæøå]+e(?![^\W\d_]))"  # og → å
                         r"|(?<=[a-zæøå,] )(?:Spansk\w*|Norsk\w*|Engelsk\w*|Tysk\w*|Latvisk\w*|Fransk\w*|Spanjol\w*|Nordm[ae]nn\w*|Mandag|Tirsdag|Onsdag|Torsdag|Fredag|Lørdag|Søndag"
                         r"|Januar|Februar|Mars|April|Mai|Juni|Juli|August|September|Oktober|November|Desember)|[Ii] samtale\w*)(?![^\W\d_])"),
+    # nn: norvēģu nīnoršks (Språkrådet, Nynorskordboka — ord.uib.no, tools/claude_threads/nn_ord.py; kā data/nn un 4. posms lang/nn): „Hovudpoeng:”
+    # (data/nn 104× pret Hovudtanke 30×), „Former:”, pēdiņas «…» (data/nn 257), iekšējās ‘…’; mērens nīnoršks kā data/nn (e-infinitīvs, ikkje, eg, kva, noko,
+    # mykje, berre, frå, heile, framleis, medan, tyder, blir/vart, ein/ei/eit); usted → „du” (usted-kartītēs De/Dykk/Dykkar); se impersonal → „ein” (ne „man”).
+    # Hunspell nn_NO (LibreOffice no/nn_NO, vecs) pieņem daļu bokmål (bare, mye, hele, fortsatt, uke, vann, ble, fikk, gikk, kommer, gjør, være, dem, hun, man, kun) → badwords.
+    # ê ô ò â — nīnoršku burti (vêr, fôr, òg) → atļauti. dan=True — galotne/artikuls pie spāņu vārda → E; nnv2 — V2, perfektum + pagātnes apstāklis, kails spāņu vārds → W.
+    'nn': dict(hun=CACHE + '/nn/nn_NO', main='Hovudpoeng:', quotes='«»‘’', letters='æøåÆØÅ', dan=True, nnv2=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]atvisk\w*|Latvia\w*|[Ll]atviar\w*|[Ll]ettisk\w*|Lettland\w*)', strip=r'(å)', badquotes='“”„"‚›‹',
+               main_lower=False, script='lat',
+               foreign='äöõßðþčšžćđěřůąęłśźżńľĺŕťďňîûçœãÄÖÕÐÞČŠŽĆĐĚŘŮĄĘŁŚŹŻŃ',
+               badwords=r"(?<![^\W\d_])(?:[Ii]kke|[Jj]eg|[Hh]va|[Hh]vem|[Hh]vor\w*|[Hh]vilk\w*|[Hh]vis|[Bb]are|[Nn]oen|[Nn]oe|[Mm]ye|[Hh]ele|[Ss]elv|[Hh]verandre|[Ff]ra|[Uu]ten"
+                        r"|[Ss]ammen|[Hh]jem|[Hh]jemme|[Ff]ortsatt|[Uu]ke|[Uu]ka|[Uu]ken|[Uu]ker|[Vv]ann|[Vv]annet|[Bb]le|[Ff]ikk|[Gg]ikk|[Kk]ommer|[Ss]ier|[Gg]jør|[Vv]ære|[Ss]pise\w*"
+                        r"|[Dd]ere|[Dd]eres|[Hh]ennes|[Dd]em|[Hh]un|[Mm]an|[Kk]un|[Mm]er|[Ff]lere|[Hh]eter|[Vv]et|[Ss]jelden|[Ee]n|[Ee]t|[Ss]kriver|[Ll]eser|[Ll]iker|[Ss]nakker|[Jj]obber"
+                        r"|[^\W\d_]+lig(?:e|t|ere|ste)?|[^\W\d_]+het(?:en|er|ene)?"  # bokmål (nn: -leg, -heit)
+                        r"|[Hh]vad|[Nn]oget|[Mm]eget|[Ee]fter|[Ss]prog\w*|[Mm]ig|[Dd]ig|[Ss]ig|[Ll]idt|[Hh]edder|[Hh]edde|[Ss]ige|[Bb]liver|[Bb]lev|[Bb]levet"
+                        r"|[Nn]ogle|[Hh]inanden|[Mm]åske|[Uu]ge|[Uu]gen|[Uu]ger|[Ss]pørgsmål\w*|[Hh]vornår|[Nn]æste|[Nn]æsten"  # dansk
+                        r"|[Oo]ch|[Ii]nte|[Oo]ckså|[Mm]ycket|[Vv]arför"  # svensk
+                        r"|[^\W\d_]+, (?:at(?= (?:eg|du|han|ho|den|det|vi|de|dei|De|ein|ingen|nokon|noko|alle|alt|hans|hennar|min|mitt|din|ditt|sin|sitt|vår|deira|dykkar|ikkje|[A-ZÆØÅ]\w*)\b)|viss|dersom|når|fordi|av di|om|sjølv om|endå om|før|etter at|så snart)"  # komma framfor leddsetning til slutt
+                        r"|[a-zæøå]+ men(?= [^\W\d_])"  # alltid komma framfor men
+                        r"|[Bb]ygd som|[a-zñ]-en|[Ii]ndikativ\w*|[Ss]ubjunktiv\w*|(?:setje|set|sette|leggje|legg|legge|kle|vaske|vaskar) seg sjølv"
+                        r"|(?:likar|prøver|prøvde|byrjar|byrja|sluttar|slutta|pleier|pla|pleidde|elskar|hatar|gløymer|gløymde|hugsar|håpar|lærer|lærte) og(?= [a-zæøå]+e(?![^\W\d_]))"  # og → å
+                        r"|(?<=[a-zæøå,] )(?:Spansk\w*|Norsk\w*|Engelsk\w*|Tysk\w*|Latvisk\w*|Fransk\w*|Spanjol\w*|Nordm[ae]nn\w*|Måndag|Tysdag|Onsdag|Torsdag|Fredag|Laurdag|Sundag|Søndag"
+                        r"|Januar|Februar|Mars|April|Mai|Juni|Juli|August|September|Oktober|November|Desember)|[Ii] samtale\w*)(?![^\W\d_])"),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -502,7 +524,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     b, sep, suf = m.groups()
                     if not (b[:1].islower() and b.lower() in S and len(b) > 1 and b.lower() not in GR_LETTERS):
                         continue
-                    if sep != '-' or suf in ('s', 'en', 'et', 'ens', 'ets', 'ne', 'erne', 'ene', 'er', 'e', 'n', 't', 'a', 'as'):
+                    if sep != '-' or suf in ('s', 'en', 'et', 'ens', 'ets', 'ne', 'erne', 'ene', 'er', 'e', 'n', 't', 'a', 'as', 'ar', 'ane'):
                         R('E', f'{k}: {l} galotne/artikuls pie spāņu vārda „{m.group()}” (vajag: „verbet {b}”, „ordet {b}”)')
                     elif not (ES(suf) or suf in S):
                         R('W', f'{k}: saliktenis ar spāņu vārdu „{m.group()}” — raksti „…et {b}” (verbet {b}, ordet {b})')
@@ -525,6 +547,21 @@ def check_file(l, path, cfg, SP, ES, G, report):
                                          r'(de|se|en|si|mi|som|man|far|sol|vi|han|den|da|del|sin|te|le|ti|tal|fin|me|el|la|lo|y|o|a|que|un|al)(?=[.:,;)!?]|\s[—–(]|\seller\s|\si presens|$)', t):
                         if m.group(1) in S:
                             R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā norvēģu vārds — raksti „preposisjonen {m.group(1)}”, „pronomenet {m.group(1)}”, „ordet {m.group(1)}”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
+            if cfg.get('nnv2'):  # nn: tas pats nīnorškā — V2, perfektum + noteikts pagātnes laiks, kails spāņu vārds (arī „no” — nn „no” = tagad)
+                for m in re.finditer(r'(?:^|[.!?»]\s+|:\s+)((?:I går|I dag|I morgon|I kveld|I forgårs|No|Nå|Ofte|Difor|Derfor|Nokre gonger|Av og til|Alltid|Aldri|Etterpå|I fjor|Snart|Allereie|Her|Der|Dessverre|Kanskje|Plutseleg|Til slutt|Først|Seinare|Kvar dag|I helga)\s+(?:eg|du|han|ho|vi|de|dei|det|ein|den)\s+[a-zæøå]+)', t):
+                    if not re.search(r'\s(?:ikkje|aldri|alltid|òg|også|berre|ofte|nettopp|eigentleg)$', m.group(1)):
+                        R('W', f'{k}: V2 — pēc apstākļa teikuma sākumā vajag inversiju („I går åt eg”): „{m.group(1)}”')
+                if re.search(r'(?<![^\W\d_])(?:har|hadde)(?: ikkje)?(?![^\W\d_])[^.!?;]{0,40}(?<![^\W\d_])(?<!sidan )(?:i går|i forgårs|i fjor|førre (?:veke|månad|år|sommar|vinter)|for \w+ \w+ sidan|i \d{4})(?![^\W\d_])', t, flags=re.I) \
+                        or re.search(r'(?:I går|I forgårs|I fjor|Førre (?:veke|månad|år))\s+(?:har|er)\s', t):
+                    R('W', f'{k}: perfektum ar noteiktu pagātnes laika apstākli — nīnorškā preteritum („I går skreiv eg”): {t[:80]}')
+                if not k.startswith('examples'):
+                    for m in re.finditer(r'^Hovudpoeng:\s+(de|se|en|si|mi|di|me|no|som|han|den|vi|sin|far|te|le|lo|ha)\s+([a-zæøå]+)', t):
+                        if m.group(1) in S and m.group(2) not in S and not ES(m.group(2)):
+                            R('W', f'{k}: kails spāņu „{m.group(1)}” teikuma/frāzes sākumā lasās kā nīnoršku vārds — „Preposisjonen {m.group(1)} …”, „Ordet {m.group(1)} …”: …{t[max(0, m.start() - 10):m.end() + 15]}…')
+                    for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Mm]ed|[Ee]tter|[Ff]ør|[Uu]tan|[Aa]v|[Ff]rå|[Tt]il|[Ii]kkje|[Ee]nn|[Ss]om|[Oo]g|[Ee]ller|[Ii]|[Pp]å|[Oo]m)\s+|\()'
+                                         r'(de|se|en|si|mi|di|me|no|som|far|sol|vi|han|den|da|del|sin|te|le|ti|tal|fin|el|la|lo|y|o|a|ha|que|un|al)(?=[.:,;)!?]|\s[—–(]|\seller\s|\si presens|$)', t):
+                        if m.group(1) in S:
+                            R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā nīnoršku vārds — raksti „preposisjonen {m.group(1)}”, „pronomenet {m.group(1)}”, „ordet {m.group(1)}”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
             if cfg.get('svsuf'):  # sv: V2 — pēc teikuma sākumā stāvoša apstākļa vajag inversiju („I går såg jag”, ne „I går jag såg”); perfekt + noteikts pagātnes laiks
                 for m in re.finditer(r'(?:^|[.!?»”]\s+|:\s+)((?:I går|I dag|I morgon|I kväll|I förrgår|Nu|Ofta|Därför|Ibland|Alltid|Aldrig|Efter det|Förra året|Förra veckan|I fjol|Snart|Redan|Här|Där|Tyvärr|Kanske|Plötsligt|Till slut|Först|Senare)\s+(?:jag|du|han|hon|vi|ni|de|det|man|den)\s+[a-zåäö]+)', t):
                     R('W', f'{k}: V2 — pēc apstākļa teikuma sākumā vajag inversiju („I går såg jag”): „{m.group(1)}”')
