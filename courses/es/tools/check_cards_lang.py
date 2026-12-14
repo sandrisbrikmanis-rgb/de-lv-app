@@ -208,6 +208,7 @@ LANG = {
                         r"|[Oo]ch|[Ii]nte|[Oo]ckså|[Mm]ycket|[Vv]arför"  # svensk
                         r"|[^\W\d_]+, (?:at(?= (?:jeg|du|han|hun|den|det|vi|dere|de|De|man|ingen|noen|noe|alle|alt|hans|hennes|min|mitt|din|ditt|sin|sitt|vår|deres|ikke|[A-ZÆØÅ]\w*)\b)|hvis|dersom|når|fordi|om|selv om|mens|før|etter at|så snart)"  # komma foran leddsetning til slutt
                         r"|[a-zæøå]+ men(?= [^\W\d_])"  # alltid komma foran men
+                        r"|[Hh]vor hen|[Ee]n bønn|[Ss]var på en bønn"  # hvorhen; bønn = lūgšana (Dievam) → forespørsel/anmodning
                         r"|(?:liker|prøver|prøvde|begynner|begynte|slutter|sluttet|pleier|pleide|fortsetter|elsker|hater|glemmer|glemte|husker|håper|lærer|lærte) og(?= [a-zæøå]+e(?![^\W\d_]))"  # og → å
                         r"|(?<=[a-zæøå,] )(?:Spansk\w*|Norsk\w*|Engelsk\w*|Tysk\w*|Latvisk\w*|Fransk\w*|Spanjol\w*|Nordm[ae]nn\w*|Mandag|Tirsdag|Onsdag|Torsdag|Fredag|Lørdag|Søndag"
                         r"|Januar|Februar|Mars|April|Mai|Juni|Juli|August|September|Oktober|November|Desember)|[Ii] samtale\w*)(?![^\W\d_])"),
@@ -517,6 +518,9 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         or re.search(r'(?:I går|I forgårs|I fjor|Forrige (?:uke|måned|år))\s+(?:har|er)\s', t):
                     R('W', f'{k}: perfektum ar noteiktu pagātnes laika apstākli — norvēģiski preteritum („I går skrev jeg”): {t[:80]}')
                 if not k.startswith('examples'):
+                    for m in re.finditer(r'^Hovedpoeng:\s+(de|se|en|si|mi|som|man|han|den|vi|sin|far|te|le|lo)\s+([a-zæøå]+)', t):
+                        if m.group(1) in S and m.group(2) not in S and not ES(m.group(2)):
+                            R('W', f'{k}: kails spāņu „{m.group(1)}” teikuma/frāzes sākumā lasās kā norvēģu vārds — „Preposisjonen {m.group(1)} …”, „Ordet {m.group(1)} …”: …{t[max(0, m.start() - 10):m.end() + 15]}…')
                     for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Mm]ed|[Ee]tter|[Ff]ør|[Uu]ten|[Aa]v|[Ff]ra|[Tt]il|[Ii]kke|[Ee]nn|[Ss]om|[Oo]g|[Ee]ller|[Ii]|[Pp]å|[Oo]m)\s+|\()'
                                          r'(de|se|en|som|man|far|sol|vi|han|den|da|del|sin|te|le|ti|tal|fin|me|el|la|lo|y|o|a|que|un|al)(?=[.:,;)!?]|\s[—–]|$)', t):
                         if m.group(1) in S:
