@@ -555,6 +555,12 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         or re.search(r'(?:I går|I forgårs|I fjor|Førre (?:veke|månad|år))\s+(?:har|er)\s', t):
                     R('W', f'{k}: perfektum ar noteiktu pagātnes laika apstākli — nīnorškā preteritum („I går skreiv eg”): {t[:80]}')
                 if not k.startswith('examples'):
+                    for m in re.finditer(r'(?:(?:^|[.!?:]\s+)(?:Ein|Ei|Eit)|(?<![^\W\d_])(?:ei|eit))\s+([a-záéíóúüñ]+)(?![^\W\d_])', t):  # „Eit atentado er …” (c4)
+                        if m.group(1) in S and not SP(m.group(1)) and len(m.group(1)) > 2:
+                            R('W', f'{k}: nīnoršku artikuls pie spāņu vārda „{m.group()}” — „Ordet {m.group(1)} …” (noteikums 4)')
+                    for m in re.finditer(r'(?<![^\W\d_])(?:ein|du)\s+(?:ut\s+)?med\s+([a-záéíóúüñ]+)(?![^\W\d_])', t):  # kalks „X gjer ein med <spāņu vārds>” (c4)
+                        if m.group(1) in S and not SP(m.group(1)):
+                            R('W', f'{k}: kalks „… ein med {m.group(1)}” — „Om å X bruker ein {m.group(1)}” / „X heiter {m.group(1)}”: …{t[max(0, m.start() - 30):m.end()]}…')
                     for m in re.finditer(r'^Hovudpoeng:\s+(de|se|en|si|mi|di|me|no|som|han|den|vi|sin|far|te|le|lo|ha)\s+([a-zæøå]+)', t):
                         if m.group(1) in S and m.group(2) not in S and not ES(m.group(2)):
                             R('W', f'{k}: kails spāņu „{m.group(1)}” teikuma/frāzes sākumā lasās kā nīnoršku vārds — „Preposisjonen {m.group(1)} …”, „Ordet {m.group(1)} …”: …{t[max(0, m.start() - 10):m.end() + 15]}…')
@@ -609,6 +615,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         elif all(SP(w) for w in tw) and src is not None and nwhole(text, term) > nwhole(src, term):
                             R('W', f'{where}.{col}: „{term}” ir arī {l} vārds un tekstā ir biežāk nekā LV — vai neiekrāso {l} vārdu?')
                     if col == 'purple':
+                        if term.count('(') != term.count(')'): R('E', f'{where}.purple: „{term}” — nesabalansētas iekavas (sadali/izmet iekavu piezīmi)')
                         if all(w.lower() in S for w in tw) and not all(SP(w) for w in tw):
                             R('E', f'{where}.purple: „{term}” ir spāņu, nevis {l}')
                         else:
