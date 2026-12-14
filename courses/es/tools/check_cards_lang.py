@@ -200,15 +200,15 @@ LANG = {
     'nb': dict(hun=CACHE + '/nb/nb_NO', main='Hovedpoeng:', quotes='«»‘’', letters='æøåÆØÅ', dan=True, nbv2=True,
                lvname=r'(?<![^\W\d_])(?:[Ll]atvisk\w*|Latvia\w*|[Ll]atvier\w*|[Ll]ettisk\w*|Lettland\w*)', strip=r'(å)', badquotes='“”„"‚›‹',
                main_lower=False, script='lat',
-               foreign='äöõßðþčšžćđěřůąęłśźżńľĺŕťďňâêîôûçœãÄÖÕÐÞČŠŽĆĐĚŘŮĄĘŁŚŹŻŃ',
+               foreign='äöõßðþčšžćđěřůąęłśźżńľĺŕťďňâêîûçœãÄÖÕÐÞČŠŽĆĐĚŘŮĄĘŁŚŹŻŃ',
                badwords=r"(?<![^\W\d_])(?:[Hh]vad|[Nn]oget|[Mm]eget|[Ee]fter|[Ss]prog\w*|[Mm]ig|[Dd]ig|[Ss]ig|[Ll]idt|[Hh]edder|[Hh]edde|[Ss]ige|[Bb]liver|[Bb]lev|[Bb]levet"
                         r"|[Nn]ogle|[Hh]inanden|[Mm]åske|[Uu]ge|[Uu]gen|[Uu]ger|[Ss]pørgsmål\w*|[Hh]vornår|[Nn]æste|[Nn]æsten"  # dansk
                         r"|[Ii]kkje|[Ee]g|[Kk]va|[Kk]orleis|[Kk]vifor|[Kk]ven|[Kk]var|[Bb]erre|[Ee]in|[Ee]it|[Vv]ere|[Gg]jere|[Mm]eir|[Mm]ykje|[Nn]oko|[Nn]okon|[Ss]jølv"
                         r"|[Dd]ei|[Dd]eira|[Kk]ome|[Kk]jem|[Gg]jekk|[Ff]ekk|[Ff]rå|[Hh]eile|[Hh]o|[Mm]ånad\w*"  # nynorsk
                         r"|[Oo]ch|[Ii]nte|[Oo]ckså|[Mm]ycket|[Vv]arför"  # svensk
-                        r"|[^\W\d_]+, (?:at(?= (?:jeg|du|han|hun|den|det|vi|dere|de|De|man|ingen|noen|noe|alle|alt|hans|hennes|min|mitt|din|ditt|sin|sitt|vår|deres|ikke|[A-ZÆØÅ]\w*)\b)|hvis|dersom|når|fordi|om|selv om|mens|før|etter at|så snart)"  # komma foran leddsetning til slutt
+                        r"|[^\W\d_]+, (?:at(?= (?:jeg|du|han|hun|den|det|vi|dere|de|De|man|ingen|noen|noe|alle|alt|hans|hennes|min|mitt|din|ditt|sin|sitt|vår|deres|ikke|[A-ZÆØÅ]\w*)\b)|hvis|dersom|når|fordi|om|selv om|før|etter at|så snart)"  # komma foran leddsetning til slutt
                         r"|[a-zæøå]+ men(?= [^\W\d_])"  # alltid komma foran men
-                        r"|[Hh]vor hen|[Ee]n bønn|[Ss]var på en bønn"  # hvorhen; bønn = lūgšana (Dievam) → forespørsel/anmodning
+                        r"|[Hh]vor hen|[Hh]vor fra|[Hh]vor til(?= [a-zæøå]+ (?:du|han|hun|vi|de|jeg)\b)|[Ss]var på en bønn|(?:sette|setter|satte|legge|legger|la|kle|kler|vaske|vasker) seg selv"  # hvorhen; bønn = lūgšana (Dievam) → forespørsel/anmodning
                         r"|(?:liker|prøver|prøvde|begynner|begynte|slutter|sluttet|pleier|pleide|fortsetter|elsker|hater|glemmer|glemte|husker|håper|lærer|lærte) og(?= [a-zæøå]+e(?![^\W\d_]))"  # og → å
                         r"|(?<=[a-zæøå,] )(?:Spansk\w*|Norsk\w*|Engelsk\w*|Tysk\w*|Latvisk\w*|Fransk\w*|Spanjol\w*|Nordm[ae]nn\w*|Mandag|Tirsdag|Onsdag|Torsdag|Fredag|Lørdag|Søndag"
                         r"|Januar|Februar|Mars|April|Mai|Juni|Juli|August|September|Oktober|November|Desember)|[Ii] samtale\w*)(?![^\W\d_])"),
