@@ -188,7 +188,7 @@ LANG = {
                foreign='äöõßðþčšžćđěřůąęłśźżńľĺŕťďňâêîôûçœãÄÖÕÐÞČŠŽĆĐĚŘŮĄĘŁŚŹŻŃ',
                badwords=r"(?<![^\W\d_])(?:[Hh]va|[Nn]oe|[Mm]ye|[Hh]verandre|[Kk]anskje|[Vv]eldig\w*|[Ii]kkje|[Gg]jerne|[Ss]pørsmål\w*|[Ss]pråk\w*|[Uu]ke|[Uu]ken|[Uu]ker"
                         r"|[Mm]ellom|[Dd]eg|[Mm]eg|[Ss]eg|[Ss]ånn|[Mm]ulighet\w*|[^\W\d_]+het(?:en|er|ene)?|[Oo]ch|[Ii]nte|[Oo]ckså|[Mm]ycket|[Kk]anske|[Vv]arför|[Ss]pråket"
-                        r"|[^\W\d_]+, (?:at|som|hvis|når|fordi|om|selvom|mens|hvorfor|hvordan|hvem|hvad|hvilke[nt]?|hvor|eftersom|idet|skønt|før|inden|efter at|så snart)"  # startkomma (uden startkomma)
+                        r"|[^\W\d_]+, (?:at(?= (?:jeg|du|han|hun|den|det|vi|I|de|De|man|der|en|et|ingen|nogen|noget|alle|alt|hans|hendes|min|mit|din|dit|sin|sit|vores|jeres|deres|ikke|[A-ZÆØÅ]\w*)\b)|som|hvis|når|fordi|om|selvom|mens|hvorfor|hvordan|hvem|hvad|hvilke[nt]?|hvor|eftersom|idet|skønt|før|inden|efter at|så snart)"  # startkomma (uden startkomma)
                         r"|(?<=[a-zæøå,] )(?:Spansk\w*|Dansk\w*|Engelsk\w*|Tysk\w*|Lettisk\w*|Fransk\w*|Spanier\w*|Dansker\w*|Mandag|Tirsdag|Onsdag|Torsdag|Fredag|Lørdag|Søndag"
                         r"|Januar|Februar|Marts|April|Maj|Juni|Juli|August|September|Oktober|November|December)|[Ii] samtale\w*)(?![^\W\d_])"),
 }
