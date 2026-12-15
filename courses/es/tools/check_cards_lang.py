@@ -234,6 +234,28 @@ LANG = {
                         r"|(?:likar|prøver|prøvde|byrjar|byrja|sluttar|slutta|pleier|pla|pleidde|elskar|hatar|gløymer|gløymde|hugsar|håpar|lærer|lærte) og(?= [a-zæøå]+e(?![^\W\d_]))"  # og → å
                         r"|(?<=[a-zæøå,] )(?:Spansk\w*|Norsk\w*|Engelsk\w*|Tysk\w*|Latvisk\w*|Fransk\w*|Spanjol\w*|Nordm[ae]nn\w*|Måndag|Tysdag|Onsdag|Torsdag|Fredag|Laurdag|Sundag|Søndag"
                         r"|Januar|Februar|Mars|April|Mai|Juni|Juli|August|September|Oktober|November|Desember)|[Ii] samtale\w*)(?![^\W\d_])"),
+    'nl': dict(hun=CACHE + '/nl/nl_NL', main='Kern:', quotes='“”‘’', letters='öÖ', nlv2=True,
+               lvname=r'(?<![^\W\d_])(?:Letse?|Letland|Letten|een Let)(?![^\W\d_])', strip=r'(zich|te|de|het|een)', badquotes='„"«»‚‹›',
+               main_lower=True, script='lat',
+               foreign='æøåõßðþčšžćđěřůąęłśźżńľĺŕťďňãÆØÅÕÐÞČŠŽĆĐĚŘŮĄĘŁŚŹŻŃ',
+               blue_e={'de', 'en', 'van', 'te', 'me', 'al', 'dan', 'ten', 'ver', 'leer', 'mes', 'pan', 'den', 'des', 'per', 'over', 'was', 'had', 'nu', 'om', 'door',
+                       'tot', 'die', 'dit', 'sta', 'ga', 'hoe', 'ze', 'we', 'der', 'op', 'is', 'in'},  # nīderlandiešu palīgvārdi: zilais tos iekrāsotu visā tekstā → E
+               badwords=r"(?<![^\W\d_])(?:spaanse?|spanjaard\w*|spanje|nederlandse?|nederlanders?|engelse?|engelsen|engelsman|duitse?|duitsers?|franse?|fransman|fransen|italiaanse?|italiaan|italianen"
+                        r"|portugese?|portugees|catalaanse?|catalaan|letse?|europese?|europeaan|mexicaanse?|mexicaan|mexicanen|argentijnse?|argentijn|amerikaanse?|amerikaan|amerikanen|latijns-amerika\w*|[Ll]atijns [Aa]merika\w*"  # lielais burts
+                        r"|(?<=[a-zë,] )(?:Maandag|Dinsdag|Woensdag|Donderdag|Vrijdag|Zaterdag|Zondag|Januari|Februari|Maart|April|Mei|Juni|Juli|Augustus|September|Oktober|November|December|Uw)"  # mazais burts
+                        r"|[Gg]oesting|[Vv]oormiddag\w*|[Nn]amiddag\w*|[Nn]onkel\w*|[Pp]lezant\w*|[Cc]onfituur|[Aa]juin\w*|[Ff]rigo|[Mm]eermaals|[Vv]oltijds\w*|[Gg]ij|[Gg]azet|[Bb]eenhouwer\w*|[Bb]ankkaart\w*|[Dd]roogkuis|[Kk]leedje|[Vv]erdiep"  # beļģismi
+                        r"|[Kk]ado\w*|[Zz]owiezo|[Zz]oiezo|[Ee]nigste|[Tt]esamen|[Nn]ogsteeds|[Tt]eveel|[Oo]nmiddelijk\w*|[Mm]ischien|[Ee]igelijk|[Pp]ersé|[Tt]en alle tijden|[Mm]iddels"  # pareizrakstība
+                        r"|[Hh]un (?:hebben|gaan|willen|kunnen|moeten|doen|komen|zeggen|weten)"  # hun ≠ subjekts
+                        r"|(?:[Gg]roter|[Kk]leiner|[Bb]eter|[Oo]uder|[Jj]onger|[Ll]anger|[Kk]orter|[Dd]uurder|[Gg]oedkoper|[Ss]neller|[Ll]iever|[Aa]nders|[Vv]aker|[Ee]rger|[Hh]oger|[Ll]ager|[Mm]ooier|[Ss]terker|[Zz]wakker|[Mm]akkelijker|[Mm]oeilijker|[Bb]elangrijker|[Ss]lechter) als"  # → dan
+                        r"|(?:[Ee]ven|[Nn]et zo) [a-zë]+ dan"  # → als
+                        r"|[Ii]k [a-zë]+dt|(?:[Hh]ij|[Zz]ij|[Zz]e|[Jj]ij|[Uu]|[Mm]en|[Ii]emand|[Nn]iemand) (?:word|vind|houd|rijd|bied|raad|antwoord|meld|snijd|vermijd|besteed|scheid)"  # dt
+                        r"|(?:[Hh]et|[Dd]at|[Jj]e) (?:word|vind|houd|rijd|bied|vermijd)(?! (?:ik|je|jij)(?![^\W\d_]))|(?:[Ww]ordt|[Vv]indt|[Hh]oudt|[Rr]ijdt|[Bb]iedt|[Kk]omt|[Hh]ebt|[Bb]ent|[Gg]aat|[Ww]erkt|[Ww]oont|[Ss]preekt|[Dd]oet|[Zz]iet) jij"
+                        r"|(?:[Hh]eeft|[Hh]ebben|[Hh]eb|[Ii]s|[Zz]ijn|[Ww]as) (?:gebeurt|verandert|betaalt|vertelt|herhaalt|bedoelt|verklaart)"
+                        r"|[Mm]e (?:moeder|vader|broer|zus|vriend|vriendin|huis|auto|werk|hoofd|tas|fiets|ouders)"  # → mijn
+                        r"|[Ii]n (?:een |het )?gesprek(?:ken)?"  # LV „sarunā” → in de spreektaal
+                        r"|[a-zë]+(?<!alleen) maar (?:ik|hij|zij|wij|we|niet)"  # komats pirms maar
+                        r"|[Ii]ndicatief|[Ss]ubjunctief|[Cc]onjunctief|[Gg]erundium|[Kk]lemtoonteken|[Ss]ubstantie(?:f|ven)|[Aa]djectie(?:f|ven)"
+                        r"|(?:was|wast|kleed|kleedt|scheer|scheert|verander|verandert) (?:me|je|zich)zelf|(?:zich|je|me)zelf (?:wassen|aankleden|scheren|veranderen|neerzetten|gaan zitten|aan te kleden|te wassen|te scheren|te veranderen))(?![^\W\d_])"),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -570,6 +592,41 @@ def check_file(l, path, cfg, SP, ES, G, report):
                                          r'(de|se|en|si|mi|di|me|no|som|far|sol|vi|han|den|da|del|sin|te|le|ti|tal|fin|el|la|lo|y|o|a|ha|que|un|al)(?=[.:,;)!?]|\s[—–(]|\seller\s|\si presens|$)', t):
                         if m.group(1) in S:
                             R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā nīnoršku vārds — raksti „preposisjonen {m.group(1)}”, „pronomenet {m.group(1)}”, „ordet {m.group(1)}”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
+            if cfg.get('nlv2'):  # nl: galotne/artikuls pie spāņu vārda, kails spāņu de/en/van/te, V2, palīgteikuma kārtība, komats, pēdiņas/apostrofs
+                TEMP = {'indefinido', 'imperfecto', 'subjuntivo', 'indicativo', 'gerundio', 'participio', 'presente', 'futuro', 'condicional', 'infinitivo', 'imperativo', 'pretérito', 'perfecto', 'pluscuamperfecto'}
+                NLOK = {'radio', 'foto', 'auto', 'taxi', 'hotel', 'video', 'metro', 'piano', 'kilo', 'gas', 'euro', 'sol', 'café', 'menu', 'la', 'pan', 'van', 'al', 'plan'}
+                for m in re.finditer(r"(?<![^\W\d_\-])([^\W\d_]+)(['’\-])([a-zë]+)(?![^\W\d_])", t):
+                    b, sep, suf = m.groups()
+                    if not (b[:1].islower() and b.lower() in S and len(b) > 1 and b.lower() not in GR_LETTERS) or b in NLOK: continue
+                    if m.group() in lt: continue
+                    if sep != '-' or suf in ('s', 'en', 'je', 'tje', 'tjes', 'jes', 't', 'de', 'te'):
+                        if not (sep != '-' and SP(b)): R('E', f'{k}: nl galotne pie spāņu vārda „{m.group()}” (vajag: „het werkwoord {b}”, „het woord {b}”)')
+                    elif not (ES(suf) or suf in S):
+                        R('W', f'{k}: saliktenis ar spāņu vārdu „{m.group()}” — raksti „het werkwoord {b}”, „de vorm {b}”')
+                for w in toks(t):
+                    if len(w) > 2 and w.endswith('s') and w[:1].islower() and w[:-1].lower() in S and w.lower() not in S and not ES(w) and not SP(w) and w not in set(toks(lt)):
+                        R('E', f'{k}: nl galotne -s pie spāņu vārda „{w}” (vajag: „de vervoeging van {w[:-1]}”)')
+                if not k.startswith('examples') and not k.endswith('.example'):
+                    for m in re.finditer(r'(?<![^\W\d_])(?:[Ee]en|[Hh]et|[Dd]e)\s+([a-záéíóúüñ]+)(?![^\W\d_])', t):
+                        if m.group(1) in S and m.group(1) not in TEMP and not SP(m.group(1)) and m.group() not in lt:
+                            R('W', f'{k}: nīderlandiešu artikuls pie spāņu vārda „{m.group()}” — „het woord {m.group(1)}” (noteikums 4)')
+                    for m in re.finditer(r'^Kern:\s+(de|en|van|te|me|al|dan|ver|leer|mes|pan|ten|la|el|tal|da|nada|por|mi|solo|os|es|o|a|y|se|no|si|lo|le|las|los|un|que|con|para)\s+(betekent|is|staat|geeft|drukt|wordt|hoort|kan|heeft|—|–|\(|komt|verwijst|vervangt|verbindt)', t):
+                        if m.group(1) in S: R('W', f'{k}: kails spāņu „{m.group(1)}” aiz „Kern:” — „Kern: het voorzetsel/woord/lidwoord {m.group(1)} …”')
+                    for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Mm]et|[Nn]a|[Vv]oor|[Zz]onder|[Vv]an|[Nn]aar|[Nn]iet|[Dd]an|[Aa]ls|[Oo]f|[Ee]n|[Dd]oor|[Oo]p|[Ii]n|[Bb]ij|[Gg]een)\s+|\()'
+                                         r'(de|en|van|te|me|al|dan|ver|leer|mes|pan|ten|la|el|lo|se|si|mi|no|un|o|y|a|os|es|tal|da|solo)(?=[.:,;)!?]|\s[—–(]|\sof\s|$)', t):
+                        if m.group(1) in S and m.group() not in lt:
+                            R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā nīderlandiešu vārds — „het voorzetsel {m.group(1)}”, „het voornaamwoord {m.group(1)}”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
+                    for m in re.finditer(r'(?<![^\W\d_])(?:je|men)\s+(?:[a-zë]+\s+)?met\s+([a-záéíóúüñ]+)(?![^\W\d_])', t):
+                        if m.group(1) in S and not SP(m.group(1)):
+                            R('W', f'{k}: iespējams kalks „… je met {m.group(1)}” — „Voor X gebruik je {m.group(1)}” / „X is in het Spaans {m.group(1)}”: …{t[max(0, m.start() - 30):m.end()]}…')
+                for m in re.finditer(r'(?:^|[.!?”]\s+|:\s+)((?:Gisteren|Vandaag|Morgen|Nu|Vaak|Daarom|Soms|Altijd|Nooit|Daarna|Vorig jaar|Vorige week|Binnenkort|Hier|Helaas|Misschien|Plotseling|Eindelijk|Eerst|Later|Elke dag|Vanavond|Vanochtend|Vroeger|Meestal|Dan)\s+(?:ik|je|jij|hij|ze|zij|we|wij|jullie|het|men|u)\s+[a-zë]+)', t):
+                    R('W', f'{k}: V2 — pēc apstākļa teikuma sākumā vajag inversiju („Gisteren at ik”): „{m.group(1)}”')
+                for m in re.finditer(r'(?<![^\W\d_])(?:omdat|doordat|zodat|terwijl|hoewel|voordat|nadat|zodra|dat|als|wanneer|toen) (?:ik|je|jij|hij|ze|zij|we|wij|jullie|u|het|er) (?:ben|bent|is|zijn|was|waren|heb|hebt|heeft|hebben|had|hadden|wil|wilt|kan|kunt|moet|moeten|ga|gaat|gaan|kom|komt|zal|zou) (?!ge|be|ver|ont|her|[a-zë]+en(?![^\W\d_])|(?:gaan|te|en|of|dan|maar)(?![^\W\d_]))[a-zë]+', t):
+                    R('W', f'{k}: palīgteikumā darbības vārds beigās („omdat ik moe ben”): „{m.group()}”')
+                for m in re.finditer(r'(?:^|[.!?”]\s+)(?:Als|Wanneer|Toen|Omdat|Hoewel|Terwijl|Zodra|Nadat|Voordat) (?:ik|je|jij|hij|ze|zij|we|wij|jullie|u|het|men|er|de|mijn) [^,.!?;:—–]*[.!?]', t):
+                    R('W', f'{k}: komats starp palīgteikumu un galveno teikumu („Als je komt, bel ik”): {m.group()[:70]}')
+                if re.search(r"[^\W\d_]’[^\W\d_]|(?:^|\s)[’‘][snt]\s", t): R('W', f"{k}: apostrofs jābūt ' (foto's, 's ochtends): {t[:70]}")
+                if re.search(r"(?:^|[\s(])'(?![snt]\s)[^']{1,60}'(?![^\W\d_])", t): R('W', f"{k}: '…' kā pēdiņas (jābūt “…”): {t[:70]}")
             if cfg.get('svsuf'):  # sv: V2 — pēc teikuma sākumā stāvoša apstākļa vajag inversiju („I går såg jag”, ne „I går jag såg”); perfekt + noteikts pagātnes laiks
                 for m in re.finditer(r'(?:^|[.!?»”]\s+|:\s+)((?:I går|I dag|I morgon|I kväll|I förrgår|Nu|Ofta|Därför|Ibland|Alltid|Aldrig|Efter det|Förra året|Förra veckan|I fjol|Snart|Redan|Här|Där|Tyvärr|Kanske|Plötsligt|Till slut|Först|Senare)\s+(?:jag|du|han|hon|vi|ni|de|det|man|den)\s+[a-zåäö]+)', t):
                     R('W', f'{k}: V2 — pēc apstākļa teikuma sākumā vajag inversiju („I går såg jag”): „{m.group(1)}”')
@@ -614,6 +671,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     if col in ('blue', 'green'):
                         nes = [w for w in tw if w.lower() not in S and not ES(w)]
                         if nes: R('E', f'{where}.{col}: „{term}” nav spāņu ({nes})')
+                        elif term.lower() in cfg.get('blue_e', ()) and src is not None and nwhole(text, term) > nwhole(src, term):
+                            R('E', f'{where}.{col}: „{term}” iekrāso {l} palīgvārdu — izņem no zilā (fin_nl/blue_nl.py) vai liec garāku spāņu virkni („{term} casa”)')
                         elif all(SP(w) for w in tw) and src is not None and nwhole(text, term) > nwhole(src, term):
                             R('W', f'{where}.{col}: „{term}” ir arī {l} vārds un tekstā ir biežāk nekā LV — vai neiekrāso {l} vārdu?')
                     if col == 'purple':
