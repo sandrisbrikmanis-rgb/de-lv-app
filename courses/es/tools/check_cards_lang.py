@@ -878,7 +878,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 if not k.startswith('examples') and not k.endswith('.example'):  # citēts ma-tegevusnimi kā teikuma priekšmets: „Ostlema minema“ on ir de compras
                     for m in re.finditer(r'(?:^|(?<=[.;:,–] ))([^„“.;:,–]*?([^\W\d_]+ma)) (?:on|tähendab|öeldakse) (?:hispaania keeles )?([^\W\d_]+)', t):
                         an = EO.look(m.group(2))
-                        if an and all(a[2] == 'ma' for a in an) and (m.group(3).lower() in S or ES(m.group(3)) and not SP(m.group(3))):
+                        if any(a[2] == 'ma' for a in an) and (m.group(3).lower() in S or ES(m.group(3)) and not SP(m.group(3))):
                             R('W', f'{k}: ma-tegevusnimi teikuma priekšmetā — pēdiņās („Ostlema minema“ on …): …{m.group()}…')
                     if m := re.search(r'(?:^|[.!?] )Väga ebareeglipära\w+:', t): R('W', f'{k}: aprauts teikums „{m.group().strip()}” → „Tegusõna on väga ebareeglipärane:”')
                 if re.search(r'“[^\s.,;:!?)—–“»\]…-]|(?:^|[\s(])“[^\W\d_]', t): R('W', f'{k}: atverošās pēdiņas jābūt „ (…“ tikai beigās): {t[:70]}')
