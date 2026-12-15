@@ -627,6 +627,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 for m in re.finditer(r'(?:^|[.!?”]\s+)(?:Als|Wanneer|Toen|Omdat|Hoewel|Terwijl|Zodra|Nadat|Voordat) (?:ik|je|jij|hij|ze|zij|we|wij|jullie|u|het|men|er|de|mijn) [^,.!?;:—–]*[.!?]', t):
                     R('W', f'{k}: komats starp palīgteikumu un galveno teikumu („Als je komt, bel ik”): {m.group()[:70]}')
                 if re.search(r"[^\W\d_]’[^\W\d_]|(?:^|\s)[’‘][snt]\s", t): R('W', f"{k}: apostrofs jābūt ' (foto's, 's ochtends): {t[:70]}")
+                if '‘' in re.sub(r'“[^”]*”', '', t): R('W', f'{k}: ‘…’ ārpus “…” (jābūt “…”): {t[:70]}')
                 if re.search(r"(?:^|[\s(])'(?![snt]\s)[^']{1,60}'(?![^\W\d_])", t): R('W', f"{k}: '…' kā pēdiņas (jābūt “…”): {t[:70]}")
             if cfg.get('svsuf'):  # sv: V2 — pēc teikuma sākumā stāvoša apstākļa vajag inversiju („I går såg jag”, ne „I går jag såg”); perfekt + noteikts pagātnes laiks
                 for m in re.finditer(r'(?:^|[.!?»”]\s+|:\s+)((?:I går|I dag|I morgon|I kväll|I förrgår|Nu|Ofta|Därför|Ibland|Alltid|Aldrig|Efter det|Förra året|Förra veckan|I fjol|Snart|Redan|Här|Där|Tyvärr|Kanske|Plötsligt|Till slut|Först|Senare)\s+(?:jag|du|han|hon|vi|ni|de|det|man|den)\s+[a-zåäö]+)', t):
