@@ -20,7 +20,7 @@ Kartītes ir uzrakstītas latviski un apstiprinātas (`courses/es/cards/lv/`, 1 
 
 ## Ievade
 - `courses/es/cards/lv/k-NN.json` — savas daļas LV oriģināli (**tulko no tiem**).
-- **`courses/es/cards/paraugs-ro.json` — 4 gatavas rumāņu kartītes ar akcentiem (a1:21, a1:78, a1:542, a1:547): stila, formāta un akcentu paraugs. Izlasi pirms darba.** Šīs kartītes savos failos drīkst pārņemt tieši (a1:21, a1:78 — k-01; a1:542, a1:547 — k-04).
+- **`courses/es/cards/paraugs-ro.json` — 4 gatavas rumāņu kartītes ar akcentiem (a1:21, a1:78, a1:542, a1:547): stila, formāta un akcentu paraugs. Izlasi pirms darba.** Šīs kartītes savos failos drīkst pārņemt tieši (a1:21, a1:78 — k-01; a1:542, a1:547 — k-04); `gen_accents.py` pārraksta to akcentus, tāpēc pēc akcentu 1.–3. soļa ieliec `sectionAccents` no parauga atpakaļ.
 - `courses/es/cards/en/`, `cards/de/` — apstiprināti tulkojumi; drīkst skatīt nozīmei un tam, kurus vārdus iekrāsot. Tulko no LV, ne no EN/DE.
 - `data/ro/a1.js`, `data/ro/b1.js` (repo saknē) — vācu kursa rumāņu kartītes (`study`): stils, uzruna, termini.
 - `courses/es/lang/ro/vardi.tsv` — apstiprinātās RO glosas (`id level de es glosa avots`) laukam `translation`; `lang/ro/teikumi.tsv`, `lang/ro/verbi.tsv` — apstiprināti teikumi un darbības vārdu formas.
