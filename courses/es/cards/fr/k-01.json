@@ -1,0 +1,10975 @@
+[
+ {
+  "id": "a1:2",
+  "level": "A1",
+  "de": "Wasser",
+  "es": "el agua",
+  "type": "GENDER",
+  "translation": "eau",
+  "forms": [
+   "agua",
+   "aguas"
+  ],
+  "explanation": [
+   "Idée principale : le nom agua signifie eau. Il est féminin, mais au singulier on dit el agua, car le mot commence par un a- tonique. Cela facilite la prononciation.",
+   "L'adjectif reste au féminin : el agua fría, el agua está fría.",
+   "Au pluriel, l'article féminin revient : las aguas. Les autres déterminants sont également au féminin : esta agua, mucha agua."
+  ],
+  "examples": [
+   {
+    "es": "El agua está fría.",
+    "lv": "L'eau est froide."
+   },
+   {
+    "es": "¿Me das un vaso de agua?",
+    "lv": "Tu me donnes un verre d'eau ?"
+   },
+   {
+    "es": "Quiero un agua con gas.",
+    "lv": "Je voudrais une eau gazeuse."
+   },
+   {
+    "es": "Esta agua no se puede beber.",
+    "lv": "On ne peut pas boire cette eau."
+   },
+   {
+    "es": "Las aguas del lago son muy claras.",
+    "lv": "Les eaux du lac sont très limpides."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el aula",
+    "meaning": "salle de cours",
+    "example": "El aula está vacía. – La salle de cours est vide."
+   },
+   {
+    "word": "el hambre",
+    "meaning": "faim",
+    "example": "Tengo mucha hambre. – J'ai très faim."
+   },
+   {
+    "word": "el águila",
+    "meaning": "aigle",
+    "example": "El águila vuela alto. – L'aigle vole haut."
+   }
+  ],
+  "tip": [
+   "Retiens : el agua, mais agua fría et las aguas.",
+   "L'article el ne s'emploie que si le a- initial est tonique : el agua, el aula, mais la amiga."
+  ],
+  "important": [
+   "Le nom agua n'est pas masculin : ne dis pas el agua frío.",
+   "Avec les autres déterminants, emploie le féminin : esta agua, mucha agua, et non este agua."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el agua",
+      "agua"
+     ],
+     "purple": [
+      "eau"
+     ]
+    },
+    {
+     "blue": [
+      "el agua",
+      "agua"
+     ]
+    },
+    {
+     "blue": [
+      "aguas",
+      "agua"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "El agua",
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "L'eau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "d'eau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aguas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eaux"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el aula"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "salle de cours"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hambre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "faim"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el águila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aigle"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el agua",
+      "aguas",
+      "agua"
+     ]
+    },
+    {
+     "blue": [
+      "el aula",
+      "el agua",
+      "agua",
+      "aula"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el agua",
+      "agua"
+     ]
+    },
+    {
+     "blue": [
+      "agua"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:6",
+  "level": "A1",
+  "de": "klein",
+  "es": "pequeño",
+  "type": "DE",
+  "translation": "petit",
+  "forms": [
+   "pequeño",
+   "pequeña",
+   "pequeños",
+   "pequeñas"
+  ],
+  "explanation": [
+   "Idée principale : pequeño signifie petit par la taille, l'âge ou l'importance.",
+   "Formes : pequeño, pequeña, pequeños, pequeñas. L'adjectif s'accorde en genre et en nombre avec le nom : una casa pequeña.",
+   "Pour une personne, pequeño signifie souvent « jeune, enfant » : Cuando era pequeño… (quand j'étais petit…). Le petit frère se dit el hermano pequeño ou el hermano menor."
+  ],
+  "examples": [
+   {
+    "es": "Vivimos en un piso pequeño.",
+    "lv": "Nous habitons dans un petit appartement."
+   },
+   {
+    "es": "Mi hija es muy pequeña.",
+    "lv": "Ma fille est toute petite."
+   },
+   {
+    "es": "Cuando era pequeño, vivía en Valencia.",
+    "lv": "Quand j'étais petit, j'habitais à Valence."
+   },
+   {
+    "es": "Es mi hermano pequeño.",
+    "lv": "C'est mon petit frère."
+   },
+   {
+    "es": "Tengo un pequeño problema.",
+    "lv": "J'ai un petit problème."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poco",
+    "meaning": "peu (quantité)",
+    "example": "Tengo poco tiempo. – J'ai peu de temps."
+   },
+   {
+    "word": "menor",
+    "meaning": "plus petit ; plus jeune",
+    "example": "Mi hermana menor tiene diez años. – Ma sœur cadette a dix ans."
+   },
+   {
+    "word": "grande",
+    "meaning": "grand",
+    "example": "La cocina es grande. – La cuisine est grande."
+   }
+  ],
+  "tip": [
+   "Pour la taille, emploie pequeño ; pour la quantité, poco.",
+   "Diminutif affectueux en -ito : pequeño → pequeñito (tout petit)."
+  ],
+  "important": [
+   "Ne dis pas poco coche ; la forme correcte est : un coche pequeño.",
+   "Avant le nom, pequeño signifie souvent « petit, sans grande importance » : un pequeño problema."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pequeño"
+     ],
+     "purple": [
+      "petit"
+     ]
+    },
+    {
+     "blue": [
+      "pequeñas",
+      "pequeños",
+      "pequeña",
+      "pequeño"
+     ]
+    },
+    {
+     "blue": [
+      "pequeño",
+      "menor"
+     ],
+     "purple": [
+      "jeune",
+      "enfant"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "petit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "petite"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "petit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "petit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pequeño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "petit"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "peu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "menor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plus petit",
+       "plus jeune"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "grande"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grand"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pequeño",
+      "poco"
+     ]
+    },
+    {
+     "blue": [
+      "pequeño"
+     ],
+     "purple": [
+      "tout petit"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pequeño",
+      "poco"
+     ]
+    },
+    {
+     "blue": [
+      "pequeño"
+     ],
+     "purple": [
+      "petit"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:12",
+  "level": "A1",
+  "de": "an",
+  "es": "junto a",
+  "type": "DE",
+  "translation": "à côté de ; près de",
+  "forms": [
+   "junto a",
+   "junto al"
+  ],
+  "explanation": [
+   "Idée principale : l'expression junto a signifie « à côté de », tout près de quelque chose : junto a la ventana (près de la fenêtre).",
+   "Devant l'article el, la préposition a se contracte. On obtient junto al (a + el), comme dans junto al río.",
+   "Dans la langue courante, on emploie aussi al lado de (« à côté de ») et cerca de (« près de »). Pour situer quelque chose à l'intérieur ou sur une surface, on emploie la préposition en."
+  ],
+  "examples": [
+   {
+    "es": "La mesa está junto a la ventana.",
+    "lv": "La table est près de la fenêtre."
+   },
+   {
+    "es": "Vivimos junto al río.",
+    "lv": "Nous habitons au bord de la rivière."
+   },
+   {
+    "es": "Siéntate junto a mí.",
+    "lv": "Assieds-toi à côté de moi."
+   },
+   {
+    "es": "El banco está junto a la farmacia.",
+    "lv": "La banque est à côté de la pharmacie."
+   },
+   {
+    "es": "Te espero en la puerta.",
+    "lv": "Je t'attends à la porte."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "al lado de",
+    "meaning": "à côté de",
+    "example": "El bar está al lado del hotel. – Le bar est à côté de l'hôtel."
+   },
+   {
+    "word": "cerca de",
+    "meaning": "près de",
+    "example": "Vivo cerca de la playa. – J'habite près de la plage."
+   },
+   {
+    "word": "en",
+    "meaning": "dans ; sur ; à",
+    "example": "Estoy en la parada. – Je suis à l'arrêt."
+   }
+  ],
+  "tip": [
+   "Retiens ensemble : junto a et al lado de signifient « à côté de ».",
+   "Avec l'article el : junto al, al lado del."
+  ],
+  "important": [
+   "Sans la préposition a, junto signifie « ensemble » : Vivimos juntos — nous vivons ensemble.",
+   "Pour la porte, l'arrêt ou le lieu de travail, on emploie généralement la préposition en : en la puerta, en el trabajo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "junto a"
+     ],
+     "purple": [
+      "à côté de",
+      "près de"
+     ]
+    },
+    {
+     "blue": [
+      "junto al"
+     ]
+    },
+    {
+     "blue": [
+      "al lado de",
+      "cerca de",
+      "en"
+     ],
+     "purple": [
+      "à côté de",
+      "près de"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "junto a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "près de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "junto al"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "au bord de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "junto a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "à côté de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "junto a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "à côté de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "à la porte"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "al lado de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "à côté de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cerca de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "près de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dans",
+       "sur",
+       "à"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "al lado de",
+      "junto a"
+     ],
+     "purple": [
+      "à côté de"
+     ]
+    },
+    {
+     "blue": [
+      "junto al"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "ensemble"
+     ]
+    },
+    {
+     "blue": [
+      "en"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:14",
+  "level": "A1",
+  "de": "anfangen",
+  "es": "empezar",
+  "type": "IRREG",
+  "translation": "commencer",
+  "forms": [
+   "empezar",
+   "empiezo",
+   "empieza",
+   "empiezan",
+   "empecé",
+   "empezamos",
+   "empiece"
+  ],
+  "explanation": [
+   "Idée principale : empezar signifie commencer. Au presente, le e tonique devient ie : empiezo, empiezas, empieza, empiezan ; mais empezamos, empezáis.",
+   "Devant le e, le z devient c : à l'indefinido yo empecé, au subjuntivo que empiece. Les autres formes sont régulières : empezó, empezaba, empezaré, empezado.",
+   "Empezar a + infinitif signifie commencer à faire quelque chose : Empiezo a trabajar a las ocho."
+  ],
+  "examples": [
+   {
+    "es": "La clase empieza a las nueve.",
+    "lv": "Le cours commence à neuf heures."
+   },
+   {
+    "es": "Empiezo a trabajar mañana.",
+    "lv": "Je commence à travailler demain."
+   },
+   {
+    "es": "¿Cuándo empezamos?",
+    "lv": "Quand commençons-nous ?"
+   },
+   {
+    "es": "Ayer empecé un libro nuevo.",
+    "lv": "Hier, j'ai commencé un nouveau livre."
+   },
+   {
+    "es": "Ha empezado a llover.",
+    "lv": "Il a commencé à pleuvoir."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "comenzar",
+    "meaning": "commencer (un peu plus formel)",
+    "example": "La reunión comienza a las diez. – La réunion commence à dix heures."
+   },
+   {
+    "word": "terminar",
+    "meaning": "finir ; se terminer",
+    "example": "La película termina tarde. – Le film se termine tard."
+   },
+   {
+    "word": "empezar por",
+    "meaning": "commencer par",
+    "example": "Empezamos por la cocina. – Commençons par la cuisine."
+   }
+  ],
+  "tip": [
+   "Le e devient ie seulement dans la syllabe tonique : empiezo, mais empezamos.",
+   "Devant l'infinitif, emploie toujours la préposition a : empezar a estudiar."
+  ],
+  "important": [
+   "À la première personne de l'indefinido, écris empecé (avec c), et non empezé.",
+   "Ne dis pas empezar estudiar : il faut la préposition a, comme dans empezar a estudiar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "empezamos",
+      "empiezan",
+      "empiezo",
+      "empieza",
+      "empezar"
+     ],
+     "purple": [
+      "commencer"
+     ]
+    },
+    {
+     "blue": [
+      "empiece",
+      "empecé"
+     ]
+    },
+    {
+     "blue": [
+      "Empiezo",
+      "Empezar"
+     ],
+     "purple": [
+      "commencer à"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "empieza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "commence"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Empiezo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "commence"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empezamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "commençons"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empecé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ai commencé"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empezado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "a commencé"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "comenzar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "commencer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "terminar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "finir",
+       "se terminer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "empezar por"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "commencer par"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "empezamos",
+      "empiezo"
+     ]
+    },
+    {
+     "blue": [
+      "empezar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "empecé"
+     ]
+    },
+    {
+     "blue": [
+      "empezar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:17",
+  "level": "A1",
+  "de": "ab",
+  "es": "a partir de",
+  "type": "DE",
+  "translation": "à partir de ; de",
+  "forms": [
+   "a partir de",
+   "a partir del"
+  ],
+  "explanation": [
+   "Idée principale : l'expression a partir de signifie « à partir de » et indique un point de départ dans le temps ou dans une quantité : a partir del lunes (à partir de lundi).",
+   "Devant l'article el, la préposition de se contracte : a partir del, comme dans a partir del día cinco.",
+   "Pour dire simplement « de … à », on emploie de … a ou desde … hasta : de nueve a cinco, desde enero hasta marzo."
+  ],
+  "examples": [
+   {
+    "es": "A partir del lunes trabajo en casa.",
+    "lv": "À partir de lundi, je travaille chez moi."
+   },
+   {
+    "es": "La tienda abre a partir de las diez.",
+    "lv": "Le magasin ouvre à partir de dix heures."
+   },
+   {
+    "es": "A partir de ahora, hablamos en español.",
+    "lv": "À partir de maintenant, nous parlons espagnol."
+   },
+   {
+    "es": "Las entradas cuestan diez euros a partir de mayo.",
+    "lv": "Les billets coûtent dix euros à partir de mai."
+   },
+   {
+    "es": "Trabajo de nueve a cinco.",
+    "lv": "Je travaille de neuf à cinq heures."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "desde",
+    "meaning": "depuis ; de",
+    "example": "Vivo aquí desde 2020. – J'habite ici depuis 2020."
+   },
+   {
+    "word": "de … a",
+    "meaning": "de … à",
+    "example": "Abrimos de lunes a viernes. – Nous sommes ouverts du lundi au vendredi."
+   },
+   {
+    "word": "hasta",
+    "meaning": "jusqu'à",
+    "example": "Hasta mañana. – À demain."
+   }
+  ],
+  "tip": [
+   "Pour un point de départ futur, emploie a partir de ; pour un point de départ passé qui se prolonge jusqu'au présent, desde.",
+   "Retiens : a partir de ahora — à partir de maintenant."
+  ],
+  "important": [
+   "Dis Vivo aquí desde 2020, et non a partir de 2020, si l'action continue aujourd'hui.",
+   "Avec l'article el, dis a partir del lunes, et non a partir de el lunes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "a partir del",
+      "a partir de"
+     ],
+     "purple": [
+      "à partir de"
+     ]
+    },
+    {
+     "blue": [
+      "a partir del"
+     ]
+    },
+    {
+     "blue": [
+      "de … a",
+      "hasta",
+      "desde"
+     ],
+     "purple": [
+      "de … à"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "A partir del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "À partir de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "a partir de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "à partir de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "A partir de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "À partir de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "a partir de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "à partir de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de nueve a cinco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de neuf à cinq heures"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "desde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "depuis",
+       "de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de … a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "de … à"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hasta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jusqu'à"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a partir de",
+      "desde"
+     ]
+    },
+    {
+     "blue": [
+      "a partir de"
+     ],
+     "purple": [
+      "à partir de"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a partir de",
+      "desde"
+     ]
+    },
+    {
+     "blue": [
+      "a partir del",
+      "a partir de"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:18",
+  "level": "A1",
+  "de": "Abend",
+  "es": "la tarde",
+  "type": "USAGE",
+  "translation": "après-midi ; soir",
+  "forms": [
+   "tarde",
+   "tardes"
+  ],
+  "explanation": [
+   "Idée principale : la tarde désigne le moment entre midi et la tombée de la nuit — en français, l'après-midi et le début de la soirée. Quand il fait nuit, commence la noche.",
+   "On salue par buenas tardes (bonjour l'après-midi, bonsoir en début de soirée), puis buenas noches.",
+   "Sans article, tarde est un adverbe qui signifie tard : Llego tarde (je suis en retard)."
+  ],
+  "examples": [
+   {
+    "es": "Buenas tardes, ¿qué desea?",
+    "lv": "Bonjour, que désirez-vous ?"
+   },
+   {
+    "es": "Esta tarde voy al cine.",
+    "lv": "Cet après-midi, je vais au cinéma."
+   },
+   {
+    "es": "Trabajo por la tarde.",
+    "lv": "Je travaille l'après-midi."
+   },
+   {
+    "es": "El sábado por la noche salimos.",
+    "lv": "Samedi soir, nous sortons."
+   },
+   {
+    "es": "Perdona, llego tarde.",
+    "lv": "Pardonne-moi, je suis en retard."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la noche",
+    "meaning": "soir (après la tombée de la nuit) ; nuit",
+    "example": "Cenamos a las diez de la noche. – Nous dînons à dix heures du soir."
+   },
+   {
+    "word": "la mañana",
+    "meaning": "matin ; matinée",
+    "example": "Me levanto por la mañana. – Je me lève le matin."
+   },
+   {
+    "word": "tarde",
+    "meaning": "tard",
+    "example": "Es tarde. – Il est tard."
+   }
+  ],
+  "tip": [
+   "Tant qu'il fait jour, emploie tarde ; quand il fait nuit, noche.",
+   "Esta tarde signifie cet après-midi ou ce soir (avant la tombée de la nuit)."
+  ],
+  "important": [
+   "En Espagne, la tarde dure longtemps, souvent jusqu'à huit ou neuf heures du soir.",
+   "La tarde (nom) et l'adverbe tarde (tard) sont un même mot à deux sens."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la tarde",
+      "la noche",
+      "tarde",
+      "noche"
+     ],
+     "purple": [
+      "l'après-midi",
+      "soirée",
+      "nuit"
+     ]
+    },
+    {
+     "blue": [
+      "tardes"
+     ],
+     "purple": [
+      "bonjour",
+      "bonsoir"
+     ]
+    },
+    {
+     "blue": [
+      "Llego tarde"
+     ],
+     "purple": [
+      "tard",
+      "en retard"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tardes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bonjour"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Cet après-midi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la tarde",
+       "tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "l'après-midi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la noche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "soir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "en retard"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la noche"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "soir",
+       "nuit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mañana"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "matin",
+       "matinée"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tarde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tard"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tarde",
+      "noche"
+     ],
+     "purple": [
+      "nuit"
+     ]
+    },
+    {
+     "blue": [
+      "tarde"
+     ],
+     "purple": [
+      "après-midi",
+      "soir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la tarde",
+      "tarde"
+     ],
+     "purple": [
+      "soir"
+     ]
+    },
+    {
+     "blue": [
+      "La tarde",
+      "tarde"
+     ],
+     "purple": [
+      "tard"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:20",
+  "level": "A1",
+  "de": "abends",
+  "es": "por la tarde",
+  "type": "PORPARA",
+  "translation": "l'après-midi ; le soir",
+  "forms": [
+   "por la tarde",
+   "por la mañana",
+   "por la noche"
+  ],
+  "explanation": [
+   "Idée principale : l'expression por la tarde signifie l'après-midi ou le soir (tant qu'il fait jour). On indique le moment de la journée avec la préposition por : por la mañana, por la tarde, por la noche.",
+   "Pour une heure précise, on emploie la préposition de : a las seis de la tarde (à six heures du soir).",
+   "Esta tarde signifie cet après-midi ou ce soir, sans la préposition por."
+  ],
+  "examples": [
+   {
+    "es": "Estudio por la tarde.",
+    "lv": "J'étudie l'après-midi."
+   },
+   {
+    "es": "Por la tarde vamos al parque.",
+    "lv": "L'après-midi, nous allons au parc."
+   },
+   {
+    "es": "La reunión es a las cinco de la tarde.",
+    "lv": "La réunion est à cinq heures de l'après-midi."
+   },
+   {
+    "es": "¿Nos vemos esta tarde?",
+    "lv": "On se voit cet après-midi ?"
+   },
+   {
+    "es": "Los domingos por la tarde descanso.",
+    "lv": "Le dimanche après-midi, je me repose."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "por la mañana",
+    "meaning": "le matin",
+    "example": "Corro por la mañana. – Je cours le matin."
+   },
+   {
+    "word": "por la noche",
+    "meaning": "le soir ; la nuit",
+    "example": "Leo por la noche. – Je lis le soir."
+   },
+   {
+    "word": "a las … de la tarde",
+    "meaning": "à … heures de l'après-midi",
+    "example": "Llego a las cuatro de la tarde. – J'arrive à quatre heures de l'après-midi."
+   }
+  ],
+  "tip": [
+   "Pour le moment de la journée, emploie por la … ; pour l'heure, a las … de la …",
+   "Pour aujourd'hui, dis esta tarde, sans la préposition por."
+  ],
+  "important": [
+   "Ne dis pas en la tarde : en Espagne, la forme correcte est por la tarde.",
+   "Avec une heure précise, emploie la préposition de plutôt que por : a las ocho de la tarde."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por la mañana",
+      "por la noche",
+      "por la tarde"
+     ],
+     "purple": [
+      "l'après-midi",
+      "le soir"
+     ]
+    },
+    {
+     "purple": [
+      "six heures du soir"
+     ]
+    },
+    {
+     "purple": [
+      "cet après-midi",
+      "ce soir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por la tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "l'après-midi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por la tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "L'après-midi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de l'après-midi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cet après-midi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por la tarde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "après-midi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "por la mañana"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "le matin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "por la noche"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "le soir",
+       "la nuit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a las … de la tarde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "à … heures de l'après-midi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "por la tarde"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:21",
+  "level": "A1",
+  "de": "aber",
+  "es": "pero",
+  "type": "DE",
+  "translation": "mais",
+  "forms": [
+   "pero",
+   "sino"
+  ],
+  "explanation": [
+   "Idée principale : pero signifie « mais » — il ajoute une opposition ou une restriction : Es caro, pero bueno.",
+   "Si la première partie est négative et que la seconde la corrige (« non pas …, mais … »), on emploie sino : No es rojo, sino azul.",
+   "Avant pero, on met généralement une virgule."
+  ],
+  "examples": [
+   {
+    "es": "Es caro, pero muy bueno.",
+    "lv": "C'est cher, mais très bon."
+   },
+   {
+    "es": "Quiero ir, pero no tengo tiempo.",
+    "lv": "Je veux y aller, mais je n'ai pas le temps."
+   },
+   {
+    "es": "Hablo inglés, pero no muy bien.",
+    "lv": "Je parle anglais, mais pas très bien."
+   },
+   {
+    "es": "No es mi hermano, sino mi primo.",
+    "lv": "Ce n'est pas mon frère, mais mon cousin."
+   },
+   {
+    "es": "Pero ¿qué dices?",
+    "lv": "Mais qu'est-ce que tu dis ?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sino",
+    "meaning": "mais (non pas …, mais …)",
+    "example": "No vivo en Madrid, sino en Toledo. – Je n'habite pas à Madrid, mais à Tolède."
+   },
+   {
+    "word": "aunque",
+    "meaning": "bien que, même si",
+    "example": "Salgo aunque llueve. – Je sors bien qu'il pleuve."
+   },
+   {
+    "word": "sin embargo",
+    "meaning": "cependant",
+    "example": "Es difícil; sin embargo, es posible. – C'est difficile ; cependant, c'est possible."
+   }
+  ],
+  "tip": [
+   "S'il y a le mot no avant et que tu corriges quelque chose — sino ; dans les autres cas — pero.",
+   "Le français « mais » peut correspondre aux deux : vérifie si tu peux dire « non pas …, mais … »."
+  ],
+  "important": [
+   "Ne dis pas No es rojo, pero azul ; la forme correcte est : No es rojo, sino azul.",
+   "Pero peut aussi se placer en début de phrase pour exprimer la surprise : Pero ¿por qué?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pero"
+     ],
+     "purple": [
+      "mais"
+     ]
+    },
+    {
+     "blue": [
+      "sino"
+     ],
+     "purple": [
+      "mais"
+     ]
+    },
+    {
+     "blue": [
+      "pero"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mais"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mais"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aunque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bien que",
+       "même si"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sin embargo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cependant"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sino",
+      "pero"
+     ]
+    },
+    {
+     "purple": [
+      "mais"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pero",
+      "sino"
+     ]
+    },
+    {
+     "blue": [
+      "Pero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:25",
+  "level": "A1",
+  "de": "Album",
+  "es": "el álbum",
+  "type": "FORM",
+  "translation": "album",
+  "forms": [
+   "álbum",
+   "álbumes"
+  ],
+  "explanation": [
+   "Idée principale : el álbum signifie « album », qu'il s'agisse d'un album photo ou de musique.",
+   "Le pluriel est álbumes : on ajoute -es aux mots qui se terminent par une consonne.",
+   "L'accent tonique reste sur la même syllabe : ál-bum → ál-bu-mes, c'est pourquoi l'accent écrit reste au pluriel."
+  ],
+  "examples": [
+   {
+    "es": "Mira este álbum de fotos.",
+    "lv": "Regarde cet album photo."
+   },
+   {
+    "es": "El grupo ha sacado un álbum nuevo.",
+    "lv": "Le groupe a sorti un nouvel album."
+   },
+   {
+    "es": "Tengo muchos álbumes en casa.",
+    "lv": "J'ai beaucoup d'albums chez moi."
+   },
+   {
+    "es": "¿Te gusta su último álbum?",
+    "lv": "Tu aimes son dernier album ?"
+   },
+   {
+    "es": "Guardo los álbumes en el armario.",
+    "lv": "Je range les albums dans l'armoire."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la foto",
+    "meaning": "photo",
+    "example": "Esta foto es preciosa. – Cette photo est magnifique."
+   },
+   {
+    "word": "el disco",
+    "meaning": "disque ; enregistrement",
+    "example": "Compré un disco antiguo. – J'ai acheté un vieux disque."
+   },
+   {
+    "word": "la canción",
+    "meaning": "chanson",
+    "example": "Es mi canción favorita. – C'est ma chanson préférée."
+   }
+  ],
+  "tip": [
+   "Consonne finale → pluriel en -es : álbum → álbumes.",
+   "L'accent tonique ne change pas : ÁLbum, ÁLbumes."
+  ],
+  "important": [
+   "Ne dis pas álbums : la RAE recommande álbumes.",
+   "N'oublie pas l'accent écrit : álbum, et non album."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el álbum",
+      "álbum"
+     ],
+     "purple": [
+      "album"
+     ]
+    },
+    {
+     "blue": [
+      "álbumes"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "álbum"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "album"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "álbum"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "album"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "álbumes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "d'albums"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "álbum"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "album"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "álbumes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "albums"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la foto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "photo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el disco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "disque",
+       "enregistrement"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la canción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "chanson"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "álbumes",
+      "álbum"
+     ]
+    },
+    {
+     "blue": [
+      "ÁLbumes",
+      "ÁLbum"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "álbumes"
+     ]
+    },
+    {
+     "blue": [
+      "álbum"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:26",
+  "level": "A1",
+  "de": "also",
+  "es": "por lo tanto",
+  "type": "DE",
+  "translation": "donc ; par conséquent",
+  "forms": [
+   "por lo tanto",
+   "así que",
+   "entonces"
+  ],
+  "explanation": [
+   "Idée principale : l'expression por lo tanto signifie donc, par conséquent : elle introduit une conclusion. Elle est légèrement formelle.",
+   "À l'oral, on dit plutôt así que (donc) ou entonces (alors, donc) : Llueve, así que me quedo en casa.",
+   "On isole généralement por lo tanto par des virgules : Es tarde; por lo tanto, nos vamos."
+  ],
+  "examples": [
+   {
+    "es": "Estoy enfermo; por lo tanto, no voy a trabajar.",
+    "lv": "Je suis malade ; par conséquent, je ne vais pas travailler."
+   },
+   {
+    "es": "No tengo dinero, así que no salgo.",
+    "lv": "Je n'ai pas d'argent, donc je ne sors pas."
+   },
+   {
+    "es": "Entonces, ¿vienes o no?",
+    "lv": "Alors, tu viens ou non ?"
+   },
+   {
+    "es": "Hace frío, así que ponte el abrigo.",
+    "lv": "Il fait froid, alors mets ton manteau."
+   },
+   {
+    "es": "El tren sale a las ocho; por lo tanto, tenemos tiempo.",
+    "lv": "Le train part à huit heures ; nous avons donc le temps."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "así que",
+    "meaning": "donc",
+    "example": "Es tarde, así que me voy. – Il est tard, donc je m'en vais."
+   },
+   {
+    "word": "entonces",
+    "meaning": "alors ; donc",
+    "example": "Entonces, nos vemos mañana. – Alors, on se voit demain."
+   },
+   {
+    "word": "porque",
+    "meaning": "car ; parce que",
+    "example": "No salgo porque llueve. – Je ne sors pas parce qu'il pleut."
+   }
+  ],
+  "tip": [
+   "À l'oral, emploie así que ; à l'écrit, por lo tanto.",
+   "La conjonction porque indique la cause, por lo tanto indique la conséquence."
+  ],
+  "important": [
+   "Ne confonds pas por lo tanto (par conséquent) avec sin embargo (cependant).",
+   "Así que n'est pas une question : cette expression signifie « donc », et non « comment ça »."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por lo tanto"
+     ],
+     "purple": [
+      "donc",
+      "par conséquent"
+     ]
+    },
+    {
+     "blue": [
+      "entonces",
+      "así que"
+     ],
+     "purple": [
+      "donc",
+      "alors"
+     ]
+    },
+    {
+     "blue": [
+      "por lo tanto"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por lo tanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "par conséquent"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "así que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "donc"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Entonces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Alors"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "así que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "alors"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por lo tanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "donc"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "así que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "donc"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entonces"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "alors",
+       "donc"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "porque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "car",
+       "parce que"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por lo tanto",
+      "así que"
+     ]
+    },
+    {
+     "blue": [
+      "por lo tanto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "por lo tanto"
+     ],
+     "purple": [
+      "par conséquent",
+      "cependant"
+     ]
+    },
+    {
+     "blue": [
+      "Así que"
+     ],
+     "purple": [
+      "donc"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:28",
+  "level": "A1",
+  "de": "ankommen",
+  "es": "llegar",
+  "type": "PREP",
+  "translation": "arriver",
+  "forms": [
+   "llegar",
+   "llega",
+   "llegamos",
+   "llegué",
+   "llegue"
+  ],
+  "explanation": [
+   "Idée principale : llegar signifie arriver, parvenir à destination. On indique la destination avec la préposition a : Llegamos a Madrid.",
+   "Devant le e, le g devient gu : à l'indefinido yo llegué, au subjuntivo que llegue. Le verbe est par ailleurs régulier.",
+   "Llegar tarde signifie arriver en retard ; llegar a + infinitif signifie finir par réussir à faire quelque chose."
+  ],
+  "examples": [
+   {
+    "es": "El tren llega a las diez.",
+    "lv": "Le train arrive à dix heures."
+   },
+   {
+    "es": "Llegamos a Madrid por la noche.",
+    "lv": "Nous sommes arrivés à Madrid le soir."
+   },
+   {
+    "es": "Siempre llegas tarde.",
+    "lv": "Tu arrives toujours en retard."
+   },
+   {
+    "es": "Ayer llegué a casa muy tarde.",
+    "lv": "Hier, je suis rentré très tard."
+   },
+   {
+    "es": "Avísame cuando llegues.",
+    "lv": "Préviens-moi quand tu arriveras."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "venir",
+    "meaning": "venir (vers ici)",
+    "example": "¿Vienes a la fiesta? – Tu viens à la fête ?"
+   },
+   {
+    "word": "ir",
+    "meaning": "aller",
+    "example": "Voy a la playa. – Je vais à la plage."
+   },
+   {
+    "word": "salir",
+    "meaning": "sortir ; partir",
+    "example": "El avión sale a las seis. – L'avion décolle à six heures."
+   }
+  ],
+  "tip": [
+   "Pour la destination, emploie toujours la préposition a : llegar a casa, llegar al hotel.",
+   "Retiens l'orthographe : llegué, que llegue."
+  ],
+  "important": [
+   "Ne dis pas llegar en Madrid ; la forme correcte est : llegar a Madrid.",
+   "Après cuando, pour parler de l'avenir, on emploie le subjuntivo : cuando llegues."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Llegamos",
+      "llegar"
+     ],
+     "purple": [
+      "arriver",
+      "parvenir à destination"
+     ]
+    },
+    {
+     "blue": [
+      "llegué",
+      "llegue"
+     ]
+    },
+    {
+     "blue": [
+      "Llegar",
+      "llegar"
+     ],
+     "purple": [
+      "arriver en retard",
+      "finir par réussir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "llega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arrive"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llegamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sommes arrivés"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llegas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arrives"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llegué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suis rentré"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llegues"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arriveras"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "venir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "venir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aller"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "salir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sortir",
+       "partir"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "llegar"
+     ]
+    },
+    {
+     "blue": [
+      "llegué",
+      "llegue"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "llegar"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:30",
+  "level": "A1",
+  "de": "anziehen",
+  "es": "ponerse",
+  "type": "IRREG",
+  "translation": "mettre ; enfiler",
+  "forms": [
+   "ponerse",
+   "me pongo",
+   "ponte",
+   "me puse",
+   "se pone",
+   "puesto"
+  ],
+  "explanation": [
+   "Idée principale : ponerse signifie mettre sur soi, enfiler (un vêtement, un chapeau, des lunettes) : Me pongo el abrigo. Sans le pronom se, poner signifie poser ou mettre quelque chose quelque part.",
+   "Le verbe poner est irrégulier : yo pongo (les autres formes du presente sont régulières : pones, pone…), à l'indefinido puse, puso, pusieron ; au futuro pondré ; le participio est puesto ; à l'impératif ponte ; au subjuntivo que ponga.",
+   "Ponerse + adjectif signifie devenir (de façon temporaire) : ponerse nervioso, ponerse rojo."
+  ],
+  "examples": [
+   {
+    "es": "Me pongo la chaqueta y salgo.",
+    "lv": "Je mets ma veste et je sors."
+   },
+   {
+    "es": "Ponte el abrigo, hace frío.",
+    "lv": "Mets ton manteau, il fait froid."
+   },
+   {
+    "es": "Ayer me puse el vestido nuevo.",
+    "lv": "Hier, j'ai mis la nouvelle robe."
+   },
+   {
+    "es": "Mi hijo se pone nervioso antes de los exámenes.",
+    "lv": "Mon fils devient nerveux avant les examens."
+   },
+   {
+    "es": "¿Dónde pongo las llaves?",
+    "lv": "Où est-ce que je mets les clés ?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quitarse",
+    "meaning": "enlever (un vêtement)",
+    "example": "Quítate los zapatos. – Enlève tes chaussures."
+   },
+   {
+    "word": "vestirse",
+    "meaning": "s'habiller",
+    "example": "Me visto en cinco minutos. – Je m'habille en cinq minutes."
+   },
+   {
+    "word": "llevar",
+    "meaning": "porter (un vêtement)",
+    "example": "Hoy llevo vaqueros. – Aujourd'hui, je porte un jean."
+   }
+  ],
+  "tip": [
+   "Pour les vêtements, on n'emploie pas le possessif : Me pongo la chaqueta, et non mi chaqueta.",
+   "Retiens ces trois verbes : ponerse (mettre), llevar (porter), quitarse (enlever)."
+  ],
+  "important": [
+   "Dis Yo pongo, et non yo pono ; puse, et non poní.",
+   "Sans le pronom se, le sens change : Pongo la mesa — je mets la table."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Me pongo",
+      "ponerse"
+     ],
+     "purple": [
+      "mettre sur soi",
+      "enfiler",
+      "poser"
+     ]
+    },
+    {
+     "blue": [
+      "puesto",
+      "ponte"
+     ]
+    },
+    {
+     "blue": [
+      "Ponerse",
+      "ponerse"
+     ],
+     "purple": [
+      "devenir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Me pongo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mets"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ponte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mets"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "me puse"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ai mis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se pone"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "devient"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pongo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mets"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quitarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "enlever"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vestirse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "s'habiller"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llevar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "porter"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Me pongo"
+     ]
+    },
+    {
+     "blue": [
+      "quitarse",
+      "ponerse",
+      "llevar"
+     ],
+     "purple": [
+      "mettre",
+      "porter",
+      "enlever"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "purple": [
+      "mets la table"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:48",
+  "level": "A1",
+  "de": "auch",
+  "es": "también",
+  "type": "DE",
+  "translation": "aussi",
+  "forms": [
+   "también",
+   "tampoco"
+  ],
+  "explanation": [
+   "Idée principale : también signifie aussi et permet d'approuver une affirmation : Yo también.",
+   "Dans une phrase négative, on emploie tampoco (non plus) : —No me gusta. —A mí tampoco.",
+   "L'adverbe también se place généralement avant le verbe ou en fin de phrase : Ana también viene / Ana viene también."
+  ],
+  "examples": [
+   {
+    "es": "Yo también hablo inglés.",
+    "lv": "Moi aussi, je parle anglais."
+   },
+   {
+    "es": "—Tengo hambre. —Yo también.",
+    "lv": "— J'ai faim. — Moi aussi."
+   },
+   {
+    "es": "Mi hermana viene también.",
+    "lv": "Ma sœur vient aussi."
+   },
+   {
+    "es": "—No tengo tiempo. —Yo tampoco.",
+    "lv": "— Je n'ai pas le temps. — Moi non plus."
+   },
+   {
+    "es": "También quiero un café, por favor.",
+    "lv": "Je voudrais aussi un café, s'il vous plaît."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tampoco",
+    "meaning": "non plus",
+    "example": "Yo tampoco lo sé. – Moi non plus, je ne le sais pas."
+   },
+   {
+    "word": "además",
+    "meaning": "de plus",
+    "example": "Es barato y, además, bueno. – C'est bon marché et, de plus, c'est bon."
+   },
+   {
+    "word": "incluso",
+    "meaning": "même",
+    "example": "Incluso mi abuela usa el móvil. – Même ma grand-mère utilise un portable."
+   }
+  ],
+  "tip": [
+   "Pour une affirmation, emploie también ; pour une négation, tampoco.",
+   "Avec gustar : A mí también / A mí tampoco."
+  ],
+  "important": [
+   "Ne dis pas Yo también no ; la forme correcte est : Yo tampoco.",
+   "Si tampoco précède le verbe, le mot no est inutile : Yo tampoco voy."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "también"
+     ],
+     "purple": [
+      "aussi"
+     ]
+    },
+    {
+     "blue": [
+      "tampoco"
+     ],
+     "purple": [
+      "non plus"
+     ]
+    },
+    {
+     "blue": [
+      "también"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "también"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aussi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "también"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aussi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "también"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aussi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tampoco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "non plus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "También"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aussi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tampoco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "non plus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "además"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "de plus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "incluso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "même"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tampoco",
+      "también"
+     ]
+    },
+    {
+     "blue": [
+      "tampoco",
+      "también"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tampoco",
+      "también"
+     ]
+    },
+    {
+     "blue": [
+      "tampoco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:49",
+  "level": "A1",
+  "de": "auf",
+  "es": "sobre",
+  "type": "DE",
+  "translation": "sur ; au-dessus de ; à propos de ; vers",
+  "forms": [
+   "sobre",
+   "encima de",
+   "en"
+  ],
+  "explanation": [
+   "Idée principale : sobre signifie « sur, au-dessus de » : quelque chose se trouve sur une surface ou au-dessus d'elle, comme dans sobre la mesa.",
+   "Dans la langue courante, on emploie le plus souvent la préposition en pour dire que quelque chose se trouve sur une surface : El libro está en la mesa. Encima de insiste sur le fait d'être juste au-dessus.",
+   "Sobre signifie également « sur, à propos de » (sujet) et « vers » (heure approximative) : un libro sobre España, sobre las ocho."
+  ],
+  "examples": [
+   {
+    "es": "Las llaves están sobre la mesa.",
+    "lv": "Les clés sont sur la table."
+   },
+   {
+    "es": "El gato duerme encima del sofá.",
+    "lv": "Le chat dort sur le canapé."
+   },
+   {
+    "es": "Hay un cuadro en la pared.",
+    "lv": "Il y a un tableau au mur."
+   },
+   {
+    "es": "Es un libro sobre la historia de España.",
+    "lv": "C'est un livre sur l'histoire de l'Espagne."
+   },
+   {
+    "es": "Llegamos sobre las ocho.",
+    "lv": "Nous arrivons vers huit heures."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "en",
+    "meaning": "sur ; dans ; à",
+    "example": "El vaso está en la mesa. – Le verre est sur la table."
+   },
+   {
+    "word": "encima de",
+    "meaning": "au-dessus de ; sur",
+    "example": "Pon la caja encima de la silla. – Pose la boîte sur la chaise."
+   },
+   {
+    "word": "debajo de",
+    "meaning": "sous",
+    "example": "El perro está debajo de la mesa. – Le chien est sous la table."
+   }
+  ],
+  "tip": [
+   "Si tu hésites, emploie la préposition en : en la mesa, en la pared.",
+   "Sobre + heure signifie « vers » : sobre las diez."
+  ],
+  "important": [
+   "La préposition en signifie aussi bien « sur » que « dans » : en la caja — dans la boîte, en la mesa — sur la table.",
+   "Hablar sobre algo et hablar de algo signifient tous deux parler de quelque chose."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sobre"
+     ],
+     "purple": [
+      "sur une surface",
+      "au-dessus d'elle"
+     ]
+    },
+    {
+     "blue": [
+      "Encima de",
+      "en"
+     ],
+     "purple": [
+      "sur une surface"
+     ]
+    },
+    {
+     "blue": [
+      "Sobre",
+      "sobre"
+     ],
+     "purple": [
+      "à propos de",
+      "vers"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sobre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sur la table"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encima del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sur le canapé"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "au mur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sur l'histoire"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vers"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "en"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sur",
+       "dans",
+       "à"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encima de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "au-dessus de",
+       "sur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "debajo de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sous"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en"
+     ]
+    },
+    {
+     "blue": [
+      "Sobre",
+      "sobre"
+     ],
+     "purple": [
+      "vers"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en la"
+     ],
+     "purple": [
+      "dans la boîte",
+      "sur la table"
+     ]
+    },
+    {
+     "blue": [
+      "sobre"
+     ],
+     "purple": [
+      "parler de"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:52",
+  "level": "A1",
+  "de": "aufstehen",
+  "es": "levantarse",
+  "type": "REFL",
+  "translation": "se lever",
+  "forms": [
+   "levantarse",
+   "me levanto",
+   "levántate",
+   "se levanta",
+   "levantar",
+   "levanta"
+  ],
+  "explanation": [
+   "Idée principale : levantarse signifie se lever, d'un lit ou d'une chaise. Avec le pronom se, l'action porte sur soi-même.",
+   "Sans le pronom se, levantar signifie lever quelque chose : levantar la mano (lever la main).",
+   "Formes régulières : me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan ; à l'impératif levántate."
+  ],
+  "examples": [
+   {
+    "es": "Me levanto a las siete.",
+    "lv": "Je me lève à sept heures."
+   },
+   {
+    "es": "¿A qué hora te levantas?",
+    "lv": "À quelle heure te lèves-tu ?"
+   },
+   {
+    "es": "Levántate, ya es tarde.",
+    "lv": "Lève-toi, il est déjà tard."
+   },
+   {
+    "es": "Los domingos nos levantamos tarde.",
+    "lv": "Le dimanche, nous nous levons tard."
+   },
+   {
+    "es": "Levanta la mano si sabes la respuesta.",
+    "lv": "Lève la main si tu connais la réponse."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "despertarse",
+    "meaning": "se réveiller",
+    "example": "Me despierto a las seis. – Je me réveille à six heures."
+   },
+   {
+    "word": "acostarse",
+    "meaning": "se coucher",
+    "example": "Me acuesto a las once. – Je me couche à onze heures."
+   },
+   {
+    "word": "levantar",
+    "meaning": "soulever ; lever",
+    "example": "No puedo levantar la maleta. – Je ne peux pas soulever la valise."
+   }
+  ],
+  "tip": [
+   "Comme en français, levantarse est un verbe pronominal : se lever.",
+   "Ordre des actions du matin : despertarse → levantarse → ducharse."
+  ],
+  "important": [
+   "Ne dis pas Levanto a las siete ; la forme correcte est : Me levanto a las siete.",
+   "La forme du pronom se dépend de la personne : me, te, se, nos, os, se."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "levantarse"
+     ],
+     "purple": [
+      "se lever"
+     ]
+    },
+    {
+     "blue": [
+      "levantar"
+     ],
+     "purple": [
+      "lever la main"
+     ]
+    },
+    {
+     "blue": [
+      "se levanta",
+      "me levanto",
+      "levántate",
+      "levanta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Me levanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "me lève"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "te levantas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "te lèves"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Levántate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lève-toi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nos levantamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nous levons"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Levanta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lève"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "despertarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "se réveiller"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "acostarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "se coucher"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "levantar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "soulever",
+       "lever"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "levantarse"
+     ]
+    },
+    {
+     "blue": [
+      "despertarse",
+      "levantarse"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me levanto"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:57",
+  "level": "A1",
+  "de": "aus",
+  "es": "de",
+  "type": "DE",
+  "translation": "de ; hors de",
+  "forms": [
+   "de",
+   "del",
+   "desde"
+  ],
+  "explanation": [
+   "Idée principale : la préposition de indique l'origine ou la provenance : Soy de Riga, Salgo de casa.",
+   "Devant l'article el, la préposition de se contracte : del (de + el), comme dans Vengo del trabajo. Il n'y a pas de contraction avec les articles la, los, las.",
+   "La préposition de indique aussi l'appartenance ou la matière : el coche de Ana (la voiture d'Ana), una mesa de madera (une table en bois)."
+  ],
+  "examples": [
+   {
+    "es": "Soy de Letonia.",
+    "lv": "Je suis de Lettonie."
+   },
+   {
+    "es": "Salgo de casa a las ocho.",
+    "lv": "Je sors de chez moi à huit heures."
+   },
+   {
+    "es": "Vengo del supermercado.",
+    "lv": "Je viens du supermarché."
+   },
+   {
+    "es": "Saca el móvil de la bolsa.",
+    "lv": "Sors le portable du sac."
+   },
+   {
+    "es": "Es el libro de mi hermano.",
+    "lv": "C'est le livre de mon frère."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "desde",
+    "meaning": "de (point de départ) ; depuis",
+    "example": "Te llamo desde el tren. – Je t'appelle depuis le train."
+   },
+   {
+    "word": "a",
+    "meaning": "à (destination)",
+    "example": "Voy a casa. – Je rentre chez moi."
+   },
+   {
+    "word": "en",
+    "meaning": "dans ; à",
+    "example": "Estoy en casa. – Je suis chez moi."
+   }
+  ],
+  "tip": [
+   "Pour la provenance, emploie la préposition de ; pour la destination, la préposition a ; pour le lieu, la préposition en.",
+   "Comme en français, il y a contraction : de + el = del, a + el = al."
+  ],
+  "important": [
+   "Ne dis pas de el trabajo ; la forme correcte est : del trabajo.",
+   "Pas de contraction devant un nom propre commençant par El (El Salvador) : de El Salvador."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "de"
+     ]
+    },
+    {
+     "blue": [
+      "del"
+     ]
+    },
+    {
+     "blue": [
+      "de Ana",
+      "de madera"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de Lettonie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de chez moi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "du supermarché"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "du sac"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de mon frère"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "desde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "de",
+       "depuis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "à"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dans",
+       "à"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "en",
+      "a"
+     ]
+    },
+    {
+     "blue": [
+      "del"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "del",
+      "de"
+     ]
+    },
+    {
+     "blue": [
+      "de El"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:68",
+  "level": "A1",
+  "de": "baden",
+  "es": "bañarse",
+  "type": "REFL",
+  "translation": "se baigner ; prendre un bain",
+  "forms": [
+   "bañarse",
+   "bañar",
+   "nos bañamos",
+   "me baño",
+   "te bañas",
+   "baña"
+  ],
+  "explanation": [
+   "Idée principale : bañarse signifie se baigner (dans la mer, à la piscine) ou prendre un bain. Avec le pronom se, on fait l'action sur soi-même.",
+   "Sans le pronom se, bañar signifie donner un bain à quelqu'un d'autre : Baño al bebé.",
+   "Formes régulières : me baño, te bañas, se baña, nos bañamos, os bañáis, se bañan."
+  ],
+  "examples": [
+   {
+    "es": "En verano nos bañamos en el mar.",
+    "lv": "En été, nous nous baignons dans la mer."
+   },
+   {
+    "es": "¿Te bañas o te duchas?",
+    "lv": "Tu prends un bain ou une douche ?"
+   },
+   {
+    "es": "Me baño en la piscina todos los días.",
+    "lv": "Je me baigne dans la piscine tous les jours."
+   },
+   {
+    "es": "Ana baña al niño por la noche.",
+    "lv": "Ana donne un bain à l'enfant le soir."
+   },
+   {
+    "es": "Aquí está prohibido bañarse.",
+    "lv": "Il est interdit de se baigner ici."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "nadar",
+    "meaning": "nager (sport)",
+    "example": "Sé nadar muy bien. – Je sais très bien nager."
+   },
+   {
+    "word": "ducharse",
+    "meaning": "prendre une douche",
+    "example": "Me ducho por la mañana. – Je prends une douche le matin."
+   },
+   {
+    "word": "lavarse",
+    "meaning": "se laver",
+    "example": "Lávate las manos. – Lave-toi les mains."
+   }
+  ],
+  "tip": [
+   "Pour se détendre dans l'eau, emploie bañarse ; pour la capacité à nager, nadar.",
+   "Avec le pronom se, l'action porte sur soi ; sans lui, sur quelqu'un d'autre."
+  ],
+  "important": [
+   "Dans Baño al bebé, on emploie la préposition a devant une personne.",
+   "El baño désigne aussi la salle de bains ou les toilettes : ¿Dónde está el baño?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bañarse"
+     ],
+     "purple": [
+      "se baigner",
+      "prendre un bain"
+     ]
+    },
+    {
+     "blue": [
+      "bañar"
+     ],
+     "purple": [
+      "donner un bain"
+     ]
+    },
+    {
+     "blue": [
+      "nos bañamos",
+      "te bañas",
+      "me baño",
+      "baña"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "nos bañamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nous baignons"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Te bañas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prends un bain"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me baño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "me baigne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "baña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "donne un bain"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bañarse"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se baigner"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "nadar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nager"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ducharse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prendre une douche"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lavarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "se laver"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "bañarse",
+      "nadar"
+     ],
+     "purple": [
+      "nager"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {},
+    {
+     "purple": [
+      "salle de bains",
+      "toilettes"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:77",
+  "level": "A1",
+  "de": "beginnen",
+  "es": "comenzar",
+  "type": "IRREG",
+  "translation": "commencer",
+  "forms": [
+   "comenzar",
+   "comienza",
+   "comienzo",
+   "comencé",
+   "comenzamos",
+   "comience"
+  ],
+  "explanation": [
+   "Idée principale : comenzar signifie commencer, comme empezar, mais dans un registre un peu plus formel.",
+   "Au presente, le e tonique devient ie : comienzo, comienzas, comienza, comienzan ; mais comenzamos, comenzáis. Devant le e, le z devient c : comencé, que comience.",
+   "Comenzar a + infinitif signifie commencer à faire quelque chose : Comenzó a llover."
+  ],
+  "examples": [
+   {
+    "es": "El concierto comienza a las nueve.",
+    "lv": "Le concert commence à neuf heures."
+   },
+   {
+    "es": "Comienzo el curso en septiembre.",
+    "lv": "Je commence le cours en septembre."
+   },
+   {
+    "es": "Comenzamos la reunión ahora.",
+    "lv": "Nous commençons la réunion maintenant."
+   },
+   {
+    "es": "Ayer comencé a leer este libro.",
+    "lv": "Hier, j'ai commencé à lire ce livre."
+   },
+   {
+    "es": "Comenzó a llover por la tarde.",
+    "lv": "Il a commencé à pleuvoir l'après-midi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "empezar",
+    "meaning": "commencer (plus fréquent à l'oral)",
+    "example": "¿Empezamos? – On commence ?"
+   },
+   {
+    "word": "iniciar",
+    "meaning": "lancer ; commencer (officiel)",
+    "example": "La empresa inicia un proyecto. – L'entreprise lance un projet."
+   },
+   {
+    "word": "acabar",
+    "meaning": "finir",
+    "example": "Acabo a las cinco. – Je finis à cinq heures."
+   }
+  ],
+  "tip": [
+   "Les verbes comenzar et empezar se conjuguent de la même façon : comienzo / empiezo, comencé / empecé.",
+   "Devant l'infinitif, emploie toujours la préposition a : comenzar a trabajar."
+  ],
+  "important": [
+   "Écris comencé, et non comenzé.",
+   "Ne dis pas comenzar trabajar : il faut la préposition a."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comenzar",
+      "empezar"
+     ],
+     "purple": [
+      "commencer"
+     ]
+    },
+    {
+     "blue": [
+      "comenzamos",
+      "comienzo",
+      "comience",
+      "comienza",
+      "comencé"
+     ]
+    },
+    {
+     "blue": [
+      "Comenzar"
+     ],
+     "purple": [
+      "commencer à"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "comienza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "commence"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Comienzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "commence"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Comenzamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "commençons"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comencé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ai commencé"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Comenzó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "a commencé"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "empezar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "commencer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "iniciar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lancer",
+       "commencer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "acabar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "finir"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comienzo",
+      "comenzar",
+      "empezar",
+      "comencé"
+     ]
+    },
+    {
+     "blue": [
+      "comenzar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "comencé"
+     ]
+    },
+    {
+     "blue": [
+      "comenzar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:78",
+  "level": "A1",
+  "de": "bei",
+  "es": "en casa de • cerca de",
+  "type": "DE",
+  "translation": "chez ; près de",
+  "forms": [
+   "en casa de",
+   "cerca de",
+   "cerca del"
+  ],
+  "explanation": [
+   "Idée principale : « chez quelqu'un » se dit en espagnol en casa de : Estoy en casa de mis padres. « Près de quelque chose » se dit cerca de : cerca de la estación.",
+   "Aller chez le médecin ou chez le coiffeur se dit ir al médico, ir a la peluquería ; être chez le médecin se dit estar en el médico.",
+   "Cerca de + el se contracte en cerca del : cerca del centro."
+  ],
+  "examples": [
+   {
+    "es": "Esta noche duermo en casa de Ana.",
+    "lv": "Cette nuit, je dors chez Ana."
+   },
+   {
+    "es": "Vivimos cerca de la estación.",
+    "lv": "Nous habitons près de la gare."
+   },
+   {
+    "es": "El hotel está cerca del centro.",
+    "lv": "L'hôtel est près du centre."
+   },
+   {
+    "es": "Mañana voy al médico.",
+    "lv": "Demain, je vais chez le médecin."
+   },
+   {
+    "es": "Trabajo en una empresa alemana.",
+    "lv": "Je travaille dans une entreprise allemande."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "junto a",
+    "meaning": "juste à côté de",
+    "example": "Siéntate junto a la ventana. – Assieds-toi juste à côté de la fenêtre."
+   },
+   {
+    "word": "al lado de",
+    "meaning": "à côté de",
+    "example": "La farmacia está al lado del banco. – La pharmacie est à côté de la banque."
+   },
+   {
+    "word": "lejos de",
+    "meaning": "loin de",
+    "example": "Vivo lejos del trabajo. – J'habite loin du travail."
+   }
+  ],
+  "tip": [
+   "Chez une personne — en casa de ; à proximité — cerca de.",
+   "Aller chez le médecin — ir al médico."
+  ],
+  "important": [
+   "Ne dis pas cerca Ana si tu veux dire « chez Ana » ; la forme correcte est : en casa de Ana.",
+   "Cerca de signifie « près de », et non « juste à côté » : pour cela, on emploie junto a."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "chez",
+      "Près de"
+     ]
+    },
+    {
+     "blue": [
+      "ir al médico",
+      "ir a la peluquería",
+      "estar en el médico"
+     ],
+     "purple": [
+      "chez le médecin",
+      "chez le coiffeur"
+     ]
+    },
+    {
+     "blue": [
+      "Cerca de",
+      "cerca del"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en casa de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "chez"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "près de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "près du"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {
+      "purple": [
+       "chez le médecin"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {
+      "purple": [
+       "dans une entreprise"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "junto a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "juste à côté de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "al lado de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "à côté de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lejos de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "loin de"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "Chez",
+      "à proximité"
+     ]
+    },
+    {
+     "blue": [
+      "ir al médico"
+     ],
+     "purple": [
+      "chez le médecin"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en casa de"
+     ],
+     "purple": [
+      "chez"
+     ]
+    },
+    {
+     "blue": [
+      "Cerca de",
+      "junto a"
+     ],
+     "purple": [
+      "près de",
+      "juste à côté"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:85",
+  "level": "A1",
+  "de": "besser",
+  "es": "mejor",
+  "type": "FORM",
+  "translation": "meilleur ; mieux",
+  "forms": [
+   "mejor",
+   "mejores",
+   "el mejor"
+  ],
+  "explanation": [
+   "Idée principale : mejor signifie meilleur (comparatif de bueno) ou mieux (comparatif de bien). C'est une forme irrégulière.",
+   "Mejor ne varie pas en genre, mais seulement en nombre : mejor, mejores. Le superlatif se forme avec l'article : el mejor, la mejor, los mejores (le meilleur).",
+   "On compare avec la conjonction que : Este es mejor que el otro."
+  ],
+  "examples": [
+   {
+    "es": "Este café es mejor que el otro.",
+    "lv": "Ce café est meilleur que l'autre."
+   },
+   {
+    "es": "Hoy me siento mejor.",
+    "lv": "Aujourd'hui, je me sens mieux."
+   },
+   {
+    "es": "Es la mejor película del año.",
+    "lv": "C'est le meilleur film de l'année."
+   },
+   {
+    "es": "Mis mejores amigos viven en Sevilla.",
+    "lv": "Mes meilleurs amis habitent à Séville."
+   },
+   {
+    "es": "Mejor vamos mañana.",
+    "lv": "Il vaut mieux y aller demain."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "peor",
+    "meaning": "pire ; moins bien",
+    "example": "El tiempo está peor que ayer. – Il fait moins beau qu'hier."
+   },
+   {
+    "word": "bueno",
+    "meaning": "bon",
+    "example": "Es un buen libro. – C'est un bon livre."
+   },
+   {
+    "word": "más",
+    "meaning": "plus ; davantage",
+    "example": "Es más grande que mi casa. – C'est plus grand que ma maison."
+   }
+  ],
+  "tip": [
+   "Les formes bueno / bien deviennent mejor ; malo / mal deviennent peor.",
+   "Pour comparer, emploie la conjonction que : mejor que tú."
+  ],
+  "important": [
+   "Ne dis pas más bueno pour parler de qualité ; la forme correcte est : mejor.",
+   "Mejor ne varie pas en genre : el mejor amigo, la mejor amiga."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bueno",
+      "mejor"
+     ],
+     "purple": [
+      "meilleur",
+      "mieux"
+     ]
+    },
+    {
+     "blue": [
+      "el mejor",
+      "mejores",
+      "Mejor",
+      "mejor"
+     ],
+     "purple": [
+      "le meilleur"
+     ]
+    },
+    {
+     "blue": [
+      "mejor"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mejor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "meilleur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mejor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mieux"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mejor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "meilleur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mejores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "meilleurs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Mejor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mieux"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "peor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pire",
+       "moins bien"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bueno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bon"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "más"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plus",
+       "davantage"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "bueno",
+      "mejor",
+      "peor"
+     ]
+    },
+    {
+     "blue": [
+      "mejor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "bueno",
+      "mejor",
+      "más"
+     ]
+    },
+    {
+     "blue": [
+      "el mejor",
+      "Mejor",
+      "mejor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:87",
+  "level": "A1",
+  "de": "Besuch",
+  "es": "la visita",
+  "type": "DE",
+  "translation": "visite ; visiteur",
+  "forms": [
+   "visita"
+  ],
+  "explanation": [
+   "Idée principale : la visita signifie visite : una visita al museo. Le nom peut désigner aussi les visiteurs : Tenemos visita (nous avons de la visite).",
+   "Hacer una visita signifie rendre visite : Hacemos una visita a los abuelos.",
+   "Une visite avec un guide se dit una visita guiada."
+  ],
+  "examples": [
+   {
+    "es": "Gracias por la visita.",
+    "lv": "Merci pour ta visite."
+   },
+   {
+    "es": "Esta tarde tenemos visita.",
+    "lv": "Cet après-midi, nous avons de la visite."
+   },
+   {
+    "es": "Mañana hacemos una visita a mi tía.",
+    "lv": "Demain, nous rendons visite à ma tante."
+   },
+   {
+    "es": "La visita al museo dura dos horas.",
+    "lv": "La visite du musée dure deux heures."
+   },
+   {
+    "es": "Hay una visita guiada a las once.",
+    "lv": "Il y a une visite guidée à onze heures."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "visitar",
+    "meaning": "visiter ; rendre visite",
+    "example": "Visito a mis padres. – Je rends visite à mes parents."
+   },
+   {
+    "word": "el invitado",
+    "meaning": "invité",
+    "example": "Los invitados llegan a las ocho. – Les invités arrivent à huit heures."
+   },
+   {
+    "word": "la excursión",
+    "meaning": "excursion ; sortie",
+    "example": "Mañana vamos de excursión. – Demain, nous partons en excursion."
+   }
+  ],
+  "tip": [
+   "Tener visita signifie avoir de la visite (au singulier, sans article).",
+   "Hacer una visita a + personne signifie rendre visite à quelqu'un."
+  ],
+  "important": [
+   "Un rendez-vous chez le médecin se dit la cita (rendez-vous), et non la visita.",
+   "Devant une personne, on emploie la préposition a : una visita a mi abuela."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la visita",
+      "visita"
+     ],
+     "purple": [
+      "visite",
+      "visiteurs"
+     ]
+    },
+    {
+     "blue": [
+      "visita"
+     ],
+     "purple": [
+      "rendre visite"
+     ]
+    },
+    {
+     "blue": [
+      "visita"
+     ],
+     "purple": [
+      "visite avec un guide"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la visita",
+       "visita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "visite"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de la visite"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rendons visite à"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La visita",
+       "visita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "visite"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "visite guidée"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "visitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "visiter",
+       "rendre visite"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el invitado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "invité"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la excursión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "excursion",
+       "sortie"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "visita"
+     ],
+     "purple": [
+      "avoir de la visite"
+     ]
+    },
+    {
+     "blue": [
+      "visita"
+     ],
+     "purple": [
+      "rendre visite"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la visita",
+      "visita"
+     ]
+    },
+    {
+     "blue": [
+      "visita"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:89",
+  "level": "A1",
+  "de": "besuchen",
+  "es": "visitar",
+  "type": "DE",
+  "translation": "rendre visite à ; visiter",
+  "forms": [
+   "visitar",
+   "visito",
+   "visitamos",
+   "visité"
+  ],
+  "explanation": [
+   "Idée principale : visitar signifie visiter un lieu ou rendre visite à une personne : visitar Madrid, visitar a un amigo.",
+   "Pour une personne, emploie la préposition a : Visito a mi abuela. Devant un lieu, on ne l'emploie pas : Visitamos el museo.",
+   "Le verbe est régulier : visito, visité, visitaba, visitaré."
+  ],
+  "examples": [
+   {
+    "es": "Este verano visitamos Granada.",
+    "lv": "Cet été, nous avons visité Grenade."
+   },
+   {
+    "es": "Los domingos visito a mis padres.",
+    "lv": "Le dimanche, je rends visite à mes parents."
+   },
+   {
+    "es": "¿Has visitado el Museo del Prado?",
+    "lv": "Tu as visité le musée du Prado ?"
+   },
+   {
+    "es": "Quiero visitar a mi amigo en el hospital.",
+    "lv": "Je veux rendre visite à mon ami à l'hôpital."
+   },
+   {
+    "es": "Muchos turistas visitan la ciudad.",
+    "lv": "Beaucoup de touristes visitent la ville."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ver",
+    "meaning": "voir ; rencontrer",
+    "example": "Voy a ver a mi abuela. – Je vais voir ma grand-mère."
+   },
+   {
+    "word": "conocer",
+    "meaning": "connaître ; découvrir",
+    "example": "Quiero conocer Andalucía. – Je voudrais découvrir l'Andalousie."
+   },
+   {
+    "word": "ir a",
+    "meaning": "aller à",
+    "example": "Vamos al museo. – Nous allons au musée."
+   }
+  ],
+  "tip": [
+   "Pour une personne, emploie visitar a ; pour un lieu, le verbe visitar sans la préposition a.",
+   "À l'oral, on dit souvent ir a ver a alguien — aller voir quelqu'un."
+  ],
+  "important": [
+   "Ne dis pas Visito mi abuela ; la forme correcte est : Visito a mi abuela.",
+   "Pour un médecin qui rend visite à un patient, on emploie aussi la préposition a : el médico visita al paciente."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "visitar"
+     ],
+     "purple": [
+      "visiter",
+      "rendre visite à"
+     ]
+    },
+    {
+     "blue": [
+      "Visitamos",
+      "Visito"
+     ]
+    },
+    {
+     "blue": [
+      "visité",
+      "visito"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "visitamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "avons visité"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rends visite à"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visitado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "as visité"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visitar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rendre visite à"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visitan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "visitent"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ver"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "voir",
+       "rencontrer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conocer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "connaître",
+       "découvrir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ir a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aller à"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "visitar"
+     ]
+    },
+    {
+     "blue": [
+      "ir a",
+      "ver"
+     ],
+     "purple": [
+      "aller voir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Visito"
+     ]
+    },
+    {
+     "purple": [
+      "rend visite à"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:91",
+  "level": "A1",
+  "de": "bis",
+  "es": "hasta",
+  "type": "DE",
+  "translation": "jusqu'à ; même",
+  "forms": [
+   "hasta",
+   "hasta que"
+  ],
+  "explanation": [
+   "Idée principale : hasta signifie « jusqu'à » et indique une limite dans le temps ou l'espace : hasta las cinco, hasta la plaza.",
+   "Pour prendre congé : hasta luego (à plus tard), hasta mañana (à demain), hasta pronto (à bientôt).",
+   "Hasta que signifie « jusqu'à ce que » : pour parler de l'avenir, on emploie le subjuntivo : Espera hasta que vuelva."
+  ],
+  "examples": [
+   {
+    "es": "Trabajo hasta las cinco.",
+    "lv": "Je travaille jusqu'à cinq heures."
+   },
+   {
+    "es": "¡Hasta mañana!",
+    "lv": "À demain !"
+   },
+   {
+    "es": "Camina hasta la plaza y gira a la derecha.",
+    "lv": "Marche jusqu'à la place et tourne à droite."
+   },
+   {
+    "es": "Espera aquí hasta que vuelva.",
+    "lv": "Attends ici jusqu'à ce que je revienne."
+   },
+   {
+    "es": "Hasta los niños lo saben.",
+    "lv": "Même les enfants le savent."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "desde",
+    "meaning": "de ; depuis",
+    "example": "Desde aquí hasta allí hay un kilómetro. – D'ici à là-bas, il y a un kilomètre."
+   },
+   {
+    "word": "a",
+    "meaning": "à (avec de)",
+    "example": "De lunes a viernes. – Du lundi au vendredi."
+   },
+   {
+    "word": "incluso",
+    "meaning": "même",
+    "example": "Incluso llueve en agosto. – Il pleut même en août."
+   }
+  ],
+  "tip": [
+   "Emploie les paires desde … hasta ou de … a.",
+   "Hasta luego est la formule de départ la plus courante."
+  ],
+  "important": [
+   "Après hasta que, pour parler de l'avenir, emploie le subjuntivo : hasta que llegues, et non hasta que llegas.",
+   "Hasta peut aussi signifier « même » : Hasta yo lo sé."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hasta"
+     ],
+     "purple": [
+      "jusqu'à"
+     ]
+    },
+    {
+     "blue": [
+      "hasta"
+     ],
+     "purple": [
+      "à plus tard",
+      "à demain",
+      "à bientôt"
+     ]
+    },
+    {
+     "blue": [
+      "Hasta que",
+      "hasta que",
+      "Hasta",
+      "hasta"
+     ],
+     "purple": [
+      "jusqu'à ce que"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jusqu'à"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "À demain"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jusqu'à"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hasta que",
+       "hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jusqu'à ce que"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Même"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "desde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "de",
+       "depuis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "à"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "incluso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "même"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hasta",
+      "desde",
+      "a"
+     ]
+    },
+    {
+     "blue": [
+      "Hasta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hasta que",
+      "hasta"
+     ]
+    },
+    {
+     "blue": [
+      "Hasta"
+     ],
+     "purple": [
+      "même"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:93",
+  "level": "A1",
+  "de": "bitte",
+  "es": "por favor",
+  "type": "DE",
+  "translation": "s'il te plaît ; s'il vous plaît",
+  "forms": [
+   "por favor"
+  ],
+  "explanation": [
+   "Idée principale : por favor signifie « s'il te plaît / s'il vous plaît » quand on demande quelque chose : Un café, por favor.",
+   "Pour tendre quelque chose, on dit tome (prenez) ou aquí tiene (voici) ; pour répondre à un remerciement, on dit de nada (de rien).",
+   "On formule souvent une demande polie sous forme de question : ¿Me pasas la sal, por favor?"
+  ],
+  "examples": [
+   {
+    "es": "Un café con leche, por favor.",
+    "lv": "Un café au lait, s'il vous plaît."
+   },
+   {
+    "es": "¿Me ayudas, por favor?",
+    "lv": "Tu m'aides, s'il te plaît ?"
+   },
+   {
+    "es": "—Gracias. —De nada.",
+    "lv": "— Merci. — De rien."
+   },
+   {
+    "es": "Aquí tiene su billete.",
+    "lv": "Voici votre billet."
+   },
+   {
+    "es": "Por favor, cierra la puerta.",
+    "lv": "Ferme la porte, s'il te plaît."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "de nada",
+    "meaning": "de rien (en réponse à un remerciement)",
+    "example": "—Muchas gracias. —De nada. – — Merci beaucoup. — De rien."
+   },
+   {
+    "word": "aquí tiene",
+    "meaning": "voici (en tendant quelque chose)",
+    "example": "Aquí tiene el cambio. – Voici votre monnaie."
+   },
+   {
+    "word": "perdón",
+    "meaning": "pardon",
+    "example": "Perdón, ¿dónde está el baño? – Pardon, où sont les toilettes ?"
+   }
+  ],
+  "tip": [
+   "Distingue por favor (s'il te plaît / s'il vous plaît), de nada (de rien) et aquí tiene (voici).",
+   "Por favor peut se placer au début ou à la fin de la phrase."
+  ],
+  "important": [
+   "Ne réponds pas por favor à gracias ; la formule correcte est : de nada.",
+   "Quand tu tends quelque chose, ne dis pas por favor : dis aquí tiene ou toma."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por favor"
+     ],
+     "purple": [
+      "s'il te plaît",
+      "s'il vous plaît"
+     ]
+    },
+    {
+     "blue": [
+      "aquí tiene",
+      "de nada"
+     ],
+     "purple": [
+      "prenez",
+      "voici",
+      "de rien"
+     ]
+    },
+    {
+     "blue": [
+      "por favor"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por favor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s'il vous plaît"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por favor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s'il te plaît"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "De nada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "De rien"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Aquí tiene"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Voici"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por favor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s'il te plaît"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "de nada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "de rien"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aquí tiene"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "voici"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "perdón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pardon"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aquí tiene",
+      "por favor",
+      "de nada"
+     ],
+     "purple": [
+      "s'il te plaît",
+      "s'il vous plaît",
+      "de rien",
+      "voici"
+     ]
+    },
+    {
+     "blue": [
+      "Por favor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "por favor",
+      "de nada"
+     ]
+    },
+    {
+     "blue": [
+      "aquí tiene",
+      "por favor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:94",
+  "level": "A1",
+  "de": "Bitte",
+  "es": "la petición",
+  "type": "DE",
+  "translation": "demande",
+  "forms": [
+   "petición",
+   "peticiones"
+  ],
+  "explanation": [
+   "Idée principale : la petición signifie demande ou requête : una petición de ayuda.",
+   "Au pluriel, l'accent écrit disparaît : peticiones. L'accent tonique tombe alors sur l'avant-dernière syllabe, et aucun accent écrit n'est nécessaire.",
+   "Dans la langue courante, on exprime plus souvent une demande avec le verbe pedir : Te quiero pedir un favor."
+  ],
+  "examples": [
+   {
+    "es": "Tengo una petición.",
+    "lv": "J'ai une demande."
+   },
+   {
+    "es": "Hemos recibido muchas peticiones.",
+    "lv": "Nous avons reçu beaucoup de demandes."
+   },
+   {
+    "es": "A petición del cliente, cambiamos la fecha.",
+    "lv": "À la demande du client, nous avons changé la date."
+   },
+   {
+    "es": "¿Puedo pedirte un favor?",
+    "lv": "Puis-je te demander un service ?"
+   },
+   {
+    "es": "Rechazaron mi petición.",
+    "lv": "Ils ont rejeté ma demande."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el favor",
+    "meaning": "service ; faveur",
+    "example": "¿Me haces un favor? – Tu me rends un service ?"
+   },
+   {
+    "word": "la solicitud",
+    "meaning": "demande (officielle) ; candidature",
+    "example": "Envío la solicitud hoy. – J'envoie la demande aujourd'hui."
+   },
+   {
+    "word": "el pedido",
+    "meaning": "commande",
+    "example": "El pedido llega mañana. – La commande arrive demain."
+   }
+  ],
+  "tip": [
+   "Dans la langue courante, pedir un favor signifie demander un service.",
+   "Une demande officielle se dit la solicitud."
+  ],
+  "important": [
+   "Écris peticiones sans accent écrit.",
+   "Une commande dans un magasin se dit el pedido, et non la petición."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la petición",
+      "petición"
+     ],
+     "purple": [
+      "demande",
+      "requête"
+     ]
+    },
+    {
+     "blue": [
+      "peticiones"
+     ]
+    },
+    {
+     "blue": [
+      "favor"
+     ],
+     "purple": [
+      "demande"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "petición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "demande"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peticiones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "demandes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "petición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "demande"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pedirte un favor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "demander un service"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "petición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "demande"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el favor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "service",
+       "faveur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la solicitud"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "demande",
+       "candidature"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pedido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "commande"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "favor"
+     ],
+     "purple": [
+      "demander un service"
+     ]
+    },
+    {
+     "blue": [
+      "la solicitud",
+      "solicitud"
+     ],
+     "purple": [
+      "demande officielle"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "peticiones"
+     ]
+    },
+    {
+     "blue": [
+      "la petición",
+      "el pedido",
+      "petición",
+      "pedido"
+     ],
+     "purple": [
+      "commande"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:97",
+  "level": "A1",
+  "de": "Bild",
+  "es": "la imagen",
+  "type": "FORM",
+  "translation": "image",
+  "forms": [
+   "imagen",
+   "imágenes"
+  ],
+  "explanation": [
+   "Idée principale : la imagen signifie « image ». Ce nom est féminin, bien qu'il se termine par -en.",
+   "Au pluriel, un accent écrit apparaît : imágenes. L'accent tonique reste sur -ma-, mais cette syllabe est maintenant la troisième à partir de la fin, d'où la nécessité de l'accent écrit.",
+   "La imagen signifie aussi l'image au sens de réputation : la imagen de la empresa."
+  ],
+  "examples": [
+   {
+    "es": "Esta imagen es muy bonita.",
+    "lv": "Cette image est très belle."
+   },
+   {
+    "es": "Mira las imágenes del viaje.",
+    "lv": "Regarde les images du voyage."
+   },
+   {
+    "es": "La imagen no se ve bien.",
+    "lv": "On ne voit pas bien l'image."
+   },
+   {
+    "es": "Busco imágenes para mi presentación.",
+    "lv": "Je cherche des images pour ma présentation."
+   },
+   {
+    "es": "La empresa cuida su imagen.",
+    "lv": "L'entreprise soigne son image."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la foto",
+    "meaning": "photo",
+    "example": "Hazme una foto. – Prends-moi en photo."
+   },
+   {
+    "word": "el dibujo",
+    "meaning": "dessin",
+    "example": "Mi hija hace un dibujo. – Ma fille fait un dessin."
+   },
+   {
+    "word": "el cuadro",
+    "meaning": "tableau",
+    "example": "El cuadro es de Goya. – Le tableau est de Goya."
+   }
+  ],
+  "tip": [
+   "Sans accent écrit au singulier, avec un accent au pluriel : imagen → imágenes.",
+   "Il en va de même pour el examen → los exámenes, el joven → los jóvenes."
+  ],
+  "important": [
+   "Le nom est féminin : una imagen bonita, et non un imagen.",
+   "N'écris pas imágen au singulier."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la imagen",
+      "imagen"
+     ],
+     "purple": [
+      "image"
+     ]
+    },
+    {
+     "blue": [
+      "imágenes"
+     ]
+    },
+    {
+     "blue": [
+      "La imagen",
+      "la imagen",
+      "imagen"
+     ],
+     "purple": [
+      "image"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "imagen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "image"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "imágenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "images"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La imagen",
+       "imagen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "l'image"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "imágenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "images"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "imagen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "image"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la foto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "photo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el dibujo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dessin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuadro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tableau"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "imágenes",
+      "imagen"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "imagen"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:98",
+  "level": "A1",
+  "de": "bitten",
+  "es": "pedir",
+  "type": "PAIR",
+  "translation": "demander ; commander",
+  "forms": [
+   "pedir",
+   "pido",
+   "pides",
+   "pide",
+   "pedimos",
+   "pidió",
+   "pida"
+  ],
+  "explanation": [
+   "Idée principale : pedir signifie demander quelque chose ou commander (au restaurant). Poser une question se dit preguntar.",
+   "Dans pedir, le e devient i : pido, pides, pide, pedimos, pedís, piden ; à l'indefinido pidió, pidieron ; au subjuntivo que pida.",
+   "Pedir que + subjuntivo signifie demander à quelqu'un de faire quelque chose : Te pido que vengas."
+  ],
+  "examples": [
+   {
+    "es": "Pido un café, por favor.",
+    "lv": "Je commande un café, s'il vous plaît."
+   },
+   {
+    "es": "¿Qué vas a pedir?",
+    "lv": "Qu'est-ce que tu vas commander ?"
+   },
+   {
+    "es": "Mi hermano siempre me pide dinero.",
+    "lv": "Mon frère me demande toujours de l'argent."
+   },
+   {
+    "es": "Ana pidió ayuda a su vecino.",
+    "lv": "Ana a demandé de l'aide à son voisin."
+   },
+   {
+    "es": "Te pido que me llames mañana.",
+    "lv": "Je te demande de m'appeler demain."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "preguntar",
+    "meaning": "poser une question",
+    "example": "Te quiero preguntar algo. – Je veux te poser une question."
+   },
+   {
+    "word": "rogar",
+    "meaning": "prier ; supplier (formel)",
+    "example": "Les rogamos silencio. – Nous vous prions de garder le silence."
+   },
+   {
+    "word": "encargar",
+    "meaning": "commander (un produit)",
+    "example": "He encargado un libro. – J'ai commandé un livre."
+   }
+  ],
+  "tip": [
+   "Pour obtenir quelque chose, emploie pedir ; pour obtenir une information, preguntar.",
+   "Au restaurant : ¿Qué pedimos? — Qu'est-ce qu'on commande ?"
+  ],
+  "important": [
+   "Ne dis pas Te pido una pregunta ; la forme correcte est : Te hago una pregunta.",
+   "Après pedir que, emploie le subjuntivo : Te pido que vengas, et non que vienes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "preguntar",
+      "pedir"
+     ],
+     "purple": [
+      "demander",
+      "commander",
+      "Poser une question"
+     ]
+    },
+    {
+     "blue": [
+      "pedimos",
+      "pedir",
+      "pidió",
+      "pides",
+      "pido",
+      "pida",
+      "pide"
+     ]
+    },
+    {
+     "blue": [
+      "Pedir",
+      "pido"
+     ],
+     "purple": [
+      "demander"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Pido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "commande"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pedir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "commander"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pide"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "demande"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pidió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "a demandé"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "demande"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "preguntar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poser une question"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rogar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prier",
+       "supplier"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encargar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "commander"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "preguntar",
+      "pedir"
+     ]
+    },
+    {
+     "blue": [
+      "pedimos"
+     ],
+     "purple": [
+      "commande"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pido"
+     ]
+    },
+    {
+     "blue": [
+      "pedir",
+      "pido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:101",
+  "level": "A1",
+  "de": "bleiben",
+  "es": "quedarse",
+  "type": "REFL",
+  "translation": "rester",
+  "forms": [
+   "quedarse",
+   "me quedo",
+   "nos quedamos",
+   "quédate",
+   "quedar",
+   "quedamos",
+   "queda"
+  ],
+  "explanation": [
+   "Idée principale : quedarse signifie rester, dans un lieu ou dans un certain état : Me quedo en casa.",
+   "Sans le pronom se, quedar signifie rester au sens de ne pas avoir été utilisé (Queda pan — il reste du pain) ou convenir d'un rendez-vous : quedar con alguien (se retrouver avec quelqu'un).",
+   "Formes régulières : me quedo, te quedas, se queda ; à l'impératif quédate."
+  ],
+  "examples": [
+   {
+    "es": "Hoy me quedo en casa.",
+    "lv": "Aujourd'hui, je reste chez moi."
+   },
+   {
+    "es": "Nos quedamos tres días en Málaga.",
+    "lv": "Nous sommes restés trois jours à Malaga."
+   },
+   {
+    "es": "Quédate un poco más.",
+    "lv": "Reste encore un peu."
+   },
+   {
+    "es": "¿Queda leche?",
+    "lv": "Reste-t-il du lait ?"
+   },
+   {
+    "es": "He quedado con Marta a las seis.",
+    "lv": "J'ai rendez-vous avec Marta à six heures."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quedar",
+    "meaning": "rester (être encore disponible) ; convenir d'un rendez-vous",
+    "example": "¿Quedamos mañana? – On se voit demain ?"
+   },
+   {
+    "word": "estar",
+    "meaning": "être ; se trouver",
+    "example": "Estoy en casa. – Je suis chez moi."
+   },
+   {
+    "word": "seguir",
+    "meaning": "continuer ; être encore",
+    "example": "Sigue lloviendo. – Il continue de pleuvoir."
+   }
+  ],
+  "tip": [
+   "Pour rester quelque part, emploie quedarse ; pour retrouver quelqu'un, quedar con.",
+   "Me quedo con este signifie « je prends celui-ci » (dans un magasin)."
+  ],
+  "important": [
+   "Sans le pronom se, le sens change : Quedo con Ana — je retrouve Ana ; Me quedo con Ana — je reste avec Ana.",
+   "Quedarse sin signifie se retrouver sans quelque chose : Me he quedado sin batería."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "quedarse",
+      "Me quedo"
+     ],
+     "purple": [
+      "rester"
+     ]
+    },
+    {
+     "blue": [
+      "quedar",
+      "Queda"
+     ],
+     "purple": [
+      "reste du pain",
+      "convenir d'un rendez-vous"
+     ]
+    },
+    {
+     "blue": [
+      "me quedo",
+      "quédate",
+      "queda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "me quedo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reste"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Nos quedamos",
+       "quedamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sommes restés"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Quédate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Reste"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Queda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Reste-t-il"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quedado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ai rendez-vous"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quedar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rester",
+       "convenir d'un rendez-vous"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "être",
+       "se trouver"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "seguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "continuer",
+       "être encore"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "quedarse",
+      "quedar"
+     ],
+     "purple": [
+      "rester"
+     ]
+    },
+    {
+     "blue": [
+      "Me quedo"
+     ],
+     "purple": [
+      "je prends celui-ci"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me quedo"
+     ],
+     "purple": [
+      "reste avec Ana"
+     ]
+    },
+    {
+     "blue": [
+      "Quedarse"
+     ],
+     "purple": [
+      "se retrouver sans"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:102",
+  "level": "A1",
+  "de": "Bleistift",
+  "es": "el lápiz",
+  "type": "FORM",
+  "translation": "crayon",
+  "forms": [
+   "lápiz",
+   "lápices"
+  ],
+  "explanation": [
+   "Idée principale : el lápiz signifie crayon.",
+   "Au pluriel, le z devient c : lápices. En espagnol, on écrit c et non z devant e et i.",
+   "L'accent écrit reste dans les deux formes : lápiz, lápices."
+  ],
+  "examples": [
+   {
+    "es": "¿Me dejas un lápiz?",
+    "lv": "Tu me prêtes un crayon ?"
+   },
+   {
+    "es": "Escribe con lápiz, no con bolígrafo.",
+    "lv": "Écris au crayon, pas au stylo."
+   },
+   {
+    "es": "Los niños tienen lápices de colores.",
+    "lv": "Les enfants ont des crayons de couleur."
+   },
+   {
+    "es": "El lápiz está en la mesa.",
+    "lv": "Le crayon est sur la table."
+   },
+   {
+    "es": "Necesito dos lápices nuevos.",
+    "lv": "J'ai besoin de deux nouveaux crayons."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el bolígrafo",
+    "meaning": "stylo",
+    "example": "Firma con bolígrafo. – Signe au stylo."
+   },
+   {
+    "word": "la goma",
+    "meaning": "gomme",
+    "example": "¿Tienes una goma? – Tu as une gomme ?"
+   },
+   {
+    "word": "el pez",
+    "meaning": "poisson (z → c : peces)",
+    "example": "Hay muchos peces. – Il y a beaucoup de poissons."
+   }
+  ],
+  "tip": [
+   "Au pluriel, -z devient -ces : lápiz → lápices, vez → veces.",
+   "Lápiz de labios signifie rouge à lèvres."
+  ],
+  "important": [
+   "N'écris pas lápizes ni lapices.",
+   "L'accent écrit est sur le a : LÁ-piz."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el lápiz",
+      "lápiz"
+     ],
+     "purple": [
+      "crayon"
+     ]
+    },
+    {
+     "blue": [
+      "lápices"
+     ]
+    },
+    {
+     "blue": [
+      "lápices",
+      "lápiz"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lápiz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "crayon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lápiz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "au crayon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lápices"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "crayons"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El lápiz",
+       "lápiz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "crayon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lápices"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "crayons"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el bolígrafo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stylo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la goma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gomme"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poisson"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "lápices",
+      "lápiz"
+     ]
+    },
+    {
+     "blue": [
+      "Lápiz"
+     ],
+     "purple": [
+      "rouge à lèvres"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:106",
+  "level": "A1",
+  "de": "brauchen",
+  "es": "necesitar",
+  "type": "SUBJ",
+  "translation": "avoir besoin de",
+  "forms": [
+   "necesitar",
+   "necesito",
+   "necesitas",
+   "necesitamos",
+   "necesita"
+  ],
+  "explanation": [
+   "Idée principale : necesitar signifie avoir besoin de. Comme en français, la personne qui éprouve le besoin est le sujet : Necesito agua (j'ai besoin d'eau).",
+   "Necesitar + infinitif : Necesito dormir. Si une autre personne doit agir, on emploie que + subjuntivo : Necesito que me ayudes.",
+   "Le verbe est régulier : necesito, necesité, necesitaba, necesitaré."
+  ],
+  "examples": [
+   {
+    "es": "Necesito un médico.",
+    "lv": "J'ai besoin d'un médecin."
+   },
+   {
+    "es": "¿Necesitas algo?",
+    "lv": "Tu as besoin de quelque chose ?"
+   },
+   {
+    "es": "Necesitamos dormir más.",
+    "lv": "Nous avons besoin de dormir davantage."
+   },
+   {
+    "es": "Necesito que me ayudes con esto.",
+    "lv": "J'ai besoin que tu m'aides avec ça."
+   },
+   {
+    "es": "Se necesita camarero.",
+    "lv": "On recherche un serveur."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tener que",
+    "meaning": "devoir ; être obligé de",
+    "example": "Tengo que trabajar. – Je dois travailler."
+   },
+   {
+    "word": "hacer falta",
+    "meaning": "être nécessaire",
+    "example": "Hace falta más tiempo. – Il faut plus de temps."
+   },
+   {
+    "word": "querer",
+    "meaning": "vouloir",
+    "example": "Quiero un café. – Je veux un café."
+   }
+  ],
+  "tip": [
+   "J'ai besoin de → (yo) necesito ; tu as besoin de → necesitas.",
+   "Pour exprimer une obligation, on emploie plus souvent tener que."
+  ],
+  "important": [
+   "Ne dis pas Me necesita agua ; la forme correcte est : Necesito agua.",
+   "Si une autre personne agit, emploie que + subjuntivo : Necesito que vengas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "necesitar",
+      "Necesito"
+     ],
+     "purple": [
+      "avoir besoin de",
+      "j'ai besoin d'eau"
+     ]
+    },
+    {
+     "blue": [
+      "Necesitar",
+      "Necesito"
+     ]
+    },
+    {
+     "blue": [
+      "necesito"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Necesito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ai besoin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Necesitas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "as besoin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Necesitamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "avons besoin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Necesito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ai besoin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "necesita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "recherche"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tener que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "devoir",
+       "être obligé de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacer falta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "être nécessaire"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "querer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vouloir"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "necesitas",
+      "necesito"
+     ],
+     "purple": [
+      "J'ai besoin de",
+      "tu as besoin de"
+     ]
+    },
+    {
+     "blue": [
+      "tener que"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Necesito",
+      "necesita"
+     ]
+    },
+    {
+     "blue": [
+      "Necesito"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:109",
+  "level": "A1",
+  "de": "Brief",
+  "es": "la carta",
+  "type": "FALSE",
+  "translation": "lettre ; carte (restaurant ou jeu)",
+  "forms": [
+   "carta",
+   "cartas"
+  ],
+  "explanation": [
+   "Idée principale : la carta signifie lettre. Ce mot ressemble au français « carte », mais une carte bancaire ou postale se dit généralement la tarjeta et une carte géographique se dit el mapa.",
+   "Au restaurant, la carta désigne la carte des plats et, dans un jeu, une carte à jouer : jugar a las cartas.",
+   "Genre : féminin, la carta ; au pluriel las cartas."
+  ],
+  "examples": [
+   {
+    "es": "Te escribo una carta.",
+    "lv": "Je t'écris une lettre."
+   },
+   {
+    "es": "Ha llegado una carta para ti.",
+    "lv": "Une lettre est arrivée pour toi."
+   },
+   {
+    "es": "¿Nos trae la carta, por favor?",
+    "lv": "Vous nous apportez la carte, s'il vous plaît ?"
+   },
+   {
+    "es": "Jugamos a las cartas.",
+    "lv": "Nous jouons aux cartes."
+   },
+   {
+    "es": "Mándame una tarjeta desde Italia.",
+    "lv": "Envoie-moi une carte postale d'Italie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tarjeta",
+    "meaning": "carte (bancaire) ; carte postale",
+    "example": "¿Puedo pagar con tarjeta? – Puis-je payer par carte ?"
+   },
+   {
+    "word": "el mapa",
+    "meaning": "carte géographique",
+    "example": "Busco la calle en el mapa. – Je cherche la rue sur la carte."
+   },
+   {
+    "word": "el correo",
+    "meaning": "courrier ; courriel",
+    "example": "Te mando un correo. – Je t'envoie un courriel."
+   }
+  ],
+  "tip": [
+   "Pour une lettre, emploie carta ; pour une carte bancaire, tarjeta ; pour une carte routière, mapa.",
+   "Au restaurant, demande la carta si tu veux consulter la carte des plats."
+  ],
+  "important": [
+   "N'emploie pas carta pour une carte bancaire ou géographique.",
+   "El mapa est masculin, bien qu'il se termine par -a."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la tarjeta",
+      "la carta",
+      "tarjeta",
+      "el mapa",
+      "carta",
+      "mapa"
+     ],
+     "purple": [
+      "lettre",
+      "carte bancaire",
+      "carte géographique"
+     ]
+    },
+    {
+     "blue": [
+      "la carta",
+      "cartas",
+      "carta"
+     ],
+     "purple": [
+      "carte des plats",
+      "carte à jouer"
+     ]
+    },
+    {
+     "blue": [
+      "la carta",
+      "cartas",
+      "carta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lettre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lettre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la carta",
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "la carte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cartas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aux cartes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tarjeta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "carte postale"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "carte",
+       "carte postale"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "carte géographique"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el correo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "courrier",
+       "courriel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tarjeta",
+      "carta",
+      "mapa"
+     ],
+     "purple": [
+      "lettre",
+      "carte bancaire",
+      "carte routière"
+     ]
+    },
+    {
+     "blue": [
+      "la carta",
+      "carta"
+     ],
+     "purple": [
+      "carte des plats"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "carta"
+     ]
+    },
+    {
+     "blue": [
+      "El mapa",
+      "mapa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:111",
+  "level": "A1",
+  "de": "bringen",
+  "es": "traer",
+  "type": "IRREG",
+  "translation": "apporter ; amener",
+  "forms": [
+   "traer",
+   "traigo",
+   "traes",
+   "trae",
+   "traje",
+   "trajo",
+   "traído",
+   "traiga",
+   "trae"
+  ],
+  "explanation": [
+   "Idée principale : traer signifie apporter ou amener vers ici, vers la personne qui parle. Pour emporter ou emmener ailleurs, on emploie llevar.",
+   "Formes : yo traigo (les autres formes du presente sont régulières : traes, trae…), à l'indefinido traje, trajo, trajeron ; au participio traído ; au subjuntivo que traiga.",
+   "Au restaurant : ¿Me trae la cuenta? — Vous m'apportez l'addition ?"
+  ],
+  "examples": [
+   {
+    "es": "¿Me traes un vaso de agua?",
+    "lv": "Tu m'apportes un verre d'eau ?"
+   },
+   {
+    "es": "Traigo pan para la cena.",
+    "lv": "J'apporte du pain pour le dîner."
+   },
+   {
+    "es": "Ayer mi padre me trajo un regalo.",
+    "lv": "Hier, mon père m'a apporté un cadeau."
+   },
+   {
+    "es": "¿Nos trae la cuenta, por favor?",
+    "lv": "Vous nous apportez l'addition, s'il vous plaît ?"
+   },
+   {
+    "es": "Lleva estos libros a la biblioteca.",
+    "lv": "Emporte ces livres à la bibliothèque."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llevar",
+    "meaning": "emporter ; emmener ; prendre avec soi",
+    "example": "Te llevo al aeropuerto. – Je t'emmène à l'aéroport."
+   },
+   {
+    "word": "venir",
+    "meaning": "venir (vers ici)",
+    "example": "Ven aquí. – Viens ici."
+   },
+   {
+    "word": "dar",
+    "meaning": "donner",
+    "example": "Dame la mano. – Donne-moi la main."
+   }
+  ],
+  "tip": [
+   "Vers moi, emploie traer ; en s'éloignant de moi, llevar.",
+   "Retiens yo traigo, yo traje."
+  ],
+  "important": [
+   "Ne dis pas trayo ni traí ; les formes correctes sont : traigo, traje.",
+   "À la 3e personne du pluriel de l'indefinido, écris trajeron, et non trajieron."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llevar",
+      "traer"
+     ],
+     "purple": [
+      "apporter",
+      "amener",
+      "emporter",
+      "emmener"
+     ]
+    },
+    {
+     "blue": [
+      "traiga",
+      "traído",
+      "traigo",
+      "trajo",
+      "traes",
+      "traje",
+      "trae"
+     ]
+    },
+    {
+     "blue": [
+      "trae"
+     ],
+     "purple": [
+      "apportez"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "traes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apportes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Traigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "J'apporte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "m'a apporté"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trae"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apportez"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Emporte"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llevar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "emporter",
+       "emmener",
+       "prendre avec soi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "venir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "venir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "donner"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "llevar",
+      "traer"
+     ]
+    },
+    {
+     "blue": [
+      "traigo",
+      "traje"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "traigo",
+      "traje"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:126",
+  "level": "A1",
+  "de": "da",
+  "es": "ahí",
+  "type": "DE",
+  "translation": "là",
+  "forms": [
+   "ahí",
+   "aquí",
+   "allí"
+  ],
+  "explanation": [
+   "Idée principale : ahí signifie « là », près de la personne à qui on parle ou un peu plus loin de la personne qui parle : Ponlo ahí.",
+   "En espagnol, il y a trois degrés de distance : aquí (ici, près de moi), ahí (là, près de toi), allí (là-bas, loin).",
+   "L'accent écrit sur le í est obligatoire : ahí. Ay est une interjection, tandis que hay signifie « il y a »."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué tienes ahí?",
+    "lv": "Qu'est-ce que tu as là ?"
+   },
+   {
+    "es": "Deja la maleta ahí.",
+    "lv": "Laisse la valise là."
+   },
+   {
+    "es": "Ven aquí, por favor.",
+    "lv": "Viens ici, s'il te plaît."
+   },
+   {
+    "es": "Mis abuelos viven allí, en el pueblo.",
+    "lv": "Mes grands-parents habitent là-bas, au village."
+   },
+   {
+    "es": "Ahí está el autobús.",
+    "lv": "Voilà le bus."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "aquí",
+    "meaning": "ici",
+    "example": "Estoy aquí. – Je suis ici."
+   },
+   {
+    "word": "allí",
+    "meaning": "là-bas (loin)",
+    "example": "Allí hay un castillo. – Il y a un château là-bas."
+   },
+   {
+    "word": "hay",
+    "meaning": "il y a",
+    "example": "Hay un bar cerca. – Il y a un bar à proximité."
+   }
+  ],
+  "tip": [
+   "Ici, près de moi : aquí ; là, près de toi : ahí ; là-bas : allí.",
+   "La même distinction existe avec este, ese, aquel (celui-ci, celui-là, celui qui est loin)."
+  ],
+  "important": [
+   "Ne confonds pas ahí (là), hay (il y a) et ay (aïe !) : la prononciation est proche, mais le sens diffère.",
+   "N'écris pas ahi sans accent écrit."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ahí"
+     ],
+     "purple": [
+      "là"
+     ]
+    },
+    {
+     "blue": [
+      "aquí",
+      "allí",
+      "ahí"
+     ],
+     "purple": [
+      "ici",
+      "là",
+      "là-bas"
+     ]
+    },
+    {
+     "blue": [
+      "hay",
+      "ahí"
+     ],
+     "purple": [
+      "il y a"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ahí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "là"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ahí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "là"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aquí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ici"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "allí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "là-bas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ahí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Voilà"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "aquí"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ici"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "allí"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "là-bas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hay"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "il y a"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aquí",
+      "allí",
+      "ahí"
+     ],
+     "purple": [
+      "Ici",
+      "là",
+      "là-bas"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "hay",
+      "ahí"
+     ],
+     "purple": [
+      "là",
+      "il y a",
+      "aïe"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:127",
+  "level": "A1",
+  "de": "danken",
+  "es": "agradecer",
+  "type": "IRREG",
+  "translation": "remercier ; être reconnaissant",
+  "forms": [
+   "agradecer",
+   "agradezco",
+   "agradece",
+   "agradecemos",
+   "agradezca"
+  ],
+  "explanation": [
+   "Idée principale : agradecer signifie remercier ou être reconnaissant de quelque chose. Dans la langue courante, on dit simplement gracias.",
+   "Formes : yo agradezco (le c devient zc seulement à la première personne du presente), tú agradeces, él agradece ; au subjuntivo que agradezca. Les autres temps sont réguliers : agradecí, agradecido.",
+   "Ce pour quoi on remercie s'exprime sans préposition : Te agradezco la ayuda (je te remercie pour ton aide)."
+  ],
+  "examples": [
+   {
+    "es": "Te agradezco mucho la ayuda.",
+    "lv": "Je te remercie beaucoup pour ton aide."
+   },
+   {
+    "es": "Le agradecemos su visita.",
+    "lv": "Nous vous remercions de votre visite."
+   },
+   {
+    "es": "Gracias por todo.",
+    "lv": "Merci pour tout."
+   },
+   {
+    "es": "Se agradece la información.",
+    "lv": "Merci pour l'information."
+   },
+   {
+    "es": "Te lo agradezco.",
+    "lv": "Je t'en suis reconnaissant."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "gracias",
+    "meaning": "merci",
+    "example": "Muchas gracias. – Merci beaucoup."
+   },
+   {
+    "word": "dar las gracias",
+    "meaning": "remercier",
+    "example": "Quiero darte las gracias. – Je veux te remercier."
+   },
+   {
+    "word": "agradecido",
+    "meaning": "reconnaissant",
+    "example": "Estoy muy agradecido. – Je suis très reconnaissant."
+   }
+  ],
+  "tip": [
+   "Gracias por + nom, mais agradecer + nom sans préposition.",
+   "Retiens yo agradezco avec zc."
+  ],
+  "important": [
+   "En Espagne, on dit Te agradezco la ayuda ; agradecer por la ayuda s'entend plus souvent en Amérique latine (RAE DPD).",
+   "Après agradecer que, on emploie le subjuntivo : Agradezco que vengas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "agradecer",
+      "gracias"
+     ],
+     "purple": [
+      "remercier",
+      "être reconnaissant"
+     ]
+    },
+    {
+     "blue": [
+      "agradecido",
+      "agradezca",
+      "agradezco",
+      "agradece"
+     ]
+    },
+    {
+     "blue": [
+      "agradezco"
+     ],
+     "purple": [
+      "remercie"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "agradezco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "remercie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agradecemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "remercions"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Gracias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Merci"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agradece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Merci"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agradezco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suis reconnaissant"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "gracias"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "merci"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dar las gracias"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "remercier"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "agradecido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "reconnaissant"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "agradecer",
+      "Gracias"
+     ]
+    },
+    {
+     "blue": [
+      "agradezco"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "agradecer",
+      "agradezco"
+     ]
+    },
+    {
+     "blue": [
+      "agradecer",
+      "Agradezco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:129",
+  "level": "A1",
+  "de": "das",
+  "es": "lo",
+  "type": "DE",
+  "translation": "article neutre (lo bueno — ce qui est bon) ; le ; ce",
+  "forms": [
+   "lo",
+   "lo que"
+  ],
+  "explanation": [
+   "Idée principale : le mot lo est neutre : en espagnol, il n'y a pas de noms neutres, mais le mot lo transforme un adjectif ou une partie de phrase en notion : lo bueno (ce qui est bon), lo importante (l'essentiel).",
+   "Lo que signifie « ce qui, ce que » : Lo que dices es verdad.",
+   "Le pronom lo signifie aussi « le, en parlant d'une personne ou d'une chose » (masculin) devant le verbe : Lo veo (je le vois), No lo sé (je ne le sais pas)."
+  ],
+  "examples": [
+   {
+    "es": "Lo importante es la salud.",
+    "lv": "L'essentiel, c'est la santé."
+   },
+   {
+    "es": "Lo mejor del viaje fue la comida.",
+    "lv": "Le meilleur du voyage, c'était la nourriture."
+   },
+   {
+    "es": "No entiendo lo que dices.",
+    "lv": "Je ne comprends pas ce que tu dis."
+   },
+   {
+    "es": "¿El libro? Lo tengo yo.",
+    "lv": "Le livre ? C'est moi qui l'ai."
+   },
+   {
+    "es": "No lo sé.",
+    "lv": "Je ne le sais pas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el",
+    "meaning": "article défini masculin",
+    "example": "El libro es bueno. – Le livre est bon."
+   },
+   {
+    "word": "la",
+    "meaning": "article défini féminin ; la (pronom féminin)",
+    "example": "La veo. – Je la vois."
+   },
+   {
+    "word": "esto",
+    "meaning": "ceci ; cela (neutre)",
+    "example": "¿Qué es esto? – Qu'est-ce que c'est ?"
+   }
+  ],
+  "tip": [
+   "Avec un adjectif, le mot lo exprime « ce qui est… » : lo nuevo — ce qui est nouveau.",
+   "Lo que signifie « ce que » : Haz lo que quieras."
+  ],
+  "important": [
+   "On ne met jamais le mot lo devant un nom : el libro, et non lo libro.",
+   "Le pronom lo se place devant le verbe : Lo compro, et non Compro lo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lo"
+     ],
+     "purple": [
+      "ce qui est bon",
+      "l'essentiel"
+     ]
+    },
+    {
+     "blue": [
+      "Lo que",
+      "que dices",
+      "Lo"
+     ],
+     "purple": [
+      "ce qui, ce que"
+     ]
+    },
+    {
+     "blue": [
+      "lo",
+      "Lo"
+     ],
+     "purple": [
+      "je le vois",
+      "je ne le sais pas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "L'essentiel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Le meilleur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lo que",
+       "que",
+       "lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ce que"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "l'ai"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ne le sais pas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "article défini masculin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "article défini féminin",
+       "la"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "esto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ceci",
+       "cela"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "lo"
+     ],
+     "purple": [
+      "ce qui est nouveau"
+     ]
+    },
+    {
+     "blue": [
+      "Lo que",
+      "lo que",
+      "que quieras",
+      "Lo",
+      "lo"
+     ],
+     "purple": [
+      "ce que"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el",
+      "lo"
+     ]
+    },
+    {
+     "blue": [
+      "lo",
+      "Lo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:130",
+  "level": "A1",
+  "de": "dass",
+  "es": "que",
+  "type": "ACCENT",
+  "translation": "que ; qui",
+  "forms": [
+   "que",
+   "qué"
+  ],
+  "explanation": [
+   "Idée principale : la conjonction que sans accent écrit signifie « que » (conjonction) ou « qui, que » (pronom relatif) : Creo que viene. El chico que canta.",
+   "Qué avec un accent écrit est un mot interrogatif ou exclamatif : ¿Qué quieres? ¡Qué bonito!",
+   "L'accent écrit est aussi nécessaire dans une interrogation indirecte : No sé qué hacer (je ne sais pas quoi faire)."
+  ],
+  "examples": [
+   {
+    "es": "Creo que tienes razón.",
+    "lv": "Je crois que tu as raison."
+   },
+   {
+    "es": "El chico que canta es mi hermano.",
+    "lv": "Le garçon qui chante est mon frère."
+   },
+   {
+    "es": "¿Qué hora es?",
+    "lv": "Quelle heure est-il ?"
+   },
+   {
+    "es": "¡Qué calor hace hoy!",
+    "lv": "Qu'est-ce qu'il fait chaud aujourd'hui !"
+   },
+   {
+    "es": "No sé qué decir.",
+    "lv": "Je ne sais pas quoi dire."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "qué",
+    "meaning": "quoi ? ; quel ?",
+    "example": "¿Qué haces? – Qu'est-ce que tu fais ?"
+   },
+   {
+    "word": "porque",
+    "meaning": "car ; parce que",
+    "example": "Como porque tengo hambre. – Je mange parce que j'ai faim."
+   },
+   {
+    "word": "quien",
+    "meaning": "qui (pour une personne)",
+    "example": "Ella es quien me ayudó. – C'est elle qui m'a aidé."
+   }
+  ],
+  "tip": [
+   "Pour une question ou une exclamation, emploie qué ; pour relier deux propositions, le mot que.",
+   "Pour vérifier, si on peut poser la question « quoi ? », mets un accent écrit."
+  ],
+  "important": [
+   "Ne dis pas Creo qué viene — la conjonction n'a pas d'accent écrit.",
+   "Comme en français, on ne peut pas omettre la conjonction que : Dice que viene, et non Dice viene."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "que viene",
+      "que canta"
+     ],
+     "purple": [
+      "« que »",
+      "« qui, que »"
+     ]
+    },
+    {
+     "blue": [
+      "Qué"
+     ]
+    },
+    {
+     "blue": [
+      "qué"
+     ],
+     "purple": [
+      "quoi faire"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "que"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "qui"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Quelle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Qu'est-ce qu'il fait chaud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "quoi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "qué"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "quoi",
+       "quel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "porque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "car",
+       "parce que"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "qui"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "qué",
+      "que"
+     ]
+    },
+    {
+     "purple": [
+      "quoi"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "qué"
+     ]
+    },
+    {
+     "blue": [
+      "que viene"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:132",
+  "level": "A1",
+  "de": "dein",
+  "es": "tu",
+  "type": "ACCENT",
+  "translation": "ton ; ta ; tes",
+  "forms": [
+   "tu",
+   "tus",
+   "tuyo"
+  ],
+  "explanation": [
+   "Idée principale : le possessif tu sans accent écrit signifie « ton, ta ». Avec accent, tú est le pronom personnel « tu ».",
+   "Formes : tu (singulier), tus (pluriel) : tu libro, tus libros. Il ne varie pas en genre : tu casa, tu coche.",
+   "Le possessif tu se place devant le nom, sans article. Après le nom ou seul, on emploie tuyo, tuya : ¿Es tuyo?"
+  ],
+  "examples": [
+   {
+    "es": "¿Dónde está tu coche?",
+    "lv": "Où est ta voiture ?"
+   },
+   {
+    "es": "Tus amigos son muy simpáticos.",
+    "lv": "Tes amis sont très sympathiques."
+   },
+   {
+    "es": "Tú y tu hermana.",
+    "lv": "Toi et ta sœur."
+   },
+   {
+    "es": "¿Es tuyo este libro?",
+    "lv": "Ce livre est à toi ?"
+   },
+   {
+    "es": "Me gusta tu casa.",
+    "lv": "J'aime ta maison."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tú",
+    "meaning": "tu (pronom personnel)",
+    "example": "Tú eres mi amigo. – Tu es mon ami."
+   },
+   {
+    "word": "su",
+    "meaning": "son ; sa ; votre (politesse)",
+    "example": "Su casa es grande. – Sa maison est grande."
+   },
+   {
+    "word": "vuestro",
+    "meaning": "votre (plusieurs personnes)",
+    "example": "Vuestra casa es bonita. – Votre maison est belle."
+   }
+  ],
+  "tip": [
+   "Avec accent écrit, c'est la personne : tú (« tu ») ; sans accent, la possession : tu (« ton, ta »).",
+   "Au pluriel, ajoute -s : tus padres."
+  ],
+  "important": [
+   "Ne mets pas d'article devant le possessif tu : tu libro, et non el tu libro.",
+   "À l'écrit, l'accent est obligatoire, car il change le sens."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tú"
+     ],
+     "purple": [
+      "ton",
+      "ta",
+      "« tu »"
+     ]
+    },
+    {
+     "blue": [
+      "tus",
+      "tu"
+     ]
+    },
+    {
+     "blue": [
+      "tuyo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tu"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tus"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tu"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tuyo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "à toi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tu"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ta"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "su"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "son",
+       "sa",
+       "votre"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vuestro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "votre"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tú"
+     ],
+     "purple": [
+      "« tu »",
+      "ton",
+      "ta"
+     ]
+    },
+    {
+     "blue": [
+      "tus"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tu"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:133",
+  "level": "A1",
+  "de": "denken",
+  "es": "pensar",
+  "type": "IRREG",
+  "translation": "penser ; envisager",
+  "forms": [
+   "pensar",
+   "pienso",
+   "piensas",
+   "pensamos",
+   "piense",
+   "pienses"
+  ],
+  "explanation": [
+   "Idée principale : penser se dit pensar. Au presente, le e tonique devient ie : pienso, piensas, piensa, piensan ; les formes nosotros et vosotros ne changent pas : pensamos, pensáis.",
+   "Aux autres temps, il n'y a pas de changement : pensé, pensaba, pensaré, au participio pensado. Au subjuntivo : que piense.",
+   "Pensar en signifie penser à quelqu'un ou à quelque chose ; ¿Qué piensas de…? demande une opinion ; pensar + infinitif signifie envisager de : Pienso viajar en verano."
+  ],
+  "examples": [
+   {
+    "es": "Pienso en ti.",
+    "lv": "Je pense à toi."
+   },
+   {
+    "es": "¿Qué piensas de esta película?",
+    "lv": "Que penses-tu de ce film ?"
+   },
+   {
+    "es": "Pensamos que es una buena idea.",
+    "lv": "Nous pensons que c'est une bonne idée."
+   },
+   {
+    "es": "Pienso ir a Sevilla en verano.",
+    "lv": "Je pense aller à Séville en été."
+   },
+   {
+    "es": "No lo pienses más.",
+    "lv": "N'y pense plus."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "creer",
+    "meaning": "croire ; estimer",
+    "example": "Creo que tienes razón. – Je crois que tu as raison."
+   },
+   {
+    "word": "opinar",
+    "meaning": "avoir un avis",
+    "example": "¿Tú qué opinas? – Et toi, qu'en penses-tu ?"
+   },
+   {
+    "word": "recordar",
+    "meaning": "se souvenir",
+    "example": "No recuerdo su nombre. – Je ne me souviens pas de son nom."
+   }
+  ],
+  "tip": [
+   "Le e devient ie seulement lorsqu'il est tonique : pienso, mais pensamos.",
+   "Pour penser à quelqu'un, emploie pensar en ; pour donner un avis sur quelque chose, pensar de."
+  ],
+  "important": [
+   "Ne dis pas penso — à la première personne, la forme correcte est pienso.",
+   "Après no pienso que, on emploie généralement le subjuntivo : No pienso que sea fácil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pensamos",
+      "piensas",
+      "pensar",
+      "pienso"
+     ],
+     "purple": [
+      "penser"
+     ]
+    },
+    {
+     "blue": [
+      "piense"
+     ]
+    },
+    {
+     "blue": [
+      "piensas",
+      "Pensar",
+      "pensar",
+      "Pienso"
+     ],
+     "purple": [
+      "penser à",
+      "envisager de"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Pienso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pense"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "piensas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "penses"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pensamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pensons"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pienso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pense aller"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pienses"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "N'y pense plus"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "creer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "croire",
+       "estimer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "opinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "avoir un avis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recordar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "se souvenir"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pensamos",
+      "pienso"
+     ]
+    },
+    {
+     "blue": [
+      "pensar"
+     ],
+     "purple": [
+      "penser à"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pienso"
+     ]
+    },
+    {
+     "blue": [
+      "pienso"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:134",
+  "level": "A1",
+  "de": "der",
+  "es": "el",
+  "type": "ACCENT",
+  "translation": "article défini masculin",
+  "forms": [
+   "el",
+   "él",
+   "los",
+   "al",
+   "del"
+  ],
+  "explanation": [
+   "Idée principale : l'article el est l'article défini masculin singulier : el libro, el perro. Au pluriel, on emploie los.",
+   "Él avec un accent écrit est le pronom « il, lui » : Él es mi hermano.",
+   "L'article el se contracte avec les prépositions a et de : a + el = al, de + el = del. Pas de contraction avec él : de él (de lui)."
+  ],
+  "examples": [
+   {
+    "es": "El perro está en el jardín.",
+    "lv": "Le chien est dans le jardin."
+   },
+   {
+    "es": "Él vive en Madrid.",
+    "lv": "Il habite à Madrid."
+   },
+   {
+    "es": "Voy al cine con él.",
+    "lv": "Je vais au cinéma avec lui."
+   },
+   {
+    "es": "Los niños juegan en el parque.",
+    "lv": "Les enfants jouent dans le parc."
+   },
+   {
+    "es": "Vengo del trabajo.",
+    "lv": "Je viens du travail."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "él",
+    "meaning": "il ; lui",
+    "example": "Él no lo sabe. – Il ne le sait pas."
+   },
+   {
+    "word": "la",
+    "meaning": "article défini féminin",
+    "example": "La casa es nueva. – La maison est neuve."
+   },
+   {
+    "word": "un",
+    "meaning": "article indéfini",
+    "example": "Tengo un perro. – J'ai un chien."
+   }
+  ],
+  "tip": [
+   "Avec accent écrit, on désigne une personne (él, il) ; sans accent, c'est l'article el.",
+   "Retiens : al = a + el, del = de + el."
+  ],
+  "important": [
+   "N'écris pas a el ni de el s'il s'agit de l'article ; les formes correctes sont al, del.",
+   "Certains noms féminins prennent l'article el : el agua, el aula."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "los",
+      "el"
+     ]
+    },
+    {
+     "blue": [
+      "Él"
+     ],
+     "purple": [
+      "il",
+      "lui"
+     ]
+    },
+    {
+     "blue": [
+      "del",
+      "el",
+      "al",
+      "él"
+     ],
+     "purple": [
+      "de lui"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "El",
+       "el"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Le chien",
+       "le jardin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Él"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Il"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "él",
+       "al"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "au cinéma",
+       "lui"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Los",
+       "el"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Les enfants",
+       "le parc"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "du travail"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "él"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "il",
+       "lui"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "article défini féminin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "un"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "article indéfini"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "él"
+     ],
+     "purple": [
+      "il"
+     ]
+    },
+    {
+     "blue": [
+      "del",
+      "el",
+      "al"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "del",
+      "el",
+      "al"
+     ]
+    },
+    {
+     "blue": [
+      "el"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:137",
+  "level": "A1",
+  "de": "die",
+  "es": "la",
+  "type": "DE",
+  "translation": "article défini féminin ; la",
+  "forms": [
+   "la",
+   "las"
+  ],
+  "explanation": [
+   "Idée principale : l'article la est l'article défini féminin singulier : la casa, la mesa. Au pluriel, on emploie las.",
+   "L'article la ne se contracte pas avec les prépositions a et de : a la playa, de la casa.",
+   "Le mot la est aussi un pronom féminin : La veo — je la vois."
+  ],
+  "examples": [
+   {
+    "es": "La casa es muy grande.",
+    "lv": "La maison est très grande."
+   },
+   {
+    "es": "Las chicas hablan español.",
+    "lv": "Les filles parlent espagnol."
+   },
+   {
+    "es": "Vamos a la playa.",
+    "lv": "Nous allons à la plage."
+   },
+   {
+    "es": "¿Conoces a Marta? —Sí, la conozco.",
+    "lv": "Tu connais Marta ? — Oui, je la connais."
+   },
+   {
+    "es": "¿La llave? No la encuentro.",
+    "lv": "La clé ? Je ne la trouve pas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el",
+    "meaning": "article défini masculin",
+    "example": "El coche es rojo. – La voiture est rouge."
+   },
+   {
+    "word": "una",
+    "meaning": "article indéfini féminin",
+    "example": "Tengo una pregunta. – J'ai une question."
+   },
+   {
+    "word": "lo",
+    "meaning": "article neutre ; le (pronom masculin)",
+    "example": "Lo veo. – Je le vois."
+   }
+  ],
+  "tip": [
+   "Apprends les noms avec leur article : la mano, el día.",
+   "Les mots en -ción, -dad prennent généralement l'article la : la canción, la ciudad."
+  ],
+  "important": [
+   "Le genre ne coïncide pas toujours en espagnol et en français : la leche, mais le lait est masculin en français.",
+   "Devant un a- tonique, on emploie l'article el au singulier : el agua (mais las aguas)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "las",
+      "la"
+     ]
+    },
+    {
+     "blue": [
+      "la playa",
+      "la casa"
+     ]
+    },
+    {
+     "blue": [
+      "La"
+     ],
+     "purple": [
+      "je la vois"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "La"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "La maison"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Las"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Les filles"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "à la plage"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "la connais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La",
+       "la"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "La clé",
+       "la trouve"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "article défini masculin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "una"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "article indéfini féminin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "article neutre",
+       "le"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "la"
+     ]
+    },
+    {
+     "blue": [
+      "la canción",
+      "la ciudad"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la"
+     ]
+    },
+    {
+     "blue": [
+      "las",
+      "el"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:139",
+  "level": "A1",
+  "de": "dieser",
+  "es": "este",
+  "type": "DE",
+  "translation": "ce ; celui-ci ; cette",
+  "forms": [
+   "este",
+   "esta",
+   "estos",
+   "estas",
+   "esto"
+  ],
+  "explanation": [
+   "Idée principale : este signifie « ce, celui-ci » et désigne quelque chose de proche de la personne qui parle : este libro.",
+   "Formes : este, esta, estos, estas. La forme neutre esto désigne quelque chose qui n'a pas été nommé : ¿Qué es esto?",
+   "En espagnol, il y a trois degrés de distance : este (celui-ci, près de moi), ese (celui-là, près de toi), aquel (celui qui est loin)."
+  ],
+  "examples": [
+   {
+    "es": "Este libro es muy interesante.",
+    "lv": "Ce livre est très intéressant."
+   },
+   {
+    "es": "Esta semana tengo mucho trabajo.",
+    "lv": "Cette semaine, j'ai beaucoup de travail."
+   },
+   {
+    "es": "¿Qué es esto?",
+    "lv": "Qu'est-ce que c'est ?"
+   },
+   {
+    "es": "Estos zapatos son nuevos.",
+    "lv": "Ces chaussures sont neuves."
+   },
+   {
+    "es": "Me quedo con este.",
+    "lv": "Je prends celui-ci."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ese",
+    "meaning": "ce ; celui-là (à proximité)",
+    "example": "¿Me das ese vaso? – Tu me donnes ce verre-là ?"
+   },
+   {
+    "word": "aquel",
+    "meaning": "celui-là (loin)",
+    "example": "Aquel edificio es antiguo. – Ce bâtiment là-bas est ancien."
+   },
+   {
+    "word": "esto",
+    "meaning": "ceci (neutre)",
+    "example": "Esto es para ti. – Ceci est pour toi."
+   }
+  ],
+  "tip": [
+   "Retiens les correspondances : aquí — este, ahí — ese, allí — aquel.",
+   "Pour les expressions de temps : esta mañana (ce matin), este año (cette année)."
+  ],
+  "important": [
+   "On ne met jamais esto devant un nom : este libro, et non esto libro.",
+   "Depuis 2010, on écrit este sans accent écrit même en l'absence de nom : Quiero este."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "este"
+     ],
+     "purple": [
+      "celui-ci"
+     ]
+    },
+    {
+     "blue": [
+      "estas",
+      "estos",
+      "esta",
+      "este",
+      "esto"
+     ]
+    },
+    {
+     "blue": [
+      "aquel",
+      "este",
+      "ese"
+     ],
+     "purple": [
+      "celui-ci",
+      "celui-là"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Este"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ce livre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Esta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Cette semaine"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "esto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ce que c'est"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ces chaussures"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "este"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "celui-ci"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ese"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ce",
+       "celui-là"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aquel"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "celui-là"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "esto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ceci"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aquel",
+      "este",
+      "ese"
+     ]
+    },
+    {
+     "blue": [
+      "esta",
+      "este"
+     ],
+     "purple": [
+      "ce matin",
+      "cette année"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "este",
+      "esto"
+     ]
+    },
+    {
+     "blue": [
+      "este"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:149",
+  "level": "A1",
+  "de": "du",
+  "es": "tú",
+  "type": "ACCENT",
+  "translation": "tu",
+  "forms": [
+   "tú",
+   "tu",
+   "te",
+   "ti",
+   "contigo"
+  ],
+  "explanation": [
+   "Idée principale : le pronom tú signifie « tu ». L'accent écrit le distingue du possessif tu (« ton, ta »).",
+   "En espagnol, on omet souvent le pronom, car la terminaison du verbe indique la personne : ¿Hablas español? On emploie tú pour insister ou marquer un contraste : Tú tienes razón.",
+   "Autres formes : te (« te »), ti (après une préposition : para ti), contigo (avec toi)."
+  ],
+  "examples": [
+   {
+    "es": "¿Tú eres Ana?",
+    "lv": "Tu es Ana ?"
+   },
+   {
+    "es": "¿De dónde eres?",
+    "lv": "D'où viens-tu ?"
+   },
+   {
+    "es": "Yo trabajo y tú estudias.",
+    "lv": "Moi, je travaille et toi, tu étudies."
+   },
+   {
+    "es": "Este regalo es para ti.",
+    "lv": "Ce cadeau est pour toi."
+   },
+   {
+    "es": "¿Puedo ir contigo?",
+    "lv": "Puis-je aller avec toi ?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tu",
+    "meaning": "ton ; ta",
+    "example": "Tu casa es bonita. – Ta maison est belle."
+   },
+   {
+    "word": "usted",
+    "meaning": "vous (de politesse, à une seule personne)",
+    "example": "¿Usted es el médico? – Vous êtes le médecin ?"
+   },
+   {
+    "word": "vosotros",
+    "meaning": "vous (à plusieurs personnes que l'on tutoie)",
+    "example": "¿Vosotros venís? – Vous venez ?"
+   }
+  ],
+  "tip": [
+   "Le pronom tú (« tu ») s'écrit avec un accent ; le possessif tu (« ton, ta »), sans accent.",
+   "En Espagne, le pronom tú est très répandu, même avec des jeunes que l'on ne connaît pas et des collègues."
+  ],
+  "important": [
+   "Après une préposition, emploie ti : para ti, sin ti ; pour « avec toi », dis contigo.",
+   "Écris ti sans accent écrit."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tú"
+     ],
+     "purple": [
+      "« tu »",
+      "ton",
+      "ta"
+     ]
+    },
+    {
+     "blue": [
+      "tú",
+      "Tú"
+     ]
+    },
+    {
+     "blue": [
+      "contigo",
+      "ti"
+     ],
+     "purple": [
+      "« te »",
+      "avec toi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Tú"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tu"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "tú"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "toi",
+       "tu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ti"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pour toi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "avec toi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tu"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ton",
+       "ta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "usted"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vous"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vosotros"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vous"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tú"
+     ],
+     "purple": [
+      "« tu »",
+      "ton",
+      "ta"
+     ]
+    },
+    {
+     "blue": [
+      "tú"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "contigo",
+      "ti"
+     ],
+     "purple": [
+      "avec toi"
+     ]
+    },
+    {
+     "blue": [
+      "ti"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:150",
+  "level": "A1",
+  "de": "dürfen",
+  "es": "poder",
+  "type": "IRREG",
+  "translation": "pouvoir ; avoir le droit de",
+  "forms": [
+   "poder",
+   "puedo",
+   "puedes",
+   "puede",
+   "podemos",
+   "pude",
+   "podré",
+   "pueda"
+  ],
+  "explanation": [
+   "Idée principale : poder signifie pouvoir ou avoir le droit de : il indique la capacité ou la permission, comme dans ¿Puedo entrar? (Puis-je entrer ?).",
+   "Au presente, le o devient ue : puedo, puedes, puede, pueden ; mais podemos, podéis. À l'indefinido pude, pudo ; au futuro podré ; au subjuntivo que pueda.",
+   "Pour une interdiction, on emploie no se puede (on ne peut pas) : Aquí no se puede fumar."
+  ],
+  "examples": [
+   {
+    "es": "¿Puedo abrir la ventana?",
+    "lv": "Puis-je ouvrir la fenêtre ?"
+   },
+   {
+    "es": "No puedo ir mañana.",
+    "lv": "Je ne peux pas venir demain."
+   },
+   {
+    "es": "Aquí no se puede aparcar.",
+    "lv": "On ne peut pas se garer ici."
+   },
+   {
+    "es": "Ayer no pude dormir.",
+    "lv": "Hier, je n'ai pas pu dormir."
+   },
+   {
+    "es": "¿Podemos hablar un momento?",
+    "lv": "Pouvons-nous parler un instant ?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "saber",
+    "meaning": "savoir (faire quelque chose)",
+    "example": "Sé conducir. – Je sais conduire."
+   },
+   {
+    "word": "deber",
+    "meaning": "devoir (obligation)",
+    "example": "Debes descansar. – Tu dois te reposer."
+   },
+   {
+    "word": "permitir",
+    "meaning": "permettre",
+    "example": "No está permitido fumar. – Il est interdit de fumer."
+   }
+  ],
+  "tip": [
+   "Pour la permission et la possibilité, emploie poder ; pour un savoir-faire, le verbe saber, comme en français.",
+   "Pour être plus poli : ¿Podría…? — Pourrais-je… ?"
+  ],
+  "important": [
+   "Ne dis pas ¿Sé nadar aquí? si tu demandes la permission ; la forme correcte est : ¿Puedo nadar aquí?",
+   "Les formes podemos et podéis ne changent pas : le ue apparaît seulement dans la syllabe tonique."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Puedo",
+      "poder"
+     ],
+     "purple": [
+      "pouvoir",
+      "avoir le droit de",
+      "Puis-je entrer"
+     ]
+    },
+    {
+     "blue": [
+      "podemos",
+      "puedes",
+      "puedo",
+      "podré",
+      "pueda",
+      "puede",
+      "pude"
+     ]
+    },
+    {
+     "blue": [
+      "puede"
+     ],
+     "purple": [
+      "on ne peut pas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Puedo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Puis-je"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puedo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ne peux pas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puede"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ne peut pas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pude"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "n'ai pas pu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Podemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pouvons-nous"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "saber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "savoir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "deber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "devoir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "permitir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "permettre"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "saber",
+      "poder"
+     ]
+    },
+    {
+     "purple": [
+      "Pourrais-je"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Puedo"
+     ]
+    },
+    {
+     "blue": [
+      "podemos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:154",
+  "level": "A1",
+  "de": "ein",
+  "es": "un",
+  "type": "DE",
+  "translation": "un ; article indéfini",
+  "forms": [
+   "un",
+   "una",
+   "uno",
+   "unos",
+   "unas"
+  ],
+  "explanation": [
+   "Idée principale : l'article un est l'article indéfini masculin (« un ») : un libro. Au féminin, on emploie una : una casa.",
+   "Au pluriel, unos, unas signifient quelques ou environ : unos amigos, unos diez euros.",
+   "Pour compter ou quand il n'y a pas de nom, au masculin on dit uno : —¿Cuántos? —Uno. Devant un nom, on emploie la forme un : un café."
+  ],
+  "examples": [
+   {
+    "es": "Tengo un hermano y una hermana.",
+    "lv": "J'ai un frère et une sœur."
+   },
+   {
+    "es": "¿Quieres un café?",
+    "lv": "Tu veux un café ?"
+   },
+   {
+    "es": "Vienen unos amigos a cenar.",
+    "lv": "Quelques amis viennent dîner."
+   },
+   {
+    "es": "—¿Cuántos billetes? —Uno, por favor.",
+    "lv": "— Combien de billets ? — Un, s'il vous plaît."
+   },
+   {
+    "es": "Cuesta unos veinte euros.",
+    "lv": "Ça coûte environ vingt euros."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el",
+    "meaning": "article défini",
+    "example": "El libro está aquí. – Le livre est ici."
+   },
+   {
+    "word": "uno",
+    "meaning": "un (pour compter)",
+    "example": "Solo quiero uno. – Je n'en veux qu'un."
+   },
+   {
+    "word": "algún",
+    "meaning": "quelque ; un",
+    "example": "¿Tienes algún problema? – Tu as un problème ?"
+   }
+  ],
+  "tip": [
+   "L'article un s'emploie avec un nom masculin, una avec un nom féminin.",
+   "Pour une profession après le verbe ser, on omet l'article : Soy médico."
+  ],
+  "important": [
+   "Ne dis pas uno café ; devant le nom, dis un café.",
+   "Devant un a- tonique, on emploie aussi l'article un au féminin : un agua, un aula."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "una",
+      "un libro"
+     ],
+     "purple": [
+      "« un »"
+     ]
+    },
+    {
+     "blue": [
+      "unas",
+      "unos"
+     ],
+     "purple": [
+      "quelques",
+      "environ"
+     ]
+    },
+    {
+     "blue": [
+      "uno",
+      "Uno",
+      "un café"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "una",
+       "un"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "un frère",
+       "une sœur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "un"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "un café"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Quelques amis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Uno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Un"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "environ"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "article défini"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "uno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "un"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "algún"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "quelque",
+       "un"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "una"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "uno",
+      "un"
+     ]
+    },
+    {
+     "blue": [
+      "un agua",
+      "un aula"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:157",
+  "level": "A1",
+  "de": "Eis",
+  "es": "el hielo • el helado",
+  "type": "DE",
+  "translation": "glace (eau gelée) ; glace (dessert)",
+  "forms": [
+   "hielo",
+   "helado",
+   "helados"
+  ],
+  "explanation": [
+   "Idée principale : en espagnol, il existe deux mots : el hielo désigne la glace (eau gelée), el helado désigne la glace (dessert).",
+   "Les deux sont masculins : el hielo, el helado ; au pluriel los hielos, los helados.",
+   "Helado est aussi un adjectif qui signifie « glacé, gelé » : Tengo las manos heladas."
+  ],
+  "examples": [
+   {
+    "es": "Un helado de chocolate, por favor.",
+    "lv": "Une glace au chocolat, s'il vous plaît."
+   },
+   {
+    "es": "¿Quieres hielo en el refresco?",
+    "lv": "Tu veux des glaçons dans ta boisson ?"
+   },
+   {
+    "es": "En invierno hay hielo en la calle.",
+    "lv": "En hiver, il y a de la glace dans la rue."
+   },
+   {
+    "es": "A los niños les encantan los helados.",
+    "lv": "Les enfants adorent les glaces."
+   },
+   {
+    "es": "El agua está helada.",
+    "lv": "L'eau est glacée."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la heladería",
+    "meaning": "glacier (commerce)",
+    "example": "Vamos a la heladería. – Allons chez le glacier."
+   },
+   {
+    "word": "frío",
+    "meaning": "froid",
+    "example": "Hace mucho frío. – Il fait très froid."
+   },
+   {
+    "word": "congelado",
+    "meaning": "surgelé ; congelé",
+    "example": "Compro pescado congelado. – J'achète du poisson surgelé."
+   }
+  ],
+  "tip": [
+   "Pour la glace (eau gelée), emploie hielo (avec h-, ie) ; pour le dessert, helado (avec h-, e).",
+   "Dans une boisson : con hielo — avec des glaçons."
+  ],
+  "important": [
+   "N'appelle pas une glace (dessert) hielo : dis un helado, et non un hielo.",
+   "Le h est muet en espagnol : hielo [yélo], helado [élado]."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el helado",
+      "el hielo",
+      "helado",
+      "hielo"
+     ],
+     "purple": [
+      "glace (eau gelée)",
+      "glace (dessert)"
+     ]
+    },
+    {
+     "blue": [
+      "el helado",
+      "el hielo",
+      "helados",
+      "helado",
+      "hielo"
+     ]
+    },
+    {
+     "blue": [
+      "Helado"
+     ],
+     "purple": [
+      "glacé",
+      "gelé"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "helado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "glace"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hielo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "glaçons"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hielo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "glace"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "helados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "glaces"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "helada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "glacée"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la heladería"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "glacier"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "frío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "froid"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "congelado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "surgelé",
+       "congelé"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "helado",
+      "hielo"
+     ],
+     "purple": [
+      "glace (eau gelée)"
+     ]
+    },
+    {
+     "blue": [
+      "hielo"
+     ],
+     "purple": [
+      "avec des glaçons"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "helado",
+      "hielo"
+     ]
+    },
+    {
+     "blue": [
+      "helado",
+      "hielo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:162",
+  "level": "A1",
+  "de": "er",
+  "es": "él",
+  "type": "ACCENT",
+  "translation": "il ; lui",
+  "forms": [
+   "él",
+   "el",
+   "lo",
+   "le"
+  ],
+  "explanation": [
+   "Idée principale : él avec un accent écrit signifie « il, lui ». Sans accent, el est un article.",
+   "En espagnol, on omet souvent él, car le verbe indique la personne : Vive en Madrid. On emploie él pour insister ou préciser le sujet.",
+   "Après une préposition, él reste inchangé : con él, para él. Le pronom complément d'objet direct est lo (« le »), le complément d'objet indirect est le (« lui »)."
+  ],
+  "examples": [
+   {
+    "es": "Él es mi hermano.",
+    "lv": "Lui, c'est mon frère."
+   },
+   {
+    "es": "Vive en Sevilla y trabaja en un hotel.",
+    "lv": "Il habite à Séville et travaille dans un hôtel."
+   },
+   {
+    "es": "Voy al cine con él.",
+    "lv": "Je vais au cinéma avec lui."
+   },
+   {
+    "es": "Este regalo es para él.",
+    "lv": "Ce cadeau est pour lui."
+   },
+   {
+    "es": "No lo conozco.",
+    "lv": "Je ne le connais pas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el",
+    "meaning": "article défini",
+    "example": "El chico es alto. – Le garçon est grand."
+   },
+   {
+    "word": "ella",
+    "meaning": "elle",
+    "example": "Ella es profesora. – Elle est professeure."
+   },
+   {
+    "word": "ellos",
+    "meaning": "ils ; eux",
+    "example": "Ellos viven aquí. – Ils habitent ici."
+   }
+  ],
+  "tip": [
+   "Avec accent écrit, on désigne une personne (él) ; sans accent, c'est l'article el.",
+   "Il n'y a pas de contraction dans de él ni a él : el libro de él."
+  ],
+  "important": [
+   "Même sur une majuscule, mets l'accent écrit : Él es…",
+   "N'écris pas del si tu veux dire « de lui » ; la forme correcte est : de él."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el",
+      "él"
+     ],
+     "purple": [
+      "il",
+      "lui"
+     ]
+    },
+    {
+     "blue": [
+      "él"
+     ]
+    },
+    {
+     "blue": [
+      "él",
+      "lo"
+     ],
+     "purple": [
+      "« le »",
+      "« lui »"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Él"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lui"
+      ]
+     }
+    },
+    {
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "él"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lui"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "él"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lui"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ne le connais pas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "article défini"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ella"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "elle"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ellos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ils",
+       "eux"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "él"
+     ]
+    },
+    {
+     "blue": [
+      "el",
+      "él"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Él"
+     ]
+    },
+    {
+     "blue": [
+      "él"
+     ],
+     "purple": [
+      "de lui"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:165",
+  "level": "A1",
+  "de": "erst",
+  "es": "solo • primero",
+  "type": "DE",
+  "translation": "seulement ; d'abord",
+  "forms": [
+   "solo",
+   "primero",
+   "primer",
+   "sola"
+  ],
+  "explanation": [
+   "Idée principale : les mots français « seulement » et « d'abord » correspondent à deux mots espagnols : solo signifie seulement (Solo tengo cinco euros), primero signifie d'abord, en premier (Primero comemos).",
+   "Pour dire « seulement maintenant, seulement hier » au sens de pas avant, on emploie hasta : No llegó hasta las diez (il n'est arrivé qu'à dix heures).",
+   "Solo peut aussi être un adjectif qui signifie seul : Vivo solo, Ana vive sola."
+  ],
+  "examples": [
+   {
+    "es": "Solo tengo cinco euros.",
+    "lv": "Je n'ai que cinq euros."
+   },
+   {
+    "es": "Primero estudio y luego salgo.",
+    "lv": "D'abord, j'étudie, puis je sors."
+   },
+   {
+    "es": "Es mi primer viaje a España.",
+    "lv": "C'est mon premier voyage en Espagne."
+   },
+   {
+    "es": "No llegó hasta las once.",
+    "lv": "Il n'est arrivé qu'à onze heures."
+   },
+   {
+    "es": "Mi abuela vive sola.",
+    "lv": "Ma grand-mère vit seule."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "solamente",
+    "meaning": "seulement (forme plus longue)",
+    "example": "Solamente quiero agua. – Je veux seulement de l'eau."
+   },
+   {
+    "word": "luego",
+    "meaning": "ensuite",
+    "example": "Luego te llamo. – Je t'appellerai ensuite."
+   },
+   {
+    "word": "todavía",
+    "meaning": "encore ; toujours",
+    "example": "Todavía no ha llegado. – Il n'est pas encore arrivé."
+   }
+  ],
+  "tip": [
+   "Ordre des actions : primero … luego … al final.",
+   "Devant un nom masculin, primero devient primer : el primer día."
+  ],
+  "important": [
+   "Depuis 2010, on écrit solo sans accent écrit même au sens de « seulement ».",
+   "Ne dis pas el primero día ; la forme correcte est : el primer día."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "primero",
+      "Primero",
+      "solo",
+      "Solo"
+     ],
+     "purple": [
+      "seulement",
+      "d'abord"
+     ]
+    },
+    {
+     "purple": [
+      "n'est arrivé qu'à"
+     ]
+    },
+    {
+     "blue": [
+      "sola",
+      "Solo",
+      "solo"
+     ],
+     "purple": [
+      "seul"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Solo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "n'ai que"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Primero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "D'abord"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "primer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "premier"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hasta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "n'est arrivé qu'à"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "seule"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "solamente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "seulement"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "luego"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ensuite"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "todavía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "encore",
+       "toujours"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "primero",
+      "luego"
+     ]
+    },
+    {
+     "blue": [
+      "primero",
+      "primer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "solo"
+     ]
+    },
+    {
+     "blue": [
+      "primero",
+      "primer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:167",
+  "level": "A1",
+  "de": "es",
+  "es": "ello",
+  "type": "DE",
+  "translation": "cela ; ça",
+  "forms": [
+   "ello",
+   "lo",
+   "esto",
+   "eso"
+  ],
+  "explanation": [
+   "Idée principale : contrairement au français, en espagnol, le sujet impersonnel équivalent à « ce » ou « il » reste généralement inexprimé : Es importante (c'est important), Llueve (il pleut).",
+   "Pour le complément d'objet « le », on emploie lo : No lo sé (je ne le sais pas). Pour désigner quelque chose, on emploie esto, eso : Eso es verdad.",
+   "Ello est un mot de la langue écrite et se place généralement après une préposition : por ello (c'est pourquoi), para ello (à cette fin)."
+  ],
+  "examples": [
+   {
+    "es": "Es muy fácil.",
+    "lv": "C'est très facile."
+   },
+   {
+    "es": "Hace frío hoy.",
+    "lv": "Il fait froid aujourd'hui."
+   },
+   {
+    "es": "No lo entiendo.",
+    "lv": "Je ne le comprends pas."
+   },
+   {
+    "es": "Eso no es verdad.",
+    "lv": "Ce n'est pas vrai."
+   },
+   {
+    "es": "Estaba cansado y por ello no salí.",
+    "lv": "J'étais fatigué et c'est pourquoi je ne suis pas sorti."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "lo",
+    "meaning": "le (complément d'objet)",
+    "example": "Lo sé. – Je le sais."
+   },
+   {
+    "word": "eso",
+    "meaning": "cela (pour désigner)",
+    "example": "¿Qué es eso? – Qu'est-ce que c'est que ça ?"
+   },
+   {
+    "word": "esto",
+    "meaning": "ceci",
+    "example": "Esto es mío. – Ceci est à moi."
+   }
+  ],
+  "tip": [
+   "En espagnol, on n'exprime pas le sujet impersonnel : Es tarde — il est tard.",
+   "Pour le temps qu'il fait, pas de pronom : Llueve, Hace calor."
+  ],
+  "important": [
+   "Ne dis pas Ello es importante ; la forme correcte est : Es importante.",
+   "Ello est rare dans la langue parlée ; on emploie plus souvent eso ou lo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {},
+    {
+     "blue": [
+      "esto",
+      "eso",
+      "Eso",
+      "lo"
+     ],
+     "purple": [
+      "je ne le sais pas"
+     ]
+    },
+    {
+     "blue": [
+      "Ello",
+      "ello"
+     ],
+     "purple": [
+      "c'est pourquoi",
+      "à cette fin"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "lv": {}
+    },
+    {
+     "lv": {}
+    },
+    {
+     "es": {
+      "blue": [
+       "lo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ne le comprends pas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Eso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ce"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "c'est pourquoi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "lo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "le"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "eso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cela"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "esto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ceci"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "il est tard"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "Ello"
+     ]
+    },
+    {
+     "blue": [
+      "Ello",
+      "eso",
+      "lo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:169",
+  "level": "A1",
+  "de": "etwas",
+  "es": "algo",
+  "type": "DE",
+  "translation": "quelque chose ; un peu",
+  "forms": [
+   "algo",
+   "nada"
+  ],
+  "explanation": [
+   "Idée principale : algo signifie quelque chose : ¿Quieres algo? À la forme négative, on emploie nada (rien) : No quiero nada.",
+   "Algo + adjectif signifie un peu, assez : Estoy algo cansado (je suis un peu fatigué).",
+   "Algo de + nom signifie un peu de quelque chose : algo de dinero."
+  ],
+  "examples": [
+   {
+    "es": "¿Quieres algo de beber?",
+    "lv": "Tu veux quelque chose à boire ?"
+   },
+   {
+    "es": "Tengo algo para ti.",
+    "lv": "J'ai quelque chose pour toi."
+   },
+   {
+    "es": "No veo nada.",
+    "lv": "Je ne vois rien."
+   },
+   {
+    "es": "Hoy estoy algo cansada.",
+    "lv": "Aujourd'hui, je suis un peu fatiguée."
+   },
+   {
+    "es": "¿Pasa algo?",
+    "lv": "Il se passe quelque chose ?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "nada",
+    "meaning": "rien",
+    "example": "No pasa nada. – Ce n'est rien."
+   },
+   {
+    "word": "alguien",
+    "meaning": "quelqu'un (personne)",
+    "example": "¿Hay alguien en casa? – Il y a quelqu'un à la maison ?"
+   },
+   {
+    "word": "un poco",
+    "meaning": "un peu",
+    "example": "Habla un poco más alto. – Parle un peu plus fort."
+   }
+  ],
+  "tip": [
+   "Pour une chose, emploie algo / nada ; pour une personne, alguien / nadie.",
+   "En espagnol, la double négation est correcte : No quiero nada."
+  ],
+  "important": [
+   "À la forme négative, ne dis pas No quiero algo ; la forme correcte est : No quiero nada.",
+   "Algo ne varie ni en genre ni en nombre."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "algo",
+      "nada"
+     ],
+     "purple": [
+      "quelque chose",
+      "rien"
+     ]
+    },
+    {
+     "blue": [
+      "Algo",
+      "algo"
+     ],
+     "purple": [
+      "un peu",
+      "assez"
+     ]
+    },
+    {
+     "blue": [
+      "Algo",
+      "algo"
+     ],
+     "purple": [
+      "un peu de quelque chose"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "algo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "quelque chose"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "algo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "quelque chose"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rien"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "algo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "un peu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "algo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "quelque chose"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "nada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rien"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "alguien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "quelqu'un"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "un poco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "un peu"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "alguien",
+      "algo",
+      "nada"
+     ]
+    },
+    {
+     "blue": [
+      "nada"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "algo",
+      "nada"
+     ]
+    },
+    {
+     "blue": [
+      "Algo"
+     ]
+    }
+   ]
+  }
+ }
+]
