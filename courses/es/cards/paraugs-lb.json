@@ -1,0 +1,939 @@
+[
+ {
+  "id": "a1:21",
+  "level": "A1",
+  "de": "aber",
+  "es": "pero",
+  "type": "DE",
+  "translation": "awer; mee",
+  "forms": [
+   "pero",
+   "sino"
+  ],
+  "explanation": [
+   "Haaptiddi: pero heescht „awer“ oder „mee“ — et dréckt e Géigesaz oder eng Aschränkung aus: Es caro, pero bueno.",
+   "Wann den éischten Deel verneent ass an den zweeten Deel dat richtegstellt („net …, mee …“), benotzt ee sino: No es rojo, sino azul.",
+   "Viru pero steet normalerweis e Komma."
+  ],
+  "examples": [
+   {
+    "es": "Es caro, pero muy bueno.",
+    "lv": "Et ass deier, awer ganz gutt."
+   },
+   {
+    "es": "Quiero ir, pero no tengo tiempo.",
+    "lv": "Ech wëll goen, awer ech hu keng Zäit."
+   },
+   {
+    "es": "Hablo inglés, pero no muy bien.",
+    "lv": "Ech schwätzen Englesch, awer net ganz gutt."
+   },
+   {
+    "es": "No es mi hermano, sino mi primo.",
+    "lv": "Dat ass net mäi Brudder, mee mäi Cousin."
+   },
+   {
+    "es": "Pero ¿qué dices?",
+    "lv": "Mee wat sees du do?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sino",
+    "meaning": "mee (net …, mee …)",
+    "example": "No vivo en Madrid, sino en Toledo. – Ech wunnen net zu Madrid, mee zu Toledo."
+   },
+   {
+    "word": "aunque",
+    "meaning": "obwuel",
+    "example": "Salgo aunque llueve. – Ech ginn eraus, obwuel et reent."
+   },
+   {
+    "word": "sin embargo",
+    "meaning": "trotzdeem",
+    "example": "Es difícil; sin embargo, es posible. – Et ass schwéier; trotzdeem ass et méiglech."
+   }
+  ],
+  "tip": [
+   "Steet virdrun d'Wuert no a korrigéiers du eppes — sino; soss — pero.",
+   "Dem lëtzebuergesche „mee“ kënne béid Wierder entspriechen: kuck, ob s du „net …, mee …“ soe kanns."
+  ],
+  "important": [
+   "So net No es rojo, pero azul; richteg ass: No es rojo, sino azul.",
+   "Pero kann och um Ufank vum Saz stoen, fir Iwwerraschung auszedrécken: Pero ¿por qué?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pero"
+     ],
+     "purple": [
+      "awer",
+      "mee"
+     ]
+    },
+    {
+     "blue": [
+      "sino"
+     ],
+     "purple": [
+      "mee"
+     ]
+    },
+    {
+     "blue": [
+      "pero"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "awer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "awer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "awer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mee"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mee"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mee"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aunque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "obwuel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sin embargo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "trotzdeem"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sino",
+      "pero"
+     ]
+    },
+    {
+     "purple": [
+      "mee"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pero",
+      "sino"
+     ]
+    },
+    {
+     "blue": [
+      "Pero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:78",
+  "level": "A1",
+  "de": "bei",
+  "es": "en casa de • cerca de",
+  "type": "DE",
+  "translation": "bei; no bei",
+  "forms": [
+   "en casa de",
+   "cerca de",
+   "cerca del"
+  ],
+  "explanation": [
+   "Haaptiddi: dat lëtzebuergescht „bei“ gëtt op Spuenesch jee no Bedeitung verschidden ausgedréckt. Bei engem doheem — en casa de: Estoy en casa de mis padres. No bei eppes — cerca de: cerca de la estación.",
+   "Bei den Dokter oder bei de Coiffer goen — ir al médico, ir a la peluquería; beim Dokter sinn — estar en el médico.",
+   "Cerca de + el gëtt zu cerca del: cerca del centro."
+  ],
+  "examples": [
+   {
+    "es": "Esta noche duermo en casa de Ana.",
+    "lv": "Dës Nuecht schlofen ech beim Ana."
+   },
+   {
+    "es": "Vivimos cerca de la estación.",
+    "lv": "Mir wunnen no bei der Gare."
+   },
+   {
+    "es": "El hotel está cerca del centro.",
+    "lv": "Den Hotel ass no beim Zentrum."
+   },
+   {
+    "es": "Mañana voy al médico.",
+    "lv": "Muer ginn ech bei den Dokter."
+   },
+   {
+    "es": "Trabajo en una empresa alemana.",
+    "lv": "Ech schaffen an enger däitscher Firma."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "junto a",
+    "meaning": "direkt niewent",
+    "example": "Siéntate junto a la ventana. – Setz dech direkt niewent d'Fënster."
+   },
+   {
+    "word": "al lado de",
+    "meaning": "niewent",
+    "example": "La farmacia está al lado del banco. – D'Apdikt ass niewent der Bank."
+   },
+   {
+    "word": "lejos de",
+    "meaning": "wäit ewech vun",
+    "example": "Vivo lejos del trabajo. – Ech wunne wäit ewech vun der Aarbecht."
+   }
+  ],
+  "tip": [
+   "Bei engem doheem — en casa de; no bei eppes — cerca de.",
+   "Bei den Dokter goen — ir al médico."
+  ],
+  "important": [
+   "So net cerca Ana, wann s du „beim Ana“ mengs; richteg ass: en casa de Ana.",
+   "Cerca de heescht „no bei“, net „direkt niewent“ — dofir benotzt ee junto a."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "Bei engem doheem",
+      "No bei"
+     ]
+    },
+    {
+     "blue": [
+      "ir al médico",
+      "ir a la peluquería",
+      "estar en el médico"
+     ],
+     "purple": [
+      "Bei den Dokter",
+      "bei de Coiffer",
+      "beim Dokter"
+     ]
+    },
+    {
+     "blue": [
+      "Cerca de",
+      "cerca del"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en casa de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beim Ana"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "no bei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "no beim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "al médico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bei den Dokter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "an"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "junto a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "direkt niewent"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "al lado de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "niewent"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lejos de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wäit ewech vun"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "Bei engem doheem",
+      "no bei"
+     ]
+    },
+    {
+     "blue": [
+      "ir al médico"
+     ],
+     "purple": [
+      "Bei den Dokter"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en casa de"
+     ],
+     "purple": [
+      "beim Ana"
+     ]
+    },
+    {
+     "blue": [
+      "Cerca de",
+      "junto a"
+     ],
+     "purple": [
+      "no bei",
+      "direkt niewent"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:542",
+  "level": "A1",
+  "de": "sein",
+  "es": "ser • estar",
+  "type": "PAIR",
+  "translation": "sinn",
+  "forms": [
+   "ser",
+   "estar",
+   "soy",
+   "eres",
+   "es",
+   "somos",
+   "son",
+   "estoy",
+   "estás",
+   "está",
+   "estamos",
+   "están"
+  ],
+  "explanation": [
+   "Haaptiddi: dem lëtzebuergesche Verb „sinn“ entspriechen op Spuenesch zwee Verben. Ser seet, wat eng Persoun oder eng Saach ass: Identitéit, Hierkonft, Beruff, Eegenschaft (Soy Ana, Soy de Riga, Es médico). Estar seet, wou eppes ass an a wéi engem Zoustand (Estoy en casa, Estoy cansado).",
+   "Béid Verbe sinn onreegelméisseg. Ser: soy, eres, es, somos, sois, son; fui; era. Estar: estoy, estás, está, estamos, estáis, están; estuve.",
+   "Bei verschiddenen Adjektiven ännert d'Bedeitung: ser listo (schlau sinn) — estar listo (prett sinn), ser aburrido (langweileg sinn) — estar aburrido (sech langweilen)."
+  ],
+  "examples": [
+   {
+    "es": "Soy profesora.",
+    "lv": "Ech sinn Enseignante."
+   },
+   {
+    "es": "Estoy en la oficina.",
+    "lv": "Ech sinn am Büro."
+   },
+   {
+    "es": "Madrid es muy bonita.",
+    "lv": "Madrid ass ganz schéin."
+   },
+   {
+    "es": "Hoy estoy muy contento.",
+    "lv": "Haut sinn ech ganz frou."
+   },
+   {
+    "es": "La fiesta es en mi casa.",
+    "lv": "D'Party ass bei mir doheem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hay",
+    "meaning": "et gëtt (existéieren)",
+    "example": "Hay un bar aquí. – Hei gëtt et eng Bar."
+   },
+   {
+    "word": "tener",
+    "meaning": "hunn",
+    "example": "Tengo un hermano. – Ech hunn e Brudder."
+   },
+   {
+    "word": "estar + -ando",
+    "meaning": "amgaang sinn (eppes geschitt elo)",
+    "example": "Estoy comiendo. – Ech sinn amgaang ze iessen."
+   }
+  ],
+  "tip": [
+   "Wien oder wat? Wéi vun Natur aus? — ser. Wou? Wéi fillt ee sech? — estar.",
+   "Wann eng Veranstaltung (Party, Concert) iergendwou stattfënnt, benotzt ee ser: El concierto es en el parque."
+  ],
+  "important": [
+   "D'Plaz, wou eppes ass, dréckt ee mat estar aus: Riga está en Letonia, net Riga es en Letonia.",
+   "So net Soy cansado; richteg ass: Estoy cansado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Ser",
+      "Soy",
+      "Es",
+      "Estar",
+      "Estoy"
+     ],
+     "purple": [
+      "sinn"
+     ]
+    },
+    {
+     "blue": [
+      "Ser",
+      "soy",
+      "eres",
+      "es",
+      "somos",
+      "son",
+      "Estar",
+      "estoy",
+      "estás",
+      "está",
+      "estamos",
+      "están"
+     ]
+    },
+    {
+     "blue": [
+      "ser listo",
+      "estar listo",
+      "ser aburrido",
+      "estar aburrido"
+     ],
+     "purple": [
+      "schlau sinn",
+      "prett sinn",
+      "langweileg sinn",
+      "sech langweilen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Soy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sinn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sinn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ass"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sinn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ass"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hay"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "et gëtt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hunn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar + -ando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "amgaang sinn"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ser",
+      "estar"
+     ]
+    },
+    {
+     "blue": [
+      "ser"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar",
+      "está"
+     ]
+    },
+    {
+     "blue": [
+      "Soy",
+      "Estoy"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:547",
+  "level": "A1",
+  "de": "sich",
+  "es": "se",
+  "type": "DE",
+  "translation": "sech",
+  "forms": [
+   "se",
+   "me",
+   "te",
+   "nos",
+   "os",
+   "sé"
+  ],
+  "explanation": [
+   "Haaptiddi: de Pronome se ass de Reflexivpronome fir d'3. Persoun (hien, si, Dir als Héiflechkeetsform, si am Plural): Se lava (hie wäscht sech). Fir déi aner Persounen: me, te, nos, os.",
+   "De Pronome se steet virum Verb: Se levanta temprano. Beim Infinitiv a beim Imperativ hänkt en hannendrun: levantarse, levántate.",
+   "Hien dréckt och eng allgemeng Handlung aus: Aquí se habla español (hei schwätzt ee Spuenesch), ¿Cómo se dice? (wéi seet een?)."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermano se llama Luis.",
+    "lv": "Mäi Brudder heescht Luis."
+   },
+   {
+    "es": "Se levanta a las seis.",
+    "lv": "Hie steet um sechs Auer op."
+   },
+   {
+    "es": "Me ducho por la mañana.",
+    "lv": "Ech dusche mech moies."
+   },
+   {
+    "es": "¿Cómo se escribe esta palabra?",
+    "lv": "Wéi schreift een dëst Wuert?"
+   },
+   {
+    "es": "Aquí no se puede fumar.",
+    "lv": "Hei däerf een net fëmmen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sé",
+    "meaning": "ech weess",
+    "example": "No lo sé. – Ech weess et net."
+   },
+   {
+    "word": "le",
+    "meaning": "him, hir",
+    "example": "Le doy el libro. – Ech ginn him d'Buch."
+   },
+   {
+    "word": "sí mismo",
+    "meaning": "sech selwer",
+    "example": "Habla de sí mismo. – Hie schwätzt vu sech selwer."
+   }
+  ],
+  "tip": [
+   "me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan.",
+   "Pronome se + 3. Persoun = „hei schwätzt een / seet een / däerf een“."
+  ],
+  "important": [
+   "De Pronome se (sech) schreift een ouni Accent; d'Form sé (ech weess) schreift ee mat Accent.",
+   "Wéi „sech“ ass de Pronome se en eegent Wuert, mee hie steet virum konjugéierte Verb: se lava (hie wäscht sech)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se lava",
+      "nos",
+      "os"
+     ],
+     "purple": [
+      "wäscht sech"
+     ]
+    },
+    {
+     "blue": [
+      "Se levanta",
+      "levantarse",
+      "levántate"
+     ]
+    },
+    {
+     "blue": [
+      "se habla",
+      "se dice"
+     ],
+     "purple": [
+      "schwätzt ee",
+      "seet een"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se llama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "heescht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se levanta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "steet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me ducho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dusche mech"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se escribe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "schreift een"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se puede"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "däerf een"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sé"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ech weess"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "le"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "him",
+       "hir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sí mismo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sech selwer"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me lavo",
+      "te lavas",
+      "se lava",
+      "nos lavamos",
+      "os laváis",
+      "se lavan"
+     ]
+    },
+    {
+     "purple": [
+      "schwätzt een",
+      "seet een",
+      "däerf een"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sé"
+     ],
+     "purple": [
+      "ech weess"
+     ]
+    },
+    {
+     "blue": [
+      "se lava"
+     ],
+     "purple": [
+      "wäscht sech"
+     ]
+    }
+   ]
+  }
+ }
+]

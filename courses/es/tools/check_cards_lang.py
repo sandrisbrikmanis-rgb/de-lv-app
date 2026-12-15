@@ -32,6 +32,7 @@ Vajag: pip install --break-system-packages spylls; Hunspell vārdnīcas no
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/sk_SK/sk_SK.{dic,aff} → $HUNSPELL_CACHE/sk/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/hr_HR/hr_HR.{dic,aff} → $HUNSPELL_CACHE/hr/
   https://raw.githubusercontent.com/LibreOffice/dictionaries/master/es/es_ES.{dic,aff} → $ES_HUNSPELL (bez paplašinājuma)
+  lb: https://raw.githubusercontent.com/wooorm/dictionaries/main/dictionaries/lb/index.{dic,aff} → $HUNSPELL_CACHE/lb/lb_LU.{dic,aff}
 Ja Hunspell nav pieejams, pārējās pārbaudes notiek (Hunspell izlaista; ar zilo/violeto pārbaudi daļēji).
 """
 import csv, json, os, random, re, sys
@@ -404,6 +405,15 @@ LANG = {
                foreign='āčēģīķļņšūžåøæßąćęłńśźżđěřůäöãõìòèàùïîôâêûőűÿşţșțăĀČĒĢĪĶĻŅŠŪŽÅØÆŁŃŚŹŻĆĐÄÖÃÕÌÒÈÀÙÏÎÔÂÊÛȘȚĂ', blue_ref=('en', 'de', 'hu'),
                blue_e={'a', 'e', 'i', 'o', 'u', 'y', 'me', 'te', 'ti', 'tu', 'se', 'si', 'mi', 'la', 'le', 'de', 'del', 'do', 'di', 'un', 'por', 'para', 'as', 'ha', 'he', 'mal', 'mar', 'mas', 'ora', 'hora', 'era', 'ama', 'va', 'ven', 've', 'ajo', 'ata', 'ato', 'sapo', 'mira', 'mire', 'mora', 'gota', 'copa', 'bota', 'nata', 'pata', 'rosa', 'pena', 'pare', 'fama', 'dele', 'vale', 'bien', 'nota', 'lista', 'festa', 'zona', 'persona', 'firma', 'fruta', 'data', 'vida', 'vela', 'radio', 'hotel', 'bar', 'film', 'tren', 'sport', 'euro', 'test', 'foto', 'video', 'temperatura', 'oferta', 'opera', 'porta', 'tableta', 'revista', 'ton', 'gris', 'litar', 'veto', 'vete', 'paga', 'vote', 'solo', 'gente', 'pasta', 'tres', 'ese', 'fin', 'plan', 'pro', 'pan', 'sal'},
                badwords=r"(?!)"),  # nevēlamās formas — sq_rules.BAD
+    # lb: luksemburgiešu (LOD.lu — claude_threads/lod.py; 2019. g. ortogrāfija; kā data/lb): „Haaptiddi:” (802×) + mazais burts (lietvārdam lielais), „Formen:” (258×), pēdiņas „…“ (iekšējās ‚…‘), taisns apostrofs ',
+    # uzruna du, usted / ustedes → Dir, vosotros → dir. Hunspell lb_LU — LibreOffice repo nav; wooorm/dictionaries dictionaries/lb/index.{dic,aff} → lb/lb_LU. ä ö ü ir DE_LETTERS sarakstā → letters (ß nav).
+    # lbv2 — claude_threads/fin_lb/lb_rules.py: vācu vārds (+ vācu Hunspell, ja ir), neiztulkots spāņu vārds, n-likums, darbības vārda vieta, hunn/sinn, méi … als, personvārda artikuls, uzruna, kails spāņu a/de/en/se/no → W.
+    'lb': dict(hun=CACHE + '/lb/lb_LU', main='Haaptiddi:', quotes='„“‚‘', letters='äöüÄÖÜ', lbv2=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]ettesch\w*|Lettland|Lett(?:en?|in|innen))(?![^\W\d_])', strip=r"(?:d'|den|de|dat|en|e|eng|sech)", badquotes='”"«»‹›', main_lower=False, script='lat',
+               foreign='āčēģīķļņšūžåøæąćęłńśźżđěřůãõìòőűşţșțăĀČĒĢĪĶĻŅŠŪŽÅØÆŁŃŚŹŻĆĐÃÕÌÒȘȚĂ', blue_ref=('en', 'de', 'hu'),
+               blue_e={'a', 'de', 'en', 'un', 'es', 'no', 'se', 'si', 'mi', 'lo', 'al', 'da', 'di', 'do', 'ni', 'o', 'u', 'e', 'y', 'ha', 'has', 'su', 'dos', 'ir', 'pan', 'dar', 'sol', 'vas', 'dame', 'uno', 'lee', 'uso', 'gas', 'ven', 'des', 'in', 'por', 'par', 'late', 'gen', 'este',
+                       'hotel', 'bar', 'foto', 'radio', 'metro', 'piano', 'kilo', 'taxi', 'plan', 'gratis', 'auto', 'moto', 'euro', 'café', 'pizza', 'club', 'internet', 'final', 'normal', 'total', 'social', 'genial', 'rival', 'legal', 'digital', 'original', 'fatal', 'personal', 'general', 'material', 'animal', 'tribunal', 'virus', 'motor', 'humor', 'festival', 'iris', 'base', 'liga', 'drama', 'dosis', 'trauma', 'diabetes', 'solar', 'bloc', 'cola', 'jersey', 'web', 'mantel', 'firma', 'examen', 'parte', 'causa', 'pastel', 'mango', 'aroma', 'agenda', 'camping', 'elegante', 'presente', 'urgente'},
+               badwords=r"(?!)"),  # nevēlamās formas — lb_rules.BAD
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -538,6 +548,23 @@ def sq_rules():
     return M
 
 
+def lb_rules():
+    p = os.path.join(HERE, 'claude_threads', 'fin_lb')
+    if p not in sys.path: sys.path.insert(0, p)
+    import lb_rules as M
+    return M
+
+
+_LB_DE = []
+def lb_de():
+    """lb: vācu Hunspell (vācu vārds luksemburgiešu tekstā → W); ja $HUNSPELL_CACHE/de nav, pārbaudi izlaiž"""
+    if not _LB_DE:
+        p = LANG['de']['hun']
+        if not os.path.exists(p + '.dic'): print(f'! {p}.dic nav — vācu vārdu pārbaude izlaista')
+        _LB_DE.append(Spell(p) if os.path.exists(p + '.dic') else None)
+    return _LB_DE[0]
+
+
 class Spell:
     def __init__(self, path, ok=(), cyr=False):
         self.cyr = cyr if hasattr(cyr, 'search') else (CYR if cyr else None)  # kirilicas/grieķu valodai vārds bez kirilicas nav mērķvalodas vārds (uk_UA spylls pieņem jebkuru latīņu vārdu)
@@ -632,17 +659,24 @@ def norm_alts(s, strip=r'(to|a|an|the)'):
     return out
 
 
+def nblue(text, term):
+    """lb: cik vietas zilais iekrāso — ui.js mazo sākumburtu salīdzina arī ar lielo (zilais „hotel” iekrāso arī LB lietvārdu „Hotel”)"""
+    cap = term[:1].upper() + term[1:]
+    return nwhole(text, term) + (nwhole(text, cap) if cap != term else 0)
+
+
 _REF = {}
 def blue_ref_n(l, cfg, cid, where, term, dflt):
     """cik reižu spāņu vārds tiešām ir tekstā — mazākais skaits atsauces valodu kartītēs (LV „ir/tu/par” ir arī LV vārdi)"""
     m = re.search(r'(explanation|tip|important)\[(\d+)\]', where)
-    if not m or ((cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2') or cfg.get('sqv2')) and term[:1].isupper()): return dflt  # pt: „Ser —” teikuma sākumā ir spāņu vārds kā LV
+    if not m or ((cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2') or cfg.get('sqv2') or cfg.get('lbv2')) and term[:1].isupper()): return dflt  # pt: „Ser —” teikuma sākumā ir spāņu vārds kā LV
     if not _REF:
         import glob
         for r in cfg['blue_ref']:
             for f in glob.glob(os.path.join(ROOT, 'cards', r, 'k-*.json')):
                 for c in json.load(open(f, encoding='utf-8')): _REF.setdefault(c['id'], []).append(c)
-    v = [nwhole(c[m.group(1)][int(m.group(2))], term) for c in _REF.get(cid, [])]
+    v = [(nblue if cfg.get('lbv2') else nwhole)(c[m.group(1)][int(m.group(2))], term) for c in _REF.get(cid, [])]
+    if cfg.get('lbv2') and v: v.append(dflt)
     return min(v) if v else dflt
 
 
@@ -694,6 +728,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
         elif cfg.get('main_lower') and re.match(r'\s*[^\W\d_]', c['explanation'][0][len(cfg['main']):]) \
                 and c['explanation'][0][len(cfg['main']):].lstrip()[:1].isupper():
             R('W', f'explanation[0]: pēc „{cfg["main"]}” lielais burts (jābūt mazajam, ja nav īpašvārds)')
+        if cfg.get('lbv2') and (m0 := re.match(r"\s*([^\W\d_]+)", c['explanation'][0][len(cfg['main']):])) and m0.group(1)[:1].isupper() and (SP(m0.group(1).lower()) or m0.group(1).lower() in spanish_tokens(c)):  # lb: lietvārdam un īpašvārdam lielais ir pareizi
+            R('W', f'explanation[0]: pēc „{cfg["main"]}” lielais burts (jābūt mazajam, ja nav lietvārds/īpašvārds): {m0.group(1)}')
         if cfg.get('agglut'):  # tr: pēc „Temel anlam:” turku vārds — lielais burts (TDK), spāņu vārds — kā LV
             m0 = re.match(r'\s*([^\W\d_]+)', c['explanation'][0][len(cfg['main']):])
             if m0 and m0.group(1)[:1].islower() and m0.group(1).lower() not in spanish_tokens(c) and not ES(m0.group(1)):
@@ -711,7 +747,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
             lt = LT.get(k, '')
             if not t.strip(): R('E', f'{k}: tukšs'); continue
             if t == lt and toks(lt) and any(w.lower() not in S for w in toks(lt)) \
-                    and not ((cfg.get('rov2') or cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2') or cfg.get('sqv2')) and all(w.lower() in S or ES(w) for w in toks(lt))) \
+                    and not ((cfg.get('rov2') or cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2') or cfg.get('sqv2') or cfg.get('lbv2')) and all(w.lower() in S or ES(w) for w in toks(lt))) \
                     and not all(SP(w) for w in toks(t)):  # pl „astma” = LV „astma”
                 R('E', f'{k}: netulkots (= LV): {t[:70]}')
             bad_l = {ch for ch in t if (ch in LV_LETTERS or ch in DE_LETTERS) and ch not in cfg['letters']}
@@ -873,6 +909,10 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 es_src = c['examples'][int(k[9])]['es'] if k.startswith('examples') else es_part(c['comparison'][int(k[11])]['example'])[0] if k.endswith('.example') else ''
                 for x in sq_rules().suffix(t, S, SP, ES, lt): R('E', f'{k}: {x}')
                 for x in sq_rules().check(t, pure, S, SP, ES, es_src, lt, k == 'explanation[0]', [c['es'], *c['forms'], lt]): R('W', f'{k}: {x}')
+            if cfg.get('lbv2'):  # lb: fin_lb/lb_rules.py
+                pure = k.startswith('examples') or k.endswith('.example') or k.endswith('.meaning') or k == 'translation'
+                es_src = c['examples'][int(k[9])]['es'] if k.startswith('examples') else es_part(c['comparison'][int(k[11])]['example'])[0] if k.endswith('.example') else ''
+                for x in lb_rules().check(t, pure, S, SP, ES, lb_de(), es_src, [c['es'], *c['forms'], lt]): R('W', f'{k}: {x}')
             if cfg.get('svsuf'):  # sv: zviedru galotne/artikuls/ģenitīvs pie spāņu vārda („sers”, „ser-et”, „ser:s” ✗ → „verbet ser”, „formerna av verbet ser”)
                 for m in re.finditer(r"(?<![^\W\d_])([A-Za-záéíóúüñÁÉÍÓÚÑ]+)[-:'’](s|n|t|en|et|na|ns|ens|ets|nas|arna|erna|orna|ar|er|or|ns)(?![^\W\d_])", t):
                     b = m.group(1)
@@ -1238,11 +1278,11 @@ def check_file(l, path, cfg, SP, ES, G, report):
         def acc_check(where, rules, text, allowed, src=None):
             if rules in (None, {}): return
             if not isinstance(rules, dict): R('E', f'{where}: akcenti nav objekts'); return
-            tc_ = text
-            if cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2'):  # violetais „«programa»” sedz portugāļu vārdu — zilais „programa” to neiekrāso (fin_pt/homograph_pt.py, fin_it/homograph_it.py)
+            tc_ = text; NW = nblue if cfg.get('lbv2') else nwhole
+            if cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2') or cfg.get('lbv2'):  # violetais „«programa»” sedz portugāļu vārdu — zilais „programa” to neiekrāso (fin_pt/homograph_pt.py, fin_it/homograph_it.py)
                 for x in rules.get('purple', []) or []:
                     if '«' in str(x): tc_ = tc_.replace(x, ' ')
-            if cfg.get('sqv2'):  # sq: violetais „„radio“” (fin_sq/homograph_sq.py)
+            if cfg.get('sqv2') or cfg.get('lbv2'):  # sq, lb: violetais „„radio“” (fin_sq/homograph_sq.py, fin_lb/homograph_lb.py)
                 for x in rules.get('purple', []) or []:
                     if '„' in str(x): tc_ = tc_.replace(x, ' ')
             for col, terms in rules.items():
@@ -1256,9 +1296,9 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     if col in ('blue', 'green'):
                         nes = [w for w in tw if w.lower() not in S and not ES(w)]
                         if nes: R('E', f'{where}.{col}: „{term}” nav spāņu ({nes})')
-                        elif term.lower() in cfg.get('blue_e', ()) and src is not None and nwhole(tc_, term) > (blue_ref_n(l, cfg, cid, where, term, nwhole(src, term)) if cfg.get('blue_ref') else nwhole(src, term)):
+                        elif term.lower() in cfg.get('blue_e', ()) and src is not None and NW(tc_, term) > (blue_ref_n(l, cfg, cid, where, term, NW(src, term)) if cfg.get('blue_ref') else NW(src, term)):
                             R('E', f'{where}.{col}: „{term}” iekrāso {l} palīgvārdu — izņem no zilā (fin_{l}/blue_{l}.py) vai liec garāku spāņu virkni („{term} casa”)')
-                        elif all(SP(w) for w in tw) and src is not None and nwhole(tc_, term) > nwhole(src, term):
+                        elif all(SP(w) for w in tw) and src is not None and NW(tc_, term) > NW(src, term):
                             R('W', f'{where}.{col}: „{term}” ir arī {l} vārds un tekstā ir biežāk nekā LV — vai neiekrāso {l} vārdu?')
                     if col == 'purple':
                         if cfg.get('huv2') and term.lower() in ('hogy', 'mint', 'nem', 'is', 'és', 'a', 'az', 'egy', 'van', 'hogy azt', 'meg', 'el') and term.lower() not in norm_alts(c['translation'], r'(?!)') and len(c['comparison'][0]) and term.lower() not in {y for x in c['comparison'] for y in norm_alts(x['meaning'], r'(?!)')}:
