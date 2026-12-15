@@ -273,7 +273,7 @@ LANG = {
                         r"|(?:[Mm]ig|[Þþ]ig|[Hh]ana) (?:finnst|fannst|líður|líkar|líkaði|sýnist|leiðist)|(?:[Mm]ig|[Mm]ér|[Þþ]ig|[Þþ]ér|[Hh]ana|[Hh]onum|[Hh]enni|[Þþ]eim) (?:hlakk\w+|kvíð\w+)"
                         r"|[Ff]yrir [^\W\d_]+ (?:árum|dögum|vikum|mánuðum|tímum|mínútum) síðan|[Ee]f (?:ég|þú|hann|hún|það|við|þið|þeir|þær|þau|maður) (?:myndi\w*|mundi\w*)"
                         r"|(?:er|ert|erum|eruð|eru|var|varst|vorum|voru) (?:ekki )?að (?:skilja|vita|elska|þekkja|heita|kosta|vilja|trúa|halda að|vonast|sitja|standa|liggja|eiga heima|búa(?= (?:í|á|hér|þar|með)(?![^\W\d_])))"  # vera að + stāvokļa verbs
-                        r"|[Hh]vorn annan|[Hh]vern annan|[Ss]ke|[Ss]keð\w*|[Ss]keður|[Óó]kei|[Ss]jens\w*|[Íí] samt(?:ali|ölum|ölunum|alinu)|[Íí] samræðum"
+                        r"|(?:[Ss]agt|[Ss]ögð|[Ss]agður|[Ss]agðar|[Ss]agðir|[Pp]antað\w*|[Pp]öntuð|[Mm]yndað\w*) með(?: sögninni| orðinu)?|[Mm]eð klukkutíma|[Ee]r (?:verslunin|staðurinn|maðurinn) sem|[Hh]vorn annan|[Hh]vern annan|[Ss]ke|[Ss]keð\w*|[Ss]keður|[Óó]kei|[Ss]jens\w*|[Íí] samt(?:ali|ölum|ölunum|alinu)|[Íí] samræðum"
                         r"|[Gg]et (?:ekki )?(?:koma|fara|gera|sjá|vera|hafa|segja|tala|hjálpa|skilja|borða|sofa)|(?:[Ee]ins og )?byggt eins og|þvo (?:sjálf\w+ sér|sér sjálf\w+)|[Aa]ð ekki [^\W\d_]+(?:ir|ar|ur)|[Kk]lukkan hálf (?:eitt og|tvö og)"
                         r"|[^\W\d_]+, (?:en|heldur)(?= )|[^\W\d_]+, (?:ef|þegar|af því að|því að|hvort|þó að|þótt|áður en|eftir að|svo að|til þess að|nema)(?= )"  # komats pirms saikļa (ritreglur § 21)
                         r"|[^\W\d_]+, að(?= (?:ég|þú|hann|hún|það|við|þið|þeir|þær|þau|maður)(?![^\W\d_])))(?![^\W\d_])"),
