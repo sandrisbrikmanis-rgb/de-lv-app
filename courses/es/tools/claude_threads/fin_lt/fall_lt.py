@@ -27,7 +27,7 @@ for k in ks:
                 av = lt_ord.look(v); lw = w.lower()
                 if not av or not all(x[1].startswith('lietv') and x[4] for x in av): continue
                 aw = lt_ord.look(w)
-                if aw and all(x[1].startswith(('īp. v.', 'aukš', 'nev.', 'veik.')) or x[0] in ('tas', 'šis', 'kitas', 'kuris', 'visas') for x in aw):
+                if aw and lw not in ('savo', 'tavo', 'mano', 'noriu', 'nori', 'labai', 'man', 'tau', 'jau', 'gerai', 'tiek', 'visai', 'reikia', 'tai', 'lietuviškai', 'ispaniškai', 'viso', 'visiškai') and not re.search(r'(?:iai|iau)$', lw) and all(x[1].startswith(('īp. v.', 'aukš', 'nev.', 'veik.')) or x[0] in ('tas', 'šis', 'kitas', 'kuris', 'visas') for x in aw):
                     A = {(G(x[2]), x[3], x[4]) for x in aw if x[4]}; B = {(x[2], x[3], x[4]) for x in av}
                     if A and not A & B: rep(k, c, f, 'SASKAŅA', frag)
                 cv = {x[4] for x in av}
