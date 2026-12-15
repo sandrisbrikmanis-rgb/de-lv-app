@@ -152,7 +152,7 @@ export HUNSPELL_CACHE=/tmp/hun ES_HUNSPELL=/tmp/hun/es/es_ES
 python3 tools/check_cards_lang.py lb cards/lb/k-NN.json …   # visi savas daļas faili
 ```
 - **`E` jābūt 0.** Spāņu tekstu NEKAD nemaini, lai apietu skriptu. Ja E ir par pareizu tekstu — atstāj un paskaidro PR.
-- **`W`** — izskati katru; kļūdas izlabo, pareizos atstāj un PR uzskaiti grupās. „vācu vārds”, „neiztulkots spāņu vārds”, „n-likums”, „nevēlams vārds/forma”, „darbības vārds beigās”, „V2”, „personvārds bez artikula”, „uzruna du”, „kails spāņu”, „pēdiņas” — gandrīz vienmēr labo (n-likuma trauksmes vācu kursa tekstos gandrīz visas bija īstas kļūdas); „Hunspell nepazīst” — pārbaudi ar `lod.py`: JA → atstāj, NEI → meklē citu vārdu (`--de`), izņemot salikteņus un īpašvārdus.
+- **`W`** — izskati katru; kļūdas izlabo, pareizos atstāj un PR uzskaiti grupās. „neiztulkots spāņu vārds”, „n-likums”, „nevēlams vārds/forma”, „darbības vārds beigās”, „V2”, „personvārds bez artikula”, „uzruna du”, „kails spāņu”, „pēdiņas” — gandrīz vienmēr labo (n-likuma trauksmes vācu kursa tekstos gandrīz visas bija īstas kļūdas); „vācu vārds” — vispirms `lod.py --de <vārds>` un ieliec luksemburgiešu vārdu; atstāj tikai īpašvārdu vai salikteni, kura abas daļas ir luksemburgiešu vārdi (`Radioapparat`); „Hunspell nepazīst” — pārbaudi ar `lod.py`: JA → atstāj, NEI → meklē citu vārdu (`--de`), izņemot salikteņus un īpašvārdus.
 - Ja vārdnīcas nevar lejupielādēt, palaid bez tām un norādi to PR.
 
 ## PR
