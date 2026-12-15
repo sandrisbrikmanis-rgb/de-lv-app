@@ -388,6 +388,14 @@ LANG = {
                         r"|[Ff]a (?:due|tre|molti|un) ann[io] che|[Dd]entro di (?:un|una|due|tre|poco)"
                         r"|[Ll]a (?:mia|tua|sua|nostra|vostra) (?:madre|sorella|nonna|moglie|figlia|zia|cugina|nipote|suocera)(?=[.,;:!?)»]|$| (?:è|ha|non|si|mi|ti|e|abita|vive|lavora|viene|sta|va|fa|dice|parla))"
                         r"|[Ii]l (?:mio|tuo|suo|nostro|vostro) (?:padre|fratello|nonno|marito|figlio|zio|cugino|nipote|suocero)(?=[.,;:!?)»]|$| (?:è|ha|non|si|mi|ti|e|abita|vive|lavora|viene|sta|va|fa|dice|parla)))(?![^\W\d_])"),
+    # fr: franču — Francijas norma (Académie, TLFi/CNRTL, Larousse; kā data/fr): „Idée principale :” (802×) + mazais burts, „Formes :” (252×), pēdiņas « … » ar parastu atstarpi (iekšējās “…”), atstarpe pirms : ; ? !, taisns apostrofs ',
+    # uzruna tu, usted / ustedes / vosotros → vous, tradicionālā ortogrāfija (connaître, août, événement), œ. Hunspell fr (LibreOffice zars libreoffice-25-8, fr_FR/fr.{dic,aff} → fr/fr_FR; master zarā faila vairs nav).
+    # frv2 — claude_threads/fin_fr/fr_rules.py: neiztulkots spāņu vārds, elīzija (le eau, l'haricot), saplūšana (de le), pieturzīmju atstarpes, être/avoir, si + conditionnel, bien que + indicatif, vais à manger, uzruna vous, kails spāņu de/se/que/la → W.
+    'fr': dict(hun=CACHE + '/fr/fr_FR', main='Idée principale :', quotes='«»“”', letters='', frv2=True, elis=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]etton(?:ne|nes|s)?|Lettonie)(?![^\W\d_])', strip=r'(?:le|la|les|un|une)', badquotes='„"‘’‚‹›', main_lower=True, script='lat',
+               foreign='āčēģīķļņšūžåøßąćęłńśźżđěřůäöãõìòőűşţșțăĀČĒĢĪĶĻŅŠŪŽÅØŁŃŚŹŻĆĐÄÖÃÕÌÒȘȚĂ', blue_ref=('en', 'de', 'hu'),
+               blue_e={'a', 'as', 'y', 'en', 'de', 'des', 'du', 'que', 'qui', 'si', 'se', 'me', 'te', 'la', 'le', 'les', 'un', 'tu', 'es', 'son', 'ni', 'on', 'nos', 'ce', 'par', 'sur', 'pour', 'sans', 'entre', 'contre', 'plus', 'tes', 'ses', 'mes', 'va', 'vas', 'sale', 'tarde', 'grande', 'mal', 'plan', 'sol', 'pan', 'dos', 'animal', 'total', 'final', 'normal', 'radio', 'piano', 'moto', 'taxi', 'libre', 'simple', 'triste', 'grave', 'noble', 'double', 'possible', 'horrible', 'terrible', 'venir', 'partir', 'sentir', 'servir', 'dormir', 'table', 'base', 'gratis', 'menu', 'coma', 'social', 'local', 'capital', 'original', 'principal', 'sensible', 'responsable', 'probable', 'culture', 'nature', 'port', 'lit', 'ton', 'ta', 'ma', 'sa', 'lui', 'ici', 'bien', 'rien', 'mois', 'tous', 'tout', 'ont', 'est', 'et', 'ou', 'il', 'ils', 'elle', 'nous', 'vous', 'singular', 'plural', 'verbo'},
+               badwords=r"(?!)"),  # nevēlamās formas — fr_rules.BAD
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -505,6 +513,16 @@ IT_ELIS = {'l', 'un', 'd', 'c', 's', 'm', 't', 'v', 'n', 'dell', 'all', 'dall', 
            'nient', 'qualcos', 'quand', 'qualcun', 'nessun', 'ciascun', 'grand', 'senz', 'altr', 'quant', 'ognun', 'null', 'buon', 'neanch', 'quattr', 'quarant', 'cinquant', 'vent', 'trent', 'sessant', 'settant', 'ottant', 'novant', 'cent', 'pover'}
 
 
+FR_ELIS = {'l', 'd', 'j', 'm', 't', 's', 'n', 'c', 'qu', 'jusqu', 'lorsqu', 'puisqu', 'quoiqu', 'quelqu', 'presqu', 'entr'}
+
+
+def fr_rules():
+    p = os.path.join(HERE, 'claude_threads', 'fin_fr')
+    if p not in sys.path: sys.path.insert(0, p)
+    import fr_rules as M
+    return M
+
+
 class Spell:
     def __init__(self, path, ok=(), cyr=False):
         self.cyr = cyr if hasattr(cyr, 'search') else (CYR if cyr else None)  # kirilicas/grieķu valodai vārds bez kirilicas nav mērķvalodas vārds (uk_UA spylls pieņem jebkuru latīņu vārdu)
@@ -524,9 +542,9 @@ class Spell:
             return True
         if self.cyr and not self.cyr.search(w):
             return False
-        if getattr(self, 'elis', False) and "'" in w:  # it: elīzija (l'acqua, un'amica, dell'anno) — abas daļas
+        if (E := getattr(self, 'elis', False)) and "'" in w and not (E is FR_ELIS and self.D.lookup(w)):  # it, fr: elīzija (l'acqua, un'amica; l'eau, qu'il) — abas daļas
             a, b = w.split("'", 1)
-            return a.lower() in IT_ELIS and self(b)
+            return a.lower() in E and self(b)
         if w not in self.cache:
             D = self.D
             r = bool(D.lookup(w) or D.lookup(w.lower()) or D.lookup(w.capitalize()))
@@ -603,7 +621,7 @@ _REF = {}
 def blue_ref_n(l, cfg, cid, where, term, dflt):
     """cik reižu spāņu vārds tiešām ir tekstā — mazākais skaits atsauces valodu kartītēs (LV „ir/tu/par” ir arī LV vārdi)"""
     m = re.search(r'(explanation|tip|important)\[(\d+)\]', where)
-    if not m or ((cfg.get('ptv2') or cfg.get('itv2')) and term[:1].isupper()): return dflt  # pt: „Ser —” teikuma sākumā ir spāņu vārds kā LV
+    if not m or ((cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2')) and term[:1].isupper()): return dflt  # pt: „Ser —” teikuma sākumā ir spāņu vārds kā LV
     if not _REF:
         import glob
         for r in cfg['blue_ref']:
@@ -678,7 +696,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
             lt = LT.get(k, '')
             if not t.strip(): R('E', f'{k}: tukšs'); continue
             if t == lt and toks(lt) and any(w.lower() not in S for w in toks(lt)) \
-                    and not ((cfg.get('rov2') or cfg.get('ptv2') or cfg.get('itv2')) and all(w.lower() in S or ES(w) for w in toks(lt))) \
+                    and not ((cfg.get('rov2') or cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2')) and all(w.lower() in S or ES(w) for w in toks(lt))) \
                     and not all(SP(w) for w in toks(t)):  # pl „astma” = LV „astma”
                 R('E', f'{k}: netulkots (= LV): {t[:70]}')
             bad_l = {ch for ch in t if (ch in LV_LETTERS or ch in DE_LETTERS) and ch not in cfg['letters']}
@@ -831,6 +849,10 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 for m in re.finditer(r'(?<![^\W\d_])(?:costruzione|espressione|verbo|parola|preposizione|congiunzione|pronome|sostantivo|aggettivo|forma|articolo|avverbio) ([A-ZÁÉÍÓÚÑ][a-záéíóúñü]*)(?= )', t):
                     if m.group(1).lower() in S: R('W', f'{k}: spāņu vārds aiz termina ar lielo burtu „{m.group()}” (mazais)')
                 if '“' in re.sub(r'«[^»]*»', '', t): R('W', f'{k}: “…” ārpus «…» (jābūt «…»): {t[:70]}')
+            if cfg.get('frv2'):  # fr: fin_fr/fr_rules.py
+                pure = k.startswith('examples') or k.endswith('.example') or k.endswith('.meaning') or k == 'translation'
+                es_src = c['examples'][int(k[9])]['es'] if k.startswith('examples') else es_part(c['comparison'][int(k[11])]['example'])[0] if k.endswith('.example') else ''
+                for x in fr_rules().check(t, pure, S, SP, ES, es_src, [c['es'], *c['forms'], lt]): R('W', f'{k}: {x}')
             if cfg.get('svsuf'):  # sv: zviedru galotne/artikuls/ģenitīvs pie spāņu vārda („sers”, „ser-et”, „ser:s” ✗ → „verbet ser”, „formerna av verbet ser”)
                 for m in re.finditer(r"(?<![^\W\d_])([A-Za-záéíóúüñÁÉÍÓÚÑ]+)[-:'’](s|n|t|en|et|na|ns|ens|ets|nas|arna|erna|orna|ar|er|or|ns)(?![^\W\d_])", t):
                     b = m.group(1)
@@ -1159,7 +1181,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     R('W', f'{k}: perfekt (har + supinum) ar noteiktu pagātnes laika apstākli — zviedriski preteritum („I går åt jag”): {t[:80]}')
             if cfg.get('ijek') and (ij := ijek_words(t, SP)):
                 R('W', f'{k}: iespējama ijekavica (ekavisks variants arī ir vārds) {ij}')
-            if re.search(r'\b(\w+) \1\b', t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
+            if re.search(r'\b(\w+) \1\b', re.sub(r'\b(?:[Nn]ous nous|[Vv]ous vous|se se)\b', ' ', t) if cfg.get('frv2') else t, re.I): R('W', f'{k}: vārds divreiz: {t[:80]}')
             if len(lt) >= 25 and not (0.5 <= len(t) / len(lt) <= 2.0):
                 R('W', f'{k}: garums {len(t)}/{len(lt)}: {t[:70]}')
             # Hunspell: mērķvalodas vārds vai spāņu vārds no kartītes / LV teksta
@@ -1177,7 +1199,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
             if cfg.get('huv2'):  # hu: spāņu īpašvārds ar ungāru galotni (Juannak, Anával, Lópezzel) — pareizi
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x[:-1]) and len(x) > 2 and len(w) - len(x) <= 6 for x in S))]
             if cfg.get('elis'):  # it: itāļu artikuls + spāņu termins (nell'indefinido, l'imperfecto) — pareizi
-                unk = [w for w in unk if not ("'" in w and w.split("'", 1)[0].lower() in IT_ELIS and (w.split("'", 1)[1].lower() in S or ES(w.split("'", 1)[1])))]
+                unk = [w for w in unk if not ("'" in w and w.split("'", 1)[0].lower() in SP.elis and (w.split("'", 1)[1].lower() in S or ES(w.split("'", 1)[1])))]
             if unk: R('W', f'{k}: Hunspell {l} nepazīst {unk}')
             # spāņu vārdi no LV teksta jāpatur
             lost = [w for w in toks(lt) if len(w) > 3 and w.lower() in S and not SP(w) and not whole(t, w) and not whole(t, w.lower())]
@@ -1195,7 +1217,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
             if rules in (None, {}): return
             if not isinstance(rules, dict): R('E', f'{where}: akcenti nav objekts'); return
             tc_ = text
-            if cfg.get('ptv2') or cfg.get('itv2'):  # violetais „«programa»” sedz portugāļu vārdu — zilais „programa” to neiekrāso (fin_pt/homograph_pt.py, fin_it/homograph_it.py)
+            if cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2'):  # violetais „«programa»” sedz portugāļu vārdu — zilais „programa” to neiekrāso (fin_pt/homograph_pt.py, fin_it/homograph_it.py)
                 for x in rules.get('purple', []) or []:
                     if '«' in str(x): tc_ = tc_.replace(x, ' ')
             for col, terms in rules.items():
@@ -1265,7 +1287,7 @@ def main():
     es_ok = {w.strip() for w in open(os.path.join(HERE, 'check_cards_ok.txt'), encoding='utf-8')} \
         if os.path.exists(os.path.join(HERE, 'check_cards_ok.txt')) else set()
     SP = Spell(cfg['hun'], ok, cyr=SCRIPT_RE.get(cfg.get('script'))); ES = Spell(ES_HUN, es_ok); G = glosses(l)
-    SP.circ = cfg.get('circ', False); SP.elis = cfg.get('elis', False)
+    SP.circ = cfg.get('circ', False); SP.elis = (FR_ELIS if l == 'fr' else IT_ELIS) if cfg.get('elis') else False
     cnt = Counter(); flagged = set(); allc = []
     def report(kind, path, cid, msg):
         cnt[kind] += 1; flagged.add(cid)

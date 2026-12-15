@@ -1,0 +1,930 @@
+[
+ {
+  "id": "a1:21",
+  "level": "A1",
+  "de": "aber",
+  "es": "pero",
+  "type": "DE",
+  "translation": "mais",
+  "forms": [
+   "pero",
+   "sino"
+  ],
+  "explanation": [
+   "Idée principale : pero signifie « mais » — il ajoute une opposition ou une restriction : Es caro, pero bueno.",
+   "Si la première partie est négative et que la seconde la corrige (« non pas …, mais … »), on emploie sino : No es rojo, sino azul.",
+   "Avant pero, on met généralement une virgule."
+  ],
+  "examples": [
+   {
+    "es": "Es caro, pero muy bueno.",
+    "lv": "C'est cher, mais très bon."
+   },
+   {
+    "es": "Quiero ir, pero no tengo tiempo.",
+    "lv": "Je veux y aller, mais je n'ai pas le temps."
+   },
+   {
+    "es": "Hablo inglés, pero no muy bien.",
+    "lv": "Je parle anglais, mais pas très bien."
+   },
+   {
+    "es": "No es mi hermano, sino mi primo.",
+    "lv": "Ce n'est pas mon frère, mais mon cousin."
+   },
+   {
+    "es": "Pero ¿qué dices?",
+    "lv": "Mais qu'est-ce que tu dis ?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sino",
+    "meaning": "mais (non pas …, mais …)",
+    "example": "No vivo en Madrid, sino en Toledo. – Je n'habite pas à Madrid, mais à Tolède."
+   },
+   {
+    "word": "aunque",
+    "meaning": "bien que, même si",
+    "example": "Salgo aunque llueve. – Je sors bien qu'il pleuve."
+   },
+   {
+    "word": "sin embargo",
+    "meaning": "cependant",
+    "example": "Es difícil; sin embargo, es posible. – C'est difficile ; cependant, c'est possible."
+   }
+  ],
+  "tip": [
+   "S'il y a le mot no avant et que tu corriges quelque chose — sino ; dans les autres cas — pero.",
+   "Le français « mais » peut correspondre aux deux : vérifie si tu peux dire « non pas …, mais … »."
+  ],
+  "important": [
+   "Ne dis pas No es rojo, pero azul ; la forme correcte est : No es rojo, sino azul.",
+   "Pero peut aussi se placer en début de phrase pour exprimer la surprise : Pero ¿por qué?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pero"
+     ],
+     "purple": [
+      "mais"
+     ]
+    },
+    {
+     "blue": [
+      "sino"
+     ],
+     "purple": [
+      "mais"
+     ]
+    },
+    {
+     "blue": [
+      "pero"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mais"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mais"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aunque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bien que",
+       "même si"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sin embargo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cependant"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sino",
+      "pero"
+     ]
+    },
+    {
+     "purple": [
+      "mais"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pero",
+      "sino"
+     ]
+    },
+    {
+     "blue": [
+      "Pero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:78",
+  "level": "A1",
+  "de": "bei",
+  "es": "en casa de • cerca de",
+  "type": "DE",
+  "translation": "chez ; près de",
+  "forms": [
+   "en casa de",
+   "cerca de",
+   "cerca del"
+  ],
+  "explanation": [
+   "Idée principale : « chez quelqu'un » se dit en espagnol en casa de : Estoy en casa de mis padres. « Près de quelque chose » se dit cerca de : cerca de la estación.",
+   "Aller chez le médecin ou chez le coiffeur se dit ir al médico, ir a la peluquería ; être chez le médecin se dit estar en el médico.",
+   "Cerca de + el se contracte en cerca del : cerca del centro."
+  ],
+  "examples": [
+   {
+    "es": "Esta noche duermo en casa de Ana.",
+    "lv": "Cette nuit, je dors chez Ana."
+   },
+   {
+    "es": "Vivimos cerca de la estación.",
+    "lv": "Nous habitons près de la gare."
+   },
+   {
+    "es": "El hotel está cerca del centro.",
+    "lv": "L'hôtel est près du centre."
+   },
+   {
+    "es": "Mañana voy al médico.",
+    "lv": "Demain, je vais chez le médecin."
+   },
+   {
+    "es": "Trabajo en una empresa alemana.",
+    "lv": "Je travaille dans une entreprise allemande."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "junto a",
+    "meaning": "juste à côté de",
+    "example": "Siéntate junto a la ventana. – Assieds-toi juste à côté de la fenêtre."
+   },
+   {
+    "word": "al lado de",
+    "meaning": "à côté de",
+    "example": "La farmacia está al lado del banco. – La pharmacie est à côté de la banque."
+   },
+   {
+    "word": "lejos de",
+    "meaning": "loin de",
+    "example": "Vivo lejos del trabajo. – J'habite loin du travail."
+   }
+  ],
+  "tip": [
+   "Chez une personne — en casa de ; à proximité — cerca de.",
+   "Aller chez le médecin — ir al médico."
+  ],
+  "important": [
+   "Ne dis pas cerca Ana si tu veux dire « chez Ana » ; la forme correcte est : en casa de Ana.",
+   "Cerca de signifie « près de », et non « juste à côté » : pour cela, on emploie junto a."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "chez",
+      "Près de"
+     ]
+    },
+    {
+     "blue": [
+      "ir al médico",
+      "ir a la peluquería",
+      "estar en el médico"
+     ],
+     "purple": [
+      "chez le médecin",
+      "chez le coiffeur"
+     ]
+    },
+    {
+     "blue": [
+      "Cerca de",
+      "cerca del"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en casa de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "chez"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "près de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "près du"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {
+      "purple": [
+       "chez le médecin"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {
+      "purple": [
+       "dans une entreprise"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "junto a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "juste à côté de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "al lado de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "à côté de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lejos de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "loin de"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "Chez",
+      "à proximité"
+     ]
+    },
+    {
+     "blue": [
+      "ir al médico"
+     ],
+     "purple": [
+      "chez le médecin"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en casa de"
+     ],
+     "purple": [
+      "chez"
+     ]
+    },
+    {
+     "blue": [
+      "Cerca de",
+      "junto a"
+     ],
+     "purple": [
+      "près de",
+      "juste à côté"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:542",
+  "level": "A1",
+  "de": "sein",
+  "es": "ser • estar",
+  "type": "PAIR",
+  "translation": "être",
+  "forms": [
+   "ser",
+   "estar",
+   "soy",
+   "eres",
+   "es",
+   "somos",
+   "son",
+   "estoy",
+   "estás",
+   "está",
+   "estamos",
+   "están"
+  ],
+  "explanation": [
+   "Idée principale : au verbe français « être » correspondent deux verbes espagnols. Ser indique ce qu'est une personne ou une chose : identité, origine, profession, caractéristique (Soy Ana, Soy de Riga, Es médico). Estar indique où se trouve quelque chose et dans quel état (Estoy en casa, Estoy cansado).",
+   "Les deux verbes sont irréguliers. Ser : soy, eres, es, somos, sois, son ; fui ; era. Estar : estoy, estás, está, estamos, estáis, están ; estuve.",
+   "Avec certains adjectifs, le sens change : ser listo (être intelligent) — estar listo (être prêt), ser aburrido (être ennuyeux) — estar aburrido (s'ennuyer)."
+  ],
+  "examples": [
+   {
+    "es": "Soy profesora.",
+    "lv": "Je suis professeure."
+   },
+   {
+    "es": "Estoy en la oficina.",
+    "lv": "Je suis au bureau."
+   },
+   {
+    "es": "Madrid es muy bonita.",
+    "lv": "Madrid est très belle."
+   },
+   {
+    "es": "Hoy estoy muy contento.",
+    "lv": "Aujourd'hui, je suis très content."
+   },
+   {
+    "es": "La fiesta es en mi casa.",
+    "lv": "La fête a lieu chez moi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hay",
+    "meaning": "il y a (exister)",
+    "example": "Hay un bar aquí. – Il y a un bar ici."
+   },
+   {
+    "word": "tener",
+    "meaning": "avoir",
+    "example": "Tengo un hermano. – J'ai un frère."
+   },
+   {
+    "word": "estar + -ando",
+    "meaning": "être en train de (action en cours)",
+    "example": "Estoy comiendo. – Je suis en train de manger."
+   }
+  ],
+  "tip": [
+   "Qui est-ce ? Comment est-ce par nature ? — ser. Où est-ce ? Comment se sent-on ? — estar.",
+   "Pour un événement (fête, concert), on emploie ser : El concierto es en el parque."
+  ],
+  "important": [
+   "Le lieu où se trouve quelque chose s'exprime avec estar : Riga está en Letonia, et non Riga es en Letonia.",
+   "Ne dis pas Soy cansado ; la forme correcte est : Estoy cansado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Ser",
+      "Soy",
+      "Es",
+      "Estar",
+      "Estoy"
+     ],
+     "purple": [
+      "être"
+     ]
+    },
+    {
+     "blue": [
+      "Ser",
+      "soy",
+      "eres",
+      "es",
+      "somos",
+      "son",
+      "Estar",
+      "estoy",
+      "estás",
+      "está",
+      "estamos",
+      "están"
+     ]
+    },
+    {
+     "blue": [
+      "ser listo",
+      "estar listo",
+      "ser aburrido",
+      "estar aburrido"
+     ],
+     "purple": [
+      "être intelligent",
+      "être prêt",
+      "être ennuyeux",
+      "s'ennuyer"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Soy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "est"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "a lieu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hay"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "il y a"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "avoir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar + -ando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "être en train de"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ser",
+      "estar"
+     ]
+    },
+    {
+     "blue": [
+      "ser"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar",
+      "está"
+     ]
+    },
+    {
+     "blue": [
+      "Soy",
+      "Estoy"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:547",
+  "level": "A1",
+  "de": "sich",
+  "es": "se",
+  "type": "DE",
+  "translation": "se ; soi",
+  "forms": [
+   "se",
+   "me",
+   "te",
+   "nos",
+   "os",
+   "sé"
+  ],
+  "explanation": [
+   "Idée principale : le pronom se est le pronom réfléchi de la 3e personne (il, elle, vous de politesse, ils, elles) : Se lava (il se lave). Pour les autres personnes : me, te, nos, os.",
+   "Le pronom se précède le verbe : Se levanta temprano. À l'infinitif et à l'impératif, on l'attache à la fin du verbe : levantarse, levántate.",
+   "Il exprime aussi une action générale : Aquí se habla español (ici, on parle espagnol), ¿Cómo se dice? (comment dit-on ?)."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermano se llama Luis.",
+    "lv": "Mon frère s'appelle Luis."
+   },
+   {
+    "es": "Se levanta a las seis.",
+    "lv": "Il se lève à six heures."
+   },
+   {
+    "es": "Me ducho por la mañana.",
+    "lv": "Je me douche le matin."
+   },
+   {
+    "es": "¿Cómo se escribe esta palabra?",
+    "lv": "Comment s'écrit ce mot ?"
+   },
+   {
+    "es": "Aquí no se puede fumar.",
+    "lv": "Ici, on ne peut pas fumer."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sé",
+    "meaning": "je sais",
+    "example": "No lo sé. – Je ne sais pas."
+   },
+   {
+    "word": "le",
+    "meaning": "lui (à lui, à elle)",
+    "example": "Le doy el libro. – Je lui donne le livre."
+   },
+   {
+    "word": "sí mismo",
+    "meaning": "soi-même, lui-même",
+    "example": "Habla de sí mismo. – Il parle de lui-même."
+   }
+  ],
+  "tip": [
+   "me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan.",
+   "Pronom se + 3e personne = « ici, on parle / on dit / on peut »."
+  ],
+  "important": [
+   "Le pronom se s'écrit sans accent ; la forme sé (je sais) s'écrit avec un accent.",
+   "Comme en français, le pronom se est un mot séparé devant le verbe conjugué : se lava (il se lave)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se lava",
+      "nos",
+      "os"
+     ],
+     "purple": [
+      "se lave"
+     ]
+    },
+    {
+     "blue": [
+      "Se levanta",
+      "levantarse",
+      "levántate"
+     ]
+    },
+    {
+     "blue": [
+      "se habla",
+      "se dice"
+     ],
+     "purple": [
+      "on parle",
+      "dit-on"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se llama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s'appelle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se levanta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se lève"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me ducho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "me douche"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se escribe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s'écrit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se puede"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "on ne peut pas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sé"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "je sais"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "le"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lui"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sí mismo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "soi-même",
+       "lui-même"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me lavo",
+      "te lavas",
+      "se lava",
+      "nos lavamos",
+      "os laváis",
+      "se lavan"
+     ]
+    },
+    {
+     "purple": [
+      "on parle",
+      "on dit",
+      "on peut"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sé"
+     ],
+     "purple": [
+      "je sais"
+     ]
+    },
+    {
+     "blue": [
+      "se lava"
+     ],
+     "purple": [
+      "se lave"
+     ]
+    }
+   ]
+  }
+ }
+]
