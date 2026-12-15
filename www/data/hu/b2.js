@@ -25965,7 +25965,7 @@ const B2_WORDS = [
   },
   {
     "de": "vollbringen",
-    "lv": "véghezvisz • megvalósít",
+    "lv": "véghez visz • megvalósít",
     "level": "B2"
   },
   {
