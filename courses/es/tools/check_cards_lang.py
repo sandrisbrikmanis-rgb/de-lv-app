@@ -502,7 +502,7 @@ class _Multi:
 
 
 IT_ELIS = {'l', 'un', 'd', 'c', 's', 'm', 't', 'v', 'n', 'dell', 'all', 'dall', 'nell', 'sull', 'coll', 'quell', 'quest', 'dov', 'com', 'cos', 'anch', 'sant', 'bell', 'mezz', 'tutt',
-           'nient', 'qualcos', 'quand', 'qualcun', 'nessun', 'ciascun', 'grand', 'senz', 'altr', 'quant', 'ognun', 'null', 'buon', 'neanch', 'quattr', 'quarant', 'cinquant', 'vent', 'trent'}
+           'nient', 'qualcos', 'quand', 'qualcun', 'nessun', 'ciascun', 'grand', 'senz', 'altr', 'quant', 'ognun', 'null', 'buon', 'neanch', 'quattr', 'quarant', 'cinquant', 'vent', 'trent', 'sessant', 'settant', 'ottant', 'novant', 'cent', 'pover'}
 
 
 class Spell:
@@ -650,7 +650,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
             if set(x) != {'word', 'meaning', 'example'}: R('E', f'comparison[{i}] atslēgas {sorted(x)}')
             if x.get('word') != lx['word']:
                 # atļauts tulkot tikai LV daļas (iekavās vai LV termins, piem. „volver a + infinitīvs”)
-                sw = lambda w: [t for t in toks(re.sub(r'\(.*?\)', ' ', w)) if ES(t) and t.lower() != 'infinitivo' and not re.search('[āčēģīķļņšūž]', t.lower())]
+                sw = lambda w: [t for t in toks(re.sub(r'\(.*?\)', ' ', w)) if ES(t) and t.lower() not in ('infinitivo', 'infinito') and not re.search('[āčēģīķļņšūž]', t.lower())]
                 if sw(x.get('word', '')) != sw(lx['word']) or not re.search(r'[\(āčēģīķļņšūž]', lx['word'], re.I):
                     R('E', f'comparison[{i}].word mainīts: {x.get("word")!r}')
             if x.get('example', '').count(' – ') != 1: R('E', f'comparison[{i}].example: jābūt vienai „ – ”')
@@ -1176,6 +1176,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x[:-1]) and len(x) > 2 and len(w) - len(x) <= 4 for x in S))]
             if cfg.get('huv2'):  # hu: spāņu īpašvārds ar ungāru galotni (Juannak, Anával, Lópezzel) — pareizi
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x[:-1]) and len(x) > 2 and len(w) - len(x) <= 6 for x in S))]
+            if cfg.get('elis'):  # it: itāļu artikuls + spāņu termins (nell'indefinido, l'imperfecto) — pareizi
+                unk = [w for w in unk if not ("'" in w and w.split("'", 1)[0].lower() in IT_ELIS and (w.split("'", 1)[1].lower() in S or ES(w.split("'", 1)[1])))]
             if unk: R('W', f'{k}: Hunspell {l} nepazīst {unk}')
             # spāņu vārdi no LV teksta jāpatur
             lost = [w for w in toks(lt) if len(w) > 3 and w.lower() in S and not SP(w) and not whole(t, w) and not whole(t, w.lower())]
