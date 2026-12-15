@@ -46,7 +46,7 @@ BAD = re.compile(NB + r"(?:"
 PEOPLE_LOW = re.compile(NB + r"(?:(?:[Uu]n|[Uu]ne|[Ll]es|[Dd]es|[Dd]eux|[Aa]ux|[Cc]et|[Cc]ette|[Cc]es|[Bb]eaucoup d') ?)(" + PEOPLE + r")(?= (?:est|sont|a|ont|m'|qui|et|de|vit|vivent|habite\w*|parle\w*)" + NE + r"|[.,;:!?]|$)")
 VOUS = re.compile(r'(?:^|[.;:!?—] )(?:(?:Ne |N\'|ne |n\')(?:confondez|utilisez|dites|oubliez|écrivez|mettez|traduisez|employez)|Utilisez|Employez|Dites|Écrivez|Retenez|Notez|Rappelez-vous|Souvenez-vous|Faites attention|Pensez à|Choisissez|Vérifiez|Regardez bien)' + NE)
 TERM = re.compile(r'prépos|pronom|articl|mot|lettre|form|conjonc|termin|désin|partic|syllab|son|voyelle|consonne|groupe|suffixe|préfixe|verb|particip|infinitif|adverbe|adjectif|possessif|\+|[\-–—/]\s*$', re.I)
-BARE = re.compile(NB + r"(a|y|en|de|que|si|se|me|te|la|le|les|un|tu|es|son|sale|entre|sur|ni|les|par)(?=[.,;)]| ?:)")
+BARE = re.compile(r"(?<!['\w])(a|y|en|de|que|si|se|me|te|la|le|les|un|tu|es|son|sale|entre|sur|ni|les|par)(?=[.,;)]| ?:)")
 
 
 def strip_es(t):
@@ -61,6 +61,7 @@ def check(t, pure, S, SP, ES, es_src='', allowed_bare=()):
     toks = re.findall(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*", tq)
     if pure:
         sw = [w for w in toks if w[:1].islower() and (w in ES_ONLY or not SP(w)) and (ES(w) or w in S)]
+        sw = [w for w in sw if w not in ('mis', 'sobre')]  # a mis, être sobre — pareizi franču vārdi
         if sw: o.append(f'spāņu (ne franču) vārds franču tekstā {sw}: {t[:80]}')
     for m in BAD.finditer(t): o.append(f'nevēlami vārdi/forma „{m.group()}”: …{t[max(0, m.start() - 25):m.end() + 25]}…')
     for m in PEOPLE_LOW.finditer(t):
