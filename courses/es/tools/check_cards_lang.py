@@ -740,11 +740,12 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     b, sep, suf = m.groups()
                     if not (b[:1].islower() and b.lower() in S and len(b) > 1 and b.lower() not in GR_LETTERS) or m.group() in lt: continue
                     if sep != '-' or suf in LSUF or suf in ('o', 'u', 'a', 'e'): R('E', f'{k}: lietuviešu galotne pie spāņu vārda „{m.group()}” (vajag: „veiksmažodžio {b}”, „žodis {b}”)')
+                LTW = {x.lower() for x in toks(c['es'] + ' ' + ' '.join(c['forms']))} | {'subjuntivo', 'indicativo', 'indefinido', 'imperfecto', 'gerundio', 'participio', 'infinitivo', 'imperativo', 'futuro'}
                 for w in toks(t):
                     if len(w) > 3 and w[:1].islower() and w.lower() not in S and not ES(w) and not SP(w) and w not in set(toks(lt)):
                         for suf in LSUF:
                             b = w[:-len(suf)]
-                            if w.endswith(suf) and len(b) > 1 and b not in GR_LETTERS and (b in S or len(b) > 3 and (b + 'o' in S or b + 'a' in S) and (b + 'o' if b + 'o' in S else b + 'a') in {x.lower() for x in toks(c['es'] + ' ' + ' '.join(c['forms']))} | {'subjuntivo', 'indicativo', 'indefinido', 'imperfecto', 'gerundio', 'participio'}):
+                            if w.endswith(suf) and len(b) > 1 and b not in GR_LETTERS and (b in S or len(b) > 2 and {b + 'o', b + 'a'} & LTW):
                                 R('E', f'{k}: lietuviešu galotne pie spāņu vārda „{w}” (vajag: „veiksmažodis …”, „žodis …”, „subjuntivo nuosaka”)'); break
                 if not k.startswith('examples') and not k.endswith('.example'):
                     BARE = r'(ir|o|su|tu|dar|mano|mes|para|ten|tos|jo|a|y|e|u|de|se|si|la|lo|le|me|te|no|en|el|mi|un|ha|he|da|es|ya|al|sala|nota)'
@@ -785,7 +786,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         R('W', f'{k}: trūkst komata pirms „{m.group(2)}”: …{t[max(0, m.start() - 15):m.end() + 15]}…')
                 for m in re.finditer(r'(?<![^\W\d_])kad (?:ne)?([^\W\d_]+ti|[^\W\d_]+tis)(?![^\W\d_])', t):
                     an = lt_ord.look(m.group(1)) or lt_ord.look(re.sub('is$', '', m.group(1)))
-                    if any(x[3] == 'bendratis' for x in an) and not re.match(r'[^.,;!?]*(?<![^\W\d_])(?:reik|gal|tur|nor|sunk|leng|svarb|tek|draud|verta|privalo|pavyk|būt|laik|malon|blog|ger|metas|teks|nustoj|pradė|ketin|bijo|mėgst|patin|yra)', t[m.end():]):
+                    if (any(x[3] == 'bendratis' for x in an) or not an and SP(m.group(1))) and not re.match(r'[^.,;!?]*(?<![^\W\d_])(?:reik|gal|tur|nor|sunk|leng|svarb|tek|draud|verta|privalo|pavyk|būt|laik|malon|blog|ger|metas|teks|nustoj|pradė|ketin|bijo|mėgst|patin|yra)', t[m.end():]):
                         R('W', f'{k}: „kad” + bendratis — vajag tariamoji („kad nusipirktų”) vai bendratis bez kad: …{t[max(0, m.start() - 20):m.end() + 15]}…')
                 if re.search(r'“[^\s.,;:!?)—–“‘\]…]|(?:^|[\s(])“[^\W\d_]', t): R('W', f'{k}: atverošās pēdiņas jābūt „ (…“ tikai beigās): {t[:70]}')
                 if '‚' in re.sub(r'„[^“]*“', '', t): R('W', f'{k}: ‚…‘ ārpus „…“ (jābūt „…“): {t[:70]}')
