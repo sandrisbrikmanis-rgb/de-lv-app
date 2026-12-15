@@ -268,7 +268,7 @@ LANG = {
                         r"|Janúar|Febrúar|Mars|Apríl|Maí|Júní|Júlí|Ágúst|September|Október|Nóvember|Desember)"  # mazais burts
                         r"|spánverj\w*|íslending\w*|þjóðverj\w*|englending\w*|norðm(?:aður|enn|ann)|ítal(?:i|ir)|portúgal(?:i|ir)"  # lielais burts
                         r"|[Aa]fhverju|[Ee]insog|[Aa]llskonar|[Aa]llstaðar|[Aa]llsstaðar|[Aa]nnars?staðar|[Ee]inhvers?staðar|[Ss]emsagt|[Ss]vosem|[Úú]taf|[Uu]ppá|[Ii]nná|[Íí]nní|[Ii]nní|[Aa]fþví|[Tt]ilað|[Ee]inhverntíman?n?|[Ee]nnþá|[Ff]yrirfram"
-                        r"|[Hh]insvegar|[Aa]nnarsvegar|[Ee]inusinni|[Þþ]essvegna|[Hh]versvegna|[Íí]kring|[Íí]dag|[Íí]gær|[Áá]morgun|[Ee]itthver\w*|[Ee]ikkað|[Bb]áðumegin|[Vv]erzl\w*|[Vv]itlaus(?=x)"  # saliktā rakstība (ritreglur 2.5–2.7)
+                        r"|[Hh]insvegar|[Aa]nnarsvegar|[Ee]inusinni|[Þþ]essvegna|[Hh]versvegna|[Íí]kring|[Íí]dag|[Íí]gær|[Áá]morgun|[Ee]itthver(?!t(?![^\W\d_]))\w*|[Ee]ikkað|[Bb]áðumegin|[Vv]erzl\w*|[Vv]itlaus(?=x)"  # saliktā rakstība (ritreglur 2.5–2.7)
                         r"|(?:[Mm]ér|[Þþ]ér|[Ss]ér|[Hh]onum|[Hh]enni|[Þþ]eim) (?:langar|langaði|vantar|vantaði|dreymir|dreymdi|grunar|grunaði|minnir|minnti)(?! á(?![^\W\d_]))"  # þágufallssýki
                         r"|(?:[Mm]ig|[Þþ]ig|[Hh]ana) (?:finnst|fannst|líður|líkar|líkaði|sýnist|leiðist)|(?:[Mm]ig|[Mm]ér|[Þþ]ig|[Þþ]ér|[Hh]ana|[Hh]onum|[Hh]enni|[Þþ]eim) (?:hlakk\w+|kvíð\w+)"
                         r"|[Ff]yrir [^\W\d_]+ (?:árum|dögum|vikum|mánuðum|tímum|mínútum) síðan|[Ee]f (?:ég|þú|hann|hún|það|við|þið|þeir|þær|þau|maður) (?:myndi\w*|mundi\w*)"
@@ -546,7 +546,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 ba = re.findall(r"[\u0400-\u04FF]['\u02BC][\u0400-\u04FF]", t)
                 if ba: R('W', f'{k}: apostrofs jābūt {cfg["apos"]} {ba}')
             if re.search(cfg['lvname'], t): R('W', f'{k}: min latviešu valodu: {t[:80]}')
-            if cfg.get('badwords') and (bw := [x for x in re.findall(cfg['badwords'], t) if x.lower() not in S]):
+            if cfg.get('badwords') and (bw := [x for x in re.findall(cfg['badwords'], t) if x.lower() not in S and not (cfg.get('isv2') and x.endswith(', en') and x[:-4].lower() in S)]):
                 R('W', f'{k}: nevēlami vārdi/konstrukcijas (citas valodas normas) {bw}')
             if cfg.get('postpos'):  # fi: spāņu vārdam galotni nevar pielikt → vajag somu vārdu ģenitīvā/partitīvā (verbin ser jälkeen, ilman pronominia se)
                 for m in re.finditer(r'(?<![^\W\d_])([^\W\d_]+(?:-[^\W\d_]+)*)\s+([^\W\d_]+)\s+(?:' + cfg['postpos'] + r')(?![^\W\d_])', t):
