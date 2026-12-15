@@ -896,6 +896,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         R('W', f'{k}: kails spāņu „{m.group(1)}” aiz „A lényeg:” — „a/az {m.group(1)} elöljárószó/névmás/szó …”')
                     for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Éé]s|[Vv]agy|[Nn]em|[Mm]int|[Dd]e|[Cc]sak|[Hh]anem|[Ii]nkább)\s+|\()' + BARE[:-1] + r')(?=[.:,;)!?]|\s[–(]|\s(?:és|vagy|jelentése|is)\s|$)', t):
                         if m.group(1) in S and m.group() not in lt: R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā ungāru vārds — „a(z) {m.group(1)} elöljárószó/névmás/szó”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
+                if m := re.search(r'(?<![^\W\d_])(?:igével|igékkel) (?!fejez|mond|írj|kérdez|él|alkot|képez)(?:nem )?[^\W\d_]+(?:unk|ünk|juk|jük)(?![^\W\d_])', t): R('W', f'{k}: kalks „X-et a … igével nyitunk/töltünk ki” → „X nyitására a … igét használjuk”: …{t[max(0, m.start() - 35):m.end()]}…')
+                if m := re.search(r'(?<![^\W\d_])(?:[Vv]éghezv\w+|[Aa]z [^\W\d_]{1,2} betű(?:vel|kapcsolattal) (?:írjuk|és))', t): R('W', f'{k}: „{m.group()}” — véghez visz atsevišķi (AkH 12); „a szót x betűvel írjuk”')
                 if m := re.search(r'(?<![^\W\d_])[Aa]nyád(?:at|nak|dal|ra|ról|hoz)?(?![^\W\d_])', t): R('W', f'{k}: „{m.group()}” skan rupji — „anyukád”')
                 if not k.startswith('examples') and not k.endswith('.example'):
                     if m := re.search(r'(?<![Aa] )(?<!visszaható )(?<![^\W\d_])[Ss]e névmás\w*', t): R('W', f'{k}: „{m.group()}” bez artikula — „a se névmás…”: …{t[max(0, m.start() - 15):m.end() + 5]}…')
