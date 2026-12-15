@@ -1,5 +1,5 @@
 id	level	de	es	glosa	avots
-a1:426	A1	nach	a • después de	-ba/-be • -hoz/-hez • után	LAB
+a1:426	A1	nach	a • después de	-ba/-be • -hoz/-hez/-höz • után	LAB
 a1:668	A1	zu	a • en	-hoz/-hez/-höz	DE
 a1:461	A1	oft	a menudo	gyakran	DE
 a2:636	A2	häufig	frecuentemente	gyakran	LAB
@@ -2521,7 +2521,7 @@ b1:1071	B1	gerecht	justo	igazságos	DE
 b1:3468	B1	fair	honrado	becsületes • tisztességes	LAB
 a2:882	A2	Leser	el lector	olvasó	DE
 b2:1239	B2	Lektor	el lector • el editor	lektor • egyetemi oktató	DE
-a2:1575	A2	weit	lejano • amplio	messze • tág • széles	DE
+a2:1575	A2	weit	lejano • amplio	távoli • tágas	LAB
 a2:118	A2	aufheben	levantar • anular	felemel • eltöröl	LAB
 a2:643	A2	heben	levantar	emel • felemel	DE
 b2:677	B2	erheben	elevar • protestar	felemel • tiltakozik	LAB
@@ -2533,7 +2533,7 @@ a2:1456	A2	tragen	llevar	visz • hord • visel	LAB
 a2:1521	A2	verrückt	loco	őrült	DE
 b2:1164	B2	irrsinnig	demente	elmebeteg • őrült	LAB
 a2:1199	A2	schaffen	lograr	elvégez • megcsinál	DE
-b2:1976	B2	vollbringen	llevar a término	véghezvisz • befejez	LAB
+b2:1976	B2	vollbringen	llevar a término	véghez visz • befejez	LAB
 b2:726	B2	erzielen	obtener	elér • szerez	DE
 a2:1689	A2	Luxemburger	el luxemburgués	luxemburgi	DE
 a2:301	A2	Buntstift	el lápiz de color	színes ceruza	DE
@@ -6233,7 +6233,7 @@ b1:3386	B1	Antwortbogen	la hoja de respuestas	válaszlap	DE
 b1:3387	B1	Anwältin	la abogada	ügyvédnő	DE
 b1:3388	B1	anzeigen	denunciar	feljelent	DE
 b1:3390	B1	Architekt	el arquitecto	építész	DE
-b1:3395	B1	auseinander	por separado	külön • szét	LAB
+b1:3395	B1	auseinander	por separado	külön • külön-külön	LAB
 b1:3397	B1	ausfallen	suspenderse	elmarad	DE
 b1:3398	B1	Ausgabe	la edición	kiadás	DE
 b1:3399	B1	Aushilfe	el trabajador temporal	kisegítő • ideiglenes munkaerő	LAB
@@ -6530,7 +6530,7 @@ b2:98	B2	sich aufdrängen	importunar	tolakodik • ráerőlteti magát	DE
 b2:100	B2	Aufschluss	la explicación • la información	felvilágosítás • magyarázat	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	szembetegség	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	arányérzék	LAB
-b2:103	B2	Äußerlichkeit	la afectación	külsőség	DE
+b2:103	B2	Äußerlichkeit	la afectación	modorosság • mesterkéltség	LAB
 b2:104	B2	Äußerung	el enunciado • la expresión	kijelentés • kifejezés	LAB
 b2:106	B2	aussichtslos	sin perspectivas	reménytelen • kilátástalan	DE
 b2:107	B2	ausspannen	desenganchar • relajarse	kifog (lovat) • kikapcsolódik	LAB
@@ -8262,7 +8262,7 @@ b2:2802	B2	Turnier	el torneo	torna	DE
 b2:2803	B2	Enge	la estrechez	szűkösség	DE
 b2:2804	B2	Nickerchen	la siesta	szundikálás	DE
 b2:2805	B2	hierbei	en esto	ebben • eközben	LAB
-b2:2806	B2	rummachen	besarse	smárol	DE
+b2:2806	B2	rummachen	besarse	csókolózik	LAB
 b2:2807	B2	bluffen	farolear	blöfföl	DE
 b2:2808	B2	hiervon	de esto	ebből	DE
 b2:2810	B2	Angreifer	el/la atacante	támadó	DE
@@ -8452,7 +8452,7 @@ c1:220	C1	benachteiligen	perjudicar • discriminar	hátrányos helyzetbe hoz �
 c1:221	C1	Berufsberater	el orientador profesional	pályaválasztási tanácsadó	DE
 c1:225	C1	Berufsberatung	la orientación profesional	pályaválasztási tanácsadás	DE
 c1:226	C1	Berufsgeheimnis	el secreto profesional	szakmai titok	LAB
-c1:227	C1	Berufung	la vocación	hivatás • kinevezés • fellebbezés	DE
+c1:227	C1	Berufung	la vocación	elhivatottság • hivatás	LAB
 c1:228	C1	Besatzungsmacht	la potencia ocupante	megszálló hatalom	DE
 c1:235	C1	beträchtlich	sustancial	jelentős • tekintélyes	DE
 c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	üzemeltetési költségek • termelési költségek	LAB
