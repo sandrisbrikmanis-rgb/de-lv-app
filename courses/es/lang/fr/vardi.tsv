@@ -57,7 +57,7 @@ a1:601	A1	Toilette	el aseo	toilettes	DE
 a1:64	A1	Bad	la bañera • el cuarto de baño	salle de bain	DE
 a1:65	A1	Badezimmer	el cuarto de baño	salle de bain	DE
 a1:733	A1	Fahrkarte	el billete	billet	DE
-a2:1440	A2	Ticket	el billete • la entrada	billet	DE
+a2:1440	A2	Ticket	el billete • la entrada	billet • entrée	LAB
 a1:589	A1	Tasche	la bolsa	sac	DE
 a2:1479	A2	Tüte	la bolsa de papel	sac en papier	LAB
 a1:44	A1	Arm	el brazo	bras	DE
@@ -134,7 +134,7 @@ c1:515	C1	Verpflichtung	la obligación • el compromiso	devoir • obligation	D
 a1:505	A1	sagen	decir	dire	DE
 a1:714	A1	Aussage	la afirmación	affirmation • déclaration	LAB
 b2:370	B2	Deklaration	la declaración	déclaration	DE
-a1:356	A1	lassen	dejar • permitir	laisser	DE
+a1:356	A1	lassen	dejar • permitir	laisser • permettre	LAB
 a2:1519	A2	verlassen	abandonar	quitter • abandonner	DE
 a2:16	A2	abstellen	colocar • apagar	placer • éteindre	LAB
 b1:1777	B1	liegen lassen	dejarse	laisser • oublier	DE
@@ -175,7 +175,7 @@ b2:2306	B2	losgehen	dar comienzo	commencer	DE
 b2:25	B2	anbrechen	empezar • forzar	commencer • entamer	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	se mettre au travail • s'y mettre	LAB
 a1:12	A1	an	junto a	à côté de • près de	LAB
-a1:295	A1	in	en • a	dans	DE
+a1:295	A1	in	en • a	dans • à	LAB
 a2:1611	A2	zunächst	al principio	au début • au départ	LAB
 a2:429	A2	erstens	en primer lugar	premièrement • tout d'abord	DE
 a1:187	A1	finden	encontrar • considerar	trouver • considérer	DE
@@ -279,7 +279,7 @@ a2:1046	A2	Ort	el lugar	lieu	DE
 a1:416	A1	Montag	el lunes	lundi	DE
 a2:1693	A2	montags	los lunes	le lundi	DE
 a1:102	A1	Bleistift	el lápiz	crayon	DE
-b1:2755	B1	Stift	el lápiz • el instrumento de escritura	crayon	DE
+b1:2755	B1	Stift	el lápiz • el instrumento de escritura	crayon • instrument d'écriture	LAB
 a1:513	A1	schlecht	malo	mauvais	DE
 a2:1230	A2	schlimm	grave	grave • sérieux	LAB
 a2:277	A2	böse	malvado • enfadado	méchant • en colère	DE
@@ -379,7 +379,7 @@ a1:81	A1	Beispiel	el ejemplo	exemple	DE
 a1:84	A1	Berg	la montaña	montagne	DE
 a1:90	A1	Bett	la cama	lit	DE
 a1:91	A1	bis	hasta	jusqu'à	DE
-a1:93	A1	bitte	por favor	s'il te plaît	DE
+a1:93	A1	bitte	por favor	s'il te plaît • s'il vous plaît	LAB
 a1:95	A1	billig	barato	bon marché	DE
 a1:96	A1	Bier	la cerveza	bière	DE
 a1:99	A1	Blatt	la hoja	feuille • page	DE
@@ -441,7 +441,7 @@ a1:192	A1	fliegen	volar	voler	DE
 a1:194	A1	Fluss	el río	rivière	DE
 a1:196	A1	Frage	la pregunta	question	DE
 a1:198	A1	Frau	la mujer	femme • épouse	DE
-a1:199	A1	frei	libre	libre • gratuit	DE
+a1:199	A1	frei	libre	libre	LAB
 a1:201	A1	Freund	el amigo	ami	DE
 a1:202	A1	Freundin	la amiga • la novia	amie • petite amie	DE
 a1:203	A1	freundlich	amable	gentil	DE
@@ -454,10 +454,10 @@ a1:212	A1	fünfzehn	quince	quinze	DE
 a1:213	A1	fünfzehnte	decimoquinto	quinzième	DE
 a1:214	A1	fünfzig	cincuenta	cinquante	DE
 a1:215	A1	fünfzigste	quincuagésimo	cinquantième	DE
-a1:216	A1	für	para • por	pour	DE
+a1:216	A1	für	para • por	pour • par	LAB
 a1:217	A1	Fuß	el pie • la pierna	pied	DE
 a1:218	A1	Fußball	el fútbol	football	DE
-a1:219	A1	ganz	entero	entier • tout à fait	DE
+a1:219	A1	ganz	entero	entier	LAB
 a1:220	A1	Garage	el garaje	garage	DE
 a1:221	A1	Garten	el jardín	jardin	DE
 a1:222	A1	Gast	el invitado • el huésped	invité	DE
@@ -538,14 +538,14 @@ a1:345	A1	Kuchen	el pastel • la tarta	gâteau • tarte	LAB
 a1:346	A1	Kuh	la vaca	vache	DE
 a1:347	A1	Kühlschrank	el frigorífico	réfrigérateur	DE
 a1:348	A1	Kuss	el beso	baiser	DE
-a1:349	A1	Laden	la tienda	boutique	DE
+a1:349	A1	Laden	la tienda	magasin • boutique	LAB
 a1:350	A1	Lampe	la lámpara	lampe	DE
-a1:351	A1	Land	el país • la tierra	pays • terrain	DE
+a1:351	A1	Land	el país • la tierra	pays • terre	LAB
 a1:352	A1	lang	largo	long	DE
 a1:353	A1	lange	durante mucho tiempo	longtemps	DE
 a1:354	A1	langsam	lento	lent	DE
 a1:355	A1	langweilig	aburrido	ennuyeux	DE
-a1:358	A1	laut	ruidoso	fort	DE
+a1:358	A1	laut	ruidoso	bruyant	LAB
 a1:362	A1	leer	vacío	vide	DE
 a1:364	A1	Lehrer	el profesor	professeur	DE
 a1:365	A1	Lehrerin	la profesora	professeur	DE
@@ -750,7 +750,7 @@ a1:692	A1	Gemüse	la verdura	légumes	DE
 a1:693	A1	Obst	la fruta	fruits	DE
 a1:694	A1	Ferien	las vacaciones	vacances	LAB
 a1:696	A1	Stadt	la ciudad	ville	DE
-a1:698	A1	Uhr	el reloj	horloge	DE
+a1:698	A1	Uhr	el reloj	montre • horloge	LAB
 a1:702	A1	abfliegen	despegar	décoller	DE
 a1:703	A1	ankreuzen	marcar con una cruz	marquer d'une croix • cocher	LAB
 a1:705	A1	Apartment	el apartamento	appartement	DE
@@ -935,7 +935,7 @@ b2:1650	B2	sofern	siempre que	pourvu que • à condition que	LAB
 a1:294	A1	immer	siempre	toujours	DE
 b1:2745	B1	stets	en todo momento	à tout moment • toujours	LAB
 a1:75	A1	bedeuten	significar	signifier	DE
-a1:368	A1	leise	silencioso	silencieux • doucement	DE
+a1:368	A1	leise	silencioso	silencieux	LAB
 b1:1514	B1	klanglos	apagado	sourd • atone	DE
 a1:155	A1	einfach	sencillo	simple	DE
 b2:2613	B2	simpel	simple	simple	DE
@@ -959,7 +959,7 @@ a2:1637	A2	auch	asimismo	de même • également	LAB
 a2:370	A2	ebenfalls	igualmente	également • de même	LAB
 a1:569	A1	spät	tardío	tardif	LAB
 a1:590	A1	Tasse	la taza	tasse	DE
-a2:211	A2	Becher	el vaso • la taza	gobelet • tasse	DE
+a2:211	A2	Becher	el vaso • la taza	verre • tasse	LAB
 a1:271	A1	Handy	el teléfono móvil	téléphone mobile	DE
 a1:205	A1	früh	temprano	tôt	DE
 b1:959	B1	frühzeitig	oportuno	opportun • en temps utile	LAB
@@ -1060,7 +1060,7 @@ a2:209	A2	Baumwolle	el algodón	coton	DE
 a2:725	A2	je	alguna vez	déjà • parfois	LAB
 a2:384	A2	einige	algunos	quelques • certains	DE
 b1:839	B1	etliche	unos cuantos	quelques	DE
-a2:716	A2	irgendein	alguno	n'importe quel • un quelconque	DE
+a2:716	A2	irgendein	alguno	quelque • un quelconque	LAB
 a2:96	A2	Atem	el aliento	souffle • haleine	DE
 b1:1206	B1	Hauch	el soplo	souffle • bouffée	LAB
 a2:549	A2	füttern	dar de comer	nourrir	DE
@@ -1160,9 +1160,9 @@ b2:2107	B2	wechseln	cambiar • sustituir	échanger • remplacer	DE
 a2:1302	A2	sich umziehen	cambiarse de ropa	se changer	DE
 a2:36	A2	Änderung	la modificación	changement • modification	DE
 b1:3039	B1	Veränderung	el cambio	changement	DE
-a2:63	A2	anstecken	prender • contagiar	épingler	DE
+a2:63	A2	anstecken	prender • contagiar	épingler • contaminer	LAB
 a2:64	A2	ansteckend	contagioso • infeccioso	contagieux • infectieux	DE
-a2:67	A2	anstrengend	agotador • estresante	épuisant • fatigant	DE
+a2:67	A2	anstrengend	agotador • estresante	épuisant • stressant	LAB
 a2:68	A2	Antibiotikum	el antibiótico	antibiotique	DE
 a2:72	A2	Anwesenheit	la presencia	présence	DE
 a2:76	A2	Apotheke	la farmacia	pharmacie	DE
@@ -1176,7 +1176,7 @@ a2:87	A2	Ärmel	la manga	manche	DE
 a2:88	A2	Art	la modalidad	modalité • type	LAB
 a2:90	A2	Artikel	el artículo	article	DE
 a2:92	A2	Asche	la ceniza	cendre	DE
-a2:93	A2	Aschenputtel	la Cenicienta	cendrillon	DE
+a2:93	A2	Aschenputtel	la Cenicienta	Cendrillon	LAB
 a2:95	A2	Asthma	el asma	asthme	DE
 a2:97	A2	atemlos	sin aliento	essoufflé	DE
 a2:98	A2	athletisch	atlético	athlétique	DE
@@ -1203,7 +1203,7 @@ a2:144	A2	Aufstrich	la crema para untar	pâte à tartiner	DE
 a2:152	A2	Augenarzt	el oftalmólogo	ophtalmologiste	DE
 a2:153	A2	Augentropfen	el colirio	gouttes pour les yeux	DE
 a2:157	A2	ausgraben	desenterrar	déterrer	DE
-a2:159	A2	aussteigen	bajarse • retirarse	descendre • quitter	DE
+a2:159	A2	aussteigen	bajarse • retirarse	descendre • se retirer	LAB
 a2:162	A2	austrinken	beberse entero	vider • finir de boire	DE
 a2:167	A2	Ausweis	el documento de identidad	pièce d'identité • carte	DE
 a2:168	A2	auswendig	de memoria	par cœur	DE
@@ -1223,7 +1223,7 @@ a2:188	A2	Bahngleis	la vía férrea	voie ferrée	DE
 a2:190	A2	Bahnsteig	el andén	quai	DE
 a2:191	A2	Ballett	el ballet	ballet	DE
 a2:192	A2	Ballon	el globo	ballon	DE
-a2:193	A2	Band	la cinta • el cordón	ruban • lien	DE
+a2:193	A2	Band	la cinta • el cordón	ruban • cordon	LAB
 a2:194	A2	Bank	el banco	banque • banc	DE
 a2:196	A2	Bankkonto	la cuenta bancaria	compte bancaire	DE
 a2:197	A2	bar	en efectivo	en espèces	DE
@@ -1248,7 +1248,7 @@ a2:238	A2	besitzen	poseer	posséder	DE
 a2:239	A2	Besitzer	el propietario	propriétaire	DE
 a2:243	A2	Bestellung	el pedido	commande	DE
 a2:246	A2	beten	rezar	prier	DE
-a2:248	A2	bevor	antes de que	avant	DE
+a2:248	A2	bevor	antes de que	avant que	LAB
 a2:249	A2	bewölkt	nublado	couvert • nuageux	DE
 a2:250	A2	bewundern	admirar	admirer	DE
 a2:252	A2	Bibliothek	la biblioteca	bibliothèque	DE
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	vinaigre	DE
 a2:438	A2	Etikett	la etiqueta	étiquette	DE
 a2:440	A2	Eule	el búho	hibou	DE
 a2:443	A2	Fabrik	la fábrica	usine • fabrique	DE
-a2:444	A2	Fach	el compartimento • la asignatura	compartiment	DE
+a2:444	A2	Fach	el compartimento • la asignatura	compartiment • matière	LAB
 a2:445	A2	Fächer	el abanico	éventail	DE
 a2:448	A2	Fähre	el ferri	ferry • bac	DE
 a2:449	A2	Fahrer	el conductor	conducteur • chauffeur	DE
@@ -1546,7 +1546,7 @@ a2:797	A2	Kinderwagen	el cochecito de bebé	landau	DE
 a2:798	A2	Kindheit	la infancia	enfance	DE
 a2:799	A2	Kino	el cine	cinéma	DE
 a2:801	A2	Kirsche	la cereza	cerise	DE
-a2:802	A2	Kissen	la almohada • el cojín	oreiller	DE
+a2:802	A2	Kissen	la almohada • el cojín	oreiller • coussin	LAB
 a2:803	A2	Kissenbezug	la funda de almohada	taie d'oreiller	DE
 a2:806	A2	Klavier	el piano	piano	DE
 a2:807	A2	kleben	pegar	coller	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	frôlement • contact	LAB
 a2:433	A2	erzählen	contar	raconter	DE
 a2:1062	A2	Passwort	la contraseña	mot de passe	DE
 b2:1426	B2	Parole	la contraseña • la consigna	mot de passe • mot d'ordre	LAB
-a2:65	A2	anstellen	encender • contratar	allumer	DE
+a2:65	A2	anstellen	encender • contratar	allumer • embaucher	LAB
 b2:2342	B2	engagieren	contratar	engager • embaucher	LAB
 a2:587	A2	Gespräch	la conversación	conversation • entretien	DE
 b1:3705	B1	Unterhaltung	la charla	bavardage • conversation	LAB
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	se disputer	DE
 b1:352	B1	bereden	hablar de	discuter de • parler de	DE
 b2:696	B2	erörtern	debatir	discuter • débattre	DE
 a2:1219	A2	schießen	disparar	tirer	DE
-b1:894	B1	feuern	disparar • despedir	tirer	DE
+b1:894	B1	feuern	disparar • despedir	tirer • licencier	LAB
 a2:14	A2	Abstand	la distancia	distance • écart	DE
 b1:886	B1	Ferne	la lejanía	éloignement • lointain	LAB
 a2:457	A2	falten	plegar	plier	DE
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	félicitation	DE
 b1:1139	B1	Gratulation	la enhorabuena	félicitations	LAB
 a2:602	A2	gratulieren	felicitar	féliciter	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	féliciter	DE
-a2:187	A2	Bahn	el ferrocarril • la pista	chemin de fer	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	chemin de fer • piste	LAB
 a2:400	A2	Eisenbahn	el ferrocarril	chemin de fer	DE
 a2:1668	A2	Festival	el festival	festival	DE
 a2:1058	A2	Party	la fiesta	fête	DE
@@ -2491,7 +2491,7 @@ a2:1141	A2	Reich	el imperio • el reino	empire • royaume	DE
 b2:1513	B2	Reich	el imperio • el Estado	empire • royaume	DE
 a2:1139	A2	Regenmantel	el impermeable	imperméable	DE
 b1:3197	B1	wasserdicht	estanco	étanche	DE
-a2:108	A2	aufdrängen	imponer	imposer • s'imposer	DE
+a2:108	A2	aufdrängen	imponer	imposer	LAB
 b2:486	B2	durchsetzen	hacer valer	faire valoir • imposer	LAB
 a2:1324	A2	sogar	incluso	même	DE
 a2:553	A2	gar	en absoluto	pas du tout • absolument pas	LAB
@@ -2521,7 +2521,7 @@ b1:1071	B1	gerecht	justo	juste • équitable	DE
 b1:3468	B1	fair	honrado	honnête • loyal	LAB
 a2:882	A2	Leser	el lector	lecteur	DE
 b2:1239	B2	Lektor	el lector • el editor	chargé de cours • lecteur	DE
-a2:1575	A2	weit	lejano • amplio	loin • large	DE
+a2:1575	A2	weit	lejano • amplio	lointain • vaste	LAB
 a2:118	A2	aufheben	levantar • anular	lever • annuler	LAB
 a2:643	A2	heben	levantar	lever • soulever	DE
 b2:677	B2	erheben	elevar • protestar	élever • protester	LAB
@@ -2713,7 +2713,7 @@ a2:260	A2	blass	pálido	pâle	DE
 a2:1088	A2	Plakat	el cartel	affiche	DE
 a2:1702	A2	Poster	el póster	poster	DE
 a2:1110	A2	Publikum	el público	public	DE
-c1:117	C1	Öffentlichkeit	el público • la publicidad	public • transparence	DE
+c1:117	C1	Öffentlichkeit	el público • la publicidad	public • caractère public	LAB
 a2:1304	A2	sich verabreden	quedar	prendre rendez-vous	DE
 b1:3036	B1	verabreden	acordar	convenir de • fixer	DE
 a2:800	A2	Kiosk	el quiosco	kiosque	DE
@@ -2884,7 +2884,7 @@ b1:189	B1	Aufsicht	la supervisión	surveillance	DE
 b1:190	B1	Aufstieg	el ascenso	ascension • montée	DE
 b1:191	B1	Auftrag	el encargo	tâche	DE
 b1:195	B1	von klein auf	desde la infancia	depuis l'enfance	DE
-b1:198	B1	sich aufhalten	permanecer	séjourner • se trouver	DE
+b1:198	B1	sich aufhalten	permanecer	séjourner • rester	LAB
 b1:199	B1	Nudelauflauf	el gratinado de pasta	gratin de pâtes	DE
 b1:202	B1	Augenklinik	la clínica oftalmológica	clinique ophtalmologique	DE
 b1:204	B1	außerhalb	fuera de	en dehors de • hors de	DE
@@ -3015,7 +3015,7 @@ b1:469	B1	Blumenzwiebel	el bulbo floral	bulbe	DE
 b1:470	B1	Blutdruck	la presión arterial	pression artérielle	DE
 b1:472	B1	blutig	sangriento	sanglant	DE
 b1:473	B1	Bockwurst	la salchicha	saucisse	DE
-b1:474	B1	Bogen	el arco	arc • courbe	DE
+b1:474	B1	Bogen	el arco	arc • archet	LAB
 b1:475	B1	Bohnenkaffee	el café en grano	café en grains	DE
 b1:476	B1	bohren	taladrar	forer	DE
 b1:477	B1	Bohrer	la broca	perceuse	DE
@@ -3207,13 +3207,13 @@ b1:822	B1	Erstaunen	el asombro	étonnement	DE
 b1:825	B1	ertrinken	ahogarse	se noyer	DE
 b1:829	B1	Erwartung	la expectativa	attente	DE
 b1:840	B1	euretwegen	por vosotros	pour vous • à cause de vous	LAB
-b1:841	B1	eventuell	posiblemente	éventuel • éventuellement	DE
+b1:841	B1	eventuell	posiblemente	peut-être • éventuellement	LAB
 b1:842	B1	ewig	eterno	éternel	DE
 b1:848	B1	Explosion	la explosión	explosion	DE
 b1:852	B1	Facharbeiter	el trabajador cualificado	ouvrier qualifié	DE
 b1:853	B1	Facharzt	el médico especialista	médecin spécialiste	DE
 b1:854	B1	Fachgeschäft	la tienda especializada	magasin spécialisé	DE
-b1:855	B1	fade	soso	ennuyeux	DE
+b1:855	B1	fade	soso	fade • ennuyeux	LAB
 b1:859	B1	Fahrerlaubnis	el permiso de conducir	permis de conduire	DE
 b1:861	B1	Falle	la trampa	piège	DE
 b1:863	B1	Fallschirm	el paracaídas	parachute	DE
@@ -3316,7 +3316,7 @@ b1:3340	B1	sich ereignen	acontecer	advenir • se produire	LAB
 b2:2857	B2	widerfahren	sucederle	arriver	DE
 a2:1240	A2	Schmutz	la suciedad	saleté	DE
 b2:435	B2	Dreck	la mugre • el barro	crasse • boue	LAB
-a2:272	A2	Boden	el suelo • la tierra	sol	DE
+a2:272	A2	Boden	el suelo • la tierra	sol • terre	LAB
 a2:546	A2	Fußboden	el suelo	sol	DE
 a2:1224	A2	Schlaf	el sueño	sommeil	DE
 a2:875	A2	Leid	el sufrimiento • la pena	souffrance • chagrin	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	couvercle	DE
 b2:1178	B2	Klappe	la válvula	valve • soupape	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	carte postale	DE
 a2:1437	A2	Theater	el teatro	théâtre	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	clavier	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	synthétiseur • clavier	LAB
 b1:3671	B1	Tastatur	el teclado	clavier	DE
 a2:1186	A2	Saison	la temporada	saison	DE
 a2:39	A2	angespannt	tenso	tendu	DE
@@ -3512,7 +3512,7 @@ b1:2065	B1	Partnerschaft	la colaboración	collaboration • partenariat	LAB
 b1:3058	B1	Verein	la asociación	association • club	DE
 b1:2451	B1	schlau	astuto	rusé	DE
 b2:977	B2	gewieft	curtido • hábil	aguerri • habile	LAB
-b1:2951	B1	übernehmen	asumir	reprendre	DE
+b1:2951	B1	übernehmen	asumir	assumer • se charger de	LAB
 b2:2445	B2	antreten	asumir el cargo	prendre ses fonctions • entrer en fonction	LAB
 b1:25	B1	Angelegenheit	el asunto	affaire	DE
 b2:76	B2	Affäre	el escándalo • la aventura	affaire • liaison	DE
@@ -3728,7 +3728,7 @@ b1:1135	B1	Graben	la zanja	fossé	DE
 b1:1136	B1	Grad	el grado	degré	DE
 b1:1137	B1	Graffiti	el grafiti	graffiti	DE
 b1:1142	B1	Grenzübergang	el paso fronterizo	point de passage frontalier	DE
-b1:1144	B1	Griff	el mango • el asa	poignée	DE
+b1:1144	B1	Griff	el mango • el asa	manche • anse	LAB
 b1:1145	B1	griffbereit	a mano	à portée de main	DE
 b1:1146	B1	Grillkohle	el carbón para barbacoa	charbon de bois	DE
 b1:1148	B1	Grillspieß	la brocheta de barbacoa	brochette de barbecue	DE
@@ -3823,7 +3823,7 @@ b1:1306	B1	Hopfen	el lúpulo	houblon	DE
 b1:1307	B1	Hopfenstange	el poste para lúpulo	perche à houblon	DE
 b1:1308	B1	hörbar	audible	audible	DE
 b1:1311	B1	Horn	el cuerno	corne	DE
-b1:1312	B1	Hörsaal	el aula	amphithéâtre	DE
+b1:1312	B1	Hörsaal	el aula	salle de cours • amphithéâtre	LAB
 b1:1313	B1	Hörspiel	la obra radiofónica	pièce radiophonique	DE
 b1:1314	B1	Hort	el centro extraescolar	garderie périscolaire	DE
 b1:1317	B1	Hufeisen	la herradura	fer à cheval	DE
@@ -4080,7 +4080,7 @@ b1:1703	B1	Lager	el almacén	entrepôt	DE
 b1:1704	B1	lagern	almacenar	stocker • entreposer	DE
 b1:1705	B1	lahm	cojo	boiteux	DE
 b1:1706	B1	lahmlegen	paralizar	paralyser	DE
-b1:1710	B1	Kastanie	el castaño	châtaigne	DE
+b1:1710	B1	Kastanie	el castaño	châtaignier	LAB
 b1:1711	B1	Kosten	los costes	frais	DE
 b1:1714	B1	landen	aterrizar	atterrir	DE
 b1:1715	B1	Länderspiel	el partido internacional	match international	DE
@@ -4226,7 +4226,7 @@ b1:1530	B1	kleinmütig	pusilánime	pusillanime • craintif	DE
 b1:1935	B1	mutlos	desanimado	découragé	DE
 b1:1946	B1	nachlässig	descuidado	négligent	DE
 b2:1247	B2	liederlich	negligente	négligent • peu soigneux	LAB
-b1:756	B1	entlassen	despedir	licencier • libérer	DE
+b1:756	B1	entlassen	despedir	licencier	LAB
 c1:500	C1	verabschieden	despedir • aprobar	dire au revoir à • adopter (une loi)	DE
 b1:3392	B1	aufwachen	despertarse	se réveiller	DE
 b1:2654	B1	sorglos	despreocupado	insouciant	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	esquiver • éviter	LAB
 b1:3087	B1	vermeiden	evitar	éviter	DE
 b2:1303	B2	meiden	eludir	éluder • éviter	LAB
 b1:565	B1	Dasein	la existencia	existence	DE
-b1:396	B1	bestehen	aprobar • existir	exister	DE
+b1:396	B1	bestehen	aprobar • existir	réussir (un examen) • exister	LAB
 b1:845	B1	existieren	existir	exister	DE
 b1:1	B1	Erfahrung	la experiencia	expérience	DE
 b1:3464	B1	Erlebnis	la vivencia	expérience vécue • vécu	LAB
@@ -4354,7 +4354,7 @@ b1:1881	B1	misslingen	salir mal	mal tourner • échouer	LAB
 b2:1932	B2	versagen	negar • fallar	refuser • échouer	LAB
 b2:2638	B2	verfehlen	fallar	manquer	DE
 b1:2355	B1	Ruhm	la fama	gloire • renommée	DE
-b1:370	B1	Berühmtheit	la fama • la celebridad	notoriété	DE
+b1:370	B1	Berühmtheit	la fama • la celebridad	renommée • célébrité	LAB
 b1:1768	B1	Leuchtturm	el faro	phare	DE
 b1:2421	B1	Scheinwerfer	el reflector • el faro	phare • projecteur	DE
 b1:1014	B1	Gefallen	el favor	service • faveur	DE
@@ -4445,7 +4445,7 @@ b1:2709	B1	Spur	la huella	trace • empreinte	LAB
 b1:910	B1	fliehen	huir	fuir	DE
 b1:938	B1	fortlaufen	salir corriendo	partir en courant • se sauver	LAB
 b2:2780	B2	davonlaufen	salir huyendo	s'enfuir	DE
-b1:2626	B1	sinken	hundirse • bajar	couler	DE
+b1:2626	B1	sinken	hundirse • bajar	couler • baisser	LAB
 b2:1937	B2	versinken	hundirse	couler	DE
 b1:1085	B1	geschickt	hábil	habile • adroit	DE
 b1:1668	B1	kunstfertig	diestro	habile • adroit	DE
@@ -4510,7 +4510,7 @@ b1:1810	B1	Luftzug	la corriente de aire	courant d'air	DE
 b1:1811	B1	Lunge	el pulmón	poumon	DE
 b1:1812	B1	Luxus	el lujo	luxe	DE
 b1:1814	B1	mager	delgado	maigre	DE
-b1:1816	B1	mähen	segar	tondre	DE
+b1:1816	B1	mähen	segar	faucher • tondre	LAB
 b1:1817	B1	mahlen	moler	moudre	DE
 b1:1818	B1	Maifeier	la Fiesta del Trabajo	fête du Travail	LAB
 b1:1819	B1	Maiglöckchen	el lirio de los valles	muguet	DE
@@ -4618,7 +4618,7 @@ b1:1965	B1	Nebenkosten	los gastos adicionales	frais supplémentaires • frais a
 b1:1966	B1	Nebensache	el asunto secundario	question secondaire • détail	LAB
 b1:1967	B1	Nebenwirkung	el efecto secundario	effet secondaire	DE
 b1:1968	B1	neblig	neblinoso	brumeux	DE
-b1:1969	B1	necken	burlarse	taquiner	DE
+b1:1969	B1	necken	burlarse	se moquer • taquiner	LAB
 b1:1970	B1	Neid	la envidia	envie	DE
 b1:1971	B1	neigen	tender a	avoir tendance à • être enclin à	LAB
 b1:1972	B1	Neigung	la inclinación	penchant • inclination	DE
@@ -4647,7 +4647,7 @@ b1:2012	B1	Ochse	el buey	bœuf	DE
 b1:2013	B1	öde	desolado • aburrido	désert • ennuyeux	LAB
 b1:2014	B1	ofenfrisch	recién horneado	fraîchement cuit	DE
 b1:2015	B1	offenbar	evidente	manifestement • apparemment	DE
-b1:2020	B1	Ohnmacht	el desmayo	évanouissement • impuissance	DE
+b1:2020	B1	Ohnmacht	el desmayo	évanouissement	LAB
 b1:2021	B1	Ohrfeige	la bofetada	gifle	DE
 b1:2022	B1	Ökologie	la ecología	écologie	DE
 b1:2023	B1	ökologisch	ecológico	écologique	DE
@@ -4800,7 +4800,7 @@ b1:2244	B1	rechtzeitig	a tiempo	à temps • en temps voulu	DE
 b1:2245	B1	Reck	la barra fija	barre fixe	DE
 b1:2247	B1	Redaktion	el equipo de redacción	équipe de rédaction • rédaction	LAB
 b1:2249	B1	Redner	el orador	orateur	DE
-b1:2251	B1	regeln	organizar • regular	régler • réglementer	DE
+b1:2251	B1	regeln	organizar • regular	organiser • régler	LAB
 b1:2253	B1	Regenschauer	el chubasco	averse	DE
 b1:2256	B1	Regierung	el gobierno	gouvernement	DE
 b1:2257	B1	Region	la región	région	DE
@@ -5124,7 +5124,7 @@ b1:308	B1	behindern	obstaculizar	faire obstacle à • entraver	LAB
 b2:1090	B2	hemmen	frenar • retrasar	freiner • retarder	LAB
 b1:330	B1	belegt	ocupado	occupé	DE
 b1:376	B1	beschäftigt	atareado	affairé • occupé	LAB
-b1:329	B1	belegen	ocupar	occuper • prouver	DE
+b1:329	B1	belegen	ocupar	occuper	LAB
 b1:386	B1	besetzen	tomar	prendre • occuper	LAB
 b1:1658	B1	sich kümmern	cuidar de	prendre soin de	DE
 b2:149	B2	sich befassen	dedicarse a	se consacrer à • s'occuper de	LAB
@@ -5315,7 +5315,7 @@ c2:68	C2	verantwortlich	responsable	responsable	DE
 b1:2297	B1	Resultat	el resultado	résultat	DE
 b1:3210	B1	wegschaffen	retirar	retirer	DE
 b1:3214	B1	weichen	retroceder	céder • reculer	DE
-b2:2631	B2	wegtreten	retirarse	rompre les rangs	DE
+b2:2631	B2	wegtreten	retirarse	se retirer • s'en aller	LAB
 b1:2144	B1	Porträt	el retrato	portrait	DE
 b2:247	B2	Bildnis	el retrato • la imagen	portrait • image	LAB
 b1:3096	B1	versammeln	reunir	rassembler • réunir	DE
@@ -5647,7 +5647,7 @@ b1:2988	B1	unbedingt	sin falta	sans faute • absolument	LAB
 b1:2990	B1	unbestimmt	indeterminado	indéterminé	DE
 b1:2991	B1	unbrauchbar	inservible	inutilisable	DE
 b1:2992	B1	undankbar	desagradecido	ingrat	DE
-b1:2994	B1	unentschieden	empatado	nul (match) • indécis	DE
+b1:2994	B1	unentschieden	empatado	à égalité • nul (match)	LAB
 b1:2995	B1	unerwartet	inesperado	inattendu	DE
 b1:2996	B1	Ungeduld	la impaciencia	impatience	DE
 b1:2998	B1	ungemütlich	poco acogedor	peu accueillant	LAB
@@ -5666,11 +5666,11 @@ b1:3019	B1	unterhalten	entretener	divertir	DE
 b1:3021	B1	unterscheiden	distinguir	distinguer	DE
 b1:3027	B1	unvernünftig	irrazonable	déraisonnable	DE
 b1:3030	B1	Unwetter	el temporal	intempéries	DE
-b1:3031	B1	unwohl	indispuesto	mal à l'aise • souffrant	DE
+b1:3031	B1	unwohl	indispuesto	souffrant • indisposé	LAB
 b1:3032	B1	uralt	antiquísimo	très ancien • très vieux	DE
 b1:3033	B1	Ursache	la causa	cause	DE
 b1:3041	B1	verärgern	enfadar	fâcher • irriter	DE
-b1:3042	B1	Verband	el vendaje • la asociación	pansement	DE
+b1:3042	B1	Verband	el vendaje • la asociación	pansement • association	LAB
 b1:3046	B1	Verbot	la prohibición	interdiction	DE
 b1:3049	B1	Verbrechen	el delito	crime	DE
 b1:3050	B1	verbreiten	difundir	répandre • propager	DE
@@ -5695,7 +5695,7 @@ b1:3093	B1	verraten	traicionar	trahir	LAB
 b1:3094	B1	sich verrechnen	errar el cálculo	se tromper dans ses calculs	DE
 b1:3097	B1	sich versammeln	reunirse	se rassembler • se réunir	DE
 b1:3101	B1	verschlafen	quedarse dormido • dormir de más	ne pas se réveiller à temps	DE
-b1:3104	B1	versorgen	abastecer	approvisionner • prendre soin de	DE
+b1:3104	B1	versorgen	abastecer	approvisionner • ravitailler	LAB
 b1:3105	B1	sich versorgen	abastecerse	s'approvisionner	DE
 b1:3106	B1	sich verspäten	llegar tarde	être en retard	DE
 b1:3107	B1	sich versprechen	trabucarse	faire un lapsus	DE
@@ -5720,7 +5720,7 @@ b1:3140	B1	Volkslied	la canción popular	chanson populaire	DE
 b1:3143	B1	Vollmond	la luna llena	pleine lune	DE
 b1:3145	B1	voraus	de antemano	à l'avance	DE
 b1:3146	B1	Vorbereitung	la preparación	préparation	DE
-b1:3150	B1	vorhanden	existente • disponible	disponible	DE
+b1:3150	B1	vorhanden	existente • disponible	existant • disponible	LAB
 b1:3151	B1	vorig	anterior	précédent • dernier	DE
 b1:3155	B1	vorletzt	penúltimo	avant-dernier	DE
 b1:3163	B1	Vorspeise	el entrante	entrée	DE
@@ -6084,7 +6084,7 @@ b2:349	B2	darlegen	exponer con detalle	exposer • expliquer	DE
 b2:113	B2	austreiben	echar • desacostumbrar	chasser • sevrer	DE
 b2:117	B2	ausweisen	expulsar • acreditar	expulser • attester	LAB
 b2:2366	B2	vertreiben	ahuyentar	chasser • faire fuir	LAB
-b2:109	B2	aussterben	extinguirse	disparaître	DE
+b2:109	B2	aussterben	extinguirse	s'éteindre • disparaître	LAB
 b2:688	B2	erlöschen	apagarse • caducar	s'éteindre • expirer	LAB
 b2:1459	B2	Posse	la farsa • la bufonada	farce • bouffonnerie	DE
 b2:1460	B2	Possen	la travesura	farce • espièglerie	LAB
@@ -6530,11 +6530,11 @@ b2:98	B2	sich aufdrängen	importunar	s'imposer	DE
 b2:100	B2	Aufschluss	la explicación • la información	explication • éclaircissement	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	maladie oculaire	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	coup d'œil • sens de la mesure	DE
-b2:103	B2	Äußerlichkeit	la afectación	apparence extérieure • superficialité	DE
+b2:103	B2	Äußerlichkeit	la afectación	affectation • manque de naturel	LAB
 b2:104	B2	Äußerung	el enunciado • la expresión	énoncé • expression	LAB
 b2:106	B2	aussichtslos	sin perspectivas	sans perspectives • sans avenir	LAB
 b2:107	B2	ausspannen	desenganchar • relajarse	se détendre • dételer	DE
-b2:108	B2	ausstatten	equipar • decorar	équiper • aménager	DE
+b2:108	B2	ausstatten	equipar • decorar	équiper • décorer	LAB
 b2:114	B2	austreten	desgastar • darse de baja	user • se désinscrire	LAB
 b2:115	B2	auswärtig	exterior	étranger • extérieur	DE
 b2:116	B2	ausweichend	evasivo	évasif	LAB
@@ -6585,11 +6585,11 @@ b2:198	B2	beruhen	basarse en	reposer sur • se fonder sur	DE
 b2:203	B2	beschimpfen	insultar	insulter • injurier	LAB
 b2:204	B2	sich beschränken	limitarse a	se limiter à • se borner à	DE
 b2:205	B2	Beschützer	el protector • el/la guardia	protecteur • garde	LAB
-b2:207	B2	besessen	obsesionado	possédé • obsédé	DE
+b2:207	B2	besessen	obsesionado	obsédé	LAB
 b2:208	B2	besiedeln	poblar	peupler • coloniser	DE
 b2:212	B2	beständig	constante	constant • stable	LAB
 b2:215	B2	bestechlich	susceptible de soborno	corruptible • vénal	DE
-b2:219	B2	sich betätigen	dedicarse a • participar	s'activer • s'occuper	DE
+b2:219	B2	sich betätigen	dedicarse a • participar	se consacrer à • participer	LAB
 b2:220	B2	Betäubung	el aturdimiento • la anestesia	étourdissement • anesthésie	LAB
 b2:221	B2	beteuern	aseverar	affirmer • assurer	DE
 b2:224	B2	Betriebsrat	el comité de empresa	comité d'entreprise	DE
@@ -6737,7 +6737,7 @@ b2:346	B2	Dampfheizung	la calefacción de vapor	chauffage à la vapeur	DE
 b2:350	B2	Darlehen	el préstamo	prêt • emprunt	DE
 b2:351	B2	Darm	el intestino	intestin	DE
 b2:352	B2	Darminfektion	la infección intestinal	infection intestinale	DE
-b2:355	B2	dasjenige	aquello	celui • ce	DE
+b2:355	B2	dasjenige	aquello	cela • ce	LAB
 b2:357	B2	Datenspeicher	la memoria de datos	mémoire informatique	DE
 b2:358	B2	Datenträger	el soporte de datos	support de données	DE
 b2:359	B2	Dattel	el dátil	datte	DE
@@ -6777,7 +6777,7 @@ b2:410	B2	Dock	el dique • la dársena	dock • cale sèche	DE
 b2:411	B2	Dohle	la grajilla	choucas	DE
 b2:412	B2	Dom	la catedral	cathédrale • dôme	DE
 b2:413	B2	donnern	tronar • retumbar	tonner • gronder	DE
-b2:414	B2	dopen	doparse	doper • se doper	DE
+b2:414	B2	dopen	doparse	se doper	LAB
 b2:415	B2	Doping	la sustancia dopante	substance dopante • produit dopant	LAB
 b2:416	B2	doppelsinnig	ambiguo	ambigu • équivoque	DE
 b2:417	B2	Doppelzentner	el quintal	quintal	DE
@@ -8706,7 +8706,7 @@ c1:553	C1	Wetterleuchten	el relámpago lejano	éclair de chaleur	DE
 c1:555	C1	wiederherstellen	restablecer • restaurar	restaurer • rétablir	DE
 c1:556	C1	zusammenfallen	derrumbarse • coincidir	s'effondrer • coïncider	DE
 c1:557	C1	zusammenstellen	confeccionar	confectionner • composer	LAB
-c1:558	C1	Zuschlag	el suplemento • el recargo	prime • majoration	DE
+c1:558	C1	Zuschlag	el suplemento • el recargo	supplément • majoration	LAB
 c1:559	C1	beziehen auf	relacionar con • referirse a	rapporter à • se rapporter à	DE
 c1:560	C1	beabsichtigen	proponerse	avoir l'intention • planifier	DE
 c1:561	C1	unterstellen	achacar • atribuir sin fundamento	imputer • attribuer sans fondement	LAB
