@@ -1,0 +1,917 @@
+[
+ {
+  "id": "a1:21",
+  "level": "A1",
+  "de": "aber",
+  "es": "pero",
+  "type": "DE",
+  "translation": "dar; însă",
+  "forms": [
+   "pero",
+   "sino"
+  ],
+  "explanation": [
+   "Ideea principală: pero înseamnă „dar” — adaugă un contrast sau o limitare: Es caro, pero bueno.",
+   "Dacă prima parte conține o negație, iar a doua o corectează („nu …, ci …”), folosește sino: No es rojo, sino azul.",
+   "Înainte de pero se pune de obicei virgulă."
+  ],
+  "examples": [
+   {
+    "es": "Es caro, pero muy bueno.",
+    "lv": "Este scump, dar foarte bun."
+   },
+   {
+    "es": "Quiero ir, pero no tengo tiempo.",
+    "lv": "Vreau să merg, dar nu am timp."
+   },
+   {
+    "es": "Hablo inglés, pero no muy bien.",
+    "lv": "Vorbesc engleză, dar nu foarte bine."
+   },
+   {
+    "es": "No es mi hermano, sino mi primo.",
+    "lv": "Nu este fratele meu, ci vărul meu."
+   },
+   {
+    "es": "Pero ¿qué dices?",
+    "lv": "Dar ce spui?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sino",
+    "meaning": "ci (nu …, ci …)",
+    "example": "No vivo en Madrid, sino en Toledo. – Nu locuiesc la Madrid, ci la Toledo."
+   },
+   {
+    "word": "aunque",
+    "meaning": "deși",
+    "example": "Salgo aunque llueve. – Ies, deși plouă."
+   },
+   {
+    "word": "sin embargo",
+    "meaning": "totuși",
+    "example": "Es difícil; sin embargo, es posible. – Este greu; totuși, este posibil."
+   }
+  ],
+  "tip": [
+   "Dacă înainte apare no și tu corectezi ceva — sino; altfel — pero.",
+   "Este ca în română: unde spui „nu …, ci …”, în spaniolă folosești sino; unde spui „dar”, folosești pero."
+  ],
+  "important": [
+   "Nu spune No es rojo, pero azul; corect: No es rojo, sino azul.",
+   "Pero poate sta și la începutul propoziției, ca să exprime surpriza: Pero ¿por qué?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pero"
+     ],
+     "purple": [
+      "dar"
+     ]
+    },
+    {
+     "blue": [
+      "sino"
+     ],
+     "purple": [
+      "ci"
+     ]
+    },
+    {
+     "blue": [
+      "pero"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ci"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Dar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ci"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aunque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "deși"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sin embargo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "totuși"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sino",
+      "pero"
+     ]
+    },
+    {
+     "blue": [
+      "sino",
+      "pero"
+     ],
+     "purple": [
+      "ci",
+      "dar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sino",
+      "pero"
+     ]
+    },
+    {
+     "blue": [
+      "Pero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:78",
+  "level": "A1",
+  "de": "bei",
+  "es": "en casa de • cerca de",
+  "type": "DE",
+  "translation": "la; lângă",
+  "forms": [
+   "en casa de",
+   "cerca de",
+   "cerca del"
+  ],
+  "explanation": [
+   "Ideea principală: în spaniolă, traducerea lui „la” și „lângă” depinde de sens. Acasă la cineva — en casa de: Estoy en casa de mis padres. Aproape de ceva — cerca de: cerca de la estación.",
+   "Când mergi la medic sau la coafor, spui ir al médico, ir a la peluquería; când ești deja la medic, spui estar en el médico.",
+   "Cerca de + el se contopesc: cerca del centro."
+  ],
+  "examples": [
+   {
+    "es": "Esta noche duermo en casa de Ana.",
+    "lv": "În noaptea asta dorm acasă la Ana."
+   },
+   {
+    "es": "Vivimos cerca de la estación.",
+    "lv": "Locuim lângă gară."
+   },
+   {
+    "es": "El hotel está cerca del centro.",
+    "lv": "Hotelul este aproape de centru."
+   },
+   {
+    "es": "Mañana voy al médico.",
+    "lv": "Mâine merg la medic."
+   },
+   {
+    "es": "Trabajo en una empresa alemana.",
+    "lv": "Lucrez la o firmă germană."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "junto a",
+    "meaning": "chiar lângă",
+    "example": "Siéntate junto a la ventana. – Așază-te chiar lângă fereastră."
+   },
+   {
+    "word": "al lado de",
+    "meaning": "alături de",
+    "example": "La farmacia está al lado del banco. – Farmacia este alături de bancă."
+   },
+   {
+    "word": "lejos de",
+    "meaning": "departe de",
+    "example": "Vivo lejos del trabajo. – Locuiesc departe de serviciu."
+   }
+  ],
+  "tip": [
+   "Acasă la cineva — en casa de; în apropiere — cerca de.",
+   "A merge la medic — ir al médico."
+  ],
+  "important": [
+   "Nu spune cerca Ana dacă vrei să spui „acasă la Ana”; corect: en casa de Ana.",
+   "Cerca de înseamnă „aproape de”, nu „chiar lângă” — pentru acest sens folosește junto a."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "Acasă la",
+      "lângă",
+      "Aproape de"
+     ]
+    },
+    {},
+    {
+     "blue": [
+      "Cerca de",
+      "cerca del"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en casa de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "acasă la"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lângă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aproape de"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {
+      "purple": [
+       "la medic"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {
+      "purple": [
+       "la o firmă"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "junto a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "chiar lângă"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "al lado de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "alături de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lejos de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "departe de"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "Acasă la",
+      "în apropiere"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "en casa de"
+     ],
+     "purple": [
+      "acasă la"
+     ]
+    },
+    {
+     "blue": [
+      "Cerca de",
+      "junto a"
+     ],
+     "purple": [
+      "aproape de",
+      "chiar lângă"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:542",
+  "level": "A1",
+  "de": "sein",
+  "es": "ser • estar",
+  "type": "PAIR",
+  "translation": "a fi",
+  "forms": [
+   "ser",
+   "estar",
+   "soy",
+   "eres",
+   "es",
+   "somos",
+   "son",
+   "estoy",
+   "estás",
+   "está",
+   "estamos",
+   "están"
+  ],
+  "explanation": [
+   "Ideea principală: verbului românesc „a fi” îi corespund în spaniolă două verbe. Ser — ce este ceva: identitate, origine, profesie, însușire (Soy Ana, Soy de Riga, Es médico). Estar — unde se află ceva și în ce stare este (Estoy en casa, Estoy cansado).",
+   "Ambele sunt neregulate. Ser: soy, eres, es, somos, sois, son; fui; era. Estar: estoy, estás, está, estamos, estáis, están; estuve.",
+   "La unele adjective sensul se schimbă: ser listo (a fi deștept) — estar listo (a fi gata), ser aburrido (a fi plictisitor) — estar aburrido (a fi plictisit)."
+  ],
+  "examples": [
+   {
+    "es": "Soy profesora.",
+    "lv": "Sunt profesoară."
+   },
+   {
+    "es": "Estoy en la oficina.",
+    "lv": "Sunt la birou."
+   },
+   {
+    "es": "Madrid es muy bonita.",
+    "lv": "Madridul este foarte frumos."
+   },
+   {
+    "es": "Hoy estoy muy contento.",
+    "lv": "Astăzi sunt foarte bucuros."
+   },
+   {
+    "es": "La fiesta es en mi casa.",
+    "lv": "Petrecerea este la mine acasă."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hay",
+    "meaning": "este, există",
+    "example": "Hay un bar aquí. – Aici este un bar."
+   },
+   {
+    "word": "tener",
+    "meaning": "a avea",
+    "example": "Tengo un hermano. – Am un frate."
+   },
+   {
+    "word": "estar + -ando",
+    "meaning": "acțiune în desfășurare",
+    "example": "Estoy comiendo. – Tocmai mănânc."
+   }
+  ],
+  "tip": [
+   "Ce este? Cum este din fire? — ser. Unde este? Cum se simte? — estar.",
+   "Pentru evenimentele (petrecere, concert) care „au loc” folosește ser: El concierto es en el parque."
+  ],
+  "important": [
+   "Locul se exprimă cu estar: Riga está en Letonia, nu Riga es en Letonia.",
+   "Nu spune Soy cansado; corect: Estoy cansado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Ser",
+      "Soy",
+      "Es",
+      "Estar",
+      "Estoy"
+     ],
+     "purple": [
+      "a fi"
+     ]
+    },
+    {
+     "blue": [
+      "Ser",
+      "soy",
+      "eres",
+      "es",
+      "somos",
+      "son",
+      "Estar",
+      "estoy",
+      "estás",
+      "está",
+      "estamos",
+      "están"
+     ]
+    },
+    {
+     "blue": [
+      "ser",
+      "estar"
+     ],
+     "purple": [
+      "a fi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Soy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sunt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sunt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "este"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sunt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "este"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hay"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "este",
+       "există"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a avea"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar + -ando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "acțiune în desfășurare"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ser",
+      "estar"
+     ]
+    },
+    {
+     "blue": [
+      "ser",
+      "es"
+     ],
+     "purple": [
+      "au loc"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar",
+      "está",
+      "es"
+     ]
+    },
+    {
+     "blue": [
+      "Soy",
+      "Estoy"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:547",
+  "level": "A1",
+  "de": "sich",
+  "es": "se",
+  "type": "DE",
+  "translation": "se; sine",
+  "forms": [
+   "se",
+   "me",
+   "te",
+   "nos",
+   "os",
+   "sé"
+  ],
+  "explanation": [
+   "Ideea principală: se este pronumele reflexiv de persoana a 3-a (el, ea, dumneavoastră, ei): Se lava (se spală). Pentru celelalte persoane: me, te, nos, os.",
+   "Pronumele se stă înaintea verbului: Se levanta temprano. La infinitiv și la imperativ apare la sfârșitul verbului: levantarse, levántate.",
+   "Pronumele se exprimă și o acțiune generală: Aquí se habla español (aici se vorbește spaniolă), ¿Cómo se dice? (cum se spune?)."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermano se llama Luis.",
+    "lv": "Pe fratele meu îl cheamă Luis."
+   },
+   {
+    "es": "Se levanta a las seis.",
+    "lv": "Se scoală la ora șase."
+   },
+   {
+    "es": "Me ducho por la mañana.",
+    "lv": "Dimineața fac duș."
+   },
+   {
+    "es": "¿Cómo se escribe esta palabra?",
+    "lv": "Cum se scrie cuvântul acesta?"
+   },
+   {
+    "es": "Aquí no se puede fumar.",
+    "lv": "Aici nu se poate fuma."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sé",
+    "meaning": "știu",
+    "example": "No lo sé. – Nu știu."
+   },
+   {
+    "word": "le",
+    "meaning": "îi (lui, ei)",
+    "example": "Le doy el libro. – Îi dau cartea."
+   },
+   {
+    "word": "sí mismo",
+    "meaning": "sine însuși",
+    "example": "Habla de sí mismo. – Vorbește despre sine însuși."
+   }
+  ],
+  "tip": [
+   "me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan.",
+   "Se + persoana a 3-a = „aici se vorbește / se spune / se poate”."
+  ],
+  "important": [
+   "Pronumele se este fără accent grafic; sé (știu) are accent grafic.",
+   "La fel ca în română, se este un cuvânt separat: se lava (se spală)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se lava",
+      "me",
+      "te",
+      "nos",
+      "os"
+     ],
+     "purple": [
+      "se spală"
+     ]
+    },
+    {
+     "blue": [
+      "Se"
+     ]
+    },
+    {
+     "blue": [
+      "se habla",
+      "se dice"
+     ],
+     "purple": [
+      "se vorbește",
+      "se spune"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se llama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "îl cheamă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se levanta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Se scoală"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me ducho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fac duș"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se escribe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se scrie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se puede"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se poate"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sé"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "știu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "le"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "îi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sí mismo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sine însuși"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "se",
+      "nos",
+      "os"
+     ]
+    },
+    {
+     "purple": [
+      "se vorbește",
+      "se spune",
+      "se poate"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sé"
+     ],
+     "purple": [
+      "știu"
+     ]
+    },
+    {
+     "blue": [
+      "se lava"
+     ],
+     "purple": [
+      "se spală"
+     ]
+    }
+   ]
+  }
+ }
+]

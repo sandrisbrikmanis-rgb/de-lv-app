@@ -4,9 +4,9 @@ no pabeigtas valodas cards/<ref>/ (spāņu teksts visās valodās vienāds) uz c
 Zilos apvieno (savi + ref), ja ref piemēra `es` teksts ir identisks un termins tekstā ir vesels vārds.
 Pēc tam check_cards_lang rāda E katram piemēram, kam ir zilais, bet nav violetā — tos pievieno ar roku.
 Mācība no SK (UZDEVUMS367 p. 42): gen_accents neatrod salīdzinājuma vārdu konjugētās formas piemēros."""
-import json, re, sys
+import json, os, re, sys
 
-ES = '/home/claude/de-lv-app/courses/es'
+ES = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # courses/es (strādā arī Codex vidē)
 
 
 def whole(t, w):

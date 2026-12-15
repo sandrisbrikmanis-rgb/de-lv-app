@@ -332,6 +332,23 @@ LANG = {
                         r"|[Vv]an nekem|[Éé]n v?agyok (?:egy )?(?:orvos|tanár|diák)|(?:én|Én) [^\W\d_]+n[áé]k(?<=nák)|[Nn]agyobb mint|[Kk]isebb mint|[Jj]obb mint|[Rr]osszabb mint"
                         r"|[A-ZÁÉÍÓÚ][a-záéíóúñ]+-(?:nak|nek|val|vel|t|ot|et|ra|re|ról|ről|tól|től|ban|ben|ba|be|ból|ből|hoz|hez|höz|nál|nél|ért|é|i)"  # īpašvārdam galotne bez defises (AkH)
                         r"|[^\W\d_]+, például,|(?:két|három|négy|öt|hat|hét|nyolc|kilenc|tíz) (?:szemüvegek|nadrágok|ollók))(?![^\W\d_])"),
+    # ro: rumāņu (DOOM 3, DEX — dexonline.ro; kā data/ro): „Ideea principală:” (802×) + mazais burts, „Forme:” (252×), pēdiņas „…” (iekšējās «…»), uzruna tu, usted → dumneavoastră, vosotros → voi. Hunspell ro_RO (LibreOffice ro/).
+    # rov2 — rumāņu artikuls/galotne pie spāņu vārda (ser-ul, subjuntivoul) → E; kails spāņu de/la/a/se/un/o pirms pieturzīmes, „20 ani” bez de, pe care, dar/însă/ci bez komata, kakofonija „că ca” → W.
+    'ro': dict(hun=CACHE + '/ro/ro_RO', main='Ideea principală:', quotes='„”«»', letters='', rov2=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]eton\w*)(?![^\W\d_])', strip=r'(?!)', badquotes='“"‘’‚‹›', main_lower=True, script='lat',
+               foreign='āčēģīķļņšūžåøæßąćęłńśźżđěřůäöãõôàèìòùêûëïőűÿçşţĀČĒĢĪĶĻŅŠŪŽÅØÆŁŃŚŹŻĆĐÄÖÃÕÔÛŞŢ', blue_ref=('en', 'de', 'hu'),
+               blue_e={'a', 'al', 'ai', 'ar', 'are', 'cu', 'da', 'de', 'din', 'e', 'el', 'ea', 'era', 'este', 'fi', 'fie', 'i', 'la', 'le', 'lo', 'mai', 'me', 'mi', 'ne', 'nu', 'o', 'or', 'pe', 'pot', 'sa', 'se', 'si', 'ta', 'te', 'ti', 'tu', 'un', 'una', 'va', 'vine', 'vino', 'ce', 'care', 'cine', 'cum', 'sus', 'pare', 'sare', 'casa', 'masa', 'mare', 'mama', 'papa', 'vara', 'forma', 'nota', 'ora', 'luna', 'persona', 'mira', 'mire', 'pierde', 'cere', 'face', 'vede', 'vale', 'sta', 'toca', 'tare', 'fine', 'plan', 'final', 'total', 'normal', 'general', 'real', 'ideal', 'local', 'motor', 'animal', 'hotel', 'bar', 'taxi', 'radio', 'metro', 'foto', 'kilo', 'doctor', 'actor', 'profesor', 'director', 'color', 'sol', 'mal', 'sal', 'cap', 'plata', 'rana', 'rata', 'pat', 'verde', 'acid', 'simple', 'familia', 'problema', 'tema', 'copia', 'limita', 'pleca', 'adopta', 'ajusta', 'suma', 'in', 'ir'},
+               badwords=r"(?<![^\W\d_])(?:Form[aā]s:|(?<=[a-zăâîșț,] )(?:Spaniol\w*|Român\w*|Englez\w*|German[ăaei]?(?![^\W\d_])|Francez\w*|Italian\w*|Leton\w*(?<!Letonia)(?<!Letoniei)|Catalan\w*|Rus[ăa](?![^\W\d_])"
+                        r"|Luni|Marți|Miercuri|Joi|Vineri|Sâmbătă|Duminică|Ianuarie|Februarie|Martie|Aprilie|Mai(?= \d)|Iunie|Iulie|August|Septembrie|Octombrie|Noiembrie|Decembrie|Dumneavoastră)"  # mazais burts
+                        r"|[Ss]înt(?:em|eți)?|[Nn]ici un(?:a|ul)?(?= [a-zăâîșț]+)|[Nn]ici o(?= [a-zăâîșț]+)|[Vv]re-?o dată|[Dd]easemeni|[Dd]easemenea|[Dd]e asemeni|[Dd]eloc nu|[Vv]roia(?:m|i|u|ți)?|[Ss]ervici|[Îî]nnainte|[Tt]rebuiesc|[Tt]rebuiau|mi-ar place|ți-ar place|i-ar place|ar place|aș place|[Dd]ecît|[Cc]ît[ăe]?"
+                        r"|[Ss]ă fi(?! (?:[a-zăâîșț]+(?:t|s|ut)|fost)(?![^\W\d_]))|nu fii|[Nn]u fă(?![^\W\d_])|[Nn]u du-te|[Nn]u vino|[Cc]el mai (?:optim|superior|bine(?= decât))|[Dd]ar însă|[Îî]nsă totuși|[Cc]a și (?=(?:profesor|medic|doctor|student|inginer|copil|director|coleg|prieten)(?![^\W\d_]))|[Vv]izavi de"
+                        r"|[Ll]ocație|[Aa]plic(?:a|i|ă) (?:pentru|la) (?:un )?(?:job|post)|[Jj]ob(?:ul|uri|urile)?|[Mm]ișto|[Nn]asol\w*|[Ff]ain\w*"  # sarunvaloda, anglicismi
+                        r"|[Îî]n conversați\w+|[Îî]n convorbire"  # LV „sarunā” → în limba vorbită
+                        r"|[Rr]ețineți|[Nn]u confundați|[Ff]olosiți(?= (?:verbul|cuvântul|prepoziția))|[Nn]u uitați|[Oo]bservați"  # uzruna tu
+                        r"|[Ss]ubjonctiv\w*|[Ss]ubjunctiv\w*|[Aa]ccent ascuțit"  # termini (subjuntivo — spāniski; rumāņu izteiksme = conjunctiv)
+                        r"|(?:înseamnă|spune|spun|spui|știu|știi|știe|cred|crezi|crede|vreau|vrei|vrea|sper|speri|speră|zice|trebuie|pot|poți|poate), (?:că|să)"  # lieks komats
+                        r"|(?:[Cc]artea|[Ff]ilmul|[Cc]asa|[Oo]mul|[Ff]emeia|[Bb]ărbatul|[Cc]uvântul|[Ll]ucrul|[Pp]ersoana|[Ff]orma) care (?:am|ai|ați|o|îl|i-am|le-am|l-am)"  # → pe care
+                        r"|(?:prin|cu) (?:verbul|cuvântul|prepoziția) [a-záéíóúñ]+ (?:deschidem|umplem|prezentăm))(?![^\W\d_])"),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -611,6 +628,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
             lt = LT.get(k, '')
             if not t.strip(): R('E', f'{k}: tukšs'); continue
             if t == lt and toks(lt) and any(w.lower() not in S for w in toks(lt)) \
+                    and not (cfg.get('rov2') and all(w.lower() in S or ES(w) for w in toks(lt))) \
                     and not all(SP(w) for w in toks(t)):  # pl „astma” = LV „astma”
                 R('E', f'{k}: netulkots (= LV): {t[:70]}')
             bad_l = {ch for ch in t if (ch in LV_LETTERS or ch in DE_LETTERS) and ch not in cfg['letters']}
@@ -667,6 +685,39 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 for m in re.finditer(r"(?<![^\W\d_])([a-záéíóúüñ]+)\s+(sonra|önce|göre|beri|itibaren|dolayı|ötürü|başka|karşın|rağmen|doğru)(?![^\W\d_])", t):
                     if m.group(1) in S and not SP(m.group(1)) and len(m.group(1)) > 1 and m.group(1) not in GR_LETTERS:
                         R('W', f'{k}: spāņu vārds bez turku vārda pirms „{m.group(2)}” (vajag: „{m.group(1)} fiilinden {m.group(2)}”): …{t[max(0, m.start() - 15):m.end() + 10]}…')
+            if cfg.get('rov2'):  # ro: spāņu vārdam rumāņu artikulu/galotni nepievieno („ser-ul”, „subjuntivoului” → „verbul ser”, „formele verbului ser”)
+                SUF = r'(?:ul|ului|uri|urile|urilor|lui|lor|ei|ii|ua|le|a)'
+                for m in re.finditer(r"(?<![^\W\d_\-])([^\W\d_]+)([-’'])(" + SUF[3:-1] + r")(?![^\W\d_])", t):
+                    b = m.group(1)
+                    if b[:1].islower() and len(b) > 1 and (b.lower() in S or ES(b) and m.group(3) in ('ul', 'ului')) and b.lower() not in GR_LETTERS \
+                            and (not SP(b) or m.group(3) in ('ul', 'ului', 'uri', 'urile', 'urilor')):  # „mi-a”, „s-a” — rumāņu
+                        R('E', f'{k}: rumāņu galotne/artikuls pie spāņu vārda „{m.group()}” (vajag: „verbul {b}”, „cuvântul {b}”, „formele verbului {b}”)')
+                for w in toks(t):  # bez atdalītāja: „serul”, „subjuntivoului”, „indefinidoul”
+                    if len(w) > 4 and w[:1].islower() and w.lower() not in S and not SP(w) and not ES(w):
+                        for suf in ('urile', 'ului', 'ul', 'lui', 'lor', 'ei', 'ua'):
+                            b = w[:-len(suf)]
+                            if w.endswith(suf) and len(b) > 1 and b in (S | {'presente', 'indefinido', 'imperfecto', 'futuro', 'condicional', 'subjuntivo', 'participio', 'gerundio', 'infinitivo', 'imperativo', 'pluscuamperfecto'}):
+                                R('E', f'{k}: rumāņu galotne pie spāņu vārda „{w}” = {b} + -{suf} (vajag: „verbul {b}”, „cuvântul {b}”, „timpul {b}”)'); break
+                # kails spāņu de/la/a/se/un/o … pirms pieturzīmes lasās kā rumāņu vārds → ar terminu („prepoziția de”, „pronumele se”)
+                for m in re.finditer(r'(?<![^\W\d_])(de|la|a|se|un|o|al|le|mi|y|en)(?=[.,;:)])', '' if k == 'translation' or k.endswith('.meaning') else t):
+                    pre = t[max(0, m.start() - 45):m.start()]
+                    if not pre.endswith('„') \
+                            and not re.search(r'prepozi|pronum|articol|cuv[âi]nt|liter|form|conjunc|termina|particul|silab|sunet|vocal|grup|sufix|prefix|\+|[\-–—/]\s*$', pre, re.I) \
+                            and not any(whole(e, f'{p0} {m.group(1)}') for p0 in toks(pre)[-1:] for e in [c['es'], *c['forms'], lt]):
+                        R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā rumāņu vārds — ar terminu („prepoziția de”, „pronumele se”, „articolul la”): …{t[max(0, m.start() - 25):m.end() + 5]}…')
+                for m in re.finditer(r'(?<![\d.,:])(\d{2,})\s+(ani|euro|minute|secunde|kilometri|grade|lei|persoane|oameni|zile|ore|metri|kilograme|grame|pagini|elevi|studenți|locuitori|cărți|copii|luni|săptămâni)(?![^\W\d_])', t):
+                    n2 = int(m.group(1)) % 100
+                    if n2 >= 20 or n2 == 0: R('W', f'{k}: skaitlis ≥ 20 + lietvārds — vajag „de”: „{m.group(1)} de {m.group(2)}”')
+                for m in re.finditer(r'(?<![^\W\d_])((?:două|trei|patru|cinci|șase|șapte|opt|nouă)zeci(?: și [^\W\d_]+)?|o sută|două sute|o mie|două mii)\s+(ani|euro|minute|kilometri|grade|lei|persoane|oameni|zile|ore|metri|pagini|elevi|studenți|cărți|copii)(?![^\W\d_])', t):
+                    R('W', f'{k}: skaitlis ≥ 20 + lietvārds — vajag „de”: „{m.group(1)} de {m.group(2)}”')
+                for m in re.finditer(r'(?<![^\W\d_])([^\W\d_]+) (dar|însă|ci)(?= [^\W\d_])', t):
+                    if m.group(1).lower() not in ('un', 'și', 'în', 'ca', 'cu', 'de', 'din', 'frumos', 'conjuncția', 'cuvântul', 'sau', 'înseamnă', 'este', 'e', 'prin') and not (m.group(2) == 'însă' and re.search(r'(?:^|[,.;:] )[^,.;:]{0,30}$', t[:m.start(2)])):
+                        R('W', f'{k}: trūkst komata pirms „{m.group(2)}”: „{m.group()}”')
+                if kk := re.findall(r'(?<![^\W\d_])(?:c[aă]|dacă|[^\W\d_]*ic[aă]|adică|fiindcă|încă|parcă) (?:ca|că|caca|cac|cacao|cap|cam|car|cas|cal|can)[^\W\d_]*', t, re.I):
+                    R('W', f'{k}: kakofonija (pārfrāzē, ja var) {kk}')
+                for m in re.finditer(r'(?<![^\W\d_])(?:lui (?:Ana|María|Lucía|Marta|Elena|Laura|Paula|Julia|Sara|Teresa))(?![^\W\d_])', t):
+                    R('W', f'{k}: sieviešu vārds uz -a — ģenitīvs/datīvs ar galotni („Anei”, „Martei”), ne „{m.group()}”')
+                if '«' in re.sub(r'„[^”]*”', '', t): R('W', f'{k}: «…» ārpus „…” (jābūt „…”): {t[:70]}')
             if cfg.get('svsuf'):  # sv: zviedru galotne/artikuls/ģenitīvs pie spāņu vārda („sers”, „ser-et”, „ser:s” ✗ → „verbet ser”, „formerna av verbet ser”)
                 for m in re.finditer(r"(?<![^\W\d_])([A-Za-záéíóúüñÁÉÍÓÚÑ]+)[-:'’](s|n|t|en|et|na|ns|ens|ets|nas|arna|erna|orna|ar|er|or|ns)(?![^\W\d_])", t):
                     b = m.group(1)
@@ -1008,6 +1059,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x.rstrip('a')) and len(x) > 2 and len(w) - len(x.rstrip('a')) <= 4 for x in S))]
             if cfg.get('etv2'):  # et: spāņu īpašvārds ar igauņu galotni (Juanile, Anaga, Lópezi) — pareizi
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x) and len(x) > 2 and len(w) - len(x) <= 5 for x in S))]
+            if cfg.get('rov2'):  # ro: spāņu īpašvārds ar rumāņu galotni (Anei, Maríei, Madridului) — pareizi
+                unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x[:-1]) and len(x) > 2 and len(w) - len(x) <= 4 for x in S))]
             if cfg.get('huv2'):  # hu: spāņu īpašvārds ar ungāru galotni (Juannak, Anával, Lópezzel) — pareizi
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x[:-1]) and len(x) > 2 and len(w) - len(x) <= 6 for x in S))]
             if unk: R('W', f'{k}: Hunspell {l} nepazīst {unk}')
