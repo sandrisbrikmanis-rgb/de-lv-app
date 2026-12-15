@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Nicio sesiune finalizată de reluat.",
     "showingLastSession": "Vă prezentăm ultima sesiune finalizată.",
     "sessionArchivedNext": "Ultima sesiune a fost marcată ca învățată. Următoarea sesiune a fost încărcată.",
-    "sessionArchived": "Ultima sesiune a fost marcată ca învățată."
+    "sessionArchived": "Ultima sesiune a fost marcată ca învățată.",
+    "pressBackAgainToExit": "Apăsați din nou pentru a ieși"
   },
   "review": {
     "weekLabel": "Revizuire săptămânală",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Setări"
   },
   "settings": {
-    "appLanguage": "Limba aplicației"
+    "appLanguage": "Limba aplicației",
+    "rateApp": "Evaluați aplicația",
+    "shareApp": "Recomandați unui prieten",
+    "shareText": "Învăț germana cu aplicația X - Orbiglot. Încercați-o și dumneavoastră: {url}"
   },
   "kurss": {
     "panelLabel": "Curs",

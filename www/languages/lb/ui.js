@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Et gëtt keng ofgeschloss Sessioun fir z'iwwerpréiwen.",
     "showingLastSession": "Déi lescht ofgeschloss Sessioun gëtt ugewisen.",
     "sessionArchivedNext": "Déi lescht Sessioun gouf als geléiert markéiert. Déi nächst Sessioun gouf gelueden.",
-    "sessionArchived": "Déi lescht Sessioun gouf als geléiert markéiert."
+    "sessionArchived": "Déi lescht Sessioun gouf als geléiert markéiert.",
+    "pressBackAgainToExit": "Dréckt nach eng Kéier fir erauszegoen"
   },
   "review": {
     "weekLabel": "Wocheniwwersiicht",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Astellungen"
   },
   "settings": {
-    "appLanguage": "App-Sprooch"
+    "appLanguage": "App-Sprooch",
+    "rateApp": "D'App bewäerten",
+    "shareApp": "Engem Frënd recommandéieren",
+    "shareText": "Ech léieren Däitsch mat der App X - Orbiglot. Probéiert se och: {url}"
   },
   "kurss": {
     "panelLabel": "Cours",

@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Nėra užbaigtos sesijos peržiūrai.",
     "showingLastSession": "Rodome paskutinę užbaigtą sesiją.",
     "sessionArchivedNext": "Paskutinė sesija pažymėta kaip išmokta. Įkelta kita sesija.",
-    "sessionArchived": "Paskutinė sesija pažymėta kaip išmokta."
+    "sessionArchived": "Paskutinė sesija pažymėta kaip išmokta.",
+    "pressBackAgainToExit": "Paspauskite dar kartą, kad išeitumėte"
   },
   "review": {
     "weekLabel": "Savaitės apžvalga",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Nustatymai"
   },
   "settings": {
-    "appLanguage": "Programos kalba"
+    "appLanguage": "Programos kalba",
+    "rateApp": "Įvertinti programėlę",
+    "shareApp": "Rekomenduoti draugui",
+    "shareText": "Mokausi vokiečių kalbos su programėle X - Orbiglot. Išbandykite ir jūs: {url}"
   },
   "kurss": {
     "panelLabel": "Kursas",

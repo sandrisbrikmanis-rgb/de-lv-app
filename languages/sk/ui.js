@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Nie je žiadna dokončená relácia na opakovanie.",
     "showingLastSession": "Zobrazujeme poslednú dokončenú reláciu.",
     "sessionArchivedNext": "Posledná relácia bola označená ako naučená. Nasledujúca relácia je načítaná.",
-    "sessionArchived": "Posledná relácia bola označená ako naučená."
+    "sessionArchived": "Posledná relácia bola označená ako naučená.",
+    "pressBackAgainToExit": "Stlačte znova pre ukončenie"
   },
   "review": {
     "weekLabel": "Týždenné opakovanie",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Nastavenia"
   },
   "settings": {
-    "appLanguage": "Jazyk aplikácie"
+    "appLanguage": "Jazyk aplikácie",
+    "rateApp": "Ohodnotiť aplikáciu",
+    "shareApp": "Odporučiť priateľovi",
+    "shareText": "Učím sa nemčinu s aplikáciou X - Orbiglot. Vyskúšajte ju aj vy: {url}"
   },
   "kurss": {
     "panelLabel": "Kurz",

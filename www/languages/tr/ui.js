@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Tekrarlanacak tamamlanmış oturum yok.",
     "showingLastSession": "Son tamamlanan oturumu gösteririz.",
     "sessionArchivedNext": "Son oturum öğrenildi olarak işaretlendi. Sonraki oturum yüklendi.",
-    "sessionArchived": "Son oturum öğrenildi olarak işaretlendi."
+    "sessionArchived": "Son oturum öğrenildi olarak işaretlendi.",
+    "pressBackAgainToExit": "Çıkmak için tekrar basın"
   },
   "review": {
     "weekLabel": "Haftalık özet",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Ayarlar"
   },
   "settings": {
-    "appLanguage": "Uygulama dili"
+    "appLanguage": "Uygulama dili",
+    "rateApp": "Uygulamayı değerlendirin",
+    "shareApp": "Bir arkadaşınıza önerin",
+    "shareText": "X - Orbiglot uygulamasıyla Almanca öğreniyorum. Siz de deneyin: {url}"
   },
   "kurss": {
     "panelLabel": "Kurs",

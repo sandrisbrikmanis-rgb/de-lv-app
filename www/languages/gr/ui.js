@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Δεν υπάρχουν ολοκληρωμένες συνεδρίες για έλεγχο.",
     "showingLastSession": "Σας δείχνουμε την τελευταία ολοκληρωμένη συνεδρία.",
     "sessionArchivedNext": "Η τελευταία συνεδρία επισημάνθηκε ως μαθημένη. Η επόμενη συνεδρία φορτώθηκε.",
-    "sessionArchived": "Η τελευταία συνεδρία επισημάνθηκε ως μαθημένη."
+    "sessionArchived": "Η τελευταία συνεδρία επισημάνθηκε ως μαθημένη.",
+    "pressBackAgainToExit": "Πατήστε ξανά για έξοδο"
   },
   "review": {
     "weekLabel": "Εβδομαδιαία ανασκόπηση",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Ρυθμίσεις"
   },
   "settings": {
-    "appLanguage": "Γλώσσα εφαρμογής"
+    "appLanguage": "Γλώσσα εφαρμογής",
+    "rateApp": "Βαθμολογήστε την εφαρμογή",
+    "shareApp": "Προτείνετέ τη σε έναν φίλο",
+    "shareText": "Μαθαίνω γερμανικά με την εφαρμογή X - Orbiglot. Δοκιμάστε την κι εσείς: {url}"
   },
   "kurss": {
     "panelLabel": "Μάθημα",

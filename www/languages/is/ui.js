@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Engin lokin lota til upprifjunar.",
     "showingLastSession": "Sýnum síðustu loknu lotuna.",
     "sessionArchivedNext": "Síðasta lota merkt sem lærð. Næsta lota hlaðin.",
-    "sessionArchived": "Síðasta lota merkt sem lærð."
+    "sessionArchived": "Síðasta lota merkt sem lærð.",
+    "pressBackAgainToExit": "Ýttu aftur til að hætta"
   },
   "review": {
     "weekLabel": "Vikuyfirlit",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Stillingar"
   },
   "settings": {
-    "appLanguage": "Tungumál forrits"
+    "appLanguage": "Tungumál forrits",
+    "rateApp": "Gefðu appinu einkunn",
+    "shareApp": "Mæltu með því við vin",
+    "shareText": "Ég er að læra þýsku með appinu X - Orbiglot. Prófaðu það líka: {url}"
   },
   "kurss": {
     "panelLabel": "Námskeið",

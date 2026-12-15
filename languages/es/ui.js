@@ -150,7 +150,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "No hay sesiones completadas para revisar.",
     "showingLastSession": "Te mostramos la última sesión completada.",
     "sessionArchivedNext": "Última sesión marcada como aprendida. Próxima sesión cargada.",
-    "sessionArchived": "Última sesión marcada como aprendida."
+    "sessionArchived": "Última sesión marcada como aprendida.",
+    "pressBackAgainToExit": "Pulsa otra vez para salir"
   },
   "review": {
     "weekLabel": "Revisión semanal",
@@ -197,7 +198,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Ajustes"
   },
   "settings": {
-    "appLanguage": "Idioma de la aplicación"
+    "appLanguage": "Idioma de la aplicación",
+    "rateApp": "Valorar la aplicación",
+    "shareApp": "Recomendar a un amigo",
+    "shareText": "Estoy aprendiendo alemán con la aplicación X - Orbiglot. Pruébala tú también: {url}"
   },
   "kurss": {
     "panelLabel": "Curso",

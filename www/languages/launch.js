@@ -80,14 +80,17 @@
       }
 
       let settled = false;
+      const onCancel = () => finish(null);
       const finish = (code) => {
         if (settled) return;
         settled = true;
+        screen.removeEventListener("app:languagepicker-cancel", onCancel);
         list.querySelectorAll(".language-option-btn").forEach((button) => {
           button.disabled = true;
         });
         resolve(code);
       };
+      screen.addEventListener("app:languagepicker-cancel", onCancel);
 
       list.addEventListener("click", (event) => {
         const button = event.target.closest("[data-lang-code]");

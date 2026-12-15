@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Нема завршени сесии за продолжување.",
     "showingLastSession": "Ви ја претставуваме последната завршена сесија.",
     "sessionArchivedNext": "Последната сесија е означена како научена. Следната сесија е вчитана.",
-    "sessionArchived": "Последната сесија е означена како научена."
+    "sessionArchived": "Последната сесија е означена како научена.",
+    "pressBackAgainToExit": "Притиснете повторно за излез"
   },
   "review": {
     "weekLabel": "Неделен преглед",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "поставувања"
   },
   "settings": {
-    "appLanguage": "Јазик на апликацијата"
+    "appLanguage": "Јазик на апликацијата",
+    "rateApp": "Оценете ја апликацијата",
+    "shareApp": "Препорачајте на пријател",
+    "shareText": "Учам германски со апликацијата X - Orbiglot. Пробајте ја и вие: {url}"
   },
   "kurss": {
     "panelLabel": "Курс",

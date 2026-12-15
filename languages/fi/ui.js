@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Ei valmista istuntoa kerrattavaksi.",
     "showingLastSession": "Näytetään viimeisin valmis istunto.",
     "sessionArchivedNext": "Viimeisin istunto merkitty opituksi. Seuraava istunto ladattu.",
-    "sessionArchived": "Viimeisin istunto merkitty opituksi."
+    "sessionArchived": "Viimeisin istunto merkitty opituksi.",
+    "pressBackAgainToExit": "Poistu painamalla uudelleen"
   },
   "review": {
     "weekLabel": "Viikkokatsaus",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Asetukset"
   },
   "settings": {
-    "appLanguage": "Sovelluksen kieli"
+    "appLanguage": "Sovelluksen kieli",
+    "rateApp": "Arvioi sovellus",
+    "shareApp": "Suosittele ystävälle",
+    "shareText": "Opiskelen saksaa X - Orbiglot -sovelluksella. Kokeile sinäkin: {url}"
   },
   "kurss": {
     "panelLabel": "Kurssi",

@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Er zijn geen voltooide sessies om te herhalen.",
     "showingLastSession": "We tonen de laatste voltooide sessie.",
     "sessionArchivedNext": "Laatste sessie gemarkeerd als geleerd. Volgende sessie geladen.",
-    "sessionArchived": "Laatste sessie gemarkeerd als geleerd."
+    "sessionArchived": "Laatste sessie gemarkeerd als geleerd.",
+    "pressBackAgainToExit": "Druk nogmaals om af te sluiten"
   },
   "review": {
     "weekLabel": "Weekoverzicht",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Instellingen"
   },
   "settings": {
-    "appLanguage": "App-taal"
+    "appLanguage": "App-taal",
+    "rateApp": "Beoordeel de app",
+    "shareApp": "Aanbevelen aan een vriend",
+    "shareText": "Ik leer Duits met de app X - Orbiglot. Probeer het ook: {url}"
   },
   "kurss": {
     "panelLabel": "Cursus",

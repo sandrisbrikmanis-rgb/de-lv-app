@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Det finns inga avslutade sessioner att repetera.",
     "showingLastSession": "Vi visar den senast avslutade sessionen.",
     "sessionArchivedNext": "Den senaste sessionen har markerats som inlärd. Nästa session har laddats.",
-    "sessionArchived": "Den senaste sessionen har markerats som inlärd."
+    "sessionArchived": "Den senaste sessionen har markerats som inlärd.",
+    "pressBackAgainToExit": "Tryck igen för att avsluta"
   },
   "review": {
     "weekLabel": "Veckoöversikt",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Inställningar"
   },
   "settings": {
-    "appLanguage": "Appspråk"
+    "appLanguage": "Appspråk",
+    "rateApp": "Betygsätt appen",
+    "shareApp": "Rekommendera till en vän",
+    "shareText": "Jag lär mig tyska med appen X - Orbiglot. Testa du också: {url}"
   },
   "kurss": {
     "panelLabel": "Kurs",
