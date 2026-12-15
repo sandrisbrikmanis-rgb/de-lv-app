@@ -1612,7 +1612,7 @@
    "Nepoznatoj ženi obraćaš se rečju señora, a ne mujer."
   ],
   "important": [
-   "Kad se obraćaš nekome ili govoriš o nekome, kaže se la señora + prezime: la señora García (gospođa Garsija).",
+   "Kad govoriš o nekoj ženi, kaže se la señora + prezime: La señora García está aquí (Gospođa Garsija je ovde). Kad se obraćaš direktno njoj, član la se izostavlja: Buenos días, señora García (Dobar dan, gospođo Garsija).",
    "Muškarac je el hombre, a muž (bračni drug) — el marido."
   ],
   "sectionAccents": {
@@ -1762,6 +1762,7 @@
     {
      "blue": [
       "la señora",
+      "La señora",
       "señora"
      ]
     },

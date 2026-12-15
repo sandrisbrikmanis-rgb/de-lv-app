@@ -1599,7 +1599,7 @@
    "Tuntematonta naista puhutellaan sanalla señora, ei mujer."
   ],
   "important": [
-   "Kun puhuttelet jotakuta tai puhut hänestä, sanotaan la señora + sukunimi: la señora García (rouva García).",
+   "Kun puhut jostakusta naisesta, sanotaan la señora + sukunimi: La señora García está aquí (Rouva García on täällä). Kun puhuttelet häntä itseään, artikkeli la jätetään pois: Buenos días, señora García (Hyvää päivää, rouva García).",
    "Mies on el hombre, mutta aviomies – el marido."
   ],
   "sectionAccents": {
@@ -1750,6 +1750,7 @@
     {
      "blue": [
       "la señora",
+      "La señora",
       "señora"
      ]
     },

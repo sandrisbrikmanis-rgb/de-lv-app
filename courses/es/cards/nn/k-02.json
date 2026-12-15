@@ -1628,7 +1628,7 @@
    "Ei ukjend kvinne tiltaler du med señora, ikkje mujer."
   ],
   "important": [
-   "Når du tiltaler eller snakkar om nokon, seier du la señora + etternamn: la señora García (fru García).",
+   "Når du snakkar om ei kvinne, seier du la señora + etternamn: La señora García está aquí (Fru García er her). Når du tiltaler henne sjølv, tek du bort artikkelen la: Buenos días, señora García (God dag, fru García).",
    "Ein mann er el hombre, men ektemann – el marido."
   ],
   "sectionAccents": {
@@ -1788,9 +1788,11 @@
     {
      "blue": [
       "la señora",
+      "La señora",
       "señora"
      ],
      "purple": [
+      "Fru",
       "fru"
      ]
     },

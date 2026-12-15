@@ -1577,7 +1577,7 @@
    "Tanımadığın bir kadına señora diye hitap edilir, mujer diye değil."
   ],
   "important": [
-   "Birine hitap ederken ya da birinden söz ederken la señora + soyadı denir: la señora García (Bayan García).",
+   "Bir kadından söz ederken la señora + soyadı denir: La señora García está aquí (Bayan García burada). Doğrudan ona hitap ederken la artikeli kullanılmaz: Buenos días, señora García (İyi günler, Bayan García).",
    "Erkek el hombre olur, koca ise el marido."
   ],
   "sectionAccents": {
@@ -1732,6 +1732,7 @@
     {
      "blue": [
       "la señora",
+      "La señora",
       "señora"
      ]
     },

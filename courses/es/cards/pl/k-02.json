@@ -1656,7 +1656,7 @@
    "Do nieznajomej kobiety zwróć się señora zamiast mujer."
   ],
   "important": [
-   "Gdy zwracasz się do kogoś lub mówisz o tej osobie, możesz użyć la señora z nazwiskiem: la señora García (pani García).",
+   "Gdy mówisz o jakiejś kobiecie, używasz la señora z nazwiskiem: La señora García está aquí (Pani García jest tutaj). Gdy zwracasz się bezpośrednio do niej, pomijasz rodzajnik la: Buenos días, señora García (Dzień dobry, pani García).",
    "Mężczyzna to el hombre, a mąż to el marido."
   ],
   "sectionAccents": {
@@ -1809,9 +1809,11 @@
     {
      "blue": [
       "la señora",
+      "La señora",
       "señora"
      ],
      "purple": [
+      "Pani",
       "pani"
      ]
     },

@@ -1600,7 +1600,7 @@
    "Use señora to address a woman you don’t know. Avoid mujer."
   ],
   "important": [
-   "To address or refer to someone, use la señora + surname: la señora García (Mrs García).",
+   "To refer to a woman, use la señora + surname: La señora García está aquí (Mrs García is here). When you address her directly, leave out the article la: Buenos días, señora García (Good morning, Mrs García).",
    "An adult man is el hombre. A husband is el marido."
   ],
   "sectionAccents": {
@@ -1758,6 +1758,7 @@
     {
      "blue": [
       "la señora",
+      "La señora",
       "señora"
      ],
      "purple": [

@@ -1624,7 +1624,7 @@
    "Neznámou ženu oslovuj señora, ne mujer."
   ],
   "important": [
-   "Když někoho oslovuješ nebo o něm mluvíš, říká se la señora + příjmení: la señora García (paní García).",
+   "Když mluvíš o nějaké ženě, říkáš la señora + příjmení: La señora García está aquí (Paní García je tady). Když oslovuješ přímo ji, člen la vynecháš: Buenos días, señora García (Dobrý den, paní García).",
    "Muž je el hombre, ale manžel – el marido."
   ],
   "sectionAccents": {
@@ -1782,9 +1782,11 @@
     {
      "blue": [
       "la señora",
+      "La señora",
       "señora"
      ],
      "purple": [
+      "Paní",
       "paní"
      ]
     },

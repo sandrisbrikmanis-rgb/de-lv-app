@@ -1627,7 +1627,7 @@
    "En fremmed kvinde tiltaler man med señora, ikke mujer."
   ],
   "important": [
-   "Når man tiltaler eller omtaler nogen, siger man la señora + efternavn: la señora García (fru García).",
+   "Når man taler om en kvinde, siger man la señora + efternavn: La señora García está aquí (Fru García er her). Når man tiltaler hende selv, udelader man artiklen la: Buenos días, señora García (Goddag, fru García).",
    "En mand er el hombre, men en ægtemand — el marido."
   ],
   "sectionAccents": {
@@ -1778,6 +1778,7 @@
     {
      "blue": [
       "la señora",
+      "La señora",
       "señora"
      ]
     },

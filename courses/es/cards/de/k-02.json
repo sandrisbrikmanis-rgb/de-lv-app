@@ -1607,7 +1607,7 @@
    "Wenn du eine dir unbekannte Frau ansprichst, sagst du señora statt mujer."
   ],
   "important": [
-   "In der Anrede und wenn du über jemanden sprichst, verwendest du la señora + Nachname: la señora García (Frau García).",
+   "Wenn du über eine Frau sprichst, verwendest du la señora + Nachname: La señora García está aquí (Frau García ist hier). Wenn du sie direkt ansprichst, lässt du den Artikel la weg: Buenos días, señora García (Guten Tag, Frau García).",
    "el hombre bezeichnet einen Mann, el marido den Ehemann."
   ],
   "sectionAccents": {
@@ -1762,6 +1762,7 @@
     {
      "blue": [
       "la señora",
+      "La señora",
       "señora"
      ]
     },

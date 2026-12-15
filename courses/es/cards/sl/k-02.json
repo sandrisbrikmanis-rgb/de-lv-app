@@ -1621,7 +1621,7 @@
    "Neznano žensko nagovoriš z besedo señora, ne z besedo mujer."
   ],
   "important": [
-   "Ko koga nagovoriš ali o njem govoriš, rečeš la señora + priimek: la señora García (gospa García).",
+   "Ko govoriš o kakšni ženski, rečeš la señora + priimek: La señora García está aquí (Gospa García je tukaj). Ko nagovoriš njo samo, člen la izpustiš: Buenos días, señora García (Dober dan, gospa García).",
    "Moški je el hombre, mož (zakonski) pa el marido."
   ],
   "sectionAccents": {
@@ -1771,6 +1771,7 @@
     {
      "blue": [
       "la señora",
+      "La señora",
       "señora"
      ]
     },

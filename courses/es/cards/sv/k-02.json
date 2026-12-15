@@ -1633,7 +1633,7 @@
    "En okänd kvinna tilltalar man med señora, inte mujer."
   ],
   "important": [
-   "När man tilltalar eller talar om någon säger man la señora + efternamn: la señora García (fru García).",
+   "När man talar om en kvinna säger man la señora + efternamn: La señora García está aquí (Fru García är här). När man tilltalar henne själv utelämnar man artikeln la: Buenos días, señora García (God dag, fru García).",
    "En man är el hombre, men make (äkta man) — el marido."
   ],
   "sectionAccents": {
@@ -1793,9 +1793,11 @@
     {
      "blue": [
       "la señora",
+      "La señora",
       "señora"
      ],
      "purple": [
+      "Fru",
       "fru"
      ]
     },
