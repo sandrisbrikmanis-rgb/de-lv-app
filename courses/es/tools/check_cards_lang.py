@@ -864,6 +864,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 HO = hu_ord()
                 HSUF = ('ként', 'ból', 'ből', 'ról', 'ről', 'tól', 'től', 'hoz', 'hez', 'höz', 'nál', 'nél', 'nak', 'nek', 'val', 'vel', 'ban', 'ben', 'ért', 'kor', 'jük', 'juk', 'nyi', 'ba', 'be', 'ra', 're', 'ig', 'on', 'en', 'ön', 'ot', 'et', 'öt', 'at', 'ok', 'ek', 'ök', 'ja', 'je', 'ás', 'os', 'es', 'ös', 't', 'n', 'k', 'i', 's')
                 HTW = S | {'subjuntivo', 'indicativo', 'indefinido', 'imperfecto', 'gerundio', 'participio', 'infinitivo', 'imperativo', 'futuro', 'condicional', 'presente', 'perfecto', 'pluscuamperfecto'} | {w.lower() for w in toks(lt) if len(w) > 1 and ES(w) and not SP(w)}
+                HTW -= {'paella', 'flamenco', 'tapas', 'siesta', 'churro', 'gazpacho', 'tortilla', 'sangría', 'torero', 'matador'}  # ungāru aizguvumi — piedēklis pareizs (paellát)
                 def hbase(b): return {b, b[:-1] + {'á': 'a', 'é': 'e', 'ó': 'o', 'í': 'i', 'ú': 'u'}.get(b[-1], b[-1])} if b else set()
                 for m in re.finditer(r"(?<![^\W\d_\-])([^\W\d_]+)(['’\-])([a-záéíóöőúüű]+)(?![^\W\d_])", t):
                     b, sep, suf = m.groups()
@@ -876,14 +877,17 @@ def check_file(l, path, cfg, SP, ES, G, report):
                             if suf[-1] == 'l' and len(suf) == 4 and suf[0] == suf[1]: b += suf[0]
                             if w.endswith(suf) and len(b) > 2 and hbase(b) & HTW:
                                 R('E', f'{k}: ungāru galotne pie spāņu vārda „{w}” (vajag: „a … ige/szó” + galotne, „indefinido alak”, „subjuntivo módban”)'); break
-                for m in re.finditer(r'(?<![^\W\d_])([Aa]z?) („|»)?([^\W_]+)(?![^\W\d_])', t):  # a/az pēc izrunas
+                for m in re.finditer(r'(?<![^\W\d_])([Aa]z?) ([„»¡¿]*)([^\W_]+)(?![^\W\d_])', t):  # a/az pēc izrunas
                     art, w = m.group(1).lower(), m.group(3); l0 = w.lower(); esw = l0 in HTW and not SP(w) or l0 in ('hacer', 'haber', 'hay', 'hasta', 'he', 'ha', 'hace')
                     if art == 'a' and t[m.end():m.end() + 1] == '-' and len(l0) < 3: continue
+                    if ES(w) and m.group() in lt: continue  # spāņu frāze „voy a estudiar”
                     if w.isdigit(): vow = w[0] == '5' or w in ('1',) or (w[0] == '1' and len(w) in (4, 7))
                     elif len(l0) == 1 and t[m.end():m.end() + 1] != '’': vow = l0 in 'aáeéiíoóöőuúüűflmnñrsxy'
                     elif esw and l0.startswith('h'): vow = not re.match('h(?:ie|ue|ia|ui)', l0)
                     elif l0.startswith('y'): vow = False
                     else: vow = l0[0] in 'aáeéiíoóöőuúüű'
+                    if art == 'az' and (l0 in ('nem', 'spanyolul', 'nálam', 'nálad', 'nála') or '¿' in (m.group(2) or '') or '¡' in (m.group(2) or '')) and (l0[0] != 'h' or '¿' in m.group(2) or '¡' in m.group(2)): continue
+                    if l0 == 'ha' and '„' in (m.group(2) or ''): continue
                     if art == 'a' and vow: R('W', f'{k}: „a” patskaņa priekšā — „az {w}”: …{t[max(0, m.start() - 10):m.end() + 12]}…')
                     elif art == 'az' and not vow and (esw or any(x['pos'].startswith('noun') for x in HO.look(w)) and not any(x['pos'] in ('adv', 'conj', 'vrb') for x in HO.look(w))): R('W', f'{k}: „az” līdzskaņa priekšā — „a {w}”: …{t[max(0, m.start() - 10):m.end() + 12]}…')
                 if not k.startswith('examples') and not k.endswith('.example'):
@@ -892,6 +896,10 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         R('W', f'{k}: kails spāņu „{m.group(1)}” aiz „A lényeg:” — „a/az {m.group(1)} elöljárószó/névmás/szó …”')
                     for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Éé]s|[Vv]agy|[Nn]em|[Mm]int|[Dd]e|[Cc]sak|[Hh]anem|[Ii]nkább)\s+|\()' + BARE[:-1] + r')(?=[.:,;)!?]|\s[–(]|\s(?:és|vagy|jelentése|is)\s|$)', t):
                         if m.group(1) in S and m.group() not in lt: R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā ungāru vārds — „a(z) {m.group(1)} elöljárószó/névmás/szó”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
+                if not k.startswith('examples') and not k.endswith('.example'):
+                    for m in re.finditer(r'[,;–] de (a|el|la|los|las|un|una|en|con|pie|mi|su|tu|que|no|se|lo)(?= [^\W\d_])', t):
+                        nx = re.match(r' ([^\W\d_]+)', t[m.end():]).group(1)
+                        if ES(nx) and not SP(nx) and m.group() not in lt and (m.group(1) != 'a' or nx in ('pie', 'caballo', 'la', 'las', 'los', 'partir', 'veces', 'menudo')): R('W', f'{k}: ungāru „de” spāņu vārdu priekšā lasās spāniski — „viszont”/„pedig”: …{t[max(0, m.start() - 15):m.end() + 15]}…')
                 for m in re.finditer(r'(?<![^\W\d_])([^\W\d_]+) (hogy|mert|mivel|aki|akit|akik|akinek|akivel|ami|amit|amik|aminek|amivel|amely|amelyet|amelyek|amelynek|amellyel|amelyben|amikor|ahol|ahova|ahová|ahonnan|amíg|mielőtt|miután|mintha|nehogy|hanem|mint|ha|habár|noha|míg|bár)(?= [^\W\d_„])', t):
                     pv, cj = m.group(1).lower(), m.group(2)
                     if pv in S and not SP(pv) and (cj in ('ha', 'mint') or True) and ES(cj): continue
