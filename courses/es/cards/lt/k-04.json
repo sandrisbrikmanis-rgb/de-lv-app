@@ -1,0 +1,11116 @@
+[
+ {
+  "id": "a1:539",
+  "level": "A1",
+  "de": "sehen",
+  "es": "ver",
+  "type": "IRREG",
+  "translation": "matyti",
+  "forms": [
+   "ver",
+   "veo",
+   "ves",
+   "ve",
+   "vemos",
+   "vi",
+   "vio",
+   "veía",
+   "visto",
+   "vea"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: ver reiškia matyti, taip pat pažiūrėti (filmą, televizorių) ir susitikti: Nos vemos mañana (pasimatysime rytoj).",
+   "Formos: veo, ves, ve, vemos, veis, ven; indefinido laikas vi, vio (be kirčio ženklo); imperfecto laikas veía; participio forma visto; subjuntivo nuosaka que vea.",
+   "Sąmoningai į ką nors pasižiūrėti – mirar: Mira el cielo."
+  ],
+  "examples": [
+   {
+    "es": "No veo nada sin gafas.",
+    "lv": "Be akinių nieko nematau."
+   },
+   {
+    "es": "¿Has visto mis llaves?",
+    "lv": "Ar matei mano raktus?"
+   },
+   {
+    "es": "Anoche vimos una película.",
+    "lv": "Vakar vakare pažiūrėjome filmą."
+   },
+   {
+    "es": "Nos vemos el viernes.",
+    "lv": "Pasimatysime penktadienį."
+   },
+   {
+    "es": "Mira, allí está Pedro.",
+    "lv": "Žiūrėk, ten Pedro."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mirar",
+    "meaning": "žiūrėti (į ką nors)",
+    "example": "Mira esta foto. – Pažiūrėk į šią nuotrauką."
+   },
+   {
+    "word": "observar",
+    "meaning": "stebėti",
+    "example": "Observo a los pájaros. – Stebiu paukščius."
+   },
+   {
+    "word": "visitar",
+    "meaning": "lankyti, aplankyti",
+    "example": "Visitamos a la abuela. – Aplankėme močiutę."
+   }
+  ],
+  "tip": [
+   "Matyti – ver, o pasižiūrėti – mirar (kaip oír ir escuchar).",
+   "Atsisveikinant: ¡Nos vemos! – Pasimatysime!"
+  ],
+  "important": [
+   "Nesakyk vido; taisyklinga forma – visto.",
+   "Formos vi ir vio rašomos be kirčio ženklo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vemos",
+      "ver"
+     ],
+     "purple": [
+      "matyti",
+      "pasimatysime"
+     ]
+    },
+    {
+     "blue": [
+      "visto",
+      "vemos",
+      "veía",
+      "vea",
+      "ves",
+      "vio",
+      "veo",
+      "vi",
+      "ve"
+     ]
+    },
+    {
+     "blue": [
+      "mirar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "veo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nematau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "visto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "matei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pažiūrėjome"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pasimatysime"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Mira"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Žiūrėk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žiūrėti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "observar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stebėti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "visitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lankyti",
+       "aplankyti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mirar",
+      "ver"
+     ],
+     "purple": [
+      "Matyti"
+     ]
+    },
+    {
+     "blue": [
+      "vemos"
+     ],
+     "purple": [
+      "Pasimatysime"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "visto"
+     ]
+    },
+    {
+     "blue": [
+      "vio",
+      "vi"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:542",
+  "level": "A1",
+  "de": "sein",
+  "es": "ser • estar",
+  "type": "PAIR",
+  "translation": "būti",
+  "forms": [
+   "ser",
+   "estar",
+   "soy",
+   "eres",
+   "es",
+   "somos",
+   "son",
+   "estoy",
+   "estás",
+   "está",
+   "estamos",
+   "están"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: lietuvių kalbos veiksmažodį „būti“ ispaniškai atitinka du veiksmažodžiai. Veiksmažodis ser pasako, kas kažkas yra: tapatybę, kilmę, profesiją, savybę (Soy Ana, Soy de Riga, Es médico). Veiksmažodis estar pasako, kur kas nors yra ir kokios būsenos (Estoy en casa, Estoy cansado).",
+   "Abu veiksmažodžiai netaisyklingi. Ser: soy, eres, es, somos, sois, son; fui; era. Estar: estoy, estás, está, estamos, estáis, están; estuve.",
+   "Kai kurių būdvardžių reikšmė keičiasi: ser listo (protingas) – estar listo (pasiruošęs), ser aburrido (nuobodus) – estar aburrido (nuobodžiaujantis)."
+  ],
+  "examples": [
+   {
+    "es": "Soy profesora.",
+    "lv": "Esu mokytoja."
+   },
+   {
+    "es": "Estoy en la oficina.",
+    "lv": "Esu biure."
+   },
+   {
+    "es": "Madrid es muy bonita.",
+    "lv": "Madridas yra labai gražus."
+   },
+   {
+    "es": "Hoy estoy muy contento.",
+    "lv": "Šiandien esu labai patenkintas."
+   },
+   {
+    "es": "La fiesta es en mi casa.",
+    "lv": "Vakarėlis vyks mano namuose."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hay",
+    "meaning": "yra (ko nors), egzistuoja",
+    "example": "Hay un bar aquí. – Čia yra baras."
+   },
+   {
+    "word": "tener",
+    "meaning": "turėti",
+    "example": "Tengo un hermano. – Turiu brolį."
+   },
+   {
+    "word": "estar + -ando",
+    "meaning": "kažkas vyksta dabar",
+    "example": "Estoy comiendo. – Dabar valgau."
+   }
+  ],
+  "tip": [
+   "Kas? Koks iš prigimties? – ser. Kur? Kaip jautiesi? – estar.",
+   "Kalbant apie renginius (vakarėlį, koncertą), reikšmei „vykti“ vartojamas veiksmažodis ser: El concierto es en el parque."
+  ],
+  "important": [
+   "Buvimo vietai vartojamas veiksmažodis estar: Riga está en Letonia, o ne Riga es en Letonia.",
+   "Nesakyk Soy cansado; taisyklinga: Estoy cansado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Estoy",
+      "estar",
+      "Soy",
+      "ser",
+      "Es"
+     ],
+     "purple": [
+      "būti"
+     ]
+    },
+    {
+     "blue": [
+      "estamos",
+      "somos",
+      "estás",
+      "están",
+      "estoy",
+      "Estar",
+      "eres",
+      "está",
+      "son",
+      "soy",
+      "Ser",
+      "es"
+     ]
+    },
+    {
+     "blue": [
+      "estar",
+      "ser"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Soy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Esu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Esu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "yra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "esu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vyks"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hay"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "egzistuoja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "turėti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar + -ando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kažkas vyksta dabar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar",
+      "ser"
+     ]
+    },
+    {
+     "blue": [
+      "ser",
+      "es"
+     ],
+     "purple": [
+      "vykti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar",
+      "está",
+      "es"
+     ]
+    },
+    {
+     "blue": [
+      "Estoy",
+      "Soy"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:544",
+  "level": "A1",
+  "de": "Seite",
+  "es": "la página • el lado",
+  "type": "DE",
+  "translation": "puslapis; pusė",
+  "forms": [
+   "página",
+   "lado",
+   "al lado de"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: puslapis (knygoje, internete) ispaniškai yra la página, o pusė – el lado: el lado izquierdo (kairioji pusė).",
+   "Al lado de reiškia šalia: al lado del banco. Por un lado… por otro lado – viena vertus… kita vertus.",
+   "Interneto svetainė – la página web."
+  ],
+  "examples": [
+   {
+    "es": "Abrid el libro en la página diez.",
+    "lv": "Atsiverskite knygą dešimtame puslapyje."
+   },
+   {
+    "es": "Vivo al lado del parque.",
+    "lv": "Gyvenu šalia parko."
+   },
+   {
+    "es": "Siéntate a mi lado.",
+    "lv": "Sėskis šalia manęs."
+   },
+   {
+    "es": "El baño está al otro lado.",
+    "lv": "Tualetas yra kitoje pusėje."
+   },
+   {
+    "es": "Mira la página web del hotel.",
+    "lv": "Pažiūrėk viešbučio svetainę."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hoja",
+    "meaning": "lapas (popieriaus; medžio)",
+    "example": "Dame una hoja. – Duok man lapą popieriaus."
+   },
+   {
+    "word": "la parte",
+    "meaning": "dalis",
+    "example": "Es la mejor parte. – Tai geriausia dalis."
+   },
+   {
+    "word": "el sitio",
+    "meaning": "vieta; interneto svetainė",
+    "example": "Es un sitio bonito. – Tai graži vieta."
+   }
+  ],
+  "tip": [
+   "Knygoje – página; kryptis ar pusė – lado.",
+   "Šalia – al lado de."
+  ],
+  "important": [
+   "Žodis página rašomas su kirčio ženklu virš á.",
+   "Popieriaus lapas yra la hoja, o sunumeruota jo pusė – la página."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la página",
+      "el lado",
+      "página",
+      "lado"
+     ],
+     "purple": [
+      "puslapis",
+      "pusė"
+     ]
+    },
+    {
+     "blue": [
+      "Al lado de",
+      "lado"
+     ],
+     "purple": [
+      "šalia",
+      "viena vertus",
+      "kita vertus"
+     ]
+    },
+    {
+     "blue": [
+      "la página",
+      "página"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la página",
+       "página"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dešimtame puslapyje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "šalia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "šalia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kitoje pusėje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la página",
+       "página"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "svetainę"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hoja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lapas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la parte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dalis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sitio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vieta",
+       "interneto svetainė"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "página",
+      "lado"
+     ]
+    },
+    {
+     "blue": [
+      "al lado de",
+      "lado"
+     ],
+     "purple": [
+      "Šalia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "página"
+     ]
+    },
+    {
+     "blue": [
+      "la página",
+      "la hoja",
+      "página",
+      "hoja"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:547",
+  "level": "A1",
+  "de": "sich",
+  "es": "se",
+  "type": "DE",
+  "translation": "save; sau; -si",
+  "forms": [
+   "se",
+   "me",
+   "te",
+   "nos",
+   "os",
+   "sé"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: žodis se yra trečiojo asmens (jis, ji, mandagusis jūs, jie) sangrąžinis įvardis: Se lava (jis prausiasi). Kitiems asmenims: me, te, nos, os.",
+   "Įvardis se eina prieš veiksmažodį: Se levanta temprano. Bendratyje ir liepiamojoje nuosakoje jis jungiamas prie galo: levantarse, levántate.",
+   "Įvardis se vartojamas ir bendram veiksmui reikšti: Aquí se habla español (čia kalbama ispaniškai), ¿Cómo se dice? (kaip sakoma?)."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermano se llama Luis.",
+    "lv": "Mano brolis vardu Luisas."
+   },
+   {
+    "es": "Se levanta a las seis.",
+    "lv": "Jis keliasi šeštą valandą."
+   },
+   {
+    "es": "Me ducho por la mañana.",
+    "lv": "Rytais prausiuosi po dušu."
+   },
+   {
+    "es": "¿Cómo se escribe esta palabra?",
+    "lv": "Kaip rašomas šis žodis?"
+   },
+   {
+    "es": "Aquí no se puede fumar.",
+    "lv": "Čia negalima rūkyti."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sé",
+    "meaning": "žinau",
+    "example": "No lo sé. – To nežinau."
+   },
+   {
+    "word": "le",
+    "meaning": "jam, jai",
+    "example": "Le doy el libro. – Duodu jam knygą."
+   },
+   {
+    "word": "sí mismo",
+    "meaning": "save patį",
+    "example": "Habla de sí mismo. – Jis kalba apie save patį."
+   }
+  ],
+  "tip": [
+   "Formos: me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan.",
+   "Įvardis se + trečiasis asmuo = „čia kalbama / sakoma / galima“."
+  ],
+  "important": [
+   "Įvardis se (save, sau) rašomas be kirčio ženklo, o forma sé (žinau) – su kirčio ženklu.",
+   "Lietuviškas „-si“ (prausiasi) ispaniškai yra atskiras žodis: se lava."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "nos",
+      "te",
+      "se",
+      "Se",
+      "me",
+      "os"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "Se"
+     ]
+    },
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "kalbama",
+      "sakoma"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vardu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "keliasi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prausiuosi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rašomas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "negalima"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sé"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žinau"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "le"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jam",
+       "jai"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sí mismo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "save patį"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "nos",
+      "te",
+      "se",
+      "me",
+      "os"
+     ]
+    },
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "kalbama",
+      "sakoma",
+      "galima"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "se",
+      "sé"
+     ]
+    },
+    {
+     "blue": [
+      "se"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:548",
+  "level": "A1",
+  "de": "sicher",
+  "es": "seguro",
+  "type": "SERESTAR",
+  "translation": "saugus; tikras",
+  "forms": [
+   "seguro",
+   "segura",
+   "seguros",
+   "seguro que"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: ser seguro reiškia būti saugiam (be pavojaus): Este barrio es seguro. Estar seguro – būti tikram, įsitikinusiam: Estoy seguro de que viene.",
+   "Formos: seguro, segura, seguros, seguras. Būti tikram dėl ko nors – estar seguro de algo.",
+   "Seguro que reiškia tikrai, neabejotinai: Seguro que te gusta. El seguro (daiktavardis) – draudimas."
+  ],
+  "examples": [
+   {
+    "es": "Es una ciudad muy segura.",
+    "lv": "Tai labai saugus miestas."
+   },
+   {
+    "es": "¿Estás segura?",
+    "lv": "Ar esi tikra?"
+   },
+   {
+    "es": "Estoy seguro de que tienes razón.",
+    "lv": "Esu tikras, kad tu teisus."
+   },
+   {
+    "es": "Seguro que mañana hace sol.",
+    "lv": "Rytoj tikrai švies saulė."
+   },
+   {
+    "es": "¿Tienes seguro de viaje?",
+    "lv": "Ar turi kelionių draudimą?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "claro",
+    "meaning": "žinoma; aišku",
+    "example": "Claro que sí. – Žinoma, kad taip."
+   },
+   {
+    "word": "peligroso",
+    "meaning": "pavojingas",
+    "example": "Es peligroso nadar aquí. – Čia maudytis pavojinga."
+   },
+   {
+    "word": "la seguridad",
+    "meaning": "saugumas, sauga",
+    "example": "La seguridad es importante. – Saugumas yra svarbus."
+   }
+  ],
+  "tip": [
+   "Saugi vieta – ser seguro; įsitikinęs žmogus – estar seguro.",
+   "Esu tikras, kad… – estar seguro de que…"
+  ],
+  "important": [
+   "Soy seguro nereiškia „esu tikras“; taisyklinga: Estoy seguro.",
+   "Po estar seguro būtini žodžiai de que: Estoy seguro de que viene."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "seguro"
+     ],
+     "purple": [
+      "saugiam",
+      "tikram"
+     ]
+    },
+    {
+     "blue": [
+      "seguros",
+      "seguro",
+      "segura"
+     ]
+    },
+    {
+     "blue": [
+      "Seguro que",
+      "Seguro",
+      "seguro"
+     ],
+     "purple": [
+      "tikrai",
+      "draudimas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "segura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saugus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "segura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tikra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "seguro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tikras"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Seguro que",
+       "Seguro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tikrai"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "seguro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "draudimą"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "claro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žinoma",
+       "aišku"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "peligroso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pavojingas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la seguridad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saugumas",
+       "sauga"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "seguro"
+     ],
+     "purple": [
+      "Saugi",
+      "įsitikinęs"
+     ]
+    },
+    {
+     "blue": [
+      "seguro"
+     ],
+     "purple": [
+      "tikras"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "seguro"
+     ]
+    },
+    {
+     "blue": [
+      "seguro"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:549",
+  "level": "A1",
+  "de": "sie",
+  "es": "ella • ellos",
+  "type": "DE",
+  "translation": "ji; jie",
+  "forms": [
+   "ella",
+   "ellas",
+   "ellos",
+   "la",
+   "las",
+   "los"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: ella reiškia ji, ellos – jie (vyrai arba mišri grupė), ellas – jos (tik moterys).",
+   "Kaip ir kiti įvardžiai, jie dažnai praleidžiami: Vive en Roma (ji gyvena Romoje). Po prielinksnio jie lieka: con ella, para ellos.",
+   "Papildinio formos: la (ją), los, las (juos, jas): La veo, Los conozco."
+  ],
+  "examples": [
+   {
+    "es": "Ella es mi amiga Marta.",
+    "lv": "Ji yra mano draugė Marta."
+   },
+   {
+    "es": "Ellos viven en Sevilla.",
+    "lv": "Jie gyvena Sevilijoje."
+   },
+   {
+    "es": "Ellas son mis hermanas.",
+    "lv": "Jos yra mano seserys."
+   },
+   {
+    "es": "Voy al cine con ella.",
+    "lv": "Einu į kiną su ja."
+   },
+   {
+    "es": "No los conozco.",
+    "lv": "Aš jų nepažįstu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "él",
+    "meaning": "jis",
+    "example": "Él es médico. – Jis yra gydytojas."
+   },
+   {
+    "word": "ustedes",
+    "meaning": "jūs (mandagiai, keliems žmonėms)",
+    "example": "Ustedes son muy amables. – Jūs esate labai malonūs."
+   },
+   {
+    "word": "les",
+    "meaning": "jiems, joms",
+    "example": "Les escribo un mensaje. – Rašau jiems žinutę."
+   }
+  ],
+  "tip": [
+   "Jei grupėje yra bent vienas vyras – ellos.",
+   "Po prielinksnio: para ella, con ellos."
+  ],
+  "important": [
+   "Apie daiktus ispaniškai ella/ellos paprastai nesakoma, įvardis praleidžiamas: ¿La mesa? Es nueva.",
+   "Nepainiok ellos (jie) ir ello (tai)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ellos",
+      "ellas",
+      "ella"
+     ],
+     "purple": [
+      "ji",
+      "jie",
+      "jos"
+     ]
+    },
+    {
+     "blue": [
+      "ellos",
+      "ella"
+     ]
+    },
+    {
+     "blue": [
+      "los",
+      "Los",
+      "las",
+      "la",
+      "La"
+     ],
+     "purple": [
+      "ją",
+      "juos",
+      "jas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Ella"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ji"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ellos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ellas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ella"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "los"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jų"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "él"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ustedes"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jūs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "les"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jiems",
+       "joms"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ellos"
+     ]
+    },
+    {
+     "blue": [
+      "ellos",
+      "ella"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ellos",
+      "ella",
+      "La"
+     ]
+    },
+    {
+     "blue": [
+      "ellos"
+     ],
+     "purple": [
+      "jie"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:550",
+  "level": "A1",
+  "de": "Sie",
+  "es": "usted",
+  "type": "FORM",
+  "translation": "jūs (mandagiai)",
+  "forms": [
+   "usted",
+   "ustedes",
+   "le",
+   "su"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: usted yra mandagusis kreipinys jūs vienam žmogui. Veiksmažodis vartojamas trečiojo asmens (kaip su įvardžiu „jis“): ¿Usted habla inglés? Keliems žmonėms – ustedes: ¿Ustedes son de aquí?",
+   "Priklausymui reikšti vartojamas savybinis įvardis su (jūsų): ¿Es su coche? Papildinio formos – le / lo / la: Le llamo mañana.",
+   "Raštu trumpinama Ud. / Uds. Ispanijoje usted vartojamas rečiau negu lietuviškas mandagusis „jūs“ – dažnai iš karto pereinama prie kreipinio tú."
+  ],
+  "examples": [
+   {
+    "es": "¿Cómo se llama usted?",
+    "lv": "Kuo jūs vardu?"
+   },
+   {
+    "es": "¿Usted es la señora García?",
+    "lv": "Ar jūs ponia García?"
+   },
+   {
+    "es": "Perdone, ¿tiene usted hora?",
+    "lv": "Atsiprašau, gal žinote, kiek valandų?"
+   },
+   {
+    "es": "Pasen ustedes, por favor.",
+    "lv": "Prašom užeiti."
+   },
+   {
+    "es": "¿Es este su abrigo?",
+    "lv": "Ar čia jūsų paltas?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tú",
+    "meaning": "tu",
+    "example": "¿Tú cómo te llamas? – Kuo tu vardu?"
+   },
+   {
+    "word": "vosotros",
+    "meaning": "jūs (draugams)",
+    "example": "¿Vosotros venís? – Ar jūs ateisite?"
+   },
+   {
+    "word": "su",
+    "meaning": "jūsų; jo, jos",
+    "example": "Su mesa está lista. – Jūsų staliukas paruoštas."
+   }
+  ],
+  "tip": [
+   "Su įvardžiu usted vartojama tokia pati veiksmažodžio forma kaip su įvardžiu él: usted tiene, usted es.",
+   "Liepiamoji nuosaka su usted: perdone, pase, siéntese."
+  ],
+  "important": [
+   "Nesakyk usted tienes; taisyklinga: usted tiene.",
+   "Savybinis įvardis su gali reikšti ir „jo, jos“ – tai parodo kontekstas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ustedes",
+      "Ustedes",
+      "usted",
+      "Usted"
+     ],
+     "purple": [
+      "jūs"
+     ]
+    },
+    {
+     "blue": [
+      "su",
+      "le",
+      "Le"
+     ],
+     "purple": [
+      "jūsų"
+     ]
+    },
+    {
+     "blue": [
+      "usted",
+      "tú"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "usted"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jūs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Usted"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jūs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "usted"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žinote"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ustedes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "užeiti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "su"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jūsų"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vosotros"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jūs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "su"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jūsų",
+       "jo",
+       "jos"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "usted"
+     ]
+    },
+    {
+     "blue": [
+      "usted"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "usted"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:558",
+  "level": "A1",
+  "de": "sitzen",
+  "es": "estar sentado",
+  "type": "DE",
+  "translation": "sėdėti",
+  "forms": [
+   "estar sentado",
+   "sentado",
+   "sentada",
+   "sentados",
+   "sentarse",
+   "siéntate",
+   "me siento"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: sėdėti ispaniškai dažniausiai sakoma estar sentado (būti atsisėdusiam): Estoy sentado en el sofá.",
+   "Atsisėsti – sentarse (e → ie): me siento, te sientas, se sienta; liepiamoji nuosaka siéntate, siéntese.",
+   "Atkreipk dėmesį: me siento yra ir „sėduosi“ (sentarse), ir „jaučiuosi“ (sentirse) – reikšmę parodo kontekstas."
+  ],
+  "examples": [
+   {
+    "es": "Estoy sentada en la terraza.",
+    "lv": "Sėdžiu terasoje."
+   },
+   {
+    "es": "Siéntate aquí, por favor.",
+    "lv": "Prašau, sėskis čia."
+   },
+   {
+    "es": "Los niños están sentados en el suelo.",
+    "lv": "Vaikai sėdi ant grindų."
+   },
+   {
+    "es": "Siéntese, el médico viene ahora.",
+    "lv": "Sėskitės, gydytojas tuoj ateis."
+   },
+   {
+    "es": "Me siento cerca de la ventana.",
+    "lv": "Sėduosi prie lango."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sentarse",
+    "meaning": "sėstis, atsisėsti",
+    "example": "Nos sentamos a comer. – Sėdamės valgyti."
+   },
+   {
+    "word": "estar de pie",
+    "meaning": "stovėti",
+    "example": "Estoy de pie todo el día. – Visą dieną stoviu."
+   },
+   {
+    "word": "la silla",
+    "meaning": "kėdė",
+    "example": "Coge una silla. – Pasiimk kėdę."
+   }
+  ],
+  "tip": [
+   "Būsena – estar sentado; judesys – sentarse.",
+   "Mandagiai: Siéntese, por favor."
+  ],
+  "important": [
+   "Žodis sentado derinamas gimine ir skaičiumi: sentada, sentados.",
+   "Nepainiok me siento bien (jaučiuosi gerai) ir me siento aquí (sėduosi čia)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estar sentado",
+      "sentado"
+     ],
+     "purple": [
+      "sėdėti"
+     ]
+    },
+    {
+     "blue": [
+      "me siento",
+      "siéntate",
+      "sentarse"
+     ]
+    },
+    {
+     "blue": [
+      "me siento",
+      "sentarse"
+     ],
+     "purple": [
+      "sėduosi",
+      "jaučiuosi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sentada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sėdžiu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Siéntate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sėskis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sentados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sėdi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Siéntese"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sėskitės"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me siento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sėduosi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sentarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sėstis",
+       "atsisėsti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar de pie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stovėti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la silla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kėdė"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar sentado",
+      "sentarse",
+      "sentado"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "sentados",
+      "sentada",
+      "sentado"
+     ]
+    },
+    {
+     "blue": [
+      "me siento"
+     ],
+     "purple": [
+      "jaučiuosi",
+      "sėduosi"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:564",
+  "level": "A1",
+  "de": "sollen",
+  "es": "deber",
+  "type": "DE",
+  "translation": "turėti; privalėti",
+  "forms": [
+   "deber",
+   "debo",
+   "debes",
+   "debe",
+   "debería",
+   "deberías"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: deber + bendratis reiškia turėti, privalėti ką nors daryti (pareiga arba patarimas): Debes descansar. Švelnesnis patarimas – debería / deberías (turėtų, turėtum).",
+   "Veiksmažodis taisyklingas: debo, debes, debe; debí; debería.",
+   "Veiksmažodis deber be bendraties reiškia būti skolingam: Te debo diez euros. Los deberes – namų darbai."
+  ],
+  "examples": [
+   {
+    "es": "Debes estudiar más.",
+    "lv": "Turi daugiau mokytis."
+   },
+   {
+    "es": "Deberías ir al médico.",
+    "lv": "Turėtum nueiti pas gydytoją."
+   },
+   {
+    "es": "No debemos llegar tarde.",
+    "lv": "Mums negalima pavėluoti."
+   },
+   {
+    "es": "¿Qué debo hacer?",
+    "lv": "Ką turiu daryti?"
+   },
+   {
+    "es": "Te debo un café.",
+    "lv": "Esu tau skolingas kavos."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tener que",
+    "meaning": "reikėti, tekti",
+    "example": "Tengo que trabajar. – Man reikia dirbti."
+   },
+   {
+    "word": "hay que",
+    "meaning": "reikia (apskritai)",
+    "example": "Hay que reciclar. – Reikia rūšiuoti atliekas."
+   },
+   {
+    "word": "poder",
+    "meaning": "galėti",
+    "example": "¿Puedo entrar? – Ar galiu įeiti?"
+   }
+  ],
+  "tip": [
+   "Patarimas – deberías + bendratis.",
+   "Išorinė būtinybė – tener que; moralinė pareiga – deber."
+  ],
+  "important": [
+   "No debes reiškia „negalima“, o no tienes que – „nebūtina“.",
+   "Pareigai reikšti vartojama deber + bendratis be prielinksnio de: Debo irme."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "deberías",
+      "debería",
+      "deber",
+      "Debes"
+     ],
+     "purple": [
+      "turėti",
+      "privalėti",
+      "turėtų",
+      "turėtum"
+     ]
+    },
+    {
+     "blue": [
+      "debería",
+      "debes",
+      "debe",
+      "debo"
+     ]
+    },
+    {
+     "blue": [
+      "deber",
+      "debo"
+     ],
+     "purple": [
+      "būti skolingam",
+      "namų darbai"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Debes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Turi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Deberías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Turėtum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "debemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "negalima"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "debo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "turiu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "debo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Esu",
+       "skolingas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tener que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "reikėti",
+       "tekti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hay que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "reikia"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "poder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "galėti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "deberías"
+     ]
+    },
+    {
+     "blue": [
+      "tener que",
+      "deber"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "debes"
+     ],
+     "purple": [
+      "negalima"
+     ]
+    },
+    {
+     "blue": [
+      "deber",
+      "Debo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:572",
+  "level": "A1",
+  "de": "spielen",
+  "es": "jugar",
+  "type": "IRREG",
+  "translation": "žaisti",
+  "forms": [
+   "jugar",
+   "juego",
+   "juegas",
+   "juega",
+   "jugamos",
+   "juegan",
+   "jugué",
+   "juegue"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: jugar reiškia žaisti: ir sportinius ar kitus žaidimus, ir tiesiog žaisti (apie vaikus): Los niños juegan en el parque. Žaidimo ar sporto šakos pavadinimas jungiamas su prielinksniu a: jugar al fútbol, jugar a las cartas.",
+   "Esamojo laiko formose u → ue: juego, juegas, juega, juegan; bet jugamos, jugáis. Prieš e rašoma gu: indefinido laikas jugué; subjuntivo nuosaka que juegue.",
+   "Groti muzikos instrumentu – tocar: tocar el piano."
+  ],
+  "examples": [
+   {
+    "es": "Los sábados juego al tenis.",
+    "lv": "Šeštadieniais žaidžiu tenisą."
+   },
+   {
+    "es": "Los niños están jugando fuera.",
+    "lv": "Vaikai žaidžia lauke."
+   },
+   {
+    "es": "¿Jugamos a las cartas?",
+    "lv": "Gal pažaiskime kortomis?"
+   },
+   {
+    "es": "Ayer jugué con mi hijo.",
+    "lv": "Vakar žaidžiau su sūnumi."
+   },
+   {
+    "es": "Mi hermana toca la guitarra.",
+    "lv": "Mano sesuo groja gitara."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tocar",
+    "meaning": "groti (instrumentu); liesti",
+    "example": "Toco el violín. – Groju smuiku."
+   },
+   {
+    "word": "el juego",
+    "meaning": "žaidimas",
+    "example": "Es un juego divertido. – Tai linksmas žaidimas."
+   },
+   {
+    "word": "el partido",
+    "meaning": "rungtynės",
+    "example": "Hoy hay partido. – Šiandien vyksta rungtynės."
+   }
+  ],
+  "tip": [
+   "Sportas ir žaidimai – jugar a; instrumentai – tocar.",
+   "Vienintelis veiksmažodis, kurio šaknyje u → ue: juego."
+  ],
+  "important": [
+   "Nesakyk jugar el piano; taisyklinga: tocar el piano.",
+   "Formą jugué rašyk su raide u: jugué, que juegue."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "juegan",
+      "jugar"
+     ],
+     "purple": [
+      "žaisti"
+     ]
+    },
+    {
+     "blue": [
+      "jugamos",
+      "juegue",
+      "juegas",
+      "juegan",
+      "juega",
+      "jugué",
+      "juego"
+     ]
+    },
+    {
+     "blue": [
+      "tocar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "juego"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žaidžiu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "jugando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žaidžia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Jugamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pažaiskime"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "jugué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žaidžiau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "toca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "groja"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tocar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "groti",
+       "liesti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el juego"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žaidimas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el partido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rungtynės"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "jugar",
+      "tocar"
+     ]
+    },
+    {
+     "blue": [
+      "juego"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "jugar",
+      "tocar"
+     ]
+    },
+    {
+     "blue": [
+      "juegue",
+      "jugué"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:574",
+  "level": "A1",
+  "de": "Sprache",
+  "es": "el idioma",
+  "type": "GENDER",
+  "translation": "kalba",
+  "forms": [
+   "idioma",
+   "idiomas",
+   "lengua"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: el idioma reiškia kalbą (pvz., ispanų, lietuvių). Žodis yra vyriškosios giminės, nors baigiasi -a – kaip ir el problema, el tema.",
+   "Sinonimas la lengua reiškia ir liežuvį. Gimtoji kalba – la lengua materna.",
+   "Kalbų pavadinimai yra vyriškosios giminės ir rašomi mažąja raide: el español, el letón, el inglés."
+  ],
+  "examples": [
+   {
+    "es": "¿Cuántos idiomas hablas?",
+    "lv": "Keliomis kalbomis kalbi?"
+   },
+   {
+    "es": "El español es un idioma bonito.",
+    "lv": "Ispanų kalba yra graži kalba."
+   },
+   {
+    "es": "Mi lengua materna es el letón.",
+    "lv": "Mano gimtoji kalba yra latvių."
+   },
+   {
+    "es": "Estudio idiomas en la universidad.",
+    "lv": "Universitete studijuoju kalbas."
+   },
+   {
+    "es": "Aprender un idioma nuevo es difícil.",
+    "lv": "Išmokti naują kalbą sunku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lengua",
+    "meaning": "kalba; liežuvis",
+    "example": "Me he mordido la lengua. – Įsikandau į liežuvį."
+   },
+   {
+    "word": "la palabra",
+    "meaning": "žodis",
+    "example": "No conozco esta palabra. – Nežinau šio žodžio."
+   },
+   {
+    "word": "el problema",
+    "meaning": "problema (irgi -ma, vyriškoji giminė)",
+    "example": "No hay problema. – Nėra problemų."
+   }
+  ],
+  "tip": [
+   "Žodis el idioma yra vyriškosios giminės, la lengua – moteriškosios.",
+   "Kalbėti kokia nors kalba – hablar + kalbos pavadinimas be prielinksnio: hablo inglés."
+  ],
+  "important": [
+   "Nesakyk la idioma arba un idioma nueva.",
+   "Kalbos pavadinimas rašomas mažąja raide: el español, o ne el Español."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el problema",
+      "el idioma",
+      "problema",
+      "idioma"
+     ],
+     "purple": [
+      "kalbą"
+     ]
+    },
+    {
+     "blue": [
+      "la lengua",
+      "lengua"
+     ],
+     "purple": [
+      "Gimtoji kalba"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "idiomas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalbomis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "idioma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalba"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lengua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalba"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "idiomas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalbas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "idioma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalbą"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lengua"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kalba",
+       "liežuvis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la palabra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žodis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el problema"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "problema"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el idioma",
+      "la lengua",
+      "idioma",
+      "lengua"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "idioma"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:576",
+  "level": "A1",
+  "de": "stehen",
+  "es": "estar de pie",
+  "type": "DE",
+  "translation": "stovėti",
+  "forms": [
+   "estar de pie",
+   "de pie",
+   "ponerse de pie",
+   "está",
+   "parado"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: kai stovi žmogus, sakoma estar de pie: Estoy de pie todo el día. Atsistoti – ponerse de pie arba levantarse.",
+   "Apie daiktus vietoj „stovėti“ (būti kur nors) sakoma tiesiog estar: El coche está en la calle. Stovėti vietoje, nejudėti – estar parado.",
+   "Pėsčiomis (eiti) – a pie: Voy a pie."
+  ],
+  "examples": [
+   {
+    "es": "En el autobús voy de pie.",
+    "lv": "Autobuse važiuoju stovėdamas."
+   },
+   {
+    "es": "Trabajo de pie ocho horas.",
+    "lv": "Aštuonias valandas dirbu stovėdamas."
+   },
+   {
+    "es": "Todos se pusieron de pie.",
+    "lv": "Visi atsistojo."
+   },
+   {
+    "es": "La botella está en la mesa.",
+    "lv": "Butelis stovi ant stalo."
+   },
+   {
+    "es": "El coche está parado en la puerta.",
+    "lv": "Automobilis stovi prie durų."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estar sentado",
+    "meaning": "sėdėti",
+    "example": "Estoy sentado. – Sėdžiu."
+   },
+   {
+    "word": "a pie",
+    "meaning": "pėsčiomis",
+    "example": "Vamos a pie. – Einame pėsčiomis."
+   },
+   {
+    "word": "parar",
+    "meaning": "sustoti",
+    "example": "El tren para aquí. – Traukinys čia sustoja."
+   }
+  ],
+  "tip": [
+   "Žmogus – estar de pie; daiktas – estar.",
+   "Priešingybė: estar sentado – estar de pie."
+  ],
+  "important": [
+   "Nesakyk El libro está de pie, jei nori pasakyti tik „yra (kur nors)“; pakanka está.",
+   "De pie – stovint; a pie – pėsčiomis (einant)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ponerse de pie",
+      "estar de pie",
+      "de pie"
+     ],
+     "purple": [
+      "stovi",
+      "Atsistoti"
+     ]
+    },
+    {
+     "blue": [
+      "parado",
+      "está"
+     ],
+     "purple": [
+      "stovėti"
+     ]
+    },
+    {
+     "blue": [
+      "a pie"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "de pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stovėdamas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stovėdamas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atsistojo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "está"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stovi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parado",
+       "está"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stovi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estar sentado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sėdėti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a pie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pėsčiomis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "parar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sustoti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar de pie",
+      "de pie"
+     ]
+    },
+    {
+     "blue": [
+      "estar sentado",
+      "estar de pie",
+      "de pie"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "de pie",
+      "está"
+     ]
+    },
+    {
+     "blue": [
+      "De pie",
+      "a pie"
+     ],
+     "purple": [
+      "stovint"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:586",
+  "level": "A1",
+  "de": "Tag",
+  "es": "el día",
+  "type": "GENDER",
+  "translation": "diena",
+  "forms": [
+   "día",
+   "días",
+   "buenos días"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: el día reiškia dieną. Žodis yra vyriškosios giminės, nors baigiasi -a: un día bonito, todos los días.",
+   "Pasisveikinimas iki pietų – buenos días (vyriškoji giminė, daugiskaita).",
+   "Posakiai: al día (per dieną), hoy en día (šiais laikais), el otro día (neseniai), día libre (laisvadienis)."
+  ],
+  "examples": [
+   {
+    "es": "¡Buenos días!",
+    "lv": "Labas rytas!"
+   },
+   {
+    "es": "Hoy es un día bonito.",
+    "lv": "Šiandien graži diena."
+   },
+   {
+    "es": "Corro todos los días.",
+    "lv": "Bėgioju kiekvieną dieną."
+   },
+   {
+    "es": "Bebo dos cafés al día.",
+    "lv": "Per dieną išgeriu du puodelius kavos."
+   },
+   {
+    "es": "El otro día vi a tu hermano.",
+    "lv": "Neseniai mačiau tavo brolį."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la mano",
+    "meaning": "ranka (baigiasi -o, bet moteriškoji giminė)",
+    "example": "Dame la mano. – Duok man ranką."
+   },
+   {
+    "word": "la jornada",
+    "meaning": "darbo diena",
+    "example": "La jornada es de ocho horas. – Darbo diena trunka aštuonias valandas."
+   },
+   {
+    "word": "la noche",
+    "meaning": "naktis; vakaras",
+    "example": "Buenas noches. – Labanakt."
+   }
+  ],
+  "tip": [
+   "Įsimink: el día, buenos días, todos los días.",
+   "Kiekvieną dieną – todos los días arba cada día."
+  ],
+  "important": [
+   "Nesakyk la día arba buenas días.",
+   "Žodis día rašomas su kirčio ženklu virš í."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el día",
+      "días",
+      "día"
+     ],
+     "purple": [
+      "dieną"
+     ]
+    },
+    {
+     "blue": [
+      "buenos días",
+      "días"
+     ]
+    },
+    {
+     "blue": [
+      "día"
+     ],
+     "purple": [
+      "per dieną",
+      "šiais laikais",
+      "neseniai",
+      "laisvadienis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Buenos días",
+       "días"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Labas rytas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "día"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "diena"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "días"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kiekvieną dieną"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "día"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Per dieną"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "día"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Neseniai"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la mano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ranka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la jornada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "darbo diena"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la noche"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "naktis",
+       "vakaras"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buenos días",
+      "el día",
+      "días",
+      "día"
+     ]
+    },
+    {
+     "blue": [
+      "días",
+      "día"
+     ],
+     "purple": [
+      "Kiekvieną dieną"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "días",
+      "día"
+     ]
+    },
+    {
+     "blue": [
+      "día"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:592",
+  "level": "A1",
+  "de": "Tee",
+  "es": "el té",
+  "type": "ACCENT",
+  "translation": "arbata",
+  "forms": [
+   "té",
+   "te",
+   "tés"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: el té su kirčio ženklu reiškia arbatą. Įvardis te be kirčio ženklo reiškia „tave, tau“: Te quiero.",
+   "Daugiskaita: los tés (įvairios arbatos).",
+   "Arbata su pienu – té con leche; žolelių arbata – una infusión."
+  ],
+  "examples": [
+   {
+    "es": "¿Quieres un té?",
+    "lv": "Ar nori arbatos?"
+   },
+   {
+    "es": "Tomo té verde por la mañana.",
+    "lv": "Rytais geriu žaliąją arbatą."
+   },
+   {
+    "es": "Te traigo un té con limón.",
+    "lv": "Tuoj atnešiu tau arbatos su citrina."
+   },
+   {
+    "es": "Esta tienda vende tés de todo el mundo.",
+    "lv": "Šioje parduotuvėje parduodamos arbatos iš viso pasaulio."
+   },
+   {
+    "es": "Una manzanilla, por favor.",
+    "lv": "Ramunėlių arbatos, prašau."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "te",
+    "meaning": "tave, tau",
+    "example": "Te llamo luego. – Vėliau tau paskambinsiu."
+   },
+   {
+    "word": "el café",
+    "meaning": "kava",
+    "example": "Un café solo. – Juodos kavos."
+   },
+   {
+    "word": "la infusión",
+    "meaning": "žolelių arbata",
+    "example": "Tomo una infusión. – Geriu žolelių arbatą."
+   }
+  ],
+  "tip": [
+   "Gėrimas – té (su kirčio ženklu); įvardis – te.",
+   "Išgerti arbatos – tomar un té."
+  ],
+  "important": [
+   "Nerašyk un te – gėrimo pavadinimui būtinas kirčio ženklas.",
+   "Ramunėlių arbata yra la manzanilla."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el té",
+      "Te",
+      "té"
+     ],
+     "purple": [
+      "arbatą"
+     ]
+    },
+    {
+     "blue": [
+      "tés"
+     ],
+     "purple": [
+      "įvairios arbatos"
+     ]
+    },
+    {
+     "blue": [
+      "infusión",
+      "té"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "té"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arbatos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "té"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žaliąją arbatą"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Te",
+       "té"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arbatos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tés"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arbatos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manzanilla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ramunėlių arbatos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "te"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tave",
+       "tau"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el café"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kava"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la infusión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žolelių arbata"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "te",
+      "té"
+     ]
+    },
+    {
+     "blue": [
+      "té"
+     ],
+     "purple": [
+      "arbatos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "te"
+     ]
+    },
+    {
+     "purple": [
+      "Ramunėlių arbata"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:594",
+  "level": "A1",
+  "de": "telefonieren",
+  "es": "hablar por teléfono",
+  "type": "PORPARA",
+  "translation": "kalbėti telefonu",
+  "forms": [
+   "hablar por teléfono",
+   "por teléfono",
+   "llamar",
+   "llamo",
+   "llama"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: kalbėti telefonu – hablar por teléfono. Prielinksnis por rodo būdą ar priemonę: por teléfono, por correo, por internet.",
+   "Paskambinti kam nors – llamar (a alguien): Te llamo mañana.",
+   "Atsiliepiant telefonu Ispanijoje sakoma ¿Sí? arba ¿Dígame?"
+  ],
+  "examples": [
+   {
+    "es": "Está hablando por teléfono.",
+    "lv": "Jis kalba telefonu."
+   },
+   {
+    "es": "Te llamo esta noche.",
+    "lv": "Šįvakar tau paskambinsiu."
+   },
+   {
+    "es": "Hablamos por teléfono cada semana.",
+    "lv": "Kiekvieną savaitę kalbamės telefonu."
+   },
+   {
+    "es": "Te lo mando por correo.",
+    "lv": "Atsiųsiu tau tai el. paštu."
+   },
+   {
+    "es": "¿Dígame?",
+    "lv": "Klausau? (atsiliepiant telefonu)"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llamar",
+    "meaning": "skambinti",
+    "example": "Llama a tu madre. – Paskambink mamai."
+   },
+   {
+    "word": "el móvil",
+    "meaning": "mobilusis telefonas",
+    "example": "Tengo el móvil apagado. – Mano telefonas išjungtas."
+   },
+   {
+    "word": "colgar",
+    "meaning": "padėti ragelį",
+    "example": "No cuelgues. – Nepadėk ragelio."
+   }
+  ],
+  "tip": [
+   "Kokia priemone bendraujama? – prielinksnis por: por teléfono, por WhatsApp.",
+   "Paskambinti – llamar, be prielinksnio por."
+  ],
+  "important": [
+   "Nesakyk hablar con el teléfono; taisyklinga: por teléfono.",
+   "Skambinti kam nors – llamar a alguien (su prielinksniu a)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hablar por teléfono",
+      "por teléfono"
+     ],
+     "purple": [
+      "kalbėti telefonu"
+     ]
+    },
+    {
+     "blue": [
+      "llamar",
+      "llamo"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por teléfono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "telefonu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llamo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paskambinsiu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por teléfono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "telefonu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por correo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "el. paštu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Dígame"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Klausau"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llamar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skambinti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el móvil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mobilusis telefonas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "colgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "padėti ragelį"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por teléfono"
+     ]
+    },
+    {
+     "blue": [
+      "llamar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "por teléfono"
+     ]
+    },
+    {
+     "blue": [
+      "llamar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:611",
+  "level": "A1",
+  "de": "um",
+  "es": "alrededor de • a",
+  "type": "DE",
+  "translation": "aplink; maždaug; … valandą",
+  "forms": [
+   "alrededor de",
+   "a las",
+   "sobre las"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: tikslus laikas ispaniškai nusakomas žodžiais a las: a las ocho (aštuntą valandą). Apytikslis laikas – sobre las ocho arba alrededor de las ocho (apie aštuntą).",
+   "Alrededor de reiškia ir aplink (erdvėje): alrededor de la mesa.",
+   "Pirmą valandą – a la una."
+  ],
+  "examples": [
+   {
+    "es": "La clase empieza a las nueve.",
+    "lv": "Pamoka prasideda devintą valandą."
+   },
+   {
+    "es": "Llego sobre las seis.",
+    "lv": "Ateisiu apie šeštą."
+   },
+   {
+    "es": "Hay alrededor de cien personas.",
+    "lv": "Ten yra maždaug šimtas žmonių."
+   },
+   {
+    "es": "Nos sentamos alrededor de la mesa.",
+    "lv": "Susėdame aplink stalą."
+   },
+   {
+    "es": "Comemos a la una.",
+    "lv": "Pietaujame pirmą valandą."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sobre",
+    "meaning": "apie (kalbant apie laiką)",
+    "example": "Vuelvo sobre las diez. – Grįšiu apie dešimtą."
+   },
+   {
+    "word": "más o menos",
+    "meaning": "daugmaž",
+    "example": "Cuesta veinte euros, más o menos. – Tai kainuoja daugmaž dvidešimt eurų."
+   },
+   {
+    "word": "hacia",
+    "meaning": "apie (kalbant apie laiką); link",
+    "example": "Llegó hacia las cinco. – Jis atvyko apie penktą."
+   }
+  ],
+  "tip": [
+   "Tiksliai – a las; apytiksliai – sobre las.",
+   "Kelintą valandą? – ¿A qué hora?"
+  ],
+  "important": [
+   "Prieš valandos skaičių būtinas artikelis: a las ocho, o ne a ocho.",
+   "Pirmą valandą – a la una (vienaskaita)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alrededor de",
+      "sobre las",
+      "sobre",
+      "a las"
+     ],
+     "purple": [
+      "aštuntą valandą",
+      "apie aštuntą"
+     ]
+    },
+    {
+     "blue": [
+      "Alrededor de",
+      "alrededor de"
+     ],
+     "purple": [
+      "aplink"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "a las"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "devintą valandą"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobre las"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apie šeštą"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alrededor de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maždaug"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alrededor de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aplink"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "a la una"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pirmą valandą"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sobre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "más o menos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "daugmaž"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apie",
+       "link"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sobre las",
+      "sobre",
+      "a las"
+     ]
+    },
+    {
+     "purple": [
+      "Kelintą valandą"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a las"
+     ]
+    },
+    {
+     "purple": [
+      "Pirmą valandą"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:615",
+  "level": "A1",
+  "de": "unter",
+  "es": "bajo",
+  "type": "DE",
+  "translation": "po; žemas",
+  "forms": [
+   "bajo",
+   "debajo de",
+   "debajo del"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: reikšme „po (kuo nors)“ kasdienėje kalboje sakoma debajo de: debajo de la mesa. Žodis bajo reiškia tą patį, bet skamba knygiškiau ir vartojamas perkeltine reikšme: bajo la lluvia, bajo cero.",
+   "Debajo de + el susilieja į debajo del: debajo del sofá.",
+   "Bajo yra ir būdvardis – žemas, neaukštas: un chico bajo."
+  ],
+  "examples": [
+   {
+    "es": "El gato está debajo de la cama.",
+    "lv": "Katė yra po lova."
+   },
+   {
+    "es": "Paseamos bajo la lluvia.",
+    "lv": "Vaikštome per lietų."
+   },
+   {
+    "es": "Hace cinco grados bajo cero.",
+    "lv": "Dabar penki laipsniai žemiau nulio."
+   },
+   {
+    "es": "Las llaves están debajo del libro.",
+    "lv": "Raktai yra po knyga."
+   },
+   {
+    "es": "Mi hermano es bajo.",
+    "lv": "Mano brolis yra žemas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "debajo de",
+    "meaning": "po (kuo nors)",
+    "example": "Mira debajo de la silla. – Pažiūrėk po kėde."
+   },
+   {
+    "word": "encima de",
+    "meaning": "ant, virš",
+    "example": "Está encima de la mesa. – Tai yra ant stalo."
+   },
+   {
+    "word": "abajo",
+    "meaning": "apačioje",
+    "example": "Te espero abajo. – Laukiu tavęs apačioje."
+   }
+  ],
+  "tip": [
+   "Kasdienėje kalboje – debajo de; posakiuose – bajo.",
+   "Priešingybė: encima de – debajo de."
+  ],
+  "important": [
+   "Nesakyk debajo la mesa – būtinas prielinksnis de.",
+   "Abajo (apačioje) vartojamas be daiktavardžio: Está abajo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "debajo de",
+      "bajo"
+     ]
+    },
+    {
+     "blue": [
+      "debajo del",
+      "Debajo de"
+     ]
+    },
+    {
+     "blue": [
+      "Bajo",
+      "bajo"
+     ],
+     "purple": [
+      "žemas",
+      "neaukštas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "debajo de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "po lova"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "per lietų"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žemiau nulio"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "debajo del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "po knyga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žemas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "debajo de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "po"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encima de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ant",
+       "virš"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "abajo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apačioje"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "debajo de",
+      "bajo"
+     ]
+    },
+    {
+     "blue": [
+      "debajo de",
+      "encima de"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "Abajo",
+      "abajo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:618",
+  "level": "A1",
+  "de": "verheiratet",
+  "es": "casado",
+  "type": "SERESTAR",
+  "translation": "vedęs; ištekėjusi",
+  "forms": [
+   "casado",
+   "casada",
+   "casados",
+   "casarse"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: casado reiškia „vedęs“, o apie moterį – „ištekėjusi“. Šeiminei padėčiai nusakyti dažniausiai vartojamas veiksmažodis estar: Estoy casado, Está casada con Luis.",
+   "Formos: casado, casada, casados, casadas. Vartojamas prielinksnis con: casada con un español.",
+   "Tuoktis – casarse; nevedęs – soltero."
+  ],
+  "examples": [
+   {
+    "es": "¿Estás casado?",
+    "lv": "Ar tu vedęs?"
+   },
+   {
+    "es": "Mi hermana está casada con un italiano.",
+    "lv": "Mano sesuo ištekėjusi už italo."
+   },
+   {
+    "es": "Llevamos diez años casados.",
+    "lv": "Mes susituokę jau dešimt metų."
+   },
+   {
+    "es": "No, estoy soltera.",
+    "lv": "Ne, aš netekėjusi."
+   },
+   {
+    "es": "Es un hombre casado.",
+    "lv": "Jis vedęs vyras."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "soltero",
+    "meaning": "nevedęs",
+    "example": "Mi primo está soltero. – Mano pusbrolis nevedęs."
+   },
+   {
+    "word": "divorciado",
+    "meaning": "išsiskyręs",
+    "example": "Está divorciada. – Ji išsiskyrusi."
+   },
+   {
+    "word": "viudo",
+    "meaning": "našlys",
+    "example": "Mi abuelo es viudo. – Mano senelis yra našlys."
+   }
+  ],
+  "tip": [
+   "Šeiminė padėtis – dažniausiai estar.",
+   "Vedęs ką, ištekėjusi už ko – casado con."
+  ],
+  "important": [
+   "Moteris sako casada: Estoy casada.",
+   "Ser casado taip pat galima, bet šnekamojoje kalboje dažniau išgirsi estar casado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "casado",
+      "casada"
+     ],
+     "purple": [
+      "vedęs",
+      "ištekėjusi"
+     ]
+    },
+    {
+     "blue": [
+      "casados",
+      "casado",
+      "casada"
+     ]
+    },
+    {
+     "blue": [
+      "soltero",
+      "casarse"
+     ],
+     "purple": [
+      "Tuoktis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "casado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vedęs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ištekėjusi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "susituokę"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "soltera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "netekėjusi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vedęs"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "soltero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nevedęs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "divorciado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "išsiskyręs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "viudo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "našlys"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {
+     "blue": [
+      "casado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "casada"
+     ]
+    },
+    {
+     "blue": [
+      "casado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:620",
+  "level": "A1",
+  "de": "verlieren",
+  "es": "perder",
+  "type": "IRREG",
+  "translation": "prarasti; pamesti; pralaimėti; pavėluoti (į)",
+  "forms": [
+   "perder",
+   "pierdo",
+   "pierdes",
+   "pierde",
+   "perdemos",
+   "perdí",
+   "pierda",
+   "perderse"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: perder reiškia pamesti (He perdido las llaves), pralaimėti (žaidimą) ir pavėluoti (į transportą): perder el tren.",
+   "Esamojo laiko formose e → ie: pierdo, pierdes, pierde, pierden; bet perdemos, perdéis. Subjuntivo nuosaka que pierda. Kiti laikai taisyklingi: perdí, perdido.",
+   "Perderse – pasiklysti: Me he perdido."
+  ],
+  "examples": [
+   {
+    "es": "He perdido mi cartera.",
+    "lv": "Pamečiau piniginę."
+   },
+   {
+    "es": "Nuestro equipo perdió el partido.",
+    "lv": "Mūsų komanda pralaimėjo rungtynes."
+   },
+   {
+    "es": "Corre, que pierdes el autobús.",
+    "lv": "Bėk, nes pavėluosi į autobusą."
+   },
+   {
+    "es": "Perdona, me he perdido.",
+    "lv": "Atsiprašau, aš pasiklydau."
+   },
+   {
+    "es": "No pierdas tiempo.",
+    "lv": "Negaišk laiko."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ganar",
+    "meaning": "laimėti; uždirbti",
+    "example": "Hemos ganado. – Mes laimėjome."
+   },
+   {
+    "word": "encontrar",
+    "meaning": "rasti",
+    "example": "Encontré mi móvil. – Radau savo telefoną."
+   },
+   {
+    "word": "olvidar",
+    "meaning": "pamiršti",
+    "example": "Olvidé el paraguas. – Pamiršau skėtį."
+   }
+  ],
+  "tip": [
+   "Pavėluoti į transportą – perder el tren / el autobús.",
+   "Pasiklysti – perderse."
+  ],
+  "important": [
+   "Nesakyk perdo; taisyklinga: pierdo.",
+   "Pavėluoti į susitikimą yra llegar tarde, o ne perder."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "perder"
+     ],
+     "purple": [
+      "pamesti",
+      "pralaimėti",
+      "pavėluoti"
+     ]
+    },
+    {
+     "blue": [
+      "perdemos",
+      "pierdes",
+      "pierda",
+      "pierde",
+      "pierdo",
+      "perdí"
+     ]
+    },
+    {
+     "blue": [
+      "Perderse"
+     ],
+     "purple": [
+      "pasiklysti"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "He perdido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pamečiau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perdió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pralaimėjo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pierdes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pavėluosi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "me he perdido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pasiklydau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pierdas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Negaišk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ganar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "laimėti",
+       "uždirbti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encontrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rasti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "olvidar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pamiršti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "perder"
+     ],
+     "purple": [
+      "Pavėluoti"
+     ]
+    },
+    {
+     "blue": [
+      "perderse"
+     ],
+     "purple": [
+      "Pasiklysti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pierdo"
+     ]
+    },
+    {
+     "blue": [
+      "perder"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:621",
+  "level": "A1",
+  "de": "verstehen",
+  "es": "entender",
+  "type": "IRREG",
+  "translation": "suprasti",
+  "forms": [
+   "entender",
+   "entiendo",
+   "entiendes",
+   "entiende",
+   "entendemos",
+   "entendí",
+   "entienda"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: entender reiškia suprasti: No entiendo (nesuprantu). Artimas sinonimas – comprender (taisyklingas).",
+   "Esamojo laiko formose e → ie: entiendo, entiendes, entiende, entienden; bet entendemos, entendéis. Subjuntivo nuosaka que entienda. Kiti laikai taisyklingi: entendí, entendido.",
+   "Entender de reiškia išmanyti kokią nors sritį: Entiende de coches."
+  ],
+  "examples": [
+   {
+    "es": "No te entiendo.",
+    "lv": "Aš tavęs nesuprantu."
+   },
+   {
+    "es": "¿Entiendes el español?",
+    "lv": "Ar supranti ispaniškai?"
+   },
+   {
+    "es": "Perdona, no he entendido.",
+    "lv": "Atsiprašau, nesupratau."
+   },
+   {
+    "es": "Mi padre entiende mucho de vino.",
+    "lv": "Mano tėtis gerai išmano vynus."
+   },
+   {
+    "es": "¿Entendido? —Sí, entendido.",
+    "lv": "– Aišku? – Taip, aišku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "comprender",
+    "meaning": "suprasti (sinonimas)",
+    "example": "Comprendo tu problema. – Suprantu tavo problemą."
+   },
+   {
+    "word": "saber",
+    "meaning": "žinoti",
+    "example": "No sé la respuesta. – Nežinau atsakymo."
+   },
+   {
+    "word": "darse cuenta",
+    "meaning": "suvokti, pastebėti",
+    "example": "Me di cuenta tarde. – Suvokiau tai per vėlai."
+   }
+  ],
+  "tip": [
+   "Jei nesupranti: ¿Puedes repetir, por favor?",
+   "Kirčiuotame skiemenyje e → ie: entiendo, bet entendemos."
+  ],
+  "important": [
+   "Nesakyk entendo; taisyklinga: entiendo.",
+   "Jei nesupranti, sakyk: No entiendo, ¿puedes hablar más despacio?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comprender",
+      "entiendo",
+      "entender"
+     ],
+     "purple": [
+      "suprasti",
+      "nesuprantu"
+     ]
+    },
+    {
+     "blue": [
+      "entendemos",
+      "entiendes",
+      "entienda",
+      "entiendo",
+      "entiende",
+      "entendí"
+     ]
+    },
+    {
+     "blue": [
+      "Entiende",
+      "Entender"
+     ],
+     "purple": [
+      "išmanyti"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "entiendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nesuprantu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Entiendes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "supranti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "he entendido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nesupratau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entiende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "išmano"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Entendido",
+       "entendido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Aišku",
+       "aišku"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "comprender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "suprasti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "saber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žinoti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "darse cuenta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "suvokti",
+       "pastebėti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "nesupranti"
+     ]
+    },
+    {
+     "blue": [
+      "entendemos",
+      "entiendo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "entiendo"
+     ]
+    },
+    {
+     "blue": [
+      "entiendo"
+     ],
+     "purple": [
+      "nesupranti"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:622",
+  "level": "A1",
+  "de": "versuchen",
+  "es": "intentar",
+  "type": "SUBJ",
+  "translation": "bandyti",
+  "forms": [
+   "intentar",
+   "intento",
+   "intenta",
+   "intenté",
+   "el intento"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: intentar + bendratis reiškia bandyti ką nors padaryti: Intento dormir. Veiksmažodis taisyklingas.",
+   "Jei bandoma pasiekti, kad ką nors darytų kitas, eina que + subjuntivo nuosaka: Intento que todos participen.",
+   "Paragauti maisto ar pasimatuoti drabužį – probar; el intento – bandymas."
+  ],
+  "examples": [
+   {
+    "es": "Intento hablar solo en español.",
+    "lv": "Bandau kalbėti tik ispaniškai."
+   },
+   {
+    "es": "¿Lo intentamos otra vez?",
+    "lv": "Gal pabandykime dar kartą?"
+   },
+   {
+    "es": "Intenté llamarte, pero no contestabas.",
+    "lv": "Bandžiau tau paskambinti, bet tu neatsiliepei."
+   },
+   {
+    "es": "Intento que mis hijos lean más.",
+    "lv": "Bandau pasiekti, kad mano vaikai daugiau skaitytų."
+   },
+   {
+    "es": "Al menos lo has intentado.",
+    "lv": "Bent jau pabandei."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "probar",
+    "meaning": "ragauti (maistą); matuotis (drabužį)",
+    "example": "Prueba el queso. – Paragauk sūrio."
+   },
+   {
+    "word": "tratar de",
+    "meaning": "stengtis",
+    "example": "Trato de no llegar tarde. – Stengiuosi nevėluoti."
+   },
+   {
+    "word": "conseguir",
+    "meaning": "pasiekti, pavykti",
+    "example": "Por fin lo he conseguido. – Pagaliau man pavyko."
+   }
+  ],
+  "tip": [
+   "intentar + bendratis be prielinksnio: intento venir.",
+   "Sinonimas su prielinksniu de: tratar de + bendratis."
+  ],
+  "important": [
+   "Nesakyk intentar de venir; taisyklinga: intentar venir.",
+   "Po junginio intentar que vartojama subjuntivo nuosaka: Intento que vengas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "intentar",
+      "Intento"
+     ],
+     "purple": [
+      "bandyti"
+     ]
+    },
+    {
+     "blue": [
+      "Intento"
+     ],
+     "purple": [
+      "bandoma"
+     ]
+    },
+    {
+     "blue": [
+      "el intento",
+      "intento",
+      "probar"
+     ],
+     "purple": [
+      "bandymas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Intento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bandau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intentamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pabandykime"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Intenté"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bandžiau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Intento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bandau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "has intentado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pabandei"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "probar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ragauti",
+       "matuotis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tratar de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stengtis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conseguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pasiekti",
+       "pavykti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "intentar",
+      "intento"
+     ]
+    },
+    {
+     "blue": [
+      "tratar de"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "intentar"
+     ]
+    },
+    {
+     "blue": [
+      "intentar",
+      "Intento"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:624",
+  "level": "A1",
+  "de": "vielleicht",
+  "es": "tal vez",
+  "type": "SUBJ",
+  "translation": "galbūt",
+  "forms": [
+   "tal vez",
+   "quizás",
+   "quizá",
+   "a lo mejor"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: tal vez reiškia „galbūt“. Tą patį reiškia quizás / quizá. Šnekamojoje kalboje labai dažnai sakoma a lo mejor.",
+   "Po žodžių tal vez ir quizás gali eiti subjuntivo nuosaka (didesnė abejonė) arba indicativo nuosaka (didesnis tikrumas): Tal vez llegue mañana / Tal vez llega mañana.",
+   "Po posakio a lo mejor visada vartojama indicativo nuosaka: A lo mejor llega mañana."
+  ],
+  "examples": [
+   {
+    "es": "Tal vez vaya al cine esta noche.",
+    "lv": "Galbūt šįvakar eisiu į kiną."
+   },
+   {
+    "es": "Quizás tienes razón.",
+    "lv": "Galbūt tu teisus."
+   },
+   {
+    "es": "A lo mejor llueve mañana.",
+    "lv": "Gal rytoj lis."
+   },
+   {
+    "es": "—¿Vienes? —Tal vez.",
+    "lv": "– Ateisi? – Galbūt."
+   },
+   {
+    "es": "Quizá sea demasiado tarde.",
+    "lv": "Galbūt jau per vėlu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "a lo mejor",
+    "meaning": "gal (šnekamojoje kalboje)",
+    "example": "A lo mejor vengo. – Gal ateisiu."
+   },
+   {
+    "word": "seguramente",
+    "meaning": "tikriausiai",
+    "example": "Seguramente está en casa. – Jis tikriausiai namie."
+   },
+   {
+    "word": "probablemente",
+    "meaning": "greičiausiai",
+    "example": "Probablemente no viene. – Jis greičiausiai neateis."
+   }
+  ],
+  "tip": [
+   "Šnekamojoje kalboje paprasčiausia: a lo mejor + įprasta forma.",
+   "Tal vez / quizás + subjuntivo nuosaka, jei labai abejoji."
+  ],
+  "important": [
+   "Po posakio a lo mejor nevartok subjuntivo nuosakos: a lo mejor viene, o ne venga.",
+   "Tal vez rašoma dviem žodžiais."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "a lo mejor",
+      "tal vez",
+      "quizás",
+      "quizá"
+     ],
+     "purple": [
+      "galbūt"
+     ]
+    },
+    {
+     "blue": [
+      "tal vez",
+      "Tal vez",
+      "quizás"
+     ]
+    },
+    {
+     "blue": [
+      "a lo mejor",
+      "A lo mejor"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Tal vez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Galbūt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Quizás"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Galbūt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "A lo mejor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tal vez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Galbūt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Quizá"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Galbūt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "a lo mejor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "seguramente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tikriausiai"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "probablemente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "greičiausiai"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a lo mejor"
+     ]
+    },
+    {
+     "blue": [
+      "Tal vez",
+      "quizás"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a lo mejor"
+     ]
+    },
+    {
+     "blue": [
+      "Tal vez"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:633",
+  "level": "A1",
+  "de": "voll",
+  "es": "lleno",
+  "type": "PREP",
+  "translation": "pilnas",
+  "forms": [
+   "lleno",
+   "llena",
+   "llenos",
+   "llenas",
+   "lleno de",
+   "llena de"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: lleno reiškia „pilnas“. Ko pilnas, nurodo prielinksnis de: El vaso está lleno de agua.",
+   "Formos: lleno, llena, llenos, llenas. Būsenai reikšti vartojamas veiksmažodis estar: El bus está lleno.",
+   "Po valgio: Estoy lleno (esu sotus). Pripildyti – llenar."
+  ],
+  "examples": [
+   {
+    "es": "El restaurante está lleno.",
+    "lv": "Restoranas pilnas."
+   },
+   {
+    "es": "La caja está llena de libros.",
+    "lv": "Dėžė pilna knygų."
+   },
+   {
+    "es": "No, gracias, estoy lleno.",
+    "lv": "Ne, ačiū, aš sotus."
+   },
+   {
+    "es": "La calle está llena de gente.",
+    "lv": "Gatvė pilna žmonių."
+   },
+   {
+    "es": "Llena la botella de agua.",
+    "lv": "Pripildyk butelį vandens."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "vacío",
+    "meaning": "tuščias",
+    "example": "La nevera está vacía. – Šaldytuvas tuščias."
+   },
+   {
+    "word": "completo",
+    "meaning": "be laisvų vietų",
+    "example": "El hotel está completo. – Viešbutyje nėra laisvų vietų."
+   },
+   {
+    "word": "llenar",
+    "meaning": "pripildyti",
+    "example": "Llena el depósito. – Pripilk pilną baką."
+   }
+  ],
+  "tip": [
+   "Pilnas ko nors – lleno de.",
+   "Viešbutis be laisvų vietų – completo."
+  ],
+  "important": [
+   "Nesakyk lleno con agua; taisyklinga: lleno de agua.",
+   "Estoy lleno apie maistą skamba natūraliai; apie jausmus – lleno de alegría."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lleno de",
+      "lleno"
+     ],
+     "purple": [
+      "pilnas"
+     ]
+    },
+    {
+     "blue": [
+      "llenos",
+      "llenas",
+      "llena",
+      "lleno"
+     ]
+    },
+    {
+     "blue": [
+      "llenar",
+      "lleno"
+     ],
+     "purple": [
+      "sotus"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lleno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pilnas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llena de",
+       "llena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pilna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lleno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sotus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llena de",
+       "llena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pilna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pripildyk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "vacío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tuščias"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "completo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "be laisvų vietų"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llenar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pripildyti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "lleno de",
+      "lleno"
+     ],
+     "purple": [
+      "Pilnas"
+     ]
+    },
+    {
+     "blue": [
+      "completo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "lleno de",
+      "lleno"
+     ]
+    },
+    {
+     "blue": [
+      "lleno de",
+      "lleno"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:634",
+  "level": "A1",
+  "de": "vom",
+  "es": "del",
+  "type": "FORM",
+  "translation": "iš; nuo",
+  "forms": [
+   "del",
+   "de el",
+   "al",
+   "de la"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: del yra susiliejusi forma de + el: Vengo del trabajo. Šis susiliejimas privalomas.",
+   "Su artikeliais la, los, las formos nesusilieja: de la casa, de los niños. Taip pat a + el = al.",
+   "Su įvardžiu él (jis) ir su pavadinimais, kurie prasideda El, nesusilieja: de él, de El Salvador."
+  ],
+  "examples": [
+   {
+    "es": "Salgo del supermercado.",
+    "lv": "Išeinu iš prekybos centro."
+   },
+   {
+    "es": "Es el coche del vecino.",
+    "lv": "Tai kaimyno automobilis."
+   },
+   {
+    "es": "Vengo de la playa.",
+    "lv": "Einu iš paplūdimio."
+   },
+   {
+    "es": "Hablamos del viaje.",
+    "lv": "Kalbame apie kelionę."
+   },
+   {
+    "es": "Este regalo es de él.",
+    "lv": "Ši dovana yra nuo jo."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "al",
+    "meaning": "į (a + el)",
+    "example": "Voy al centro. – Einu į centrą."
+   },
+   {
+    "word": "de la",
+    "meaning": "iš, nuo (moteriškoji giminė)",
+    "example": "La puerta de la casa. – Namo durys."
+   },
+   {
+    "word": "desde el",
+    "meaning": "iš, nuo (pradinis taškas)",
+    "example": "Desde el balcón se ve el mar. – Iš balkono matyti jūra."
+   }
+  ],
+  "tip": [
+   "Yra tik dvi susiliejusios formos: al ir del.",
+   "Susilieja: de + el = del, a + el = al."
+  ],
+  "important": [
+   "Nerašyk de el trabajo; taisyklinga: del trabajo.",
+   "de él (nuo jo) nesusilieja, nes él yra įvardis."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "del"
+     ]
+    },
+    {
+     "blue": [
+      "de la",
+      "al"
+     ]
+    },
+    {
+     "blue": [
+      "de El"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iš prekybos centro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaimyno"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de la"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iš paplūdimio"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apie kelionę"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de él"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nuo jo"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "al"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "į"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de la"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iš",
+       "nuo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desde el"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iš",
+       "nuo"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "del",
+      "al"
+     ]
+    },
+    {
+     "blue": [
+      "del",
+      "al"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "de el",
+      "del"
+     ]
+    },
+    {
+     "purple": [
+      "nuo jo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:636",
+  "level": "A1",
+  "de": "vor",
+  "es": "antes de • delante de",
+  "type": "DE",
+  "translation": "prieš; priešais",
+  "forms": [
+   "antes de",
+   "delante de",
+   "delante del",
+   "antes"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: reikšmė „prieš“ (laikas) ispaniškai yra antes de: antes de la cena. „Priešais“ (vieta) – delante de: delante de la casa.",
+   "Antes de + bendratis: Lávate las manos antes de comer. Delante de + el = delante del.",
+   "„Prieš“ su laiko tarpu – hace: hace dos días (prieš dvi dienas)."
+  ],
+  "examples": [
+   {
+    "es": "Llámame antes de las ocho.",
+    "lv": "Paskambink man prieš aštuntą."
+   },
+   {
+    "es": "Antes de salir, cierra la ventana.",
+    "lv": "Prieš išeidamas uždaryk langą."
+   },
+   {
+    "es": "Te espero delante del cine.",
+    "lv": "Lauksiu tavęs priešais kiną."
+   },
+   {
+    "es": "Hay un árbol delante de mi casa.",
+    "lv": "Priešais mano namą yra medis."
+   },
+   {
+    "es": "Llegué hace una hora.",
+    "lv": "Atvykau prieš valandą."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "después de",
+    "meaning": "po (ko nors)",
+    "example": "Después de clase. – Po pamokos."
+   },
+   {
+    "word": "detrás de",
+    "meaning": "už (ko nors)",
+    "example": "Detrás de la puerta. – Už durų."
+   },
+   {
+    "word": "enfrente de",
+    "meaning": "kitoje pusėje (priešais)",
+    "example": "Vivo enfrente del parque. – Gyvenu priešais parką."
+   }
+  ],
+  "tip": [
+   "Laikas – antes de; vieta – delante de.",
+   "Prieš dvi dienas – hace dos días."
+  ],
+  "important": [
+   "Nesakyk antes de la casa, jei kalbi apie vietą; taisyklinga: delante de la casa.",
+   "Prieš dvi dienas – hace dos días, o ne antes de dos días."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "delante de",
+      "antes de",
+      "antes"
+     ],
+     "purple": [
+      "prieš",
+      "Priešais"
+     ]
+    },
+    {
+     "blue": [
+      "delante del",
+      "Delante de",
+      "Antes de",
+      "antes de",
+      "Antes",
+      "antes"
+     ]
+    },
+    {
+     "purple": [
+      "prieš dvi dienas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "antes de",
+       "antes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prieš aštuntą"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Antes de",
+       "Antes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prieš"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "delante del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "priešais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "delante de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Priešais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hace una hora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prieš valandą"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "después de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "po"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "detrás de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "už"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enfrente de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kitoje pusėje"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "delante de",
+      "antes de",
+      "antes"
+     ]
+    },
+    {
+     "purple": [
+      "Prieš dvi dienas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "delante de",
+      "antes de",
+      "antes"
+     ]
+    },
+    {
+     "blue": [
+      "antes de",
+      "antes"
+     ],
+     "purple": [
+      "Prieš dvi dienas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:640",
+  "level": "A1",
+  "de": "wann",
+  "es": "cuándo",
+  "type": "ACCENT",
+  "translation": "kada; kai",
+  "forms": [
+   "cuándo",
+   "cuando"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: cuándo su kirčio ženklu yra klausiamasis žodis „kada?“: ¿Cuándo vienes? Taip pat ir netiesioginiame klausime: No sé cuándo llega.",
+   "Žodis cuando be kirčio ženklo jungia sakinius ir reiškia „kai“ (ne klausimas): Cuando llueve, me quedo en casa.",
+   "Kalbant apie ateitį, po jungtuko cuando vartojama subjuntivo nuosaka: Cuando llegues, llámame."
+  ],
+  "examples": [
+   {
+    "es": "¿Cuándo es tu cumpleaños?",
+    "lv": "Kada tavo gimtadienis?"
+   },
+   {
+    "es": "No sé cuándo empieza la película.",
+    "lv": "Nežinau, kada prasideda filmas."
+   },
+   {
+    "es": "Cuando era niño, vivía en Madrid.",
+    "lv": "Kai buvau vaikas, gyvenau Madride."
+   },
+   {
+    "es": "Llámame cuando termines.",
+    "lv": "Paskambink man, kai baigsi."
+   },
+   {
+    "es": "¿Desde cuándo trabajas aquí?",
+    "lv": "Nuo kada čia dirbi?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cuando",
+    "meaning": "kai (jungia sakinius)",
+    "example": "Cuando puedo, nado. – Kai galiu, plaukioju."
+   },
+   {
+    "word": "dónde",
+    "meaning": "kur",
+    "example": "¿Dónde vives? – Kur gyveni?"
+   },
+   {
+    "word": "a qué hora",
+    "meaning": "kelintą valandą",
+    "example": "¿A qué hora sale el tren? – Kelintą valandą išvyksta traukinys?"
+   }
+  ],
+  "tip": [
+   "Klausimas – cuándo; jungtukas – cuando.",
+   "Klausiant tikslaus laiko – ¿A qué hora?"
+  ],
+  "important": [
+   "Cuando + ateitis → subjuntivo nuosaka: cuando vengas, o ne cuando vendrás.",
+   "Netiesioginiame klausime kirčio ženklas lieka: No sé cuándo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuándo",
+      "Cuándo"
+     ],
+     "purple": [
+      "kada"
+     ]
+    },
+    {
+     "blue": [
+      "cuando",
+      "Cuando"
+     ],
+     "purple": [
+      "kai"
+     ]
+    },
+    {
+     "blue": [
+      "cuando",
+      "Cuando"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cuándo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuándo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kai"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kai"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuándo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kada"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cuando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kai"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dónde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a qué hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kelintą valandą"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuándo",
+      "cuando"
+     ]
+    },
+    {
+     "blue": [
+      "A qué hora"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Cuando",
+      "cuando"
+     ]
+    },
+    {
+     "blue": [
+      "cuándo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:642",
+  "level": "A1",
+  "de": "warten",
+  "es": "esperar",
+  "type": "PAIR,PREP,SUBJ",
+  "translation": "laukti; tikėtis",
+  "forms": [
+   "esperar",
+   "espero",
+   "espera",
+   "esperamos",
+   "espera a que"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: esperar reiškia ir laukti (Espero el autobús), ir tikėtis (Espero que vengas). Reikšmę parodo kontekstas.",
+   "Laukti žmogaus – su prielinksniu a: Espero a Ana. Laukti, kol kas nors įvyks – esperar a que + subjuntivo nuosaka: Espera a que llegue.",
+   "Tikėtis, kad – esperar que + subjuntivo nuosaka: Espero que te guste."
+  ],
+  "examples": [
+   {
+    "es": "Espero el tren de las ocho.",
+    "lv": "Laukiu aštuntos valandos traukinio."
+   },
+   {
+    "es": "Te espero en la puerta.",
+    "lv": "Lauksiu tavęs prie durų."
+   },
+   {
+    "es": "Espero que tengas un buen día.",
+    "lv": "Tikiuosi, kad tavo diena bus gera."
+   },
+   {
+    "es": "Esperamos a que pare la lluvia.",
+    "lv": "Laukiame, kol nustos lyti."
+   },
+   {
+    "es": "¡Espera un momento!",
+    "lv": "Palauk minutėlę!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la esperanza",
+    "meaning": "viltis",
+    "example": "No pierdas la esperanza. – Neprarask vilties."
+   },
+   {
+    "word": "ojalá",
+    "meaning": "kad tik",
+    "example": "Ojalá haga sol. – Kad tik šviestų saulė!"
+   },
+   {
+    "word": "aguardar",
+    "meaning": "palaukti (knygiškas žodis)",
+    "example": "Aguarde un momento. – Palaukite minutėlę."
+   }
+  ],
+  "tip": [
+   "Espero que + subjuntivo nuosaka = tikiuosi, kad…",
+   "Laukti žmogaus – esperar a + žmogus."
+  ],
+  "important": [
+   "Nesakyk Espero por el bus; taisyklinga: Espero el bus.",
+   "Espero que vienes – netaisyklinga; taisyklinga: Espero que vengas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "esperar",
+      "Espero"
+     ],
+     "purple": [
+      "laukti",
+      "tikėtis"
+     ]
+    },
+    {
+     "blue": [
+      "Espera a que",
+      "esperar",
+      "Espera",
+      "Espero"
+     ],
+     "purple": [
+      "Laukti"
+     ]
+    },
+    {
+     "blue": [
+      "esperar",
+      "Espero"
+     ],
+     "purple": [
+      "Tikėtis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Espero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Laukiu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lauksiu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Espero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tikiuosi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Esperamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Laukiame"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Espera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Palauk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la esperanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "viltis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ojalá"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kad tik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aguardar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "palaukti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Espero"
+     ],
+     "purple": [
+      "tikiuosi"
+     ]
+    },
+    {
+     "blue": [
+      "esperar"
+     ],
+     "purple": [
+      "Laukti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Espero"
+     ]
+    },
+    {
+     "blue": [
+      "Espero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:643",
+  "level": "A1",
+  "de": "warum",
+  "es": "por qué",
+  "type": "ACCENT,PORPARA",
+  "translation": "kodėl",
+  "forms": [
+   "por qué",
+   "porque",
+   "el porqué"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: klausimas „kodėl?“ yra por qué – du žodžiai su kirčio ženklu: ¿Por qué no vienes?",
+   "Atsakymas „nes, todėl, kad“ yra porque – vienas žodis be kirčio ženklo: Porque estoy cansado.",
+   "El porqué (daiktavardis) reiškia priežastį: No entiendo el porqué."
+  ],
+  "examples": [
+   {
+    "es": "¿Por qué estudias español?",
+    "lv": "Kodėl mokaisi ispanų kalbos?"
+   },
+   {
+    "es": "Porque me gusta mucho.",
+    "lv": "Todėl, kad ji man labai patinka."
+   },
+   {
+    "es": "No sé por qué está enfadado.",
+    "lv": "Nežinau, kodėl jis supykęs."
+   },
+   {
+    "es": "No voy porque tengo trabajo.",
+    "lv": "Neisiu, nes turiu darbo."
+   },
+   {
+    "es": "¿Por qué no vamos a la playa?",
+    "lv": "Kodėl mums nenuėjus į paplūdimį?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "porque",
+    "meaning": "nes; todėl, kad",
+    "example": "Como porque tengo hambre. – Valgau, nes esu alkanas."
+   },
+   {
+    "word": "para qué",
+    "meaning": "kam, kokiu tikslu",
+    "example": "¿Para qué sirve esto? – Kam tai skirta?"
+   },
+   {
+    "word": "como",
+    "meaning": "kadangi (sakinio pradžioje)",
+    "example": "Como llueve, no salgo. – Kadangi lyja, neinu į lauką."
+   }
+  ],
+  "tip": [
+   "Klausimas: por qué (2 žodžiai su kirčio ženklu); atsakymas: porque (1 žodis).",
+   "¿Por qué no…? – pasiūlymas: Kodėl ne…?"
+  ],
+  "important": [
+   "Netiesioginiame klausime irgi por qué: No sé por qué.",
+   "Nerašyk ¿Porqué? arba ¿Porque?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por qué",
+      "Por qué"
+     ],
+     "purple": [
+      "kodėl"
+     ]
+    },
+    {
+     "blue": [
+      "porque",
+      "Porque"
+     ]
+    },
+    {
+     "blue": [
+      "El porqué",
+      "el porqué",
+      "porqué"
+     ],
+     "purple": [
+      "priežastį"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Por qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kodėl"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Porque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Todėl, kad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kodėl"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "porque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kodėl"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "porque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nes",
+       "todėl, kad"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "para qué"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kam",
+       "kokiu tikslu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "como"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kadangi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por qué",
+      "porque"
+     ]
+    },
+    {
+     "blue": [
+      "Por qué"
+     ],
+     "purple": [
+      "Kodėl"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "por qué"
+     ]
+    },
+    {
+     "blue": [
+      "Porqué",
+      "Porque"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:644",
+  "level": "A1",
+  "de": "was",
+  "es": "qué",
+  "type": "ACCENT",
+  "translation": "kas; ką; koks",
+  "forms": [
+   "qué",
+   "que"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: qué su kirčio ženklu yra klausiamasis žodis „kas? ką? koks?“: ¿Qué es esto? ¿Qué quieres?",
+   "Qué prieš daiktavardį reiškia „koks, kuris“: ¿Qué libro lees? Sušukime – „kaip!“, „koks!“: ¡Qué bonito!",
+   "Netiesioginiame klausime taip pat rašomas kirčio ženklas: No sé qué hacer."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué haces?",
+    "lv": "Ką veiki?"
+   },
+   {
+    "es": "¿Qué hora es?",
+    "lv": "Kiek dabar valandų?"
+   },
+   {
+    "es": "¿Qué color te gusta?",
+    "lv": "Kokia spalva tau patinka?"
+   },
+   {
+    "es": "¡Qué sorpresa!",
+    "lv": "Kokia staigmena!"
+   },
+   {
+    "es": "No sé qué quieres.",
+    "lv": "Nežinau, ko nori."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "que",
+    "meaning": "kad; kuris (jungia sakinius)",
+    "example": "Dice que viene. – Jis sako, kad ateis."
+   },
+   {
+    "word": "cuál",
+    "meaning": "kuris (iš kelių)",
+    "example": "¿Cuál prefieres? – Kurį renkiesi?"
+   },
+   {
+    "word": "qué tal",
+    "meaning": "kaip sekasi",
+    "example": "¿Qué tal estás? – Kaip tau sekasi?"
+   }
+  ],
+  "tip": [
+   "Klausimas arba sušukimas – qué; jungiamasis žodis – que.",
+   "¿Qué tal? – Kaip sekasi?"
+  ],
+  "important": [
+   "Klausiant „Kas yra…?“, su forma es dažniausiai vartojamas qué, o renkantis iš kelių – cuál: ¿Cuál es tu nombre?",
+   "Nesakyk ¿Qué es tu teléfono?; taisyklinga: ¿Cuál es tu teléfono?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "qué",
+      "Qué"
+     ],
+     "purple": [
+      "kas",
+      "ką",
+      "koks"
+     ]
+    },
+    {
+     "blue": [
+      "Qué"
+     ],
+     "purple": [
+      "koks",
+      "kaip"
+     ]
+    },
+    {
+     "blue": [
+      "qué"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ką"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kiek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kokia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kokia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ko"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kad",
+       "kuris"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cuál"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kuris"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "qué tal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaip sekasi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "qué",
+      "que"
+     ]
+    },
+    {
+     "blue": [
+      "Qué tal",
+      "Qué"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cuál",
+      "Cuál",
+      "qué"
+     ],
+     "purple": [
+      "Kas"
+     ]
+    },
+    {
+     "blue": [
+      "Cuál",
+      "Qué"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:652",
+  "level": "A1",
+  "de": "welcher",
+  "es": "cuál",
+  "type": "ACCENT",
+  "translation": "kuris",
+  "forms": [
+   "cuál",
+   "cuáles",
+   "cual"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: cuál su kirčio ženklu reiškia „kuris? kuri?“ – tai pasirinkimas iš kelių: ¿Cuál quieres? Daugiskaita – cuáles.",
+   "Su forma es ispaniškai dažnai vartojamas cuál ten, kur lietuviškai sakome „koks“: ¿Cuál es tu dirección? (Koks tavo adresas?)",
+   "Cuál giminėmis nekaitomas. Prieš daiktavardį Ispanijoje paprastai vartojamas qué: ¿Qué libro?"
+  ],
+  "examples": [
+   {
+    "es": "¿Cuál es tu nombre?",
+    "lv": "Koks tavo vardas?"
+   },
+   {
+    "es": "¿Cuál prefieres, el rojo o el azul?",
+    "lv": "Kurį renkiesi – raudoną ar mėlyną?"
+   },
+   {
+    "es": "¿Cuáles son tus zapatos?",
+    "lv": "Kurie batai tavo?"
+   },
+   {
+    "es": "No sé cuál es mejor.",
+    "lv": "Nežinau, kuris geresnis."
+   },
+   {
+    "es": "¿Qué coche es el tuyo?",
+    "lv": "Kuris automobilis tavo?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "qué",
+    "meaning": "kas, koks",
+    "example": "¿Qué es eso? – Kas tai?"
+   },
+   {
+    "word": "quién",
+    "meaning": "kas (žmogus)",
+    "example": "¿Quién es? – Kas ten?"
+   },
+   {
+    "word": "el cual",
+    "meaning": "kuris (jungia sakinius, knygiškai)",
+    "example": "La casa en la cual vivo. – Namas, kuriame gyvenu."
+   }
+  ],
+  "tip": [
+   "Adresas, numeris, vardas: ¿Cuál es tu…?",
+   "Apibrėžimas: ¿Qué es…? (Kas yra…?)"
+  ],
+  "important": [
+   "Nesakyk ¿Cuál libro?; Ispanijoje sakoma ¿Qué libro?",
+   "Daugiskaita: cuáles, su kirčio ženklu."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuáles",
+      "cuál",
+      "Cuál"
+     ],
+     "purple": [
+      "kuris",
+      "kuri"
+     ]
+    },
+    {
+     "blue": [
+      "cuál",
+      "Cuál"
+     ],
+     "purple": [
+      "koks",
+      "Koks"
+     ]
+    },
+    {
+     "blue": [
+      "Cuál",
+      "qué",
+      "Qué"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cuál"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Koks"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuál"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kurį"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuáles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kurie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuál"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kuris"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kuris"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "qué"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kas",
+       "koks"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quién"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cual"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kuris"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Cuál"
+     ]
+    },
+    {
+     "blue": [
+      "Qué"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Cuál",
+      "Qué"
+     ]
+    },
+    {
+     "blue": [
+      "cuáles"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:655",
+  "level": "A1",
+  "de": "wenn",
+  "es": "si • cuando",
+  "type": "SUBJ",
+  "translation": "jei; kai",
+  "forms": [
+   "si",
+   "cuando"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: „jei“ (sąlyga) ispaniškai yra jungtukas si: Si llueve, me quedo. „Kai“ (laikas) yra cuando: Cuando llego, ceno.",
+   "Po jungtuko cuando, kalbant apie ateitį, eina subjuntivo nuosaka: Te aviso cuando llegue. Po jungtuko si (jei) – paprastas esamasis laikas: Si llegas pronto, cenamos juntos.",
+   "Pasikartojančiam veiksmui (kaskart, kai) – cuando + esamasis laikas: Cuando llueve, cojo el bus."
+  ],
+  "examples": [
+   {
+    "es": "Si tienes tiempo, llámame.",
+    "lv": "Jei turi laiko, paskambink man."
+   },
+   {
+    "es": "Cuando llegue a casa, te escribo.",
+    "lv": "Kai grįšiu namo, tau parašysiu."
+   },
+   {
+    "es": "Cuando hace calor, vamos a la playa.",
+    "lv": "Kai karšta, einame į paplūdimį."
+   },
+   {
+    "es": "Si no quieres, no vengas.",
+    "lv": "Jei nenori, neateik."
+   },
+   {
+    "es": "Te ayudo cuando termine.",
+    "lv": "Padėsiu tau, kai baigsiu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cuándo",
+    "meaning": "kada (klausimas)",
+    "example": "¿Cuándo vienes? – Kada ateisi?"
+   },
+   {
+    "word": "mientras",
+    "meaning": "kol; tuo metu, kai",
+    "example": "Leo mientras como. – Skaitau, kol valgau."
+   },
+   {
+    "word": "en cuanto",
+    "meaning": "vos tik, kai tik",
+    "example": "En cuanto llegue, te llamo. – Kai tik atvyksiu, tau paskambinsiu."
+   }
+  ],
+  "tip": [
+   "Sąlyga – si; laikas – cuando.",
+   "Cuando + ateitis → subjuntivo nuosaka: cuando vengas."
+  ],
+  "important": [
+   "Nesakyk cuando llegaré; taisyklinga: cuando llegue.",
+   "Po jungtuko si nevartok subjuntivo nuosakos esamojo laiko: si tienes, o ne si tengas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuando",
+      "Cuando",
+      "si",
+      "Si"
+     ],
+     "purple": [
+      "jei",
+      "Kai"
+     ]
+    },
+    {
+     "blue": [
+      "cuando",
+      "si",
+      "Si"
+     ],
+     "purple": [
+      "jei"
+     ]
+    },
+    {
+     "blue": [
+      "cuando",
+      "Cuando"
+     ],
+     "purple": [
+      "kai"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Si"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kai"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kai"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Si"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kai"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cuándo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kada"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mientras"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kol",
+       "tuo metu, kai"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en cuanto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vos tik",
+       "kai tik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuando",
+      "si"
+     ]
+    },
+    {
+     "blue": [
+      "Cuando",
+      "cuando"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cuando"
+     ]
+    },
+    {
+     "blue": [
+      "si"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:656",
+  "level": "A1",
+  "de": "wer",
+  "es": "quién",
+  "type": "ACCENT",
+  "translation": "kas; kuris",
+  "forms": [
+   "quién",
+   "quiénes",
+   "quien"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: quién su kirčio ženklu reiškia „kas?“ (apie žmogų): ¿Quién es? Daugiskaita – quiénes: ¿Quiénes son?",
+   "Su prielinksniu: ¿Con quién? (su kuo?), ¿De quién es? (kieno tai?), ¿A quién? (kam? ką?).",
+   "Quien be kirčio ženklo jungia sakinius: Es ella quien llamó (tai ji skambino)."
+  ],
+  "examples": [
+   {
+    "es": "¿Quién es ese chico?",
+    "lv": "Kas tas vaikinas?"
+   },
+   {
+    "es": "¿Con quién vives?",
+    "lv": "Su kuo gyveni?"
+   },
+   {
+    "es": "¿De quién es este móvil?",
+    "lv": "Kieno šis telefonas?"
+   },
+   {
+    "es": "¿Quiénes vienen a la fiesta?",
+    "lv": "Kas ateis į vakarėlį?"
+   },
+   {
+    "es": "No sé quién es.",
+    "lv": "Nežinau, kas jis."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "qué",
+    "meaning": "kas (apie daiktą)",
+    "example": "¿Qué es esto? – Kas tai?"
+   },
+   {
+    "word": "quien",
+    "meaning": "kuris, kas (jungia sakinius)",
+    "example": "Fue él quien me ayudó. – Tai jis man padėjo."
+   },
+   {
+    "word": "cuál",
+    "meaning": "kuris (pasirinkimas)",
+    "example": "¿Cuál es tu hermano? – Kuris yra tavo brolis?"
+   }
+  ],
+  "tip": [
+   "Žmogus – quién; daiktas – qué.",
+   "Keli žmonės – quiénes."
+  ],
+  "important": [
+   "Kieno tai? – ¿De quién es?, o ne ¿Quién es esto?",
+   "Netiesioginiame klausime kirčio ženklas lieka: No sé quién es."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "quiénes",
+      "Quiénes",
+      "quién",
+      "Quién"
+     ],
+     "purple": [
+      "kas"
+     ]
+    },
+    {
+     "blue": [
+      "quién"
+     ],
+     "purple": [
+      "su kuo",
+      "kieno",
+      "kam",
+      "ką"
+     ]
+    },
+    {
+     "blue": [
+      "Quien",
+      "quien"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Quién"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quién"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kuo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quién"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kieno"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Quiénes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quién"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "qué"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kuris",
+       "kas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cuál"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kuris"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "quién",
+      "qué"
+     ]
+    },
+    {
+     "blue": [
+      "quiénes"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "quién",
+      "Quién"
+     ],
+     "purple": [
+      "Kieno"
+     ]
+    },
+    {
+     "blue": [
+      "quién"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:657",
+  "level": "A1",
+  "de": "werden",
+  "es": "convertirse en",
+  "type": "FORM",
+  "translation": "tapti",
+  "forms": [
+   "convertirse en",
+   "se convierte",
+   "se convirtió",
+   "hacerse",
+   "ponerse",
+   "llegar a ser"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: ispanų kalboje nėra vieno veiksmažodžio, atitinkančio „tapti“. Convertirse en – virsti, tapti kuo nors kitu: El agua se convierte en hielo.",
+   "Profesija arba padėtis, pasiekta savo pastangomis, – hacerse: Se hizo médico; trumpalaikė būsena – ponerse: Se puso triste; ilgas kelias iki tikslo – llegar a ser.",
+   "Veiksmažodžio convertir šaknyje e → ie / i: se convierte, se convirtió. Ateičiai („bus“) ispaniškai vartojamas futuro laikas: Mañana hará frío."
+  ],
+  "examples": [
+   {
+    "es": "La ciudad se ha convertido en un destino turístico.",
+    "lv": "Miestas tapo turistų traukos vieta."
+   },
+   {
+    "es": "Mi hermano se hizo profesor.",
+    "lv": "Mano brolis tapo mokytoju."
+   },
+   {
+    "es": "Se puso muy nerviosa.",
+    "lv": "Ji labai susinervino."
+   },
+   {
+    "es": "Quiere llegar a ser médico.",
+    "lv": "Jis nori tapti gydytoju."
+   },
+   {
+    "es": "Mañana hará buen tiempo.",
+    "lv": "Rytoj bus geras oras."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hacerse",
+    "meaning": "tapti (profesija, sąmoningai)",
+    "example": "Se hizo rico. – Jis praturtėjo."
+   },
+   {
+    "word": "ponerse",
+    "meaning": "pasidaryti (trumpam)",
+    "example": "Me pongo rojo. – Paraustu."
+   },
+   {
+    "word": "volverse",
+    "meaning": "pasidaryti kitokiam (staigiai ir ilgam)",
+    "example": "Se volvió loco. – Jis išprotėjo."
+   }
+  ],
+  "tip": [
+   "Virsti – convertirse en; trumpam pasidaryti – ponerse.",
+   "Tapti kokios nors profesijos žmogumi – hacerse arba llegar a ser."
+  ],
+  "important": [
+   "Po veiksmažodžio convertirse visada eina prielinksnis en: se convirtió en, o ne se convirtió a.",
+   "Kalbant apie ateitį, „bus“ nėra convertirse: Mañana será lunes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Convertirse en",
+      "se convierte"
+     ],
+     "purple": [
+      "tapti",
+      "virsti"
+     ]
+    },
+    {
+     "blue": [
+      "llegar a ser",
+      "hacerse",
+      "ponerse"
+     ]
+    },
+    {
+     "blue": [
+      "se convirtió",
+      "se convierte"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se ha convertido en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tapo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se hizo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tapo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se puso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "susinervino"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llegar a ser"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tapti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hará"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bus"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hacerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tapti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pasidaryti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "volverse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pasidaryti kitokiam"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "convertirse en",
+      "ponerse"
+     ],
+     "purple": [
+      "Virsti"
+     ]
+    },
+    {
+     "blue": [
+      "llegar a ser",
+      "hacerse"
+     ],
+     "purple": [
+      "Tapti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "se convirtió"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:658",
+  "level": "A1",
+  "de": "Wetter",
+  "es": "el tiempo",
+  "type": "DE",
+  "translation": "oras; laikas",
+  "forms": [
+   "tiempo",
+   "hace",
+   "buen tiempo",
+   "mal tiempo"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: el tiempo reiškia ir orą (¿Qué tiempo hace?), ir laiką kaip trukmę (No tengo tiempo) – lietuviškai tai du skirtingi žodžiai.",
+   "Orui apibūdinti vartojama forma hace: hace buen tiempo, hace mal tiempo, hace frío, hace sol.",
+   "Laikas pagal laikrodį yra la hora: ¿Qué hora es? Kartas – la vez."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué tiempo hace hoy?",
+    "lv": "Koks šiandien oras?"
+   },
+   {
+    "es": "Hace muy buen tiempo.",
+    "lv": "Labai geras oras."
+   },
+   {
+    "es": "En invierno hace mal tiempo.",
+    "lv": "Žiemą būna blogas oras."
+   },
+   {
+    "es": "No tengo tiempo para leer.",
+    "lv": "Neturiu laiko skaityti."
+   },
+   {
+    "es": "¿Qué hora es?",
+    "lv": "Kiek dabar valandų?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hora",
+    "meaning": "valanda; laikas (pagal laikrodį)",
+    "example": "¿A qué hora llegas? – Kelintą valandą atvyksi?"
+   },
+   {
+    "word": "el clima",
+    "meaning": "klimatas",
+    "example": "El clima de España es suave. – Ispanijos klimatas švelnus."
+   },
+   {
+    "word": "la vez",
+    "meaning": "kartas",
+    "example": "Otra vez. – Dar kartą."
+   }
+  ],
+  "tip": [
+   "Oras: hace + buen / mal tiempo.",
+   "Kiek valandų? – ¿Qué hora es?, o ne ¿Qué tiempo es?"
+  ],
+  "important": [
+   "Nesakyk Es buen tiempo; taisyklinga: Hace buen tiempo.",
+   "Prieš daiktavardį bueno trumpėja: buen tiempo, mal tiempo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el tiempo",
+      "tiempo",
+      "hace"
+     ],
+     "purple": [
+      "orą",
+      "laiką"
+     ]
+    },
+    {
+     "blue": [
+      "buen tiempo",
+      "mal tiempo",
+      "tiempo",
+      "hace"
+     ],
+     "purple": [
+      "Orui"
+     ]
+    },
+    {
+     "blue": [
+      "la hora",
+      "la vez",
+      "hora",
+      "vez"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tiempo",
+       "hace"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oras"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buen tiempo",
+       "tiempo",
+       "Hace"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oras"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mal tiempo",
+       "tiempo",
+       "hace"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oras"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laiko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valandų"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "valanda",
+       "laikas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el clima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klimatas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kartas"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mal tiempo",
+      "tiempo",
+      "hace"
+     ],
+     "purple": [
+      "Oras"
+     ]
+    },
+    {
+     "blue": [
+      "tiempo",
+      "hora"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "buen tiempo",
+      "tiempo",
+      "Hace"
+     ]
+    },
+    {
+     "blue": [
+      "buen tiempo",
+      "mal tiempo",
+      "tiempo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:660",
+  "level": "A1",
+  "de": "wie",
+  "es": "cómo • cuánto",
+  "type": "DE",
+  "translation": "kaip; kiek",
+  "forms": [
+   "cómo",
+   "cuánto",
+   "cuánta",
+   "cuántos",
+   "cuántas"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: „kaip?“ ispaniškai yra cómo: ¿Cómo estás? „Kiek?“ – cuánto: ¿Cuánto cuesta?",
+   "Cuánto prieš daiktavardį kaitomas: cuánto tiempo, cuánta agua, cuántos años, cuántas personas.",
+   "Sušukime „kaip!“ vartojamas qué: ¡Qué bonito! (kaip gražu!), o kalbant apie kiekį – ¡Cuánta gente!"
+  ],
+  "examples": [
+   {
+    "es": "¿Cómo te llamas?",
+    "lv": "Kuo tu vardu?"
+   },
+   {
+    "es": "¿Cómo se dice esto en español?",
+    "lv": "Kaip tai pasakyti ispaniškai?"
+   },
+   {
+    "es": "¿Cuánto cuesta?",
+    "lv": "Kiek tai kainuoja?"
+   },
+   {
+    "es": "¿Cuántos años tienes?",
+    "lv": "Kiek tau metų?"
+   },
+   {
+    "es": "¡Qué grande es!",
+    "lv": "Koks jis didelis!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "qué tal",
+    "meaning": "kaip sekasi",
+    "example": "¿Qué tal el viaje? – Kaip sekėsi kelionėje?"
+   },
+   {
+    "word": "como",
+    "meaning": "kaip (lyginant)",
+    "example": "Es alto como su padre. – Jis aukštas kaip tėvas."
+   },
+   {
+    "word": "qué",
+    "meaning": "kaip, koks (sušukime)",
+    "example": "¡Qué frío! – Kaip šalta!"
+   }
+  ],
+  "tip": [
+   "Klausime rašomas kirčio ženklas: cómo, cuánto; lyginant – be jo: como.",
+   "Cuánto derinamas su daiktavardžiu: cuántas horas, cuánto dinero."
+  ],
+  "important": [
+   "Nesakyk ¡Cuánto bonito!; taisyklinga: ¡Qué bonito!",
+   "¿Cómo? klausiant pakartotinai – „Atsiprašau, ką sakėte?“"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuánto",
+      "Cuánto",
+      "cómo",
+      "Cómo"
+     ],
+     "purple": [
+      "kaip",
+      "Kiek"
+     ]
+    },
+    {
+     "blue": [
+      "cuántas",
+      "cuántos",
+      "cuánta",
+      "Cuánto",
+      "cuánto"
+     ]
+    },
+    {
+     "blue": [
+      "Cuánta",
+      "qué",
+      "Qué"
+     ],
+     "purple": [
+      "kaip"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cómo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kuo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cómo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kaip"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuánto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kiek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuántos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kiek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Koks"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "qué tal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaip sekasi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "como"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaip"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "qué"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaip",
+       "koks"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuánto",
+      "como",
+      "cómo"
+     ]
+    },
+    {
+     "blue": [
+      "cuántas",
+      "Cuánto",
+      "cuánto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Cuánto",
+      "Qué"
+     ]
+    },
+    {
+     "blue": [
+      "Cómo"
+     ],
+     "purple": [
+      "Atsiprašau",
+      "ką sakėte"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:668",
+  "level": "A1",
+  "de": "zu",
+  "es": "a • en",
+  "type": "DE",
+  "translation": "į; pas",
+  "forms": [
+   "a",
+   "al",
+   "en",
+   "en casa",
+   "a casa"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: „kur link“ ispaniškai reiškiama prielinksniu a: Voy a casa, Voy al médico. „Kur“ (buvimo vieta) – prielinksniu en: Estoy en casa.",
+   "Namie – en casa; namo – a casa (be artikelio).",
+   "Pėsčiomis – a pie; automobiliu – en coche."
+  ],
+  "examples": [
+   {
+    "es": "Me voy a casa.",
+    "lv": "Einu namo."
+   },
+   {
+    "es": "Hoy me quedo en casa.",
+    "lv": "Šiandien lieku namie."
+   },
+   {
+    "es": "Vamos al restaurante.",
+    "lv": "Einame į restoraną."
+   },
+   {
+    "es": "Voy al trabajo a pie.",
+    "lv": "Į darbą einu pėsčiomis."
+   },
+   {
+    "es": "¿Estás en la oficina?",
+    "lv": "Ar esi biure?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hacia",
+    "meaning": "link",
+    "example": "Camino hacia el centro. – Einu centro link."
+   },
+   {
+    "word": "para",
+    "meaning": "skirta; kad",
+    "example": "Es para comer. – Tai skirta valgyti."
+   },
+   {
+    "word": "hasta",
+    "meaning": "iki",
+    "example": "Te acompaño hasta la puerta. – Palydėsiu tave iki durų."
+   }
+  ],
+  "tip": [
+   "Kur link? – a; kur? – en.",
+   "Namai: a casa / en casa – be artikelio."
+  ],
+  "important": [
+   "Nesakyk Voy a la casa, jei kalbi apie savo namus; taisyklinga: Voy a casa.",
+   "Su judėjimo veiksmažodžiais vartojamas prielinksnis a, o ne prielinksnis en: Voy a Madrid."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en casa",
+      "a casa",
+      "al",
+      "en"
+     ],
+     "purple": [
+      "kur link",
+      "Kur"
+     ]
+    },
+    {
+     "blue": [
+      "en casa",
+      "a casa",
+      "en"
+     ],
+     "purple": [
+      "Namie",
+      "namo"
+     ]
+    },
+    {
+     "blue": [
+      "en"
+     ],
+     "purple": [
+      "Pėsčiomis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "a casa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "namo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en casa",
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "namie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "al"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "į restoraną"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "al",
+       "a pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Į darbą",
+       "pėsčiomis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "biure"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hacia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "link"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "para"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skirta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hasta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iki"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en"
+     ],
+     "purple": [
+      "Kur link",
+      "kur"
+     ]
+    },
+    {
+     "blue": [
+      "en casa",
+      "a casa",
+      "en"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a casa"
+     ]
+    },
+    {
+     "blue": [
+      "en"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:671",
+  "level": "A1",
+  "de": "Zug",
+  "es": "el tren",
+  "type": "DE",
+  "translation": "traukinys",
+  "forms": [
+   "tren",
+   "trenes",
+   "en tren"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: el tren reiškia traukinį. Daugiskaita – los trenes.",
+   "Važiuoti traukiniu – ir en tren; įlipti – subir al tren; išlipti – bajar del tren.",
+   "Ispanijos greitasis traukinys – el AVE; stotis – la estación; peronas – el andén."
+  ],
+  "examples": [
+   {
+    "es": "Voy a Sevilla en tren.",
+    "lv": "Važiuoju į Seviliją traukiniu."
+   },
+   {
+    "es": "El tren sale a las ocho.",
+    "lv": "Traukinys išvyksta aštuntą valandą."
+   },
+   {
+    "es": "He perdido el tren.",
+    "lv": "Pavėlavau į traukinį."
+   },
+   {
+    "es": "¿De qué andén sale el tren?",
+    "lv": "Iš kurio perono išvyksta traukinys?"
+   },
+   {
+    "es": "Los trenes llegan con retraso.",
+    "lv": "Traukiniai vėluoja."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el metro",
+    "meaning": "metro",
+    "example": "Cojo el metro. – Važiuoju metro."
+   },
+   {
+    "word": "el autobús",
+    "meaning": "autobusas",
+    "example": "El autobús llega tarde. – Autobusas vėluoja."
+   },
+   {
+    "word": "la estación",
+    "meaning": "stotis",
+    "example": "Te espero en la estación. – Lauksiu tavęs stotyje."
+   }
+  ],
+  "tip": [
+   "Transporto priemonė – su prielinksniu en: en tren, en coche.",
+   "Įlipti – subir al tren; išlipti – bajar del tren."
+  ],
+  "important": [
+   "Nesakyk con el tren, jei kalbi apie važiavimą; taisyklinga: en tren.",
+   "Trenes – daugiskaitos galūnė -es."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el tren",
+      "trenes",
+      "tren"
+     ],
+     "purple": [
+      "traukinį"
+     ]
+    },
+    {
+     "blue": [
+      "en tren",
+      "tren"
+     ],
+     "purple": [
+      "traukiniu"
+     ]
+    },
+    {
+     "blue": [
+      "la estación",
+      "estación"
+     ],
+     "purple": [
+      "traukinys"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en tren",
+       "tren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "traukiniu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El tren",
+       "tren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Traukinys"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el tren",
+       "tren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "traukinį"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el tren",
+       "tren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "traukinys"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Traukiniai"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el metro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "metro"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el autobús"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "autobusas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la estación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stotis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en tren",
+      "tren"
+     ]
+    },
+    {
+     "blue": [
+      "tren"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el tren",
+      "en tren",
+      "tren"
+     ]
+    },
+    {
+     "blue": [
+      "Trenes"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:673",
+  "level": "A1",
+  "de": "zumachen",
+  "es": "cerrar",
+  "type": "IRREG",
+  "translation": "uždaryti",
+  "forms": [
+   "cerrar",
+   "cierro",
+   "cierras",
+   "cierra",
+   "cerramos",
+   "cierran",
+   "cerrado",
+   "cierre"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: cerrar reiškia uždaryti: Cierra la puerta. La tienda cierra a las ocho.",
+   "Esamojo laiko formose e → ie: cierro, cierras, cierra, cierran; bet cerramos, cerráis. Subjuntivo nuosaka que cierre; liepiamoji nuosaka cierra.",
+   "Uždarytas – cerrado: El museo está cerrado. Užrakinti – cerrar con llave."
+  ],
+  "examples": [
+   {
+    "es": "Cierra la ventana, por favor.",
+    "lv": "Prašau, uždaryk langą."
+   },
+   {
+    "es": "El banco cierra a las dos.",
+    "lv": "Bankas užsidaro antrą valandą."
+   },
+   {
+    "es": "Los domingos está cerrado.",
+    "lv": "Sekmadieniais uždaryta."
+   },
+   {
+    "es": "Cierro la puerta con llave.",
+    "lv": "Užrakinu duris."
+   },
+   {
+    "es": "Cierra los ojos.",
+    "lv": "Užsimerk."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "abrir",
+    "meaning": "atidaryti",
+    "example": "Abre la puerta. – Atidaryk duris."
+   },
+   {
+    "word": "apagar",
+    "meaning": "išjungti",
+    "example": "Apaga la luz. – Išjunk šviesą."
+   },
+   {
+    "word": "terminar",
+    "meaning": "baigti",
+    "example": "Terminamos a las cinco. – Baigiame penktą valandą."
+   }
+  ],
+  "tip": [
+   "Kirčiuotame skiemenyje e → ie: cierro, bet cerramos.",
+   "Uždaryta – está cerrado."
+  ],
+  "important": [
+   "Nesakyk cerro; taisyklinga: cierro.",
+   "Šviesa ne uždaroma, o išjungiama: apagar la luz."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Cierra",
+      "cierra",
+      "cerrar"
+     ],
+     "purple": [
+      "uždaryti"
+     ]
+    },
+    {
+     "blue": [
+      "cerramos",
+      "cierran",
+      "cierras",
+      "cierro",
+      "cierre",
+      "cierra"
+     ]
+    },
+    {
+     "blue": [
+      "cerrado",
+      "cerrar"
+     ],
+     "purple": [
+      "Uždarytas",
+      "Užrakinti"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cierra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uždaryk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cierra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "užsidaro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerrado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uždaryta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cierro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Užrakinu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cierra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Užsimerk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "abrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atidaryti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "apagar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "išjungti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "terminar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "baigti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cerramos",
+      "cierro"
+     ]
+    },
+    {
+     "blue": [
+      "cerrado"
+     ],
+     "purple": [
+      "Uždaryta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cierro"
+     ]
+    },
+    {
+     "blue": [
+      "apagar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:687",
+  "level": "A1",
+  "de": "fernsehen",
+  "es": "ver la televisión",
+  "type": "DE",
+  "translation": "žiūrėti televizorių",
+  "forms": [
+   "ver la televisión",
+   "ver la tele",
+   "veo",
+   "vemos",
+   "ves"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: žiūrėti televizorių – ver la televisión, šnekamojoje kalboje ver la tele.",
+   "Ver yra netaisyklingas: veo, ves, ve; vi, vio; visto.",
+   "Ką rodo per televizorių? – ¿Qué echan en la tele? / ¿Qué ponen en la tele? (Ispanijoje)."
+  ],
+  "examples": [
+   {
+    "es": "Por la noche vemos la tele.",
+    "lv": "Vakarais žiūrime televizorių."
+   },
+   {
+    "es": "No veo mucho la televisión.",
+    "lv": "Televizorių žiūriu nedaug."
+   },
+   {
+    "es": "¿Qué ponen hoy en la tele?",
+    "lv": "Ką šiandien rodo per televizorių?"
+   },
+   {
+    "es": "Los niños ven dibujos animados.",
+    "lv": "Vaikai žiūri animacinius filmus."
+   },
+   {
+    "es": "¿Has visto las noticias?",
+    "lv": "Ar matei žinias?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mirar",
+    "meaning": "pasižiūrėti (į ką nors)",
+    "example": "Mira por la ventana. – Pasižiūrėk pro langą."
+   },
+   {
+    "word": "encender",
+    "meaning": "įjungti",
+    "example": "Enciende la tele. – Įjunk televizorių."
+   },
+   {
+    "word": "las noticias",
+    "meaning": "žinios",
+    "example": "Veo las noticias. – Žiūriu žinias."
+   }
+  ],
+  "tip": [
+   "Kasdienėje kalboje – ver la tele.",
+   "Įjungti – poner / encender la tele."
+  ],
+  "important": [
+   "Ispanijoje sakoma ver la tele, o ne mirar la tele.",
+   "Be artikelio la posakis skamba nenatūraliai; sakoma ver la televisión."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ver la televisión",
+      "ver la tele"
+     ],
+     "purple": [
+      "žiūrėti televizorių"
+     ]
+    },
+    {
+     "blue": [
+      "ves",
+      "veo"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žiūrime televizorių"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "veo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Televizorių"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la tele"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "televizorių"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ven"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žiūri"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Has visto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "matei"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pasižiūrėti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "įjungti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las noticias"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žinios"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ver la tele"
+     ]
+    },
+    {
+     "blue": [
+      "encender"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ver la tele",
+      "mirar"
+     ]
+    },
+    {
+     "blue": [
+      "ver la televisión"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:688",
+  "level": "A1",
+  "de": "Fernsehen",
+  "es": "la televisión",
+  "type": "DE",
+  "translation": "televizija",
+  "forms": [
+   "televisión",
+   "tele",
+   "televisor"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: la televisión reiškia televiziją (laidas, žiniasklaidos priemonę). Šnekamojoje kalboje – la tele.",
+   "Pats prietaisas yra el televisor, bet kasdienėje kalboje jis irgi vadinamas la tele.",
+   "Per televiziją – en la televisión / en la tele."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué hay en la tele esta noche?",
+    "lv": "Kas šįvakar per televizorių?"
+   },
+   {
+    "es": "Hemos comprado un televisor nuevo.",
+    "lv": "Nusipirkome naują televizorių."
+   },
+   {
+    "es": "Trabaja en la televisión.",
+    "lv": "Jis dirba televizijoje."
+   },
+   {
+    "es": "Apaga la tele, por favor.",
+    "lv": "Prašau, išjunk televizorių."
+   },
+   {
+    "es": "La televisión española tiene muchos canales.",
+    "lv": "Ispanijos televizija turi daug kanalų."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el televisor",
+    "meaning": "televizorius (prietaisas)",
+    "example": "El televisor está roto. – Televizorius sugedęs."
+   },
+   {
+    "word": "el canal",
+    "meaning": "kanalas",
+    "example": "Cambia de canal. – Perjunk kanalą."
+   },
+   {
+    "word": "la radio",
+    "meaning": "radijas",
+    "example": "Escucho la radio. – Klausausi radijo."
+   }
+  ],
+  "tip": [
+   "Šnekamojoje kalboje tiesiog la tele.",
+   "Prietaisas – el televisor."
+  ],
+  "important": [
+   "Žodis televisión yra moteriškosios giminės: la televisión, la tele.",
+   "La radio taip pat yra moteriškosios giminės."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la televisión",
+      "televisión",
+      "tele"
+     ],
+     "purple": [
+      "televiziją"
+     ]
+    },
+    {
+     "blue": [
+      "el televisor",
+      "televisor",
+      "tele"
+     ]
+    },
+    {
+     "blue": [
+      "la televisión",
+      "televisión",
+      "tele"
+     ],
+     "purple": [
+      "Per televiziją"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tele"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "per televizorių"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "televisor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "televizorių"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la televisión",
+       "televisión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "televizijoje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tele"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "televizorių"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La televisión",
+       "televisión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "televizija"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el televisor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "televizorius"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el canal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kanalas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la radio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "radijas"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tele"
+     ]
+    },
+    {
+     "blue": [
+      "el televisor",
+      "televisor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la televisión",
+      "televisión",
+      "tele"
+     ]
+    },
+    {
+     "blue": [
+      "La radio",
+      "radio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:689",
+  "level": "A1",
+  "de": "Appetit",
+  "es": "el apetito",
+  "type": "DE",
+  "translation": "apetitas",
+  "forms": [
+   "apetito",
+   "aproveche",
+   "buen provecho"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: el apetito reiškia apetitą: No tengo apetito (neturiu apetito).",
+   "Skanaus! ispaniškai – ¡Que aproveche! arba ¡Buen provecho! Atsakoma: Gracias, igualmente.",
+   "Alkis – el hambre: Tengo hambre."
+  ],
+  "examples": [
+   {
+    "es": "Hoy no tengo mucho apetito.",
+    "lv": "Šiandien neturiu didelio apetito."
+   },
+   {
+    "es": "¡Que aproveche!",
+    "lv": "Skanaus!"
+   },
+   {
+    "es": "—¡Buen provecho! —Gracias, igualmente.",
+    "lv": "– Skanaus! – Ačiū, ir tau."
+   },
+   {
+    "es": "El niño come con mucho apetito.",
+    "lv": "Vaikas valgo su dideliu apetitu."
+   },
+   {
+    "es": "Tengo mucha hambre.",
+    "lv": "Esu labai alkanas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el hambre",
+    "meaning": "alkis",
+    "example": "Tengo hambre. – Esu alkanas."
+   },
+   {
+    "word": "la sed",
+    "meaning": "troškulys",
+    "example": "Tengo sed. – Esu ištroškęs."
+   },
+   {
+    "word": "lleno",
+    "meaning": "sotus",
+    "example": "Estoy lleno. – Esu sotus."
+   }
+  ],
+  "tip": [
+   "Prie stalo: ¡Que aproveche!",
+   "Būti alkanam – tener hambre."
+  ],
+  "important": [
+   "Nesakyk ¡Buen apetito! – Ispanijoje sakoma ¡Que aproveche!",
+   "El hambre yra moteriškosios giminės, bet su artikeliu el: mucha hambre."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el apetito",
+      "tengo apetito",
+      "No tengo apetito"
+     ],
+     "purple": [
+      "apetitą"
+     ]
+    },
+    {
+     "blue": [
+      "Buen provecho",
+      "aproveche"
+     ],
+     "purple": [
+      "Skanaus"
+     ]
+    },
+    {
+     "blue": [
+      "el hambre",
+      "hambre"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "apetito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apetito"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aproveche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Skanaus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Buen provecho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Skanaus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apetito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apetitu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hambre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "alkanas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el hambre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "alkis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sed"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "troškulys"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lleno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sotus"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aproveche"
+     ]
+    },
+    {
+     "blue": [
+      "hambre"
+     ],
+     "purple": [
+      "alkanam"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "aproveche",
+      "apetito"
+     ]
+    },
+    {
+     "blue": [
+      "El hambre",
+      "hambre"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:690",
+  "level": "A1",
+  "de": "essen",
+  "es": "comer",
+  "type": "DE",
+  "translation": "valgyti",
+  "forms": [
+   "comer",
+   "como",
+   "comes",
+   "come",
+   "comemos",
+   "comí",
+   "comido",
+   "comerse"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: comer reiškia valgyti. Ispanijoje šis žodis reiškia ir pietauti: ¿A qué hora coméis? (Kelintą valandą pietaujate?).",
+   "Veiksmažodis taisyklingas: como, comes, come; comí; comido.",
+   "Comerse – suvalgyti viską: Se ha comido toda la tarta."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué quieres comer?",
+    "lv": "Ką nori valgyti?"
+   },
+   {
+    "es": "Comemos a las dos.",
+    "lv": "Pietaujame antrą valandą."
+   },
+   {
+    "es": "No como carne.",
+    "lv": "Nevalgau mėsos."
+   },
+   {
+    "es": "Hoy comemos en casa de mis padres.",
+    "lv": "Šiandien pietaujame pas mano tėvus."
+   },
+   {
+    "es": "¡Te has comido todo!",
+    "lv": "Tu viską suvalgei!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "desayunar",
+    "meaning": "pusryčiauti",
+    "example": "Desayuno a las siete. – Pusryčiauju septintą valandą."
+   },
+   {
+    "word": "cenar",
+    "meaning": "vakarieniauti",
+    "example": "Cenamos tarde. – Vakarieniaujame vėlai."
+   },
+   {
+    "word": "beber",
+    "meaning": "gerti",
+    "example": "Bebo agua. – Geriu vandenį."
+   }
+  ],
+  "tip": [
+   "Ispanijoje: desayunar – comer – cenar.",
+   "Suvalgyti viską – comerse."
+  ],
+  "important": [
+   "Ispanijoje comer dažnai reiškia „pietauti“, o ne tiesiog „valgyti“.",
+   "Kiekvienas valgis turi savo veiksmažodį: cenar, o ne comer la cena."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comer"
+     ],
+     "purple": [
+      "valgyti",
+      "pietauti",
+      "pietaujate"
+     ]
+    },
+    {
+     "blue": [
+      "comido",
+      "comes",
+      "comí",
+      "come",
+      "como"
+     ]
+    },
+    {
+     "blue": [
+      "Comerse",
+      "comido"
+     ],
+     "purple": [
+      "suvalgyti"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "comer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valgyti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Comemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pietaujame"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "como"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nevalgau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pietaujame"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suvalgei"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "desayunar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pusryčiauti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cenar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vakarieniauti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "beber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gerti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "desayunar",
+      "cenar",
+      "comer"
+     ]
+    },
+    {
+     "blue": [
+      "comerse"
+     ],
+     "purple": [
+      "Suvalgyti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "comer"
+     ],
+     "purple": [
+      "pietauti",
+      "valgyti"
+     ]
+    },
+    {
+     "blue": [
+      "cenar",
+      "comer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:691",
+  "level": "A1",
+  "de": "Essen",
+  "es": "el alimento • la comida",
+  "type": "DE",
+  "translation": "maistas; valgis",
+  "forms": [
+   "alimento",
+   "alimentos",
+   "comida"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: la comida reiškia maistą, valgį, o Ispanijoje ir pietus: La comida está lista. El alimento – maisto produktas (dažnai daugiskaita): alimentos frescos.",
+   "Comida rápida – greitasis maistas; comida casera – naminis maistas.",
+   "El alimento skamba oficialiau ir moksliškiau; kasdienėje kalboje beveik visada sakoma comida."
+  ],
+  "examples": [
+   {
+    "es": "La comida española es muy buena.",
+    "lv": "Ispaniškas maistas labai skanus."
+   },
+   {
+    "es": "¿Qué hay de comida?",
+    "lv": "Ką turime valgyti?"
+   },
+   {
+    "es": "La comida es a las dos.",
+    "lv": "Pietūs – antrą valandą."
+   },
+   {
+    "es": "Compramos alimentos para la semana.",
+    "lv": "Perkame maisto produktų visai savaitei."
+   },
+   {
+    "es": "La fruta es un alimento sano.",
+    "lv": "Vaisiai yra sveikas maistas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el plato",
+    "meaning": "patiekalas; lėkštė",
+    "example": "La paella es mi plato favorito. – Paelija yra mano mėgstamiausias patiekalas."
+   },
+   {
+    "word": "la cena",
+    "meaning": "vakarienė",
+    "example": "La cena está en la mesa. – Vakarienė ant stalo."
+   },
+   {
+    "word": "la receta",
+    "meaning": "receptas",
+    "example": "Dame la receta. – Duok man receptą."
+   }
+  ],
+  "tip": [
+   "Kasdienėje kalboje – la comida; ant pakuotės – alimentos.",
+   "Mėgstamiausias patiekalas – plato favorito."
+  ],
+  "important": [
+   "Konkretus valgiaraščio patiekalas yra el plato, o ne la comida.",
+   "Žodis comida yra moteriškosios giminės, o alimento – vyriškosios."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "El alimento",
+      "la comida",
+      "La comida",
+      "alimentos",
+      "alimento",
+      "comida"
+     ],
+     "purple": [
+      "maistą",
+      "valgį",
+      "pietus",
+      "maisto produktas"
+     ]
+    },
+    {
+     "blue": [
+      "Comida",
+      "comida"
+     ],
+     "purple": [
+      "maistas"
+     ]
+    },
+    {
+     "blue": [
+      "El alimento",
+      "alimento",
+      "comida"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "La comida",
+       "comida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maistas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valgyti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La comida",
+       "comida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pietūs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alimentos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maisto produktų"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alimento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maistas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el plato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "patiekalas",
+       "lėkštė"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cena"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vakarienė"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la receta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "receptas"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la comida",
+      "alimentos",
+      "comida"
+     ]
+    },
+    {
+     "blue": [
+      "plato"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la comida",
+      "el plato",
+      "comida",
+      "plato"
+     ]
+    },
+    {
+     "blue": [
+      "alimento",
+      "comida"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:692",
+  "level": "A1",
+  "de": "Gemüse",
+  "es": "la verdura",
+  "type": "DE",
+  "translation": "daržovės",
+  "forms": [
+   "verdura",
+   "verduras",
+   "hortalizas"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: la verdura reiškia daržovę; dažniausiai vartojama daugiskaita las verduras (daržovės): Como muchas verduras.",
+   "Dažnai taip vadinamos būtent žalios, lapinės daržovės; plačiau visos daržovės vadinamos ir las hortalizas.",
+   "Daržovių sriuba – sopa de verduras."
+  ],
+  "examples": [
+   {
+    "es": "Hay que comer más verduras.",
+    "lv": "Reikia valgyti daugiau daržovių."
+   },
+   {
+    "es": "Compro la verdura en el mercado.",
+    "lv": "Daržoves perku turguje."
+   },
+   {
+    "es": "Hoy hay sopa de verduras.",
+    "lv": "Šiandien yra daržovių sriuba."
+   },
+   {
+    "es": "A mi hijo no le gustan las verduras.",
+    "lv": "Mano sūnui nepatinka daržovės."
+   },
+   {
+    "es": "El tomate y la cebolla son hortalizas.",
+    "lv": "Pomidoras ir svogūnas yra daržovės."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fruta",
+    "meaning": "vaisiai",
+    "example": "Me gusta la fruta. – Mėgstu vaisius."
+   },
+   {
+    "word": "la ensalada",
+    "meaning": "salotos",
+    "example": "Una ensalada mixta. – Mišrios salotos."
+   },
+   {
+    "word": "las legumbres",
+    "meaning": "ankštiniai augalai",
+    "example": "Las lentejas son legumbres. – Lęšiai yra ankštiniai augalai."
+   }
+  ],
+  "tip": [
+   "Lietuviškai „daržovės“ – ispaniškai dažniausiai las verduras.",
+   "Galima ir vienaskaita bendrine reikšme: la verdura (daržovės apskritai)."
+  ],
+  "important": [
+   "Prieskoninės žolelės ispaniškai yra las hierbas.",
+   "Verdura yra moteriškosios giminės: las verduras frescas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la verdura",
+      "verduras",
+      "verdura"
+     ],
+     "purple": [
+      "daržovę",
+      "daržovės"
+     ]
+    },
+    {
+     "blue": [
+      "hortalizas"
+     ],
+     "purple": [
+      "daržovės"
+     ]
+    },
+    {
+     "blue": [
+      "verduras"
+     ],
+     "purple": [
+      "Daržovių"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "verduras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "daržovių"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la verdura",
+       "verdura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Daržoves"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verduras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "daržovių"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verduras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "daržovės"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hortalizas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "daržovės"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fruta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vaisiai"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ensalada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "salotos"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las legumbres"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ankštiniai augalai"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "verduras"
+     ],
+     "purple": [
+      "daržovės"
+     ]
+    },
+    {
+     "blue": [
+      "la verdura",
+      "verdura"
+     ],
+     "purple": [
+      "daržovės"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "verduras",
+      "Verdura"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:693",
+  "level": "A1",
+  "de": "Obst",
+  "es": "la fruta",
+  "type": "DE",
+  "translation": "vaisiai",
+  "forms": [
+   "fruta",
+   "frutas",
+   "frutería"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: la fruta reiškia vaisius apskritai (vienaskaita): Como mucha fruta. Konkretūs vaisiai – las frutas.",
+   "Vaisių ir daržovių parduotuvė – la frutería; vaisių salotos – la macedonia.",
+   "Kiekis nusakomas vienaskaita: mucha fruta, poca fruta."
+  ],
+  "examples": [
+   {
+    "es": "Como fruta todos los días.",
+    "lv": "Kasdien valgau vaisius."
+   },
+   {
+    "es": "De postre hay fruta.",
+    "lv": "Desertui yra vaisių."
+   },
+   {
+    "es": "La naranja es mi fruta favorita.",
+    "lv": "Apelsinas yra mano mėgstamiausias vaisius."
+   },
+   {
+    "es": "Compro fruta en la frutería.",
+    "lv": "Vaisius perku vaisių ir daržovių parduotuvėje."
+   },
+   {
+    "es": "Las frutas tropicales son caras.",
+    "lv": "Atogrąžų vaisiai brangūs."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la verdura",
+    "meaning": "daržovės",
+    "example": "Más verdura, por favor. – Daugiau daržovių, prašau."
+   },
+   {
+    "word": "el fruto",
+    "meaning": "vaisius (botanikoje); rezultatas",
+    "example": "Es el fruto de su trabajo. – Tai jo darbo vaisius."
+   },
+   {
+    "word": "el zumo",
+    "meaning": "sultys",
+    "example": "Un zumo de fruta. – Vaisių sultys."
+   }
+  ],
+  "tip": [
+   "Vaisiai apskritai – la fruta (vienaskaita).",
+   "Mėgstamiausias vaisius – fruta favorita."
+  ],
+  "important": [
+   "Lietuviškai „vaisiai“ dažniausiai sakoma daugiskaita, o ispaniškai – vienaskaita: Me gusta la fruta.",
+   "El fruto yra botanikos terminas arba vartojamas perkeltine reikšme, jis nereiškia turgaus vaisių."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la fruta",
+      "frutas",
+      "fruta"
+     ],
+     "purple": [
+      "vaisius",
+      "vaisiai"
+     ]
+    },
+    {
+     "blue": [
+      "frutería"
+     ],
+     "purple": [
+      "vaisių"
+     ]
+    },
+    {
+     "blue": [
+      "fruta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fruta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaisius"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fruta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaisių"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fruta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaisius"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frutería",
+       "fruta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vaisius",
+       "vaisių ir daržovių parduotuvėje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frutas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaisiai"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la verdura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "daržovės"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fruto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vaisius",
+       "rezultatas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el zumo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sultys"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la fruta",
+      "fruta"
+     ],
+     "purple": [
+      "Vaisiai"
+     ]
+    },
+    {
+     "blue": [
+      "fruta"
+     ],
+     "purple": [
+      "vaisius"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fruta",
+      "fruta"
+     ],
+     "purple": [
+      "vaisiai"
+     ]
+    },
+    {
+     "blue": [
+      "El fruto",
+      "fruto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:694",
+  "level": "A1",
+  "de": "Ferien",
+  "es": "las vacaciones",
+  "type": "DE",
+  "translation": "atostogos",
+  "forms": [
+   "vacaciones",
+   "de vacaciones"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: las vacaciones reiškia atostogas – ir mokykloje, ir darbe. Žodis visada vartojamas daugiskaita.",
+   "Atostogauti – estar de vacaciones; išvykti atostogų – irse de vacaciones.",
+   "Šventinė diena, laisvadienis – el día festivo arba el día libre."
+  ],
+  "examples": [
+   {
+    "es": "¿Dónde vas de vacaciones?",
+    "lv": "Kur važiuosi atostogų?"
+   },
+   {
+    "es": "Estoy de vacaciones hasta el lunes.",
+    "lv": "Atostogauju iki pirmadienio."
+   },
+   {
+    "es": "Las vacaciones de verano son largas.",
+    "lv": "Vasaros atostogos ilgos."
+   },
+   {
+    "es": "¡Felices vacaciones!",
+    "lv": "Gerų atostogų!"
+   },
+   {
+    "es": "Mañana es festivo.",
+    "lv": "Rytoj šventinė diena."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el viaje",
+    "meaning": "kelionė",
+    "example": "Fue un viaje precioso. – Tai buvo nuostabi kelionė."
+   },
+   {
+    "word": "el puente",
+    "meaning": "ilgasis savaitgalis",
+    "example": "Este puente vamos a la playa. – Šį ilgąjį savaitgalį važiuosime į paplūdimį."
+   },
+   {
+    "word": "el fin de semana",
+    "meaning": "savaitgalis",
+    "example": "Buen fin de semana. – Gero savaitgalio!"
+   }
+  ],
+  "tip": [
+   "Visada daugiskaita: las vacaciones.",
+   "Per atostogas, atostogaujant – de vacaciones."
+  ],
+  "important": [
+   "Vienaskaita la vacación beveik nevartojama.",
+   "Būdvardis – daugiskaita: unas vacaciones tranquilas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "las vacaciones",
+      "vacaciones"
+     ],
+     "purple": [
+      "atostogas"
+     ]
+    },
+    {
+     "blue": [
+      "de vacaciones",
+      "vacaciones"
+     ],
+     "purple": [
+      "Atostogauti",
+      "išvykti atostogų"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "de vacaciones",
+       "vacaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atostogų"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de vacaciones",
+       "vacaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Atostogauju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Las vacaciones",
+       "vacaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atostogos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vacaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atostogų"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "festivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "šventinė diena"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el viaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kelionė"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el puente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ilgasis savaitgalis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fin de semana"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "savaitgalis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "las vacaciones",
+      "vacaciones"
+     ]
+    },
+    {
+     "blue": [
+      "de vacaciones",
+      "vacaciones"
+     ],
+     "purple": [
+      "Per atostogas",
+      "atostogaujant"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "vacaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:697",
+  "level": "A1",
+  "de": "Staat",
+  "es": "el Estado",
+  "type": "USAGE",
+  "translation": "valstybė",
+  "forms": [
+   "Estado",
+   "estado",
+   "país"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: el Estado reiškia valstybę kaip politinę valdžią ir institucijas. Šia reikšme rašoma didžiąja raide: el Estado español.",
+   "Mažąja raide el estado reiškia būklę: el estado de salud. Estados Unidos – Jungtinės Amerikos Valstijos.",
+   "Šalis, į kurią keliaujama, yra el país: Viajo a otro país."
+  ],
+  "examples": [
+   {
+    "es": "El Estado paga la educación.",
+    "lv": "Valstybė moka už švietimą."
+   },
+   {
+    "es": "Trabaja para el Estado.",
+    "lv": "Jis dirba valstybės tarnyboje."
+   },
+   {
+    "es": "España es un país europeo.",
+    "lv": "Ispanija yra Europos šalis."
+   },
+   {
+    "es": "El estado del coche es bueno.",
+    "lv": "Automobilio būklė gera."
+   },
+   {
+    "es": "Vivió en Estados Unidos.",
+    "lv": "Jis gyveno Jungtinėse Amerikos Valstijose."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el país",
+    "meaning": "šalis",
+    "example": "¿De qué país eres? – Iš kurios šalies esi?"
+   },
+   {
+    "word": "el gobierno",
+    "meaning": "vyriausybė",
+    "example": "El gobierno ha cambiado. – Vyriausybė pasikeitė."
+   },
+   {
+    "word": "la nación",
+    "meaning": "tauta, nacija",
+    "example": "Es una nación antigua. – Tai sena tauta."
+   }
+  ],
+  "tip": [
+   "Keliaujant – país; politikoje – Estado.",
+   "Didžioji E – valstybė; mažoji e – būklė."
+  ],
+  "important": [
+   "Nesakyk ¿De qué Estado eres?, jei klausi apie kilmę; taisyklinga: ¿De qué país eres?",
+   "Šeiminė padėtis – el estado civil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el Estado",
+      "Estado"
+     ],
+     "purple": [
+      "valstybę"
+     ]
+    },
+    {
+     "blue": [
+      "el estado",
+      "estado"
+     ],
+     "purple": [
+      "būklę",
+      "Jungtinės Amerikos Valstijos"
+     ]
+    },
+    {
+     "blue": [
+      "el país",
+      "país"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "El Estado",
+       "Estado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Valstybė"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el Estado",
+       "Estado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valstybės"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "país"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "šalis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El estado",
+       "estado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "būklė"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estados Unidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jungtinėse Amerikos Valstijose"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el país"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "šalis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gobierno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vyriausybė"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la nación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tauta",
+       "nacija"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Estado",
+      "país"
+     ]
+    },
+    {
+     "purple": [
+      "valstybė",
+      "būklė"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estado",
+      "país"
+     ]
+    },
+    {
+     "blue": [
+      "el estado",
+      "estado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:698",
+  "level": "A1",
+  "de": "Uhr",
+  "es": "el reloj",
+  "type": "DE",
+  "translation": "laikrodis",
+  "forms": [
+   "reloj",
+   "relojes"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: el reloj reiškia laikrodį – rankinį arba sieninį. Daugiskaita: los relojes.",
+   "Žodžio gale -j dažnai beveik netariama: [relo].",
+   "Laiko (kiek valandų) klausiama žodžiu hora: ¿Qué hora es? – o ne žodžiu reloj."
+  ],
+  "examples": [
+   {
+    "es": "Mi reloj va adelantado.",
+    "lv": "Mano laikrodis skuba."
+   },
+   {
+    "es": "Me han regalado un reloj.",
+    "lv": "Man padovanojo laikrodį."
+   },
+   {
+    "es": "Hay un reloj en la pared.",
+    "lv": "Ant sienos kabo laikrodis."
+   },
+   {
+    "es": "¿Qué hora es? No llevo reloj.",
+    "lv": "Kiek valandų? Neturiu laikrodžio."
+   },
+   {
+    "es": "Venden relojes antiguos.",
+    "lv": "Jie parduoda senovinius laikrodžius."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hora",
+    "meaning": "laikas (pagal laikrodį); valanda",
+    "example": "¿Tienes hora? – Ar žinai, kiek valandų?"
+   },
+   {
+    "word": "el despertador",
+    "meaning": "žadintuvas",
+    "example": "Pon el despertador. – Nustatyk žadintuvą."
+   },
+   {
+    "word": "el minuto",
+    "meaning": "minutė",
+    "example": "Espera un minuto. – Palauk minutę."
+   }
+  ],
+  "tip": [
+   "Prietaisas – reloj; laikas – hora.",
+   "Daugiskaita: relojes."
+  ],
+  "important": [
+   "Nesakyk ¿Qué reloj es?; taisyklinga: ¿Qué hora es?",
+   "Laikrodis skuba / vėluoja – va adelantado / atrasado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el reloj",
+      "relojes",
+      "reloj"
+     ],
+     "purple": [
+      "laikrodį"
+     ]
+    },
+    {},
+    {
+     "blue": [
+      "reloj",
+      "hora"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reloj"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laikrodis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reloj"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laikrodį"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reloj"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laikrodis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reloj"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laikrodžio"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "relojes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laikrodžius"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "laikas",
+       "valanda"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el despertador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žadintuvas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el minuto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "minutė"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "reloj",
+      "hora"
+     ]
+    },
+    {
+     "blue": [
+      "relojes"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "reloj",
+      "hora"
+     ]
+    },
+    {
+     "purple": [
+      "Laikrodis"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:700",
+  "level": "A1",
+  "de": "einmal",
+  "es": "una vez",
+  "type": "DE",
+  "translation": "vieną kartą; kartą",
+  "forms": [
+   "una vez",
+   "alguna vez",
+   "vez"
+  ],
+  "explanation": [
+   "Pagrindinė mintis: una vez reiškia vieną kartą: Voy al gimnasio una vez a la semana. Taip pat reiškia kartą (kadaise): Una vez vi a un famoso.",
+   "Ar kada nors? – ¿Alguna vez…?: ¿Has estado alguna vez en Cuba?",
+   "Pasakose: Érase una vez… – Seniai, seniai…"
+  ],
+  "examples": [
+   {
+    "es": "Lo he visto solo una vez.",
+    "lv": "Mačiau jį tik vieną kartą."
+   },
+   {
+    "es": "Llamo a mi madre una vez al día.",
+    "lv": "Mamai skambinu kartą per dieną."
+   },
+   {
+    "es": "¿Has estado alguna vez en Madrid?",
+    "lv": "Ar kada nors esi buvęs Madride?"
+   },
+   {
+    "es": "Una vez perdí el pasaporte.",
+    "lv": "Kartą pamečiau pasą."
+   },
+   {
+    "es": "Érase una vez una princesa…",
+    "lv": "Kartą gyveno princesė…"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "otra vez",
+    "meaning": "dar kartą",
+    "example": "Dilo otra vez. – Pasakyk tai dar kartą."
+   },
+   {
+    "word": "a veces",
+    "meaning": "kartais",
+    "example": "A veces llueve. – Kartais lyja."
+   },
+   {
+    "word": "nunca",
+    "meaning": "niekada",
+    "example": "Nunca he ido. – Niekada ten nebuvau."
+   }
+  ],
+  "tip": [
+   "Dažnumas: una vez a la semana / al mes / al año.",
+   "Ar kada nors? – ¿Alguna vez…?"
+  ],
+  "important": [
+   "Nesakyk ¿Una vez has estado…?, jei klausi „ar kada nors“; taisyklinga: ¿Alguna vez…?",
+   "Una vez que + subjuntivo nuosaka reiškia „kai jau“: Una vez que termines, avísame."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "una vez",
+      "Una vez",
+      "vez"
+     ],
+     "purple": [
+      "vieną kartą",
+      "kartą"
+     ]
+    },
+    {
+     "blue": [
+      "Alguna vez",
+      "alguna vez",
+      "vez"
+     ],
+     "purple": [
+      "Ar kada nors"
+     ]
+    },
+    {
+     "blue": [
+      "una vez",
+      "vez"
+     ],
+     "purple": [
+      "Seniai",
+      "seniai"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "una vez",
+       "vez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vieną kartą"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "una vez",
+       "vez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kartą"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alguna vez",
+       "vez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kada nors"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Una vez",
+       "vez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kartą"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "una vez",
+       "vez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kartą"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "otra vez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dar kartą"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a veces"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kartais"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "nunca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "niekada"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "una vez",
+      "vez"
+     ]
+    },
+    {
+     "blue": [
+      "Alguna vez",
+      "vez"
+     ],
+     "purple": [
+      "Ar kada nors"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Alguna vez",
+      "Una vez",
+      "vez"
+     ],
+     "purple": [
+      "ar kada nors"
+     ]
+    },
+    {
+     "blue": [
+      "Una vez",
+      "vez"
+     ]
+    }
+   ]
+  }
+ }
+]
