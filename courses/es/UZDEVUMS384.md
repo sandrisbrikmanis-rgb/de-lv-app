@@ -144,3 +144,4 @@ Pārbaudes pavediens tulkošanā nepiedalās un tulkotāja atskaiti neredz. Tas 
 
 ### Mācības no ET pārbaudēm
 (papildina darba gaitā; numurē no 50)
+50. (c1, k-01…k-03: 77 teksta + 13 akcentu labojumi) **Citēts ma-tegevusnimi teikuma priekšmetā VIENMĒR pēdiņās:** `„Ostlema minema“ on ir de compras` (50×; W). Aprauts „Väga ebareeglipärane: …” → `Tegusõna on väga ebareeglipärane: …` (W). `Nagu eesti keeles on ka …` — bez komata, ja nav darbības vārda. `también` → `ka` tieši pirms vārda, uz ko attiecas (`Ka mina räägin …` = yo también). Nozīme: dar pena = `kahju olema` (`kahju tegema` = nodarīt kaitējumu); fruta = `puuvili` (`vili` = labība, raža); LV „tur” = `seal; sinna`; gulēt miegā = `magama` (`und nägema` = sapņot). Tervitama **sõnadega** buenos días. Palīgteikumā `Kõrvallauses on que + subjuntivo`. `selleks, et` violetajā kopā.

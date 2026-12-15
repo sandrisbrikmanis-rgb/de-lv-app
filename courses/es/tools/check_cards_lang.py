@@ -875,6 +875,12 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 for m in re.finditer(r'(?<![^\W\d_])([^\W\d_]+) (et|sest|kuna|kuigi|ehkki|kes|kelle|keda|kellel|kellele|kellega|kellest|mille|millel|millele|millest|milles|millega|kuid|vaid|kuhu|kust|millal)(?= [^\W\d_])', t):
                     if m.group(1).lower() not in ('ja', 'ning', 'või', 'ega', 'ehk', 'aga', 'kuid', 'vaid', 'et', 'nii', 'selleks', 'seepärast', 'sellepärast', 'ilma', 'vaatamata', 'sidesõna', 'sidesõnaga', 'sidesõnata', 'asesõna', 'küsisõna', 'sõna', 'sõnaga', 'sõnu', 'ükskõik', 'mitte', 'ainult', 'ka', 'kui', 'siis', 'nagu', 'eriti', 'olgu', 'peaasi', 'tähendab', 'selle', 'see', 'on', 'näiteks', 'just', 'isegi', 'enne', 'pärast', 'üle', 'alles', 'koos', 'vastab', 'eestikeelne', 'eesti', 'mis', 'kes', 'igal', 'a', 'nimelt'):
                         R('W', f'{k}: trūkst komata pirms „{m.group(2)}”: …{t[max(0, m.start() - 15):m.end() + 15]}…')
+                if not k.startswith('examples') and not k.endswith('.example'):  # citēts ma-tegevusnimi kā teikuma priekšmets: „Ostlema minema“ on ir de compras
+                    for m in re.finditer(r'(?:^|(?<=[.;:,–] ))([^„“.;:,–]*?([^\W\d_]+ma)) (?:on|tähendab|öeldakse) (?:hispaania keeles )?([^\W\d_]+)', t):
+                        an = EO.look(m.group(2))
+                        if an and all(a[2] == 'ma' for a in an) and (m.group(3).lower() in S or ES(m.group(3)) and not SP(m.group(3))):
+                            R('W', f'{k}: ma-tegevusnimi teikuma priekšmetā — pēdiņās („Ostlema minema“ on …): …{m.group()}…')
+                    if m := re.search(r'(?:^|[.!?] )Väga ebareeglipära\w+:', t): R('W', f'{k}: aprauts teikums „{m.group().strip()}” → „Tegusõna on väga ebareeglipärane:”')
                 if re.search(r'“[^\s.,;:!?)—–“»\]…-]|(?:^|[\s(])“[^\W\d_]', t): R('W', f'{k}: atverošās pēdiņas jābūt „ (…“ tikai beigās): {t[:70]}')
                 if '«' in re.sub(r'„[^“]*“', '', t): R('W', f'{k}: «…» ārpus „…“ (jābūt „…“): {t[:70]}')
                 if ' — ' in t: R('W', f'{k}: domuzīme „—” (igauniski „–”): {t[:60]}')
