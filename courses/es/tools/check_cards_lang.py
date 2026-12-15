@@ -1118,6 +1118,10 @@ def check_file(l, path, cfg, SP, ES, G, report):
         def acc_check(where, rules, text, allowed, src=None):
             if rules in (None, {}): return
             if not isinstance(rules, dict): R('E', f'{where}: akcenti nav objekts'); return
+            tc_ = text
+            if cfg.get('ptv2'):  # violetais „«programa»” sedz portugāļu vārdu — zilais „programa” to neiekrāso (fin_pt/homograph_pt.py)
+                for x in rules.get('purple', []) or []:
+                    if '«' in str(x): tc_ = tc_.replace(x, ' ')
             for col, terms in rules.items():
                 if col == 'none' and terms is True: continue
                 if col not in allowed: R('E', f'{where}: krāsa {col} nav atļauta'); continue
@@ -1129,9 +1133,9 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     if col in ('blue', 'green'):
                         nes = [w for w in tw if w.lower() not in S and not ES(w)]
                         if nes: R('E', f'{where}.{col}: „{term}” nav spāņu ({nes})')
-                        elif term.lower() in cfg.get('blue_e', ()) and src is not None and nwhole(text, term) > (blue_ref_n(l, cfg, cid, where, term, nwhole(src, term)) if cfg.get('blue_ref') else nwhole(src, term)):
+                        elif term.lower() in cfg.get('blue_e', ()) and src is not None and nwhole(tc_, term) > (blue_ref_n(l, cfg, cid, where, term, nwhole(src, term)) if cfg.get('blue_ref') else nwhole(src, term)):
                             R('E', f'{where}.{col}: „{term}” iekrāso {l} palīgvārdu — izņem no zilā (fin_{l}/blue_{l}.py) vai liec garāku spāņu virkni („{term} casa”)')
-                        elif all(SP(w) for w in tw) and src is not None and nwhole(text, term) > nwhole(src, term):
+                        elif all(SP(w) for w in tw) and src is not None and nwhole(tc_, term) > nwhole(src, term):
                             R('W', f'{where}.{col}: „{term}” ir arī {l} vārds un tekstā ir biežāk nekā LV — vai neiekrāso {l} vārdu?')
                     if col == 'purple':
                         if cfg.get('huv2') and term.lower() in ('hogy', 'mint', 'nem', 'is', 'és', 'a', 'az', 'egy', 'van', 'hogy azt', 'meg', 'el') and term.lower() not in norm_alts(c['translation'], r'(?!)') and len(c['comparison'][0]) and term.lower() not in {y for x in c['comparison'] for y in norm_alts(x['meaning'], r'(?!)')}:

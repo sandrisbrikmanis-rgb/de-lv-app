@@ -1155,7 +1155,7 @@
    "actuar"
   ],
   "explanation": [
-   "Ideia principal: o verbo aparecer significa aparecer, surgir e também constar (de uma lista, de um filme): De repente apareció un gato.",
+   "Ideia principal: o verbo aparecer significa «aparecer», surgir e também constar (de uma lista, de um filme): De repente apareció un gato.",
    "Conjuga-se como conocer: aparezco; subjuntivo que aparezca. As restantes formas são regulares: apareció, aparecido.",
    "Atuar em palco — actuar: Esta noche actúa en Madrid."
   ],
@@ -1210,10 +1210,11 @@
    "explanation": [
     {
      "blue": [
-      "apareció"
+      "apareció",
+      "aparecer"
      ],
      "purple": [
-      "aparecer",
+      "«aparecer»",
       "surgir",
       "constar"
      ]
@@ -5616,7 +5617,7 @@
    "mordedor"
   ],
   "explanation": [
-   "Ideia principal: o verbo morder significa morder: El perro me mordió.",
+   "Ideia principal: o verbo morder significa «morder»: El perro me mordió.",
    "Conjuga-se com a mudança de o para ue: muerdo, muerdes, muerde, mordemos, mordéis, muerden; subjuntivo que muerda. As restantes formas são regulares: mordió, mordido.",
    "O verbo morderse significa morder a si próprio: Me mordí la lengua. Para picadas de insetos usa-se picar, não morder: Me picó un mosquito."
   ],
@@ -5671,10 +5672,11 @@
    "explanation": [
     {
      "blue": [
-      "mordió"
+      "mordió",
+      "morder"
      ],
      "purple": [
-      "morder"
+      "«morder»"
      ]
     },
     {
@@ -8890,7 +8892,7 @@
    "bueno"
   ],
   "explanation": [
-   "Ideia principal: o adjetivo obediente significa obediente: un perro obediente. Para uma criança bem-comportada, em espanhol usa-se muitas vezes bueno: ¡Sé bueno! (Porta-te bem!).",
+   "Ideia principal: o adjetivo obediente significa «obediente»: un perro obediente. Para uma criança bem-comportada, em espanhol usa-se muitas vezes bueno: ¡Sé bueno! (Porta-te bem!).",
    "Há uma só forma para ambos os géneros: obediente, no plural obedientes. O verbo é obedecer, que se conjuga como conocer: obedezco.",
    "Obedecer a alguém — obedecer a alguien: Obedece a tus padres."
   ],
@@ -8946,10 +8948,11 @@
     {
      "blue": [
       "perro obediente",
-      "bueno"
+      "bueno",
+      "obediente"
      ],
      "purple": [
-      "obediente",
+      "«obediente»",
       "bem-comportada",
       "Porta-te bem"
      ]
@@ -10333,6 +10336,9 @@
     {},
     {
      "purple": [
+      "«para que»"
+     ],
+     "blue": [
       "para que"
      ]
     }

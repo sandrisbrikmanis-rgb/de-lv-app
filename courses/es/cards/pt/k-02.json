@@ -287,7 +287,8 @@
     {
      "blue": [
       "ir en coche",
-      "ir en"
+      "ir en",
+      "ir a"
      ],
      "purple": [
       "ir"
@@ -738,10 +739,11 @@
      "blue": [
       "considerar",
       "encuentro",
-      "parece"
+      "parece",
+      "encontrar"
      ],
      "purple": [
-      "encontrar",
+      "«encontrar»",
       "Considerar"
      ]
     },
@@ -2538,10 +2540,11 @@
     },
     {
      "blue": [
-      "bastante caro"
+      "bastante caro",
+      "bastante"
      ],
      "purple": [
-      "bastante"
+      "«bastante»"
      ]
     }
    ],
@@ -4385,10 +4388,11 @@
      "blue": [
       "grandes",
       "coche grande",
-      "casa grande"
+      "casa grande",
+      "grande"
      ],
      "purple": [
-      "grande"
+      "«grande»"
      ]
     },
     {
@@ -4830,10 +4834,11 @@
     {
      "blue": [
       "es verde",
-      "está verde"
+      "está verde",
+      "verde"
      ],
      "purple": [
-      "verde",
+      "«verde»",
       "maduro",
       "preparada"
      ]
@@ -5933,7 +5938,7 @@
   ],
   "explanation": [
    "Ideia principal: la capital significa «capital» de um país ou região: Madrid es la capital de España.",
-   "Com o artigo masculino, el capital significa capital, dinheiro: el capital de una empresa.",
+   "Com o artigo masculino, el capital significa «capital», dinheiro: el capital de una empresa.",
    "Plural: las capitales."
   ],
   "examples": [
@@ -5988,19 +5993,21 @@
     {
      "blue": [
       "la capital",
-      "capital de"
+      "capital de",
+      "capital"
      ],
      "purple": [
-      "capital"
+      "«capital»"
      ]
     },
     {
      "blue": [
       "el capital",
-      "capital de"
+      "capital de",
+      "capital"
      ],
      "purple": [
-      "capital",
+      "«capital»",
       "dinheiro"
      ]
     },
@@ -6199,7 +6206,7 @@
   ],
   "tip": [
    "Casar-se com alguém — casarse con alguien.",
-   "O estado civil exprime-se com o verbo estar: estar casado, estar divorciado, em português, usa-se normalmente ser."
+   "O estado civil exprime-se com o verbo estar: estar casado, estar divorciado; em português, usa-se normalmente ser."
   ],
   "important": [
    "Não digas casar a alguien se queres dizer «casar-se com alguém»; o correto é: casarse con alguien.",
@@ -6896,10 +6903,11 @@
     {
      "blue": [
       "alta",
-      "edificio alto"
+      "edificio alto",
+      "alto"
      ],
      "purple": [
-      "alto"
+      "«alto»"
      ]
     },
     {
@@ -10335,7 +10343,8 @@
     },
     {
      "blue": [
-      "el supermercado"
+      "el supermercado",
+      "el centro comercial"
      ],
      "purple": [
       "supermercado",
@@ -10550,7 +10559,8 @@
       "el país",
       "tierra",
       "Tierra",
-      "país bonito"
+      "país bonito",
+      "un país"
      ],
      "purple": [
       "país",
@@ -10701,7 +10711,8 @@
     {
      "blue": [
       "tierra",
-      "país pequeño"
+      "país pequeño",
+      "un país"
      ],
      "purple": [
       "país"

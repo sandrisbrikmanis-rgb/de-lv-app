@@ -543,11 +543,12 @@
    "explanation": [
     {
      "blue": [
-      "porque estoy"
+      "porque estoy",
+      "porque"
      ],
      "purple": [
       "pois",
-      "porque",
+      "«porque»",
       "causa"
      ]
     },
@@ -564,10 +565,11 @@
     },
     {
      "blue": [
-      "Como"
+      "Como",
+      "como"
      ],
      "purple": [
-      "como",
+      "«como»",
       "uma vez que"
      ]
     }
@@ -688,6 +690,9 @@
     },
     {
      "purple": [
+      "«como»"
+     ],
+     "blue": [
       "como"
      ]
     }
@@ -2164,10 +2169,11 @@
    "explanation": [
     {
      "blue": [
-      "fina"
+      "fina",
+      "fino"
      ],
      "purple": [
-      "fino",
+      "«fino»",
       "delgado"
      ]
     },
@@ -2849,10 +2855,12 @@
     {
      "blue": [
       "sincero conmigo",
-      "hombre honesto"
+      "hombre honesto",
+      "honesto",
+      "Sé sincero"
      ],
      "purple": [
-      "honesto",
+      "«honesto»",
       "sincero",
       "franco"
      ]
@@ -3795,10 +3803,11 @@
      "blue": [
       "Vierte",
       "echar",
-      "echo"
+      "echo",
+      "verter"
      ],
      "purple": [
-      "verter",
+      "«verter»",
       "deitar",
       "servir"
      ]
@@ -4494,10 +4503,11 @@
    "explanation": [
     {
      "blue": [
-      "recomiendo"
+      "recomiendo",
+      "recomendar"
      ],
      "purple": [
-      "recomendar"
+      "«recomendar»"
      ]
     },
     {
@@ -6141,6 +6151,9 @@
    "explanation": [
     {
      "purple": [
+      "«permitir»"
+     ],
+     "blue": [
       "permitir"
      ]
     },
@@ -7296,7 +7309,8 @@
      "blue": [
       "el caso",
       "este caso",
-      "caso de"
+      "caso de",
+      "un caso"
      ],
      "purple": [
       "caso",
@@ -8235,10 +8249,11 @@
     {
      "blue": [
       "Falta",
-      "Me faltan dos euros"
+      "Me faltan dos euros",
+      "faltar"
      ],
      "purple": [
-      "faltar"
+      "«faltar»"
      ]
     },
     {
@@ -8695,10 +8710,11 @@
     {
      "blue": [
       "está duro",
-      "trabajo duro"
+      "trabajo duro",
+      "duro"
      ],
      "purple": [
-      "duro",
+      "«duro»",
       "difícil"
      ]
     },
@@ -9166,10 +9182,11 @@
     {
      "blue": [
       "Sígueme",
-      "Sigue"
+      "Sigue",
+      "seguir"
      ],
      "purple": [
-      "seguir",
+      "«seguir»",
       "continuar"
      ]
     },
@@ -9860,10 +9877,11 @@
    "explanation": [
     {
      "blue": [
-      "siento"
+      "siento",
+      "sentir"
      ],
      "purple": [
-      "sentir",
+      "«sentir»",
       "lamentar",
       "Lamento"
      ]
@@ -10093,10 +10111,11 @@
    "explanation": [
     {
      "blue": [
-      "guio"
+      "guio",
+      "guiar"
      ],
      "purple": [
-      "guiar"
+      "«guiar»"
      ]
     },
     {
@@ -10809,6 +10828,9 @@
     },
     {
      "purple": [
+      "«acelerar»"
+     ],
+     "blue": [
       "acelerar"
      ]
     }
