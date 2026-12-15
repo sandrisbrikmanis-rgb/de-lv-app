@@ -27,7 +27,7 @@ a1:135	A1	deutsch	alemán	gjerman	DE
 a1:169	A1	etwas	algo	diçka • pak	DE
 a1:301	A1	jemand	alguien	dikush	DE
 a1:142	A1	dort	allí	atje	DE
-a1:285	A1	hoch	alto	i lartë	DE
+a1:285	A1	hoch	alto	i lartë • i gjatë	LAB
 a1:636	A1	vor	antes de • delante de	para • përpara	DE
 a2:1740	A2	vorher	antes	më parë	DE
 a2:536	A2	früher	anteriormente	më parë • dikur	LAB
@@ -103,7 +103,7 @@ a2:217	A2	Beginn	el inicio	fillim	DE
 a1:172	A1	fahren	ir en un vehículo	udhëtoj me automjet • shkoj me makinë	LAB
 a2:1381	A2	steuern	conducir	drejtoj • ngas	DE
 a1:310	A1	kennen	conocer	njoh	DE
-a1:749	A1	kriegen	conseguir	marr	DE
+a1:749	A1	kriegen	conseguir	siguroj • arrij	LAB
 b1:375	B1	beschaffen	procurar	siguroj • përpiqem	LAB
 b1:389	B1	besorgen	proveerse de	furnizohem me • pajisem me	LAB
 b2:2627	B2	auftreiben	dar con	gjej • has	LAB
@@ -192,7 +192,7 @@ b1:77	B1	absenden	remitir	dërgoj • nis	DE
 a1:179	A1	Fehler	el error	gabim	DE
 b1:1398	B1	Irrtum	la equivocación	gabim	DE
 b2:1913	B2	Versehen	el descuido	gabim • lëshim	DE
-a1:642	A1	warten	esperar	pres	DE
+a1:642	A1	warten	esperar	pres • shpresoj	LAB
 a2:19	A2	abwarten	esperar a ver	pres të shoh	LAB
 a2:432	A2	erwarten	aguardar	pres	DE
 a1:727	A1	Ehefrau	la esposa	bashkëshorte	DE
@@ -210,7 +210,7 @@ a2:576	A2	genau	exacto	i saktë • i përpiktë	LAB
 a1:711	A1	Ausland	el extranjero	jashtë shtetit	DE
 b1:3400	B1	ausländisch	de fuera	nga jashtë • i huaj	LAB
 a1:245	A1	glücklich	feliz	i lumtur	DE
-a2:531	A2	froh	contento	i gëzuar	DE
+a2:531	A2	froh	contento	i gëzuar • i kënaqur	LAB
 a2:532	A2	fröhlich	alegre	i gëzuar • i hareshëm	DE
 a1:104	A1	Blume	la flor	lule	DE
 a1:195	A1	Foto	la foto	fotografi	DE
@@ -261,7 +261,7 @@ a1:508	A1	sauber	limpio	i pastër	DE
 a2:1144	A2	rein	puro	i pastër	DE
 a1:381	A1	Liste	la lista	listë	DE
 b2:1964	B2	Verzeichnis	el listado	listë • regjistër	DE
-a1:183	A1	fertig	listo	gati • i përfunduar	DE
+a1:183	A1	fertig	listo	gati	LAB
 a2:479	A2	bereit	dispuesto	gati • i gatshëm	DE
 a1:16	A1	anrufen	llamar por teléfono	telefonoj • marr në telefon	DE
 a2:139	A2	aufrufen	llamar • instar	thërras • nxit	LAB
@@ -293,7 +293,7 @@ a1:417	A1	morgen	mañana	nesër	DE
 a1:262	A1	halb	medio	gjysmë • përgjysmë	DE
 b1:1889	B1	mittlere	intermedio	i mesëm	DE
 b2:2377	B2	Medium	el medio de comunicación	mjet komunikimi • media	LAB
-a1:85	A1	besser	mejor	më i mirë	DE
+a1:85	A1	besser	mejor	më i mirë • më mirë	LAB
 a2:884	A2	lieber	preferentemente	mundësisht • më mirë	LAB
 a1:395	A1	Marmelade	la mermelada	marmelatë	DE
 b2:551	B2	Eingemachte	la mermelada • la fruta en conserva	fruta të konservuara • reçel	DE
@@ -379,7 +379,7 @@ a1:81	A1	Beispiel	el ejemplo	shembull	DE
 a1:84	A1	Berg	la montaña	mal	DE
 a1:90	A1	Bett	la cama	shtrat	DE
 a1:91	A1	bis	hasta	deri	DE
-a1:93	A1	bitte	por favor	ju lutem	DE
+a1:93	A1	bitte	por favor	të lutem • ju lutem	LAB
 a1:95	A1	billig	barato	i lirë	DE
 a1:96	A1	Bier	la cerveza	birrë	DE
 a1:99	A1	Blatt	la hoja	fletë	DE
@@ -607,7 +607,7 @@ a1:467	A1	Ostern	la Pascua de Resurrección	Pashkë	DE
 a1:468	A1	Paar	el par • la pareja	çift	DE
 a1:469	A1	Papier	el papel	letër	DE
 a1:470	A1	Park	el parque	park	DE
-a1:471	A1	passen	servir • quedar bien	rri mirë • përshtatet	DE
+a1:471	A1	passen	servir • quedar bien	vlej • më rri mirë	LAB
 a1:474	A1	Pferd	el caballo	kalë	DE
 a1:476	A1	Pizza	la pizza	picë	DE
 a1:477	A1	Plan	el plan	plan	DE
@@ -935,7 +935,7 @@ b2:1650	B2	sofern	siempre que	nëse • me kusht që	DE
 a1:294	A1	immer	siempre	gjithmonë	DE
 b1:2745	B1	stets	en todo momento	gjithmonë • përherë	DE
 a1:75	A1	bedeuten	significar	nënkuptoj • do të thotë	DE
-a1:368	A1	leise	silencioso	i qetë • me zë të ulët	DE
+a1:368	A1	leise	silencioso	i qetë • i heshtur	LAB
 b1:1514	B1	klanglos	apagado	i mbytur • i shurdhët	LAB
 a1:155	A1	einfach	sencillo	i thjeshtë	DE
 b2:2613	B2	simpel	simple	i thjeshtë	DE
@@ -971,7 +971,7 @@ a1:435	A1	nehmen	coger	marr	DE
 b2:638	B2	entnehmen	extraer • deducir	nxjerr • arrij në përfundim	LAB
 a1:42	A1	Arbeit	el trabajo	punë	DE
 a2:732	A2	Job	el trabajo temporal	punë e përkohshme	DE
-a1:111	A1	bringen	traer	sjell • çoj	DE
+a1:111	A1	bringen	traer	sjell	LAB
 a2:9	A2	bringen	traer • entregar	sjell • çoj	DE
 a1:780	A1	überweisen	transferir	transferoj	DE
 b2:1778	B2	übertragen	transmitir • traducir	transmetoj • përkthej	LAB
@@ -1004,7 +1004,7 @@ a2:414	A2	entlang	a lo largo de	gjatë • përgjatë	DE
 a2:365	A2	durch	a través de	nëpër • përmes	DE
 a2:1418	A2	Tanne	el abeto	bredh	DE
 a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	bredh • pemë e Krishtlindjeve	DE
-a2:116	A2	aufgehen	abrirse • salir	hapem	DE
+a2:116	A2	aufgehen	abrirse • salir	hapem • lind	LAB
 b2:624	B2	sich entfalten	desplegarse • desarrollarse	hapem • zhvillohem	DE
 a2:1399	A2	streicheln	acariciar	përkëdhel	DE
 b2:1246	B2	liebkosen	acariciar • mimar	përkëdhel • ledhatoj	DE
@@ -1160,7 +1160,7 @@ b2:2107	B2	wechseln	cambiar • sustituir	ndërroj • këmbej	DE
 a2:1302	A2	sich umziehen	cambiarse de ropa	ndërroj rrobat • ndërrohem	DE
 a2:36	A2	Änderung	la modificación	ndryshim	DE
 b1:3039	B1	Veränderung	el cambio	ndryshim	DE
-a2:63	A2	anstecken	prender • contagiar	mbërthej	DE
+a2:63	A2	anstecken	prender • contagiar	mbërthej • infektoj	LAB
 a2:64	A2	ansteckend	contagioso • infeccioso	ngjitës • infektiv	DE
 a2:67	A2	anstrengend	agotador • estresante	i lodhshëm • rraskapitës	DE
 a2:68	A2	Antibiotikum	el antibiótico	antibiotik	DE
@@ -1193,7 +1193,7 @@ a2:120	A2	aufholen	alcanzar	arrij • kap	DE
 a2:123	A2	aufknöpfen	desabrochar	shkopsit	DE
 a2:127	A2	Auflage	la tirada	tirazh	DE
 a2:128	A2	auflösen	disolver	tret	DE
-a2:130	A2	aufmerksam	atento	i vëmendshëm	DE
+a2:130	A2	aufmerksam	atento	i vëmendshëm • i sjellshëm	LAB
 a2:132	A2	Aufnahme	la admisión • la grabación	pranim • regjistrim	LAB
 a2:136	A2	aufregen	alterar	shqetësoj • nxeh	DE
 a2:137	A2	Aufregung	el nerviosismo	emocion • shqetësim	DE
@@ -1223,8 +1223,8 @@ a2:188	A2	Bahngleis	la vía férrea	binarë	DE
 a2:190	A2	Bahnsteig	el andén	platformë	DE
 a2:191	A2	Ballett	el ballet	balet	DE
 a2:192	A2	Ballon	el globo	balonë • tullumbace	DE
-a2:193	A2	Band	la cinta • el cordón	shirit • lidhje	DE
-a2:194	A2	Bank	el banco	bankë	DE
+a2:193	A2	Band	la cinta • el cordón	shirit • lidhëse	LAB
+a2:194	A2	Bank	el banco	bankë • stol	LAB
 a2:196	A2	Bankkonto	la cuenta bancaria	llogari bankare	DE
 a2:197	A2	bar	en efectivo	me para në dorë • në të holla	DE
 a2:198	A2	Bär	el oso	ari	DE
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	uthull	DE
 a2:438	A2	Etikett	la etiqueta	etiketë	DE
 a2:440	A2	Eule	el búho	buf • kukuvajkë	DE
 a2:443	A2	Fabrik	la fábrica	fabrikë • uzinë	DE
-a2:444	A2	Fach	el compartimento • la asignatura	ndarje • sirtar	DE
+a2:444	A2	Fach	el compartimento • la asignatura	ndarje • lëndë mësimore	LAB
 a2:445	A2	Fächer	el abanico	freskore	DE
 a2:448	A2	Fähre	el ferri	traget	DE
 a2:449	A2	Fahrer	el conductor	shofer • drejtues	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	fërkim • prekje e lehtë	LAB
 a2:433	A2	erzählen	contar	tregoj • rrëfej	DE
 a2:1062	A2	Passwort	la contraseña	fjalëkalim	DE
 b2:1426	B2	Parole	la contraseña • la consigna	fjalëkalim • parullë	DE
-a2:65	A2	anstellen	encender • contratar	ndez	DE
+a2:65	A2	anstellen	encender • contratar	ndez • punësoj	LAB
 b2:2342	B2	engagieren	contratar	punësoj • angazhoj	LAB
 a2:587	A2	Gespräch	la conversación	bisedë	DE
 b1:3705	B1	Unterhaltung	la charla	bisedë	DE
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	grindem • zihem	DE
 b1:352	B1	bereden	hablar de	bisedoj • diskutoj	DE
 b2:696	B2	erörtern	debatir	debatoj • diskutoj	LAB
 a2:1219	A2	schießen	disparar	qëlloj • gjuaj	DE
-b1:894	B1	feuern	disparar • despedir	qëlloj • gjuaj	DE
+b1:894	B1	feuern	disparar • despedir	qëlloj • pushoj nga puna	LAB
 a2:14	A2	Abstand	la distancia	largësi • distancë	DE
 b1:886	B1	Ferne	la lejanía	largësi • vende të largëta	DE
 a2:457	A2	falten	plegar	palos	DE
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	urim	DE
 b1:1139	B1	Gratulation	la enhorabuena	urime • përgëzim	LAB
 a2:602	A2	gratulieren	felicitar	uroj	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	uroj • përgëzoj	DE
-a2:187	A2	Bahn	el ferrocarril • la pista	hekurudhë	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	hekurudhë • pistë	LAB
 a2:400	A2	Eisenbahn	el ferrocarril	hekurudhë	DE
 a2:1668	A2	Festival	el festival	festival	DE
 a2:1058	A2	Party	la fiesta	festë	DE
@@ -1970,7 +1970,7 @@ b1:2178	B1	prügeln	dar una paliza	rrah	DE
 b1:702	B1	einschlagen	dar un golpe	godas • i jap një goditje	LAB
 b2:2433	B2	zuschlagen	propinar un golpe	godas	DE
 a2:1473	A2	Tropfen	la gota	pikë	DE
-a2:150	A2	aufzeichnen	grabar	regjistroj • shënoj	DE
+a2:150	A2	aufzeichnen	grabar	regjistroj	LAB
 b2:210	B2	bespielen	grabar en cinta	regjistroj në shirit • incizoj	LAB
 a2:780	A2	Kaufhaus	los grandes almacenes	magazinë • qendër tregtare	DE
 a2:463	A2	Farm	la granja	fermë	DE
@@ -2472,7 +2472,7 @@ b1:57	B1	Abiturient	el/la bachiller	maturant	DE
 b1:58	B1	Abkürzung	la abreviatura	shkurtim • shkurtesë	DE
 b1:62	B1	ablenken	distraer	shpërqendroj • tërheq vëmendjen	DE
 b1:65	B1	Ablösung	la sustitución	zëvendësim • ndërrim	DE
-b1:69	B1	abreißen	demoler	shemb • gris	DE
+b1:69	B1	abreißen	demoler	shemb • rrëzoj	LAB
 b1:70	B1	Absatz	el párrafo	paragraf • kryerresht	DE
 a2:1035	A2	Ofen	la estufa	sobë • ngrohëse	LAB
 a2:183	A2	Backofen	el horno	furrë	DE
@@ -2491,7 +2491,7 @@ a2:1141	A2	Reich	el imperio • el reino	perandori • mbretëri	LAB
 b2:1513	B2	Reich	el imperio • el Estado	perandori • mbretëri	DE
 a2:1139	A2	Regenmantel	el impermeable	mushama	DE
 b1:3197	B1	wasserdicht	estanco	i papërshkueshëm nga uji	DE
-a2:108	A2	aufdrängen	imponer	imponohem	DE
+a2:108	A2	aufdrängen	imponer	imponoj	LAB
 b2:486	B2	durchsetzen	hacer valer	bëj të respektohet • imponoj	LAB
 a2:1324	A2	sogar	incluso	madje • edhe	DE
 a2:553	A2	gar	en absoluto	aspak • fare	DE
@@ -2565,7 +2565,7 @@ a2:903	A2	lügen	mentir	gënjej	DE
 b1:2562	B1	schwindeln	engañar • marearse	mashtroj • më merren mendtë	LAB
 a2:946	A2	Mitglied	el miembro	anëtar	DE
 b2:999	B2	Glied	la extremidad • el eslabón	gjymtyrë • hallkë	LAB
-a2:1326	A2	solange	mientras	për sa kohë	DE
+a2:1326	A2	solange	mientras	ndërsa • për sa kohë që	LAB
 a2:715	A2	inzwischen	mientras tanto	ndërkohë	DE
 b1:1351	B1	indessen	entretanto	ndërkaq • ndërkohë	DE
 a2:955	A2	Modell	el modelo	model	DE
@@ -2713,7 +2713,7 @@ a2:260	A2	blass	pálido	i zbehtë	DE
 a2:1088	A2	Plakat	el cartel	afishe • pllakat	DE
 a2:1702	A2	Poster	el póster	poster	DE
 a2:1110	A2	Publikum	el público	publik	DE
-c1:117	C1	Öffentlichkeit	el público • la publicidad	publik • transparencë	DE
+c1:117	C1	Öffentlichkeit	el público • la publicidad	publik • karakter publik	LAB
 a2:1304	A2	sich verabreden	quedar	lë takim	DE
 b1:3036	B1	verabreden	acordar	bie dakord • merrem vesh	LAB
 a2:800	A2	Kiosk	el quiosco	kioskë	DE
@@ -2727,7 +2727,7 @@ a2:1161	A2	Rezeption	la recepción	recepsion	DE
 a2:1117	A2	Quittung	el recibo	dëftesë • faturë	DE
 b1:3417	B1	Beleg	el tique	kupon • faturë	LAB
 a2:423	A2	erkennen	reconocer • comprender	njoh • kuptoj	DE
-b1:3376	B1	anerkennen	reconocer	njoh	DE
+b1:3376	B1	anerkennen	reconocer	njoh • pranoj	LAB
 a2:420	A2	erinnern	recordar	kujtoj	DE
 b2:880	B2	gedenken	recordar • conmemorar	përkujtoj • kujtoj	DE
 a2:1005	A2	Netz	la red	rrjet	DE
@@ -2782,7 +2782,7 @@ a2:1470	A2	trocken	seco	i thatë	DE
 b2:488	B2	dürr	seco • flaco	i thatë • i dobët	LAB
 a2:571	A2	Geheimnis	el secreto	sekret • fshehtësi	DE
 b1:1233	B1	heimlich	clandestino	klandestin • i fshehtë	LAB
-a2:508	A2	folgen	seguir	ndjek • shkoj pas	DE
+a2:508	A2	folgen	seguir	ndjek • vazhdoj	LAB
 b1:3060	B1	verfolgen	perseguir	ndjek • përndjek	DE
 b2:1350	B2	nachgehen	seguir • investigar	ndjek • hetoj	DE
 b2:202	B2	beschatten	sombrear • vigilar	hijezoj • ndjek fshehtas	DE
@@ -2894,7 +2894,7 @@ b1:208	B1	äußerst	extremadamente	jashtëzakonisht • tepër	DE
 b1:209	B1	Aussicht	la vista • la perspectiva	perspektivë • pamje	DE
 b1:210	B1	Aussichtsturm	la torre de observación	kullë vrojtimi	DE
 b1:211	B1	Aussprache	la pronunciación	shqiptim	DE
-b1:213	B1	ausstellen	expedir • exponer	lëshoj	DE
+b1:213	B1	ausstellen	expedir • exponer	lëshoj • ekspozoj	LAB
 b1:215	B1	sich ausstrecken	estirarse	shtrihem	DE
 b1:217	B1	austrocknen	secarse	thahem	DE
 b1:218	B1	ausüben	ejercer	ushtroj • kryej	DE
@@ -3207,13 +3207,13 @@ b1:822	B1	Erstaunen	el asombro	habi • çudi	DE
 b1:825	B1	ertrinken	ahogarse	mbytem	DE
 b1:829	B1	Erwartung	la expectativa	pritje • shpresë	DE
 b1:840	B1	euretwegen	por vosotros	për ju • për shkak tuaj	LAB
-b1:841	B1	eventuell	posiblemente	i mundshëm • ndoshta	DE
+b1:841	B1	eventuell	posiblemente	ndoshta • ka mundësi	LAB
 b1:842	B1	ewig	eterno	i përjetshëm	DE
 b1:848	B1	Explosion	la explosión	shpërthim	DE
 b1:852	B1	Facharbeiter	el trabajador cualificado	punëtor i kualifikuar	DE
 b1:853	B1	Facharzt	el médico especialista	mjek specialist	DE
 b1:854	B1	Fachgeschäft	la tienda especializada	dyqan i specializuar	DE
-b1:855	B1	fade	soso	i mërzitshëm • pa shije	DE
+b1:855	B1	fade	soso	pa shije • i mërzitshëm	LAB
 b1:859	B1	Fahrerlaubnis	el permiso de conducir	patentë shoferi	DE
 b1:861	B1	Falle	la trampa	kurth • grackë	DE
 b1:863	B1	Fallschirm	el paracaídas	parashutë	DE
@@ -3279,7 +3279,7 @@ b1:966	B1	Fundbüro	la oficina de objetos perdidos	zyrë e sendeve të gjetura	D
 b1:967	B1	Funke	la chispa	shkëndijë	DE
 b1:970	B1	Fußballelf	el equipo de fútbol	skuadër futbolli	DE
 b1:971	B1	Fußnote	la nota al pie	shënim në fund të faqes	DE
-b1:972	B1	Futter	el pienso	ushqim kafshësh • ushqim	DE
+b1:972	B1	Futter	el pienso	ushqim kafshësh	LAB
 b1:974	B1	gähnen	bostezar	gogësij	DE
 b1:975	B1	Gänsebraten	el ganso asado	patë e pjekur	DE
 b1:977	B1	Gänsehaut	la piel de gallina	mornica • rrëqethje	DE
@@ -3316,7 +3316,7 @@ b1:3340	B1	sich ereignen	acontecer	ndodh	DE
 b2:2857	B2	widerfahren	sucederle	më ndodh	DE
 a2:1240	A2	Schmutz	la suciedad	papastërti • fëlliqësi	DE
 b2:435	B2	Dreck	la mugre • el barro	ndyrësi • baltë	DE
-a2:272	A2	Boden	el suelo • la tierra	dysheme	DE
+a2:272	A2	Boden	el suelo • la tierra	dysheme • tokë	LAB
 a2:546	A2	Fußboden	el suelo	dysheme	DE
 a2:1224	A2	Schlaf	el sueño	gjumë	DE
 a2:875	A2	Leid	el sufrimiento • la pena	vuajtje • hidhërim	DE
@@ -3526,7 +3526,7 @@ b2:2151	B2	auffangen	recoger al vuelo	kap	DE
 b1:3462	B1	Erhöhung	el aumento	rritje	DE
 b2:2096	B2	Zuwachs	el incremento	rritje • shtim	DE
 b1:1989	B1	Nordlicht	la aurora boreal	dritë veriore • aurorë boreale	DE
-b1:3491	B1	genehmigen	autorizar	miratoj	DE
+b1:3491	B1	genehmigen	autorizar	autorizoj • lejoj	LAB
 b2:689	B2	ermächtigen	conferir poderes	autorizoj	DE
 c1:238	C1	bevollmächtigen	apoderar	autorizoj • i jap prokurë	DE
 b1:2746	B1	Stewardess	la auxiliar de vuelo	stjuardesë	DE
@@ -3543,7 +3543,7 @@ b1:465	B1	Block	el bloque	bllok	DE
 b1:2681	B1	sperren	bloquear	bllokoj • mbyll	DE
 b1:466	B1	blockieren	obstruir	bllokoj	DE
 b1:3530	B1	Kloß	la bola de masa	topth brumi	DE
-b1:1797	B1	Los	el billete • la suerte	short • biletë lotarie	DE
+b1:1797	B1	Los	el billete • la suerte	biletë lotarie • fat	LAB
 b1:2739	B1	Steinpilz	el boleto	kërpudhë e bardhë	DE
 b1:2183	B1	Pumpe	la bomba	pompë	DE
 b1:3426	B1	betrunken	borracho	i dehur	DE
@@ -4226,7 +4226,7 @@ b1:1530	B1	kleinmütig	pusilánime	zemërlëshuar • i ligështuar	DE
 b1:1935	B1	mutlos	desanimado	i shkurajuar • i dëshpëruar	DE
 b1:1946	B1	nachlässig	descuidado	i shkujdesur • i pakujdesshëm	DE
 b2:1247	B2	liederlich	negligente	i pakujdesshëm • i shkujdesur	LAB
-b1:756	B1	entlassen	despedir	liroj • pushoj nga puna	DE
+b1:756	B1	entlassen	despedir	pushoj nga puna	LAB
 c1:500	C1	verabschieden	despedir • aprobar	përcjell • miratoj	DE
 b1:3392	B1	aufwachen	despertarse	zgjohem	DE
 b1:2654	B1	sorglos	despreocupado	i shkujdesur	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	shmangem • mënjanohem	DE
 b1:3087	B1	vermeiden	evitar	shmang • i shmangem	DE
 b2:1303	B2	meiden	eludir	shmang	DE
 b1:565	B1	Dasein	la existencia	ekzistencë • qenie	DE
-b1:396	B1	bestehen	aprobar • existir	ekzistoj	DE
+b1:396	B1	bestehen	aprobar • existir	kaloj provimin • ekzistoj	LAB
 b1:845	B1	existieren	existir	ekzistoj	DE
 b1:1	B1	Erfahrung	la experiencia	përvojë	DE
 b1:3464	B1	Erlebnis	la vivencia	përjetim	DE
@@ -4445,7 +4445,7 @@ b1:2709	B1	Spur	la huella	gjurmë	DE
 b1:910	B1	fliehen	huir	arratisem • largohem	DE
 b1:938	B1	fortlaufen	salir corriendo	largohem me vrap	DE
 b2:2780	B2	davonlaufen	salir huyendo	ia mbath	DE
-b1:2626	B1	sinken	hundirse • bajar	fundosem • zhytem	DE
+b1:2626	B1	sinken	hundirse • bajar	fundosem • ulem	LAB
 b2:1937	B2	versinken	hundirse	fundosem • zhytem	DE
 b1:1085	B1	geschickt	hábil	i shkathët • i zoti	DE
 b1:1668	B1	kunstfertig	diestro	i shkathët • mjeshtëror	DE
@@ -4618,7 +4618,7 @@ b1:1965	B1	Nebenkosten	los gastos adicionales	shpenzime shtesë	DE
 b1:1966	B1	Nebensache	el asunto secundario	çështje dytësore	DE
 b1:1967	B1	Nebenwirkung	el efecto secundario	efekt anësor	DE
 b1:1968	B1	neblig	neblinoso	i mjegullt	DE
-b1:1969	B1	necken	burlarse	ngacmoj	DE
+b1:1969	B1	necken	burlarse	tallem • ngacmoj	LAB
 b1:1970	B1	Neid	la envidia	zili	DE
 b1:1971	B1	neigen	tender a	prirem • anoj	DE
 b1:1972	B1	Neigung	la inclinación	prirje	DE
@@ -4911,7 +4911,7 @@ b1:2420	B1	scheinbar	aparente	në dukje	DE
 b1:2422	B1	Schenkel	el muslo	kofshë	DE
 b1:2423	B1	scheren	esquilar	qeth	DE
 b1:2425	B1	Scheune	el granero	hambar	DE
-b1:2426	B1	Schicht	la capa	shtresë • turn	DE
+b1:2426	B1	Schicht	la capa	shtresë	LAB
 b1:2428	B1	schielen	bizquear	shikoj vëngër	DE
 b1:2429	B1	Schiene	el raíl	shinë • binar	DE
 b1:2430	B1	Schifffahrt	la navegación	lundrim	DE
@@ -5315,7 +5315,7 @@ c2:68	C2	verantwortlich	responsable	përgjegjës • i përgjegjshëm	DE
 b1:2297	B1	Resultat	el resultado	rezultat	DE
 b1:3210	B1	wegschaffen	retirar	heq • largoj	DE
 b1:3214	B1	weichen	retroceder	tërhiqem • zmbrapsem	DE
-b2:2631	B2	wegtreten	retirarse	largohem	DE
+b2:2631	B2	wegtreten	retirarse	tërhiqem • largohem	LAB
 b1:2144	B1	Porträt	el retrato	portret	DE
 b2:247	B2	Bildnis	el retrato • la imagen	portret • figurë	DE
 b1:3096	B1	versammeln	reunir	mbledh	DE
@@ -5647,7 +5647,7 @@ b1:2988	B1	unbedingt	sin falta	patjetër • domosdo	DE
 b1:2990	B1	unbestimmt	indeterminado	i papërcaktuar • i pacaktuar	DE
 b1:2991	B1	unbrauchbar	inservible	i papërdorshëm	DE
 b1:2992	B1	undankbar	desagradecido	mosmirënjohës	DE
-b1:2994	B1	unentschieden	empatado	baras • i pavendosur	DE
+b1:2994	B1	unentschieden	empatado	baras	LAB
 b1:2995	B1	unerwartet	inesperado	i papritur	DE
 b1:2996	B1	Ungeduld	la impaciencia	padurim	DE
 b1:2998	B1	ungemütlich	poco acogedor	i pakëndshëm • i parehatshëm	DE
@@ -5666,11 +5666,11 @@ b1:3019	B1	unterhalten	entretener	argëtoj • dëfrej	DE
 b1:3021	B1	unterscheiden	distinguir	dalloj • veçoj	DE
 b1:3027	B1	unvernünftig	irrazonable	i paarsyeshëm • i pamend	DE
 b1:3030	B1	Unwetter	el temporal	stuhi • kohë e keqe	DE
-b1:3031	B1	unwohl	indispuesto	jo mirë • i shqetësuar	DE
+b1:3031	B1	unwohl	indispuesto	jo mirë • pak i sëmurë	LAB
 b1:3032	B1	uralt	antiquísimo	shumë i vjetër • i lashtë	DE
 b1:3033	B1	Ursache	la causa	shkak • arsye	DE
 b1:3041	B1	verärgern	enfadar	zemëroj • nxeh	DE
-b1:3042	B1	Verband	el vendaje • la asociación	fashë	DE
+b1:3042	B1	Verband	el vendaje • la asociación	fashë • shoqatë	LAB
 b1:3046	B1	Verbot	la prohibición	ndalim	DE
 b1:3049	B1	Verbrechen	el delito	krim	DE
 b1:3050	B1	verbreiten	difundir	përhap	DE
@@ -5695,7 +5695,7 @@ b1:3093	B1	verraten	traicionar	tradhtoj	LAB
 b1:3094	B1	sich verrechnen	errar el cálculo	gaboj në llogari	DE
 b1:3097	B1	sich versammeln	reunirse	mblidhem	DE
 b1:3101	B1	verschlafen	quedarse dormido • dormir de más	fle tepër	DE
-b1:3104	B1	versorgen	abastecer	furnizoj • kujdesem për	DE
+b1:3104	B1	versorgen	abastecer	furnizoj	LAB
 b1:3105	B1	sich versorgen	abastecerse	furnizohem • sigurohem	DE
 b1:3106	B1	sich verspäten	llegar tarde	vonohem	DE
 b1:3107	B1	sich versprechen	trabucarse	më ngatërrohet gjuha • gabohem në të folur	DE
@@ -5805,7 +5805,7 @@ b1:2970	B1	umgeben	rodear	rrethoj	DE
 b2:1791	B2	umkreisen	orbitar	rrotullohem rreth • sillem në orbitë	LAB
 b2:1795	B2	umschließen	envolver • abarcar	rrethoj • përfshij	DE
 b1:2275	B1	reißen	rasgar • rasgarse	gris • grisem	LAB
-b1:3524	B1	kaputtmachen	romper	prish	DE
+b1:3524	B1	kaputtmachen	romper	thyej • prish	LAB
 b1:495	B1	brechen	quebrar	thyej • falimentoj	LAB
 b2:469	B2	durchbrechen	romper • abrirse paso	thyej • çaj rrugë	LAB
 b1:2282	B1	Rekord	el récord	rekord	DE
@@ -5932,7 +5932,7 @@ b1:3241	B1	wertvoll	valioso	i vlefshëm • i çmuar	DE
 b1:1330	B1	Hürde	la barrera	pengesë	DE
 b2:2131	B2	Zaun	la valla	gardh	DE
 b1:558	B1	Dampf	el vapor	avull	DE
-b2:466	B2	Dunst	la bruma • el vaho	avull • mjegull	DE
+b2:466	B2	Dunst	la bruma • el vaho	mjegull • avull	LAB
 b1:2366	B1	Rute	la vara	thupër	DE
 b1:2710	B1	Stab	la pértiga	shtagë • purtekë	LAB
 b1:2407	B1	Scham	la vergüenza	turp	DE
@@ -6530,7 +6530,7 @@ b2:98	B2	sich aufdrängen	importunar	imponohem • ngacmoj	DE
 b2:100	B2	Aufschluss	la explicación • la información	sqarim • informacion	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	sëmundje e syve	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	ndjenjë e masës • ndjenjë e proporcionit	LAB
-b2:103	B2	Äußerlichkeit	la afectación	sipërfaqësi • pamje e jashtme	DE
+b2:103	B2	Äußerlichkeit	la afectación	shtirje	LAB
 b2:104	B2	Äußerung	el enunciado • la expresión	shprehje • deklaratë	DE
 b2:106	B2	aussichtslos	sin perspectivas	i pashpresë	DE
 b2:107	B2	ausspannen	desenganchar • relajarse	çmbreh • çlodhem	LAB
@@ -6737,7 +6737,7 @@ b2:346	B2	Dampfheizung	la calefacción de vapor	ngrohje me avull	DE
 b2:350	B2	Darlehen	el préstamo	hua • kredi	DE
 b2:351	B2	Darm	el intestino	zorrë	DE
 b2:352	B2	Darminfektion	la infección intestinal	infeksion i zorrëve	DE
-b2:355	B2	dasjenige	aquello	ai	DE
+b2:355	B2	dasjenige	aquello	ajo	LAB
 b2:357	B2	Datenspeicher	la memoria de datos	memorie kompjuteri	DE
 b2:358	B2	Datenträger	el soporte de datos	bartës i të dhënave • mjet ruajtjeje	LAB
 b2:359	B2	Dattel	el dátil	hurmë arabe	DE
@@ -7713,7 +7713,7 @@ b2:1776	B2	übersiedeln	trasladarse de domicilio	shpërngulem	DE
 b2:1779	B2	übertreten	infringir • traspasar	shkel ligjin • kaloj përtej	DE
 b2:1782	B2	Ultraschall	el ultrasonido	ultratingull	DE
 b2:1783	B2	umarbeiten	reelaborar	ripunoj • përpunoj	DE
-b2:1785	B2	umdenken	replantearse	ndryshoj mendësi	DE
+b2:1785	B2	umdenken	replantearse	rishqyrtoj • ndryshoj mendim	LAB
 b2:1786	B2	umfassen	abarcar • abrazar	përfshij • përqafoj	LAB
 b2:1790	B2	Umkreis	las inmediaciones	rrethina • afërsi	LAB
 b2:1793	B2	Umlaufbahn	la órbita	orbitë	DE
