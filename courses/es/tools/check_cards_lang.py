@@ -365,12 +365,39 @@ LANG = {
                         r"|[Vv]ou a (?:[^\W\d_]+[aei]r)|[Vv]ais a (?:[^\W\d_]+[aei]r)|[Vv]ai a (?:[^\W\d_]+[aei]r)|[Vv]amos a (?:[^\W\d_]+[aei]r)|[Vv]ão a (?:[^\W\d_]+[aei]r)"  # ir a + infinitivo — hispānisms
                         r"|[Gg]ost(?:o|as|a|amos|am|ei|ou|ava) (?:o|os|as|muito o|muito a)(?= )"  # gostar DE
                         r"|[Tt]enho (?:falado|comido|visto|feito|chegado|perdido|comprado|lido|escrito) (?:hoje|ontem|já))(?![^\W\d_])"),
+    # it: itāļu — standarta itāļu (Treccani, Accademia della Crusca; kā data/it): „Idea principale:” (676× pret „Idea chiave:” 126×) + mazais burts, „Forme:” (252×), pēdiņas «…» (iekšējās “…”), taisns apostrofs ', uzruna tu, usted → 3. pers. (Lei), vosotros/ustedes → voi. Hunspell it_IT (LibreOffice).
+    # itv2 — neiztulkots spāņu vārds itāļu teikumā, artikuls (il/lo/l'/i/gli, un/uno/un'), trūkstošas saplūšanas (di il), palīgdarbības vārds (ha andato), credo che è, se avrei, mi piace i, la mia madre, kails spāņu a/o/e/se/la pirms pieturzīmes → W.
+    'it': dict(hun=CACHE + '/it/it_IT', main='Idea principale:', quotes='«»“”', letters='', itv2=True, elis=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]etton[eia]|Lettonia)(?![^\W\d_])', strip=r'(?!)', badquotes='„"‘’‚‹›', main_lower=True, script='lat',
+               foreign='āčēģīķļņšūžåøæßąćęłńśźżđěřůäöãõçêëïûîôâőűÿşţșțăĀČĒĢĪĶĻŅŠŪŽÅØÆŁŃŚŹŻĆĐÄÖÃÕÇÊËÏÛÎÔÂȘȚĂ', blue_ref=('en', 'de', 'hu'),
+               blue_e={'a', 'al', 'alla', 'con', 'da', 'di', 'del', 'e', 'o', 'la', 'le', 'lo', 'un', 'una', 'uno', 'se', 'si', 'mi', 'me', 'te', 'ti', 'tu', 'ha', 'no', 'era', 'son', 'come', 'va', 'sale', 'vale', 'viene', 'tiene', 'sta', 'ama', 'amo', 'ora', 'siete', 'due', 'solo', 'sola', 'poco', 'poca', 'tanto', 'tanta', 'primo', 'prima', 'alto', 'alta', 'grande', 'verde', 'parte', 'casa', 'cosa', 'forma', 'nota', 'persona', 'problema', 'tema', 'idea', 'mano', 'madre', 'padre', 'libro', 'momento', 'uso', 'caso', 'visita', 'vista', 'lista', 'data', 'carta', 'porta', 'entra', 'sala', 'arte', 'gente', 'mare', 'sole', 'sera', 'cena', 'gusto', 'presente', 'futuro', 'imperativo', 'gerundio', 'participio', 'verbo', 'importante', 'normale', 'sentire', 'cantare', 'fine', 'mente', 'dove', 'cada', 'sino', 'contrario', 'insieme', 'lettera', 'stato', 'minuto', 'segundo', 'tipo', 'modo', 'centro', 'euro', 'litro', 'metro', 'radio', 'foto', 'auto', 'moto', 'vino', 'salsa', 'pasta', 'costa', 'resto', 'corto', 'largo', 'vaso', 'primavera', 'estate'},
+               badwords=r"(?<![^\W\d_])(?:(?<=[a-zàèéìòù,] )(?:Spagnol[oaie]|Italian[oaie]|Ingles[ei]|Tedesc(?:o|a|hi|he)|Frances[ei]|Portoghes[ei]|Letton[ei]"
+                        r"|Lunedì|Martedì|Mercoledì|Giovedì|Venerdì|Sabato|Domenica|Gennaio|Febbraio|Marzo|Aprile|Maggio|Giugno|Luglio|Agosto|Settembre|Ottobre|Novembre|Dicembre)"  # mazais burts
+                        r"|[^\W\d_]*(?:[Pp]erch|[Pp]oich|finch|bench|affinch|cosicch|giacch|sicch|anzich|purch|nonch|fuorch)(?:è|e')|[Nn]è|[Ss]è|[Vv]entitrè|[Tt]rentatrè|é(?= [a-z]{2})|[Cc]ioé|[Cc]aff[é]|[Tt]é|[Pp]iú|[Gg]iá|[Cc]osí|[Ll]unedí|[Cc]ittá|[Pp]uó|[Ss]ará"  # akcenta virziens
+                        r"|[Qq]ual'è|[Uu]n pò|[Pp]ò|[Ss]ù(?! per)|[Qq]uì|[Qq]uà|[Ff]à|[Ss]tà|[Ss]ò|[Nn]ò|[Dd]accordo|[Aa]pposto|[Pp]ropio|[Pp]ropiament\w*|[Ss]cenza|[Cc]oscenza|[Ee]ccezzional\w*|[Uu]n'(?:altro|amico|uomo|ora fa è|attimo|anno|esempio|errore|idiota|albero|articolo|aggettivo|avverbio|infinito|oggetto)"
+                        r"|[Mm]a però|[Aa] me mi|[Aa] te ti|[Pp]iù meglio|[Pp]iù migliore|[Pp]iù peggio|[Mm]olto (?:ottimo|bellissimo)"
+                        r"|[Nn]ella conversazione|[Ii]n conversazione|[Nn]el dialogo|[Nn]elle conversazioni"  # LV „sarunā” → nella lingua parlata
+                        r"|[Ss]oggiuntiv\w*|[Mm]odo subjuntivo|[Oo]ggetto diretto|[Oo]ggetto indiretto|[Aa]ccento acuto|[Vv]erbo reflessivo"
+                        r"|(?:[Hh]o|[Hh]ai|[Hh]a|[Aa]bbiamo|[Aa]vete|[Hh]anno|[Aa]veva|[Aa]vevo) (?:andat|venut|arrivat|partit|tornat|uscit|entrat|nat|mort|divent(?:at)|rimast|stat|cadut|successo|piaciut|costat|riuscit|sembrat|salit[oaie] (?:a|in|sul)|scappat)[oaie]?"  # → essere
+                        r"|[Ss]e (?:avrei|avresti|avrebbe|avremmo|sarei|saresti|sarebbe|potrei|potresti|potrebbe|vorrei|farei|andrei|dovrei)(?! dovuto| potuto)"  # → se avessi
+                        r"|(?:[Cc]redo|[Pp]enso|[Ss]pero|[Vv]oglio|[Tt]emo|[Dd]ubito|[Vv]orrei|[Pp]refer(?:isco|irei)|[Pp]are|[Ss]embra|[Pp]rima|[Ss]enza) che (?:[^\W\d_]+ ){0,2}(?:è|ha|sono|hanno|sei|hai|viene|vieni|puoi|può|deve|devi|abbiamo|siamo)(?= [^\W\d_]+)"  # → congiuntivo
+                        r"|(?:[Bb]enché|[Ss]ebbene|[Aa]ffinché|[Pp]urché) (?:[^\W\d_]+ ){0,2}(?:è|ha|sono|hanno|sei|hai|viene|vieni|puoi|può|deve|devi|abbiamo|siamo)(?= [^\W\d_]+)"
+                        r"|[Mm]i piace (?:i|gli|le|molto i|molto le)|[Tt]i piace (?:i|gli|le)|[Gg]li piace (?:i|gli|le)|[Cc]'è (?:molti|molte|due|tre|quattro|dei|degli|delle|alcuni|alcune|tanti|tante|pochi|poche)"
+                        r"|[Ll]a gente (?:sono|hanno|dicono|pensano|vogliono|parlano|vanno)"
+                        r"|(?:[Pp]ens(?:o|i|a|iamo|ate|ano|are|ando|ava|avo)) in(?= (?:te|me|lui|lei|voi|noi|mia|mio|un|una))|[Ss]ogn(?:o|i|a|are|ato|ando|avo|ava) con|[Dd]ipend(?:e|ono|eva|erà) di"  # rekcija — hispānismi
+                        r"|[Ff]a (?:due|tre|molti|un) ann[io] che|[Dd]entro di (?:un|una|due|tre|poco)"
+                        r"|[Ll]a (?:mia|tua|sua|nostra|vostra) (?:madre|sorella|nonna|moglie|figlia|zia|cugina|nipote|suocera)(?=[.,;:!?)»]|$| (?:è|ha|non|si|mi|ti|e|abita|vive|lavora|viene|sta|va|fa|dice|parla))"
+                        r"|[Ii]l (?:mio|tuo|suo|nostro|vostro) (?:padre|fratello|nonno|marito|figlio|zio|cugino|nipote|suocero)(?=[.,;:!?)»]|$| (?:è|ha|non|si|mi|ti|e|abita|vive|lavora|viene|sta|va|fa|dice|parla)))(?![^\W\d_])"),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
            'vije', 'razvije', 'linije', 'objekat', 'subjekat', 'projekat', 'objekti', 'subjekti', 'projekti',
            'injekcija', 'trajekt', 'oružje', 'ptičje', 'popijete', 'piješ', 'dijeti', 'dijeta', 'dijetu'}
 IJEK = re.compile(r'(?<=[bcčćdđfghklmnprsštvzž])(?:ije|je)')
+
+
+# spāņu vārdi, ko it_IT Hunspell arī pieņem (reti/cita nozīme), bet itāļu piemēra tulkojumā gandrīz noteikti ir spāņu
+IT_ES_ONLY = {'pero', 'y', 'el', 'los', 'las', 'es', 'de', 'en', 'un poco', 'nada', 'todo', 'todos', 'muy', 'que', 'por', 'para', 'hay', 'este', 'esta', 'esto', 'donde', 'cuando', 'como', 'mas', 'son', 'ser', 'estar'}
 
 
 def ijek_words(t, SP):
@@ -474,6 +501,10 @@ class _Multi:
     def lookup(self, w): return any(D.lookup(w) for D in self.Ds)
 
 
+IT_ELIS = {'l', 'un', 'd', 'c', 's', 'm', 't', 'v', 'n', 'dell', 'all', 'dall', 'nell', 'sull', 'coll', 'quell', 'quest', 'dov', 'com', 'cos', 'anch', 'sant', 'bell', 'mezz', 'tutt',
+           'nient', 'qualcos', 'quand', 'qualcun', 'nessun', 'ciascun', 'grand', 'senz', 'altr', 'quant', 'ognun', 'null', 'buon', 'neanch', 'quattr', 'quarant', 'cinquant', 'vent', 'trent'}
+
+
 class Spell:
     def __init__(self, path, ok=(), cyr=False):
         self.cyr = cyr if hasattr(cyr, 'search') else (CYR if cyr else None)  # kirilicas/grieķu valodai vārds bez kirilicas nav mērķvalodas vārds (uk_UA spylls pieņem jebkuru latīņu vārdu)
@@ -493,6 +524,9 @@ class Spell:
             return True
         if self.cyr and not self.cyr.search(w):
             return False
+        if getattr(self, 'elis', False) and "'" in w:  # it: elīzija (l'acqua, un'amica, dell'anno) — abas daļas
+            a, b = w.split("'", 1)
+            return a.lower() in IT_ELIS and self(b)
         if w not in self.cache:
             D = self.D
             r = bool(D.lookup(w) or D.lookup(w.lower()) or D.lookup(w.capitalize()))
@@ -569,7 +603,7 @@ _REF = {}
 def blue_ref_n(l, cfg, cid, where, term, dflt):
     """cik reižu spāņu vārds tiešām ir tekstā — mazākais skaits atsauces valodu kartītēs (LV „ir/tu/par” ir arī LV vārdi)"""
     m = re.search(r'(explanation|tip|important)\[(\d+)\]', where)
-    if not m or (cfg.get('ptv2') and term[:1].isupper()): return dflt  # pt: „Ser —” teikuma sākumā ir spāņu vārds kā LV
+    if not m or ((cfg.get('ptv2') or cfg.get('itv2')) and term[:1].isupper()): return dflt  # pt: „Ser —” teikuma sākumā ir spāņu vārds kā LV
     if not _REF:
         import glob
         for r in cfg['blue_ref']:
@@ -644,7 +678,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
             lt = LT.get(k, '')
             if not t.strip(): R('E', f'{k}: tukšs'); continue
             if t == lt and toks(lt) and any(w.lower() not in S for w in toks(lt)) \
-                    and not ((cfg.get('rov2') or cfg.get('ptv2')) and all(w.lower() in S or ES(w) for w in toks(lt))) \
+                    and not ((cfg.get('rov2') or cfg.get('ptv2') or cfg.get('itv2')) and all(w.lower() in S or ES(w) for w in toks(lt))) \
                     and not all(SP(w) for w in toks(t)):  # pl „astma” = LV „astma”
                 R('E', f'{k}: netulkots (= LV): {t[:70]}')
             bad_l = {ch for ch in t if (ch in LV_LETTERS or ch in DE_LETTERS) and ch not in cfg['letters']}
@@ -755,6 +789,46 @@ def check_file(l, path, cfg, SP, ES, G, report):
                             and not any(whole(e, f'{p0} {m.group(1)}') for p0 in toks(pre)[-1:] for e in [c['es'], *c['forms'], lt]):
                         R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā portugāļu vārds — ar terminu („a preposição de”, „o pronome se”): …{t[max(0, m.start() - 25):m.end() + 5]}…')
                 for m in re.finditer(r'(?<![^\W\d_])(?:construção|expressão|verbo|palavra|preposição|conjunção|pronome|substantivo|adjetivo|forma|artigo|advérbio) ([A-ZÁÉÍÓÚÑ][a-záéíóúñü]*)(?= )', t):
+                    if m.group(1).lower() in S: R('W', f'{k}: spāņu vārds aiz termina ar lielo burtu „{m.group()}” (mazais)')
+                if '“' in re.sub(r'«[^»]*»', '', t): R('W', f'{k}: “…” ārpus «…» (jābūt «…»): {t[:70]}')
+            if cfg.get('itv2'):  # it: tuva spāņu valodai — neiztulkoti spāņu vārdi, artikuli, saplūšanas, uzruna
+                pure = k.startswith('examples') or k.endswith('.example') or k.endswith('.meaning') or k == 'translation'
+                tq = re.sub(r'«[^»]*»|\([^)]*\)', ' ', t)
+                itw = lambda w: w.lower() not in S and not (ES(w) and not SP(w)) and SP(w)  # drošs itāļu vārds (ne spāņu citāts)
+                if pure and (sw := [w for w in toks(tq) if w[:1].islower() and "'" not in w and (not SP(w) or w in IT_ES_ONLY) and (ES(w) or w.lower() in S)]):
+                    R('W', f'{k}: spāņu (ne itāļu) vārds itāļu tekstā {sw}: {t[:80]}')
+                es_src = c['examples'][int(k[9])]['es'] if k.startswith('examples') else es_part(c['comparison'][int(k[11])]['example'])[0] if k.endswith('.example') else ''
+                if re.search(r'(?<![^\W\d_])(?:voy|vas|va|vamos|vais|van) a [^\W\d_]+r(?:me|te|se|nos|os|lo|la|los|las|le|les)?(?![^\W\d_])', es_src, re.I) \
+                        and (m := re.search(r'(?<![^\W\d_])(?:vado|vai|va|andiamo|andate|vanno) (?:a|ad) [^\W\d_]+(?:are|ere|ire|rre|rmi|rti|rsi|rci|rvi|rlo|rla|rli|rle)(?![^\W\d_])', t, re.I)):
+                    R('W', f'{k}: ir a + infinitivo → „{m.group()}” der tikai, ja kāds tiešām dodas; citādi futuro / presente / stare per: {t[:80]}')
+                if not pure and (m := re.search(r'(?:^|[.;:!?—] )(?:Non (?:confondi|usi|usa|dici|dica|dite|dimentica|dimentichi|scrivi|scriva|metti|traduci|confonda|confondete|usate)|Ricordi|Ricordate|Ricordatevi|Si ricordi|Usi|Usate|Noti|Notate|Dica|Dite|Scriva|Scrivete|Faccia attenzione|Fate attenzione|Tenga presente)(?![^\W\d_])', t)):
+                    R('W', f'{k}: uzruna „tu” (Ricorda, Usa, Di\'; noliegums ar nenoteiksmi: Non confondere, Non dire): „{m.group()}”')
+                V = 'aeiouàèéìòùAEIOUÀÈÉÌÒÙ'
+                IMP = r'(?:s[^aeiouàèéìòùh\W\d_]|z|gn|ps|pn|x|y)'  # s + līdzskanis, z, gn, ps …
+                for m in re.finditer(r"(?i)(?<![^\W\d_'])(il|un|del|al|dal|nel|sul|quel|bel|i|dei|ai|dai|nei|sui|quei|bei|lo|uno|dello|allo|dallo|nello|sullo|quello|gli|degli|agli|dagli|negli|sugli|quegli|begli|una|la|della|alla|dalla|nella|sulla|quella) ([^\W\d_]+)", t):
+                    a, w = m.group(1).lower(), m.group(2); lw = w.lower()
+                    if not SP(w) or len(w) < 3 or not pure and (lw in S or ES(w)) or a == 'la' and not pure or w[:1].isupper() and ES(w): continue
+                    vow, imp = lw[0] in V or lw[0] == 'h', bool(re.match(IMP, lw))
+                    bad = None
+                    if a in ('il', 'del', 'al', 'dal', 'nel', 'sul', 'quel', 'bel') and (vow or imp): bad = "lo / l'"
+                    elif a == 'un' and imp: bad = 'uno'
+                    elif a in ('i', 'dei', 'ai', 'dai', 'nei', 'sui', 'quei', 'bei') and (vow or imp): bad = 'gli / degli / quegli'
+                    elif a in ('uno', 'dello', 'allo', 'dallo', 'nello', 'sullo') and not (imp or lw[0] in 'ij' or lw in ('sci', 'scià', 'pneumatico')) and not re.match(r'sc', lw) and lw not in ('più', 'dei', 'degli', 'delle', 'che', 'non', 'per', 'con', 'solo', 'stesso', 'dopo', 'meno', 'alla', 'dalla', 'accanto', 'sopra', 'sotto', 'contro', 'dietro', 'nuovo', 'vicino'): bad = 'un / il'
+                    elif a in ('gli', 'degli', 'agli', 'dagli', 'negli', 'sugli', 'quegli', 'begli') and a != 'gli' and not (vow or imp or lw == 'dei' or re.match(r'sc', lw)): bad = 'i / dei / quei'
+                    elif a in ('una', 'la', 'della', 'alla', 'dalla', 'nella', 'sulla', 'quella') and lw[0] in 'aeiouàèé' and not re.match(r'i[aeou]|u[aeio]', lw): bad = "un' / l' / dell'"
+                    if bad: R('W', f'{k}: artikuls „{m.group()}” (jābūt {bad})')
+                if pure and (sw := re.findall(r"(?<![^\W\d_'])(?:di|da|in|su|a) (?:(?:il|lo|la|i|gli|le)(?= [^\W\d_])|l'(?=[^\W\d_]))", tq)):
+                    R('W', f'{k}: trūkst saplūšanas (del, al, nel, sulla, dall\') {sw}')
+                for m in re.finditer(r'(?<![^\W\d_])([Ee]d|[Aa]d) ([^\W\d_]+)', t):
+                    if m.group(2)[0].lower() not in {'ed': 'eèé', 'ad': 'aàh'}[m.group(1).lower()] and m.group(2) not in ('esempio', 'eccezione', 'ogni', 'essere', 'esso', 'essa', 'essi', 'ora', 'oggi') and m.group(2).lower() not in S:
+                        R('W', f'{k}: „{m.group()}” — d eufonica tikai pirms tā paša patskaņa (Crusca): „{m.group(1)[0]} {m.group(2)}”')
+                if re.search(r"[^\W\d_]' [^\W\d_]", re.sub(r"(?<![^\W\d_])(?:po|[Dd]i|[Ff]a|[Dd]a|[Vv]a|[Ss]ta|mo)' ", '', t)): R('W', f'{k}: atstarpe aiz apostrofa: {t[:70]}')
+                for m in re.finditer(r'(?<![^\W\d_])(a|o|e|se|si|la|lo|le|un|una|mi|con|come|da|di)(?=[.,;:)])', '' if pure else t):
+                    pre = t[max(0, m.start() - 45):m.start()]
+                    if not pre.endswith('«') and not re.search(r'preposi|pronom|articol|parol|letter|form|congiun|desinen|termina|partic|sillab|suon|vocal|grupp|suffis|prefis|verb|\+|[\-–—/]\s*$', pre, re.I) \
+                            and not any(whole(e, f'{p0} {m.group(1)}') for p0 in toks(pre)[-1:] for e in [c['es'], *c['forms'], lt]):
+                        R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā itāļu vārds — ar terminu („la preposizione a”, „il pronome se”): …{t[max(0, m.start() - 25):m.end() + 5]}…')
+                for m in re.finditer(r'(?<![^\W\d_])(?:costruzione|espressione|verbo|parola|preposizione|congiunzione|pronome|sostantivo|aggettivo|forma|articolo|avverbio) ([A-ZÁÉÍÓÚÑ][a-záéíóúñü]*)(?= )', t):
                     if m.group(1).lower() in S: R('W', f'{k}: spāņu vārds aiz termina ar lielo burtu „{m.group()}” (mazais)')
                 if '“' in re.sub(r'«[^»]*»', '', t): R('W', f'{k}: “…” ārpus «…» (jābūt «…»): {t[:70]}')
             if cfg.get('svsuf'):  # sv: zviedru galotne/artikuls/ģenitīvs pie spāņu vārda („sers”, „ser-et”, „ser:s” ✗ → „verbet ser”, „formerna av verbet ser”)
@@ -1119,7 +1193,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
             if rules in (None, {}): return
             if not isinstance(rules, dict): R('E', f'{where}: akcenti nav objekts'); return
             tc_ = text
-            if cfg.get('ptv2'):  # violetais „«programa»” sedz portugāļu vārdu — zilais „programa” to neiekrāso (fin_pt/homograph_pt.py)
+            if cfg.get('ptv2') or cfg.get('itv2'):  # violetais „«programa»” sedz portugāļu vārdu — zilais „programa” to neiekrāso (fin_pt/homograph_pt.py, fin_it/homograph_it.py)
                 for x in rules.get('purple', []) or []:
                     if '«' in str(x): tc_ = tc_.replace(x, ' ')
             for col, terms in rules.items():
@@ -1189,7 +1263,7 @@ def main():
     es_ok = {w.strip() for w in open(os.path.join(HERE, 'check_cards_ok.txt'), encoding='utf-8')} \
         if os.path.exists(os.path.join(HERE, 'check_cards_ok.txt')) else set()
     SP = Spell(cfg['hun'], ok, cyr=SCRIPT_RE.get(cfg.get('script'))); ES = Spell(ES_HUN, es_ok); G = glosses(l)
-    SP.circ = cfg.get('circ', False)
+    SP.circ = cfg.get('circ', False); SP.elis = cfg.get('elis', False)
     cnt = Counter(); flagged = set(); allc = []
     def report(kind, path, cid, msg):
         cnt[kind] += 1; flagged.add(cid)
