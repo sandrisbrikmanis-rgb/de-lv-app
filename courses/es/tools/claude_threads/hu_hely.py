@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""hu_hely.py 'könyves bolt' szó … — helyesiras.mta.hu no čaulas (tīkls; taupīgi, tikai šaubām). Vairāki vārdi ar atstarpi → „Külön vagy egybe?” (kopā / ar defisi / atsevišķi); viens vārds → „Helyes-e így?”."""
+"""hu_hely.py 'könyves bolt' szó … — helyesiras.mta.hu no čaulas (tīkls; taupīgi, tikai šaubām). Vairāki vārdi ar atstarpi → „Külön vagy egybe?” (kopā / ar defisi / atsevišķi); viens vārds → „Helyes-e így?”.
+Uzmanību: „helyes” saliktenim nozīmē tikai pareizu rakstību — pieņem arī izdomātus (naptárszék)."""
 import html, re, sys, urllib.parse, urllib.request
 for q in sys.argv[1:]:
     p = 'kulegy' if ' ' in q else 'suggest'
