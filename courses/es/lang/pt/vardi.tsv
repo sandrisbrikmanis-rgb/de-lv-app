@@ -103,7 +103,7 @@ a2:217	A2	Beginn	el inicio	início • começo	DE
 a1:172	A1	fahren	ir en un vehículo	ir (num veículo) • viajar	LAB
 a2:1381	A2	steuern	conducir	conduzir • pilotar	DE
 a1:310	A1	kennen	conocer	conhecer	DE
-a1:749	A1	kriegen	conseguir	receber	DE
+a1:749	A1	kriegen	conseguir	conseguir • obter	LAB
 b1:375	B1	beschaffen	procurar	arranjar • tentar	LAB
 b1:389	B1	besorgen	proveerse de	abastecer-se de • prover-se de	LAB
 b2:2627	B2	auftreiben	dar con	encontrar • dar com	LAB
@@ -2472,7 +2472,7 @@ b1:57	B1	Abiturient	el/la bachiller	finalista do secundário	DE
 b1:58	B1	Abkürzung	la abreviatura	abreviatura	DE
 b1:62	B1	ablenken	distraer	distrair	DE
 b1:65	B1	Ablösung	la sustitución	substituição • troca	DE
-b1:69	B1	abreißen	demoler	demolir • arrancar	DE
+b1:69	B1	abreißen	demoler	demolir	LAB
 b1:70	B1	Absatz	el párrafo	parágrafo	DE
 a2:1035	A2	Ofen	la estufa	salamandra • aquecedor	LAB
 a2:183	A2	Backofen	el horno	forno	DE
@@ -2491,7 +2491,7 @@ a2:1141	A2	Reich	el imperio • el reino	império • reino	DE
 b2:1513	B2	Reich	el imperio • el Estado	império • reino	DE
 a2:1139	A2	Regenmantel	el impermeable	gabardina • impermeável	DE
 b1:3197	B1	wasserdicht	estanco	impermeável • à prova de água	DE
-a2:108	A2	aufdrängen	imponer	impor-se	DE
+a2:108	A2	aufdrängen	imponer	impor	LAB
 b2:486	B2	durchsetzen	hacer valer	fazer valer • impor	LAB
 a2:1324	A2	sogar	incluso	até • mesmo	DE
 a2:553	A2	gar	en absoluto	de todo	DE
@@ -3135,7 +3135,7 @@ b1:666	B1	Eindruck	la impresión	impressão	DE
 b1:668	B1	einerseits	por un lado	por um lado	DE
 b1:669	B1	Einfahrt	el acceso de vehículos	acesso para veículos • entrada	LAB
 b1:670	B1	einfallen	ocurrirse	vir à cabeça • ocorrer	DE
-b1:671	B1	einfarbig	monocromo	liso • de uma só cor	DE
+b1:671	B1	einfarbig	monocromo	monocromático • de uma só cor	LAB
 b1:672	B1	Einfluss	la influencia	influência	DE
 b1:676	B1	sich eingewöhnen	acostumbrarse	habituar-se • adaptar-se	DE
 b1:680	B1	Längeneinheit	la unidad de longitud	unidade de comprimento	DE
@@ -3540,7 +3540,7 @@ c1:508	C1	Vergünstigung	la ventaja • el privilegio	vantagem • privilégio	L
 b1:1044	B1	Geldschein	el billete de banco	nota (de banco)	LAB
 b1:1539	B1	Klotz	el taco	taco • cavilha	LAB
 b1:465	B1	Block	el bloque	bloco	DE
-b1:2681	B1	sperren	bloquear	bloquear • fechar	DE
+b1:2681	B1	sperren	bloquear	bloquear • obstruir	LAB
 b1:466	B1	blockieren	obstruir	obstruir • bloquear	LAB
 b1:3530	B1	Kloß	la bola de masa	bolinho de massa	DE
 b1:1797	B1	Los	el billete • la suerte	bilhete de lotaria	DE
@@ -4226,7 +4226,7 @@ b1:1530	B1	kleinmütig	pusilánime	pusilânime • desanimado	DE
 b1:1935	B1	mutlos	desanimado	desanimado • desalentado	DE
 b1:1946	B1	nachlässig	descuidado	descuidado • desleixado	DE
 b2:1247	B2	liederlich	negligente	desleixado • descuidado	DE
-b1:756	B1	entlassen	despedir	despedir • libertar	DE
+b1:756	B1	entlassen	despedir	despedir	LAB
 c1:500	C1	verabschieden	despedir • aprobar	despedir-se • aprovar	DE
 b1:3392	B1	aufwachen	despertarse	acordar	DE
 b1:2654	B1	sorglos	despreocupado	despreocupado	DE
@@ -4416,7 +4416,7 @@ b1:3172	B1	Wache	la guardia	guarda • sentinela	DE
 b1:1062	B1	Genre	el género	género	DE
 b1:1086	B1	Geschlecht	el sexo	sexo • género	DE
 b2:873	B2	Gattung	la especie • la clase	género • espécie	DE
-b1:1583	B1	Können	la habilidad	saber • competência	DE
+b1:1583	B1	Können	la habilidad	habilidade • competência	LAB
 b1:888	B1	Fertigkeit	la destreza	habilidade • destreza	DE
 b1:2640	B1	soeben	ahora mismo	agora mesmo • há pouco	DE
 b1:1724	B1	lärmen	hacer ruido	fazer barulho	DE
@@ -4600,7 +4600,7 @@ b1:1937	B1	Muttermal	el lunar	sinal de nascença	DE
 b1:1938	B1	Nabel	el ombligo	umbigo	DE
 b1:1940	B1	nachdem	después de que	depois de	DE
 b1:1941	B1	Nachfolger	el sucesor	sucessor	DE
-b1:1942	B1	Nachfrage	la demanda	procura • pedido de informação	DE
+b1:1942	B1	Nachfrage	la demanda	procura • ação judicial	LAB
 b1:1943	B1	nachgeben	ceder	ceder	DE
 b1:1944	B1	nachholen	recuperar lo perdido	recuperar • pôr em dia	DE
 b1:1945	B1	Nachkomme	el/la descendiente	descendente	DE
@@ -4659,7 +4659,7 @@ b1:2029	B1	Operation	la operación	operação	DE
 b1:2030	B1	Operette	la opereta	opereta	DE
 b1:2031	B1	Opernglas	los gemelos de teatro	binóculo de teatro	DE
 b1:2032	B1	Opernhaus	el teatro de ópera	teatro de ópera • ópera	DE
-b1:2033	B1	Opfer	la víctima	vítima • sacrifício	DE
+b1:2033	B1	Opfer	la víctima	vítima	LAB
 b1:2035	B1	Orchester	la orquesta	orquestra	DE
 b1:2038	B1	Organisation	la organización	organização	DE
 b1:2039	B1	Organismus	el organismo	organismo	DE
@@ -5324,7 +5324,7 @@ b1:3420	B1	Besprechung	la reunión	reunião	DE
 b1:2305	B1	Rhythmus	el ritmo	ritmo	DE
 b1:1621	B1	kraus	ensortijado	encaracolado • crespo	LAB
 b1:1791	B1	lockig	rizado	encaracolado	DE
-b1:587	B1	Diebstahl	el hurto	roubo • furto	DE
+b1:587	B1	Diebstahl	el hurto	furto	LAB
 b2:2133	B2	Raub	el robo	roubo	DE
 b1:2464	B1	Schließfach	la taquilla	cacifo	DE
 b1:2466	B1	schlingen	entrelazar	entrelaçar	LAB
@@ -5336,7 +5336,7 @@ b1:2472	B1	Schluckauf	el hipo	soluços	DE
 b1:2473	B1	schlummern	dormitar	dormitar	DE
 b1:2474	B1	schlüpfen	escurrirse	escapulir-se • deslizar	DE
 b1:2475	B1	Schmalz	la manteca	banha	DE
-b1:2477	B1	schmelzen	derretirse	derreter • fundir	DE
+b1:2477	B1	schmelzen	derretirse	derreter-se • derreter	LAB
 b1:2480	B1	schmerzlos	indoloro	indolor	DE
 b1:2481	B1	Schmied	el herrero	ferreiro	DE
 b1:2482	B1	schmieden	forjar	forjar	DE
@@ -5384,7 +5384,7 @@ b1:2541	B1	Schwalbe	la golondrina	andorinha	DE
 b1:2542	B1	Schwan	el cisne	cisne	DE
 b1:2543	B1	Schwangerschaft	el embarazo	gravidez	DE
 b1:2544	B1	Schwangerschaftstest	la prueba de embarazo	teste de gravidez	DE
-b1:2545	B1	schwanken	fluctuar	oscilar • vacilar	DE
+b1:2545	B1	schwanken	fluctuar	oscilar • flutuar	LAB
 b1:2547	B1	schwarzfahren	viajar sin billete	viajar sem bilhete	DE
 b1:2549	B1	schweben	flotar	pairar • flutuar	DE
 b1:2550	B1	Schwefel	el azufre	enxofre	DE
@@ -6530,7 +6530,7 @@ b2:98	B2	sich aufdrängen	importunar	impor-se	DE
 b2:100	B2	Aufschluss	la explicación • la información	esclarecimento • informação	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	doença ocular	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	sentido das proporções	LAB
-b2:103	B2	Äußerlichkeit	la afectación	aparência exterior • superficialidade	DE
+b2:103	B2	Äußerlichkeit	la afectación	afetação • artificialidade	LAB
 b2:104	B2	Äußerung	el enunciado • la expresión	enunciado • expressão	LAB
 b2:106	B2	aussichtslos	sin perspectivas	sem perspetivas • sem esperança	LAB
 b2:107	B2	ausspannen	desenganchar • relajarse	desatrelar • descontrair-se	LAB
@@ -6737,7 +6737,7 @@ b2:346	B2	Dampfheizung	la calefacción de vapor	aquecimento a vapor	DE
 b2:350	B2	Darlehen	el préstamo	empréstimo	DE
 b2:351	B2	Darm	el intestino	intestino	DE
 b2:352	B2	Darminfektion	la infección intestinal	infeção intestinal	DE
-b2:355	B2	dasjenige	aquello	aquele	DE
+b2:355	B2	dasjenige	aquello	aquilo	LAB
 b2:357	B2	Datenspeicher	la memoria de datos	memória de dados	DE
 b2:358	B2	Datenträger	el soporte de datos	suporte de dados	LAB
 b2:359	B2	Dattel	el dátil	tâmara	DE
