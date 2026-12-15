@@ -257,6 +257,26 @@ LANG = {
                         r"|[Ww]at denk je van|[Hh]et ligt aan (?:jou|je|jullie|u)|nieuwe orde|jong-zijn"  # c1, c3, c4: kalki/ģermānismi
                         r"|[Ii]ndicatief|[Ss]ubjunctief|[Cc]onjunctief|[Gg]erundium|[Kk]lemtoonteken|[Ss]ubstantie(?:f|ven)|[Aa]djectie(?:f|ven)"
                         r"|(?:was|wast|kleed|kleedt|scheer|scheert|verander|verandert) (?:me|je|zich)zelf|(?:zich|je|me)zelf (?:wassen|aankleden|scheren|veranderen|neerzetten|gaan zitten|aan te kleden|te wassen|te scheren|te veranderen))(?![^\W\d_])"),
+    # is: islandiešu (íslenskar ritreglur 2016/2018, BÍN — tools/claude_threads/bin_ord.py; kā data/is): „Aðalatriðið:” + mazais burts (450×), „Myndir:” (161×), pēdiņas „…“ (585×),
+    # iekšējās ‚…‘; usted → þú (usted-kartītēs þér); NAV komata pēc palīgteikuma un pirms að/ef/þegar/en (ritreglur § 21). isv2 — galotne pie spāņu vārda → E; kails spāņu en/sé/las …, V2, ekki, komati → W.
+    'is': dict(hun='bin:' + CACHE + '/is/is_IS', main='Aðalatriðið:', quotes='„“‚‘', letters='öÖ', isv2=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]ettnesk\w*|Lettland\w*|Lett(?:i|a|ar|um|inn|ann|anum|ans|arnir))(?![^\W\d_])', strip=r'(að)', badquotes='”«»"›‹',
+               main_lower=True, script='lat',
+               foreign='äåøßõãčšžćđěřůąęłśźżńľĺŕťďňîûâêôëïçœàèìòùÄÅØÕÃČŠŽĆĐĚŘŮĄĘŁŚŹŻŃ',
+               blue_e={'en', 'sé', 'él', 'las', 'ver', 'tal', 'son', 'sin', 'les', 'el', 'al', 'un', 'nota', 'gata', 'sala', 'var', 'mar', 'ha', 'sal', 'par'},  # islandiešu vārdi: zilais tos iekrāsotu → E
+               badwords=r"(?<![^\W\d_])(?:(?<=[a-záéíóúýþæöð,] )(?:Spænsk\w*|Íslensk\w*|Ensk\w*|Þýsk\w*|Frönsk\w*|Fransk\w*|Lettnesk\w*|Ítalsk\w*|Evrópsk\w*|Mánudag\w*|Þriðjudag\w*|Miðvikudag\w*|Fimmtudag\w*|Föstudag\w*|Laugardag\w*|Sunnudag\w*"
+                        r"|Janúar|Febrúar|Mars|Apríl|Maí|Júní|Júlí|Ágúst|September|Október|Nóvember|Desember)"  # mazais burts
+                        r"|spánverj\w*|íslending\w*|þjóðverj\w*|englending\w*|norðm(?:aður|enn|ann)|ítal(?:i|ir)|portúgal(?:i|ir)"  # lielais burts
+                        r"|[Aa]fhverju|[Ee]insog|[Aa]llskonar|[Aa]llstaðar|[Aa]llsstaðar|[Aa]nnars?staðar|[Ee]inhvers?staðar|[Ss]emsagt|[Ss]vosem|[Úú]taf|[Uu]ppá|[Ii]nná|[Íí]nní|[Ii]nní|[Aa]fþví|[Tt]ilað|[Ee]inhverntíman?n?|[Ee]nnþá|[Ff]yrirfram"
+                        r"|[Hh]insvegar|[Aa]nnarsvegar|[Ee]inusinni|[Þþ]essvegna|[Hh]versvegna|[Íí]kring|[Íí]dag|[Íí]gær|[Áá]morgun|[Ee]itthver\w*|[Ee]ikkað|[Bb]áðumegin|[Vv]erzl\w*|[Vv]itlaus(?=x)"  # saliktā rakstība (ritreglur 2.5–2.7)
+                        r"|(?:[Mm]ér|[Þþ]ér|[Ss]ér|[Hh]onum|[Hh]enni|[Þþ]eim) (?:langar|langaði|vantar|vantaði|dreymir|dreymdi|grunar|grunaði|minnir|minnti)(?! á(?![^\W\d_]))"  # þágufallssýki
+                        r"|(?:[Mm]ig|[Þþ]ig|[Hh]ana) (?:finnst|fannst|líður|líkar|líkaði|sýnist|leiðist)|(?:[Mm]ig|[Mm]ér|[Þþ]ig|[Þþ]ér|[Hh]ana|[Hh]onum|[Hh]enni|[Þþ]eim) (?:hlakk\w+|kvíð\w+)"
+                        r"|[Ff]yrir [^\W\d_]+ (?:árum|dögum|vikum|mánuðum|tímum|mínútum) síðan|[Ee]f (?:ég|þú|hann|hún|það|við|þið|þeir|þær|þau|maður) (?:myndi\w*|mundi\w*)"
+                        r"|(?:er|ert|erum|eruð|eru|var|varst|vorum|voru) (?:ekki )?að (?:skilja|vita|elska|þekkja|heita|kosta|vilja|trúa|halda að|vonast|sitja|standa|liggja|eiga heima|búa(?= (?:í|á|hér|þar|með)(?![^\W\d_])))"  # vera að + stāvokļa verbs
+                        r"|[Hh]vorn annan|[Hh]vern annan|[Ss]ke|[Ss]keð\w*|[Ss]keður|[Óó]kei|[Ss]jens\w*|[Íí] samt(?:ali|ölum|ölunum|alinu)|[Íí] samræðum"
+                        r"|[Gg]et (?:ekki )?(?:koma|fara|gera|sjá|vera|hafa|segja|tala|hjálpa|skilja|borða|sofa)|(?:[Ee]ins og )?byggt eins og|þvo (?:sjálf\w+ sér|sér sjálf\w+)|[Aa]ð ekki [^\W\d_]+(?:ir|ar|ur)|[Kk]lukkan hálf (?:eitt og|tvö og)"
+                        r"|[^\W\d_]+, (?:en|heldur)(?= )|[^\W\d_]+, (?:ef|þegar|af því að|því að|hvort|þó að|þótt|áður en|eftir að|svo að|til þess að|nema)(?= )"  # komats pirms saikļa (ritreglur § 21)
+                        r"|[^\W\d_]+, að(?= (?:ég|þú|hann|hún|það|við|þið|þeir|þær|þau|maður)(?![^\W\d_])))(?![^\W\d_])"),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -308,7 +328,21 @@ class _Voikko:
         return len(p) > 1 and bool(self.v.spell(p[-1]))
 
 
+class _Bin:
+    """is: BÍN (pip install islenska; bez tīkla) + Hunspell is_IS. Vārds der, ja forma ir BÍN, to pieņem Hunspell vai BÍN saliktenis ar daļām ≥ 3 burti."""
+    def __init__(self, path):
+        from islenska import Bin
+        from spylls.hunspell import Dictionary
+        self.b = Bin(); self.h = Dictionary.from_files(path)
+    def lookup(self, w):
+        _, m = self.b.lookup(w)
+        if any('-' not in x.ord for x in m) or self.h.lookup(w): return True
+        return any(all(len(q) > 2 for q in x.bmynd.split('-')) and x.bmynd.count('-') <= 2 for x in m)
+
+
 def load_dict(path):
+    if path.startswith('bin:'):
+        return _Bin(path.split(':', 1)[1])
     if path.startswith('voikko:'):
         return _Voikko(path.split(':', 1)[1])
     from spylls.hunspell import Dictionary
@@ -629,6 +663,43 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 if re.search(r"[^\W\d_]’[^\W\d_]|(?:^|\s)[’‘][snt]\s", t): R('W', f"{k}: apostrofs jābūt ' (foto's, 's ochtends): {t[:70]}")
                 if '‘' in re.sub(r'“[^”]*”', '', t): R('W', f'{k}: ‘…’ ārpus “…” (jābūt “…”): {t[:70]}')
                 if re.search(r"(?:^|[\s(])'(?![snt]\s)[^']{1,60}'(?![^\W\d_])", t): R('W', f"{k}: '…' kā pēdiņas (jābūt “…”): {t[:70]}")
+            if cfg.get('isv2'):  # is: galotne/artikuls pie spāņu vārda, kails spāņu en/sé/las…, V2, ekki palīgteikumā, perfekts + pagātnes laiks, komats pēc palīgteikuma
+                ISUF = ('unum', 'inum', 'unni', 'inni', 'unnar', 'innar', 'anna', 'inn', 'ið', 'inu', 'ins', 'ina', 'una', 'num', 'nni', 'ur', 'ar', 'ir', 'um', 'ið', 'in', 'nu', 's')
+                for m in re.finditer(r"(?<![^\W\d_\-])([^\W\d_]+)(['’\-])([a-záéíóúýþæöð]+)(?![^\W\d_])", t):
+                    b, sep, suf = m.groups()
+                    if not (b[:1].islower() and b.lower() in S and len(b) > 1 and b.lower() not in GR_LETTERS) or m.group() in lt: continue
+                    if sep != '-' or suf in ISUF: R('E', f'{k}: islandiešu galotne pie spāņu vārda „{m.group()}” (vajag: „sögnin {b}”, „orðið {b}”)')
+                    elif not (ES(suf) or suf in S): R('W', f'{k}: saliktenis ar spāņu vārdu „{m.group()}” — raksti „sögnin {b}”, „orðið {b}”')
+                for w in toks(t):
+                    if len(w) > 3 and w[:1].islower() and w.lower() not in S and not ES(w) and not SP(w) and w not in set(toks(lt)):
+                        for suf in ISUF:
+                            if w.endswith(suf) and len(w) - len(suf) > 1 and w[:-len(suf)] in S and w[:-len(suf)] not in GR_LETTERS:
+                                R('E', f'{k}: islandiešu galotne pie spāņu vārda „{w}” = {w[:-len(suf)]} + -{suf} (vajag: „sögnin …”, „orðið …”)'); break
+                if not k.startswith('examples') and not k.endswith('.example'):
+                    BARE = r'(en|sé|él|las|los|son|sin|tal|ver|les|el|al|a|o|y|e|u|de|se|si|la|lo|le|me|te|no|mi|un|ha|he|da|es)'
+                    for m in re.finditer(r'^Aðalatriðið:\s+' + BARE + r'\s+([^\W\d_]+|—|–)', t):
+                        if m.group(1) in S and m.group(2).lower() not in S and not ES(m.group(2)):
+                            R('W', f'{k}: kails spāņu „{m.group(1)}” aiz „Aðalatriðið:” — „Aðalatriðið: forsetningin/fornafnið/orðið {m.group(1)} …”')
+                    for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Mm]eð|[Ee]ftir|[Áá] undan|[Áá]n|[Aa]f|[Ff]rá|[Tt]il|[Ee]kki|[Ee]n|[Ss]em|[Oo]g|[Ee]ða|[Íí]|[Áá]|[Uu]m|[Vv]ið|[Ff]yrir)\s+|\()' + BARE + r'(?=[.:,;)!?]|\s[—–(]|\s(?:eða|og|en)\s|$)', t):
+                        if m.group(1) in S and m.group() not in lt:
+                            R('W', f'{k}: kails spāņu „{m.group(1)}” — „forsetningin {m.group(1)}”, „fornafnið {m.group(1)}”, „greinirinn {m.group(1)}” pareizā locījumā: …{t[max(0, m.start() - 20):m.end() + 5]}…')
+                    for m in re.finditer(r'(?<![^\W\d_])(?:maður|þú)\s+(?:[^\W\d_]+\s+){0,2}með\s+([a-záéíóúüñ]+)(?![^\W\d_])', t):
+                        if m.group(1) in S and not SP(m.group(1)):
+                            R('W', f'{k}: iespējams kalks „… maður með {m.group(1)}” — „Um X er notað {m.group(1)}” / „X er {m.group(1)} á spænsku”: …{t[max(0, m.start() - 30):m.end()]}…')
+                PN = r'(?:ég|þú|hann|hún|við|þið|þau|þeir|þær|það|maður)'
+                for m in re.finditer(r'(?:^|[.!?“]\s+|:\s+)((?:Í gær|Í dag|Á morgun|Í kvöld|Í fyrradag|Núna|Oft|Þess vegna|Stundum|Alltaf|Aldrei|Í fyrra|Bráðum|Hér|Hérna|Þar|Því miður|Skyndilega|Loksins|Seinna|Vonandi|Venjulega|Yfirleitt|Á hverjum degi|Um helgina|Á sumrin|Á veturna)\s+' + PN + r'\s+[a-záéíóúýþæöð]+)', t):
+                    R('W', f'{k}: V2 — pēc apstākļa teikuma sākumā vajag inversiju („Í gær fór ég”): „{m.group(1)}”')
+                for m in re.finditer(r'(?<![^\W\d_])(?:að|sem|ef|þegar|hvort|þótt|meðan) (?:' + PN + r' )ekki (?!einu|bara|aðeins|heldur|lengur|alltaf|enn|neitt|síst)[a-záéíóúýþæöð]+', t):
+                    R('W', f'{k}: „ekki” palīgteikumā stāv AIZ darbības vārda („af því að hann kemur ekki”): „{m.group()}”')
+                PAST = r'(?:í gær|í gærkvöldi|í fyrradag|í fyrra|í fyrrasumar|í síðustu viku|í síðasta mánuði|árið \d{4}|[Ff]yrir [^\W\d_]+ (?:árum|dögum|vikum|mánuðum|klukkutímum))'
+                if re.search(r'(?<![^\W\d_])(?:hef|hefur|höfum|hafið|hafa)(?![^\W\d_])[^.!?;„]{0,45}(?<![^\W\d_])(?<!síðan )' + PAST + r'(?![^\W\d_])', t) \
+                        or re.search(r'(?:Í gær|Í fyrradag|Í fyrra|Í síðustu viku)\s+(?:hef|hefur|höfum|hafa)\s', t):
+                    R('W', f'{k}: hef/hefur + noteikts pagātnes laiks — islandiski þátíð („Í gær skrifaði ég”): {t[:80]}')
+                for m in re.finditer(r'(?:^|[.!?“:]\s+)(?:Ef|Þegar|Þótt|Þó að|Áður en|Eftir að|Um leið og|Meðan|Á meðan|Af því að|Þar sem|Síðan) (?:' + PN + r'|[A-ZÞÁÉÍÓÚÝÆÖ][^\W\d_]+|[^\W\d_]+(?:inn|in|ið|nar|nir)) [^,.!?;:—–„]{2,70}, ', t):
+                    R('W', f'{k}: lieks komats pēc palīgteikuma (ritreglur § 21: „Þegar veðrið er gott líður mér vel”): {m.group()[:70]}')
+                if re.search(r'“[^\s.,;:!?)—–“‘\]]|(?:^|[\s(])“[^\W\d_]', t): R('W', f'{k}: atverošās pēdiņas jābūt „ (…“ tikai beigās): {t[:70]}')
+                if '‚' in re.sub(r'„[^“]*“', '', t): R('W', f'{k}: ‚…‘ ārpus „…“ (jābūt „…“): {t[:70]}')
+                if re.search(r"(?:^|[\s(])'[^']{1,60}'(?![^\W\d_])", t): R('W', f"{k}: '…' kā pēdiņas (jābūt „…“): {t[:70]}")
             if cfg.get('svsuf'):  # sv: V2 — pēc teikuma sākumā stāvoša apstākļa vajag inversiju („I går såg jag”, ne „I går jag såg”); perfekt + noteikts pagātnes laiks
                 for m in re.finditer(r'(?:^|[.!?»”]\s+|:\s+)((?:I går|I dag|I morgon|I kväll|I förrgår|Nu|Ofta|Därför|Ibland|Alltid|Aldrig|Efter det|Förra året|Förra veckan|I fjol|Snart|Redan|Här|Där|Tyvärr|Kanske|Plötsligt|Till slut|Först|Senare)\s+(?:jag|du|han|hon|vi|ni|de|det|man|den)\s+[a-zåäö]+)', t):
                     R('W', f'{k}: V2 — pēc apstākļa teikuma sākumā vajag inversiju („I går såg jag”): „{m.group(1)}”')
@@ -674,7 +745,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         nes = [w for w in tw if w.lower() not in S and not ES(w)]
                         if nes: R('E', f'{where}.{col}: „{term}” nav spāņu ({nes})')
                         elif term.lower() in cfg.get('blue_e', ()) and src is not None and nwhole(text, term) > nwhole(src, term):
-                            R('E', f'{where}.{col}: „{term}” iekrāso {l} palīgvārdu — izņem no zilā (fin_nl/blue_nl.py) vai liec garāku spāņu virkni („{term} casa”)')
+                            R('E', f'{where}.{col}: „{term}” iekrāso {l} palīgvārdu — izņem no zilā (fin_{l}/blue_{l}.py) vai liec garāku spāņu virkni („{term} casa”)')
                         elif all(SP(w) for w in tw) and src is not None and nwhole(text, term) > nwhole(src, term):
                             R('W', f'{where}.{col}: „{term}” ir arī {l} vārds un tekstā ir biežāk nekā LV — vai neiekrāso {l} vārdu?')
                     if col == 'purple':
