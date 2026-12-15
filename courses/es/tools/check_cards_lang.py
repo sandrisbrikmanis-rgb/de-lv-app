@@ -880,6 +880,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         an = EO.look(m.group(2))
                         if any(a[2] == 'ma' for a in an) and (m.group(3).lower() in S or ES(m.group(3)) and not SP(m.group(3))):
                             R('W', f'{k}: ma-tegevusnimi teikuma priekšmetā — pēdiņās („Ostlema minema“ on …): …{m.group()}…')
+                    if m := re.search(r'(?<![^\W\d_])(?:[Ii]nimese|[Ii]siku|[Ss]õiduki|[Ll]ooma|[Kk]oha) ees(?![^\W\d_])[^.;:]{0,60}eessõna', t): R('W', f'{k}: „{m.group()}” — divdomīgi (= cilvēka priekšā): „Inimest tähistava sihitise ees …” / „Kellega …, näitab eessõna …”')
                     if m := re.search(r'(?:^|[.!?] )Väga ebareeglipära\w+:', t): R('W', f'{k}: aprauts teikums „{m.group().strip()}” → „Tegusõna on väga ebareeglipärane:”')
                 if re.search(r'“[^\s.,;:!?)—–“»\]…-]|(?:^|[\s(])“[^\W\d_]', t): R('W', f'{k}: atverošās pēdiņas jābūt „ (…“ tikai beigās): {t[:70]}')
                 if '«' in re.sub(r'„[^“]*“', '', t): R('W', f'{k}: «…» ārpus „…“ (jābūt „…“): {t[:70]}')
