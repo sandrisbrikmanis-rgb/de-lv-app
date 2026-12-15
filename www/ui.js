@@ -8976,6 +8976,7 @@ function applyLocalizedStaticUi() {
   const languageSettingsLabel = document.getElementById("appLanguageSettingsLabel");
   if (languageSettingsLabel) languageSettingsLabel.textContent = t("settings.appLanguage");
   updateAppLanguageSettingsLabel();
+  updateAppActionButtons();
 
   updateKurssStaticLabels();
   updateKnownListBtn();
@@ -8984,6 +8985,154 @@ function applyLocalizedStaticUi() {
   updateProblemWordsBtn();
   renderMainMenuButtons();
   renderModeButtons();
+}
+
+// ---------- Lietotnes darbības: novērtēt, ieteikt, privātuma politika ----------
+
+const APP_STORE_URL = "https://play.google.com/store/apps/details?id=com.sbcognitio.xde";
+const APP_PRIVACY_URL = "https://sandrisbrikmanis-rgb.github.io/de-lv-app/docs/privacy.html";
+
+function capacitorPlatform() {
+  try {
+    return window.Capacitor?.getPlatform?.() || "web";
+  } catch (error) {
+    return "web";
+  }
+}
+
+function isNativeAndroid() {
+  return capacitorPlatform() === "android";
+}
+
+function openExternalUrl(url) {
+  try { window.open(url, "_blank"); } catch (error) { /* nav pieejams */ }
+}
+
+function updateAppActionButtons() {
+  const android = isNativeAndroid();
+  const rateBtn = document.getElementById("rateAppBtn");
+  if (rateBtn) {
+    rateBtn.textContent = t("settings.rateApp");
+    rateBtn.hidden = !android;
+  }
+  const shareBtn = document.getElementById("shareAppBtn");
+  if (shareBtn) {
+    shareBtn.textContent = t("settings.shareApp");
+    shareBtn.hidden = !android;
+  }
+  const privacyBtn = document.getElementById("privacyPolicyBtn");
+  if (privacyBtn) privacyBtn.textContent = t("premium.privacy");
+}
+
+function rateApp() {
+  openExternalUrl(APP_STORE_URL);
+}
+
+async function shareApp() {
+  const text = t("settings.shareText", { url: APP_STORE_URL });
+  const sharePlugin = window.Capacitor?.Plugins?.Share;
+  try {
+    if (sharePlugin && typeof sharePlugin.share === "function") {
+      await sharePlugin.share({ text, dialogTitle: t("settings.shareApp") });
+    } else if (navigator.share) {
+      await navigator.share({ text });
+    }
+  } catch (error) {
+    // Lietotājs aizvēra dalīšanās logu — nekas nav jādara.
+  }
+}
+
+// ---------- Android atpakaļ poga ----------
+
+const BACK_EXIT_WINDOW_MS = 2000;
+let lastBackPressAt = 0;
+let appToastTimer = null;
+
+function showAppToast(text) {
+  let toast = document.getElementById("appToast");
+  if (!toast) {
+    toast = document.createElement("div");
+    toast.id = "appToast";
+    toast.setAttribute("role", "status");
+    toast.setAttribute("aria-live", "polite");
+    toast.style.cssText = "position:fixed;left:50%;bottom:max(32px,calc(env(safe-area-inset-bottom) + 24px));transform:translateX(-50%);z-index:2147483600;max-width:86vw;padding:10px 18px;border-radius:999px;background:rgba(17,25,35,.94);border:1px solid #263544;color:#f5f8fc;font:inherit;font-size:.95rem;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.45);pointer-events:none;";
+    document.body.appendChild(toast);
+  }
+  toast.textContent = text;
+  toast.hidden = false;
+  clearTimeout(appToastTimer);
+  appToastTimer = setTimeout(() => { toast.hidden = true; }, BACK_EXIT_WINDOW_MS);
+}
+
+function isShown(element) {
+  return Boolean(element && !element.hidden && element.style.display !== "none");
+}
+
+function closeTopOverlayForBack() {
+  const paywallClose = document.querySelector(".premium-overlay .premium-close");
+  if (paywallClose) {
+    paywallClose.click();
+    return true;
+  }
+  if (activeWordListModalId && isShown(document.getElementById(activeWordListModalId))) {
+    closeWordListModal(activeWordListModalId);
+    return true;
+  }
+  if (isShown(document.getElementById("restoreAllConfirmPopup"))) {
+    closeRestoreAllConfirm();
+    return true;
+  }
+  if (isShown(document.getElementById("infoPopup"))) {
+    closeInfoPopup();
+    return true;
+  }
+  const languageScreen = document.getElementById("appLanguageScreen");
+  const appRoot = document.getElementById("appRoot");
+  if (isShown(languageScreen) && appRoot && !appRoot.hidden) {
+    languageScreen.dispatchEvent(new CustomEvent("app:languagepicker-cancel"));
+    return true;
+  }
+  if (elements.kurssPanel && !elements.kurssPanel.hidden) {
+    handleKurssBack();
+    return true;
+  }
+  if (elements.extraOptions && !elements.extraOptions.hidden) {
+    elements.extraOptionsBtn?.click();
+    return true;
+  }
+  return false;
+}
+
+function handleHardwareBack() {
+  const splash = document.getElementById("appSplashScreen");
+  if (isShown(splash)) return;
+
+  if (closeTopOverlayForBack()) return;
+
+  if (state.navScreen !== "home") {
+    if (elements.navBackBtn) {
+      elements.navBackBtn.click();
+    } else {
+      goToHomeScreen();
+    }
+    return;
+  }
+
+  const now = Date.now();
+  if (now - lastBackPressAt <= BACK_EXIT_WINDOW_MS) {
+    lastBackPressAt = 0;
+    window.Capacitor?.Plugins?.App?.exitApp?.();
+    return;
+  }
+  lastBackPressAt = now;
+  showAppToast(t("notices.pressBackAgainToExit"));
+}
+
+function registerHardwareBackButton() {
+  if (!isNativeAndroid()) return;
+  const appPlugin = window.Capacitor?.Plugins?.App;
+  if (!appPlugin || typeof appPlugin.addListener !== "function") return;
+  appPlugin.addListener("backButton", handleHardwareBack);
 }
 
 function updateAppLanguageSettingsLabel() {
@@ -9249,6 +9398,10 @@ elements.extraOptionsBtn.addEventListener("click", () => {
   elements.extraOptionsBtn.setAttribute("aria-expanded", opening ? "true" : "false");
   elements.extraOptionsBtn.textContent = opening ? t("buttons.extraOptionsClose") : t("buttons.extraOptionsOpen");
 });
+document.getElementById("rateAppBtn")?.addEventListener("click", rateApp);
+document.getElementById("shareAppBtn")?.addEventListener("click", shareApp);
+document.getElementById("privacyPolicyBtn")?.addEventListener("click", () => openExternalUrl(APP_PRIVACY_URL));
+registerHardwareBackButton();
 const appLanguageSettingsBtn = document.getElementById("appLanguageSettingsBtn");
 if (appLanguageSettingsBtn) {
   appLanguageSettingsBtn.addEventListener("click", async () => {

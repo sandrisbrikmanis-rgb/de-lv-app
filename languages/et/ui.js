@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Pole lõpetatud seanssi kordamiseks.",
     "showingLastSession": "Näitame viimast lõpetatud seanssi.",
     "sessionArchivedNext": "Viimane seanss märgiti õpituks. Laaditi järgmine seanss.",
-    "sessionArchived": "Viimane seanss märgiti õpituks."
+    "sessionArchived": "Viimane seanss märgiti õpituks.",
+    "pressBackAgainToExit": "Väljumiseks vajuta uuesti"
   },
   "review": {
     "weekLabel": "Nädala ülevaade",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Seaded"
   },
   "settings": {
-    "appLanguage": "Rakenduse keel"
+    "appLanguage": "Rakenduse keel",
+    "rateApp": "Hinda rakendust",
+    "shareApp": "Soovita sõbrale",
+    "shareText": "Õpin saksa keelt rakendusega X - Orbiglot. Proovi ka sina: {url}"
   },
   "kurss": {
     "panelLabel": "Kursus",

@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Nav pabeigtas sesijas, ko pārskatīt.",
     "showingLastSession": "Rādām pēdējo pabeigto sesiju.",
     "sessionArchivedNext": "Pēdējā sesija atzīmēta kā iemācīta. Ielādēta nākamā sesija.",
-    "sessionArchived": "Pēdējā sesija atzīmēta kā iemācīta."
+    "sessionArchived": "Pēdējā sesija atzīmēta kā iemācīta.",
+    "pressBackAgainToExit": "Nospied vēlreiz, lai izietu"
   },
   "review": {
     "weekLabel": "Nedēļas pārskats",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Iestatījumi"
   },
   "settings": {
-    "appLanguage": "Lietotnes valoda"
+    "appLanguage": "Lietotnes valoda",
+    "rateApp": "Novērtēt lietotni",
+    "shareApp": "Ieteikt draugam",
+    "shareText": "Mācos vācu valodu ar lietotni X - Orbiglot. Pamēģini arī tu: {url}"
   },
   "kurss": {
     "panelLabel": "Kurss",

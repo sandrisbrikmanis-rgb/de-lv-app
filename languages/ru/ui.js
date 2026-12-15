@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Нет завершённой сессии для повторения.",
     "showingLastSession": "Показываем последнюю завершённую сессию.",
     "sessionArchivedNext": "Последняя сессия отмечена как выученная. Загружена следующая сессия.",
-    "sessionArchived": "Последняя сессия отмечена как выученная."
+    "sessionArchived": "Последняя сессия отмечена как выученная.",
+    "pressBackAgainToExit": "Нажмите ещё раз, чтобы выйти"
   },
   "review": {
     "weekLabel": "Недельный обзор",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Настройки"
   },
   "settings": {
-    "appLanguage": "Язык приложения"
+    "appLanguage": "Язык приложения",
+    "rateApp": "Оценить приложение",
+    "shareApp": "Порекомендовать другу",
+    "shareText": "Я учу немецкий с приложением X - Orbiglot. Попробуйте и вы: {url}"
   },
   "kurss": {
     "panelLabel": "Курс",

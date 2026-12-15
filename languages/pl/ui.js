@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Brak ukończonej sesji do powtórki.",
     "showingLastSession": "Pokazujemy ostatnią ukończoną sesję.",
     "sessionArchivedNext": "Ostatnia sesja oznaczona jako nauczona. Załadowano następną sesję.",
-    "sessionArchived": "Ostatnia sesja oznaczona jako nauczona."
+    "sessionArchived": "Ostatnia sesja oznaczona jako nauczona.",
+    "pressBackAgainToExit": "Naciśnij ponownie, aby wyjść"
   },
   "review": {
     "weekLabel": "Przegląd tygodniowy",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Ustawienia"
   },
   "settings": {
-    "appLanguage": "Język aplikacji"
+    "appLanguage": "Język aplikacji",
+    "rateApp": "Oceń aplikację",
+    "shareApp": "Poleć znajomemu",
+    "shareText": "Uczę się niemieckiego z aplikacją X - Orbiglot. Wypróbuj ją też: {url}"
   },
   "kurss": {
     "panelLabel": "Kurs",

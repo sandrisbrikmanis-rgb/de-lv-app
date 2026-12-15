@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Nuk ka seanca të përfunduara për të rifilluar.",
     "showingLastSession": "Prezantojmë seancën e fundit të përfunduar.",
     "sessionArchivedNext": "Seanca e fundit është shënuar si e mësuar. Seanca tjetër është ngarkuar.",
-    "sessionArchived": "Seanca e fundit është shënuar si e mësuar."
+    "sessionArchived": "Seanca e fundit është shënuar si e mësuar.",
+    "pressBackAgainToExit": "Shtypni përsëri për të dalë"
   },
   "review": {
     "weekLabel": "Përmbledhje javore",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Cilësimet"
   },
   "settings": {
-    "appLanguage": "Gjuha e aplikacionit"
+    "appLanguage": "Gjuha e aplikacionit",
+    "rateApp": "Vlerësoni aplikacionin",
+    "shareApp": "Rekomandojeni te një mik",
+    "shareText": "Po mësoj gjermanisht me aplikacionin X - Orbiglot. Provojeni edhe ju: {url}"
   },
   "kurss": {
     "panelLabel": "Kursi",

@@ -1,6 +1,6 @@
 {
   "name": "de-lv-app_main",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "",
   "main": "groups.js",
   "scripts": {
@@ -108,8 +108,10 @@
   "type": "commonjs",
   "dependencies": {
     "@capacitor/android": "^8.4.1",
+    "@capacitor/app": "8.1.2",
     "@capacitor/core": "^8.4.1",
     "@capacitor/ios": "^8.4.1",
+    "@capacitor/share": "8.0.3",
     "@capgo/native-purchases": "8.11.0",
     "canvas-confetti": "^1.9.4",
     "dotenv": "^17.4.2",

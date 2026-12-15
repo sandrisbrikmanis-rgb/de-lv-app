@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Немає завершеної сесії для повторення.",
     "showingLastSession": "Показуємо останню завершену сесію.",
     "sessionArchivedNext": "Останню сесію позначено як вивчену. Завантажено наступну сесію.",
-    "sessionArchived": "Останню сесію позначено як вивчену."
+    "sessionArchived": "Останню сесію позначено як вивчену.",
+    "pressBackAgainToExit": "Натисніть ще раз, щоб вийти"
   },
   "review": {
     "weekLabel": "Тижневий огляд",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Налаштування"
   },
   "settings": {
-    "appLanguage": "Мова застосунку"
+    "appLanguage": "Мова застосунку",
+    "rateApp": "Оцінити застосунок",
+    "shareApp": "Порадити другові",
+    "shareText": "Я вчу німецьку із застосунком X - Orbiglot. Спробуйте й ви: {url}"
   },
   "kurss": {
     "panelLabel": "Курс",

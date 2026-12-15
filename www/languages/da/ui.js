@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Der er ingen fuldførte sessioner at gennemgå.",
     "showingLastSession": "Vi viser den sidste fuldførte session.",
     "sessionArchivedNext": "Sidste session markeret som lært. Næste session indlæst.",
-    "sessionArchived": "Sidste session markeret som lært."
+    "sessionArchived": "Sidste session markeret som lært.",
+    "pressBackAgainToExit": "Tryk igen for at afslutte"
   },
   "review": {
     "weekLabel": "Ugentlig gennemgang",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Indstillinger"
   },
   "settings": {
-    "appLanguage": "App-sprog"
+    "appLanguage": "App-sprog",
+    "rateApp": "Bedøm appen",
+    "shareApp": "Anbefal til en ven",
+    "shareText": "Jeg lærer tysk med appen X - Orbiglot. Prøv den selv: {url}"
   },
   "kurss": {
     "panelLabel": "Kursus",

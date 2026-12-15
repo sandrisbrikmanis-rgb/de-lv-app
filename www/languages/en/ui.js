@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "There are no completed sessions to review.",
     "showingLastSession": "We show you the last completed session.",
     "sessionArchivedNext": "Last session marked as learned. Next session loaded.",
-    "sessionArchived": "Last session marked as learned."
+    "sessionArchived": "Last session marked as learned.",
+    "pressBackAgainToExit": "Press back again to exit"
   },
   "review": {
     "weekLabel": "Weekly review",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Settings"
   },
   "settings": {
-    "appLanguage": "Application language"
+    "appLanguage": "Application language",
+    "rateApp": "Rate the app",
+    "shareApp": "Recommend to a friend",
+    "shareText": "I'm learning German with the X - Orbiglot app. Give it a try: {url}"
   },
   "kurss": {
     "panelLabel": "Course",

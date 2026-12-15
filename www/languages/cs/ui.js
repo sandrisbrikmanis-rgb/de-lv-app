@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Nejsou žádné dokončené relace ke kontrole.",
     "showingLastSession": "Ukážeme vám poslední dokončenou relaci.",
     "sessionArchivedNext": "Poslední relace označena jako naučená. Načtena další relace.",
-    "sessionArchived": "Poslední relace označena jako naučená."
+    "sessionArchived": "Poslední relace označena jako naučená.",
+    "pressBackAgainToExit": "Stiskněte znovu pro ukončení"
   },
   "review": {
     "weekLabel": "Týdenní přehled",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Nastavení"
   },
   "settings": {
-    "appLanguage": "Jazyk aplikace"
+    "appLanguage": "Jazyk aplikace",
+    "rateApp": "Ohodnotit aplikaci",
+    "shareApp": "Doporučit příteli",
+    "shareText": "Učím se němčinu s aplikací X - Orbiglot. Vyzkoušejte ji i vy: {url}"
   },
   "kurss": {
     "panelLabel": "Kurz",

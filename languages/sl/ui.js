@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Ni dokončanih sej za nadaljevanje.",
     "showingLastSession": "Predstavljamo vam zadnjo zaključeno sejo.",
     "sessionArchivedNext": "Zadnja seja je označena kot naučena. Naslednja seja je naložena.",
-    "sessionArchived": "Zadnja seja je označena kot naučena."
+    "sessionArchived": "Zadnja seja je označena kot naučena.",
+    "pressBackAgainToExit": "Pritisnite znova za izhod"
   },
   "review": {
     "weekLabel": "Tedenski pregled",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "nastavitve"
   },
   "settings": {
-    "appLanguage": "Jezik aplikacije"
+    "appLanguage": "Jezik aplikacije",
+    "rateApp": "Ocenite aplikacijo",
+    "shareApp": "Priporočite prijatelju",
+    "shareText": "Učim se nemščine z aplikacijo X - Orbiglot. Preizkusite jo tudi vi: {url}"
   },
   "kurss": {
     "panelLabel": "Tečaj",

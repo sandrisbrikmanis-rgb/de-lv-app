@@ -166,7 +166,8 @@ window.LANGUAGE_UI_STRINGS = {
     "noCompletedSession": "Nincsenek áttekinthető befejezett munkamenetek.",
     "showingLastSession": "Mutatjuk az utolsó befejezett munkamenetet.",
     "sessionArchivedNext": "Az utolsó munkamenet tanultként megjelölve. A következő munkamenet betöltve.",
-    "sessionArchived": "Az utolsó munkamenet tanultként megjelölve."
+    "sessionArchived": "Az utolsó munkamenet tanultként megjelölve.",
+    "pressBackAgainToExit": "Nyomd meg még egyszer a kilépéshez"
   },
   "review": {
     "weekLabel": "Heti áttekintés",
@@ -213,7 +214,10 @@ window.LANGUAGE_UI_STRINGS = {
     "settings": "Beállítások elemre"
   },
   "settings": {
-    "appLanguage": "Alkalmazás nyelve"
+    "appLanguage": "Alkalmazás nyelve",
+    "rateApp": "Értékeld az alkalmazást",
+    "shareApp": "Ajánld egy barátodnak",
+    "shareText": "Az X - Orbiglot alkalmazással tanulok németül. Próbáld ki te is: {url}"
   },
   "kurss": {
     "panelLabel": "Kurzus",
