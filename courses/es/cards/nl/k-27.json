@@ -1,0 +1,1039 @@
+[
+ {
+  "id": "c1:563",
+  "level": "C1",
+  "de": "bewahren",
+  "es": "preservar • conservar",
+  "type": "DE",
+  "translation": "behoeden; behouden; bewaren",
+  "forms": [
+   "preservar",
+   "preservar de",
+   "conservar",
+   "conserva",
+   "las conservas",
+   "conservas",
+   "el conservante",
+   "guardar",
+   "guardo",
+   "mantener",
+   "mantener la calma",
+   "mantiene"
+  ],
+  "explanation": [
+   "Kern: preservar betekent behoeden, behouden (tegen schade, gevaar): preservar el medio ambiente. “Waartegen” druk je uit met het voorzetsel de: preservar de la humedad.",
+   "Conservar is bewaren, behouden (zodat het niet bederft, zodat het blijft): Consérvese en lugar fresco (op een verpakking). Conserven zijn las conservas; een conserveermiddel is el conservante.",
+   "(Een voorwerp, een geheim) bewaren is guardar. Kalm blijven is mantener la calma."
+  ],
+  "examples": [
+   {
+    "es": "Hay que preservar los bosques para las futuras generaciones.",
+    "lv": "We moeten de bossen behouden voor toekomstige generaties."
+   },
+   {
+    "es": "Preservar de la luz y la humedad.",
+    "lv": "Beschermen tegen licht en vocht."
+   },
+   {
+    "es": "El pueblo conserva su arquitectura tradicional.",
+    "lv": "Het dorp heeft zijn traditionele architectuur behouden."
+   },
+   {
+    "es": "Mi abuela todavía conserva las cartas de su novio.",
+    "lv": "Mijn oma bewaart nog steeds de brieven van haar verloofde."
+   },
+   {
+    "es": "Intenta mantener la calma.",
+    "lv": "Probeer kalm te blijven."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "guardar",
+    "meaning": "bewaren (een voorwerp, een herinnering)",
+    "example": "Guardo un recuerdo precioso de aquel viaje. – Ik bewaar een prachtige herinnering aan die reis."
+   },
+   {
+    "word": "las conservas",
+    "meaning": "conserven",
+    "example": "Compramos conservas de atún. – We kochten tonijn in blik."
+   },
+   {
+    "word": "mantener",
+    "meaning": "houden, handhaven",
+    "example": "Siempre mantiene su palabra. – Hij houdt altijd zijn woord."
+   }
+  ],
+  "tip": [
+   "Op een verpakking: Consérvese en lugar fresco — Koel bewaren.",
+   "De natuur behouden — preservar la naturaleza."
+  ],
+  "important": [
+   "Preservar de (waartegen): met het voorzetsel de.",
+   "Conservar is regelmatig; mantener wordt vervoegd zoals tener."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "preservar de",
+      "preservar"
+     ],
+     "purple": [
+      "behoeden",
+      "behouden"
+     ]
+    },
+    {
+     "blue": [
+      "el conservante",
+      "las conservas",
+      "conservante",
+      "Conservar",
+      "conservas"
+     ],
+     "purple": [
+      "bewaren",
+      "behouden",
+      "Conserven",
+      "conserveermiddel"
+     ]
+    },
+    {
+     "blue": [
+      "mantener la calma",
+      "mantener",
+      "guardar"
+     ],
+     "purple": [
+      "bewaren",
+      "Kalm blijven"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "behouden"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Preservar de",
+       "Preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Beschermen tegen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "behouden"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bewaart"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantener la calma",
+       "mantener"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalm te blijven"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "guardar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bewaren"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las conservas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "conserven"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "houden",
+       "handhaven"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Koel bewaren"
+     ]
+    },
+    {
+     "blue": [
+      "preservar"
+     ],
+     "purple": [
+      "De natuur behouden"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Preservar de",
+      "Preservar"
+     ]
+    },
+    {
+     "blue": [
+      "Conservar",
+      "mantener"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:564",
+  "level": "C1",
+  "de": "aufrechterhalten",
+  "es": "mantener en vigor",
+  "type": "DE",
+  "translation": "handhaven; van kracht laten",
+  "forms": [
+   "mantener en vigor",
+   "mantiene en vigor",
+   "mantuvo en vigor",
+   "mantener",
+   "mantengo",
+   "mantuvo",
+   "en vigor",
+   "estar en vigor",
+   "entrar en vigor",
+   "entrará en vigor",
+   "entra en vigor",
+   "la vigencia",
+   "vigencia",
+   "mantener el contacto",
+   "manteniendo el contacto",
+   "mantener el orden"
+  ],
+  "explanation": [
+   "Kern: mantener en vigor betekent handhaven, van kracht laten (een wet, een contract, een verbod): El Gobierno mantiene en vigor las restricciones. Mantener wordt vervoegd zoals tener: mantengo, mantuvo.",
+   "Van kracht zijn is estar en vigor; in werking treden is entrar en vigor. De geldigheidsduur is la vigencia.",
+   "(Contact, orde, een mening) houden, bewaren is mantener: mantener el contacto, mantener el orden, mantener su postura."
+  ],
+  "examples": [
+   {
+    "es": "El tribunal mantuvo en vigor la sentencia.",
+    "lv": "De rechtbank handhaafde het vonnis."
+   },
+   {
+    "es": "La prohibición sigue en vigor hasta junio.",
+    "lv": "Het verbod blijft tot juni van kracht."
+   },
+   {
+    "es": "La nueva ley entrará en vigor el uno de enero.",
+    "lv": "De nieuwe wet treedt op 1 januari in werking."
+   },
+   {
+    "es": "Seguimos manteniendo el contacto después de tantos años.",
+    "lv": "Na zoveel jaren houden we nog steeds contact."
+   },
+   {
+    "es": "A pesar de las críticas, mantuvo su postura.",
+    "lv": "Ondanks de kritiek bleef hij bij zijn standpunt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entrar en vigor",
+    "meaning": "in werking treden",
+    "example": "El acuerdo entra en vigor hoy. – Het akkoord treedt vandaag in werking."
+   },
+   {
+    "word": "la vigencia",
+    "meaning": "geldigheidsduur",
+    "example": "El contrato tiene una vigencia de un año. – Het contract heeft een geldigheidsduur van een jaar."
+   },
+   {
+    "word": "mantener el orden",
+    "meaning": "de orde bewaren",
+    "example": "La policía mantiene el orden. – De politie bewaart de orde."
+   }
+  ],
+  "tip": [
+   "In werking treden — entrar en vigor.",
+   "Contact houden — mantener el contacto."
+  ],
+  "important": [
+   "Mantener: mantengo, mantuvo (zoals tener).",
+   "En vigor staat zonder lidwoord."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mantiene en vigor",
+      "mantener en vigor",
+      "mantener",
+      "Mantener",
+      "mantengo",
+      "en vigor",
+      "mantuvo"
+     ],
+     "purple": [
+      "handhaven",
+      "van kracht laten"
+     ]
+    },
+    {
+     "blue": [
+      "entrar en vigor",
+      "estar en vigor",
+      "la vigencia",
+      "vigencia",
+      "en vigor"
+     ],
+     "purple": [
+      "Van kracht zijn",
+      "in werking treden",
+      "geldigheidsduur"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener el orden",
+      "mantener"
+     ],
+     "purple": [
+      "houden",
+      "bewaren"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mantuvo en vigor",
+       "en vigor",
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "handhaafde"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "van kracht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrará en vigor",
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "treedt",
+       "in werking"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manteniendo el contacto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "houden we",
+       "contact"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bleef hij bij"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entrar en vigor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "in werking treden"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vigencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "geldigheidsduur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener el orden"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "de orde bewaren"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entrar en vigor",
+      "en vigor"
+     ],
+     "purple": [
+      "In werking treden"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener"
+     ],
+     "purple": [
+      "Contact houden"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Mantener",
+      "mantengo",
+      "mantuvo"
+     ]
+    },
+    {
+     "blue": [
+      "En vigor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:27",
+  "level": "C2",
+  "de": "Gewichtseinheit",
+  "es": "la unidad de peso",
+  "type": "DE",
+  "translation": "gewichtseenheid",
+  "forms": [
+   "la unidad de peso",
+   "unidad de peso",
+   "las unidades de peso",
+   "el kilogramo",
+   "kilogramo",
+   "el kilo",
+   "kilo",
+   "el gramo",
+   "gramos",
+   "la tonelada",
+   "toneladas",
+   "la libra",
+   "la báscula",
+   "la balanza",
+   "la unidad de volumen",
+   "unidad de volumen",
+   "el litro"
+  ],
+  "explanation": [
+   "Kern: la unidad de peso betekent gewichtseenheid (eenheid van massa): El kilogramo es la unidad de peso más usada. Het meervoud is las unidades de peso.",
+   "Eenheden: el gramo, el kilo (el kilogramo), la tonelada; in Groot-Brittannië en de VS la libra (pond).",
+   "Een weegschaal is la báscula (voor mensen, groot) of la balanza (in de keuken, in de winkel). Een inhoudsmaat is la unidad de volumen: el litro."
+  ],
+  "examples": [
+   {
+    "es": "El kilogramo es la unidad de peso del sistema internacional.",
+    "lv": "De kilogram is de gewichtseenheid van het internationale stelsel."
+   },
+   {
+    "es": "En Estados Unidos usan la libra como unidad de peso.",
+    "lv": "In de Verenigde Staten gebruiken ze het pond als gewichtseenheid."
+   },
+   {
+    "es": "El camión lleva veinte toneladas de arena.",
+    "lv": "De vrachtwagen vervoert twintig ton zand."
+   },
+   {
+    "es": "Quería medio kilo de tomates, por favor.",
+    "lv": "Ik wilde graag een halve kilo tomaten, alstublieft."
+   },
+   {
+    "es": "El litro es una unidad de volumen.",
+    "lv": "De liter is een inhoudsmaat."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tonelada",
+    "meaning": "ton",
+    "example": "La piedra pesa una tonelada. – De steen weegt een ton."
+   },
+   {
+    "word": "la balanza",
+    "meaning": "weegschaal (in de keuken)",
+    "example": "Pon la harina en la balanza. – Doe de bloem op de weegschaal."
+   },
+   {
+    "word": "el gramo",
+    "meaning": "gram",
+    "example": "Cien gramos de jamón, por favor. – Honderd gram ham, alstublieft."
+   }
+  ],
+  "tip": [
+   "Een halve kilo — medio kilo.",
+   "Gewichtseenheid — unidad de peso."
+  ],
+  "important": [
+   "La unidad is vrouwelijk; het meervoud is las unidades.",
+   "El kilo hoor je in de spreektaal vaker dan el kilogramo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "las unidades de peso",
+      "la unidad de peso",
+      "unidades de peso",
+      "unidad de peso",
+      "El kilogramo",
+      "kilogramo"
+     ],
+     "purple": [
+      "gewichtseenheid"
+     ]
+    },
+    {
+     "blue": [
+      "el kilogramo",
+      "la tonelada",
+      "kilogramo",
+      "tonelada",
+      "el gramo",
+      "la libra",
+      "el kilo",
+      "gramo",
+      "libra",
+      "kilo"
+     ],
+     "purple": [
+      "pond"
+     ]
+    },
+    {
+     "blue": [
+      "la unidad de volumen",
+      "unidad de volumen",
+      "la balanza",
+      "la báscula",
+      "el litro",
+      "báscula",
+      "balanza",
+      "litro"
+     ],
+     "purple": [
+      "weegschaal",
+      "inhoudsmaat"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la unidad de peso",
+       "unidad de peso",
+       "El kilogramo",
+       "kilogramo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "De kilogram",
+       "de gewichtseenheid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de peso",
+       "la libra",
+       "libra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "het pond",
+       "gewichtseenheid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "toneladas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ton"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "kilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kilo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de volumen",
+       "El litro",
+       "litro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "De liter",
+       "inhoudsmaat"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tonelada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ton"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la balanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "weegschaal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gramo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gram"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "medio kilo"
+     ],
+     "purple": [
+      "Een halve kilo"
+     ]
+    },
+    {
+     "blue": [
+      "unidad de peso"
+     ],
+     "purple": [
+      "Gewichtseenheid"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "el kilogramo",
+      "kilogramo",
+      "El kilo",
+      "kilo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:54",
+  "level": "C2",
+  "de": "Personenkraftwagen",
+  "es": "el turismo",
+  "type": "USAGE",
+  "translation": "personenauto",
+  "forms": [
+   "el turismo",
+   "turismo",
+   "turismos",
+   "el coche",
+   "coche",
+   "el turista",
+   "turistas",
+   "el camión",
+   "camión",
+   "la furgoneta",
+   "furgoneta",
+   "el todoterreno",
+   "el vehículo",
+   "vehículos"
+  ],
+  "explanation": [
+   "Kern: el turismo betekent in officiële taal (verkeer, statistiek, verzekeringen) personenauto: Chocaron un camión y un turismo. In het dagelijks leven zeg je el coche.",
+   "In de gewone betekenis is el turismo toerisme: El turismo es clave para la economía. Een toerist is el turista. De context maakt de betekenis duidelijk.",
+   "Andere voertuigen: el camión (vrachtwagen), la furgoneta (bestelbus), el todoterreno (terreinwagen). Een formeel woord voor voertuig is el vehículo."
+  ],
+  "examples": [
+   {
+    "es": "El accidente fue entre un camión y un turismo.",
+    "lv": "Het ongeluk gebeurde tussen een vrachtwagen en een personenauto."
+   },
+   {
+    "es": "Las ventas de turismos han bajado este año.",
+    "lv": "De verkoop van personenauto's is dit jaar gedaald."
+   },
+   {
+    "es": "He dejado el coche en el garaje.",
+    "lv": "Ik heb de auto in de garage laten staan."
+   },
+   {
+    "es": "El turismo es muy importante para las islas.",
+    "lv": "Het toerisme is heel belangrijk voor de eilanden."
+   },
+   {
+    "es": "Alquilamos una furgoneta para la mudanza.",
+    "lv": "We hebben een bestelbus gehuurd voor de verhuizing."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el vehículo",
+    "meaning": "voertuig",
+    "example": "Los vehículos deben circular despacio. – Voertuigen moeten langzaam rijden."
+   },
+   {
+    "word": "el turista",
+    "meaning": "toerist",
+    "example": "Hay muchos turistas en verano. – Er zijn 's zomers veel toeristen."
+   },
+   {
+    "word": "el todoterreno",
+    "meaning": "terreinwagen",
+    "example": "Para el campo necesitas un todoterreno. – Voor het platteland heb je een terreinwagen nodig."
+   }
+  ],
+  "tip": [
+   "De gewone auto in het dagelijks leven — el coche.",
+   "In het nieuws is “un turismo” een personenauto, geen toerisme."
+  ],
+  "important": [
+   "El turismo (auto) gebruik je alleen in officiële taal.",
+   "Het meervoud is los turismos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el turismo",
+      "el coche",
+      "turismo",
+      "camión",
+      "coche"
+     ],
+     "purple": [
+      "personenauto"
+     ]
+    },
+    {
+     "blue": [
+      "el turista",
+      "el turismo",
+      "El turismo",
+      "turista",
+      "turismo"
+     ],
+     "purple": [
+      "toerisme",
+      "toerist"
+     ]
+    },
+    {
+     "blue": [
+      "el todoterreno",
+      "la furgoneta",
+      "el vehículo",
+      "todoterreno",
+      "furgoneta",
+      "el camión",
+      "vehículo",
+      "camión"
+     ],
+     "purple": [
+      "vrachtwagen",
+      "bestelbus",
+      "terreinwagen",
+      "voertuig"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "turismo",
+       "camión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vrachtwagen",
+       "personenauto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "turismos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "personenauto's"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el coche",
+       "coche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de auto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El turismo",
+       "turismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Het toerisme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "furgoneta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bestelbus"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vehículo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "voertuig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el turista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "toerist"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el todoterreno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "terreinwagen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el coche",
+      "coche"
+     ],
+     "purple": [
+      "auto"
+     ]
+    },
+    {
+     "blue": [
+      "turismo"
+     ],
+     "purple": [
+      "personenauto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El turismo",
+      "turismo"
+     ],
+     "purple": [
+      "auto"
+     ]
+    },
+    {
+     "blue": [
+      "turismos"
+     ]
+    }
+   ]
+  }
+ }
+]
