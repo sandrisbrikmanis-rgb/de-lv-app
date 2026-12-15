@@ -103,7 +103,7 @@ a2:217	A2	Beginn	el inicio	inizio	DE
 a1:172	A1	fahren	ir en un vehículo	andare (con un mezzo) • viaggiare	LAB
 a2:1381	A2	steuern	conducir	guidare • condurre	LAB
 a1:310	A1	kennen	conocer	conoscere	DE
-a1:749	A1	kriegen	conseguir	ricevere	DE
+a1:749	A1	kriegen	conseguir	ottenere • riuscire a	LAB
 b1:375	B1	beschaffen	procurar	procurare • cercare di	LAB
 b1:389	B1	besorgen	proveerse de	rifornirsi di • procurarsi	LAB
 b2:2627	B2	auftreiben	dar con	trovare • imbattersi in	LAB
@@ -669,7 +669,7 @@ a1:566	A1	Samstag	el sábado	sabato	DE
 a1:567	A1	Sonne	el sol	sole	DE
 a1:568	A1	Sonntag	el domingo	domenica	DE
 a1:570	A1	spazieren gehen	pasear	fare una passeggiata	DE
-a1:572	A1	spielen	jugar	giocare • suonare	DE
+a1:572	A1	spielen	jugar	giocare	LAB
 a1:573	A1	Spielzeug	el juguete	giocattolo	DE
 a1:574	A1	Sprache	el idioma	lingua	DE
 a1:578	A1	Straße	la calle	strada • via	DE
@@ -793,7 +793,7 @@ a1:776	A1	Wort	la palabra	parola	DE
 a1:779	A1	Zeitung	el periódico	giornale	DE
 a2:0	A2	ab und zu	de vez en cuando	ogni tanto • di tanto in tanto	DE
 a2:1	A2	Abenteuer	la aventura	avventura	DE
-a2:8	A2	holen	traer • ir a buscar	andare a prendere • prendere	DE
+a2:8	A2	holen	traer • ir a buscar	portare • andare a prendere	LAB
 a2:10	A2	abreisen	partir	partire	DE
 a2:18	A2	Abteil	el compartimento	scompartimento	DE
 a2:20	A2	abwesend	ausente	assente	DE
@@ -1207,7 +1207,7 @@ a2:159	A2	aussteigen	bajarse • retirarse	scendere • ritirarsi	DE
 a2:162	A2	austrinken	beberse entero	finire di bere	DE
 a2:167	A2	Ausweis	el documento de identidad	documento d'identità • tessera	DE
 a2:168	A2	auswendig	de memoria	a memoria	DE
-a2:169	A2	ausziehen	quitarse • mudarse	togliere • traslocare	DE
+a2:169	A2	ausziehen	quitarse • mudarse	togliersi • traslocare	LAB
 a2:171	A2	Autofahrt	el viaje en coche	viaggio in auto	DE
 a2:172	A2	Automarke	la marca de coches	marca d'auto	DE
 a2:173	A2	Automat	la máquina expendedora	distributore automatico • macchina	DE
@@ -1223,7 +1223,7 @@ a2:188	A2	Bahngleis	la vía férrea	binario	DE
 a2:190	A2	Bahnsteig	el andén	banchina • marciapiede	DE
 a2:191	A2	Ballett	el ballet	balletto	DE
 a2:192	A2	Ballon	el globo	palloncino	DE
-a2:193	A2	Band	la cinta • el cordón	nastro • legame	DE
+a2:193	A2	Band	la cinta • el cordón	nastro • cordoncino	LAB
 a2:194	A2	Bank	el banco	banca	DE
 a2:196	A2	Bankkonto	la cuenta bancaria	conto bancario	DE
 a2:197	A2	bar	en efectivo	in contanti	DE
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	aceto	DE
 a2:438	A2	Etikett	la etiqueta	etichetta	DE
 a2:440	A2	Eule	el búho	gufo • civetta	DE
 a2:443	A2	Fabrik	la fábrica	fabbrica	DE
-a2:444	A2	Fach	el compartimento • la asignatura	scomparto	DE
+a2:444	A2	Fach	el compartimento • la asignatura	scomparto • materia scolastica	LAB
 a2:445	A2	Fächer	el abanico	ventaglio	DE
 a2:448	A2	Fähre	el ferri	traghetto	DE
 a2:449	A2	Fahrer	el conductor	conducente • autista	DE
@@ -1872,7 +1872,7 @@ b1:698	B1	Einreise	la entrada en el país	ingresso nel paese	LAB
 a2:669	A2	hineingehen	entrar	entrare	DE
 a2:887	A2	Lieferung	la entrega	consegna • fornitura	DE
 b2:150	B2	Beförderung	el transporte • el ascenso	trasporto • promozione	DE
-a2:5	A2	abgeben	entregar • devolver	consegnare • cedere	DE
+a2:5	A2	abgeben	entregar • devolver	consegnare • restituire	LAB
 a2:886	A2	liefern	entregar	consegnare • fornire	DE
 b2:1759	B2	überbringen	transmitir • entregar	trasmettere • consegnare	LAB
 b2:2432	B2	ausliefern	extraditar	estradare	LAB
@@ -2258,7 +2258,7 @@ a2:1406	A2	Süden	el sur	sud	DE
 a2:1409	A2	System	el sistema	sistema	DE
 a2:1410	A2	Tabak	el tabaco	tabacco	DE
 a2:1412	A2	Tablett	la bandeja	vassoio	DE
-a2:1414	A2	Tafel	la pizarra • la placa	lavagna • tavoletta	DE
+a2:1414	A2	Tafel	la pizarra • la placa	lavagna • targa	LAB
 a2:1415	A2	täglich	a diario	quotidiano • ogni giorno	DE
 a2:1416	A2	Tal	el valle	valle	DE
 a2:1417	A2	Tankstelle	la gasolinera	distributore di benzina	DE
@@ -2472,7 +2472,7 @@ b1:57	B1	Abiturient	el/la bachiller	maturando	DE
 b1:58	B1	Abkürzung	la abreviatura	abbreviazione	DE
 b1:62	B1	ablenken	distraer	distrarre	DE
 b1:65	B1	Ablösung	la sustitución	sostituzione • cambio	DE
-b1:69	B1	abreißen	demoler	demolire • strappare	DE
+b1:69	B1	abreißen	demoler	demolire • abbattere	LAB
 b1:70	B1	Absatz	el párrafo	paragrafo • capoverso	DE
 a2:1035	A2	Ofen	la estufa	stufa	LAB
 a2:183	A2	Backofen	el horno	forno	DE
@@ -2491,7 +2491,7 @@ a2:1141	A2	Reich	el imperio • el reino	impero • regno	DE
 b2:1513	B2	Reich	el imperio • el Estado	impero • regno	DE
 a2:1139	A2	Regenmantel	el impermeable	impermeabile	DE
 b1:3197	B1	wasserdicht	estanco	stagno • impermeabile	LAB
-a2:108	A2	aufdrängen	imponer	imporre • imporsi	DE
+a2:108	A2	aufdrängen	imponer	imporre	LAB
 b2:486	B2	durchsetzen	hacer valer	far valere • imporre	LAB
 a2:1324	A2	sogar	incluso	perfino • addirittura	DE
 a2:553	A2	gar	en absoluto	affatto • per niente	LAB
@@ -3526,7 +3526,7 @@ b2:2151	B2	auffangen	recoger al vuelo	afferrare al volo	LAB
 b1:3462	B1	Erhöhung	el aumento	aumento	DE
 b2:2096	B2	Zuwachs	el incremento	incremento • aumento	LAB
 b1:1989	B1	Nordlicht	la aurora boreal	aurora boreale	DE
-b1:3491	B1	genehmigen	autorizar	approvare	DE
+b1:3491	B1	genehmigen	autorizar	autorizzare • approvare	LAB
 b2:689	B2	ermächtigen	conferir poderes	conferire poteri • autorizzare	LAB
 c1:238	C1	bevollmächtigen	apoderar	conferire una procura • delegare	LAB
 b1:2746	B1	Stewardess	la auxiliar de vuelo	assistente di volo	LAB
@@ -3762,7 +3762,7 @@ b1:1186	B1	haltbar	duradero	resistente • duraturo	DE
 b1:1187	B1	Halteverbot	la prohibición de parar	divieto di fermata	DE
 b1:1189	B1	Hammel	el carnero	montone	DE
 b1:1190	B1	Handarbeit	las labores	lavoro manuale • lavoro a mano	DE
-b1:1193	B1	handeln	actuar	agire • commerciare	DE
+b1:1193	B1	handeln	actuar	agire • recitare	LAB
 b1:1194	B1	Handgriff	la maniobra	manovra • gesto	LAB
 b1:1197	B1	Handwerk	el oficio	mestiere • artigianato	LAB
 b1:1198	B1	Happen	el bocado	boccone	DE
@@ -3891,7 +3891,7 @@ b1:1409	B1	Schaltjahr	el año bisiesto	anno bisestile	DE
 b1:1410	B1	jahrelang	durante años	per anni	DE
 b1:1411	B1	Jahresbericht	el informe anual	relazione annuale • rapporto annuale	DE
 b1:1413	B1	Jahreszeit	la estación del año	stagione	DE
-b1:1414	B1	Jahrgang	el año de publicación	anno di pubblicazione • annata	LAB
+b1:1414	B1	Jahrgang	el año de publicación	anno di pubblicazione	LAB
 b1:1415	B1	Jahrhundert	el siglo	secolo	DE
 b1:1417	B1	Jahrzehnt	la década	decennio	DE
 b1:1419	B1	Jasmin	el jazmín	gelsomino	DE
@@ -4080,7 +4080,7 @@ b1:1703	B1	Lager	el almacén	magazzino • deposito	DE
 b1:1704	B1	lagern	almacenar	immagazzinare • conservare	DE
 b1:1705	B1	lahm	cojo	zoppo • fiacco	DE
 b1:1706	B1	lahmlegen	paralizar	paralizzare	DE
-b1:1710	B1	Kastanie	el castaño	castagna • castagno	DE
+b1:1710	B1	Kastanie	el castaño	castagno	LAB
 b1:1711	B1	Kosten	los costes	costi • spese	DE
 b1:1714	B1	landen	aterrizar	atterrare	DE
 b1:1715	B1	Länderspiel	el partido internacional	partita internazionale	DE
@@ -4146,7 +4146,7 @@ c2:28	C2	Elementarkenntnisse	las nociones elementales	nozioni elementari • con
 b1:812	B1	erobern	conquistar	conquistare	DE
 b2:680	B2	erkämpfen	ganar mediante esfuerzo	conquistare	DE
 b2:701	B2	erringen	hacerse con	impadronirsi di • ottenere	LAB
-b1:929	B1	Folge	la consecuencia	conseguenza • puntata	DE
+b1:929	B1	Folge	la consecuencia	conseguenza	LAB
 b2:1191	B2	Konsequenz	la consecuencia • la coherencia	conseguenza • coerenza	DE
 b1:2343	B1	Rücksicht	la consideración	riguardo • considerazione	DE
 b2:222	B2	Betracht	la toma en consideración	presa in considerazione	LAB
@@ -4659,11 +4659,11 @@ b1:2029	B1	Operation	la operación	operazione	DE
 b1:2030	B1	Operette	la opereta	operetta	DE
 b1:2031	B1	Opernglas	los gemelos de teatro	binocolo da teatro	DE
 b1:2032	B1	Opernhaus	el teatro de ópera	teatro dell'opera	DE
-b1:2033	B1	Opfer	la víctima	vittima • sacrificio	DE
+b1:2033	B1	Opfer	la víctima	vittima	LAB
 b1:2035	B1	Orchester	la orquesta	orchestra	DE
 b1:2038	B1	Organisation	la organización	organizzazione	DE
 b1:2039	B1	Organismus	el organismo	organismo	DE
-b1:2041	B1	sich orientieren	orientarse	orientare • orientarsi	DE
+b1:2041	B1	sich orientieren	orientarse	orientarsi	LAB
 b1:2042	B1	Original	el original	originale	DE
 b1:2044	B1	Ortschaft	la localidad	località • paese	DE
 b1:2046	B1	Overall	el mono de trabajo	tuta da lavoro	DE
@@ -4911,7 +4911,7 @@ b1:2420	B1	scheinbar	aparente	apparente	DE
 b1:2422	B1	Schenkel	el muslo	coscia	DE
 b1:2423	B1	scheren	esquilar	tosare	DE
 b1:2425	B1	Scheune	el granero	fienile	DE
-b1:2426	B1	Schicht	la capa	strato • turno	DE
+b1:2426	B1	Schicht	la capa	strato	LAB
 b1:2428	B1	schielen	bizquear	essere strabico • sbirciare	DE
 b1:2429	B1	Schiene	el raíl	rotaia	DE
 b1:2430	B1	Schifffahrt	la navegación	navigazione	DE
@@ -5124,7 +5124,7 @@ b1:308	B1	behindern	obstaculizar	ostacolare • intralciare	DE
 b2:1090	B2	hemmen	frenar • retrasar	frenare • ritardare	LAB
 b1:330	B1	belegt	ocupado	occupato	DE
 b1:376	B1	beschäftigt	atareado	indaffarato • occupato	LAB
-b1:329	B1	belegen	ocupar	occupare • comprovare	DE
+b1:329	B1	belegen	ocupar	occupare	LAB
 b1:386	B1	besetzen	tomar	occupare	DE
 b1:1658	B1	sich kümmern	cuidar de	occuparsi di • prendersi cura di	DE
 b2:149	B2	sich befassen	dedicarse a	dedicarsi a • occuparsi di	LAB
@@ -5234,7 +5234,7 @@ b1:2537	B1	schützen	proteger	proteggere	DE
 b2:160	B2	behüten	resguardar	proteggere • custodire	DE
 c1:563	C1	bewahren	preservar • conservar	preservare • conservare	LAB
 b1:3153	B1	vorläufig	provisional	provvisorio • temporaneo	DE
-b1:1247	B1	herausgeben	editar	pubblicare • consegnare	DE
+b1:1247	B1	herausgeben	editar	pubblicare	LAB
 c2:70	C2	veröffentlichen	publicar	pubblicare	DE
 b1:2686	B1	Spitze	la punta	punta • vetta	DE
 b1:3265	B1	Zipfel	el extremo	estremità • punta	LAB
@@ -5315,7 +5315,7 @@ c2:68	C2	verantwortlich	responsable	responsabile	DE
 b1:2297	B1	Resultat	el resultado	risultato	DE
 b1:3210	B1	wegschaffen	retirar	portare via • rimuovere	DE
 b1:3214	B1	weichen	retroceder	indietreggiare • cedere	LAB
-b2:2631	B2	wegtreten	retirarse	rompere le righe	DE
+b2:2631	B2	wegtreten	retirarse	ritirarsi • andarsene	LAB
 b1:2144	B1	Porträt	el retrato	ritratto	DE
 b2:247	B2	Bildnis	el retrato • la imagen	ritratto • immagine	DE
 b1:3096	B1	versammeln	reunir	riunire • radunare	DE
@@ -5647,7 +5647,7 @@ b1:2988	B1	unbedingt	sin falta	senza fallo • assolutamente	LAB
 b1:2990	B1	unbestimmt	indeterminado	indeterminato • indefinito	DE
 b1:2991	B1	unbrauchbar	inservible	inutilizzabile	DE
 b1:2992	B1	undankbar	desagradecido	ingrato	DE
-b1:2994	B1	unentschieden	empatado	pari • indeciso	DE
+b1:2994	B1	unentschieden	empatado	pari	LAB
 b1:2995	B1	unerwartet	inesperado	inaspettato • imprevisto	DE
 b1:2996	B1	Ungeduld	la impaciencia	impazienza	DE
 b1:2998	B1	ungemütlich	poco acogedor	poco accogliente • scomodo	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	indisposto • a disagio	DE
 b1:3032	B1	uralt	antiquísimo	antichissimo • vecchissimo	DE
 b1:3033	B1	Ursache	la causa	causa	DE
 b1:3041	B1	verärgern	enfadar	irritare • far arrabbiare	DE
-b1:3042	B1	Verband	el vendaje • la asociación	fasciatura • benda	DE
+b1:3042	B1	Verband	el vendaje • la asociación	fasciatura • associazione	LAB
 b1:3046	B1	Verbot	la prohibición	divieto	DE
 b1:3049	B1	Verbrechen	el delito	crimine • delitto	DE
 b1:3050	B1	verbreiten	difundir	diffondere	DE
@@ -6530,7 +6530,7 @@ b2:98	B2	sich aufdrängen	importunar	imporsi	DE
 b2:100	B2	Aufschluss	la explicación • la información	chiarimento • informazione	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	malattia degli occhi	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	colpo d'occhio • senso della misura	DE
-b2:103	B2	Äußerlichkeit	la afectación	esteriorità • apparenza	DE
+b2:103	B2	Äußerlichkeit	la afectación	affettazione • artificiosità	LAB
 b2:104	B2	Äußerung	el enunciado • la expresión	enunciato • espressione	LAB
 b2:106	B2	aussichtslos	sin perspectivas	senza prospettive • senza speranza	LAB
 b2:107	B2	ausspannen	desenganchar • relajarse	staccare (i cavalli) • rilassarsi	LAB
@@ -6585,7 +6585,7 @@ b2:198	B2	beruhen	basarse en	basarsi su • fondarsi su	LAB
 b2:203	B2	beschimpfen	insultar	insultare • ingiuriare	DE
 b2:204	B2	sich beschränken	limitarse a	limitarsi a	LAB
 b2:205	B2	Beschützer	el protector • el/la guardia	protettore • difensore	DE
-b2:207	B2	besessen	obsesionado	posseduto • ossessionato	DE
+b2:207	B2	besessen	obsesionado	ossessionato	LAB
 b2:208	B2	besiedeln	poblar	popolare • colonizzare	DE
 b2:212	B2	beständig	constante	costante • stabile	DE
 b2:215	B2	bestechlich	susceptible de soborno	corruttibile • venale	DE
@@ -6777,7 +6777,7 @@ b2:410	B2	Dock	el dique • la dársena	bacino • darsena	DE
 b2:411	B2	Dohle	la grajilla	taccola	DE
 b2:412	B2	Dom	la catedral	duomo • cattedrale	DE
 b2:413	B2	donnern	tronar • retumbar	tuonare • rimbombare	DE
-b2:414	B2	dopen	doparse	dopare	DE
+b2:414	B2	dopen	doparse	doparsi	LAB
 b2:415	B2	Doping	la sustancia dopante	sostanza dopante • doping	LAB
 b2:416	B2	doppelsinnig	ambiguo	ambiguo • equivoco	DE
 b2:417	B2	Doppelzentner	el quintal	quintale	DE
@@ -8090,7 +8090,7 @@ b2:2487	B2	Dschungel	la selva	giungla	DE
 b2:2488	B2	Strategie	la estrategia	strategia	DE
 b2:2490	B2	Rebell	el/la rebelde	ribelle	DE
 b2:2491	B2	nirgendwohin	a ninguna parte	da nessuna parte	DE
-b2:2493	B2	beichten	confesarse	confessare	DE
+b2:2493	B2	beichten	confesarse	confessarsi	LAB
 b2:2494	B2	bedrohlich	amenazante	minaccioso	DE
 b2:2495	B2	hurra	¡hurra!	urrà	DE
 b2:2496	B2	widerstehen	resistir	resistere	DE
