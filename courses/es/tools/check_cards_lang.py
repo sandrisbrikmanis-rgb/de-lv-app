@@ -314,6 +314,24 @@ LANG = {
                         r"|[Kk]ellel on (?:vaja )?(?=x)|[Vv]ahetevahel(?=x)|[Nn]ädala vahetus\w*|[Tt]eada and\w+(?=x)|[Vv]iima läbi|[Ll]äbi viim\w+|[Kk]ujutab endast|[Ee]simene korrus(?=x)"
                         r"|[^\W\d_]+ poolt(?= [^\W\d_]+(?:tud|dud)(?![^\W\d_]))"  # poolt-tarind → omastav (õpetaja kirjutatud)
                         r"|(?:kaks|kolm|neli|viis|kuus) (?:pükse|püksid|prille|prillid|kääre|käärid))(?![^\W\d_])"),
+    # hu: ungāru (AkH 12; kā data/hu): „A lényeg:” (361×) + mazais burts, „Alakjai:”, pēdiņas „…” (iekšējās »…«), domuzīme „–”, uzruna te, usted → ön. Pareizrakstība — hunspell -m (hun='huo:', hu_ord.py, bez tīkla).
+    # huv2 — ungāru galotne pie spāņu vārda (ser-rel, subjuntivót) → E; a/az pēc spāņu izrunas (az hacer, a huevo), kails spāņu de/se/más/van/el …, komats pirms hogy/mert/ha/aki/mint, skaitlis + vienskaitlis, nem + igekötős ige → W.
+    'hu': dict(hun='huo:', main='A lényeg:', quotes='„”»«', letters='öÖ', huv2=True,
+               lvname=r'(?<![^\W\d_])(?:Lettország\w*|[Ll]ettül|[Ll]ett nyelv\w*|[Ll]ett (?:szó|állampolgár|turista|konzulátus)\w*|[Ll]etteket)(?![^\W\d_])', strip=r'(?!)', badquotes='“"‘’‚‹›', main_lower=True, script='lat',
+               foreign='āčēģīķļņšžåøæßąćęłńśźżđěřůäãõôàèìòùâêîûëïÿçĀČĒĢĪĶĻŅŠŽÅØÆŁŃŚŹŻĆĐÄÕÔÛ', blue_ref=('en', 'de', 'et'),
+               blue_e={'a', 'el', 'de', 'se', 'más', 'van', 'mi', 'ti', 'te', 'ha', 'le', 'este', 'no', 'nos', 'ver', 'mire', 'tan', 'mar', 'sí', 'ad', 'be', 'meg', 'is', 'ki', 'ez', 'tél', 'era', 'fia', 'bal', 'hat', 'para', 'lap', 'pap', 'papa', 'mama', 'ön', 'ott', 'és', 'hal', 'sor', 'tal', 'van', 'sal', 'aula', 'tema', 'persona', 'mesa', 'kilo', 'extra', 'radio', 'ideal', 'normal', 'total', 'motor', 'bar', 'taxi', 'real', 'general', 'el', 'fel', 'mint', 'ama', 'les', 'den', 'hó', 'ti', 'ni', 'ama', 'pasa', 'cola', 'pizza', 'hotel', 'final', 'local', 'mal', 'ir', 'ser', 'ven', 'fin', 'sin', 'con'},
+               badwords=r"(?<![^\W\d_])(?:(?<=[a-záéíóöőúüű,] )(?:Spanyol(?:ul|ok|t|nak|os|ban)?(?![^\W\d_])|Magyar(?:ul|ok|t|ban)?(?![^\W\d_])|Angol(?:ul|ok|t)?(?![^\W\d_])|Német(?:ül|ek|et)?(?![^\W\d_])|Franci(?:a|ák|ául)|Olasz(?:ul|ok)?|Orosz(?:ul|ok)?|Lett(?:ek)?(?![^\W\d_])|Katalán\w*"
+                        r"|Hétfő\w*|Kedd\w*|Szerd[aá]\w*|Csütörtök\w*|Péntek\w*|Szombat\w*|Vasárnap\w*|Január\w*|Február\w*|Március\w*|Április\w*|Május\w*|Június\w*|Július\w*|Augusztus\w*|Szeptember\w*|Október\w*|November\w*|December\w*|Karácsony\w*|Húsvét\w*|Szilveszter\w*|Önt?(?![^\W\d_])|Önök\w*|Önn[ea][kl]|Önhöz|Öné)"  # mazais burts
+                        r"|[Ee]gyenlőre|[Mm]uszály|[Mm]indíg|[Áá]lltal|[Kk]ülömb\w*|[Kk]evésbbé|[Mm]égegy\w*|[Nn]em-e|[Nn]emtudom|[Mm]égha|[Tt]udniillik|[Kk]ettő (?=[a-záéíóöőúüű]{3,}(?![^\W\d_]))(?!darab|óra|kor|közül|és|vagy|van|az|nem|kell|volt|lesz)"
+                        r"|[Mm]eg (?:lett|van lettek)|(?:[^\W\d_]+[áé]sra|[^\W\d_]+[áé]sre) kerül\w*|[Kk]épezi\w*|[Nn]em lett(?=x)|[Ll]egyél (?:kedves|szíves)(?=x)|[Dd]acára|[Kk]erül megrendezésre|[^\W\d_]+v[ae] lett(?:em|él|ek)?"
+                        r"|[Bb]eszélgetés(?:ben|ekben|eknél)|[Tt]ársalgás(?:ban|okban)"  # LV „sarunā” → a beszélt nyelvben
+                        r"|[Kk]öszi|[Cc]sá(?![^\W\d_])|[Tt]ök (?:jó|jól|mindegy)|[Aa]mugy|[Ss]zal|[Nn]aon|[Bb]azi|[Cc]uccos|[Ss]zupi|[Kk]aja(?:t)?(?![^\W\d_])"
+                        r"|[Jj]egyezze meg|[Nn]e keverje|[Hh]asználja(?= (?:a|az) (?:igét|szót|elöljárószót))|[Nn]e feledje|[Ee]mlékezzen|[Ff]igyeljen|[Ee]mlékezzetek"  # uzruna te
+                        r"|[Pp]repozíci\w*|[Ss]zubsztantív\w*|[Aa]djektív\w*|[Pp]ronom\w+|[Vv]erbum\w*|[Kk]onjunkció\w*|[Aa]dverbium\w*|[Rr]eflexív\w*|[Ss]zubjunktív\w*|[Kk]onjunktív\w*|[Ii]ndikatív\w*|[Ii]mperfektum\w*|[Ii]ndefinit\w*|[Ii]nfinitív\w*|[Gg]erundium\w*|[Aa]rtikulus\w*|[Mm]aszkulin\w*|[Ff]eminin\w*|[Nn]eutrum\w*|[Vv]okális\w*|[Kk]onzonáns\w*|[Ss]zinguláris\w*|[Pp]lurális\w*|[Aa]kcentus\w*|[Nn]émán(?=x)|[Ee]lőljáró\w*"  # termini
+                        r"|(?:[Kk]ifejez(?:zük|ik|hető)|[Mm]ond(?:juk|ják)) (?:a|az) [a-záéíóúñ]+ (?:igén|szón) keresztül|(?:ez|az|aki|ami|amely) (?:nekem|neked) van(?=x)"
+                        r"|[Vv]an nekem|[Éé]n v?agyok (?:egy )?(?:orvos|tanár|diák)|(?:én|Én) [^\W\d_]+n[áé]k(?<=nák)|[Nn]agyobb mint|[Kk]isebb mint|[Jj]obb mint|[Rr]osszabb mint"
+                        r"|[A-ZÁÉÍÓÚ][a-záéíóúñ]+-(?:nak|nek|val|vel|t|ot|et|ra|re|ról|ről|tól|től|ban|ben|ba|be|ból|ből|hoz|hez|höz|nál|nél|ért|é|i)"  # īpašvārdam galotne bez defises (AkH)
+                        r"|[^\W\d_]+, például,|(?:két|három|négy|öt|hat|hét|nyolc|kilenc|tíz) (?:szemüvegek|nadrágok|ollók))(?![^\W\d_])"),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -383,6 +401,20 @@ class _Vm:
         return et_ord().spell(w)
 
 
+class _Huo:
+    """hu: hunspell hu_HU no čaulas (apt install hunspell; LibreOffice hu_HU) — spylls ar hu_HU avarē. Vārdus ielādē partijās (preload)."""
+    def lookup(self, w):
+        return hu_ord().spell(w)
+
+
+def hu_ord():
+    try:
+        import hu_ord as M
+    except ImportError:
+        sys.path.insert(0, os.path.join(HERE, 'claude_threads')); import hu_ord as M
+    return M
+
+
 def et_ord():
     try:
         import et_ord as M
@@ -394,6 +426,8 @@ def et_ord():
 def load_dict(path):
     if path.startswith('vm:'):
         return _Vm()
+    if path.startswith('huo:'):
+        return _Huo()
     if path.startswith('bin:'):
         return _Bin(path.split(':', 1)[1])
     if path.startswith('voikko:'):
@@ -524,6 +558,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
         report('E', path, '-', f'id saraksts/secība nesakrīt ar LV ({len(tc)} pret {len(lvc)})')
     lvmap = {c['id']: c for c in lvc}
     gid, ges = G
+    if cfg.get('huv2'):  # hunspell vienā izsaukumā visam failam
+        W0 = {w for c in tc for w in toks(json.dumps(c, ensure_ascii=False))}; hu_ord().preload(W0 | {w.lower() for w in W0} | {w.capitalize() for w in W0} | {x for w in W0 if '-' in w for x in w.split('-') if x})
     for c in tc:
         cid = c.get('id'); L = lvmap.get(cid)
         if not L:
@@ -824,6 +860,55 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 if re.search(r'“[^\s.,;:!?)—–“‘\]…]|(?:^|[\s(])“[^\W\d_]', t): R('W', f'{k}: atverošās pēdiņas jābūt „ (…“ tikai beigās): {t[:70]}')
                 if '‚' in re.sub(r'„[^“]*“', '', t): R('W', f'{k}: ‚…‘ ārpus „…“ (jābūt „…“): {t[:70]}')
                 if ' — ' in t: R('W', f'{k}: domuzīme „—” (lietuviski „–”): {t[:60]}')
+            if cfg.get('huv2'):  # hu: galotne pie spāņu vārda, a/az, kails spāņu vārds, komati, skaitlis + vienskaitlis, igekötő pēc nem
+                HO = hu_ord()
+                HSUF = ('ként', 'ból', 'ből', 'ról', 'ről', 'tól', 'től', 'hoz', 'hez', 'höz', 'nál', 'nél', 'nak', 'nek', 'val', 'vel', 'ban', 'ben', 'ért', 'kor', 'jük', 'juk', 'nyi', 'ba', 'be', 'ra', 're', 'ig', 'on', 'en', 'ön', 'ot', 'et', 'öt', 'at', 'ok', 'ek', 'ök', 'ja', 'je', 'ás', 'os', 'es', 'ös', 't', 'n', 'k', 'i', 's')
+                HTW = S | {'subjuntivo', 'indicativo', 'indefinido', 'imperfecto', 'gerundio', 'participio', 'infinitivo', 'imperativo', 'futuro', 'condicional', 'presente', 'perfecto', 'pluscuamperfecto'} | {w.lower() for w in toks(lt) if len(w) > 1 and ES(w) and not SP(w)}
+                def hbase(b): return {b, b[:-1] + {'á': 'a', 'é': 'e', 'ó': 'o', 'í': 'i', 'ú': 'u'}.get(b[-1], b[-1])} if b else set()
+                for m in re.finditer(r"(?<![^\W\d_\-])([^\W\d_]+)(['’\-])([a-záéíóöőúüű]+)(?![^\W\d_])", t):
+                    b, sep, suf = m.groups()
+                    if not (b[:1].islower() and hbase(b.lower()) & HTW and len(b) > 1 and b.lower() not in GR_LETTERS) or m.group() in lt or SP(b) and SP(m.group()): continue
+                    if sep != '-' or suf in HSUF or re.fullmatch(r'([bcdfghjklmnprstvz]{1,2})[ae]l', suf) or re.fullmatch(r'(?:sz|zs|cs|ny|ly|gy)(?:[ae]l)', suf): R('E', f'{k}: ungāru galotne pie spāņu vārda „{m.group()}” (vajag: „a {b} ige”, „a {b} igével”, „a {b} szót”)')
+                for w in toks(t):
+                    if len(w) > 3 and w[:1].islower() and w.lower() not in S and not ES(w) and not SP(w) and w not in set(toks(lt)):
+                        for suf in HSUF + tuple(x * 2 + v + 'l' for x in 'rnlszd' for v in 'ae'):
+                            b = w[:-len(suf)]
+                            if suf[-1] == 'l' and len(suf) == 4 and suf[0] == suf[1]: b += suf[0]
+                            if w.endswith(suf) and len(b) > 2 and hbase(b) & HTW:
+                                R('E', f'{k}: ungāru galotne pie spāņu vārda „{w}” (vajag: „a … ige/szó” + galotne, „indefinido alak”, „subjuntivo módban”)'); break
+                for m in re.finditer(r'(?<![^\W\d_])([Aa]z?) („|»)?([^\W_]+)(?![^\W\d_])', t):  # a/az pēc izrunas
+                    art, w = m.group(1).lower(), m.group(3); l0 = w.lower(); esw = l0 in HTW and not SP(w) or l0 in ('hacer', 'haber', 'hay', 'hasta', 'he', 'ha', 'hace')
+                    if art == 'a' and t[m.end():m.end() + 1] == '-' and len(l0) < 3: continue
+                    if w.isdigit(): vow = w[0] == '5' or w in ('1',) or (w[0] == '1' and len(w) in (4, 7))
+                    elif len(l0) == 1 and t[m.end():m.end() + 1] != '’': vow = l0 in 'aáeéiíoóöőuúüűflmnñrsxy'
+                    elif esw and l0.startswith('h'): vow = not re.match('h(?:ie|ue|ia|ui)', l0)
+                    elif l0.startswith('y'): vow = False
+                    else: vow = l0[0] in 'aáeéiíoóöőuúüű'
+                    if art == 'a' and vow: R('W', f'{k}: „a” patskaņa priekšā — „az {w}”: …{t[max(0, m.start() - 10):m.end() + 12]}…')
+                    elif art == 'az' and not vow and (esw or any(x['pos'].startswith('noun') for x in HO.look(w)) and not any(x['pos'] in ('adv', 'conj', 'vrb') for x in HO.look(w))): R('W', f'{k}: „az” līdzskaņa priekšā — „a {w}”: …{t[max(0, m.start() - 10):m.end() + 12]}…')
+                if not k.startswith('examples') and not k.endswith('.example'):
+                    BARE = r'(de|se|más|van|el|mi|ti|te|ha|le|este|no|nos|ver|mire|tan|mar|sí|a|y|o|e|u|es|la|lo)'
+                    if (m := re.search(r'^A lényeg:\s+' + BARE + r'\s+([^\W\d_]+|–)', t)) and m.group(1) in S and m.group(2).lower() not in S and not ES(m.group(2)):
+                        R('W', f'{k}: kails spāņu „{m.group(1)}” aiz „A lényeg:” — „a/az {m.group(1)} elöljárószó/névmás/szó …”')
+                    for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Éé]s|[Vv]agy|[Nn]em|[Mm]int|[Dd]e|[Cc]sak|[Hh]anem|[Ii]nkább)\s+|\()' + BARE[:-1] + r')(?=[.:,;)!?]|\s[–(]|\s(?:és|vagy|jelentése|is)\s|$)', t):
+                        if m.group(1) in S and m.group() not in lt: R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā ungāru vārds — „a(z) {m.group(1)} elöljárószó/névmás/szó”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
+                for m in re.finditer(r'(?<![^\W\d_])([^\W\d_]+) (hogy|mert|mivel|aki|akit|akik|akinek|akivel|ami|amit|amik|aminek|amivel|amely|amelyet|amelyek|amelynek|amellyel|amelyben|amikor|ahol|ahova|ahová|ahonnan|amíg|mielőtt|miután|mintha|nehogy|hanem|mint|ha|habár|noha|míg|bár)(?= [^\W\d_„])', t):
+                    pv, cj = m.group(1).lower(), m.group(2)
+                    if pv in S and not SP(pv) and (cj in ('ha', 'mint') or True) and ES(cj): continue
+                    if pv in ('és', 'vagy', 'de', 'hogy', 'mint', 'mert', 'ha', 'sem', 'se', 'csak', 'még', 'mintsem', 'a', 'nem', 'meg', 'akár', 'illetve', 'valamint', 'ahogy', 'attól', 'kivéve', 'főleg', 'különösen', 'például', 'pont', 'éppen', 'épp', 'mivel', 'bár', 'szó', 'kötőszó') or cj == 'mint' and pv in ('több', 'kevesebb', 'annyi') or cj == 'bár' and m.group(1)[0].isupper(): continue
+                    R('W', f'{k}: trūkst komata pirms „{cj}”: …{t[max(0, m.start() - 15):m.end() + 15]}…')
+                for m in re.finditer(r'(?<![^\W\d_])(két|kettő|három|négy|öt|hat|hét|nyolc|kilenc|tíz|húsz|harminc|száz|ezer|sok|néhány|hány|pár|kevés|minden|több|számos|ennyi|annyi|mennyi) ([^\W\d_]+)(?![^\W\d_])', t, flags=re.I):
+                    an = [x for x in HO.look(m.group(2)) if x['pos'] in ('noun',) and not x['ds']]
+                    if m.group(2).lower() not in S and an and all('PLUR' in x['inf'] and not any(y.startswith('POSS') for y in x['inf']) for x in an) and len(an) == len(HO.look(m.group(2))): R('W', f'{k}: skaitlis/daudzums + vienskaitlis („két könyv”, „sok ember”): …{m.group()}…')
+                for m in re.finditer(r'(?<![^\W\d_])([Nn]em|[Nn]e|[Ss]enki sem|[Ss]emmi sem|[Ss]oha nem|[Ss]oha ne) ([^\W\d_]+)(?![^\W\d_])', t):
+                    an = HO.look(m.group(2))
+                    if an and m.group(2).lower() not in S and all(x['pre'] and x['pos'] == 'vrb' and 'INF' not in ''.join(x['inf']) for x in an) and HO.verbs(m.group(2)): R('W', f'{k}: pēc „{m.group(1)}” igekötő aiz darb. vārda („nem írta meg”): …{t[max(0, m.start() - 5):m.end() + 12]}…')
+                for m in re.finditer(r'(?:^|[.!?–„] ?)((?:De |És )?(?:Ki|Kit|Mi|Mit|Hol|Hova|Hová|Honnan|Mikor|Miért|Hogyan|Hogy|Hány|Melyik|Mennyi|Mennyit|Mennyibe)) ([^\W\d_]+)(?=[^.!?]*\?)', t):
+                    an = HO.look(m.group(2))
+                    if an and m.group(1) != 'Hogy' and all(x['pre'] and x['pos'] == 'vrb' and 'INF' not in ''.join(x['inf']) for x in an) and HO.verbs(m.group(2)): R('W', f'{k}: pēc jautājuma vārda igekötő aiz darb. vārda („Mikor jött meg?”): …{m.group()}…')
+                if '»' in re.sub(r'„[^”]*”', '', t): R('W', f'{k}: »…« ārpus „…” (jābūt „…”): {t[:70]}')
+                if t.count('„') != t.count('”'): R('W', f'{k}: nesabalansētas pēdiņas „…”: {t[:70]}')
+                if ' — ' in t: R('W', f'{k}: domuzīme „—” (ungāriski „–”): {t[:60]}')
             if cfg.get('etv2'):  # et: galotne pie spāņu vārda, kaassõna + spāņu vārds bez termina, kails me/te/mis…, locījums aiz kaassõna, skaitlis + osastav, komati
                 EO = et_ord()
                 ESUF = ('desse', 'dest', 'dele', 'delt', 'dega', 'deks', 'deta', 'isse', 'ist', 'ile', 'ilt', 'iks', 'ini', 'ina', 'ita', 'iga', 'sse', 'ide', 'del', 'des', 'st', 'le', 'lt', 'ks', 'ni', 'na', 'ta', 'ga', 'de', 'id', 'is', 'il', 'it', 'i', 'd', 's', 't', 'l')
@@ -907,6 +992,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x.rstrip('a')) and len(x) > 2 and len(w) - len(x.rstrip('a')) <= 4 for x in S))]
             if cfg.get('etv2'):  # et: spāņu īpašvārds ar igauņu galotni (Juanile, Anaga, Lópezi) — pareizi
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x) and len(x) > 2 and len(w) - len(x) <= 5 for x in S))]
+            if cfg.get('huv2'):  # hu: spāņu īpašvārds ar ungāru galotni (Juannak, Anával, Lópezzel) — pareizi
+                unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x[:-1]) and len(x) > 2 and len(w) - len(x) <= 6 for x in S))]
             if unk: R('W', f'{k}: Hunspell {l} nepazīst {unk}')
             # spāņu vārdi no LV teksta jāpatur
             lost = [w for w in toks(lt) if len(w) > 3 and w.lower() in S and not SP(w) and not whole(t, w) and not whole(t, w.lower())]
