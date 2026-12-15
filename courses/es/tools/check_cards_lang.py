@@ -297,6 +297,23 @@ LANG = {
                         r"|(?:du|tris|keturis|penkis|šešis|septynis) metus|(?:du|trys|keturi|penki|šeši|septyni) metai|(?:du|trys|keturi|dvi|keturios) (?:durys|kelnės|akiniai|žirklės|marškiniai)|dviejų metų(?=x)"  # dauginiai skaitvardžiai
                         r"|[Vv]ard(?:as|ai|ą|us) (?:reiškia|vartojam\w*)|[Šš]is vardas|[Šš]io vardo|[Vv]isvien|[Vv]istiek|[Iį]štikrųjų|[Iį]štikro|[Ii]škarto|[Ii]šviso|[Bb]eto|[Tt]aippat|[Kk]aikur\w*|[Kk]aikas|[Kk]asnors|[Kk]ur nors(?=x)|[Vv]isdėlto|[Kk]olkas|[Nn]evienas(?=x)"
                         r"|[Pp]elyt(?:ė|ę)(?=x)|[Dd]ėka (?:lietaus|oro|technolog\w*)|[Pp]rie (?:mamos|tėvų|gydytojo|draug(?:o|ės|ų)|močiutės|senel\w+)(?= |[.,!?]))(?![^\W\d_])"),  # pie cilvēka → pas
+    # et: igauņu (ÕS 2025, EKI; kā data/et): „Põhiidee:” (ui.js prefikss; data/et arī „Põhimõte:” = princips) + mazais burts, „Vormid:”, pēdiņas „…“ (iekšējās «…»), domuzīme „–”, usted → te.
+    # Pareizrakstība — Vabamorf (hun='vm:', pip estnltk, bez tīkla). etv2 — igauņu galotne pie spāņu vārda (ser'i, ser-iga) → E; kaassõna + spāņu vārds bez termina, kails spāņu me/te/mis/tal/las …, locījums aiz kaassõna, skaitlis + osastav, komati → W.
+    'et': dict(hun='vm:', main='Põhiidee:', quotes='„“«»', letters='äöÄÖšžŠŽ', etv2=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]äti|[Ll]ätlas\w*|[Ll]ätlan\w*|Läti\w*|Lätt\w*)(?![^\W\d_])', strip=r'(?!)', badquotes='”"‘’‚‹›', main_lower=True, script='lat',
+               foreign='āčēģīķļņūåøæßąćęłńśźżđěřůôàèìòùâêîôûëïőűÿçĀČĒĢĪĶĻŅŪÅØÆŁŃŚŹŻĆĐ', blue_ref=('en', 'de', 'lt'),
+               blue_e={'me', 'te', 'mis', 'tema', 'tal', 'las', 'vale', 'era', 'mina', 'mida', 'meta', 'sala', 'ala', 'ta', 'ma', 'sa', 'see', 'on', 'ei', 'ka', 'no', 'sama', 'vara', 'osa', 'sea', 'toda', 'ema', 'pea', 'aula', 'foto', 'fotos', 'auto', 'kilo', 'pasta', 'persona', 'minu', 'sina', 'tee', 'kui'},
+               badwords=r"(?<![^\W\d_])(?:(?<=[a-zõäöüšž,] )(?:(?:Hispaania|Eesti|Läti|Inglise|Saksa|Prantsuse|Itaalia|Vene) (?:keel\w*|sõna\w*)|Hispaanla\w+|Eestla\w+|Lätla\w+|Inglas\w*|Inglan\w*|Sakslas\w*|Sakslan\w*|Prantslas\w*|Prantslan\w*"
+                        r"|(?:Esmas|Teisi|Kolma|Nelja)päev\w*|Reede(?:l|ti|st|ks|ni)?|Laupäev\w*|Pühapäev\w*|Jaanuar\w*|Veebruar\w*|Märts\w*|Aprill\w*|Juuni\w*|Juuli\w*|August(?:i|is|ist|iks|ini)?|September\w*|Septembri\w*|Oktoober|Oktoobri\w*|November|Novembri\w*|Detsember|Detsembri\w*|Jõulu\w*|Lihavõt\w*)"  # mazais burts
+                        r"|[Oo]ma(?:b|vad|sin|sid|takse|da)|[Ss]aa(?:b|vad|n|d|me|te) olema|[Hh]akka(?:b|vad|n|d|me|te) olema|[Tt]uleb olema|[Ll]äb[ij] selle|[Tt]eosta\w+|[Oo]lulist rolli|[Ee]tte võtma|[Kk]äesolev\w*|[Aa]ntud (?:juhul|sõna|lause|teema)\w*|[Pp]ea aegu|[Vv]õibolla|[Üü]lesse|[Ee]nnem|[Mm]õndade\w*|[Ii]ga üks|[Üü]ks kõik|[Nn]iiet|[Kk]asvõi|[Ss]iiski aga|[Ee]ile õhtu(?!l|st|ne)|[Tt]äna õhtu(?!l|st|ne|ks)|[Hh]omme õhtu(?!l|st|ne|ks)|[Nn]atukene|[Aa]int|[Ss]uht|[Oo]kei|[Nn]unnu\w*|[Ll]uuser\w*|[Tt]elek(?:as|a|at|ast|asse|aga|al|ad|ate)?|[Ll]äppar\w*|[Tt]elku\w*|[Tt]elka\w*|[Nn]orm|[Mm]ega|[Hh]äppeni\w*|[Ss]itaks|[Tt]švärk|[Pp]omo\w*|[Kk]unagi ei tea"
+                        r"|[Vv]estluses|[Vv]estlustes|[Jj]utuajamis\w*|[Kk]õneluses"  # LV „sarunā” → kõnekeeles
+                        r"|(?:[Pp]idage|[Jj]ätke) meel\w+|[Ää]rge ajage segi|[Pp]ange tähele|[Kk]asutage(?= (?:tegusõna|eessõna|sõna|artikl))"  # uzruna sina
+                        r"|[Vv]erb(?:i|id|iga|iks|is|ist|ile|il|idega|ide|e|ita)?|[Ss]ubstantiiv\w*|[Aa]djektiiv\w*|[Pp]ronoomen\w*|[Pp]repositsioon\w*|[Kk]onjunktsioon\w*|[Aa]dverb\w*|[Rr]efleksiiv\w*|[Ss]ubjunktiiv\w*|[Kk]onjunktiiv\w*|[Ii]ndikatiiv\w*|[Ii]mperfekt\w*|[Ii]ndefiniit\w*|[Gg]erundium\w*|[Vv]okaal\w*|[Kk]onsonant\w*|[Ss]ingular\w*|[Pp]luural\w*|[Aa]ktsendimär\w*|[Pp]öördumisvorm\w*"  # termini: tegusõna, nimisõna …, rõhumärk
+                        r"|[Öö]eldakse (?:tegusõnaga|eessõnaga|sõnaga)|on (?:tegusõnaga|eessõnaga)|[Nn]äidatakse (?:eessõnaga|tegusõnaga)"  # LV „izsaka ar”
+                        r"|[^\W\d_]+, näiteks,|[^\W\d_]+, (?:ja|ning|või|ehk|ega)(?= [^\W\d_]+[.!?]$)|(?:[Ss]uurem|[Vv]äiksem|[Pp]arem|[Hh]alvem|[Rr]ohkem|[Vv]ähem|[Vv]anem|[Nn]oorem|[Pp]ikem|[Kk]iirem), kui(?= [^\W\d_]+[.,!?])"
+                        r"|[Kk]ellel on (?:vaja )?(?=x)|[Vv]ahetevahel(?=x)|[Nn]ädala vahetus\w*|[Tt]eada and\w+(?=x)|[Vv]iima läbi|[Ll]äbi viim\w+|[Kk]ujutab endast|[Ee]simene korrus(?=x)"
+                        r"|[^\W\d_]+ poolt(?= [^\W\d_]+(?:tud|dud)(?![^\W\d_]))"  # poolt-tarind → omastav (õpetaja kirjutatud)
+                        r"|(?:kaks|kolm|neli|viis|kuus) (?:pükse|püksid|prille|prillid|kääre|käärid))(?![^\W\d_])"),
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -360,7 +377,23 @@ class _Bin:
         return any(all(len(q) > 2 for q in x.bmynd.split('-')) and x.bmynd.count('-') <= 2 for x in m)
 
 
+class _Vm:
+    """et: Vabamorf (pip install estnltk; bez tīkla). Pieņem arī jebkuru pareizi darinātu salikteni — tos gala skenē fin_et/tokscan_et.py (Sõnaveeb)."""
+    def lookup(self, w):
+        return et_ord().spell(w)
+
+
+def et_ord():
+    try:
+        import et_ord as M
+    except ImportError:
+        sys.path.insert(0, os.path.join(HERE, 'claude_threads')); import et_ord as M
+    return M
+
+
 def load_dict(path):
+    if path.startswith('vm:'):
+        return _Vm()
     if path.startswith('bin:'):
         return _Bin(path.split(':', 1)[1])
     if path.startswith('voikko:'):
@@ -791,6 +824,60 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 if re.search(r'“[^\s.,;:!?)—–“‘\]…]|(?:^|[\s(])“[^\W\d_]', t): R('W', f'{k}: atverošās pēdiņas jābūt „ (…“ tikai beigās): {t[:70]}')
                 if '‚' in re.sub(r'„[^“]*“', '', t): R('W', f'{k}: ‚…‘ ārpus „…“ (jābūt „…“): {t[:70]}')
                 if ' — ' in t: R('W', f'{k}: domuzīme „—” (lietuviski „–”): {t[:60]}')
+            if cfg.get('etv2'):  # et: galotne pie spāņu vārda, kaassõna + spāņu vārds bez termina, kails me/te/mis…, locījums aiz kaassõna, skaitlis + osastav, komati
+                EO = et_ord()
+                ESUF = ('desse', 'dest', 'dele', 'delt', 'dega', 'deks', 'deta', 'isse', 'ist', 'ile', 'ilt', 'iks', 'ini', 'ina', 'ita', 'iga', 'sse', 'ide', 'del', 'des', 'st', 'le', 'lt', 'ks', 'ni', 'na', 'ta', 'ga', 'de', 'id', 'is', 'il', 'it', 'i', 'd', 's', 't', 'l')
+                for m in re.finditer(r"(?<![^\W\d_\-])([^\W\d_]+)(['’\-])([a-zõäöüšž]+)(?![^\W\d_])", t):
+                    b, sep, suf = m.groups()
+                    if not (b[:1].islower() and b.lower() in S and len(b) > 1 and b.lower() not in GR_LETTERS) or m.group() in lt: continue
+                    if sep != '-' or suf in ESUF: R('E', f'{k}: igauņu galotne pie spāņu vārda „{m.group()}” (vajag: „tegusõna {b}”, „tegusõnaga {b}”, „eessõna {b} järel”)')
+                ETW = S | {'subjuntivo', 'indicativo', 'indefinido', 'imperfecto', 'gerundio', 'participio', 'infinitivo', 'imperativo', 'futuro', 'condicional'}
+                for w in toks(t):
+                    if len(w) > 3 and w[:1].islower() and w.lower() not in S and not ES(w) and not SP(w) and w not in set(toks(lt)):
+                        for suf in ESUF:
+                            b = w[:-len(suf)]
+                            if w.endswith(suf) and len(b) > 2 and b in ETW:
+                                R('E', f'{k}: igauņu galotne pie spāņu vārda „{w}” (vajag: „tegusõna …”, „sõna …”, „indefinido vormis”)'); break
+                if not k.startswith('examples') and not k.endswith('.example'):
+                    BARE = r'(me|te|mis|tal|las|tema|era|vale|no|a|y|e|o|u|de|se|si|la|lo|le|en|el|mi|un|ha|he|da|es|ya|al|su|tu|sala|ala|aula|para)'
+                    for m in re.finditer(r'^Põhiidee:\s+' + BARE + r'\s+([^\W\d_]+|—|–)', t):
+                        if m.group(1) in S and m.group(1) in ('me', 'te', 'mis', 'tal', 'las', 'tema', 'era', 'vale', 'no', 'a', 'e', 'o', 'sala', 'ala', 'aula') and m.group(2).lower() not in S and not ES(m.group(2)):
+                            R('W', f'{k}: kails spāņu „{m.group(1)}” aiz „Põhiidee:” — „eessõna/asesõna/sõna {m.group(1)} …”')
+                    for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Ee]i|[Jj]a|[Vv]õi|[Nn]agu|[Aa]ga|[Ee]ga|[Aa]inult|[Oo]n|[Mm]itte)\s+|\()(me|te|mis|tal|las|tema|era|vale|no|ala|sala|aula)(?=[.:,;)!?]|\s[—–(]|\s(?:ja|või|aga|tähendab|on)\s|$)', t):
+                        if m.group(1) in S and m.group() not in lt:
+                            R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā igauņu vārds — „asesõna {m.group(1)}”, „sõna {m.group(1)}”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
+                    for m in re.finditer(r'(?<![^\W\d_])(koos|ilma|pärast|enne|peale|kuni|alates)\s+([a-záéíóúüñ]+)(?![^\W\d_\-])', t, flags=re.I):
+                        v = m.group(2)
+                        if v in S and (not SP(v) or v in ('me', 'te', 'se', 'de', 'a', 'la', 'no', 'mis', 'las')) and m.group() not in lt:
+                            R('W', f'{k}: igauņu eessõna tieši pirms spāņu vārda — vajag terminu locījumā („koos eessõnaga {v}”, „ilma asesõnata {v}”, „pärast tegusõna {v}”): …{t[max(0, m.start() - 20):m.end() + 12]}…')
+                    for m in re.finditer(r'(?<![^\W\d_])(?:([^\W\d_]+)\s+)?([a-záéíóúüñ]+)\s+(järel|järele|ees|ette|taga|asemel|asemele|abil|kohta|puhul|tõttu|jaoks|kaudu|kõrval|kõrvale|vahel|vahele|juures|juurde|külge|lõpus|lõppu)(?![^\W\d_])', t):
+                        pv, v = m.group(1) or '', m.group(2)
+                        if v in S and not SP(v) and not (EO.cases(pv) & {'sg g', 'pl g'} or pv.lower() in S or pv.lower() in ('ja', 'või', 'ning', 'ega')) and m.group() not in lt:
+                            R('W', f'{k}: spāņu vārds + tagasõna bez termina omastavā („eessõna {v} {m.group(3)}”, „tegusõna {v} {m.group(3)}”): …{t[max(0, m.start() - 15):m.end() + 10]}…')
+                REQ = {'ilma': {'sg ab', 'pl ab'}, 'koos': {'sg kom', 'pl kom'}, 'enne': {'sg p', 'pl p'}, 'alates': {'sg el', 'pl el'}, 'keset': {'sg p', 'pl p'}, 'mööda': {'sg p', 'pl p'}, 'kuni': {'sg ter', 'pl ter'}, 'vastu': {'sg p', 'pl p'}}
+                for m in re.finditer(r'(?<![^\W\d_-])(' + '|'.join(REQ) + r')\s+(?=[^\W\d_])', t, flags=re.I):
+                    p0 = m.group(1).lower()
+                    if p0 in ('vastu', 'mööda', 'kuni') and re.search(r'[^\W\d_]\s$', t[:m.start()]) and p0 != 'kuni': continue  # tagasõna / ühendtegusõna
+                    ok0 = None; last = ''
+                    for q in re.finditer(r'\s*([^\W\d_]+(?:-[^\W\d_]+)*|[^\w\s]|\d+)', t[m.end():m.end() + 90]):
+                        v = q.group(1)
+                        if not v[:1].isalpha() or v.lower() in S: break
+                        cs = EO.cases(v)
+                        if cs & REQ[p0]: ok0 = True; break
+                        if not cs or not cs & {'sg g', 'pl g', 'sg n'} : ok0 = ok0 if not cs else False; last = v; break
+                        last = v
+                    if ok0 is False and last.lower() not in ('et', 'kui', 'seda', 'siis', 'hiljem', 'ka', 'mitte'):
+                        R('W', f'{k}: locījums aiz „{p0}” (vajag {"/".join(sorted(x[3:] for x in REQ[p0] if x[:2] == "sg"))}): …{t[max(0, m.start() - 15):m.end() + 30]}…')
+                for m in re.finditer(r'(?<![^\W\d_])(kaks|kolm|neli|viis|kuus|seitse|kaheksa|üheksa|kümme|sada|mitu|kakskümmend|kolmkümmend|\w+teist) ([^\W\d_]+)(?![^\W\d_])', t, flags=re.I):
+                    cs = EO.cases(m.group(2))
+                    if m.group(2).lower() not in S and cs and not cs & {'sg p'} and all(a[1] in 'SA' for a in EO.look(m.group(2))) and (cs & {'sg n', 'pl n', 'pl p'}) and not re.search(r'(?:kell|pool|veerand|numbe\w+|aastal|klass\w*)\s*$', t[:m.start()]):
+                        R('W', f'{k}: skaitlis + ainsuse osastav („kolm raamatut”): …{m.group()}…')
+                for m in re.finditer(r'(?<![^\W\d_])([^\W\d_]+) (et|sest|kuna|kuigi|ehkki|kes|kelle|keda|kellel|kellele|kellega|kellest|mille|millel|millele|millest|milles|millega|kuid|vaid|kuhu|kust|millal)(?= [^\W\d_])', t):
+                    if m.group(1).lower() not in ('ja', 'ning', 'või', 'ega', 'ehk', 'aga', 'kuid', 'vaid', 'et', 'nii', 'selleks', 'seepärast', 'sellepärast', 'ilma', 'vaatamata', 'sidesõna', 'sidesõnaga', 'sidesõnata', 'asesõna', 'küsisõna', 'sõna', 'sõnaga', 'sõnu', 'ükskõik', 'mitte', 'ainult', 'ka', 'kui', 'siis', 'nagu', 'eriti', 'olgu', 'peaasi', 'tähendab', 'selle', 'see', 'on', 'näiteks', 'just', 'isegi', 'enne', 'pärast', 'üle', 'alles', 'koos', 'vastab', 'eestikeelne', 'eesti', 'mis', 'kes', 'igal', 'a', 'nimelt'):
+                        R('W', f'{k}: trūkst komata pirms „{m.group(2)}”: …{t[max(0, m.start() - 15):m.end() + 15]}…')
+                if re.search(r'“[^\s.,;:!?)—–“»\]…-]|(?:^|[\s(])“[^\W\d_]', t): R('W', f'{k}: atverošās pēdiņas jābūt „ (…“ tikai beigās): {t[:70]}')
+                if '«' in re.sub(r'„[^“]*“', '', t): R('W', f'{k}: «…» ārpus „…“ (jābūt „…“): {t[:70]}')
+                if ' — ' in t: R('W', f'{k}: domuzīme „—” (igauniski „–”): {t[:60]}')
             if cfg.get('svsuf'):  # sv: V2 — pēc teikuma sākumā stāvoša apstākļa vajag inversiju („I går såg jag”, ne „I går jag såg”); perfekt + noteikts pagātnes laiks
                 for m in re.finditer(r'(?:^|[.!?»”]\s+|:\s+)((?:I går|I dag|I morgon|I kväll|I förrgår|Nu|Ofta|Därför|Ibland|Alltid|Aldrig|Efter det|Förra året|Förra veckan|I fjol|Snart|Redan|Här|Där|Tyvärr|Kanske|Plötsligt|Till slut|Först|Senare)\s+(?:jag|du|han|hon|vi|ni|de|det|man|den)\s+[a-zåäö]+)', t):
                     R('W', f'{k}: V2 — pēc apstākļa teikuma sākumā vajag inversiju („I går såg jag”): „{m.group(1)}”')
@@ -810,6 +897,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                             and (re.split(r"['’]", w)[0].lower() in S or ES(re.split(r"['’]", w)[0])))]
             if cfg.get('ltv2'):  # lt: spāņu īpašvārds ar lietuviešu galotni (Juanas, Juano, Maríos) — pareizi
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x.rstrip('a')) and len(x) > 2 and len(w) - len(x.rstrip('a')) <= 4 for x in S))]
+            if cfg.get('etv2'):  # et: spāņu īpašvārds ar igauņu galotni (Juanile, Anaga, Lópezi) — pareizi
+                unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x) and len(x) > 2 and len(w) - len(x) <= 5 for x in S))]
             if unk: R('W', f'{k}: Hunspell {l} nepazīst {unk}')
             # spāņu vārdi no LV teksta jāpatur
             lost = [w for w in toks(lt) if len(w) > 3 and w.lower() in S and not SP(w) and not whole(t, w) and not whole(t, w.lower())]
