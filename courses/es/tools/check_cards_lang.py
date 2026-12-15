@@ -277,6 +277,26 @@ LANG = {
                         r"|[Gg]et (?:ekki )?(?:koma|fara|gera|sjá|vera|hafa|segja|tala|hjálpa|skilja|borða|sofa)|(?:[Ee]ins og )?byggt eins og|þvo (?:sjálf\w+ sér|sér sjálf\w+)|[Aa]ð ekki [^\W\d_]+(?:ir|ar|ur)|[Kk]lukkan hálf (?:eitt og|tvö og)"
                         r"|[^\W\d_]+, (?:en|heldur)(?= )|[^\W\d_]+, (?:ef|þegar|af því að|því að|hvort|þó að|þótt|áður en|eftir að|svo að|til þess að|nema)(?= )"  # komats pirms saikļa (ritreglur § 21)
                         r"|[^\W\d_]+, að(?= (?:ég|þú|hann|hún|það|við|þið|þeir|þær|þau|maður)(?![^\W\d_])))(?![^\W\d_])"),
+    # lt: lietuviešu (VLKK, DLKŽ; kā data/lt): „Pagrindinė mintis:” + mazais burts (782×), „Formos:”, pēdiņas „…“ (599×), usted → jūs. ltv2 — galotne pie spāņu vārda → E; prievārds + spāņu vārds bez termina,
+    # kails spāņu ir/o/su/dar/mes …, locījums aiz prievārda (lt_ord.py), komats pirms palīgteikuma, kad + bendratis → W. blue_ref — zilo slazdiem biežumu salīdzina ar EN/DE/FI (LV „ir/tu/par” arī ir LV vārdi).
+    'lt': dict(hun=CACHE + '/lt/lt_LT', main='Pagrindinė mintis:', quotes='„“‚‘', letters='čšžūČŠŽŪ', ltv2=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]atvi(?:ų|šk\w*|s|ai|us|ams|ais|o|ui|e|u|uose)|[Ll]atvė\w*|Latvij\w*)(?![^\W\d_])', strip=r'(?!)', badquotes='”«»"›‹’',
+               main_lower=True, script='lat', foreign='āēīģķļņäöüßåøæłńśźżćđěřůôàèìòùâêîôûëïőűÿçĀĒĪĢĶĻŅÄÖÜÅØÆŁŃŚŹŻĆĐ', blue_ref=('en', 'de', 'fi'),
+               blue_e={'ir', 'o', 'su', 'tu', 'dar', 'mano', 'mes', 'ten', 'para', 'tos', 'a', 'jo', 'ne', 'nes', 'sau', 'sala', 'tema', 'forma', 'nota', 'mama', 'dama', 'pasas', 'gera', 'kas', 'te', 'per', 'lo', 'si', 'pora', 'gala', 'visa', 'kita', 'karta', 'tuo', 'bar', 'es'},
+               badwords=r"(?<![^\W\d_])(?:(?<=[a-ząčęėįšųūž,] )(?:Ispan(?:ų|as|ai|ė|išk\w*)|Lietuvi(?:ų|s|šk\w*)|Angl(?:ų|as|išk\w*)|Vokie(?:čių|tis|išk\w*|tišk\w*)|Prancūz(?:ų|as|išk\w*)|Ital(?:ų|as|išk\w*)|Pirmadien\w*|Antradien\w*|Trečiadien\w*|Ketvirtadien\w*|Penktadien\w*|Šeštadien\w*|Sekmadien\w*"
+                        r"|Saus(?:is|io|į)|Vasar(?:is|io|į)|Kov(?:as|o|ą)|Baland(?:is|žio|į)|Geguž(?:ė|ės|ę)|Biržel(?:is|io|į)|Liep(?:a|os|ą)|Rugpjū(?:tis|čio|tį)|Rugsėj(?:is|o|į)|Spal(?:is|io|į)|Lapkri(?:tis|čio|tį)|Gruod(?:is|žio|į))"  # mazais burts
+                        r"|[Pp]ilnai|[Pp]astoviai|[Ss]ekan(?:tis|čio|čiam|tį|čiu|ti|čios|čiai|čią|čia|tys|čių|čius)|[Įį]takoj\w*|[Įį]takoti|[Tt]ame tarpe|[Pp]asekoje|[Pp]asėkoje|[Kk]aip taisyklė|[Gg]aunasi|[Ss]kaitosi|[Dd]alinai|[Aa]pjung\w*|[Nn]eužilgo"
+                        r"|[Šš]iai dienai|[Nn]ežiūrint|[Aa]nt kiek|[Aa]nt tiek|[Aa]nt galo|[Ii]šsireiškim\w*|[Bb]etk\w+|[Kk]ažkas tai|[Kk]ažkoks tai|[Uu]žtai|[Tt]urėti omeny(?!j)|[Šš]iame atvejyje|[Šš]iame atveju|[Tt]okiame atvejyje|[Tt]ame atvejyje|[Pp]riskaityti|[Aa]tseit|[Dd]avai|[Bb]iškį|[Nn]u|[Tt]ipo|[Nn]afig|[Čč]iut"
+                        r"|[Vv]irš \d+|[Ss]u pagalba|[^\W\d_]+o pagalba|(?:[Bb]ėgyje|[Ee]igoje)|[Tt]alpin\w+|[Kk]varbin\w*|[Pp]rivalum\w* ir trūkum\w*(?=x)"  # didžiosios kalbos klaidos
+                        r"|[Pp]as (?:mane|tave|jį|ją|mus|jus|juos|jas) (?:yra|buvo|nėra|bus)|[Yy]ra [^\W\d_]{3,}an(?:tis|ti|tys|čios)(?![^\W\d_])|[Ee]sti"
+                        r"|[Nn]audoja(?:mas|ma|mi|mos)(?= (?:su (?:veiksmažo|daiktavar|prielinks|įvar|bendrat|artikel|būdvar|subj|indi)|kaip (?:daiktavard|būdvard|veiksmažod|prieveiksm|jungtuk|prielinks)|prieš (?:daikt|veiks|bal)|po (?:pri|veik)|(?:indefinido|imperfecto|subjuntivo|artikelis|prielinksnis|jungtukas|žodis|veiksmažodis|forma|įvardis)))"
+                        r"|[Pp]okalbyje|[Pp]okalbiuose|[Pp]ašnekesyje"  # LV „sarunā” → šnekamojoje kalboje
+                        r"|(?:[Ss]akoma|[Ii]šreiškiam[aoi]s?|[Pp]asakom[ao]s?|[Ss]akom[ei]?|[Rr]eiškiam[ao]s?|[Nn]usakom[ao]s?) su(?: (?:veiksmažodžiu|žodžiu|prielinksniu))?|(?:maty[gm]|kaip )?matomai|[Ii]ndikatyv\w*|[Ss]ubjunktyv\w*|[Kk]onjunktyv\w*|[Gg]erundij\w*|[Ii]nfinityv\w*|[Ii]mperfekt\w*|[Ii]ndefinid(?!o(?![^\W\d_]))\w+"
+                        r"|[Įį]siminkite|[Nn]epainiokite|[Aa]tkreipkite|[Aa]kcento ženkl\w*|[Aa]kcentuojam\w*|[Ss]u (?:autobusu|traukiniu|lėktuvu|automobiliu|mašina|metro|dviračiu|pieštuku|peiliu|šaukštu|rašikliu|tušinuku)(?= |[.,!?])"  # įnagininkas bez su
+                        r"|[Aa]nt (?:lietuvių|ispanų|gatvės kalb)|[Mm]an yra (?:draug|brol|šuo|katė|automob|laik)\w*|[Dd]ėl to, kad(?=x)"  # LV „man ir”
+                        r"|(?:du|tris|keturis|penkis|šešis|septynis) metus|(?:du|trys|keturi|penki|šeši|septyni) metai|(?:du|trys|keturi|dvi|keturios) (?:durys|kelnės|akiniai|žirklės|marškiniai)|dviejų metų(?=x)"  # dauginiai skaitvardžiai
+                        r"|[Vv]ard(?:as|ai|ą|us) (?:reiškia|vartojam\w*)|[Šš]is vardas|[Šš]io vardo|[Vv]isvien|[Vv]istiek|[Iį]štikrųjų|[Iį]štikro|[Ii]škarto|[Ii]šviso|[Bb]eto|[Tt]aippat|[Kk]aikur\w*|[Kk]aikas|[Kk]asnors|[Kk]ur nors(?=x)|[Vv]isdėlto|[Kk]olkas|[Nn]evienas(?=x)"
+                        r"|[Pp]elyt(?:ė|ę)(?=x)|[Dd]ėka (?:lietaus|oro|technolog\w*)|[Pp]rie (?:mamos|tėvų|gydytojo|draug(?:o|ės|ų)|močiutės|senel\w+)(?= |[.,!?]))(?![^\W\d_])"),  # pie cilvēka → pas
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -443,6 +463,20 @@ def norm_alts(s, strip=r'(to|a|an|the)'):
         a = re.sub(r'^\s*' + strip + r'\s+', '', a.strip()).strip(' .!?')
         if a: out.add(a)
     return out
+
+
+_REF = {}
+def blue_ref_n(l, cfg, cid, where, term, dflt):
+    """cik reižu spāņu vārds tiešām ir tekstā — mazākais skaits atsauces valodu kartītēs (LV „ir/tu/par” ir arī LV vārdi)"""
+    m = re.search(r'(explanation|tip|important)\[(\d+)\]', where)
+    if not m: return dflt
+    if not _REF:
+        import glob
+        for r in cfg['blue_ref']:
+            for f in glob.glob(os.path.join(ROOT, 'cards', r, 'k-*.json')):
+                for c in json.load(open(f, encoding='utf-8')): _REF.setdefault(c['id'], []).append(c)
+    v = [nwhole(c[m.group(1)][int(m.group(2))], term) for c in _REF.get(cid, [])]
+    return min(v) if v else dflt
 
 
 def check_file(l, path, cfg, SP, ES, G, report):
@@ -700,6 +734,62 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 if re.search(r'“[^\s.,;:!?)—–“‘\]]|(?:^|[\s(])“[^\W\d_]', t): R('W', f'{k}: atverošās pēdiņas jābūt „ (…“ tikai beigās): {t[:70]}')
                 if '‚' in re.sub(r'„[^“]*“', '', t): R('W', f'{k}: ‚…‘ ārpus „…“ (jābūt „…“): {t[:70]}')
                 if re.search(r"(?:^|[\s(])'[^']{1,60}'(?![^\W\d_])", t): R('W', f"{k}: '…' kā pēdiņas (jābūt „…“): {t[:70]}")
+            if cfg.get('ltv2'):  # lt: galotne pie spāņu vārda, prievārds + spāņu vārds bez termina, kails ir/o/su…, locījums aiz prievārda, komati, kad + bendratis
+                LSUF = ('uose', 'iuose', 'iams', 'iais', 'iaus', 'omis', 'ėmis', 'imis', 'ams', 'ais', 'oms', 'oje', 'ėje', 'yje', 'uje', 'iui', 'iai', 'aus', 'ius', 'ias', 'ios', 'ose', 'as', 'is', 'us', 'ys', 'os', 'ės', 'ui', 'ai', 'ei', 'ą', 'ę', 'į', 'ų', 'io', 'iu', 'ė')
+                for m in re.finditer(r"(?<![^\W\d_\-])([^\W\d_]+)(['’\-])([a-ząčęėįšųūž]+)(?![^\W\d_])", t):
+                    b, sep, suf = m.groups()
+                    if not (b[:1].islower() and b.lower() in S and len(b) > 1 and b.lower() not in GR_LETTERS) or m.group() in lt: continue
+                    if sep != '-' or suf in LSUF or suf in ('o', 'u', 'a', 'e'): R('E', f'{k}: lietuviešu galotne pie spāņu vārda „{m.group()}” (vajag: „veiksmažodžio {b}”, „žodis {b}”)')
+                for w in toks(t):
+                    if len(w) > 3 and w[:1].islower() and w.lower() not in S and not ES(w) and not SP(w) and w not in set(toks(lt)):
+                        for suf in LSUF:
+                            b = w[:-len(suf)]
+                            if w.endswith(suf) and len(b) > 1 and b not in GR_LETTERS and (b in S or len(b) > 3 and (b + 'o' in S or b + 'a' in S) and (b + 'o' if b + 'o' in S else b + 'a') in {x.lower() for x in toks(c['es'] + ' ' + ' '.join(c['forms']))} | {'subjuntivo', 'indicativo', 'indefinido', 'imperfecto', 'gerundio', 'participio'}):
+                                R('E', f'{k}: lietuviešu galotne pie spāņu vārda „{w}” (vajag: „veiksmažodis …”, „žodis …”, „subjuntivo nuosaka”)'); break
+                if not k.startswith('examples') and not k.endswith('.example'):
+                    BARE = r'(ir|o|su|tu|dar|mano|mes|para|ten|tos|jo|a|y|e|u|de|se|si|la|lo|le|me|te|no|en|el|mi|un|ha|he|da|es|ya|al|sala|nota)'
+                    for m in re.finditer(r'^Pagrindinė mintis:\s+' + BARE + r'\s+([^\W\d_]+|—|–)', t):
+                        if m.group(1) in S and m.group(2).lower() not in S and not ES(m.group(2)):
+                            R('W', f'{k}: kails spāņu „{m.group(1)}” aiz „Pagrindinė mintis:” — „prielinksnis/įvardis/veiksmažodis {m.group(1)} …”')
+                    for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Nn]e|[Oo]|[Ii]r|[Aa]r|[Aa]rba|[Kk]aip|[Bb]et|[Nn]ei|[Tt]ik|[Yy]ra)\s+|\()' + BARE + r'(?=[.:,;)!?]|\s[—–(]|\s(?:arba|ir|bet|reiškia|yra|vartojam\w+)\s|$)', t):
+                        if m.group(1) in S and m.group() not in lt:
+                            R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā lietuviešu vārds — „prielinksnis {m.group(1)}”, „įvardis {m.group(1)}”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
+                    for m in re.finditer(r'(?<![^\W\d_])(be|iš|nuo|po|prie|iki|dėl|prieš|į|apie|už|pagal|tarp|vietoj|per|su|ant)\s+([a-záéíóúüñ]+)(?![^\W\d_\-])', t, flags=re.I):
+                        v = m.group(2)
+                        if v in S and (not SP(v) or v in ('ir', 'o', 'tu', 'dar', 'mes', 'para', 'ten', 'tos', 'se', 'de', 'a', 'si', 'la', 'lo', 'le', 'no', 'en', 'el')) and m.group(1) not in S and m.group() not in lt \
+                                and not (m.group(1) == 'su' and re.search(r'[Nn]epainio[kj]\w*[^.:;]{0,60}$|painioja\w*[^.:;]{0,50}$|painioti[^.:;]{0,50}$', t[:m.start()])):
+                            R('W', f'{k}: lietuviešu prievārds tieši pirms spāņu vārda — vajag terminu locījumā („po prielinksnio {v}”, „su veiksmažodžiu {v}”): …{t[max(0, m.start() - 20):m.end() + 12]}…')
+                try:
+                    import lt_ord
+                except ImportError:
+                    sys.path.insert(0, os.path.join(HERE, 'claude_threads')); import lt_ord
+                REQ = {'be': {'K'}, 'iš': {'K'}, 'nuo': {'K'}, 'iki': {'K'}, 'prie': {'K'}, 'dėl': {'K'}, 'tarp': {'K'}, 'vietoj': {'K'}, 'šalia': {'K'}, 'ant': {'K'}, 'virš': {'K'}, 'anot': {'K'}, 'pasak': {'K'},
+                       'į': {'G'}, 'apie': {'G'}, 'pagal': {'G'}, 'pas': {'G'}, 'per': {'G'}, 'prieš': {'G'}, 'pro': {'G'}, 'aplink': {'G'}, 'su': {'Įn'}, 'ties': {'Įn'}, 'po': {'K', 'G', 'Įn'}, 'už': {'K', 'G'}}
+                for m in re.finditer(r'(?<![^\W\d_-])(' + '|'.join(REQ) + r')\s+([^\W\d_]+)(?![^\W\d_-])', t, flags=re.I):
+                    p0, v = m.group(1).lower(), m.group(2)
+                    if v.lower() in S: continue
+                    bad = None
+                    for q in re.finditer(r'\s*([^\W\d_]+|[^\w\s]|\d+)', t[m.end(1):m.end(1) + 120]):  # kilmininko virkne: „apie pastato nugriovimą”
+                        v = q.group(1)
+                        if not v.isalpha() or v.lower() in S or v.lower() in ('tai', 'tam', 'toli', 'čia', 'kur', 'pat', 'tiek', 'kiek', 'ten', 'tada', 'dabar', 'šiol', 'tol', 'ne', 'nei', 'ir', 'kai', 'daug', 'labai', 'tik', 'jau', 'maždaug', 'šimtą', 'šimtas', 'tūkstantis', 'arti', 'pusę', 'kitados', 'aukšto', 'mažai', 'seniai', 'anksti', 'vėlai'): break
+                        an = lt_ord.look(v); cs = {x[4] for x in an if x[4]}
+                        if not an or not all(x[4] for x in an): break
+                        if cs & REQ[p0]: break
+                        if 'K' not in cs: bad = v; break
+                    if bad and not re.search(r'(?:iau|ai)$', bad):
+                        R('W', f'{k}: locījums aiz prievārda „{p0}” (vajag {"/".join(sorted(REQ[p0]))}): …{t[max(0, m.start() - 15):m.end() + 30]}…')
+                for m in re.finditer(r'(?<![^\W\d_])([^\W\d_]+) (kad|nes|jei|jeigu|nors|kadangi|kuris|kuri|kurie|kurios|kurį|kurią|kuriam|kuriai|kuriame|kurioje|kuriuo|kuria|kuriuos|kurias|bet|tačiau)(?= [^\W\d_])', t):
+                    if m.group(1).lower() not in ('ir', 'o', 'kad', 'ne', 'tik', 'bet', 'arba', 'net', 'ar', 'vien', 'todėl', 'kai', 'nebent', 'ypač', 'būtent', 'tada', 'taip', 'tam', 'kol', 'vis', 'nei', 'iš', 'į', 'su', 'be', 'už', 'po', 'prie', 'per', 'dėl', 'nuo', 'apie', 'pas', 'jungtukas', 'jungtuko', 'jungtuką', 'jungtuku', 'žodis', 'žodžio', 'žodį', 'žodžiu', 'lietuviškas', 'lietuvišką', 'lietuviško', 'lietuviškai', 'reiškia', 'kaip', 'tai', 'nesvarbu', 'nežinia', 'turbūt', 'galbūt', 'juolab', 'tarsi', 'lyg', 'tarp', 'iki', 'ant', 'prieš', 'atitinka', 'kai', 'kas', 'bet', 'dabar') \
+                            and not (m.group(2).startswith('kur') and m.group(1).lower() in ('bet', 'kai')) and m.group(1).lower() not in S \
+                            and not (m.group(2) == 'nors' and re.match(r'(?:k[aąou]\w{0,2}|kieno|kok\w+|kur\w*|kada|kaip|kiek|kelint\w+|katr\w+)$', m.group(1).lower())) and not (m.group(2) == 'bet' and re.match(r' (?:k[aąou]\w{0,2}|kok\w+|kur\w*|kada|kaip|kuri\w*)(?![^\W\d_])', t[m.end():])):
+                        R('W', f'{k}: trūkst komata pirms „{m.group(2)}”: …{t[max(0, m.start() - 15):m.end() + 15]}…')
+                for m in re.finditer(r'(?<![^\W\d_])kad (?:ne)?([^\W\d_]+ti|[^\W\d_]+tis)(?![^\W\d_])', t):
+                    an = lt_ord.look(m.group(1)) or lt_ord.look(re.sub('is$', '', m.group(1)))
+                    if any(x[3] == 'bendratis' for x in an) and not re.match(r'[^.,;!?]*(?<![^\W\d_])(?:reik|gal|tur|nor|sunk|leng|svarb|tek|draud|verta|privalo|pavyk|būt|laik|malon|blog|ger|metas|teks|nustoj|pradė|ketin|bijo|mėgst|patin|yra)', t[m.end():]):
+                        R('W', f'{k}: „kad” + bendratis — vajag tariamoji („kad nusipirktų”) vai bendratis bez kad: …{t[max(0, m.start() - 20):m.end() + 15]}…')
+                if re.search(r'“[^\s.,;:!?)—–“‘\]…]|(?:^|[\s(])“[^\W\d_]', t): R('W', f'{k}: atverošās pēdiņas jābūt „ (…“ tikai beigās): {t[:70]}')
+                if '‚' in re.sub(r'„[^“]*“', '', t): R('W', f'{k}: ‚…‘ ārpus „…“ (jābūt „…“): {t[:70]}')
+                if ' — ' in t: R('W', f'{k}: domuzīme „—” (lietuviski „–”): {t[:60]}')
             if cfg.get('svsuf'):  # sv: V2 — pēc teikuma sākumā stāvoša apstākļa vajag inversiju („I går såg jag”, ne „I går jag såg”); perfekt + noteikts pagātnes laiks
                 for m in re.finditer(r'(?:^|[.!?»”]\s+|:\s+)((?:I går|I dag|I morgon|I kväll|I förrgår|Nu|Ofta|Därför|Ibland|Alltid|Aldrig|Efter det|Förra året|Förra veckan|I fjol|Snart|Redan|Här|Där|Tyvärr|Kanske|Plötsligt|Till slut|Först|Senare)\s+(?:jag|du|han|hon|vi|ni|de|det|man|den)\s+[a-zåäö]+)', t):
                     R('W', f'{k}: V2 — pēc apstākļa teikuma sākumā vajag inversiju („I går såg jag”): „{m.group(1)}”')
@@ -717,6 +807,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
             unk = [w for w in toks(t) if not SP(w) and w.lower() not in S and w.lower() not in lv_es and w not in lv_same
                    and not (cfg.get('agglut') and re.search(r"['’]", w) and w[:1].isupper()
                             and (re.split(r"['’]", w)[0].lower() in S or ES(re.split(r"['’]", w)[0])))]
+            if cfg.get('ltv2'):  # lt: spāņu īpašvārds ar lietuviešu galotni (Juanas, Juano, Maríos) — pareizi
+                unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x.rstrip('a')) and len(x) > 2 and len(w) - len(x.rstrip('a')) <= 4 for x in S))]
             if unk: R('W', f'{k}: Hunspell {l} nepazīst {unk}')
             # spāņu vārdi no LV teksta jāpatur
             lost = [w for w in toks(lt) if len(w) > 3 and w.lower() in S and not SP(w) and not whole(t, w) and not whole(t, w.lower())]
@@ -744,7 +836,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                     if col in ('blue', 'green'):
                         nes = [w for w in tw if w.lower() not in S and not ES(w)]
                         if nes: R('E', f'{where}.{col}: „{term}” nav spāņu ({nes})')
-                        elif term.lower() in cfg.get('blue_e', ()) and src is not None and nwhole(text, term) > nwhole(src, term):
+                        elif term.lower() in cfg.get('blue_e', ()) and src is not None and nwhole(text, term) > (blue_ref_n(l, cfg, cid, where, term, nwhole(src, term)) if cfg.get('blue_ref') else nwhole(src, term)):
                             R('E', f'{where}.{col}: „{term}” iekrāso {l} palīgvārdu — izņem no zilā (fin_{l}/blue_{l}.py) vai liec garāku spāņu virkni („{term} casa”)')
                         elif all(SP(w) for w in tw) and src is not None and nwhole(text, term) > nwhole(src, term):
                             R('W', f'{where}.{col}: „{term}” ir arī {l} vārds un tekstā ir biežāk nekā LV — vai neiekrāso {l} vārdu?')
