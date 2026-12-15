@@ -866,6 +866,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 HTW = S | {'subjuntivo', 'indicativo', 'indefinido', 'imperfecto', 'gerundio', 'participio', 'infinitivo', 'imperativo', 'futuro', 'condicional', 'presente', 'perfecto', 'pluscuamperfecto'} | {w.lower() for w in toks(lt) if len(w) > 1 and ES(w) and not SP(w)}
                 HTW -= {'paella', 'flamenco', 'tapas', 'siesta', 'churro', 'gazpacho', 'tortilla', 'sangría', 'torero', 'matador', 'sombrero'}  # ungāru aizguvumi — piedēklis pareizs (paellát)
                 def hbase(b): return {b, b[:-1] + {'á': 'a', 'é': 'e', 'ó': 'o', 'í': 'i', 'ú': 'u'}.get(b[-1], b[-1])} if b else set()
+                for m in re.finditer(r'(?=(?<![^\W\d_])([a-záéíóúüñ]{2,}) a ([a-záéíóúüñ]{2,})(?![^\W\d_]))', lt):  # spāņu a nejauši pārvērsts ungāru artikulā („poner az hervir”)
+                    if ES(m.group(1)) and ES(m.group(2)) and f'{m.group(1)} az {m.group(2)}' in t: R('E', f'{k}: sabojāta spāņu frāze „{m.group(1)} az {m.group(2)}” (jābūt „{m.group(1)} a {m.group(2)}”)')
                 for m in re.finditer(r"(?<![^\W\d_\-])([^\W\d_]+)(['’\-])([a-záéíóöőúüű]+)(?![^\W\d_])", t):
                     b, sep, suf = m.groups()
                     if not (b[:1].islower() and hbase(b.lower()) & HTW and len(b) > 1 and b.lower() not in GR_LETTERS) or m.group() in lt or SP(b) and SP(m.group()): continue
@@ -896,7 +898,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         R('W', f'{k}: kails spāņu „{m.group(1)}” aiz „A lényeg:” — „a/az {m.group(1)} elöljárószó/névmás/szó …”')
                     for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Éé]s|[Vv]agy|[Nn]em|[Mm]int|[Dd]e|[Cc]sak|[Hh]anem|[Ii]nkább)\s+|\()' + BARE[:-1] + r')(?=[.:,;)!?]|\s[–(]|\s(?:és|vagy|jelentése|is)\s|$)', t):
                         if m.group(1) in S and m.group() not in lt: R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā ungāru vārds — „a(z) {m.group(1)} elöljárószó/névmás/szó”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
-                if m := re.search(r'(?<![^\W\d_])(?:igével|igékkel) (?!fejez|mond|írj|kérdez|él|alkot|képez)(?:nem )?[^\W\d_]+(?:unk|ünk|juk|jük)(?![^\W\d_])', t): R('W', f'{k}: kalks „X-et a … igével nyitunk/töltünk ki” → „X nyitására a … igét használjuk”: …{t[max(0, m.start() - 35):m.end()]}…')
+                if m := re.search(r'(?<![^\W\d_])(?:igével|igékkel) (?!fejez|mond|írj|kérdez|él|alkot|képez|használ)(?:nem )?[^\W\d_]+(?:unk|ünk|juk|jük)(?![^\W\d_])', t): R('W', f'{k}: kalks „X-et a … igével nyitunk/töltünk ki” → „X nyitására a … igét használjuk”: …{t[max(0, m.start() - 35):m.end()]}…')
                 if m := re.search(r'(?<![^\W\d_])(?:[Vv]éghezv\w+|[Aa]z [^\W\d_]{1,2} betű(?:vel|kapcsolattal) (?:írjuk|és))', t): R('W', f'{k}: „{m.group()}” — véghez visz atsevišķi (AkH 12); „a szót x betűvel írjuk”')
                 if m := re.search(r'(?<![^\W\d_])[Aa]nyád(?:at|nak|dal|ra|ról|hoz)?(?![^\W\d_])', t): R('W', f'{k}: „{m.group()}” skan rupji — „anyukád”')
                 if not k.startswith('examples') and not k.endswith('.example'):
@@ -1040,6 +1042,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         elif all(SP(w) for w in tw) and src is not None and nwhole(text, term) > nwhole(src, term):
                             R('W', f'{where}.{col}: „{term}” ir arī {l} vārds un tekstā ir biežāk nekā LV — vai neiekrāso {l} vārdu?')
                     if col == 'purple':
+                        if cfg.get('huv2') and term.lower() in ('hogy', 'mint', 'nem', 'is', 'és', 'a', 'az', 'egy', 'van', 'hogy azt', 'meg', 'el') and term.lower() not in norm_alts(c['translation'], r'(?!)') and len(c['comparison'][0]) and term.lower() not in {y for x in c['comparison'] for y in norm_alts(x['meaning'], r'(?!)')}:
+                            R('W', f'{where}.purple: viens palīgvārds „{term}” (saiklis kopā: „amellett, hogy”)')
                         if term.count('(') != term.count(')'): R('E', f'{where}.purple: „{term}” — nesabalansētas iekavas (sadali/izmet iekavu piezīmi)')
                         if all(w.lower() in S for w in tw) and not all(SP(w) for w in tw):
                             R('E', f'{where}.purple: „{term}” ir spāņu, nevis {l}')
