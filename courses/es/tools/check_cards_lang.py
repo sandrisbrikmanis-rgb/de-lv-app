@@ -774,7 +774,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         v = q.group(1)
                         if not v.isalpha() or v.lower() in S or v.lower() in ('tai', 'tam', 'toli', 'čia', 'kur', 'pat', 'tiek', 'kiek', 'ten', 'tada', 'dabar', 'šiol', 'tol', 'ne', 'nei', 'ir', 'kai', 'daug', 'labai', 'tik', 'jau', 'maždaug', 'šimtą', 'šimtas', 'tūkstantis', 'arti', 'pusę', 'kitados', 'aukšto', 'mažai', 'seniai', 'anksti', 'vėlai'): break
                         an = lt_ord.look(v); cs = {x[4] for x in an if x[4]}
-                        if not an or not all(x[4] for x in an): break
+                        if not an or not all(x[4] for x in an) or v.lower() in ('kelis', 'kelias') or p0 == 'per' and any(x[1].startswith(('īp', 'nev')) for x in an) or re.search(r'dam(?:as|a|i|os)$', v): break  # „per didelis”, „prieš valgydamas”
                         if cs & REQ[p0]: break
                         if 'K' not in cs: bad = v; break
                     if bad and not re.search(r'(?:iau|ai)$', bad):
