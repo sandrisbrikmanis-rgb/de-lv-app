@@ -864,7 +864,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 HO = hu_ord()
                 HSUF = ('ként', 'ból', 'ből', 'ról', 'ről', 'tól', 'től', 'hoz', 'hez', 'höz', 'nál', 'nél', 'nak', 'nek', 'val', 'vel', 'ban', 'ben', 'ért', 'kor', 'jük', 'juk', 'nyi', 'ba', 'be', 'ra', 're', 'ig', 'on', 'en', 'ön', 'ot', 'et', 'öt', 'at', 'ok', 'ek', 'ök', 'ja', 'je', 'ás', 'os', 'es', 'ös', 't', 'n', 'k', 'i', 's')
                 HTW = S | {'subjuntivo', 'indicativo', 'indefinido', 'imperfecto', 'gerundio', 'participio', 'infinitivo', 'imperativo', 'futuro', 'condicional', 'presente', 'perfecto', 'pluscuamperfecto'} | {w.lower() for w in toks(lt) if len(w) > 1 and ES(w) and not SP(w)}
-                HTW -= {'paella', 'flamenco', 'tapas', 'siesta', 'churro', 'gazpacho', 'tortilla', 'sangría', 'torero', 'matador'}  # ungāru aizguvumi — piedēklis pareizs (paellát)
+                HTW -= {'paella', 'flamenco', 'tapas', 'siesta', 'churro', 'gazpacho', 'tortilla', 'sangría', 'torero', 'matador', 'sombrero'}  # ungāru aizguvumi — piedēklis pareizs (paellát)
                 def hbase(b): return {b, b[:-1] + {'á': 'a', 'é': 'e', 'ó': 'o', 'í': 'i', 'ú': 'u'}.get(b[-1], b[-1])} if b else set()
                 for m in re.finditer(r"(?<![^\W\d_\-])([^\W\d_]+)(['’\-])([a-záéíóöőúüű]+)(?![^\W\d_])", t):
                     b, sep, suf = m.groups()
@@ -896,7 +896,11 @@ def check_file(l, path, cfg, SP, ES, G, report):
                         R('W', f'{k}: kails spāņu „{m.group(1)}” aiz „A lényeg:” — „a/az {m.group(1)} elöljárószó/névmás/szó …”')
                     for m in re.finditer(r'(?:(?<![^\W\d_])(?:[Éé]s|[Vv]agy|[Nn]em|[Mm]int|[Dd]e|[Cc]sak|[Hh]anem|[Ii]nkább)\s+|\()' + BARE[:-1] + r')(?=[.:,;)!?]|\s[–(]|\s(?:és|vagy|jelentése|is)\s|$)', t):
                         if m.group(1) in S and m.group() not in lt: R('W', f'{k}: kails spāņu „{m.group(1)}” lasās kā ungāru vārds — „a(z) {m.group(1)} elöljárószó/névmás/szó”: …{t[max(0, m.start() - 20):m.end() + 5]}…')
+                if m := re.search(r'(?<![^\W\d_])[Aa]nyád(?:at|nak|dal|ra|ról|hoz)?(?![^\W\d_])', t): R('W', f'{k}: „{m.group()}” skan rupji — „anyukád”')
                 if not k.startswith('examples') and not k.endswith('.example'):
+                    if m := re.search(r'(?<![Aa] )(?<!visszaható )(?<![^\W\d_])[Ss]e névmás\w*', t): R('W', f'{k}: „{m.group()}” bez artikula — „a se névmás…”: …{t[max(0, m.start() - 15):m.end() + 5]}…')
+                    if (m := re.search(r'(?<![^\W\d_])([a-záéíóúüñ]+) a jelentése', t)) and m.group(1) in HTW and m.group(1) not in ('se', 'de'): R('W', f'{k}: artikuls jāliek PIRMS spāņu frāzes („az asombrar a alguien jelentése”): …{t[max(0, m.start() - 25):m.end()]}…')
+                    if m := re.search(r'(?<![^\W\d_])(?:aki|ami(?!kor)|amely|amelyik)\w*[^.;()]{0,12}\(kötőszó|(?:quien|el cual|cuyo) kötőszó', t): R('W', f'{k}: aki/ami/amely, quien = vonatkozó névmás, ne kötőszó: …{m.group()}…')
                     for m in re.finditer(r'[,;–] de (a|el|la|los|las|un|una|en|con|pie|mi|su|tu|que|no|se|lo)(?= [^\W\d_])', t):
                         nx = re.match(r' ([^\W\d_]+)', t[m.end():]).group(1)
                         if ES(nx) and not SP(nx) and m.group() not in lt and (m.group(1) != 'a' or nx in ('pie', 'caballo', 'la', 'las', 'los', 'partir', 'veces', 'menudo')): R('W', f'{k}: ungāru „de” spāņu vārdu priekšā lasās spāniski — „viszont”/„pedig”: …{t[max(0, m.start() - 15):m.end() + 15]}…')
