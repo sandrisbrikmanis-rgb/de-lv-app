@@ -1,0 +1,1037 @@
+[
+ {
+  "id": "c1:563",
+  "level": "C1",
+  "de": "bewahren",
+  "es": "preservar • conservar",
+  "type": "DE",
+  "translation": "preservare; conservare",
+  "forms": [
+   "preservar",
+   "preservar de",
+   "conservar",
+   "conserva",
+   "las conservas",
+   "conservas",
+   "el conservante",
+   "guardar",
+   "guardo",
+   "mantener",
+   "mantener la calma",
+   "mantiene"
+  ],
+  "explanation": [
+   "Idea principale: preservar significa preservare, proteggere (da danni o pericoli): preservar el medio ambiente. Per indicare da che cosa si protegge si usa la preposizione de: preservar de la humedad.",
+   "Conservar significa conservare, mantenere (per evitare che qualcosa si deteriori o scompaia): Consérvese en lugar fresco (sulla confezione). Le conserve sono las conservas; il «conservante» è el conservante.",
+   "Per custodire un oggetto o un segreto si usa guardar. Mantenere la calma — mantener la calma."
+  ],
+  "examples": [
+   {
+    "es": "Hay que preservar los bosques para las futuras generaciones.",
+    "lv": "Bisogna preservare i boschi per le generazioni future."
+   },
+   {
+    "es": "Preservar de la luz y la humedad.",
+    "lv": "Proteggere dalla luce e dall'umidità."
+   },
+   {
+    "es": "El pueblo conserva su arquitectura tradicional.",
+    "lv": "Il paese conserva la sua architettura tradizionale."
+   },
+   {
+    "es": "Mi abuela todavía conserva las cartas de su novio.",
+    "lv": "Mia nonna conserva ancora le lettere del suo fidanzato."
+   },
+   {
+    "es": "Intenta mantener la calma.",
+    "lv": "Cerca di mantenere la calma."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "guardar",
+    "meaning": "custodire",
+    "example": "Guardo un recuerdo precioso de aquel viaje. – Custodisco un ricordo prezioso di quel viaggio."
+   },
+   {
+    "word": "las conservas",
+    "meaning": "conserve",
+    "example": "Compramos conservas de atún. – Abbiamo comprato del tonno in scatola."
+   },
+   {
+    "word": "mantener",
+    "meaning": "mantenere; tenere",
+    "example": "Siempre mantiene su palabra. – Mantiene sempre la parola data."
+   }
+  ],
+  "tip": [
+   "Sulla confezione: Consérvese en lugar fresco — Conservare in luogo fresco.",
+   "Preservare la natura — preservar la naturaleza."
+  ],
+  "important": [
+   "Preservar de («proteggere da») — con la preposizione de.",
+   "Conservar è regolare; mantener si coniuga come tener."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "preservar de",
+      "preservar"
+     ],
+     "purple": [
+      "preservare",
+      "proteggere"
+     ]
+    },
+    {
+     "blue": [
+      "el conservante",
+      "las conservas",
+      "Conservar",
+      "conservas"
+     ],
+     "purple": [
+      "conservare",
+      "mantenere",
+      "conserve",
+      "«conservante»"
+     ]
+    },
+    {
+     "blue": [
+      "mantener la calma",
+      "mantener",
+      "guardar"
+     ],
+     "purple": [
+      "custodire",
+      "Mantenere la calma"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "preservare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Preservar de",
+       "Preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Proteggere"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "conserva"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "conserva"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantener la calma",
+       "mantener"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mantenere la calma"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "guardar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "custodire"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las conservas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "conserve"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mantenere",
+       "tenere"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Conservare"
+     ]
+    },
+    {
+     "blue": [
+      "preservar"
+     ],
+     "purple": [
+      "Preservare"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Preservar de"
+     ],
+     "purple": [
+      "proteggere da"
+     ]
+    },
+    {
+     "blue": [
+      "Conservar",
+      "mantener"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:564",
+  "level": "C1",
+  "de": "aufrechterhalten",
+  "es": "mantener en vigor",
+  "type": "DE",
+  "translation": "mantenere in vigore",
+  "forms": [
+   "mantener en vigor",
+   "mantiene en vigor",
+   "mantuvo en vigor",
+   "mantener",
+   "mantengo",
+   "mantuvo",
+   "en vigor",
+   "estar en vigor",
+   "entrar en vigor",
+   "entrará en vigor",
+   "entra en vigor",
+   "la vigencia",
+   "vigencia",
+   "mantener el contacto",
+   "manteniendo el contacto",
+   "mantener el orden"
+  ],
+  "explanation": [
+   "Idea principale: mantener en vigor significa mantenere in vigore (una legge, un contratto, un divieto): El Gobierno mantiene en vigor las restricciones. Mantener si coniuga come tener: mantengo, mantuvo.",
+   "Essere in vigore — estar en vigor; entrare in vigore — entrar en vigor. Il periodo di validità — la vigencia.",
+   "Si usa mantener per mantenere dei contatti, l'ordine o la propria posizione: mantener el contacto, mantener el orden, mantener su postura."
+  ],
+  "examples": [
+   {
+    "es": "El tribunal mantuvo en vigor la sentencia.",
+    "lv": "Il tribunale ha mantenuto in vigore la sentenza."
+   },
+   {
+    "es": "La prohibición sigue en vigor hasta junio.",
+    "lv": "Il divieto resta in vigore fino a giugno."
+   },
+   {
+    "es": "La nueva ley entrará en vigor el uno de enero.",
+    "lv": "La nuova legge entrerà in vigore il primo gennaio."
+   },
+   {
+    "es": "Seguimos manteniendo el contacto después de tantos años.",
+    "lv": "Dopo tanti anni manteniamo ancora i contatti."
+   },
+   {
+    "es": "A pesar de las críticas, mantuvo su postura.",
+    "lv": "Nonostante le critiche, ha mantenuto la sua posizione."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entrar en vigor",
+    "meaning": "entrare in vigore",
+    "example": "El acuerdo entra en vigor hoy. – L'accordo entra in vigore oggi."
+   },
+   {
+    "word": "la vigencia",
+    "meaning": "validità",
+    "example": "El contrato tiene una vigencia de un año. – Il contratto ha una validità di un anno."
+   },
+   {
+    "word": "mantener el orden",
+    "meaning": "mantenere l'ordine",
+    "example": "La policía mantiene el orden. – La polizia mantiene l'ordine."
+   }
+  ],
+  "tip": [
+   "Entrare in vigore — entrar en vigor.",
+   "Mantenere i contatti — mantener el contacto."
+  ],
+  "important": [
+   "Mantener: mantengo, mantuvo (come tener).",
+   "L'espressione en vigor si usa senza articolo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mantiene en vigor",
+      "mantener en vigor",
+      "mantener",
+      "Mantener",
+      "en vigor",
+      "mantengo",
+      "mantuvo"
+     ],
+     "purple": [
+      "mantenere in vigore"
+     ]
+    },
+    {
+     "blue": [
+      "entrar en vigor",
+      "estar en vigor",
+      "la vigencia",
+      "vigencia",
+      "en vigor"
+     ],
+     "purple": [
+      "Essere in vigore",
+      "entrare in vigore",
+      "periodo di validità"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener el orden",
+      "mantener"
+     ],
+     "purple": [
+      "mantenere dei contatti",
+      "l'ordine",
+      "la propria posizione"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mantuvo en vigor",
+       "en vigor",
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ha mantenuto in vigore"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "resta in vigore"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrará en vigor",
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "entrerà in vigore"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manteniendo el contacto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "manteniamo ancora i contatti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ha mantenuto la sua posizione"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entrar en vigor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "entrare in vigore"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vigencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "validità"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener el orden"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mantenere l'ordine"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entrar en vigor",
+      "en vigor"
+     ],
+     "purple": [
+      "Entrare in vigore"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener"
+     ],
+     "purple": [
+      "Mantenere i contatti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Mantener",
+      "mantengo",
+      "mantuvo"
+     ]
+    },
+    {
+     "blue": [
+      "en vigor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:27",
+  "level": "C2",
+  "de": "Gewichtseinheit",
+  "es": "la unidad de peso",
+  "type": "DE",
+  "translation": "unità di peso",
+  "forms": [
+   "la unidad de peso",
+   "unidad de peso",
+   "las unidades de peso",
+   "el kilogramo",
+   "kilogramo",
+   "el kilo",
+   "kilo",
+   "el gramo",
+   "gramos",
+   "la tonelada",
+   "toneladas",
+   "la libra",
+   "la báscula",
+   "la balanza",
+   "la unidad de volumen",
+   "unidad de volumen",
+   "el litro"
+  ],
+  "explanation": [
+   "Idea principale: la unidad de peso significa unità di peso (di massa): El kilogramo es la unidad de peso más usada. Al plurale si usa las unidades de peso.",
+   "Le unità di misura sono el gramo, el kilo (el kilogramo), la tonelada; in Gran Bretagna e negli Stati Uniti si usa la libra (la libbra).",
+   "La bilancia per pesare le persone o di grandi dimensioni è la báscula; quella da cucina o da negozio è la balanza. L'unità di volume — la unidad de volumen: el litro."
+  ],
+  "examples": [
+   {
+    "es": "El kilogramo es la unidad de peso del sistema internacional.",
+    "lv": "Il chilogrammo è l'unità di peso del sistema internazionale."
+   },
+   {
+    "es": "En Estados Unidos usan la libra como unidad de peso.",
+    "lv": "Negli Stati Uniti usano la libbra come unità di peso."
+   },
+   {
+    "es": "El camión lleva veinte toneladas de arena.",
+    "lv": "Il camion trasporta venti tonnellate di sabbia."
+   },
+   {
+    "es": "Quería medio kilo de tomates, por favor.",
+    "lv": "Vorrei mezzo chilo di pomodori, per favore."
+   },
+   {
+    "es": "El litro es una unidad de volumen.",
+    "lv": "Il litro è un'unità di volume."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tonelada",
+    "meaning": "tonnellata",
+    "example": "La piedra pesa una tonelada. – La pietra pesa una tonnellata."
+   },
+   {
+    "word": "la balanza",
+    "meaning": "bilancia (da cucina)",
+    "example": "Pon la harina en la balanza. – Metti la farina sulla bilancia."
+   },
+   {
+    "word": "el gramo",
+    "meaning": "grammo",
+    "example": "Cien gramos de jamón, por favor. – Cento grammi di prosciutto, per favore."
+   }
+  ],
+  "tip": [
+   "Mezzo chilo — medio kilo.",
+   "Unità di peso — unidad de peso."
+  ],
+  "important": [
+   "La unidad è un sostantivo femminile; al plurale las unidades.",
+   "Nella lingua parlata si usa più spesso el kilo che el kilogramo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "las unidades de peso",
+      "la unidad de peso",
+      "unidades de peso",
+      "unidad de peso",
+      "El kilogramo",
+      "kilogramo"
+     ],
+     "purple": [
+      "unità di peso"
+     ]
+    },
+    {
+     "blue": [
+      "el kilogramo",
+      "la tonelada",
+      "kilogramo",
+      "el gramo",
+      "la libra",
+      "tonelada",
+      "el kilo",
+      "libra",
+      "gramo",
+      "kilo"
+     ],
+     "purple": [
+      "libbra"
+     ]
+    },
+    {
+     "blue": [
+      "la unidad de volumen",
+      "unidad de volumen",
+      "la báscula",
+      "la balanza",
+      "el litro",
+      "balanza",
+      "báscula",
+      "litro"
+     ],
+     "purple": [
+      "bilancia",
+      "unità di volume"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la unidad de peso",
+       "unidad de peso",
+       "El kilogramo",
+       "kilogramo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "chilogrammo",
+       "unità di peso"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de peso",
+       "la libra",
+       "libra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "libbra",
+       "unità di peso"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "toneladas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tonnellate"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "kilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mezzo chilo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de volumen",
+       "El litro",
+       "litro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "litro",
+       "unità di volume"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tonelada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tonnellata"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la balanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bilancia"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gramo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grammo"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "kilo"
+     ],
+     "purple": [
+      "Mezzo chilo"
+     ]
+    },
+    {
+     "blue": [
+      "unidad de peso"
+     ],
+     "purple": [
+      "Unità di peso"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "el kilogramo",
+      "kilogramo",
+      "el kilo",
+      "kilo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:54",
+  "level": "C2",
+  "de": "Personenkraftwagen",
+  "es": "el turismo",
+  "type": "USAGE",
+  "translation": "autovettura; turismo",
+  "forms": [
+   "el turismo",
+   "turismo",
+   "turismos",
+   "el coche",
+   "coche",
+   "el turista",
+   "turistas",
+   "el camión",
+   "camión",
+   "la furgoneta",
+   "furgoneta",
+   "el todoterreno",
+   "el vehículo",
+   "vehículos"
+  ],
+  "explanation": [
+   "Idea principale: el turismo nel linguaggio ufficiale (circolazione stradale, statistica, assicurazioni) significa autovettura: Chocaron un camión y un turismo. Nella vita quotidiana si usa el coche.",
+   "Il significato abituale di el turismo è «turismo»: El turismo es clave para la economía. Il «turista» — el turista. Il significato dipende dal contesto.",
+   "Altri mezzi di trasporto: el camión (camion), la furgoneta (furgone), el todoterreno (fuoristrada). Il termine formale per veicolo è el vehículo."
+  ],
+  "examples": [
+   {
+    "es": "El accidente fue entre un camión y un turismo.",
+    "lv": "L'incidente ha coinvolto un camion e un'autovettura."
+   },
+   {
+    "es": "Las ventas de turismos han bajado este año.",
+    "lv": "Le vendite di autovetture sono diminuite quest'anno."
+   },
+   {
+    "es": "He dejado el coche en el garaje.",
+    "lv": "Ho lasciato la macchina in garage."
+   },
+   {
+    "es": "El turismo es muy importante para las islas.",
+    "lv": "Il turismo è molto importante per le isole."
+   },
+   {
+    "es": "Alquilamos una furgoneta para la mudanza.",
+    "lv": "Abbiamo noleggiato un furgone per il trasloco."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el vehículo",
+    "meaning": "veicolo",
+    "example": "Los vehículos deben circular despacio. – I veicoli devono circolare lentamente."
+   },
+   {
+    "word": "el turista",
+    "meaning": "turista",
+    "example": "Hay muchos turistas en verano. – In estate ci sono molti turisti."
+   },
+   {
+    "word": "el todoterreno",
+    "meaning": "fuoristrada",
+    "example": "Para el campo necesitas un todoterreno. – Per andare in campagna ti serve un fuoristrada."
+   }
+  ],
+  "tip": [
+   "Nella vita quotidiana per indicare un'autovettura si usa el coche.",
+   "Nelle notizie un turismo significa autovettura, non turismo."
+  ],
+  "important": [
+   "El turismo (autovettura) si usa solo nel linguaggio ufficiale.",
+   "Al plurale si usa los turismos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el turismo",
+      "el coche",
+      "turismo",
+      "camión",
+      "coche"
+     ],
+     "purple": [
+      "autovettura"
+     ]
+    },
+    {
+     "blue": [
+      "el turista",
+      "el turismo",
+      "El turismo",
+      "turismo es"
+     ],
+     "purple": [
+      "«turismo»",
+      "«turista»"
+     ]
+    },
+    {
+     "blue": [
+      "el todoterreno",
+      "la furgoneta",
+      "todoterreno",
+      "el vehículo",
+      "el camión",
+      "furgoneta",
+      "vehículo",
+      "camión"
+     ],
+     "purple": [
+      "camion",
+      "furgone",
+      "fuoristrada",
+      "veicolo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "turismo",
+       "camión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "camion",
+       "autovettura"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "turismos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "autovetture"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el coche",
+       "coche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "macchina"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El turismo",
+       "turismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "turismo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "furgoneta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "furgone"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vehículo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "veicolo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el turista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "turista"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el todoterreno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fuoristrada"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el coche",
+      "coche"
+     ],
+     "purple": [
+      "autovettura"
+     ]
+    },
+    {
+     "blue": [
+      "un turismo"
+     ],
+     "purple": [
+      "autovettura"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El turismo",
+      "turismo"
+     ],
+     "purple": [
+      "autovettura"
+     ]
+    },
+    {
+     "blue": [
+      "turismos"
+     ]
+    }
+   ]
+  }
+ }
+]
