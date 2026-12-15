@@ -5,7 +5,7 @@
   "de": "gerinnen",
   "es": "coagularse • cuajarse",
   "type": "REFL",
-  "translation": "mpiksem; ngurtësohem",
+  "translation": "mpikset; ngurtësohet",
   "forms": [
    "coagularse",
    "se coagula",
@@ -23,8 +23,8 @@
    "helarse"
   ],
   "explanation": [
-   "Ideja kryesore: coagularse do të thotë të mpiksesh (për gjakun): La sangre se coagula. Mpiksje gjaku — el coágulo.",
-   "Cuajarse do të thotë të mpiksesh (për qumështin, vezët): La leche se cuajó. Nëse qumështi thartohet dhe pritet pa dashur — la leche se ha cortado. Pa përemrin se, cuajar do të thotë të mpiksësh (kur bën djathë), por edhe të mpiksesh (për omëletën): La tortilla ya ha cuajado.",
+   "Ideja kryesore: coagularse do të thotë të mpikset (për gjakun): La sangre se coagula. Mpiksje gjaku — el coágulo.",
+   "Cuajarse do të thotë të mpikset (për qumështin, vezët): La leche se cuajó. Nëse qumështi thartohet dhe pritet pa dashur — la leche se ha cortado. Pa përemrin se, cuajar do të thotë të mpiksësh (kur bën djathë), por edhe të mpikset (për omëletën): La tortilla ya ha cuajado.",
    "Ëmbëlsira me qumësht të mpiksur (në Spanjë) quhet la cuajada. Të ngrish (për ujin) — helarse."
   ],
   "examples": [
@@ -52,7 +52,7 @@
   "comparison": [
    {
     "word": "cortarse (la leche)",
-    "meaning": "thartohem, pritem (qumështi)",
+    "meaning": "thartohet, pritet (qumështi)",
     "example": "La leche se ha cortado. – Qumështi është prerë."
    },
    {
@@ -84,7 +84,7 @@
       "coágulo"
      ],
      "purple": [
-      "mpiksesh",
+      "mpikset",
       "Mpiksje gjaku"
      ]
     },
@@ -97,7 +97,7 @@
       "cuajar"
      ],
      "purple": [
-      "mpiksesh",
+      "mpikset",
       "mpiksësh"
      ]
     },
@@ -183,8 +183,8 @@
      },
      "meaning": {
       "purple": [
-       "thartohem",
-       "pritem"
+       "thartohet",
+       "pritet"
       ]
      }
     },
@@ -3165,7 +3165,7 @@
   "de": "sich herausstellen",
   "es": "resultar",
   "type": "DE",
-  "translation": "dal; rezultoj",
+  "translation": "del; rezulton",
   "forms": [
    "resultar",
    "resultó",
@@ -3180,7 +3180,7 @@
    "ha quedado claro"
   ],
   "explanation": [
-   "Ideja kryesore: resultar do të thotë të dalësh (të rezultosh): Resultó que tenía razón. Me një mbiemër — resultar + mbiemri: resultó caro; me një emër — resultar ser.",
+   "Ideja kryesore: resultar do të thotë të dalë (të rezultojë): Resultó que tenía razón. Me një mbiemër — resultar + mbiemri: resultó caro; me një emër — resultar ser.",
    "Resultar është folje e rregullt. Në gjuhën formale përdoren demostrarse, comprobarse për kuptimin „të vërtetohet, të provohet“: Se demostró que era inocente.",
    "Në gjuhën e përditshme përdoret shpesh thjesht al final: Al final era mentira (Në fund doli se ishte gënjeshtër). Të bëhet e qartë — quedar claro."
   ],
@@ -3209,7 +3209,7 @@
   "comparison": [
    {
     "word": "demostrarse",
-    "meaning": "vërtetohem",
+    "meaning": "vërtetohet",
     "example": "Se demostró su culpa. – Faji i tij u vërtetua."
    },
    {
@@ -3242,7 +3242,7 @@
       "resultó"
      ],
      "purple": [
-      "dalësh"
+      "dalë"
      ]
     },
     {
@@ -3333,7 +3333,7 @@
      },
      "meaning": {
       "purple": [
-       "vërtetohem"
+       "vërtetohet"
       ]
      }
     },
@@ -6585,7 +6585,7 @@
    },
    {
     "word": "nacer",
-    "meaning": "buroj (ujë)",
+    "meaning": "buron (ujë)",
     "example": "El río nace en la montaña. – Lumi buron në mal."
    }
   ],
@@ -6728,7 +6728,7 @@
      },
      "meaning": {
       "purple": [
-       "buroj"
+       "buron"
       ]
      }
     }

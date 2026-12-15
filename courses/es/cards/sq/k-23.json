@@ -970,7 +970,7 @@
   "explanation": [
    "Ideja kryesore: tronar do të thotë „bubullin“: Anoche tronó mucho. Kur tregon motin, folja përdoret pa kryefjalë, ashtu si folja llover.",
    "Zanorja o kthehet në ue: truena, pero tronó. Bubullimë — el trueno, rrufe — el rayo, stuhi — la tormenta.",
-   "Folja retumbar do të thotë gjëmoj, jehoj (për zërin në një hapësirë ose për një zhurmë në tokë): Su voz retumbaba en la sala. Për të shprehur jehonën ose tingëllimin përdoret resonar."
+   "Folja retumbar do të thotë të gjëmojë, të jehojë (për zërin në një hapësirë ose për një zhurmë në tokë): Su voz retumbaba en la sala. Për të shprehur jehonën ose tingëllimin përdoret resonar."
   ],
   "examples": [
    {
@@ -1007,7 +1007,7 @@
    },
    {
     "word": "resonar",
-    "meaning": "jehoj; tingëlloj",
+    "meaning": "jehon; tingëllon",
     "example": "Su risa resonó en la casa. – E qeshura e saj jehoi nëpër shtëpi."
    }
   ],
@@ -1054,8 +1054,8 @@
       "resonar"
      ],
      "purple": [
-      "gjëmoj",
-      "jehoj"
+      "të gjëmojë",
+      "të jehojë"
      ]
     }
    ],
@@ -1154,8 +1154,8 @@
      },
      "meaning": {
       "purple": [
-       "jehoj",
-       "tingëlloj"
+       "jehon",
+       "tingëllon"
       ]
      }
     }
@@ -8886,7 +8886,7 @@
   "de": "erstarren",
   "es": "quedarse rígido • solidificarse",
   "type": "REFL",
-  "translation": "ngrij; shtangem; ngurtësohem",
+  "translation": "ngrij; shtangem; ngurtësohet",
   "forms": [
    "quedarse rígido",
    "se quedó rígido",
@@ -8906,7 +8906,7 @@
   "explanation": [
    "Ideja kryesore: quedarse rígido do të thotë shtangem (për trupin — nga frika, të ftohtët): Se quedó rígido del susto. Quedarse + mbiemër tregon kalimin ose mbetjen në një gjendje.",
    "Për tronditjen ose habinë përdoren më shpesh quedarse paralizado, quedarse helado, në gjuhën e folur quedarse de piedra: Me quedé de piedra.",
-   "Solidificarse do të thotë ngurtësohem (për lëngjet). La lava se solidifica. Për mpiksjen (e xhelatinës, të kremit) përdoret cuajar; për ngurtësimin (e bukës) — endurecerse."
+   "Solidificarse do të thotë ngurtësohet (për lëngjet). La lava se solidifica. Për mpiksjen (e xhelatinës, të kremit) përdoret cuajar; për ngurtësimin (e bukës) — endurecerse."
   ],
   "examples": [
    {
@@ -8943,7 +8943,7 @@
    },
    {
     "word": "cuajar",
-    "meaning": "mpiksem; trashem",
+    "meaning": "mpikset; trashet",
     "example": "La crema no cuaja. – Kremi nuk trashet."
    }
   ],
@@ -8983,7 +8983,7 @@
       "cuajar"
      ],
      "purple": [
-      "ngurtësohem"
+      "ngurtësohet"
      ]
     }
    ],
@@ -9085,8 +9085,8 @@
      },
      "meaning": {
       "purple": [
-       "mpiksem",
-       "trashem"
+       "mpikset",
+       "trashet"
       ]
      }
     }
