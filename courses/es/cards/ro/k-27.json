@@ -1,0 +1,1032 @@
+[
+ {
+  "id": "c1:563",
+  "level": "C1",
+  "de": "bewahren",
+  "es": "preservar • conservar",
+  "type": "DE",
+  "translation": "a proteja; a păstra; a conserva",
+  "forms": [
+   "preservar",
+   "preservar de",
+   "conservar",
+   "conserva",
+   "las conservas",
+   "conservas",
+   "el conservante",
+   "guardar",
+   "guardo",
+   "mantener",
+   "mantener la calma",
+   "mantiene"
+  ],
+  "explanation": [
+   "Ideea principală: preservar înseamnă a proteja, a păstra (ferind de deteriorare, de pericole): preservar el medio ambiente. De ce — prepoziția de: preservar de la humedad.",
+   "Conservar înseamnă a păstra, a conserva (ca să nu se strice, ca să rămână): Consérvese en lugar fresco (pe ambalaj). Conserve — las conservas; conservant — el conservante.",
+   "A păstra (un lucru, un secret) — guardar. A-și păstra calmul — mantener la calma."
+  ],
+  "examples": [
+   {
+    "es": "Hay que preservar los bosques para las futuras generaciones.",
+    "lv": "Trebuie să protejăm pădurile pentru generațiile viitoare."
+   },
+   {
+    "es": "Preservar de la luz y la humedad.",
+    "lv": "A se feri de lumină și umiditate."
+   },
+   {
+    "es": "El pueblo conserva su arquitectura tradicional.",
+    "lv": "Satul își păstrează arhitectura tradițională."
+   },
+   {
+    "es": "Mi abuela todavía conserva las cartas de su novio.",
+    "lv": "Bunica mea încă păstrează scrisorile iubitului ei."
+   },
+   {
+    "es": "Intenta mantener la calma.",
+    "lv": "Încearcă să îți păstrezi calmul."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "guardar",
+    "meaning": "a păstra",
+    "example": "Guardo un recuerdo precioso de aquel viaje. – Păstrez o amintire minunată din acea călătorie."
+   },
+   {
+    "word": "las conservas",
+    "meaning": "conserve",
+    "example": "Compramos conservas de atún. – Am cumpărat conserve de ton."
+   },
+   {
+    "word": "mantener",
+    "meaning": "a menține; a ține",
+    "example": "Siempre mantiene su palabra. – Își ține întotdeauna cuvântul."
+   }
+  ],
+  "tip": [
+   "Pe ambalaj: Consérvese en lugar fresco — A se păstra la loc răcoros.",
+   "A proteja natura — preservar la naturaleza."
+  ],
+  "important": [
+   "Preservar de — prepoziția de (protecție împotriva a ceva).",
+   "Conservar este regulat, iar mantener se conjugă ca tener."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "preservar de",
+      "preservar"
+     ],
+     "purple": [
+      "a proteja",
+      "a păstra"
+     ]
+    },
+    {
+     "blue": [
+      "el conservante",
+      "las conservas",
+      "conservante",
+      "conservas",
+      "Conservar"
+     ],
+     "purple": [
+      "a păstra",
+      "a conserva",
+      "Conserve",
+      "conservant"
+     ]
+    },
+    {
+     "blue": [
+      "mantener la calma",
+      "mantener",
+      "guardar"
+     ],
+     "purple": [
+      "A păstra",
+      "A-și păstra calmul"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "să protejăm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Preservar de",
+       "Preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "A se feri de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "își păstrează"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "păstrează"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantener la calma",
+       "mantener"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "îți păstrezi calmul"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "guardar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a păstra"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las conservas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "conserve"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a menține",
+       "a ține"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "A se păstra"
+     ]
+    },
+    {
+     "blue": [
+      "preservar"
+     ],
+     "purple": [
+      "A proteja"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Preservar de",
+      "Preservar"
+     ]
+    },
+    {
+     "blue": [
+      "Conservar",
+      "mantener"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:564",
+  "level": "C1",
+  "de": "aufrechterhalten",
+  "es": "mantener en vigor",
+  "type": "DE",
+  "translation": "a menține în vigoare",
+  "forms": [
+   "mantener en vigor",
+   "mantiene en vigor",
+   "mantuvo en vigor",
+   "mantener",
+   "mantengo",
+   "mantuvo",
+   "en vigor",
+   "estar en vigor",
+   "entrar en vigor",
+   "entrará en vigor",
+   "entra en vigor",
+   "la vigencia",
+   "vigencia",
+   "mantener el contacto",
+   "manteniendo el contacto",
+   "mantener el orden"
+  ],
+  "explanation": [
+   "Ideea principală: mantener en vigor înseamnă a menține în vigoare (o lege, un contract, o interdicție): El Gobierno mantiene en vigor las restricciones. Mantener se conjugă ca tener: mantengo, mantuvo.",
+   "A fi în vigoare — estar en vigor; a intra în vigoare — entrar en vigor. Perioadă de valabilitate — la vigencia.",
+   "A menține (legătura, ordinea, poziția) — mantener: mantener el contacto, mantener el orden, mantener su postura."
+  ],
+  "examples": [
+   {
+    "es": "El tribunal mantuvo en vigor la sentencia.",
+    "lv": "Instanța a menținut în vigoare sentința."
+   },
+   {
+    "es": "La prohibición sigue en vigor hasta junio.",
+    "lv": "Interdicția rămâne în vigoare până în iunie."
+   },
+   {
+    "es": "La nueva ley entrará en vigor el uno de enero.",
+    "lv": "Noua lege va intra în vigoare la întâi ianuarie."
+   },
+   {
+    "es": "Seguimos manteniendo el contacto después de tantos años.",
+    "lv": "Continuăm să menținem legătura după atâția ani."
+   },
+   {
+    "es": "A pesar de las críticas, mantuvo su postura.",
+    "lv": "În ciuda criticilor, și-a menținut poziția."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entrar en vigor",
+    "meaning": "a intra în vigoare",
+    "example": "El acuerdo entra en vigor hoy. – Acordul intră în vigoare astăzi."
+   },
+   {
+    "word": "la vigencia",
+    "meaning": "valabilitate",
+    "example": "El contrato tiene una vigencia de un año. – Contractul are o valabilitate de un an."
+   },
+   {
+    "word": "mantener el orden",
+    "meaning": "a menține ordinea",
+    "example": "La policía mantiene el orden. – Poliția menține ordinea."
+   }
+  ],
+  "tip": [
+   "A intra în vigoare — entrar en vigor.",
+   "A menține legătura — mantener el contacto."
+  ],
+  "important": [
+   "Mantener: mantengo, mantuvo (ca tener).",
+   "En vigor se folosește fără articol."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mantener en vigor",
+      "mantiene en vigor",
+      "en vigor",
+      "mantener",
+      "Mantener",
+      "mantengo",
+      "mantuvo"
+     ],
+     "purple": [
+      "a menține în vigoare"
+     ]
+    },
+    {
+     "blue": [
+      "entrar en vigor",
+      "estar en vigor",
+      "la vigencia",
+      "en vigor",
+      "vigencia"
+     ],
+     "purple": [
+      "A fi în vigoare",
+      "a intra în vigoare",
+      "Perioadă de valabilitate"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener el orden",
+      "mantener"
+     ],
+     "purple": [
+      "A menține"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mantuvo en vigor",
+       "en vigor",
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "a menținut în vigoare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "în vigoare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrará en vigor",
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "va intra în vigoare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manteniendo el contacto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "menținem legătura"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "și-a menținut poziția"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entrar en vigor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a intra în vigoare"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vigencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "valabilitate"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener el orden"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a menține ordinea"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entrar en vigor",
+      "en vigor"
+     ],
+     "purple": [
+      "A intra în vigoare"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener"
+     ],
+     "purple": [
+      "A menține legătura"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Mantener",
+      "mantengo",
+      "mantuvo"
+     ]
+    },
+    {
+     "blue": [
+      "En vigor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:27",
+  "level": "C2",
+  "de": "Gewichtseinheit",
+  "es": "la unidad de peso",
+  "type": "DE",
+  "translation": "unitate de greutate",
+  "forms": [
+   "la unidad de peso",
+   "unidad de peso",
+   "las unidades de peso",
+   "el kilogramo",
+   "kilogramo",
+   "el kilo",
+   "kilo",
+   "el gramo",
+   "gramos",
+   "la tonelada",
+   "toneladas",
+   "la libra",
+   "la báscula",
+   "la balanza",
+   "la unidad de volumen",
+   "unidad de volumen",
+   "el litro"
+  ],
+  "explanation": [
+   "Ideea principală: la unidad de peso înseamnă unitate de măsură a greutății (masei): El kilogramo es la unidad de peso más usada. La plural — las unidades de peso.",
+   "Unități de măsură: el gramo, el kilo (el kilogramo), la tonelada; în Marea Britanie și SUA — la libra (livra).",
+   "Cântar — la báscula (pentru persoane, de dimensiuni mari), la balanza (în bucătărie, în magazin). Unitate de măsură a volumului — la unidad de volumen: el litro."
+  ],
+  "examples": [
+   {
+    "es": "El kilogramo es la unidad de peso del sistema internacional.",
+    "lv": "Kilogramul este unitatea de măsură a masei din sistemul internațional."
+   },
+   {
+    "es": "En Estados Unidos usan la libra como unidad de peso.",
+    "lv": "În Statele Unite se folosește livra ca unitate de greutate."
+   },
+   {
+    "es": "El camión lleva veinte toneladas de arena.",
+    "lv": "Camionul transportă douăzeci de tone de nisip."
+   },
+   {
+    "es": "Quería medio kilo de tomates, por favor.",
+    "lv": "Aș dori jumătate de kilogram de roșii, vă rog."
+   },
+   {
+    "es": "El litro es una unidad de volumen.",
+    "lv": "Litrul este o unitate de volum."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tonelada",
+    "meaning": "tonă",
+    "example": "La piedra pesa una tonelada. – Piatra cântărește o tonă."
+   },
+   {
+    "word": "la balanza",
+    "meaning": "cântar (de bucătărie)",
+    "example": "Pon la harina en la balanza. – Pune făina pe cântar."
+   },
+   {
+    "word": "el gramo",
+    "meaning": "gram",
+    "example": "Cien gramos de jamón, por favor. – O sută de grame de șuncă, vă rog."
+   }
+  ],
+  "tip": [
+   "Jumătate de kilogram — medio kilo.",
+   "Unitate de greutate — unidad de peso."
+  ],
+  "important": [
+   "La unidad este feminin; la plural: las unidades.",
+   "În limba vorbită se folosește mai des el kilo decât el kilogramo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "las unidades de peso",
+      "la unidad de peso",
+      "unidades de peso",
+      "unidad de peso",
+      "El kilogramo",
+      "kilogramo"
+     ],
+     "purple": [
+      "unitate de măsură a greutății"
+     ]
+    },
+    {
+     "blue": [
+      "el kilogramo",
+      "la tonelada",
+      "kilogramo",
+      "la libra",
+      "el gramo",
+      "tonelada",
+      "el kilo",
+      "gramo",
+      "libra",
+      "kilo"
+     ]
+    },
+    {
+     "blue": [
+      "la unidad de volumen",
+      "unidad de volumen",
+      "la balanza",
+      "la báscula",
+      "el litro",
+      "balanza",
+      "báscula",
+      "litro"
+     ],
+     "purple": [
+      "Cântar",
+      "Unitate de măsură a volumului"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la unidad de peso",
+       "unidad de peso",
+       "El kilogramo",
+       "kilogramo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kilogramul",
+       "unitatea de măsură a masei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de peso",
+       "la libra",
+       "libra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "livra",
+       "unitate de greutate"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "toneladas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tone"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "kilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jumătate de kilogram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de volumen",
+       "El litro",
+       "litro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Litrul",
+       "unitate de volum"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tonelada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tonă"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la balanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cântar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gramo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gram"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "kilo"
+     ],
+     "purple": [
+      "Jumătate de kilogram"
+     ]
+    },
+    {
+     "blue": [
+      "unidad de peso"
+     ],
+     "purple": [
+      "Unitate de greutate"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "el kilogramo",
+      "kilogramo",
+      "kilo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2:54",
+  "level": "C2",
+  "de": "Personenkraftwagen",
+  "es": "el turismo",
+  "type": "USAGE",
+  "translation": "autoturism; mașină; turism",
+  "forms": [
+   "el turismo",
+   "turismo",
+   "turismos",
+   "el coche",
+   "coche",
+   "el turista",
+   "turistas",
+   "el camión",
+   "camión",
+   "la furgoneta",
+   "furgoneta",
+   "el todoterreno",
+   "el vehículo",
+   "vehículos"
+  ],
+  "explanation": [
+   "Ideea principală: el turismo în limbajul oficial (circulație rutieră, statistică, asigurări) înseamnă autoturism: Chocaron un camión y un turismo. În limbajul de zi cu zi — el coche.",
+   "Sensul obișnuit al substantivului el turismo este turism: El turismo es clave para la economía. Turist — el turista. Contextul indică sensul.",
+   "Alte vehicule: el camión (camion), la furgoneta (furgonetă), el todoterreno (mașină de teren). În limbaj formal, vehicul — el vehículo."
+  ],
+  "examples": [
+   {
+    "es": "El accidente fue entre un camión y un turismo.",
+    "lv": "Accidentul a avut loc între un camion și un autoturism."
+   },
+   {
+    "es": "Las ventas de turismos han bajado este año.",
+    "lv": "Vânzările de autoturisme au scăzut anul acesta."
+   },
+   {
+    "es": "He dejado el coche en el garaje.",
+    "lv": "Am lăsat mașina în garaj."
+   },
+   {
+    "es": "El turismo es muy importante para las islas.",
+    "lv": "Turismul este foarte important pentru insule."
+   },
+   {
+    "es": "Alquilamos una furgoneta para la mudanza.",
+    "lv": "Am închiriat o furgonetă pentru mutare."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el vehículo",
+    "meaning": "vehicul",
+    "example": "Los vehículos deben circular despacio. – Vehiculele trebuie să circule încet."
+   },
+   {
+    "word": "el turista",
+    "meaning": "turist",
+    "example": "Hay muchos turistas en verano. – Vara sunt mulți turiști."
+   },
+   {
+    "word": "el todoterreno",
+    "meaning": "mașină de teren",
+    "example": "Para el campo necesitas un todoterreno. – Pentru zona rurală ai nevoie de o mașină de teren."
+   }
+  ],
+  "tip": [
+   "În limbajul de zi cu zi, autoturism — el coche.",
+   "În știri, „un turismo” înseamnă autoturism, nu turism."
+  ],
+  "important": [
+   "El turismo (mașină) se folosește doar în limbajul oficial.",
+   "La plural — los turismos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el turismo",
+      "el coche",
+      "turismo",
+      "camión",
+      "coche"
+     ],
+     "purple": [
+      "autoturism"
+     ]
+    },
+    {
+     "blue": [
+      "el turismo",
+      "El turismo",
+      "el turista",
+      "turismo",
+      "turista"
+     ],
+     "purple": [
+      "turism",
+      "Turist"
+     ]
+    },
+    {
+     "blue": [
+      "el todoterreno",
+      "la furgoneta",
+      "el vehículo",
+      "todoterreno",
+      "furgoneta",
+      "el camión",
+      "vehículo",
+      "camión"
+     ],
+     "purple": [
+      "camion",
+      "furgonetă",
+      "mașină de teren",
+      "vehicul"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "turismo",
+       "camión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "camion",
+       "autoturism"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "turismos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "autoturisme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el coche",
+       "coche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mașina"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El turismo",
+       "turismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Turismul"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "furgoneta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "furgonetă"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vehículo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vehicul"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el turista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "turist"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el todoterreno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mașină de teren"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el coche",
+      "coche"
+     ],
+     "purple": [
+      "autoturism"
+     ]
+    },
+    {
+     "blue": [
+      "turismo"
+     ],
+     "purple": [
+      "autoturism",
+      "turism"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El turismo",
+      "turismo"
+     ],
+     "purple": [
+      "mașină"
+     ]
+    },
+    {
+     "blue": [
+      "turismos"
+     ]
+    }
+   ]
+  }
+ }
+]
