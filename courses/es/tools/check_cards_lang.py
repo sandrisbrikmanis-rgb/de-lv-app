@@ -396,6 +396,14 @@ LANG = {
                foreign='āčēģīķļņšūžåøßąćęłńśźżđěřůäöãõìòőűşţșțăĀČĒĢĪĶĻŅŠŪŽÅØŁŃŚŹŻĆĐÄÖÃÕÌÒȘȚĂ', blue_ref=('en', 'de', 'hu'),
                blue_e={'a', 'as', 'y', 'en', 'de', 'des', 'du', 'que', 'qui', 'si', 'se', 'me', 'te', 'la', 'le', 'les', 'un', 'tu', 'es', 'son', 'ni', 'on', 'nos', 'ce', 'par', 'sur', 'pour', 'sans', 'entre', 'contre', 'plus', 'tes', 'ses', 'mes', 'va', 'vas', 'sale', 'tarde', 'grande', 'mal', 'plan', 'sol', 'pan', 'dos', 'animal', 'total', 'final', 'normal', 'radio', 'piano', 'moto', 'taxi', 'libre', 'simple', 'triste', 'grave', 'noble', 'double', 'possible', 'horrible', 'terrible', 'venir', 'partir', 'sentir', 'servir', 'dormir', 'table', 'base', 'gratis', 'menu', 'coma', 'social', 'local', 'capital', 'original', 'principal', 'sensible', 'responsable', 'probable', 'culture', 'nature', 'port', 'lit', 'ton', 'ta', 'ma', 'sa', 'lui', 'ici', 'bien', 'rien', 'mois', 'tous', 'tout', 'ont', 'est', 'et', 'ou', 'il', 'ils', 'elle', 'nous', 'vous', 'singular', 'plural', 'verbo'},
                badwords=r"(?!)"),  # nevēlamās formas — fr_rules.BAD
+    # sq: albāņu — standarta shqip (Drejtshkrimi 1973, FGJSH; kā data/sq): „Ideja kryesore:” (802×) + mazais burts, „Format:” (161×), pēdiņas „…“ (iekšējās «…»), domuzīme skaidrojumos „—”, taisns apostrofs ' (s'kam, ç'është, t'i),
+    # uzruna ti, usted / ustedes / vosotros → ju (mazais burts) + 2. pers. daudzsk. Hunspell sq_AL (LibreOffice sq_AL/sq_AL.{dic,aff}). Formas/nozīmes: fjalorthi.com, claude_threads/sq_fj.py (fjale.al).
+    # sqv2 — claude_threads/fin_sq/sq_rules.py: albāņu galotne pie spāņu vārda → E; neiztulkots spāņu vārds, të + īstenības izteiksme, të nuk, nyja (dzimte, trūkst), locījums aiz prievārda, pulksteņa/gadu hispānismi, uzruna ju, kails spāņu por/para/se/si, termini, pēdiņas → W.
+    'sq': dict(hun=CACHE + '/sq/sq_AL', main='Ideja kryesore:', quotes='„“«»', letters='', sqv2=True,
+               lvname=r'(?<![^\W\d_])(?:[Ll]etonisht\w*|[Ll]etonez\w*|Letoni(?:në|së)?)(?![^\W\d_])', strip=r'(?:i|e|të|së)', badquotes='”"‘’‚‹›', main_lower=True, script='lat',
+               foreign='āčēģīķļņšūžåøæßąćęłńśźżđěřůäöãõìòèàùïîôâêûőűÿşţșțăĀČĒĢĪĶĻŅŠŪŽÅØÆŁŃŚŹŻĆĐÄÖÃÕÌÒÈÀÙÏÎÔÂÊÛȘȚĂ', blue_ref=('en', 'de', 'hu'),
+               blue_e={'a', 'e', 'i', 'o', 'u', 'y', 'me', 'te', 'ti', 'tu', 'se', 'si', 'mi', 'la', 'le', 'de', 'del', 'do', 'di', 'un', 'por', 'para', 'as', 'ha', 'he', 'mal', 'mar', 'mas', 'ora', 'hora', 'era', 'ama', 'va', 'ven', 've', 'ajo', 'ata', 'ato', 'sapo', 'mira', 'mire', 'mora', 'gota', 'copa', 'bota', 'nata', 'pata', 'rosa', 'pena', 'pare', 'fama', 'dele', 'vale', 'bien', 'nota', 'lista', 'festa', 'zona', 'persona', 'firma', 'fruta', 'data', 'vida', 'vela', 'radio', 'hotel', 'bar', 'film', 'tren', 'sport', 'euro', 'test', 'foto', 'video', 'temperatura', 'oferta', 'opera', 'porta', 'tableta', 'revista', 'ton', 'gris', 'litar', 'veto', 'vete', 'paga', 'vote', 'solo', 'gente', 'pasta', 'tres', 'ese', 'fin', 'plan', 'pro', 'pan', 'sal'},
+               badwords=r"(?!)"),  # nevēlamās formas — sq_rules.BAD
 }
 # sr ijek: vārdi ar ije/je, kuriem ekavisks atvasinājums sakrīt ar citu vārdu (nav ijekavica)
 IJEK_OK = {'nije', 'dobije', 'pije', 'bije', 'pobije', 'ubije', 'šije', 'krije', 'otkrije', 'pokrije', 'sakrije', 'umije',
@@ -523,6 +531,13 @@ def fr_rules():
     return M
 
 
+def sq_rules():
+    p = os.path.join(HERE, 'claude_threads', 'fin_sq')
+    if p not in sys.path: sys.path.insert(0, p)
+    import sq_rules as M
+    return M
+
+
 class Spell:
     def __init__(self, path, ok=(), cyr=False):
         self.cyr = cyr if hasattr(cyr, 'search') else (CYR if cyr else None)  # kirilicas/grieķu valodai vārds bez kirilicas nav mērķvalodas vārds (uk_UA spylls pieņem jebkuru latīņu vārdu)
@@ -621,7 +636,7 @@ _REF = {}
 def blue_ref_n(l, cfg, cid, where, term, dflt):
     """cik reižu spāņu vārds tiešām ir tekstā — mazākais skaits atsauces valodu kartītēs (LV „ir/tu/par” ir arī LV vārdi)"""
     m = re.search(r'(explanation|tip|important)\[(\d+)\]', where)
-    if not m or ((cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2')) and term[:1].isupper()): return dflt  # pt: „Ser —” teikuma sākumā ir spāņu vārds kā LV
+    if not m or ((cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2') or cfg.get('sqv2')) and term[:1].isupper()): return dflt  # pt: „Ser —” teikuma sākumā ir spāņu vārds kā LV
     if not _REF:
         import glob
         for r in cfg['blue_ref']:
@@ -696,7 +711,7 @@ def check_file(l, path, cfg, SP, ES, G, report):
             lt = LT.get(k, '')
             if not t.strip(): R('E', f'{k}: tukšs'); continue
             if t == lt and toks(lt) and any(w.lower() not in S for w in toks(lt)) \
-                    and not ((cfg.get('rov2') or cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2')) and all(w.lower() in S or ES(w) for w in toks(lt))) \
+                    and not ((cfg.get('rov2') or cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2') or cfg.get('sqv2')) and all(w.lower() in S or ES(w) for w in toks(lt))) \
                     and not all(SP(w) for w in toks(t)):  # pl „astma” = LV „astma”
                 R('E', f'{k}: netulkots (= LV): {t[:70]}')
             bad_l = {ch for ch in t if (ch in LV_LETTERS or ch in DE_LETTERS) and ch not in cfg['letters']}
@@ -853,6 +868,11 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 pure = k.startswith('examples') or k.endswith('.example') or k.endswith('.meaning') or k == 'translation'
                 es_src = c['examples'][int(k[9])]['es'] if k.startswith('examples') else es_part(c['comparison'][int(k[11])]['example'])[0] if k.endswith('.example') else ''
                 for x in fr_rules().check(t, pure, S, SP, ES, es_src, [c['es'], *c['forms'], lt]): R('W', f'{k}: {x}')
+            if cfg.get('sqv2'):  # sq: fin_sq/sq_rules.py
+                pure = k.startswith('examples') or k.endswith('.example') or k.endswith('.meaning') or k == 'translation'
+                es_src = c['examples'][int(k[9])]['es'] if k.startswith('examples') else es_part(c['comparison'][int(k[11])]['example'])[0] if k.endswith('.example') else ''
+                for x in sq_rules().suffix(t, S, SP, ES, lt): R('E', f'{k}: {x}')
+                for x in sq_rules().check(t, pure, S, SP, ES, es_src, lt, k == 'explanation[0]', [c['es'], *c['forms'], lt]): R('W', f'{k}: {x}')
             if cfg.get('svsuf'):  # sv: zviedru galotne/artikuls/ģenitīvs pie spāņu vārda („sers”, „ser-et”, „ser:s” ✗ → „verbet ser”, „formerna av verbet ser”)
                 for m in re.finditer(r"(?<![^\W\d_])([A-Za-záéíóúüñÁÉÍÓÚÑ]+)[-:'’](s|n|t|en|et|na|ns|ens|ets|nas|arna|erna|orna|ar|er|or|ns)(?![^\W\d_])", t):
                     b = m.group(1)
@@ -1196,6 +1216,8 @@ def check_file(l, path, cfg, SP, ES, G, report):
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x) and len(x) > 2 and len(w) - len(x) <= 5 for x in S))]
             if cfg.get('rov2'):  # ro: spāņu īpašvārds ar rumāņu galotni (Anei, Maríei, Madridului) — pareizi
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x[:-1]) and len(x) > 2 and len(w) - len(x) <= 4 for x in S))]
+            if cfg.get('sqv2'):  # sq: spāņu īpašvārds ar albāņu galotni (Juanin, Anës, Marías, Lópezit) — pareizi
+                unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x[:-1]) and len(x) > 2 and len(w) - len(x) <= 3 for x in S))]
             if cfg.get('huv2'):  # hu: spāņu īpašvārds ar ungāru galotni (Juannak, Anával, Lópezzel) — pareizi
                 unk = [w for w in unk if not (w[:1].isupper() and any(w.lower().startswith(x[:-1]) and len(x) > 2 and len(w) - len(x) <= 6 for x in S))]
             if cfg.get('elis'):  # it: itāļu artikuls + spāņu termins (nell'indefinido, l'imperfecto) — pareizi
@@ -1220,6 +1242,9 @@ def check_file(l, path, cfg, SP, ES, G, report):
             if cfg.get('ptv2') or cfg.get('itv2') or cfg.get('frv2'):  # violetais „«programa»” sedz portugāļu vārdu — zilais „programa” to neiekrāso (fin_pt/homograph_pt.py, fin_it/homograph_it.py)
                 for x in rules.get('purple', []) or []:
                     if '«' in str(x): tc_ = tc_.replace(x, ' ')
+            if cfg.get('sqv2'):  # sq: violetais „„radio“” (fin_sq/homograph_sq.py)
+                for x in rules.get('purple', []) or []:
+                    if '„' in str(x): tc_ = tc_.replace(x, ' ')
             for col, terms in rules.items():
                 if col == 'none' and terms is True: continue
                 if col not in allowed: R('E', f'{where}: krāsa {col} nav atļauta'); continue

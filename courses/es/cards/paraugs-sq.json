@@ -1,0 +1,931 @@
+[
+ {
+  "id": "a1:21",
+  "level": "A1",
+  "de": "aber",
+  "es": "pero",
+  "type": "DE",
+  "translation": "por",
+  "forms": [
+   "pero",
+   "sino"
+  ],
+  "explanation": [
+   "Ideja kryesore: lidhëza pero do të thotë „por“ — ajo shton një kundërvënie ose një kufizim: Es caro, pero bueno.",
+   "Kur pjesa e parë është mohuese dhe e dyta e korrigjon atë („jo …, por …“), përdoret sino: No es rojo, sino azul.",
+   "Para lidhëzës pero zakonisht vihet presje."
+  ],
+  "examples": [
+   {
+    "es": "Es caro, pero muy bueno.",
+    "lv": "Është i shtrenjtë, por shumë i mirë."
+   },
+   {
+    "es": "Quiero ir, pero no tengo tiempo.",
+    "lv": "Dua të shkoj, por nuk kam kohë."
+   },
+   {
+    "es": "Hablo inglés, pero no muy bien.",
+    "lv": "Flas anglisht, por jo shumë mirë."
+   },
+   {
+    "es": "No es mi hermano, sino mi primo.",
+    "lv": "Nuk është vëllai im, por kushëriri im."
+   },
+   {
+    "es": "Pero ¿qué dices?",
+    "lv": "Por çfarë po thua?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sino",
+    "meaning": "por (jo …, por …)",
+    "example": "No vivo en Madrid, sino en Toledo. – Nuk jetoj në Madrid, por në Toledo."
+   },
+   {
+    "word": "aunque",
+    "meaning": "megjithëse, edhe pse",
+    "example": "Salgo aunque llueve. – Dal, megjithëse bie shi."
+   },
+   {
+    "word": "sin embargo",
+    "meaning": "megjithatë",
+    "example": "Es difícil; sin embargo, es posible. – Është e vështirë; megjithatë, është e mundur."
+   }
+  ],
+  "tip": [
+   "Nëse më parë është fjala no dhe ti po korrigjon diçka — sino; përndryshe — pero.",
+   "Fjalës shqipe „por“ mund t'i përgjigjen të dyja: provo nëse mund të thuash „jo …, por …“."
+  ],
+  "important": [
+   "Mos thuaj No es rojo, pero azul; e saktë është: No es rojo, sino azul.",
+   "Lidhëza pero mund të qëndrojë edhe në fillim të fjalisë për të shprehur habi: Pero ¿por qué?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pero"
+     ],
+     "purple": [
+      "por"
+     ]
+    },
+    {
+     "blue": [
+      "sino"
+     ],
+     "purple": [
+      "por"
+     ]
+    },
+    {
+     "blue": [
+      "pero"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Por"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "por"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aunque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "megjithëse",
+       "edhe pse"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sin embargo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "megjithatë"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sino",
+      "pero"
+     ]
+    },
+    {
+     "purple": [
+      "por"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pero",
+      "sino"
+     ]
+    },
+    {
+     "blue": [
+      "pero",
+      "Pero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:78",
+  "level": "A1",
+  "de": "bei",
+  "es": "en casa de • cerca de",
+  "type": "DE",
+  "translation": "te; pranë",
+  "forms": [
+   "en casa de",
+   "cerca de",
+   "cerca del"
+  ],
+  "explanation": [
+   "Ideja kryesore: „te dikush“ (në shtëpinë e tij) në spanjisht thuhet en casa de: Estoy en casa de mis padres. „Pranë diçkaje“ thuhet cerca de: cerca de la estación.",
+   "Të shkosh te mjeku ose te floktari thuhet ir al médico, ir a la peluquería; të jesh te mjeku thuhet estar en el médico.",
+   "Cerca de + el bashkohen në cerca del: cerca del centro."
+  ],
+  "examples": [
+   {
+    "es": "Esta noche duermo en casa de Ana.",
+    "lv": "Sonte fle te Ana."
+   },
+   {
+    "es": "Vivimos cerca de la estación.",
+    "lv": "Jetojmë pranë stacionit."
+   },
+   {
+    "es": "El hotel está cerca del centro.",
+    "lv": "Hoteli është pranë qendrës."
+   },
+   {
+    "es": "Mañana voy al médico.",
+    "lv": "Nesër shkoj te mjeku."
+   },
+   {
+    "es": "Trabajo en una empresa alemana.",
+    "lv": "Punoj në një ndërmarrje gjermane."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "junto a",
+    "meaning": "fare pranë",
+    "example": "Siéntate junto a la ventana. – Ulu fare pranë dritares."
+   },
+   {
+    "word": "al lado de",
+    "meaning": "ngjitur me",
+    "example": "La farmacia está al lado del banco. – Farmacia është ngjitur me bankën."
+   },
+   {
+    "word": "lejos de",
+    "meaning": "larg",
+    "example": "Vivo lejos del trabajo. – Jetoj larg punës."
+   }
+  ],
+  "tip": [
+   "Në shtëpinë e dikujt — en casa de; në afërsi — cerca de.",
+   "Të shkosh te mjeku — ir al médico."
+  ],
+  "important": [
+   "Mos thuaj cerca Ana, nëse ke parasysh „te Ana“; e saktë është: en casa de Ana.",
+   "Cerca de do të thotë „pranë, jo larg“, e jo „fare ngjitur“ — për këtë përdoret junto a."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "te dikush",
+      "Pranë diçkaje"
+     ]
+    },
+    {
+     "blue": [
+      "ir al médico",
+      "ir a la peluquería",
+      "estar en el médico"
+     ],
+     "purple": [
+      "te mjeku",
+      "te floktari"
+     ]
+    },
+    {
+     "blue": [
+      "Cerca de",
+      "cerca del"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en casa de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "te"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pranë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerca del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pranë"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {
+      "purple": [
+       "te mjeku"
+      ]
+     }
+    },
+    {
+     "es": {},
+     "lv": {
+      "purple": [
+       "në një ndërmarrje"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "junto a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fare pranë"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "al lado de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ngjitur me"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lejos de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "larg"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en casa de",
+      "cerca de"
+     ],
+     "purple": [
+      "Në shtëpinë e dikujt",
+      "në afërsi"
+     ]
+    },
+    {
+     "blue": [
+      "ir al médico"
+     ],
+     "purple": [
+      "te mjeku"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en casa de"
+     ],
+     "purple": [
+      "te Ana"
+     ]
+    },
+    {
+     "blue": [
+      "Cerca de",
+      "junto a"
+     ],
+     "purple": [
+      "pranë",
+      "fare ngjitur"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:542",
+  "level": "A1",
+  "de": "sein",
+  "es": "ser • estar",
+  "type": "PAIR",
+  "translation": "jam",
+  "forms": [
+   "ser",
+   "estar",
+   "soy",
+   "eres",
+   "es",
+   "somos",
+   "son",
+   "estoy",
+   "estás",
+   "está",
+   "estamos",
+   "están"
+  ],
+  "explanation": [
+   "Ideja kryesore: foljes shqipe „jam“ i përgjigjen dy folje spanjolle. Ser tregon se çfarë është dikush ose diçka: identitetin, prejardhjen, profesionin, cilësinë (Soy Ana, Soy de Riga, Es médico). Estar tregon se ku ndodhet dikush ose diçka dhe në çfarë gjendjeje është (Estoy en casa, Estoy cansado).",
+   "Të dyja foljet janë të parregullta. Ser: soy, eres, es, somos, sois, son; fui; era. Estar: estoy, estás, está, estamos, estáis, están; estuve.",
+   "Me disa mbiemra kuptimi ndryshon: ser listo (jam i zgjuar) — estar listo (jam gati), ser aburrido (jam i mërzitshëm) — estar aburrido (jam i mërzitur)."
+  ],
+  "examples": [
+   {
+    "es": "Soy profesora.",
+    "lv": "Jam mësuese."
+   },
+   {
+    "es": "Estoy en la oficina.",
+    "lv": "Jam në zyrë."
+   },
+   {
+    "es": "Madrid es muy bonita.",
+    "lv": "Madridi është shumë i bukur."
+   },
+   {
+    "es": "Hoy estoy muy contento.",
+    "lv": "Sot jam shumë i gëzuar."
+   },
+   {
+    "es": "La fiesta es en mi casa.",
+    "lv": "Festa bëhet në shtëpinë time."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hay",
+    "meaning": "ka (ekziston)",
+    "example": "Hay un bar aquí. – Ka një bar këtu."
+   },
+   {
+    "word": "tener",
+    "meaning": "kam",
+    "example": "Tengo un hermano. – Kam një vëlla."
+   },
+   {
+    "word": "estar + -ando",
+    "meaning": "jam duke (veprim në vazhdim)",
+    "example": "Estoy comiendo. – Jam duke ngrënë."
+   }
+  ],
+  "tip": [
+   "Kush është? Si është nga natyra? — ser. Ku është? Si ndihet? — estar.",
+   "Për ngjarjet (festë, koncert) përdoret ser: El concierto es en el parque."
+  ],
+  "important": [
+   "Vendndodhja shprehet me foljen estar: Riga está en Letonia, jo Riga es en Letonia.",
+   "Mos thuaj Soy cansado; e saktë është: Estoy cansado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Ser",
+      "Soy",
+      "Es",
+      "Estar",
+      "Estoy"
+     ],
+     "purple": [
+      "jam"
+     ]
+    },
+    {
+     "blue": [
+      "Ser",
+      "soy",
+      "eres",
+      "es",
+      "somos",
+      "son",
+      "Estar",
+      "estoy",
+      "estás",
+      "está",
+      "estamos",
+      "están"
+     ]
+    },
+    {
+     "blue": [
+      "ser listo",
+      "estar listo",
+      "ser aburrido",
+      "estar aburrido"
+     ],
+     "purple": [
+      "jam i zgjuar",
+      "jam gati",
+      "jam i mërzitshëm",
+      "jam i mërzitur"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Soy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "është"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bëhet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hay"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kam"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar + -ando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jam duke"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ser",
+      "estar"
+     ]
+    },
+    {
+     "blue": [
+      "ser"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar",
+      "está"
+     ]
+    },
+    {
+     "blue": [
+      "Soy",
+      "Estoy"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:547",
+  "level": "A1",
+  "de": "sich",
+  "es": "se",
+  "type": "DE",
+  "translation": "veten; vetes",
+  "forms": [
+   "se",
+   "me",
+   "te",
+   "nos",
+   "os",
+   "sé"
+  ],
+  "explanation": [
+   "Ideja kryesore: përemri se është vetvetor dhe i takon vetës së tretë (ai, ajo, ju si formë mirësjelljeje, ata, ato): Se lava (ai lahet). Për vetat e tjera përdoren format me, te, nos, os.",
+   "Përemri se vendoset para foljes: Se levanta temprano. Në paskajore dhe në urdhërore ai i ngjitet foljes në fund: levantarse, levántate.",
+   "Përemri se shpreh edhe një veprim të përgjithshëm: Aquí se habla español (këtu flitet spanjisht), ¿Cómo se dice? (si thuhet?)."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermano se llama Luis.",
+    "lv": "Vëllai im quhet Luis."
+   },
+   {
+    "es": "Se levanta a las seis.",
+    "lv": "Ai ngrihet në orën gjashtë."
+   },
+   {
+    "es": "Me ducho por la mañana.",
+    "lv": "Bëj dush në mëngjes."
+   },
+   {
+    "es": "¿Cómo se escribe esta palabra?",
+    "lv": "Si shkruhet kjo fjalë?"
+   },
+   {
+    "es": "Aquí no se puede fumar.",
+    "lv": "Këtu nuk lejohet të pihet duhan."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sé",
+    "meaning": "di",
+    "example": "No lo sé. – Nuk e di."
+   },
+   {
+    "word": "le",
+    "meaning": "atij, asaj",
+    "example": "Le doy el libro. – I jap librin."
+   },
+   {
+    "word": "sí mismo",
+    "meaning": "vetveten",
+    "example": "Habla de sí mismo. – Ai flet për vetveten."
+   }
+  ],
+  "tip": [
+   "me lavo, te lavas, se lava, nos lavamos, os laváis, se lavan.",
+   "Përemri se + veta e tretë = „këtu flitet / thuhet / lejohet“."
+  ],
+  "important": [
+   "Përemri se shkruhet pa shenjë theksi; forma sé („di“) shkruhet me shenjë theksi.",
+   "Në shqip këtë kuptim e shpreh shpesh vetë forma e foljes (lahet), kurse në spanjisht përdoret një fjalë më vete: se lava."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se lava",
+      "nos",
+      "os"
+     ],
+     "purple": [
+      "lahet"
+     ]
+    },
+    {
+     "blue": [
+      "Se levanta",
+      "levantarse",
+      "levántate"
+     ]
+    },
+    {
+     "blue": [
+      "se habla",
+      "se dice"
+     ],
+     "purple": [
+      "flitet",
+      "thuhet"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se llama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "quhet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se levanta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ngrihet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me ducho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bëj dush"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se escribe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shkruhet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se puede"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lejohet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sé"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "di"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "le"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atij",
+       "asaj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sí mismo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vetveten"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me lavo",
+      "te lavas",
+      "se lava",
+      "nos lavamos",
+      "os laváis",
+      "se lavan"
+     ]
+    },
+    {
+     "purple": [
+      "flitet",
+      "thuhet",
+      "lejohet"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sé"
+     ],
+     "purple": [
+      "di"
+     ]
+    },
+    {
+     "blue": [
+      "se lava"
+     ],
+     "purple": [
+      "lahet"
+     ]
+    }
+   ]
+  }
+ }
+]
