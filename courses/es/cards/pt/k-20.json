@@ -309,10 +309,11 @@
    "explanation": [
     {
      "blue": [
-      "empatados"
+      "empatados",
+      "estar empatado"
      ],
      "purple": [
-      "estar empatado"
+      "«estar empatado»"
      ]
     },
     {
@@ -1261,10 +1262,11 @@
     {
      "blue": [
       "difieren",
-      "difiere"
+      "difiere",
+      "diferir"
      ],
      "purple": [
-      "diferir"
+      "«diferir»"
      ]
     },
     {
@@ -1954,10 +1956,11 @@
    "explanation": [
     {
      "blue": [
-      "Acordamos"
+      "Acordamos",
+      "acordar"
      ],
      "purple": [
-      "acordar",
+      "«acordar»",
       "combinar"
      ]
     },
@@ -2196,7 +2199,8 @@
     {
      "blue": [
       "modificar el",
-      "cambiar"
+      "cambiar",
+      "que modificar"
      ],
      "purple": [
       "alterar",
@@ -3381,10 +3385,11 @@
     {
      "blue": [
       "perseguir un",
-      "persigue"
+      "persigue",
+      "perseguir"
      ],
      "purple": [
-      "perseguir",
+      "«perseguir»",
       "correr atrás de"
      ]
     },
@@ -4102,10 +4107,11 @@
      "blue": [
       "impedir que",
       "impidió",
-      "impide"
+      "impide",
+      "impedir"
      ],
      "purple": [
-      "impedir"
+      "«impedir»"
      ]
     },
     {
@@ -5552,10 +5558,11 @@
      "blue": [
       "evitar que",
       "Evito",
-      "Evita"
+      "Evita",
+      "evitar"
      ],
      "purple": [
-      "evitar"
+      "«evitar»"
      ]
     },
     {
@@ -5981,7 +5988,7 @@
   ],
   "explanation": [
    "Ideia principal: fazer um seguro — contratar un seguro: He contratado un seguro de viaje. Segurar algo — asegurar: Tenemos la casa asegurada.",
-   "El seguro significa seguro: seguro de coche, seguro médico, seguro de vida. Seguradora — la aseguradora, la compañía de seguros; apólice — la póliza.",
+   "El seguro significa «seguro»: seguro de coche, seguro médico, seguro de vida. Seguradora — la aseguradora, la compañía de seguros; apólice — la póliza.",
    "O verbo asegurar também significa afirmar, garantir: Te aseguro que es verdad."
   ],
   "examples": [
@@ -6057,10 +6064,11 @@
       "El seguro",
       "seguro de coche",
       "seguro de vida",
-      "póliza"
+      "póliza",
+      "seguro"
      ],
      "purple": [
-      "seguro",
+      "«seguro»",
       "Seguradora",
       "apólice"
      ]
@@ -6506,10 +6514,11 @@
    "explanation": [
     {
      "blue": [
-      "abastece"
+      "abastece",
+      "abastecer"
      ],
      "purple": [
-      "abastecer"
+      "«abastecer»"
      ]
     },
     {
@@ -7202,8 +7211,11 @@
    "explanation": [
     {
      "purple": [
-      "defender",
+      "«defender»",
       "proteger"
+     ],
+     "blue": [
+      "defender"
      ]
     },
     {
@@ -8353,10 +8365,11 @@
    "explanation": [
     {
      "blue": [
-      "confundí"
+      "confundí",
+      "confundir"
      ],
      "purple": [
-      "confundir"
+      "«confundir»"
      ]
     },
     {
@@ -8587,10 +8600,11 @@
    "explanation": [
     {
      "blue": [
-      "Renunció"
+      "Renunció",
+      "renunciar a"
      ],
      "purple": [
-      "renunciar a"
+      "«renunciar a»"
      ]
     },
     {
@@ -9531,10 +9545,11 @@
     {
      "blue": [
       "previsto",
-      "previó"
+      "previó",
+      "prever"
      ],
      "purple": [
-      "prever"
+      "«prever»"
      ]
     },
     {
@@ -9775,8 +9790,7 @@
       "idea"
      ],
      "purple": [
-      "representação teatral",
-      "Ideia"
+      "representação teatral"
      ]
     },
     {
@@ -10015,10 +10029,11 @@
    "explanation": [
     {
      "blue": [
-      "Prefiero"
+      "Prefiero",
+      "preferir"
      ],
      "purple": [
-      "preferir"
+      "«preferir»"
      ]
     },
     {
@@ -10739,10 +10754,11 @@
     {
      "blue": [
       "un arma",
-      "el arma"
+      "el arma",
+      "arma"
      ],
      "purple": [
-      "arma"
+      "«arma»"
      ]
     },
     {
@@ -11481,10 +11497,11 @@
       "la negativa",
       "negativa",
       "rechazar",
-      "Negó"
+      "Negó",
+      "negar"
      ],
      "purple": [
-      "negar",
+      "«negar»",
       "Recusar",
       "Recusa"
      ]

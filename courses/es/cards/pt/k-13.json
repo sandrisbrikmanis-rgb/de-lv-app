@@ -7551,6 +7551,9 @@
     {
      "purple": [
       "te preocupes"
+     ],
+     "blue": [
+      "No te preocupes"
      ]
     }
    ],
@@ -9683,7 +9686,8 @@
     },
     {
      "blue": [
-      "obstruir la"
+      "obstruir la",
+      "No obstruir"
      ],
      "purple": [
       "obstruir"
@@ -11445,10 +11449,11 @@
     },
     {
      "blue": [
-      "en contra"
+      "en contra",
+      "contra"
      ],
      "purple": [
-      "contra"
+      "«contra»"
      ]
     }
    ],
