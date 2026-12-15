@@ -1134,7 +1134,7 @@ a2:186	A2	Badminton	el bádminton	badminton	DE
 a2:726	A2	jedes Mal	cada vez	de fiecare dată	DE
 b1:3522	B1	jeweils	en cada ocasión	de fiecare dată	DE
 a2:456	A2	fallen	caer	a cădea	DE
-b2:622	B2	entfallen	omitirse • olvidarse	a cădea • a scăpa din minte • a fi omis	DE
+b2:622	B2	entfallen	omitirse • olvidarse	a scăpa din minte • a fi omis	LAB
 a2:670	A2	hinfallen	caerse	a cădea	DE
 a2:1197	A2	Schachtel	la caja	cutie	DE
 a2:772	A2	Kasse	la caja • la taquilla	casă de marcat • casierie	DE
@@ -1736,7 +1736,7 @@ b2:1197	B2	Korps	el cuerpo de ejército	corp de armată	LAB
 a2:1335	A2	sorgen	ocuparse de	a se ocupa de • a avea grijă de	LAB
 b1:2098	B1	pflegen	cuidar	a îngriji • a întreține	DE
 b1:2506	B1	schonen	preservar	a păstra • a proteja	LAB
-a2:1254	A2	Schuld	la culpa	vină • datorie • răspundere	DE
+a2:1254	A2	Schuld	la culpa	vină • răspundere	LAB
 b1:2525	B1	Schuld	tener la culpa	a fi vinovat	LAB
 a2:646	A2	heilen	curar	a vindeca	DE
 b1:1677	B1	kurieren	sanar	a vindeca • a se vindeca	LAB
@@ -4636,7 +4636,7 @@ b1:1990	B1	Nordpol	el polo norte	Polul Nord	DE
 b1:1994	B1	Notausgang	la salida de emergencia	ieșire de urgență	DE
 b1:1995	B1	Notdienst	el servicio de emergencia	serviciu de urgență	DE
 b1:1996	B1	Notfall	la emergencia	caz de urgență • urgență	DE
-b1:1998	B1	nüchtern	sobrio	treaz • nebăut • pe stomacul gol	DE
+b1:1998	B1	nüchtern	sobrio	treaz • nebăut	LAB
 b1:1999	B1	nutzbar	utilizable	utilizabil	DE
 b1:2002	B1	Oase	el oasis	oază	DE
 b1:2004	B1	Obdachlose	la persona sin hogar	persoană fără adăpost	LAB
@@ -4659,7 +4659,7 @@ b1:2029	B1	Operation	la operación	operație	DE
 b1:2030	B1	Operette	la opereta	operetă	DE
 b1:2031	B1	Opernglas	los gemelos de teatro	binoclu de teatru	DE
 b1:2032	B1	Opernhaus	el teatro de ópera	operă	DE
-b1:2033	B1	Opfer	la víctima	victimă • sacrificiu	DE
+b1:2033	B1	Opfer	la víctima	victimă	LAB
 b1:2035	B1	Orchester	la orquesta	orchestră	DE
 b1:2038	B1	Organisation	la organización	organizație	DE
 b1:2039	B1	Organismus	el organismo	organism	DE
@@ -4820,7 +4820,7 @@ b1:2273	B1	Reisespesen	los gastos de viaje	cheltuieli de călătorie	DE
 b1:2274	B1	Reisende	el viajero	călător	DE
 b1:2276	B1	Reiter	el/la jinete	călăreț	DE
 b1:2277	B1	Reitsport	el deporte ecuestre	sport ecvestru • călărie	DE
-b1:2278	B1	reizen	irritar	a irita • a provoca • a atrage	DE
+b1:2278	B1	reizen	irritar	a irita • a provoca	LAB
 b1:2281	B1	reklamieren	reclamar	a face o reclamație	DE
 b1:2283	B1	Rekorder	la grabadora	casetofon • aparat de înregistrare	DE
 b1:2284	B1	Rektor	el rector	rector • director de școală	DE
@@ -4911,7 +4911,7 @@ b1:2420	B1	scheinbar	aparente	aparent	DE
 b1:2422	B1	Schenkel	el muslo	coapsă	DE
 b1:2423	B1	scheren	esquilar	a tunde	DE
 b1:2425	B1	Scheune	el granero	șură • hambar	DE
-b1:2426	B1	Schicht	la capa	strat • tură	DE
+b1:2426	B1	Schicht	la capa	strat	LAB
 b1:2428	B1	schielen	bizquear	a se uita cruciș • a privi pe furiș	DE
 b1:2429	B1	Schiene	el raíl	șină	DE
 b1:2430	B1	Schifffahrt	la navegación	navigație	DE
@@ -5315,7 +5315,7 @@ c2:68	C2	verantwortlich	responsable	responsabil	DE
 b1:2297	B1	Resultat	el resultado	rezultat	DE
 b1:3210	B1	wegschaffen	retirar	a retrage • a îndepărta	LAB
 b1:3214	B1	weichen	retroceder	a da înapoi • a se retrage	LAB
-b2:2631	B2	wegtreten	retirarse	a rupe rândurile	DE
+b2:2631	B2	wegtreten	retirarse	a se retrage • a pleca	LAB
 b1:2144	B1	Porträt	el retrato	portret	DE
 b2:247	B2	Bildnis	el retrato • la imagen	portret • chip	DE
 b1:3096	B1	versammeln	reunir	a aduna • a strânge	DE
@@ -5695,7 +5695,7 @@ b1:3093	B1	verraten	traicionar	a trăda	LAB
 b1:3094	B1	sich verrechnen	errar el cálculo	a greși la calcul • a se înșela în calcule	DE
 b1:3097	B1	sich versammeln	reunirse	a se aduna • a se strânge	DE
 b1:3101	B1	verschlafen	quedarse dormido • dormir de más	a nu se trezi la timp • a dormi prea mult	DE
-b1:3104	B1	versorgen	abastecer	a aproviziona • a îngriji	DE
+b1:3104	B1	versorgen	abastecer	a aproviziona	LAB
 b1:3105	B1	sich versorgen	abastecerse	a se aproviziona	DE
 b1:3106	B1	sich verspäten	llegar tarde	a întârzia	DE
 b1:3107	B1	sich versprechen	trabucarse	a se încurca în vorbă	DE
@@ -6530,7 +6530,7 @@ b2:98	B2	sich aufdrängen	importunar	a se impune • a deveni insistent	DE
 b2:100	B2	Aufschluss	la explicación • la información	lămurire • informație	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	boală de ochi	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	simț al proporției • simț al măsurii	LAB
-b2:103	B2	Äußerlichkeit	la afectación	aparență exterioară • superficialitate	DE
+b2:103	B2	Äußerlichkeit	la afectación	afectare • prefăcătorie	LAB
 b2:104	B2	Äußerung	el enunciado • la expresión	enunț • expresie	LAB
 b2:106	B2	aussichtslos	sin perspectivas	fără speranță • fără perspective	DE
 b2:107	B2	ausspannen	desenganchar • relajarse	a decupla • a se relaxa	LAB
@@ -8452,7 +8452,7 @@ c1:220	C1	benachteiligen	perjudicar • discriminar	a dezavantaja • a defavori
 c1:221	C1	Berufsberater	el orientador profesional	consilier de orientare profesională	DE
 c1:225	C1	Berufsberatung	la orientación profesional	orientare profesională	DE
 c1:226	C1	Berufsgeheimnis	el secreto profesional	secret profesional	DE
-c1:227	C1	Berufung	la vocación	vocație • numire • apel	DE
+c1:227	C1	Berufung	la vocación	vocație • înclinație	LAB
 c1:228	C1	Besatzungsmacht	la potencia ocupante	putere de ocupație	DE
 c1:235	C1	beträchtlich	sustancial	substanțial • considerabil	LAB
 c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	costuri de exploatare • costuri de producție	LAB
