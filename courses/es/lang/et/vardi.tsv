@@ -1078,7 +1078,7 @@ b2:1102	B2	herb	amargo • agrio	kibe • hapu	LAB
 a2:119	A2	aufheitern	alegrar	rõõmustama • tuju parandama	LAB
 a2:131	A2	aufmuntern	animar	tuju tõstma	DE
 b1:33	B1	anfeuern	alentar	ergutama • julgustama	DE
-a2:147	A2	auftreten	aparecer	ilmnema	DE
+a2:147	A2	auftreten	aparecer	ilmuma	LAB
 a2:1648	A2	Auszubildende	el/la aprendiz	õpipoiss	DE
 a2:730	A2	jener	aquel	too	DE
 b2:381	B2	derjenige	el que	see, kes • see, mis	LAB
@@ -3505,7 +3505,7 @@ b1:3103	B1	sich versichern	cerciorarse • asegurarse	end kindlustama	DE
 b2:2450	B2	sichergehen	asegurarse	veenduma	DE
 b1:147	B1	Ansiedlung	el asentamiento	väike asula	DE
 b1:2616	B1	Siedlung	el poblado	asula	DE
-b1:3775	B1	zuordnen	adscribir	vastavusse viima	DE
+b1:3775	B1	zuordnen	adscribir	määrama	LAB
 b2:2093	B2	zuteilen	repartir • asignar	jaotama • eraldama • määrama	DE
 b2:2097	B2	zuweisen	asignar • destinar	määrama • eraldama	DE
 b1:2065	B1	Partnerschaft	la colaboración	koostöö • partnerlus	LAB
@@ -3837,7 +3837,7 @@ b1:1324	B1	Hülse	la vaina	kest	DE
 b1:1325	B1	Hülsenfrucht	la legumbre	kaunvili	DE
 b1:1326	B1	Hummer	el bogavante	homaar	DE
 b1:1328	B1	Hungersnot	la hambruna	näljahäda	DE
-b1:1329	B1	Hupe	el claxon	signaalpasun • pasun	DE
+b1:1329	B1	Hupe	el claxon	autopasun • pasun	LAB
 b1:1331	B1	Hürdenlauf	la carrera de vallas	tõkkejooks	DE
 b1:1332	B1	Hustenanfall	el ataque de tos	köhahoog	DE
 b1:1334	B1	Hygiene	la higiene	hügieen	DE
@@ -5041,7 +5041,7 @@ b1:2641	B1	sogenannt	llamado	niinimetatud	DE
 b2:1360	B2	namens	de nombre • en nombre de	nimega • nimel	DE
 b1:164	B1	Appell	el llamamiento	üleskutse	DE
 b2:99	B2	Aufruf	la convocatoria	üleskutse • konkursikuulutus	LAB
-b1:1760	B1	leisten	realizar	teostama • sooritama	LAB
+b1:1760	B1	leisten	realizar	sooritama • ellu viima	LAB
 b1:628	B1	durchführen	ejecutar	läbi viima	DE
 b2:2364	B2	durchziehen	llevar hasta el final	lõpuni viima	DE
 b1:2043	B1	örtlich	local	kohalik	DE
@@ -5402,7 +5402,7 @@ b1:2567	B1	schwül	bochornoso	lämbe	DE
 b1:2568	B1	Schwung	el brío	hoog	DE
 b1:2571	B1	Seegang	el oleaje	merelainetus	DE
 b1:2572	B1	Seefahrt	la navegación marítima	meresõit	DE
-b1:2573	B1	seekrank	mareado	iiveldav • merehaige	LAB
+b1:2573	B1	seekrank	mareado	merehaige	LAB
 b1:2574	B1	Seele	el alma	hing	DE
 b1:2576	B1	Segelboot	el barco de vela	purjekas	DE
 b1:2577	B1	Segelsport	el deporte de vela	purjetamine	DE
@@ -6530,7 +6530,7 @@ b2:98	B2	sich aufdrängen	importunar	peale tükkima	DE
 b2:100	B2	Aufschluss	la explicación • la información	selgitus • teave	DE
 b2:101	B2	Augenleiden	la enfermedad ocular	silmahaigus	DE
 b2:102	B2	Augenmaß	el sentido de la proporción	mõõdutunne • silmamõõt	LAB
-b2:103	B2	Äußerlichkeit	la afectación	välispidisus • formaalsus	DE
+b2:103	B2	Äußerlichkeit	la afectación	ebaloomulikkus • teesklus	LAB
 b2:104	B2	Äußerung	el enunciado • la expresión	ütlus • väljend	LAB
 b2:106	B2	aussichtslos	sin perspectivas	lootusetu	DE
 b2:107	B2	ausspannen	desenganchar • relajarse	lahti rakendama • lõõgastuma	LAB
@@ -6585,7 +6585,7 @@ b2:198	B2	beruhen	basarse en	põhinema	DE
 b2:203	B2	beschimpfen	insultar	sõimama	DE
 b2:204	B2	sich beschränken	limitarse a	piirduma	DE
 b2:205	B2	Beschützer	el protector • el/la guardia	kaitsja	DE
-b2:207	B2	besessen	obsesionado	seestunud • kinnisideeline	DE
+b2:207	B2	besessen	obsesionado	kinnisideest haaratud	LAB
 b2:208	B2	besiedeln	poblar	asustama	DE
 b2:212	B2	beständig	constante	püsiv • muutumatu	DE
 b2:215	B2	bestechlich	susceptible de soborno	äraostetav	DE
@@ -7233,7 +7233,7 @@ b2:1115	B2	Hilfsaktion	la campaña de ayuda	abiaktsioon	DE
 b2:1116	B2	Hilfsdienst	el servicio de asistencia	abiteenistus	DE
 b2:1118	B2	sich hingeben	entregarse • dedicarse	pühenduma • alistuma	DE
 b2:1119	B2	hinreißen	entusiasmar • conmover	vaimustama • kaasa kiskuma	DE
-b2:1120	B2	Hinsicht	el aspecto	suhe • aspekt	DE
+b2:1120	B2	Hinsicht	el aspecto	aspekt • külg	LAB
 b2:1121	B2	hinsichtlich	con respecto a	seoses • mis puutub	DE
 b2:1123	B2	Hinterhalt	la emboscada	varitsus	DE
 b2:1124	B2	hinterziehen	defraudar	maksudest kõrvale hoidma • omastama	DE
@@ -8706,7 +8706,7 @@ c1:553	C1	Wetterleuchten	el relámpago lejano	põuavälk	DE
 c1:555	C1	wiederherstellen	restablecer • restaurar	taastama	DE
 c1:556	C1	zusammenfallen	derrumbarse • coincidir	kokku varisema • kokku langema	LAB
 c1:557	C1	zusammenstellen	confeccionar	koostama	DE
-c1:558	C1	Zuschlag	el suplemento • el recargo	lisatasu • hinnalisa	DE
+c1:558	C1	Zuschlag	el suplemento • el recargo	lisatasu • juurdemaks	LAB
 c1:559	C1	beziehen auf	relacionar con • referirse a	seostama • käima millegi kohta	DE
 c1:560	C1	beabsichtigen	proponerse	kavatsema • plaanima	DE
 c1:561	C1	unterstellen	achacar • atribuir sin fundamento	ette heitma • alusetult omistama	DE
