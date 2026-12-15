@@ -254,6 +254,7 @@ LANG = {
                         r"|[Mm]e (?:moeder|vader|broer|zus|vriend|vriendin|huis|auto|werk|hoofd|tas|fiets|ouders)"  # → mijn
                         r"|[Ii]n (?:een |het )?gesprek(?:ken)?"  # LV „sarunā” → in de spreektaal
                         r"|[a-zë]+(?<!alleen) maar (?:ik|hij|zij|wij|we|niet)"  # komats pirms maar
+                        r"|[Ww]at denk je van|[Hh]et ligt aan (?:jou|je|jullie|u)|nieuwe orde|jong-zijn"  # c1, c3, c4: kalki/ģermānismi
                         r"|[Ii]ndicatief|[Ss]ubjunctief|[Cc]onjunctief|[Gg]erundium|[Kk]lemtoonteken|[Ss]ubstantie(?:f|ven)|[Aa]djectie(?:f|ven)"
                         r"|(?:was|wast|kleed|kleedt|scheer|scheert|verander|verandert) (?:me|je|zich)zelf|(?:zich|je|me)zelf (?:wassen|aankleden|scheren|veranderen|neerzetten|gaan zitten|aan te kleden|te wassen|te scheren|te veranderen))(?![^\W\d_])"),
 }
