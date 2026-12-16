@@ -56,6 +56,7 @@ Turpmāk `<L>` = jaunās mācību valodas kods (piem. `fr`), `courses/<L>/` = t�
 - Dzinēja pārbūve (izņemt vāciski iekodēto) → vācu kursa pārbaude → <L> pakas pievienošana; valodas izvēle „ko mācīties” → „no kuras valodas”.
 
 ## Darba kārtība (no spāņu pieredzes)
+- **Obligāti: `docs_and_rules/VARDU-LABOSANAS-NOTEIKUMI.md`** (nozīmi nemaina tikai vienā valodā; visi kursi kopā; pareizrakstība pirms publicēšanas; vārdnīca) un `python3 tools/vardu-parbaude/parbaude.py` pēc katra labojuma. Jaunam kursam pārbaudi papildināt ar `courses/<L>/`.
 - Codex/ChatGPT darbu Claude vienmēr pārbauda pats (atskaitēm neuzticas). Katrs Codex uzdevums — jaunā ChatGPT sarunā.
 - Šaubīgi vārdi: lietotāja vārdnīcas → normatīvās vārdnīcas → laikraksti; iemeslā norādīt avotu. Neitrāli vārdi.
 - Katrā solī: commit + push uz zaru; stāvokļa pieraksts; lietotājs pēc „Piekrītu” var dzēst sarunu.
