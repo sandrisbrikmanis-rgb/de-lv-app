@@ -26527,7 +26527,7 @@ const B1_WORDS = [
     "de": "Flut",
     "de_article": "die",
     "de_plural": "die Fluten",
-    "lv": "поплава",
+    "lv": "плима",
     "level": "B1"
   },
   {
@@ -75138,7 +75138,7 @@ const B1_WORDS = [
         },
         {
           "word": "die Flut",
-          "meaning": "поплава, плима",
+          "meaning": "плима",
           "example": "Die Flut kommt am Abend. – Плимата доаѓа навечер."
         }
       ],
@@ -75259,7 +75259,7 @@ const B1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "поплава, плима"
+                "плима"
               ]
             }
           }

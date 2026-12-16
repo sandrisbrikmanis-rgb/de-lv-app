@@ -26527,7 +26527,7 @@ const B1_WORDS = [
     "de": "Flut",
     "de_article": "die",
     "de_plural": "die Fluten",
-    "lv": "sel • taşkın",
+    "lv": "met • deniz kabarması",
     "level": "B1"
   },
   {
@@ -75139,7 +75139,7 @@ const B1_WORDS = [
         },
         {
           "word": "die Flut",
-          "meaning": "sel, deniz kabarması",
+          "meaning": "deniz kabarması",
           "example": "Die Flut kommt am Abend. – Akşam deniz kabarıyor."
         }
       ],
@@ -75260,7 +75260,7 @@ const B1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "sel"
+                "deniz kabarması"
               ]
             }
           }

@@ -26540,7 +26540,7 @@ const B1_WORDS = [
     "de": "Flut",
     "de_article": "die",
     "de_plural": "die Fluten",
-    "lv": "Oversvømmelse",
+    "lv": "Flod • Højvande",
     "level": "B1"
   },
   {
@@ -75193,7 +75193,7 @@ const B1_WORDS = [
         },
         {
           "word": "die Flut",
-          "meaning": "højvande, flod; oversvømmelse",
+          "meaning": "højvande, flod",
           "example": "Die Flut kommt am Abend. – Højvandet kommer om aftenen."
         }
       ],

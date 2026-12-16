@@ -26554,7 +26554,7 @@ const B1_WORDS = [
     "de": "Flut",
     "de_article": "die",
     "de_plural": "die Fluten",
-    "lv": "üleujutus",
+    "lv": "tõus (merevee)",
     "level": "B1"
   },
   {
@@ -75190,7 +75190,7 @@ const B1_WORDS = [
         },
         {
           "word": "die Flut",
-          "meaning": "tõus, üleujutus",
+          "meaning": "tõus",
           "example": "Die Flut kommt am Abend. – Tõus tuleb õhtul."
         }
       ],
@@ -75310,7 +75310,7 @@ const B1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "tõus, üleujutus"
+                "tõus"
               ]
             }
           }

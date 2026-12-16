@@ -26527,7 +26527,7 @@ const B1_WORDS = [
     "de": "Flut",
     "de_article": "die",
     "de_plural": "die Fluten",
-    "lv": "povodeň • záplava",
+    "lv": "príliv",
     "level": "B1"
   },
   {
@@ -75139,7 +75139,7 @@ const B1_WORDS = [
         },
         {
           "word": "die Flut",
-          "meaning": "povodeň, príliv",
+          "meaning": "príliv",
           "example": "Die Flut kommt am Abend. – Príliv prichádza večer."
         }
       ],
@@ -75260,7 +75260,7 @@ const B1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "povodeň, príliv"
+                "príliv"
               ]
             }
           }

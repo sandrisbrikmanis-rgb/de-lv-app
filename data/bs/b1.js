@@ -26534,7 +26534,7 @@ const B1_WORDS = [
     "de": "Flut",
     "de_article": "die",
     "de_plural": "die Fluten",
-    "lv": "poplava",
+    "lv": "plima",
     "level": "B1"
   },
   {
@@ -75155,7 +75155,7 @@ const B1_WORDS = [
         },
         {
           "word": "die Flut",
-          "meaning": "plima, poplava",
+          "meaning": "plima",
           "example": "Die Flut kommt am Abend. – Plima dolazi uveče."
         }
       ],

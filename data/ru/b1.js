@@ -26527,7 +26527,7 @@ const B1_WORDS = [
     "de": "Flut",
     "de_article": "die",
     "de_plural": "die Fluten",
-    "lv": "наводнение",
+    "lv": "прилив",
     "level": "B1"
   },
   {
@@ -75138,7 +75138,7 @@ const B1_WORDS = [
         },
         {
           "word": "die Flut",
-          "meaning": "наводнение, прилив",
+          "meaning": "прилив",
           "example": "Die Flut kommt am Abend. – Прилив наступает вечером."
         }
       ],
@@ -75259,7 +75259,7 @@ const B1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "наводнение, прилив"
+                "прилив"
               ]
             }
           }

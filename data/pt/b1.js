@@ -26527,7 +26527,7 @@ const B1_WORDS = [
     "de": "Flut",
     "de_article": "die",
     "de_plural": "die Fluten",
-    "lv": "inundação • cheia",
+    "lv": "maré alta • maré cheia",
     "level": "B1"
   },
   {
@@ -75136,7 +75136,7 @@ const B1_WORDS = [
         },
         {
           "word": "die Flut",
-          "meaning": "cheia, maré alta",
+          "meaning": "maré alta",
           "example": "Die Flut kommt am Abend. – A maré alta chega à noite."
         }
       ],
@@ -75257,7 +75257,7 @@ const B1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "cheia, maré alta"
+                "maré alta"
               ]
             }
           }

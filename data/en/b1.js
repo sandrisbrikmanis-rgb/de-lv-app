@@ -26443,7 +26443,7 @@ const B1_WORDS = [
     "de": "Flut",
     "de_article": "die",
     "de_plural": "die Fluten",
-    "lv": "Flood",
+    "lv": "High tide",
     "level": "B1"
   },
   {
@@ -75050,7 +75050,7 @@ const B1_WORDS = [
         },
         {
           "word": "die Flut",
-          "meaning": "flood, high tide",
+          "meaning": "high tide",
           "example": "Die Flut kommt am Abend. – The high tide comes in the evening."
         }
       ],

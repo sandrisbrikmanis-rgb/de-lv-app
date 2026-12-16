@@ -26526,7 +26526,7 @@ const B1_WORDS = [
     "de": "Flut",
     "de_article": "die",
     "de_plural": "die Fluten",
-    "lv": "πλημμύρα",
+    "lv": "πλημμυρίδα",
     "level": "B1"
   },
   {
@@ -75138,7 +75138,7 @@ const B1_WORDS = [
         },
         {
           "word": "die Flut",
-          "meaning": "πλημμύρα, πλημμυρίδα",
+          "meaning": "πλημμυρίδα",
           "example": "Die Flut kommt am Abend. – Η πλημμυρίδα έρχεται το βράδυ."
         }
       ],
@@ -75259,7 +75259,7 @@ const B1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "πλημμύρα, πλημμυρίδα"
+                "πλημμυρίδα"
               ]
             }
           }
