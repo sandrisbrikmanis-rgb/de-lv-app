@@ -126,7 +126,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Ich habe es eilig.",
-    "lv": "Ech hunn et presséiert.",
+    "lv": "Ech si presséiert.",
     "level": "Sätze"
   },
   {
@@ -146,7 +146,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Steigen Sie bitte ein!",
-    "lv": "Klammt wannechgelift an!",
+    "lv": "Klammt wannechgelift eran!",
     "level": "Sätze"
   },
   {
@@ -671,7 +671,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Im äußersten Fall.",
-    "lv": "Am äusserste Fall.",
+    "lv": "Am schlëmmste Fall.",
     "level": "Sätze"
   },
   {
@@ -1111,7 +1111,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Alles in Butter.",
-    "lv": "Alles a Botter.",
+    "lv": "Alles am Botter.",
     "level": "Sätze"
   },
   {
@@ -1636,7 +1636,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Vor dem Gebrauch schütteln!",
-    "lv": "Virum Gebrauch schëddelen!",
+    "lv": "Virum Gebrauch rëselen!",
     "level": "Sätze"
   },
   {
@@ -1686,7 +1686,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Durchfahrt gesperrt!",
-    "lv": "Duerchfaart gespaart!",
+    "lv": "Fir den Trafic gespaart!",
     "level": "Sätze"
   },
   {
@@ -1941,7 +1941,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Heute Vormittag.",
-    "lv": "Haut virmëttes.",
+    "lv": "Haut de Moien.",
     "level": "Sätze"
   },
   {
@@ -2036,7 +2036,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Auf friedlichem Wege.",
-    "lv": "Op friddleche Wee.",
+    "lv": "Op friddlechem Wee.",
     "level": "Sätze"
   },
   {
@@ -2411,7 +2411,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Es freut mich, Sie kennenzulernen.",
-    "lv": "Et freet mech, Iech kennenzeléieren.",
+    "lv": "Et freet mech, Iech kennen ze léieren.",
     "level": "Sätze"
   },
   {
@@ -2496,7 +2496,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Geh bitte zurück an deinen Platz!",
-    "lv": "Géi wannechgelift zréck op deng Plaz!",
+    "lv": "Géi wannechgelift zeréck op deng Plaz!",
     "level": "Sätze"
   },
   {
@@ -2551,12 +2551,12 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Zieh dich bitte schnell an!",
-    "lv": "Maach dech wannechgelift séier un!",
+    "lv": "Do dech wannechgelift séier un!",
     "level": "Sätze"
   },
   {
     "de": "Kleide dich wärmer an, draußen ist es kühl.",
-    "lv": "Maach dech méi waarm un, dobaussen ass et frësch.",
+    "lv": "Do dech méi waarm un, dobaussen ass et frësch.",
     "level": "Sätze"
   },
   {
@@ -2801,7 +2801,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Die Wolken verziehen sich.",
-    "lv": "D'Wolleke verzéien sech.",
+    "lv": "D'Wolleke verzéie sech.",
     "level": "Sätze"
   },
   {
@@ -2916,12 +2916,12 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Ruhen wir uns ein wenig aus.",
-    "lv": "Loosse mer eis e bësse raschten.",
+    "lv": "Loosse mer e bësse raschten.",
     "level": "Sätze"
   },
   {
     "de": "Jetzt können wir zurückgehen.",
-    "lv": "Elo kënne mir zréckgoen.",
+    "lv": "Elo kënne mir zeréckgoen.",
     "level": "Sätze"
   },
   {
@@ -2936,7 +2936,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Welcher ist der kürzeste Weg?",
-    "lv": "Wéi ee Wee ass de kierzten?",
+    "lv": "Wéi ee Wee ass dee kierzten?",
     "level": "Sätze"
   },
   {
@@ -2971,7 +2971,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Wann fährt das Schiff ab?",
-    "lv": "Wéini fiert d'Schëff of?",
+    "lv": "Wéini fiert d'Schëff fort?",
     "level": "Sätze"
   },
   {
@@ -2996,7 +2996,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Der Zug fährt um halb sieben ab.",
-    "lv": "Den Zuch fiert um hallwer siwen of.",
+    "lv": "Den Zuch fiert um hallwer siwe fort.",
     "level": "Sätze"
   },
   {
@@ -3306,7 +3306,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Drei Karten, bitte!",
-    "lv": "Dräi Kaarten, wannechgelift!",
+    "lv": "Dräi Billjeeën, wannechgelift!",
     "level": "Sätze"
   },
   {
@@ -3566,7 +3566,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Ist das Buch noch vorrätig?",
-    "lv": "Ass d'Buch nach um Lager?",
+    "lv": "Ass d'Buch nach op Lager?",
     "level": "Sätze"
   },
   {
@@ -3656,7 +3656,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "Dann nehme ich zwei Kilo Äpfel.",
-    "lv": "Da huelen ech zwee Kilo Äppel.",
+    "lv": "Dann huelen ech zwee Kilo Äppel.",
     "level": "Sätze"
   },
   {
@@ -3751,7 +3751,7 @@ const SENTENCE_ENTRIES = [
   },
   {
     "de": "So, nun passen sie gut.",
-    "lv": "Sou, elo passen se gutt.",
+    "lv": "Sou, elo passe se gutt.",
     "level": "Sätze"
   },
   {

@@ -98,7 +98,7 @@ const B2_WORDS = [
   },
   {
     "de": "anfertigen",
-    "lv": "ufäerdegen • maachen",
+    "lv": "hierstellen • maachen",
     "level": "B2"
   },
   {
@@ -115,14 +115,14 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "ubruecht • passend",
       "explanation": [
-        "Haaptiddi: angebracht ass en Adjektiv (vun anbringen) a bedeit passend, ugebruecht, ugemooss an enger bestëmmter Situatioun. Meeschtens gëtt et mat sein benotzt: Vorsicht ist angebracht.",
+        "Haaptiddi: angebracht ass en Adjektiv (vun anbringen) a bedeit passend, ubruecht, ugemooss an enger bestëmmter Situatioun. Meeschtens gëtt et mat sein benotzt: Vorsicht ist angebracht.",
         "Domat gëtt e Behuelen, eng Bemierkung oder eng Handlung beurteelt: si ass passend oder net passend (nicht angebracht, unangebracht). Verbindungen: ein angebrachter Ton, eine angebrachte Bemerkung.",
-        "Am wuertwiertleche Sënn bedeit angebracht och ugemaach, befestegt: Das Schild ist an der Tür angebracht (d'Schëld ass un der Dier ugemaach). Dat ass déiselwecht Partizipform vun anbringen (bringt an, brachte an, hat angebracht)."
+        "Am wuertwiertleche Sënn bedeit angebracht och ugemaach, befestegt: Das Schild ist an der Tür angebracht (d'Schëld ass un der Dier ugemaach). Dat ass déi selwecht Partizipform vun anbringen (bringt an, brachte an, hat angebracht)."
       ],
       "examples": [
         {
           "de": "Hier ist Vorsicht angebracht.",
-          "lv": "Hei ass Virsiicht ugebruecht."
+          "lv": "Hei ass Virsiicht ubruecht."
         },
         {
           "de": "Seine Bemerkung war nicht angebracht.",
@@ -134,7 +134,7 @@ const B2_WORDS = [
         },
         {
           "de": "Ich halte das für angebracht.",
-          "lv": "Ech halen dat fir ugebruecht."
+          "lv": "Ech halen dat fir ubruecht."
         },
         {
           "de": "Das Schild ist an der Tür angebracht.",
@@ -175,7 +175,7 @@ const B2_WORDS = [
           ],
           "purple": [
             "passend",
-            "ugebruecht",
+            "ubruecht",
             "ugemaach"
           ]
         },
@@ -188,7 +188,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ugebruecht"
+                "ubruecht"
               ]
             }
           },
@@ -224,7 +224,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ugebruecht"
+                "ubruecht"
               ]
             }
           },
@@ -344,27 +344,27 @@ const B2_WORDS = [
   },
   {
     "de": "anbrechen",
-    "lv": "ufänken • ubriechen",
+    "lv": "ufänken • opbriechen",
     "level": "B2"
   },
   {
     "de": "anbremsen",
-    "lv": "ubremsen",
+    "lv": "ufänken ze bremsen",
     "level": "B2"
   },
   {
     "de": "sich anfreunden",
-    "lv": "sech befrënnen",
+    "lv": "sech ufrënnen",
     "level": "B2"
   },
   {
     "de": "angeblich",
-    "lv": "anscheinend • ugeblech",
+    "lv": "angeeblech • anscheinend",
     "level": "B2"
   },
   {
     "de": "angeboren",
-    "lv": "gebuer • ugebuer",
+    "lv": "ugebuer",
     "level": "B2"
   },
   {
@@ -389,7 +389,7 @@ const B2_WORDS = [
   },
   {
     "de": "abberufen",
-    "lv": "zréckruffen • ofsetzen",
+    "lv": "zeréckruffen • ofsetzen",
     "level": "B2"
   },
   {
@@ -436,7 +436,7 @@ const B2_WORDS = [
   },
   {
     "de": "abfertigen",
-    "lv": "expediéieren • bedéngen",
+    "lv": "expediéieren • zerwéieren",
     "level": "B2"
   },
   {
@@ -448,7 +448,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech offannen",
       "explanation": [
-        "Haaptiddi: sich abfinden mit ass e reflexivt Verb a bedeit sech mat eppes Onugenehmem offannen, wat sech net änneren léisst. No mit steet den Dativ: sich mit etwas abfinden.",
+        "Haaptiddi: sich abfinden mit ass e reflexivt Verb a bedeit sech mat eppes Onangeneemem offannen, wat sech net ännere léisst. No mit steet den Dativ: sich mit etwas abfinden.",
         "Formen: er findet sich ab, fand sich ab, hat sich abgefunden. De Präfix ab- ass trennbar: Ich finde mich damit ab. Am Perfekt ass d'Hëllefsverb haben, an ge kënnt tëscht ab- an d'Verb.",
         "Ouni Reflexivpronomen bedeit abfinden entschiedegen: jemanden mit Geld abfinden (engem mat Suen entschiedegen)."
       ],
@@ -459,7 +459,7 @@ const B2_WORDS = [
         },
         {
           "de": "Sie hat sich mit ihrem Schicksal abgefunden.",
-          "lv": "Si huet sech mat hirem Schicksal ofgefonnt."
+          "lv": "Si huet sech mat hirem Schicksal offonnt."
         },
         {
           "de": "Wir müssen uns damit abfinden.",
@@ -484,7 +484,7 @@ const B2_WORDS = [
         {
           "word": "sich fügen",
           "meaning": "sech fügen, sech ënnerwerfen",
-          "example": "Er fügt sich dem Beschluss. – Hien ënnerwerft sech dem Beschloss."
+          "example": "Er fügt sich dem Beschluss. – Hien ënnerwerft sech der Decisioun."
         }
       ],
       "tip": [
@@ -532,8 +532,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ofgefonnt",
-                "ofgefonnt"
+                "offonnt"
               ]
             }
           },
@@ -673,10 +672,10 @@ const B2_WORDS = [
       ],
       "tip": [
         "No abgesehen setz ëmmer von (oder davon, dass): abgesehen von dir.",
-        "Heefeg Ufank vun enger Bemierkung: Abgesehen davon … (Ofgesinn dovun …)."
+        "Heefegen Ufank vun enger Bemierkung: Abgesehen davon … (Ofgesinn dovun …)."
       ],
       "important": [
-        "Abgesehen gëtt normalerweis mat von oder davon, dass benotzt, fir datt kloer ass, wat ausgeholl gëtt.",
+        "Abgesehen gëtt normalerweis mat von oder davon, dass benotzt, fir datt kloer ass, wat ausgeschloss gëtt.",
         "No abgesehen von steet d'Substantiv am Dativ: abgesehen vom Preis (= von dem Preis)."
       ],
       "sectionAccents": {
@@ -809,7 +808,7 @@ const B2_WORDS = [
   },
   {
     "de": "abgespannt",
-    "lv": "midd • erschéppt",
+    "lv": "midd • erschëpft",
     "level": "B2"
   },
   {
@@ -831,7 +830,7 @@ const B2_WORDS = [
   },
   {
     "de": "abhören",
-    "lv": "ofhéieren",
+    "lv": "oflauschteren",
     "level": "B2"
   },
   {
@@ -881,12 +880,12 @@ const B2_WORDS = [
   },
   {
     "de": "abscheulich",
-    "lv": "eekleg • widderlech",
+    "lv": "eekleg • abscheilech",
     "level": "B2"
   },
   {
     "de": "abschieben",
-    "lv": "ofschéiwen • ausweisen",
+    "lv": "ewechdrécken • ausweisen",
     "level": "B2"
   },
   {
@@ -908,7 +907,7 @@ const B2_WORDS = [
     "de": "Abschrift",
     "de_article": "die",
     "de_plural": "die Abschriften",
-    "lv": "Ofschrëft • Kopie",
+    "lv": "Kopie • Transkriptioun",
     "level": "B2"
   },
   {
@@ -927,7 +926,7 @@ const B2_WORDS = [
     "de": "Abstecher",
     "de_article": "der",
     "de_plural": "die Abstecher",
-    "lv": "Ofstecher",
+    "lv": "Ëmwee • Tour",
     "level": "B2"
   },
   {
@@ -944,14 +943,14 @@ const B2_WORDS = [
   },
   {
     "de": "abstoßend",
-    "lv": "ofstoussend • eekleg",
+    "lv": "eekleg • rëffeg",
     "level": "B2"
   },
   {
     "de": "Absturz",
     "de_article": "der",
     "de_plural": "die Abstürze",
-    "lv": "Ofstuerz • Fall",
+    "lv": "Chute",
     "level": "B2"
   },
   {
@@ -968,8 +967,8 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "ofdroen • ofrappen",
       "explanation": [
-        "Haaptiddi: abtragen ass en trennbaart Verb mat e puer Bedeitungen: Kleeder ofdroen, (e Gebai, en Hiwwel) ofrappen oder ofdroen, ewechdroen (zum Beispill Telleren vum Dësch). Formen: trägt ab, trug ab, hat abgetragen.",
-        "D'Partizip abgetragen beschreift dacks ofgedroe Kleeder: abgetragene Schuhe. Um Bau bedeit abtragen lues a lues ofrappen oder ewechhuelen: eine Mauer abtragen.",
+        "Haaptiddi: abtragen ass en trennbaart Verb mat e puer Bedeitungen: Kleeder ofdroen, (e Gebai, en Hiwwel) ofrappen oder ofdroen, ewechdroen (zum Beispill Tellere vum Dësch). Formen: trägt ab, trug ab, hat abgetragen.",
+        "De Partizip abgetragen beschreift dacks ofgedroe Kleeder: abgetragene Schuhe. Um Bau bedeit abtragen lues a lues ofrappen oder ewechhuelen: eine Mauer abtragen.",
         "Abtragen bedeit och Scholden no an no ofbezuelen: Schulden abtragen. An alle Bedeitunge gëtt de Präfix ab- ofgetrennt: Er trägt die Teller ab."
       ],
       "examples": [
@@ -1003,7 +1002,7 @@ const B2_WORDS = [
         },
         {
           "word": "verschleißen",
-          "meaning": "ofnotzen, verschleissen",
+          "meaning": "ofnotzen, verschläissen",
           "example": "Die Reifen verschleißen schnell. – D'Pneuen notze sech séier of."
         }
       ],
@@ -1157,7 +1156,7 @@ const B2_WORDS = [
   },
   {
     "de": "abtreten",
-    "lv": "zrécktrieden • ofginn",
+    "lv": "zerécktrieden • ofginn",
     "level": "B2"
   },
   {
@@ -1172,7 +1171,7 @@ const B2_WORDS = [
   },
   {
     "de": "abwenden",
-    "lv": "verhënneren • ofwenden",
+    "lv": "verhënneren",
     "level": "B2"
   },
   {
@@ -1192,8 +1191,8 @@ const B2_WORDS = [
       "translation": "sech ofdréinen",
       "explanation": [
         "Haaptiddi: sich abwenden ass en trennbaart reflexivt Verb a bedeit sech ofdréinen – de Bléck oder de Kierper wierklech ewechdréinen, oder am iwwerdroene Sënn eng Persoun oder eng Saach hannert sech loossen. No von steet den Dativ: sich von jemandem abwenden.",
-        "Formen: wendet sich ab, wandte (méi seelen wendete) sich ab, hat sich abgewandt (méi seelen abgewendet). De Präfix ab- gëtt ofgetrennt: Sie wendet sich ab.",
-        "Ouni Reflexivpronomen bedeit abwenden + Akkusativ ofwenden, verhënneren: eine Gefahr abwenden (eng Gefor ofwenden), an do gi normalerweis déi regelméisseg Forme benotzt: wendete ab, hat abgewendet."
+        "Formen: wendet sich ab, wandte (méi seele wendete) sich ab, hat sich abgewandt (méi seelen abgewendet). De Präfix ab- gëtt ofgetrennt: Sie wendet sich ab.",
+        "Ouni Reflexivpronomen bedeit abwenden + Akkusativ ofwenden, verhënneren: eine Gefahr abwenden (eng Gefor ofwenden), an do ginn normalerweis déi reegelméisseg Forme benotzt: wendete ab, hat abgewendet."
       ],
       "examples": [
         {
@@ -1202,7 +1201,7 @@ const B2_WORDS = [
         },
         {
           "de": "Viele Wähler haben sich von der Partei abgewandt.",
-          "lv": "Vill Wieler hu sech vun der Partei ofgewandt."
+          "lv": "Vill Wieler hu sech vun der Partei ofgewant."
         },
         {
           "de": "Er wendet sich von seinen Freunden ab.",
@@ -1222,7 +1221,7 @@ const B2_WORDS = [
         {
           "word": "sich zuwenden",
           "meaning": "sech zouwenden",
-          "example": "Sie wendet sich dem Kind zu. – Si wendt sech dem Kand zou."
+          "example": "Sie wendet sich dem Kind zu. – Si went sech dem Kand zou."
         },
         {
           "word": "sich umdrehen",
@@ -1274,7 +1273,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ofgewandt"
+                "ofgewant"
               ]
             }
           },
@@ -1382,17 +1381,17 @@ const B2_WORDS = [
   },
   {
     "de": "ächzen",
-    "lv": "jéimeren • stinnen",
+    "lv": "jéimeren • keimen",
     "level": "B2"
   },
   {
     "de": "affig",
-    "lv": "agebilt • affeg",
+    "lv": "agebilt • afeg",
     "level": "B2"
   },
   {
     "de": "alsogleich",
-    "lv": "direkt • sofort",
+    "lv": "direkt",
     "level": "B2"
   },
   {
@@ -1415,7 +1414,7 @@ const B2_WORDS = [
   {
     "de": "Anmut",
     "de_article": "die",
-    "lv": "Grazie • Charme",
+    "lv": "Charme • Schéinheet",
     "level": "B2"
   },
   {
@@ -1494,7 +1493,7 @@ const B2_WORDS = [
     "de": "Auktion",
     "de_article": "die",
     "de_plural": "die Auktionen",
-    "lv": "Versteigerung",
+    "lv": "Stee",
     "level": "B2"
   },
   {
@@ -1527,7 +1526,7 @@ const B2_WORDS = [
     "de": "Augenmaß",
     "de_article": "das",
     "de_plural": "die Augenmaße",
-    "lv": "Aenmooss",
+    "lv": "Aemooss",
     "level": "B2"
   },
   {
@@ -1541,8 +1540,8 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "Äusserlechkeet",
       "explanation": [
-        "Haaptiddi: die Äußerlichkeit ass e weiblecht Substantiv a bezeechent eng Äusserlechkeet – eng baussent, iwwerflächlech Saach, déi net wesentlech ass. Gëtt dacks am Plural benotzt.",
-        "D'Pluralform ass die Äußerlichkeiten. Meeschtens gëtt d'Wuert kritesch benotzt: Er achtet nur auf Äußerlichkeiten (hien acht just op Äusserlechkeeten).",
+        "Haaptiddi: die Äußerlichkeit ass e weiblecht Substantiv a bezeechent eng Äusserlechkeet – eng baussenzeg, iwwerflächlech Saach, déi net wesentlech ass. Gëtt dacks am Plural benotzt.",
+        "D'Pluralform ass die Äußerlichkeiten. Meeschtens gëtt d'Wuert kritesch benotzt: Er achtet nur auf Äußerlichkeiten (hien uecht just op Äusserlechkeeten).",
         "D'Wuert kënnt vun äußerlich (äusserlech); d'Substantiv die Äußerlichkeit beschreift dat, wat just no bausse geet, ouni Déift."
       ],
       "examples": [
@@ -1566,8 +1565,8 @@ const B2_WORDS = [
       "comparison": [
         {
           "word": "das Äußere",
-          "meaning": "dat Äussert, d'Ausgesinn",
-          "example": "Sein Äußeres täuscht. – Säin Äussert täuscht."
+          "meaning": "d'Ausgesinn",
+          "example": "Sein Äußeres täuscht. – Säin Ausgesinn täuscht."
         },
         {
           "word": "die Oberflächlichkeit",
@@ -1657,7 +1656,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Äussert"
+                "Ausgesinn"
               ]
             }
           },
@@ -1731,8 +1730,8 @@ const B2_WORDS = [
       "translation": "aussetzen • ënnerbriechen",
       "explanation": [
         "Haaptiddi: aussetzen ass en trennbaart Verb mat e puer Bedeitungen: aussetzen oder am Stach loossen (en Hond, e Kand), ausliwweren (der Keelt, enger Gefor), ophalen oder ënnerbriechen (Motor, Aarbecht) an am Ausdrock etwas an + Dativ auszusetzen haben – eppes auszesetzen hunn, kritiséieren.",
-        "Formen: setzt aus, setzte aus, hat ausgesetzt. Am Sënn vun ausliwweren steet den Dativ: jemanden/etwas einer Gefahr aussetzen; sich der Sonne aussetzen. D'Partizip ausgesetzt sein bedeit ausgeliwwert sinn.",
-        "Am Sënn vu kritiséieren gëtt den Ausdrock etwas an jemandem/etwas auszusetzen haben benotzt: Ich habe nichts daran auszusetzen. Hei kënnt zu tëscht de Präfix an de Stamm: auszusetzen."
+        "Formen: setzt aus, setzte aus, hat ausgesetzt. Am Sënn vun ausliwwere steet den Dativ: jemanden/etwas einer Gefahr aussetzen; sich der Sonne aussetzen. De Partizip ausgesetzt sein bedeit ausgeliwwert sinn.",
+        "Am Sënn vu kritiséiere gëtt den Ausdrock etwas an jemandem/etwas auszusetzen haben benotzt: Ich habe nichts daran auszusetzen. Hei kënnt zu tëscht de Präfix an de Stamm: auszusetzen."
       ],
       "examples": [
         {
@@ -1775,10 +1774,10 @@ const B2_WORDS = [
       ],
       "tip": [
         "De Kontext entscheet iwwer d'Bedeitung: en Déier oder e Kand – am Stach loossen, d'Sonn oder eng Gefor – ausliwweren, e Motor – ophalen.",
-        "Am Sënn vu kritiséieren steet normalerweis eng negativ Form: nichts auszusetzen haben."
+        "Am Sënn vu kritiséiere steet normalerweis eng negativ Form: nichts auszusetzen haben."
       ],
       "important": [
-        "Am Sënn vun ausliwweren steet no aussetzen den Dativ (der Gefahr, dem Risiko), mee dat, wat ausgeliwwert gëtt, steet am Akkusativ (jemanden).",
+        "Am Sënn vun ausliwwere steet no aussetzen den Dativ (der Gefahr, dem Risiko), mee dat, wat ausgeliwwert gëtt, steet am Akkusativ (jemanden).",
         "Net ausgesetzt sein (ausgeliwwert sinn) mat ausgestellt (ausgestallt, oder vun engem Dokument: ausgestallt ginn) verwiesselen."
       ],
       "sectionAccents": {
@@ -1935,7 +1934,7 @@ const B2_WORDS = [
   },
   {
     "de": "ausstatten",
-    "lv": "equipéieren • ausstatten",
+    "lv": "equipéieren • ariichten",
     "level": "B2"
   },
   {
@@ -1945,7 +1944,7 @@ const B2_WORDS = [
   },
   {
     "de": "ausstopfen",
-    "lv": "ausstoppen",
+    "lv": "opstoppen • fëllen",
     "level": "B2"
   },
   {
@@ -1959,7 +1958,7 @@ const B2_WORDS = [
       "explanation": [
         "Haaptiddi: ausströmen bedeit ausstréimen, erauslafen (Gas, Loft, Flëssegkeet) oder am iwwerdroene Sënn ausstralen, verbreeden (Rou, Wäermt). De Präfix aus- gëtt ofgetrennt.",
         "Formen: strömt aus, strömte aus. Wann eppes ausstréimt an et ëm eng Beweegung geet, ass d'Hëllefsverb am Perfekt sein: Das Gas ist ausgeströmt. Mat engem Akkusativobjet (Ruhe ausströmen) steet haben: Sie hat Ruhe ausgeströmt.",
-        "D'Wuert ass no verwandt mat strömen (stréimen). Am heefegste gëtt et technesch benotzt, fir e Gaslek, an am iwwerdroene Sënn, fir d'Ausstralung vun engem Mënsch."
+        "D'Wuert ass no verwandt mat strömen (stréimen). Am heefegste gëtt et technesch benotzt, fir eng Gasfuite, an am iwwerdroene Sënn, fir d'Ausstralung vun engem Mënsch."
       ],
       "examples": [
         {
@@ -1972,7 +1971,7 @@ const B2_WORDS = [
         },
         {
           "de": "Sie strömt Ruhe aus.",
-          "lv": "Si stralt Rou aus."
+          "lv": "Si straalt Rou aus."
         },
         {
           "de": "Aus der Küche strömte ein feiner Duft aus.",
@@ -1993,16 +1992,16 @@ const B2_WORDS = [
         {
           "word": "ausstrahlen",
           "meaning": "ausstralen",
-          "example": "Er strahlt Freude aus. – Hie stralt Freed aus."
+          "example": "Er strahlt Freude aus. – Hie straalt Freed aus."
         }
       ],
       "tip": [
-        "Bei engem Gaslek heescht et Gas strömt aus; dat weist normalerweis op eng geféierlech Situatioun.",
-        "Mat sein gëtt de Perfekt gebilt, wann keen Objet genannt gëtt: ist ausgeströmt."
+        "Bei enger Gasfuite heescht et Gas strömt aus; dat weist normalerweis op eng geféierlech Situatioun.",
+        "Mat sein gëtt de Perfekt gebilt, wa keen Objet genannt gëtt: ist ausgeströmt."
       ],
       "important": [
         "D'Hëllefsverb am Perfekt ass sein, wann eppes ausstréimt (ist ausgeströmt), an haben, wann en Objet do ass (hat Ruhe ausgeströmt).",
-        "Ausströmen ass net datselwecht wéi ausschütten (ausschëdden): dat mécht e Mënsch."
+        "Ausströmen ass net dat selwecht wéi ausschütten (ausschëdden): dat mécht e Mënsch."
       ],
       "sectionAccents": {
         "explanation": {
@@ -2057,7 +2056,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "stralt"
+                "straalt"
               ]
             }
           },
@@ -2161,9 +2160,9 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "austrieden",
       "explanation": [
-        "Haaptiddi: austreten ass en trennbaart Verb mat zwou Haaptgruppe vu Bedeitungen: ouni Objet (mat sein) – aus enger Organisatioun austrieden oder erauslafen, erauskommen; mam Akkusativ (mat haben) – austrëppelen oder ofdrëppelen.",
-        "Formen: tritt aus, trat aus. Austrieden: Er ist aus dem Verein ausgetreten (aus + Dativ). Erauslafen: Gas ist ausgetreten. Austrëppelen: Er hat die Zigarette ausgetreten (mam Fouss ausgemaach).",
-        "D'Partizip ausgetreten als Adjektiv beschreift eng ofgenotzt, ausgetrëppelt Plaz: ausgetretene Stufen (ausgetrëppelt Trapen)."
+        "Haaptiddi: austreten ass en trennbaart Verb mat zwou Haaptgruppe vu Bedeitungen: ouni Objet (mat sein) – aus enger Organisatioun austrieden oder erauslafen, erauskommen; mam Akkusativ (mat haben) – austrieden oder zertrëppelen.",
+        "Formen: tritt aus, trat aus. Austrieden: Er ist aus dem Verein ausgetreten (aus + Dativ). Erauslafen: Gas ist ausgetreten. Mam Fouss austrieden: Er hat die Zigarette ausgetreten (mam Fouss ausgemaach).",
+        "De Partizip ausgetreten als Adjektiv beschreift eng ofgenotzt, ausgetratt Plaz: ausgetretene Stufen (ausgetratt Trapen)."
       ],
       "examples": [
         {
@@ -2176,18 +2175,18 @@ const B2_WORDS = [
         },
         {
           "de": "Er hat die Zigarette auf dem Boden ausgetreten.",
-          "lv": "Hien huet d'Zigarett um Buedem ausgetrëppelt."
+          "lv": "Hien huet d'Zigarett um Buedem ausgetratt."
         },
         {
           "de": "Die alten Stufen sind schon ausgetreten.",
-          "lv": "Déi al Trape si schonn ausgetrëppelt."
+          "lv": "Déi al Trape si schonn ausgetratt."
         }
       ],
       "comparison": [
         {
           "word": "eintreten",
           "meaning": "eragoen, bäitrieden",
-          "example": "Er tritt in den Verein ein. – Hie trëtt dem Veräin bäi."
+          "example": "Er tritt in den Verein ein. – Hien trëtt dem Veräin bäi."
         },
         {
           "word": "kündigen",
@@ -2201,11 +2200,11 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "D'Hëllefsverb entscheet iwwer d'Bedeitung: ist ausgetreten (austrieden, erauslafen), hat ausgetreten (mam Fouss austrëppelen).",
+        "D'Hëllefsverb entscheet iwwer d'Bedeitung: ist ausgetreten (austrieden, erauslafen), hat ausgetreten (mam Fouss austrieden).",
         "Den Austrëtt aus enger Organisatioun gëtt mat aus + Dativ ausgedréckt: aus der Kirche austreten."
       ],
       "important": [
-        "Austreten ass net datselwecht wéi eintreten: eragoen oder bäitrieden.",
+        "Austreten ass net dat selwecht wéi eintreten: eragoen oder bäitrieden.",
         "Am Alldag ass ich muss mal austreten eng héiflech Manéier ze soen, datt s du op d'Toilette muss."
       ],
       "sectionAccents": {
@@ -2221,8 +2220,8 @@ const B2_WORDS = [
             "Austrieden",
             "austrieden",
             "erauslafen",
-            "austrëppelen",
-            "ausgetrëppelt"
+            "zertrëppelen",
+            "ausgetratt"
           ]
         },
         "examples": [
@@ -2258,7 +2257,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ausgetrëppelt"
+                "ausgetratt"
               ]
             }
           },
@@ -2270,7 +2269,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ausgetrëppelt"
+                "ausgetratt"
               ]
             }
           }
@@ -2389,7 +2388,7 @@ const B2_WORDS = [
     "de": "Schwebebalken",
     "de_article": "der",
     "de_plural": "die Schwebebalken",
-    "lv": "Schwiewebalken",
+    "lv": "Putter",
     "level": "B2"
   },
   {
@@ -2522,7 +2521,7 @@ const B2_WORDS = [
     "de": "Bauleiter",
     "de_article": "der",
     "de_plural": "die Bauleiter",
-    "lv": "Bauleeder",
+    "lv": "Chef vum Chantier",
     "level": "B2"
   },
   {
@@ -2547,9 +2546,9 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "bebauen",
       "explanation": [
-        "Haaptiddi: bebauen ass e Verb mat zwou Bedeitungen: e Bauterrain mat Gebaier bebauen, an e Stéck Land oder e Feld fir d'Landwirtschaft bewirtschaften. Et ass net trennbar a steet mam Akkusativ.",
-        "Formen: bebaut, bebaute, hat bebaut. D'Partizip bebaut gëtt dacks als Adjektiv benotzt: dicht bebaut (dicht bebaut), unbebaut (net bebaut). Fir Gebaier heescht et mit Häusern bebauen.",
-        "Fir Felder gëtt och anbauen benotzt (eng Kultur ubauen, planzen): Weizen anbauen; bebauen ass méi allgemeng a bedeit d'Bewirtschafte vum Land."
+        "Haaptiddi: bebauen ass e Verb mat zwou Bedeitungen: e Bauterrain mat Gebaier bebauen, an e Stéck Land oder e Feld fir d'Landwirtschaft beaarbechten. Et ass net trennbar a steet mam Akkusativ.",
+        "Formen: bebaut, bebaute, hat bebaut. De Partizip bebaut gëtt dacks als Adjektiv benotzt: dicht bebaut (dicht bebaut), unbebaut (net bebaut). Fir Gebaier heescht et mit Häusern bebauen.",
+        "Fir Felder gëtt och anbauen benotzt (eng Kultur ubauen, planzen): Weizen anbauen; bebauen ass méi allgemeng a bedeit d'Beaarbechte vum Land."
       ],
       "examples": [
         {
@@ -2558,11 +2557,11 @@ const B2_WORDS = [
         },
         {
           "de": "Die Bauern bebauen das Feld mit Weizen.",
-          "lv": "D'Baueren bewirtschaften d'Feld a seeë Weess."
+          "lv": "D'Bauere beaarbechten d'Feld a seeë Weess."
         },
         {
           "de": "Das Gelände darf nicht bebaut werden.",
-          "lv": "Dëst Gelänn däerf net bebaut ginn."
+          "lv": "Dësen Terrain däerf net bebaut ginn."
         },
         {
           "de": "Der Hang ist dicht bebaut.",
@@ -2582,8 +2581,8 @@ const B2_WORDS = [
         },
         {
           "word": "bearbeiten",
-          "meaning": "bearbechten",
-          "example": "Er bearbeitet den Boden. – Hie bearbecht de Buedem."
+          "meaning": "beaarbechten",
+          "example": "Er bearbeitet den Boden. – Hie beaarbecht de Buedem."
         }
       ],
       "tip": [
@@ -2591,7 +2590,7 @@ const B2_WORDS = [
         "De Géigendeel ass unbebaut – net bebaut."
       ],
       "important": [
-        "Bebauen ass net datselwecht wéi bauen: bauen ass eppes opriichten, bebauen ass e Stéck Land mat Gebaier zoubauen.",
+        "Bebauen ass net dat selwecht wéi bauen: bauen ass eppes opriichten, bebauen ass e Stéck Land mat Gebaier zoubauen.",
         "An der Landwirtschaft gëtt fir d'Planze méi dacks anbauen benotzt."
       ],
       "sectionAccents": {
@@ -2605,7 +2604,7 @@ const B2_WORDS = [
           ],
           "purple": [
             "bebauen",
-            "bewirtschaften",
+            "beaarbechten",
             "bebaut"
           ]
         },
@@ -2630,7 +2629,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "bewirtschaften"
+                "beaarbechten"
               ]
             }
           },
@@ -2692,7 +2691,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "bearbechten"
+                "beaarbechten"
               ]
             }
           }
@@ -2747,7 +2746,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech befaassen",
       "explanation": [
-        "Haaptiddi: sich befassen ass e reflexivt Verb a bedeit sech mat enger Fro oder engem Thema befaassen, eppes ënnersichen, dacks schrëftlech oder beruflech. No mit steet den Dativ: sich mit etwas befassen.",
+        "Haaptiddi: sich befassen ass e reflexivt Verb a bedeit sech mat enger Fro oder engem Thema befaassen, eppes ënnersichen, dacks schrëftlech oder berufflech. No mit steet den Dativ: sich mit etwas befassen.",
         "Formen: befasst sich, befasste sich, hat sich befasst. De Präfix be- ass net trennbar, dofir gëtt et kee ge-.",
         "D'Wuert klengt méi formell wéi sich beschäftigen; et gëtt fir Kommissiounen, Studien, Geriichter a Leit benotzt, déi eng Fro ënnersichen."
       ],
@@ -2772,12 +2771,12 @@ const B2_WORDS = [
       "comparison": [
         {
           "word": "sich beschäftigen mit",
-          "meaning": "sech beschäftegen mat",
+          "meaning": "sech beschäftege mat",
           "example": "Er beschäftigt sich mit Musik. – Hie beschäftegt sech mat Musek."
         },
         {
           "word": "sich auseinandersetzen mit",
-          "meaning": "sech auserneesetzen mat",
+          "meaning": "sech auserneesetze mat",
           "example": "Wir setzen uns mit dem Thema auseinander. – Mir setzen eis mam Thema auserneen."
         },
         {
@@ -2788,7 +2787,7 @@ const B2_WORDS = [
       ],
       "tip": [
         "No mit steet den Dativ: mit dem Thema, mit der Frage.",
-        "Wann s du méi einfach schwätz, kanns du sich beschäftigen mit soen, dat bedeit datselwecht."
+        "Wann s du méi einfach schwätz, kanns du sich beschäftigen mit soen, dat bedeit dat selwecht."
       ],
       "important": [
         "Am Perfekt heescht et hat sich befasst, an net hat sich gebefasst: be- ass en net trennbare Präfix.",
@@ -2866,7 +2865,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "beschäftegen"
+                "beschäftege"
               ]
             }
           },
@@ -2878,7 +2877,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "auserneesetzen"
+                "auserneesetze"
               ]
             }
           },
@@ -2982,7 +2981,7 @@ const B2_WORDS = [
       "comparison": [
         {
           "word": "zufrieden sein mit",
-          "meaning": "zefridde sinn mat",
+          "meaning": "zefridde si mat",
           "example": "Ich bin mit dem Ergebnis zufrieden. – Ech si mam Resultat zefridden."
         },
         {
@@ -3001,7 +3000,7 @@ const B2_WORDS = [
         "Heefege Géigesaz: sich nicht begnügen, wann eng Persoun méi wëll."
       ],
       "important": [
-        "Sich begnügen ass net datselwecht wéi zufrieden sein: et seet, datt ee seng Usprëch erofschrauft.",
+        "Sich begnügen ass net dat selwecht wéi zufrieden sein: et seet, datt ee seng Uspréch erofschrauft.",
         "De Perfekt ass hat sich begnügt (ouni ge-)."
       ],
       "sectionAccents": {
@@ -3134,7 +3133,7 @@ const B2_WORDS = [
   },
   {
     "de": "begutachten",
-    "lv": "begutachten • evaluéieren",
+    "lv": "expertiséieren • evaluéieren",
     "level": "B2"
   },
   {
@@ -3156,7 +3155,7 @@ const B2_WORDS = [
     "de": "Beihilfe",
     "de_article": "die",
     "de_plural": "die Beihilfen",
-    "lv": "Zouschoss • Bäihëllef",
+    "lv": "Bäihëllef • Primm",
     "level": "B2"
   },
   {
@@ -3188,7 +3187,7 @@ const B2_WORDS = [
   },
   {
     "de": "beiwohnen",
-    "lv": "bäiwunnen • deelhuelen",
+    "lv": "deelhuelen • dobäi sinn",
     "level": "B2"
   },
   {
@@ -3247,7 +3246,7 @@ const B2_WORDS = [
   },
   {
     "de": "belauschen",
-    "lv": "belauschteren",
+    "lv": "heemlech lauschteren",
     "level": "B2"
   },
   {
@@ -3283,25 +3282,25 @@ const B2_WORDS = [
   },
   {
     "de": "sich bemächtigen",
-    "lv": "sech bemächtegen",
+    "lv": "sech uneegnen",
     "level": "B2",
     "study": {
       "id": "b2-sich-bemaechtigen",
       "layout": "standardStudy",
-      "translation": "sech bemächtegen",
+      "translation": "sech uneegnen",
       "explanation": [
-        "Haaptiddi: sich bemächtigen ass e formellt reflexivt Verb a bedeit sech bemächtegen, eppes a seng Gewalt bréngen – eng Saach, eng Plaz oder d'Muecht, dacks mat Gewalt –, an am iwwerdroene Sënn, wann e Gefill e Mënsch iwwerfält.",
+        "Haaptiddi: sich bemächtigen ass e formellt reflexivt Verb a bedeit sech eppes uneegnen, et a seng Gewalt bréngen – eng Saach, eng Plaz oder d'Muecht, dacks mat Gewalt –, an am iwwerdroene Sënn, wann e Gefill e Mënsch iwwerfält.",
         "No sich bemächtigen steet de Genitiv: sich einer Sache bemächtigen. Formen: bemächtigt sich, bemächtigte sich, hat sich bemächtigt. De Präfix be- ass net trennbar.",
-        "D'Wuert gehéiert zur Schrëft- a Literatursprooch; am Alldag seet ee amplaz etwas nehmen oder ergreifen."
+        "D'Wuert gehéiert zur Schrëft- a Literatursprooch; am Alldag seet een amplaz etwas nehmen oder ergreifen."
       ],
       "examples": [
         {
           "de": "Die Rebellen bemächtigten sich der Stadt.",
-          "lv": "D'Rebelle hu sech vun der Stad bemächtegt."
+          "lv": "D'Rebellen hunn d'Stad an hir Gewalt bruecht."
         },
         {
           "de": "Er bemächtigte sich des Autoschlüssels.",
-          "lv": "Hien huet sech vum Autosschlëssel bemächtegt."
+          "lv": "Hien huet sech den Autosschlëssel ugëeegent."
         },
         {
           "de": "Große Angst bemächtigte sich seiner.",
@@ -3309,7 +3308,7 @@ const B2_WORDS = [
         },
         {
           "de": "Die Armee hat sich der Macht bemächtigt.",
-          "lv": "D'Arméi huet sech vun der Muecht bemächtegt."
+          "lv": "D'Arméi huet d'Muecht ergraff."
         }
       ],
       "comparison": [
@@ -3321,7 +3320,7 @@ const B2_WORDS = [
         {
           "word": "sich aneignen",
           "meaning": "sech uneegnen",
-          "example": "Er hat sich das Geld angeeignet. – Hien huet sech d'Suen ugeegent."
+          "example": "Er hat sich das Geld angeeignet. – Hien huet sech d'Suen ugëeegent."
         },
         {
           "word": "besetzen",
@@ -3334,7 +3333,7 @@ const B2_WORDS = [
         "Dëst Wuert begéins du a geschichtlechen Texter, an den Noriichten an an der Literatur."
       ],
       "important": [
-        "Sich bemächtigen verlaangt de Genitiv, net den Akkusativ. Am Lëtzebuergesche gëtt et dofir mat vun ëmschriwwen: sech vun eppes bemächtegen.",
+        "Sich bemächtigen verlaangt de Genitiv, net den Akkusativ. Am Lëtzebuergesche steet dogéint den Akkusativ: sech eppes uneegnen.",
         "Net mat ermächtigen (ermächtegen, eng Vollmuecht ginn) verwiesselen: dat ass en anert Wuert."
       ],
       "sectionAccents": {
@@ -3348,7 +3347,7 @@ const B2_WORDS = [
             "bemächtigte"
           ],
           "purple": [
-            "bemächtegen",
+            "uneegnen",
             "a seng Gewalt"
           ],
           "green": [
@@ -3365,7 +3364,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "bemächtegt"
+                "an hir Gewalt bruecht"
               ]
             }
           },
@@ -3378,7 +3377,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "bemächtegt"
+                "ugëeegent"
               ]
             }
           },
@@ -3403,7 +3402,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "bemächtegt"
+                "ergraff"
               ]
             }
           }
@@ -3470,7 +3469,7 @@ const B2_WORDS = [
     "de": "Benennung",
     "de_article": "die",
     "de_plural": "die Benennungen",
-    "lv": "Benennung • Numm",
+    "lv": "Bezeechnung • Numm",
     "level": "B2"
   },
   {
@@ -3482,12 +3481,12 @@ const B2_WORDS = [
   },
   {
     "de": "berechtigen",
-    "lv": "berechtegen",
+    "lv": "d'Recht ginn",
     "level": "B2"
   },
   {
     "de": "beredt",
-    "lv": "eloquent • schwätzeg",
+    "lv": "eloquent • gespréicheg",
     "level": "B2"
   },
   {
@@ -3503,14 +3502,14 @@ const B2_WORDS = [
   },
   {
     "de": "bergen",
-    "lv": "retten • bergen",
+    "lv": "retten • eranhuelen",
     "level": "B2"
   },
   {
     "de": "Bergmann",
     "de_article": "der",
     "de_plural": "die Bergmänner",
-    "lv": "Minnaarbechter",
+    "lv": "Biergaarbechter • Mineur",
     "level": "B2"
   },
   {
@@ -3527,7 +3526,7 @@ const B2_WORDS = [
   },
   {
     "de": "berufen",
-    "lv": "ernennen • beruffen",
+    "lv": "ernennen",
     "level": "B2"
   },
   {
@@ -3546,11 +3545,11 @@ const B2_WORDS = [
       "examples": [
         {
           "de": "Er beruft sich auf sein Recht.",
-          "lv": "Hie beréift sech op säi Recht."
+          "lv": "Hie berifft sech op säi Recht."
         },
         {
           "de": "Der Politiker beruft sich auf eine Studie.",
-          "lv": "De Politiker beréift sech op eng Studie."
+          "lv": "De Politiker berifft sech op eng Studie."
         },
         {
           "de": "Sie berief sich auf den Vertrag.",
@@ -3558,7 +3557,7 @@ const B2_WORDS = [
         },
         {
           "de": "Dabei kann ich mich auf niemanden berufen.",
-          "lv": "Dobäi kann ech mech op keen beruffen."
+          "lv": "Dobäi kann ech mech op kee beruffen."
         }
       ],
       "comparison": [
@@ -3583,7 +3582,7 @@ const B2_WORDS = [
         "An der Geriichts- a Juristesprooch ass sich berufen auf eng Basisformel."
       ],
       "important": [
-        "Sich berufen auf ass net datselwecht wéi berufen: ouni sich heescht et an en Amt nennen.",
+        "Sich berufen auf ass net dat selwecht wéi berufen: ouni sich heescht et an en Amt nennen.",
         "De Perfekt ass hat sich berufen (ouni ge-)."
       ],
       "sectionAccents": {
@@ -3613,7 +3612,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "beréift"
+                "berifft"
               ]
             }
           },
@@ -3626,7 +3625,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "beréift"
+                "berifft"
               ]
             }
           },
@@ -3746,18 +3745,18 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "Equipage • Besatzung",
       "explanation": [
-        "Haaptiddi: die Besatzung ass e weiblecht Substantiv mat zwou Haaptbedeitungen: d'Equipage vun engem Schëff oder Fliger (d'Leit, déi u Bord schaffen), an d'Besatzungsarméi oder d'Besatzung selwer no engem Krich.",
-        "D'Pluralform ass die Besatzungen. Zesummesetzungen: die Besatzung eines Schiffes (d'Equipage vun engem Schëff), die Besatzungsmacht (d'Besatzungsmuecht), die Besatzungszone (d'Besatzungszon). En nootstoend Wuert ass die Mannschaft (Ekipp, Mannschaft).",
+        "Haaptiddi: die Besatzung ass e weiblecht Substantiv mat zwou Haaptbedeitungen: den Equipage vun engem Schëff oder Fliger (d'Leit, déi u Bord schaffen), an d'Besatzungsarméi oder d'Besatzung selwer no engem Krich.",
+        "D'Pluralform ass die Besatzungen. Zesummesetzungen: die Besatzung eines Schiffes (den Equipage vun engem Schëff), die Besatzungsmacht (d'Besatzungsmuecht), die Besatzungszone (d'Besatzungszon). En änlecht Wuert ass die Mannschaft (Ekipp, Mannschaft).",
         "De Kontext bestëmmt d'Bedeitung: Flugzeug, Schiff – Equipage; Krieg, Stadt, Land – Besatzung. Am Lëtzebuergeschen ass d'Besatzung (1940–1944) e wichtege geschichtleche Begrëff."
       ],
       "examples": [
         {
           "de": "Die Besatzung des Schiffes besteht aus zwanzig Mann.",
-          "lv": "D'Equipage vum Schëff besteet aus zwanzeg Mann."
+          "lv": "Den Equipage vum Schëff besteet aus zwanzeg Mann."
         },
         {
           "de": "Die Besatzung des Flugzeugs begrüßt die Passagiere.",
-          "lv": "D'Equipage vum Fliger begréisst d'Passagéier."
+          "lv": "Den Equipage vum Fliger begréisst d'Passagéier."
         },
         {
           "de": "Nach dem Krieg stand die Stadt unter Besatzung.",
@@ -3777,7 +3776,7 @@ const B2_WORDS = [
         {
           "word": "die Crew",
           "meaning": "Equipage",
-          "example": "Die Crew bereitet den Start vor. – D'Equipage preparéiert den Depart."
+          "example": "Die Crew bereitet den Start vor. – Den Equipage preparéiert den Depart."
         },
         {
           "word": "die Besetzung",
@@ -3786,12 +3785,12 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Wann et ëm e Fluch geet, bezeechent Besatzung d'Piloten an d'Stewarden zesummen; d'Passagéier sinn Fluggäste.",
+        "Wann et ëm e Fluch geet, bezeechent Besatzung d'Piloten an d'Stewarden zesummen; d'Passagéier si Fluggäste.",
         "An der geschichtlecher Bedeitung gi vill Zesummesetzunge mat Besatzungs- benotzt."
       ],
       "important": [
         "Net die Besatzung mat die Besetzung verwiesselen: Besetzung ass d'Schauspiller vun engem Film oder d'Besetze vun enger Plaz.",
-        "D'Pluralform die Besatzungen bedeit méi Equipagen oder Besatzungsarméien."
+        "D'Pluralform die Besatzungen bedeit e puer Equipagen oder Besatzungsarméien."
       ],
       "sectionAccents": {
         "explanation": {
@@ -3926,7 +3925,7 @@ const B2_WORDS = [
   },
   {
     "de": "beschämen",
-    "lv": "beschummen",
+    "lv": "blaméieren",
     "level": "B2"
   },
   {
@@ -3936,7 +3935,7 @@ const B2_WORDS = [
   },
   {
     "de": "beschimpfen",
-    "lv": "ausschellen • beleidegen",
+    "lv": "vernennen • beleidegen",
     "level": "B2"
   },
   {
@@ -3978,7 +3977,7 @@ const B2_WORDS = [
         },
         {
           "word": "sich begnügen mit",
-          "meaning": "sech zefridde ginn mat",
+          "meaning": "sech zefridde gi mat",
           "example": "Er begnügt sich mit wenig. – Hie gëtt sech mat wéineg zefridden."
         },
         {
@@ -3993,7 +3992,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Am Lëtzebuergesche seet ee sech op eppes beschränken: wéi am Däitsche mat op/auf – net mat mit.",
-        "Sich beschränken ass net datselwecht wéi sich begnügen: dat éischt dréckt eng Selbstbeschränkung aus, dat zweet, datt eng Persoun sech zefridde gëtt."
+        "Sich beschränken ass net dat selwecht wéi sich begnügen: dat éischt dréckt eng Selbstbeschränkung aus, dat zweet, datt eng Persoun sech zefridde gëtt."
       ],
       "sectionAccents": {
         "explanation": {
@@ -4134,7 +4133,7 @@ const B2_WORDS = [
   },
   {
     "de": "beschwören",
-    "lv": "beschwieren",
+    "lv": "schwieren • ubiedelen",
     "level": "B2"
   },
   {
@@ -4148,7 +4147,7 @@ const B2_WORDS = [
       "explanation": [
         "Haaptiddi: besessen ass en Adjektiv (vu besitzen) a bedeit besiess: esou vun enger Iddi oder engem Gefill erfaasst, datt et d'Gedanken dominéiert. No von steet den Dativ: besessen von etwas.",
         "Et gëtt och fir eng fanatesch Begeeschterung benotzt: von der Arbeit besessen sein, wie besessen arbeiten (wéi besiess schaffen).",
-        "Opgepasst: besessen ass och d'Partizip vu besitzen (besëtzen): Er hat ein Haus besessen. Dat ass eng aner Notzung; dës Kaart ass iwwer d'Adjektiv besiess."
+        "Opgepasst: besessen ass och de Partizip vu besitzen (besëtzen): Er hat ein Haus besessen. Dat ass eng aner Benotzung; dës Kaart ass iwwer d'Adjektiv besiess."
       ],
       "examples": [
         {
@@ -4161,7 +4160,7 @@ const B2_WORDS = [
         },
         {
           "de": "Der Mann wirkte wie vom Teufel besessen.",
-          "lv": "De Mann huet ausgesinn, wéi wann en vum Däiwel besiess wier."
+          "lv": "De Mann huet ausgesinn, wéi wann e vum Däiwel besiess wier."
         },
         {
           "de": "Er arbeitet wie besessen.",
@@ -4323,7 +4322,7 @@ const B2_WORDS = [
   },
   {
     "de": "besiedeln",
-    "lv": "besiedelen",
+    "lv": "usidelen",
     "level": "B2"
   },
   {
@@ -4391,7 +4390,7 @@ const B2_WORDS = [
       "explanation": [
         "Haaptiddi: sich betätigen ass e reflexivt Verb a bedeit aktiv sinn an engem Beräich oder bei enger Beschäftegung matmaachen, sech engagéieren. Dacks steet et mat als oder mat engem Adverb: sich sportlich betätigen, sich politisch betätigen.",
         "Formen: betätigt sich, betätigte sich, hat sich betätigt. De Präfix be- ass net trennbar, dofir gëtt et kee ge-.",
-        "Ouni Reflexivpronomen bedeit betätigen bedéngen, aktivéieren: einen Schalter betätigen (e Schalter drécken), die Bremse betätigen."
+        "Ouni Reflexivpronomen bedeit betätigen drécken, aktivéieren: einen Schalter betätigen (e Schalter drécken), die Bremse betätigen."
       ],
       "examples": [
         {
@@ -4408,7 +4407,7 @@ const B2_WORDS = [
         },
         {
           "de": "Wer hat den Notschalter betätigt?",
-          "lv": "Wien huet den Noutschalter bedéngt?"
+          "lv": "Wien huet den Noutschalter gedréckt?"
         }
       ],
       "comparison": [
@@ -4430,11 +4429,11 @@ const B2_WORDS = [
       ],
       "tip": [
         "Setz en Adverb derbäi, fir de Beräich unzeginn: politisch, kreativ, ehrenamtlich, sportlich.",
-        "An der Bedeitung als eppes aktiv sinn steet als: sich als Künstler betätigen."
+        "An der Bedeitung als eppes aktiv si steet als: sich als Künstler betätigen."
       ],
       "important": [
-        "Vergiess sich net: ouni sich bedeit betätigen bedéngen, an net aktiv sinn.",
-        "Sich betätigen ass net datselwecht wéi arbeiten: et dréckt en aktiven Engagement aus, net just eng bezuelt Aarbecht."
+        "Vergiess sich net: ouni sich bedeit betätigen drécken, an net aktiv sinn.",
+        "Sich betätigen ass net dat selwecht wéi arbeiten: et dréckt en aktiven Engagement aus, net just eng bezuelt Aarbecht."
       ],
       "sectionAccents": {
         "explanation": {
@@ -4450,7 +4449,7 @@ const B2_WORDS = [
           "purple": [
             "aktiv sinn",
             "matmaachen",
-            "bedéngen"
+            "drécken"
           ]
         },
         "examples": [
@@ -4500,7 +4499,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "bedéngt"
+                "gedréckt"
               ]
             }
           }
@@ -4604,7 +4603,7 @@ const B2_WORDS = [
     "de": "Betrug",
     "de_article": "der",
     "de_plural": "die Betrüge",
-    "lv": "Bedrug",
+    "lv": "Bedruch",
     "level": "B2"
   },
   {
@@ -4622,12 +4621,12 @@ const B2_WORDS = [
     "de": "Bewaffnung",
     "de_article": "die",
     "de_plural": "die Bewaffnungen",
-    "lv": "Bewaffnung",
+    "lv": "Rüstung",
     "level": "B2"
   },
   {
     "de": "sich bewähren",
-    "lv": "sech bewähren",
+    "lv": "sech bewären",
     "level": "B2"
   },
   {
@@ -4700,7 +4699,7 @@ const B2_WORDS = [
   },
   {
     "de": "biegsam",
-    "lv": "béigsam",
+    "lv": "flexibel • geschmeideg",
     "level": "B2"
   },
   {
@@ -4793,7 +4792,7 @@ const B2_WORDS = [
   },
   {
     "de": "bildend",
-    "lv": "bildend",
+    "lv": "edukativ",
     "level": "B2"
   },
   {
@@ -4810,7 +4809,7 @@ const B2_WORDS = [
     "de": "Blasorchester",
     "de_article": "das",
     "de_plural": "die Blasorchester",
-    "lv": "Blosorchester",
+    "lv": "Harmonie • Musek",
     "level": "B2"
   },
   {
@@ -4853,7 +4852,7 @@ const B2_WORDS = [
     "de": "Blitzlicht",
     "de_article": "das",
     "de_plural": "die Blitzlichter",
-    "lv": "Blëtzliicht",
+    "lv": "Blëtz",
     "level": "B2"
   },
   {
@@ -4867,7 +4866,7 @@ const B2_WORDS = [
     "de": "Blockade",
     "de_article": "die",
     "de_plural": "die Blockaden",
-    "lv": "Blockade",
+    "lv": "Blockad",
     "level": "B2"
   },
   {
@@ -4879,7 +4878,7 @@ const B2_WORDS = [
   },
   {
     "de": "blödsinnig",
-    "lv": "domm • bleed",
+    "lv": "domm • blöd",
     "level": "B2"
   },
   {
@@ -4910,13 +4909,13 @@ const B2_WORDS = [
   },
   {
     "de": "blutarm",
-    "lv": "bluttaarm • anämesch",
+    "lv": "bluttaarm",
     "level": "B2"
   },
   {
     "de": "Blutarmut",
     "de_article": "die",
-    "lv": "Anämie",
+    "lv": "Bluttaarmut • Anemie",
     "level": "B2"
   },
   {
@@ -4930,14 +4929,14 @@ const B2_WORDS = [
     "de": "Blutsturz",
     "de_article": "der",
     "de_plural": "die Blutstürze",
-    "lv": "Bluttstuerz",
+    "lv": "Bluddung",
     "level": "B2"
   },
   {
     "de": "Bodensatz",
     "de_article": "der",
     "de_plural": "die Bodensätze",
-    "lv": "Buedemsaz",
+    "lv": "Saz",
     "level": "B2"
   },
   {
@@ -5004,7 +5003,7 @@ const B2_WORDS = [
     "de": "Bote",
     "de_article": "der",
     "de_plural": "die Boten",
-    "lv": "Bot",
+    "lv": "Buet",
     "level": "B2"
   },
   {
@@ -5030,14 +5029,14 @@ const B2_WORDS = [
     "de": "Brandanschlag",
     "de_article": "der",
     "de_plural": "die Brandanschläge",
-    "lv": "Brandattentat",
+    "lv": "Brandstëftung",
     "level": "B2"
   },
   {
     "de": "Brandmal",
     "de_article": "das",
     "de_plural": "die Brandmale",
-    "lv": "Brandnarf",
+    "lv": "Brandnarb",
     "level": "B2"
   },
   {
@@ -5093,7 +5092,7 @@ const B2_WORDS = [
   },
   {
     "de": "brüten",
-    "lv": "bréien • gribbelen",
+    "lv": "bréien • kalenneren",
     "level": "B2"
   },
   {
@@ -5147,14 +5146,14 @@ const B2_WORDS = [
     "de": "Bühnenbild",
     "de_article": "das",
     "de_plural": "die Bühnenbilder",
-    "lv": "Décor",
+    "lv": "Dekor",
     "level": "B2"
   },
   {
     "de": "Bühnenbildner",
     "de_article": "der",
     "de_plural": "die Bühnenbildner",
-    "lv": "Bünebildner",
+    "lv": "Dekorateur",
     "level": "B2"
   },
   {
@@ -5181,7 +5180,7 @@ const B2_WORDS = [
     "de": "Bündnis",
     "de_article": "das",
     "de_plural": "die Bündnisse",
-    "lv": "Allianz • Bündnis",
+    "lv": "Allianz",
     "level": "B2"
   },
   {
@@ -5217,7 +5216,7 @@ const B2_WORDS = [
   },
   {
     "de": "chartern",
-    "lv": "chartéieren",
+    "lv": "charteren",
     "level": "B2"
   },
   {
@@ -5245,7 +5244,7 @@ const B2_WORDS = [
     "de": "Chemotherapie",
     "de_article": "die",
     "de_plural": "die Chemotherapien",
-    "lv": "Chemotherapie",
+    "lv": "Chimiotherapie",
     "level": "B2"
   },
   {
@@ -5265,7 +5264,7 @@ const B2_WORDS = [
   {
     "de": "Cholesterin",
     "de_article": "das",
-    "lv": "Cholesterin",
+    "lv": "Cholesterol",
     "level": "B2"
   },
   {
@@ -5336,7 +5335,7 @@ const B2_WORDS = [
   },
   {
     "de": "dämmern",
-    "lv": "dämmeren",
+    "lv": "däischter ginn • hell ginn",
     "level": "B2"
   },
   {
@@ -5353,7 +5352,7 @@ const B2_WORDS = [
   },
   {
     "de": "dämpfen",
-    "lv": "dämpen",
+    "lv": "dämpfen • dëmpen",
     "level": "B2"
   },
   {
@@ -5463,7 +5462,7 @@ const B2_WORDS = [
         "Fir en Diagramm oder e Schema seet ee grafische Darstellung."
       ],
       "important": [
-        "Darstellung ass net datselwecht wéi Beschreibung: Beschreibung ass eng Beschreiwung a Wierder, Darstellung kann och eng Zeechnung, e Schema oder d'Interpretatioun vun enger Roll sinn.",
+        "Darstellung ass net dat selwecht wéi Beschreibung: Beschreibung ass eng Beschreiwung a Wierder, Darstellung kann och eng Zeechnung, e Schema oder d'Interpretatioun vun enger Roll sinn.",
         "Die Darstellung ass weiblech, am Plural – die Darstellungen."
       ],
       "sectionAccents": {
@@ -5618,7 +5617,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "dat",
       "explanation": [
-        "Haaptiddi: dasjenige ass e sächlecht Demonstrativpronomen a bedeit dat (dat, wat). Et weist normalerweis op eppes, dat duerno mat engem Relativsaz méi genau beschriwwe gëtt: dasjenige, was/das …",
+        "Haaptiddi: dasjenige ass e sächlechen Demonstrativpronomen a bedeit dat (dat, wat). Et weist normalerweis op eppes, dat duerno mat engem Relativsaz méi genau beschriwwe gëtt: dasjenige, was/das …",
         "D'Wuert gëtt deklinéiert: dasjenige (Nominativ, Akkusativ), desjenigen (Genitiv), demjenigen (Dativ). Männlech heescht et derjenige, weiblech diejenige, am Plural diejenigen. Béid Deeler ginn deklinéiert (das + jenige).",
         "D'Wuert ass formell a méi heefeg a Schrëften; beim Schwätze seet ee meeschtens einfach das oder das, was. Am Lëtzebuergeschen entsprécht et einfach dat, deen, déi."
       ],
@@ -5834,7 +5833,7 @@ const B2_WORDS = [
     "de": "Daune",
     "de_article": "die",
     "de_plural": "die Daunen",
-    "lv": "Daun",
+    "lv": "Plomm",
     "level": "B2"
   },
   {
@@ -5862,7 +5861,7 @@ const B2_WORDS = [
     "de": "Defekt",
     "de_article": "der",
     "de_plural": "die Defekte",
-    "lv": "Defekt • Panne",
+    "lv": "Defekt • Pann",
     "level": "B2"
   },
   {
@@ -5975,7 +5974,7 @@ const B2_WORDS = [
   {
     "de": "Devisen",
     "de_article": "die",
-    "lv": "Devisen",
+    "lv": "Deviseën • auslännesch Wärung",
     "level": "B2"
   },
   {
@@ -5996,7 +5995,7 @@ const B2_WORDS = [
     "de": "Dezernat",
     "de_article": "das",
     "de_plural": "die Dezernate",
-    "lv": "Ofdeelung",
+    "lv": "Abteilung vun der Police",
     "level": "B2"
   },
   {
@@ -6030,7 +6029,7 @@ const B2_WORDS = [
   {
     "de": "Diätkost",
     "de_article": "die",
-    "lv": "Diät",
+    "lv": "Regimm",
     "level": "B2"
   },
   {
@@ -6049,7 +6048,7 @@ const B2_WORDS = [
     "de": "Dickicht",
     "de_article": "das",
     "de_plural": "die Dickichte",
-    "lv": "Dickicht",
+    "lv": "Gestrëpp",
     "level": "B2"
   },
   {
@@ -6066,7 +6065,7 @@ const B2_WORDS = [
     "de": "Diele",
     "de_article": "die",
     "de_plural": "die Dielen",
-    "lv": "Buedemplank • Entrée",
+    "lv": "Dill • Entrée",
     "level": "B2"
   },
   {
@@ -6076,7 +6075,7 @@ const B2_WORDS = [
   },
   {
     "de": "dienstlich",
-    "lv": "déngschtlech • beruflech",
+    "lv": "offiziell • berufflech",
     "level": "B2"
   },
   {
@@ -6094,7 +6093,7 @@ const B2_WORDS = [
       "translation": "astellen • engagéieren",
       "explanation": [
         "Haaptiddi: dingen ass e seelent, almoudescht Verb a bedeit engagéieren oder astellen (e Mënsch géint Bezuelung fir eng Aarbecht). Haut begéint et engem haaptsächlech am Ausdrock ein gedungener Mörder (e bezuelte Mäerder) an a geschichtlechen Texter.",
-        "Formen: dingt, dingte (méi seelen dang), hat gedungen (méi seelen gedingt). Typesch ginn Söldner, Mörder, Führer engagéiert. Am Alldag heescht et anheuern oder engagieren.",
+        "Formen: dingt, dingte (méi seelen dang), hat gedungen (méi seele gedingt). Typesch gi Söldner, Mörder, Führer engagéiert. Am Alldag heescht et anheuern oder engagieren.",
         "No dingen steet den Akkusativ: jemanden dingen."
       ],
       "examples": [
@@ -6133,7 +6132,7 @@ const B2_WORDS = [
         "An der lieweger Sprooch sinn anheuern oder engagieren besser."
       ],
       "important": [
-        "Dingen ass e literarescht oder geschichtlecht Wuert; am Alldag géif et komesch klingen.",
+        "Dingen ass e literarescht oder geschichtlecht Wuert; am Alldag géif et komesch kléngen.",
         "D'Forme schwanken (dang/gedungen an dingte/gedingt); am Präteritum meeschtens dingte, am Partizip gedungen."
       ],
       "sectionAccents": {
@@ -6289,14 +6288,14 @@ const B2_WORDS = [
   {
     "de": "Diskuswerfen",
     "de_article": "das",
-    "lv": "Disquewerfen",
+    "lv": "Diskuswerfen",
     "level": "B2"
   },
   {
     "de": "Distel",
     "de_article": "die",
     "de_plural": "die Disteln",
-    "lv": "Distel",
+    "lv": "Dëschtel",
     "level": "B2"
   },
   {
@@ -6317,14 +6316,14 @@ const B2_WORDS = [
     "de": "Dohle",
     "de_article": "die",
     "de_plural": "die Dohlen",
-    "lv": "Kauk",
+    "lv": "Steekueb",
     "level": "B2"
   },
   {
     "de": "Dom",
     "de_article": "der",
     "de_plural": "die Dome",
-    "lv": "Dom • Kathedral",
+    "lv": "Doum • Kathedral",
     "level": "B2"
   },
   {
@@ -6336,7 +6335,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "donneren",
       "explanation": [
-        "Haaptiddi: donnern bedeit donneren, dreemelen: vum Donner (es donnert – et donnert), vun engem schwéiere Kaméidi (Zuch, Camion, Artillerie) oder vun enger haarder Stëmm.",
+        "Haaptiddi: donnern bedeit donneren, rubbelen: vum Donner (es donnert – et donnert), vun engem schwéiere Kaméidi (Zuch, Camion, Artillerie) oder vun enger haarder Stëmm.",
         "Formen: donnert, donnerte, hat gedonnert. Beim Donner steet dat onperséinlecht es: Es donnert. Wann d'Verb eng Beweegung mat Kaméidi beschreift, steet am Perfekt sein: Der Zug ist über die Brücke gedonnert.",
         "Am iwwerdroene Sënn heescht donnern haart eraus jäizen: Der Chef donnerte los."
       ],
@@ -6366,13 +6365,13 @@ const B2_WORDS = [
         },
         {
           "word": "krachen",
-          "meaning": "krächen",
-          "example": "Das Eis kracht unter den Füßen. – D'Äis krächt ënnert de Féiss."
+          "meaning": "kraachen",
+          "example": "Das Eis kracht unter den Füßen. – D'Äis kraacht ënnert de Féiss."
         },
         {
           "word": "rumpeln",
-          "meaning": "rumpelen",
-          "example": "Der Wagen rumpelt über die Steine. – De Won rumpelt iwwer d'Steng."
+          "meaning": "rubbelen",
+          "example": "Der Wagen rumpelt über die Steine. – De Won rubbelt iwwer d'Steng."
         }
       ],
       "tip": [
@@ -6381,7 +6380,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Donner: es donnert mat hat gedonnert, an net ist.",
-        "Donnern ass net nëmme fir den Donner: et kann och fir schwéier Gefierer oder eng rosen Stëmm benotzt ginn."
+        "Donnern ass net nëmme fir den Donner: et kann och fir schwéier Gefierer oder eng rose Stëmm benotzt ginn."
       ],
       "sectionAccents": {
         "explanation": {
@@ -6394,7 +6393,7 @@ const B2_WORDS = [
           ],
           "purple": [
             "donneren",
-            "dreemelen",
+            "rubbelen",
             "donnert"
           ]
         },
@@ -6469,7 +6468,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "krächen"
+                "kraachen"
               ]
             }
           },
@@ -6481,7 +6480,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "rumpelen"
+                "rubbelen"
               ]
             }
           }
@@ -6518,14 +6517,14 @@ const B2_WORDS = [
   },
   {
     "de": "dopen",
-    "lv": "dopen",
+    "lv": "doppen",
     "level": "B2"
   },
   {
     "de": "Doping",
     "de_article": "das",
     "de_plural": "die Dopings",
-    "lv": "Doping",
+    "lv": "Dopping",
     "level": "B2"
   },
   {
@@ -6537,7 +6536,7 @@ const B2_WORDS = [
     "de": "Doppelzentner",
     "de_article": "der",
     "de_plural": "die Doppelzentner",
-    "lv": "Doppelzentner",
+    "lv": "Ball",
     "level": "B2"
   },
   {
@@ -6574,7 +6573,7 @@ const B2_WORDS = [
     "de": "Dorsch",
     "de_article": "der",
     "de_plural": "die Dorsche",
-    "lv": "Kabeljau",
+    "lv": "Cabillaud",
     "level": "B2"
   },
   {
@@ -6588,14 +6587,14 @@ const B2_WORDS = [
     "de": "Dosenmilch",
     "de_article": "die",
     "de_plural": "die Dosenmilche",
-    "lv": "Konservemëllech",
+    "lv": "Kondensmëllech",
     "level": "B2"
   },
   {
     "de": "Dosenöffner",
     "de_article": "der",
     "de_plural": "die Dosenöffner",
-    "lv": "Doseopmaacher",
+    "lv": "Béchsenëffner",
     "level": "B2"
   },
   {
@@ -6609,7 +6608,7 @@ const B2_WORDS = [
     "de": "Dotterblume",
     "de_article": "die",
     "de_plural": "die Dotterblumen",
-    "lv": "Botterblumm",
+    "lv": "Fräscheblumm",
     "level": "B2"
   },
   {
@@ -6692,7 +6691,7 @@ const B2_WORDS = [
   },
   {
     "de": "dreschen",
-    "lv": "dräschen",
+    "lv": "dreschen",
     "level": "B2"
   },
   {
@@ -6718,26 +6717,26 @@ const B2_WORDS = [
     "de": "Drohung",
     "de_article": "die",
     "de_plural": "die Drohungen",
-    "lv": "Dreeung • Menace",
+    "lv": "Droung • Menace",
     "level": "B2"
   },
   {
     "de": "Drops",
     "de_article": "der",
     "de_plural": "die Drops",
-    "lv": "Bombon",
+    "lv": "Kamell • Bonbon",
     "level": "B2"
   },
   {
     "de": "Drossel",
     "de_article": "die",
     "de_plural": "die Drosseln",
-    "lv": "Drossel",
+    "lv": "Dréischel",
     "level": "B2"
   },
   {
     "de": "drosseln",
-    "lv": "drosselen",
+    "lv": "drosselen • erwiergen",
     "level": "B2"
   },
   {
@@ -6791,12 +6790,12 @@ const B2_WORDS = [
   },
   {
     "de": "dulden",
-    "lv": "toleréieren • gedellen",
+    "lv": "toleréieren • dulden",
     "level": "B2"
   },
   {
     "de": "dumpf",
-    "lv": "dumpf • déif",
+    "lv": "gedämpft • stéckseg",
     "level": "B2"
   },
   {
@@ -6829,13 +6828,13 @@ const B2_WORDS = [
   },
   {
     "de": "düngen",
-    "lv": "dëngen",
+    "lv": "düngen",
     "level": "B2"
   },
   {
     "de": "Dünkel",
     "de_article": "der",
-    "lv": "Arroganz • Hochmut",
+    "lv": "Arroganz • Houfert",
     "level": "B2"
   },
   {
@@ -6852,21 +6851,21 @@ const B2_WORDS = [
     "de": "Dunst",
     "de_article": "der",
     "de_plural": "die Dünste",
-    "lv": "Damp • Dunst",
+    "lv": "Damp • Donst",
     "level": "B2",
     "study": {
       "id": "b2-dunst",
       "layout": "standardStudy",
-      "translation": "Damp • Dunst",
+      "translation": "Damp • Donst",
       "explanation": [
-        "Haaptiddi: der Dunst ass e männlecht Substantiv a bedeit Damp, Dunst oder Ausdënschtungen: e liichten Niwwel, deen d'Loft trüb mécht, oder Gerécher an Ausdënschtungen.",
-        "D'Pluralform ass die Dünste (mat Umlaut) a gëtt seele benotzt – haaptsächlech fir Ausdënschtungen: giftige Dünste. Am Singular bezitt der Dunst sech dacks op en Dunst iwwer enger Stad, engem Séi oder engem Dall.",
+        "Haaptiddi: der Dunst ass e männlecht Substantiv a bedeit Damp, Donst oder Gerécher: e liichten Niwwel, deen d'Loft dréif mécht, oder Gerécher an Dämp.",
+        "D'Pluralform ass die Dünste (mat Ëmlaut) a gëtt seele benotzt – haaptsächlech fir Dämp: giftige Dünste. Am Singular bezitt der Dunst sech dacks op en Donst iwwer enger Stad, engem Séi oder engem Dall.",
         "Den Ausdrock keinen blassen Dunst von etwas haben bedeit, datt eng Persoun keng Ahnung huet."
       ],
       "examples": [
         {
           "de": "Über dem See lag ein feiner Dunst.",
-          "lv": "Iwwer dem Séi louch e feinen Dunst."
+          "lv": "Iwwer dem Séi louch e feinen Donst."
         },
         {
           "de": "In der Küche hing der Dunst von gebratenem Fleisch.",
@@ -6874,7 +6873,7 @@ const B2_WORDS = [
         },
         {
           "de": "Giftige Dünste stiegen aus dem Fass auf.",
-          "lv": "Gëfteg Ausdënschtunge sinn aus dem Fass opgestigen."
+          "lv": "Gëfteg Dämp sinn aus dem Fass opgestigen."
         },
         {
           "de": "Ich habe keinen blassen Dunst davon.",
@@ -6890,21 +6889,21 @@ const B2_WORDS = [
         {
           "word": "der Dampf",
           "meaning": "Damp (waarm)",
-          "example": "Dampf steigt aus dem Topf auf. – Aus dem Dëppe steet Damp op."
+          "example": "Dampf steigt aus dem Topf auf. – Aus dem Dëppe klëmmt Damp erop."
         },
         {
           "word": "der Rauch",
-          "meaning": "Damp, Rauch",
-          "example": "Rauch steigt aus dem Schornstein auf. – Aus der Schief klëmmt Damp erop."
+          "meaning": "Damp",
+          "example": "Rauch steigt aus dem Schornstein auf. – Aus dem Schaarschtech klëmmt Damp erop."
         }
       ],
       "tip": [
-        "Dunst passt, wann d'Loft liicht diisseg ass oder wann et no eppes richt; fir décken Niwwel heescht et Nebel.",
+        "Dunst passt, wann d'Loft liicht dréif ass oder wann et no eppes richt; fir décken Niwwel heescht et Nebel.",
         "Den Ausdrock keinen blassen Dunst haben ass Ëmgangssprooch; benotz en an der informeller Sprooch."
       ],
       "important": [
-        "Der Dunst ass net datselwecht wéi Dampf: Dampf ass waarmen Damp, Dunst ass e liichten Niwwel oder Ausdënschtungen.",
-        "D'Pluralform die Dünste huet en Umlaut a gëtt seele benotzt."
+        "Der Dunst ass net dat selwecht wéi Dampf: Dampf ass waarmen Damp, Dunst ass e liichten Niwwel oder Gerécher.",
+        "D'Pluralform die Dünste huet en Ëmlaut a gëtt seele benotzt."
       ],
       "sectionAccents": {
         "explanation": {
@@ -6917,8 +6916,8 @@ const B2_WORDS = [
           ],
           "purple": [
             "Niwwel",
-            "Ausdënschtungen",
-            "Ausdënschtungen",
+            "Gerécher",
+            "Dämp",
             "keng Ahnung"
           ]
         },
@@ -6931,7 +6930,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Dunst"
+                "Donst"
               ]
             }
           },
@@ -6955,7 +6954,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Ausdënschtunge"
+                "Dämp"
               ]
             }
           },
@@ -7005,7 +7004,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Rauch"
+                "Damp"
               ]
             }
           }
@@ -7105,7 +7104,7 @@ const B2_WORDS = [
   },
   {
     "de": "durchgreifend",
-    "lv": "radikal • duerchgräifend",
+    "lv": "radikal • grëndlech",
     "level": "B2"
   },
   {
@@ -7127,7 +7126,7 @@ const B2_WORDS = [
   },
   {
     "de": "durchqueren",
-    "lv": "duerchqueren",
+    "lv": "duerchgoen",
     "level": "B2"
   },
   {
@@ -7139,7 +7138,7 @@ const B2_WORDS = [
   },
   {
     "de": "durchschauen",
-    "lv": "duerchschauen",
+    "lv": "duerchkucken",
     "level": "B2"
   },
   {
@@ -7164,7 +7163,7 @@ const B2_WORDS = [
   },
   {
     "de": "dürr",
-    "lv": "dréchen • mager",
+    "lv": "dréchen • moer",
     "level": "B2"
   },
   {
@@ -7176,7 +7175,7 @@ const B2_WORDS = [
   },
   {
     "de": "dürsten",
-    "lv": "duuschteren",
+    "lv": "Duuscht hunn",
     "level": "B2"
   },
   {
@@ -7202,12 +7201,12 @@ const B2_WORDS = [
     "de": "Eberesche",
     "de_article": "die",
     "de_plural": "die Ebereschen",
-    "lv": "Vulleberbam",
+    "lv": "Vullebierbam",
     "level": "B2"
   },
   {
     "de": "ebnen",
-    "lv": "plangéieren • effenen",
+    "lv": "egaliséieren • planéieren",
     "level": "B2"
   },
   {
@@ -7231,26 +7230,26 @@ const B2_WORDS = [
   },
   {
     "de": "effektvoll",
-    "lv": "effektvoll",
+    "lv": "beandrockend • spektakulär",
     "level": "B2"
   },
   {
     "de": "Egge",
     "de_article": "die",
     "de_plural": "die Eggen",
-    "lv": "Eech",
+    "lv": "Éig",
     "level": "B2"
   },
   {
     "de": "Eheberatung",
     "de_article": "die",
     "de_plural": "die Eheberatungen",
-    "lv": "Eheberodung",
+    "lv": "Koppelberodung",
     "level": "B2"
   },
   {
     "de": "ehelich",
-    "lv": "ehelech",
+    "lv": "vun der Mariage",
     "level": "B2"
   },
   {
@@ -7281,7 +7280,7 @@ const B2_WORDS = [
   },
   {
     "de": "ehrenamtlich",
-    "lv": "benevol • éierenamtlech",
+    "lv": "benevole • éierenamtlech",
     "level": "B2"
   },
   {
@@ -7411,15 +7410,15 @@ const B2_WORDS = [
   },
   {
     "de": "eigenwillig",
-    "lv": "eegewëlleg",
+    "lv": "eegesënneg • stuer",
     "level": "B2",
     "study": {
       "id": "b2-eigenwillig",
       "layout": "standardStudy",
-      "translation": "eegewëlleg",
+      "translation": "eegesënneg • stuer",
       "explanation": [
-        "Haaptiddi: eigenwillig ass en Adjektiv, dat e Mënsch oder eng Saach mat engem eegene Wëllen an engem eegene Stil beschreift: eegewëlleg, stuer, mee dacks och eegen, originell, eppes wat anerer net nomécht.",
-        "Bei engem Mënsch bedeit et meeschtens eegewëlleg, stuer: ein eigenwilliges Kind. Bei engem Stil, enger Interpretatioun oder engem Goût – eegen, originell: ein eigenwilliger Stil, eine eigenwillige Interpretation.",
+        "Haaptiddi: eigenwillig ass en Adjektiv, dat e Mënsch oder eng Saach mat engem eegene Wëllen an engem eegene Stil beschreift: eegesënneg, stuer, mee dacks och eegen, originell, eppes wat anerer net nomécht.",
+        "Bei engem Mënsch bedeit et meeschtens eegesënneg, stuer: ein eigenwilliges Kind. Bei engem Stil, enger Interpretatioun oder engem Goût – eegen, originell: ein eigenwilliger Stil, eine eigenwillige Interpretation.",
         "D'Wuert ass aus eigen (eegen) a Wille (Wëllen) zesummegesat, dofir bedeit et wuertwiertlech „mat engem eegene Wëllen“."
       ],
       "examples": [
@@ -7462,8 +7461,8 @@ const B2_WORDS = [
         "D'Wuert kritt Endunge wéi all Adjektiver: ein eigenwilliger Mensch."
       ],
       "important": [
-        "Eigenwillig ass net willkürlich (arbiträr, ouni Reegelen): et geet ëm de Wëlle vun engem Mënsch selwer a säi Stil, wéi beim lëtzebuergesche eegewëlleg.",
-        "D'Wuert ka kritesch oder unerkennend sinn; dat hänkt vum Saz of."
+        "Eigenwillig ass net willkürlich (willkürlech, ouni Reegelen): et geet ëm de Wëlle vun engem Mënsch selwer a säi Stil, wéi beim lëtzebuergeschen eegesënneg.",
+        "D'Wuert ka kritesch oder positiv sinn; dat hänkt vum Saz of."
       ],
       "sectionAccents": {
         "explanation": {
@@ -7474,7 +7473,7 @@ const B2_WORDS = [
             "eigenwillige"
           ],
           "purple": [
-            "eegewëlleg",
+            "eegesënneg",
             "stuer",
             "originell"
           ]
@@ -7602,7 +7601,7 @@ const B2_WORDS = [
   },
   {
     "de": "einäschern",
-    "lv": "kreméieren",
+    "lv": "anäscheren",
     "level": "B2"
   },
   {
@@ -7626,7 +7625,7 @@ const B2_WORDS = [
   },
   {
     "de": "einbürgern",
-    "lv": "naturaliséieren • sech aberbiergeren",
+    "lv": "naturaliséieren • sech abiergeren",
     "level": "B2"
   },
   {
@@ -7641,17 +7640,17 @@ const B2_WORDS = [
   },
   {
     "de": "eindringlich",
-    "lv": "andréngend • iwwerzeegend",
+    "lv": "iwwerzeegend",
     "level": "B2"
   },
   {
     "de": "einfältig",
-    "lv": "naiv • eefälteg",
+    "lv": "naiv",
     "level": "B2"
   },
   {
     "de": "einfassen",
-    "lv": "afaassen • arumen",
+    "lv": "arummen • afaassen",
     "level": "B2"
   },
   {
@@ -7661,7 +7660,7 @@ const B2_WORDS = [
   },
   {
     "de": "einförmig",
-    "lv": "monoton • eentouneg",
+    "lv": "monoton",
     "level": "B2"
   },
   {
@@ -7673,7 +7672,7 @@ const B2_WORDS = [
     "de": "Einfuhr",
     "de_article": "die",
     "de_plural": "die Einfuhren",
-    "lv": "Import • Afuer",
+    "lv": "Import",
     "level": "B2"
   },
   {
@@ -7687,7 +7686,7 @@ const B2_WORDS = [
     "de": "Eingabe",
     "de_article": "die",
     "de_plural": "die Eingaben",
-    "lv": "Requête • Agab",
+    "lv": "Requête • Aginn",
     "level": "B2"
   },
   {
@@ -7699,12 +7698,12 @@ const B2_WORDS = [
     "de": "Eingebung",
     "de_article": "die",
     "de_plural": "die Eingebungen",
-    "lv": "Inspiratioun • Agebung",
+    "lv": "Inspiratioun • spontan Iddi",
     "level": "B2"
   },
   {
     "de": "eingehen",
-    "lv": "agoen • akommen • agoen op",
+    "lv": "agoen • ukommen",
     "level": "B2"
   },
   {
@@ -7715,7 +7714,7 @@ const B2_WORDS = [
   {
     "de": "Eingemachte",
     "de_article": "das",
-    "lv": "Ageemaachtes",
+    "lv": "Agemaachtes • Gebeess",
     "level": "B2"
   },
   {
@@ -7738,17 +7737,17 @@ const B2_WORDS = [
   {
     "de": "Eingeweide",
     "de_article": "die",
-    "lv": "Ingewäid",
+    "lv": "Geträips",
     "level": "B2"
   },
   {
     "de": "eingewurzelt",
-    "lv": "ageworzelt",
+    "lv": "verwuerzelt",
     "level": "B2"
   },
   {
     "de": "eingleisig",
-    "lv": "eespureg",
+    "lv": "eegleiseg",
     "level": "B2"
   },
   {
@@ -7765,7 +7764,7 @@ const B2_WORDS = [
   },
   {
     "de": "einhüllen",
-    "lv": "awéckelen • aplacken",
+    "lv": "awéckelen • apaken",
     "level": "B2"
   },
   {
@@ -8004,9 +8003,9 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech aprägen • sech mierken",
       "explanation": [
-        "Haaptiddi: sich einprägen bedeit sech eppes aprägen, eppes gutt am Gedächtnes verankeren. Meeschtens steet et mat engem Dativpronomen an engem Akkusativobjet: Ich präge mir die Nummer ein.",
+        "Haaptiddi: sich einprägen bedeit sech eppes aprägen, eppes gutt am Gediechtnes verankeren. Meeschtens steet et mat engem Dativpronomen an engem Akkusativobjet: Ich präge mir die Nummer ein.",
         "Formen: prägt sich ein, prägte sich ein, hat sich eingeprägt. De Präfix ein- gëtt ofgetrennt: Ich präge mir das ein. Am Perfekt kënnt ge- tëscht ein- an d'Verb.",
-        "Wann eppes sech selwer an d'Gedächtnes prägt, steet sich am Akkusativ: Das Bild hat sich mir eingeprägt (d'Bild huet sech mir agepräägt)."
+        "Wann eppes sech selwer an d'Gediechtnes präägt, steet sich am Akkusativ: Das Bild hat sich mir eingeprägt (d'Bild huet sech mir agepräägt)."
       ],
       "examples": [
         {
@@ -8015,7 +8014,7 @@ const B2_WORDS = [
         },
         {
           "de": "Prägt euch diese Regel gut ein!",
-          "lv": "Prägt iech dës Regel gutt an!"
+          "lv": "Präägt iech dës Reegel gutt an!"
         },
         {
           "de": "Das Bild hat sich mir tief eingeprägt.",
@@ -8045,10 +8044,10 @@ const B2_WORDS = [
       ],
       "tip": [
         "Wann s du Wierder léiere muss, benotz sich etwas einprägen oder dat bekannt sich merken (sech mierken).",
-        "D'Dativpronomen steet beim Verb: mir, dir, sich, uns, euch."
+        "Den Dativpronome steet beim Verb: mir, dir, sich, uns, euch."
       ],
       "important": [
-        "Wann e Mënsch sech eppes selwer aprägt, ass d'Pronomen am Dativ (mir, dir); wann eppes sech an d'Gedächtnes prägt, steet sich am Akkusativ an d'Persoun am Dativ (mir).",
+        "Wann e Mënsch sech eppes selwer apräägt, ass de Pronomen am Dativ (mir, dir); wann eppes sech an d'Gediechtnes präägt, steet sich am Akkusativ an d'Persoun am Dativ (mir).",
         "Am Perfekt heescht et hat sich eingeprägt (mat haben)."
       ],
       "sectionAccents": {
@@ -8064,7 +8063,7 @@ const B2_WORDS = [
           "purple": [
             "aprägen",
             "verankeren",
-            "prägt",
+            "präägt",
             "agepräägt"
           ]
         },
@@ -8089,7 +8088,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Prägt"
+                "Präägt"
               ]
             }
           },
@@ -8231,7 +8230,7 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Bei Feeler a Zweiwele heescht et dacks: Ein Fehler hat sich eingeschlichen – e Feeler huet sech ageschlach.",
+        "Bei Feeler an Zweiwelen heescht et dacks: Ein Fehler hat sich eingeschlichen – e Feeler huet sech ageschlach.",
         "Denk un d'Trennung: Er schleicht sich ein, mee Er hat sich eingeschlichen."
       ],
       "important": [
@@ -8372,7 +8371,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech aschränken",
       "explanation": [
-        "Haaptiddi: sich einschränken bedeit sech aschränken – méi spuersam ausginn, iessen oder liewen wéi gewinnt, oder sech op eppes Konkretes beschränken.",
+        "Haaptiddi: sich einschränken bedeit sech aschränken – méi spuersam ausginn, iessen oder liewe wéi gewinnt, oder sech op eppes Konkretes beschränken.",
         "Formen: ich schränke mich ein, schränkte mich ein, habe mich eingeschränkt. Mat auf + Akkusativ gëtt gesot, op wat d'Persoun sech beschränkt: sich auf das Nötigste einschränken. Ouni Ergänzung bedeit et dacks d'Ausgabe reduzéieren, spueren.",
         "Ouni sich ass einschränken transitiv: etwas einschränken – eppes aschränken, limitéieren (de Verkéier, d'Rechter)."
       ],
@@ -8559,12 +8558,12 @@ const B2_WORDS = [
   },
   {
     "de": "einschulen",
-    "lv": "aschoulen",
+    "lv": "scolariséieren",
     "level": "B2"
   },
   {
     "de": "einsichtig",
-    "lv": "vernünfteg • asiichteg",
+    "lv": "verstänneg • asiichteg",
     "level": "B2"
   },
   {
@@ -8576,14 +8575,14 @@ const B2_WORDS = [
     "de": "Einspruch",
     "de_article": "der",
     "de_plural": "die Einsprüche",
-    "lv": "Asproch • Protest",
+    "lv": "Awand • Protest",
     "level": "B2"
   },
   {
     "de": "Einstandsgeld",
     "de_article": "das",
     "de_plural": "die Einstandsgelder",
-    "lv": "Astandsgeld",
+    "lv": "Entrée",
     "level": "B2"
   },
   {
@@ -8603,7 +8602,7 @@ const B2_WORDS = [
   },
   {
     "de": "eintönig",
-    "lv": "monoton • eentouneg",
+    "lv": "monoton",
     "level": "B2"
   },
   {
@@ -8631,7 +8630,7 @@ const B2_WORDS = [
   },
   {
     "de": "einwandfrei",
-    "lv": "awandfräi • perfekt",
+    "lv": "irreprochabel • perfekt",
     "level": "B2"
   },
   {
@@ -8646,7 +8645,7 @@ const B2_WORDS = [
   },
   {
     "de": "einwenden",
-    "lv": "awenden • objektéieren",
+    "lv": "awenden • protestéieren",
     "level": "B2"
   },
   {
@@ -8671,7 +8670,7 @@ const B2_WORDS = [
   {
     "de": "Eisenbeton",
     "de_article": "der",
-    "lv": "Eisebeton",
+    "lv": "Eisebëton",
     "level": "B2"
   },
   {
@@ -8704,7 +8703,7 @@ const B2_WORDS = [
     "de": "Eisschnelllauf",
     "de_article": "der",
     "de_plural": "die Eisschnellläufe",
-    "lv": "Schnellaf op Äis",
+    "lv": "Schnelllaf op Äis",
     "level": "B2"
   },
   {
@@ -8715,7 +8714,7 @@ const B2_WORDS = [
   },
   {
     "de": "eitel",
-    "lv": "eitel • agebilt",
+    "lv": "agebilt • iwwerflächlech",
     "level": "B2"
   },
   {
@@ -8735,45 +8734,45 @@ const B2_WORDS = [
     "de": "Elster",
     "de_article": "die",
     "de_plural": "die Elstern",
-    "lv": "Atzel",
+    "lv": "Elster",
     "level": "B2"
   },
   {
     "de": "Empfangschef",
     "de_article": "der",
     "de_plural": "die Empfangschefs",
-    "lv": "Receptionist",
+    "lv": "Chef vun der Receptioun",
     "level": "B2"
   },
   {
     "de": "sich empfehlen",
-    "lv": "sech recommandéieren • unzeroden sinn",
+    "lv": "ze recommandéiere sinn",
     "level": "B2",
     "study": {
       "id": "b2-sich-empfehlen",
       "layout": "standardStudy",
-      "translation": "sech recommandéieren • unzeroden sinn",
+      "translation": "ze recommandéiere sinn",
       "explanation": [
-        "Haaptiddi: sich empfehlen gëtt an dëser Bedeitung bal nëmmen an der 3. Persoun mat es oder mat engem Substantiv benotzt: es empfiehlt sich, … – et ass unzeroden, et recommandéiert sech, eppes ze maachen.",
+        "Haaptiddi: sich empfehlen gëtt an dëser Bedeitung bal nëmmen an der 3. Persoun mat es oder mat engem Substantiv benotzt: es empfiehlt sich, … – et ass ze recommandéieren, eppes ze maachen.",
         "Formen: empfiehlt sich, empfahl sich, hat sich empfohlen (e gëtt zu ie). Duerno kënnt dacks zu + Infinitiv oder en dass-Saz: Es empfiehlt sich, früh zu buchen.",
-        "An enger anerer, formeller Bedeitung heescht sich empfehlen och sech verabschieden: Er empfahl sich früh."
+        "An enger anerer, formeller Bedeitung heescht sich empfehlen och sech verabschiden: Er empfahl sich früh."
       ],
       "examples": [
         {
           "de": "Es empfiehlt sich, früh zu buchen.",
-          "lv": "Et ass unzeroden, fréi ze reservéieren."
+          "lv": "Et ass ze recommandéieren, fréi ze reservéieren."
         },
         {
           "de": "Bei Regen empfiehlt sich eine Jacke.",
-          "lv": "Bei Reen ass eng Jackett unzeroden."
+          "lv": "Bei Reen ass eng Jackett ze recommandéieren."
         },
         {
           "de": "Es empfiehlt sich, die Datei vorher zu speichern.",
-          "lv": "Et ass unzeroden, de Fichier virdrun ofzespäicheren."
+          "lv": "Et ass ze recommandéieren, de Fichier virdrun ofzespäicheren."
         },
         {
           "de": "Vor der Reise empfiehlt sich eine Impfung.",
-          "lv": "Virun der Rees ass eng Impfung unzeroden."
+          "lv": "Virun der Rees ass eng Impfung ze recommandéieren."
         }
       ],
       "comparison": [
@@ -8784,13 +8783,13 @@ const B2_WORDS = [
         },
         {
           "word": "ratsam",
-          "meaning": "unzeroden",
-          "example": "Es ist ratsam, einen Schirm mitzunehmen. – Et ass unzeroden, e Prabbeli matzehuelen."
+          "meaning": "ze recommandéieren",
+          "example": "Es ist ratsam, einen Schirm mitzunehmen. – Et ass ze recommandéieren, e Prabbeli matzehuelen."
         },
         {
           "word": "sich verabschieden",
-          "meaning": "sech verabschieden",
-          "example": "Wir verabschieden uns jetzt. – Mir verabschieden eis elo."
+          "meaning": "sech verabschiden",
+          "example": "Wir verabschieden uns jetzt. – Mir verabschiden eis elo."
         }
       ],
       "tip": [
@@ -8813,7 +8812,7 @@ const B2_WORDS = [
             "sich"
           ],
           "purple": [
-            "unzeroden"
+            "ze recommandéieren"
           ],
           "green": [
             "empfehlen"
@@ -8829,7 +8828,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "unzeroden"
+                "ze recommandéieren"
               ]
             }
           },
@@ -8842,7 +8841,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "unzeroden"
+                "ze recommandéieren"
               ]
             }
           },
@@ -8855,7 +8854,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "unzeroden"
+                "ze recommandéieren"
               ]
             }
           },
@@ -8868,7 +8867,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "unzeroden"
+                "ze recommandéieren"
               ]
             }
           }
@@ -8894,7 +8893,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "unzeroden"
+                "ze recommandéieren"
               ]
             }
           },
@@ -8906,7 +8905,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "verabschieden"
+                "verabschiden"
               ]
             }
           }
@@ -8951,30 +8950,30 @@ const B2_WORDS = [
   },
   {
     "de": "empören",
-    "lv": "empéieren • opreegen",
+    "lv": "revoltéieren • opreegen",
     "level": "B2"
   },
   {
     "de": "sich empören",
-    "lv": "sech empéieren • sech revoltéieren",
+    "lv": "sech opreegen • revoltéieren",
     "level": "B2",
     "study": {
       "id": "b2-sich-empoeren",
       "layout": "standardStudy",
-      "translation": "sech empéieren • sech revoltéieren",
+      "translation": "sech opreegen • revoltéieren",
       "explanation": [
-        "Haaptiddi: sich empören bedeit sech staark empéieren, rosen op eng Ongerechtegkeet oder e Verstouss reagéieren. Méi seelen a méi geschwollen – sech géint eng Muecht revoltéieren (sich gegen jemanden empören).",
-        "Formen: empört sich, empörte sich, hat sich empört. Iwwer wat d'Persoun sech empéiert, gëtt mat über + Akkusativ uginn: sich über die Lüge empören. De Widderstand géint eng Persoun gëtt mat gegen + Akkusativ ausgedréckt.",
-        "D'Ofleedung empört bedeit empéiert: Sie war empört."
+        "Haaptiddi: sich empören bedeit sech staark opreegen, rosen op eng Ongerechtegkeet oder e Verstouss reagéieren. Méi seelen a méi geschwollen – sech géint eng Muecht revoltéieren (sich gegen jemanden empören).",
+        "Formen: empört sich, empörte sich, hat sich empört. Iwwer wat d'Persoun sech opreegt, gëtt mat über + Akkusativ uginn: sich über die Lüge empören. De Widderstand géint eng Persoun gëtt mat gegen + Akkusativ ausgedréckt.",
+        "D'Ofleedung empört bedeit revoltéiert: Sie war empört."
       ],
       "examples": [
         {
           "de": "Alle empörten sich über die Entscheidung.",
-          "lv": "All hu sech iwwer d'Decisioun empéiert."
+          "lv": "All hu sech iwwer d'Decisioun opgereegt."
         },
         {
           "de": "Sie hat sich über seine Lüge empört.",
-          "lv": "Si huet sech iwwer seng Ligen empéiert."
+          "lv": "Si huet sech iwwer seng Ligen opgereegt."
         },
         {
           "de": "Das Volk empörte sich gegen den Herrscher.",
@@ -8982,7 +8981,7 @@ const B2_WORDS = [
         },
         {
           "de": "Ich empöre mich über so viel Ungerechtigkeit.",
-          "lv": "Ech empéiere mech iwwer esou vill Ongerechtegkeet."
+          "lv": "Ech reege mech iwwer esou vill Ongerechtegkeet op."
         }
       ],
       "comparison": [
@@ -8998,17 +8997,17 @@ const B2_WORDS = [
         },
         {
           "word": "empört",
-          "meaning": "empéiert",
-          "example": "Sie war empört. – Si war empéiert."
+          "meaning": "revoltéiert",
+          "example": "Sie war empört. – Si war revoltéiert."
         }
       ],
       "tip": [
         "Léier d'Verbindung sich über etwas empören (+ Akkusativ).",
-        "sich empören ass méi staark wéi sich ärgern: et dréckt eng moralesch Empéierung aus."
+        "sich empören ass méi staark wéi sich ärgern: et dréckt eng moralesch Opreegung aus."
       ],
       "important": [
         "No über steet den Akkusativ: über die Lüge, an net über der Lüge.",
-        "An der Bedeitung vu revoltéieren steet gegen: sich gegen die Regierung empören."
+        "An der Bedeitung vu revoltéiere steet gegen: sich gegen die Regierung empören."
       ],
       "sectionAccents": {
         "explanation": {
@@ -9019,7 +9018,7 @@ const B2_WORDS = [
             "sich empören"
           ],
           "purple": [
-            "empéiert"
+            "opreegt"
           ]
         },
         "examples": [
@@ -9031,7 +9030,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "empéiert"
+                "opgereegt"
               ]
             }
           },
@@ -9043,7 +9042,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "empéiert"
+                "opgereegt"
               ]
             }
           },
@@ -9100,7 +9099,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "empéiert"
+                "revoltéiert"
               ]
             }
           }
@@ -9136,7 +9135,7 @@ const B2_WORDS = [
     "de": "Empörung",
     "de_article": "die",
     "de_plural": "die Empörungen",
-    "lv": "Empéierung • Revolt",
+    "lv": "Roserei • Revolt",
     "level": "B2"
   },
   {
@@ -9158,12 +9157,12 @@ const B2_WORDS = [
     "de": "Entbindung",
     "de_article": "die",
     "de_plural": "die Entbindungen",
-    "lv": "Gebuert • Entbannung",
+    "lv": "Gebuert • Befreiung",
     "level": "B2"
   },
   {
     "de": "entehren",
-    "lv": "entéieren",
+    "lv": "blaméieren",
     "level": "B2"
   },
   {
@@ -9193,7 +9192,7 @@ const B2_WORDS = [
   },
   {
     "de": "entflammen",
-    "lv": "entflammen • begeeschteren",
+    "lv": "ustiechen • begeeschteren",
     "level": "B2"
   },
   {
@@ -9203,7 +9202,7 @@ const B2_WORDS = [
   },
   {
     "de": "entgegnen",
-    "lv": "äntweren • erwideren",
+    "lv": "äntweren",
     "level": "B2"
   },
   {
@@ -9256,7 +9255,7 @@ const B2_WORDS = [
         {
           "word": "sich zurückhalten",
           "meaning": "sech zeréckhalen",
-          "example": "Er hält sich bei Diskussionen zurück. – Hie hält sech bei Diskussiounen zeréck."
+          "example": "Er hält sich bei Diskussionen zurück. – Hien hält sech bei Diskussiounen zeréck."
         }
       ],
       "tip": [
@@ -9404,22 +9403,22 @@ const B2_WORDS = [
   },
   {
     "de": "enthüllen",
-    "lv": "enthüllen • opdecken",
+    "lv": "opdecken",
     "level": "B2"
   },
   {
     "de": "entkorken",
-    "lv": "entkuerken",
+    "lv": "de Stopp erauszéien",
     "level": "B2"
   },
   {
     "de": "entkräften",
-    "lv": "entkräften • widderleeën",
+    "lv": "schwächen • widderleeën",
     "level": "B2"
   },
   {
     "de": "entladen",
-    "lv": "entlueden",
+    "lv": "auslueden",
     "level": "B2"
   },
   {
@@ -9429,16 +9428,16 @@ const B2_WORDS = [
   },
   {
     "de": "sich entledigen",
-    "lv": "sech entleedegen • lass ginn",
+    "lv": "lassginn • sech befreien",
     "level": "B2",
     "study": {
       "id": "b2-sich-entledigen",
       "layout": "standardStudy",
-      "translation": "sech entleedegen • lass ginn",
+      "translation": "lassginn • sech befreien",
       "explanation": [
-        "Haaptiddi: sich entledigen bedeit sech vun eppes Onerwënschtem entleedegen, eppes lass ginn – Kleeder, Scholden, eng Flicht, eng Waff. D'Wuert ass formell a geschwollen.",
+        "Haaptiddi: sich entledigen bedeit sech vun eppes Onerwënschtem befreien, eppes lassginn – Kleeder, Scholden, eng Flicht, eng Waff. D'Wuert ass formell a geschwollen.",
         "Duerno kënnt de Genitiv: sich seines Mantels entledigen. Formen: entledigt sich, entledigte sich, hat sich entledigt. An der Ëmgangssprooch heescht et éischter etwas loswerden.",
-        "Op Lëtzebuergesch: sech entleedegen, eppes lass ginn; bei Kleeder – ausdoen."
+        "Op Lëtzebuergesch: sech befreien, eppes lassginn; bei Kleeder – ausdoen."
       ],
       "examples": [
         {
@@ -9447,21 +9446,21 @@ const B2_WORDS = [
         },
         {
           "de": "Die Firma hat sich ihrer Schulden entledigt.",
-          "lv": "D'Firma huet sech vun hire Scholden entleedegt."
+          "lv": "D'Firma huet sech vun hire Scholde befreit."
         },
         {
           "de": "Sie wollte sich der lästigen Pflicht entledigen.",
-          "lv": "Si wollt déi lästeg Flicht lass ginn."
+          "lv": "Si wollt déi lästeg Flicht lassginn."
         },
         {
           "de": "Die Täter entledigten sich der Waffe.",
-          "lv": "D'Täter hu sech vun der Waff entleedegt."
+          "lv": "D'Täter hu sech vun der Waff befreit."
         }
       ],
       "comparison": [
         {
           "word": "loswerden",
-          "meaning": "lass ginn",
+          "meaning": "lassginn",
           "example": "Ich werde die Erkältung nicht los. – Ech gi meng Erkältung net lass."
         },
         {
@@ -9493,8 +9492,8 @@ const B2_WORDS = [
             "sich"
           ],
           "purple": [
-            "entleedegen",
-            "lass ginn"
+            "befreien",
+            "lassginn"
           ],
           "green": [
             "loswerden"
@@ -9523,7 +9522,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "entleedegt"
+                "befreit"
               ]
             }
           },
@@ -9536,7 +9535,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "lass ginn"
+                "lassginn"
               ]
             }
           },
@@ -9549,7 +9548,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "entleedegt"
+                "befreit"
               ]
             }
           }
@@ -9563,7 +9562,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "lass"
+                "lassginn"
               ]
             }
           },
@@ -9625,7 +9624,7 @@ const B2_WORDS = [
   },
   {
     "de": "entlegen",
-    "lv": "ofgeleeën • ofsäits",
+    "lv": "ofgeleeën • entleeën",
     "level": "B2"
   },
   {
@@ -9640,40 +9639,40 @@ const B2_WORDS = [
   },
   {
     "de": "sich entrüsten",
-    "lv": "sech empéieren",
+    "lv": "sech opreegen",
     "level": "B2",
     "study": {
       "id": "b2-sich-entruesten",
       "layout": "standardStudy",
-      "translation": "sech empéieren",
+      "translation": "sech opreegen",
       "explanation": [
-        "Haaptiddi: sich entrüsten bedeit sech empéieren, eng staark Empéierung iwwer eng Handlung oder Wierder ausdrécken. Et ass eng moralesch, emotional Empéierung.",
-        "De Grond, iwwer deen ee sech empéiert, steet mat über + Akkusativ: sich über die Frechheit entrüsten. Formen: entrüstet sich, entrüstete sich, hat sich entrüstet. D'Adjektiv entrüstet bedeit empéiert.",
+        "Haaptiddi: sich entrüsten bedeit sech opreegen, eng staark Opreegung iwwer eng Handlung oder Wierder ausdrécken. Et ass eng moralesch, emotional Opreegung.",
+        "De Grond, iwwer deen ee sech opreegt, steet mat über + Akkusativ: sich über die Frechheit entrüsten. Formen: entrüstet sich, entrüstete sich, hat sich entrüstet. D'Adjektiv entrüstet bedeit revoltéiert.",
         "D'Wuert ass no bei sich empören, mee am Alldag méi seelen a méi literaresch."
       ],
       "examples": [
         {
           "de": "Die Zuschauer entrüsteten sich über den Schiedsrichter.",
-          "lv": "D'Spectateuren hu sech iwwer den Arbitter empéiert."
+          "lv": "D'Spectateuren hu sech iwwer den Arbitter opgereegt."
         },
         {
           "de": "Sie entrüstete sich über die Frechheit.",
-          "lv": "Si huet sech iwwer d'Frechheet empéiert."
+          "lv": "Si huet sech iwwer d'Frechheet opgereegt."
         },
         {
           "de": "Warum entrüstest du dich so?",
-          "lv": "Firwat empéiers du dech esou?"
+          "lv": "Firwat reegs du dech esou op?"
         },
         {
           "de": "Viele haben sich über den Bericht entrüstet.",
-          "lv": "Vill hu sech iwwer de Bericht empéiert."
+          "lv": "Vill hu sech iwwer de Bericht opgereegt."
         }
       ],
       "comparison": [
         {
           "word": "sich empören",
-          "meaning": "sech empéieren",
-          "example": "Wir empören uns über die Ungerechtigkeit. – Mir empéieren eis iwwer d'Ongerechtegkeet."
+          "meaning": "revoltéiert sinn",
+          "example": "Wir empören uns über die Ungerechtigkeit. – Mir si revoltéiert iwwer d'Ongerechtegkeet."
         },
         {
           "word": "sich aufregen",
@@ -9682,8 +9681,8 @@ const B2_WORDS = [
         },
         {
           "word": "entrüstet",
-          "meaning": "empéiert",
-          "example": "Er sah mich entrüstet an. – Hien huet mech empéiert ugekuckt."
+          "meaning": "revoltéiert",
+          "example": "Er sah mich entrüstet an. – Hien huet mech revoltéiert ugekuckt."
         }
       ],
       "tip": [
@@ -9703,8 +9702,8 @@ const B2_WORDS = [
             "entrüstet"
           ],
           "purple": [
-            "empéieren",
-            "Empéierung"
+            "opreegen",
+            "Opreegung"
           ],
           "green": [
             "sich empören"
@@ -9719,7 +9718,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "empéiert"
+                "opgereegt"
               ]
             }
           },
@@ -9731,7 +9730,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "empéiert"
+                "opgereegt"
               ]
             }
           },
@@ -9743,7 +9742,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "empéiers"
+                "reegs"
               ]
             }
           },
@@ -9755,7 +9754,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "empéiert"
+                "opgereegt"
               ]
             }
           }
@@ -9769,7 +9768,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "empéieren"
+                "revoltéiert"
               ]
             }
           },
@@ -9793,7 +9792,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "empéiert"
+                "revoltéiert"
               ]
             }
           }
@@ -9836,7 +9835,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech erënneren",
       "explanation": [
-        "Haaptiddi: sich entsinnen bedeit sech erënneren, sech un eppes aus der Vergaangenheet besinnen. D'Wuert ass geschwollen an e bësse almoudesch.",
+        "Haaptiddi: sich entsinnen bedeit sech erënneren, sech un eppes aus der Vergaangenheet besënnen. D'Wuert ass geschwollen an e bësse almoudesch.",
         "Duerno kënnt normalerweis de Genitiv (sich seiner entsinnen, sich der Worte entsinnen), haut och an + Akkusativ. Heefege Saz: Soviel ich mich entsinne, … – souwäit ech mech erënneren. Formen: entsinnt sich, entsann sich, hat sich entsonnen."
       ],
       "examples": [
@@ -9871,7 +9870,7 @@ const B2_WORDS = [
         {
           "word": "vergessen",
           "meaning": "vergiessen",
-          "example": "Ich habe seinen Namen vergessen. – Ech hunn säin Numm vergiess."
+          "example": "Ich habe seinen Namen vergessen. – Ech hu säin Numm vergiess."
         }
       ],
       "tip": [
@@ -9894,7 +9893,7 @@ const B2_WORDS = [
           "purple": [
             "erënneren",
             "erënneren",
-            "besinnen"
+            "besënnen"
           ]
         },
         "examples": [
@@ -10025,7 +10024,7 @@ const B2_WORDS = [
     "de": "Entspannung",
     "de_article": "die",
     "de_plural": "die Entspannungen",
-    "lv": "Entspanung • Détente",
+    "lv": "Entspanung",
     "level": "B2"
   },
   {
@@ -10035,7 +10034,7 @@ const B2_WORDS = [
   },
   {
     "de": "entweichen",
-    "lv": "entwäichen • entkommen",
+    "lv": "entkommen • auslafen",
     "level": "B2"
   },
   {
@@ -10047,14 +10046,14 @@ const B2_WORDS = [
     "de": "Entwerter",
     "de_article": "der",
     "de_plural": "die Entwerter",
-    "lv": "Entwäerter • Kompostéierer",
+    "lv": "Entwäerter",
     "level": "B2"
   },
   {
     "de": "Entwertung",
     "de_article": "die",
     "de_plural": "die Entwertungen",
-    "lv": "Entwäertung • Devaluatioun",
+    "lv": "Entwäertung • Ofwäertung",
     "level": "B2"
   },
   {
@@ -10066,7 +10065,7 @@ const B2_WORDS = [
   },
   {
     "de": "entwurzeln",
-    "lv": "entwuerzelen",
+    "lv": "mat der Wuerzel ausrappen • ausrotten",
     "level": "B2"
   },
   {
@@ -10081,7 +10080,7 @@ const B2_WORDS = [
   },
   {
     "de": "entzückend",
-    "lv": "entzéckend • charmant",
+    "lv": "wonnerbar • charmant",
     "level": "B2"
   },
   {
@@ -10091,7 +10090,7 @@ const B2_WORDS = [
   },
   {
     "de": "entzünden",
-    "lv": "uzünden • ustiechen",
+    "lv": "ufänken • ustiechen",
     "level": "B2"
   },
   {
@@ -10123,7 +10122,7 @@ const B2_WORDS = [
   {
     "de": "Erachten",
     "de_article": "das",
-    "lv": "Meenung • Asiicht",
+    "lv": "Meenung • Usiicht",
     "level": "B2"
   },
   {
@@ -10136,7 +10135,7 @@ const B2_WORDS = [
       "translation": "sech erbaarmen",
       "explanation": [
         "Haaptiddi: sich erbarmen heescht, Matleed mat engem ze hunn, deen ënner eppes leit, an him ze hëllefen — op Lëtzebuergesch: sech erbaarmen. D'Sprooch ass gehuewen, dacks reliéis oder ironesch.",
-        "Dono kënnt am Däitsche meeschtens de Genitiv: sich des Hundes erbarmen. Méi seele (regional, an Éisterräich) gëtt über + Akkusativ benotzt. Formen: erbarmt sich, erbarmte sich, hat sich erbarmt. Well de Genitiv am Lëtzebuergeschen am Alldag kaum gebraucht gëtt, muss een dës Konstruktioun gutt léieren.",
+        "Dono kënnt am Däitsche meeschtens de Genitiv: sich des Hundes erbarmen. Méi seele (regional, an Éisträich) gëtt über + Akkusativ benotzt. Formen: erbarmt sich, erbarmte sich, hat sich erbarmt. Well de Genitiv am Lëtzebuergeschen am Alldag kaum gebraucht gëtt, muss een dës Konstruktioun gutt léieren.",
         "Am Alldag, fir de Spaass: Wer erbarmt sich und …? — Wien erbaarmt sech a …?"
       ],
       "examples": [
@@ -10150,7 +10149,7 @@ const B2_WORDS = [
         },
         {
           "de": "Endlich erbarmte sich jemand des hungrigen Hundes.",
-          "lv": "Endlech huet een sech iwwer den hongerege Hond erbaarmt."
+          "lv": "Endlech huet ee sech iwwer den hongeregen Hond erbaarmt."
         },
         {
           "de": "Wer erbarmt sich und holt mir einen Kaffee?",
@@ -10161,7 +10160,7 @@ const B2_WORDS = [
         {
           "word": "begnadigen",
           "meaning": "begnodegen",
-          "example": "Der Präsident begnadigt den Häftling. – De President begnodegt de Prisonnéier."
+          "example": "Der Präsident begnadigt den Häftling. – De President begnodegt de Prisonéier."
         },
         {
           "word": "Mitleid haben",
@@ -10176,11 +10175,11 @@ const B2_WORDS = [
       ],
       "tip": [
         "No sich erbarmen setz am Däitsche de Genitiv: sich der Kinder erbarmen.",
-        "Typesch Bied: Herr, erbarme dich!"
+        "Typesch Ufro: Herr, erbarme dich!"
       ],
       "important": [
-        "D'Wuert ass stilistesch gehuewen; am Alldag seet een Mitleid haben oder helfen.",
-        "Verwiessel et net mat begnadigen (juristesch begnodegen, z. B. e Veruerteelten)."
+        "D'Wuert ass stilistesch gehuewen; am Alldag seet ee Mitleid haben oder helfen.",
+        "Verwiessel et net mat begnadigen (juristesch begnodegen, z. B. e Verurteelten)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -10321,7 +10320,7 @@ const B2_WORDS = [
   },
   {
     "de": "erbrechen",
-    "lv": "sech iwwerginn • erbriechen",
+    "lv": "sech iwwerginn • briechen",
     "level": "B2"
   },
   {
@@ -10417,7 +10416,7 @@ const B2_WORDS = [
         },
         {
           "word": "folgen",
-          "meaning": "resultéieren, follegen",
+          "meaning": "resultéieren",
           "example": "Daraus folgt nichts. – Doraus resultéiert näischt."
         },
         {
@@ -10574,7 +10573,7 @@ const B2_WORDS = [
   },
   {
     "de": "ergiebig",
-    "lv": "ergiebeg • räich",
+    "lv": "fruchtbar • räich",
     "level": "B2"
   },
   {
@@ -10584,7 +10583,7 @@ const B2_WORDS = [
   },
   {
     "de": "erhaben",
-    "lv": "erhaben",
+    "lv": "am Relief • groussaarteg",
     "level": "B2"
   },
   {
@@ -10599,7 +10598,7 @@ const B2_WORDS = [
   },
   {
     "de": "erheblich",
-    "lv": "erheblech • bedeitend",
+    "lv": "bedeitend",
     "level": "B2"
   },
   {
@@ -10616,19 +10615,19 @@ const B2_WORDS = [
   },
   {
     "de": "erlangen",
-    "lv": "erlaangen • erreechen",
+    "lv": "erreechen • kréien",
     "level": "B2"
   },
   {
     "de": "Erlass",
     "de_article": "der",
     "de_plural": "die Erlasse",
-    "lv": "Erlass • Dekret",
+    "lv": "Dekreet • Arrêté",
     "level": "B2"
   },
   {
     "de": "erlassen",
-    "lv": "erloossen • veruerdnen",
+    "lv": "veruerdnen • noloossen",
     "level": "B2"
   },
   {
@@ -10640,17 +10639,17 @@ const B2_WORDS = [
     "de": "Erle",
     "de_article": "die",
     "de_plural": "die Erlen",
-    "lv": "Ellerbam",
+    "lv": "Eller",
     "level": "B2"
   },
   {
     "de": "erleiden",
-    "lv": "erleiden",
+    "lv": "ausstoen • leiden",
     "level": "B2"
   },
   {
     "de": "erlöschen",
-    "lv": "erläschen • auslafen",
+    "lv": "ausgoen • oflafen",
     "level": "B2"
   },
   {
@@ -10660,7 +10659,7 @@ const B2_WORDS = [
   },
   {
     "de": "ermäßigen",
-    "lv": "erméissegen • reduzéieren",
+    "lv": "reduzéieren",
     "level": "B2"
   },
   {
@@ -10682,8 +10681,8 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech erniddregen",
       "explanation": [
-        "Haaptiddi: sich erniedrigen heescht sech selwer erniddregen, sech esou behuelen, datt een seng Dignitéit verléiert — z. B. bettelen oder virun engem krauchen.",
-        "D'Persoun, virun där een sech erniddregt, gëtt mat vor + Dativ uginn: sich vor dem Chef erniedrigen. Formen: erniedrigt sich, erniedrigte sich, hat sich erniedrigt.",
+        "Haaptiddi: sich erniedrigen heescht sech selwer erniddregen, sech esou behuelen, datt ee seng Dignitéit verléiert — z. B. bettelen oder virun engem krauchen.",
+        "D'Persoun, virun där ee sech erniddregt, gëtt mat vor + Dativ uginn: sich vor dem Chef erniedrigen. Formen: erniedrigt sich, erniedrigte sich, hat sich erniedrigt.",
         "Ouni sich heescht erniedrigen een aneren erniddregen: Er erniedrigt seine Kollegen."
       ],
       "examples": [
@@ -10722,7 +10721,7 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Mat vor + Dativ gëtt d'Persoun genannt, virun där een sech erniddregt.",
+        "Mat vor + Dativ gëtt d'Persoun genannt, virun där ee sech erniddregt.",
         "Ënnerscheed: sich erniedrigen — sech selwer erniddregen; jemanden erniedrigen — een aneren erniddregen."
       ],
       "important": [
@@ -10854,7 +10853,7 @@ const B2_WORDS = [
     "de": "Ernteertrag",
     "de_article": "der",
     "de_plural": "die Ernteerträge",
-    "lv": "Rekolt",
+    "lv": "Recolte",
     "level": "B2"
   },
   {
@@ -10907,7 +10906,7 @@ const B2_WORDS = [
         },
         {
           "de": "Das Publikum hat sich über den Skandal erregt.",
-          "lv": "De Public huet sech iwwer de Skandal empéiert."
+          "lv": "De Public huet sech iwwer de Skandal opgereegt."
         }
       ],
       "comparison": [
@@ -10996,7 +10995,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "empéiert"
+                "opgereegt"
               ]
             }
           }
@@ -11068,7 +11067,7 @@ const B2_WORDS = [
   },
   {
     "de": "erringen",
-    "lv": "erréngen",
+    "lv": "erkämpfen",
     "level": "B2"
   },
   {
@@ -11095,12 +11094,12 @@ const B2_WORDS = [
   },
   {
     "de": "erschöpfen",
-    "lv": "erschéppen",
+    "lv": "opbrauchen • midd maachen",
     "level": "B2"
   },
   {
     "de": "erschüttern",
-    "lv": "erschüttern",
+    "lv": "schockéieren • ënnergruewen",
     "level": "B2"
   },
   {
@@ -11110,7 +11109,7 @@ const B2_WORDS = [
   },
   {
     "de": "ersehen",
-    "lv": "ersinn",
+    "lv": "gesinn",
     "level": "B2"
   },
   {
@@ -11122,12 +11121,12 @@ const B2_WORDS = [
     "de": "Ersparnis",
     "de_article": "die",
     "de_plural": "die Ersparnisse",
-    "lv": "Erspuernes",
+    "lv": "Erspuernesser",
     "level": "B2"
   },
   {
     "de": "erstarren",
-    "lv": "erstarren",
+    "lv": "steif ginn",
     "level": "B2"
   },
   {
@@ -11147,7 +11146,7 @@ const B2_WORDS = [
   },
   {
     "de": "ertönen",
-    "lv": "erkléngen",
+    "lv": "ufänken ze kléngen",
     "level": "B2"
   },
   {
@@ -11157,7 +11156,7 @@ const B2_WORDS = [
   },
   {
     "de": "erträglich",
-    "lv": "erdréiglech",
+    "lv": "auszehalen",
     "level": "B2"
   },
   {
@@ -11227,10 +11226,10 @@ const B2_WORDS = [
       ],
       "tip": [
         "Benotz d'Schema sich als + Adjektiv / Nomen erweisen.",
-        "No als kee Artikel, wann et nëmmen en Adjektiv ass: als wirksam."
+        "No als keen Artikel, wann et nëmmen en Adjektiv ass: als wirksam."
       ],
       "important": [
-        "No als steet d'Nomen meeschtens am selwechte Fall wéi de Sujet: Er erwies sich als guter Freund.",
+        "No als steet den Nome meeschtens am selwechte Fall wéi de Sujet: Er erwies sich als guter Freund.",
         "Verwiessel et net mat erweisen ouni sich (eppes erweisen, beweisen): einen Dienst erweisen."
       ],
       "sectionAccents": {
@@ -11372,12 +11371,12 @@ const B2_WORDS = [
     "de": "Erwerb",
     "de_article": "der",
     "de_plural": "die Erwerbe",
-    "lv": "Erwerb • Akaf",
+    "lv": "Gewënn • Acquisitioun",
     "level": "B2"
   },
   {
     "de": "erwerben",
-    "lv": "erwerben • kréien",
+    "lv": "kréien • verdéngen",
     "level": "B2"
   },
   {
@@ -11389,7 +11388,7 @@ const B2_WORDS = [
   },
   {
     "de": "erzielen",
-    "lv": "erzilen • erreechen",
+    "lv": "erreechen • kréien",
     "level": "B2"
   },
   {
@@ -11408,7 +11407,7 @@ const B2_WORDS = [
     "de": "Espe",
     "de_article": "die",
     "de_plural": "die Espen",
-    "lv": "Espebam",
+    "lv": "Esp",
     "level": "B2"
   },
   {
@@ -11536,7 +11535,7 @@ const B2_WORDS = [
   },
   {
     "de": "fahnden",
-    "lv": "fahnden • sichen",
+    "lv": "intensiv sichen",
     "level": "B2"
   },
   {
@@ -11556,19 +11555,19 @@ const B2_WORDS = [
   {
     "de": "Fahrerflucht",
     "de_article": "die",
-    "lv": "Fuerflucht",
+    "lv": "Farerflucht",
     "level": "B2"
   },
   {
     "de": "fahrlässig",
-    "lv": "fahrlässeg • onopmierksam",
+    "lv": "noléisseg • onopmierksam",
     "level": "B2"
   },
   {
     "de": "Falke",
     "de_article": "der",
     "de_plural": "die Falken",
-    "lv": "Falk",
+    "lv": "Fallek",
     "level": "B2"
   },
   {
@@ -11582,7 +11581,7 @@ const B2_WORDS = [
     "de": "Falltür",
     "de_article": "die",
     "de_plural": "die Falltüren",
-    "lv": "Falldier",
+    "lv": "Faldier",
     "level": "B2"
   },
   {
@@ -11606,14 +11605,14 @@ const B2_WORDS = [
     "de": "Färbung",
     "de_article": "die",
     "de_plural": "die Färbungen",
-    "lv": "Färwung • Teint",
+    "lv": "Faarf • Nuance",
     "level": "B2"
   },
   {
     "de": "Farn",
     "de_article": "der",
     "de_plural": "die Farne",
-    "lv": "Fier",
+    "lv": "Far",
     "level": "B2"
   },
   {
@@ -11653,7 +11652,7 @@ const B2_WORDS = [
       "translation": "sech faassen • sech berouegen",
       "explanation": [
         "Haaptiddi: sich fassen heescht sech zesummerappen, no engem Schock oder enger Emotioun erëm roueg ginn — sech beherrschen. Formen: fasst sich, fasste sich, hat sich gefasst. Et hëlt keng Präpositioun.",
-        "De feste Ausdrock sich kurz fassen heescht sech kuerz faassen: Fassen Sie sich bitte kurz! Ouni sich heescht fassen gräifen, paken (jemanden am Arm fassen) an och eng Decisioun huelen (einen Entschluss fassen)."
+        "De festen Ausdrock sich kurz fassen heescht sech kuerz faassen: Fassen Sie sich bitte kurz! Ouni sich heescht fassen gräifen, paken (jemanden am Arm fassen) an och eng Decisioun huelen (einen Entschluss fassen)."
       ],
       "examples": [
         {
@@ -11866,13 +11865,13 @@ const B2_WORDS = [
   },
   {
     "de": "feindselig",
-    "lv": "feindlech • feindseleg",
+    "lv": "feindlech",
     "level": "B2"
   },
   {
     "de": "Feingefühl",
     "de_article": "das",
-    "lv": "Feingefill • Takt",
+    "lv": "Takt",
     "level": "B2"
   },
   {
@@ -11905,7 +11904,7 @@ const B2_WORDS = [
     "de": "Fessel",
     "de_article": "die",
     "de_plural": "die Fesseln",
-    "lv": "Fessel • Kett",
+    "lv": "Fesselen • Ketten",
     "level": "B2"
   },
   {
@@ -11917,7 +11916,7 @@ const B2_WORDS = [
     "de": "Festigkeit",
     "de_article": "die",
     "de_plural": "die Festigkeiten",
-    "lv": "Festegkeet",
+    "lv": "Häert • Stäerkt",
     "level": "B2"
   },
   {
@@ -11937,7 +11936,7 @@ const B2_WORDS = [
     "de": "Fetzen",
     "de_article": "der",
     "de_plural": "die Fetzen",
-    "lv": "Fetzen • Lompen",
+    "lv": "Fatz • Lomp",
     "level": "B2"
   },
   {
@@ -11955,14 +11954,14 @@ const B2_WORDS = [
     "de": "Fink",
     "de_article": "der",
     "de_plural": "die Finken",
-    "lv": "Fénk",
+    "lv": "Poufank",
     "level": "B2"
   },
   {
     "de": "Finsternis",
     "de_article": "die",
     "de_plural": "die Finsternisse",
-    "lv": "Däischtert • Fënsternis",
+    "lv": "Däischtert • Donkelheet",
     "level": "B2"
   },
   {
@@ -11995,19 +11994,19 @@ const B2_WORDS = [
   {
     "de": "Flachs",
     "de_article": "der",
-    "lv": "Flass",
+    "lv": "Fluess",
     "level": "B2"
   },
   {
     "de": "Flaum",
     "de_article": "der",
     "de_plural": null,
-    "lv": "Daun • Fläimchen",
+    "lv": "Flom • Fisem",
     "level": "B2"
   },
   {
     "de": "flauschig",
-    "lv": "flauscheg",
+    "lv": "muusseg",
     "level": "B2"
   },
   {
@@ -12024,13 +12023,13 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "fleckeg",
       "explanation": [
-        "Haaptiddi: fleckig ass en Adjektiv, dat eng Uewerfläch voller Flecken beschreift — e knaschtegt Kleedungsstéck, eng gefleckt Haut, de gefleckte Pelz vun engem Déier.",
+        "Haaptiddi: fleckig ass en Adjektiv, dat eng Uewerfläch voller Flecke beschreift — e knaschtegt Kleedungsstéck, eng gefleckt Haut, de gefleckte Pelz vun engem Déier.",
         "Steigerung: fleckig, fleckiger, am fleckigsten. Et steet souwuel virun engem Nomen (ein fleckiges Hemd) wéi no sein (Das Hemd ist fleckig). D'Grondwuert ass der Fleck (Flecken), Plural die Flecken."
       ],
       "examples": [
         {
           "de": "Die Tischdecke ist fleckig.",
-          "lv": "D'Dëschdecke ass voller Flecken."
+          "lv": "D'Dëschelduch ass voller Flecken."
         },
         {
           "de": "Das Hemd ist nach dem Essen fleckig.",
@@ -12068,10 +12067,10 @@ const B2_WORDS = [
       ],
       "tip": [
         "Denk un der Fleck: fleckig ass dat, wat Flecken huet.",
-        "Fir déi natierlech Flecken vun engem Déier seet een dacks gefleckt."
+        "Fir déi natierlech Flecke vun engem Déier seet een dacks gefleckt."
       ],
       "important": [
-        "fleckig beschreift dacks eppes Ongewolltes oder Onregelméissegt (e knaschtegt Kleedungsstéck, rout Placken op der Haut).",
+        "fleckig beschreift dacks eppes Ongewolltes oder Onreegelméissegt (e knaschtegt Kleedungsstéck, rout Flecken op der Haut).",
         "Virun engem Substantiv kritt fleckig eng Endung: ein fleckiges Fell, eine fleckige Haut."
       ],
       "sectionAccents": {
@@ -12219,7 +12218,7 @@ const B2_WORDS = [
   },
   {
     "de": "fliederfarben",
-    "lv": "lila",
+    "lv": "mof",
     "level": "B2"
   },
   {
@@ -12238,7 +12237,7 @@ const B2_WORDS = [
     "de": "Flosse",
     "de_article": "die",
     "de_plural": "die Flossen",
-    "lv": "Flos",
+    "lv": "Floss",
     "level": "B2"
   },
   {
@@ -12347,7 +12346,7 @@ const B2_WORDS = [
   },
   {
     "de": "sich fortpflanzen",
-    "lv": "sech fortplanzen",
+    "lv": "sech reproduzéieren • sech verbreeden",
     "level": "B2"
   },
   {
@@ -12374,7 +12373,7 @@ const B2_WORDS = [
   },
   {
     "de": "fraglich",
-    "lv": "frogwierdeg • zweifelhaft",
+    "lv": "zweiwelhaft • ëmstridden",
     "level": "B2"
   },
   {
@@ -12448,20 +12447,20 @@ const B2_WORDS = [
   },
   {
     "de": "fristlos",
-    "lv": "fristlos",
+    "lv": "ouni Virwarnung",
     "level": "B2",
     "study": {
       "id": "b2-fristlos",
       "layout": "standardStudy",
-      "translation": "fristlos",
+      "translation": "ouni Virwarnung",
       "explanation": [
-        "Haaptiddi: fristlos heescht ouni Frist, also direkt, mat sofortegem Effet. Dat seet een virun allem vun der Kënnegung vun engem Aarbechts- oder Mietvertrag: eine fristlose Kündigung, jemandem fristlos kündigen.",
+        "Haaptiddi: fristlos heescht ouni Frist, also direkt, mat direktem Effet. Dat seet ee virun allem vun der Kënnegung vun engem Aarbechts- oder Mietvertrag: eine fristlose Kündigung, jemandem fristlos kündigen.",
         "D'Wuert setzt sech aus Frist + -los (ouni) zesummen. Et ass en Adjektiv an en Adverb: eine fristlose Kündigung, fristlos entlassen. Meeschtens ass eng direkt Kënnegung nëmme mat engem wichtege Grond (wichtiger Grund) méiglech."
       ],
       "examples": [
         {
           "de": "Der Arbeitgeber kündigte ihm fristlos.",
-          "lv": "Den Aarbechtsgeber huet him ouni Kënnegungsfrist gekënnegt."
+          "lv": "De Patron huet him ouni Kënnegungsfrist gekënnegt."
         },
         {
           "de": "Die Firma hat den Mitarbeiter fristlos entlassen.",
@@ -12479,7 +12478,7 @@ const B2_WORDS = [
       "comparison": [
         {
           "word": "sofort",
-          "meaning": "direkt, sofort",
+          "meaning": "direkt, op der Plaz",
           "example": "Komm bitte sofort! – Komm w.e.g. direkt!"
         },
         {
@@ -12498,7 +12497,7 @@ const B2_WORDS = [
         "De Suffix -los funktionéiert esou: arbeitslos, sorglos, fristlos."
       ],
       "important": [
-        "fristlos geet ëm eng Kënnegung oder eng Entloossung, net ëm iergendeng dréngend Handlung; fir eppes, wat allgemeng séier muss goen, seet een sofort.",
+        "fristlos geet ëm eng Kënnegung oder eng Entloossung, net ëm iergendeng dréngend Handlung; fir eppes, wat allgemeng séier muss goen, seet ee sofort.",
         "Am Aarbechtsrecht brauch eng direkt Kënnegung normalerweis e wichtege Grond."
       ],
       "sectionAccents": {
@@ -12641,19 +12640,19 @@ const B2_WORDS = [
     "de": "Frosteinbruch",
     "de_article": "der",
     "de_plural": "die Frosteinbrüche",
-    "lv": "Frosteebroch",
+    "lv": "Ufank vum Frascht",
     "level": "B2"
   },
   {
     "de": "Frostschaden",
     "de_article": "der",
     "de_plural": "die Frostschäden",
-    "lv": "Frostschued",
+    "lv": "Fraschtschued",
     "level": "B2"
   },
   {
     "de": "fruchtlos",
-    "lv": "fruuchtlos • ouni Resultat",
+    "lv": "onfruchtbar • ouni Resultat",
     "level": "B2"
   },
   {
@@ -12671,8 +12670,8 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech fügen • sech ënnerwerfen",
       "explanation": [
-        "Haaptiddi: sich fügen heescht sech enger Regel, enger Decisioun oder den Ëmstänn ënnerwerfen (sich dem Beschluss fügen), oder sech an e Ganzt aglidderen, sech upassen (sich in die Gruppe fügen).",
-        "Formen: fügt sich, fügte sich, hat sich gefügt. Bei der Ënnerwerfung kënnt dacks den Dativ (sich dem Willen fügen); bei der Upassung oder wann een sech an eppes muss schécken — in + Akkusativ (sich in sein Schicksal fügen).",
+        "Haaptiddi: sich fügen heescht sech enger Reegel, enger Decisioun oder den Ëmstänn ënnerwerfen (sich dem Beschluss fügen), oder sech an e Ganzt aglidderen, sech upassen (sich in die Gruppe fügen).",
+        "Formen: fügt sich, fügte sich, hat sich gefügt. Bei der Ënnerwerfung kënnt dacks den Dativ (sich dem Willen fügen); bei der Upassung oder wann ee sech an eppes muss schécken — in + Akkusativ (sich in sein Schicksal fügen).",
         "Den Ausdrock Alles fügt sich heescht: alles fält lues a lues op seng Plaz, alles kënnt an d'Rei. Ouni sich ass fügen transitiv: Teile zusammenfügen — Deeler zesummesetzen."
       ],
       "examples": [
@@ -12694,7 +12693,7 @@ const B2_WORDS = [
         },
         {
           "de": "Alles fügte sich zum Guten.",
-          "lv": "Alles huet sech zum Gudde gewannt."
+          "lv": "Alles huet sech zum Gudde gewant."
         }
       ],
       "comparison": [
@@ -12864,7 +12863,7 @@ const B2_WORDS = [
     "de": "Fuhre",
     "de_article": "die",
     "de_plural": "die Fuhren",
-    "lv": "Fuer • Luedung",
+    "lv": "Fouer • Fracht",
     "level": "B2"
   },
   {
@@ -12896,14 +12895,14 @@ const B2_WORDS = [
     "de": "Funkspruch",
     "de_article": "der",
     "de_plural": "die Funksprüche",
-    "lv": "Funkspréch",
+    "lv": "Funksproch",
     "level": "B2"
   },
   {
     "de": "Funkstation",
     "de_article": "die",
     "de_plural": "die Funkstationen",
-    "lv": "Funkstatioun",
+    "lv": "Radiosender",
     "level": "B2"
   },
   {
@@ -12924,35 +12923,35 @@ const B2_WORDS = [
     "de": "Funktionär",
     "de_article": "der",
     "de_plural": "die Funktionäre",
-    "lv": "Funktionär",
+    "lv": "Aktivist • Leader",
     "level": "B2"
   },
   {
     "de": "Furche",
     "de_article": "die",
     "de_plural": "die Furchen",
-    "lv": "Fouer • Fal",
+    "lv": "Fuer • Fal",
     "level": "B2"
   },
   {
     "de": "Fürsorge",
     "de_article": "die",
     "de_plural": "die Fürsorgen",
-    "lv": "Fürsuerg • Betreiung",
+    "lv": "Betreiung • Tutelle",
     "level": "B2"
   },
   {
     "de": "Fürsprache",
     "de_article": "die",
     "de_plural": "die Fürsprachen",
-    "lv": "Fürsprooch",
+    "lv": "gutt Wuert • Vermëttlung",
     "level": "B2"
   },
   {
     "de": "Futtertrog",
     "de_article": "der",
     "de_plural": "die Futtertröge",
-    "lv": "Fudderbak",
+    "lv": "Trach",
     "level": "B2"
   },
   {
@@ -12978,7 +12977,7 @@ const B2_WORDS = [
   },
   {
     "de": "gangbar",
-    "lv": "gangbar",
+    "lv": "wou ee goe kann",
     "level": "B2"
   },
   {
@@ -12997,26 +12996,26 @@ const B2_WORDS = [
     "de": "Garbe",
     "de_article": "die",
     "de_plural": "die Garben",
-    "lv": "Garw",
+    "lv": "Gaarf",
     "level": "B2"
   },
   {
     "de": "Garde",
     "de_article": "die",
     "de_plural": "die Garden",
-    "lv": "Garde",
+    "lv": "Gard",
     "level": "B2"
   },
   {
     "de": "gären",
-    "lv": "gieren",
+    "lv": "gären",
     "level": "B2"
   },
   {
     "de": "Garnknäuel",
     "de_article": "das",
     "de_plural": "die Garnknäuel",
-    "lv": "Knäuel",
+    "lv": "Plott",
     "level": "B2"
   },
   {
@@ -13030,7 +13029,7 @@ const B2_WORDS = [
     "de": "Gasableser",
     "de_article": "der",
     "de_plural": "die Gasableser",
-    "lv": "Gaszieler-Oflieser",
+    "lv": "Gaszäler-Oflieser",
     "level": "B2"
   },
   {
@@ -13044,21 +13043,21 @@ const B2_WORDS = [
     "de": "Gatte",
     "de_article": "der",
     "de_plural": "die Gatten",
-    "lv": "Mann • Gatt",
+    "lv": "Mann",
     "level": "B2"
   },
   {
     "de": "Gattin",
     "de_article": "die",
     "de_plural": "die Gattinnen",
-    "lv": "Fra • Gattin",
+    "lv": "Fra",
     "level": "B2"
   },
   {
     "de": "Gattung",
     "de_article": "die",
     "de_plural": "die Gattungen",
-    "lv": "Gattung • Aart",
+    "lv": "Aart • Zort",
     "level": "B2"
   },
   {
@@ -13077,12 +13076,12 @@ const B2_WORDS = [
   },
   {
     "de": "gebrechlich",
-    "lv": "gebriechlech • schwaach",
+    "lv": "schwaach",
     "level": "B2"
   },
   {
     "de": "gedämpft",
-    "lv": "gedämpft",
+    "lv": "gedämpft • gedëmpt",
     "level": "B2"
   },
   {
@@ -13138,28 +13137,28 @@ const B2_WORDS = [
     "de": "Gefäß",
     "de_article": "das",
     "de_plural": "die Gefäße",
-    "lv": "Gefäss",
+    "lv": "Gefääss",
     "level": "B2"
   },
   {
     "de": "Gefecht",
     "de_article": "das",
     "de_plural": "die Gefechte",
-    "lv": "Gefecht",
+    "lv": "Kampf",
     "level": "B2"
   },
   {
     "de": "Gefolge",
     "de_article": "das",
     "de_plural": "die Gefolge",
-    "lv": "Gefolleg",
+    "lv": "Suite",
     "level": "B2"
   },
   {
     "de": "Gefüge",
     "de_article": "das",
     "de_plural": "die Gefüge",
-    "lv": "Struktur • Gefüge",
+    "lv": "Struktur • Verbindung",
     "level": "B2"
   },
   {
@@ -13199,7 +13198,7 @@ const B2_WORDS = [
   },
   {
     "de": "gehörig",
-    "lv": "gehéireg • richteg",
+    "lv": "wat dozou gehéiert • adequat",
     "level": "B2"
   },
   {
@@ -13230,7 +13229,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelassen",
-    "lv": "roueg • gelooss",
+    "lv": "roueg • geloossen",
     "level": "B2"
   },
   {
@@ -13291,7 +13290,7 @@ const B2_WORDS = [
       ],
       "important": [
         "gelaunt gëtt bal ëmmer mat gut, schlecht, besser oder engem aneren Adverb benotzt.",
-        "D'Wuert ass net datselwecht wéi gestimmt (gestëmmt), och wann d'Bedeitung no ass."
+        "D'Wuert ass net dat selwecht wéi gestimmt (gestëmmt), och wann d'Bedeitung no ass."
       ],
       "sectionAccents": {
         "explanation": {
@@ -13466,7 +13465,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelegen",
-    "lv": "gelegen • passend",
+    "lv": "passend • praktesch",
     "level": "B2"
   },
   {
@@ -13480,45 +13479,45 @@ const B2_WORDS = [
     "de": "Geliebte",
     "de_article": "der",
     "de_plural": "die Geliebten",
-    "lv": "Gelifften",
+    "lv": "Libhaber",
     "level": "B2"
   },
   {
     "de": "Gelöbnis",
     "de_article": "das",
     "de_plural": "die Gelöbnisse",
-    "lv": "Gelöbnis • Verspriechen",
+    "lv": "feierlecht Verspriechen",
     "level": "B2"
   },
   {
     "de": "Geltung",
     "de_article": "die",
     "de_plural": "die Geltungen",
-    "lv": "Geltung • Bedeitung",
+    "lv": "Gültegkeet • Bedeitung",
     "level": "B2"
   },
   {
     "de": "Gemahl",
     "de_article": "der",
     "de_plural": "die Gemahle",
-    "lv": "Gemahl",
+    "lv": "Mann",
     "level": "B2"
   },
   {
     "de": "Gemahlin",
     "de_article": "die",
     "de_plural": "die Gemahlinnen",
-    "lv": "Gemahlin",
+    "lv": "Fra",
     "level": "B2"
   },
   {
     "de": "gemäß",
-    "lv": "gemäss • no",
+    "lv": "geméiss • no",
     "level": "B2"
   },
   {
     "de": "gemessen",
-    "lv": "gemooss • iwwerluecht",
+    "lv": "iwwerluecht • sober",
     "level": "B2"
   },
   {
@@ -13582,7 +13581,7 @@ const B2_WORDS = [
     "de": "Genesung",
     "de_article": "die",
     "de_plural": "die Genesungen",
-    "lv": "Genesung",
+    "lv": "Reconvalescence • Erhuelung",
     "level": "B2"
   },
   {
@@ -13607,7 +13606,7 @@ const B2_WORDS = [
       "examples": [
         {
           "de": "Er geniert sich vor fremden Leuten.",
-          "lv": "Hie genéiert sech viru friemme Leit."
+          "lv": "Hie genéiert sech viru frieme Leit."
         },
         {
           "de": "Du brauchst dich nicht zu genieren.",
@@ -13635,16 +13634,16 @@ const B2_WORDS = [
         },
         {
           "word": "peinlich",
-          "meaning": "onaangenehm, peinlech",
-          "example": "Das ist mir peinlich. – Dat ass mir onaangenehm."
+          "meaning": "onangeneem, peinlech",
+          "example": "Das ist mir peinlich. – Dat ass mir onangeneem."
         }
       ],
       "tip": [
         "Gaaschtfrëndlech Invitatioun: Genieren Sie sich nicht!",
-        "An enger onaangenehmer Situatioun so och Das ist mir unangenehm."
+        "An enger onangeneemer Situatioun so och Das ist mir unangenehm."
       ],
       "important": [
-        "sich genieren dréckt eng sozial Geschummtheet aus, wougéint sich schämen d'Schummen fir seng eegen Handlungen ausdréckt.",
+        "sich genieren dréckt eng sozial Schei aus, wougéint sich schämen d'Schumme fir seng eegen Handlungen ausdréckt.",
         "D'Wuert kënnt aus dem Franséischen (se gêner) — wéi dat lëtzebuergescht „sech genéieren“ —, dofir ass d'Aussprooch mat j wichteg."
       ],
       "sectionAccents": {
@@ -13743,7 +13742,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "onaangenehm"
+                "onangeneem"
               ]
             }
           }
@@ -13777,26 +13776,26 @@ const B2_WORDS = [
     "de": "Genosse",
     "de_article": "der",
     "de_plural": "die Genossen",
-    "lv": "Komerod • Genosse",
+    "lv": "Komerod",
     "level": "B2"
   },
   {
     "de": "Genossin",
     "de_article": "die",
     "de_plural": "die Genossinnen",
-    "lv": "Komerodin • Genossin",
+    "lv": "Komerodin",
     "level": "B2"
   },
   {
     "de": "genügsam",
-    "lv": "genügsam • bescheiden",
+    "lv": "sober • bescheiden",
     "level": "B2"
   },
   {
     "de": "Genugtuung",
     "de_article": "die",
     "de_plural": "die Genugtuungen",
-    "lv": "Genugtuung • Satisfaktioun",
+    "lv": "Satisfaktioun",
     "level": "B2"
   },
   {
@@ -13836,14 +13835,14 @@ const B2_WORDS = [
   },
   {
     "de": "gerinnen",
-    "lv": "stäif ginn • gerannen",
+    "lv": "gerënnen • fest ginn",
     "level": "B2"
   },
   {
     "de": "Gerippe",
     "de_article": "das",
     "de_plural": "die Gerippe",
-    "lv": "Skelett • Geripp",
+    "lv": "Skelett • Gestell",
     "level": "B2"
   },
   {
@@ -13864,12 +13863,12 @@ const B2_WORDS = [
     "de": "Gesandte",
     "de_article": "der",
     "de_plural": "die Gesandten",
-    "lv": "Gesandten • Ambassadeur",
+    "lv": "Ambassadeur • Delegéierten",
     "level": "B2"
   },
   {
     "de": "geschäftig",
-    "lv": "geschäfteg • aktiv",
+    "lv": "aktiv",
     "level": "B2"
   },
   {
@@ -13883,7 +13882,7 @@ const B2_WORDS = [
     "de": "Geschiedene",
     "de_article": "der",
     "de_plural": "die Geschiedenen",
-    "lv": "Gescheeden",
+    "lv": "Gescheeten",
     "level": "B2"
   },
   {
@@ -13897,7 +13896,7 @@ const B2_WORDS = [
     "de": "Geschoss",
     "de_article": "das",
     "de_plural": "die Geschosse",
-    "lv": "Geschoss",
+    "lv": "Projektil",
     "level": "B2"
   },
   {
@@ -13915,7 +13914,7 @@ const B2_WORDS = [
   },
   {
     "de": "geschweige",
-    "lv": "geschweige",
+    "lv": "a scho guer net",
     "level": "B2"
   },
   {
@@ -13946,16 +13945,16 @@ const B2_WORDS = [
   },
   {
     "de": "sich gesellen",
-    "lv": "sech bäigesellen",
+    "lv": "sech uschléissen",
     "level": "B2",
     "study": {
       "id": "b2-sich-gesellen",
       "layout": "standardStudy",
-      "translation": "sech bäigesellen",
+      "translation": "sech uschléissen",
       "explanation": [
-        "Haaptiddi: sich gesellen heescht sech bei eng Persoun oder e Grupp gesellen (sech bäigesellen), sech bäisetzen oder sech derbäistellen. Et kann och ausdrécken, datt eng Saach zu enger anerer derbäikënnt (Zu der Kälte gesellte sich Regen).",
-        "Mat zu + Dativ gëtt genannt, bei wien oder wat ee sech gesellt: sich zu jemandem gesellen. Formen: gesellt sich, gesellte sich, hat sich gesellt. De Registre ass e bësse literaresch.",
-        "Bekannte Spréchwuert: Gleich und gleich gesellt sich gern. — gläich a gläich gesellt sech gär."
+        "Haaptiddi: sich gesellen heescht sech bei eng Persoun oder e Grupp gesellen (sech uschléissen), sech bäisetzen oder sech derbäistellen. Et kann och ausdrécken, datt eng Saach zu enger anerer derbäikënnt (Zu der Kälte gesellte sich Regen).",
+        "Mat zu + Dativ gëtt genannt, bei wien oder wat ee sech gesellt: sich zu jemandem gesellen. Formen: gesellt sich, gesellte sich, hat sich gesellt. De Stil ass e bësse literaresch.",
+        "Bekannt Spréchwuert: Gleich und gleich gesellt sich gern. — gläich a gläich gesellt sech gär."
       ],
       "examples": [
         {
@@ -13994,7 +13993,7 @@ const B2_WORDS = [
       ],
       "tip": [
         "No sich gesellen kënnt zu + Dativ: zu uns, zu ihm, zu den Gästen.",
-        "D'Wuert passt gutt, wann een sech informell zu aneren derbäisetzt, z. B. um Dësch."
+        "D'Wuert passt gutt, wann ee sech informell zu aneren derbäisetzt, z. B. um Dësch."
       ],
       "important": [
         "Fir offiziell an eng Organisatioun anzetrieden, seet een normalerweis sich anschließen oder beitreten, net sich gesellen.",
@@ -14365,7 +14364,7 @@ const B2_WORDS = [
     "de": "Gestein",
     "de_article": "das",
     "de_plural": "die Gesteine",
-    "lv": "Steen • Gestein",
+    "lv": "Fiels • Steen",
     "level": "B2"
   },
   {
@@ -14379,21 +14378,21 @@ const B2_WORDS = [
     "de": "Gestrüpp",
     "de_article": "das",
     "de_plural": "die Gestrüppe",
-    "lv": "Bëschtel • Strauch",
+    "lv": "Gestrëpp • Strauch",
     "level": "B2"
   },
   {
     "de": "Gesuch",
     "de_article": "das",
     "de_plural": "die Gesuche",
-    "lv": "Gesuch • Demande",
+    "lv": "Demande • Requête",
     "level": "B2"
   },
   {
     "de": "Getriebe",
     "de_article": "das",
     "de_plural": "die Getriebe",
-    "lv": "Gedriww • Gangschaltung",
+    "lv": "Boîte • Schaltung",
     "level": "B2"
   },
   {
@@ -14409,24 +14408,24 @@ const B2_WORDS = [
   },
   {
     "de": "gewähren",
-    "lv": "gewähren • accordéieren",
+    "lv": "accordéieren",
     "level": "B2"
   },
   {
     "de": "gewaltsam",
-    "lv": "gewaltsam",
+    "lv": "mat Gewalt",
     "level": "B2"
   },
   {
     "de": "Gewalttat",
     "de_article": "die",
     "de_plural": "die Gewalttaten",
-    "lv": "Gewalttat",
+    "lv": "Gewaltdot",
     "level": "B2"
   },
   {
     "de": "gewandt",
-    "lv": "gewandt • geschéckt",
+    "lv": "geschéckt • flénk",
     "level": "B2"
   },
   {
@@ -14440,24 +14439,24 @@ const B2_WORDS = [
     "de": "Gewebe",
     "de_article": "das",
     "de_plural": "die Gewebe",
-    "lv": "Stoff • Gewief",
+    "lv": "Stoff • Geweebe",
     "level": "B2"
   },
   {
     "de": "Gewerbe",
     "de_article": "das",
     "de_plural": "die Gewerbe",
-    "lv": "Gewerbe • Handwierk",
+    "lv": "Handwierk • Commerce",
     "level": "B2"
   },
   {
     "de": "gewieft",
-    "lv": "gewéift • schlau",
+    "lv": "gewiift • schlau",
     "level": "B2"
   },
   {
     "de": "gewissenlos",
-    "lv": "gewëssenlos",
+    "lv": "skrupellos",
     "level": "B2"
   },
   {
@@ -14470,7 +14469,7 @@ const B2_WORDS = [
   {
     "de": "Gezeiten",
     "de_article": "die",
-    "lv": "Gezäiten",
+    "lv": "Ebbe a Flut",
     "level": "B2"
   },
   {
@@ -14495,7 +14494,7 @@ const B2_WORDS = [
   },
   {
     "de": "raffgierig",
-    "lv": "raffgiereg",
+    "lv": "giereg • gäizeg",
     "level": "B2"
   },
   {
@@ -14533,14 +14532,14 @@ const B2_WORDS = [
   {
     "de": "Glasfiber",
     "de_article": "die",
-    "lv": "Glasfiber",
+    "lv": "Glasfaser",
     "level": "B2"
   },
   {
     "de": "Glashütte",
     "de_article": "die",
     "de_plural": "die Glashütten",
-    "lv": "Glashütt",
+    "lv": "Glasfabrik",
     "level": "B2"
   },
   {
@@ -14554,19 +14553,19 @@ const B2_WORDS = [
     "de": "Glatze",
     "de_article": "die",
     "de_plural": "die Glatzen",
-    "lv": "Plaatz",
+    "lv": "Glatz",
     "level": "B2"
   },
   {
     "de": "Stirnglatze",
     "de_article": "die",
     "de_plural": "die Stirnglatzen",
-    "lv": "Stirplaatz",
+    "lv": "Stierglatz",
     "level": "B2"
   },
   {
     "de": "gleichmütig",
-    "lv": "roueg • gelooss",
+    "lv": "roueg • geloossen",
     "level": "B2"
   },
   {
@@ -14578,7 +14577,7 @@ const B2_WORDS = [
   },
   {
     "de": "gleiten",
-    "lv": "rutschen • gleiden",
+    "lv": "rutschen • schwiewen",
     "level": "B2"
   },
   {
@@ -14595,7 +14594,7 @@ const B2_WORDS = [
   },
   {
     "de": "glimmen",
-    "lv": "glimmen",
+    "lv": "glousen",
     "level": "B2"
   },
   {
@@ -14605,22 +14604,22 @@ const B2_WORDS = [
   },
   {
     "de": "glühen",
-    "lv": "glillen",
+    "lv": "glousen • brennen",
     "level": "B2"
   },
   {
     "de": "Glut",
     "de_article": "die",
     "de_plural": "die Gluten",
-    "lv": "Glut",
+    "lv": "Glous • grouss Hëtzt",
     "level": "B2",
     "study": {
       "id": "b2-glut",
       "layout": "standardStudy",
-      "translation": "Glut",
+      "translation": "Glous • grouss Hëtzt",
       "explanation": [
-        "Haaptiddi: die Glut ass e weiblecht Nomen. Et bezeechent d'Glous — de glousende Rescht vun engem Feier, dat ausgeet — an och eng ganz grouss Hëtzt (die Glut der Sonne). Am iwwerdroene Sënn heescht Glut och Leidenschaft.",
-        "De Plural ass seelen (die Gluten); normalerweis benotzt een de Singulier: die Glut. Heefeg Ausdréck: die Glut anfachen (d'Glous ufachen), unter der Asche glimmt noch Glut (ënnert der Äsch glousst et nach)."
+        "Haaptiddi: die Glut ass e weiblechen Nomen. Et bezeechent d'Glous — de glousende Rescht vun engem Feier, dat ausgeet — an och eng ganz grouss Hëtzt (die Glut der Sonne). Am iwwerdroene Sënn heescht Glut och Leidenschaft.",
+        "De Plural ass seelen (die Gluten); normalerweis benotzt een de Singulier: die Glut. Heefeg Ausdréck: die Glut anfachen (d'Glous opblosen), unter der Asche glimmt noch Glut (ënnert der Äsch gloust et nach)."
       ],
       "examples": [
         {
@@ -14633,7 +14632,7 @@ const B2_WORDS = [
         },
         {
           "de": "Er blies in die Glut, bis wieder Flammen aufstiegen.",
-          "lv": "Hien huet an d'Glous geblosen, bis erëm Flamen opgestigen sinn."
+          "lv": "Hien huet an d'Glous geblosen, bis erëm Flamen opgestige sinn."
         },
         {
           "de": "Mit großer Glut sprach sie über ihr Projekt.",
@@ -14663,7 +14662,7 @@ const B2_WORDS = [
       ],
       "important": [
         "Glut gëtt meeschtens am Singulier benotzt; de Plural die Gluten ass ganz seelen.",
-        "Fir eng normal Hëtzt duergeet meeschtens die Hitze; Glut klénkt méi staark, méi poetesch."
+        "Fir eng normal Hëtzt duergeet meeschtens die Hitze; Glut kléngt méi staark, méi poetesch."
       ],
       "sectionAccents": {
         "explanation": {
@@ -14818,13 +14817,13 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "Gnod",
       "explanation": [
-        "Haaptiddi: die Gnade ass e weiblecht Nomen. Et bezeechent d'Gnod, d'Barmhäerzegkeet — de gudde Wëlle vun deem, deen d'Muecht huet — an och d'Begnodegung, d'Erloosse vun enger Strof.",
+        "Haaptiddi: die Gnade ass e weiblechen Nomen. Et bezeechent d'Gnod, d'Barmhäerzegkeet — de gudde Wëlle vun deem, deen d'Muecht huet — an och d'Begnodegung, d'Erloosse vun enger Strof.",
         "De Plural gëtt seele benotzt (die Gnaden). Heefeg Kombinatiounen: um Gnade bitten (ëm Gnod bieden), Gnade walten lassen (Gnod viru Recht goe loossen), auf Gnade und Ungnade (engem komplett ausgeliwwert), die Gnade Gottes (d'Gnod vu Gott)."
       ],
       "examples": [
         {
           "de": "Der Verurteilte bat um Gnade.",
-          "lv": "De Veruerteelten huet ëm Gnod gebieden."
+          "lv": "De Verurteelten huet ëm Gnod gebieden."
         },
         {
           "de": "Der Präsident ließ Gnade walten.",
@@ -14858,7 +14857,7 @@ const B2_WORDS = [
       ],
       "tip": [
         "Behal d'Kombinatioun um Gnade bitten (ëm Gnod bieden); d'Präpositioun um verlaangt den Akkusativ.",
-        "Mat walten lassen seet een Gnade walten lassen — Gnod viru Recht goe loossen."
+        "Mat walten lassen seet ee Gnade walten lassen — Gnod viru Recht goe loossen."
       ],
       "important": [
         "Gnade ass de gudde Wëlle vun engem Héijergestallten oder vu Gott; einfacht Matleed mat aneren heescht Mitleid.",
@@ -15053,7 +15052,7 @@ const B2_WORDS = [
     "de": "Gönner",
     "de_article": "der",
     "de_plural": "die Gönner",
-    "lv": "Gönner • Mezen",
+    "lv": "Donateur • Sponsor",
     "level": "B2"
   },
   {
@@ -15090,45 +15089,45 @@ const B2_WORDS = [
   },
   {
     "de": "grauen",
-    "lv": "dämmeren",
+    "lv": "hell ginn",
     "level": "B2"
   },
   {
     "de": "sich grauen",
-    "lv": "sech grauen",
+    "lv": "fäerten",
     "level": "B2",
     "study": {
       "id": "b2-sich-grauen",
       "layout": "standardStudy",
-      "translation": "sech grauen",
+      "translation": "fäerten",
       "explanation": [
-        "Haaptiddi: sich grauen heescht am Viraus Angscht, Ongerouegkeet, Ekel oder Widderwëllen hunn — virun eppes Onaangenehmem grauen, dat engem bevirsteet. An der Standardsprooch gëtt et bal ëmmer onperséinlech benotzt: Mir graut vor …, Es graut mir vor … (Dativ).",
-        "Mat vor + Dativ gëtt genannt, wat engem grauen deet: Mir graut vor der Prüfung. D'Form mam Reflexivpronomen (ich graue mich) gëtt et och, mee se ass méi seelen. Perfekt: hat gegraut.",
-        "D'Wuert ass mat das Grauen (den Horror, de Graus) verwandt."
+        "Haaptiddi: sich grauen heescht am Viraus Angscht, Onrou, Eekel oder Degoût hunn — eppes Onangeneemes fäerten, dat engem bevirsteet. An der Standardsprooch gëtt et bal ëmmer onperséinlech benotzt: Mir graut vor …, Es graut mir vor … (Dativ).",
+        "Mat vor + Dativ gëtt genannt, wat ee fäert: Mir graut vor der Prüfung. D'Form mam Reflexivpronomen (ich graue mich) gëtt et och, mee se ass méi seelen. Perfekt: hat gegraut.",
+        "D'Wuert ass mat das Grauen (den Horror) verwandt."
       ],
       "examples": [
         {
           "de": "Mir graut vor der Prüfung.",
-          "lv": "Mir graut virum Examen."
+          "lv": "Ech fäerten den Examen."
         },
         {
           "de": "Es graut ihm vor dem Winter.",
-          "lv": "Him graut virum Wanter."
+          "lv": "Hie fäert de Wanter."
         },
         {
           "de": "Mir graut davor, allein zu wohnen.",
-          "lv": "Mir graut dovun, eleng ze wunnen."
+          "lv": "Ech fäerten, eleng ze wunnen."
         },
         {
           "de": "Vor dem Montagmorgen graut es mir schon jetzt.",
-          "lv": "Virum Méindegmoien graut et mir elo schonn."
+          "lv": "De Méindegmoie fäerten ech elo schonn."
         }
       ],
       "comparison": [
         {
           "word": "sich fürchten",
-          "meaning": "sech fäerten",
-          "example": "Ich fürchte mich vor Spinnen. – Ech fäerte mech viru Spannen."
+          "meaning": "fäerten",
+          "example": "Ich fürchte mich vor Spinnen. – Ech fäerte Spannen."
         },
         {
           "word": "Angst haben",
@@ -15137,7 +15136,7 @@ const B2_WORDS = [
         },
         {
           "word": "das Grauen",
-          "meaning": "Graus, Horror",
+          "meaning": "Horror",
           "example": "Das Grauen packte ihn. – Den Horror huet hie gepaakt."
         }
       ],
@@ -15147,7 +15146,7 @@ const B2_WORDS = [
       ],
       "important": [
         "D'Persoun, déi Angscht huet, steet dacks am Dativ (mir, ihm), net am Nominativ.",
-        "Wann s du Mir graut sees, däerf keen Reflexivpronomen derbäi."
+        "Wann s du Mir graut sees, däerf kee Reflexivpronomen derbäi."
       ],
       "sectionAccents": {
         "explanation": {
@@ -15157,7 +15156,7 @@ const B2_WORDS = [
             "sich grauen"
           ],
           "purple": [
-            "grauen",
+            "fäerten",
             "Angscht"
           ],
           "green": [
@@ -15174,7 +15173,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "graut"
+                "fäerten"
               ]
             }
           },
@@ -15186,7 +15185,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "graut"
+                "fäert"
               ]
             }
           },
@@ -15198,7 +15197,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "graut"
+                "fäerten"
               ]
             }
           },
@@ -15210,7 +15209,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "graut"
+                "fäerten"
               ]
             }
           }
@@ -15336,7 +15335,7 @@ const B2_WORDS = [
   {
     "de": "Grimm",
     "de_article": "der",
-    "lv": "Roserei • Grimm",
+    "lv": "Roserei",
     "level": "B2"
   },
   {
@@ -15354,12 +15353,12 @@ const B2_WORDS = [
   {
     "de": "Großmut",
     "de_article": "die",
-    "lv": "Grousszügegkeet",
+    "lv": "Generositéit",
     "level": "B2"
   },
   {
     "de": "großmütig",
-    "lv": "grousszügeg",
+    "lv": "generéis",
     "level": "B2"
   },
   {
@@ -15394,7 +15393,7 @@ const B2_WORDS = [
     "de": "Gummizug",
     "de_article": "der",
     "de_plural": "die Gummizüge",
-    "lv": "Gummizuch",
+    "lv": "Lastik",
     "level": "B2"
   },
   {
@@ -15412,7 +15411,7 @@ const B2_WORDS = [
   },
   {
     "de": "gurgeln",
-    "lv": "gurgelen",
+    "lv": "guergelen",
     "level": "B2"
   },
   {
@@ -15426,7 +15425,7 @@ const B2_WORDS = [
     "de": "Gutachten",
     "de_article": "das",
     "de_plural": "die Gutachten",
-    "lv": "Gutachten • Expertise",
+    "lv": "Expertis",
     "level": "B2"
   },
   {
@@ -15456,17 +15455,17 @@ const B2_WORDS = [
   },
   {
     "de": "gutmütig",
-    "lv": "gutmütteg",
+    "lv": "guttmiddeg",
     "level": "B2"
   },
   {
     "de": "haaren",
-    "lv": "hoeren",
+    "lv": "Hoer verléieren",
     "level": "B2"
   },
   {
     "de": "habsüchtig",
-    "lv": "habsüchteg",
+    "lv": "giereg",
     "level": "B2"
   },
   {
@@ -15480,21 +15479,21 @@ const B2_WORDS = [
     "de": "Hafengebühr",
     "de_article": "die",
     "de_plural": "die Hafengebühren",
-    "lv": "Hafegebühr",
+    "lv": "Hafentax",
     "level": "B2"
   },
   {
     "de": "Hafengelände",
     "de_article": "das",
     "de_plural": "die Hafengelände",
-    "lv": "Hafegeland",
+    "lv": "Hafegebitt",
     "level": "B2"
   },
   {
     "de": "Hahnenkamm",
     "de_article": "der",
     "de_plural": "die Hahnenkämme",
-    "lv": "Hunnekamm",
+    "lv": "Kräit vum Hunn",
     "level": "B2"
   },
   {
@@ -15522,19 +15521,19 @@ const B2_WORDS = [
     "de": "Hängebrücke",
     "de_article": "die",
     "de_plural": "die Hängebrücken",
-    "lv": "Hängbréck",
+    "lv": "Hängebréck",
     "level": "B2"
   },
   {
     "de": "Hängsel",
     "de_article": "das",
     "de_plural": "die Hängsel",
-    "lv": "Hänkel",
+    "lv": "Ophänkert",
     "level": "B2"
   },
   {
     "de": "hänseln",
-    "lv": "retzen • necken",
+    "lv": "dierängelen",
     "level": "B2"
   },
   {
@@ -15552,12 +15551,12 @@ const B2_WORDS = [
   {
     "de": "Harsch",
     "de_article": "der",
-    "lv": "Harschschnéi",
+    "lv": "Schnéikuuscht",
     "level": "B2"
   },
   {
     "de": "härten",
-    "lv": "härten",
+    "lv": "haart maachen • ofhäerden",
     "level": "B2"
   },
   {
@@ -15569,28 +15568,28 @@ const B2_WORDS = [
     "de": "Haube",
     "de_article": "die",
     "de_plural": "die Hauben",
-    "lv": "Haub",
+    "lv": "Hauf • Iwwerzuch",
     "level": "B2",
     "study": {
       "id": "b2-haube",
       "layout": "standardStudy",
-      "translation": "Haub",
+      "translation": "Hauf • Iwwerzuch",
       "explanation": [
-        "Haaptiddi: die Haube ass e weiblecht Nomen, Plural die Hauben. Éischt Bedeitung — eng Kap oder Haub, déi de Kapp bedeckt (al Fraenhaub, Schleier vun enger Klouschterschwëster). Zweet Bedeitung — eng Ofdeckung iwwer engem Apparat: Motorhaube (Motorhaub vun engem Auto), Dunsthaube (Damphaub iwwer dem Kachherd).",
+        "Haaptiddi: die Haube ass e weiblechen Nomen, Plural die Hauben. Éischt Bedeitung — eng Kap oder Hauf, déi de Kapp bedeckt (al Fraenhauf, Schleier vun enger Nonn). Zweet Bedeitung — eng Ofdeckung iwwer engem Apparat: Motorhaube (Capot vun engem Auto), Dunsthaube (Hott iwwer der Kachmaschinn).",
         "Den Ausdrock unter die Haube kommen heescht am Alldag bestueden."
       ],
       "examples": [
         {
           "de": "Die Großmutter trug eine weiße Haube.",
-          "lv": "D'Bomi hat eng wäiss Haub un."
+          "lv": "D'Bomi hat eng wäiss Hauf un."
         },
         {
           "de": "Er öffnet die Haube des Autos.",
-          "lv": "Hie mécht d'Motorhaub vum Auto op."
+          "lv": "Hie mécht de Capot vum Auto op."
         },
         {
           "de": "Über dem Herd hängt eine Dunsthaube.",
-          "lv": "Iwwer dem Kachherd hänkt eng Damphaub."
+          "lv": "Iwwer der Kachmaschinn hänkt eng Hott."
         },
         {
           "de": "Meine Tante ist endlich unter die Haube gekommen.",
@@ -15598,7 +15597,7 @@ const B2_WORDS = [
         },
         {
           "de": "Beim Friseur saß sie unter der Haube.",
-          "lv": "Beim Coiffer souz si ënnert der Trockenhaub."
+          "lv": "Beim Coiffer souz si ënnert der Hauf."
         }
       ],
       "comparison": [
@@ -15610,7 +15609,7 @@ const B2_WORDS = [
         {
           "word": "der Deckel",
           "meaning": "Deckel",
-          "example": "Der Deckel passt nicht auf den Topf. – Den Deckel passt net op den Dëppen."
+          "example": "Der Deckel passt nicht auf den Topf. – Den Deckel passt net op d'Dëppen."
         },
         {
           "word": "die Abdeckung",
@@ -15619,7 +15618,7 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Beim Auto bezeechent Haube meeschtens déi viischt Motorhaub: die Motorhaube.",
+        "Beim Auto bezeechent Haube meeschtens de Capot: die Motorhaube.",
         "A Komposita kritt Haube d'Bedeitung vun Ofdeckung oder Deckel: Dunsthaube, Motorhaube."
       ],
       "important": [
@@ -15634,7 +15633,7 @@ const B2_WORDS = [
             "Dunsthaube"
           ],
           "purple": [
-            "Haub",
+            "Hauf",
             "Ofdeckung"
           ]
         },
@@ -15647,7 +15646,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Haub"
+                "Hauf"
               ]
             }
           },
@@ -15659,7 +15658,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Motorhaub"
+                "Capot"
               ]
             }
           },
@@ -15671,7 +15670,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Damphaub"
+                "Hott"
               ]
             }
           },
@@ -15695,7 +15694,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Trockenhaub"
+                "Hauf"
               ]
             }
           }
@@ -15780,26 +15779,26 @@ const B2_WORDS = [
     "de": "Hausherr",
     "de_article": "der",
     "de_plural": "die Hausherren",
-    "lv": "Hausheer",
+    "lv": "Haushär",
     "level": "B2"
   },
   {
     "de": "Hausrat",
     "de_article": "der",
-    "lv": "Hausrot",
+    "lv": "Saachen aus dem Haushalt",
     "level": "B2"
   },
   {
     "de": "Hautjucken",
     "de_article": "das",
-    "lv": "Hautjucken",
+    "lv": "Bass op der Haut",
     "level": "B2"
   },
   {
     "de": "Hautrötung",
     "de_article": "die",
     "de_plural": "die Hautrötungen",
-    "lv": "Hautrötung",
+    "lv": "rout Plazen op der Haut",
     "level": "B2"
   },
   {
@@ -15811,14 +15810,14 @@ const B2_WORDS = [
     "de": "Heck",
     "de_article": "das",
     "de_plural": "die Hecks",
-    "lv": "Heck",
+    "lv": "hënneschten Deel vum Schëff",
     "level": "B2"
   },
   {
     "de": "Heckklappe",
     "de_article": "die",
     "de_plural": "die Heckklappen",
-    "lv": "Heckklapp",
+    "lv": "Klapp vun der Mall",
     "level": "B2"
   },
   {
@@ -15832,7 +15831,7 @@ const B2_WORDS = [
     "de": "Heiligtum",
     "de_article": "das",
     "de_plural": "die Heiligtümer",
-    "lv": "Hellegtum",
+    "lv": "helleg Plaz",
     "level": "B2"
   },
   {
@@ -15859,25 +15858,25 @@ const B2_WORDS = [
     "de": "Heilpraktiker",
     "de_article": "der",
     "de_plural": "die Heilpraktiker",
-    "lv": "Heelpraktiker",
+    "lv": "Heilpraktiker",
     "level": "B2"
   },
   {
     "de": "heimatlos",
-    "lv": "heemechtslos",
+    "lv": "ouni Heemecht",
     "level": "B2"
   },
   {
     "de": "Heimkehr",
     "de_article": "die",
-    "lv": "Heemkéier",
+    "lv": "Heemrees • Retour",
     "level": "B2"
   },
   {
     "de": "Heimwerker",
     "de_article": "der",
     "de_plural": "die Heimwerker",
-    "lv": "Heemwierker • Bastler",
+    "lv": "Bastler",
     "level": "B2"
   },
   {
@@ -15891,26 +15890,26 @@ const B2_WORDS = [
     "de": "Heizöl",
     "de_article": "das",
     "de_plural": "die Heizöle",
-    "lv": "Heizueleg • Mazout",
+    "lv": "Mazout",
     "level": "B2"
   },
   {
     "de": "Heldentat",
     "de_article": "die",
     "de_plural": "die Heldentaten",
-    "lv": "Heldentat",
+    "lv": "Heldendot",
     "level": "B2"
   },
   {
     "de": "hemmen",
-    "lv": "hemmen • bremsen",
+    "lv": "bremsen • verzögeren",
     "level": "B2"
   },
   {
     "de": "Hemmung",
     "de_article": "die",
     "de_plural": "die Hemmungen",
-    "lv": "Hemmung",
+    "lv": "Hindernis • Hemmung",
     "level": "B2"
   },
   {
@@ -15940,24 +15939,24 @@ const B2_WORDS = [
   },
   {
     "de": "sich herausbilden",
-    "lv": "sech erausbilden",
+    "lv": "entstoen • sech entwéckelen",
     "level": "B2",
     "study": {
       "id": "b2-sich-herausbilden",
       "layout": "standardStudy",
-      "translation": "sech erausbilden",
+      "translation": "entstoen • sech entwéckelen",
       "explanation": [
-        "Haaptiddi: sich herausbilden heescht sech lues a lues erausbilden, sech aus eppes Fréierem entwéckelen — e Stil, eng Gewunnecht, Rollen, eng Stad. Mat zu + Dativ gëtt gesot, wat een oder eppes gëtt.",
+        "Haaptiddi: sich herausbilden heescht lues a lues entstoen, sech aus eppes Fréierem entwéckelen — e Stil, eng Gewunnecht, Rollen, eng Stad. Mat zu + Dativ gëtt gesot, wat een oder eppes gëtt.",
         "Trennbar Partikel heraus-: bildet sich heraus, bildete sich heraus, hat sich herausgebildet. De Prozess geschitt lues a lues, dofir ass de Sujet dacks en abstrakt Wuert."
       ],
       "examples": [
         {
           "de": "Aus dem kleinen Dorf bildete sich eine große Stadt heraus.",
-          "lv": "Aus dem klengen Duerf huet sech eng grouss Stad erausgebilt."
+          "lv": "Aus dem klengen Duerf ass eng grouss Stad entstanen."
         },
         {
           "de": "Mit der Zeit hat sich ein neuer Stil herausgebildet.",
-          "lv": "Mat der Zäit huet sech en neie Stil erausgebilt."
+          "lv": "Mat der Zäit ass en neie Stil entstanen."
         },
         {
           "de": "Der Junge hat sich zu einem guten Musiker herausgebildet.",
@@ -15965,7 +15964,7 @@ const B2_WORDS = [
         },
         {
           "de": "In der Gruppe bildeten sich schnell feste Rollen heraus.",
-          "lv": "An der Grupp hu sech séier fest Rollen erausgebilt."
+          "lv": "An der Grupp si séier fest Rollen entstanen."
         }
       ],
       "comparison": [
@@ -15991,7 +15990,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich herausbilden dréckt e lues a lues verlafende Prozess aus, keen eenzelt Evenement.",
-        "Verwiessel et net mat bilden (bilden, formen): dat ass e transitivt Verb."
+        "Verwiessel et net mat bilden (bilden, formen): dat ass en transitivt Verb."
       ],
       "sectionAccents": {
         "explanation": {
@@ -16008,7 +16007,7 @@ const B2_WORDS = [
             "bildet"
           ],
           "purple": [
-            "erausbilden",
+            "entstoen",
             "entwéckelen"
           ]
         },
@@ -16022,7 +16021,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "erausgebilt"
+                "entstanen"
               ]
             }
           },
@@ -16034,7 +16033,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "erausgebilt"
+                "entstanen"
               ]
             }
           },
@@ -16059,7 +16058,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "erausgebilt"
+                "entstanen"
               ]
             }
           }
@@ -16148,8 +16147,8 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech eraushalen",
       "explanation": [
-        "Haaptiddi: sich heraushalten heescht sech net mat eppes ze mëllen, net bei engem Konflikt oder enger Affär matzemaachen, sech eraushalen. Mat aus + Dativ gëtt genannt, aus wat ee sech eraushält: sich aus dem Streit heraushalten.",
-        "Trennbar Partikel heraus-: hält sich heraus, hielt sich heraus, hat sich herausgehalten. Imperativ: Halt dich da heraus! Ouni sich ass heraushalten transitiv: jemanden aus etwas heraushalten — een net an eppes mat ariesen."
+        "Haaptiddi: sich heraushalten heescht sech net an eppes anzemëschen, net bei engem Konflikt oder enger Affär matzemaachen, sech eraushalen. Mat aus + Dativ gëtt genannt, aus wat ee sech eraushält: sich aus dem Streit heraushalten.",
+        "Trennbar Partikel heraus-: hält sich heraus, hielt sich heraus, hat sich herausgehalten. Imperativ: Halt dich da heraus! Ouni sich ass heraushalten transitiv: jemanden aus etwas heraushalten — een net mat an eppes eranzéien."
       ],
       "examples": [
         {
@@ -16172,27 +16171,27 @@ const B2_WORDS = [
       "comparison": [
         {
           "word": "sich einmischen",
-          "meaning": "sech mëllen",
-          "example": "Misch dich nicht ein! – Mëll dech net an!"
+          "meaning": "sech amëschen",
+          "example": "Misch dich nicht ein! – Mësch dech net an!"
         },
         {
           "word": "sich zurückhalten",
-          "meaning": "sech zréckhalen",
-          "example": "Bei Diskussionen halte ich mich zurück. – Bei Diskussiounen halen ech mech zréck."
+          "meaning": "sech zeréckhalen",
+          "example": "Bei Diskussionen halte ich mich zurück. – Bei Diskussiounen halen ech mech zeréck."
         },
         {
           "word": "heraushalten",
-          "meaning": "net mat ariesen",
+          "meaning": "net mat eranzéien",
           "example": "Halt die Kinder aus dem Streit heraus. – Hal d'Kanner aus dem Sträit eraus."
         }
       ],
       "tip": [
-        "Am Imperativ seet een: Halt dich da heraus! — mëll dech net an!",
+        "Am Imperativ seet een: Halt dich da heraus! — mësch dech net an!",
         "Dono kënnt meeschtens aus + Dativ: aus dem Konflikt, aus meinen Angelegenheiten."
       ],
       "important": [
-        "No aus steet d'Nomen am Dativ: aus dem Streit.",
-        "De Géigendeel ass sich einmischen (sech an eppes mëllen)."
+        "No aus steet den Nomen am Dativ: aus dem Streit.",
+        "De Géigendeel ass sich einmischen (sech an eppes amëschen)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -16205,9 +16204,9 @@ const B2_WORDS = [
             "sich heraushalten"
           ],
           "purple": [
-            "mëllen",
+            "anzemëschen",
             "eraushalen",
-            "ariesen"
+            "eranzéien"
           ]
         },
         "examples": [
@@ -16269,7 +16268,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "mëllen"
+                "amëschen"
               ]
             }
           },
@@ -16281,7 +16280,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "zréckhalen"
+                "zeréckhalen"
               ]
             }
           },
@@ -16293,7 +16292,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "ariesen"
+                "eranzéien"
               ]
             }
           }
@@ -16332,7 +16331,7 @@ const B2_WORDS = [
       "translation": "sech erausstellen",
       "explanation": [
         "Haaptiddi: sich herausstellen heescht sech erausstellen, sech weisen — et gëtt kloer, wat eng Persoun oder eng Saach wierklech ass. Mat als + Nominativ: Er stellte sich als Betrüger heraus. Typesch Formel: Es stellte sich heraus, dass …",
-        "Trennbar Partikel heraus-: stellt sich heraus, stellte sich heraus, hat sich herausgestellt. De Sujet ass meeschtens eng Saach oder eng Informatioun, mee et kann och eng Persoun sinn. Op Lëtzebuergesch funktionéiert sech erausstellen genee esou."
+        "Trennbar Partikel heraus-: stellt sich heraus, stellte sich heraus, hat sich herausgestellt. De Sujet ass meeschtens eng Saach oder eng Informatioun, mee et kann och eng Persoun sinn. Op Lëtzebuergesch funktionéiert sech erausstelle genee esou."
       ],
       "examples": [
         {
@@ -16510,7 +16509,7 @@ const B2_WORDS = [
   },
   {
     "de": "herb",
-    "lv": "herb • batter",
+    "lv": "batter • sauer",
     "level": "B2"
   },
   {
@@ -16537,8 +16536,8 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech ervirdoen",
       "explanation": [
-        "Haaptiddi: sich hervortun heescht sech duerch seng Fäegkeeten, seng Erfolleger oder eng Eegenschaft vun aneren ënnerscheeden, sech ervirdoen. D'Domän vum Erfolleg gëtt mat in + Dativ uginn, d'Eegenschaft mat durch + Akkusativ, d'Roll mat als.",
-        "Trennbar Partikel hervor-: tut sich hervor, tat sich hervor, hat sich hervorgetan. De Registre ass e bësse gehuewen; et gëtt dacks benotzt, fir Erfolleger ze beschreiwen.",
+        "Haaptiddi: sich hervortun heescht sech duerch seng Fäegkeeten, seng Erfolleger oder eng Eegenschaft vun aneren ënnerscheeden, sech ervirdoen. Den Domän vum Erfolleg gëtt mat in + Dativ uginn, d'Eegenschaft mat durch + Akkusativ, d'Roll mat als.",
+        "Trennbar Partikel hervor-: tut sich hervor, tat sich hervor, hat sich hervorgetan. De Stil ass e bësse gehuewen; et gëtt dacks benotzt, fir Erfolleger ze beschreiwen.",
         "Heiansdo kann et och heeschen, sech ostentativ wëllen ervirdoen, fir Opmierksamkeet ze kréien."
       ],
       "examples": [
@@ -16577,7 +16576,7 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Gëff d'Domän vum Erfolleg mat in + Dativ un: sich in Mathe hervortun.",
+        "Gëff den Domän vum Erfolleg mat in + Dativ un: sich in Mathe hervortun.",
         "Fir d'Eegenschaft ze nennen, duerch déi ee sech ervirdeet, benotz durch: sich durch Mut hervortun."
       ],
       "important": [
@@ -16719,7 +16718,7 @@ const B2_WORDS = [
   {
     "de": "Herzflattern",
     "de_article": "das",
-    "lv": "Häerzflatteren",
+    "lv": "Häerzklappen",
     "level": "B2"
   },
   {
@@ -16751,8 +16750,8 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "hetzen",
       "explanation": [
-        "Haaptiddi: hetzen ass e Verb mat e puer Bedeitungen. Et heescht Hënn op een hetzen, Wëld verfollegen a jeeën; am iwwerdroene Sënn — géint een opstëppelen, Haass stëppelen (gegen jemanden hetzen). Ouni Objet a mat sein kann et och heeschen, sech presséieren, lafen: durch die Stadt hetzen.",
-        "Formen: hetzt, hetzte, hat gehetzt (transitiv) oder ist gehetzt (an der Bedeitung vu Beweegung). Heefeg Ofleedungen: aufhetzen (opstëppelen), die Hetze (Haasspropaganda; Gejäiz).",
+        "Haaptiddi: hetzen ass e Verb mat e puer Bedeitungen. Et heescht Hënn op een hetzen, Wëld verfollegen a joen; am iwwerdroene Sënn — géint een opstëppelen, Haass stëppelen (gegen jemanden hetzen). Ouni Objet a mat sein kann et och heeschen, sech presséieren, lafen: durch die Stadt hetzen.",
+        "Formen: hetzt, hetzte, hat gehetzt (transitiv) oder ist gehetzt (an der Bedeitung vu Beweegung). Heefeg Ofleedungen: aufhetzen (opstëppelen), die Hetze (Haasspropaganda; Hetz).",
         "Am Alldag heescht Hetz mich nicht! — dreif mech net!"
       ],
       "examples": [
@@ -16780,7 +16779,7 @@ const B2_WORDS = [
       "comparison": [
         {
           "word": "jagen",
-          "meaning": "jeeën",
+          "meaning": "joen",
           "example": "Der Jäger jagt Rehe. – De Jeeër jot Réier."
         },
         {
@@ -16799,7 +16798,7 @@ const B2_WORDS = [
         "Bei der Juegd seet een dacks: Hunde hetzen den Hasen."
       ],
       "important": [
-        "D'Verb hetzen ass dacks negativ: Haass stëppelen oder onaangenehmt Gejäiz.",
+        "D'Verb hetzen ass dacks negativ: Haass stëppelen oder onangeneem Hetz.",
         "An der Bedeitung vu Beweegung gëtt de Perfekt mat sein gebilt (ist gehetzt), soss mat haben."
       ],
       "sectionAccents": {
@@ -16814,7 +16813,7 @@ const B2_WORDS = [
             "hetzen",
             "opstëppelen",
             "verfollegen",
-            "jeeën"
+            "joen"
           ],
           "green": [
             "aufhetzen"
@@ -16891,7 +16890,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "jeeën"
+                "joen"
               ]
             }
           },
@@ -16949,7 +16948,7 @@ const B2_WORDS = [
   },
   {
     "de": "heucheln",
-    "lv": "heuchelen • virspillen",
+    "lv": "virtäuschen • virspillen",
     "level": "B2"
   },
   {
@@ -17034,7 +17033,7 @@ const B2_WORDS = [
         "Behal d'Trennung: Sie gibt sich hin, mee Sie hat sich hingegeben."
       ],
       "important": [
-        "sich hingeben dréckt dacks eng total Ofdauchung aus a klénkt gehuewen.",
+        "sich hingeben dréckt dacks aus, datt ee ganz an eppes opgeet, a kléngt gehuewen.",
         "Verwiessel et net mat sich ergeben (sech erginn, resultéieren): dat ass en anert Verb."
       ],
       "sectionAccents": {
@@ -17189,7 +17188,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "Hisiicht",
       "explanation": [
-        "Haaptiddi: die Hinsicht ass e weiblecht Nomen, dat en Aspekt, e Standpunkt bezeechent — d'Hisiicht, an där eppes gëllt. Op Lëtzebuergesch entsprécht et Ausdréck wéi „an dëser Hisiicht“, „a gewësser Hisiicht“ — an net „Noriicht“ am Sënn vun enger Neiegkeet.",
+        "Haaptiddi: die Hinsicht ass e weiblechen Nomen, deen en Aspekt, e Standpunkt bezeechent — d'Hisiicht, an där eppes gëllt. Op Lëtzebuergesch entsprécht et Ausdréck wéi „an dëser Hisiicht“, „a gewësser Hisiicht“ — an net „Noriicht“ am Sënn vun enger Neiegkeet.",
         "Et gëtt virun allem a präpositionale Gruppe benotzt: in dieser Hinsicht (an dëser Hisiicht), in gewisser Hinsicht (a gewësser Hisiicht), in jeder Hinsicht (an all Hisiicht). De Plural die Hinsichten ass seelen. A gehuewenem Stil seet een och in Hinsicht auf + Akkusativ (wat … ugeet) oder hinsichtlich + Genitiv."
       ],
       "examples": [
@@ -17421,7 +17420,7 @@ const B2_WORDS = [
   },
   {
     "de": "hitzig",
-    "lv": "hëtzeg • opbrausend",
+    "lv": "hëtzeg • choleeresch",
     "level": "B2"
   },
   {
@@ -17459,15 +17458,15 @@ const B2_WORDS = [
     "de": "Hoch",
     "de_article": "das",
     "de_plural": "die Hochs",
-    "lv": "Vivat • Toast",
+    "lv": "Toast • Héichdrockgebitt",
     "level": "B2",
     "study": {
       "id": "b2-hoch-study",
       "layout": "standardStudy",
-      "translation": "Vivat • Toast",
+      "translation": "Toast • Héichdrockgebitt",
       "explanation": [
-        "Haaptiddi: an dëser Bedeitung ass das Hoch e Toast, e Vivat, e Jubelruff „et lieft …!“ zu Éiere vun engem: ein Hoch auf das Brautpaar ausbringen. Et ass e sächlecht Nomen, Plural die Hochs.",
-        "An der Meteorologie bezeechent datselwecht Wuert en Héichdrockgebitt, dat normalerweis kloert Wieder bréngt: ein Hoch über Skandinavien. Am iwwerdroene Sënn ass ein Hoch och eng gutt Phas voller Erfolleger.",
+        "Haaptiddi: an dëser Bedeitung ass das Hoch en Toast, en Ausruff „Vive …!“ zu Éiere vun engem: ein Hoch auf das Brautpaar ausbringen. Et ass e sächlechen Nomen, Plural die Hochs.",
+        "An der Meteorologie bezeechent dat selwecht Wuert en Héichdrockgebitt, dat normalerweis kloert Wieder bréngt: ein Hoch über Skandinavien. Am iwwerdroene Sënn ass ein Hoch och eng gutt Phas voller Erfolleger.",
         "D'Adjektiv hoch (héich) ass en anert Wuert a gëtt kleng geschriwwen."
       ],
       "examples": [
@@ -17477,7 +17476,7 @@ const B2_WORDS = [
         },
         {
           "de": "Ein dreifaches Hoch auf den Jubilar!",
-          "lv": "En dräifacht Vivat fir de Jubilar!"
+          "lv": "En dräifachen Toast op de Jubilar!"
         },
         {
           "de": "Morgen bringt ein Hoch sonniges Wetter.",
@@ -17507,10 +17506,10 @@ const B2_WORDS = [
       ],
       "tip": [
         "Fir en Toast auszebréngen, benotzt een ein Hoch auf + Akkusativ: auf den Gastgeber.",
-        "Am Wiederbericht ass Hoch de Géigendeel vun Tief."
+        "An der Wiederprevisioun ass Hoch de Géigendeel vun Tief."
       ],
       "important": [
-        "D'Nomen das Hoch gëtt grouss geschriwwen, d'Adjektiv hoch kleng.",
+        "Den Nomen das Hoch gëtt grouss geschriwwen, d'Adjektiv hoch kleng.",
         "De Plural ass die Hochs, an net die Höchen."
       ],
       "sectionAccents": {
@@ -17522,7 +17521,7 @@ const B2_WORDS = [
           "purple": [
             "Toast",
             "Héichdrockgebitt",
-            "et lieft"
+            "Vive"
           ]
         },
         "examples": [
@@ -17546,7 +17545,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Vivat"
+                "Toast"
               ]
             }
           },
@@ -17651,12 +17650,12 @@ const B2_WORDS = [
   {
     "de": "Hochmut",
     "de_article": "der",
-    "lv": "Hochmut • Arroganz",
+    "lv": "Arroganz • Houfert",
     "level": "B2"
   },
   {
     "de": "hochmütig",
-    "lv": "arrogant • héichnäseg",
+    "lv": "arrogant • iwwerhieflech",
     "level": "B2"
   },
   {
@@ -17698,13 +17697,13 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "Héichwaasser • Iwwerschwemmung",
       "explanation": [
-        "Haaptiddi: das Hochwasser ass e sächlecht Nomen. Et bezeechent en héije Waasserstand an engem Floss, um Mier oder an engem Séi, an och d'Iwwerschwemmung, déi en ausléist. De Plural ass die Hochwasser (och Hochwässer).",
+        "Haaptiddi: das Hochwasser ass e sächlechen Nomen. Et bezeechent en héije Waasserstand an engem Floss, um Mier oder an engem Séi, an och d'Iwwerschwemmung, déi en ausléist. De Plural ass die Hochwasser (och Hochwässer).",
         "Heefeg Ausdréck: Hochwasser führen (Héichwaasser hunn, vun engem Floss), vor Hochwasser warnen (virun Héichwaasser warnen), vom Hochwasser betroffen sein (vum Héichwaasser betraff sinn). De Géigendeel ass das Niedrigwasser."
       ],
       "examples": [
         {
           "de": "Nach dem Regen gibt es Hochwasser.",
-          "lv": "Nom Reen gëtt et Héichwaasser."
+          "lv": "Nom Ree gëtt et Héichwaasser."
         },
         {
           "de": "Der Fluss führt Hochwasser.",
@@ -17723,7 +17722,7 @@ const B2_WORDS = [
         {
           "word": "die Überschwemmung",
           "meaning": "Iwwerschwemmung (vum Land)",
-          "example": "Die Überschwemmung zerstörte die Ernte. – D'Iwwerschwemmung huet d'Ernt zerstéiert."
+          "example": "Die Überschwemmung zerstörte die Ernte. – D'Iwwerschwemmung huet d'Recolte zerstéiert."
         },
         {
           "word": "die Flut",
@@ -17738,10 +17737,10 @@ const B2_WORDS = [
       ],
       "tip": [
         "Behal de Géigendeel: Hochwasser — Niedrigwasser.",
-        "An den Noriichte héiers du dacks Hochwasserwarnung, Hochwasserschutz."
+        "An den Noriichten héiers du dacks Hochwasserwarnung, Hochwasserschutz."
       ],
       "important": [
-        "Hochwasser ass net datselwecht wéi Flut (Flut um Mier).",
+        "Hochwasser ass net dat selwecht wéi Flut (Flut um Mier).",
         "Am Plural ass den Artikel die, mee d'Wuert bleift onverännert: die Hochwasser."
       ],
       "sectionAccents": {
@@ -17892,7 +17891,7 @@ const B2_WORDS = [
   {
     "de": "Hohn",
     "de_article": "der",
-    "lv": "Hohn • Spott",
+    "lv": "Spott",
     "level": "B2"
   },
   {
@@ -17904,14 +17903,14 @@ const B2_WORDS = [
   },
   {
     "de": "holpern",
-    "lv": "rëtschelen • holperen",
+    "lv": "stuckelen",
     "level": "B2"
   },
   {
     "de": "Honorar",
     "de_article": "das",
     "de_plural": "die Honorare",
-    "lv": "Honorar",
+    "lv": "Honoraire • Cachet",
     "level": "B2"
   },
   {
@@ -17965,17 +17964,17 @@ const B2_WORDS = [
     "de": "Innenpolitik",
     "de_article": "die",
     "de_plural": "die Innenpolitiken",
-    "lv": "Bannepolitik",
+    "lv": "Innepolitik",
     "level": "B2"
   },
   {
     "de": "innewohnen",
-    "lv": "innewunnen",
+    "lv": "zu eppes gehéieren",
     "level": "B2"
   },
   {
     "de": "inszenieren",
-    "lv": "inzenéieren • mise en scène maachen",
+    "lv": "inzenéieren",
     "level": "B2"
   },
   {
@@ -17994,7 +17993,7 @@ const B2_WORDS = [
   },
   {
     "de": "irrsinnig",
-    "lv": "wahnsinneg • verréckt",
+    "lv": "wansinneg • verréckt",
     "level": "B2"
   },
   {
@@ -18066,7 +18065,7 @@ const B2_WORDS = [
   {
     "de": "Keuchhusten",
     "de_article": "der",
-    "lv": "Kéchhouscht",
+    "lv": "Coqueluche",
     "level": "B2"
   },
   {
@@ -18119,13 +18118,13 @@ const B2_WORDS = [
     "de": "Knochengewebe",
     "de_article": "das",
     "de_plural": "die Knochengewebe",
-    "lv": "Knachegewief",
+    "lv": "Schankegeweebe",
     "level": "B2"
   },
   {
     "de": "Knochenmark",
     "de_article": "das",
-    "lv": "Knachemark",
+    "lv": "Muerch",
     "level": "B2"
   },
   {
@@ -18201,12 +18200,12 @@ const B2_WORDS = [
     "de": "Korps",
     "de_article": "das",
     "de_plural": "die Korps",
-    "lv": "Korps",
+    "lv": "Corps",
     "level": "B2"
   },
   {
     "de": "korrumpieren",
-    "lv": "korrumpéieren • bestiechen",
+    "lv": "bestiechen",
     "level": "B2"
   },
   {
@@ -18239,14 +18238,14 @@ const B2_WORDS = [
     "de": "Lähmung",
     "de_article": "die",
     "de_plural": "die Lähmungen",
-    "lv": "Lähmung • Paralysie",
+    "lv": "Lämung",
     "level": "B2"
   },
   {
     "de": "Laie",
     "de_article": "der",
     "de_plural": "die Laien",
-    "lv": "Laie • Amateur",
+    "lv": "Laien • Amateur",
     "level": "B2"
   },
   {
@@ -18279,7 +18278,7 @@ const B2_WORDS = [
   {
     "de": "Länderkunde",
     "de_article": "die",
-    "lv": "Landeskonn",
+    "lv": "regional Geografie",
     "level": "B2"
   },
   {
@@ -18310,7 +18309,7 @@ const B2_WORDS = [
   },
   {
     "de": "länglich",
-    "lv": "länglech",
+    "lv": "längelzeg",
     "level": "B2"
   },
   {
@@ -18325,7 +18324,7 @@ const B2_WORDS = [
   },
   {
     "de": "lauern",
-    "lv": "lauren • oppassen",
+    "lv": "laueren",
     "level": "B2"
   },
   {
@@ -18339,14 +18338,14 @@ const B2_WORDS = [
     "de": "Laufmasche",
     "de_article": "die",
     "de_plural": "die Laufmaschen",
-    "lv": "Laufmasch",
+    "lv": "Rëtsch • Leeder",
     "level": "B2"
   },
   {
     "de": "Laufsteg",
     "de_article": "der",
     "de_plural": "die Laufstege",
-    "lv": "Laufsteg",
+    "lv": "Catwalk",
     "level": "B2"
   },
   {
@@ -18396,14 +18395,14 @@ const B2_WORDS = [
   },
   {
     "de": "leiblich",
-    "lv": "leiblech",
+    "lv": "kierperlech • biologesch",
     "level": "B2"
   },
   {
     "de": "Leibwächter",
     "de_article": "der",
     "de_plural": "die Leibwächter",
-    "lv": "Bodyguard • Leibwiechter",
+    "lv": "Bodyguard",
     "level": "B2"
   },
   {
@@ -18441,9 +18440,9 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "Leiden • Krankheet",
       "explanation": [
-        "Haaptiddi: das Leiden ass e sächlecht Nomen, dat op zwou Manéieren benotzt gëtt: an der Bedeitung vu Leed (das Leiden der Menschen) an an der Bedeitung vun enger laanger, dacks chronescher Krankheet (ein schweres Leiden). De Plural ass die Leiden.",
+        "Haaptiddi: das Leiden ass e sächlechen Nomen, deen op zwou Manéiere benotzt gëtt: an der Bedeitung vu Leed (das Leiden der Menschen) an an der Bedeitung vun enger laanger, dacks chronescher Krankheet (ein schweres Leiden). De Plural ass die Leiden.",
         "D'Wuert ass d'Substantivéierung vum Verb leiden (leiden). Typesch Kombinatiounen: ein chronisches Leiden, ein altes Leiden, nach langem, schwerem Leiden (an Doudesannoncen).",
-        "Am Verglach mam gängege Wuert Krankheit betount Leiden d'Dauer an d'Schwéierkeet vun der Krankheet."
+        "Am Verglach mam gängege Wuert Krankheit betount Leiden, wéi laang a wéi schwéier d'Krankheet ass."
       ],
       "examples": [
         {
@@ -18631,7 +18630,7 @@ const B2_WORDS = [
   },
   {
     "de": "leidlich",
-    "lv": "leidlech • passabel",
+    "lv": "passabel • akzeptabel",
     "level": "B2"
   },
   {
@@ -18695,34 +18694,34 @@ const B2_WORDS = [
     "de": "Liebesaffäre",
     "de_article": "die",
     "de_plural": "die Liebesaffären",
-    "lv": "Léiftaffär",
+    "lv": "Affär",
     "level": "B2"
   },
   {
     "de": "liebkosen",
-    "lv": "strécheln",
+    "lv": "heemelen",
     "level": "B2"
   },
   {
     "de": "liederlich",
-    "lv": "liddereg • schlampeg",
+    "lv": "noléisseg",
     "level": "B2"
   },
   {
     "de": "lindern",
-    "lv": "linderen",
+    "lv": "erliichteren",
     "level": "B2"
   },
   {
     "de": "lispeln",
-    "lv": "lispelen",
+    "lv": "mat der Zong stoussen",
     "level": "B2"
   },
   {
     "de": "List",
     "de_article": "die",
     "de_plural": "die Listen",
-    "lv": "List • Schlauheet",
+    "lv": "Trick • Schlauheet",
     "level": "B2"
   },
   {
@@ -18734,7 +18733,7 @@ const B2_WORDS = [
     "de": "Litfaßsäule",
     "de_article": "die",
     "de_plural": "die Litfaßsäulen",
-    "lv": "Plakatsail",
+    "lv": "Litfasssail",
     "level": "B2"
   },
   {
@@ -18775,14 +18774,14 @@ const B2_WORDS = [
     "de": "Losung",
     "de_article": "die",
     "de_plural": "die Losungen",
-    "lv": "Parole • Slogan",
+    "lv": "Parol • Slogan",
     "level": "B2"
   },
   {
     "de": "Löwenmähne",
     "de_article": "die",
     "de_plural": "die Löwenmähnen",
-    "lv": "Léiwemähn",
+    "lv": "Kamp vum Léiw",
     "level": "B2"
   },
   {
@@ -18820,7 +18819,7 @@ const B2_WORDS = [
   {
     "de": "Luftfahrt",
     "de_article": "die",
-    "lv": "Loftfaart",
+    "lv": "Aviatioun",
     "level": "B2"
   },
   {
@@ -18854,7 +18853,7 @@ const B2_WORDS = [
     "de": "Lustspiel",
     "de_article": "das",
     "de_plural": "die Lustspiele",
-    "lv": "Komedie • Lustspill",
+    "lv": "Comedie • Koméidisstéck",
     "level": "B2"
   },
   {
@@ -18879,7 +18878,7 @@ const B2_WORDS = [
     "de": "Magensäure",
     "de_article": "die",
     "de_plural": "die Magensäuren",
-    "lv": "Mosäier",
+    "lv": "Mosaier",
     "level": "B2"
   },
   {
@@ -18900,7 +18899,7 @@ const B2_WORDS = [
     "de": "Mähdrescher",
     "de_article": "der",
     "de_plural": "die Mähdrescher",
-    "lv": "Mähdrescher",
+    "lv": "Mädrescher",
     "level": "B2"
   },
   {
@@ -18912,13 +18911,13 @@ const B2_WORDS = [
   },
   {
     "de": "mahnen",
-    "lv": "ermanen • mahnen",
+    "lv": "erënneren",
     "level": "B2"
   },
   {
     "de": "Mahnschreiben",
     "de_article": "das",
-    "lv": "Mahnung",
+    "lv": "Rappel",
     "level": "B2"
   },
   {
@@ -18944,7 +18943,7 @@ const B2_WORDS = [
     "de": "Marine",
     "de_article": "die",
     "de_plural": "die Marinen",
-    "lv": "Marine",
+    "lv": "Marinn",
     "level": "B2"
   },
   {
@@ -18965,14 +18964,14 @@ const B2_WORDS = [
     "de": "Marktlücke",
     "de_article": "die",
     "de_plural": "die Marktlücken",
-    "lv": "Maartlück",
+    "lv": "Nisch",
     "level": "B2"
   },
   {
     "de": "Marssonde",
     "de_article": "die",
     "de_plural": "die Marssonden",
-    "lv": "Marssond",
+    "lv": "Marssonde",
     "level": "B2"
   },
   {
@@ -18998,7 +18997,7 @@ const B2_WORDS = [
     "de": "Maskenbildner",
     "de_article": "der",
     "de_plural": "die Maskenbildner",
-    "lv": "Maskebildner",
+    "lv": "Maquilleur",
     "level": "B2"
   },
   {
@@ -19016,7 +19015,7 @@ const B2_WORDS = [
   },
   {
     "de": "maßlos",
-    "lv": "moosslos • onendlech",
+    "lv": "onmoosseg • onendlech",
     "level": "B2"
   },
   {
@@ -19089,12 +19088,12 @@ const B2_WORDS = [
   },
   {
     "de": "merklich",
-    "lv": "merklech",
+    "lv": "siichtbar",
     "level": "B2"
   },
   {
     "de": "meutern",
-    "lv": "meuteren • rebelléieren",
+    "lv": "rebelléieren • revoltéieren",
     "level": "B2"
   },
   {
@@ -19107,7 +19106,7 @@ const B2_WORDS = [
   {
     "de": "Miederwaren",
     "de_article": "die",
-    "lv": "Ënnerwäsch • Lingerie",
+    "lv": "Gainen • Soutienen",
     "level": "B2"
   },
   {
@@ -19133,7 +19132,7 @@ const B2_WORDS = [
   },
   {
     "de": "mildern",
-    "lv": "mëllen • linderen",
+    "lv": "berouegen • ofschwächen",
     "level": "B2"
   },
   {
@@ -19156,7 +19155,7 @@ const B2_WORDS = [
   },
   {
     "de": "militärfrei",
-    "lv": "militärfräi",
+    "lv": "vum Militärdéngscht befreit",
     "level": "B2"
   },
   {
@@ -19168,7 +19167,7 @@ const B2_WORDS = [
     "de": "Minderung",
     "de_article": "die",
     "de_plural": "die Minderungen",
-    "lv": "Ofhuelung • Reduktioun",
+    "lv": "Réckgang • Reduktioun",
     "level": "B2"
   },
   {
@@ -19183,7 +19182,7 @@ const B2_WORDS = [
   },
   {
     "de": "missbilligen",
-    "lv": "mëssbëllegen",
+    "lv": "net averstane sinn",
     "level": "B2"
   },
   {
@@ -19254,7 +19253,7 @@ const B2_WORDS = [
     "de": "Moment",
     "de_article": "das",
     "de_plural": "die Momente",
-    "lv": "Moment • Facteur",
+    "lv": "entscheedende Facteur",
     "level": "B2"
   },
   {
@@ -19279,23 +19278,23 @@ const B2_WORDS = [
   },
   {
     "de": "mulmig",
-    "lv": "mulmeg • onwuel",
+    "lv": "onwuel • onroueg",
     "level": "B2"
   },
   {
     "de": "münden",
-    "lv": "mënnen • ausmënnen",
+    "lv": "lafen an",
     "level": "B2"
   },
   {
     "de": "Muße",
     "de_article": "die",
-    "lv": "Musse • Fräizäit",
+    "lv": "Fräizäit",
     "level": "B2"
   },
   {
     "de": "müßig",
-    "lv": "onnëtz • ledeg",
+    "lv": "ouni Beschäftegung • onnëtz",
     "level": "B2"
   },
   {
@@ -19335,7 +19334,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "Nodrock • Betounung",
       "explanation": [
-        "Haaptiddi: der Nachdruck ass e männlecht Nomen. Seng Haaptbedeitung: den Nodrock, d'Insistenz, d'Betounung, mat där een eppes seet oder mécht: mit Nachdruck (mat Nodrock), Nachdruck auf etwas legen (op eppes de Schwéierpunkt leeën).",
+        "Haaptiddi: der Nachdruck ass e männlechen Nomen. Seng Haaptbedeitung: den Nodrock, d'Betounung, mat där een eppes seet oder mécht: mit Nachdruck (mat Nodrock), Nachdruck auf etwas legen (op eppes de Schwéierpunkt leeën).",
         "An dëser Bedeitung gëtt et am Singulier benotzt: der Nachdruck, des Nachdrucks. Zweet Bedeitung — an der Dréckerei en Nodrock, eng Reproduktioun; dann ass de Plural die Nachdrucke. Op Publikatioune gesäit een dacks: Nachdruck verboten!"
       ],
       "examples": [
@@ -19369,13 +19368,13 @@ const B2_WORDS = [
         },
         {
           "word": "nachdrücklich",
-          "meaning": "nodrécklech",
-          "example": "Er bat nachdrücklich um Hilfe. – Hien huet nodrécklech ëm Hëllef gebieden."
+          "meaning": "energesch",
+          "example": "Er bat nachdrücklich um Hilfe. – Hien huet energesch ëm Hëllef gebieden."
         }
       ],
       "tip": [
         "Behal zwou fest Kombinatiounen: mit Nachdruck an Nachdruck verleihen.",
-        "Dat verwandt Adjektiv nachdrücklich heescht nodrécklech, energesch."
+        "Dat verwandt Adjektiv nachdrücklich heescht energesch, mat Nodrock."
       ],
       "important": [
         "An dëser Bedeitung gëtt Nachdruck am Singulier benotzt; de Plural die Nachdrucke bezitt sech op Nodréck vu Bicher.",
@@ -19476,7 +19475,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "nodrécklech"
+                "energesch"
               ]
             }
           }
@@ -19507,7 +19506,7 @@ const B2_WORDS = [
   },
   {
     "de": "nachdrücklich",
-    "lv": "nodrécklech",
+    "lv": "energesch • mat Nodrock",
     "level": "B2"
   },
   {
@@ -19517,32 +19516,32 @@ const B2_WORDS = [
   },
   {
     "de": "nachgiebig",
-    "lv": "nogiebeg",
+    "lv": "konziliant",
     "level": "B2"
   },
   {
     "de": "Nachlass",
     "de_article": "der",
     "de_plural": "die Nachlasse",
-    "lv": "Nolooss • Ierfschaft",
+    "lv": "Ierfschaft",
     "level": "B2"
   },
   {
     "de": "Nachruf",
     "de_article": "der",
     "de_plural": "die Nachrufe",
-    "lv": "Nekrolog • Nachruf",
+    "lv": "Noruff",
     "level": "B2"
   },
   {
     "de": "Nachsicht",
     "de_article": "die",
-    "lv": "Nosiicht • Toleranz",
+    "lv": "Toleranz • Versteesdemech",
     "level": "B2"
   },
   {
     "de": "nachsitzen",
-    "lv": "nositzen",
+    "lv": "Retenue hunn",
     "level": "B2"
   },
   {
@@ -19597,7 +19596,7 @@ const B2_WORDS = [
         "Am Géigesaz zu später weist nachträglich, datt eppes eigentlech virdru misst geschéien."
       ],
       "important": [
-        "nachträglich bezitt sech op dat, wat no enger schonn eriwwerer Saach geschitt, net op iergendeen Zäitpunkt an der Zukunft.",
+        "nachträglich bezitt sech op dat, wat no enger scho vergaangener Saach geschitt, net op iergendeen Zäitpunkt an der Zukunft.",
         "D'Adjektiv gëtt deklinéiert: nachträglicher, nachträgliche, nachträgliches."
       ],
       "sectionAccents": {
@@ -19733,7 +19732,7 @@ const B2_WORDS = [
     "de": "Nachweis",
     "de_article": "der",
     "de_plural": "die Nachweise",
-    "lv": "Nowäis • Beweis",
+    "lv": "Beweis",
     "level": "B2"
   },
   {
@@ -19752,14 +19751,14 @@ const B2_WORDS = [
   },
   {
     "de": "namens",
-    "lv": "mam Numm",
+    "lv": "am Numm vun",
     "level": "B2"
   },
   {
     "de": "Namensvetter",
     "de_article": "der",
     "de_plural": "die Namensvettern",
-    "lv": "Nummevetter",
+    "lv": "Persoun mam selwechten Numm",
     "level": "B2"
   },
   {
@@ -19773,7 +19772,7 @@ const B2_WORDS = [
     "de": "Teilnarkose",
     "de_article": "die",
     "de_plural": "die Teilnarkosen",
-    "lv": "Deelnarkos",
+    "lv": "Lokalnarkos",
     "level": "B2"
   },
   {
@@ -19793,7 +19792,7 @@ const B2_WORDS = [
     "de": "Nebelschwaden",
     "de_article": "der",
     "de_plural": "die Nebelschwaden",
-    "lv": "Niwwelschwaden",
+    "lv": "décken Niwwel",
     "level": "B2"
   },
   {
@@ -19820,7 +19819,7 @@ const B2_WORDS = [
   {
     "de": "Nesselfieber",
     "de_article": "das",
-    "lv": "Nesselfiewer",
+    "lv": "Urticaire",
     "level": "B2"
   },
   {
@@ -19832,14 +19831,14 @@ const B2_WORDS = [
   },
   {
     "de": "neuerdings",
-    "lv": "zënter kuerzem • nei",
+    "lv": "neierdéngs • erëm",
     "level": "B2"
   },
   {
     "de": "Neuerer",
     "de_article": "der",
     "de_plural": "die Neuerer",
-    "lv": "Neierer • Innovateur",
+    "lv": "Innovateur",
     "level": "B2"
   },
   {
@@ -19867,12 +19866,12 @@ const B2_WORDS = [
     "de": "Nichtbeachtung",
     "de_article": "die",
     "de_plural": "die Nichtbeachtungen",
-    "lv": "Net-Beuechtung",
+    "lv": "Mëssuechtung",
     "level": "B2"
   },
   {
     "de": "nichtig",
-    "lv": "nichteg • ongülteg",
+    "lv": "ongülteg • onwichteg",
     "level": "B2"
   },
   {
@@ -19937,7 +19936,7 @@ const B2_WORDS = [
     "de": "Nutzeffekt",
     "de_article": "der",
     "de_plural": "die Nutzeffekte",
-    "lv": "Notzeffekt",
+    "lv": "Rendement • Effizienz",
     "level": "B2"
   },
   {
@@ -19969,14 +19968,14 @@ const B2_WORDS = [
   {
     "de": "Obhut",
     "de_article": "die",
-    "lv": "Obhut • Schutz",
+    "lv": "Schutz • Gard",
     "level": "B2"
   },
   {
     "de": "Oboe",
     "de_article": "die",
     "de_plural": "die Oboen",
-    "lv": "Oboe",
+    "lv": "Hautbois",
     "level": "B2"
   },
   {
@@ -19994,12 +19993,12 @@ const B2_WORDS = [
     "de": "Offenbarung",
     "de_article": "die",
     "de_plural": "die Offenbarungen",
-    "lv": "Offenbarung",
+    "lv": "Revelatioun",
     "level": "B2"
   },
   {
     "de": "offenherzig",
-    "lv": "offenhäerzeg",
+    "lv": "offen • éierlech",
     "level": "B2"
   },
   {
@@ -20013,7 +20012,7 @@ const B2_WORDS = [
     "de": "Ökosystem",
     "de_article": "das",
     "de_plural": "die Ökosysteme",
-    "lv": "Ökosystem",
+    "lv": "Ekosystem",
     "level": "B2"
   },
   {
@@ -20120,7 +20119,7 @@ const B2_WORDS = [
   },
   {
     "de": "orten",
-    "lv": "orten • lokaliséieren",
+    "lv": "lokaliséieren",
     "level": "B2"
   },
   {
@@ -20138,7 +20137,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech paren",
       "explanation": [
-        "Haaptiddi: sich paaren heescht sech paren — bei Déieren, déi sech fortplanzen. Mat mit + Dativ gëtt de Partner genannt: Der Löwe paart sich mit der Löwin. Am iwwerdroene Sënn verbannen sech zwou Eegenschaften oder Saachen: Mut paart sich mit Klugheit.",
+        "Haaptiddi: sich paaren heescht sech paren — bei Déieren, déi sech reproduzéieren. Mat mit + Dativ gëtt de Partner genannt: Der Löwe paart sich mit der Löwin. Am iwwerdroene Sënn verbanne sech zwou Eegenschaften oder Saachen: Mut paart sich mit Klugheit.",
         "Formen: paart sich, paarte sich, hat sich gepaart. Ouni sich ass paaren transitiv: Züchter paaren zwei Tiere — d'Ziichter paren zwee Déieren."
       ],
       "examples": [
@@ -20152,7 +20151,7 @@ const B2_WORDS = [
         },
         {
           "de": "Bei ihm paart sich Mut mit Klugheit.",
-          "lv": "Bei him verbënnt sech de Courage mat der Klugheet."
+          "lv": "Bei him verbënnt sech de Courage mat der Intelligenz."
         },
         {
           "de": "Hier paart sich Tradition mit Moderne.",
@@ -20168,16 +20167,16 @@ const B2_WORDS = [
         {
           "word": "verbinden",
           "meaning": "verbannen",
-          "example": "Das Hotel verbindet Komfort mit Natur. – Den Hotel verbënnt Komfort mat Natur."
+          "example": "Das Hotel verbindet Komfort mit Natur. – Den Hotel verbënnt Confort mat Natur."
         },
         {
           "word": "sich vereinigen",
-          "meaning": "sech vereenegen",
-          "example": "Die Gruppen vereinigen sich. – D'Gruppe vereenege sech."
+          "meaning": "sech vereenen",
+          "example": "Die Gruppen vereinigen sich. – D'Gruppe vereene sech."
         }
       ],
       "tip": [
-        "Fir den iwwerdroene Sënn behal dat fäerdegt Paar: Mut paart sich mit Klugheit.",
+        "Fir den iwwerdroene Sënn behal dat fäerdegt Puer: Mut paart sich mit Klugheit.",
         "Gëff de Partner mat mit + Dativ un: mit dem Männchen, mit der Tradition."
       ],
       "important": [
@@ -20195,8 +20194,7 @@ const B2_WORDS = [
           ],
           "purple": [
             "paren",
-            "verbannen",
-            "verbannen"
+            "verbanne"
           ]
         },
         "examples": [
@@ -20282,7 +20280,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "vereenegen"
+                "vereenen"
               ]
             }
           }
@@ -20346,14 +20344,14 @@ const B2_WORDS = [
     "de": "Parole",
     "de_article": "die",
     "de_plural": "die Parolen",
-    "lv": "Parole • Slogan",
+    "lv": "Parol • Slogan",
     "level": "B2"
   },
   {
     "de": "Parteibuch",
     "de_article": "das",
     "de_plural": "die Parteibücher",
-    "lv": "Parteibuch",
+    "lv": "Memberskaart vun der Partei",
     "level": "B2"
   },
   {
@@ -20363,7 +20361,7 @@ const B2_WORDS = [
   },
   {
     "de": "parteilich",
-    "lv": "parteilech",
+    "lv": "parteiesch",
     "level": "B2"
   },
   {
@@ -20410,7 +20408,7 @@ const B2_WORDS = [
     "de": "Pegel",
     "de_article": "der",
     "de_plural": "die Pegel",
-    "lv": "Waasserstand • Pegel",
+    "lv": "Waasserstand • Peegel",
     "level": "B2"
   },
   {
@@ -20443,12 +20441,12 @@ const B2_WORDS = [
     "de": "Pfahlbau",
     "de_article": "der",
     "de_plural": "die Pfahlbauten",
-    "lv": "Pällbau",
+    "lv": "Haus op Péil",
     "level": "B2"
   },
   {
     "de": "pfänden",
-    "lv": "pänden",
+    "lv": "saiséieren",
     "level": "B2"
   },
   {
@@ -20462,7 +20460,7 @@ const B2_WORDS = [
     "de": "Pflichtbesuch",
     "de_article": "der",
     "de_plural": "die Pflichtbesuche",
-    "lv": "Pflichtbesuch",
+    "lv": "Héiflechkeetsvisitt",
     "level": "B2"
   },
   {
@@ -20514,7 +20512,7 @@ const B2_WORDS = [
     "de": "Pilotsendung",
     "de_article": "die",
     "de_plural": "die Pilotsendungen",
-    "lv": "Pilotsendung",
+    "lv": "Pilotemissioun",
     "level": "B2"
   },
   {
@@ -20560,19 +20558,19 @@ const B2_WORDS = [
     "de": "Posse",
     "de_article": "die",
     "de_plural": "die Possen",
-    "lv": "Posse • Farce",
+    "lv": "Farce",
     "level": "B2"
   },
   {
     "de": "Possen",
     "de_article": "der",
     "de_plural": "die Possen",
-    "lv": "Possen • Farce",
+    "lv": "Spiicht",
     "level": "B2"
   },
   {
     "de": "postlagernd",
-    "lv": "postlagernd",
+    "lv": "op der Post ofzehuelen",
     "level": "B2"
   },
   {
@@ -20685,17 +20683,17 @@ const B2_WORDS = [
   },
   {
     "de": "quellen",
-    "lv": "quellen • erauslafen",
+    "lv": "erauslafen • schwëllen",
     "level": "B2"
   },
   {
     "de": "querüber",
-    "lv": "vis-à-vis • iwwerzwech",
+    "lv": "vis-à-vis",
     "level": "B2"
   },
   {
     "de": "quittieren",
-    "lv": "quittéieren",
+    "lv": "acquittéieren",
     "level": "B2"
   },
   {
@@ -20751,7 +20749,7 @@ const B2_WORDS = [
   },
   {
     "de": "rau",
-    "lv": "rau • growweleg",
+    "lv": "rau • hees",
     "level": "B2"
   },
   {
@@ -20771,7 +20769,7 @@ const B2_WORDS = [
     "de": "Rauminhalt",
     "de_article": "der",
     "de_plural": "die Rauminhalte",
-    "lv": "Volume • Rauminhalt",
+    "lv": "Volume",
     "level": "B2"
   },
   {
@@ -20828,7 +20826,7 @@ const B2_WORDS = [
   },
   {
     "de": "redselig",
-    "lv": "gespréicheg • schwätzeg",
+    "lv": "gespréicheg",
     "level": "B2"
   },
   {
@@ -20845,14 +20843,14 @@ const B2_WORDS = [
   },
   {
     "de": "regellos",
-    "lv": "ouni Regelen",
+    "lv": "onuerdentlech • ouni Reegelen",
     "level": "B2"
   },
   {
     "de": "Regelverstoß",
     "de_article": "der",
     "de_plural": "die Regelverstöße",
-    "lv": "Verstouss géint d'Regelen",
+    "lv": "Verstouss géint d'Reegelen",
     "level": "B2"
   },
   {
@@ -20873,12 +20871,12 @@ const B2_WORDS = [
     "de": "Regung",
     "de_article": "die",
     "de_plural": "die Regungen",
-    "lv": "Beweegung • Gefillsregung",
+    "lv": "Beweegung • Emotioun",
     "level": "B2"
   },
   {
     "de": "regungslos",
-    "lv": "beweegungslos",
+    "lv": "onbeweeglech",
     "level": "B2"
   },
   {
@@ -20904,7 +20902,7 @@ const B2_WORDS = [
   },
   {
     "de": "reizbar",
-    "lv": "reizbar",
+    "lv": "liicht gereizt",
     "level": "B2"
   },
   {
@@ -20940,7 +20938,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech revanchéieren",
       "explanation": [
-        "Haaptiddi: sich revanchieren heescht op eng Handlung vun engem mat enger ähnlecher Handlung äntweren. Meeschtens ass dat positiv — sech fir eng Frëndlechkeet (eng Invitatioun, e Kaddo) revanchéieren —, mee et kann och heeschen, sech fir en Onrecht rächen. Aussprooch: [revɑ̃ˈʃiːrən], ch wéi am Franséischen — genee wéi am lëtzebuergesche „sech revanchéieren“.",
+        "Haaptiddi: sich revanchieren heescht op eng Handlung vun engem mat enger änlecher Handlung äntweren. Meeschtens ass dat positiv — sech fir eng Frëndlechkeet (eng Invitatioun, e Kaddo) revanchéieren —, mee et kann och heeschen, sech fir en Onrecht rächen. Aussprooch: [revɑ̃ˈʃiːrən], ch wéi am Franséischen — genee wéi am lëtzebuergesche „sech revanchéieren“.",
         "D'Persoun, bei där ee sech revanchéiert, gëtt mat bei + Dativ uginn, dat, fir wat, mat für + Akkusativ, an d'Mëttel mat mit + Dativ: sich bei jemandem für etwas mit etwas revanchieren. Formen: revanchiert sich, revanchierte sich, hat sich revanchiert."
       ],
       "examples": [
@@ -20958,7 +20956,7 @@ const B2_WORDS = [
         },
         {
           "de": "Dafür werde ich mich noch revanchieren!",
-          "lv": "Dat zuele ech dir nach zréck!"
+          "lv": "Dat bezuelen ech dir nach zeréck!"
         }
       ],
       "comparison": [
@@ -20974,8 +20972,8 @@ const B2_WORDS = [
         },
         {
           "word": "vergelten",
-          "meaning": "vergelen, zréckbezuelen",
-          "example": "Man soll Gutes mit Gutem vergelten. – Gutt soll ee mat Guddem vergelen."
+          "meaning": "zeréckbezuelen",
+          "example": "Man soll Gutes mit Gutem vergelten. – Gutt soll ee mat Guddem zeréckbezuelen."
         }
       ],
       "tip": [
@@ -20983,7 +20981,7 @@ const B2_WORDS = [
         "De Kontext entscheet: wann et ëm Merci soe geet, ass d'Wuert positiv; am Sport oder bei Konflikter dréckt et d'Revanche aus."
       ],
       "important": [
-        "revanchieren heescht net ëmmer béiswëlleg Revanche; am Alldag gëtt een dacks eppes Guddes zréck.",
+        "revanchieren heescht net ëmmer béiswëlleg Revanche; am Alldag gëtt een dacks eppes Guddes zeréck.",
         "No bei kënnt den Dativ: bei dir, bei den Gästen; no für den Akkusativ."
       ],
       "sectionAccents": {
@@ -21045,7 +21043,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "zréck"
+                "zeréck"
               ]
             }
           }
@@ -21083,7 +21081,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "vergelen"
+                "zeréckbezuelen"
               ]
             }
           }
@@ -21107,7 +21105,7 @@ const B2_WORDS = [
     "de": "Richtfest",
     "de_article": "das",
     "de_plural": "die Richtfeste",
-    "lv": "Richtfest",
+    "lv": "Straussfeier",
     "level": "B2"
   },
   {
@@ -21121,7 +21119,7 @@ const B2_WORDS = [
     "de": "Ringelnatter",
     "de_article": "die",
     "de_plural": "die Ringelnattern",
-    "lv": "Ringelnatter",
+    "lv": "Réngelnatter",
     "level": "B2"
   },
   {
@@ -21171,7 +21169,7 @@ const B2_WORDS = [
     "de": "Rücktritt",
     "de_article": "der",
     "de_plural": "die Rücktritte",
-    "lv": "Démissioun • Récktrëtt",
+    "lv": "Demissioun • Récktrëtt",
     "level": "B2"
   },
   {
@@ -21183,7 +21181,7 @@ const B2_WORDS = [
   },
   {
     "de": "rühmen",
-    "lv": "luewen • rühmen",
+    "lv": "luewen • bretzen",
     "level": "B2"
   },
   {
@@ -21193,7 +21191,7 @@ const B2_WORDS = [
   },
   {
     "de": "runzeln",
-    "lv": "rimpelen",
+    "lv": "rompelen • fronzen",
     "level": "B2"
   },
   {
@@ -21214,19 +21212,19 @@ const B2_WORDS = [
     "de": "Sachkenntnis",
     "de_article": "die",
     "de_plural": "die Sachkenntnisse",
-    "lv": "Sachkenntnis • Kompetenz",
+    "lv": "Kompetenz",
     "level": "B2"
   },
   {
     "de": "sachkundig",
-    "lv": "sachkënneg • kompetent",
+    "lv": "kompetent • erfueren",
     "level": "B2"
   },
   {
     "de": "Sachlage",
     "de_article": "die",
     "de_plural": "die Sachlagen",
-    "lv": "Sachlag • Situatioun",
+    "lv": "Situatioun",
     "level": "B2"
   },
   {
@@ -21238,7 +21236,7 @@ const B2_WORDS = [
     "de": "Sägewerk",
     "de_article": "das",
     "de_plural": "die Sägewerke",
-    "lv": "Seeëmillen",
+    "lv": "Seeërei",
     "level": "B2"
   },
   {
@@ -21281,7 +21279,7 @@ const B2_WORDS = [
   },
   {
     "de": "sättigen",
-    "lv": "sat maachen • sättegen",
+    "lv": "sat maachen • siedegen",
     "level": "B2"
   },
   {
@@ -21293,7 +21291,7 @@ const B2_WORDS = [
   },
   {
     "de": "sausen",
-    "lv": "sausen • rasen",
+    "lv": "sausen • päifen",
     "level": "B2"
   },
   {
@@ -21344,7 +21342,7 @@ const B2_WORDS = [
   },
   {
     "de": "schalldicht",
-    "lv": "schallisoléiert",
+    "lv": "schalldicht",
     "level": "B2"
   },
   {
@@ -21366,14 +21364,14 @@ const B2_WORDS = [
   },
   {
     "de": "schaudern",
-    "lv": "schauderen • zidderen",
+    "lv": "schudderen • zidderen",
     "level": "B2"
   },
   {
     "de": "Schauplatz",
     "de_article": "der",
     "de_plural": "die Schauplätze",
-    "lv": "Schauplaz",
+    "lv": "Plaz vum Geschéien",
     "level": "B2"
   },
   {
@@ -21392,14 +21390,14 @@ const B2_WORDS = [
     "de": "Scheidewand",
     "de_article": "die",
     "de_plural": "die Scheidewände",
-    "lv": "Trennwand • Scheedewand",
+    "lv": "Trennwand",
     "level": "B2"
   },
   {
     "de": "Scheitel",
     "de_article": "der",
     "de_plural": "die Scheitel",
-    "lv": "Scheedel • Kappspëtzt",
+    "lv": "Scheet • Kappspëtzt",
     "level": "B2"
   },
   {
@@ -21409,12 +21407,12 @@ const B2_WORDS = [
   },
   {
     "de": "schelmisch",
-    "lv": "schelmesch",
+    "lv": "schellemzeg",
     "level": "B2"
   },
   {
     "de": "schelten",
-    "lv": "ausschennen",
+    "lv": "vernennen",
     "level": "B2"
   },
   {
@@ -21428,7 +21426,7 @@ const B2_WORDS = [
       "explanation": [
         "Haaptiddi: an dëser Bedeitung ass sich scheren um e familiären Ausdrock, deen heescht sech ëm eppes këmmeren, mee bal nëmmen an der Negatioun oder an der Fro: Er schert sich nicht um die Regeln — hie këmmert sech net ëm d'Reegelen, se sinn him egal.",
         "Formen: schert sich, scherte sich, hat sich geschert. Mat um + Akkusativ gëtt genannt, ëm wat ee sech këmmert. Rhetoresch Fro: Was schert mich das? — wat geet mech dat un?",
-        "De grobe Imperativ Scher dich weg! heescht maach, datt s du fortkënns! Ouni d'Reflexivpronomen sich heescht d'Verb scheren schéieren (Schafe scheren)."
+        "De grobe Imperativ Scher dich weg! heescht maach, datt s du fortkënns! Ouni de Reflexivpronome sich heescht d'Verb scheren schieren (Schafe scheren)."
       ],
       "examples": [
         {
@@ -21437,7 +21435,7 @@ const B2_WORDS = [
         },
         {
           "de": "Was schert mich das Gerede der anderen?",
-          "lv": "Wat gi mech d'Gerüchter vun deenen aneren un?"
+          "lv": "Wat geet mech d'Gerieds vun deenen aneren un?"
         },
         {
           "de": "Sie schert sich wenig um ihre Gesundheit.",
@@ -21461,16 +21459,16 @@ const B2_WORDS = [
         },
         {
           "word": "scheren",
-          "meaning": "schéieren",
-          "example": "Der Bauer schert die Schafe. – De Bauer schéiert d'Schof."
+          "meaning": "schieren",
+          "example": "Der Bauer schert die Schafe. – De Bauer schiert d'Schof."
         }
       ],
       "tip": [
-        "An der Ëmgangssprooch héiert een sich scheren um typesch mat nicht: Er schert sich nicht darum.",
+        "An der Ëmgangssprooch héiert ee sich scheren um typesch mat nicht: Er schert sich nicht darum.",
         "Fir neutral „sech këmmeren“ ze soen, wiel sich kümmern um + Akkusativ."
       ],
       "important": [
-        "sich scheren um gëtt meeschtens an der Negatioun benotzt; positiv klénkt et ongewéinlech.",
+        "sich scheren um gëtt meeschtens an der Negatioun benotzt; positiv kléngt et ongewéinlech.",
         "Scher dich weg! ass grob — benotz et net an engem héifleche Gespréich."
       ],
       "sectionAccents": {
@@ -21512,7 +21510,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "gi"
+                "geet"
               ]
             }
           },
@@ -21574,7 +21572,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "schéieren"
+                "schieren"
               ]
             }
           }
@@ -21613,14 +21611,14 @@ const B2_WORDS = [
     "de": "Schiebedach",
     "de_article": "das",
     "de_plural": "die Schiebedächer",
-    "lv": "Schiebedaach",
+    "lv": "Schibedaach",
     "level": "B2"
   },
   {
     "de": "Schieber",
     "de_article": "der",
     "de_plural": "die Schieber",
-    "lv": "Schieber • Riggel",
+    "lv": "Reedel • Spekulant",
     "level": "B2"
   },
   {
@@ -21645,7 +21643,7 @@ const B2_WORDS = [
   },
   {
     "de": "schillern",
-    "lv": "schilleren • glënzen",
+    "lv": "schimmeren • glänzen",
     "level": "B2"
   },
   {
@@ -21664,7 +21662,7 @@ const B2_WORDS = [
     "de": "Schlaganfall",
     "de_article": "der",
     "de_plural": "die Schlaganfälle",
-    "lv": "Schlaganfall • Attack",
+    "lv": "Hiereschlag • AVC",
     "level": "B2"
   },
   {
@@ -21702,7 +21700,7 @@ const B2_WORDS = [
     "de": "Schmach",
     "de_article": "die",
     "de_plural": null,
-    "lv": "Schimmt • Schmach",
+    "lv": "Schan",
     "level": "B2"
   },
   {
@@ -21726,12 +21724,12 @@ const B2_WORDS = [
   },
   {
     "de": "schmerzlich",
-    "lv": "schmäerzlech",
+    "lv": "wéi • traureg",
     "level": "B2"
   },
   {
     "de": "schmollen",
-    "lv": "schmollen • mucken",
+    "lv": "motzen",
     "level": "B2"
   },
   {
@@ -21754,7 +21752,7 @@ const B2_WORDS = [
   },
   {
     "de": "schöpferisch",
-    "lv": "kreativ • schëpferesch",
+    "lv": "kreativ",
     "level": "B2"
   },
   {
@@ -21766,24 +21764,24 @@ const B2_WORDS = [
   },
   {
     "de": "schreiten",
-    "lv": "schreiden",
+    "lv": "schrécken • marschéieren",
     "level": "B2"
   },
   {
     "de": "Bittschrift",
     "de_article": "die",
     "de_plural": "die Bittschriften",
-    "lv": "Petitioun • Bittschrëft",
+    "lv": "Petitioun",
     "level": "B2"
   },
   {
     "de": "schrill",
-    "lv": "schrill",
+    "lv": "jäizeg",
     "level": "B2"
   },
   {
     "de": "schroff",
-    "lv": "steil • schroff",
+    "lv": "géi • sec",
     "level": "B2"
   },
   {
@@ -21823,7 +21821,7 @@ const B2_WORDS = [
   },
   {
     "de": "schutzlos",
-    "lv": "schutzlos",
+    "lv": "ongeschützt",
     "level": "B2"
   },
   {
@@ -21877,12 +21875,12 @@ const B2_WORDS = [
     "de": "Schweinezucht",
     "de_article": "die",
     "de_plural": "die Schweinezuchten",
-    "lv": "Schwéngszucht",
+    "lv": "Schwéngszuucht",
     "level": "B2"
   },
   {
     "de": "schwelen",
-    "lv": "glousen • schwelen",
+    "lv": "glousen",
     "level": "B2"
   },
   {
@@ -21905,20 +21903,20 @@ const B2_WORDS = [
   },
   {
     "de": "schwinden",
-    "lv": "schwannen • verschwannen",
+    "lv": "noloossen • verschwannen",
     "level": "B2"
   },
   {
     "de": "Seenot",
     "de_article": "die",
-    "lv": "Seenout",
+    "lv": "Séinout",
     "level": "B2"
   },
   {
     "de": "Seemacht",
     "de_article": "die",
     "de_plural": "die Seemächte",
-    "lv": "Seemuecht",
+    "lv": "Séimuecht",
     "level": "B2"
   },
   {
@@ -21938,7 +21936,7 @@ const B2_WORDS = [
   {
     "de": "Sehkraft",
     "de_article": "die",
-    "lv": "Sehkraaft",
+    "lv": "Siicht",
     "level": "B2"
   },
   {
@@ -21957,8 +21955,8 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "Existenz",
       "explanation": [
-        "Haaptiddi: das Sein ass e sächlecht Nomen, dat vum Verb sein ofgeleet ass. An der Philosophie bezeechent et d'Sinn, d'Existenz — d'Tatsaach, datt eppes existéiert. De Géigendeel ass das Nichts oder das Nichtsein (d'Netsinn).",
-        "Et ass en Nomen ouni Plural (das Sein, des Seins). Berühmte Saz: Sein oder Nichtsein (dem Hamlet säi „Sinn oder net sinn“). D'Nomen Sein gëtt grouss geschriwwen."
+        "Haaptiddi: das Sein ass e sächlechen Nomen, dee vum Verb sein ofgeleet ass. An der Philosophie bezeechent et d'Sinn, d'Existenz — d'Tatsaach, datt eppes existéiert. De Géigendeel ass das Nichts oder das Nichtsein (d'Netsinn).",
+        "Et ass en Nomen ouni Plural (das Sein, des Seins). Berüümte Saz: Sein oder Nichtsein (dem Hamlet säi „Sinn oder net sinn“). Den Nome Sein gëtt grouss geschriwwen."
       ],
       "examples": [
         {
@@ -21981,7 +21979,7 @@ const B2_WORDS = [
       "comparison": [
         {
           "word": "das Dasein",
-          "meaning": "Existenz, Dasinn",
+          "meaning": "Existenz",
           "example": "Sein Dasein war schwer. – Seng Existenz war schwéier."
         },
         {
@@ -21996,12 +21994,12 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "D'Nomen Sein kënnt dacks an der Philosophie vir: das Sein und das Bewusstsein.",
+        "Den Nome Sein kënnt dacks an der Philosophie vir: das Sein und das Bewusstsein.",
         "Eppes anescht: de Possessiv sein (säin, seng), dee kleng geschriwwe gëtt."
       ],
       "important": [
         "Das Sein ass kee Wuert fir den Alldag; am Alldag seet een das Leben oder die Existenz.",
-        "Verwiessel d'Nomen das Sein net mam Verb sein (sinn) an och net mam Possessiv sein (säin, seng)."
+        "Verwiessel den Nomen das Sein net mam Verb sein (sinn) an och net mam Possessiv sein (säin, seng)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -22150,7 +22148,7 @@ const B2_WORDS = [
   },
   {
     "de": "selbstlos",
-    "lv": "selbstlos",
+    "lv": "altruistesch",
     "level": "B2"
   },
   {
@@ -22176,7 +22174,7 @@ const B2_WORDS = [
     "de": "Sensenblatt",
     "de_article": "das",
     "de_plural": "die Sensenblätter",
-    "lv": "Seessblat",
+    "lv": "Blat vun der Séissel",
     "level": "B2"
   },
   {
@@ -22201,7 +22199,7 @@ const B2_WORDS = [
     "de": "Seuchenherd",
     "de_article": "der",
     "de_plural": "die Seuchenherde",
-    "lv": "Seuchenhierd",
+    "lv": "Brennpunkt vun der Epidemie",
     "level": "B2"
   },
   {
@@ -22242,7 +22240,7 @@ const B2_WORDS = [
   },
   {
     "de": "sittlich",
-    "lv": "sittlech • moralesch",
+    "lv": "moralesch",
     "level": "B2"
   },
   {
@@ -22266,9 +22264,9 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "wann • souwäit",
       "explanation": [
-        "Haaptiddi: sofern ass eng ënneruerdnend Konjunktioun, déi eng Konditioun aleet: wann, viraus datt. Si dréckt aus, datt eppes nëmme gëllt oder geschitt, wann d'Konditioun erfëllt ass.",
+        "Haaptiddi: sofern ass eng ënneruerdnend Konjunktioun, déi eng Konditioun aleet: wann, virausgesat, datt. Si dréckt aus, datt eppes nëmme gëllt oder geschitt, wann d'Konditioun erfëllt ass.",
         "No sofern fänkt en Niewesaz un, an deem d'Verb um Enn steet: Ich komme, sofern ich Zeit habe. Den Niewesaz gëtt mat engem Komma ofgetrennt. Dës Konjunktioun ass e bësse méi formell wéi wenn a kënnt dacks a Kontrakter a Reglementer vir.",
-        "Een ka se och verkierzt benotzen: sofern möglich — wa méiglech."
+        "Ee ka se och verkierzt benotzen: sofern möglich — wa méiglech."
       ],
       "examples": [
         {
@@ -22281,7 +22279,7 @@ const B2_WORDS = [
         },
         {
           "de": "Wir fahren morgen, sofern das Wetter gut ist.",
-          "lv": "Mir fuere muer, viraus datt d'Wieder gutt ass."
+          "lv": "Mir fuere muer, virausgesat, datt d'Wieder gutt ass."
         },
         {
           "de": "Er hilft, sofern er kann.",
@@ -22315,7 +22313,7 @@ const B2_WORDS = [
       ],
       "important": [
         "No sofern steet d'Verb um Enn vum Niewesaz, net op der zweeter Plaz.",
-        "sofern ass net datselwecht wéi soweit (souwäit): soweit gëtt eng Mooss un, sofern eng Konditioun."
+        "sofern ass net dat selwecht wéi soweit (souwäit): soweit gëtt eng Mooss un, sofern eng Konditioun."
       ],
       "sectionAccents": {
         "explanation": {
@@ -22363,7 +22361,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "viraus datt"
+                "virausgesat, datt"
               ]
             }
           },
@@ -22477,7 +22475,7 @@ const B2_WORDS = [
     "de": "Sonde",
     "de_article": "die",
     "de_plural": "die Sonden",
-    "lv": "Sond",
+    "lv": "Sonde",
     "level": "B2"
   },
   {
@@ -22548,7 +22546,7 @@ const B2_WORDS = [
   },
   {
     "de": "spärlich",
-    "lv": "spärlech • knapp",
+    "lv": "knapp • dënn",
     "level": "B2"
   },
   {
@@ -22574,7 +22572,7 @@ const B2_WORDS = [
     "de": "Spielgerät",
     "de_article": "das",
     "de_plural": "die Spielgeräte",
-    "lv": "Spillgeschir",
+    "lv": "Spillgerät",
     "level": "B2"
   },
   {
@@ -22602,12 +22600,12 @@ const B2_WORDS = [
   },
   {
     "de": "spotten",
-    "lv": "spotten • sech lëschteg maachen",
+    "lv": "sech lëschteg maachen",
     "level": "B2"
   },
   {
     "de": "spöttisch",
-    "lv": "spöttesch",
+    "lv": "spëttesch",
     "level": "B2"
   },
   {
@@ -22619,15 +22617,15 @@ const B2_WORDS = [
   },
   {
     "de": "sprengen",
-    "lv": "sprengen • netzen",
+    "lv": "sprengen • nätzen",
     "level": "B2",
     "study": {
       "id": "b2-sprengen",
       "layout": "standardStudy",
-      "translation": "sprengen • netzen",
+      "translation": "sprengen • nätzen",
       "explanation": [
-        "Haaptiddi: sprengen ass en transitivt Verb mat e puer Bedeitungen. Déi éischt — sprengen, an d'Luucht jauen (eine Brücke sprengen), mat Kraaft opsprengen oder spalen (der Frost sprengt Felsen). Déi zweet — mat Waasser bespreien, befiichten (Wäsche sprengen) an netzen (den Rasen sprengen).",
-        "Formen: sprengt, sprengte, hat gesprengt. D'Wuerzel ass déiselwecht, mee d'Bedeitunge sinn ënnerschiddlech; de Kontext weist, ëm wat et geet. Am iwwerdroene Sënn: die Grenzen sprengen — d'Grenzen iwwerschreiden."
+        "Haaptiddi: sprengen ass en transitivt Verb mat e puer Bedeitungen. Déi éischt — sprengen, an d'Luucht joen (eine Brücke sprengen), mat Kraaft opsprengen oder splécken (der Frost sprengt Felsen). Déi zweet — mat Waasser besprëtzen, ufiichten (Wäsche sprengen) an nätzen (den Rasen sprengen).",
+        "Formen: sprengt, sprengte, hat gesprengt. D'Wuerzel ass déi selwecht, mee d'Bedeitunge sinn ënnerschiddlech; de Kontext weist, ëm wat et geet. Am iwwerdroene Sënn: die Grenzen sprengen — d'Grenzen iwwerschreiden."
       ],
       "examples": [
         {
@@ -22636,11 +22634,11 @@ const B2_WORDS = [
         },
         {
           "de": "Er sprengt jeden Abend den Rasen.",
-          "lv": "Hien netzt all Owend de Wues."
+          "lv": "Hien nätzt all Owend de Wues."
         },
         {
           "de": "Vor dem Bügeln sprengt sie die Wäsche mit Wasser.",
-          "lv": "Virum Strecken befiicht si d'Wäsch mat Waasser."
+          "lv": "Virum Strecken fiicht si d'Wäsch mat Waasser un."
         },
         {
           "de": "Der Frost sprengt die Felsen.",
@@ -22650,8 +22648,8 @@ const B2_WORDS = [
       "comparison": [
         {
           "word": "gießen",
-          "meaning": "netzen",
-          "example": "Ich gieße die Blumen. – Ech netzen d'Blummen."
+          "meaning": "nätzen",
+          "example": "Ich gieße die Blumen. – Ech nätzen d'Blummen."
         },
         {
           "word": "explodieren",
@@ -22665,12 +22663,12 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Am Gaart heescht den Rasen sprengen de Wues mam Schlauch oder mat engem Sprinkler netzen.",
-        "Mat Bombe, Brücke, Tür versteet een sprengen als an d'Luucht jauen oder mat Gewalt opbriechen."
+        "Am Gaart heescht den Rasen sprengen de Wues mam Schlauch oder mat enger Sprëtz nätzen.",
+        "Mat Bombe, Brücke, Tür versteet ee sprengen als an d'Luucht joen oder mat Gewalt opbriechen."
       ],
       "important": [
-        "Heefeg Kombinatioun: etwas in die Luft sprengen — eppes an d'Luucht jauen.",
-        "Den Objet entscheet iwwer d'Bedeitung: Brücke — sprengen, Rasen — netzen, Wäsche — befiichten."
+        "Heefeg Kombinatioun: etwas in die Luft sprengen — eppes an d'Luucht joen.",
+        "Den Objet entscheet iwwer d'Bedeitung: Brücke — sprengen, Rasen — nätzen, Wäsche — ufiichten."
       ],
       "sectionAccents": {
         "explanation": {
@@ -22682,9 +22680,9 @@ const B2_WORDS = [
           ],
           "purple": [
             "sprengen",
-            "an d'Luucht jauen",
-            "befiichten",
-            "netzen"
+            "an d'Luucht joen",
+            "ufiichten",
+            "nätzen"
           ]
         },
         "examples": [
@@ -22708,7 +22706,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "netzt"
+                "nätzt"
               ]
             }
           },
@@ -22720,7 +22718,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "befiicht"
+                "fiicht"
               ]
             }
           },
@@ -22746,7 +22744,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "netzen"
+                "nätzen"
               ]
             }
           },
@@ -22809,28 +22807,28 @@ const B2_WORDS = [
     "de": "Spross",
     "de_article": "der",
     "de_plural": "die Sprosse",
-    "lv": "Spross • Nokommen",
+    "lv": "Schoss • Nokommen",
     "level": "B2"
   },
   {
     "de": "Spruch",
     "de_article": "der",
     "de_plural": "die Sprüche",
-    "lv": "Spréchwuert • Urteel",
+    "lv": "Sproch • Urteel",
     "level": "B2"
   },
   {
     "de": "Spruchband",
     "de_article": "das",
     "de_plural": "die Spruchbänder",
-    "lv": "Banner • Transparent",
+    "lv": "Transparent • Banderole",
     "level": "B2"
   },
   {
     "de": "Spuk",
     "de_article": "der",
     "de_plural": "die Spuke",
-    "lv": "Spuk • Geescht",
+    "lv": "Gespenst • Geescht",
     "level": "B2"
   },
   {
@@ -22849,7 +22847,7 @@ const B2_WORDS = [
     "de": "Staatsbesuch",
     "de_article": "der",
     "de_plural": "die Staatsbesuche",
-    "lv": "Staatsvisite",
+    "lv": "Staatsvisitt",
     "level": "B2"
   },
   {
@@ -22877,7 +22875,7 @@ const B2_WORDS = [
     "de": "Staatsstreich",
     "de_article": "der",
     "de_plural": "die Staatsstreiche",
-    "lv": "Staatsstreich",
+    "lv": "Coup d'État • Putsch",
     "level": "B2"
   },
   {
@@ -22894,29 +22892,29 @@ const B2_WORDS = [
   },
   {
     "de": "starr",
-    "lv": "stäif • starr",
+    "lv": "steif",
     "level": "B2"
   },
   {
     "de": "starren",
-    "lv": "stieren",
+    "lv": "stuerken",
     "level": "B2"
   },
   {
     "de": "starrköpfig",
-    "lv": "stuer • kappeg",
+    "lv": "stuer • tockskäppeg",
     "level": "B2"
   },
   {
     "de": "starrsinnig",
-    "lv": "stuer • kappeg",
+    "lv": "stuer • tockskäppeg",
     "level": "B2"
   },
   {
     "de": "Stätte",
     "de_article": "die",
     "de_plural": "die Stätten",
-    "lv": "Plaz • Stätt",
+    "lv": "Plaz",
     "level": "B2"
   },
   {
@@ -22961,14 +22959,14 @@ const B2_WORDS = [
   {
     "de": "Stoßverkehr",
     "de_article": "der",
-    "lv": "Rush-hour • Stoussverkéier",
+    "lv": "Verkéier an der Spëtzestonn",
     "level": "B2"
   },
   {
     "de": "Strafanzeige",
     "de_article": "die",
     "de_plural": "die Strafanzeigen",
-    "lv": "Plainte • Strofuzeig",
+    "lv": "Plainte",
     "level": "B2"
   },
   {
@@ -22983,7 +22981,7 @@ const B2_WORDS = [
   },
   {
     "de": "streitbar",
-    "lv": "streidlusteg",
+    "lv": "kämpferesch",
     "level": "B2"
   },
   {
@@ -23021,7 +23019,7 @@ const B2_WORDS = [
     "de": "Strolch",
     "de_article": "der",
     "de_plural": "die Strolche",
-    "lv": "Strolch • Vagabund",
+    "lv": "Vagabund • Strummert",
     "level": "B2"
   },
   {
@@ -23035,12 +23033,12 @@ const B2_WORDS = [
     "de": "Studiengebühr",
     "de_article": "die",
     "de_plural": "die Studiengebühren",
-    "lv": "Aschreiwungsgebühr • Studiegebühr",
+    "lv": "Minerval • Aschreiwungstax",
     "level": "B2"
   },
   {
     "de": "stur",
-    "lv": "stuer • kappeg",
+    "lv": "stuer • tockeg",
     "level": "B2"
   },
   {
@@ -23075,39 +23073,39 @@ const B2_WORDS = [
     "de": "Tagegeld",
     "de_article": "das",
     "de_plural": "die Tagegelder",
-    "lv": "Dagesgeld • Diät",
+    "lv": "Fraisen fir eng Déngschtrees",
     "level": "B2"
   },
   {
     "de": "Tagelohn",
     "de_article": "der",
     "de_plural": "die Tagelöhne",
-    "lv": "Dageslou",
+    "lv": "Dagesloun",
     "level": "B2"
   },
   {
     "de": "Tagelöhner",
     "de_article": "der",
     "de_plural": "die Tagelöhner",
-    "lv": "Dageléiner",
+    "lv": "Doléiner",
     "level": "B2"
   },
   {
     "de": "tagen",
-    "lv": "tagen",
+    "lv": "eng Sëtzung ofhalen",
     "level": "B2"
   },
   {
     "de": "Tapferkeit",
     "de_article": "die",
     "de_plural": "die Tapferkeiten",
-    "lv": "Tapferkeet • Courage",
+    "lv": "Courage • Mutt",
     "level": "B2"
   },
   {
     "de": "Tatkraft",
     "de_article": "die",
-    "lv": "Energie • Tatkraaft",
+    "lv": "Energie • Schwong",
     "level": "B2"
   },
   {
@@ -23137,7 +23135,7 @@ const B2_WORDS = [
     "de": "These",
     "de_article": "die",
     "de_plural": "die Thesen",
-    "lv": "These",
+    "lv": "Thees",
     "level": "B2"
   },
   {
@@ -23154,7 +23152,7 @@ const B2_WORDS = [
   },
   {
     "de": "tönen",
-    "lv": "kléngen • tönen",
+    "lv": "kléngen • fierwen",
     "level": "B2"
   },
   {
@@ -23168,7 +23166,7 @@ const B2_WORDS = [
     "de": "Tor",
     "de_article": "der",
     "de_plural": "die Toren",
-    "lv": "Narr • Dommkapp",
+    "lv": "Geck • Topert",
     "level": "B2"
   },
   {
@@ -23182,24 +23180,24 @@ const B2_WORDS = [
     "de": "Totenschein",
     "de_article": "der",
     "de_plural": "die Totenscheine",
-    "lv": "Doudesschäin",
+    "lv": "Doudeschäin",
     "level": "B2"
   },
   {
     "de": "totschießen",
-    "lv": "doutschéissen",
+    "lv": "erschéissen",
     "level": "B2"
   },
   {
     "de": "totschlagen",
-    "lv": "doutschloen",
+    "lv": "dout schloen",
     "level": "B2"
   },
   {
     "de": "Trabant",
     "de_article": "der",
     "de_plural": "die Trabanten",
-    "lv": "Trabant • Satellit",
+    "lv": "Satellit",
     "level": "B2"
   },
   {
@@ -23246,23 +23244,23 @@ const B2_WORDS = [
     "de": "Tretmine",
     "de_article": "die",
     "de_plural": "die Tretminen",
-    "lv": "Antipersonnelsmine",
+    "lv": "Landminn",
     "level": "B2"
   },
   {
     "de": "treuherzig",
-    "lv": "treiherzeg • guttgleeweg",
+    "lv": "guttgleeweg • naiv",
     "level": "B2"
   },
   {
     "de": "treulos",
-    "lv": "treilos • ontrei",
+    "lv": "ontrei",
     "level": "B2"
   },
   {
     "de": "Triebkraft",
     "de_article": "die",
-    "lv": "Undriffskraaft • Motor",
+    "lv": "dreiwend Kraaft • Motor",
     "level": "B2"
   },
   {
@@ -23300,14 +23298,14 @@ const B2_WORDS = [
   },
   {
     "de": "trügerisch",
-    "lv": "trügeresch • täuschend",
+    "lv": "falsch",
     "level": "B2"
   },
   {
     "de": "Tugend",
     "de_article": "die",
     "de_plural": "die Tugenden",
-    "lv": "Tugend",
+    "lv": "Dugend",
     "level": "B2"
   },
   {
@@ -23327,7 +23325,7 @@ const B2_WORDS = [
       "translation": "iwwerbréngen • iwwerreechen",
       "explanation": [
         "Haaptiddi: überbringen heescht eng Noriicht, Gléckwënsch, e Bréif oder e Kaddo dem Empfänger iwwerbréngen — se perséinlech bréngen an iwwerreechen. Den Empfänger steet am Dativ: jemandem etwas überbringen.",
-        "Ontrennbar Partikel über-: überbringt, überbrachte, hat überbracht. Am Infinitiv steet zu virum Verb: um die Nachricht zu überbringen. D'Wuert ass e bësse formell."
+        "Net trennbar Partikel über-: überbringt, überbrachte, hat überbracht. Am Infinitiv steet zu virum Verb: um die Nachricht zu überbringen. D'Wuert ass e bësse formell."
       ],
       "examples": [
         {
@@ -23340,7 +23338,7 @@ const B2_WORDS = [
         },
         {
           "de": "Der Bote hat den Brief persönlich überbracht.",
-          "lv": "De Bot huet de Bréif perséinlech iwwerreecht."
+          "lv": "De Buet huet de Bréif perséinlech iwwerreecht."
         },
         {
           "de": "Sie überbrachte dem Jubilar ein Geschenk.",
@@ -23361,12 +23359,12 @@ const B2_WORDS = [
         {
           "word": "ausrichten",
           "meaning": "ausriichten",
-          "example": "Richte ihm Grüße aus. – Riicht him e schéine Gruss aus."
+          "example": "Richte ihm Grüße aus. – Riicht him e schéine Grouss aus."
         }
       ],
       "tip": [
         "Typesch Objeten: eine Nachricht, Grüße, Glückwünsche, ein Geschenk überbringen.",
-        "Am Gespréich seet een méi einfach ausrichten (fir Gréiss) oder bringen."
+        "Am Gespréich seet ee méi einfach ausrichten (fir Gréiss) oder bringen."
       ],
       "important": [
         "Hei ass d'Partikel über- net trennbar: Er überbringt die Nachricht, an net er bringt die Nachricht über.",
@@ -23571,7 +23569,7 @@ const B2_WORDS = [
     "de": "Übermüdung",
     "de_article": "die",
     "de_plural": "die Übermüdungen",
-    "lv": "Iwwermiddegkeet",
+    "lv": "Iwwermiddung",
     "level": "B2"
   },
   {
@@ -23591,7 +23589,7 @@ const B2_WORDS = [
   },
   {
     "de": "übersiedeln",
-    "lv": "plënneren • iwwersiddelen",
+    "lv": "plënneren",
     "level": "B2"
   },
   {
@@ -23634,7 +23632,7 @@ const B2_WORDS = [
     "de": "Umbruch",
     "de_article": "der",
     "de_plural": "die Umbrüche",
-    "lv": "Ëmbroch • Ëmwälzung",
+    "lv": "Ëmbroch",
     "level": "B2"
   },
   {
@@ -23699,7 +23697,7 @@ const B2_WORDS = [
   },
   {
     "de": "umschließen",
-    "lv": "ëmschléissen • ëmginn",
+    "lv": "ëmfaassen • aschléissen",
     "level": "B2"
   },
   {
@@ -23716,18 +23714,18 @@ const B2_WORDS = [
     "de": "Umschwung",
     "de_article": "der",
     "de_plural": "die Umschwünge",
-    "lv": "Ëmschwong • Wend",
+    "lv": "Ëmschwong • Wendung",
     "level": "B2"
   },
   {
     "de": "Umsicht",
     "de_article": "die",
-    "lv": "Ëmsiicht • Virsiicht",
+    "lv": "Virsiicht",
     "level": "B2"
   },
   {
     "de": "umsiedeln",
-    "lv": "ëmsiddelen",
+    "lv": "ëmsidelen",
     "level": "B2"
   },
   {
@@ -23754,12 +23752,12 @@ const B2_WORDS = [
   },
   {
     "de": "unangebracht",
-    "lv": "onpassend • net ugebruecht",
+    "lv": "deplacéiert • onpassend",
     "level": "B2"
   },
   {
     "de": "unanständig",
-    "lv": "onustänneg",
+    "lv": "onanstänneg",
     "level": "B2"
   },
   {
@@ -23779,7 +23777,7 @@ const B2_WORDS = [
   },
   {
     "de": "unbedacht",
-    "lv": "onbedeet • onvirsiichteg",
+    "lv": "liichtfankeg • onvirsiichteg",
     "level": "B2"
   },
   {
@@ -23799,12 +23797,12 @@ const B2_WORDS = [
   },
   {
     "de": "unbekümmert",
-    "lv": "suergelos • onbekëmmert",
+    "lv": "onbeschwéiert",
     "level": "B2"
   },
   {
     "de": "unbemerkbar",
-    "lv": "onmierkbar",
+    "lv": "net ze mierken",
     "level": "B2"
   },
   {
@@ -23814,7 +23812,7 @@ const B2_WORDS = [
   },
   {
     "de": "unbeschränkt",
-    "lv": "onbeschränkt",
+    "lv": "onbegrenzt • illimitéiert",
     "level": "B2"
   },
   {
@@ -23834,12 +23832,12 @@ const B2_WORDS = [
   },
   {
     "de": "unentbehrlich",
-    "lv": "onentbéierlech",
+    "lv": "onverzichtbar • essentiel",
     "level": "B2"
   },
   {
     "de": "unentgeltlich",
-    "lv": "gratis • onentgeltlech",
+    "lv": "gratis",
     "level": "B2"
   },
   {
@@ -23849,13 +23847,13 @@ const B2_WORDS = [
   },
   {
     "de": "unerträglich",
-    "lv": "onerdréglech",
+    "lv": "net auszehalen",
     "level": "B2"
   },
   {
     "de": "Unfug",
     "de_article": "der",
-    "lv": "Bléisinn • Quatsch",
+    "lv": "Dommheet • Quatsch",
     "level": "B2"
   },
   {
@@ -23940,7 +23938,7 @@ const B2_WORDS = [
   },
   {
     "de": "unterjochen",
-    "lv": "ënnerjochen • ënnerwerfen",
+    "lv": "ënnerwerfen • ënnerdrécken",
     "level": "B2"
   },
   {
@@ -23954,8 +23952,8 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "Ënnerlag • Dokumenter",
       "explanation": [
-        "Haaptiddi: die Unterlage ass e weiblecht Nomen. Am Singulier ass et eppes, wat ënner eppes anerem läit — eng Ënnerlag, eng Schreifënnerlag, eng Basis, eng Stäip (eine Unterlage zum Schreiben). Am Plural bezeechent die Unterlagen Dokumenter, Pabeieren, en Dossier.",
-        "De Plural ass die Unterlagen, an deen gëtt ganz dacks benotzt: die Unterlagen einreichen (d'Dokumenter ofginn), Unterlagen anfordern (Dokumenter ufroen). Singulier a Plural hu relativ ënnerschiddlech Bedeitungen, dofir kuck op de Kontext."
+        "Haaptiddi: die Unterlage ass e weiblechen Nomen. Am Singulier ass et eppes, wat ënner eppes anerem läit — eng Ënnerlag, eng Schreifënnerlag, eng Basis, eng Stäip (eine Unterlage zum Schreiben). Am Plural bezeechent die Unterlagen Dokumenter, Pabeieren, en Dossier.",
+        "De Plural ass die Unterlagen, an dee gëtt ganz dacks benotzt: die Unterlagen einreichen (d'Dokumenter ofginn), Unterlagen anfordern (Dokumenter ufroen). Singulier a Plural hu relativ ënnerschiddlech Bedeitungen, dofir kuck op de Kontext."
       ],
       "examples": [
         {
@@ -23972,7 +23970,7 @@ const B2_WORDS = [
         },
         {
           "de": "Er hat alle Unterlagen für den Antrag gesammelt.",
-          "lv": "Hien huet all d'Dokumenter fir den Undrag gesammelt."
+          "lv": "Hien huet all d'Dokumenter fir den Antrag gesammelt."
         },
         {
           "de": "Eine feste Unterlage stützt das Werkstück.",
@@ -23997,7 +23995,7 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Fir Pabeieren an am Büro benotzt een bal ëmmer de Plural: Unterlagen.",
+        "Fir Pabeieren an am Büro benotzt ee bal ëmmer de Plural: Unterlagen.",
         "Wat een ënner eppes leet, heescht Unterlage; ënner e Glas — Untersetzer."
       ],
       "important": [
@@ -24171,24 +24169,24 @@ const B2_WORDS = [
     "de": "Unterstellung",
     "de_article": "die",
     "de_plural": "die Unterstellungen",
-    "lv": "Ënnerstellung • Insinuatioun",
+    "lv": "Ënnerstellung",
     "level": "B2"
   },
   {
     "de": "Untertan",
     "de_article": "der",
     "de_plural": "die Untertanen",
-    "lv": "Ënnertan",
+    "lv": "Staatsbierger",
     "level": "B2"
   },
   {
     "de": "untertauchen",
-    "lv": "ënnertauchen • ënnergoen",
+    "lv": "ënnertauchen • andauchen",
     "level": "B2"
   },
   {
     "de": "unterweisen",
-    "lv": "ënnerweisen • léieren",
+    "lv": "léieren • uweisen",
     "level": "B2"
   },
   {
@@ -24203,7 +24201,7 @@ const B2_WORDS = [
   },
   {
     "de": "untragbar",
-    "lv": "ontragbar • net akzeptabel",
+    "lv": "net akzeptabel • onhaltbar",
     "level": "B2"
   },
   {
@@ -24213,7 +24211,7 @@ const B2_WORDS = [
   },
   {
     "de": "unvermeidlich",
-    "lv": "onvermeidlech",
+    "lv": "inevitabel",
     "level": "B2"
   },
   {
@@ -24223,12 +24221,12 @@ const B2_WORDS = [
   },
   {
     "de": "unwiderlegbar",
-    "lv": "onwidderleegbar",
+    "lv": "net ze widderleeën",
     "level": "B2"
   },
   {
     "de": "unwillkürlich",
-    "lv": "onwëllkürlech • onbewosst",
+    "lv": "ongewollt • onbewosst",
     "level": "B2"
   },
   {
@@ -24250,14 +24248,14 @@ const B2_WORDS = [
     "de": "Urheber",
     "de_article": "der",
     "de_plural": "die Urheber",
-    "lv": "Urheber • Auteur",
+    "lv": "Initiateur • Auteur",
     "level": "B2"
   },
   {
     "de": "Urheberrecht",
     "de_article": "das",
     "de_plural": "die Urheberrechte",
-    "lv": "Urheberrecht • Droits d'auteur",
+    "lv": "Droit d'auteur",
     "level": "B2"
   },
   {
@@ -24281,22 +24279,22 @@ const B2_WORDS = [
   },
   {
     "de": "vage",
-    "lv": "vag • ongenau",
+    "lv": "vag • ongenee",
     "level": "B2"
   },
   {
     "de": "väterlich",
-    "lv": "pappesch • väterlech",
+    "lv": "vum Papp • wéi e Papp",
     "level": "B2"
   },
   {
     "de": "verachten",
-    "lv": "verachten",
+    "lv": "veruechten",
     "level": "B2"
   },
   {
     "de": "veraltet",
-    "lv": "veraalt • iwwerholl",
+    "lv": "vereelzt • iwwerholl",
     "level": "B2"
   },
   {
@@ -24308,12 +24306,12 @@ const B2_WORDS = [
   },
   {
     "de": "veranlassen",
-    "lv": "veranlassen • ustoussen",
+    "lv": "verursaachen • beweegen",
     "level": "B2"
   },
   {
     "de": "verbittert",
-    "lv": "verbittert",
+    "lv": "verbattert",
     "level": "B2"
   },
   {
@@ -24352,20 +24350,20 @@ const B2_WORDS = [
   },
   {
     "de": "vereinigen",
-    "lv": "vereenegen • verbannen",
+    "lv": "vereenen • verbannen",
     "level": "B2"
   },
   {
     "de": "sich vereinigen",
-    "lv": "sech vereenegen • fusionéieren",
+    "lv": "sech vereenen • fusionéieren",
     "level": "B2",
     "study": {
       "id": "b2-sich-vereinigen",
       "layout": "standardStudy",
-      "translation": "sech vereenegen • fusionéieren",
+      "translation": "sech vereenen • fusionéieren",
       "explanation": [
-        "Haaptiddi: sich vereinigen heescht sech vereenegen, sech zesummeschléissen — vu Staaten, Parteien, Firmen, Kräften. Mat mit + Dativ gëtt de Partner genannt: sich mit einer Gruppe vereinigen. D'Resultat gëtt mat zu + Dativ uginn: sich zu einer Union vereinigen.",
-        "Formen: vereinigt sich, vereinigte sich, hat sich vereinigt. Ouni sich ass vereinigen transitiv: Länder vereinigen — Länner vereenegen. Beispill an engem Eegennumm: die Vereinigten Staaten."
+        "Haaptiddi: sich vereinigen heescht sech vereenen, sech zesummeschléissen — vu Staaten, Parteien, Firmen, Kräften. Mat mit + Dativ gëtt de Partner genannt: sich mit einer Gruppe vereinigen. D'Resultat gëtt mat zu + Dativ uginn: sich zu einer Union vereinigen.",
+        "Formen: vereinigt sich, vereinigte sich, hat sich vereinigt. Ouni sich ass vereinigen transitiv: Länder vereinigen — Länner vereenen. Beispill an engem Eegennumm: die Vereinigten Staaten."
       ],
       "examples": [
         {
@@ -24374,15 +24372,15 @@ const B2_WORDS = [
         },
         {
           "de": "Die Partei vereinigte sich mit einer kleineren Gruppe.",
-          "lv": "D'Partei huet sech mat engem méi klenge Grupp vereenegt."
+          "lv": "D'Partei huet sech mat engem méi klenge Grupp vereent."
         },
         {
           "de": "Die Länder haben sich zu einer Union vereinigt.",
-          "lv": "D'Länner hu sech zu enger Unioun vereenegt."
+          "lv": "D'Länner hu sech zu enger Unioun vereent."
         },
         {
           "de": "Alle Kräfte vereinigten sich gegen den Gegner.",
-          "lv": "All d'Kräften hu sech géint de Géigner vereenegt."
+          "lv": "All d'Kräften hu sech géint de Géigner vereent."
         }
       ],
       "comparison": [
@@ -24403,11 +24401,11 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Heefeg Kombinatioun: sich zu etwas vereinigen (sech zu eppes vereenegen).",
+        "Heefeg Kombinatioun: sich zu etwas vereinigen (sech zu eppes vereenen).",
         "Am Alldag seet een dacks méi einfach: sich zusammenschließen."
       ],
       "important": [
-        "Dat ähnlecht Wuert vereinen (vereenen) bezitt sech éischter op Mënschen a Gefiller, wougéint vereinigen méi dacks Organisatiounen a Staaten betrëfft.",
+        "Dat änlecht Wuert vereinen (vereenen) bezitt sech éischter op Mënschen a Gefiller, wougéint vereinigen méi dacks Organisatiounen a Staate betrëfft.",
         "No mit kënnt den Dativ: mit der Partei, mit dem Nachbarn."
       ],
       "sectionAccents": {
@@ -24421,8 +24419,7 @@ const B2_WORDS = [
             "vereinigten"
           ],
           "purple": [
-            "vereenegen",
-            "vereenegen"
+            "vereenen"
           ]
         },
         "examples": [
@@ -24446,7 +24443,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "vereenegt"
+                "vereent"
               ]
             }
           },
@@ -24458,7 +24455,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "vereenegt"
+                "vereent"
               ]
             }
           },
@@ -24470,7 +24467,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "vereenegt"
+                "vereent"
               ]
             }
           }
@@ -24548,14 +24545,14 @@ const B2_WORDS = [
   },
   {
     "de": "vererben",
-    "lv": "vererwen",
+    "lv": "verierwen",
     "level": "B2"
   },
   {
     "de": "Verfahren",
     "de_article": "das",
     "de_plural": "die Verfahren",
-    "lv": "Verfueren • Prozedur",
+    "lv": "Verfaren • Prozedur",
     "level": "B2"
   },
   {
@@ -24574,7 +24571,7 @@ const B2_WORDS = [
     "de": "Verfasser",
     "de_article": "der",
     "de_plural": "die Verfasser",
-    "lv": "Auteur • Verfasser",
+    "lv": "Auteur",
     "level": "B2"
   },
   {
@@ -24586,22 +24583,22 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "verfügen • bestëmmen",
       "explanation": [
-        "Haaptiddi: an dëser Bedeitung ass verfügen en offiziellt Verb: duerch eng Decisioun vun enger Autoritéit oder enger Verwaltung bestëmmen, uerdnen oder verfügen (eine Maßnahme verfügen). De Sujet ass meeschtens eng Verwaltung, en Direkter, e Geriicht oder en Herrscher.",
-        "Ontrennbar Partikel ver-: verfügt, verfügte, hat verfügt. Dono kann den Akkusativ kommen (eine Ausgangssperre verfügen) oder en Niewesaz mat dass.",
+        "Haaptiddi: an dëser Bedeitung ass verfügen en offiziellt Verb: duerch eng Decisioun vun enger Autoritéit oder enger Verwaltung bestëmmen, ordonéieren oder verfügen (eine Maßnahme verfügen). De Sujet ass meeschtens eng Verwaltung, en Direkter, e Geriicht oder en Herrscher.",
+        "Net trennbar Partikel ver-: verfügt, verfügte, hat verfügt. Dono kann den Akkusativ kommen (eine Ausgangssperre verfügen) oder en Niewesaz mat dass.",
         "Déi separat Konstruktioun verfügen über + Akkusativ heescht iwwer eppes verfügen, eppes hunn: über Erfahrung verfügen — Erfarung hunn."
       ],
       "examples": [
         {
           "de": "Die Behörde verfügt eine Ausgangssperre.",
-          "lv": "D'Autoritéite verfügen eng Ausgangssperr."
+          "lv": "D'Autoritéite verfügen eng Ausgangsspär."
         },
         {
           "de": "Der König verfügte, dass das Tor geschlossen werde.",
-          "lv": "De Kinnek huet ugeuerdent, datt d'Paart zougemaach gëtt."
+          "lv": "De Kinnek huet ordonéiert, datt d'Paart zougemaach gëtt."
         },
         {
           "de": "Der Direktor verfügte die sofortige Schließung des Werks.",
-          "lv": "Den Direkter huet dat direkt Zoumaache vun der Fabréck ugeuerdent."
+          "lv": "Den Direkter huet dat direkt Zoumaache vun der Fabréck ordonéiert."
         },
         {
           "de": "Er verfügt über große Erfahrung.",
@@ -24611,8 +24608,8 @@ const B2_WORDS = [
       "comparison": [
         {
           "word": "anordnen",
-          "meaning": "uerdnen",
-          "example": "Der Arzt ordnet Ruhe an. – Den Dokter uerdent Rou un."
+          "meaning": "ordonéieren",
+          "example": "Der Arzt ordnet Ruhe an. – Den Dokter ordonéiert Rou."
         },
         {
           "word": "bestimmen",
@@ -24627,11 +24624,11 @@ const B2_WORDS = [
       ],
       "tip": [
         "Am offizielle Stil bezeechent verfügen eng administrativ Decisioun; am Alldag seet een éischter anordnen oder bestimmen.",
-        "De Saz Er verfügt über … heescht hien huet …, hie verfügt iwwer …, an en gëtt méi dacks benotzt wéi déi éischt Bedeitung."
+        "De Saz Er verfügt über … heescht hien huet …, hie verfüügt iwwer …, an e gëtt méi dacks benotzt wéi déi éischt Bedeitung."
       ],
       "important": [
-        "Verwiessel net verfügen (uerdnen) mat verfügen über (iwwer eppes verfügen, hunn): d'Präpositioun ännert d'Bedeitung.",
-        "Wann verfügen „uerdnen“ heescht, brauch een d'Präpositioun über net."
+        "Verwiessel net verfügen (ordonéieren) mat verfügen über (iwwer eppes verfügen, hunn): d'Präpositioun ännert d'Bedeitung.",
+        "Wann verfügen „ordonéieren“ heescht, brauch een d'Präpositioun über net."
       ],
       "sectionAccents": {
         "explanation": {
@@ -24642,7 +24639,7 @@ const B2_WORDS = [
           ],
           "purple": [
             "bestëmmen",
-            "uerdnen",
+            "ordonéieren",
             "verfügen"
           ]
         },
@@ -24667,7 +24664,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ugeuerdent"
+                "ordonéiert"
               ]
             }
           },
@@ -24679,7 +24676,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ugeuerdent"
+                "ordonéiert"
               ]
             }
           },
@@ -24705,7 +24702,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "uerdnen"
+                "ordonéieren"
               ]
             }
           },
@@ -24779,14 +24776,14 @@ const B2_WORDS = [
   },
   {
     "de": "vergeblich",
-    "lv": "ëmsoss • vergeblech",
+    "lv": "ëmsoss",
     "level": "B2"
   },
   {
     "de": "Vergehen",
     "de_article": "das",
     "de_plural": "die Vergehen",
-    "lv": "Vergoen • Delikt",
+    "lv": "Verstouss • Delikt",
     "level": "B2"
   },
   {
@@ -24811,12 +24808,12 @@ const B2_WORDS = [
   },
   {
     "de": "verheeren",
-    "lv": "verwüsten",
+    "lv": "zerstéieren",
     "level": "B2"
   },
   {
     "de": "verhöhnen",
-    "lv": "verspotten • verhéinen",
+    "lv": "verspotten • auslaachen",
     "level": "B2"
   },
   {
@@ -24852,21 +24849,21 @@ const B2_WORDS = [
     "de": "Verleger",
     "de_article": "der",
     "de_plural": "die Verleger",
-    "lv": "Verleeër",
+    "lv": "Editeur",
     "level": "B2"
   },
   {
     "de": "Verleih",
     "de_article": "der",
     "de_plural": "die Verleihe",
-    "lv": "Verleih • Locatioun",
+    "lv": "Locatioun",
     "level": "B2"
   },
   {
     "de": "Vermächtnis",
     "de_article": "das",
     "de_plural": "die Vermächtnisse",
-    "lv": "Vermächtnis • Legat",
+    "lv": "Vermächtnis • Testament",
     "level": "B2"
   },
   {
@@ -24894,7 +24891,7 @@ const B2_WORDS = [
     "de": "Vernehmung",
     "de_article": "die",
     "de_plural": "die Vernehmungen",
-    "lv": "Verhéier • Vernehmung",
+    "lv": "Verhéier • Auditioun",
     "level": "B2"
   },
   {
@@ -24914,7 +24911,7 @@ const B2_WORDS = [
     "de": "Versager",
     "de_article": "der",
     "de_plural": "die Versager",
-    "lv": "Versoer",
+    "lv": "Verléierer",
     "level": "B2"
   },
   {
@@ -24958,7 +24955,7 @@ const B2_WORDS = [
   },
   {
     "de": "verleumden",
-    "lv": "verleimden",
+    "lv": "diffaméieren",
     "level": "B2"
   },
   {
@@ -24988,7 +24985,7 @@ const B2_WORDS = [
   },
   {
     "de": "vermögend",
-    "lv": "räich • verméigend",
+    "lv": "räich",
     "level": "B2"
   },
   {
@@ -25008,7 +25005,7 @@ const B2_WORDS = [
   },
   {
     "de": "verpfänden",
-    "lv": "verpänden",
+    "lv": "als Pand ginn",
     "level": "B2"
   },
   {
@@ -25023,19 +25020,19 @@ const B2_WORDS = [
   },
   {
     "de": "versagen",
-    "lv": "versoen",
+    "lv": "refuséieren • versoen",
     "level": "B2"
   },
   {
     "de": "sich versehen",
-    "lv": "sech verdinn • sech iren",
+    "lv": "sech versinn • sech ieren",
     "level": "B2",
     "study": {
       "id": "b2-sich-versehen",
       "layout": "standardStudy",
-      "translation": "sech verdinn • sech iren",
+      "translation": "sech versinn • sech ieren",
       "explanation": [
-        "Haaptiddi: sich versehen heescht sech verdinn, sech ieren — eppes net richteg gesinn oder aus Onopmierksamkeet e Feeler maachen (z. B. bei engem Datum, enger Zuel). Formen: versieht sich, versah sich, hat sich versehen.",
+        "Haaptiddi: sich versehen heescht sech versinn, sech ieren — eppes net richteg gesinn oder aus Onopmierksamkeet e Feeler maachen (z. B. bei engem Datum, enger Zuel). Formen: versieht sich, versah sich, hat sich versehen.",
         "Gängeg Ausdréck: Wenn ich mich nicht versehe, … (wann ech mech net ieren, …) an ehe man sich versieht (éier ee sech et versitt). Ouni sich heescht versehen mat eppes versinn, ausstafféieren (mit etwas versehen)."
       ],
       "examples": [
@@ -25079,7 +25076,7 @@ const B2_WORDS = [
       ],
       "important": [
         "sich versehen ass kee Problem mat den Aen, mee e Mëssverständnis oder e Feeler.",
-        "Verwiessel net sich versehen (sech verdinn) mat versehen mit (mat eppes versinn): dat lescht huet keen sich."
+        "Verwiessel net sich versehen (sech versinn) mat versehen mit (mat eppes versinn): dat lescht huet kee sich."
       ],
       "sectionAccents": {
         "explanation": {
@@ -25093,7 +25090,7 @@ const B2_WORDS = [
             "mich"
           ],
           "purple": [
-            "verdinn",
+            "versinn",
             "ieren"
           ]
         },
@@ -25241,43 +25238,43 @@ const B2_WORDS = [
   },
   {
     "de": "versinken",
-    "lv": "versinken • ënnergoen",
+    "lv": "ënnergoen • agoen",
     "level": "B2"
   },
   {
     "de": "versöhnen",
-    "lv": "versinnen",
+    "lv": "versönen",
     "level": "B2"
   },
   {
     "de": "sich versöhnen",
-    "lv": "sech versinnen",
+    "lv": "sech versönen",
     "level": "B2",
     "study": {
       "id": "b2-sich-versoehnen",
       "layout": "standardStudy",
-      "translation": "sech versinnen",
+      "translation": "sech versönen",
       "explanation": [
-        "Haaptiddi: sich versöhnen heescht sech no engem Sträit oder engem Konflikt versöhnen — erëm gutt Bezéiunge mat engem hierstellen.",
-        "Et ass e reflexivt Verb: ich versöhne mich, er versöhnt sich; am Präteritum er versöhnte sich, am Perfekt er hat sich versöhnt. D'Persoun, mat där ee sech versöhnt, gëtt mat mit + Dativ uginn: sich mit jemandem versöhnen.",
-        "D'Verb kann och transitiv sinn: jemanden versöhnen — een (mat engem aneren) versöhnen."
+        "Haaptiddi: sich versöhnen heescht sech no engem Sträit oder engem Konflikt versönen — erëm gutt Bezéiunge mat engem hierstellen.",
+        "Et ass e reflexivt Verb: ich versöhne mich, er versöhnt sich; am Präteritum er versöhnte sich, am Perfekt er hat sich versöhnt. D'Persoun, mat där ee sech versöönt, gëtt mat mit + Dativ uginn: sich mit jemandem versöhnen.",
+        "D'Verb kann och transitiv sinn: jemanden versöhnen — een (mat engem aneren) versönen."
       ],
       "examples": [
         {
           "de": "Die Geschwister haben sich nach dem Streit versöhnt.",
-          "lv": "D'Geschwëster hu sech nom Sträit versöhnt."
+          "lv": "D'Geschwëster hu sech nom Sträit versöönt."
         },
         {
           "de": "Ich möchte mich mit dir versöhnen.",
-          "lv": "Ech wéilt mech mat dir versöhnen."
+          "lv": "Ech wéilt mech mat dir versönen."
         },
         {
           "de": "Er versöhnte sich mit seinem Vater.",
-          "lv": "Hien huet sech mat sengem Papp versöhnt."
+          "lv": "Hien huet sech mat sengem Papp versöönt."
         },
         {
           "de": "Wann versöhnt ihr euch endlich?",
-          "lv": "Wéini versöhnt dir iech endlech?"
+          "lv": "Wéini versöönt dir iech endlech?"
         }
       ],
       "comparison": [
@@ -25293,11 +25290,11 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Behal d'Paar: sich versöhnen mit + Dativ. D'Persoun, mat där ee sech versöhnt, kënnt ëmmer no mit.",
-        "Virun der Versöhnung gëtt et normalerweis e Sträit: sich streiten → sich versöhnen."
+        "Behal d'Puer: sich versöhnen mit + Dativ. D'Persoun, mat där ee sech versöönt, kënnt ëmmer no mit.",
+        "Virun der Versönung gëtt et normalerweis e Sträit: sich streiten → sich versöhnen."
       ],
       "important": [
-        "An dëser Bedeitung ass d'Reflexivpronomen sich obligatoresch: ich versöhne mich, an net ich versöhne.",
+        "An dëser Bedeitung ass de Reflexivpronome sich obligatoresch: ich versöhne mich, an net ich versöhne.",
         "Am Perfekt benotzt een haben: er hat sich versöhnt."
       ],
       "sectionAccents": {
@@ -25310,7 +25307,7 @@ const B2_WORDS = [
             "versöhnte"
           ],
           "purple": [
-            "versöhnen"
+            "versönen"
           ]
         },
         "examples": [
@@ -25322,7 +25319,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "versöhnt"
+                "versöönt"
               ]
             }
           },
@@ -25334,7 +25331,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "versöhnen"
+                "versönen"
               ]
             }
           },
@@ -25346,7 +25343,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "versöhnt"
+                "versöönt"
               ]
             }
           },
@@ -25358,7 +25355,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "versöhnt"
+                "versöönt"
               ]
             }
           }
@@ -25430,7 +25427,7 @@ const B2_WORDS = [
   },
   {
     "de": "verständig",
-    "lv": "verstänneg • vernünfteg",
+    "lv": "verstänneg • raisonnabel",
     "level": "B2"
   },
   {
@@ -25440,7 +25437,7 @@ const B2_WORDS = [
   },
   {
     "de": "versteigern",
-    "lv": "versteigeren",
+    "lv": "versteeën",
     "level": "B2"
   },
   {
@@ -25452,9 +25449,9 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech verstellen • maache wéi wann",
       "explanation": [
-        "Haaptiddi: sich verstellen heescht sech verstellen, maachen wéi wann, säi Behuelen oder seng Haltung änneren, fir datt déi aner säi richtege Charakter oder seng Gefiller net gesinn. D'Persoun ass dann net natierlech.",
+        "Haaptiddi: sich verstellen heescht sech verstellen, maache wéi wann, säi Behuelen oder seng Haltung änneren, fir datt déi aner säi richtege Charakter oder seng Gefiller net gesinn. D'Persoun ass dann net natierlech.",
         "Et ass e reflexivt Verb: ich verstelle mich, er verstellt sich; am Präteritum verstellte sich, am Perfekt hat sich verstellt. Ouni sich heescht verstellen och verréckelen oder verspären (den Weg verstellen — de Wee verspären; den Sitz verstellen — de Sëtz astellen), an och seng Stëmm verstellen (die Stimme verstellen).",
-        "D'Iwwersetzung „sech als eppes ausginn“ entsprécht méi genee sich ausgeben als (sech als Dokter ausginn); sich verstellen selwer heescht meeschtens einfach maachen wéi wann."
+        "D'Iwwersetzung „sech als eppes ausginn“ entsprécht méi genee sich ausgeben als (sech als Dokter ausginn); sich verstellen selwer heescht meeschtens einfach maache wéi wann."
       ],
       "examples": [
         {
@@ -25482,16 +25479,16 @@ const B2_WORDS = [
         },
         {
           "word": "so tun, als ob",
-          "meaning": "maachen wéi wann",
+          "meaning": "maache wéi wann",
           "example": "Sie tut so, als ob sie schliefe. – Si mécht, wéi wann si géif schlofen."
         }
       ],
       "tip": [
-        "Fir ze soen, datt een sech als een aneren ausgëtt, benotz sich ausgeben als; sich verstellen ass méi allgemeng: net sech selwer sinn.",
+        "Fir ze soen, datt ee sech als een aneren ausgëtt, benotz sich ausgeben als; sich verstellen ass méi allgemeng: net sech selwer sinn.",
         "Nëtzlechen Ausdrock: Du brauchst dich nicht zu verstellen — du brauchs dech net ze verstellen."
       ],
       "important": [
-        "Verwiessel et net mat verstellen ouni sich: Er verstellt den Weg heescht, datt hie de Wee verspärt."
+        "Verwiessel et net mat verstellen ouni sich: Er verstellt den Weg heescht, datt hien de Wee verspäert."
       ],
       "sectionAccents": {
         "explanation": {
@@ -25505,7 +25502,7 @@ const B2_WORDS = [
             "verstelle"
           ],
           "purple": [
-            "maachen wéi wann",
+            "maache wéi wann",
             "sech als eppes ausginn"
           ],
           "green": [
@@ -25583,7 +25580,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "maachen wéi wann"
+                "maache wéi wann"
               ]
             }
           }
@@ -25663,7 +25660,7 @@ const B2_WORDS = [
   },
   {
     "de": "verweilen",
-    "lv": "verweilen • bleiwen",
+    "lv": "bleiwen • sech ophalen",
     "level": "B2"
   },
   {
@@ -25677,7 +25674,7 @@ const B2_WORDS = [
     "de": "Verwendung",
     "de_article": "die",
     "de_plural": "die Verwendungen",
-    "lv": "Notzung • Gebrauch",
+    "lv": "Benotzung • Gebrauch",
     "level": "B2"
   },
   {
@@ -25687,14 +25684,14 @@ const B2_WORDS = [
   },
   {
     "de": "verwirren",
-    "lv": "duercherneebréngen",
+    "lv": "duercherneemaachen • deroutéieren",
     "level": "B2"
   },
   {
     "de": "Verwirrung",
     "de_article": "die",
     "de_plural": "die Verwirrungen",
-    "lv": "Duercherneen • Verwirrung",
+    "lv": "Duercherneen • Konfusioun",
     "level": "B2"
   },
   {
@@ -25718,7 +25715,7 @@ const B2_WORDS = [
       "explanation": [
         "Haaptiddi: sich verwundern heescht sech verwonneren, sech wonneren — Iwwerraschung iwwer eppes Onerwaartes oder Onverständleches spieren.",
         "Et ass e reflexivt Verb, dat mat der Präpositioun über + Akkusativ konstruéiert gëtt: sich über etwas verwundern. Formen: ich verwundere mich, er verwundert sich, verwunderte sich, hat sich verwundert. Dacks kënnt en Niewesaz mat dass: sich darüber verwundern, dass …",
-        "Am Gespréich benotzt een éischter dat méi einfacht Verb sich wundern; sich verwundern klénkt méi formell a méi literaresch."
+        "Am Gespréich benotzt een éischter dat méi einfacht Verb sich wundern; sich verwundern kléngt méi formell a méi literaresch."
       ],
       "examples": [
         {
@@ -25892,7 +25889,7 @@ const B2_WORDS = [
     "de": "Verwüstung",
     "de_article": "die",
     "de_plural": "die Verwüstungen",
-    "lv": "Verwüstung",
+    "lv": "Zerstéierung",
     "level": "B2"
   },
   {
@@ -25904,7 +25901,7 @@ const B2_WORDS = [
   },
   {
     "de": "verzögern",
-    "lv": "verzögeren • erausschieben",
+    "lv": "verzögeren • verréckelen",
     "level": "B2"
   },
   {
@@ -25971,7 +25968,7 @@ const B2_WORDS = [
   },
   {
     "de": "vollenden",
-    "lv": "vollenden • ofschléissen",
+    "lv": "ofschléissen • fäerdeg maachen",
     "level": "B2"
   },
   {
@@ -25983,12 +25980,12 @@ const B2_WORDS = [
     "de": "Vollmacht",
     "de_article": "die",
     "de_plural": "die Vollmachten",
-    "lv": "Vollmuecht • Prokuratioun",
+    "lv": "Vollmuecht • Procuratioun",
     "level": "B2"
   },
   {
     "de": "vollzählig",
-    "lv": "vollzieleg",
+    "lv": "komplett • vollstänneg",
     "level": "B2"
   },
   {
@@ -26007,7 +26004,7 @@ const B2_WORDS = [
     "de": "Vorahnung",
     "de_article": "die",
     "de_plural": "die Vorahnungen",
-    "lv": "Virahnung • Pressentiment",
+    "lv": "Viranung",
     "level": "B2"
   },
   {
@@ -26017,7 +26014,7 @@ const B2_WORDS = [
   },
   {
     "de": "voraussehen",
-    "lv": "viraussinn",
+    "lv": "virausgesinn",
     "level": "B2"
   },
   {
@@ -26029,7 +26026,7 @@ const B2_WORDS = [
     "de": "Vorbehalt",
     "de_article": "der",
     "de_plural": "die Vorbehalte",
-    "lv": "Virbehalt • Reserve",
+    "lv": "Virbehalt • Reserv",
     "level": "B2"
   },
   {
@@ -26039,7 +26036,7 @@ const B2_WORDS = [
   },
   {
     "de": "vorbeugen",
-    "lv": "virbeugen",
+    "lv": "verhënneren • evitéieren",
     "level": "B2"
   },
   {
@@ -26058,12 +26055,12 @@ const B2_WORDS = [
     "de": "Vordergrund",
     "de_article": "der",
     "de_plural": "die Vordergründe",
-    "lv": "Virdergrond",
+    "lv": "Vierdergrond",
     "level": "B2"
   },
   {
     "de": "vordringen",
-    "lv": "virrécken",
+    "lv": "virukommen",
     "level": "B2"
   },
   {
@@ -26094,7 +26091,7 @@ const B2_WORDS = [
   },
   {
     "de": "vornehmen",
-    "lv": "virhuelen • ënnerhuelen",
+    "lv": "duerchféieren • sech virhuelen",
     "level": "B2"
   },
   {
@@ -26106,12 +26103,12 @@ const B2_WORDS = [
     "de": "Vorrecht",
     "de_article": "das",
     "de_plural": "die Vorrechte",
-    "lv": "Virrecht • Privileg",
+    "lv": "Virrecht • Privileeg",
     "level": "B2"
   },
   {
     "de": "vorsätzlich",
-    "lv": "virsätzlech • mat Absiicht",
+    "lv": "absichtlech • mat Absicht",
     "level": "B2"
   },
   {
@@ -26132,7 +26129,7 @@ const B2_WORDS = [
     "de": "Vorstand",
     "de_article": "der",
     "de_plural": "die Vorstände",
-    "lv": "Virstand • Direktioun",
+    "lv": "Verwaltungsrot • Direktioun",
     "level": "B2"
   },
   {
@@ -26163,21 +26160,21 @@ const B2_WORDS = [
     "de": "Vorwahl",
     "de_article": "die",
     "de_plural": "die Vorwahlen",
-    "lv": "Virwiel • Indicatif",
+    "lv": "Virwal • Indicatif",
     "level": "B2"
   },
   {
     "de": "Vorwand",
     "de_article": "der",
     "de_plural": "die Vorwände",
-    "lv": "Virwand • Prétexte",
+    "lv": "Virwand",
     "level": "B2"
   },
   {
     "de": "Vorwort",
     "de_article": "das",
     "de_plural": "die Vorworte",
-    "lv": "Virwuert • Préface",
+    "lv": "Virwuert • Preface",
     "level": "B2"
   },
   {
@@ -26207,7 +26204,7 @@ const B2_WORDS = [
   {
     "de": "Wachsamkeit",
     "de_article": "die",
-    "lv": "Waachsamkeet",
+    "lv": "Opmierksamkeet",
     "level": "B2"
   },
   {
@@ -26254,7 +26251,7 @@ const B2_WORDS = [
   },
   {
     "de": "wahren",
-    "lv": "bewaren • erhalen",
+    "lv": "erhalen • oprechterhalen",
     "level": "B2"
   },
   {
@@ -26266,7 +26263,7 @@ const B2_WORDS = [
     "de": "Waisenheim",
     "de_article": "das",
     "de_plural": "die Waisenheime",
-    "lv": "Weesenheem",
+    "lv": "Weesenhaus",
     "level": "B2"
   },
   {
@@ -26278,7 +26275,7 @@ const B2_WORDS = [
   },
   {
     "de": "wankelmütig",
-    "lv": "wankelmiddeg",
+    "lv": "ondecidéiert • onentschloss",
     "level": "B2"
   },
   {
@@ -26304,7 +26301,7 @@ const B2_WORDS = [
     "de": "Wartung",
     "de_article": "die",
     "de_plural": "die Wartungen",
-    "lv": "Wartung • Ënnerhalt",
+    "lv": "Entretien • Ënnerhalt",
     "level": "B2"
   },
   {
@@ -26330,14 +26327,14 @@ const B2_WORDS = [
   },
   {
     "de": "weben",
-    "lv": "weewen",
+    "lv": "wiewen",
     "level": "B2"
   },
   {
     "de": "Weber",
     "de_article": "der",
     "de_plural": "die Weber",
-    "lv": "Weber",
+    "lv": "Wiewer",
     "level": "B2"
   },
   {
@@ -26351,14 +26348,14 @@ const B2_WORDS = [
     "de": "Wegwerfware",
     "de_article": "die",
     "de_plural": "die Wegwerfwaren",
-    "lv": "Wegwerfprodukt",
+    "lv": "Produkt fir ewechzegeheien",
     "level": "B2"
   },
   {
     "de": "Wehe",
     "de_article": "die",
     "de_plural": "die Wehen",
-    "lv": "Schnéiverwéiung",
+    "lv": "Schnéiwick",
     "level": "B2"
   },
   {
@@ -26378,7 +26375,7 @@ const B2_WORDS = [
     "de": "Weib",
     "de_article": "das",
     "de_plural": "die Weiber",
-    "lv": "Framënsch • Weibsbild",
+    "lv": "Framënsch",
     "level": "B2"
   },
   {
@@ -26391,7 +26388,7 @@ const B2_WORDS = [
     "de": "Weise",
     "de_article": "der",
     "de_plural": "die Weisen",
-    "lv": "Weisen",
+    "lv": "Gescheiten",
     "level": "B2"
   },
   {
@@ -26403,7 +26400,7 @@ const B2_WORDS = [
     "de": "Welpe",
     "de_article": "der",
     "de_plural": "die Welpen",
-    "lv": "Welpen • jonken Hond",
+    "lv": "jonken Hond",
     "level": "B2"
   },
   {
@@ -26430,7 +26427,7 @@ const B2_WORDS = [
     "de": "Wendepunkt",
     "de_article": "der",
     "de_plural": "die Wendepunkte",
-    "lv": "Wendepunkt",
+    "lv": "Wendung",
     "level": "B2"
   },
   {
@@ -26458,14 +26455,14 @@ const B2_WORDS = [
     "de": "Werkstoff",
     "de_article": "der",
     "de_plural": "die Werkstoffe",
-    "lv": "Material • Wierkstoff",
+    "lv": "Material",
     "level": "B2"
   },
   {
     "de": "Werktätige",
     "de_article": "der",
     "de_plural": "die Werktätigen",
-    "lv": "Aarbechter • Schaffenden",
+    "lv": "Aarbechter",
     "level": "B2"
   },
   {
@@ -26494,7 +26491,7 @@ const B2_WORDS = [
       "translation": "Wiesen • Natur",
       "explanation": [
         "Haaptiddi: das Wesen ass e Wuert mat e puer Bedeitungen. Fir d'éischt e Liewewiesen oder eng Kreatur (ein fremdes Wesen); dann de Kär, d'Natur vun enger Saach (das Wesen der Sache); an de Charakter oder d'Natur vun enger Persoun (ein freundliches Wesen).",
-        "Et ass e sächlecht Nomen: das Wesen. De Plural ass die Wesen (ouni Ëmlaut). An der Bedeitung „Kär, Natur“ huet d'Wuert normalerweis kee Plural.",
+        "Et ass e sächlechen Nomen: das Wesen. De Plural ass die Wesen (ouni Ëmlaut). An der Bedeitung „Kär, Natur“ huet d'Wuert normalerweis kee Plural.",
         "Heefegen Ausdrock: im Wesentlichen — am Wesentlechen, am Groussen a Ganzen."
       ],
       "examples": [
@@ -26537,7 +26534,7 @@ const B2_WORDS = [
         "De Kontext bestëmmt d'Bedeitung: mat engem Adjektiv wéi freundlich oder ruhig geet et meeschtens ëm de Charakter."
       ],
       "important": [
-        "Verwiessel et net mat das Wesentliche (dat Wesentlecht) — dat ass en anert Nomen."
+        "Verwiessel et net mat das Wesentliche (dat Wesentlecht) — dat ass en aneren Nomen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -26666,7 +26663,7 @@ const B2_WORDS = [
     "de": "Wettrennen",
     "de_article": "das",
     "de_plural": "die Wettrennen",
-    "lv": "Wettrennen • Course",
+    "lv": "Course",
     "level": "B2"
   },
   {
@@ -26693,7 +26690,7 @@ const B2_WORDS = [
   },
   {
     "de": "widerlich",
-    "lv": "eekleg • widderlech",
+    "lv": "eekleg • degelass",
     "level": "B2"
   },
   {
@@ -26713,7 +26710,7 @@ const B2_WORDS = [
       "translation": "sech widdersetzen",
       "explanation": [
         "Haaptiddi: sich widersetzen heescht sech engem oder enger Saach widdersetzen, Widderstand leeschten — sech net engem Uerder, engem Drock, enger Decisioun oder enger Persoun ënnerwerfen.",
-        "Et ass e reflexivt Verb, dat den Dativ verlaangt: sich jemandem/etwas widersetzen. Formen: widersetzt sich, widersetzte sich, hat sich widersetzt. D'Partikel wider- ass ontrennbar."
+        "Et ass e reflexivt Verb, dat den Dativ verlaangt: sich jemandem/etwas widersetzen. Formen: widersetzt sich, widersetzte sich, hat sich widersetzt. D'Partikel wider- ass net trennbar."
       ],
       "examples": [
         {
@@ -26741,7 +26738,7 @@ const B2_WORDS = [
         },
         {
           "word": "sich wehren gegen",
-          "meaning": "sech wieren géint",
+          "meaning": "sech wiere géint",
           "example": "Er wehrt sich gegen die Vorwürfe. – Hie wiert sech géint d'Reprochen."
         },
         {
@@ -26840,7 +26837,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "wieren"
+                "wiere"
               ]
             }
           },
@@ -26886,35 +26883,35 @@ const B2_WORDS = [
   {
     "de": "Wiederaufbau",
     "de_article": "der",
-    "lv": "Erëmopbau • Rekonstruktioun",
+    "lv": "Opbau • Rekonstruktioun",
     "level": "B2"
   },
   {
     "de": "wiedergeben",
-    "lv": "zréckginn • erëmginn",
+    "lv": "zeréckginn • erëmginn",
     "level": "B2"
   },
   {
     "de": "wildern",
-    "lv": "wilderen",
+    "lv": "braconéieren",
     "level": "B2"
   },
   {
     "de": "Willkür",
     "de_article": "die",
-    "lv": "Wëllkür",
+    "lv": "Willkür",
     "level": "B2"
   },
   {
     "de": "Windbeutel",
     "de_article": "der",
     "de_plural": "die Windbeutel",
-    "lv": "Choux à la crème • Schwätzer",
+    "lv": "Choux à la crème",
     "level": "B2"
   },
   {
     "de": "winden",
-    "lv": "wannen • fléchten",
+    "lv": "wéckelen • flechten",
     "level": "B2"
   },
   {
@@ -26961,7 +26958,7 @@ const B2_WORDS = [
   {
     "de": "Zuflucht",
     "de_article": "die",
-    "lv": "Zouflucht • Ënnerdaach",
+    "lv": "Ënnerdaach • Schutz",
     "level": "B2"
   },
   {
@@ -26973,7 +26970,7 @@ const B2_WORDS = [
   },
   {
     "de": "zureden",
-    "lv": "zouschwätzen • iwwerzeegen",
+    "lv": "zourieden • iwwerzeegen",
     "level": "B2"
   },
   {
@@ -26983,24 +26980,24 @@ const B2_WORDS = [
   },
   {
     "de": "zurückprallen",
-    "lv": "zréckprallen",
+    "lv": "zeréckprallen",
     "level": "B2"
   },
   {
     "de": "zurückweisen",
-    "lv": "zréckweisen • refuséieren",
+    "lv": "zeréckweisen • refuséieren",
     "level": "B2"
   },
   {
     "de": "Zusage",
     "de_article": "die",
     "de_plural": "die Zusagen",
-    "lv": "Zousoe • Verspriechen",
+    "lv": "Zouso • Verspriechen",
     "level": "B2"
   },
   {
     "de": "zusammenfügen",
-    "lv": "zesummefügen",
+    "lv": "verbannen",
     "level": "B2"
   },
   {
@@ -27015,12 +27012,12 @@ const B2_WORDS = [
   },
   {
     "de": "zuströmen",
-    "lv": "zoustréimen",
+    "lv": "stréimen",
     "level": "B2"
   },
   {
     "de": "zuteilen",
-    "lv": "zouweisen • zoudeelen",
+    "lv": "zouweisen • verdeelen",
     "level": "B2"
   },
   {
@@ -27039,19 +27036,19 @@ const B2_WORDS = [
     "de": "Zuwachs",
     "de_article": "der",
     "de_plural": "die Zuwächse",
-    "lv": "Zouwuess • Zounam",
+    "lv": "Zouwuess • Augmentatioun",
     "level": "B2"
   },
   {
     "de": "zuweisen",
-    "lv": "zouweisen • zoudeelen",
+    "lv": "zouweisen • affektéieren",
     "level": "B2",
     "study": {
       "id": "b2-zuweisen",
       "layout": "standardStudy",
-      "translation": "zouweisen • zoudeelen",
+      "translation": "zouweisen • affektéieren",
       "explanation": [
-        "Haaptiddi: zuweisen heescht engem eppes offiziell zouweisen oder zoudeelen (eng Plaz, eng Aufgab, eng Wunneng, Mëttelen) oder eng Persoun enger Plaz zouweisen.",
+        "Haaptiddi: zuweisen heescht engem eppes offiziell zouweisen oder affektéieren (eng Plaz, eng Aufgab, eng Wunneng, Mëttelen) oder eng Persoun enger Plaz zouweisen.",
         "Trennbaart Verb: er weist zu, wies zu, hat zugewiesen. Meeschtens mam Dativ (wiem?) an dem Akkusativ (wat?): jemandem etwas zuweisen. Dacks gëtt och de Passiv benotzt: Mir wurde ein Platz zugewiesen.",
         "D'Wuert ass formell a gëtt an der Sprooch vu Verwaltungen, Schoulen a Firme benotzt."
       ],
@@ -27076,8 +27073,8 @@ const B2_WORDS = [
       "comparison": [
         {
           "word": "zuteilen",
-          "meaning": "zoudeelen",
-          "example": "Man teilt uns die Arbeit zu. – Mir kréien d'Aarbecht zougedeelt."
+          "meaning": "zouweisen",
+          "example": "Man teilt uns die Arbeit zu. – Mir kréien d'Aarbecht zougewisen."
         },
         {
           "word": "zuordnen",
@@ -27095,7 +27092,7 @@ const B2_WORDS = [
         "Den Dativ bezeechent deen, deen eppes kritt: wem? — dem Studenten, der Familie."
       ],
       "important": [
-        "D'Partizip Perfekt ass zugewiesen — zu + gewiesen (weisen – wies – gewiesen)."
+        "De Partizip Perfekt ass zugewiesen — zu + gewiesen (weisen – wies – gewiesen)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -27108,7 +27105,7 @@ const B2_WORDS = [
           ],
           "purple": [
             "zouweisen",
-            "zoudeelen"
+            "affektéieren"
           ]
         },
         "examples": [
@@ -27170,7 +27167,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "zoudeelen"
+                "zouweisen"
               ]
             }
           },
@@ -27226,25 +27223,25 @@ const B2_WORDS = [
   },
   {
     "de": "zuwider",
-    "lv": "zouwidder • géint",
+    "lv": "géint",
     "level": "B2",
     "study": {
       "id": "b2-zuwider",
       "layout": "standardStudy",
-      "translation": "zouwidder • géint",
+      "translation": "géint",
       "explanation": [
-        "Haaptiddi: zuwider ass e Wuert, dat op zwou Manéieren mam Dativ benotzt gëtt. Mat sein — etwas ist mir zuwider — heescht et, datt eppes mir zouwidder ass, mech ekelt oder mir net gefält. No engem Nomen — dem Gesetz zuwider — heescht et géint eppes.",
-        "An der éischter Bedeitung ass zuwider en onverännerlecht Adjektiv: Das ist mir zuwider. An der zweeter steet et meeschtens no engem Nomen am Dativ: dem Gesetz zuwider handeln. Dacks benotzt een déi trennbar Verben zuwiderhandeln (géint eppes handelen) an zuwiderlaufen (engem widdersprieche): Das läuft dem Plan zuwider.",
+        "Haaptiddi: zuwider ass e Wuert, dat op zwou Manéiere mam Dativ benotzt gëtt. Mat sein — etwas ist mir zuwider — heescht et, datt eppes mir widdersteet, mech eekelt oder mir net gefält. No engem Nomen — dem Gesetz zuwider — heescht et géint eppes.",
+        "An der éischter Bedeitung ass zuwider en Adjektiv, dat onverännert bleift: Das ist mir zuwider. An der zweeter steet et meeschtens no engem Nomen am Dativ: dem Gesetz zuwider handeln. Dacks benotzt een déi trennbar Verben zuwiderhandeln (géint eppes handelen) an zuwiderlaufen (engem widderspriechen): Das läuft dem Plan zuwider.",
         "Et ass e formellt, e bësse literarescht Wuert."
       ],
       "examples": [
         {
           "de": "Dieser Geruch ist mir zuwider.",
-          "lv": "Dëse Geroch ass mir zouwidder."
+          "lv": "Dëse Geroch widdersteet mir."
         },
         {
           "de": "Lügen ist ihm zuwider.",
-          "lv": "Léien ass him zouwidder."
+          "lv": "Léie widdersteet him."
         },
         {
           "de": "Das läuft dem Gesetz zuwider.",
@@ -27273,12 +27270,12 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Behal ee Saz: Das ist mir zuwider. — Dat ass mir zouwidder / dat kann ech net ausstoen.",
-        "Mat zuwider benotzt een ëmmer den Dativ, deen dovirsteet: mir, ihm, dem Gesetz."
+        "Behal ee Saz: Das ist mir zuwider. — Dat widdersteet mir / dat kann ech net ausstoen.",
+        "Mat zuwider benotzt een ëmmer den Dativ, dee virdru steet: mir, ihm, dem Gesetz."
       ],
       "important": [
-        "Mat zuwider benotzt een keen Akkusativ: net mich zuwider, mee mir zuwider.",
-        "An der Bedeitung „géint eppes“ steet zuwider meeschtens nom Nomen: dem Gesetz zuwider; entgegen steet meeschtens dervir: entgegen dem Gesetz."
+        "Mat zuwider benotzt ee keen Akkusativ: net mich zuwider, mee mir zuwider.",
+        "An der Bedeitung „géint eppes“ steet zuwider meeschtens nom Nomen: dem Gesetz zuwider; entgegen steet meeschtens virdrun: entgegen dem Gesetz."
       ],
       "sectionAccents": {
         "explanation": {
@@ -27292,8 +27289,8 @@ const B2_WORDS = [
             "Das ist mir zuwider"
           ],
           "purple": [
-            "zouwidder",
-            "ekelt",
+            "widdersteet",
+            "eekelt",
             "gefält",
             "géint"
           ]
@@ -27307,7 +27304,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "zouwidder"
+                "widdersteet"
               ]
             }
           },
@@ -27319,7 +27316,7 @@ const B2_WORDS = [
             },
             "lv": {
               "purple": [
-                "zouwidder"
+                "widdersteet"
               ]
             }
           },
@@ -27357,7 +27354,7 @@ const B2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Entgéint"
+                "entgéint"
               ]
             }
           },
@@ -27422,7 +27419,7 @@ const B2_WORDS = [
   },
   {
     "de": "zwanglos",
-    "lv": "zwanglos • ongezwongen",
+    "lv": "spontan • ongezwongen",
     "level": "B2"
   },
   {
@@ -27438,7 +27435,7 @@ const B2_WORDS = [
   {
     "de": "Zwielicht",
     "de_article": "das",
-    "lv": "Zwilicht • Dämmerung",
+    "lv": "Dämmerung",
     "level": "B2"
   },
   {
@@ -27459,7 +27456,7 @@ const B2_WORDS = [
     "de": "Zwischenraum",
     "de_article": "der",
     "de_plural": "die Zwischenräume",
-    "lv": "Zwëschenraum",
+    "lv": "Zwëscheraum",
     "level": "B2"
   },
   {
@@ -27473,7 +27470,7 @@ const B2_WORDS = [
       "explanation": [
         "Haaptiddi: wechseln heescht eng Saach duerch eng aner ersetzen oder Geld wiesselen: Geld wechseln, die Schule wechseln, den Reifen wechseln. Intransitiv benotzt kann et och heeschen, sech änneren, variéieren (Das Wetter wechselt).",
         "Formen: wechselt, wechselte, hat gewechselt. Dat transitivt Verb verlaangt den Akkusativ: etwas wechseln. Fir e Wiessel vun der Richtung benotzt een d'Präpositiounen in/auf/zu: Er wechselt zu einem anderen Verein.",
-        "D'Nomen ass der Wechsel (de Wiessel). Wann een eng Saach anescht mécht (ouni se ze ersetzen), benotzt een éischter ändern oder sich verändern."
+        "Den Nomen ass der Wechsel (de Wiessel). Wann een eng Saach anescht mécht (ouni se ze ersetzen), benotzt een éischter ändern oder sich verändern."
       ],
       "examples": [
         {
@@ -27497,7 +27494,7 @@ const B2_WORDS = [
         {
           "word": "ändern",
           "meaning": "änneren",
-          "example": "Ich ändere meinen Plan. – Ech änneren mäi Plang."
+          "example": "Ich ändere meinen Plan. – Ech ännere mäi Plang."
         },
         {
           "word": "tauschen",
@@ -27511,7 +27508,7 @@ const B2_WORDS = [
         }
       ],
       "tip": [
-        "Fir Geld ze wiesselen, seet een Geld wechseln; fir Klengs ze froen: Können Sie mir das wechseln?",
+        "Fir Geld ze wiesselen, seet ee Geld wechseln; fir Mënz ze froen: Können Sie mir das wechseln?",
         "Wann s du eppes duerch eppes Neies ersetz, ass et wechseln: den Reifen, die Wohnung, den Beruf."
       ],
       "important": [
@@ -27661,7 +27658,7 @@ const B2_WORDS = [
       "translation": "bidden",
       "explanation": [
         "Haaptiddi: bieten heescht ubidden, offréieren (e Präis, eng Méiglechkeet, Hëllef) oder bidden, verschafen (eng Vue, Sécherheet, Ënnerhalung). De Sujet kann eng Persoun sinn, mee och eng Plaz oder eng Institutioun.",
-        "Staarkt Verb: er bietet, bot, hat geboten. Meeschtens mam Akkusativ, an d'Persoun am Dativ: jemandem etwas bieten. Fir bei enger Versteigerung oder bei engem Kaf e Präis ze bidden: Wie viel bietest du?",
+        "Staarkt Verb: er bietet, bot, hat geboten. Meeschtens mam Akkusativ, an d'Persoun am Dativ: jemandem etwas bieten. Fir bei enger Stee oder bei engem Kaf e Präis ze bidden: Wie viel bietest du?",
         "Mat der trennbarer Partikel bezeechent anbieten eng konkret Offer, déi een engem mécht; dat einfacht bieten beschreift dacks, wat eng Plaz oder eng Saach brénge kann."
       ],
       "examples": [
@@ -27690,7 +27687,7 @@ const B2_WORDS = [
         },
         {
           "word": "gewähren",
-          "meaning": "gewähren, accordéieren",
+          "meaning": "accordéieren",
           "example": "Die Bank gewährt einen Kredit. – D'Bank accordéiert e Kredit."
         },
         {
@@ -27845,7 +27842,7 @@ const B2_WORDS = [
       "explanation": [
         "Haaptiddi: anbieten heescht engem eppes ubidden, offréieren: e Gedrénks, Hëllef, eng Aarbecht, e Produit oder e Service. D'Persoun entscheet selwer, ob se d'Offer unhëlt oder net.",
         "Trennbaart Verb: er bietet an, bot an, hat angeboten. Konstruktioun: jemandem etwas anbieten. Mat engem Infinitiv: Er bot an, mich zu fahren. Reflexiv heescht sich anbieten sech ubidden, sech als evident opdrängen: Das bietet sich an (dat bitt sech un).",
-        "D'Nomen ass das Angebot (d'Offer, den Ugebot)."
+        "Den Nomen ass das Angebot (d'Offer, d'Angebot)."
       ],
       "examples": [
         {
@@ -27878,7 +27875,7 @@ const B2_WORDS = [
         },
         {
           "word": "empfehlen",
-          "meaning": "recommandéieren, uroden",
+          "meaning": "recommandéieren, roden",
           "example": "Ich empfehle dir das Buch. – Ech recommandéieren dir dat Buch."
         }
       ],
@@ -27902,7 +27899,7 @@ const B2_WORDS = [
           ],
           "purple": [
             "ubidden",
-            "Ugebot",
+            "Angebot",
             "bitt"
           ]
         },
@@ -28024,7 +28021,7 @@ const B2_WORDS = [
       "explanation": [
         "Haaptiddi: fordern heescht eppes fuerderen, energesch verlaangen, op dat een e Recht huet oder dat een als ugemooss ugesäit. Dat ass meeschtens méi staark wéi bitten (bieden, froen).",
         "Schwaacht Verb: er fordert, forderte, hat gefordert. Dat, wat ee verlaangt — Akkusativ, vu wiem — von + Dativ: etwas von jemandem fordern. Et kann och en Niewesaz mat dass kommen. Am iwwerdroene Sënn kann fordern heeschen, Affer fuerderen: Der Unfall forderte zwei Todesopfer.",
-        "Opgepasst op dat ähnlecht Wuert: fordern (fuerderen) a fördern (fërderen) ënnerscheede sech duerch den Ëmlaut."
+        "Opgepasst op dat änlecht Wuert: fordern (fuerderen) a fördern (fërderen) ënnerscheede sech duerch den Ëmlaut."
       ],
       "examples": [
         {
@@ -28063,7 +28060,7 @@ const B2_WORDS = [
       ],
       "tip": [
         "Fir vun engem eppes ze fuerderen: etwas von jemandem fordern (von + Dativ).",
-        "Ënnerscheed d'Paar fordern — fördern: o ouni Ëmlaut ass fuerderen; ö ass fërderen."
+        "Ënnerscheed d'Puer fordern — fördern: o ouni Ëmlaut ass fuerderen; ö ass fërderen."
       ],
       "important": [
         "D'Persoun, vun där een eppes verlaangt, gëtt normalerweis mat von uginn: etwas von jemandem fordern."
@@ -28210,7 +28207,7 @@ const B2_WORDS = [
       "translation": "fërderen • ënnerstëtzen",
       "explanation": [
         "Haaptiddi: fördern heescht fërderen, ënnerstëtzen, eppes hëllefen, sech z'entwéckelen — en Talent, d'Gesondheet, d'Wirtschaft, e Projet. Et geet dacks och ëm eng finanziell Ënnerstëtzung.",
-        "Schwaacht Verb: er fördert, förderte, hat gefördert. Ëmmer mam Akkusativ: etwas/jemanden fördern. D'Nomen ass die Förderung (Förderung, Ënnerstëtzung).",
+        "Schwaacht Verb: er fördert, förderte, hat gefördert. Ëmmer mam Akkusativ: etwas/jemanden fördern. Den Nomen ass die Förderung (Fërderung, Ënnerstëtzung).",
         "Opgepasst: fördern (mat ö) ass en anert Wuert wéi fordern (fuerderen)."
       ],
       "examples": [
@@ -28250,7 +28247,7 @@ const B2_WORDS = [
       ],
       "tip": [
         "Wann eppes hëlleft, sech z'entwéckelen, benotz fördern: das Wachstum, die Gesundheit, die Kinder.",
-        "D'Nomen die Förderung: staatliche Förderung — staatlech Ënnerstëtzung."
+        "Den Nomen die Förderung: staatliche Förderung — staatlech Ënnerstëtzung."
       ],
       "important": [
         "fördern verlaangt den Akkusativ an net den Dativ (am Géigesaz zu helfen): Er fördert mich."
@@ -28394,7 +28391,7 @@ const B2_WORDS = [
       "layout": "standardStudy",
       "translation": "sech verlafen",
       "explanation": [
-        "Haaptiddi: sich verlaufen heescht sech zu Fouss verlafen — vum richtege Wee ofkommen an net méi wëssen, wou ee ass.",
+        "Haaptiddi: sich verlaufen heescht sech zu Fouss verlafen — vum richtege Wee ofkommen an net méi wëssen, wou een ass.",
         "Reflexivt Verb: ich verlaufe mich, er verläuft sich, verlief sich, hat sich verlaufen. Am Perfekt gëtt haben benotzt. Meeschtens steet eng Plaz derbäi: im Wald, in der Stadt, in den Bergen.",
         "Wann ee sech mam Auto verléiert, seet ee sich verfahren; sich verirren ass méi allgemeng a kann och heeschen, datt e Mënsch (oder en Déier) ewechleeft an net méi heemfënnt."
       ],

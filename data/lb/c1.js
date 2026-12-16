@@ -3,12 +3,12 @@ const C1_WORDS = [
     "de": "Wahrnehmung",
     "de_article": "die",
     "de_plural": "die Wahrnehmungen",
-    "lv": "Wouerhuelung • Perceptioun",
+    "lv": "Perceptioun",
     "level": "C1"
   },
   {
     "de": "gewährleisten",
-    "lv": "garantéieren • gewährleeschten",
+    "lv": "garantéieren",
     "level": "C1"
   },
   {
@@ -92,7 +92,7 @@ const C1_WORDS = [
   },
   {
     "de": "anderweitig",
-    "lv": "anerwäiteg • soss",
+    "lv": "anerwäerts • soss",
     "level": "C1"
   },
   {
@@ -120,12 +120,12 @@ const C1_WORDS = [
     "de": "Abart",
     "de_article": "die",
     "de_plural": "die Abarten",
-    "lv": "Ofaart • Variant",
+    "lv": "Variant • Ofwäichung",
     "level": "C1"
   },
   {
     "de": "abstumpfen",
-    "lv": "ofstompen",
+    "lv": "stompeg maachen",
     "level": "C1"
   },
   {
@@ -144,7 +144,7 @@ const C1_WORDS = [
   },
   {
     "de": "ächten",
-    "lv": "ächten • ausstoussen",
+    "lv": "ausstoussen",
     "level": "C1"
   },
   {
@@ -205,7 +205,7 @@ const C1_WORDS = [
     "de": "Zivilgesetzbuch",
     "de_article": "das",
     "de_plural": "die Zivilgesetzbücher",
-    "lv": "Code civil • Zivilgesetzbuch",
+    "lv": "Code civil",
     "level": "C1"
   },
   {
@@ -243,7 +243,7 @@ const C1_WORDS = [
     "de": "Autokennzeichen",
     "de_article": "das",
     "de_plural": "die Autokennzeichen",
-    "lv": "Nummerplack",
+    "lv": "Plackennummer",
     "level": "C1"
   },
   {
@@ -255,7 +255,7 @@ const C1_WORDS = [
   },
   {
     "de": "bekannt geben",
-    "lv": "matdeelen • bekanntginn",
+    "lv": "matdeelen • bekannt ginn",
     "level": "C1"
   },
   {
@@ -291,7 +291,7 @@ const C1_WORDS = [
     "de": "Besichtigung",
     "de_article": "die",
     "de_plural": "die Besichtigungen",
-    "lv": "Besiichtegung • Visite",
+    "lv": "Visitt",
     "level": "C1"
   },
   {
@@ -317,7 +317,7 @@ const C1_WORDS = [
     "de": "Dampfbügeleisen",
     "de_article": "das",
     "de_plural": "die Dampfbügeleisen",
-    "lv": "Dampbigeleisen",
+    "lv": "Dampstreckeisen",
     "level": "C1"
   },
   {
@@ -367,7 +367,7 @@ const C1_WORDS = [
       "translation": "Eefamilljenhaus",
       "explanation": [
         "Haaptiddi: das Einfamilienhaus ass en Haus fir eng eenzeg Famill — fräistoend oder mat Noperen, mee mat enger eenzeger Wunneng an normalerweis mat engem eegene Gaart.",
-        "Neutrum-Substantiv: das Einfamilienhaus, Pluralform die Einfamilienhäuser. Et besteet aus Ein- + Familien- (Verbindungsform vu Familie) + Haus, grad wéi d'Lëtzebuergescht Eefamilljenhaus.",
+        "Neutrum-Substantiv: das Einfamilienhaus, Pluralform die Einfamilienhäuser. Et besteet aus Ein- + Familien- (Verbindungsform vu Familie) + Haus, grad wéi dat lëtzebuergescht Eefamilljenhaus.",
         "De Géigendeel ass das Mehrfamilienhaus (Méifamilljenhaus, Haus mat e puer Wunnengen)."
       ],
       "examples": [
@@ -410,7 +410,7 @@ const C1_WORDS = [
         "Heefeg Verbindung: ein Einfamilienhaus bauen / kaufen / mieten."
       ],
       "important": [
-        "En Einfamilienhaus ass net datselwecht wéi eng Villa: et kann och e ganz einfacht Haus sinn."
+        "En Einfamilienhaus ass net dat selwecht wéi eng Villa: et kann och e ganz einfacht Haus sinn."
       ],
       "sectionAccents": {
         "explanation": {
@@ -572,12 +572,12 @@ const C1_WORDS = [
   },
   {
     "de": "fabelhaft",
-    "lv": "fabelhaft • genial",
+    "lv": "wonnerbar • genial",
     "level": "C1"
   },
   {
     "de": "fehlerhaft",
-    "lv": "feelerhaft",
+    "lv": "falsch",
     "level": "C1"
   },
   {
@@ -608,7 +608,7 @@ const C1_WORDS = [
     "de": "Gepäckträger",
     "de_article": "der",
     "de_plural": "die Gepäckträger",
-    "lv": "Gepäckdréier • Porte-bagage",
+    "lv": "Gepäckdréier",
     "level": "C1"
   },
   {
@@ -630,12 +630,12 @@ const C1_WORDS = [
   },
   {
     "de": "geschmacklos",
-    "lv": "geschmacklos",
+    "lv": "ouni Geschmaach",
     "level": "C1"
   },
   {
     "de": "geschmackvoll",
-    "lv": "geschmackvoll",
+    "lv": "mat Geschmaach",
     "level": "C1"
   },
   {
@@ -665,13 +665,13 @@ const C1_WORDS = [
     "de": "Gipfel",
     "de_article": "der",
     "de_plural": "die Gipfel",
-    "lv": "Spëtzt • Gipfel",
+    "lv": "Spëtzt • Sommet",
     "level": "C1"
   },
   {
     "de": "Hausangestellte",
     "de_article": "die",
-    "lv": "Hausangestallt • Haushälterin",
+    "lv": "Haushälterin",
     "level": "C1"
   },
   {
@@ -742,7 +742,7 @@ const C1_WORDS = [
     "de": "Kabelanschluss",
     "de_article": "der",
     "de_plural": "die Kabelanschlüsse",
-    "lv": "Kabelanschloss",
+    "lv": "Kabeluschloss",
     "level": "C1"
   },
   {
@@ -762,7 +762,7 @@ const C1_WORDS = [
     "de": "Pressekampagne",
     "de_article": "die",
     "de_plural": "die Pressekampagnen",
-    "lv": "Pressekampagne",
+    "lv": "Pressecampagne",
     "level": "C1"
   },
   {
@@ -793,7 +793,7 @@ const C1_WORDS = [
   },
   {
     "de": "krampfhaft",
-    "lv": "krampfhaft",
+    "lv": "wéi e Kramp • gezwongen",
     "level": "C1"
   },
   {
@@ -859,7 +859,7 @@ const C1_WORDS = [
     "de": "Modezeitschrift",
     "de_article": "die",
     "de_plural": "die Modezeitschriften",
-    "lv": "Moudemagazin",
+    "lv": "Moudemagasinn",
     "level": "C1"
   },
   {
@@ -885,7 +885,7 @@ const C1_WORDS = [
     "de": "Nationaltracht",
     "de_article": "die",
     "de_plural": "die Nationaltrachten",
-    "lv": "Nationaltracht",
+    "lv": "Nationaltruecht",
     "level": "C1"
   },
   {
@@ -954,7 +954,7 @@ const C1_WORDS = [
       ],
       "tip": [
         "Gëtt mat Präpositioune benotzt: in der Öffentlichkeit (wou?), an die Öffentlichkeit (wouhin?).",
-        "Eng ähnlech Bedeitung huet die Allgemeinheit (all d'Leit zesummen)."
+        "Eng änlech Bedeitung huet die Allgemeinheit (all d'Leit zesummen)."
       ],
       "important": [
         "D'Pluralform gëtt normalerweis net benotzt: die Öffentlichkeiten ass seelen."
@@ -1144,7 +1144,7 @@ const C1_WORDS = [
         "An der Politik heescht et eine Partei wählen oder für eine Partei stimmen."
       ],
       "important": [
-        "Die Partei an die Party (Fest) klénge änlech, mee d'Bedeitung ass eng ganz aner (allebéid kommen awer vum laténgesche pars — Deel)."
+        "Die Partei an die Party (Fest) kléngen änlech, mee d'Bedeitung ass eng ganz aner (béid kommen awer vum laténgesche pars — Deel)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -1555,7 +1555,7 @@ const C1_WORDS = [
     "de": "Scheibenwischer",
     "de_article": "der",
     "de_plural": "die Scheibenwischer",
-    "lv": "Scheiwewëscher",
+    "lv": "Wischer",
     "level": "C1"
   },
   {
@@ -1574,13 +1574,13 @@ const C1_WORDS = [
   },
   {
     "de": "schmerzhaft",
-    "lv": "schmäerzhaft",
+    "lv": "wéi",
     "level": "C1"
   },
   {
     "de": "Schneewittchen",
     "de_article": "das",
-    "lv": "Schnéiwäisschen",
+    "lv": "Schnéiwittchen",
     "level": "C1"
   },
   {
@@ -1614,7 +1614,7 @@ const C1_WORDS = [
     "de": "Schwiegertochter",
     "de_article": "die",
     "de_plural": "die Schwiegertöchter",
-    "lv": "Schwéierduechter",
+    "lv": "Schnauer",
     "level": "C1"
   },
   {
@@ -1628,7 +1628,7 @@ const C1_WORDS = [
     "de": "Selbstbedienung",
     "de_article": "die",
     "de_plural": "die Selbstbedienungen",
-    "lv": "Selbstbedienung",
+    "lv": "Selfservice",
     "level": "C1"
   },
   {
@@ -1641,7 +1641,7 @@ const C1_WORDS = [
     "de": "Stadtrundfahrt",
     "de_article": "die",
     "de_plural": "die Stadtrundfahrten",
-    "lv": "Stadronnfaart",
+    "lv": "Tour duerch d'Stad",
     "level": "C1"
   },
   {
@@ -1667,7 +1667,7 @@ const C1_WORDS = [
     "de": "Strampelhöschen",
     "de_article": "das",
     "de_plural": "die Strampelhöschen",
-    "lv": "Strampler",
+    "lv": "Strampelbox",
     "level": "C1"
   },
   {
@@ -1727,7 +1727,7 @@ const C1_WORDS = [
     "de": "Unternehmen",
     "de_article": "das",
     "de_plural": "die Unternehmen",
-    "lv": "Entreprise • Ënnerhuelen",
+    "lv": "Entreprise",
     "level": "C1"
   },
   {
@@ -1744,7 +1744,7 @@ const C1_WORDS = [
     "de": "Heiratsurkunde",
     "de_article": "die",
     "de_plural": "die Heiratsurkunden",
-    "lv": "Bestietnesakt • Heiratsurkund",
+    "lv": "Bestietnesakt",
     "level": "C1"
   },
   {
@@ -1801,7 +1801,7 @@ const C1_WORDS = [
   },
   {
     "de": "verschließen",
-    "lv": "zouspären • verschléissen",
+    "lv": "zouspären",
     "level": "C1"
   },
   {
@@ -1852,7 +1852,7 @@ const C1_WORDS = [
   },
   {
     "de": "vorteilhaft",
-    "lv": "virdeelhaft",
+    "lv": "favorabel • profitabel",
     "level": "C1"
   },
   {
@@ -1881,8 +1881,8 @@ const C1_WORDS = [
       "layout": "standardStudy",
       "translation": "resuméieren • zesummefaassen",
       "explanation": [
-        "Haaptiddi: zusammenfassen heescht dat Wichtegst aus engem Text, enger Ried oder aus Resultater kuerz zesummefaassen; et kann och heeschen, e puer Saachen zu engem Ganzen ze vereenegen.",
-        "Trennbaart Verb: er fasst zusammen, fasste zusammen, hat zusammengefasst. Dat, wat ee zesummefaasst, steet am Akkusativ: einen Text zusammenfassen. Dacks follegt in + Dativ oder zu + Dativ: in einem Satz zusammenfassen. D'Substantiv ass die Zusammenfassung.",
+        "Haaptiddi: zusammenfassen heescht dat Wichtegst aus engem Text, enger Ried oder aus Resultater kuerz zesummefaassen; et kann och heeschen, e puer Saachen zu engem Ganzen ze vereenen.",
+        "Trennbaart Verb: er fasst zusammen, fasste zusammen, hat zusammengefasst. Dat, wat een zesummefaasst, steet am Akkusativ: einen Text zusammenfassen. Dacks kënnt in + Dativ oder zu + Dativ: in einem Satz zusammenfassen. D'Substantiv ass die Zusammenfassung.",
         "Um Ufank vum Saz gëtt dacks zusammenfassend (kuerz gesot, zesummegefaasst) benotzt: Zusammenfassend lässt sich sagen …"
       ],
       "examples": [
@@ -1922,7 +1922,7 @@ const C1_WORDS = [
       ],
       "tip": [
         "Denk un d'Trennung: Ich fasse den Text zusammen, mee am Niewesaz …, weil ich den Text zusammenfasse.",
-        "No zusammenfassen follegt dacks in einem Satz / in drei Punkten."
+        "No zusammenfassen kënnt dacks in einem Satz / in drei Punkten."
       ],
       "important": [
         "De Partizip Perfekt ass zusammengefasst (mat -ge- tëscht zusammen a fasst).",
@@ -1942,7 +1942,7 @@ const C1_WORDS = [
           ],
           "purple": [
             "zesummefaassen",
-            "vereenegen"
+            "vereenen"
           ]
         },
         "examples": [
@@ -2109,7 +2109,7 @@ const C1_WORDS = [
       "translation": "Wiel • Walen",
       "explanation": [
         "Haaptiddi: die Wahl heescht Wiel (wann ee vu verschiddene Méiglechkeeten eppes eraussicht) a Wal (wa Leit an en Amt gewielt ginn).",
-        "Feminint Substantiv: die Wahl, Pluralform die Wahlen. Fir d'Walen gëtt ganz dacks de Plural benotzt: die Wahlen finden statt. D'Wiel steet normalerweis am Singular: die Wahl haben, keine andere Wahl haben.",
+        "Feminint Substantiv: die Wahl, Pluralform die Wahlen. Fir d'Wale gëtt ganz dacks de Plural benotzt: die Wahlen finden statt. D'Wiel steet normalerweis am Singular: die Wahl haben, keine andere Wahl haben.",
         "Verbindungen: eine Wahl treffen (eng Wiel treffen), zur Wahl gehen (wiele goen), die Wahl gewinnen (d'Wale gewannen)."
       ],
       "examples": [
@@ -2314,14 +2314,14 @@ const C1_WORDS = [
     "de": "Abschleppdienst",
     "de_article": "der",
     "de_plural": "die Abschleppdienste",
-    "lv": "Ofschleppdéngscht • Depannage",
+    "lv": "Ofschleefdéngscht • Depannage",
     "level": "C1"
   },
   {
     "de": "Abteilungsleiter",
     "de_article": "der",
     "de_plural": "die Abteilungsleiter",
-    "lv": "Chef de service • Abteilungsleeder",
+    "lv": "Chef de service",
     "level": "C1"
   },
   {
@@ -2338,7 +2338,7 @@ const C1_WORDS = [
   },
   {
     "de": "augenscheinlich",
-    "lv": "anscheinend • offensichtlech",
+    "lv": "offensichtlech",
     "level": "C1"
   },
   {
@@ -2369,7 +2369,7 @@ const C1_WORDS = [
   },
   {
     "de": "beanspruchen",
-    "lv": "beuspruchen • fuerderen",
+    "lv": "fuerderen • reklaméieren",
     "level": "C1"
   },
   {
@@ -2381,22 +2381,22 @@ const C1_WORDS = [
   },
   {
     "de": "bedingungslos",
-    "lv": "bedingungslos",
+    "lv": "ouni Konditiounen",
     "level": "C1"
   },
   {
     "de": "Befangenheit",
     "de_article": "die",
     "de_plural": "die Befangenheiten",
-    "lv": "Befaangenheet • Verleeënheet",
+    "lv": "Verleeënheet",
     "level": "C1",
     "study": {
       "id": "c1-befangenheit",
       "layout": "standardStudy",
-      "translation": "Befaangenheet • Verleeënheet",
+      "translation": "Verleeënheet",
       "explanation": [
-        "Haaptiddi: die Befangenheit ass Verleeënheet oder eng schei Onsécherheet, déi sech an enger friemer Situatioun oder virun anere Leit weist. Juristesch heescht et och Befaangenheet, also datt e Riichter oder en Expert net objektiv ass.",
-        "Feminint Substantiv: die Befangenheit, eng Pluralform gëtt et normalerweis net. D'Adjektiv ass befangen (verleeën, befaangen, net objektiv).",
+        "Haaptiddi: die Befangenheit ass Verleeënheet oder eng schei Onsécherheet, déi sech an enger friemer Situatioun oder virun anere Leit weist. Juristesch heescht et och, datt e Riichter oder en Expert net objektiv ass.",
+        "Feminint Substantiv: die Befangenheit, eng Pluralform gëtt et normalerweis net. D'Adjektiv ass befangen (verleeën, parteiesch, net objektiv).",
         "Viru Geriicht bezeechent den Ausdrock Besorgnis der Befangenheit en Zweiwel un der Objektivitéit vum Riichter; dovun ofgeleet ass Befangenheitsantrag (Antrag, fir e Riichter ofzeleenen)."
       ],
       "examples": [
@@ -2406,15 +2406,15 @@ const C1_WORDS = [
         },
         {
           "de": "Sie sprach ohne jede Befangenheit vor der Gruppe.",
-          "lv": "Si huet ouni déi mannste Verleeënheet virum Grupp geschwat."
+          "lv": "Si huet ouni déi mannst Verleeënheet virum Grupp geschwat."
         },
         {
           "de": "Vor Fremden hatte das Kind eine gewisse Befangenheit.",
-          "lv": "Viru Friemen hat d'Kand eng gewëssen Verleeënheet."
+          "lv": "Viru Friemen hat d'Kand eng gewësse Verleeënheet."
         },
         {
           "de": "Der Anwalt stellte einen Antrag wegen Befangenheit des Richters.",
-          "lv": "Den Affekot huet en Antrag wéinst Befaangenheet vum Riichter gestallt."
+          "lv": "Den Affekot huet en Antrag gestallt, well de Riichter parteiesch wier."
         }
       ],
       "comparison": [
@@ -2425,17 +2425,17 @@ const C1_WORDS = [
         },
         {
           "word": "die Voreingenommenheit",
-          "meaning": "Viruerteel, Partei-Huelen",
-          "example": "Ihre Voreingenommenheit stört mich. – Hir Viruerteeler stéiere mech."
+          "meaning": "Virurteel, Partei-Huelen",
+          "example": "Ihre Voreingenommenheit stört mich. – Hir Virurteeler stéiere mech."
         },
         {
           "word": "die Schüchternheit",
-          "meaning": "Scheiheet",
-          "example": "Seine Schüchternheit verschwand. – Seng Scheiheet ass verschwonnen."
+          "meaning": "Schei",
+          "example": "Seine Schüchternheit verschwand. – Seng Schei ass verschwonnen."
         }
       ],
       "tip": [
-        "Wann et viru Geriicht ëm Befangenheit geet, ass d'Bedeitung Befaangenheet (Mangel un Objektivitéit), net Verleeënheet.",
+        "Wann et viru Geriicht ëm Befangenheit geet, ass d'Bedeitung Mangel un Objektivitéit, net Verleeënheet.",
         "An der Bedeitung Verleeënheet ass d'Wuert éischter geschriwwe Sprooch; am Alldag seet ee méi dacks verlegen sein."
       ],
       "important": [
@@ -2451,7 +2451,7 @@ const C1_WORDS = [
           ],
           "purple": [
             "Verleeënheet",
-            "Befaangenheet"
+            "net objektiv"
           ]
         },
         "examples": [
@@ -2499,7 +2499,7 @@ const C1_WORDS = [
             },
             "lv": {
               "purple": [
-                "Befaangenheet"
+                "parteiesch"
               ]
             }
           }
@@ -2525,7 +2525,7 @@ const C1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Viruerteel"
+                "Virurteel"
               ]
             }
           },
@@ -2537,7 +2537,7 @@ const C1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Scheiheet"
+                "Schei"
               ]
             }
           }
@@ -2580,7 +2580,7 @@ const C1_WORDS = [
   },
   {
     "de": "beispielhaft",
-    "lv": "beispillhaft • exemplaresch",
+    "lv": "virbildlech • exemplaresch",
     "level": "C1"
   },
   {
@@ -2599,7 +2599,7 @@ const C1_WORDS = [
     "de": "Belegschaft",
     "de_article": "die",
     "de_plural": "die Belegschaften",
-    "lv": "Personal • Belegschaft",
+    "lv": "Personal",
     "level": "C1"
   },
   {
@@ -2628,7 +2628,7 @@ const C1_WORDS = [
   },
   {
     "de": "bereitwillig",
-    "lv": "bereetwëlleg",
+    "lv": "hëllefsbereet",
     "level": "C1"
   },
   {
@@ -2649,25 +2649,25 @@ const C1_WORDS = [
     "de": "Berufung",
     "de_article": "die",
     "de_plural": "die Berufungen",
-    "lv": "Beruffung • Appell",
+    "lv": "Vocatioun",
     "level": "C1",
     "study": {
       "id": "c1-berufung",
       "layout": "standardStudy",
-      "translation": "Beruffung • Appell",
+      "translation": "Vocatioun",
       "explanation": [
-        "Haaptiddi: die Berufung ass e Wuert mat e puer Bedeitungen. Beruffung (en banneschte Ruff fir e Beruff), Ernennung an en Amt (besonnesch op enger Universitéit), Beruffe op eppes (unter Berufung auf) an am Droit den Appel (Berufung einlegen).",
+        "Haaptiddi: die Berufung ass e Wuert mat e puer Bedeitungen. Vocatioun (dat bannescht Gefill, fir e Beruff gemaach ze sinn), Ernennung an en Amt (besonnesch op enger Universitéit), d'Beruffen op eppes (unter Berufung auf) an am Droit den Appel (Berufung einlegen).",
         "Feminint Substantiv: die Berufung, Pluralform die Berufungen. D'Verb dozou ass berufen; sech op eppes beruffen heescht sich berufen auf + Akkusativ.",
         "D'Bedeitung hänkt meeschtens vun der Verbindung of: Berufung einlegen — an den Appel goen; unter Berufung auf — andeems ee sech op eppes beruff."
       ],
       "examples": [
         {
           "de": "Sie spürt die Berufung zur Ärztin.",
-          "lv": "Si spiert d'Beruffung, Doktesch ze ginn."
+          "lv": "Si spiert d'Vocatioun, Doktesch ze ginn."
         },
         {
           "de": "Die Anwältin legte gegen das Urteil Berufung ein.",
-          "lv": "D'Affekotin ass géint d'Uerteel an den Appel gaangen."
+          "lv": "D'Affekotin ass géint d'Urteel an den Appel gaangen."
         },
         {
           "de": "Er lehnte die Fragen unter Berufung auf das Datenschutzgesetz ab.",
@@ -2686,21 +2686,21 @@ const C1_WORDS = [
         },
         {
           "word": "der Einspruch",
-          "meaning": "Asprooch, Recours",
-          "example": "Er legte Einspruch ein. – Hien huet Asprooch erhuewen."
+          "meaning": "Recours",
+          "example": "Er legte Einspruch ein. – Hien huet Recours agereecht."
         },
         {
           "word": "die Revision",
-          "meaning": "Kassatioun (Revisioun)",
+          "meaning": "Cassatioun (Revisioun)",
           "example": "Die Revision wurde abgelehnt. – D'Revisioun gouf ofgeleent."
         }
       ],
       "tip": [
         "Léier zwou fest Verbindungen: Berufung einlegen (an den Appel goen) an unter Berufung auf (andeems ee sech op eppes beruff).",
-        "Der Beruf (de Beruff) an die Berufung (d'Beruffung) si verwandt, mee bedeite verschidde Saachen."
+        "Der Beruf (de Beruff) an die Berufung (d'Vocatioun) si verwandt, mee bedeite verschidde Saachen."
       ],
       "important": [
-        "Den Appel am däitsche Rechtssystem (Berufung) ass net datselwecht wéi d'Revision, déi just iwwerpréift, ob d'Gesetz richteg ugewannt gouf."
+        "Den Appel am däitsche Rechtssystem (Berufung) ass net dat selwecht wéi d'Revision, déi just iwwerpréift, ob d'Gesetz richteg ugewannt gouf."
       ],
       "sectionAccents": {
         "explanation": {
@@ -2709,8 +2709,8 @@ const C1_WORDS = [
             "Berufungen"
           ],
           "purple": [
-            "Beruffung",
-            "Beruffung",
+            "Vocatioun",
+            "Beruffen",
             "Ernennung",
             "Appel",
             "an den Appel goen"
@@ -2725,7 +2725,7 @@ const C1_WORDS = [
             },
             "lv": {
               "purple": [
-                "Beruffung"
+                "Vocatioun"
               ]
             }
           },
@@ -2787,7 +2787,7 @@ const C1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Asprooch"
+                "Recours"
               ]
             }
           },
@@ -2799,7 +2799,7 @@ const C1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Kassatioun"
+                "Cassatioun"
               ]
             }
           }
@@ -2844,7 +2844,7 @@ const C1_WORDS = [
     "de": "Beschaffenheit",
     "de_article": "die",
     "de_plural": "die Beschaffenheiten",
-    "lv": "Beschaffenheet • Natur",
+    "lv": "Natur • Eegenschaft",
     "level": "C1"
   },
   {
@@ -2873,12 +2873,12 @@ const C1_WORDS = [
     "de": "Besonderheit",
     "de_article": "die",
     "de_plural": "die Besonderheiten",
-    "lv": "Besonneschheet • Spezialitéit",
+    "lv": "Eegenaart • Spezialitéit",
     "level": "C1"
   },
   {
     "de": "beträchtlich",
-    "lv": "beträchtlech • erheblech",
+    "lv": "beträchtlech • considerabel",
     "level": "C1"
   },
   {
@@ -2896,7 +2896,7 @@ const C1_WORDS = [
   },
   {
     "de": "bevollmächtigen",
-    "lv": "bevollmächtegen",
+    "lv": "mandatéieren • habilitéieren",
     "level": "C1"
   },
   {
@@ -2906,7 +2906,7 @@ const C1_WORDS = [
   },
   {
     "de": "sich bewähren",
-    "lv": "sech bewähren",
+    "lv": "sech bewären",
     "level": "C1"
   },
   {
@@ -3051,7 +3051,7 @@ const C1_WORDS = [
   },
   {
     "de": "dementsprechend",
-    "lv": "dementspriechend",
+    "lv": "deementspriechend",
     "level": "C1"
   },
   {
@@ -3087,7 +3087,7 @@ const C1_WORDS = [
   },
   {
     "de": "diensttauglich",
-    "lv": "déngschttauglech",
+    "lv": "fäeg fir de Militärdéngscht",
     "level": "C1"
   },
   {
@@ -3112,7 +3112,7 @@ const C1_WORDS = [
     "de": "Dirigentenstab",
     "de_article": "der",
     "de_plural": "die Dirigentenstäbe",
-    "lv": "Dirigentestaf",
+    "lv": "Baguette",
     "level": "C1"
   },
   {
@@ -3142,7 +3142,7 @@ const C1_WORDS = [
   },
   {
     "de": "ehrenhaft",
-    "lv": "éierbar • éierenhaft",
+    "lv": "éierbar • éierlech",
     "level": "C1"
   },
   {
@@ -3161,7 +3161,7 @@ const C1_WORDS = [
     "de": "Währungseinheit",
     "de_article": "die",
     "de_plural": "die Währungseinheiten",
-    "lv": "Währungseenheet",
+    "lv": "Wärungseenheet",
     "level": "C1"
   },
   {
@@ -3175,17 +3175,17 @@ const C1_WORDS = [
     "de": "Einlage",
     "de_article": "die",
     "de_plural": "die Einlagen",
-    "lv": "Alag • Depot • Bäilag",
+    "lv": "Depot • Bäilag",
     "level": "C1"
   },
   {
     "de": "einreden",
-    "lv": "aschwätzen",
+    "lv": "arieden",
     "level": "C1"
   },
   {
     "de": "sich einschmeicheln",
-    "lv": "sech aschmeechelen",
+    "lv": "sech bäischmieren",
     "level": "C1"
   },
   {
@@ -3199,14 +3199,14 @@ const C1_WORDS = [
     "de": "Einspruchsrecht",
     "de_article": "das",
     "de_plural": "die Einspruchsrechte",
-    "lv": "Asproochsrecht • Veto",
+    "lv": "Vetorecht",
     "level": "C1"
   },
   {
     "de": "Einstandsgebühr",
     "de_article": "die",
     "de_plural": "die Einstandsgebühren",
-    "lv": "Antrëttsgebühr",
+    "lv": "Entrée",
     "level": "C1"
   },
   {
@@ -3220,7 +3220,7 @@ const C1_WORDS = [
     "de": "Eisenbahnunglück",
     "de_article": "das",
     "de_plural": "die Eisenbahnunglücke",
-    "lv": "Eisebunnsonglück",
+    "lv": "Eisebunnsongléck",
     "level": "C1"
   },
   {
@@ -3272,7 +3272,7 @@ const C1_WORDS = [
   },
   {
     "de": "sich entgegensetzen",
-    "lv": "sech entgéintsetzen • sech widdersetzen",
+    "lv": "sech widdersetzen",
     "level": "C1"
   },
   {
@@ -3299,14 +3299,14 @@ const C1_WORDS = [
     "de": "Gesetzentwurf",
     "de_article": "der",
     "de_plural": "die Gesetzentwürfe",
-    "lv": "Gesetzesprojet • Gesetzentworf",
+    "lv": "Gesetzesprojet",
     "level": "C1"
   },
   {
     "de": "Entziehungskur",
     "de_article": "die",
     "de_plural": "die Entziehungskuren",
-    "lv": "Entzuchskur",
+    "lv": "Entzéiungskuer",
     "level": "C1"
   },
   {
@@ -3326,7 +3326,7 @@ const C1_WORDS = [
   {
     "de": "Erntearbeiten",
     "de_article": "die",
-    "lv": "Erntaarbechten",
+    "lv": "Aarbechte bei der Recolte",
     "level": "C1"
   },
   {
@@ -3542,14 +3542,14 @@ const C1_WORDS = [
     "de": "Feuerwerkskörper",
     "de_article": "der",
     "de_plural": "die Feuerwerkskörper",
-    "lv": "Freedefeier • Knaller",
+    "lv": "Rakéit • Freedefeier",
     "level": "C1"
   },
   {
     "de": "Fleckenentferner",
     "de_article": "der",
     "de_plural": "die Fleckenentferner",
-    "lv": "Fleckenentferner",
+    "lv": "Mëttel géint Flecken",
     "level": "C1"
   },
   {
@@ -3586,7 +3586,7 @@ const C1_WORDS = [
     "de": "Friedensangebot",
     "de_article": "das",
     "de_plural": "die Friedensangebote",
-    "lv": "Friddensugebot",
+    "lv": "Friddensangebot",
     "level": "C1"
   },
   {
@@ -3613,14 +3613,14 @@ const C1_WORDS = [
   {
     "de": "soziale Fürsorge",
     "de_article": "die",
-    "lv": "sozial Fürsuerg",
+    "lv": "sozial Hëllef",
     "level": "C1"
   },
   {
     "de": "Auffassungsgabe",
     "de_article": "die",
     "de_plural": "die Auffassungsgaben",
-    "lv": "Opfaassungsgab",
+    "lv": "Versteesdemech",
     "level": "C1"
   },
   {
@@ -3647,7 +3647,7 @@ const C1_WORDS = [
     "de": "Gefäßverengung",
     "de_article": "die",
     "de_plural": "die Gefäßverengungen",
-    "lv": "Gefässverengung",
+    "lv": "Gefäässverengung",
     "level": "C1"
   },
   {
@@ -3682,7 +3682,7 @@ const C1_WORDS = [
     "de": "Gehirnschlag",
     "de_article": "der",
     "de_plural": "die Gehirnschläge",
-    "lv": "Gehierschlag • Attack",
+    "lv": "Hiereschlag • AVC",
     "level": "C1"
   },
   {
@@ -3694,7 +3694,7 @@ const C1_WORDS = [
   },
   {
     "de": "geistesabwesend",
-    "lv": "distrait • geeschtesabwesend",
+    "lv": "zerstreet",
     "level": "C1"
   },
   {
@@ -3704,14 +3704,14 @@ const C1_WORDS = [
   },
   {
     "de": "geistesschwach",
-    "lv": "geeschtesschwaach",
+    "lv": "mat enger geeschteger Behënnerung",
     "level": "C1"
   },
   {
     "de": "Geländefahrt",
     "de_article": "die",
     "de_plural": "die Geländefahrten",
-    "lv": "Gelännfaart • Offroad",
+    "lv": "Faart am Terrain",
     "level": "C1"
   },
   {
@@ -3731,7 +3731,7 @@ const C1_WORDS = [
       "translation": "heiansdo • geleeëntlech",
       "explanation": [
         "Haaptiddi: gelegentlich ass meeschtens en Adverb a bedeit heiansdo, vun Zäit zu Zäit: eppes geschitt net reegelméisseg, mee ëmmer erëm emol. Als Adjektiv bedeit et geleeëntlech oder vereenzelt: gelegentliche Schauer — vereenzelt Schauer.",
-        "Méi seelen a méi formell ass gelegentlich eng Präpositioun mam Genitiv, déi wéinst oder bei Geleeënheet vun heescht: gelegentlich seines Geburtstags — bei Geleeënheet vu sengem Gebuertsdag. Dës Notzung kléngt haut ganz offiziell oder al.",
+        "Méi seelen a méi formell ass gelegentlich eng Präpositioun mam Genitiv, déi wéinst oder bei Geleeënheet vun heescht: gelegentlich seines Geburtstags — bei Geleeënheet vu sengem Gebuertsdag. Dës Benotzung kléngt haut ganz offiziell oder al.",
         "Als Adverb gëtt gelegentlich net deklinéiert; als Adjektiv kritt et Endungen."
       ],
       "examples": [
@@ -3911,14 +3911,14 @@ const C1_WORDS = [
     "de": "Gemäldegalerie",
     "de_article": "die",
     "de_plural": "die Gemäldegalerien",
-    "lv": "Gemäldegalerie",
+    "lv": "Konschtgalerie",
     "level": "C1"
   },
   {
     "de": "Gemäldesammlung",
     "de_article": "die",
     "de_plural": "die Gemäldesammlungen",
-    "lv": "Gemäldesammlung",
+    "lv": "Sammlung vun Tabloen",
     "level": "C1"
   },
   {
@@ -3983,7 +3983,7 @@ const C1_WORDS = [
     "de": "Schwurgericht",
     "de_article": "das",
     "de_plural": "die Schwurgerichte",
-    "lv": "Geschworenegeriicht • Cour d'assises",
+    "lv": "Cour d'assises",
     "level": "C1"
   },
   {
@@ -3995,7 +3995,7 @@ const C1_WORDS = [
   },
   {
     "de": "geringschätzig",
-    "lv": "geréngschätzeg • veruechtend",
+    "lv": "verächtlech",
     "level": "C1"
   },
   {
@@ -4016,7 +4016,7 @@ const C1_WORDS = [
     "de": "Gesandtschaft",
     "de_article": "die",
     "de_plural": "die Gesandtschaften",
-    "lv": "Gesandtschaft",
+    "lv": "Ambassade",
     "level": "C1"
   },
   {
@@ -4047,22 +4047,22 @@ const C1_WORDS = [
   },
   {
     "de": "gesetzgebend",
-    "lv": "legislativ • gesetzgebend",
+    "lv": "legislativ",
     "level": "C1"
   },
   {
     "de": "gesetzlos",
-    "lv": "gesetzlos",
+    "lv": "baussent dem Gesetz",
     "level": "C1"
   },
   {
     "de": "gesetzmäßig",
-    "lv": "gesetzméisseg",
+    "lv": "gesetzlech • reegelméisseg",
     "level": "C1"
   },
   {
     "de": "gesetzwidrig",
-    "lv": "gesetzwidreg • illegal",
+    "lv": "illegal",
     "level": "C1"
   },
   {
@@ -4082,17 +4082,17 @@ const C1_WORDS = [
   {
     "de": "Gewissensbisse",
     "de_article": "die",
-    "lv": "Gewëssensbësser",
+    "lv": "Gewëssensbëss",
     "level": "C1"
   },
   {
     "de": "gewissermaßen",
-    "lv": "gewëssermoossen • sozesoen",
+    "lv": "gewëssermoossen • souzesoen",
     "level": "C1"
   },
   {
     "de": "glaubhaft",
-    "lv": "glafwierdeg • glafhaft",
+    "lv": "glafwierdeg • iwwerzeegend",
     "level": "C1"
   },
   {
@@ -4143,14 +4143,14 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "haften • pechen",
+    "lv": "haften • biergen",
     "level": "C1"
   },
   {
     "de": "Haftung",
     "de_article": "die",
     "de_plural": "die Haftungen",
-    "lv": "Haftung",
+    "lv": "Responsabilitéit",
     "level": "C1"
   },
   {
@@ -4257,7 +4257,7 @@ const C1_WORDS = [
   },
   {
     "de": "inhaftieren",
-    "lv": "inhaftéieren • aspären",
+    "lv": "aspären",
     "level": "C1"
   },
   {
@@ -4401,14 +4401,14 @@ const C1_WORDS = [
     "de": "Liebesbeziehung",
     "de_article": "die",
     "de_plural": "die Liebesbeziehungen",
-    "lv": "Léiftbezéiung",
+    "lv": "Libesbezéiung",
     "level": "C1"
   },
   {
     "de": "Liebeserklärung",
     "de_article": "die",
     "de_plural": "die Liebeserklärungen",
-    "lv": "Léifteserklärung",
+    "lv": "Libeserklärung",
     "level": "C1"
   },
   {
@@ -4461,7 +4461,7 @@ const C1_WORDS = [
     "de": "Meineid",
     "de_article": "der",
     "de_plural": "die Meineide",
-    "lv": "Meeneed",
+    "lv": "falschen Eed",
     "level": "C1"
   },
   {
@@ -4495,7 +4495,7 @@ const C1_WORDS = [
   },
   {
     "de": "niedergeschlagen",
-    "lv": "niddergeschloen • deprimiéiert",
+    "lv": "niddergeschloen • depriméiert",
     "level": "C1"
   },
   {
@@ -4537,7 +4537,7 @@ const C1_WORDS = [
     "de": "Originalgemälde",
     "de_article": "das",
     "de_plural": "die Originalgemälde",
-    "lv": "Originalgemälde",
+    "lv": "Original",
     "level": "C1"
   },
   {
@@ -4599,7 +4599,7 @@ const C1_WORDS = [
     "de": "Rangierbahnhof",
     "de_article": "der",
     "de_plural": "die Rangierbahnhöfe",
-    "lv": "Rangéierbunnhaff",
+    "lv": "Triage",
     "level": "C1"
   },
   {
@@ -4611,7 +4611,7 @@ const C1_WORDS = [
     "de": "Raumausstatter",
     "de_article": "der",
     "de_plural": "die Raumausstatter",
-    "lv": "Raumausstatter • Decorateur",
+    "lv": "Decorateur",
     "level": "C1"
   },
   {
@@ -4622,7 +4622,7 @@ const C1_WORDS = [
   },
   {
     "de": "rechtswidrig",
-    "lv": "illegal • rechtswidreg",
+    "lv": "illegal",
     "level": "C1"
   },
   {
@@ -4663,7 +4663,7 @@ const C1_WORDS = [
     "de": "Rentenempfänger",
     "de_article": "der",
     "de_plural": "die Rentenempfänger",
-    "lv": "Pensionär • Rentner",
+    "lv": "Pensionnaire • Rentner",
     "level": "C1"
   },
   {
@@ -4687,7 +4687,7 @@ const C1_WORDS = [
     "de": "Lüftungsschacht",
     "de_article": "der",
     "de_plural": "die Lüftungsschächte",
-    "lv": "Lëftungsschacht",
+    "lv": "Ventilatiounsschacht",
     "level": "C1"
   },
   {
@@ -4706,7 +4706,7 @@ const C1_WORDS = [
   },
   {
     "de": "schmerzstillend",
-    "lv": "schmäerzstëllend",
+    "lv": "géint d'Péng",
     "level": "C1"
   },
   {
@@ -4750,7 +4750,7 @@ const C1_WORDS = [
   },
   {
     "de": "sesshaft",
-    "lv": "sesshaft",
+    "lv": "mat engem feste Wunnsëtz",
     "level": "C1"
   },
   {
@@ -4764,7 +4764,7 @@ const C1_WORDS = [
     "de": "Sinnestäuschung",
     "de_article": "die",
     "de_plural": "die Sinnestäuschungen",
-    "lv": "Sënnestäuschung • Illusioun",
+    "lv": "Illusioun • Halluzinatioun",
     "level": "C1"
   },
   {
@@ -4813,7 +4813,7 @@ const C1_WORDS = [
     "de": "Staatsanwalt",
     "de_article": "der",
     "de_plural": "die Staatsanwälte",
-    "lv": "Procureur • Staatsanwalt",
+    "lv": "Procureur",
     "level": "C1"
   },
   {
@@ -4826,7 +4826,7 @@ const C1_WORDS = [
   {
     "de": "Steuereinnahmen",
     "de_article": "die",
-    "lv": "Steieranamen",
+    "lv": "Steierrecetten",
     "level": "C1"
   },
   {
@@ -4849,7 +4849,7 @@ const C1_WORDS = [
   {
     "de": "Tageseinnahmen",
     "de_article": "die",
-    "lv": "Dagesanamen",
+    "lv": "Dagesrecetten",
     "level": "C1"
   },
   {
@@ -4875,7 +4875,7 @@ const C1_WORDS = [
     "de": "Überbleibsel",
     "de_article": "das",
     "de_plural": "die Überbleibsel",
-    "lv": "Iwwerbleiwsel • Rescht",
+    "lv": "Iwwerreschter • Rescht",
     "level": "C1"
   },
   {
@@ -4901,7 +4901,7 @@ const C1_WORDS = [
     "de": "Unannehmlichkeit",
     "de_article": "die",
     "de_plural": "die Unannehmlichkeiten",
-    "lv": "Onannehmlechkeet",
+    "lv": "Ierger • Problem",
     "level": "C1"
   },
   {
@@ -4911,7 +4911,7 @@ const C1_WORDS = [
   },
   {
     "de": "unerschütterlich",
-    "lv": "onerschütterlech",
+    "lv": "fest",
     "level": "C1"
   },
   {
@@ -4935,14 +4935,14 @@ const C1_WORDS = [
       "layout": "standardStudy",
       "translation": "verabschiden • äddi soen",
       "explanation": [
-        "Haaptiddi: sich verabschieden heescht sech vun engem verabschieden, äddi soen: Ich verabschiede mich von dir. D'Persoun, vun där ee sech verabschiedt, kënnt mat von + Dativ.",
-        "Reflexivt Verb: ich verabschiede mich, er verabschiedet sich, verabschiedete sich, hat sich verabschiedet. Ouni sich kann verabschieden heeschen, eng Persoun (feierlech) verabschieden (der Direktor wurde in den Ruhestand verabschiedet) oder e Gesetz stëmmen (ein Gesetz verabschieden).",
-        "D'Substantiv ass die Verabschiedung (Ofschied, Stëmme vun engem Gesetz)."
+        "Haaptiddi: sich verabschieden heescht sech vun engem verabschiden, äddi soen: Ich verabschiede mich von dir. D'Persoun, vun där ee sech verabschit, kënnt mat von + Dativ.",
+        "Reflexivt Verb: ich verabschiede mich, er verabschiedet sich, verabschiedete sich, hat sich verabschiedet. Ouni sich kann verabschieden heeschen, eng Persoun (feierlech) verabschiden (der Direktor wurde in den Ruhestand verabschiedet) oder e Gesetz stëmmen (ein Gesetz verabschieden).",
+        "D'Substantiv ass die Verabschiedung (Abschid, Stëmme vun engem Gesetz)."
       ],
       "examples": [
         {
           "de": "Ich verabschiede mich von meinen Kollegen.",
-          "lv": "Ech verabschiede mech vu menge Kollegen."
+          "lv": "Ech verabschide mech vu menge Kollegen."
         },
         {
           "de": "Sie verabschiedete sich und ging nach Hause.",
@@ -4954,14 +4954,14 @@ const C1_WORDS = [
         },
         {
           "de": "Der Direktor wurde nach dreißig Jahren in den Ruhestand verabschiedet.",
-          "lv": "Den Direkter gouf no drësseg Joer feierlech a Pensioun verabschiedt."
+          "lv": "Den Direkter gouf no drësseg Joer feierlech a Pensioun verabschit."
         }
       ],
       "comparison": [
         {
           "word": "Abschied nehmen",
-          "meaning": "Ofschied huelen",
-          "example": "Er nahm Abschied von seiner Heimat. – Hien huet Ofschied vu senger Heemecht geholl."
+          "meaning": "Abschid huelen",
+          "example": "Er nahm Abschied von seiner Heimat. – Hien huet Abschid vu senger Heemecht geholl."
         },
         {
           "word": "beschließen",
@@ -4976,10 +4976,10 @@ const C1_WORDS = [
       ],
       "tip": [
         "Am Alldag seet ee beim Fortgoen: Ich verabschiede mich, tschüss! oder Auf Wiedersehen!",
-        "Fir ze soen, vu wiem ee sech verabschiedt, benotz ëmmer von + Dativ."
+        "Fir ze soen, vu wiem ee sech verabschit, benotz ëmmer von + Dativ."
       ],
       "important": [
-        "E Gesetz gëtt am Parlament verabschiedt (gestëmmt); dat ass net d'Bedeitung vum alldeegleche Äddi soen."
+        "E Gesetz gëtt am Parlament verabschit (gestëmmt); dat ass net d'Bedeitung vum alldeegleche Äddi soen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -5006,7 +5006,7 @@ const C1_WORDS = [
             },
             "lv": {
               "purple": [
-                "verabschiede"
+                "verabschide"
               ]
             }
           },
@@ -5042,7 +5042,7 @@ const C1_WORDS = [
             },
             "lv": {
               "purple": [
-                "verabschiedt"
+                "verabschit"
               ]
             }
           }
@@ -5056,7 +5056,7 @@ const C1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Ofschied"
+                "Abschid"
               ]
             }
           },
@@ -5100,7 +5100,7 @@ const C1_WORDS = [
         "important": [
           {
             "blue": [
-              "verabschiedt"
+              "verabschit"
             ]
           }
         ]
@@ -5109,17 +5109,17 @@ const C1_WORDS = [
   },
   {
     "de": "veränderlich",
-    "lv": "verännerlech",
+    "lv": "variabel",
     "level": "C1"
   },
   {
     "de": "veranschlagen",
-    "lv": "veranschlagen • schätzen",
+    "lv": "schätzen • en Devis maachen",
     "level": "C1"
   },
   {
     "de": "verdrießlich",
-    "lv": "verdréisslech • grëtzeg",
+    "lv": "verdrësslech • motzeg",
     "level": "C1"
   },
   {
@@ -5155,7 +5155,7 @@ const C1_WORDS = [
   },
   {
     "de": "verhaften",
-    "lv": "verhaften • arrestéieren",
+    "lv": "verhaften • festhuelen",
     "level": "C1"
   },
   {
@@ -5185,7 +5185,7 @@ const C1_WORDS = [
   {
     "de": "Verkehrswesen",
     "de_article": "das",
-    "lv": "Verkéierswiesen • Transport",
+    "lv": "Transportwiesen • Transport",
     "level": "C1"
   },
   {
@@ -5244,7 +5244,7 @@ const C1_WORDS = [
   },
   {
     "de": "verschweigen",
-    "lv": "verschweien • verheemlechen",
+    "lv": "verschweigen • verheemlechen",
     "level": "C1"
   },
   {
@@ -5263,7 +5263,7 @@ const C1_WORDS = [
     "de": "Versuchsgelände",
     "de_article": "das",
     "de_plural": "die Versuchsgelände",
-    "lv": "Testgelänn",
+    "lv": "Testterrain",
     "level": "C1"
   },
   {
@@ -5280,12 +5280,12 @@ const C1_WORDS = [
   },
   {
     "de": "verurteilen",
-    "lv": "veruerteelen",
+    "lv": "verurteelen",
     "level": "C1"
   },
   {
     "de": "vervielfältigen",
-    "lv": "vervillfältegen • kopéieren",
+    "lv": "kopéieren • multiplizéieren",
     "level": "C1"
   },
   {
@@ -5307,7 +5307,7 @@ const C1_WORDS = [
     "de": "Volksabstimmung",
     "de_article": "die",
     "de_plural": "die Volksabstimmungen",
-    "lv": "Vollekswiel • Referendum",
+    "lv": "Referendum • Volleksofstëmmung",
     "level": "C1"
   },
   {
@@ -5326,19 +5326,19 @@ const C1_WORDS = [
   },
   {
     "de": "voreingenommen",
-    "lv": "virageholl",
+    "lv": "voller Virurteeler",
     "level": "C1"
   },
   {
     "de": "waag[e]recht",
-    "lv": "waagrecht • horizontal",
+    "lv": "horizontal",
     "level": "C1"
   },
   {
     "de": "Waffenruhe",
     "de_article": "die",
     "de_plural": "die Waffenruhen",
-    "lv": "Waffestëllstand • Feierpaus",
+    "lv": "Wafferou • Waffestëllstand",
     "level": "C1"
   },
   {
@@ -5357,8 +5357,8 @@ const C1_WORDS = [
       "layout": "standardStudy",
       "translation": "walberechtegt",
       "explanation": [
-        "Haaptiddi: wahlberechtigt ass en Adjektiv fir eng Persoun, déi walberechtegt ass — déi u Wale deelhuele a stëmmen dierf.",
-        "Wéi aner Adjektiver gëtt et deklinéiert: wahlberechtigte Bürger. Vum Adjektiv kann ee Substantiv maachen: der/die Wahlberechtigte, die Wahlberechtigten (de Walberechtegten, d'Walberechtegt).",
+        "Haaptiddi: wahlberechtigt ass en Adjektiv fir eng Persoun, déi walberechtegt ass — déi u Walen deelhuelen a stëmmen dierf.",
+        "Wéi aner Adjektiver gëtt et deklinéiert: wahlberechtigte Bürger. Vum Adjektiv kann een e Substantiv maachen: der/die Wahlberechtigte, die Wahlberechtigten (de Walberechtegten, d'Walberechtegt).",
         "D'Wuert besteet aus die Wahl (d'Wal) an berechtigt (berechtegt)."
       ],
       "examples": [
@@ -5368,7 +5368,7 @@ const C1_WORDS = [
         },
         {
           "de": "Nur wahlberechtigte Personen dürfen abstimmen.",
-          "lv": "Nëmme walberechtegt Persoune dierfe stëmmen."
+          "lv": "Nëmme walberechtegt Persounen dierfe stëmmen."
         },
         {
           "de": "Wer ist in dieser Stadt wahlberechtigt?",
@@ -5530,14 +5530,14 @@ const C1_WORDS = [
   },
   {
     "de": "wahrhaft",
-    "lv": "wierklech • wouerhaft",
+    "lv": "wierklech",
     "level": "C1"
   },
   {
     "de": "Wäscheschleuder",
     "de_article": "die",
     "de_plural": "die Wäscheschleudern",
-    "lv": "Wäschzentrifuge",
+    "lv": "Essoreuse",
     "level": "C1"
   },
   {
@@ -5576,7 +5576,7 @@ const C1_WORDS = [
     "de": "Weidenkätzchen",
     "de_article": "das",
     "de_plural": "die Weidenkätzchen",
-    "lv": "Weidekätzchen • Kazebuschel",
+    "lv": "Weidekätzchen • Miisschen",
     "level": "C1"
   },
   {
@@ -5589,17 +5589,17 @@ const C1_WORDS = [
   {
     "de": "Wetterleuchten",
     "de_article": "das",
-    "lv": "Wiederliichten",
+    "lv": "Himmelliichten",
     "level": "C1"
   },
   {
     "de": "widerrechtlich",
-    "lv": "widderrechtlech • illegal",
+    "lv": "illegal",
     "level": "C1"
   },
   {
     "de": "wiederherstellen",
-    "lv": "restauréieren • erëmhierstellen",
+    "lv": "restauréieren • nees hierstellen",
     "level": "C1"
   },
   {
@@ -5623,8 +5623,8 @@ const C1_WORDS = [
       "layout": "standardStudy",
       "translation": "Zouschlag • Supplement",
       "explanation": [
-        "Haaptiddi: der Zuschlag ass e Zouschlag, deen zum Grondbetrag dobäikënnt: e Supplement, en Zouschlag fir Nuetsaarbecht, fir e Schnellzuch oder fir en zousätzleche Service.",
-        "Maskulint Substantiv: der Zuschlag, Pluralform die Zuschläge (mat Ëmlaut). Eng zweet wichteg Bedeitung bei enger Versteegerung oder enger Ausschreiwung: den Zuschlag erhalten — de Marché kréien, ausgewielt ginn.",
+        "Haaptiddi: der Zuschlag ass en Zouschlag, deen zum Grondbetrag dobäikënnt: e Supplement, en Zouschlag fir Nuetsaarbecht, fir e Schnellzuch oder fir en zousätzleche Service.",
+        "Maskulint Substantiv: der Zuschlag, Pluralform die Zuschläge (mat Ëmlaut). Eng zweet wichteg Bedeitung bei enger Stee oder enger Ausschreiwung: den Zuschlag erhalten — de Marché kréien, ausgewielt ginn.",
         "Et gëtt dacks an zesummegesate Wierder benotzt: Nachtzuschlag, Zugzuschlag, Gefahrenzuschlag."
       ],
       "examples": [
@@ -5648,13 +5648,13 @@ const C1_WORDS = [
       "comparison": [
         {
           "word": "der Aufpreis",
-          "meaning": "Opschlag, Méipräis",
-          "example": "Für Leder zahlt man einen Aufpreis. – Fir Lieder gëtt e Méipräis verrechent."
+          "meaning": "Supplement",
+          "example": "Für Leder zahlt man einen Aufpreis. – Fir Lieder gëtt e Supplement verrechent."
         },
         {
           "word": "die Gebühr",
-          "meaning": "Gebühr, Taxe",
-          "example": "Die Gebühr beträgt zehn Euro. – D'Gebühr ass zéng Euro."
+          "meaning": "Tax",
+          "example": "Die Gebühr beträgt zehn Euro. – D'Tax ass zéng Euro."
         },
         {
           "word": "der Rabatt",
@@ -5663,7 +5663,7 @@ const C1_WORDS = [
         }
       ],
       "tip": [
-        "Denk un déi zwou Notzungen: einen Zuschlag bezahlen (en Zouschlag bezuelen) an den Zuschlag erhalten (bei enger Versteegerung oder Ausschreiwung ausgewielt ginn).",
+        "Denk un déi zwou Benotzungen: einen Zuschlag bezahlen (en Zouschlag bezuelen) an den Zuschlag erhalten (bei enger Stee oder Ausschreiwung ausgewielt ginn).",
         "Géigendeel: Zuschlag (derbäigerechent) an Abschlag (ofgezunn)."
       ],
       "important": [
@@ -5739,7 +5739,7 @@ const C1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Méipräis"
+                "Supplement"
               ]
             }
           },
@@ -5751,7 +5751,7 @@ const C1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Gebühr"
+                "Tax"
               ]
             }
           },
@@ -5800,7 +5800,7 @@ const C1_WORDS = [
       "translation": "bezéien • sech bezéien op",
       "explanation": [
         "Haaptiddi: etwas auf etwas beziehen heescht eppes op eppes oder op eng Persoun bezéien; sich auf etwas beziehen heescht sech op eppes bezéien oder sech op eppes beruffen.",
-        "Formen: bezieht, bezog, hat bezogen. A béide Konstruktiounen follegt auf + Akkusativ: etwas auf sich beziehen (eppes op sech bezéien), sich auf einen Text beziehen (sech op en Text beruffen).",
+        "Formen: bezieht, bezog, hat bezogen. A béide Konstruktioune kënnt auf + Akkusativ: etwas auf sich beziehen (eppes op sech bezéien), sich auf einen Text beziehen (sech op en Text beruffen).",
         "Nieft dëser Bedeitung kann beziehen och heeschen d'Bett frësch iwwerzéien (das Bett beziehen), an eng Wunneng aplënneren (eine Wohnung beziehen) a reegelméisseg kréien (ein Gehalt beziehen)."
       ],
       "examples": [
@@ -5810,7 +5810,7 @@ const C1_WORDS = [
         },
         {
           "de": "Meine Frage bezieht sich auf den letzten Absatz.",
-          "lv": "Meng Fro bezitt sech op de leschten Ofsaz."
+          "lv": "Meng Fro bezitt sech op de leschten Abschnitt."
         },
         {
           "de": "Er bezieht sich in seinem Brief auf unser Gespräch.",
@@ -6030,7 +6030,7 @@ const C1_WORDS = [
         }
       ],
       "tip": [
-        "No beabsichtigen follegt meeschtens zu + Infinitiv mat Komma: …, zu bauen.",
+        "No beabsichtigen kënnt meeschtens zu + Infinitiv mat Komma: …, zu bauen.",
         "Am Alldag kanns de och vorhaben oder planen soen; beabsichtigen ass méi offiziell."
       ],
       "important": [
@@ -6167,16 +6167,16 @@ const C1_WORDS = [
   },
   {
     "de": "unterstellen",
-    "lv": "ënnerstellen • insinuéieren",
+    "lv": "ënnerstellen",
     "level": "C1",
     "study": {
       "id": "c1-unterstellen",
       "layout": "standardStudy",
-      "translation": "ënnerstellen • insinuéieren",
+      "translation": "ënnerstellen",
       "explanation": [
-        "Haaptiddi: jemandem etwas unterstellen heescht engem eppes ënnerstellen (eng Absicht, Wierder, eng béis Dot), dacks ouni Beweiser. Zweet Bedeitung: ënnerstellen am Sënn vun ënnerordnen: Die Abteilung ist dem Direktor unterstellt.",
+        "Haaptiddi: jemandem etwas unterstellen heescht engem eppes ënnerstellen (eng Absicht, Wierder, eng béis Dot), dacks ouni Beweiser. Zweet Bedeitung: ënnerstellen am Sënn vun ënneruerdnen: Die Abteilung ist dem Direktor unterstellt.",
         "Net trennbaart Verb, mam Akzent op -stell-: er unterstellt, unterstellte, hat unterstellt. Konstruktioun: jemandem etwas unterstellen (wiem? wat?). Wann den Akzent op unter- läit, ass et en anert, trennbaart Verb: Ich stelle das Auto unter — ënner en Daach stellen; sich unterstellen — sech ënnerstellen (bei Reen).",
-        "An dëser Bedeitung dréckt d'Wuert e Verdacht oder en ongerechtfäerdegte Reproche aus, dofir kléngt et hart."
+        "An dëser Bedeitung dréckt d'Wuert e Verdacht oder en ongerechtfäerdegte Reproche aus, dofir kléngt et haart."
       ],
       "examples": [
         {
@@ -6200,7 +6200,7 @@ const C1_WORDS = [
         {
           "word": "vorwerfen",
           "meaning": "virwerfen, reprochéieren",
-          "example": "Er wirft mir Faulheit vor. – Hie werft mir Faulheet vir."
+          "example": "Er wirft mir Faulheit vor. – Hie werft mir Lidderegkeet vir."
         },
         {
           "word": "beschuldigen",
@@ -6218,7 +6218,7 @@ const C1_WORDS = [
         "No unterstellen steet d'Persoun am Dativ: Er unterstellt mir …"
       ],
       "important": [
-        "Dat net trennbaart unterstellen (ënnerstellen, ënnerordnen) ass net datselwecht wéi dat trennbaart unterstellen (ënner eppes stellen, sech ënnerstellen)."
+        "Dat net trennbaart unterstellen (ënnerstellen, ënneruerdnen) ass net dat selwecht wéi dat trennbaart unterstellen (ënner eppes stellen, sech ënnerstellen)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -6229,7 +6229,7 @@ const C1_WORDS = [
           ],
           "purple": [
             "ënnerstellen",
-            "ënnerordnen",
+            "ënneruerdnen",
             "Reproche"
           ]
         },
@@ -6350,7 +6350,7 @@ const C1_WORDS = [
       "explanation": [
         "Haaptiddi: voraussetzen heescht eppes als bekannt oder selbstverständlech unhuelen oder eppes als Viraussetzung verlaangen: Der Kurs setzt gute Kenntnisse voraus.",
         "Trennbaart Verb: er setzt voraus, setzte voraus, hat vorausgesetzt. Dat, wat ee viraussetzt, steet am Akkusativ. D'Substantiv ass die Voraussetzung (d'Viraussetzung).",
-        "De Partizip vorausgesetzt mat Komma heescht ënnert der Bedingung, datt: Vorausgesetzt, es regnet nicht, grillen wir."
+        "De Partizip vorausgesetzt mat Komma heescht ënnert der Bedéngung, datt: Vorausgesetzt, es regnet nicht, grillen wir."
       ],
       "examples": [
         {
@@ -6527,16 +6527,16 @@ const C1_WORDS = [
   },
   {
     "de": "bewahren",
-    "lv": "bewaren • erhalen",
+    "lv": "schützen • erhalen",
     "level": "C1",
     "study": {
       "id": "c1-bewahren",
       "layout": "standardStudy",
-      "translation": "bewaren • erhalen",
+      "translation": "schützen • erhalen",
       "explanation": [
-        "Haaptiddi: bewahren heescht virun eppes Schlechtem schützen oder bewahren (jemanden vor etwas bewahren) an eppes Wäertvolles oder eppes onverännert erhalen (Ruhe, Traditionen, Erinnerungen).",
-        "Reegelméissegt Verb: er bewahrt, bewahrte, hat bewahrt. Schützen: bewahren vor + Dativ (wien? viru wat?). Erhalen: Akkusativ — die Ruhe bewahren. E Geheimnis hale: ein Geheimnis bewahren.",
-        "D'Wuert ass méi gehuewe Sprooch wéi behalten (behalen) oder aufheben (ophiewen, ophalen)."
+        "Haaptiddi: bewahren heescht virun eppes Schlechtem schützen oder behidden (jemanden vor etwas bewahren) an eppes Wäertvolles oder eppes onverännert erhalen (Ruhe, Traditionen, Erinnerungen).",
+        "Reegelméissegt Verb: er bewahrt, bewahrte, hat bewahrt. Schützen: bewahren vor + Dativ (wien? viru wat?). Erhalen: Akkusativ — die Ruhe bewahren. E Geheimnis halen: ein Geheimnis bewahren.",
+        "D'Wuert ass méi gehuewe Sprooch wéi behalten (behalen) oder aufheben (ophiewen, versuergen)."
       ],
       "examples": [
         {
@@ -6545,7 +6545,7 @@ const C1_WORDS = [
         },
         {
           "de": "Der Helm hat ihn vor Schlimmerem bewahrt.",
-          "lv": "Den Helm huet hie virun Eeschterem bewahrt."
+          "lv": "Den Helm huet hie viru méi Schlëmmem geschützt."
         },
         {
           "de": "Er bewahrte das Geheimnis jahrelang.",
@@ -6559,7 +6559,7 @@ const C1_WORDS = [
       "comparison": [
         {
           "word": "aufbewahren",
-          "meaning": "ophiewen, verwahren",
+          "meaning": "ophiewen, versuergen",
           "example": "Bewahre die Quittung auf! – Heef d'Quittung op!"
         },
         {
@@ -6574,11 +6574,11 @@ const C1_WORDS = [
         }
       ],
       "tip": [
-        "Léier de feste Ausdrock: Ruhe bewahren — roueg bleiwen, d'Rou bewahren.",
+        "Léier de festen Ausdrock: Ruhe bewahren — roueg bleiwen, d'Rou behalen.",
         "Virun eppes schützen: bewahren vor + Dativ (vor Schaden, vor Gefahr)."
       ],
       "important": [
-        "Bewahren ass net datselwecht wéi aufbewahren: dat ass physesch ophiewen, bewahren — erhalen oder schützen.",
+        "Bewahren ass net dat selwecht wéi aufbewahren: dat ass physesch ophiewen, bewahren — erhalen oder schützen.",
         "De Partizip Perfekt ass bewahrt (ouni ge-)."
       ],
       "sectionAccents": {
@@ -6594,7 +6594,7 @@ const C1_WORDS = [
           "purple": [
             "schützen",
             "erhalen",
-            "hale"
+            "halen"
           ]
         },
         "examples": [
@@ -6618,7 +6618,7 @@ const C1_WORDS = [
             },
             "lv": {
               "purple": [
-                "bewahrt"
+                "geschützt"
               ]
             }
           },
@@ -6727,7 +6727,7 @@ const C1_WORDS = [
       "translation": "oprechterhalen",
       "explanation": [
         "Haaptiddi: aufrechterhalten heescht eppes oprechterhalen, net opginn: eppes a Kraaft oder a Gang halen (Uerdnung, Kontakt, eng Behaaptung, eng Offer).",
-        "Trennbaart Verb: er erhält aufrecht, erhielt aufrecht, hat aufrechterhalten. Dat, wat ee oprechterhält, steet am Akkusativ. Mat zu-Infinitiv: aufrechtzuerhalten.",
+        "Trennbaart Verb: er erhält aufrecht, erhielt aufrecht, hat aufrechterhalten. Dat, wat een oprechterhält, steet am Akkusativ. Mat zu-Infinitiv: aufrechtzuerhalten.",
         "Ganz dacks zesumme mat Ordnung, Kontakt, Verbindung, Behauptung, Forderung."
       ],
       "examples": [
@@ -6767,7 +6767,7 @@ const C1_WORDS = [
       ],
       "tip": [
         "Denk un d'Trennung: Er erhält die Ordnung aufrecht, mee …, dass er die Ordnung aufrechterhält.",
-        "Fir e Kontakt seet ee: den Kontakt aufrechterhalten (oder pflegen)."
+        "Fir e Kontakt seet een: den Kontakt aufrechterhalten (oder pflegen)."
       ],
       "important": [
         "Am Perfekt ass aufrechterhalten ee Wuert, ouni ge-: hat aufrechterhalten."
@@ -6911,7 +6911,7 @@ const C1_WORDS = [
     "de": "Karren",
     "de_article": "der",
     "de_plural": "die Karren",
-    "lv": "Schubkar • Kar",
+    "lv": "Schubbkar • Kar",
     "level": "C1"
   },
   {
@@ -6932,7 +6932,7 @@ const C1_WORDS = [
     "de": "Panther",
     "de_article": "der",
     "de_plural": "die Panther",
-    "lv": "Panter",
+    "lv": "Panther",
     "level": "C1"
   }
 ];

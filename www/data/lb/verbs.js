@@ -684,23 +684,23 @@ const VERB_ENTRIES = [
   {
     "infinitiv": {
       "de": "bleichen",
-      "lv": "verblatzen"
+      "lv": "bleechen"
     },
     "praesens": {
       "de": "er bleicht",
-      "lv": "et verblatzt"
+      "lv": "hie bleecht"
     },
     "imperfektIndikativ": {
       "de": "er bleichte / er blich",
-      "lv": "et ass verblatzt"
+      "lv": "hien huet gebleecht"
     },
     "imperfektKonjunktiv": {
       "de": "er bleichte / er bliche",
-      "lv": "et géif verblatzen"
+      "lv": "hie géif bleechen"
     },
     "partizipVergangenheit": {
       "de": "geblichen",
-      "lv": "verblatzt"
+      "lv": "gebleecht"
     }
   },
   {
@@ -1792,7 +1792,7 @@ const VERB_ENTRIES = [
     },
     "imperfektIndikativ": {
       "de": "er musste",
-      "lv": "hie misst"
+      "lv": "hien huet missen"
     },
     "imperfektKonjunktiv": {
       "de": "er müsste",

@@ -8,7 +8,7 @@ const C2_WORDS = [
   },
   {
     "de": "konterkarieren",
-    "lv": "duerchkräizen • konterkaréieren",
+    "lv": "duerchkräizen • verhënneren",
     "level": "C2"
   },
   {
@@ -31,7 +31,7 @@ const C2_WORDS = [
   },
   {
     "de": "veranschaulichen",
-    "lv": "illustréieren • veranschaulechen",
+    "lv": "illustréieren",
     "level": "C2"
   },
   {
@@ -72,7 +72,7 @@ const C2_WORDS = [
     "de": "Arbeitserlaubnis",
     "de_article": "die",
     "de_plural": "die Arbeitserlaubnisse",
-    "lv": "Aarbechtserlaabnes • Aarbechtspermis",
+    "lv": "Aarbechtserlabnes • Aarbechtspermis",
     "level": "C2"
   },
   {
@@ -89,14 +89,14 @@ const C2_WORDS = [
   },
   {
     "de": "beaufsichtigen",
-    "lv": "iwwerwaachen • beopsiichtegen",
+    "lv": "iwwerwaachen",
     "level": "C2"
   },
   {
     "de": "Lebensbedingungen",
     "de_article": "die",
     "de_plural": "die Lebensbedingungen",
-    "lv": "Liewensbedingungen",
+    "lv": "Liewensbedéngungen",
     "level": "C2"
   },
   {
@@ -148,7 +148,7 @@ const C2_WORDS = [
     "de": "Bequemlichkeit",
     "de_article": "die",
     "de_plural": "die Bequemlichkeiten",
-    "lv": "Bequeemlechkeet • Komfort",
+    "lv": "Bequeemlechkeet • Confort",
     "level": "C2"
   },
   {
@@ -167,7 +167,7 @@ const C2_WORDS = [
     "de": "Tintenstrahldrucker",
     "de_article": "der",
     "de_plural": "die Tintenstrahldrucker",
-    "lv": "Tëntestrahldrécker",
+    "lv": "Tëntestraldrécker",
     "level": "C2"
   },
   {
@@ -221,7 +221,7 @@ const C2_WORDS = [
         "Grad esou gëtt geformt: Längeneinheit, Zeiteinheit, Volumeneinheit."
       ],
       "important": [
-        "Am Alldag bezeechent Gewicht dacks d'Mass, mee an der Physik sinn Gewiicht a Mass zwee verschidde Begrëffer."
+        "Am Alldag bezeechent Gewicht dacks d'Mass, mee an der Physik si Gewiicht a Mass zwee verschidde Begrëffer."
       ],
       "sectionAccents": {
         "explanation": {
@@ -363,14 +363,14 @@ const C2_WORDS = [
     "de": "Geburtsurkunde",
     "de_article": "die",
     "de_plural": "die Geburtsurkunden",
-    "lv": "Gebuertsakt • Gebuertsurkund",
+    "lv": "Gebuertsschäin • Gebuertsakt",
     "level": "C2"
   },
   {
     "de": "Gehaltsabrechnung",
     "de_article": "die",
     "de_plural": "die Gehaltsabrechnungen",
-    "lv": "Paizettel • Gehaltsofrechnung",
+    "lv": "Paiziedel",
     "level": "C2"
   },
   {
@@ -384,21 +384,21 @@ const C2_WORDS = [
     "de": "Gehirnerschütterung",
     "de_article": "die",
     "de_plural": "die Gehirnerschütterungen",
-    "lv": "Gehiererschütterung",
+    "lv": "Gehirnerschütterung",
     "level": "C2"
   },
   {
     "de": "Gepäckaufbewahrung",
     "de_article": "die",
     "de_plural": "die Gepäckaufbewahrungen",
-    "lv": "Gepäckopbewaarung • Consigne",
+    "lv": "Consigne",
     "level": "C2"
   },
   {
     "de": "Geschäftsführer",
     "de_article": "der",
     "de_plural": "die Geschäftsführer",
-    "lv": "Geschäftsféierer • Gerant",
+    "lv": "Gerant",
     "level": "C2"
   },
   {
@@ -460,7 +460,7 @@ const C2_WORDS = [
     "de": "Kostenerstattung",
     "de_article": "die",
     "de_plural": "die Kostenerstattungen",
-    "lv": "Käschtenerstattung • Remboursement",
+    "lv": "Remboursement",
     "level": "C2"
   },
   {
@@ -495,7 +495,7 @@ const C2_WORDS = [
     "de": "Liebenswürdigkeit",
     "de_article": "die",
     "de_plural": "die Liebenswürdigkeiten",
-    "lv": "Léiwenswierdegkeet • Frëndlechkeet",
+    "lv": "Frëndlechkeet",
     "level": "C2"
   },
   {
@@ -516,7 +516,7 @@ const C2_WORDS = [
     "de": "Nebelscheinwerfer",
     "de_article": "der",
     "de_plural": "die Nebelscheinwerfer",
-    "lv": "Niwwelscheinwerfer",
+    "lv": "Niwwelluucht",
     "level": "C2"
   },
   {
@@ -537,7 +537,7 @@ const C2_WORDS = [
     "de": "Reparaturwerkstatt",
     "de_article": "die",
     "de_plural": "die Reparaturwerkstätten",
-    "lv": "Garage • Reparaturwierkstatt",
+    "lv": "Garage • Atelier",
     "level": "C2"
   },
   {
@@ -565,7 +565,7 @@ const C2_WORDS = [
     "de": "Schornsteinfeger",
     "de_article": "der",
     "de_plural": "die Schornsteinfeger",
-    "lv": "Kamäinkierer",
+    "lv": "Schaarschtechbotzer",
     "level": "C2"
   },
   {
@@ -610,7 +610,7 @@ const C2_WORDS = [
     "de": "Straßenunterführung",
     "de_article": "die",
     "de_plural": "die Straßenunterführungen",
-    "lv": "Stroossenënnerféierung",
+    "lv": "Unterfürung fir Foussgänger",
     "level": "C2"
   },
   {
@@ -658,14 +658,14 @@ const C2_WORDS = [
     "de": "Windschutzscheibe",
     "de_article": "die",
     "de_plural": "die Windschutzscheiben",
-    "lv": "Windschutzscheif • Parebrise",
+    "lv": "Glace",
     "level": "C2"
   },
   {
     "de": "Sehenswürdigkeit",
     "de_article": "die",
     "de_plural": "die Sehenswürdigkeiten",
-    "lv": "Sehenswierdegkeet",
+    "lv": "Attraktioun",
     "level": "C2"
   },
   {
@@ -686,7 +686,7 @@ const C2_WORDS = [
     "de": "Aufenthaltsgenehmigung",
     "de_article": "die",
     "de_plural": "die Aufenthaltsgenehmigungen",
-    "lv": "Openthaltsgeneemegung • Openthaltserlaabnes",
+    "lv": "Openthaltsgeneemegung • Openthaltserlabnes",
     "level": "C2"
   },
   {
@@ -735,7 +735,7 @@ const C2_WORDS = [
     "de": "Berichterstatter",
     "de_article": "der",
     "de_plural": "die Berichterstatter",
-    "lv": "Berichterstatter • Korrespondent",
+    "lv": "Rapporter • Korrespondent",
     "level": "C2"
   },
   {
@@ -825,7 +825,7 @@ const C2_WORDS = [
     "de": "Rauschgiftdezernat",
     "de_article": "das",
     "de_plural": "die Rauschgiftdezernate",
-    "lv": "Drogendezernat",
+    "lv": "Drogepolice",
     "level": "C2"
   },
   {
@@ -846,7 +846,7 @@ const C2_WORDS = [
     "de": "Durchfuhrerlaubnis",
     "de_article": "die",
     "de_plural": "die Durchfuhrerlaubnisse",
-    "lv": "Transiterlaabnes",
+    "lv": "Transiterlabnes",
     "level": "C2"
   },
   {
@@ -966,7 +966,7 @@ const C2_WORDS = [
     "de": "Friedensbedingungen",
     "de_article": "die",
     "de_plural": "die Friedensbedingungen",
-    "lv": "Friddensbedingungen",
+    "lv": "Friddensbedéngungen",
     "level": "C2"
   },
   {
@@ -1008,14 +1008,14 @@ const C2_WORDS = [
     "de": "Gedächtnisschwäche",
     "de_article": "die",
     "de_plural": "die Gedächtnisschwächen",
-    "lv": "Gedächtnesschwächt",
+    "lv": "schlecht Gediechtnes",
     "level": "C2"
   },
   {
     "de": "Gedächtnisstörung",
     "de_article": "die",
     "de_plural": "die Gedächtnisstörungen",
-    "lv": "Gedächtnesstéierung",
+    "lv": "Gediechtnesstéierung",
     "level": "C2"
   },
   {
@@ -1036,7 +1036,7 @@ const C2_WORDS = [
     "de": "Gefäßerweiterung",
     "de_article": "die",
     "de_plural": "die Gefäßerweiterungen",
-    "lv": "Gefässerweiderung",
+    "lv": "Gefäässerweiderung",
     "level": "C2"
   },
   {
@@ -1047,7 +1047,7 @@ const C2_WORDS = [
   },
   {
     "de": "geistige Getränke",
-    "lv": "geeschteg Gedrénks",
+    "lv": "alkoholescht Gedrénks",
     "level": "C2"
   },
   {
@@ -1061,7 +1061,7 @@ const C2_WORDS = [
     "de": "Gemäldeausstellung",
     "de_article": "die",
     "de_plural": "die Gemäldeausstellungen",
-    "lv": "Gemäldeausstellung",
+    "lv": "Ausstellung vun Tabloen",
     "level": "C2"
   },
   {
@@ -1124,7 +1124,7 @@ const C2_WORDS = [
     "de": "Gerichtsverfahren",
     "de_article": "das",
     "de_plural": "die Gerichtsverfahren",
-    "lv": "Geriichtsverfueren • Prozess",
+    "lv": "Geriichtsverfaren • Prozess",
     "level": "C2"
   },
   {
@@ -1165,7 +1165,7 @@ const C2_WORDS = [
     "de": "Geschwindigkeitsüberschreitung",
     "de_article": "die",
     "de_plural": "die Geschwindigkeitsüberschreitungen",
-    "lv": "Vitesseniwwerschreidung • ze séier fueren",
+    "lv": "Vitessiwwerschreidung",
     "level": "C2"
   },
   {
@@ -1219,7 +1219,7 @@ const C2_WORDS = [
     "de": "Gipfelkonferenz",
     "de_article": "die",
     "de_plural": "die Gipfelkonferenzen",
-    "lv": "Gipfelkonferenz • Sommet",
+    "lv": "Sommet",
     "level": "C2"
   },
   {
@@ -1268,7 +1268,7 @@ const C2_WORDS = [
     "de": "Hinterlassenschaft",
     "de_article": "die",
     "de_plural": "die Hinterlassenschaften",
-    "lv": "Ierfschaft • Hannerloossenschaft",
+    "lv": "Ierfschaft",
     "level": "C2"
   },
   {
@@ -1310,14 +1310,14 @@ const C2_WORDS = [
     "de": "Lebenserhaltungstrieb",
     "de_article": "der",
     "de_plural": "die Lebenserhaltungstriebe",
-    "lv": "Liewenserhaltungstrieb • Selbsterhaltungstrieb",
+    "lv": "Iwwerliewensinstinkt",
     "level": "C2"
   },
   {
     "de": "Lebenshaltungskosten",
     "de_article": "die",
     "de_plural": "die Lebenshaltungskosten",
-    "lv": "Liewenshaltungskäschten",
+    "lv": "Liewenskäschten",
     "level": "C2"
   },
   {
@@ -1450,7 +1450,7 @@ const C2_WORDS = [
     "de": "Beschwerdeschrift",
     "de_article": "die",
     "de_plural": "die Beschwerdeschriften",
-    "lv": "Beschwéierschrëft • Reklamatioun",
+    "lv": "schrëftlech Reklamatioun",
     "level": "C2"
   },
   {
@@ -1471,7 +1471,7 @@ const C2_WORDS = [
     "de": "Selbsterhaltungstrieb",
     "de_article": "der",
     "de_plural": "die Selbsterhaltungstriebe",
-    "lv": "Selbsterhaltungstrieb",
+    "lv": "Iwwerliewensinstinkt",
     "level": "C2"
   },
   {
@@ -1485,7 +1485,7 @@ const C2_WORDS = [
     "de": "Staatsangehörigkeit",
     "de_article": "die",
     "de_plural": "die Staatsangehörigkeiten",
-    "lv": "Nationalitéit • Staatsugehéieregkeet",
+    "lv": "Nationalitéit",
     "level": "C2"
   },
   {
@@ -1499,7 +1499,7 @@ const C2_WORDS = [
     "de": "Strafgesetzbuch",
     "de_article": "das",
     "de_plural": "die Strafgesetzbücher",
-    "lv": "Code pénal • Strofgesetzbuch",
+    "lv": "Code pénal",
     "level": "C2"
   },
   {
@@ -1551,12 +1551,12 @@ const C2_WORDS = [
   },
   {
     "de": "zugrunde, zu Grunde",
-    "lv": "zegronn",
+    "lv": "als Basis",
     "level": "C2"
   },
   {
     "de": "zugunsten, zu Gunsten",
-    "lv": "zegonschte vun",
+    "lv": "zu Gonschte vun",
     "level": "C2"
   },
   {
@@ -1571,12 +1571,12 @@ const C2_WORDS = [
   },
   {
     "de": "instand",
-    "lv": "an Uerdnung • funktionstüchteg",
+    "lv": "a Stand • an der Rei",
     "level": "C2"
   },
   {
     "de": "in Stand",
-    "lv": "an Uerdnung • funktionstüchteg",
+    "lv": "a Stand • an der Rei",
     "level": "C2"
   },
   {
@@ -1586,14 +1586,14 @@ const C2_WORDS = [
   },
   {
     "de": "inwieweit",
-    "lv": "inwiewäit • a wéi engem Mooss",
+    "lv": "awéiwäit • a wéi engem Mooss",
     "level": "C2"
   },
   {
     "de": "Sachverständige",
     "de_article": "der",
     "de_plural": "die Sachverständigen",
-    "lv": "Expert • Sachverstännegen",
+    "lv": "Expert",
     "level": "C2"
   }
 ];

@@ -18,7 +18,7 @@ window.lesson1TrainingCardsLb = [
     "back": "Marta singt."
   },
   {
-    "front": "Ginn si?",
+    "front": "Gi si?",
     "back": "Gehen sie?"
   },
   {
@@ -286,11 +286,11 @@ window.lesson5TrainingCardsLb = [
     "back": "Wen fragst du?"
   },
   {
-    "front": "Wie schellt de Léierer aus?",
+    "front": "Wie vernennt den Enseignant?",
     "back": "Wen tadelt der Lehrer?"
   },
   {
-    "front": "De Léierer freet de Schüler.",
+    "front": "Den Enseignant freet de Schüler.",
     "back": "Der Lehrer fragt den Schüler."
   },
   {
@@ -318,7 +318,7 @@ window.lesson5TrainingCardsLb = [
     "back": "Sie legt das Messer und den Federhalter hin."
   },
   {
-    "front": "D'Meedchen geet eraus a schafft.",
+    "front": "D'Meedche geet eraus a schafft.",
     "back": "Das Mädchen geht hinaus und arbeitet."
   },
   {
@@ -397,11 +397,11 @@ window.lesson6TrainingCardsLb = [
     "back": "Das sind Federn."
   },
   {
-    "front": "Wat mécht de Léierer?",
+    "front": "Wat mécht den Enseignant?",
     "back": "Was tut der Lehrer?"
   },
   {
-    "front": "De Léierer hëlt e Messer a mécht de Bläistëft spatz.",
+    "front": "Den Enseignant hëlt e Messer a mécht de Bläistëft spatz.",
     "back": "Der Lehrer nimmt ein Messer und spitzt den Bleistift an."
   },
   {

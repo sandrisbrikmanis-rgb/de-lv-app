@@ -30,7 +30,7 @@ window.LANGUAGE_UI_STRINGS = {
     "backHome": "Zeréck an den Haaptmenü",
     "changeLanguage": "Mammesprooch änneren",
     "howItWorks": "Wéi funktionéiert et?",
-    "quickTools": "Schnellwierkzeugen"
+    "quickTools": "Schnell Tools"
   },
   "buttons": {
     "known": "Ech weess et",
@@ -52,12 +52,12 @@ window.LANGUAGE_UI_STRINGS = {
     "knownWords": "Bekannt",
     "knownWithCount": "Bekannt ({count})",
     "markMastered": "Ech kann et zu 100 %",
-    "shuffleVerbs": "Verben mëschen",
+    "shuffleVerbs": "Verbe mëschen",
     "restartSession": "🔄 D'Sessioun nach eng Kéier iwwerpréiwen",
     "markSessionLearned": "🏅 Sessioun als geléiert markéieren",
     "chooseAnotherGroup": "Eng aner Grupp auswielen",
     "listen": "Lauschteren",
-    "listenPlural": "D'Méizuel lauschteren",
+    "listenPlural": "De Plural lauschteren",
     "listenWithWord": "Lauschteren: {word}",
     "autoplayOn": "Automatesch Aussprooch ageschalt",
     "autoplayOff": "Automatesch Aussprooch ausgeschalt",
@@ -115,11 +115,11 @@ window.LANGUAGE_UI_STRINGS = {
     "pastParticiple": "Partizip II",
     "infinitiv": "Infinitiv",
     "writeInfinitive": "Schreif den Infinitiv",
-    "guessInfinitive": "Erréit den Infinitiv",
+    "guessInfinitive": "Rot den Infinitiv",
     "writeImperfect": "Schreif d'Präteritum-Form",
-    "guessImperfect": "Erréit d'Präteritum-Form",
+    "guessImperfect": "Rot d'Präteritum-Form",
     "writePastParticiple": "Schreif d'Partizip-II-Form",
-    "guessPastParticiple": "Erréit d'Partizip-II-Form",
+    "guessPastParticiple": "Rot d'Partizip-II-Form",
     "translationPrefix": "Iwwersetzung:",
     "hintTapAnswer": "Tipp op d'Kaart, fir d'Äntwert ze gesinn.",
     "hintTapSwitch": "Tipp op d'Kaart, fir d'Form ze wiesselen.",
@@ -129,7 +129,7 @@ window.LANGUAGE_UI_STRINGS = {
   "notices": {
     "chooseNextGroup": "Wiel déi nächst Grupp am Haaptmenü.",
     "sessionReloaded": "D'Sessioun gouf an enger gemëschter Reiefolleg nei gelueden.",
-    "sessionMovedToKnown": "D'Wierder aus der Sessioun goufen bei déi bekannt Wierder geréckelt.",
+    "sessionMovedToKnown": "D'Wierder aus der Sessioun goufe bei déi bekannt Wierder geréckelt.",
     "verbShuffleOn": "D'Mësche vun de Verben ass ageschalt.",
     "verbShuffleOff": "D'Mësche vun de Verben ass ausgeschalt.",
     "spellingOn": "De Rechtschreiwungsmodus ass ageschalt.",
@@ -157,9 +157,9 @@ window.LANGUAGE_UI_STRINGS = {
     "showingTimeReview": "Ugewisen: {label}.",
     "continueTimeReview": "Mir fuere weider: {label}.",
     "enterAnswerFirst": "Gëff fir d'éischt déi richteg Äntwert an an tipp op „Iwwerpréiwen“.",
-    "noCardForMastered": "Et gëtt keng Kaart fir bei déi zu 100 % bekannte Wierder derbäizesetzen.",
-    "addedMastered": "D'Wuert gouf bei déi zu 100 % bekannte Wierder derbäigesat.",
-    "alreadyMastered": "D'Wuert ass schonn an der Lëscht vun de zu 100 % bekannte Wierder.",
+    "noCardForMastered": "Et gëtt keng Kaart fir bei déi zu 100 % bekannte Wierder bäizesetzen.",
+    "addedMastered": "D'Wuert gouf bei déi zu 100 % bekannte Wierder bäigesat.",
+    "alreadyMastered": "D'Wuert ass schonn an der Lëscht vun den zu 100 % bekannte Wierder.",
     "noCardForUnwanted": "Et gëtt keng Kaart fir als net gebraucht ze markéieren.",
     "markedUnwanted": "D'Wuert gouf als net gebraucht markéiert.",
     "loadFailed": "D'Kaarte konnten net geluede ginn. Luet d'Säit nei oder kontrolléier, ob all Dateie verfügbar sinn.",
@@ -201,15 +201,15 @@ window.LANGUAGE_UI_STRINGS = {
     "listeningTitle": "Lauschteren",
     "listeningBody": "Tipp op d'Lautsprecher-Symbol op der Kaart, fir d'Aussprooch ze lauschteren.",
     "unwantedTitle": "Net gebraucht Wierder",
-    "unwantedBody": "Tipp op dat duerchgestrachent A am Eck vun der Kaart — d'Wuert verschwënnt aus der Sessioun. Du kanns et ënner „Zousätzlech Optiounen“ zréckhuelen.",
+    "unwantedBody": "Tipp op dat duerchgestrachent A am Eck vun der Kaart — d'Wuert verschwënnt aus der Sessioun. Du kanns et ënner „Zousätzlech Optiounen“ zeréckhuelen.",
     "answersTitle": "Äntwerten",
     "answersBody": "<strong>Ech weess et</strong> — du kenns d'Äntwert. <strong>Ech weess et net</strong> — hëlleft beim Erënneren a setzt d'Wuert bei d'Problemwierder. <strong>Weider</strong> — geet weider ouni Bewäertung.",
     "extraTitle": "Zousätzlech Optiounen",
-    "extraBody": "Maach <strong>Zousätzlech Optiounen</strong> op, fir d'Wochen- a Mountsiwwersiicht, déi bekannt Wierder ze gesinn an déi verstoppte Wierder zréckzehuelen."
+    "extraBody": "Maach <strong>Zousätzlech Optiounen</strong> op, fir d'Wochen- a Mountsiwwersiicht, déi bekannt Wierder ze gesinn an déi verstoppte Wierder zeréckzehuelen."
   },
   "extra": {
     "wordManagement": "Wierder verwalten",
-    "statistics": "Statistika",
+    "statistics": "Statistik",
     "settings": "Astellungen"
   },
   "settings": {
@@ -224,7 +224,7 @@ window.LANGUAGE_UI_STRINGS = {
     "closeCourse": "Cours zoumaachen",
     "backToMain": "Zeréck op den Haaptschierm",
     "tipTitle": "Tipp",
-    "tipBody": "Lauschter, widderhuel a vergläich. Däin Ouer ass de beschte Léierer!",
+    "tipBody": "Lauschter, widderhuel a vergläich. Däin Ouer ass de beschten Enseignant!",
     "pronunciation": "Aussprooch",
     "pronunciationDesc": "Grondlage vun den däitsche Lauter an der Aussprooch.",
     "articles": "Artikelen",
@@ -232,7 +232,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pronouns": "Pronomen",
     "pronounsDesc": "Formen am Nominativ, Akkusativ an Dativ.",
     "lessons": "Lektiounen",
-    "lessonsDesc": "D'Lektiounen an der Reih vun 1 bis 21.",
+    "lessonsDesc": "D'Lektiounen der Rei no vun 1 bis 21.",
     "verbBasics": "Grondlage vun de Verben",
     "verbBasicsDesc": "Persounen, Formen an déi heefegst Verben.",
     "sentenceStructure": "Sazbau",
@@ -242,7 +242,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pronunciationSubtitle": "Grondlage vun den däitsche Lauter an der Aussprooch",
     "vowelsSubtitle": "Vokaler — laang a kuerz",
     "consonantsSubtitle": "Konsonanten a Buschtawekombinatiounen",
-    "lessonsSubtitle": "D'Lektiounen an der Reih vun 1 bis 21.",
+    "lessonsSubtitle": "D'Lektiounen der Rei no vun 1 bis 21.",
     "vowelsTitle": "Vokaler — laang a kuerz",
     "vowelsDesc": "Laang a kuerz Vokaler mat Beispiller.",
     "consonantsTitle": "Konsonanten a Buschtawekombinatiounen",
@@ -250,10 +250,10 @@ window.LANGUAGE_UI_STRINGS = {
     "lessonProgress": "Lektioun {lesson} · Iwwersetz: {current} / {total}",
     "exerciseProgress": "Lektioun {lesson} · Exercice",
     "sections": {
-      "grammar": "Gramatika",
+      "grammar": "Grammaire",
       "exercise": "Übung",
       "translate": "Iwwersetzen",
-      "exerciseCombined": "Übung / Übung",
+      "exerciseCombined": "Übung / Exercice",
       "dialogues": "Dialoger / Sätz",
       "words": "Wierder",
       "names": "Nimm",
@@ -270,17 +270,17 @@ window.LANGUAGE_UI_STRINGS = {
       "tapNextCard": "Klick op déi nächst Kaart",
       "tapToRevealAnswer": "Klick, fir d'Äntwert ze gesinn",
       "tapContinue": "Klick op Weider",
-      "transformSentence": "Form de Saz ëm.",
-      "transformThirdSingular": "Form de Saz an déi 3. Persoun Eenzuel ëm.",
-      "transformFirstPlural": "Form de Saz an déi 1. Persoun Méizuel ëm."
+      "transformSentence": "Wandel de Saz ëm.",
+      "transformThirdSingular": "Wandel de Saz an déi 3. Persoun Singular ëm.",
+      "transformFirstPlural": "Wandel de Saz an déi 1. Persoun Plural ëm."
     },
     "exerciseMeta": {
       "fillCase": "Übung I — benotz de richtege Kasus",
-      "chooseCasePlural": "Setz de richtege Kasus a bild d'Méizuel!",
-      "answerPlural": "Äntwert elo an der Méizuel.",
+      "chooseCasePlural": "Setz de richtege Kasus a bild de Plural!",
+      "answerPlural": "Äntwer elo am Plural.",
       "translate": "Übung II — iwwersetzen",
-      "formDu": "Form 1/3: Du (eenzel)",
-      "formIhr": "Form 2/3: dir (Méizuel)",
+      "formDu": "Form 1/3: Du (Singular)",
+      "formIhr": "Form 2/3: dir (Plural)",
       "formSie": "Form 3/3: Sie (Héiflechkeetsform)"
     },
     "lessonItems": {
@@ -350,7 +350,7 @@ window.LANGUAGE_UI_STRINGS = {
       },
       "17": {
         "title": "Lektioun 17",
-        "menuDesc": "mit + Dativ, womit / mit wem an Umlaut."
+        "menuDesc": "mit + Dativ, womit / mit wem an Ëmlaut."
       },
       "18": {
         "title": "Lektioun 18",
@@ -425,27 +425,27 @@ window.LANGUAGE_UI_STRINGS = {
   },
   "premium": {
     "title": "X Orbiglot Premium",
-    "subtitle": "Den Niveau A1 an den Ufank vum Cours si gratis. Premium mécht alles anescht op.",
+    "subtitle": "Den Niveau A1 an den Ufank vum Cours si gratis. Premium mécht de ganze Rescht op.",
     "benefitLevels": "Niveauen A2–C2",
-    "benefitVerbs": "All Verben mat hire Formen",
+    "benefitVerbs": "All Verbe mat hire Formen",
     "benefitSentences": "All Sätz",
     "benefitCourse": "Lektiounen 4–21, Grondlage vun de Verben a Sazbau",
     "monthly": "All Mount",
     "yearly": "All Joer",
     "perMonth": "{price} / Mount",
     "perYear": "{price} / Joer",
-    "bestValue": "Am avantagéisten",
+    "bestValue": "Am gënschtegsten",
     "loading": "Präisser gi gelueden…",
     "processing": "Waart w.e.g.…",
     "success": "Merci! Premium ass aktivéiert.",
     "pending": "D'Bezuelung gëtt veraarbecht. Premium gëtt aktivéiert, soubal se confirméiert ass.",
     "error": "De Kaf huet net geklappt. Probéiert w.e.g. nach eng Kéier.",
-    "unavailable": "Käf sinn elo net disponibel. Kontrolléiert d'Internetverbindung a Google Play.",
-    "unavailableIos": "Käf sinn elo net disponibel. Kontrolléiert d'Internetverbindung an den App Store.",
+    "unavailable": "Keef sinn elo net disponibel. Kontrolléiert d'Internetverbindung a Google Play.",
+    "unavailableIos": "Keef sinn elo net disponibel. Kontrolléiert d'Internetverbindung an den App Store.",
     "nothingToRestore": "Kee lafend Abonnement fonnt.",
-    "restore": "Käf restauréieren",
+    "restore": "Keef recuperéieren",
     "manage": "Abonnement geréieren",
-    "terms": "Notzungsbedéngungen",
+    "terms": "Benotzungsbedéngungen",
     "privacy": "Dateschutzerklärung",
     "note": "D'Abonnement gëtt automatesch verlängert. Dir kënnt et zu all Moment op Google Play kënnegen.",
     "noteIos": "D'Abonnement gëtt automatesch verlängert. Dir kënnt et zu all Moment am App Store kënnegen.",
@@ -457,11 +457,11 @@ window.LANGUAGE_UI_STRINGS = {
     "codeInvalid": "Dëse Code ass net valabel."
   },
   "sources": {
-    "intro": "D’App benotzt dës oppen Donnéeën:",
+    "intro": "D'App benotzt dës oppen Donnéeën:",
     "freq": "Auswiel vun de Wierder (Frequenzlëschten)",
     "wikt": "Grammatesch Donnéeë fir en Deel vun de Substantiver",
     "bin": "Kontroll vun islännesche Wuertformen",
     "license": "Lizenz",
-    "changes": "D’Donnéeë goufen ausgewielt an un d’App ugepasst."
+    "changes": "D'Donnéeë goufen ausgewielt an un d'App ugepasst."
   }
 };

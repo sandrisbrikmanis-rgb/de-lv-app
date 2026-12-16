@@ -8,7 +8,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "heiansdo • vun Zäit zu Zäit",
       "explanation": [
-        "Haaptiddi: ab und zu ass eng fix Verbindung vun Adverbien a bedeit heiansdo, vun Zäit zu Zäit — net dacks, mee och net ni. Et ännert sech net a gëtt net deklinéiert.",
+        "Haaptiddi: ab und zu ass eng fix Verbindung vun Adverben a bedeit heiansdo, vun Zäit zu Zäit — net dacks, mee och net ni. Et ännert sech net a gëtt net deklinéiert.",
         "Meeschtens steet et an der Mëtt oder am Ufank vum Saz: Ich rufe ab und zu meine Oma an; Ab und zu gehen wir ins Kino. Steet et am Ufank, kënnt d'Verb direkt duerno (Ab und zu gehen wir ...).",
         "Op der Skala vun der Heefegkeet steet ab und zu tëscht manchmal (heiansdo) a selten (rar)."
       ],
@@ -53,7 +53,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Ab und zu schreift een an dräi Wierder, net „abundzu“.",
-        "Ab und zu ass net datselwecht wéi oft: oft bedeit dacks."
+        "Ab und zu ass net dat selwecht wéi oft: oft bedeit dacks."
       ],
       "sectionAccents": {
         "explanation": {
@@ -198,12 +198,12 @@ const A2_WORDS = [
   },
   {
     "de": "abfahren",
-    "lv": "fortfueren • ofreesen",
+    "lv": "fortfueren",
     "level": "A2",
     "study": {
       "id": "a2-abfahren",
       "layout": "standardStudy",
-      "translation": "fortfueren • ofreesen",
+      "translation": "fortfueren",
       "explanation": [
         "Haaptiddi: abfahren ass en trennbaart Verb a bedeit fortfueren oder ofgoen (bei engem Transportmëttel): ich fahre ab, du fährst ab, er fährt ab; Präteritum fuhr ab; Perfekt ist abgefahren. D'Hëllefsverb ass sein.",
         "Am Saz steet ab um Enn: Der Zug fährt um zehn Uhr ab. Infinitiv mat zu: abzufahren. D'Substantiv ass die Abfahrt (den Depart).",
@@ -244,12 +244,12 @@ const A2_WORDS = [
         },
         {
           "word": "abreisen",
-          "meaning": "ofreesen",
-          "example": "Er reist morgen ab. – Hie reest muer of."
+          "meaning": "fortfueren",
+          "example": "Er reist morgen ab. – Hie fiert muer fort."
         }
       ],
       "tip": [
-        "Mierk der d'Pair abfahren – ankommen (fortfueren – ukommen).",
+        "Mierk der d'Puer abfahren – ankommen (fortfueren – ukommen).",
         "Am Perfekt sees de ist abgefahren, net hat abgefahren — wéi op Lëtzebuergesch: hien ass fortgefuer."
       ],
       "important": [
@@ -374,7 +374,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "ofreesen"
+                "fortfueren"
               ]
             }
           }
@@ -418,7 +418,7 @@ const A2_WORDS = [
     "de": "Abfahrt",
     "de_article": "die",
     "de_plural": "die Abfahrten",
-    "lv": "Depart • Ofaart",
+    "lv": "Depart",
     "level": "A2"
   },
   {
@@ -437,9 +437,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "ofginn • areechen",
       "explanation": [
-        "Haaptiddi: abgeben ass en trennbaart Verb mat der Bedeitung ofginn (een anere kritt eppes): gibt ab, gab ab, hat abgegeben. Et gëtt benotzt, wann ee eppes higeet an engem aneren iwwerléisst — Hausaufgaben, e Schlëssel, e Mantel, e Pak. Ab steet um Enn vum Saz.",
+        "Haaptiddi: abgeben ass en trennbaart Verb mat der Bedeitung ofginn (een anere kritt eppes): gibt ab, gab ab, hat abgegeben. Et gëtt benotzt, wann een eppes hibréngt an engem aneren iwwerléisst — Hausaufgaben, e Schlëssel, e Mantel, e Pak. Ab steet um Enn vum Saz.",
         "D'Plaz oder d'Persoun, wou een eppes ofgëtt, gëtt dacks mat an/bei ausgedréckt: etwas an der Rezeption abgeben, etwas beim Nachbarn abgeben. Eng Aarbecht oder en Dokument gëtt beim Enseignant oder bei enger Administratioun ofginn: die Arbeit abgeben.",
-        "Wann ee eppes zréckgëtt, benotzt een zurückgeben; wann ee offiziell eng Demande areecht, benotzt een dacks einreichen."
+        "Wann een eppes zeréckgëtt, benotzt een zurückgeben; wann een offiziell eng Demande areecht, benotzt een dacks einreichen."
       ],
       "examples": [
         {
@@ -471,8 +471,8 @@ const A2_WORDS = [
         },
         {
           "word": "zurückgeben",
-          "meaning": "zréckginn",
-          "example": "Ich gebe das Buch zurück. – Ech ginn d'Buch zréck."
+          "meaning": "zeréckginn",
+          "example": "Ich gebe das Buch zurück. – Ech ginn d'Buch zeréck."
         },
         {
           "word": "einreichen",
@@ -485,7 +485,7 @@ const A2_WORDS = [
         "Am Perfekt sees de hat abgegeben."
       ],
       "important": [
-        "Abgeben ass net nëmmen „zréckginn“: meeschtens heescht et, eppes engem iwwerreechen oder iergendwou ofginn.",
+        "Abgeben ass net nëmmen „zeréckginn“: meeschtens heescht et, eppes engem iwwerreechen oder iergendwou ofginn.",
         "Mat abgeben kann een och soen, datt een en Deel ofgëtt: etwas abgeben (engem aneren en Deel ginn)."
       ],
       "sectionAccents": {
@@ -590,7 +590,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "zréckginn"
+                "zeréckginn"
               ]
             }
           },
@@ -652,7 +652,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: abholen ass en trennbaart Verb a bedeit eppes oder een ofhuelen — eng Persoun (vun der Gare, aus der Crèche) oder eng Saach (e Pak, en Ticket): ich hole ab, er holt ab, holte ab, hat abgeholt. Duerno kënnt den Akkusativ.",
         "D'Plaz, vu wou een een ofhëlt, gëtt mat vom/von uginn: jemanden vom Bahnhof abholen. Saachen op der Post oder am Geschäft hëlt een och of: ein Paket bei der Post abholen. Ab steet um Enn vum Saz.",
-        "D'Géigedeel ass bringen oder wegbringen — eppes oder een hibréngen."
+        "De Géigendeel ass bringen oder wegbringen — eppes oder een hibréngen."
       ],
       "examples": [
         {
@@ -690,11 +690,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Abholen benotzt een, wann een op dech waart an s du hikënns: Ich hole dich ab.",
-        "Fir Saachen op der Post oder am Geschäft benotzt een bei/in: bei der Post abholen."
+        "Abholen benotzt een, wann een op dech waart an du hikënns: Ich hole dich ab.",
+        "Fir Saachen op der Post oder am Geschäft benotzt ee bei/in: bei der Post abholen."
       ],
       "important": [
-        "Abholen ass net datselwecht wéi holen: abholen gëllt fir eng bestëmmte Persoun oder Saach, déi schonn op enger Plaz waart.",
+        "Abholen ass net dat selwecht wéi holen: abholen gëllt fir eng bestëmmte Persoun oder Saach, déi schonn op enger Plaz waart.",
         "Am Perfekt sees de hat abgeholt."
       ],
       "sectionAccents": {
@@ -848,9 +848,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "sichen • huelen",
       "explanation": [
-        "Haaptiddi: holen bedeit eppes oder een siche goen an et bréngen: holt, holte, hat geholt. Duerno kënnt den Akkusativ: Ich hole Brot. Et geet vun der Plaz, wou s de bass, op d'Plaz, wou d'Saach ass, an erëm zréck.",
+        "Haaptiddi: holen bedeit eppes oder ee siche goen an et bréngen: holt, holte, hat geholt. Duerno kënnt den Akkusativ: Ich hole Brot. Et geet vun der Plaz, wou s de bass, op d'Plaz, wou d'Saach ass, an erëm zeréck.",
         "Heefeg Verbindungen: Hilfe holen (Hëllef sichen), den Arzt holen (den Dokter ruffen), sich (Dat) etwas holen (sech eppes huelen oder sichen).",
-        "Wann een op dech waart an s du e bei him ofhuele gees, benotzt een abholen; wann een eppes just hibréngt, benotzt een bringen. Op Lëtzebuergesch seet een dacks „sichen“: Brout siche goen."
+        "Wann een op dech waart an du en ofhuele gees, benotzt een abholen; wann een eppes just hibréngt, benotzt ee bringen. Op Lëtzebuergesch seet een dacks „sichen“: Brout siche goen."
       ],
       "examples": [
         {
@@ -892,8 +892,8 @@ const A2_WORDS = [
         "Sech eppes sichen oder huelen — sich etwas holen."
       ],
       "important": [
-        "Holen ass net datselwecht wéi kaufen: holen seet näischt iwwer d'Kafen.",
-        "Holen ass e regelméissegt Verb: holt, holte, hat geholt."
+        "Holen ass net dat selwecht wéi kaufen: holen seet näischt iwwer d'Kafen.",
+        "Holen ass e reegelméissegt Verb: holt, holte, hat geholt."
       ],
       "sectionAccents": {
         "explanation": {
@@ -1045,7 +1045,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "bréngen",
       "explanation": [
-        "Haaptiddi: bringen bedeit bréngen oder hibréngen — eppes oder een op eng bestëmmte Plaz bréngen. Onregelméisseg Formen: bringt, brachte, hat gebracht. Dacks gëtt et zwee Objeten: jemandem (Dat) etwas (Akk) bringen.",
+        "Haaptiddi: bringen bedeit bréngen oder hibréngen — eppes oder een op eng bestëmmte Plaz bréngen. Onreegelméisseg Formen: bringt, brachte, hat gebracht. Dacks gëtt et zwee Objeten: jemandem (Dat) etwas (Akk) bringen.",
         "Am iwwerdroene Sënn bréngt et e Resultat: Das bringt nichts (dat bréngt näischt), Das bringt mich auf eine Idee. Mat zu + Substantiv mécht et fix Ausdréck.",
         "Am Géigesaz zu holen, dat „eppes siche goen“ bedeit, dréckt bringen just d'Hibréngen aus."
       ],
@@ -1060,7 +1060,7 @@ const A2_WORDS = [
         },
         {
           "de": "Der Kellner bringt die Rechnung.",
-          "lv": "De Kellner bréngt d'Rechnung."
+          "lv": "De Serveur bréngt d'Rechnung."
         },
         {
           "de": "Sie bringt ihre Tochter nach Hause.",
@@ -1089,12 +1089,12 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Mierk der déi onregelméisseg Vergaangenheet: bringen – brachte – gebracht.",
-        "Engem eppes bréngen geet mat bringen: Ich bringe dir ein Buch."
+        "Mierk der déi onreegelméisseg Vergaangenheet: bringen – brachte – gebracht.",
+        "Engem eppes brénge geet mat bringen: Ich bringe dir ein Buch."
       ],
       "important": [
         "De Partizip ass gebracht, net „gebringt“ — op Lëtzebuergesch heescht et bruecht.",
-        "Bringen ass net datselwecht wéi nehmen: nehmen heescht huelen, bringen — eppes op eng Plaz bréngen."
+        "Bringen ass net dat selwecht wéi nehmen: nehmen heescht huelen, bringen — eppes op eng Plaz bréngen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -1238,7 +1238,7 @@ const A2_WORDS = [
   },
   {
     "de": "abreisen",
-    "lv": "ofreesen • fortfueren",
+    "lv": "fortfueren",
     "level": "A2"
   },
   {
@@ -1252,7 +1252,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: absagen ass en trennbaart Verb mat der Bedeitung ofsoen (en Event, e Rendez-vous) oder engem ofsoen: sagt ab, sagte ab, hat abgesagt. Ab steet um Enn vum Saz.",
         "Wann een en Event ofseet, kënnt den Akkusativ: das Treffen absagen. Wann een enger Persoun ofseet, kënnt den Dativ: Er hat mir abgesagt (hien huet mir ofgesot). Am Passiv: Das Fest wurde abgesagt.",
-        "D'Géigedeel ass zusagen — zousoen oder accordéieren."
+        "De Géigendeel ass zusagen — zousoen oder accordéieren."
       ],
       "examples": [
         {
@@ -1291,10 +1291,10 @@ const A2_WORDS = [
       ],
       "tip": [
         "Absagen + Akk (en Event): das Konzert absagen; absagen + Dat (eng Persoun): mir absagen.",
-        "D'Géigedeel ass zusagen."
+        "De Géigendeel ass zusagen."
       ],
       "important": [
-        "Absagen ass net datselwecht wéi verschieben: wann een ofseet, fënnt den Event net statt; wann een e verleet, fënnt e méi spéit statt.",
+        "Absagen ass net dat selwecht wéi verschieben: wann een ofseet, fënnt den Event net statt; wann een e verleet, fënnt e méi spéit statt.",
         "Am Perfekt sees de hat abgesagt."
       ],
       "sectionAccents": {
@@ -1440,21 +1440,21 @@ const A2_WORDS = [
   },
   {
     "de": "abschließen",
-    "lv": "zoumaachen • ofschléissen",
+    "lv": "zouspären • ofschléissen",
     "level": "A2",
     "study": {
       "id": "a2-abschließen",
       "layout": "standardStudy",
-      "translation": "zoumaachen • ofschléissen",
+      "translation": "zouspären • ofschléissen",
       "explanation": [
-        "Haaptiddi: abschließen ass en trennbaart Verb mat e puer Bedeitungen: mam Schlëssel zoumaachen oder ofspären (die Tür abschließen), en Accord ofschléissen (einen Vertrag abschließen) an ofschléissen am Sënn vu fäerdeg maachen (das Studium abschließen). Formen: schließt ab, schloss ab, hat abgeschlossen.",
+        "Haaptiddi: abschließen ass en trennbaart Verb mat e puer Bedeitungen: mam Schlëssel zoumaachen oder zouspären (die Tür abschließen), en Accord ofschléissen (einen Vertrag abschließen) an ofschléissen am Sënn vu fäerdeg maachen (das Studium abschließen). Formen: schließt ab, schloss ab, hat abgeschlossen.",
         "Ab steet um Enn vum Saz: Ich schließe die Tür ab. Bei der Bedeitung „fäerdeg maachen“ geet et dacks ëm eng Ausbildung oder en Examen: eine Ausbildung abschließen.",
         "Einfach zoumaachen ouni Schlëssel ass schließen oder zumachen; mam Schlëssel — abschließen."
       ],
       "examples": [
         {
           "de": "Bitte schließ die Tür ab!",
-          "lv": "Spär w.e.g. d'Dier of!"
+          "lv": "Spär w.e.g. d'Dier zou!"
         },
         {
           "de": "Er hat sein Studium erfolgreich abgeschlossen.",
@@ -1466,7 +1466,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich schließe das Fahrrad immer ab.",
-          "lv": "Ech spären de Vëlo ëmmer of."
+          "lv": "Ech spären de Vëlo ëmmer zou."
         },
         {
           "de": "Wir haben eine Versicherung abgeschlossen.",
@@ -1481,8 +1481,8 @@ const A2_WORDS = [
         },
         {
           "word": "aufschließen",
-          "meaning": "opschléissen",
-          "example": "Ich schließe die Tür auf. – Ech schléissen d'Dier op."
+          "meaning": "opspären",
+          "example": "Ich schließe die Tür auf. – Ech spären d'Dier op."
         },
         {
           "word": "beenden",
@@ -1491,8 +1491,8 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Mierk der d'Géigendeel abschließen – aufschließen (zouschléissen – opschléissen).",
-        "E Kontrakt, eng Versécherung an en Abonnement schléisst een mat abschließen of."
+        "Mierk der de Géigendeel abschließen – aufschließen (zouspären – opspären).",
+        "E Kontrakt, eng Versécherung an en Abonnement schléisst ee mat abschließen of."
       ],
       "important": [
         "Abschließen heescht net nëmmen „fäerdeg maachen“: mat enger Dier bedeit et mam Schlëssel zoumaachen.",
@@ -1603,7 +1603,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "opschléissen"
+                "opspären"
               ]
             }
           },
@@ -1661,7 +1661,7 @@ const A2_WORDS = [
   },
   {
     "de": "absteigen",
-    "lv": "erofklammen",
+    "lv": "erofklammen • iwwernuechten",
     "level": "A2"
   },
   {
@@ -1717,11 +1717,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Auto, Vëlo an Täsch stellt een mat abstellen of.",
-        "Stroum a Waasser stellt een mat abstellen of."
+        "Auto, Vëlo an Täsch stellt ee mat abstellen of.",
+        "Stroum a Waasser stellt ee mat abstellen of."
       ],
       "important": [
-        "Abstellen (ausmaachen) ass d'Géigendeel vun anstellen (umaachen).",
+        "Abstellen (ausmaachen) ass de Géigendeel vun anstellen (umaachen).",
         "Fir Apparater auszemaachen, benotzt een am Alldag abstellen, ausschalten oder ausmachen."
       ],
       "sectionAccents": {
@@ -1879,14 +1879,14 @@ const A2_WORDS = [
   },
   {
     "de": "abtauen",
-    "lv": "opdauen • ofdauen",
+    "lv": "entdeeën",
     "level": "A2"
   },
   {
     "de": "Abteil",
     "de_article": "das",
     "de_plural": "die Abteile",
-    "lv": "Abteil • Compartiment",
+    "lv": "Kompartiment • Coupé",
     "level": "A2"
   },
   {
@@ -1896,7 +1896,7 @@ const A2_WORDS = [
   },
   {
     "de": "abwesend",
-    "lv": "net do • absent",
+    "lv": "net do",
     "level": "A2"
   },
   {
@@ -1916,7 +1916,7 @@ const A2_WORDS = [
     "de": "Acker",
     "de_article": "der",
     "de_plural": "die Äcker",
-    "lv": "Feld • Acker",
+    "lv": "Feld • Stéck",
     "level": "A2"
   },
   {
@@ -1994,9 +1994,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "änneren",
       "explanation": [
-        "Haaptiddi: ändern bedeit eppes änneren — anescht maachen (e Plang, eng Meenung, eng Regel): ändert, änderte, hat geändert. Mat sich gëtt et sech änneren: Das Wetter ändert sich.",
+        "Haaptiddi: ändern bedeit eppes änneren — anescht maachen (e Plang, eng Meenung, eng Reegel): ändert, änderte, hat geändert. Mat sich gëtt et sech änneren: Das Wetter ändert sich.",
         "Ass ändern transitiv, brauch et den Akkusativ: Ich ändere meinen Plan. Dat reflexivt sich ändern äntwert op d'Fro „wat ännert sech?“: Seit dem Umzug hat sich viel geändert.",
-        "Ändern heescht eppes änneren, dat et schonn gëtt, wechseln awer — eng Saach géint eng aner auswiesselen."
+        "Ändern heescht eppes änneren, dat et scho gëtt, wechseln awer — eng Saach géint eng aner auswiesselen."
       ],
       "examples": [
         {
@@ -2042,7 +2042,7 @@ const A2_WORDS = [
         "E Plang, eng Meenung an eng Zäit änneren — ändern."
       ],
       "important": [
-        "Ändern ass net datselwecht wéi wechseln: wann ee Suen oder Kleeder wiesselt, benotzt een wechseln.",
+        "Ändern ass net dat selwecht wéi wechseln: wann ee Suen oder Kleeder wiesselt, benotzt ee wechseln.",
         "Am Perfekt sees de hat geändert, net „hat geänder“."
       ],
       "sectionAccents": {
@@ -2207,7 +2207,7 @@ const A2_WORDS = [
     "de": "Angebot",
     "de_article": "das",
     "de_plural": "die Angebote",
-    "lv": "Offer • Ugebot",
+    "lv": "Offer • Angebot",
     "level": "A2"
   },
   {
@@ -2229,21 +2229,21 @@ const A2_WORDS = [
   },
   {
     "de": "angewandt",
-    "lv": "ugewandt • praktesch",
+    "lv": "ugewannt • praktesch",
     "level": "A2",
     "study": {
       "id": "a2-angewandt",
       "layout": "standardStudy",
-      "translation": "ugewandt • praktesch",
+      "translation": "ugewannt • praktesch",
       "explanation": [
-        "Haaptiddi: angewandt ass en Adjektiv an zugläich de Partizip vun anwenden. Et bedeit ugewandt (eppes gëtt an der Praxis benotzt) an applizéiert oder praktesch (zum Beispill eng Wëssenschaft, déi praktesch Problemer léist).",
-        "Heefegst Verbindungen: angewandte Mathematik (ugewandt Mathematik), angewandte Wissenschaften (ugewandt Wëssenschaften), angewandte Forschung (ugewandt Fuerschung).",
+        "Haaptiddi: angewandt ass en Adjektiv an zugläich de Partizip vun anwenden. Et bedeit ugewannt (eppes gëtt an der Praxis benotzt) an applizéiert oder praktesch (zum Beispill eng Wëssenschaft, déi praktesch Problemer léist).",
+        "Heefegst Verbindungen: angewandte Mathematik (ugewannt Mathematik), angewandte Wissenschaften (ugewannt Wëssenschaften), angewandte Forschung (ugewannt Fuerschung).",
         "Als Partizip steet angewandt nieft der Form angewendet (wird angewandt / wird angewendet); béid si richteg. Als Adjektiv virun engem Substantiv kritt et eng Endung: eine angewandte Methode."
       ],
       "examples": [
         {
           "de": "Die angewandte Mathematik löst Probleme aus dem Alltag.",
-          "lv": "Déi ugewandt Mathematik léist Problemer aus dem Alldag."
+          "lv": "Déi ugewannt Mathematik léist Problemer aus dem Alldag."
         },
         {
           "de": "Diese Methode wird bei uns oft angewandt.",
@@ -2251,7 +2251,7 @@ const A2_WORDS = [
         },
         {
           "de": "Sie studiert angewandte Informatik.",
-          "lv": "Si studéiert ugewandt Informatik."
+          "lv": "Si studéiert ugewannt Informatik."
         },
         {
           "de": "Das Gesetz wurde in diesem Fall nicht angewandt.",
@@ -2271,11 +2271,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Wann et ëm eng Studierichtung oder eng Wëssenschaft geet, denk un „ugewandt“; bei enger Method oder enger Regel un „applizéiert“.",
-        "No angewandt kënnt dacks e Substantiv mat grousse Buschtaf: angewandte Physik, angewandte Kunst."
+        "Wann et ëm eng Studierichtung oder eng Wëssenschaft geet, denk un „ugewannt“; bei enger Method oder enger Reegel un „applizéiert“.",
+        "No angewandt kënnt dacks e Substantiv mat groussem Buschtaf: angewandte Physik, angewandte Kunst."
       ],
       "important": [
-        "Angewandt ass net datselwecht wéi praktisch: angewandt seet, datt eng Theorie benotzt gëtt, praktisch beschreift dat, wat bequem oder nëtzlech ass.",
+        "Angewandt ass net dat selwecht wéi praktisch: angewandt seet, datt eng Theorie benotzt gëtt, praktisch beschreift dat, wat bequeem oder nëtzlech ass.",
         "Virun engem Substantiv brauch et ëmmer eng Endung (angewandte Wissenschaft, ein angewandtes Verfahren)."
       ],
       "sectionAccents": {
@@ -2287,7 +2287,7 @@ const A2_WORDS = [
             "anwenden"
           ],
           "purple": [
-            "ugewandt",
+            "ugewannt",
             "applizéiert"
           ]
         },
@@ -2300,7 +2300,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ugewandt"
+                "ugewannt"
               ]
             }
           },
@@ -2324,7 +2324,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ugewandt"
+                "ugewannt"
               ]
             }
           },
@@ -2405,7 +2405,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: angreifen ass en trennbaart Verb mat der Bedeitung ugräifen (kierperlech, militäresch, am Sport oder mat Wierder). Duerno kënnt den Akkusativ: jemanden angreifen (een ugräifen).",
         "Formen: er greift an, griff an, hat angegriffen. De Präfix an- gëtt am Saz ofgetrennt: Er greift mich an. Am Perfekt benotzt een d'Hëllefsverb haben.",
-        "Am iwwerdroene Sënn kann angreifen och heftegt Kritiséieren bedeiten (Er greift die Regierung an) oder der Gesondheet schueden (Das greift die Gesundheit an)."
+        "Am iwwerdroene Sënn kann angreifen och heftegt Kritiséiere bedeiten (Er greift die Regierung an) oder der Gesondheet schueden (Das greift die Gesundheit an)."
       ],
       "examples": [
         {
@@ -2584,9 +2584,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Unhänger • Supporter",
       "explanation": [
-        "Haaptiddi: der Anhänger ass e männlecht Substantiv mat dräi Haaptbedeitungen: Unhänger (hannert engem Auto), Supporter oder Unhänger (vun engem Sportsclub, enger Partei, enger Iddi) an Unhänger als Bijou (un enger Kette).",
+        "Haaptiddi: der Anhänger ass e männlecht Substantiv mat dräi Haaptbedeitungen: Unhänger (hannert engem Auto), Supporter oder Unhänger (vun engem Sportsclub, enger Partei, enger Iddi) an Unhänger als Bijou (un enger Ketten).",
         "De Plural ass die Anhänger (ouni Ännerung). Eng Fra ass die Anhängerin. D'Bedeitung kënnt meeschtens aus dem Kontext: mat engem Auto ass et en Unhänger fir ze transportéieren, mat engem Club oder enger Partei e Supporter, mat enger Halskette e Bijou.",
-        "D'Wuert Anhänger kënnt vun anhängen (unhänken, drunhänken), dofir geet et an alle Bedeitungen ëm eppes, dat u eppes fest gemaach oder derbäigesat ass."
+        "D'Wuert Anhänger kënnt vun anhängen (unhänken, drunhänken), dofir geet et an alle Bedeitungen ëm eppes, dat un eppes festgemaach oder derbäigesat ass."
       ],
       "examples": [
         {
@@ -2599,7 +2599,7 @@ const A2_WORDS = [
         },
         {
           "de": "Sie trägt einen Anhänger aus Silber an der Kette.",
-          "lv": "Si dréit en Unhänger aus Sëlwer un der Kette."
+          "lv": "Si dréit en Unhänger aus Sëlwer un der Ketten."
         },
         {
           "de": "Die Anhänger der Partei demonstrieren vor dem Rathaus.",
@@ -2614,13 +2614,13 @@ const A2_WORDS = [
         },
         {
           "word": "die Kette",
-          "meaning": "Kette",
-          "example": "Die Kette ist aus Gold. – D'Kette ass aus Gold."
+          "meaning": "Ketten",
+          "example": "Die Kette ist aus Gold. – D'Ketten ass aus Gold."
         },
         {
           "word": "der Wohnwagen",
-          "meaning": "Wunnwon",
-          "example": "Wir fahren mit dem Wohnwagen nach Italien. – Mir fuere mam Wunnwon an Italien."
+          "meaning": "Karawann",
+          "example": "Wir fahren mit dem Wohnwagen nach Italien. – Mir fuere mat der Karawann an Italien."
         }
       ],
       "tip": [
@@ -2628,7 +2628,7 @@ const A2_WORDS = [
         "Léier Anhänger zesumme mat der: der Anhänger, die Anhänger."
       ],
       "important": [
-        "Anhänger ass net datselwecht wéi Anhang (Familljen, Begleeder oder Unhang an engem Dokument); der Anhang ass en anert Wuert.",
+        "Anhänger ass net dat selwecht wéi Anhang (Familljen, Begleeder oder Unhang an engem Dokument); der Anhang ass en anert Wuert.",
         "Den Unhänger fir den Auto nennt een dacks Autoanhänger oder Pkw-Anhänger."
       ],
       "sectionAccents": {
@@ -2713,7 +2713,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Kette"
+                "Ketten"
               ]
             }
           },
@@ -2725,7 +2725,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Wunnwon"
+                "Karawann"
               ]
             }
           }
@@ -2759,21 +2759,21 @@ const A2_WORDS = [
   },
   {
     "de": "anheizen",
-    "lv": "ufeieren",
+    "lv": "Feier umaachen",
     "level": "A2",
     "study": {
       "id": "a2-anheizen",
       "layout": "standardStudy",
-      "translation": "ufeieren",
+      "translation": "Feier umaachen",
       "explanation": [
-        "Haaptiddi: anheizen bedeit ufeieren oder ufänken ze hëtzen (en Uewen, e Cheminée, e Kessel). Et ass en trennbaart Verb: ich heize den Ofen an.",
-        "Formen: heizt an, heizte an, hat angeheizt. Am Perfekt benotzt een haben; am Presens an am Präteritum gëtt de Präfix an- am Saz ofgetrennt.",
+        "Haaptiddi: anheizen bedeit Feier umaachen oder ufänken ze hëtzen (en Uewen, e Kamäin, e Kessel). Et ass en trennbaart Verb: ich heize den Ofen an.",
+        "Formen: heizt an, heizte an, hat angeheizt. Am Perfekt benotzt een haben; am Present an am Präteritum gëtt de Präfix an- am Saz ofgetrennt.",
         "Am iwwerdroene Sënn bedeit anheizen ophëtzen, méi staark maachen: die Stimmung anheizen (d'Stëmmung ophëtzen), die Diskussion anheizen (d'Diskussioun ufeieren)."
       ],
       "examples": [
         {
           "de": "Ich heize den Ofen an.",
-          "lv": "Ech feieren den Uewen un."
+          "lv": "Ech maachen den Uewen un."
         },
         {
           "de": "Im Herbst heizen wir früh an.",
@@ -2781,7 +2781,7 @@ const A2_WORDS = [
         },
         {
           "de": "Er hat den Kamin angeheizt.",
-          "lv": "Hien huet de Cheminée ugefeiert."
+          "lv": "Hien huet de Kamäin ugemaach."
         },
         {
           "de": "Die Musik heizt die Stimmung an.",
@@ -2796,16 +2796,16 @@ const A2_WORDS = [
         },
         {
           "word": "anzünden",
-          "meaning": "ufänken / unzünden",
+          "meaning": "ufänken / umaachen",
           "example": "Er zündet eine Kerze an. – Hie fänkt eng Käerz un."
         }
       ],
       "tip": [
-        "Mierk der d'Paar: heizen ass hëtzen allgemeng, anheizen ass domat ufänken.",
+        "Mierk der d'Puer: heizen ass hëtzen allgemeng, anheizen ass domat ufänken.",
         "Am Perfekt kënnt ge- tëscht de Präfix an de Stamm: angeheizt."
       ],
       "important": [
-        "Verwiessel anheizen net mat anzünden: anzünden heescht eng Käerz oder e Feier ufänken, anheizen heescht en Uewen oder d'Hëtzung ufeieren.",
+        "Verwiessel anheizen net mat anzünden: anzünden heescht eng Käerz oder e Feier ufänken, anheizen heescht en Uewen oder d'Heizung umaachen.",
         "Am iwwerdroene Sënn geet et bei anheizen dacks ëm eng Stëmmung, e Sträit oder e Konflikt."
       ],
       "sectionAccents": {
@@ -2832,7 +2832,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "feieren"
+                "maachen"
               ]
             }
           },
@@ -2857,7 +2857,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ugefeiert"
+                "ugemaach"
               ]
             }
           },
@@ -2896,7 +2896,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "unzünden"
+                "umaachen"
               ]
             }
           }
@@ -2953,7 +2953,7 @@ const A2_WORDS = [
   },
   {
     "de": "ankleiden",
-    "lv": "undoen • ukleeden",
+    "lv": "undoen • kleeden",
     "level": "A2"
   },
   {
@@ -2970,7 +2970,7 @@ const A2_WORDS = [
     "de": "Ankunft",
     "de_article": "die",
     "de_plural": "die Ankünfte",
-    "lv": "Arrivée • Ukonft",
+    "lv": "Arrivée",
     "level": "A2"
   },
   {
@@ -2982,7 +2982,7 @@ const A2_WORDS = [
   },
   {
     "de": "anlässlich",
-    "lv": "ulässlech",
+    "lv": "bei Geleeënheet vun",
     "level": "A2"
   },
   {
@@ -2994,7 +2994,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "uleeën",
       "explanation": [
-        "Haaptiddi: anlegen ass en trennbaart Verb mat der Grondbedeitung eppes uleeën oder u eppes drunleeën: einen Verband anlegen (e Verband uleeën), eine Kette anlegen (eng Kette uleeën).",
+        "Haaptiddi: anlegen ass en trennbaart Verb mat der Grondbedeitung eppes uleeën oder un eppes drunleeën: einen Verband anlegen (e Verband uleeën), eine Kette anlegen (eng Ketten uleeën).",
         "Aner heefeg Bedeitungen: uleeën (Das Schiff legt an), uleeën am Sënn vun ariichten (einen Garten anlegen), Suen uleeën (Geld anlegen). Formen: legt an, legte an, hat angelegt.",
         "Reflexiv bedeit sich mit jemandem anlegen e Sträit mat engem ufänken. An alle Bedeitunge gëtt de Präfix an- am Saz ofgetrennt."
       ],
@@ -3038,8 +3038,8 @@ const A2_WORDS = [
         "Fir Suen ze investéieren, benotzt een dacks Geld anlegen."
       ],
       "important": [
-        "Anlegen ass net datselwecht wéi anziehen: Kleeder zitt een mat anziehen un, mee e Verband, e Rimm oder e Bijou leet een mat anlegen un.",
-        "Sich mit jemandem anlegen heescht sech sträiden, net eppes uleeën."
+        "Anlegen ass net dat selwecht wéi anziehen: Kleeder zitt ee mat anziehen un, mee e Verband, e Rimm oder e Bijou leet ee mat anlegen un.",
+        "Sich mit jemandem anlegen heescht sech streiden, net eppes uleeën."
       ],
       "sectionAccents": {
         "explanation": {
@@ -3181,7 +3181,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: anmelden bedeit een oder eppes umellen oder aschreiwen (e Kand an der Schoul, e Besuch, eng Adress, en Auto). Et ass en trennbaart Verb, an duerno kënnt den Akkusativ.",
         "Formen: meldet an, meldete an, hat angemeldet. Méi heefeg ass déi reflexiv Form sich anmelden: sech umellen oder sech aschreiwen (fir e Cours, op enger Websäit, beim Dokter).",
-        "An Däitschland benotzt een anmelden och fir d'Umelle vun der Adress (den Wohnsitz anmelden) an d'Immatrikulatioun vun engem Auto (ein Auto anmelden). D'Géigendeel ass abmelden."
+        "An Däitschland benotzt een anmelden och fir d'Umelle vun der Adress (den Wohnsitz anmelden) an d'Immatrikulatioun vun engem Auto (ein Auto anmelden). De Géigendeel ass abmelden."
       ],
       "examples": [
         {
@@ -3215,11 +3215,11 @@ const A2_WORDS = [
       ],
       "tip": [
         "Bei engem Cours oder enger Websäit seet een normalerweis sich anmelden: Ich melde mich an.",
-        "Fir d'Géigendeel ze behalen, léier d'Pair anmelden – abmelden."
+        "Fir de Géigendeel ze behalen, léier d'Puer anmelden – abmelden."
       ],
       "important": [
-        "Anmelden ass net datselwecht wéi anrufen: anmelden ass umellen, anrufen ass uruffen.",
-        "Bei engem Besuch oder engem Gaascht mellt een sech dacks am Viraus un: Sie müssen sich vorher anmelden."
+        "Anmelden ass net dat selwecht wéi anrufen: anmelden ass umellen, anrufen ass uruffen.",
+        "Bei engem Besuch oder engem Gaascht mellt ee sech dacks am Viraus un: Sie müssen sich vorher anmelden."
       ],
       "sectionAccents": {
         "explanation": {
@@ -3352,7 +3352,7 @@ const A2_WORDS = [
   },
   {
     "de": "anordnen",
-    "lv": "uuerdnen • arrangéieren",
+    "lv": "ordonéieren • arrangéieren",
     "level": "A2"
   },
   {
@@ -3369,25 +3369,25 @@ const A2_WORDS = [
   },
   {
     "de": "anstecken",
-    "lv": "ustiechen • upinnen",
+    "lv": "ustiechen • uspéngelen",
     "level": "A2",
     "study": {
       "id": "a2-anstecken",
       "layout": "standardStudy",
-      "translation": "ustiechen • upinnen",
+      "translation": "ustiechen • uspéngelen",
       "explanation": [
-        "Haaptiddi: anstecken ass en trennbaart Verb mat der Bedeitung upinnen oder ustiechen (eng Blumm upinnen, e Rank undoen) an och ustiechen am Sënn vun enger Krankheet.",
+        "Haaptiddi: anstecken ass en trennbaart Verb mat der Bedeitung uspéngelen oder ustiechen (eng Blumm uspéngelen, e Rank undoen) an och ustiechen am Sënn vun enger Krankheet.",
         "Formen: steckt an, steckte an, hat angesteckt. De Präfix an- gëtt am Saz ofgetrennt: Er steckt mir den Ring an. Et verlaangt den Akkusativ (wat?), dacks och den Dativ (wiem?).",
-        "An der Bedeitung vun enger Krankheet seet een jemanden anstecken oder sich anstecken (eng Krankheet kréien): Ich habe mich bei ihm angesteckt. An der geschwater Sprooch bedeit anstecken och ufänken oder unzünden (eine Zigarette anstecken)."
+        "An der Bedeitung vun enger Krankheet seet ee jemanden anstecken oder sich anstecken (eng Krankheet kréien): Ich habe mich bei ihm angesteckt. An der geschwater Sprooch bedeit anstecken och ufänken oder umaachen (eine Zigarette anstecken)."
       ],
       "examples": [
         {
           "de": "Sie steckt sich eine Blume an.",
-          "lv": "Si pinnt sech eng Blumm un."
+          "lv": "Si spéngelt sech eng Blumm un."
         },
         {
           "de": "Er steckt der Braut den Ring an.",
-          "lv": "Hie stécht der Braut de Rank un."
+          "lv": "Hien deet der Braut de Rank un."
         },
         {
           "de": "Ich habe mich bei meinem Bruder angesteckt.",
@@ -3411,11 +3411,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Wiel d'Iwwersetzung no der Saach: mat engem Bijou, enger Blumm oder engem Badge upinnen oder undoen, mat enger Krankheet ustiechen.",
+        "Wiel d'Iwwersetzung no der Saach: mat engem Bijou, enger Blumm oder engem Badge uspéngelen oder undoen, mat enger Krankheet ustiechen.",
         "Bei enger Krankheet kënnt sich derbäi: Ich habe mich angesteckt (ech hu mech ugestach)."
       ],
       "important": [
-        "Verwiessel anstecken net mat anziehen: Kleeder zitt een mat anziehen un, e Bijou oder e Rank mat anstecken.",
+        "Verwiessel anstecken net mat anziehen: Kleeder zitt ee mat anziehen un, e Bijou oder e Rank mat anstecken.",
         "Am Perfekt ass d'Hëllefsverb haben: Er hat mich angesteckt."
       ],
       "sectionAccents": {
@@ -3426,7 +3426,7 @@ const A2_WORDS = [
             "angesteckt"
           ],
           "purple": [
-            "upinnen",
+            "uspéngelen",
             "undoen",
             "ustiechen"
           ]
@@ -3441,7 +3441,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "pinnt"
+                "spéngelt"
               ]
             }
           },
@@ -3454,7 +3454,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "stécht"
+                "deet"
               ]
             }
           },
@@ -3537,17 +3537,17 @@ const A2_WORDS = [
   },
   {
     "de": "ansteckend",
-    "lv": "usteekend",
+    "lv": "ustiechend",
     "level": "A2"
   },
   {
     "de": "anstellen",
-    "lv": "umaachen",
+    "lv": "umaachen • astellen",
     "level": "A2",
     "study": {
       "id": "a2-anstellen",
       "layout": "standardStudy",
-      "translation": "umaachen",
+      "translation": "umaachen • astellen",
       "explanation": [
         "Haaptiddi: anstellen bedeit an der Ëmgangssprooch en Apparat oder d'Waasser umaachen: das Radio anstellen, das Wasser anstellen. Et ass en trennbaart Verb mam Akkusativ.",
         "Aner Bedeitungen: astellen oder engagéieren (jemanden anstellen), sich anstellen (sech an d'Rei stellen) an eppes Domms maachen (Unfug anstellen, Dommheete maachen). Formen: stellt an, stellte an, hat angestellt.",
@@ -3590,7 +3590,7 @@ const A2_WORDS = [
       ],
       "tip": [
         "Fir Apparater benotzt een anstellen oder einschalten, mee an der méi offizieller Sprooch léiwer einschalten.",
-        "An d'Rei stelle kann een sech nëmme mat der reflexiver Form: sich anstellen."
+        "An d'Rei stelle kann ee sech nëmme mat der reflexiver Form: sich anstellen."
       ],
       "important": [
         "Verwiessel anstellen net mat einstellen: einstellen bedeit och astellen (engagéieren), mee och regléieren.",
@@ -3750,7 +3750,7 @@ const A2_WORDS = [
       "translation": "ustrengend • ermiddend",
       "explanation": [
         "Haaptiddi: anstrengend ass en Adjektiv mat der Bedeitung ustrengend oder ermiddend: et beschreift eppes, dat vill Ustrengung verlaangt: ein anstrengender Tag, eine anstrengende Arbeit. Et kënnt vu sich anstrengen (sech ustrengen).",
-        "Et beschreift d'Ursaach, net den Zoustand vun enger Persoun: eng midd Persoun ass müde, mee eng Aarbecht oder en Dag ass anstrengend. Bei enger Persoun bedeit anstrengend, datt si anerer mat hirem Behuelen midd mécht.",
+        "Et beschreift d'Ursaach, net den Zoustand vun enger Persoun: eng midd Persoun ass müde, mee eng Aarbecht oder en Dag ass anstrengend. Bei enger Persoun bedeit anstrengend, datt si anerer mat hirem Behuele midd mécht.",
         "D'Substantiv ass die Anstrengung (d'Ustrengung), am Plural die Anstrengungen. Ouni Endung steet d'Adjektiv no engem Verb: Das ist anstrengend."
       ],
       "examples": [
@@ -3768,7 +3768,7 @@ const A2_WORDS = [
         },
         {
           "de": "Das Kind ist heute ziemlich anstrengend.",
-          "lv": "D'Kand ass haut zimlech ustrengend."
+          "lv": "D'Kand ass haut zimmlech ustrengend."
         }
       ],
       "comparison": [
@@ -3785,7 +3785,7 @@ const A2_WORDS = [
         {
           "word": "schwer",
           "meaning": "schwéier",
-          "example": "Die Prüfung war schwer. – Den Examen war schwéier."
+          "example": "Die Prüfung war schwer. – Den Exame war schwéier."
         }
       ],
       "tip": [
@@ -3794,7 +3794,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Ich bin anstrengend bedeit net „ech si midd“, mee „ech maachen anerer midd“.",
-        "Anstrengend an angestrengt sinn net datselwecht: angestrengt beschreift dat, wat mat Ustrengung gemaach gëtt."
+        "Anstrengend an angestrengt sinn net dat selwecht: angestrengt beschreift dat, wat mat Ustrengung gemaach gëtt."
       ],
       "sectionAccents": {
         "explanation": {
@@ -3932,7 +3932,7 @@ const A2_WORDS = [
     "de": "Antibiotikum",
     "de_article": "das",
     "de_plural": "die Antibiotika",
-    "lv": "Antibiotikum",
+    "lv": "Antibiotique",
     "level": "A2"
   },
   {
@@ -3970,7 +3970,7 @@ const A2_WORDS = [
     "de": "Anzeige",
     "de_article": "die",
     "de_plural": "die Anzeigen",
-    "lv": "Annonce • Uzeeg",
+    "lv": "Annonce • Avis",
     "level": "A2"
   },
   {
@@ -3996,7 +3996,7 @@ const A2_WORDS = [
     "de": "Äquator",
     "de_article": "der",
     "de_plural": "die Äquatoren",
-    "lv": "Equateur • Äquator",
+    "lv": "Äquator",
     "level": "A2"
   },
   {
@@ -4053,7 +4053,7 @@ const A2_WORDS = [
     "de": "Ärmel",
     "de_article": "der",
     "de_plural": "die Ärmel",
-    "lv": "Mau",
+    "lv": "Aarm",
     "level": "A2"
   },
   {
@@ -4086,7 +4086,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich mag seine Art nicht.",
-          "lv": "Ech mag seng Aart net."
+          "lv": "Ech hu seng Aart net gär."
         },
         {
           "de": "Es gibt viele Arten von Käse.",
@@ -4111,7 +4111,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Mat von dréckt een verschidden Zorten aus: Arten von Käse. Am Singular ouni von ass et ongeféier: eine Art Käse (eng Zort Kéis).",
+        "Mat von dréckt ee verschidden Zorten aus: Arten von Käse. Am Singular ouni von ass et ongeféier: eine Art Käse (eng Zort Kéis).",
         "Fir ze soen, wéi eppes geschitt, benotzt een auf + Akkusativ: auf diese Art, auf welche Art?"
       ],
       "important": [
@@ -4277,9 +4277,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Artikel",
       "explanation": [
-        "Haaptiddi: der Artikel ass e männlecht Substantiv, dat meeschtens en Artikel an der Zeitung, an engem Magazin oder um Internet bedeit. De Plural ass die Artikel.",
+        "Haaptiddi: der Artikel ass e männlecht Substantiv, dat meeschtens en Artikel an der Zeitung, an enger Zäitschrëft oder um Internet bedeit. De Plural ass die Artikel.",
         "D'Wuert huet nach zwou Bedeitungen: an der Grammatik den Artikel (der, die, das; ein, eine) an am Handel eng Wuer oder en Artikel (ein Artikel im Sonderangebot).",
-        "Lëtzebuergesch huet och Artikelen (den, d', dat; en, eng), mee d'Geschlecht ass net ëmmer datselwecht wéi op Däitsch. Dofir léiert een op Däitsch den Artikel mat all Substantiv: der Tisch, die Lampe, das Buch."
+        "Lëtzebuergesch huet och Artikelen (den, d', dat; en, eng), mee d'Geschlecht ass net ëmmer dat selwecht wéi op Däitsch. Dofir léiert een op Däitsch den Artikel mat all Substantiv: der Tisch, die Lampe, das Buch."
       ],
       "examples": [
         {
@@ -4321,7 +4321,7 @@ const A2_WORDS = [
         "Léier nei Substantiver ëmmer mam Artikel, zum Beispill der Artikel, die Artikel."
       ],
       "important": [
-        "Am Plural kritt Artikel keng Endung a keen Umlaut: die Artikel.",
+        "Am Plural kritt Artikel keng Endung a keen Ëmlaut: die Artikel.",
         "Verwiessel Artikel net mat Aufsatz (Opsaz) a Bericht (Rapport): Artikel ass e publizéierten Text."
       ],
       "sectionAccents": {
@@ -4476,14 +4476,14 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Aschenputtel",
       "explanation": [
-        "Haaptiddi: das Aschenputtel ass d'Heldin aus engem Mäerche vun de Gebridder Grimm, en aarmt Meedchen, dat vu senger Stéifmamm a sengen Stéifschwësteren erniddregt gëtt, mee um Enn de Prënz bestuet. Op Lëtzebuergesch heescht d'Mäerchen och Aschenputtel (oder no der franséischer Versioun Cendrillon).",
+        "Haaptiddi: das Aschenputtel ass d'Heldin aus engem Märche vun de Gebridder Grimm, en aarmt Meedchen, dat vu senger Stéifmamm a senge Stéifschwësteren erniddregt gëtt, mee um Enn de Prënz bestuet. Op Lëtzebuergesch heescht d'Märchen och Aschenputtel (oder no der franséischer Versioun Cendrillon).",
         "D'Wuert ass e sächlecht Substantiv (das), obwuel et ëm e Meedche geet — genee wéi dat lëtzebuergescht „d'Meedchen“, „hatt“. De Plural ass die Aschenputtel. E Synonym ass das Aschenbrödel.",
         "Am iwwerdroene Sënn nennt een Aschenputtel e Mënsch, deen anerer vernoléissegen oder deen déi schlëmmst Aarbecht maache muss."
       ],
       "examples": [
         {
           "de": "Das Märchen „Aschenputtel“ stammt von den Brüdern Grimm.",
-          "lv": "D'Mäerche „Aschenputtel“ ass vun de Gebridder Grimm."
+          "lv": "D'Märchen „Aschenputtel“ ass vun de Gebridder Grimm."
         },
         {
           "de": "Aschenputtel muss in der Küche arbeiten.",
@@ -4505,8 +4505,8 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "das Märchen",
-          "meaning": "Mäerchen",
-          "example": "Ich lese dem Kind ein Märchen vor. – Ech liesen dem Kand e Mäerche vir."
+          "meaning": "Märchen",
+          "example": "Ich lese dem Kind ein Märchen vor. – Ech liesen dem Kand e Märche vir."
         },
         {
           "word": "die Stiefmutter",
@@ -4515,12 +4515,12 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Den Titel vum Mäerchen steet normalerweis ouni Artikel a grouss: Aschenputtel.",
-        "Léier mam Mäerchen d'Wierder Märchen, Stiefmutter a Prinz."
+        "Den Titel vum Märche steet normalerweis ouni Artikel a grouss: Aschenputtel.",
+        "Léier mam Märchen d'Wierder Märchen, Stiefmutter a Prinz."
       ],
       "important": [
         "Das Aschenputtel ass sächlech, net die, och wann et e Meedchen ass.",
-        "D'Mäerche gëtt och Aschenbrödel genannt; béid Nimm si richteg."
+        "D'Märche gëtt och Aschenbrödel genannt; béid Nimm si richteg."
       ],
       "sectionAccents": {
         "explanation": {
@@ -4530,7 +4530,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "Aschenputtel",
-            "Mäerche"
+            "Märche"
           ]
         },
         "examples": [
@@ -4604,7 +4604,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Mäerchen"
+                "Märchen"
               ]
             }
           },
@@ -4653,7 +4653,7 @@ const A2_WORDS = [
     "de": "Ast",
     "de_article": "der",
     "de_plural": "die Äste",
-    "lv": "Äscht",
+    "lv": "Aascht",
     "level": "A2"
   },
   {
@@ -4707,7 +4707,7 @@ const A2_WORDS = [
   },
   {
     "de": "auf jeden Fall",
-    "lv": "op jidde Fall",
+    "lv": "op alle Fall",
     "level": "A2"
   },
   {
@@ -4724,7 +4724,7 @@ const A2_WORDS = [
   },
   {
     "de": "aufbrechen",
-    "lv": "opbriechen",
+    "lv": "fortfueren • opbriechen",
     "level": "A2"
   },
   {
@@ -4783,14 +4783,14 @@ const A2_WORDS = [
   },
   {
     "de": "aufheben",
-    "lv": "ophiewen • annuléieren • ophalen",
+    "lv": "ophiewen • annuléieren • versuergen",
     "level": "A2",
     "study": {
       "id": "a2-aufheben",
       "layout": "standardStudy",
-      "translation": "ophiewen • annuléieren • ophalen",
+      "translation": "ophiewen • annuléieren • versuergen",
       "explanation": [
-        "Haaptiddi: aufheben ass en trennbaart Verb mat dräi Haaptbedeitungen: eppes vum Buedem ophiewen, eppes annuléieren (e Gesetz, e Verbuet, eng Decisioun) an eppes ophalen oder behalen (e Bong, e Bréif, eng Erënnerung fir méi spéit). Op Lëtzebuergesch kann ophiewen och ophalen heeschen.",
+        "Haaptiddi: aufheben ass en trennbaart Verb mat dräi Haaptbedeitungen: eppes vum Buedem ophiewen, eppes annuléieren (e Gesetz, e Verbuet, eng Decisioun) an eppes versuergen oder behalen (e Bong, e Bréif, eng Erënnerung fir méi spéit). Op Lëtzebuergesch heescht dat drëtt versuergen.",
         "Formen: hebt auf, hob auf, hat aufgehoben (staarkt Verb). An alle Bedeitunge steet en Akkusativ: etwas aufheben. D'Virsilb auf- gëtt am Saz ofgetrennt.",
         "Den Ausdrock gut aufgehoben sein heescht a gudden Hänn oder un der richteger Plaz sinn: Das Kind ist bei der Oma gut aufgehoben."
       ],
@@ -4805,7 +4805,7 @@ const A2_WORDS = [
         },
         {
           "de": "Bitte heb die Quittung gut auf.",
-          "lv": "Hal w.e.g. d'Quittung gutt op."
+          "lv": "Versuerg w.e.g. d'Quittung gutt."
         },
         {
           "de": "Das Verbot wird morgen aufgehoben.",
@@ -4825,16 +4825,16 @@ const A2_WORDS = [
         },
         {
           "word": "aufbewahren",
-          "meaning": "ophalen, verwahren",
-          "example": "Sie bewahrt die Briefe auf. – Si hält d'Bréiwer op."
+          "meaning": "versuergen",
+          "example": "Sie bewahrt die Briefe auf. – Si versuergt d'Bréiwer."
         }
       ],
       "tip": [
-        "Kuck op den Objet: bei eppes um Buedem heescht aufheben ophiewen, bei engem Gesetz oder Verbuet annuléieren, bei engem Dokument ophalen.",
+        "Kuck op den Objet: bei eppes um Buedem heescht aufheben ophiewen, bei engem Gesetz oder Verbuet annuléieren, bei engem Dokument versuergen.",
         "Léier d'Forme vum staarke Verb: hob auf, hat aufgehoben."
       ],
       "important": [
-        "Aufheben ass net datselwecht wéi heben: heben heescht eppes (e Gewiicht) an d'Luucht hiewen, aufheben heescht vum Buedem ophiewen oder annuléieren.",
+        "Aufheben ass net dat selwecht wéi heben: heben heescht eppes (e Gewiicht) an d'Luucht hiewen, aufheben heescht vum Buedem ophiewen oder annuléieren.",
         "An de Forme bleift de Vokalwiessel e–o: heben, hob, gehoben."
       ],
       "sectionAccents": {
@@ -4850,7 +4850,7 @@ const A2_WORDS = [
           "purple": [
             "ophiewen",
             "annuléieren",
-            "ophalen",
+            "versuergen",
             "behalen"
           ]
         },
@@ -4889,7 +4889,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Hal"
+                "Versuerg"
               ]
             }
           },
@@ -4939,7 +4939,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "ophalen"
+                "versuergen"
               ]
             }
           }
@@ -4983,7 +4983,7 @@ const A2_WORDS = [
   },
   {
     "de": "aufholen",
-    "lv": "ophuelen",
+    "lv": "erëmkréien • erreechen",
     "level": "A2"
   },
   {
@@ -5020,14 +5020,14 @@ const A2_WORDS = [
     "de": "Auflage",
     "de_article": "die",
     "de_plural": "die Auflagen",
-    "lv": "Oplag • Tirage",
+    "lv": "Oplag",
     "level": "A2",
     "study": {
       "id": "a2-auflage",
       "layout": "standardStudy",
-      "translation": "Oplag • Tirage",
+      "translation": "Oplag",
       "explanation": [
-        "Haaptiddi: die Auflage ass e weiblecht Substantiv. Bei Bicher an Zeitunge heescht et Oplag (d'Gesamtzuel vun de gedréckten Exemplairen) an Editioun (die zweite Auflage – déi zweet Editioun).",
+        "Haaptiddi: die Auflage ass e weiblecht Substantiv. Bei Bicher an Zeitungen heescht et Oplag (d'Gesamtzuel vun de gedréckten Exemplairen) an Editioun (die zweite Auflage – déi zweet Editioun).",
         "D'Pluralform ass die Auflagen. Eng aner Bedeitung ass eng Bedéngung oder Fuerderung vun enger Administratioun: eine Auflage erfüllen (eng Bedéngung erfëllen), strenge Auflagen (streng Bedéngungen).",
         "Et kënnt vun auflegen (erausbréngen, drop leeën): wann e Buch nei erauskënnt, erschéngt et an enger neier Auflage."
       ],
@@ -5067,11 +5067,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Bei Bicher an Zeitunge ass Auflage eng Zuel (Oplag) oder eng Rei (Editioun); an der Administratiounssprooch ass et eng Fuerderung.",
+        "Bei Bicher an Zeitungen ass Auflage eng Zuel (Oplag) oder eng Rei (Editioun); an der Administratiounssprooch ass et eng Fuerderung.",
         "Setz eng Uerdnungszuel dobäi: die zweite Auflage, die neue Auflage."
       ],
       "important": [
-        "Auflage ass net datselwecht wéi Ausgabe: Ausgabe ass eng bestëmmt Nummer oder Editioun, Auflage ass d'Gesamtzuel vun de gedréckten Exemplairen.",
+        "Auflage ass net dat selwecht wéi Ausgabe: Ausgabe ass eng bestëmmt Nummer oder Editioun, Auflage ass d'Gesamtzuel vun de gedréckten Exemplairen.",
         "An der Bedeitung Bedéngung gëtt d'Wuert meeschtens am Plural gebraucht: Auflagen erfüllen."
       ],
       "sectionAccents": {
@@ -5212,7 +5212,7 @@ const A2_WORDS = [
     "de": "Aufmarsch",
     "de_article": "der",
     "de_plural": "die Aufmärsche",
-    "lv": "Opmarsch • Manifestatioun",
+    "lv": "Marsch • Manifestatioun",
     "level": "A2"
   },
   {
@@ -5419,8 +5419,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "ophuelen",
       "explanation": [
-        "Haaptiddi: aufnehmen ass en trennbaart Verb mat der Grondbedeitung ophuelen oder empfänken: e Gaascht ophuelen, e Patient, e neie Member oder eng Iddi ophuelen. Duerno kënnt den Akkusativ.",
-        "Formen: nimmt auf, nahm auf, hat aufgenommen. D'Virsilb auf- gëtt am Saz ofgetrennt: Wir nehmen ihn auf. Datselwecht Verb kann och Toun oder Video opzeechnen an eng Foto maachen heeschen.",
+        "Haaptiddi: aufnehmen ass en trennbaart Verb mat der Grondbedeitung ophuelen oder empfänken: e Gaascht ophuelen, e Patient, en neie Member oder eng Iddi ophuelen. Duerno kënnt den Akkusativ.",
+        "Formen: nimmt auf, nahm auf, hat aufgenommen. D'Virsilb auf- gëtt am Saz ofgetrennt: Wir nehmen ihn auf. Dat selwecht Verb kann och Toun oder Video ophuelen an eng Foto maachen heeschen.",
         "Bei de Finanzen heescht aufnehmen e Kredit huelen: einen Kredit aufnehmen. Am iwwerdroene Sënn heescht et och verschaffen oder verstoen (Informationen aufnehmen)."
       ],
       "examples": [
@@ -5458,12 +5458,12 @@ const A2_WORDS = [
         },
         {
           "word": "aufzeichnen",
-          "meaning": "opzeechnen, ophuelen",
+          "meaning": "ophuelen, enregistréieren",
           "example": "Das Gerät zeichnet alles auf. – Den Apparat hëlt alles op."
         }
       ],
       "tip": [
-        "Denk un d'Iddi «eppes an sech ophuelen»: e Gaascht, e Patient, en Toun, eng Schold.",
+        "Denk un d'Iddi «eppes a sech ophuelen»: e Gaascht, e Patient, en Toun, eng Schold.",
         "Am Perfekt steet ge- tëscht der Virsilb an dem Stamm: aufgenommen."
       ],
       "important": [
@@ -5482,7 +5482,6 @@ const A2_WORDS = [
           "purple": [
             "ophuelen",
             "empfänken",
-            "opzeechnen",
             "huelen"
           ]
         },
@@ -5582,7 +5581,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "opzeechnen"
+                "ophuelen"
               ]
             }
           }
@@ -5617,7 +5616,7 @@ const A2_WORDS = [
     "de": "Aufprall",
     "de_article": "der",
     "de_plural": "die Aufpralle",
-    "lv": "Opprall • Klapp",
+    "lv": "Opprall • Schock",
     "level": "A2"
   },
   {
@@ -5647,7 +5646,7 @@ const A2_WORDS = [
       "translation": "éierlech • oprichteg",
       "explanation": [
         "Haaptiddi: aufrichtig beschreift eng Persoun oder Wierder, déi éierlech a richteg sinn, ouni Hypokrisie: ein aufrichtiger Mensch, eine aufrichtige Entschuldigung. Et ass en Adjektiv, mee och en Adverb.",
-        "Aufrichtig weist och Häerzlechkeet: Ich danke dir aufrichtig (ech soen der vun Häerzen Merci), aufrichtiges Mitgefühl (éierlecht Matgefill). Et huet Steigerungsformen: aufrichtiger, am aufrichtigsten.",
+        "Aufrichtig weist och Häerzlechkeet: Ich danke dir aufrichtig (ech soen der vun Häerze Merci), aufrichtiges Mitgefühl (éierlecht Matgefill). Et huet Steigerungsformen: aufrichtiger, am aufrichtigsten.",
         "D'Substantiv ass die Aufrichtigkeit (Oprichtegkeet, Éierlechkeet)."
       ],
       "examples": [
@@ -5657,7 +5656,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich danke dir aufrichtig.",
-          "lv": "Ech soen der vun Häerzen Merci."
+          "lv": "Ech soen der vun Häerze Merci."
         },
         {
           "de": "Sie gab eine aufrichtige Antwort.",
@@ -5726,7 +5725,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Häerzen"
+                "Häerze"
               ]
             }
           },
@@ -5829,13 +5828,13 @@ const A2_WORDS = [
       "translation": "opruffen",
       "explanation": [
         "Haaptiddi: aufrufen ass en trennbaart Verb, dat heescht: beim Numm opruffen (e Schüler, e Passagéier, eng Nummer), um Computer opmaachen (Webseite, Datei) an zu eppes opfuerderen (zum Streik, zur Rou).",
-        "Formen: ruft auf, rief auf, hat aufgerufen. Fir eng Persoun opzefuerderen, eppes ze maachen, gëtt zu + Dativ gebraucht: zum Streik aufrufen, zur Ruhe aufrufen. An der Schoul rifft de Léierer mat aufrufen e Schüler op.",
+        "Formen: ruft auf, rief auf, hat aufgerufen. Fir eng Persoun opzefuerderen, eppes ze maachen, gëtt zu + Dativ gebraucht: zum Streik aufrufen, zur Ruhe aufrufen. An der Schoul rifft den Enseignant mat aufrufen e Schüler op.",
         "An der Informatik heescht aufrufen eng Säit opruffen oder opmaachen: eine Seite aufrufen (eng Säit opmaachen), ein Programm aufrufen (e Programm starten)."
       ],
       "examples": [
         {
           "de": "Der Lehrer ruft den Schüler auf.",
-          "lv": "De Léierer rifft de Schüler op."
+          "lv": "Den Enseignant rifft de Schüler op."
         },
         {
           "de": "Ruf bitte die Webseite auf.",
@@ -5872,7 +5871,7 @@ const A2_WORDS = [
         "Fir zu enger Aktioun opzeruffen, gëtt d'Präpositioun zu gebraucht: zu etwas aufrufen."
       ],
       "important": [
-        "Aufrufen ass net datselwecht wéi anrufen: anrufen heescht telefonéieren (uruffen), aufrufen heescht beim Numm opruffen oder opmaachen.",
+        "Aufrufen ass net dat selwecht wéi anrufen: anrufen heescht telefonéieren (uruffen), aufrufen heescht beim Numm opruffen oder opmaachen.",
         "Zu enger Aktioun opruffen ass aufrufen zu, mee eng Persoun bei sech invitéieren ass einladen."
       ],
       "sectionAccents": {
@@ -6022,7 +6021,7 @@ const A2_WORDS = [
     "de": "Aufschub",
     "de_article": "der",
     "de_plural": "die Aufschübe",
-    "lv": "Opschub",
+    "lv": "Verréckelen • Sursis",
     "level": "A2"
   },
   {
@@ -6039,12 +6038,12 @@ const A2_WORDS = [
     "de": "Aufstrich",
     "de_article": "der",
     "de_plural": "die Aufstriche",
-    "lv": "Schmier • Opstréch",
+    "lv": "Crème fir op d'Schmier",
     "level": "A2"
   },
   {
     "de": "auftauen",
-    "lv": "opdauen",
+    "lv": "entdeeën",
     "level": "A2"
   },
   {
@@ -6057,7 +6056,7 @@ const A2_WORDS = [
       "translation": "opdroen",
       "explanation": [
         "Haaptiddi: auftragen ass en trennbaart Verb, dat heescht: engem eppes opdroen (eng Aufgab, eng Missioun): jemandem etwas auftragen. Eng Persoun dréit enger anerer op, eppes ze maachen.",
-        "Formen: trägt auf, trug auf, hat aufgetragen. Eng aner heefeg Bedeitung ass opsträichen (Crème, Faarf, Lack): Creme auftragen. D'Virsilb auf- gëtt am Saz ofgetrennt.",
+        "Formen: trägt auf, trug auf, hat aufgetragen. Eng aner heefeg Bedeitung ass opdroen (Crème, Faarf, Lack): Creme auftragen. D'Virsilb auf- gëtt am Saz ofgetrennt.",
         "Mat Grüße (Gréiss) heescht auftragen: engem opdroen, Gréiss weiderzeginn: Meine Mutter hat mir Grüße an dich aufgetragen. Dat ass e bësse gehuewe Sprooch."
       ],
       "examples": [
@@ -6067,11 +6066,11 @@ const A2_WORDS = [
         },
         {
           "de": "Sie trägt die Creme gleichmäßig auf.",
-          "lv": "Si sträicht d'Crème gläichméisseg op."
+          "lv": "Si dréit d'Crème gläichméisseg op."
         },
         {
           "de": "Er trägt die Farbe mit einem Pinsel auf.",
-          "lv": "Hie sträicht d'Faarf mat engem Pinsel op."
+          "lv": "Hien dréit d'Faarf mat engem Pinsel op."
         },
         {
           "de": "Meine Mutter hat mir Grüße an dich aufgetragen.",
@@ -6092,10 +6091,10 @@ const A2_WORDS = [
       ],
       "tip": [
         "Geet et ëm eng Aufgab oder eng Pflicht, steet d'Persoun am Dativ: jemandem etwas auftragen.",
-        "Fir Crème oder Faarf opzesträichen, gëtt auftragen gebraucht; den Objet steet am Akkusativ."
+        "Fir Crème oder Faarf opzedroen, gëtt auftragen gebraucht; den Objet steet am Akkusativ."
       ],
       "important": [
-        "Auftragen ass net datselwecht wéi beauftragen: beauftragen heescht enger Persoun eng Missioun ginn, auftragen heescht d'Aufgab selwer ginn.",
+        "Auftragen ass net dat selwecht wéi beauftragen: beauftragen heescht enger Persoun eng Missioun ginn, auftragen heescht d'Aufgab selwer ginn.",
         "D'Substantiv ass der Auftrag (Optrag, Bestellung), am Plural die Aufträge."
       ],
       "sectionAccents": {
@@ -6134,7 +6133,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "sträicht"
+                "dréit"
               ]
             }
           },
@@ -6147,7 +6146,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "sträicht"
+                "dréit"
               ]
             }
           },
@@ -6227,7 +6226,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: auftreten ass en trennbaart Verb, dat heescht optauchen oder virkommen (e Problem, eng Krankheet, e Symptom) an optrieden (e Kënschtler, e Politiker oder e Sportler).",
         "Formen: tritt auf, trat auf, ist aufgetreten. Am Perfekt gëtt sein gebraucht, well et e Verb vu Beweegung oder Geschéien ouni Objet ass. D'Virsilb auf- gëtt am Saz ofgetrennt.",
-        "Auftreten heescht och sech behuelen: Er tritt sicher auf (hie trëtt sécher op). Wuertwiertlech heescht et och mam Fouss optrieden: Mit dem kranken Fuß kann ich nicht auftreten."
+        "Auftreten heescht och sech behuelen: Er tritt sicher auf (hien trëtt sécher op). Wuertwiertlech heescht et och mam Fouss optrieden: Mit dem kranken Fuß kann ich nicht auftreten."
       ],
       "examples": [
         {
@@ -6269,7 +6268,7 @@ const A2_WORDS = [
         "Am Perfekt vergiess sein net: Das Problem ist aufgetreten."
       ],
       "important": [
-        "Auftreten ass net datselwecht wéi erscheinen: erscheinen heescht erschéngen oder optauchen, auftreten geet dacks ëm eppes Ongewollts oder ëm en Optrëtt virum Publikum.",
+        "Auftreten ass net dat selwecht wéi erscheinen: erscheinen heescht erschéngen oder optauchen, auftreten geet dacks ëm eppes Ongewollts oder ëm en Optrëtt virum Publikum.",
         "D'Substantiv das Auftreten (Optrieden, Behuelen) gëtt och gebraucht: sein sicheres Auftreten."
       ],
       "sectionAccents": {
@@ -6410,14 +6409,14 @@ const A2_WORDS = [
   },
   {
     "de": "aufwenden",
-    "lv": "opwenden • ausginn",
+    "lv": "investéieren • ausginn",
     "level": "A2",
     "study": {
       "id": "a2-aufwenden",
       "layout": "standardStudy",
-      "translation": "opwenden • ausginn",
+      "translation": "investéieren • ausginn",
       "explanation": [
-        "Haaptiddi: aufwenden ass en trennbaart Verb, dat heescht fir en Zil opwenden oder investéieren (Zäit, Suen, Méi, Energie). Et gehéiert zu enger méi gehuewener Sprooch.",
+        "Haaptiddi: aufwenden ass en trennbaart Verb, dat heescht fir en Zil asetzen oder investéieren (Zäit, Suen, Méi, Energie). Et gehéiert zu enger méi gehuewener Sprooch.",
         "Formen: wendet auf, wendete auf (och wandte auf), hat aufgewendet (och aufgewandt). Et gëtt meeschtens mat für gebraucht: Zeit für etwas aufwenden.",
         "Dat verwandt Substantiv ass der Aufwand (Opwand, Käschten, Ausgaben): mit großem Aufwand (mat vill Opwand)."
       ],
@@ -6428,7 +6427,7 @@ const A2_WORDS = [
         },
         {
           "de": "Die Stadt hat viel Geld für die Straßen aufgewendet.",
-          "lv": "D'Stad huet vill Suen fir d'Stroossen ausginn."
+          "lv": "D'Stad huet vill Sue fir d'Stroossen ausginn."
         },
         {
           "de": "Wir müssen mehr Mühe aufwenden.",
@@ -6443,7 +6442,7 @@ const A2_WORDS = [
         {
           "word": "ausgeben",
           "meaning": "ausginn",
-          "example": "Er gibt viel Geld für Bücher aus. – Hie gëtt vill Suen fir Bicher aus."
+          "example": "Er gibt viel Geld für Bücher aus. – Hie gëtt vill Sue fir Bicher aus."
         },
         {
           "word": "investieren",
@@ -6474,7 +6473,7 @@ const A2_WORDS = [
             "auf"
           ],
           "purple": [
-            "opwenden",
+            "investéieren",
             "Opwand",
             "Käschten"
           ]
@@ -6603,14 +6602,14 @@ const A2_WORDS = [
   },
   {
     "de": "aufzeichnen",
-    "lv": "ophuelen • opzeechnen",
+    "lv": "ophuelen • enregistréieren",
     "level": "A2",
     "study": {
       "id": "a2-aufzeichnen",
       "layout": "standardStudy",
-      "translation": "ophuelen • opzeechnen",
+      "translation": "ophuelen • enregistréieren",
       "explanation": [
-        "Haaptiddi: aufzeichnen ass en trennbaart Verb, dat heescht ophuelen (Toun, Video, Daten op engem Apparat) an opschreiwen oder opzeechnen (Iddien an e Heft, e Wee op Pabeier).",
+        "Haaptiddi: aufzeichnen ass en trennbaart Verb, dat heescht ophuelen (Toun, Video, Daten op engem Apparat) an opschreiwen oder zeechnen (Iddien an en Heft, e Wee op Pabeier).",
         "Formen: zeichnet auf, zeichnete auf, hat aufgezeichnet. Duerno kënnt den Akkusativ: Das Gerät zeichnet die Gespräche auf. D'Virsilb auf- gëtt am Saz ofgetrennt.",
         "Dat verwandt Substantiv ass die Aufzeichnung (Opnam, Notiz), am Plural die Aufzeichnungen. Et bezeechent dacks souwuel eng technesch Opnam wéi och perséinlech Notizen."
       ],
@@ -6629,7 +6628,7 @@ const A2_WORDS = [
         },
         {
           "de": "Er zeichnet den Weg auf einem Zettel auf.",
-          "lv": "Hie zeechent de Wee op e Stéck Pabeier."
+          "lv": "Hien zeechent de Wee op e Stéck Pabeier."
         }
       ],
       "comparison": [
@@ -6654,7 +6653,7 @@ const A2_WORDS = [
         "Léier och d'Substantiv: die Aufzeichnung (Opnam)."
       ],
       "important": [
-        "Aufzeichnen ass net datselwecht wéi zeichnen: zeichnen heescht zeechnen, aufzeichnen heescht eppes festhalen (zeechnen, opschreiwen oder ophuelen).",
+        "Aufzeichnen ass net dat selwecht wéi zeichnen: zeichnen heescht zeechnen, aufzeichnen heescht eppes festhalen (zeechnen, opschreiwen oder ophuelen).",
         "Fir Toun oder Video opzehuelen, gëtt och dacks aufnehmen gebraucht."
       ],
       "sectionAccents": {
@@ -6669,7 +6668,7 @@ const A2_WORDS = [
           "purple": [
             "ophuelen",
             "opschreiwen",
-            "opzeechnen",
+            "zeechnen",
             "Opnam"
           ]
         },
@@ -6797,7 +6796,7 @@ const A2_WORDS = [
   },
   {
     "de": "aufziehen",
-    "lv": "grousszéien",
+    "lv": "grousszéien • nerven",
     "level": "A2"
   },
   {
@@ -6815,7 +6814,7 @@ const A2_WORDS = [
   },
   {
     "de": "ausarbeiten",
-    "lv": "ausschaffen • ausaarbechten",
+    "lv": "ausschaffen • elaboréieren",
     "level": "A2"
   },
   {
@@ -6847,7 +6846,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "erausklammen • austrieden",
       "explanation": [
-        "Haaptiddi: aussteigen ass en trennbaart Verb, dat heescht aus engem Gefier erausklammen (Bus, Zuch, Auto) an am iwwerdroene Sënn aus engem Projet oder enger Saach ausstoen. Duerno kënnt aus + Dativ.",
+        "Haaptiddi: aussteigen ass en trennbaart Verb, dat heescht aus engem Gefier erausklammen (Bus, Zuch, Auto) an am iwwerdroene Sënn aus engem Projet oder enger Saach austrieden. Duerno kënnt aus + Dativ.",
         "Formen: steigt aus, stieg aus, ist ausgestiegen. Am Perfekt gëtt sein gebraucht. D'Virsilb aus- gëtt am Saz ofgetrennt: Ich steige aus.",
         "De Contraire ass einsteigen (eraklammen); dotëscht läit umsteigen (ëmklammen)."
       ],
@@ -6862,7 +6861,7 @@ const A2_WORDS = [
         },
         {
           "de": "Er will aus dem Projekt aussteigen.",
-          "lv": "Hie wëll aus dem Projet ausstoen."
+          "lv": "Hie wëll aus dem Projet austrieden."
         },
         {
           "de": "Wo müssen wir aussteigen?",
@@ -6872,7 +6871,7 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "einsteigen",
-          "meaning": "eraklammen, aklammen",
+          "meaning": "eraklammen",
           "example": "Bitte einsteigen! – W.e.g. eraklammen!"
         },
         {
@@ -6899,7 +6898,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "erausklammen",
-            "ausstoen"
+            "austrieden"
           ],
           "green": [
             "einsteigen",
@@ -6940,7 +6939,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ausstoen"
+                "austrieden"
               ]
             }
           },
@@ -7048,7 +7047,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: auswählen ass en trennbaart Verb, dat heescht eppes aus e puer Méiglechkeeten auswielen: etwas aus mehreren auswählen. Duerno kënnt den Akkusativ.",
         "Formen: wählt aus, wählte aus, hat ausgewählt. D'Virsilb aus- gëtt am Saz ofgetrennt: Ich wähle ein Buch aus. D'Substantiv ass die Auswahl (Auswiel, Sortiment).",
-        "Auswählen betount d'Wiel aus engem Ugebuet, dat et scho gëtt, zum Beispill op enger Kaart, op engem Regal oder an enger Lëscht."
+        "Auswählen betount d'Wiel aus engem Angebot, dat et scho gëtt, zum Beispill op enger Kaart, op engem Regal oder an enger Lëscht."
       ],
       "examples": [
         {
@@ -7061,11 +7060,11 @@ const A2_WORDS = [
         },
         {
           "de": "Bitte wählen Sie ein Gericht aus.",
-          "lv": "Wielt Dir w.e.g. e Plat aus."
+          "lv": "Wielt w.e.g. e Plat aus."
         },
         {
           "de": "Sie wählt die Gäste sorgfältig aus.",
-          "lv": "Si wielt hir Gäscht suergfälteg aus."
+          "lv": "Si wielt hir Gäscht mat Suergfalt aus."
         }
       ],
       "comparison": [
@@ -7244,15 +7243,15 @@ const A2_WORDS = [
   },
   {
     "de": "ausziehen",
-    "lv": "ausdoen • ausplënneren",
+    "lv": "ausdoen • erausplënneren",
     "level": "A2",
     "study": {
       "id": "a2-ausziehen",
       "layout": "standardStudy",
-      "translation": "ausdoen • ausplënneren",
+      "translation": "ausdoen • erausplënneren",
       "explanation": [
-        "Haaptiddi: ausziehen ass en trennbaart Verb mat zwou Haaptbedeitungen: e Kleedungsstéck oder Schong ausdoen (die Jacke ausziehen) an aus enger Wunneng oder engem Haus ausplënneren (aus der Wohnung ausziehen). De Contraire vun der éischter Bedeitung ass anziehen, vun der zweeter einziehen.",
-        "Formen: zieht aus, zog aus. Am Perfekt gëtt et e wichtegen Ënnerscheed: bei engem Kleedungsstéck gëtt haben gebraucht (Er hat die Jacke ausgezogen), beim Ausplënneren sein (Sie ist ausgezogen).",
+        "Haaptiddi: ausziehen ass en trennbaart Verb mat zwou Haaptbedeitungen: e Kleedungsstéck oder Schong ausdoen (die Jacke ausziehen) an aus enger Wunneng oder engem Haus erausplënneren (aus der Wohnung ausziehen). De Contraire vun der éischter Bedeitung ass anziehen, vun der zweeter einziehen.",
+        "Formen: zieht aus, zog aus. Am Perfekt gëtt et e wichtegen Ënnerscheed: bei engem Kleedungsstéck gëtt haben gebraucht (Er hat die Jacke ausgezogen), beim Erausplënnere sein (Sie ist ausgezogen).",
         "Déi reflexiv Form sich ausziehen heescht sech ausdoen: Die Kinder ziehen sich aus. D'Virsilb aus- gëtt am Saz ofgetrennt."
       ],
       "examples": [
@@ -7266,7 +7265,7 @@ const A2_WORDS = [
         },
         {
           "de": "Meine Schwester ist letzten Monat ausgezogen.",
-          "lv": "Meng Schwëster ass de leschte Mount ausgeplënnert."
+          "lv": "Meng Schwëster ass de leschte Mount erausgeplënnert."
         },
         {
           "de": "Die Kinder ziehen sich aus und springen ins Wasser.",
@@ -7286,17 +7285,17 @@ const A2_WORDS = [
         },
         {
           "word": "umziehen",
-          "meaning": "plënneren, ëmplënneren",
+          "meaning": "plënneren",
           "example": "Wir ziehen nach Hamburg um. – Mir plënneren op Hamburg."
         }
       ],
       "tip": [
-        "Kontrolléier de Perfekt: wann eppes ausgedoe gëtt, hat ausgezogen; beim Ausplënneren ist ausgezogen.",
-        "Bei engem Kleedungsstéck brauch et ëmmer en Objet (die Jacke); beim Ausplënneren steet dacks aus + Dativ."
+        "Kontrolléier de Perfekt: wann eppes ausgedoe gëtt, hat ausgezogen; beim Erausplënneren ist ausgezogen.",
+        "Bei engem Kleedungsstéck brauch et ëmmer en Objet (die Jacke); beim Erausplënnere steet dacks aus + Dativ."
       ],
       "important": [
         "Am Perfekt verwiessel haben a sein net: hat die Jacke ausgezogen, mee ist aus der Wohnung ausgezogen.",
-        "Ausziehen ass net datselwecht wéi umziehen: umziehen heescht an eng aner Wunneng plënneren oder sech ëmzéien."
+        "Ausziehen ass net dat selwecht wéi umziehen: umziehen heescht an eng aner Wunneng plënneren oder sech anescht undoen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -7309,7 +7308,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "ausdoen",
-            "ausplënneren",
+            "erausplënneren",
             "sech ausdoen"
           ],
           "green": [
@@ -7352,7 +7351,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ausgeplënnert"
+                "erausgeplënnert"
               ]
             }
           },
@@ -7483,7 +7482,7 @@ const A2_WORDS = [
     "de": "Autor",
     "de_article": "der",
     "de_plural": "die Autoren",
-    "lv": "Auteur • Autor",
+    "lv": "Auteur",
     "level": "A2"
   },
   {
@@ -7516,21 +7515,21 @@ const A2_WORDS = [
     "de": "Bäcker",
     "de_article": "der",
     "de_plural": "die Bäcker",
-    "lv": "Bäcker • Boulanger",
+    "lv": "Bäcker",
     "level": "A2"
   },
   {
     "de": "Bäckerei",
     "de_article": "die",
     "de_plural": "die Bäckereien",
-    "lv": "Bäckerei • Boulangerie",
+    "lv": "Bäckerei",
     "level": "A2"
   },
   {
     "de": "Backofen",
     "de_article": "der",
     "de_plural": "die Backöfen",
-    "lv": "Bakuewen • Four",
+    "lv": "Bakuewen",
     "level": "A2"
   },
   {
@@ -7544,7 +7543,7 @@ const A2_WORDS = [
     "de": "Badetuch",
     "de_article": "das",
     "de_plural": "die Badetücher",
-    "lv": "Buedhandduch",
+    "lv": "Buedduch",
     "level": "A2"
   },
   {
@@ -7557,12 +7556,12 @@ const A2_WORDS = [
     "de": "Bahn",
     "de_article": "die",
     "de_plural": "die Bahnen",
-    "lv": "Eisebunn • Zuch",
+    "lv": "Eisebunn • Bunn",
     "level": "A2",
     "study": {
       "id": "a2-bahn",
       "layout": "standardStudy",
-      "translation": "Eisebunn • Zuch",
+      "translation": "Eisebunn • Bunn",
       "explanation": [
         "Haaptiddi: die Bahn ass e weiblecht Substantiv. Et bezeechent d'Eisebunn an den Zuchtransport allgemeng (mit der Bahn fahren – mam Zuch fueren). Am Firmennumm Deutsche Bahn ass et déi däitsch Eisebunnsgesellschaft, sou wéi d'CFL zu Lëtzebuerg.",
         "D'Pluralform ass die Bahnen. D'Wuert steet och a Komposite: die Straßenbahn (Tram), die U-Bahn (Metro), die S-Bahn (Stadbunn), die Eisenbahn (Eisebunn).",
@@ -7788,25 +7787,25 @@ const A2_WORDS = [
     "de": "Band",
     "de_article": "das",
     "de_plural": "die Bänder",
-    "lv": "Bändchen • Band",
+    "lv": "Band • Schnouer",
     "level": "A2",
     "study": {
       "id": "a2-band",
       "layout": "standardStudy",
-      "translation": "Bändchen • Band",
+      "translation": "Band • Schnouer",
       "explanation": [
-        "Haaptiddi: das Band ass en neutraalt Substantiv, dat Bändchen heescht (Stoff, fir e Kaddo oder d'Hoer zouzebannen), an och Band (an der Anatomie: d'Bänner vum Knéi; am iwwerdroene Sënn d'Band tëscht de Mënschen).",
-        "D'Pluralform ass meeschtens die Bänder (Bändercher, Bänner). Et gëtt och fir e Magnéitband an e Fléissband gebraucht: das Band läuft, am Band arbeiten.",
-        "Net verwiesselen mat der Band (Band vun engem Buch, Plural die Bände) an die Band (Museksgrupp, Plural die Bands). Das Band ass just dat neutraalt Wuert."
+        "Haaptiddi: das Band ass en neutraalt Substantiv, dat Band heescht: Stoff, fir e Kaddo oder d'Hoer zouzebannen, an och e Band am Kierper (an der Anatomie: d'Bänner vum Knéi; am iwwerdroene Sënn d'Band tëscht de Mënschen).",
+        "D'Pluralform ass meeschtens die Bänder (Bänner). Et gëtt och fir e Magnéitband an e Fléissband gebraucht: das Band läuft, am Band arbeiten.",
+        "Net verwiessele mat der Band (Band vun engem Buch, Plural die Bände) an die Band (Museksgrupp, Plural die Bands). Das Band ass just dat neutraalt Wuert."
       ],
       "examples": [
         {
           "de": "Sie bindet ein rotes Band um das Geschenk.",
-          "lv": "Si bënnt e rout Bändchen ëm de Kaddo."
+          "lv": "Si bënnt e rout Band ëm de Kaddo."
         },
         {
           "de": "Das Band ist gerissen.",
-          "lv": "D'Bändchen ass gerappt."
+          "lv": "D'Band ass gerappt."
         },
         {
           "de": "Er hat sich beim Fußball ein Band im Knie gerissen.",
@@ -7830,13 +7829,13 @@ const A2_WORDS = [
         },
         {
           "word": "die Schleife",
-          "meaning": "Mäsch, Schleef",
-          "example": "Sie bindet eine Schleife. – Si bënnt eng Mäsch."
+          "meaning": "Schlapp, Schleef",
+          "example": "Sie bindet eine Schleife. – Si bënnt e Schlapp."
         }
       ],
       "tip": [
-        "Kuck virum Substantiv op d'Geschlecht: das Band ass e Bändchen oder eng Verbindung, der Band e Buchband, die Band eng Grupp.",
-        "Hëllef dir mam Kontext: Geschenkband (Kaddosbändchen), Gummiband (Gummi), Kreuzband (Kräizband)."
+        "Kuck virum Substantiv op d'Geschlecht: das Band ass e Band oder eng Verbindung, der Band e Buchband, die Band eng Grupp.",
+        "Hëllef dir mam Kontext: Geschenkband (Kaddosband), Gummiband (Gummi), Kreuzband (Kräizband)."
       ],
       "important": [
         "Das Band, der Band an die Band schreiwe sech d'selwecht, bezeechnen awer verschidde Saachen.",
@@ -7851,10 +7850,8 @@ const A2_WORDS = [
             "Bands"
           ],
           "purple": [
-            "Bändchen",
             "Band",
-            "Bänner",
-            "Bändercher"
+            "Bänner"
           ],
           "green": [
             "die Band",
@@ -7870,7 +7867,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Bändchen"
+                "Band"
               ]
             }
           },
@@ -7882,7 +7879,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Bändchen"
+                "Band"
               ]
             }
           },
@@ -7944,7 +7941,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Mäsch"
+                "Schlapp"
               ]
             }
           }
@@ -7992,7 +7989,7 @@ const A2_WORDS = [
       "translation": "Bank",
       "explanation": [
         "Haaptiddi: die Bank ass e weiblecht Substantiv, dat Bank heescht (Finanzinstitut). D'Pluralform ass die Banken.",
-        "Datselwecht Wuert heescht och Bank fir ze sëtzen (an engem Park oder Gaart). D'Pluralform ass dann die Bänke (mat Umlaut). Déi zwou Bedeitunge ginn duerch de Plural ënnerscheet.",
+        "Dat selwecht Wuert heescht och Bänk fir ze sëtzen (an engem Park oder Gaart). D'Pluralform ass dann die Bänke (mat Ëmlaut). Déi zwou Bedeitunge ginn duerch de Plural ënnerscheet.",
         "Heefeg Ausdréck: ein Konto bei der Bank haben (e Kont op der Bank hunn), Geld auf der Bank haben (Suen op der Bank hunn), zur Bank gehen (op d'Bank goen)."
       ],
       "examples": [
@@ -8006,7 +8003,7 @@ const A2_WORDS = [
         },
         {
           "de": "Wir sitzen auf einer Bank im Park.",
-          "lv": "Mir sëtzen op enger Bank am Park."
+          "lv": "Mir sëtzen op enger Bänk am Park."
         },
         {
           "de": "Die Banken schließen am Wochenende.",
@@ -8026,8 +8023,8 @@ const A2_WORDS = [
         },
         {
           "word": "die Bank",
-          "meaning": "Bank (fir ze sëtzen)",
-          "example": "Wir sitzen auf der Bank. – Mir sëtzen op der Bank."
+          "meaning": "Bänk (fir ze sëtzen)",
+          "example": "Wir sitzen auf der Bank. – Mir sëtzen op der Bänk."
         }
       ],
       "tip": [
@@ -8086,7 +8083,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Bank"
+                "Bänk"
               ]
             }
           },
@@ -8136,7 +8133,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Bank"
+                "Bänk"
               ]
             }
           }
@@ -8188,7 +8185,7 @@ const A2_WORDS = [
   },
   {
     "de": "bar",
-    "lv": "cash • an bar",
+    "lv": "cash • boer",
     "level": "A2"
   },
   {
@@ -8200,13 +8197,13 @@ const A2_WORDS = [
   },
   {
     "de": "barfuß",
-    "lv": "barfouss",
+    "lv": "buerféiss • buerbes",
     "level": "A2"
   },
   {
     "de": "Bargeld",
     "de_article": "das",
-    "lv": "Bargeld • Cash",
+    "lv": "Boergeld • Cash",
     "level": "A2"
   },
   {
@@ -8267,7 +8264,7 @@ const A2_WORDS = [
         },
         {
           "de": "Die Vögel bauen ein Nest.",
-          "lv": "D'Vulle bauen e Nascht."
+          "lv": "D'Vulle bauen en Nascht."
         },
         {
           "de": "Die Stadt will eine neue Brücke bauen.",
@@ -8300,7 +8297,7 @@ const A2_WORDS = [
         "Miwwelen, Spillsaachen a Maschinne ginn normalerweis mat bauen oder herstellen gemaach."
       ],
       "important": [
-        "Bauen ass net datselwecht wéi bauen lassen: wann een anere fir dech baut, so bauen lassen.",
+        "Bauen ass net dat selwecht wéi bauen lassen: wann een anere fir dech baut, so bauen lassen.",
         "D'Substantiv ass der Bau (Bau, Gebai), am Plural die Bauten."
       ],
       "sectionAccents": {
@@ -8461,7 +8458,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: der Bauer ass e männlecht Substantiv, dat de Bauer bezeechent, deen um Feld an an der Landwirtschaft schafft. D'Fra ass die Bäuerin (op Lëtzebuergesch d'Bauerefra).",
         "D'Wuert gehéiert zu der schwaacher Deklinatioun (op -n): am Nominativ Singulier der Bauer, mee an den anere Fäll Bauern (den Bauern, dem Bauern, des Bauern). D'Pluralform ass die Bauern.",
-        "Am Schachspill ass der Bauer de Bauer (déi klengst Figur). Das Bauer (neutral) bezeechent e Vulleskeefeg, mee dat ass méi seelen."
+        "Am Schachspill ass der Bauer de Bauer (déi klengst Figur). Das Bauer (neutral) bezeechent e Vullekäfeg, mee dat ass méi seelen."
       ],
       "examples": [
         {
@@ -8484,22 +8481,22 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "der Landwirt",
-          "meaning": "Landwirt",
-          "example": "Der Landwirt hat 50 Kühe. – De Landwirt huet 50 Kéi."
+          "meaning": "Bauer",
+          "example": "Der Landwirt hat 50 Kühe. – De Bauer huet 50 Kéi."
         },
         {
           "word": "die Bäuerin",
-          "meaning": "Bauerefra, Bäierin",
-          "example": "Die Bäuerin melkt die Kühe. – D'Bauerefra mellekt d'Kéi."
+          "meaning": "Bauerefra",
+          "example": "Die Bäuerin melkt die Kühe. – D'Bauerefra sträicht d'Kéi."
         }
       ],
       "tip": [
         "Mierk der: an alle Formen ausser am Nominativ Singulier kritt d'Wuert d'Endung -n: den Bauern, dem Bauern.",
-        "Déi weiblech Form ass die Bäuerin (mat Umlaut)."
+        "Déi weiblech Form ass die Bäuerin (mat Ëmlaut)."
       ],
       "important": [
         "Schwaach Deklinatioun: ich sehe den Bauern, net den Bauer. Op Lëtzebuergesch seet een einfach «ech gesinn de Bauer», op Däitsch brauch et d'-n.",
-        "Am Schachspill ass der Bauer kee Landwirt, mee déi klengst Figur."
+        "Am Schachspill ass der Bauer kee richtege Bauer, mee déi klengst Figur."
       ],
       "sectionAccents": {
         "explanation": {
@@ -8575,7 +8572,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Landwirt"
+                "Bauer"
               ]
             }
           },
@@ -8653,8 +8650,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Becher",
       "explanation": [
-        "Haaptiddi: der Becher ass e männlecht Substantiv. Et ass e Becher, meeschtens ouni Grëff,, aus deem ee drénkt: Pappbecher (Kartonsbecher), Plastikbecher (Plastiksbecher). D'Pluralform ass die Becher.",
-        "D'Wuert gëtt och fir d'Verpakung vu bestëmmte Produite gebraucht, zum Beispill ein Becher Joghurt (e Becher Yoghurt) an ein Becher Eis (e Becher Glace).",
+        "Haaptiddi: der Becher ass e männlecht Substantiv. Et ass e Becher, meeschtens ouni Grëff, aus deem een drénkt: Pappbecher (kartrongs Becher), Plastikbecher (Plastiksbecher). D'Pluralform ass die Becher.",
+        "D'Wuert gëtt och fir d'Verpakung vu bestëmmte Produite gebraucht, zum Beispill ein Becher Joghurt (e Becher Jugurt) an ein Becher Eis (e Becher Glace).",
         "Am Géigesaz zu die Tasse (Taass mat Grëff) an das Glas (Glas) huet der Becher normalerweis kee Grëff an ass dacks aus Plastik, Kartong, Metall oder Keramik."
       ],
       "examples": [
@@ -8664,7 +8661,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich esse einen Becher Joghurt.",
-          "lv": "Ech iessen e Becher Yoghurt."
+          "lv": "Ech iessen e Becher Jugurt."
         },
         {
           "de": "Die Kinder trinken Saft aus Plastikbechern.",
@@ -8688,7 +8685,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Wann d'Gefäss kee Grëff huet an et ass fir ze drénken oder z'iessen, benotz Becher; mat Grëff ass et meeschtens die Tasse (awer och Kaffeebecher).",
+        "Wann d'Gefääss kee Grëff huet an et ass fir ze drénken oder z'iessen, benotz Becher; mat Grëff ass et meeschtens die Tasse (awer och Kaffeebecher).",
         "D'Pluralform ass die Becher (keng nei Endung)."
       ],
       "important": [
@@ -8831,16 +8828,16 @@ const A2_WORDS = [
   },
   {
     "de": "bedienen",
-    "lv": "zerwéieren • bedéngen",
+    "lv": "zerwéieren",
     "level": "A2",
     "study": {
       "id": "a2-bedienen",
       "layout": "standardStudy",
-      "translation": "zerwéieren • bedéngen",
+      "translation": "zerwéieren",
       "explanation": [
-        "Haaptiddi: bedienen heescht Leit zerwéieren (am Restaurant, an engem Geschäft) oder en Apparat bedéngen, also wëssen, wéi een e benotzt. Duerno kënnt den Akkusativ: Gäste bedienen, eine Maschine bedienen.",
-        "Formen: bedient, bediente, hat bedient. D'Virsilb be- ass net trennbar. Déi reflexiv Form sich bedienen heescht sech selwer servéieren: Bitte bedienen Sie sich!",
-        "D'Substantiv ass die Bedienung (Service, Bedéngung vun engem Apparat, awer och Serveur); et bilt Komposite wéi Bedienungsanleitung (Bedéngungsuleedung)."
+        "Haaptiddi: bedienen heescht Leit zerwéieren (am Restaurant, an engem Geschäft) oder en Apparat handhaben, also wëssen, wéi een e benotzt. Duerno kënnt den Akkusativ: Gäste bedienen, eine Maschine bedienen.",
+        "Formen: bedient, bediente, hat bedient. D'Virsilb be- ass net trennbar. Déi reflexiv Form sich bedienen heescht sech selwer zerwéieren: Bitte bedienen Sie sich!",
+        "D'Substantiv ass die Bedienung (Service, Benotzung vun engem Apparat, awer och Serveur); et bilt Komposite wéi Bedienungsanleitung (Gebrauchsanweisung)."
       ],
       "examples": [
         {
@@ -8853,18 +8850,18 @@ const A2_WORDS = [
         },
         {
           "de": "Er kann die Maschine gut bedienen.",
-          "lv": "Hie kann d'Maschinn gutt bedéngen."
+          "lv": "Hie kann d'Maschinn gutt handhaben."
         },
         {
           "de": "Bitte bedienen Sie sich am Buffet!",
-          "lv": "Servéiert Iech w.e.g. um Buffet!"
+          "lv": "Zerwéiert Iech w.e.g. um Buffet!"
         }
       ],
       "comparison": [
         {
           "word": "servieren",
-          "meaning": "servéieren (e Plat)",
-          "example": "Der Kellner serviert das Essen. – De Serveur servéiert d'Iessen."
+          "meaning": "zerwéieren (e Plat)",
+          "example": "Der Kellner serviert das Essen. – De Serveur zerwéiert d'Iessen."
         },
         {
           "word": "benutzen",
@@ -8873,8 +8870,8 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Mat enger Persoun heescht bedienen zerwéieren; mat engem Apparat bedéngen oder benotze kënnen; a béide Fäll steet den Objet am Akkusativ.",
-        "Den Ausdrock Bedienen Sie sich! ass eng héiflech Invitatioun, sech no Loscht ze servéieren."
+        "Mat enger Persoun heescht bedienen zerwéieren; mat engem Apparat handhaben oder benotze kënnen; a béide Fäll steet den Objet am Akkusativ.",
+        "Den Ausdrock Bedienen Sie sich! ass eng héiflech Invitatioun, sech no Loscht ze zerwéieren."
       ],
       "important": [
         "Bedienen ass en net trennbaart Verb: Er bedient die Gäste.",
@@ -8891,7 +8888,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "zerwéieren",
-            "Bedéngung"
+            "Benotzung"
           ]
         },
         "examples": [
@@ -8927,7 +8924,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "bedéngen"
+                "handhaben"
               ]
             }
           },
@@ -8940,7 +8937,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Servéiert"
+                "Zerwéiert"
               ]
             }
           }
@@ -8954,7 +8951,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "servéieren"
+                "zerwéieren"
               ]
             }
           },
@@ -9004,16 +9001,16 @@ const A2_WORDS = [
     "de": "Bedienung",
     "de_article": "die",
     "de_plural": "die Bedienungen",
-    "lv": "Service • Bedéngung",
+    "lv": "Service",
     "level": "A2",
     "study": {
       "id": "a2-bedienung",
       "layout": "standardStudy",
-      "translation": "Service • Bedéngung",
+      "translation": "Service",
       "explanation": [
-        "Haaptiddi: die Bedienung ass e weiblecht Substantiv, dat Service heescht (am Hotel, am Restaurant, an engem Geschäft) an och Bedéngung oder Steierung vun engem Apparat (die Bedienung des Geräts).",
+        "Haaptiddi: die Bedienung ass e weiblecht Substantiv, dat Service heescht (am Hotel, am Restaurant, an engem Geschäft) an och Benotzung vun engem Apparat (die Bedienung des Geräts).",
         "An der Ëmgangssprooch bezeechent die Bedienung och d'Servicepersonal, besonnesch de Serveur: Wir rufen die Bedienung. D'Pluralform ass die Bedienungen, mee se ass seelen.",
-        "Heefeg Komposite: Bedienungsanleitung (Bedéngungsuleedung), Bedienungsgeld (Servicekäschten), bedienungsfreundlich (einfach ze bedéngen)."
+        "Heefeg Komposite: Bedienungsanleitung (Gebrauchsanweisung), Bedienungsgeld (Servicekäschten), bedienungsfreundlich (einfach ze benotzen)."
       ],
       "examples": [
         {
@@ -9026,7 +9023,7 @@ const A2_WORDS = [
         },
         {
           "de": "Die Bedienung dieser Maschine ist einfach.",
-          "lv": "D'Bedéngung vun dëser Maschinn ass einfach."
+          "lv": "D'Benotzung vun dëser Maschinn ass einfach."
         },
         {
           "de": "Entschuldigung, wir möchten gern bestellen. Die Bedienung kommt gleich.",
@@ -9042,15 +9039,15 @@ const A2_WORDS = [
         {
           "word": "der Kellner",
           "meaning": "Serveur",
-          "example": "Der Kellner bringt die Speisekarte. – De Serveur bréngt d'Menükaart."
+          "example": "Der Kellner bringt die Speisekarte. – De Serveur bréngt d'Kaart."
         }
       ],
       "tip": [
-        "Wann s du d'Wuert Bedienung op engem Apparat gesäis, heescht et normalerweis Bedéngung oder Steierung, net Service.",
+        "Wann s du d'Wuert Bedienung op engem Apparat gesäis, heescht et normalerweis Benotzung, net Service.",
         "Am Restaurant kann Bedienung souwuel de Service wéi och de Serveur selwer bezeechnen."
       ],
       "important": [
-        "Die Bedienung ass weiblech; d'Bedéngungsuleedung vun engem Apparat ass die Bedienungsanleitung.",
+        "Die Bedienung ass weiblech; d'Gebrauchsanweisung vun engem Apparat ass die Bedienungsanleitung.",
         "Verwiessel et net mat die Betreuung (Betreiung)."
       ],
       "sectionAccents": {
@@ -9096,7 +9093,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Bedéngung"
+                "Benotzung"
               ]
             }
           },
@@ -9174,13 +9171,13 @@ const A2_WORDS = [
     "de": "Beet",
     "de_article": "das",
     "de_plural": "die Beete",
-    "lv": "Bett • Beet",
+    "lv": "Beet",
     "level": "A2"
   },
   {
     "de": "Beginn",
     "de_article": "der",
-    "lv": "Ufank • Beginn",
+    "lv": "Ufank",
     "level": "A2"
   },
   {
@@ -9209,7 +9206,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "behalen",
       "explanation": [
-        "Haaptiddi: behalten ass e staarkt Verb, dat behalen heescht (eppes fir sech halen, net zréckginn) an och am Kapp behalen oder sech mierken (Wierder, Nummeren, Informatiounen).",
+        "Haaptiddi: behalten ass e staarkt Verb, dat behalen heescht (eppes fir sech halen, net zeréckginn) an och am Kapp behalen oder sech mierken (Wierder, Nummeren, Informatiounen).",
         "Formen: behält, behielt, hat behalten. D'Virsilb be- ass net trennbar. Duerno kënnt den Akkusativ: das Buch behalten, die Namen behalten.",
         "Am iwwerdroene Sënn heescht etwas für sich behalten eppes fir sech behalen, net weidersoen (e Geheimnis, e Gedanken)."
       ],
@@ -9220,7 +9217,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich behalte die Jacke, sie passt gut.",
-          "lv": "Ech behalen d'Jackett, et passt gutt."
+          "lv": "Ech behalen d'Jackett, si passt gutt."
         },
         {
           "de": "Ich kann die vielen Wörter schlecht behalten.",
@@ -9249,11 +9246,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Geet et ëm d'Gedächtnis, heescht behalten sech mierken; geet et ëm en Objet, behalen.",
+        "Geet et ëm d'Gediechtnes, heescht behalten sech mierken; geet et ëm en Objet, behalen.",
         "Heefegen Ausdrock: etwas für sich behalten."
       ],
       "important": [
-        "Behalten ass net datselwecht wéi bleiben: bleiben heescht bleiwen, behalten heescht behalen.",
+        "Behalten ass net dat selwecht wéi bleiben: bleiben heescht bleiwen, behalten heescht behalen.",
         "D'Forme si staark: behalten – behielt – behalten (wéi halten – hielt – gehalten)."
       ],
       "sectionAccents": {
@@ -9398,7 +9395,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: beinahe ass en Adverb, dat bal oder quasi heescht: et weist, datt eppes ganz no drun war ze geschéien, awer net geschitt ass, oder datt eng Quantitéit ganz no bei enger Zuel ass.",
         "Mat beinahe erzielt een, wat bal geschitt wier: Ich hätte beinahe den Bus verpasst (ech hätt bal de Bus verpasst). Op Däitsch steet hei dacks de Konjunktiv II, genee wéi op Lëtzebuergesch (hätt, wier).",
-        "D'Wuert ass onverännerlech a steet virum Verb, der Zuel oder dem Adjektiv: beinahe zehn, beinahe fertig. De Synonym fast ass am Alldag méi heefeg."
+        "D'Wuert bleift onverännert a steet virum Verb, der Zuel oder dem Adjektiv: beinahe zehn, beinahe fertig. De Synonym fast ass am Alldag méi heefeg."
       ],
       "examples": [
         {
@@ -9436,12 +9433,12 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Beinahe a fast sinn bal Synonymmen; am Alldag héiert een dacks fast.",
+        "Beinahe a fast si bal Synonymmen; am Alldag héiert een dacks fast.",
         "Wat bal geschitt wier, gëtt dacks am Konjunktiv II beschriwwen: Ich wäre beinahe gefallen."
       ],
       "important": [
         "Beinahe gëtt an engem Wuert geschriwwen, net bei nahe.",
-        "Beinahe ass onverännerlech a kritt keng Endung."
+        "Beinahe bleift onverännert a kritt keng Endung."
       ],
       "sectionAccents": {
         "explanation": {
@@ -9589,7 +9586,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: bekannt ass en Adjektiv. Et heescht bekannt oder vertraut (eng Persoun, eng Plaz, e Gesiicht) a gewosst (e Fakt, eng Informatioun). De Contraire ass unbekannt.",
         "Heefeg Ausdréck: bekannt für etwas (bekannt fir eppes), bekannt als + Nominativ (bekannt als), jemandem bekannt sein (engem bekannt sinn), jemanden mit jemandem bekannt machen (een engem virstellen).",
-        "Substantiver: der Bekannte (e Bekannten), die Bekannte (eng Bekannt), die Bekanntschaft (d'Bekanntschaft)."
+        "Substantiver: der Bekannte (e Bekannten), die Bekannte (eng Bekannten), die Bekanntschaft (d'Bekanntschaft)."
       ],
       "examples": [
         {
@@ -9632,10 +9629,10 @@ const A2_WORDS = [
       ],
       "tip": [
         "Mat enger Plaz oder enger Persoun steet bekannt für; mat engem Beruff oder enger Roll bekannt als.",
-        "Jemanden mit jemandem bekannt machen heescht een virstellen; etwas bekannt machen heescht eppes ëffentlech maachen."
+        "Jemanden mit jemandem bekannt machen heescht ee virstellen; etwas bekannt machen heescht eppes ëffentlech maachen."
       ],
       "important": [
-        "Bekannt ass net datselwecht wéi berühmt: berühmt heescht ganz berüümt, bekannt heescht engem méi oder manner grousse Publikum bekannt.",
+        "Bekannt ass net dat selwecht wéi berühmt: berühmt heescht ganz berüümt, bekannt heescht engem méi oder manner grousse Publikum bekannt.",
         "Virun engem Substantiv kritt bekannt eng Endung: ein bekannter Autor."
       ],
       "sectionAccents": {
@@ -9817,7 +9814,7 @@ const A2_WORDS = [
   {
     "de": "Benzin",
     "de_article": "das",
-    "lv": "Bensin",
+    "lv": "Bensinn",
     "level": "A2"
   },
   {
@@ -9927,11 +9924,11 @@ const A2_WORDS = [
       ],
       "tip": [
         "Am Restaurant gëtt bestellen ouni Präpositioun gebraucht: Ich bestelle einen Salat.",
-        "Fir Gréiss auszeriichten, seet een Grüße bestellen, an net bestellen eleng."
+        "Fir Gréiss auszeriichten, seet ee Grüße bestellen, an net bestellen eleng."
       ],
       "important": [
         "Am Perfekt heescht et hat bestellt, net hat gebestellt.",
-        "Bestellen ass net datselwecht wéi buchen: buchen gëtt fir Reesen, Billjeeën an Hotelzëmmere gebraucht."
+        "Bestellen ass net dat selwecht wéi buchen: buchen gëtt fir Reesen, Billjeeën an Hotelzëmmere gebraucht."
       ],
       "sectionAccents": {
         "explanation": {
@@ -10085,8 +10082,8 @@ const A2_WORDS = [
       "translation": "bestëmmt • sécher",
       "explanation": [
         "Haaptiddi: als Adverb heescht bestimmt bestëmmt, sécher, mat grousser Iwwerzeegung: Er kommt bestimmt (hie kënnt bestëmmt). Et dréckt eng Sécherheet iwwer d'Zukunft oder eng Vermutung aus.",
-        "Bestimmt ass och en Adjektiv: bestëmmt, präzis (eine bestimmte Idee, ein bestimmter Tag), an d'Partizip Perfekt vu bestimmen. Mat für heescht et fir een geduecht: Das Geschenk ist für dich bestimmt.",
-        "Als Adverb ass d'Wuert onverännerlech a steet an der Mëtt oder um Enn vum Saz, dacks nom Verb."
+        "Bestimmt ass och en Adjektiv: bestëmmt, präzis (eine bestimmte Idee, ein bestimmter Tag), an de Partizip Perfekt vu bestimmen. Mat für heescht et fir ee geduecht: Das Geschenk ist für dich bestimmt.",
+        "Als Adverb bleift d'Wuert onverännert a steet an der Mëtt oder um Enn vum Saz, dacks nom Verb."
       ],
       "examples": [
         {
@@ -10118,8 +10115,8 @@ const A2_WORDS = [
         },
         {
           "word": "wahrscheinlich",
-          "meaning": "wahrscheinlech",
-          "example": "Er ist wahrscheinlich krank. – Hien ass wahrscheinlech krank."
+          "meaning": "warscheinlech",
+          "example": "Er ist wahrscheinlich krank. – Hien ass warscheinlech krank."
         },
         {
           "word": "unbedingt",
@@ -10129,10 +10126,10 @@ const A2_WORDS = [
       ],
       "tip": [
         "An Er kommt bestimmt verstäerkt d'Wuert bestimmt de ganze Saz.",
-        "Fir eng nach méi staark Iwwerzeegung auszedrécken, seet een ganz bestimmt oder ganz sicher."
+        "Fir eng nach méi staark Iwwerzeegung auszedrécken, seet ee ganz bestimmt oder ganz sicher."
       ],
       "important": [
-        "Bestimmt ass net datselwecht wéi bestimmen: bestimmen heescht bestëmmen, decidéieren; bestimmt ass en Adverb oder en Adjektiv.",
+        "Bestimmt ass net dat selwecht wéi bestimmen: bestimmen heescht bestëmmen, decidéieren; bestimmt ass en Adverb oder en Adjektiv.",
         "Bestimmt kann och eng staark Vermutung ausdrécken: Er ist bestimmt zu Hause (hien ass bestëmmt doheem)."
       ],
       "sectionAccents": {
@@ -10231,7 +10228,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "wahrscheinlech"
+                "warscheinlech"
               ]
             }
           },
@@ -10283,7 +10280,7 @@ const A2_WORDS = [
     "de": "Besucher",
     "de_article": "der",
     "de_plural": "die Besucher",
-    "lv": "Besucher",
+    "lv": "Visiteur",
     "level": "A2"
   },
   {
@@ -10295,7 +10292,7 @@ const A2_WORDS = [
     "de": "Bettlaken",
     "de_article": "das",
     "de_plural": "die Bettlaken",
-    "lv": "Bettduch • Läilech",
+    "lv": "Läinduch",
     "level": "A2"
   },
   {
@@ -10343,33 +10340,33 @@ const A2_WORDS = [
     "de": "Birne",
     "de_article": "die",
     "de_plural": "die Birnen",
-    "lv": "Bir",
+    "lv": "Bier",
     "level": "A2",
     "study": {
       "id": "a2-birne",
       "layout": "standardStudy",
-      "translation": "Bir",
+      "translation": "Bier",
       "explanation": [
-        "Haaptiddi: die Birne ass e weiblecht Substantiv, dat Bir heescht (d'Uebst) an och Glühbir (d'elektresch Bir, Ofkierzung vu Glühbirne). D'Pluralform ass die Birnen.",
-        "De Kontext gëtt d'Bedeitung: bei Uebst an Iessen ass et eng Bir; bei enger Luucht a Liicht eng Glühbir. Heefeg Wierder: die Glühbirne (Glühbir), die LED-Birne (LED-Bir).",
+        "Haaptiddi: die Birne ass e weiblecht Substantiv, dat Bier heescht (d'Uebst) an och Bier fir d'Luucht (d'elektresch Bier, Ofkierzung vu Glühbirne). D'Pluralform ass die Birnen.",
+        "De Kontext gëtt d'Bedeitung: bei Uebst an Iessen ass et eng Bier zum Iessen; bei enger Luucht a Liicht eng elektresch Bier. Heefeg Wierder: die Glühbirne (elektresch Bier), die LED-Birne (LED-Bier).",
         "An der Ëmgangssprooch bezeechent Birne heiansdo och de Kapp, mee dës Bedeitung ass familiär."
       ],
       "examples": [
         {
           "de": "Ich esse eine reife Birne.",
-          "lv": "Ech iessen eng zeideg Bir."
+          "lv": "Ech iessen eng zeideg Bier."
         },
         {
           "de": "Der Baum trägt viele Birnen.",
-          "lv": "De Bam dréit vill Biren."
+          "lv": "De Bam dréit vill Bieren."
         },
         {
           "de": "Die Birne in der Lampe ist kaputt.",
-          "lv": "D'Bir an der Luucht ass futti."
+          "lv": "D'Bier an der Luucht ass futti."
         },
         {
           "de": "Wir müssen eine neue Birne kaufen.",
-          "lv": "Mir mussen eng nei Bir kafen."
+          "lv": "Mir mussen eng nei Bier kafen."
         }
       ],
       "comparison": [
@@ -10380,21 +10377,21 @@ const A2_WORDS = [
         },
         {
           "word": "die Glühbirne",
-          "meaning": "Glühbir",
-          "example": "Die Glühbirne ist durchgebrannt. – D'Glühbir ass duerchgebrannt."
+          "meaning": "elektresch Bier",
+          "example": "Die Glühbirne ist durchgebrannt. – D'Bier ass futti."
         },
         {
           "word": "die Lampe",
-          "meaning": "Luucht, Lamp",
+          "meaning": "Luucht",
           "example": "Die Lampe steht auf dem Tisch. – D'Luucht steet um Dësch."
         }
       ],
       "tip": [
-        "Kuck, ob vun Iessen oder vu Liicht geschwat gëtt: da weess de, ob et eng Bir zum Iessen oder eng Glühbir ass.",
-        "Léier d'Wuert mat senge gewéinleche Partner: eine Birne essen, die Birne wechseln (d'Bir wiesselen)."
+        "Kuck, ob vun Iessen oder vu Liicht geschwat gëtt: da weess de, ob et eng Bier zum Iessen oder eng elektresch Bier ass.",
+        "Léier d'Wuert mat senge gewéinleche Partner: eine Birne essen, die Birne wechseln (d'Bier wiesselen)."
       ],
       "important": [
-        "Op Däitsch wéi op Lëtzebuergesch sinn d'Uebst an d'Glühbir een an datselwecht Wuert: de Kontext decidéiert.",
+        "Op Däitsch wéi op Lëtzebuergesch sinn d'Uebst an d'elektresch Bier een an dat selwecht Wuert: de Kontext decidéiert.",
         "An der Ëmgangssprooch kann Birne och de Kapp bezeechnen, mee dës Bedeitung ass familiär."
       ],
       "sectionAccents": {
@@ -10404,8 +10401,7 @@ const A2_WORDS = [
             "Birnen"
           ],
           "purple": [
-            "Bir",
-            "Glühbir"
+            "Bier"
           ],
           "green": [
             "Glühbirne"
@@ -10420,7 +10416,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Bir"
+                "Bier"
               ]
             }
           },
@@ -10432,7 +10428,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Biren"
+                "Bieren"
               ]
             }
           },
@@ -10444,7 +10440,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Bir"
+                "Bier"
               ]
             }
           },
@@ -10456,7 +10452,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Bir"
+                "Bier"
               ]
             }
           }
@@ -10482,7 +10478,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Glühbir"
+                "Bier"
               ]
             }
           },
@@ -10527,39 +10523,39 @@ const A2_WORDS = [
     "de": "Bitte",
     "de_article": "die",
     "de_plural": "die Bitten",
-    "lv": "Bitt • Ufro",
+    "lv": "Begier • Ufro",
     "level": "A2",
     "study": {
       "id": "a2-bitte-study",
       "layout": "standardStudy",
-      "translation": "Bitt • Ufro",
+      "translation": "Begier • Ufro",
       "explanation": [
-        "Haaptiddi: die Bitte ass e weiblecht Substantiv, dat Bitt oder Ufro heescht: dat, wat eng Persoun vun enger anerer freet. D'Pluralform ass die Bitten.",
-        "Heefeg Ausdréck: eine Bitte haben (eng Bitt hunn), eine Bitte erfüllen (enger Bitt nokommen), eine Bitte an jemanden richten (eng Bitt un een riichten), auf Bitte + Genitiv (op d'Bitt vun engem), die Bitte um + Akkusativ (d'Bitt ëm eppes).",
-        "D'Wuert bitte mat klengem Ufanksbuschtaf ass d'Héiflechkeetswuert «wann ech gelift / w.e.g.». Dat ass kee Substantiv: Komm bitte her! (Komm w.e.g. heihinner!)."
+        "Haaptiddi: die Bitte ass e weiblecht Substantiv, dat Begier oder Ufro heescht: dat, wat eng Persoun vun enger anerer freet. D'Pluralform ass die Bitten.",
+        "Heefeg Ausdréck: eine Bitte haben (e Begier hunn), eine Bitte erfüllen (engem Begier nokommen), eine Bitte an jemanden richten (e Begier un ee riichten), auf Bitte + Genitiv (op de Begier vun engem), die Bitte um + Akkusativ (de Begier ëm eppes).",
+        "D'Wuert bitte mat klengem Ufanksbuschtaf ass d'Héiflechkeetswuert «wannechgelift / w.e.g.». Dat ass kee Substantiv: Komm bitte her! (Komm w.e.g. heihinner!)."
       ],
       "examples": [
         {
           "de": "Ich habe eine Bitte an dich.",
-          "lv": "Ech hunn eng Bitt un dech."
+          "lv": "Ech hunn e Begier un dech."
         },
         {
           "de": "Er erfüllt ihre Bitte sofort.",
-          "lv": "Hie kënnt hirer Bitt direkt no."
+          "lv": "Hie kënnt hirem Begier direkt no."
         },
         {
           "de": "Auf Bitte der Eltern bleibt das Kind zu Hause.",
-          "lv": "Op Bitt vun den Eltere bleift d'Kand doheem."
+          "lv": "Op Begier vun den Eltere bleift d'Kand doheem."
         },
         {
           "de": "Die Bitte um Hilfe blieb ohne Antwort.",
-          "lv": "D'Bitt ëm Hëllef ass ouni Äntwert bliwwen."
+          "lv": "De Begier ëm Hëllef ass ouni Äntwert bliwwen."
         }
       ],
       "comparison": [
         {
           "word": "bitte",
-          "meaning": "wann ech gelift, w.e.g.",
+          "meaning": "wannechgelift, w.e.g.",
           "example": "Komm bitte her! – Komm w.e.g. heihinner!"
         },
         {
@@ -10575,7 +10571,7 @@ const A2_WORDS = [
       ],
       "tip": [
         "Mat haben an erfüllen ass Bitte e Substantiv, dofir gëtt et grouss geschriwwen; d'Héiflechkeetswuert bitte gëtt kleng geschriwwen.",
-        "Eng héiflech Bitt fänkt een mat Ich habe eine Bitte oder Darf ich Sie um etwas bitten? un."
+        "En héifleche Begier fänkt ee mat Ich habe eine Bitte oder Darf ich Sie um etwas bitten? un."
       ],
       "important": [
         "D'Substantiv die Bitte gëtt grouss geschriwwen, d'Héiflechkeetswuert bitte kleng (um Ufank vum Saz gi béid grouss geschriwwen).",
@@ -10589,7 +10585,7 @@ const A2_WORDS = [
             "bitte"
           ],
           "purple": [
-            "Bitt",
+            "Begier",
             "Ufro",
             "Bitt"
           ]
@@ -10603,7 +10599,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Bitt"
+                "Begier"
               ]
             }
           },
@@ -10615,7 +10611,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Bitt"
+                "Begier"
               ]
             }
           },
@@ -10627,7 +10623,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Bitt"
+                "Begier"
               ]
             }
           },
@@ -10639,7 +10635,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Bitt"
+                "Begier"
               ]
             }
           }
@@ -10653,7 +10649,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "gelift"
+                "wannechgelift"
               ]
             }
           },
@@ -10721,8 +10717,8 @@ const A2_WORDS = [
       "translation": "batter",
       "explanation": [
         "Haaptiddi: bitter ass en Adjektiv, dat e battere Goût beschreift: bitter schmecken (batter schmaachen), ein bitterer Kaffee (e battere Kaffi), bittere Schokolade (batter Schockela).",
-        "Am iwwerdroene Sënn beschreift et och schwéier a pénglech Gefiller oder Erfarungen: eine bittere Erfahrung (eng batter Erfarung), bittere Tränen (batter Tréinen), bittere Wahrheit (eng batter Wouerecht).",
-        "Steigerungsformen: bitterer, am bittersten. D'Substantiv ass die Bitterkeit (d'Bitterkeet)."
+        "Am iwwerdroene Sënn beschreift et och schwéier a penibel Gefiller oder Erfarungen: eine bittere Erfahrung (eng batter Erfarung), bittere Tränen (batter Tréinen), bittere Wahrheit (eng batter Wouerecht).",
+        "Steigerungsformen: bitterer, am bittersten. D'Substantiv ass die Bitterkeit (d'Batterkeet)."
       ],
       "examples": [
         {
@@ -10764,7 +10760,7 @@ const A2_WORDS = [
         "Virun engem Substantiv kritt bitter eng Endung: ein bitterer Geschmack."
       ],
       "important": [
-        "De Goût bitter ass net datselwecht wéi sauer: sauer ass sauer (d'Zitroun), bitter ass batter (de Kaffi, donkel Schockela).",
+        "De Goût bitter ass net dat selwecht wéi sauer: sauer ass sauer (d'Zitroun), bitter ass batter (de Kaffi, donkel Schockela).",
         "Am iwwerdroene Sënn kann bitter och Roserei an Enttäuschung ausdrécken."
       ],
       "sectionAccents": {
@@ -10941,7 +10937,7 @@ const A2_WORDS = [
   {
     "de": "Blumenkohl",
     "de_article": "der",
-    "lv": "Blummekabes • Choufleur",
+    "lv": "Choufleur",
     "level": "A2"
   },
   {
@@ -10955,7 +10951,7 @@ const A2_WORDS = [
     "de": "Blumenstrauß",
     "de_article": "der",
     "de_plural": "die Blumensträuße",
-    "lv": "Bouquet • Blummestrauss",
+    "lv": "Bouquet",
     "level": "A2"
   },
   {
@@ -10994,8 +10990,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Buedem",
       "explanation": [
-        "Haaptiddi: der Boden ass e männlecht Substantiv, dat Buedem heescht (an engem Zëmmer) an och Buedem oder Terrain (do, wou eppes wiisst). D'Pluralform ass die Böden (mat Umlaut).",
-        "Aner Bedeitungen: Buedem vun engem Gefäss (der Boden der Flasche – de Buedem vun der Fläsch) a Späicher (regional). Den Ausdrock auf dem Boden kann um Buedem heeschen.",
+        "Haaptiddi: der Boden ass e männlecht Substantiv, dat Buedem heescht (an engem Zëmmer) an och Buedem oder Terrain (do, wou eppes wiisst). D'Pluralform ass die Böden (mat Ëmlaut).",
+        "Aner Bedeitungen: Buedem vun engem Gefääss (der Boden der Flasche – de Buedem vun der Fläsch) a Späicher (regional). Den Ausdrock auf dem Boden kann um Buedem heeschen.",
         "Komposite: der Fußboden (de Buedem), der Dachboden (de Späicher), der Waldboden (de Bëschbuedem), die Bodenheizung (d'Buedemheizung)."
       ],
       "examples": [
@@ -11264,7 +11260,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Borgen gehéiert zu der geschwater Sprooch; am Geschriwwenen an an engem offiziellen Text gëtt éischter leihen gebraucht.",
-        "Borgen bedeit ëmmer eng begrenzt Zäit: wat geléint ass, gëtt zréckginn."
+        "Borgen bedeit ëmmer eng begrenzt Zäit: wat geléint ass, gëtt zeréckginn."
       ],
       "sectionAccents": {
         "explanation": {
@@ -11413,14 +11409,14 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "béis • rosen",
       "explanation": [
-        "Haaptiddi: böse ass en Adjektiv, dat béis heescht (eng Persoun oder eng Absicht, déi Schued wëll) an och rosen (eng Persoun, déi sech opgereegt huet). An de Mäerchen: der böse Wolf, die böse Hexe (de béise Wollef, déi béis Hex).",
+        "Haaptiddi: böse ass en Adjektiv, dat béis heescht (eng Persoun oder eng Absicht, déi Schued wëll) an och rosen (eng Persoun, déi sech opgereegt huet). An de Märchen: der böse Wolf, die böse Hexe (de béise Wollef, déi béis Hex).",
         "Fir d'Roserei seet een: jemandem böse sein oder böse auf jemanden sein (op een rose sinn). Den Dativ ass méi heefeg: Ich bin dir nicht böse (ech sinn net rose mat dir).",
-        "Am iwwerdroene Sënn kann böse och onugenehm oder schlëmm heeschen: ein böser Traum, böse Absichten (schlecht Absichten). Steigerungsformen: böser, am bösesten."
+        "Am iwwerdroene Sënn kann böse och onangeneem oder schlëmm heeschen: ein böser Traum, böse Absichten (schlecht Absichten). Steigerungsformen: böser, am bösesten."
       ],
       "examples": [
         {
           "de": "Der Wolf ist im Märchen böse.",
-          "lv": "Am Mäerchen ass de Wollef béis."
+          "lv": "Am Märchen ass de Wollef béis."
         },
         {
           "de": "Bist du mir böse?",
@@ -11642,7 +11638,7 @@ const A2_WORDS = [
       "translation": "brav",
       "explanation": [
         "Haaptiddi: brav ass en Adjektiv, dat e Kand oder en Déier beschreift, dat follegt a brav ass: ein braves Kind, ein braver Hund. Et dréckt Zoustëmmung aus: et mécht, wat ee vun him erwaart.",
-        "Bei engem Erwuessene kann brav och éierlech, einfach oder souguer e bësse langweileg heeschen: ein braver Bürger. An dësem Gebrauch kann et also liicht ironesch klengen.",
+        "Bei engem Erwuessene kann brav och éierlech, einfach oder souguer e bësse langweileg heeschen: ein braver Bürger. An dësem Gebrauch kann et also liicht ironesch kléngen.",
         "Brav kann och eng Handlung beschreiwen: Brav hat sie ihre Aufgaben gemacht. Steigerungsformen: braver, am bravsten."
       ],
       "examples": [
@@ -11666,8 +11662,8 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "folgsam",
-          "meaning": "follegsam",
-          "example": "Der Hund ist sehr folgsam. – Den Hond ass ganz follegsam."
+          "meaning": "brav (follegt gutt)",
+          "example": "Der Hund ist sehr folgsam. – Den Hond follegt ganz gutt."
         },
         {
           "word": "artig",
@@ -11681,12 +11677,12 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Brav seet een virun allem vu Kanner an Hausdéieren, wa se maachen, wat een vun hinnen erwaart.",
+        "Brav seet ee virun allem vu Kanner an Hausdéieren, wa se maachen, wat ee vun hinnen erwaart.",
         "Fir ze luewen: Brav gemacht! – Gutt gemaach!"
       ],
       "important": [
-        "Brav ass net datselwecht wéi gut: gut heescht allgemeng gutt, brav heescht brav oder follegsam.",
-        "Fir en Erwuessenen ze beschreiwen, kann brav e bësse vun uewen erof klengen."
+        "Brav ass net dat selwecht wéi gut: gut heescht allgemeng gutt, brav heescht brav, also datt ee follegt.",
+        "Fir en Erwuessenen ze beschreiwen, kann brav e bësse vun uewen erof kléngen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -11755,7 +11751,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "follegsam"
+                "brav"
               ]
             }
           },
@@ -11815,14 +11811,14 @@ const A2_WORDS = [
     "de": "Brei",
     "de_article": "der",
     "de_plural": "die Breie",
-    "lv": "Brei • Pap",
+    "lv": "Bräi",
     "level": "A2"
   },
   {
     "de": "Bremse",
     "de_article": "die",
     "de_plural": "die Bremsen",
-    "lv": "Brems",
+    "lv": "Brems • Beel",
     "level": "A2"
   },
   {
@@ -11841,7 +11837,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: brennen ass en onreegelméissegt Verb, dat brennen heescht: Feier, Holz, Liicht, an och d'Aen oder d'Haut kënne brennen. A senger Grondbedeitung huet et keen direkten Objet.",
         "Formen: brennt, brannte, hat gebrannt. Et ass e gemëscht Verb: de Stamm wiesselt de Vokal (brennen – brannte), mee d'Endunge si wéi bei de reegelméissege Verben (ich brannte, wir brannten).",
-        "Am iwwerdroene Sënn heescht brennen och stiechen oder ganz waarm sinn (bei Péng oder bei der Sonn: Die Sonne brennt) a fir eppes Feier a Flam sinn (für etwas brennen). Mat engem Objet heescht brennen och eng CD brennen (eine CD brennen) oder destilléieren (Schnaps brennen)."
+        "Am iwwerdroene Sënn heescht brennen och stiechen oder ganz waarm sinn (bei Péng oder bei der Sonn: Die Sonne brennt) a fir eppes Feier a Flam sinn (für etwas brennen). Mat engem Objet heescht brennen och eng CD brennen (eine CD brennen) oder distilléieren (Schnaps brennen)."
       ],
       "examples": [
         {
@@ -11854,11 +11850,11 @@ const A2_WORDS = [
         },
         {
           "de": "Die Sonne brennt heute stark.",
-          "lv": "D'Sonn sticht haut staark."
+          "lv": "D'Sonn stécht haut staark."
         },
         {
           "de": "Meine Augen brennen vom Rauch.",
-          "lv": "Meng Ae brennen vum Damp."
+          "lv": "Meng Ae brenne vum Damp."
         },
         {
           "de": "Es brennt! Ruft die Feuerwehr!",
@@ -11873,7 +11869,7 @@ const A2_WORDS = [
         },
         {
           "word": "anzünden",
-          "meaning": "ufänken, unzünden",
+          "meaning": "ufänken",
           "example": "Sie zündet die Kerze an. – Si fänkt d'Käerz un."
         },
         {
@@ -11887,7 +11883,7 @@ const A2_WORDS = [
         "Léier d'Forme gutt: brennt – brannte – gebrannt."
       ],
       "important": [
-        "Brennen a verbrennen sinn net datselwecht: verbrennen heescht eppes ganz verbrennen; brennen heescht a Brand sinn, brennen.",
+        "Brennen a verbrennen sinn net dat selwecht: verbrennen heescht eppes ganz verbrennen; brennen heescht a Brand sinn, brennen.",
         "Am Konjunktiv II seet een normalerweis brennte."
       ],
       "sectionAccents": {
@@ -11934,7 +11930,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "sticht"
+                "stécht"
               ]
             }
           },
@@ -11946,7 +11942,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "brennen"
+                "brenne"
               ]
             }
           },
@@ -12064,7 +12060,7 @@ const A2_WORDS = [
     "de": "Brotlaib",
     "de_article": "der",
     "de_plural": "die Brotlaibe",
-    "lv": "Brout • Laf Brout",
+    "lv": "Brout",
     "level": "A2"
   },
   {
@@ -12092,12 +12088,12 @@ const A2_WORDS = [
     "de": "Bügeleisen",
     "de_article": "das",
     "de_plural": "die Bügeleisen",
-    "lv": "Strauchiesen",
+    "lv": "Streckeisen",
     "level": "A2"
   },
   {
     "de": "bügeln",
-    "lv": "strauchen",
+    "lv": "strecken",
     "level": "A2"
   },
   {
@@ -12130,14 +12126,14 @@ const A2_WORDS = [
     "de": "Cafeteria",
     "de_article": "die",
     "de_plural": "die Cafeterien",
-    "lv": "Cafétéria",
+    "lv": "Cafeteria",
     "level": "A2"
   },
   {
     "de": "CD-Player",
     "de_article": "der",
     "de_plural": "die CD-Player",
-    "lv": "CD-Spiller",
+    "lv": "CD-Player",
     "level": "A2"
   },
   {
@@ -12451,7 +12447,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Dafür weist normalerweis op Saachen oder Iddien, net op Persounen.",
-        "Fir eng Persoun seet een für ihn, für sie, an net dafür."
+        "Fir eng Persoun seet ee für ihn, für sie, an net dafür."
       ],
       "sectionAccents": {
         "explanation": {
@@ -12604,8 +12600,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "domat",
       "explanation": [
-        "Haaptiddi: damit huet zwee Gebräich. Als Adverb heescht et domat (mit + déi Saach, ëm déi et geet) a weist op dat, wat scho gesot gouf: Was machst du damit? Als Konjunktioun vun engem Niewesaz féiert et e Saz vum Zweck an a heescht fir datt, domat.",
-        "Am Niewesaz mat damit steet d'Verb um Enn: Ich schreibe es auf, damit ich es nicht vergesse. Wann d'Subjet a béide Sätz datselwecht ass, gëtt dacks och um ... zu gebraucht."
+        "Haaptiddi: damit huet zwee Gebräicher. Als Adverb heescht et domat (mit + déi Saach, ëm déi et geet) a weist op dat, wat scho gesot gouf: Was machst du damit? Als Konjunktioun vun engem Niewesaz féiert et e Saz vum Zweck an a heescht fir datt, domat.",
+        "Am Niewesaz mat damit steet d'Verb um Enn: Ich schreibe es auf, damit ich es nicht vergesse. Wann de Sujet a béide Sätz dee selwechten ass, gëtt dacks och um ... zu gebraucht."
       ],
       "examples": [
         {
@@ -12628,7 +12624,7 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "um ... zu",
-          "meaning": "fir … ze (mat engem Subjet)",
+          "meaning": "fir … ze (mat engem Sujet)",
           "example": "Ich lerne, um die Prüfung zu bestehen. – Ech léieren, fir den Examen ze packen."
         },
         {
@@ -13112,7 +13108,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich ärgere mich sehr darüber.",
-          "lv": "Ech ärgere mech ganz doriwwer."
+          "lv": "Ech iergere mech ganz doriwwer."
         },
         {
           "de": "Hast du schon darüber nachgedacht?",
@@ -13461,10 +13457,10 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Wann e Verb mat von + enger Saach steet, kann een se duerch davon ersetzen; an enger Fro gëtt wovon gebraucht."
+        "Wann e Verb mat von + enger Saach steet, kann ee se duerch davon ersetzen; an enger Fro gëtt wovon gebraucht."
       ],
       "important": [
-        "Fir Persoune gëtt von + Pronomen gebraucht: Ich habe von ihm gehört.",
+        "Fir Persoune gëtt von + Pronome gebraucht: Ich habe von ihm gehört.",
         "Davon kann dovun heeschen (Hierkonft, Deel) oder doriwwer: d'Verb decidéiert."
       ],
       "sectionAccents": {
@@ -13576,24 +13572,24 @@ const A2_WORDS = [
   },
   {
     "de": "davor",
-    "lv": "dovir • virdrun",
+    "lv": "virdrun",
     "level": "A2",
     "study": {
       "id": "a2-davor",
       "layout": "standardStudy",
-      "translation": "dovir • virdrun",
+      "translation": "virdrun",
       "explanation": [
-        "Haaptiddi: davor ass e Pronominaladverb (da + vor). Am Raum heescht et dovir, virdrun: Das Haus ist alt, davor steht ein Baum.",
-        "An der Zäit heescht et virdrun, virun deem: Wir essen um acht, davor gehe ich joggen. Mat Verben, déi vor verlaangen, heescht et dovir, viru(n) deem: Ich habe Angst davor; jemanden davor warnen."
+        "Haaptiddi: davor ass e Pronominaladverb (da + vor). Am Raum heescht et virdrun: Das Haus ist alt, davor steht ein Baum.",
+        "An der Zäit heescht et virdrun, virun deem: Wir essen um acht, davor gehe ich joggen. Mat Verben, déi vor verlaangen, heescht et virun deem: Ich habe Angst davor; jemanden davor warnen."
       ],
       "examples": [
         {
           "de": "Das Haus ist alt, davor steht ein Baum.",
-          "lv": "D'Haus ass al, dovir steet e Bam."
+          "lv": "D'Haus ass al, virdru steet e Bam."
         },
         {
           "de": "Ich habe Angst davor.",
-          "lv": "Ech hunn Angscht dovir."
+          "lv": "Ech hunn Angscht virun deem."
         },
         {
           "de": "Wir essen um acht, davor gehe ich joggen.",
@@ -13601,7 +13597,7 @@ const A2_WORDS = [
         },
         {
           "de": "Warne ihn davor!",
-          "lv": "Warn hien dovir!"
+          "lv": "Warn hie virun deem!"
         }
       ],
       "comparison": [
@@ -13617,11 +13613,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Léier d'Wuertpairen: davor (dovir, virdrun) an danach (duerno); dahinter (dohannert)."
+        "Léier d'Wuertpuer: davor (virdrun) an danach (duerno); dahinter (dohannert)."
       ],
       "important": [
         "Mat Angst haben gëtt vor + Dativ gebraucht: Angst vor dem Hund; eng Saach gëtt duerch davor ersat.",
-        "Fir Persoune gëtt vor + Pronomen gebraucht: Ich habe Angst vor ihm."
+        "Fir Persoune gëtt vor + Pronome gebraucht: Ich habe Angst vor ihm."
       ],
       "sectionAccents": {
         "explanation": {
@@ -13630,9 +13626,8 @@ const A2_WORDS = [
             "vor"
           ],
           "purple": [
-            "dovir",
             "virdrun",
-            "viru(n) deem"
+            "virun deem"
           ]
         },
         "examples": [
@@ -13644,7 +13639,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "dovir"
+                "virdru"
               ]
             }
           },
@@ -13656,7 +13651,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "dovir"
+                "virun deem"
               ]
             }
           },
@@ -13680,7 +13675,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "dovir"
+                "virun deem"
               ]
             }
           }
@@ -13904,8 +13899,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Decken",
       "explanation": [
-        "Haaptiddi: die Decke ass e weiblecht Substantiv, Plural die Decken. Et bezeechent d'Decken (oder de Plaid), mat där ee sech zoudeckt, awer och de Plafong vun engem Zëmmer.",
-        "Wéi eng Decken et ass, weisen d'Komposite meeschtens: die Bettdecke (d'Bettdecken), die Tischdecke (d'Dëschdecken), die Wolldecke (d'Wolldecken). De Plafong heescht die Zimmerdecke oder einfach die Decke."
+        "Haaptiddi: die Decke ass e weiblecht Substantiv, Plural die Decken. Et bezeechent d'Decken (och eng Wolldecken), mat där ee sech zoudeckt, awer och de Plaffong vun engem Zëmmer.",
+        "Wéi eng Decken et ass, weisen d'Komposite meeschtens: die Bettdecke (d'Bettdecken), die Tischdecke (d'Dëschdecken), die Wolldecke (d'Wolldecken). De Plaffong heescht die Zimmerdecke oder einfach die Decke."
       ],
       "examples": [
         {
@@ -13914,11 +13909,11 @@ const A2_WORDS = [
         },
         {
           "de": "Sie legt eine Decke auf das Sofa.",
-          "lv": "Si leet eng Decken op de Kanapee."
+          "lv": "Si leet eng Decken op de Kannapee."
         },
         {
           "de": "Die Decke im Zimmer ist weiß.",
-          "lv": "De Plafong am Zëmmer ass wäiss."
+          "lv": "De Plaffong am Zëmmer ass wäiss."
         },
         {
           "de": "Das Kind zieht die Decke über den Kopf.",
@@ -13943,10 +13938,10 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Fir de Plafong so die Zimmerdecke; fir d'Decken um Bett die Bettdecke."
+        "Fir de Plaffong so die Zimmerdecke; fir d'Decken um Bett die Bettdecke."
       ],
       "important": [
-        "Die Decke ass net datselwecht wéi der Deckel (den Deckel)."
+        "Die Decke ass net dat selwecht wéi der Deckel (den Deckel)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -13959,7 +13954,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "Decken",
-            "Plafong"
+            "Plaffong"
           ],
           "green": [
             "die Tischdecke"
@@ -13998,7 +13993,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Plafong"
+                "Plaffong"
               ]
             }
           },
@@ -14290,7 +14285,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "déck",
       "explanation": [
-        "Haaptiddi: dick ass en Adjektiv, dat déck heescht, fir e Buch, eng Mauer, e Jackett, an och déck, wann et ëm eng Persoun oder en Déier geet. Steigerung: dick, dicker, am dicksten.",
+        "Haaptiddi: dick ass en Adjektiv, dat déck heescht, fir e Buch, eng Mauer, eng Jackett, an och déck, wann et ëm eng Persoun oder en Déier geet. Steigerung: dick, dicker, am dicksten.",
         "Mat enger Mooss kann een d'Déckt uginn: Die Wand ist dreißig Zentimeter dick. De Contraire ass dünn (dënn)."
       ],
       "examples": [
@@ -14308,7 +14303,7 @@ const A2_WORDS = [
         },
         {
           "de": "Die Katze ist ziemlich dick geworden.",
-          "lv": "D'Kaz ass zimlech déck ginn."
+          "lv": "D'Kaz ass zimmlech déck ginn."
         }
       ],
       "comparison": [
@@ -14327,7 +14322,7 @@ const A2_WORDS = [
         "Déck an dënn: dick ↔ dünn."
       ],
       "important": [
-        "Bei enger Persoun kann dick verletzend klengen; méi héiflech ass kräftig oder mollig.",
+        "Bei enger Persoun kann dick verletzend kléngen; méi héiflech ass kräftig oder mollig.",
         "Virun engem Substantiv kritt dick eng Endung: ein dickes Buch."
       ],
       "sectionAccents": {
@@ -14673,7 +14668,7 @@ const A2_WORDS = [
         },
         {
           "de": "Herr Doktor Meier hat heute keine Sprechstunde.",
-          "lv": "Den Dokter Meier huet haut keng Konsultatioun."
+          "lv": "Den Dokter Meier huet haut keng Consultatioun."
         }
       ],
       "comparison": [
@@ -14684,7 +14679,7 @@ const A2_WORDS = [
         },
         {
           "word": "der Hausarzt",
-          "meaning": "Hausdokter, Allgemengmedeziner",
+          "meaning": "Hausdokter, Generalist",
           "example": "Ich gehe zum Hausarzt. – Ech gi bei den Hausdokter."
         }
       ],
@@ -14692,7 +14687,7 @@ const A2_WORDS = [
         "Fir vum Beruff ze schwätzen, so der Arzt / die Ärztin; Doktor gëtt gebraucht, fir een unzeschwätzen. Op Lëtzebuergesch ass «Dokter» dat normaalt Wuert, op Däitsch ass et der Arzt."
       ],
       "important": [
-        "Doktor ass och en Universitéitstitel a bezeechent net ëmmer en Dokter, deen als Medeziner schafft."
+        "Doktor ass och en Universitéitstitel a bezeechent net ëmmer en Dokter, dee Patiente behandelt."
       ],
       "sectionAccents": {
         "explanation": {
@@ -14870,7 +14865,7 @@ const A2_WORDS = [
         {
           "word": "wenden",
           "meaning": "ëmdréinen, wenden",
-          "example": "Wende bitte den Pfannkuchen. – Dréi w.e.g. d'Paangech ëm."
+          "example": "Wende bitte den Pfannkuchen. – Dréi w.e.g. de Paangech ëm."
         },
         {
           "word": "sich umdrehen",
@@ -15064,15 +15059,15 @@ const A2_WORDS = [
         },
         {
           "word": "schieben",
-          "meaning": "dréckelen, schieben",
-          "example": "Er schiebt das Fahrrad. – Hien dréckelt säi Vëlo."
+          "meaning": "drécken, stoussen",
+          "example": "Er schiebt das Fahrrad. – Hien dréckt säi Vëlo."
         }
       ],
       "tip": [
         "Op Dieren: Drücken = drécken (no vir), Ziehen = zéien (no sech)."
       ],
       "important": [
-        "Verwiessel et net mat schieben (dréckelen, rullen) an ziehen (zéien)."
+        "Verwiessel et net mat schieben (stoussen, rullen) an ziehen (zéien)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -15156,7 +15151,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "dréckelen"
+                "drécken"
               ]
             }
           }
@@ -15208,7 +15203,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "dënn",
       "explanation": [
-        "Haaptiddi: dünn ass en Adjektiv, dat dënn heescht: Pabeier, e Jackett, eng dënn Zopp — a bei enger Persoun schlank, mager. Steigerung: dünn, dünner, am dünnsten.",
+        "Haaptiddi: dünn ass en Adjektiv, dat dënn heescht: Pabeier, eng Jackett, eng dënn Zopp — a bei enger Persoun schlank, mager. Steigerung: dünn, dünner, am dünnsten.",
         "De Contraire ass dick (déck). Fir eng Persoun ass dat héiflechst Wuert schlank."
       ],
       "examples": [
@@ -15218,11 +15213,11 @@ const A2_WORDS = [
         },
         {
           "de": "Er trägt nur eine dünne Jacke.",
-          "lv": "Hien huet just en dënnt Jackett un."
+          "lv": "Hien huet just eng dënn Jackett un."
         },
         {
           "de": "Die Suppe ist ziemlich dünn.",
-          "lv": "D'Zopp ass zimlech dënn."
+          "lv": "D'Zopp ass zimmlech dënn."
         },
         {
           "de": "Sie ist groß und dünn.",
@@ -15242,7 +15237,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Zu der Pair dick ↔ dünn kanns du nach schlank a mager derbäiléieren."
+        "Zum Puer dick ↔ dünn kanns du nach schlank a mager derbäiléieren."
       ],
       "important": [
         "Virun engem Substantiv kritt dünn eng Endung: ein dünnes Buch."
@@ -15281,7 +15276,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "dënnt"
+                "dënn"
               ]
             }
           },
@@ -15382,7 +15377,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich habe ihn durch einen Freund kennengelernt.",
-          "lv": "Ech hunn hien duerch e Frënd kennegeléiert."
+          "lv": "Ech hunn hien duerch e Frënd kenne geléiert."
         }
       ],
       "comparison": [
@@ -15576,7 +15571,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Fir grad kanns de och gerade oder soeben soen — d'Bedeitung ass bal déiselwecht."
+        "Fir grad kanns de och gerade oder soeben soen — d'Bedeitung ass bal déi selwecht."
       ],
       "important": [
         "Verwiessel eben (grad; flaach) net mat ebenfalls (och, gläichfalls)."
@@ -15699,12 +15694,12 @@ const A2_WORDS = [
   },
   {
     "de": "ebenfalls",
-    "lv": "och • ebenfalls",
+    "lv": "och • gläichfalls",
     "level": "A2"
   },
   {
     "de": "ebenso",
-    "lv": "genausou • ebensou",
+    "lv": "genausou • gradesou",
     "level": "A2"
   },
   {
@@ -15726,14 +15721,14 @@ const A2_WORDS = [
     "de": "Ehe",
     "de_article": "die",
     "de_plural": "die Ehen",
-    "lv": "Bestietnes • Ee",
+    "lv": "Bestietnes • Mariage",
     "level": "A2"
   },
   {
     "de": "Ehepaar",
     "de_article": "das",
     "de_plural": "die Ehepaare",
-    "lv": "bestuete Koppel • Ehepaar",
+    "lv": "bestuete Koppel",
     "level": "A2"
   },
   {
@@ -15745,7 +15740,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "éierlech",
       "explanation": [
-        "Haaptiddi: ehrlich ass en Adjektiv an en Adverb. Et bedeit éierlech (léit net, klaut net) an oprichteg (seet d'Wourecht): Er ist ein ehrlicher Mensch; Sei ehrlich zu mir!",
+        "Haaptiddi: ehrlich ass en Adjektiv an en Adverb. Et bedeit éierlech (litt net, klaut net) an oprichteg (seet d'Wourecht): Er ist ein ehrlicher Mensch; Sei ehrlich zu mir!",
         "Heefegen Ausdrock: Ehrlich gesagt ... — éierlech gesot. Steigerung: ehrlich, ehrlicher, am ehrlichsten."
       ],
       "examples": [
@@ -15770,7 +15765,7 @@ const A2_WORDS = [
         {
           "word": "offen",
           "meaning": "oppen, oprichteg",
-          "example": "Wir sprechen offen miteinander. – Mir schwätzen oppen mateneen."
+          "example": "Wir sprechen offen miteinander. – Mir schwätzen oppe mateneen."
         },
         {
           "word": "aufrichtig",
@@ -15901,7 +15896,7 @@ const A2_WORDS = [
       "translation": "eigentlech",
       "explanation": [
         "Haaptiddi: eigentlich bedeit eigentlech, a Wierklechkeet: Eigentlich wollte ich zu Hause bleiben (mee et huet net geklappt).",
-        "A Froe mécht et den Toun méi mëll: Was machst du eigentlich beruflich? Als Adjektiv virun engem Nomen bedeit et richteg, eigentlech: der eigentliche Grund."
+        "A Froe mécht et den Toun méi mëll: Was machst du eigentlich beruflich? Als Adjektiv virun engem Nome bedeit et richteg, eigentlech: der eigentliche Grund."
       ],
       "examples": [
         {
@@ -16273,8 +16268,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "umaachen",
       "explanation": [
-        "Haaptiddi: einschalten ass en trennbaart Verb a bedeit umaachen, uschalten (en Apparat, d'Liicht, de Fernseh, de Computer). Formen: schaltet ein, schaltete ein, hat eingeschaltet.",
-        "Den Objet steet am Akkusativ: Ich schalte das Licht ein. D'Géigendeel ass ausschalten (ausmaachen). An der Ëmgangssprooch heescht et och anmachen — dat entsprécht dem lëtzebuergeschen umaachen."
+        "Haaptiddi: einschalten ass en trennbaart Verb a bedeit umaachen, aschalten (en Apparat, d'Liicht, de Fernseh, de Computer). Formen: schaltet ein, schaltete ein, hat eingeschaltet.",
+        "Den Objet steet am Akkusativ: Ich schalte das Licht ein. De Géigendeel ass ausschalten (ausmaachen). An der Ëmgangssprooch heescht et och anmachen — dat entsprécht dem lëtzebuergeschen umaachen."
       ],
       "examples": [
         {
@@ -16307,10 +16302,10 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Paar mat ein- an aus-: einschalten ↔ ausschalten."
+        "Puer mat ein- an aus-: einschalten ↔ ausschalten."
       ],
       "important": [
-        "De trennbare Präfix ein geet un d'Enn vum Saz: Ich schalte das Licht ein."
+        "Den trennbare Präfix ein geet un d'Enn vum Saz: Ich schalte das Licht ein."
       ],
       "sectionAccents": {
         "explanation": {
@@ -16606,20 +16601,20 @@ const A2_WORDS = [
   },
   {
     "de": "einsteigen",
-    "lv": "aklammen",
+    "lv": "eraklammen",
     "level": "A2",
     "study": {
       "id": "a2-einsteigen",
       "layout": "standardStudy",
-      "translation": "aklammen",
+      "translation": "eraklammen",
       "explanation": [
-        "Haaptiddi: einsteigen ass e staarkt trennbaart Verb: steigt ein, stieg ein, ist eingestiegen. Et bedeit aklammen (an de Bus, an den Zuch, an den Auto).",
+        "Haaptiddi: einsteigen ass e staarkt trennbaart Verb: steigt ein, stieg ein, ist eingestiegen. Et bedeit eraklammen (an de Bus, an den Zuch, an den Auto).",
         "Beim Gefier steet in + Akkusativ: in den Bus einsteigen. Am Perfekt ass d'Hëllefsverb sein."
       ],
       "examples": [
         {
           "de": "Bitte in den Bus einsteigen!",
-          "lv": "W.e.g. an de Bus aklammen!"
+          "lv": "W.e.g. an de Bus eraklammen!"
         },
         {
           "de": "Wir steigen in Berlin in den Zug ein.",
@@ -16627,18 +16622,18 @@ const A2_WORDS = [
         },
         {
           "de": "Sie ist schon ins Auto eingestiegen.",
-          "lv": "Si ass schonn an den Auto ageklommen."
+          "lv": "Si ass schonn an den Auto erageklommen."
         },
         {
           "de": "Steig ein, ich fahre dich nach Hause.",
-          "lv": "Klamm an, ech féieren dech heem."
+          "lv": "Klamm eran, ech féieren dech heem."
         }
       ],
       "comparison": [
         {
           "word": "aussteigen",
-          "meaning": "ausklammen",
-          "example": "Hier steige ich aus. – Hei klammen ech aus."
+          "meaning": "erausklammen",
+          "example": "Hier steige ich aus. – Hei klammen ech eraus."
         },
         {
           "word": "umsteigen",
@@ -16647,7 +16642,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Géigendeel: aussteigen (ausklammen). Ëmklammen: umsteigen."
+        "Géigendeel: aussteigen (erausklammen). Ëmklammen: umsteigen."
       ],
       "important": [
         "No einsteigen steet d'Plaz am Akkusativ: in den Zug, net in dem Zug."
@@ -16661,7 +16656,7 @@ const A2_WORDS = [
             "stieg"
           ],
           "purple": [
-            "aklammen"
+            "eraklammen"
           ]
         },
         "examples": [
@@ -16673,7 +16668,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "aklammen"
+                "eraklammen"
               ]
             }
           },
@@ -16697,7 +16692,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "ageklommen"
+                "erageklommen"
               ]
             }
           },
@@ -16723,7 +16718,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "ausklammen"
+                "erausklammen"
               ]
             }
           },
@@ -16769,7 +16764,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Entrée • Agang",
       "explanation": [
-        "Haaptiddi: der Eintritt ass e männlecht Nomen a bedeit d'Entrée — d'Recht eranzegoen an de Präis dofir: Der Eintritt kostet fünf Euro. Et gëtt normalerweis am Singular gebraucht.",
+        "Haaptiddi: der Eintritt ass e männlechen Nomen a bedeit d'Entrée — d'Recht eranzegoen an de Präis dofir: Der Eintritt kostet fünf Euro. Et gëtt normalerweis am Singular gebraucht.",
         "Op Schëlter: Eintritt frei (Entrée gratis). D'Dier oder d'Plaz, wou et eragoe geet, ass der Eingang (den Agang), an den Ticket ass die Eintrittskarte."
       ],
       "examples": [
@@ -16972,7 +16967,7 @@ const A2_WORDS = [
     "de": "Eislauf",
     "de_article": "der",
     "de_plural": null,
-    "lv": "Schlittschongslafen",
+    "lv": "Schlittschongfueren",
     "level": "A2"
   },
   {
@@ -17201,7 +17196,7 @@ const A2_WORDS = [
     "de": "Erdgeschoss",
     "de_article": "das",
     "de_plural": "die Erdgeschosse",
-    "lv": "Rez-de-chaussée • Parterre",
+    "lv": "Rez-de-chaussée",
     "level": "A2"
   },
   {
@@ -17214,7 +17209,7 @@ const A2_WORDS = [
       "translation": "gewuer ginn • erfueren",
       "explanation": [
         "Haaptiddi: erfahren ass e staarkt Verb: erfährt, erfuhr, hat erfahren. Et bedeit gewuer ginn (eng Neiegkeet): etwas von jemandem erfahren, von etwas erfahren.",
-        "Déi zweet Bedeitung ass erliewen, erfueren: Er hat viel Leid erfahren. Als Adjektiv bedeit erfahren erfuer, mat vill Erfarung: ein erfahrener Arzt."
+        "Déi zweet Bedeitung ass erliewen, erfueren: Er hat viel Leid erfahren. Als Adjektiv bedeit erfahren erfueren, mat vill Erfarung: ein erfahrener Arzt."
       ],
       "examples": [
         {
@@ -17262,8 +17257,7 @@ const A2_WORDS = [
           "purple": [
             "gewuer ginn",
             "erliewen",
-            "erfueren",
-            "erfuer"
+            "erfueren"
           ]
         },
         "examples": [
@@ -17573,7 +17567,7 @@ const A2_WORDS = [
   },
   {
     "de": "erwärmen",
-    "lv": "opwiermen • erwiermen",
+    "lv": "opwiermen • waarm maachen",
     "level": "A2"
   },
   {
@@ -17640,7 +17634,7 @@ const A2_WORDS = [
         },
         {
           "de": "Etwa die Hälfte der Klasse ist krank.",
-          "lv": "Ongeféier d'Halschent vun der Klass ass krank."
+          "lv": "Ongeféier d'Hallschent vun der Klass ass krank."
         },
         {
           "de": "Bist du etwa krank?",
@@ -17809,7 +17803,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Fach",
       "explanation": [
-        "Haaptiddi: das Fach ass e sächlecht Nomen, Pluralform die Fächer. Et bedeit e Fach (an enger Täsch, an engem Schaf, am Frigo) an och e Schoulfach oder e Beräich: Mathe ist mein Lieblingsfach.",
+        "Haaptiddi: das Fach ass e sächlechen Nomen, Pluralform die Fächer. Et bedeit e Fach (an enger Täsch, an engem Schaf, am Frigo) an och e Schoulfach oder e Beräich: Mathe ist mein Lieblingsfach.",
         "Fir d'Post gëtt et das Postfach (Postfach). A Komposita bedeit Fach de Beräich: Fachmann, Fachbuch, Studienfach."
       ],
       "examples": [
@@ -17823,7 +17817,7 @@ const A2_WORDS = [
         },
         {
           "de": "Mathe ist mein Lieblingsfach.",
-          "lv": "Mathé ass mäi léifste Fach."
+          "lv": "Mathé ass mäi léifst Fach."
         },
         {
           "de": "Welche Fächer hast du heute?",
@@ -17846,7 +17840,7 @@ const A2_WORDS = [
         "An der Schoul: das Fach = Schoulfach; doheem: das Fach = Fach am Schaf oder an der Täsch."
       ],
       "important": [
-        "D'Pluralform ass die Fächer, mat Umlaut."
+        "D'Pluralform ass die Fächer, mat Ëmlaut."
       ],
       "sectionAccents": {
         "explanation": {
@@ -17979,7 +17973,7 @@ const A2_WORDS = [
     "de": "Fähre",
     "de_article": "die",
     "de_plural": "die Fähren",
-    "lv": "Fähr",
+    "lv": "Fär",
     "level": "A2"
   },
   {
@@ -18035,7 +18029,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Fall",
       "explanation": [
-        "Haaptiddi: der Fall ass e männlecht Nomen, Pluralform die Fälle. Et bedeit Fall, Situatioun: In diesem Fall ist das erlaubt.",
+        "Haaptiddi: der Fall ass e männlechen Nomen, Pluralform die Fälle. Et bedeit Fall, Situatioun: In diesem Fall ist das erlaubt.",
         "D'Wuert bedeit och de Fall (vun uewen no ënnen) an an der Grammatik de Kasus: Im Deutschen gibt es vier Fälle. Heefeg Ausdréck: auf jeden Fall (op alle Fall), auf keinen Fall (op kee Fall), im Fall(e) (am Fall, wou)."
       ],
       "examples": [
@@ -18065,7 +18059,7 @@ const A2_WORDS = [
         {
           "word": "der Zufall",
           "meaning": "den Zoufall",
-          "example": "Das war reiner Zufall. – Dat war puren Zoufall."
+          "example": "Das war reiner Zufall. – Dat war pueren Zoufall."
         }
       ],
       "tip": [
@@ -18195,7 +18189,7 @@ const A2_WORDS = [
   },
   {
     "de": "falten",
-    "lv": "plooen",
+    "lv": "falen • zesummeleeën",
     "level": "A2"
   },
   {
@@ -18218,7 +18212,7 @@ const A2_WORDS = [
   },
   {
     "de": "färben",
-    "lv": "faarwen",
+    "lv": "fierwen",
     "level": "A2"
   },
   {
@@ -18232,7 +18226,7 @@ const A2_WORDS = [
     "de": "Farm",
     "de_article": "die",
     "de_plural": "die Farmen",
-    "lv": "Bauerenhaff • Ferme",
+    "lv": "Bauerenhaff",
     "level": "A2"
   },
   {
@@ -18251,7 +18245,7 @@ const A2_WORDS = [
   },
   {
     "de": "fegen",
-    "lv": "keieren",
+    "lv": "kieren",
     "level": "A2"
   },
   {
@@ -18263,7 +18257,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "feelen",
       "explanation": [
-        "Haaptiddi: fehlen ass e Verb a bedeit feelen. Dat, wat feelt, ass d'Subjet am Nominativ, deen, deem et feelt, steet am Dativ: Mir fehlt die Zeit. Formen: fehlt, fehlte, hat gefehlt.",
+        "Haaptiddi: fehlen ass e Verb a bedeit feelen. Dat, wat feelt, ass de Sujet am Nominativ, deen, deem et feelt, steet am Dativ: Mir fehlt die Zeit. Formen: fehlt, fehlte, hat gefehlt.",
         "Mat enger Persoun: Du fehlst mir (du feels mir). An der Schoul bedeit et net do sinn: Wer fehlt heute? A Froen: Was fehlt dir? — Wat feelt dir?"
       ],
       "examples": [
@@ -18300,7 +18294,7 @@ const A2_WORDS = [
         "Mat fehlen steet d'Persoun, där eppes feelt, am Dativ: mir, dir, ihm."
       ],
       "important": [
-        "Wéi am Lëtzebuergeschen (Mir feelt de Schlëssel) ass dat, wat feelt, am Däitschen d'Subjet am Nominativ: Mir fehlt der Schlüssel — also der, net den."
+        "Wéi am Lëtzebuergeschen (Mir feelt de Schlëssel) ass dat, wat feelt, am Däitschen de Sujet am Nominativ: Mir fehlt der Schlüssel — also der, net den."
       ],
       "sectionAccents": {
         "explanation": {
@@ -18473,7 +18467,7 @@ const A2_WORDS = [
   },
   {
     "de": "fern",
-    "lv": "wäit • fern",
+    "lv": "wäit",
     "level": "A2"
   },
   {
@@ -18485,7 +18479,7 @@ const A2_WORDS = [
     "de": "Fertiggericht",
     "de_article": "das",
     "de_plural": "die Fertiggerichte",
-    "lv": "Fäerdeggeriicht",
+    "lv": "fäerdegt Iessen",
     "level": "A2"
   },
   {
@@ -18498,7 +18492,7 @@ const A2_WORDS = [
       "translation": "fest",
       "explanation": [
         "Haaptiddi: fest ass en Adjektiv an en Adverb. Et bedeit fest (net flësseg): feste Nahrung; stabil, onverännert: ein fester Job, ein fester Termin; fest, staark: festhalten, fest schlafen.",
-        "Steigerung: fest, fester, am festesten. Virun engem Nomen kritt et eng Endung: ein festes Dach."
+        "Steigerung: fest, fester, am festesten. Virun engem Nome kritt et eng Endung: ein festes Dach."
       ],
       "examples": [
         {
@@ -18690,7 +18684,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Feier",
       "explanation": [
-        "Haaptiddi: das Feuer ass e sächlecht Nomen, Pluralform die Feuer. Et bedeit Feier (e Feier dobaussen, d'Feier am Kamäin) an och e Brand: Im Haus ist Feuer ausgebrochen.",
+        "Haaptiddi: das Feuer ass e sächlechen Nomen, Pluralform die Feuer. Et bedeit Feier (e Feier dobaussen, d'Feier am Kamäin) an och e Brand: Im Haus ist Feuer ausgebrochen.",
         "Heefeg Ausdréck: Feuer machen (Feier maachen), Feuer! (Ruff bei engem Brand), Hast du Feuer? (hues de Feier?). D'Pompjeeën heeschen die Feuerwehr."
       ],
       "examples": [
@@ -18874,7 +18868,7 @@ const A2_WORDS = [
     "de": "Feuerzeug",
     "de_article": "das",
     "de_plural": "die Feuerzeuge",
-    "lv": "Feierzeug • Briquet",
+    "lv": "Briquet",
     "level": "A2"
   },
   {
@@ -18937,7 +18931,7 @@ const A2_WORDS = [
     "de": "Flaschenöffner",
     "de_article": "der",
     "de_plural": "die Flaschenöffner",
-    "lv": "Fläschenopmaacher",
+    "lv": "Fläschenëffner",
     "level": "A2"
   },
   {
@@ -18984,14 +18978,14 @@ const A2_WORDS = [
     "de": "Flughafen",
     "de_article": "der",
     "de_plural": "die Flughäfen",
-    "lv": "Fluchhafen • Aéroport",
+    "lv": "Fluchhafen",
     "level": "A2"
   },
   {
     "de": "Flugplatz",
     "de_article": "der",
     "de_plural": "die Flugplätze",
-    "lv": "Fluchplaz",
+    "lv": "Fluchfeld",
     "level": "A2"
   },
   {
@@ -19013,15 +19007,15 @@ const A2_WORDS = [
   },
   {
     "de": "folgen",
-    "lv": "follegen • suivéieren",
+    "lv": "nogoen • suivéieren",
     "level": "A2",
     "study": {
       "id": "a2-folgen",
       "layout": "standardStudy",
-      "translation": "follegen • suivéieren",
+      "translation": "nogoen • suivéieren",
       "explanation": [
         "Haaptiddi: folgen bedeit nogoen, nokommen, suivéieren (engem oder enger Saach). D'Verb verlaangt den Dativ: jemandem folgen, einem Rat folgen. Formen: folgt, folgte, ist gefolgt (Hëllefsverb sein).",
-        "Et bedeit och an der Zäit nokommen: Auf den Sommer folgt der Herbst, an och verstoen, engem Gedanke suivéieren: Er kann dem Vortrag nicht folgen."
+        "Et bedeit och an der Zäit nokommen: Auf den Sommer folgt der Herbst, an och verstoen, e Gedanke suivéieren: Er kann dem Vortrag nicht folgen."
       ],
       "examples": [
         {
@@ -19058,7 +19052,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Am Perfekt steet sein: ist gefolgt.",
-        "Zu folgen gehéiert och d'Nomen die Folge (d'Konsequenz, d'Suite)."
+        "Zu folgen gehéiert och den Nomen die Folge (d'Konsequenz, d'Suite)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -19230,7 +19224,7 @@ const A2_WORDS = [
     "de": "Freibad",
     "de_article": "das",
     "de_plural": "die Freibäder",
-    "lv": "Fräibad",
+    "lv": "Schwämm am Fräien",
     "level": "A2"
   },
   {
@@ -19403,7 +19397,7 @@ const A2_WORDS = [
         "Eng Firma féieren: ein Geschäft führen; eng Equipe leeden: eine Gruppe leiten."
       ],
       "important": [
-        "Führen a fahren sinn net datselwecht: fahren ass fueren, führen ass féieren, leeden."
+        "Führen a fahren sinn net dat selwecht: fahren ass fueren, führen ass féieren, leeden."
       ],
       "sectionAccents": {
         "explanation": {
@@ -19522,7 +19516,7 @@ const A2_WORDS = [
     "de": "Füllfederhalter",
     "de_article": "der",
     "de_plural": "die Füllfederhalter",
-    "lv": "Fëllfieder",
+    "lv": "Füllfieder",
     "level": "A2"
   },
   {
@@ -19593,8 +19587,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Gank • Plat",
       "explanation": [
-        "Haaptiddi: der Gang ass e männlecht Nomen, Pluralform die Gänge. Et bedeit Gank, Korridor (Das Zimmer liegt am Ende des Ganges), Gang, d'Aart ze goen (Er hat einen schnellen Gang) a Plat bei engem Menü (Das Menü hat drei Gänge).",
-        "Am Auto ass der Gang de Gang: im zweiten Gang fahren. D'Wuert kënnt vu gehen."
+        "Haaptiddi: der Gang ass e männlechen Nomen, Pluralform die Gänge. Et bedeit Gank, Couloir (Das Zimmer liegt am Ende des Ganges), Gang, d'Aart ze goen (Er hat einen schnellen Gang) a Plat bei engem Menü (Das Menü hat drei Gänge).",
+        "Am Auto ass der Gang de Gank: im zweiten Gang fahren. D'Wuert kënnt vu gehen."
       ],
       "examples": [
         {
@@ -19611,7 +19605,7 @@ const A2_WORDS = [
         },
         {
           "de": "Schalte in den zweiten Gang!",
-          "lv": "Schalt an den zweete Gang!"
+          "lv": "Schalt an den zweete Gank!"
         }
       ],
       "comparison": [
@@ -19690,7 +19684,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Gang"
+                "Gank"
               ]
             }
           }
@@ -19744,20 +19738,20 @@ const A2_WORDS = [
     "de": "Gans",
     "de_article": "die",
     "de_plural": "die Gänse",
-    "lv": "Gaus",
+    "lv": "Gäns",
     "level": "A2"
   },
   {
     "de": "gar",
-    "lv": "guer",
+    "lv": "guer • mëll",
     "level": "A2",
     "study": {
       "id": "a2-gar",
       "layout": "standardStudy",
-      "translation": "guer",
+      "translation": "guer • mëll",
       "explanation": [
         "Haaptiddi: gar ass meeschtens e Verstäerkungswuert bei Negatiounen: gar nicht (guer net), gar kein (guer kee), gar nichts (guer näischt). Et mécht d'Negatioun méi staark: Ich habe gar keine Zeit.",
-        "Méi seelen bedeit gar gar, fäerdeg gekacht: Das Fleisch ist gar. Gar zu bedeit ze, vill ze."
+        "Méi seelen bedeit gar mëll, fäerdeg gekacht: Das Fleisch ist gar. Gar zu bedeit ze, vill ze."
       ],
       "examples": [
         {
@@ -19774,7 +19768,7 @@ const A2_WORDS = [
         },
         {
           "de": "Das Gemüse ist gar.",
-          "lv": "D'Geméis ass gar."
+          "lv": "D'Geméis ass mëll."
         }
       ],
       "comparison": [
@@ -19850,7 +19844,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "gar"
+                "mëll"
               ]
             }
           }
@@ -19903,14 +19897,14 @@ const A2_WORDS = [
     "de": "Garderobe",
     "de_article": "die",
     "de_plural": "die Garderoben",
-    "lv": "Garderobe • Vestiaire",
+    "lv": "Garderob • Vestiaire",
     "level": "A2"
   },
   {
     "de": "Gardine",
     "de_article": "die",
     "de_plural": "die Gardinen",
-    "lv": "Gardinn • Rido",
+    "lv": "Riddo",
     "level": "A2"
   },
   {
@@ -19931,13 +19925,13 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Gas",
       "explanation": [
-        "Haaptiddi: das Gas ass e sächlecht Nomen, Pluralform die Gase. Et bedeit Gas — souwuel de physikalesche Stoff wéi och de Brennstoff am Haus oder um Kachherd: Wir kochen mit Gas.",
+        "Haaptiddi: das Gas ass e sächlechen Nomen, Pluralform die Gase. Et bedeit Gas — souwuel de physikalesche Stoff wéi och de Brennstoff am Haus oder op der Kachmaschinn: Wir kochen mit Gas.",
         "Heefeg Ausdréck: Gas geben (Gas ginn), Gas sparen (Gas spueren). Äerdgas heescht das Erdgas."
       ],
       "examples": [
         {
           "de": "Wir kochen mit Gas.",
-          "lv": "Mir kachen mat Gas."
+          "lv": "Mir kache mat Gas."
         },
         {
           "de": "Das Gas ist teurer geworden.",
@@ -19965,15 +19959,15 @@ const A2_WORDS = [
         },
         {
           "word": "das Benzin",
-          "meaning": "d'Bensin",
-          "example": "Das Benzin ist teuer. – D'Bensin ass deier."
+          "meaning": "de Bensinn",
+          "example": "Das Benzin ist teuer. – De Bensinn ass deier."
         }
       ],
       "tip": [
-        "Doheem gehéiert Gas zum Kachherd an zur Heizung: der Gasherd (de Gaskachherd)."
+        "Doheem gehéiert Gas zur Kachmaschinn an zur Heizung: der Gasherd (d'Gaskachmaschinn)."
       ],
       "important": [
-        "Gas geben am Auto heescht op d'Gaspedal drécken."
+        "Gas geben am Auto heescht op d'Gaspedall drécken."
       ],
       "sectionAccents": {
         "explanation": {
@@ -20072,7 +20066,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Bensin"
+                "Bensinn"
               ]
             }
           }
@@ -20184,7 +20178,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "vis-à-vis • géigeniwwer",
       "explanation": [
-        "Haaptiddi: gegenüber ass eng Präpositioun mam Dativ a bedeit vis-à-vis, géintiwwer: Gegenüber dem Bahnhof gibt es ein Café. Et kann virun oder hannert dem Wuert stoen, mee mat engem Personalpronomen steet et normalerweis dono: mir gegenüber.",
+        "Haaptiddi: gegenüber ass eng Präpositioun mam Dativ a bedeit vis-à-vis, géintiwwer: Gegenüber dem Bahnhof gibt es ein Café. Et kann virun oder hannert dem Wuert stoen, mee mat engem Personalpronome steet et normalerweis dono: mir gegenüber.",
         "Am iwwerdroene Sënn bedeit et géintiwwer engem (Astellung): Er ist mir gegenüber freundlich; oder am Verglach mat: Gegenüber dem Vorjahr ist der Preis gestiegen. Als Adverb: Wir wohnen gegenüber."
       ],
       "examples": [
@@ -20548,7 +20542,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Genau! ass eng ganz heefeg kuerz Äntwert, fir ze soen, datt ee averstanen ass."
+        "Genau! ass eng ganz heefeg kuerz Äntwert, fir ze soen, datt een averstanen ass."
       ],
       "important": [
         "genau kann sech op d'Präzisioun oder op d'Zoustëmmung bezéien — de Kontext weist et."
@@ -20844,8 +20838,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Buttek • Geschäft",
       "explanation": [
-        "Haaptiddi: das Geschäft ass e sächlecht Nomen, Pluralform die Geschäfte. Et bedeit Buttek, Geschäft (Das Geschäft öffnet um neun Uhr) an och Geschäft am Sënn vun Handel, Affär (gute Geschäfte machen).",
-        "Der Laden bedeit bal datselwecht: Buttek. Geschäftlich bedeit fir d'Aarbecht, op Déngschtrees: Er ist geschäftlich unterwegs."
+        "Haaptiddi: das Geschäft ass e sächlechen Nomen, Pluralform die Geschäfte. Et bedeit Buttek, Geschäft (Das Geschäft öffnet um neun Uhr) an och Geschäft am Sënn vun Handel, Affär (gute Geschäfte machen).",
+        "Der Laden bedeit bal dat selwecht: Buttek. Geschäftlich bedeit fir d'Aarbecht, op Déngschtrees: Er ist geschäftlich unterwegs."
       ],
       "examples": [
         {
@@ -20878,8 +20872,8 @@ const A2_WORDS = [
         },
         {
           "word": "das Kaufhaus",
-          "meaning": "d'Kafhaus, de Grand Magasin",
-          "example": "Das Kaufhaus ist groß. – D'Kafhaus ass grouss."
+          "meaning": "d'Geschäftshaus",
+          "example": "Das Kaufhaus ist groß. – D'Geschäftshaus ass grouss."
         }
       ],
       "tip": [
@@ -20990,7 +20984,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Kafhaus"
+                "Geschäftshaus"
               ]
             }
           }
@@ -21082,7 +21076,7 @@ const A2_WORDS = [
       "translation": "gewannen",
       "explanation": [
         "Haaptiddi: gewinnen bedeit gewannen. Formen: gewinnt, gewann, hat gewonnen. Dat, wat ee gewënnt, steet am Akkusativ: das Spiel gewinnen; géint wien — gegen + Akkusativ.",
-        "Et gëtt beim Lotto, am Sport an am iwwerdroene Sënn gebraucht: Zeit gewinnen (Zäit gewannen). D'Géigendeel ass verlieren (verléieren)."
+        "Et gëtt beim Lotto, am Sport an am iwwerdroene Sënn gebraucht: Zeit gewinnen (Zäit gewannen). De Géigendeel ass verlieren (verléieren)."
       ],
       "examples": [
         {
@@ -21115,7 +21109,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Beim Paar gewinnen ↔ verlieren mierk der och d'Participen: gewonnen / verloren."
+        "Beim Puer gewinnen ↔ verlieren mierk der och d'Partizipen: gewonnen / verloren."
       ],
       "important": [
         "Verwiessel gewinnen net mat gewöhnen (sech gewinnen, sech un eppes gewinnen)."
@@ -21256,7 +21250,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "nätzen • schëdden",
       "explanation": [
-        "Haaptiddi: gießen ass e staarkt Verb: gießt, goss, hat gegossen. Et bedeit nätzen (Planzen: Blumen gießen) a schëdden, gießen (eng Flëssegkeet: Wasser ins Glas gießen).",
+        "Haaptiddi: gießen ass e staarkt Verb: gießt, goss, hat gegossen. Et bedeit nätzen (Planzen: Blumen gießen) a schëdden (eng Flëssegkeet: Wasser ins Glas gießen).",
         "Am onperséinleche Saz bedeit es gießt, datt et mat Eemere reent: Es gießt in Strömen. Fir eng Flëssegkeet ze schëdden, seet ee meeschtens schütten; e Gedrénks aschëdden heescht einschenken."
       ],
       "examples": [
@@ -21270,7 +21264,7 @@ const A2_WORDS = [
         },
         {
           "de": "Gieß bitte den Kaffee in die Tasse.",
-          "lv": "Schëdd w.e.g. de Kaffi an d'Taass."
+          "lv": "Schëtt w.e.g. de Kaffi an d'Taass."
         },
         {
           "de": "Es gießt in Strömen.",
@@ -21281,7 +21275,7 @@ const A2_WORDS = [
         {
           "word": "schütten",
           "meaning": "schëdden (méi grouss Quantitéiten)",
-          "example": "Er schüttet Milch in den Topf. – Hie schëtt Mëllech an den Dëppen."
+          "example": "Er schüttet Milch in den Topf. – Hie schëtt Mëllech an d'Dëppen."
         },
         {
           "word": "einschenken",
@@ -21346,7 +21340,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Schëdd"
+                "Schëtt"
               ]
             }
           },
@@ -21409,7 +21403,7 @@ const A2_WORDS = [
   },
   {
     "de": "glatt",
-    "lv": "glat • rutscheg",
+    "lv": "glat • glëtscheg",
     "level": "A2"
   },
   {
@@ -21443,7 +21437,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Gott",
       "explanation": [
-        "Haaptiddi: der Gott ass e männlecht Nomen, Pluralform die Götter. Mat grousse Buschtaf an ouni Artikel ass Gott deen eenzege Gott: Gott sei Dank! Mam Artikel ass der Gott e Gott an ale Reliounen, zum Beispill an de Mythen.",
+        "Haaptiddi: der Gott ass e männlechen Nomen, Pluralform die Götter. Mat groussem Buschtaf an ouni Artikel ass Gott deen eenzege Gott: Gott sei Dank! Mam Artikel ass der Gott e Gott an ale Reliounen, zum Beispill an de Mythen.",
         "Heefeg Ausdréck: Mein Gott! (Mäi Gott!), Gott sei Dank! (Gott sief Dank!). Eng Gëttin ass die Göttin."
       ],
       "examples": [
@@ -21453,7 +21447,7 @@ const A2_WORDS = [
         },
         {
           "de": "Die alten Griechen hatten viele Götter.",
-          "lv": "Déi al Griichen haten vill Gëtter."
+          "lv": "Déi al Griichen hate vill Gëtter."
         },
         {
           "de": "Gott sei Dank, es ist nichts passiert!",
@@ -21480,7 +21474,7 @@ const A2_WORDS = [
         "Deen eenzege Gott, ouni Artikel: Gott; e bestëmmte Gott: der Gott."
       ],
       "important": [
-        "Schreif Gott mat grousse Buschtaf (all Nomen am Däitschen), och an Ausdréck."
+        "Schreif Gott mat groussem Buschtaf (all Nomen am Däitschen), och an Ausdréck."
       ],
       "sectionAccents": {
         "explanation": {
@@ -21618,7 +21612,7 @@ const A2_WORDS = [
     "de": "Grießbrei",
     "de_article": "der",
     "de_plural": "die Grießbreie",
-    "lv": "Grisspap",
+    "lv": "Bräi aus Schmull",
     "level": "A2"
   },
   {
@@ -21639,7 +21633,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Grond",
       "explanation": [
-        "Haaptiddi: der Grund ass e männlecht Nomen, Pluralform die Gründe. Et bedeit Grond, Ursaach: Was ist der Grund für die Verspätung? Dacks: aus diesem Grund (aus dësem Grond), keinen Grund haben.",
+        "Haaptiddi: der Grund ass e männlechen Nomen, Pluralform die Gründe. Et bedeit Grond, Ursaach: Was ist der Grund für die Verspätung? Dacks: aus diesem Grund (aus dësem Grond), keinen Grund haben.",
         "Et bedeit och Buedem, Terrain: Grund und Boden. Den Ausdrock im Grunde (genommen) heescht am Fong."
       ],
       "examples": [
@@ -21673,7 +21667,7 @@ const A2_WORDS = [
         },
         {
           "word": "der Anlass",
-          "meaning": "den Uloss, de Grond",
+          "meaning": "den Ulass, de Grond",
           "example": "Das ist kein Anlass zur Sorge. – Dat ass kee Grond fir sech Suergen ze maachen."
         }
       ],
@@ -21835,14 +21829,14 @@ const A2_WORDS = [
     "de": "Gürtel",
     "de_article": "der",
     "de_plural": "die Gürtel",
-    "lv": "Rimm • Gürtel",
+    "lv": "Rimm • Ceinture",
     "level": "A2"
   },
   {
     "de": "Gutschein",
     "de_article": "der",
     "de_plural": "die Gutscheine",
-    "lv": "Bong • Gutschäin",
+    "lv": "Bong",
     "level": "A2"
   },
   {
@@ -21862,20 +21856,20 @@ const A2_WORDS = [
     "de": "Haarschnitt",
     "de_article": "der",
     "de_plural": "die Haarschnitte",
-    "lv": "Hoerschnëtt • Frisur",
+    "lv": "Coupe • Frisur",
     "level": "A2"
   },
   {
     "de": "Haarspange",
     "de_article": "die",
     "de_plural": "die Haarspangen",
-    "lv": "Hoerspang • Barrette",
+    "lv": "Spang",
     "level": "A2"
   },
   {
     "de": "Hackfleisch",
     "de_article": "das",
-    "lv": "Hackfleesch",
+    "lv": "Gehacktes",
     "level": "A2"
   },
   {
@@ -21902,14 +21896,14 @@ const A2_WORDS = [
     "de": "Hähnchen",
     "de_article": "das",
     "de_plural": "die Hähnchen",
-    "lv": "Poulet • Hénchen",
+    "lv": "Poulet",
     "level": "A2"
   },
   {
     "de": "Halbfinale",
     "de_article": "das",
     "de_plural": "die Halbfinale",
-    "lv": "Hallefinall",
+    "lv": "Halleffinall",
     "level": "A2"
   },
   {
@@ -21930,12 +21924,12 @@ const A2_WORDS = [
     "de": "Hallenbad",
     "de_article": "das",
     "de_plural": "die Hallenbäder",
-    "lv": "Schwämm • Hallebad",
+    "lv": "Schwämm",
     "level": "A2"
   },
   {
     "de": "halt!",
-    "lv": "halt • stop",
+    "lv": "halt • stopp",
     "level": "A2"
   },
   {
@@ -21982,8 +21976,8 @@ const A2_WORDS = [
       "translation": "hänken",
       "explanation": [
         "Haaptiddi: hängen sinn zwee verschidde Verben. Dat intransitiivt hängen bedeit hänken (eppes ass opgehaangen, z. B. e Bild un der Mauer), dat transitiivt hängen bedeit ophänken (ech hänken eppes op).",
-        "Intransitiv: hängen, hing, hat gehangen (am Süde vun Däitschland dacks ist gehangen). Fro Wo? an Dativ: Das Bild hängt an der Wand. Transitiv ass regelméisseg: hängen, hängte, hat gehängt. Fro Wohin? an Akkusativ: Ich hänge das Bild an die Wand.",
-        "Anescht wéi beim Paar liegen / legen ënnerscheet ee hei Zoustand an Handlung net um Infinitiv, mee un de Formen an um Fall."
+        "Intransitiv: hängen, hing, hat gehangen (am Süde vun Däitschland dacks ist gehangen). Fro Wo? an Dativ: Das Bild hängt an der Wand. Transitiv ass reegelméisseg: hängen, hängte, hat gehängt. Fro Wohin? an Akkusativ: Ich hänge das Bild an die Wand.",
+        "Anescht wéi beim Puer liegen / legen ënnerscheet een hei Zoustand an Handlung net um Infinitiv, mee un de Formen an um Fall."
       ],
       "examples": [
         {
@@ -21992,7 +21986,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich hänge die Jacke an den Haken.",
-          "lv": "Ech hänken d'Jackett un den Haken."
+          "lv": "Ech hänken d'Jackett un den Hoken."
         },
         {
           "de": "Die Lampe hängt über dem Tisch.",
@@ -22000,7 +21994,7 @@ const A2_WORDS = [
         },
         {
           "de": "Sie hat die Wäsche auf die Leine gehängt.",
-          "lv": "Si huet d'Wäsch op d'Lengen opgehaangen."
+          "lv": "Si huet d'Wäsch op d'Wäschléngt opgehaangen."
         },
         {
           "de": "Der Schlüssel hing an einem Nagel.",
@@ -22020,7 +22014,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Kuck, ob et Wo? (Zoustand, Dativ) oder Wohin? (Richtung, Akkusativ) ass; dat seet dir och, wéi ee vun deenen zwee hängen s de brauchs.",
+        "Kuck, ob et Wo? (Zoustand, Dativ) oder Wohin? (Richtung, Akkusativ) ass; dat seet dir och, wéi eent vun deenen zwee hängen s de brauchs.",
         "Léier d'Forme separat: hing – gehangen (hänken) an hängte – gehängt (ophänken)."
       ],
       "important": [
@@ -22177,9 +22171,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "haart • schwéier",
       "explanation": [
-        "Haaptiddi: hart ass en Adjektiv. Déi éischt Bedeitung ass haart (en haarde Steen, haart Brout), déi zweet, iwwerdroen Bedeitung ass schwéier (eng schwéier Zäit, schwéier Aarbecht) oder streng, rau.",
-        "Steigerung: hart, härter, am härtesten (mat Umlaut). Virun engem Nomen mat Endung: ein hartes Brot, eine harte Zeit. Als Adverb: hart arbeiten (schwéier schaffen).",
-        "D'Géigendeel bei Materialien ass weich (mëll); bei enger schwéierer Aufgab ass d'Géigendeel leicht."
+        "Haaptiddi: hart ass en Adjektiv. Déi éischt Bedeitung ass haart (en haarde Steen, haart Brout), déi zweet, iwwerdroe Bedeitung ass schwéier (eng schwéier Zäit, schwéier Aarbecht) oder streng, rau.",
+        "Steigerung: hart, härter, am härtesten (mat Ëmlaut). Virun engem Nome mat Endung: ein hartes Brot, eine harte Zeit. Als Adverb: hart arbeiten (schwéier schaffen).",
+        "De Géigendeel bei Materialien ass weich (mëll); bei enger schwéierer Aufgab ass de Géigendeel leicht."
       ],
       "examples": [
         {
@@ -22222,11 +22216,11 @@ const A2_WORDS = [
       ],
       "tip": [
         "Wann et ëm e Material geet, denk un haart; wann et ëm Zäit, Aarbecht oder eng Decisioun geet, denk un schwéier oder streng.",
-        "Bei der Steigerung kënnt en Umlaut derbäi: hart – härter."
+        "Bei der Steigerung kënnt en Ëmlaut derbäi: hart – härter."
       ],
       "important": [
         "Fir eng schwéier Aufgab seet ee meeschtens schwer: eine schwere Aufgabe.",
-        "Englesch hard an däitsch hart sinn verwandt, mee däitsch hart bedeit haart oder streng, net ëmmer schwéier."
+        "Englesch hard an däitsch hart si verwandt, mee däitsch hart bedeit haart oder streng, net ëmmer schwéier."
       ],
       "sectionAccents": {
         "explanation": {
@@ -22440,7 +22434,7 @@ const A2_WORDS = [
     "de": "Heidelbeere",
     "de_article": "die",
     "de_plural": "die Heidelbeeren",
-    "lv": "Molbier • Bloubier",
+    "lv": "Molbier",
     "level": "A2"
   },
   {
@@ -22486,7 +22480,7 @@ const A2_WORDS = [
     "de": "Herd",
     "de_article": "der",
     "de_plural": "die Herde",
-    "lv": "Kachmaschinn • Häerd",
+    "lv": "Kachmaschinn",
     "level": "A2"
   },
   {
@@ -22549,7 +22543,7 @@ const A2_WORDS = [
     "de": "Himbeere",
     "de_article": "die",
     "de_plural": "die Himbeeren",
-    "lv": "Hambier",
+    "lv": "Hammbier",
     "level": "A2"
   },
   {
@@ -22580,7 +22574,7 @@ const A2_WORDS = [
   },
   {
     "de": "hinfallen",
-    "lv": "hifalen • ëmfalen",
+    "lv": "falen • ëmfalen",
     "level": "A2"
   },
   {
@@ -22652,7 +22646,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Holz",
       "explanation": [
-        "Haaptiddi: das Holz ass e sächlecht Nomen a bedeit Holz als Material an och Brennholz. Et ass kee liewege Bam (dat ass der Baum).",
+        "Haaptiddi: das Holz ass e sächlechen Nomen a bedeit Holz als Material an och Brennholz. Et ass kee liewege Bam (dat ass der Baum).",
         "D'Pluralform die Hölzer bedeit meeschtens Holzaarten oder Stécker Holz als Material; am Alldag brauch ee meeschtens de Singular: Holz kaufen, Holz hacken. Präpositioun: aus Holz (aus Holz), ein Tisch aus Holz.",
         "Bei der Wuertbildung: das Brennholz (Brennholz), das Feuerholz, der Holztisch, die Holztür."
       ],
@@ -22692,7 +22686,7 @@ const A2_WORDS = [
       ],
       "tip": [
         "Mierk der aus Holz = aus Holz an Holz hacken = Holz hacken.",
-        "Wann s de Holz fir ze brennen mengs, seet ee meeschtens Brennholz."
+        "Wann s de Holz fir ze brenne mengs, seet ee meeschtens Brennholz."
       ],
       "important": [
         "Das Holz ass sächlech: das Holz, die Hölzer.",
@@ -22858,7 +22852,7 @@ const A2_WORDS = [
     "de": "Hosenträger",
     "de_article": "die",
     "de_plural": "die Hosenträger",
-    "lv": "Bretellen",
+    "lv": "Brëtellen",
     "level": "A2"
   },
   {
@@ -22921,7 +22915,7 @@ const A2_WORDS = [
   },
   {
     "de": "hungern",
-    "lv": "hongeren",
+    "lv": "Honger leiden",
     "level": "A2"
   },
   {
@@ -22939,7 +22933,7 @@ const A2_WORDS = [
     "de": "Hütte",
     "de_article": "die",
     "de_plural": "die Hütten",
-    "lv": "Hütt",
+    "lv": "Häip",
     "level": "A2"
   },
   {
@@ -22960,7 +22954,7 @@ const A2_WORDS = [
     "de": "Imbiss",
     "de_article": "der",
     "de_plural": "die Imbisse",
-    "lv": "Snack • Imbiss",
+    "lv": "Snack",
     "level": "A2"
   },
   {
@@ -22984,7 +22978,7 @@ const A2_WORDS = [
       "examples": [
         {
           "de": "Du lernst Deutsch, indem du jeden Tag übst.",
-          "lv": "Du léiers Däitsch, andeems du all Dag übs."
+          "lv": "Du léiers Däitsch, andeems du all Dag üübs."
         },
         {
           "de": "Er spart Geld, indem er weniger kauft.",
@@ -23012,11 +23006,11 @@ const A2_WORDS = [
         {
           "word": "dadurch, dass",
           "meaning": "doduerch, datt",
-          "example": "Er gewinnt dadurch, dass er übt. – Hie gewënnt doduerch, datt hien übt."
+          "example": "Er gewinnt dadurch, dass er übt. – Hie gewënnt doduerch, datt hien üübt."
         }
       ],
       "tip": [
-        "Denk: indem = andeems / doduerch, datt — d'Konstruktioun ass am Lëtzebuergeschen bal déiselwecht.",
+        "Denk: indem = andeems / doduerch, datt — d'Konstruktioun ass am Lëtzebuergesche bal déi selwecht.",
         "Kuck, ob s de d'Fro Wie? (wéi?) stelle kanns — da brauch s de indem."
       ],
       "important": [
@@ -23267,7 +23261,7 @@ const A2_WORDS = [
     "de": "Jackett",
     "de_article": "das",
     "de_plural": "die Jacketts",
-    "lv": "Jackett • Veste",
+    "lv": "Paltong • Jackett",
     "level": "A2"
   },
   {
@@ -23335,7 +23329,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Verwiessel je net mat jede (all, jiddereen) a mat ja (jo).",
-        "No je ouni Zuelwuert steet d'Nomen am Singular: je Stück, je Person."
+        "No je ouni Zuelwuert steet den Nomen am Singular: je Stück, je Person."
       ],
       "sectionAccents": {
         "explanation": {
@@ -23485,7 +23479,7 @@ const A2_WORDS = [
   },
   {
     "de": "jener",
-    "lv": "dee • deen do",
+    "lv": "deen • deen do",
     "level": "A2"
   },
   {
@@ -23520,7 +23514,7 @@ const A2_WORDS = [
     "de": "Joghurt / Jogurt",
     "de_article": "der",
     "de_plural": "die Joghurts / Jogurts",
-    "lv": "Yoghurt",
+    "lv": "Jugurt",
     "level": "A2"
   },
   {
@@ -23582,8 +23576,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Café",
       "explanation": [
-        "Haaptiddi: das Kaffeehaus ass e sächlecht Nomen a bedeit Café, e traditionellt Kaffishaus, wou ee bei engem Kaffi an enger Zeitung sëtzt. Et ass besonnesch typesch fir Éisträich a Wien.",
-        "D'Pluralform ass die Kaffeehäuser. D'Wuert besteet aus Kaffee an Haus; am Alldag seet ee och dacks das Café.",
+        "Haaptiddi: das Kaffeehaus ass e sächlechen Nomen a bedeit Café, en traditionellt Kaffishaus, wou ee bei engem Kaffi an enger Zeitung sëtzt. Et ass besonnesch typesch fir Éisträich a Wien.",
+        "D'Pluralform ass die Kaffeehäuser. D'Wuert besteet aus Kaffee an Haus; am Alldag seet een och dacks das Café.",
         "Am klassesche Kaffeehaus sëtzen d'Leit laang, liesen a drénke Kaffi mat engem Glas Waasser; et ass vill méi wéi eng séier Kaffisbar."
       ],
       "examples": [
@@ -23617,12 +23611,12 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "D'Wuert Kaffeehaus ass typesch fir Éisterräich (Wien); an Däitschland seet een vill méi dacks das Café.",
+        "D'Wuert Kaffeehaus ass typesch fir Éisträich (Wien); an Däitschland seet ee vill méi dacks das Café.",
         "Mierk der d'Grondwierder Kaffee (Kaffi) + das Haus (Haus)."
       ],
       "important": [
-        "Das Kaffeehaus ass sächlech: das Kaffeehaus, die Kaffeehäuser. Opgepasst: am Däitschen ass och das Café sächlech, op Lëtzebuergesch seet ee awer de Café.",
-        "D'Wuert Kaffeehaus kléngt traditionell; fir e modernen Café seet ee meeschtens Café."
+        "Das Kaffeehaus ass sächlech: das Kaffeehaus, die Kaffeehäuser. Opgepasst: am Däitschen ass och das Café sächlech, op Lëtzebuergesch seet een awer de Café.",
+        "D'Wuert Kaffeehaus kléngt traditionell; fir e moderne Café seet ee meeschtens Café."
       ],
       "sectionAccents": {
         "explanation": {
@@ -23759,7 +23753,7 @@ const A2_WORDS = [
     "de": "Kaffeekanne",
     "de_article": "die",
     "de_plural": "die Kaffeekannen",
-    "lv": "Kaffiskan",
+    "lv": "Kaffiskrou",
     "level": "A2"
   },
   {
@@ -23826,8 +23820,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Kamp",
       "explanation": [
-        "Haaptiddi: der Kamm ass e männlecht Nomen. Et bedeit e Kamp fir d'Hoer, mee och de Kamp vun engem Hunn (der Hahnenkamm) an e Biergkamp.",
-        "D'Pluralform ass die Kämme (mat Umlaut). D'Verb ass kämmen (kämmen): Ich kämme mir die Haare.",
+        "Haaptiddi: der Kamm ass e männlechen Nomen. Et bedeit e Kamp fir d'Hoer, mee och de Kamp vun engem Hunn (der Hahnenkamm) an e Biergkamp.",
+        "D'Pluralform ass die Kämme (mat Ëmlaut). D'Verb ass kämmen (kämmen): Ich kämme mir die Haare.",
         "Am Alldag ass déi wichtegst Bedeitung de Kamp: ein Kamm aus Plastik, ein Kamm für lange Haare."
       ],
       "examples": [
@@ -23849,7 +23843,7 @@ const A2_WORDS = [
         },
         {
           "de": "In der Tasche sind zwei Kämme.",
-          "lv": "An der Täsch sinn zwee Kämp."
+          "lv": "An der Täsch sinn zwee Kämm."
         }
       ],
       "comparison": [
@@ -23860,17 +23854,17 @@ const A2_WORDS = [
         },
         {
           "word": "der Rechen",
-          "meaning": "de Recher",
-          "example": "Der Rechen steht im Garten. – De Recher steet am Gaart."
+          "meaning": "de Reech",
+          "example": "Der Rechen steht im Garten. – De Reech steet am Gaart."
         }
       ],
       "tip": [
-        "Léier d'Paar der Kamm – die Kämme an d'Verb kämmen.",
+        "Léier d'Puer der Kamm – die Kämme an d'Verb kämmen.",
         "No dobäi ass die Bürste (Biischt), déi ee fir d'Hoer brauch, mee dat ass kee Kamp."
       ],
       "important": [
         "Der Kamm ass männlech: der Kamm, net die Kamm.",
-        "Eng Pluralform ouni Umlaut ass falsch: die Kämme."
+        "Eng Pluralform ouni Ëmlaut ass falsch: die Kämme."
       ],
       "sectionAccents": {
         "explanation": {
@@ -23944,7 +23938,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kämp"
+                "Kämm"
               ]
             }
           }
@@ -23970,7 +23964,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Recher"
+                "Reech"
               ]
             }
           }
@@ -24109,7 +24103,7 @@ const A2_WORDS = [
     "de": "Käsekuchen",
     "de_article": "der",
     "de_plural": "die Käsekuchen",
-    "lv": "Kéiskuch",
+    "lv": "Kéistaart",
     "level": "A2"
   },
   {
@@ -24156,7 +24150,7 @@ const A2_WORDS = [
   },
   {
     "de": "kauen",
-    "lv": "käien",
+    "lv": "knaen",
     "level": "A2"
   },
   {
@@ -24177,14 +24171,14 @@ const A2_WORDS = [
     "de": "Kaufhaus",
     "de_article": "das",
     "de_plural": "die Kaufhäuser",
-    "lv": "Kafhaus",
+    "lv": "Geschäftshaus",
     "level": "A2"
   },
   {
     "de": "Kaugummi",
     "de_article": "der",
     "de_plural": "die Kaugummis",
-    "lv": "Kaugummi",
+    "lv": "Knätschgummi",
     "level": "A2"
   },
   {
@@ -24197,7 +24191,7 @@ const A2_WORDS = [
       "translation": "kaum",
       "explanation": [
         "Haaptiddi: kaum ass en Adverb, dat weist, datt et eppes bal net gëtt oder datt eppes grad nach geklappt huet. Mat negativer Bedeitung: bal guer net, kaum (Ich habe kaum Zeit); mat Zäitbedeitung: grad eréischt, soubal (Kaum war er weg, da …).",
-        "Kaum huet d'Negatioun schonn an sech, dofir gëtt et normalerweis net mat nicht zesumme gebraucht. Et steet virum Wuert, dat et aschränkt: kaum Zeit, kaum verstehen, kaum möglich.",
+        "Kaum huet d'Negatioun schonn a sech, dofir gëtt et normalerweis net mat nicht zesumme gebraucht. Et steet virum Wuert, dat et aschränkt: kaum Zeit, kaum verstehen, kaum möglich.",
         "Am Saz Kaum war er weg, da … fänkt kaum eng Zäitbeschreiwung un: soubal hie fort war, …; esou e Saz geet dacks mat da oder als weider."
       ],
       "examples": [
@@ -24244,7 +24238,7 @@ const A2_WORDS = [
         "Kaum ass nach méi staark wéi wenig: kaum Zeit heescht bal guer keng Zäit."
       ],
       "important": [
-        "Kaum huet d'Negatioun schonn an sech, dofir gëtt et normalerweis net mat nicht gebraucht: Ich habe kaum Zeit, net kaum nicht.",
+        "Kaum huet d'Negatioun schonn a sech, dofir gëtt et normalerweis net mat nicht gebraucht: Ich habe kaum Zeit, net kaum nicht.",
         "Verwiessel et net mat kein (keen): Ich habe keine Zeit heescht, datt et iwwerhaapt keng Zäit gëtt."
       ],
       "sectionAccents": {
@@ -24410,9 +24404,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Keller",
       "explanation": [
-        "Haaptiddi: der Keller ass e männlecht Nomen a bedeit Keller, dat heescht de Stack ënner der Äerd an engem Haus, wou ee Saachen, Gedrénks an Iesse lagert.",
+        "Haaptiddi: der Keller ass e männlechen Nomen a bedeit Keller, dat heescht de Stack ënner der Äerd an engem Haus, wou ee Saachen, Gedrénks an Iesse lagert.",
         "D'Pluralform ass d'selwecht wéi de Singular: die Keller (ouni Endung). D'Plaz gëtt mat in + Dativ uginn (im Keller), d'Richtung mat in + Akkusativ (in den Keller gehen).",
-        "Am Haus déngt de Keller dacks als Lager oder Wäschkummer; e Wäikeller ass der Weinkeller."
+        "Am Haus déngt de Keller dacks als Lager oder Wäschkichen; e Wäikeller ass der Weinkeller."
       ],
       "examples": [
         {
@@ -24429,7 +24423,7 @@ const A2_WORDS = [
         },
         {
           "de": "Im Keller gibt es einen Waschraum.",
-          "lv": "Am Keller ass eng Wäschkummer."
+          "lv": "Am Keller ass eng Wäschkichen."
         },
         {
           "de": "Sie lagern den Wein im Keller.",
@@ -24590,44 +24584,44 @@ const A2_WORDS = [
     "de": "Kellner",
     "de_article": "der",
     "de_plural": "die Kellner",
-    "lv": "Kelner",
+    "lv": "Garçon • Serveur",
     "level": "A2",
     "study": {
       "id": "a2-kellner",
       "layout": "standardStudy",
-      "translation": "Kelner",
+      "translation": "Garçon • Serveur",
       "explanation": [
-        "Haaptiddi: der Kellner ass e männlecht Nomen a bedeit Kelner, deen am Restaurant oder am Café d'Iessen an d'Gedrénks bréngt. Eng Fra ass die Kellnerin.",
+        "Haaptiddi: der Kellner ass e männlechen Nomen a bedeit Serveur, deen am Restaurant oder am Café d'Iessen an d'Gedrénks bréngt. Eng Fra ass die Kellnerin.",
         "Pluralform: die Kellner (Männer) an die Kellnerinnen (Fraen). Deklinatioun: der Kellner, den Kellner, dem Kellner, des Kellners.",
-        "Fir e Kelner unzeschwätzen, seet ee am beschten „Entschuldigung!“; d'Uried Herr Ober! gëllt haut als almoudesch."
+        "Fir e Serveur unzeschwätzen, seet een am beschten „Entschuldigung!“; d'Uried Herr Ober! gëllt haut als almoudesch."
       ],
       "examples": [
         {
           "de": "Der Kellner bringt die Speisekarte.",
-          "lv": "De Kelner bréngt d'Kaart."
+          "lv": "De Serveur bréngt d'Kaart."
         },
         {
           "de": "Ich rufe den Kellner und bestelle Tee.",
-          "lv": "Ech ruffen de Kelner a bestellen en Téi."
+          "lv": "Ech ruffen de Serveur a bestellen en Téi."
         },
         {
           "de": "Die Kellnerin ist sehr freundlich.",
-          "lv": "D'Kelnerin ass ganz frëndlech."
+          "lv": "D'Serveuse ass ganz frëndlech."
         },
         {
           "de": "Wir danken dem Kellner für den guten Service.",
-          "lv": "Mir soen dem Kelner Merci fir de gudde Service."
+          "lv": "Mir soen dem Serveur Merci fir de gudde Service."
         },
         {
           "de": "In diesem Lokal arbeiten drei Kellner.",
-          "lv": "An dësem Lokal schaffen dräi Kelneren."
+          "lv": "An dësem Lokal schaffen dräi Serveuren."
         }
       ],
       "comparison": [
         {
           "word": "die Bedienung",
-          "meaning": "d'Bedienung, de Service",
-          "example": "Die Bedienung kommt gleich. – D'Bedienung kënnt direkt."
+          "meaning": "de Service, de Serveur",
+          "example": "Die Bedienung kommt gleich. – De Serveur kënnt direkt."
         },
         {
           "word": "der Koch",
@@ -24636,7 +24630,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Fir e Mann seet ee der Kellner, fir eng Fra die Kellnerin; am Plural gesäit ee kloer, ob et Männer oder Frae sinn.",
+        "Fir e Mann seet een der Kellner, fir eng Fra die Kellnerin; am Plural gesäit ee kloer, ob et Männer oder Frae sinn.",
         "Um Dësch so, wat s de wëlls: Ich möchte bitte … ; beim Bezuelen: Zahlen, bitte!"
       ],
       "important": [
@@ -24652,7 +24646,7 @@ const A2_WORDS = [
             "Kellnerinnen"
           ],
           "purple": [
-            "Kelner"
+            "Serveur"
           ]
         },
         "examples": [
@@ -24664,7 +24658,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kelner"
+                "Serveur"
               ]
             }
           },
@@ -24676,7 +24670,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kelner"
+                "Serveur"
               ]
             }
           },
@@ -24688,7 +24682,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kelnerin"
+                "Serveuse"
               ]
             }
           },
@@ -24700,7 +24694,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kelner"
+                "Serveur"
               ]
             }
           },
@@ -24712,7 +24706,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kelneren"
+                "Serveuren"
               ]
             }
           }
@@ -24726,7 +24720,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Bedienung"
+                "Serveur"
               ]
             }
           },
@@ -24780,7 +24774,7 @@ const A2_WORDS = [
       "translation": "kennen",
       "explanation": [
         "Haaptiddi: kennen bedeit kennen – mat enger Persoun, enger Plaz oder enger Saach vertraut sinn. Et beschreift, datt ee bekannt ass, net d'Wëssen iwwer e Fakt.",
-        "Formen: kennt, kannte, hat gekannt. Onreegelméissegt (gemëschte) Verb mat Vokalwiessel e – a: kennen – kannte. No kennen kënnt den Akkusativ: Ich kenne ihn.",
+        "Formen: kennt, kannte, hat gekannt. Onreegelméissegt (gemëscht) Verb mat Vokalwiessel e – a: kennen – kannte. No kennen kënnt den Akkusativ: Ich kenne ihn.",
         "E Fakt oder eng Informatioun wëssen dréckt ee mat wissen aus, besonnesch virun dass, ob oder engem Frowuert: Ich weiß, wann er kommt."
       ],
       "examples": [
@@ -24798,7 +24792,7 @@ const A2_WORDS = [
         },
         {
           "de": "Kennst du ein gutes Restaurant in der Nähe?",
-          "lv": "Kenns du e gutt Restaurant hei no?"
+          "lv": "Kenns du e gudde Restaurant hei no?"
         },
         {
           "de": "Er kannte die Stadt nicht.",
@@ -24823,7 +24817,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Kennen ass mat engem dass-Saz net méiglech: et heescht net Ich kenne, dass …; et muss Ich weiß, dass … sinn.",
-        "Kenneléieren heescht kennenlernen: Ich lerne ihn kennen, an dat ass trennbar."
+        "Kenne léieren heescht kennenlernen: Ich lerne ihn kennen, an dat ass trennbar."
       ],
       "sectionAccents": {
         "explanation": {
@@ -25006,7 +25000,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Mam Akkusativ gëtt wissen mat Pronomen oder mat Wierder fir Informatioun (die Antwort, den Weg) gebraucht: Ich weiß das, Ich weiß es; eng Persoun ka mat wissen net gemengt sinn.",
-        "Fir e Kënnen brauch ee können: Ich kann schwimmen, net Ich weiß schwimmen."
+        "Fir e Kënne brauch ee können: Ich kann schwimmen, net Ich weiß schwimmen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -25146,7 +25140,7 @@ const A2_WORDS = [
   },
   {
     "de": "kennenlernen",
-    "lv": "kennenléieren",
+    "lv": "kenne léieren",
     "level": "A2"
   },
   {
@@ -25195,7 +25189,7 @@ const A2_WORDS = [
         {
           "word": "der Typ",
           "meaning": "den Typ",
-          "example": "Der Typ ist ziemlich cool. – Deen Typ ass zimlech cool."
+          "example": "Der Typ ist ziemlich cool. – Deen Typ ass zimmlech cool."
         },
         {
           "word": "der Junge",
@@ -25205,7 +25199,7 @@ const A2_WORDS = [
       ],
       "tip": [
         "Um Adjektiv gesäis de direkt den Toun: nett, super, toll si positiv; übel, komisch si negativ oder neutral.",
-        "Ënner Frënn kléngt et natierlech, zu engem Friemen seet ee sou eppes net."
+        "Ënner Frënn kléngt et natierlech, zu engem Frieme seet ee sou eppes net."
       ],
       "important": [
         "Der Kerl ass e Wuert aus der Ëmgangssprooch; an enger offizieller Situatioun seet ee meeschtens der Mann oder der Herr.",
@@ -25369,14 +25363,14 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Käerz",
       "explanation": [
-        "Haaptiddi: die Kerze ass e weiblecht Nomen a bedeit Käerz, déi ee brennt fir Liicht, bei Fester oder fir d'Stëmmung.",
-        "D'Pluralform ass die Kerzen. Heefeg Verbindungen: eine Kerze anzünden (eng Käerz unzünden), eine Kerze ausblasen (eng Käerz ausblosen), die Kerzen am Geburtstagskuchen (d'Käerzen um Gebuertsdagskuch).",
+        "Haaptiddi: die Kerze ass e weiblechen Nomen a bedeit Käerz, déi ee brennt fir Liicht, bei Fester oder fir d'Stëmmung.",
+        "D'Pluralform ass die Kerzen. Heefeg Verbindungen: eine Kerze anzünden (eng Käerz ufänken), eine Kerze ausblasen (eng Käerz ausblosen), die Kerzen am Geburtstagskuchen (d'Käerzen um Gebuertsdagskuch).",
         "Komposita: die Geburtstagskerze, die Weihnachtskerze, der Kerzenständer (Käerzestänner)."
       ],
       "examples": [
         {
           "de": "Sie zündet eine Kerze an.",
-          "lv": "Si zënt eng Käerz un."
+          "lv": "Si fänkt eng Käerz un."
         },
         {
           "de": "Auf dem Tisch brennt eine Kerze.",
@@ -25398,8 +25392,8 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "die Lampe",
-          "meaning": "d'Lamp",
-          "example": "Die Lampe steht neben dem Bett. – D'Lamp steet nieft dem Bett."
+          "meaning": "d'Luucht",
+          "example": "Die Lampe steht neben dem Bett. – D'Luucht steet nieft dem Bett."
         },
         {
           "word": "das Licht",
@@ -25408,7 +25402,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Léier d'Verben zesummen: anzünden (unzünden), brennen (brennen), ausblasen (ausblosen), löschen (läschen).",
+        "Léier d'Verben zesummen: anzünden (ufänken), brennen (brennen), ausblasen (ausblosen), löschen (läschen).",
         "Virun Chrëschtdag héiers de dacks die Kerzen, der Adventskranz."
       ],
       "important": [
@@ -25499,7 +25493,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Lamp"
+                "Luucht"
               ]
             }
           },
@@ -25555,14 +25549,14 @@ const A2_WORDS = [
     "de": "Keyboard",
     "de_article": "das",
     "de_plural": "die Keyboards",
-    "lv": "Tastatur",
+    "lv": "Keyboard • Tastatur",
     "level": "A2",
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "Tastatur",
+      "translation": "Keyboard • Tastatur",
       "explanation": [
-        "Haaptiddi: das Keyboard ass e Wuert aus dem Engleschen. Am Däitschen bedeit et meeschtens en elektroneschen Tasteninstrument, eng Aart elektronescht Piano, mee heiansdo och d'Tastatur vum Computer (ënner engleschem Afloss).",
+        "Haaptiddi: das Keyboard ass e Wuert aus dem Engleschen. Am Däitschen bedeit et meeschtens en elektronescht Tasteninstrument, eng Aart elektronescht Piano, mee heiansdo och d'Tastatur vum Computer (ënner engleschem Afloss).",
         "D'Pluralform ass die Keyboards. D'Wuert ass sächlech. E Museker spillt Keyboard: Er spielt Keyboard.",
         "Fir d'Tastatur vum Computer seet ee meeschtens die Tastatur (weiblech), an dat ass am Alldag an am Büro dat méi kloer Wuert."
       ],
@@ -25573,11 +25567,11 @@ const A2_WORDS = [
         },
         {
           "de": "Das Keyboard hat 61 Tasten.",
-          "lv": "D'Keyboard huet 61 Tasten."
+          "lv": "De Keyboard huet 61 Tasten."
         },
         {
           "de": "Sie hat sich ein neues Keyboard gekauft.",
-          "lv": "Si huet sech en neit Keyboard kaaft."
+          "lv": "Si huet sech en neie Keyboard kaaft."
         },
         {
           "de": "Die Keyboards stehen auf der Bühne.",
@@ -25598,7 +25592,7 @@ const A2_WORDS = [
       ],
       "tip": [
         "Wann am Saz spielen, spielt oder Band steet, ass Keyboard warscheinlech en Instrument.",
-        "Am Büro an doheem seet ee die Tastatur: Die Tastatur ist kaputt."
+        "Am Büro an doheem seet een die Tastatur: Die Tastatur ist kaputt."
       ],
       "important": [
         "E Computer huet normalerweis die Tastatur, net das Keyboard.",
@@ -25737,7 +25731,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Kannerdokter",
       "explanation": [
-        "Haaptiddi: der Kinderarzt ass e männlecht Nomen a bedeit Kannerdokter, e Spezialist, dee Puppelcher, Kanner a Jugendlecher behandelt. Eng Fra ass die Kinderärztin.",
+        "Haaptiddi: der Kinderarzt ass e männlechen Nomen a bedeit Kannerdokter, e Spezialist, dee Puppelcher, Kanner a Jugendlecher behandelt. Eng Fra ass die Kinderärztin.",
         "Pluralform: die Kinderärzte (Männer) an die Kinderärztinnen (Fraen). D'Wuert besteet aus das Kind an der Arzt. E méi formellt Wuert ass der Pädiater.",
         "Am Däitsche seet ee meeschtens: zum Kinderarzt gehen (bei de Kannerdokter goen), beim Kinderarzt sein (beim Kannerdokter sinn)."
       ],
@@ -25772,7 +25766,7 @@ const A2_WORDS = [
         {
           "word": "der Hausarzt",
           "meaning": "den Hausdokter",
-          "example": "Mein Hausarzt ist nett. – Mäin Hausdokter ass nett."
+          "example": "Mein Hausarzt ist nett. – Mäin Hausdokter ass léif."
         }
       ],
       "tip": [
@@ -25781,7 +25775,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Kinderarzt gëtt zesumme geschriwwen: Kinder + Arzt.",
-        "Kinderärzte kritt am Plural en Umlaut Ä."
+        "Kinderärzte kritt am Plural en Ëmlaut Ä."
       ],
       "sectionAccents": {
         "explanation": {
@@ -25927,7 +25921,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Kannersendung",
       "explanation": [
-        "Haaptiddi: der Kinderfunk ass e männlecht Nomen a bedeit Kannersendung um Radio, also e Programm oder eng Emissioun fir Kanner am Radio.",
+        "Haaptiddi: der Kinderfunk ass e männlechen Nomen a bedeit Kannersendung um Radio, also e Programm oder eng Emissioun fir Kanner am Radio.",
         "D'Wuert begéint ee meeschtens an der Geschicht vum Radio an a Medien; haut gëtt et seele gebraucht, am Alldag seet ee léiwer eine Kindersendung oder ein Hörspiel für Kinder. De Plural gëtt bal net gebraucht.",
         "Et besteet aus Kinder (Kanner) an der Funk (Radio, Funk)."
       ],
@@ -26100,33 +26094,33 @@ const A2_WORDS = [
     "de": "Kinderwagen",
     "de_article": "der",
     "de_plural": "die Kinderwagen",
-    "lv": "Kannerwon",
+    "lv": "Kannerkutsch",
     "level": "A2",
     "study": {
       "id": "a2-kinderwagen",
       "layout": "standardStudy",
-      "translation": "Kannerwon",
+      "translation": "Kannerkutsch",
       "explanation": [
-        "Haaptiddi: der Kinderwagen ass e männlecht Nomen a bedeit Kannerwon, de Won, mat deem ee Puppelcher spadséiere féiert. Am Däitschen an am Lëtzebuergeschen ass et e Singular: ein Kinderwagen — e Kannerwon.",
-        "D'Pluralform ass die Kinderwagen (ouni Endung). D'Wuert besteet aus das Kind an der Wagen. Verben: den Kinderwagen schieben (de Kannerwon drécken), einen Kinderwagen kaufen.",
-        "Fir e liichte Sportwon, dee sech zesummeklappe léisst, seet ee der Buggy oder der Sportwagen."
+        "Haaptiddi: der Kinderwagen ass e männlechen Nomen a bedeit Kannerkutsch, de Won, mat deem ee Puppelcher spadséiere féiert. Am Däitschen an am Lëtzebuergeschen ass et e Singular: ein Kinderwagen — eng Kannerkutsch.",
+        "D'Pluralform ass die Kinderwagen (ouni Endung). D'Wuert besteet aus das Kind an der Wagen. Verben: den Kinderwagen schieben (d'Kannerkutsch drécken), einen Kinderwagen kaufen.",
+        "Fir eng liicht Kannerkutsch, déi sech zesummeklappe léisst, seet een der Buggy oder der Sportwagen."
       ],
       "examples": [
         {
           "de": "Sie schiebt den Kinderwagen durch den Park.",
-          "lv": "Si dréckt de Kannerwon duerch de Park."
+          "lv": "Si dréckt d'Kannerkutsch duerch de Park."
         },
         {
           "de": "Der Kinderwagen passt nicht in den Bus.",
-          "lv": "De Kannerwon passt net an de Bus."
+          "lv": "D'Kannerkutsch passt net an de Bus."
         },
         {
           "de": "Wir haben einen gebrauchten Kinderwagen gekauft.",
-          "lv": "Mir hunn e gebrauchte Kannerwon kaaft."
+          "lv": "Mir hunn eng gebraucht Kannerkutsch kaaft."
         },
         {
           "de": "Im Hausflur stehen zwei Kinderwagen.",
-          "lv": "Am Trapenhaus stinn zwee Kannerween."
+          "lv": "Am Trapenhaus stinn zwou Kannerkutschen."
         }
       ],
       "comparison": [
@@ -26137,17 +26131,17 @@ const A2_WORDS = [
         },
         {
           "word": "der Buggy",
-          "meaning": "de Buggy, e klappbare Sportwon",
+          "meaning": "de Buggy, eng Kannerkutsch fir zesummenzeklappen",
           "example": "Der Buggy ist leicht. – De Buggy ass liicht."
         }
       ],
       "tip": [
-        "Mierk der: ein Kinderwagen, zwei Kinderwagen — de Plural huet keng Endung, anescht wéi am Lëtzebuergeschen (Kannerween).",
-        "Droen oder drécken? E Kannerwon gëtt gedréckt: schieben."
+        "Mierk der: ein Kinderwagen, zwei Kinderwagen — de Plural huet keng Endung, anescht wéi am Lëtzebuergeschen (Kannerkutschen).",
+        "Droen oder drécken? Eng Kannerkutsch gëtt gedréckt: schieben."
       ],
       "important": [
         "Der Kinderwagen ass männlech: ein Kinderwagen, zwei Kinderwagen.",
-        "Wagen eleng bedeit meeschtens Auto oder Waggon; e Kannerwon heescht Kinderwagen."
+        "Wagen eleng bedeit meeschtens Auto oder Waggon; eng Kannerkutsch heescht Kinderwagen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -26159,7 +26153,7 @@ const A2_WORDS = [
             "Buggy"
           ],
           "purple": [
-            "Kannerwon",
+            "Kannerkutsch",
             "Won"
           ],
           "green": [
@@ -26176,7 +26170,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kannerwon"
+                "Kannerkutsch"
               ]
             }
           },
@@ -26188,7 +26182,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kannerwon"
+                "Kannerkutsch"
               ]
             }
           },
@@ -26200,7 +26194,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kannerwon"
+                "Kannerkutsch"
               ]
             }
           },
@@ -26212,7 +26206,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kannerween"
+                "Kannerkutschen"
               ]
             }
           }
@@ -26238,7 +26232,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Sportwon"
+                "Kannerkutsch"
               ]
             }
           }
@@ -26281,7 +26275,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Kandheet",
       "explanation": [
-        "Haaptiddi: die Kindheit ass e weiblecht Nomen a bedeit Kandheet, d'Zäit am Liewen, wou ee Kand ass.",
+        "Haaptiddi: die Kindheit ass e weiblechen Nomen a bedeit Kandheet, d'Zäit am Liewen, wou ee Kand ass.",
         "D'Wuert gëtt normalerweis am Singular gebraucht; d'Pluralform die Kindheiten ass ganz rar. Heefege Gebrauch: in meiner Kindheit (a menger Kandheet), von Kindheit an (vu Kand un), eine glückliche Kindheit (eng glécklech Kandheet).",
         "De Suffix -heit mécht weiblech Wierder aus engem Adjektiv oder engem Nomen: das Kind, die Kindheit."
       ],
@@ -26324,7 +26318,7 @@ const A2_WORDS = [
         "Mierk der d'Endung -heit: die Kindheit, die Freiheit (Fräiheet), die Gesundheit (Gesondheet) — op Lëtzebuergesch -heet."
       ],
       "important": [
-        "Die Kindheit ass e weiblecht Nomen mat grousse Buschtaf.",
+        "Die Kindheit ass e weiblechen Nome mat groussem Buschtaf.",
         "Fir „vu Kand un“ seet ee von Kindheit an oder seit meiner Kindheit."
       ],
       "sectionAccents": {
@@ -26470,7 +26464,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Kino",
       "explanation": [
-        "Haaptiddi: das Kino ass e sächlecht Nomen a bedeit Kino, d'Plaz, wou ee Filmer kuckt, an och de Kino als Fräizäitaktivitéit: ins Kino gehen (an de Kino goen).",
+        "Haaptiddi: das Kino ass e sächlechen Nomen a bedeit Kino, d'Plaz, wou ee Filmer kuckt, an och de Kino als Fräizäitaktivitéit: ins Kino gehen (an de Kino goen).",
         "D'Pluralform ass die Kinos. D'Plaz (wou?) ass im Kino (in + Dativ), d'Richtung (wouhin?) ins Kino (in + Akkusativ). De Film, deen do leeft, ass der Film. Opgepasst: am Däitschen das Kino, op Lëtzebuergesch awer de Kino.",
         "E Billjee kafen: eine Kinokarte kaufen; d'Virféierung ass die Vorstellung."
       ],
@@ -26509,7 +26503,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Mierk der d'Paar: ins Kino gehen (wouhin?), im Kino sein (wou?).",
+        "Mierk der d'Puer: ins Kino gehen (wouhin?), im Kino sein (wou?).",
         "Fir Frënn anzelueden, gëtt et e kuerze Saz: Hast du Lust auf Kino? (Hues de Loscht op Kino?)."
       ],
       "important": [
@@ -26703,7 +26697,7 @@ const A2_WORDS = [
       ],
       "tip": [
         "Um Kiosk kafs du Zeitungen, Zäitschrëften, Gedrénks a Séissegkeeten: am Kiosk kaufen.",
-        "D'Wuere vum Kiosk si kleng; fir e groussen Akaf geet ee an e Geschäft."
+        "D'Wuere vum Kiosk si kleng; fir e groussen Akaf geet een an e Geschäft."
       ],
       "important": [
         "Der Kiosk ass männlech, d'Pluralform ass die Kioske.",
@@ -26853,7 +26847,7 @@ const A2_WORDS = [
       "translation": "Kiischt",
       "explanation": [
         "Haaptiddi: die Kirsche ass e weiblecht Substantiv a bezeechent d'Kiischt, eng kleng rout Fruucht mat engem Kär, déi op engem Bam wiisst. De Bam heescht op Däitsch der Kirschbaum.",
-        "D'Pluralform ass die Kirschen. Frësch Kiischte ginn esou kaf: ein Kilo Kirschen. Komposita: der Kirschkuchen (Kiischtekuch), die Kirschtomate (Kiischtentomat), die Kirschblüte (Kiischtebléi).",
+        "D'Pluralform ass die Kirschen. Frësch Kiischte ginn esou kaf: ein Kilo Kirschen. Komposita: der Kirschkuchen (Kiischtentaart), die Kirschtomate (Kiischtentomat), die Kirschblüte (Kiischtebléi).",
         "Séiss Kiischten heeschen och die Süßkirsche, sauer Kiischten die Sauerkirsche."
       ],
       "examples": [
@@ -26867,7 +26861,7 @@ const A2_WORDS = [
         },
         {
           "de": "Im Juni sind die Kirschen reif.",
-          "lv": "Am Juni sinn d'Kiischte rëif."
+          "lv": "Am Juni sinn d'Kiischten zeideg."
         },
         {
           "de": "Auf dem Kuchen liegt eine Kirsche.",
@@ -26875,7 +26869,7 @@ const A2_WORDS = [
         },
         {
           "de": "Meine Oma backt einen Kirschkuchen.",
-          "lv": "Meng Bomi bäckt e Kiischtekuch."
+          "lv": "Meng Bomi baakt eng Kiischtentaart."
         }
       ],
       "comparison": [
@@ -26949,7 +26943,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kiischte"
+                "Kiischten"
               ]
             }
           },
@@ -26973,7 +26967,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kiischtekuch"
+                "Kiischtentaart"
               ]
             }
           }
@@ -27052,7 +27046,7 @@ const A2_WORDS = [
       "translation": "Këssen",
       "explanation": [
         "Haaptiddi: das Kissen ass e sächlecht Substantiv a bezeechent de Këssen – eng mëll, gefëllt Saach, déi am Bett ënnert de Kapp oder op de Canapé geluecht gëtt.",
-        "D'Pluralform ass die Kissen (ouni Endung). Komposita: das Kopfkissen (Këssen fir ze schlofen), das Sofakissen (Canapéskëssen), der Kissenbezug (Këssenziech).",
+        "D'Pluralform ass die Kissen (ouni Endung). Komposita: das Kopfkissen (Kësse fir ze schlofen), das Sofakissen (Canapéskëssen), der Kissenbezug (Kappzich).",
         "D'Plaz gëtt mat auf dem Kissen (um Këssen) ausgedréckt, d'Richtung mat auf das Kissen."
       ],
       "examples": [
@@ -27062,7 +27056,7 @@ const A2_WORDS = [
         },
         {
           "de": "Das Kissen liegt auf dem Bett.",
-          "lv": "De Këssen läit um Bett."
+          "lv": "De Kësse läit um Bett."
         },
         {
           "de": "Auf dem Sofa liegen zwei bunte Kissen.",
@@ -27070,7 +27064,7 @@ const A2_WORDS = [
         },
         {
           "de": "Das Baby schläft ohne Kissen.",
-          "lv": "D'Puppelchen schléift ouni Këssen."
+          "lv": "De Puppelche schléift ouni Këssen."
         },
         {
           "de": "Sie legt das Kissen unter den Kopf.",
@@ -27080,7 +27074,7 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "die Decke",
-          "meaning": "Decken, Plümo",
+          "meaning": "Decken",
           "example": "Die Decke ist warm. – D'Decken ass waarm."
         },
         {
@@ -27090,8 +27084,8 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Léier d'Bettwäsch zesummen: das Kissen, die Decke (Decken), das Laken (Bettduch).",
-        "De Këssen um Canapé ass das Sofakissen; de Këssen fir de Kapp ass das Kopfkissen."
+        "Léier d'Bettwäsch zesummen: das Kissen, die Decke (Decken), das Laken (Läinduch).",
+        "De Këssen um Canapé ass das Sofakissen; de Kësse fir de Kapp ass das Kopfkissen."
       ],
       "important": [
         "Das Kissen ass sächlech (op Lëtzebuergesch awer de Këssen): das Kissen, die Kissen.",
@@ -27128,7 +27122,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Këssen"
+                "Kësse"
               ]
             }
           },
@@ -27226,33 +27220,33 @@ const A2_WORDS = [
     "de": "Kissenbezug",
     "de_article": "der",
     "de_plural": "die Kissenbezüge",
-    "lv": "Këssenziech",
+    "lv": "Kappzich",
     "level": "A2",
     "study": {
       "id": "a2-kissenbezug",
       "layout": "standardStudy",
-      "translation": "Këssenziech",
+      "translation": "Kappzich",
       "explanation": [
-        "Haaptiddi: der Kissenbezug ass e männlecht Substantiv a bezeechent d'Këssenziech, d'Hüll aus Stoff, déi iwwer de Këssen gezu gëtt. D'Wuert setzt sech aus das Kissen an der Bezug (Iwwerzuch) zesummen.",
-        "D'Pluralform ass die Kissenbezüge (mat Umlaut). Verben: den Kissenbezug wechseln (d'Këssenziech wiesselen), waschen (wäschen), beziehen (iwwerzéien): das Kissen beziehen.",
-        "Déi ganz Bettwäsch heescht die Bettwäsche; dozou gehéieren Kissenbezug a Bettbezug."
+        "Haaptiddi: der Kissenbezug ass e männlecht Substantiv a bezeechent d'Kappzich, den Iwwerzuch aus Stoff, deen iwwer de Kësse gezu gëtt. D'Wuert setzt sech aus das Kissen an der Bezug (Iwwerzuch) zesummen.",
+        "D'Pluralform ass die Kissenbezüge (mat Ëmlaut). Verben: den Kissenbezug wechseln (d'Kappzich wiesselen), waschen (wäschen), beziehen (iwwerzéien): das Kissen beziehen.",
+        "Déi ganz Bettwäsch heescht die Bettwäsche; dozou gehéiere Kissenbezug a Bettbezug."
       ],
       "examples": [
         {
           "de": "Ich wechsle den Kissenbezug jede Woche.",
-          "lv": "Ech wiesselen d'Këssenziech all Woch."
+          "lv": "Ech wiesselen d'Kappzich all Woch."
         },
         {
           "de": "Der Kissenbezug ist aus Baumwolle.",
-          "lv": "D'Këssenziech ass aus Koton."
+          "lv": "D'Kappzich ass aus Kotteng."
         },
         {
           "de": "Dieser Kissenbezug ist sehr weich.",
-          "lv": "Dës Këssenziech ass ganz mëll."
+          "lv": "Dës Kappzich ass ganz mëll."
         },
         {
           "de": "Wir kaufen neue Kissenbezüge für das Sofa.",
-          "lv": "Mir kafen nei Këssenzieche fir de Canapé."
+          "lv": "Mir kafen nei Kappziche fir de Canapé."
         }
       ],
       "comparison": [
@@ -27272,7 +27266,7 @@ const A2_WORDS = [
         "D'Bettwäsch gëtt gewiesselt: die Bettwäsche wechseln."
       ],
       "important": [
-        "Der Kissenbezug ass männlech (op Lëtzebuergesch awer d'Këssenziech): der Kissenbezug, die Kissenbezüge.",
+        "Der Kissenbezug ass männlech (op Lëtzebuergesch awer d'Kappzich): der Kissenbezug, die Kissenbezüge.",
         "An engem anere Kontext kann der Bezug och Relatioun heeschen: mit Bezug auf (a Bezuch op)."
       ],
       "sectionAccents": {
@@ -27282,7 +27276,7 @@ const A2_WORDS = [
             "Kissenbezüge"
           ],
           "purple": [
-            "Këssenziech"
+            "Kappzich"
           ],
           "green": [
             "Kissen",
@@ -27298,7 +27292,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Këssenziech"
+                "Kappzich"
               ]
             }
           },
@@ -27310,7 +27304,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Këssenziech"
+                "Kappzich"
               ]
             }
           },
@@ -27322,7 +27316,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Këssenziech"
+                "Kappzich"
               ]
             }
           },
@@ -27334,7 +27328,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Këssenzieche"
+                "Kappziche"
               ]
             }
           }
@@ -27429,8 +27423,8 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "die Schachtel",
-          "meaning": "Schachtel",
-          "example": "Die Schachtel ist klein. – D'Schachtel ass kleng."
+          "meaning": "kleng Këscht",
+          "example": "Die Schachtel ist klein. – D'Këscht ass kleng."
         },
         {
           "word": "der Karton",
@@ -27439,7 +27433,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Eng Kiste ass meeschtens stabil a fest; eng Schachtel ass méi kleng, dacks eng Kartongsschachtel.",
+        "Eng Kiste ass meeschtens stabil a fest; eng Schachtel ass méi kleng, dacks aus Kartong.",
         "Mat Kiste Bier ass déi ganz Këscht gemengt, net eenzel Fläschen."
       ],
       "important": [
@@ -27532,7 +27526,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Schachtel"
+                "Këscht"
               ]
             }
           },
@@ -27789,7 +27783,7 @@ const A2_WORDS = [
     "de": "Klavier",
     "de_article": "das",
     "de_plural": "die Klaviere",
-    "lv": "Piano • Klavier",
+    "lv": "Piano",
     "level": "A2"
   },
   {
@@ -27801,8 +27795,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "pechen",
       "explanation": [
-        "Haaptiddi: kleben heescht pechen, eppes mat Pech oder Klebeband op eppes festmaachen. Et gëtt och fir d'Saach selwer gebraucht, déi hänke bleift: kleben (pechen, hänke bleiwen).",
-        "Formen: klebt, klebte, hat geklebt (Hëllefsverb haben). Et ass e regelméissegt Verb. Transitiv: Ich klebe das Foto ins Heft. Intransitiv: Der Zettel klebt an der Tür.",
+        "Haaptiddi: kleben heescht pechen, eppes mat Pech oder Scotch op eppes festmaachen. Et gëtt och fir d'Saach selwer gebraucht, déi hänke bleift: kleben (pechen, hänke bleiwen).",
+        "Formen: klebt, klebte, hat geklebt (Hëllefsverb haben). Et ass e reegelméissegt Verb. Transitiv: Ich klebe das Foto ins Heft. Intransitiv: Der Zettel klebt an der Tür.",
         "Mat enger Wiesselpräpositioun (Wechselpräposition) gëtt den Ënnerscheed mat Wo? / Wohin? gewisen: an der Tür kleben (wou? Plaz), an die Tür kleben (wouhin? Richtung)."
       ],
       "examples": [
@@ -27812,7 +27806,7 @@ const A2_WORDS = [
         },
         {
           "de": "Der Zettel klebt an der Tür.",
-          "lv": "Den Zettel pecht un der Dier."
+          "lv": "Den Ziedel pecht un der Dier."
         },
         {
           "de": "Sie klebt eine Briefmarke auf den Umschlag.",
@@ -27824,14 +27818,14 @@ const A2_WORDS = [
         },
         {
           "de": "Der Kaugummi klebt am Schuh.",
-          "lv": "De Kaugummi pecht um Schong."
+          "lv": "De Knätschgummi pecht um Schong."
         }
       ],
       "comparison": [
         {
           "word": "festmachen",
           "meaning": "festmaachen",
-          "example": "Ich mache das Plakat an der Wand fest. – Ech maachen de Plakat un der Mauer fest."
+          "example": "Ich mache das Plakat an der Wand fest. – Ech maachen d'Plakat un der Mauer fest."
         },
         {
           "word": "leimen",
@@ -27846,10 +27840,10 @@ const A2_WORDS = [
       ],
       "tip": [
         "Kuck, ob et ëm eng Handlung (pechen) oder ëm en Zoustand (hänke bleiwen) geet: op Däitsch ass d'Form déi selwecht, de Kontext gëtt d'Bedeitung.",
-        "Verwandt Wierder: der Kleber an der Klebstoff (Pech), das Klebeband (Pechband)."
+        "Verwandt Wierder: der Kleber an der Klebstoff (Pech), das Klebeband (Scotch)."
       ],
       "important": [
-        "Kleben ass regelméisseg: klebte, geklebt, an net klieb oder geklaben.",
+        "Kleben ass reegelméisseg: klebte, geklebt, an net klieb oder geklaben.",
         "No kleben kënnt dacks eng Wiesselpräpositioun: an die Wand kleben (Wohin? Akkusativ), an der Wand kleben (Wo? Dativ)."
       ],
       "sectionAccents": {
@@ -27992,7 +27986,7 @@ const A2_WORDS = [
     "de": "Klebestift",
     "de_article": "der",
     "de_plural": "die Klebestifte",
-    "lv": "Pechstëft",
+    "lv": "Pritt",
     "level": "A2"
   },
   {
@@ -28004,9 +27998,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "kleeden • undoen",
       "explanation": [
-        "Haaptiddi: kleiden heescht eng Persoun undoen, kleeden, an sich kleiden heescht sech op eng bestëmmte Manéier undoen. D'Wuert kléngt méi gehuewen wéi dat alldeeglecht anziehen.",
-        "Formen: kleidet, kleidete, hat gekleidet. Regelméissegt Verb; transitiv, mam Akkusativ: Sie kleidet das Kind. Reflexiv: Er kleidet sich elegant. Heefegt Partizip: gut gekleidet (gutt ugedoen).",
-        "Am Alldag seet ee méi dacks anziehen a sich anziehen; kleiden kënnt haaptsächlech an der Schrëftsprooch an a feste Ausdréck vir."
+        "Haaptiddi: kleiden heescht eng Persoun undoen, kleeden, an sich kleiden heescht sech op eng bestëmmte Manéier undoen. D'Wuert kléngt méi gehuewe wéi dat alldeeglecht anziehen.",
+        "Formen: kleidet, kleidete, hat gekleidet. Reegelméissegt Verb; transitiv, mam Akkusativ: Sie kleidet das Kind. Reflexiv: Er kleidet sich elegant. Heefege Partizip: gut gekleidet (gutt ugedoen).",
+        "Am Alldag seet ee méi dacks anziehen a sich anziehen; kleiden kënnt haaptsächlech an der Schrëftsprooch an a festen Ausdréck vir."
       ],
       "examples": [
         {
@@ -28027,19 +28021,19 @@ const A2_WORDS = [
         },
         {
           "de": "Wir kleiden die Kinder in warme Jacken.",
-          "lv": "Mir kleeden d'Kanner a waarm Jacken."
+          "lv": "Mir kleeden d'Kanner a waarm Jacketten."
         }
       ],
       "comparison": [
         {
           "word": "anziehen",
           "meaning": "undoen (e Kleedungsstéck)",
-          "example": "Ich ziehe eine Jacke an. – Ech doen eng Jack un."
+          "example": "Ich ziehe eine Jacke an. – Ech doen eng Jackett un."
         },
         {
           "word": "sich umziehen",
-          "meaning": "sech ëmzéien",
-          "example": "Ich ziehe mich schnell um. – Ech zéie mech séier ëm."
+          "meaning": "sech anescht undoen",
+          "example": "Ich ziehe mich schnell um. – Ech doe mech séier anescht un."
         },
         {
           "word": "das Kleid",
@@ -28053,7 +28047,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Sich kleiden brauch d'Reflexivpronomen: ich kleide mich, du kleidest dich.",
-        "Verwiessel kleiden net mat das Kleid (Kleed) a mat sich umziehen (sech ëmzéien)."
+        "Verwiessel kleiden net mat das Kleid (Kleed) a mat sich umziehen (sech anescht undoen)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -28153,7 +28147,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "ëmzéien"
+                "anescht undoen"
               ]
             }
           },
@@ -28229,7 +28223,7 @@ const A2_WORDS = [
     "de": "Kleingeld",
     "de_article": "das",
     "de_plural": null,
-    "lv": "Klengeld",
+    "lv": "Mënz",
     "level": "A2"
   },
   {
@@ -28246,7 +28240,7 @@ const A2_WORDS = [
     "de": "Klingel",
     "de_article": "die",
     "de_plural": "die Klingeln",
-    "lv": "Klack • Schell",
+    "lv": "Schell",
     "level": "A2"
   },
   {
@@ -28308,7 +28302,7 @@ const A2_WORDS = [
     "de": "Konfekt",
     "de_article": "das",
     "de_plural": "die Konfekte",
-    "lv": "Schnupp • Bonbon",
+    "lv": "Knippchen • Bonbon",
     "level": "A2"
   },
   {
@@ -28363,7 +28357,7 @@ const A2_WORDS = [
     "de": "Korn",
     "de_article": "das",
     "de_plural": "die Körner",
-    "lv": "Kär • Kar",
+    "lv": "Kär",
     "level": "A2"
   },
   {
@@ -28377,7 +28371,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Kierper",
       "explanation": [
-        "Haaptiddi: der Körper ass e männlecht Substantiv a bezeechent de Kierper vun engem Mënsch oder engem Déier, mee och e physesche Kierper (an der Mathematik an an de Wëssenschaften) oder d'Gehäus vun engem Objet.",
+        "Haaptiddi: der Körper ass e männlecht Substantiv a bezeechent de Kierper vun engem Mënsch oder engem Déier, mee och e physesche Kierper (an der Mathematik an an de Wëssenschaften) oder d'Gehais vun engem Objet.",
         "D'Pluralform ass die Körper (ouni Endung, wéi de Singular). D'Deeler vum mënschleche Kierper: der Kopf, der Arm, das Bein, der Rücken.",
         "Am Géigesaz zu der Leib (Läif, Kierper; méi gehuewen an al) ass der Körper en neutraalt, alldeeglecht Wuert."
       ],
@@ -28602,7 +28596,7 @@ const A2_WORDS = [
       "translation": "Kraaft",
       "explanation": [
         "Haaptiddi: die Kraft ass e weiblecht Substantiv a bezeechent d'Kraaft: déi kierperlech oder moralesch Energie (Ich habe keine Kraft mehr), d'Kraaft am Sënn vun der Physik, an och d'Gëltegkeet (in Kraft treten).",
-        "D'Pluralform ass die Kräfte, mat Umlaut. Am Plural kann et d'Kräften bezeechnen (die Kräfte sammeln – seng Kräfte sammelen) oder Leit mat enger bestëmmter Funktioun (die Fachkräfte, d'Fachleit).",
+        "D'Pluralform ass die Kräfte, mat Ëmlaut. Am Plural kann et d'Kräften bezeechnen (die Kräfte sammeln – seng Kräfte sammelen) oder Leit mat enger bestëmmter Funktioun (die Fachkräfte, d'Fachleit).",
         "Kombinatiounen: viel Kraft kosten (vill Kraaft kaschten), mit aller Kraft (mat aller Kraaft), das Gesetz tritt in Kraft (d'Gesetz trëtt a Kraaft)."
       ],
       "examples": [
@@ -28867,7 +28861,7 @@ const A2_WORDS = [
     "de": "Kugelschreiber",
     "de_article": "der",
     "de_plural": "die Kugelschreiber",
-    "lv": "Bic • Kugelschreiwer",
+    "lv": "Bic",
     "level": "A2"
   },
   {
@@ -28903,8 +28897,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "kuerz",
       "explanation": [
-        "Haaptiddi: kurz ass en Adjektiv a heescht kuerz, wat d'Längt ugeet (ein kurzer Rock, e kuerze Rack) oder d'Dauer (eine kurze Pause, eng kuerz Paus). Et ass de Géigendeel vu lang (laang).",
-        "Steigerung: kurz, kürzer, am kürzesten, mat Umlaut. Als Adverb heescht et ‚e Moment': Warte kurz! Ausdréck: kurz vor + Dativ (kuerz virun), vor kurzem (viru Kuerzem), seit Kurzem (zanter Kuerzem), kurz und gut (kuerz a gutt)."
+        "Haaptiddi: kurz ass en Adjektiv a heescht kuerz, wat d'Längt ugeet (ein kurzer Rock, eng kuerz Jupe) oder d'Dauer (eine kurze Pause, eng kuerz Paus). Et ass de Géigendeel vu lang (laang).",
+        "Steigerung: kurz, kürzer, am kürzesten, mat Ëmlaut. Als Adverb heescht et ‚e Moment': Warte kurz! Ausdréck: kurz vor + Dativ (kuerz virun), vor kurzem (viru Kuerzem), seit Kurzem (zanter Kuerzem), kurz und gut (kuerz a gutt)."
       ],
       "examples": [
         {
@@ -28946,7 +28940,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Mat Umlaut: kurz – kürzer – am kürzesten.",
+        "Mat Ëmlaut: kurz – kürzer – am kürzesten.",
         "D'Ausdréck kurz gesagt oder kurz und gut si praktesch, fir d'Wichtegst a kuerze Wierder ze soen."
       ],
       "important": [
@@ -29327,7 +29321,7 @@ const A2_WORDS = [
     "de": "Lamm",
     "de_article": "das",
     "de_plural": "die Lämmer",
-    "lv": "Lamm",
+    "lv": "Lämmchen",
     "level": "A2"
   },
   {
@@ -29347,7 +29341,7 @@ const A2_WORDS = [
   {
     "de": "Langeweile",
     "de_article": "die",
-    "lv": "Laangweil",
+    "lv": "Langweil",
     "level": "A2"
   },
   {
@@ -29406,12 +29400,12 @@ const A2_WORDS = [
   },
   {
     "de": "ledig",
-    "lv": "leedeg",
+    "lv": "celibataire • netbestuet",
     "level": "A2"
   },
   {
     "de": "leeren",
-    "lv": "eidelmaachen",
+    "lv": "eidel maachen",
     "level": "A2"
   },
   {
@@ -29441,7 +29435,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "leiden",
       "explanation": [
-        "Haaptiddi: leiden heescht leiden, eng kierperlech oder seelesch Belaaschtung droen. Bei enger Krankheet heescht et leiden an + Dativ (an einer Krankheit leiden, un enger Krankheet leiden); bei enger onugenehmer Situatioun leiden unter + Dativ (unter dem Lärm leiden, ënner dem Kaméidi leiden).",
+        "Haaptiddi: leiden heescht leiden, eng kierperlech oder séilesch Belaaschtung droen. Bei enger Krankheet heescht et leiden an + Dativ (an einer Krankheit leiden, un enger Krankheet leiden); bei enger onangeneemer Situatioun leiden unter + Dativ (unter dem Lärm leiden, ënner dem Kaméidi leiden).",
         "Formen: leidet, litt, hat gelitten. Staarkt Verb mat Vokal- a Konsonantwiessel (leiden – litt – gelitten). Besonnesch Bedeitung: jemanden (nicht) leiden können: eng Persoun (net) ausstoe kënnen.",
         "No leiden an a leiden unter kënnt ëmmer den Dativ. Ouni Präpositioun steet et am Ausdrock jemanden nicht leiden können (mam Akkusativ)."
       ],
@@ -29475,13 +29469,13 @@ const A2_WORDS = [
         },
         {
           "word": "ertragen",
-          "meaning": "ausstoen, ertroen",
+          "meaning": "ausstoen, erdroen",
           "example": "Ich ertrage die Hitze nicht. – Ech kann d'Hëtzt net ausstoen."
         },
         {
           "word": "mögen",
           "meaning": "gär hunn",
-          "example": "Ich mag Tee. – Ech hu Téi gär."
+          "example": "Ich mag Tee. – Ech hunn Téi gär."
         }
       ],
       "tip": [
@@ -29640,7 +29634,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "léinen",
       "explanation": [
-        "Haaptiddi: leihen ass ee Verb mat duebeler Bedeitung: jemandem etwas leihen heescht engem eppes léinen (ausléinen), wärend sich (Dativ) etwas leihen oder etwas von jemandem leihen heescht sech eppes vun engem léinen. Op Lëtzebuergesch ass et ähnlech: léinen gëtt fir allebéid gebraucht.",
+        "Haaptiddi: leihen ass ee Verb mat duebeler Bedeitung: jemandem etwas leihen heescht engem eppes léinen (ausléinen); sich (Dativ) etwas leihen oder etwas von jemandem leihen heescht sech eppes vun engem léinen. Op Lëtzebuergesch ass et änlech: léinen gëtt fir béides gebraucht.",
         "Formen: leiht, lieh, hat geliehen. Staarkt Verb. Fir ausléinen: Dativ fir d'Persoun an Akkusativ fir d'Saach: Ich leihe dir meinen Stift. Fir sech eppes léinen: Ich leihe mir ein Auto von Peter.",
         "An der Ëmgangssprooch gi Saachen a Suen och mat borgen geléint."
       ],
@@ -30288,7 +30282,7 @@ const A2_WORDS = [
     "de": "Liebling",
     "de_article": "der",
     "de_plural": "die Lieblinge",
-    "lv": "Schatz • Léiwling",
+    "lv": "Schatz • Libling",
     "level": "A2"
   },
   {
@@ -30323,7 +30317,7 @@ const A2_WORDS = [
         },
         {
           "de": "Die Schlüssel liegen im Flur.",
-          "lv": "D'Schlëssele leien am Gang."
+          "lv": "D'Schlëssele leien am Gank."
         },
         {
           "de": "Er liegt im Bett und liest.",
@@ -30523,8 +30517,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "leeën",
       "explanation": [
-        "Haaptiddi: legen heescht leeën, eppes flaach op eng Uewerfläch leeën, eppes iergendwou hinleeën. Et äntwert op d'Fro Wohin? a verlaangt den Akkusativ.",
-        "Formen: legt, legte, hat gelegt. Regelméissegt Verb. Sich legen heescht sech leeën: Ich lege mich ins Bett. Et passt zu liegen (leien), dat op Wo? äntwert an den Dativ verlaangt.",
+        "Haaptiddi: legen heescht leeën, eppes flaach op eng Uewerfläch leeën, eppes iergendwou nidderleeën. Et äntwert op d'Fro Wohin? a verlaangt den Akkusativ.",
+        "Formen: legt, legte, hat gelegt. Reegelméissegt Verb. Sich legen heescht sech leeën: Ich lege mich ins Bett. Et passt zu liegen (leien), dat op Wo? äntwert an den Dativ verlaangt.",
         "Fir eppes, dat stoe soll, heescht et stellen, fir eppes, dat hänke soll, hängen; legen bezeechent nëmmen eng flaach, leiend Positioun."
       ],
       "examples": [
@@ -30546,7 +30540,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich lege mich kurz hin.",
-          "lv": "Ech leeë mech kuerz hin."
+          "lv": "Ech leeë mech kuerz nidder."
         }
       ],
       "comparison": [
@@ -30571,7 +30565,7 @@ const A2_WORDS = [
         "Eng heefeg Kombinatioun ass etwas auf den Tisch legen."
       ],
       "important": [
-        "Legen ass regelméisseg: legte, gelegt, an net lag oder gelegen (dat si Forme vu liegen).",
+        "Legen ass reegelméisseg: legte, gelegt, an net lag oder gelegen (dat si Forme vu liegen).",
         "Sich legen brauch e Reflexivpronomen: Ich lege mich hin."
       ],
       "sectionAccents": {
@@ -30584,7 +30578,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "leeën",
-            "hinleeën"
+            "nidderleeën"
           ],
           "green": [
             "liegen",
@@ -30808,11 +30802,11 @@ const A2_WORDS = [
         },
         {
           "de": "Der Knopf an meiner Jacke ist los.",
-          "lv": "De Knapp vu menger Jack ass lass."
+          "lv": "De Knapp vu menger Jackett ass lass."
         },
         {
           "de": "Ich bin meine Erkältung endlich los.",
-          "lv": "Ech sinn endlech meng Verkillung lass."
+          "lv": "Ech sinn endlech meng Erkältung lass."
         }
       ],
       "comparison": [
@@ -31007,7 +31001,7 @@ const A2_WORDS = [
     "de": "Lüge",
     "de_article": "die",
     "de_plural": "die Lügen",
-    "lv": "Lige",
+    "lv": "Ligen",
     "level": "A2"
   },
   {
@@ -31025,7 +31019,7 @@ const A2_WORDS = [
     "de": "Magazin",
     "de_article": "das",
     "de_plural": "die Magazine",
-    "lv": "Magazin",
+    "lv": "Magasinn",
     "level": "A2"
   },
   {
@@ -31077,7 +31071,7 @@ const A2_WORDS = [
     "de": "Märchen",
     "de_article": "das",
     "de_plural": "die Märchen",
-    "lv": "Mäerchen",
+    "lv": "Märchen",
     "level": "A2"
   },
   {
@@ -31126,7 +31120,7 @@ const A2_WORDS = [
     "de": "Matratze",
     "de_article": "die",
     "de_plural": "die Matratzen",
-    "lv": "Matratz",
+    "lv": "Matrass",
     "level": "A2"
   },
   {
@@ -31176,7 +31170,7 @@ const A2_WORDS = [
       "translation": "mengen",
       "explanation": [
         "Haaptiddi: meinen heescht mengen am Sënn vu fannen, eng Meenung hunn (Ich meine, das ist richtig), mee och wëlle soen (Was meinst du damit?). Et dréckt eng perséinlech Meenung aus.",
-        "Formen: meint, meinte, hat gemeint. Regelméissegt Verb. Duerno kann en Niewesaz mat dass oder direkt Ried kommen: Er meint, dass es regnet. Was meinst du? heescht Wat mengs du? oder Wat sees du dozou?",
+        "Formen: meint, meinte, hat gemeint. Reegelméissegt Verb. Duerno kann en Niewesaz mat dass oder direkt Ried kommen: Er meint, dass es regnet. Was meinst du? heescht Wat mengs du? oder Wat sees du dozou?",
         "Meinen ënnerscheet sech vun denken (denken als Prozess) a vu glauben (gleewen, mengen); meinen leet den Akzent op d'Ausso vun enger Meenung."
       ],
       "examples": [
@@ -31422,7 +31416,7 @@ const A2_WORDS = [
       "translation": "mierken • sech mierken",
       "explanation": [
         "Haaptiddi: merken heescht mierken, spieren (Ich merke, dass du müde bist) an, mat sich (Dativ), sech eppes mierken, behalen (Ich merke mir die Nummer).",
-        "Formen: merkt, merkte, hat gemerkt. Regelméissegt Verb. Am Sënn vu mierken: etwas merken mam Akkusativ oder mat engem dass-Saz. Am Sënn vu behalen: sich (Dativ) etwas merken, also Ich merke mir …, Du merkst dir …",
+        "Formen: merkt, merkte, hat gemerkt. Reegelméissegt Verb. Am Sënn vu mierken: etwas merken mam Akkusativ oder mat engem dass-Saz. Am Sënn vu behalen: sich (Dativ) etwas merken, also Ich merke mir …, Du merkst dir …",
         "Ënnerscheed zu bemerken: merken ass direkt wouerhuelen; bemerken heescht meeschtens mat den Aen oder mam Verstand feststellen."
       ],
       "examples": [
@@ -31465,7 +31459,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Wann et ëm d'Gedächtnes geet, denk un sich etwas merken; wann et ëm d'Wouerhuelung geet, etwas merken ouni sich.",
+        "Wann et ëm d'Gediechtnes geet, denk un sich etwas merken; wann et ëm d'Wouerhuelung geet, etwas merken ouni sich.",
         "Ausdrock: Merk dir das! (Mierk der dat!)."
       ],
       "important": [
@@ -31728,7 +31722,7 @@ const A2_WORDS = [
         },
         {
           "de": "Geld ist für ihn nur ein Mittel zum Zweck.",
-          "lv": "Fir hien si Suen nëmmen e Mëttel zum Zweck."
+          "lv": "Fir hie si Suen nëmmen e Mëttel zum Zweck."
         }
       ],
       "comparison": [
@@ -31744,8 +31738,8 @@ const A2_WORDS = [
         },
         {
           "word": "das Werkzeug",
-          "meaning": "Geschir, Handwierksgeschir",
-          "example": "Das Werkzeug liegt im Keller. – D'Geschir läit am Keller."
+          "meaning": "Geschier, Handwierksgeschier",
+          "example": "Das Werkzeug liegt im Keller. – D'Geschier läit am Keller."
         }
       ],
       "tip": [
@@ -31866,7 +31860,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Geschir"
+                "Geschier"
               ]
             }
           }
@@ -31970,7 +31964,7 @@ const A2_WORDS = [
     "de": "Monitor",
     "de_article": "der",
     "de_plural": "die Monitore",
-    "lv": "Monitor",
+    "lv": "Moniteur",
     "level": "A2"
   },
   {
@@ -31991,7 +31985,7 @@ const A2_WORDS = [
     "de": "Mücke",
     "de_article": "die",
     "de_plural": "die Mücken",
-    "lv": "Mouk",
+    "lv": "Mustik",
     "level": "A2"
   },
   {
@@ -32062,14 +32056,14 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "bon • gutt dann",
       "explanation": [
-        "Haaptiddi: na gut ass en ëmgangssproochlechen Ausruff, fir eppes mat Widderwëllen unzehuelen oder nodeems ee sech huet iwwerzeege gelooss: bon, okay; gutt dann. Et kléngt no Erliichterung, Resignatioun oder engem Kompromëss mat Widderwëllen.",
+        "Haaptiddi: na gut ass en ëmgangssproochlechen Ausruff, fir eppes widderwëlleg unzehuelen oder nodeems ee sech huet iwwerzeege gelooss: bon, okay; gutt dann. Et kléngt no Erliichterung, Resignatioun oder engem widderwëllege Kompromëss.",
         "Na ass en Aleedungswuert am Gespréich, gut heescht gutt. Zesumme steet na gut meeschtens um Ufank vum Saz, mat engem Komma duerno: Na gut, ich komme mit.",
         "No na gut kënnt eng Decisioun oder eng Zoustëmmung. Et gëtt méi dacks am Gespréich an an informelle Messagen gebraucht wéi an offiziellen Texter."
       ],
       "examples": [
         {
           "de": "Na gut, dann machen wir das.",
-          "lv": "Bon, dann maache mir dat."
+          "lv": "Bon, da maache mir dat."
         },
         {
           "de": "Na gut, ich komme mit.",
@@ -32081,7 +32075,7 @@ const A2_WORDS = [
         },
         {
           "de": "Na gut, dann bleibe ich noch einen Tag.",
-          "lv": "Bon, dann bleiwen ech nach en Dag."
+          "lv": "Bon, da bleiwen ech nach en Dag."
         },
         {
           "de": "Das Wetter ist schlecht, aber na gut, wir gehen trotzdem.",
@@ -32106,7 +32100,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Na gut kléngt no enger zéiwer Zoustëmmung; so et also mat enger Intonatioun vun Erliichterung oder Resignatioun.",
+        "Na gut kléngt no enger widderwëlleger Zoustëmmung; so et also mat enger Intonatioun vun Erliichterung oder Resignatioun.",
         "Wann s du mat Freed zoustëmme wëlls, so Gern! oder Klar!"
       ],
       "important": [
@@ -32342,8 +32336,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Fangernol • Nol",
       "explanation": [
-        "Haaptiddi: der Nagel ass e männlecht Substantiv mat zwou Bedeitungen: den Neel um Fanger oder um Fouss (der Fingernagel, der Zehennagel) an den Neel, deen an eng Mauer oder e Briet geschloe gëtt.",
-        "D'Pluralform ass die Nägel (mat Umlaut). D'Neel schneiden: Nägel schneiden; d'Neel lackéieren: Nägel lackieren. En Neel gëtt mat engem Hummer agedriwwen: einen Nagel in die Wand schlagen (en Neel an d'Mauer schloen).",
+        "Haaptiddi: der Nagel ass e männlecht Substantiv mat zwou Bedeitungen: den Nol um Fanger oder um Fouss (der Fingernagel, der Zehennagel) an den Nol, deen an eng Mauer oder e Briet geschloe gëtt.",
+        "D'Pluralform ass die Nägel (mat Ëmlaut). D'Neel schneiden: Nägel schneiden; d'Neel lackéieren: Nägel lackieren. En Nol gëtt mat engem Hummer agedriwwen: einen Nagel in die Wand schlagen (en Nol an d'Mauer schloen).",
         "De Kontext weist d'Bedeitung: Nägel schneiden geet ëm d'Fangeren, Nägel einschlagen ëm d'Bastelen."
       ],
       "examples": [
@@ -32353,7 +32347,7 @@ const A2_WORDS = [
         },
         {
           "de": "Mein Zehennagel ist eingewachsen.",
-          "lv": "Mäin Neel op der Zéif ass agewuess."
+          "lv": "Mäin Nol op der Zéif ass agewuess."
         },
         {
           "de": "Sie lackiert sich die Nägel rot.",
@@ -32361,7 +32355,7 @@ const A2_WORDS = [
         },
         {
           "de": "Er schlägt einen Nagel in die Wand.",
-          "lv": "Hie schléit en Neel an d'Mauer."
+          "lv": "Hie schléit en Nol an d'Mauer."
         },
         {
           "de": "Im Kasten liegen viele alte Nägel.",
@@ -32390,7 +32384,7 @@ const A2_WORDS = [
         "Komposita: der Fingernagel, der Zehennagel, der Nagellack (Neellack)."
       ],
       "important": [
-        "D'Pluralform ass die Nägel mat Umlaut, an net die Nagel.",
+        "D'Pluralform ass die Nägel mat Ëmlaut, an net die Nagel.",
         "Der Nagel ass a béide Bedeitunge männlech."
       ],
       "sectionAccents": {
@@ -32427,7 +32421,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Neel"
+                "Nol"
               ]
             }
           },
@@ -32451,7 +32445,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Neel"
+                "Nol"
               ]
             }
           },
@@ -32543,7 +32537,7 @@ const A2_WORDS = [
   {
     "de": "Nähe",
     "de_article": "die",
-    "lv": "Noperschaft",
+    "lv": "Proximitéit",
     "level": "A2"
   },
   {
@@ -32576,7 +32570,7 @@ const A2_WORDS = [
   },
   {
     "de": "naschen",
-    "lv": "schnäipen",
+    "lv": "schneeken • naschelen",
     "level": "A2"
   },
   {
@@ -32614,7 +32608,7 @@ const A2_WORDS = [
     "de": "Nelke",
     "de_article": "die",
     "de_plural": "die Nelken",
-    "lv": "Nelk",
+    "lv": "Oeillet",
     "level": "A2"
   },
   {
@@ -32644,7 +32638,7 @@ const A2_WORDS = [
   {
     "de": "Neujahr",
     "de_article": "das",
-    "lv": "Neijoer",
+    "lv": "Neijoerschdag",
     "level": "A2"
   },
   {
@@ -32658,7 +32652,7 @@ const A2_WORDS = [
     "de": "Nichtraucher",
     "de_article": "der",
     "de_plural": "die Nichtraucher",
-    "lv": "Netfëmmer",
+    "lv": "Netfëmmert",
     "level": "A2"
   },
   {
@@ -32713,9 +32707,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Note",
       "explanation": [
-        "Haaptiddi: die Note ass e weiblecht Substantiv. An der Schoul an op der Uni bezeechent et d'Note (eine gute Note bekommen, eng gutt Note kréien). An der Musek ass et och eng Note: Noten lesen (Note liesen, d'Partitur liesen).",
-        "D'Pluralform ass die Noten. An den däitsche Schoulen ginn d'Noten vun 1 (sehr gut) bis 6 (ungenügend), an 1 ass déi bescht (op der Uni ass d'Skala 1,0–5,0). Dofir entsprécht eine gute Note enger klenger Zuel.",
-        "Mat Noten heescht et: eine Note bekommen, eine Note geben, die Note verbessern (seng Note verbesseren)."
+        "Haaptiddi: die Note ass e weiblecht Substantiv. An der Schoul an op der Uni bezeechent et d'Note (eine gute Note bekommen, eng gutt Note kréien). An der Musek ass et och eng Nout: Noten lesen (Noute liesen, d'Partitur liesen).",
+        "D'Pluralform ass die Noten. An den däitsche Schoule ginn d'Notte vun 1 (sehr gut) bis 6 (ungenügend), an 1 ass déi bescht (op der Uni ass d'Skala 1,0–5,0). Dofir entsprécht eine gute Note enger klenger Zuel.",
+        "Mat Notten heescht et: eine Note bekommen, eine Note geben, die Note verbessern (seng Note verbesseren)."
       ],
       "examples": [
         {
@@ -32728,11 +32722,11 @@ const A2_WORDS = [
         },
         {
           "de": "Der Lehrer gibt ihm eine schlechte Note.",
-          "lv": "De Léierer gëtt him eng schlecht Note."
+          "lv": "Den Enseignant gëtt him eng schlecht Note."
         },
         {
           "de": "Sie kann schon Noten lesen.",
-          "lv": "Si ka schonn Note liesen."
+          "lv": "Si ka schonn Noute liesen."
         },
         {
           "de": "Die beste Note ist eine Eins.",
@@ -32742,7 +32736,7 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "das Zeugnis",
-          "meaning": "Bulletin, Zeugnis",
+          "meaning": "Bulletin, Zensur",
           "example": "Das Zeugnis kommt im Juli. – De Bulletin kënnt am Juli."
         },
         {
@@ -32822,7 +32816,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Note"
+                "Noute"
               ]
             }
           },
@@ -32936,43 +32930,43 @@ const A2_WORDS = [
     "de": "Nummernschild",
     "de_article": "das",
     "de_plural": "die Nummernschilder",
-    "lv": "Nummerschëld",
+    "lv": "Nummereschëld",
     "level": "A2",
     "study": {
       "id": "a2-nummernschild",
       "layout": "standardStudy",
-      "translation": "Nummerschëld",
+      "translation": "Nummereschëld",
       "explanation": [
-        "Haaptiddi: das Nummernschild ass e sächlecht Substantiv a bezeechent d'Nummerschëld vun engem Auto, d'Metallplack mat der Zulassungsnummer. De Fachbegrëff ass das Kennzeichen, an allebéid Wierder gi am Alldag gebraucht.",
-        "D'Pluralform ass die Nummernschilder. D'Wuert setzt sech aus die Nummer an das Schild zesummen. En Auto huet zwee Nummerschëlter, vir an hannen.",
-        "An Dokumenter vun der Police an der Zulassung steet das Kennzeichen; op der Strooss an am Gespréich dacks Nummernschild."
+        "Haaptiddi: das Nummernschild ass e sächlecht Substantiv a bezeechent d'Nummereschëld vun engem Auto, d'Metallplack mat der Plackennummer. De Fachbegrëff ass das Kennzeichen, a béid Wierder ginn am Alldag gebraucht.",
+        "D'Pluralform ass die Nummernschilder. D'Wuert setzt sech aus die Nummer an das Schild zesummen. En Auto huet zwee Nummereschëlter, vir an hannen.",
+        "An Dokumenter vun der Police an der Immatrikulatioun steet das Kennzeichen; op der Strooss an am Gespréich dacks Nummernschild."
       ],
       "examples": [
         {
           "de": "Wo ist dein Nummernschild?",
-          "lv": "Wou ass däin Nummerschëld?"
+          "lv": "Wou ass däin Nummereschëld?"
         },
         {
           "de": "Das Kennzeichen ist schmutzig.",
-          "lv": "D'Nummerschëld ass dreckeg."
+          "lv": "D'Nummereschëld ass dreckeg."
         },
         {
           "de": "Das Nummernschild hängt schief am Auto.",
-          "lv": "D'Nummerschëld hänkt schéif um Auto."
+          "lv": "D'Nummereschëld hänkt schif um Auto."
         },
         {
           "de": "Die Polizei notiert das Nummernschild.",
-          "lv": "D'Police notéiert d'Nummerschëld."
+          "lv": "D'Police notéiert d'Nummereschëld."
         },
         {
           "de": "Auf deutschen Nummernschildern steht ein Kürzel der Stadt.",
-          "lv": "Op däitschen Nummerschëlter steet eng Ofkierzung vun der Stad."
+          "lv": "Op däitschen Nummereschëlter steet eng Ofkierzung vun der Stad."
         }
       ],
       "comparison": [
         {
           "word": "das Kennzeichen",
-          "meaning": "Zulassungsnummer, Nummer",
+          "meaning": "Plackennummer, Nummer",
           "example": "Das Kennzeichen beginnt mit B. – D'Nummer fänkt mat B un."
         },
         {
@@ -32983,7 +32977,7 @@ const A2_WORDS = [
       ],
       "tip": [
         "Wann et ëm Dokumenter geet, heescht et meeschtens das Kennzeichen.",
-        "Däitsch Nummerschëlter fänke mat de Buschtawe vun der Stad un: B – Berlin, M – München."
+        "Däitsch Nummereschëlter fänke mat de Buschtawe vun der Stad un: B – Berlin, M – München."
       ],
       "important": [
         "Das Nummernschild ass sächlech: das Nummernschild, die Nummernschilder.",
@@ -32999,7 +32993,7 @@ const A2_WORDS = [
             "Kennzeichen"
           ],
           "purple": [
-            "Nummerschëld"
+            "Nummereschëld"
           ],
           "green": [
             "das Schild",
@@ -33015,7 +33009,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Nummerschëld"
+                "Nummereschëld"
               ]
             }
           },
@@ -33027,7 +33021,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Nummerschëld"
+                "Nummereschëld"
               ]
             }
           },
@@ -33039,7 +33033,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Nummerschëld"
+                "Nummereschëld"
               ]
             }
           },
@@ -33051,7 +33045,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Nummerschëld"
+                "Nummereschëld"
               ]
             }
           },
@@ -33063,7 +33057,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Nummerschëlter"
+                "Nummereschëlter"
               ]
             }
           }
@@ -33077,7 +33071,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "Zulassungsnummer"
+                "Plackennummer"
               ]
             }
           },
@@ -33143,7 +33137,7 @@ const A2_WORDS = [
       "translation": "notzen",
       "explanation": [
         "Haaptiddi: nutzen heescht notzen, eppes zu sengem Virdeel benotzen: d'Zäit, eng Geleeënheet, en Apparat, e Service. No nutzen kënnt den Akkusativ: Wir nutzen diese Chance.",
-        "Formen: nutzt, nutzte, hat genutzt. Regelméissegt Verb. Nutzen kann och nëtzen, nëtzlech sinn heeschen (Das nutzt mir nichts); d'Persoun steet dann am Dativ; an där Bedeitung gëtt dacks d'Form nützen gebraucht: Das nützt mir nichts.",
+        "Formen: nutzt, nutzte, hat genutzt. Reegelméissegt Verb. Nutzen kann och nëtzen, nëtzlech sinn heeschen (Das nutzt mir nichts); d'Persoun steet dann am Dativ; an där Bedeitung gëtt dacks d'Form nützen gebraucht: Das nützt mir nichts.",
         "Benutzen heescht meeschtens eppes als Instrument benotzen (den Computer benutzen); nutzen ass méi breet a geet dacks ëm Zäit, Geleeënheeten a Servicer."
       ],
       "examples": [
@@ -33191,7 +33185,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Nutzen mam Akkusativ (benotzen) an nutzen/nützen mam Dativ (nëtzlech sinn) sinn zwou verschidde Konstruktiounen.",
-        "Nutzen ass regelméisseg: nutzte, genutzt."
+        "Nutzen ass reegelméisseg: nutzte, genutzt."
       ],
       "sectionAccents": {
         "explanation": {
@@ -33348,7 +33342,7 @@ const A2_WORDS = [
     "de": "Ober",
     "de_article": "der",
     "de_plural": "die Ober",
-    "lv": "Kelner • Garçon",
+    "lv": "Garçon • Serveur",
     "level": "A2"
   },
   {
@@ -33393,7 +33387,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: offen ass en Adjektiv a heescht op, oppen: eng Dier, e Geschäft, eng Fënster, déi net zou sinn (Die Tür ist offen). Am iwwerdroene Sënn heescht et och éierlech, oppen (ein offener Mensch, offen sprechen) oder net geléist (die Frage bleibt offen).",
         "Steigerung: offen, offener, am offensten. Virun engem Substantiv mat Endung: eine offene Tür, ein offenes Fenster. De Géigendeel ass geschlossen (zou) oder zu (zou, Ëmgangssprooch).",
-        "Fir e Geschäft, dat op ass, seet ee meeschtens geöffnet oder offen: Der Laden ist noch offen. Fir eng Dier, déi opstoe bliwwen ass, seet ee offen oder auf: Die Tür ist auf."
+        "Fir e Geschäft, dat op ass, seet ee meeschtens geöffnet oder offen: Der Laden ist noch offen. Fir eng Dier, déi opstoe bliwwen ass, seet een offen oder auf: Die Tür ist auf."
       ],
       "examples": [
         {
@@ -33436,11 +33430,11 @@ const A2_WORDS = [
       ],
       "tip": [
         "Fir d'Ëffnungszäite vun engem Geschäft oder engem Büro benotzt ee geöffnet: Wir sind von 9 bis 18 Uhr geöffnet.",
-        "Fir eng Dier oder eng Fënster sinn offen an auf allebéid richteg."
+        "Fir eng Dier oder eng Fënster sinn offen an auf béid richteg."
       ],
       "important": [
-        "Offen ass Adjektiv an Adverb; als Adverb ass et onverännerlech: offen sprechen.",
-        "Offen ass net datselwecht wéi öffnen (opmaachen) oder die Öffnung (Ëffnung)."
+        "Offen ass Adjektiv an Adverb; als Adverb bleift et onverännert: offen sprechen.",
+        "Offen ass net dat selwecht wéi öffnen (opmaachen) oder die Öffnung (Ëffnung)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -33616,7 +33610,7 @@ const A2_WORDS = [
     "de": "Omelett",
     "de_article": "das",
     "de_plural": "die Omelette",
-    "lv": "Omelette",
+    "lv": "Omlett",
     "level": "A2"
   },
   {
@@ -33700,7 +33694,7 @@ const A2_WORDS = [
     "de": "Pappbecher",
     "de_article": "der",
     "de_plural": "die Pappbecher",
-    "lv": "Kartonsbecher",
+    "lv": "kartrongs Becher",
     "level": "A2"
   },
   {
@@ -33759,7 +33753,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "geschéien • passéieren",
       "explanation": [
-        "Haaptiddi: passieren heescht ‚geschéien, passéieren', meeschtens eppes Onerwaartes oder Onugenehmes, dat engem oder iergendwou geschitt ass. Et ass virun allem en onperséinlecht Verb: es passiert etwas.",
+        "Haaptiddi: passieren heescht ‚geschéien, passéieren', meeschtens eppes Onerwaartes oder Onangeneemes, dat engem oder iergendwou geschitt ass. Et ass virun allem en onperséinlecht Verb: es passiert etwas.",
         "Formen: passiert, passierte, ist passiert. Am Perfekt gëtt d'Hëllefsverb sein gebraucht: Was ist passiert? D'Persoun, där eppes geschitt ass, steet am Dativ: Mir ist etwas passiert (mir ass eppes geschitt)."
       ],
       "examples": [
@@ -33769,7 +33763,7 @@ const A2_WORDS = [
         },
         {
           "de": "Mir ist gestern etwas Dummes passiert.",
-          "lv": "Mir ass gëschter eppes Domms passéiert."
+          "lv": "Mir ass gëschter eppes Dommes passéiert."
         },
         {
           "de": "Das passiert mir nie wieder.",
@@ -33936,7 +33930,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Patient",
       "explanation": [
-        "Haaptiddi: der Patient ass e Mann, deen sech beim Dokter oder am Spidol behandele léisst: e Patient. Fir eng Fra heescht et die Patientin.",
+        "Haaptiddi: der Patient ass e Mann, dee sech beim Dokter oder am Spidol behandele léisst: e Patient. Fir eng Fra heescht et die Patientin.",
         "Pluralform: die Patienten. Et ass e Substantiv vun der schwaacher Deklinatioun (n-Deklination): an alle Fäll ausser am Nominativ Singular kritt et d'Endung -en: den Patienten, dem Patienten, des Patienten."
       ],
       "examples": [
@@ -33950,7 +33944,7 @@ const A2_WORDS = [
         },
         {
           "de": "Viele Patienten haben Angst vor der Spritze.",
-          "lv": "Vill Patienten hu Angscht virun der Sprëtz."
+          "lv": "Vill Patienten hunn Angscht virun der Sprëtz."
         },
         {
           "de": "Die Patientin bekommt ein neues Medikament.",
@@ -34118,7 +34112,7 @@ const A2_WORDS = [
       "translation": "Personal",
       "explanation": [
         "Haaptiddi: das Personal bezeechent all d'Mataarbechter vun enger Firma, engem Hotel, engem Spidol oder engem Restaurant: d'Personal. Et ass e Kollektivsubstantiv, dat keng eenzel Persoun bezeechent.",
-        "D'Wuert ass sächlech a gëtt meeschtens nëmmen am Singular gebraucht: das Personal, mam Verb am Singular (Das Personal ist freundlich). Fir een eenzele Mataarbechter seet ee der Mitarbeiter oder die Angestellte, an net Personal."
+        "D'Wuert ass sächlech a gëtt meeschtens nëmmen am Singular gebraucht: das Personal, mam Verb am Singular (Das Personal ist freundlich). Fir een eenzele Mataarbechter seet een der Mitarbeiter oder die Angestellte, an net Personal."
       ],
       "examples": [
         {
@@ -34300,7 +34294,7 @@ const A2_WORDS = [
     "de": "Pfannkuchen",
     "de_article": "der",
     "de_plural": "die Pfannkuchen",
-    "lv": "Pankuch",
+    "lv": "Paangech",
     "level": "A2"
   },
   {
@@ -34314,7 +34308,7 @@ const A2_WORDS = [
     "de": "Pfefferkuchen",
     "de_article": "der",
     "de_plural": "die Pfefferkuchen",
-    "lv": "Pefferkuch",
+    "lv": "Liefkuch",
     "level": "A2"
   },
   {
@@ -34333,12 +34327,12 @@ const A2_WORDS = [
     "de": "Pflaster",
     "de_article": "das",
     "de_plural": "die Pflaster",
-    "lv": "Plooschter",
+    "lv": "Plooschter • Pawee",
     "level": "A2",
     "study": {
       "id": "a2-pflaster",
       "layout": "standardStudy",
-      "translation": "Plooschter",
+      "translation": "Plooschter • Pawee",
       "explanation": [
         "Haaptiddi: das Pflaster ass e Wuert mat zwou Bedeitungen. Fir d'éischt ass et de Plooschter, deen een op eng Wonn pecht. Fir d'zweet ass et de Pavé: de Belag aus Steng vun enger Strooss oder enger Plaz.",
         "D'Geschlecht ass sächlech: das Pflaster, Pluralform die Pflaster (ouni Ännerung). De Kontext weist meeschtens direkt d'Bedeitung: mat Wunde, kleben, Apotheke geet et ëm de Plooschter; mat Straße, Altstadt, Stein ëm de Pavé."
@@ -34656,7 +34650,7 @@ const A2_WORDS = [
     "de": "Postleitzahl",
     "de_article": "die",
     "de_plural": "die Postleitzahlen",
-    "lv": "Postcode",
+    "lv": "Postleitzuel",
     "level": "A2"
   },
   {
@@ -34692,7 +34686,7 @@ const A2_WORDS = [
     "de": "Prüfung",
     "de_article": "die",
     "de_plural": "die Prüfungen",
-    "lv": "Examen • Préifung",
+    "lv": "Examen • Prüfung",
     "level": "A2"
   },
   {
@@ -34737,7 +34731,7 @@ const A2_WORDS = [
   {
     "de": "Quark",
     "de_article": "der",
-    "lv": "Quark • wäisse Kéis",
+    "lv": "Stoffi • wäisse Kéis",
     "level": "A2"
   },
   {
@@ -34758,7 +34752,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Rad",
       "explanation": [
-        "Haaptiddi: das Rad ass d'Rad: e ronnen Deel, dee sech dréit, zum Beispill un engem Auto oder engem Vëlo. Pluralform: die Räder (mat Umlaut).",
+        "Haaptiddi: das Rad ass d'Rad: e ronnen Deel, dee sech dréit, zum Beispill un engem Auto oder engem Vëlo. Pluralform: die Räder (mat Ëmlaut).",
         "An der Ëmgangssprooch heescht das Rad dacks och Vëlo: mit dem Rad fahren, Rad fahren (mam Vëlo fueren). Dat vollt Wuert ass das Fahrrad (op Lëtzebuergesch: de Vëlo)."
       ],
       "examples": [
@@ -34772,7 +34766,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich fahre jeden Tag mit dem Rad zur Arbeit.",
-          "lv": "Ech fuere all Dag mam Vëlo op d'Aarbecht."
+          "lv": "Ech fueren all Dag mam Vëlo op d'Aarbecht."
         },
         {
           "de": "Sie fährt gern Rad.",
@@ -34795,7 +34789,7 @@ const A2_WORDS = [
         "Den Ausdrock Rad fahren heescht Vëlo fueren (Rad gëtt hei grouss geschriwwen)."
       ],
       "important": [
-        "Am Plural brauch et den Umlaut: die Räder, an net die Rade."
+        "Am Plural brauch et den Ëmlaut: die Räder, an net die Rade."
       ],
       "sectionAccents": {
         "explanation": {
@@ -34905,14 +34899,14 @@ const A2_WORDS = [
   },
   {
     "de": "radieren",
-    "lv": "gommen • radéieren",
+    "lv": "ausmaachen",
     "level": "A2"
   },
   {
     "de": "Radieschen",
     "de_article": "das",
     "de_plural": "die Radieschen",
-    "lv": "Radiesche",
+    "lv": "Réidchen",
     "level": "A2"
   },
   {
@@ -34933,8 +34927,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Wues",
       "explanation": [
-        "Haaptiddi: der Rasen ass de Wues, de gefleegte Gras an engem Gaart, an engem Park oder virun engem Haus. Et ass kee Bësch a keng Wiss, mee Gras, dat regelméisseg geméint gëtt.",
-        "D'Wuert ass männlech: der Rasen. De Plural ass rar (die Rasen); meeschtens schwätzt een am Singular. Typesch Kombinatiounen: den Rasen mähen (de Wues méinen), den Rasen sprengen (de Wues netzen)."
+        "Haaptiddi: der Rasen ass de Wues, dat gefleegt Gras an engem Gaart, an engem Park oder virun engem Haus. Et ass kee Bësch a keng Wiss, mee Gras, dat reegelméisseg geméint gëtt.",
+        "D'Wuert ass männlech: der Rasen. De Plural ass rar (die Rasen); meeschtens schwätzt een am Singular. Typesch Kombinatiounen: den Rasen mähen (de Wues méinen), den Rasen sprengen (de Wues nätzen)."
       ],
       "examples": [
         {
@@ -35125,8 +35119,8 @@ const A2_WORDS = [
         },
         {
           "word": "erraten",
-          "meaning": "erroden",
-          "example": "Kannst du das Wort erraten? – Kanns du dat Wuert erroden?"
+          "meaning": "roden",
+          "example": "Kannst du das Wort erraten? – Kanns du dat Wuert roden?"
         }
       ],
       "tip": [
@@ -35221,7 +35215,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "erroden"
+                "roden"
               ]
             }
           }
@@ -35275,7 +35269,7 @@ const A2_WORDS = [
     "de": "Raucher",
     "de_article": "der",
     "de_plural": "die Raucher",
-    "lv": "Fëmmer",
+    "lv": "Fëmmert",
     "level": "A2"
   },
   {
@@ -35548,7 +35542,7 @@ const A2_WORDS = [
         {
           "word": "genügen",
           "meaning": "genuch sinn (méi gehuewen)",
-          "example": "Das genügt vollkommen. – Dat geet vollkomme duer."
+          "example": "Das genügt vollkommen. – Dat geet vollkommen duer."
         },
         {
           "word": "geben",
@@ -35715,7 +35709,7 @@ const A2_WORDS = [
     "de": "Reißverschluss",
     "de_article": "der",
     "de_plural": "die Reißverschlüsse",
-    "lv": "Zipp",
+    "lv": "Tirett",
     "level": "A2"
   },
   {
@@ -35748,7 +35742,7 @@ const A2_WORDS = [
     "de": "Rentner",
     "de_article": "der",
     "de_plural": "die Rentner",
-    "lv": "Pensionär • Rentner",
+    "lv": "Pensionnaire • Rentner",
     "level": "A2"
   },
   {
@@ -35803,16 +35797,16 @@ const A2_WORDS = [
   },
   {
     "de": "riechen",
-    "lv": "richen • schmaachen",
+    "lv": "richen",
     "level": "A2",
     "study": {
       "id": "a2-riechen",
       "layout": "standardStudy",
-      "translation": "richen • schmaachen",
+      "translation": "richen",
       "explanation": [
         "Haaptiddi: riechen heescht richen, souwuel am Sënn vun e Geroch ofginn wéi och vun e Geroch mat der Nues wouerhuelen. E Geroch ofginn: Es riecht gut / nach Kaffee. Wouerhuelen: Ich rieche Rauch.",
         "Formen: riecht, roch, hat gerochen (staarkt Verb). Mat nach + Dativ seet een, no wat et richt: Es riecht nach Rauch. Déi onperséinlech Konstruktioun Es riecht … ass ganz heefeg.",
-        "D'Wuert riechen ass u sech neutral: et ka fir en ugenehmen an och fir en onugenehme Geroch stoen."
+        "D'Wuert riechen ass u sech neutral: et ka fir en agreabelen an och fir en desagreabele Geroch stoen."
       ],
       "examples": [
         {
@@ -35825,7 +35819,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich rieche Rauch.",
-          "lv": "Ech riche Damp."
+          "lv": "Ech richen Damp."
         },
         {
           "de": "Hier riecht es komisch.",
@@ -35840,15 +35834,15 @@ const A2_WORDS = [
         },
         {
           "word": "stinken",
-          "meaning": "stinken",
-          "example": "Der Müll stinkt. – Den Dreck stinkt."
+          "meaning": "sténken",
+          "example": "Der Müll stinkt. – Den Dreck sténkt."
         }
       ],
       "tip": [
         "Bemierk d'Konstruktioun Es riecht nach + Dativ — ‚et richt no …'."
       ],
       "important": [
-        "Riechen kann ugenehm oder onugenehm sinn; fir e kloer ugenehme Geroch seet een duften, fir en onugenehme Geroch stinken."
+        "Riechen kann agreabel oder desagreabel sinn; fir e kloer agreabele Geroch seet een duften, fir en desagreabele Geroch stinken."
       ],
       "sectionAccents": {
         "explanation": {
@@ -35895,7 +35889,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "riche"
+                "richen"
               ]
             }
           },
@@ -35933,7 +35927,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "stinken"
+                "sténken"
               ]
             }
           }
@@ -35976,7 +35970,7 @@ const A2_WORDS = [
     "de": "Rock",
     "de_article": "der",
     "de_plural": "die Röcke",
-    "lv": "Rack",
+    "lv": "Jupe",
     "level": "A2"
   },
   {
@@ -35988,7 +35982,7 @@ const A2_WORDS = [
     "de": "Roggenbrot",
     "de_article": "das",
     "de_plural": "die Roggenbrote",
-    "lv": "Kornbrout",
+    "lv": "Karbrout",
     "level": "A2"
   },
   {
@@ -36000,14 +35994,14 @@ const A2_WORDS = [
     "de": "Rolle",
     "de_article": "die",
     "de_plural": "die Rollen",
-    "lv": "Roll",
+    "lv": "Roll • Rull",
     "level": "A2",
     "study": {
       "id": "a2-rolle",
       "layout": "standardStudy",
-      "translation": "Roll",
+      "translation": "Roll • Rull",
       "explanation": [
-        "Haaptiddi: die Rolle ass e Wuert mat zwou Haaptbedeitungen: d'Roll (am Theater, am Film, am Liewen, an enger Equipe) an d'Roll (eppes Opgerolltes, zum Beispill Pabeier).",
+        "Haaptiddi: die Rolle ass e Wuert mat zwou Haaptbedeitungen: d'Roll (am Theater, am Film, am Liewen, an enger Equipe) an d'Rull (eppes Opgerulltes, zum Beispill Pabeier).",
         "Pluralform: die Rollen. Dee heefegsten Ausdrock ass eine Rolle spielen — eng Roll spillen, mee och ‚wichteg sinn': Das spielt keine Rolle (dat spillt keng Roll, dat ass egal).",
         "Am iwwerdroene Sënn bezeechent Rolle och déi sozial Roll, zum Beispill déi vun den Elteren oder vun engem Member vun enger Equipe."
       ],
@@ -36022,7 +36016,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich brauche eine neue Rolle Toilettenpapier.",
-          "lv": "Ech brauch eng nei Roll Toilettepabeier."
+          "lv": "Ech brauch eng nei Rull Toilettëpabeier."
         },
         {
           "de": "Welche Rolle hast du im Team?",
@@ -36045,7 +36039,7 @@ const A2_WORDS = [
         "Bemierk den Ausdrock keine Rolle spielen — keng Roll spillen, net wichteg sinn."
       ],
       "important": [
-        "D'Bedeitung hänkt vum Kontext of: mat Film, Theater, Team geet et ëm eng Roll am Spill; mat Papier, Draht ëm eng opgerollt Roll."
+        "D'Bedeitung hänkt vum Kontext of: mat Film, Theater, Team geet et ëm eng Roll am Spill; mat Papier, Draht ëm eng opgerullt Rull."
       ],
       "sectionAccents": {
         "explanation": {
@@ -36093,7 +36087,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Roll"
+                "Rull"
               ]
             }
           },
@@ -36153,7 +36147,7 @@ const A2_WORDS = [
     "de": "Roller",
     "de_article": "der",
     "de_plural": "die Roller",
-    "lv": "Trottinette",
+    "lv": "Trottinett",
     "level": "A2"
   },
   {
@@ -36174,7 +36168,7 @@ const A2_WORDS = [
     "de": "Rosine",
     "de_article": "die",
     "de_plural": "die Rosinen",
-    "lv": "Rosinn",
+    "lv": "Roséng",
     "level": "A2"
   },
   {
@@ -36210,7 +36204,7 @@ const A2_WORDS = [
   {
     "de": "Rundfunk",
     "de_article": "der",
-    "lv": "Radio • Rundfunk",
+    "lv": "Radio",
     "level": "A2"
   },
   {
@@ -36236,7 +36230,7 @@ const A2_WORDS = [
     "de": "Säge",
     "de_article": "die",
     "de_plural": "die Sägen",
-    "lv": "Seeg",
+    "lv": "See",
     "level": "A2"
   },
   {
@@ -36266,8 +36260,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "sammelen",
       "explanation": [
-        "Haaptiddi: sammeln heescht sammelen, vill gläich oder ähnlech Saachen zesummendroen: Mënzen sammelen, Champignone sichen, Sue sammelen, Informatiounen oder Iddien sammelen.",
-        "Formen: sammelt, sammelte, hat gesammelt. Et ass e regelméissegt Verb mam Akkusativ: etwas sammeln. Mat sich: sich sammeln — sech versammelen oder sech konzentréieren.",
+        "Haaptiddi: sammeln heescht sammelen, vill gläich oder änlech Saachen zesummendroen: Mënze sammelen, Champignone sichen, Sue sammelen, Informatiounen oder Iddie sammelen.",
+        "Formen: sammelt, sammelte, hat gesammelt. Et ass e reegelméissegt Verb mam Akkusativ: etwas sammeln. Mat sich: sich sammeln — sech versammelen oder sech konzentréieren.",
         "Beispiller: Briefmarken sammeln (Timberen als Hobby sammelen), Spenden sammeln (Done sammelen)."
       ],
       "examples": [
@@ -36277,7 +36271,7 @@ const A2_WORDS = [
         },
         {
           "de": "Wir sammeln Pilze im Wald.",
-          "lv": "Mir sammelen Champignonen am Bësch."
+          "lv": "Mir sammele Champignonen am Bësch."
         },
         {
           "de": "Die Schüler sammeln Geld für ein Tierheim.",
@@ -36296,8 +36290,8 @@ const A2_WORDS = [
         },
         {
           "word": "ernten",
-          "meaning": "ernten, raffen",
-          "example": "Im Herbst ernten wir Äpfel. – Am Hierscht ernte mir Äppel."
+          "meaning": "d'Recolte eranhuelen",
+          "example": "Im Herbst ernten wir Äpfel. – Am Hierscht huele mir d'Äppel eran."
         }
       ],
       "tip": [
@@ -36337,7 +36331,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "sammelen"
+                "sammele"
               ]
             }
           },
@@ -36387,7 +36381,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "ernten"
+                "eranhuelen"
               ]
             }
           }
@@ -36439,7 +36433,7 @@ const A2_WORDS = [
       "translation": "Saz",
       "explanation": [
         "Haaptiddi: der Satz ass de Saz — eng Rei Wierder, déi e komplette Gedanken ausdréckt. Am Sproochecours ass et e Grondbegrëff: Hauptsatz (Haaptsaz), Nebensatz (Niewesaz).",
-        "Pluralform: die Sätze (mat Umlaut). Geschlecht männlech: der Satz. D'Wuert huet och aner Bedeitungen, zum Beispill am Tennis oder an der Musek, mee um Niveau A2 ass d'Haaptbedeitung ‚Saz'.",
+        "Pluralform: die Sätze (mat Ëmlaut). Geschlecht männlech: der Satz. D'Wuert huet och aner Bedeitungen, zum Beispill am Tennis oder an der Musek, mee um Niveau A2 ass d'Haaptbedeitung ‚Saz'.",
         "Typesch Kombinatiounen: einen Satz bilden (e Saz bilden), einen Satz schreiben (e Saz schreiwen), ein ganzer Satz (e ganze Saz)."
       ],
       "examples": [
@@ -36593,13 +36587,13 @@ const A2_WORDS = [
   {
     "de": "Sauerkraut",
     "de_article": "das",
-    "lv": "Sauerkraut • Kabes",
+    "lv": "Sauerkraut",
     "level": "A2"
   },
   {
     "de": "saure Sahne",
     "de_article": "die",
-    "lv": "sauere Ram",
+    "lv": "Sauerram",
     "level": "A2"
   },
   {
@@ -36612,7 +36606,7 @@ const A2_WORDS = [
     "de": "Schachtel",
     "de_article": "die",
     "de_plural": "die Schachteln",
-    "lv": "Schachtel",
+    "lv": "Këscht • Kartrong",
     "level": "A2"
   },
   {
@@ -36646,18 +36640,18 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "schalten • ëmschalten",
       "explanation": [
-        "Haaptiddi: schalten heescht en Apparat, e Modus oder e Gang ëmschalten, zum Beispill de Kanal wiesselen, e Gang aleeën, d'Luucht astellen. Et ass e Wuert, dat mat Apparater a Schalter ze dinn huet.",
-        "Formen: schaltet, schaltete, hat geschaltet. Heefeg Konstruktiounen: in den zweiten Gang schalten (den zweete Gang aleeën), auf Grün schalten (op gréng sprangen), auf einen anderen Kanal schalten (op en anere Kanal ëmschalten).",
-        "Mat Präfixe kréie mir déi trennbar Verben einschalten (uschalten, umaachen) an ausschalten (ausschalten, ausmaachen): Ich schalte das Licht ein."
+        "Haaptiddi: schalten heescht en Apparat, e Modus oder e Gank ëmschalten, zum Beispill de Kanal wiesselen, e Gank aleeën, d'Luucht astellen. Et ass e Wuert, dat mat Apparater a Schalter ze dinn huet.",
+        "Formen: schaltet, schaltete, hat geschaltet. Heefeg Konstruktiounen: in den zweiten Gang schalten (den zweete Gank aleeën), auf Grün schalten (op gréng sprangen), auf einen anderen Kanal schalten (op en anere Kanal ëmschalten).",
+        "Mat Präfixe kréie mir déi trennbar Verben einschalten (aschalten, umaachen) an ausschalten (ausschalten, ausmaachen): Ich schalte das Licht ein."
       ],
       "examples": [
         {
           "de": "Die Ampel schaltet auf Grün.",
-          "lv": "D'Verkéiersluucht spréngt op gréng."
+          "lv": "D'Luucht spréngt op gréng."
         },
         {
           "de": "Er schaltet in den dritten Gang.",
-          "lv": "Hie schalt an den drëtte Gang."
+          "lv": "Hie schalt an den drëtte Gank."
         },
         {
           "de": "Schalte bitte auf einen anderen Kanal!",
@@ -36665,13 +36659,13 @@ const A2_WORDS = [
         },
         {
           "de": "Im Winter muss ich die Heizung auf Stufe drei schalten.",
-          "lv": "Am Wanter muss ech d'Heizung op Stuf dräi schalten."
+          "lv": "Am Wanter muss ech d'Heizung op Niveau dräi schalten."
         }
       ],
       "comparison": [
         {
           "word": "einschalten",
-          "meaning": "uschalten, umaachen",
+          "meaning": "aschalten, umaachen",
           "example": "Ich schalte den Fernseher ein. – Ech maachen de Fernseh un."
         },
         {
@@ -36681,7 +36675,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Fir un- an auszeschalten benotzt ee meeschtens einschalten an ausschalten."
+        "Fir an- an auszeschalte benotzt ee meeschtens einschalten an ausschalten."
       ],
       "important": [
         "Fir en Apparat unzemaachen, benotzt ee meeschtens einschalten oder anschalten, an net einfach schalten."
@@ -36722,7 +36716,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Gang"
+                "Gank"
               ]
             }
           },
@@ -36812,9 +36806,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "schaarf",
       "explanation": [
-        "Haaptiddi: scharf ass en Adjektiv mat e puer Bedeitungen. Bei engem Objet heescht et schaarf (scharfes Messer – schaarft Messer); bei engem Iessen schaarf, pikant (scharfes Essen). Am iwwerdroene Sënn kann et och abrupt oder staark heeschen: eine scharfe Kurve (eng schaarf Kéier), scharf bremsen (abrupt bremsen).",
-        "De Komparativ ass schärfer (mat Umlaut), de Superlativ am schärfsten. Virun engem Substantiv: ein scharfes Messer, scharfe Soße.",
-        "Gutt ze wëssen: scharf bezeechent de pikante Goût (Piment, Mieretich), net de gesalzene Goût — gesalzen heescht salzig."
+        "Haaptiddi: scharf ass en Adjektiv mat e puer Bedeitungen. Bei engem Objet heescht et schaarf (scharfes Messer – schaarft Messer); bei engem Iesse schaarf, pikant (scharfes Essen). Am iwwerdroene Sënn kann et och abrupt oder staark heeschen: eine scharfe Kurve (eng schaarf Kéier), scharf bremsen (abrupt bremsen).",
+        "De Komparativ ass schärfer (mat Ëmlaut), de Superlativ am schärfsten. Virun engem Substantiv: ein scharfes Messer, scharfe Soße.",
+        "Gutt ze wëssen: scharf bezeechent de pikante Goût (Piment, Mierréidech), net de gesalzene Goût — gesalzen heescht salzig."
       ],
       "examples": [
         {
@@ -36827,7 +36821,7 @@ const A2_WORDS = [
         },
         {
           "de": "Er mag scharfes Essen.",
-          "lv": "Hien huet schaarft Iessen gär."
+          "lv": "Hien huet schaarft Iesse gär."
         },
         {
           "de": "Vorsicht, hier kommt eine scharfe Kurve!",
@@ -36842,12 +36836,12 @@ const A2_WORDS = [
         },
         {
           "word": "würzig",
-          "meaning": "wierzeg, gutt gewierzt",
-          "example": "Der Käse schmeckt würzig. – De Kéis schmaacht wierzeg."
+          "meaning": "gehäerzt, gutt gewierzt",
+          "example": "Der Käse schmeckt würzig. – De Kéis schmaacht gehäerzt."
         }
       ],
       "tip": [
-        "Fir e schaarft Iessen benotzt een scharf; e mëllt Iessen beschreift een als mild."
+        "Fir e schaarft Iesse benotzt ee scharf; e mëllt Iesse beschreift een als mild."
       ],
       "important": [
         "Komparativ: schärfer (mat ä), an net scharfer."
@@ -36936,7 +36930,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "wierzeg"
+                "gehäerzt"
               ]
             }
           }
@@ -37014,7 +37008,7 @@ const A2_WORDS = [
     "de": "Scheibe",
     "de_article": "die",
     "de_plural": "die Scheiben",
-    "lv": "Schäiw • Tranche",
+    "lv": "Scheif • Tranche",
     "level": "A2"
   },
   {
@@ -37028,7 +37022,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: scheinen ass e Verb mat zwou Bedeitungen. Éischt Bedeitung: schéngen, blénken — fir d'Sonn, de Mound, d'Luucht: Die Sonne scheint. Zweet Bedeitung: schéngen, ausgesinn — mat zu + Infinitiv oder mat Es scheint, dass …",
         "Formen: scheint, schien, hat geschienen. An der Bedeitung ‚schéngen, ausgesinn' gëtt d'Verb meeschtens mat zu gebraucht: Er scheint müde zu sein. Onperséinlech Konstruktioun: Es scheint, dass sie krank ist.",
-        "Fir Luucht, déi vun enger Quell kënnt (Sonn, Lamp), seet ee dacks leuchten oder scheinen; de Glanz vun enger Uewerfläch heescht glänzen."
+        "Fir Liicht, dat vun enger Quell kënnt (Sonn, Luucht), seet een dacks leuchten oder scheinen; de Glanz vun enger Uewerfläch heescht glänzen."
       ],
       "examples": [
         {
@@ -37061,7 +37055,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Am Wiederbericht ass Die Sonne scheint e ganz heefege Saz."
+        "An der Wiederprevisioun ass Die Sonne scheint e ganz heefege Saz."
       ],
       "important": [
         "An der Bedeitung ‚schéngen, ausgesinn' gëtt scheinen meeschtens mat zu + Infinitiv gebraucht.",
@@ -37194,7 +37188,7 @@ const A2_WORDS = [
   },
   {
     "de": "schieben",
-    "lv": "drécken • schieben",
+    "lv": "drécken • stoussen",
     "level": "A2"
   },
   {
@@ -37244,19 +37238,19 @@ const A2_WORDS = [
   {
     "de": "Schlagsahne",
     "de_article": "die",
-    "lv": "Schlagram",
+    "lv": "Schlagsan • Klappschmant",
     "level": "A2"
   },
   {
     "de": "Schlange",
     "de_article": "die",
     "de_plural": "die Schlangen",
-    "lv": "Schlaang • Queue",
+    "lv": "Schlaang",
     "level": "A2",
     "study": {
       "id": "a2-schlange",
       "layout": "standardStudy",
-      "translation": "Schlaang • Queue",
+      "translation": "Schlaang",
       "explanation": [
         "Haaptiddi: die Schlange ass e Wuert mat zwou Bedeitungen: Schlaang (d'Déier) a Schlaang vu Leit (Leit, déi un der Keess oder un der Entrée waarden). Pluralform: die Schlangen.",
         "Schlaang stoen heescht op Däitsch Schlange stehen. Bei der Schlaang als Déier begéint een dacks d'Wierder giftig (gëfteg) a beißen (bäissen)."
@@ -37415,7 +37409,7 @@ const A2_WORDS = [
       "translation": "zoumaachen",
       "explanation": [
         "Haaptiddi: schließen heescht zoumaachen (eng Dier, eng Fënster, d'Aen), mee och zoumaachen am Sënn vun ‚net méi op sinn' (Geschäft, Bank) an ofschléissen (e Kontrakt). De Géigendeel ass öffnen.",
-        "Formen: schließt, schloss, hat geschlossen (staarkt Verb). Et ass méi gehuewen wéi zumachen, dat am Gespréich gebraucht gëtt. Den Zoustand gëtt mat geschlossen ausgedréckt: Die Bank ist geschlossen.",
+        "Formen: schließt, schloss, hat geschlossen (staarkt Verb). Et ass méi gehuewe wéi zumachen, dat am Gespréich gebraucht gëtt. Den Zoustand gëtt mat geschlossen ausgedréckt: Die Bank ist geschlossen.",
         "Mat Präfixe kréie mir aner Verben: abschließen (ofspären), anschließen (uschléissen), einschließen (aspären)."
       ],
       "examples": [
@@ -37610,7 +37604,7 @@ const A2_WORDS = [
       "translation": "Schlass",
       "explanation": [
         "Haaptiddi: das Schloss ass e Wuert mat zwou Bedeitungen. Éischt Bedeitung: Schlass, e präsentabelt Gebai, dacks mat engem Park (Schloss Neuschwanstein). Zweet Bedeitung: Schlass vun enger Dier, enger Täsch oder vun engem Vëlo.",
-        "Pluralform: die Schlösser (mat Umlaut). D'Wuert ass verwandt mat schließen: d'Schlass ass dat, wat zoumécht. De Kontext hëlleft, d'Bedeitungen z'ënnerscheeden: besichtigen, König, Park — Schlass als Gebai; Schlüssel, Tür, Fahrrad — Schlass vun enger Dier. Op Lëtzebuergesch ass et d'selwecht: Schlass heescht souwuel dat eent wéi dat anert."
+        "Pluralform: die Schlösser (mat Ëmlaut). D'Wuert ass verwandt mat schließen: d'Schlass ass dat, wat zoumécht. De Kontext hëlleft, d'Bedeitungen z'ënnerscheeden: besichtigen, König, Park — Schlass als Gebai; Schlüssel, Tür, Fahrrad — Schlass vun enger Dier. Op Lëtzebuergesch ass et d'selwecht: Schlass heescht souwuel dat eent wéi dat anert."
       ],
       "examples": [
         {
@@ -37643,7 +37637,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Burg ass eng mëttelalterlech Buerg, Schloss — e méi spéidert, präsentabelt Schlass oder e Herrenhaus."
+        "Burg ass eng mëttelalterlech Buerg, Schloss — e méi spéidert, präsentabelt Schlass oder en Härenhaus."
       ],
       "important": [
         "D'Pluralform ass die Schlösser, an net die Schlosse."
@@ -37805,14 +37799,14 @@ const A2_WORDS = [
     "de": "Schnitzel",
     "de_article": "das",
     "de_plural": "die Schnitzel",
-    "lv": "Schnitzel • Escalope",
+    "lv": "Schnitzel",
     "level": "A2"
   },
   {
     "de": "Schnuller",
     "de_article": "der",
     "de_plural": "die Schnuller",
-    "lv": "Tutti • Nuddi",
+    "lv": "Suckel",
     "level": "A2"
   },
   {
@@ -37833,7 +37827,7 @@ const A2_WORDS = [
     "de": "Schnürsenkel",
     "de_article": "der",
     "de_plural": "die Schnürsenkel",
-    "lv": "Schongsbändel",
+    "lv": "Schongstréckel",
     "level": "A2"
   },
   {
@@ -37845,7 +37839,7 @@ const A2_WORDS = [
   },
   {
     "de": "schreien",
-    "lv": "jäizen • kräischen",
+    "lv": "jäizen",
     "level": "A2"
   },
   {
@@ -37876,7 +37870,7 @@ const A2_WORDS = [
     "de": "Schulbank",
     "de_article": "die",
     "de_plural": "die Schulbänke",
-    "lv": "Schoulbank",
+    "lv": "Schoulbänk",
     "level": "A2"
   },
   {
@@ -37891,7 +37885,7 @@ const A2_WORDS = [
       "translation": "Schold • Scholden",
       "explanation": [
         "Haaptiddi: die Schuld ass d'Schold, d'Verantwortung fir e schlecht Resultat: Es ist nicht deine Schuld. Den Ausdrock Schuld haben an + Dativ heescht ‚un eppes Schold sinn'.",
-        "Am Plural bezeechent die Schulden d'Scholden, d'Suen, déi ee schëlleg ass: Schulden haben. Am Singular heescht die Schuld d'Schold; Geldscholde ginn meeschtens am Plural ausgedréckt.",
+        "Am Plural bezeechent die Schulden d'Scholden, d'Suen, déi ee schëlleg ass: Schulden haben. Am Singular heescht die Schuld d'Schold; Geldscholde gi meeschtens am Plural ausgedréckt.",
         "Kombinatiounen: jemandem die Schuld geben (engem d'Schold ginn), die Schuld auf sich nehmen (d'Schold op sech huelen)."
       ],
       "examples": [
@@ -37928,7 +37922,7 @@ const A2_WORDS = [
         "Scholden — bal ëmmer am Plural: Schulden haben, Schulden machen."
       ],
       "important": [
-        "Fir eng Geldschold seet een bei jemandem Schulden haben (bei engem Scholden hunn)."
+        "Fir eng Geldschold seet ee bei jemandem Schulden haben (bei engem Scholden hunn)."
       ],
       "sectionAccents": {
         "explanation": {
@@ -38046,7 +38040,7 @@ const A2_WORDS = [
     "de": "Schürze",
     "de_article": "die",
     "de_plural": "die Schürzen",
-    "lv": "Schiirz",
+    "lv": "Schiertech",
     "level": "A2"
   },
   {
@@ -38075,7 +38069,7 @@ const A2_WORDS = [
   },
   {
     "de": "schweigen",
-    "lv": "schweien",
+    "lv": "roueg sinn • näischt soen",
     "level": "A2"
   },
   {
@@ -38110,7 +38104,7 @@ const A2_WORDS = [
         },
         {
           "de": "Die Prüfung war schwer.",
-          "lv": "Den Examen war schwéier."
+          "lv": "Den Exame war schwéier."
         },
         {
           "de": "Er ist schwer krank.",
@@ -38134,7 +38128,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Fir d'Gewiicht benotzt een schwer; fir eng schwiereg Aufgab kann een och schwierig benotzen."
+        "Fir d'Gewiicht benotzt ee schwer; fir eng schwiereg Aufgab kann een och schwierig benotzen."
       ],
       "important": [
         "Schwierig geet ëm Schwieregkeeten, net ëm d'Gewiicht: fir eng schwéier Wallis seet ee meeschtens schwer."
@@ -38262,7 +38256,7 @@ const A2_WORDS = [
     "de": "Schwimmbecken",
     "de_article": "das",
     "de_plural": "die Schwimmbecken",
-    "lv": "Schwämmbaseng • Piscine",
+    "lv": "Schwammbaseng • Piscine",
     "level": "A2"
   },
   {
@@ -38274,14 +38268,14 @@ const A2_WORDS = [
   },
   {
     "de": "schwitzen",
-    "lv": "schwëtzen",
+    "lv": "schweessen",
     "level": "A2"
   },
   {
     "de": "See",
     "de_article": "der",
     "de_plural": "die Seen",
-    "lv": "Weier • Séi",
+    "lv": "Séi • Weier",
     "level": "A2"
   },
   {
@@ -38323,7 +38317,7 @@ const A2_WORDS = [
     "de": "Semmel",
     "de_article": "die",
     "de_plural": "die Semmeln",
-    "lv": "Bréitchen • Weck",
+    "lv": "Bréitchen",
     "level": "A2"
   },
   {
@@ -38347,14 +38341,14 @@ const A2_WORDS = [
   },
   {
     "de": "servieren",
-    "lv": "servéieren",
+    "lv": "zerwéieren",
     "level": "A2"
   },
   {
     "de": "Serviette",
     "de_article": "die",
     "de_plural": "die Servietten",
-    "lv": "Serviette",
+    "lv": "Zerwéit",
     "level": "A2"
   },
   {
@@ -38374,7 +38368,7 @@ const A2_WORDS = [
   {
     "de": "Shorts",
     "de_article": "die",
-    "lv": "Shorts",
+    "lv": "Short",
     "level": "A2"
   },
   {
@@ -38394,7 +38388,7 @@ const A2_WORDS = [
   },
   {
     "de": "sich beeilen",
-    "lv": "sech dabeien • sech presséieren",
+    "lv": "sech fläissen • sech presséieren",
     "level": "A2"
   },
   {
@@ -38440,10 +38434,10 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Am Alldag ginn sein oder liegen dacks duer; sich befinden ass méi gehuewen."
+        "Am Alldag gi sein oder liegen dacks duer; sich befinden ass méi gehuewen."
       ],
       "important": [
-        "D'Reflexivpronomen ännert sech: ich befinde mich, du befindest dich, er befindet sich."
+        "De Reflexivpronomen ännert sech: ich befinde mich, du befindest dich, er befindet sich."
       ],
       "sectionAccents": {
         "explanation": {
@@ -38607,7 +38601,7 @@ const A2_WORDS = [
   },
   {
     "de": "sich setzen",
-    "lv": "sech sëtzen",
+    "lv": "sech setzen",
     "level": "A2"
   },
   {
@@ -38622,7 +38616,7 @@ const A2_WORDS = [
   },
   {
     "de": "sich umziehen",
-    "lv": "sech ëmdoen",
+    "lv": "sech anescht undoen",
     "level": "A2"
   },
   {
@@ -38782,12 +38776,12 @@ const A2_WORDS = [
   },
   {
     "de": "sich verabreden",
-    "lv": "sech verofreden",
+    "lv": "e Rendez-vous ausmaachen",
     "level": "A2"
   },
   {
     "de": "sich verabschieden",
-    "lv": "äddi soen • sech verabschieden",
+    "lv": "Äddi soen",
     "level": "A2"
   },
   {
@@ -38828,7 +38822,7 @@ const A2_WORDS = [
     "de": "Sieg",
     "de_article": "der",
     "de_plural": "die Siege",
-    "lv": "Sieg",
+    "lv": "Victoire",
     "level": "A2"
   },
   {
@@ -38875,7 +38869,7 @@ const A2_WORDS = [
       "translation": "sëtzen",
       "explanation": [
         "Haaptiddi: sitzen heescht sëtzen — an enger Sëtzpositioun sinn, ouni Beweegung. Et äntwert op d'Fro wo? (wou?) a verlaangt den Dativ: auf dem Stuhl, im Café.",
-        "Formen: sitzt, saß, hat gesessen (am Süden och ist gesessen). Fir d'Beweegung benotzt een setzen / sich setzen (setzen, sech setzen) mam Akkusativ."
+        "Formen: sitzt, saß, hat gesessen (am Süden och ist gesessen). Fir d'Beweegung benotzt ee setzen / sich setzen (setzen, sech setzen) mam Akkusativ."
       ],
       "examples": [
         {
@@ -39038,8 +39032,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "setzen",
       "explanation": [
-        "Haaptiddi: setzen heescht, eng Persoun hisetzen oder eppes esou stellen, datt et sëtzt. Meeschtens mam Akkusativ: jemanden setzen. Am heefegste gesäis du et als reflexivt Verb sich setzen — sech hisetzen.",
-        "Formen: setzt, setzte, hat gesetzt. Et äntwert op d'Fro wohin? (wouhin?), duerfir steet dat Nomen duerno am Akkusativ: auf den Stuhl. Fir den Zoustand gëtt et sitzen."
+        "Haaptiddi: setzen heescht, eng Persoun niddersetzen oder eppes esou stellen, datt et sëtzt. Meeschtens mam Akkusativ: jemanden setzen. Am heefegste gesäis du et als reflexivt Verb sich setzen — sech setzen.",
+        "Formen: setzt, setzte, hat gesetzt. Et äntwert op d'Fro wohin? (wouhin?), duerfir steet den Nomen duerno am Akkusativ: auf den Stuhl. Fir den Zoustand gëtt et sitzen."
       ],
       "examples": [
         {
@@ -39067,7 +39061,7 @@ const A2_WORDS = [
         },
         {
           "word": "sich hinsetzen",
-          "meaning": "sech hisetzen (Ëmgangssprooch)",
+          "meaning": "sech niddersetzen (Ëmgangssprooch)",
           "example": "Setz dich hin! – Setz dech!"
         }
       ],
@@ -39075,7 +39069,7 @@ const A2_WORDS = [
         "Wohin? – setzen / sich setzen + Akkusativ; wo? – sitzen + Dativ."
       ],
       "important": [
-        "Setzen (regelméisseg) a sitzen (staark) sinn net datselwecht Verb, och wa se ähnlech klénge. Am Lëtzebuergeschen ass et ähnlech: e Kand setzen, mee um Stull sëtzen."
+        "Setzen (reegelméisseg) a sitzen (staark) sinn net dat selwecht Verb, och wa se änlech klénge. Am Lëtzebuergeschen ass et änlech: e Kand setzen, mee um Stull sëtzen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -39085,8 +39079,8 @@ const A2_WORDS = [
             "setzt"
           ],
           "purple": [
-            "hisetzen",
-            "sech hisetzen"
+            "niddersetzen",
+            "sech setzen"
           ],
           "green": [
             "sitzen"
@@ -39163,7 +39157,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "hisetzen"
+                "niddersetzen"
               ]
             }
           }
@@ -39203,7 +39197,7 @@ const A2_WORDS = [
     "de": "Ski",
     "de_article": "der",
     "de_plural": "die Ski",
-    "lv": "Ski",
+    "lv": "Schi",
     "level": "A2"
   },
   {
@@ -39249,13 +39243,13 @@ const A2_WORDS = [
         },
         {
           "word": "sofort",
-          "meaning": "direkt, sofort",
+          "meaning": "direkt",
           "example": "Komm sofort her! – Komm direkt heihinner!"
         }
       ],
       "tip": [
         "Sobald mécht ëmmer en Niewesaz op: d'Verb steet um Enn.",
-        "Fir eppes Zukünftegt geet am Däitschen am Niewesaz dacks de Presens duer: sobald ich zu Hause bin."
+        "Fir eppes Zukünftegt geet am Däitschen am Niewesaz dacks de Präsens duer: sobald ich zu Hause bin."
       ],
       "important": [
         "D'Konjunktioun sobald gëtt zesumme geschriwwen; net mat so bald (sou séier) verwiesselen."
@@ -39464,7 +39458,7 @@ const A2_WORDS = [
         {
           "word": "andernfalls",
           "meaning": "am anere Fall (méi formell)",
-          "example": "Bitte zahlen Sie, andernfalls müssen wir mahnen. – Bezuelt w.e.g., am anere Fall musse mir Iech eng Mahnung schécken."
+          "example": "Bitte zahlen Sie, andernfalls müssen wir mahnen. – Bezuelt w.e.g., am anere Fall musse mir Iech e Rappel schécken."
         },
         {
           "word": "ansonsten",
@@ -39598,7 +39592,7 @@ const A2_WORDS = [
     "de": "Soße",
     "de_article": "die",
     "de_plural": "die Soßen",
-    "lv": "Zooss • Sauce",
+    "lv": "Zooss",
     "level": "A2"
   },
   {
@@ -39795,7 +39789,7 @@ const A2_WORDS = [
     "de": "Staubsauger",
     "de_article": "der",
     "de_plural": "die Staubsauger",
-    "lv": "Staubsauger • Aspirateur",
+    "lv": "Staubsauger",
     "level": "A2"
   },
   {
@@ -39843,7 +39837,7 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "stellen",
-          "meaning": "stellen (eppes riicht hisetzen)",
+          "meaning": "stellen (eppes riicht opstellen)",
           "example": "Ich stelle das Glas auf den Tisch. – Ech stellen d'Glas op den Dësch."
         },
         {
@@ -40005,7 +39999,7 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "legen",
-          "meaning": "leeën (eppes flaach hileeën)",
+          "meaning": "leeën (eppes flaach nidderleeën)",
           "example": "Ich lege das Buch auf den Tisch. – Ech leeën d'Buch op den Dësch."
         },
         {
@@ -40140,7 +40134,7 @@ const A2_WORDS = [
     "de": "Stehlampe",
     "de_article": "die",
     "de_plural": "die Stehlampen",
-    "lv": "Stoulamp • Lampadaire",
+    "lv": "Steeluucht",
     "level": "A2"
   },
   {
@@ -40159,7 +40153,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: steigen heescht klammen an eropgoen, also no uewe goen oder an e Gefier eraklammen. Bei Präisser, Temperatur an Niveau heescht et wuessen, eropgoen.",
         "Formen: steigt, stieg, ist gestiegen (Hëllefsverb sein). Heefeg Konstruktiounen: auf einen Berg steigen (op e Bierg klammen), in den Bus steigen (an de Bus klammen), Die Preise steigen (d'Präisser ginn erop).",
-        "Mat Präfixen: einsteigen (aklammen), aussteigen (ausklammen), umsteigen (ëmklammen)."
+        "Mat Präfixen: einsteigen (eraklammen), aussteigen (erausklammen), umsteigen (ëmklammen)."
       ],
       "examples": [
         {
@@ -40187,8 +40181,8 @@ const A2_WORDS = [
         },
         {
           "word": "einsteigen",
-          "meaning": "aklammen",
-          "example": "Steigen Sie bitte hier ein. – Klammt w.e.g. hei an."
+          "meaning": "eraklammen",
+          "example": "Steigen Sie bitte hier ein. – Klammt w.e.g. hei eran."
         }
       ],
       "tip": [
@@ -40284,7 +40278,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "aklammen"
+                "eraklammen"
               ]
             }
           }
@@ -40309,14 +40303,14 @@ const A2_WORDS = [
     "de": "Stelle",
     "de_article": "die",
     "de_plural": "die Stellen",
-    "lv": "Plaz • Stell",
+    "lv": "Plaz",
     "level": "A2",
     "study": {
       "id": "a2-stelle",
       "layout": "standardStudy",
-      "translation": "Plaz • Stell",
+      "translation": "Plaz",
       "explanation": [
-        "Haaptiddi: die Stelle ass eng Plaz, mee net nëmmen am räimleche Sënn. Et ass eng konkret Plaz (an dieser Stelle – op dëser Plaz), eng Aarbechtsplaz oder e Posten (eine Stelle suchen) an eng Plaz an enger Situatioun (an deiner Stelle – an denger Plaz).",
+        "Haaptiddi: die Stelle ass eng Plaz, mee net nëmmen am Sënn vu Raum. Et ass eng konkret Plaz (an dieser Stelle – op dëser Plaz), eng Aarbechtsplaz oder e Posten (eine Stelle suchen) an eng Plaz an enger Situatioun (an deiner Stelle – an denger Plaz).",
         "Plural: die Stellen. Heefeg Ausdréck: eine Stelle suchen / finden / haben, an erster Stelle (op der éischter Plaz), an deiner Stelle (an denger Plaz). Fir eng Sëtzplaz oder eng ëffentlech Plaz gëtt en anert Wuert benotzt — der Platz."
       ],
       "examples": [
@@ -40326,7 +40320,7 @@ const A2_WORDS = [
         },
         {
           "de": "Er sucht eine neue Stelle als Lehrer.",
-          "lv": "Hie sicht eng nei Stell als Léierer."
+          "lv": "Hie sicht eng nei Plaz als Enseignant."
         },
         {
           "de": "An deiner Stelle würde ich nicht warten.",
@@ -40392,7 +40386,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Stell"
+                "Plaz"
               ]
             }
           },
@@ -40556,7 +40550,7 @@ const A2_WORDS = [
         "Mat Das stimmt! oder Stimmt! bestätegs du, wat en anere gesot huet."
       ],
       "important": [
-        "Bei Walen fir eng Partei oder e Kandidat heescht et meeschtens wählen; stimmen für gëtt bei engem Vote iwwer e Virschlag benotzt."
+        "Bei Wale fir eng Partei oder e Kandidat heescht et meeschtens wählen; stimmen für gëtt bei engem Vote iwwer e Virschlag benotzt."
       ],
       "sectionAccents": {
         "explanation": {
@@ -40668,7 +40662,7 @@ const A2_WORDS = [
   },
   {
     "de": "stinken",
-    "lv": "stinken",
+    "lv": "sténken",
     "level": "A2"
   },
   {
@@ -40682,7 +40676,7 @@ const A2_WORDS = [
     "de": "Stock",
     "de_article": "der",
     "de_plural": "die Stöcke",
-    "lv": "Stack",
+    "lv": "Bengel",
     "level": "A2"
   },
   {
@@ -40851,7 +40845,7 @@ const A2_WORDS = [
     "de": "Storch",
     "de_article": "der",
     "de_plural": "die Störche",
-    "lv": "Stuerk",
+    "lv": "Storch",
     "level": "A2"
   },
   {
@@ -40888,21 +40882,21 @@ const A2_WORDS = [
   },
   {
     "de": "streicheln",
-    "lv": "sträichelen",
+    "lv": "heemelen • stréilen",
     "level": "A2"
   },
   {
     "de": "Streichholz",
     "de_article": "das",
     "de_plural": "die Streichhölzer",
-    "lv": "Fixfeier • Allumette",
+    "lv": "Fixspoun",
     "level": "A2"
   },
   {
     "de": "Streit",
     "de_article": "der",
     "de_plural": "die Streite",
-    "lv": "Sträit • Kabbel",
+    "lv": "Sträit",
     "level": "A2"
   },
   {
@@ -40938,7 +40932,7 @@ const A2_WORDS = [
     "de": "Summe",
     "de_article": "die",
     "de_plural": "die Summen",
-    "lv": "Zomm • Summ",
+    "lv": "Zomm",
     "level": "A2"
   },
   {
@@ -40972,7 +40966,7 @@ const A2_WORDS = [
     "de": "Tablett",
     "de_article": "das",
     "de_plural": "die Tabletts",
-    "lv": "Plateau • Tablett",
+    "lv": "Platto",
     "level": "A2"
   },
   {
@@ -40999,7 +40993,7 @@ const A2_WORDS = [
       "examples": [
         {
           "de": "Der Lehrer schreibt ein Wort an die Tafel.",
-          "lv": "De Léierer schreift e Wuert op d'Tafel."
+          "lv": "Den Enseignant schreift e Wuert op d'Tafel."
         },
         {
           "de": "Eine Tafel Schokolade, bitte.",
@@ -41228,7 +41222,7 @@ const A2_WORDS = [
     "de": "Teekanne",
     "de_article": "die",
     "de_plural": "die Teekannen",
-    "lv": "Téikan",
+    "lv": "Téikrou",
     "level": "A2"
   },
   {
@@ -41419,7 +41413,7 @@ const A2_WORDS = [
     "de": "Tennisschläger",
     "de_article": "der",
     "de_plural": "die Tennisschläger",
-    "lv": "Tennisrakett",
+    "lv": "Tennisrackett",
     "level": "A2"
   },
   {
@@ -41441,7 +41435,7 @@ const A2_WORDS = [
       "translation": "Rendez-vous • Termin",
       "explanation": [
         "Haaptiddi: der Termin ass eng Zäit, déi ofgemaach ass, oder e Rendez-vous (beim Dokter, beim Coiffer, mam Chef) an och eng Frist, bis wéini eppes gemaach muss sinn. Op Lëtzebuergesch heescht dat dacks „Rendez-vous“ oder „Termin“.",
-        "Plural: die Termine. Heefeg Ausdréck: einen Termin haben (e Rendez-vous hunn), einen Termin vereinbaren (e Rendez-vous ausmaachen), einen Termin absagen (ofsoen). D'Bedeitung Frist steet och an Abgabetermin (Ofgabdatum)."
+        "Plural: die Termine. Heefeg Ausdréck: einen Termin haben (e Rendez-vous hunn), einen Termin vereinbaren (e Rendez-vous ausmaachen), einen Termin absagen (ofsoen). D'Bedeitung Frist steet och an Abgabetermin (den Datum, fir ofzeginn)."
       ],
       "examples": [
         {
@@ -41454,7 +41448,7 @@ const A2_WORDS = [
         },
         {
           "de": "Der Termin für die Abgabe ist am Freitag.",
-          "lv": "D'Frist fir d'Ofgab ass e Freideg."
+          "lv": "D'Frist fir ofzeginn ass e Freideg."
         },
         {
           "de": "Leider muss ich den Termin absagen.",
@@ -41622,7 +41616,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: tief ass en Adjektiv, dat déif heescht (Séi, Lach, Schlof) an och niddreg (bei enger Stëmm, engem Toun oder enger ganz niddreger Temperatur). De Géigendeel vun „déif“ ass flach, bei der Stëmm — hoch.",
         "Steigerung: tief, tiefer, am tiefsten. Als Adverb heescht et „déif“: tief atmen (déif ootmen), tief schlafen (déif schlofen).",
-        "Fir en niddrege Plafong oder niddreg Präisser gëtt tief normalerweis net benotzt; do heescht et niedrig."
+        "Fir en niddrege Plaffong oder niddreg Präisser gëtt tief normalerweis net benotzt; do heescht et niedrig."
       ],
       "examples": [
         {
@@ -41639,7 +41633,7 @@ const A2_WORDS = [
         },
         {
           "de": "Atme tief ein!",
-          "lv": "Ootem déif an!"
+          "lv": "Otem déif an!"
         }
       ],
       "comparison": [
@@ -41658,7 +41652,7 @@ const A2_WORDS = [
         "En déiwe Séi, en déift Lach, eng déif Nuecht — och am Däitschen tief."
       ],
       "important": [
-        "Niddreg Präisser oder en niddrege Plafong sinn niedrig, net tief."
+        "Niddreg Präisser oder en niddrege Plaffong sinn niedrig, net tief."
       ],
       "sectionAccents": {
         "explanation": {
@@ -41810,12 +41804,12 @@ const A2_WORDS = [
   },
   {
     "de": "toll",
-    "lv": "toll • super",
+    "lv": "flott • super",
     "level": "A2",
     "study": {
       "id": "a2-toll",
       "layout": "standardStudy",
-      "translation": "toll • super",
+      "translation": "flott • super",
       "explanation": [
         "Haaptiddi: toll ass en Adjektiv aus der Ëmgangssprooch, mat deem s du Unerkennung ausdréckst: super, flott, wonnerbar. Et ass en einfache Wee, fir eng Iddi, eng Persoun, en Evenement oder eng Saach ze luewen.",
         "Et steet souwuel virun engem Nomen (eine tolle Idee) wéi och no engem Verb (Das ist toll!). Komparativ: toller, Superlativ — am tollsten. Et kléngt dacks als Ausruff: Toll!"
@@ -41982,7 +41976,7 @@ const A2_WORDS = [
     "de": "Tor",
     "de_article": "das",
     "de_plural": "die Tore",
-    "lv": "Paart • Goal",
+    "lv": "Paart • Gol",
     "level": "A2"
   },
   {
@@ -41996,7 +41990,7 @@ const A2_WORDS = [
     "de": "Torwart",
     "de_article": "der",
     "de_plural": "die Torwarte",
-    "lv": "Goalkeeper • Goalie",
+    "lv": "Golkipp",
     "level": "A2"
   },
   {
@@ -42025,8 +42019,8 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "droen",
       "explanation": [
-        "Haaptiddi: tragen heescht droen (eppes Schweieres an den Hänn, op der Schëller) an och droen am Sënn vun undoen (Kleeder, Brëll, Bijouen). Et ass e staarkt Verb mam Akkusativ. Am Lëtzebuergeschen ass et genee esou: droen deckt béid Bedeitungen.",
-        "Formen: trägt, trug, hat getragen (mat Ëmlaut an der zweeter an drëtter Persoun: ich trage, du trägst, er trägt). Das Kleid tragen — d'Kleed undoen; die Tasche tragen — d'Täsch droen.",
+        "Haaptiddi: tragen heescht droen (eppes Schwéieres an den Hänn, op der Schëller) an och droen am Sënn vun unhunn (Kleeder, Brëll, Bijouen). Et ass e staarkt Verb mam Akkusativ. Am Lëtzebuergeschen ass et genee esou: droen deckt béid Bedeitungen.",
+        "Formen: trägt, trug, hat getragen (mat Ëmlaut an der zweeter an drëtter Persoun: ich trage, du trägst, er trägt). Das Kleid tragen — d'Kleed unhunn; die Tasche tragen — d'Täsch droen.",
         "Wann eppes bei dech oder bei en aneren higebruecht gëtt, heescht et meeschtens bringen."
       ],
       "examples": [
@@ -42036,7 +42030,7 @@ const A2_WORDS = [
         },
         {
           "de": "Er trägt immer eine Brille.",
-          "lv": "Hien dréit ëmmer eng Brëll."
+          "lv": "Hien dréit ëmmer e Brëll."
         },
         {
           "de": "Kannst du mir helfen, den Tisch zu tragen?",
@@ -42060,7 +42054,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Tragen deckt souwuel „droen“ wéi och „undoen“ of; de Kontext weist, wat gemengt ass."
+        "Tragen deckt souwuel „droen“ wéi och „unhunn“ of; de Kontext weist, wat gemengt ass."
       ],
       "important": [
         "Du trägst, er trägt — mat Ëmlaut, mee ich trage ouni."
@@ -42074,7 +42068,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "droen",
-            "undoen",
+            "unhunn",
             "béid Bedeitungen"
           ],
           "green": [
@@ -42248,7 +42242,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "treffen",
       "explanation": [
-        "Haaptiddi: treffen heescht, engem begéinen, dacks zoufälleg oder no enger Ofmaach. Basiskonstruktioun: jemanden treffen (Akkusativ). Géigesäiteg: sich treffen — sech treffen (mat mit + Dativ).",
+        "Haaptiddi: treffen heescht, engem begéinen, dacks zoufälleg oder no enger Ofmaachung. Basiskonstruktioun: jemanden treffen (Akkusativ). Géigesäiteg: sich treffen — sech treffen (mat mit + Dativ).",
         "Formen: trifft, traf, hat getroffen (e gëtt i: du triffst, er trifft). D'Verb heescht och „d'Zil treffen“ an „eng Decisioun huelen“ (eine Entscheidung treffen)."
       ],
       "examples": [
@@ -42272,7 +42266,7 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "kennenlernen",
-          "meaning": "kenneléieren",
+          "meaning": "kenne léieren",
           "example": "Ich lerne ihn morgen kennen. – Ech léieren hie muer kennen."
         },
         {
@@ -42358,7 +42352,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "kenneléieren"
+                "kenne léieren"
               ]
             }
           },
@@ -42541,7 +42535,7 @@ const A2_WORDS = [
         {
           "word": "restlich",
           "meaning": "iwwreg, wat nach bleift",
-          "example": "Das restliche Geld spare ich. – Dat iwwregt Geld spueren ech."
+          "example": "Das restliche Geld spare ich. – Dat Geld, dat iwwreg ass, spueren ech."
         },
         {
           "word": "überflüssig",
@@ -42553,7 +42547,7 @@ const A2_WORDS = [
         "Fir ze soen, datt eppes nach do ass, gëtt übrig sein oder übrig bleiben benotzt."
       ],
       "important": [
-        "Übrig (iwwreg) an überflüssig (iwwerflësseg) klénge änlech, mee bedeite verschidde Saachen."
+        "Übrig (iwwreg) an überflüssig (iwwerflësseg) kléngen änlech, mee bedeite verschidde Saachen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -42829,7 +42823,7 @@ const A2_WORDS = [
   },
   {
     "de": "umarmen",
-    "lv": "ëmarmen",
+    "lv": "ëmäerbelen",
     "level": "A2"
   },
   {
@@ -43004,7 +42998,7 @@ const A2_WORDS = [
   },
   {
     "de": "unangenehm",
-    "lv": "desagreabel • onugenehm",
+    "lv": "desagreabel • onangeneem",
     "level": "A2"
   },
   {
@@ -43039,7 +43033,7 @@ const A2_WORDS = [
   {
     "de": "Unterricht",
     "de_article": "der",
-    "lv": "Cours • Ënnerriicht",
+    "lv": "Cours • Unterrecht",
     "level": "A2"
   },
   {
@@ -43070,7 +43064,7 @@ const A2_WORDS = [
     "de": "Untertasse",
     "de_article": "die",
     "de_plural": "die Untertassen",
-    "lv": "Ënnertas",
+    "lv": "Tellerchen",
     "level": "A2"
   },
   {
@@ -43089,13 +43083,13 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Vakanz • Congé",
       "explanation": [
-        "Haaptiddi: der Urlaub ass de Congé — bezuelt Fräizäit vun der Aarbecht, wou s du dech erhuels oder reess. Fir Schüler a Studenten heescht et amplaz die Ferien.",
+        "Haaptiddi: der Urlaub ass de Congé — bezuelt Fräizäit vun der Aarbecht, wou s du dech erhëls oder rees. Fir Schüler a Studenten heescht et amplaz die Ferien.",
         "D'Wuert gëtt normalerweis am Singular benotzt (de Plural die Urlaube ass rar). Heefeg Ausdréck: Urlaub haben / nehmen (Congé huelen), in Urlaub fahren (an d'Vakanz fueren), im Urlaub sein (an der Vakanz sinn)."
       ],
       "examples": [
         {
           "de": "Ich habe im August drei Wochen Urlaub.",
-          "lv": "Ech hunn am August dräi Wochen Congé."
+          "lv": "Ech hunn am August dräi Woche Congé."
         },
         {
           "de": "Wir fahren im Sommer in den Urlaub.",
@@ -43123,7 +43117,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Congé vun der Aarbecht heescht Urlaub, Schoulvakanz awer Ferien. Opgepasst: d'lëtzebuergescht „Vakanz“ kann béides sinn."
+        "Congé vun der Aarbecht heescht Urlaub, Schoulvakanz awer Ferien. Opgepasst: d'lëtzebuergescht „Vakanz“ ka béides sinn."
       ],
       "important": [
         "Der Urlaub ass männlech, a meeschtens brauchs du kee Plural."
@@ -43252,7 +43246,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "verbannen",
       "explanation": [
-        "Haaptiddi: verbinden heescht verbannen (zwou Saachen, Plazen, Leit um Telefon) an och eng Wonn verbannen. Basis: etwas mit etwas verbinden. Am Lëtzebuergeschen huet „verbannen“ déiselwecht zwou Bedeitungen.",
+        "Haaptiddi: verbinden heescht verbannen (zwou Saachen, Plazen, Leit um Telefon) an och eng Wonn verbannen. Basis: etwas mit etwas verbinden. Am Lëtzebuergeschen huet „verbannen“ déi selwecht zwou Bedeitungen.",
         "Formen: verbindet, verband, hat verbunden (de Präfix ver- ass net trennbar, duerfir gëtt et am Perfekt kee ge-). Um Telefon: Ich verbinde Sie (ech verbannen Iech). An der Medizin: eine Wunde verbinden — eng Wonn verbannen."
       ],
       "examples": [
@@ -43436,7 +43430,7 @@ const A2_WORDS = [
       "translation": "Verkéier",
       "explanation": [
         "Haaptiddi: der Verkehr ass de Verkéier — d'Beweegung vu Gefierer a Leit op de Stroossen an am ëffentlechen Transport. Et ass e männlecht Wuert, meeschtens nëmmen am Singular.",
-        "Heefeg Ausdréck: viel Verkehr haben (vill Verkéier), der Straßenverkehr (de Stroossenverkéier), der öffentliche Verkehr (den ëffentlechen Transport), den Verkehr regeln (de Verkéier regelen)."
+        "Heefeg Ausdréck: viel Verkehr haben (vill Verkéier), der Straßenverkehr (de Stroosseverkéier), der öffentliche Verkehr (den ëffentlechen Transport), den Verkehr regeln (de Verkéier reegelen)."
       ],
       "examples": [
         {
@@ -43449,7 +43443,7 @@ const A2_WORDS = [
         },
         {
           "de": "Die Polizei regelt den Verkehr.",
-          "lv": "D'Police regelt de Verkéier."
+          "lv": "D'Police reegelt de Verkéier."
         },
         {
           "de": "Der öffentliche Verkehr ist gut ausgebaut.",
@@ -43482,7 +43476,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "Verkéier",
-            "Stroossenverkéier"
+            "Stroosseverkéier"
           ]
         },
         "examples": [
@@ -43636,10 +43630,10 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Verlangen dréckt eng strikt Fuerderung aus; fir eng héiflech Bitt gëtt bitten benotzt."
+        "Verlangen dréckt eng strikt Fuerderung aus; fir eng héiflech Ufro gëtt bitten benotzt."
       ],
       "important": [
-        "Bei enger Bitt kann verlangen ze strikt klénge; héiflech ass bitten oder möchten."
+        "Bei enger Ufro ka verlangen ze strikt kléngen; héiflech ass bitten oder möchten."
       ],
       "sectionAccents": {
         "explanation": {
@@ -43766,7 +43760,7 @@ const A2_WORDS = [
   },
   {
     "de": "verrückt",
-    "lv": "geck • verréckt",
+    "lv": "geckeg • verréckt",
     "level": "A2"
   },
   {
@@ -43834,7 +43828,7 @@ const A2_WORDS = [
         {
           "word": "die Hälfte",
           "meaning": "Hallschent",
-          "example": "Er isst die Hälfte des Kuchens. – Hien iesst d'Hallschent vum Kuch."
+          "example": "Er isst die Hälfte des Kuchens. – Hien ësst d'Hallschent vum Kuch."
         },
         {
           "word": "der Stadtteil",
@@ -43971,7 +43965,7 @@ const A2_WORDS = [
     "de": "Vitamin",
     "de_article": "das",
     "de_plural": "die Vitamine",
-    "lv": "Vitamin",
+    "lv": "Vitaminn",
     "level": "A2"
   },
   {
@@ -43985,7 +43979,7 @@ const A2_WORDS = [
     "de": "Vollkornbrot",
     "de_article": "das",
     "de_plural": "die Vollkornbrote",
-    "lv": "Vollkornbrout",
+    "lv": "Vollkarbrout",
     "level": "A2"
   },
   {
@@ -44007,7 +44001,7 @@ const A2_WORDS = [
     "de": "Vorhang",
     "de_article": "der",
     "de_plural": "die Vorhänge",
-    "lv": "Rido • Gardinn",
+    "lv": "Riddo",
     "level": "A2"
   },
   {
@@ -44031,9 +44025,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "vir",
       "explanation": [
-        "Haaptiddi: vorn (Variant vorne) ass en Adverb vun der Plaz, dat op de virdeschten Deel weist: vir an engem Raum, an enger Rei, an engem Gefier oder an enger Kolonn.",
+        "Haaptiddi: vorn (Variant vorne) ass en Adverb vun der Plaz, dat op de viischten Deel weist: vir an engem Raum, an enger Rei, an engem Gefier oder an enger Kolonn.",
         "D'Wuert äntwert op d'Fro wo? (wou?). Fir eng Richtung gëtt nach vorn (no vir) benotzt. De Géigendeel ass hinten (hannen). D'Wuert gëtt net flektéiert.",
-        "Net mat der Präpositioun vor (virun) verwiesselen, no där en Nomen oder e Pronomen kënnt: vor dem Haus. D'Wuert vorn steet eleng."
+        "Net mat der Präpositioun vor (virun) verwiesselen, no där en Nomen oder e Pronome kënnt: vor dem Haus. D'Wuert vorn steet eleng."
       ],
       "examples": [
         {
@@ -44075,7 +44069,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Denk un d'Pair: vorn – hinten (vir – hannen), oben – unten.",
+        "Denk un d'Puer: vorn – hinten (vir – hannen), oben – unten.",
         "Bei der Fro wo? gëtt vorn benotzt, bei der Fro wohin? nach vorn."
       ],
       "important": [
@@ -44090,7 +44084,7 @@ const A2_WORDS = [
           ],
           "purple": [
             "vir",
-            "virdeschten"
+            "viischten"
           ],
           "green": [
             "hinten",
@@ -44255,7 +44249,7 @@ const A2_WORDS = [
         "Haaptiddi: vorstellen ass en trennbaart Verb mam Präfix vor-. Seng Grondbedeitung ass, eng Persoun enger anerer virstellen: jemanden (Akk.) jemandem (Dat.) vorstellen.",
         "Formen: stellt vor, stellte vor, hat vorgestellt. De Präfix vor- gëtt am Saz ofgetrennt: Ich stelle ihn dir vor.",
         "Mat reflexive Pronomen ännert sech d'Bedeitung. sich vorstellen (sich am Akkusativ) heescht, sech selwer virstellen, zum Beispill bei engem Bewerbungsgespréich. sich (Dat.) etwas vorstellen heescht, sech eppes virstellen (am Kapp).",
-        "Ausserdeem kann vorstellen heeschen, en neit Produkt oder e Plang ze presentéieren."
+        "Ausserdeem ka vorstellen heeschen, en neit Produkt oder e Plang ze presentéieren."
       ],
       "examples": [
         {
@@ -44282,8 +44276,8 @@ const A2_WORDS = [
       "comparison": [
         {
           "word": "kennenlernen",
-          "meaning": "kenneléieren",
-          "example": "Ich habe ihn auf der Party kennengelernt. – Ech hunn hien op der Party kennegeléiert."
+          "meaning": "kenne léieren",
+          "example": "Ich habe ihn auf der Party kennengelernt. – Ech hunn hien op der Party kenne geléiert."
         },
         {
           "word": "präsentieren",
@@ -44293,7 +44287,7 @@ const A2_WORDS = [
         {
           "word": "sich einbilden",
           "meaning": "sech abilden",
-          "example": "Du bildest dir das nur ein. – Dat bilds de dir just an."
+          "example": "Du bildest dir das nur ein. – Dat bilts de dir just an."
         }
       ],
       "tip": [
@@ -44393,7 +44387,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "kenneléieren"
+                "kenne léieren"
               ]
             }
           },
@@ -44492,9 +44486,9 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Won • Auto",
       "explanation": [
-        "Haaptiddi: der Wagen ass e männlecht Nomen. Meeschtens heescht et Auto (an der Ëmgangssprooch, ähnlech wéi das Auto) oder e Won vun engem Zuch.",
+        "Haaptiddi: der Wagen ass e männlechen Nomen. Meeschtens heescht et Auto (an der Ëmgangssprooch, änlech wéi das Auto) oder e Won vun engem Zuch.",
         "Plural: die Wagen (wéi am Singular). Genitiv: des Wagens.",
-        "D'Wuert bezeechent och Kar a Kärchen: der Kinderwagen (Kannerwon), der Pferdewagen (Päerdskar). Am Zuch ass Wagen 5 de fënnefte Won.",
+        "D'Wuert bezeechent och Kar a Kärchen: der Kinderwagen (Kannerkutsch), der Pferdewagen (Päerdskutsch). Am Zuch ass Wagen 5 de fënnefte Won.",
         "Net mam Verb wagen (sech trauen) verwiesselen – dat ass en anert Wuert."
       ],
       "examples": [
@@ -44512,7 +44506,7 @@ const A2_WORDS = [
         },
         {
           "de": "Sie schiebt den Kinderwagen durch den Park.",
-          "lv": "Si dréckt de Kannerwon duerch de Park."
+          "lv": "Si dréckt d'Kannerkutsch duerch de Park."
         },
         {
           "de": "Wir sind mit dem Wagen gekommen.",
@@ -44538,10 +44532,10 @@ const A2_WORDS = [
       ],
       "tip": [
         "E Won vum Zuch heescht Wagen, net Auto. Um Billjee stinn dacks Wagen a Platz (Plaz).",
-        "De Kannerwon ass der Kinderwagen, de Kaddi am Buttek – der Einkaufswagen."
+        "D'Kannerkutsch ass der Kinderwagen, de Caddie am Buttek – der Einkaufswagen."
       ],
       "important": [
-        "der Wagen (Won, Auto) a wagen (sech trauen) sinn ënnerschiddlech Wierder: dat éischt ass en Nomen mat engem grousse Buschtaf.",
+        "der Wagen (Won, Auto) a wagen (sech trauen) sinn ënnerschiddlech Wierder: dat éischt ass en Nome mat engem grousse Buschtaf.",
         "Am Plural gëtt et keng Endung: die Wagen."
       ],
       "sectionAccents": {
@@ -44612,7 +44606,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Kannerwon"
+                "Kannerkutsch"
               ]
             }
           },
@@ -44713,7 +44707,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: wählen ass e Verb mam Akkusativ: wählt, wählte, hat gewählt. Et heescht, ënner e puer Méiglechkeeten auswielen.",
         "Bei Walen heescht wählen, fir eng Partei stëmmen oder eng Persoun wielen: eine Partei wählen, den Bürgermeister wählen. Um Telefon heescht et eng Nummer wielen: eine Nummer wählen.",
-        "Extra: wählen zwischen + Dativ (wielen tëscht). D'Nomen ass die Wahl (Wiel, Walen)."
+        "Extra: wählen zwischen + Dativ (wielen tëscht). Den Nomen ass die Wahl (Wiel, Walen)."
       ],
       "examples": [
         {
@@ -44924,7 +44918,7 @@ const A2_WORDS = [
       "translation": "wärend",
       "explanation": [
         "Haaptiddi: während als Konjunktioun heescht wärend a weist, datt zwou Handlungen zur selwechter Zäit geschéien. Et leet en Niewesaz an, an deem d'Verb um Enn steet: Ich lese, während er kocht.",
-        "D'Konjunktioun kann och e Géigesaz ausdrécken, ähnlech wéi „wougéint“: Er arbeitet, während sie schläft.",
+        "D'Konjunktioun kann och e Géigesaz ausdrécken, änlech wéi „wougéint“: Er arbeitet, während sie schläft.",
         "Déi zweet Roll vun dësem Wuert ass d'Präpositioun: während + Genitiv heescht wärend enger Zäit (während des Films, während der Ferien). An der Ëmgangssprooch héiert een heiansdo och den Dativ, mee geschriwwe gëtt de Genitiv benotzt. Am Lëtzebuergesche steet no „wärend“ den Dativ: wärend dem Film."
       ],
       "examples": [
@@ -44938,7 +44932,7 @@ const A2_WORDS = [
         },
         {
           "de": "Er ist fleißig, während sein Bruder faul ist.",
-          "lv": "Hien ass fläisseg, wougéint säi Brudder fail ass."
+          "lv": "Hien ass fläisseg, wougéint säi Brudder faul ass."
         },
         {
           "de": "Während des Films hat er geschlafen.",
@@ -44967,8 +44961,8 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Konjunktioun: während ... Verb am Ende. Wann no während en Nomen kënnt, ass et eng Präpositioun an du brauchs de Genitiv.",
-        "Wann et ëm d'Enn vun enger Zäit geet („bis“), gëtt am Däitschen bis benotzt, ni während."
+        "Konjunktioun: während ... Verb am Ende. Wann no während en Nome kënnt, ass et eng Präpositioun an du brauchs de Genitiv.",
+        "Wann et ëm d'Enn vun enger Zäit geet („bis“), gëtt am Däitsche bis benotzt, ni während."
       ],
       "important": [
         "No der Konjunktioun während steet d'Verb ni op der zweeter Plaz: ..., während ich arbeite (net während arbeite ich).",
@@ -45127,37 +45121,37 @@ const A2_WORDS = [
   },
   {
     "de": "wahrscheinlich",
-    "lv": "wahrscheinlech",
+    "lv": "warscheinlech",
     "level": "A2",
     "study": {
       "id": "a2-wahrscheinlich",
       "layout": "standardStudy",
-      "translation": "wahrscheinlech",
+      "translation": "warscheinlech",
       "explanation": [
-        "Haaptiddi: wahrscheinlich ass en Adverb an en Adjektiv. Et heescht wahrscheinlech, héchstwahrscheinlech: eppes ass ganz méiglech, awer net 100 % sécher.",
-        "Als Adverb ännert et sech net: Er kommt wahrscheinlich. Als Adjektiv gëtt et flektéiert: die wahrscheinlichste Lösung (déi wahrscheinlechst Léisung). Steigerung: wahrscheinlicher, am wahrscheinlichsten.",
-        "D'Nomen ass die Wahrscheinlichkeit (d'Wahrscheinlechkeet)."
+        "Haaptiddi: wahrscheinlich ass en Adverb an en Adjektiv. Et heescht warscheinlech, héchstwarscheinlech: eppes ass ganz méiglech, awer net 100 % sécher.",
+        "Als Adverb ännert et sech net: Er kommt wahrscheinlich. Als Adjektiv gëtt et flektéiert: die wahrscheinlichste Lösung (déi warscheinlechst Léisung). Steigerung: wahrscheinlicher, am wahrscheinlichsten.",
+        "Den Nomen ass die Wahrscheinlichkeit (d'Warscheinlechkeet)."
       ],
       "examples": [
         {
           "de": "Er kommt wahrscheinlich später.",
-          "lv": "Hie kënnt wahrscheinlech méi spéit."
+          "lv": "Hie kënnt warscheinlech méi spéit."
         },
         {
           "de": "Morgen regnet es wahrscheinlich.",
-          "lv": "Muer reent et wahrscheinlech."
+          "lv": "Muer reent et warscheinlech."
         },
         {
           "de": "Das ist die wahrscheinlichste Lösung.",
-          "lv": "Dat ass déi wahrscheinlechst Léisung."
+          "lv": "Dat ass déi warscheinlechst Léisung."
         },
         {
           "de": "Es ist wahrscheinlich, dass sie schon weg ist.",
-          "lv": "Et ass wahrscheinlech, datt si scho fort ass."
+          "lv": "Et ass warscheinlech, datt si scho fort ass."
         },
         {
           "de": "Hast du den Schlüssel? – Wahrscheinlich nicht.",
-          "lv": "Hues du de Schlëssel? – Wahrscheinlech net."
+          "lv": "Hues du de Schlëssel? – Warscheinlech net."
         }
       ],
       "comparison": [
@@ -45178,7 +45172,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Skala: sicher (sécher) > wahrscheinlich (wahrscheinlech) > vielleicht (vläicht).",
+        "Skala: sicher (sécher) > wahrscheinlich (warscheinlech) > vielleicht (vläicht).",
         "D'Deeler vum Wuert: wahr + scheinlich – et schéngt wouer ze sinn."
       ],
       "important": [
@@ -45197,9 +45191,9 @@ const A2_WORDS = [
             "Wahrscheinlichkeit"
           ],
           "purple": [
-            "wahrscheinlech",
+            "warscheinlech",
             "100 % sécher",
-            "wahrscheinlechst"
+            "warscheinlechst"
           ]
         },
         "examples": [
@@ -45211,7 +45205,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "wahrscheinlech"
+                "warscheinlech"
               ]
             }
           },
@@ -45223,7 +45217,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "wahrscheinlech"
+                "warscheinlech"
               ]
             }
           },
@@ -45235,7 +45229,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "wahrscheinlechst"
+                "warscheinlechst"
               ]
             }
           },
@@ -45247,7 +45241,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "wahrscheinlech"
+                "warscheinlech"
               ]
             }
           },
@@ -45259,7 +45253,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "Wahrscheinlech"
+                "Warscheinlech"
               ]
             }
           }
@@ -45390,7 +45384,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: wechseln ass e Verb: wechselt, wechselte, hat gewechselt. Et heescht, eng Saach géint eng aner wiesselen oder tauschen, zum Beispill Suen, d'Schoul, d'Aarbecht, d'Kleeder.",
         "Meeschtens mam Akkusativ an dem Hëllefsverb haben: Er hat den Job gewechselt. Wann den Iwwergank op eng aner Plaz betount gëtt, geet och sein: Er ist zu einem anderen Verein gewechselt.",
-        "An der Bank heescht Geld wechseln, Suen an eng aner Wärung oder a Klengs wiesselen. D'Nomen ass der Wechsel (de Wiessel)."
+        "An der Bank heescht Geld wechseln, Suen an eng aner Wärung oder a Mënz wiesselen. Den Nomen ass der Wechsel (de Wiessel)."
       ],
       "examples": [
         {
@@ -45418,7 +45412,7 @@ const A2_WORDS = [
         {
           "word": "ändern",
           "meaning": "änneren",
-          "example": "Ich ändere meinen Plan. – Ech änneren mäi Plang."
+          "example": "Ich ändere meinen Plan. – Ech ännere mäi Plang."
         },
         {
           "word": "tauschen",
@@ -45437,7 +45431,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Geld wechseln heescht normalerweis Suen ëmtauschen, net ausginn.",
-        "wechseln an ändern sinn net datselwecht: ändern ännert d'Saach selwer, wechseln tauscht eng Saach géint eng aner."
+        "wechseln an ändern sinn net dat selwecht: ändern ännert d'Saach selwer, wechseln tauscht eng Saach géint eng aner."
       ],
       "sectionAccents": {
         "explanation": {
@@ -45593,7 +45587,7 @@ const A2_WORDS = [
   },
   {
     "de": "wecken",
-    "lv": "wecken",
+    "lv": "erwächen",
     "level": "A2"
   },
   {
@@ -45685,7 +45679,7 @@ const A2_WORDS = [
         },
         {
           "de": "Sie trägt einen weiten Rock.",
-          "lv": "Si huet e wäite Rack un."
+          "lv": "Si huet eng wäit Jupe un."
         },
         {
           "de": "Wie weit ist es bis zum Bahnhof?",
@@ -45770,7 +45764,7 @@ const A2_WORDS = [
             },
             "lv": {
               "purple": [
-                "wäite"
+                "wäit"
               ]
             }
           },
@@ -45884,7 +45878,7 @@ const A2_WORDS = [
     "de": "Werkstatt",
     "de_article": "die",
     "de_plural": "die Werkstätten",
-    "lv": "Atelier • Werkstat",
+    "lv": "Atelier",
     "level": "A2"
   },
   {
@@ -45905,7 +45899,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Wäert",
       "explanation": [
-        "Haaptiddi: der Wert ass e männlecht Nomen mat der Bedeitung Wäert: de Präis, d'Bedeitung oder eng Zuel, déi eppes moosst.",
+        "Haaptiddi: der Wert ass e männlechen Nome mat der Bedeitung Wäert: de Präis, d'Bedeitung oder eng Zuel, déi eppes moosst.",
         "Plural: die Werte. Genitiv: des Wertes. Am Plural heescht d'Wuert dacks och moralesch Wäerter (Familie, Ehrlichkeit) oder Moossresultater (Blutwerte – Bluttwäerter).",
         "D'Adjektiv wert (wäert) ass en anert Wuert mat engem klenge Buschtaf: Das Buch ist den Preis wert."
       ],
@@ -45949,11 +45943,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Heefeg Verbindungen: einen hohen Wert haben, an Wert verlieren (u Wäert verléieren), Wert legen auf (Wäert leeë op).",
-        "Resultater am Labo heeschen Werte."
+        "Heefeg Verbindungen: einen hohen Wert haben, an Wert verlieren (u Wäert verléieren), Wert legen auf (Wäert leeën op).",
+        "Resultater am Labo heesche Werte."
       ],
       "important": [
-        "der Wert ass net datselwecht wéi der Preis: e Wäert ass net onbedéngt e Präis.",
+        "der Wert ass net dat selwecht wéi der Preis: e Wäert ass net onbedéngt e Präis.",
         "D'Adjektiv wert gëtt kleng geschriwwen a mat sein benotzt: Das ist viel wert."
       ],
       "sectionAccents": {
@@ -46128,7 +46122,7 @@ const A2_WORDS = [
     "de": "Wetterbericht",
     "de_article": "der",
     "de_plural": "die Wetterberichte",
-    "lv": "Wiederbericht",
+    "lv": "Wiederprevisioun",
     "level": "A2"
   },
   {
@@ -46153,8 +46147,8 @@ const A2_WORDS = [
       "translation": "weien",
       "explanation": [
         "Haaptiddi: wiegen heescht weien. Ouni Objet weist et, wéi vill eppes weit: Das Paket wiegt zwei Kilo. Mam Akkusativ heescht et eppes ofweien: Er wiegt den Käse.",
-        "D'Forme sinn onregelméisseg: wiegt, wog, hat gewogen. Reflexiv: sich wiegen (sech weien).",
-        "An enger anerer Bedeitung (e Puppelchen wéien, fein schneiden) ass wiegen e regelméissegt Verb: wiegte, gewiegt. Dat ass en anert Wuert."
+        "D'Forme sinn onreegelméisseg: wiegt, wog, hat gewogen. Reflexiv: sich wiegen (sech weien).",
+        "An enger anerer Bedeitung (e Puppelche wéien, fei schneiden) ass wiegen e reegelméissegt Verb: wiegte, gewiegt. Dat ass en anert Wuert."
       ],
       "examples": [
         {
@@ -46192,7 +46186,7 @@ const A2_WORDS = [
         {
           "word": "wagen",
           "meaning": "sech trauen",
-          "example": "Er wagt den Sprung. – Hie traut sech ze sprangen."
+          "example": "Er wagt den Sprung. – Hien traut sech ze sprangen."
         }
       ],
       "tip": [
@@ -46201,7 +46195,7 @@ const A2_WORDS = [
       ],
       "important": [
         "An der Vergaangenheet gëtt fir d'Weien normalerweis wog benotzt (net wiegte); wiegte gehéiert zu der Bedeitung wéien.",
-        "wiegen a wagen klénge ähnlech, mee bedeite verschidde Saachen."
+        "wiegen a wagen kléngen änlech, mee bedeite verschidde Saachen."
       ],
       "sectionAccents": {
         "explanation": {
@@ -46413,7 +46407,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "zéien",
       "explanation": [
-        "Haaptiddi: ziehen heescht zéien, eppes no sech hi oder hannert sech hier zéien: zieht, zog, hat gezogen. Mam Akkusativ: Er zieht den Schlitten.",
+        "Haaptiddi: ziehen heescht zéien, eppes no sech hin oder hannert sech hier zéien: zieht, zog, hat gezogen. Mam Akkusativ: Er zieht den Schlitten.",
         "Mat enger Richtung an dem Hëllefsverb sein heescht ziehen plënneren: Wir sind nach Hamburg gezogen. Onperséinlech heescht es zieht, datt et zitt (Duerchzuch).",
         "An der Bedeitung erauszéien: eine Karte ziehen (eng Kaart zéien). Vill trennbar Verbe si mat ziehen gebilt: anziehen, ausziehen, umziehen."
       ],
@@ -46443,7 +46437,7 @@ const A2_WORDS = [
         {
           "word": "schieben",
           "meaning": "drécken, stoussen",
-          "example": "Sie schiebt den Kinderwagen. – Si dréckt de Kannerwon."
+          "example": "Sie schiebt den Kinderwagen. – Si dréckt d'Kannerkutsch."
         },
         {
           "word": "umziehen",
@@ -46457,7 +46451,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Plënneren an einfacher Form: ziehen + nach/in + Plaz (Perfekt mat sein). Mat umziehen schwätzt een iwwer d'Plënneren selwer.",
+        "Plënneren an einfacher Form: ziehen + nach/in + Plaz (Perfekt mat sein). Mat umziehen schwätzt een iwwer d'Plënnere selwer.",
         "Un der Dier: Ziehen – zéien, Drücken – drécken."
       ],
       "important": [
@@ -46646,7 +46640,7 @@ const A2_WORDS = [
     "de": "Zopf",
     "de_article": "der",
     "de_plural": "die Zöpfe",
-    "lv": "Flecht",
+    "lv": "Trëtz",
     "level": "A2"
   },
   {
@@ -46678,7 +46672,7 @@ const A2_WORDS = [
   },
   {
     "de": "zuhören",
-    "lv": "nolauschteren • zouhéieren",
+    "lv": "nolauschteren • lauschteren",
     "level": "A2"
   },
   {
@@ -46726,7 +46720,7 @@ const A2_WORDS = [
         },
         {
           "de": "Im Frühling nimmt die Tageslänge zu.",
-          "lv": "Am Fréijoer gi d'Deeg méi laang."
+          "lv": "Am Fréijoer ginn d'Deeg méi laang."
         },
         {
           "de": "Der Wind hat in der Nacht zugenommen.",
@@ -46751,7 +46745,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "zunehmen – abnehmen sinn e Géigesazpuer: zouhuelen – ofhuelen. Am Lëtzebuergeschen genee esou.",
+        "zunehmen – abnehmen sinn e Géigesazpuer: zouhuelen – ofhuelen. Am Lëtzebuergesche genee esou.",
         "Denk un d'Form: ich nehme zu, ich habe zugenommen."
       ],
       "important": [
@@ -46912,12 +46906,12 @@ const A2_WORDS = [
   },
   {
     "de": "zurückgeben",
-    "lv": "zréckginn",
+    "lv": "zeréckginn",
     "level": "A2"
   },
   {
     "de": "zurückkommen",
-    "lv": "zréckkommen",
+    "lv": "zeréckkommen",
     "level": "A2"
   },
   {
@@ -47144,7 +47138,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "Zwilling",
       "explanation": [
-        "Haaptiddi: der Zwilling ass e männlecht Nomen, dat Zwilling heescht, eent vun zwee Kanner, déi zur selwechter Zäit gebuer gi sinn. Plural: die Zwillinge.",
+        "Haaptiddi: der Zwilling ass e männlechen Nomen, deen Zwilling heescht, eent vun zwee Kanner, déi zur selwechter Zäit gebuer gi sinn. Plural: die Zwillinge.",
         "Fir déi zwee zesumme seet een och Zwillinge: Sie hat Zwillinge bekommen. Wann s du d'Geschlecht betoune wëlls, sees du der Zwillingsbruder (Zwillingsbrudder) oder die Zwillingsschwester (Zwillingsschwëster).",
         "Die Zwillinge sinn och d'Stärenzeechen Zwillingen."
       ],
@@ -47159,7 +47153,7 @@ const A2_WORDS = [
         },
         {
           "de": "Er ist ein eineiiger Zwilling.",
-          "lv": "Hien ass en eeneiegen Zwilling."
+          "lv": "Hien ass en eeneeëgen Zwilling."
         },
         {
           "de": "Mein Zwilling ist zehn Minuten älter als ich.",
@@ -47318,8 +47312,8 @@ const A2_WORDS = [
       "translation": "gesinn",
       "explanation": [
         "Haaptiddi: sehen heescht mat den Ae wouerhuelen, dacks ouni speziell Absicht. Formen: sieht, sah, hat gesehen. Mam Akkusativ: Ich sehe dich.",
-        "Bei sehen ännert sech de Vokal onregelméisseg e → ie: du siehst, er sieht, mee ich sehe. Den Imperativ ass Sieh! (net Seh!).",
-        "Am iwwerdroene Sënn kann sehen verstoen oder fannen heeschen: Das sehe ich anders. Déi reflexiv Form sich sehen heescht sech gesinn, sech treffen: Wir sehen uns!",
+        "Bei sehen ännert sech de Vokal onreegelméisseg e → ie: du siehst, er sieht, mee ich sehe. Den Imperativ ass Sieh! (net Seh!).",
+        "Am iwwerdroene Sënn ka sehen verstoen oder fannen heeschen: Das sehe ich anders. Déi reflexiv Form sich sehen heescht sech gesinn, sech treffen: Wir sehen uns!",
         "Mat fernsehen (Fernseh kucken) gëtt et en trennbare Präfix: Ich sehe fern."
       ],
       "examples": [
@@ -47362,7 +47356,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "sehen ass de Prozess vum Gesinn selwer, schauen an ansehen sinn awer e geziilte Bléck.",
+        "sehen ass de Prozess vum Gesi selwer, schauen an ansehen sinn awer e geziilte Bléck.",
         "Denk un d'Rei: sehen – sah – gesehen an du siehst."
       ],
       "important": [
@@ -47532,7 +47526,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "kucken",
       "explanation": [
-        "Haaptiddi: schauen heescht kucken, e Bléck geheien. Et ass e regelméissegt Verb: schaut, schaute, hat geschaut.",
+        "Haaptiddi: schauen heescht kucken, e Bléck geheien. Et ass e reegelméissegt Verb: schaut, schaute, hat geschaut.",
         "Dacks mat enger Präpositioun: schauen auf (op), aus dem Fenster schauen (aus der Fënster kucken), schauen nach (nokucken, oppassen op). Den Imperativ Schau mal! heescht Kuck emol!",
         "A Süddäitschland, an Éisträich an an der Schwäiz gëtt schauen ganz dacks benotzt; am Norden héiert een éischter gucken. D'lëtzebuergescht „kucken“ ass no mat gucken."
       ],
@@ -47740,7 +47734,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "ukucken",
       "explanation": [
-        "Haaptiddi: ansehen ass en trennbaart Verb: sieht an, sah an, hat angesehen. Et heescht, e konkreet Objet ukucken oder e Film, e Match kucken.",
+        "Haaptiddi: ansehen ass en trennbaart Verb: sieht an, sah an, hat angesehen. Et heescht, e konkreten Objet ukucken oder e Film, e Match kucken.",
         "Dacks reflexiv mam Dativ: sich (Dat.) etwas ansehen – Ich sehe mir den Film an. Ouni sich heescht jemanden ansehen, een ukucken: Er sieht mich an.",
         "Am iwwerdroene Sënn heescht man sieht jemandem etwas an, datt een eppes bei him gesäit: Man sieht ihm die Müdigkeit an."
       ],
@@ -47763,7 +47757,7 @@ const A2_WORDS = [
         },
         {
           "de": "Man sieht ihm die Müdigkeit an.",
-          "lv": "Ee gesäit him d'Middegkeet un."
+          "lv": "Et gesäit een him d'Middegkeet un."
         }
       ],
       "comparison": [
@@ -47774,8 +47768,8 @@ const A2_WORDS = [
         },
         {
           "word": "zusehen",
-          "meaning": "nokucken, zoukucken",
-          "example": "Sie sieht dem Spiel zu. – Si kuckt beim Match zou."
+          "meaning": "nokucken",
+          "example": "Sie sieht dem Spiel zu. – Si kuckt dem Match no."
         },
         {
           "word": "aussehen",
@@ -47894,7 +47888,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "zoukucken"
+                "nokucken"
               ]
             }
           },
@@ -47951,7 +47945,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "héieren • nolauschteren",
       "explanation": [
-        "Haaptiddi: hören ass e regelméissegt Verb: hört, hörte, hat gehört. Et heescht, en Toun héieren oder eppes nolauschteren, zum Beispill Musek, Radio, eng Geschicht.",
+        "Haaptiddi: hören ass e reegelméissegt Verb: hört, hörte, hat gehört. Et heescht, en Toun héieren oder eppes nolauschteren, zum Beispill Musek, Radio, eng Geschicht.",
         "Mam Akkusativ: Ich höre dich, Er hört Musik. Mat auf: auf jemanden hören heescht, op een héieren a follegen. Mat von: von jemandem hören – Noriichte vun engem kréien.",
         "Wann s du engem bewosst nolauschters, sees du zuhören (mam Dativ)."
       ],
@@ -47985,7 +47979,7 @@ const A2_WORDS = [
         },
         {
           "word": "horchen",
-          "meaning": "lauschteren, horchen",
+          "meaning": "lauschteren",
           "example": "Er horcht an der Tür. – Hie lauschtert un der Dier."
         },
         {
@@ -47995,11 +47989,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Musek, Radio, Podcast lauschtert een mat hören: Musik hören.",
+        "Musek, Radio, Podcast lauschtert ee mat hören: Musik hören.",
         "Um Telefon heescht Hörst du mich? „Héiers du mech?“."
       ],
       "important": [
-        "Am Lëtzebuergeschen ënnerscheet een héieren a lauschteren; am Däitschen geet hören fir béides, mee fir engem bewosst nozelauschteren seet een zuhören.",
+        "Am Lëtzebuergeschen ënnerscheet een héieren a lauschteren; am Däitsche geet hören fir béides, mee fir engem bewosst nozelauschtere seet een zuhören.",
         "hören a gehören sinn ënnerschiddlech Wierder: gehören heescht gehéieren."
       ],
       "sectionAccents": {
@@ -48102,7 +48096,7 @@ const A2_WORDS = [
             },
             "meaning": {
               "purple": [
-                "horchen"
+                "lauschteren"
               ]
             }
           },
@@ -48153,7 +48147,7 @@ const A2_WORDS = [
       "explanation": [
         "Haaptiddi: sagen heescht soen: Wierder, e Gedanken, e Saz ausdrécken. Formen: sagt, sagte, hat gesagt.",
         "Konstruktioun: jemandem (Dat.) etwas (Akk.) sagen – Ich sage dir die Wahrheit. No sagen kann en Niewesaz mat dass oder direkt Ried kommen.",
-        "Am iwwerdroene Sënn kann sagen ausdrécken, wat eng Saach oder e Fakt bedeit: Das sagt viel über ihn. Den Ausdrock Wie sagt man ...? heescht Wéi seet ee ...?"
+        "Am iwwerdroene Sënn ka sagen ausdrécken, wat eng Saach oder e Fakt bedeit: Das sagt viel über ihn. Den Ausdrock Wie sagt man ...? heescht Wéi seet ee ...?"
       ],
       "examples": [
         {
@@ -48200,7 +48194,7 @@ const A2_WORDS = [
       ],
       "important": [
         "Falsch: Ich spreche, dass ... Richteg: Ich sage, dass ...",
-        "sagen a sprechen sinn net austauschbar: sagen brauch en Inhalt, sprechen – eng Sprooch oder d'Schwätzen allgemeng."
+        "sagen a sprechen kann een net géinteneen austauschen: sagen brauch en Inhalt, sprechen – eng Sprooch oder d'Schwätzen allgemeng."
       ],
       "sectionAccents": {
         "explanation": {
@@ -48556,7 +48550,7 @@ const A2_WORDS = [
       "translation": "grouss",
       "explanation": [
         "Haaptiddi: groß ass en Adjektiv mat der Bedeitung grouss an der Gréisst, am Ëmfang oder an der Bedeitung. Bei enger Persoun heescht groß grouss (vill Zentimeter): Er ist 1,90 m groß.",
-        "Steigerung: groß, größer, am größten (ß). D'Nomen ass die Größe (Gréisst).",
+        "Steigerung: groß, größer, am größten (ß). Den Nomen ass die Größe (Gréisst).",
         "Am iwwerdroene Sënn: ein großes Problem (e grousse Problem), ein großer Tag (e groussen Dag). De Géigendeel ass klein."
       ],
       "examples": [
@@ -48599,12 +48593,12 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Fir no der Gréisst vun enger Persoun ze froen, seet een Wie groß bist du? (Wéi grouss bass du?), net Wie lang.",
+        "Fir no der Gréisst vun enger Persoun ze froen, seet ee Wie groß bist du? (Wéi grouss bass du?), net Wie lang.",
         "Denk un d'ß: groß, größer, am größten."
       ],
       "important": [
-        "groß bei Mënschen heescht grouss gewuess, bei Saachen – grouss vum Format: d'Nomen bestëmmt d'Bedeitung.",
-        "Virun engem Nomen gëtt groß flektéiert: ein großer Mann, eine große Stadt, ein großes Haus."
+        "groß bei Mënschen heescht grouss gewuess, bei Saachen – grouss vum Format: den Nome bestëmmt d'Bedeitung.",
+        "Virun engem Nome gëtt groß flektéiert: ein großer Mann, eine große Stadt, ein großes Haus."
       ],
       "sectionAccents": {
         "explanation": {
@@ -48769,7 +48763,7 @@ const A2_WORDS = [
       "translation": "héich",
       "explanation": [
         "Haaptiddi: hoch ass en Adjektiv mat der Bedeitung héich: bei Héicht, Niveau, Zuelen. Der Berg ist hoch, die Preise sind hoch.",
-        "D'Steigerung ass onregelméisseg: hoch, höher, am höchsten. Virun engem Nomen fält dat c ewech: ein hoher Turm, eine hohe Temperatur, ein hohes Haus.",
+        "D'Steigerung ass onreegelméisseg: hoch, höher, am höchsten. Virun engem Nome fält dat c ewech: ein hoher Turm, eine hohe Temperatur, ein hohes Haus.",
         "Als Adverb heescht hoch héich: Der Vogel fliegt hoch. De Géigendeel ass niedrig (niddreg)."
       ],
       "examples": [
@@ -48803,7 +48797,7 @@ const A2_WORDS = [
         {
           "word": "niedrig",
           "meaning": "niddreg",
-          "example": "Die Decke ist niedrig. – De Plafong ass niddreg."
+          "example": "Die Decke ist niedrig. – De Plaffong ass niddreg."
         },
         {
           "word": "oben",
@@ -48812,7 +48806,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Virun engem Nomen schreif hoh-: hoher, hohe, hohes. Ouni Nomen – hoch.",
+        "Virun engem Nome schreif hoh-: hoher, hohe, hohes. Ouni Nomen – hoch.",
         "Fir de Verglach denk drun: hoch – höher – am höchsten."
       ],
       "important": [
@@ -48994,7 +48988,7 @@ const A2_WORDS = [
         },
         {
           "de": "Ich habe nur kleine Scheine.",
-          "lv": "Ech hunn nëmme kleng Billjeeën."
+          "lv": "Ech hunn nëmme kleng Schäiner."
         },
         {
           "de": "Sie ist kleiner als ihr Bruder.",
@@ -49023,7 +49017,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Virun engem Nomen gëtt klein flektéiert: ein kleiner Tisch, eine kleine Stadt, ein kleines Kind.",
+        "Virun engem Nome gëtt klein flektéiert: ein kleiner Tisch, eine kleine Stadt, ein kleines Kind.",
         "klein ass d'Gréisst, wenig d'Quantitéit: kleines Auto, mee wenig Geld."
       ],
       "important": [
@@ -49243,7 +49237,7 @@ const A2_WORDS = [
         "Fir ze froen, datt een den Toun méi lues mécht: Mach das bitte leiser."
       ],
       "important": [
-        "leise a still sinn net datselwecht: leise ass e liichten Toun, still – ouni Toun oder ouni Beweegung.",
+        "leise a still sinn net dat selwecht: leise ass e liichten Toun, still – ouni Toun oder ouni Beweegung.",
         "Sei still! heescht Sief stëll! an ass méi streng wéi Sei leise!"
       ],
       "sectionAccents": {
@@ -49449,11 +49443,11 @@ const A2_WORDS = [
       ],
       "tip": [
         "De Géigendeel vu schon ass noch nicht (nach net): Bist du schon da? – Nein, noch nicht.",
-        "bereits ass méi formell wéi schon, d'Bedeitung ass déiselwecht."
+        "bereits ass méi formell wéi schon, d'Bedeitung ass déi selwecht."
       ],
       "important": [
         "Déi negativ Äntwert op Bist du schon fertig? ass Nein, noch nicht, net schon nicht.",
-        "schon a schön klénge ähnlech, mee bedeite verschidde Saachen: schonn a schéin."
+        "schon a schön kléngen änlech, mee bedeite verschidde Saachen: schonn a schéin."
       ],
       "sectionAccents": {
         "explanation": {
@@ -49809,8 +49803,8 @@ const A2_WORDS = [
       "translation": "eréischt",
       "explanation": [
         "Haaptiddi: erst ass en Adverb. Et weist, datt eng Zäit, eng Zuel oder eng Etapp méi kleng oder méi spéit ass, wéi een erwaart: eréischt, réischt, eréischt elo, eréischt no.",
-        "Beispiller: Es ist erst acht Uhr (et ass eréischt aacht Auer). Der Zug kommt erst um zehn (den Zuch kënnt eréischt um zéng). Erst jetzt (eréischt elo). Er kommt erst morgen heescht, datt hien net virun muer kënnt.",
-        "erst gëtt net flektéiert. Mat nur ass et net datselwecht: nur limitéiert eng Quantitéit, erst weist op d'Zäit an d'Reiefolleg vun Evenementer."
+        "Beispiller: Es ist erst acht Uhr (et ass eréischt aacht Auer). Der Zug kommt erst um zehn (den Zuch kënnt eréischt um zéng). Erst jetzt (eréischt elo). Er kommt erst morgen heescht, datt hien net viru muer kënnt.",
+        "erst gëtt net flektéiert. Mat nur ass et net dat selwecht: nur limitéiert eng Quantitéit, erst weist op d'Zäit an d'Reiefolleg vun Evenementer."
       ],
       "examples": [
         {
@@ -49856,7 +49850,7 @@ const A2_WORDS = [
         "erst mal (Ëmgangssprooch) heescht fir d'éischt: Erst mal essen wir."
       ],
       "important": [
-        "erst (eréischt) an erste (éischten) sinn net datselwecht.",
+        "erst (eréischt) an erste (éischten) sinn net dat selwecht.",
         "erst enthält d'Iddi, datt et nach fréi ass oder datt spéider méi kënnt; nur huet dës Iddi net."
       ],
       "sectionAccents": {
@@ -49870,7 +49864,7 @@ const A2_WORDS = [
             "eréischt",
             "réischt",
             "eréischt elo",
-            "net virun"
+            "net viru"
           ]
         },
         "examples": [
@@ -50215,7 +50209,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "iwwer",
       "explanation": [
-        "Haaptiddi: über ass eng Präpositioun mat de Bedeitungen iwwer (Lag), eriwwer (Beweegung, Iwwerquéieren) a vun oder iwwer (Thema). Et ass eng Wiesselpräpositioun: wo? – Dativ, wohin? – Akkusativ.",
+        "Haaptiddi: über ass eng Präpositioun mat de Bedeitungen iwwer (Lag), eriwwer (Beweegung, Iwwergank) a vun oder iwwer (Thema). Et ass eng Wiesselpräpositioun: wo? – Dativ, wohin? – Akkusativ.",
         "Iwwer eppes: Die Lampe hängt über dem Tisch (Dativ). Eriwwer: Wir gehen über die Brücke (Akkusativ). Fir en Thema: sprechen über, nachdenken über, sich freuen über – ëmmer mam Akkusativ.",
         "Bei Zuelen heescht über méi wéi: über 100 Euro. Bei engem Wee kann über iwwer oder duerch heeschen: Der Zug fährt über Berlin."
       ],
@@ -50259,7 +50253,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Fir en Thema benotzt du über + Akkusativ: ein Buch über Berlin, nachdenken über.",
+        "Fir en Thema benotz du über + Akkusativ: ein Buch über Berlin, nachdenken über.",
         "Iwwer (Lag) an eriwwer (Beweegung) ënnerscheets du duerch d'Fro: wo? – Dativ, wohin? – Akkusativ."
       ],
       "important": [
@@ -50413,7 +50407,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "dran • dobannen",
       "explanation": [
-        "Haaptiddi: drin an drinnen sinn Adverben mat der Bedeitung dobannen, bannen. Si äntweren op d'Fro wo? (wou?) a weisen, wou eppes ass.",
+        "Haaptiddi: drin an drinnen sinn Adverbe mat der Bedeitung dobannen, bannen. Si äntweren op d'Fro wo? (wou?) a weisen, wou eppes ass.",
         "drinnen ass neutral a steet dacks am Géigesaz zu draußen (dobaussen): Drinnen ist es warm, draußen ist es kalt. drin ass méi ëmgangssproochlech a ka bedeiten, wat darin heescht (dran, an deem).",
         "Fir eng Richtung brauchs du aner Wierder: herein, hinein, rein (eran, an)."
       ],
@@ -50457,11 +50451,11 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Fir d'Pair drinnen – draußen: dobannen – dobaussen (wou eppes ass).",
-        "drin gëtt an der Ëmgangssprooch dacks benotzt fir eng Täsch, eng Këscht oder eng Teekan: Was ist drin?"
+        "Fir d'Puer drinnen – draußen: dobannen – dobaussen (wou eppes ass).",
+        "drin gëtt an der Ëmgangssprooch dacks benotzt fir eng Täsch, eng Këscht oder en Téikrou: Was ist drin?"
       ],
       "important": [
-        "Eng Richtung no bannen gëtt net mat drinnen ausgedréckt: Komm herein! (net Komm drinnen!).",
+        "Eng Richtung no banne gëtt net mat drinnen ausgedréckt: Komm herein! (net Komm drinnen!).",
         "drin an drinnen kréien ni eng Endung."
       ],
       "sectionAccents": {
@@ -50663,10 +50657,10 @@ const A2_WORDS = [
       ],
       "tip": [
         "Wann et ëm d'Zäit geet, ass gleich manner dréngend wéi sofort: Ich komme gleich ≈ geschwënn.",
-        "das gleiche = vun der selwechter Aart; dasselbe = genee datselwecht, identesch."
+        "das gleiche = vun der selwechter Aart; dasselbe = genee dat selwecht, identesch."
       ],
       "important": [
-        "gleich (gläich) an ähnlich (änlech) sinn net datselwecht.",
+        "gleich (gläich) an ähnlich (änlech) sinn net dat selwecht.",
         "D'Adverb gleich gëtt keng genee Zäit un; et heescht normalerweis geschwënn, no engem kuerze Moment."
       ],
       "sectionAccents": {
@@ -50824,7 +50818,7 @@ const A2_WORDS = [
       "layout": "standardStudy",
       "translation": "och",
       "explanation": [
-        "Haaptiddi: auch ass en Adverb mat der Bedeitung och. Et bréngt zousätzlech Informatioun oder weist, datt eppes Ähnleches och fir eng aner Persoun gëllt.",
+        "Haaptiddi: auch ass en Adverb mat der Bedeitung och. Et bréngt zousätzlech Informatioun oder weist, datt eppes Änleches och fir eng aner Persoun gëllt.",
         "D'Wuert auch steet virun deem, wat et ergänzt, an ännert domat d'Bedeitung: Auch ich esse Fisch (och ech), Ich esse auch Fisch (och Fësch).",
         "Mat engem Frowuert dréckt auch „egal wat“ aus: Was auch passiert ... (wat och ëmmer geschitt). Mat nicht gëtt et auch nicht – och net."
       ],
@@ -50868,12 +50862,12 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Verréck auch, fir d'Betounung z'änneren: Auch ich ... géint Ich auch ...",
-        "Als Äntwert op e Wonsch sees du Danke, gleichfalls! oder Danke, ebenfalls!; Ich auch! (ech och) sees du, wann s du enger Aussoe zoustëmms: Ich bin müde. – Ich auch!"
+        "Réckel auch, fir d'Betounung z'änneren: Auch ich ... géint Ich auch ...",
+        "Als Äntwert op e Wonsch sees du Danke, gleichfalls! oder Danke, ebenfalls!; Ich auch! (ech och) sees du, wann s du enger Ausso zoustëmms: Ich bin müde. – Ich auch!"
       ],
       "important": [
         "auch ass dat heefegst Wuert fir och; verwiessel et net mat noch (nach).",
-        "An der Negatioun sees du auch nicht oder auch kein (och net, och kee): Ich habe auch kein Geld."
+        "An der Negatioun sees du auch nicht oder auch kein (och net, och keen): Ich habe auch kein Geld."
       ],
       "sectionAccents": {
         "explanation": {
