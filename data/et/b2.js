@@ -14567,7 +14567,7 @@ const B2_WORDS = [
     "de": "Glatze",
     "de_article": "die",
     "de_plural": "die Glatzen",
-    "lv": "kiilaspea • kiilakus",
+    "lv": "kiilaspea • kiilakas",
     "level": "B2"
   },
   {

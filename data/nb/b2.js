@@ -5869,7 +5869,7 @@ const B2_WORDS = [
     "de": "Defizit",
     "de_article": "das",
     "de_plural": "die Defizite",
-    "lv": "underskudd • mangel • defisitt",
+    "lv": "underskudd • mangel",
     "level": "B2"
   },
   {

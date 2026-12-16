@@ -4713,7 +4713,7 @@ const B2_WORDS = [
     "de": "Bildhauer",
     "de_article": "der",
     "de_plural": "die Bildhauer",
-    "lv": "Sochař • Skulptér",
+    "lv": "Sochař • Skulptor",
     "level": "B2"
   },
   {
@@ -19240,7 +19240,7 @@ const B2_WORDS = [
     "de": "Mitwisser",
     "de_article": "der",
     "de_plural": "die Mitwisser",
-    "lv": "Zasvěcenec • Spoluvědoucí",
+    "lv": "Zasvěcenec",
     "level": "B2"
   },
   {
@@ -21889,7 +21889,7 @@ const B2_WORDS = [
   {
     "de": "Schwerathletik",
     "de_article": "die",
-    "lv": "Sp. vzpírání",
+    "lv": "Těžká atletika",
     "level": "B2"
   },
   {
@@ -22615,7 +22615,7 @@ const B2_WORDS = [
     "de": "Sprechanlage",
     "de_article": "die",
     "de_plural": "die Sprechanlagen",
-    "lv": "Interkomový systém doma",
+    "lv": "Domácí telefon",
     "level": "B2"
   },
   {
@@ -23227,7 +23227,7 @@ const B2_WORDS = [
     "de": "Transvestit",
     "de_article": "der",
     "de_plural": "die Transvestiten",
-    "lv": "Transvestita • Transvestit",
+    "lv": "Transvestit",
     "level": "B2"
   },
   {

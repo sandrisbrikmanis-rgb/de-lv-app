@@ -31815,7 +31815,7 @@ const B1_WORDS = [
     "de": "Halbschuh",
     "de_article": "der",
     "de_plural": "die Halbschuhe",
-    "lv": "puskurpis",
+    "lv": "pusbatis",
     "level": "B1"
   },
   {
@@ -58195,7 +58195,7 @@ const B1_WORDS = [
     "de": "Schoß",
     "de_article": "der",
     "de_plural": "die Schöße",
-    "lv": "glėbys",
+    "lv": "skreitas",
     "level": "B1"
   },
   {

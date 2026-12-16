@@ -29801,7 +29801,7 @@ const B2_WORDS = [
   },
   {
     "de": "piepen",
-    "lv": "пиука",
+    "lv": "цивка • пишти",
     "level": "B2"
   },
   {
@@ -32991,7 +32991,7 @@ const B2_WORDS = [
     "de": "Zauberei",
     "de_article": "die",
     "de_plural": "die Zaubereien",
-    "lv": "волшебство",
+    "lv": "волшепство",
     "level": "B2"
   },
   {

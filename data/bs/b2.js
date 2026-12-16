@@ -12435,7 +12435,7 @@ const B2_WORDS = [
   {
     "de": "Fremde",
     "de_article": "die",
-    "lv": "stranstvo • tuđina",
+    "lv": "tuđina",
     "level": "B2"
   },
   {
@@ -18717,7 +18717,7 @@ const B2_WORDS = [
   },
   {
     "de": "lispeln",
-    "lv": "šušljati • šuškavo govoriti",
+    "lv": "šuškati • šuškavo govoriti",
     "level": "B2"
   },
   {

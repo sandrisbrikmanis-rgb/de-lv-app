@@ -11844,7 +11844,7 @@ const B2_WORDS = [
     "de": "Faulbaum",
     "de_article": "der",
     "de_plural": "die Faulbäume",
-    "lv": "елшовидна зърнастица",
+    "lv": "елшовиден зърнастец",
     "level": "B2"
   },
   {

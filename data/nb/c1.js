@@ -2896,7 +2896,7 @@ const C1_WORDS = [
   },
   {
     "de": "bevollmächtigen",
-    "lv": "befullmektige • gi fullmakt",
+    "lv": "gi fullmakt • bemyndige",
     "level": "C1"
   },
   {

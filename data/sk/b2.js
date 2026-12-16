@@ -20488,7 +20488,7 @@ const B2_WORDS = [
     "de": "Pieper",
     "de_article": "der",
     "de_plural": "die Pieper",
-    "lv": "pejdžer",
+    "lv": "pager",
     "level": "B2"
   },
   {

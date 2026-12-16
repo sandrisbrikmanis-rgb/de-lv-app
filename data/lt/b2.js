@@ -1527,7 +1527,7 @@ const B2_WORDS = [
     "de": "Augenmaß",
     "de_article": "das",
     "de_plural": "die Augenmaße",
-    "lv": "akimatas",
+    "lv": "akimatis",
     "level": "B2"
   },
   {

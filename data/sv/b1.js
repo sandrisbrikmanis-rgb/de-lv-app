@@ -23974,7 +23974,7 @@ const B1_WORDS = [
   },
   {
     "de": "erfrischen",
-    "lv": "uppfriska • svalka",
+    "lv": "friska upp • svalka",
     "level": "B1"
   },
   {
@@ -60425,7 +60425,7 @@ const B1_WORDS = [
     "de": "Slipper",
     "de_article": "der",
     "de_plural": "die Slipper",
-    "lv": "loafer • sko utan snören",
+    "lv": "loafers • sko utan snören",
     "level": "B1"
   },
   {

@@ -7057,7 +7057,7 @@ const B2_WORDS = [
   },
   {
     "de": "durchbrechen",
-    "lv": "bryte gjennom • gjennombryte",
+    "lv": "bryte gjennom",
     "level": "B2"
   },
   {
@@ -22199,7 +22199,7 @@ const B2_WORDS = [
     "de": "Seuchenherd",
     "de_article": "der",
     "de_plural": "die Seuchenherde",
-    "lv": "smittekjelde • arnestad",
+    "lv": "smittekjelde",
     "level": "B2"
   },
   {
@@ -23777,7 +23777,7 @@ const B2_WORDS = [
   },
   {
     "de": "unbedacht",
-    "lv": "ubetenksam • forhasta",
+    "lv": "tankelaus • forhasta",
     "level": "B2"
   },
   {
@@ -24207,7 +24207,7 @@ const B2_WORDS = [
   },
   {
     "de": "unüberlegt",
-    "lv": "ubetenksam • uoverlagd",
+    "lv": "tankelaus • uoverlagd",
     "level": "B2"
   },
   {
@@ -24972,7 +24972,7 @@ const B2_WORDS = [
   },
   {
     "de": "vermessen",
-    "lv": "måle opp • oppmåle",
+    "lv": "måle opp",
     "level": "B2"
   },
   {
@@ -26901,7 +26901,7 @@ const B2_WORDS = [
   {
     "de": "Willkür",
     "de_article": "die",
-    "lv": "vilkårlegheit • eigenmakt",
+    "lv": "vilkårlegheit • eigenrådigheit",
     "level": "B2"
   },
   {

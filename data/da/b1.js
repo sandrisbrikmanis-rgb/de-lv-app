@@ -82184,7 +82184,7 @@ const B1_WORDS = [
     "de": "Müsli",
     "de_article": "das",
     "de_plural": "die Müslis",
-    "lv": "Müsli",
+    "lv": "Mysli",
     "level": "B1"
   },
   {

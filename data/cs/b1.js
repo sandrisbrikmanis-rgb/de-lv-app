@@ -75074,7 +75074,7 @@ const B1_WORDS = [
   },
   {
     "de": "weisen",
-    "lv": "Naznačit",
+    "lv": "Ukázat",
     "level": "B1"
   },
   {

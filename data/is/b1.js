@@ -43771,7 +43771,7 @@ const B1_WORDS = [
     "de": "Leertaste",
     "de_article": "die",
     "de_plural": "die Leertasten",
-    "lv": "bilslá",
+    "lv": "bilstöng",
     "level": "B1"
   },
   {

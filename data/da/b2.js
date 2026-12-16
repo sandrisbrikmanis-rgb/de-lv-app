@@ -15546,7 +15546,7 @@ const B2_WORDS = [
   },
   {
     "de": "hantieren",
-    "lv": "At hantere • At pusle med",
+    "lv": "At håndtere • At pusle med",
     "level": "B2"
   },
   {
@@ -18665,7 +18665,7 @@ const B2_WORDS = [
     "de": "Lesbe",
     "de_article": "die",
     "de_plural": "die Lesben",
-    "lv": "Lesbe",
+    "lv": "Lesbisk kvinde",
     "level": "B2"
   },
   {

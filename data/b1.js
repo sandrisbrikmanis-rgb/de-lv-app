@@ -3469,7 +3469,7 @@ const B1_WORDS = [
     "de": "Ambulanz",
     "de_article": "die",
     "de_plural": "die Ambulanzen",
-    "lv": "neatliekamā palīdzība • ambulatorija",
+    "lv": "neatliekamā palīdzība • ambulance",
     "level": "B1"
   },
   {

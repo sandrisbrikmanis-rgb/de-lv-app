@@ -21133,7 +21133,7 @@ const B2_WORDS = [
   },
   {
     "de": "rivalisieren",
-    "lv": "natjecati se • suparničiti",
+    "lv": "natjecati se • rivalizirati",
     "level": "B2"
   },
   {
