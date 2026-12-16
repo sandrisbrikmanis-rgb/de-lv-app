@@ -5006,8 +5006,8 @@ b1:934	B1	forschen	investigar	forske	DE
 b2:2753	B2	recherchieren	documentarse	skaffe seg informasjon • undersøkje	LAB
 b1:2001	B1	nutzlos	inútil	nyttelaus • unyttig	DE
 b1:1006	B1	gedankenlos	irreflexivo	tankelaus	DE
-b2:1810	B2	unbedacht	imprudente • precipitado	ubetenksam • forhasta	DE
-b2:1852	B2	unüberlegt	imprudente	ubetenksam • uoverlagd	DE
+b2:1810	B2	unbedacht	imprudente • precipitado	tankelaus • forhasta	LAB
+b2:1852	B2	unüberlegt	imprudente	tankelaus • uoverlagd	LAB
 b1:3012	B1	unregelmäßig	irregular	uregelmessig	DE
 b2:1507	B2	regellos	desordenado	uordentleg • rotete	LAB
 b1:3313	B1	Chef	el jefe • el/la gerente	sjef • leiar	DE
@@ -5807,7 +5807,7 @@ b2:1795	B2	umschließen	envolver • abarcar	sveipe inn • omfatte	LAB
 b1:2275	B1	reißen	rasgar • rasgarse	rive • rivne	DE
 b1:3524	B1	kaputtmachen	romper	øydeleggja	DE
 b1:495	B1	brechen	quebrar	brekke • gå konkurs	LAB
-b2:469	B2	durchbrechen	romper • abrirse paso	bryte gjennom • gjennombryte	DE
+b2:469	B2	durchbrechen	romper • abrirse paso	bryte gjennom	LAB
 b1:2282	B1	Rekord	el récord	rekord	DE
 c1:479	C1	Spitzenleistung	el máximo rendimiento • la potencia máxima	toppresultat • toppyting	DE
 b1:3220	B1	weise	sabio	vis • klok	DE
@@ -7611,7 +7611,7 @@ b2:1633	B2	Selbstmord	el suicidio	sjølvmord	DE
 b2:1635	B2	Senat	el senado • el consejo académico	senat • akademisk råd	DE
 b2:1636	B2	Sensenblatt	la hoja de guadaña	ljåblad	DE
 b2:1638	B2	Separatismus	el separatismo	separatisme	DE
-b2:1640	B2	Seuchenherd	el foco epidémico	smittekjelde • arnestad	DE
+b2:1640	B2	Seuchenherd	el foco epidémico	smittekjelde	LAB
 b2:1641	B2	sickern	filtrarse • gotear	sive • drype	DE
 b2:1642	B2	siegreich	victorioso	sigerrik	DE
 b2:1643	B2	Silberschmied	el platero	sølvsmed	DE
@@ -7877,7 +7877,7 @@ b2:2062	B2	Wettschwimmen	la competición de natación	kappsymjing	DE
 b2:2064	B2	widerlegen	refutar	tilbakevise • motbevise	DE
 b2:2068	B2	Widmung	la dedicatoria	dedikasjon • tileigning	DE
 b2:2071	B2	wildern	cazar furtivamente	drive krypskyting	DE
-b2:2072	B2	Willkür	la arbitrariedad	vilkårlegheit • eigenmakt	DE
+b2:2072	B2	Willkür	la arbitrariedad	vilkårlegheit • eigenrådigheit	LAB
 b2:2073	B2	Windbeutel	la lionesa • el profiterol	vassbakkels	DE
 b2:2074	B2	winden	enrollar • trenzar	sno • vikle • flette	DE
 b2:2076	B2	Zivildienst	la prestación social sustitutoria	sivilteneste	DE
