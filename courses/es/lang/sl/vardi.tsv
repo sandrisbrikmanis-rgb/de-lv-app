@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	podrobnost • detajl	DE
 b1:721	B1	Einzelheit	el pormenor	podrobnost	DE
 b1:397	B1	bestimmen	determinar	določiti	DE
 b1:890	B1	festlegen	establecer	določiti • ustanoviti	LAB
-b2:1886	B2	verfügen	disponer • ordenar	odrediti • ukazati	DE
+b2:1886	B2	verfügen	disponer • ordenar	odrediti • ukazati • razpolagati	LAB
 b1:1925	B1	Mundart	el dialecto	narečje	DE
 b1:3022	B1	sich unterscheiden	diferir	razlikovati se	DE
 b2:73	B2	abweichen	diferir • desviarse	odstopati • razlikovati se	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	izogniti se • umakniti se	DE
 b1:3087	B1	vermeiden	evitar	izogibati se • izogniti se	DE
 b2:1303	B2	meiden	eludir	izogibati se	DE
 b1:565	B1	Dasein	la existencia	bivanje • obstoj	DE
-b1:396	B1	bestehen	aprobar • existir	obstajati	DE
+b1:396	B1	bestehen	aprobar • existir	opraviti (izpit) • obstajati	LAB
 b1:845	B1	existieren	existir	obstajati	DE
 b1:1	B1	Erfahrung	la experiencia	izkušnja	DE
 b1:3464	B1	Erlebnis	la vivencia	doživetje	DE
@@ -5371,7 +5371,7 @@ b1:2524	B1	Schuhwerk	el calzado	obutev	DE
 b1:2526	B1	schuldig	culpable	kriv	DE
 b1:2527	B1	Schuppen	el cobertizo	lopa	DE
 b1:2528	B1	Schuss	el disparo	strel	DE
-b1:2529	B1	Schüttelfrost	los escalofríos	mrzlica	DE
+b1:2529	B1	Schüttelfrost	los escalofríos	mrazenje • mrzlica	LAB
 b1:2532	B1	Schutz	la protección	zaščita	DE
 b1:2533	B1	Schutzbrille	las gafas protectoras	zaščitna očala	DE
 b1:2534	B1	Schutzhelm	el casco protector	zaščitna čelada	DE
@@ -5412,7 +5412,7 @@ b1:2581	B1	Seide	la seda	svila	DE
 b1:2582	B1	seiden	de seda	svilen	DE
 b1:2583	B1	Seifenblase	la pompa de jabón	milni mehurček	DE
 b1:2584	B1	Seifenoper	la telenovela	telenovela • televizijska nadaljevanka	DE
-b1:2585	B1	Seifenschale	la jabonera	milnik	DE
+b1:2585	B1	Seifenschale	la jabonera	posodica za milo	LAB
 b1:2587	B1	seinetwegen	por él	zaradi njega	DE
 b1:2588	B1	seitwärts	de lado	vstran • bočno	DE
 b1:2589	B1	Sekt	el vino espumoso	peneče vino • penina	DE
@@ -7878,7 +7878,7 @@ b2:2064	B2	widerlegen	refutar	ovreči • spodbiti	DE
 b2:2068	B2	Widmung	la dedicatoria	posvetilo	DE
 b2:2071	B2	wildern	cazar furtivamente	loviti na črno	DE
 b2:2072	B2	Willkür	la arbitrariedad	samovolja	DE
-b2:2073	B2	Windbeutel	la lionesa • el profiterol	vetrnica • profiterol	DE
+b2:2073	B2	Windbeutel	la lionesa • el profiterol	princeska • profiterol	LAB
 b2:2074	B2	winden	enrollar • trenzar	viti • navijati • plesti	DE
 b2:2076	B2	Zivildienst	la prestación social sustitutoria	nadomestno civilno služenje • civilno služenje	DE
 b2:2077	B2	zollfrei	libre de aranceles	oproščen carine • brez carine	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	temeljni zakon • ustava	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	prevoz blaga • tovorni promet	DE
 c1:376	C1	Haft	la detención	pripor • zapor	DE
 c1:377	C1	Haftbefehl	la orden de detención	nalog za prijetje • zaporni nalog	DE
-c1:378	C1	haften	responder de • avalar	lepiti se • oprijemati se	DE
+c1:378	C1	haften	responder de • avalar	jamčiti	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	rok uporabnosti	DE
 c1:382	C1	Handelsvertretung	la representación comercial	trgovinsko predstavništvo	DE
 c1:383	C1	Hauptversammlung	la junta general	skupščina • skupščina delničarjev	DE

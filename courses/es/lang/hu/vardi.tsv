@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	minden	DE
 a1:10	A1	alt	viejo	öreg • régi	DE
 a1:11	A1	Alter	la edad	kor • életkor	DE
 a1:21	A1	aber	pero	de • azonban	DE
-a1:22	A1	achten	respetar • observar	figyel • ügyel	DE
+a1:22	A1	achten	respetar • observar	tisztel • figyel • ügyel	LAB
 a1:25	A1	Album	el álbum	album	DE
 a1:34	A1	Antenne	la antena	antenna	DE
 a1:37	A1	Anzug	el traje	öltöny	DE
@@ -1527,7 +1527,7 @@ a2:763	A2	kaputtgehen	estropearse	elromlik • tönkremegy	DE
 a2:765	A2	Karate	el kárate	karate	DE
 a2:766	A2	Karte	la tarjeta	kártya • térkép	DE
 a2:767	A2	Kartoffelbrei	el puré de patatas	burgonyapüré • krumplipüré	DE
-a2:768	A2	Kartoffelchips	las patatas fritas de bolsa	burgonyachips	DE
+a2:768	A2	Kartoffelchips	las patatas fritas de bolsa	burgonyacsipsz	LAB
 a2:769	A2	Kartoffelkloß	la bola de patata	burgonyagombóc	DE
 a2:770	A2	Käsekuchen	la tarta de queso	túrótorta	DE
 a2:773	A2	Kassette	el casete	kazetta	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	fedő • fedél	DE
 b2:1178	B2	Klappe	la válvula	szelep • csappantyú	DE
 a2:1102	A2	Postkarte	la tarjeta postal	képeslap • levelezőlap	DE
 a2:1437	A2	Theater	el teatro	színház	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	billentyűzet	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	szintetizátor • billentyűzet	LAB
 b1:3671	B1	Tastatur	el teclado	billentyűzet	DE
 a2:1186	A2	Saison	la temporada	szezon • idény	DE
 a2:39	A2	angespannt	tenso	feszült	DE
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	vörös áfonya	DE
 b1:193	B1	Aufzug	el ascensor	lift • felvonó	DE
 b1:2611	B1	sichern	asegurar	biztosít • ment	DE
 b1:3102	B1	versichern	contratar un seguro	biztosítást köt	LAB
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	biztosítást köt	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	meggyőződik • biztosítást köt	LAB
 b2:2450	B2	sichergehen	asegurarse	megbizonyosodik	DE
 b1:147	B1	Ansiedlung	el asentamiento	település	DE
 b1:2616	B1	Siedlung	el poblado	település • falu	LAB
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	kitér • elkerül	DE
 b1:3087	B1	vermeiden	evitar	elkerül	DE
 b2:1303	B2	meiden	eludir	kerül • elkerül	DE
 b1:565	B1	Dasein	la existencia	lét • létezés	DE
-b1:396	B1	bestehen	aprobar • existir	létezik • fennáll	DE
+b1:396	B1	bestehen	aprobar • existir	átmegy (a vizsgán) • létezik • fennáll	LAB
 b1:845	B1	existieren	existir	létezik	DE
 b1:1	B1	Erfahrung	la experiencia	tapasztalat	DE
 b1:3464	B1	Erlebnis	la vivencia	élmény	DE
@@ -7216,7 +7216,7 @@ b2:1088	B2	Heizöl	el gasóleo de calefacción • el fuelóleo	fűtőolaj • p
 b2:1089	B2	Heldentat	la hazaña	hőstett	DE
 b2:1091	B2	Hemmung	la inhibición • el obstáculo	gátlás • akadály	DE
 b2:1092	B2	henken	ahorcar	felakaszt	DE
-b2:1094	B2	herangehen	acercarse • abordar	hozzáfog • hozzálát	DE
+b2:1094	B2	herangehen	acercarse • abordar	odamegy • hozzáfog • hozzálát	LAB
 b2:1097	B2	sich herausbilden	formarse	kialakul	DE
 b2:1098	B2	herausfordern	desafiar	kihív • provokál	DE
 b2:1099	B2	sich heraushalten	mantenerse al margen	kimarad • távol tartja magát	DE
@@ -7801,7 +7801,7 @@ b2:1936	B2	versiegeln	sellar	lepecsétel	DE
 b2:1938	B2	versöhnen	reconciliar	kibékít	DE
 b2:1939	B2	sich versöhnen	reconciliarse	kibékül	DE
 b2:1940	B2	verspielen	perder en el juego	eljátssza • elveszít (játékban)	LAB
-b2:1943	B2	verstauchen	torcerse	megrándít • kificamít	DE
+b2:1943	B2	verstauchen	torcerse	megrándít	LAB
 b2:1944	B2	versteigern	subastar	elárverez	DE
 b2:1947	B2	Versuchung	la tentación	kísértés	DE
 b2:1949	B2	vertiefen	profundizar	elmélyít	DE
@@ -8225,7 +8225,7 @@ b2:2736	B2	definieren	definir	meghatároz	DE
 b2:2737	B2	jedermann	todo el mundo	mindenki	DE
 b2:2738	B2	einjagen	infundir	félelmet kelt	DE
 b2:2739	B2	erstklassig	de primera	első osztályú	DE
-b2:2740	B2	Ego	el ego	egó	DE
+b2:2740	B2	Ego	el ego	ego	LAB
 b2:2741	B2	Ausbruch	la fuga	szökés	DE
 b2:2742	B2	Yankee	el/la yanqui	jenki	DE
 b2:2744	B2	hegen	albergar	táplál	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	alaptörvény • alkotmány	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	áruszállítás	DE
 c1:376	C1	Haft	la detención	fogva tartás • őrizet	DE
 c1:377	C1	Haftbefehl	la orden de detención	elfogatóparancs	DE
-c1:378	C1	haften	responder de • avalar	tapad • ragad	DE
+c1:378	C1	haften	responder de • avalar	felel	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	eltarthatósági idő • szavatossági idő	DE
 c1:382	C1	Handelsvertretung	la representación comercial	kereskedelmi képviselet	DE
 c1:383	C1	Hauptversammlung	la junta general	közgyűlés	DE

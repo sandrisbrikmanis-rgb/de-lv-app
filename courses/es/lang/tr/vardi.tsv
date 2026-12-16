@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	ayrıntı • detay	DE
 b1:721	B1	Einzelheit	el pormenor	ayrıntı • detay	DE
 b1:397	B1	bestimmen	determinar	belirlemek	DE
 b1:890	B1	festlegen	establecer	belirlemek • saptamak	DE
-b2:1886	B2	verfügen	disponer • ordenar	karar vermek • emretmek • görevlendirmek	DE
+b2:1886	B2	verfügen	disponer • ordenar	sahip olmak • karar vermek • emretmek	LAB
 b1:1925	B1	Mundart	el dialecto	lehçe • ağız	DE
 b1:3022	B1	sich unterscheiden	diferir	farklı olmak	DE
 b2:73	B2	abweichen	diferir • desviarse	farklı olmak • sapmak	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	kaçmak • kaçınmak	LAB
 b1:3087	B1	vermeiden	evitar	kaçınmak	DE
 b2:1303	B2	meiden	eludir	kaçınmak • uzak durmak	DE
 b1:565	B1	Dasein	la existencia	varoluş • varlık	DE
-b1:396	B1	bestehen	aprobar • existir	var olmak • bulunmak	DE
+b1:396	B1	bestehen	aprobar • existir	(sınavı) geçmek • var olmak • bulunmak	LAB
 b1:845	B1	existieren	existir	var olmak	DE
 b1:1	B1	Erfahrung	la experiencia	deneyim • tecrübe	DE
 b1:3464	B1	Erlebnis	la vivencia	deneyim	DE
@@ -4995,7 +4995,7 @@ b1:674	B1	einführen	implantar	uygulamaya koymak • getirmek	LAB
 b1:927	B1	Flut	la marea alta	kabarma • met	LAB
 b2:1144	B2	Hochwasser	la crecida	sel • taşkın	DE
 c1:161	C1	Überschwemmung	la inundación	sel • su baskını	DE
-b1:3702	B1	ungewöhnlich	inusual	olağandışı	DE
+b1:3702	B1	ungewöhnlich	inusual	olağan dışı	LAB
 c1:36	C1	außergewöhnlich	insólito	alışılmadık • görülmemiş	LAB
 b1:775	B1	erfinden	inventar	icat etmek • uydurmak	DE
 b2:2352	B2	ausdenken	idear	tasarlamak • bulmak (fikir)	LAB
@@ -5501,7 +5501,7 @@ b1:2730	B1	stechen	pinchar	batırmak • sokmak	DE
 b1:2732	B1	Stecknadel	el alfiler	toplu iğne	DE
 b1:2733	B1	steif	rígido	sert • katı	DE
 b1:2735	B1	steil	empinado	dik • sarp	DE
-b1:2736	B1	Steingut	la loza	seramik	DE
+b1:2736	B1	Steingut	la loza	fayans	LAB
 b1:2737	B1	steinig	pedregoso	taşlık • taşlı	DE
 b1:2738	B1	Steinkohle	la hulla	taş kömürü	DE
 b1:2742	B1	Sternbild	la constelación	takımyıldız	DE
@@ -6248,7 +6248,7 @@ b1:3415	B1	begrenzt	limitado	sınırlı	DE
 b1:3416	B1	Begründung	la justificación	gerekçe	DE
 b1:3419	B1	Berufsschule	la escuela de formación profesional	meslek okulu	DE
 b1:3421	B1	Bestätigung	la confirmación	onay	DE
-b1:3425	B1	Betriebsrätin	la miembro del comité de empresa	işyeri temsilcisi	DE
+b1:3425	B1	Betriebsrätin	la miembro del comité de empresa	iş yeri temsilcisi	LAB
 b1:3427	B1	Bikini	el biquini	bikini	DE
 b1:3428	B1	Biologie	la biología	biyoloji	DE
 b1:3429	B1	bloggen	bloguear	blog yazmak	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	anayasa • temel yasa	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	yük taşımacılığı	DE
 c1:376	C1	Haft	la detención	tutukluluk • hapis	DE
 c1:377	C1	Haftbefehl	la orden de detención	tutuklama müzekkeresi	DE
-c1:378	C1	haften	responder de • avalar	yapışmak • yapışık kalmak	DE
+c1:378	C1	haften	responder de • avalar	sorumlu olmak	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	raf ömrü • saklama süresi	DE
 c1:382	C1	Handelsvertretung	la representación comercial	ticari temsilcilik	DE
 c1:383	C1	Hauptversammlung	la junta general	genel kurul	DE
@@ -8634,9 +8634,9 @@ c1:449	C1	rätselhaft	enigmático	esrarengiz • anlaşılmaz	DE
 c1:450	C1	Raumausstatter	el decorador de interiores	dekoratör • iç mekân dekoratörü	DE
 c1:451	C1	Rechenschaft	la rendición de cuentas • la responsabilidad	hesap verme • sorumluluk	DE
 c1:453	C1	Regenbogenpresse	la prensa sensacionalista	magazin basını • sarı basın	DE
-c1:454	C1	Regierungschef	el/la jefe de gobierno	başbakan • hükümet başkanı	DE
+c1:454	C1	Regierungschef	el/la jefe de gobierno	başbakan • hükûmet başkanı	LAB
 c1:455	C1	Regierungspartei	el partido gobernante	iktidar partisi	DE
-c1:456	C1	Regierungswechsel	el cambio de gobierno	hükümet değişikliği	DE
+c1:456	C1	Regierungswechsel	el cambio de gobierno	hükûmet değişikliği	LAB
 c1:457	C1	Rentenanspruch	el derecho a pensión	emeklilik hakkı	DE
 c1:459	C1	republikanisch	republicano	cumhuriyetçi • cumhuriyete ait	DE
 c1:460	C1	Sanktion	la sanción	yaptırım	DE
@@ -8806,7 +8806,7 @@ c2:110	C2	Empfehlungsschreiben	la carta de recomendación	tavsiye mektubu	DE
 c2:111	C2	Entbindungsanstalt	la maternidad	doğumevi	DE
 c2:113	C2	Entschlossenheit	la firmeza	kararlılık • sağlamlık	LAB
 c2:114	C2	Entwicklungsland	el país en desarrollo	gelişmekte olan ülke	DE
-c2:116	C2	Regierungserklärung	la declaración del Gobierno	hükümet açıklaması • hükümet bildirisi	DE
+c2:116	C2	Regierungserklärung	la declaración del Gobierno	hükûmet açıklaması • hükûmet bildirisi	LAB
 c2:118	C2	Erwachsenenbildung	la educación de adultos	yetişkin eğitimi	DE
 c2:119	C2	Fallschirmspringen	el paracaidismo	paraşütle atlama	DE
 c2:120	C2	Friedensbedingungen	las condiciones de paz	barış koşulları	DE
@@ -8854,7 +8854,7 @@ c2:163	C2	Herztransplantation	el trasplante de corazón	kalp nakli	DE
 c2:165	C2	Kabinettsbeschluss	la decisión del gabinete	kabine kararı	DE
 c2:166	C2	Kabinettsmitglied	el miembro del gabinete	kabine üyesi • bakan	DE
 c2:167	C2	Koalitionspartner	el socio de coalición	koalisyon ortağı	DE
-c2:168	C2	Koalitionsregierung	el gobierno de coalición	koalisyon hükümeti	DE
+c2:168	C2	Koalitionsregierung	el gobierno de coalición	koalisyon hükûmeti	LAB
 c2:169	C2	Kriegsentschädigung	la reparación de guerra	savaş tazminatı	DE
 c2:170	C2	Lebenserhaltungstrieb	el instinto de supervivencia	yaşama içgüdüsü • hayatta kalma içgüdüsü	DE
 c2:171	C2	Lebenshaltungskosten	el coste de la vida	geçim masrafları • hayat pahalılığı	DE
@@ -8863,7 +8863,7 @@ c2:174	C2	Mannschaftskampf	la competición por equipos	takım yarışması	DE
 c2:175	C2	Marktwirtschaft	la economía de mercado	piyasa ekonomisi	DE
 c2:176	C2	Meinungsverschiedenheiten	las discrepancias	görüş ayrılıkları • anlaşmazlıklar	DE
 c2:177	C2	Meisterschaftsspiel	el partido de campeonato	şampiyona maçı	DE
-c2:179	C2	Minderheitsregierung	el gobierno en minoría	azınlık hükümeti	DE
+c2:179	C2	Minderheitsregierung	el gobierno en minoría	azınlık hükûmeti	LAB
 c2:180	C2	Mutterschaftsurlaub	el permiso de maternidad	doğum izni	DE
 c2:181	C2	Nebenbeschäftigung	el empleo secundario	ek iş • yan iş	DE
 c2:182	C2	Nervenzusammenbruch	la crisis nerviosa	sinir krizi	DE

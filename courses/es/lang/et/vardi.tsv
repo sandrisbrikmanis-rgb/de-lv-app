@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	kõik	DE
 a1:10	A1	alt	viejo	vana	DE
 a1:11	A1	Alter	la edad	vanus	DE
 a1:21	A1	aber	pero	aga	DE
-a1:22	A1	achten	respetar • observar	tähele panema	DE
+a1:22	A1	achten	respetar • observar	austama • tähele panema	LAB
 a1:25	A1	Album	el álbum	album	DE
 a1:34	A1	Antenne	la antena	antenn	DE
 a1:37	A1	Anzug	el traje	ülikond	DE
@@ -3213,7 +3213,7 @@ b1:848	B1	Explosion	la explosión	plahvatus	DE
 b1:852	B1	Facharbeiter	el trabajador cualificado	kvalifitseeritud töötaja	DE
 b1:853	B1	Facharzt	el médico especialista	eriarst	DE
 b1:854	B1	Fachgeschäft	la tienda especializada	spetsialiseeritud kauplus	LAB
-b1:855	B1	fade	soso	igav	DE
+b1:855	B1	fade	soso	maitsetu • igav	LAB
 b1:859	B1	Fahrerlaubnis	el permiso de conducir	juhiluba	DE
 b1:861	B1	Falle	la trampa	lõks	DE
 b1:863	B1	Fallschirm	el paracaídas	langevari	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	kaas	DE
 b2:1178	B2	Klappe	la válvula	klapp • ventiil	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	postkaart	DE
 a2:1437	A2	Theater	el teatro	teater	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	klaviatuur	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	süntesaator • klaviatuur	LAB
 b1:3671	B1	Tastatur	el teclado	klaviatuur	DE
 a2:1186	A2	Saison	la temporada	hooaeg	DE
 a2:39	A2	angespannt	tenso	pingeline	DE
@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	detail	DE
 b1:721	B1	Einzelheit	el pormenor	detail	DE
 b1:397	B1	bestimmen	determinar	määrama	DE
 b1:890	B1	festlegen	establecer	kindlaks määrama	DE
-b2:1886	B2	verfügen	disponer • ordenar	käsutama • määrama • korraldama	DE
+b2:1886	B2	verfügen	disponer • ordenar	käsutuses olema • määrama • korraldama	LAB
 b1:1925	B1	Mundart	el dialecto	murre	DE
 b1:3022	B1	sich unterscheiden	diferir	erinema	DE
 b2:73	B2	abweichen	diferir • desviarse	erinema • kõrvale kalduma	DE
@@ -4269,7 +4269,7 @@ c2:104	C2	Durchschnittsalter	el promedio de edad	keskmine vanus	DE
 b1:444	B1	Bildung	la educación	haridus	DE
 b1:838	B1	Erziehung	la crianza	kasvatus	DE
 b1:3741	B1	Wirkung	el efecto	mõju	DE
-c1:2	C1	Auswirkung	la repercusión	mõju	DE
+c1:2	C1	Auswirkung	la repercusión	tagajärg • mõju	LAB
 b1:1221	B1	Heer	el ejército	sõjavägi	DE
 b1:385	B1	beseitigen	eliminar	kõrvaldama	DE
 b1:3317	B1	Firma	la empresa	ettevõte • firma	LAB
@@ -5988,7 +5988,7 @@ b2:2166	B2	herausfinden	averiguar	välja selgitama	DE
 b2:1265	B2	Luftfahrt	la aviación	lennundus	DE
 b2:138	B2	Militärbasis	la base militar	sõjaväebaas	DE
 b2:2336	B2	Bestie	la bestia	elajas	DE
-b2:1228	B2	leiblich	biológico • corporal	kehaline	DE
+b2:1228	B2	leiblich	biológico • corporal	bioloogiline • kehaline	LAB
 b2:2573	B2	biologisch	biológico	bioloogiline	DE
 b2:2339	B2	britisch	británico	briti	DE
 b2:1147	B2	Hohn	el escarnio	pilge • mõnitus	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	põhiseadus	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	kaubavedu	DE
 c1:376	C1	Haft	la detención	vahi all olek	DE
 c1:377	C1	Haftbefehl	la orden de detención	vahistamismäärus	DE
-c1:378	C1	haften	responder de • avalar	külge kleepuma • vastutama	DE
+c1:378	C1	haften	responder de • avalar	vastutama	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	säilivusaeg	DE
 c1:382	C1	Handelsvertretung	la representación comercial	kaubandusesindus	DE
 c1:383	C1	Hauptversammlung	la junta general	üldkoosolek	DE

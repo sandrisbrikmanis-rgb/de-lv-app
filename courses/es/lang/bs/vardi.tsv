@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	sve	DE
 a1:10	A1	alt	viejo	star	DE
 a1:11	A1	Alter	la edad	starost	DE
 a1:21	A1	aber	pero	ali	DE
-a1:22	A1	achten	respetar • observar	paziti	DE
+a1:22	A1	achten	respetar • observar	poštovati • paziti	LAB
 a1:25	A1	Album	el álbum	album	DE
 a1:34	A1	Antenne	la antena	antena	DE
 a1:37	A1	Anzug	el traje	odijelo	DE
@@ -905,7 +905,7 @@ a2:1653	A2	beantworten	contestar	odgovoriti na	DE
 b1:832	B1	erwidern	replicar	odgovoriti • uzvratiti	LAB
 a1:35	A1	Antwort	la respuesta	odgovor	DE
 b1:3625	B1	Rückmeldung	los comentarios	komentari • povratna informacija	LAB
-b1:377	B1	Bescheid	el aviso • la respuesta	odgovor	DE
+b1:377	B1	Bescheid	el aviso • la respuesta	obavijest • odgovor	LAB
 a1:338	A1	Kleidung	la ropa	odjeća	DE
 a2:810	A2	Kleidung	la vestimenta	odjeća	DE
 a1:498	A1	rosa	rosa	ružičast • roze	LAB
@@ -2891,7 +2891,7 @@ b1:204	B1	außerhalb	fuera de	izvan	DE
 b1:205	B1	äußerlich	externo	vanjski	DE
 b1:207	B1	sich äußern	expresarse	izraziti se	DE
 b1:208	B1	äußerst	extremadamente	izuzetno	DE
-b1:209	B1	Aussicht	la vista • la perspectiva	izgledi	DE
+b1:209	B1	Aussicht	la vista • la perspectiva	pogled • izgledi	LAB
 b1:210	B1	Aussichtsturm	la torre de observación	osmatračnica • vidikovac	LAB
 b1:211	B1	Aussprache	la pronunciación	izgovor	DE
 b1:213	B1	ausstellen	expedir • exponer	izdati	DE
@@ -3213,7 +3213,7 @@ b1:848	B1	Explosion	la explosión	eksplozija	DE
 b1:852	B1	Facharbeiter	el trabajador cualificado	kvalifikovani radnik	DE
 b1:853	B1	Facharzt	el médico especialista	doktor specijalista	DE
 b1:854	B1	Fachgeschäft	la tienda especializada	specijalizovana prodavnica	DE
-b1:855	B1	fade	soso	dosadan	DE
+b1:855	B1	fade	soso	bljutav • dosadan	LAB
 b1:859	B1	Fahrerlaubnis	el permiso de conducir	vozačka dozvola	DE
 b1:861	B1	Falle	la trampa	zamka	DE
 b1:863	B1	Fallschirm	el paracaídas	padobran	DE
@@ -3254,7 +3254,7 @@ b1:921	B1	Flüchtling	el refugiado	izbjeglica	DE
 b1:922	B1	Flügel	el ala	krilo	DE
 b1:923	B1	Fluggast	el pasajero de avión	putnik u avionu	DE
 b1:924	B1	Flugschein	el billete de avión	avionska karta	DE
-b1:928	B1	Fohlen	el potro	ždrebe	DE
+b1:928	B1	Fohlen	el potro	ždrijebe	LAB
 b1:930	B1	Folie	la lámina	folija	DE
 b1:933	B1	formatieren	formatear	formatirati	DE
 b1:936	B1	fortbleiben	no acudir	izostati • ne doći	LAB
@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	detalj	DE
 b1:721	B1	Einzelheit	el pormenor	detalj • pojedinost	LAB
 b1:397	B1	bestimmen	determinar	odrediti	DE
 b1:890	B1	festlegen	establecer	utvrditi • osnovati	LAB
-b2:1886	B2	verfügen	disponer • ordenar	odrediti • narediti • dodijeliti	DE
+b2:1886	B2	verfügen	disponer • ordenar	raspolagati • odrediti • narediti	LAB
 b1:1925	B1	Mundart	el dialecto	dijalekt	DE
 b1:3022	B1	sich unterscheiden	diferir	razlikovati se	DE
 b2:73	B2	abweichen	diferir • desviarse	razlikovati se • odstupiti	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	izbjeći • izmaknuti se	LAB
 b1:3087	B1	vermeiden	evitar	izbjegavati	DE
 b2:1303	B2	meiden	eludir	izbjegavati • zaobići	LAB
 b1:565	B1	Dasein	la existencia	postojanje • egzistencija	DE
-b1:396	B1	bestehen	aprobar • existir	postojati	DE
+b1:396	B1	bestehen	aprobar • existir	položiti (ispit) • postojati	LAB
 b1:845	B1	existieren	existir	postojati	DE
 b1:1	B1	Erfahrung	la experiencia	iskustvo	DE
 b1:3464	B1	Erlebnis	la vivencia	doživljaj	DE
@@ -4345,7 +4345,7 @@ c2:214	C2	Sachverständige	el perito	stručnjak • vještak	LAB
 b1:847	B1	explodieren	explotar	eksplodirati • iskorištavati	LAB
 b1:2250	B1	Referat	la exposición	izlaganje • izložba	LAB
 b1:206	B1	äußern	expresar	izraziti	DE
-b1:212	B1	aussprechen	pronunciar • expresar	izraziti	DE
+b1:212	B1	aussprechen	pronunciar • expresar	izgovoriti • izraziti	LAB
 b1:2248	B1	Redensart	la locución	izraz • fraza	LAB
 b1:3393	B1	Ausdruck	la expresión	izraz	DE
 b1:860	B1	Fakultät	la facultad	fakultet	DE
@@ -4528,7 +4528,7 @@ b1:1833	B1	markieren	marcar	označiti	DE
 b1:1834	B1	Markthalle	el mercado cubierto	natkrivena pijaca	DE
 b1:1835	B1	Marktpreis	el precio de mercado	tržišna cijena	DE
 b1:1836	B1	Marmor	el mármol	mramor	DE
-b1:1837	B1	Mars	el Marte	mars	DE
+b1:1837	B1	Mars	el Marte	Mars	LAB
 b1:1838	B1	marschieren	marchar	marširati	DE
 b1:1840	B1	Masern	el sarampión	male boginje • ospice	DE
 b1:1841	B1	Maskenball	el baile de máscaras	maskenbal	DE
@@ -4545,7 +4545,7 @@ b1:1858	B1	mehrfach	múltiple	višestruk	DE
 b1:1859	B1	Mehrheit	la mayoría	većina	DE
 b1:1860	B1	meinetwegen	por mí	zbog mene • preko mene	LAB
 b1:1863	B1	melken	ordeñar	musti	DE
-b1:1864	B1	Melkerin	la ordeñadora	muzačica	DE
+b1:1864	B1	Melkerin	la ordeñadora	muzilja	LAB
 b1:1865	B1	Mensa	el comedor universitario	studentska menza	LAB
 b1:1866	B1	Menschheit	la humanidad	čovječanstvo	DE
 b1:1867	B1	menschlich	humano	ljudski • human	DE
@@ -5392,7 +5392,7 @@ b1:2551	B1	schweigsam	taciturno	šutljiv	DE
 b1:2552	B1	Schwelle	el umbral	prag	DE
 b1:2554	B1	Schwellung	la hinchazón	otok	DE
 b1:2555	B1	schwerfallen	costar trabajo	biti teško	LAB
-b1:2556	B1	schwerhörig	hipoacúsico	nagluv	DE
+b1:2556	B1	schwerhörig	hipoacúsico	nagluh	LAB
 b1:2557	B1	Schwiegersohn	el yerno	zet	DE
 b1:2558	B1	Schwiele	el callo	žulj	DE
 b1:2559	B1	Schwierigkeit	la dificultad	teškoća • poteškoća	DE
@@ -5501,7 +5501,7 @@ b1:2730	B1	stechen	pinchar	bosti	DE
 b1:2732	B1	Stecknadel	el alfiler	pribadača	DE
 b1:2733	B1	steif	rígido	krut	DE
 b1:2735	B1	steil	empinado	strm	DE
-b1:2736	B1	Steingut	la loza	keramika	DE
+b1:2736	B1	Steingut	la loza	fajansa	LAB
 b1:2737	B1	steinig	pedregoso	kamenit	DE
 b1:2738	B1	Steinkohle	la hulla	kameni ugalj	DE
 b1:2742	B1	Sternbild	la constelación	sazviježđe	DE
@@ -5540,7 +5540,7 @@ b1:2798	B1	Stricknadel	la aguja de punto	igla za pletenje	DE
 b1:2799	B1	Strickwaren	las prendas de punto	trikotaža	DE
 b1:2800	B1	Stroh	la paja	slama	DE
 b1:2804	B1	Strudel	el remolino	vir	DE
-b1:2805	B1	Stuck	el estuco	gipsani malter	DE
+b1:2805	B1	Stuck	el estuco	štukatura	LAB
 b1:2807	B1	Stufe	el escalón	stepenica	DE
 b1:2808	B1	stumm	mudo	nijem	DE
 b1:2809	B1	stumpf	desafilado	tup	DE
@@ -6545,7 +6545,7 @@ b2:126	B2	Organbank	el banco de órganos	banka organa	DE
 b2:127	B2	Bankgeheimnis	el secreto bancario	bankovna tajna	DE
 b2:128	B2	Bankleitzahl	el código bancario	šifra banke • vodeći broj banke	LAB
 b2:130	B2	Bankscheck	el cheque bancario	bankovni ček	DE
-b2:133	B2	Barbarei	la barbarie	varvarstvo	DE
+b2:133	B2	Barbarei	la barbarie	barbarstvo	LAB
 b2:134	B2	barhäuptig	con la cabeza descubierta	gologlav	DE
 b2:135	B2	barmherzig	compasivo	milostiv • saosjećajan	DE
 b2:136	B2	Barren	las barras paralelas	razboj	DE
@@ -6788,7 +6788,7 @@ b2:424	B2	Dosenfleisch	la carne enlatada	konzervirano meso	DE
 b2:425	B2	Dosenmilch	la leche condensada	kondenzirano mlijeko	LAB
 b2:426	B2	Dosenöffner	el abrelatas	otvarač za konzerve	DE
 b2:427	B2	Dosis	la dosis	doza	DE
-b2:428	B2	Dotterblume	la calta	kalužnica	DE
+b2:428	B2	Dotterblume	la calta	kaljužnica	LAB
 b2:429	B2	Dragee	la gragea	dražeja	DE
 b2:430	B2	drahtlos	inalámbrico	bežični	DE
 b2:432	B2	Dramatiker	el dramaturgo	dramaturg • pisac drama	DE
@@ -7006,7 +7006,7 @@ b2:776	B2	Feldmesser	el topógrafo	geodet	DE
 b2:777	B2	Ferkel	el lechón	prase	DE
 b2:778	B2	fernstudieren	estudiar a distancia	studirati na daljinu	DE
 b2:779	B2	Fernstudium	la enseñanza a distancia	studij na daljinu • učenje na daljinu	LAB
-b2:782	B2	Festigkeit	la dureza • la resistencia	tvrdoća	DE
+b2:782	B2	Festigkeit	la dureza • la resistencia	tvrdoća • čvrstoća	LAB
 b2:784	B2	Festung	la fortaleza	tvrđava	DE
 b2:785	B2	Fetzen	el jirón	krpa • dronjci	DE
 b2:786	B2	feuerfest	ignífugo	vatrootporan	DE
@@ -7216,7 +7216,7 @@ b2:1088	B2	Heizöl	el gasóleo de calefacción • el fuelóleo	tečno gorivo �
 b2:1089	B2	Heldentat	la hazaña	junačko djelo • podvig	DE
 b2:1091	B2	Hemmung	la inhibición • el obstáculo	inhibicija • prepreka	LAB
 b2:1092	B2	henken	ahorcar	vješati • pogubiti vješanjem	DE
-b2:1094	B2	herangehen	acercarse • abordar	prihvatiti se posla	DE
+b2:1094	B2	herangehen	acercarse • abordar	prići • prihvatiti se posla	LAB
 b2:1097	B2	sich herausbilden	formarse	formirati se • razviti se	DE
 b2:1098	B2	herausfordern	desafiar	izazivati	DE
 b2:1099	B2	sich heraushalten	mantenerse al margen	ne miješati se • držati se po strani	LAB
@@ -7263,7 +7263,7 @@ b2:1152	B2	Hypnose	la hipnosis	hipnoza	DE
 b2:1153	B2	Hypothek	la hipoteca	hipoteka	DE
 b2:1154	B2	Immobilien	los bienes inmuebles	nekretnine	DE
 b2:1155	B2	Immunität	la inmunidad	imunitet	DE
-b2:1157	B2	in flagranti	in fraganti	uhvatiti na djelu	DE
+b2:1157	B2	in flagranti	in fraganti	na djelu	LAB
 b2:1158	B2	inkompatibel	incompatible	nekompatibilan	DE
 b2:1159	B2	Innenpolitik	la política interior	unutrašnja politika	DE
 b2:1160	B2	innewohnen	ser inherente a	biti svojstven	DE
@@ -7660,7 +7660,7 @@ b2:1702	B2	Stoßverkehr	el tráfico en hora punta	saobraćaj u špici	LAB
 b2:1703	B2	Strafanzeige	la denuncia penal	krivična prijava	DE
 b2:1704	B2	stranden	encallar	nasukati se • doživjeti nesreću	DE
 b2:1705	B2	streben	aspirar a	težiti • stremiti	LAB
-b2:1706	B2	streitbar	combativo	svadljiv	DE
+b2:1706	B2	streitbar	combativo	borben	LAB
 b2:1707	B2	Streitkräfte	las fuerzas armadas	oružane snage	DE
 b2:1708	B2	strippen	hacer un estriptis	izvoditi striptiz	DE
 b2:1709	B2	Stripper	el estríper	izvođač striptiza	DE
@@ -8397,13 +8397,13 @@ c1:134	C1	rezeptpflichtig	sujeto a prescripción médica	na recept	DE
 c1:136	C1	Scheibenwischer	el limpiaparabrisas	brisač automobilskog stakla	DE
 c1:137	C1	Schiedsrichter	el árbitro	sudija	DE
 c1:138	C1	Schlussverkauf	las rebajas de fin de temporada	sezonska rasprodaja	LAB
-c1:140	C1	Schneewittchen	Blancanieves	snjeguljica	DE
+c1:140	C1	Schneewittchen	Blancanieves	Snjeguljica	LAB
 c1:141	C1	Schraubenzieher	el destornillador	odvijač	DE
 c1:142	C1	Schutzumschlag	la sobrecubierta	zaštitni omot	DE
 c1:143	C1	Schwiegereltern	los suegros	svekar i svekrva • tast i tašta	DE
-c1:144	C1	Schwiegermutter	la suegra	svekrva	DE
+c1:144	C1	Schwiegermutter	la suegra	svekrva • tašta	LAB
 c1:145	C1	Schwiegertochter	la nuera	snaha	DE
-c1:146	C1	Schwiegervater	el suegro	svekar	DE
+c1:146	C1	Schwiegervater	el suegro	svekar • tast	LAB
 c1:147	C1	Selbstbedienung	el autoservicio	samoposluživanje	DE
 c1:148	C1	Stabhochspringen	el salto con pértiga	skok s motkom	LAB
 c1:149	C1	Stadtrundfahrt	el recorrido turístico por la ciudad	razgledanje grada • obilazak grada	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	osnovni zakon • ustav	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	transport robe	DE
 c1:376	C1	Haft	la detención	pritvor • hapšenje	DE
 c1:377	C1	Haftbefehl	la orden de detención	nalog za hapšenje	DE
-c1:378	C1	haften	responder de • avalar	zalijepiti se • biti zalijepljen	DE
+c1:378	C1	haften	responder de • avalar	odgovarati (za)	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	rok trajanja	DE
 c1:382	C1	Handelsvertretung	la representación comercial	trgovinsko predstavništvo	LAB
 c1:383	C1	Hauptversammlung	la junta general	generalna skupština	DE
@@ -8884,7 +8884,7 @@ c2:197	C2	Steuererleichterung	la desgravación fiscal	porezna olakšica	LAB
 c2:198	C2	Strafgesetzbuch	el código penal	krivični zakonik	DE
 c2:199	C2	Tochtergesellschaft	la filial	kćerinska kompanija	DE
 c2:200	C2	Vaterschaftsklage	la demanda de paternidad	tužba za utvrđivanje očinstva	DE
-c2:201	C2	verallgemeinern	generalizar	uopštiti	DE
+c2:201	C2	verallgemeinern	generalizar	uopćiti	LAB
 c2:202	C2	Verhütungsmittel	el anticonceptivo	kontracepcijsko sredstvo	DE
 c2:204	C2	Widerstandsbewegung	el movimiento de resistencia	pokret otpora	DE
 c2:205	C2	Widerstandskämpfer	el miembro de la resistencia	pripadnik pokreta otpora	DE

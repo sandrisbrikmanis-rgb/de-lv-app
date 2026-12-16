@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	kaikki	DE
 a1:10	A1	alt	viejo	vanha	DE
 a1:11	A1	Alter	la edad	ikä	DE
 a1:21	A1	aber	pero	mutta	DE
-a1:22	A1	achten	respetar • observar	huomioida • noudattaa	DE
+a1:22	A1	achten	respetar • observar	kunnioittaa • huomioida • noudattaa	LAB
 a1:25	A1	Album	el álbum	albumi	DE
 a1:34	A1	Antenne	la antena	antenni	DE
 a1:37	A1	Anzug	el traje	puku	DE
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	puolukka	DE
 b1:193	B1	Aufzug	el ascensor	hissi	DE
 b1:2611	B1	sichern	asegurar	turvata • varmistaa	DE
 b1:3102	B1	versichern	contratar un seguro	vakuuttaa	DE
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	ottaa vakuutus	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	varmistua • ottaa vakuutus	LAB
 b2:2450	B2	sichergehen	asegurarse	varmistua	DE
 b1:147	B1	Ansiedlung	el asentamiento	asutus • siirtokunta	DE
 b1:2616	B1	Siedlung	el poblado	kylä • asutus	LAB
@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	yksityiskohta	DE
 b1:721	B1	Einzelheit	el pormenor	yksityiskohta	DE
 b1:397	B1	bestimmen	determinar	määrätä • määrittää	DE
 b1:890	B1	festlegen	establecer	vahvistaa • perustaa • määrätä	LAB
-b2:1886	B2	verfügen	disponer • ordenar	määrätä • säätää	DE
+b2:1886	B2	verfügen	disponer • ordenar	määrätä • säätää • olla käytettävissä	LAB
 b1:1925	B1	Mundart	el dialecto	murre	DE
 b1:3022	B1	sich unterscheiden	diferir	erota • poiketa	DE
 b2:73	B2	abweichen	diferir • desviarse	poiketa • erota	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	väistää • välttää	DE
 b1:3087	B1	vermeiden	evitar	välttää	DE
 b2:1303	B2	meiden	eludir	välttää • karttaa	DE
 b1:565	B1	Dasein	la existencia	olemassaolo • elämä	DE
-b1:396	B1	bestehen	aprobar • existir	olla olemassa	DE
+b1:396	B1	bestehen	aprobar • existir	läpäistä (koe) • olla olemassa	LAB
 b1:845	B1	existieren	existir	olla olemassa	DE
 b1:1	B1	Erfahrung	la experiencia	kokemus	DE
 b1:3464	B1	Erlebnis	la vivencia	elämys	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	perustuslaki	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	tavaraliikenne • tavarankuljetus	DE
 c1:376	C1	Haft	la detención	vankeus • pidätys	DE
 c1:377	C1	Haftbefehl	la orden de detención	pidätysmääräys	DE
-c1:378	C1	haften	responder de • avalar	tarttua • olla kiinni	DE
+c1:378	C1	haften	responder de • avalar	olla vastuussa	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	säilyvyysaika	DE
 c1:382	C1	Handelsvertretung	la representación comercial	kauppaedustusto	DE
 c1:383	C1	Hauptversammlung	la junta general	yhtiökokous	DE

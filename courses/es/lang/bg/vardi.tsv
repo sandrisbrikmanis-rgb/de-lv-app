@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	всичко	DE
 a1:10	A1	alt	viejo	стар	DE
 a1:11	A1	Alter	la edad	възраст	DE
 a1:21	A1	aber	pero	но	DE
-a1:22	A1	achten	respetar • observar	спазвам • спазя • внимавам	DE
+a1:22	A1	achten	respetar • observar	уважавам • спазвам • спазя • внимавам	LAB
 a1:25	A1	Album	el álbum	албум	DE
 a1:34	A1	Antenne	la antena	антена	DE
 a1:37	A1	Anzug	el traje	костюм	DE
@@ -2491,7 +2491,7 @@ a2:1141	A2	Reich	el imperio • el reino	империя • кралство •
 b2:1513	B2	Reich	el imperio • el Estado	империя • държава	DE
 a2:1139	A2	Regenmantel	el impermeable	дъждобран	DE
 b1:3197	B1	wasserdicht	estanco	водонепроницаем	DE
-a2:108	A2	aufdrängen	imponer	натрапвам се • натрапя се	DE
+a2:108	A2	aufdrängen	imponer	натрапвам • натрапя	LAB
 b2:486	B2	durchsetzen	hacer valer	налагам • наложа • отстоявам	LAB
 a2:1324	A2	sogar	incluso	дори	DE
 a2:553	A2	gar	en absoluto	съвсем • изобщо (с отрицание)	DE
@@ -2891,7 +2891,7 @@ b1:204	B1	außerhalb	fuera de	извън	DE
 b1:205	B1	äußerlich	externo	външен	DE
 b1:207	B1	sich äußern	expresarse	изказвам се • изкажа се	DE
 b1:208	B1	äußerst	extremadamente	изключително • крайно	DE
-b1:209	B1	Aussicht	la vista • la perspectiva	перспектива • шанс	DE
+b1:209	B1	Aussicht	la vista • la perspectiva	изглед • перспектива • шанс	LAB
 b1:210	B1	Aussichtsturm	la torre de observación	наблюдателна кула	DE
 b1:211	B1	Aussprache	la pronunciación	произношение	DE
 b1:213	B1	ausstellen	expedir • exponer	издавам • издам	DE
@@ -3213,7 +3213,7 @@ b1:848	B1	Explosion	la explosión	експлозия • взрив	DE
 b1:852	B1	Facharbeiter	el trabajador cualificado	квалифициран работник	DE
 b1:853	B1	Facharzt	el médico especialista	лекар специалист	DE
 b1:854	B1	Fachgeschäft	la tienda especializada	специализиран магазин	DE
-b1:855	B1	fade	soso	скучен	DE
+b1:855	B1	fade	soso	безвкусен • скучен	LAB
 b1:859	B1	Fahrerlaubnis	el permiso de conducir	шофьорска книжка	DE
 b1:861	B1	Falle	la trampa	капан	DE
 b1:863	B1	Fallschirm	el paracaídas	парашут	DE
@@ -3255,7 +3255,7 @@ b1:922	B1	Flügel	el ala	крило	DE
 b1:923	B1	Fluggast	el pasajero de avión	пътник (в самолет)	DE
 b1:924	B1	Flugschein	el billete de avión	самолетен билет	DE
 b1:928	B1	Fohlen	el potro	жребче	DE
-b1:930	B1	Folie	la lámina	алуминиево фолио	DE
+b1:930	B1	Folie	la lámina	фолио	LAB
 b1:933	B1	formatieren	formatear	форматирам	DE
 b1:936	B1	fortbleiben	no acudir	не се явявам • не идвам	LAB
 b1:939	B1	Fortschritt	el progreso	прогрес • напредък	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	капак	DE
 b2:1178	B2	Klappe	la válvula	клапа • клапан	DE
 a2:1102	A2	Postkarte	la tarjeta postal	пощенска картичка	DE
 a2:1437	A2	Theater	el teatro	театър	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	клавиатура	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	синтезатор • клавиатура	LAB
 b1:3671	B1	Tastatur	el teclado	клавиатура	DE
 a2:1186	A2	Saison	la temporada	сезон	DE
 a2:39	A2	angespannt	tenso	напрегнат	DE
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	червена боровин�
 b1:193	B1	Aufzug	el ascensor	асансьор	DE
 b1:2611	B1	sichern	asegurar	осигурявам • осигуря	DE
 b1:3102	B1	versichern	contratar un seguro	сключвам застраховка • застраховам се	LAB
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	застраховам се	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	уверявам се • уверя се • застраховам се	LAB
 b2:2450	B2	sichergehen	asegurarse	уверявам се • уверя се	DE
 b1:147	B1	Ansiedlung	el asentamiento	малко селище	DE
 b1:2616	B1	Siedlung	el poblado	селище	DE
@@ -4227,7 +4227,7 @@ b1:1935	B1	mutlos	desanimado	обезсърчен • малодушен	DE
 b1:1946	B1	nachlässig	descuidado	небрежен	DE
 b2:1247	B2	liederlich	negligente	небрежен • немарлив	DE
 b1:756	B1	entlassen	despedir	уволнявам • уволня • освобождавам • освободя	DE
-c1:500	C1	verabschieden	despedir • aprobar	сбогувам се	DE
+c1:500	C1	verabschieden	despedir • aprobar	сбогувам се • приемам (закон)	LAB
 b1:3392	B1	aufwachen	despertarse	събуждам се • събудя се	DE
 b1:2654	B1	sorglos	despreocupado	безгрижен	DE
 b1:3767	B1	zerstören	destruir	унищожавам • унищожа	DE
@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	детайл • подробност	DE
 b1:721	B1	Einzelheit	el pormenor	подробност • детайл	DE
 b1:397	B1	bestimmen	determinar	определям • определя	DE
 b1:890	B1	festlegen	establecer	определям • определя • установявам • установя	DE
-b2:1886	B2	verfügen	disponer • ordenar	определям • определя • нареждам • наредя	DE
+b2:1886	B2	verfügen	disponer • ordenar	определям • определя • нареждам • наредя • разполагам	LAB
 b1:1925	B1	Mundart	el dialecto	диалект • говор	DE
 b1:3022	B1	sich unterscheiden	diferir	различавам се	DE
 b2:73	B2	abweichen	diferir • desviarse	различавам се • отклонявам се	DE
@@ -4269,7 +4269,7 @@ c2:104	C2	Durchschnittsalter	el promedio de edad	средна възраст	DE
 b1:444	B1	Bildung	la educación	образование	DE
 b1:838	B1	Erziehung	la crianza	възпитание • отглеждане	LAB
 b1:3741	B1	Wirkung	el efecto	ефект • въздействие	LAB
-c1:2	C1	Auswirkung	la repercusión	въздействие • влияние	DE
+c1:2	C1	Auswirkung	la repercusión	последица • въздействие • влияние	LAB
 b1:1221	B1	Heer	el ejército	армия • войска	DE
 b1:385	B1	beseitigen	eliminar	премахвам • премахна • отстранявам	LAB
 b1:3317	B1	Firma	la empresa	фирма • предприятие	LAB
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	избягвам • избегна	DE
 b1:3087	B1	vermeiden	evitar	избягвам • избягна	DE
 b2:1303	B2	meiden	eludir	избягвам • отбягвам	DE
 b1:565	B1	Dasein	la existencia	съществуване • битие	DE
-b1:396	B1	bestehen	aprobar • existir	съществувам	DE
+b1:396	B1	bestehen	aprobar • existir	издържам (изпит) • съществувам	LAB
 b1:845	B1	existieren	existir	съществувам	DE
 b1:1	B1	Erfahrung	la experiencia	опит	DE
 b1:3464	B1	Erlebnis	la vivencia	преживяване	DE
@@ -4345,7 +4345,7 @@ c2:214	C2	Sachverständige	el perito	вещо лице • експерт	DE
 b1:847	B1	explodieren	explotar	експлодирам • избухвам • експлоатирам	LAB
 b1:2250	B1	Referat	la exposición	изложение (доклад) • изложба	LAB
 b1:206	B1	äußern	expresar	изказвам • изкажа	DE
-b1:212	B1	aussprechen	pronunciar • expresar	изразявам • изразя	DE
+b1:212	B1	aussprechen	pronunciar • expresar	произнасям • произнеса • изразявам • изразя	LAB
 b1:2248	B1	Redensart	la locución	израз • словосъчетание	LAB
 b1:3393	B1	Ausdruck	la expresión	израз	DE
 b1:860	B1	Fakultät	la facultad	факултет	DE
@@ -7801,7 +7801,7 @@ b2:1936	B2	versiegeln	sellar	запечатвам • запечатам	DE
 b2:1938	B2	versöhnen	reconciliar	помирявам • помиря	DE
 b2:1939	B2	sich versöhnen	reconciliarse	помирявам се • помиря се	DE
 b2:1940	B2	verspielen	perder en el juego	проигравам • проиграя (на хазарт)	LAB
-b2:1943	B2	verstauchen	torcerse	изкълчвам си • изкълча си	LAB
+b2:1943	B2	verstauchen	torcerse	навяхвам си • навехна си	LAB
 b2:1944	B2	versteigern	subastar	продавам на търг • продам на търг	DE
 b2:1947	B2	Versuchung	la tentación	изкушение	DE
 b2:1949	B2	vertiefen	profundizar	задълбочавам • задълбоча	DE
@@ -8328,7 +8328,7 @@ c1:32	C1	Zivilgesetzbuch	el código civil	граждански кодекс	DE
 c1:34	C1	Abenddämmerung	el crepúsculo vespertino	вечерен здрач • здрач	DE
 c1:38	C1	Autokennzeichen	el número de matrícula	регистрационен номер	DE
 c1:39	C1	Bäckerhandwerk	el oficio de panadero	хлебарски занаят • хлебарство	DE
-c1:41	C1	Bergwanderung	la excursión de montaña	планински туризъм • планински преход	DE
+c1:41	C1	Bergwanderung	la excursión de montaña	планински преход	LAB
 c1:42	C1	beschäftigen	dar empleo	наемам на работа • наема на работа	DE
 c1:44	C1	Beschäftigung	la ocupación	занимание • заетост	DE
 c1:45	C1	beschleunigen	acelerar	ускорявам • ускоря	DE
@@ -8400,10 +8400,10 @@ c1:138	C1	Schlussverkauf	las rebajas de fin de temporada	сезонна разп
 c1:140	C1	Schneewittchen	Blancanieves	Снежанка	DE
 c1:141	C1	Schraubenzieher	el destornillador	отвертка	DE
 c1:142	C1	Schutzumschlag	la sobrecubierta	обложка	DE
-c1:143	C1	Schwiegereltern	los suegros	свекър и свекърва	DE
-c1:144	C1	Schwiegermutter	la suegra	свекърва	DE
+c1:143	C1	Schwiegereltern	los suegros	родители на съпруга или съпругата	LAB
+c1:144	C1	Schwiegermutter	la suegra	свекърва • тъща	LAB
 c1:145	C1	Schwiegertochter	la nuera	снаха	DE
-c1:146	C1	Schwiegervater	el suegro	свекър	DE
+c1:146	C1	Schwiegervater	el suegro	свекър • тъст	LAB
 c1:147	C1	Selbstbedienung	el autoservicio	самообслужване	DE
 c1:148	C1	Stabhochspringen	el salto con pértiga	овчарски скок	DE
 c1:149	C1	Stadtrundfahrt	el recorrido turístico por la ciudad	обиколка на града	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	основен закон • конс�
 c1:375	C1	Gütertransport	el transporte de mercancías	превоз на стоки • товарен превоз	DE
 c1:376	C1	Haft	la detención	задържане • арест	DE
 c1:377	C1	Haftbefehl	la orden de detención	заповед за арест	DE
-c1:378	C1	haften	responder de • avalar	прилепвам • прилепна • залепвам • залепна	DE
+c1:378	C1	haften	responder de • avalar	нося отговорност	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	срок на годност	DE
 c1:382	C1	Handelsvertretung	la representación comercial	търговско представителство	DE
 c1:383	C1	Hauptversammlung	la junta general	общо събрание	DE

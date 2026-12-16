@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	όλα	DE
 a1:10	A1	alt	viejo	παλιός • ηλικιωμένος	DE
 a1:11	A1	Alter	la edad	ηλικία	DE
 a1:21	A1	aber	pero	αλλά	DE
-a1:22	A1	achten	respetar • observar	προσέχω • τηρώ	DE
+a1:22	A1	achten	respetar • observar	σέβομαι • προσέχω • τηρώ	LAB
 a1:25	A1	Album	el álbum	άλμπουμ	DE
 a1:34	A1	Antenne	la antena	κεραία	DE
 a1:37	A1	Anzug	el traje	κοστούμι	DE
@@ -1816,7 +1816,7 @@ a2:457	A2	falten	plegar	διπλώνω	DE
 b1:1649	B1	krümmen	curvar	λυγίζω • κυρτώνω	DE
 b1:414	B1	beugen	flexionar	λυγίζω • κάμπτω	DE
 b1:440	B1	biegen	doblar	λυγίζω • κάμπτω	DE
-c1:486	C1	synchronisieren	sincronizar • doblar	μεταγλωττίζω	DE
+c1:486	C1	synchronisieren	sincronizar • doblar	συγχρονίζω • μεταγλωττίζω	LAB
 a2:349	A2	doppelt	doble	διπλός	DE
 a2:347	A2	Doktor	el doctor	γιατρός • διδάκτορας	DE
 a2:91	A2	Arzt	el médico	γιατρός	DE
@@ -2491,7 +2491,7 @@ a2:1141	A2	Reich	el imperio • el reino	αυτοκρατορία • βασίλ
 b2:1513	B2	Reich	el imperio • el Estado	αυτοκρατορία • κράτος	DE
 a2:1139	A2	Regenmantel	el impermeable	αδιάβροχο	DE
 b1:3197	B1	wasserdicht	estanco	αδιάβροχος • στεγανός	DE
-a2:108	A2	aufdrängen	imponer	επιβάλλομαι	DE
+a2:108	A2	aufdrängen	imponer	επιβάλλω	LAB
 b2:486	B2	durchsetzen	hacer valer	επιβάλλω • διεκδικώ (δικαίωμα)	LAB
 a2:1324	A2	sogar	incluso	ακόμα και	DE
 a2:553	A2	gar	en absoluto	καθόλου • διόλου	LAB
@@ -2891,7 +2891,7 @@ b1:204	B1	außerhalb	fuera de	έξω από • εκτός	DE
 b1:205	B1	äußerlich	externo	εξωτερικός	DE
 b1:207	B1	sich äußern	expresarse	εκφράζομαι • δηλώνω	DE
 b1:208	B1	äußerst	extremadamente	εξαιρετικά • άκρως	DE
-b1:209	B1	Aussicht	la vista • la perspectiva	προοπτική • πιθανότητες	DE
+b1:209	B1	Aussicht	la vista • la perspectiva	θέα • προοπτική • πιθανότητες	LAB
 b1:210	B1	Aussichtsturm	la torre de observación	πύργος παρατήρησης	DE
 b1:211	B1	Aussprache	la pronunciación	προφορά	DE
 b1:213	B1	ausstellen	expedir • exponer	εκδίδω	DE
@@ -4227,7 +4227,7 @@ b1:1935	B1	mutlos	desanimado	αποθαρρημένος • άτολμος	DE
 b1:1946	B1	nachlässig	descuidado	αμελής • απρόσεκτος	DE
 b2:1247	B2	liederlich	negligente	αμελής • ατημέλητος	LAB
 b1:756	B1	entlassen	despedir	απολύω	DE
-c1:500	C1	verabschieden	despedir • aprobar	αποχαιρετώ	DE
+c1:500	C1	verabschieden	despedir • aprobar	αποχαιρετώ • ψηφίζω (νόμο)	LAB
 b1:3392	B1	aufwachen	despertarse	ξυπνώ	DE
 b1:2654	B1	sorglos	despreocupado	ξένοιαστος • αμέριμνος	DE
 b1:3767	B1	zerstören	destruir	καταστρέφω	DE
@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	λεπτομέρεια	DE
 b1:721	B1	Einzelheit	el pormenor	λεπτομέρεια	DE
 b1:397	B1	bestimmen	determinar	καθορίζω • ορίζω	DE
 b1:890	B1	festlegen	establecer	καθορίζω • ορίζω	DE
-b2:1886	B2	verfügen	disponer • ordenar	ορίζω • διατάζω • αναθέτω	DE
+b2:1886	B2	verfügen	disponer • ordenar	διαθέτω • ορίζω • διατάζω	LAB
 b1:1925	B1	Mundart	el dialecto	διάλεκτος	DE
 b1:3022	B1	sich unterscheiden	diferir	διαφέρω	DE
 b2:73	B2	abweichen	diferir • desviarse	διαφέρω • αποκλίνω	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	αποφεύγω	DE
 b1:3087	B1	vermeiden	evitar	αποφεύγω	DE
 b2:1303	B2	meiden	eludir	αποφεύγω	DE
 b1:565	B1	Dasein	la existencia	ύπαρξη	DE
-b1:396	B1	bestehen	aprobar • existir	υπάρχω	DE
+b1:396	B1	bestehen	aprobar • existir	περνώ (εξετάσεις) • υπάρχω	LAB
 b1:845	B1	existieren	existir	υπάρχω	DE
 b1:1	B1	Erfahrung	la experiencia	εμπειρία	DE
 b1:3464	B1	Erlebnis	la vivencia	βίωμα • εμπειρία	LAB
@@ -4822,7 +4822,7 @@ b1:2276	B1	Reiter	el/la jinete	ιππέας	DE
 b1:2277	B1	Reitsport	el deporte ecuestre	ιππασία	DE
 b1:2278	B1	reizen	irritar	ερεθίζω	DE
 b1:2281	B1	reklamieren	reclamar	υποβάλλω παράπονο	DE
-b1:2283	B1	Rekorder	la grabadora	συσκευή αναπαραγωγής • κασετόφωνο	DE
+b1:2283	B1	Rekorder	la grabadora	κασετόφωνο • μαγνητόφωνο	LAB
 b1:2284	B1	Rektor	el rector	πρύτανης	DE
 b1:2285	B1	relativ	relativo	σχετικός	DE
 b1:2286	B1	Remis	las tablas	ισοπαλία (στο σκάκι)	DE
@@ -5988,7 +5988,7 @@ b2:2166	B2	herausfinden	averiguar	ανακαλύπτω	DE
 b2:1265	B2	Luftfahrt	la aviación	αεροπορία	DE
 b2:138	B2	Militärbasis	la base militar	στρατιωτική βάση	DE
 b2:2336	B2	Bestie	la bestia	θηρίο	DE
-b2:1228	B2	leiblich	biológico • corporal	σαρκικός • σωματικός	DE
+b2:1228	B2	leiblich	biológico • corporal	βιολογικός • σαρκικός • σωματικός	LAB
 b2:2573	B2	biologisch	biológico	βιολογικός	DE
 b2:2339	B2	britisch	británico	βρετανικός	DE
 b2:1147	B2	Hohn	el escarnio	χλευασμός • κοροϊδία	DE
@@ -6314,7 +6314,7 @@ b1:3544	B1	kritisch	crítico	κριτικός	DE
 b1:3546	B1	Kursleiter	el director del curso	υπεύθυνος του μαθήματος • εκπαιδευτής	LAB
 b1:3548	B1	Lehrstelle	la plaza de aprendiz	θέση μαθητείας	DE
 b1:3550	B1	Lexikon	la enciclopedia	εγκυκλοπαίδεια	DE
-b1:3552	B1	lila	morado	μωβ	DE
+b1:3552	B1	lila	morado	μοβ	LAB
 b1:3553	B1	live	en directo	ζωντανά	DE
 b1:3554	B1	Mahnung	el recordatorio de pago	υπενθύμιση πληρωμής	DE
 b1:3555	B1	mailen	mandar un correo electrónico	στέλνω email	DE
@@ -7006,7 +7006,7 @@ b2:776	B2	Feldmesser	el topógrafo	τοπογράφος	DE
 b2:777	B2	Ferkel	el lechón	γουρουνάκι	DE
 b2:778	B2	fernstudieren	estudiar a distancia	σπουδάζω εξ αποστάσεως	DE
 b2:779	B2	Fernstudium	la enseñanza a distancia	εξ αποστάσεως εκπαίδευση	DE
-b2:782	B2	Festigkeit	la dureza • la resistencia	σκληρότητα	DE
+b2:782	B2	Festigkeit	la dureza • la resistencia	σκληρότητα • αντοχή	LAB
 b2:784	B2	Festung	la fortaleza	φρούριο	DE
 b2:785	B2	Fetzen	el jirón	κουρέλι	DE
 b2:786	B2	feuerfest	ignífugo	πυρίμαχος	DE
@@ -7610,7 +7610,7 @@ b2:1632	B2	selbstlos	altruista	ανιδιοτελής	DE
 b2:1633	B2	Selbstmord	el suicidio	αυτοκτονία	DE
 b2:1635	B2	Senat	el senado • el consejo académico	γερουσία • σύγκλητος (πανεπιστημίου)	DE
 b2:1636	B2	Sensenblatt	la hoja de guadaña	λεπίδα κόσας	DE
-b2:1638	B2	Separatismus	el separatismo	αποσχισμός • αυτονομισμός	DE
+b2:1638	B2	Separatismus	el separatismo	αποσχιστικό κίνημα • αυτονομισμός	LAB
 b2:1640	B2	Seuchenherd	el foco epidémico	εστία επιδημίας	DE
 b2:1641	B2	sickern	filtrarse • gotear	στάζω • διαρρέω	DE
 b2:1642	B2	siegreich	victorioso	νικηφόρος	DE
@@ -7660,7 +7660,7 @@ b2:1702	B2	Stoßverkehr	el tráfico en hora punta	ώρα αιχμής • κίν
 b2:1703	B2	Strafanzeige	la denuncia penal	μήνυση	DE
 b2:1704	B2	stranden	encallar	προσαράζω • ναυαγώ	DE
 b2:1705	B2	streben	aspirar a	επιδιώκω • αγωνίζομαι για	DE
-b2:1706	B2	streitbar	combativo	φιλόνικος • εριστικός	DE
+b2:1706	B2	streitbar	combativo	μαχητικός	LAB
 b2:1707	B2	Streitkräfte	las fuerzas armadas	ένοπλες δυνάμεις	DE
 b2:1708	B2	strippen	hacer un estriptis	κάνω στριπτίζ	DE
 b2:1709	B2	Stripper	el estríper	στρίπερ	DE
@@ -7726,7 +7726,7 @@ b2:1807	B2	unaufhörlich	incesante	ακατάπαυστος • αδιάκοπο
 b2:1809	B2	unbebaut	sin cultivar • sin edificar	ακαλλιέργητος • αδόμητος	DE
 b2:1812	B2	unbegründet	infundado	αβάσιμος • αστήρικτος	DE
 b2:1815	B2	unbemerkbar	imperceptible	ανεπαίσθητος	DE
-b2:1816	B2	unberechenbar	incalculable • imprevisible	ανυπολόγιστος	DE
+b2:1816	B2	unberechenbar	incalculable • imprevisible	απρόβλεπτος • ανυπολόγιστος	LAB
 b2:1817	B2	unbeschränkt	ilimitado	απεριόριστος	DE
 b2:1818	B2	unbestechlich	incorruptible	αδιάφθορος	DE
 b2:1820	B2	undenkbar	inimaginable	αδιανόητος	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	θεμελιώδης νόμος • σ�
 c1:375	C1	Gütertransport	el transporte de mercancías	εμπορευματικές μεταφορές	DE
 c1:376	C1	Haft	la detención	κράτηση • φυλάκιση	DE
 c1:377	C1	Haftbefehl	la orden de detención	ένταλμα σύλληψης	DE
-c1:378	C1	haften	responder de • avalar	κολλώ • είμαι κολλημένος	DE
+c1:378	C1	haften	responder de • avalar	ευθύνομαι	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	διάρκεια συντήρησης	DE
 c1:382	C1	Handelsvertretung	la representación comercial	εμπορική αντιπροσωπεία	DE
 c1:383	C1	Hauptversammlung	la junta general	γενική συνέλευση	DE
@@ -8748,7 +8748,7 @@ c2:38	C2	Geschenkgutschein	la tarjeta regalo	δωροκάρτα	DE
 c2:39	C2	Geschenkpackung	el envoltorio de regalo	συσκευασία δώρου	DE
 c2:40	C2	Gleichheitszeichen	el signo de igualdad	σύμβολο ισότητας	DE
 c2:41	C2	Inhaltsverzeichnis	el índice	πίνακας περιεχομένων	DE
-c2:42	C2	Streichinstrument	el instrumento de cuerda frotada	έγχορδο όργανο	DE
+c2:42	C2	Streichinstrument	el instrumento de cuerda frotada	έγχορδο με δοξάρι	LAB
 c2:43	C2	Kassettenrecorder	la grabadora de casetes	κασετόφωνο	DE
 c2:44	C2	Katastrophendienst	el servicio de protección civil	υπηρεσία αντιμετώπισης καταστροφών	DE
 c2:45	C2	Kostenerstattung	el reembolso de gastos	επιστροφή εξόδων	DE
@@ -8825,7 +8825,7 @@ c2:132	C2	geistige Getränke	las bebidas alcohólicas	οινοπνευματώδ
 c2:133	C2	Gelegenheitsarbeiter	el trabajador eventual	περιστασιακός εργάτης	DE
 c2:134	C2	Gemäldeausstellung	la exposición de pintura	έκθεση ζωγραφικής	DE
 c2:135	C2	Arbeitsgemeinschaft	el grupo de trabajo	ομάδα εργασίας	DE
-c2:136	C2	Dorfgemeinschaft	la comunidad rural	κάτοικοι του χωριού	DE
+c2:136	C2	Dorfgemeinschaft	la comunidad rural	κοινότητα του χωριού	LAB
 c2:137	C2	Forschungsgemeinschaft	el grupo de investigación	ερευνητική ομάδα	DE
 c2:138	C2	Generalreparatur	la reparación integral	γενική επισκευή	DE
 c2:139	C2	Generalversammlung	la asamblea general	γενική συνέλευση	DE

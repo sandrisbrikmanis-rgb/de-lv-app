@@ -2491,7 +2491,7 @@ a2:1141	A2	Reich	el imperio • el reino	ríša • kráľovstvo	LAB
 b2:1513	B2	Reich	el imperio • el Estado	ríša • štát	DE
 a2:1139	A2	Regenmantel	el impermeable	nepremokavý plášť • pláštenka	DE
 b1:3197	B1	wasserdicht	estanco	nepremokavý • vodotesný	DE
-a2:108	A2	aufdrängen	imponer	vnucovať sa	DE
+a2:108	A2	aufdrängen	imponer	vnucovať • vnútiť	LAB
 b2:486	B2	durchsetzen	hacer valer	presadiť • uplatniť (práva)	LAB
 a2:1324	A2	sogar	incluso	dokonca	DE
 a2:553	A2	gar	en absoluto	vôbec (v zápore)	LAB
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	pokrievka • veko	DE
 b2:1178	B2	Klappe	la válvula	ventil • chlopňa	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	pohľadnica	DE
 a2:1437	A2	Theater	el teatro	divadlo	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	klávesnica	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	klávesy • klávesnica	LAB
 b1:3671	B1	Tastatur	el teclado	klávesnica	DE
 a2:1186	A2	Saison	la temporada	sezóna	DE
 a2:39	A2	angespannt	tenso	napätý	DE
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	brusnica	DE
 b1:193	B1	Aufzug	el ascensor	výťah	DE
 b1:2611	B1	sichern	asegurar	zabezpečiť • zaistiť	DE
 b1:3102	B1	versichern	contratar un seguro	uzavrieť poistenie • poistiť sa	LAB
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	poistiť sa	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	uistiť sa • poistiť sa	LAB
 b2:2450	B2	sichergehen	asegurarse	uistiť sa	DE
 b1:147	B1	Ansiedlung	el asentamiento	osada	DE
 b1:2616	B1	Siedlung	el poblado	osada • dedina	LAB
@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	detail • podrobnosť	DE
 b1:721	B1	Einzelheit	el pormenor	podrobnosť • detail	DE
 b1:397	B1	bestimmen	determinar	určiť	DE
 b1:890	B1	festlegen	establecer	stanoviť • založiť	LAB
-b2:1886	B2	verfügen	disponer • ordenar	nariadiť • ustanoviť • rozhodnúť	DE
+b2:1886	B2	verfügen	disponer • ordenar	disponovať • nariadiť • ustanoviť	LAB
 b1:1925	B1	Mundart	el dialecto	nárečie	DE
 b1:3022	B1	sich unterscheiden	diferir	líšiť sa	DE
 b2:73	B2	abweichen	diferir • desviarse	líšiť sa • odchyľovať sa	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	vyhnúť sa • uhnúť	DE
 b1:3087	B1	vermeiden	evitar	vyhnúť sa • vyhýbať sa	DE
 b2:1303	B2	meiden	eludir	vyhýbať sa • obísť	LAB
 b1:565	B1	Dasein	la existencia	existencia • bytie	DE
-b1:396	B1	bestehen	aprobar • existir	existovať • trvať	DE
+b1:396	B1	bestehen	aprobar • existir	obstáť (na skúške) • existovať • trvať	LAB
 b1:845	B1	existieren	existir	existovať	DE
 b1:1	B1	Erfahrung	la experiencia	skúsenosť	DE
 b1:3464	B1	Erlebnis	la vivencia	zážitok	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	základný zákon • ústava	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	nákladná doprava • preprava tovaru	DE
 c1:376	C1	Haft	la detención	väzba • väzenie	DE
 c1:377	C1	Haftbefehl	la orden de detención	zatykač	DE
-c1:378	C1	haften	responder de • avalar	lepiť sa • držať sa	DE
+c1:378	C1	haften	responder de • avalar	ručiť	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	trvanlivosť • doba trvanlivosti	DE
 c1:382	C1	Handelsvertretung	la representación comercial	obchodné zastúpenie	DE
 c1:383	C1	Hauptversammlung	la junta general	valné zhromaždenie	DE

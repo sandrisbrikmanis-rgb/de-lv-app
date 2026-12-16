@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	poklopac	DE
 b2:1178	B2	Klappe	la válvula	ventil • zalistak	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	razglednica • dopisnica	DE
 a2:1437	A2	Theater	el teatro	pozorište	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	tastatura	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	klavijatura • tastatura	LAB
 b1:3671	B1	Tastatur	el teclado	tastatura	DE
 a2:1186	A2	Saison	la temporada	sezona	DE
 a2:39	A2	angespannt	tenso	napet	DE
@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	detalj	DE
 b1:721	B1	Einzelheit	el pormenor	detalj • pojedinost	DE
 b1:397	B1	bestimmen	determinar	odrediti	DE
 b1:890	B1	festlegen	establecer	utvrditi • osnovati	LAB
-b2:1886	B2	verfügen	disponer • ordenar	odrediti • narediti	DE
+b2:1886	B2	verfügen	disponer • ordenar	odrediti • narediti • raspolagati	LAB
 b1:1925	B1	Mundart	el dialecto	dijalekat • narečje	DE
 b1:3022	B1	sich unterscheiden	diferir	razlikovati se	DE
 b2:73	B2	abweichen	diferir • desviarse	razlikovati se • odstupiti	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	izbeći • izmaknuti se	LAB
 b1:3087	B1	vermeiden	evitar	izbegavati • izbeći	DE
 b2:1303	B2	meiden	eludir	izbegavati • zaobići	LAB
 b1:565	B1	Dasein	la existencia	postojanje • egzistencija	DE
-b1:396	B1	bestehen	aprobar • existir	postojati	DE
+b1:396	B1	bestehen	aprobar • existir	položiti (ispit) • postojati	LAB
 b1:845	B1	existieren	existir	postojati	DE
 b1:1	B1	Erfahrung	la experiencia	iskustvo	DE
 b1:3464	B1	Erlebnis	la vivencia	doživljaj	DE
@@ -6032,7 +6032,7 @@ b2:1023	B2	grausam	cruel	okrutan • svirep	DE
 b2:1808	B2	unbarmherzig	despiadado	nemilosrdan • bezdušan	DE
 b2:582	B2	Einstandsgeld	la cuota de ingreso	upisnina	DE
 c1:287	C1	Einstandsgebühr	el derecho de entrada	ulaznina • upisnina	LAB
-b2:1329	B2	mitschuldig	corresponsable	suodgovoran	LAB
+b2:1329	B2	mitschuldig	corresponsable	saodgovoran	LAB
 b2:1333	B2	Mitwisser	el/la conocedor	poznavalac • upućena osoba	LAB
 b2:2574	B2	Komplize	el/la cómplice	saučesnik	DE
 b2:2194	B2	entschieden	decidido	odlučan	DE
@@ -7801,7 +7801,7 @@ b2:1936	B2	versiegeln	sellar	zapečatiti	DE
 b2:1938	B2	versöhnen	reconciliar	pomiriti	DE
 b2:1939	B2	sich versöhnen	reconciliarse	pomiriti se	DE
 b2:1940	B2	verspielen	perder en el juego	prokockati • izgubiti	DE
-b2:1943	B2	verstauchen	torcerse	uganuti • iščašiti	DE
+b2:1943	B2	verstauchen	torcerse	uganuti	LAB
 b2:1944	B2	versteigern	subastar	prodati na aukciji	DE
 b2:1947	B2	Versuchung	la tentación	iskušenje	DE
 b2:1949	B2	vertiefen	profundizar	produbiti	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	osnovni zakon • ustav	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	prevoz robe	DE
 c1:376	C1	Haft	la detención	pritvor • zatvor	DE
 c1:377	C1	Haftbefehl	la orden de detención	nalog za hapšenje	DE
-c1:378	C1	haften	responder de • avalar	lepiti se • prianjati	DE
+c1:378	C1	haften	responder de • avalar	odgovarati (za)	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	rok trajanja	DE
 c1:382	C1	Handelsvertretung	la representación comercial	trgovinsko predstavništvo	DE
 c1:383	C1	Hauptversammlung	la junta general	glavna skupština • skupština akcionara	DE

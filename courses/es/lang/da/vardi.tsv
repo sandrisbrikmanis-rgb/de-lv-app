@@ -172,7 +172,7 @@ a1:14	A1	anfangen	empezar	At begynde • At starte	DE
 a1:77	A1	beginnen	comenzar	At begynde	DE
 a2:1362	A2	starten	arrancar	At starte • At rive løs	LAB
 b2:2306	B2	losgehen	dar comienzo	At begynde	DE
-b2:25	B2	anbrechen	empezar • forzar	At begynde • At anbryde	DE
+b2:25	B2	anbrechen	empezar • forzar	At begynde • At bryde op	LAB
 b2:2708	B2	loslegen	ponerse manos a la obra	At gå i gang	DE
 a1:12	A1	an	junto a	Ved siden af • Ved	LAB
 a1:295	A1	in	en • a	I • Til	DE
@@ -1002,7 +1002,7 @@ a1:667	A1	Zoo	el zoológico	Zoologisk have	DE
 b1:3681	B1	Tierpark	el parque zoológico	Zoologisk have	DE
 a2:414	A2	entlang	a lo largo de	Langs	DE
 a2:365	A2	durch	a través de	Gennem	DE
-a2:1418	A2	Tanne	el abeto	Grantræ	DE
+a2:1418	A2	Tanne	el abeto	Ædelgran • Grantræ	LAB
 a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	Grantræ • Juletræ	DE
 a2:116	A2	aufgehen	abrirse • salir	At gå op • At åbne sig	DE
 b2:624	B2	sich entfalten	desplegarse • desarrollarse	At udfolde sig • At udvikle sig	DE
@@ -3213,7 +3213,7 @@ b1:848	B1	Explosion	la explosión	Eksplosion	DE
 b1:852	B1	Facharbeiter	el trabajador cualificado	Faglært arbejder	DE
 b1:853	B1	Facharzt	el médico especialista	Speciallæge	DE
 b1:854	B1	Fachgeschäft	la tienda especializada	Specialforretning	DE
-b1:855	B1	fade	soso	Kedelig	DE
+b1:855	B1	fade	soso	Fad • Kedelig	LAB
 b1:859	B1	Fahrerlaubnis	el permiso de conducir	Kørekort	DE
 b1:861	B1	Falle	la trampa	Fælde	DE
 b1:863	B1	Fallschirm	el paracaídas	Faldskærm	DE
@@ -5539,7 +5539,7 @@ b1:2796	B1	Strichcode	el código de barras	Stregkode	DE
 b1:2798	B1	Stricknadel	la aguja de punto	Strikkepind	DE
 b1:2799	B1	Strickwaren	las prendas de punto	Strik	DE
 b1:2800	B1	Stroh	la paja	Halm	DE
-b1:2804	B1	Strudel	el remolino	Hvirvel • Strudel	DE
+b1:2804	B1	Strudel	el remolino	Hvirvel • Malstrøm	LAB
 b1:2805	B1	Stuck	el estuco	Stuk	DE
 b1:2807	B1	Stufe	el escalón	Trin	DE
 b1:2808	B1	stumm	mudo	Stum	DE
@@ -6610,7 +6610,7 @@ b2:251	B2	Binnenhandel	el comercio interior	Indenrigshandel	DE
 b2:252	B2	Bienenwachs	la cera de abeja	Bivoks	DE
 b2:253	B2	Bienenstock	la colmena	Bikube	DE
 b2:254	B2	Bienenzucht	la apicultura	Biavl	DE
-b2:255	B2	Prüfer	el examinador • el auditor	Revisor	DE
+b2:255	B2	Prüfer	el examinador • el auditor	Eksaminator • Revisor	LAB
 b2:256	B2	Bildbericht	el reportaje fotográfico	Fotoreportage	DE
 b2:257	B2	bildend	educativo	Lærerig • Dannende	LAB
 b2:258	B2	blähen	hinchar	At puste op • At udspile	DE
@@ -7830,7 +7830,7 @@ b2:1992	B2	Vordergrund	el primer plano	Forgrund • Nærbillede	LAB
 b2:1996	B2	Vorkehrung	la medida preventiva	Forholdsregel • Foranstaltning	DE
 b2:1997	B2	Vorliebe	la predilección	Forkærlighed • Præference	DE
 b2:1999	B2	vornherein	desde el principio	På forhånd • Fra begyndelsen	DE
-b2:2000	B2	Vorrecht	el privilegio	Prerogativ • Privilegium	DE
+b2:2000	B2	Vorrecht	el privilegio	Prærogativ • Privilegium	LAB
 b2:2001	B2	vorsätzlich	deliberado	Bevidst • Med vilje	DE
 b2:2002	B2	Vorspiel	el preludio	Forspil • Præludium	DE
 b2:2004	B2	Vorstand	la junta directiva • el directivo	Bestyrelse • Direktør	LAB
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	Grundlov • Forfatning	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	Godstransport • Varetransport	DE
 c1:376	C1	Haft	la detención	Fængsling • Frihedsberøvelse	DE
 c1:377	C1	Haftbefehl	la orden de detención	Arrestordre	DE
-c1:378	C1	haften	responder de • avalar	At klæbe • At sidde fast	DE
+c1:378	C1	haften	responder de • avalar	At hæfte	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	Holdbarhedstid • Holdbarhed	DE
 c1:382	C1	Handelsvertretung	la representación comercial	Handelsrepræsentation	DE
 c1:383	C1	Hauptversammlung	la junta general	Generalforsamling	DE
@@ -8855,7 +8855,7 @@ c2:165	C2	Kabinettsbeschluss	la decisión del gabinete	Regeringsbeslutning • K
 c2:166	C2	Kabinettsmitglied	el miembro del gabinete	Kabinetsmedlem • Minister	DE
 c2:167	C2	Koalitionspartner	el socio de coalición	Koalitionspartner	DE
 c2:168	C2	Koalitionsregierung	el gobierno de coalición	Koalitionsregering	DE
-c2:169	C2	Kriegsentschädigung	la reparación de guerra	Krigsskadeerstatning • Krigserstatning	DE
+c2:169	C2	Kriegsentschädigung	la reparación de guerra	Krigsskadeserstatning • Krigserstatning	LAB
 c2:170	C2	Lebenserhaltungstrieb	el instinto de supervivencia	Livsdrift • Overlevelsesinstinkt	DE
 c2:171	C2	Lebenshaltungskosten	el coste de la vida	Leveomkostninger	DE
 c2:172	C2	Lebensversicherung	el seguro de vida	Livsforsikring	DE

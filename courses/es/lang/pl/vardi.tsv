@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	wszystko	DE
 a1:10	A1	alt	viejo	stary	DE
 a1:11	A1	Alter	la edad	wiek	DE
 a1:21	A1	aber	pero	ale	DE
-a1:22	A1	achten	respetar • observar	zwracać uwagę • przestrzegać	DE
+a1:22	A1	achten	respetar • observar	szanować • zwracać uwagę • przestrzegać	LAB
 a1:25	A1	Album	el álbum	album	DE
 a1:34	A1	Antenne	la antena	antena	DE
 a1:37	A1	Anzug	el traje	garnitur	DE
@@ -1816,7 +1816,7 @@ a2:457	A2	falten	plegar	składać	DE
 b1:1649	B1	krümmen	curvar	zginać • wyginać	DE
 b1:414	B1	beugen	flexionar	zginać • pochylać	DE
 b1:440	B1	biegen	doblar	zginać • giąć	DE
-c1:486	C1	synchronisieren	sincronizar • doblar	dubbingować	DE
+c1:486	C1	synchronisieren	sincronizar • doblar	synchronizować • dubbingować	LAB
 a2:349	A2	doppelt	doble	podwójny • podwójnie	DE
 a2:347	A2	Doktor	el doctor	lekarz • doktor	DE
 a2:91	A2	Arzt	el médico	lekarz	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	pokrywka • wieczko	DE
 b2:1178	B2	Klappe	la válvula	zawór • zastawka	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	pocztówka • kartka pocztowa	DE
 a2:1437	A2	Theater	el teatro	teatr	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	klawiatura	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	keyboard • klawiatura	LAB
 b1:3671	B1	Tastatur	el teclado	klawiatura	DE
 a2:1186	A2	Saison	la temporada	sezon	DE
 a2:39	A2	angespannt	tenso	napięty	DE
@@ -4227,7 +4227,7 @@ b1:1935	B1	mutlos	desanimado	zniechęcony	DE
 b1:1946	B1	nachlässig	descuidado	niedbały	DE
 b2:1247	B2	liederlich	negligente	niedbały • niechlujny	DE
 b1:756	B1	entlassen	despedir	zwolnić • wypuścić	DE
-c1:500	C1	verabschieden	despedir • aprobar	żegnać	DE
+c1:500	C1	verabschieden	despedir • aprobar	żegnać • uchwalić (ustawę)	LAB
 b1:3392	B1	aufwachen	despertarse	budzić się	DE
 b1:2654	B1	sorglos	despreocupado	beztroski	DE
 b1:3767	B1	zerstören	destruir	niszczyć	DE
@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	szczegół	DE
 b1:721	B1	Einzelheit	el pormenor	szczegół	DE
 b1:397	B1	bestimmen	determinar	określić • ustalić	DE
 b1:890	B1	festlegen	establecer	ustalać • zakładać	LAB
-b2:1886	B2	verfügen	disponer • ordenar	zarządzić • polecić	DE
+b2:1886	B2	verfügen	disponer • ordenar	zarządzić • polecić • dysponować	LAB
 b1:1925	B1	Mundart	el dialecto	gwara • dialekt	DE
 b1:3022	B1	sich unterscheiden	diferir	różnić się	DE
 b2:73	B2	abweichen	diferir • desviarse	różnić się • odbiegać	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	unikać • robić unik	LAB
 b1:3087	B1	vermeiden	evitar	unikać	DE
 b2:1303	B2	meiden	eludir	unikać	DE
 b1:565	B1	Dasein	la existencia	istnienie • egzystencja	DE
-b1:396	B1	bestehen	aprobar • existir	istnieć	DE
+b1:396	B1	bestehen	aprobar • existir	zdać (egzamin) • istnieć	LAB
 b1:845	B1	existieren	existir	istnieć	DE
 b1:1	B1	Erfahrung	la experiencia	doświadczenie	DE
 b1:3464	B1	Erlebnis	la vivencia	przeżycie	DE
@@ -7801,7 +7801,7 @@ b2:1936	B2	versiegeln	sellar	zapieczętować • opieczętować	DE
 b2:1938	B2	versöhnen	reconciliar	pogodzić • pojednać	DE
 b2:1939	B2	sich versöhnen	reconciliarse	pogodzić się • pojednać się	DE
 b2:1940	B2	verspielen	perder en el juego	przegrać • zaprzepaścić	DE
-b2:1943	B2	verstauchen	torcerse	skręcić • zwichnąć	DE
+b2:1943	B2	verstauchen	torcerse	skręcić	LAB
 b2:1944	B2	versteigern	subastar	sprzedać na licytacji • zlicytować	DE
 b2:1947	B2	Versuchung	la tentación	pokusa	DE
 b2:1949	B2	vertiefen	profundizar	pogłębić	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	ustawa zasadnicza • konstytucja	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	przewóz towarów	DE
 c1:376	C1	Haft	la detención	areszt	DE
 c1:377	C1	Haftbefehl	la orden de detención	nakaz aresztowania	DE
-c1:378	C1	haften	responder de • avalar	przylegać • przywierać	DE
+c1:378	C1	haften	responder de • avalar	odpowiadać (za)	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	okres przydatności	DE
 c1:382	C1	Handelsvertretung	la representación comercial	przedstawicielstwo handlowe	DE
 c1:383	C1	Hauptversammlung	la junta general	walne zgromadzenie	DE

@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	усе	DE
 a1:10	A1	alt	viejo	старий	DE
 a1:11	A1	Alter	la edad	вік	DE
 a1:21	A1	aber	pero	але	DE
-a1:22	A1	achten	respetar • observar	зважати • зважити	DE
+a1:22	A1	achten	respetar • observar	поважати • зважати • зважити	LAB
 a1:25	A1	Album	el álbum	альбом	DE
 a1:34	A1	Antenne	la antena	антена	DE
 a1:37	A1	Anzug	el traje	костюм	DE
@@ -905,7 +905,7 @@ a2:1653	A2	beantworten	contestar	відповідати на • відпові�
 b1:832	B1	erwidern	replicar	заперечувати • відповідати	LAB
 a1:35	A1	Antwort	la respuesta	відповідь	DE
 b1:3625	B1	Rückmeldung	los comentarios	зворотний зв’язок • відгуки	LAB
-b1:377	B1	Bescheid	el aviso • la respuesta	відповідь	DE
+b1:377	B1	Bescheid	el aviso • la respuesta	повідомлення • відповідь	LAB
 a1:338	A1	Kleidung	la ropa	одяг	DE
 a2:810	A2	Kleidung	la vestimenta	одяг	DE
 a1:498	A1	rosa	rosa	рожевий • троянда	LAB
@@ -1816,7 +1816,7 @@ a2:457	A2	falten	plegar	складати • скласти	DE
 b1:1649	B1	krümmen	curvar	згинати • зігнути	DE
 b1:414	B1	beugen	flexionar	згинати • зігнути	DE
 b1:440	B1	biegen	doblar	гнути • зігнути	DE
-c1:486	C1	synchronisieren	sincronizar • doblar	дублювати • продублювати (фільм)	DE
+c1:486	C1	synchronisieren	sincronizar • doblar	синхронізувати • дублювати • продублювати (фільм)	LAB
 a2:349	A2	doppelt	doble	подвійний	DE
 a2:347	A2	Doktor	el doctor	доктор • лікар	DE
 a2:91	A2	Arzt	el médico	лікар	DE
@@ -1935,7 +1935,7 @@ a2:1229	A2	schließlich	finalmente	нарешті	DE
 a2:409	A2	endlich	por fin	нарешті	DE
 a2:1503	A2	unterschreiben	firmar	підписувати • підписати	DE
 a2:481	A2	fest	duro	твердий • жорсткий • важкий	LAB
-b1:2780	B1	stramm	apretado • fuerte	міцний • суворий	DE
+b1:2780	B1	stramm	apretado • fuerte	тугий • міцний	LAB
 a2:1573	A2	Weise	la manera	спосіб	DE
 a2:510	A2	Form	la forma	форма • вид	DE
 a2:156	A2	ausbilden	formar	навчати • навчити • формувати	LAB
@@ -2491,7 +2491,7 @@ a2:1141	A2	Reich	el imperio • el reino	імперія • королівств
 b2:1513	B2	Reich	el imperio • el Estado	імперія • держава	DE
 a2:1139	A2	Regenmantel	el impermeable	плащ	DE
 b1:3197	B1	wasserdicht	estanco	водонепроникний	DE
-a2:108	A2	aufdrängen	imponer	нав’язуватися • нав’язатися	DE
+a2:108	A2	aufdrängen	imponer	нав’язувати • нав’язати	LAB
 b2:486	B2	durchsetzen	hacer valer	проводити • провести • домагатися • домогтися	DE
 a2:1324	A2	sogar	incluso	навіть	DE
 a2:553	A2	gar	en absoluto	зовсім (у запереченні)	DE
@@ -2891,7 +2891,7 @@ b1:204	B1	außerhalb	fuera de	поза • за межами	DE
 b1:205	B1	äußerlich	externo	зовнішній	DE
 b1:207	B1	sich äußern	expresarse	висловлюватися • висловитися	DE
 b1:208	B1	äußerst	extremadamente	надзвичайно	DE
-b1:209	B1	Aussicht	la vista • la perspectiva	перспектива	DE
+b1:209	B1	Aussicht	la vista • la perspectiva	краєвид • перспектива	LAB
 b1:210	B1	Aussichtsturm	la torre de observación	оглядова вежа	DE
 b1:211	B1	Aussprache	la pronunciación	вимова	DE
 b1:213	B1	ausstellen	expedir • exponer	видавати • видати	DE
@@ -3213,7 +3213,7 @@ b1:848	B1	Explosion	la explosión	вибух	DE
 b1:852	B1	Facharbeiter	el trabajador cualificado	кваліфікований робітник	DE
 b1:853	B1	Facharzt	el médico especialista	лікар-спеціаліст	DE
 b1:854	B1	Fachgeschäft	la tienda especializada	спеціалізований магазин	DE
-b1:855	B1	fade	soso	нудний	DE
+b1:855	B1	fade	soso	прісний • нудний	LAB
 b1:859	B1	Fahrerlaubnis	el permiso de conducir	посвідчення водія	DE
 b1:861	B1	Falle	la trampa	пастка	DE
 b1:863	B1	Fallschirm	el paracaídas	парашут	DE
@@ -3255,7 +3255,7 @@ b1:922	B1	Flügel	el ala	крило	DE
 b1:923	B1	Fluggast	el pasajero de avión	пасажир літака	DE
 b1:924	B1	Flugschein	el billete de avión	авіаквиток	DE
 b1:928	B1	Fohlen	el potro	лоша	DE
-b1:930	B1	Folie	la lámina	алюмінієва фольга	DE
+b1:930	B1	Folie	la lámina	плівка • фольга	LAB
 b1:933	B1	formatieren	formatear	форматувати • відформатувати	DE
 b1:936	B1	fortbleiben	no acudir	не з’являтися • не з’явитися	DE
 b1:939	B1	Fortschritt	el progreso	прогрес	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	кришка	DE
 b2:1178	B2	Klappe	la válvula	клапан	DE
 a2:1102	A2	Postkarte	la tarjeta postal	листівка	DE
 a2:1437	A2	Theater	el teatro	театр	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	клавіатура	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	синтезатор • клавіатура	LAB
 b1:3671	B1	Tastatur	el teclado	клавіатура	DE
 a2:1186	A2	Saison	la temporada	сезон	DE
 a2:39	A2	angespannt	tenso	напружений	DE
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	брусниця	DE
 b1:193	B1	Aufzug	el ascensor	ліфт	DE
 b1:2611	B1	sichern	asegurar	забезпечувати • забезпечити	DE
 b1:3102	B1	versichern	contratar un seguro	оформлювати страховку • застрахуватися	LAB
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	страхуватися • застрахуватися	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	переконуватися • переконатися • страхуватися • застрахуватися	LAB
 b2:2450	B2	sichergehen	asegurarse	переконуватися • переконатися	DE
 b1:147	B1	Ansiedlung	el asentamiento	невелике поселення	DE
 b1:2616	B1	Siedlung	el poblado	селище	DE
@@ -3634,7 +3634,7 @@ b1:3534	B1	Konkurrenz	la competencia	конкуренція	DE
 b2:1539	B2	Sachkenntnis	la pericia	обізнаність • компетентність	DE
 b1:1572	B1	komplett	completo	повний	DE
 b1:3144	B1	vollständig	íntegro	повний • цілісний	LAB
-b1:990	B1	Gasthaus	la posada • la taberna	готель	DE
+b1:990	B1	Gasthaus	la posada • la taberna	заїзд • корчма	LAB
 b1:992	B1	gebären	dar a luz	народжувати • народити	DE
 b1:993	B1	Gebet	la plegaria	молитва	DE
 b1:995	B1	gebildet	culto	освічений	DE
@@ -4227,7 +4227,7 @@ b1:1935	B1	mutlos	desanimado	зневірений • малодушний	DE
 b1:1946	B1	nachlässig	descuidado	недбалий	DE
 b2:1247	B2	liederlich	negligente	недбалий • неохайний	DE
 b1:756	B1	entlassen	despedir	звільняти • звільнити	DE
-c1:500	C1	verabschieden	despedir • aprobar	прощатися • попрощатися	DE
+c1:500	C1	verabschieden	despedir • aprobar	прощатися • попрощатися • ухвалити (закон)	LAB
 b1:3392	B1	aufwachen	despertarse	прокидатися • прокинутися	DE
 b1:2654	B1	sorglos	despreocupado	безтурботний	DE
 b1:3767	B1	zerstören	destruir	руйнувати • зруйнувати	DE
@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	деталь	DE
 b1:721	B1	Einzelheit	el pormenor	деталь	DE
 b1:397	B1	bestimmen	determinar	визначати • визначити	DE
 b1:890	B1	festlegen	establecer	визначати • визначити	DE
-b2:1886	B2	verfügen	disponer • ordenar	визначати • визначити • наказувати • наказати	DE
+b2:1886	B2	verfügen	disponer • ordenar	визначати • визначити • наказувати • наказати • мати в розпорядженні	LAB
 b1:1925	B1	Mundart	el dialecto	діалект	DE
 b1:3022	B1	sich unterscheiden	diferir	відрізнятися • відрізнитися	DE
 b2:73	B2	abweichen	diferir • desviarse	відрізнятися • відрізнитися • відхилятися • відхилитися	DE
@@ -4269,7 +4269,7 @@ c2:104	C2	Durchschnittsalter	el promedio de edad	середній вік	DE
 b1:444	B1	Bildung	la educación	освіта	DE
 b1:838	B1	Erziehung	la crianza	виховання	DE
 b1:3741	B1	Wirkung	el efecto	ефект • дія	LAB
-c1:2	C1	Auswirkung	la repercusión	вплив	DE
+c1:2	C1	Auswirkung	la repercusión	наслідок • вплив	LAB
 b1:1221	B1	Heer	el ejército	військо	DE
 b1:385	B1	beseitigen	eliminar	усувати • усунути	DE
 b1:3317	B1	Firma	la empresa	фірма	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	уникати • уникнути	DE
 b1:3087	B1	vermeiden	evitar	уникати • уникнути	DE
 b2:1303	B2	meiden	eludir	уникати • уникнути	DE
 b1:565	B1	Dasein	la existencia	буття • існування	DE
-b1:396	B1	bestehen	aprobar • existir	існувати	DE
+b1:396	B1	bestehen	aprobar • existir	скласти (іспит) • існувати	LAB
 b1:845	B1	existieren	existir	існувати	DE
 b1:1	B1	Erfahrung	la experiencia	досвід	DE
 b1:3464	B1	Erlebnis	la vivencia	переживання	DE
@@ -4345,7 +4345,7 @@ c2:214	C2	Sachverständige	el perito	фахівець • експерт	DE
 b1:847	B1	explodieren	explotar	вибухати • вибухнути • експлуатувати	LAB
 b1:2250	B1	Referat	la exposición	доповідь • виставка	LAB
 b1:206	B1	äußern	expresar	висловлювати • висловити	DE
-b1:212	B1	aussprechen	pronunciar • expresar	висловлювати • висловити	DE
+b1:212	B1	aussprechen	pronunciar • expresar	вимовляти • вимовити • висловлювати • висловити	LAB
 b1:2248	B1	Redensart	la locución	вислів	DE
 b1:3393	B1	Ausdruck	la expresión	вираз	DE
 b1:860	B1	Fakultät	la facultad	факультет	DE
@@ -4822,7 +4822,7 @@ b1:2276	B1	Reiter	el/la jinete	вершник	DE
 b1:2277	B1	Reitsport	el deporte ecuestre	кінний спорт	DE
 b1:2278	B1	reizen	irritar	дратувати • роздратувати	DE
 b1:2281	B1	reklamieren	reclamar	подавати рекламацію • подати рекламацію	DE
-b1:2283	B1	Rekorder	la grabadora	програвач • магнітофон	DE
+b1:2283	B1	Rekorder	la grabadora	магнітофон	LAB
 b1:2284	B1	Rektor	el rector	ректор	DE
 b1:2285	B1	relativ	relativo	відносний	DE
 b1:2286	B1	Remis	las tablas	нічия (у шахах)	DE
@@ -5540,7 +5540,7 @@ b1:2798	B1	Stricknadel	la aguja de punto	в’язальна спиця	DE
 b1:2799	B1	Strickwaren	las prendas de punto	в’язані вироби	DE
 b1:2800	B1	Stroh	la paja	солома	DE
 b1:2804	B1	Strudel	el remolino	вир	DE
-b1:2805	B1	Stuck	el estuco	гіпсовий розчин	DE
+b1:2805	B1	Stuck	el estuco	ліпнина • стюк	LAB
 b1:2807	B1	Stufe	el escalón	сходинка • щабель	DE
 b1:2808	B1	stumm	mudo	німий	DE
 b1:2809	B1	stumpf	desafilado	тупий	DE
@@ -5962,7 +5962,7 @@ b1:2037	B1	Organ	el órgano	орган	DE
 b1:2040	B1	Orgel	el órgano de tubos	орган (інструмент)	LAB
 b2:2092	B2	zuströmen	afluir	притікати • притекти	DE
 b2:584	B2	einströmen	entrar a raudales	вливатися • влитися	DE
-b2:700	B2	Erreger	el agente patógeno	збудник • вірус	DE
+b2:700	B2	Erreger	el agente patógeno	збудник (хвороби)	LAB
 c1:407	C1	Krankheitserreger	el patógeno	збудник хвороби	DE
 b2:317	B2	Bündnis	la coalición	коаліція • союз	LAB
 b2:2757	B2	Halluzination	la alucinación	галюцинація	DE
@@ -5988,7 +5988,7 @@ b2:2166	B2	herausfinden	averiguar	з’ясовувати • з’ясуват�
 b2:1265	B2	Luftfahrt	la aviación	авіація	DE
 b2:138	B2	Militärbasis	la base militar	військова база	DE
 b2:2336	B2	Bestie	la bestia	звір	DE
-b2:1228	B2	leiblich	biológico • corporal	тілесний	DE
+b2:1228	B2	leiblich	biológico • corporal	біологічний • тілесний	LAB
 b2:2573	B2	biologisch	biológico	біологічний	DE
 b2:2339	B2	britisch	británico	британський	DE
 b2:1147	B2	Hohn	el escarnio	насмішка • глум	DE
@@ -6515,7 +6515,7 @@ b2:68	B2	abstoßend	repulsivo	відразливий • огидний	DE
 b2:70	B2	absurd	disparatado	абсурдний • безглуздий	DE
 b2:72	B2	abtreten	dimitir • ceder	йти у відставку • піти у відставку • поступатися • поступитися	DE
 b2:77	B2	sich abwenden	apartarse de	відвертатися • відвернутися	DE
-b2:80	B2	affig	afectado • engreído	показний • зарозумілий	DE
+b2:80	B2	affig	afectado • engreído	манірний • зарозумілий	LAB
 b2:83	B2	Andeutung	la insinuación • el indicio	натяк • вказівка	DE
 b2:87	B2	Anorak	el anorak	спортивна куртка з капюшоном	DE
 b2:88	B2	Anwärter	el/la aspirante	претендент • кандидат	DE
@@ -6610,7 +6610,7 @@ b2:251	B2	Binnenhandel	el comercio interior	внутрішня торгівля	
 b2:252	B2	Bienenwachs	la cera de abeja	бджолиний віск	DE
 b2:253	B2	Bienenstock	la colmena	вулик	DE
 b2:254	B2	Bienenzucht	la apicultura	бджільництво	DE
-b2:255	B2	Prüfer	el examinador • el auditor	аудитор	DE
+b2:255	B2	Prüfer	el examinador • el auditor	екзаменатор • аудитор	LAB
 b2:256	B2	Bildbericht	el reportaje fotográfico	фоторепортаж	DE
 b2:257	B2	bildend	educativo	освітній • пізнавальний	LAB
 b2:258	B2	blähen	hinchar	надувати • надути • роздувати • роздути	DE
@@ -7216,7 +7216,7 @@ b2:1088	B2	Heizöl	el gasóleo de calefacción • el fuelóleo	рідке па�
 b2:1089	B2	Heldentat	la hazaña	подвиг	DE
 b2:1091	B2	Hemmung	la inhibición • el obstáculo	скутість • перешкода	LAB
 b2:1092	B2	henken	ahorcar	вішати • повісити (людину)	DE
-b2:1094	B2	herangehen	acercarse • abordar	братися до роботи • взятися до роботи	DE
+b2:1094	B2	herangehen	acercarse • abordar	підходити • підійти • братися до роботи • взятися до роботи	LAB
 b2:1097	B2	sich herausbilden	formarse	формуватися • сформуватися	DE
 b2:1098	B2	herausfordern	desafiar	кидати виклик • кинути виклик	DE
 b2:1099	B2	sich heraushalten	mantenerse al margen	триматися осторонь	DE
@@ -7573,7 +7573,7 @@ b2:1587	B2	Schlusswort	las palabras de clausura	завершальне слов�
 b2:1589	B2	Schmarotzer	el parásito	нахлібник • паразит	DE
 b2:1590	B2	schmeicheln	adular	лестити • полестити	DE
 b2:1591	B2	Schmerzensgeld	la indemnización por daños morales	компенсація за страждання	DE
-b2:1593	B2	schmollen	enfurruñarse	вередувати	DE
+b2:1593	B2	schmollen	enfurruñarse	дутися • ображатися	LAB
 b2:1594	B2	Schmuggel	el contrabando	контрабанда	DE
 b2:1595	B2	Schnappschuss	la instantánea	моментальний знімок	DE
 b2:1596	B2	schonungslos	implacable	нещадний	DE
@@ -7660,7 +7660,7 @@ b2:1702	B2	Stoßverkehr	el tráfico en hora punta	година пік • інт
 b2:1703	B2	Strafanzeige	la denuncia penal	заява до поліції (про злочин)	LAB
 b2:1704	B2	stranden	encallar	сідати на мілину • сісти на мілину • зазнавати аварії • зазнати аварії	DE
 b2:1705	B2	streben	aspirar a	прагнути	DE
-b2:1706	B2	streitbar	combativo	сварливий	DE
+b2:1706	B2	streitbar	combativo	войовничий	LAB
 b2:1707	B2	Streitkräfte	las fuerzas armadas	збройні сили	DE
 b2:1708	B2	strippen	hacer un estriptis	танцювати стриптиз	DE
 b2:1709	B2	Stripper	el estríper	стриптизер	DE
@@ -7801,7 +7801,7 @@ b2:1936	B2	versiegeln	sellar	запечатувати • запечатати	D
 b2:1938	B2	versöhnen	reconciliar	примиряти • примирити	DE
 b2:1939	B2	sich versöhnen	reconciliarse	миритися • помиритися	DE
 b2:1940	B2	verspielen	perder en el juego	програвати • програти • втрачати • втратити	DE
-b2:1943	B2	verstauchen	torcerse	вивихувати • вивихнути	DE
+b2:1943	B2	verstauchen	torcerse	розтягувати • розтягнути (зв’язки)	LAB
 b2:1944	B2	versteigern	subastar	продавати з аукціону • продати з аукціону	DE
 b2:1947	B2	Versuchung	la tentación	спокуса	DE
 b2:1949	B2	vertiefen	profundizar	поглиблювати • поглибити	DE
@@ -8300,7 +8300,7 @@ b2:2868	B2	Mythos	el mito	міф	DE
 b2:2869	B2	gigantisch	gigantesco	гігантський	DE
 b2:2870	B2	identisch	idéntico	ідентичний	DE
 c1:0	C1	Wahrnehmung	la percepción	сприйняття	DE
-c1:3	C1	umstritten	controvertido	суперечливий	DE
+c1:3	C1	umstritten	controvertido	спірний	LAB
 c1:4	C1	Stellungnahme	la declaración oficial • el pronunciamiento	офіційна заява • висловлення думки	DE
 c1:7	C1	Belastbarkeit	la resistencia al estrés • la capacidad de carga	стресостійкість • стійкість до навантажень	DE
 c1:8	C1	akkreditieren	acreditar	акредитувати	DE
@@ -8328,7 +8328,7 @@ c1:32	C1	Zivilgesetzbuch	el código civil	цивільний кодекс	DE
 c1:34	C1	Abenddämmerung	el crepúsculo vespertino	вечірні сутінки	DE
 c1:38	C1	Autokennzeichen	el número de matrícula	номерний знак автомобіля	DE
 c1:39	C1	Bäckerhandwerk	el oficio de panadero	пекарське ремесло	DE
-c1:41	C1	Bergwanderung	la excursión de montaña	гірський туризм • гірський похід	DE
+c1:41	C1	Bergwanderung	la excursión de montaña	гірський похід	LAB
 c1:42	C1	beschäftigen	dar empleo	давати роботу • наймати	LAB
 c1:44	C1	Beschäftigung	la ocupación	заняття	DE
 c1:45	C1	beschleunigen	acelerar	прискорювати • прискорити	DE
@@ -8449,7 +8449,7 @@ c1:214	C1	beiderseitig	recíproco	взаємний • двосторонній	
 c1:215	C1	Familienbeihilfe	la prestación familiar	сімейна допомога	DE
 c1:218	C1	Zahnbelag	la placa dental	зубний наліт	DE
 c1:220	C1	benachteiligen	perjudicar • discriminar	завдавати шкоди • завдати шкоди • кривдити • скривдити	DE
-c1:221	C1	Berufsberater	el orientador profesional	консультант із працевлаштування	DE
+c1:221	C1	Berufsberater	el orientador profesional	консультант із профорієнтації	LAB
 c1:225	C1	Berufsberatung	la orientación profesional	профорієнтація	DE
 c1:226	C1	Berufsgeheimnis	el secreto profesional	професійна таємниця	DE
 c1:227	C1	Berufung	la vocación	покликання • посилання	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	основний закон • кон�
 c1:375	C1	Gütertransport	el transporte de mercancías	перевезення вантажів	DE
 c1:376	C1	Haft	la detención	ув’язнення • арешт	DE
 c1:377	C1	Haftbefehl	la orden de detención	ордер на арешт	DE
-c1:378	C1	haften	responder de • avalar	прилипати • прилипнути	DE
+c1:378	C1	haften	responder de • avalar	нести відповідальність	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	термін зберігання	DE
 c1:382	C1	Handelsvertretung	la representación comercial	торговельне представництво	DE
 c1:383	C1	Hauptversammlung	la junta general	загальні збори	DE
@@ -8689,7 +8689,7 @@ c1:528	C1	Versuchsgelände	el campo de pruebas	випробувальний по
 c1:529	C1	Versuchsreihe	la serie de pruebas	серія випробувань	DE
 c1:530	C1	verunglücken	sufrir un accidente	потрапляти в аварію • потрапити в аварію	LAB
 c1:531	C1	verurteilen	condenar	засуджувати • засудити	DE
-c1:533	C1	vervollkommnen	perfeccionar	удосконалювати • удосконалити • доповнювати • доповнити	DE
+c1:533	C1	vervollkommnen	perfeccionar	удосконалювати • удосконалити	LAB
 c1:534	C1	sich vervollkommnen	perfeccionarse	удосконалюватися • удосконалитися	DE
 c1:536	C1	Volksabstimmung	el referéndum • el plebiscito	всенародне голосування • плебісцит	DE
 c1:537	C1	Volksbefragung	la consulta popular	всенародне опитування • референдум	DE

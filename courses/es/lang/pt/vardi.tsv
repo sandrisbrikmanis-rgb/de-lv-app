@@ -1575,7 +1575,7 @@ a2:844	A2	Kreditkarte	la tarjeta de crédito	cartão de crédito	DE
 a2:845	A2	Kreis	el círculo	círculo	DE
 a2:846	A2	Kreuz	la cruz	cruz	DE
 a2:847	A2	Krieg	la guerra	guerra	DE
-a2:848	A2	Kugel	la bola • la esfera	bala	DE
+a2:848	A2	Kugel	la bola • la esfera	bola • esfera	LAB
 a2:849	A2	Kugelschreiber	el bolígrafo	esferográfica	DE
 a2:851	A2	kühlen	enfriar	arrefecer • refrigerar	DE
 a2:852	A2	Kunst	el arte	arte	DE
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	arando-vermelho	DE
 b1:193	B1	Aufzug	el ascensor	elevador	DE
 b1:2611	B1	sichern	asegurar	garantir • assegurar	DE
 b1:3102	B1	versichern	contratar un seguro	segurar • fazer um seguro de	DE
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	fazer um seguro	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	certificar-se • fazer um seguro	LAB
 b2:2450	B2	sichergehen	asegurarse	certificar-se	DE
 b1:147	B1	Ansiedlung	el asentamiento	povoação • povoado	DE
 b1:2616	B1	Siedlung	el poblado	povoado • aldeia	LAB
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	evitar • desviar-se	DE
 b1:3087	B1	vermeiden	evitar	evitar	DE
 b2:1303	B2	meiden	eludir	eludir • evitar	LAB
 b1:565	B1	Dasein	la existencia	existência	DE
-b1:396	B1	bestehen	aprobar • existir	existir	DE
+b1:396	B1	bestehen	aprobar • existir	passar (num exame) • existir	LAB
 b1:845	B1	existieren	existir	existir	DE
 b1:1	B1	Erfahrung	la experiencia	experiência	DE
 b1:3464	B1	Erlebnis	la vivencia	vivência • experiência	LAB
@@ -5988,7 +5988,7 @@ b2:2166	B2	herausfinden	averiguar	descobrir	DE
 b2:1265	B2	Luftfahrt	la aviación	aviação	DE
 b2:138	B2	Militärbasis	la base militar	base militar	DE
 b2:2336	B2	Bestie	la bestia	besta	DE
-b2:1228	B2	leiblich	biológico • corporal	corporal • carnal	DE
+b2:1228	B2	leiblich	biológico • corporal	biológico • corporal • carnal	LAB
 b2:2573	B2	biologisch	biológico	biológico	DE
 b2:2339	B2	britisch	británico	britânico	DE
 b2:1147	B2	Hohn	el escarnio	escárnio • troça	DE
@@ -8263,7 +8263,7 @@ b2:2803	B2	Enge	la estrechez	aperto	DE
 b2:2804	B2	Nickerchen	la siesta	sesta	DE
 b2:2805	B2	hierbei	en esto	nisto • neste momento	LAB
 b2:2806	B2	rummachen	besarse	beijar-se	DE
-b2:2807	B2	bluffen	farolear	blefar	DE
+b2:2807	B2	bluffen	farolear	fazer bluff	LAB
 b2:2808	B2	hiervon	de esto	disto	DE
 b2:2810	B2	Angreifer	el/la atacante	atacante	DE
 b2:2812	B2	vorerst	por ahora	por enquanto	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	lei fundamental • constituição	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	transporte de mercadorias	DE
 c1:376	C1	Haft	la detención	detenção • prisão	DE
 c1:377	C1	Haftbefehl	la orden de detención	mandado de detenção	DE
-c1:378	C1	haften	responder de • avalar	aderir • estar colado	DE
+c1:378	C1	haften	responder de • avalar	ser responsável	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	prazo de validade	DE
 c1:382	C1	Handelsvertretung	la representación comercial	representação comercial	DE
 c1:383	C1	Hauptversammlung	la junta general	assembleia geral	DE

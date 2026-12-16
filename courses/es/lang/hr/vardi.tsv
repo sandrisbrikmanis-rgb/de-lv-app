@@ -1990,7 +1990,7 @@ a2:351	A2	dorthin	hacia allí	tamo • onamo	DE
 a2:651	A2	her	hacia aquí	ovamo	DE
 a2:1346	A2	Speiseeis	el helado	sladoled	DE
 a2:124	A2	aufkochen	llevar a ebullición	zakuhati • dovesti do vrenja	LAB
-b1:2615	B1	sieden	hervir	kuhati se • vrijeti	DE
+b1:2615	B1	sieden	hervir	kuhati se • vreti	LAB
 a2:446	A2	Faden	el hilo	konac • nit	DE
 b1:980	B1	Garn	el hilado	pređa	LAB
 a2:1607	A2	Zuhause	el hogar	dom	DE
@@ -2491,7 +2491,7 @@ a2:1141	A2	Reich	el imperio • el reino	carstvo • kraljevstvo	LAB
 b2:1513	B2	Reich	el imperio • el Estado	carstvo • država	DE
 a2:1139	A2	Regenmantel	el impermeable	kabanica	DE
 b1:3197	B1	wasserdicht	estanco	vodonepropustan • nepromočiv	LAB
-a2:108	A2	aufdrängen	imponer	nametnuti se • nametati se	DE
+a2:108	A2	aufdrängen	imponer	nametnuti • nametati	LAB
 b2:486	B2	durchsetzen	hacer valer	ostvariti (prava) • nametnuti	LAB
 a2:1324	A2	sogar	incluso	čak	DE
 a2:553	A2	gar	en absoluto	nimalo • uopće (u niječnim rečenicama)	LAB
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	izbjeći • izmaknuti se	LAB
 b1:3087	B1	vermeiden	evitar	izbjegavati • izbjeći	DE
 b2:1303	B2	meiden	eludir	izbjegavati • zaobići	LAB
 b1:565	B1	Dasein	la existencia	postojanje • egzistencija	DE
-b1:396	B1	bestehen	aprobar • existir	postojati	DE
+b1:396	B1	bestehen	aprobar • existir	položiti (ispit) • postojati	LAB
 b1:845	B1	existieren	existir	postojati	DE
 b1:1	B1	Erfahrung	la experiencia	iskustvo	DE
 b1:3464	B1	Erlebnis	la vivencia	doživljaj	DE
@@ -4545,7 +4545,7 @@ b1:1858	B1	mehrfach	múltiple	višestruk • višestruko	DE
 b1:1859	B1	Mehrheit	la mayoría	većina	DE
 b1:1860	B1	meinetwegen	por mí	zbog mene • preko mene	LAB
 b1:1863	B1	melken	ordeñar	musti	DE
-b1:1864	B1	Melkerin	la ordeñadora	muzarica	DE
+b1:1864	B1	Melkerin	la ordeñadora	muzilja	LAB
 b1:1865	B1	Mensa	el comedor universitario	studentska menza	DE
 b1:1866	B1	Menschheit	la humanidad	čovječanstvo	DE
 b1:1867	B1	menschlich	humano	ljudski • čovječan	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	temeljni zakon • ustav	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	prijevoz robe	DE
 c1:376	C1	Haft	la detención	pritvor • zatvor	DE
 c1:377	C1	Haftbefehl	la orden de detención	uhidbeni nalog	DE
-c1:378	C1	haften	responder de • avalar	prianjati • lijepiti se	DE
+c1:378	C1	haften	responder de • avalar	odgovarati (za)	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	rok trajanja	DE
 c1:382	C1	Handelsvertretung	la representación comercial	trgovinsko predstavništvo	DE
 c1:383	C1	Hauptversammlung	la junta general	glavna skupština	DE

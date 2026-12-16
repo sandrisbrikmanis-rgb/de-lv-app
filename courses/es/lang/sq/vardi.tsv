@@ -756,7 +756,7 @@ a1:703	A1	ankreuzen	marcar con una cruz	shënoj me kryq	DE
 a1:705	A1	Apartment	el apartamento	apartament	DE
 a1:707	A1	Ausflug	la excursión	ekskursion	DE
 a1:716	A1	Baby	el bebé	foshnjë	DE
-a1:717	A1	buchstabieren	deletrear	gërmëzoj	DE
+a1:717	A1	buchstabieren	deletrear	germëzoj	LAB
 a1:720	A1	danke	gracias	faleminderit	DE
 a1:722	A1	Deutschland	la Alemania	Gjermani	DE
 a1:724	A1	Doppelzimmer	la habitación doble	dhomë dyshe	DE
@@ -6121,7 +6121,7 @@ b2:2477	B2	hinfahren	ir en vehículo	shkoj atje me makinë	LAB
 b2:2329	B2	italienisch	italiano	italian	DE
 b2:2346	B2	japanisch	japonés	japonez	DE
 b2:1240	B2	Lesbe	la lesbiana	lesbike	DE
-b2:2686	B2	lesbisch	lésbico	lezbike	DE
+b2:2686	B2	lesbisch	lésbico	lezbik	LAB
 b2:1417	B2	orten	detectar	zbuloj • diktoj	LAB
 b2:2849	B2	ausfindig machen	hallar	gjej	DE
 b2:2160	B2	Mama	la mamá	mama	DE
@@ -7063,7 +7063,7 @@ b2:856	B2	Fürsprache	la intercesión	ndërmjetësim • fjalë e mirë	DE
 b2:857	B2	Futtertrog	el comedero	grazhd	DE
 b2:858	B2	Futterpflanze	la planta forrajera	bimë foragjere	DE
 b2:859	B2	Gage	el caché	honorar	DE
-b2:860	B2	Galle	la bilis	tëmth • vrer	DE
+b2:860	B2	Galle	la bilis	vrer	LAB
 b2:861	B2	gangbar	transitable	i kalueshëm • i zbatueshëm	DE
 b2:862	B2	gängig	de fácil venta	që shitet lehtë • i kërkuar	LAB
 b2:863	B2	Gangster	el/la gánster	gangster	DE
@@ -7949,7 +7949,7 @@ b2:2215	B2	Zelle	la celda	qeli	DE
 b2:2218	B2	wund	herido	i plagosur	DE
 b2:2220	B2	woanders	en otra parte	diku tjetër	DE
 b2:2221	B2	russisch	ruso	rus	DE
-b2:2222	B2	Pfund	la libra	paund	DE
+b2:2222	B2	Pfund	la libra	funt	LAB
 b2:2226	B2	Riese	el gigante	gjigant	DE
 b2:2228	B2	Jude	el judío	hebre	DE
 b2:2232	B2	weiterhin	en adelante	tani e tutje • që tani	LAB
@@ -8400,7 +8400,7 @@ c1:138	C1	Schlussverkauf	las rebajas de fin de temporada	shitje me ulje në fund
 c1:140	C1	Schneewittchen	Blancanieves	Borëbardha	DE
 c1:141	C1	Schraubenzieher	el destornillador	kaçavidë	DE
 c1:142	C1	Schutzumschlag	la sobrecubierta	këmishë libri	DE
-c1:143	C1	Schwiegereltern	los suegros	prindër të bashkëshortit	DE
+c1:143	C1	Schwiegereltern	los suegros	prindërit e bashkëshortit ose të bashkëshortes	LAB
 c1:144	C1	Schwiegermutter	la suegra	vjehërr	DE
 c1:145	C1	Schwiegertochter	la nuera	nuse e djalit	DE
 c1:146	C1	Schwiegervater	el suegro	vjehërr	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	ligj themelor • kushtetutë	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	transport mallrash	DE
 c1:376	C1	Haft	la detención	arrest • burgim	DE
 c1:377	C1	Haftbefehl	la orden de detención	urdhër arresti	DE
-c1:378	C1	haften	responder de • avalar	ngjitem • jam i ngjitur	DE
+c1:378	C1	haften	responder de • avalar	mbaj përgjegjësi	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	afat ruajtjeje • afat përdorimi	DE
 c1:382	C1	Handelsvertretung	la representación comercial	përfaqësi tregtare	DE
 c1:383	C1	Hauptversammlung	la junta general	mbledhje e përgjithshme • asamble e përgjithshme	DE

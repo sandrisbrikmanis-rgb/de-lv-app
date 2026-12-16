@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	viskas	DE
 a1:10	A1	alt	viejo	senas	DE
 a1:11	A1	Alter	la edad	amžius	DE
 a1:21	A1	aber	pero	bet	DE
-a1:22	A1	achten	respetar • observar	paisyti	DE
+a1:22	A1	achten	respetar • observar	gerbti • paisyti	LAB
 a1:25	A1	Album	el álbum	albumas	DE
 a1:34	A1	Antenne	la antena	antena	DE
 a1:37	A1	Anzug	el traje	kostiumas	DE
@@ -905,7 +905,7 @@ a2:1653	A2	beantworten	contestar	atsakyti	LAB
 b1:832	B1	erwidern	replicar	atkirsti • atsakyti	LAB
 a1:35	A1	Antwort	la respuesta	atsakymas	DE
 b1:3625	B1	Rückmeldung	los comentarios	komentarai • atsiliepimai	LAB
-b1:377	B1	Bescheid	el aviso • la respuesta	atsakymas	DE
+b1:377	B1	Bescheid	el aviso • la respuesta	pranešimas • atsakymas	LAB
 a1:338	A1	Kleidung	la ropa	drabužiai	DE
 a2:810	A2	Kleidung	la vestimenta	drabužiai	DE
 a1:498	A1	rosa	rosa	rožinis • rožė	LAB
@@ -1575,7 +1575,7 @@ a2:844	A2	Kreditkarte	la tarjeta de crédito	kredito kortelė	DE
 a2:845	A2	Kreis	el círculo	apskritimas	DE
 a2:846	A2	Kreuz	la cruz	kryžius	DE
 a2:847	A2	Krieg	la guerra	karas	DE
-a2:848	A2	Kugel	la bola • la esfera	kulka	DE
+a2:848	A2	Kugel	la bola • la esfera	rutulys	LAB
 a2:849	A2	Kugelschreiber	el bolígrafo	šratinukas	DE
 a2:851	A2	kühlen	enfriar	atšaldyti	DE
 a2:852	A2	Kunst	el arte	menas	DE
@@ -1816,7 +1816,7 @@ a2:457	A2	falten	plegar	lankstyti • sulankstyti	DE
 b1:1649	B1	krümmen	curvar	sulenkti	DE
 b1:414	B1	beugen	flexionar	lenkti	DE
 b1:440	B1	biegen	doblar	lenkti	DE
-c1:486	C1	synchronisieren	sincronizar • doblar	dubliuoti filmą	DE
+c1:486	C1	synchronisieren	sincronizar • doblar	sinchronizuoti • dubliuoti filmą	LAB
 a2:349	A2	doppelt	doble	dvigubas • dvejopas	DE
 a2:347	A2	Doktor	el doctor	daktaras	DE
 a2:91	A2	Arzt	el médico	gydytojas	DE
@@ -1935,7 +1935,7 @@ a2:1229	A2	schließlich	finalmente	galiausiai	DE
 a2:409	A2	endlich	por fin	pagaliau	DE
 a2:1503	A2	unterschreiben	firmar	pasirašyti	DE
 a2:481	A2	fest	duro	kietas • sunkus	LAB
-b1:2780	B1	stramm	apretado • fuerte	griežtas	DE
+b1:2780	B1	stramm	apretado • fuerte	įtemptas • stiprus	LAB
 a2:1573	A2	Weise	la manera	būdas	DE
 a2:510	A2	Form	la forma	forma • pavidalas	DE
 a2:156	A2	ausbilden	formar	formuoti • apmokyti	LAB
@@ -2833,7 +2833,7 @@ b1:83	B1	absolvieren	terminar los estudios	baigti mokslus	DE
 b1:84	B1	absperren	acordonar	atriboti	DE
 b1:87	B1	abstatten	hacer una visita	apsilankyti	DE
 b1:88	B1	abstürzen	estrellarse	nukristi	DE
-b1:89	B1	abwechseln	alternar	keisti	DE
+b1:89	B1	abwechseln	alternar	kaitalioti • keistis	LAB
 b1:93	B1	Agentur	la agencia	agentūra	DE
 b1:94	B1	Abwesenheit	la ausencia	nebuvimas	DE
 b1:95	B1	abziehen	restar	atimti	DE
@@ -2891,7 +2891,7 @@ b1:204	B1	außerhalb	fuera de	už	DE
 b1:205	B1	äußerlich	externo	išorinis	DE
 b1:207	B1	sich äußern	expresarse	pasisakyti	DE
 b1:208	B1	äußerst	extremadamente	nepaprastai	DE
-b1:209	B1	Aussicht	la vista • la perspectiva	perspektyvos	DE
+b1:209	B1	Aussicht	la vista • la perspectiva	vaizdas • perspektyvos	LAB
 b1:210	B1	Aussichtsturm	la torre de observación	apžvalgos bokštas	DE
 b1:211	B1	Aussprache	la pronunciación	tarimas	DE
 b1:213	B1	ausstellen	expedir • exponer	išduoti	DE
@@ -3213,7 +3213,7 @@ b1:848	B1	Explosion	la explosión	sprogimas	DE
 b1:852	B1	Facharbeiter	el trabajador cualificado	kvalifikuotas darbuotojas	DE
 b1:853	B1	Facharzt	el médico especialista	gydytojas specialistas	DE
 b1:854	B1	Fachgeschäft	la tienda especializada	specializuota parduotuvė	DE
-b1:855	B1	fade	soso	nuobodus	DE
+b1:855	B1	fade	soso	beskonis • nuobodus	LAB
 b1:859	B1	Fahrerlaubnis	el permiso de conducir	vairuotojo pažymėjimas	DE
 b1:861	B1	Falle	la trampa	spąstai	DE
 b1:863	B1	Fallschirm	el paracaídas	parašiutas	DE
@@ -3232,7 +3232,7 @@ b1:882	B1	Feinwäsche	la ropa delicada	švelnūs skalbiniai	DE
 b1:884	B1	Ferienkurs	el curso de vacaciones	mokymosi kursas atostogų metu	DE
 b1:885	B1	fernbleiben	no asistir	neatvykti	DE
 b1:887	B1	Ferse	el talón	kulnas	DE
-b1:891	B1	festlich	festivo	iškilmingas	DE
+b1:891	B1	festlich	festivo	šventiškas • iškilmingas	LAB
 b1:893	B1	feststellen	constatar	konstatuoti	DE
 b1:896	B1	filtern	filtrar	filtruoti	DE
 b1:897	B1	finanzieren	financiar	finansuoti	DE
@@ -3255,7 +3255,7 @@ b1:922	B1	Flügel	el ala	sparnas	DE
 b1:923	B1	Fluggast	el pasajero de avión	lėktuvo keleivis	DE
 b1:924	B1	Flugschein	el billete de avión	lėktuvo bilietas	DE
 b1:928	B1	Fohlen	el potro	kumeliukas	DE
-b1:930	B1	Folie	la lámina	aliuminio folija	DE
+b1:930	B1	Folie	la lámina	folija • plėvelė	LAB
 b1:933	B1	formatieren	formatear	formatuoti	DE
 b1:936	B1	fortbleiben	no acudir	neatvykti	DE
 b1:939	B1	Fortschritt	el progreso	pažanga	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	dangtis	DE
 b2:1178	B2	Klappe	la válvula	vožtuvas	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	atvirukas	DE
 a2:1437	A2	Theater	el teatro	teatras	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	klaviatūra	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	sintezatorius • klaviatūra	LAB
 b1:3671	B1	Tastatur	el teclado	klaviatūra	DE
 a2:1186	A2	Saison	la temporada	sezonas	DE
 a2:39	A2	angespannt	tenso	įtemptas	DE
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	bruknė	DE
 b1:193	B1	Aufzug	el ascensor	liftas	DE
 b1:2611	B1	sichern	asegurar	užtikrinti	DE
 b1:3102	B1	versichern	contratar un seguro	apdrausti	DE
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	apsidrausti	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	įsitikinti • apsidrausti	LAB
 b2:2450	B2	sichergehen	asegurarse	įsitikinti	DE
 b1:147	B1	Ansiedlung	el asentamiento	nedidelė gyvenvietė	DE
 b1:2616	B1	Siedlung	el poblado	gyvenvietė	DE
@@ -3543,7 +3543,7 @@ b1:465	B1	Block	el bloque	blokas	DE
 b1:2681	B1	sperren	bloquear	blokuoti	DE
 b1:466	B1	blockieren	obstruir	blokuoti	DE
 b1:3530	B1	Kloß	la bola de masa	kukulis	DE
-b1:1797	B1	Los	el billete • la suerte	burtas	DE
+b1:1797	B1	Los	el billete • la suerte	loterijos bilietas • burtas	LAB
 b1:2739	B1	Steinpilz	el boleto	baravykas	DE
 b1:2183	B1	Pumpe	la bomba	siurblys • bomba	LAB
 b1:3426	B1	betrunken	borracho	girtas	DE
@@ -3634,7 +3634,7 @@ b1:3534	B1	Konkurrenz	la competencia	konkurencija	DE
 b2:1539	B2	Sachkenntnis	la pericia	meistriškumas • kompetencija	LAB
 b1:1572	B1	komplett	completo	visiškas	DE
 b1:3144	B1	vollständig	íntegro	visas • sąžiningas	LAB
-b1:990	B1	Gasthaus	la posada • la taberna	viešbutis	DE
+b1:990	B1	Gasthaus	la posada • la taberna	užeiga • smuklė	LAB
 b1:992	B1	gebären	dar a luz	gimdyti	DE
 b1:993	B1	Gebet	la plegaria	malda	DE
 b1:995	B1	gebildet	culto	išsilavinęs	DE
@@ -4227,7 +4227,7 @@ b1:1935	B1	mutlos	desanimado	nusiminęs • netekęs drąsos	DE
 b1:1946	B1	nachlässig	descuidado	aplaidus	DE
 b2:1247	B2	liederlich	negligente	aplaidus • nerūpestingas	LAB
 b1:756	B1	entlassen	despedir	atleisti	DE
-c1:500	C1	verabschieden	despedir • aprobar	atsisveikinti • išlydėti	DE
+c1:500	C1	verabschieden	despedir • aprobar	atsisveikinti • išlydėti • priimti (įstatymą)	LAB
 b1:3392	B1	aufwachen	despertarse	pabusti	DE
 b1:2654	B1	sorglos	despreocupado	nerūpestingas	DE
 b1:3767	B1	zerstören	destruir	sunaikinti	DE
@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	detalė	DE
 b1:721	B1	Einzelheit	el pormenor	detalė	DE
 b1:397	B1	bestimmen	determinar	nustatyti	DE
 b1:890	B1	festlegen	establecer	nustatyti	DE
-b2:1886	B2	verfügen	disponer • ordenar	nustatyti • įsakyti • paskirti	DE
+b2:1886	B2	verfügen	disponer • ordenar	disponuoti • nustatyti • įsakyti	LAB
 b1:1925	B1	Mundart	el dialecto	dialektas	DE
 b1:3022	B1	sich unterscheiden	diferir	skirtis	DE
 b2:73	B2	abweichen	diferir • desviarse	skirtis • nukrypti	DE
@@ -4269,7 +4269,7 @@ c2:104	C2	Durchschnittsalter	el promedio de edad	vidutinis amžius	DE
 b1:444	B1	Bildung	la educación	švietimas	DE
 b1:838	B1	Erziehung	la crianza	auklėjimas	DE
 b1:3741	B1	Wirkung	el efecto	poveikis	DE
-c1:2	C1	Auswirkung	la repercusión	poveikis • įtaka	DE
+c1:2	C1	Auswirkung	la repercusión	padarinys • poveikis • įtaka	LAB
 b1:1221	B1	Heer	el ejército	kariuomenė	DE
 b1:385	B1	beseitigen	eliminar	pašalinti	DE
 b1:3317	B1	Firma	la empresa	įmonė • firma	LAB
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	vengti	DE
 b1:3087	B1	vermeiden	evitar	vengti	DE
 b2:1303	B2	meiden	eludir	vengti	DE
 b1:565	B1	Dasein	la existencia	buvimas • egzistencija	DE
-b1:396	B1	bestehen	aprobar • existir	egzistuoti	DE
+b1:396	B1	bestehen	aprobar • existir	išlaikyti (egzaminą) • egzistuoti	LAB
 b1:845	B1	existieren	existir	egzistuoti	DE
 b1:1	B1	Erfahrung	la experiencia	patirtis	DE
 b1:3464	B1	Erlebnis	la vivencia	išgyvenimas	DE
@@ -4345,7 +4345,7 @@ c2:214	C2	Sachverständige	el perito	specialistas • ekspertas	DE
 b1:847	B1	explodieren	explotar	sprogti • eksploatuoti	LAB
 b1:2250	B1	Referat	la exposición	paroda • pranešimas	LAB
 b1:206	B1	äußern	expresar	išsakyti	DE
-b1:212	B1	aussprechen	pronunciar • expresar	išsakyti	DE
+b1:212	B1	aussprechen	pronunciar • expresar	ištarti • išsakyti	LAB
 b1:2248	B1	Redensart	la locución	posakis	DE
 b1:3393	B1	Ausdruck	la expresión	posakis	DE
 b1:860	B1	Fakultät	la facultad	fakultetas	DE
@@ -4822,7 +4822,7 @@ b1:2276	B1	Reiter	el/la jinete	raitelis	DE
 b1:2277	B1	Reitsport	el deporte ecuestre	jojimo sportas	DE
 b1:2278	B1	reizen	irritar	dirginti	DE
 b1:2281	B1	reklamieren	reclamar	pateikti pretenziją	DE
-b1:2283	B1	Rekorder	la grabadora	grotuvas	DE
+b1:2283	B1	Rekorder	la grabadora	magnetofonas	LAB
 b1:2284	B1	Rektor	el rector	rektorius	DE
 b1:2285	B1	relativ	relativo	reliatyvus	DE
 b1:2286	B1	Remis	las tablas	lygiosios šachmatuose	DE
@@ -5388,7 +5388,7 @@ b1:2545	B1	schwanken	fluctuar	svyruoti	DE
 b1:2547	B1	schwarzfahren	viajar sin billete	važiuoti be bilieto	LAB
 b1:2549	B1	schweben	flotar	sklandyti	DE
 b1:2550	B1	Schwefel	el azufre	siera	DE
-b1:2551	B1	schweigsam	taciturno	tylus	DE
+b1:2551	B1	schweigsam	taciturno	nekalbus • tylus	LAB
 b1:2552	B1	Schwelle	el umbral	slenkstis	DE
 b1:2554	B1	Schwellung	la hinchazón	patinimas	DE
 b1:2555	B1	schwerfallen	costar trabajo	būti sunku	LAB
@@ -5501,7 +5501,7 @@ b1:2730	B1	stechen	pinchar	durti	DE
 b1:2732	B1	Stecknadel	el alfiler	smeigtukas	DE
 b1:2733	B1	steif	rígido	standus	DE
 b1:2735	B1	steil	empinado	status	DE
-b1:2736	B1	Steingut	la loza	keramika	DE
+b1:2736	B1	Steingut	la loza	fajansas	LAB
 b1:2737	B1	steinig	pedregoso	akmenuotas	DE
 b1:2738	B1	Steinkohle	la hulla	akmens anglys	DE
 b1:2742	B1	Sternbild	la constelación	žvaigždynas	DE
@@ -5540,7 +5540,7 @@ b1:2798	B1	Stricknadel	la aguja de punto	virbalas	DE
 b1:2799	B1	Strickwaren	las prendas de punto	mezginiai	DE
 b1:2800	B1	Stroh	la paja	šiaudai	DE
 b1:2804	B1	Strudel	el remolino	verpetas	DE
-b1:2805	B1	Stuck	el estuco	gipso skiedinys	DE
+b1:2805	B1	Stuck	el estuco	stiukas	LAB
 b1:2807	B1	Stufe	el escalón	pakopa	DE
 b1:2808	B1	stumm	mudo	nebylus	DE
 b1:2809	B1	stumpf	desafilado	neaštrus	DE
@@ -5988,7 +5988,7 @@ b2:2166	B2	herausfinden	averiguar	išsiaiškinti	DE
 b2:1265	B2	Luftfahrt	la aviación	aviacija	DE
 b2:138	B2	Militärbasis	la base militar	karinė bazė	DE
 b2:2336	B2	Bestie	la bestia	žvėris	DE
-b2:1228	B2	leiblich	biológico • corporal	kūniškas	DE
+b2:1228	B2	leiblich	biológico • corporal	biologinis • kūniškas	LAB
 b2:2573	B2	biologisch	biológico	biologinis	DE
 b2:2339	B2	britisch	británico	britiškas	DE
 b2:1147	B2	Hohn	el escarnio	pašiepimas • pajuoka	DE
@@ -6540,7 +6540,7 @@ b2:115	B2	auswärtig	exterior	išorinis • užsienio	LAB
 b2:116	B2	ausweichend	evasivo	išsisukinėjantis • neapibrėžtas	DE
 b2:121	B2	Auszeichnung	la distinción • la condecoración	apdovanojimas • garbės ženklas	DE
 b2:123	B2	Schwebebalken	la barra de equilibrio	pusiausvyros buomas	DE
-b2:125	B2	Blutbank	el banco de sangre	kraujo atsargos	DE
+b2:125	B2	Blutbank	el banco de sangre	kraujo bankas	LAB
 b2:126	B2	Organbank	el banco de órganos	organų bankas	DE
 b2:127	B2	Bankgeheimnis	el secreto bancario	banko paslaptis	DE
 b2:128	B2	Bankleitzahl	el código bancario	banko kodas	DE
@@ -6610,7 +6610,7 @@ b2:251	B2	Binnenhandel	el comercio interior	vidaus prekyba	DE
 b2:252	B2	Bienenwachs	la cera de abeja	bičių vaškas	DE
 b2:253	B2	Bienenstock	la colmena	bičių avilys	DE
 b2:254	B2	Bienenzucht	la apicultura	bitininkystė	DE
-b2:255	B2	Prüfer	el examinador • el auditor	auditorius	DE
+b2:255	B2	Prüfer	el examinador • el auditor	egzaminuotojas • auditorius	LAB
 b2:256	B2	Bildbericht	el reportaje fotográfico	fotoreportažas	DE
 b2:257	B2	bildend	educativo	šviečiamasis • lavinamasis	LAB
 b2:258	B2	blähen	hinchar	pūsti • papūsti • išpūsti	DE
@@ -6788,7 +6788,7 @@ b2:424	B2	Dosenfleisch	la carne enlatada	mėsos konservai	DE
 b2:425	B2	Dosenmilch	la leche condensada	kondensuotas pienas	LAB
 b2:426	B2	Dosenöffner	el abrelatas	skardinių atidarytuvas	DE
 b2:427	B2	Dosis	la dosis	dozė	DE
-b2:428	B2	Dotterblume	la calta	purienė	DE
+b2:428	B2	Dotterblume	la calta	puriena	LAB
 b2:429	B2	Dragee	la gragea	dražė	DE
 b2:430	B2	drahtlos	inalámbrico	belaidis	DE
 b2:432	B2	Dramatiker	el dramaturgo	dramaturgas • pjesių rašytojas	DE
@@ -7006,7 +7006,7 @@ b2:776	B2	Feldmesser	el topógrafo	matininkas	DE
 b2:777	B2	Ferkel	el lechón	paršelis	DE
 b2:778	B2	fernstudieren	estudiar a distancia	studijuoti nuotoliniu būdu	LAB
 b2:779	B2	Fernstudium	la enseñanza a distancia	nuotolinis mokymas	DE
-b2:782	B2	Festigkeit	la dureza • la resistencia	kietumas	DE
+b2:782	B2	Festigkeit	la dureza • la resistencia	kietumas • tvirtumas	LAB
 b2:784	B2	Festung	la fortaleza	tvirtovė	DE
 b2:785	B2	Fetzen	el jirón	skuduras • skiautė	DE
 b2:786	B2	feuerfest	ignífugo	ugniai atsparus	DE
@@ -7216,7 +7216,7 @@ b2:1088	B2	Heizöl	el gasóleo de calefacción • el fuelóleo	skystasis kuras 
 b2:1089	B2	Heldentat	la hazaña	žygdarbis	DE
 b2:1091	B2	Hemmung	la inhibición • el obstáculo	slopinimas • kliūtis	LAB
 b2:1092	B2	henken	ahorcar	karti • pakarti	DE
-b2:1094	B2	herangehen	acercarse • abordar	imtis darbo	DE
+b2:1094	B2	herangehen	acercarse • abordar	prieiti • imtis darbo	LAB
 b2:1097	B2	sich herausbilden	formarse	susiformuoti • išsivystyti	DE
 b2:1098	B2	herausfordern	desafiar	mesti iššūkį	DE
 b2:1099	B2	sich heraushalten	mantenerse al margen	laikytis atokiau nuo	DE
@@ -7627,7 +7627,7 @@ b2:1656	B2	Sonnenuhr	el reloj de sol	saulės laikrodis	DE
 b2:1657	B2	Sonnenwende	el solsticio	saulėgrįža	DE
 b2:1658	B2	Sorgenkind	el niño problemático	rūpesčių vaikas	DE
 b2:1659	B2	Sorgepflicht	el deber de cuidado	pareiga rūpintis	DE
-b2:1660	B2	Sorgerecht	el derecho de custodia	teisė rūpintis	DE
+b2:1660	B2	Sorgerecht	el derecho de custodia	globos teisė	LAB
 b2:1661	B2	Sozialismus	el socialismo	socializmas	DE
 b2:1662	B2	sozialistisch	socialista	socialistinis	DE
 b2:1665	B2	Sperma	el esperma	sperma	DE
@@ -7660,7 +7660,7 @@ b2:1702	B2	Stoßverkehr	el tráfico en hora punta	piko valandų eismas	LAB
 b2:1703	B2	Strafanzeige	la denuncia penal	pareiškimas apie nusikaltimą	LAB
 b2:1704	B2	stranden	encallar	užplaukti ant seklumos • užsėsti ant seklumos • patirti avariją	DE
 b2:1705	B2	streben	aspirar a	siekti	LAB
-b2:1706	B2	streitbar	combativo	vaidingas • kivirčingas	DE
+b2:1706	B2	streitbar	combativo	kovingas	LAB
 b2:1707	B2	Streitkräfte	las fuerzas armadas	ginkluotosios pajėgos	LAB
 b2:1708	B2	strippen	hacer un estriptis	šokti striptizą	DE
 b2:1709	B2	Stripper	el estríper	striptizo atlikėjas	DE
@@ -8300,7 +8300,7 @@ b2:2868	B2	Mythos	el mito	mitas	DE
 b2:2869	B2	gigantisch	gigantesco	milžiniškas	DE
 b2:2870	B2	identisch	idéntico	identiškas	DE
 c1:0	C1	Wahrnehmung	la percepción	suvokimas	DE
-c1:3	C1	umstritten	controvertido	prieštaringas	DE
+c1:3	C1	umstritten	controvertido	ginčytinas • ginčijamas	LAB
 c1:4	C1	Stellungnahme	la declaración oficial • el pronunciamiento	oficialus pareiškimas • nuomonės pareiškimas	DE
 c1:7	C1	Belastbarkeit	la resistencia al estrés • la capacidad de carga	atsparumas stresui • atsparumas krūviui	DE
 c1:8	C1	akkreditieren	acreditar	akredituoti	DE
@@ -8332,7 +8332,7 @@ c1:41	C1	Bergwanderung	la excursión de montaña	žygis kalnuose	LAB
 c1:42	C1	beschäftigen	dar empleo	įdarbinti	DE
 c1:44	C1	Beschäftigung	la ocupación	užsiėmimas	DE
 c1:45	C1	beschleunigen	acelerar	paspartinti	DE
-c1:48	C1	Autobahnbrücke	el puente de autopista	viadukas	DE
+c1:48	C1	Autobahnbrücke	el puente de autopista	greitkelio tiltas	LAB
 c1:49	C1	Eisenbahnbrücke	el puente ferroviario	geležinkelio tiltas	DE
 c1:50	C1	Dampfbügeleisen	la plancha de vapor	garinis lygintuvas	DE
 c1:51	C1	Büroangestellte	el empleado de oficina	biuro darbuotojas	DE
@@ -8400,8 +8400,8 @@ c1:138	C1	Schlussverkauf	las rebajas de fin de temporada	sezono pabaigos išpard
 c1:140	C1	Schneewittchen	Blancanieves	pasakos personažas Snieguolė	DE
 c1:141	C1	Schraubenzieher	el destornillador	atsuktuvas	DE
 c1:142	C1	Schutzumschlag	la sobrecubierta	aplankas	DE
-c1:143	C1	Schwiegereltern	los suegros	vyro tėvai	DE
-c1:144	C1	Schwiegermutter	la suegra	anyta	DE
+c1:143	C1	Schwiegereltern	los suegros	vyro arba žmonos tėvai	LAB
+c1:144	C1	Schwiegermutter	la suegra	anyta • uošvė	LAB
 c1:145	C1	Schwiegertochter	la nuera	marti	DE
 c1:146	C1	Schwiegervater	el suegro	šešuras • uošvis	DE
 c1:147	C1	Selbstbedienung	el autoservicio	savitarna	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	pagrindinis įstatymas • konstitucija
 c1:375	C1	Gütertransport	el transporte de mercancías	prekių pervežimas	DE
 c1:376	C1	Haft	la detención	sulaikymas • areštas	DE
 c1:377	C1	Haftbefehl	la orden de detención	arešto orderis	DE
-c1:378	C1	haften	responder de • avalar	prilipti • būti prilipusiam	DE
+c1:378	C1	haften	responder de • avalar	atsakyti	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	saugojimo laikas	DE
 c1:382	C1	Handelsvertretung	la representación comercial	prekybos atstovybė	DE
 c1:383	C1	Hauptversammlung	la junta general	visuotinis susirinkimas	DE
@@ -8748,7 +8748,7 @@ c2:38	C2	Geschenkgutschein	la tarjeta regalo	dovanų kortelė	DE
 c2:39	C2	Geschenkpackung	el envoltorio de regalo	dovanos įpakavimas	DE
 c2:40	C2	Gleichheitszeichen	el signo de igualdad	lygybės ženklas	DE
 c2:41	C2	Inhaltsverzeichnis	el índice	turinys	DE
-c2:42	C2	Streichinstrument	el instrumento de cuerda frotada	styginis instrumentas	DE
+c2:42	C2	Streichinstrument	el instrumento de cuerda frotada	strykinis instrumentas	LAB
 c2:43	C2	Kassettenrecorder	la grabadora de casetes	kasetinis magnetofonas	DE
 c2:44	C2	Katastrophendienst	el servicio de protección civil	civilinės saugos tarnyba	LAB
 c2:45	C2	Kostenerstattung	el reembolso de gastos	išlaidų kompensavimas	DE

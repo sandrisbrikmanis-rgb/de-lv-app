@@ -1903,7 +1903,7 @@ a2:1109	A2	Prüfung	el examen	eksamen • prøve	DE
 b1:3528	B1	Klassenarbeit	el examen de clase	prøve	DE
 a2:656	A2	herrlich	magnífico	herlig • praktfull	DE
 b1:1151	B1	großartig	extraordinario	ekstraordinær • fremragende	LAB
-b1:1257	B1	hervorragend	sobresaliente	framragende • utmerket	DE
+b1:1257	B1	hervorragend	sobresaliente	fremragende • utmerket	LAB
 c1:64	C1	fabelhaft	fabuloso	fabelaktig • fantastisk	DE
 a2:1518	A2	verlangen	pedir • exigir	kreve • forlange	DE
 b1:931	B1	fordern	exigir	kreve	DE
@@ -2162,7 +2162,7 @@ a2:1232	A2	Schlitten	el trineo	slede • kjelke	DE
 a2:1233	A2	Schlittschuh	el patín de hielo	skøyte	DE
 a2:1238	A2	Schmerz	el dolor	smerte	DE
 a2:1239	A2	Schmetterling	la mariposa	sommerfugl	DE
-a2:1242	A2	Schnitzel	el escalope	schnitzel	DE
+a2:1242	A2	Schnitzel	el escalope	snitsel	LAB
 a2:1243	A2	Schnuller	el chupete	smokk	DE
 a2:1244	A2	Schnupfen	el catarro	snue	DE
 a2:1245	A2	Schnurrbart	el bigote	bart	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	lokk	DE
 b2:1178	B2	Klappe	la válvula	klaff • ventil	DE
 a2:1102	A2	Postkarte	la tarjeta postal	postkort	DE
 a2:1437	A2	Theater	el teatro	teater	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	tastatur	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	keyboard • tastatur	LAB
 b1:3671	B1	Tastatur	el teclado	tastatur	DE
 a2:1186	A2	Saison	la temporada	sesong	DE
 a2:39	A2	angespannt	tenso	anspent	DE
@@ -4241,7 +4241,7 @@ b1:580	B1	Detail	el detalle	detalj	DE
 b1:721	B1	Einzelheit	el pormenor	detalj • enkelthet	DE
 b1:397	B1	bestimmen	determinar	bestemme	DE
 b1:890	B1	festlegen	establecer	fastsette • bestemme	DE
-b2:1886	B2	verfügen	disponer • ordenar	bestemme • påby	DE
+b2:1886	B2	verfügen	disponer • ordenar	bestemme • påby • disponere	LAB
 b1:1925	B1	Mundart	el dialecto	dialekt • målføre	DE
 b1:3022	B1	sich unterscheiden	diferir	skille seg fra • avvike	DE
 b2:73	B2	abweichen	diferir • desviarse	avvike	DE
@@ -5501,7 +5501,7 @@ b1:2730	B1	stechen	pinchar	stikke	DE
 b1:2732	B1	Stecknadel	el alfiler	knappenål	DE
 b1:2733	B1	steif	rígido	stiv	DE
 b1:2735	B1	steil	empinado	bratt	DE
-b1:2736	B1	Steingut	la loza	steintøy • keramikk	DE
+b1:2736	B1	Steingut	la loza	fajanse	LAB
 b1:2737	B1	steinig	pedregoso	steinete	DE
 b1:2738	B1	Steinkohle	la hulla	steinkull	DE
 b1:2742	B1	Sternbild	la constelación	stjernebilde	DE
@@ -6252,7 +6252,7 @@ b1:3425	B1	Betriebsrätin	la miembro del comité de empresa	medlem av bedriftsr�
 b1:3427	B1	Bikini	el biquini	bikini	DE
 b1:3428	B1	Biologie	la biología	biologi	DE
 b1:3429	B1	bloggen	bloguear	blogge	DE
-b1:3431	B1	Buffet	el bufé	buffet	DE
+b1:3431	B1	Buffet	el bufé	buffé	LAB
 b1:3432	B1	Bundeskanzler	el/la canciller federal	forbundskansler	DE
 b1:3433	B1	Bundespräsident	el presidente federal	forbundspresident	DE
 b1:3434	B1	Bundesrat	el Consejo Federal	Forbundsrådet	DE
@@ -6336,7 +6336,7 @@ b1:3575	B1	Modul	el módulo	modul	DE
 b1:3576	B1	Mountainbike	la bicicleta de montaña	terrengsykkel	DE
 b1:3577	B1	Müllabfuhr	la recogida de basura	søppeltømming • renovasjon	LAB
 b1:3578	B1	Mülltonne	el contenedor de basura	søppeldunk	DE
-b1:3579	B1	Müsli	el muesli	müsli	DE
+b1:3579	B1	Müsli	el muesli	mysli	LAB
 b1:3580	B1	Nachhilfe	las clases particulares	leksehjelp	DE
 b1:3581	B1	national	nacional	nasjonal	DE
 b1:3582	B1	Nationalfeiertag	la fiesta nacional	nasjonaldag	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	grunnlov • forfatning	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	godstransport • varetransport	DE
 c1:376	C1	Haft	la detención	fengsling • arrest	DE
 c1:377	C1	Haftbefehl	la orden de detención	arrestordre	DE
-c1:378	C1	haften	responder de • avalar	klebe • sitte fast • hefte	DE
+c1:378	C1	haften	responder de • avalar	hefte (for)	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	holdbarhetstid • holdbarhet	DE
 c1:382	C1	Handelsvertretung	la representación comercial	handelsrepresentasjon	DE
 c1:383	C1	Hauptversammlung	la junta general	generalforsamling	DE

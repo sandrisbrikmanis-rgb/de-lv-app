@@ -1429,7 +1429,7 @@ a2:597	A2	Glühwein	el vino caliente	jólaglögg	DE
 a2:598	A2	Gold	el oro	gull	DE
 a2:600	A2	graben	cavar	grafa	DE
 a2:603	A2	Grenze	la frontera	landamæri • mörk	DE
-a2:604	A2	Grießbrei	las gachas de sémola	semúlugrautur	DE
+a2:604	A2	Grießbrei	las gachas de sémola	mannagrjónagrautur	LAB
 a2:607	A2	Grundschule	la escuela primaria	grunnskóli	DE
 a2:608	A2	Gulasch	el goulash	gúllas	DE
 a2:609	A2	Gummi	la goma	gúmmí	DE
@@ -2491,7 +2491,7 @@ a2:1141	A2	Reich	el imperio • el reino	keisaradæmi • konungsríki	LAB
 b2:1513	B2	Reich	el imperio • el Estado	ríki • keisaradæmi	DE
 a2:1139	A2	Regenmantel	el impermeable	regnkápa	DE
 b1:3197	B1	wasserdicht	estanco	vatnsþéttur	LAB
-a2:108	A2	aufdrängen	imponer	þröngva sér upp á	DE
+a2:108	A2	aufdrängen	imponer	þröngva upp á	LAB
 b2:486	B2	durchsetzen	hacer valer	koma í gegn • knýja fram	DE
 a2:1324	A2	sogar	incluso	jafnvel	DE
 a2:553	A2	gar	en absoluto	alls ekki • alls	LAB
@@ -3255,7 +3255,7 @@ b1:922	B1	Flügel	el ala	vængur	DE
 b1:923	B1	Fluggast	el pasajero de avión	flugfarþegi	DE
 b1:924	B1	Flugschein	el billete de avión	flugmiði	DE
 b1:928	B1	Fohlen	el potro	folald	DE
-b1:930	B1	Folie	la lámina	álpappír	DE
+b1:930	B1	Folie	la lámina	filma • þynna	LAB
 b1:933	B1	formatieren	formatear	forsníða	DE
 b1:936	B1	fortbleiben	no acudir	vera fjarverandi • koma ekki	DE
 b1:939	B1	Fortschritt	el progreso	framfarir • framför	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	lok	DE
 b2:1178	B2	Klappe	la válvula	loka • ventill	DE
 a2:1102	A2	Postkarte	la tarjeta postal	póstkort	DE
 a2:1437	A2	Theater	el teatro	leikhús	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	lyklaborð	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	hljómborð • lyklaborð	LAB
 b1:3671	B1	Tastatur	el teclado	lyklaborð	DE
 a2:1186	A2	Saison	la temporada	tímabil • vertíð	DE
 a2:39	A2	angespannt	tenso	spenntur	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	víkja undan • forðast	DE
 b1:3087	B1	vermeiden	evitar	forðast	DE
 b2:1303	B2	meiden	eludir	forðast	DE
 b1:565	B1	Dasein	la existencia	tilvera	DE
-b1:396	B1	bestehen	aprobar • existir	vera til	DE
+b1:396	B1	bestehen	aprobar • existir	standast (próf) • vera til	LAB
 b1:845	B1	existieren	existir	vera til	DE
 b1:1	B1	Erfahrung	la experiencia	reynsla	DE
 b1:3464	B1	Erlebnis	la vivencia	upplifun	DE
@@ -5851,7 +5851,7 @@ b1:3363	B1	Abo	la suscripción	áskrift	DE
 b1:3364	B1	Abonnement	el abono	áskrift • árskort • áburður	LAB
 b1:816	B1	Ersatz	el sustituto	staðgengill	DE
 c1:151	C1	Stellvertreter	el/la suplente	staðgengill	DE
-b1:1143	B1	Grieß	la sémola	semúlugrjón	DE
+b1:1143	B1	Grieß	la sémola	mannagrjón	LAB
 b1:1161	B1	Grütze	el grano partido	grjón	DE
 b2:1646	B2	Sinnbild	el emblema	tákn	DE
 b1:2787	B1	streichen	suprimir	strika út • fella niður	LAB
@@ -6769,7 +6769,7 @@ b2:399	B2	diensthabend	de servicio	á vakt	DE
 b2:401	B2	diesseits	de este lado de	hérna megin	DE
 b2:404	B2	Dirigent	el director de orquesta	hljómsveitarstjóri	DE
 b2:405	B2	Diskette	el disquete	disklingur	DE
-b2:406	B2	diskret	discreto	nærgætinn • þagmæltur	DE
+b2:406	B2	diskret	discreto	nærgætinn • þagmælskur	LAB
 b2:407	B2	Diskuswerfen	el lanzamiento de disco	kringlukast	DE
 b2:408	B2	Distel	el cardo	þistill	DE
 b2:409	B2	Dividende	el dividendo	arður	DE
@@ -7216,7 +7216,7 @@ b2:1088	B2	Heizöl	el gasóleo de calefacción • el fuelóleo	kyndiolía • b
 b2:1089	B2	Heldentat	la hazaña	hetjudáð	DE
 b2:1091	B2	Hemmung	la inhibición • el obstáculo	hömlun • hindrun	DE
 b2:1092	B2	henken	ahorcar	hengja	DE
-b2:1094	B2	herangehen	acercarse • abordar	hefjast handa • takast á við	DE
+b2:1094	B2	herangehen	acercarse • abordar	nálgast • hefjast handa • takast á við	LAB
 b2:1097	B2	sich herausbilden	formarse	myndast • þróast	DE
 b2:1098	B2	herausfordern	desafiar	skora á • ögra	DE
 b2:1099	B2	sich heraushalten	mantenerse al margen	halda sig utan við • skipta sér ekki af	DE
@@ -7726,7 +7726,7 @@ b2:1807	B2	unaufhörlich	incesante	linnulaus • stöðugur	DE
 b2:1809	B2	unbebaut	sin cultivar • sin edificar	óræktaður • óbyggður	DE
 b2:1812	B2	unbegründet	infundado	ástæðulaus • tilefnislaus	DE
 b2:1815	B2	unbemerkbar	imperceptible	ógreinanlegur	DE
-b2:1816	B2	unberechenbar	incalculable • imprevisible	óútreiknanlegur	DE
+b2:1816	B2	unberechenbar	incalculable • imprevisible	ófyrirsjáanlegur • óútreiknanlegur	LAB
 b2:1817	B2	unbeschränkt	ilimitado	ótakmarkaður	DE
 b2:1818	B2	unbestechlich	incorruptible	ómútuþægur	DE
 b2:1820	B2	undenkbar	inimaginable	óhugsandi	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	grundvallarlög • stjórnarskrá	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	vöruflutningar	DE
 c1:376	C1	Haft	la detención	varðhald • fangelsi	DE
 c1:377	C1	Haftbefehl	la orden de detención	handtökuskipun	DE
-c1:378	C1	haften	responder de • avalar	loða við • festast	DE
+c1:378	C1	haften	responder de • avalar	bera ábyrgð	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	geymsluþol	DE
 c1:382	C1	Handelsvertretung	la representación comercial	viðskiptaskrifstofa	DE
 c1:383	C1	Hauptversammlung	la junta general	aðalfundur	DE
