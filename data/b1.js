@@ -31764,7 +31764,7 @@ const B1_WORDS = [
     "de": "Hacker",
     "de_article": "der",
     "de_plural": "die Hacker",
-    "lv": "hakers",
+    "lv": "hakeris",
     "level": "B1"
   },
   {
@@ -35817,7 +35817,7 @@ const B1_WORDS = [
   },
   {
     "de": "intakt",
-    "lv": "darbojošs",
+    "lv": "neskarts • nebojāts",
     "level": "B1"
   },
   {
@@ -63308,7 +63308,7 @@ const B1_WORDS = [
     "de": "Stimmrecht",
     "de_article": "das",
     "de_plural": "die Stimmrechte",
-    "lv": "balstiesības",
+    "lv": "balsstiesības",
     "level": "B1"
   },
   {

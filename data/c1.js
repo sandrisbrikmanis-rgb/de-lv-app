@@ -4862,7 +4862,7 @@ const C1_WORDS = [
   },
   {
     "de": "überanstrengen",
-    "lv": "pārpūlēt • sich ü. pārpūlēties",
+    "lv": "pārpūlēt • pārpūlēties",
     "level": "C1"
   },
   {
@@ -6927,7 +6927,7 @@ const C1_WORDS = [
     "de": "Matsch",
     "de_article": "der",
     "de_plural": "die Matsche",
-    "lv": "dubļi • šļaka",
+    "lv": "dubļi • šķīdonis",
     "level": "C1"
   },
   {

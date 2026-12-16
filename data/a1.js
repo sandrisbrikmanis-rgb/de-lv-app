@@ -12450,12 +12450,12 @@ const A1_WORDS = [
   },
   {
     "de": "im",
-    "lv": "iekšā (-ā) • kur?",
+    "lv": "iekšā (-ā)",
     "level": "A1",
     "study": {
       "id": "a1-im",
       "layout": "standardStudy",
-      "translation": "iekšā (-ā) • kur?",
+      "translation": "iekšā (-ā)",
       "explanation": [
         "Galvenā doma: im ir saīsinājums no in dem — prievārds in kopā ar datīva artikulu dem. Atbild uz jautājumu “kur?” (wo?): im Haus — mājā, im Zimmer — istabā.",
         "Lieto ar vīriešu un neitrālās dzimtes vārdiem: im Garten (der Garten), im Hotel (das Hotel). Sieviešu dzimtei ir in der (in der Küche), daudzskaitlim — in den.",

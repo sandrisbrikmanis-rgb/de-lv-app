@@ -11832,7 +11832,7 @@ const B2_WORDS = [
     "de": "Fassung",
     "de_article": "die",
     "de_plural": "die Fassungen",
-    "lv": "ietvars • apvalums • formulējums",
+    "lv": "ietvars • ietvere • formulējums",
     "level": "B2"
   },
   {
@@ -15341,7 +15341,7 @@ const B2_WORDS = [
   },
   {
     "de": "grinsen",
-    "lv": "sminēt",
+    "lv": "smīnēt",
     "level": "B2"
   },
   {
@@ -17383,7 +17383,7 @@ const B2_WORDS = [
   },
   {
     "de": "hinterziehen",
-    "lv": "piesavināties",
+    "lv": "(nodokļus) slēpt • izvairīties no nodokļu maksāšanas",
     "level": "B2"
   },
   {
@@ -18958,7 +18958,7 @@ const B2_WORDS = [
     "de": "Marketing",
     "de_article": "das",
     "de_plural": null,
-    "lv": "marketings • tirgzinība",
+    "lv": "mārketings • tirgzinība",
     "level": "B2"
   },
   {
@@ -18972,7 +18972,7 @@ const B2_WORDS = [
     "de": "Marssonde",
     "de_article": "die",
     "de_plural": "die Marssonden",
-    "lv": "marsa zonde",
+    "lv": "Marsa zonde",
     "level": "B2"
   },
   {
@@ -20368,7 +20368,7 @@ const B2_WORDS = [
   },
   {
     "de": "parteilos",
-    "lv": "bezpartijisks",
+    "lv": "bezpartejisks",
     "level": "B2"
   },
   {
@@ -22484,7 +22484,7 @@ const B2_WORDS = [
     "de": "Sonderausgabe",
     "de_article": "die",
     "de_plural": "die Sonderausgaben",
-    "lv": "grāmatas speciālizdevums • laikraksta speciāl numurs • marku speciālizlaidums",
+    "lv": "grāmatas speciālizdevums • laikraksta speciālnumurs • marku speciālizlaidums",
     "level": "B2"
   },
   {
@@ -23251,7 +23251,7 @@ const B2_WORDS = [
   },
   {
     "de": "treuherzig",
-    "lv": "valsirdīgs • sirsnīgs",
+    "lv": "vaļsirdīgs • sirsnīgs",
     "level": "B2"
   },
   {
@@ -23314,7 +23314,7 @@ const B2_WORDS = [
     "de": "Tusch",
     "de_article": "der",
     "de_plural": "die Tusche",
-    "lv": "fanfāra",
+    "lv": "fanfara",
     "level": "B2"
   },
   {
