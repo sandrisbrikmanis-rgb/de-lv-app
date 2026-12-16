@@ -29401,7 +29401,7 @@ const B2_WORDS = [
     "de": "Pfund",
     "de_article": "das",
     "de_plural": "die Pfunde",
-    "lv": "liră",
+    "lv": "livră",
     "level": "B2"
   },
   {

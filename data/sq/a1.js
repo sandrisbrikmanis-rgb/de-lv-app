@@ -8161,7 +8161,7 @@ const A1_WORDS = [
   },
   {
     "de": "fünfzigste",
-    "lv": "i pesëdhjetë",
+    "lv": "i pesëdhjeti",
     "level": "A1"
   },
   {
@@ -19833,7 +19833,7 @@ const A1_WORDS = [
   },
   {
     "de": "neunzigste",
-    "lv": "i nëntëdhjetë",
+    "lv": "i nëntëdhjeti",
     "level": "A1"
   },
   {
@@ -24096,7 +24096,7 @@ const A1_WORDS = [
   },
   {
     "de": "siebzigste",
-    "lv": "i shtatëdhjetë",
+    "lv": "i shtatëdhjeti",
     "level": "A1"
   },
   {

@@ -19746,7 +19746,7 @@ const B2_WORDS = [
     "de": "Nachwort",
     "de_article": "das",
     "de_plural": "die Nachworte",
-    "lv": "epílogo • epílogo",
+    "lv": "epílogo",
     "level": "B2"
   },
   {
