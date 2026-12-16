@@ -3746,7 +3746,7 @@ b1:1166	B1	Güterzug	el tren de mercancías	preču vilciens	DE
 b1:1168	B1	Haarausfall	la caída del cabello	matu izkrišana	DE
 b1:1170	B1	Hackbraten	el asado de carne picada	maltas gaļas cepetis	DE
 b1:1171	B1	Hacke	la azada	kaplis	DE
-b1:1173	B1	Hacker	el/la jáquer	hakers	DE
+b1:1173	B1	Hacker	el/la jáquer	hakeris	LAB
 b1:1174	B1	Hafer	la avena	auzas	DE
 b1:1175	B1	Hagel	el granizo	krusa	DE
 b1:1176	B1	hageln	granizar	birst krusa	DE
@@ -5518,7 +5518,7 @@ b1:2754	B1	Stierkampf	la corrida de toros	vēršu cīņa	DE
 b1:2757	B1	Stiftung	la fundación	fonds	DE
 b1:2758	B1	Stille	el silencio	klusums	DE
 b1:2759	B1	stillen	amamantar	zīdīt	DE
-b1:2761	B1	Stimmrecht	el derecho de voto	balstiesības	DE
+b1:2761	B1	Stimmrecht	el derecho de voto	balsstiesības	LAB
 b1:2763	B1	Stimmzettel	la papeleta electoral	vēlēšanu biļetens	DE
 b1:2764	B1	Stipendium	la beca	stipendija	DE
 b1:2765	B1	Stöckelschuh	el zapato de tacón alto	augstpapēžu kurpe	DE
@@ -7236,7 +7236,7 @@ b2:1119	B2	hinreißen	entusiasmar • conmover	aizgrābt • aizraut	DE
 b2:1120	B2	Hinsicht	el aspecto	ziņa • aspekts • izskats	LAB
 b2:1121	B2	hinsichtlich	con respecto a	attiecībā uz • sakarā ar	DE
 b2:1123	B2	Hinterhalt	la emboscada	slēpnis	DE
-b2:1124	B2	hinterziehen	defraudar	piesavināties	DE
+b2:1124	B2	hinterziehen	defraudar	(nodokļus) slēpt • izvairīties no nodokļu maksāšanas	LAB
 b2:1126	B2	Hirntumor	el tumor cerebral	smadzeņu audzējs	DE
 b2:1127	B2	Hirnzelle	la célula cerebral	smadzeņu šūna	DE
 b2:1128	B2	Hirschgeweih	la cornamenta de ciervo	brieža ragi	DE
@@ -7350,7 +7350,7 @@ b2:1280	B2	Mahnschreiben	el aviso de pago	maksājuma atgādinājums	LAB
 b2:1281	B2	Manifest	el manifiesto	manifests	DE
 b2:1283	B2	Manuskript	el manuscrito	manuskripts	DE
 b2:1284	B2	Marine	la marina de guerra • el paisaje marino	jūras kara flote • jūras ainava	DE
-b2:1286	B2	Marketing	la mercadotecnia	marketings • tirgzinība	DE
+b2:1286	B2	Marketing	la mercadotecnia	mārketings • tirgzinība	LAB
 b2:1287	B2	Marktlücke	el nicho de mercado	tirgus niša	DE
 b2:1288	B2	Marssonde	la sonda de Marte	Marsa zonde	LAB
 b2:1289	B2	Marschall	el mariscal	maršals	DE
@@ -7460,7 +7460,7 @@ b2:1423	B2	Palmsonntag	el Domingo de Ramos	Pūpolsvētdiena	LAB
 b2:1424	B2	Panzerglas	el cristal blindado	bruņustikls	DE
 b2:1427	B2	Parteibuch	el carné del partido	partijas biedra karte	DE
 b2:1429	B2	parteilich	partidista	partijisks • partijas	DE
-b2:1430	B2	parteilos	sin afiliación política	bezpartijisks	DE
+b2:1430	B2	parteilos	sin afiliación política	bezpartejisks	LAB
 b2:1431	B2	Parteimitglied	el miembro del partido	partijas biedrs	DE
 b2:1432	B2	Parteitag	el congreso del partido	partijas kongress	DE
 b2:1433	B2	Partikel	la partícula • el grano	daļiņa • graudiņš	DE
@@ -7700,7 +7700,7 @@ b2:1753	B2	Trockenlegung	el drenaje	nosusināšana	DE
 b2:1754	B2	Trommelfell	el tímpano	bungādiņa	DE
 b2:1756	B2	trügerisch	engañoso	mānīgs • māņu	DE
 b2:1757	B2	Tugend	la virtud	tikums	DE
-b2:1758	B2	Tusch	la fanfarria	fanfāra	DE
+b2:1758	B2	Tusch	la fanfarria	fanfara	LAB
 b2:1762	B2	überfallen	atacar por sorpresa	pēkšņi uzbrukt	DE
 b2:1764	B2	überfordern	exigir demasiado	prasīt pārāk daudz • pārslogot	LAB
 b2:1767	B2	überhören	no oír • hacerse el sordo	nesadzirdēt • izlikties nedzirdam	LAB
