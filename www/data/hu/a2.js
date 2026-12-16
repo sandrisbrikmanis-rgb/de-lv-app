@@ -25559,12 +25559,12 @@ const A2_WORDS = [
     "de": "Keyboard",
     "de_article": "das",
     "de_plural": "die Keyboards",
-    "lv": "billentyűzet",
+    "lv": "szintetizátor • billentyűzet",
     "level": "A2",
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "billentyűzet",
+      "translation": "szintetizátor • billentyűzet",
       "explanation": [
         "Fő gondolat: a das Keyboard angol jövevényszó. A németben leggyakrabban hangszert jelent, zongoraszerű elektronikus billentyűs hangszert (szintetizátort), de az angol hatására számítógép-billentyűzetet is jelenthet.",
         "Többes száma die Keyboards. A szó semlegesnemű. A zenész szintetizátoron játszik: Er spielt Keyboard.",

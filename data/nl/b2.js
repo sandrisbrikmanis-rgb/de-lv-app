@@ -24580,12 +24580,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "bepalen • verordenen",
+    "lv": "bepalen • verordenen • beschikken over",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "bepalen • verordenen",
+      "translation": "bepalen • verordenen • beschikken over",
       "explanation": [
         "Kern: verfügen is in deze betekenis een officieel werkwoord: bij besluit van een gezaghebber of instantie iets bepalen, verordenen of gelasten (eine Maßnahme verfügen). Het onderwerp is meestal een instantie, directeur, rechtbank of vorst.",
         "Onscheidbaar voorvoegsel ver-: verfügt, verfügte, hat verfügt. Erna kan een accusatief volgen (eine Ausgangssperre verfügen) of een dass-zin.",

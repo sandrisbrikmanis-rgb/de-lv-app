@@ -11064,7 +11064,7 @@ const B2_WORDS = [
     "de": "Erreger",
     "de_article": "der",
     "de_plural": "die Erreger",
-    "lv": "uzročnik bolesti • virus",
+    "lv": "uzročnik bolesti",
     "level": "B2"
   },
   {
@@ -15927,7 +15927,7 @@ const B2_WORDS = [
   },
   {
     "de": "herangehen",
-    "lv": "prihvatiti se posla",
+    "lv": "prići • prihvatiti se posla",
     "level": "B2"
   },
   {
@@ -20569,7 +20569,7 @@ const B2_WORDS = [
     "de": "Possen",
     "de_article": "der",
     "de_plural": "die Possen",
-    "lv": "farsa • šaljiva igra • gruba šala",
+    "lv": "šala • nestašluk",
     "level": "B2"
   },
   {
@@ -20847,7 +20847,7 @@ const B2_WORDS = [
   },
   {
     "de": "regellos",
-    "lv": "nepravilan",
+    "lv": "nepravilan • neuredan",
     "level": "B2"
   },
   {
@@ -22576,7 +22576,7 @@ const B2_WORDS = [
     "de": "Spielgerät",
     "de_article": "das",
     "de_plural": "die Spielgeräte",
-    "lv": "sportska oprema",
+    "lv": "sprava za igru • sportska oprema",
     "level": "B2"
   },
   {
@@ -24582,12 +24582,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "odrediti • narediti • dodijeliti",
+    "lv": "odrediti • narediti • dodijeliti • raspolagati",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "odrediti • narediti • dodijeliti",
+      "translation": "odrediti • narediti • dodijeliti • raspolagati",
       "explanation": [
         "Glavna ideja: verfügen je u ovom značenju službeni glagol: odlukom vlasti ili institucije odrediti, narediti ili dodijeliti (eine Maßnahme verfügen). Subjekt je obično institucija, direktor, sud ili vladar.",
         "Nerazdvojivi prefiks ver-: verfügt, verfügte, hat verfügt. Iza njega može doći akuzativ (eine Ausgangssperre verfügen) ili rečenica s dass.",

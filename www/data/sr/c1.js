@@ -4144,7 +4144,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "lepiti se • prianjati",
+    "lv": "odgovarati (za) • lepiti se • prianjati",
     "level": "C1"
   },
   {

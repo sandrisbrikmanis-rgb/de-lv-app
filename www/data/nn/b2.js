@@ -24578,12 +24578,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "bestemme • påby",
+    "lv": "bestemme • påby • disponere",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "bestemme • påby",
+      "translation": "bestemme • påby • disponere",
       "explanation": [
         "Hovudtyding: verfügen er i denne tydinga eit offisielt verb: å bestemme, påby eller gje ordre om noko gjennom eit vedtak frå ei styresmakt eller ein institusjon (eine Maßnahme verfügen). Subjektet er vanlegvis ei styresmakt, ein direktør, ein domstol eller ein herskar.",
         "Uskiljeleg prefiks ver-: verfügt, verfügte, hat verfügt. Etter verbet kan det kome akkusativ (eine Ausgangssperre verfügen) eller ei dass-setning.",
@@ -25012,7 +25012,7 @@ const B2_WORDS = [
   },
   {
     "de": "verrechnen",
-    "lv": "rekne feil",
+    "lv": "gjere opp • rekne feil",
     "level": "B2"
   },
   {

@@ -6161,7 +6161,7 @@ const B1_WORDS = [
   },
   {
     "de": "aussprechen",
-    "lv": "To express",
+    "lv": "To pronounce • To express",
     "level": "B1"
   },
   {
@@ -9739,7 +9739,7 @@ const B1_WORDS = [
     "de": "Bescheid",
     "de_article": "der",
     "de_plural": "die Bescheide",
-    "lv": "The answer",
+    "lv": "Notification • The answer",
     "level": "B1"
   },
   {
@@ -10331,12 +10331,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "To exist",
+    "lv": "To pass (an exam) • To exist",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "To exist",
+      "translation": "To pass (an exam) • To exist",
       "explanation": [
         "Main idea: bestehen is a verb with several meanings. The first is to exist: Die Firma besteht seit 1990. It is inseparable and strong: besteht, bestand, hat bestanden.",
         "Important constructions: bestehen aus + dative (to consist of) and auf + dative bestehen (to insist on): Er besteht auf seinem Recht; with the accusative it means to pass an exam: die Prüfung bestehen.",
@@ -20790,12 +20790,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "Collect",
+    "lv": "To catch up with • Collect",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "Collect",
+      "translation": "To catch up with • Collect",
       "explanation": [
         "Main idea: einholen means to obtain or gather – information, permission, advice, quotations: eine Genehmigung einholen. In another sense it means to catch up with someone or to make up for lost time: den Läufer einholen, einen Rückstand einholen.",
         "It is a separable-prefix verb: er holt … ein, holte … ein, hat … eingeholt. The object is in the accusative. The “obtain” sense is formal and belongs to official language; the “catch up” sense relates to movement or competition."
@@ -24896,7 +24896,7 @@ const B1_WORDS = [
     "de": "Ertrag",
     "de_article": "der",
     "de_plural": "die Erträge",
-    "lv": "Profit",
+    "lv": "Profit • Yield",
     "level": "B1"
   },
   {
@@ -25042,7 +25042,7 @@ const B1_WORDS = [
   },
   {
     "de": "extra",
-    "lv": "Special",
+    "lv": "Extra • Separately • Special",
     "level": "B1"
   },
   {
@@ -25073,7 +25073,7 @@ const B1_WORDS = [
   },
   {
     "de": "fade",
-    "lv": "Boring",
+    "lv": "Bland • Boring",
     "level": "B1"
   },
   {
@@ -26045,7 +26045,7 @@ const B1_WORDS = [
   },
   {
     "de": "festlich",
-    "lv": "Solemn",
+    "lv": "Festive • Solemn",
     "level": "B1"
   },
   {
@@ -33338,7 +33338,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "In addition",
+    "lv": "For this • In addition",
     "level": "B1"
   },
   {
@@ -35705,7 +35705,7 @@ const B1_WORDS = [
   },
   {
     "de": "inständig",
-    "lv": "Persistent",
+    "lv": "Urgent • Imploring • Persistent",
     "level": "B1"
   },
   {
@@ -39837,7 +39837,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "Cabbage",
+    "lv": "Herb • Cabbage",
     "level": "B1"
   },
   {
@@ -49354,7 +49354,7 @@ const B1_WORDS = [
   },
   {
     "de": "öde",
-    "lv": "Empty",
+    "lv": "Desolate • Deserted • Empty",
     "level": "B1"
   },
   {
@@ -50261,7 +50261,7 @@ const B1_WORDS = [
     "de": "Pastor",
     "de_article": "der",
     "de_plural": "die Pastoren",
-    "lv": "A Lutheran pastor",
+    "lv": "Pastor",
     "level": "B1"
   },
   {
@@ -50294,7 +50294,7 @@ const B1_WORDS = [
     "de": "Pelz",
     "de_article": "der",
     "de_plural": "die Pelze",
-    "lv": "Fur coat",
+    "lv": "Fur • Fur coat",
     "level": "B1"
   },
   {
@@ -67057,12 +67057,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "To do; to engage in",
+    "lv": "To drive • To do • To engage in",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "To do; to engage in",
+      "translation": "To drive • To do • To engage in",
       "explanation": [
         "Main idea: in one of its most common senses, treiben means to do or to engage in something (Sport treiben, Handel treiben, Unsinn treiben). Forms: treibt, trieb, hat getrieben. It takes the accusative.",
         "The basic meaning is to drive or herd: Der Hirte treibt die Kühe auf die Weide. When something drifts along with the current, treiben is intransitive and takes sein: Das Boot ist ans Ufer getrieben. The question Was treibst du? means What are you up to?"
@@ -67489,7 +67489,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "To kick",
+    "lv": "To step • To kick",
     "level": "B1"
   },
   {
@@ -70873,12 +70873,12 @@ const B1_WORDS = [
   },
   {
     "de": "verfolgen",
-    "lv": "To follow",
+    "lv": "To pursue • To follow",
     "level": "B1",
     "study": {
       "id": "b1-verfolgen",
       "layout": "standardStudy",
-      "translation": "To follow",
+      "translation": "To pursue • To follow",
       "explanation": [
         "Main idea: verfolgen means to pursue or follow someone or something, to chase, but also to follow events and aims. Forms: verfolgt, verfolgte, hat verfolgt. The verb takes the accusative: Die Polizei verfolgt den Dieb.",
         "Figuratively: die Nachrichten verfolgen (to follow the news), ein Ziel verfolgen (to pursue a goal), politisch verfolgt werden (to be persecuted for political reasons). The verb folgen with the dative simply means to go after: Ich folge dir."
@@ -72114,7 +72114,7 @@ const B1_WORDS = [
   },
   {
     "de": "sich versichern",
-    "lv": "To insure",
+    "lv": "To make sure • To insure oneself",
     "level": "B1"
   },
   {
@@ -72850,7 +72850,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "Often",
+    "lv": "Multiple • Often",
     "level": "B1"
   },
   {

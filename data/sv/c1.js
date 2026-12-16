@@ -4143,7 +4143,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "sitta fast • fastna",
+    "lv": "ansvara • sitta fast • fastna",
     "level": "C1"
   },
   {

@@ -1127,7 +1127,7 @@ const A1_WORDS = [
   },
   {
     "de": "achten",
-    "lv": "zwracać uwagę • przestrzegać",
+    "lv": "szanować • zwracać uwagę • przestrzegać",
     "level": "A1"
   },
   {

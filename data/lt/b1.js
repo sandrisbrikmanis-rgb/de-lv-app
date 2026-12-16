@@ -5818,12 +5818,12 @@ const B1_WORDS = [
     "de": "Aussicht",
     "de_article": "die",
     "de_plural": "die Aussichten",
-    "lv": "perspektyvos",
+    "lv": "vaizdas • perspektyvos",
     "level": "B1",
     "study": {
       "id": "b1-aussicht",
       "layout": "standardStudy",
-      "translation": "perspektyvos",
+      "translation": "vaizdas • perspektyvos",
       "explanation": [
         "Pagrindinė mintis: die Aussicht (dažnai daugiskaita die Aussichten) reiškia galimybes, perspektyvas – tai, ko galima tikėtis ateityje. Vienaskaita die Aussicht dažnai reiškia ir vaizdą pro langą ar nuo balkono: eine schöne Aussicht.",
         "Šia reikšme vartojama auf + Akkusativ: die Aussicht auf Erfolg (sėkmės perspektyva), die Aussicht auf einen Job. Posakiai: gute Aussichten haben (turėti geras perspektyvas), etwas in Aussicht stellen (ką nors pažadėti), in Aussicht haben (turėti ko nors perspektyvą).",
@@ -6165,7 +6165,7 @@ const B1_WORDS = [
   },
   {
     "de": "aussprechen",
-    "lv": "išsakyti",
+    "lv": "ištarti • išsakyti",
     "level": "B1"
   },
   {
@@ -9767,7 +9767,7 @@ const B1_WORDS = [
     "de": "Bescheid",
     "de_article": "der",
     "de_plural": "die Bescheide",
-    "lv": "atsakymas",
+    "lv": "pranešimas • atsakymas",
     "level": "B1"
   },
   {
@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "egzistuoti",
+    "lv": "išlaikyti (egzaminą) • egzistuoti",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "egzistuoti",
+      "translation": "išlaikyti (egzaminą) • egzistuoti",
       "explanation": [
         "Pagrindinė mintis: bestehen yra daugiareikšmis veiksmažodis. Pirmoji reikšmė – egzistuoti, gyvuoti: Die Firma besteht seit 1990. Neskiriamasis; stiprusis: besteht, bestand, hat bestanden.",
         "Svarbios konstrukcijos: bestehen aus + Dativ (susidėti iš), auf + Dativ bestehen (reikalauti, primygtinai laikytis): Er besteht auf seinem Recht; su Akkusativ – išlaikyti egzaminą: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "surinkti",
+    "lv": "pasivyti • surinkti",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "surinkti",
+      "translation": "pasivyti • surinkti",
       "explanation": [
         "Pagrindinė mintis: einholen reiškia surinkti, gauti – informaciją, leidimą, patarimą, pasiūlymą: eine Genehmigung einholen. Kita reikšme tai yra pasivyti ką nors arba atsigriebti už tai, kas praleista: den Läufer einholen, einen Rückstand einholen.",
         "Skiriamasis veiksmažodis: er holt … ein, holte … ein, hat … eingeholt. Papildinys yra Akkusativ. Surinkimo, gavimo reikšmė yra oficiali ir vartojama dalykinėje kalboje; pasivijimo reikšmė susijusi su judėjimu ar varžybomis."
@@ -21384,7 +21384,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "įskaityti",
+    "lv": "užrakinti • įskaityti",
     "level": "B1"
   },
   {
@@ -24976,7 +24976,7 @@ const B1_WORDS = [
     "de": "Ertrag",
     "de_article": "der",
     "de_plural": "die Erträge",
-    "lv": "pelnas",
+    "lv": "pelnas • derlius",
     "level": "B1"
   },
   {
@@ -25122,7 +25122,7 @@ const B1_WORDS = [
   },
   {
     "de": "extra",
-    "lv": "specialus",
+    "lv": "atskirai • papildomai • specialus",
     "level": "B1"
   },
   {
@@ -25153,7 +25153,7 @@ const B1_WORDS = [
   },
   {
     "de": "fade",
-    "lv": "nuobodus",
+    "lv": "beskonis • nuobodus",
     "level": "B1"
   },
   {
@@ -26125,7 +26125,7 @@ const B1_WORDS = [
   },
   {
     "de": "festlich",
-    "lv": "iškilmingas",
+    "lv": "šventiškas • iškilmingas",
     "level": "B1"
   },
   {
@@ -33428,7 +33428,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "be to",
+    "lv": "tam • be to",
     "level": "B1"
   },
   {
@@ -35798,7 +35798,7 @@ const B1_WORDS = [
   },
   {
     "de": "inständig",
-    "lv": "atkaklus",
+    "lv": "maldaujantis • atkaklus",
     "level": "B1"
   },
   {
@@ -39930,7 +39930,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "kopūstai",
+    "lv": "žolelė • kopūstai",
     "level": "B1"
   },
   {
@@ -44721,12 +44721,12 @@ const B1_WORDS = [
     "de": "Los",
     "de_article": "das",
     "de_plural": "die Lose",
-    "lv": "burtas",
+    "lv": "loterijos bilietas • burtas",
     "level": "B1",
     "study": {
       "id": "b1-los",
       "layout": "standardStudy",
-      "translation": "burtas",
+      "translation": "loterijos bilietas • burtas",
       "explanation": [
         "Pagrindinė mintis: das Los – tai burtas, loterijos bilietas: popierėlis ar žetonas, kuris traukiamas norint sužinoti laimėjimą arba nuspręsti, kam ką daryti. Daugiskaita – die Lose, kilmininkas des Loses.",
         "Perkeltine reikšme das Los – tai likimas, žmogui lemta ateitis: ein schweres Los. Frazė das große Los ziehen reiškia laimėti didįjį prizą arba labai pasisekti.",
@@ -49456,7 +49456,7 @@ const B1_WORDS = [
   },
   {
     "de": "öde",
-    "lv": "tuščias",
+    "lv": "apleistas • tuščias",
     "level": "B1"
   },
   {
@@ -50363,7 +50363,7 @@ const B1_WORDS = [
     "de": "Pastor",
     "de_article": "der",
     "de_plural": "die Pastoren",
-    "lv": "liuteronų pastorius",
+    "lv": "pastorius",
     "level": "B1"
   },
   {
@@ -50396,7 +50396,7 @@ const B1_WORDS = [
     "de": "Pelz",
     "de_article": "der",
     "de_plural": "die Pelze",
-    "lv": "kailiniai",
+    "lv": "kailis • kailiniai",
     "level": "B1"
   },
   {
@@ -53608,12 +53608,12 @@ const B1_WORDS = [
   },
   {
     "de": "reißen",
-    "lv": "plyšti",
+    "lv": "plėšti • plyšti",
     "level": "B1",
     "study": {
       "id": "b1-reißen",
       "layout": "standardStudy",
-      "translation": "plyšti",
+      "translation": "plėšti • plyšti",
       "explanation": [
         "Pagrindinė mintis: reißen – stiprusis veiksmažodis. Be papildinio jis reiškia plyšti, trūkti (Das Seil reißt), o su papildiniu – plėšti, rauti (Er reißt das Papier).",
         "Formos: er reißt, riss, hat gerissen / ist gerissen. Jei kas nors trūksta pats, vartojama sein (Das Seil ist gerissen); jei kas nors plėšia ar tempia, vartojama haben (Er hat ein Loch in die Hose gerissen).",
@@ -64739,7 +64739,7 @@ const B1_WORDS = [
     "de": "Tagung",
     "de_article": "die",
     "de_plural": "die Tagungen",
-    "lv": "posėdis",
+    "lv": "konferencija • posėdis",
     "level": "B1"
   },
   {
@@ -67157,12 +67157,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "užsiimti",
+    "lv": "varyti • užsiimti",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "užsiimti",
+      "translation": "varyti • užsiimti",
       "explanation": [
         "Pagrindinė mintis: viena dažniausių treiben reikšmių – kuo nors užsiimti (Sport treiben, Handel treiben, Unsinn treiben). Formos: treibt, trieb, hat getrieben. Po jo eina galininkas (Akkusativ).",
         "Pirminė reikšmė – varyti, ginti: Der Hirte treibt die Kühe auf die Weide. Kai kas nors plaukia pasroviui, treiben yra negalininkinis ir vartojamas su sein: Das Boot ist ans Ufer getrieben. Klausimas Was treibst du? reiškia Ką veiki? / Kuo užsiimi?"
@@ -67587,7 +67587,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "spirti",
+    "lv": "žengti • spirti",
     "level": "B1"
   },
   {
@@ -70959,12 +70959,12 @@ const B1_WORDS = [
   },
   {
     "de": "verfolgen",
-    "lv": "sekti",
+    "lv": "persekioti • sekti",
     "level": "B1",
     "study": {
       "id": "b1-verfolgen",
       "layout": "standardStudy",
-      "translation": "sekti",
+      "translation": "persekioti • sekti",
       "explanation": [
         "Pagrindinė mintis: verfolgen reiškia sekti ką nors, persekioti, bet taip pat sekti įvykius ar siekti tikslų. Formos: verfolgt, verfolgte, hat verfolgt. Po veiksmažodžio eina galininkas (Akkusativ): Die Polizei verfolgt den Dieb.",
         "Perkeltine reikšme: die Nachrichten verfolgen (sekti naujienas), ein Ziel verfolgen (siekti tikslo), politisch verfolgt werden (būti persekiojamam dėl politinių priežasčių). Veiksmažodis folgen su Dativ reiškia tiesiog eiti iš paskos: Ich folge dir."
@@ -72199,7 +72199,7 @@ const B1_WORDS = [
   },
   {
     "de": "sich versichern",
-    "lv": "apsidrausti",
+    "lv": "įsitikinti • apsidrausti",
     "level": "B1"
   },
   {
@@ -72934,7 +72934,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "dažnai",
+    "lv": "daugkartinis • dažnai",
     "level": "B1"
   },
   {

@@ -15923,7 +15923,7 @@ const B2_WORDS = [
   },
   {
     "de": "herangehen",
-    "lv": "hozzáfog • hozzálát",
+    "lv": "odamegy • hozzáfog • hozzálát",
     "level": "B2"
   },
   {

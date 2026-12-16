@@ -5819,12 +5819,12 @@ const B1_WORDS = [
     "de": "Aussicht",
     "de_article": "die",
     "de_plural": "die Aussichten",
-    "lv": "Šance",
+    "lv": "Výhled • Šance",
     "level": "B1",
     "study": {
       "id": "b1-aussicht",
       "layout": "standardStudy",
-      "translation": "Šance",
+      "translation": "Výhled • Šance",
       "explanation": [
         "Hlavní myšlenka: die Aussicht (často v množném čísle die Aussichten) znamená šanci nebo vyhlídky, tedy to, co lze v budoucnu očekávat. V jednotném čísle die Aussicht často znamená také výhled z okna nebo z balkonu: eine schöne Aussicht.",
         "V tomto významu se používá auf + akuzativ: die Aussicht auf Erfolg (šance na úspěch), die Aussicht auf einen Job. Obraty: gute Aussichten haben (mít dobré vyhlídky), etwas in Aussicht stellen (něco slíbit, dát v naději), in Aussicht haben (mít něco v perspektivě).",
@@ -6164,7 +6164,7 @@ const B1_WORDS = [
   },
   {
     "de": "aussprechen",
-    "lv": "Vyjádřit",
+    "lv": "Vyslovit • Vyjádřit",
     "level": "B1"
   },
   {
@@ -9777,7 +9777,7 @@ const B1_WORDS = [
     "de": "Bescheid",
     "de_article": "der",
     "de_plural": "die Bescheide",
-    "lv": "Odpověď",
+    "lv": "Vyrozumění • Odpověď",
     "level": "B1"
   },
   {
@@ -10380,12 +10380,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "Existovat",
+    "lv": "Složit (zkoušku) • Existovat",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "Existovat",
+      "translation": "Složit (zkoušku) • Existovat",
       "explanation": [
         "Hlavní myšlenka: bestehen je víceznačné sloveso. Prvním významem je existovat, trvat: Die Firma besteht seit 1990. Je neodlučitelné, silné: besteht, bestand, hat bestanden.",
         "Důležité vazby: bestehen aus + dativ (skládat se z), auf + dativ bestehen (trvat na): Er besteht auf seinem Recht; s akuzativem znamená složit zkoušku: die Prüfung bestehen.",
@@ -20890,12 +20890,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "Sbírat",
+    "lv": "Dohonit • Sbírat",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "Sbírat",
+      "translation": "Dohonit • Sbírat",
       "explanation": [
         "Hlavní myšlenka: einholen znamená sbírat, získávat – informace, povolení, radu, nabídky: eine Genehmigung einholen (vyžádat si povolení). V jiném významu to je dohnat někoho nebo dohnat zameškané: den Läufer einholen, einen Rückstand einholen.",
         "Sloveso s odlučitelnou předponou: er holt … ein, holte … ein, hat … eingeholt. Předmět je v akuzativu. Význam „získat, sbírat“ je formální a používá se v úředním jazyce; význam „dohnat“ se týká pohybu nebo soutěže."
@@ -21401,7 +21401,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "Zahrnout",
+    "lv": "Zamknout • Zahrnout",
     "level": "B1"
   },
   {
@@ -24991,7 +24991,7 @@ const B1_WORDS = [
     "de": "Ertrag",
     "de_article": "der",
     "de_plural": "die Erträge",
-    "lv": "Zisk",
+    "lv": "Zisk • Výnos",
     "level": "B1"
   },
   {
@@ -25137,7 +25137,7 @@ const B1_WORDS = [
   },
   {
     "de": "extra",
-    "lv": "Speciální",
+    "lv": "Zvlášť • Navíc • Speciální",
     "level": "B1"
   },
   {
@@ -25168,7 +25168,7 @@ const B1_WORDS = [
   },
   {
     "de": "fade",
-    "lv": "Nudný",
+    "lv": "Mdlý • Nudný",
     "level": "B1"
   },
   {
@@ -33437,7 +33437,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "Navíc",
+    "lv": "K tomu • Navíc",
     "level": "B1"
   },
   {
@@ -39943,7 +39943,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "Zelí",
+    "lv": "Bylina • Zelí",
     "level": "B1"
   },
   {
@@ -50373,7 +50373,7 @@ const B1_WORDS = [
     "de": "Pastor",
     "de_article": "der",
     "de_plural": "die Pastoren",
-    "lv": "Luteránský pastor",
+    "lv": "Pastor",
     "level": "B1"
   },
   {
@@ -50406,7 +50406,7 @@ const B1_WORDS = [
     "de": "Pelz",
     "de_article": "der",
     "de_plural": "die Pelze",
-    "lv": "Kožich",
+    "lv": "Kožešina • Kožich",
     "level": "B1"
   },
   {
@@ -53625,12 +53625,12 @@ const B1_WORDS = [
   },
   {
     "de": "reißen",
-    "lv": "Prasknout",
+    "lv": "Trhat • Prasknout",
     "level": "B1",
     "study": {
       "id": "b1-reißen",
       "layout": "standardStudy",
-      "translation": "Prasknout",
+      "translation": "Trhat • Prasknout",
       "explanation": [
         "Hlavní myšlenka: reißen je silné (nepravidelné) sloveso. Bez předmětu znamená prasknout, přetrhnout se (Das Seil reißt), s předmětem trhat, rvát (Er reißt das Papier).",
         "Tvary: er reißt, riss, hat gerissen / ist gerissen. Když se něco samo přetrhne, používá se sein (Das Seil ist gerissen); když někdo trhá nebo táhne, používá se haben (Er hat ein Loch in die Hose gerissen).",
@@ -59998,7 +59998,7 @@ const B1_WORDS = [
   },
   {
     "de": "sinken",
-    "lv": "Klesat",
+    "lv": "Potápět se • Klesat",
     "level": "B1"
   },
   {
@@ -64765,7 +64765,7 @@ const B1_WORDS = [
     "de": "Tagung",
     "de_article": "die",
     "de_plural": "die Tagungen",
-    "lv": "Zasedání",
+    "lv": "Konference • Zasedání",
     "level": "B1"
   },
   {
@@ -67184,12 +67184,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "Provozovat",
+    "lv": "Hnát • Provozovat",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "Provozovat",
+      "translation": "Hnát • Provozovat",
       "explanation": [
         "Hlavní myšlenka: treiben znamená v jednom z nejčastějších významů provozovat něco, věnovat se něčemu (Sport treiben, Handel treiben, Unsinn treiben). Tvary: treibt, trieb, hat getrieben. Následuje akuzativ.",
         "Základní význam je hnát, pohánět: Der Hirte treibt die Kühe auf die Weide. Když se něco nechá unášet proudem, je treiben nepřechodné a používá se sein: Das Boot ist ans Ufer getrieben. Otázka Was treibst du? znamená Čím se zabýváš?"
@@ -67615,7 +67615,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "Kopnout",
+    "lv": "Šlápnout • Kopnout",
     "level": "B1"
   },
   {
@@ -67734,7 +67734,7 @@ const B1_WORDS = [
     "de": "Truppe",
     "de_article": "die",
     "de_plural": "die Truppen",
-    "lv": "Vojsko",
+    "lv": "Soubor • Vojsko",
     "level": "B1"
   },
   {
@@ -72222,7 +72222,7 @@ const B1_WORDS = [
   },
   {
     "de": "sich versichern",
-    "lv": "Pojistit se",
+    "lv": "Ujistit se • Pojistit se",
     "level": "B1"
   },
   {
@@ -72958,7 +72958,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "Často",
+    "lv": "Mnohonásobný • Často",
     "level": "B1"
   },
   {

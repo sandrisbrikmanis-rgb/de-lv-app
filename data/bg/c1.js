@@ -15,7 +15,7 @@ const C1_WORDS = [
     "de": "Auswirkung",
     "de_article": "die",
     "de_plural": "die Auswirkungen",
-    "lv": "въздействие • влияние",
+    "lv": "последица • въздействие • влияние",
     "level": "C1"
   },
   {
@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "средно",
+    "lv": "среден • средно",
     "level": "C1"
   },
   {
@@ -4144,7 +4144,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "прилепвам • прилепна • залепвам • залепна",
+    "lv": "нося отговорност • прилепвам • прилепна • залепвам • залепна",
     "level": "C1"
   },
   {
@@ -4929,12 +4929,12 @@ const C1_WORDS = [
   },
   {
     "de": "verabschieden",
-    "lv": "сбогувам се",
+    "lv": "сбогувам се • приемам (закон)",
     "level": "C1",
     "study": {
       "id": "c1-verabschieden",
       "layout": "standardStudy",
-      "translation": "сбогувам се",
+      "translation": "сбогувам се • приемам (закон)",
       "explanation": [
         "Накратко: sich verabschieden означава сбогувам се с някого: Ich verabschiede mich von dir. Човекът, с когото се сбогуваш, се въвежда с von + дателен падеж.",
         "Глаголът е възвратен: ich verabschiede mich, er verabschiedet sich, verabschiedete sich, hat sich verabschiedet. Без sich verabschieden може да означава изпращам някого, сбогувам се с някого (der Direktor wurde in den Ruhestand verabschiedet) или приемам закон (ein Gesetz verabschieden).",

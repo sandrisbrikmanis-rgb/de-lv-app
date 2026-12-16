@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "κατά μέσο όρο",
+    "lv": "μέσος • κατά μέσο όρο",
     "level": "C1"
   },
   {
@@ -4142,7 +4142,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "κολλώ • είμαι κολλημένος",
+    "lv": "ευθύνομαι • κολλώ • είμαι κολλημένος",
     "level": "C1"
   },
   {
@@ -4842,7 +4842,7 @@ const C1_WORDS = [
   },
   {
     "de": "synchronisieren",
-    "lv": "μεταγλωττίζω",
+    "lv": "συγχρονίζω • μεταγλωττίζω",
     "level": "C1"
   },
   {
@@ -4927,12 +4927,12 @@ const C1_WORDS = [
   },
   {
     "de": "verabschieden",
-    "lv": "αποχαιρετώ",
+    "lv": "αποχαιρετώ • ψηφίζω (νόμο)",
     "level": "C1",
     "study": {
       "id": "c1-verabschieden",
       "layout": "standardStudy",
-      "translation": "αποχαιρετώ",
+      "translation": "αποχαιρετώ • ψηφίζω (νόμο)",
       "explanation": [
         "Βασική ιδέα: το sich verabschieden σημαίνει αποχαιρετώ κάποιον: Ich verabschiede mich von dir. Το πρόσωπο που αποχαιρετάς ακολουθεί με von + δοτική.",
         "Αυτοπαθές ρήμα: ich verabschiede mich, er verabschiedet sich, verabschiedete sich, hat sich verabschiedet. Χωρίς sich, το verabschieden μπορεί να σημαίνει ξεπροβοδίζω, αποχαιρετώ επίσημα κάποιον (der Direktor wurde in den Ruhestand verabschiedet) ή ψηφίζω νόμο (ein Gesetz verabschieden).",

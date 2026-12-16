@@ -20883,12 +20883,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "hankima",
+    "lv": "järele jõudma • hankima",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "hankima",
+      "translation": "järele jõudma • hankima",
       "explanation": [
         "Põhimõte: einholen tähendab hankima, küsima ja saama – teavet, luba, nõu, pakkumist: eine Genehmigung einholen. Teises tähenduses tähendab see kellelegi järele jõudma või mahajäämust tasa tegema: den Läufer einholen, einen Rückstand einholen.",
         "Eraldatava eesliitega tegusõna: er holt … ein, holte … ein, hat … eingeholt. Sihitis on akusatiivis. Hankimise tähendus on ametlik ja sobib ametlikku keelde; järelejõudmise tähendus puudutab liikumist või võistlust."
@@ -21398,7 +21398,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "hõlmama",
+    "lv": "lukustama • hõlmama",
     "level": "B1"
   },
   {
@@ -25178,7 +25178,7 @@ const B1_WORDS = [
   },
   {
     "de": "fade",
-    "lv": "igav",
+    "lv": "maitsetu • igav",
     "level": "B1"
   },
   {
@@ -49514,7 +49514,7 @@ const B1_WORDS = [
   },
   {
     "de": "öde",
-    "lv": "tühi",
+    "lv": "mahajäetud • tühi",
     "level": "B1"
   },
   {
@@ -67191,12 +67191,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "tegelema",
+    "lv": "ajama • tegelema",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "tegelema",
+      "translation": "ajama • tegelema",
       "explanation": [
         "Põhimõte: treiben tähendab ühes sagedasemas tähenduses millegagi tegelema (Sport treiben, Handel treiben, Unsinn treiben). Vormid: treibt, trieb, hat getrieben. Sellele järgneb akusatiiv.",
         "Põhitähendus on ajama, taga ajama: Der Hirte treibt die Kühe auf die Weide. Kui miski triivib vooluga kaasa, on treiben sihitu ja kasutatakse sein: Das Boot ist ans Ufer getrieben. Väljend Was treibst du? tähendab „Millega sa tegeled?“."
@@ -71006,12 +71006,12 @@ const B1_WORDS = [
   },
   {
     "de": "verfolgen",
-    "lv": "jälgima",
+    "lv": "jälitama • jälgima",
     "level": "B1",
     "study": {
       "id": "b1-verfolgen",
       "layout": "standardStudy",
-      "translation": "jälgima",
+      "translation": "jälitama • jälgima",
       "explanation": [
         "Põhimõte: verfolgen tähendab kellelegi või millelegi järgnema, jälitama, taga ajama, aga ka sündmusi ja eesmärke jälgima. Vormid: verfolgt, verfolgte, hat verfolgt. Tegusõnale järgneb akusatiiv: Die Polizei verfolgt den Dieb.",
         "Ülekantud tähenduses: die Nachrichten verfolgen (uudiseid jälgima), ein Ziel verfolgen (eesmärgi poole püüdlema), politisch verfolgt werden (poliitiliselt taga kiusatud olema). Tegusõna folgen datiiviga tähendab lihtsalt järgnema: Ich folge dir."
@@ -72984,7 +72984,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "sageli",
+    "lv": "mitmekordne • sageli",
     "level": "B1"
   },
   {

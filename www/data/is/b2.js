@@ -15925,7 +15925,7 @@ const B2_WORDS = [
   },
   {
     "de": "herangehen",
-    "lv": "hefjast handa • takast á við",
+    "lv": "nálgast • hefjast handa • takast á við",
     "level": "B2"
   },
   {
@@ -23809,7 +23809,7 @@ const B2_WORDS = [
   },
   {
     "de": "unberechenbar",
-    "lv": "óútreiknanlegur",
+    "lv": "ófyrirsjáanlegur • óútreiknanlegur",
     "level": "B2"
   },
   {

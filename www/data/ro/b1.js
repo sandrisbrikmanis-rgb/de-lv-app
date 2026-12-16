@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "a exista",
+    "lv": "a promova (un examen) • a exista",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "a exista",
+      "translation": "a promova (un examen) • a exista",
       "explanation": [
         "Ideea principală: bestehen este un verb cu mai multe sensuri. Primul sens este a exista, a dăinui: Die Firma besteht seit 1990. Neseparabil; verb tare: besteht, bestand, hat bestanden.",
         "Construcții importante: bestehen aus + dativ (a consta din), auf + dativ bestehen (a insista asupra): Er besteht auf seinem Recht; cu acuzativ — a promova un examen: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "a strânge • a culege",
+    "lv": "a ajunge din urmă • a strânge • a culege",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "a strânge • a culege",
+      "translation": "a ajunge din urmă • a strânge • a culege",
       "explanation": [
         "Ideea principală: einholen înseamnă a strânge, a obține – informații, o aprobare, un sfat, oferte: eine Genehmigung einholen. Într-un alt sens înseamnă a ajunge pe cineva din urmă sau a recupera o întârziere: den Läufer einholen, einen Rückstand einholen.",
         "Este un verb cu prefix separabil: er holt … ein, holte … ein, hat … eingeholt. Complementul este la acuzativ. Sensul de obținere este formal și se folosește în limbajul oficial; sensul de ajungere din urmă se referă la mișcare sau la competiție."
@@ -33432,7 +33432,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "în plus • pe lângă aceasta",
+    "lv": "pentru aceasta • în plus • pe lângă aceasta",
     "level": "B1"
   },
   {
@@ -39934,7 +39934,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "varză",
+    "lv": "plantă aromatică • varză",
     "level": "B1"
   },
   {

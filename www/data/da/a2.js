@@ -41169,7 +41169,7 @@ const A2_WORDS = [
     "de": "Tanne",
     "de_article": "die",
     "de_plural": "die Tannen",
-    "lv": "Grantræ",
+    "lv": "Ædelgran • Grantræ",
     "level": "A2"
   },
   {

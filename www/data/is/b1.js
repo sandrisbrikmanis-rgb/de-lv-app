@@ -10367,12 +10367,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "vera til",
+    "lv": "standast (próf) • vera til",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "vera til",
+      "translation": "standast (próf) • vera til",
       "explanation": [
         "Aðalatriðið: bestehen er margræð sögn. Fyrsta merkingin er að vera til, standa: Die Firma besteht seit 1990. Ekki aðskiljanleg; sterk beyging: besteht, bestand, hat bestanden.",
         "Mikilvæg sambönd: bestehen aus + þágufall (samanstanda af), auf + þágufall bestehen (krefjast, standa fast á): Er besteht auf seinem Recht; með þolfalli – að standast próf: die Prüfung bestehen.",
@@ -39925,7 +39925,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "kál",
+    "lv": "jurt • kál",
     "level": "B1"
   },
   {
@@ -67140,12 +67140,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "stunda",
+    "lv": "reka • stunda",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "stunda",
+      "translation": "reka • stunda",
       "explanation": [
         "Aðalatriðið: treiben merkir í einni algengustu merkingu sinni að stunda eitthvað (Sport treiben, Handel treiben, Unsinn treiben). Myndir: treibt, trieb, hat getrieben. Á eftir kemur þolfall.",
         "Grunnmerkingin er að reka áfram: Der Hirte treibt die Kühe auf die Weide. Þegar eitthvað rekur með straumnum er treiben áhrifslaust og tekur sein: Das Boot ist ans Ufer getrieben – líkt og íslenska sögnin reka (bátinn rak á land). Orðasambandið Was treibst du? merkir Hvað ertu að bralla?"
@@ -67570,7 +67570,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "sparka",
+    "lv": "stíga • sparka",
     "level": "B1"
   },
   {

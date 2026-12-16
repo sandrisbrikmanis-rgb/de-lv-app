@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "létezik • fennáll",
+    "lv": "átmegy (a vizsgán) • létezik • fennáll",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "létezik • fennáll",
+      "translation": "átmegy (a vizsgán) • létezik • fennáll",
       "explanation": [
         "Lényeg: a bestehen többjelentésű ige. Első jelentése: létezik, fennáll: Die Firma besteht seit 1990. Nem elváló igekötős, erős ige: besteht, bestand, hat bestanden.",
         "Fontos szerkezetek: bestehen aus + Dativ (részes eset) – áll valamiből; auf + Dativ bestehen – ragaszkodik valamihez: Er besteht auf seinem Recht; Akkusativval (tárgyeset) jelentése vizsgát letesz: die Prüfung bestehen.",
@@ -39923,7 +39923,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "káposzta",
+    "lv": "fűszernövény • káposzta",
     "level": "B1"
   },
   {
@@ -72188,7 +72188,7 @@ const B1_WORDS = [
   },
   {
     "de": "sich versichern",
-    "lv": "biztosítást köt",
+    "lv": "meggyőződik • biztosítást köt",
     "level": "B1"
   },
   {

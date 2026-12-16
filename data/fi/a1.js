@@ -1127,7 +1127,7 @@ const A1_WORDS = [
   },
   {
     "de": "achten",
-    "lv": "huomioida • noudattaa",
+    "lv": "kunnioittaa • huomioida • noudattaa",
     "level": "A1"
   },
   {

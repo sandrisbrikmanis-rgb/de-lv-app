@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "obstajati",
+    "lv": "opraviti (izpit) • obstajati",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "obstajati",
+      "translation": "opraviti (izpit) • obstajati",
       "explanation": [
         "Glavna misel: bestehen je večpomenski glagol. Prvi pomen je obstajati, biti: Die Firma besteht seit 1990. Je neločljiv in ima krepko spregatev: besteht, bestand, hat bestanden.",
         "Pomembne zveze: bestehen aus + dativ (biti sestavljen iz), auf + dativ bestehen (vztrajati pri): Er besteht auf seinem Recht; z akuzativom — opraviti izpit: die Prüfung bestehen.",
@@ -39934,7 +39934,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "zelje",
+    "lv": "zelišče • zelje",
     "level": "B1"
   },
   {

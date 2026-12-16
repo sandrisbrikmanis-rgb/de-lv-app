@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "var olmak • bulunmak",
+    "lv": "(sınavı) geçmek • var olmak • bulunmak",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "var olmak • bulunmak",
+      "translation": "(sınavı) geçmek • var olmak • bulunmak",
       "explanation": [
         "bestehen çok anlamlı bir fiildir. İlk anlamı var olmak, mevcut olmaktır: Die Firma besteht seit 1990. Ayrılamaz; güçlü çekimlidir: besteht, bestand, hat bestanden.",
         "Önemli yapılar: bestehen aus + Dativ (bir şeyden oluşmak), auf + Dativ bestehen (bir şeyde ısrar etmek): Er besteht auf seinem Recht; Akkusativ ile sınavı geçmek anlamına gelir: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "toplamak • edinmek",
+    "lv": "yetişmek • toplamak • edinmek",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "toplamak • edinmek",
+      "translation": "yetişmek • toplamak • edinmek",
       "explanation": [
         "Temel anlam: einholen; bilgi, izin, tavsiye ya da teklif toplamak, edinmek demektir: eine Genehmigung einholen. Diğer anlamı birine yetişmek ya da kaybedileni telafi etmektir: den Läufer einholen, einen Rückstand einholen.",
         "Ayrılabilen fiil: er holt … ein, holte … ein, hat … eingeholt. Nesne Akkusativ'dedir. Toplama anlamı resmîdir ve resmî dilde kullanılır; yetişme anlamı ise hareket ya da yarışmayla ilgilidir."
@@ -67161,12 +67161,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "uğraşmak • yapmak",
+    "lv": "sürmek • uğraşmak • yapmak",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "uğraşmak • yapmak",
+      "translation": "sürmek • uğraşmak • yapmak",
       "explanation": [
         "treiben fiilinin en sık anlamlarından biri bir şeyle uğraşmaktır (Sport treiben, Handel treiben, Unsinn treiben). Çekimi: treibt, trieb, hat getrieben. Ardından belirtme hâli (Akkusativ) gelir.",
         "Temel anlamı sürmek, önüne katıp götürmektir: Der Hirte treibt die Kühe auf die Weide. Bir şey akıntıyla sürükleniyorsa treiben geçişsizdir ve sein kullanılır: Das Boot ist ans Ufer getrieben. Was treibst du? sorusu „Nelerle uğraşıyorsun?” demektir."
@@ -72938,7 +72938,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "sık sık • çoğu zaman",
+    "lv": "birçok kez • sık sık • çoğu zaman",
     "level": "B1"
   },
   {

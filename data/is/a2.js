@@ -25562,12 +25562,12 @@ const A2_WORDS = [
     "de": "Keyboard",
     "de_article": "das",
     "de_plural": "die Keyboards",
-    "lv": "lyklaborð",
+    "lv": "hljómborð • lyklaborð",
     "level": "A2",
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "lyklaborð",
+      "translation": "hljómborð • lyklaborð",
       "explanation": [
         "Aðalatriðið: das Keyboard er tökuorð. Á þýsku merkir það oftast hljómborð, rafrænt hljóðfæri líkt píanói, en stundum líka lyklaborð tölvu (vegna enskra áhrifa).",
         "Fleirtalan er die Keyboards. Orðið er hvorugkyns. Tónlistarmaður spilar á Keyboard: Er spielt Keyboard.",

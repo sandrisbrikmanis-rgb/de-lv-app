@@ -5818,12 +5818,12 @@ const B1_WORDS = [
     "de": "Aussicht",
     "de_article": "die",
     "de_plural": "die Aussichten",
-    "lv": "προοπτική • πιθανότητες",
+    "lv": "θέα • προοπτική • πιθανότητες",
     "level": "B1",
     "study": {
       "id": "b1-aussicht",
       "layout": "standardStudy",
-      "translation": "προοπτική • πιθανότητες",
+      "translation": "θέα • προοπτική • πιθανότητες",
       "explanation": [
         "Βασική ιδέα: το die Aussicht (συχνά στον πληθυντικό die Aussichten) σημαίνει πιθανότητες ή προοπτική — αυτό που μπορεί κανείς να περιμένει στο μέλλον. Στον ενικό το die Aussicht συχνά σημαίνει επίσης θέα από το παράθυρο ή το μπαλκόνι: eine schöne Aussicht.",
         "Σε αυτή τη σημασία χρησιμοποιείται auf + αιτιατική: die Aussicht auf Erfolg (πιθανότητες επιτυχίας), die Aussicht auf einen Job. Εκφράσεις: gute Aussichten haben, etwas in Aussicht stellen (υπόσχομαι κάτι), in Aussicht haben (έχω προοπτική για κάτι).",
@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "υπάρχω",
+    "lv": "περνώ (εξετάσεις) • υπάρχω",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "υπάρχω",
+      "translation": "περνώ (εξετάσεις) • υπάρχω",
       "explanation": [
         "Βασική ιδέα: το bestehen είναι πολύσημο ρήμα. Η πρώτη σημασία είναι υπάρχω: Die Firma besteht seit 1990. Μη χωριζόμενο· ισχυρό ρήμα: besteht, bestand, hat bestanden.",
         "Σημαντικοί συνδυασμοί: bestehen aus + δοτική (αποτελούμαι από), auf + δοτική bestehen (επιμένω σε κάτι): Er besteht auf seinem Recht· με αιτιατική — περνάω μια εξέταση: die Prüfung bestehen.",
@@ -20870,12 +20870,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "συλλέγω • συγκεντρώνω",
+    "lv": "προφταίνω • συλλέγω • συγκεντρώνω",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "συλλέγω • συγκεντρώνω",
+      "translation": "προφταίνω • συλλέγω • συγκεντρώνω",
       "explanation": [
         "Βασική ιδέα: einholen σημαίνει «συλλέγω, εξασφαλίζω» – πληροφορίες, άδεια, συμβουλή, προσφορά: eine Genehmigung einholen. Με άλλη σημασία σημαίνει «προλαβαίνω, φτάνω» κάποιον ή «καλύπτω» κάτι που έχει μείνει πίσω: den Läufer einholen, einen Rückstand einholen.",
         "Χωριζόμενο ρήμα: er holt … ein, holte … ein, hat … eingeholt. Το αντικείμενο είναι σε αιτιατική. Η σημασία «συλλέγω» είναι επίσημη και ταιριάζει στην υπηρεσιακή γλώσσα· η σημασία «φτάνω» αφορά κίνηση ή αγώνα."
@@ -21383,7 +21383,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "συμπεριλαμβάνω",
+    "lv": "κλειδώνω • συμπεριλαμβάνω",
     "level": "B1"
   },
   {
@@ -33431,7 +33431,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "επιπλέον",
+    "lv": "γι’ αυτό • επιπλέον",
     "level": "B1"
   },
   {
@@ -39933,7 +39933,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "λάχανο",
+    "lv": "βότανο • λάχανο",
     "level": "B1"
   },
   {
@@ -50366,7 +50366,7 @@ const B1_WORDS = [
     "de": "Pastor",
     "de_article": "der",
     "de_plural": "die Pastoren",
-    "lv": "λουθηρανός πάστορας",
+    "lv": "πάστορας",
     "level": "B1"
   },
   {
@@ -53611,12 +53611,12 @@ const B1_WORDS = [
   },
   {
     "de": "reißen",
-    "lv": "σκίζομαι • σπάω",
+    "lv": "σκίζω • σκίζομαι • σπάω",
     "level": "B1",
     "study": {
       "id": "b1-reißen",
       "layout": "standardStudy",
-      "translation": "σκίζομαι • σπάω",
+      "translation": "σκίζω • σκίζομαι • σπάω",
       "explanation": [
         "Βασική ιδέα: το reißen είναι ισχυρό ρήμα. Χωρίς αντικείμενο σημαίνει σκίζομαι, κόβομαι, σπάω (Das Seil reißt), ενώ με αντικείμενο – σκίζω, τραβώ απότομα (Er reißt das Papier).",
         "Τύποι: er reißt, riss, hat gerissen / ist gerissen. Όταν κάτι σπάει από μόνο του, χρησιμοποιείται το sein (Das Seil ist gerissen)· όταν κάποιος σκίζει ή τραβά, χρησιμοποιείται το haben (Er hat ein Loch in die Hose gerissen).",
@@ -67160,12 +67160,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "ασχολούμαι • ασκώ",
+    "lv": "σπρώχνω • ασχολούμαι • ασκώ",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "ασχολούμαι • ασκώ",
+      "translation": "σπρώχνω • ασχολούμαι • ασκώ",
       "explanation": [
         "Βασική ιδέα: το treiben σε μία από τις πιο συχνές σημασίες του σημαίνει ασχολούμαι με κάτι (Sport treiben, Handel treiben, Unsinn treiben). Τύποι: treibt, trieb, hat getrieben. Μετά από αυτό ακολουθεί αιτιατική.",
         "Η βασική σημασία είναι οδηγώ, σπρώχνω μπροστά μου (π.χ. ζώα): Der Hirte treibt die Kühe auf die Weide. Όταν κάτι παρασύρεται από το ρεύμα, το treiben είναι αμετάβατο και χρησιμοποιείται το sein: Das Boot ist ans Ufer getrieben. Η έκφραση Was treibst du? σημαίνει «Με τι ασχολείσαι;»."
@@ -72937,7 +72937,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "συχνά • πολλές φορές",
+    "lv": "πολλαπλός • συχνά • πολλές φορές",
     "level": "B1"
   },
   {

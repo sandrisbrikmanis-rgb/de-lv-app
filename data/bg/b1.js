@@ -5818,12 +5818,12 @@ const B1_WORDS = [
     "de": "Aussicht",
     "de_article": "die",
     "de_plural": "die Aussichten",
-    "lv": "перспектива • шанс",
+    "lv": "изглед • перспектива • шанс",
     "level": "B1",
     "study": {
       "id": "b1-aussicht",
       "layout": "standardStudy",
-      "translation": "перспектива • шанс",
+      "translation": "изглед • перспектива • шанс",
       "explanation": [
         "Накратко: die Aussicht (често в множествено число die Aussichten) означава шансове или перспектива – това, което може да се очаква в бъдеще. В единствено число die Aussicht често означава и гледка от прозорец или балкон: eine schöne Aussicht.",
         "В значението „шанс“ се използва auf + винителен падеж: die Aussicht auf Erfolg (шанс за успех), die Aussicht auf einen Job. Изрази: gute Aussichten haben, etwas in Aussicht stellen (обещавам нещо), in Aussicht haben (имам изгледи за нещо).",
@@ -6165,7 +6165,7 @@ const B1_WORDS = [
   },
   {
     "de": "aussprechen",
-    "lv": "изразявам • изразя",
+    "lv": "произнасям • произнеса • изразявам • изразя",
     "level": "B1"
   },
   {
@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "съществувам",
+    "lv": "издържам (изпит) • съществувам",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "съществувам",
+      "translation": "издържам (изпит) • съществувам",
       "explanation": [
         "Накратко: глаголът bestehen има много значения. Първото значение е „съществувам“: Die Firma besteht seit 1990. Неразделим е; силно спрежение: besteht, bestand, hat bestanden.",
         "Важни съчетания: bestehen aus + дателен падеж (състоя се от), auf + дателен падеж bestehen (настоявам за): Er besteht auf seinem Recht; с винителен падеж — издържам изпит: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "събирам • събера",
+    "lv": "настигам • настигна • събирам • събера",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "събирам • събера",
+      "translation": "настигам • настигна • събирам • събера",
       "explanation": [
         "Накратко: einholen означава събирам, набавям – информация, разрешение, съвет, оферта: eine Genehmigung einholen. В друго значение означава настигам някого или наваксвам изоставане: den Läufer einholen, einen Rückstand einholen.",
         "Глаголът е с отделяема представка: er holt … ein, holte … ein, hat … eingeholt. Допълнението е във винителен падеж. Значението „събирам, набавям“ е официално и се използва в официалния език; значението „настигам“ се отнася до движение или състезание."
@@ -21384,7 +21384,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "включвам • включа",
+    "lv": "заключвам • заключа • включвам • включа",
     "level": "B1"
   },
   {
@@ -25122,7 +25122,7 @@ const B1_WORDS = [
   },
   {
     "de": "extra",
-    "lv": "специален",
+    "lv": "отделно • допълнително • специален",
     "level": "B1"
   },
   {
@@ -25153,7 +25153,7 @@ const B1_WORDS = [
   },
   {
     "de": "fade",
-    "lv": "скучен",
+    "lv": "безвкусен • скучен",
     "level": "B1"
   },
   {
@@ -33432,7 +33432,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "освен това",
+    "lv": "за това • освен това",
     "level": "B1"
   },
   {
@@ -35802,7 +35802,7 @@ const B1_WORDS = [
   },
   {
     "de": "inständig",
-    "lv": "настойчив • упорит",
+    "lv": "умолителен • настойчив • упорит",
     "level": "B1"
   },
   {
@@ -39934,7 +39934,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "зеле",
+    "lv": "билка • зеле",
     "level": "B1"
   },
   {
@@ -53612,12 +53612,12 @@ const B1_WORDS = [
   },
   {
     "de": "reißen",
-    "lv": "скъсвам се • скъсам се",
+    "lv": "късам • скъсам • скъсвам се • скъсам се",
     "level": "B1",
     "study": {
       "id": "b1-reißen",
       "layout": "standardStudy",
-      "translation": "скъсвам се • скъсам се",
+      "translation": "късам • скъсам • скъсвам се • скъсам се",
       "explanation": [
         "Накратко: reißen спада към силните глаголи. Без допълнение означава късам се, скъсвам се (Das Seil reißt), а с допълнение – късам, дърпам рязко (Er reißt das Papier).",
         "Форми: er reißt, riss, hat gerissen / ist gerissen. Когато нещо само се скъса, се използва sein (Das Seil ist gerissen); когато някой къса или дърпа – haben (Er hat ein Loch in die Hose gerissen).",
@@ -64743,7 +64743,7 @@ const B1_WORDS = [
     "de": "Tagung",
     "de_article": "die",
     "de_plural": "die Tagungen",
-    "lv": "заседание",
+    "lv": "конференция • заседание",
     "level": "B1"
   },
   {
@@ -67161,12 +67161,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "занимавам се (с)",
+    "lv": "гоня • занимавам се (с)",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "занимавам се (с)",
+      "translation": "гоня • занимавам се (с)",
       "explanation": [
         "Накратко: едно от най-честите значения на treiben е занимавам се с нещо (Sport treiben, Handel treiben, Unsinn treiben). Форми: treibt, trieb, hat getrieben. След него следва винителен падеж.",
         "Основното значение е карам, гоня: Der Hirte treibt die Kühe auf die Weide. Когато нещо се носи по течението, treiben е непреходен и се използва sein: Das Boot ist ans Ufer getrieben. Изразът Was treibst du? означава „С какво се занимаваш?“."
@@ -67591,7 +67591,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "ритам • ритна",
+    "lv": "стъпвам • стъпя • ритам • ритна",
     "level": "B1"
   },
   {
@@ -72203,7 +72203,7 @@ const B1_WORDS = [
   },
   {
     "de": "sich versichern",
-    "lv": "застраховам се",
+    "lv": "уверявам се • уверя се • застраховам се",
     "level": "B1"
   },
   {

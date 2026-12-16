@@ -24580,12 +24580,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "urdhëroj • caktoj",
+    "lv": "urdhëroj • caktoj • kam në dispozicion",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "urdhëroj • caktoj",
+      "translation": "urdhëroj • caktoj • kam në dispozicion",
       "explanation": [
         "Ideja kryesore: verfügen në këtë kuptim është folje zyrtare: të caktosh, të urdhërosh ose të ngarkosh dikë me vendim të një autoriteti ose të një institucioni (eine Maßnahme verfügen). Kryefjala zakonisht është një institucion, një drejtor, një gjykatë ose një sundimtar.",
         "Parashtesë e pandashme ver-: verfügt, verfügte, hat verfügt. Pas saj mund të vijë rasa kallëzore (eine Ausgangssperre verfügen) ose një fjali me dass.",
@@ -25014,7 +25014,7 @@ const B2_WORDS = [
   },
   {
     "de": "verrechnen",
-    "lv": "llogarit",
+    "lv": "shlyej",
     "level": "B2"
   },
   {

@@ -10367,12 +10367,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "postojati",
+    "lv": "položiti (ispit) • postojati",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "postojati",
+      "translation": "položiti (ispit) • postojati",
       "explanation": [
         "Glavna misao: bestehen je glagol s više značenja. Prvo je postojati: Die Firma besteht seit 1990. Neodvojiv je; jaki glagol: besteht, bestand, hat bestanden.",
         "Važne konstrukcije: bestehen aus + dativ (sastojati se od), auf + dativ bestehen (inzistirati na): Er besteht auf seinem Recht; s akuzativom — položiti ispit: die Prüfung bestehen.",
@@ -39925,7 +39925,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "kupus",
+    "lv": "ljekovita biljka • kupus",
     "level": "B1"
   },
   {

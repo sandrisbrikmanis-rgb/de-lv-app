@@ -11063,7 +11063,7 @@ const B2_WORDS = [
     "de": "Erreger",
     "de_article": "der",
     "de_plural": "die Erreger",
-    "lv": "povzročitelj bolezni • virus",
+    "lv": "povzročitelj bolezni",
     "level": "B2"
   },
   {
@@ -24580,12 +24580,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "odrediti • ukazati",
+    "lv": "odrediti • ukazati • razpolagati",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "odrediti • ukazati",
+      "translation": "odrediti • ukazati • razpolagati",
       "explanation": [
         "Glavna misel: verfügen je v tem pomenu uraden glagol: z odločitvijo oblasti ali ustanove odrediti, ukazati ali določiti (eine Maßnahme verfügen). Osebek je navadno ustanova, direktor, sodišče ali vladar.",
         "Neločljiva predpona ver-: verfügt, verfügte, hat verfügt. Za njim lahko sledi akuzativ (eine Ausgangssperre verfügen) ali stavek z dass.",

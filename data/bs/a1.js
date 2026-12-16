@@ -1126,7 +1126,7 @@ const A1_WORDS = [
   },
   {
     "de": "achten",
-    "lv": "paziti",
+    "lv": "poštovati • paziti",
     "level": "A1"
   },
   {
@@ -23641,12 +23641,12 @@ const A1_WORDS = [
   },
   {
     "de": "sie",
-    "lv": "oni",
+    "lv": "ona • oni",
     "level": "A1",
     "study": {
       "id": "a1-sie-study",
       "layout": "standardStudy",
-      "translation": "oni",
+      "translation": "ona • oni",
       "explanation": [
         "Glavna ideja: sie je lična zamjenica 3. lica. U jednini znači ona (sie ist), a u množini oni, one ili ona (sie sind). Nastavak glagola pokazuje šta je mišljeno: sie kommt (ona) i sie kommen (oni).",
         "Padeži: akuzativ sie (ich sehe sie), dativ u jednini ihr, u množini ihnen. Ako se govori o stvari koja je u njemačkom ženskog roda, i ona se zamjenjuje sa sie: die Tasche – sie.",

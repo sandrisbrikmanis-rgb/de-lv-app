@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "eksistere • finnast",
+    "lv": "bestå (eksamen) • eksistere • finnast",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "eksistere • finnast",
+      "translation": "bestå (eksamen) • eksistere • finnast",
       "explanation": [
         "Hovudtanke: bestehen er eit verb med mange tydingar. Den første er å bestå, eksistere, finnast: Die Firma besteht seit 1990. Ikkje-skiljeleg; sterkt bøygd: besteht, bestand, hat bestanden.",
         "Viktige samband: bestehen aus + dativ (bestå av), auf + dativ bestehen (insistere på): Er besteht auf seinem Recht; med akkusativ – bestå ein eksamen: die Prüfung bestehen.",

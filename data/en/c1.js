@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "On average",
+    "lv": "Average • On average",
     "level": "C1"
   },
   {
@@ -4138,7 +4138,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "Stick • To be stuck",
+    "lv": "To be liable • To stick",
     "level": "C1"
   },
   {

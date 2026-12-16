@@ -4143,7 +4143,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "kleven • hechten",
+    "lv": "aansprakelijk zijn • kleven • hechten",
     "level": "C1"
   },
   {

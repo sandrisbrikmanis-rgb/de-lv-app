@@ -39928,7 +39928,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "kool",
+    "lv": "kruid • kool",
     "level": "B1"
   },
   {

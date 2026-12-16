@@ -4144,7 +4144,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "yapışmak • yapışık kalmak",
+    "lv": "sorumlu olmak • yapışmak • yapışık kalmak",
     "level": "C1"
   },
   {

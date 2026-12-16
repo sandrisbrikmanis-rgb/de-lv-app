@@ -6162,7 +6162,7 @@ const B1_WORDS = [
   },
   {
     "de": "aussprechen",
-    "lv": "expresar",
+    "lv": "pronunciar • expresar",
     "level": "B1"
   },
   {
@@ -10367,12 +10367,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "existir",
+    "lv": "aprobar (un examen) • existir",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "existir",
+      "translation": "aprobar (un examen) • existir",
       "explanation": [
         "Idea principal: bestehen es un verbo con muchos significados. El primero es existir, mantenerse: Die Firma besteht seit 1990. Es inseparable y fuerte: besteht, bestand, hat bestanden.",
         "Combinaciones importantes: bestehen aus + dativo (constar de, estar compuesto de), auf + dativo bestehen (insistir en): Er besteht auf seinem Recht; con acusativo, aprobar un examen: die Prüfung bestehen.",
@@ -21392,7 +21392,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "incluir",
+    "lv": "encerrar • incluir",
     "level": "B1"
   },
   {
@@ -24995,7 +24995,7 @@ const B1_WORDS = [
     "de": "Ertrag",
     "de_article": "der",
     "de_plural": "die Erträge",
-    "lv": "ganancia",
+    "lv": "ganancia • rendimiento",
     "level": "B1"
   },
   {
@@ -25141,7 +25141,7 @@ const B1_WORDS = [
   },
   {
     "de": "extra",
-    "lv": "especial",
+    "lv": "aparte • especial",
     "level": "B1"
   },
   {
@@ -33451,7 +33451,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "además",
+    "lv": "para ello • además",
     "level": "B1"
   },
   {
@@ -39958,7 +39958,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "repollo",
+    "lv": "hierba • repollo",
     "level": "B1"
   },
   {
@@ -67578,7 +67578,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "patear",
+    "lv": "pisar • patear",
     "level": "B1"
   },
   {
@@ -70948,12 +70948,12 @@ const B1_WORDS = [
   },
   {
     "de": "verfolgen",
-    "lv": "seguir",
+    "lv": "perseguir • seguir",
     "level": "B1",
     "study": {
       "id": "b1-verfolgen",
       "layout": "standardStudy",
-      "translation": "seguir",
+      "translation": "perseguir • seguir",
       "explanation": [
         "Idea principal: verfolgen significa seguir a alguien o algo, perseguir, pero también seguir de cerca los acontecimientos y perseguir objetivos. Formas: verfolgt, verfolgte, hat verfolgt. Lleva complemento en acusativo: Die Polizei verfolgt den Dieb.",
         "En sentido figurado: die Nachrichten verfolgen (seguir las noticias), ein Ziel verfolgen (perseguir un objetivo), politisch verfolgt werden (sufrir persecución política). El verbo folgen con dativo significa simplemente ir detrás: Ich folge dir."
@@ -72926,7 +72926,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "a menudo",
+    "lv": "múltiple • a menudo",
     "level": "B1"
   },
   {

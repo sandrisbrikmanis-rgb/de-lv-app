@@ -4144,7 +4144,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "przylegać • przywierać",
+    "lv": "odpowiadać (za) • przylegać • przywierać",
     "level": "C1"
   },
   {
@@ -4844,7 +4844,7 @@ const C1_WORDS = [
   },
   {
     "de": "synchronisieren",
-    "lv": "dubbingować",
+    "lv": "synchronizować • dubbingować",
     "level": "C1"
   },
   {
@@ -4929,12 +4929,12 @@ const C1_WORDS = [
   },
   {
     "de": "verabschieden",
-    "lv": "żegnać",
+    "lv": "żegnać • uchwalić (ustawę)",
     "level": "C1",
     "study": {
       "id": "c1-verabschieden",
       "layout": "standardStudy",
-      "translation": "żegnać",
+      "translation": "żegnać • uchwalić (ustawę)",
       "explanation": [
         "Główna myśl: sich verabschieden znaczy pożegnać się z kimś: Ich verabschiede mich von dir. Osobę, z którą się żegnamy, wprowadza von + celownik.",
         "Czasownik zwrotny: ich verabschiede mich, er verabschiedet sich, verabschiedete sich, hat sich verabschiedet. Bez sich verabschieden może znaczyć uroczyście kogoś pożegnać, odprowadzić (der Direktor wurde in den Ruhestand verabschiedet) lub uchwalić ustawę (ein Gesetz verabschieden).",

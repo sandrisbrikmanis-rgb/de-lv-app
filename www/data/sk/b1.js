@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "existovať • trvať",
+    "lv": "obstáť (na skúške) • existovať • trvať",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "existovať • trvať",
+      "translation": "obstáť (na skúške) • existovať • trvať",
       "explanation": [
         "Hlavná myšlienka: bestehen je viacvýznamové sloveso. Prvý význam je existovať, jestvovať: Die Firma besteht seit 1990. Je neodlučiteľné a silné: besteht, bestand, hat bestanden.",
         "Dôležité spojenia: bestehen aus + datív (skladať sa z), auf + datív bestehen (trvať na): Er besteht auf seinem Recht; s akuzatívom — urobiť skúšku: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "získať • zaobstarať",
+    "lv": "dohoniť • získať • zaobstarať",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "získať • zaobstarať",
+      "translation": "dohoniť • získať • zaobstarať",
       "explanation": [
         "Hlavná myšlienka: einholen znamená získať, zaobstarať si – informácie, povolenie, radu, ponuku: eine Genehmigung einholen. V inom význame znamená dobehnúť niekoho alebo dohnať zameškané: den Läufer einholen, einen Rückstand einholen.",
         "Odlučiteľné sloveso: er holt … ein, holte … ein, hat … eingeholt. Predmet je v akuzatíve. Význam získavania je formálny a používa sa v úradnom jazyku; význam dobiehania sa týka pohybu alebo súťaže."
@@ -67161,12 +67161,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "zaoberať sa • venovať sa",
+    "lv": "hnať • zaoberať sa • venovať sa",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "zaoberať sa • venovať sa",
+      "translation": "hnať • zaoberať sa • venovať sa",
       "explanation": [
         "Hlavná myšlienka: treiben v jednom z najčastejších významov znamená venovať sa niečomu, zaoberať sa niečím (Sport treiben, Handel treiben, Unsinn treiben). Tvary: treibt, trieb, hat getrieben. Po ňom nasleduje akuzatív.",
         "Základný význam je hnať, poháňať: Der Hirte treibt die Kühe auf die Weide. Keď niečo pláva s prúdom, treiben je neprechodné a používa sa sein: Das Boot ist ans Ufer getrieben. Výraz Was treibst du? znamená Čo robíš? alebo Čomu sa venuješ?"
@@ -67591,7 +67591,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "kopnúť",
+    "lv": "stúpiť • kopnúť",
     "level": "B1"
   },
   {
@@ -72203,7 +72203,7 @@ const B1_WORDS = [
   },
   {
     "de": "sich versichern",
-    "lv": "poistiť sa",
+    "lv": "uistiť sa • poistiť sa",
     "level": "B1"
   },
   {

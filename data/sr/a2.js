@@ -25574,12 +25574,12 @@ const A2_WORDS = [
     "de": "Keyboard",
     "de_article": "das",
     "de_plural": "die Keyboards",
-    "lv": "tastatura",
+    "lv": "klavijatura • tastatura",
     "level": "A2",
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "tastatura",
+      "translation": "klavijatura • tastatura",
       "explanation": [
         "Glavna ideja: das Keyboard je pozajmljenica. U nemačkom najčešće znači klavijaturu, elektronski muzički instrument nalik klaviru, ali ponekad i računarsku tastaturu (pod uticajem engleskog).",
         "Množina je die Keyboards. Reč je srednjeg roda. Muzičar svira Keyboard: Er spielt Keyboard.",

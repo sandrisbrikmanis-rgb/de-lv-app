@@ -24580,12 +24580,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "määrätä • säätää",
+    "lv": "määrätä • säätää • olla käytettävissä",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "määrätä • säätää",
+      "translation": "määrätä • säätää • olla käytettävissä",
       "explanation": [
         "Perusajatus: verfügen on tässä merkityksessä virallinen verbi: määrätä, säätää tai antaa määräys vallan tai viranomaisen päätöksellä (eine Maßnahme verfügen). Subjekti on yleensä viranomainen, johtaja, tuomioistuin tai hallitsija.",
         "Erottamaton etuliite ver-: verfügt, verfügte, hat verfügt. Sen jälkeen voi tulla akkusatiivi (eine Ausgangssperre verfügen) tai dass-lause.",

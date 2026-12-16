@@ -4581,7 +4581,7 @@ const B2_WORDS = [
     "de": "Prüfer",
     "de_article": "der",
     "de_plural": "die Prüfer",
-    "lv": "Auditor",
+    "lv": "Examiner • Auditor",
     "level": "B2"
   },
   {
@@ -10767,7 +10767,7 @@ const B2_WORDS = [
     "de": "Erreger",
     "de_article": "der",
     "de_plural": "die Erreger",
-    "lv": "Disease agent • Virus",
+    "lv": "Pathogen",
     "level": "B2"
   },
   {
@@ -22292,7 +22292,7 @@ const B2_WORDS = [
     "de": "Spielgerät",
     "de_article": "das",
     "de_plural": "die Spielgeräte",
-    "lv": "Sports equipment",
+    "lv": "Play equipment • Sports equipment",
     "level": "B2"
   },
   {
@@ -23525,7 +23525,7 @@ const B2_WORDS = [
   },
   {
     "de": "unberechenbar",
-    "lv": "Incalculable",
+    "lv": "Unpredictable • Incalculable",
     "level": "B2"
   },
   {
@@ -24297,12 +24297,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "Determine • Command • Assign",
+    "lv": "Determine • Command • Assign • Have at one’s disposal",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "Determine • Command • Assign",
+      "translation": "Determine • Command • Assign • Have at one’s disposal",
       "explanation": [
         "Main idea: verfügen in this sense is a formal verb: to determine, command or assign by decision of an authority or institution (eine Maßnahme verfügen). The subject is usually an authority, a director, a court or a ruler.",
         "Inseparable prefix ver-: verfügt, verfügte, hat verfügt. It can take an accusative (eine Ausgangssperre verfügen) or a dass clause.",
@@ -24731,7 +24731,7 @@ const B2_WORDS = [
   },
   {
     "de": "verrechnen",
-    "lv": "Calculate",
+    "lv": "Offset • Settle",
     "level": "B2"
   },
   {

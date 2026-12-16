@@ -4790,7 +4790,7 @@ const B2_WORDS = [
     "de": "Prüfer",
     "de_article": "der",
     "de_plural": "die Prüfer",
-    "lv": "auditor",
+    "lv": "examinador • auditor",
     "level": "B2"
   },
   {
@@ -18359,7 +18359,7 @@ const B2_WORDS = [
     "de": "Laufwerk",
     "de_article": "das",
     "de_plural": "die Laufwerke",
-    "lv": "mecanismo de accionamiento",
+    "lv": "unidad de disco",
     "level": "B2"
   },
   {
@@ -20851,7 +20851,7 @@ const B2_WORDS = [
   },
   {
     "de": "regellos",
-    "lv": "irregular",
+    "lv": "irregular • desordenado",
     "level": "B2"
   },
   {
@@ -22579,7 +22579,7 @@ const B2_WORDS = [
     "de": "Spielgerät",
     "de_article": "das",
     "de_plural": "die Spielgeräte",
-    "lv": "equipamiento deportivo",
+    "lv": "aparato de juego • equipamiento deportivo",
     "level": "B2"
   },
   {
@@ -24584,12 +24584,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "determinar • ordenar • asignar",
+    "lv": "determinar • ordenar • asignar • disponer de",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "determinar • ordenar • asignar",
+      "translation": "determinar • ordenar • asignar • disponer de",
       "explanation": [
         "Idea principal: verfügen, en este sentido, es un verbo propio del lenguaje oficial: determinar, ordenar o asignar algo por decisión de una autoridad o de un organismo (eine Maßnahme verfügen). El sujeto suele ser una autoridad, un director, un tribunal o un soberano.",
         "Prefijo inseparable ver-: verfügt, verfügte, hat verfügt. Puede ir seguido de acusativo (eine Ausgangssperre verfügen) o de una oración con dass.",

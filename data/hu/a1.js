@@ -1124,7 +1124,7 @@ const A1_WORDS = [
   },
   {
     "de": "achten",
-    "lv": "figyel • ügyel",
+    "lv": "tisztel • figyel • ügyel",
     "level": "A1"
   },
   {

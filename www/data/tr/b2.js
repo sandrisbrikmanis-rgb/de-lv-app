@@ -24580,12 +24580,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "karar vermek • emretmek • görevlendirmek",
+    "lv": "karar vermek • emretmek • görevlendirmek • sahip olmak",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "karar vermek • emretmek • görevlendirmek",
+      "translation": "karar vermek • emretmek • görevlendirmek • sahip olmak",
       "explanation": [
         "verfügen bu anlamda resmî bir fiildir: bir yetkilinin ya da kurumun kararıyla belirlemek, emretmek ya da görevlendirmek (eine Maßnahme verfügen). Özne genellikle bir kurum, müdür, mahkeme ya da hükümdardır.",
         "Ayrılmayan ön ek ver-: verfügt, verfügte, hat verfügt. Ardından Akkusativ (eine Ausgangssperre verfügen) ya da dass ile kurulan bir cümle gelebilir.",

@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "en moyenne",
+    "lv": "moyen • en moyenne",
     "level": "C1"
   },
   {
@@ -4143,7 +4143,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "adhérer • coller",
+    "lv": "être responsable • adhérer • coller",
     "level": "C1"
   },
   {

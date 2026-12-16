@@ -10367,12 +10367,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "exister",
+    "lv": "réussir (un examen) • exister",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "exister",
+      "translation": "réussir (un examen) • exister",
       "explanation": [
         "Idée principale : bestehen est un verbe à plusieurs sens. Le premier est exister : Die Firma besteht seit 1990. Inséparable ; verbe fort : besteht, bestand, hat bestanden.",
         "Constructions importantes : bestehen aus + datif (se composer de), auf + datif bestehen (insister sur) : Er besteht auf seinem Recht ; avec l'accusatif — réussir un examen : die Prüfung bestehen.",
@@ -24971,7 +24971,7 @@ const B1_WORDS = [
     "de": "Ertrag",
     "de_article": "der",
     "de_plural": "die Erträge",
-    "lv": "bénéfice",
+    "lv": "bénéfice • rendement",
     "level": "B1"
   },
   {
@@ -25117,7 +25117,7 @@ const B1_WORDS = [
   },
   {
     "de": "extra",
-    "lv": "spécial",
+    "lv": "en plus • à part • spécial",
     "level": "B1"
   },
   {
@@ -25148,7 +25148,7 @@ const B1_WORDS = [
   },
   {
     "de": "fade",
-    "lv": "ennuyeux",
+    "lv": "fade • ennuyeux",
     "level": "B1"
   },
   {
@@ -33423,7 +33423,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "en outre",
+    "lv": "à cet effet • en outre",
     "level": "B1"
   },
   {
@@ -39926,7 +39926,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "chou",
+    "lv": "herbe • chou",
     "level": "B1"
   },
   {
@@ -50354,7 +50354,7 @@ const B1_WORDS = [
     "de": "Pastor",
     "de_article": "der",
     "de_plural": "die Pastoren",
-    "lv": "pasteur luthérien",
+    "lv": "pasteur",
     "level": "B1"
   },
   {
@@ -50387,7 +50387,7 @@ const B1_WORDS = [
     "de": "Pelz",
     "de_article": "der",
     "de_plural": "die Pelze",
-    "lv": "manteau de fourrure",
+    "lv": "fourrure • manteau de fourrure",
     "level": "B1"
   },
   {
@@ -72919,7 +72919,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "souvent",
+    "lv": "multiple • souvent",
     "level": "B1"
   },
   {

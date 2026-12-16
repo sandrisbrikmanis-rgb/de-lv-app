@@ -4781,7 +4781,7 @@ const B2_WORDS = [
     "de": "Prüfer",
     "de_article": "der",
     "de_plural": "die Prüfer",
-    "lv": "auditorius",
+    "lv": "egzaminuotojas • auditorius",
     "level": "B2"
   },
   {
@@ -11063,7 +11063,7 @@ const B2_WORDS = [
     "de": "Erreger",
     "de_article": "der",
     "de_plural": "die Erreger",
-    "lv": "ligos sukėlėjas • virusas",
+    "lv": "ligos sukėlėjas",
     "level": "B2"
   },
   {
@@ -15925,7 +15925,7 @@ const B2_WORDS = [
   },
   {
     "de": "herangehen",
-    "lv": "imtis darbo",
+    "lv": "prieiti • imtis darbo",
     "level": "B2"
   },
   {
@@ -18396,7 +18396,7 @@ const B2_WORDS = [
   },
   {
     "de": "leiblich",
-    "lv": "kūniškas",
+    "lv": "tikras • kūniškas",
     "level": "B2"
   },
   {
@@ -20567,7 +20567,7 @@ const B2_WORDS = [
     "de": "Possen",
     "de_article": "der",
     "de_plural": "die Possen",
-    "lv": "farsas • pokštų pjesė • grubus pokštas",
+    "lv": "pokštas • išdaiga",
     "level": "B2"
   },
   {
@@ -20845,7 +20845,7 @@ const B2_WORDS = [
   },
   {
     "de": "regellos",
-    "lv": "nereguliarus",
+    "lv": "nereguliarus • netvarkingas",
     "level": "B2"
   },
   {
@@ -22574,7 +22574,7 @@ const B2_WORDS = [
     "de": "Spielgerät",
     "de_article": "das",
     "de_plural": "die Spielgeräte",
-    "lv": "sporto žaidimų inventorius",
+    "lv": "žaidimų įrenginys • sporto žaidimų inventorius",
     "level": "B2"
   },
   {
@@ -24580,12 +24580,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "nustatyti • įsakyti • paskirti",
+    "lv": "nustatyti • įsakyti • paskirti • disponuoti",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "nustatyti • įsakyti • paskirti",
+      "translation": "nustatyti • įsakyti • paskirti • disponuoti",
       "explanation": [
         "Pagrindinė mintis: verfügen šia reikšme yra oficialus veiksmažodis: valdžios ar įstaigos sprendimu nustatyti, įsakyti arba paskirti (eine Maßnahme verfügen). Veiksnys paprastai yra įstaiga, direktorius, teismas ar valdovas.",
         "Neskiriamas priešdėlis ver-: verfügt, verfügte, hat verfügt. Po jo gali eiti Akkusativ (eine Ausgangssperre verfügen) arba šalutinis sakinys su dass.",
@@ -25014,7 +25014,7 @@ const B2_WORDS = [
   },
   {
     "de": "verrechnen",
-    "lv": "apskaičiuoti",
+    "lv": "įskaityti • atsiskaityti",
     "level": "B2"
   },
   {

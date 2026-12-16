@@ -23646,12 +23646,12 @@ const A1_WORDS = [
   },
   {
     "de": "sie",
-    "lv": "eles • elas",
+    "lv": "ela • eles • elas",
     "level": "A1",
     "study": {
       "id": "a1-sie-study",
       "layout": "standardStudy",
-      "translation": "eles • elas",
+      "translation": "ela • eles • elas",
       "explanation": [
         "Ideia principal: sie é um pronome da 3.ª pessoa. No singular significa ela (sie ist), no plural — eles ou elas (sie sind). A terminação do verbo mostra qual dos dois se pretende: sie kommt (ela) e sie kommen (eles).",
         "Casos: acusativo sie (ich sehe sie), dativo ihr no singular, ihnen no plural. Quando se fala de uma coisa com artigo feminino, também se pode referir com sie: die Tasche – sie.",

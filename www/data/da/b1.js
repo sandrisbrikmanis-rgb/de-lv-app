@@ -25169,7 +25169,7 @@ const B1_WORDS = [
   },
   {
     "de": "fade",
-    "lv": "Kedelig",
+    "lv": "Fad • Kedelig",
     "level": "B1"
   },
   {
@@ -33446,7 +33446,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "Desuden",
+    "lv": "Hertil • Desuden",
     "level": "B1"
   },
   {
@@ -67624,7 +67624,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "At sparke",
+    "lv": "At træde • At sparke",
     "level": "B1"
   },
   {
@@ -72986,7 +72986,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "Ofte",
+    "lv": "Mangedobbelt • Ofte",
     "level": "B1"
   },
   {

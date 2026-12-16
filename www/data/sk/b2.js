@@ -22574,7 +22574,7 @@ const B2_WORDS = [
     "de": "Spielgerät",
     "de_article": "das",
     "de_plural": "die Spielgeräte",
-    "lv": "športové náradie",
+    "lv": "herný prvok • športové náradie",
     "level": "B2"
   },
   {
@@ -24580,12 +24580,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "nariadiť • ustanoviť • rozhodnúť",
+    "lv": "nariadiť • ustanoviť • rozhodnúť • disponovať",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "nariadiť • ustanoviť • rozhodnúť",
+      "translation": "nariadiť • ustanoviť • rozhodnúť • disponovať",
       "explanation": [
         "Hlavná myšlienka: verfügen je v tomto význame úradné sloveso: rozhodnutím moci alebo úradu ustanoviť, nariadiť alebo určiť (eine Maßnahme verfügen). Podmetom je zvyčajne úrad, riaditeľ, súd alebo panovník.",
         "Neodlučiteľná predpona ver-: verfügt, verfügte, hat verfügt. Po slovese môže nasledovať akuzatív (eine Ausgangssperre verfügen) alebo veta s dass.",

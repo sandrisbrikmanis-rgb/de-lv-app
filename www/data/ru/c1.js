@@ -15,7 +15,7 @@ const C1_WORDS = [
     "de": "Auswirkung",
     "de_article": "die",
     "de_plural": "die Auswirkungen",
-    "lv": "влияние • воздействие",
+    "lv": "последствие • влияние • воздействие",
     "level": "C1"
   },
   {
@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "в среднем",
+    "lv": "средний • в среднем",
     "level": "C1"
   },
   {
@@ -4144,7 +4144,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "прилипать • прилипнуть",
+    "lv": "нести ответственность • прилипать • прилипнуть",
     "level": "C1"
   },
   {
@@ -4844,7 +4844,7 @@ const C1_WORDS = [
   },
   {
     "de": "synchronisieren",
-    "lv": "дублировать фильм",
+    "lv": "синхронизировать • дублировать фильм",
     "level": "C1"
   },
   {
@@ -4929,12 +4929,12 @@ const C1_WORDS = [
   },
   {
     "de": "verabschieden",
-    "lv": "прощаться • попрощаться",
+    "lv": "прощаться • попрощаться • принять (закон)",
     "level": "C1",
     "study": {
       "id": "c1-verabschieden",
       "layout": "standardStudy",
-      "translation": "прощаться • попрощаться",
+      "translation": "прощаться • попрощаться • принять (закон)",
       "explanation": [
         "Глагол sich verabschieden означает прощаться с кем-либо: Ich verabschiede mich von dir. Человека, с которым прощаются, называют с предлогом von + дательный падеж.",
         "Возвратный глагол: ich verabschiede mich, er verabschiedet sich, verabschiedete sich, hat sich verabschiedet. Без sich глагол verabschieden может означать провожать кого-либо, прощаться с кем-либо (der Direktor wurde in den Ruhestand verabschiedet) или принимать закон (ein Gesetz verabschieden).",

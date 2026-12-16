@@ -24580,12 +24580,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "odrediti • narediti",
+    "lv": "odrediti • narediti • raspolagati",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "odrediti • narediti",
+      "translation": "odrediti • narediti • raspolagati",
       "explanation": [
         "Glavna misao: verfügen u ovom značenju je zvaničan glagol: odlukom vlasti ili ustanove odrediti, narediti ili rasporediti (eine Maßnahme verfügen). Subjekat je obično ustanova, direktor, sud ili vladar.",
         "Neodvojivi prefiks ver-: verfügt, verfügte, hat verfügt. Posle njega može doći akuzativ (eine Ausgangssperre verfügen) ili dass-rečenica.",

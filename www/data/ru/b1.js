@@ -5818,12 +5818,12 @@ const B1_WORDS = [
     "de": "Aussicht",
     "de_article": "die",
     "de_plural": "die Aussichten",
-    "lv": "перспектива",
+    "lv": "вид • перспектива",
     "level": "B1",
     "study": {
       "id": "b1-aussicht",
       "layout": "standardStudy",
-      "translation": "перспектива",
+      "translation": "вид • перспектива",
       "explanation": [
         "die Aussicht (часто во множественном числе: die Aussichten) означает шансы или перспективу – то, чего можно ожидать в будущем. В единственном числе die Aussicht часто означает также вид из окна или с балкона: eine schöne Aussicht.",
         "В значении «перспектива» употребляется auf + Akkusativ: die Aussicht auf Erfolg (шансы на успех), die Aussicht auf einen Job. Выражения: gute Aussichten haben, etwas in Aussicht stellen (обещать что-либо), in Aussicht haben (иметь шансы на что-либо).",
@@ -6165,7 +6165,7 @@ const B1_WORDS = [
   },
   {
     "de": "aussprechen",
-    "lv": "высказывать • высказать",
+    "lv": "произносить • произнести • высказывать • высказать",
     "level": "B1"
   },
   {
@@ -9767,7 +9767,7 @@ const B1_WORDS = [
     "de": "Bescheid",
     "de_article": "der",
     "de_plural": "die Bescheide",
-    "lv": "ответ",
+    "lv": "уведомление • ответ",
     "level": "B1"
   },
   {
@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "существовать",
+    "lv": "сдать (экзамен) • существовать",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "существовать",
+      "translation": "сдать (экзамен) • существовать",
       "explanation": [
         "Главное: bestehen — многозначный глагол. Первое значение — «существовать», «иметься»: Die Firma besteht seit 1990. Приставка неотделяемая; сильное спряжение: besteht, bestand, hat bestanden.",
         "Важные конструкции: bestehen aus + дательный падеж (состоять из), auf + дательный падеж bestehen (настаивать на): Er besteht auf seinem Recht; с винительным падежом — сдать экзамен: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "собирать • собрать (сведения)",
+    "lv": "догонять • догнать • собирать • собрать (сведения)",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "собирать • собрать (сведения)",
+      "translation": "догонять • догнать • собирать • собрать (сведения)",
       "explanation": [
         "Главное: einholen значит собирать, получать — информацию, разрешение, совет, предложение: eine Genehmigung einholen. В другом значении — догонять кого-либо или навёрстывать упущенное: den Läufer einholen, einen Rückstand einholen.",
         "Глагол с отделяемой приставкой: er holt … ein, holte … ein, hat … eingeholt. Дополнение стоит в винительном падеже. В значении собирать сведения глагол звучит формально и употребляется в официальной речи; в значении догонять относится к движению или соревнованию."
@@ -21384,7 +21384,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "включать • включить (в счёт)",
+    "lv": "запирать • запереть • включать • включить (в счёт)",
     "level": "B1"
   },
   {
@@ -24976,7 +24976,7 @@ const B1_WORDS = [
     "de": "Ertrag",
     "de_article": "der",
     "de_plural": "die Erträge",
-    "lv": "прибыль • доход",
+    "lv": "прибыль • доход • урожай",
     "level": "B1"
   },
   {
@@ -25122,7 +25122,7 @@ const B1_WORDS = [
   },
   {
     "de": "extra",
-    "lv": "специальный",
+    "lv": "отдельно • дополнительно • специальный",
     "level": "B1"
   },
   {
@@ -25153,7 +25153,7 @@ const B1_WORDS = [
   },
   {
     "de": "fade",
-    "lv": "скучный",
+    "lv": "пресный • скучный",
     "level": "B1"
   },
   {
@@ -33432,7 +33432,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "к тому же • кроме того",
+    "lv": "для этого • к тому же • кроме того",
     "level": "B1"
   },
   {
@@ -39934,7 +39934,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "капуста",
+    "lv": "трава (лекарственная, пряная) • капуста",
     "level": "B1"
   },
   {
@@ -50366,7 +50366,7 @@ const B1_WORDS = [
     "de": "Pastor",
     "de_article": "der",
     "de_plural": "die Pastoren",
-    "lv": "лютеранский пастор",
+    "lv": "пастор",
     "level": "B1"
   },
   {
@@ -53611,12 +53611,12 @@ const B1_WORDS = [
   },
   {
     "de": "reißen",
-    "lv": "рваться • порваться",
+    "lv": "рвать • порвать • рваться • порваться",
     "level": "B1",
     "study": {
       "id": "b1-reißen",
       "layout": "standardStudy",
-      "translation": "рваться • порваться",
+      "translation": "рвать • порвать • рваться • порваться",
       "explanation": [
         "Главное: reißen — сильный глагол. Без дополнения он значит рваться (Das Seil reißt), а с дополнением — рвать, дёргать (Er reißt das Papier).",
         "Формы: er reißt, riss, hat gerissen / ist gerissen. Если что-то порвалось само, используется sein (Das Seil ist gerissen); если кто-то рвёт или тянет, используется haben (Er hat ein Loch in die Hose gerissen).",
@@ -64742,7 +64742,7 @@ const B1_WORDS = [
     "de": "Tagung",
     "de_article": "die",
     "de_plural": "die Tagungen",
-    "lv": "заседание",
+    "lv": "конференция • заседание",
     "level": "B1"
   },
   {
@@ -67160,12 +67160,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "заниматься • заняться",
+    "lv": "гнать • заниматься • заняться",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "заниматься • заняться",
+      "translation": "гнать • заниматься • заняться",
       "explanation": [
         "treiben в одном из самых частых значений — это заниматься чем-либо (Sport treiben, Handel treiben, Unsinn treiben). Формы: treibt, trieb, hat getrieben. После него стоит винительный падеж.",
         "Основное значение — гнать, погонять: Der Hirte treibt die Kühe auf die Weide. Когда что-либо плывёт по течению, treiben является непереходным и используется sein: Das Boot ist ans Ufer getrieben. Выражение Was treibst du? означает «Чем ты занимаешься?»."
@@ -72202,7 +72202,7 @@ const B1_WORDS = [
   },
   {
     "de": "sich versichern",
-    "lv": "страховаться • застраховаться",
+    "lv": "убеждаться • убедиться • страховаться • застраховаться",
     "level": "B1"
   },
   {
@@ -72937,7 +72937,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "часто",
+    "lv": "многократный • часто",
     "level": "B1"
   },
   {

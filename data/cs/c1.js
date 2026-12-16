@@ -15,7 +15,7 @@ const C1_WORDS = [
     "de": "Auswirkung",
     "de_article": "die",
     "de_plural": "die Auswirkungen",
-    "lv": "Vliv",
+    "lv": "Následek • Vliv",
     "level": "C1"
   },
   {
@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "V průměru",
+    "lv": "Průměrný • V průměru",
     "level": "C1"
   },
   {
@@ -4144,7 +4144,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "Přilnout • Být přilepený",
+    "lv": "Ručit • Přilnout • Být přilepený",
     "level": "C1"
   },
   {
@@ -4929,12 +4929,12 @@ const C1_WORDS = [
   },
   {
     "de": "verabschieden",
-    "lv": "Rozloučit se",
+    "lv": "Rozloučit se • Schválit (zákon)",
     "level": "C1",
     "study": {
       "id": "c1-verabschieden",
       "layout": "standardStudy",
-      "translation": "Rozloučit se",
+      "translation": "Rozloučit se • Schválit (zákon)",
       "explanation": [
         "Hlavní myšlenka: sich verabschieden znamená rozloučit se s někým: Ich verabschiede mich von dir. Osoba, s níž se loučíme, následuje po von + dativ.",
         "Zvratné sloveso: ich verabschiede mich, er verabschiedet sich, verabschiedete sich, hat sich verabschiedet. Bez sich může verabschieden znamenat vyprovodit někoho při odchodu (der Direktor wurde in den Ruhestand verabschiedet) nebo schválit zákon (ein Gesetz verabschieden).",

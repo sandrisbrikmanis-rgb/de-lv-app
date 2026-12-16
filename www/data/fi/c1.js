@@ -4143,7 +4143,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "tarttua • olla kiinni",
+    "lv": "olla vastuussa • tarttua • olla kiinni",
     "level": "C1"
   },
   {

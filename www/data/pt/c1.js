@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "em média",
+    "lv": "médio • em média",
     "level": "C1"
   },
   {
@@ -4144,7 +4144,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "aderir • estar colado",
+    "lv": "ser responsável • aderir • estar colado",
     "level": "C1"
   },
   {

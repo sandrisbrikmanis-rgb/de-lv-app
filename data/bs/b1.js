@@ -5824,12 +5824,12 @@ const B1_WORDS = [
     "de": "Aussicht",
     "de_article": "die",
     "de_plural": "die Aussichten",
-    "lv": "izgledi",
+    "lv": "pogled • izgledi",
     "level": "B1",
     "study": {
       "id": "b1-aussicht",
       "layout": "standardStudy",
-      "translation": "izgledi",
+      "translation": "pogled • izgledi",
       "explanation": [
         "Glavna ideja: die Aussicht (često u množini die Aussichten) znači izglede ili perspektivu – ono što se može očekivati u budućnosti. U jednini die Aussicht često znači i pogled s prozora ili balkona: eine schöne Aussicht.",
         "U značenju izgleda koristi se auf + akuzativ: die Aussicht auf Erfolg (izgledi za uspjeh), die Aussicht auf einen Job. Izrazi: gute Aussichten haben, etwas in Aussicht stellen (obećati nešto), in Aussicht haben (imati nešto na vidiku).",
@@ -6170,7 +6170,7 @@ const B1_WORDS = [
   },
   {
     "de": "aussprechen",
-    "lv": "izraziti",
+    "lv": "izgovoriti • izraziti",
     "level": "B1"
   },
   {
@@ -9772,7 +9772,7 @@ const B1_WORDS = [
     "de": "Bescheid",
     "de_article": "der",
     "de_plural": "die Bescheide",
-    "lv": "odgovor",
+    "lv": "obavijest • odgovor",
     "level": "B1"
   },
   {
@@ -10376,12 +10376,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "postojati",
+    "lv": "položiti (ispit) • postojati",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "postojati",
+      "translation": "položiti (ispit) • postojati",
       "explanation": [
         "Glavna ideja: bestehen je višeznačan glagol. Prvo značenje je postojati: Die Firma besteht seit 1990. Nerazdvojiv je i jak: besteht, bestand, hat bestanden.",
         "Važne veze: bestehen aus + dativ (sastojati se od), auf + dativ bestehen (insistirati na nečemu): Er besteht auf seinem Recht; s akuzativom – položiti ispit: die Prüfung bestehen.",
@@ -20880,12 +20880,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "prikupiti",
+    "lv": "sustići • prikupiti",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "prikupiti",
+      "translation": "sustići • prikupiti",
       "explanation": [
         "Glavna ideja: einholen znači prikupiti, pribaviti – informacije, dozvolu, savjet, ponudu: eine Genehmigung einholen. U drugom značenju znači sustići nekoga ili nadoknaditi zaostatak: den Läufer einholen, einen Rückstand einholen.",
         "Glagol s razdvojivim prefiksom: er holt … ein, holte … ein, hat … eingeholt. Dopuna je u akuzativu. Značenje prikupljanja je formalno i koristi se u službenom jeziku; značenje sustizanja odnosi se na kretanje ili takmičenje."
@@ -21394,7 +21394,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "uključiti / ubrojiti",
+    "lv": "zaključati • uključiti / ubrojiti",
     "level": "B1"
   },
   {
@@ -24987,7 +24987,7 @@ const B1_WORDS = [
     "de": "Ertrag",
     "de_article": "der",
     "de_plural": "die Erträge",
-    "lv": "profit",
+    "lv": "profit • prinos",
     "level": "B1"
   },
   {
@@ -25133,7 +25133,7 @@ const B1_WORDS = [
   },
   {
     "de": "extra",
-    "lv": "poseban",
+    "lv": "posebno • dodatno • poseban",
     "level": "B1"
   },
   {
@@ -25164,7 +25164,7 @@ const B1_WORDS = [
   },
   {
     "de": "fade",
-    "lv": "dosadan",
+    "lv": "bljutav • dosadan",
     "level": "B1"
   },
   {
@@ -33433,7 +33433,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "pored toga",
+    "lv": "za to • pored toga",
     "level": "B1"
   },
   {
@@ -35807,7 +35807,7 @@ const B1_WORDS = [
   },
   {
     "de": "inständig",
-    "lv": "uporan",
+    "lv": "usrdan • uporan",
     "level": "B1"
   },
   {
@@ -39941,7 +39941,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "kupus",
+    "lv": "ljekovita biljka • kupus",
     "level": "B1"
   },
   {
@@ -50374,7 +50374,7 @@ const B1_WORDS = [
     "de": "Pastor",
     "de_article": "der",
     "de_plural": "die Pastoren",
-    "lv": "luteranski pastor",
+    "lv": "pastor",
     "level": "B1"
   },
   {
@@ -50407,7 +50407,7 @@ const B1_WORDS = [
     "de": "Pelz",
     "de_article": "der",
     "de_plural": "die Pelze",
-    "lv": "krzneni kaput",
+    "lv": "krzno • krzneni kaput",
     "level": "B1"
   },
   {
@@ -64752,7 +64752,7 @@ const B1_WORDS = [
     "de": "Tagung",
     "de_article": "die",
     "de_plural": "die Tagungen",
-    "lv": "sjednica",
+    "lv": "konferencija • sjednica",
     "level": "B1"
   },
   {
@@ -67600,7 +67600,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "šutnuti",
+    "lv": "stupiti • šutnuti",
     "level": "B1"
   },
   {
@@ -70973,12 +70973,12 @@ const B1_WORDS = [
   },
   {
     "de": "verfolgen",
-    "lv": "pratiti",
+    "lv": "progoniti • pratiti",
     "level": "B1",
     "study": {
       "id": "b1-verfolgen",
       "layout": "standardStudy",
-      "translation": "pratiti",
+      "translation": "progoniti • pratiti",
       "explanation": [
         "Glavna ideja: verfolgen znači pratiti nekoga ili nešto, progoniti, ali i pratiti događaje i težiti ciljevima. Oblici: verfolgt, verfolgte, hat verfolgt. Iza glagola dolazi akuzativ: Die Polizei verfolgt den Dieb.",
         "U prenesenom značenju: die Nachrichten verfolgen (pratiti vijesti), ein Ziel verfolgen (težiti cilju), politisch verfolgt werden (biti politički progonjen). Glagol folgen s dativom znači jednostavno ići za nekim: Ich folge dir."
@@ -72951,7 +72951,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "često",
+    "lv": "višestruk • često",
     "level": "B1"
   },
   {

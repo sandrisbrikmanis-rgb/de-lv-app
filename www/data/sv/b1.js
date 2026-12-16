@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "inhämta • skaffa",
+    "lv": "hinna ikapp • inhämta • skaffa",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "inhämta • skaffa",
+      "translation": "hinna ikapp • inhämta • skaffa",
       "explanation": [
         "Grundidé: einholen betyder inhämta, skaffa – information, tillstånd, råd, offerter: eine Genehmigung einholen. I en annan betydelse betyder det att hinna ifatt någon eller ta igen något man ligger efter med: den Läufer einholen, einen Rückstand einholen.",
         "Partikelverb: er holt … ein, holte … ein, hat … eingeholt. Objektet står i ackusativ. Betydelsen inhämta är formell och hör till officiellt språk; betydelsen hinna ifatt gäller rörelse eller tävling."

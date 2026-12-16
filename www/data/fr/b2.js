@@ -11063,7 +11063,7 @@ const B2_WORDS = [
     "de": "Erreger",
     "de_article": "der",
     "de_plural": "die Erreger",
-    "lv": "agent pathogène • virus",
+    "lv": "agent pathogène",
     "level": "B2"
   },
   {
@@ -23809,7 +23809,7 @@ const B2_WORDS = [
   },
   {
     "de": "unberechenbar",
-    "lv": "incalculable",
+    "lv": "imprévisible • incalculable",
     "level": "B2"
   },
   {
@@ -25014,7 +25014,7 @@ const B2_WORDS = [
   },
   {
     "de": "verrechnen",
-    "lv": "calculer",
+    "lv": "compenser • déduire",
     "level": "B2"
   },
   {

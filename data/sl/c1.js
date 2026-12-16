@@ -4143,7 +4143,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "lepiti se • oprijemati se",
+    "lv": "jamčiti • lepiti se • oprijemati se",
     "level": "C1"
   },
   {

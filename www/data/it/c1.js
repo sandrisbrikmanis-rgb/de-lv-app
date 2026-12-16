@@ -4143,7 +4143,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "aderire • attaccarsi",
+    "lv": "rispondere di • aderire • attaccarsi",
     "level": "C1"
   },
   {

@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "ekzistoj",
+    "lv": "kaloj (provimin) • ekzistoj",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "ekzistoj",
+      "translation": "kaloj (provimin) • ekzistoj",
       "explanation": [
         "Ideja kryesore: bestehen është folje me shumë kuptime. Kuptimi i parë është ekzistoj, jam në jetë: Die Firma besteht seit 1990. E pandashme; me zgjedhim të fortë: besteht, bestand, hat bestanden.",
         "Lidhje të rëndësishme: bestehen aus + dhanore (përbëhet nga), auf + dhanore bestehen (ngul këmbë në diçka): Er besteht auf seinem Recht; me kallëzore — kaloj provimin: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "mbledh • marr",
+    "lv": "arrij • mbledh • marr",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "mbledh • marr",
+      "translation": "arrij • mbledh • marr",
       "explanation": [
         "Ideja kryesore: einholen do të thotë mbledh, marr – informacion, leje, këshillë, oferta: eine Genehmigung einholen. Në një kuptim tjetër do të thotë arrij dikë ose rikuperoj vonesën: den Läufer einholen, einen Rückstand einholen.",
         "Folje e ndashme: er holt … ein, holte … ein, hat … eingeholt. Kundrinori është në kallëzore. Kuptimi „mbledh, marr” është formal dhe përdoret në gjuhën zyrtare; kuptimi „arrij” lidhet me lëvizjen ose me garën."
@@ -39934,7 +39934,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "lakër",
+    "lv": "bimë mjekësore • lakër",
     "level": "B1"
   },
   {
@@ -67160,12 +67160,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "merrem me • ushtroj",
+    "lv": "ngas • merrem me • ushtroj",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "merrem me • ushtroj",
+      "translation": "ngas • merrem me • ushtroj",
       "explanation": [
         "Ideja kryesore: treiben, në një nga kuptimet më të shpeshta, do të thotë merrem me diçka (Sport treiben, Handel treiben, Unsinn treiben). Format: treibt, trieb, hat getrieben. Pas saj vjen rasa kallëzore (Akkusativ).",
         "Kuptimi bazë është ngas, përzë: Der Hirte treibt die Kühe auf die Weide. Kur diçka shkon bashkë me rrymën e ujit, treiben është jokalimtare dhe përdoret sein: Das Boot ist ans Ufer getrieben. Shprehja Was treibst du? do të thotë Me çfarë merresh?"

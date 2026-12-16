@@ -1127,7 +1127,7 @@ const A1_WORDS = [
   },
   {
     "de": "achten",
-    "lv": "Dbát na",
+    "lv": "Respektovat • Dbát na",
     "level": "A1"
   },
   {
@@ -23627,12 +23627,12 @@ const A1_WORDS = [
   },
   {
     "de": "sie",
-    "lv": "Oni / ji",
+    "lv": "Ona • Oni",
     "level": "A1",
     "study": {
       "id": "a1-sie-study",
       "layout": "standardStudy",
-      "translation": "Oni / ji",
+      "translation": "Ona • Oni",
       "explanation": [
         "Hlavní myšlenka: sie je zájmeno 3. osoby. V jednotném čísle znamená ona (sie ist), v množném čísle oni nebo ony (sie sind). Který význam platí, ukazuje koncovka slovesa: sie kommt (ona) a sie kommen (oni).",
         "Pády: akuzativ sie (ich sehe sie), dativ v jednotném čísle ihr, v množném čísle ihnen. Také věc ženského rodu lze nahradit zájmenem sie: die Tasche – sie.",

@@ -18396,7 +18396,7 @@ const B2_WORDS = [
   },
   {
     "de": "leiblich",
-    "lv": "corporal • carnal",
+    "lv": "biológico • corporal • carnal",
     "level": "B2"
   },
   {

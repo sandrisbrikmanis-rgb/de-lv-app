@@ -25623,12 +25623,12 @@ const A2_WORDS = [
     "de": "Keyboard",
     "de_article": "das",
     "de_plural": "die Keyboards",
-    "lv": "klaviatuur",
+    "lv": "süntesaator • klaviatuur",
     "level": "A2",
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "klaviatuur",
+      "translation": "süntesaator • klaviatuur",
       "explanation": [
         "Põhimõte: das Keyboard on laensõna. Saksa keeles tähendab see enamasti klahvpilli ehk elektroonilist klaverilaadset muusikariista, aga mõnikord ka arvuti klaviatuuri (inglise keele mõjul).",
         "Mitmus on die Keyboards. Sõna on kesksoost. Muusik mängib Keyboard ilma artiklita: Er spielt Keyboard.",

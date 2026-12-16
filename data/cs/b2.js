@@ -4775,7 +4775,7 @@ const B2_WORDS = [
     "de": "Prüfer",
     "de_article": "der",
     "de_plural": "die Prüfer",
-    "lv": "Auditor",
+    "lv": "Zkoušející • Auditor",
     "level": "B2"
   },
   {
@@ -11062,7 +11062,7 @@ const B2_WORDS = [
     "de": "Erreger",
     "de_article": "der",
     "de_plural": "die Erreger",
-    "lv": "Původce choroby • Virus",
+    "lv": "Původce choroby",
     "level": "B2"
   },
   {
@@ -15928,7 +15928,7 @@ const B2_WORDS = [
   },
   {
     "de": "herangehen",
-    "lv": "Pustit se do práce",
+    "lv": "Přistoupit • Pustit se do práce",
     "level": "B2"
   },
   {
@@ -18400,7 +18400,7 @@ const B2_WORDS = [
   },
   {
     "de": "leiblich",
-    "lv": "Tělesný",
+    "lv": "Vlastní • Tělesný",
     "level": "B2"
   },
   {
@@ -20570,7 +20570,7 @@ const B2_WORDS = [
     "de": "Possen",
     "de_article": "der",
     "de_plural": "die Possen",
-    "lv": "Fraška • Žertová hra • Hrubý žert",
+    "lv": "Šprým • Žert",
     "level": "B2"
   },
   {
@@ -20848,7 +20848,7 @@ const B2_WORDS = [
   },
   {
     "de": "regellos",
-    "lv": "Nepravidelný",
+    "lv": "Nepravidelný • Neuspořádaný",
     "level": "B2"
   },
   {
@@ -22575,7 +22575,7 @@ const B2_WORDS = [
     "de": "Spielgerät",
     "de_article": "das",
     "de_plural": "die Spielgeräte",
-    "lv": "Inventář sportovních her",
+    "lv": "Herní prvek • Inventář sportovních her",
     "level": "B2"
   },
   {
@@ -24580,12 +24580,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "Stanovit • Přikázat • Přidělit",
+    "lv": "Stanovit • Přikázat • Přidělit • Mít k dispozici",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "Stanovit • Přikázat • Přidělit",
+      "translation": "Stanovit • Přikázat • Přidělit • Mít k dispozici",
       "explanation": [
         "Hlavní myšlenka: verfügen je v tomto významu úřední sloveso: rozhodnutím moci nebo úřadu stanovit, nařídit (přikázat) nebo přidělit (eine Maßnahme verfügen). Podmětem je obvykle úřad, ředitel, soud nebo panovník.",
         "Neodlučitelná předpona ver-: verfügt, verfügte, hat verfügt. Po něm může následovat akuzativ (eine Ausgangssperre verfügen) nebo vedlejší věta s dass.",
@@ -25015,7 +25015,7 @@ const B2_WORDS = [
   },
   {
     "de": "verrechnen",
-    "lv": "Vypočítat",
+    "lv": "Zúčtovat • Započítat",
     "level": "B2"
   },
   {

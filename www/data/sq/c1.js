@@ -4143,7 +4143,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "ngjitem • jam i ngjitur",
+    "lv": "mbaj përgjegjësi • ngjitem • jam i ngjitur",
     "level": "C1"
   },
   {

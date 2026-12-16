@@ -1127,7 +1127,7 @@ const A1_WORDS = [
   },
   {
     "de": "achten",
-    "lv": "paisyti",
+    "lv": "gerbti • paisyti",
     "level": "A1"
   },
   {
@@ -23643,12 +23643,12 @@ const A1_WORDS = [
   },
   {
     "de": "sie",
-    "lv": "jie • jos",
+    "lv": "ji • jie • jos",
     "level": "A1",
     "study": {
       "id": "a1-sie-study",
       "layout": "standardStudy",
-      "translation": "jie • jos",
+      "translation": "ji • jie • jos",
       "explanation": [
         "Pagrindinė mintis: sie – 3 asmens įvardis. Vienaskaitoje jis reiškia ji (sie ist), daugiskaitoje – jie arba jos (sie sind). Veiksmažodžio galūnė parodo, kuris iš jų turimas omenyje: sie kommt (ji) ir sie kommen (jie).",
         "Linksniai: galininkas sie (ich sehe sie), naudininkas vienaskaitoje ihr, daugiskaitoje ihnen. Jei kalbama apie daiktą su moteriškosios giminės artikeliu, jį taip pat galima pakeisti sie: die Tasche – sie.",

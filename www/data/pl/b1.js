@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "istnieć",
+    "lv": "zdać (egzamin) • istnieć",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "istnieć",
+      "translation": "zdać (egzamin) • istnieć",
       "explanation": [
         "Główna myśl: bestehen to czasownik wieloznaczny. Pierwsze znaczenie to istnieć: Die Firma besteht seit 1990. Jest nierozdzielnie złożony; odmienia się jak czasownik mocny: besteht, bestand, hat bestanden.",
         "Ważne połączenia: bestehen aus + celownik (składać się z), auf + celownik bestehen (nalegać na coś, upierać się przy czymś): Er besteht auf seinem Recht; z biernikiem — zdać egzamin: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "zasięgnąć • zebrać",
+    "lv": "dogonić • zasięgnąć • zebrać",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "zasięgnąć • zebrać",
+      "translation": "dogonić • zasięgnąć • zebrać",
       "explanation": [
         "Najważniejsze: einholen znaczy zasięgnąć (informacji, porady), uzyskać (zgodę) lub zebrać (oferty): eine Genehmigung einholen. W innym znaczeniu to dogonić kogoś lub nadrobić zaległości: den Läufer einholen, einen Rückstand einholen.",
         "Czasownik rozdzielnie złożony: er holt … ein, holte … ein, hat … eingeholt. Dopełnienie stoi w bierniku. Znaczenie „zasięgania” jest formalne i typowe dla języka urzędowego; znaczenie „doganiania” dotyczy ruchu lub rywalizacji."
@@ -21384,7 +21384,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "wliczać • obejmować",
+    "lv": "zamykać • wliczać • obejmować",
     "level": "B1"
   },
   {
@@ -39934,7 +39934,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "kapusta",
+    "lv": "ziele • kapusta",
     "level": "B1"
   },
   {
@@ -67161,12 +67161,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "uprawiać • zajmować się",
+    "lv": "pędzić • uprawiać • zajmować się",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "uprawiać • zajmować się",
+      "translation": "pędzić • uprawiać • zajmować się",
       "explanation": [
         "Główna myśl: treiben w jednym z najczęstszych znaczeń to zajmować się czymś, uprawiać coś (Sport treiben, Handel treiben, Unsinn treiben). Formy: treibt, trieb, hat getrieben. Po nim następuje biernik.",
         "Podstawowe znaczenie to gnać, pędzić: Der Hirte treibt die Kühe auf die Weide. Gdy coś płynie z prądem, treiben jest nieprzechodni i używa się sein: Das Boot ist ans Ufer getrieben. Wyrażenie Was treibst du? znaczy „Czym się zajmujesz?”."
@@ -67591,7 +67591,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "kopać",
+    "lv": "stąpać • kopać",
     "level": "B1"
   },
   {

@@ -1129,7 +1129,7 @@ const A1_WORDS = [
   },
   {
     "de": "achten",
-    "lv": "tähele panema",
+    "lv": "austama • tähele panema",
     "level": "A1"
   },
   {
@@ -23627,12 +23627,12 @@ const A1_WORDS = [
   },
   {
     "de": "sie",
-    "lv": "nemad / nad",
+    "lv": "tema / ta • nemad / nad",
     "level": "A1",
     "study": {
       "id": "a1-sie-study",
       "layout": "standardStudy",
-      "translation": "nemad / nad",
+      "translation": "tema / ta • nemad / nad",
       "explanation": [
         "Põhimõte: sie on 3. isiku asesõna. Ainsuses tähendab see naissoost „tema“ (sie ist), mitmuses „nemad“ ehk „nad“ (sie sind). Tegusõna lõpp näitab, kumba mõeldakse: sie kommt (tema) ja sie kommen (nemad).",
         "Käänded: akusatiiv sie (ich sehe sie), datiiv ainsuses ihr, mitmuses ihnen. Kui räägitakse naissoost artikliga asjast, võib ka seda tähistada sõnaga sie: die Tasche – sie.",

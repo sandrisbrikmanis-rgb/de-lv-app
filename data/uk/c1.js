@@ -15,7 +15,7 @@ const C1_WORDS = [
     "de": "Auswirkung",
     "de_article": "die",
     "de_plural": "die Auswirkungen",
-    "lv": "вплив",
+    "lv": "наслідок • вплив",
     "level": "C1"
   },
   {
@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "у середньому",
+    "lv": "середній • у середньому",
     "level": "C1"
   },
   {
@@ -4144,7 +4144,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "прилипати • прилипнути",
+    "lv": "нести відповідальність • прилипати • прилипнути",
     "level": "C1"
   },
   {
@@ -4844,7 +4844,7 @@ const C1_WORDS = [
   },
   {
     "de": "synchronisieren",
-    "lv": "дублювати • продублювати (фільм)",
+    "lv": "синхронізувати • дублювати • продублювати (фільм)",
     "level": "C1"
   },
   {
@@ -4929,12 +4929,12 @@ const C1_WORDS = [
   },
   {
     "de": "verabschieden",
-    "lv": "прощатися • попрощатися",
+    "lv": "прощатися • попрощатися • ухвалити (закон)",
     "level": "C1",
     "study": {
       "id": "c1-verabschieden",
       "layout": "standardStudy",
-      "translation": "прощатися • попрощатися",
+      "translation": "прощатися • попрощатися • ухвалити (закон)",
       "explanation": [
         "Головна думка: sich verabschieden означає прощатися з кимось: Ich verabschiede mich von dir. Особу, з якою прощаються, позначають через von + Dativ.",
         "Зворотне дієслово: ich verabschiede mich, er verabschiedet sich, verabschiedete sich, hat sich verabschiedet. Без sich дієслово verabschieden може означати проводжати когось, прощатися з кимось (der Direktor wurde in den Ruhestand verabschiedet) або ухвалити закон (ein Gesetz verabschieden).",

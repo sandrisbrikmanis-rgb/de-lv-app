@@ -4779,7 +4779,7 @@ const B2_WORDS = [
     "de": "Prüfer",
     "de_article": "der",
     "de_plural": "die Prüfer",
-    "lv": "Revisor",
+    "lv": "Eksaminator • Revisor",
     "level": "B2"
   },
   {

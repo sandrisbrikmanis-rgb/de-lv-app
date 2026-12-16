@@ -25574,12 +25574,12 @@ const A2_WORDS = [
     "de": "Keyboard",
     "de_article": "das",
     "de_plural": "die Keyboards",
-    "lv": "klávesnica",
+    "lv": "klávesy • klávesnica",
     "level": "A2",
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "klávesnica",
+      "translation": "klávesy • klávesnica",
       "explanation": [
         "Hlavná myšlienka: das Keyboard je prevzaté slovo. V nemčine najčastejšie znamená klávesový nástroj, elektronický hudobný nástroj podobný klavíru, ale niekedy aj počítačovú klávesnicu (pod vplyvom angličtiny).",
         "Množné číslo je die Keyboards. Slovo je stredného rodu. Hudobník hrá na klávesy: Er spielt Keyboard.",

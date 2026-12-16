@@ -5818,12 +5818,12 @@ const B1_WORDS = [
     "de": "Aussicht",
     "de_article": "die",
     "de_plural": "die Aussichten",
-    "lv": "изгледи • можност",
+    "lv": "поглед • изгледи • можност",
     "level": "B1",
     "study": {
       "id": "b1-aussicht",
       "layout": "standardStudy",
-      "translation": "изгледи • можност",
+      "translation": "поглед • изгледи • можност",
       "explanation": [
         "Главна идеја: die Aussicht (често во множина die Aussichten) значи изгледи или перспектива — она што може да се очекува во иднина. Во еднина die Aussicht често значи и поглед од прозорец или балкон: eine schöne Aussicht.",
         "Во ова значење се користи auf + акузатив: die Aussicht auf Erfolg (изгледи за успех), die Aussicht auf einen Job. Изрази: gute Aussichten haben, etwas in Aussicht stellen (ветува нешто), in Aussicht haben (има изгледи за нешто).",
@@ -6165,7 +6165,7 @@ const B1_WORDS = [
   },
   {
     "de": "aussprechen",
-    "lv": "изразува • изрази",
+    "lv": "изговара • изговори • изразува • изрази",
     "level": "B1"
   },
   {
@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "постои",
+    "lv": "положува • положи (испит) • постои",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "постои",
+      "translation": "положува • положи (испит) • постои",
       "explanation": [
         "Главна идеја: bestehen е повеќезначен глагол. Првото значење е постои, егзистира: Die Firma besteht seit 1990. Неодвоив; силно менување: besteht, bestand, hat bestanden.",
         "Важни врски: bestehen aus + датив (се состои од), auf + датив bestehen (инсистира на): Er besteht auf seinem Recht; со акузатив — положува испит: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "собира • собере",
+    "lv": "стигнува • стигне • собира • собере",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "собира • собере",
+      "translation": "стигнува • стигне • собира • собере",
       "explanation": [
         "Главна идеја: einholen значи собира, прибавува – информации, дозвола, совет, понуда: eine Genehmigung einholen. Во друго значење: стигнува некого или надоместува заостанато: den Läufer einholen, einen Rückstand einholen.",
         "Глагол со одвоив префикс: er holt … ein, holte … ein, hat … eingeholt. Објектот е во акузатив. Значењето собирање е формално и се користи во официјалниот јазик; значењето стигнување се однесува на движење или натпревар."
@@ -21384,7 +21384,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "вклучува • вклучи",
+    "lv": "заклучува • заклучи • вклучува • вклучи",
     "level": "B1"
   },
   {
@@ -25122,7 +25122,7 @@ const B1_WORDS = [
   },
   {
     "de": "extra",
-    "lv": "специјален • посебен",
+    "lv": "одделно • дополнително • специјален • посебен",
     "level": "B1"
   },
   {
@@ -25153,7 +25153,7 @@ const B1_WORDS = [
   },
   {
     "de": "fade",
-    "lv": "досаден",
+    "lv": "безвкусен • досаден",
     "level": "B1"
   },
   {
@@ -33432,7 +33432,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "освен тоа • покрај тоа",
+    "lv": "за ова • освен тоа • покрај тоа",
     "level": "B1"
   },
   {
@@ -35802,7 +35802,7 @@ const B1_WORDS = [
   },
   {
     "de": "inständig",
-    "lv": "упорен • настојчив",
+    "lv": "усрден • упорен • настојчив",
     "level": "B1"
   },
   {
@@ -39934,7 +39934,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "зелка",
+    "lv": "билка • зелка",
     "level": "B1"
   },
   {
@@ -53611,12 +53611,12 @@ const B1_WORDS = [
   },
   {
     "de": "reißen",
-    "lv": "се кине • се скине • пука",
+    "lv": "кине • скине • се кине • се скине • пука",
     "level": "B1",
     "study": {
       "id": "b1-reißen",
       "layout": "standardStudy",
-      "translation": "се кине • се скине • пука",
+      "translation": "кине • скине • се кине • се скине • пука",
       "explanation": [
         "Главна идеја: reißen е силен глагол. Без објект значи да се кине, да пука (Das Seil reißt), а со објект – да кинеш, да влечеш со сила (Er reißt das Papier).",
         "Форми: er reißt, riss, hat gerissen / ist gerissen. Ако нешто само се скине, се користи sein (Das Seil ist gerissen); ако некој кине или влече, се користи haben (Er hat ein Loch in die Hose gerissen).",
@@ -64742,7 +64742,7 @@ const B1_WORDS = [
     "de": "Tagung",
     "de_article": "die",
     "de_plural": "die Tagungen",
-    "lv": "седница • собир",
+    "lv": "конференција • седница • собир",
     "level": "B1"
   },
   {
@@ -67160,12 +67160,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "се занимава",
+    "lv": "тера • се занимава",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "се занимава",
+      "translation": "тера • се занимава",
       "explanation": [
         "Клучна идеја: treiben во едно од најчестите значења значи се занимава со нешто (Sport treiben, Handel treiben, Unsinn treiben). Форми: treibt, trieb, hat getrieben. По него следува акузатив.",
         "Основното значење е тера, гони: Der Hirte treibt die Kühe auf die Weide. Кога нешто плови со струјата, treiben е непреоден и се користи sein: Das Boot ist ans Ufer getrieben. Изразот Was treibst du? значи Со што се занимаваш?"
@@ -67590,7 +67590,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "рита • ритне",
+    "lv": "стапнува • стапне • рита • ритне",
     "level": "B1"
   },
   {
@@ -72202,7 +72202,7 @@ const B1_WORDS = [
   },
   {
     "de": "sich versichern",
-    "lv": "се осигурува • се осигура",
+    "lv": "се уверува • се увери • се осигурува • се осигура",
     "level": "B1"
   },
   {

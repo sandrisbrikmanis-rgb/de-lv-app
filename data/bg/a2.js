@@ -25574,12 +25574,12 @@ const A2_WORDS = [
     "de": "Keyboard",
     "de_article": "das",
     "de_plural": "die Keyboards",
-    "lv": "клавиатура",
+    "lv": "синтезатор • клавиатура",
     "level": "A2",
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "клавиатура",
+      "translation": "синтезатор • клавиатура",
       "explanation": [
         "Накратко: das Keyboard е заемка. На немски най-често означава клавишен инструмент – електронен музикален инструмент, подобен на пиано, но понякога и компютърна клавиатура (под влияние на английския).",
         "Множественото число е die Keyboards. Думата е от среден род. Музикантът свири на Keyboard: Er spielt Keyboard.",

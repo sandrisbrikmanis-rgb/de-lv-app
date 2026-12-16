@@ -1127,7 +1127,7 @@ const A1_WORDS = [
   },
   {
     "de": "achten",
-    "lv": "iaktta • ge akt på",
+    "lv": "respektera • iaktta • ge akt på",
     "level": "A1"
   },
   {

@@ -4143,7 +4143,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "lepiť sa • držať sa",
+    "lv": "ručiť • lepiť sa • držať sa",
     "level": "C1"
   },
   {

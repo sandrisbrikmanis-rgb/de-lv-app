@@ -25574,12 +25574,12 @@ const A2_WORDS = [
     "de": "Keyboard",
     "de_article": "das",
     "de_plural": "die Keyboards",
-    "lv": "klawiatura",
+    "lv": "keyboard • klawiatura",
     "level": "A2",
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "klawiatura",
+      "translation": "keyboard • klawiatura",
       "explanation": [
         "Główna myśl: das Keyboard to zapożyczenie. Po niemiecku najczęściej oznacza instrument klawiszowy, czyli elektroniczny instrument podobny do pianina, a czasem także klawiaturę komputera (pod wpływem anglicyzmów).",
         "Liczba mnoga to die Keyboards. Rzeczownik jest rodzaju nijakiego. Muzyk gra na keyboardzie: Er spielt Keyboard.",

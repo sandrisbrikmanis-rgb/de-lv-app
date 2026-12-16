@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "I gennemsnit",
+    "lv": "Gennemsnitlig • I gennemsnit",
     "level": "C1"
   },
   {
@@ -4140,7 +4140,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "At klæbe • At sidde fast",
+    "lv": "At hæfte • At klæbe • At sidde fast",
     "level": "C1"
   },
   {

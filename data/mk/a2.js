@@ -25574,12 +25574,12 @@ const A2_WORDS = [
     "de": "Keyboard",
     "de_article": "das",
     "de_plural": "die Keyboards",
-    "lv": "тастатура",
+    "lv": "клавијатура • тастатура",
     "level": "A2",
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "тастатура",
+      "translation": "клавијатура • тастатура",
       "explanation": [
         "Главна идеја: das Keyboard е позајмен збор. Во германскиот најчесто значи клавијатура, електронски музички инструмент сличен на пијано, но понекогаш и компјутерска тастатура (под влијание на англискиот).",
         "Множината е die Keyboards. Зборот е од среден род. Музичарот свири Keyboard: Er spielt Keyboard.",

@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "postojati",
+    "lv": "položiti (ispit) • postojati",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "postojati",
+      "translation": "položiti (ispit) • postojati",
       "explanation": [
         "Glavna ideja: bestehen je višeznačan glagol. Prvo značenje je postojati: Die Firma besteht seit 1990. Neodvojiv je; ima jaku promenu: besteht, bestand, hat bestanden.",
         "Važne veze: bestehen aus + dativ (sastojati se od), auf + dativ bestehen (insistirati na): Er besteht auf seinem Recht; sa akuzativom — položiti ispit: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "pribaviti • prikupiti",
+    "lv": "sustići • pribaviti • prikupiti",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "pribaviti • prikupiti",
+      "translation": "sustići • pribaviti • prikupiti",
       "explanation": [
         "Glavna ideja: einholen znači pribaviti, prikupiti – informacije, dozvolu, savet, ponudu: eine Genehmigung einholen. U drugom značenju to je stići nekoga ili nadoknaditi zaostatak: den Läufer einholen, einen Rückstand einholen.",
         "Glagol sa odvojivim prefiksom: er holt … ein, holte … ein, hat … eingeholt. Dopuna je u akuzativu. Značenje „pribaviti” je formalno i koristi se u službenom jeziku; značenje „stići” odnosi se na kretanje ili takmičenje."
@@ -39934,7 +39934,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "kupus",
+    "lv": "lekovita biljka • kupus",
     "level": "B1"
   },
   {
@@ -53611,12 +53611,12 @@ const B1_WORDS = [
   },
   {
     "de": "reißen",
-    "lv": "cepati se • kidati se",
+    "lv": "cepati • kidati • cepati se • kidati se",
     "level": "B1",
     "study": {
       "id": "b1-reißen",
       "layout": "standardStudy",
-      "translation": "cepati se • kidati se",
+      "translation": "cepati • kidati • cepati se • kidati se",
       "explanation": [
         "Osnovna ideja: reißen je jak glagol. Bez objekta znači pucati, kidati se (Das Seil reißt), a sa objektom – cepati, trgnuti (Er reißt das Papier).",
         "Oblici: er reißt, riss, hat gerissen / ist gerissen. Ako nešto samo pukne, koristi se sein (Das Seil ist gerissen); ako neko cepa ili vuče, koristi se haben (Er hat ein Loch in die Hose gerissen).",
@@ -67160,12 +67160,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "baviti se",
+    "lv": "terati • baviti se",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "baviti se",
+      "translation": "terati • baviti se",
       "explanation": [
         "Glavna ideja: treiben u jednom od najčešćih značenja znači baviti se nečim (Sport treiben, Handel treiben, Unsinn treiben). Oblici: treibt, trieb, hat getrieben. Posle njega dolazi akuzativ.",
         "Osnovno značenje je terati, goniti: Der Hirte treibt die Kühe auf die Weide. Kada nešto pluta niz struju, treiben je neprelazan i koristi se sein: Das Boot ist ans Ufer getrieben. Izraz Was treibst du? znači Čime se baviš?"
@@ -67590,7 +67590,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "udariti nogom • šutnuti",
+    "lv": "stupiti • udariti nogom • šutnuti",
     "level": "B1"
   },
   {

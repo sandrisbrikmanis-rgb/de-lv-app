@@ -25573,12 +25573,12 @@ const A2_WORDS = [
     "de": "Keyboard",
     "de_article": "das",
     "de_plural": "die Keyboards",
-    "lv": "tastatur",
+    "lv": "keyboard • tastatur",
     "level": "A2",
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "tastatur",
+      "translation": "keyboard • tastatur",
       "explanation": [
         "Hovudpoeng: das Keyboard er eit lånord. På tysk tyder det oftast eit keyboard, eit elektronisk musikkinstrument som liknar eit piano, men stundom også tastatur til ei datamaskin (under engelsk påverknad).",
         "Fleirtal er die Keyboards. Ordet er inkjekjønn. Ein musikar spelar Keyboard: Er spielt Keyboard.",

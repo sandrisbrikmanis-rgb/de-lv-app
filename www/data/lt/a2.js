@@ -25572,12 +25572,12 @@ const A2_WORDS = [
     "de": "Keyboard",
     "de_article": "das",
     "de_plural": "die Keyboards",
-    "lv": "klaviatūra",
+    "lv": "sintezatorius • klaviatūra",
     "level": "A2",
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "klaviatūra",
+      "translation": "sintezatorius • klaviatūra",
       "explanation": [
         "Pagrindinė mintis: das Keyboard – skolinys. Vokiečių kalboje jis dažniausiai reiškia klavišinį instrumentą, elektroninį muzikos instrumentą, panašų į pianiną, bet kartais ir kompiuterio klaviatūrą (dėl anglų kalbos įtakos).",
         "Daugiskaita – die Keyboards. Žodis yra niekatrosios giminės. Muzikantas groja Keyboard: Er spielt Keyboard.",
@@ -28878,7 +28878,7 @@ const A2_WORDS = [
     "de": "Kugel",
     "de_article": "die",
     "de_plural": "die Kugeln",
-    "lv": "kulka",
+    "lv": "rutulys • kulka",
     "level": "A2"
   },
   {
@@ -41179,7 +41179,7 @@ const A2_WORDS = [
     "de": "Tanne",
     "de_article": "die",
     "de_plural": "die Tannen",
-    "lv": "eglė",
+    "lv": "kėnis • eglė",
     "level": "A2"
   },
   {

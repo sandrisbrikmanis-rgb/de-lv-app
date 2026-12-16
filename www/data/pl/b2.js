@@ -22574,7 +22574,7 @@ const B2_WORDS = [
     "de": "Spielgerät",
     "de_article": "das",
     "de_plural": "die Spielgeräte",
-    "lv": "sprzęt do gier sportowych",
+    "lv": "urządzenie do zabawy • sprzęt do gier sportowych",
     "level": "B2"
   },
   {
@@ -24580,12 +24580,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "zarządzić • polecić",
+    "lv": "zarządzić • polecić • dysponować",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "zarządzić • polecić",
+      "translation": "zarządzić • polecić • dysponować",
       "explanation": [
         "Główna myśl: verfügen w tym znaczeniu to czasownik urzędowy: decyzją władzy lub instytucji zarządzić, nakazać lub polecić (eine Maßnahme verfügen). Podmiotem jest zwykle urząd, dyrektor, sąd lub władca.",
         "Nierozdzielny przedrostek ver-: verfügt, verfügte, hat verfügt. Po nim może stać biernik (eine Ausgangssperre verfügen) lub zdanie z dass.",

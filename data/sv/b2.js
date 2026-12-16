@@ -24580,12 +24580,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "förordna • bestämma",
+    "lv": "förordna • bestämma • förfoga över",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "förordna • bestämma",
+      "translation": "förordna • bestämma • förfoga över",
       "explanation": [
         "Grundtanke: verfügen är i den här betydelsen ett officiellt verb: att genom ett beslut av en myndighet eller makthavare bestämma, beordra eller förordna (eine Maßnahme verfügen). Subjektet är oftast en myndighet, en direktör, en domstol eller en härskare.",
         "Oskiljbart prefix ver-: verfügt, verfügte, hat verfügt. Därefter kan ackusativ följa (eine Ausgangssperre verfügen) eller en dass-sats.",

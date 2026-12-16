@@ -5818,12 +5818,12 @@ const B1_WORDS = [
     "de": "Aussicht",
     "de_article": "die",
     "de_plural": "die Aussichten",
-    "lv": "перспектива",
+    "lv": "краєвид • перспектива",
     "level": "B1",
     "study": {
       "id": "b1-aussicht",
       "layout": "standardStudy",
-      "translation": "перспектива",
+      "translation": "краєвид • перспектива",
       "explanation": [
         "Головна думка: die Aussicht (часто в множині die Aussichten) означає шанси або перспективу — те, чого можна очікувати в майбутньому. В однині die Aussicht часто означає також вид із вікна чи балкона: eine schöne Aussicht.",
         "У значенні перспективи вживають auf + знахідний відмінок: die Aussicht auf Erfolg (шанси на успіх), die Aussicht auf einen Job. Вирази: gute Aussichten haben, etwas in Aussicht stellen (обіцяти щось), in Aussicht haben (мати перспективу щось отримати).",
@@ -6165,7 +6165,7 @@ const B1_WORDS = [
   },
   {
     "de": "aussprechen",
-    "lv": "висловлювати • висловити",
+    "lv": "вимовляти • вимовити • висловлювати • висловити",
     "level": "B1"
   },
   {
@@ -9767,7 +9767,7 @@ const B1_WORDS = [
     "de": "Bescheid",
     "de_article": "der",
     "de_plural": "die Bescheide",
-    "lv": "відповідь",
+    "lv": "повідомлення • відповідь",
     "level": "B1"
   },
   {
@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "існувати",
+    "lv": "скласти (іспит) • існувати",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "існувати",
+      "translation": "скласти (іспит) • існувати",
       "explanation": [
         "Головна думка: bestehen — багатозначне дієслово. Перше значення — існувати: Die Firma besteht seit 1990. Невідокремлюване; сильне: besteht, bestand, hat bestanden.",
         "Важливі сполучення: bestehen aus + давальний відмінок (Dativ) (складатися з), auf + давальний bestehen (наполягати на): Er besteht auf seinem Recht; зі знахідним (Akkusativ) — скласти іспит: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "збирати • зібрати",
+    "lv": "наздоганяти • наздогнати • збирати • зібрати",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "збирати • зібрати",
+      "translation": "наздоганяти • наздогнати • збирати • зібрати",
       "explanation": [
         "Головна думка: einholen означає збирати, отримувати — інформацію, дозвіл, пораду, пропозицію: eine Genehmigung einholen. В іншому значенні це наздогнати когось або надолужити втрачене: den Läufer einholen, einen Rückstand einholen.",
         "Дієслово з відокремлюваним префіксом: er holt … ein, holte … ein, hat … eingeholt. Додаток стоїть в Akkusativ. Значення «збирати» формальне і вживається в офіційній мові; значення «наздоганяти» стосується руху або змагання."
@@ -21384,7 +21384,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "включати • включити",
+    "lv": "замикати • замкнути • включати • включити",
     "level": "B1"
   },
   {
@@ -24976,7 +24976,7 @@ const B1_WORDS = [
     "de": "Ertrag",
     "de_article": "der",
     "de_plural": "die Erträge",
-    "lv": "прибуток",
+    "lv": "прибуток • урожай",
     "level": "B1"
   },
   {
@@ -25122,7 +25122,7 @@ const B1_WORDS = [
   },
   {
     "de": "extra",
-    "lv": "спеціальний",
+    "lv": "окремо • додатково • спеціальний",
     "level": "B1"
   },
   {
@@ -25153,7 +25153,7 @@ const B1_WORDS = [
   },
   {
     "de": "fade",
-    "lv": "нудний",
+    "lv": "прісний • нудний",
     "level": "B1"
   },
   {
@@ -33432,7 +33432,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "до того ж",
+    "lv": "для цього • до того ж",
     "level": "B1"
   },
   {
@@ -35802,7 +35802,7 @@ const B1_WORDS = [
   },
   {
     "de": "inständig",
-    "lv": "наполегливий",
+    "lv": "благальний • наполегливий",
     "level": "B1"
   },
   {
@@ -39934,7 +39934,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "капуста",
+    "lv": "зілля • капуста",
     "level": "B1"
   },
   {
@@ -50367,7 +50367,7 @@ const B1_WORDS = [
     "de": "Pastor",
     "de_article": "der",
     "de_plural": "die Pastoren",
-    "lv": "лютеранський пастор",
+    "lv": "пастор",
     "level": "B1"
   },
   {
@@ -53612,12 +53612,12 @@ const B1_WORDS = [
   },
   {
     "de": "reißen",
-    "lv": "рватися • порватися",
+    "lv": "рвати • порвати • рватися • порватися",
     "level": "B1",
     "study": {
       "id": "b1-reißen",
       "layout": "standardStudy",
-      "translation": "рватися • порватися",
+      "translation": "рвати • порвати • рватися • порватися",
       "explanation": [
         "Основна думка: reißen — сильне дієслово. Без додатка воно означає рватися, розриватися (Das Seil reißt), а з додатком – рвати, розривати (Er reißt das Papier).",
         "Форми: er reißt, riss, hat gerissen / ist gerissen. Якщо щось розривається само, уживають sein (Das Seil ist gerissen); якщо хтось рве чи тягне, уживають haben (Er hat ein Loch in die Hose gerissen).",
@@ -64743,7 +64743,7 @@ const B1_WORDS = [
     "de": "Tagung",
     "de_article": "die",
     "de_plural": "die Tagungen",
-    "lv": "засідання",
+    "lv": "конференція • засідання",
     "level": "B1"
   },
   {
@@ -67161,12 +67161,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "займатися • зайнятися",
+    "lv": "гнати • займатися • зайнятися",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "займатися • зайнятися",
+      "translation": "гнати • займатися • зайнятися",
       "explanation": [
         "Головна думка: treiben в одному з найчастіших значень — займатися чимось (Sport treiben, Handel treiben, Unsinn treiben). Форми: treibt, trieb, hat getrieben. Після нього іде знахідний відмінок.",
         "Основне значення — гнати, підганяти: Der Hirte treibt die Kühe auf die Weide. Коли щось пливе за течією, treiben неперехідне й вживається з sein: Das Boot ist ans Ufer getrieben. Вираз Was treibst du? означає «Чим ти займаєшся?»."
@@ -72203,7 +72203,7 @@ const B1_WORDS = [
   },
   {
     "de": "sich versichern",
-    "lv": "страхуватися • застрахуватися",
+    "lv": "переконуватися • переконатися • страхуватися • застрахуватися",
     "level": "B1"
   },
   {
@@ -72938,7 +72938,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "часто",
+    "lv": "багаторазовий • часто",
     "level": "B1"
   },
   {

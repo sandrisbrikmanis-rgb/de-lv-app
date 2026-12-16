@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "olla olemassa",
+    "lv": "läpäistä (koe) • olla olemassa",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "olla olemassa",
+      "translation": "läpäistä (koe) • olla olemassa",
       "explanation": [
         "Perusajatus: bestehen on monimerkityksinen verbi. Ensimmäinen merkitys on olla olemassa: Die Firma besteht seit 1990. Erottamaton; vahva taivutus: besteht, bestand, hat bestanden.",
         "Tärkeät rakenteet: bestehen aus + datiivi (koostua jostakin), auf + datiivi bestehen (vaatia jotakin, pitää kiinni jostakin): Er besteht auf seinem Recht; akkusatiivin kanssa — läpäistä koe: die Prüfung bestehen.",
@@ -67158,12 +67158,12 @@ const B1_WORDS = [
   },
   {
     "de": "treiben",
-    "lv": "harrastaa • harjoittaa",
+    "lv": "ajaa • harrastaa • harjoittaa",
     "level": "B1",
     "study": {
       "id": "b1-treiben",
       "layout": "standardStudy",
-      "translation": "harrastaa • harjoittaa",
+      "translation": "ajaa • harrastaa • harjoittaa",
       "explanation": [
         "Perusajatus: treiben tarkoittaa yhdessä yleisimmistä merkityksistään harrastaa tai harjoittaa jotakin (Sport treiben, Handel treiben, Unsinn treiben). Muodot: treibt, trieb, hat getrieben. Sen jälkeen tulee akkusatiivi.",
         "Perusmerkitys on ajaa, ajella (eläimiä): Der Hirte treibt die Kühe auf die Weide. Kun jokin ajelehtii virran mukana, treiben on intransitiivinen ja käytetään sein-verbiä: Das Boot ist ans Ufer getrieben. Ilmaus Was treibst du? tarkoittaa ’Mitä puuhailet?’"
@@ -72200,7 +72200,7 @@ const B1_WORDS = [
   },
   {
     "de": "sich versichern",
-    "lv": "ottaa vakuutus",
+    "lv": "varmistua • ottaa vakuutus",
     "level": "B1"
   },
   {

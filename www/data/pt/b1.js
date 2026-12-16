@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "existir",
+    "lv": "passar (num exame) • existir",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "existir",
+      "translation": "passar (num exame) • existir",
       "explanation": [
         "Ideia principal: bestehen é um verbo com vários sentidos. O primeiro é existir: Die Firma besteht seit 1990. É inseparável e de conjugação forte: besteht, bestand, hat bestanden.",
         "Combinações importantes: bestehen aus + dativo (ser composto por), auf + dativo bestehen (insistir em): Er besteht auf seinem Recht; com acusativo — passar num exame: die Prüfung bestehen.",
@@ -20871,12 +20871,12 @@ const B1_WORDS = [
   },
   {
     "de": "einholen",
-    "lv": "obter • recolher",
+    "lv": "alcançar • obter • recolher",
     "level": "B1",
     "study": {
       "id": "b1-einholen",
       "layout": "standardStudy",
-      "translation": "obter • recolher",
+      "translation": "alcançar • obter • recolher",
       "explanation": [
         "Ideia principal: einholen significa recolher, obter – informações, uma autorização, um conselho, uma proposta: eine Genehmigung einholen. Noutro sentido, significa alcançar alguém ou recuperar o atraso: den Läufer einholen, einen Rückstand einholen.",
         "Verbo separável: er holt … ein, holte … ein, hat … eingeholt. O complemento está no acusativo. O sentido de recolha é formal e usa-se na linguagem oficial; o sentido de alcançar refere-se a movimento ou a competição."
@@ -21384,7 +21384,7 @@ const B1_WORDS = [
   },
   {
     "de": "einschließen",
-    "lv": "incluir",
+    "lv": "trancar • incluir",
     "level": "B1"
   },
   {
@@ -33431,7 +33431,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "além disso",
+    "lv": "para isso • além disso",
     "level": "B1"
   },
   {
@@ -39933,7 +39933,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "couve",
+    "lv": "erva • couve",
     "level": "B1"
   },
   {
@@ -67589,7 +67589,7 @@ const B1_WORDS = [
   },
   {
     "de": "treten",
-    "lv": "dar um pontapé",
+    "lv": "pisar • dar um pontapé",
     "level": "B1"
   },
   {
@@ -72200,7 +72200,7 @@ const B1_WORDS = [
   },
   {
     "de": "sich versichern",
-    "lv": "fazer um seguro",
+    "lv": "certificar-se • fazer um seguro",
     "level": "B1"
   },
   {
@@ -72935,7 +72935,7 @@ const B1_WORDS = [
   },
   {
     "de": "vielfach",
-    "lv": "muitas vezes • frequentemente",
+    "lv": "múltiplo • muitas vezes • frequentemente",
     "level": "B1"
   },
   {

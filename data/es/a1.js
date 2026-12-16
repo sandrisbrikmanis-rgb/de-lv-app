@@ -1128,7 +1128,7 @@ const A1_WORDS = [
   },
   {
     "de": "achten",
-    "lv": "prestar atención",
+    "lv": "respetar • prestar atención",
     "level": "A1"
   },
   {

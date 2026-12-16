@@ -10371,12 +10371,12 @@ const B1_WORDS = [
   },
   {
     "de": "bestehen",
-    "lv": "esistere",
+    "lv": "superare (un esame) • esistere",
     "level": "B1",
     "study": {
       "id": "b1-bestehen",
       "layout": "standardStudy",
-      "translation": "esistere",
+      "translation": "superare (un esame) • esistere",
       "explanation": [
         "Idea principale: bestehen è un verbo con molti significati. Il primo è esistere: Die Firma besteht seit 1990. Inseparabile; verbo forte: besteht, bestand, hat bestanden.",
         "Combinazioni importanti: bestehen aus + dativo (essere composto da), auf + dativo bestehen (insistere su): Er besteht auf seinem Recht; con l'accusativo — superare un esame: die Prüfung bestehen.",
@@ -33431,7 +33431,7 @@ const B1_WORDS = [
   },
   {
     "de": "hierzu",
-    "lv": "inoltre • in aggiunta",
+    "lv": "a questo scopo • inoltre • in aggiunta",
     "level": "B1"
   },
   {
@@ -39932,7 +39932,7 @@ const B1_WORDS = [
     "de": "Kraut",
     "de_article": "das",
     "de_plural": "die Kräuter",
-    "lv": "cavolo",
+    "lv": "erba • cavolo",
     "level": "B1"
   },
   {

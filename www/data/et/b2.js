@@ -1388,7 +1388,7 @@ const B2_WORDS = [
   },
   {
     "de": "affig",
-    "lv": "edev • upsakas",
+    "lv": "ebaloomulik • edev • upsakas",
     "level": "B2"
   },
   {
@@ -18409,7 +18409,7 @@ const B2_WORDS = [
   },
   {
     "de": "leiblich",
-    "lv": "kehaline",
+    "lv": "lihane • kehaline",
     "level": "B2"
   },
   {
@@ -20855,7 +20855,7 @@ const B2_WORDS = [
   },
   {
     "de": "regellos",
-    "lv": "ebaregulaarne",
+    "lv": "ebaregulaarne • korrapäratu",
     "level": "B2"
   },
   {
@@ -22579,7 +22579,7 @@ const B2_WORDS = [
     "de": "Spielgerät",
     "de_article": "das",
     "de_plural": "die Spielgeräte",
-    "lv": "sportmängude inventar",
+    "lv": "mänguvahend • sportmängude inventar",
     "level": "B2"
   },
   {
@@ -24578,12 +24578,12 @@ const B2_WORDS = [
   },
   {
     "de": "verfügen",
-    "lv": "käsutama • määrama • korraldama",
+    "lv": "käsutama • määrama • korraldama • käsutuses olema",
     "level": "B2",
     "study": {
       "id": "b2-verf-gen",
       "layout": "standardStudy",
-      "translation": "käsutama • määrama • korraldama",
+      "translation": "käsutama • määrama • korraldama • käsutuses olema",
       "explanation": [
         "Põhimõte: verfügen on selles tähenduses ametlik tegusõna: võimu või asutuse otsusega määrama, käskima või korraldama (eine Maßnahme verfügen). Alus on tavaliselt asutus, direktor, kohus või valitseja.",
         "Lahutamatu eesliide ver-: verfügt, verfügte, hat verfügt. Sellele võib järgneda akusatiiv (eine Ausgangssperre verfügen) või dass-lause.",

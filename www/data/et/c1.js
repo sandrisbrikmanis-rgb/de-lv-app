@@ -15,7 +15,7 @@ const C1_WORDS = [
     "de": "Auswirkung",
     "de_article": "die",
     "de_plural": "die Auswirkungen",
-    "lv": "mõju",
+    "lv": "tagajärg • mõju",
     "level": "C1"
   },
   {
@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "keskmiselt",
+    "lv": "keskmine • keskmiselt",
     "level": "C1"
   },
   {

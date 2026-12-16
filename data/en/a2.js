@@ -28886,7 +28886,7 @@ const A2_WORDS = [
     "de": "Kugel",
     "de_article": "die",
     "de_plural": "die Kugeln",
-    "lv": "Bullet",
+    "lv": "Ball • Sphere • Bullet",
     "level": "A2"
   },
   {

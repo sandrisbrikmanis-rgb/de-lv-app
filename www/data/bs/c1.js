@@ -15,7 +15,7 @@ const C1_WORDS = [
     "de": "Auswirkung",
     "de_article": "die",
     "de_plural": "die Auswirkungen",
-    "lv": "uticaj",
+    "lv": "posljedica • uticaj",
     "level": "C1"
   },
   {
@@ -4142,7 +4142,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "zalijepiti se • biti zalijepljen",
+    "lv": "odgovarati (za) • zalijepiti se • biti zalijepljen",
     "level": "C1"
   },
   {

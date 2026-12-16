@@ -28883,7 +28883,7 @@ const A2_WORDS = [
     "de": "Kugel",
     "de_article": "die",
     "de_plural": "die Kugeln",
-    "lv": "bala",
+    "lv": "bola • esfera • bala",
     "level": "A2"
   },
   {

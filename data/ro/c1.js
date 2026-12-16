@@ -4143,7 +4143,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "a adera • a se lipi",
+    "lv": "a răspunde (pentru) • a adera • a se lipi",
     "level": "C1"
   },
   {

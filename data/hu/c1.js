@@ -4142,7 +4142,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "tapad • ragad",
+    "lv": "felel • tapad • ragad",
     "level": "C1"
   },
   {

@@ -23639,12 +23639,12 @@ const A1_WORDS = [
   },
   {
     "de": "sie",
-    "lv": "þeir • þær • þau",
+    "lv": "hún • þeir • þær • þau",
     "level": "A1",
     "study": {
       "id": "a1-sie-study",
       "layout": "standardStudy",
-      "translation": "þeir • þær • þau",
+      "translation": "hún • þeir • þær • þau",
       "explanation": [
         "Aðalatriðið: sie er persónufornafn í 3. persónu. Í eintölu merkir það hún (sie ist), í fleirtölu þeir, þær eða þau (sie sind). Endingin á sagnorðinu sýnir hvort er átt við: sie kommt (hún) og sie kommen (þau).",
         "Föll: þolfall sie (ich sehe sie), þágufall í eintölu ihr, í fleirtölu ihnen. Um hlut með kvenkyns greini má líka nota sie: die Tasche – sie (taskan – hún).",

@@ -11063,7 +11063,7 @@ const B2_WORDS = [
     "de": "Erreger",
     "de_article": "der",
     "de_plural": "die Erreger",
-    "lv": "agent patogen • virus",
+    "lv": "agent patogen",
     "level": "B2"
   },
   {
@@ -22574,7 +22574,7 @@ const B2_WORDS = [
     "de": "Spielgerät",
     "de_article": "das",
     "de_plural": "die Spielgeräte",
-    "lv": "echipament sportiv",
+    "lv": "echipament de joacă • echipament sportiv",
     "level": "B2"
   },
   {

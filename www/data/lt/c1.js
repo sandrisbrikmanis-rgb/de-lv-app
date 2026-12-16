@@ -15,7 +15,7 @@ const C1_WORDS = [
     "de": "Auswirkung",
     "de_article": "die",
     "de_plural": "die Auswirkungen",
-    "lv": "poveikis • įtaka",
+    "lv": "padarinys • poveikis • įtaka",
     "level": "C1"
   },
   {
@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "vidutiniškai",
+    "lv": "vidutinis • vidutiniškai",
     "level": "C1"
   },
   {
@@ -4143,7 +4143,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "prilipti • būti prilipusiam",
+    "lv": "atsakyti • prilipti • būti prilipusiam",
     "level": "C1"
   },
   {
@@ -4843,7 +4843,7 @@ const C1_WORDS = [
   },
   {
     "de": "synchronisieren",
-    "lv": "dubliuoti filmą",
+    "lv": "sinchronizuoti • dubliuoti filmą",
     "level": "C1"
   },
   {
@@ -4928,12 +4928,12 @@ const C1_WORDS = [
   },
   {
     "de": "verabschieden",
-    "lv": "atsisveikinti • išlydėti",
+    "lv": "atsisveikinti • išlydėti • priimti (įstatymą)",
     "level": "C1",
     "study": {
       "id": "c1-verabschieden",
       "layout": "standardStudy",
-      "translation": "atsisveikinti • išlydėti",
+      "translation": "atsisveikinti • išlydėti • priimti (įstatymą)",
       "explanation": [
         "Pagrindinė mintis: sich verabschieden reiškia atsisveikinti su kuo nors: Ich verabschiede mich von dir. Asmuo, su kuriuo atsisveikinama, nurodomas su von + Dativ.",
         "Sangrąžinis veiksmažodis: ich verabschiede mich, er verabschiedet sich, verabschiedete sich, hat sich verabschiedet. Be sich verabschieden gali reikšti išlydėti ką nors, atsisveikinti su kuo nors (der Direktor wurde in den Ruhestand verabschiedet) arba priimti įstatymą (ein Gesetz verabschieden).",

@@ -347,7 +347,7 @@ const C1_WORDS = [
   },
   {
     "de": "durchschnittlich",
-    "lv": "просечно",
+    "lv": "просечен • просечно",
     "level": "C1"
   },
   {
@@ -4144,7 +4144,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "се лепи • се залепи",
+    "lv": "одговара (за) • се лепи • се залепи",
     "level": "C1"
   },
   {
@@ -4929,12 +4929,12 @@ const C1_WORDS = [
   },
   {
     "de": "verabschieden",
-    "lv": "се простува • се прости • се збогува",
+    "lv": "се простува • се прости • се збогува • донесува (закон)",
     "level": "C1",
     "study": {
       "id": "c1-verabschieden",
       "layout": "standardStudy",
-      "translation": "се простува • се прости • се збогува",
+      "translation": "се простува • се прости • се збогува • донесува (закон)",
       "explanation": [
         "Главна идеја: sich verabschieden значи се збогува, се простува со некого: Ich verabschiede mich von dir. Лицето со кое се збогуваш следува со von + датив.",
         "Повратен глагол: ich verabschiede mich, er verabschiedet sich, verabschiedete sich, hat sich verabschiedet. Без sich, verabschieden може да значи да испрати некого, да се збогува со некого (der Direktor wurde in den Ruhestand verabschiedet) или да се донесе закон (ein Gesetz verabschieden).",

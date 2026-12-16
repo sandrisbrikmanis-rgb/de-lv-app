@@ -23647,12 +23647,12 @@ const A1_WORDS = [
   },
   {
     "de": "sie",
-    "lv": "тие",
+    "lv": "таа • тие",
     "level": "A1",
     "study": {
       "id": "a1-sie-study",
       "layout": "standardStudy",
-      "translation": "тие",
+      "translation": "таа • тие",
       "explanation": [
         "Главна идеја: sie е лична заменка за 3. лице. Во еднина значи таа (sie ist), во множина — тие (sie sind). Наставката на глаголот покажува кое од двете се мисли: sie kommt (таа) и sie kommen (тие).",
         "Падежи: акузатив sie (ich sehe sie), датив во еднина ihr, во множина ihnen. Ако се зборува за предмет со член од женски род, и тој може да се замени со sie: die Tasche – sie.",
