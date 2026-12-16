@@ -4734,7 +4734,7 @@ const A2_WORDS = [
   },
   {
     "de": "aufdrängen",
-    "lv": "nametnuti se • nametati se",
+    "lv": "nametnuti • nametati",
     "level": "A2"
   },
   {

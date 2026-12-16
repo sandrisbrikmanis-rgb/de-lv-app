@@ -440,7 +440,7 @@ const C2_WORDS = [
     "de": "Streichinstrument",
     "de_article": "das",
     "de_plural": "die Streichinstrumente",
-    "lv": "струнен инструмент",
+    "lv": "лъков инструмент",
     "level": "C2"
   },
   {
@@ -839,7 +839,7 @@ const C2_WORDS = [
     "de": "Bereitschaftsdienst",
     "de_article": "der",
     "de_plural": "die Bereitschaftsdienste",
-    "lv": "дежурство • оперативна служба",
+    "lv": "дежурство",
     "level": "C2"
   },
   {
@@ -1310,7 +1310,7 @@ const C2_WORDS = [
     "de": "Lebenserhaltungstrieb",
     "de_article": "der",
     "de_plural": "die Lebenserhaltungstriebe",
-    "lv": "жизнен инстинкт",
+    "lv": "инстинкт за самосъхранение",
     "level": "C2"
   },
   {

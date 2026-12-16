@@ -23783,7 +23783,7 @@ const A2_WORDS = [
     "de": "Kaffeemaschine",
     "de_article": "die",
     "de_plural": "die Kaffeemaschinen",
-    "lv": "kavos automatas",
+    "lv": "kavos aparatas",
     "level": "A2"
   },
   {

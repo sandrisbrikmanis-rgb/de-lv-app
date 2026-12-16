@@ -4639,7 +4639,7 @@ const B2_WORDS = [
     "de": "Blindgänger",
     "de_article": "der",
     "de_plural": "die Blindgänger",
-    "lv": "Unexploded bomb • Projectile",
+    "lv": "Unexploded bomb • Dud",
     "level": "B2"
   },
   {
@@ -5160,7 +5160,7 @@ const B2_WORDS = [
     "de": "Dämpfer",
     "de_article": "der",
     "de_plural": "die Dämpfer",
-    "lv": "Attenuator",
+    "lv": "Damper • Mute",
     "level": "B2"
   },
   {
@@ -5567,7 +5567,7 @@ const B2_WORDS = [
     "de": "Datenspeicher",
     "de_article": "der",
     "de_plural": "die Datenspeicher",
-    "lv": "Computer memory",
+    "lv": "Data storage • Memory",
     "level": "B2"
   },
   {
@@ -11622,7 +11622,7 @@ const B2_WORDS = [
     "de": "Festigkeit",
     "de_article": "die",
     "de_plural": "die Festigkeiten",
-    "lv": "Hardness",
+    "lv": "Firmness • Strength",
     "level": "B2"
   },
   {
@@ -13177,7 +13177,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelegen",
-    "lv": "Convenient • Handy • Situated • Remote",
+    "lv": "Convenient • Handy • Situated",
     "level": "B2"
   },
   {
@@ -13527,7 +13527,7 @@ const B2_WORDS = [
   },
   {
     "de": "geraten",
-    "lv": "Arrive • Get into • Give in • Turn out well • Bump into",
+    "lv": "Get into • End up • Turn out well",
     "level": "B2"
   },
   {
@@ -18113,7 +18113,7 @@ const B2_WORDS = [
   },
   {
     "de": "leiblich",
-    "lv": "Carnal",
+    "lv": "Biological • Bodily",
     "level": "B2"
   },
   {
@@ -21092,7 +21092,7 @@ const B2_WORDS = [
     "de": "Schauplatz",
     "de_article": "der",
     "de_plural": "die Schauplätze",
-    "lv": "The arena",
+    "lv": "Scene • Setting",
     "level": "B2"
   },
   {
@@ -26947,12 +26947,12 @@ const B2_WORDS = [
   },
   {
     "de": "zuwider",
-    "lv": "Against • Contrary to • Dislike",
+    "lv": "Against • Contrary to • Repugnant",
     "level": "B2",
     "study": {
       "id": "b2-zuwider",
       "layout": "standardStudy",
-      "translation": "Against • Contrary to • Dislike",
+      "translation": "Against • Contrary to • Repugnant",
       "explanation": [
         "Main idea: zuwider is a word used with the dative in two ways. With sein – etwas ist mir zuwider – it means that something is repulsive, disgusts me or that I dislike it. After a noun – dem Gesetz zuwider – it means contrary to something.",
         "In the first sense zuwider is an adjective and is not declined: Das ist mir zuwider. In the second it usually follows a noun in the dative: dem Gesetz zuwider handeln. The separable verbs zuwiderhandeln (to act contrary to) and zuwiderlaufen (to run counter to) are often used there: Das läuft dem Plan zuwider.",
@@ -27153,7 +27153,7 @@ const B2_WORDS = [
   },
   {
     "de": "zweifellos",
-    "lv": "Unquestionable",
+    "lv": "Undoubtedly • Without doubt",
     "level": "B2"
   },
   {

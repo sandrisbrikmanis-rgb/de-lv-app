@@ -25436,7 +25436,7 @@ const B2_WORDS = [
   },
   {
     "de": "verstauchen",
-    "lv": "a-și scrânti • a-și luxa",
+    "lv": "a-și scrânti",
     "level": "B2"
   },
   {

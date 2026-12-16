@@ -13581,7 +13581,7 @@ const B1_WORDS = [
     "de": "Chipkarte",
     "de_article": "die",
     "de_plural": "die Chipkarten",
-    "lv": "платёжная карта",
+    "lv": "чип-карта • смарт-карта",
     "level": "B1"
   },
   {
@@ -21145,7 +21145,7 @@ const B1_WORDS = [
   },
   {
     "de": "einordnen",
-    "lv": "включать • включить",
+    "lv": "упорядочивать • распределять",
     "level": "B1"
   },
   {
@@ -26730,7 +26730,7 @@ const B1_WORDS = [
     "de": "Folie",
     "de_article": "die",
     "de_plural": "die Folien",
-    "lv": "фольга",
+    "lv": "плёнка • фольга",
     "level": "B1"
   },
   {
@@ -51949,7 +51949,7 @@ const B1_WORDS = [
     "de": "Prozentsatz",
     "de_article": "der",
     "de_plural": "die Prozentsätze",
-    "lv": "процентная ставка",
+    "lv": "процент • процентная доля",
     "level": "B1"
   },
   {
@@ -54014,7 +54014,7 @@ const B1_WORDS = [
     "de": "Rekorder",
     "de_article": "der",
     "de_plural": "die Rekorder",
-    "lv": "проигрыватель • магнитофон",
+    "lv": "магнитофон",
     "level": "B1"
   },
   {

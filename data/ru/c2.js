@@ -1075,7 +1075,7 @@ const C2_WORDS = [
     "de": "Dorfgemeinschaft",
     "de_article": "die",
     "de_plural": "die Dorfgemeinschaften",
-    "lv": "жители деревни",
+    "lv": "сельская община",
     "level": "C2"
   },
   {

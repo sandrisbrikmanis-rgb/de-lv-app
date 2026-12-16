@@ -20,7 +20,7 @@ const C1_WORDS = [
   },
   {
     "de": "umstritten",
-    "lv": "суперечливий",
+    "lv": "спірний",
     "level": "C1"
   },
   {
@@ -262,7 +262,7 @@ const C1_WORDS = [
     "de": "Bergwanderung",
     "de_article": "die",
     "de_plural": "die Bergwanderungen",
-    "lv": "гірський туризм • гірський похід",
+    "lv": "гірський похід",
     "level": "C1"
   },
   {
@@ -303,7 +303,7 @@ const C1_WORDS = [
     "de": "Autobahnbrücke",
     "de_article": "die",
     "de_plural": "die Autobahnbrücken",
-    "lv": "шляхопровід",
+    "lv": "міст на автомагістралі",
     "level": "C1"
   },
   {
@@ -2369,7 +2369,7 @@ const C1_WORDS = [
   },
   {
     "de": "beanspruchen",
-    "lv": "вимагати • претендувати • бути завантаженим",
+    "lv": "вимагати • претендувати",
     "level": "C1"
   },
   {
@@ -2611,7 +2611,7 @@ const C1_WORDS = [
     "de": "Berufsberater",
     "de_article": "der",
     "de_plural": "die Berufsberater",
-    "lv": "консультант із працевлаштування",
+    "lv": "консультант із профорієнтації",
     "level": "C1"
   },
   {
@@ -5291,7 +5291,7 @@ const C1_WORDS = [
   },
   {
     "de": "vervollkommnen",
-    "lv": "удосконалювати • удосконалити • доповнювати • доповнити",
+    "lv": "удосконалювати • удосконалити",
     "level": "C1"
   },
   {

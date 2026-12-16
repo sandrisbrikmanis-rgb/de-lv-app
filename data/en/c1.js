@@ -2608,7 +2608,7 @@ const C1_WORDS = [
     "de": "Berufsberater",
     "de_article": "der",
     "de_plural": "die Berufsberater",
-    "lv": "Employment consultant",
+    "lv": "Careers adviser",
     "level": "C1"
   },
   {

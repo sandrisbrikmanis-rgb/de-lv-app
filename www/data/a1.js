@@ -18022,7 +18022,7 @@ const A1_WORDS = [
   },
   {
     "de": "mögen",
-    "lv": "vēlēties • gribēt",
+    "lv": "patikt • gribēt",
     "level": "A1",
     "study": {
       "id": "a1-mögen",

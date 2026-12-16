@@ -25434,7 +25434,7 @@ const B2_WORDS = [
   },
   {
     "de": "verstauchen",
-    "lv": "megrándít • kificamít",
+    "lv": "megrándít",
     "level": "B2"
   },
   {

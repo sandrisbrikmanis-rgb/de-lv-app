@@ -3367,7 +3367,7 @@ const B1_WORDS = [
   },
   {
     "de": "abwechseln",
-    "lv": "keisti",
+    "lv": "kaitalioti • keistis",
     "level": "B1"
   },
   {
@@ -4827,7 +4827,7 @@ const B1_WORDS = [
     "de": "Antrieb",
     "de_article": "der",
     "de_plural": "die Antriebe",
-    "lv": "variklis",
+    "lv": "pavara • varomoji jėga",
     "level": "B1"
   },
   {
@@ -13581,7 +13581,7 @@ const B1_WORDS = [
     "de": "Chipkarte",
     "de_article": "die",
     "de_plural": "die Chipkarten",
-    "lv": "mokėjimo kortelė",
+    "lv": "lustinė kortelė",
     "level": "B1"
   },
   {
@@ -21145,7 +21145,7 @@ const B1_WORDS = [
   },
   {
     "de": "einordnen",
-    "lv": "įtraukti",
+    "lv": "surūšiuoti • suskirstyti",
     "level": "B1"
   },
   {
@@ -26726,7 +26726,7 @@ const B1_WORDS = [
     "de": "Folie",
     "de_article": "die",
     "de_plural": "die Folien",
-    "lv": "aliuminio folija",
+    "lv": "folija • plėvelė",
     "level": "B1"
   },
   {
@@ -27984,7 +27984,7 @@ const B1_WORDS = [
     "de": "Gasthaus",
     "de_article": "das",
     "de_plural": "die Gasthäuser",
-    "lv": "viešbutis",
+    "lv": "užeiga • smuklė",
     "level": "B1"
   },
   {
@@ -37258,7 +37258,7 @@ const B1_WORDS = [
     "de": "Kantine",
     "de_article": "die",
     "de_plural": "die Kantinen",
-    "lv": "bufetas",
+    "lv": "valgykla",
     "level": "B1"
   },
   {
@@ -38650,7 +38650,7 @@ const B1_WORDS = [
     "de": "Klumpen",
     "de_article": "der",
     "de_plural": "die Klumpen",
-    "lv": "gabalas",
+    "lv": "gumulas • grumstas",
     "level": "B1"
   },
   {
@@ -38665,12 +38665,12 @@ const B1_WORDS = [
   },
   {
     "de": "knapp",
-    "lv": "skurdus",
+    "lv": "negausus • vos pakankamas",
     "level": "B1",
     "study": {
       "id": "b1-knapp",
       "layout": "standardStudy",
-      "translation": "skurdus",
+      "translation": "negausus • vos pakankamas",
       "explanation": [
         "Pagrindinė mintis: knapp yra būdvardis ir prieveiksmis. Apie laiką, pinigus ar atsargas jis reiškia, kad jų per mažai, kad jų stinga: Die Zeit ist knapp.",
         "Kaip prieveiksmis knapp reiškia vos vos, nedidele persvara (knapp gewinnen) arba nepilnas (knapp zwei Stunden). Apie drabužius jis reiškia per siaurą, per mažą.",
@@ -45826,7 +45826,7 @@ const B1_WORDS = [
     "de": "Makler",
     "de_article": "der",
     "de_plural": "die Makler",
-    "lv": "agentas",
+    "lv": "makleris • brokeris",
     "level": "B1"
   },
   {
@@ -50382,7 +50382,7 @@ const B1_WORDS = [
   },
   {
     "de": "peinlich",
-    "lv": "nemalonus",
+    "lv": "nepatogus • gėdingas",
     "level": "B1"
   },
   {
@@ -54011,7 +54011,7 @@ const B1_WORDS = [
     "de": "Rekorder",
     "de_article": "der",
     "de_plural": "die Rekorder",
-    "lv": "grotuvas",
+    "lv": "magnetofonas",
     "level": "B1"
   },
   {
@@ -57188,7 +57188,7 @@ const B1_WORDS = [
   },
   {
     "de": "schlendern",
-    "lv": "klaidžioti",
+    "lv": "vaikštinėti",
     "level": "B1"
   },
   {
@@ -58978,7 +58978,7 @@ const B1_WORDS = [
   },
   {
     "de": "schweigsam",
-    "lv": "tylus",
+    "lv": "nekalbus • tylus",
     "level": "B1"
   },
   {
@@ -62614,7 +62614,7 @@ const B1_WORDS = [
     "de": "Steingut",
     "de_article": "das",
     "de_plural": "die Steingute",
-    "lv": "keramika",
+    "lv": "fajansas",
     "level": "B1"
   },
   {
@@ -63610,7 +63610,7 @@ const B1_WORDS = [
   },
   {
     "de": "stramm",
-    "lv": "griežtas",
+    "lv": "įtemptas • standus",
     "level": "B1"
   },
   {
@@ -64161,7 +64161,7 @@ const B1_WORDS = [
   {
     "de": "Stuck",
     "de_article": "der",
-    "lv": "gipso skiedinys",
+    "lv": "stiukas",
     "level": "B1"
   },
   {

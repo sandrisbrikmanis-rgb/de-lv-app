@@ -38699,7 +38699,7 @@ const B1_WORDS = [
     "de": "Klumpen",
     "de_article": "der",
     "de_plural": "die Klumpen",
-    "lv": "tükk",
+    "lv": "kamakas • klomp",
     "level": "B1"
   },
   {
@@ -52148,7 +52148,7 @@ const B1_WORDS = [
     "de": "Quirl",
     "de_article": "der",
     "de_plural": "die Quirle",
-    "lv": "vahustaja",
+    "lv": "mänd • vispel",
     "level": "B1"
   },
   {

@@ -4731,7 +4731,7 @@ const A2_WORDS = [
   },
   {
     "de": "aufdrängen",
-    "lv": "þröngva sér upp á",
+    "lv": "þröngva upp á",
     "level": "A2"
   },
   {

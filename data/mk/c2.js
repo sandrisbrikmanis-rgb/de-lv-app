@@ -1075,7 +1075,7 @@ const C2_WORDS = [
     "de": "Dorfgemeinschaft",
     "de_article": "die",
     "de_plural": "die Dorfgemeinschaften",
-    "lv": "жители на селото",
+    "lv": "селска заедница",
     "level": "C2"
   },
   {
@@ -1310,7 +1310,7 @@ const C2_WORDS = [
     "de": "Lebenserhaltungstrieb",
     "de_article": "der",
     "de_plural": "die Lebenserhaltungstriebe",
-    "lv": "нагон за живот",
+    "lv": "нагон за самоодржување",
     "level": "C2"
   },
   {

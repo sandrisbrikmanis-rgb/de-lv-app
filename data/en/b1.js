@@ -3367,7 +3367,7 @@ const B1_WORDS = [
   },
   {
     "de": "abwechseln",
-    "lv": "To change",
+    "lv": "To alternate • To take turns",
     "level": "B1"
   },
   {
@@ -4623,7 +4623,7 @@ const B1_WORDS = [
   },
   {
     "de": "anstößig",
-    "lv": "Impolite",
+    "lv": "Offensive • Indecent",
     "level": "B1"
   },
   {
@@ -4826,7 +4826,7 @@ const B1_WORDS = [
     "de": "Antrieb",
     "de_article": "der",
     "de_plural": "die Antriebe",
-    "lv": "The engine",
+    "lv": "Drive • Propulsion",
     "level": "B1"
   },
   {
@@ -8027,7 +8027,7 @@ const B1_WORDS = [
   },
   {
     "de": "beherrschen",
-    "lv": "Manage",
+    "lv": "To control • To master",
     "level": "B1"
   },
   {
@@ -10709,7 +10709,7 @@ const B1_WORDS = [
   },
   {
     "de": "betragen",
-    "lv": "To reach",
+    "lv": "To amount to",
     "level": "B1"
   },
   {
@@ -13532,7 +13532,7 @@ const B1_WORDS = [
     "de": "Chipkarte",
     "de_article": "die",
     "de_plural": "die Chipkarten",
-    "lv": "Payment card",
+    "lv": "Chip card • Smart card",
     "level": "B1"
   },
   {
@@ -21063,7 +21063,7 @@ const B1_WORDS = [
   },
   {
     "de": "einordnen",
-    "lv": "To include",
+    "lv": "To arrange • To classify",
     "level": "B1"
   },
   {
@@ -27381,7 +27381,7 @@ const B1_WORDS = [
     "de": "Führer",
     "de_article": "der",
     "de_plural": "die Führer",
-    "lv": "Manager",
+    "lv": "Leader • Guide",
     "level": "B1"
   },
   {
@@ -27905,7 +27905,7 @@ const B1_WORDS = [
     "de": "Gasthaus",
     "de_article": "das",
     "de_plural": "die Gasthäuser",
-    "lv": "Hotel",
+    "lv": "Inn",
     "level": "B1"
   },
   {
@@ -29945,7 +29945,7 @@ const B1_WORDS = [
     "de": "Gestalt",
     "de_article": "die",
     "de_plural": "die Gestalten",
-    "lv": "Image",
+    "lv": "Figure • Shape",
     "level": "B1"
   },
   {
@@ -38557,7 +38557,7 @@ const B1_WORDS = [
     "de": "Klumpen",
     "de_article": "der",
     "de_plural": "die Klumpen",
-    "lv": "Piece",
+    "lv": "Lump • Clump",
     "level": "B1"
   },
   {
@@ -43310,7 +43310,7 @@ const B1_WORDS = [
     "de": "Länderspiel",
     "de_article": "das",
     "de_plural": "die Länderspiele",
-    "lv": "International competition",
+    "lv": "International match",
     "level": "B1"
   },
   {
@@ -45732,7 +45732,7 @@ const B1_WORDS = [
     "de": "Makler",
     "de_article": "der",
     "de_plural": "die Makler",
-    "lv": "Agent",
+    "lv": "Broker • Estate agent",
     "level": "B1"
   },
   {
@@ -51992,7 +51992,7 @@ const B1_WORDS = [
     "de": "Quirl",
     "de_article": "der",
     "de_plural": "die Quirle",
-    "lv": "Frother",
+    "lv": "Whisk",
     "level": "B1"
   },
   {
@@ -53908,7 +53908,7 @@ const B1_WORDS = [
     "de": "Rekorder",
     "de_article": "der",
     "de_plural": "die Rekorder",
-    "lv": "Player",
+    "lv": "Recorder",
     "level": "B1"
   },
   {
@@ -57081,7 +57081,7 @@ const B1_WORDS = [
   },
   {
     "de": "schlendern",
-    "lv": "To wander",
+    "lv": "To stroll",
     "level": "B1"
   },
   {
@@ -58869,7 +58869,7 @@ const B1_WORDS = [
   },
   {
     "de": "schweigsam",
-    "lv": "Quiet",
+    "lv": "Taciturn • Reticent",
     "level": "B1"
   },
   {
@@ -62503,7 +62503,7 @@ const B1_WORDS = [
     "de": "Steingut",
     "de_article": "das",
     "de_plural": "die Steingute",
-    "lv": "Ceramics",
+    "lv": "Earthenware",
     "level": "B1"
   },
   {
@@ -63502,7 +63502,7 @@ const B1_WORDS = [
   },
   {
     "de": "stramm",
-    "lv": "Strict",
+    "lv": "Tight • Taut",
     "level": "B1"
   },
   {
@@ -63530,7 +63530,7 @@ const B1_WORDS = [
     "de": "Strecke",
     "de_article": "die",
     "de_plural": "die Strecken",
-    "lv": "Stage",
+    "lv": "Stretch • Route • Distance",
     "level": "B1"
   },
   {

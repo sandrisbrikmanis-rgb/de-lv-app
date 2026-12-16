@@ -27415,7 +27415,7 @@ const B2_WORDS = [
   },
   {
     "de": "zweifellos",
-    "lv": "Uomtvistelig",
+    "lv": "Uden tvivl • Utvivlsomt",
     "level": "B2"
   },
   {

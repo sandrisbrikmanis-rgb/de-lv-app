@@ -8043,7 +8043,7 @@ const B1_WORDS = [
   },
   {
     "de": "beherrschen",
-    "lv": "apvaldīties • savaldīt",
+    "lv": "pārvaldīt • savaldīt",
     "level": "B1"
   },
   {
@@ -38965,7 +38965,7 @@ const B1_WORDS = [
     "de": "Kollegbuch",
     "de_article": "das",
     "de_plural": "die Kollegbücher",
-    "lv": "atzīmju grāmatiņa (studenta)",
+    "lv": "lekciju pierakstu klade",
     "level": "B1"
   },
   {

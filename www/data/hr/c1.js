@@ -2611,7 +2611,7 @@ const C1_WORDS = [
     "de": "Berufsberater",
     "de_article": "der",
     "de_plural": "die Berufsberater",
-    "lv": "savjetnik za zapošljavanje",
+    "lv": "savjetnik za profesionalno usmjeravanje",
     "level": "C1"
   },
   {

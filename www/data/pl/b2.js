@@ -25436,7 +25436,7 @@ const B2_WORDS = [
   },
   {
     "de": "verstauchen",
-    "lv": "skręcić • zwichnąć",
+    "lv": "skręcić",
     "level": "B2"
   },
   {

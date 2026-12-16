@@ -54014,7 +54014,7 @@ const B1_WORDS = [
     "de": "Rekorder",
     "de_article": "der",
     "de_plural": "die Rekorder",
-    "lv": "συσκευή αναπαραγωγής • κασετόφωνο",
+    "lv": "κασετόφωνο • μαγνητόφωνο",
     "level": "B1"
   },
   {

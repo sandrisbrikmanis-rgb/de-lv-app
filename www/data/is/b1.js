@@ -13577,7 +13577,7 @@ const B1_WORDS = [
     "de": "Chipkarte",
     "de_article": "die",
     "de_plural": "die Chipkarten",
-    "lv": "greiðslukort",
+    "lv": "snjallkort",
     "level": "B1"
   },
   {
@@ -26722,7 +26722,7 @@ const B1_WORDS = [
     "de": "Folie",
     "de_article": "die",
     "de_plural": "die Folien",
-    "lv": "álpappír",
+    "lv": "filma • þynna",
     "level": "B1"
   },
   {

@@ -1387,7 +1387,7 @@ const B2_WORDS = [
   },
   {
     "de": "affig",
-    "lv": "показний • зарозумілий",
+    "lv": "манірний • зарозумілий",
     "level": "B2"
   },
   {
@@ -5820,7 +5820,7 @@ const B2_WORDS = [
     "de": "Datenträger",
     "de_article": "der",
     "de_plural": "die Datenträger",
-    "lv": "носій даних • дискета",
+    "lv": "носій даних",
     "level": "B2"
   },
   {
@@ -11550,7 +11550,7 @@ const B2_WORDS = [
     "de": "Fahrdamm",
     "de_article": "der",
     "de_plural": "die Fahrdämme",
-    "lv": "проїжджа частина • бруківка",
+    "lv": "проїжджа частина",
     "level": "B2"
   },
   {
@@ -13466,7 +13466,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelegen",
-    "lv": "зручний • вигідний • віддалений",
+    "lv": "зручний • вигідний",
     "level": "B2"
   },
   {
@@ -18410,7 +18410,7 @@ const B2_WORDS = [
     "de": "Leichenhalle",
     "de_article": "die",
     "de_plural": "die Leichenhallen",
-    "lv": "цвинтарна каплиця",
+    "lv": "морг • трупарня",
     "level": "B2"
   },
   {
@@ -21373,7 +21373,7 @@ const B2_WORDS = [
     "de": "Schauplatz",
     "de_article": "der",
     "de_plural": "die Schauplätze",
-    "lv": "арена",
+    "lv": "місце дії",
     "level": "B2"
   },
   {
@@ -22968,7 +22968,7 @@ const B2_WORDS = [
     "de": "Strafanzeige",
     "de_article": "die",
     "de_plural": "die Strafanzeigen",
-    "lv": "порушення кримінальної справи",
+    "lv": "заява про злочин",
     "level": "B2"
   },
   {
@@ -23900,7 +23900,7 @@ const B2_WORDS = [
   },
   {
     "de": "unterbreiten",
-    "lv": "подавати • подати • пояснювати • пояснити",
+    "lv": "подавати • подати (на розгляд)",
     "level": "B2"
   },
   {
@@ -25436,7 +25436,7 @@ const B2_WORDS = [
   },
   {
     "de": "verstauchen",
-    "lv": "вивихувати • вивихнути",
+    "lv": "розтягувати • розтягнути (зв’язки)",
     "level": "B2"
   },
   {
@@ -27228,12 +27228,12 @@ const B2_WORDS = [
   },
   {
     "de": "zuwider",
-    "lv": "проти • всупереч • не подобатися",
+    "lv": "проти • всупереч • огидний",
     "level": "B2",
     "study": {
       "id": "b2-zuwider",
       "layout": "standardStudy",
-      "translation": "проти • всупереч • не подобатися",
+      "translation": "проти • всупереч • огидний",
       "explanation": [
         "Головна думка: zuwider — слово, яке вживають із давальним відмінком двома способами. Зі словом sein — etwas ist mir zuwider — воно означає, що щось мені огидне, викликає відразу або не подобається. Після іменника — dem Gesetz zuwider — воно означає всупереч чомусь.",
         "У першому значенні zuwider — прикметник, і він не відмінюється: Das ist mir zuwider. У другому значенні воно зазвичай стоїть після іменника в давальному відмінку: dem Gesetz zuwider handeln. Тут часто вживають дієслова з відокремлюваним префіксом zuwiderhandeln (діяти всупереч) і zuwiderlaufen (суперечити): Das läuft dem Plan zuwider.",
@@ -27434,7 +27434,7 @@ const B2_WORDS = [
   },
   {
     "de": "zweifellos",
-    "lv": "безсумнівний",
+    "lv": "безсумнівно",
     "level": "B2"
   },
   {

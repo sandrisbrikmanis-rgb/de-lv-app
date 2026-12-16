@@ -439,7 +439,7 @@ const C2_WORDS = [
     "de": "Streichinstrument",
     "de_article": "das",
     "de_plural": "die Streichinstrumente",
-    "lv": "Stringed instrument",
+    "lv": "Bowed string instrument",
     "level": "C2"
   },
   {

@@ -1600,7 +1600,7 @@ const C1_WORDS = [
   {
     "de": "Schwiegereltern",
     "de_article": "die",
-    "lv": "prindër të bashkëshortit",
+    "lv": "prindërit e bashkëshortit ose të bashkëshortes",
     "level": "C1"
   },
   {

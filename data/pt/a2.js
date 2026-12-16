@@ -4734,7 +4734,7 @@ const A2_WORDS = [
   },
   {
     "de": "aufdrängen",
-    "lv": "impor-se",
+    "lv": "impor",
     "level": "A2"
   },
   {

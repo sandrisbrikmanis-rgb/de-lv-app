@@ -62616,7 +62616,7 @@ const B1_WORDS = [
     "de": "Steingut",
     "de_article": "das",
     "de_plural": "die Steingute",
-    "lv": "steintøy • keramikk",
+    "lv": "fajanse",
     "level": "B1"
   },
   {

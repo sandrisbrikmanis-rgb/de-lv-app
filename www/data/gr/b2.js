@@ -11915,7 +11915,7 @@ const B2_WORDS = [
     "de": "Festigkeit",
     "de_article": "die",
     "de_plural": "die Festigkeiten",
-    "lv": "σκληρότητα",
+    "lv": "αντοχή • στερεότητα",
     "level": "B2"
   },
   {
@@ -13464,7 +13464,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelegen",
-    "lv": "βολικός • κατάλληλος • απόμερος",
+    "lv": "βολικός • κατάλληλος",
     "level": "B2"
   },
   {

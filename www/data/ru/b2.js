@@ -5820,7 +5820,7 @@ const B2_WORDS = [
     "de": "Datenträger",
     "de_article": "der",
     "de_plural": "die Datenträger",
-    "lv": "носитель данных • дискета",
+    "lv": "носитель данных",
     "level": "B2"
   },
   {
@@ -13466,7 +13466,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelegen",
-    "lv": "удобный • подходящий • отдалённый",
+    "lv": "удобный • подходящий",
     "level": "B2"
   },
   {
@@ -13910,7 +13910,7 @@ const B2_WORDS = [
   {
     "de": "Geschwätz",
     "de_article": "das",
-    "lv": "болтовня • ложь • сплетни",
+    "lv": "болтовня • сплетни",
     "level": "B2"
   },
   {
@@ -18410,7 +18410,7 @@ const B2_WORDS = [
     "de": "Leichenhalle",
     "de_article": "die",
     "de_plural": "die Leichenhallen",
-    "lv": "кладбищенская часовня",
+    "lv": "морг • покойницкая",
     "level": "B2"
   },
   {
@@ -21373,7 +21373,7 @@ const B2_WORDS = [
     "de": "Schauplatz",
     "de_article": "der",
     "de_plural": "die Schauplätze",
-    "lv": "арена",
+    "lv": "место действия",
     "level": "B2"
   },
   {
@@ -22968,7 +22968,7 @@ const B2_WORDS = [
     "de": "Strafanzeige",
     "de_article": "die",
     "de_plural": "die Strafanzeigen",
-    "lv": "возбуждение уголовного дела",
+    "lv": "заявление о преступлении",
     "level": "B2"
   },
   {
@@ -23900,7 +23900,7 @@ const B2_WORDS = [
   },
   {
     "de": "unterbreiten",
-    "lv": "разъяснять • разъяснить • представлять • представить (на рассмотрение)",
+    "lv": "представлять • представить (на рассмотрение)",
     "level": "B2"
   },
   {
@@ -25436,7 +25436,7 @@ const B2_WORDS = [
   },
   {
     "de": "verstauchen",
-    "lv": "вывихивать • вывихнуть",
+    "lv": "растягивать • растянуть (связки)",
     "level": "B2"
   },
   {
@@ -27434,7 +27434,7 @@ const B2_WORDS = [
   },
   {
     "de": "zweifellos",
-    "lv": "несомненный",
+    "lv": "несомненно",
     "level": "B2"
   },
   {

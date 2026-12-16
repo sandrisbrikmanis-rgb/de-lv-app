@@ -22983,7 +22983,7 @@ const B2_WORDS = [
   },
   {
     "de": "streitbar",
-    "lv": "kareivīgs",
+    "lv": "kareivīgs • ķildīgs",
     "level": "B2"
   },
   {
@@ -26359,7 +26359,7 @@ const B2_WORDS = [
     "de": "Wehe",
     "de_article": "die",
     "de_plural": "die Wehen",
-    "lv": "kupena • kāpa",
+    "lv": "dzemdību sāpes • kupena",
     "level": "B2"
   },
   {

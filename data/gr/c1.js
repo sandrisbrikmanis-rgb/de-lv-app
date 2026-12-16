@@ -4621,7 +4621,7 @@ const C1_WORDS = [
   },
   {
     "de": "rechtswidrig",
-    "lv": "παράνομα",
+    "lv": "παράνομος",
     "level": "C1"
   },
   {

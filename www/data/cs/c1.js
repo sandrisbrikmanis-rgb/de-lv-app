@@ -262,7 +262,7 @@ const C1_WORDS = [
     "de": "Bergwanderung",
     "de_article": "die",
     "de_plural": "die Bergwanderungen",
-    "lv": "Horská turistika",
+    "lv": "Horská túra",
     "level": "C1"
   },
   {
@@ -2367,7 +2367,7 @@ const C1_WORDS = [
   },
   {
     "de": "beanspruchen",
-    "lv": "Vyžadovat • Nárokovat • Být zatížen",
+    "lv": "Vyžadovat • Nárokovat",
     "level": "C1"
   },
   {
@@ -2610,7 +2610,7 @@ const C1_WORDS = [
     "de": "Berufsberater",
     "de_article": "der",
     "de_plural": "die Berufsberater",
-    "lv": "Pracovní poradce",
+    "lv": "Poradce pro volbu povolání",
     "level": "C1"
   },
   {

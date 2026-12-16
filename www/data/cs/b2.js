@@ -1385,7 +1385,7 @@ const B2_WORDS = [
   },
   {
     "de": "affig",
-    "lv": "Okázalý • Namyšlený",
+    "lv": "Afektovaný • Namyšlený",
     "level": "B2"
   },
   {
@@ -2398,7 +2398,7 @@ const B2_WORDS = [
     "de": "Blutbank",
     "de_article": "die",
     "de_plural": "die Blutbanken",
-    "lv": "Krevní rezervy",
+    "lv": "Krevní banka",
     "level": "B2"
   },
   {
@@ -2419,7 +2419,7 @@ const B2_WORDS = [
     "de": "Bankleitzahl",
     "de_article": "die",
     "de_plural": "die Bankleitzahlen",
-    "lv": "Bankovní index",
+    "lv": "Kód banky",
     "level": "B2"
   },
   {
@@ -4833,7 +4833,7 @@ const B2_WORDS = [
     "de": "Blindgänger",
     "de_article": "der",
     "de_plural": "die Blindgänger",
-    "lv": "Nevybuchlá bomba • Projektil",
+    "lv": "Nevybuchlá bomba",
     "level": "B2"
   },
   {
@@ -5354,7 +5354,7 @@ const B2_WORDS = [
     "de": "Dämpfer",
     "de_article": "der",
     "de_plural": "die Dämpfer",
-    "lv": "Atenuátor",
+    "lv": "Tlumič • Dusítko",
     "level": "B2"
   },
   {
@@ -5805,14 +5805,14 @@ const B2_WORDS = [
     "de": "Datenspeicher",
     "de_article": "der",
     "de_plural": "die Datenspeicher",
-    "lv": "Paměti počítače",
+    "lv": "Úložiště dat • Paměť",
     "level": "B2"
   },
   {
     "de": "Datenträger",
     "de_article": "der",
     "de_plural": "die Datenträger",
-    "lv": "Disketa",
+    "lv": "Datový nosič",
     "level": "B2"
   },
   {
@@ -11550,7 +11550,7 @@ const B2_WORDS = [
     "de": "Fahrdamm",
     "de_article": "der",
     "de_plural": "die Fahrdämme",
-    "lv": "Vozovka • Dláždění",
+    "lv": "Vozovka",
     "level": "B2"
   },
   {
@@ -11918,7 +11918,7 @@ const B2_WORDS = [
     "de": "Festigkeit",
     "de_article": "die",
     "de_plural": "die Festigkeiten",
-    "lv": "Tvrdost",
+    "lv": "Pevnost",
     "level": "B2"
   },
   {
@@ -13469,7 +13469,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelegen",
-    "lv": "Pohodlný • Pohodlný • Šikovný • Na samotě",
+    "lv": "Vhodný • Příhodný • Šikovný",
     "level": "B2"
   },
   {
@@ -13819,7 +13819,7 @@ const B2_WORDS = [
   },
   {
     "de": "geraten",
-    "lv": "Dostat se • Ocitnout se • Poddat se • Podařit se • Narazit",
+    "lv": "Dostat se • Ocitnout se • Podařit se",
     "level": "B2"
   },
   {
@@ -17957,7 +17957,7 @@ const B2_WORDS = [
   },
   {
     "de": "in flagranti",
-    "lv": "Chytit • Dělat něco nezákonného",
+    "lv": "Při činu",
     "level": "B2"
   },
   {
@@ -21376,7 +21376,7 @@ const B2_WORDS = [
     "de": "Schauplatz",
     "de_article": "der",
     "de_plural": "die Schauplätze",
-    "lv": "Aréna",
+    "lv": "Dějiště",
     "level": "B2"
   },
   {
@@ -22968,7 +22968,7 @@ const B2_WORDS = [
     "de": "Strafanzeige",
     "de_article": "die",
     "de_plural": "die Strafanzeigen",
-    "lv": "Zahájení trestního řízení proti někomu",
+    "lv": "Trestní oznámení",
     "level": "B2"
   },
   {
@@ -23899,7 +23899,7 @@ const B2_WORDS = [
   },
   {
     "de": "unterbreiten",
-    "lv": "Vysvětlit • Předložit",
+    "lv": "Předložit",
     "level": "B2"
   },
   {
@@ -27435,7 +27435,7 @@ const B2_WORDS = [
   },
   {
     "de": "zweifellos",
-    "lv": "Nezpochybnitelný",
+    "lv": "Bezpochyby",
     "level": "B2"
   },
   {

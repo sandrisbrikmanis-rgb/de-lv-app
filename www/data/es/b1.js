@@ -45850,7 +45850,7 @@ const B1_WORDS = [
     "de": "Makler",
     "de_article": "der",
     "de_plural": "die Makler",
-    "lv": "agente",
+    "lv": "corredor • agente inmobiliario",
     "level": "B1"
   },
   {
@@ -62612,7 +62612,7 @@ const B1_WORDS = [
     "de": "Steingut",
     "de_article": "das",
     "de_plural": "die Steingute",
-    "lv": "cerámica",
+    "lv": "loza",
     "level": "B1"
   },
   {

@@ -27433,7 +27433,7 @@ const B2_WORDS = [
   },
   {
     "de": "zweifellos",
-    "lv": "incontestable",
+    "lv": "sans aucun doute",
     "level": "B2"
   },
   {

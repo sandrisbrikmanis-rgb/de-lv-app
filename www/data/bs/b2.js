@@ -4840,7 +4840,7 @@ const B2_WORDS = [
     "de": "Blindgänger",
     "de_article": "der",
     "de_plural": "die Blindgänger",
-    "lv": "neeksplodirana bomba • projektil",
+    "lv": "neeksplodirana bomba",
     "level": "B2"
   },
   {
@@ -11919,7 +11919,7 @@ const B2_WORDS = [
     "de": "Festigkeit",
     "de_article": "die",
     "de_plural": "die Festigkeiten",
-    "lv": "tvrdoća",
+    "lv": "čvrstoća",
     "level": "B2"
   },
   {
@@ -13468,7 +13468,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelegen",
-    "lv": "zgodan • pogodan • na osami",
+    "lv": "zgodan • pogodan",
     "level": "B2"
   },
   {
@@ -17955,7 +17955,7 @@ const B2_WORDS = [
   },
   {
     "de": "in flagranti",
-    "lv": "uhvatiti na djelu",
+    "lv": "na djelu",
     "level": "B2"
   },
   {
@@ -27435,7 +27435,7 @@ const B2_WORDS = [
   },
   {
     "de": "zweifellos",
-    "lv": "nesumnjiv • neupitan",
+    "lv": "nesumnjivo",
     "level": "B2"
   },
   {

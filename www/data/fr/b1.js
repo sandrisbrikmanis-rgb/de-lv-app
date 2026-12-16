@@ -26721,7 +26721,7 @@ const B1_WORDS = [
     "de": "Folie",
     "de_article": "die",
     "de_plural": "die Folien",
-    "lv": "feuille d'aluminium",
+    "lv": "feuille • film",
     "level": "B1"
   },
   {

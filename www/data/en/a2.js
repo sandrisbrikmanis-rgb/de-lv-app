@@ -2203,7 +2203,7 @@ const A2_WORDS = [
     "de": "Änderung",
     "de_article": "die",
     "de_plural": "die Änderungen",
-    "lv": "Changes",
+    "lv": "Change",
     "level": "A2"
   },
   {
@@ -22523,7 +22523,7 @@ const A2_WORDS = [
     "de": "Herd",
     "de_article": "der",
     "de_plural": "die Herde",
-    "lv": "Hearth",
+    "lv": "Cooker • Stove",
     "level": "A2"
   },
   {

@@ -26744,7 +26744,7 @@ const B1_WORDS = [
     "de": "Folie",
     "de_article": "die",
     "de_plural": "die Folien",
-    "lv": "Hliníková fólie",
+    "lv": "Fólie",
     "level": "B1"
   },
   {
@@ -28027,12 +28027,12 @@ const B1_WORDS = [
     "de": "Gebiet",
     "de_article": "das",
     "de_plural": "die Gebiete",
-    "lv": "Pole",
+    "lv": "Oblast • Území",
     "level": "B1",
     "study": {
       "id": "b1-gebiet",
       "layout": "standardStudy",
-      "translation": "Pole",
+      "translation": "Oblast • Území",
       "explanation": [
         "Hlavní myšlenka: das Gebiet je podstatné jméno středního rodu, které znamená obor, oblast (odbornou či profesní; česky také „pole“ působnosti) a území. Množné číslo: die Gebiete.",
         "Typická spojení: auf dem Gebiet der Medizin (v oboru medicíny), ein Experte auf diesem Gebiet. V zeměpisném významu: Naturschutzgebiet, Krisengebiet, ein gesperrtes Gebiet."
@@ -38663,7 +38663,7 @@ const B1_WORDS = [
     "de": "Klumpen",
     "de_article": "der",
     "de_plural": "die Klumpen",
-    "lv": "Kus",
+    "lv": "Hrouda • Hrudka",
     "level": "B1"
   },
   {
@@ -51959,7 +51959,7 @@ const B1_WORDS = [
     "de": "Prozentsatz",
     "de_article": "der",
     "de_plural": "die Prozentsätze",
-    "lv": "Procentní sazba",
+    "lv": "Procento • Procentní podíl",
     "level": "B1"
   },
   {
@@ -52106,7 +52106,7 @@ const B1_WORDS = [
     "de": "Quirl",
     "de_article": "der",
     "de_plural": "die Quirle",
-    "lv": "Napěňovač",
+    "lv": "Kvedlačka • Metla",
     "level": "B1"
   },
   {

@@ -303,7 +303,7 @@ const C1_WORDS = [
     "de": "Autobahnbrücke",
     "de_article": "die",
     "de_plural": "die Autobahnbrücken",
-    "lv": "надвозник",
+    "lv": "мост на автопат",
     "level": "C1"
   },
   {
@@ -1600,14 +1600,14 @@ const C1_WORDS = [
   {
     "de": "Schwiegereltern",
     "de_article": "die",
-    "lv": "свекор и свекрва",
+    "lv": "родители на сопругот или сопругата",
     "level": "C1"
   },
   {
     "de": "Schwiegermutter",
     "de_article": "die",
     "de_plural": "die Schwiegermütter",
-    "lv": "свекрва",
+    "lv": "свекрва • тешта",
     "level": "C1"
   },
   {
@@ -1621,7 +1621,7 @@ const C1_WORDS = [
     "de": "Schwiegervater",
     "de_article": "der",
     "de_plural": "die Schwiegerväter",
-    "lv": "свекор",
+    "lv": "свекор • тест",
     "level": "C1"
   },
   {
@@ -2611,7 +2611,7 @@ const C1_WORDS = [
     "de": "Berufsberater",
     "de_article": "der",
     "de_plural": "die Berufsberater",
-    "lv": "советник за вработување",
+    "lv": "советник за професионална ориентација",
     "level": "C1"
   },
   {

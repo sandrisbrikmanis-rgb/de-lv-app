@@ -20,7 +20,7 @@ const C1_WORDS = [
   },
   {
     "de": "umstritten",
-    "lv": "prieštaringas",
+    "lv": "ginčytinas • ginčijamas",
     "level": "C1"
   },
   {
@@ -262,7 +262,7 @@ const C1_WORDS = [
     "de": "Bergwanderung",
     "de_article": "die",
     "de_plural": "die Bergwanderungen",
-    "lv": "kalnų turizmas",
+    "lv": "žygis kalnuose",
     "level": "C1"
   },
   {
@@ -303,7 +303,7 @@ const C1_WORDS = [
     "de": "Autobahnbrücke",
     "de_article": "die",
     "de_plural": "die Autobahnbrücken",
-    "lv": "viadukas",
+    "lv": "greitkelio tiltas",
     "level": "C1"
   },
   {
@@ -1600,14 +1600,14 @@ const C1_WORDS = [
   {
     "de": "Schwiegereltern",
     "de_article": "die",
-    "lv": "vyro tėvai",
+    "lv": "vyro arba žmonos tėvai",
     "level": "C1"
   },
   {
     "de": "Schwiegermutter",
     "de_article": "die",
     "de_plural": "die Schwiegermütter",
-    "lv": "anyta",
+    "lv": "anyta • uošvė",
     "level": "C1"
   },
   {
@@ -2369,7 +2369,7 @@ const C1_WORDS = [
   },
   {
     "de": "beanspruchen",
-    "lv": "reikalauti • pretenduoti • būti apkrautam",
+    "lv": "reikalauti • pretenduoti",
     "level": "C1"
   },
   {
@@ -2611,7 +2611,7 @@ const C1_WORDS = [
     "de": "Berufsberater",
     "de_article": "der",
     "de_plural": "die Berufsberater",
-    "lv": "darbo konsultantas",
+    "lv": "profesinio orientavimo konsultantas",
     "level": "C1"
   },
   {
@@ -4622,7 +4622,7 @@ const C1_WORDS = [
   },
   {
     "de": "rechtswidrig",
-    "lv": "neteisėtai",
+    "lv": "neteisėtas",
     "level": "C1"
   },
   {
@@ -4856,7 +4856,7 @@ const C1_WORDS = [
     "de": "Transfusion",
     "de_article": "die",
     "de_plural": "die Transfusionen",
-    "lv": "tiesioginis kraujo perpylimas iš vieno žmogaus kitam",
+    "lv": "kraujo perpylimas",
     "level": "C1"
   },
   {

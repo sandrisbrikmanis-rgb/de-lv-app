@@ -5820,7 +5820,7 @@ const B2_WORDS = [
     "de": "Datenträger",
     "de_article": "der",
     "de_plural": "die Datenträger",
-    "lv": "дискета • носител на данни",
+    "lv": "носител на данни",
     "level": "B2"
   },
   {
@@ -6003,7 +6003,7 @@ const B2_WORDS = [
     "de": "Morddezernat",
     "de_article": "das",
     "de_plural": "die Morddezernate",
-    "lv": "отдел „Убийства“ • криминален отдел",
+    "lv": "отдел „Убийства“",
     "level": "B2"
   },
   {
@@ -11550,7 +11550,7 @@ const B2_WORDS = [
     "de": "Fahrdamm",
     "de_article": "der",
     "de_plural": "die Fahrdämme",
-    "lv": "пътно платно • паваж",
+    "lv": "пътно платно",
     "level": "B2"
   },
   {
@@ -13466,7 +13466,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelegen",
-    "lv": "удобен • изгоден • отдалечен",
+    "lv": "удобен • изгоден",
     "level": "B2"
   },
   {
@@ -18410,7 +18410,7 @@ const B2_WORDS = [
     "de": "Leichenhalle",
     "de_article": "die",
     "de_plural": "die Leichenhallen",
-    "lv": "гробищен параклис",
+    "lv": "морга",
     "level": "B2"
   },
   {
@@ -22525,7 +22525,7 @@ const B2_WORDS = [
     "de": "Sorgerecht",
     "de_article": "das",
     "de_plural": "die Sorgerechte",
-    "lv": "право на грижа",
+    "lv": "родителски права",
     "level": "B2"
   },
   {
@@ -22968,7 +22968,7 @@ const B2_WORDS = [
     "de": "Strafanzeige",
     "de_article": "die",
     "de_plural": "die Strafanzeigen",
-    "lv": "сигнал за престъпление • образуване на наказателно дело",
+    "lv": "сигнал за престъпление",
     "level": "B2"
   },
   {
@@ -25436,7 +25436,7 @@ const B2_WORDS = [
   },
   {
     "de": "verstauchen",
-    "lv": "изкълчвам • изкълча",
+    "lv": "навяхвам • навехна",
     "level": "B2"
   },
   {

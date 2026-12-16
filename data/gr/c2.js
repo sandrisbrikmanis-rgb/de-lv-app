@@ -440,7 +440,7 @@ const C2_WORDS = [
     "de": "Streichinstrument",
     "de_article": "das",
     "de_plural": "die Streichinstrumente",
-    "lv": "έγχορδο όργανο",
+    "lv": "έγχορδο με δοξάρι",
     "level": "C2"
   },
   {
@@ -1075,7 +1075,7 @@ const C2_WORDS = [
     "de": "Dorfgemeinschaft",
     "de_article": "die",
     "de_plural": "die Dorfgemeinschaften",
-    "lv": "κάτοικοι του χωριού",
+    "lv": "κοινότητα του χωριού",
     "level": "C2"
   },
   {

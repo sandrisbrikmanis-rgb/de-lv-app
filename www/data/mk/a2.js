@@ -4734,7 +4734,7 @@ const A2_WORDS = [
   },
   {
     "de": "aufdrängen",
-    "lv": "се наметнува • се наметне",
+    "lv": "наметнува • наметне",
     "level": "A2"
   },
   {
@@ -22505,7 +22505,7 @@ const A2_WORDS = [
     "de": "Herd",
     "de_article": "der",
     "de_plural": "die Herde",
-    "lv": "огниште",
+    "lv": "шпорет",
     "level": "A2"
   },
   {

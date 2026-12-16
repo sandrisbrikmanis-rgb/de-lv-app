@@ -13581,7 +13581,7 @@ const B1_WORDS = [
     "de": "Chipkarte",
     "de_article": "die",
     "de_plural": "die Chipkarten",
-    "lv": "платежна картичка",
+    "lv": "картичка со чип",
     "level": "B1"
   },
   {
@@ -21145,7 +21145,7 @@ const B1_WORDS = [
   },
   {
     "de": "einordnen",
-    "lv": "вклучува • вклучи",
+    "lv": "распоредува • распореди",
     "level": "B1"
   },
   {
@@ -26730,7 +26730,7 @@ const B1_WORDS = [
     "de": "Folie",
     "de_article": "die",
     "de_plural": "die Folien",
-    "lv": "алуминиумска фолија",
+    "lv": "фолија",
     "level": "B1"
   },
   {

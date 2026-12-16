@@ -2401,7 +2401,7 @@ const B2_WORDS = [
     "de": "Blutbank",
     "de_article": "die",
     "de_plural": "die Blutbanken",
-    "lv": "kraujo atsargos",
+    "lv": "kraujo bankas",
     "level": "B2"
   },
   {
@@ -4839,7 +4839,7 @@ const B2_WORDS = [
     "de": "Blindgänger",
     "de_article": "der",
     "de_plural": "die Blindgänger",
-    "lv": "nesprogęs sprogmuo • sviedinys",
+    "lv": "nesprogęs sprogmuo",
     "level": "B2"
   },
   {
@@ -5820,7 +5820,7 @@ const B2_WORDS = [
     "de": "Datenträger",
     "de_article": "der",
     "de_plural": "die Datenträger",
-    "lv": "duomenų laikmena • diskelis",
+    "lv": "duomenų laikmena",
     "level": "B2"
   },
   {
@@ -11550,7 +11550,7 @@ const B2_WORDS = [
     "de": "Fahrdamm",
     "de_article": "der",
     "de_plural": "die Fahrdämme",
-    "lv": "gatvės važiuojamoji dalis • grindinys",
+    "lv": "gatvės važiuojamoji dalis",
     "level": "B2"
   },
   {
@@ -11917,7 +11917,7 @@ const B2_WORDS = [
     "de": "Festigkeit",
     "de_article": "die",
     "de_plural": "die Festigkeiten",
-    "lv": "kietumas",
+    "lv": "tvirtumas",
     "level": "B2"
   },
   {
@@ -13466,7 +13466,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelegen",
-    "lv": "patogus • parankus • nuošalus",
+    "lv": "patogus • parankus",
     "level": "B2"
   },
   {
@@ -18410,7 +18410,7 @@ const B2_WORDS = [
     "de": "Leichenhalle",
     "de_article": "die",
     "de_plural": "die Leichenhallen",
-    "lv": "koplyčia kapinėse",
+    "lv": "lavoninė",
     "level": "B2"
   },
   {
@@ -21373,7 +21373,7 @@ const B2_WORDS = [
     "de": "Schauplatz",
     "de_article": "der",
     "de_plural": "die Schauplätze",
-    "lv": "arena",
+    "lv": "veiksmo vieta",
     "level": "B2"
   },
   {
@@ -22525,7 +22525,7 @@ const B2_WORDS = [
     "de": "Sorgerecht",
     "de_article": "das",
     "de_plural": "die Sorgerechte",
-    "lv": "teisė rūpintis",
+    "lv": "globos teisė",
     "level": "B2"
   },
   {
@@ -22968,7 +22968,7 @@ const B2_WORDS = [
     "de": "Strafanzeige",
     "de_article": "die",
     "de_plural": "die Strafanzeigen",
-    "lv": "baudžiamosios bylos iškėlimas • pareiškimas apie nusikaltimą",
+    "lv": "pareiškimas apie nusikaltimą",
     "level": "B2"
   },
   {
@@ -27227,12 +27227,12 @@ const B2_WORDS = [
   },
   {
     "de": "zuwider",
-    "lv": "prieš • priešingai • nepatikti",
+    "lv": "prieš • priešingai • bjaurus",
     "level": "B2",
     "study": {
       "id": "b2-zuwider",
       "layout": "standardStudy",
-      "translation": "prieš • priešingai • nepatikti",
+      "translation": "prieš • priešingai • bjaurus",
       "explanation": [
         "Pagrindinė mintis: zuwider yra žodis, vartojamas su Dativ dviem būdais. Su sein — etwas ist mir zuwider — jis reiškia, kad kažkas man šlykštu, bjauru ar nepatinka. Po daiktavardžio — dem Gesetz zuwider — jis reiškia priešingai kam nors.",
         "Pirmąja reikšme zuwider yra būdvardis ir nekaitomas: Das ist mir zuwider. Antrąja reikšme jis paprastai eina po daiktavardžio, pavartoto Dativ: dem Gesetz zuwider handeln. Čia dažnai vartojami skiriamieji veiksmažodžiai zuwiderhandeln (elgtis priešingai) ir zuwiderlaufen (prieštarauti): Das läuft dem Plan zuwider.",
@@ -27433,7 +27433,7 @@ const B2_WORDS = [
   },
   {
     "de": "zweifellos",
-    "lv": "neabejotinas",
+    "lv": "neabejotinai",
     "level": "B2"
   },
   {

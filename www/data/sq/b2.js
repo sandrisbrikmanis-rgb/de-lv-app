@@ -5820,7 +5820,7 @@ const B2_WORDS = [
     "de": "Datenträger",
     "de_article": "der",
     "de_plural": "die Datenträger",
-    "lv": "bartës të dhënash • disketë",
+    "lv": "bartës të dhënash",
     "level": "B2"
   },
   {

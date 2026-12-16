@@ -38659,7 +38659,7 @@ const B1_WORDS = [
     "de": "Klumpen",
     "de_article": "der",
     "de_plural": "die Klumpen",
-    "lv": "komad",
+    "lv": "gruda • grumen",
     "level": "B1"
   },
   {
@@ -45840,7 +45840,7 @@ const B1_WORDS = [
     "de": "Makler",
     "de_article": "der",
     "de_plural": "die Makler",
-    "lv": "agent",
+    "lv": "posrednik • agent za nekretnine",
     "level": "B1"
   },
   {
@@ -62627,7 +62627,7 @@ const B1_WORDS = [
     "de": "Steingut",
     "de_article": "das",
     "de_plural": "die Steingute",
-    "lv": "keramika",
+    "lv": "fajansa",
     "level": "B1"
   },
   {
@@ -64174,7 +64174,7 @@ const B1_WORDS = [
   {
     "de": "Stuck",
     "de_article": "der",
-    "lv": "gipsani malter",
+    "lv": "štukatura",
     "level": "B1"
   },
   {
@@ -72915,7 +72915,7 @@ const B1_WORDS = [
   },
   {
     "de": "verwenden",
-    "lv": "iskoristiti",
+    "lv": "upotrijebiti • koristiti",
     "level": "B1"
   },
   {

@@ -2649,7 +2649,7 @@ const C1_WORDS = [
     "de": "Berufung",
     "de_article": "die",
     "de_plural": "die Berufungen",
-    "lv": "aicinājums • tieksme",
+    "lv": "aicinājums • iecelšana (amatā) • apelācija",
     "level": "C1",
     "study": {
       "id": "c1-berufung",
@@ -4144,7 +4144,7 @@ const C1_WORDS = [
   },
   {
     "de": "haften",
-    "lv": "galvot • atbildēt",
+    "lv": "galvot • atbildēt • turēties (pielipušam)",
     "level": "C1"
   },
   {

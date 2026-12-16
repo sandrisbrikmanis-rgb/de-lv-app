@@ -262,7 +262,7 @@ const C1_WORDS = [
     "de": "Bergwanderung",
     "de_article": "die",
     "de_plural": "die Bergwanderungen",
-    "lv": "планински туризъм • планински преход",
+    "lv": "планински преход",
     "level": "C1"
   },
   {
@@ -1600,14 +1600,14 @@ const C1_WORDS = [
   {
     "de": "Schwiegereltern",
     "de_article": "die",
-    "lv": "свекър и свекърва",
+    "lv": "родители на съпруга или съпругата",
     "level": "C1"
   },
   {
     "de": "Schwiegermutter",
     "de_article": "die",
     "de_plural": "die Schwiegermütter",
-    "lv": "свекърва",
+    "lv": "свекърва • тъща",
     "level": "C1"
   },
   {
@@ -1621,7 +1621,7 @@ const C1_WORDS = [
     "de": "Schwiegervater",
     "de_article": "der",
     "de_plural": "die Schwiegerväter",
-    "lv": "свекър",
+    "lv": "свекър • тъст",
     "level": "C1"
   },
   {

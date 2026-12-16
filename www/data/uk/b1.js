@@ -13581,7 +13581,7 @@ const B1_WORDS = [
     "de": "Chipkarte",
     "de_article": "die",
     "de_plural": "die Chipkarten",
-    "lv": "платіжна картка",
+    "lv": "картка з чипом",
     "level": "B1"
   },
   {
@@ -21145,7 +21145,7 @@ const B1_WORDS = [
   },
   {
     "de": "einordnen",
-    "lv": "включати • включити",
+    "lv": "упорядковувати • розподіляти",
     "level": "B1"
   },
   {
@@ -26730,7 +26730,7 @@ const B1_WORDS = [
     "de": "Folie",
     "de_article": "die",
     "de_plural": "die Folien",
-    "lv": "алюмінієва фольга",
+    "lv": "плівка • фольга",
     "level": "B1"
   },
   {
@@ -27988,7 +27988,7 @@ const B1_WORDS = [
     "de": "Gasthaus",
     "de_article": "das",
     "de_plural": "die Gasthäuser",
-    "lv": "готель",
+    "lv": "заїзд • корчма",
     "level": "B1"
   },
   {
@@ -43407,7 +43407,7 @@ const B1_WORDS = [
     "de": "Länderspiel",
     "de_article": "das",
     "de_plural": "die Länderspiele",
-    "lv": "міжнародні змагання",
+    "lv": "міжнародний матч",
     "level": "B1"
   },
   {
@@ -51950,7 +51950,7 @@ const B1_WORDS = [
     "de": "Prozentsatz",
     "de_article": "der",
     "de_plural": "die Prozentsätze",
-    "lv": "відсоткова ставка",
+    "lv": "відсоток • відсоткова частка",
     "level": "B1"
   },
   {
@@ -54015,7 +54015,7 @@ const B1_WORDS = [
     "de": "Rekorder",
     "de_article": "der",
     "de_plural": "die Rekorder",
-    "lv": "програвач • магнітофон",
+    "lv": "магнітофон",
     "level": "B1"
   },
   {
@@ -57192,7 +57192,7 @@ const B1_WORDS = [
   },
   {
     "de": "schlendern",
-    "lv": "блукати",
+    "lv": "прогулюватися",
     "level": "B1"
   },
   {
@@ -63614,7 +63614,7 @@ const B1_WORDS = [
   },
   {
     "de": "stramm",
-    "lv": "міцний • суворий",
+    "lv": "тугий • міцний",
     "level": "B1"
   },
   {
@@ -64165,7 +64165,7 @@ const B1_WORDS = [
   {
     "de": "Stuck",
     "de_article": "der",
-    "lv": "гіпсовий розчин",
+    "lv": "ліпнина • стюк",
     "level": "B1"
   },
   {

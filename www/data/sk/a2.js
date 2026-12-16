@@ -4734,7 +4734,7 @@ const A2_WORDS = [
   },
   {
     "de": "aufdrängen",
-    "lv": "vnucovať sa",
+    "lv": "vnucovať • vnútiť",
     "level": "A2"
   },
   {

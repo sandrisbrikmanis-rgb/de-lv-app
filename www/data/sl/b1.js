@@ -58507,7 +58507,7 @@ const B1_WORDS = [
   {
     "de": "Schüttelfrost",
     "de_article": "der",
-    "lv": "mrzlica",
+    "lv": "mrazenje • mrzlica",
     "level": "B1"
   },
   {

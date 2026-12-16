@@ -25436,7 +25436,7 @@ const B2_WORDS = [
   },
   {
     "de": "verstauchen",
-    "lv": "uganuti • iščašiti",
+    "lv": "uganuti",
     "level": "B2"
   },
   {

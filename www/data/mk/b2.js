@@ -4839,7 +4839,7 @@ const B2_WORDS = [
     "de": "Blindgänger",
     "de_article": "der",
     "de_plural": "die Blindgänger",
-    "lv": "неексплодирана бомба • проектил",
+    "lv": "неексплодирана бомба",
     "level": "B2"
   },
   {
@@ -5820,7 +5820,7 @@ const B2_WORDS = [
     "de": "Datenträger",
     "de_article": "der",
     "de_plural": "die Datenträger",
-    "lv": "дискета",
+    "lv": "носач на податоци",
     "level": "B2"
   },
   {
@@ -11550,7 +11550,7 @@ const B2_WORDS = [
     "de": "Fahrdamm",
     "de_article": "der",
     "de_plural": "die Fahrdämme",
-    "lv": "коловоз • калдрма",
+    "lv": "коловоз",
     "level": "B2"
   },
   {
@@ -13466,7 +13466,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelegen",
-    "lv": "погоден • згоден • оддалечен",
+    "lv": "погоден • згоден",
     "level": "B2"
   },
   {
@@ -19121,7 +19121,7 @@ const B2_WORDS = [
     "de": "Milbe",
     "de_article": "die",
     "de_plural": "die Milben",
-    "lv": "грина • крлеж",
+    "lv": "грина",
     "level": "B2"
   },
   {
@@ -27228,12 +27228,12 @@ const B2_WORDS = [
   },
   {
     "de": "zuwider",
-    "lv": "против • спротивно • не му се допаѓа",
+    "lv": "против • спротивно • одвратен",
     "level": "B2",
     "study": {
       "id": "b2-zuwider",
       "layout": "standardStudy",
-      "translation": "против • спротивно • не му се допаѓа",
+      "translation": "против • спротивно • одвратен",
       "explanation": [
         "Главна идеја: zuwider е збор што се користи со датив на два начина. Со зборот sein — etwas ist mir zuwider — значи дека нешто ми е одвратно, ми се гади или не ми се допаѓа. По именка — dem Gesetz zuwider — значи спротивно на нешто.",
         "Во првото значење zuwider е придавка и не се менува: Das ist mir zuwider. Во второто значење обично следува по именка во датив: dem Gesetz zuwider handeln. Таму често се користат глаголите со одвоив префикс zuwiderhandeln (постапува спротивно) и zuwiderlaufen (е спротивен): Das läuft dem Plan zuwider.",
@@ -27434,7 +27434,7 @@ const B2_WORDS = [
   },
   {
     "de": "zweifellos",
-    "lv": "несомнен • неспорен",
+    "lv": "несомнено",
     "level": "B2"
   },
   {

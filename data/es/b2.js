@@ -1388,7 +1388,7 @@ const B2_WORDS = [
   },
   {
     "de": "affig",
-    "lv": "llamativo • engreído",
+    "lv": "afectado • engreído",
     "level": "B2"
   },
   {
@@ -4848,7 +4848,7 @@ const B2_WORDS = [
     "de": "Blindgänger",
     "de_article": "der",
     "de_plural": "die Blindgänger",
-    "lv": "bomba sin explotar • proyectil",
+    "lv": "bomba sin explotar",
     "level": "B2"
   },
   {
@@ -5369,7 +5369,7 @@ const B2_WORDS = [
     "de": "Dämpfer",
     "de_article": "der",
     "de_plural": "die Dämpfer",
-    "lv": "atenuador",
+    "lv": "amortiguador • sordina",
     "level": "B2"
   },
   {
@@ -13476,7 +13476,7 @@ const B2_WORDS = [
   },
   {
     "de": "gelegen",
-    "lv": "conveniente • práctico • apartado",
+    "lv": "conveniente • práctico",
     "level": "B2"
   },
   {
@@ -27439,7 +27439,7 @@ const B2_WORDS = [
   },
   {
     "de": "zweifellos",
-    "lv": "incuestionable",
+    "lv": "sin duda • indudablemente",
     "level": "B2"
   },
   {

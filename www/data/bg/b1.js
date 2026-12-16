@@ -21145,7 +21145,7 @@ const B1_WORDS = [
   },
   {
     "de": "einordnen",
-    "lv": "включвам • включа",
+    "lv": "подреждам • подредя",
     "level": "B1"
   },
   {
@@ -26730,7 +26730,7 @@ const B1_WORDS = [
     "de": "Folie",
     "de_article": "die",
     "de_plural": "die Folien",
-    "lv": "алуминиево фолио",
+    "lv": "фолио",
     "level": "B1"
   },
   {

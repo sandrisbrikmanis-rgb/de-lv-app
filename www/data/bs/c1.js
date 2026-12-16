@@ -1607,7 +1607,7 @@ const C1_WORDS = [
     "de": "Schwiegermutter",
     "de_article": "die",
     "de_plural": "die Schwiegermütter",
-    "lv": "svekrva",
+    "lv": "svekrva • tašta",
     "level": "C1"
   },
   {
@@ -1621,7 +1621,7 @@ const C1_WORDS = [
     "de": "Schwiegervater",
     "de_article": "der",
     "de_plural": "die Schwiegerväter",
-    "lv": "svekar",
+    "lv": "svekar • tast",
     "level": "C1"
   },
   {
@@ -2611,7 +2611,7 @@ const C1_WORDS = [
     "de": "Berufsberater",
     "de_article": "der",
     "de_plural": "die Berufsberater",
-    "lv": "savjetnik za posao",
+    "lv": "savjetnik za profesionalnu orijentaciju",
     "level": "C1"
   },
   {
