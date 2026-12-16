@@ -22185,7 +22185,7 @@ const B2_WORDS = [
   {
     "de": "Separatismus",
     "de_article": "der",
-    "lv": "αποσχισμός • αυτονομισμός",
+    "lv": "αποσχιστικό κίνημα • αυτονομισμός",
     "level": "B2"
   },
   {
@@ -31347,7 +31347,7 @@ const B2_WORDS = [
   },
   {
     "de": "abgefahren",
-    "lv": "τρελό",
+    "lv": "τρελός",
     "level": "B2"
   },
   {

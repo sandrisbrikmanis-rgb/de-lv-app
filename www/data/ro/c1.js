@@ -113,7 +113,7 @@ const C1_WORDS = [
     "de": "Aal",
     "de_article": "der",
     "de_plural": "die Aale",
-    "lv": "țipar",
+    "lv": "anghilă",
     "level": "C1"
   },
   {

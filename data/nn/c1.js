@@ -1555,7 +1555,7 @@ const C1_WORDS = [
     "de": "Scheibenwischer",
     "de_article": "der",
     "de_plural": "die Scheibenwischer",
-    "lv": "vindusviskar",
+    "lv": "vindaugsviskar",
     "level": "C1"
   },
   {
@@ -2901,7 +2901,7 @@ const C1_WORDS = [
   },
   {
     "de": "bevorstehend",
-    "lv": "føreståande • komande",
+    "lv": "tilstundande • komande",
     "level": "C1"
   },
   {
@@ -3723,14 +3723,14 @@ const C1_WORDS = [
   },
   {
     "de": "gelegentlich",
-    "lv": "av og til • leilegvis",
+    "lv": "av og til",
     "level": "C1",
     "study": {
       "id": "c1-gelegentlich",
       "layout": "standardStudy",
-      "translation": "av og til • leilegvis",
+      "translation": "av og til",
       "explanation": [
-        "Hovudtanken: gelegentlich er oftast eit adverb som tyder av og til, leilegvis: noko skjer ikkje regelmessig, men no og då. Som adjektiv tyder det leilegvis eller einskilde: gelegentliche Schauer — spreidde byer.",
+        "Hovudtanken: gelegentlich er oftast eit adverb som tyder av og til: noko skjer ikkje regelmessig, men no og då. Som adjektiv tyder det sporadisk eller einskilde: gelegentliche Schauer — spreidde byer.",
         "Sjeldnare og meir formelt er gelegentlich ein preposisjon med genitiv som tyder i samband med: gelegentlich seines Geburtstags — i samband med fødselsdagen hans. Denne bruken høyrest i dag svært offisiell eller gammaldags ut.",
         "Som adverb vert gelegentlich ikkje bøygt; som adjektiv får det endingar."
       ],
@@ -3785,7 +3785,7 @@ const C1_WORDS = [
           ],
           "purple": [
             "av og til",
-            "leilegvis",
+            "sporadisk",
             "i samband med",
             "spreidde"
           ]
@@ -4376,7 +4376,7 @@ const C1_WORDS = [
     "de": "Lebensgefährte",
     "de_article": "der",
     "de_plural": "die Lebensgefährten",
-    "lv": "sambuar • livsledsagar",
+    "lv": "sambuar • livsfølgje",
     "level": "C1"
   },
   {

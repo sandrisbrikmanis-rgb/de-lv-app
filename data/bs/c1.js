@@ -1580,7 +1580,7 @@ const C1_WORDS = [
   {
     "de": "Schneewittchen",
     "de_article": "das",
-    "lv": "snjeguljica",
+    "lv": "Snjeguljica",
     "level": "C1"
   },
   {
@@ -3703,7 +3703,7 @@ const C1_WORDS = [
   },
   {
     "de": "geistesschwach",
-    "lv": "slaboumen • duševno zaostao",
+    "lv": "slabouman • duševno zaostao",
     "level": "C1"
   },
   {

@@ -2457,7 +2457,7 @@ const B2_WORDS = [
     "de": "Barbarei",
     "de_article": "die",
     "de_plural": "die Barbareien",
-    "lv": "varvarstvo",
+    "lv": "barbarstvo",
     "level": "B2"
   },
   {
@@ -6609,7 +6609,7 @@ const B2_WORDS = [
     "de": "Dotterblume",
     "de_article": "die",
     "de_plural": "die Dotterblumen",
-    "lv": "kalužnica",
+    "lv": "kaljužnica",
     "level": "B2"
   },
   {
@@ -7647,7 +7647,7 @@ const B2_WORDS = [
   },
   {
     "de": "einfältig",
-    "lv": "priprostan • naivan",
+    "lv": "priprost • naivan",
     "level": "B2"
   },
   {
@@ -18974,7 +18974,7 @@ const B2_WORDS = [
     "de": "Marssonde",
     "de_article": "die",
     "de_plural": "die Marssonden",
-    "lv": "marsova sonda",
+    "lv": "Marsova sonda",
     "level": "B2"
   },
   {

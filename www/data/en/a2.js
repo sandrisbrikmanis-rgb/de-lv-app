@@ -32084,12 +32084,12 @@ const A2_WORDS = [
   },
   {
     "de": "na gut",
-    "lv": "Ok",
+    "lv": "OK",
     "level": "A2",
     "study": {
       "id": "a2-na-gut",
       "layout": "standardStudy",
-      "translation": "Ok",
+      "translation": "OK",
       "explanation": [
         "Main idea: na gut is a colloquial exclamation used to agree reluctantly or after being persuaded: all right then, okay, fine. It carries a note of relief, a shrug or grudging concession.",
         "Na is a conversational opener and gut means good. Together na gut usually stands at the start of a sentence, followed by a comma: Na gut, ich komme mit.",

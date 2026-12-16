@@ -13092,7 +13092,7 @@ const B2_WORDS = [
   },
   {
     "de": "gebrechlich",
-    "lv": "põdur • nõrk • kõdur",
+    "lv": "põdur • nõrk",
     "level": "B2"
   },
   {

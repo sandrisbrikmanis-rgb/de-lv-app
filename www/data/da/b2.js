@@ -345,7 +345,7 @@ const B2_WORDS = [
   },
   {
     "de": "anbrechen",
-    "lv": "At begynde • At anbryde",
+    "lv": "At begynde • At tage hul på",
     "level": "B2"
   },
   {
@@ -26092,7 +26092,7 @@ const B2_WORDS = [
     "de": "Vorrecht",
     "de_article": "das",
     "de_plural": "die Vorrechte",
-    "lv": "Prerogativ • Privilegium",
+    "lv": "Prærogativ • Privilegium",
     "level": "B2"
   },
   {

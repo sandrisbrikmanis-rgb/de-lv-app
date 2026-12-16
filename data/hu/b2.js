@@ -32431,7 +32431,7 @@ const B2_WORDS = [
     "de": "Ego",
     "de_article": "das",
     "de_plural": "die Egos",
-    "lv": "egó",
+    "lv": "ego",
     "level": "B2"
   },
   {

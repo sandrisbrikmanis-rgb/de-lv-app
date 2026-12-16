@@ -1927,7 +1927,7 @@ const B2_WORDS = [
   },
   {
     "de": "ausspannen",
-    "lv": "Vypráhnout • odloudit partnera • odpočívat",
+    "lv": "Vypřáhnout • odloudit partnera • odpočívat",
     "level": "B2"
   },
   {
@@ -7261,7 +7261,7 @@ const B2_WORDS = [
   },
   {
     "de": "ehren",
-    "lv": "Ctít • Vážít si • Uctít",
+    "lv": "Ctít • Vážit si • Uctít",
     "level": "B2"
   },
   {
@@ -7770,7 +7770,7 @@ const B2_WORDS = [
   },
   {
     "de": "einkassieren",
-    "lv": "Inkásovat • Vybírat",
+    "lv": "Inkasovat • Vybírat",
     "level": "B2"
   },
   {
@@ -12229,7 +12229,7 @@ const B2_WORDS = [
   },
   {
     "de": "flimmern",
-    "lv": "Blikat • Mihotat se • Třpytit se • Zableskovat se • Chvět se před očima",
+    "lv": "Blikat • Mihotat se • Třpytit se • Blýskat se • Chvět se před očima",
     "level": "B2"
   },
   {
@@ -13914,7 +13914,7 @@ const B2_WORDS = [
   {
     "de": "Geschwätz",
     "de_article": "das",
-    "lv": "Klábosení • Lhaní • Tláchání",
+    "lv": "Klábosení • Tlachání",
     "level": "B2"
   },
   {
@@ -13945,7 +13945,7 @@ const B2_WORDS = [
     "de": "Geselle",
     "de_article": "der",
     "de_plural": "die Gesellen",
-    "lv": "Zellis • Pomocník • Chlapík • Řemeslník, který složil zkoušku po škole",
+    "lv": "Tovaryš • Pomocník • Chlapík • Řemeslník, který složil zkoušku po škole",
     "level": "B2"
   },
   {
@@ -16978,7 +16978,7 @@ const B2_WORDS = [
     "de": "Hilfsdienst",
     "de_article": "der",
     "de_plural": "die Hilfsdienste",
-    "lv": "Help desk",
+    "lv": "Pomocná služba",
     "level": "B2"
   },
   {
@@ -20719,7 +20719,7 @@ const B2_WORDS = [
     "de": "Radierung",
     "de_article": "die",
     "de_plural": "die Radierungen",
-    "lv": "Lept • Ofort",
+    "lv": "Lept",
     "level": "B2"
   },
   {
@@ -21234,7 +21234,7 @@ const B2_WORDS = [
   },
   {
     "de": "sächlich",
-    "lv": "~es Geschlecht gram. • Střední rod",
+    "lv": "Středního rodu",
     "level": "B2"
   },
   {
@@ -21388,7 +21388,7 @@ const B2_WORDS = [
   },
   {
     "de": "scheiden",
-    "lv": "[Roz]dělit • Oddělit • Rozloučit • Sich sch. lassen • Rozejít se • Rozvést se",
+    "lv": "[Roz]dělit • Oddělit • Rozloučit • Rozejít se • Rozvést se",
     "level": "B2"
   },
   {
@@ -22983,7 +22983,7 @@ const B2_WORDS = [
   },
   {
     "de": "streitbar",
-    "lv": "Svárný • Hádavý",
+    "lv": "Svárlivý • Hádavý",
     "level": "B2"
   },
   {
@@ -23672,7 +23672,7 @@ const B2_WORDS = [
   },
   {
     "de": "umkreisen",
-    "lv": "Obklíčit • Obležet • Vznášet se • Snášet se • Kroužit",
+    "lv": "Obíhat • Kroužit",
     "level": "B2"
   },
   {

@@ -939,7 +939,7 @@ const C2_WORDS = [
     "de": "Regierungserklärung",
     "de_article": "die",
     "de_plural": "die Regierungserklärungen",
-    "lv": "hükümet açıklaması • hükümet bildirisi",
+    "lv": "hükûmet açıklaması • hükûmet bildirisi",
     "level": "C2"
   },
   {
@@ -1296,7 +1296,7 @@ const C2_WORDS = [
     "de": "Koalitionsregierung",
     "de_article": "die",
     "de_plural": "die Koalitionsregierungen",
-    "lv": "koalisyon hükümeti",
+    "lv": "koalisyon hükûmeti",
     "level": "C2"
   },
   {
@@ -1371,7 +1371,7 @@ const C2_WORDS = [
     "de": "Minderheitsregierung",
     "de_article": "die",
     "de_plural": "die Minderheitsregierungen",
-    "lv": "azınlık hükümeti",
+    "lv": "azınlık hükûmeti",
     "level": "C2"
   },
   {

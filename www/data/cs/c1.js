@@ -5544,7 +5544,7 @@ const C1_WORDS = [
   {
     "de": "Wasserheilanstalt",
     "de_article": "die",
-    "lv": "Vodolečebný ústav • Vodoléčebné zařízení",
+    "lv": "Vodoléčebný ústav • Vodoléčebné zařízení",
     "level": "C1"
   },
   {

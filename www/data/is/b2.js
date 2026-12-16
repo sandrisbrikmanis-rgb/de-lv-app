@@ -6283,7 +6283,7 @@ const B2_WORDS = [
   },
   {
     "de": "diskret",
-    "lv": "nærgætinn • þagmæltur",
+    "lv": "nærgætinn • þagmælskur",
     "level": "B2"
   },
   {

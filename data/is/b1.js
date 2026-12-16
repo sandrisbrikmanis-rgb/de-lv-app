@@ -31212,7 +31212,7 @@ const B1_WORDS = [
     "de": "Grieß",
     "de_article": "der",
     "de_plural": "die Grieße",
-    "lv": "semúlugrjón",
+    "lv": "mannagrjón",
     "level": "B1"
   },
   {

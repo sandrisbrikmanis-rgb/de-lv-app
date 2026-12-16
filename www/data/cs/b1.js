@@ -8031,7 +8031,7 @@ const B1_WORDS = [
     "de": "Behandlung",
     "de_article": "die",
     "de_plural": "die Behandlungen",
-    "lv": "Zacházení",
+    "lv": "Léčba",
     "level": "B1"
   },
   {
@@ -10976,7 +10976,7 @@ const B1_WORDS = [
     "de": "Beule",
     "de_article": "die",
     "de_plural": "die Beulen",
-    "lv": "Bou­le",
+    "lv": "Boule",
     "level": "B1"
   },
   {
@@ -16777,7 +16777,7 @@ const B1_WORDS = [
   },
   {
     "de": "duzen",
-    "lv": "Tyknout",
+    "lv": "Tykat",
     "level": "B1"
   },
   {

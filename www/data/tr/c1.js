@@ -4636,7 +4636,7 @@ const C1_WORDS = [
     "de": "Regierungschef",
     "de_article": "der",
     "de_plural": "die Regierungschefs",
-    "lv": "başbakan • hükümet başkanı",
+    "lv": "başbakan • hükûmet başkanı",
     "level": "C1"
   },
   {
@@ -4650,7 +4650,7 @@ const C1_WORDS = [
     "de": "Regierungswechsel",
     "de_article": "der",
     "de_plural": "die Regierungswechsel",
-    "lv": "hükümet değişikliği",
+    "lv": "hükûmet değişikliği",
     "level": "C1"
   },
   {

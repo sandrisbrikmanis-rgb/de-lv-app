@@ -64180,7 +64180,7 @@ const B1_WORDS = [
     "de": "Strudel",
     "de_article": "der",
     "de_plural": "die Strudel",
-    "lv": "Hvirvel • Strudel",
+    "lv": "Hvirvel • Malstrøm",
     "level": "B1"
   },
   {

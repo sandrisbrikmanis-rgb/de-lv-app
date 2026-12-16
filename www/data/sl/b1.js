@@ -59396,7 +59396,7 @@ const B1_WORDS = [
     "de": "Seifenschale",
     "de_article": "die",
     "de_plural": "die Seifenschalen",
-    "lv": "milnik",
+    "lv": "posodica za milo",
     "level": "B1"
   },
   {

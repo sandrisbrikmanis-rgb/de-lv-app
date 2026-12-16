@@ -24102,7 +24102,7 @@ const A2_WORDS = [
     "de": "Kartoffelchips",
     "de_article": "die",
     "de_plural": "die Kartoffelchips",
-    "lv": "burgonyachips",
+    "lv": "burgonyacsipsz",
     "level": "A2"
   },
   {

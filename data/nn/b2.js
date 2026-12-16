@@ -369,7 +369,7 @@ const B2_WORDS = [
   },
   {
     "de": "angelegt",
-    "lv": "anlagd • investert",
+    "lv": "lagd opp • investert",
     "level": "B2"
   },
   {
@@ -1404,7 +1404,7 @@ const B2_WORDS = [
     "de": "Andeutung",
     "de_article": "die",
     "de_plural": "die Andeutungen",
-    "lv": "antyding • hentyding",
+    "lv": "antyding",
     "level": "B2"
   },
   {
@@ -2540,12 +2540,12 @@ const B2_WORDS = [
   },
   {
     "de": "bebauen",
-    "lv": "bebyggje • dyrke",
+    "lv": "byggje ut • dyrke",
     "level": "B2",
     "study": {
       "id": "b2-bebauen",
       "layout": "standardStudy",
-      "translation": "bebyggje • dyrke",
+      "translation": "byggje ut • dyrke",
       "explanation": [
         "Hovudtanke: bebauen er eit verb med to tydingar: å byggje ut ei tomt med bygningar og å dyrke jorda, ein åker, i landbruket. Det er ikkje skiljeleg og tek akkusativ.",
         "Former: bebaut, bebaute, hat bebaut. Partisippet bebaut vert ofte brukt som adjektiv: dicht bebaut (tett utbygd), unbebaut (ubygd). Om bygningar seier ein mit Häusern bebauen.",
@@ -3188,7 +3188,7 @@ const B2_WORDS = [
   },
   {
     "de": "beiwohnen",
-    "lv": "vere til stades • oververe",
+    "lv": "vere til stades",
     "level": "B2"
   },
   {
@@ -11093,7 +11093,7 @@ const B2_WORDS = [
   },
   {
     "de": "erschöpfen",
-    "lv": "tøme • utmatte",
+    "lv": "tømme • utmatte",
     "level": "B2"
   },
   {
@@ -11160,14 +11160,14 @@ const B2_WORDS = [
   },
   {
     "de": "erwägen",
-    "lv": "overvege",
+    "lv": "vurdere",
     "level": "B2"
   },
   {
     "de": "Erwägung",
     "de_article": "die",
     "de_plural": "die Erwägungen",
-    "lv": "overveging • omsyn",
+    "lv": "vurdering • omsyn",
     "level": "B2"
   },
   {
@@ -11559,7 +11559,7 @@ const B2_WORDS = [
   },
   {
     "de": "fahrlässig",
-    "lv": "uaktsam • skjødeslaus",
+    "lv": "uaktsam • aktlaus",
     "level": "B2"
   },
   {
@@ -15083,7 +15083,7 @@ const B2_WORDS = [
   },
   {
     "de": "grässlich",
-    "lv": "grusam • forferdeleg • ekkel",
+    "lv": "grueleg • forferdeleg • ekkel",
     "level": "B2"
   },
   {
@@ -15277,7 +15277,7 @@ const B2_WORDS = [
   },
   {
     "de": "grausam",
-    "lv": "grusam • brutal",
+    "lv": "grufull • brutal",
     "level": "B2"
   },
   {
@@ -15797,7 +15797,7 @@ const B2_WORDS = [
     "de": "Hautrötung",
     "de_article": "die",
     "de_plural": "die Hautrötungen",
-    "lv": "raudme i huda",
+    "lv": "raude i huda",
     "level": "B2"
   },
   {
@@ -19046,7 +19046,7 @@ const B2_WORDS = [
     "de": "Meerenge",
     "de_article": "die",
     "de_plural": "die Meerengen",
-    "lv": "sund • stred",
+    "lv": "sund",
     "level": "B2"
   },
   {
@@ -23557,7 +23557,7 @@ const B2_WORDS = [
     "de": "Überlegung",
     "de_article": "die",
     "de_plural": "die Überlegungen",
-    "lv": "overveging • ettertanke • vurdering",
+    "lv": "ettertanke • vurdering",
     "level": "B2"
   },
   {
@@ -24232,7 +24232,7 @@ const B2_WORDS = [
   },
   {
     "de": "unzählig",
-    "lv": "utalleg",
+    "lv": "uteljeleg",
     "level": "B2"
   },
   {
@@ -24275,7 +24275,7 @@ const B2_WORDS = [
   },
   {
     "de": "ursprünglich",
-    "lv": "opphavleg • opprinneleg",
+    "lv": "opphavleg",
     "level": "B2"
   },
   {
@@ -24773,7 +24773,7 @@ const B2_WORDS = [
   },
   {
     "de": "verführen",
-    "lv": "forføre • forleie",
+    "lv": "forføre • lokke",
     "level": "B2"
   },
   {
@@ -24987,7 +24987,7 @@ const B2_WORDS = [
   },
   {
     "de": "vermögend",
-    "lv": "formuande • velståande",
+    "lv": "velståande • rik",
     "level": "B2"
   },
   {
@@ -26081,7 +26081,7 @@ const B2_WORDS = [
     "de": "Vorkehrung",
     "de_article": "die",
     "de_plural": "die Vorkehrungen",
-    "lv": "tiltak • forhaldsregel",
+    "lv": "tiltak • forholdsregel",
     "level": "B2"
   },
   {
@@ -29264,7 +29264,7 @@ const B2_WORDS = [
   },
   {
     "de": "wundervoll",
-    "lv": "vidunderleg",
+    "lv": "vedunderleg",
     "level": "B2"
   },
   {
@@ -30003,7 +30003,7 @@ const B2_WORDS = [
   },
   {
     "de": "winzig",
-    "lv": "bitteliten",
+    "lv": "bitte liten",
     "level": "B2"
   },
   {
@@ -31822,7 +31822,7 @@ const B2_WORDS = [
   },
   {
     "de": "einbringen",
-    "lv": "innbringa",
+    "lv": "bringe inn",
     "level": "B2"
   },
   {
@@ -32673,7 +32673,7 @@ const B2_WORDS = [
   },
   {
     "de": "anvertrauen",
-    "lv": "betru",
+    "lv": "tru til",
     "level": "B2"
   },
   {
@@ -32793,7 +32793,7 @@ const B2_WORDS = [
     "de": "Enge",
     "de_article": "die",
     "de_plural": "die Engen",
-    "lv": "trongd",
+    "lv": "smalleik",
     "level": "B2"
   },
   {

@@ -46264,7 +46264,7 @@ const B1_WORDS = [
     "de": "Melkerin",
     "de_article": "die",
     "de_plural": "die Melkerinnen",
-    "lv": "muzarica",
+    "lv": "muzilja",
     "level": "B1"
   },
   {
@@ -59898,7 +59898,7 @@ const B1_WORDS = [
   },
   {
     "de": "sieden",
-    "lv": "kuhati se • vrijeti",
+    "lv": "kuhati se • vreti",
     "level": "B1"
   },
   {

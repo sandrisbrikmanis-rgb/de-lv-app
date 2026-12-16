@@ -8180,7 +8180,7 @@ const B2_WORDS = [
   },
   {
     "de": "einrechnen",
-    "lv": "meerekenen • inbegrijpen",
+    "lv": "meerekenen • meetellen",
     "level": "B2"
   },
   {

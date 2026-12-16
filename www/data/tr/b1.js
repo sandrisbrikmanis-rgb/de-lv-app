@@ -9803,7 +9803,7 @@ const B1_WORDS = [
         },
         {
           "de": "Die Regierung hat ein neues Gesetz beschlossen.",
-          "lv": "Hükümet yeni bir yasa kabul etti."
+          "lv": "Hükûmet yeni bir yasa kabul etti."
         }
       ],
       "comparison": [
@@ -13323,7 +13323,7 @@ const B1_WORDS = [
       "examples": [
         {
           "de": "Der Bund und die Länder streiten um das Geld.",
-          "lv": "Federal hükümet ile eyaletler para konusunda tartışıyor."
+          "lv": "Federal hükûmet ile eyaletler para konusunda tartışıyor."
         },
         {
           "de": "Die beiden Staaten schlossen einen Bund.",
@@ -13377,7 +13377,7 @@ const B1_WORDS = [
             },
             "lv": {
               "purple": [
-                "Federal hükümet"
+                "Federal hükûmet"
               ]
             }
           },
@@ -38111,7 +38111,7 @@ const B1_WORDS = [
         },
         {
           "de": "Die Regierung kippte das Gesetz.",
-          "lv": "Hükümet yasayı iptal etti."
+          "lv": "Hükûmet yasayı iptal etti."
         }
       ],
       "comparison": [
@@ -41285,7 +41285,7 @@ const B1_WORDS = [
         },
         {
           "de": "Die Regierung ändert ihren Kurs.",
-          "lv": "Hükümet rotasını değiştiriyor."
+          "lv": "Hükûmet rotasını değiştiriyor."
         }
       ],
       "comparison": [
@@ -45600,7 +45600,7 @@ const B1_WORDS = [
       "examples": [
         {
           "de": "Die Regierung hat viel Macht.",
-          "lv": "Hükümetin çok gücü var."
+          "lv": "Hükûmetin çok gücü var."
         },
         {
           "de": "Die Partei kam an die Macht.",
@@ -49544,7 +49544,7 @@ const B1_WORDS = [
         {
           "word": "die Macht",
           "meaning": "iktidar, güç",
-          "example": "Die Regierung hat viel Macht. – Hükümetin çok gücü var."
+          "example": "Die Regierung hat viel Macht. – Hükûmetin çok gücü var."
         }
       ],
       "tip": [
@@ -64237,8 +64237,8 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "düşmek • yıkılmak",
       "explanation": [
-        "stürzen hızlı bir hareketle düşmek ya da atılmak demektir: yüksekten düşmek, hızla bir yere dalmak ya da (fiyatlar için) sert düşmek, (hükümet için) devrilmek. Çekimi: stürzt, stürzte, ist gestürzt.",
-        "Biri kendisi düşüyor ya da bir yere koşuyorsa yardımcı fiil sein kullanılır: Er ist gestürzt. Biri başka birini deviriyorsa (hükümeti, lideri) fiil geçişlidir ve haben kullanılır: Das Volk hat den König gestürzt. Dönüşlü sich stürzen auf/in bir şeyin üstüne atılmak ya da kendini bir şeye vermek demektir: Er stürzt sich in die Arbeit. in + belirtme hâli (Akkusativ) yönü (nereye?), von + yönelme hâli (Dativ) ise nereden olduğunu gösterir."
+        "stürzen hızlı bir hareketle düşmek ya da atılmak demektir: yüksekten düşmek, hızla bir yere dalmak ya da (fiyatlar için) sert düşmek, (hükûmet için) devrilmek. Çekimi: stürzt, stürzte, ist gestürzt.",
+        "Biri kendisi düşüyor ya da bir yere koşuyorsa yardımcı fiil sein kullanılır: Er ist gestürzt. Biri başka birini deviriyorsa (hükûmeti, lideri) fiil geçişlidir ve haben kullanılır: Das Volk hat den König gestürzt. Dönüşlü sich stürzen auf/in bir şeyin üstüne atılmak ya da kendini bir şeye vermek demektir: Er stürzt sich in die Arbeit. in + belirtme hâli (Akkusativ) yönü (nereye?), von + yönelme hâli (Dativ) ise nereden olduğunu gösterir."
       ],
       "examples": [
         {
@@ -64285,7 +64285,7 @@ const B1_WORDS = [
       ],
       "important": [
         "Sıradan düşmede sık sık fallen kullanılır; stürzen ani, sert bir düşüşü vurgular.",
-        "Perfekt'te geçişli anlamda (hükümeti devirmek) ist değil, hat kullanılır."
+        "Perfekt'te geçişli anlamda (hükûmeti devirmek) ist değil, hat kullanılır."
       ],
       "sectionAccents": {
         "explanation": {

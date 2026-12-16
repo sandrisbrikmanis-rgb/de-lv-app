@@ -3704,7 +3704,7 @@ const C1_WORDS = [
   },
   {
     "de": "geistesschwach",
-    "lv": "slaboumen",
+    "lv": "slabouman",
     "level": "C1"
   },
   {

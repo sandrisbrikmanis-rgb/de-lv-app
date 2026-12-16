@@ -21625,7 +21625,7 @@ const A2_WORDS = [
     "de": "Grießbrei",
     "de_article": "der",
     "de_plural": "die Grießbreie",
-    "lv": "semúlugrautur",
+    "lv": "mannagrjónagrautur",
     "level": "A2"
   },
   {

@@ -1302,7 +1302,7 @@ const C2_WORDS = [
     "de": "Kriegsentschädigung",
     "de_article": "die",
     "de_plural": "die Kriegsentschädigungen",
-    "lv": "Krigsskadeerstatning • Krigserstatning",
+    "lv": "Krigsskadeserstatning • Krigserstatning",
     "level": "C2"
   },
   {

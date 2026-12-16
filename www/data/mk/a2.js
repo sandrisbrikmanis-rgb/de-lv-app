@@ -36012,7 +36012,7 @@ const A2_WORDS = [
     "de": "Roggenbrot",
     "de_article": "das",
     "de_plural": "die Roggenbrote",
-    "lv": "ржан леб",
+    "lv": "’ржан леб",
     "level": "A2"
   },
   {

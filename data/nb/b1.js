@@ -33402,7 +33402,7 @@ const B1_WORDS = [
   },
   {
     "de": "hervorragend",
-    "lv": "framragende • utmerket",
+    "lv": "fremragende • utmerket",
     "level": "B1"
   },
   {
@@ -81196,7 +81196,7 @@ const B1_WORDS = [
     "de": "Buffet",
     "de_article": "das",
     "de_plural": "die Buffets",
-    "lv": "buffet",
+    "lv": "buffé",
     "level": "B1"
   },
   {
@@ -82130,7 +82130,7 @@ const B1_WORDS = [
     "de": "Müsli",
     "de_article": "das",
     "de_plural": "die Müslis",
-    "lv": "müsli",
+    "lv": "mysli",
     "level": "B1"
   },
   {

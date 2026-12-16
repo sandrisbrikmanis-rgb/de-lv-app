@@ -26723,7 +26723,7 @@ const B2_WORDS = [
         },
         {
           "de": "Die Bürger widersetzen sich der Entscheidung der Regierung.",
-          "lv": "Vatandaşlar hükümetin kararına karşı koyuyor."
+          "lv": "Vatandaşlar hükûmetin kararına karşı koyuyor."
         },
         {
           "de": "Sie hat sich dem Druck nicht widersetzt.",

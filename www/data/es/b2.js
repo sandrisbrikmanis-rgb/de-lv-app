@@ -12443,7 +12443,7 @@ const B2_WORDS = [
   {
     "de": "Fremde",
     "de_article": "die",
-    "lv": "lo extranjero",
+    "lv": "el extranjero • tierra extraña",
     "level": "B2"
   },
   {

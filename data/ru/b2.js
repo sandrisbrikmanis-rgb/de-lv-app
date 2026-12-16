@@ -31382,7 +31382,7 @@ const B2_WORDS = [
     "de": "Halloween",
     "de_article": "das",
     "de_plural": "die Halloweens",
-    "lv": "Хэллоуин",
+    "lv": "Хеллоуин",
     "level": "B2"
   },
   {

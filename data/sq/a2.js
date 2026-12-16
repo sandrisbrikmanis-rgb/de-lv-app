@@ -15014,7 +15014,7 @@ const A2_WORDS = [
   },
   {
     "de": "dreißigste",
-    "lv": "i tridhjeti",
+    "lv": "i tridhjetë",
     "level": "A2"
   },
   {

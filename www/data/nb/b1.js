@@ -33402,7 +33402,7 @@ const B1_WORDS = [
   },
   {
     "de": "hervorragend",
-    "lv": "framragende • utmerket",
+    "lv": "fremragende • utmerket",
     "level": "B1"
   },
   {

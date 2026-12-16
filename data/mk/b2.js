@@ -30242,7 +30242,7 @@ const B2_WORDS = [
     "de": "Teddy",
     "de_article": "der",
     "de_plural": "die Teddys",
-    "lv": "плишано мече",
+    "lv": "плишено мече",
     "level": "B2"
   },
   {
@@ -32448,7 +32448,7 @@ const B2_WORDS = [
     "de": "Yankee",
     "de_article": "der",
     "de_plural": "die Yankees",
-    "lv": "јенки",
+    "lv": "Јенки",
     "level": "B2"
   },
   {
@@ -32536,7 +32536,7 @@ const B2_WORDS = [
   },
   {
     "de": "wiehern",
-    "lv": "рже",
+    "lv": "’ржи",
     "level": "B2"
   },
   {

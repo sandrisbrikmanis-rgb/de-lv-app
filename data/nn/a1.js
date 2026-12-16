@@ -13098,7 +13098,7 @@ const A1_WORDS = [
   },
   {
     "de": "jeder",
-    "lv": "kvar • einkvar",
+    "lv": "kvar • kvar og ein",
     "level": "A1"
   },
   {
@@ -31498,7 +31498,7 @@ const A1_WORDS = [
   },
   {
     "de": "wunderbar",
-    "lv": "vidunderleg",
+    "lv": "vedunderleg",
     "level": "A1"
   },
   {

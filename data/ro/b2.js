@@ -6609,7 +6609,7 @@ const B2_WORDS = [
     "de": "Dotterblume",
     "de_article": "die",
     "de_plural": "die Dotterblumen",
-    "lv": "calce-calului",
+    "lv": "calcea-calului",
     "level": "B2"
   },
   {

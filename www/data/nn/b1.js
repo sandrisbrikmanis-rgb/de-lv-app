@@ -4581,7 +4581,7 @@ const B1_WORDS = [
   },
   {
     "de": "ansehnlich",
-    "lv": "anseleg • monaleg",
+    "lv": "monaleg",
     "level": "B1"
   },
   {
@@ -31530,7 +31530,7 @@ const B1_WORDS = [
   },
   {
     "de": "günstig",
-    "lv": "gunstig • føremonsam",
+    "lv": "gunstig",
     "level": "B1"
   },
   {
@@ -32820,7 +32820,7 @@ const B1_WORDS = [
   },
   {
     "de": "heftig",
-    "lv": "heftig • valdsam",
+    "lv": "heftig • kraftig",
     "level": "B1"
   },
   {
@@ -46221,7 +46221,7 @@ const B1_WORDS = [
     "de": "Meerrettich",
     "de_article": "der",
     "de_plural": "die Meerrettiche",
-    "lv": "pepparrot",
+    "lv": "peparrot",
     "level": "B1"
   },
   {
@@ -46276,7 +46276,7 @@ const B1_WORDS = [
     "de": "Menschheit",
     "de_article": "die",
     "de_plural": "die Menschheiten",
-    "lv": "menneskeheit",
+    "lv": "menneskeslekt",
     "level": "B1"
   },
   {
@@ -49458,7 +49458,7 @@ const B1_WORDS = [
   },
   {
     "de": "offenbar",
-    "lv": "openber • tydeleg",
+    "lv": "openberr • tydeleg",
     "level": "B1"
   },
   {
@@ -53461,7 +53461,7 @@ const B1_WORDS = [
     "de": "Regenschauer",
     "de_article": "der",
     "de_plural": "die Regenschauer",
-    "lv": "regnbyge • regnskur",
+    "lv": "regnbye • regnskur",
     "level": "B1"
   },
   {
@@ -73303,15 +73303,15 @@ const B1_WORDS = [
     "de": "Vorstellung",
     "de_article": "die",
     "de_plural": "die Vorstellungen",
-    "lv": "framsyning • førestelling",
+    "lv": "framsyning • førestilling",
     "level": "B1",
     "study": {
       "id": "b1-vorstellung",
       "layout": "standardStudy",
-      "translation": "framsyning • førestelling",
+      "translation": "framsyning • førestilling",
       "explanation": [
-        "Hovudtanke: die Vorstellung er eit hokjønnssubstantiv som oftast tyder framsyning eller førestelling på teater, kino eller i sirkus. Fleirtal: die Vorstellungen.",
-        "Andre tydingar: presentasjon (die Vorstellung der neuen Kollegin) og førestelling i tydinga idé eller bilete i hovudet (Ich habe keine Vorstellung davon). Ordet er laga av verbet vorstellen (presentere, førestille seg)."
+        "Hovudtanke: die Vorstellung er eit hokjønnssubstantiv som oftast tyder framsyning eller førestilling på teater, kino eller i sirkus. Fleirtal: die Vorstellungen.",
+        "Andre tydingar: presentasjon (die Vorstellung der neuen Kollegin) og førestilling i tydinga idé eller bilete i hovudet (Ich habe keine Vorstellung davon). Ordet er laga av verbet vorstellen (presentere, førestille seg)."
       ],
       "examples": [
         {
@@ -73354,10 +73354,10 @@ const B1_WORDS = [
       ],
       "tip": [
         "På kinobillettar viser Vorstellung til sjølve framsyninga: die Spätvorstellung er den seine framsyninga.",
-        "Når det handlar om ei førestelling i hovudet, bruker ein uttrykket sich (dativ) etwas vorstellen: Ich kann mir das nicht vorstellen."
+        "Når det handlar om ei førestilling i hovudet, bruker ein uttrykket sich (dativ) etwas vorstellen: Ich kann mir das nicht vorstellen."
       ],
       "important": [
-        "Die Vorstellung har fleire tydingar: framsyning, presentasjon, førestelling (idé).",
+        "Die Vorstellung har fleire tydingar: framsyning, presentasjon, førestilling (idé).",
         "Fleirtal er die Vorstellungen."
       ],
       "sectionAccents": {
@@ -80234,8 +80234,8 @@ const B1_WORDS = [
         },
         {
           "word": "anvertrauen",
-          "meaning": "betru",
-          "example": "Sie vertraut ihm ein Geheimnis an. – Ho betrur han ein løyndom."
+          "meaning": "tru til",
+          "example": "Sie vertraut ihm ein Geheimnis an. – Ho fortel han ein løyndom i tillit."
         }
       ],
       "tip": [
@@ -80351,7 +80351,7 @@ const B1_WORDS = [
             },
             "meaning": {
               "purple": [
-                "betru"
+                "tru til"
               ]
             }
           }

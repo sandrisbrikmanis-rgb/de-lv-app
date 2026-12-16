@@ -32818,7 +32818,7 @@ const B2_WORDS = [
   },
   {
     "de": "bluffen",
-    "lv": "blefar",
+    "lv": "fazer bluff",
     "level": "B2"
   },
   {

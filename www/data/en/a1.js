@@ -7284,7 +7284,7 @@ const A1_WORDS = [
   },
   {
     "de": "euer",
-    "lv": "Yours",
+    "lv": "Your",
     "level": "A1"
   },
   {

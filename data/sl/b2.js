@@ -26910,7 +26910,7 @@ const B2_WORDS = [
     "de": "Windbeutel",
     "de_article": "der",
     "de_plural": "die Windbeutel",
-    "lv": "vetrnica • profiterol",
+    "lv": "princeska • profiterol",
     "level": "B2"
   },
   {

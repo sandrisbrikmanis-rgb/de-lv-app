@@ -26541,7 +26541,7 @@ const B1_WORDS = [
     "de": "Fohlen",
     "de_article": "das",
     "de_plural": "die Fohlen",
-    "lv": "ždrebe",
+    "lv": "ždrijebe",
     "level": "B1"
   },
   {
@@ -45931,7 +45931,7 @@ const B1_WORDS = [
   {
     "de": "Mars",
     "de_article": "der",
-    "lv": "mars",
+    "lv": "Mars",
     "level": "B1"
   },
   {
@@ -46283,7 +46283,7 @@ const B1_WORDS = [
     "de": "Melkerin",
     "de_article": "die",
     "de_plural": "die Melkerinnen",
-    "lv": "muzačica",
+    "lv": "muzilja",
     "level": "B1"
   },
   {
@@ -59021,7 +59021,7 @@ const B1_WORDS = [
   },
   {
     "de": "schwerhörig",
-    "lv": "nagluv",
+    "lv": "nagluh",
     "level": "B1"
   },
   {

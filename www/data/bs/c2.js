@@ -900,7 +900,7 @@ const C2_WORDS = [
     "de": "Empfehlungsschreiben",
     "de_article": "das",
     "de_plural": "die Empfehlungsschreiben",
-    "lv": "preporučno pismo",
+    "lv": "pismo preporuke",
     "level": "C2"
   },
   {
@@ -1518,7 +1518,7 @@ const C2_WORDS = [
   },
   {
     "de": "verallgemeinern",
-    "lv": "uopštiti",
+    "lv": "uopćiti",
     "level": "C2"
   },
   {

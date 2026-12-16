@@ -1103,7 +1103,7 @@ const C2_WORDS = [
     "de": "Genossenschaft",
     "de_article": "die",
     "de_plural": "die Genossenschaften",
-    "lv": "Družstvo • Artel",
+    "lv": "Družstvo • Artěl",
     "level": "C2"
   },
   {

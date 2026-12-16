@@ -12021,7 +12021,7 @@ const B1_WORDS = [
     "de": "Blinde",
     "de_article": "der",
     "de_plural": "die Blinden",
-    "lv": "The blind",
+    "lv": "Blind person",
     "level": "B1"
   },
   {
@@ -13546,7 +13546,7 @@ const B1_WORDS = [
     "de": "Christ",
     "de_article": "der",
     "de_plural": "die Christen",
-    "lv": "A christian",
+    "lv": "A Christian",
     "level": "B1"
   },
   {
@@ -23845,7 +23845,7 @@ const B1_WORDS = [
     "de": "Erdteil",
     "de_article": "der",
     "de_plural": "die Erdteile",
-    "lv": "Part of the world",
+    "lv": "Continent",
     "level": "B1"
   },
   {
@@ -46659,7 +46659,7 @@ const B1_WORDS = [
     "de": "Moslem",
     "de_article": "der",
     "de_plural": "die Moslems",
-    "lv": "A muslim",
+    "lv": "A Muslim",
     "level": "B1"
   },
   {
@@ -52658,7 +52658,7 @@ const B1_WORDS = [
     "de": "Ratenzahlung",
     "de_article": "die",
     "de_plural": "die Ratenzahlungen",
-    "lv": "Payment in installments",
+    "lv": "Payment in instalments",
     "level": "B1"
   },
   {
@@ -64103,7 +64103,7 @@ const B1_WORDS = [
     "de": "Stürmer",
     "de_article": "der",
     "de_plural": "die Stürmer",
-    "lv": "Sp. attacker",
+    "lv": "Striker • Forward",
     "level": "B1"
   },
   {
@@ -66039,7 +66039,7 @@ const B1_WORDS = [
     "de": "Telefonkarte",
     "de_article": "die",
     "de_plural": "die Telefonkarten",
-    "lv": "Telecard",
+    "lv": "Phonecard",
     "level": "B1"
   },
   {

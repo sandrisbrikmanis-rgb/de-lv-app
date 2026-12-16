@@ -12973,7 +12973,7 @@ const B2_WORDS = [
     "de": "Galle",
     "de_article": "die",
     "de_plural": "die Gallen",
-    "lv": "tëmth • vrer",
+    "lv": "vrer",
     "level": "B2"
   },
   {

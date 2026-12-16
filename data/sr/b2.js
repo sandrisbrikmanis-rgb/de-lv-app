@@ -19213,7 +19213,7 @@ const B2_WORDS = [
   },
   {
     "de": "mitschuldig",
-    "lv": "saučesnički • suodgovoran",
+    "lv": "saučesnički • saodgovoran",
     "level": "B2"
   },
   {

@@ -8236,7 +8236,7 @@ const A2_WORDS = [
     "de": "Basketball",
     "de_article": "der",
     "de_plural": "die Basketbälle",
-    "lv": "Basketball",
+    "lv": "Basketbal",
     "level": "A2"
   },
   {

@@ -570,7 +570,7 @@ const C2_WORDS = [
   },
   {
     "de": "selbstverständlich",
-    "lv": "sjølvsagt • sjølvfølgjeleg",
+    "lv": "sjølvsagt",
     "level": "C2"
   },
   {

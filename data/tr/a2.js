@@ -48376,7 +48376,7 @@ const A2_WORDS = [
       "explanation": [
         "sprechen konuşmak, sohbet etmek ya da bir dil bilmek demektir. Biçimleri: spricht, sprach, hat gesprochen. Tekil 2. ve 3. şahısta ünlü değişimi vardır, e → i: du sprichst, er spricht.",
         "Dil edatsız söylenir: Ich spreche Deutsch. Ne hakkında konuşulduğu: sprechen über + Akkusativ. Kiminle konuşulduğu: sprechen mit + Dativ. von + Dativ ile biri ya da bir şey hakkında anlatılabilir.",
-        "Telefonda ya da bir işyerinde jemanden sprechen biriyle konuşmak, görüşmek demektir: Kann ich Herrn Weber sprechen?"
+        "Telefonda ya da bir iş yerinde jemanden sprechen biriyle konuşmak, görüşmek demektir: Kann ich Herrn Weber sprechen?"
       ],
       "examples": [
         {

@@ -17185,7 +17185,7 @@ const A2_WORDS = [
     "de": "Enkel",
     "de_article": "der",
     "de_plural": "die Enkel",
-    "lv": "barnebarn • sonson",
+    "lv": "barnebarn • soneson",
     "level": "A2"
   },
   {
@@ -18967,7 +18967,7 @@ const A2_WORDS = [
   },
   {
     "de": "fleißig",
-    "lv": "flittig • arbeidssam",
+    "lv": "flittig • arbeidsam",
     "level": "A2"
   },
   {
@@ -22877,7 +22877,7 @@ const A2_WORDS = [
     "de": "Hosenträger",
     "de_article": "die",
     "de_plural": "die Hosenträger",
-    "lv": "bukseseler • seler",
+    "lv": "bukseselar • selar",
     "level": "A2"
   },
   {
@@ -22909,7 +22909,7 @@ const A2_WORDS = [
   {
     "de": "Hundegebell",
     "de_article": "das",
-    "lv": "hundeglam • gjøing",
+    "lv": "hundeglam • gøying",
     "level": "A2"
   },
   {
@@ -23339,7 +23339,7 @@ const A2_WORDS = [
         },
         {
           "word": "jeder",
-          "meaning": "kvar, einkvar",
+          "meaning": "kvar, kvar og ein",
           "example": "Jeder Schüler bekommt ein Buch. – Kvar elev får ei bok."
         },
         {
@@ -36836,7 +36836,7 @@ const A2_WORDS = [
       "explanation": [
         "Hovudtyding: scharf er eit adjektiv med fleire tydingar. Om ein gjenstand tyder det skarp (scharfes Messer – skarp kniv), om mat tyder det sterk, krydra smak (scharfes Essen). I overført tyding kan det òg tyde krapp eller kraftig: eine scharfe Kurve (ein krapp sving), scharf bremsen (bremse kraftig).",
         "Komparativ: schärfer (med omlyd), superlativ: am schärfsten. Framfor eit substantiv: ein scharfes Messer, scharfe Soße.",
-        "Nyttig å hugse: scharf gjeld sterk smak (chili, pepparrot), ikkje salt smak – salt heiter salzig."
+        "Nyttig å hugse: scharf gjeld sterk smak (chili, peparrot), ikkje salt smak – salt heiter salzig."
       ],
       "examples": [
         {
@@ -42525,7 +42525,7 @@ const A2_WORDS = [
   },
   {
     "de": "übersetzen",
-    "lv": "omsetje • oversetje",
+    "lv": "omsetje",
     "level": "A2"
   },
   {
