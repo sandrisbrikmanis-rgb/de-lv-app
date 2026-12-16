@@ -9613,3 +9613,13 @@ html.debug-mobile-menu-layers .menu-button-container button {
   margin-top: 12px;
   margin-bottom: 0;
 }
+
+/* iOS (viewport-fit=cover): telefonā detaļu ekrāniem (A1–C2, Verbs, Sentences)
+   vispārīgais `main { padding: 8px 0 }` (≤620px) neņēma vērā statusa joslu /
+   Dynamic Island — atpakaļ poga bija zem tās un nebija nospiežama. */
+@media (max-width: 620px) {
+  body.is-detail-screen main.home-main {
+    padding-top: max(8px, env(safe-area-inset-top, 0px));
+    padding-bottom: max(8px, env(safe-area-inset-bottom, 0px));
+  }
+}
