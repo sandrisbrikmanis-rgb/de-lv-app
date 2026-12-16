@@ -20,7 +20,7 @@
   "examples": [
    {
     "es": "Repite la frase una vez más, por favor.",
-    "lv": "Widderhuel de Saz nach eng Kéier, wann ech gelift."
+    "lv": "Widderhuel de Saz nach eng Kéier, wannechgelift."
    },
    {
     "es": "¿Puedes decirlo otra vez?",
@@ -261,7 +261,7 @@
    },
    {
     "es": "¿Has estado alguna vez en el extranjero?",
-    "lv": "Wars du schonn eng Kéier am Ausland?"
+    "lv": "Waars du schonn eng Kéier am Ausland?"
    },
    {
     "es": "Este verano nos vamos al extranjero.",
@@ -755,13 +755,13 @@
    },
    {
     "word": "cerrado con llave",
-    "meaning": "ofgespaart",
-    "example": "La puerta está cerrada con llave. – D'Dier ass ofgespaart."
+    "meaning": "zougespaart",
+    "example": "La puerta está cerrada con llave. – D'Dier ass zougespaart."
    },
    {
     "word": "cerrar",
     "meaning": "zoumaachen",
-    "example": "Cierra la ventana, por favor. – Maach d'Fënster zou, wann ech gelift."
+    "example": "Cierra la ventana, por favor. – Maach d'Fënster zou, wannechgelift."
    }
   ],
   "tip": [
@@ -887,7 +887,7 @@
      },
      "meaning": {
       "purple": [
-       "ofgespaart"
+       "zougespaart"
       ]
      }
     },
@@ -2553,7 +2553,7 @@
    },
    {
     "es": "Ve a buscar al médico, por favor.",
-    "lv": "Géi den Dokter sichen, wann ech gelift."
+    "lv": "Géi den Dokter sichen, wannechgelift."
    }
   ],
   "comparison": [
@@ -2776,7 +2776,7 @@
   "explanation": [
    "Haaptiddi: traer heescht bréngen, wann d'Richtung op de Spriecher hin ass (heihinner): Trae tu guitarra. Wann een eppes vum Spriecher ewech bréngt (dohinner), benotzt ee llevar: Lleva el plato a la cocina.",
    "Entregar heescht liwweren an dem Empfänger ofginn: Mañana entregan el sofá (Muer liwwere se de Canapé). Forme vun traer: traigo, traje, traído; subjuntivo que traiga.",
-   "D'Wiel hänkt dovun of, wou de Spriecher ass: de Gaaschtgeber seet Trae vino, mee de Gaascht virun der Party seet Llevo vino."
+   "D'Wiel hänkt dovun of, wou de Spriecher ass: deen, deen invitéiert, seet Trae vino, mee de Gaascht virun der Party seet Llevo vino."
   ],
   "examples": [
    {
@@ -2997,7 +2997,7 @@
   "explanation": [
    "Haaptiddi: cancelar heescht ofsoen (e Rendez-vous, e Fluch, eng Reservatioun): Han cancelado el vuelo.",
    "D'Verb ass reegelméisseg: cancelo, cancelas, cancela. D'Substantiv ass la cancelación (Ofso).",
-   "Wann een eng Invitatioun ofleet, benotzt ee cancelar net — et seet een einfach, datt een net ka kommen: Lo siento, no puedo ir."
+   "Wann een eng Invitatioun ofleent, benotzt ee cancelar net — et seet een einfach, datt een net ka kommen: Lo siento, no puedo ir."
   ],
   "examples": [
    {
@@ -3018,7 +3018,7 @@
    },
    {
     "es": "Lo siento, no puedo ir a la cena.",
-    "lv": "Et deet mir leed, ech kann net fir d'Owesiessen kommen."
+    "lv": "Et deet mir leed, ech kann net fir d'Owesiesse kommen."
    }
   ],
   "comparison": [
@@ -3205,7 +3205,7 @@
   "de": "abschließen",
   "es": "cerrar con llave • concluir",
   "type": "DE",
-  "translation": "ofspären; ofschléissen; fäerdeg maachen",
+  "translation": "zouspären; ofschléissen; fäerdeg maachen",
   "forms": [
    "cerrar con llave",
    "cerrado",
@@ -3217,18 +3217,18 @@
    "terminar"
   ],
   "explanation": [
-   "Haaptiddi: fir ofspären (mat engem Schlëssel) benotzt een op Spuenesch cerrar con llave: ¿Has cerrado con llave? Fir eppes ofzeschléissen oder fäerdeg ze maachen (eng Aarbecht, Verhandlungen), benotzt ee concluir oder terminar.",
+   "Haaptiddi: fir zouzespären (mat engem Schlëssel), benotzt een op Spuenesch cerrar con llave: ¿Has cerrado con llave? Fir eppes ofzeschléissen oder fäerdeg ze maachen (eng Aarbecht, Verhandlungen), benotzt ee concluir oder terminar.",
    "Cerrar gëtt mat e → ie konjugéiert: cierro, cierras, cierra. Bei concluir kënnt en y virun d'Endung: concluyo, concluye, concluyó; participio concluido.",
    "E Kontrakt ofschléissen — firmar un contrato; d'Studien ofschléissen — terminar la carrera."
   ],
   "examples": [
    {
     "es": "No olvides cerrar la puerta con llave.",
-    "lv": "Vergiess net, d'Dier ofzespären."
+    "lv": "Vergiess net, d'Dier zouzespären."
    },
    {
     "es": "¿Has cerrado el coche con llave?",
-    "lv": "Hues du den Auto ofgespaart?"
+    "lv": "Hues du den Auto zougespaart?"
    },
    {
     "es": "La reunión concluyó a las seis.",
@@ -3261,7 +3261,7 @@
    }
   ],
   "tip": [
-   "Mat Schlëssel ofspären — cerrar con llave; einfach zoumaachen — cerrar.",
+   "Mam Schlëssel zouspären — cerrar con llave; einfach zoumaachen — cerrar.",
    "Am Alldag seet ee méi dacks terminar; concluir kléngt méi formell."
   ],
   "important": [
@@ -3279,7 +3279,7 @@
       "cerrar"
      ],
      "purple": [
-      "ofspären",
+      "zouzespären",
       "fäerdeg ze maachen"
      ]
     },
@@ -3312,7 +3312,7 @@
      },
      "lv": {
       "purple": [
-       "ofzespären"
+       "zouzespären"
       ]
      }
     },
@@ -3325,7 +3325,7 @@
      },
      "lv": {
       "purple": [
-       "ofgespaart"
+       "zougespaart"
       ]
      }
     },
@@ -3412,7 +3412,7 @@
       "cerrar"
      ],
      "purple": [
-      "ofspären",
+      "zouspären",
       "zoumaachen"
      ]
     },
@@ -3497,7 +3497,7 @@
    {
     "word": "bajar",
     "meaning": "erofgoen; erofsetzen",
-    "example": "Baja la música, por favor. – Maach d'Musek méi lues, wann ech gelift."
+    "example": "Baja la música, por favor. – Maach d'Musek méi lues, wannechgelift."
    }
   ],
   "tip": [
@@ -3506,7 +3506,7 @@
   ],
   "important": [
    "Wann s du „aus dem Bus erausklammen“ mengs, so net bajarse en el autobús; richteg ass: bajarse del autobús.",
-   "Fir d'Haltestell uginn, wou een erausklëmmt, benotzt een d'Präpositioun en: me bajo en la plaza."
+   "Fir d'Haltestell unzeginn, wou een erausklëmmt, benotzt een d'Präpositioun en: me bajo en la plaza."
   ],
   "sectionAccents": {
    "explanation": [
@@ -3691,7 +3691,7 @@
    "aparcar"
   ],
   "explanation": [
-   "Haaptiddi: fir eppes iergendwou ofzestellen oder hinzeleeën benotzt ee colocar oder dejar: Coloca la maleta aquí. Fir en Apparat auszemaachen benotzt een apagar: Apaga la tele.",
+   "Haaptiddi: fir eppes iergendwou ofzestellen oder nidderzeleeën, benotzt ee colocar oder dejar: Coloca la maleta aquí. Fir en Apparat auszemaachen, benotzt een apagar: Apaga la tele.",
    "Schreifweis: colocar → coloqué, que coloque; apagar → apagué, que apague (c → qu, g → gu virun e).",
    "En Auto parken — aparcar: ¿Dónde has aparcado? D'Waasser oder de Gas ofstellen — cortar oder cerrar: cerrar el agua."
   ],
@@ -4608,7 +4608,7 @@
   ],
   "explanation": [
    "Haaptiddi: op Spuenesch heescht „änneren“ meeschtens cambiar: He cambiado de opinión. Modificar heescht ofänneren, ëmänneren (en Dokument, e Plang) a kléngt méi formell.",
-   "Selwer änneren — cambiar (ouni de Pronome se): La ciudad ha cambiado mucho. Cambiarse — sech ëmdoen oder plënneren: Me cambio de ropa.",
+   "Selwer änneren — cambiar (ouni de Pronome se): La ciudad ha cambiado mucho. Cambiarse — sech anescht undoen oder plënneren: Me cambio de ropa.",
    "Fir eng Saach duerch eng aner ze ersetzen, benotzt ee cambiar de + Substantiv ouni Artikel: cambiar de casa, cambiar de trabajo."
   ],
   "examples": [
@@ -4626,7 +4626,7 @@
    },
    {
     "es": "Espera, me cambio de ropa.",
-    "lv": "Waart, ech doe mech ëm."
+    "lv": "Waart, ech doe mech anescht un."
    },
    {
     "es": "¿Puedo cambiar la fecha del vuelo?",
@@ -4647,7 +4647,7 @@
    {
     "word": "el cambio",
     "meaning": "Wiessel; Mënz",
-    "example": "Aquí tiene el cambio. – Hei ass Är Mënz, wann ech gelift."
+    "example": "Aquí tiene el cambio. – Hei ass Är Mënz, wannechgelift."
    }
   ],
   "tip": [
@@ -4679,7 +4679,7 @@
       "cambio"
      ],
      "purple": [
-      "sech ëmdoen"
+      "sech anescht undoen"
      ]
     },
     {
@@ -4734,7 +4734,7 @@
      },
      "lv": {
       "purple": [
-       "doe mech ëm"
+       "doe mech anescht un"
       ]
      }
     },
@@ -5328,17 +5328,17 @@
    {
     "word": "el hincha",
     "meaning": "Fan",
-    "example": "Mi padre es hincha del Madrid. – Mäi Papp ass e Fan vu Madrid."
+    "example": "Mi padre es hincha del Madrid. – Mäi Papp ass e Fan vu Real Madrid."
    },
    {
     "word": "la caravana",
-    "meaning": "Wunnwon",
-    "example": "Viajamos en caravana. – Mir reese mat engem Wunnwon."
+    "meaning": "Karawann",
+    "example": "Viajamos en caravana. – Mir reese mat enger Karawann."
    }
   ],
   "tip": [
    "Eng Iddi ënnerstëtzen — ser partidario de.",
-   "Wunnwon — la caravana."
+   "Karawann — la caravana."
   ],
   "important": [
    "Partidario heescht net Member vun enger Partei; dofir seet ee miembro del partido.",
@@ -5470,7 +5470,7 @@
      },
      "meaning": {
       "purple": [
-       "Wunnwon"
+       "Karawann"
       ]
      }
     }
@@ -5490,7 +5490,7 @@
       "caravana"
      ],
      "purple": [
-      "Wunnwon"
+      "Karawann"
      ]
     }
    ],
@@ -5516,7 +5516,7 @@
   "de": "anheizen",
   "es": "encender el fuego",
   "type": "DE",
-  "translation": "ufeieren; Feier umaachen",
+  "translation": "Feier maachen; umaachen",
   "forms": [
    "encender",
    "enciendo",
@@ -5567,7 +5567,7 @@
    {
     "word": "calentar",
     "meaning": "wiermen",
-    "example": "Calienta la sopa, por favor. – Wierm d'Zopp op, wann ech gelift."
+    "example": "Calienta la sopa, por favor. – Wierm d'Zopp op, wannechgelift."
    }
   ],
   "tip": [
@@ -5767,7 +5767,7 @@
    },
    {
     "es": "Levaron anclas al amanecer.",
-    "lv": "Beim Dagesubroch hu si d'Ankeren ageholl."
+    "lv": "Wéi et hell gouf, hu si d'Ankeren ageholl."
    },
    {
     "es": "Tiene un ancla tatuada en el brazo.",
@@ -6025,7 +6025,7 @@
    }
   ],
   "tip": [
-   "Acusar a alguien de algo — een enger Saach beschëllegen.",
+   "Acusar a alguien de algo — ee wéinst eppes ukloen.",
    "Bei der Fro steet d'Präpositioun vir: ¿De qué?"
   ],
   "important": [
@@ -6168,7 +6168,7 @@
       "Acusar"
      ],
      "purple": [
-      "beschëllegen"
+      "ukloen"
      ]
     },
     {}
@@ -6207,7 +6207,7 @@
   "explanation": [
    "Haaptiddi: vestir heescht een undoen oder kleeden: La madre viste al niño. Sech selwer undoen — vestirse: Me visto rápido.",
    "D'Verb gëtt mat e → i konjugéiert: visto, vistes, viste, vestimos, vestís, visten; indefinido vistió, vistieron; subjuntivo que vista; gerundio vistiendo.",
-   "Bei der Konstruktioun vestir(se) de mam Reflexivpronome geet et drëm, an enger bestëmmter Faarf oder engem bestëmmten Tenue gekleet ze sinn: Siempre viste de negro."
+   "Bei der Konstruktioun vestir(se) de mam Reflexivpronome geet et drëm, an enger bestëmmter Faarf oder enger bestëmmter Tenue gekleet ze sinn: Siempre viste de negro."
   ],
   "examples": [
    {
@@ -6244,8 +6244,8 @@
    },
    {
     "word": "llevar",
-    "meaning": "undoen, unhunn",
-    "example": "Lleva una camisa azul. – Hien huet e bloen Hiem un."
+    "meaning": "unhunn, droen",
+    "example": "Lleva una camisa azul. – Hien huet e blot Hiem un."
    }
   ],
   "tip": [
@@ -6386,8 +6386,8 @@
      },
      "meaning": {
       "purple": [
-       "undoen",
-       "unhunn"
+       "unhunn",
+       "droen"
       ]
      }
     }
@@ -6446,7 +6446,7 @@
   "explanation": [
    "Haaptiddi: aplicar heescht opdroen, opleeën (Crème, Verband) an uwenden (eng Reegel, eng Method): Aplica la crema dos veces al día.",
    "An der Schreifweis gëtt c zu qu virun e: apliqué, que aplique. Aplicarse — fläisseg sinn: Tienes que aplicarte más.",
-   "Fir sech fir eng Aarbechtsplaz ze mellen, seet een net aplicar — a Spuenien benotzt ee solicitar un puesto."
+   "Fir sech fir eng Aarbechtsplaz ze mellen, seet een net aplicar — a Spuenie benotzt ee solicitar un puesto."
   ],
   "examples": [
    {
@@ -6715,8 +6715,8 @@
    }
   ],
   "tip": [
-   "An der Ëmgangssprooch a Spuenien seet ee meeschtens apuntarse a algo.",
-   "Fir uginn, wou s du dech umells, benotzt een d'Präpositioun en: inscribirse en un curso."
+   "An der Ëmgangssprooch a Spuenie seet ee meeschtens apuntarse a algo.",
+   "Fir unzeginn, wou s du dech umells, benotzt een d'Präpositioun en: inscribirse en un curso."
   ],
   "important": [
    "De participio ass inscrito, net inscribido.",
@@ -7109,7 +7109,7 @@
   "de": "anstecken",
   "es": "prender • contagiar",
   "type": "DE",
-  "translation": "ustiechen; uspéngelen; a Brand setzen",
+  "translation": "ustiechen; uspéngelen; a Brand stiechen",
   "forms": [
    "prender",
    "prendió",
@@ -7120,7 +7120,7 @@
    "contagiarse"
   ],
   "explanation": [
-   "Haaptiddi: prender heescht uspéngelen (mat enger Nol) an a Brand setzen: prender fuego a algo. Een ustieche mat enger Krankheet — contagiar: Me has contagiado el resfriado.",
+   "Haaptiddi: prender heescht uspéngelen (mat enger Nol) an a Brand stiechen: prender fuego a algo. Een ustieche mat enger Krankheet — contagiar: Me has contagiado el resfriado.",
    "Béid Verbe si reegelméisseg. Sech ustiechen — contagiarse: Se contagió en el hospital. D'Substantiv ass el contagio; ustiechend — contagioso.",
    "Fir en Apparat unzemaachen, benotzt een a Spuenien encender; a Latäinamerika benotzt ee prender an dëser Bedeitung."
   ],
@@ -7131,7 +7131,7 @@
    },
    {
     "es": "Alguien prendió fuego al contenedor.",
-    "lv": "Een huet den Dreckscontainer a Brand gesat."
+    "lv": "Een huet den Dreckscontainer a Brand gestach."
    },
    {
     "es": "Mi hijo me ha contagiado la gripe.",
@@ -7165,10 +7165,10 @@
   ],
   "tip": [
    "Krankheeten, Laachen a Begeeschterung — contagiar.",
-   "A Brand setzen — prender fuego a algo."
+   "A Brand stiechen — prender fuego a algo."
   ],
   "important": [
-   "A Spuenien mécht een d'Luucht an d'Tëlee mat encender un, net mat prender.",
+   "Fir d'Luucht an d'Tëlee unzemaachen, seet een a Spuenien encender, net prender.",
    "Sech ustiechen — contagiarse, mam Pronome se."
   ],
   "sectionAccents": {
@@ -7181,7 +7181,7 @@
      ],
      "purple": [
       "uspéngelen",
-      "a Brand setzen",
+      "a Brand stiechen",
       "ustieche"
      ]
     },
@@ -7223,7 +7223,7 @@
      },
      "lv": {
       "purple": [
-       "a Brand gesat"
+       "a Brand gestach"
       ]
      }
     },
@@ -7315,7 +7315,7 @@
       "prender"
      ],
      "purple": [
-      "A Brand setzen"
+      "A Brand stiechen"
      ]
     }
    ],
@@ -7586,7 +7586,7 @@
    "estresado"
   ],
   "explanation": [
-   "Haaptiddi: agotador heescht ermiddend, eppes, wat engem all seng Kraaft hëlt: un viaje agotador. Estresante heescht stresseg, Stress verursaachend: un trabajo estresante.",
+   "Haaptiddi: agotador heescht ermiddend, eppes, wat engem all seng Kraaft hëlt: un viaje agotador. Estresante heescht stresseg, eppes, wat Stress mécht: un trabajo estresante.",
    "Formen: agotador, agotadora, agotadores; estresante fir béid Geschlechter, am Plural estresantes.",
    "Fir säin eegenen Zoustand seet een estar agotado (erschëpft) oder estar estresado (gestresst)."
   ],
@@ -7626,7 +7626,7 @@
    {
     "word": "difícil",
     "meaning": "schwéier, komplizéiert",
-    "example": "El examen fue difícil. – Den Examen war schwéier."
+    "example": "El examen fue difícil. – Den Exame war schwéier."
    }
   ],
   "tip": [
@@ -8257,7 +8257,7 @@
   ],
   "explanation": [
    "Haaptiddi: la Cenicienta ass Aschenputtel. D'Wuert kënnt vu ceniza (Äschen) — wéi op Lëtzebuergesch.",
-   "D'Figuren aus de Märercher ginn op Spuenesch verschidde genannt: la Cenicienta meeschtens mam Artikel, mee Blancanieves (Schneewittchen) a Caperucita Roja (Routkäppchen) ouni Artikel.",
+   "D'Figuren aus de Märercher ginn op Spuenesch verschidde genannt: la Cenicienta meeschtens mam Artikel, mee Blancanieves (Schnéiwittchen) a Caperucita Roja (Routkäppchen) ouni Artikel.",
    "Am iwwerdroene Sënn heescht cenicienta een, deen een net beuecht oder deen de Schwächsten ass: Es la cenicienta del equipo."
   ],
   "examples": [
@@ -8700,7 +8700,7 @@
    "fuerce"
   ],
   "explanation": [
-   "Haaptiddi: partir heescht opbriechen, fortfueren (méi formell wéi salir): El tren parte a las nueve. Forzar heescht eppes mat Gewalt opbriechen (eng Dier, e Schlass), awer och een zwéngen.",
+   "Haaptiddi: partir heescht fortfueren, sech op de Wee maachen (méi formell wéi salir): El tren parte a las nueve. Forzar heescht eppes mat Gewalt opbriechen (eng Dier, e Schlass), awer och een zwéngen.",
    "Partir ass reegelméisseg. Forzar ass onreegelméisseg: o → ue an z → c virun e: fuerzo, fuerzas, fuerza, forzamos, forzáis, fuerzan; indefinido forcé; subjuntivo que fuerce.",
    "Partir heescht och opdeelen, duerchbriechen: partir el pan. A partir de — ab: a partir del lunes."
   ],
@@ -8715,7 +8715,7 @@
    },
    {
     "es": "Parte el pan, por favor.",
-    "lv": "Briech d'Brout duerch, wann ech gelift."
+    "lv": "Briech d'Brout duerch, wannechgelift."
    },
    {
     "es": "No me fuerces a decidir ahora.",
@@ -8761,8 +8761,9 @@
       "parte"
      ],
      "purple": [
-      "opbriechen",
-      "fortfueren"
+      "fortfueren",
+      "sech op de Wee maachen",
+      "opbriechen"
      ]
     },
     {
@@ -9666,7 +9667,7 @@
    }
   ],
   "tip": [
-   "Wann eppes vu selwen opgeet — abrirse mam Pronome se.",
+   "Wann eppes vum selwen opgeet — abrirse mam Pronome se.",
    "D'Sonn geet op — sale; si geet ënner — se pone."
   ],
   "important": [
@@ -9861,7 +9862,7 @@
    },
    {
     "es": "¿Me ayudas a levantar la mesa?",
-    "lv": "Hëllefs du mir, den Dësch ofzeraumen?"
+    "lv": "Hëllefs du mir, den Dësch opzehiewen?"
    },
    {
     "es": "El juez anuló la multa.",
@@ -9869,7 +9870,7 @@
    },
    {
     "es": "Guarda bien el billete.",
-    "lv": "Hief de Billjee gutt op."
+    "lv": "Versuerg de Billjee gutt."
    },
    {
     "es": "Recoge el papel del suelo.",
@@ -9958,7 +9959,7 @@
      },
      "lv": {
       "purple": [
-       "ofzeraumen"
+       "opzehiewen"
       ]
      }
     },
@@ -9982,7 +9983,7 @@
      },
      "lv": {
       "purple": [
-       "Hief"
+       "Versuerg"
       ]
      }
     },
@@ -10156,7 +10157,7 @@
       "dejar"
      ],
      "purple": [
-      "Ruff"
+      "onbedéngt"
      ]
     },
     {
@@ -10551,7 +10552,7 @@
   "explanation": [
    "Haaptiddi: la tirada heescht Oplo — wéi vill Exemplare gedréckt ginn (Zeitung, Buch): un periódico de gran tirada.",
    "Dat selwecht Wuert heescht och Worf an engem Spill: Te toca la tirada. D'Wuert kënnt vun tirar — geheien; och drécken.",
-   "De una tirada heescht an engem Zuch: Leí el libro de una tirada."
+   "De una tirada heescht an engem Stéck: Leí el libro de una tirada."
   ],
   "examples": [
    {
@@ -10564,7 +10565,7 @@
    },
    {
     "es": "Hicimos el viaje de una tirada.",
-    "lv": "Mir hunn déi ganz Streck an engem Zuch gemaach."
+    "lv": "Mir hunn déi ganz Streck an engem Stéck gemaach."
    },
    {
     "es": "Te toca la tirada.",
@@ -10626,7 +10627,7 @@
       "tirada"
      ],
      "purple": [
-      "an engem Zuch"
+      "an engem Stéck"
      ]
     }
    ],
@@ -10664,7 +10665,7 @@
      },
      "lv": {
       "purple": [
-       "an engem Zuch"
+       "an engem Stéck"
       ]
      }
     },
@@ -11037,7 +11038,7 @@
   "comparison": [
    {
     "word": "cuidadoso",
-    "meaning": "virsiichteg, suergfälteg",
+    "meaning": "virsiichteg, akkurat",
     "example": "Es muy cuidadoso con el coche. – Hie geet ganz virsiichteg mam Auto ëm."
    },
    {
@@ -11160,7 +11161,7 @@
      "meaning": {
       "purple": [
        "virsiichteg",
-       "suergfälteg"
+       "akkurat"
       ]
      }
     },
@@ -11247,7 +11248,7 @@
   "examples": [
    {
     "es": "Mañana es el examen de admisión.",
-    "lv": "Muer ass den Zouloossungsexamen."
+    "lv": "Muer ass den Opnamexamen."
    },
    {
     "es": "La admisión de nuevos socios es en mayo.",
@@ -11285,7 +11286,7 @@
   ],
   "tip": [
    "Ophuelen — grabar; Opnam — la grabación.",
-   "Zouloossungsexamen — el examen de admisión."
+   "Opnamexamen — el examen de admisión."
   ],
   "important": [
    "Am Plural fält den Accent ewech: la grabación — las grabaciones.",
@@ -11338,7 +11339,7 @@
      },
      "lv": {
       "purple": [
-       "Zouloossungsexamen"
+       "Opnamexamen"
       ]
      }
     },
@@ -11449,7 +11450,7 @@
       "admisión"
      ],
      "purple": [
-      "Zouloossungsexamen"
+      "Opnamexamen"
      ]
     }
    ],

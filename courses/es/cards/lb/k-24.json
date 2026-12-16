@@ -72,7 +72,7 @@
   ],
   "important": [
    "Coagularse fir Blutt; cuajarse fir Mëllech an Eeër.",
-   "Béid Verbe mat dem Pronome se, wann eppes vu selwer gerënnt."
+   "Béid Verbe mat dem Pronome se, wann eppes vum selwe gerënnt."
   ],
   "sectionAccents": {
    "explanation": [
@@ -262,7 +262,7 @@
   "examples": [
    {
     "es": "Después de cenar, se nos unieron unos amigos.",
-    "lv": "Nom Owesiessen hu sech e puer Frënn eis ugeschloss."
+    "lv": "Nom Owesiessen hu sech eis e puer Frënn ugeschloss."
    },
    {
     "es": "Se unió al equipo el año pasado.",
@@ -693,7 +693,7 @@
   "de": "gewaltsam",
   "es": "por la fuerza",
   "type": "PORPARA",
-  "translation": "gewaltsam; mat Gewalt",
+  "translation": "mat Gewalt",
   "forms": [
    "por la fuerza",
    "a la fuerza",
@@ -707,7 +707,7 @@
   "explanation": [
    "Haaptiddi: por la fuerza heescht mat Gewalt, mat Kraaft: Los sacaron del edificio por la fuerza. D'Präpositioun por nennt hei d'Mëttel, mat deem een eppes erreecht.",
    "A la fuerza heescht géint säi Wëllen, onfräiwëlleg, mat Méi: Comí a la fuerza. Mat Waffen — por las armas.",
-   "D'Adjektiv gewaltsam heescht violento, violenta; d'Adverb — de forma violenta. Een zwéngen — obligar a."
+   "D'Adjektiv brutal heescht violento, violenta; d'Adverb — de forma violenta. Een zwéngen — obligar a."
   ],
   "examples": [
    {
@@ -724,11 +724,11 @@
    },
    {
     "es": "Lo detuvieron tras un robo violento.",
-    "lv": "Hien ass no engem gewaltsamen Iwwerfall festgeholl ginn."
+    "lv": "Hien ass no engem brutalen Iwwerfall festgeholl ginn."
    },
    {
     "es": "Los rebeldes tomaron el poder por las armas.",
-    "lv": "D'Rebellen hunn d'Muecht mat Waffe iwwerholl."
+    "lv": "D'Rebellen hunn d'Muecht mat Waffen iwwerholl."
    }
   ],
   "comparison": [
@@ -739,8 +739,8 @@
    },
    {
     "word": "violento",
-    "meaning": "gewaltsam",
-    "example": "Es una película violenta. – Dat ass e gewaltsame Film."
+    "meaning": "brutal",
+    "example": "Es una película violenta. – Dat ass e brutale Film."
    },
    {
     "word": "obligar a",
@@ -784,7 +784,7 @@
       "violenta"
      ],
      "purple": [
-      "gewaltsam"
+      "brutal"
      ]
     }
    ],
@@ -833,7 +833,7 @@
      },
      "lv": {
       "purple": [
-       "gewaltsamen"
+       "brutalen"
       ]
      }
     },
@@ -845,7 +845,7 @@
      },
      "lv": {
       "purple": [
-       "mat Waffe"
+       "mat Waffen"
       ]
      }
     }
@@ -871,7 +871,7 @@
      },
      "meaning": {
       "purple": [
-       "gewaltsam"
+       "brutal"
       ]
      }
     },
@@ -1922,7 +1922,7 @@
    {
     "word": "la gracia",
     "meaning": "Gnod (an der Relioun)",
-    "example": "Por la gracia de Dios. – Vu Gottes Gnod."
+    "example": "Por la gracia de Dios. – Duerch d'Gnod vu Gott."
    }
   ],
   "tip": [
@@ -2130,7 +2130,7 @@
   "explanation": [
    "Haaptiddi: tener miedo de / a heescht Angscht hu virun: Tengo miedo a la oscuridad. Mat enger Handlung — d'Präpositioun de + Infinitiv: Tengo miedo de perderte.",
    "Mat engem Niewesaz (eng aner Persoun mécht d'Handlung) — tener miedo de que + subjuntivo: Tengo miedo de que se enfade. Schrecklech Angscht — el pavor: Me da pavor volar.",
-   "„Ech schuddere beim Gedanken un …“ — me horroriza, me espanta + Infinitiv oder que. Formell dréckt ee fäerte mat temer aus."
+   "„Ech schuddere mech beim Gedanken un …“ — me horroriza, me espanta + Infinitiv oder que. Formell dréckt ee fäerte mat temer aus."
   ],
   "examples": [
    {
@@ -2139,7 +2139,7 @@
    },
    {
     "es": "Tengo miedo de que no lleguemos a tiempo.",
-    "lv": "Ech fäerten, datt mir net mat Zäit ukommen."
+    "lv": "Ech fäerten, datt mir net matzäit ukommen."
    },
    {
     "es": "Me da pavor hablar en público.",
@@ -2147,7 +2147,7 @@
    },
    {
     "es": "Me horroriza pensar en volver a esa oficina.",
-    "lv": "Ech schuddere beim Gedanken, zeréck an dee Büro ze goen."
+    "lv": "Ech schuddere mech beim Gedanken, zeréck an dee Büro ze goen."
    },
    {
     "es": "Nos espanta la idea de pasar otro invierno así.",
@@ -2163,7 +2163,7 @@
    {
     "word": "horrorizar",
     "meaning": "schuddere loossen",
-    "example": "Me horroriza la guerra. – Ech schuddere beim Krich."
+    "example": "Me horroriza la guerra. – Ech schuddere mech, wann ech un de Krich denken."
    },
    {
     "word": "temer",
@@ -2253,7 +2253,7 @@
      },
      "lv": {
       "purple": [
-       "schuddere"
+       "schuddere mech"
       ]
      }
     },
@@ -2265,7 +2265,7 @@
      },
      "lv": {
       "purple": [
-       "mécht"
+       "mécht eis Angscht"
       ]
      }
     }
@@ -2386,7 +2386,7 @@
    {
     "word": "el capó",
     "meaning": "Capot",
-    "example": "Levanta el capó, por favor. – Maach de Capot op, wann ech gelift."
+    "example": "Levanta el capó, por favor. – Maach de Capot op, wannechgelift."
    },
    {
     "word": "el gorro",
@@ -2582,7 +2582,7 @@
   "de": "sich herausbilden",
   "es": "formarse",
   "type": "DE",
-  "translation": "sech erausbilden; entstoen",
+  "translation": "entstoen; sech bilden",
   "forms": [
    "formarse",
    "se formó",
@@ -2606,7 +2606,7 @@
    },
    {
     "es": "Con el frío se forma hielo en la carretera.",
-    "lv": "Bei Keelt bild sech Äis op der Strooss."
+    "lv": "Bei Keelt bilt sech Äis op der Strooss."
    },
    {
     "es": "Se formó como cocinero en Francia.",
@@ -2643,7 +2643,7 @@
    "D'Beruffsausbildung — la formación profesional."
   ],
   "important": [
-   "Wann eppes vu selwer entsteet — formarse; wann een eppes schaaft — formar.",
+   "Wann eppes vum selwen entsteet — formarse; wann een eppes schaaft — formar.",
    "Bei surgir gëtt an der Schrëft de g zu j: surja."
   ],
   "sectionAccents": {
@@ -2694,7 +2694,7 @@
      },
      "lv": {
       "purple": [
-       "bild"
+       "bilt sech"
       ]
      }
     },
@@ -2826,7 +2826,7 @@
   ],
   "explanation": [
    "Haaptiddi: mantenerse al margen heescht sech eraushalen, sech net amëschen: Prefiero mantenerme al margen. Wouvun — d'Präpositioun de: al margen de la discusión. Mantener gëtt konjugéiert wéi tener: me mantengo, se mantuvo.",
-   "Am Alldag — no meterse (mat der Präpositioun en): No te metas en sus problemas. Fir keng Säit ze ergräifen — no tomar partido; fir op der Säit ze bleiwen — quedarse al margen.",
+   "Am Alldag — no meterse (mat der Präpositioun en): No te metas en sus problemas. Fir keng Partei ze ergräifen — no tomar partido; fir op der Säit ze bleiwen — quedarse al margen.",
    "Al margen de heescht och „ofgesi vun, onofhängeg vun“: Al margen del precio, el piso es bueno."
   ],
   "examples": [
@@ -2844,7 +2844,7 @@
    },
    {
     "es": "Prefirió no tomar partido.",
-    "lv": "Hien huet léiwer keng Säit ergraff."
+    "lv": "Hien huet léiwer keng Partei ergraff."
    },
    {
     "es": "Al margen del precio, el piso tiene muy buena luz.",
@@ -2859,8 +2859,8 @@
    },
    {
     "word": "tomar partido",
-    "meaning": "Säit ergräifen",
-    "example": "No quiero tomar partido. – Ech wëll keng Säit ergräifen."
+    "meaning": "Partei ergräifen",
+    "example": "No quiero tomar partido. – Ech wëll keng Partei ergräifen."
    },
    {
     "word": "quedarse al margen",
@@ -2953,7 +2953,7 @@
      },
      "lv": {
       "purple": [
-       "keng Säit ergraff"
+       "keng Partei ergraff"
       ]
      }
     },
@@ -2991,7 +2991,7 @@
      },
      "meaning": {
       "purple": [
-       "Säit ergräifen"
+       "Partei ergräifen"
       ]
      }
     },
@@ -3070,7 +3070,7 @@
    },
    {
     "es": "Se demostró que el acusado era inocente.",
-    "lv": "Et gouf bewisen, datt den Ugeklote onschëlleg ass."
+    "lv": "Et gouf bewisen, datt den Ugekloten onschëlleg ass."
    },
    {
     "es": "Al final, todo era un malentendido.",
@@ -3411,7 +3411,7 @@
      },
      "lv": {
       "purple": [
-       "ervir"
+       "deet sech"
       ]
      }
     },
@@ -3738,7 +3738,7 @@
    "la entrega"
   ],
   "explanation": [
-   "Haaptiddi: entregarse a algo heescht, sech enger Saach ganz widmen: Se entregó a su trabajo. Wourunner — d'Präpositioun a.",
+   "Haaptiddi: entregarse a algo heescht, sech enger Saach ganz widmen: Se entregó a su trabajo. Wiem oder wat — d'Präpositioun a.",
    "Dedicarse a heescht sech mat eppes beschäftegen (Beruff, Zäit): Se dedica a la enseñanza. An der Ëmgangssprooch seet ee volcarse en fir „sech voll asetzen“ (den o gëtt zu ue: se vuelca).",
    "Entregarse heescht och, sech ze erginn a sech hinzeginn. Sech feierlech engem Zweck widmen — consagrarse a. Asaz — la entrega."
   ],
@@ -3761,7 +3761,7 @@
    },
    {
     "es": "Los músicos se entregaron al público.",
-    "lv": "D'Museker hu sech ganz fir hirem Publikum agesat."
+    "lv": "D'Museker hu sech ganz fir hiert Publikum agesat."
    }
   ],
   "comparison": [
@@ -4930,7 +4930,7 @@
    },
    {
     "es": "Clasifiqué las fotos por años.",
-    "lv": "Ech hunn d'Fotoen no Jore zortéiert."
+    "lv": "Ech hunn d'Fotoen no Joren zortéiert."
    },
    {
     "es": "Los resultados aparecen ordenados por fecha.",
@@ -5032,7 +5032,7 @@
      },
      "lv": {
       "purple": [
-       "no Jore zortéiert"
+       "no Joren zortéiert"
       ]
      }
     },
@@ -5156,7 +5156,7 @@
   "examples": [
    {
     "es": "¿Este cargador es compatible con mi portátil?",
-    "lv": "Ass dëst Chargeur kompatibel mat mengem Laptop?"
+    "lv": "Ass dëse Chargeur kompatibel mat mengem Laptop?"
    },
    {
     "es": "El donante y el paciente son compatibles.",
@@ -5876,7 +5876,7 @@
    },
    {
     "es": "No abuses de los antibióticos.",
-    "lv": "Huel net ze vill Antibioticken."
+    "lv": "Huel net ze vill Antibiotiquen."
    },
    {
     "es": "No quiero abusar de tu paciencia.",
@@ -6126,7 +6126,7 @@
    {
     "word": "contribuir a",
     "meaning": "fërderen; e Bäitrag leeschten",
-    "example": "Todos contribuyen al éxito. – Jidderee dréit zum Erfolleg bäi."
+    "example": "Todos contribuyen al éxito. – Jiddereen dréit zum Erfolleg bäi."
    },
    {
     "word": "actuar",
@@ -6323,7 +6323,7 @@
    "nace"
   ],
   "explanation": [
-   "Haaptiddi: desembocar en heescht an eppes lafen (Floss): El río desemboca en el mar. Wou — d'Präpositioun en. D'Mëndung — la desembocadura.",
+   "Haaptiddi: desembocar en heescht an eppes lafen (Floss): El río desemboca en el mar. Wou — d'Präpositioun en. D'Mündung — la desembocadura.",
    "Bei enger Strooss, engem Wee heescht et iergendwouhi féieren: La calle desemboca en la plaza. Iwwerdroen heescht et zu eppes féieren: La crisis desembocó en una guerra.",
    "Niewefloss — el afluente. E Floss entspréngt — nacer: El río nace en los Pirineos."
   ],
@@ -6342,7 +6342,7 @@
    },
    {
     "es": "En la desembocadura del río hay muchas aves.",
-    "lv": "Un der Mëndung vum Floss si vill Vullen."
+    "lv": "Un der Mündung vum Floss si vill Vullen."
    },
    {
     "es": "El Tajo nace en España y desemboca en Portugal.",
@@ -6352,8 +6352,8 @@
   "comparison": [
    {
     "word": "la desembocadura",
-    "meaning": "Mëndung",
-    "example": "Vivimos cerca de la desembocadura. – Mir wunnen no bei der Mëndung."
+    "meaning": "Mündung",
+    "example": "Vivimos cerca de la desembocadura. – Mir wunnen no bei der Mündung."
    },
    {
     "word": "el afluente",
@@ -6372,7 +6372,7 @@
   ],
   "important": [
    "Desembocar en — mat der Präpositioun en (net a).",
-   "D'Quell vum Floss — nacer; d'Mëndung — desembocadura."
+   "D'Quell vum Floss — nacer; d'Mündung — desembocadura."
   ],
   "sectionAccents": {
    "explanation": [
@@ -6448,7 +6448,7 @@
      },
      "lv": {
       "purple": [
-       "Mëndung"
+       "Mündung"
       ]
      }
     },
@@ -6476,7 +6476,7 @@
      },
      "meaning": {
       "purple": [
-       "Mëndung"
+       "Mündung"
       ]
      }
     },
@@ -6779,7 +6779,7 @@
   "de": "nachsitzen",
   "es": "quedarse castigado",
   "type": "REFL",
-  "translation": "nosëtzen",
+  "translation": "eng Retenue kréien",
   "forms": [
    "quedarse castigado",
    "me quedé castigado",
@@ -6798,14 +6798,14 @@
    "parte"
   ],
   "explanation": [
-   "Haaptiddi: quedarse castigado heescht, zur Strof no der Schoul nosëtzen: Se quedó castigado después de clase. Castigado gëtt dem Geschlecht ugepasst: castigada.",
+   "Haaptiddi: quedarse castigado heescht, zur Strof no der Schoul musse bleiwen, eng Retenue kréien: Se quedó castigado después de clase. Castigado gëtt dem Geschlecht ugepasst: castigada.",
    "Bestrofen — castigar (an der Schrëft gëtt g virum Vokal „e“ zu gu: castigué); Strof — el castigo. Estar castigado heescht bestrooft sinn (z. B. net dierfen erausgoen): Estoy castigado sin salir.",
-   "An der Schoul a Spuenien gëtt et och el parte (eng Bemierkung wéinst dem Verhalen). Aus der Klass erausgeheien, aus der Schoul geheien — expulsar."
+   "An der Schoul a Spuenie gëtt et och el parte (eng Bemierkung wéinst dem Verhalen). Aus der Klass erausgeheien, aus der Schoul geheien — expulsar."
   ],
   "examples": [
    {
     "es": "Ayer me quedé castigado una hora por hablar en clase.",
-    "lv": "Gëschter hunn ech wéinst Schwätzen am Cours eng Stonn missen nosëtzen."
+    "lv": "Gëschter krut ech eng Stonn Retenue, well ech am Cours geschwat hunn."
    },
    {
     "es": "La profesora la dejó castigada sin recreo.",
@@ -6842,7 +6842,7 @@
    }
   ],
   "tip": [
-   "Nosëtzen — quedarse castigado.",
+   "Eng Retenue kréien — quedarse castigado.",
    "Net dierfen erausgoen (Strof) — estar castigado sin salir."
   ],
   "important": [
@@ -6858,7 +6858,7 @@
       "castigada"
      ],
      "purple": [
-      "nosëtzen"
+      "eng Retenue kréien"
      ]
     },
     {
@@ -6888,7 +6888,7 @@
      },
      "lv": {
       "purple": [
-       "nosëtzen"
+       "Retenue"
       ]
      }
     },
@@ -7042,7 +7042,7 @@
    },
    {
     "es": "Hay que pagar un suplemento adicional por el equipaje.",
-    "lv": "Fir de Gepäck muss een en zousätzlechen Zouschlag bezuelen."
+    "lv": "Fir d'Gepäck muss een en zousätzlechen Zouschlag bezuelen."
    },
    {
     "es": "Te felicito con retraso: ¡feliz cumpleaños!",
@@ -7270,7 +7270,7 @@
    },
    {
     "es": "Tenía una perra llamada Luna.",
-    "lv": "Hien hat e weiblechen Hond, déi Luna geheescht huet."
+    "lv": "Hien hat e weiblechen Hond, dee Luna geheescht huet."
    },
    {
     "es": "Le doy las gracias en nombre de toda la familia.",
@@ -7700,7 +7700,7 @@
   "de": "Ökosystem",
   "es": "el ecosistema",
   "type": "GENDER",
-  "translation": "Ökosystem",
+  "translation": "Ekosystem",
   "forms": [
    "el ecosistema",
    "ecosistema",
@@ -7715,22 +7715,22 @@
    "frágil"
   ],
   "explanation": [
-   "Haaptiddi: el ecosistema heescht Ökosystem. D'Wuert ass männlech, obwuel et op -a ophält: el ecosistema marino, los ecosistemas.",
+   "Haaptiddi: el ecosistema heescht Ekosystem. D'Wuert ass männlech, obwuel et op -a ophält: el ecosistema marino, los ecosistemas.",
    "Och aner Wierder aus dem Griicheschen op -ma si männlech: el sistema, el problema, el tema, el clima, el programa. D'Adjektiver ginn dem männleche Genre ugepasst: un ecosistema dañado.",
    "Wierder aus dem selwechte Bedeitungsfeld: el medio ambiente (Ëmwelt), la biodiversidad (biologesch Villfalt), la especie (Aart), el hábitat (Liewensraum)."
   ],
   "examples": [
    {
     "es": "Los incendios destruyen el ecosistema del bosque.",
-    "lv": "Bëschbränn zerstéieren den Ökosystem vum Bësch."
+    "lv": "Bëschbränn zerstéieren den Ekosystem vum Bësch."
    },
    {
     "es": "Es un ecosistema muy frágil.",
-    "lv": "Dat ass e ganz empfindlechen Ökosystem."
+    "lv": "Dat ass e ganz empfindlechen Ekosystem."
    },
    {
     "es": "La contaminación afecta a los ecosistemas marinos.",
-    "lv": "D'Verschmotzung beaflosst d'Ökosystemer vum Mier."
+    "lv": "D'Verschmotzung beaflosst d'Ekosystemer vum Mier."
    },
    {
     "es": "Ese pájaro solo vive en este hábitat.",
@@ -7759,7 +7759,7 @@
    }
   ],
   "tip": [
-   "Ökosystem — el ecosistema (männlech).",
+   "Ekosystem — el ecosistema (männlech).",
    "Ëmwelt — el medio ambiente."
   ],
   "important": [
@@ -7776,7 +7776,7 @@
       "ecosistema"
      ],
      "purple": [
-      "Ökosystem"
+      "Ekosystem"
      ]
     },
     {
@@ -7809,7 +7809,7 @@
      },
      "lv": {
       "purple": [
-       "Ökosystem"
+       "Ekosystem"
       ]
      }
     },
@@ -7822,7 +7822,7 @@
      },
      "lv": {
       "purple": [
-       "empfindlechen Ökosystem"
+       "empfindlechen Ekosystem"
       ]
      }
     },
@@ -7835,7 +7835,7 @@
      },
      "lv": {
       "purple": [
-       "Ökosystemer"
+       "Ekosystemer"
       ]
      }
     },
@@ -7957,7 +7957,7 @@
   "explanation": [
    "Haaptiddi: aparearse heescht sech paren (bei Déieren): Los pájaros se aparean en primavera. Mat wiem — con.",
    "D'Pare vun den Déieren — el apareamiento; d'Zäit, an där d'Déiere sech paren — la época de apareamiento. Fir d'Zäit vum Pare bei Déieren — estar en celo.",
-   "Sech fortplanzen — reproducirse. Ouni de Pronome se heescht aparear, Déiere fir d'Zuucht ze paren. E jonk Déier — la cría."
+   "Sech fortplanzen — reproducirse. Ouni de Pronome se heescht aparear, Déiere fir d'Zuucht ze paren. E jonkt Déier — la cría."
   ],
   "examples": [
    {
@@ -8180,7 +8180,7 @@
   ],
   "explanation": [
    "Haaptiddi: jactarse de algo heescht, mat eppes ze bretzen: Se jactó de sus contactos. Woumat — d'Präpositioun de. E formellt Wuert.",
-   "Am Alldag — presumir de: Presume de coche nuevo. E Bretzer — el fanfarrón; agebilten (och mam Ausgesinn) — presumido.",
+   "Am Alldag — presumir de: Presume de coche nuevo. E Bretzer — el fanfarrón; agebilt (och mam Ausgesinn) — presumido.",
    "An der Ëmgangssprooch a Spuenien — fardar de: Siempre está fardando de dinero."
   ],
   "examples": [
@@ -8218,8 +8218,8 @@
    },
    {
     "word": "presumido",
-    "meaning": "agebilten",
-    "example": "Es muy presumida. – Si ass ganz agebilten."
+    "meaning": "agebilt",
+    "example": "Es muy presumida. – Si ass ganz agebilt."
    }
   ],
   "tip": [
@@ -8352,7 +8352,7 @@
      },
      "meaning": {
       "purple": [
-       "agebilten"
+       "agebilt"
       ]
      }
     }
@@ -8387,7 +8387,7 @@
   "de": "sich revanchieren",
   "es": "corresponder • desquitarse",
   "type": "DE",
-  "translation": "sech revanchéieren; e Gefale zeréckbezuelen",
+  "translation": "sech revanchéieren; e Gefalen zeréckbezuelen",
   "forms": [
    "corresponder",
    "corresponder a",
@@ -8439,12 +8439,12 @@
    {
     "word": "vengarse",
     "meaning": "sech rächen",
-    "example": "Se vengó de su rival. – Hien huet sech u sengem Rival geraacht."
+    "example": "Se vengó de su rival. – Hien huet sech u sengem Rival gerächt."
    },
    {
     "word": "compensar",
-    "meaning": "entschiedegen; opweien",
-    "example": "El resultado compensa el esfuerzo. – D'Resultat weit den Effort op."
+    "meaning": "entschiedegen; ausgläichen",
+    "example": "El resultado compensa el esfuerzo. – D'Resultat gläicht den Effort aus."
    }
   ],
   "tip": [
@@ -8580,7 +8580,7 @@
      "meaning": {
       "purple": [
        "entschiedegen",
-       "opweien"
+       "ausgläichen"
       ]
      }
     }
@@ -8648,7 +8648,7 @@
    },
    {
     "es": "Mi jefe nunca elogia a nadie.",
-    "lv": "Mäi Chef lueft ni iergendeen."
+    "lv": "Mäi Chef lueft ni een."
    },
    {
     "es": "Todos hablan muy bien de este médico.",
@@ -9101,7 +9101,7 @@
   "examples": [
    {
     "es": "Fracasó en su primer intento de sacarse el carné.",
-    "lv": "Beim éischte Versuch fir de Fürerschäin ze kréien ass hie gescheitert."
+    "lv": "Beim éischte Versuch, de Fürerschäin ze kréien, ass hie gescheitert."
    },
    {
     "es": "La película fue un fracaso de taquilla.",
@@ -9322,7 +9322,7 @@
   "explanation": [
    "Haaptiddi: preocuparse por alguien / algo heescht sech këmmeren, sech Suerge maachen: Se preocupa por sus hijos. Ëm wat — d'Präpositioun por.",
    "Dacks an der Negatioun „net wichteg sinn, egal sinn“ — no importar (opgebaut wéi gustar): No le importa lo que piensen los demás. An der Ëmgangssprooch — traer sin cuidado: Me trae sin cuidado.",
-   "Gläichgëlteg — indiferente: Me es indiferente. An der Ëmgangssprooch „Wat geet mech dat un?“ — ¿Y a mí qué?"
+   "Egal, desinteresséiert — indiferente: Me es indiferente. An der Ëmgangssprooch „Wat geet mech dat un?“ — ¿Y a mí qué?"
   ],
   "examples": [
    {
@@ -9359,7 +9359,7 @@
    },
    {
     "word": "indiferente",
-    "meaning": "gläichgëlteg",
+    "meaning": "egal; desinteresséiert",
     "example": "Le es indiferente ganar o perder. – Et ass him egal, ob hie gewënnt oder verléiert."
    }
   ],
@@ -9494,7 +9494,8 @@
      },
      "meaning": {
       "purple": [
-       "gläichgëlteg"
+       "egal",
+       "desinteresséiert"
       ]
      }
     }
@@ -9540,7 +9541,7 @@
    "se mosqueó"
   ],
   "explanation": [
-   "Haaptiddi: enfurruñarse heescht motzen, gekränkt sinn a sech zeréckzéien. Se enfurruñó al oír la respuesta. Reegelméissegt Verb op -ar mam Pronome se. Verdrësslech — enfurruñado.",
+   "Haaptiddi: enfurruñarse heescht motzen, gekränkt sinn a sech zeréckzéien: Se enfurruñó al oír la respuesta. Reegelméissegt Verb op -ar mam Pronome se. Verdrësslech — enfurruñado.",
    "An der Ëmgangssprooch a Spuenien — poner morros, estar de morros (eng Schnëss zéien): Está de morros porque no le dejé salir.",
    "Gekränkt sinn — ofenderse; an der Ëmgangssprooch — mosquearse. Aus Roserei net mat engem schwätzen — no hablarle a alguien."
   ],
@@ -10920,8 +10921,8 @@
   ],
   "explanation": [
    "Haaptiddi: hacer estallar heescht sprengen: Hicieron estallar el puente. An der Ëmgangssprooch — volar: Volaron el edificio. Explosioun — la explosión.",
-   "Estallar heescht explodéieren, platzen (vu selwer): Estalló una bomba; och plëtzlech ausbriechen: Estalló la guerra. Explodéieren — explotar.",
-   "Rociar heescht nätzen, besprëtzen: Rocía la ropa antes de plancharla. De Gaart netzen — regar; sprëtzen — pulverizar."
+   "Estallar heescht explodéieren, platzen (vum selwen): Estalló una bomba; och plëtzlech ausbriechen: Estalló la guerra. Explodéieren — explotar.",
+   "Rociar heescht nätzen, besprëtzen: Rocía la ropa antes de plancharla. De Gaart nätzen — regar; sprëtzen — pulverizar."
   ],
   "examples": [
    {

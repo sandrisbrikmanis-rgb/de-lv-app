@@ -20,7 +20,7 @@
   "explanation": [
    "Haaptiddi: el periodo heescht Period, Zäitspan: un periodo de prueba (Proufzäit). Béid Forme si richteg — periodo a período (mat Accent).",
    "D'Wuert ass männlech; am Plural heescht et los periodos. D'Menstruatioun — el periodo oder, am Alldag, la regla.",
-   "Eng Epoche — la época; e Liewensofschnëtt — la etapa; eng Saison — la temporada. De Punkt um Enn vum Saz — el punto."
+   "Eng Epoch — la época; eng Etapp am Liewen — la etapa; eng Saison — la temporada. De Punkt um Enn vum Saz — el punto."
   ],
   "examples": [
    {
@@ -41,18 +41,18 @@
    },
    {
     "es": "Empieza una nueva etapa en mi vida.",
-    "lv": "En neien Ofschnëtt a mengem Liewe fänkt un."
+    "lv": "Eng nei Etapp a mengem Liewe fänkt un."
    }
   ],
   "comparison": [
    {
     "word": "la época",
-    "meaning": "Epoche, Zäit",
+    "meaning": "Epoch, Zäit",
     "example": "En aquella época vivíamos en Sevilla. – Deemools hu mir zu Sevilla gewunnt."
    },
    {
     "word": "la etapa",
-    "meaning": "Ofschnëtt",
+    "meaning": "Etapp",
     "example": "Es la última etapa del viaje. – Dat ass déi lescht Etapp vun der Rees."
    },
    {
@@ -67,7 +67,7 @@
   ],
   "important": [
    "De Punkt um Enn vum Saz ass punto, net periodo.",
-   "Fir e Liewensofschnëtt seet een dacks etapa: una nueva etapa."
+   "Fir eng Etapp am Liewe seet een dacks etapa: una nueva etapa."
   ],
   "sectionAccents": {
    "explanation": [
@@ -100,7 +100,7 @@
       "etapa"
      ],
      "purple": [
-      "Epoche"
+      "Epoch"
      ]
     }
    ],
@@ -161,7 +161,7 @@
      },
      "lv": {
       "purple": [
-       "Ofschnëtt"
+       "Etapp"
       ]
      }
     }
@@ -175,7 +175,7 @@
      },
      "meaning": {
       "purple": [
-       "Epoche",
+       "Epoch",
        "Zäit"
       ]
      }
@@ -188,7 +188,7 @@
      },
      "meaning": {
       "purple": [
-       "Ofschnëtt"
+       "Etapp"
       ]
      }
     },
@@ -233,7 +233,7 @@
       "etapa"
      ],
      "purple": [
-      "Liewensofschnëtt"
+      "Etapp am Liewe"
      ]
     }
    ]
@@ -525,7 +525,7 @@
    {
     "word": "golpear",
     "meaning": "schloen",
-    "example": "No golpees la puerta. – Schlag net op d'Dier."
+    "example": "No golpees la puerta. – Schlo net op d'Dier."
    },
    {
     "word": "llamar a la puerta",
@@ -2607,7 +2607,7 @@
   ],
   "explanation": [
    "Haaptiddi: la cuota heescht eng reegelméisseg Tranche, Bezuelung: la cuota mensual del gimnasio. Och Memberscotisatioun — cuota de socio.",
-   "D'Wuert ass weiblech; am Plural heescht et las cuotas. A Tranche kafen — comprar a plazos; eng eenzel Tranche — un plazo.",
+   "D'Wuert ass weiblech; am Plural heescht et las cuotas. An Tranche kafen — comprar a plazos; eng eenzel Tranche — un plazo.",
    "Tax pro Mount (fir d'Schoul, de Loyer) — la mensualidad. An der Statistik eng Quot — la tasa: la tasa de paro (Chômagetaux)."
   ],
   "examples": [
@@ -2621,7 +2621,7 @@
    },
    {
     "es": "Compramos la lavadora a plazos.",
-    "lv": "Mir hunn d'Wäschmaschinn a Tranche kaf."
+    "lv": "Mir hunn d'Wäschmaschinn an Tranche kaf."
    },
    {
     "es": "Pagamos el coche en doce plazos.",
@@ -2650,11 +2650,11 @@
    }
   ],
   "tip": [
-   "A Tranchen — a plazos.",
+   "An Tranchen — a plazos.",
    "Memberscotisatioun — cuota de socio."
   ],
   "important": [
-   "Eng eenzel Rat vun engem Kredit nennt een a Spuenien dacks plazo.",
+   "Eng eenzel Tranche vun engem Kredit nennt een a Spuenien dacks plazo.",
    "Den Zënssaz ass tipo de interés, net cuota."
   ],
   "sectionAccents": {
@@ -3095,7 +3095,7 @@
    },
    {
     "es": "Tras la victoria, todos estaban en plena euforia.",
-    "lv": "No der Victoire waren all an enger voller Euphorie."
+    "lv": "No der Victoire ware se all a voller Euphorie."
    },
    {
     "es": "Se le pasó la borrachera con un café.",
@@ -3106,7 +3106,7 @@
    {
     "word": "la borrachera",
     "meaning": "Dronk (am Alldag)",
-    "example": "Se cogió una borrachera. – Hien huet sech bedronk."
+    "example": "Se cogió una borrachera. – Hien huet ze vill gedronk."
    },
    {
     "word": "la resaca",
@@ -3780,7 +3780,7 @@
   "explanation": [
    "Haaptiddi: estar maduro heescht zeideg sinn (fir Uebst): El melocotón está maduro. Ser maduro heescht, räif ze sinn (fir eng Persoun): Es muy maduro para su edad.",
    "Formen: maduro, madura, maduros, maduras. Onzeideg — verde; iwwerzeideg — pasado: Este plátano está pasado.",
-   "Zeideg ginn, räif ginn — madurar; d'Räift — la madurez. Onräif (eng Persoun) — inmaduro."
+   "Zeideg ginn, räif ginn — madurar; d'Maturitéit — la madurez. Onräif (eng Persoun) — inmaduro."
   ],
   "examples": [
    {
@@ -5401,7 +5401,7 @@
    },
    {
     "es": "Mi abuelo reposa un rato después de comer.",
-    "lv": "Mäi Bopa rascht sech nom Mëttegiessen e bëssen aus."
+    "lv": "Mäi Bopa rascht nom Mëttegiessen e bëssen."
    },
    {
     "es": "Tienes que guardar reposo unos días.",
@@ -5409,14 +5409,14 @@
    },
    {
     "es": "Estoy cansado, voy a descansar.",
-    "lv": "Ech si midd, ech gi mech ausraschten."
+    "lv": "Ech si midd, ech gi mech ausrouen."
    }
   ],
   "comparison": [
    {
     "word": "descansar",
-    "meaning": "sech ausraschten",
-    "example": "Descansa un poco. – Rascht dech e bëssen aus."
+    "meaning": "sech ausrouen",
+    "example": "Descansa un poco. – Rou dech e bëssen aus."
    },
    {
     "word": "el reposo",
@@ -5523,7 +5523,7 @@
      },
      "lv": {
       "purple": [
-       "ausraschten"
+       "ausrouen"
       ]
      }
     }
@@ -5537,7 +5537,7 @@
      },
      "meaning": {
       "purple": [
-       "sech ausraschten"
+       "sech ausrouen"
       ]
      }
     },
@@ -5624,7 +5624,7 @@
   ],
   "explanation": [
    "Haaptiddi: sech prett maachen heescht op Spuenesch prepararse: Nos preparamos para el viaje. Sech mat Waffe versuergen — armarse: El país se arma.",
-   "Béid Verbe si reegelméisseg a mam Pronome se. Am iwwerdroene Sënn heescht armarse de paciencia, Gedold ze hunn; armarse de valor — sech en Häerz faassen.",
+   "Béid Verbe si reegelméisseg a mam Pronome se. Am iwwerdroene Sënn heescht armarse de paciencia, Gedold ze hunn; armarse de valor — sech e Ruck ginn.",
    "Ouni de Pronome se heescht armar och e Miwwel zesummebauen: armar un armario; an der Ëmgangssprooch armar jaleo — Kaméidi maachen. Eng Waff — el arma (el + betounten a)."
   ],
   "examples": [
@@ -5638,7 +5638,7 @@
    },
    {
     "es": "Se armó de valor y habló con el jefe.",
-    "lv": "Hien huet sech en Häerz gefaasst a mam Chef geschwat."
+    "lv": "Hien huet sech e Ruck ginn a mam Chef geschwat."
    },
    {
     "es": "Los dos países se están armando.",
@@ -5646,7 +5646,7 @@
    },
    {
     "es": "¿Me ayudas a armar la estantería?",
-    "lv": "Hëllefs du mir, de Regal zesummenzebauen?"
+    "lv": "Hëllefs du mir, d'Regal zesummenzebauen?"
    }
   ],
   "comparison": [
@@ -5658,7 +5658,7 @@
    {
     "word": "montar",
     "meaning": "zesummebauen, montéieren",
-    "example": "Montamos el mueble. – Mir bauen d'Miwwel zesummen."
+    "example": "Montamos el mueble. – Mir bauen de Miwwel zesummen."
    },
    {
     "word": "equiparse",
@@ -5736,7 +5736,7 @@
      },
      "lv": {
       "purple": [
-       "Häerz gefaasst"
+       "e Ruck ginn"
       ]
      }
     },
@@ -6141,8 +6141,8 @@
    },
    {
     "word": "regar",
-    "meaning": "netzen",
-    "example": "Riega las plantas. – Netz d'Planzen."
+    "meaning": "nätzen",
+    "example": "Riega las plantas. – Nätz d'Planzen."
    }
   ],
   "tip": [
@@ -6274,7 +6274,7 @@
      },
      "meaning": {
       "purple": [
-       "netzen"
+       "nätzen"
       ]
      }
     }
@@ -6364,7 +6364,7 @@
    },
    {
     "word": "hacer daño",
-    "meaning": "schueden; wéi doen",
+    "meaning": "schueden; wéidoen",
     "example": "Me haces daño. – Du dees mir wéi."
    }
   ],
@@ -6374,7 +6374,7 @@
   ],
   "important": [
    "Fir wat et schiedlech ass — para: dañino para la salud.",
-   "Hacer daño heescht och wéi doen: Me hace daño el zapato."
+   "Hacer daño heescht och wéidoen: Me hace daño el zapato."
   ],
   "sectionAccents": {
    "explanation": [
@@ -6500,7 +6500,7 @@
      "meaning": {
       "purple": [
        "schueden",
-       "wéi doen"
+       "wéidoen"
       ]
      }
     }
@@ -8435,8 +8435,8 @@
   ],
   "explanation": [
    "Haaptiddi: untar heescht schmieren: untar mantequilla en el pan. Mat wat — con: Unta la tostada con mermelada.",
-   "D'Verb ass reegelméisseg: unto, untas, unta. Sträichkéis — queso para untar.",
-   "E Mechanismus schmieren — engrasar. An der Ëmgangssprooch heescht untar a alguien, ee bestiechen; offiziell — sobornar. Kribbelen — garabatear."
+   "D'Verb ass reegelméisseg: unto, untas, unta. Schmierkéis — queso para untar.",
+   "E Mechanismus schmieren — engrasar. An der Ëmgangssprooch heescht untar a alguien, ee bestiechen; offiziell — sobornar. Kritzelen — garabatear."
   ],
   "examples": [
    {
@@ -8445,7 +8445,7 @@
    },
    {
     "es": "¿Me pasas el queso para untar?",
-    "lv": "Gëss du mir de Sträichkéis?"
+    "lv": "Gëss du mir de Schmierkéis?"
    },
    {
     "es": "Se unta crema en las manos cada noche.",
@@ -8464,7 +8464,7 @@
    {
     "word": "engrasar",
     "meaning": "schmieren (Mechanismus)",
-    "example": "Engrasa las bisagras. – Schmier d'Scharnéieren."
+    "example": "Engrasa las bisagras. – Schmier d'Jarnéieren."
    },
    {
     "word": "sobornar",
@@ -8478,7 +8478,7 @@
    }
   ],
   "tip": [
-   "Sträichkéis — queso para untar.",
+   "Schmierkéis — queso para untar.",
    "E Mechanismus schmieren — engrasar."
   ],
   "important": [
@@ -8535,7 +8535,7 @@
      },
      "lv": {
       "purple": [
-       "Sträichkéis"
+       "Schmierkéis"
       ]
      }
     },
@@ -8621,7 +8621,7 @@
       "untar"
      ],
      "purple": [
-      "Sträichkéis"
+      "Schmierkéis"
      ]
     },
     {
@@ -9154,7 +9154,7 @@
    },
    {
     "es": "Todos somos culpables de la situación.",
-    "lv": "Mir sinn all schëlleg fir dës Situatioun."
+    "lv": "Mir sinn all schold un dëser Situatioun."
    }
   ],
   "comparison": [
@@ -9165,8 +9165,8 @@
    },
    {
     "word": "tener la culpa",
-    "meaning": "schëlleg sinn",
-    "example": "Tú tienes la culpa. – Du bass schëlleg."
+    "meaning": "schold sinn",
+    "example": "Tú tienes la culpa. – Du bass schold."
    },
    {
     "word": "responsable",
@@ -9266,7 +9266,7 @@
      },
      "lv": {
       "purple": [
-       "schëlleg"
+       "schold"
       ]
      }
     }
@@ -9292,7 +9292,7 @@
      },
      "meaning": {
       "purple": [
-       "schëlleg sinn"
+       "schold sinn"
       ]
      }
     },
@@ -9827,7 +9827,7 @@
    "hinchamos"
   ],
   "explanation": [
-   "Haaptiddi: hincharse heescht uschwëllen: Se me hinchó el tobillo. Mam Pronome se, well eppes vu selwer uschwëllt.",
+   "Haaptiddi: hincharse heescht uschwëllen: Se me hinchó el tobillo. Mam Pronome se, well eppes vum selwen uschwëllt.",
    "D'Verb ass reegelméisseg. Ouni de Pronome se heescht hinchar, eppes opzeblosen: hinchar un globo, hinchar las ruedas. Ugeschwollen — hinchado; eng Schwellung — la hinchazón.",
    "Sech entzünden — inflamarse. An der Ëmgangssprooch heescht hincharse a + Infinitiv, eppes iwwerdriwwen ze maachen: Nos hinchamos a comer."
   ],
@@ -9875,7 +9875,7 @@
    "E Ballon opblosen — hinchar un globo."
   ],
   "important": [
-   "Mam Pronome se schwëllt eppes vu selwer un; ouni de Pronome se bléist een eppes op.",
+   "Mam Pronome se schwëllt eppes vum selwen un; ouni de Pronome se bléist een eppes op.",
    "Hinchar schreift ee mat h um Ufank."
   ],
   "sectionAccents": {

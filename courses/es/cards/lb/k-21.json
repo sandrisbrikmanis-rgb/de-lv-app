@@ -1254,7 +1254,7 @@
   "explanation": [
    "Haaptiddi: temblar heescht zidderen (vu Keelt oder Angscht): Tiembla de frío. Bei engem Kierperdeel funktionéiert et wéi gustar: Me tiemblan las piernas.",
    "Am presente gëtt de Buschtaf e zu ie: tiemblo, tiemblas, tiembla, temblamos, tembláis, tiemblan; am subjuntivo que tiemble. Am indefinido ass d'Verb reegelméisseg: temblé, tembló.",
-   "Schüttelfrost — los escalofríos; Zidderen, e klengt Äerdbiewen — el temblor. Op eemol zesummenzucken — estremecerse."
+   "Schüttelfrost — los escalofríos; Zidderen, e klengt Äerdbiewen — el temblor. Op eemol zesummefueren, sech schudderen — estremecerse."
   ],
   "examples": [
    {
@@ -1281,8 +1281,8 @@
   "comparison": [
    {
     "word": "estremecerse",
-    "meaning": "zesummenzucken",
-    "example": "Se estremeció de frío. – Hien ass vu Keelt zesummegezuckt."
+    "meaning": "sech schudderen; zesummefueren",
+    "example": "Se estremeció de frío. – Hien huet sech vu Keelt geschuddert."
    },
    {
     "word": "los escalofríos",
@@ -1335,7 +1335,8 @@
       "Schüttelfrost",
       "Zidderen",
       "Äerdbiewen",
-      "zesummenzucken"
+      "zesummefueren",
+      "sech schudderen"
      ]
     }
    ],
@@ -1410,7 +1411,8 @@
      },
      "meaning": {
       "purple": [
-       "zesummenzucken"
+       "sech schudderen",
+       "zesummefueren"
       ]
      }
     },
@@ -1973,7 +1975,7 @@
   "explanation": [
    "Haaptiddi: contraerse heescht sech zesummenzéien, zucken (Muskel): Se le contrajo la cara de dolor. D'Zesummenzéie vun engem Muskel — una contracción.",
    "D'Verb gëtt konjugéiert wéi traer: se contrae; am indefinido se contrajo, se contrajeron; de participio contraído. Ouni de Pronome se benotzt ee contraer am formelle Sënn fir eng Krankheet oder Verflichtungen: contraer una enfermedad, contraer matrimonio.",
-   "D'Aendeckel zuckt — me tiembla el párpado; en Tick — un tic. Erféieren — sobresaltarse; mat de Schëlleren zucken — encogerse de hombros."
+   "Den Aendeckel zuckt — me tiembla el párpado; en Tick — un tic. Erféieren — sobresaltarse; mat de Schëlleren zucken — encogerse de hombros."
   ],
   "examples": [
    {
@@ -2241,7 +2243,7 @@
   "comparison": [
    {
     "word": "encender",
-    "meaning": "umaachen; uschalten",
+    "meaning": "umaachen; aschalten",
     "example": "Enciende la luz. – Maach d'Luucht un."
    },
    {
@@ -2260,7 +2262,7 @@
    "E Briquet — el mechero."
   ],
   "important": [
-   "A Spuenien dréckt een d'Uschalte vun der Luucht an Apparater mat encender aus, net mat prender.",
+   "A Spuenien dréckt een d'Aschalte vun der Luucht an Apparater mat encender aus, net mat prender.",
    "De Motor start ee mat arrancar."
   ],
   "sectionAccents": {
@@ -2372,7 +2374,7 @@
      "meaning": {
       "purple": [
        "umaachen",
-       "uschalten"
+       "aschalten"
       ]
      }
     },
@@ -3429,7 +3431,7 @@
   "explanation": [
    "Haaptiddi: la profesión heescht Beruff: Es médico de profesión. Op Formulairen: Profesión: …",
    "Weiblech; am Plural las profesiones (ouni Accent). Handwierk, Beruff — el oficio: el oficio de carpintero.",
-   "Am Alldag freet een no engem Beruff: ¿A qué te dedicas? Als … schaffen — trabajar de… D'Beruffsausbildung a Spuenien — la formación profesional."
+   "Am Alldag freet een nom Beruff: ¿A qué te dedicas? Als … schaffen — trabajar de… D'Beruffsausbildung a Spuenien — la formación profesional."
   ],
   "examples": [
    {
@@ -3922,7 +3924,7 @@
    },
    {
     "es": "¿Me corriges el texto, por favor?",
-    "lv": "Korrigéiers du mir mäin Text, wann ech gelift?"
+    "lv": "Korrigéiers du mir mäin Text, wannechgelift?"
    },
    {
     "es": "Corrijo los deberes por la noche.",
@@ -4162,12 +4164,12 @@
   "explanation": [
    "Haaptiddi: proponer heescht virschloen, proposéieren: Propongo que vayamos al cine. No proponer que steet de subjuntivo.",
    "D'Verb gëtt konjugéiert wéi poner: propongo, propones, propone; am indefinido propuse, propuso; am futuro propondré; de participio propuesto; den Imperativ propón.",
-   "Proponerse heescht sech eppes virhuelen: Me he propuesto aprender a nadar. E Virschlag — la propuesta. Een ëm seng Hand froen — pedir matrimonio."
+   "Proponerse heescht sech eppes virhuelen: Me he propuesto aprender a nadar. E Virschlag — la propuesta. Een ëm d'Hand froen — pedir matrimonio."
   ],
   "examples": [
    {
     "es": "Te propongo un plan: cenamos y luego vamos al cine.",
-    "lv": "Ech proposéieren dir e Plang: Mir iessen den Owend a ginn dann an de Kino."
+    "lv": "Ech proposéieren dir e Plang: Mir iessen zu Owend a ginn dann an de Kino."
    },
    {
     "es": "Propuso que habláramos con el director.",
@@ -4205,7 +4207,7 @@
   ],
   "tip": [
    "Sech eppes virhuelen — proponerse + Infinitiv.",
-   "Een ëm seng Hand froen — pedir matrimonio."
+   "Een ëm d'Hand froen — pedir matrimonio."
   ],
   "important": [
    "Am indefinido wéi poner: propuse, propuso (net proponí).",
@@ -4243,7 +4245,7 @@
      "purple": [
       "sech eppes virhuelen",
       "Virschlag",
-      "ëm seng Hand froen"
+      "ëm d'Hand froen"
      ]
     }
    ],
@@ -4360,7 +4362,7 @@
     },
     {
      "purple": [
-      "ëm seng Hand froen"
+      "ëm d'Hand froen"
      ]
     }
    ],
@@ -4620,7 +4622,7 @@
   "explanation": [
    "Haaptiddi: ya que heescht „well jo“, „well“ — et féiert e bekannte Grond an: Ya que estás aquí, ayúdame. Duerno steet den indicativo.",
    "Et kann um Ufank oder an der Mëtt stoen: No salimos, ya que hacía frío. Um Ufank vum Saz benotzt ee ganz dacks como: Como hacía frío, no salimos.",
-   "Ya que estás… — wa s du jo schonn … (wann een ëm eppes freet, wat een ënnerwee maache kann): Ya que vas al súper, compra pan. Verwiessel et net mam Adverb ya (schonn)."
+   "Ya que estás… — wann s du jo schonn … (wann een ëm eppes freet, wat een ënnerwee maache kann): Ya que vas al súper, compra pan. Verwiessel et net mam Adverb ya (schonn)."
   ],
   "examples": [
    {
@@ -4662,7 +4664,7 @@
    }
   ],
   "tip": [
-   "Wa s du jo schonn … — Ya que estás…",
+   "Wann s du jo schonn … — Ya que estás…",
    "Um Ufank vum Saz — Como…"
   ],
   "important": [
@@ -5552,7 +5554,7 @@
    "con"
   ],
   "explanation": [
-   "Haaptiddi: sin + Infinitiv heescht „ouni ze“: Se fue sin decir nada. Op Lëtzebuergesch gëtt dacks „ouni“ mat engem Infinitiv benotzt, wéi beim Spueneschen: ouni eppes ze soen, ouni nozedenken.",
+   "Haaptiddi: sin + Infinitiv heescht „ouni ze“: Se fue sin decir nada. Op Lëtzebuergesch gëtt dacks „ouni“ mat engem Infinitiv benotzt, wéi am Spueneschen: ouni eppes ze soen, ouni nozedenken.",
    "Wa verschidde Persounen d'Handlung ausféieren — sin que + subjuntivo: Salió sin que nadie lo viera.",
    "Sin mat engem Substantiv heescht ouni: café sin azúcar. Sin duda — ouni Zweiwel; sin embargo — trotzdeem."
   ],
@@ -7000,7 +7002,7 @@
   "explanation": [
    "Haaptiddi: el heredero heescht Ierwen: Es el único heredero de la familia. Eng Ierwin — la heredera.",
    "Am Plural los herederos. Ierwen — heredar: Heredó una casa de su abuela. Och Eegenschafte kann een ierwen: Ha heredado los ojos de su madre.",
-   "Den Trounierwen — el príncipe heredero. En Nofollger an engem Amt — el sucesor, la sucesora."
+   "Den Trounfollger — el príncipe heredero. En Nofollger an engem Amt — el sucesor, la sucesora."
   ],
   "examples": [
    {
@@ -7017,7 +7019,7 @@
    },
    {
     "es": "El príncipe heredero visitó el hospital.",
-    "lv": "Den Trounierwen huet d'Spidol besicht."
+    "lv": "Den Trounfollger huet d'Spidol besicht."
    },
    {
     "es": "Ya han elegido al sucesor del director.",
@@ -7043,7 +7045,7 @@
   ],
   "tip": [
    "Vun engem ierwen — heredar de alguien.",
-   "Trounierwen — el príncipe heredero."
+   "Trounfollger — el príncipe heredero."
   ],
   "important": [
    "Heredero bezeechent d'Persoun; herencia dat, wat een ierft.",
@@ -7081,7 +7083,7 @@
       "sucesor"
      ],
      "purple": [
-      "Trounierwen",
+      "Trounfollger",
       "Nofollger"
      ]
     }
@@ -7132,7 +7134,7 @@
      },
      "lv": {
       "purple": [
-       "Trounierwen"
+       "Trounfollger"
       ]
      }
     },
@@ -7202,7 +7204,7 @@
       "heredero"
      ],
      "purple": [
-      "Trounierwen"
+      "Trounfollger"
      ]
     }
    ],
@@ -7240,7 +7242,7 @@
    "legado"
   ],
   "explanation": [
-   "Haaptiddi: la herencia heescht Ierfschaft: Recibió una herencia de su tío. Och genetesch Verierwung: herencia genética.",
+   "Haaptiddi: la herencia heescht Ierfschaft: Recibió una herencia de su tío. Och genetesch Ierfschaft: herencia genética.",
    "Weiblech; am Plural las herencias. Ierwen — heredar; den Ierwen — el heredero.",
    "En Testament — el testamento: hacer testamento. Dat kulturellt Ierwen — el patrimonio, el legado."
   ],
@@ -7301,7 +7303,7 @@
      ],
      "purple": [
       "Ierfschaft",
-      "genetesch Verierwung"
+      "genetesch Ierfschaft"
      ]
     },
     {
@@ -10857,7 +10859,7 @@
    },
    {
     "es": "Vinieron todos excepto Marta.",
-    "lv": "All si komm, ausser d'Marta."
+    "lv": "All si komm, ausser dem Marta."
    }
   ],
   "comparison": [
@@ -10874,7 +10876,7 @@
    {
     "word": "excepto",
     "meaning": "ausser",
-    "example": "Vinieron todos excepto él. – All si komm, ausser hien."
+    "example": "Vinieron todos excepto él. – All si komm, ausser him."
    }
   ],
   "tip": [
@@ -11086,7 +11088,7 @@
    },
    {
     "es": "Rellene la solicitud, por favor.",
-    "lv": "Fëllt wann ech gelift d'Ufro aus."
+    "lv": "Fëllt wannechgelift d'Ufro aus."
    },
    {
     "es": "Los vecinos solicitan que se cierre la calle al tráfico.",
@@ -11845,7 +11847,7 @@
    "Ech si gepaakt — Estoy acatarrado / resfriado."
   ],
   "important": [
-   "Constipado heescht a Spuenien gepaakt, net verstoppt sinn (estreñimiento).",
+   "Constipado heescht a Spuenie gepaakt, net verstoppt sinn (estreñimiento).",
    "Benotz et mat estar: estoy acatarrado."
   ],
   "sectionAccents": {

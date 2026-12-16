@@ -30,7 +30,7 @@
    },
    {
     "es": "Es una sociedad limitada con tres socios.",
-    "lv": "Et ass eng Gesellschaft mat limitéierter Responsabilitéit mat dräi Gesellschafter."
+    "lv": "Et ass eng Gesellschaft mat limitéierter Responsabilitéit, déi dräi Associéen huet."
    },
    {
     "es": "Trabaja en una empresa de transportes.",
@@ -511,7 +511,7 @@
    },
    {
     "es": "Reparten las ganancias entre los socios.",
-    "lv": "Si deelen d'Gewënner ënnert de Gesellschafter op."
+    "lv": "Si deelen d'Gewënner ënnert den Associéen op."
    },
    {
     "es": "Le tocó un premio en la lotería.",
@@ -714,6 +714,7 @@
     },
     {
      "purple": [
+      "verdéngen",
       "gewannen"
      ]
     }
@@ -1025,11 +1026,11 @@
    }
   ],
   "tip": [
-   "Sech drun ze gewinnen, eppes ze maachen — acostumbrarse a + Infinitiv.",
+   "Sech dru gewinnen, eppes ze maachen — acostumbrarse a + Infinitiv.",
    "Eng Gewunnecht entwéckelen — coger la costumbre de."
   ],
   "important": [
-   "Mat der Präpositioun a, net d'Präpositioun de: acostumbrarse a madrugar.",
+   "Mat der Präpositioun a, net mat der Präpositioun de: acostumbrarse a madrugar.",
    "Habituarse gëtt mat ú konjugéiert: me habitúo."
   ],
   "sectionAccents": {
@@ -1167,7 +1168,7 @@
       "acostumbrarse a"
      ],
      "purple": [
-      "Sech drun ze gewinnen"
+      "Sech dru gewinnen"
      ]
     },
     {
@@ -1947,7 +1948,7 @@
    },
    {
     "es": "Echamos mano de los ahorros.",
-    "lv": "Mir hunn op eis Erspuernisser zeréckgegraff."
+    "lv": "Mir hunn op eis Erspuernesser zeréckgegraff."
    },
    {
     "es": "Tuvieron que recurrir a un abogado.",
@@ -3100,7 +3101,7 @@
   "explanation": [
    "Haaptiddi: la maniobra heescht Manöver oder Handgrëff (mam Auto, mat den Hänn; och e schlaue Manöver): Hizo una maniobra para aparcar.",
    "D'Wuert ass weiblech; am Plural las maniobras. An der Medezin: maniobras de reanimación (Reanimatioun).",
-   "Eng einfach Beweegung — el gesto; en Trick oder e Knëff — el truco. „Mat enger Beweegung, séier“ — en un momento, en un periquete."
+   "Eng einfach Beweegung — el gesto; en Trick oder eng Combine — el truco. „Mat enger Beweegung, séier“ — en un momento, en un periquete."
   ],
   "examples": [
    {
@@ -3147,7 +3148,7 @@
   ],
   "important": [
    "Maniobra ass weiblech.",
-   "Trick, Knëff — el truco."
+   "Trick, Combine — el truco."
   ],
   "sectionAccents": {
    "explanation": [
@@ -3177,7 +3178,7 @@
      "purple": [
       "Beweegung",
       "Trick",
-      "Knëff"
+      "Combine"
      ]
     }
    ],
@@ -3310,7 +3311,8 @@
       "truco"
      ],
      "purple": [
-      "Trick"
+      "Trick",
+      "Combine"
      ]
     }
    ]
@@ -4044,7 +4046,7 @@
   ],
   "explanation": [
    "Haaptiddi: el asa heescht Hänk, e gebéite Grëff (vun enger Taass, enger Kasseroll oder enger Täsch). Et ass e weiblecht Wuert, mee direkt virdru stinn d'Artikelen el an un: el asa, un asa.",
-   "Alles anescht steet am Weiblechen: el asa rota, esta asa, las asas, dos asas grandes.",
+   "Alles anescht steet an der weiblecher Form: el asa rota, esta asa, las asas, dos asas grandes.",
    "Wann tëscht dem Artikel an dem Wuert en anert Wuert steet, benotzt ee la: la otra asa, la pequeña asa."
   ],
   "examples": [
@@ -4756,7 +4758,7 @@
   "explanation": [
    "Haaptiddi: el homosexual, la homosexual — eng Form fir béid Geschlechter, den Artikel weist d'Geschlecht. Als Adjektiv: una pareja homosexual.",
    "Am Plural — los homosexuales. De Géigendeel ass heterosexual.",
-   "A Spuenien si gläichgeschlechtlech Hochzäiten zënter 2005 erlaabt (matrimonio igualitario). Am Alldag benotzt een och d'Wierder gay a lesbiana."
+   "A Spuenie si gläichgeschlechtlech Hochzäiten zënter 2005 erlaabt (matrimonio igualitario). Am Alldag benotzt een och d'Wierder gay a lesbiana."
   ],
   "examples": [
    {
@@ -5433,7 +5435,7 @@
   "de": "Hort",
   "es": "el centro extraescolar",
   "type": "DE",
-  "translation": "Maison relais; Kannerhort",
+  "translation": "Maison relais; Foyer scolaire",
   "forms": [
    "centro extraescolar",
    "extraescolares",
@@ -5444,7 +5446,7 @@
   ],
   "explanation": [
    "Haaptiddi: el centro extraescolar ass eng Plaz, wou d'Schüler hir Zäit no der Schoul verbréngen (Maison relais, Fräizäitariichtung).",
-   "A Spuenien schwätzt ee méi dacks vu las actividades extraescolares (Fräizäitaktivitéiten no der Schoul) an el comedor escolar (Schoulkantin, wou d'Kanner mëttes bleiwen).",
+   "A Spuenie schwätzt ee méi dacks vu las actividades extraescolares (Fräizäitaktivitéiten no der Schoul) an el comedor escolar (Schoulkantin, wou d'Kanner mëttes bleiwen).",
    "Crèche fir déi Kleng — la guardería; Spillsall, Spillzenter — la ludoteca."
   ],
   "examples": [
@@ -5681,7 +5683,7 @@
    },
    {
     "es": "¡Deja de pitar, que es muy temprano!",
-    "lv": "Halt op mat tuten, et ass nach ganz fréi!"
+    "lv": "Hal op mat tuten, et ass nach ganz fréi!"
    },
    {
     "es": "Se oían cláxones por toda la ciudad.",
@@ -6162,7 +6164,7 @@
    },
    {
     "es": "¿De parte de quién, por favor?",
-    "lv": "Mat wiem schwätzen ech, wann ech gelift?"
+    "lv": "Mat wiem schwätzen ech, wannechgelift?"
    }
   ],
   "comparison": [
@@ -7738,7 +7740,7 @@
    },
    {
     "es": "No te lamentes y busca una solución.",
-    "lv": "Jéimer net a fann eng Léisung."
+    "lv": "Jéimer net a sich eng Léisung."
    },
    {
     "es": "Se lamentaba de no haber estudiado más.",
@@ -7750,7 +7752,7 @@
    },
    {
     "es": "Lamentamos las molestias.",
-    "lv": "Mir bedaueren d'Onannehmlechkeeten."
+    "lv": "Mir bedaueren d'Stéierung."
    }
   ],
   "comparison": [
@@ -9568,7 +9570,7 @@
    },
    {
     "es": "Se las arregla con muy poco dinero.",
-    "lv": "Hie kënnt mat ganz wéineg Suen eens."
+    "lv": "Hie gëtt mat ganz wéineg Suen eens."
    },
    {
     "es": "Ya nos las apañaremos.",
@@ -10703,7 +10705,7 @@
   ],
   "explanation": [
    "Haaptiddi: la orden (weiblech) heescht Uerder oder Befeel: El capitán dio la orden. El orden (männlech) heescht Uerdnung, Reiefolleg.",
-   "Am Plural — las órdenes (mat Accent). En Uerder ginn — dar una orden; en Uerder ginn — mandar, ordenar.",
+   "Am Plural — las órdenes (mat Accent). En Uerder ginn — dar una orden; kommandéieren — mandar, ordenar.",
    "Ausdréck: ¡A sus órdenes! (Zu Ärem Déngscht!), una orden judicial (Uerder vum Geriicht), una orden de alejamiento (Verbuet, ze no bei eng Persoun ze goen)."
   ],
   "examples": [
@@ -10774,7 +10776,8 @@
       "orden"
      ],
      "purple": [
-      "Uerder ginn"
+      "Uerder ginn",
+      "kommandéieren"
      ]
     },
     {
@@ -11431,7 +11434,7 @@
    },
    {
     "es": "No pienso arrastrarme para pedir perdón.",
-    "lv": "Ech hu wëlles, mech net ze erniddregen, fir ëm Verzeiung ze froen."
+    "lv": "Ech hunn net wëlles, mech z'erniddregen, fir ëm Verzeiung ze froen."
    }
   ],
   "comparison": [
@@ -11537,7 +11540,7 @@
      },
      "lv": {
       "purple": [
-       "erniddregen"
+       "z'erniddregen"
       ]
      }
     }

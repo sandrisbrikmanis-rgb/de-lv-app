@@ -470,7 +470,7 @@
   "examples": [
    {
     "es": "No había pensado en eso.",
-    "lv": "Ech hat net drun geduecht."
+    "lv": "Ech hat net dru geduecht."
    },
    {
     "es": "¿Todavía crees en eso?",
@@ -502,8 +502,8 @@
    },
    {
     "word": "en esto",
-    "meaning": "dorun hei",
-    "example": "Estoy trabajando en esto. – Ech schaffen dorun hei."
+    "meaning": "heirun",
+    "example": "Estoy trabajando en esto. – Ech schaffen heirun."
    }
   ],
   "tip": [
@@ -556,7 +556,7 @@
      },
      "lv": {
       "purple": [
-       "drun"
+       "dru"
       ]
      }
     },
@@ -643,7 +643,7 @@
      },
      "meaning": {
       "purple": [
-       "dorun hei"
+       "heirun"
       ]
      }
     }
@@ -1393,7 +1393,7 @@
   "explanation": [
    "Haaptiddi: el diploma ass männlech, obwuel d'Substantiv op -a ausgeet: un diploma oficial. Am Plural — los diplomas.",
    "Dat gëllt och fir vill Wierder mat griicheschem Ursprong op -ma: el problema, el tema, el sistema, el programa, el clima, el idioma.",
-   "En Héichschoulofschloss heescht a Spuenien méi dacks el título: Tengo el título de ingeniero. Diplomat — el diplomático."
+   "En Héichschoulofschloss heescht a Spuenie méi dacks el título: Tengo el título de ingeniero. Diplomat — el diplomático."
   ],
   "examples": [
    {
@@ -1440,7 +1440,7 @@
   ],
   "important": [
    "So net la diploma; richteg ass: el diploma.",
-   "Mee la cama, la forma si weiblech (D'Endung -ma ass net aus dem Griicheschen)."
+   "Mee la cama, la forma si weiblech (d'Endung -ma ass net aus dem Griicheschen)."
   ],
   "sectionAccents": {
    "explanation": [
@@ -2086,7 +2086,7 @@
   "examples": [
    {
     "es": "En la droguería venden lejía y jabón.",
-    "lv": "An der Drogerie verkeeft ee Bleechmëttel a Seef."
+    "lv": "An der Drogerie verkeeft ee Eau de Javel a Seef."
    },
    {
     "es": "Para el jarabe tienes que ir a la farmacia.",
@@ -2544,7 +2544,7 @@
   "de": "durchfahren",
   "es": "atravesar",
   "type": "IRREG",
-  "translation": "duerchfueren; duerchkräizen",
+  "translation": "duerchfueren; duerchgoen",
   "forms": [
    "atravesar",
    "atraviesa",
@@ -2555,7 +2555,7 @@
    "pasar por"
   ],
   "explanation": [
-   "Haaptiddi: atravesar heescht duerchkräizen, duerchfueren (duerch eng Stad, e Bësch, en Tunnel): El tren atraviesa el túnel.",
+   "Haaptiddi: atravesar heescht duerchgoen, duerchfueren (duerch eng Stad, e Bësch, en Tunnel): El tren atraviesa el túnel.",
    "D'Verb gëtt mat e → ie konjugéiert: atravieso, atraviesas, atraviesa, atravesamos, atravesáis, atraviesan; am subjuntivo que atraviese.",
    "Am iwwerdroene Sënn heescht et, eng schwiereg Zäit duerchzemaachen: Atraviesa un momento difícil. Am Alldag — cruzar, pasar por."
   ],
@@ -2584,7 +2584,7 @@
   "comparison": [
    {
     "word": "cruzar",
-    "meaning": "eriwwergoen; duerchkräizen",
+    "meaning": "eriwwergoen",
     "example": "Cruza la plaza. – Géi iwwer d'Plaz."
    },
    {
@@ -2595,7 +2595,7 @@
    {
     "word": "recorrer",
     "meaning": "bereesen",
-    "example": "Recorrimos Andalucía. – Mir hunn Andalusien bereest."
+    "example": "Recorrimos Andalucía. – Mir hunn Andalusie bereest."
    }
   ],
   "tip": [
@@ -2614,7 +2614,7 @@
       "atravesar"
      ],
      "purple": [
-      "duerchkräizen",
+      "duerchgoen",
       "duerchfueren"
      ]
     },
@@ -2707,8 +2707,7 @@
      },
      "meaning": {
       "purple": [
-       "eriwwergoen",
-       "duerchkräizen"
+       "eriwwergoen"
       ]
      }
     },
@@ -3052,7 +3051,7 @@
    },
    {
     "word": "cumplir",
-    "meaning": "erfëllen; anhale",
+    "meaning": "erfëllen; anhalen",
     "example": "Cumple las normas. – Hal dech un d'Reegelen."
    }
   ],
@@ -3189,7 +3188,7 @@
      "meaning": {
       "purple": [
        "erfëllen",
-       "anhale"
+       "anhalen"
       ]
      }
     }
@@ -3252,7 +3251,7 @@
   "examples": [
    {
     "es": "Es más bien bajo, como su padre.",
-    "lv": "Hien ass éischter kleng wéi säi Papp."
+    "lv": "Hien ass éischter kleng, wéi säi Papp."
    },
    {
     "es": "No estoy enfadado, más bien cansado.",
@@ -3756,7 +3755,7 @@
    },
    {
     "word": "tener prisa",
-    "meaning": "et presséiert (a Press sinn)",
+    "meaning": "et presséiert (presséiert sinn)",
     "example": "¿Tienes prisa? – Presséiert et dir?"
    },
    {
@@ -5624,7 +5623,7 @@
    {
     "word": "pensar en",
     "meaning": "denken un",
-    "example": "No pensé en eso. – Ech hunn net drun geduecht."
+    "example": "No pensé en eso. – Ech hunn net dru geduecht."
    },
    {
     "word": "la ocurrencia",
@@ -5812,7 +5811,7 @@
   "explanation": [
    "Haaptiddi: monocromo heescht eefaarweg (an der Technik esouwéi an der Konscht): una impresora monocroma, una foto monocroma.",
    "Formen: monocromo, monocroma, monocromos, monocromas. Méi einfach — de un solo color.",
-   "Fir Stoffer ouni Muster seet ee liso: una camisa lisa. Villfaarweg — de colores."
+   "Fir Stoffer ouni Muster seet ee liso: una camisa lisa. Faarweg — de colores."
   ],
   "examples": [
    {
@@ -5829,7 +5828,7 @@
    },
    {
     "es": "Lleva un vestido de colores.",
-    "lv": "Si huet e villfaarwegt Kleed un."
+    "lv": "Si huet e faarwegt Kleed un."
    },
    {
     "es": "La exposición tiene fotos monocromas.",
@@ -5935,7 +5934,7 @@
      },
      "lv": {
       "purple": [
-       "villfaarwegt"
+       "faarwegt"
       ]
      }
     },
@@ -6267,7 +6266,7 @@
   "de": "einfügen",
   "es": "insertar",
   "type": "DE",
-  "translation": "asetzen; derbäisetzen",
+  "translation": "asetzen; bäisetzen",
   "forms": [
    "insertar",
    "inserta",
@@ -6280,7 +6279,7 @@
   "explanation": [
    "Haaptiddi: insertar heescht asetzen (an en Text, en Dokument): Inserta una foto en el documento.",
    "D'Verb ass reegelméisseg. Um Computer kopéieren a pechen — copiar y pegar: Copia el texto y pégalo aquí.",
-   "Fir eng Kaart, eng Mënz anzestiechen — introducir: Introduzca la tarjeta. Derbäisetzen — añadir."
+   "Fir eng Kaart, eng Mënz anzestiechen — introducir: Introduzca la tarjeta. Bäisetzen — añadir."
   ],
   "examples": [
    {
@@ -6297,7 +6296,7 @@
    },
    {
     "es": "Añade un poco de sal.",
-    "lv": "Setz e bësse Salz derbäi."
+    "lv": "Maach e bësse Salz derbäi."
    },
    {
     "es": "Inserte el texto aquí.",
@@ -6317,8 +6316,8 @@
    },
    {
     "word": "añadir",
-    "meaning": "derbäisetzen",
-    "example": "Añade tu nombre. – Setz däin Numm derbäi."
+    "meaning": "bäisetzen",
+    "example": "Añade tu nombre. – Setz däin Numm bäi."
    }
   ],
   "tip": [
@@ -6354,7 +6353,7 @@
      ],
      "purple": [
       "anzestiechen",
-      "Derbäisetzen"
+      "Bäisetzen"
      ]
     }
    ],
@@ -6403,7 +6402,7 @@
      },
      "lv": {
       "purple": [
-       "Setz"
+       "Maach"
       ]
      }
     },
@@ -6454,7 +6453,7 @@
      },
      "meaning": {
       "purple": [
-       "derbäisetzen"
+       "bäisetzen"
       ]
      }
     }
@@ -6519,7 +6518,7 @@
    },
    {
     "es": "Implantaron el horario de verano.",
-    "lv": "Si hunn d'Summerzäit agefouert."
+    "lv": "Si hunn den Horaire fir de Summer agefouert."
    },
    {
     "es": "Quieren introducir cambios en la ley.",
@@ -6779,8 +6778,8 @@
    },
    {
     "word": "la conclusión",
-    "meaning": "Ofschloss; Schlussfolgerung",
-    "example": "La conclusión es clara. – D'Schlussfolgerung ass kloer."
+    "meaning": "Ofschloss; Schlussfollgerung",
+    "example": "La conclusión es clara. – D'Schlussfollgerung ass kloer."
    }
   ],
   "tip": [
@@ -6923,7 +6922,7 @@
      "meaning": {
       "purple": [
        "Ofschloss",
-       "Schlussfolgerung"
+       "Schlussfollgerung"
       ]
      }
     }
@@ -8808,7 +8807,7 @@
    "incluyen"
   ],
   "explanation": [
-   "Haaptiddi: aspären (mat engem Schlass) — encerrar: Encerró al perro en el patio. aschléissen, mat aberechnen — incluir: El precio incluye el desayuno.",
+   "Haaptiddi: aspären (mat engem Schlass) — encerrar: Encerró al perro en el patio. aschléissen, abegräifen — incluir: El precio incluye el desayuno.",
    "Encerrar gëtt mat e → ie konjugéiert: encierro, encierra. Incluir gëtt konjugéiert wéi construir: incluyo, incluye, incluyen; am indefinido incluyó.",
    "Mat abegraff — incluido: IVA incluido. ¿Está incluido? — Ass et mat abegraff?"
   ],
@@ -8871,7 +8870,7 @@
      "purple": [
       "aspären",
       "aschléissen",
-      "mat aberechnen"
+      "abegräifen"
      ]
     },
     {
@@ -9055,7 +9054,7 @@
    },
    {
     "es": "Utilicé todos mis ahorros.",
-    "lv": "Ech hunn all meng Erspuernisser benotzt."
+    "lv": "Ech hunn all meng Erspuernesser benotzt."
    },
    {
     "es": "Inserte la moneda y pulse el botón.",
@@ -9316,7 +9315,7 @@
    {
     "word": "liberar",
     "meaning": "befreien",
-    "example": "Liberaron a los rehenes. – D'Gisele goufe befreit."
+    "example": "Liberaron a los rehenes. – D'Geisele goufe befreit."
    }
   ],
   "tip": [
@@ -9984,7 +9983,7 @@
    },
    {
     "es": "Reparte las cartas, por favor.",
-    "lv": "Verdeel d'Kaarten, wann ech gelift."
+    "lv": "Verdeel d'Kaarten, wannechgelift."
    },
    {
     "es": "Tengo que organizarme mejor.",
@@ -10189,7 +10188,7 @@
   ],
   "explanation": [
    "Haaptiddi: inscribir heescht, eppes an e Regëster, eng Lëscht androen (offiziell): inscribir a un bebé en el Registro Civil.",
-   "Reegelméisseg, mee de participio ass onreegelméisseg: inscrito (net inscribido). Aschreiwung, och Inscriptioun (op engem Steen) — la inscripción.",
+   "Reegelméisseg, mee de participio ass onreegelméisseg: inscrito (net inscribido). Aschreiwung, och Inschrift (op engem Steen) — la inscripción.",
    "Am Alldag eppes opschreiwen (an Notten, op enger Lëscht) — apuntar, anotar; e Formulaire ausfëllen — rellenar."
   ],
   "examples": [
@@ -10199,7 +10198,7 @@
    },
    {
     "es": "La inscripción cierra el viernes.",
-    "lv": "D'Aschreiwung geet e Freideg zou."
+    "lv": "D'Aschreiwung hält e Freideg op."
    },
    {
     "es": "Apunta tu nombre en la lista.",
@@ -10211,7 +10210,7 @@
    },
    {
     "es": "Rellene este formulario, por favor.",
-    "lv": "Fëllt dëse Formulaire aus, wann ech gelift."
+    "lv": "Fëllt dëse Formulaire aus, wannechgelift."
    }
   ],
   "comparison": [
@@ -10850,7 +10849,7 @@
   "de": "sich entfernen",
   "es": "alejarse",
   "type": "REFL",
-  "translation": "sech ewechbeweegen",
+  "translation": "ewechgoen; sech distanzéieren",
   "forms": [
    "alejarse",
    "se alejó",
@@ -10860,14 +10859,14 @@
    "apartarse"
   ],
   "explanation": [
-   "Haaptiddi: alejarse de heescht „sech vun eppes ewechbeweegen“, ewechgoen: Se alejó de la puerta. ¡Aléjate de mí!",
+   "Haaptiddi: alejarse de heescht vun eppes ewechgoen, sech distanzéieren: Se alejó de la puerta. ¡Aléjate de mí!",
    "D'Verb ass reegelméisseg. D'Verb alejar ouni de Pronome se heescht, eppes ewech ze réckelen: Aleja el fuego de los niños. Wäit ewech — lejos.",
    "Op d'Säit réckelen — apartarse: Apártate, por favor. Am iwwerdroene Sënn — sech auserneeliewen (a Bezéiungen): Nos hemos alejado."
   ],
   "examples": [
    {
     "es": "El barco se alejó de la costa.",
-    "lv": "D'Schëff huet sech vun der Küst ewechbeweegt."
+    "lv": "D'Schëff ass vun der Küst fortgefuer."
    },
    {
     "es": "¡Aléjate del borde!",
@@ -10890,7 +10889,7 @@
    {
     "word": "apartarse",
     "meaning": "op d'Säit réckelen",
-    "example": "Apártense, por favor. – Réckt op d'Säit, wann ech gelift."
+    "example": "Apártense, por favor. – Réckt op d'Säit, wannechgelift."
    },
    {
     "word": "acercarse",
@@ -10920,7 +10919,8 @@
       "Aléjate"
      ],
      "purple": [
-      "sech vun eppes ewechbeweegen"
+      "vun eppes ewechgoen",
+      "sech distanzéieren"
      ]
     },
     {
@@ -10947,7 +10947,7 @@
      },
      "lv": {
       "purple": [
-       "ewechbeweegt"
+       "fortgefuer"
       ]
      }
     },

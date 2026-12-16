@@ -236,7 +236,7 @@
   "explanation": [
    "Haaptiddi: pequeño heescht kleng — no Gréisst, Alter oder Bedeitung.",
    "Formen: pequeño, pequeña, pequeños, pequeñas. D'Adjektiv riicht sech nom Geschlecht an der Zuel vum Substantiv: una casa pequeña.",
-   "Bei Leit heescht pequeño dacks „jonk, e Kand“: Cuando era pequeño… (Wéi ech kleng war…). De jéngere Brudder ass el hermano pequeño oder el hermano menor."
+   "Bei Leit heescht pequeño dacks „jonk, e Kand“: Cuando era pequeño… (Wéi ech kleng war…). De méi jonke Brudder ass el hermano pequeño oder el hermano menor."
   ],
   "examples": [
    {
@@ -253,7 +253,7 @@
    },
    {
     "es": "Es mi hermano pequeño.",
-    "lv": "Dat ass mäi jéngere Brudder."
+    "lv": "Dat ass mäi méi jonke Brudder."
    },
    {
     "es": "Tengo un pequeño problema.",
@@ -279,7 +279,7 @@
   ],
   "tip": [
    "Kleng no Gréisst — pequeño; wéineg no Quantitéit — poco.",
-   "D'Verklengerungsform mat -ito: pequeño → pequeñito (ganz kleng)."
+   "Den Diminutiv mat -ito: pequeño → pequeñito (ganz kleng)."
   ],
   "important": [
    "So net poco coche; richteg ass: un coche pequeño.",
@@ -309,9 +309,10 @@
       "menor"
      ],
      "purple": [
-      "jonk, e Kand",
+      "jonk",
+      "e Kand",
       "kleng",
-      "jéngere"
+      "méi jonke"
      ]
     }
    ],
@@ -360,7 +361,7 @@
      },
      "lv": {
       "purple": [
-       "jéngere"
+       "méi jonke"
       ]
      }
     },
@@ -921,7 +922,7 @@
    "a partir del"
   ],
   "explanation": [
-   "Haaptiddi: a partir de heescht „vun … un“ — den Ausgangspunkt an der Zäit oder vun enger Zuel: a partir del lunes (vu méindes un).",
+   "Haaptiddi: a partir de heescht „vun … un“ — den Ausgangspunkt an der Zäit oder vun enger Zuel: a partir del lunes (vum Méindeg un).",
    "Virum Artikel el verschmëlzt d'Präpositioun de mam Artikel: a partir del: a partir del día cinco.",
    "Fir en einfachen Ausdrock „vun … bis“ benotzt een de … a oder desde … hasta: de nueve a cinco, desde enero hasta marzo."
   ],
@@ -981,7 +982,7 @@
      ],
      "purple": [
       "vun … un",
-      "vu méindes un"
+      "vum Méindeg un"
      ]
     },
     {
@@ -1404,7 +1405,7 @@
    },
    {
     "es": "Los domingos por la tarde descanso.",
-    "lv": "Sonndes nomëttes raschten ech mech aus."
+    "lv": "Sonndes nomëttes rouen ech mech aus."
    }
   ],
   "comparison": [
@@ -2715,7 +2716,7 @@
    },
    {
     "es": "También quiero un café, por favor.",
-    "lv": "Ech hätt och gär e Kaffi, wann ech gelift."
+    "lv": "Ech hätt och gär e Kaffi, wannechgelift."
    }
   ],
   "comparison": [
@@ -2736,7 +2737,7 @@
    }
   ],
   "tip": [
-   "Bei enger affirmativer Ausso — también; bei enger Negatioun — tampoco.",
+   "Bei enger positiver Ausso — también; bei enger Negatioun — tampoco.",
    "Mat gustar: A mí también / A mí tampoco."
   ],
   "important": [
@@ -3180,7 +3181,7 @@
    {
     "word": "despertarse",
     "meaning": "erwächen",
-    "example": "Me despierto a las seis. – Ech erwäche moies um sechs Auer."
+    "example": "Me despierto a las seis. – Ech erwächen um sechs Auer."
    },
    {
     "word": "acostarse",
@@ -3370,7 +3371,7 @@
   ],
   "explanation": [
    "Haaptiddi: d'Präpositioun de heescht „aus“ oder „vun“ — Hierkonft oder d'Plaz, vu wou een hierkënnt: Soy de Riga, Salgo de casa.",
-   "Virum Artikel el verschmëlzt d'Präpositioun de mam Artikel: del (de + el): Vengo del trabajo. Mat la, los, las gëtt näischt verschmëlzt.",
+   "Virum Artikel el verschmëlzt d'Präpositioun de mam Artikel: del (de + el): Vengo del trabajo. Mat la, los, las verschmëlzt näischt.",
    "Mat der Präpositioun de dréckt een och Besëtz a Material aus: el coche de Ana (dem Ana säin Auto), una mesa de madera (en Dësch aus Holz)."
   ],
   "examples": [
@@ -3600,7 +3601,7 @@
   ],
   "explanation": [
    "Haaptiddi: bañarse heescht schwammen (am Mier, an der Schwämm) oder bueden. Mam Pronome se mécht een d'Handlung bei sech selwer.",
-   "Bañar ouni de Pronome se heescht een aneren an der Bidden ze wäschen: Baño al bebé.",
+   "Bañar ouni de Pronome se heescht een aneren an der Bidden wäschen: Baño al bebé.",
    "Formen: reegelméisseg — me baño, te bañas, se baña, nos bañamos, os bañáis, se bañan."
   ],
   "examples": [
@@ -4774,8 +4775,8 @@
    },
    {
     "word": "conocer",
-    "meaning": "kenneléieren",
-    "example": "Quiero conocer Andalucía. – Ech wëll Andalusien kenneléieren."
+    "meaning": "kenne léieren",
+    "example": "Quiero conocer Andalucía. – Ech wëll Andalusien kenne léieren."
    },
    {
     "word": "ir a",
@@ -4901,7 +4902,7 @@
      },
      "meaning": {
       "purple": [
-       "kenneléieren"
+       "kenne léieren"
       ]
      }
     },
@@ -5184,23 +5185,23 @@
   "de": "bitte",
   "es": "por favor",
   "type": "DE",
-  "translation": "wann ech gelift",
+  "translation": "wannechgelift",
   "forms": [
    "por favor"
   ],
   "explanation": [
-   "Haaptiddi: por favor heescht „wann ech gelift“, wann een ëm eppes freet: Un café, por favor.",
-   "Wann een engem eppes gëtt, seet een tome (huelt) oder aquí tiene (hei, wann ech gelift); op merci äntwert ee mat de nada (gär geschitt).",
+   "Haaptiddi: por favor heescht „wannechgelift“, wann een ëm eppes freet: Un café, por favor.",
+   "Wann een engem eppes gëtt, seet een tome (huelt) oder aquí tiene (hei, wannechgelift); op merci äntwert ee mat de nada (gär geschitt).",
    "Eng héiflech Ufro dréckt een dacks och mat enger Fro aus: ¿Me pasas la sal, por favor?"
   ],
   "examples": [
    {
     "es": "Un café con leche, por favor.",
-    "lv": "E Kaffi mat Mëllech, wann ech gelift."
+    "lv": "E Kaffi mat Mëllech, wannechgelift."
    },
    {
     "es": "¿Me ayudas, por favor?",
-    "lv": "Hëllefs du mir, wann ech gelift?"
+    "lv": "Hëllefs du mir, wannechgelift?"
    },
    {
     "es": "—Gracias. —De nada.",
@@ -5208,11 +5209,11 @@
    },
    {
     "es": "Aquí tiene su billete.",
-    "lv": "Hei ass Äre Billjee, wann ech gelift."
+    "lv": "Hei ass Äre Billjee, wannechgelift."
    },
    {
     "es": "Por favor, cierra la puerta.",
-    "lv": "Wann ech gelift, maach d'Dier zou."
+    "lv": "Wannechgelift, maach d'Dier zou."
    }
   ],
   "comparison": [
@@ -5223,8 +5224,8 @@
    },
    {
     "word": "aquí tiene",
-    "meaning": "hei, wann ech gelift (beim Ginn)",
-    "example": "Aquí tiene el cambio. – Hei ass Äert Mënz, wann ech gelift."
+    "meaning": "hei, wannechgelift (beim Ginn)",
+    "example": "Aquí tiene el cambio. – Hei ass Är Mënz, wannechgelift."
    },
    {
     "word": "perdón",
@@ -5233,7 +5234,7 @@
    }
   ],
   "tip": [
-   "Bei enger Ufro — por favor (wann ech gelift); als Äntwert op merci — de nada (gär geschitt); beim Ginn — aquí tiene (hei, wann ech gelift).",
+   "Bei enger Ufro — por favor (wannechgelift); als Äntwert op merci — de nada (gär geschitt); beim Ginn — aquí tiene (hei, wannechgelift).",
    "Por favor kann um Ufank oder um Enn vum Saz stoen."
   ],
   "important": [
@@ -5247,7 +5248,7 @@
       "por favor"
      ],
      "purple": [
-      "wann ech gelift"
+      "wannechgelift"
      ]
     },
     {
@@ -5257,7 +5258,7 @@
      ],
      "purple": [
       "huelt",
-      "wann ech gelift",
+      "wannechgelift",
       "gär geschitt"
      ]
     },
@@ -5276,7 +5277,7 @@
      },
      "lv": {
       "purple": [
-       "wann ech gelift"
+       "wannechgelift"
       ]
      }
     },
@@ -5288,7 +5289,7 @@
      },
      "lv": {
       "purple": [
-       "wann ech gelift"
+       "wannechgelift"
       ]
      }
     },
@@ -5313,7 +5314,7 @@
      "lv": {
       "purple": [
        "Hei ass",
-       "wann ech gelift"
+       "wannechgelift"
       ]
      }
     },
@@ -5325,7 +5326,7 @@
      },
      "lv": {
       "purple": [
-       "Wann ech gelift"
+       "Wannechgelift"
       ]
      }
     }
@@ -5351,7 +5352,7 @@
      },
      "meaning": {
       "purple": [
-       "hei, wann ech gelift"
+       "hei, wannechgelift"
       ]
      }
     },
@@ -5376,7 +5377,7 @@
       "de nada"
      ],
      "purple": [
-      "wann ech gelift",
+      "wannechgelift",
       "gär geschitt"
      ]
     },
@@ -5408,20 +5409,20 @@
   "de": "Bitte",
   "es": "la petición",
   "type": "DE",
-  "translation": "Bitt; Ufro",
+  "translation": "Ufro; Demande",
   "forms": [
    "petición",
    "peticiones"
   ],
   "explanation": [
-   "Haaptiddi: la petición heescht Bitt oder Ufro: una petición de ayuda.",
+   "Haaptiddi: la petición heescht Ufro oder Demande: una petición de ayuda.",
    "Am Plural verschwënnt den Accent: peticiones. D'Betounung läit elo op der zweetleschter Silb; dofir gëtt keen Accent geschriwwen.",
-   "Am Alldag dréckt een e Bitt méi dacks mam Verb pedir aus: Te quiero pedir un favor."
+   "Am Alldag dréckt een eng Ufro méi dacks mam Verb pedir aus: Te quiero pedir un favor."
   ],
   "examples": [
    {
     "es": "Tengo una petición.",
-    "lv": "Ech hunn e Bitt."
+    "lv": "Ech hunn eng Ufro."
    },
    {
     "es": "Hemos recibido muchas peticiones.",
@@ -5473,8 +5474,8 @@
       "petición"
      ],
      "purple": [
-      "Bitt",
-      "Ufro"
+      "Ufro",
+      "Demande"
      ]
     },
     {
@@ -5487,7 +5488,7 @@
       "favor"
      ],
      "purple": [
-      "Bitt"
+      "Ufro"
      ]
     }
    ],
@@ -5500,7 +5501,7 @@
      },
      "lv": {
       "purple": [
-       "Bitt"
+       "Ufro"
       ]
      }
     },
@@ -5667,7 +5668,7 @@
    },
    {
     "es": "La empresa cuida su imagen.",
-    "lv": "D'Entreprise këmmert sech ëm hiert Image."
+    "lv": "D'Entreprise këmmert sech ëm hiren Image."
    }
   ],
   "comparison": [
@@ -5868,7 +5869,7 @@
   "examples": [
    {
     "es": "Pido un café, por favor.",
-    "lv": "Ech bestellen e Kaffi, wann ech gelift."
+    "lv": "Ech bestellen e Kaffi, wannechgelift."
    },
    {
     "es": "¿Qué vas a pedir?",
@@ -5880,7 +5881,7 @@
    },
    {
     "es": "Ana pidió ayuda a su vecino.",
-    "lv": "D'Ana huet hiren Noper ëm Hëllef gefrot."
+    "lv": "D'Ana huet säin Noper ëm Hëllef gefrot."
    },
    {
     "es": "Te pido que me llames mañana.",
@@ -6088,7 +6089,7 @@
   ],
   "explanation": [
    "Haaptiddi: quedarse heescht bleiwen — op enger Plaz oder an engem Zoustand: Me quedo en casa.",
-   "Quedar ouni de Pronome se heescht iwwreg bleiwen (Queda pan — et gëtt nach Brout) oder e Rendez-vous ofmaachen: quedar con alguien (sech mat engem treffen).",
+   "Quedar ouni de Pronome se heescht iwwregbleiwen (Queda pan — et gëtt nach Brout) oder e Rendez-vous ofmaachen: quedar con alguien (sech mat engem treffen).",
    "Formen: reegelméisseg, me quedo, te quedas, se queda; Imperativ quédate."
   ],
   "examples": [
@@ -6116,7 +6117,7 @@
   "comparison": [
    {
     "word": "quedar",
-    "meaning": "iwwreg bleiwen; e Rendez-vous ofmaachen",
+    "meaning": "iwwregbleiwen; e Rendez-vous ofmaachen",
     "example": "¿Quedamos mañana? – Treffe mir eis muer?"
    },
    {
@@ -6156,7 +6157,7 @@
       "Queda"
      ],
      "purple": [
-      "iwwreg bleiwen"
+      "iwwregbleiwen"
      ]
     },
     {
@@ -6240,7 +6241,7 @@
      },
      "meaning": {
       "purple": [
-       "iwwreg bleiwen",
+       "iwwregbleiwen",
        "e Rendez-vous ofmaachen"
       ]
      }
@@ -6326,7 +6327,7 @@
    },
    {
     "es": "Los niños tienen lápices de colores.",
-    "lv": "D'Kanner hu faarweg Bläistëfter."
+    "lv": "D'Kanner hu Bläistëftsfaarwen."
    },
    {
     "es": "El lápiz está en la mesa.",
@@ -6418,7 +6419,7 @@
      },
      "lv": {
       "purple": [
-       "faarweg Bläistëfter"
+       "Bläistëftsfaarwen"
       ]
      }
     },
@@ -6752,7 +6753,7 @@
    },
    {
     "es": "¿Nos trae la carta, por favor?",
-    "lv": "Bréngt Dir eis d'Menüskaart, wann ech gelift?"
+    "lv": "Bréngt Dir eis d'Menüskaart, wannechgelift?"
    },
    {
     "es": "Jugamos a las cartas.",
@@ -6974,7 +6975,7 @@
    "trae"
   ],
   "explanation": [
-   "Haaptiddi: traer heescht bréngen oder matbréngen — heihinner, bei deen, dee schwätzt. Eppes iergendwou anescht dohinner bréngen heescht llevar.",
+   "Haaptiddi: traer heescht bréngen oder matbréngen — heihinner, bei deen, dee schwätzt. Eppes op eng aner Plaz bréngen heescht llevar.",
    "Formen: yo traigo (déi aner Formen am Present si reegelméisseg: traes, trae…), indefinido traje, trajo, trajeron; participio traído; subjuntivo que traiga.",
    "Am Restaurant: ¿Me trae la cuenta? — Bréngt Dir mir d'Rechnung?"
   ],
@@ -6993,7 +6994,7 @@
    },
    {
     "es": "¿Nos trae la cuenta, por favor?",
-    "lv": "Bréngt Dir eis d'Rechnung, wann ech gelift?"
+    "lv": "Bréngt Dir eis d'Rechnung, wannechgelift?"
    },
    {
     "es": "Lleva estos libros a la biblioteca.",
@@ -7208,7 +7209,7 @@
    },
    {
     "es": "Ven aquí, por favor.",
-    "lv": "Komm heihin, wann ech gelift."
+    "lv": "Komm heihin, wannechgelift."
    },
    {
     "es": "Mis abuelos viven allí, en el pueblo.",
@@ -9164,7 +9165,7 @@
   ],
   "explanation": [
    "Haaptiddi: tú heescht „du“. Den Accent ënnerscheet et vum tu (däin).",
-   "Op Spuenesch gëtt de Pronomen dacks ausgelooss, well d'Verbendung d'Persoun weist: ¿Hablas español? Tú benotzt ee fir Betounung oder Géigesaz: Tú tienes razón.",
+   "Op Spuenesch gëtt de Pronomen dacks ausgelooss, well d'Endung vum Verb d'Persoun weist: ¿Hablas español? Tú benotzt ee fir Betounung oder Géigesaz: Tú tienes razón.",
    "Aner Formen: te (dech, dir), ti (no enger Präpositioun: para ti), contigo (mat dir)."
   ],
   "examples": [
@@ -9174,7 +9175,7 @@
    },
    {
     "es": "¿De dónde eres?",
-    "lv": "Wuer kënns du?"
+    "lv": "Wou kënns du hier?"
    },
    {
     "es": "Yo trabajo y tú estudias.",
@@ -9617,7 +9618,7 @@
    },
    {
     "es": "—¿Cuántos billetes? —Uno, por favor.",
-    "lv": "— Wéi vill Billjeeën? — Een, wann ech gelift."
+    "lv": "— Wéi vill Billjeeën? — Een, wannechgelift."
    },
    {
     "es": "Cuesta unos veinte euros.",
@@ -9821,7 +9822,7 @@
   "examples": [
    {
     "es": "Un helado de chocolate, por favor.",
-    "lv": "Eng Schockelasglace, wann ech gelift."
+    "lv": "Eng Schockelasglace, wannechgelift."
    },
    {
     "es": "¿Quieres hielo en el refresco?",

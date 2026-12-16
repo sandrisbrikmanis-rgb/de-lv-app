@@ -1180,7 +1180,7 @@
   "examples": [
    {
     "es": "Pon las tazas en la mesa.",
-    "lv": "Stell d'Taassen op den Dësch."
+    "lv": "Stell d'Tasen op den Dësch."
    },
    {
     "es": "¿Dónde pongo tu abrigo?",
@@ -1218,7 +1218,7 @@
   ],
   "tip": [
    "Mierk dir: yo pongo, yo puse, he puesto.",
-   "Eran an eppes — meter: meter en el bolso."
+   "An eppes eran — meter: meter en el bolso."
   ],
   "important": [
    "So net ponido; richteg ass: puesto.",
@@ -1402,7 +1402,7 @@
   ],
   "explanation": [
    "Haaptiddi: silencioso heescht roueg — eng Plaz oder en Apparat ouni Kaméidi: un coche silencioso. Eng roueg Géigend — tranquilo.",
-   "Fir eng Stëmm oder en Toun, déi een net haart héiert, benotzt ee bajo: Habla bajo, en voz baja.",
+   "Fir eng Stëmm oder en Toun, déi lues sinn, benotzt ee bajo: Habla bajo, en voz baja.",
    "El silencio — Rou: ¡Silencio, por favor!"
   ],
   "examples": [
@@ -1420,7 +1420,7 @@
    },
    {
     "es": "Baja el volumen, por favor.",
-    "lv": "Maach den Toun méi lues, wann ech gelift."
+    "lv": "Maach den Toun méi lues, wannechgelift."
    },
    {
     "es": "En la biblioteca hay silencio.",
@@ -1467,6 +1467,9 @@
      "blue": [
       "baja",
       "bajo"
+     ],
+     "purple": [
+      "lues"
      ]
     },
     {
@@ -2093,7 +2096,7 @@
    },
    {
     "es": "Medio litro de zumo, por favor.",
-    "lv": "En hallwe Liter Jus, wann ech gelift."
+    "lv": "En hallwe Liter Jus, wannechgelift."
    },
    {
     "es": "¿Cuántos litros caben?",
@@ -2525,7 +2528,7 @@
   "explanation": [
    "Haaptiddi: la vez heescht Kéier: una vez (eemol), dos veces (zweemol), otra vez (nach eng Kéier).",
    "Am Plural gëtt den z zu c: las veces.",
-   "Ausdréck: a veces (heiansdo), muchas veces (dacks), por primera vez (fir d'éischt), a la vez (gläichzäiteg)."
+   "Ausdréck: a veces (heiansdo), muchas veces (dacks), por primera vez (fir d'éischte Kéier), a la vez (gläichzäiteg)."
   ],
   "examples": [
    {
@@ -2538,11 +2541,11 @@
    },
    {
     "es": "Repite otra vez, por favor.",
-    "lv": "Widderhuel et nach eng Kéier, wann ech gelift."
+    "lv": "Widderhuel et nach eng Kéier, wannechgelift."
    },
    {
     "es": "Es la primera vez que estoy en España.",
-    "lv": "Ech si fir d'éischt a Spuenien."
+    "lv": "Ech si fir d'éischte Kéier a Spuenien."
    },
    {
     "es": "No podemos hablar todos a la vez.",
@@ -2563,7 +2566,7 @@
    {
     "word": "el momento",
     "meaning": "Moment",
-    "example": "Un momento, por favor. – Ee Moment, wann ech gelift."
+    "example": "Un momento, por favor. – Ee Moment, wannechgelift."
    }
   ],
   "tip": [
@@ -2572,7 +2575,7 @@
   ],
   "important": [
    "„Zäit“ ass net vez: Tengo tiempo, net Tengo vez.",
-   "Fir d'éischt — por primera vez oder la primera vez."
+   "Fir d'éischte Kéier — por primera vez oder la primera vez."
   ],
   "sectionAccents": {
    "explanation": [
@@ -2603,7 +2606,7 @@
      "purple": [
       "heiansdo",
       "dacks",
-      "fir d'éischt",
+      "fir d'éischte Kéier",
       "gläichzäiteg"
      ]
     }
@@ -2653,7 +2656,7 @@
      },
      "lv": {
       "purple": [
-       "fir d'éischt"
+       "fir d'éischte Kéier"
       ]
      }
     },
@@ -2801,7 +2804,7 @@
    "Wann s du en Här uschwätz, so señor."
   ],
   "important": [
-   "So net mi hombre fir däi Mann; richteg ass: mi marido oder mi esposo.",
+   "So net mi hombre fir „mäi Mann“; richteg ass: mi marido oder mi esposo.",
    "Hombre mat engem h, deen een net ausschwätzt: [ombre]."
   ],
   "sectionAccents": {
@@ -3020,7 +3023,7 @@
   ],
   "tip": [
    "Mierk dir: el mar, del mar.",
-   "Vakanze beim Mier maachen — ir a la playa."
+   "Vakanz um Mier maachen — ir a la playa."
   ],
   "important": [
    "Op Lëtzebuergesch ass d'Mier sächlech (d'Mier), op Spuenesch normalerweis männlech — el mar.",
@@ -3204,7 +3207,7 @@
   ],
   "explanation": [
    "Haaptiddi: más heescht méi: Quiero más agua. Beim Verglach — más + Adjektiv + que: Es más alto que yo.",
-   "Den Accent ass obligatoresch. Mas ouni Accent ass e seelent literarescht Wuert fir „awer“ — am Alldag benotzt ee bal ni dat Wuert.",
+   "Den Accent ass obligatoresch. Mas ouni Accent ass e seelent literarescht Wuert fir „awer“ — am Alldag benotzt een dat Wuert bal ni.",
    "¿Algo más? — Nach eppes? Nada más — näischt méi; más o menos — méi oder manner, ongeféier."
   ],
   "examples": [
@@ -3222,7 +3225,7 @@
    },
    {
     "es": "Habla más despacio, por favor.",
-    "lv": "Schwätz méi lues, wann ech gelift."
+    "lv": "Schwätz méi lues, wannechgelift."
    },
    {
     "es": "—¿Qué tal? —Más o menos.",
@@ -3661,7 +3664,7 @@
    },
    {
     "es": "Un café con leche, por favor.",
-    "lv": "E Kaffi mat Mëllech, wann ech gelift."
+    "lv": "E Kaffi mat Mëllech, wannechgelift."
    },
    {
     "es": "¿Quieres venir conmigo?",
@@ -3874,7 +3877,7 @@
   ],
   "explanation": [
    "Haaptiddi: llevarse heescht mathuelen, fir sech huelen: Me llevo el paraguas. Am Buttek heescht me lo llevo „ech huelen dat“.",
-   "Llevar ouni Reflexivpronome se heescht droen, dohinner droen, een dohinner bréngen, undinn hunn oder eppes bei sech hunn: Llevo a los niños al colegio. ¿Llevas dinero?",
+   "Llevar ouni de Reflexivpronome se heescht droen, dohinner droen, een dohinner bréngen, unhunn oder eppes bei sech hunn: Llevo a los niños al colegio. ¿Llevas dinero?",
    "Llevarse bien con alguien — sech gutt mat engem verstoen."
   ],
   "examples": [
@@ -3908,7 +3911,7 @@
    {
     "word": "traer",
     "meaning": "matbréngen",
-    "example": "Trae pan, por favor. – Bréng Brout mat, wann ech gelift."
+    "example": "Trae pan, por favor. – Bréng Brout mat, wannechgelift."
    },
    {
     "word": "coger",
@@ -3921,7 +3924,7 @@
    "Am Café: para llevar — fir matzehuelen."
   ],
   "important": [
-   "Ouni Reflexivpronome se ännert d'Bedeitung: Llevo el paraguas (ech hunn de Präbbeli bei mir) / Me llevo el paraguas (ech huelen de Präbbeli mat).",
+   "Ouni de Reflexivpronome se ännert d'Bedeitung: Llevo el paraguas (ech hunn de Präbbeli bei mir) / Me llevo el paraguas (ech huelen de Präbbeli mat).",
    "Llevarse kann och stielen heeschen: Se llevaron mi bici."
   ],
   "sectionAccents": {
@@ -4320,8 +4323,8 @@
    "comer"
   ],
   "explanation": [
-   "Haaptiddi: el almuerzo heescht Mëttegiessen. A Spuenien seet een am Alldag éischter la comida fir d'Mëttegiessen a comer fir mëttes iessen.",
-   "A verschiddene Géigende vu Spuenien ass almuerzo och eng Tëschemoolzecht am Laf vum Moien (géint 10–11 Auer). Almorzar (o → ue) — mëttes iessen: almuerzo, almuerzas.",
+   "Haaptiddi: el almuerzo heescht Mëttegiessen. A Spuenie seet een am Alldag éischter la comida fir d'Mëttegiessen a comer fir mëttes iessen.",
+   "A verschiddene Géigende vu Spuenien ass almuerzo och eng kleng Moolzecht am Laf vum Moien (géint 10–11 Auer). Almorzar (o → ue) — mëttes iessen: almuerzo, almuerzas.",
    "D'Moolzechte vum Dag a Spuenien: el desayuno (Moiesiessen), la comida / el almuerzo (Mëttegiessen, géint 14 Auer), la cena (Owesiessen, géint 21 Auer)."
   ],
   "examples": [
@@ -4339,7 +4342,7 @@
    },
    {
     "es": "Después de comer, descanso un poco.",
-    "lv": "Nom Mëttegiesse raschten ech mech e bëssen aus."
+    "lv": "Nom Mëttegiesse rouen ech mech e bëssen aus."
    },
    {
     "es": "La cena es a las nueve.",
@@ -4762,9 +4765,6 @@
      "blue": [
       "gustar",
       "querer"
-     ],
-     "purple": [
-      "Gefalen"
      ]
     }
    ]
@@ -5467,7 +5467,7 @@
    },
    {
     "es": "¿Estás cansado? Descansa un poco.",
-    "lv": "Bass du midd? Rascht dech e bëssen aus."
+    "lv": "Bass du midd? Rou dech e bëssen aus."
    },
    {
     "es": "Los niños están cansados.",
@@ -5485,8 +5485,8 @@
   "comparison": [
    {
     "word": "descansar",
-    "meaning": "sech ausraschten",
-    "example": "Necesito descansar. – Ech muss mech ausraschten."
+    "meaning": "sech ausrouen",
+    "example": "Necesito descansar. – Ech muss mech ausrouen."
    },
    {
     "word": "tener sueño",
@@ -5609,7 +5609,7 @@
      },
      "meaning": {
       "purple": [
-       "sech ausraschten"
+       "sech ausrouen"
       ]
      }
     },
@@ -5891,8 +5891,7 @@
       "tener que"
      ],
      "purple": [
-      "net mussen",
-      "net däerfen"
+      "net mussen"
      ]
     }
    ]
@@ -5914,7 +5913,7 @@
   "explanation": [
    "Haaptiddi: fir d'Richtung „op“ benotzt een op Spuenesch d'Präpositioun a: Voy a Madrid. „No“ (zäitlech) ass después de: después de la cena.",
    "Präpositioun a + Artikel el = al: Voy al centro. Después de + el = después del.",
-   "Después de + Infinitiv: Después de comer, descanso (nom Iesse raschten ech mech aus)."
+   "Después de + Infinitiv: Después de comer, descanso (nom Iesse rouen ech mech aus)."
   ],
   "examples": [
    {
@@ -6148,7 +6147,7 @@
    },
    {
     "es": "Un zumo de naranja natural, por favor.",
-    "lv": "E frësch gepressten Orangëjus, wann ech gelift."
+    "lv": "E frësch gepressten Orangëjus, wannechgelift."
    },
    {
     "es": "Es un producto cien por cien natural.",
@@ -6357,7 +6356,7 @@
    "toma"
   ],
   "explanation": [
-   "Haaptiddi: coger heescht huelen: Coge las llaves. A Spuenien gëtt et ganz dacks benotzt, och beim Transport: coger el autobús.",
+   "Haaptiddi: coger heescht huelen: Coge las llaves. A Spuenie gëtt et ganz dacks benotzt, och beim Transport: coger el autobús.",
    "Virun a an o gëtt de Buschtaf g zu j: yo cojo, subjuntivo que coja. Soss ass d'Verb reegelméisseg: coges, coge, cogí.",
    "A villen Deeler vu Latäinamerika ass coger e ruppegt Wuert; do seet een tomar oder agarrar. A Spuenien ass et neutral."
   ],
@@ -6372,7 +6371,7 @@
    },
    {
     "es": "¿Puedes coger el teléfono?",
-    "lv": "Kann s du den Telefon ophiewen?"
+    "lv": "Kanns du den Telefon ophiewen?"
    },
    {
     "es": "Toma, es para ti.",
@@ -6406,7 +6405,7 @@
   ],
   "important": [
    "Schreif net cogo; richteg ass: cojo.",
-   "Ausserhalb vu Spuenien benotz besser tomar."
+   "Ausserhalb vu Spuenie benotz besser tomar."
   ],
   "sectionAccents": {
    "explanation": [
@@ -6779,7 +6778,6 @@
       "nuevo"
      ],
      "purple": [
-      "jonk",
       "nei dobäikënnt"
      ]
     },
@@ -6845,7 +6843,7 @@
    {
     "word": "otro",
     "meaning": "nach een; en aneren",
-    "example": "Otra cerveza, por favor. – Nach e Béier, wann ech gelift."
+    "example": "Otra cerveza, por favor. – Nach e Béier, wannechgelift."
    }
   ],
   "tip": [
@@ -6887,10 +6885,6 @@
      "blue": [
       "todavía",
       "otro"
-     ],
-     "purple": [
-      "Nach een",
-      "nach méi"
      ]
     }
    ],
@@ -7063,7 +7057,7 @@
    },
    {
     "es": "Un café solo, por favor.",
-    "lv": "E schwaarze Kaffi, wann ech gelift."
+    "lv": "E schwaarze Kaffi, wannechgelift."
    }
   ],
   "comparison": [
@@ -7935,7 +7929,7 @@
    },
    {
     "word": "probarse",
-    "meaning": "unzeprobéieren",
+    "meaning": "uprobéieren",
     "example": "¿Puedo probármelo? – Däerf ech et uprobéieren?"
    },
    {
@@ -8064,7 +8058,7 @@
      },
      "meaning": {
       "purple": [
-       "unzeprobéieren"
+       "uprobéieren"
       ]
      }
     },
@@ -9441,7 +9435,7 @@
   "explanation": [
    "Haaptiddi: el arroz heescht Räis. Op Spuenesch steet d'Wuert am Singular, genee wéi op Lëtzebuergesch.",
    "De Plural arroces bezeechent Räiszorten oder Platen aus Räis (z → c virum e).",
-   "A Spuenien gëtt et vill Platen aus Räis: la paella, el arroz negro, el arroz con leche (Räis mat Mëllech)."
+   "A Spuenie gëtt et vill Platen aus Räis: la paella, el arroz negro, el arroz con leche (Räis mat Mëllech)."
   ],
   "examples": [
    {
@@ -10386,7 +10380,7 @@
    },
    {
     "es": "Ojalá nieve en Navidad.",
-    "lv": "Hoffentlech schneit et Chrëschtdag."
+    "lv": "Hoffentlech schneit et op Chrëschtdag."
    }
   ],
   "comparison": [
@@ -10398,7 +10392,7 @@
    {
     "word": "helar",
     "meaning": "fréieren",
-    "example": "Esta noche va a helar. – Haut den Owend wäert et fréieren."
+    "example": "Esta noche va a helar. – Dës Nuecht wäert et fréieren."
    },
    {
     "word": "la nieve",
@@ -10858,7 +10852,7 @@
    {
     "word": "firmar",
     "meaning": "ënnerschreiwen",
-    "example": "Firme aquí, por favor. – Ënnerschreift hei, wann ech gelift."
+    "example": "Firme aquí, por favor. – Ënnerschreift hei, wannechgelift."
    }
   ],
   "tip": [
@@ -11038,7 +11032,7 @@
   "examples": [
    {
     "es": "¿Sabes nadar?",
-    "lv": "Kann s du schwammen?"
+    "lv": "Kanns du schwammen?"
    },
    {
     "es": "Nado dos veces por semana.",

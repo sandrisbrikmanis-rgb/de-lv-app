@@ -1622,9 +1622,6 @@
      "blue": [
       "gratis",
       "Grato"
-     ],
-     "purple": [
-      "ouni ze bezuelen"
      ]
     },
     {
@@ -1642,7 +1639,7 @@
   "de": "sich erkundigen",
   "es": "informarse",
   "type": "REFL",
-  "translation": "sech erkënnegen",
+  "translation": "sech renseignéieren",
   "forms": [
    "informarse",
    "se informó",
@@ -1653,18 +1650,18 @@
    "informar"
   ],
   "explanation": [
-   "Haaptiddi: informarse heescht sech erkënnegen, Informatioune sammelen. Fir ze soen, iwwer wat, benotzt een d'Präpositioun de oder sobre: Se informó sobre los plazos.",
+   "Haaptiddi: informarse heescht sech renseignéieren, Informatioune sammelen. Fir ze soen, iwwer wat, benotzt een d'Präpositioun de oder sobre: Se informó sobre los plazos.",
    "D'Verb ass reegelméisseg. Ouni de Pronome se heescht informar, aner Leit z'informéieren.",
    "No engem (senger Gesondheet) froen — preguntar por: Me preguntó por ti. Gewuer ginn — enterarse de; erausfannen — averiguar."
   ],
   "examples": [
    {
     "es": "Infórmese en recepción.",
-    "lv": "Erkënnegt Iech an der Receptioun."
+    "lv": "Renseignéiert Iech an der Receptioun."
    },
    {
     "es": "Se informó sobre los horarios antes de viajar.",
-    "lv": "Virun der Rees huet hie sech no den Horairen erkënnegt."
+    "lv": "Virun der Rees huet hie sech iwwer den Horaire renseignéiert."
    },
    {
     "es": "Tu madre me preguntó por ti.",
@@ -1672,7 +1669,7 @@
    },
    {
     "es": "Me enteré de la noticia por la radio.",
-    "lv": "Ech hunn d'Nouvelle iwwer de Radio gewuer kritt."
+    "lv": "Ech sinn d'Nouvelle iwwer de Radio gewuer ginn."
    },
    {
     "es": "Voy a averiguar cuánto cuesta.",
@@ -1688,7 +1685,7 @@
    {
     "word": "enterarse de",
     "meaning": "gewuer ginn",
-    "example": "¿Te has enterado? – Hues du et gewuer kritt?"
+    "example": "¿Te has enterado? – Bass du et gewuer ginn?"
    },
    {
     "word": "averiguar",
@@ -1712,7 +1709,7 @@
       "informarse"
      ],
      "purple": [
-      "sech erkënnegen",
+      "sech renseignéieren",
       "Informatioune sammelen"
      ]
     },
@@ -1746,7 +1743,7 @@
      },
      "lv": {
       "purple": [
-       "Erkënnegt Iech"
+       "Renseignéiert Iech"
       ]
      }
     },
@@ -1758,7 +1755,7 @@
      },
      "lv": {
       "purple": [
-       "erkënnegt"
+       "renseignéiert"
       ]
      }
     },
@@ -1782,7 +1779,7 @@
      },
      "lv": {
       "purple": [
-       "gewuer kritt"
+       "gewuer ginn"
       ]
      }
     },
@@ -2821,7 +2818,7 @@
    },
    {
     "es": "Hoy estoy muerta de cansancio.",
-    "lv": "Haut sinn ech midd wéi den Doud."
+    "lv": "Haut sinn ech doudmidd."
    },
    {
     "es": "Los corredores llegaron exhaustos.",
@@ -2924,7 +2921,7 @@
      },
      "lv": {
       "purple": [
-       "midd wéi den Doud"
+       "doudmidd"
       ]
      }
     },
@@ -3276,7 +3273,7 @@
    },
    {
     "es": "Lo sustituyó en el último minuto.",
-    "lv": "Hien huet hien an der leschter Minutt ersat."
+    "lv": "Hien huet en an der leschter Minutt ersat."
    },
    {
     "es": "Hay que reemplazar la batería.",
@@ -3284,7 +3281,7 @@
    },
    {
     "es": "Cámbialo por uno más grande.",
-    "lv": "Wiessel dat géint eppes Méi Grousses aus."
+    "lv": "Wiessel dat géint eppes méi Grousses aus."
    }
   ],
   "comparison": [
@@ -3310,7 +3307,7 @@
   ],
   "important": [
    "Mat y: sustituye, net sustitue.",
-   "A Spuenien schreift ee sustituir (méi seele substituir)."
+   "A Spuenie schreift ee sustituir (méi seele substituir)."
   ],
   "sectionAccents": {
    "explanation": [
@@ -3487,13 +3484,13 @@
   ],
   "explanation": [
    "Haaptiddi: ahogarse heescht erdrénken an och sech verschlécken oder erstécken: Casi se ahogó en el río. Me ahogo con tanto calor.",
-   "D'Verb ass reegelméisseg, awer g gëtt virum Buschtaf e zu gu: me ahogué, que se ahogue. Ouni de Pronome se heescht ahogar, een z'erdrénken oder ze erwiergen.",
+   "D'Verb ass reegelméisseg, awer g gëtt virum Buschtaf e zu gu: me ahogué, que se ahogue. Ouni de Pronome se heescht ahogar, een z'erdränken oder ze erwiergen.",
    "De Rettungsschwëmmer op der Plage — el socorrista. Erstécken (ouni Loft) — asfixiarse."
   ],
   "examples": [
    {
     "es": "Un niño casi se ahoga en la piscina.",
-    "lv": "E Kand erdrénkt bal am Baseng."
+    "lv": "E Kand ass bal am Baseng erdronk."
    },
    {
     "es": "El socorrista lo sacó del agua.",
@@ -3556,7 +3553,7 @@
       "ahogar"
      ],
      "purple": [
-      "z'erdrénken",
+      "z'erdränken",
       "erwiergen"
      ]
     },
@@ -3581,7 +3578,7 @@
      },
      "lv": {
       "purple": [
-       "erdrénkt"
+       "erdronk"
       ]
      }
     },
@@ -3737,7 +3734,7 @@
    },
    {
     "es": "Por vuestra culpa hemos perdido el autobús.",
-    "lv": "Wéinst iech hu mir de Bus verpasst."
+    "lv": "Duerch är Schold hu mir de Bus verpasst."
    },
    {
     "es": "Muchas gracias por todo, de verdad.",
@@ -3839,7 +3836,7 @@
      },
      "lv": {
       "purple": [
-       "Wéinst iech"
+       "Duerch är Schold"
       ]
      }
     },
@@ -4207,7 +4204,7 @@
   ],
   "important": [
    "Beim Iesse benotzt een estar: está soso.",
-   "Bei Persounen heescht salado a Spuenien „witzeg, sympathesch“."
+   "Bei Persounen heescht salado a Spuenie „witzeg, sympathesch“."
   ],
   "sectionAccents": {
    "explanation": [
@@ -6296,7 +6293,7 @@
    {
     "word": "encender",
     "meaning": "umaachen; ufeieren",
-    "example": "Enciende el fuego. – Feier d'Feier un."
+    "example": "Enciende el fuego. – Maach d'Feier un."
    }
   ],
   "tip": [
@@ -6737,7 +6734,7 @@
   "explanation": [
    "Haaptiddi: huir heescht flüchten (virun enger Gefor, viru Leit, déi ee verfollegen): Huyeron de la guerra. Fir ze soen, viru wat, benotzt een d'Präpositioun de.",
    "Konjugatioun mat y: huyo, huyes, huye, huimos, huis, huyen; am indefinido huyó, huyeron; am gerundio huyendo; am subjuntivo que huya. Flucht — la huida.",
-   "Am Alldag — fortlafen: salir corriendo; entlafen — escaparse."
+   "Am Alldag — fortlafen: salir corriendo; entwëschen — escaparse."
   ],
   "examples": [
    {
@@ -6764,8 +6761,8 @@
   "comparison": [
    {
     "word": "escaparse",
-    "meaning": "entlafen",
-    "example": "El perro se escapó. – Den Hond ass entlaf."
+    "meaning": "entwëschen",
+    "example": "El perro se escapó. – Den Hond ass entwëscht."
    },
    {
     "word": "salir corriendo",
@@ -6817,7 +6814,7 @@
      ],
      "purple": [
       "fortlafen",
-      "entlafen"
+      "entwëschen"
      ]
     }
    ],
@@ -6892,7 +6889,7 @@
      },
      "meaning": {
       "purple": [
-       "entlafen"
+       "entwëschen"
       ]
      }
     },
@@ -7681,7 +7678,7 @@
    },
    {
     "es": "Hay que fomentar el uso de la bici.",
-    "lv": "Et soll een d'Vëlosfuere fërderen."
+    "lv": "Et muss een d'Vëlosfuere fërderen."
    },
    {
     "es": "Sus padres siempre lo apoyaron.",
@@ -9114,7 +9111,7 @@
    {
     "word": "la zona",
     "meaning": "Zon; Géigend",
-    "example": "Zona azul. – Zon mat bezuelte Parkplazen."
+    "example": "Zona azul. – Zon mat Parkplazen, déi ee bezuele muss."
    },
    {
     "word": "la provincia",
@@ -9338,7 +9335,7 @@
    },
    {
     "es": "Rellena los huecos con la palabra correcta.",
-    "lv": "Fëll d'Lücken mam richtege Wuert aus."
+    "lv": "Fëll d'Lücke mam richtege Wuert aus."
    },
    {
     "es": "La botella está llena.",
@@ -9367,7 +9364,7 @@
    "Fëllung — el relleno."
   ],
   "important": [
-   "E gefëllte Plat — relleno; e vollt Behälter — lleno.",
+   "E gefëllte Plat — relleno; e volle Behälter — lleno.",
    "Pass d'Form un d'Substantiv un: una tortilla rellena."
   ],
   "sectionAccents": {
@@ -9536,7 +9533,7 @@
      ],
      "purple": [
       "gefëllte",
-      "vollt"
+      "volle"
      ]
     },
     {

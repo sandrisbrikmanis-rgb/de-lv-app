@@ -244,8 +244,8 @@
   ],
   "explanation": [
    "Haaptiddi: fir Apparater oder Kabele mateneen ze verbannen, benotzt ee conectar, fir Plazen oder Saachen ze verbannen unir: Conecta el ordenador a la tele. Eng Wonn verbannen heescht vendar: Le vendaron la mano.",
-   "Béid Verbe si reegelméisseg. Eng Bandage heescht la venda; eng Verbindung (Internet) heescht la conexión.",
-   "Um Telefon verbënnt ee mat engem mat pasar con: Le paso con el director."
+   "Béid Verbe si reegelméisseg. E Bandage heescht la venda; eng Verbindung (Internet) heescht la conexión.",
+   "Fir een um Telefon mat engem ze verbannen, benotzt ee pasar con: Le paso con el director."
   ],
   "examples": [
    {
@@ -262,7 +262,7 @@
    },
    {
     "es": "Este puente une las dos orillas.",
-    "lv": "Dës Bréck verbënnt déi zwou Uferen."
+    "lv": "Dës Bréck verbënnt déi zwee Uferen."
    },
    {
     "es": "Le paso con el señor García.",
@@ -278,7 +278,7 @@
    {
     "word": "la venda",
     "meaning": "Bandage",
-    "example": "Ponle una venda. – Maach him eng Bandage drop."
+    "example": "Ponle una venda. – Maach him e Bandage drop."
    },
    {
     "word": "enchufar",
@@ -496,7 +496,7 @@
    {
     "word": "prohibir",
     "meaning": "verbidden",
-    "example": "Prohíben la entrada. – Et ass verbueden, eran ze goen."
+    "example": "Prohíben la entrada. – Et ass verbueden, eranzegoen."
    }
   ],
   "tip": [
@@ -712,7 +712,7 @@
    {
     "word": "rogar",
     "meaning": "bieden (formell)",
-    "example": "Le ruego que espere. – Waart, wann ech gelift."
+    "example": "Le ruego que espere. – Waart, wannechgelift."
    },
    {
     "word": "reclamar",
@@ -1142,7 +1142,7 @@
    },
    {
     "es": "Espero que el dolor desaparezca pronto.",
-    "lv": "Ech hoffen, datt d'Wéi geschwënn verschwënnt."
+    "lv": "Ech hoffen, datt de Wéi geschwënn verschwënnt."
    }
   ],
   "comparison": [
@@ -2474,7 +2474,7 @@
    {
     "word": "el carro",
     "meaning": "Won; Weenchen; Auto (a Latäinamerika)",
-    "example": "Empuja el carro. – Dréck d'Weenche weider."
+    "example": "Empuja el carro. – Dréck de Weenche weider."
    },
    {
     "word": "el tren",
@@ -3462,6 +3462,7 @@
      },
      "lv": {
       "purple": [
+       "erwäche",
        "Wecker"
       ]
      }
@@ -4014,7 +4015,7 @@
    },
    {
     "es": "El salón es muy amplio.",
-    "lv": "D'Wunnzëmmer ass ganz grouss."
+    "lv": "De Living ass ganz grouss."
    },
    {
     "es": "Estos pantalones me quedan anchos.",
@@ -4454,7 +4455,7 @@
   "examples": [
    {
     "es": "¿Puede repetir, por favor?",
-    "lv": "Kënnt Dir dat widderhuelen, wann ech gelift?"
+    "lv": "Kënnt Dir dat widderhuelen, wannechgelift?"
    },
    {
     "es": "Repite después de mí.",
@@ -4491,7 +4492,7 @@
    }
   ],
   "tip": [
-   "Widderhuelt dat, wann ech gelift — ¿Puede repetir, por favor?",
+   "Widderhuelt dat, wannechgelift — ¿Puede repetir, por favor?",
    "De Léierstoff widderhuelen — repasar."
   ],
   "important": [
@@ -4683,7 +4684,7 @@
    },
    {
     "es": "Pesa las manzanas, por favor.",
-    "lv": "Wei d'Äppel, wann ech gelift."
+    "lv": "Wei d'Äppel, wannechgelift."
    },
    {
     "es": "Súbete a la báscula.",
@@ -4913,7 +4914,7 @@
    },
    {
     "es": "Corre las cortinas, por favor.",
-    "lv": "Zéi d'Riddoen zou, wann ech gelift."
+    "lv": "Zéi d'Riddoen zou, wannechgelift."
    }
   ],
   "comparison": [
@@ -5334,7 +5335,7 @@
   ],
   "explanation": [
    "Haaptiddi: u Gewiicht zouhuelen heescht op Spuenesch ganar peso oder engordar: He ganado tres kilos. Ofhuelen heescht perder peso oder adelgazar.",
-   "Engordar an adelgazar si reegelméisseg; an der Schreifweis gëtt bei adelgazar → adelgacé de z zu c virun e.",
+   "Engordar an adelgazar si reegelméisseg; an der Schreifweis gëtt bei adelgazar → adelgacé den z zu c virun e.",
    "Wann d'Zuel oder de Präis eropgeet, benotzt een aumentar: Ha aumentado el número de turistas."
   ],
   "examples": [
@@ -5799,7 +5800,7 @@
    },
    {
     "es": "Vuelve pronto, por favor.",
-    "lv": "Komm geschwënn zeréck, wann ech gelift."
+    "lv": "Komm geschwënn zeréck, wannechgelift."
    },
    {
     "es": "Cuando vuelvas, llámame.",
@@ -6059,7 +6060,8 @@
       "Actualmente"
      ],
      "purple": [
-      "de Moment"
+      "de Moment",
+      "hautdesdaags"
      ]
     },
     {
@@ -6693,7 +6695,7 @@
    },
    {
     "es": "Otro café, por favor.",
-    "lv": "Nach e Kaffi, wann ech gelift."
+    "lv": "Nach e Kaffi, wannechgelift."
    }
   ],
   "comparison": [
@@ -8085,7 +8087,8 @@
       "Salir"
      ],
      "purple": [
-      "erausgoen"
+      "erausgoen",
+      "ausgoen"
      ]
     },
     {
@@ -8834,8 +8837,7 @@
      },
      "meaning": {
       "purple": [
-       "hoffen",
-       "datt"
+       "hoffen"
       ]
      }
     },
@@ -9408,7 +9410,8 @@
       "puedas"
      ],
      "purple": [
-      "bedaueren"
+      "bedaueren",
+      "leed doen"
      ]
     },
     {
@@ -9615,7 +9618,7 @@
    {
     "word": "los fines de semana",
     "meaning": "um Weekend",
-    "example": "Los fines de semana descanso. – Um Weekend raschten ech mech aus."
+    "example": "Los fines de semana descanso. – Um Weekend rouen ech mech aus."
    }
   ],
   "tip": [
@@ -10031,7 +10034,7 @@
   "explanation": [
    "Haaptiddi: mostrar heescht weisen: Muéstrame tus fotos.",
    "Den o gëtt zu ue: muestro, muestras, muestra, mostramos, mostráis, muestran; subjuntivo que muestre.",
-   "Am Alldag seet een a Spuenien méi dacks enseñar: Te enseño mi casa. Mat dem Fanger op eppes weisen heescht señalar. Eng Prouf heescht la muestra."
+   "Am Alldag seet een a Spuenie méi dacks enseñar: Te enseño mi casa. Mat dem Fanger op eppes weisen heescht señalar. En Echantillon heescht la muestra."
   ],
   "examples": [
    {
@@ -10068,8 +10071,8 @@
    },
    {
     "word": "la muestra",
-    "meaning": "Prouf; Ausstellung",
-    "example": "Es una muestra gratis. – Dat ass eng gratis Prouf."
+    "meaning": "Echantillon; Ausstellung",
+    "example": "Es una muestra gratis. – Dat ass e gratis Echantillon."
    }
   ],
   "tip": [
@@ -10203,7 +10206,7 @@
      },
      "meaning": {
       "purple": [
-       "Prouf",
+       "Echantillon",
        "Ausstellung"
       ]
      }
@@ -10917,7 +10920,7 @@
    },
    {
     "es": "Indique su dirección, por favor.",
-    "lv": "Gitt Är Adress un, wann ech gelift."
+    "lv": "Gitt Är Adress un, wannechgelift."
    },
    {
     "es": "La flecha indica la salida.",

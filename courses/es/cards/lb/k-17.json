@@ -32,11 +32,11 @@
    },
    {
     "es": "En verano cuido las plantas de mi vecina.",
-    "lv": "Am Summer fleegen ech meng Nopesch hir Planzen."
+    "lv": "Am Summer fleegen ech menger Nopesch hir Planzen."
    },
    {
     "es": "Cuídate y descansa.",
-    "lv": "Pass gutt op dech op a rascht dech aus."
+    "lv": "Pass gutt op dech op a rou dech aus."
    },
    {
     "es": "¡Cuidado, el suelo está mojado!",
@@ -237,7 +237,7 @@
   "de": "Kunde",
   "es": "el/la cliente",
   "type": "DE",
-  "translation": "Client; Clientin",
+  "translation": "Client; Cliente",
   "forms": [
    "cliente",
    "clientes",
@@ -248,7 +248,7 @@
    "paciente"
   ],
   "explanation": [
-   "Haaptiddi: el cliente, la cliente heescht Client, Clientin (an engem Buttek, enger Bank, enger Firma). Fir eng Fra seet een och la clienta — béid Forme si richteg.",
+   "Haaptiddi: el cliente, la cliente heescht Client, „Cliente“ (an engem Buttek, enger Bank, enger Firma). Fir eng Fra seet een och la clienta — béid Forme si richteg.",
    "Am Plural heescht et los clientes. E Stammclient — cliente habitual. De Clientsservice — atención al cliente.",
    "En Hotelgaascht — el huésped; dem Dokter säi Patient — el paciente."
   ],
@@ -259,7 +259,7 @@
    },
    {
     "es": "Es una clienta habitual de la tienda.",
-    "lv": "Si ass Stammclientin an dësem Buttek."
+    "lv": "Si ass Stammcliente an dësem Buttek."
    },
    {
     "es": "Llama al servicio de atención al cliente.",
@@ -278,7 +278,7 @@
    {
     "word": "el huésped",
     "meaning": "Gaascht (am Hotel)",
-    "example": "Los huéspedes desayunan a las ocho. – D'Gäscht iessen um aacht Auer Kaffi."
+    "example": "Los huéspedes desayunan a las ocho. – Fir d'Gäscht gëtt et um aacht Auer Moiesiessen."
    },
    {
     "word": "el paciente",
@@ -308,7 +308,7 @@
      ],
      "purple": [
       "Client",
-      "Clientin"
+      "„Cliente“"
      ]
     },
     {
@@ -357,7 +357,7 @@
      },
      "lv": {
       "purple": [
-       "Stammclientin"
+       "Stammcliente"
       ]
      }
     },
@@ -785,8 +785,7 @@
       "dimitir"
      ],
      "purple": [
-      "demissionéieren",
-      "fräiwëlleg"
+      "demissionéieren"
      ]
     },
     {
@@ -1002,7 +1001,7 @@
    },
    {
     "word": "enganchar",
-    "meaning": "unhänken; anhaken",
+    "meaning": "unhänken; akrämpen",
     "example": "Engancha el remolque. – Hänk den Unhänger un."
    }
   ],
@@ -1147,7 +1146,7 @@
      "meaning": {
       "purple": [
        "unhänken",
-       "anhaken"
+       "akrämpen"
       ]
      }
     }
@@ -1429,9 +1428,6 @@
     {
      "blue": [
       "curso"
-     ],
-     "purple": [
-      "Change"
      ]
     }
    ]
@@ -1464,7 +1460,7 @@
    },
    {
     "es": "Por favor, hable con brevedad.",
-    "lv": "Schwätzt kuerz, wann ech gelift."
+    "lv": "Schwätzt kuerz, wannechgelift."
    },
    {
     "es": "El tren saldrá en breve.",
@@ -2152,7 +2148,7 @@
   "de": "Hörer",
   "es": "el/la oyente",
   "type": "DE",
-  "translation": "Nolauschterer; Nolauschtererin",
+  "translation": "Nolauschterer; Nolauschterin",
   "forms": [
    "oyente",
    "oyentes",
@@ -2163,7 +2159,7 @@
    "audiencia"
   ],
   "explanation": [
-   "Haaptiddi: el oyente, la oyente heescht Nolauschterer, Nolauschtererin, virun allem am Radio: Muchos oyentes llamaron al programa. Eng Form fir béid Genren.",
+   "Haaptiddi: el oyente, la oyente heescht Nolauschterer, Nolauschterin, virun allem am Radio: Muchos oyentes llamaron al programa. Eng Form fir béid Genren.",
    "Am Plural heescht et los oyentes. E fräien Nolauschterer op der Uni — alumno oyente. D'Wuert kënnt vum Verb oír (héieren).",
    "Den Hörer vum Telefon — el auricular. All d'Nolauschterer oder d'Spectateuren zesummen — el público, la audiencia."
   ],
@@ -2174,15 +2170,15 @@
    },
    {
     "es": "Una oyente ha llamado para dar su opinión.",
-    "lv": "Eng Nolauschtererin huet ugeruff, fir hir Meenung ze soen."
+    "lv": "Eng Nolauschterin huet ugeruff, fir hir Meenung ze soen."
    },
    {
     "es": "Asisto a las clases como oyente.",
-    "lv": "Ech besichen d'Virliisungen als fräien Nolauschterer."
+    "lv": "Ech besichen d'Virliesungen als fräien Nolauschterer."
    },
    {
     "es": "Descolgó el auricular y marcó el número.",
-    "lv": "Hien huet den Hörer ofgehuewen an d'Nummer gewielt."
+    "lv": "Hien huet den Hörer opgehuewen an d'Nummer gewielt."
    },
    {
     "es": "El público aplaudió al final.",
@@ -2223,7 +2219,7 @@
      ],
      "purple": [
       "Nolauschterer",
-      "Nolauschtererin"
+      "Nolauschterin"
      ]
     },
     {
@@ -2274,7 +2270,7 @@
      },
      "lv": {
       "purple": [
-       "Nolauschtererin"
+       "Nolauschterin"
       ]
      }
     },
@@ -2890,7 +2886,7 @@
    "gastos de envío"
   ],
   "explanation": [
-   "Haaptiddi: los costes heescht Käschten: Los costes de producción han subido. A Spuenien seet ee coste, a Latäinamerika costo.",
+   "Haaptiddi: los costes heescht Käschten: Los costes de producción han subido. A Spuenie seet ee coste, a Latäinamerika costo.",
    "Am Singular heescht el coste d'Gesamtkäschte fir eppes: el coste de la vida (Liewenskäschten). Kaschten — costar (o gëtt zu ue): ¿Cuánto cuesta?",
    "De Präis am Buttek — el precio; d'Ausgaben — los gastos: gastos de envío (Versandkäschten)."
   ],
@@ -2938,7 +2934,7 @@
    "Versandkäschten — gastos de envío."
   ],
   "important": [
-   "A Spuenien coste, a Latäinamerika costo — béid si richteg.",
+   "A Spuenie coste, a Latäinamerika costo — béid si richteg.",
    "Costar ass onreegelméisseg: cuesta, cuestan."
   ],
   "sectionAccents": {
@@ -3398,7 +3394,7 @@
    },
    {
     "es": "Habla más alto, por favor.",
-    "lv": "Schwätz méi haart, wann ech gelift."
+    "lv": "Schwätz méi haart, wannechgelift."
    }
   ],
   "comparison": [
@@ -4106,7 +4102,7 @@
   ],
   "explanation": [
    "Haaptiddi: dejarse algo (en un lugar) heescht, ouni Absicht eppes iergendwou leien ze loossen oder ze vergiessen: Me he dejado las llaves en casa.",
-   "Mam Pronome se: me dejé, te dejaste, se dejó. Dat selwecht mat olvidarse: Se me olvidaron las llaves. Ouni de Pronome se heescht dejar, eppes bewosst leien ze loossen: Dejé las llaves en la mesa.",
+   "Mam Pronome se: me dejé, te dejaste, se dejó. Dat selwecht dréckt een och mat olvidarse aus: Se me olvidaron las llaves. Ouni de Pronome se heescht dejar, eppes bewosst leien ze loossen: Dejé las llaves en la mesa.",
    "Dejarse + Infinitiv heescht, eppes mat sech geschéien ze loossen: dejarse llevar, dejarse ayudar. Sech e Baart wuesse loossen — dejarse barba."
   ],
   "examples": [
@@ -4585,7 +4581,7 @@
    "boleto"
   ],
   "explanation": [
-   "Haaptiddi: e Lotterieslous heescht op Spuenesch el billete de lotería; a Spuenien keeft een dacks el décimo (en Zéngtel vum Lous). D'Schicksal — la suerte oder el destino.",
+   "Haaptiddi: e Lotterieslous heescht op Spuenesch el billete de lotería; a Spuenie keeft een dacks el décimo (en Zéngtel vum Lous). D'Schicksal — la suerte oder el destino.",
    "La suerte heescht och Gléck: ¡Buena suerte! Lousen — echar a suertes. Wann d'Lous op dech fält, benotzt een tocar: Me tocó a mí.",
    "An der Lotterie gewannen — tocar la lotería. El billete ouni Zousaz ass e Billjee oder e Geldschäin."
   ],
@@ -5082,7 +5078,7 @@
   "explanation": [
    "Haaptiddi: soltar heescht lassloossen (eppes, wat een an den Hänn hält oder wat ugebonnen ass): ¡Suelta la cuerda! De Géigendeel ass agarrar, sujetar.",
    "Am presente gëtt o zu ue: suelto, sueltas, suelta, soltamos, soltáis, sueltan; am subjuntivo: que suelte. De participio ass reegelméisseg — soltado: Han soltado al preso.",
-   "Am iwwerdroene Sënn — op eemol eppes erausloossen: soltar una carcajada (haart lasslaachen), soltar un taco (fluchen). Mam Pronome se heescht et, unzefänken, eppes selwer ze maachen: se soltó a andar."
+   "Am iwwerdroene Sënn — op eemol eppes erausloossen: soltar una carcajada (ufänken, haart ze laachen), soltar un taco (fluchen). Mam Pronome se heescht et, unzefänken, eppes selwer ze maachen: se soltó a andar."
   ],
   "examples": [
    {
@@ -5095,11 +5091,11 @@
    },
    {
     "es": "Han soltado a los rehenes.",
-    "lv": "Si hunn d'Giselen fräigelooss."
+    "lv": "Si hunn d'Geiselen fräigelooss."
    },
    {
     "es": "Soltó una carcajada.",
-    "lv": "Hien huet haart lassgelaacht."
+    "lv": "Hien huet ugefaangen, haart ze laachen."
    },
    {
     "es": "El niño ya se ha soltado a andar.",
@@ -5125,7 +5121,7 @@
   ],
   "tip": [
    "Looss net lass! — ¡No sueltes!",
-   "Haart lasslaachen — soltar una carcajada."
+   "Ufänken, haart ze laachen — soltar una carcajada."
   ],
   "important": [
    "De participio ass soltado; suelto ass en Adjektiv.",
@@ -5158,7 +5154,7 @@
       "soltó"
      ],
      "purple": [
-      "haart lasslaachen",
+      "haart ze laachen",
       "fluchen"
      ]
     }
@@ -5209,7 +5205,7 @@
      },
      "lv": {
       "purple": [
-       "haart lassgelaacht"
+       "haart ze laachen"
       ]
      }
     },
@@ -5282,7 +5278,7 @@
       "soltar"
      ],
      "purple": [
-      "Haart lasslaachen"
+      "haart ze laachen"
      ]
     }
    ],
@@ -5359,8 +5355,8 @@
    },
    {
     "word": "la salida",
-    "meaning": "Ausgank (och aus enger Situatioun)",
-    "example": "No veo otra salida. – Ech gesi keen aneren Ausgank."
+    "meaning": "Ausgank; Auswee (aus enger Situatioun)",
+    "example": "No veo otra salida. – Ech gesi keen aneren Auswee."
    }
   ],
   "tip": [
@@ -5504,7 +5500,8 @@
      },
      "meaning": {
       "purple": [
-       "Ausgank"
+       "Ausgank",
+       "Auswee"
       ]
      }
     }
@@ -5565,7 +5562,7 @@
   ],
   "explanation": [
    "Haaptiddi: la potestad heescht Muecht, Pouvoir, also dat gesetzlecht Recht, eppes ze decidéieren: Tiene potestad para firmar contratos. Et ass e juristescht, formellt Wuert.",
-   "D'Wuert ass weiblech. D'Autoritéit vun den Elteren — la patria potestad. Berechtegt sinn — tener potestad para + Infinitiv.",
+   "D'Wuert ass weiblech. Déi elterlech Autoritéit — la patria potestad. Berechtegt sinn — tener potestad para + Infinitiv.",
    "D'Muecht am Alldag — el poder: estar en el poder. Eng Groussmuecht — una potencia; d'Kraaft — la fuerza."
   ],
   "examples": [
@@ -5575,7 +5572,7 @@
    },
    {
     "es": "Los padres comparten la patria potestad.",
-    "lv": "D'Elteren deele sech d'Autoritéit vun den Elteren."
+    "lv": "D'Elteren deele sech déi elterlech Autoritéit."
    },
    {
     "es": "El partido lleva diez años en el poder.",
@@ -5609,7 +5606,7 @@
   ],
   "tip": [
    "Un der Muecht sinn — estar en el poder.",
-   "D'Autoritéit vun den Elteren — la patria potestad."
+   "Déi elterlech Autoritéit — la patria potestad."
   ],
   "important": [
    "Potestad gëtt a Gesetzer an offiziellen Texter benotzt; am Alldag seet ee poder.",
@@ -5634,7 +5631,7 @@
       "potestad"
      ],
      "purple": [
-      "Autoritéit vun den Elteren",
+      "elterlech Autoritéit",
       "Berechtegt sinn"
      ]
     },
@@ -5674,7 +5671,7 @@
      },
      "lv": {
       "purple": [
-       "Autoritéit vun den Elteren"
+       "elterlech Autoritéit"
       ]
      }
     },
@@ -5770,7 +5767,7 @@
       "potestad"
      ],
      "purple": [
-      "Autoritéit vun den Elteren"
+      "elterlech Autoritéit"
      ]
     }
    ],
@@ -6575,7 +6572,7 @@
    {
     "word": "para mí",
     "meaning": "menger Meenung no; fir mech",
-    "example": "Para mí, un café. – Fir mech e Kaffi, wann ech gelift."
+    "example": "Para mí, un café. – Fir mech e Kaffi, wannechgelift."
    },
    {
     "word": "por mi parte",
@@ -8266,7 +8263,7 @@
    },
    {
     "es": "¿Me acercas el pan, por favor?",
-    "lv": "Kanns du mir, wann ech gelift, d'Brout reechen?"
+    "lv": "Kanns du mir, wannechgelift, d'Brout reechen?"
    }
   ],
   "comparison": [
@@ -8288,7 +8285,7 @@
   ],
   "tip": [
    "D'Zil steet no der Präpositioun a: acercarse a la mesa.",
-   "Reech mir et, wann ech gelift — ¿Me acercas…?"
+   "Reech mir et, wannechgelift — ¿Me acercas…?"
   ],
   "important": [
    "So net acercarse de; richteg ass: acercarse a.",
@@ -8958,7 +8955,7 @@
    },
    {
     "es": "Cuidado, la calle tiene mucha pendiente.",
-    "lv": "Pass op, d'Strooss ass ganz steil."
+    "lv": "Pass op, d'Strooss ass ganz géi."
    },
    {
     "es": "Tiene mucha afición al fútbol.",
@@ -8984,7 +8981,7 @@
   ],
   "tip": [
    "Eng Virléift fir eppes — inclinación por algo.",
-   "Eng steil Strooss — mucha pendiente."
+   "Eng géi Strooss — mucha pendiente."
   ],
   "important": [
    "Inclinación schreift ee mat Accent, de Plural inclinaciones ouni Accent.",
@@ -9074,7 +9071,7 @@
      },
      "lv": {
       "purple": [
-       "steil"
+       "géi"
       ]
      }
     },
@@ -9143,7 +9140,7 @@
       "pendiente"
      ],
      "purple": [
-      "steil Strooss"
+      "géi Strooss"
      ]
     }
    ],
@@ -10143,7 +10140,7 @@
    "ventaja"
   ],
   "explanation": [
-   "Haaptiddi: el beneficio heescht Notzen, Gewënn: los beneficios del deporte. Zu engem sengem Gudden — en beneficio de.",
+   "Haaptiddi: el beneficio heescht Notzen, Gewënn: los beneficios del deporte. Zu Gonschte vun engem — en beneficio de.",
    "D'Substantiv ass männlech; am Plural los beneficios (och Gewënn). Gënschteg — beneficioso; engem zegutt kommen — beneficiar: Esta ley beneficia a las familias.",
    "Eppes fir sech selwer notzen — sacar provecho de; d'Nëtzlechkeet — la utilidad; den Avantage — la ventaja."
   ],
@@ -10187,7 +10184,7 @@
    }
   ],
   "tip": [
-   "Zu engem sengem Gudden — en beneficio de.",
+   "Zu Gonschte vun engem — en beneficio de.",
    "Gudden Appetit! — ¡Buen provecho! oder ¡Que aproveche!"
   ],
   "important": [
@@ -10345,7 +10342,7 @@
       "beneficio"
      ],
      "purple": [
-      "Zu engem sengem Gudden"
+      "Zu Gonschte vun engem"
      ]
     },
     {
@@ -11593,7 +11590,7 @@
    },
    {
     "es": "Entrad uno por uno, por favor.",
-    "lv": "Kommt een nom aneren eran, wann ech gelift."
+    "lv": "Kommt een nom aneren eran, wannechgelift."
    },
    {
     "es": "Los niños salieron de dos en dos.",
@@ -11860,7 +11857,7 @@
    {
     "word": "la patata",
     "meaning": "Gromper (a Spuenien)",
-    "example": "Una tortilla de patatas. – Eng Gromperen-Omelett."
+    "example": "Una tortilla de patatas. – Eng Gromperen-Omlett."
    },
    {
     "word": "el obispo",

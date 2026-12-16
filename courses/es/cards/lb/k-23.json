@@ -16,7 +16,7 @@
    "eso"
   ],
   "explanation": [
-   "Haaptiddi: aquello ass e sächleche Pronomen an et bedeit „dat“ (eng Saach, e Fait, en Evenement, net eng Persoun), normalerweis fir eppes, wat wäit ewech an der Zäit oder op enger Plaz ass: Aquello fue un error. Formell „dat, wat“ — aquello que.",
+   "Haaptiddi: aquello ass e sächleche Pronomen an et bedeit „dat“ (eng Saach, e Fait, en Evenement, net eng Persoun), normalerweis fir eppes, wat zäitlech oder raimlech wäit ewech ass: Aquello fue un error. Formell „dat, wat“ — aquello que.",
    "Aquello ännert net no Geschlecht oder Zuel a steet ni virun engem Substantiv (dann — aquel, aquella: aquel día). Fir Persoune benotzt een aquel que, aquellos que: Aquellos que quieran participar…",
    "Am Alldag benotzt ee fir „dat, wat“ méi dacks lo que: Lo que dices es verdad. Méi no beim Spriecher — esto (dëst), eso (dat)."
   ],
@@ -50,7 +50,7 @@
    },
    {
     "word": "eso",
-    "meaning": "dat (dat virdrun Ernimmten)",
+    "meaning": "dat (virdrun ernimmt)",
     "example": "Eso ya lo sé. – Dat weess ech schonn."
    },
    {
@@ -289,7 +289,7 @@
    {
     "word": "en cambio",
     "meaning": "dogéint",
-    "example": "Yo trabajo; él, en cambio, descansa. – Ech schaffen; hien dogéint rascht sech aus."
+    "example": "Yo trabajo; él, en cambio, descansa. – Ech schaffen; hien dogéint rout sech aus."
    },
    {
     "word": "por mí",
@@ -939,7 +939,7 @@
   "examples": [
    {
     "es": "Anoche tronó durante horas.",
-    "lv": "Gëschter Owend huet et stonnelaang gedonnert."
+    "lv": "Déi lescht Nuecht huet et stonnelaang gedonnert."
    },
    {
     "es": "Cuando truena, el perro se esconde debajo de la cama.",
@@ -967,7 +967,7 @@
    {
     "word": "el rayo",
     "meaning": "Blëtz",
-    "example": "Cayó un rayo en el árbol. – E Blëtz ass an de Bam ageschloen."
+    "example": "Cayó un rayo en el árbol. – De Blëtz huet an de Bam ageschloen."
    },
    {
     "word": "resonar",
@@ -1171,7 +1171,7 @@
   "examples": [
    {
     "es": "Varios atletas se doparon antes de la competición.",
-    "lv": "E puer Liichtathleete hu sech virum Concours gedoppt."
+    "lv": "E puer Liichtathleeten hu sech virum Concours gedoppt."
    },
    {
     "es": "Su entrenador dice que nunca se ha dopado.",
@@ -1426,7 +1426,7 @@
    {
     "word": "el análisis",
     "meaning": "Analys",
-    "example": "Los análisis están bien. – D'Analysen sinn an der Rei."
+    "example": "Los análisis están bien. – D'Analyse sinn an der Rei."
    },
    {
     "word": "la sobredosis",
@@ -1632,7 +1632,7 @@
    "animar a"
   ],
   "explanation": [
-   "Haaptiddi: presionar a alguien heescht Drock ausüben op eng Persoun: Lo presionaron para que firmara. Fir ze soen, datt een eppes maache soll — para que + subjuntivo.",
+   "Haaptiddi: presionar a alguien heescht Drock op eng Persoun ausüben: Lo presionaron para que firmara. Fir ze soen, datt een eppes maache soll — para que + subjuntivo.",
    "Apremiar heescht drängen, dréngend sinn (e formellt Wuert): El tiempo apremia — D'Zäit drängt. Am Alldag — meter prisa: No me metas prisa.",
    "Den Drock — la presión: trabajar bajo presión. Kierperlech stoussen, drécken — empujar; encouragéieren — animar a."
   ],
@@ -1651,7 +1651,7 @@
    },
    {
     "es": "No me metas prisa, que ya voy.",
-    "lv": "Hëtz mech net esou, ech komme schonn."
+    "lv": "Hetz mech net esou, ech komme schonn."
    },
    {
     "es": "Trabajo mejor bajo presión.",
@@ -1662,7 +1662,7 @@
    {
     "word": "meter prisa",
     "meaning": "hetzen",
-    "example": "Siempre me metes prisa. – Du hëtz mech ëmmer."
+    "example": "Siempre me metes prisa. – Du hetz mech ëmmer."
    },
    {
     "word": "empujar",
@@ -1676,7 +1676,7 @@
    }
   ],
   "tip": [
-   "Hëtz mech net esou! — ¡No me metas prisa!",
+   "Hetz mech net esou! — ¡No me metas prisa!",
    "D'Zäit drängt — El tiempo apremia."
   ],
   "important": [
@@ -1693,7 +1693,8 @@
       "firmara"
      ],
      "purple": [
-      "Drock ausüben"
+      "Drock",
+      "ausüben"
      ]
     },
     {
@@ -1763,7 +1764,7 @@
      },
      "lv": {
       "purple": [
-       "Hëtz"
+       "Hetz"
       ]
      }
     },
@@ -2784,7 +2785,7 @@
   "de": "eigenwillig",
   "es": "obstinado • arbitrario",
   "type": "DE",
-  "translation": "eegewëlleg; hartnäckeg; willkürlech",
+  "translation": "eegesënneg; hartnäckeg; willkürlech",
   "forms": [
    "obstinado",
    "obstinada",
@@ -2796,14 +2797,14 @@
    "original"
   ],
   "explanation": [
-   "Haaptiddi: obstinado heescht eegewëlleg, hartnäckeg: un niño obstinado. Am Alldag seet ee méi dacks testarudo, an der Ëmgangssprooch cabezota.",
+   "Haaptiddi: obstinado heescht eegesënneg, hartnäckeg: un niño obstinado. Am Alldag seet ee méi dacks testarudo, an der Ëmgangssprooch cabezota.",
    "Arbitrario heescht willkürlech (eng Handlung oder eng Decisioun ouni Begrënnung): una decisión arbitraria. Mat de Endunge fir d'Geschlecht: obstinada, arbitraria.",
    "Eegenaarteg, originell (Stil, Goût) — peculiar, original: un estilo muy peculiar."
   ],
   "examples": [
    {
     "es": "Es muy obstinado: nunca cambia de opinión.",
-    "lv": "Hien ass ganz eegewëlleg: Hie wiesselt ni seng Meenung."
+    "lv": "Hien ass ganz eegesënneg: Hie wiesselt ni seng Meenung."
    },
    {
     "es": "Mi abuela es una mujer obstinada.",
@@ -2856,7 +2857,7 @@
       "cabezota"
      ],
      "purple": [
-      "eegewëlleg"
+      "eegesënneg"
      ]
     },
     {
@@ -2885,7 +2886,7 @@
      },
      "lv": {
       "purple": [
-       "eegewëlleg"
+       "eegesënneg"
       ]
      }
     },
@@ -3036,7 +3037,7 @@
   "examples": [
    {
     "es": "Esa tradición se arraigó en el pueblo hace siglos.",
-    "lv": "Dës Traditioun huet sech viru Joerhonnerte am Duerf verwuerzelt."
+    "lv": "Dës Traditioun huet sech viru Joerhonnerten am Duerf verwuerzelt."
    },
    {
     "es": "Es un prejuicio muy arraigado.",
@@ -3269,7 +3270,7 @@
    },
    {
     "es": "No me involucres en esto, por favor.",
-    "lv": "Zéi mech net do mat eran, wann ech gelift."
+    "lv": "Zéi mech net do mat eran, wannechgelift."
    },
    {
     "es": "Varios empleados están involucrados en el fraude.",
@@ -3284,7 +3285,7 @@
    {
     "word": "meterse en",
     "meaning": "sech amëschen",
-    "example": "No te metas en eso. – Mësch dech net dran an."
+    "example": "No te metas en eso. – Mësch dech do net an."
    },
    {
     "word": "participar en",
@@ -3489,7 +3490,7 @@
    },
    {
     "es": "Me cuesta retener los nombres de la gente.",
-    "lv": "Ech hunn et schwéier, mir d'Nimm vun de Leit ze mierken."
+    "lv": "Et fält mir schwéier, mir d'Nimm vun de Leit ze mierken."
    },
    {
     "es": "Para memorizar el vocabulario uso tarjetas.",
@@ -3736,7 +3737,7 @@
    },
    {
     "word": "deslizarse",
-    "meaning": "wechrutschen",
+    "meaning": "ewechrutschen",
     "example": "La serpiente se deslizó. – D'Schlaang ass ewechgerutscht."
    }
   ],
@@ -3870,7 +3871,7 @@
      },
      "meaning": {
       "purple": [
-       "wechrutschen"
+       "ewechrutschen"
       ]
      }
     }
@@ -4402,7 +4403,7 @@
    {
     "word": "mojar",
     "meaning": "andauchen",
-    "example": "Moja la galleta en la leche. – Dauch d'Kichelchen an d'Mëllech."
+    "example": "Moja la galleta en la leche. – Dauch de Kichelchen an d'Mëllech."
    },
    {
     "word": "zambullirse",
@@ -4643,7 +4644,7 @@
    {
     "word": "aconsejar",
     "meaning": "recommandéieren, e Rot ginn",
-    "example": "Te aconsejo descansar. – Ech roden dir, dech auszeraschten."
+    "example": "Te aconsejo descansar. – Ech roden dir, dech auszerouen."
    }
   ],
   "tip": [
@@ -4822,7 +4823,7 @@
   "de": "sich empören",
   "es": "indignarse • sublevarse",
   "type": "PREP",
-  "translation": "sech empéieren; sech revoltéieren",
+  "translation": "skandaliséiert sinn; sech revoltéieren",
   "forms": [
    "indignarse",
    "indignarse por",
@@ -4838,18 +4839,18 @@
    "enfadarse"
   ],
   "explanation": [
-   "Haaptiddi: indignarse heescht sech empéieren, empéiert sinn: Se indignó por el trato recibido. De Grond steet no der Präpositioun por (méi rar con, ante).",
+   "Haaptiddi: indignarse heescht skandaliséiert sinn, sech opreegen: Se indignó por el trato recibido. De Grond steet no der Präpositioun por (méi rar con, ante).",
    "Sublevarse heescht sech revoltéieren, en Opstand ufänken (géint d'Muecht): El ejército se sublevó contra el Gobierno. Géint wat — contra. Den Opstand — la sublevación.",
    "Am Alldag seet ee fir protestéiere protestar; den Opstand — la revuelta. Einfach rose ginn — enfadarse."
   ],
   "examples": [
    {
     "es": "Los vecinos se indignaron por el ruido de las obras.",
-    "lv": "D'Nopere ware wéinst dem Kaméidi vun den Aarbechten empéiert."
+    "lv": "D'Nopere ware wéinst dem Kaméidi vun den Aarbechte skandaliséiert."
    },
    {
     "es": "Se indignó cuando le cobraron de más.",
-    "lv": "Hien huet sech empéiert, wéi se him ze vill verrechent hunn."
+    "lv": "Hie war skandaliséiert, wéi se him ze vill verrechent hunn."
    },
    {
     "es": "Los campesinos se sublevaron contra los nuevos impuestos.",
@@ -4882,7 +4883,7 @@
    }
   ],
   "tip": [
-   "Sech iwwer eppes empéieren — indignarse por algo.",
+   "Iwwer eppes skandaliséiert sinn — indignarse por algo.",
    "Sech géint eppes revoltéieren — sublevarse contra algo."
   ],
   "important": [
@@ -4897,7 +4898,8 @@
       "indignarse"
      ],
      "purple": [
-      "sech empéieren"
+      "skandaliséiert sinn",
+      "sech opreegen"
      ]
     },
     {
@@ -4929,7 +4931,7 @@
      },
      "lv": {
       "purple": [
-       "empéiert"
+       "skandaliséiert"
       ]
      }
     },
@@ -4941,7 +4943,7 @@
      },
      "lv": {
       "purple": [
-       "empéiert"
+       "skandaliséiert"
       ]
      }
     },
@@ -5524,7 +5526,7 @@
   ],
   "explanation": [
    "Haaptiddi: abstenerse de algo heescht sech enthalen: Se abstuvo de comentar. Vu wat — d'Präpositioun de (+ Substantiv oder Infinitiv).",
-   "Gëtt wéi tener konjugéiert: me abstengo, se abstuvo, se abstendrá. Bei enger Ofstëmmung steet et ouni Objet: Tres diputados se abstuvieron. Enthalung, Netwiele goen — la abstención.",
+   "Gëtt wéi tener konjugéiert: me abstengo, se abstuvo, se abstendrá. Bei enger Ofstëmmung steet et ouni Objet: Tres diputados se abstuvieron. Enthalung, net wiele goen — la abstención.",
    "Am Alldag — evitar (eppes vermeiden): Evita el alcohol. En eidele Walziedel ofginn — votar en blanco."
   ],
   "examples": [
@@ -5557,7 +5559,7 @@
    },
    {
     "word": "la abstención",
-    "meaning": "Enthalung; Netwiele goen",
+    "meaning": "Enthalung; net wiele goen",
     "example": "La abstención subió. – D'Walbedeelegung ass zeréckgaangen."
    },
    {
@@ -5688,7 +5690,7 @@
      "meaning": {
       "purple": [
        "Enthalung",
-       "Netwiele goen"
+       "net wiele goen"
       ]
      }
     },
@@ -5734,7 +5736,7 @@
   "de": "sich entledigen",
   "es": "librarse de",
   "type": "REFL",
-  "translation": "sech entleedegen; lass ginn",
+  "translation": "sech befreien; lassginn",
   "forms": [
    "librarse de",
    "librarse",
@@ -5749,7 +5751,7 @@
    "liberar"
   ],
   "explanation": [
-   "Haaptiddi: librarse de algo / alguien heescht sech vun eppes oder engem befreien, eppes oder ee lass ginn: Se libró de la carga. Vu wat — d'Präpositioun de.",
+   "Haaptiddi: librarse de algo / alguien heescht sech vun eppes oder engem befreien, eppes oder ee lassginn: Se libró de la carga. Vu wat — d'Präpositioun de.",
    "Och eppes Onangeneemes ëmgoen: Se libró del examen. Fir Saachen (ewechgeheien, weiderginn) — deshacerse de: Me deshice de los muebles viejos.",
    "An der Ëmgangssprooch — quitarse de encima (sech eppes vum Hals schafen). Eng Persoun befreien (e Prisonéier) — liberar."
   ],
@@ -5760,11 +5762,11 @@
    },
    {
     "es": "Se libró del examen porque estaba enfermo.",
-    "lv": "Hien ass ëm den Examen erukomm, well hie krank war."
+    "lv": "Hien ass laanscht den Examen komm, well hie krank war."
    },
    {
     "es": "Nos deshicimos de los muebles viejos antes de la mudanza.",
-    "lv": "Virum Plënnere hu mir eis vun den ale Miwwelen entleedegt."
+    "lv": "Virum Plënnere si mir déi al Miwwele lassginn."
    },
    {
     "es": "Ojalá me libre pronto de esta deuda.",
@@ -5772,19 +5774,19 @@
    },
    {
     "es": "El ladrón se deshizo de las pruebas.",
-    "lv": "Den Déif huet sech vun de Beweiser entleedegt."
+    "lv": "Den Déif huet d'Beweiser verschwanne gelooss."
    }
   ],
   "comparison": [
    {
     "word": "deshacerse de",
-    "meaning": "sech entleedegen (Saachen)",
-    "example": "Me deshice del coche. – Ech hu mech vu mengem Auto entleedegt."
+    "meaning": "lassginn (Saachen)",
+    "example": "Me deshice del coche. – Ech sinn den Auto lassginn."
    },
    {
     "word": "quitarse de encima",
     "meaning": "sech eppes vum Hals schafen",
-    "example": "Se quitó el problema de encima. – Hien ass de Problem lass ginn."
+    "example": "Se quitó el problema de encima. – Hien ass de Problem lassginn."
    },
    {
     "word": "liberar",
@@ -5793,8 +5795,8 @@
    }
   ],
   "tip": [
-   "Eppes lass ginn — librarse de…",
-   "Sech vun ale Saachen entleedegen — deshacerse de."
+   "Eppes lassginn — librarse de…",
+   "Al Saache lassginn — deshacerse de."
   ],
   "important": [
    "Librarse de — ëmmer mat der Präpositioun de.",
@@ -5808,7 +5810,7 @@
       "librarse"
      ],
      "purple": [
-      "lass ginn"
+      "lassginn"
      ]
     },
     {
@@ -5845,7 +5847,7 @@
      },
      "lv": {
       "purple": [
-       "erukomm"
+       "laanscht den Examen komm"
       ]
      }
     },
@@ -5858,7 +5860,7 @@
      },
      "lv": {
       "purple": [
-       "entleedegt"
+       "lassginn"
       ]
      }
     },
@@ -5883,7 +5885,7 @@
      },
      "lv": {
       "purple": [
-       "entleedegt"
+       "verschwanne gelooss"
       ]
      }
     }
@@ -5897,7 +5899,7 @@
      },
      "meaning": {
       "purple": [
-       "sech entleedegen"
+       "lassginn"
       ]
      }
     },
@@ -5956,7 +5958,7 @@
   "de": "sich entrüsten",
   "es": "indignarse",
   "type": "PREP",
-  "translation": "sech empéieren",
+  "translation": "skandaliséiert sinn",
   "forms": [
    "indignarse",
    "se indignó",
@@ -5973,22 +5975,22 @@
    "molestar"
   ],
   "explanation": [
-   "Haaptiddi: indignarse heescht sech empéieren (iwwer eng Ongerechtegkeet, eng Frechheet): Se indignó por la injusticia. Fir de Grond — por, och con.",
-   "Ouni de Pronome se heescht indignar een empéieren; d'Konstruktioun ass wéi bei gustar: Me indigna que mientan (Et empéiert mech, datt si léien). No que steet de subjuntivo.",
-   "D'Empéierung — la indignación; empéierend — indignante: ¡Es indignante! Schockéiert sinn (am moralesche Sënn) — escandalizarse."
+   "Haaptiddi: indignarse heescht skandaliséiert sinn (iwwer eng Ongerechtegkeet, eng Frechheet): Se indignó por la injusticia. Fir de Grond — por, och con.",
+   "Ouni de Pronome se heescht indignar ee skandaliséieren; d'Konstruktioun ass wéi bei gustar: Me indigna que mientan (Et skandaliséiert mech, datt si léien). No que steet de subjuntivo.",
+   "D'Roserei iwwer eng Ongerechtegkeet — la indignación; skandaléis — indignante: ¡Es indignante! Schockéiert sinn (am moralesche Sënn) — escandalizarse."
   ],
   "examples": [
    {
     "es": "Me indigna que traten así a los animales.",
-    "lv": "Et empéiert mech, datt si esou mat den Déieren ëmginn."
+    "lv": "Et skandaliséiert mech, datt si esou mat den Déieren ëmginn."
    },
    {
     "es": "La noticia provocó una gran indignación.",
-    "lv": "D'Noriicht huet eng grouss Empéierung ausgeléist."
+    "lv": "D'Noriicht huet eng grouss Roserei ausgeléist."
    },
    {
     "es": "¡Es indignante! Llevamos dos horas esperando.",
-    "lv": "Dat ass empéierend! Mir waarden zënter zwou Stonnen."
+    "lv": "Dat ass skandaléis! Mir waarden zënter zwou Stonnen."
    },
    {
     "es": "Mi abuela se escandaliza con la ropa de los jóvenes.",
@@ -5996,14 +5998,14 @@
    },
    {
     "es": "Los aficionados se indignaron con el árbitro.",
-    "lv": "D'Fans waren empéiert iwwer den Arbitter."
+    "lv": "D'Fans ware skandaliséiert iwwer den Arbitter."
    }
   ],
   "comparison": [
    {
     "word": "la indignación",
-    "meaning": "Empéierung",
-    "example": "Sentí mucha indignación. – Ech hu mech staark empéiert."
+    "meaning": "Roserei (iwwer eng Ongerechtegkeet)",
+    "example": "Sentí mucha indignación. – Ech war immens skandaliséiert."
    },
    {
     "word": "escandalizarse",
@@ -6017,8 +6019,8 @@
    }
   ],
   "tip": [
-   "Dat ass empéierend! — ¡Es indignante!",
-   "Et empéiert mech, datt… — Me indigna que + subjuntivo."
+   "Dat ass skandaléis! — ¡Es indignante!",
+   "Et skandaliséiert mech, datt… — Me indigna que + subjuntivo."
   ],
   "important": [
    "Indignarse por / con algo — mam Reflexivpronome se.",
@@ -6032,7 +6034,7 @@
       "indignarse"
      ],
      "purple": [
-      "sech empéieren"
+      "skandaliséiert sinn"
      ]
     },
     {
@@ -6060,7 +6062,7 @@
      },
      "lv": {
       "purple": [
-       "empéiert"
+       "skandaliséiert"
       ]
      }
     },
@@ -6072,7 +6074,7 @@
      },
      "lv": {
       "purple": [
-       "Empéierung"
+       "Roserei"
       ]
      }
     },
@@ -6084,7 +6086,7 @@
      },
      "lv": {
       "purple": [
-       "empéierend"
+       "skandaléis"
       ]
      }
     },
@@ -6109,7 +6111,7 @@
      },
      "lv": {
       "purple": [
-       "empéiert"
+       "skandaliséiert"
       ]
      }
     }
@@ -6123,7 +6125,7 @@
      },
      "meaning": {
       "purple": [
-       "Empéierung"
+       "Roserei"
       ]
      }
     },
@@ -6710,7 +6712,7 @@
    }
   ],
   "tip": [
-   "En entzünnten Hals — la garganta inflamada.",
+   "En entzünten Hals — la garganta inflamada.",
    "Liicht brennbar — inflamable."
   ],
   "important": [
@@ -7839,7 +7841,7 @@
    },
    {
     "es": "Mira la fecha de caducidad del yogur.",
-    "lv": "Kuck den Oflafdatum vum Jugurt."
+    "lv": "Kuck de Verfallsdatum vum Jugurt."
    },
    {
     "es": "Con él se extinguió la familia.",
@@ -7850,7 +7852,7 @@
    {
     "word": "extinguirse",
     "meaning": "verschwannen, ausgoen",
-    "example": "El volcán se extinguió hace siglos. – De Vulkan ass viru Joerhonnerte ausgaangen."
+    "example": "El volcán se extinguió hace siglos. – De Vulkan ass viru Joerhonnerten ausgaangen."
    },
    {
     "word": "expirar",
@@ -7864,7 +7866,7 @@
    }
   ],
   "tip": [
-   "Oflafdatum — la fecha de caducidad.",
+   "Verfallsdatum — la fecha de caducidad.",
    "D'Luucht ass ausgaangen — se apagó la luz."
   ],
   "important": [
@@ -7948,7 +7950,7 @@
      },
      "lv": {
       "purple": [
-       "Oflafdatum"
+       "Verfallsdatum"
       ]
      }
     },
@@ -8064,7 +8066,7 @@
   "examples": [
    {
     "es": "No me voy a rebajar a pedirle perdón.",
-    "lv": "Ech wäert mech net esou wäit erniddregen, datt ech hie fir Verzeiung bieden."
+    "lv": "Ech wäert mech net esou wäit erniddregen, datt ech hien ëm Verzeiung bieden."
    },
    {
     "es": "Se rebajó a mentir para conseguir el puesto.",
@@ -8286,7 +8288,7 @@
   "explanation": [
    "Haaptiddi: ruborizarse heescht rout ginn (aus Schimmt, Verleeënheet): Se ruborizó al oír su nombre. D'Verb ass reegelméisseg, an der Schrëft gëtt den z virum Buschtaf e zu c: que se ruborice.",
    "Am Alldag seet ee méi dacks ponerse rojo, sonrojarse: Me puse rojo como un tomate. Ouni de Pronome se heescht ruborizar, ee rout maachen.",
-   "D'Roudelzegkeet op de Baken — el rubor; an der Kosmetik — el colorete. Schei — tímido."
+   "Déi rout Faarf op de Baken — el rubor; an der Kosmetik — el colorete. Schei — tímido."
   ],
   "examples": [
    {
@@ -8987,7 +8989,7 @@
   "explanation": [
    "Haaptiddi: revelarse como heescht sech als eppes erweisen: Se reveló como un gran músico. E formellt Wuert aus der Schrëftsprooch.",
    "Am Alldag seet ee méi dacks resultar: El viaje resultó cansado; resultar ser: Resultó ser su hermano. Sech vun enger bestëmmter Säit weisen — mostrarse: Se mostró muy amable.",
-   "Ouni de Pronome se heescht revelar, eppes opdecken (e Geheimnis): No reveles el final. D'Entdeckung, d'Offenbarung (iwwer eng Persoun) — la revelación."
+   "Ouni de Pronome se heescht revelar, eppes opdecken (e Geheimnis): No reveles el final. D'Entdeckung, d'Revelatioun (iwwer eng Persoun) — la revelación."
   ],
   "examples": [
    {
@@ -9004,7 +9006,7 @@
    },
    {
     "es": "El viaje resultó muy cansado.",
-    "lv": "D'Rees huet sech als ganz middmaachend erwisen."
+    "lv": "D'Rees huet sech als ganz ustrengend erwisen."
    },
    {
     "es": "No reveles el final de la película.",
@@ -9470,7 +9472,7 @@
    },
    {
     "es": "Tras el susto, se recompuso enseguida y siguió hablando.",
-    "lv": "Nom Schrecken huet hie sech direkt gefaasst a weider geschwat."
+    "lv": "Nom Schreck huet hie sech direkt gefaasst a weider geschwat."
    }
   ],
   "comparison": [
@@ -9716,7 +9718,7 @@
    {
     "word": "de lunares",
     "meaning": "mat Punkten",
-    "example": "Lleva una falda de lunares. – Si huet e Jupe mat Punkten un."
+    "example": "Lleva una falda de lunares. – Si huet eng Jupe mat Punkten un."
    }
   ],
   "tip": [
@@ -9888,7 +9890,7 @@
   "de": "fraglich",
   "es": "discutible",
   "type": "SUBJ",
-  "translation": "frogwierdeg; zweiwelhaft; ëmstridden",
+  "translation": "zweiwelhaft; ëmstridden",
   "forms": [
    "discutible",
    "es discutible que",
@@ -9903,14 +9905,14 @@
    "lleguemos"
   ],
   "explanation": [
-   "Haaptiddi: discutible heescht ëmstridden, frogwierdeg: una decisión discutible. Mat engem Niewesaz — subjuntivo: Es discutible que la medida sea eficaz.",
+   "Haaptiddi: discutible heescht ëmstridden, zweiwelhaft: una decisión discutible. Mat engem Niewesaz — subjuntivo: Es discutible que la medida sea eficaz.",
    "De Géigendeel ass indiscutible (onëmstridden). Et dréckt Iwwerzeegung aus, dofir steet no es indiscutible que den indicativo: Es indiscutible que es el mejor.",
-   "Och fir Zweiwel — es dudoso que, no está claro que + subjuntivo. Frogwierdeg — och cuestionable."
+   "Och fir Zweiwel — es dudoso que, no está claro que + subjuntivo. Zweiwelhaft — och cuestionable."
   ],
   "examples": [
    {
     "es": "Es discutible que esta ley vaya a reducir el paro.",
-    "lv": "Et ass frogwierdeg, ob dëst Gesetz de Chômage reduzéiere wäert."
+    "lv": "Et ass zweiwelhaft, ob dëst Gesetz de Chômage reduzéiere wäert."
    },
    {
     "es": "El penalti fue muy discutible.",
@@ -9926,14 +9928,14 @@
    },
    {
     "es": "Es dudoso que acepten nuestra oferta.",
-    "lv": "Et ass frogwierdeg, ob si eis Offer unhuelen."
+    "lv": "Et ass zweiwelhaft, ob si eis Offer unhuelen."
    }
   ],
   "comparison": [
    {
     "word": "dudoso",
-    "meaning": "frogwierdeg",
-    "example": "Su origen es dudoso. – Seng Hierkonft ass frogwierdeg."
+    "meaning": "zweiwelhaft",
+    "example": "Su origen es dudoso. – Seng Hierkonft ass zweiwelhaft."
    },
    {
     "word": "indiscutible",
@@ -9942,12 +9944,12 @@
    },
    {
     "word": "cuestionable",
-    "meaning": "frogwierdeg",
-    "example": "Es una decisión cuestionable. – Dat ass eng frogwierdeg Decisioun."
+    "meaning": "zweiwelhaft",
+    "example": "Es una decisión cuestionable. – Dat ass eng zweiwelhaft Decisioun."
    }
   ],
   "tip": [
-   "Et ass frogwierdeg, ob… — Es discutible que + subjuntivo.",
+   "Et ass zweiwelhaft, ob… — Es discutible que + subjuntivo.",
    "Onëmstridden — es indiscutible que + indicativo."
   ],
   "important": [
@@ -9963,7 +9965,7 @@
      ],
      "purple": [
       "ëmstridden",
-      "frogwierdeg"
+      "zweiwelhaft"
      ]
     },
     {
@@ -9993,7 +9995,7 @@
      },
      "lv": {
       "purple": [
-       "frogwierdeg"
+       "zweiwelhaft"
       ]
      }
     },
@@ -10045,7 +10047,7 @@
      },
      "lv": {
       "purple": [
-       "frogwierdeg"
+       "zweiwelhaft"
       ]
      }
     }
@@ -10059,7 +10061,7 @@
      },
      "meaning": {
       "purple": [
-       "frogwierdeg"
+       "zweiwelhaft"
       ]
      }
     },
@@ -10083,7 +10085,7 @@
      },
      "meaning": {
       "purple": [
-       "frogwierdeg"
+       "zweiwelhaft"
       ]
      }
     }
@@ -10378,7 +10380,7 @@
    "obedecer"
   ],
   "explanation": [
-   "Haaptiddi: someterse a algo heescht sech enger Saach ënnerwerfen (Reegelen, Muecht, Decisioun): Se sometió a las normas. Fir ze soen, wat et ass — d'Präpositioun a. Och eng Kontroll oder Operatioun ënnergoen: someterse a una operación.",
+   "Haaptiddi: someterse a algo heescht sech enger Saach ënnerwerfen (Reegelen, Muecht, Decisioun): Se sometió a las normas. Fir ze soen, wat et ass — d'Präpositioun a. Och eng Kontroll oder Operatioun maache loossen: someterse a una operación.",
    "Adaptarse a — sech upassen: Se adaptó a la nueva situación. Béid Verbe stinn mam Reflexivpronome se a mat der Präpositioun a.",
    "Sech un eppes halen (Gesetz, Decisioun) — acatar. Sech mat eppes offannen — conformarse con, resignarse. Follegen — obedecer."
   ],
@@ -10422,7 +10424,7 @@
    }
   ],
   "tip": [
-   "Eng Operatioun ënnergoen — someterse a una operación.",
+   "Sech operéiere loossen — someterse a una operación.",
    "Eng Decisioun respektéieren — acatar una decisión."
   ],
   "important": [
@@ -10608,7 +10610,7 @@
   ],
   "explanation": [
    "Haaptiddi: transmitir por radio heescht iwwer Radio iwwerdroen (eng Noriicht, e Signal): Transmitieron el aviso por radio. D'Präpositioun por weist hei d'Kommunikatiounsmëttel — genee wéi por teléfono, por correo.",
-   "De Radio (Emissiounen) — la radio (a Spuenien weiblech). Iwwer Radio — por radio oder por la radio. De Radiosender — la emisora.",
+   "De Radio (Emissiounen) — la radio (a Spuenie weiblech). Iwwer Radio — por radio oder por la radio. De Radiosender — la emisora.",
    "Iwwerdroen (op der Tëlee, live) — emitir, retransmitir: Retransmiten el partido en directo."
   ],
   "examples": [
@@ -11306,7 +11308,7 @@
   "explanation": [
    "Haaptiddi: sentir vergüenza heescht sech schummen, Schimmt spieren: Sentí vergüenza al hablar en público. Am Alldag seet ee méi dacks dar vergüenza (Konstruktioun wéi gustar): Le da vergüenza preguntar.",
    "Sech fir eppes schummen — avergonzarse de: Se avergüenza de su pasado. Den o gëtt zu ue an an der Schrëft gëtt gue zu güe: me avergüenzo, no te avergüences.",
-   "Sech genéieren (a Spuenien an der Ëmgangssprooch) — cortarse: No te cortes (Genéier dech net). Schei — tímido; schändlech — vergonzoso."
+   "Sech genéieren (a Spuenien an der Ëmgangssprooch) — cortarse: No te cortes (Genéier dech net). Schei — tímido; schänterlech — vergonzoso."
   ],
   "examples": [
    {
@@ -11343,8 +11345,8 @@
    },
    {
     "word": "vergonzoso",
-    "meaning": "schändlech; schei",
-    "example": "Es un comportamiento vergonzoso. – Dat ass e schändlecht Verhalen."
+    "meaning": "schänterlech; schei",
+    "example": "Es un comportamiento vergonzoso. – Dat ass e schänterlecht Verhalen."
    }
   ],
   "tip": [
@@ -11484,7 +11486,7 @@
      },
      "meaning": {
       "purple": [
-       "schändlech",
+       "schänterlech",
        "schei"
       ]
      }

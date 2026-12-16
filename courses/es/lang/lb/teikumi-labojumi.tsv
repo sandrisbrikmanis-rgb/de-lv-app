@@ -1,17 +1,14 @@
 idx	teikums	iemesls
 4	Wat ass lass?	precizēts pēc spāņu teikuma (LB 4. posms)
-9	Hie kann wéinst senger Aarbecht net kommen.	precizēts pēc spāņu teikuma (LB 4. posms)
 18	Däerf ech Iech zum Danz froen? • Kommt Dir wannechgelift mat?	spāņu teikumam divi varianti (LB 4. posms)
 30	Kommt wannechgelift eran!	precizēts pēc spāņu teikuma (LB 4. posms)
 47	haut den Owend • gëschter den Owend	spāņu teikumam divi varianti (LB 4. posms)
-69	Ech hunn meng Ausbildung ofgeschloss. • Ech hunn meng Studien ofgeschloss.	spāņu teikumam divi varianti (LB 4. posms)
 111	Op alle Fall. • Ouni Zweiwel.	spāņu teikumam divi varianti (LB 4. posms)
 140	Wéini gouf d'Meeschterschaft ausgedroen?	precizēts pēc spāņu teikuma (LB 4. posms)
 148	Verréckelen. • Verschleefen.	spāņu teikumam divi varianti (LB 4. posms)
 172	Bei Wäitem net.	precizēts pēc spāņu teikuma (LB 4. posms)
 179	Hëllef leeschten.	precizēts pēc spāņu teikuma (LB 4. posms)
 182	Eng Relatioun ufänken. • Kontakt ophuelen.	spāņu teikumam divi varianti (LB 4. posms)
-183	Gefëllte Bréidercher.	precizēts pēc spāņu teikuma (LB 4. posms)
 188	Bereet sinn. • Gewëllt sinn.	spāņu teikumam divi varianti (LB 4. posms)
 190	E Bericht ofginn.	precizēts pēc spāņu teikuma (LB 4. posms)
 197	Esou gär ech och wéilt.	precizēts pēc spāņu teikuma (LB 4. posms)
@@ -36,7 +33,6 @@ idx	teikums	iemesls
 419	Jiddereen.	precizēts pēc spāņu teikuma (LB 4. posms)
 439	Bis geschwënn!	precizēts pēc spāņu teikuma (LB 4. posms)
 442	Wëllkomm!	precizēts pēc spāņu teikuma (LB 4. posms)
-462	Zegronn goen.	precizēts pēc spāņu teikuma (LB 4. posms)
 467	D'Deeg ginn ëmmer méi laang.	precizēts pēc spāņu teikuma (LB 4. posms)
 474	Eekleg ginn.	precizēts pēc spāņu teikuma (LB 4. posms)
 503	Stéi op, Hanna, de Wecker schellt! • Stéi op, Hanna, et schellt un der Dier!	spāņu teikumam divi varianti (LB 4. posms)
@@ -54,3 +50,26 @@ idx	teikums	iemesls
 692	Meng Nues leeft.	precizēts pēc spāņu teikuma (LB 4. posms)
 744	Hutt Dir och aner Motiver? • Hutt Dir och aner Echantillonen?	spāņu teikumam divi varianti (LB 4. posms)
 775	D'Foto ass ganz gutt ginn.	precizēts pēc spāņu teikuma (LB 4. posms)
+9	Hie ka wéinst senger Aarbecht net kommen.	lietotājs 2026-12-16 „Jā”; n-likums: „kann” pirms w → „ka”, kā jau 303. un 320. teikumā („Et ka sinn”, „Dovu ka keng”); LOD piemērs „dovu ka kee sech e Begrëff maachen”; RTL „ka wéinst” 2, „ka sech” 534
+25	Ech si presséiert.	lietotājs 2026-12-16 „Jā”; vācisms „ich habe es eilig”; LOD piemērs „ech sinn net presséiert”; RTL „hunn/huet et presséiert” 0; tāpat jau 643. teikumā
+69	Ech hu meng Ausbildung ofgeschloss. • Ech hu meng Studien ofgeschloss.	lietotājs 2026-12-16 „Jā”; n-likums: „hunn” pirms m → „hu” (abos variantos)
+134	Am schlëmmste Fall.	lietotājs 2026-12-16 „Jā”; LOD „äusserst” ir tikai apstākļa vārds (= ārkārtīgi), RTL „am äusserste(n) Fall” 0; RTL „am schlëmmste Fall” 49; ES = „sliktākajā gadījumā”
+181	Mat engem Bekanntschaft maachen.	lietotājs 2026-12-16 „Jā”; LOD: „mat … Bekanntschaft maachen” („ech hunn … mat Ärer Niess Bekanntschaft gemaach”); RTL „Bekanntschaft mat” 4, „Bekanntschaft vun” 0
+183	Gefëllt Bréidercher.	lietotājs 2026-12-16 „Jā”; daudzskaitlī bez artikula īpašības vārds bez galotnes: LOD „gefëllt Tomaten”; tāpat 424. „Gesammelt Wierker”
+327	Virum Gebrauch rëselen!	lietotājs 2026-12-16 „Jā”; „schëddelen” nav LOD, RTL 0; LOD: rëselen = schütteln („eng Fläsch Schampes … net ze rëselen”), RTL 65
+337	Fir den Trafic gespaart!	lietotājs 2026-12-16 „Jā”; „Duerchfaart” nav LOD, RTL 0 (vācu „Durchfahrt”); RTL „fir den Trafic gespaart” 81; ES = „slēgts satiksmei”
+385	Precautiounen huelen.	lietotājs 2026-12-16 „Jā”; „Virsiichtsmoossnam” nav LOD (RTL 3); LOD: Precautioun = Vorsichtsmaßnahme; RTL „Precautiounen huelen/geholl”
+407	Op friddlechem Wee.	lietotājs 2026-12-16 „Jā”; datīvs vīr. dz. bez artikula → -em (kā 220. „Mat bloussem A”); RTL „op legalem Wee” 2, „op … -e Wee” 0
+436	Protest aleeën. • Objektioune formuléieren.	lietotājs 2026-12-16 „Jā”; „Widdersproch aleeën” RTL 0 (vācu „Widerspruch einlegen”); LOD: Widdersproch = pretruna, Objektioun = Einwand; RTL „Objektioune … formuléiert”
+462	Zugronn goen.	lietotājs 2026-12-16 „Jā”; LOD šķirklis „zugronn goen” = zugrunde gehen; „zegronn” nav LOD, RTL 0
+482	Et freet mech, Iech kennen ze léieren.	lietotājs 2026-12-16 „Jā”; LOD: „kenne léieren” raksta šķirti → „kennen ze léieren” (RTL 30); kopā rakstītais nav LOD
+499	Géi wannechgelift zeréck op deng Plaz!	lietotājs 2026-12-16 „Jā”; LOD: zeréck; „zréck” nav LOD
+560	D'Wolleke verzéie sech.	lietotājs 2026-12-16 „Jā”; n-likums pirms s; LOD piemērs „d'Philosophe beschäftege sech”
+583	Loosse mer e bësse raschten.	lietotājs 2026-12-16 „Jā”; LOD: raschten (= atpūsties) nav atgriezenisks („mir raschten een Ament”); „eis” ir vācu „uns ausruhen” kalks
+584	Elo kënne mir zeréckgoen.	lietotājs 2026-12-16 „Jā”; LOD: zeréckgoen; „zréckgoen” nav LOD
+587	Wéi ee Wee ass dee kierzten?	lietotājs 2026-12-16 „Jā”; īpašības vārds bez lietvārda → uzsvērtais „deen/dee” (kā 36. „deen Éischten”; LOD „net deen Éischte bass”)
+594	Wéini fiert d'Schëff fort?	lietotājs 2026-12-16 „Jā”; LOD: offueren = nobraukt maršrutu/izlūkot, RTL „fiert of” 0; „atiet” = fortfueren; tāpat jau 605. un 606. teikumā
+599	Den Zuch fiert um hallwer siwe fort.	lietotājs 2026-12-16 „Jā”; LOD: offueren ≠ „atiet”; fortfueren = wegfahren, kā 605./606. teikumā; n-likums: „siwe” pirms f
+661	Dräi Billjeeën, wannechgelift!	lietotājs 2026-12-16 „Jā”; LOD „Kaart” nav ieejas biļetes nozīmes; LOD: Billjee = Eintrittskarte; tāpat jau 660. teikumā
+713	Ass d'Buch nach op Lager?	lietotājs 2026-12-16 „Jā”; LOD: „op Lager” = auf Lager („deen Artikel hu mer … net op Lager”), RTL 10, „um Lager” 0
+731	Dann huelen ech zwee Kilo Äppel.	lietotājs 2026-12-16 „Jā”; n-likums: pirms h beigu -n paliek
