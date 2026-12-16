@@ -8538,7 +8538,7 @@
   "de": "beiwohnen",
   "es": "asistir a",
   "type": "PREP",
-  "translation": "bäiwunnen; deelhuelen",
+  "translation": "deelhuelen; dobäi sinn",
   "forms": [
    "asistir a",
    "asistió",
@@ -8552,7 +8552,7 @@
    "ayudas"
   ],
   "explanation": [
-   "Haaptiddi: asistir a heescht bäiwunnen, dobäi sinn (bei enger Veranstaltung, engem Cours): Asistió a la reunión. Wou — d'Präpositioun a.",
+   "Haaptiddi: asistir a heescht deelhuelen, dobäi sinn (bei enger Veranstaltung, engem Cours): Asistió a la reunión. Wou — d'Präpositioun a.",
    "D'Verb ass reegelméisseg. D'Präsenz — la asistencia; déi Present — los asistentes.",
    "Am Alldag heescht hëllefen ayudar (asistir ass an där Bedeitung e formellt Wuert aus der Medezin). Aenzeie sinn — presenciar."
   ],
@@ -8611,7 +8611,7 @@
       "Asistió"
      ],
      "purple": [
-      "bäiwunnen"
+      "dobäi sinn"
      ]
     },
     {
@@ -8982,7 +8982,7 @@
   "de": "berechtigen",
   "es": "facultar",
   "type": "PREP",
-  "translation": "berechtegen; d'Recht ginn",
+  "translation": "d'Recht ginn",
   "forms": [
    "facultar",
    "faculta",
@@ -8995,14 +8995,14 @@
    "autorizaron"
   ],
   "explanation": [
-   "Haaptiddi: facultar heescht berechtegen, engem eng Vollmacht ginn: La ley los faculta para actuar. Fir eng Persoun steet d'Präpositioun a, fir den Zweck para + Infinitiv.",
+   "Haaptiddi: facultar heescht d'Recht ginn, engem eng Vollmacht ginn: La ley los faculta para actuar. Fir eng Persoun steet d'Präpositioun a, fir den Zweck para + Infinitiv.",
    "D'Verb ass reegelméisseg a gehéiert an d'juristesch Sprooch. D'Vollmacht, d'Fäegkeet — la facultad (och eng Fakultéit op der Uni).",
    "Am Alldag: dar derecho a: Este billete da derecho a dos viajes. D'Recht op eppes hunn — tener derecho a."
   ],
   "examples": [
    {
     "es": "Este título te faculta para ejercer como abogado.",
-    "lv": "Dësen Diplom berechtegt dech, als Affekot ze schaffen."
+    "lv": "Dësen Diplom gëtt dir d'Recht, als Affekot ze schaffen."
    },
    {
     "es": "La entrada da derecho a una bebida.",
@@ -9025,7 +9025,7 @@
    {
     "word": "dar derecho a",
     "meaning": "d'Recht ginn",
-    "example": "Da derecho a descuento. – Dat berechtegt zu enger Remise."
+    "example": "Da derecho a descuento. – Dat gëtt d'Recht op eng Remise."
    },
    {
     "word": "autorizar",
@@ -9054,7 +9054,7 @@
       "faculta"
      ],
      "purple": [
-      "berechtegen"
+      "d'Recht ginn"
      ]
     },
     {
@@ -9080,7 +9080,7 @@
      },
      "lv": {
       "purple": [
-       "berechtegt"
+       "d'Recht"
       ]
      }
     },

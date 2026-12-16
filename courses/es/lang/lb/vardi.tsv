@@ -295,7 +295,7 @@ b1:1889	B1	mittlere	intermedio	mëttel	DE
 b2:2377	B2	Medium	el medio de comunicación	Medium	DE
 a1:85	A1	besser	mejor	besser • bescht	LAB
 a2:884	A2	lieber	preferentemente	léiwer	DE
-a1:395	A1	Marmelade	la mermelada	Gebeess • Confiture	DE
+a1:395	A1	Marmelade	la mermelada	Gebeess	LAB
 b2:551	B2	Eingemachte	la mermelada • la fruta en conserva	Gebeess • Agemaachtes	LAB
 a1:404	A1	Meter	el metro	Meter • Metro	LAB
 a1:751	A1	Mexikaner	el mexicano	Mexikaner	DE
@@ -1215,8 +1215,8 @@ a2:175	A2	Autopanne	la avería del coche	Pann	DE
 a2:176	A2	Autor	el autor	Auteur	LAB
 a2:178	A2	Bach	el arroyo	Baach	DE
 a2:180	A2	backen	hornear	baken	DE
-a2:181	A2	Bäcker	el panadero	Bäcker • Boulanger	DE
-a2:182	A2	Bäckerei	la panadería	Bäckerei • Boulangerie	DE
+a2:181	A2	Bäcker	el panadero	Bäcker	LAB
+a2:182	A2	Bäckerei	la panadería	Bäckerei	LAB
 a2:184	A2	Badehose	el bañador	Schwammbox	DE
 a2:185	A2	Badetuch	la toalla de baño	Buedduch	LAB
 a2:188	A2	Bahngleis	la vía férrea	Schinnen • Gleis	DE
@@ -1732,7 +1732,7 @@ a2:1270	A2	Seil	la cuerda	Seel	DE
 b1:2375	B1	Saite	la cuerda de instrumento	Säit	LAB
 b1:2797	B1	Strick	la soga	Stréck • Seel	LAB
 a2:835	A2	Körper	el cuerpo	Kierper	DE
-b2:1197	B2	Korps	el cuerpo de ejército	Korps	DE
+b2:1197	B2	Korps	el cuerpo de ejército	Corps	LAB
 a2:1335	A2	sorgen	ocuparse de	sech këmmeren ëm • sech beschäftege mat	LAB
 b1:2098	B1	pflegen	cuidar	fleegen	DE
 b1:2506	B1	schonen	preservar	schounen	DE
@@ -1828,7 +1828,7 @@ b2:1592	B2	schmerzlich	doloroso • triste	wéi • traureg	LAB
 a2:1730	A2	Süßigkeiten	los dulces	Kamellen	DE
 b1:1962	B1	Naschwerk	la golosina	Schneekerei • Séissegkeet	LAB
 a2:1258	A2	schwach	débil	schwaach	DE
-b2:876	B2	gebrechlich	achacoso • débil	gebriechlech • schwaach	DE
+b2:876	B2	gebrechlich	achacoso • débil	schwaach	LAB
 a2:1703	A2	preiswert	económico	bëlleg • wirtschaftlech	LAB
 a2:560	A2	Gebäude	el edificio	Gebai	DE
 b1:246	B1	Bau	la construcción	Bau • Gebai	DE
@@ -1894,7 +1894,7 @@ a2:706	A2	insbesondere	en particular	virun allem • besonnesch	DE
 a2:189	A2	Bahnhof	la estación de tren	Gare	DE
 c1:59	C1	Eisenbahnstation	la estación ferroviaria	Gare • Eisebunnsstatioun	DE
 a2:316	A2	dabei sein	estar presente	derbäi sinn	DE
-b2:167	B2	beiwohnen	asistir a	bäiwunnen • deelhuelen	DE
+b2:167	B2	beiwohnen	asistir a	deelhuelen • dobäi sinn	LAB
 a2:1383	A2	Stil	el estilo	Stil	DE
 a2:1237	A2	schmal	estrecho	schmuel	DE
 a2:410	A2	eng	estrecho • apretado	enk • knapp	DE
@@ -2138,7 +2138,7 @@ a2:1190	A2	Sänger	el/la cantante	Sänger	DE
 a2:1192	A2	Satz	la oración	Saz	DE
 a2:1193	A2	sauer	agrio	sauer	DE
 a2:1194	A2	Sauerkraut	el chucrut	Sauerkraut	LAB
-a2:1195	A2	saure Sahne	la nata agria	sauere Ram	DE
+a2:1195	A2	saure Sahne	la nata agria	Sauerram	LAB
 a2:1196	A2	Schach	el ajedrez	Schach	DE
 a2:1198	A2	schade	qué pena	schued	DE
 a2:1200	A2	Schal	la bufanda	Schal	DE
@@ -2162,7 +2162,7 @@ a2:1232	A2	Schlitten	el trineo	Schlitt	DE
 a2:1233	A2	Schlittschuh	el patín de hielo	Schlittschong	DE
 a2:1238	A2	Schmerz	el dolor	Péng • Wéi	DE
 a2:1239	A2	Schmetterling	la mariposa	Päiperlek	DE
-a2:1242	A2	Schnitzel	el escalope	Schnitzel • Escalope	DE
+a2:1242	A2	Schnitzel	el escalope	Schnitzel	LAB
 a2:1243	A2	Schnuller	el chupete	Suckel	LAB
 a2:1244	A2	Schnupfen	el catarro	Schnapp	DE
 a2:1245	A2	Schnurrbart	el bigote	Schnurres	DE
@@ -2236,7 +2236,7 @@ a2:1360	A2	Stadion	el estadio	Stadion	DE
 a2:1363	A2	Station	la estación	Statioun • Arrêt	DE
 a2:1364	A2	stattfinden	tener lugar	stattfannen	DE
 a2:1367	A2	staubig	polvoriento	stëbseg	DE
-a2:1368	A2	Staubsauger	la aspiradora	Staubsauger • Aspirateur	DE
+a2:1368	A2	Staubsauger	la aspiradora	Staubsauger	LAB
 a2:1374	A2	Stehlampe	la lámpara de pie	Steeluucht	LAB
 a2:1377	A2	Stein	la piedra	Steen	DE
 a2:1380	A2	sterben	morir	stierwen	DE
@@ -2244,7 +2244,7 @@ a2:1382	A2	Stiefel	la bota	Stiwwel	DE
 a2:1385	A2	Stimme	la voz	Stëmm	DE
 a2:1386	A2	stimmen	cuadrar • ser correcto	stëmmen	DE
 a2:1387	A2	stinken	apestar	sténken	LAB
-a2:1389	A2	Stock	el bastón	Stack	DE
+a2:1389	A2	Stock	el bastón	Bengel	LAB
 a2:1390	A2	Stoff	la tela • la sustancia	Stoff • Substanz	LAB
 a2:1391	A2	stolz	orgulloso	houfreg • stolz	DE
 a2:1393	A2	Storch	la cigüeña	Storch	LAB
@@ -2770,7 +2770,7 @@ a2:1129	A2	Raum	el espacio	Raum • Plaz	LAB
 a2:1182	A2	Saal	la sala	Sall	DE
 a2:1645	A2	ausgehen	salir	ausgoen	DE
 a2:899	A2	losfahren	ponerse en marcha	lassfueren	DE
-a2:1337	A2	Soße	la salsa	Zooss • Sauce	DE
+a2:1337	A2	Soße	la salsa	Zooss	LAB
 a2:1357	A2	springen	saltar	sprangen	DE
 a2:695	A2	hüpfen	dar saltos	hopsen • sprangen	DE
 a2:1160	A2	retten	salvar	retten	DE
@@ -2908,7 +2908,7 @@ b1:227	B1	Autoabgase	los gases de escape	Autosgasen • Ofgasen	DE
 b1:228	B1	Autogeschäft	el concesionario	Autosgeschäft • Garage	DE
 b1:229	B1	Autorennen	la carrera de coches	Autosrennen • Autoscourse	DE
 b1:230	B1	Autoverleih	el alquiler de coches	Autosverlounung	DE
-b1:234	B1	Bagger	la excavadora	Bagger • Pelleteuse	DE
+b1:234	B1	Bagger	la excavadora	Bagger	LAB
 b1:235	B1	Güterbahnhof	la estación de mercancías	Gare fir Wueren	LAB
 b1:236	B1	Balken	la viga	Dunn • Träger	LAB
 b1:237	B1	Faschingsball	el baile de carnaval	Fuesbal	DE
@@ -3000,7 +3000,7 @@ b1:441	B1	Biskuit	el bizcocho	Biscuit	LAB
 b1:442	B1	Biss	el mordisco	Bëss	DE
 b1:445	B1	Binde	la venda	Verband • Bandage	LAB
 b1:447	B1	Birke	el abedul	Bierk	DE
-b1:448	B1	Bierstube	la cervecería	Bistro • Bierstuff	DE
+b1:448	B1	Bierstube	la cervecería	Bistro • Béierstuff	LAB
 b1:453	B1	sich blamieren	hacer el ridículo	sech blaméieren	DE
 b1:455	B1	Blase	la vejiga	Blos	DE
 b1:456	B1	blättern	hojear	bliederen	DE
@@ -3063,11 +3063,11 @@ b1:544	B1	Chirurg	el cirujano	Chirurg	DE
 b1:546	B1	Clip	el clip	Clip	DE
 b1:548	B1	College	el colegio universitario	College	DE
 b1:550	B1	Cursor	el cursor	Cursor	DE
-b1:551	B1	Dachboden	el desván	Späicher • Grenier	DE
+b1:551	B1	Dachboden	el desván	Späicher	LAB
 b1:554	B1	daheim	en casa	doheem	DE
 b1:557	B1	Damespiel	las damas	Dammespill	LAB
 b1:560	B1	dankbar	agradecido	dankbar	DE
-b1:566	B1	dasselbe	lo mismo	datselwecht	DE
+b1:566	B1	dasselbe	lo mismo	dat selwecht	LAB
 b1:567	B1	Dauer	la duración	Dauer	DE
 b1:568	B1	Daumen	el pulgar	Daum	DE
 b1:569	B1	dazwischen	en medio	dertëschent	DE
@@ -3081,7 +3081,7 @@ b1:583	B1	Diät	la dieta	Regimm	LAB
 b1:584	B1	dicht	denso	dicht	DE
 b1:585	B1	Dichter	el poeta	Dichter	DE
 b1:590	B1	Dienstreise	el viaje de trabajo	Déngschtrees	DE
-b1:591	B1	dieselbe	la misma	déiselwecht	DE
+b1:591	B1	dieselbe	la misma	déi selwecht	LAB
 b1:592	B1	Diktat	el dictado	Dictée	DE
 b1:593	B1	diktieren	dictar	diktéieren	DE
 b1:594	B1	Diplom	el diploma	Diplom	DE
@@ -3092,7 +3092,7 @@ b1:600	B1	Donner	el trueno	Donner	DE
 b1:603	B1	Drachen	el dragón	Draach	DE
 b1:604	B1	Draht	el alambre	Drot	DE
 b1:605	B1	Drama	el drama	Drama	DE
-b1:606	B1	Drehbuch	el guion	Dréibuch • Skript	DE
+b1:606	B1	Drehbuch	el guion	Dréibuch • Zenario	LAB
 b1:607	B1	Dreieck	el triángulo	Dräieck	DE
 b1:608	B1	dreifach	triple	dräifach	DE
 b1:610	B1	zu dritt	entre tres	zu dräi	DE
@@ -3163,7 +3163,7 @@ b1:735	B1	Elektrizität	la electricidad	Elektrizitéit • Stroum	DE
 b1:736	B1	Element	el elemento	Element	DE
 b1:737	B1	elementar	elemental	elementar	DE
 b1:738	B1	Elend	la miseria	Misär	LAB
-b1:741	B1	Empfänger	el destinatario	Empfänger • Destinataire	DE
+b1:741	B1	Empfänger	el destinatario	Empfänger	LAB
 b1:742	B1	Empfehlung	la recomendación	Recommandatioun • Empfeelung	DE
 b1:747	B1	Endstation	la estación terminal	Terminus • Endstatioun	DE
 b1:748	B1	Energiequelle	la fuente de energía	Energiequell	DE
@@ -3489,7 +3489,7 @@ b1:2783	B1	Strauch	el arbusto	Strauch	DE
 b1:183	B1	Aufrüstung	el rearme	Oprüstung	DE
 b2:228	B2	Bewaffnung	el armamento	Rüstung	LAB
 b1:182	B1	aufrüsten	rearmar	oprüsten	DE
-b2:2267	B2	bewaffnen	armar	bewaffnen	DE
+b2:2267	B2	bewaffnen	armar	mat Waffen ausrüsten	LAB
 b1:1518	B1	klarkommen	arreglárselas	eens ginn • sech debrouilléieren	LAB
 b1:3776	B1	zurechtkommen	desenvolverse	eens ginn	DE
 b1:1556	B1	knüllen	estrujar	zerdruddelen • ausdrécken	LAB
@@ -3692,7 +3692,7 @@ b1:1076	B1	Gerste	la cebada	Geescht	LAB
 b1:1077	B1	Geruch	el olor	Geroch	DE
 b1:1078	B1	Gerücht	el rumor	Gerücht	DE
 b1:1079	B1	gesammelt	recopilado	gesammelt	DE
-b1:1081	B1	Gesamtsumme	el importe total	Gesamtsumm • Total	DE
+b1:1081	B1	Gesamtsumme	el importe total	Gesamtzomm • Total	LAB
 b1:1082	B1	Gesang	el canto	Gesang	DE
 b1:1087	B1	Geschwindigkeit	la velocidad	Vitess • Geschwindegkeet	LAB
 b1:1088	B1	Gesellschaft	la sociedad	Gesellschaft	DE
@@ -4857,7 +4857,7 @@ b1:2336	B1	rostig	oxidado	raschteg	LAB
 b1:2337	B1	Route	la ruta	Route	DE
 b1:2338	B1	Routine	la rutina	Routine	DE
 b1:2339	B1	Rübe	el nabo	Rommel	DE
-b1:2340	B1	Ruck	el tirón	Ruck	DE
+b1:2340	B1	Ruck	el tirón	Hoff	LAB
 b1:2341	B1	Rückfahrkarte	el billete de ida y vuelta	Aller-retour	LAB
 b1:2342	B1	Rückkehr	el regreso	Retour	LAB
 b1:2344	B1	Rückstrahler	el catadióptrico	Kazena	LAB
@@ -5091,7 +5091,7 @@ b1:1877	B1	Mine	la mina	Minn	DE
 b2:194	B2	Bergwerk	la explotación minera • el pozo minero	Minn • Schacht	LAB
 b1:1879	B1	miserabel	pésimo	miserabel	DE
 b2:2695	B2	armselig	miserable	aarmséileg	DE
-b1:578	B1	derselbe	el mismo	deeselwechten	DE
+b1:578	B1	derselbe	el mismo	dee selwechten	LAB
 b1:1906	B1	Moral	la moral	Moral	DE
 b2:1647	B2	sittlich	virtuoso	moralesch	LAB
 b1:2741	B1	sterblich	mortal	stierflech	DE
@@ -6574,7 +6574,7 @@ b2:183	B2	Belieben	el gusto • la voluntad	Gefalen • Wonsch	DE
 b2:185	B2	sich bemächtigen	apoderarse de	sech uneegnen	LAB
 b2:186	B2	Benennung	la designación	Bezeechnung • Ernennung	LAB
 b2:187	B2	Steuerberater	el asesor fiscal	Steierberoder	DE
-b2:188	B2	berechtigen	facultar	berechtegen	DE
+b2:188	B2	berechtigen	facultar	d'Recht ginn	LAB
 b2:189	B2	beredt	elocuente	eloquent	LAB
 b2:190	B2	bereichern	enriquecer	beräicheren	DE
 b2:191	B2	Bergbau	la minería	Biergbau	DE
@@ -6895,7 +6895,7 @@ b2:599	B2	Eisenerz	el mineral de hierro	Eisenäerz	DE
 b2:600	B2	Eisengießerei	la fundición de hierro	Eisegéisserei	DE
 b2:601	B2	eisfrei	libre de hielo	äisfräi	DE
 b2:602	B2	Eisgang	el movimiento del hielo	Äisgang	DE
-b2:603	B2	Eisschnelllauf	el patinaje de velocidad sobre hielo	Schnellaf op Äis	DE
+b2:603	B2	Eisschnelllauf	el patinaje de velocidad sobre hielo	Schnelllaf op Äis	LAB
 b2:604	B2	Eissegeln	la navegación a vela sobre hielo	Äisseegelen	DE
 b2:605	B2	eitel	vanidoso • superficial	agebilt • iwwerflächlech	LAB
 b2:606	B2	Ekel	el asco	Eekel	DE
@@ -7053,7 +7053,7 @@ b2:845	B2	Führerrolle	el papel de líder	Leaderroll	DE
 b2:846	B2	Führernatur	el líder nato	Leader	DE
 b2:847	B2	funken	transmitir por radio	funken	DE
 b2:848	B2	Funker	el/la radiotelegrafista	Funker	DE
-b2:849	B2	Funkspruch	el radiograma	Funkspréch	DE
+b2:849	B2	Funkspruch	el radiograma	Funksproch	LAB
 b2:850	B2	Funkstation	la emisora	Radiosender	LAB
 b2:851	B2	Funkstörung	la interferencia de radio	Funkstéierung	DE
 b2:852	B2	Funkverbindung	la radiocomunicación	Funkverbindung	DE
@@ -7142,7 +7142,7 @@ b2:991	B2	Glasfiber	la fibra de vidrio	Glasfaser	LAB
 b2:992	B2	Glashütte	la fábrica de vidrio	Glasfabrik	LAB
 b2:993	B2	Glasur	el glaseado • el esmalte	Glasur	DE
 b2:994	B2	Glatze	la calva	Glatz	LAB
-b2:995	B2	Stirnglatze	las entradas	Stirplaatz	DE
+b2:995	B2	Stirnglatze	las entradas	Stierglatz	LAB
 b2:996	B2	gleichmütig	ecuánime	roueg • geloossen	LAB
 b2:997	B2	Gleichnis	la parábola	Gläichnis	DE
 b2:1000	B2	gliedern	estructurar	glidderen	DE
@@ -7198,7 +7198,7 @@ b2:1066	B2	Harsch	la costra de nieve	Schnéikuuscht	LAB
 b2:1067	B2	härten	endurecer	haart maachen • ofhäerden	LAB
 b2:1069	B2	Haube	la cofia • la cubierta	Hauf • Iwwerzuch	LAB
 b2:1070	B2	Haushaltung	la economía doméstica	Haushalt	DE
-b2:1071	B2	Hausherr	el dueño de la casa • el anfitrión	Hausheer	DE
+b2:1071	B2	Hausherr	el dueño de la casa • el anfitrión	Haushär	LAB
 b2:1072	B2	Hausrat	los enseres domésticos	Saachen aus dem Haushalt	LAB
 b2:1073	B2	Hautjucken	el picor cutáneo	Bass op der Haut	LAB
 b2:1074	B2	Hautrötung	el enrojecimiento de la piel	rout Plazen op der Haut	LAB
@@ -7518,7 +7518,7 @@ b2:1498	B2	Rechtsberater	el asesor jurídico	Rechtsberoder	DE
 b2:1499	B2	rechtsfähig	con capacidad jurídica	rechtsfäeg	DE
 b2:1500	B2	Rechtsstaat	el Estado de derecho	Rechtsstaat	DE
 b2:1502	B2	Redefreiheit	la libertad de expresión	Meenungsfräiheet	DE
-b2:1508	B2	Regelverstoß	la infracción de las normas	Verstouss géint d'Regelen	DE
+b2:1508	B2	Regelverstoß	la infracción de las normas	Verstouss géint d'Reegelen	LAB
 b2:1510	B2	Regenfront	el frente de lluvia	Reefront	DE
 b2:1514	B2	Reifeprüfung	el examen de bachillerato	Ofschlossexamen	DE
 b2:1515	B2	Reifezeugnis	el título de bachiller	Ofschlossdiplom	DE
@@ -7598,8 +7598,8 @@ b2:1617	B2	schwelen	arder lentamente sin llama	glousen	LAB
 b2:1618	B2	Schwerathletik	los deportes de fuerza	Schwéierathletik	DE
 b2:1620	B2	Schwerpunkt	el centro de gravedad • el punto principal	Schwéierpunkt	DE
 b2:1621	B2	schwinden	disminuir • desvanecerse	noloossen • verschwannen	LAB
-b2:1622	B2	Seenot	la emergencia marítima	Seenout	DE
-b2:1623	B2	Seemacht	la potencia naval	Seemuecht	DE
+b2:1622	B2	Seenot	la emergencia marítima	Séinout	LAB
+b2:1623	B2	Seemacht	la potencia naval	Séimuecht	LAB
 b2:1624	B2	Segelflieger	el/la piloto de planeador	Seegelfligerpilot	DE
 b2:1625	B2	Segelflugzeug	el planeador	Seegelfliger	DE
 b2:1627	B2	Naturseide	la seda natural	Naturseid	DE
@@ -7642,7 +7642,7 @@ b2:1675	B2	Sprechanlage	el portero automático	Interphone	DE
 b2:1676	B2	sprengen	hacer estallar • rociar	sprengen • nätzen	LAB
 b2:1677	B2	Sprengstoff	el explosivo	Sprengstoff	DE
 b2:1678	B2	Spross	el brote • el vástago	Schoss • Nokommen	LAB
-b2:1679	B2	Spruch	el dicho • la sentencia	Spréchwuert • Urteel	DE
+b2:1679	B2	Spruch	el dicho • la sentencia	Sproch • Urteel	LAB
 b2:1680	B2	Spruchband	la pancarta	Transparent • Plakat	LAB
 b2:1681	B2	Spuk	el fantasma • la aparición	Gespenst • Erscheinung	LAB
 b2:1682	B2	spurlos	sin dejar rastro	spuerlos	DE
@@ -7725,7 +7725,7 @@ b2:1806	B2	unanständig	indecente • grosero	onanstänneg • onhéiflech	LAB
 b2:1807	B2	unaufhörlich	incesante	ouni Ophalen • stänneg	DE
 b2:1809	B2	unbebaut	sin cultivar • sin edificar	onbebaut	DE
 b2:1812	B2	unbegründet	infundado	onbegrënnt	DE
-b2:1815	B2	unbemerkbar	imperceptible	onmierkbar	DE
+b2:1815	B2	unbemerkbar	imperceptible	net ze mierken	LAB
 b2:1816	B2	unberechenbar	incalculable • imprevisible	onberechenbar	DE
 b2:1817	B2	unbeschränkt	ilimitado	onbegrenzt • illimitéiert	LAB
 b2:1818	B2	unbestechlich	incorruptible	onbestiechlech	DE
@@ -7765,7 +7765,7 @@ b2:1864	B2	ursprünglich	inicial	ursprénglech	DE
 b2:1866	B2	väterlich	paterno • paternal	vum Papp • wéi e Papp	LAB
 b2:1867	B2	verachten	despreciar	veruechten	LAB
 b2:1868	B2	veraltet	obsoleto	vereelzt • iwwerholl	LAB
-b2:1871	B2	verbittert	amargado	verbittert	DE
+b2:1871	B2	verbittert	amargado	verbattert	LAB
 b2:1873	B2	verdauen	digerir	verdauen	DE
 b2:1874	B2	Verdienst	el mérito	Verdéngscht	DE
 b2:1875	B2	Verdruss	el fastidio • el desagrado	Verdross • Ierger	DE
@@ -7777,7 +7777,7 @@ b2:1888	B2	verführen	seducir	verféieren	DE
 b2:1892	B2	vergiften	envenenar	vergëften	DE
 b2:1893	B2	verhandeln	negociar	verhandelen	DE
 b2:1894	B2	verhasst	odiado	verhaasst	DE
-b2:1895	B2	verheeren	devastar	verwüsten	DE
+b2:1895	B2	verheeren	devastar	zerstéieren	LAB
 b2:1897	B2	Verhör	el interrogatorio	Verhéier	DE
 b2:1899	B2	sich verhören	oír mal	sech verhéieren	DE
 b2:1902	B2	Verleger	el editor	Editeur	LAB
@@ -7812,7 +7812,7 @@ b2:1957	B2	verwickeln	enredar • implicar	verwéckelen	DE
 b2:1959	B2	Verwirrung	la confusión • el desconcierto	Duercherneen • Konfusioun	LAB
 b2:1960	B2	verwöhnen	mimar	verwinnen	DE
 b2:1961	B2	verwundern	asombrar	verwonneren	DE
-b2:1963	B2	Verwüstung	la devastación	Verwüstung	DE
+b2:1963	B2	Verwüstung	la devastación	Zerstéierung	LAB
 b2:1965	B2	verzögern	demorar	verzögeren • verréckelen	LAB
 b2:1966	B2	sich verzögern	demorarse	sech verzögeren	DE
 b2:1967	B2	verzollen	declarar en aduana	verzollen	DE
@@ -7838,8 +7838,8 @@ b2:2005	B2	Vorstrafe	los antecedentes penales	Virstrof	DE
 b2:2006	B2	vortragen	exponer • recitar	virdroen • presentéieren	DE
 b2:2008	B2	Vorverkauf	la venta anticipada	Virverkaf	DE
 b2:2009	B2	Vorwahl	el prefijo telefónico	Virwal • Indicatif	LAB
-b2:2010	B2	Vorwand	el pretexto	Virwand • Prétexte	DE
-b2:2011	B2	Vorwort	el prefacio	Virwuert • Préface	DE
+b2:2010	B2	Vorwand	el pretexto	Virwand	LAB
+b2:2011	B2	Vorwort	el prefacio	Virwuert • Preface	LAB
 b2:2012	B2	Vorwurf	el reproche	Reproche • Virworf	DE
 b2:2015	B2	Wacholder	el enebro	Wakelter	DE
 b2:2016	B2	Wachsamkeit	la vigilancia	Opmierksamkeet • Iwwerwaachung	LAB
@@ -7862,11 +7862,11 @@ b2:2038	B2	Wegwerfware	el artículo desechable	Produkt fir ewechzegeheien	LAB
 b2:2041	B2	Wehrpflicht	el servicio militar obligatorio	Militärflicht	DE
 b2:2043	B2	Weinbau	la viticultura	Wäibau	DE
 b2:2045	B2	weitsichtig	previsor • hipermétrope	wäitsiichteg	DE
-b2:2046	B2	Welpe	el cachorro	Welpen • jonken Hond	DE
+b2:2046	B2	Welpe	el cachorro	jonken Hond	LAB
 b2:2047	B2	Weltlage	la situación internacional	Weltlag	DE
 b2:2048	B2	Weltmacht	la potencia mundial	Weltmuecht	DE
 b2:2049	B2	Weltraumfahrt	el viaje espacial	Weltraumfaart	DE
-b2:2050	B2	Wendepunkt	el punto de inflexión	Wendepunkt	DE
+b2:2050	B2	Wendepunkt	el punto de inflexión	Wendung	LAB
 b2:2051	B2	Werft	el astillero	Werft	DE
 b2:2052	B2	Werkbank	el banco de trabajo	Wierkbänk	DE
 b2:2053	B2	Werkhalle	la nave industrial	Wierkhal • Atelier	DE
@@ -7903,7 +7903,7 @@ b2:2121	B2	diesmal	esta vez	dës Kéier	DE
 b2:2122	B2	Fang	la captura	Fang	DE
 b2:2124	B2	Wolf	el lobo	Wollef	DE
 b2:2125	B2	womit	con qué	mat wat	DE
-b2:2126	B2	Diener	el criado	Dénger	DE
+b2:2126	B2	Diener	el criado	Kniecht	LAB
 b2:2127	B2	Kilo	el kilo	Kilo	DE
 b2:2129	B2	Euro	el euro	Euro	DE
 b2:2130	B2	verziehen	torcer el gesto	d'Gesiicht verzéien	LAB
@@ -7981,7 +7981,7 @@ b2:2284	B2	flehen	suplicar	bieden	DE
 b2:2285	B2	Graf	el conde	Grof	LAB
 b2:2286	B2	Klo	el inodoro	Toilette	DE
 b2:2287	B2	ruinieren	arruinar	ruinéieren	DE
-b2:2288	B2	Senator	el senador	Senator	DE
+b2:2288	B2	Senator	el senador	Senateur	LAB
 b2:2289	B2	zu Recht	con razón	zu Recht	DE
 b2:2290	B2	kontaktieren	contactar	kontaktéieren	DE
 b2:2292	B2	piepen	pitar	piipsen	DE
@@ -8192,7 +8192,7 @@ b2:2677	B2	Depression	la depresión	Depressioun	DE
 b2:2680	B2	Bischof	el obispo	Bëschof	DE
 b2:2681	B2	Anwesen	la finca	Proprietéit	DE
 b2:2682	B2	liebevoll	cariñoso	zäertlech	LAB
-b2:2684	B2	Eindringling	el intruso	Andréngling	DE
+b2:2684	B2	Eindringling	el intruso	Abriecher	LAB
 b2:2685	B2	psychologisch	psicológico	psychologesch	DE
 b2:2688	B2	elektronisch	electrónico	elektronesch	DE
 b2:2689	B2	zueinander	el uno al otro	zueneen	DE
@@ -8367,7 +8367,7 @@ c1:91	C1	Jahreseinkommen	la renta anual	Joresakommes	DE
 c1:92	C1	Kabelanschluss	la conexión por cable	Kabeluschloss	LAB
 c1:93	C1	Kabelfernsehen	la televisión por cable	Kabelfernseh	DE
 c1:94	C1	Kaltwasserhahn	el grifo de agua fría	Kalwaasserkrunn	DE
-c1:95	C1	Pressekampagne	la campaña de prensa	Pressekampagne	DE
+c1:95	C1	Pressekampagne	la campaña de prensa	Pressecampagne	LAB
 c1:96	C1	Kandidatenliste	la lista de candidatos	Kandidatelëscht	DE
 c1:100	C1	krampfhaft	espasmódico • forzado	wéi e Kramp • gezwongen	LAB
 c1:101	C1	Krankheitsbild	el cuadro clínico	Krankheetsbild	DE
@@ -8376,7 +8376,7 @@ c1:106	C1	Meinungsumfrage	la encuesta de opinión	Meenungsëmfro • Sondage	DE
 c1:107	C1	Menschenrechte	los derechos humanos	Mënscherechter	DE
 c1:108	C1	Ministerium	el ministerio	Ministère	DE
 c1:109	C1	Missverständnis	el malentendido	Mëssverständnes	LAB
-c1:110	C1	Modezeitschrift	la revista de moda	Moudemagazin	DE
+c1:110	C1	Modezeitschrift	la revista de moda	Moudemagasinn	LAB
 c1:112	C1	Morgengymnastik	la gimnasia matutina	Moiesgymnastik	DE
 c1:113	C1	nahrhaft	nutritivo	narhaft	DE
 c1:114	C1	Nationaltracht	el traje típico	Truecht	LAB
@@ -8402,11 +8402,11 @@ c1:141	C1	Schraubenzieher	el destornillador	Schrauwenzéier	DE
 c1:142	C1	Schutzumschlag	la sobrecubierta	Schutzëmschlag	DE
 c1:143	C1	Schwiegereltern	los suegros	Schwéierelteren	DE
 c1:144	C1	Schwiegermutter	la suegra	Schwéiermamm	DE
-c1:145	C1	Schwiegertochter	la nuera	Schwéierduechter	DE
+c1:145	C1	Schwiegertochter	la nuera	Schnauer	LAB
 c1:146	C1	Schwiegervater	el suegro	Schwéierpapp	DE
 c1:147	C1	Selbstbedienung	el autoservicio	Selfservice	LAB
 c1:148	C1	Stabhochspringen	el salto con pértiga	Stabhéichsprong	DE
-c1:149	C1	Stadtrundfahrt	el recorrido turístico por la ciudad	Stadronnfaart	DE
+c1:149	C1	Stadtrundfahrt	el recorrido turístico por la ciudad	Tour duerch d'Stad	LAB
 c1:150	C1	stecken bleiben	atascarse	stieche bleiwen	DE
 c1:152	C1	Steuererklärung	la declaración de impuestos	Steiererklärung	DE
 c1:153	C1	Strampelhöschen	el pelele de bebé	Strampelbox	LAB
@@ -8481,7 +8481,7 @@ c1:263	C1	dessen ungeachtet	a pesar de ello	trotzdeem	DE
 c1:264	C1	Nachrichtendienst	el servicio de inteligencia	Geheimdéngscht • Noriichtendéngscht	DE
 c1:265	C1	Rettungsdienst	el servicio de rescate	Rettungsdéngscht	DE
 c1:267	C1	dienstpflichtig	sujeto al servicio militar	militärflichteg	DE
-c1:268	C1	diensttauglich	apto para el servicio militar	déngschttauglech	DE
+c1:268	C1	diensttauglich	apto para el servicio militar	fäeg fir de Militärdéngscht	LAB
 c1:269	C1	Dieseltreibstoff	el gasóleo	Diesel	DE
 c1:270	C1	Diplomatie	la diplomacia	Diplomatie	DE
 c1:272	C1	Dirigentenstab	la batuta	Baguette	LAB
@@ -8493,9 +8493,9 @@ c1:279	C1	eingeschrieben	certificado • inscrito	ageschriwwen • recommandéie
 c1:281	C1	Einkommensteuer	el impuesto sobre la renta	Akommessteier	DE
 c1:283	C1	einreden	hacer creer • tratar de convencer	arieden	LAB
 c1:284	C1	sich einschmeicheln	ganarse el favor	sech bäischmieren	LAB
-c1:286	C1	Einspruchsrecht	el derecho de objeción • el derecho de veto	Asproochsrecht • Veto	DE
+c1:286	C1	Einspruchsrecht	el derecho de objeción • el derecho de veto	Vetorecht	LAB
 c1:288	C1	Einverständnis	el acuerdo • el consentimiento	Accord • Averständnes	LAB
-c1:289	C1	Eisenbahnunglück	el accidente ferroviario	Eisebunnsonglück	DE
+c1:289	C1	Eisenbahnunglück	el accidente ferroviario	Eisebunnsongléck	LAB
 c1:290	C1	Eisenbahnverkehr	el tráfico ferroviario	Eisebunnsverkéier	DE
 c1:292	C1	Elementarbegriff	el concepto básico	Grondbegrëff	DE
 c1:293	C1	Elementarregel	la regla básica	Grondreegel	DE
@@ -8518,7 +8518,7 @@ c1:315	C1	Fortbildungskurse	los cursos de formación continua	Weiderbildungscour
 c1:316	C1	fortgeschritten	avanzado	fortgeschratt • avancéiert	DE
 c1:317	C1	fortschrittlich	progresista	fortschrëttlech • progressiv	DE
 c1:318	C1	Freilichtmuseum	el museo al aire libre	Fräiliichtmusée	DE
-c1:319	C1	Friedensangebot	la oferta de paz	Friddensugebot	DE
+c1:319	C1	Friedensangebot	la oferta de paz	Friddensangebot	LAB
 c1:320	C1	Friedensvertrag	el tratado de paz	Friddensvertrag	DE
 c1:321	C1	Friedenspolitik	la política de paz	Friddenspolitik	DE
 c1:322	C1	Fuhrunternehmen	la empresa de transportes	Transportfirma • Spediteur	DE
@@ -8537,7 +8537,7 @@ c1:334	C1	Geisterstunde	la hora de los fantasmas	Geeschterstonn	DE
 c1:335	C1	geistesabwesend	distraído	zerstreet	LAB
 c1:336	C1	geisteskrank	mentalmente enfermo	geeschteskrank	DE
 c1:337	C1	geistesschwach	con discapacidad intelectual	mat enger geeschteger Behënnerung	LAB
-c1:338	C1	Geländefahrt	el recorrido todoterreno	Gelännfaart • Offroad	DE
+c1:338	C1	Geländefahrt	el recorrido todoterreno	Faart am Terrain	LAB
 c1:340	C1	gelegentlich	esporádicamente	heiansdo • geleeëntlech	DE
 c1:341	C1	Gemäldegalerie	la galería de pintura	Konschtgalerie	LAB
 c1:342	C1	Gemäldesammlung	la colección de pinturas	Sammlung vun Tabloen	LAB
@@ -8549,7 +8549,7 @@ c1:347	C1	Generalstreik	la huelga general	Generalstreik	DE
 c1:348	C1	genmanipuliert	modificado genéticamente	genmanipuléiert • genetesch verännert	DE
 c1:349	C1	Gepäckschein	el resguardo de equipaje	Gepäckschäin	DE
 c1:351	C1	geradebiegen	enderezar • corregir	riichtbéien • an d'Rei bréngen	DE
-c1:352	C1	Schwurgericht	el tribunal del jurado	Geschworenegeriicht • Cour d'assises	DE
+c1:352	C1	Schwurgericht	el tribunal del jurado	Cour d'assises	LAB
 c1:353	C1	Gerichtshof	la sala judicial • el tribunal	Geriichtshaff	DE
 c1:354	C1	geringschätzig	desdeñoso	verächtlech	LAB
 c1:355	C1	Gesamteindruck	la impresión general	Gesamtandrock	DE
@@ -8629,7 +8629,7 @@ c1:444	C1	Pressevertreter	el/la representante de la prensa	Pressevertrieder	DE
 c1:445	C1	Presseerklärung	el comunicado de prensa	Presseerklärung • Communiqué	DE
 c1:446	C1	Produktionskosten	los costes de producción	Produktiounskäschten	DE
 c1:447	C1	Produktionsweise	el modo de producción	Produktiounsweis	DE
-c1:448	C1	Rangierbahnhof	la estación de clasificación	Rangéierbunnhaff	DE
+c1:448	C1	Rangierbahnhof	la estación de clasificación	Triage	LAB
 c1:449	C1	rätselhaft	enigmático	rätselhaft • mysteriéis	DE
 c1:450	C1	Raumausstatter	el decorador de interiores	Decorateur	LAB
 c1:451	C1	Rechenschaft	la rendición de cuentas • la responsabilidad	Rechenschaft • Verantwortung	LAB
@@ -8641,7 +8641,7 @@ c1:457	C1	Rentenanspruch	el derecho a pensión	Pensiounsurecht	DE
 c1:459	C1	republikanisch	republicano	republikanesch	DE
 c1:460	C1	Sanktion	la sanción	Sanktioun	DE
 c1:461	C1	sanktionieren	sancionar	sanktionéieren • guttheeschen	DE
-c1:462	C1	Lüftungsschacht	el conducto de ventilación	Lëftungsschacht	DE
+c1:462	C1	Lüftungsschacht	el conducto de ventilación	Ventilatiounsschacht	LAB
 c1:463	C1	Scheidungsgrund	la causa de divorcio	Scheedungsgrond	DE
 c1:464	C1	Schicksalsschlag	el revés del destino	Schicksalsschlag	DE
 c1:466	C1	Anklageschrift	el escrito de acusación	Ukloschrëft	DE
@@ -8650,7 +8650,7 @@ c1:468	C1	Segelflugsport	el vuelo a vela	Seegelfluchsport	DE
 c1:469	C1	Selbstverwaltung	el autogobierno • la autonomía administrativa	Selbstverwaltung	DE
 c1:470	C1	selbstzufrieden	satisfecho de sí mismo	selbstzefridden	DE
 c1:471	C1	Sensationsmeldung	la noticia sensacional	Sensatiounsmeldung	DE
-c1:472	C1	sesshaft	sedentario	sesshaft	DE
+c1:472	C1	sesshaft	sedentario	mat engem feste Wunnsëtz	LAB
 c1:473	C1	Sinfonieorchester	la orquesta sinfónica	Symphonieorchester	DE
 c1:475	C1	Konfliktsituation	la situación de conflicto	Konfliktsituatioun	DE
 c1:477	C1	Sommersonnenwende	el solsticio de verano	Summersonnewend	DE
@@ -8685,7 +8685,7 @@ c1:521	C1	sich verschließen	cerrarse • aislarse	sech verschléissen • sech 
 c1:523	C1	verschlüsseln	cifrar • codificar	verschlësselen	DE
 c1:524	C1	verschreiben	recetar	verschreiwen	DE
 c1:527	C1	Versuchsanlage	la instalación de pruebas	Versuchsanlag	DE
-c1:528	C1	Versuchsgelände	el campo de pruebas	Testgelänn	DE
+c1:528	C1	Versuchsgelände	el campo de pruebas	Testterrain	LAB
 c1:529	C1	Versuchsreihe	la serie de pruebas	Versuchsrei	DE
 c1:530	C1	verunglücken	sufrir un accidente	veronglécken	DE
 c1:531	C1	verurteilen	condenar	verurteelen	LAB
@@ -8695,7 +8695,7 @@ c1:536	C1	Volksabstimmung	el referéndum • el plebiscito	Referendum • Vollek
 c1:537	C1	Volksbefragung	la consulta popular	Volleksbefroung • Referendum	DE
 c1:538	C1	Vollversammlung	el pleno • la asamblea general	Vollversammlung • Assemblée générale	DE
 c1:542	C1	Waffenschein	la licencia de armas	Waffeschäin • Waffepermis	DE
-c1:545	C1	Wäscheschleuder	la centrifugadora de ropa	Wäschzentrifuge	DE
+c1:545	C1	Wäscheschleuder	la centrifugadora de ropa	Essoreuse	LAB
 c1:546	C1	Wasserheilanstalt	el centro de hidroterapia	Waasserkueranstalt	DE
 c1:547	C1	Wasserkraftwerk	la central hidroeléctrica	Waasserkraaftwierk	DE
 c1:548	C1	Wasserversorgung	el abastecimiento de agua	Waasserversuergung	DE
@@ -8723,7 +8723,7 @@ c2:5	C2	veranschaulichen	ilustrar	illustréieren	LAB
 c2:7	C2	Sorgfaltspflicht	el deber de diligencia	Suergfaltsflicht	DE
 c2:8	C2	Anfangsbuchstabe	la letra inicial	Ufanksbuschtaf • Initial	DE
 c2:10	C2	Abschlussprüfung	el examen final	Ofschlossexamen	DE
-c2:11	C2	Arbeitserlaubnis	el permiso de trabajo	Aarbechtserlaabnes • Aarbechtspermis	DE
+c2:11	C2	Arbeitserlaubnis	el permiso de trabajo	Aarbechtserlabnes • Aarbechtspermis	LAB
 c2:12	C2	Teilnehmerausweis	la acreditación de participante	Participantenausweis	DE
 c2:13	C2	batteriebetrieben	a pilas	mat Batterie bedriwwen	DE
 c2:14	C2	beaufsichtigen	supervisar	iwwerwaachen	LAB
@@ -8737,13 +8737,13 @@ c2:21	C2	Benzinkanister	el bidón de gasolina	Bensinnskanister	DE
 c2:22	C2	Benzinverbrauch	el consumo de gasolina	Bensinnsverbrauch	DE
 c2:24	C2	berücksichtigen	tomar en consideración	berücksichtegen	LAB
 c2:25	C2	Berufsausbildung	la formación profesional	Beruffsausbildung	DE
-c2:26	C2	Tintenstrahldrucker	la impresora de inyección de tinta	Tëntestrahldrécker	DE
+c2:26	C2	Tintenstrahldrucker	la impresora de inyección de tinta	Tëntestraldrécker	LAB
 c2:27	C2	Gewichtseinheit	la unidad de peso	Gewiichtseenheet	DE
 c2:29	C2	entgegenkommen	salir al encuentro • hacer concesiones	entgéintkommen	DE
 c2:30	C2	Gebrauchtwagen	el coche de segunda mano	Occasiounsauto • Occasioun	DE
 c2:32	C2	Gehaltsabrechnung	el recibo de nómina	Paiziedel	LAB
 c2:34	C2	Gehirnerschütterung	la conmoción cerebral	Gehirnerschütterung	LAB
-c2:35	C2	Gepäckaufbewahrung	la consigna	Gepäckopbewaarung • Consigne	DE
+c2:35	C2	Gepäckaufbewahrung	la consigna	Consigne	LAB
 c2:38	C2	Geschenkgutschein	la tarjeta regalo	Kaddosbong	DE
 c2:39	C2	Geschenkpackung	el envoltorio de regalo	Kaddosverpackung	DE
 c2:40	C2	Gleichheitszeichen	el signo de igualdad	Gläichheetszeechen	DE
@@ -8775,7 +8775,7 @@ c2:75	C2	Windschutzscheibe	el parabrisas	Glace	LAB
 c2:76	C2	Sehenswürdigkeit	el lugar de interés	Attraktioun	LAB
 c2:77	C2	Abenteuergeschichte	el relato de aventuras	Abenteuergeschicht	DE
 c2:78	C2	Abgeordnetenhaus	la cámara de diputados	Parlament • Chamber	DE
-c2:79	C2	Aufenthaltsgenehmigung	el permiso de residencia	Openthaltsgeneemegung • Openthaltserlaabnes	DE
+c2:79	C2	Aufenthaltsgenehmigung	el permiso de residencia	Openthaltsgeneemegung • Openthaltserlabnes	LAB
 c2:80	C2	Gedankenaustausch	el intercambio de ideas	Gedankenaustausch	DE
 c2:81	C2	Behindertenausweis	el certificado de discapacidad	Behënnertenausweis	DE
 c2:82	C2	Baugenossenschaft	la cooperativa de viviendas	Baugenossenschaft	DE
@@ -8797,7 +8797,7 @@ c2:98	C2	Sittlichkeitsdelikt	el delito contra la moral	Sittlechkeetsdelikt	DE
 c2:99	C2	Rauschgiftdezernat	la brigada de estupefacientes	Drogepolice	LAB
 c2:100	C2	Dialektik	la dialéctica	Dialektik	DE
 c2:101	C2	Bereitschaftsdienst	el servicio de guardia	Bereetschaftsdéngscht • Permanence	DE
-c2:102	C2	Durchfuhrerlaubnis	el permiso de tránsito	Transiterlaabnes	DE
+c2:102	C2	Durchfuhrerlaubnis	el permiso de tránsito	Transiterlabnes	LAB
 c2:105	C2	Durchschnittsverdienst	el salario medio	Duerchschnëttsverdéngscht	DE
 c2:106	C2	Durchschnittsleistung	el rendimiento medio	Duerchschnëttsleeschtung	DE
 c2:107	C2	Durchschnittsmensch	la persona corriente	Duerchschnëttsmënsch	DE
@@ -8857,7 +8857,7 @@ c2:167	C2	Koalitionspartner	el socio de coalición	Koalitiounspartner	DE
 c2:168	C2	Koalitionsregierung	el gobierno de coalición	Koalitiounsregierung	DE
 c2:169	C2	Kriegsentschädigung	la reparación de guerra	Krichsentschiedegung • Reparatiounen	DE
 c2:170	C2	Lebenserhaltungstrieb	el instinto de supervivencia	Iwwerliewensinstinkt	LAB
-c2:171	C2	Lebenshaltungskosten	el coste de la vida	Liewenshaltungskäschten	DE
+c2:171	C2	Lebenshaltungskosten	el coste de la vida	Liewenskäschten	LAB
 c2:172	C2	Lebensversicherung	el seguro de vida	Liewensversécherung	DE
 c2:174	C2	Mannschaftskampf	la competición por equipos	Mannschaftskampf	DE
 c2:175	C2	Marktwirtschaft	la economía de mercado	Maartwirtschaft	DE
