@@ -2,8 +2,11 @@
 
 Spānijas kurss paliek pamats. Šeit ir TIKAI tie ieraksti, kur Meksikā saka citādi. Lietotne šo mapi neielādē; varianta izvēle būs pēc dzinēja pārbūves.
 
-- `vardi.tsv` — 426 vārdi: `id`, `es` (kursa ieraksts), `mx` (visa ieraksta aizvietotājs), `veids`, `drosiba`, `avots`.
+- `vardi.tsv` — 433 vārdi: `id`, `es` (kursa ieraksts), `mx` (visa ieraksta aizvietotājs), `veids`, `drosiba`, `avots`.
 - `teikumi.tsv` — 65 teikumi: `idx`, pārējais tāpat.
+- `kartites.tsv` — 1195 vietas 564 skaidrojošajās kartītēs (no 1300): `id`, `lauks`, `es`, `mx`, `veids`, `drosiba`, `pamats`. Lauks: `es` galvenais vārds, `forms` formas (atdala ` | `), `e0`–`e4` piemērs, `c0`–`c2` salīdzinājuma piemērs (daļa pirms „ – ”), `w0`–`w2` salīdzinājuma vārds. Spāņu teksts visās 32 valodās ir vienāds, tāpēc vienu reizi derīgs visām.
+- `kartites-pamati.tsv` — katrs vārdu pāris, uz ko balstās kartīšu izmaiņas, ar avotu; `pamats` atsaucas uz to.
+- `kartites-teksti.tsv` — 354 kartītes, kuru skaidrojums, padoms vai „Svarīgi” Meksikai jāpārskata (nav pārrakstīts).
 - `veids`: M — jāmaina (Meksikā nelieto, cita nozīme vai rupjš), P — ieteicams (saprot, bet saka citādi), R — cita rakstība, uzsvars vai dzimte.
 - `drosiba`: A — avots norāda Meksiku vai Ameriku, vai ir no Meksikas; B — vārdnīcā sinonīms bez Meksikas atzīmes.
 - Tulkojumi 32 valodās NEMAINĀS: nozīme ir tā pati, tos ņem no `lang/<l>/vardi.tsv` pēc `id`.
@@ -16,6 +19,8 @@ Spānijas kurss paliek pamats. Šeit ir TIKAI tie ieraksti, kur Meksikā saka ci
 
 ## Vēl nav izdarīts
 - 39 vārdi un 8 teikumi bez avota (saraksts projektā: claude/meksikas-spanu-vardi.md); tur paliek Spānijas vārds.
-- Skaidrojošās kartītes (`cards/`): nav pārskatītas.
+- Kartīšu skaidrojumi (`kartites-teksti.tsv`): vispirms latviski, lietotāja pārbaude, tad 31 valoda. 45 kartītēm mainās galvenais vārds; 56 tikai piemin Spāniju vai Ameriku un var palikt.
+- Kartītēs saliktā pagātne (he comprado) atstāta: Meksikā to saprot, bet par nesen notikušo biežāk saka compré.
+- Dažu salīdzinājumu nozīme Meksikā sašaurinās (el piso — stāvs, grīda; el billete — banknote; suspender — atcelt): jālabo kopā ar skaidrojumiem.
 - Kad ieviesīs lietotnē: daži `mx` vārdi kursā jau ir citā ierakstā (tejer, la bolsa, la comida, el piso, el banco, la tarea u. c.) — jāizlemj par dublikātiem. „el boleto” kursā ir arī baravika (b1:2739).
 - Audio es-MX.

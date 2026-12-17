@@ -1,0 +1,1196 @@
+id	lauks	es	mx	veids	drosiba	pamats
+a1:6	e0	Vivimos en un piso pequeño.	Vivimos en un departamento pequeño.	M	A	piso → departamento
+a1:17	e3	Las entradas cuestan diez euros a partir de mayo.	Los boletos cuestan diez euros a partir de mayo.	M	A	entrada → boleto
+a1:18	e2	Trabajo por la tarde.	Trabajo en la tarde.	P	A	por la tarde → en la tarde
+a1:18	e3	El sábado por la noche salimos.	El sábado en la noche salimos.	P	A	por la noche → en la noche
+a1:18	c1	Me levanto por la mañana.	Me levanto en la mañana.	P	A	por la mañana → en la mañana
+a1:20	es	por la tarde	en la tarde	P	A	vardi.tsv
+a1:20	forms	por la tarde | por la mañana | por la noche	en la tarde | en la mañana | en la noche	P	A	por la mañana → en la mañana; por la tarde → en la tarde; por la noche → en la noche
+a1:20	e0	Estudio por la tarde.	Estudio en la tarde.	P	A	por la tarde → en la tarde
+a1:20	e1	Por la tarde vamos al parque.	En la tarde vamos al parque.	P	A	por la tarde → en la tarde
+a1:20	e4	Los domingos por la tarde descanso.	Los domingos en la tarde descanso.	P	A	por la tarde → en la tarde
+a1:20	w0	por la mañana	en la mañana	P	A	por la mañana → en la mañana
+a1:20	c0	Corro por la mañana.	Corro en la mañana.	P	A	por la mañana → en la mañana
+a1:20	w1	por la noche	en la noche	P	A	por la noche → en la noche
+a1:20	c1	Leo por la noche.	Leo en la noche.	P	A	por la noche → en la noche
+a1:28	e1	Llegamos a Madrid por la noche.	Llegamos a Madrid en la noche.	P	A	por la noche → en la noche
+a1:30	e0	Me pongo la chaqueta y salgo.	Me pongo la chamarra y salgo.	M	A	chaqueta → chamarra
+a1:30	c2	Hoy llevo vaqueros.	Hoy llevo pantalones de mezclilla.	M	A	vaqueros → pantalones de mezclilla
+a1:48	c2	Incluso mi abuela usa el móvil.	Incluso mi abuela usa el celular.	M	A	móvil → celular
+a1:57	e3	Saca el móvil de la bolsa.	Saca el celular de la bolsa.	M	A	móvil → celular
+a1:68	e1	¿Te bañas o te duchas?	¿Te bañas en la tina o en la regadera?	M	A	ducharse → bañarse; ducha → regadera
+a1:68	e2	Me baño en la piscina todos los días.	Me baño en la alberca todos los días.	M	A	piscina → alberca
+a1:68	e3	Ana baña al niño por la noche.	Ana baña al niño en la noche.	P	A	por la noche → en la noche
+a1:68	w1	ducharse	bañarse	M	A	ducharse → bañarse
+a1:68	c1	Me ducho por la mañana.	Me baño en la mañana.	M	A	por la mañana → en la mañana; ducharse → bañarse
+a1:77	e4	Comenzó a llover por la tarde.	Comenzó a llover en la tarde.	P	A	por la tarde → en la tarde
+a1:93	e3	Aquí tiene su billete.	Aquí tiene su boleto.	M	A	billete → boleto
+a1:101	e4	He quedado con Marta a las seis.	Quedé de verme con Marta a las seis.	P	B	quedar (con alguien) → verse
+a1:101	c0	¿Quedamos mañana?	¿Nos vemos mañana?	P	B	quedar (con alguien) → verse
+a1:102	e0	¿Me dejas un lápiz?	¿Me prestas un lápiz?	P	B	dejar (aizdot) → prestar
+a1:102	e1	Escribe con lápiz, no con bolígrafo.	Escribe con lápiz, no con pluma.	P	A	bolígrafo → pluma
+a1:102	w0	el bolígrafo	la pluma	P	A	bolígrafo → pluma
+a1:102	c0	Firma con bolígrafo.	Firma con pluma.	P	A	bolígrafo → pluma
+a1:106	e4	Se necesita camarero.	Se necesita mesero.	M	A	camarero → mesero
+a1:132	w2	vuestro	de ustedes	M	A	vosotros → ustedes
+a1:132	c2	Vuestra casa es bonita.	La casa de ustedes es bonita.	M	A	vosotros → ustedes
+a1:149	w2	vosotros	ustedes	M	A	vosotros → ustedes
+a1:149	c2	¿Vosotros venís?	¿Ustedes vienen?	M	A	vosotros → ustedes
+a1:150	e2	Aquí no se puede aparcar.	Aquí no se puede estacionar.	M	A	aparcar → estacionar
+a1:150	c0	Sé conducir.	Sé manejar.	M	A	conducir → manejar
+a1:154	e3	—¿Cuántos billetes? —Uno, por favor.	—¿Cuántos boletos? —Uno, por favor.	M	A	billete → boleto
+a1:170	es	os • vosotros	les • ustedes	M	A	vardi.tsv
+a1:170	forms	os | vosotros | vosotras	les | ustedes	M	A	vosotros → ustedes
+a1:170	e0	¿Vosotros sois de aquí?	¿Ustedes son de aquí?	M	A	vosotros → ustedes
+a1:170	e1	Os espero en la estación.	Los espero en la estación.	M	A	vosotros → ustedes
+a1:170	e2	Os traigo un regalo.	Les traigo un regalo.	M	A	vosotros → ustedes
+a1:170	e3	Este pastel es para vosotras.	Este pastel es para ustedes.	M	A	vosotros → ustedes
+a1:170	e4	¿Venís con nosotros?	¿Vienen con nosotros?	M	A	vosotros → ustedes
+a1:170	w2	vuestro	de ustedes	M	A	vosotros → ustedes
+a1:170	c2	¿Es vuestro coche?	¿Es el coche de ustedes?	M	A	vosotros → ustedes
+a1:172	forms	ir en | conducir | conduces	ir en | manejar | manejas	M	A	conducir → manejar
+a1:172	e3	¿Conduces tú o conduzco yo?	¿Manejas tú o manejo yo?	M	A	conducir → manejar
+a1:172	w0	conducir	manejar	M	A	conducir → manejar
+a1:172	c0	No sé conducir.	No sé manejar.	M	A	conducir → manejar
+a1:172	w2	coger	tomar	M	A	coger → tomar, agarrar
+a1:172	c2	Cojo el autobús.	Tomo el autobús.	M	A	coger → tomar, agarrar
+a1:187	e0	No encuentro mi móvil.	No encuentro mi celular.	M	A	móvil → celular
+a1:187	e1	¿Has encontrado piso?	¿Has encontrado departamento?	M	A	piso → departamento
+a1:218	es	el fútbol	el futbol	R	A	vardi.tsv
+a1:218	forms	fútbol | futbolista	futbol | futbolista	R	A	fútbol → futbol
+a1:218	e0	Los sábados juego al fútbol.	Los sábados juego futbol.	R	A	fútbol → futbol
+a1:218	e1	¿Te gusta el fútbol?	¿Te gusta el futbol?	R	A	fútbol → futbol
+a1:218	e2	Vemos el partido de fútbol en el bar.	Vemos el partido de futbol en el bar.	R	A	fútbol → futbol
+a1:218	w2	el baloncesto	el basquetbol	M	A	baloncesto → basquetbol
+a1:218	c2	Juego al baloncesto.	Juego basquetbol.	M	A	baloncesto → basquetbol
+a1:223	c2	¿Me dejas tu bici?	¿Me prestas tu bici?	P	B	dejar (aizdot) → prestar
+a1:243	c2	Tu móvil es igual que el mío.	Tu celular es igual que el mío.	M	A	móvil → celular
+a1:250	c2	El piso es pequeño.	El departamento es pequeño.	M	A	piso → departamento
+a1:254	c2	El tomate es rojo.	El jitomate es rojo.	M	A	tomate → jitomate
+a1:265	e0	¿Me sujetas el bolso un momento?	¿Me sujetas la bolsa un momento?	M	A	bolso → bolsa
+a1:277	e2	Ayudo a mi hijo con los deberes.	Ayudo a mi hijo con la tarea.	M	B	deberes → tarea
+a1:287	e2	Escucho la radio por la mañana.	Escucho la radio en la mañana.	P	A	por la mañana → en la mañana
+a1:292	es	vosotros	ustedes	M	A	vardi.tsv
+a1:292	forms	vosotros | vosotras | habláis | coméis | vivís | sois | estáis | venid	ustedes | hablan | comen | viven | son | están | vengan	M	A	vosotros → ustedes
+a1:292	e0	¿Vosotros habláis inglés?	¿Ustedes hablan inglés?	M	A	vosotros → ustedes
+a1:292	e1	¿De dónde sois?	¿De dónde son?	M	A	vosotros → ustedes
+a1:292	e2	¿Estáis cansadas, chicas?	¿Están cansadas, chicas?	M	A	vosotros → ustedes
+a1:292	e3	Venid a cenar mañana.	Vengan a cenar mañana.	M	A	vosotros → ustedes
+a1:292	w1	os	les • los	M	A	vosotros → ustedes
+a1:292	c1	Os llamo mañana.	Los llamo mañana.	M	A	vosotros → ustedes
+a1:292	w2	vuestro	de ustedes	M	A	vosotros → ustedes
+a1:292	c2	¿Dónde está vuestra casa?	¿Dónde está la casa de ustedes?	M	A	vosotros → ustedes
+a1:304	c0	Este móvil es nuevo.	Este celular es nuevo.	M	A	móvil → celular
+a1:320	e1	Las entradas cuestan veinte euros.	Los boletos cuestan veinte euros.	M	A	entrada → boleto
+a1:349	e4	Dormimos en una tienda de campaña.	Dormimos en una casa de campaña.	M	A	tienda de campaña → casa de campaña
+a1:351	w1	el suelo	el piso	P	A	suelo → piso
+a1:351	c1	El libro está en el suelo.	El libro está en el piso.	P	A	suelo → piso
+a1:357	e2	El ordenador no funciona.	La computadora no funciona.	M	A	ordenador → computadora
+a1:357	c2	El móvil no va.	El celular no va.	M	A	móvil → celular
+a1:359	e3	Tu móvil está sonando.	Tu celular está sonando.	M	A	móvil → celular
+a1:363	e2	He puesto la leche en la nevera.	He puesto la leche en el refrigerador.	P	A	nevera → refrigerador
+a1:363	c2	Ponte la chaqueta.	Ponte la chamarra.	M	A	chaqueta → chamarra
+a1:377	es	estar situado • estar tumbado	estar situado • estar acostado	P	B	vardi.tsv
+a1:377	forms	estar situado | está situado | tumbado | está | están | tumbarse | acostado	estar situado | está situado | acostado | está | están | acostarse	P	B	tumbado → acostado
+a1:377	e3	Estoy tumbado en el sofá.	Estoy acostado en el sofá.	P	B	tumbado → acostado
+a1:377	e4	Me tumbo un rato en la playa.	Me acuesto un rato en la playa.	P	B	tumbado → acostado
+a1:382	e3	Medio litro de zumo, por favor.	Medio litro de jugo, por favor.	M	A	zumo → jugo
+a1:382	c0	Un kilo de tomates.	Un kilo de jitomates.	M	A	tomate → jitomate
+a1:386	e1	Hago los deberes después de comer.	Hago la tarea después de comer.	M	B	deberes → tarea
+a1:401	e4	Este bolígrafo es mío.	Esta pluma es mía.	P	A	bolígrafo → pluma
+a1:409	e0	Llévate una chaqueta, hace frío.	Llévate una chamarra, hace frío.	M	A	chaqueta → chamarra
+a1:409	c0	Hoy llevo gafas.	Hoy llevo lentes.	M	A	gafas → lentes
+a1:409	w2	coger	tomar	M	A	coger → tomar, agarrar
+a1:409	c2	Coge las llaves.	Toma las llaves.	M	A	coger → tomar, agarrar
+a1:411	es	el almuerzo	la comida	M	A	vardi.tsv
+a1:411	forms	almuerzo | almorzar | comida | comer	comida | comer	M	A	almuerzo → comida
+a1:411	e1	El almuerzo es a las dos.	La comida es a las dos.	M	A	almuerzo → comida
+a1:411	e2	Almorzamos en un restaurante.	Comemos en un restaurante.	P	B	almorzar → comer
+a1:416	e1	Los lunes voy a la piscina.	Los lunes voy a la alberca.	M	A	piscina → alberca
+a1:417	e2	Mañana por la mañana tengo médico.	Mañana en la mañana tengo médico.	P	A	por la mañana → en la mañana
+a1:419	es	por la mañana	en la mañana	P	A	vardi.tsv
+a1:419	forms	por la mañana | de la mañana | esta mañana	en la mañana | de la mañana | esta mañana	P	A	por la mañana → en la mañana
+a1:419	e0	Trabajo por la mañana.	Trabajo en la mañana.	P	A	por la mañana → en la mañana
+a1:419	e3	Por la mañana tomo café.	En la mañana tomo café.	P	A	por la mañana → en la mañana
+a1:419	e4	El sábado por la mañana vamos al mercado.	El sábado en la mañana vamos al mercado.	P	A	por la mañana → en la mañana
+a1:419	w0	por la tarde	en la tarde	P	A	por la tarde → en la tarde
+a1:419	c0	Estudio por la tarde.	Estudio en la tarde.	P	A	por la tarde → en la tarde
+a1:419	w1	por la noche	en la noche	P	A	por la noche → en la noche
+a1:419	c1	Salgo por la noche.	Salgo en la noche.	P	A	por la noche → en la noche
+a1:433	e3	Un zumo de naranja natural, por favor.	Un jugo de naranja natural, por favor.	M	A	zumo → jugo
+a1:435	es	coger	tomar • agarrar	M	A	vardi.tsv
+a1:435	forms	coger | cojo | coges | coge | cogí | coja | tomar | toma	tomar | tomo | tomas | toma | tomé | tome	M	A	coger → tomar, agarrar
+a1:435	e0	Coge un paraguas, va a llover.	Toma un paraguas, va a llover.	M	A	coger → tomar, agarrar
+a1:435	e1	Cojo el metro todos los días.	Tomo el metro todos los días.	M	A	coger → tomar, agarrar
+a1:435	e2	¿Puedes coger el teléfono?	¿Puedes contestar el teléfono?	M	A	coger → tomar, agarrar
+a1:439	e0	Tengo un móvil nuevo.	Tengo un celular nuevo.	M	A	móvil → celular
+a1:451	c1	Aún es pronto.	Aún es temprano.	P	B	pronto (agri) → temprano
+a1:456	e4	Un café solo, por favor.	Un café negro, por favor.	M	A	café solo → café negro
+a1:460	c2	Desbloquea el móvil.	Desbloquea el celular.	M	A	móvil → celular
+a1:471	e0	Esa chaqueta te queda muy bien.	Esa chamarra te queda muy bien.	M	A	chaqueta → chamarra
+a1:471	c2	El móvil no funciona.	El celular no funciona.	M	A	móvil → celular
+a1:482	c0	Intenta llegar pronto.	Intenta llegar temprano.	P	B	pronto (agri) → temprano
+a1:483	e1	Tengo un problema con el ordenador.	Tengo un problema con la computadora.	M	A	ordenador → computadora
+a1:485	es	el jersey	el suéter	M	A	vardi.tsv
+a1:485	forms	jersey | jerséis	suéter | suéteres	M	A	vosotros → ustedes; jersey → suéter
+a1:485	e0	Ponte un jersey, hace frío.	Ponte un suéter, hace frío.	M	A	jersey → suéter
+a1:485	e1	Me he comprado un jersey de lana.	Me he comprado un suéter de lana.	M	A	jersey → suéter
+a1:485	e2	Tengo muchos jerséis en el armario.	Tengo muchos suéteres en el armario.	M	A	vosotros → ustedes
+a1:485	e3	Este jersey me queda grande.	Este suéter me queda grande.	M	A	jersey → suéter
+a1:485	e4	¿De qué color es tu jersey?	¿De qué color es tu suéter?	M	A	jersey → suéter
+a1:485	w1	la chaqueta	la chamarra	M	A	chaqueta → chamarra
+a1:485	c1	Coge la chaqueta.	Toma la chamarra.	M	A	chaqueta → chamarra; coger → tomar, agarrar
+a1:485	c2	Hace calor, llevo camiseta.	Hace calor, llevo playera.	P	A	camiseta → playera
+a1:494	e0	Coge el paraguas, está lloviendo.	Toma el paraguas, está lloviendo.	M	A	coger → tomar, agarrar
+a1:494	c2	Llevo un chubasquero.	Llevo un impermeable.	M	B	chubasquero → impermeable
+a1:495	e1	Está lloviendo, coge el paraguas.	Está lloviendo, toma el paraguas.	M	A	coger → tomar, agarrar
+a1:496	w2	las patatas	las papas	M	A	patata → papa
+a1:496	c2	Patatas fritas.	Papas fritas.	M	A	patata → papa
+a1:513	e2	Mi hijo está malo, tiene fiebre.	Mi hijo está enfermo, tiene fiebre.	M	B	estar malo (slims, bojāts) → estar enfermo, echado a perder
+a1:513	e3	No bebas la leche, está mala.	No bebas la leche, está echada a perder.	M	B	estar malo (slims, bojāts) → estar enfermo, echado a perder
+a1:531	w2	la piscina	la alberca	M	A	piscina → alberca
+a1:531	c2	La piscina está cerrada.	La alberca está cerrada.	M	A	piscina → alberca
+a1:539	e0	No veo nada sin gafas.	No veo nada sin lentes.	M	A	gafas → lentes
+a1:544	e0	Abrid el libro en la página diez.	Abran el libro en la página diez.	M	A	vosotros → ustedes
+a1:547	forms	se | me | te | nos | os | sé	se | me | te | nos | les | sé	M	A	vosotros → ustedes
+a1:547	e2	Me ducho por la mañana.	Me baño en la mañana.	M	A	por la mañana → en la mañana; ducharse → bañarse
+a1:550	w1	vosotros	ustedes	M	A	vosotros → ustedes
+a1:550	c1	¿Vosotros venís?	¿Ustedes vienen?	M	A	vosotros → ustedes
+a1:558	e2	Los niños están sentados en el suelo.	Los niños están sentados en el piso.	P	A	suelo → piso
+a1:558	w1	estar de pie	estar parado	P	A	de pie → parado
+a1:558	c1	Estoy de pie todo el día.	Estoy parado todo el día.	P	A	de pie → parado
+a1:558	c2	Coge una silla.	Toma una silla.	M	A	coger → tomar, agarrar
+a1:572	e0	Los sábados juego al tenis.	Los sábados juego tenis.	P	B	jugar al (tenis) → jugar (tenis)
+a1:576	es	estar de pie	estar parado	P	A	vardi.tsv
+a1:576	forms	estar de pie | de pie | ponerse de pie | está | parado	estar parado | parado | pararse | está	P	A	de pie → parado
+a1:576	e0	En el autobús voy de pie.	En el autobús voy parado.	P	A	de pie → parado
+a1:576	e1	Trabajo de pie ocho horas.	Trabajo parado ocho horas.	P	A	de pie → parado
+a1:576	e2	Todos se pusieron de pie.	Todos se pararon.	P	A	de pie → parado
+a1:592	e1	Tomo té verde por la mañana.	Tomo té verde en la mañana.	P	A	por la mañana → en la mañana
+a1:592	c1	Un café solo.	Un café negro.	M	A	café solo → café negro
+a1:594	e4	¿Dígame?	¿Bueno?	M	A	¿dígame? → ¿bueno?
+a1:594	w1	el móvil	el celular	M	A	móvil → celular
+a1:594	c1	Tengo el móvil apagado.	Tengo el celular apagado.	M	A	móvil → celular
+a1:620	c1	Encontré mi móvil.	Encontré mi celular.	M	A	móvil → celular
+a1:633	c0	La nevera está vacía.	El refrigerador está vacío.	P	A	nevera → refrigerador
+a1:643	e2	No sé por qué está enfadado.	No sé por qué está enojado.	M	A	enfadar → enojar
+a1:656	e2	¿De quién es este móvil?	¿De quién es este celular?	M	A	móvil → celular
+a1:671	c0	Cojo el metro.	Tomo el metro.	M	A	coger → tomar, agarrar
+a1:687	e0	Por la noche vemos la tele.	En la noche vemos la tele.	P	A	por la noche → en la noche
+a1:687	e2	¿Qué ponen hoy en la tele?	¿Qué pasan hoy en la tele?	P	B	poner (en la tele) → pasar
+a1:689	e1	¡Que aproveche!	¡Buen provecho!	M	B	que aproveche → buen provecho
+a1:692	e4	El tomate y la cebolla son hortalizas.	El jitomate y la cebolla son hortalizas.	M	A	tomate → jitomate
+a1:693	w2	el zumo	el jugo	M	A	zumo → jugo
+a1:693	c2	Un zumo de fruta.	Un jugo de fruta.	M	A	zumo → jugo
+a1:726	es	ducharse	bañarse	M	A	vardi.tsv
+a1:726	forms	ducharse | me ducho | te duchas | se ducha | nos duchamos | ducha | ducharme	bañarse | me baño | te bañas | se baña | nos bañamos | baña | bañarme	M	A	ducharse → bañarse
+a1:726	e0	Me ducho por la mañana.	Me baño en la mañana.	M	A	por la mañana → en la mañana; ducharse → bañarse
+a1:726	e1	¿Te duchas antes o después de desayunar?	¿Te bañas antes o después de desayunar?	M	A	ducharse → bañarse
+a1:726	e2	Después del partido nos duchamos en el gimnasio.	Después del partido nos bañamos en el gimnasio.	M	A	ducharse → bañarse
+a1:726	e3	Voy a ducharme rápidamente.	Voy a bañarme rápidamente.	M	A	ducharse → bañarse
+a1:726	e4	La madre ducha al bebé.	La madre baña al bebé.	M	A	ducharse → bañarse
+a1:726	w2	la ducha	la regadera	M	A	ducha → regadera
+a1:726	c2	La ducha no funciona.	La regadera no funciona.	M	A	ducha → regadera
+a1:749	e3	Al final conseguimos entradas.	Al final conseguimos boletos.	M	A	entrada → boleto
+a1:749	e4	Espero que consigas el visado.	Espero que consigas la visa.	M	A	visado → visa
+a1:780	w2	ingresar	depositar	P	B	ingresar → depositar
+a1:780	c2	Ingresé el dinero en el banco.	Deposité el dinero en el banco.	P	B	ingresar → depositar
+a2:5	es	entregar • devolver	entregar • regresar	P	A	vardi.tsv
+a2:5	forms	entregar | devolver | devuelvo | devuelves | devuelto | devuelvas | entregué | entregue	entregar | regresar | regreso | regresas | regresado | regreses | entregué | entregue	P	A	devolver → regresar
+a2:5	e1	¿Me devuelves el paraguas mañana?	¿Me regresas el paraguas mañana?	P	A	devolver → regresar
+a2:5	e3	He devuelto los zapatos a la tienda.	He regresado los zapatos a la tienda.	P	A	devolver → regresar
+a2:5	e4	Quiero que me devuelvas el dinero.	Quiero que me regreses el dinero.	P	A	devolver → regresar
+a2:8	c2	Busco mis gafas.	Busco mis lentes.	M	A	gafas → lentes
+a2:9	e3	El cartero entrega los paquetes por la mañana.	El cartero entrega los paquetes en la mañana.	P	A	por la mañana → en la mañana
+a2:13	c1	¿Has terminado los deberes?	¿Has terminado la tarea?	M	B	deberes → tarea
+a2:15	forms	bajarse | me bajo | bajamos | bájate | alojarse | alojáis | se alojó | bajar	bajarse | me bajo | bajamos | bájate | alojarse | hospedan | se alojó | bajar	M	B	vosotros → ustedes; alojarse → hospedarse
+a2:15	e3	¿En qué hotel os alojáis?	¿En qué hotel se hospedan?	M	B	vosotros → ustedes; alojarse → hospedarse
+a2:16	forms	colocar | coloca | coloqué | apagar | apaga | apagué | aparcar	colocar | coloca | coloqué | apagar | apaga | apagué | estacionar	M	A	aparcar → estacionar
+a2:16	e0	Coloca las botellas en la nevera.	Coloca las botellas en el refrigerador.	P	A	nevera → refrigerador
+a2:16	e2	Apagué el móvil durante la película.	Apagué el celular durante la película.	M	A	móvil → celular
+a2:16	w2	aparcar	estacionar	M	A	aparcar → estacionar
+a2:16	c2	Aparqué delante de casa.	Me estacioné delante de casa.	M	A	aparcar → estacionar
+a2:27	e0	Tu bolso es similar al mío.	Tu bolsa es similar a la mía.	M	A	bolso → bolsa
+a2:27	c1	Tu móvil es igual que el mío.	Tu celular es igual que el mío.	M	A	móvil → celular
+a2:42	e1	Lo atacaron en la calle por la noche.	Lo atacaron en la calle en la noche.	P	A	por la noche → en la noche
+a2:44	c2	Viajamos en caravana.	Viajamos en casa rodante.	M	A	caravana → casa rodante
+a2:45	e0	Vamos a encender el fuego para la barbacoa.	Vamos a encender el fuego para el asador.	M	B	barbacoa → asador
+a2:45	e3	Mi abuelo enciende la estufa cada mañana.	Mi abuelo enciende el calefactor cada mañana.	M	A	estufa → calefactor
+a2:55	c0	Pon una tirita en el dedo.	Pon una curita en el dedo.	M	A	tirita → curita
+a2:55	c2	Solicité un puesto de camarero.	Solicité un puesto de mesero.	M	A	camarero → mesero
+a2:63	e2	Mi hijo me ha contagiado la gripe.	Mi hijo me ha contagiado la gripa.	P	A	gripe → gripa
+a2:63	c1	El virus infectó el ordenador.	El virus infectó la computadora.	M	A	ordenador → computadora
+a2:65	e1	No enciendo el aire acondicionado por la noche.	No enciendo el aire acondicionado en la noche.	P	A	por la noche → en la noche
+a2:65	c0	Apaga el móvil.	Apaga el celular.	M	A	móvil → celular
+a2:107	e4	A partir del lunes trabajo por la tarde.	A partir del lunes trabajo en la tarde.	P	A	por la tarde → en la tarde
+a2:113	e1	Instaron al alcalde a que dimitiera.	Instaron al alcalde a que renunciara.	P	B	dimitir → renunciar
+a2:116	e2	Las flores se abren por la mañana.	Las flores se abren en la mañana.	P	A	por la mañana → en la mañana
+a2:118	e3	Guarda bien el billete.	Guarda bien el boleto.	M	A	billete → boleto
+a2:118	e4	Recoge el papel del suelo.	Recoge el papel del piso.	P	A	suelo → piso
+a2:127	w2	la tirita	la curita	M	A	tirita → curita
+a2:127	c2	Ponte una tirita.	Ponte una curita.	M	A	tirita → curita
+a2:130	e0	Estad atentos a la pantalla.	Estén atentos a la pantalla.	M	A	vosotros → ustedes
+a2:139	e1	La profesora me llamó a la pizarra.	La profesora me llamó al pizarrón.	P	A	pizarra → pizarrón
+a2:146	e4	El camarero sirve la cena.	El mesero sirve la cena.	M	A	camarero → mesero
+a2:147	e4	Si aparezco tarde, empezad sin mí.	Si aparezco tarde, empiecen sin mí.	M	A	vosotros → ustedes
+a2:148	c2	Deja enfriar la tarta.	Deja enfriar el pastel.	M	A	tarta → pastel
+a2:162	e3	Por la mañana bebo mucha agua.	En la mañana bebo mucha agua.	P	A	por la mañana → en la mañana
+a2:169	e4	¿Cuándo te mudas al piso nuevo?	¿Cuándo te mudas al departamento nuevo?	M	A	piso → departamento
+a2:193	forms	cinta | cordón | cordones | cuerda	cinta | agujeta | agujetas | cuerda	M	A	cordón → agujeta
+a2:193	e0	Átate los cordones.	Amárrate las agujetas.	M	A	atar → amarrar; cordón → agujeta
+a2:193	e4	Se me ha roto el cordón.	Se me ha roto la agujeta.	M	A	cordón → agujeta
+a2:193	c0	Ata la caja con una cuerda.	Amarra la caja con una cuerda.	P	A	atar → amarrar
+a2:194	c1	Coge una silla.	Toma una silla.	M	A	coger → tomar, agarrar
+a2:213	forms	atender | atiende | atienden | atendió | atended | atiendo | atienda | atendido	atender | atiende | atienden | atendió | atiendan | atiendo | atienda | atendido	M	A	vosotros → ustedes
+a2:213	e1	Ese camarero nos atendió muy bien.	Ese mesero nos atendió muy bien.	M	A	camarero → mesero
+a2:213	e2	El médico atiende por la tarde.	El médico atiende en la tarde.	P	A	por la tarde → en la tarde
+a2:213	e4	Atended, que esto es importante.	Atiendan, que esto es importante.	M	A	vosotros → ustedes
+a2:221	e1	¿Recuerdas dónde aparcamos?	¿Recuerdas dónde nos estacionamos?	M	A	aparcar → estacionar
+a2:238	e2	Tengo un piso en el centro.	Tengo un departamento en el centro.	M	A	piso → departamento
+a2:238	e4	¿A quién pertenece este bolso?	¿A quién pertenece esta bolsa?	M	A	bolso → bolsa
+a2:242	e2	¿Ya habéis pedido?	¿Ya han pedido?	M	A	vosotros → ustedes
+a2:248	e1	Termina los deberes antes de que se haga de noche.	Termina la tarea antes de que se haga de noche.	M	B	deberes → tarea
+a2:255	es	la pera • la bombilla	la pera • el foco	M	A	vardi.tsv
+a2:255	forms	pera | peras | bombilla | peral	pera | peras | foco | peral	M	A	bombilla → foco
+a2:255	e2	Se ha fundido la bombilla.	Se ha fundido el foco.	M	A	bombilla → foco
+a2:255	e3	Hay que cambiar la bombilla del baño.	Hay que cambiar el foco del baño.	M	A	bombilla → foco
+a2:272	es	el suelo • la tierra	el piso • la tierra	P	A	vardi.tsv
+a2:272	forms	suelo | tierra | piso | Tierra	piso | tierra | Tierra	P	A	suelo → piso
+a2:272	e0	Hay agua en el suelo de la cocina.	Hay agua en el piso de la cocina.	P	A	suelo → piso
+a2:272	e1	Se me cayeron las llaves al suelo.	Se me cayeron las llaves al piso.	P	A	suelo → piso
+a2:272	e2	Los niños juegan en el suelo.	Los niños juegan en el piso.	P	A	suelo → piso
+a2:272	e3	Esta tierra es buena para los tomates.	Esta tierra es buena para los jitomates.	M	A	tomate → jitomate
+a2:276	e3	¿Me dejas tu cargador?	¿Me prestas tu cargador?	P	B	dejar (aizdot) → prestar
+a2:276	c0	Déjame el boli un momento.	Préstame la pluma un momento.	P	B	bolígrafo → pluma; dejar (aizdot) → prestar
+a2:276	w2	devolver	regresar	P	A	devolver → regresar
+a2:276	c2	Te lo devuelvo mañana.	Te lo regreso mañana.	P	A	devolver → regresar
+a2:277	es	malvado • enfadado	malvado • enojado	M	A	vardi.tsv
+a2:277	forms	malvado | malvada | enfadado | enfadada | enfades | enfadarse | malo | mala	malvado | malvada | enojado | enojada | enojes | enojarse | malo | mala	M	A	enfadar → enojar
+a2:277	e1	¿Estás enfadada conmigo?	¿Estás enojada conmigo?	M	A	enfadar → enojar
+a2:277	e2	Mi padre está enfadado porque llegué tarde.	Mi padre está enojado porque llegué tarde.	M	A	enfadar → enojar
+a2:277	e3	No te enfades, era una broma.	No te enojes, era una broma.	M	A	enfadar → enojar
+a2:285	e2	Sed buenos en casa de la abuela.	Sean buenos en casa de la abuela.	M	A	vosotros → ustedes
+a2:289	e2	Se ha quemado la tostada.	Se ha quemado el pan tostado.	M	B	tostada → pan tostado
+a2:297	c1	Compro bolígrafos en la papelería.	Compro plumas en la papelería.	P	A	bolígrafo → pluma
+a2:330	e0	Quiero un piso grande, pero para eso necesito más dinero.	Quiero un departamento grande, pero para eso necesito más dinero.	M	A	piso → departamento
+a2:331	es	la manta	la cobija	M	A	vardi.tsv
+a2:331	forms	manta | mantel | edredón | techo	cobija | mantel | edredón | techo	M	A	manta → cobija
+a2:331	e0	Hace frío, ponte una manta.	Hace frío, ponte una cobija.	M	A	manta → cobija
+a2:331	e1	Necesito otra manta para la cama.	Necesito otra cobija para la cama.	M	A	manta → cobija
+a2:331	e2	Vemos la tele en el sofá con una manta.	Vemos la tele en el sofá con una cobija.	M	A	manta → cobija
+a2:337	e4	La juventud de hoy usa mucho el móvil.	La juventud de hoy usa mucho el celular.	M	A	móvil → celular
+a2:341	e1	Ponte un jersey grueso, hace frío.	Ponte un suéter grueso, hace frío.	M	A	jersey → suéter
+a2:346	e0	Estudió mucho; sin embargo, suspendió.	Estudió mucho; sin embargo, reprobó.	P	A	suspender → reprobar
+a2:353	c0	Dale la vuelta a la tortilla.	Dale la vuelta al omelette.	M	B	tortilla → omelette
+a2:360	e1	Pulsa el botón del ascensor.	Pulsa el botón del elevador.	M	A	ascensor → elevador
+a2:364	e2	Ponte algo más grueso, esa chaqueta es muy fina.	Ponte algo más grueso, esa chamarra es muy fina.	M	A	chaqueta → chamarra
+a2:364	c2	Llevo una chaqueta ligera.	Llevo una chamarra ligera.	M	A	chaqueta → chamarra
+a2:377	e1	Un taxista honesto me devolvió la cartera.	Un taxista honesto me regresó la cartera.	P	A	devolver → regresar
+a2:391	e2	Activa la ubicación del móvil.	Activa la ubicación del celular.	M	A	móvil → celular
+a2:391	e4	El ordenador no se enciende.	La computadora no se enciende.	M	A	ordenador → computadora
+a2:392	e2	El camarero nos sirvió el vino.	El mesero nos sirvió el vino.	M	A	camarero → mesero
+a2:397	forms	de acuerdo | estoy de acuerdo | estamos de acuerdo | ponemos de acuerdo | vale	de acuerdo | estoy de acuerdo | estamos de acuerdo | ponemos de acuerdo | está bien	M	A	vale → está bien, okey
+a2:397	e3	¿Quedamos a las ocho? Vale.	¿Nos vemos a las ocho? Está bien.	M	B	quedar (con alguien) → verse; vale → está bien, okey
+a2:397	w0	vale	está bien	M	A	vale → está bien, okey
+a2:397	c0	Vale, lo hago yo.	Está bien, lo hago yo.	M	A	vale → está bien, okey
+a2:407	e3	Os recomiendo que reservéis mesa.	Les recomiendo que reserven mesa.	M	A	vosotros → ustedes
+a2:410	c2	El piso es pequeño.	El departamento es pequeño.	M	A	piso → departamento
+a2:425	e4	Necesitas un permiso para aparcar aquí.	Necesitas un permiso para estacionarte aquí.	M	A	aparcar → estacionar
+a2:431	e1	Calienta las manos junto a la estufa.	Calienta las manos junto al calefactor.	M	A	estufa → calefactor
+a2:444	es	el compartimento • la asignatura	el compartimento • la materia	P	B	vardi.tsv
+a2:444	forms	compartimento | asignatura | asignaturas | cajón | materia	compartimento | materia | materias | cajón	P	B	asignatura → materia
+a2:444	e0	Mi asignatura favorita es Historia.	Mi materia favorita es Historia.	P	B	asignatura → materia
+a2:444	e1	Este año tengo ocho asignaturas.	Este año tengo ocho materias.	P	B	asignatura → materia
+a2:444	e4	Suspendí dos asignaturas.	Reprobé dos materias.	P	B	suspender → reprobar; asignatura → materia
+a2:456	c0	No tires papeles al suelo.	No tires papeles al piso.	P	A	suelo → piso
+a2:457	c2	Enrolla la alfombra.	Enrolla el tapete.	P	B	alfombra → tapete
+a2:461	e2	Teñimos la camiseta de azul.	Teñimos la playera de azul.	P	A	camiseta → playera
+a2:467	forms	faltar | falta | faltan | faltó | echo de menos | sobra	faltar | falta | faltan | faltó | extraño | sobra	M	A	echar de menos → extrañar
+a2:467	w1	echar de menos	extrañar	M	A	echar de menos → extrañar
+a2:467	c1	Te echo de menos.	Te extraño.	M	A	echar de menos → extrañar
+a2:484	e4	Por la noche hay fuegos artificiales.	En la noche hay fuegos artificiales.	P	A	por la noche → en la noche
+a2:508	e1	Sigue recto hasta la plaza.	Sigue derecho hasta la plaza.	M	B	recto → derecho
+a2:508	e4	¿Sigues enfadado?	¿Sigues enojado?	M	A	enfadar → enojar
+a2:508	c2	Consigo entradas.	Consigo boletos.	M	A	entrada → boleto
+a2:538	e4	Sintió mucho frío por la noche.	Sintió mucho frío en la noche.	P	A	por la noche → en la noche
+a2:539	forms	guiar | guía | guio | guío | guíe | dirigir | conducir	guiar | guía | guio | guío | guíe | dirigir | manejar	M	A	conducir → manejar
+a2:539	w1	conducir	manejar	M	A	conducir → manejar
+a2:539	c1	Conduce muy bien.	Maneja muy bien.	M	A	conducir → manejar
+a2:551	e0	Mi habitación está al final del pasillo.	Mi cuarto está al final del pasillo.	P	A	habitación → cuarto
+a2:557	forms	gas | gases | gasolina | gasóleo | acelera	gas | gases | gasolina | diésel | acelera	M	A	gasóleo → diésel
+a2:557	w1	el gasóleo	el diésel	M	A	gasóleo → diésel
+a2:557	c1	Mi coche es de gasóleo.	Mi coche es de diésel.	M	A	gasóleo → diésel
+a2:579	forms	recto | recta | todo recto | derecho | ahora mismo	recto | recta | derecho | ahora mismo	M	B	recto → derecho
+a2:579	e0	Siga todo recto y luego a la derecha.	Siga derecho y luego a la derecha.	M	B	recto → derecho
+a2:579	e2	Siéntate recto.	Siéntate derecho.	M	B	recto → derecho
+a2:594	e0	Riego el jardín por la tarde.	Riego el jardín en la tarde.	P	A	por la tarde → en la tarde
+a2:594	c2	No mojes el suelo.	No mojes el piso.	P	A	suelo → piso
+a2:602	forms	felicitar | felicito | felicitaron | felicidades | enhorabuena | felicitaciones	felicitar | felicito | felicitaron | felicidades | felicitaciones	M	B	enhorabuena → felicidades
+a2:602	e3	¡Enhorabuena! Has aprobado.	¡Felicidades! Has aprobado.	M	B	enhorabuena → felicidades
+a2:602	w1	¡enhorabuena!	¡felicidades!	M	B	enhorabuena → felicidades
+a2:602	c1	¡Enhorabuena por el premio!	¡Felicidades por el premio!	M	B	enhorabuena → felicidades
+a2:606	e0	No sé el motivo de su enfado.	No sé el motivo de su enojo.	M	A	enfadar → enojar
+a2:631	e0	Cuelga la chaqueta en el armario.	Cuelga la chamarra en el armario.	M	A	chaqueta → chamarra
+a2:631	w1	la percha	el gancho	M	A	percha → gancho
+a2:631	c1	Usa una percha.	Usa un gancho.	M	A	percha → gancho
+a2:635	e1	Este jersey es un poco feo.	Este suéter es un poco feo.	M	A	jersey → suéter
+a2:670	e1	Me caí al suelo y me hice daño.	Me caí al piso y me hice daño.	P	A	suelo → piso
+a2:670	e2	Se le cayeron las gafas al agua.	Se le cayeron los lentes al agua.	M	A	gafas → lentes
+a2:676	e4	Esperamos que os guste la comida.	Esperamos que les guste la comida.	M	A	vosotros → ustedes
+a2:751	e2	¿Tienes frío? Toma mi chaqueta.	¿Tienes frío? Toma mi chamarra.	M	A	chaqueta → chamarra
+a2:751	c0	Hace fresco por la noche.	Hace fresco en la noche.	P	A	por la noche → en la noche
+a2:754	e0	¿Me dejas tu peine?	¿Me prestas tu peine?	P	B	dejar (aizdot) → prestar
+a2:754	e1	Siempre llevo un peine en el bolso.	Siempre llevo un peine en la bolsa.	M	A	bolso → bolsa
+a2:762	forms	roto | rota | rotos | romper | estropeado | funciona	roto | rota | rotos | romper | descompuesto | funciona	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+a2:762	e3	El ascensor no funciona.	El elevador no funciona.	M	A	ascensor → elevador
+a2:762	w0	estropeado	descompuesto	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+a2:762	c0	El coche está estropeado.	El coche está descompuesto.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+a2:763	es	estropearse	descomponerse	P	A	vardi.tsv
+a2:763	forms	estropearse | estropeado | estropeó | estropear | estropea | arreglar	descomponerse | descompuesto | descompuso | descomponer | descompone | arreglar	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+a2:763	e0	Se ha estropeado el coche.	Se ha descompuesto el coche.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+a2:763	e1	Se estropeó la tele justo antes del partido.	Se descompuso la tele justo antes del partido.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+a2:763	e2	La lluvia estropeó la excursión.	La lluvia arruinó la excursión.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+a2:763	e3	No toques eso, lo vas a estropear.	No toques eso, lo vas a descomponer.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+a2:763	e4	Si no la guardas en la nevera, la leche se estropea.	Si no la guardas en el refrigerador, la leche se echa a perder.	P	A	nevera → refrigerador; estropear(se) → descomponer(se), arruinar, echarse a perder
+a2:782	e1	No veo apenas nada sin gafas.	No veo apenas nada sin lentes.	M	A	gafas → lentes
+a2:785	forms	sótano | bodega | trastero | desván	sótano | bodega | desván	P	A	trastero → bodega
+a2:785	e1	Baja al sótano a por agua.	Baja al sótano por agua.	M	B	a por → por
+a2:785	e2	El aparcamiento está en el sótano.	El estacionamiento está en el sótano.	M	A	aparcar → estacionar; aparcamiento → estacionamiento
+a2:785	e3	Tenemos un trastero en el edificio.	Tenemos una bodega en el edificio.	P	A	trastero → bodega
+a2:785	c1	Guarda la maleta en el trastero.	Guarda la maleta en la bodega.	P	A	trastero → bodega
+a2:790	e2	Tu primo es un tío muy majo.	Tu primo es un tipo muy buena onda.	M	A	majo, tío → buena onda, tipo
+a2:790	e4	¡Tío, qué bien juegas!	¡Amigo, qué bien juegas!	M	B	tío (uzruna) → amigo
+a2:790	c0	Los chicos juegan al fútbol.	Los chicos juegan futbol.	R	A	fútbol → futbol
+a2:793	e1	El teclado del ordenador no funciona.	El teclado de la computadora no funciona.	M	A	ordenador → computadora
+a2:795	e3	Ponen dibujos animados por la mañana.	Pasan caricaturas en la mañana.	P	B	por la mañana → en la mañana; dibujos animados → caricaturas; poner (en la tele) → pasar
+a2:797	es	el cochecito de bebé	la carriola	M	A	vardi.tsv
+a2:797	forms	cochecito | cochecitos | silla de paseo | coche | casita	carriola | carriolas | silla de paseo | coche | casita	M	A	cochecito → carriola
+a2:797	e0	Paseamos al bebé en el cochecito.	Paseamos al bebé en la carriola.	M	A	cochecito → carriola
+a2:797	e1	El cochecito no cabe en el ascensor.	La carriola no cabe en el elevador.	M	A	ascensor → elevador; cochecito → carriola
+a2:797	e3	Hay sitio para cochecitos en el autobús.	Hay lugar para carriolas en el autobús.	M	B	cochecito → carriola; sitio → lugar
+a2:797	c0	Aparca el coche aquí.	Estaciona el coche aquí.	M	A	aparcar → estacionar
+a2:799	forms	cine | cines | película | entrada	cine | cines | película | boleto	M	A	entrada → boleto
+a2:799	e3	¿Qué ponen hoy en el cine?	¿Qué pasan hoy en el cine?	P	B	poner (en la tele) → pasar
+a2:799	c1	Compré dos entradas.	Compré dos boletos.	M	A	entrada → boleto
+a2:800	e3	¿Venden sellos en el quiosco?	¿Venden timbres en el quiosco?	M	A	sello → timbre
+a2:800	c2	Los sellos se venden en el estanco.	Los timbres se venden en la tabaquería.	M	B	sello → timbre; estanco → tabaquería
+a2:801	e3	Es una tarta de cereza.	Es un pastel de cereza.	M	A	tarta → pastel
+a2:801	c1	Quiero fresas con nata.	Quiero fresas con crema.	M	A	nata → crema
+a2:802	w1	la manta	la cobija	M	A	manta → cobija
+a2:802	c1	Tráeme una manta.	Tráeme una cobija.	M	A	manta → cobija
+a2:803	e2	Necesito una funda para el móvil.	Necesito una funda para el celular.	M	A	móvil → celular
+a2:803	c1	Me gusta esta funda nórdica.	Me gusta esta funda de edredón.	M	B	funda nórdica → funda de edredón
+a2:807	e0	Pega el sello en el sobre.	Pega el timbre en el sobre.	M	A	sello → timbre
+a2:807	e3	El arroz se ha pegado a la sartén.	El arroz se ha pegado al sartén.	R	A	sartén (la) → sartén (el)
+a2:815	e3	Haz doble clic en el icono.	Haz doble clic en el ícono.	R	A	icono → ícono
+a2:817	e0	Está sonando tu móvil.	Está sonando tu celular.	M	A	móvil → celular
+a2:841	c1	Estoy malo, me duele la cabeza.	Estoy enfermo, me duele la cabeza.	M	B	estar malo (slims, bojāts) → estar enfermo, echado a perder
+a2:859	e1	Mira el mapa en el móvil.	Mira el mapa en el celular.	M	A	móvil → celular
+a2:866	w2	en directo	en vivo	P	A	en directo → en vivo
+a2:866	c2	Lo vimos en directo.	Lo vimos en vivo.	P	A	en directo → en vivo
+a2:877	forms	prestar | presta | pedir prestado | tomé prestado | préstamo | alquilar | alquilamos	prestar | presta | pedir prestado | tomé prestado | préstamo | rentar | rentamos	P	A	alquilar → rentar
+a2:877	e2	Alquilamos una bici para el fin de semana.	Rentamos una bici para el fin de semana.	P	A	alquilar → rentar
+a2:877	w0	alquilar	rentar	P	A	alquilar → rentar
+a2:877	c0	Alquilo un piso en el centro.	Rento un departamento en el centro.	M	A	piso → departamento; alquilar → rentar
+a2:877	w1	devolver	regresar	P	A	devolver → regresar
+a2:877	c1	Devuelve los libros a tiempo.	Regresa los libros a tiempo.	P	A	devolver → regresar
+a2:877	c2	¿Me dejas un boli?	¿Me prestas una pluma?	P	B	bolígrafo → pluma; dejar (aizdot) → prestar
+a2:888	es	estar tumbado • estar situado	estar acostado • estar situado	P	B	vardi.tsv
+a2:888	forms	estar tumbado | tumbado | tumbada | situado | tumbo | acostarse | dormir	estar acostado | acostado | acostada | situado | acuesto | acostarse | dormir	P	B	tumbado → acostado
+a2:888	e0	El perro está tumbado al sol.	El perro está echado al sol.	P	B	tumbado → acostado
+a2:888	e1	Estoy tumbada en la cama leyendo.	Estoy acostada en la cama leyendo.	P	B	tumbado → acostado
+a2:889	forms	colocar | coloca | poner | pon | pongo | acostar | acuesta | tumbarse	colocar | coloca | poner | pon | pongo | acostar | acuesta | acostarse	P	B	tumbado → acostado
+a2:936	e3	La habitación mide cuatro metros por cinco.	El cuarto mide cuatro metros por cinco.	P	A	habitación → cuarto
+a2:957	e3	No es posible aparcar aquí.	No es posible estacionarse aquí.	M	A	aparcar → estacionar
+a2:974	forms	está bien | vale | bueno | de acuerdo	está bien | bueno | de acuerdo	M	A	vale → está bien, okey
+a2:974	e1	Bueno, vale, lo hago yo.	Bueno, está bien, lo hago yo.	M	A	vale → está bien, okey
+a2:974	e2	¿Te parece bien a las ocho? Vale.	¿Te parece bien a las ocho? Okey.	M	A	vale → está bien, okey
+a2:974	w0	vale	está bien	M	A	vale → está bien, okey
+a2:974	c0	Vale, nos vemos mañana.	Okey, nos vemos mañana.	M	A	vale → está bien, okey
+a2:985	es	por la noche	en la noche	P	A	vardi.tsv
+a2:985	forms	por la noche | de la noche | esta noche | anoche | de noche	en la noche | de la noche | esta noche | anoche | de noche	P	A	por la noche → en la noche
+a2:985	e0	No me gusta conducir por la noche.	No me gusta manejar en la noche.	M	A	por la noche → en la noche; conducir → manejar
+a2:985	e1	Por la noche hace frío.	En la noche hace frío.	P	A	por la noche → en la noche
+a2:986	e0	El bebé está desnudo en la bañera.	El bebé está desnudo en la tina.	M	A	bañera → tina
+a2:986	e4	Se desnudó y se metió en la ducha.	Se desnudó y se metió en la regadera.	M	A	ducha → regadera
+a2:1018	es	la nota	la calificación • la nota	P	B	vardi.tsv
+a2:1018	forms	nota | notas | sacado | billete | notable | apuntes	nota | calificaciones | sacado | billete | ocho | apuntes	M	B	notas → calificaciones; notable, sobresaliente → ocho, diez
+a2:1018	e0	Mi hijo ha sacado muy buenas notas.	Mi hijo ha sacado muy buenas calificaciones.	P	B	notas → calificaciones
+a2:1018	e4	Saqué un notable en inglés.	Saqué un ocho en inglés.	M	B	notable, sobresaliente → ocho, diez
+a2:1025	es	la matrícula	la placa	M	A	vardi.tsv
+a2:1025	forms	matrícula | matriculado | matricularse | carné | placa	placa | matriculado | matricularse | credencial	M	A	matrícula (coche) → placas; carné → credencial
+a2:1025	e0	Apunta la matrícula del coche.	Apunta las placas del coche.	M	A	matrícula (coche) → placas
+a2:1025	e1	Tiene matrícula extranjera.	Tiene placas extranjeras.	M	A	matrícula (coche) → placas
+a2:1025	e2	El plazo de matrícula termina el viernes.	El plazo de inscripción termina el viernes.	P	B	matrícula (curso) → inscripción
+a2:1025	e4	¿Tienes el carné de conducir?	¿Tienes la licencia de manejo?	M	A	conducir → manejar; carné de conducir → licencia de manejo
+a2:1025	w0	el carné	la credencial	M	A	carné → credencial
+a2:1025	c0	Enséñeme el carné, por favor.	Enséñeme la credencial, por favor.	M	A	carné → credencial
+a2:1028	e4	¡Que aproveche!	¡Buen provecho!	M	B	que aproveche → buen provecho
+a2:1028	c0	Uso el ordenador todos los días.	Uso la computadora todos los días.	M	A	ordenador → computadora
+a2:1045	e3	Ordena tu habitación, por favor.	Ordena tu cuarto, por favor.	P	A	habitación → cuarto
+a2:1077	es	la tirita • el adoquinado	la curita • el adoquinado	M	A	vardi.tsv
+a2:1077	forms	tirita | adoquinado | adoquines | esparadrapo | acera	curita | adoquinado | adoquines | tela adhesiva | banqueta	M	A	tirita → curita; acera → banqueta; esparadrapo → tela adhesiva
+a2:1077	e0	Me he cortado, ¿tienes una tirita?	Me he cortado, ¿tienes una curita?	M	A	tirita → curita
+a2:1077	e1	Ponle una tirita en la rodilla.	Ponle una curita en la rodilla.	M	A	tirita → curita
+a2:1077	e4	Camina por la acera.	Camina por la banqueta.	M	A	acera → banqueta
+a2:1077	w0	el esparadrapo	la tela adhesiva	M	A	esparadrapo → tela adhesiva
+a2:1077	c0	Sujeta la venda con esparadrapo.	Sujeta la venda con tela adhesiva.	M	A	esparadrapo → tela adhesiva
+a2:1077	w2	la acera	la banqueta	M	A	acera → banqueta
+a2:1077	c2	Los niños juegan en la acera.	Los niños juegan en la banqueta.	M	A	acera → banqueta
+a2:1109	e3	Suspendí el examen de conducir.	Reprobé el examen de manejo.	M	A	conducir → manejar; suspender → reprobar
+a2:1109	w2	suspender	reprobar	P	A	suspender → reprobar
+a2:1109	c2	Suspendió matemáticas.	Reprobó matemáticas.	P	A	suspender → reprobar
+a2:1118	e0	Se ha pinchado la rueda de la bici.	Se ha ponchado la llanta de la bici.	M	A	neumático → llanta; pinchar → ponchar
+a2:1118	c0	Los neumáticos están viejos.	Las llantas están viejas.	M	A	neumático → llanta
+a2:1122	es	el césped	el pasto	M	A	vardi.tsv
+a2:1122	forms	césped | hierba | cortacésped | jardín | prado	pasto | hierba | podadora | jardín | prado	M	A	césped → pasto; cortacésped → podadora
+a2:1122	e0	Prohibido pisar el césped.	Prohibido pisar el pasto.	M	A	césped → pasto
+a2:1122	e1	Mi padre corta el césped los sábados.	Mi padre corta el pasto los sábados.	M	A	césped → pasto
+a2:1122	e2	Nos sentamos en el césped del parque.	Nos sentamos en el pasto del parque.	M	A	césped → pasto
+a2:1122	e4	El césped está mojado.	El pasto está mojado.	M	A	césped → pasto
+a2:1202	forms	cambiar de marcha | marcha | marcha atrás | cambiar de canal | velocidad	cambiar de marcha | marcha | reversa | cambiar de canal | velocidad	M	A	marcha atrás → reversa
+a2:1202	e1	Mete la marcha atrás.	Mete la reversa.	M	A	marcha atrás → reversa
+a2:1227	c2	El gato tiene el rabo largo.	El gato tiene la cola larga.	P	B	rabo → cola
+a2:1280	e1	El camarero nos sirvió la paella.	El mesero nos sirvió la paella.	M	A	camarero → mesero
+a2:1280	c2	Esta entrada no vale.	Este boleto no vale.	M	A	entrada → boleto
+a2:1286	e0	Me desvisto y me ducho.	Me desvisto y me baño.	M	A	ducharse → bañarse
+a2:1291	e1	Se recuperó muy rápido de la gripe.	Se recuperó muy rápido de la gripa.	P	A	gripe → gripa
+a2:1299	e3	Los niños están sentados en el suelo.	Los niños están sentados en el piso.	P	A	suelo → piso
+a2:1300	e2	¿Quedamos para tomar un café?	¿Nos vemos para tomar un café?	P	B	quedar (con alguien) → verse
+a2:1300	c0	He quedado con Ana.	Quedé de verme con Ana.	P	B	quedar (con alguien) → verse
+a2:1303	forms	conversar | conversación | charlar | charlando | hablar | discutir	conversar | conversación | platicar | platicando | hablar | discutir	P	A	charlar → platicar
+a2:1303	e1	Estuvimos charlando toda la tarde.	Estuvimos platicando toda la tarde.	P	A	charlar → platicar
+a2:1303	w1	charlar	platicar	P	A	charlar → platicar
+a2:1303	c1	Charlamos un rato.	Platicamos un rato.	P	A	charlar → platicar
+a2:1304	e0	¿Quedamos el sábado?	¿Nos vemos el sábado?	P	B	quedar (con alguien) → verse
+a2:1304	e1	He quedado con unos amigos para cenar.	Quedé de cenar con unos amigos.	P	B	quedar (con alguien) → verse
+a2:1304	e2	¿Dónde quedamos?	¿Dónde nos vemos?	P	B	quedar (con alguien) → verse
+a2:1304	e3	Solo quedan dos entradas.	Solo quedan dos boletos.	M	A	entrada → boleto
+a2:1309	e3	¿Estáis preparados para el viaje?	¿Están preparados para el viaje?	M	A	vosotros → ustedes
+a2:1329	c2	Si no vienes, me enfado.	Si no vienes, me enojo.	M	A	enfadar → enojar
+a2:1334	e0	Estudia más; de lo contrario, vas a suspender.	Estudia más; de lo contrario, vas a reprobar.	P	A	suspender → reprobar
+a2:1372	forms	colocar | coloca | poner | pon | de pie | puesto	colocar | coloca | poner | pon | parado | puesto	P	A	de pie → parado
+a2:1372	e1	Pon la botella de pie.	Pon la botella parada.	P	A	de pie → parado
+a2:1372	e4	Todos estaban de pie.	Todos estaban parados.	P	A	de pie → parado
+a2:1372	w1	estar de pie	estar parado	P	A	de pie → parado
+a2:1372	c1	Llevo todo el día de pie.	Llevo todo el día parado.	P	A	de pie → parado
+a2:1373	c2	Sigue recto.	Sigue derecho.	M	B	recto → derecho
+a2:1376	e3	La temperatura sube por la tarde.	La temperatura sube en la tarde.	P	A	por la tarde → en la tarde
+a2:1376	c1	Aumenta el paro.	Aumenta el desempleo.	M	A	paro → desempleo
+a2:1381	es	conducir	manejar	M	A	vardi.tsv
+a2:1381	forms	conducir | conduzco | condujo | conduje | condujeron | conduzca | conductor	manejar | manejo | manejó | manejé | manejaron | maneje | conductor	M	A	conducir → manejar
+a2:1381	e0	Conduzco al trabajo cada día.	Manejo al trabajo cada día.	M	A	conducir → manejar
+a2:1381	e1	¿Quién condujo ayer?	¿Quién manejó ayer?	M	A	conducir → manejar
+a2:1381	e2	No sé conducir.	No sé manejar.	M	A	conducir → manejar
+a2:1381	e3	Me saqué el carné de conducir a los dieciocho.	Me saqué la licencia de manejo a los dieciocho.	M	A	conducir → manejar; carné de conducir → licencia de manejo
+a2:1392	e3	Los detenidos ya están en la comisaría.	Los detenidos ya están en la estación de policía.	P	B	comisaría → estación de policía
+a2:1409	e3	Tengo un problema con el ordenador.	Tengo un problema con la computadora.	M	A	ordenador → computadora
+a2:1414	es	la pizarra • la placa	el pizarrón • la placa	P	A	vardi.tsv
+a2:1414	forms	pizarra | placa | placas | tableta | tiza	pizarrón | placa | placas | tableta | gis	M	A	pizarra → pizarrón; tiza → gis
+a2:1414	e0	El profesor escribe en la pizarra.	El profesor escribe en el pizarrón.	P	A	pizarra → pizarrón
+a2:1414	e1	Sal a la pizarra, por favor.	Sal al pizarrón, por favor.	P	A	pizarra → pizarrón
+a2:1414	e4	Tenemos placas solares en el tejado.	Tenemos placas solares en el techo.	P	B	tejado → techo
+a2:1414	w2	la tiza	el gis	M	A	tiza → gis
+a2:1414	c2	No hay tiza.	No hay gis.	M	A	tiza → gis
+a2:1429	e2	Falta una pieza del puzle.	Falta una pieza del rompecabezas.	P	B	puzle → rompecabezas
+a2:1429	c0	¿Quieres un trozo de tarta?	¿Quieres un trozo de pastel?	M	A	tarta → pastel
+a2:1436	e3	Compramos el coche a plazos.	Compramos el coche en abonos.	P	B	a plazos → en abonos
+a2:1440	es	el billete • la entrada	el boleto	M	A	vardi.tsv
+a2:1440	forms	billete | entrada | entradas | taquilla | ida y vuelta | boleto	billete | boleto | boletos | taquilla | viaje redondo	M	A	billete → boleto; entrada → boleto; billete de ida y vuelta → boleto de viaje redondo
+a2:1440	e0	Quiero un billete para Madrid.	Quiero un boleto para Madrid.	M	A	billete → boleto
+a2:1440	e1	¿Has comprado las entradas del cine?	¿Has comprado los boletos del cine?	M	A	entrada → boleto
+a2:1440	e2	Un billete de ida y vuelta, por favor.	Un boleto de viaje redondo, por favor.	M	A	billete → boleto; billete de ida y vuelta → boleto de viaje redondo
+a2:1440	e3	Las entradas para el partido están agotadas.	Los boletos para el partido están agotados.	M	A	entrada → boleto
+a2:1440	c0	Compra las entradas en la taquilla.	Compra los boletos en la taquilla.	M	A	entrada → boleto
+a2:1447	forms	estupendo | estupenda | genial | guay | fenomenal	estupendo | estupenda | genial | padre | fenomenal	M	A	guay → padre
+a2:1447	e2	Lo pasamos genial en la fiesta.	La pasamos genial en la fiesta.	P	B	pasarlo bien → pasarla bien
+a2:1447	e4	¡Qué guay tu bici!	¡Qué padre tu bici!	M	A	guay → padre
+a2:1447	w2	guay	padre	M	A	guay → padre
+a2:1447	c2	Es un sitio muy guay.	Es un lugar muy padre.	M	B	guay → padre; sitio → lugar
+a2:1456	e1	Mi padre lleva gafas.	Mi padre lleva lentes.	M	A	gafas → lentes
+a2:1458	e1	El equipo entrena por las tardes.	El equipo entrena en las tardes.	P	A	por la tarde → en la tarde
+a2:1467	e3	He quedado con Laura esta tarde.	Quedé de verme con Laura esta tarde.	P	B	quedar (con alguien) → verse
+a2:1485	w2	conducir	manejar	M	A	conducir → manejar
+a2:1485	c2	Conduje toda la noche.	Manejé toda la noche.	M	A	conducir → manejar
+a2:1487	e0	Haced los ejercicios de la página veinte.	Hagan los ejercicios de la página veinte.	M	A	vosotros → ustedes
+a2:1493	forms	mudarse | mudamos | mudáis | mudó | mudanza | mudanzas | trasladarse	mudarse | mudamos | mudan | mudó | mudanza | mudanzas | trasladarse	M	A	vosotros → ustedes
+a2:1493	e0	Nos mudamos a un piso más grande.	Nos mudamos a un departamento más grande.	M	A	piso → departamento
+a2:1493	e1	¿Cuándo os mudáis?	¿Cuándo se mudan?	M	A	vosotros → ustedes
+a2:1493	w2	alquilar	rentar	P	A	alquilar → rentar
+a2:1493	c2	Alquilamos un piso nuevo.	Rentamos un departamento nuevo.	M	A	piso → departamento; alquilar → rentar
+a2:1499	e1	Es imposible aparcar en el centro.	Es imposible estacionarse en el centro.	M	A	aparcar → estacionar
+a2:1508	e1	Han prohibido aparcar en esta calle.	Han prohibido estacionarse en esta calle.	M	A	aparcar → estacionar
+a2:1509	e0	Conecta el móvil al cargador.	Conecta el celular al cargador.	M	A	móvil → celular
+a2:1510	e3	Aquí está permitido aparcar.	Aquí está permitido estacionarse.	M	A	aparcar → estacionar
+a2:1523	e0	Mis gafas han desaparecido.	Mis lentes han desaparecido.	M	A	gafas → lentes
+a2:1523	e3	He perdido el móvil.	He perdido el celular.	M	A	móvil → celular
+a2:1547	e2	En mi jardín crecen tomates.	En mi jardín crecen jitomates.	M	A	tomate → jitomate
+a2:1547	c0	Cultivamos patatas.	Cultivamos papas.	M	A	patata → papa
+a2:1548	e1	He aparcado el coche en la calle.	He estacionado el coche en la calle.	M	A	aparcar → estacionar
+a2:1548	e4	Coge un carro para la compra.	Toma un carrito para las compras.	M	B	coger → tomar, agarrar; compra → compras, súper
+a2:1549	c1	Voté por la mañana.	Voté en la mañana.	P	A	por la mañana → en la mañana
+a2:1575	e2	El salón es muy amplio.	La sala es muy amplia.	M	B	salón → sala
+a2:1597	es	tirar de	jalar	M	A	vardi.tsv
+a2:1597	forms	tirar de | tira | tirar | empujar | arrastrar | arrastra	jalar | jala | tirar | empujar | arrastrar | arrastra	M	A	tirar de → jalar
+a2:1597	e0	Tira de la puerta, no empujes.	Jala la puerta, no empujes.	M	A	tirar de → jalar
+a2:1597	e1	El niño tira del pelo a su hermana.	El niño le jala el pelo a su hermana.	M	A	tirar de → jalar
+a2:1606	c0	Está contenta con su piso.	Está contenta con su departamento.	M	A	piso → departamento
+a2:1614	es	devolver	regresar	P	A	vardi.tsv
+a2:1614	forms	devolver | devuelves | devuelvo | devolvieron | devuelto | devuelva | devolución	regresar | regresas | regreso | regresaron | regresado | regrese | devolución	P	A	devolver → regresar
+a2:1614	e0	¿Me devuelves mi bolígrafo?	¿Me regresas mi pluma?	P	A	bolígrafo → pluma; devolver → regresar
+a2:1614	e1	Te devuelvo la llamada en cinco minutos.	Te regreso la llamada en cinco minutos.	P	A	devolver → regresar
+a2:1614	e2	Si no te gusta, puedes devolverlo.	Si no te gusta, puedes regresarlo.	P	A	devolver → regresar
+a2:1614	e3	Nos devolvieron el dinero.	Nos regresaron el dinero.	P	A	devolver → regresar
+a2:1614	e4	Ya he devuelto los libros a la biblioteca.	Ya he regresado los libros a la biblioteca.	P	A	devolver → regresar
+a2:1615	w1	devolver	regresar	P	A	devolver → regresar
+a2:1616	e2	Hoy en día todo el mundo tiene móvil.	Hoy en día todo el mundo tiene celular.	M	A	móvil → celular
+a2:1619	e2	Mis primos son mellizos.	Mis primos son cuates.	P	A	mellizos → cuates
+a2:1619	c0	Son mellizos, pero no se parecen.	Son cuates, pero no se parecen.	P	A	mellizos → cuates
+a2:1631	e3	Todavía es pronto.	Todavía es temprano.	P	B	pronto (agri) → temprano
+a2:1632	e0	Apenas son las siete, es muy pronto.	Apenas son las siete, es muy temprano.	P	B	pronto (agri) → temprano
+a2:1632	e4	Primero desayuno y luego me ducho.	Primero desayuno y luego me baño.	M	A	ducharse → bañarse
+a2:1635	e1	Las llaves están dentro del bolso.	Las llaves están dentro de la bolsa.	M	A	bolso → bolsa
+a2:1636	e0	Tu bolso es igual que el mío.	Tu bolsa es igual que la mía.	M	A	bolso → bolsa
+a2:1636	e3	Igual llueve esta tarde.	A lo mejor llueve esta tarde.	P	B	igual (varbūt) → a lo mejor
+a2:1645	c2	Quedamos a las diez.	Nos vemos a las diez.	P	B	quedar (con alguien) → verse
+a2:1681	e2	El revisor comprueba los billetes.	El revisor comprueba los boletos.	M	A	billete → boleto
+a2:1755	e3	Te enseño mi nuevo piso.	Te enseño mi nuevo departamento.	M	A	piso → departamento
+b1:4	e1	Compara este móvil con el otro.	Compara este celular con el otro.	M	A	móvil → celular
+b1:18	e1	Mi abuelo cultiva tomates en su huerto.	Mi abuelo cultiva jitomates en su huerto.	M	A	tomate → jitomate
+b1:38	c1	Desmonta la tienda de campaña.	Desmonta la casa de campaña.	M	A	tienda de campaña → casa de campaña
+b1:40	forms	suspender | suspendido | suspendieron | suspendí | suspenso | interrumpir | cancelar | romper	suspender | suspendido | suspendieron | reprobé | reprobado | interrumpir | cancelar | romper	P	A	suspender → reprobar
+b1:40	e1	Suspendí el examen de conducir.	Reprobé el examen de manejo.	M	A	conducir → manejar; suspender → reprobar
+b1:40	e2	Sacó un suspenso en Historia.	Reprobó Historia.	P	A	suspender → reprobar
+b1:54	e3	Es adicto al móvil.	Es adicto al celular.	M	A	móvil → celular
+b1:62	e4	El móvil es una gran distracción.	El celular es una gran distracción.	M	A	móvil → celular
+b1:79	c1	Me quité las gafas.	Me quité los lentes.	M	A	gafas → lentes
+b1:85	e0	El móvil no reproduce este archivo.	El celular no reproduce este archivo.	M	A	móvil → celular
+b1:85	c1	Abre el reproductor de vídeo.	Abre el reproductor de video.	R	A	vídeo → video
+b1:86	e3	Quedamos el sábado a las cinco.	Quedamos de vernos el sábado a las cinco.	P	B	quedar (con alguien) → verse
+b1:86	c0	¿Quedamos mañana?	¿Nos vemos mañana?	P	B	quedar (con alguien) → verse
+b1:88	e2	Estrelló el plato contra el suelo.	Estrelló el plato contra el piso.	P	A	suelo → piso
+b1:88	e3	Se me ha colgado el ordenador.	Se me ha colgado la computadora.	M	A	ordenador → computadora
+b1:108	forms	divertirse | nos divertimos | me divierto | diviértete | os divirtáis | pasarlo bien | pasarlo bomba	divertirse | nos divertimos | me divierto | diviértete | se diviertan | pasarla bien | pasarla increíble	M	B	vosotros → ustedes; pasarlo bien → pasarla bien
+b1:108	e3	Que os divirtáis.	Que se diviertan.	M	A	vosotros → ustedes
+b1:108	e4	Lo pasamos bomba en la playa.	La pasamos increíble en la playa.	P	B	pasarlo bien → pasarla bien
+b1:108	c0	¡Que lo pases bien!	¡Que la pases bien!	P	B	pasarlo bien → pasarla bien
+b1:152	c0	Intenta llegar pronto.	Intenta llegar temprano.	P	B	pronto (agri) → temprano
+b1:157	e0	Rellene la instancia y entréguela en el registro.	Llene la solicitud y entréguela en el registro.	M	B	instancia → solicitud
+b1:191	forms	encargo | encargos | por encargo | pedido | tarea | recados	encargo | encargos | por encargo | pedido | tarea | mandados	P	B	recado → mandado
+b1:191	e1	Hacemos tartas por encargo.	Hacemos pasteles por encargo.	M	A	tarta → pastel
+b1:191	e3	Tengo que hacer unos recados.	Tengo que hacer unos mandados.	P	B	recado → mandado
+b1:200	forms	alterarse | te alteres | se altera | alterar | alterado | enfadarse | ponerse nervioso	alterarse | te alteres | se altera | alterar | alterado | enojarse | ponerse nervioso	M	A	enfadar → enojar
+b1:200	e3	Me enfadé con mi hermano.	Me enojé con mi hermano.	M	A	enfadar → enojar
+b1:200	w0	enfadarse	enojarse	M	A	enfadar → enojar
+b1:200	c0	No te enfades.	No te enojes.	M	A	enfadar → enojar
+b1:218	c1	Trabaja de camarero.	Trabaja de mesero.	M	A	camarero → mesero
+b1:225	forms	extracto | extractos | extracto bancario | fragmento | mudanza	extracto | extractos | estado de cuenta | fragmento | mudanza	M	A	extracto → estado de cuenta
+b1:225	e0	Necesito un extracto bancario de los últimos tres meses.	Necesito un estado de cuenta de los últimos tres meses.	M	A	extracto → estado de cuenta
+b1:225	e1	Puedes descargar el extracto en la aplicación del banco.	Puedes descargar el estado de cuenta en la aplicación del banco.	M	A	extracto → estado de cuenta
+b1:231	e2	Guarda las hachas en el garaje.	Guarda las hachas en la cochera.	P	A	garaje → cochera
+b1:231	e4	Mi hermana es un hacha con los ordenadores.	Mi hermana es un hacha con las computadoras.	M	A	ordenador → computadora
+b1:254	c0	Encargué una tarta.	Encargué un pastel.	M	A	tarta → pastel
+b1:258	es	el vaso de piscina	la alberca	M	A	vardi.tsv
+b1:258	forms	vaso de piscina | vaso | piscina | lavabo | pelvis | cuenca	alberca | vaso | lavabo | pelvis | cuenca	M	A	piscina → alberca; vaso de piscina → alberca
+b1:258	e0	El vaso de piscina tiene una profundidad de dos metros.	La alberca tiene una profundidad de dos metros.	M	A	piscina → alberca; vaso de piscina → alberca
+b1:258	e1	Vamos a la piscina esta tarde.	Vamos a la alberca esta tarde.	M	A	piscina → alberca
+b1:258	w0	la piscina	la alberca	M	A	piscina → alberca
+b1:258	c0	La piscina está cerrada.	La alberca está cerrada.	M	A	piscina → alberca
+b1:258	c1	¿Dónde está el lavabo?	¿Dónde está el baño?	M	A	lavabo (tualete) → baño
+b1:261	e2	Cúbrete con la manta.	Cúbrete con la cobija.	M	A	manta → cobija
+b1:261	e3	Tapa la sartén para que no salpique.	Tapa el sartén para que no salpique.	R	A	sartén (la) → sartén (el)
+b1:264	forms	servirse | sírvete | sírvase | se sirvió | autoservicio | servirse de | coger	servirse | sírvete | sírvase | se sirvió | autoservicio | servirse de | tomar	M	A	coger → tomar, agarrar
+b1:264	w1	coger	tomar	M	A	coger → tomar, agarrar
+b1:264	c1	Coge lo que quieras.	Toma lo que quieras.	M	A	coger → tomar, agarrar
+b1:270	e4	Está enterrado en el cementerio del pueblo.	Está enterrado en el panteón del pueblo.	P	A	cementerio → panteón
+b1:287	e1	Nos cruzamos todos los días en el ascensor.	Nos cruzamos todos los días en el elevador.	M	A	ascensor → elevador
+b1:292	e0	Riega el césped con la manguera.	Riega el pasto con la manguera.	M	A	césped → pasto
+b1:292	c1	No mojes el suelo.	No mojes el piso.	P	A	suelo → piso
+b1:323	e1	Me afilié a la Seguridad Social al empezar a trabajar.	Me afilié al Seguro Social al empezar a trabajar.	M	A	Seguridad Social → Seguro Social
+b1:329	e0	La cama ocupa media habitación.	La cama ocupa medio cuarto.	P	A	habitación → cuarto
+b1:329	e1	Los deberes me ocupan toda la tarde.	La tarea me ocupa toda la tarde.	M	B	deberes → tarea
+b1:330	forms	ocupado | ocupada | ocupados | libre | comunica | completo | bocadillo	ocupado | ocupada | ocupados | libre | comunica | completo | torta	M	B	bocadillo → torta; comunica (tālrunis) → está ocupado
+b1:330	e2	Te he llamado, pero comunica.	Te he llamado, pero está ocupado.	M	B	comunica (tālrunis) → está ocupado
+b1:330	e4	Me hago un bocadillo de jamón.	Me hago una torta de jamón.	M	A	bocadillo → torta
+b1:356	w2	echar de menos	extrañar	M	A	echar de menos → extrañar
+b1:356	c2	Te echo de menos.	Te extraño.	M	A	echar de menos → extrañar
+b1:370	e3	Es una estrella del fútbol.	Es una estrella del futbol.	R	A	fútbol → futbol
+b1:375	e2	Su tío le procuró un piso en Madrid.	Su tío le procuró un departamento en Madrid.	M	A	piso → departamento
+b1:375	e4	¿Puedes conseguir dos entradas?	¿Puedes conseguir dos boletos?	M	A	entrada → boleto
+b1:376	forms	atareado | atareada | ocupado | liado | tarea	atareado | atareada | ocupado | tarea	M	B	liado → ocupado
+b1:376	e2	Esta semana ando muy liado.	Esta semana ando muy ocupado.	M	B	liado → ocupado
+b1:376	e3	Los camareros están atareados a mediodía.	Los meseros están atareados a mediodía.	M	A	camarero → mesero
+b1:376	c1	Estoy muy liado.	Estoy muy ocupado.	M	B	liado → ocupado
+b1:383	e1	Me quejé al camarero porque la sopa estaba fría.	Me quejé al mesero porque la sopa estaba fría.	M	A	camarero → mesero
+b1:389	c0	Te consigo una entrada.	Te consigo un boleto.	M	A	entrada → boleto
+b1:396	e0	¡Aprobé el examen de conducir!	¡Aprobé el examen de manejo!	M	A	conducir → manejar
+b1:396	w0	suspender	reprobar	P	A	suspender → reprobar
+b1:396	c0	Suspendí Física.	Reprobé Física.	P	A	suspender → reprobar
+b1:433	e1	Nos instalamos en el piso nuevo en mayo.	Nos instalamos en el departamento nuevo en mayo.	M	A	piso → departamento
+b1:443	e0	Se me ha roto la pantalla del móvil.	Se me ha roto la pantalla del celular.	M	A	móvil → celular
+b1:465	forms	bloque | bloques | bloque de pisos | en bloque | bloc | manzana	bloque | bloques | edificio de departamentos | en bloque | bloc | manzana	M	B	piso → departamento; bloque de pisos → edificio de departamentos
+b1:465	e0	Vivimos en un bloque de diez plantas.	Vivimos en un edificio de diez pisos.	M	B	bloque de pisos → edificio de departamentos; planta → piso
+b1:465	e1	El muro es de bloques de hormigón.	El muro es de bloques de concreto.	M	A	hormigón → concreto
+b1:465	e2	Los trabajadores dimitieron en bloque.	Los trabajadores renunciaron en bloque.	P	B	dimitir → renunciar
+b1:517	c0	Devuelve el libro a la biblioteca.	Regresa el libro a la biblioteca.	P	A	devolver → regresar
+b1:517	c1	La frutería cierra pronto.	La frutería cierra temprano.	P	B	pronto (agri) → temprano
+b1:517	c2	Venden bolígrafos en la papelería.	Venden plumas en la papelería.	P	A	bolígrafo → pluma
+b1:555	e0	Hubo una avería; por ello, el tren salió con retraso.	Hubo una falla; por ello, el tren salió con retraso.	P	A	avería → falla
+b1:555	e3	Estaba cansado, así que me acosté pronto.	Estaba cansado, así que me acosté temprano.	P	B	pronto (agri) → temprano
+b1:587	forms	hurto | hurtos | robo | robar | me han robado | hurtar | atraco	hurto | hurtos | robo | robar | me han robado | hurtar | asalto	P	A	atraco → asalto
+b1:587	e0	Denunció el hurto de su móvil en el metro.	Denunció el hurto de su celular en el metro.	M	A	móvil → celular
+b1:587	e4	Ayer hubo un atraco en el banco.	Ayer hubo un asalto en el banco.	P	A	atraco → asalto
+b1:610	e3	Subid de tres en tres.	Suban de tres en tres.	M	A	vosotros → ustedes
+b1:613	e0	En la droguería venden lejía y jabón.	En la tlapalería venden cloro y jabón.	M	A	droguería, lejía → tlapalería, cloro
+b1:615	e2	El médico me tomó la tensión.	El médico me tomó la presión.	P	B	tensión (asinsspiediens) → presión
+b1:615	c0	Tienes la tensión baja.	Tienes la presión baja.	P	B	tensión (asinsspiediens) → presión
+b1:628	e1	El ordenador ejecuta el programa automáticamente.	La computadora ejecuta el programa automáticamente.	M	A	ordenador → computadora
+b1:647	e1	No estoy enfadado, más bien cansado.	No estoy enojado, más bien cansado.	M	A	enfadar → enojar
+b1:658	es	apresurarse	apurarse	P	A	vardi.tsv
+b1:658	forms	apresurarse | se apresuró | apresúrate | darse prisa | date prisa | prisa	apurarse | se apuró | apúrate | prisa	P	A	darse prisa → apurarse; meter prisa → apurar
+b1:658	e1	¡Date prisa, que perdemos el tren!	¡Apúrate, que perdemos el tren!	P	A	darse prisa → apurarse; meter prisa → apurar
+b1:658	w0	darse prisa	apurarse	P	A	darse prisa → apurarse; meter prisa → apurar
+b1:658	c0	Nos dimos prisa.	Nos apuramos.	P	A	darse prisa → apurarse; meter prisa → apurar
+b1:664	e2	Forzaron la puerta del garaje.	Forzaron la puerta de la cochera.	P	A	garaje → cochera
+b1:664	e4	En invierno cae la noche muy pronto.	En invierno cae la noche muy temprano.	P	B	pronto (agri) → temprano
+b1:666	e0	Tengo la impresión de que está enfadado.	Tengo la impresión de que está enojado.	M	A	enfadar → enojar
+b1:668	e1	Por un lado, el piso es grande; por otro, es muy caro.	Por un lado, el departamento es grande; por otro, es muy caro.	M	A	piso → departamento
+b1:669	e0	Prohibido aparcar en el acceso de vehículos.	Prohibido estacionarse en el acceso de vehículos.	M	A	aparcar → estacionar
+b1:669	e1	Hay un vado permanente delante del garaje.	Hay un vado permanente delante de la cochera.	P	A	garaje → cochera
+b1:669	e2	El acceso al aparcamiento está en la calle de atrás.	El acceso al estacionamiento está en la calle de atrás.	M	A	aparcar → estacionar; aparcamiento → estacionamiento
+b1:671	e1	Prefiero una camiseta de un solo color.	Prefiero una playera de un solo color.	P	A	camiseta → playera
+b1:672	e3	Conducía bajo la influencia del alcohol.	Manejaba bajo la influencia del alcohol.	M	A	conducir → manejar
+b1:679	e0	Las naranjas cuestan cincuenta céntimos la unidad.	Las naranjas cuestan cincuenta centavos la unidad.	P	A	céntimo → centavo
+b1:680	e1	¿Qué unidad de medida usáis en tu país?	¿Qué unidad de medida usan en tu país?	M	A	vosotros → ustedes
+b1:680	e3	La habitación mide cuatro metros de largo.	El cuarto mide cuatro metros de largo.	P	A	habitación → cuarto
+b1:693	c2	Es muy cotilla.	Es muy chismosa.	M	A	cotilla → chismoso
+b1:701	e0	Está prohibido el uso del móvil en clase.	Está prohibido el uso del celular en clase.	M	A	móvil → celular
+b1:703	e4	Encerró el coche en el garaje.	Encerró el coche en la cochera.	P	A	garaje → cochera
+b1:709	e0	Encierra a las gallinas por la noche.	Encierra a las gallinas en la noche.	P	A	por la noche → en la noche
+b1:712	e1	Lo puedes cambiar en los ajustes del móvil.	Lo puedes cambiar en los ajustes del celular.	M	A	móvil → celular
+b1:715	e1	El piso está bien distribuido.	El departamento está bien distribuido.	M	A	piso → departamento
+b1:724	e1	Entramos a vivir en el piso el mes que viene.	Entramos a vivir en el departamento el mes que viene.	M	A	piso → departamento
+b1:724	c1	¿Cuándo entráis a vivir?	¿Cuándo entran a vivir?	M	A	vosotros → ustedes
+b1:761	e1	Cada número corresponde a una habitación.	Cada número corresponde a un cuarto.	P	A	habitación → cuarto
+b1:802	e3	Gracias a vosotros lo hemos hecho posible.	Gracias a ustedes lo hemos hecho posible.	M	A	vosotros → ustedes
+b1:802	e4	El ascensor permite que suban personas en silla de ruedas.	El elevador permite que suban personas en silla de ruedas.	M	A	ascensor → elevador
+b1:809	forms	renovar | renuevo | renueva | renovado | renovación | reformar | cambiar	renovar | renuevo | renueva | renovado | renovación | remodelar | cambiar	P	B	reformar → remodelar
+b1:809	e0	Tengo que renovar el carné de conducir.	Tengo que renovar la licencia de manejo.	M	A	conducir → manejar; carné de conducir → licencia de manejo
+b1:809	e3	Estamos reformando el baño.	Estamos remodelando el baño.	P	B	reformar → remodelar
+b1:809	e4	Cambia las pilas del mando.	Cambia las pilas del control remoto.	M	A	mando a distancia → control remoto
+b1:809	c0	Reformaron la casa.	Remodelaron la casa.	P	B	reformar → remodelar
+b1:809	c2	Cambia la bombilla.	Cambia el foco.	M	A	bombilla → foco
+b1:813	e2	Estáis invitados a la inauguración.	Están invitados a la inauguración.	M	A	vosotros → ustedes
+b1:819	c0	Las entradas están agotadas.	Los boletos están agotados.	M	A	entrada → boleto
+b1:825	forms	ahogarse | se ahogó | me ahogo | ahogar | socorrista | asfixiarse	ahogarse | se ahogó | me ahogo | ahogar | salvavidas | asfixiarse	P	B	socorrista → salvavidas
+b1:825	e0	Un niño casi se ahoga en la piscina.	Un niño casi se ahoga en la alberca.	M	A	piscina → alberca
+b1:825	e1	El socorrista lo sacó del agua.	El salvavidas lo sacó del agua.	P	B	socorrista → salvavidas
+b1:825	c1	Llama al socorrista.	Llama al salvavidas.	P	B	socorrista → salvavidas
+b1:840	es	por vosotros	por ustedes	M	A	vardi.tsv
+b1:840	forms	por vosotros | para vosotros | por vosotras | por ustedes | por culpa de	por ustedes | para ustedes | por culpa de	M	A	vosotros → ustedes
+b1:840	e0	Lo hago por vosotros.	Lo hago por ustedes.	M	A	vosotros → ustedes
+b1:840	e1	He comprado un regalo para vosotros.	He comprado un regalo para ustedes.	M	A	vosotros → ustedes
+b1:840	e2	Por vosotras me quedé hasta el final.	Por ustedes me quedé hasta el final.	M	A	vosotros → ustedes
+b1:840	e3	Por vuestra culpa hemos perdido el autobús.	Por culpa de ustedes hemos perdido el autobús.	M	A	vosotros → ustedes
+b1:840	w0	para vosotros	para ustedes	M	A	vosotros → ustedes
+b1:840	c0	La cena es para vosotros.	La cena es para ustedes.	M	A	vosotros → ustedes
+b1:840	c2	Gracias a vosotros.	Gracias a ustedes.	M	A	vosotros → ustedes
+b1:855	e4	Estos tomates son insípidos.	Estos jitomates son insípidos.	M	A	tomate → jitomate
+b1:862	e3	Coge una chaqueta por si hace frío.	Toma una chamarra por si hace frío.	M	A	chaqueta → chamarra; coger → tomar, agarrar
+b1:869	forms	asir | asió | agarrar | agarra | coger | caber | comprender	asir | asió | agarrar | agarra | tomar | caber | comprender	M	A	coger → tomar, agarrar
+b1:869	e1	Agarra bien la barandilla.	Agarra bien el barandal.	P	B	barandilla → barandal
+b1:869	e2	Coge al niño, que se cae.	Agarra al niño, que se cae.	M	A	coger → tomar, agarrar
+b1:869	e3	La maleta no cabe en el maletero.	La maleta no cabe en la cajuela.	M	A	maletero → cajuela
+b1:872	es	perezoso	flojo	P	A	vardi.tsv
+b1:872	forms	perezoso | perezosa | vago | pereza | podrido | podrida	flojo | floja | pereza | podrido | podrida	P	A	perezoso, vago → flojo
+b1:872	e0	No seas perezoso y ayúdame.	No seas flojo y ayúdame.	P	A	perezoso, vago → flojo
+b1:872	e1	Mi hermano es un vago, no hace nada.	Mi hermano es un flojo, no hace nada.	P	A	perezoso, vago → flojo
+b1:872	e4	Mi gata es muy perezosa, duerme todo el día.	Mi gata es muy floja, duerme todo el día.	P	A	perezoso, vago → flojo
+b1:872	c0	¡Qué vago eres!	¡Qué flojo eres!	P	A	perezoso, vago → flojo
+b1:908	c1	Arregla el grifo.	Arregla la llave del agua.	M	A	grifo → llave del agua
+b1:922	e3	Su habitación está en el ala derecha.	Su cuarto está en el ala derecha.	P	A	habitación → cuarto
+b1:931	forms	exigir | exigió | exijo | devolvieran | exigente | exigencia | reclamar	exigir | exigió | exijo | regresaran | exigente | exigencia | reclamar	P	A	devolver → regresar
+b1:931	e0	Exigió que le devolvieran el dinero.	Exigió que le regresaran el dinero.	P	A	devolver → regresar
+b1:937	e3	Sigue recto hasta el semáforo.	Sigue derecho hasta el semáforo.	M	B	recto → derecho
+b1:951	e3	Mi hijo se zampó tres bocadillos.	Mi hijo se zampó tres tortas.	M	A	bocadillo → torta
+b1:972	es	el pienso	el alimento	P	A	vardi.tsv
+b1:972	forms	pienso | piensos | comida para perros | forro | pensar	alimento | alimentos | croquetas | forro | pensar	M	A	pienso → croquetas, alimento
+b1:972	e0	Compra un saco de pienso para el perro.	Compra un costal de croquetas para el perro.	M	A	pienso → croquetas, alimento
+b1:972	e1	Las gallinas comen pienso y maíz.	Las gallinas comen alimento y maíz.	M	A	pienso → croquetas, alimento
+b1:978	es	de jornada completa	de tiempo completo	P	A	vardi.tsv
+b1:978	forms	de jornada completa | jornada completa | a tiempo completo | media jornada | todo el día | jornada	de tiempo completo | tiempo completo | a tiempo completo | medio tiempo | todo el día | jornada	P	A	jornada completa → tiempo completo; media jornada → medio tiempo
+b1:978	e0	Busco un trabajo de jornada completa.	Busco un trabajo de tiempo completo.	P	A	jornada completa → tiempo completo
+b1:978	e1	Trabaja a media jornada por las mañanas.	Trabaja medio tiempo en las mañanas.	P	A	por la mañana → en la mañana; media jornada → medio tiempo
+b1:978	e2	El colegio tiene jornada completa.	El colegio es de tiempo completo.	P	A	jornada completa → tiempo completo
+b1:978	w0	media jornada	medio tiempo	P	A	media jornada → medio tiempo
+b1:978	c0	Trabajo media jornada.	Trabajo medio tiempo.	P	A	media jornada → medio tiempo
+b1:1021	e1	Es un bollo relleno de chocolate.	Es un pan dulce relleno de chocolate.	P	A	bollo → pan dulce
+b1:1027	e4	Necesito tres nóminas para el alquiler.	Necesito tres nóminas para la renta.	P	A	alquilar → rentar
+b1:1049	e2	El billete vale para todo el día.	El boleto vale para todo el día.	M	A	billete → boleto
+b1:1061	e4	¡Que aproveche!	¡Buen provecho!	M	B	que aproveche → buen provecho
+b1:1061	c1	Lo pasamos genial.	La pasamos genial.	P	B	pasarlo bien → pasarla bien
+b1:1086	e1	¿Ya sabéis el sexo del bebé?	¿Ya saben el sexo del bebé?	M	A	vosotros → ustedes
+b1:1086	c2	Fútbol femenino.	Futbol femenino.	R	A	fútbol → futbol
+b1:1110	forms	acostumbrarse a | se acostumbró | te acostumbras | desacostumbrarse | coger la costumbre | habituarse	acostumbrarse a | se acostumbró | te acostumbras | desacostumbrarse | agarrar la costumbre | habituarse	M	A	coger → tomar, agarrar
+b1:1110	e2	Cogí la costumbre de pasear después de comer.	Agarré la costumbre de pasear después de comer.	M	A	coger → tomar, agarrar
+b1:1112	e1	Cuidado, esa seta es venenosa.	Cuidado, ese hongo es venenoso.	P	A	seta → hongo
+b1:1115	forms	rejilla | reja | rejas | valla | entre rejas | barrotes	rejilla | reja | rejas | cerca | entre rejas | barrotes	P	A	valla → cerca
+b1:1115	e3	Hay una valla alrededor del parque.	Hay una cerca alrededor del parque.	P	A	valla → cerca
+b1:1115	w0	la valla	la cerca	P	A	valla → cerca
+b1:1115	c0	Salta la valla.	Salta la cerca.	P	A	valla → cerca
+b1:1140	forms	agarrar | agarró | agarra | coger | alcanzar | echar mano de | recurrir a	agarrar | agarró | agarra | tomar | alcanzar | echar mano de | recurrir a	M	A	coger → tomar, agarrar
+b1:1140	w0	coger	tomar	M	A	coger → tomar, agarrar
+b1:1140	c0	Coge una silla.	Toma una silla.	M	A	coger → tomar, agarrar
+b1:1144	forms	mango | asa | el asa | las asas | pomo | manilla | tirador	mango | asa | el asa | las asas | perilla | manija | tirador	M	B	pomo → perilla; manilla → manija
+b1:1144	e0	Coge la sartén por el mango.	Agarra el sartén por el mango.	M	A	coger → tomar, agarrar; sartén (la) → sartén (el)
+b1:1144	e3	Gira el pomo y empuja.	Gira la perilla y empuja.	M	A	pomo → perilla
+b1:1144	c0	El pomo está flojo.	La perilla está floja.	M	A	pomo → perilla
+b1:1144	c1	Baja la manilla.	Baja la manija.	M	B	manilla → manija
+b1:1194	e0	Aparcó con una sola maniobra.	Se estacionó con una sola maniobra.	M	A	aparcar → estacionar
+b1:1242	e0	El asa de la cesta está rota.	El asa de la canasta está rota.	P	A	cesta → canasta
+b1:1242	e1	Coge la olla por las asas.	Agarra la olla por las asas.	M	A	coger → tomar, agarrar
+b1:1242	c1	Gira la manilla.	Gira la manija.	M	B	manilla → manija
+b1:1247	forms	editar | editó | editorial | publicar | publicó | devolver | editado	editar | editó | editorial | publicar | publicó | regresar | editado	P	A	devolver → regresar
+b1:1247	e3	Tengo que editar el vídeo antes de subirlo.	Tengo que editar el video antes de subirlo.	R	A	vídeo → video
+b1:1247	e4	No me han devuelto bien el cambio.	No me han regresado bien el cambio.	P	A	devolver → regresar
+b1:1312	forms	el aula | aula | aulas | las aulas | aula magna | clase | salón de actos	el aula | aula | aulas | las aulas | aula magna | clase | auditorio	P	B	salón de actos → auditorio
+b1:1312	e1	Las aulas tienen pizarras digitales.	Las aulas tienen pizarrones digitales.	P	A	pizarra → pizarrón
+b1:1312	e4	La graduación es en el salón de actos.	La graduación es en el auditorio.	P	B	salón de actos → auditorio
+b1:1312	w1	el salón de actos	el auditorio	P	B	salón de actos → auditorio
+b1:1312	c1	Reunión en el salón de actos.	Reunión en el auditorio.	P	B	salón de actos → auditorio
+b1:1314	e3	La niña va a la guardería por las mañanas.	La niña va a la guardería en las mañanas.	P	A	por la mañana → en la mañana
+b1:1329	forms	claxon | cláxones | tocar el claxon | pitar | pita | bocina	claxon | cláxones | tocar el claxon | toca el claxon | bocina	P	A	pitar (coche) → tocar el claxon
+b1:1329	e1	¡Deja de pitar, que es muy temprano!	¡Deja de tocar el claxon, que es muy temprano!	P	A	pitar (coche) → tocar el claxon
+b1:1329	e4	Me pitó porque no vi el semáforo verde.	Me tocó el claxon porque no vi el semáforo en verde.	P	A	pitar (coche) → tocar el claxon
+b1:1329	c2	El pito del árbitro.	El silbato del árbitro.	M	B	pito → silbato
+b1:1333	e2	Mi abuela cuida de los niños por la tarde.	Mi abuela cuida de los niños en la tarde.	P	A	por la tarde → en la tarde
+b1:1333	e4	Guarda la leche en la nevera.	Guarda la leche en el refrigerador.	P	A	nevera → refrigerador
+b1:1346	e1	Me vacuné contra la gripe en octubre.	Me vacuné contra la influenza en octubre.	P	A	gripe (epidēmija, pote) → influenza
+b1:1418	c2	¡Qué quejica eres!	¡Qué quejumbroso eres!	M	B	quejica → quejumbroso
+b1:1460	e4	Mis hijos se pelean por el mando de la tele.	Mis hijos se pelean por el control de la tele.	M	A	mando a distancia → control remoto
+b1:1460	c0	No peleéis.	No peleen.	M	A	vosotros → ustedes
+b1:1497	e3	Esta sandía no tiene pepitas.	Esta sandía no tiene semillas.	P	B	pepita → semilla
+b1:1497	c0	El hueso del melocotón.	El hueso del durazno.	M	A	melocotón → durazno
+b1:1497	c1	Quita las pepitas.	Quita las semillas.	P	B	pepita → semilla
+b1:1518	e3	Ya nos las apañaremos.	Ya nos las arreglaremos.	P	B	apañárselas → arreglárselas
+b1:1518	c1	Me las apaño.	Me las arreglo.	P	B	apañárselas → arreglárselas
+b1:1532	e4	La piscina está climatizada.	La alberca está climatizada.	M	A	piscina → alberca
+b1:1583	e2	Es muy hábil con el ordenador.	Es muy hábil con la computadora.	M	A	ordenador → computadora
+b1:1635	e0	El soldado se arrastró bajo la valla.	El soldado se arrastró bajo la cerca.	P	A	valla → cerca
+b1:1658	e4	¡Cuidado, el suelo está mojado!	¡Cuidado, el piso está mojado!	P	A	suelo → piso
+b1:1664	es	dimitir	renunciar	P	B	vardi.tsv
+b1:1664	forms	dimitir | dimitió | dimitido | dimisión | dejar el trabajo | despedir | renunciar a | jubilarse	renunciar | renunció | renunciado | renuncia | dejar el trabajo | despedir | renunciar a | jubilarse	P	B	dimitir → renunciar
+b1:1664	e0	El presidente del club ha dimitido.	El presidente del club ha renunciado.	P	B	dimitir → renunciar
+b1:1664	e1	Dimitió por motivos personales.	Renunció por motivos personales.	P	B	dimitir → renunciar
+b1:1664	e2	Ha presentado la dimisión esta mañana.	Ha presentado la renuncia esta mañana.	P	B	dimitir → renunciar
+b1:1674	e4	Conecta el cargador al móvil.	Conecta el cargador al celular.	M	A	móvil → celular
+b1:1678	forms	curso | cursos | curso escolar | tipo de cambio | rumbo | asignatura | apuntarse	curso | cursos | curso escolar | tipo de cambio | rumbo | materia | apuntarse	P	B	asignatura → materia
+b1:1678	w2	la asignatura	la materia	P	B	asignatura → materia
+b1:1678	c2	Mi asignatura favorita es Historia.	Mi materia favorita es Historia.	P	B	asignatura → materia
+b1:1689	forms	acurrucarse | se acurrucó | me acurruqué | acurrucan | abrazar | acariciar | hacer mimos | encogerse	acurrucarse | se acurrucó | me acurruqué | acurrucan | abrazar | acariciar | apapachar | encogerse	P	A	mimos → apapachar
+b1:1689	e1	Me acurruqué bajo la manta.	Me acurruqué bajo la cobija.	M	A	manta → cobija
+b1:1689	e4	Al perro le encanta que le hagan mimos.	Al perro le encanta que lo apapachen.	P	A	mimos → apapachar
+b1:1703	forms	almacén | almacenes | grandes almacenes | almacenar | trastero | despensa | campamento	almacén | almacenes | tienda departamental | almacenar | bodega | despensa | campamento	M	A	grandes almacenes → tienda departamental; trastero → bodega
+b1:1703	e2	Fuimos de compras a unos grandes almacenes.	Fuimos de compras a una tienda departamental.	M	A	grandes almacenes → tienda departamental
+b1:1703	e3	Guardamos las bicicletas en el trastero.	Guardamos las bicicletas en la bodega.	P	A	trastero → bodega
+b1:1703	w0	los grandes almacenes	las tiendas departamentales	M	A	grandes almacenes → tienda departamental
+b1:1703	c0	Los grandes almacenes abren el domingo.	Las tiendas departamentales abren el domingo.	M	A	grandes almacenes → tienda departamental
+b1:1703	c1	Tenemos un trastero en el sótano.	Tenemos una bodega en el sótano.	P	A	trastero → bodega
+b1:1710	forms	castaño | castaña | castañas | castaño de Indias | marrón | roble	castaño | castaña | castañas | castaño de Indias | café | roble	M	A	marrón → café
+b1:1710	w1	marrón	café	M	A	marrón → café
+b1:1710	c1	Unos zapatos marrones.	Unos zapatos cafés.	M	A	marrón → café
+b1:1711	es	los costes	los costos	M	A	vardi.tsv
+b1:1711	forms	costes | coste | costo | costar | cuesta | precio | gastos | gastos de envío	costos | costo | costar | cuesta | precio | gastos | gastos de envío	M	A	coste → costo
+b1:1711	e0	Tenemos que reducir los costes.	Tenemos que reducir los costos.	M	A	coste → costo
+b1:1711	e1	El coste de la vida es muy alto aquí.	El costo de la vida es muy alto aquí.	M	A	coste → costo
+b1:1777	e0	Me he dejado el móvil en el coche.	Me he dejado el celular en el coche.	M	A	móvil → celular
+b1:1788	c0	Intento llegar pronto.	Intento llegar temprano.	P	B	pronto (agri) → temprano
+b1:1797	e0	He comprado un décimo para el sorteo de Navidad.	He comprado un cachito para el sorteo de Navidad.	M	A	décimo → cachito
+b1:1801	c0	Agarra la barandilla.	Agarra el barandal.	P	B	barandilla → barandal
+b1:1816	forms	segar | siegan | segué | siego | siegue | cortar el césped | siega | cortacésped | cosechar	segar | siegan | segué | siego | siegue | cortar el pasto | siega | podadora | cosechar	M	A	césped → pasto; cortacésped → podadora
+b1:1816	e2	Los sábados corto el césped.	Los sábados corto el pasto.	M	A	césped → pasto
+b1:1816	e4	Se nos ha roto el cortacésped.	Se nos ha roto la podadora.	M	A	cortacésped → podadora
+b1:1816	w0	cortar el césped	cortar el pasto	M	A	césped → pasto
+b1:1816	c0	¿Cortas tú el césped?	¿Cortas tú el pasto?	M	A	césped → pasto
+b1:1816	c2	Cosechamos las patatas.	Cosechamos las papas.	M	A	patata → papa
+b1:1817	e3	Pide medio kilo de carne picada.	Pide medio kilo de carne molida.	M	B	carne picada → carne molida
+b1:1817	c1	Tritura los tomates.	Tritura los jitomates.	M	A	tomate → jitomate
+b1:1860	e0	¿Pedimos una pizza? Por mí, vale.	¿Pedimos una pizza? Por mí, está bien.	M	A	vale → está bien, okey
+b1:1940	e4	Siempre me ducho después de correr.	Siempre me baño después de correr.	M	A	ducharse → bañarse
+b1:1942	e0	La demanda de pisos ha subido mucho.	La demanda de departamentos ha subido mucho.	M	A	piso → departamento
+b1:1943	e3	En la rotonda hay que ceder el paso.	En la glorieta hay que ceder el paso.	P	A	rotonda → glorieta
+b1:1971	c0	Suelo levantarme pronto.	Suelo levantarme temprano.	P	B	pronto (agri) → temprano
+b1:1972	e4	Tiene mucha afición al fútbol.	Tiene mucha afición al futbol.	R	A	fútbol → futbol
+b1:1982	e1	Me arrodillé para buscar el pendiente debajo de la cama.	Me arrodillé para buscar el arete debajo de la cama.	M	A	pendiente → arete
+b1:1982	e2	Estuvo una hora de rodillas limpiando el suelo.	Estuvo una hora de rodillas limpiando el piso.	P	A	suelo → piso
+b1:1982	c1	Me agaché a coger la moneda.	Me agaché a recoger la moneda.	M	A	coger → tomar, agarrar
+b1:1998	e0	No conduzcas si no estás sobrio.	No manejes si no estás sobrio.	M	A	conducir → manejar
+b1:1998	e2	El salón tiene una decoración sobria y elegante.	La sala tiene una decoración sobria y elegante.	M	B	salón → sala
+b1:2041	e0	Sin el móvil no me oriento.	Sin el celular no me oriento.	M	A	móvil → celular
+b1:2041	e3	El piso está orientado al sur.	El departamento está orientado al sur.	M	A	piso → departamento
+b1:2048	e2	Entrad uno por uno, por favor.	Entren uno por uno, por favor.	M	A	vosotros → ustedes
+b1:2058	forms	el papa | la papa | papas | papá | patata | patatas | Vaticano | obispo	el papa | la papa | papas | papá | papa | Vaticano | obispo	M	A	patata → papa
+b1:2058	e3	Quiero una ración de patatas fritas.	Quiero una orden de papas fritas.	M	B	patata → papa; ración → orden
+b1:2058	w1	la patata	la papa	M	A	patata → papa
+b1:2058	c1	Una tortilla de patatas.	Una tortilla de papas.	M	A	patata → papa
+b1:2079	e3	En la época de mis abuelos no había móviles.	En la época de mis abuelos no había celulares.	M	A	móvil → celular
+b1:2098	e0	Una enfermera cuida a mi abuelo por las noches.	Una enfermera cuida a mi abuelo en las noches.	P	A	por la noche → en la noche
+b1:2098	c1	Cultiva tomates en el balcón.	Cultiva jitomates en el balcón.	M	A	tomate → jitomate
+b1:2148	c0	Dimitió de su cargo.	Renunció a su cargo.	P	B	dimitir → renunciar
+b1:2210	forms	sobresalir | sobresale | sobresalgo | sobresaldré | sobresalga | sobresalió | sobresaliente | destacar | asomar	sobresalir | sobresale | sobresalgo | sobresaldré | sobresalga | sobresalió | diez | destacar | asomar	M	B	notable, sobresaliente → ocho, diez
+b1:2210	e1	La catedral sobresale por encima de los tejados.	La catedral sobresale por encima de los techos.	P	B	tejado → techo
+b1:2210	e3	He sacado un sobresaliente en Historia.	He sacado un diez en Historia.	M	B	notable, sobresaliente → ocho, diez
+b1:2210	c2	Tiene un sobresaliente.	Tiene un diez.	M	B	notable, sobresaliente → ocho, diez
+b1:2212	e1	Buscamos un piso en este rango de precios.	Buscamos un departamento en este rango de precios.	M	A	piso → departamento
+b1:2212	e4	Nuestras entradas son de anfiteatro.	Nuestros boletos son de anfiteatro.	M	A	entrada → boleto
+b1:2224	forms	cuota | cuotas | cuota de socio | a plazos | plazo | plazos | mensualidad | tasa | tipo de interés	cuota | cuotas | cuota de socio | en abonos | abono | abonos | mensualidad | tasa | tipo de interés	P	B	a plazos → en abonos
+b1:2224	e2	Compramos la lavadora a plazos.	Compramos la lavadora en abonos.	P	B	a plazos → en abonos
+b1:2224	e3	Pagamos el coche en doce plazos.	Pagamos el coche en doce abonos.	P	B	a plazos → en abonos
+b1:2224	e4	La tasa de paro ha bajado.	La tasa de desempleo ha bajado.	M	A	paro → desempleo
+b1:2234	forms	despejar | despejó | despejad | despejado | despejarse | despejar la cabeza | recoger | recoger la mesa | ordenar | desalojar	despejar | despejó | despejen | despejado | despejarse | despejar la cabeza | recoger | recoger la mesa | ordenar | desalojar	M	A	vosotros → ustedes
+b1:2234	e0	Despejad la mesa, que voy a poner el mapa.	Despejen la mesa, que voy a poner el mapa.	M	A	vosotros → ustedes
+b1:2234	e2	Por la tarde despejó y salió el sol.	En la tarde despejó y salió el sol.	P	A	por la tarde → en la tarde
+b1:2234	c1	Ordena tu habitación.	Ordena tu cuarto.	P	A	habitación → cuarto
+b1:2236	forms	embriaguez | estado de embriaguez | borrachera | resaca | euforia	embriaguez | estado de embriaguez | borrachera | cruda | euforia	M	A	resaca → cruda
+b1:2236	e0	Lo detuvieron por conducir en estado de embriaguez.	Lo detuvieron por manejar en estado de embriaguez.	M	A	conducir → manejar
+b1:2236	e2	Hoy tengo una resaca horrible.	Hoy tengo una cruda horrible.	M	A	resaca → cruda
+b1:2236	c0	Se cogió una borrachera.	Se puso una borrachera.	M	A	coger → tomar, agarrar
+b1:2236	c1	¿Tienes resaca?	¿Tienes cruda?	M	A	resaca → cruda
+b1:2251	e2	Un policía regula el tráfico en el cruce.	Un policía regula el tránsito en el cruce.	P	A	tráfico → tránsito
+b1:2264	e0	Estos tomates todavía no están maduros.	Estos jitomates todavía no están maduros.	M	A	tomate → jitomate
+b1:2275	forms	rasgar | rasgarse | rasgó | rasgado | se rasga | rasgué | romper | arrancar | arranca | tirar de	rasgar | rasgarse | rasgó | rasgado | se rasga | rasgué | romper | arrancar | arranca | jalar	M	A	tirar de → jalar
+b1:2275	e1	Se me ha rasgado la camiseta con un clavo.	Se me ha rasgado la playera con un clavo.	P	A	camiseta → playera
+b1:2275	e4	No tires del cable.	No jales el cable.	M	A	tirar de → jalar
+b1:2275	w2	tirar de	jalar	M	A	tirar de → jalar
+b1:2275	c2	Tira de la cuerda.	Jala la cuerda.	M	A	tirar de → jalar
+b1:2322	e1	Si no te das prisa, te arriesgas a perder el vuelo.	Si no te apuras, te arriesgas a perder el vuelo.	P	A	darse prisa → apurarse; meter prisa → apurar
+b1:2330	c2	Filmó la boda con el móvil.	Filmó la boda con el celular.	M	A	móvil → celular
+b1:2334	forms	oxidarse | se oxida | oxidado | oxidada | oxidar | óxido | corroer | estropearse	oxidarse | se oxida | oxidado | oxidada | oxidar | óxido | corroer | descomponerse	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b1:2334	w2	estropearse	descomponerse	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b1:2334	c2	Se ha estropeado la lavadora.	Se ha descompuesto la lavadora.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b1:2335	forms	tostar | tuesto | tuesta | tueste | tostado | tostada | tostadora | asar | asamos | freír | dorar	tostar | tuesto | tuesta | tueste | tostado | pan tostado | tostadora | asar | asamos | freír | dorar	M	B	tostada → pan tostado
+b1:2335	e2	¿Quieres una tostada con tomate?	¿Quieres un pan tostado con jitomate?	M	B	tomate → jitomate; tostada → pan tostado
+b1:2335	c1	Fríe las patatas.	Fríe las papas.	M	A	patata → papa
+b1:2369	e4	Esta uva no tiene pepitas.	Esta uva no tiene semillas.	P	B	pepita → semilla
+b1:2372	e0	En marzo siembro tomates en el balcón.	En marzo siembro jitomates en el balcón.	M	A	tomate → jitomate
+b1:2404	e0	No tires las cáscaras de huevo al suelo.	No tires las cáscaras de huevo al piso.	P	A	suelo → piso
+b1:2404	c0	La piel del melocotón.	La piel del durazno.	M	A	melocotón → durazno
+b1:2435	e3	Hay que ventilar bien el dormitorio.	Hay que ventilar bien la recámara.	M	A	dormitorio → recámara
+b1:2457	e4	No arrastres la silla, que rayas el suelo.	No arrastres la silla, que rayas el piso.	P	A	suelo → piso
+b1:2457	c0	Pulimos el suelo.	Pulimos el piso.	P	A	suelo → piso
+b1:2487	e3	Han decorado el piso con muy buen gusto.	Han decorado el departamento con muy buen gusto.	M	A	piso → departamento
+b1:2487	c0	Decoró su habitación.	Decoró su cuarto.	P	A	habitación → cuarto
+b1:2573	c1	Tiene náuseas por la mañana.	Tiene náuseas en la mañana.	P	A	por la mañana → en la mañana
+b1:2596	e3	El partido se emite en directo.	El partido se transmite en vivo.	P	A	en directo → en vivo
+b1:2600	e4	El paro ha disminuido este año.	El desempleo ha disminuido este año.	M	A	paro → desempleo
+b1:2601	e2	El paro descendió un dos por ciento.	El desempleo descendió un dos por ciento.	M	A	paro → desempleo
+b1:2615	c0	Cuece las patatas.	Cuece las papas.	M	A	patata → papa
+b1:2626	e0	La barca se hundió cerca de la costa.	La lancha se hundió cerca de la costa.	P	B	barca → lancha
+b1:2665	e2	La película tiene mucho suspense.	La película tiene mucho suspenso.	M	A	suspense → suspenso
+b1:2665	c1	Es una novela de suspense.	Es una novela de suspenso.	M	A	suspense → suspenso
+b1:2681	e2	Se me ha bloqueado el ordenador.	Se me ha bloqueado la computadora.	M	A	ordenador → computadora
+b1:2681	c0	Desbloquea el móvil.	Desbloquea el celular.	M	A	móvil → celular
+b1:2686	forms	punta | hora punta | tecnología punta | de puntillas | punta de la lengua | cima | cumbre | extremo | encaje	punta | hora pico | tecnología punta | de puntillas | punta de la lengua | cima | cumbre | extremo | encaje	M	A	hora punta → hora pico
+b1:2686	e2	Evita salir en hora punta.	Evita salir en hora pico.	M	A	hora punta → hora pico
+b1:2701	e2	No salpiques, que mojas el suelo.	No salpiques, que mojas el piso.	P	A	suelo → piso
+b1:2703	c0	Salta la valla.	Salta la cerca.	P	A	valla → cerca
+b1:2755	forms	lápiz | lápices | instrumento de escritura | bolígrafo | boli | rotulador | pluma | portaminas | lápiz de labios	lápiz | lápices | instrumento de escritura | pluma | plumón | lapicero | lápiz de labios	M	A	bolígrafo → pluma; rotulador → plumón; portaminas → lapicero
+b1:2755	e0	¿Tienes un boli?	¿Tienes una pluma?	P	A	bolígrafo → pluma
+b1:2755	e1	Firme con bolígrafo azul, por favor.	Firme con pluma azul, por favor.	P	A	bolígrafo → pluma
+b1:2755	e2	Subraya las palabras con un rotulador.	Subraya las palabras con un plumón.	M	A	rotulador → plumón
+b1:2755	w0	el bolígrafo	la pluma	P	A	bolígrafo → pluma
+b1:2755	c0	Se me ha acabado el bolígrafo.	Se me ha acabado la pluma.	P	A	bolígrafo → pluma
+b1:2755	w1	el rotulador	el plumón	M	A	rotulador → plumón
+b1:2755	c1	Son rotuladores de colores.	Son plumones de colores.	M	A	rotulador → plumón
+b1:2755	c2	Uso un portaminas para dibujar.	Uso un lapicero para dibujar.	P	A	portaminas → lapicero
+b1:2759	e2	Le damos el biberón por la noche.	Le damos el biberón en la noche.	P	A	por la noche → en la noche
+b1:2766	e1	Se oían gemidos en la habitación de al lado.	Se oían gemidos en el cuarto de al lado.	P	A	habitación → cuarto
+b1:2767	c0	El suelo resbala.	El piso resbala.	P	A	suelo → piso
+b1:2787	c1	Borra la pizarra.	Borra el pizarrón.	P	A	pizarra → pizarrón
+b1:2801	forms	corriente eléctrica | corriente | la luz | electricidad | enchufe | al corriente | corriente de aire | calambre	corriente eléctrica | corriente | la luz | electricidad | contacto | al corriente | corriente de aire | calambre	M	A	enchufe → contacto
+b1:2801	w1	el enchufe	el contacto	M	A	enchufe → contacto
+b1:2801	c1	¿Dónde hay un enchufe?	¿Dónde hay un contacto?	M	A	enchufe → contacto
+b1:2802	e1	Por la mañana el tráfico fluye bien.	En la mañana el tráfico fluye bien.	P	A	por la mañana → en la mañana
+b1:2838	forms	depósito | depósitos | llenar el depósito | depósito de agua | tanque | tanques | bombona | fianza	depósito | depósitos | llenar el depósito | depósito de agua | tanque | tanques | tanque de gas | fianza	M	B	bombona → tanque de gas
+b1:2838	e2	En el tejado hay un depósito de agua.	En el techo hay un depósito de agua.	P	B	tejado → techo
+b1:2838	e3	Para alquilar la bici hay que dejar un depósito.	Para rentar la bici hay que dejar un depósito.	P	A	alquilar → rentar
+b1:2838	c1	Se ha acabado la bombona.	Se ha acabado el tanque de gas.	M	B	bombona → tanque de gas
+b1:2853	c1	La helada estropeó las flores.	La helada arruinó las flores.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b1:2854	e0	El marinero ató el cabo al muelle.	El marinero amarró el cabo al muelle.	P	A	atar → amarrar
+b1:2854	e1	Necesito una cuerda para atar la caja.	Necesito una cuerda para amarrar la caja.	P	A	atar → amarrar
+b1:2854	c0	Tira de la cuerda.	Jala la cuerda.	M	A	tirar de → jalar
+b1:2857	e2	Se tiró de cabeza a la piscina.	Se tiró de cabeza a la alberca.	M	A	piscina → alberca
+b1:2860	e4	¿Qué nombre le vais a poner al bebé?	¿Qué nombre le van a poner al bebé?	M	A	vosotros → ustedes
+b1:2869	e3	No quiero tomar partido en vuestra discusión.	No quiero tomar partido en la discusión de ustedes.	M	A	vosotros → ustedes
+b1:2877	e3	¿Qué programa ves por la noche?	¿Qué programa ves en la noche?	P	A	por la noche → en la noche
+b1:2877	e4	El profesor dibujó un diagrama en la pizarra.	El profesor dibujó un diagrama en el pizarrón.	P	A	pizarra → pizarrón
+b1:2909	e3	La corriente arrastró la barca.	La corriente arrastró la lancha.	P	B	barca → lancha
+b1:2911	c1	Desconecta el ordenador.	Desconecta la computadora.	M	A	ordenador → computadora
+b1:2948	es	adelantar	rebasar	M	A	vardi.tsv
+b1:2948	forms	adelantar | adelantó | adelantes | adelantado | adelanta | adelantarse | atrasar | atrasado | revisar | revisión | pasar	rebasar | rebasó | rebases | adelantado | adelanta | adelantarse | atrasar | atrasado | revisar | revisión | pasar	M	A	adelantar → rebasar
+b1:2948	e0	Un camión nos adelantó en la autopista.	Un camión nos rebasó en la autopista.	M	A	adelantar → rebasar
+b1:2948	e1	Aquí está prohibido adelantar.	Aquí está prohibido rebasar.	M	A	adelantar → rebasar
+b1:2971	c0	Maneja bien el ordenador.	Maneja bien la computadora.	M	A	ordenador → computadora
+b1:2977	e2	Perdió la vida en un accidente de tráfico.	Perdió la vida en un accidente de tránsito.	P	A	tráfico → tránsito
+b1:2986	e4	Trabaja como autónomo desde hace años.	Trabaja como independiente desde hace años.	P	B	autónomo → independiente
+b1:3019	forms	entretener | entretienen | entretiene | entretengo | entretuve | entretuvo | entretendré | entretenga | entretenerse | entretenimiento | charlar | charlando | divertir	entretener | entretienen | entretiene | entretengo | entretuve | entretuvo | entretendré | entretenga | entretenerse | entretenimiento | platicar | platicando | divertir	P	A	charlar → platicar
+b1:3019	e4	Estuvimos charlando toda la tarde.	Estuvimos platicando toda la tarde.	P	A	charlar → platicar
+b1:3019	w1	charlar	platicar	P	A	charlar → platicar
+b1:3019	c1	Charlamos un rato.	Platicamos un rato.	P	A	charlar → platicar
+b1:3031	e3	El niño está malo, tiene fiebre.	El niño está enfermo, tiene fiebre.	M	B	estar malo (slims, bojāts) → estar enfermo, echado a perder
+b1:3031	c1	Hoy estoy malo.	Hoy estoy enfermo.	M	B	estar malo (slims, bojāts) → estar enfermo, echado a perder
+b1:3031	c2	Está enfermo de gripe.	Está enfermo de gripa.	P	A	gripe → gripa
+b1:3036	e2	¿Te acuerdas de dónde aparcamos?	¿Te acuerdas de dónde nos estacionamos?	M	A	aparcar → estacionar
+b1:3036	e3	He quedado con Marta para cenar.	Quedé de cenar con Marta.	P	B	quedar (con alguien) → verse
+b1:3036	c0	¿Quedamos mañana?	¿Nos vemos mañana?	P	B	quedar (con alguien) → verse
+b1:3037	forms	modificar | modifiqué | modificado | modificaciones | modificación | modifique | cambiar | alterar | alteres | alteró | reformar | reformando | transformar	modificar | modifiqué | modificado | modificaciones | modificación | modifique | cambiar | alterar | alteres | alteró | remodelar | remodelando | transformar	P	B	reformar → remodelar
+b1:3037	e1	Han modificado la ley de tráfico.	Han modificado la ley de tránsito.	P	A	tráfico → tránsito
+b1:3037	e3	Estamos reformando la cocina.	Estamos remodelando la cocina.	P	B	reformar → remodelar
+b1:3037	c2	Reformaron el baño.	Remodelaron el baño.	P	B	reformar → remodelar
+b1:3042	forms	vendaje | vendar | vendaron | venda | tirita | asociación | asociaciones | asociación de vecinos | federación	vendaje | vendar | vendaron | venda | curita | asociación | asociaciones | asociación de vecinos | federación	M	A	tirita → curita
+b1:3042	e2	¿Tienes una tirita?	¿Tienes una curita?	M	A	tirita → curita
+b1:3042	e4	La federación de fútbol ha cambiado las normas.	La federación de futbol ha cambiado las normas.	R	A	fútbol → futbol
+b1:3042	w1	la tirita	la curita	M	A	tirita → curita
+b1:3042	c1	Ponte una tirita.	Ponte una curita.	M	A	tirita → curita
+b1:3051	e0	El virus se propaga muy deprisa.	El virus se propaga muy rápido.	P	B	deprisa → rápido
+b1:3051	c0	Difunden el vídeo.	Difunden el video.	R	A	vídeo → video
+b1:3052	e2	Se me ha quemado la tortilla.	Se me ha quemado el omelette.	M	B	tortilla → omelette
+b1:3055	es	estropear	descomponer • arruinar	P	B	vardi.tsv
+b1:3055	forms	estropear | estropeó | estropeas | estropeado | echa a perder | echarse a perder | aguar la fiesta | malcriar | malcrían | arruinar | pudrirse	descomponer | descompuso | arruinas | descompuesto | echa a perder | echarse a perder | aguar la fiesta | malcriar | malcrían | arruinar | pudrirse	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b1:3055	e0	No le cuentes el final, que le estropeas la película.	No le cuentes el final, que le arruinas la película.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b1:3055	e1	La humedad ha estropeado los libros.	La humedad ha arruinado los libros.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b1:3055	e2	Si no la metes en la nevera, la carne se echa a perder.	Si no la metes en el refrigerador, la carne se echa a perder.	P	A	nevera → refrigerador
+b1:3095	e4	¡Buen viaje y que lo paséis bien!	¡Buen viaje y que la pasen bien!	M	B	vosotros → ustedes; pasarlo bien → pasarla bien
+b1:3105	forms	abastecerse | abastecimos | abastece | abastezco | abastezca | proveerse de | hacer la compra | hacemos la compra | llenar la despensa | suministro	abastecerse | abastecimos | abastece | abastezco | abastezca | proveerse de | hacer el súper | hacemos el súper | llenar la despensa | suministro	P	B	compra → compras, súper
+b1:3105	e3	Los sábados hacemos la compra para toda la semana.	Los sábados hacemos el súper para toda la semana.	P	B	compra → compras, súper
+b1:3105	w1	hacer la compra	hacer el súper	P	B	compra → compras, súper
+b1:3105	c1	Hago la compra los lunes.	Hago el súper los lunes.	P	B	compra → compras, súper
+b1:3132	e3	No puedo prescindir del café por la mañana.	No puedo prescindir del café en la mañana.	P	A	por la mañana → en la mañana
+b1:3150	e0	Hay que reformar los edificios existentes.	Hay que remodelar los edificios existentes.	P	B	reformar → remodelar
+b1:3150	e3	¿Quedan entradas para esta noche?	¿Quedan boletos para esta noche?	M	A	entrada → boleto
+b1:3150	c2	Las entradas están agotadas.	Los boletos están agotados.	M	A	entrada → boleto
+b1:3160	e4	Los expertos prevén una subida de precios.	Los expertos prevén un aumento de precios.	P	B	subida → aumento
+b1:3165	e1	Compramos entradas para la función de las ocho.	Compramos boletos para la función de las ocho.	M	A	entrada → boleto
+b1:3189	e4	El portátil se calienta demasiado.	La laptop se calienta demasiado.	M	A	portátil → laptop
+b1:3189	c1	Se abriga con una manta.	Se abriga con una cobija.	M	A	manta → cobija
+b1:3248	c1	Enrolla la alfombra.	Enrolla el tapete.	P	B	alfombra → tapete
+b1:3262	es	el boletín • el testimonio	la boleta • el testimonio	P	A	vardi.tsv
+b1:3262	forms	boletín | boletín de notas | boletines | notas | testimonio | testimonios | dar testimonio | testigo | certificado	boleta | boleta de calificaciones | boletas | calificaciones | testimonio | testimonios | dar testimonio | testigo | certificado	P	B	notas → calificaciones; boletín de notas → boleta de calificaciones
+b1:3262	e0	Mañana entregan el boletín de notas.	Mañana entregan la boleta de calificaciones.	P	B	notas → calificaciones; boletín de notas → boleta de calificaciones
+b1:3262	e1	Ha sacado muy buenas notas este trimestre.	Ha sacado muy buenas calificaciones este trimestre.	P	B	notas → calificaciones
+b1:3262	w0	las notas	las calificaciones	P	B	notas → calificaciones
+b1:3262	c0	¿Qué tal las notas?	¿Qué tal las calificaciones?	P	B	notas → calificaciones
+b1:3278	es	enfadado	enojado	M	A	vardi.tsv
+b1:3278	forms	enfadado | enfadada | estar enfadado | enfadarse | furioso | molesto | molesta | enojado | mal genio	enojado | enojada | estar enojado | enojarse | furioso | molesto | molesta | mal genio	M	A	enfadar → enojar
+b1:3278	e0	Mi jefe está enfadado conmigo por el retraso.	Mi jefe está enojado conmigo por el retraso.	M	A	enfadar → enojar
+b1:3278	e1	Se fue muy enfadada.	Se fue muy enojada.	M	A	enfadar → enojar
+b1:3288	forms	prender | prendió | prende | encender | enciende | mechero | cerilla | arrancar | arranca	prender | prendió | prende | encender | enciende | encendedor | cerillo | arrancar | arranca	M	B	mechero → encendedor; cerilla → cerillo
+b1:3288	e0	Prendió las velas de la tarta.	Prendió las velas del pastel.	M	A	tarta → pastel
+b1:3288	e2	¿Tienes un mechero?	¿Tienes un encendedor?	M	B	mechero → encendedor
+b1:3288	e3	Enciende una cerilla, no veo nada.	Enciende un cerillo, no veo nada.	M	A	cerilla → cerillo
+b1:3288	w1	el mechero	el encendedor	M	B	mechero → encendedor
+b1:3288	c1	Se me ha perdido el mechero.	Se me ha perdido el encendedor.	M	B	mechero → encendedor
+b1:3289	forms	quedarse atrás | quedas atrás | quedó atrás | quedarás atrás | queda atrás | rezagarse | retrasarse | retrasados | adelantar | quedarse	quedarse atrás | quedas atrás | quedó atrás | quedarás atrás | queda atrás | rezagarse | retrasarse | retrasados | rebasar | quedarse	M	A	adelantar → rebasar
+b1:3289	w2	adelantar	rebasar	M	A	adelantar → rebasar
+b1:3289	c2	Lo adelantó en la curva.	Lo rebasó en la curva.	M	A	adelantar → rebasar
+b1:3324	e2	Tengo que hacer la declaración de la renta.	Tengo que hacer la declaración de impuestos.	P	B	declaración de la renta → declaración de impuestos
+b1:3326	e2	Corrijo los deberes por la noche.	Corrijo la tarea en la noche.	M	B	por la noche → en la noche; deberes → tarea
+b1:3330	c1	A pesar de que estudió, suspendió.	A pesar de que estudió, reprobó.	P	A	suspender → reprobar
+b1:3344	e2	Por la mañana me concentro mejor.	En la mañana me concentro mejor.	P	A	por la mañana → en la mañana
+b1:3351	e1	Heredó el piso de su tía.	Heredó el departamento de su tía.	M	A	piso → departamento
+b1:3352	e1	Con la herencia compraron un piso.	Con la herencia compraron un departamento.	M	A	piso → departamento
+b1:3353	forms	daño | daños | pérdida | pérdidas | pérdida de tiempo | hacer daño | dañar | avería | qué pena | ganancia	daño | daños | pérdida | pérdidas | pérdida de tiempo | hacer daño | dañar | falla | qué pena | ganancia	P	A	avería → falla
+b1:3353	w0	la avería	la falla	P	A	avería → falla
+b1:3353	c0	El coche tiene una avería.	El coche tiene una falla.	P	A	avería → falla
+b1:3357	e2	¡Qué cabezota eres!	¡Qué terco eres!	M	B	cabezota → terco
+b1:3357	c1	No seas cabezota.	No seas terco.	M	B	cabezota → terco
+b1:3359	e2	Me torcí el tobillo jugando al fútbol.	Me torcí el tobillo jugando futbol.	R	A	fútbol → futbol
+b1:3359	e4	Sigue recto y luego gira a la derecha.	Sigue derecho y luego gira a la derecha.	M	B	recto → derecho
+b1:3365	e0	Me suscribí a su canal de vídeos.	Me suscribí a su canal de videos.	R	A	vídeo → video
+b1:3381	e3	Me he comprado un portátil nuevo.	Me he comprado una laptop nueva.	M	A	portátil → laptop
+b1:3381	c1	Conseguí entradas.	Conseguí boletos.	M	A	entrada → boleto
+b1:3392	e1	El bebé se despierta tres veces por la noche.	El bebé se despierta tres veces en la noche.	P	A	por la noche → en la noche
+b1:3397	forms	suspenderse | se suspendió | suspendieron | suspender | suspendí | cancelarse | cancelado | canceló | aplazarse | aplazado | aplazó | no hay clase	suspenderse | se suspendió | suspendieron | suspender | reprobé | cancelarse | cancelado | canceló | aplazarse | aplazado | aplazó | no hay clase	P	A	suspender → reprobar
+b1:3397	w2	suspender	reprobar	P	A	suspender → reprobar
+b1:3397	c2	Suspendí Física.	Reprobé Física.	P	A	suspender → reprobar
+b1:3411	e3	Los vecinos solicitan que se cierre la calle al tráfico.	Los vecinos solicitan que se cierre la calle al tránsito.	P	A	tráfico → tránsito
+b1:3414	e1	Estamos muy ilusionados con la boda.	Estamos muy emocionados con la boda.	P	B	ilusionado → emocionado
+b1:3414	c0	Está ilusionado con el viaje.	Está emocionado con el viaje.	P	B	ilusionado → emocionado
+b1:3426	e0	No conduzcas, estás borracho.	No manejes, estás borracho.	M	A	conducir → manejar
+b1:3463	es	acatarrado	agripado	P	A	vardi.tsv
+b1:3463	forms	acatarrado | acatarrada | estar acatarrado | resfriado | resfriarse | resfrió | constipado | constipada | catarro | coger frío | gripe | estreñimiento	agripado | agripada | estar agripado | resfriado | resfriarse | resfrió | resfriada | gripa | estreñimiento	M	B	coger → tomar, agarrar; gripe → gripa; catarro → gripa; constipado → resfriado
+b1:3463	e0	Estoy acatarrado y no paro de toser.	Estoy agripado y no paro de toser.	P	A	catarro → gripa
+b1:3463	e2	Tengo un catarro horrible.	Tengo una gripa horrible.	P	A	catarro → gripa
+b1:3463	e3	Ponte la bufanda, que vas a coger frío.	Ponte la bufanda, que te vas a resfriar.	M	A	coger → tomar, agarrar
+b1:3463	e4	Mi hijo está constipado desde el lunes.	Mi hijo está resfriado desde el lunes.	M	B	constipado → resfriado
+b1:3463	c1	Estoy constipada.	Estoy resfriada.	M	B	constipado → resfriado
+b1:3463	w2	la gripe	la gripa	P	A	gripe → gripa
+b1:3463	c2	Tiene la gripe.	Tiene gripa.	P	A	gripe → gripa
+b1:3524	forms	romper | rompió | roto | rompo | rompí | se me ha roto | romper con | ha roto con | romper a llorar | rompió a llorar | estropear | quebrar	romper | rompió | roto | rompo | rompí | se me ha roto | romper con | ha roto con | romper a llorar | rompió a llorar | descomponer | quebrar	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b1:3524	e1	Se me ha roto la pantalla del móvil.	Se me ha roto la pantalla del celular.	M	A	móvil → celular
+b1:3524	w1	estropear	descomponer	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b1:3524	c1	Has estropeado la impresora.	Has descompuesto la impresora.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b1:3540	e3	El corrector del móvil cambia las palabras.	El corrector del celular cambia las palabras.	M	A	móvil → celular
+b1:3636	forms	tratar de usted | tratan de usted | trates de usted | usted | ustedes | tratar de tú | tutear | vosotros	tratar de usted | tratan de usted | trates de usted | usted | ustedes | tratar de tú | tutear	M	A	vosotros → ustedes
+b1:3636	w2	vosotros	ustedes	M	A	vosotros → ustedes
+b1:3636	c2	¿Vosotros venís?	¿Ustedes vienen?	M	A	vosotros → ustedes
+b1:3640	e3	Era tarde, así que cogimos un taxi.	Era tarde, así que tomamos un taxi.	M	A	coger → tomar, agarrar
+b1:3772	e3	Los pisos aquí tienen precios asequibles.	Los departamentos aquí tienen precios asequibles.	M	A	piso → departamento
+b1:3776	e3	No te preocupes, ya me apaño.	No te preocupes, yo me las arreglo.	P	B	apañárselas → arreglárselas
+b1:3776	c0	Me apaño con poco.	Me las arreglo con poco.	P	B	apañárselas → arreglárselas
+b2:23	e0	Me gusta la ciudad; por otro lado, echo de menos el mar.	Me gusta la ciudad; por otro lado, extraño el mar.	M	A	echar de menos → extrañar
+b2:23	e4	Por cierto, ya he comprado las entradas.	Por cierto, ya he comprado los boletos.	M	A	entrada → boleto
+b2:43	e0	Al final se resignó a vivir en un piso pequeño.	Al final se resignó a vivir en un departamento pequeño.	M	A	piso → departamento
+b2:44	e4	Además de cocinar, también friega los platos.	Además de cocinar, también lava los trastes.	M	A	fregar los platos → lavar los trastes
+b2:45	e2	Se me ha agotado la batería del móvil.	Se me ha agotado la batería del celular.	M	A	móvil → celular
+b2:45	c2	Se agotaron las entradas.	Se agotaron los boletos.	M	A	entrada → boleto
+b2:71	e0	Tengo los vaqueros muy desgastados.	Tengo los pantalones de mezclilla muy desgastados.	M	A	vaqueros → pantalones de mezclilla
+b2:71	e4	Los neumáticos están gastados.	Las llantas están gastadas.	M	A	neumático → llanta
+b2:89	e4	El piso tiene una superficie de ochenta metros cuadrados.	El departamento tiene una superficie de ochenta metros cuadrados.	M	A	piso → departamento
+b2:105	e3	Siempre le pone pegas a todo.	Siempre le pone peros a todo.	M	B	poner pegas → poner peros
+b2:108	e1	Alquilan un piso amueblado.	Rentan un departamento amueblado.	M	A	piso → departamento; alquilar → rentar
+b2:108	e3	Decoramos la habitación del bebé en azul.	Decoramos el cuarto del bebé en azul.	P	A	habitación → cuarto
+b2:108	c1	Alquilo el equipo de esquí.	Rento el equipo de esquí.	P	A	alquilar → rentar
+b2:111	e3	La estufa irradia mucho calor.	El calefactor irradia mucho calor.	M	A	estufa → calefactor
+b2:146	e2	Van a edificar viviendas en el antiguo campo de fútbol.	Van a edificar viviendas en el antiguo campo de futbol.	R	A	fútbol → futbol
+b2:155	e0	No tenían pizza, así que me conformé con un bocadillo.	No tenían pizza, así que me conformé con una torta.	M	A	bocadillo → torta
+b2:200	e3	La azafata nos trajo agua.	La sobrecargo nos trajo agua.	P	A	azafata → sobrecargo
+b2:204	e2	Hay que limitar el uso del móvil.	Hay que limitar el uso del celular.	M	A	móvil → celular
+b2:207	e2	El fútbol es su obsesión.	El futbol es su obsesión.	R	A	fútbol → futbol
+b2:219	e2	Este verano hice de canguro para mis vecinos.	Este verano trabajé de niñera para mis vecinos.	M	B	canguro → niñera
+b2:329	forms	el cólera | la cólera | cólera | rabia | enfado | ira | epidemia | enfermedad infecciosa	el cólera | la cólera | cólera | rabia | enojo | ira | epidemia | enfermedad infecciosa	M	A	enfadar → enojar
+b2:329	c2	Es una epidemia de gripe.	Es una epidemia de influenza.	P	A	gripe (epidēmija, pote) → influenza
+b2:368	c2	Por mí, vale.	Por mí, está bien.	M	A	vale → está bien, okey
+b2:414	e0	Varios atletas se doparon antes de la competición.	Varios atletas se doparon antes de la competencia.	M	A	competición → competencia
+b2:434	forms	presionar | presionan | presionaron | para que | estudie | firmara | apremiar | apremia | meter prisa | metas prisa | la presión | presión | empujar | animar a	presionar | presionan | presionaron | para que | estudie | firmara | apremiar | apremia | apurar | apures | la presión | presión | empujar | animar a	P	A	darse prisa → apurarse; meter prisa → apurar
+b2:434	e3	No me metas prisa, que ya voy.	No me apures, que ya voy.	P	A	darse prisa → apurarse; meter prisa → apurar
+b2:434	w0	meter prisa	apurar	P	A	darse prisa → apurarse; meter prisa → apurar
+b2:434	c0	Siempre me metes prisa.	Siempre me apuras.	P	A	darse prisa → apurarse; meter prisa → apurar
+b2:443	e1	Irrumpió en la habitación sin llamar.	Irrumpió en el cuarto sin llamar.	P	A	habitación → cuarto
+b2:466	e0	Por la mañana el mar estaba cubierto de bruma.	En la mañana el mar estaba cubierto de bruma.	P	A	por la mañana → en la mañana
+b2:466	e2	Se me empañaron las gafas con el vaho de la sopa.	Se me empañaron los lentes con el vaho de la sopa.	M	A	gafas → lentes
+b2:470	e0	Se quemó la mano con la bandeja del horno.	Se quemó la mano con la charola del horno.	M	A	bandeja → charola
+b2:470	e1	Se han fundido los plomos y estamos sin luz.	Se han fundido los fusibles y estamos sin luz.	M	B	plomos → fusibles
+b2:479	c2	Terminé el máster en junio.	Terminé la maestría en junio.	P	B	máster → maestría
+b2:528	e3	No seas cabezota y escucha lo que te digo.	No seas terco y escucha lo que te digo.	M	B	cabezota → terco
+b2:528	c1	Mi hermano es un cabezota.	Mi hermano es un terco.	M	B	cabezota → terco
+b2:574	e0	Dos chicos se colaron en el concierto sin entrada.	Dos chicos se colaron en el concierto sin boleto.	M	A	entrada → boleto
+b2:576	e1	Con la subida de precios, nos apretamos el cinturón.	Con el aumento de precios, nos apretamos el cinturón.	P	B	subida → aumento
+b2:583	e3	Los vecinos votaron por unanimidad arreglar el tejado.	Los vecinos votaron por unanimidad arreglar el techo.	P	B	tejado → techo
+b2:585	e4	Se zambulló en la piscina de cabeza.	Se zambulló en la alberca de cabeza.	M	A	piscina → alberca
+b2:613	forms	indignarse | indignarse por | se indignaron | se indignó | sublevarse | se sublevó | se sublevaron | la sublevación | sublevación | protestar | la revuelta | enfadarse	indignarse | indignarse por | se indignaron | se indignó | sublevarse | se sublevó | se sublevaron | la sublevación | sublevación | protestar | la revuelta | enojarse	M	A	enfadar → enojar
+b2:613	w2	enfadarse	enojarse	M	A	enfadar → enojar
+b2:613	c2	Se enfadó conmigo.	Se enojó conmigo.	M	A	enfadar → enojar
+b2:624	c0	La flor se abrió por la mañana.	La flor se abrió en la mañana.	P	A	por la mañana → en la mañana
+b2:629	c0	Evito el café por la tarde.	Evito el café en la tarde.	P	A	por la tarde → en la tarde
+b2:654	forms	estar encantado | encantado | encantada | encantados | encantado de | encantados de | vengáis | encantar | encanta | encantador | encantadora | entusiasmado	estar encantado | encantado | encantada | encantados | encantado de | encantados de | vengan | encantar | encanta | encantador | encantadora | entusiasmado	M	A	vosotros → ustedes
+b2:654	e1	Estamos encantados de que vengáis a la boda.	Estamos encantados de que vengan a la boda.	M	A	vosotros → ustedes
+b2:678	forms	levantarse | se levantó | se levantaron | levantarse contra | rebelarse | rebelarse contra | se rebeló | alzarse | se alza | el levantamiento | la rebelión | nos pusimos de pie | ponerse de pie	levantarse | se levantó | se levantaron | levantarse contra | rebelarse | rebelarse contra | se rebeló | alzarse | se alza | el levantamiento | la rebelión | nos paramos | pararse	P	A	de pie → parado
+b2:678	e1	Por la tarde se levantó un viento muy fuerte.	En la tarde se levantó un viento muy fuerte.	P	A	por la tarde → en la tarde
+b2:678	w2	ponerse de pie	pararse	P	A	de pie → parado
+b2:678	c2	Nos pusimos de pie.	Nos paramos.	P	A	de pie → parado
+b2:684	e1	Lo eximieron de pagar la matrícula por sus notas.	Lo eximieron de pagar la inscripción por sus calificaciones.	P	B	notas → calificaciones; matrícula (curso) → inscripción
+b2:688	e2	Mi carné de conducir caduca el mes que viene.	Mi licencia de manejo caduca el mes que viene.	M	A	conducir → manejar; carné de conducir → licencia de manejo
+b2:702	e1	Me puse rojo como un tomate.	Me puse rojo como un jitomate.	M	A	tomate → jitomate
+b2:712	e4	Mete la gelatina en la nevera para que cuaje.	Mete la gelatina en el refrigerador para que cuaje.	P	A	nevera → refrigerador
+b2:713	e2	El niño se atragantó con un caramelo.	El niño se atragantó con un dulce.	P	B	caramelo → dulce
+b2:798	e0	Tienes la camisa manchada de tomate.	Tienes la camisa manchada de jitomate.	M	A	tomate → jitomate
+b2:824	e0	Es discutible que esta ley vaya a reducir el paro.	Es discutible que esta ley vaya a reducir el desempleo.	M	A	paro → desempleo
+b2:824	e1	El penalti fue muy discutible.	El penal fue muy discutible.	P	B	penalti → penal
+b2:847	e3	Retransmiten el partido en directo.	Transmiten el partido en vivo.	P	A	en directo → en vivo
+b2:924	e3	Durante la convalecencia no podrá conducir.	Durante la convalecencia no podrá manejar.	M	A	conducir → manejar
+b2:927	e4	Si quieres repetir, no te cortes.	Si quieres repetir, que no te dé pena.	M	A	cortarse → darle pena
+b2:938	e3	La tortilla ya ha cuajado por dentro.	El omelette ya ha cuajado por dentro.	M	B	tortilla → omelette
+b2:998	e3	Me resbalé en el suelo mojado.	Me resbalé en el piso mojado.	P	A	suelo → piso
+b2:998	e4	Cuidado, el suelo está resbaladizo.	Cuidado, el piso está resbaladizo.	P	A	suelo → piso
+b2:1004	c0	Compra carbón para la barbacoa.	Compra carbón para el asador.	M	B	barbacoa → asador
+b2:1069	forms	la cofia | cofia | la cubierta | cubierta | el capó | capó | el gorro | gorro | la capucha | capucha	la cofia | cofia | la cubierta | cubierta | el cofre | cofre | el gorro | gorro | la capucha | capucha	M	A	capó → cofre
+b2:1069	e1	La camarera llevaba delantal y cofia blanca.	La mesera llevaba delantal y cofia blanca.	M	A	camarero → mesero
+b2:1069	e2	Pon la cubierta a la piscina antes del invierno.	Pon la cubierta a la alberca antes del invierno.	M	A	piscina → alberca
+b2:1069	e3	El mecánico abrió el capó del coche.	El mecánico abrió el cofre del coche.	M	A	capó → cofre
+b2:1069	c0	Levanta el capó, por favor.	Levanta el cofre, por favor.	M	A	capó → cofre
+b2:1099	e4	Al margen del precio, el piso tiene muy buena luz.	Al margen del precio, el departamento tiene muy buena luz.	M	A	piso → departamento
+b2:1106	e0	Se distinguió en la carrera por sus notas.	Se distinguió en la carrera por sus calificaciones.	P	B	notas → calificaciones
+b2:1144	e3	Se nos inundó el garaje con la tormenta.	Se nos inundó la cochera con la tormenta.	P	A	garaje → cochera
+b2:1158	e0	Esta aplicación es incompatible con los móviles antiguos.	Esta aplicación es incompatible con los celulares antiguos.	M	A	móvil → celular
+b2:1188	e0	¿Este cargador es compatible con mi portátil?	¿Este cargador es compatible con mi laptop?	M	A	portátil → laptop
+b2:1355	e2	Estoy castigado sin móvil toda la semana.	Estoy castigado sin celular toda la semana.	M	A	móvil → celular
+b2:1356	e4	La subida de sueldo se aplicará con efecto retroactivo.	El aumento de sueldo se aplicará con efecto retroactivo.	P	B	subida → aumento
+b2:1464	e4	Está fardando de móvil nuevo.	Está presumiendo su celular nuevo.	M	B	móvil → celular; fardar → presumir
+b2:1570	e0	Fracasó en su primer intento de sacarse el carné.	Fracasó en su primer intento de sacar la licencia.	M	A	carné de conducir → licencia de manejo
+b2:1573	e4	—Dice que estás enfadada. —¿Y a mí qué?	—Dice que estás enojada. —¿Y a mí qué?	M	A	enfadar → enojar
+b2:1573	c1	El fútbol me trae sin cuidado.	El futbol me trae sin cuidado.	R	A	fútbol → futbol
+b2:1593	e2	No pongas morros, que no es para tanto.	No pongas mala cara, que no es para tanto.	M	B	poner morros → poner mala cara
+b2:1593	c0	Siempre pone morros.	Siempre pone mala cara.	M	B	poner morros → poner mala cara
+b2:1593	c2	Se mosqueó conmigo.	Se molestó conmigo.	P	B	mosquearse → molestarse
+b2:1650	c1	Vale, a condición de que me ayudes.	Está bien, a condición de que me ayudes.	M	A	vale → está bien, okey
+b2:1676	e4	Rocía las plantas con agua por la mañana.	Rocía las plantas con agua en la mañana.	P	A	por la mañana → en la mañana
+b2:1705	e4	Pasa la aspiradora por el salón.	Pasa la aspiradora por la sala.	M	B	salón → sala
+b2:1785	e2	He cambiado de opinión: no voy a vender el piso.	He cambiado de opinión: no voy a vender el departamento.	M	A	piso → departamento
+b2:1800	e1	Cuando construyeron el embalse, trasladaron a todo el pueblo.	Cuando construyeron la presa, trasladaron a todo el pueblo.	P	B	embalse → presa
+b2:1800	e2	El Ayuntamiento realojó a las familias en pisos nuevos.	El Ayuntamiento realojó a las familias en departamentos nuevos.	M	A	piso → departamento
+b2:1803	e2	Convirtieron el garaje en un estudio.	Convirtieron la cochera en un estudio.	P	A	garaje → cochera
+b2:1841	forms	el soporte | soporte | soporte digital | la documentación | documentación | los documentos | los papeles | papeles | la alfombrilla | alfombrilla | el posavasos | posavasos | la esterilla | esterilla	el soporte | soporte | soporte digital | la documentación | documentación | los documentos | los papeles | papeles | el tapete para ratón | tapete para ratón | el posavasos | posavasos | la esterilla | esterilla	M	B	alfombrilla → tapete
+b2:1841	e0	Compré un soporte para el portátil.	Compré un soporte para la laptop.	M	A	portátil → laptop
+b2:1841	e2	Para la matrícula, presente toda la documentación.	Para la inscripción, presente toda la documentación.	P	B	matrícula (curso) → inscripción
+b2:1841	w1	la alfombrilla	el tapete para ratón	M	B	alfombrilla → tapete
+b2:1841	c1	Necesito una alfombrilla para el ratón.	Necesito un tapete para el ratón.	M	B	alfombrilla → tapete
+b2:1870	e4	El fuerte viento causó daños en los tejados.	El fuerte viento causó daños en los techos.	P	B	tejado → techo
+b2:1886	e0	El hotel dispone de piscina y gimnasio.	El hotel dispone de alberca y gimnasio.	M	A	piscina → alberca
+b2:1893	e0	El Gobierno negocia con los sindicatos la subida de sueldos.	El Gobierno negocia con los sindicatos el aumento de sueldos.	P	B	subida → aumento
+b2:1900	e0	Un buen mantenimiento evita muchas averías.	Un buen mantenimiento evita muchas fallas.	P	A	avería → falla
+b2:1900	e3	En el instituto les hablan de métodos anticonceptivos.	En la preparatoria les hablan de métodos anticonceptivos.	M	A	instituto → preparatoria
+b2:2058	e4	No te enfades con él, es su forma de ser.	No te enojes con él, es su forma de ser.	M	A	enfadar → enojar
+b2:2085	es	enfadarse	enojarse	M	A	vardi.tsv
+b2:2085	forms	enfadarse | se enfadó con | se enfada | enfadar | me enfada | enfadado | enojada | guardar rencor | guardo rencor | guarda rencor | el enfado | enfado | la ira | ira	enojarse | se enojó con | se enoja | enojar | me enoja | enojado | enojada | guardar rencor | guardo rencor | guarda rencor | el enojo | enojo | la ira | ira	M	A	enfadar → enojar
+b2:2085	e0	Se enfadó con su socio por una tontería.	Se enojó con su socio por una tontería.	M	A	enfadar → enojar
+b2:2085	e1	Mi madre se enfada si llego tarde.	Mi madre se enoja si llego tarde.	M	A	enfadar → enojar
+b2:2085	e2	Lo que más me enfada es la mentira.	Lo que más me enoja es la mentira.	M	A	enfadar → enojar
+b2:2085	w1	el enfado	el enojo	M	A	enfadar → enojar
+b2:2085	c1	Ya se me ha pasado el enfado.	Ya se me ha pasado el enojo.	M	A	enfadar → enojar
+b2:2109	c0	Se ofreció a pintar la valla.	Se ofreció a pintar la cerca.	P	A	valla → cerca
+b2:2112	e1	Siempre me pierdo en este aparcamiento.	Siempre me pierdo en este estacionamiento.	M	A	aparcar → estacionar; aparcamiento → estacionamiento
+b2:2120	e1	—¿Para qué es esta llave? —Para abrir el garaje.	—¿Para qué es esta llave? —Para abrir la cochera.	P	A	garaje → cochera
+b2:2183	e3	Bueno, me piro, que mañana madrugo.	Bueno, ya me voy, que mañana madrugo.	M	B	pirarse → irse
+b2:2183	c1	Salió pitando al oír la alarma.	Salió disparado al oír la alarma.	M	B	salir pitando → salir disparado
+b2:2240	e1	Por favor, no pisen el césped.	Por favor, no pisen el pasto.	M	A	césped → pasto
+b2:2458	e0	Lo encontraron inconsciente en el suelo.	Lo encontraron inconsciente en el piso.	P	A	suelo → piso
+b2:2458	e2	Eres un inconsciente: conducir así es muy peligroso.	Eres un inconsciente: manejar así es muy peligroso.	M	A	conducir → manejar
+b2:2492	forms	ebrio | estaba ebrio | en estado de ebriedad | la embriaguez | embriaguez | embriagado | borracho | subirse a la cabeza | se me subió a la cabeza | la resaca | resaca	ebrio | estaba ebrio | en estado de ebriedad | la embriaguez | embriaguez | embriagado | borracho | subirse a la cabeza | se me subió a la cabeza | la cruda | cruda	M	A	resaca → cruda
+b2:2492	e1	Lo detuvieron por conducir en estado de ebriedad.	Lo detuvieron por manejar en estado de ebriedad.	M	A	conducir → manejar
+b2:2492	e3	El champán se me subió a la cabeza.	La champaña se me subió a la cabeza.	R	A	champán → champaña (la)
+b2:2492	e4	Al día siguiente tenía una resaca terrible.	Al día siguiente tenía una cruda terrible.	M	A	resaca → cruda
+b2:2492	c1	Hoy tengo resaca.	Hoy tengo cruda.	M	A	resaca → cruda
+b2:2502	e1	Su dimisión propició que se convocaran elecciones.	Su renuncia propició que se convocaran elecciones.	P	B	dimitir → renunciar
+b2:2503	e0	Siempre coquetea con las camareras.	Siempre coquetea con las meseras.	M	A	camarero → mesero
+b2:2538	e0	Acabo los deberes y salgo.	Acabo la tarea y salgo.	M	B	deberes → tarea
+b2:2553	es	estropeado	descompuesto • echado a perder	P	B	vardi.tsv
+b2:2553	forms	estar estropeado | está estropeado | estropeado | estropeada | estropearse | en mal estado | podrido | podrida | pasado | malcriado | corrompido	estar descompuesto | está descompuesto | descompuesto | descompuesta | descomponerse | en mal estado | podrido | podrida | pasado | malcriado | corrompido	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b2:2553	e0	No te comas eso, el pescado está estropeado.	No te comas eso, el pescado está echado a perder.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b2:2553	e1	El ascensor lleva una semana estropeado.	El elevador lleva una semana descompuesto.	M	A	ascensor → elevador; estropear(se) → descomponer(se), arruinar, echarse a perder
+b2:2579	c0	Contactaron conmigo ayer.	Me contactaron ayer.	P	B	contactar con → contactar a
+b2:2605	c1	Cogí el tren por los pelos.	Alcancé el tren por un pelo.	M	B	coger → tomar, agarrar; por los pelos → por un pelo
+b2:2631	e0	Después de la cena, los invitados se retiraron al salón.	Después de la cena, los invitados se retiraron a la sala.	M	B	salón → sala
+b2:2670	forms	ir | ¿Cómo te va? | te va | me va | voy | vas | fui | fue | me fue bien | les fue | ¿Qué tal? | lo pasó | pasarlo bien | lo pasamos muy bien	ir | ¿Cómo te va? | te va | me va | voy | vas | fui | fue | me fue bien | les fue | ¿Qué tal? | la pasó | pasarla bien | la pasamos muy bien	P	B	pasarlo bien → pasarla bien
+b2:2670	e4	Lo pasó muy mal después del divorcio.	La pasó muy mal después del divorcio.	P	B	pasarlo bien → pasarla bien
+b2:2670	c1	Lo pasamos muy bien en la boda.	La pasamos muy bien en la boda.	P	B	pasarlo bien → pasarla bien
+b2:2697	forms	aferrarse a | se aferró a | se aferra a | aferrarse | agarrarse a | se agarró a | grapar | grapa | la grapa | grapas | la pinza | pinzas	aferrarse a | se aferró a | se aferra a | aferrarse | agarrarse a | se agarró a | engrapar | engrapa | la grapa | grapas | la pinza | pinzas	P	A	grapar → engrapar
+b2:2697	e1	Se aferró a la barandilla para no caer.	Se aferró al barandal para no caer.	P	B	barandilla → barandal
+b2:2697	e3	Grapa las hojas del informe, por favor.	Engrapa las hojas del informe, por favor.	P	A	grapar → engrapar
+b2:2773	e2	No me había fijado en que llevaba gafas.	No me había fijado en que llevaba lentes.	M	A	gafas → lentes
+b2:2806	c2	Se enrolló con un chico en la fiesta.	Se ligó a un chico en la fiesta.	M	B	enrollarse con → ligarse a
+b2:2831	c2	Esta tarta es para ti.	Este pastel es para ti.	M	A	tarta → pastel
+c1:57	e2	Mis padres se compraron un adosado en las afueras.	Mis padres se compraron una casa adosada en las afueras.	P	B	adosado → casa adosada
+c1:57	e3	Tienen un chalé en la sierra.	Tienen una casa en la sierra.	P	B	chalé → casa
+c1:57	c0	Viven en un chalé con piscina.	Viven en una casa con alberca.	M	B	piscina → alberca; chalé → casa
+c1:57	c1	Es un adosado de tres plantas.	Es una casa adosada de tres pisos.	P	B	adosado → casa adosada; planta → piso
+c1:57	w2	el bloque de pisos	el edificio de departamentos	M	B	piso → departamento; bloque de pisos → edificio de departamentos
+c1:57	c2	Vivo en un bloque de pisos.	Vivo en un edificio de departamentos.	M	B	piso → departamento; bloque de pisos → edificio de departamentos
+c1:126	c1	El ordenador procesa los datos.	La computadora procesa los datos.	M	A	ordenador → computadora
+c1:517	e0	La demandó por no pagar el alquiler.	La demandó por no pagar la renta.	P	A	alquilar → rentar
+c1:517	e3	Ha aumentado la demanda de pisos de alquiler.	Ha aumentado la demanda de departamentos en renta.	M	A	piso → departamento; alquilar → rentar
+c1:517	e4	Fue a la comisaría a denunciar el robo.	Fue a la estación de policía a denunciar el robo.	P	B	comisaría → estación de policía
+c2:27	e3	Quería medio kilo de tomates, por favor.	Quería medio kilo de jitomates, por favor.	M	A	tomate → jitomate
+c2:54	forms	el turismo | turismo | turismos | el coche | coche | el turista | turistas | el camión | camión | la furgoneta | furgoneta | el todoterreno | el vehículo | vehículos	el turismo | turismo | turismos | el coche | coche | el turista | turistas | el camión | camión | la camioneta | camioneta | el todoterreno | el vehículo | vehículos	M	A	furgoneta → camioneta
+c2:54	e2	He dejado el coche en el garaje.	He dejado el coche en la cochera.	P	A	garaje → cochera
+c2:54	e4	Alquilamos una furgoneta para la mudanza.	Rentamos una camioneta para la mudanza.	M	A	alquilar → rentar; furgoneta → camioneta
