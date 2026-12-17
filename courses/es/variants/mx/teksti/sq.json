@@ -1320,13 +1320,17 @@
  },
  "a2:1202": {
   "explanation": [
-   "Ideja kryesore: të ndërrosh marshin e makinës në spanjisht thuhet cambiar de marcha: Cambia de marcha antes de la curva.",
-   "Marshi quhet la marcha: primera, segunda, reversa (marshi i lëvizjes prapa). Të futësh një marsh thuhet meter una marcha.",
+   "Ideja kryesore: të ndërrosh marshin e makinës në spanjisht thuhet cambiar de velocidad: Cambia de velocidad antes de la curva.",
+   "Marshi quhet la velocidad: primera, segunda, reversa (marshi i lëvizjes prapa). Të futësh një marsh thuhet meter una velocidad.",
    "Të ndërrosh kanalin thuhet cambiar de canal; të ndërrosh temën thuhet cambiar de tema."
   ],
   "tip": [
-   "Të ndërrosh marshin — cambiar de marcha; kanalin — cambiar de canal.",
+   "Të ndërrosh marshin — cambiar de velocidad; kanalin — cambiar de canal.",
    "Marshi i lëvizjes prapa — la reversa."
+  ],
+  "important": [
+   "Cambiar de + emër pa nyjë: cambiar de velocidad, cambiar de tema.",
+   "Në Meksikë thuhet cambiar de velocidad, në Spanjë — cambiar de marcha."
   ]
  },
  "a2:1227": {

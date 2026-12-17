@@ -464,8 +464,10 @@ a2:1122	e0	Prohibido pisar el césped.	Prohibido pisar el pasto.	M	A	césped →
 a2:1122	e1	Mi padre corta el césped los sábados.	Mi padre corta el pasto los sábados.	M	A	césped → pasto
 a2:1122	e2	Nos sentamos en el césped del parque.	Nos sentamos en el pasto del parque.	M	A	césped → pasto
 a2:1122	e4	El césped está mojado.	El pasto está mojado.	M	A	césped → pasto
-a2:1202	forms	cambiar de marcha | marcha | marcha atrás | cambiar de canal | velocidad	cambiar de marcha | marcha | reversa | cambiar de canal | velocidad	M	A	marcha atrás → reversa
+a2:1202	forms	cambiar de marcha | marcha | marcha atrás | cambiar de canal | velocidad	cambiar de velocidad | velocidad | reversa | cambiar de canal	M	A	marcha atrás → reversa; cambiar de marcha → cambiar de velocidad
 a2:1202	e1	Mete la marcha atrás.	Mete la reversa.	M	A	marcha atrás → reversa
+a2:1202	es	cambiar de marcha	cambiar de velocidad	P	B	cambiar de marcha → cambiar de velocidad
+a2:1202	e0	No sé cambiar de marcha bien.	No sé cambiar de velocidad bien.	P	B	cambiar de marcha → cambiar de velocidad
 a2:1227	c2	El gato tiene el rabo largo.	El gato tiene la cola larga.	P	B	rabo → cola
 a2:1280	e1	El camarero nos sirvió la paella.	El mesero nos sirvió la paella.	M	A	camarero → mesero
 a2:1280	c2	Esta entrada no vale.	Este boleto no vale.	M	A	entrada → boleto

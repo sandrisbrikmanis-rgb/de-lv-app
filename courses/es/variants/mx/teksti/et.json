@@ -1320,13 +1320,17 @@
  },
  "a2:1202": {
   "explanation": [
-   "Põhiidee: „autos käiku vahetama“ on hispaania keeles cambiar de marcha: Cambia de marcha antes de la curva.",
-   "Käik on la marcha: primera, segunda, reversa (tagurpidikäik). „Käiku sisse panema“ on meter una marcha.",
+   "Põhiidee: „autos käiku vahetama“ on hispaania keeles cambiar de velocidad: Cambia de velocidad antes de la curva.",
+   "Käik on la velocidad: primera, segunda, reversa (tagurpidikäik). „Käiku sisse panema“ on meter una velocidad.",
    "„Kanalit vahetama“ on cambiar de canal, „teemat vahetama“ on cambiar de tema."
   ],
   "tip": [
-   "„Käiku vahetama“ on cambiar de marcha, „kanalit vahetama“ on cambiar de canal.",
+   "„Käiku vahetama“ on cambiar de velocidad, „kanalit vahetama“ on cambiar de canal.",
    "Tagurpidikäik on la reversa."
+  ],
+  "important": [
+   "Ühendis cambiar de + nimisõna ei ole artiklit: cambiar de velocidad, cambiar de tema.",
+   "Mehhikos öeldakse cambiar de velocidad, Hispaanias cambiar de marcha."
   ]
  },
  "a2:1227": {

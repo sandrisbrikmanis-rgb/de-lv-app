@@ -1,10 +1,13 @@
 idx	es	mx	veids	drosiba	avots
+51	Quedamos en la estación.	Nos vemos en la estación.	P	B	Vikivārdnīca: verse – bez valsts atzīmes
 69	He terminado mi formación. • He terminado mis estudios.	Terminé mi formación. • Terminé mis estudios.	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 75	Ha aceptado mi propuesta.	Aceptó mi propuesta.	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 86	He tenido un accidente.	Tuve un accidente.	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
+87	Vamos andando a la estación.	Vamos caminando a la estación.	P	B	Vikivārdnīca: caminar = andar
 89	Mi ordenador se ha colgado.	Mi computadora se trabó.	M	A	vardi.tsv: ordenador → computadora
 91	He perdido la llamada.	Perdí la llamada.	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 114	Ha contratado el préstamo.	Contrató el préstamo.	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
+149	Pagar en metálico.	Pagar en efectivo.	P	B	Vikivārdnīca: efectivo = metálico
 152	Me lo han encargado.	Me lo encargaron.	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 183	Panecillos rellenos.	Bolillos rellenos.	P	A	vardi.tsv: panecillo → bolillo
 243	¡Mi más cordial enhorabuena!	¡Mis más sinceras felicitaciones!	M	B	vardi.tsv: enhorabuena
@@ -17,6 +20,7 @@ idx	es	mx	veids	drosiba	avots
 307	por la mañana	en la mañana	P	A	Secretaría de Salud (gob.mx): en la mañana / tarde / noche
 316	¡Prohibido aparcar!	¡Prohibido estacionarse!	M	A	vardi.tsv: aparcar → estacionar
 317	¡No aparcar!	¡No estacionarse!	M	A	vardi.tsv: aparcar → estacionar
+343	¿Dónde quedamos?	¿Dónde nos vemos?	P	B	Vikivārdnīca: verse – bez valsts atzīmes
 363	¡Se ha equivocado de número!	¡Se equivocó de número!	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 375	Está de pie delante de la ventana.	Está parado delante de la ventana.	P	A	vardi.tsv: estar de pie → estar parado
 434	Competición de gimnasia.	Competencia de gimnasia.	M	A	vardi.tsv: competición → competencia
@@ -26,15 +30,18 @@ idx	es	mx	veids	drosiba	avots
 488	¡Id al gimnasio, por favor!	¡Vayan al gimnasio, por favor!	M	A	vardi.tsv: vosotros → ustedes
 491	Se ha quedado profundamente dormido.	Se quedó profundamente dormido.	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 496	¡Seguid la lectura, por favor!	¡Sigan la lectura, por favor!	M	A	vardi.tsv: vosotros → ustedes
+503	¡Levántate, Hanna, que suena el despertador! • ¡Levántate, Hanna, que llaman a la puerta!	¡Levántate, Hanna, que suena el despertador! • ¡Levántate, Hanna, que tocan la puerta!	P	A	El Universal: tocar las puertas
 505	¡No olvides ventilar la habitación!	¡No olvides ventilar el cuarto!	P	A	vardi.tsv: habitación → cuarto
 517	¿Qué bebes por la mañana, café o té?	¿Qué bebes en la mañana, café o té?	P	A	Secretaría de Salud (gob.mx): en la mañana / tarde / noche
 518	Normalmente tomo una taza de café por la mañana.	Normalmente tomo una taza de café en la mañana.	P	A	Secretaría de Salud (gob.mx): en la mañana / tarde / noche
+519	Prefiero el café solo.	Prefiero el café negro.	M	A	Vikivārdnīca (EN tulkojumi): café solo – Spain; café negro – Latin America
 520	Buenos días, ¿has dormido bien?	Buenos días, ¿dormiste bien?	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 523	Dame un panecillo con queso, por favor.	Dame un bolillo con queso, por favor.	P	A	vardi.tsv: panecillo → bolillo
 528	¿Cuándo coméis?	¿Cuándo comen?	M	A	vardi.tsv: vosotros → ustedes
 562	El invierno ya está aquí, ha nevado.	El invierno ya está aquí, nevó.	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 568	Ponte la chaqueta, podrías resfriarte.	Ponte la chamarra, podrías resfriarte.	M	A	vardi.tsv: chaqueta → chamarra
 574	¿Qué sueles hacer por las noches?	¿Qué sueles hacer en las noches?	P	A	Secretaría de Salud (gob.mx): en la mañana / tarde / noche
+579	¿Te apetece ir al parque conmigo?	¿Se te antoja ir al parque conmigo?	P	B	Vikivārdnīca: antojarse = apetecer
 588	Aquí toma la segunda calle a la izquierda y luego sigue todo recto.	Aquí toma la segunda calle a la izquierda y luego sigue derecho.	M	B	vardi.tsv: todo recto → derecho
 602	Tengo que darme prisa.	Tengo que apurarme.	P	A	vardi.tsv: darse prisa → apurarse
 604	Un billete a Colonia, por favor.	Un boleto a Colonia, por favor.	M	A	vardi.tsv: billete → boleto
@@ -61,9 +68,7 @@ idx	es	mx	veids	drosiba	avots
 738	¿Pueden llevarme los muebles a mi piso?	¿Pueden llevarme los muebles a mi departamento?	M	A	vardi.tsv: piso → departamento
 764	Me gustaría comprar unas gafas.	Me gustaría comprar unos lentes.	M	A	vardi.tsv: gafas → lentes
 765	¿Puede arreglar mis gafas?	¿Puede arreglar mis lentes?	M	A	vardi.tsv: gafas → lentes
+771	Por favor, hágame una foto.	Por favor, tómeme una foto.	P	A	El Universal: tomarse fotos
 775	La foto ha salido muy bien.	La foto salió muy bien.	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 776	Las fotos han salido bien.	Las fotos salieron bien.	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 785	¿Qué te parecen estos pendientes?	¿Qué te parecen estos aretes?	M	A	Vikivārdnīca: arete – Latīņamerika; pendiente – Esp.
-51	Quedamos en la estación.	Nos vemos en la estación.	P	B	Vikivārdnīca: verse – bez valsts atzīmes
-343	¿Dónde quedamos?	¿Dónde nos vemos?	P	B	Vikivārdnīca: verse – bez valsts atzīmes
-519	Prefiero el café solo.	Prefiero el café negro.	M	A	Vikivārdnīca (EN tulkojumi): café solo – Spain; café negro – Latin America

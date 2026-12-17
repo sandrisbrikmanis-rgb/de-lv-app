@@ -93,6 +93,9 @@ if os.path.exists(VP):
             if len(x) != 5: err.append(f'{w} {k}: personas')
             if b and x != b['table'][k][:4] + b['table'][k][5:]: err.append(f'{w} {k}: atšķiras no verbs-es.json — palaid tools/gen_verbs_mx.py')
             if any(re.search(r'(áis|éis|steis|ais)$|^os ', y) for y in x if y not in ('dais', 'vais')): err.append(f'{w} {k}: vosotros forma')
+    for l in sorted(os.listdir(os.path.join(ES, 'lang'))):
+        q = os.path.join(D, 'verbi-lang', l + '.tsv'); Q = tsv(q) if os.path.exists(q) else []
+        if [r['es'] for r in Q] != [r['mx'] for r in I] or not all((x or '').strip() for r in Q for x in r.values()): err.append(f'verbi-lang/{l}: trūkst rindu vai tukšs')
     print(f"Darbības vārdi: {len(J['verbi'])}")
 FP = os.path.join(D, 'vardi-formas.tsv')
 if os.path.exists(FP):

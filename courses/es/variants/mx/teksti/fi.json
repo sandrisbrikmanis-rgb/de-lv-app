@@ -1320,13 +1320,17 @@
  },
  "a2:1202": {
   "explanation": [
-   "Perusajatus: autossa vaihteen vaihtaminen on espanjaksi cambiar de marcha: Cambia de marcha antes de la curva.",
-   "Vaihde — la marcha: primera, segunda, reversa (peruutusvaihde). Laittaa vaihde päälle — meter una marcha.",
+   "Perusajatus: autossa vaihteen vaihtaminen on espanjaksi cambiar de velocidad: Cambia de velocidad antes de la curva.",
+   "Vaihde — la velocidad: primera, segunda, reversa (peruutusvaihde). Laittaa vaihde päälle — meter una velocidad.",
    "Vaihtaa kanavaa — cambiar de canal; vaihtaa puheenaihetta — cambiar de tema."
   ],
   "tip": [
-   "Vaihde — cambiar de marcha; kanava — cambiar de canal.",
+   "Vaihde — cambiar de velocidad; kanava — cambiar de canal.",
    "Peruutusvaihde — la reversa."
+  ],
+  "important": [
+   "Cambiar de + substantiivi ilman artikkelia: cambiar de velocidad, cambiar de tema.",
+   "Meksikossa sanotaan cambiar de velocidad, Espanjassa cambiar de marcha."
   ]
  },
  "a2:1227": {

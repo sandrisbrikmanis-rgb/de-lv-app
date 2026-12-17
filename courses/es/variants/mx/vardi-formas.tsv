@@ -27,7 +27,9 @@ a1:504	el jugo	el	m	los jugos
 a1:601	el baño	el	m	los baños
 a1:602	el jitomate	el	m	los jitomates
 a1:665	el cuarto	el	m	los cuartos
+a1:704	el aviso por altavoz	el	m	los avisos por altavoz
 a1:705	el departamento	el	m	los departamentos
+a1:725	el anuncio por altavoz	el	m	los anuncios por altavoz
 a1:733	el boleto	el	m	los boletos
 a1:746	la tarea	la	f	las tareas
 a1:775	el departamento	el	m	los departamentos
@@ -50,6 +52,7 @@ a2:282	las papas salteadas	las	f	las papas salteadas
 a2:286	la papilla	la	f	las papillas
 a2:291	el timbre postal	el	m	los timbres postales
 a2:302	la banqueta	la	f	las banquetas
+a2:310	el coctel	el	m	los cocteles
 a2:312	el juego de computadora	el	m	los juegos de computadora
 a2:317	el techo	el	m	los techos
 a2:331	la cobija	la	f	las cobijas
@@ -77,6 +80,7 @@ a2:609	el hule	el	m	los hules
 a2:616	la carne molida	la	f	las carnes molidas
 a2:624	la alberca techada	la	f	las albercas techadas
 a2:653	la estufa	la	f	las estufas
+a2:691	la casa para perros	la	f	las casas para perros
 a2:700	la botana	la	f	las botanas
 a2:721	la chamarra	la	f	las chamarras
 a2:722	el saco	el	m	los sacos
@@ -89,6 +93,7 @@ a2:770	el pay de queso	el	m	los pays de queso
 a2:780	la tienda departamental	la	f	las tiendas departamentales
 a2:792	la catsup	la	f	
 a2:797	la carriola	la	f	las carriolas
+a2:808	el lápiz adhesivo	el	m	los lápices adhesivos
 a2:813	la morralla	la	f	
 a2:826	el chocolate	el	m	los chocolates
 a2:833	la canasta	la	f	las canastas
@@ -164,14 +169,17 @@ b1:193	el elevador	el	m	los elevadores
 b1:226	el estado de cuenta	el	m	los estados de cuenta
 b1:229	la carrera de autos	la	f	las carreras de autos
 b1:230	la renta de autos	la	f	las rentas de autos
+b1:239	la banda transportadora	la	f	las bandas transportadoras
 b1:247	los costos de construcción	los	m	los costos de construcción
 b1:258	la alberca	la	f	las albercas
 b1:402	el concreto	el	m	los concretos
 b1:415	el chipote	el	m	los chipotes
 b1:450	el contador	el	m	los contadores
+b1:457	la lámina	la	f	las láminas
 b1:479	el ticket de compra	el	m	los tickets de compra
 b1:481	la renta de lanchas	la	f	las rentas de lanchas
 b1:494	la regadera	la	f	las regaderas
+b1:511	el cubo de caldo	el	m	los cubos de caldo
 b1:533	el convertible	el	m	los convertibles
 b1:538	la champaña	la	f	las champañas
 b1:661	la calle de un solo sentido	la	f	las calles de un solo sentido
@@ -181,6 +189,7 @@ b1:858	el arroyo	el	m	los arroyos
 b1:859	la licencia de manejo	la	f	las licencias de manejo
 b1:924	el boleto de avión	el	m	los boletos de avión
 b1:970	el equipo de futbol	el	m	los equipos de futbol
+b1:972	el alimento	el	m	los alimentos
 b1:981	el camarón	el	m	los camarones
 b1:983	el encendedor de gas	el	m	los encendedores de gas
 b1:986	la estufa de gas	la	f	las estufas de gas
@@ -195,7 +204,9 @@ b1:1173	el/la hacker	el/la	m/f	los/las hackers
 b1:1217	la partera	la	f	las parteras
 b1:1225	la tela adhesiva	la	f	las telas adhesivas
 b1:1250	el quemador	el	m	los quemadores
+b1:1292	el banquito	el	m	los banquitos
 b1:1326	la langosta	la	f	las langostas
+b1:1375	el piquete de insecto	el	m	los piquetes de insecto
 b1:1431	el judo	el	m	
 b1:1439	el cabaret	el	m	los cabarets
 b1:1479	la cosechadora de papas	la	f	las cosechadoras de papas
@@ -212,6 +223,7 @@ b1:1774	la nota de remisión	la	f	las notas de remisión
 b1:1776	la camioneta de reparto	la	f	las camionetas de reparto
 b1:1779	el camastro	el	m	los camastros
 b1:1787	el rizo • el chino	el • el	m • m	los rizos • los chinos
+b1:1818	el Día del Trabajo	el	m	
 b1:1873	el contrato de renta	el	m	los contratos de renta
 b1:1892	la red de telefonía celular	la	f	las redes de telefonía celular
 b1:1916	el tapete para ratón	el	m	los tapetes para ratón
@@ -224,15 +236,19 @@ b1:2061	la tarifa de estacionamiento	la	f	las tarifas de estacionamiento
 b1:2062	la prohibición de estacionarse	la	f	las prohibiciones de estacionarse
 b1:2073	la papa cocida con cáscara	la	f	las papas cocidas con cáscara
 b1:2077	el tren suburbano	el	m	los trenes suburbanos
+b1:2083	el/la scout	el/la	m/f	los/las scouts
 b1:2095	la piel de durazno	la	f	las pieles de durazno
 b1:2100	la materia obligatoria	la	f	las materias obligatorias
 b1:2139	la estación de policía	la	f	las estaciones de policía
 b1:2149	el apartado postal	el	m	los apartados postales
 b1:2152	el chocolate relleno	el	m	los chocolates rellenos
 b1:2186	el aplanado	el	m	los aplanados
+b1:2199	el batidor de globo	el	m	los batidores de globo
 b1:2216	la podadora de pasto	la	f	las podadoras de pasto
 b1:2217	la hoja de rasurar	la	f	las hojas de rasurar
+b1:2225	el pago en abonos	el	m	los pagos en abonos
 b1:2272	el cheque de viajero	el	m	los cheques de viajero
+b1:2308	el pasador	el	m	los pasadores
 b1:2310	la rueda de la fortuna	la	f	las ruedas de la fortuna
 b1:2312	la res	la	f	las reses
 b1:2340	el jalón	el	m	los jalones
@@ -244,10 +260,12 @@ b1:2374	el aserrín	el	m
 b1:2392	el chupón	el	m	los chupones
 b1:2429	el riel	el	m	los rieles
 b1:2438	la grosería	la	f	las groserías
+b1:2445	el coche dormitorio	el	m	los coches dormitorio
 b1:2464	el casillero	el	m	los casilleros
 b1:2500	el cebollín	el	m	los cebollines
 b1:2513	el mueble modular de sala	el	m	los muebles modulares de sala
 b1:2533	los lentes protectores	los	m	los lentes protectores
+b1:2638	el zapato sin agujetas	el	m	los zapatos sin agujetas
 b1:2700	la jeringa	la	f	las jeringas
 b1:2710	la garrocha	la	f	las garrochas
 b1:2714	el tren urbano • el tren ligero	el • el	m • m	los trenes urbanos • los trenes ligeros
@@ -257,7 +275,9 @@ b1:2765	la zapatilla	la	f	las zapatillas
 b1:2770	la alteración • la falla	la • la	f • f	las alteraciones • las fallas
 b1:2798	la aguja de tejer	la	f	las agujas de tejer
 b1:2799	las prendas tejidas	las	f	las prendas tejidas
+b1:2876	la caseta telefónica	la	f	las casetas telefónicas
 b1:2884	el estacionamiento subterráneo	el	m	los estacionamientos subterráneos
+b1:2892	la pasta de tomate	la	f	las pastas de tomate
 b1:2902	la persona que pide aventón	la	f	las personas que piden aventón
 b1:2921	el tianguis de segunda mano	el	m	los tianguis de segunda mano
 b1:2933	el guajolote • el pavo	el • el	m • m	los guajolotes • los pavos
@@ -277,6 +297,7 @@ b1:3577	la recolección de basura	la	f	las recolecciones de basura
 b1:3655	el contacto	el	m	los contactos
 b1:3656	el/la sobrecargo	el/la	m/f	los/las sobrecargos
 b1:3659	la multa de tránsito	la	f	las multas de tránsito
+b1:3674	el medio tiempo	el	m	los medios tiempos
 b1:3714	la señal de tránsito	la	f	las señales de tránsito
 b1:3727	el tiempo completo	el	m	los tiempos completos
 b1:3742	el cantinero	el	m	los cantineros
@@ -306,6 +327,7 @@ b2:1427	la credencial del partido	la	f	las credenciales del partido
 b2:1437	el servicio suburbano • el servicio de lanzadera	el • el	m • m	los servicios suburbanos • los servicios de lanzadera
 b2:1448	el bíper	el	m	los bíperes
 b2:1475	el caballo de fuerza	el	m	los caballos de fuerza
+b2:1515	el certificado de bachillerato	el	m	los certificados de bachillerato
 b2:1568	el muro divisorio	el	m	los muros divisorios
 b2:1630	el costo de producción	el	m	los costos de producción
 b2:1675	el interfón	el	m	los interfones
@@ -318,6 +340,7 @@ b2:2061	la competencia de remo	la	f	las competencias de remo
 b2:2062	la competencia de natación	la	f	las competencias de natación
 b2:2131	la cerca • la barda	la • la	f • f	las cercas • las bardas
 b2:2146	el peón	el	m	los peones
+b2:2155	el french poodle	el	m	los french poodle
 b2:2252	el centavo	el	m	los centavos
 b2:2464	el futbol americano	el	m	
 b2:2471	el whisky	el	m	los whiskys
@@ -350,15 +373,15 @@ c1:458	el pensionado	el	m	los pensionados
 c1:541	el alto al fuego	el	m	los altos al fuego
 c2:33	el aumento de sueldo	el	m	los aumentos de sueldo
 c2:35	el depósito de equipaje	el	m	los depósitos de equipaje
+c2:38	la tarjeta de regalo	la	f	las tarjetas de regalo
 c2:46	el aumento de costos	el	m	los aumentos de costos
+c2:53	el faro de niebla	el	m	los faros de niebla
 c2:66	el paso a desnivel	el	m	los pasos a desnivel
 c2:69	el accidente de tránsito	el	m	los accidentes de tránsito
+c2:83	el seguro de desempleo	el	m	los seguros de desempleo
 c2:95	la simulación por computadora	la	f	las simulaciones por computadora
 c2:124	el campeonato mundial de futbol	el	m	los campeonatos mundiales de futbol
+c2:128	el custodio	el	m	los custodios
 c2:171	el costo de la vida	el	m	los costos de la vida
 c2:174	la competencia por equipos	la	f	las competencias por equipos
 c2:180	la incapacidad por maternidad	la	f	las incapacidades por maternidad
-b1:972	el alimento	el	m	los alimentos
-b1:2638	el zapato sin agujetas	el	m	los zapatos sin agujetas
-b1:3674	el medio tiempo	el	m	los medios tiempos
-b1:2225	el pago en abonos	el	m	los pagos en abonos
