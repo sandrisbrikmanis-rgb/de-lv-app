@@ -24979,7 +24979,7 @@ const A2_WORDS = [
       "translation": "zināt",
       "explanation": [
         "Galvenā doma: wissen nozīmē zināt faktu, informāciju vai to, ka kaut kas ir tā: Ich weiß, dass er krank ist. Tas apraksta zināšanas, nevis pazīšanos ar cilvēku.",
-        "Formas: weiß, wusste, hat gewusst. Tagadnē vienskaitlī ir īpašs: ich weiß, du weißt, er weiß, wir wissen, ihr wisst, sie wissen. Tagadnē tas locās kā modālie darbības vārdi, tāpēc vienskaitļa 1. un 3. personā galotnes nav.",
+        "Formas: weiß, wusste, hat gewusst. Tagadnē vienskaitlī ir īpašs: ich weiß, du weißt, er weiß, wir wissen, ihr wisst, sie wissen. Tagadnē tas lokās kā modālie darbības vārdi, tāpēc vienskaitļa 1. un 3. personā galotnes nav.",
         "Pēc wissen bieži seko palīgteikums ar dass, ob vai jautājuma vārdu (wo, wann, wie): Ich weiß nicht, wo er wohnt."
       ],
       "examples": [
@@ -48622,7 +48622,7 @@ const A2_WORDS = [
       ],
       "important": [
         "groß par cilvēku nozīmē garš, bet par priekšmetu – liels: lietvārds nosaka nozīmi.",
-        "Pirms lietvārda groß locās: ein großer Mann, eine große Stadt, ein großes Haus."
+        "Pirms lietvārda groß lokās: ein großer Mann, eine große Stadt, ein großes Haus."
       ],
       "sectionAccents": {
         "explanation": {
@@ -49041,7 +49041,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Pirms lietvārda klein locās: ein kleiner Tisch, eine kleine Stadt, ein kleines Kind.",
+        "Pirms lietvārda klein lokās: ein kleiner Tisch, eine kleine Stadt, ein kleines Kind.",
         "klein ir izmērs, wenig ir daudzums: kleines Auto, bet wenig Geld."
       ],
       "important": [

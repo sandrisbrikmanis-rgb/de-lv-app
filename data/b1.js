@@ -7304,7 +7304,7 @@ const B1_WORDS = [
       "layout": "standardStudy",
       "translation": "nozīmīgs",
       "explanation": [
-        "Galvenā doma: bedeutend ir īpašības vārds, kas apraksta ko svarīgu, ievērojamu vai ar lielu ietekmi — cilvēku, notikumu, atklājumu vai uzņēmumu. Ar lietvārdu tas locās kā parasts īpašības vārds: ein bedeutender Autor.",
+        "Galvenā doma: bedeutend ir īpašības vārds, kas apraksta ko svarīgu, ievērojamu vai ar lielu ietekmi — cilvēku, notikumu, atklājumu vai uzņēmumu. Ar lietvārdu tas lokās kā parasts īpašības vārds: ein bedeutender Autor.",
         "Vārds ir spēcīgāks par wichtig; to bieži lieto par vēsturiski vai kultūras ziņā svarīgiem cilvēkiem un faktiem.",
         "Pirms salīdzināmās pakāpes tas kļūst par apstākļa vārdu ar nozīmi ievērojami: bedeutend besser (ievērojami labāk), bedeutend mehr (daudz vairāk); tad galotnes nav."
       ],
@@ -12265,7 +12265,7 @@ const B1_WORDS = [
       "explanation": [
         "Galvenā doma: bloß nozīmē tikai, vienīgi — apzīmē, ka daudzums, vērtība vai iemesls ir neliels vai ierobežots. Sarunvalodā tas ir tuvs vārdam nur.",
         "Vēl bloß pastiprina jautājumus un aicinājumus: Wie konnte das bloß passieren? (Kā gan tas varēja notikt?), Lass das bloß! (Atstāj to mierā!). Šādi tas izsaka satraukumu vai brīdinājumu.",
-        "Kā īpašības vārds bloß nozīmē kails: mit bloßen Händen (ar kailām rokām). Tad tas locās kā parasts īpašības vārds."
+        "Kā īpašības vārds bloß nozīmē kails: mit bloßen Händen (ar kailām rokām). Tad tas lokās kā parasts īpašības vārds."
       ],
       "examples": [
         {
@@ -38674,7 +38674,7 @@ const B1_WORDS = [
       "explanation": [
         "Galvenā doma: knapp ir īpašības vārds un apstākļa vārds. Par laiku, naudu vai krājumiem tas nozīmē, ka to ir par maz, ir trūcīgi: Die Zeit ist knapp.",
         "Kā apstākļa vārds knapp nozīmē tik tikko, ar nelielu pārsvaru (knapp gewinnen) vai nepilns (knapp zwei Stunden). Par apģērbu tas nozīmē par šauru, par mazu.",
-        "Salīdzinājuma pakāpes: knapp, knapper, am knappsten. Pirms lietvārda tas locās: ein knapper Sieg, knappe Kassen."
+        "Salīdzinājuma pakāpes: knapp, knapper, am knappsten. Pirms lietvārda tas lokās: ein knapper Sieg, knappe Kassen."
       ],
       "examples": [
         {
@@ -44488,7 +44488,7 @@ const B1_WORDS = [
       "explanation": [
         "Galvenā doma: locker ir īpašības vārds ar vairākām tuvām nozīmēm. Par priekšmetu tas ir vaļīgs, nepievilkts (eine lockere Schraube). Par augsni vai mīklu — irdens. Par cilvēku vai gaisotni — brīvs, nepiespiests, atvieglots.",
         "Sarunvalodā locker izsaka arī viegli, bez piepūles: Das schaffst du locker. Izsaukums Bleib locker! nozīmē Nesasprindzinies! vai Saglabā mieru!",
-        "Salīdzinājuma pakāpes ir locker, lockerer, am lockersten. Pirms lietvārda vārds locās: eine lockere Jacke."
+        "Salīdzinājuma pakāpes ir locker, lockerer, am lockersten. Pirms lietvārda vārds lokās: eine lockere Jacke."
       ],
       "examples": [
         {
