@@ -2,7 +2,7 @@
 
 Spānijas kurss paliek pamats. Šeit ir TIKAI tie ieraksti, kur Meksikā saka citādi. Lietotne šo mapi neielādē; varianta izvēle būs pēc dzinēja pārbūves.
 
-- `vardi.tsv` — 433 vārdi: `id`, `es` (kursa ieraksts), `mx` (visa ieraksta aizvietotājs), `veids`, `drosiba`, `avots`.
+- `vardi.tsv` — 436 vārdi: `id`, `es` (kursa ieraksts), `mx` (visa ieraksta aizvietotājs), `veids`, `drosiba`, `avots`.
 - `teikumi.tsv` — 68 teikumi: `idx`, pārējais tāpat.
 - `kartites.tsv` — 1195 vietas 564 skaidrojošajās kartītēs (no 1300): `id`, `lauks`, `es`, `mx`, `veids`, `drosiba`, `pamats`. Lauks: `es` galvenais vārds, `forms` formas (atdala ` | `), `e0`–`e4` piemērs, `c0`–`c2` salīdzinājuma piemērs (daļa pirms „ – ”), `w0`–`w2` salīdzinājuma vārds. Spāņu teksts visās 32 valodās ir vienāds, tāpēc vienu reizi derīgs visām.
 - `kartites-pamati.tsv` — katrs vārdu pāris, uz ko balstās kartīšu izmaiņas, ar avotu; `pamats` atsaucas uz to.
@@ -18,7 +18,7 @@ Spānijas kurss paliek pamats. Šeit ir TIKAI tie ieraksti, kur Meksikā saka ci
 3. vosotros → ustedes + „ellos” forma; darbības vārdu tabulās (`verbs/`) variantā paslēpj vosotros rindu.
 
 ## Vēl nav izdarīts
-- 39 vārdi un 5 teikumi bez avota (saraksts projektā: claude/meksikas-spanu-vardi.md); tur paliek Spānijas vārds.
+- 34 vārdi un 5 teikumi bez avota (saraksts projektā: claude/meksikas-spanu-vardi.md); tur paliek Spānijas vārds.
 - Kartīšu skaidrojumi (`kartites-teksti.tsv`): vispirms latviski, lietotāja pārbaude, tad 31 valoda. 45 kartītēm mainās galvenais vārds; 56 tikai piemin Spāniju vai Ameriku un var palikt.
 - Kartītēs saliktā pagātne (he comprado) atstāta: Meksikā to saprot, bet par nesen notikušo biežāk saka compré.
 - Dažu salīdzinājumu nozīme Meksikā sašaurinās (el piso — stāvs, grīda; el billete — banknote; suspender — atcelt): jālabo kopā ar skaidrojumiem.
