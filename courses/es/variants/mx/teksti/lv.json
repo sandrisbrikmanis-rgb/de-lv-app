@@ -1,7 +1,20 @@
 {
+ "a1:14": {
+  "explanation": [
+   "Galvenā doma: empezar nozīmē sākt vai sākties. Tagadnē uzsvērtais e kļūst par ie: empiezo, empiezas, empieza, empiezan; bet empezamos.",
+   "Pirms e burts z mainās uz c: indefinido yo empecé, subjuntivo que empiece. Pārējais — regulāri: empezó, empezaba, empezaré, empezado.",
+   "Empezar a + infinitīvs nozīmē sākt kaut ko darīt: Empiezo a trabajar a las ocho."
+  ]
+ },
+ "a1:18": {
+  "important": [
+   "Meksikā tarde ilgst, kamēr ir gaišs — apmēram līdz septiņiem vakarā; pēc tam saka noche.",
+   "La tarde (lietvārds) un tarde (vēlu) ir viens vārds ar divām nozīmēm."
+  ]
+ },
  "a1:20": {
   "explanation": [
-   "Galvenā doma: en la tarde nozīmē pēcpusdienā vai vakarā (kamēr vēl gaišs). Tāpat saka en la mañana (no rīta) un en la noche (vakarā, naktī).",
+   "Galvenā doma: en la tarde nozīmē pēcpusdienā vai vakarā (kamēr vēl gaišs). Diennakts daļu izsaka ar en: en la mañana, en la tarde, en la noche.",
    "Ja ir precīzs laiks, lieto de: a las seis de la tarde (sešos vakarā).",
    "Esta tarde nozīmē šopēcpusdien vai šovakar, bez en."
   ],
@@ -10,70 +23,219 @@
    "Šodien — esta tarde, bez en."
   ],
   "important": [
-   "Spānijā saka por la tarde; arī Meksikā to saprot.",
-   "Kopā ar pulksteņa laiku nevis en, bet de: a las ocho de la tarde."
+   "Meksikā saka en la tarde, Spānijā — por la tarde.",
+   "Kopā ar laiku nevis en, bet de: a las ocho de la tarde."
+  ]
+ },
+ "a1:30": {
+  "tip": [
+   "Apģērbam neliek „savu”: Me pongo la chamarra, nevis mi chamarra.",
+   "Iegaumē trīs: ponerse (uzvilkt), llevar (valkāt), quitarse (novilkt)."
+  ]
+ },
+ "a1:52": {
+  "explanation": [
+   "Galvenā doma: levantarse nozīmē piecelties — no gultas vai krēsla. Ar se darbība attiecas uz sevi.",
+   "Levantar bez se nozīmē pacelt kaut ko: levantar la mano (pacelt roku).",
+   "Formas regulāras: me levanto, te levantas, se levanta, nos levantamos, se levantan; pavēle levántate."
   ],
-  "comparison": {}
+  "important": [
+   "Nesaki Levanto a las siete; pareizi: Me levanto a las siete.",
+   "Se vieta mainās pēc personas: me, te, se, nos, se."
+  ]
+ },
+ "a1:68": {
+  "explanation": [
+   "Galvenā doma: bañarse nozīmē peldēties (jūrā, baseinā) vai mazgāties vannā. Ar se darbību dara pats ar sevi.",
+   "Bañar bez se nozīmē mazgāt kādu citu vannā: Baño al bebé.",
+   "Formas regulāras: me baño, te bañas, se baña, nos bañamos, se bañan."
+  ]
+ },
+ "a1:77": {
+  "explanation": [
+   "Galvenā doma: comenzar nozīmē sākt vai sākties — tas pats, kas empezar, tikai nedaudz formālāk.",
+   "Tagadnē uzsvērtais e kļūst par ie: comienzo, comienzas, comienza, comienzan; bet comenzamos. Pirms e z mainās uz c: comencé, que comience.",
+   "Comenzar a + infinitīvs nozīmē sākt kaut ko darīt: Comenzó a llover."
+  ]
+ },
+ "a1:133": {
+  "explanation": [
+   "Galvenā doma: pensar nozīmē domāt. Tagadnē uzsvērtais e kļūst par ie: pienso, piensas, piensa, piensan. Tikai nosotros forma paliek bez maiņas: pensamos.",
+   "Citos laikos maiņas nav: pensé, pensaba, pensaré, participio pensado. Subjuntivo: que piense.",
+   "Pensar en nozīmē domāt par kādu vai kaut ko; ¿Qué piensas de…? jautā viedokli; pensar + infinitīvs nozīmē plānot: Pienso viajar en verano."
+  ]
+ },
+ "a1:149": {
+  "tip": [
+   "tú (tu) — ar akcentu; tu (tavs) — bez.",
+   "Meksikā tú lieto ļoti plaši, arī ar nepazīstamiem jauniešiem un kolēģiem."
+  ]
+ },
+ "a1:150": {
+  "explanation": [
+   "Galvenā doma: poder nozīmē varēt un drīkstēt — gan spēju, gan atļauju: ¿Puedo entrar? (Vai drīkstu ienākt?)",
+   "Tagadnē o → ue: puedo, puedes, puede, pueden; bet podemos. Indefinido pude, pudo; futuro podré; subjuntivo que pueda.",
+   "Aizliegumu izsaka ar no se puede (nedrīkst): Aquí no se puede fumar."
+  ],
+  "important": [
+   "Nesaki ¿Sé nadar aquí?, ja jautā atļauju; pareizi: ¿Puedo nadar aquí?",
+   "Tikai nosotros forma paliek bez maiņas: podemos."
+  ]
  },
  "a1:170": {
   "explanation": [
-   "Galvenā doma: ustedes ir „jūs” vairākiem cilvēkiem. Meksikā tā uzrunā gan draugus, gan nepazīstamus cilvēkus. Darbības vārds ir 3. personā: ustedes son, ustedes tienen.",
-   "Pirms darbības vārda: les nozīmē jums (Les traigo un regalo), los vai las nozīmē jūs (Los espero — es jūs gaidu). Ja tikai sievietes — las.",
-   "Pēc prievārda paliek ustedes: con ustedes, para ustedes."
+   "Galvenā doma: ustedes ir „jūs” vairākiem cilvēkiem. Meksikā tā uzrunā gan draugus, gan nepazīstamus cilvēkus; darbības vārds ir 3. personā: ustedes hablan.",
+   "Pēc prievārda paliek ustedes: con ustedes, para ustedes.",
+   "Pirms darbības vārda: les nozīmē „jums” (Les traigo un regalo), los vai las — „jūs” (Los espero)."
   ],
   "tip": [
-   "Ustedes darbības vārda forma ir tāda pati kā ellos: hablan, comen, viven.",
-   "Kam? — les: Les doy el libro. Ko? — los, las: Los veo."
+   "Ustedes darbības vārda galotne: -an, -en: hablan, comen, viven.",
+   "Les stāv pirms darbības vārda: Les traigo algo."
   ],
   "important": [
-   "Meksikā vosotros un os nelieto; tos dzird Spānijā.",
-   "Ustedes bieži izlaiž: ¿Vienen? = ¿Ustedes vienen?"
+   "Kā priekšmetu ustedes bieži izlaiž: ¿Vienen? = ¿Ustedes vienen?",
+   "Pēc prievārda nesaki les: para ustedes, nevis para les."
   ],
   "comparison": {
    "0": {
     "word": "usted",
-    "meaning": "Jūs (vienam, pieklājīgi)",
+    "meaning": "Jūs (pieklājīgi)",
     "example": "¿Usted es el médico? – Vai Jūs esat ārsts?"
    }
   }
  },
+ "a1:172": {
+  "explanation": [
+   "Galvenā doma: spāniski „braukt” parasti saka ar ir (iet, doties) + en + transportlīdzeklis: ir en coche, ir en tren, ir en bici. Kājām — ir a pie.",
+   "Vadīt mašīnu ir manejar (Meksikā): ¿Sabes manejar? Uz kurieni brauc, norāda ar a: Voy a Madrid en tren.",
+   "Regulārs darbības vārds: manejo, manejé, manejaron."
+  ],
+  "tip": [
+   "Ar ko? — en: en coche, en avión; bet a pie, a caballo.",
+   "Meksikā bieži saka tomar el tren / el autobús."
+  ],
+  "important": [
+   "Nesaki ir con el coche; pareizi: ir en coche.",
+   "„Braukt” nav viena darbības vārda — ir en … vai manejar atkarībā no nozīmes."
+  ]
+ },
+ "a1:187": {
+  "explanation": [
+   "Galvenā doma: encontrar nozīmē atrast: No encuentro las llaves. Uzskatīt, domāt par kaut ko ir considerar vai biežāk sarunā me parece: Me parece interesante.",
+   "Encontrar mainās o → ue: encuentro, encuentras, encuentra, encuentran; bet encontramos. Indefinido encontré; subjuntivo que encuentre.",
+   "Encontrarse con nozīmē nejauši satikt: Me encontré con Luis."
+  ]
+ },
+ "a1:192": {
+  "explanation": [
+   "Galvenā doma: volar nozīmē lidot — putns, lidmašīna vai cilvēks ar lidmašīnu.",
+   "Tagadnē o → ue: vuelo, vuelas, vuela, vuelan; bet volamos. Subjuntivo que vuele. Citi laiki regulāri: volé, volaba, volaré.",
+   "El vuelo ir lidojums, reiss: El vuelo sale a las ocho."
+  ]
+ },
  "a1:218": {
   "explanation": [
-   "Galvenā doma: el futbol ir futbols. Meksikā to raksta bez akcenta zīmes un uzsver beigas: futbol.",
-   "Spēlēt futbolu — jugar futbol; dzird arī jugar al futbol.",
+   "Galvenā doma: el futbol ir futbols. Meksikā to raksta bez akcenta zīmes: futbol.",
+   "Meksikā saka jugar futbol, Spānijā — jugar al fútbol.",
    "Futbolists ir el futbolista / la futbolista; futbola laukums — la cancha de futbol."
   ],
   "tip": [
    "Sporta spēles: jugar futbol, jugar tenis.",
-   "Laukums Meksikā — la cancha."
+   "Meksikā saka la cancha, Spānijā — el campo."
   ],
   "important": [
-   "Spānijā raksta fútbol, Meksikā — futbol.",
+   "Meksikā saka el futbol, Spānijā — el fútbol.",
    "Spēle (mačs) ir el partido, nevis el juego."
+  ]
+ },
+ "a1:225": {
+  "explanation": [
+   "Galvenā doma: gustar nozīmē patikt, un teikums veidojas tāpat kā latviski: tas, kas patīk, ir teikuma priekšmets, bet cilvēks ir datīvā: me gusta — man patīk.",
+   "Darbības vārds saskaņojas ar to, kas patīk: me gusta el libro, me gustan los libros. Ar darbības vārdu — vienskaitlis: me gusta leer.",
+   "Personas: me, te, le, nos, les gusta. Uzsvaram vai skaidrībai pievieno a: A mí me gusta, A Ana le gusta.",
+   "Ja patīk tas, ko dara cits cilvēks, seko que + subjuntivo: Me gusta que vengas."
+  ]
+ },
+ "a1:254": {
+  "explanation": [
+   "Galvenā doma: verde nozīmē zaļš. Ar ser tā ir krāsa: La hierba es verde. Ar estar — negatavs (auglis) vai nesagatavojies (cilvēks): El jitomate está verde.",
+   "Verde dzimtē nemainās: un coche verde, una camisa verde; daudzskaitlī verdes.",
+   "Sarunā estar verde en algo nozīmē būt vājam, nesagatavotam: Estoy verde en matemáticas."
   ],
-  "comparison": {}
+  "important": [
+   "El jitomate está verde nozīmē „tomāts vēl nav gatavs”, ne tikai „ir zaļš”.",
+   "Krāsas beidzas ar -e vai līdzskani nemainās dzimtē: verde, azul, gris."
+  ]
+ },
+ "a1:261": {
+  "explanation": [
+   "Galvenā doma: tener nozīmē „man ir”: Tengo un perro (man ir suns). Latviski saka „man ir”, spāniski — „es turu”.",
+   "Ļoti neregulārs: tengo, tienes, tiene, tenemos, tienen; indefinido tuve, tuvo; futuro tendré; participio tenido; subjuntivo que tenga; pavēle ten.",
+   "Ar tener izsaka vecumu un sajūtas: tengo veinte años, tengo hambre, tengo frío. Tener que + infinitīvs — vajadzēt: Tengo que trabajar."
+  ]
+ },
+ "a1:274": {
+  "explanation": [
+   "Galvenā doma: casarse nozīmē precēties. Ar ko — con: Se casa con Ana.",
+   "Formas regulāras: me caso, te casas, se casa, nos casamos, se casan.",
+   "Precējies — estar casado / casada: Estoy casada."
+  ]
  },
  "a1:292": {
   "explanation": [
-   "Galvenā doma: ustedes ir „jūs”, kad uzrunā vairākus cilvēkus. Meksikā to saka gan draugiem un ģimenei, gan pieklājīgi svešiem cilvēkiem.",
-   "Darbības vārds ir 3. personas daudzskaitlī: hablan, comen, viven; son, están, tienen. Pavēle: hablen, coman, vengan.",
-   "Viens cilvēks: draugam — tú, pieklājīgi — usted."
+   "Galvenā doma: ustedes ir „jūs” vairākiem cilvēkiem. Meksikā tā uzrunā gan draugus, gan nepazīstamus cilvēkus; darbības vārds ir 3. personā: ustedes hablan.",
+   "Darbības vārda galotnes: hablan (-an), comen (-en), viven (-en); son, están, tienen. Pavēle: hablen, coman, vengan.",
+   "Pieklājīgais „Jūs” vairākiem ir ustedes ar 3. personas formu: ¿Ustedes son de aquí? Meksikā ustedes lieto arī draugiem."
   ],
   "tip": [
-   "Vairākiem cilvēkiem vienmēr der ustedes.",
+   "Meksikā ustedes saka arī draugiem.",
    "Ustedes bieži izlaiž: ¿Vienen? — Jūs nāksiet?"
   ],
   "important": [
-   "Ustedes hablan, nevis ustedes habláis.",
-   "Vosotros lieto Spānijā; Meksikā tā nerunā."
+   "Ar ustedes darbības vārds ir 3. personā: ustedes hablan, nevis ustedes habláis.",
+   "Meksikā saka ustedes, Spānijā — vosotros."
   ],
   "comparison": {
    "0": {
     "word": "usted",
-    "meaning": "Jūs (vienam, pieklājīgi)",
-    "example": "¿Usted habla inglés? – Vai Jūs runājat angliski?"
+    "meaning": "Jūs (pieklājīgi)",
+    "example": "¿Usted es el médico? – Vai Jūs esat ārsts?"
    }
   }
+ },
+ "a1:311": {
+  "explanation": [
+   "Galvenā doma: saber nozīmē zināt (faktu, informāciju) un prast (+ infinitīvs): Sé su nombre. Sé nadar. Pazīt cilvēku vai vietu ir conocer.",
+   "Formas: sé (ar zīmi), sabes, sabe, sabemos, saben; indefinido supe, supo; futuro sabré; subjuntivo que sepa.",
+   "Saber a nozīmē garšot pēc: Sabe a limón."
+  ]
+ },
+ "a1:349": {
+  "explanation": [
+   "Galvenā doma: la tienda nozīmē veikals (parasti neliels): una tienda de ropa (apģērbu veikals).",
+   "Lielveikals ir el supermercado, tirdzniecības centrs — el centro comercial. Iepirkties — ir de compras.",
+   "La casa de campaña nozīmē telts."
+  ]
+ },
+ "a1:351": {
+  "tip": [
+   "Valsts kartē — país; augsne — tierra; lauki — campo.",
+   "Uz grīdas nokrita — se cayó al piso."
+  ]
+ },
+ "a1:363": {
+  "explanation": [
+   "Galvenā doma: poner nozīmē nolikt, ielikt: Pongo el libro en la mesa. Spāniski nav atšķirības, vai lieta tiek nolikta guļus vai stāvus — vienmēr poner.",
+   "Formas: pongo, pones, pone, ponemos, ponen; indefinido puse, puso; futuro pondré; participio puesto; subjuntivo que ponga; pavēle pon.",
+   "Izteicieni: poner la mesa (klāt galdu), poner la tele (ieslēgt televizoru); ponerse — uzvilkt."
+  ]
+ },
+ "a1:369": {
+  "explanation": [
+   "Galvenā doma: leer nozīmē lasīt. Tagadne regulāra: leo, lees, lee, leemos, leen.",
+   "Kur starp patskaņiem būtu i, raksta y: indefinido leyó, leyeron; gerundio leyendo. Participio leído (ar zīmi).",
+   "Lasīt skaļi — leer en voz alta."
+  ]
  },
  "a1:377": {
   "explanation": [
@@ -84,131 +246,351 @@
   "tip": [
    "Konkrēta lieta kaut kur — está; kaut kas (nenoteikts) — hay.",
    "Guļus — acostado; miegā — dormido."
-  ],
-  "important": [
-   "Par lietām spāniski nesaka „guļ” — saka está: El libro está en la mesa.",
-   "El libro está en la mesa, bet Hay un libro en la mesa."
-  ],
-  "comparison": {}
+  ]
  },
- "a1:411": {
+ "a1:386": {
   "explanation": [
-   "Galvenā doma: la comida Meksikā nozīmē pusdienas, dienas galveno maltīti: La comida es a las dos. Pusdienot — comer.",
-   "Tas pats vārds nozīmē arī ēdienu vispār: la comida mexicana.",
-   "Dienas maltītes: el desayuno (brokastis), la comida (pusdienas, parasti starp vieniem un četriem), la cena (vakariņas)."
-  ],
-  "tip": [
-   "Comer = pusdienot, la comida = pusdienas.",
-   "Comer ir regulārs: como, comes, come."
-  ],
-  "important": [
-   "Comer nozīmē gan „ēst”, gan „pusdienot” — ¿Ya comiste? bieži nozīmē „vai jau paēdi pusdienas?”.",
-   "Vārdu el almuerzo Meksikā saprot dažādi: kā vēlas brokastis vai kā pusdienas. Drošāk saki la comida."
+   "Galvenā doma: hacer nozīmē darīt vai taisīt: ¿Qué haces? Hago la cena.",
+   "Formas: hago, haces, hace, hacemos, hacen; indefinido hice, hizo, hicieron; futuro haré; participio hecho; subjuntivo que haga; pavēle haz.",
+   "Ar hace izsaka laikapstākļus (Hace frío, Hace sol) un laiku pagātnē: hace dos años (pirms diviem gadiem)."
+  ]
+ },
+ "a1:410": {
+  "explanation": [
+   "Galvenā doma: el mediodía nozīmē pusdienlaiks, ap pulksten 12. Tas ir vīriešu dzimtē, jo veidots no el día, lai gan beidzas ar -a.",
+   "A mediodía — pusdienlaikā: Comemos a mediodía.",
+   "Meksikā pusdienas parasti ēd vēlu — ap 14–15; vārds mediodía bieži aptver laiku līdz apmēram 15."
   ],
   "comparison": {
-   "0": {
-    "word": "el almuerzo",
-    "meaning": "vēlas brokastis; pusdienas",
-    "example": "El almuerzo es a las once. – Vēlās brokastis ir vienpadsmitos."
+   "2": {
+    "meaning": "pusdienas (Meksikā)"
    }
   }
  },
+ "a1:411": {
+  "explanation": [
+   "Galvenā doma: la comida Meksikā nozīmē pusdienas, dienas galveno maltīti. Pusdienot — comer.",
+   "Vārdu el almuerzo Meksikā saprot dažādi: kā vēlas brokastis vai kā pusdienas. Drošāk saki la comida.",
+   "Dienas maltītes Meksikā: el desayuno (brokastis), la comida (pusdienas, ap 14), la cena (vakariņas, ap 21)."
+  ],
+  "tip": [
+   "Meksikā: comer = pusdienot, la comida = pusdienas.",
+   "Almorzar: yo almuerzo (o → ue)."
+  ],
+  "important": [
+   "Comer nozīmē gan „ēst”, gan „pusdienot” — ¿Ya comiste? bieži nozīmē „vai esi paēdis pusdienas?”.",
+   "Meksikā pusdienas ir vēlu — pulksten 12 vēl nav pusdienu laiks."
+  ],
+  "comparison": {
+   "0": {
+    "word": "comer",
+    "meaning": "ēst",
+    "example": "Como poca carne. – Es ēdu maz gaļas."
+   }
+  }
+ },
+ "a1:413": {
+  "explanation": [
+   "Galvenā doma: querer nozīmē gribēt (Quiero un café) un mīlēt cilvēku (Te quiero). Pieklājīgi „es gribētu” — quisiera vai me gustaría.",
+   "Tagadnē e → ie: quiero, quieres, quiere, quieren; bet queremos. Indefinido quise, quiso; futuro querré; subjuntivo que quiera.",
+   "Ja grib, lai cits kaut ko dara, seko que + subjuntivo: Quiero que vengas."
+  ]
+ },
+ "a1:417": {
+  "explanation": [
+   "Galvenā doma: mañana bez artikula nozīmē rīt: Mañana voy a Madrid. Ar artikulu la mañana — rīts (dienas daļa): en la mañana.",
+   "Rīt no rīta — mañana en la mañana; parīt — pasado mañana.",
+   "Sveiciens līdz pusdienlaikam: buenos días (nevis buenas mañanas)."
+  ],
+  "tip": [
+   "mañana — rīt; la mañana — rīts.",
+   "Rīt no rīta — mañana en la mañana (divas reizes!)."
+  ]
+ },
  "a1:419": {
   "explanation": [
-   "Galvenā doma: en la mañana nozīmē no rīta, priekšpusdienā. Tāpat saka en la tarde un en la noche.",
+   "Galvenā doma: en la mañana nozīmē no rīta, priekšpusdienā. Diennakts daļa — ar en: en la mañana, en la tarde, en la noche.",
    "Precīzs laiks — a las … de la mañana: a las ocho de la mañana.",
    "Šorīt — esta mañana (bez en)."
   ],
   "tip": [
-   "Diennakts daļa — en la …; pulkstenis — a las … de la ….",
+   "Diennakts daļa — en; pulkstenis — a las … de la ….",
    "Šorīt — esta mañana."
   ],
   "important": [
-   "Spānijā saka por la mañana; arī Meksikā to saprot.",
+   "Meksikā saka en la mañana, Spānijā — por la mañana.",
    "Ar pulksteņa laiku — de, nevis en: a las diez de la mañana."
+  ]
+ },
+ "a1:433": {
+  "explanation": [
+   "Galvenā doma: por supuesto nozīmē protams — stingrs, pieklājīgs apstiprinājums: —¿Puedo pasar? —Por supuesto.",
+   "Sarunā vēl biežāk saka claro vai claro que sí.",
+   "„Dabisks” (nemākslīgs) ir natural: jugo natural (svaigi spiesta sula)."
   ],
-  "comparison": {}
+  "important": [
+   "Naturalmente arī nozīmē „protams”, bet to saka retāk.",
+   "Jugo natural nozīmē svaigu sulu, nevis „sulu no dabas”."
+  ]
  },
  "a1:435": {
   "explanation": [
-   "Galvenā doma: paņemt Meksikā ir tomar vai agarrar. Tomar der gandrīz vienmēr: Toma las llaves. Arī ar transportu: tomar el autobús.",
-   "Agarrar nozīmē paņemt vai satvert ar roku: Agarra la cuerda. Abi ir regulāri: tomo, tomas, toma; agarro, agarras, agarra.",
-   "Tomar nozīmē arī dzert: ¿Tomamos un café? Pacelt telefonu — contestar el teléfono."
+   "Galvenā doma: tomar nozīmē paņemt, ņemt: Toma las llaves. Meksikā tas ir ļoti bieži lietots, arī ar transportu: tomar el autobús.",
+   "Regulārs darbības vārds: tomo, tomas, toma; agarro, agarras, agarra.",
+   "Meksikā daudzviet coger ir rupjš vārds; tur saka tomar vai agarrar. Spānijā tas ir neitrāls."
   ],
   "tip": [
-   "Transports un dzērieni — tomar; satvert ar roku — agarrar.",
-   "Dodot kaut ko, saka: Toma (Še, ņem)."
+   "Meksikā: tomar el camión, agarrar la cuerda.",
+   "Meksikā saka contestar el teléfono, Spānijā — coger el teléfono."
   ],
   "important": [
-   "Vārdu coger Meksikā nelieto: tur tas ir rupjš vārds par seksu.",
-   "Spānijā coger ir parasts vārds „ņemt”, tāpēc tur to dzirdēsi bieži."
+   "Meksikā saka tomar el autobús, Spānijā — coger el autobús.",
+   "Ārpus Spānijas labāk lieto tomar."
   ],
   "comparison": {
    "0": {
     "word": "llevarse",
-    "meaning": "paņemt līdzi",
-    "example": "Llévate el paraguas. – Paņem līdzi lietussargu."
+    "meaning": "paņemt sev, aiznest",
+    "example": "Se llevó mi libro. – Viņš aiznesa manu grāmatu."
    }
   }
+ },
+ "a1:456": {
+  "tip": [
+   "Café negro — melna kafija bez piena.",
+   "Viens pats — solo / sola (mainās pēc dzimtes)."
+  ]
+ },
+ "a1:471": {
+  "important": [
+   "Nesaki La chamarra me sirve, ja domā „piestāv”; pareizi: me queda bien.",
+   "Servir nozīmē arī pasniegt ēdienu: ¿Te sirvo más sopa?"
+  ]
+ },
+ "a1:482": {
+  "explanation": [
+   "Galvenā doma: probar nozīmē pamēģināt, nogaršot: ¿Quieres probar la tarta? Probarse — uzlaikot apģērbu: Me pruebo el vestido.",
+   "Tagadnē o → ue: pruebo, pruebas, prueba, prueban; bet probamos. Indefinido probé; subjuntivo que pruebe.",
+   "Mēģināt kaut ko izdarīt — intentar: Intento dormir."
+  ]
  },
  "a1:485": {
   "explanation": [
    "Galvenā doma: el suéter nozīmē džemperis, svīteris.",
-   "Daudzskaitlis ir suéteres. Akcenta zīme paliek: suéter, suéteres.",
+   "Daudzskaitlis: suéter → suéteres.",
    "Vārds ir vīriešu dzimtē: un suéter rojo."
   ],
   "tip": [
-   "Vārdiem ar -r beigās daudzskaitlī pieliek -es: suéter → suéteres, doctor → doctores.",
-   "Spānijā to pašu sauc par jersey."
+   "Daudzskaitlis: suéter → suéteres, doctor → doctores.",
+   "Spānijā — jersey; Meksikā bieži suéter."
   ],
   "important": [
-   "Neaizmirsti akcenta zīmi uz é: suéter.",
-   "Vīriešu dzimte: un suéter, nevis una suéter."
+   "Neaizmirsti akcenta zīmi: suéter.",
+   "Meksikā saka el suéter, Spānijā — el jersey."
+  ]
+ },
+ "a1:496": {
+  "explanation": [
+   "Galvenā doma: el arroz nozīmē rīsi. Spāniski tas ir vienskaitlī, latviski — daudzskaitlī.",
+   "Daudzskaitlis arroces nozīmē rīsu ēdienus vai šķirnes (z → c pirms e).",
+   "Meksikā ir daudz rīsu ēdienu: el arroz rojo, el arroz a la tumbada, el arroz con leche (rīsu pudiņš)."
   ],
-  "comparison": {}
+  "important": [
+   "Nesaki los arroces están buenos, ja domā rīsus uz šķīvja; pareizi: el arroz está bueno.",
+   "Meksikā saka las papas, Spānijā — las patatas."
+  ]
+ },
+ "a1:513": {
+  "tip": [
+   "Kvalitāte — ser malo; slims vai sabojājies — estar enfermo.",
+   "Pirms lietvārda: mal día, mal tiempo."
+  ],
+  "important": [
+   "Es malo par cilvēku nozīmē „viņš ir ļauns / slikts”, bet está enfermo — „viņš ir slims”.",
+   "Jūtos slikti — me siento mal, nevis me siento malo."
+  ]
+ },
+ "a1:531": {
+  "explanation": [
+   "Galvenā doma: nadar nozīmē peldēt — kustēties ūdenī, arī kā sports: Nado en la alberca.",
+   "Atpūsties ūdenī, peldēties — bañarse: Nos bañamos en el mar. Peldēšana kā sporta veids — la natación.",
+   "Darbības vārds ir regulārs: nado, nadé, nadaba."
+  ]
+ },
+ "a1:542": {
+  "explanation": [
+   "Galvenā doma: latviešu „būt” spāniski ir divi darbības vārdi. Ser — kas kaut kas ir: identitāte, izcelsme, profesija, īpašība (Soy Ana, Soy de Riga, Es médico). Estar — kur kaut kas atrodas un kādā stāvoklī tas ir (Estoy en casa, Estoy cansado).",
+   "Abi neregulāri. Ser: soy, eres, es, somos, son; fui; era. Estar: estoy, estás, está, estamos, están; estuve.",
+   "Dažiem īpašības vārdiem nozīme mainās: ser listo (gudrs) — estar listo (gatavs), ser aburrido (garlaicīgs) — estar aburrido (garlaikoties)."
+  ]
+ },
+ "a1:547": {
+  "explanation": [
+   "Galvenā doma: se ir atgriezeniskais vietniekvārds 3. personai (viņš, viņa, Jūs, viņi): Se lava (viņš mazgājas). Citām personām: me, te, nos.",
+   "Se stāv pirms darbības vārda: Se levanta temprano. Ar infinitīvu un pavēli — beigās: levantarse, levántate.",
+   "Se izsaka arī vispārīgu darbību: Aquí se habla español (šeit runā spāniski), ¿Cómo se dice? (kā saka?)."
+  ],
+  "tip": [
+   "me lavo, te lavas, se lava, nos lavamos, se lavan.",
+   "Se + 3. persona = „šeit runā / saka / drīkst”."
+  ]
+ },
+ "a1:550": {
+  "explanation": [
+   "Galvenā doma: usted ir pieklājīgais „Jūs” vienai personai. Darbības vārds ir 3. personā (kā „viņš”): ¿Usted habla inglés? Vairākiem — ustedes: ¿Ustedes son de aquí?",
+   "Piederība — su (Jūsu): ¿Es su coche? Papildinātāji — le / lo / la: Le llamo mañana.",
+   "Rakstā saīsina Ud. / Uds. Meksikā usted saka vecākiem cilvēkiem, svešiniekiem un darbā; ar draugiem lieto tú."
+  ],
+  "comparison": {
+   "1": {
+    "meaning": "jūs (vairākiem)"
+   }
+  }
+ },
+ "a1:572": {
+  "explanation": [
+   "Galvenā doma: jugar nozīmē spēlēt (spēli, sportu) vai rotaļāties: Los niños juegan en el parque. Spēli vai sportu pievieno ar a: jugar al fútbol, jugar a las cartas.",
+   "Tagadnē u → ue: juego, juegas, juega, juegan; bet jugamos. Pirms e — gu: indefinido jugué; subjuntivo que juegue.",
+   "Mūzikas instrumentu spēlē ar tocar: tocar el piano."
+  ]
  },
  "a1:576": {
   "explanation": [
-   "Galvenā doma: stāvēt kājās Meksikā saka estar parado: Estoy parado todo el día. Piecelties kājās — pararse.",
-   "Parado saskaņo ar dzimti un skaitli: está parada, están parados. Formālāk saka estar de pie.",
-   "Par lietām „stāvēt” (atrasties) saka vienkārši estar: El coche está en la calle. Kājām (iet) — a pie."
+   "Galvenā doma: cilvēks, kas stāv kājās, — estar parado: Estoy parado todo el día. Piecelties kājās — pararse.",
+   "Par lietām „stāvēt” (atrasties) saka vienkārši estar: El coche está en la calle.",
+   "Kājām (iet) — a pie: Voy a pie."
   ],
   "tip": [
    "Cilvēks — estar parado; lieta — estar.",
    "Pretstats: estar sentado — estar parado."
   ],
   "important": [
-   "Pararse Meksikā bieži nozīmē piecelties, bet var nozīmēt arī apstāties; to saproti no teikuma.",
+   "Nesaki El libro está parado, ja domā tikai „atrodas”; pietiek ar está.",
    "Parado — stāvus; a pie — kājām (ejot)."
+  ]
+ },
+ "a1:594": {
+  "explanation": [
+   "Galvenā doma: runāt pa telefonu — hablar por teléfono. Por norāda ceļu vai līdzekli: por teléfono, por correo, por internet.",
+   "Piezvanīt kādam — llamar (a alguien): Te llamo mañana.",
+   "Atbildot uz zvanu Meksikā saka ¿Bueno?"
+  ]
+ },
+ "a1:620": {
+  "explanation": [
+   "Galvenā doma: perder nozīmē pazaudēt (He perdido las llaves), zaudēt (spēlē) un nokavēt (transportu): perder el tren.",
+   "Tagadnē e → ie: pierdo, pierdes, pierde, pierden; bet perdemos. Subjuntivo que pierda. Citi laiki regulāri: perdí, perdido.",
+   "Perderse — apmaldīties: Me he perdido."
+  ]
+ },
+ "a1:621": {
+  "explanation": [
+   "Galvenā doma: entender nozīmē saprast: No entiendo (nesaprotu). Tuvs sinonīms — comprender (regulārs).",
+   "Tagadnē e → ie: entiendo, entiendes, entiende, entienden; bet entendemos. Subjuntivo que entienda. Citi laiki regulāri: entendí, entendido.",
+   "Entender de nozīmē saprast kaut ko no (jomas): Entiende de coches."
+  ]
+ },
+ "a1:652": {
+  "important": [
+   "Meksikā saka ¿Qué libro?, ¿Cuál libro?, Spānijā — ¿Qué libro?.",
+   "Daudzskaitlī: cuáles, ar zīmi."
+  ]
+ },
+ "a1:671": {
+  "explanation": [
+   "Galvenā doma: el tren nozīmē vilciens. Daudzskaitlī los trenes.",
+   "Braukt ar vilcienu — ir en tren; iekāpt — subir al tren; izkāpt — bajar del tren.",
+   "Stacija — la estación; perons — el andén."
+  ]
+ },
+ "a1:673": {
+  "explanation": [
+   "Galvenā doma: cerrar nozīmē aizvērt vai slēgt: Cierra la puerta. La tienda cierra a las ocho.",
+   "Tagadnē e → ie: cierro, cierras, cierra, cierran; bet cerramos. Subjuntivo que cierre; pavēle cierra.",
+   "Aizvērts, slēgts — cerrado: El museo está cerrado. Aizslēgt ar atslēgu — cerrar con llave."
+  ]
+ },
+ "a1:687": {
+  "explanation": [
+   "Galvenā doma: skatīties televizoru — ver la televisión, sarunā ver la tele.",
+   "Ver ir neregulārs: veo, ves, ve; vi, vio; visto.",
+   "Kas rāda televīzijā? — ¿Qué pasan en la tele? / ¿Qué dan en la tele? (Meksikā)."
   ],
-  "comparison": {}
+  "important": [
+   "Meksikā saka ver la tele, nevis mirar la tele.",
+   "Ver bez la nav dabiski: ver la televisión."
+  ]
+ },
+ "a1:689": {
+  "explanation": [
+   "Galvenā doma: el apetito nozīmē apetīte: No tengo apetito (man nav apetītes).",
+   "Labu apetīti! spāniski — ¡Provecho! vai ¡Buen provecho! Atbild: Gracias, igualmente.",
+   "Izsalkums — el hambre: Tengo hambre."
+  ],
+  "tip": [
+   "Pie galda: ¡Buen provecho!",
+   "Izsalcis — tener hambre."
+  ],
+  "important": [
+   "Nesaki ¡Buen apetito! — Meksikā saka ¡Buen provecho!",
+   "El hambre ir sieviešu dzimtē, bet ar el: mucha hambre."
+  ]
+ },
+ "a1:690": {
+  "explanation": [
+   "Galvenā doma: comer nozīmē ēst. Meksikā tas nozīmē arī pusdienot: ¿A qué hora comen? (Cikos jūs pusdienojat?).",
+   "Darbības vārds ir regulārs: como, comes, come; comí; comido.",
+   "Comerse — apēst visu: Se ha comido toda la tarta."
+  ],
+  "tip": [
+   "Meksikā: desayunar — comer — cenar.",
+   "Apēst visu — comerse."
+  ],
+  "important": [
+   "Meksikā comer bieži nozīmē „pusdienot”, nevis vienkārši „ēst”.",
+   "Ēdienreizei ir savs darbības vārds: cenar, nevis comer la cena."
+  ]
+ },
+ "a1:691": {
+  "explanation": [
+   "Galvenā doma: la comida nozīmē ēdiens, maltīte un Meksikā arī pusdienas: La comida está lista. El alimento — pārtikas produkts (bieži daudzskaitlī): alimentos frescos.",
+   "Comida rápida — ātrā ēdināšana; comida casera — mājas ēdiens.",
+   "El alimento skan oficiālāk un zinātniskāk; ikdienā gandrīz vienmēr saka comida."
+  ]
  },
  "a1:726": {
   "explanation": [
-   "Galvenā doma: bañarse Meksikā ikdienā nozīmē nomazgāties, parasti dušā. Tas ir atgriezenisks darbības vārds: me baño, te bañas, se baña.",
-   "Bez se — bañar a alguien — nomazgāt kādu citu (piem., bērnu). Duša — la regadera.",
-   "Bañarse nozīmē arī peldēties: bañarse en el mar."
+   "Galvenā doma: bañarse nozīmē iet dušā, nomazgāties dušā. Tas ir atgriezenisks darbības vārds: me baño, te bañas, se baña.",
+   "Bez se — bañar a alguien — nomazgāt dušā kādu citu (piem., bērnu). Lietvārds: la regadera — duša.",
+   "Sarunā bieži saka arī darse un baño: Me doy un baño rápido."
   ],
   "tip": [
    "Ikdienas rutīnas darbības vārdi bieži ir ar se: levantarse, bañarse, vestirse.",
-   "Ducharse Meksikā saprot, bet biežāk saka bañarse."
+   "Darse un baño = bañarse."
   ],
   "important": [
-   "Par sevi vajag se: Me baño en la mañana, nevis Baño en la mañana.",
-   "Pie infinitīva me pievieno beigās: Voy a bañarme."
+   "Nesaki Yo baño en la mañana; pareizi: Me baño.",
+   "Pie infinitīva se pievieno beigās: Voy a bañarme."
   ],
   "comparison": {
    "0": {
     "word": "nadar",
-    "meaning": "peldēt",
-    "example": "Los niños nadan en la alberca. – Bērni peld baseinā."
+    "meaning": "peldēt (kā sports)",
+    "example": "Sé nadar muy bien. – Es protu ļoti labi peldēt."
    }
   }
+ },
+ "a1:749": {
+  "explanation": [
+   "Galvenā doma: conseguir nozīmē dabūt, iegūt, panākt — kaut ko sasniegt ar pūlēm: Conseguí boletos para el concierto.",
+   "Lokās kā seguir (e → i): consigo, consigues, consigue, conseguimos, conseguís, consiguen; indefinido consiguió, consiguieron; subjuntivo que consiga; gerundio consiguiendo.",
+   "Conseguir + infinitīvs — izdoties kaut ko izdarīt: Por fin conseguí dormir."
+  ]
  },
  "a2:5": {
   "explanation": [
    "Galvenā doma: entregar nozīmē nodot, iesniegt (darbu, dokumentu, atslēgas): Entreguen los exámenes. Regresar — atdot atpakaļ to, kas paņemts: Te regreso el libro.",
-   "Abi ir regulāri: regreso, regresas, regresa; entregar rakstībā g → gu pirms e: entregué, que entregue.",
+   "Regulārs darbības vārds: regreso, regresas, regresa; entrego, entregas, entrega; entregué.",
    "Regresar lieto arī veikalā, atdodot preci vai izdodot atlikumu: Me regresó diez pesos."
   ],
   "tip": [
@@ -216,31 +598,181 @@
    "Veikalā: Quiero regresar esto (Es gribu šo atdot atpakaļ)."
   ],
   "important": [
-   "Regresar nozīmē arī „atgriezties”: Regreso a casa a las cinco.",
-   "Formāli un Spānijā „atdot” ir devolver."
+   "Regresar nozīmē arī „atgriezties”: Regreso a las cinco.",
+   "Meksikā saka regresar, Spānijā — devolver."
+  ]
+ },
+ "a2:16": {
+  "explanation": [
+   "Galvenā doma: novietot, nolikt (kur) — colocar vai dejar: Coloca la maleta aquí. Izslēgt ierīci — apagar: Apaga la tele.",
+   "Rakstībā: colocar → coloqué, que coloque; apagar → apagué, que apague (c → qu, g → gu pirms e).",
+   "Mašīnu novietot — estacionar: ¿Dónde te estacionaste? Ūdeni vai gāzi atslēgt — cortar vai cerrar: cerrar el agua."
   ],
-  "comparison": {}
+  "tip": [
+   "Ieslēgt — encender, izslēgt — apagar.",
+   "Meksikā saka estacionar, Spānijā — aparcar."
+  ]
+ },
+ "a2:44": {
+  "tip": [
+   "Atbalstīt ideju — ser partidario de.",
+   "Dzīvojamā piekabe — la casa rodante."
+  ]
+ },
+ "a2:45": {
+  "explanation": [
+   "Galvenā doma: iekurt uguni, krāsni vai kamīnu spāniski ir encender el fuego, encender la chimenea. Apkuri ieslēgt — encender la calefacción vai poner la calefacción.",
+   "Encender lokās ar e → ie: enciendo, enciendes, enciende, encendemos, encienden; subjuntivo que encienda.",
+   "Pārnestā nozīmē (iekarsēt publiku) saka animar."
+  ],
+  "important": [
+   "Tagadnē ie: enciendo, nevis encendo.",
+   "Tikai nosotros forma paliek bez maiņas: encendemos."
+  ]
+ },
+ "a2:57": {
+  "explanation": [
+   "Galvenā doma: inscribir nozīmē pieteikt, pierakstīt (kursam, skolai, sacensībām): He inscrito a mi hijo en natación. Registrar — reģistrēt oficiāli (dzimšanu, uzņēmumu, lietotāju).",
+   "Pieteikties pašam — inscribirse en: Me he inscrito en un curso. Inscribir neregulārs ir tikai participio: inscrito (nevis inscribido).",
+   "Reģistrēties vēlētāju sarakstā Meksikā — inscribirse en el padrón electoral."
+  ],
+  "tip": [
+   "Sarunā Meksikā visbiežāk: inscribirse en algo.",
+   "Kur piesakies — en: inscribirse en un curso."
+  ]
+ },
+ "a2:63": {
+  "explanation": [
+   "Galvenā doma: prender nozīmē piespraust (ar adatu) un aizdedzināt: prender fuego a algo. Ar slimību aplipināt — contagiar: Me has contagiado el resfriado.",
+   "Abi ir regulāri. Aplipt pašam — contagiarse: Se contagió en el hospital. Lietvārds — el contagio; lipīgs — contagioso.",
+   "Spānijā ierīci ieslēdz ar encender; prender šajā nozīmē lieto Meksikā."
+  ],
+  "important": [
+   "Meksikā saka prender la luz, encender la luz, Spānijā — encender la luz.",
+   "Aplipt — contagiarse, ar se."
+  ]
+ },
+ "a2:65": {
+  "explanation": [
+   "Galvenā doma: encender nozīmē ieslēgt (ierīci, gaismu): Enciende el ordenador. Contratar — pieņemt darbā, nolīgt: Han contratado a dos camareros.",
+   "Encender lokās ar e → ie: enciendo, enciendes, enciende, encendemos, encienden; subjuntivo que encienda. Contratar ir regulārs.",
+   "Contratar lieto arī pakalpojumiem: contratar un seguro (noslēgt apdrošināšanu), contratar internet."
+  ]
+ },
+ "a2:107": {
+  "explanation": [
+   "Galvenā doma: partir nozīmē doties ceļā, aizbraukt (formālāk nekā salir): El tren parte a las nueve. Forzar — atlauzt ar spēku (durvis, slēdzeni), arī piespiest.",
+   "Partir ir regulārs. Forzar ir neregulārs: o → ue un z → c pirms e: fuerzo, fuerzas, fuerza, forzamos, fuerzan; indefinido forcé; subjuntivo que fuerce.",
+   "Partir nozīmē arī sadalīt, pārlauzt: partir el pan. A partir de — sākot no: a partir del lunes."
+  ]
+ },
+ "a2:113": {
+  "explanation": [
+   "Galvenā doma: instar nozīmē uzstājīgi aicināt, mudināt. Tas ir formāls vārds (ziņās, oficiālos tekstos): La ONU insta a los países a dialogar.",
+   "Konstrukcija: instar a alguien a + infinitīvs vai a que + subjuntivo: Instaron al alcalde a que renunciara. Darbības vārds ir regulārs.",
+   "Ikdienā tā vietā saka pedir, animar a vai invitar a."
+  ],
+  "important": [
+   "Nesaki instar que; pareizi: instar a que + subjuntivo.",
+   "Pagātnē — imperfecto de subjuntivo: Lo instaron a que renunciara."
+  ]
+ },
+ "a2:128": {
+  "explanation": [
+   "Galvenā doma: disolver nozīmē izšķīdināt (šķidrumā): Disuelve el azúcar en el agua. Izšķīst pašam — disolverse.",
+   "Lokās kā volver: disuelvo, disuelves, disuelve, disolvemos, disuelven; subjuntivo que disuelva; participio disuelto.",
+   "Pārnestā nozīmē — izformēt, likvidēt (organizāciju, sapulci, parlamentu): La policía disolvió la manifestación."
+  ]
+ },
+ "a2:140": {
+  "explanation": [
+   "Galvenā doma: posponer nozīmē atlikt uz vēlāku laiku: Hemos pospuesto la boda.",
+   "Lokās kā poner: pospongo, pospones, pospone; indefinido pospuse, pospuso; futuro pospondré; participio pospuesto; subjuntivo que posponga.",
+   "Ikdienā Meksikā bieži saka aplazar vai dejar para más tarde: Lo dejamos para mañana."
+  ]
+ },
+ "a2:148": {
+  "explanation": [
+   "Galvenā doma: recalentar nozīmē uzsildīt (jau gatavu ēdienu): Recalienta la sopa en el microondas.",
+   "Lokās ar e → ie: recaliento, recalientas, recalienta, recalentamos, recalientan; subjuntivo que recaliente.",
+   "Pirms sporta iesildīties — calentar: Antes de correr hay que calentar. Recalentarse — pārkarst (dzinējs, telefons)."
+  ]
+ },
+ "a2:157": {
+  "explanation": [
+   "Galvenā doma: desenterrar nozīmē izrakt no zemes (to, kas bija aprakts): El perro desenterró un hueso.",
+   "Lokās kā cerrar (e → ie): desentierro, desentierras, desentierra, desenterramos, desentierran; subjuntivo que desentierre.",
+   "Pretstats — enterrar (aprakt). Bedri izrakt — cavar: cavar un agujero. Pārnestā nozīmē — atkal celt gaismā: desenterrar el pasado."
+  ]
+ },
+ "a2:159": {
+  "explanation": [
+   "Galvenā doma: izkāpt (no autobusa, vilciena, mašīnas) — bajarse de: Me bajo del tren en Sevilla. Izstāties (no sacensībām, organizācijas) — retirarse de: Se retiró de la competición.",
+   "Abi ir ar se: me bajo, te bajas, se baja; me retiro, se retira. Retirarse nozīmē arī aiziet pensijā, bet Meksikā to biežāk saka ar jubilarse.",
+   "Pamest projektu vai komandu sarunā saka arī dejar vai abandonar: Dejó el equipo."
+  ],
+  "tip": [
+   "No transporta — bajarse de; no sacensībām — retirarse de.",
+   "Meksikā pensijā aiziet — jubilarse."
+  ]
+ },
+ "a2:162": {
+  "tip": [
+   "Ar se — viss līdz galam: me bebo el zumo.",
+   "Meksikā kafiju un citus dzērienus biežāk tomar: tomar un café."
+  ]
+ },
+ "a2:193": {
+  "explanation": [
+   "Galvenā doma: plakana lente (dāvanai, matiem) spāniski ir la cinta: una cinta roja. Aukla, šņore (apaviem, kapucei) — el cordón: el cordón de la capucha.",
+   "La cinta nozīmē arī līmlenti (la cinta adhesiva), mērlenti (la cinta métrica) un bagāžas lenti lidostā.",
+   "Vārdi ar -ón daudzskaitlī zaudē zīmi: cordón — cordones."
+  ],
+  "tip": [
+   "Plakans — cinta; apaļš un tievs — cordón; resns — cuerda.",
+   "Kurpju šņores — las agujetas."
+  ]
+ },
+ "a2:213": {
+  "explanation": [
+   "Galvenā doma: atender nozīmē apkalpot (klientus, viesus), pieņemt (pacientus), arī pievērst uzmanību: ¿Ya le atienden? (Vai jūs jau apkalpo?).",
+   "Lokās ar e → ie: atiendo, atiendes, atiende, atendemos, atienden; subjuntivo que atienda. Participio — atendido (atento ir īpašības vārds).",
+   "Atbildēt uz zvanu — atender el teléfono (Meksikā arī contestar el teléfono)."
+  ]
+ },
+ "a2:221": {
+  "explanation": [
+   "Galvenā doma: paturēt, saglabāt (lietu, darbu, formu) — conservar: Conservo todas sus cartas. Paturēt atmiņā, atcerēties — recordar: No recuerdo su nombre.",
+   "Recordar lokās ar o → ue: recuerdo, recuerdas, recuerda, recordamos, recuerdan; subjuntivo que recuerde. Conservar ir regulārs.",
+   "Paturēt sev (nedot atpakaļ) — quedarse con algo: Quédese con el cambio (Paturiet atlikumu)."
+  ]
+ },
+ "a2:223": {
+  "explanation": [
+   "Galvenā doma: morder nozīmē kost, iekost: El perro me mordió.",
+   "Lokās ar o → ue: muerdo, muerdes, muerde, mordemos, muerden; subjuntivo que muerda. Pārējās formas ir regulāras: mordió, mordido.",
+   "Morderse — iekost sev: Me mordí la lengua. Kukaiņi nekož ar morder, bet ar picar: Me picó un mosquito."
+  ]
  },
  "a2:255": {
   "explanation": [
-   "Galvenā doma: bumbieris (auglis) spāniski ir la pera, bet elektriskā spuldze Meksikā — el foco.",
+   "Galvenā doma: bumbieris (auglis) spāniski ir la pera, bet elektriskā spuldze — el foco. Spāniski tie ir divi dažādi vārdi.",
    "Bumbiere (koks) — el peral. Spuldzi nomainīt — cambiar el foco.",
-   "Spānijā spuldzi sauc la bombilla."
+   "Meksikā saka el foco, Spānijā — la bombilla."
   ],
   "tip": [
    "Auglis — pera; spuldze — foco.",
    "Spuldze izdeg — el foco se funde."
   ],
   "important": [
-   "Dzimte atšķiras: la pera, bet el foco.",
-   "Bombilla Meksikā nav parastais vārds par spuldzi; saki foco."
-  ],
-  "comparison": {}
+   "Dzimte atšķiras: la pera, el foco.",
+   "Daudzskaitlis: el foco → los focos."
+  ]
  },
  "a2:272": {
   "explanation": [
-   "Galvenā doma: grīda vai zeme zem kājām Meksikā parasti ir el piso: Se me cayó al piso. Augsne, zeme, kurā aug augi — la tierra: tierra fértil.",
-   "La Tierra ar lielo burtu ir planēta Zeme. El piso nozīmē arī stāvu: Vivo en el tercer piso.",
+   "Galvenā doma: grīda vai zeme zem kājām spāniski ir el piso: Se me cayó al piso. Augsne, zeme, kurā aug augi — la tierra: tierra fértil.",
+   "La Tierra ar lielo burtu ir planēta Zeme. El suelo nozīmē arī augsni zinātnē un zemi kā teritoriju: suelo urbano.",
    "Nokrist zemē — caerse al piso; uz grīdas — en el piso."
   ],
   "tip": [
@@ -248,14 +780,28 @@
    "Planētu raksta ar lielo burtu: la Tierra."
   ],
   "important": [
-   "Spānijā el piso nozīmē arī dzīvokli; Meksikā dzīvoklis ir el departamento.",
+   "Spānijā el piso nozīmē dzīvokli vai stāvu; grīda ir el suelo.",
    "Tierra ir sieviešu dzimtē (la tierra), piso — vīriešu (el piso)."
   ],
   "comparison": {
    "0": {
-    "word": "el suelo",
-    "meaning": "zeme, augsne; grīda",
-    "example": "El suelo aquí es muy fértil. – Augsne šeit ir ļoti auglīga."
+    "meaning": "stāvs"
+   }
+  }
+ },
+ "a2:276": {
+  "explanation": [
+   "Galvenā doma: aizņemties (saņemt uz laiku) spāniski ir pedir prestado: Le pedí prestado el coche a mi hermano. Aizdot (iedot uz laiku) — prestar: ¿Me prestas tu bici?",
+   "Prestar ir regulārs. Pedir lokās ar e → i: pido, pides; indefinido pidió.",
+   "Sarunā bieži jautā no otras puses: ¿Me prestas…? (Vai aizdosi…?)."
+  ],
+  "tip": [
+   "Es dodu — prestar; es saņemu — pedir prestado.",
+   "Ikdienā: ¿Me prestas…? — Vai aizdosi…?"
+  ],
+  "comparison": {
+   "0": {
+    "meaning": "aizdot"
    }
   }
  },
@@ -271,21 +817,21 @@
   ],
   "important": [
    "Ja domā „viņš dusmojas”, nesaki Es enojado; pareizi: Está enojado.",
-   "Spānijā „dusmīgs” ir enfadado."
+   "Dusmoties uz kādu — enojarse con alguien, nevis a alguien."
   ],
   "comparison": {
    "2": {
-    "word": "molesto",
-    "meaning": "aizkaitināts",
-    "example": "Está molesto por el ruido. – Viņu kaitina troksnis."
+    "word": "enfadado",
+    "meaning": "dusmīgs (Spānijā)",
+    "example": "Está enfadado. – Viņš ir dusmīgs."
    }
   }
  },
  "a2:331": {
   "explanation": [
-   "Galvenā doma: sega (gultai, dīvānam) Meksikā ir la cobija: Hace frío, trae otra cobija. Pildīta gultas sega — el edredón.",
+   "Galvenā doma: sega (gultai, dīvānam) spāniski ir la cobija: Hace frío, trae otra cobija. Pildīta gultas sega — el edredón.",
    "Griesti ir el techo, galdauts — el mantel.",
-   "Spānijā segu sauc la manta."
+   "Pamazināmā forma — la cobijita (sedziņa)."
   ],
   "tip": [
    "Sega — cobija; galdauts — mantel; griesti — techo.",
@@ -293,9 +839,68 @@
   ],
   "important": [
    "Cobija ir sieviešu dzimtē: la cobija.",
-   "El techo Meksikā nozīmē gan griestus, gan jumtu."
+   "Meksikā saka la cobija, Spānijā — la manta."
+  ]
+ },
+ "a2:387": {
+  "explanation": [
+   "Galvenā doma: invitar nozīmē uzaicināt. Uz ko — a + lietvārds vai infinitīvs: Te invito a mi cumpleaños. Te invito a cenar.",
+   "Meksikā invitar nozīmē arī uzcienāt, samaksāt par otru: Hoy invito yo (Šodien es maksāju).",
+   "Regulārs darbības vārds. Ielūgums — la invitación; viesis — el invitado, la invitada."
+  ]
+ },
+ "a2:391": {
+  "explanation": [
+   "Galvenā doma: ieslēgt ierīci vai gaismu spāniski ir encender: Enciende la computadora. Radio, mūziku vai televizoru bieži ieslēdz ar poner: Pon la tele.",
+   "Encender lokās ar e → ie: enciendo, enciendes, enciende, encendemos, encienden; subjuntivo que encienda.",
+   "Funkciju ieslēgt (telefonā, programmā) — activar: Activa el wifi; iespraust kontaktligzdā — enchufar. Pretstati: apagar, desactivar, desenchufar."
+  ]
+ },
+ "a2:392": {
+  "explanation": [
+   "Galvenā doma: verter nozīmē liet, ieliet (šķidrumu traukā): Vierte la leche en el cazo. Tas skan grāmatnieciski, receptēs; ikdienā dzērienu ielej ar echar vai servir: ¿Te echo más vino?",
+   "Lokās ar e → ie: vierto, viertes, vierte, vertemos, vierten; subjuntivo que vierta. Pārējās formas ir regulāras: vertió, vertido.",
+   "Izliet nejauši — derramar: He derramado el café."
+  ]
+ },
+ "a2:397": {
+  "explanation": [
+   "Galvenā doma: estar de acuerdo nozīmē piekrist, būt ar mieru: Estoy de acuerdo contigo. Vienmēr ar estar.",
+   "Ar ko — con alguien; ar ko (lietu) — con algo vai en algo: No estoy de acuerdo con la decisión. Viens pats ¡De acuerdo! nozīmē „Labi! Norunāts!”.",
+   "Sarunā Meksikā biežāk saka ¡Está bien! Vienoties — ponerse de acuerdo."
   ],
-  "comparison": {}
+  "tip": [
+   "Piekrist — estar de acuerdo con.",
+   "Meksikā ikdienā — ¡Está bien!"
+  ]
+ },
+ "a2:407": {
+  "explanation": [
+   "Galvenā doma: recomendar nozīmē ieteikt: Te recomiendo este restaurante.",
+   "Lokās ar e → ie: recomiendo, recomiendas, recomienda, recomendamos, recomiendan; subjuntivo que recomiende.",
+   "Ieteikt kādam kaut ko darīt — recomendar + infinitīvs vai que + subjuntivo: Te recomiendo que descanses. Ieteikums — la recomendación."
+  ]
+ },
+ "a2:420": {
+  "explanation": [
+   "Galvenā doma: recordar nozīmē gan atcerēties, gan atgādināt. Atgādināt kādam — recordar algo a alguien: Recuérdale la cita a tu padre.",
+   "Lokās ar o → ue: recuerdo, recuerdas, recuerda, recordamos, recuerdan; subjuntivo que recuerde. Atgādināt, lai kāds kaut ko izdara — recordar que + subjuntivo: Recuérdale que compre pan.",
+   "Atcerēties var arī ar acordarse de: ¿Te acuerdas de mí? Kaut kas man kaut ko atgādina — Me recuerda a…"
+  ]
+ },
+ "a2:431": {
+  "explanation": [
+   "Galvenā doma: calentar nozīmē sildīt, uzsildīt, sasildīt: Calienta la leche.",
+   "Lokās ar e → ie: caliento, calientas, calienta, calentamos, calientan; subjuntivo que caliente.",
+   "Sasildīties pašam — calentarse: Ven a calentarte junto al fuego. Sportā — iesildīties: Calentamos antes de correr."
+  ]
+ },
+ "a2:433": {
+  "explanation": [
+   "Galvenā doma: contar nozīmē stāstīt, pastāstīt: Cuéntame qué pasó. Tas nozīmē arī skaitīt: Cuenta hasta diez.",
+   "Lokās ar o → ue: cuento, cuentas, cuenta, contamos, cuentan; subjuntivo que cuente; pavēles izteiksme cuéntame.",
+   "Paļauties uz kādu — contar con alguien: Cuenta conmigo. Stāsts, pasaka — el cuento."
+  ]
  },
  "a2:444": {
   "explanation": [
@@ -304,63 +909,235 @@
    "Atvilktne — el cajón; plaukts — el estante."
   ],
   "tip": [
-   "Skolā — la materia; Spānijā biežāk la asignatura.",
+   "Skolā — la materia.",
    "Neizturēt priekšmetu — reprobar; nokārtot — aprobar."
   ],
   "important": [
-   "Reprobar ir neregulārs (o → ue): repruebo, repruebas, reprueba.",
+   "Meksikā saka la materia, Spānijā — la asignatura.",
    "Compartimento ir vīriešu dzimtē: el compartimento."
   ],
   "comparison": {
    "0": {
-    "word": "la clase",
-    "meaning": "stunda, nodarbība",
-    "example": "Hoy tengo tres clases. – Šodien man ir trīs stundas."
+    "word": "la asignatura",
+    "meaning": "priekšmets",
+    "example": "Las matemáticas son una asignatura difícil. – Matemātika ir grūts priekšmets."
    }
   }
  },
- "a2:763": {
+ "a2:456": {
   "explanation": [
-   "Galvenā doma: descomponerse nozīmē sabojāties, salūzt (ierīce, mašīna): Se descompuso la lavadora.",
-   "Formas kā darbības vārdam poner: se descompone, se descompuso, participio descompuesto. Bez se — descomponer algo (sabojāt kaut ko): Vas a descomponer la tele.",
-   "Ēdiens sabojājas — se echa a perder; sabojāt plānus — arruinar: La lluvia arruinó la fiesta."
+   "Galvenā doma: caer nozīmē krist: Caen hojas de los árboles. Cilvēks nokrīt — caerse: Me caí en la calle.",
+   "Neregulārs: caigo, caes, cae, caemos, caen; indefinido caí, cayó, cayeron; gerundio cayendo; participio caído; subjuntivo que caiga.",
+   "Par cilvēkiem: Me cae bien (Viņš man patīk), Me cae mal. Nejauši izkrist no rokām — se me cayó: Se me cayó el móvil."
+  ]
+ },
+ "a2:457": {
+  "explanation": [
+   "Galvenā doma: plegar nozīmē salocīt (papīru, galdu, krēslu): Pliega el mapa. Drēbes salocīt ikdienā — doblar: Dobla la ropa.",
+   "Lokās ar e → ie: pliego, pliegas, pliega, plegamos, pliegan; subjuntivo que pliegue; rakstībā g → gu pirms e: plegué.",
+   "Saliekams (krēsls, velosipēds) — plegable: una silla plegable."
+  ]
+ },
+ "a2:467": {
+  "tip": [
+   "Man trūkst… — Me falta(n)…, kā Me gusta(n).",
+   "Man tevis pietrūkst — Te extraño."
+  ],
+  "important": [
+   "Darbības vārds saskaņojas ar to, kā trūkst: Me faltan dos euros, nevis Me falta dos euros.",
+   "Ilgoties pēc kāda — te extraño vai me haces falta."
+  ]
+ },
+ "a2:508": {
+  "tip": [
+   "Turpināt darīt — seguir + gerundio: sigo leyendo.",
+   "Ceļa norādēs: Siga derecho — Brauciet taisni."
+  ]
+ },
+ "a2:539": {
+  "explanation": [
+   "Galvenā doma: guiar nozīmē vadīt, rādīt ceļu, būt par gidu: Un estudiante nos guio por el museo.",
+   "Tagadnē uzsvērtais í raksta ar zīmi: guío, guías, guía, guiamos, guían; subjuntivo que guíe. Indefinido bez zīmes: guie, guio (Ortografía 2010).",
+   "Vadīt uzņēmumu — dirigir; vadīt mašīnu — manejar. Gids — el guía, la guía; ceļvedis (grāmata) — la guía."
   ],
   "tip": [
-   "Ierīce — descomponerse; ēdiens — echarse a perder; plāni — arruinarse.",
+   "Rādīt ceļu — guiar; vadīt uzņēmumu — dirigir; vadīt auto — manejar.",
+   "El guía — gids; la guía — ceļvedis vai gide."
+  ]
+ },
+ "a2:579": {
+  "explanation": [
+   "Galvenā doma: recto nozīmē taisns (līnija, ceļš, mugura): una línea recta. Ceļa norādēs derecho — taisni uz priekšu: Siga derecho.",
+   "Formas: recto, recta, rectos, rectas. Taisns leņķis — el ángulo recto.",
+   "„Tieši tagad, pašlaik” spāniski ir ahora mismo vai estar + gerundio: Estoy comiendo. Pāra skaitlis — un número par."
+  ],
+  "tip": [
+   "Ceļa norādēs: derecho — taisni uz priekšu.",
+   "Pašlaik daru — estar + gerundio: Estoy leyendo."
+  ],
+  "important": [
+   "A la derecha nozīmē pa labi, bet derecho — taisni; nejauc!",
+   "Recto saskaņo ar lietvārdu: una calle recta."
+  ]
+ },
+ "a2:594": {
+  "explanation": [
+   "Galvenā doma: augus laistīt spāniski ir regar: Riega las plantas. Šķidrumu liet traukā — verter vai echar: Vierte el agua en el vaso.",
+   "Regar lokās ar e → ie: riego, riegas, riega, regamos, riegan; indefinido regué (g → gu); subjuntivo que riegue.",
+   "Lietus līst — llover: Llueve mucho. Ēdienu aplaistīt ar mērci arī ir regar."
+  ]
+ },
+ "a2:602": {
+  "explanation": [
+   "Galvenā doma: felicitar nozīmē apsveikt. Iemeslu pievieno ar por: Te felicito por tu ascenso.",
+   "Dzimšanas dienā apsveikt — felicitar a alguien por su cumpleaños vai vienkārši felicitar: Llamé a mi madre para felicitarla.",
+   "Apsveicu! — ¡Felicidades! vai ¡Te felicito! (par sasniegumu). Apsveikums — la felicitación."
+  ],
+  "tip": [
+   "Dzimšanas dienā — ¡Felicidades!; par sasniegumu — ¡Te felicito!",
+   "Apsveikt par ko — felicitar por."
+  ]
+ },
+ "a2:631": {
+  "explanation": [
+   "Galvenā doma: colgar nozīmē kārt, pakārt (Cuelga el abrigo aquí) un karāties (La lámpara cuelga del techo). Telefonā — nolikt klausuli: No cuelgues.",
+   "Lokās ar o → ue: cuelgo, cuelgas, cuelga, colgamos, cuelgan; indefinido colgué; subjuntivo que cuelgue.",
+   "Stāvoklis „karājas” — estar colgado: El cuadro está colgado en la pared. Ievietot internetā — colgar una foto."
+  ]
+ },
+ "a2:670": {
+  "explanation": [
+   "Galvenā doma: caerse nozīmē nokrist, pakrist (par cilvēku vai lietu, kas izkrīt): Me caí de la bici.",
+   "Lokās kā caer: me caigo, te caes, se cae; indefinido me caí, se cayó, se cayeron; gerundio cayéndose; subjuntivo que me caiga.",
+   "No kurienes — de: caerse de la cama; uz kurieni — al piso. Nejauši izkrīt no rokām — se me cae: Se me cae todo."
+  ]
+ },
+ "a2:762": {
+  "explanation": [
+   "Galvenā doma: roto nozīmē salauzts, saplīsis, bojāts: El móvil está roto. Stāvoklim lieto estar.",
+   "Tas ir neregulārs participio no romper (lauzt, plēst): he roto, nevis rompido. Formas: roto, rota, rotos, rotas.",
+   "Ierīce nestrādā — no funciona vai está descompuesto; sarunā estar roto nozīmē arī būt pārgurušam."
+  ]
+ },
+ "a2:763": {
+  "explanation": [
+   "Galvenā doma: descomponerse nozīmē sabojāties, salūzt (ierīce, mašīna), arī sabojāties (ēdiens, plāni): Se descompuso la lavadora.",
+   "Ar se — sabojājas pats; bez se — descomponer algo (sabojāt kaut ko): Vas a descomponer la tele. Se descompone, se descompuso.",
+   "Rezultātu izsaka ar estar: estar descompuesto vai estar roto."
+  ],
+  "tip": [
+   "Sabojājās pats — se descompuso; tu sabojāji — descompusiste.",
    "Salabot — arreglar."
   ],
   "important": [
-   "Participio ir descompuesto, nevis descomponido.",
-   "Plīstošām lietām (glāzei, šķīvim) saka romperse."
-  ],
-  "comparison": {}
+   "Ja kaut kas salūzis pats, vajag se: Se descompuso el refrigerador.",
+   "Plīstošām lietām (glāzei, šķīvim) biežāk saka romperse."
+  ]
+ },
+ "a2:785": {
+  "explanation": [
+   "Galvenā doma: el sótano nozīmē pagrabu (zem mājas): Guardamos las bicis en el sótano.",
+   "Vīriešu dzimte; uzsvars uz pirmo zilbi: SÓ-ta-no. Pazemes stāvs veikalā vai stāvvietā arī ir el sótano.",
+   "Vīna pagrabs — la cava; glabātuve mājā — la bodega; bēniņi — el desván."
+  ]
+ },
+ "a2:790": {
+  "explanation": [
+   "Galvenā doma: neitrāli „vīrietis, puisis” spāniski ir el hombre vai el chico: Es un hombre simpático.",
+   "Sarunā Meksikā bieži saka el cuate (čalis) vai el tipo (tips): Es un cuate muy buena onda. Tie ir sarunvalodas vārdi.",
+   "Tío nozīmē arī tēvoci; uzrunā starp draugiem — ¡Amigo! (Vecīt!)."
+  ]
+ },
+ "a2:794": {
+  "tip": [
+   "Profesijām ar -ista un -iatra dzimti rāda tikai artikuls: el/la.",
+   "Ģimenes ārsts Meksikā — el médico familiar."
+  ]
  },
  "a2:797": {
   "explanation": [
-   "Galvenā doma: bērnu ratiņi Meksikā ir la carriola. Daudzskaitlī — las carriolas.",
-   "Vārds der gan guļamajiem, gan sēžamajiem ratiņiem. Mašīna — el coche.",
-   "Pamazināmās formas ar -ito, -ita: casa → casita, perro → perrito."
+   "Galvenā doma: bērnu ratiņi spāniski ir la carriola.",
+   "Sēžamie ratiņi — la silla de paseo. Daudzskaitlī — las carriolas.",
+   "Pamazināmās formas ar -ito, -ita: coche → cochecito, casa → casita."
   ],
   "tip": [
-   "Bērnu ratiņi — carriola; Spānijā — cochecito.",
-   "-ito, -ita padara mazāku: casa → casita."
+   "-ito padara mazāku: coche → cochecito.",
+   "Meksikā saka la carriola, Spānijā — el cochecito."
   ],
   "important": [
    "Ratiņkrēsls nav carriola — tas ir la silla de ruedas.",
    "Carriola ir vienskaitlī (la carriola), lai gan latviski saka „ratiņi”."
+  ]
+ },
+ "a2:799": {
+  "explanation": [
+   "Galvenā doma: el cine nozīmē gan kinoteātri, gan kino kā mākslu: Vamos al cine. Me gusta el cine español.",
+   "Filma ir la película (nevis el cine). Ko rāda? — ¿Qué pasan en el cine?",
+   "Vīriešu dzimte; daudzskaitlī los cines."
   ],
+  "tip": [
+   "Iet uz kino — ir al cine.",
+   "Kino biļete — el boleto, nevis la entrada."
+  ]
+ },
+ "a2:800": {
+  "tip": [
+   "Kioskā Meksikā pērk avīzes un žurnālus.",
+   "Pastmarkas bieži pērk la oficina de correos."
+  ]
+ },
+ "a2:803": {
+  "explanation": [
+   "Galvenā doma: la funda de almohada nozīmē spilvendrānu. La funda ir pārvalks, vāciņš: la funda del celular (telefona vāciņš).",
+   "Gultasveļa — la ropa de cama: la sábana (palags), la funda de edredón (segas pārvalks), la funda de almohada.",
+   "Daudzskaitlī — las fundas de almohada (mainās tikai pirmais vārds)."
+  ]
+ },
+ "a2:817": {
+  "explanation": [
+   "Galvenā doma: sonar nozīmē skanēt, zvanīt (par zvanu, telefonu, modinātāju): Suena el teléfono. Pie durvīm zvana — Llaman a la puerta.",
+   "Lokās ar o → ue: sueno, suenas, suena, sonamos, suenan; subjuntivo que suene.",
+   "Šķist pazīstamam — me suena: Su cara me suena. Zvanīt kādam pa telefonu — llamar."
+  ]
+ },
+ "a2:841": {
   "comparison": {
    "1": {
-    "word": "la cuna",
-    "meaning": "gultiņa, šūpulis",
-    "example": "El bebé duerme en la cuna. – Mazulis guļ gultiņā."
+    "meaning": "slims"
+   }
+  }
+ },
+ "a2:866": {
+  "explanation": [
+   "Galvenā doma: estar vivo nozīmē būt dzīvam: El perro todavía está vivo. Ser vivo nozīmē būt dzīvīgam, attapīgam: Es un niño muy vivo.",
+   "Formas: vivo, viva, vivos, vivas. Spilgta krāsa — un color vivo.",
+   "Dzīvā mūzika, tiešraide — en vivo. Dzīvot — vivir."
+  ]
+ },
+ "a2:877": {
+  "explanation": [
+   "Galvenā doma: aizdot (iedot uz laiku) — prestar: Le presté mi coche. Aizņemties (paņemt uz laiku) — pedir prestado vai tomar prestado: Tomé prestado un libro de la biblioteca.",
+   "Par maksu paņemt dzīvokli vai mašīnu — rentar (īrēt): Rentamos un coche.",
+   "Prestar nozīmē arī sniegt, pievērst: prestar atención (pievērst uzmanību), prestar ayuda (sniegt palīdzību). Aizdevums — el préstamo."
+  ],
+  "tip": [
+   "Bez maksas uz laiku — prestar vai pedir prestado; par maksu — rentar.",
+   "Pievērst uzmanību — prestar atención."
+  ],
+  "important": [
+   "Mašīnu par maksu paņem ar rentar, nevis prestar.",
+   "Es dodu — prestar; es saņemu — pedir prestado vai tomar prestado."
+  ],
+  "comparison": {
+   "2": {
+    "meaning": "aizdot"
    }
   }
  },
  "a2:888": {
   "explanation": [
    "Galvenā doma: gulēt (būt guļus, ne obligāti miegā) spāniski ir estar acostado: Está acostado en el sofá. Atrasties (pilsētai, ēkai) — estar situado vai vienkārši estar: Riga está situada junto al mar.",
-   "Apgulties — acostarse (o → ue): Me acuesto un rato. Gulēt miegā — dormir.",
+   "Apgulties — acostarse: Me acuesto un rato. Gulēt miegā — dormir.",
    "Tas ir atkarīgs no tevis — Depende de ti."
   ],
   "tip": [
@@ -370,29 +1147,45 @@
   "important": [
    "Guļus stāvokli izsaka ar estar: está acostado, nevis es acostado.",
    "Acostado saskaņo ar dzimti: estoy acostada."
+  ]
+ },
+ "a2:889": {
+  "explanation": [
+   "Galvenā doma: nolikt spāniski parasti saka poner vai dejar: Pon el libro en la mesa. Precīzi „nolikt guļus” — colocar en posición horizontal (piem., pudeli).",
+   "Cilvēku noguldīt — acostar: Acuesta al niño. Pašam apgulties — acostarse.",
+   "Poner ir neregulārs: pongo, pones; indefinido puse, puso; participio puesto. Dēt olas — poner huevos."
+  ]
+ },
+ "a2:974": {
+  "explanation": [
+   "Galvenā doma: „nu labi” (piekāpjoties) spāniski ir está bien vai bueno: Está bien, vamos al cine.",
+   "Meksikā ikdienā ļoti bieži saka órale: ¿Vienes? — Órale. Bueno, está bien — nu, labi.",
+   "Está bien nozīmē arī „ir labi, der”: ¿Así está bien?"
   ],
-  "comparison": {}
+  "tip": [
+   "Meksikā visbiežāk — órale.",
+   "Bueno teikuma sākumā nozīmē „nu”."
+  ]
  },
  "a2:985": {
   "explanation": [
-   "Galvenā doma: en la noche nozīmē naktī vai vakarā (pēc tumsas iestāšanās): Trabajo en la noche. Tāpat saka en la mañana un en la tarde.",
+   "Galvenā doma: en la noche nozīmē naktī vai vakarā (pēc tumsas iestāšanās): Trabajo en la noche. Diennakts daļu izsaka ar en: en la mañana, en la tarde, en la noche.",
    "Precīzu laiku izsaka ar a un de: a las once de la noche. Šovakar, šonakt — esta noche; vakar vakarā — anoche.",
    "Ir jau tumšs — ya es de noche."
   ],
   "tip": [
-   "Diennakts daļa — en la noche.",
+   "Diennakts daļa — en: en la noche.",
    "Ar pulksteņa laiku — de: a las diez de la noche."
   ],
   "important": [
-   "Spānijā saka por la noche; arī Meksikā to saprot.",
+   "Meksikā saka en la noche, Spānijā — por la noche.",
    "Nesaki a las diez en la noche; pareizi: a las diez de la noche."
-  ],
-  "comparison": {}
+  ]
  },
  "a2:1018": {
   "explanation": [
-   "Galvenā doma: atzīme skolā ir la calificación: Saqué buena calificación en el examen. Dzird arī la nota. La nota nozīmē arī piezīmi (tomar notas) un mūzikas noti.",
-   "Meksikā pamatskolā atzīmes ir no 5 līdz 10: 10 ir labākā, 6 ir zemākā sekmīgā, 5 — nesekmīga.",
+   "Galvenā doma: atzīme skolā ir la calificación: Saqué buena calificación. La nota nozīmē arī piezīmi un mūzikas noti.",
+   "Meksikā pamatskolā atzīmes ir no 5 līdz 10: 10 ir labākā, 6 — zemākā sekmīgā, 5 — nesekmīga.",
    "Naudas banknote — el billete."
   ],
   "tip": [
@@ -400,43 +1193,57 @@
    "Banknote — el billete, nevis la nota."
   ],
   "important": [
-   "Atzīmi „dabū” ar sacar: sacar un diez.",
-   "Calificación ir sieviešu dzimtē; daudzskaitlī bez zīmes: calificaciones."
+   "Sarunā atzīmi „dabū” ar sacar: sacar un diez.",
+   "Calificación ir sieviešu dzimtē: la calificación."
   ],
   "comparison": {
    "0": {
-    "word": "el billete",
-    "meaning": "banknote",
-    "example": "No tengo billetes, solo monedas. – Man nav banknošu, tikai monētas."
+    "meaning": "banknote"
    },
    "2": {
-    "word": "el examen",
-    "meaning": "eksāmens, kontroldarbs",
-    "example": "El examen es el viernes. – Eksāmens ir piektdien."
+    "word": "la nota",
+    "meaning": "vērtējums",
+    "example": "Las notas salen mañana. – Vērtējumi būs rīt."
    }
   }
  },
  "a2:1025": {
   "explanation": [
-   "Galvenā doma: la placa nozīmē automašīnas numura zīmi. Bieži saka daudzskaitlī: las placas del coche.",
-   "La placa ir arī plāksne pie sienas vai durvīm. Pieteikties studijām vai kursiem — inscribirse; pieteikšanās — la inscripción.",
+   "Galvenā doma: la placa nozīmē automašīnas numura zīmi: ¿Has visto la placa del coche?",
+   "Pieteikties studijām — inscribirse.",
    "Vadītāja apliecība — la licencia de manejo."
   ],
   "tip": [
-   "Numura zīme — la placa, las placas.",
-   "Pieteikties studijām — inscribirse."
+   "Meksikā numura zīme — la placa.",
+   "Meksikā saka las placas, Spānijā — la matrícula."
   ],
   "important": [
-   "Spānijā numura zīme ir la matrícula; Meksikā saki la placa.",
-   "Numura zīmi nesauc tikai número — tā ir la placa vai el número de placa."
+   "Daudzskaitlis: la placa → las placas.",
+   "Numura zīmi Meksikā nesauc número — tā ir la placa."
   ],
   "comparison": {
    "1": {
-    "word": "la licencia de manejo",
-    "meaning": "vadītāja apliecība",
-    "example": "Necesito mi licencia de manejo. – Man vajag savu vadītāja apliecību."
+    "meaning": "plāksne"
    }
   }
+ },
+ "a2:1028": {
+  "explanation": [
+   "Galvenā doma: aprovechar nozīmē izmantot (iespēju, laiku), lietderīgi izlietot: Aprovecha el buen tiempo.",
+   "Regulārs darbības vārds. Aprovechar para + infinitīvs — izmantot iespēju, lai…: Aprovecho para saludarte. Aprovecharse de alguien — izmantot kādu (negatīvi).",
+   "Pirms ēšanas Meksikā saka ¡Buen provecho! (Labu apetīti!). Lietot rīku — usar, utilizar."
+  ],
+  "tip": [
+   "Iespēju, laiku — aprovechar; rīku — usar.",
+   "Labu apetīti — ¡Buen provecho!"
+  ]
+ },
+ "a2:1045": {
+  "explanation": [
+   "Galvenā doma: el orden (vīriešu dzimte) nozīmē kārtību, secību: Pon orden en tu cuarto. La orden (sieviešu dzimte) — pavēle, rīkojums: Es una orden del jefe.",
+   "Daudzskaitlī órdenes ar zīmi uz ó. Alfabēta secībā — por orden alfabético.",
+   "Kārtīgs — ordenado; sakārtot — ordenar: Ordena tu cuarto."
+  ]
  },
  "a2:1077": {
   "explanation": [
@@ -445,18 +1252,39 @@
    "Trotuārs — la banqueta; asfalts — el asfalto."
   ],
   "tip": [
-   "Plāksteris — curita; Spānijā — tirita.",
+   "Meksikā plāksteris — curita.",
    "Bruģakmens — adoquín."
   ],
   "important": [
    "Curita ir sieviešu dzimtē, adoquinado — vīriešu.",
-   "La banqueta Meksikā ir trotuārs; Spānijā tas ir soliņš vai ķeblītis."
+   "Meksikā saka la curita, Spānijā — la tirita."
+  ]
+ },
+ "a2:1109": {
+  "explanation": [
+   "Galvenā doma: el examen nozīmē eksāmenu, pārbaudījumu: Mañana tengo un examen. Daudzskaitlī — exámenes ar zīmi uz á.",
+   "Uzsvars paliek uz -xa-, bet daudzskaitlī vārds kļūst garāks, tāpēc vajag zīmi: e-XA-men → e-XÁ-me-nes.",
+   "Nokārtot — aprobar; neizturēt — reprobar; kārtot eksāmenu — hacer un examen."
   ],
-  "comparison": {}
+  "tip": [
+   "Nokārtot — aprobar; neizturēt — reprobar.",
+   "Tāpat: joven — jóvenes, imagen — imágenes."
+  ]
+ },
+ "a2:1118": {
+  "explanation": [
+   "Galvenā doma: la rueda nozīmē riteni (mašīnai, velosipēdam): Se ponchó una llanta (Pārdūrās ritenis).",
+   "Rezerves ritenis — la llanta de refacción; ratiņkrēsls — la silla de ruedas; preses konference — la rueda de prensa.",
+   "Velosipēds ir la bicicleta, sarunā la bici: ir en bici."
+  ],
+  "tip": [
+   "Pārdūrās ritenis — se ponchó la llanta.",
+   "Preses konference — rueda de prensa."
+  ]
  },
  "a2:1122": {
   "explanation": [
-   "Galvenā doma: zālājs, mauriņš Meksikā ir el pasto: No pisar el pasto.",
+   "Galvenā doma: el pasto nozīmē zālāju, mauriņu: No pisar el pasto.",
    "Pļaut zāli — cortar el pasto; zāles pļāvējs — la podadora.",
    "Zāle (augs) — la hierba; pļava — el prado."
   ],
@@ -465,43 +1293,136 @@
    "Pļaut — cortar el pasto."
   ],
   "important": [
-   "Spānijā mauriņš ir el césped.",
+   "Meksikā saka el pasto, Spānijā — el césped.",
    "Pasto ir vīriešu dzimtē: el pasto."
+  ]
+ },
+ "a2:1163": {
+  "explanation": [
+   "Galvenā doma: oler nozīmē ost (sajust smaržu) un smaržot vai smirdēt: Huele a café. ¿Hueles eso?",
+   "Lokās īpaši — formām ar ue priekšā liek h: huelo, hueles, huele, olemos, huelen; subjuntivo que huela.",
+   "Pēc kā smaržo — oler a: Huele a pan recién hecho. Labi smaržo — huele bien; smird — huele mal."
+  ]
+ },
+ "a2:1179": {
+  "explanation": [
+   "Galvenā doma: remover nozīmē maisīt (zupu, kafiju), apmaisīt: Remueve la sopa de vez en cuando.",
+   "Lokās ar o → ue: remuevo, remueves, remueve, removemos, remueven; subjuntivo que remueva.",
+   "Sajaukt divas lietas — mezclar; aizkustināt (emocionāli) — emocionar: Me emocionó su carta."
+  ]
+ },
+ "a2:1191": {
+  "explanation": [
+   "Galvenā doma: saciado nozīmē paēdis, sāts. Stāvoklim lieto estar: Ya estoy saciado. Tas skan diezgan formāli.",
+   "Sarunā Meksikā saka Estoy lleno (burtiski „esmu pilns”) vai No puedo más.",
+   "Sātīgs ēdiens — una comida que llena. Man ir apnicis — Estoy harto de algo."
+  ]
+ },
+ "a2:1202": {
+  "explanation": [
+   "Galvenā doma: automašīnā pārslēgt ātrumu spāniski ir cambiar de marcha: Cambia de marcha antes de la curva.",
+   "Pārnesums — la marcha: primera, segunda, reversa (atpakaļgaita). Ieslēgt pārnesumu — meter una marcha.",
+   "Pārslēgt kanālu — cambiar de canal; mainīt tēmu — cambiar de tema."
   ],
-  "comparison": {}
+  "tip": [
+   "Pārnesumu — cambiar de marcha; kanālu — cambiar de canal.",
+   "Atpakaļgaita — la reversa."
+  ]
+ },
+ "a2:1227": {
+  "tip": [
+   "Stāvēt rindā — hacer cola.",
+   "Meksikā, pienākot pie rindas, jautā: ¿Quién es el último?"
+  ]
+ },
+ "a2:1291": {
+  "explanation": [
+   "Galvenā doma: atpūsties spāniski ir descansar: Este fin de semana quiero descansar. Atgūties pēc slimības vai noguruma — recuperarse: Se está recuperando de la operación.",
+   "No kā atgūties — de: recuperarse de una gripa. Abi ir regulāri; recuperarse vienmēr ar se.",
+   "Atpūta, pārtraukums — el descanso: ¡Buen descanso!"
+  ]
+ },
+ "a2:1299": {
+  "explanation": [
+   "Galvenā doma: sentarse nozīmē apsēsties: Siéntate, por favor.",
+   "Lokās ar e → ie: me siento, te sientas, se sienta, nos sentamos, se sientan; indefinido me senté; subjuntivo que me siente.",
+   "Sēdēt (stāvoklis) — estar sentado: Está sentado en el sofá. Me siento nozīmē gan „es apsēžos”, gan „es jūtos” (sentirse)."
+  ]
+ },
+ "a2:1300": {
+  "explanation": [
+   "Galvenā doma: encontrarse nozīmē satikties: Nos encontramos en la plaza. Norunāti satikties Meksikā biežāk saka verse: ¿Nos vemos a las ocho?",
+   "Lokās ar o → ue: me encuentro, te encuentras, se encuentra, nos encontramos; subjuntivo que nos encontremos.",
+   "Encontrarse nozīmē arī justies (¿Cómo te encuentras?) un atrasties (El hotel se encuentra en el centro)."
+  ]
+ },
+ "a2:1303": {
+  "explanation": [
+   "Galvenā doma: conversar nozīmē sarunāties: Conversamos durante horas.",
+   "Regulārs darbības vārds. Ar ko — con; par ko — de vai sobre. Saruna — la conversación.",
+   "Ikdienā Meksikā biežāk saka hablar vai platicar (pļāpāt): Estuvimos platicando un rato."
+  ],
+  "tip": [
+   "Ikdienā — hablar vai platicar; formālāk — conversar.",
+   "Ar ko — con: conversar con alguien."
+  ]
+ },
+ "a2:1304": {
+  "tip": [
+   "Meksikā saka ¿Nos vemos mañana?, Spānijā — ¿Quedamos mañana?.",
+   "Palikt — quedarse (ar se)."
+  ]
+ },
+ "a2:1319": {
+  "explanation": [
+   "Galvenā doma: sentar nozīmē nosēdināt kādu: Sienta al niño en la silla. Pašam apsēsties — sentarse.",
+   "Lokās ar e → ie: siento, sientas, sienta, sentamos, sientan; subjuntivo que siente.",
+   "Sentar bien vai mal — piestāvēt; nākt par labu vai par ļaunu: Te sienta bien el rojo. Me sentó mal la comida."
+  ]
+ },
+ "a2:1372": {
+  "explanation": [
+   "Galvenā doma: nolikt (stāvus) spāniski ikdienā izsaka ar poner vai colocar: Pon la botella en la nevera. Precīzi — colocar en posición vertical (pudeli, grāmatu).",
+   "Uzdot jautājumu — hacer una pregunta. Uzlikt modinātāju — poner el despertador.",
+   "Stāvēt kājās — estar parado; nostādīt — parar."
+  ],
+  "important": [
+   "Jautājumu neuzdod ar poner: hacer una pregunta.",
+   "Stāvēt kājās — estar parado."
+  ]
  },
  "a2:1381": {
   "explanation": [
-   "Galvenā doma: manejar Meksikā nozīmē vadīt mašīnu: ¿Sabes manejar? Spānijā saka conducir.",
-   "Regulārs darbības vārds: manejo, manejas, maneja; indefinido manejé, manejó, manejaron; subjuntivo que maneje.",
-   "Vadītāja apliecība — la licencia de manejo; vadītājs — el conductor. Manejar nozīmē arī prast rīkoties ar kaut ko: Maneja bien la computadora."
+   "Galvenā doma: manejar nozīmē vadīt transportlīdzekli: ¿Sabes manejar? Meksikā tas ir parastais vārds; Spānijā saka conducir.",
+   "Regulārs darbības vārds: manejo, manejas, maneja; manejé, manejó; que maneje.",
+   "Vadītāja apliecība — la licencia de manejo; vadītājs — el conductor. Kuģi stūrēt — timonear."
   ],
   "tip": [
    "Meksikā — manejar; Spānijā — conducir.",
-   "Braukt uz darbu ar mašīnu — manejar al trabajo."
+   "Meksikā saka la licencia de manejo, Spānijā — el carné de conducir."
   ],
   "important": [
-   "Yo forma: manejo — bez izņēmumiem, atšķirībā no conduzco.",
-   "Eksāmens autovadītājiem — el examen de manejo."
+   "Meksikā saka el examen de manejo, Spānijā — el examen de conducir.",
+   "Yo forma: manejo, nevis manejó."
   ],
   "comparison": {
    "0": {
     "word": "conducir",
     "meaning": "vadīt (Spānijā)",
-    "example": "En España se dice conducir. – Spānijā saka conducir."
+    "example": "Conduce muy rápido. – Viņš brauc ļoti ātri."
    },
    "2": {
-    "word": "la licencia de manejo",
-    "meaning": "vadītāja apliecība",
-    "example": "¿Tienes licencia de manejo? – Vai tev ir vadītāja apliecība?"
+    "word": "estacionar",
+    "meaning": "novietot (auto)",
+    "example": "Me estacioné delante de casa. – Es noliku mašīnu pie mājas."
    }
   }
  },
  "a2:1414": {
   "explanation": [
-   "Galvenā doma: skolas tāfele Meksikā ir el pizarrón: Escribe en el pizarrón. Plāksne, zīme (uz durvīm, sienas) — la placa.",
-   "Šokolādes tāfelīte — una tableta de chocolate. Krīts — el gis.",
-   "La placa nozīmē arī automašīnas numura zīmi un saules paneli (placa solar)."
+   "Galvenā doma: skolas tāfele spāniski ir el pizarrón: Escribe en el pizarrón. Plāksne, zīme (uz durvīm, sienas) — la placa.",
+   "Šokolādes tāfelīte — una tableta de chocolate. Interaktīvā tāfele — el pizarrón digital.",
+   "La placa nozīmē arī plīts virsmu (placa de cocina) un saules paneli (placa solar)."
   ],
   "tip": [
    "Skolā — pizarrón; uz durvīm — placa; šokolāde — tableta.",
@@ -509,52 +1430,136 @@
   ],
   "important": [
    "Šokolādes tāfelīte nav pizarrón — tā ir la tableta.",
-   "Daudzskaitlī bez akcenta zīmes: pizarrón → pizarrones. Spānijā tāfele ir la pizarra."
+   "Pizarrón raksta ar rr un z."
+  ]
+ },
+ "a2:1429": {
+  "explanation": [
+   "Galvenā doma: daļa (no veseluma) spāniski ir la parte: una parte del dinero. Detaļa, gabals (mašīnai, puzlei) — la pieza: una pieza del rompecabezas.",
+   "Lielākā daļa — la mayor parte: la mayor parte de la gente. Visur — en todas partes vai por todas partes.",
+   "La pieza nozīmē arī mūzikas skaņdarbu: una pieza para piano."
+  ]
+ },
+ "a2:1436": {
+  "explanation": [
+   "Galvenā doma: norunāta tikšanās vai vizīte (pie ārsta, friziera) spāniski ir la cita: Tengo cita con el médico. Termiņš (līdz kuram) — el plazo: El plazo termina el lunes.",
+   "Pierakstīties — pedir cita. Arī randiņš ir una cita. Uz nomaksu — en abonos: Lo pago en abonos.",
+   "Citāts arī ir la cita: una cita de Cervantes."
   ],
-  "comparison": {}
+  "tip": [
+   "Pie ārsta — tener cita, pedir cita.",
+   "Uz nomaksu — en abonos."
+  ]
  },
  "a2:1440": {
   "explanation": [
-   "Galvenā doma: biļete Meksikā ir el boleto — gan braukšanai, gan pasākumam: un boleto de avión, dos boletos para el concierto.",
-   "El billete Meksikā nozīmē banknoti: un billete de cien pesos. Biļešu kase — la taquilla.",
-   "Biļete turp un atpakaļ — un boleto de viaje redondo. La entrada ir ieeja."
+   "Galvenā doma: braukšanas biļete (vilcienam, autobusam, lidmašīnai) spāniski ir el boleto: un boleto de avión. Ieejas biļete (koncertam, muzejam, kino) — el boleto: dos boletos para el concierto.",
+   "El billete nozīmē arī banknoti: un billete de cien pesos. Biļešu kase — la taquilla.",
+   "Meksikā braukšanas biļete — el boleto. Biļete turp un atpakaļ — boleto de viaje redondo."
   ],
   "tip": [
-   "Biļete — boleto; naudas banknote — billete.",
-   "Turp un atpakaļ — viaje redondo."
+   "Meksikā saka el boleto, Spānijā — el billete, la entrada.",
+   "Turp un atpakaļ — de viaje redondo."
   ],
   "important": [
-   "Spānijā braukšanas biļete ir el billete, ieejas biļete — la entrada.",
-   "Loterijas biļeti arī Meksikā sauc el billete de lotería."
+   "Koncerta biļete nav billete — tā ir el boleto.",
+   "El billete nozīmē arī banknoti."
   ],
   "comparison": {
    "1": {
-    "word": "la entrada",
-    "meaning": "ieeja",
-    "example": "La entrada es gratis. – Ieeja ir bez maksas."
+    "word": "el billete",
+    "meaning": "banknote",
+    "example": "No tengo billetes, solo monedas. – Man nav banknošu, tikai monētas."
    }
   }
  },
+ "a2:1447": {
+  "explanation": [
+   "Galvenā doma: estupendo nozīmē lielisks, brīnišķīgs: Hace un día estupendo. Atbildē ¡Estupendo! — Lieliski!",
+   "Formas: estupendo, estupenda, estupendos, estupendas. Sarunā Meksikā līdzīgi: genial, fenomenal, padre (jauniešu valodā).",
+   "Lieliski pavadīt laiku — pasarla genial."
+  ],
+  "tip": [
+   "Lieliski! — ¡Estupendo! vai ¡Genial!",
+   "Labi pavadīt laiku — pasarla genial."
+  ],
+  "important": [
+   "Padre ir sarunvaloda; rakstos lieto estupendo vai excelente.",
+   "Saskaņo ar lietvārdu: una idea estupenda."
+  ]
+ },
+ "a2:1456": {
+  "explanation": [
+   "Galvenā doma: llevar nozīmē nest, aiznest (Llevo la maleta) un valkāt, būt ģērbtam (Lleva lentes).",
+   "Regulārs darbības vārds. Paņemt līdzi — llevarse. Cik ilgi jau — llevar + laiks: Llevo dos años en Madrid.",
+   "Turp nest — llevar; šurp — traer."
+  ]
+ },
+ "a2:1458": {
+  "explanation": [
+   "Galvenā doma: entrenarse nozīmē trenēties pašam: Se entrena cada día en el gimnasio.",
+   "Regulārs darbības vārds. Bez se — entrenar a alguien (trenēt kādu); sporta valodā arī vienkārši „trenēties”: El equipo entrena en la tarde.",
+   "Treniņš — el entrenamiento; treneris — el entrenador. Sportot — hacer deporte."
+  ]
+ },
+ "a2:1465": {
+  "explanation": [
+   "Galvenā doma: soñar nozīmē sapņot, redzēt sapnī. Par ko — con: Anoche soñé contigo. Sueño con viajar a Japón.",
+   "Lokās ar o → ue: sueño, sueñas, sueña, soñamos, sueñan; subjuntivo que sueñe.",
+   "Sapnis — el sueño (tas pats vārds nozīmē arī miegu): Tengo sueño (Man nāk miegs)."
+  ]
+ },
+ "a2:1493": {
+  "explanation": [
+   "Galvenā doma: mudarse nozīmē pārvākties uz citu dzīvesvietu: Nos mudamos a Sevilla.",
+   "Regulārs darbības vārds, vienmēr ar se. Uz kurieni — a; no kurienes — de. Pārvākšanās — la mudanza: Mañana tenemos la mudanza.",
+   "Pārcelties darba dēļ — trasladarse; īrēt — rentar."
+  ]
+ },
+ "a2:1510": {
+  "explanation": [
+   "Galvenā doma: prohibido nozīmē aizliegts. Ar estar izsaka aizliegumu: Está prohibido fumar. Ja ir darītājs — que + subjuntivo: Está prohibido que los niños entren solos.",
+   "Formas: prohibido, prohibida, prohibidos, prohibidas. Uzrakstos bieži bez estar: Prohibido estacionarse.",
+   "Atļauts — permitido; obligāts — obligatorio."
+  ]
+ },
+ "a2:1548": {
+  "explanation": [
+   "Galvenā doma: automašīna Meksikā ir el coche: Voy en coche. Vilciena vagons — el vagón: el vagón número cinco.",
+   "Meksikā mašīnu sauc el carro vai el auto. Iepirkumu ratiņi — el carrito del súper.",
+   "Daudzskaitlī — los coches, los vagones (bez zīmes). Guļamvagons — el coche cama."
+  ],
+  "tip": [
+   "Meksikā mašīna — coche; vilciena vagons — vagón.",
+   "Braukt ar mašīnu — ir en coche."
+  ]
+ },
+ "a2:1563": {
+  "explanation": [
+   "Galvenā doma: despertar nozīmē pamodināt kādu: Despiértame a las siete. Pamosties pašam — despertarse.",
+   "Lokās ar e → ie: despierto, despiertas, despierta, despertamos, despiertan; subjuntivo que despierte. Participio — despertado.",
+   "Modinātājs — el despertador. Raisīt interesi — despertar interés."
+  ]
+ },
  "a2:1597": {
   "explanation": [
-   "Galvenā doma: vilkt (aiz kaut kā) Meksikā ir jalar: Jala la cuerda. Pretējais ir empujar — stumt.",
-   "Regulārs darbības vārds: jalo, jalas, jala. De nevajag: jalar la puerta.",
+   "Galvenā doma: vilkt (aiz kaut kā) spāniski ir jalar: Jala la cuerda. Uz durvīm: Jale (velkot), Empuje (stumjot).",
+   "Tirar bez de nozīmē mest, izmest: Tira la basura (Izmet atkritumus).",
    "Vilkt pa zemi (koferi, krēslu) — arrastrar; aizvilkt aizkarus — correr las cortinas."
   ],
   "tip": [
-   "Vilkt — jalar; mest — tirar.",
-   "Pretējs jalar ir empujar (stumt)."
+   "Vilkt aiz kaut kā — jalar; mest — tirar.",
+   "Uz durvīm: Jale — velkot, Empuje — stumjot."
   ],
   "important": [
-   "Tirar Meksikā nozīmē mest vai izmest: Tira la basura.",
-   "Spānijā „vilkt” ir tirar de."
-  ],
-  "comparison": {}
+   "Regulārs darbības vārds: jalo, jalas, jala.",
+   "Meksikā saka jalar la puerta, Spānijā — tirar de la puerta."
+  ]
  },
  "a2:1614": {
   "explanation": [
-   "Galvenā doma: regresar Meksikā nozīmē atdot atpakaļ: Te regreso el libro mañana. Veikalā — atdot preci vai atmaksāt naudu: Quiero regresar estos zapatos.",
-   "Regulārs darbības vārds: regreso, regresas, regresa; regresé; participio regresado.",
+   "Galvenā doma: regresar nozīmē atdot atpakaļ: Te regreso el libro mañana. Veikalā — atdot preci atpakaļ vai atmaksāt naudu: Quiero regresar estos zapatos.",
+   "Regulārs darbības vārds: regreso, regresas, regresa; regresé; regresado.",
    "Atzvanīt — regresar la llamada: Te regreso la llamada luego. Preces atgriešana — la devolución."
   ],
   "tip": [
@@ -562,42 +1567,355 @@
    "Veikalā: Quiero regresar esto."
   ],
   "important": [
-   "Regresar nozīmē arī „atgriezties”: Regreso a las cinco. Nozīmi rāda teikums.",
-   "Spānijā un formālā valodā „atdot” ir devolver."
+   "Regresar nozīmē arī „atgriezties”: Regreso a las cinco.",
+   "Meksikā saka regresar, Spānijā — devolver."
+  ]
+ },
+ "a2:1615": {
+  "explanation": [
+   "Galvenā doma: volver nozīmē atgriezties: Vuelvo a casa a las seis. No kurienes — de, uz kurieni — a.",
+   "Lokās ar o → ue: vuelvo, vuelves, vuelve, volvemos, vuelven; subjuntivo que vuelva; participio vuelto.",
+   "Volver a + infinitīvs — atkal darīt: Ha vuelto a llover. Kļūt — volverse: Se ha vuelto muy serio."
+  ]
+ },
+ "a2:1619": {
+  "explanation": [
+   "Galvenā doma: el gemelo, la gemela nozīmē dvīni: Tengo un hermano gemelo. Daudzskaitlī — los gemelos (dvīņi).",
+   "Dvīņus, kuri nav vienādi, sauc arī cuates. Ikdienā gemelos bieži saka par visiem dvīņiem.",
+   "Los gemelos nozīmē arī ikru muskuļus un aproču pogas."
+  ]
+ },
+ "a2:1636": {
+  "explanation": [
+   "Galvenā doma: igual nozīmē vienāds, tāds pats: Los dos coches son iguales. Salīdzinot — igual que: Es igual que su padre.",
+   "Viena forma abām dzimtēm; daudzskaitlī iguales. Man vienalga — Me da igual.",
+   "Meksikā sarunā igual nozīmē arī „varbūt”: Igual y vengo mañana. „Tūlīt” — enseguida vai ahora mismo."
+  ]
+ },
+ "a2:1681": {
+  "explanation": [
+   "Galvenā doma: comprobar nozīmē pārbaudīt, pārliecināties: Comprueba que la puerta está cerrada.",
+   "Lokās ar o → ue: compruebo, compruebas, comprueba, comprobamos, comprueban; subjuntivo que compruebe.",
+   "Pārbaudīt (dokumentus, biļetes, tekstu) — revisar; labot (mācību darbu) — corregir."
+  ]
+ },
+ "a2:1707": {
+  "explanation": [
+   "Galvenā doma: la radio nozīmē radio kā raidījumus: Escucho la radio. Pašu aparātu Meksikā sauc el radio: Prende el radio.",
+   "Tas ir saīsinājums no la radiodifusión (tāpat kā la foto no la fotografía). Meksikā aparātu bieži sauc el radio.",
+   "Radiostacija — la emisora; raidījums — el programa."
   ],
-  "comparison": {}
+  "important": [
+   "Meksikā saka el radio, Spānijā — la radio.",
+   "Meksikā saka un radio antiguo, Spānijā — una radio antigua."
+  ]
+ },
+ "a2:1755": {
+  "explanation": [
+   "Galvenā doma: mostrar nozīmē rādīt, parādīt: Muéstrame tus fotos.",
+   "Lokās ar o → ue: muestro, muestras, muestra, mostramos, muestran; subjuntivo que muestre.",
+   "Ikdienā Meksikā biežāk saka enseñar: Te enseño mi casa. Norādīt (ar pirkstu) — señalar. Paraugs — la muestra."
+  ]
+ },
+ "b1:33": {
+  "explanation": [
+   "Galvenā doma: alentar nozīmē uzmundrināt, iedrošināt kādu (piemēram, sportistu): El público alienta al equipo.",
+   "Lokās ar e → ie: aliento, alientas, alienta, alentamos, alientan; subjuntivo que aliente.",
+   "Ikdienā biežāk saka animar: ¡Vamos a animar al equipo! Kādu mudināt kaut ko darīt — alentar a + infinitīvs: Me alentó a seguir."
+  ]
+ },
+ "b1:40": {
+  "explanation": [
+   "Galvenā doma: suspender nozīmē pārtraukt, atlikt (pasākumu, spēli): Suspendieron el partido por la lluvia.",
+   "Meksikā saka reprobar: Reprobé Matemáticas, Spānijā — suspender: Suspendí Matemáticas.",
+   "Pārtraukt runātāju, darbu — interrumpir; atcelt pavisam — cancelar; nolauzt — romper."
+  ],
+  "tip": [
+   "Eksāmenā: aprobar — nokārtot, reprobar — izkrist.",
+   "Pasākumu — suspender; runātāju — interrumpir."
+  ]
+ },
+ "b1:69": {
+  "explanation": [
+   "Galvenā doma: demoler nozīmē nojaukt (ēku, tiltu): Van a demoler el edificio viejo.",
+   "Lokās ar o → ue: demuelo, demueles, demuele, demolemos, demuelen; subjuntivo que demuela. Nojaukšana — la demolición.",
+   "Līdzīgi — derribar (nogāzt, nojaukt). Noraut, izraut (lapu, augu) — arrancar."
+  ]
+ },
+ "b1:85": {
+  "explanation": [
+   "Galvenā doma: reproducir nozīmē atskaņot (ierakstu, video) un arī atveidot, kopēt: Reproduce el video otra vez.",
+   "Lokās kā conducir: reproduzco, reproduces; indefinido reproduje, reprodujo; subjuntivo que reproduzca. Atskaņošana — la reproducción.",
+   "Ikdienā mūziku „ieslēdz” ar poner: Pon esa canción."
+  ]
+ },
+ "b1:86": {
+  "explanation": [
+   "Galvenā doma: concertar nozīmē vienoties, sarunāt (tikšanos, cenu): concertar una cita con el médico.",
+   "Lokās ar e → ie: concierto, conciertas, concierta, concertamos, conciertan; subjuntivo que concierte.",
+   "Ikdienā: norunāt tikties — quedar; vienoties — acordar, ponerse de acuerdo."
+  ]
+ },
+ "b1:88": {
+  "explanation": [
+   "Galvenā doma: estrellarse nozīmē nogāzties, avarēt, ietriekties: El avión se estrelló. Bez se estrellar nozīmē kaut ko sasist: Estrelló el vaso contra la pared.",
+   "Regulārs darbības vārds. Ietriekties kaut kur — estrellarse contra: Se estrelló contra un árbol.",
+   "Datoram „uzkārties” — bloquearse vai trabarse: Se me trabó la computadora. Nokrist — caerse."
+  ]
+ },
+ "b1:108": {
+  "explanation": [
+   "Galvenā doma: divertirse nozīmē izklaidēties, labi pavadīt laiku: Nos divertimos mucho en la fiesta.",
+   "Lokās kā divertir, ar se: me divierto, te diviertes, se divierte; indefinido se divirtió; pavēles izteiksme diviértete (Izklaidējies!).",
+   "Ikdienā Meksikā bieži saka pasarla bien: ¡Que la pases bien! Sarunvalodā — pasarla increíble (lieliski izklaidēties)."
+  ],
+  "tip": [
+   "Novēlējums: ¡Diviértete! vai ¡Que la pases bien!",
+   "Pretējs — aburrirse."
+  ]
+ },
+ "b1:114": {
+  "explanation": [
+   "Galvenā doma: lindar con nozīmē robežoties ar: España linda con Francia. Vienmēr ar con.",
+   "Regulārs darbības vārds. Tas pats — limitar con. Blakus esošs — colindante: el terreno colindante.",
+   "Valsts robeža — la frontera. Meksikā lindo nozīmē jauks — tas ir cits vārds."
+  ]
+ },
+ "b1:157": {
+  "tip": [
+   "Pieteikums (darbam, stipendijai) — la solicitud.",
+   "Iesniegums iestādei Meksikā — la solicitud."
+  ]
+ },
+ "b1:191": {
+  "explanation": [
+   "Galvenā doma: el encargo nozīmē uzdevumu, pasūtījumu, ko kāds uztic: Tengo un encargo para ti. Pēc pasūtījuma — por encargo.",
+   "Vīriešu dzimte; daudzskaitlī los encargos. Darbības vārds — encargar (uzdot, pasūtīt).",
+   "Preču pasūtījums — el pedido; darba uzdevums — la tarea; sīki ikdienas darbiņi — los mandados."
+  ],
+  "important": [
+   "Encargo — kāda uzticēts uzdevums; tarea — darbs, pienākums.",
+   "Sīki darbiņi pilsētā — los mandados."
+  ]
+ },
+ "b1:200": {
+  "explanation": [
+   "Galvenā doma: alterarse nozīmē uztraukties, sadusmoties, zaudēt mieru: No te alteres. Bez se alterar nozīmē satraukt kādu vai mainīt kaut ko: Alteró los planes.",
+   "Regulārs darbības vārds. Satraukts — alterado: Estaba muy alterado.",
+   "Ikdienā: dusmoties — enojarse; nervozēt — ponerse nervioso."
+  ]
+ },
+ "b1:225": {
+  "explanation": [
+   "Galvenā doma: el extracto nozīmē izrakstu (no konta, dokumenta) un ekstraktu: extracto de vainilla.",
+   "Vīriešu dzimte; daudzskaitlī los extractos.",
+   "Teksta fragments — el fragmento. Izvākšanās no dzīvokļa — la mudanza."
+  ],
+  "tip": [
+   "Bankas izraksts — el estado de cuenta.",
+   "Teksta daļa — el fragmento."
+  ],
+  "important": [
+   "Raksta ar x un ct: extracto.",
+   "Meksikā saka el estado de cuenta, Spānijā — el extracto bancario."
+  ]
+ },
+ "b1:254": {
+  "explanation": [
+   "Galvenā doma: encomendar nozīmē uzticēt, uzdot kādam (svarīgu darbu): Le encomendaron la investigación. Formāls vārds.",
+   "Lokās ar e → ie: encomiendo, encomiendas, encomienda, encomendamos, encomiendan; subjuntivo que encomiende.",
+   "Ikdienā saka encargar: Me encargó comprar el pan."
+  ],
+  "important": [
+   "Tagadnē ie: encomienda, nevis encomenda.",
+   "La encomienda Meksikā nozīmē arī pasta sūtījumu."
+  ]
  },
  "b1:258": {
   "explanation": [
-   "Galvenā doma: peldbaseins Meksikā ir la alberca: Vamos a la alberca.",
-   "Spānijā un citur saka la piscina; Meksikā to saprot. El vaso parasti nozīmē glāzi.",
-   "Citas nozīmes vārdam „baseins”: upes baseins — la cuenca. Iegurnis — la pelvis; izlietne — el lavabo."
+   "Galvenā doma: Meksikā saka la alberca, Spānijā — la piscina.",
+   "Ikdienā vienkārši saka la alberca. El vaso parasti nozīmē glāzi.",
+   "Citās nozīmēs: izlietne — el lavabo; iegurnis — la pelvis; upes baseins — la cuenca."
   ],
   "tip": [
-   "Peldbaseins — la alberca; upes baseins — la cuenca.",
+   "Ikdienā — la alberca; tehniski — el vaso de la alberca.",
    "Izlietne — el lavabo."
   ],
-  "important": [
-   "Alberca ir sieviešu dzimtē: la alberca.",
-   "Tualete Meksikā ir el baño; el lavabo ir izlietne."
-  ],
   "comparison": {
-   "0": {
-    "word": "nadar",
-    "meaning": "peldēt",
-    "example": "Me gusta nadar. – Man patīk peldēt."
-   },
    "1": {
     "word": "el baño",
-    "meaning": "tualete; vannasistaba",
+    "meaning": "tualete",
     "example": "¿Dónde está el baño? – Kur ir tualete?"
    }
   }
  },
+ "b1:270": {
+  "explanation": [
+   "Galvenā doma: enterrar nozīmē apglabāt, aprakt (zemē): Lo enterraron en su pueblo.",
+   "Lokās ar e → ie: entierro, entierras, entierra, enterramos, entierran; subjuntivo que entierre. Bēres — el entierro, el funeral.",
+   "Pretējais — desenterrar (izrakt). Kremēt — incinerar. Kapsēta — el panteón."
+  ]
+ },
+ "b1:292": {
+  "explanation": [
+   "Galvenā doma: regar nozīmē aplaistīt (augus, dārzu, laukus): Riega el pasto en la noche.",
+   "Lokās ar e → ie: riego, riegas, riega; indefinido regué, regó; subjuntivo que riegue. Lejkanna — la regadera; šļūtene — la manguera; apūdeņošana — el riego.",
+   "Ēdienu var „aplaistīt” ar dzērienu: una comida regada con vino. Panākumus atzīmēt (ar dzērienu) — celebrarlo, brindar."
+  ]
+ },
+ "b1:330": {
+  "explanation": [
+   "Galvenā doma: estar ocupado nozīmē būt aizņemtam (vieta, telpa, cilvēks šobrīd): El asiento está ocupado. Vienmēr ar estar.",
+   "Formas: ocupado, ocupada, ocupados, ocupadas. Pretējs — libre: ¿Está libre esta silla?",
+   "Telefons aizņemts — está ocupado; viesnīca bez brīvām vietām — completo. Sviestmaize ar pildījumu — la torta."
+  ],
+  "tip": [
+   "Vieta aizņemta — estar ocupado; brīva — estar libre.",
+   "Telefons aizņemts — está ocupado."
+  ]
+ },
+ "b1:375": {
+  "explanation": [
+   "Galvenā doma: procurar ar lietvārdu nozīmē sagādāt, nodrošināt (formāli): Le procuró un buen trabajo. Ar infinitīvu — censties: Procura llegar a tiempo.",
+   "Regulārs darbības vārds. Procurar que + subjuntivo — gādāt, lai: Procura que no se entere.",
+   "Ikdienā „sagādāt, dabūt” — conseguir: ¿Me puedes conseguir boletos?"
+  ]
+ },
+ "b1:376": {
+  "explanation": [
+   "Galvenā doma: estar atareado nozīmē būt aizņemtam ar darbiem: Ahora estoy atareada. Vienmēr ar estar.",
+   "Formas: atareado, atareada, atareados, atareadas. Nāk no la tarea (darbs, uzdevums).",
+   "Ikdienā biežāk saka ocupado: Estoy muy ocupado esta semana."
+  ],
+  "tip": [
+   "Daudz darba — estar atareado vai ocupado.",
+   "Vienmēr ar estar."
+  ],
+  "comparison": {
+   "1": {
+    "meaning": "aizņemts"
+   }
+  }
+ },
+ "b1:382": {
+  "explanation": [
+   "Galvenā doma: la queja nozīmē sūdzību (izteiktu neapmierinātību): Tengo una queja. Oficiāla sūdzība, pretenzija — la reclamación.",
+   "Abi sieviešu dzimtē. Meksikā par veikalu vai restorānu sūdzas Profeco (patērētāju tiesību aizsardzības iestādē).",
+   "Veselības sūdzības, nelielas kaites — las molestias: Tengo molestias en la espalda."
+  ]
+ },
+ "b1:396": {
+  "tip": [
+   "Eksāmens: aprobar / reprobar.",
+   "Ikdienā „ir, eksistē” — hay."
+  ]
+ },
+ "b1:421": {
+  "explanation": [
+   "Galvenā doma: mover nozīmē kustināt, pārvietot: No puedo mover el brazo. Ar se — kustēties: ¡No te muevas!",
+   "Lokās ar o → ue: muevo, mueves, mueve, movemos, mueven; subjuntivo que mueva; pavēles izteiksme muévete (Pakusties!, sarunā arī Pasteidzies!).",
+   "Aizkustināt (emocionāli) — emocionar, conmover: La película me emocionó."
+  ]
+ },
+ "b1:443": {
+  "explanation": [
+   "Galvenā doma: la pantalla nozīmē ekrānu (datora, telefona, televizora, kino): La pantalla del celular está rota.",
+   "Sieviešu dzimte; daudzskaitlī las pantallas. Skārienekrāns — la pantalla táctil. Ekrānuzņēmums — la captura de pantalla.",
+   "Datora monitors — el monitor. Lielais ekrāns (kino) — la gran pantalla."
+  ]
+ },
+ "b1:465": {
+  "explanation": [
+   "Galvenā doma: el bloque nozīmē bloku (akmens, betona): un bloque de concreto. Daudzdzīvokļu māja Meksikā — el edificio de departamentos. Visi kopā — en bloque.",
+   "Vīriešu dzimte; daudzskaitlī los bloques.",
+   "Piezīmju bloks — el bloc (de notas). Pilsētas kvartāls — la manzana: Da una vuelta a la manzana."
+  ],
+  "tip": [
+   "Daudzdzīvokļu māja — edificio de departamentos.",
+   "Piezīmēm — el bloc; kvartāls — la manzana."
+  ],
+  "important": [
+   "Bloque (ar -que) un bloc (piezīmēm) ir dažādi vārdi.",
+   "Pilsētas kvartāls Meksikā ir la manzana, nevis bloque."
+  ]
+ },
+ "b1:474": {
+  "important": [
+   "Varavīksni RAE iesaka rakstīt kopā: arcoíris (pieļaujams arī arco iris).",
+   "Futbolā vārti Latīņamerikā ir el arco; Meksikā — la portería."
+  ]
+ },
+ "b1:489": {
+  "explanation": [
+   "Galvenā doma: el incendio nozīmē ugunsgrēku: un incendio forestal (meža ugunsgrēks). Izraisīt ugunsgrēku — provocar un incendio.",
+   "Vīriešu dzimte; daudzskaitlī los incendios. Aizdedzināt — incendiar; nodzēst — apagar.",
+   "Ļaunprātīga dedzināšana — el incendio intencionado. Ugunsdzēsēji — los bomberos (tālrunis Meksikā 911)."
+  ]
+ },
+ "b1:495": {
+  "explanation": [
+   "Galvenā doma: quebrar nozīmē lauzt, salauzt (literārāk) un bankrotēt (par uzņēmumu): La empresa quebró. Bankrots — la quiebra.",
+   "Lokās ar e → ie: quiebro, quiebras, quiebra, quebramos, quiebran; subjuntivo que quiebre.",
+   "Ikdienā Spānijā „lauzt” — romper: Me he roto el brazo. Meksikā quebrar lieto biežāk."
+  ]
+ },
+ "b1:526": {
+  "important": [
+   "Alianza raksta ar z: alianza, alianzas.",
+   "Meksikā laulības gredzenu parasti nēsā uz kreisās rokas."
+  ]
+ },
+ "b1:587": {
+  "explanation": [
+   "Galvenā doma: el hurto ir zādzība bez vardarbības un bez laušanas (piemēram, kabatas zādzība) — juridisks vārds. El robo — zādzība ar laušanu vai vardarbību.",
+   "Ikdienā par jebkuru zādzību saka el robo un robar: Me han robado la cartera. Hurtar (zagt) gandrīz nelieto runā.",
+   "Bruņota laupīšana (bankā, veikalā) — el asalto."
+  ]
+ },
+ "b1:594": {
+  "explanation": [
+   "Galvenā doma: el diploma ir vīriešu dzimtē, lai gan beidzas ar -a: un diploma oficial. Daudzskaitlī — los diplomas.",
+   "Tāpat daudzi grieķu izcelsmes vārdi ar -ma: el problema, el tema, el sistema, el programa, el clima, el idioma.",
+   "Augstskolas grāds Meksikā biežāk ir el título: Tengo el título de ingeniero. Diplomāts — el diplomático."
+  ]
+ },
+ "b1:613": {
+  "tip": [
+   "Zāles — farmacia; tīrīšanas līdzekļi — tlapalería.",
+   "La droga — narkotika."
+  ]
+ },
+ "b1:615": {
+  "explanation": [
+   "Galvenā doma: la presión nozīmē spiedienu (fizisku un psiholoģisku): la presión de los neumáticos, trabajar bajo presión.",
+   "Sieviešu dzimte; daudzskaitlī las presiones. Izdarīt spiedienu — presionar, meter presión.",
+   "Asinsspiedienu Meksikā sarunā sauc la presión: Tengo la presión alta. Druka — la impresión; tipogrāfija — la imprenta."
+  ],
+  "tip": [
+   "Strādāt spriedzē — trabajar bajo presión.",
+   "Asinsspiediens — la presión."
+  ],
+  "important": [
+   "Daudzskaitlī zīme pazūd: presiones.",
+   "Ārsts mēra la presión; la presión arterial ir medicīnisks termins."
+  ],
+  "comparison": {
+   "0": {
+    "meaning": "asinsspiediens"
+   }
+  }
+ },
+ "b1:625": {
+  "explanation": [
+   "Galvenā doma: atravesar nozīmē šķērsot, izbraukt cauri (pilsētai, mežam, tunelim): El tren atraviesa el túnel.",
+   "Lokās ar e → ie: atravieso, atraviesas, atraviesa, atravesamos, atraviesan; subjuntivo que atraviese.",
+   "Pārnestā nozīmē — piedzīvot grūtu laiku: Atraviesa un momento difícil. Ikdienā: cruzar, pasar por."
+  ]
+ },
  "b1:658": {
   "explanation": [
-   "Galvenā doma: apurarse Meksikā nozīmē pasteigties: ¡Apúrate! Nos apuramos para llegar a tiempo.",
-   "Regulārs darbības vārds. Bez se apurar nozīmē steidzināt kādu: No me apures. Formālāk — apresurarse a + infinitīvs.",
+   "Galvenā doma: apurarse nozīmē steigties: Se apuró a salir. Ko darīt — a + infinitīvs.",
+   "Regulārs darbības vārds. Bez se apurar nozīmē paātrināt kaut ko. Ikdienā saka apurarse: ¡Apúrate!",
    "Būt steigā — tener prisa: Tengo prisa. Steidzami — urgente: Es urgente."
   ],
   "tip": [
@@ -605,21 +1923,85 @@
    "Man steidzas — Tengo prisa."
   ],
   "important": [
-   "Spānijā biežāk saka darse prisa: ¡Date prisa!",
+   "Ko darīt — a: se apuró a responder.",
    "Pavēles izteiksmē zīme: apúrate."
+  ]
+ },
+ "b1:669": {
+  "explanation": [
+   "Galvenā doma: el acceso de vehículos nozīmē iebrauktuvi (mašīnām): No te estaciones en el acceso de vehículos.",
+   "Meksikā pie iebrauktuvēm ir zīme No estacionarse — tur stāvēt aizliegts visu diennakti.",
+   "Ieeja kājāmgājējiem — la entrada; iebraukšana (stacijā) — la llegada: El tren está efectuando su llegada."
   ],
-  "comparison": {
-   "0": {
-    "word": "rápido",
-    "meaning": "ātri",
-    "example": "Ven rápido. – Nāc ātri."
-   }
-  }
+  "tip": [
+   "Zīme Meksikā — No estacionarse.",
+   "Ieeja — la entrada."
+  ]
+ },
+ "b1:670": {
+  "explanation": [
+   "Galvenā doma: ocurrírsele a alguien nozīmē ienākt prātā. Ideja ir teikuma priekšmets, persona — vietniekvārds: Se me ocurre una idea (Man ienāk prātā ideja).",
+   "Uzbūve: se + me/te/le/nos/les + ocurrir: Se me ocurrió llamarte. Daudzskaitlī — se me ocurren varias ideas.",
+   "Bez se ocurrir nozīmē notikt: ¿Qué ocurrió? Asprātīga doma — la ocurrencia."
+  ]
+ },
+ "b1:701": {
+  "explanation": [
+   "Galvenā doma: izmantošana — el uso, el empleo: el uso del celular en clase. Likme (spēlē, derībās) — la apuesta.",
+   "Derēt, likt likmi — apostar (o → ue): apuesto, apuestas; Te apuesto lo que quieras (Saderam?).",
+   "Citās nozīmēs: (glābēju, policijas) izsaukums, operācija — la intervención; pašatdeve — la dedicación, el esfuerzo."
+  ]
+ },
+ "b1:709": {
+  "explanation": [
+   "Galvenā doma: encerrar nozīmē ieslēgt, ieslodzīt (cilvēku, dzīvnieku): Encerraron al perro en la cocina.",
+   "Lokās ar e → ie: encierro, encierras, encierra, encerramos, encierran; subjuntivo que encierre.",
+   "Ar se — ieslēgties: Se encerró en su cuarto. Cietumā ielikt — meter en la cárcel. Pamplonā el encierro ir vēršu skrējiens."
+  ]
+ },
+ "b1:809": {
+  "explanation": [
+   "Galvenā doma: renovar nozīmē atjaunot (dokumentu, līgumu, abonementu): Tengo que renovar el pasaporte.",
+   "Lokās ar o → ue: renuevo, renuevas, renueva, renovamos, renuevan; subjuntivo que renueve. Atjaunošana — la renovación.",
+   "Māju, dzīvokli remontēt — remodelar: Estamos remodelando la cocina. Nomainīt — cambiar."
+  ],
+  "tip": [
+   "Dokumentu — renovar; dzīvokli — remodelar.",
+   "Renovación del DNI — personas apliecības atjaunošana."
+  ],
+  "important": [
+   "Tagadnē ue: renuevo, nevis renovo.",
+   "Remonts dzīvoklī — la remodelación, nevis renovación."
+  ]
+ },
+ "b1:819": {
+  "explanation": [
+   "Galvenā doma: estar exhausto nozīmē būt pārgurušam, izsmeltam: Estaba exhausto tras la carrera. Parasti ar estar.",
+   "Formas: exhausto, exhausta, exhaustos, exhaustas. Raksta ar xh: ex-haus-to.",
+   "Ikdienā: agotado, muy cansado; sarunvalodā Meksikā — reventado, muerto: Estoy muerta."
+  ]
+ },
+ "b1:821": {
+  "important": [
+   "Ar y: sustituye, nevis sustitue.",
+   "Meksikā raksta sustituir (retāk substituir)."
+  ]
+ },
+ "b1:825": {
+  "explanation": [
+   "Galvenā doma: ahogarse nozīmē noslīkt un arī aizrīties, smakt: Casi se ahogó en el río. Me ahogo con tanto calor.",
+   "Regulārs, rakstībā g → gu pirms e: me ahogué, que se ahogue. Bez se ahogar nozīmē noslīcināt, nožņaugt.",
+   "Pludmalē glābējs — el salvavidas. Nosmakt (bez gaisa) — asfixiarse."
+  ],
+  "tip": [
+   "Noslīkt — ahogarse; aizrīties — atragantarse.",
+   "Glābējs pludmalē — el salvavidas."
+  ]
  },
  "b1:840": {
   "explanation": [
    "Galvenā doma: por ustedes nozīmē jūsu dēļ (cēlonis): Llegué tarde por ustedes. Para ustedes — jums (saņēmējs): Esto es para ustedes.",
-   "Ustedes der gan vīriešiem, gan sievietēm, gan draugiem, gan svešiem cilvēkiem.",
+   "Meksikā ustedes saka arī draugiem.",
    "Ja vainojot — por culpa de: Por culpa de ustedes perdimos el tren."
   ],
   "tip": [
@@ -627,53 +2009,93 @@
    "Pozitīvi — gracias a ustedes; negatīvi — por culpa de ustedes."
   ],
   "important": [
-   "Pēc prievārda — ustedes, nevis les: para ustedes.",
-   "Spānijā draugiem saka por vosotros."
+   "Pēc prievārda — ustedes, nevis les.",
+   "Vosotros lieto Spānijā; Meksikā — ustedes."
+  ]
+ },
+ "b1:855": {
+  "important": [
+   "Par ēdienu — estar: está soso.",
+   "Salado par cilvēku Meksikā nozīmē „tāds, kam neveicas”."
+  ]
+ },
+ "b1:869": {
+  "explanation": [
+   "Galvenā doma: asir nozīmē satvert, saķert — literārs vārds: La asió del brazo. Ar se — pieķerties: Se asió a la cuerda.",
+   "Neregulāra yo forma asgo un subjuntivo que asga ir ļoti retas; lieto galvenokārt asió, asía, asido.",
+   "Ikdienā: agarrar, tomar (satvert); ietilpt — caber: No cabe en la caja; aptvert, saprast — comprender."
   ],
-  "comparison": {}
+  "tip": [
+   "Ikdienā — agarrar, tomar; literāri — asir.",
+   "Ietilpt — caber."
+  ]
  },
  "b1:872": {
   "explanation": [
-   "Galvenā doma: flojo Meksikā nozīmē slinks: Es muy flojo para estudiar.",
-   "Formas: flojo, floja, flojos, flojas. Slinkums — la flojera vai la pereza: Me da flojera salir (Man slinkums iet ārā).",
-   "Flojo nozīmē arī vaļīgs: El tornillo está flojo. Sapuvis (auglis) — podrido: una manzana podrida."
+   "Galvenā doma: flojo nozīmē slinks: Es muy flojo para estudiar. Sarunvalodā Spānijā biežāk — vago.",
+   "Formas: flojo, floja, flojos, flojas. Slinkums — la flojera: Me da flojera salir (Man slinkums iet ārā).",
+   "Sapuvis (auglis) — podrido: una manzana podrida."
   ],
   "tip": [
-   "Man slinkums… — Me da flojera… vai Me da pereza…",
-   "Cilvēks: ser flojo; vaļīga lieta: estar flojo."
+   "Man slinkums… — Me da flojera…",
+   "Meksikā saka flojo, Spānijā — vago."
   ],
   "important": [
    "Sapuvis nav flojo — tas ir podrido.",
-   "Spānijā slinks ir perezoso, sarunā vago."
+   "Me da flojera + infinitīvs: Me da flojera levantarme."
   ],
   "comparison": {
-   "0": {
-    "word": "holgazán",
-    "meaning": "sliņķis",
-    "example": "¡Qué holgazán eres! – Cik tu esi slinks!"
+   "1": {
+    "word": "la flojera",
+    "meaning": "slinkums",
+    "example": "Qué flojera. – Cik negribas."
    }
   }
  },
+ "b1:908": {
+  "explanation": [
+   "Galvenā doma: remendar nozīmē lāpīt (drēbes, tīklu): Mi abuela remienda los calcetines.",
+   "Lokās ar e → ie: remiendo, remiendas, remienda, remendamos, remiendan; subjuntivo que remiende. Ielāps — el remiendo, el parche.",
+   "Ikdienā: šūt — coser; salabot — arreglar: Hay que arreglar la rueda de la bici."
+  ]
+ },
+ "b1:931": {
+  "explanation": [
+   "Galvenā doma: exigir nozīmē pieprasīt. Ja seko teikums ar que — subjuntivo: Exigió que le regresaran el dinero.",
+   "Rakstībā g → j pirms a, o: exijo, que exija. Prasīgs — exigente; prasība — la exigencia.",
+   "Pieprasīt savu (naudu, tiesības) — reclamar: Reclamó una indemnización."
+  ],
+  "important": [
+   "Pēc exigir que — subjuntivo: que regresen.",
+   "Yo forma: exijo (ar j)."
+  ]
+ },
+ "b1:932": {
+  "explanation": [
+   "Galvenā doma: promover nozīmē veicināt, sekmēt: El ayuntamiento promueve el deporte.",
+   "Lokās ar o → ue: promuevo, promueves, promueve, promovemos, promueven; subjuntivo que promueva.",
+   "Līdzīgi — fomentar (veicināt, attīstīt); atbalstīt (ar naudu, palīdzību) — apoyar. Iegūt (oglēm, naftai) — extraer."
+  ]
+ },
  "b1:972": {
   "explanation": [
-   "Galvenā doma: dzīvnieku barība ir el alimento: alimento para perros. Sauso barību granulās Meksikā ikdienā sauc las croquetas.",
-   "Alimento nozīmē arī cilvēku pārtiku: los alimentos. Ikdienā dzird arī comida para perros / para gatos.",
-   "Yo pienso nozīmē „es domāju” (no pensar). Apģērba odere — el forro."
+   "Galvenā doma: el alimento nozīmē dzīvnieku barību (granulas, sausā barība): alimento para perros.",
+   "Vīriešu dzimte; daudzskaitlī los alimentos. Ikdienā arī comida para perros / para gatos.",
+   "Yo pienso (es domāju, no pensar). Apģērba odere — el forro."
   ],
   "tip": [
-   "Suņu sausā barība — croquetas.",
+   "Dzīvnieku barība — el alimento.",
    "Odere — el forro."
   ],
   "important": [
-   "Las croquetas Spānijā ir ēdiens cilvēkiem (kroketes); Meksikā — arī suņu barība.",
-   "Spānijā dzīvnieku barību sauc el pienso."
-  ],
-  "comparison": {}
+   "Meksikā saka el alimento para perros, Spānijā — el pienso.",
+   "Cilvēku ēdienu nesauc pienso."
+  ]
  },
  "b1:978": {
   "explanation": [
-   "Galvenā doma: de tiempo completo nozīmē pilnas slodzes: un trabajo de tiempo completo. Dzird arī a tiempo completo.",
-   "Pusslodze — medio tiempo. Darba diena — la jornada: jornada laboral.",
+   "Galvenā doma: de tiempo completo nozīmē pilnas slodzes, visas darba dienas: un trabajo de tiempo completo. Tas pats — a tiempo completo.",
+   "La jornada — darba diena: jornada laboral. Pusslodze — medio tiempo.",
    "Visu dienu (ilgi) — todo el día: Estuve todo el día en casa."
   ],
   "tip": [
@@ -681,95 +2103,751 @@
    "Visu dienu — todo el día."
   ],
   "important": [
-   "Spānijā saka jornada completa un media jornada.",
+   "Darba laiks dienā — la jornada laboral; brīvdiena — el día libre.",
    "Medio tiempo lieto bez artikula: trabajo medio tiempo."
+  ]
+ },
+ "b1:994": {
+  "explanation": [
+   "Galvenā doma: ģeogrāfisks apgabals — la región: una región montañosa. Joma, sfēra — el ámbito: en el ámbito de la salud.",
+   "La región — sieviešu dzimte; daudzskaitlī las regiones (bez zīmes).",
+   "Meksikā: el estado — štats (Jalisco, Oaxaca…); el municipio — pašvaldība."
   ],
-  "comparison": {}
+  "tip": [
+   "Ģeogrāfija — la región; joma — el ámbito.",
+   "Meksikas štati — los estados."
+  ]
+ },
+ "b1:1061": {
+  "explanation": [
+   "Galvenā doma: disfrutar de nozīmē baudīt: Disfrutamos de las vacaciones. Bieži lieto arī bez de: Disfruta el momento. Viens pats — priecāties, izbaudīt: ¡Disfruta!",
+   "Regulārs darbības vārds. Formāli — gozar de (baudīt, arī būt ar): Goza de buena salud.",
+   "Novēlējums pie galda — ¡Buen provecho! (Labu apetīti!)."
+  ],
+  "tip": [
+   "Izbaudi! — ¡Disfruta!",
+   "Labu apetīti! — ¡Buen provecho!"
+  ]
+ },
+ "b1:1110": {
+  "explanation": [
+   "Galvenā doma: acostumbrarse a + infinitīvs nozīmē pierast kaut ko darīt: Se acostumbró a madrugar. Ar lietvārdu: acostumbrarse al ruido.",
+   "Atradināties — desacostumbrarse. Iegūt ieradumu — agarrar la costumbre de: Agarré la costumbre de leer en la noche.",
+   "Formālāk — habituarse a. Teiciens: Uno se acostumbra a todo (Pie visa var pierast)."
+  ],
+  "tip": [
+   "Pierast darīt — acostumbrarse a + infinitīvs.",
+   "Iegūt ieradumu — agarrar la costumbre de."
+  ]
+ },
+ "b1:1112": {
+  "explanation": [
+   "Galvenā doma: el veneno nozīmē indi: veneno para ratas. Indīgs (sēne, augs, čūska) — venenoso: un hongo venenoso.",
+   "Saindēt — envenenar. Toksisks (ķīmiska viela) — tóxico. Saindēšanās (ar pārtiku) — la intoxicación.",
+   "Dāvana ir el regalo — nejauc ar vārdiem, kas citās valodās izklausās līdzīgi."
+  ]
+ },
+ "b1:1115": {
+  "explanation": [
+   "Galvenā doma: neliels režģis (ventilācijai, notekai, krāsnij) — la rejilla. Režģis no stieņiem (logam, vārtiem) — la reja: Las ventanas tienen rejas.",
+   "Abi sieviešu dzimtē; daudzskaitlī las rejillas, las rejas. Cietumā — entre rejas.",
+   "Žogs — la cerca; stieņi — los barrotes."
+  ],
+  "important": [
+   "Raksta ar j: reja, rejilla.",
+   "Žogs ap dārzu — cerca, nevis reja (ja tas nav no metāla stieņiem)."
+  ]
+ },
+ "b1:1140": {
+  "explanation": [
+   "Galvenā doma: agarrar nozīmē satvert, saķert (ar roku): Agarró la cuerda con las dos manos.",
+   "Regulārs darbības vārds. Ikdienā Meksikā arī tomar: Toma la bolsa.",
+   "Sniegties pēc kaut kā — alcanzar; ķerties pie (līdzekļa) — echar mano de, recurrir a: Recurrieron a la policía."
+  ],
+  "tip": [
+   "Satvert — agarrar; paņemt — tomar.",
+   "Ķerties pie — recurrir a."
+  ],
+  "important": [
+   "Meksikā coger var būt nepieklājīgs — tur saka agarrar, tomar.",
+   "Recurrir a: recurrió a sus padres."
+  ]
+ },
+ "b1:1144": {
+  "explanation": [
+   "Galvenā doma: instrumenta, naža, pannas kāts — el mango: el mango del cuchillo. Krūzes, somas, groza osa (izliekts rokturis) — el asa: el asa de la taza.",
+   "El asa ir sieviešu dzimtē, bet vienskaitlī ar el (uzsvērtais a): el asa rota, las asas.",
+   "Durvju rokturis: apaļš — la perilla; garens — la manija (Meksikā); atvilktnes rokturis — el tirador."
+  ]
+ },
+ "b1:1194": {
+  "explanation": [
+   "Galvenā doma: la maniobra nozīmē manevru, paņēmienu (ar mašīnu, rokām, arī viltīgu gājienu): Hizo una maniobra para estacionarse.",
+   "Sieviešu dzimte; daudzskaitlī las maniobras. Medicīnā: maniobras de reanimación (atdzīvināšana).",
+   "Vienkārša kustība — el gesto; viltība, triks — el truco. „Ar vienu kustību, ātri” — en un momento, en un periquete."
+  ]
+ },
+ "b1:1247": {
+  "explanation": [
+   "Galvenā doma: editar nozīmē izdot (grāmatu, disku) un arī rediģēt (tekstu, video): La editorial editó su primera novela.",
+   "Regulārs darbības vārds. Izdevniecība — la editorial (sieviešu dzimte); el editorial — ievadraksts avīzē.",
+   "Publicēt — publicar; izdot atpakaļ (atlikumu) — regresar: Me regresó el cambio."
+  ],
+  "tip": [
+   "Izdevniecība — la editorial.",
+   "Atlikumu izdot — regresar el cambio."
+  ]
+ },
+ "b1:1305": {
+  "explanation": [
+   "Galvenā doma: el homosexual, la homosexual — viena forma abām dzimtēm, dzimti rāda artikuls. Kā īpašības vārds: una pareja homosexual.",
+   "Daudzskaitlī — los homosexuales. Pretējs — heterosexual.",
+   "Meksikā viendzimuma laulības ir atļautas visos štatos kopš 2022. gada (matrimonio igualitario). Ikdienā bieži lieto arī vārdus gay un lesbiana."
+  ]
+ },
+ "b1:1312": {
+  "explanation": [
+   "Galvenā doma: el aula nozīmē mācību telpu, auditoriju (skolā, universitātē): El aula 12 está en el segundo piso. Sieviešu dzimte, bet vienskaitlī ar el.",
+   "Daudzskaitlī — las aulas. Universitātes lielā zāle — el aula magna (īpašības vārds sieviešu dzimtē).",
+   "Ikdienā skolā saka arī la clase. Aktu zāle — el auditorio."
+  ]
+ },
+ "b1:1314": {
+  "explanation": [
+   "Galvenā doma: el centro extraescolar ir vieta, kur skolēni pavada laiku pēc stundām (pagarinātās dienas grupa, interešu centrs).",
+   "Meksikā biežāk runā par las actividades extraescolares (pulciņi pēc skolas) un la escuela de tiempo completo (skola ar pagarinātu dienu).",
+   "Bērnudārzs mazākajiem — la guardería; rotaļu istaba, rotaļu centrs — la ludoteca."
+  ]
+ },
+ "b1:1418": {
+  "explanation": [
+   "Galvenā doma: lamentarse nozīmē vaimanāt, žēloties: Se lamenta de su mala suerte. Par ko — de.",
+   "Regulārs darbības vārds. Bez se lamentar nozīmē nožēlot: Lamento lo ocurrido.",
+   "Ikdienā: sūdzēties — quejarse; sarunā par vaimanātāju — llorón, quejumbroso."
+  ]
+ },
+ "b1:1497": {
+  "explanation": [
+   "Galvenā doma: el núcleo nozīmē kodolu (atoma, šūnas, grupas): el núcleo de la célula, el núcleo familiar.",
+   "Vīriešu dzimte; daudzskaitlī los núcleos. Lietas būtība — el meollo: el meollo del asunto.",
+   "Augļa kauliņš: liels (persikam, olīvai) — el hueso; mazi (ābolam, vīnogai) — las semillas."
+  ],
+  "tip": [
+   "Atoma, ģimenes kodols — núcleo.",
+   "Augļa kauliņš — hueso; sēkliņas — semillas."
+  ]
+ },
+ "b1:1508": {
+  "explanation": [
+   "Galvenā doma: volcar nozīmē apgāzt, apgāzties (mašīnai, laivai, glāzei): El camión volcó en la curva. Izbērt (no trauka) — volcar: Vuelca la masa en el molde.",
+   "Lokās ar o → ue: vuelco, vuelcas, vuelca, volcamos, vuelcan; rakstībā c → qu pirms e: volqué, que vuelque.",
+   "Pārnestā nozīmē volcarse en — pilnībā nodoties: Se vuelca en su trabajo. Sasvērt — inclinar; izliet — echar."
+  ]
+ },
+ "b1:1518": {
+  "explanation": [
+   "Galvenā doma: arreglárselas nozīmē tikt galā, iztikt: Me las arreglo solo. Vienmēr ar se + las.",
+   "Formas: me las arreglo, te las arreglas, se las arregla, nos las arreglamos. Bez šiem vārdiem arreglar nozīmē salabot, sakārtot.",
+   "Izkulties no grūtībām — salir adelante."
+  ]
+ },
+ "b1:1569": {
+  "explanation": [
+   "Galvenā doma: la coma (sieviešu dzimte) nozīmē komatu: Pon una coma aquí. El coma (vīriešu dzimte) — koma (medicīnā): Estuvo en coma dos días.",
+   "Daudzskaitlī — las comas. Meksikā decimāldaļas raksta ar punktu: 3.5 (tres punto cinco).",
+   "Punkts — el punto; semikols — el punto y coma; kols — los dos puntos."
+  ],
+  "tip": [
+   "La coma — rakstos; el coma — slimnīcā.",
+   "Decimāldaļa: tres punto cinco."
+  ],
+  "important": [
+   "Dzimte maina nozīmi: la coma / el coma.",
+   "Meksikā decimāldaļas raksta ar punktu: 3.5 (tres punto cinco)."
+  ]
+ },
+ "b1:1570": {
+  "important": [
+   "Daudzskaitlī ar zīmi: órdenes.",
+   "Meksikā restorānā la orden ir arī pasūtījums vai porcija: una orden de tacos."
+  ]
  },
  "b1:1664": {
   "explanation": [
-   "Galvenā doma: renunciar nozīmē aiziet no darba vai atkāpties no amata pēc paša vēlēšanās: El ministro renunció ayer. Renunció a su cargo.",
-   "Regulārs darbības vārds: renuncio, renuncias, renuncia; indefinido renunció. Atlūgums, atkāpšanās — la renuncia; iesniegt atlūgumu — presentar la renuncia.",
-   "Ikdienā saka arī dejar el trabajo. Atlaist darbinieku — despedir (to dara darba devējs)."
+   "Galvenā doma: renunciar nozīmē atkāpties no amata, aiziet no darba pēc paša vēlēšanās: El ministro renunció ayer. Bieži par augstu amatu: renunciar a su cargo.",
+   "Regulārs darbības vārds: renuncio, renuncias, renuncia; indefinido renunció. Atkāpšanās — la renuncia; iesniegt atlūgumu — presentar la renuncia.",
+   "Par parastu darbu ikdienā biežāk saka dejar el trabajo. Atlaist darbinieku — despedir (to dara darba devējs)."
   ],
   "tip": [
    "Iesniegt atlūgumu — presentar la renuncia.",
    "Pats aiziet — renunciar, dejar el trabajo; tevi atlaiž — te despiden."
   ],
   "important": [
-   "No amata — ar a: renunciar a su cargo.",
-   "Spānijā par atkāpšanos no amata saka dimitir."
+   "Renunciar dara darbinieks pats; despedir — darba devējs.",
+   "Meksikā saka renunciar a su cargo, Spānijā — dimitir de su cargo."
+  ]
+ },
+ "b1:1678": {
+  "important": [
+   "Meksikā saka el ciclo escolar, Spānijā — el curso escolar.",
+   "Valūtas kursu nesauc par curso."
+  ]
+ },
+ "b1:1689": {
+  "explanation": [
+   "Galvenā doma: acurrucarse nozīmē saritināties, piekļauties kādam, paglausties: El niño se acurrucó junto a su madre. Gandrīz vienmēr ar se.",
+   "Regulārs darbības vārds, bet rakstībā c → qu pirms e: me acurruqué, que se acurruque. Pie kā — junto a vai contra.",
+   "Apskaut — abrazar; glāstīt — acariciar; samīļot — apapachar."
   ],
-  "comparison": {}
+  "tip": [
+   "Saritināties zem segas — acurrucarse bajo la cobija.",
+   "Apskāviens — un abrazo."
+  ]
+ },
+ "b1:1703": {
+  "explanation": [
+   "Galvenā doma: el almacén nozīmē noliktava: Los productos están en el almacén. Uzglabāt noliktavā — almacenar.",
+   "Vīriešu dzimte; daudzskaitlī los almacenes (bez zīmes uz e). Universālveikals — las tiendas departamentales.",
+   "Nometne — el campamento. Mājās pieliekamais — la bodega; pārtikas pieliekamais — la despensa."
+  ],
+  "tip": [
+   "Universālveikals — la tienda departamental.",
+   "Uzglabāt — almacenar."
+  ]
+ },
+ "b1:1710": {
+  "important": [
+   "Matu krāsai saka castaño, nevis café.",
+   "Castaño de Indias ir zirgkastaņa — tās augļi nav ēdami."
+  ]
  },
  "b1:1711": {
   "explanation": [
-   "Galvenā doma: los costos nozīmē izmaksas: Los costos de producción han subido. Spānijā saka costes.",
+   "Galvenā doma: los costos nozīmē izmaksas: Los costos de producción han subido. Spānijā saka coste, Latīņamerikā — costo.",
    "Vienskaitlī el costo — kopējā cena par kaut ko: el costo de la vida (dzīves dārdzība). Maksāt — costar (o → ue): ¿Cuánto cuesta?",
    "Cena veikalā — el precio; izdevumi — los gastos: gastos de envío (piegādes maksa)."
   ],
   "tip": [
    "Dzīves dārdzība — el costo de la vida.",
    "Piegādes maksa — gastos de envío."
+  ]
+ },
+ "b1:1788": {
+  "explanation": [
+   "Galvenā doma: tentar nozīmē vilināt, kārdināt: Me tienta ese pastel (Mani vilina tā kūka). Bieži lieto kā gustar — ar me, te, le.",
+   "Tagadnē e → ie: tiento, tientas, tienta, tentamos, tientan; subjuntivo que tiente. Indefinido regulārs: tenté, tentó.",
+   "Kārdinājums — la tentación; vilinošs — tentador: una oferta tentadora. Mēģināt — intentar (tas ir regulārs!)."
+  ]
+ },
+ "b1:1797": {
+  "explanation": [
+   "Galvenā doma: loterijas loze spāniski ir el billete de lotería; Meksikā bieži pērk el cachito. Liktenis — la suerte vai el destino.",
+   "La suerte nozīmē arī veiksmi: ¡Buena suerte! Mest lozes — echar a suertes. Ja loze krīt uz tevi — tocar: Me tocó a mí.",
+   "Laimēt loterijā — tocar la lotería. El billete bez papildinājuma ir braukšanas biļete vai banknote."
   ],
   "important": [
-   "Meksikā costo, Spānijā coste — nozīme ir tā pati.",
-   "Costar ir neregulārs: cuesta, cuestan."
+   "Billete pats par sevi ir biļete vai banknote; loze — billete de lotería vai cachito.",
+   "Suerte nozīmē gan likteni, gan veiksmi: tener suerte — veikties."
+  ]
+ },
+ "b1:1800": {
+  "explanation": [
+   "Galvenā doma: resolver nozīmē atrisināt (problēmu, uzdevumu, jautājumu): Hemos resuelto el problema. Sinonīms — solucionar.",
+   "Tagadnē o → ue: resuelvo, resuelves, resuelve, resolvemos, resuelven; subjuntivo que resuelva. Participio neregulārs — resuelto. Indefinido regulārs: resolví.",
+   "Izšķīdināt — disolver (lokās tāpat: disuelto). Atraisīt mezglu — desatar. Nopirkt biļeti — sacar un billete."
+  ]
+ },
+ "b1:1801": {
+  "explanation": [
+   "Galvenā doma: soltar nozīmē atlaist, palaist vaļā (ko tur rokās vai kas piesiets): ¡Suelta la cuerda! Pretējs — agarrar, sujetar.",
+   "Tagadnē o → ue: suelto, sueltas, suelta, soltamos, sueltan; subjuntivo que suelte. Participio regulārs — soltado: Han soltado al preso.",
+   "Pārnestā nozīmē — pēkšņi izdvest: soltar una carcajada (skaļi iesmieties), soltar un taco (nolamāties). Ar se — sākt kaut ko darīt pašam: se soltó a andar."
+  ]
+ },
+ "b1:1816": {
+  "explanation": [
+   "Galvenā doma: segar nozīmē pļaut (zāli, labību): segar el trigo. Zālienu ikdienā biežāk „griež” — cortar el pasto.",
+   "Tagadnē e → ie: siego, siegas, siega, segamos, siegan. Rakstībā g → gu pirms e: indefinido segué; subjuntivo que siegue.",
+   "Pļauja — la siega; zāles pļāvējs — la podadora de pasto. Pārnestā nozīmē segar — pārtraukt, nopļaut: segar una vida."
   ],
-  "comparison": {}
+  "tip": [
+   "Zālienu pļaut — cortar el pasto.",
+   "Indefinido 1. personā: segué (ar u)."
+  ]
+ },
+ "b1:1817": {
+  "explanation": [
+   "Galvenā doma: moler nozīmē samalt (kafiju, graudus, piparus): moler café. Samalts — molido: café molido.",
+   "Tagadnē o → ue: muelo, mueles, muele, molemos, muelen; subjuntivo que muela. Participio regulārs — molido.",
+   "Gaļu samalt — moler: carne molida. Sarunvalodā estar molido — būt pilnīgi nogurušam."
+  ],
+  "tip": [
+   "Malta kafija — café molido.",
+   "Malta gaļa — carne molida."
+  ],
+  "important": [
+   "Tagadnē ue: muelo, muele; participio regulārs — molido.",
+   "Maltai gaļai saka carne molida, nevis picada."
+  ]
+ },
+ "b1:1860": {
+  "explanation": [
+   "Galvenā doma: por mí nozīmē „manis pēc” — man nav iebildumu: Por mí, podemos salir ya. Bieži: Por mí, está bien; Por mí no hay problema.",
+   "Por mí nozīmē arī „manis dēļ, man par labu”: Lo hizo por mí. Tāpat por ti, por él, por nosotros…",
+   "Para mí izsaka personisku viedokli (manuprāt) vai saņēmēju: Para mí, es el mejor; Este regalo es para mí."
+  ],
+  "important": [
+   "Por mí, está bien — piekrišana; Para mí, sí — viedoklis.",
+   "Mí ar zīmi ir vietniekvārds (por mí), mi bez zīmes — „mans” (mi casa)."
+  ]
+ },
+ "b1:1870": {
+  "important": [
+   "Baznīcas mise ir misa, nevis feria.",
+   "Feria Meksikā nozīmē arī pilsētas svētkus ar atrakcijām."
+  ]
+ },
+ "b1:1971": {
+  "explanation": [
+   "Galvenā doma: tender a nozīmē sliekties, tiekties uz kaut ko: Tiende a exagerar (Viņam ir tieksme pārspīlēt). Pēc a — infinitīvs vai lietvārds.",
+   "Tagadnē e → ie: tiendo, tiendes, tiende, tendemos, tienden; subjuntivo que tienda. Bez a tender nozīmē arī izkārt veļu — tender la ropa.",
+   "Fiziski noliekties — inclinarse: Se inclinó hacia delante. Mēgt kaut ko darīt — soler: Suelo cenar tarde."
+  ]
+ },
+ "b1:2058": {
+  "tip": [
+   "Pāvests — el papa; tētis — el papá.",
+   "Meksikā kartupelis — la papa."
+  ],
+  "comparison": {
+   "1": {
+    "meaning": "kartupelis (Meksikā)"
+   }
+  }
+ },
+ "b1:2210": {
+  "tip": [
+   "Izcelties — destacar por, sobresalir en.",
+   "Izcils vērtējums Meksikā — diez."
+  ]
+ },
+ "b1:2224": {
+  "explanation": [
+   "Galvenā doma: la cuota nozīmē regulāra iemaksa, maksājums: la cuota mensual del gimnasio. Arī biedra nauda — cuota de socio.",
+   "Sieviešu dzimte; daudzskaitlī las cuotas. Pirkt uz nomaksu — comprar en abonos; viena iemaksa — un abono.",
+   "Ikmēneša maksa (par skolu, īri) — la mensualidad. Statistikā likme — la tasa: la tasa de desempleo (bezdarba līmenis)."
+  ],
+  "tip": [
+   "Uz nomaksu — en abonos.",
+   "Biedra nauda — cuota de socio."
+  ],
+  "important": [
+   "Atsevišķu iemaksu kredītā Meksikā bieži sauc abono.",
+   "Procentu likme ir tipo de interés, nevis cuota."
+  ]
+ },
+ "b1:2236": {
+  "explanation": [
+   "Galvenā doma: la embriaguez nozīmē reibums, piedzēruša cilvēka stāvoklis — tas ir formāls vārds: manejar en estado de embriaguez.",
+   "Sieviešu dzimte. Ikdienā saka la borrachera: Se puso una borrachera tremenda. Paģiras — la cruda.",
+   "Pārnestā nozīmē — sajūsma, apreibums: la embriaguez del éxito; ikdienā — la euforia."
+  ],
+  "tip": [
+   "Braukšana reibumā — manejar en estado de embriaguez.",
+   "Paģiras — la cruda."
+  ]
+ },
+ "b1:2251": {
+  "explanation": [
+   "Galvenā doma: nokārtot lietu spāniski — organizar vai arreglar: Yo organizo el viaje; Ya lo he arreglado todo. Regulēt procesu — regular: regular la temperatura, regular el tránsito.",
+   "Abi regulāri; organizar rakstībā z → c pirms e: organicé. Regular ir arī īpašības vārds — „regulārs” vai sarunvalodā „tā nekas, viduvēji”.",
+   "Ar likumu noteikt — regular: la ley regula… Noteikums — la regla; nolikums — el reglamento."
+  ]
+ },
+ "b1:2275": {
+  "explanation": [
+   "Galvenā doma: rasgar nozīmē saplēst (audumu, papīru): Rasgó la carta en pedazos. Rasgarse — saplīst pašam vai nejauši: Se me rasgó la camisa.",
+   "Regulārs darbības vārds, rakstībā g → gu pirms e: rasgué. Ar „se me…” izsaka nejaušību: Se me ha rasgado el pantalón (Man saplīsa bikses).",
+   "Ikdienā plēst, saplēst — arī romper; izraut, noraut — arrancar: arrancar una hoja; stipri vilkt — jalar."
+  ]
+ },
+ "b1:2330": {
+  "explanation": [
+   "Galvenā doma: rodar nozīmē ripot, velties: La pelota rodó hasta la calle. Arī uzņemt filmu — rodar una película.",
+   "Tagadnē o → ue: ruedo, ruedas, rueda, rodamos, ruedan; subjuntivo que ruede. Indefinido regulārs: rodó.",
+   "Filmēšana — el rodaje. Satīt rullī — enrollar: enrollar la alfombra. Ripot pa zemi — rodar por el suelo."
+  ]
+ },
+ "b1:2335": {
+  "explanation": [
+   "Galvenā doma: tostar nozīmē grauzdēt, apcept līdz brūnganam: tostar el pan, tostar almendras. Grauzdiņš — el pan tostado.",
+   "Tagadnē o → ue: tuesto, tuestas, tuesta, tostamos, tuestan; subjuntivo que tueste. Indefinido regulārs: tosté.",
+   "Tosteris — la tostadora. Cept gaļu krāsnī vai uz grila — asar; cept eļļā — freír."
+  ],
+  "tip": [
+   "Grauzdiņš — el pan tostado.",
+   "Tosteris — la tostadora."
+  ]
+ },
+ "b1:2369": {
+  "explanation": [
+   "Galvenā doma: sēkla ikdienā spāniski ir la semilla; la simiente nozīmē to pašu, bet to lieto lauksaimniecībā un grāmatu valodā. Sēja (darbs vai laiks) — la siembra.",
+   "Abi vārdi sieviešu dzimtē; daudzskaitlī las simientes, las siembras. Sējas laiks — época de siembra.",
+   "Pārnestā nozīmē — sākums, dīglis: la simiente de la discordia. Grauds — el grano; kauliņi augļos — las semillas."
+  ]
+ },
+ "b1:2372": {
+  "explanation": [
+   "Galvenā doma: sembrar nozīmē sēt: sembrar trigo, sembrar zanahorias. Iestādīt (stādu, koku) — plantar.",
+   "Tagadnē e → ie: siembro, siembras, siembra, sembramos, siembran; subjuntivo que siembre. Indefinido regulārs: sembré, sembró.",
+   "Pārnestā nozīmē — izraisīt, izplatīt: sembrar el pánico, sembrar dudas."
+  ]
+ },
+ "b1:2406": {
+  "explanation": [
+   "Galvenā doma: resonar nozīmē atbalsoties, skaļi skanēt: Sus pasos resonaban en el pasillo.",
+   "Tagadnē o → ue: resueno, resuenas, resuena, resonamos, resuenan; subjuntivo que resuene. Indefinido regulārs: resonó.",
+   "Atbalss — el eco; dārdēt — retumbar. Magnētiskās rezonanses izmeklējums — una resonancia: Me han hecho una resonancia."
+  ]
+ },
+ "b1:2545": {
+  "explanation": [
+   "Galvenā doma: fluctuar nozīmē svārstīties (cenām, temperatūrai, skaitļiem): Los precios fluctúan mucho.",
+   "Regulārs, bet ar zīmi uz ú vienskaitlī un 3. personā daudzskaitlī: fluctúo, fluctúas, fluctúa, fluctuamos, fluctúan. Svārstības — las fluctuaciones.",
+   "Ikdienā arī variar vai oscilar. Grīļoties — tambalearse; svārstīties izvēlē — dudar."
+  ]
+ },
+ "b1:2596": {
+  "explanation": [
+   "Galvenā doma: enviar nozīmē sūtīt: enviar un paquete, enviar un correo. Ikdienā bieži saka mandar: Te mando un mensaje.",
+   "Regulārs, bet ar zīmi uz í vienskaitlī un 3. personā daudzskaitlī: envío, envías, envía, enviamos, envían; subjuntivo que envíe.",
+   "Pārraidīt signālu, raidījumu — emitir, transmitir: La radio emite todo el día. Sūtījums, piegāde — el envío."
+  ],
+  "tip": [
+   "Sūtu tev… — Te envío / Te mando…",
+   "Tiešraidē — en vivo."
+  ]
+ },
+ "b1:2601": {
+  "explanation": [
+   "Galvenā doma: descender nozīmē nolaisties, kristies, samazināties: Las temperaturas descienden por la noche. Tas ir formālāks vārds; ikdienā saka bajar.",
+   "Tagadnē e → ie: desciendo, desciendes, desciende, descendemos, descienden; subjuntivo que descienda. Indefinido regulārs: descendió.",
+   "Kritums, nolaišanās — el descenso; pēcnācējs — el descendiente: Es descendiente de italianos."
+  ]
+ },
+ "b1:2665": {
+  "explanation": [
+   "Galvenā doma: la tensión nozīmē spriedze — starp cilvēkiem, valstīm vai nervos: Hay mucha tensión en la oficina.",
+   "Sieviešu dzimte; daudzskaitlī las tensiones. Elektrībā — spriegums: alta tensión (augstspriegums). Spānijā sarunvalodā — arī asinsspiediens.",
+   "Aizraujošu spriedzi filmā vai grāmatā bieži sauc el suspenso vai la intriga: una película de suspenso. Satraukums, aizrautība — la emoción."
+  ],
+  "tip": [
+   "Augstspriegums — alta tensión.",
+   "Spriedzes filma — película de suspenso."
+  ],
+  "important": [
+   "Filmas aizraujošo spriedzi bieži sauc suspenso.",
+   "Spānijā la tensión sarunā nozīmē arī asinsspiedienu."
+  ]
+ },
+ "b1:2681": {
+  "explanation": [
+   "Galvenā doma: bloquear nozīmē bloķēt, aizšķērsot: Un camión bloquea la calle. Arī bloķēt karti, telefonu, kontu: He bloqueado la tarjeta.",
+   "Regulārs darbības vārds. Atbloķēt — desbloquear. Ar se — iestrēgt, „uzkārties”: Se me bloqueó el celular.",
+   "Ielu slēgt satiksmei — cortar: Han cortado la calle. Sportistam aizliegt spēlēt — sancionar."
+  ],
+  "tip": [
+   "Nobloķēt karti — bloquear la tarjeta.",
+   "Dators uzkārās — Se me bloqueó la computadora."
+  ]
+ },
+ "b1:2686": {
+  "explanation": [
+   "Galvenā doma: la punta nozīmē smaile, gals: la punta del lápiz, la punta de la nariz. Uz pirkstgaliem — de puntillas.",
+   "Sieviešu dzimte. Meksikā sastrēgumstunda — la hora pico; modernākā tehnoloģija — tecnología punta. Uz mēles gala — en la punta de la lengua.",
+   "Kalna virsotne — la cima, la cumbre; mežģīnes — el encaje. Sarunā „lieliski!” — ¡Genial!"
+  ],
+  "tip": [
+   "Sastrēgumstunda — la hora pico.",
+   "Uz pirkstgaliem — de puntillas."
+  ]
+ },
+ "b1:2755": {
+  "explanation": [
+   "Galvenā doma: zīmulis — el lápiz; jebkurš rakstāmais — el instrumento de escritura (tas ir oficiāls, reti lietots vārds). Ikdienā katru rakstāmo nosauc vārdā.",
+   "Pildspalva — la pluma; flomāsters — el plumón; tintes spalva — la pluma fuente; mehāniskais zīmulis — el lapicero.",
+   "Krāsainie zīmuļi — lápices de colores. Lūpu krāsa — el lápiz de labios."
+  ],
+  "tip": [
+   "Pildspalva — la pluma.",
+   "Lūpu krāsa — lápiz de labios."
+  ]
+ },
+ "b1:2767": {
+  "explanation": [
+   "Galvenā doma: tropezar nozīmē paklupt: Tropecé con una piedra. Pret ko — con.",
+   "Tagadnē e → ie: tropiezo, tropiezas, tropieza, tropezamos, tropiezan. Rakstībā z → c pirms e: indefinido tropecé; subjuntivo que tropiece.",
+   "Tropezar con alguien — nejauši sastapt; tropezar con un problema — saskarties ar problēmu. Paslīdēt — resbalar. Klupiens — el tropiezo."
+  ]
+ },
+ "b1:2785": {
+  "explanation": [
+   "Galvenā doma: extender nozīmē izstiept, izplest: Extiende el brazo. Arī izklāt, izsmērēt: extender el mantel, extender la crema.",
+   "Tagadnē e → ie: extiendo, extiendes, extiende, extendemos, extienden; subjuntivo que extienda. Indefinido regulārs: extendió.",
+   "Extenderse — izplatīties: El fuego se extendió rápidamente. Izstaipīties — estirarse; pagarināt termiņu — ampliar el plazo."
+  ]
+ },
+ "b1:2801": {
+  "explanation": [
+   "Galvenā doma: la corriente eléctrica nozīmē elektriskā strāva: Desconecta la corriente antes de tocar los cables. Meksikā elektrību ikdienā bieži sauc la luz: la factura de la luz.",
+   "La corriente nozīmē arī straumi upē un caurvēju: una corriente de aire. Būt lietas kursā — estar al corriente.",
+   "Elektrība — la electricidad; kontaktligzda — el contacto. Sist ar strāvu (par ierīci, vadu) — dar toques: Este aparato da toques."
+  ],
+  "important": [
+   "Meksikā elektrības pazušanu sauc: Se fue la luz.",
+   "Corriente ir arī īpašības vārds — parasts: un día corriente."
+  ]
+ },
+ "b1:2838": {
+  "explanation": [
+   "Galvenā doma: el depósito nozīmē tvertne, bāka: el depósito de gasolina, el depósito de agua.",
+   "Vīriešu dzimte; daudzskaitlī los depósitos. Uzpildīt bāku — llenar el depósito. Meksikā tvertni sauc arī el tanque; tanks armijā — el tanque.",
+   "El depósito nozīmē arī drošības iemaksu: dejar un depósito. Drošības nauda par īri — la fianza."
+  ],
+  "important": [
+   "Meksikā saka el tanque, Spānijā — el depósito.",
+   "Depósito nozīmē arī depozītu."
+  ]
+ },
+ "b1:2853": {
+  "explanation": [
+   "Galvenā doma: el rocío nozīmē rasa: Por la mañana la hierba está cubierta de rocío.",
+   "Vīriešu dzimte, daudzskaitli gandrīz nelieto. Rocío ir arī izplatīts sieviešu vārds Meksikā.",
+   "Sarma — la escarcha; salna — la helada; migla — la niebla. Apslacīt — rociar."
+  ]
+ },
+ "b1:2903": {
+  "explanation": [
+   "Galvenā doma: confiar en nozīmē uzticēties: Confío en ti. Kam — en (nevis a).",
+   "Regulārs, bet ar zīmi uz í vienskaitlī un 3. personā daudzskaitlī: confío, confías, confía, confiamos, confían. Uzticēt kaut ko kādam — confiar algo a alguien.",
+   "Sarunā — fiarse de: No me fío de él. Uzdrošināties — atreverse a. Salaulāties — casarse."
+  ]
+ },
+ "b1:2926": {
+  "explanation": [
+   "Galvenā doma: consolar nozīmē mierināt: Consoló a su amiga después de la noticia.",
+   "Tagadnē o → ue: consuelo, consuelas, consuela, consolamos, consuelan; subjuntivo que consuele. Indefinido regulārs: consolé, consoló.",
+   "Mierinājums — el consuelo (tāds pats kā forma „es mierinu”). Uzmundrināt — animar; nomierināt — tranquilizar."
+  ]
  },
  "b1:2948": {
   "explanation": [
-   "Galvenā doma: rebasar Meksikā nozīmē apdzīt (uz ceļa): No rebases en la curva. Uz zīmes: Prohibido rebasar.",
-   "Regulārs darbības vārds. Pārcelt uz agrāku laiku — adelantar: Han adelantado la reunión. Pulkstenis steidzas — el reloj adelanta.",
-   "Pārbaudīt, apkopt (mašīnu) — revisar; apkope — la revisión."
+   "Galvenā doma: rebasar nozīmē apdzīt (uz ceļa): No rebases en la curva. Uz zīmes: Prohibido rebasar.",
+   "Regulārs darbības vārds: rebaso, rebasas, rebasa.",
+   "Adelantarse — apsteigt: Se me adelantó. Pārbaudīt, apkopt (mašīnu) — revisar; apkope — la revisión."
   ],
   "tip": [
-   "Apdzīt — rebasar; pārcelt agrāk — adelantar; vēlāk — atrasar.",
-   "Apdzīt aizliegts — Prohibido rebasar."
+   "Apdzīt aizliegts — Prohibido rebasar.",
+   "Pārcelt agrāk — adelantar; vēlāk — atrasar."
   ],
   "important": [
-   "Spānijā „apdzīt” ir adelantar.",
-   "Mašīnas tehniskā apkope — la revisión."
+   "Pretējs adelantar ir atrasar: el reloj va atrasado.",
+   "Meksikā saka rebasar, Spānijā — adelantar."
+  ]
+ },
+ "b1:2986": {
+  "explanation": [
+   "Galvenā doma: independiente nozīmē neatkarīgs. No kā — de: Es independiente de sus padres. Viena forma abām dzimtēm.",
+   "Daudzskaitlī independientes. Kļūt patstāvīgam, sākt dzīvot atsevišķi — independizarse: Me independicé a los veinte años. Neatkarība — la independencia.",
+   "Neatkarīgi no — independientemente de: Independientemente del precio, lo compro. Pašnodarbinātais — trabajador independiente."
   ],
-  "comparison": {}
+  "comparison": {
+   "1": {
+    "meaning": "autonoms"
+   }
+  }
+ },
+ "b1:3019": {
+  "explanation": [
+   "Galvenā doma: entretener nozīmē izklaidēt, nodarbināt: El payaso entretiene a los niños. Arī aizkavēt: No te entretengo más (Vairs tevi neaizturēšu).",
+   "Lokās kā tener: entretengo, entretienes, entretiene; indefinido entretuve, entretuvo; futuro entretendré; subjuntivo que entretenga.",
+   "Entretenerse — izklaidēties, arī aizkavēties: Me entretuve hablando. Sarunāties — platicar, conversar. Izklaide — el entretenimiento."
+  ],
+  "tip": [
+   "Vairs neaizturēšu — No te entretengo más.",
+   "Sarunāties — platicar, conversar."
+  ]
+ },
+ "b1:3031": {
+  "explanation": [
+   "Galvenā doma: estar indispuesto nozīmē justies nevesels, slikti (uz īsu laiku): Estoy indispuesto y no iré a trabajar. Tas ir pieklājīgs, formāls vārds.",
+   "Formas: indispuesto, indispuesta, indispuestos, indispuestas. Vienmēr ar estar, jo tas ir pārejošs stāvoklis.",
+   "Ikdienā: encontrarse mal, sentirse mal. Slims — enfermo."
+  ],
+  "comparison": {
+   "1": {
+    "meaning": "būt slimam"
+   }
+  }
+ },
+ "b1:3036": {
+  "explanation": [
+   "Galvenā doma: acordar nozīmē vienoties, norunāt: Acordamos vernos el lunes. Bez se!",
+   "Tagadnē o → ue: acuerdo, acuerdas, acuerda, acordamos, acuerdan; subjuntivo que acuerde. Indefinido regulārs: acordé, acordó.",
+   "Ar se acordarse de nozīmē atcerēties: ¿Te acuerdas de mí? Norunāt tikšanos ikdienā — quedar: Hemos quedado a las ocho. Vienošanās — el acuerdo; piekrītu — de acuerdo."
+  ]
+ },
+ "b1:3037": {
+  "explanation": [
+   "Galvenā doma: modificar nozīmē grozīt, pārveidot (dokumentu, likumu, plānu): Hay que modificar el contrato. Ikdienā vienkārši — cambiar.",
+   "Regulārs, rakstībā c → qu pirms e: modifiqué, que modifique. Grozījums — la modificación.",
+   "Izmainīt (bieži nevēlami) — alterar: El calor altera los alimentos. Pārbūvēt māju — remodelar. Pārvērst — transformar."
+  ],
+  "tip": [
+   "Grozīt līgumu — modificar el contrato.",
+   "Remontēt māju — remodelar."
+  ]
+ },
+ "b1:3042": {
+  "explanation": [
+   "Galvenā doma: pārsējs uz brūces — el vendaje: Te pongo un vendaje. Apvienība, biedrība — la asociación: una asociación de vecinos.",
+   "Pārsiet — vendar; saite, bints — la venda; plāksteris — la curita. Asociación daudzskaitlī — asociaciones; savienība (sportā u. c.) — la federación.",
+   "La asociación nozīmē arī asociāciju domās: una asociación de ideas."
+  ],
+  "tip": [
+   "Plāksteris — la curita.",
+   "Iedzīvotāju biedrība — asociación de vecinos."
+  ]
  },
  "b1:3055": {
   "explanation": [
-   "Galvenā doma: sabojāt ierīci ir descomponer, sabojāt plānus, noskaņojumu vai lietu — arruinar: La lluvia arruinó el día de playa.",
-   "Descomponer formas ir kā vārdam poner: descompongo, descompuso, descompuesto. Arruinar ir regulārs. Ēdiens sabojājas — se echa a perder; sapūst — pudrirse.",
-   "Izjaukt prieku — aguar la fiesta; izlutināt bērnu — malcriar."
+   "Galvenā doma: descomponer, arruinar nozīmē sabojāt (plānus, noskaņojumu, lietu): La lluvia arruinó el día de playa.",
+   "Regulārs darbības vārds. Ēdiens sabojājas — se echa a perder; sapūst — pudrirse.",
+   "Izjaukt prieku — aguar la fiesta; izlutināt bērnu — malcriar. Pilnīgi izpostīt — arruinar."
   ],
   "tip": [
-   "Ierīce — descomponer; plāni, grāmata, filma — arruinar.",
+   "Sabojājās pats — se descompuso; tu sabojāji — descompusiste.",
    "Ēdiens sabojājās — se echó a perder."
   ],
   "important": [
    "Ar se — sabojājas pats; bez se — kāds sabojā.",
-   "Spānijā visām šīm nozīmēm der estropear."
+   "Meksikā saka descomponer, arruinar, Spānijā — estropear."
+  ]
+ },
+ "b1:3105": {
+  "explanation": [
+   "Galvenā doma: abastecerse nozīmē apgādāties, sagādāt sev krājumus: Nos abastecemos de leña para el invierno. Ar ko — de.",
+   "Lokās kā abastecer: me abastezco, te abasteces, se abastece; subjuntivo que me abastezca.",
+   "Formālāk — proveerse de. Ikdienā: hacer el súper (iepirkties), llenar la despensa (piepildīt pieliekamo)."
   ],
-  "comparison": {}
+  "tip": [
+   "Sagādāt krājumus — abastecerse de.",
+   "Iepirkt pārtiku — hacer el súper."
+  ]
+ },
+ "b1:3110": {
+  "explanation": [
+   "Galvenā doma: reforzar nozīmē pastiprināt, nostiprināt (konstrukciju, apsardzi, komandu): Hay que reforzar el puente.",
+   "Tagadnē o → ue: refuerzo, refuerzas, refuerza, reforzamos, refuerzan. Rakstībā z → c pirms e: indefinido reforcé; subjuntivo que refuerce.",
+   "Pastiprinājums — el refuerzo; papildspēki — los refuerzos. Stiprināt (veselību, muskuļus) — fortalecer; uzgriezt skaļāk — subir el volumen."
+  ]
+ },
+ "b1:3115": {
+  "explanation": [
+   "Galvenā doma: defender nozīmē aizstāvēt, aizsargāt: Siempre defiende a su hermano pequeño. No kā — de vai contra.",
+   "Tagadnē e → ie: defiendo, defiendes, defiende, defendemos, defienden; subjuntivo que defienda. Indefinido regulārs: defendí, defendió.",
+   "Aizsardzība — la defensa; aizstāvis tiesā — el abogado defensor. Aizstāvēt disertāciju — defender la tesis."
+  ]
+ },
+ "b1:3148": {
+  "explanation": [
+   "Galvenā doma: demostrar nozīmē parādīt, demonstrēt (kā kaut kas darbojas): El vendedor nos demostró cómo funciona. Arī pierādīt.",
+   "Tagadnē o → ue: demuestro, demuestras, demuestra, demostramos, demuestran; subjuntivo que demuestre. Indefinido regulārs: demostré, demostró.",
+   "Demonstrējums — la demostración. Vienkārši parādīt — mostrar, enseñar. Pierādīt ar faktiem — arī probar."
+  ]
+ },
+ "b1:3150": {
+  "explanation": [
+   "Galvenā doma: esošs — existente: los edificios existentes. Pieejams, brīvs lietošanai — disponible: La sala está disponible esta tarde.",
+   "Disponible ar estar izsaka pieejamību konkrētā brīdī: ¿Está disponible el señor López? Abi vārdi dzimtē nemainās.",
+   "Ikdienā „ir, atrodas” saka ar hay: ¿Hay leche? Vēl ir palicis — quedar: ¿Quedan boletos? Izpārdots — agotado."
+  ]
+ },
+ "b1:3160": {
+  "explanation": [
+   "Galvenā doma: prever nozīmē paredzēt (iepriekš zināt vai ieplānot): Nadie previó la crisis. Está previsto que el tren llegue a las diez.",
+   "Lokās kā ver: preveo, prevés, prevé, prevemos, prevén; indefinido preví, previó; participio previsto; subjuntivo que prevea.",
+   "Paredzēts, ieplānots — previsto: como estaba previsto. Laika prognoze — la previsión del tiempo."
+  ]
+ },
+ "b1:3172": {
+  "explanation": [
+   "Galvenā doma: la guardia nozīmē sardze, dežūra: hacer guardia (stāvēt sardzē). Dežurēt — estar de guardia: El médico está de guardia esta noche.",
+   "Dežūraptieka — la farmacia de guardia. Meksikā la Guardia Nacional ir policijas dienests ar militāru statusu. Kā persona — el guardia, la guardia (sargs, policists).",
+   "Apsargs — el vigilante vai el guardia de seguridad. Būt piesardzīgam — estar en guardia."
+  ]
+ },
+ "b1:3189": {
+  "explanation": [
+   "Galvenā doma: calentarse nozīmē sasildīties: Nos calentamos junto a la chimenea. Ar se, jo sasilda pats sevi.",
+   "Tagadnē e → ie: me caliento, te calientas, se calienta, nos calentamos, se calientan; subjuntivo que se caliente.",
+   "Sasilt pēc aukstuma — entrar en calor; silti saģērbties — abrigarse. Arī par ierīcēm — sakarst: El móvil se calienta mucho."
+  ]
+ },
+ "b1:3217": {
+  "explanation": [
+   "Galvenā doma: negarse a nozīmē atteikties kaut ko darīt: Se niega a comer. Pēc a — infinitīvs vai lietvārds.",
+   "Tagadnē e → ie: me niego, te niegas, se niega, nos negamos, se niegan. Rakstībā g → gu pirms e: me negué; subjuntivo que se niegue.",
+   "Bez se negar nozīmē noliegt: Negó todo. Noraidīt piedāvājumu — rechazar. Atteikums — la negativa."
+  ]
+ },
+ "b1:3246": {
+  "explanation": [
+   "Galvenā doma: apostar nozīmē derēt, likt likmi: Apostó cien euros a su caballo. Uz ko derē — apostar a que: Apuesto a que no viene.",
+   "Tagadnē o → ue: apuesto, apuestas, apuesta, apostamos, apuestan; subjuntivo que apueste. Indefinido regulārs: aposté.",
+   "Apostar por — likt uz kaut ko, atbalstīt: La ciudad apuesta por la bicicleta. Derības, likme — la apuesta."
+  ]
+ },
+ "b1:3248": {
+  "explanation": [
+   "Galvenā doma: envolver nozīmē ietīt, iesaiņot: ¿Me lo envuelve para regalo? Ar ko — en vai con.",
+   "Tagadnē o → ue: envuelvo, envuelves, envuelve, envolvemos, envuelven. Participio neregulārs — envuelto. Subjuntivo que envuelva.",
+   "Pārtīt mazuli — cambiar el pañal. Iesaistīt kādu (lietā) — involucrar, nevis envolver. Uztīt (vadu, diegu) — enrollar."
+  ]
  },
  "b1:3262": {
   "explanation": [
-   "Galvenā doma: skolas liecība Meksikā ir la boleta de calificaciones vai vienkārši la boleta: Hoy entregan las boletas. Liecība tiesā — el testimonio: el testimonio del testigo.",
-   "Boleta ir sieviešu dzimtē, testimonio — vīriešu. Liecinieks — el testigo, la testigo.",
-   "Izziņa, sertifikāts — el certificado. Atzīmes — las calificaciones."
+   "Galvenā doma: skolas liecība — la boleta de calificaciones vai vienkārši las calificaciones: Hoy nos dan las calificaciones. Liecība tiesā — el testimonio: el testimonio del testigo.",
+   "Dzimte atšķiras: la boleta, el testimonio.",
+   "Izziņa, sertifikāts (arī darba devēja izziņa) — el certificado. Ziņu biļetens — el boletín informativo."
   ],
   "tip": [
    "Skolas liecība — la boleta de calificaciones.",
    "Liecināt tiesā — dar testimonio."
   ],
   "important": [
-   "La boleta electoral ir vēlēšanu zīme.",
+   "Meksikā saka la boleta de calificaciones, Spānijā — el boletín de notas.",
    "Testigo ir liecinieks (cilvēks); testimonio — liecība (ko viņš saka)."
-  ],
-  "comparison": {}
+  ]
+ },
+ "b1:3271": {
+  "explanation": [
+   "Galvenā doma: temblar nozīmē drebēt, trīcēt (no aukstuma, bailēm): Tiembla de frío. Par ķermeņa daļu — kā gustar: Me tiemblan las piernas.",
+   "Tagadnē e → ie: tiemblo, tiemblas, tiembla, temblamos, tiemblan; subjuntivo que tiemble. Indefinido regulārs: temblé, tembló.",
+   "Drebuļi — los escalofríos; trīce, neliela zemestrīce — el temblor. Pēkšņi nodrebēt — estremecerse."
+  ]
+ },
+ "b1:3273": {
+  "explanation": [
+   "Galvenā doma: vacilar nozīmē vilcināties, svārstīties: No vaciló en aceptar la propuesta. Pirms infinitīva — en.",
+   "Regulārs darbības vārds. Bez vilcināšanās — sin vacilar. Ikdienā tas pats — dudar en: No dudes en llamarme.",
+   "Meksikā sarunvalodā vacilar a alguien nozīmē arī ķircināt, āzēt: ¿Me estás vacilando? Stomīties — titubear."
+  ]
  },
  "b1:3278": {
   "explanation": [
    "Galvenā doma: estar enojado nozīmē būt dusmīgam (tagad): ¿Por qué estás enojada? Uz ko — con, par ko — por.",
-   "Formas: enojado, enojada, enojados, enojadas. Ļoti dusmīgs — furioso; aizkaitināts — molesto. Spānijā saka enfadado.",
+   "Formas: enojado, enojada, enojados, enojadas. Spānijā saka enfadado. Ļoti dusmīgs — furioso; aizkaitināts — molesto.",
    "Dusmīgs pēc rakstura — tener mal genio. Sadusmoties — enojarse: Se enojó conmigo."
   ],
   "tip": [
@@ -778,36 +2856,129 @@
   ],
   "important": [
    "Stāvoklis — estar enojado; raksturs — tener mal genio.",
-   "Dusmas — el enojo; Spānijā — el enfado."
+   "Spānijā — enfadado; Meksikā — enojado."
   ],
   "comparison": {
    "2": {
-    "word": "el enojo",
-    "meaning": "dusmas",
-    "example": "Ya se le pasó el enojo. – Viņa dusmas jau pārgāja."
+    "word": "enfadado",
+    "meaning": "dusmīgs (Spānijā)",
+    "example": "Está enfadada. – Viņa ir dusmīga."
    }
   }
  },
- "b1:3463": {
+ "b1:3288": {
   "explanation": [
-   "Galvenā doma: estar agripado saka, kad cilvēks ir saaukstējies: Estoy agripado. Vienmēr ar estar, jo tas ir pārejošs stāvoklis.",
-   "Formas: agripado, agripada. Tas pats — estar resfriado. Saaukstēšanās Meksikā ikdienā ir la gripa: Tengo gripa.",
-   "Īstā gripa (slimība ar augstu temperatūru) — la influenza. Saaukstēties — resfriarse, enfermarse de gripa."
+   "Galvenā doma: prender nozīmē aizdedzināt: prender fuego a algo, prender una vela.",
+   "Regulārs darbības vārds: prendo, prendes, prende; indefinido prendió. Uguns pieķeras — prender: La leña no prende.",
+   "Šķiltavas — el encendedor; sērkociņš — el cerillo. Iedarbināt dzinēju — arrancar el motor."
   ],
   "tip": [
-   "Esmu saaukstējies — Estoy agripado, Estoy resfriado, Tengo gripa.",
-   "Pote pret gripu — la vacuna contra la influenza."
+   "Aizdedzināt sveci — encender / prender una vela.",
+   "Šķiltavas — el encendedor."
   ],
   "important": [
-   "La gripa ikdienā ir saaukstēšanās, nevis obligāti gripa.",
-   "Lieto ar estar: estoy agripado. Spānijā saka acatarrado vai constipado."
+   "Meksikā saka prender la luz, encender la luz, Spānijā — encender la luz.",
+   "Dzinēju iedarbina ar arrancar."
+  ]
+ },
+ "b1:3312": {
+  "explanation": [
+   "Galvenā doma: la profesión nozīmē profesija: Es médico de profesión. Anketās: Profesión: …",
+   "Sieviešu dzimte; daudzskaitlī las profesiones (bez zīmes). Amats, arods (amatniecībā) — el oficio: el oficio de carpintero.",
+   "Ikdienā par profesiju jautā: ¿A qué te dedicas? Strādāt par… — trabajar de… Profesionālā izglītība Meksikā — la educación técnica."
+  ]
+ },
+ "b1:3324": {
+  "explanation": [
+   "Galvenā doma: el impuesto nozīmē nodoklis: pagar impuestos. Pievienotās vērtības nodoklis — el IVA.",
+   "Vīriešu dzimte; daudzskaitlī los impuestos. Impuesto ir arī imponer participio: un horario impuesto (uzspiests grafiks).",
+   "Nodokļu dienests Meksikā sarunā — el SAT; ienākumu deklarācija — la declaración de impuestos. Mašīnas stūre — el volante."
+  ],
+  "tip": [
+   "Ienākumu deklarācija — la declaración de impuestos.",
+   "Nodokļu dienests — Hacienda."
+  ]
+ },
+ "b1:3353": {
+  "explanation": [
+   "Galvenā doma: bojājums, kaitējums — el daño, bieži daudzskaitlī: La tormenta causó muchos daños. Zaudējums (naudā, laikā) — la pérdida: pérdidas económicas.",
+   "Daño — vīriešu dzimtē, pérdida — sieviešu dzimtē. Sāpināt, kaitēt — hacer daño; sabojāt — dañar.",
+   "Ierīces bojājums — la falla. Žēl! — ¡Qué pena! vai ¡Qué lástima!"
+  ]
+ },
+ "b1:3356": {
+  "explanation": [
+   "Galvenā doma: fiarse de nozīmē uzticēties (sarunvalodā): No me fío de los desconocidos. Kam — de (nevis en).",
+   "Regulārs, bet ar zīmi uz í: me fío, te fías, se fía, nos fiamos, se fían. Bieži lieto noliegumā.",
+   "Uzticams cilvēks — es de fiar; uzticams (ierīce, avots) — fiable. Neuzticēties — desconfiar de."
+  ]
+ },
+ "b1:3357": {
+  "explanation": [
+   "Galvenā doma: la terquedad nozīmē spītība, ietiepība: Su terquedad no le deja reconocer el error.",
+   "Sieviešu dzimte. Spītīgs — terco, terca: Es muy terco.",
+   "Aiz spīta (kādam par ļaunu) — por despecho; bērna niķi — las rabietas."
   ],
   "comparison": {
    "1": {
-    "word": "la tos",
-    "meaning": "klepus",
-    "example": "Tengo mucha tos. – Man ir stiprs klepus."
-   },
+    "meaning": "ietiepīgs"
+   }
+  }
+ },
+ "b1:3359": {
+  "explanation": [
+   "Galvenā doma: torcer nozīmē nogriezties (uz ceļa): Tuerce a la derecha en el semáforo. Tas pats, kas girar.",
+   "Tagadnē o → ue: tuerzo, tuerces, tuerce, torcemos, tuercen. Rakstībā c → z pirms o, a: tuerzo, que tuerza. Indefinido regulārs: torcí.",
+   "Ar se — sastiept (locītavu): torcerse el tobillo. Šķībs — torcido: El cuadro está torcido."
+  ]
+ },
+ "b1:3392": {
+  "explanation": [
+   "Galvenā doma: despertarse nozīmē pamosties: Esta mañana me desperté a las cinco. Ar se — pamostas pats.",
+   "Tagadnē e → ie: me despierto, te despiertas, se despierta, nos despertamos, se despiertan; subjuntivo que se despierte.",
+   "Aizgulēties — quedarse dormido: Me quedé dormido y llegué tarde. Celties agri — madrugar. Piecelties no gultas — levantarse."
+  ]
+ },
+ "b1:3397": {
+  "comparison": {
+   "2": {
+    "meaning": "izkrist eksāmenā"
+   }
+  }
+ },
+ "b1:3414": {
+  "explanation": [
+   "Galvenā doma: estar entusiasmado nozīmē būt sajūsmā. Par ko — con: Están entusiasmados con el proyecto.",
+   "Formas: entusiasmado, entusiasmada, entusiasmados, entusiasmadas. Stāvoklim — estar; par raksturu — ser entusiasta.",
+   "Meksikā ļoti bieži saka estar emocionado (priecīgi gaidīt): Estoy emocionada con el viaje. Aizkustināts, saviļņots — conmovido."
+  ],
+  "tip": [
+   "Būt sajūsmā par — estar entusiasmado con.",
+   "Priecīgi gaidīt — estar emocionado."
+  ]
+ },
+ "b1:3426": {
+  "explanation": [
+   "Galvenā doma: estar borracho nozīmē būt piedzērušam (tagad): Está borracho, no le dejes manejar. Ser un borracho — būt dzērājam (ieradums).",
+   "Formas: borracho, borracha, borrachos, borrachas. Piedzerties — emborracharse: Se emborrachó en la boda.",
+   "Mazliet iereibis — achispado. Alkoholiķis — el alcohólico; skaidrā — sobrio."
+  ]
+ },
+ "b1:3463": {
+  "explanation": [
+   "Galvenā doma: estar agripado nozīmē būt saaukstējušamies: Estoy agripado. Vienmēr ar estar, jo tas ir pārejošs stāvoklis.",
+   "Formas: agripado, agripada. Tas pats — estar resfriado vai Spānijā estar constipado (tas nenozīmē aizcietējumu!). Saaukstēšanās — la gripa, el resfriado.",
+   "Saaukstēties — resfriarse, enfermarse de gripa; gripa — la influenza. Aizcietējums — el estreñimiento."
+  ],
+  "tip": [
+   "Saaukstēties — enfermarse de gripa, resfriarse.",
+   "Esmu saaukstējies — Estoy agripado / resfriado."
+  ],
+  "important": [
+   "Constipado Spānijā nozīmē saaukstējies, nevis aizcietējums (estreñimiento).",
+   "Lieto ar estar: estoy agripado."
+  ],
+  "comparison": {
    "2": {
     "word": "la influenza",
     "meaning": "gripa",
@@ -815,10 +2986,239 @@
    }
   }
  },
+ "b1:3493": {
+  "explanation": [
+   "Galvenā doma: estar acostumbrado a nozīmē būt pieradušam pie: Estoy acostumbrada a madrugar. Pēc a — lietvārds vai infinitīvs.",
+   "Formas: acostumbrado, acostumbrada, acostumbrados, acostumbradas. Vienmēr ar estar, jo tas ir stāvoklis.",
+   "Izlutināts (pieradis pie labā) — mal acostumbrado. Kā parasti — como de costumbre."
+  ]
+ },
+ "b1:3524": {
+  "explanation": [
+   "Galvenā doma: romper nozīmē salauzt, saplēst, sasist: ¿Quién ha roto el vaso? Participio neregulārs — roto (nevis rompido).",
+   "Pārējās formas regulāras: rompo, rompí, romperé. Nejaušībai — se me rompió: Se me rompió la pantalla del móvil.",
+   "Romper con alguien — pārtraukt attiecības; romper a llorar — pēkšņi sākt raudāt. Sabojāt ierīci — descomponer."
+  ]
+ },
+ "b1:3636": {
+  "explanation": [
+   "Galvenā doma: tratar de usted nozīmē uzrunāt kādu ar pieklājīgo „jūs”: Trata de usted a sus clientes. Darbības vārds ir 3. personā: ¿Cómo está usted?",
+   "Vairākiem cilvēkiem — ustedes (darbības vārds 3. personā daudzskaitlī): ¿Ustedes vienen? Meksikā ustedes saka arī draugiem.",
+   "Pretēji — tratar de tú, tutear. Meksikā usted saka vecākiem cilvēkiem, svešiniekiem un darbā; ar draugiem lieto tú."
+  ]
+ },
+ "b1:3776": {
+  "explanation": [
+   "Galvenā doma: desenvolverse nozīmē tikt galā, labi orientēties (situācijā, valodā, darbā): Se desenvuelve muy bien en público.",
+   "Lokās o → ue: me desenvuelvo, te desenvuelves, se desenvuelve; participio desenvuelto (arī īpašības vārds — veikls, nepiespiests).",
+   "Līdzīgi: arreglárselas; arī defenderse."
+  ],
+  "tip": [
+   "Tikt galā valodā — desenvolverse en un idioma.",
+   "Gan jau tikšu galā — Ya me las arreglo."
+  ]
+ },
+ "b2:45": {
+  "explanation": [
+   "Galvenā doma: estar agotado nozīmē būt pārgurušam: Tras el viaje estaba agotada. Tas ir stiprāks par cansado.",
+   "Formas: agotado, agotada, agotados, agotadas. Par precēm — izpārdots: Los boletos están agotados. Par krājumiem, akumulatoru — izsīcis: La batería se ha agotado.",
+   "Izsmelt, iztērēt — agotar; nogurdinošs — agotador: un día agotador. Sarunā — estar reventado, estar muerto."
+  ]
+ },
+ "b2:71": {
+  "tip": [
+   "Nonēsāti džinsi — pantalones de mezclilla desgastados.",
+   "Nojaukt ēku — demoler, derribar."
+  ]
+ },
+ "b2:105": {
+  "explanation": [
+   "Galvenā doma: pakļaut (riskam, saulei) — exponer: No expongas a los niños al sol. Iebilst — oponerse a: Me opongo a esa idea.",
+   "Exponer un oponer lokās kā poner: expongo, expuso, expuesto; me opongo, se opuso. Iebilst sarunā — poner peros; formāli — objetar.",
+   "Pamest dzīvnieku — abandonar: abandonar a un perro. Apstāties (dzinējam, sirdij) — pararse."
+  ]
+ },
+ "b2:108": {
+  "explanation": [
+   "Galvenā doma: aprīkot — equipar: Equiparon el laboratorio con ordenadores. Ar ko — con. Iekārtot, noformēt (telpu) — decorar.",
+   "Abi regulāri. Aprīkojums — el equipamiento, el equipo. Iekārtot ar mēbelēm — amueblar: un departamento amueblado.",
+   "Formāli apgādāt ar — dotar de: La escuela está dotada de biblioteca."
+  ],
+  "tip": [
+   "Ar ko aprīko — con: equipar con algo.",
+   "Mēbelēts dzīvoklis — departamento amueblado."
+  ]
+ },
+ "b2:200": {
+  "explanation": [
+   "Galvenā doma: kuģa vai lidmašīnas apkalpe — la tripulación: La tripulación saludó a los pasajeros. Okupācijas karaspēks — las fuerzas de ocupación.",
+   "Tripulación — sieviešu dzimtē; apkalpes loceklis — el tripulante, la tripulante. Salona apkalpe — el personal de cabina: la sobrecargo, el sobrecargo.",
+   "La ocupación nozīmē gan okupāciju, gan nodarbošanos (anketās): Ocupación: profesor. Sporta komanda — el equipo."
+  ],
+  "tip": [
+   "Kuģa vai lidmašīnas apkalpe — la tripulación.",
+   "Stjuarte — la sobrecargo."
+  ]
+ },
+ "b2:329": {
+  "explanation": [
+   "Galvenā doma: el cólera (vīriešu dzimtē) nozīmē holera — slimība: una epidemia de cólera. La cólera (sieviešu dzimtē) — dusmas, niknums.",
+   "Arī citiem vārdiem dzimte maina nozīmi: el orden / la orden, el capital / la capital, el cometa / la cometa.",
+   "Dusmas ikdienā — la rabia, el enojo; niknums — la ira. Infekcijas slimība — una enfermedad infecciosa."
+  ]
+ },
+ "b2:434": {
+  "explanation": [
+   "Galvenā doma: presionar a alguien nozīmē izdarīt spiedienu uz kādu: Lo presionaron para que firmara. Lai kāds kaut ko izdara — para que + subjuntivo.",
+   "Apremiar — steidzināt, būt steidzamam (formāls vārds): El tiempo apremia — Laiks spiež. Ikdienā steidzināt — apurar: No me apures.",
+   "Spiediens — la presión: trabajar bajo presión. Fiziski grūst, stumt — empujar; mudināt, iedrošināt — animar a."
+  ],
+  "tip": [
+   "Nesteidzini mani! — ¡No me apures!",
+   "Laiks spiež — El tiempo apremia."
+  ]
+ },
+ "b2:470": {
+  "explanation": [
+   "Galvenā doma: quemarse nozīmē sadegt, izdegt, arī apdedzināties: La vela se quemó hasta el final. Se quemó la mano. Bez se quemar — dedzināt kaut ko: Quemó las cartas.",
+   "Par spuldzi vai drošinātāju „pārdegt” saka fundirse: Se fundió el fusible. Meksikā sarunvalodā: Se fundieron los fusibles — Izsitis drošinātājus.",
+   "Pārnestā nozīmē estar quemado — būt izdegušam (no darba, noguruma): Estoy quemado del trabajo."
+  ]
+ },
+ "b2:528": {
+  "explanation": [
+   "Galvenā doma: obstinado nozīmē ietiepīgs, stūrgalvīgs: un niño obstinado. Ikdienā biežāk — testarudo, sarunvalodā terco.",
+   "Arbitrario — patvaļīgs (rīcība vai lēmums bez pamatojuma): una decisión arbitraria. Ar dzimtes galotnēm: obstinada, arbitraria.",
+   "Savdabīgs, oriģināls (stils, gaume) — peculiar, original: un estilo muy peculiar."
+  ],
+  "tip": [
+   "Ikdienā — testarudo vai terco.",
+   "Savdabīgs stils — un estilo peculiar (nevis obstinado)."
+  ],
+  "important": [
+   "Meksikā saka terco, terca, Spānijā — cabezota.",
+   "Arbitrario — par lēmumu, rīcību; obstinado — par cilvēku."
+  ]
+ },
+ "b2:613": {
+  "explanation": [
+   "Galvenā doma: indignarse nozīmē sašust, būt sašutušam: Se indignó por el trato recibido. Par ko — por (retāk con, ante).",
+   "Sublevarse — sacelties, sākt dumpi (pret varu): El ejército se sublevó contra el Gobierno. Pret ko — contra. Sacelšanās — la sublevación.",
+   "Ikdienā protestēt — protestar; dumpis — la revuelta. Vienkārši sadusmoties — enojarse."
+  ]
+ },
+ "b2:678": {
+  "explanation": [
+   "Galvenā doma: levantarse nozīmē piecelties, pacelties: Se levantó de la silla. Arī par dabu: Se levantó viento (Sacēlās vējš).",
+   "Sacelties pret varu — levantarse contra, levantarse en armas. Rebelarse contra — sacelties, dumpoties (arī pusaudzis pret vecākiem): Se rebeló contra sus padres. Sacelšanās — el levantamiento, la rebelión.",
+   "Pacelties virs (celtnei, kalnam) — alzarse: La torre se alza sobre la ciudad. Piecelties kājās — pararse."
+  ]
+ },
+ "b2:702": {
+  "explanation": [
+   "Galvenā doma: ruborizarse nozīmē nosarkt (no kauna, apmulsuma): Se ruborizó al oír su nombre. Regulārs, rakstībā z → c pirms e: que se ruborice.",
+   "Ikdienā biežāk — ponerse rojo, sonrojarse: Me puse rojo como un jitomate. Bez se ruborizar — likt kādam nosarkt.",
+   "Sārtums vaigos — el rubor; kosmētikā vaigu sārtums — el colorete. Kautrīgs — tímido."
+  ],
+  "tip": [
+   "Kļūt sarkanam kā tomātam — ponerse rojo como un jitomate.",
+   "Ikdienā — ponerse rojo; rakstos — ruborizarse."
+  ]
+ },
+ "b2:847": {
+  "explanation": [
+   "Galvenā doma: transmitir por radio nozīmē pārraidīt pa radio (ziņu, signālu): Transmitieron el aviso por radio. Por šeit norāda saziņas līdzekli — tāpat por teléfono, por correo.",
+   "Radio (raidījumi) — la radio (Spānijā sieviešu dzimtē). Pa radio — por radio vai por la radio. Radiostacija — la emisora.",
+   "Pārraidīt (TV, tiešraidē) — emitir, retransmitir: Retransmiten el partido en vivo."
+  ],
+  "tip": [
+   "Pa radio — por radio (saziņas līdzeklis — por).",
+   "Tiešraidē — en vivo."
+  ]
+ },
+ "b2:927": {
+  "explanation": [
+   "Galvenā doma: sentir vergüenza nozīmē kaunēties, just kaunu: Sentí vergüenza al hablar en público. Ikdienā biežāk — dar vergüenza (uzbūve kā gustar): Le da vergüenza preguntar.",
+   "Kaunēties par ko — avergonzarse de: Se avergüenza de su pasado. Mainās o → ue, un rakstībā gue → güe: me avergüenzo, no te avergüences.",
+   "Kautrēties (Meksikā, sarunvalodā) — darle pena a alguien: Que no te dé pena (Nekautrējies). Kautrīgs — tímido; apkaunojošs — vergonzoso."
+  ],
+  "tip": [
+   "Man ir kauns — Me da vergüenza.",
+   "Nekautrējies! — ¡Que no te dé pena!"
+  ]
+ },
+ "b2:938": {
+  "explanation": [
+   "Galvenā doma: coagularse nozīmē sarecēt (asinīm): La sangre se coagula. Asins receklis — el coágulo.",
+   "Cuajarse — sarecēt (pienam, olām): La leche se cuajó. Ja piens saskābst un sarec nevēlami — la leche se ha cortado. Bez se cuajar — sarecināt (sieru gatavojot), arī sarecēt (omletei): El omelette ya cuajó.",
+   "Rūgušpiena deserts (Spānijā) — la cuajada. Sasalt (ūdenim) — helarse."
+  ]
+ },
+ "b2:1069": {
+  "explanation": [
+   "Galvenā doma: la cofia nozīmē cepurīte (medmāsas, viesmīles, mūķenes galvassega): la cofia de enfermera.",
+   "La cubierta — pārsegs, vāks: la cubierta de la alberca. Automašīnas motora pārsegs — el cofre.",
+   "Silta cepure — el gorro; kapuce (pie jakas) — la capucha."
+  ],
+  "tip": [
+   "Medmāsas cepurīte — la cofia.",
+   "Motora pārsegs — el cofre."
+  ],
+  "important": [
+   "La cofia, la cubierta — sieviešu dzimtē; el cofre, el gorro — vīriešu.",
+   "Meksikā saka el cofre, Spānijā — el capó."
+  ]
+ },
+ "b2:1099": {
+  "explanation": [
+   "Galvenā doma: mantenerse al margen nozīmē turēties nostāk, nejaukties: Prefiero mantenerme al margen. No kā — de: al margen de la discusión. Mantener konjugē kā tener: me mantengo, se mantuvo.",
+   "Ikdienā — no meterse (en): No te metas en sus problemas. Nenostāties nevienā pusē — no tomar partido; palikt malā — quedarse al margen.",
+   "Al margen de nozīmē arī „neatkarīgi no, neskaitot”: Al margen del precio, el departamento es bueno."
+  ]
+ },
+ "b2:1355": {
+  "explanation": [
+   "Galvenā doma: quedarse castigado nozīmē palikt skolā pēc stundām par sodu: Se quedó castigado después de clase. Castigado saskaņo ar dzimti: castigada.",
+   "Sodīt — castigar (rakstībā g → gu pirms e: castigué); sods — el castigo. Estar castigado — būt sodītam (piemēram, nedrīkstēt iet ārā): Estoy castigado sin salir.",
+   "Skolā Meksikā arī: el reporte (piezīme par uzvedību); izraidīt no stundas, izslēgt no skolas — expulsar."
+  ]
+ },
+ "b2:1464": {
+  "explanation": [
+   "Galvenā doma: jactarse de algo nozīmē lielīties ar kaut ko: Se jactó de sus contactos. Ar ko — de. Formāls vārds.",
+   "Ikdienā — presumir de: Presume de coche nuevo. Lielībnieks — el fanfarrón; iedomīgs (arī ar izskatu) — presumido.",
+   "Meksikā sarunvalodā — presumir de: Siempre está presumiendo de dinero."
+  ]
+ },
+ "b2:1593": {
+  "explanation": [
+   "Galvenā doma: enfurruñarse nozīmē sapīkt, apvainoti pūsties: Se enfurruñó al oír la respuesta. Regulārs -ar ar se. Sapīcis — enfurruñado.",
+   "Meksikā sarunvalodā — poner mala cara, estar de malas (uzmest lūpu): Está de malas porque no lo dejé salir.",
+   "Apvainoties — ofenderse; sarunvalodā — molestarse. Nerunāt ar kādu (dusmās) — no hablarle a alguien."
+  ],
+  "tip": [
+   "Nepūties! — ¡No pongas mala cara!",
+   "Sapīcis — enfurruñado."
+  ]
+ },
+ "b2:1841": {
+  "explanation": [
+   "Galvenā doma: el soporte nozīmē balsts, paliktnis, statīvs: un soporte para el móvil. Arī datu nesējs: en soporte digital.",
+   "La documentación — dokumenti, dokumentācija (kopumā): Traiga toda la documentación. Atsevišķi dokumenti — los documentos; sarunvalodā — los papeles.",
+   "Peles paliktnis — el tapete para ratón; paliktnis zem glāzes — el posavasos; vingrošanas paklājiņš — la esterilla."
+  ]
+ },
+ "b2:1962": {
+  "explanation": [
+   "Galvenā doma: extrañarse de nozīmē brīnīties par: Se extrañó de su silencio. Par ko — de; ar palīgteikumu — de que + subjuntivo: Se extrañó de que nadie contestara.",
+   "Bez se extrañar — likties dīvaini (uzbūve kā gustar): Me extraña que no haya llamado. Meksikā extrañar nozīmē arī ilgoties pēc kāda: Te extraño.",
+   "Nav brīnums, ka… — no es de extrañar que + subjuntivo. Dīvains — extraño, raro; pārsteigt, brīnīties — sorprenderse."
+  ]
+ },
  "b2:2085": {
   "explanation": [
    "Galvenā doma: enojarse nozīmē sadusmoties: Se enojó con Luis por el retraso. Uz ko — con; par ko — por.",
-   "Bez se enojar — sadusmot kādu; uzbūve kā gustar: Me enoja la mentira. Dusmīgs — enojado. Spānijā — enfadarse, enfadado.",
+   "Bez se enojar — sadusmot kādu; uzbūve kā gustar: Me enoja la mentira. Dusmīgs — enfadado (Spānijā), Meksikā — enojado.",
    "Ilgi dusmoties, turēt ļaunu prātu — guardar rencor. Dusmas — el enojo; niknums — la ira."
   ],
   "tip": [
@@ -827,24 +3227,124 @@
   ],
   "important": [
    "Uz ko — con; par ko — por.",
-   "Vajag se: Me enojé (es sadusmojos), nevis Enojé."
+   "Spānijā enfadado, Meksikā enojado."
+  ]
+ },
+ "b2:2162": {
+  "explanation": [
+   "Galvenā doma: el papá nozīmē tētis (sarunvalodā): Mi papá es profesor. Uzsvars ir uz pēdējās zilbes, tāpēc raksta ar uzsvara zīmi. Bez zīmes el papa — pāvests.",
+   "Tāpat la mamá — mamma. Daudzskaitlī — los papás, las mamás; mis papás (bieži Meksikā) — mani vecāki.",
+   "Formāli — el padre, la madre; maigi — papi, mami."
+  ]
+ },
+ "b2:2183": {
+  "tip": [
+   "Aizbēgt no mājām — escaparse de casa.",
+   "Es laižos (sarunvalodā) — Me largo."
+  ]
+ },
+ "b2:2240": {
+  "explanation": [
+   "Galvenā doma: entrar en nozīmē ieiet (telpā, ēkā): Entró en el cuarto. Kur — en (Spānijā); Meksikā bieži entrar a: Entró a la casa.",
+   "Uzkāpt, spert kāju — pisar: Prohibido pisar el pasto (Zālienā nekāpt).",
+   "Formāli iekļūt, piekļūt — acceder a. Ieeja — la entrada; ieeja aizliegta — prohibida la entrada."
   ],
-  "comparison": {}
+  "tip": [
+   "Ieiet istabā — entrar en la habitación.",
+   "Zālienā nekāpt — Prohibido pisar el pasto."
+  ],
+  "important": [
+   "Spānijā — entrar en; Meksikā — arī entrar a.",
+   "Pisar — uzkāpt ar kāju, nevis ieiet."
+  ]
+ },
+ "b2:2492": {
+  "explanation": [
+   "Galvenā doma: ebrio nozīmē piedzēries — formāls vārds (policijā, ziņās): El conductor estaba ebrio. Stāvoklis — ar estar. Ikdienā — borracho.",
+   "Reibuma stāvoklis — la embriaguez; reibuma stāvoklī — en estado de ebriedad. Formāli iereibis — embriagado.",
+   "Alkohols iesit galvā — subirse a la cabeza. Paģiras — la cruda."
+  ]
+ },
+ "b2:2503": {
+  "explanation": [
+   "Galvenā doma: coquetear con nozīmē flirtēt ar: Coquetea con su compañero. Ar ko — con.",
+   "Flirts — el coqueteo; koķets, arī tāds, kam patīk saposties — coqueto. Meksikā sarunvalodā iepazīties ar nolūku „savākt” — ligar.",
+   "Pārnestā nozīmē coquetear con — uz brīdi aizrauties ar (ideju, politiku): Coqueteó con la política."
+  ]
  },
  "b2:2553": {
   "explanation": [
-   "Galvenā doma: sabojāta ierīce ir descompuesta, sabojāts ēdiens — echado a perder: La lavadora está descompuesta. El pescado está echado a perder. Stāvoklis — ar estar.",
-   "Par ēdienu arī: en mal estado (bojāts), podrido (sapuvis), pasado (pārgatavojies, sācis bojāties). Ierīce sabojājas — descomponerse.",
+   "Galvenā doma: estar descompuesto nozīmē būt sabojātam — par ēdienu (bojāts) vai ierīci (salūzis): El pescado está echado a perder. La lavadora está descompuesta. Stāvoklis — ar estar.",
+   "Par ēdienu arī: en mal estado (bojāts), podrido (sapuvis), pasado (pārgatavojies, sācis bojāties). Sabojāties — echarse a perder.",
    "Par bērnu „izlutināts” — malcriado; morāli samaitāts — corrompido."
   ],
   "tip": [
-   "Bojāts ēdiens — echado a perder; salūzusi ierīce — descompuesto.",
-   "Spānijā abiem der estropeado."
+   "Bojāts ēdiens — en mal estado / echado a perder.",
+   "Salūzis aparāts — descompuesto."
   ],
   "important": [
    "Stāvoklis — ar estar: está descompuesto.",
-   "Saskaņo: la tele está descompuesta, la leche está echada a perder."
+   "Saskaņo: el refrigerador está descompuesto."
+  ]
+ },
+ "b2:2605": {
+  "explanation": [
+   "Galvenā doma: librarse de nozīmē izsprukt no kaut kā nepatīkama: Se libró de la multa. No kā — de.",
+   "Tikt cauri sveikā, palikt neskartam — salir ileso, salvarse. Tikt cauri ar nelieliem zaudējumiem — salir bien parado.",
+   "Tikko izsprukt — por un pelo (pa mata galu). Nesodīts — impune."
   ],
-  "comparison": {}
+  "tip": [
+   "Pa mata galu — por un pelo.",
+   "Palikt neskartam — salir ileso."
+  ]
+ },
+ "b2:2670": {
+  "explanation": [
+   "Galvenā doma: kā kādam klājas, spāniski jautā ar ir: ¿Cómo te va? ¿Qué tal te va en el trabajo? Kam — me, te, le (uzbūve kā gustar).",
+   "Ir ir neregulārs: voy, vas, va; indefinido fui, fue. Atbilde: Me va bien / mal; pagātnē — me fue bien (man gāja labi).",
+   "Kā gāja? — ¿Qué tal te fue? Pavadīt laiku labi / slikti — pasarla bien / mal: La pasó muy mal."
+  ]
+ },
+ "b2:2697": {
+  "explanation": [
+   "Galvenā doma: aferrarse a nozīmē pieķerties, cieši turēties pie: Se aferró a el barandal. Pie kā — a.",
+   "Pārnestā nozīmē — turēties pie cerības, idejas, pagātnes: Se aferra a la esperanza. Ikdienā satvert, turēties — agarrarse a.",
+   "Saspraust ar skavu — engrapar; skava — la grapa. Knaģis, sprādze — la pinza."
+  ],
+  "tip": [
+   "Pieķerties cerībai — aferrarse a la esperanza.",
+   "Saskavot — engrapar."
+  ]
+ },
+ "b2:2806": {
+  "explanation": [
+   "Galvenā doma: besarse nozīmē skūpstīties (viens ar otru): Se besaron al despedirse. Se šeit nozīmē „viens otru”.",
+   "Bez se besar — noskūpstīt kādu: La besó en la mejilla. Skūpsts — el beso; vēstules beigās — besos (bučas).",
+   "Meksikā sveicinoties parasti dod un beso (vienu skūpstu uz vaiga). Apskauties — abrazarse."
+  ]
+ },
+ "c1:57": {
+  "explanation": [
+   "Galvenā doma: la vivienda unifamiliar nozīmē vienģimenes māja (formāls, nekustamo īpašumu vārds). Ikdienā — una casa.",
+   "Rindu māja — la casa adosada; savrupmāja ar dārzu — la casa sola. Daudzdzīvokļu māja — el edificio de departamentos.",
+   "La vivienda — mājoklis (vispārīgi): el precio de la vivienda. Dzīvoklis Meksikā — el departamento."
+  ],
+  "tip": [
+   "Vienģimenes māja — vivienda unifamiliar.",
+   "Ikdienā — una casa."
+  ]
+ },
+ "c1:414": {
+  "important": [
+   "La pareja — vienmēr sieviešu dzimtē (arī par vīrieti).",
+   "Meksikā saka vivir en unión libre, Spānijā — ser pareja de hecho."
+  ]
+ },
+ "c2:54": {
+  "explanation": [
+   "Galvenā doma: el turismo oficiālā valodā (ceļu satiksmē, statistikā, apdrošināšanā) nozīmē vieglā automašīna: Chocaron un camión y un turismo. Ikdienā — el coche.",
+   "Parastā nozīme el turismo — tūrisms: El turismo es clave para la economía. Tūrists — el turista. Nozīmi rāda konteksts.",
+   "Citi transportlīdzekļi: el camión (kravas auto), la camioneta (furgons), el todoterreno (apvidus auto). Formāli transportlīdzeklis — el vehículo."
+  ]
  }
 }

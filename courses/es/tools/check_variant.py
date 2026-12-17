@@ -56,16 +56,28 @@ if os.path.exists(KP):
             if b != r['es']: err.append(f"{lang} kartīte {r['id']} {l}: kartītē „{b}”, variantā „{r['es']}”")
     for i in {r['id'] for r in kart if r['lauks'] != 'es'} & set(mxv):
         if (i, 'es') not in seen: err.append(f'kartīte {i}: trūkst galvenā vārda')
-for p in sorted(glob.glob(os.path.join(D, 'teksti', '*.json'))):
-    l = os.path.basename(p)[:-5]; X = json.load(open(p, encoding='utf8')); K = {(r['id'], r['lauks']) for r in kart}
+KL = {(r['id'], r['lauks']): r['mx'] for r in kart}; SKEL = {}
+TF = sorted(glob.glob(os.path.join(D, 'teksti', '*.json')))
+for p in TF:
+    l = os.path.basename(p)[:-5]; X = json.load(open(p, encoding='utf8'))
+    C = {c['id']: c for f in glob.glob(os.path.join(ES, 'cards', l, 'k-*.json')) for c in json.load(open(f, encoding='utf8')) if c['id'] in X}
+    SKEL[l] = {(i, k, n if k == 'comparison' else 0) for i, x in X.items() for k in x for n in (x[k] if k == 'comparison' else [0])}
     for i, x in X.items():
         w = f'teksti/{l} {i}'
-        if [len(x[k]) for k in ('explanation', 'tip', 'important')] != [3, 2, 2] or not all(s.strip() for k in ('explanation', 'tip', 'important') for s in x[k]): err.append(f'{w}: skaits vai tukšs')
-        if l == 'lv' and not x['explanation'][0].startswith('Galvenā doma:'): err.append(f'{w}: nesākas ar „Galvenā doma:”')
-        for n, q in x['comparison'].items():
-            if n not in '012' or ' – ' not in q['example'] or not q['word'] or not q['meaning']: err.append(f'{w}: salīdzinājums {n}')
-            if K & {(i, 'c' + n), (i, 'w' + n)}: err.append(f'{w}: salīdzinājums {n} ir arī kartites.tsv')
-    print(f'teksti/{l}: {len(X)} kartītes')
+        if i not in C: err.append(f'{w}: nav kartītes'); continue
+        for k in ('explanation', 'tip', 'important'):
+            if k in x and (len(x[k]) != len(C[i][k]) or not all(s.strip() for s in x[k])): err.append(f'{w} {k}: skaits vai tukšs')
+            for s in x.get(k, []):
+                if re.search(r'\?\?T|[{}¤§]|  ', s): err.append(f'{w} {k}: sagataves zīmes „{s}”')
+        if l == 'lv' and 'explanation' in x and not x['explanation'][0].startswith('Galvenā doma:'): err.append(f'{w}: nesākas ar „Galvenā doma:”')
+        for n, q in x.get('comparison', {}).items():
+            if n not in '012' or not q['meaning'].strip(): err.append(f'{w}: salīdzinājums {n}')
+            if 'word' in q and (' – ' not in q['example'] or (i, 'c' + n) in KL or (i, 'w' + n) in KL): err.append(f'{w}: salīdzinājums {n} ir arī kartites.tsv vai bez tulkojuma')
+if TF:
+    if sorted(SKEL) != sorted(langs): err.append('teksti: trūkst valodu ' + ' '.join(set(langs) - set(SKEL)))
+    for l in SKEL:
+        if SKEL[l] != SKEL['lv']: err.append(f'teksti/{l}: lauki atšķiras no lv')
+    print(f"Kartīšu teksti: {len({i for i, _, _ in SKEL['lv']})} kartītes, {len(SKEL)} valodas")
 VP = os.path.join(D, 'verbi.json')
 if os.path.exists(VP):
     J = json.load(open(VP, encoding='utf8')); VS = {v['infinitivo']: v for v in json.load(open(os.path.join(ES, 'verbs', 'verbs-es.json'), encoding='utf8'))}
