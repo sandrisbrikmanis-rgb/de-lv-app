@@ -66,6 +66,32 @@ for p in sorted(glob.glob(os.path.join(D, 'teksti', '*.json'))):
             if n not in '012' or ' – ' not in q['example'] or not q['word'] or not q['meaning']: err.append(f'{w}: salīdzinājums {n}')
             if K & {(i, 'c' + n), (i, 'w' + n)}: err.append(f'{w}: salīdzinājums {n} ir arī kartites.tsv')
     print(f'teksti/{l}: {len(X)} kartītes')
+VP = os.path.join(D, 'verbi.json')
+if os.path.exists(VP):
+    J = json.load(open(VP, encoding='utf8')); VS = {v['infinitivo']: v for v in json.load(open(os.path.join(ES, 'verbs', 'verbs-es.json'), encoding='utf8'))}
+    I = tsv(os.path.join(D, 'verbi-izmainas.tsv')); mxv = {r['id']: r['mx'].split(' • ') for r in vardi}
+    if len(J['personas']) != 5 or len(J['verbi']) != len(VS) + sum(r['darbiba'] == 'pieliek' for r in I): err.append('verbi: skaits — palaid tools/gen_verbs_mx.py')
+    for r in I:
+        if r['mx'] not in mxv.get(r['id'], []): err.append(f"verbi {r['mx']}: nesakrīt ar vardi.tsv {r['id']}")
+    for v in J['verbi']:
+        w = f"verbi {v['infinitivo']}"; b = VS.get(v['infinitivo'])
+        if v['id'] in mxv and v['infinitivo'] not in mxv[v['id']]: err.append(f"{w}: vardi.tsv {v['id']} ir „{' • '.join(mxv[v['id']])}”")
+        if len(v['table']) != 5: err.append(f'{w}: laiki')
+        for k, x in v['table'].items():
+            if len(x) != 5: err.append(f'{w} {k}: personas')
+            if b and x != b['table'][k][:4] + b['table'][k][5:]: err.append(f'{w} {k}: atšķiras no verbs-es.json — palaid tools/gen_verbs_mx.py')
+            if any(re.search(r'(áis|éis|steis|ais)$|^os ', y) for y in x if y not in ('dais', 'vais')): err.append(f'{w} {k}: vosotros forma')
+    print(f"Darbības vārdi: {len(J['verbi'])}")
+FP = os.path.join(D, 'vardi-formas.tsv')
+if os.path.exists(FP):
+    F = tsv(FP); mxw = {r['id']: r['mx'] for r in vardi}
+    for r in F:
+        w = f"vardi-formas {r['id']}"; n = r['mx'].count(' • ')
+        if mxw.get(r['id']) != r['mx']: err.append(f'{w}: nesakrīt ar vardi.tsv')
+        if r['artikuls'].count(' • ') != n or r['dzimte'].count(' • ') != n or (r['daudzskaitlis'] and r['daudzskaitlis'].count(' • ') != n): err.append(f'{w}: daļu skaits')
+        if r['daudzskaitlis'] and not all(re.match(r'(los|las|los/las) \S', x) for x in r['daudzskaitlis'].split(' • ')): err.append(f'{w}: daudzskaitļa artikuls')
+    for i in {i for i, m in mxw.items() if re.match(r'(el|la|los|las|el/la) ', m)} - {r['id'] for r in F}: err.append(f'vardi-formas {i}: trūkst')
+    print(f'Lietvārdu formas: {len(F)}')
 def nr(r): return r.get('idx') or (r['id'] + (' ' + r['lauks'] if 'lauks' in r else ''))
 for r in vardi + teik + kart:
     if re.search(r'\b(vosotr[oa]s|vuestr[oa]s?|os|sois|\w{2,}(?:áis|éis))\b', r['mx'], re.I): err.append(f"{nr(r)}: vosotros/vuestro")
