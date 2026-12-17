@@ -56,6 +56,16 @@ if os.path.exists(KP):
             if b != r['es']: err.append(f"{lang} kartīte {r['id']} {l}: kartītē „{b}”, variantā „{r['es']}”")
     for i in {r['id'] for r in kart if r['lauks'] != 'es'} & set(mxv):
         if (i, 'es') not in seen: err.append(f'kartīte {i}: trūkst galvenā vārda')
+for p in sorted(glob.glob(os.path.join(D, 'teksti', '*.json'))):
+    l = os.path.basename(p)[:-5]; X = json.load(open(p, encoding='utf8')); K = {(r['id'], r['lauks']) for r in kart}
+    for i, x in X.items():
+        w = f'teksti/{l} {i}'
+        if [len(x[k]) for k in ('explanation', 'tip', 'important')] != [3, 2, 2] or not all(s.strip() for k in ('explanation', 'tip', 'important') for s in x[k]): err.append(f'{w}: skaits vai tukšs')
+        if l == 'lv' and not x['explanation'][0].startswith('Galvenā doma:'): err.append(f'{w}: nesākas ar „Galvenā doma:”')
+        for n, q in x['comparison'].items():
+            if n not in '012' or ' – ' not in q['example'] or not q['word'] or not q['meaning']: err.append(f'{w}: salīdzinājums {n}')
+            if K & {(i, 'c' + n), (i, 'w' + n)}: err.append(f'{w}: salīdzinājums {n} ir arī kartites.tsv')
+    print(f'teksti/{l}: {len(X)} kartītes')
 def nr(r): return r.get('idx') or (r['id'] + (' ' + r['lauks'] if 'lauks' in r else ''))
 for r in vardi + teik + kart:
     if re.search(r'\b(vosotr[oa]s|vuestr[oa]s?|os|sois|\w{2,}(?:áis|éis))\b', r['mx'], re.I): err.append(f"{nr(r)}: vosotros/vuestro")

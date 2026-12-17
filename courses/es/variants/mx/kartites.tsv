@@ -5,7 +5,7 @@ a1:18	e2	Trabajo por la tarde.	Trabajo en la tarde.	P	A	por la tarde → en la t
 a1:18	e3	El sábado por la noche salimos.	El sábado en la noche salimos.	P	A	por la noche → en la noche
 a1:18	c1	Me levanto por la mañana.	Me levanto en la mañana.	P	A	por la mañana → en la mañana
 a1:20	es	por la tarde	en la tarde	P	A	vardi.tsv
-a1:20	forms	por la tarde | por la mañana | por la noche	en la tarde | en la mañana | en la noche	P	A	por la mañana → en la mañana; por la tarde → en la tarde; por la noche → en la noche
+a1:20	forms	por la tarde | por la mañana | por la noche	tarde	P	A	por la mañana → en la mañana; por la tarde → en la tarde; por la noche → en la noche
 a1:20	e0	Estudio por la tarde.	Estudio en la tarde.	P	A	por la tarde → en la tarde
 a1:20	e1	Por la tarde vamos al parque.	En la tarde vamos al parque.	P	A	por la tarde → en la tarde
 a1:20	e4	Los domingos por la tarde descanso.	Los domingos en la tarde descanso.	P	A	por la tarde → en la tarde
@@ -40,7 +40,7 @@ a1:150	e2	Aquí no se puede aparcar.	Aquí no se puede estacionar.	M	A	aparcar �
 a1:150	c0	Sé conducir.	Sé manejar.	M	A	conducir → manejar
 a1:154	e3	—¿Cuántos billetes? —Uno, por favor.	—¿Cuántos boletos? —Uno, por favor.	M	A	billete → boleto
 a1:170	es	os • vosotros	les • ustedes	M	A	vardi.tsv
-a1:170	forms	os | vosotros | vosotras	les | ustedes	M	A	vosotros → ustedes
+a1:170	forms	os | vosotros | vosotras	les | los | las | ustedes	M	A	vosotros → ustedes
 a1:170	e0	¿Vosotros sois de aquí?	¿Ustedes son de aquí?	M	A	vosotros → ustedes
 a1:170	e1	Os espero en la estación.	Los espero en la estación.	M	A	vosotros → ustedes
 a1:170	e2	Os traigo un regalo.	Les traigo un regalo.	M	A	vosotros → ustedes
@@ -71,7 +71,7 @@ a1:265	e0	¿Me sujetas el bolso un momento?	¿Me sujetas la bolsa un momento?	M	
 a1:277	e2	Ayudo a mi hijo con los deberes.	Ayudo a mi hijo con la tarea.	M	B	deberes → tarea
 a1:287	e2	Escucho la radio por la mañana.	Escucho la radio en la mañana.	P	A	por la mañana → en la mañana
 a1:292	es	vosotros	ustedes	M	A	vardi.tsv
-a1:292	forms	vosotros | vosotras | habláis | coméis | vivís | sois | estáis | venid	ustedes | hablan | comen | viven | son | están | vengan	M	A	vosotros → ustedes
+a1:292	forms	vosotros | vosotras | habláis | coméis | vivís | sois | estáis | venid	ustedes | hablan | comen | viven | son | están | tienen | vengan	M	A	vosotros → ustedes
 a1:292	e0	¿Vosotros habláis inglés?	¿Ustedes hablan inglés?	M	A	vosotros → ustedes
 a1:292	e1	¿De dónde sois?	¿De dónde son?	M	A	vosotros → ustedes
 a1:292	e2	¿Estáis cansadas, chicas?	¿Están cansadas, chicas?	M	A	vosotros → ustedes
@@ -103,7 +103,7 @@ a1:409	c0	Hoy llevo gafas.	Hoy llevo lentes.	M	A	gafas → lentes
 a1:409	w2	coger	tomar	M	A	coger → tomar, agarrar
 a1:409	c2	Coge las llaves.	Toma las llaves.	M	A	coger → tomar, agarrar
 a1:411	es	el almuerzo	la comida	M	A	vardi.tsv
-a1:411	forms	almuerzo | almorzar | comida | comer	comida | comer	M	A	almuerzo → comida
+a1:411	forms	almuerzo | almorzar | comida | comer	comida | comer | como | comes | come | comiste	M	A	almuerzo → comida
 a1:411	e1	El almuerzo es a las dos.	La comida es a las dos.	M	A	almuerzo → comida
 a1:411	e2	Almorzamos en un restaurante.	Comemos en un restaurante.	P	B	almorzar → comer
 a1:416	e1	Los lunes voy a la piscina.	Los lunes voy a la alberca.	M	A	piscina → alberca
@@ -119,7 +119,7 @@ a1:419	w1	por la noche	en la noche	P	A	por la noche → en la noche
 a1:419	c1	Salgo por la noche.	Salgo en la noche.	P	A	por la noche → en la noche
 a1:433	e3	Un zumo de naranja natural, por favor.	Un jugo de naranja natural, por favor.	M	A	zumo → jugo
 a1:435	es	coger	tomar • agarrar	M	A	vardi.tsv
-a1:435	forms	coger | cojo | coges | coge | cogí | coja | tomar | toma	tomar | tomo | tomas | toma | tomé | tome	M	A	coger → tomar, agarrar
+a1:435	forms	coger | cojo | coges | coge | cogí | coja | tomar | toma	tomar | tomo | tomas | toma | tomamos | agarrar | agarro | agarras | agarra	M	A	coger → tomar, agarrar
 a1:435	e0	Coge un paraguas, va a llover.	Toma un paraguas, va a llover.	M	A	coger → tomar, agarrar
 a1:435	e1	Cojo el metro todos los días.	Tomo el metro todos los días.	M	A	coger → tomar, agarrar
 a1:435	e2	¿Puedes coger el teléfono?	¿Puedes contestar el teléfono?	M	A	coger → tomar, agarrar
@@ -162,7 +162,7 @@ a1:558	c1	Estoy de pie todo el día.	Estoy parado todo el día.	P	A	de pie → p
 a1:558	c2	Coge una silla.	Toma una silla.	M	A	coger → tomar, agarrar
 a1:572	e0	Los sábados juego al tenis.	Los sábados juego tenis.	P	B	jugar al (tenis) → jugar (tenis)
 a1:576	es	estar de pie	estar parado	P	A	vardi.tsv
-a1:576	forms	estar de pie | de pie | ponerse de pie | está | parado	estar parado | parado | pararse | está	P	A	de pie → parado
+a1:576	forms	estar de pie | de pie | ponerse de pie | está | parado	estar parado | parado | parada | parados | pararse	P	A	de pie → parado
 a1:576	e0	En el autobús voy de pie.	En el autobús voy parado.	P	A	de pie → parado
 a1:576	e1	Trabajo de pie ocho horas.	Trabajo parado ocho horas.	P	A	de pie → parado
 a1:576	e2	Todos se pusieron de pie.	Todos se pararon.	P	A	de pie → parado
@@ -196,7 +196,7 @@ a1:749	e4	Espero que consigas el visado.	Espero que consigas la visa.	M	A	visado
 a1:780	w2	ingresar	depositar	P	B	ingresar → depositar
 a1:780	c2	Ingresé el dinero en el banco.	Deposité el dinero en el banco.	P	B	ingresar → depositar
 a2:5	es	entregar • devolver	entregar • regresar	P	A	vardi.tsv
-a2:5	forms	entregar | devolver | devuelvo | devuelves | devuelto | devuelvas | entregué | entregue	entregar | regresar | regreso | regresas | regresado | regreses | entregué | entregue	P	A	devolver → regresar
+a2:5	forms	entregar | devolver | devuelvo | devuelves | devuelto | devuelvas | entregué | entregue	entregar | entregué | entregue | entreguen | regresar | regreso | regresas | regresa | regresó | regresado | regreses	P	A	devolver → regresar
 a2:5	e1	¿Me devuelves el paraguas mañana?	¿Me regresas el paraguas mañana?	P	A	devolver → regresar
 a2:5	e3	He devuelto los zapatos a la tienda.	He regresado los zapatos a la tienda.	P	A	devolver → regresar
 a2:5	e4	Quiero que me devuelvas el dinero.	Quiero que me regreses el dinero.	P	A	devolver → regresar
@@ -218,6 +218,7 @@ a2:45	e0	Vamos a encender el fuego para la barbacoa.	Vamos a encender el fuego p
 a2:45	e3	Mi abuelo enciende la estufa cada mañana.	Mi abuelo enciende el calefactor cada mañana.	M	A	estufa → calefactor
 a2:55	c0	Pon una tirita en el dedo.	Pon una curita en el dedo.	M	A	tirita → curita
 a2:55	c2	Solicité un puesto de camarero.	Solicité un puesto de mesero.	M	A	camarero → mesero
+a2:57	c1	Se matriculó en la universidad.	Se inscribió en la universidad.	P	B	matrícula, matricularse (curso) → inscripción, inscribirse
 a2:63	e2	Mi hijo me ha contagiado la gripe.	Mi hijo me ha contagiado la gripa.	P	A	gripe → gripa
 a2:63	c1	El virus infectó el ordenador.	El virus infectó la computadora.	M	A	ordenador → computadora
 a2:65	e1	No enciendo el aire acondicionado por la noche.	No enciendo el aire acondicionado en la noche.	P	A	por la noche → en la noche
@@ -265,7 +266,7 @@ a2:276	c0	Déjame el boli un momento.	Préstame la pluma un momento.	P	B	bolígr
 a2:276	w2	devolver	regresar	P	A	devolver → regresar
 a2:276	c2	Te lo devuelvo mañana.	Te lo regreso mañana.	P	A	devolver → regresar
 a2:277	es	malvado • enfadado	malvado • enojado	M	A	vardi.tsv
-a2:277	forms	malvado | malvada | enfadado | enfadada | enfades | enfadarse | malo | mala	malvado | malvada | enojado | enojada | enojes | enojarse | malo | mala	M	A	enfadar → enojar
+a2:277	forms	malvado | malvada | enfadado | enfadada | enfades | enfadarse | malo | mala	malvado | malvada | enojado | enojada | enojarse | enojes	M	A	enfadar → enojar
 a2:277	e1	¿Estás enfadada conmigo?	¿Estás enojada conmigo?	M	A	enfadar → enojar
 a2:277	e2	Mi padre está enfadado porque llegué tarde.	Mi padre está enojado porque llegué tarde.	M	A	enfadar → enojar
 a2:277	e3	No te enfades, era una broma.	No te enojes, era una broma.	M	A	enfadar → enojar
@@ -298,7 +299,7 @@ a2:410	c2	El piso es pequeño.	El departamento es pequeño.	M	A	piso → departa
 a2:425	e4	Necesitas un permiso para aparcar aquí.	Necesitas un permiso para estacionarte aquí.	M	A	aparcar → estacionar
 a2:431	e1	Calienta las manos junto a la estufa.	Calienta las manos junto al calefactor.	M	A	estufa → calefactor
 a2:444	es	el compartimento • la asignatura	el compartimento • la materia	P	B	vardi.tsv
-a2:444	forms	compartimento | asignatura | asignaturas | cajón | materia	compartimento | materia | materias | cajón	P	B	asignatura → materia
+a2:444	forms	compartimento | asignatura | asignaturas | cajón | materia	compartimento | compartimentos | materia | materias | reprobar | repruebo | reprueba	P	B	asignatura → materia
 a2:444	e0	Mi asignatura favorita es Historia.	Mi materia favorita es Historia.	P	B	asignatura → materia
 a2:444	e1	Este año tengo ocho asignaturas.	Este año tengo ocho materias.	P	B	asignatura → materia
 a2:444	e4	Suspendí dos asignaturas.	Reprobé dos materias.	P	B	suspender → reprobar; asignatura → materia
@@ -346,7 +347,7 @@ a2:762	e3	El ascensor no funciona.	El elevador no funciona.	M	A	ascensor → ele
 a2:762	w0	estropeado	descompuesto	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
 a2:762	c0	El coche está estropeado.	El coche está descompuesto.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
 a2:763	es	estropearse	descomponerse	P	A	vardi.tsv
-a2:763	forms	estropearse | estropeado | estropeó | estropear | estropea | arreglar	descomponerse | descompuesto | descompuso | descomponer | descompone | arreglar	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+a2:763	forms	estropearse | estropeado | estropeó | estropear | estropea | arreglar	descomponerse | descompone | descompuso | descompuesto | descomponer | arruinar | arruinó | echa a perder | arreglar	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
 a2:763	e0	Se ha estropeado el coche.	Se ha descompuesto el coche.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
 a2:763	e1	Se estropeó la tele justo antes del partido.	Se descompuso la tele justo antes del partido.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
 a2:763	e2	La lluvia estropeó la excursión.	La lluvia arruinó la excursión.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
@@ -364,9 +365,10 @@ a2:790	c0	Los chicos juegan al fútbol.	Los chicos juegan futbol.	R	A	fútbol �
 a2:793	e1	El teclado del ordenador no funciona.	El teclado de la computadora no funciona.	M	A	ordenador → computadora
 a2:795	e3	Ponen dibujos animados por la mañana.	Pasan caricaturas en la mañana.	P	B	por la mañana → en la mañana; dibujos animados → caricaturas; poner (en la tele) → pasar
 a2:797	es	el cochecito de bebé	la carriola	M	A	vardi.tsv
-a2:797	forms	cochecito | cochecitos | silla de paseo | coche | casita	carriola | carriolas | silla de paseo | coche | casita	M	A	cochecito → carriola
+a2:797	forms	cochecito | cochecitos | silla de paseo | coche | casita	carriola | carriolas | casita	M	A	cochecito → carriola; silla de paseo → carriola
 a2:797	e0	Paseamos al bebé en el cochecito.	Paseamos al bebé en la carriola.	M	A	cochecito → carriola
 a2:797	e1	El cochecito no cabe en el ascensor.	La carriola no cabe en el elevador.	M	A	ascensor → elevador; cochecito → carriola
+a2:797	e2	Necesitamos una silla de paseo ligera.	Necesitamos una carriola ligera.	M	A	silla de paseo → carriola
 a2:797	e3	Hay sitio para cochecitos en el autobús.	Hay lugar para carriolas en el autobús.	M	B	cochecito → carriola; sitio → lugar
 a2:797	c0	Aparca el coche aquí.	Estaciona el coche aquí.	M	A	aparcar → estacionar
 a2:799	forms	cine | cines | película | entrada	cine | cines | película | boleto	M	A	entrada → boleto
@@ -396,10 +398,12 @@ a2:877	w1	devolver	regresar	P	A	devolver → regresar
 a2:877	c1	Devuelve los libros a tiempo.	Regresa los libros a tiempo.	P	A	devolver → regresar
 a2:877	c2	¿Me dejas un boli?	¿Me prestas una pluma?	P	B	bolígrafo → pluma; dejar (aizdot) → prestar
 a2:888	es	estar tumbado • estar situado	estar acostado • estar situado	P	B	vardi.tsv
-a2:888	forms	estar tumbado | tumbado | tumbada | situado | tumbo | acostarse | dormir	estar acostado | acostado | acostada | situado | acuesto | acostarse | dormir	P	B	tumbado → acostado
+a2:888	forms	estar tumbado | tumbado | tumbada | situado | tumbo | acostarse | dormir	estar acostado | acostado | acostada | acostarse | acuesto | situado | dormir	P	B	tumbado → acostado
 a2:888	e0	El perro está tumbado al sol.	El perro está echado al sol.	P	B	tumbado → acostado
 a2:888	e1	Estoy tumbada en la cama leyendo.	Estoy acostada en la cama leyendo.	P	B	tumbado → acostado
+a2:888	e3	Me tumbo un rato, estoy cansado.	Me acuesto un rato, estoy cansado.	P	B	tumbado → acostado
 a2:889	forms	colocar | coloca | poner | pon | pongo | acostar | acuesta | tumbarse	colocar | coloca | poner | pon | pongo | acostar | acuesta | acostarse	P	B	tumbado → acostado
+a2:889	c2	Me tumbo en el sofá.	Me acuesto en el sofá.	P	B	tumbado → acostado
 a2:936	e3	La habitación mide cuatro metros por cinco.	El cuarto mide cuatro metros por cinco.	P	A	habitación → cuarto
 a2:957	e3	No es posible aparcar aquí.	No es posible estacionarse aquí.	M	A	aparcar → estacionar
 a2:974	forms	está bien | vale | bueno | de acuerdo	está bien | bueno | de acuerdo	M	A	vale → está bien, okey
@@ -414,14 +418,16 @@ a2:985	e1	Por la noche hace frío.	En la noche hace frío.	P	A	por la noche → 
 a2:986	e0	El bebé está desnudo en la bañera.	El bebé está desnudo en la tina.	M	A	bañera → tina
 a2:986	e4	Se desnudó y se metió en la ducha.	Se desnudó y se metió en la regadera.	M	A	ducha → regadera
 a2:1018	es	la nota	la calificación • la nota	P	B	vardi.tsv
-a2:1018	forms	nota | notas | sacado | billete | notable | apuntes	nota | calificaciones | sacado | billete | ocho | apuntes	M	B	notas → calificaciones; notable, sobresaliente → ocho, diez
+a2:1018	forms	nota | notas | sacado | billete | notable | apuntes	calificación | calificaciones | nota | notas	M	B	notas → calificaciones; notable, sobresaliente → ocho, diez
 a2:1018	e0	Mi hijo ha sacado muy buenas notas.	Mi hijo ha sacado muy buenas calificaciones.	P	B	notas → calificaciones
 a2:1018	e4	Saqué un notable en inglés.	Saqué un ocho en inglés.	M	B	notable, sobresaliente → ocho, diez
+a2:1018	c1	¿Me dejas tus apuntes?	¿Me prestas tus apuntes?	P	B	dejar (aizdot) → prestar
 a2:1025	es	la matrícula	la placa	M	A	vardi.tsv
-a2:1025	forms	matrícula | matriculado | matricularse | carné | placa	placa | matriculado | matricularse | credencial	M	A	matrícula (coche) → placas; carné → credencial
+a2:1025	forms	matrícula | matriculado | matricularse | carné | placa	placa | placas | inscribirse | inscripción | inscrito	M	B	matrícula (coche) → placas; matrícula, matricularse (curso) → inscripción, inscribirse; carné → credencial
 a2:1025	e0	Apunta la matrícula del coche.	Apunta las placas del coche.	M	A	matrícula (coche) → placas
 a2:1025	e1	Tiene matrícula extranjera.	Tiene placas extranjeras.	M	A	matrícula (coche) → placas
-a2:1025	e2	El plazo de matrícula termina el viernes.	El plazo de inscripción termina el viernes.	P	B	matrícula (curso) → inscripción
+a2:1025	e2	El plazo de matrícula termina el viernes.	El plazo de inscripción termina el viernes.	P	B	matrícula, matricularse (curso) → inscripción, inscribirse
+a2:1025	e3	Me he matriculado en un curso de alemán.	Me he inscrito en un curso de alemán.	P	B	matrícula, matricularse (curso) → inscripción, inscribirse
 a2:1025	e4	¿Tienes el carné de conducir?	¿Tienes la licencia de manejo?	M	A	conducir → manejar; carné de conducir → licencia de manejo
 a2:1025	w0	el carné	la credencial	M	A	carné → credencial
 a2:1025	c0	Enséñeme el carné, por favor.	Enséñeme la credencial, por favor.	M	A	carné → credencial
@@ -429,7 +435,7 @@ a2:1028	e4	¡Que aproveche!	¡Buen provecho!	M	B	que aproveche → buen provecho
 a2:1028	c0	Uso el ordenador todos los días.	Uso la computadora todos los días.	M	A	ordenador → computadora
 a2:1045	e3	Ordena tu habitación, por favor.	Ordena tu cuarto, por favor.	P	A	habitación → cuarto
 a2:1077	es	la tirita • el adoquinado	la curita • el adoquinado	M	A	vardi.tsv
-a2:1077	forms	tirita | adoquinado | adoquines | esparadrapo | acera	curita | adoquinado | adoquines | tela adhesiva | banqueta	M	A	tirita → curita; acera → banqueta; esparadrapo → tela adhesiva
+a2:1077	forms	tirita | adoquinado | adoquines | esparadrapo | acera	curita | adoquinado | adoquines | adoquín | tela adhesiva | banqueta	M	A	tirita → curita; acera → banqueta; esparadrapo → tela adhesiva
 a2:1077	e0	Me he cortado, ¿tienes una tirita?	Me he cortado, ¿tienes una curita?	M	A	tirita → curita
 a2:1077	e1	Ponle una tirita en la rodilla.	Ponle una curita en la rodilla.	M	A	tirita → curita
 a2:1077	e4	Camina por la acera.	Camina por la banqueta.	M	A	acera → banqueta
@@ -443,7 +449,7 @@ a2:1109	c2	Suspendió matemáticas.	Reprobó matemáticas.	P	A	suspender → rep
 a2:1118	e0	Se ha pinchado la rueda de la bici.	Se ha ponchado la llanta de la bici.	M	A	neumático → llanta; pinchar → ponchar
 a2:1118	c0	Los neumáticos están viejos.	Las llantas están viejas.	M	A	neumático → llanta
 a2:1122	es	el césped	el pasto	M	A	vardi.tsv
-a2:1122	forms	césped | hierba | cortacésped | jardín | prado	pasto | hierba | podadora | jardín | prado	M	A	césped → pasto; cortacésped → podadora
+a2:1122	forms	césped | hierba | cortacésped | jardín | prado	pasto | hierba | podadora | prado	M	A	césped → pasto; cortacésped → podadora
 a2:1122	e0	Prohibido pisar el césped.	Prohibido pisar el pasto.	M	A	césped → pasto
 a2:1122	e1	Mi padre corta el césped los sábados.	Mi padre corta el pasto los sábados.	M	A	césped → pasto
 a2:1122	e2	Nos sentamos en el césped del parque.	Nos sentamos en el pasto del parque.	M	A	césped → pasto
@@ -478,7 +484,7 @@ a2:1373	c2	Sigue recto.	Sigue derecho.	M	B	recto → derecho
 a2:1376	e3	La temperatura sube por la tarde.	La temperatura sube en la tarde.	P	A	por la tarde → en la tarde
 a2:1376	c1	Aumenta el paro.	Aumenta el desempleo.	M	A	paro → desempleo
 a2:1381	es	conducir	manejar	M	A	vardi.tsv
-a2:1381	forms	conducir | conduzco | condujo | conduje | condujeron | conduzca | conductor	manejar | manejo | manejó | manejé | manejaron | maneje | conductor	M	A	conducir → manejar
+a2:1381	forms	conducir | conduzco | condujo | conduje | condujeron | conduzca | conductor	manejar | manejo | manejas | maneja | manejé | manejó | manejaron | maneje | conductor	M	A	conducir → manejar
 a2:1381	e0	Conduzco al trabajo cada día.	Manejo al trabajo cada día.	M	A	conducir → manejar
 a2:1381	e1	¿Quién condujo ayer?	¿Quién manejó ayer?	M	A	conducir → manejar
 a2:1381	e2	No sé conducir.	No sé manejar.	M	A	conducir → manejar
@@ -486,9 +492,9 @@ a2:1381	e3	Me saqué el carné de conducir a los dieciocho.	Me saqué la licenci
 a2:1392	e3	Los detenidos ya están en la comisaría.	Los detenidos ya están en la estación de policía.	P	B	comisaría → estación de policía
 a2:1409	e3	Tengo un problema con el ordenador.	Tengo un problema con la computadora.	M	A	ordenador → computadora
 a2:1414	es	la pizarra • la placa	el pizarrón • la placa	P	A	vardi.tsv
-a2:1414	forms	pizarra | placa | placas | tableta | tiza	pizarrón | placa | placas | tableta | gis	M	A	pizarra → pizarrón; tiza → gis
+a2:1414	forms	pizarra | placa | placas | tableta | tiza	pizarrón | pizarrones | placa | placas | tableta | gis	M	A	pizarra → pizarrón; tiza → gis
 a2:1414	e0	El profesor escribe en la pizarra.	El profesor escribe en el pizarrón.	P	A	pizarra → pizarrón
-a2:1414	e1	Sal a la pizarra, por favor.	Sal al pizarrón, por favor.	P	A	pizarra → pizarrón
+a2:1414	e1	Sal a la pizarra, por favor.	Pasa al pizarrón, por favor.	P	A	pizarra → pizarrón; salir a la pizarra → pasar al pizarrón
 a2:1414	e4	Tenemos placas solares en el tejado.	Tenemos placas solares en el techo.	P	B	tejado → techo
 a2:1414	w2	la tiza	el gis	M	A	tiza → gis
 a2:1414	c2	No hay tiza.	No hay gis.	M	A	tiza → gis
@@ -496,7 +502,7 @@ a2:1429	e2	Falta una pieza del puzle.	Falta una pieza del rompecabezas.	P	B	puzl
 a2:1429	c0	¿Quieres un trozo de tarta?	¿Quieres un trozo de pastel?	M	A	tarta → pastel
 a2:1436	e3	Compramos el coche a plazos.	Compramos el coche en abonos.	P	B	a plazos → en abonos
 a2:1440	es	el billete • la entrada	el boleto	M	A	vardi.tsv
-a2:1440	forms	billete | entrada | entradas | taquilla | ida y vuelta | boleto	billete | boleto | boletos | taquilla | viaje redondo	M	A	billete → boleto; entrada → boleto; billete de ida y vuelta → boleto de viaje redondo
+a2:1440	forms	billete | entrada | entradas | taquilla | ida y vuelta | boleto	boleto | boletos | billete | taquilla | viaje redondo | entrada	M	A	billete → boleto; entrada → boleto; billete de ida y vuelta → boleto de viaje redondo
 a2:1440	e0	Quiero un billete para Madrid.	Quiero un boleto para Madrid.	M	A	billete → boleto
 a2:1440	e1	¿Has comprado las entradas del cine?	¿Has comprado los boletos del cine?	M	A	entrada → boleto
 a2:1440	e2	Un billete de ida y vuelta, por favor.	Un boleto de viaje redondo, por favor.	M	A	billete → boleto; billete de ida y vuelta → boleto de viaje redondo
@@ -531,12 +537,12 @@ a2:1548	e4	Coge un carro para la compra.	Toma un carrito para las compras.	M	B	c
 a2:1549	c1	Voté por la mañana.	Voté en la mañana.	P	A	por la mañana → en la mañana
 a2:1575	e2	El salón es muy amplio.	La sala es muy amplia.	M	B	salón → sala
 a2:1597	es	tirar de	jalar	M	A	vardi.tsv
-a2:1597	forms	tirar de | tira | tirar | empujar | arrastrar | arrastra	jalar | jala | tirar | empujar | arrastrar | arrastra	M	A	tirar de → jalar
+a2:1597	forms	tirar de | tira | tirar | empujar | arrastrar | arrastra	jalar | jalo | jalas | jala | empujar | arrastrar | arrastra | tirar | tira	M	A	tirar de → jalar
 a2:1597	e0	Tira de la puerta, no empujes.	Jala la puerta, no empujes.	M	A	tirar de → jalar
 a2:1597	e1	El niño tira del pelo a su hermana.	El niño le jala el pelo a su hermana.	M	A	tirar de → jalar
 a2:1606	c0	Está contenta con su piso.	Está contenta con su departamento.	M	A	piso → departamento
 a2:1614	es	devolver	regresar	P	A	vardi.tsv
-a2:1614	forms	devolver | devuelves | devuelvo | devolvieron | devuelto | devuelva | devolución	regresar | regresas | regreso | regresaron | regresado | regrese | devolución	P	A	devolver → regresar
+a2:1614	forms	devolver | devuelves | devuelvo | devolvieron | devuelto | devuelva | devolución	regresar | regreso | regresas | regresa | regresé | regresaron | regresado | regresarlo | devolución	P	A	devolver → regresar
 a2:1614	e0	¿Me devuelves mi bolígrafo?	¿Me regresas mi pluma?	P	A	bolígrafo → pluma; devolver → regresar
 a2:1614	e1	Te devuelvo la llamada en cinco minutos.	Te regreso la llamada en cinco minutos.	P	A	devolver → regresar
 a2:1614	e2	Si no te gusta, puedes devolverlo.	Si no te gusta, puedes regresarlo.	P	A	devolver → regresar
@@ -591,12 +597,9 @@ b1:231	e2	Guarda las hachas en el garaje.	Guarda las hachas en la cochera.	P	A	g
 b1:231	e4	Mi hermana es un hacha con los ordenadores.	Mi hermana es un hacha con las computadoras.	M	A	ordenador → computadora
 b1:254	c0	Encargué una tarta.	Encargué un pastel.	M	A	tarta → pastel
 b1:258	es	el vaso de piscina	la alberca	M	A	vardi.tsv
-b1:258	forms	vaso de piscina | vaso | piscina | lavabo | pelvis | cuenca	alberca | vaso | lavabo | pelvis | cuenca	M	A	piscina → alberca; vaso de piscina → alberca
+b1:258	forms	vaso de piscina | vaso | piscina | lavabo | pelvis | cuenca	alberca | piscina | lavabo | pelvis | cuenca	M	A	piscina → alberca; vaso de piscina → alberca
 b1:258	e0	El vaso de piscina tiene una profundidad de dos metros.	La alberca tiene una profundidad de dos metros.	M	A	piscina → alberca; vaso de piscina → alberca
 b1:258	e1	Vamos a la piscina esta tarde.	Vamos a la alberca esta tarde.	M	A	piscina → alberca
-b1:258	w0	la piscina	la alberca	M	A	piscina → alberca
-b1:258	c0	La piscina está cerrada.	La alberca está cerrada.	M	A	piscina → alberca
-b1:258	c1	¿Dónde está el lavabo?	¿Dónde está el baño?	M	A	lavabo (tualete) → baño
 b1:261	e2	Cúbrete con la manta.	Cúbrete con la cobija.	M	A	manta → cobija
 b1:261	e3	Tapa la sartén para que no salpique.	Tapa el sartén para que no salpique.	R	A	sartén (la) → sartén (el)
 b1:264	forms	servirse | sírvete | sírvase | se sirvió | autoservicio | servirse de | coger	servirse | sírvete | sírvase | se sirvió | autoservicio | servirse de | tomar	M	A	coger → tomar, agarrar
@@ -607,8 +610,10 @@ b1:287	e1	Nos cruzamos todos los días en el ascensor.	Nos cruzamos todos los d�
 b1:292	e0	Riega el césped con la manguera.	Riega el pasto con la manguera.	M	A	césped → pasto
 b1:292	c1	No mojes el suelo.	No mojes el piso.	P	A	suelo → piso
 b1:323	e1	Me afilié a la Seguridad Social al empezar a trabajar.	Me afilié al Seguro Social al empezar a trabajar.	M	A	Seguridad Social → Seguro Social
+b1:329	forms	ocupar | ocupa | ocupan | ocupar el primer puesto | matricularse | demostrar	ocupar | ocupa | ocupan | ocupar el primer puesto | inscribirse | demostrar	P	B	matrícula, matricularse (curso) → inscripción, inscribirse
 b1:329	e0	La cama ocupa media habitación.	La cama ocupa medio cuarto.	P	A	habitación → cuarto
 b1:329	e1	Los deberes me ocupan toda la tarde.	La tarea me ocupa toda la tarde.	M	B	deberes → tarea
+b1:329	e3	Me he matriculado en un curso de francés.	Me he inscrito en un curso de francés.	P	B	matrícula, matricularse (curso) → inscripción, inscribirse
 b1:330	forms	ocupado | ocupada | ocupados | libre | comunica | completo | bocadillo	ocupado | ocupada | ocupados | libre | comunica | completo | torta	M	B	bocadillo → torta; comunica (tālrunis) → está ocupado
 b1:330	e2	Te he llamado, pero comunica.	Te he llamado, pero está ocupado.	M	B	comunica (tālrunis) → está ocupado
 b1:330	e4	Me hago un bocadillo de jamón.	Me hago una torta de jamón.	M	A	bocadillo → torta
@@ -647,10 +652,8 @@ b1:615	c0	Tienes la tensión baja.	Tienes la presión baja.	P	B	tensión (asinss
 b1:628	e1	El ordenador ejecuta el programa automáticamente.	La computadora ejecuta el programa automáticamente.	M	A	ordenador → computadora
 b1:647	e1	No estoy enfadado, más bien cansado.	No estoy enojado, más bien cansado.	M	A	enfadar → enojar
 b1:658	es	apresurarse	apurarse	P	A	vardi.tsv
-b1:658	forms	apresurarse | se apresuró | apresúrate | darse prisa | date prisa | prisa	apurarse | se apuró | apúrate | prisa	P	A	darse prisa → apurarse; meter prisa → apurar
+b1:658	forms	apresurarse | se apresuró | apresúrate | darse prisa | date prisa | prisa	apurarse | apúrate | apuramos | apurar | apures | apresurarse | prisa	P	A	darse prisa → apurarse; meter prisa → apurar
 b1:658	e1	¡Date prisa, que perdemos el tren!	¡Apúrate, que perdemos el tren!	P	A	darse prisa → apurarse; meter prisa → apurar
-b1:658	w0	darse prisa	apurarse	P	A	darse prisa → apurarse; meter prisa → apurar
-b1:658	c0	Nos dimos prisa.	Nos apuramos.	P	A	darse prisa → apurarse; meter prisa → apurar
 b1:664	e2	Forzaron la puerta del garaje.	Forzaron la puerta de la cochera.	P	A	garaje → cochera
 b1:664	e4	En invierno cae la noche muy pronto.	En invierno cae la noche muy temprano.	P	B	pronto (agri) → temprano
 b1:666	e0	Tengo la impresión de que está enfadado.	Tengo la impresión de que está enojado.	M	A	enfadar → enojar
@@ -702,11 +705,10 @@ b1:869	e1	Agarra bien la barandilla.	Agarra bien el barandal.	P	B	barandilla →
 b1:869	e2	Coge al niño, que se cae.	Agarra al niño, que se cae.	M	A	coger → tomar, agarrar
 b1:869	e3	La maleta no cabe en el maletero.	La maleta no cabe en la cajuela.	M	A	maletero → cajuela
 b1:872	es	perezoso	flojo	P	A	vardi.tsv
-b1:872	forms	perezoso | perezosa | vago | pereza | podrido | podrida	flojo | floja | pereza | podrido | podrida	P	A	perezoso, vago → flojo
+b1:872	forms	perezoso | perezosa | vago | pereza | podrido | podrida	flojo | floja | flojos | flojas | flojera | pereza | podrido | podrida	P	A	perezoso, vago → flojo
 b1:872	e0	No seas perezoso y ayúdame.	No seas flojo y ayúdame.	P	A	perezoso, vago → flojo
 b1:872	e1	Mi hermano es un vago, no hace nada.	Mi hermano es un flojo, no hace nada.	P	A	perezoso, vago → flojo
 b1:872	e4	Mi gata es muy perezosa, duerme todo el día.	Mi gata es muy floja, duerme todo el día.	P	A	perezoso, vago → flojo
-b1:872	c0	¡Qué vago eres!	¡Qué flojo eres!	P	A	perezoso, vago → flojo
 b1:908	c1	Arregla el grifo.	Arregla la llave del agua.	M	A	grifo → llave del agua
 b1:922	e3	Su habitación está en el ala derecha.	Su cuarto está en el ala derecha.	P	A	habitación → cuarto
 b1:931	forms	exigir | exigió | exijo | devolvieran | exigente | exigencia | reclamar	exigir | exigió | exijo | regresaran | exigente | exigencia | reclamar	P	A	devolver → regresar
@@ -714,7 +716,7 @@ b1:931	e0	Exigió que le devolvieran el dinero.	Exigió que le regresaran el din
 b1:937	e3	Sigue recto hasta el semáforo.	Sigue derecho hasta el semáforo.	M	B	recto → derecho
 b1:951	e3	Mi hijo se zampó tres bocadillos.	Mi hijo se zampó tres tortas.	M	A	bocadillo → torta
 b1:972	es	el pienso	el alimento	P	A	vardi.tsv
-b1:972	forms	pienso | piensos | comida para perros | forro | pensar	alimento | alimentos | croquetas | forro | pensar	M	A	pienso → croquetas, alimento
+b1:972	forms	pienso | piensos | comida para perros | forro | pensar	alimento | alimentos | croquetas | forro	M	A	pienso → croquetas, alimento
 b1:972	e0	Compra un saco de pienso para el perro.	Compra un costal de croquetas para el perro.	M	A	pienso → croquetas, alimento
 b1:972	e1	Las gallinas comen pienso y maíz.	Las gallinas comen alimento y maíz.	M	A	pienso → croquetas, alimento
 b1:978	es	de jornada completa	de tiempo completo	P	A	vardi.tsv
@@ -779,7 +781,7 @@ b1:1583	e2	Es muy hábil con el ordenador.	Es muy hábil con la computadora.	M	A
 b1:1635	e0	El soldado se arrastró bajo la valla.	El soldado se arrastró bajo la cerca.	P	A	valla → cerca
 b1:1658	e4	¡Cuidado, el suelo está mojado!	¡Cuidado, el piso está mojado!	P	A	suelo → piso
 b1:1664	es	dimitir	renunciar	P	B	vardi.tsv
-b1:1664	forms	dimitir | dimitió | dimitido | dimisión | dejar el trabajo | despedir | renunciar a | jubilarse	renunciar | renunció | renunciado | renuncia | dejar el trabajo | despedir | renunciar a | jubilarse	P	B	dimitir → renunciar
+b1:1664	forms	dimitir | dimitió | dimitido | dimisión | dejar el trabajo | despedir | renunciar a | jubilarse	renunciar | renuncio | renuncias | renuncia | renunció | renunciado | despedir | jubilarse	P	B	dimitir → renunciar
 b1:1664	e0	El presidente del club ha dimitido.	El presidente del club ha renunciado.	P	B	dimitir → renunciar
 b1:1664	e1	Dimitió por motivos personales.	Renunció por motivos personales.	P	B	dimitir → renunciar
 b1:1664	e2	Ha presentado la dimisión esta mañana.	Ha presentado la renuncia esta mañana.	P	B	dimitir → renunciar
@@ -927,7 +929,7 @@ b1:2877	e4	El profesor dibujó un diagrama en la pizarra.	El profesor dibujó un
 b1:2909	e3	La corriente arrastró la barca.	La corriente arrastró la lancha.	P	B	barca → lancha
 b1:2911	c1	Desconecta el ordenador.	Desconecta la computadora.	M	A	ordenador → computadora
 b1:2948	es	adelantar	rebasar	M	A	vardi.tsv
-b1:2948	forms	adelantar | adelantó | adelantes | adelantado | adelanta | adelantarse | atrasar | atrasado | revisar | revisión | pasar	rebasar | rebasó | rebases | adelantado | adelanta | adelantarse | atrasar | atrasado | revisar | revisión | pasar	M	A	adelantar → rebasar
+b1:2948	forms	adelantar | adelantó | adelantes | adelantado | adelanta | adelantarse | atrasar | atrasado | revisar | revisión | pasar	rebasar | rebases | rebasó | adelantar | adelantado | adelanta | atrasar | revisar | revisión	M	A	adelantar → rebasar
 b1:2948	e0	Un camión nos adelantó en la autopista.	Un camión nos rebasó en la autopista.	M	A	adelantar → rebasar
 b1:2948	e1	Aquí está prohibido adelantar.	Aquí está prohibido rebasar.	M	A	adelantar → rebasar
 b1:2971	c0	Maneja bien el ordenador.	Maneja bien la computadora.	M	A	ordenador → computadora
@@ -956,7 +958,7 @@ b1:3051	e0	El virus se propaga muy deprisa.	El virus se propaga muy rápido.	P	B
 b1:3051	c0	Difunden el vídeo.	Difunden el video.	R	A	vídeo → video
 b1:3052	e2	Se me ha quemado la tortilla.	Se me ha quemado el omelette.	M	B	tortilla → omelette
 b1:3055	es	estropear	descomponer • arruinar	P	B	vardi.tsv
-b1:3055	forms	estropear | estropeó | estropeas | estropeado | echa a perder | echarse a perder | aguar la fiesta | malcriar | malcrían | arruinar | pudrirse	descomponer | descompuso | arruinas | descompuesto | echa a perder | echarse a perder | aguar la fiesta | malcriar | malcrían | arruinar | pudrirse	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b1:3055	forms	estropear | estropeó | estropeas | estropeado | echa a perder | echarse a perder | aguar la fiesta | malcriar | malcrían | arruinar | pudrirse	descomponer | descompongo | descompuso | descompuesto | arruinar | arruinó | arruinas | arruinado | echa a perder | echarse a perder | aguar la fiesta | malcriar | malcrían | pudrirse	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
 b1:3055	e0	No le cuentes el final, que le estropeas la película.	No le cuentes el final, que le arruinas la película.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
 b1:3055	e1	La humedad ha estropeado los libros.	La humedad ha arruinado los libros.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
 b1:3055	e2	Si no la metes en la nevera, la carne se echa a perder.	Si no la metes en el refrigerador, la carne se echa a perder.	P	A	nevera → refrigerador
@@ -975,7 +977,7 @@ b1:3189	e4	El portátil se calienta demasiado.	La laptop se calienta demasiado.	
 b1:3189	c1	Se abriga con una manta.	Se abriga con una cobija.	M	A	manta → cobija
 b1:3248	c1	Enrolla la alfombra.	Enrolla el tapete.	P	B	alfombra → tapete
 b1:3262	es	el boletín • el testimonio	la boleta • el testimonio	P	A	vardi.tsv
-b1:3262	forms	boletín | boletín de notas | boletines | notas | testimonio | testimonios | dar testimonio | testigo | certificado	boleta | boleta de calificaciones | boletas | calificaciones | testimonio | testimonios | dar testimonio | testigo | certificado	P	B	notas → calificaciones; boletín de notas → boleta de calificaciones
+b1:3262	forms	boletín | boletín de notas | boletines | notas | testimonio | testimonios | dar testimonio | testigo | certificado	boleta | boletas | boleta de calificaciones | calificaciones | testimonio | testigo | certificado	P	B	notas → calificaciones; boletín de notas → boleta de calificaciones
 b1:3262	e0	Mañana entregan el boletín de notas.	Mañana entregan la boleta de calificaciones.	P	B	notas → calificaciones; boletín de notas → boleta de calificaciones
 b1:3262	e1	Ha sacado muy buenas notas este trimestre.	Ha sacado muy buenas calificaciones este trimestre.	P	B	notas → calificaciones
 b1:3262	w0	las notas	las calificaciones	P	B	notas → calificaciones
@@ -1018,14 +1020,11 @@ b1:3414	e1	Estamos muy ilusionados con la boda.	Estamos muy emocionados con la b
 b1:3414	c0	Está ilusionado con el viaje.	Está emocionado con el viaje.	P	B	ilusionado → emocionado
 b1:3426	e0	No conduzcas, estás borracho.	No manejes, estás borracho.	M	A	conducir → manejar
 b1:3463	es	acatarrado	agripado	P	A	vardi.tsv
-b1:3463	forms	acatarrado | acatarrada | estar acatarrado | resfriado | resfriarse | resfrió | constipado | constipada | catarro | coger frío | gripe | estreñimiento	agripado | agripada | estar agripado | resfriado | resfriarse | resfrió | resfriada | gripa | estreñimiento	M	B	coger → tomar, agarrar; gripe → gripa; catarro → gripa; constipado → resfriado
+b1:3463	forms	acatarrado | acatarrada | estar acatarrado | resfriado | resfriarse | resfrió | constipado | constipada | catarro | coger frío | gripe | estreñimiento	agripado | agripada | resfriado | resfriarse | gripa | influenza	M	B	coger → tomar, agarrar; gripe → gripa; catarro → gripa; constipado → resfriado
 b1:3463	e0	Estoy acatarrado y no paro de toser.	Estoy agripado y no paro de toser.	P	A	catarro → gripa
 b1:3463	e2	Tengo un catarro horrible.	Tengo una gripa horrible.	P	A	catarro → gripa
 b1:3463	e3	Ponte la bufanda, que vas a coger frío.	Ponte la bufanda, que te vas a resfriar.	M	A	coger → tomar, agarrar
 b1:3463	e4	Mi hijo está constipado desde el lunes.	Mi hijo está resfriado desde el lunes.	M	B	constipado → resfriado
-b1:3463	c1	Estoy constipada.	Estoy resfriada.	M	B	constipado → resfriado
-b1:3463	w2	la gripe	la gripa	P	A	gripe → gripa
-b1:3463	c2	Tiene la gripe.	Tiene gripa.	P	A	gripe → gripa
 b1:3524	forms	romper | rompió | roto | rompo | rompí | se me ha roto | romper con | ha roto con | romper a llorar | rompió a llorar | estropear | quebrar	romper | rompió | roto | rompo | rompí | se me ha roto | romper con | ha roto con | romper a llorar | rompió a llorar | descomponer | quebrar	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
 b1:3524	e1	Se me ha roto la pantalla del móvil.	Se me ha roto la pantalla del celular.	M	A	móvil → celular
 b1:3524	w1	estropear	descomponer	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
@@ -1089,7 +1088,7 @@ b2:678	forms	levantarse | se levantó | se levantaron | levantarse contra | rebe
 b2:678	e1	Por la tarde se levantó un viento muy fuerte.	En la tarde se levantó un viento muy fuerte.	P	A	por la tarde → en la tarde
 b2:678	w2	ponerse de pie	pararse	P	A	de pie → parado
 b2:678	c2	Nos pusimos de pie.	Nos paramos.	P	A	de pie → parado
-b2:684	e1	Lo eximieron de pagar la matrícula por sus notas.	Lo eximieron de pagar la inscripción por sus calificaciones.	P	B	notas → calificaciones; matrícula (curso) → inscripción
+b2:684	e1	Lo eximieron de pagar la matrícula por sus notas.	Lo eximieron de pagar la inscripción por sus calificaciones.	P	B	notas → calificaciones; matrícula, matricularse (curso) → inscripción, inscribirse
 b2:688	e2	Mi carné de conducir caduca el mes que viene.	Mi licencia de manejo caduca el mes que viene.	M	A	conducir → manejar; carné de conducir → licencia de manejo
 b2:702	e1	Me puse rojo como un tomate.	Me puse rojo como un jitomate.	M	A	tomate → jitomate
 b2:712	e4	Mete la gelatina en la nevera para que cuaje.	Mete la gelatina en el refrigerador para que cuaje.	P	A	nevera → refrigerador
@@ -1132,7 +1131,7 @@ b2:1800	e2	El Ayuntamiento realojó a las familias en pisos nuevos.	El Ayuntamie
 b2:1803	e2	Convirtieron el garaje en un estudio.	Convirtieron la cochera en un estudio.	P	A	garaje → cochera
 b2:1841	forms	el soporte | soporte | soporte digital | la documentación | documentación | los documentos | los papeles | papeles | la alfombrilla | alfombrilla | el posavasos | posavasos | la esterilla | esterilla	el soporte | soporte | soporte digital | la documentación | documentación | los documentos | los papeles | papeles | el tapete para ratón | tapete para ratón | el posavasos | posavasos | la esterilla | esterilla	M	B	alfombrilla → tapete
 b2:1841	e0	Compré un soporte para el portátil.	Compré un soporte para la laptop.	M	A	portátil → laptop
-b2:1841	e2	Para la matrícula, presente toda la documentación.	Para la inscripción, presente toda la documentación.	P	B	matrícula (curso) → inscripción
+b2:1841	e2	Para la matrícula, presente toda la documentación.	Para la inscripción, presente toda la documentación.	P	B	matrícula, matricularse (curso) → inscripción, inscribirse
 b2:1841	w1	la alfombrilla	el tapete para ratón	M	B	alfombrilla → tapete
 b2:1841	c1	Necesito una alfombrilla para el ratón.	Necesito un tapete para el ratón.	M	B	alfombrilla → tapete
 b2:1870	e4	El fuerte viento causó daños en los tejados.	El fuerte viento causó daños en los techos.	P	B	tejado → techo
@@ -1165,7 +1164,7 @@ b2:2502	e1	Su dimisión propició que se convocaran elecciones.	Su renuncia prop
 b2:2503	e0	Siempre coquetea con las camareras.	Siempre coquetea con las meseras.	M	A	camarero → mesero
 b2:2538	e0	Acabo los deberes y salgo.	Acabo la tarea y salgo.	M	B	deberes → tarea
 b2:2553	es	estropeado	descompuesto • echado a perder	P	B	vardi.tsv
-b2:2553	forms	estar estropeado | está estropeado | estropeado | estropeada | estropearse | en mal estado | podrido | podrida | pasado | malcriado | corrompido	estar descompuesto | está descompuesto | descompuesto | descompuesta | descomponerse | en mal estado | podrido | podrida | pasado | malcriado | corrompido	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
+b2:2553	forms	estar estropeado | está estropeado | estropeado | estropeada | estropearse | en mal estado | podrido | podrida | pasado | malcriado | corrompido	descompuesto | descompuesta | descomponerse | echado a perder | echada a perder | en mal estado | podrido | podrida | pasado | malcriado | corrompido	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
 b2:2553	e0	No te comas eso, el pescado está estropeado.	No te comas eso, el pescado está echado a perder.	P	A	estropear(se) → descomponer(se), arruinar, echarse a perder
 b2:2553	e1	El ascensor lleva una semana estropeado.	El elevador lleva una semana descompuesto.	M	A	ascensor → elevador; estropear(se) → descomponer(se), arruinar, echarse a perder
 b2:2579	c0	Contactaron conmigo ayer.	Me contactaron ayer.	P	B	contactar con → contactar a

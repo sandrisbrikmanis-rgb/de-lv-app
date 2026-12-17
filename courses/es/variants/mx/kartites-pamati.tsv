@@ -7,7 +7,7 @@ por la noche	en la noche	P	A	Secretaría de Salud (gob.mx): en la mañana, en la
 chaqueta	chamarra	M	A	Unicode CLDR es-MX: chamarra; Vikivārdnīca: chaqueta – Méx. vulgārs (vardi.tsv a2:721)	11
 vaqueros	pantalones de mezclilla	M	A	Unicode CLDR es-MX: pantalones de mezclilla (vardi.tsv a1:306)	2
 móvil	celular	M	A	Vikivārdnīca: celular – Latīņamerika; PONS: celular – Am (vardi.tsv a1:271)	46
-piscina	alberca	M	A	Vikivārdnīca: alberca – Méx. (vardi.tsv a1:66)	16
+piscina	alberca	M	A	Vikivārdnīca: alberca – Méx. (vardi.tsv a1:66)	14
 ducharse	bañarse	M	A	Vikivārdnīca: bañarse – Méx. (vardi.tsv a1:726)	13
 ducha	regadera	M	A	Vikivārdnīca: regadera – Méx. (vardi.tsv a1:151)	4
 bañera	tina	M	A	Vikivārdnīca: tina – Méx.; PONS: tina – Am (vardi.tsv b1:3409)	1
@@ -29,7 +29,7 @@ tienda de campaña	casa de campaña	M	A	Unicode CLDR es-MX: casa de campaña (va
 ordenador	computadora	M	A	Vikivārdnīca: computadora – Méx.; PONS: computadora – Am (vardi.tsv a1:123)	15
 portátil	laptop	M	A	Vikivārdnīca: laptop – Latīņamerika (vardi.tsv a2:1685)	4
 nevera	refrigerador	P	A	Vikivārdnīca (EN tulkojumi): refrigerador – Mexico	7
-tumbado	acostado	P	B	Vikivārdnīca: acostado = tumbado (bez valsts atzīmes) (vardi.tsv a2:888)	7
+tumbado	acostado	P	B	Vikivārdnīca: acostado = tumbado (bez valsts atzīmes) (vardi.tsv a2:888)	9
 zumo	jugo	M	A	Vikivārdnīca: jugo – Latīņamerika; PONS: jugo – Am (vardi.tsv a1:504)	4
 gafas	lentes	M	A	PONS: lentes – Am (vardi.tsv a1:110)	10
 almuerzo	comida	M	A	Vikivārdnīca: comida – Méx. (vardi.tsv a1:411)	2
@@ -46,7 +46,7 @@ alojarse	hospedarse	P	B	Vikivārdnīca: hospedarse – bez valsts atzīmes	2
 barbacoa	asador	M	B	Vikivārdnīca: barbacoa – Méx. cits ēdiens; asador bez valsts atzīmes (vardi.tsv a2:605)	2
 estufa	calefactor	M	A	Profeco (gob.mx): calefactores, calentadores de cuarto (vardi.tsv a2:1035)	3
 tirita	curita	M	A	DLE (RAE), ASALE: curita – Méx., siev. dz. (vardi.tsv a2:1077)	10
-gripe	gripa	P	A	Vikivārdnīca: gripa – Méx.; PONS: gripa – Am (vardi.tsv a2:1675)	6
+gripe	gripa	P	A	Secretaría de Salud, IMSS (gob.mx): influenza; Vikivārdnīca: gripa – Méx. (vardi.tsv a2:1675)	4
 gripe (epidēmija, pote)	influenza	P	A	Secretaría de Salud (gob.mx): vacuna contra la influenza	2
 catarro	gripa	P	A	Vikivārdnīca: gripa – Méx.; PONS: gripa – Am (vardi.tsv a2:1244)	3
 dimitir	renunciar	P	B	Vikivārdnīca: renuncia = dimisión (bez valsts atzīmes) (vardi.tsv b1:1664)	8
@@ -85,7 +85,7 @@ notas	calificaciones	P	B	Vikivārdnīca: calificación = nota (bez valsts atzīm
 boletín de notas	boleta de calificaciones	P	A	Vikivārdnīca: boleta – Méx.; PONS: boleta – Méx (vardi.tsv b1:1562)	2
 notable, sobresaliente	ocho, diez	M	B	Vikivārdnīca: sobresaliente (skolas atzīme) – Spain; Meksikā skolā atzīmes ir skaitļi līdz 10	5
 matrícula (coche)	placas	M	A	Vikivārdnīca (tulkojumi): placa – Latīņamerika (vardi.tsv a2:1025)	3
-matrícula (curso)	inscripción	P	B	Vikivārdnīca (EN tulkojumi): inscripción (enrollment) – bez valsts atzīmes	3
+matrícula, matricularse (curso)	inscripción, inscribirse	P	B	Vikivārdnīca (EN tulkojumi): inscripción (enrollment) – bez valsts atzīmes	8
 carné	credencial	M	A	Unicode CLDR es-419 (Latīņamerika): credencial (vardi.tsv a2:1068)	3
 acera	banqueta	M	A	Vikivārdnīca: banqueta – Méx.; PONS: banqueta – Am (vardi.tsv a2:302)	4
 esparadrapo	tela adhesiva	M	A	DOF, NOM-032-SSA3-2010: tela adhesiva (vardi.tsv b1:1225)	3
@@ -108,13 +108,13 @@ bocadillo	torta	M	A	Vikivārdnīca: bocadillo – Spain; torta – Mexico	4
 hormigón	concreto	M	A	Vikivārdnīca: concreto – Latīņamerika; PONS: concreto – Am (vardi.tsv b1:402)	1
 pronto (agri)	temprano	P	B	Vikivārdnīca: temprano (early) – bez valsts atzīmes	10
 avería	falla	P	A	CAPUFE (gob.mx): falla mecánica (vardi.tsv b2:364)	5
-darse prisa	apurarse	P	A	PONS: apurarse – Am (vardi.tsv a2:1288)	9
+darse prisa	apurarse	P	A	PONS: apurarse – Am (vardi.tsv a2:1288)	7
 atraco	asalto	P	A	milenio.com, excelsior.com.mx: asaltar, asalto (vardi.tsv b2:129)	2
 céntimo	centavo	P	A	Unicode CLDR es-419 (Latīņamerika): centavo (vardi.tsv b2:2252)	1
 mando a distancia	control remoto	M	A	Wikipedia (es), valstu vārdu salīdzinājuma tabula (vardi.tsv b1:3316)	2
 grifo	llave del agua	M	A	Vikivārdnīca: llave – México (vardi.tsv c1:94)	1
 barandilla	barandal	P	B	Vikivārdnīca: barandal = barandilla (bez valsts atzīmes) (vardi.tsv b1:1042)	3
-perezoso, vago	flojo	P	A	Vikivārdnīca: flojo – Méx. (vardi.tsv b1:872)	5
+perezoso, vago	flojo	P	A	Vikivārdnīca: flojo – Méx. (vardi.tsv b1:872)	4
 pienso	croquetas, alimento	M	A	Profeco (gob.mx): croquetas para perros, alimento para perros	3
 jornada completa	tiempo completo	P	A	Portal del Empleo (gob.mx): tiempo completo (vardi.tsv b1:3727)	3
 media jornada	medio tiempo	P	A	Observatorio Laboral (gob.mx): tiempo completo, medio tiempo	4
@@ -158,9 +158,8 @@ bloque de pisos	edificio de departamentos	M	B	pēc el piso → el departamento (
 chalé	casa	P	B	Vikivārdnīca: casa – bez valsts atzīmes	2
 sitio	lugar	P	B	Vikivārdnīca: lugar – bez valsts atzīmes	2
 camiseta	playera	P	A	Vikivārdnīca: playera – Mexico	4
-dejar (aizdot)	prestar	P	B	Vikivārdnīca: prestar – bez valsts atzīmes	6
+dejar (aizdot)	prestar	P	B	Vikivārdnīca: prestar – bez valsts atzīmes	7
 a por	por	M	B	Vikivārdnīca: a por – Spain	1
-lavabo (tualete)	baño	M	A	Unicode CLDR es-MX: baño (vardi.tsv a1:601)	1
 icono	ícono	R	A	Vikivārdnīca: ícono – Latin America	1
 reformar	remodelar	P	B	Vikivārdnīca (EN tulkojumi): remodelar – bez valsts atzīmes	7
 trastero	bodega	P	A	Vikivārdnīca: bodega (noliktava) – Mexico	6
@@ -185,7 +184,7 @@ droguería, lejía	tlapalería, cloro	M	A	Vikivārdnīca: droguería – Spain; 
 rotonda	glorieta	P	A	Vikivārdnīca: glorieta – Mexico, Spain	1
 funda nórdica	funda de edredón	M	B	Vikivārdnīca (EN tulkojumi): edredón (duvet) – bez valsts atzīmes	1
 décimo	cachito	M	A	Vikivārdnīca: décimo – Spain; cachito – Mexico	1
-constipado	resfriado	M	B	kursa kartīte b1:3463 (Spānijā „constipado”); resfriado – bez valsts atzīmes	3
+constipado	resfriado	M	B	kursa kartīte b1:3463 (Spānijā „constipado”); resfriado – bez valsts atzīmes	2
 ¿dígame?	¿bueno?	M	A	Vikivārdnīca: ¿bueno? (tālruni paceļot) – Mexico	1
 mosquearse	molestarse	P	B	Vikivārdnīca: molestarse – bez valsts atzīmes	1
 enrollarse con	ligarse a	M	B	Vikivārdnīca: ligar – bez valsts atzīmes	1
@@ -216,7 +215,7 @@ mellizos	cuates	P	A	Vikivārdnīca: cuate (mellizo) – Mexico	2
 grapar	engrapar	P	A	Wikipedia (es), valstu vārdu salīdzinājuma tabula (vardi.tsv b1:1222)	2
 planta	piso	P	B	Vikivārdnīca: piso = planta (bez valsts atzīmes) (vardi.tsv b1:713)	2
 recado	mandado	P	B	Vikivārdnīca: mandado (errand) – bez valsts atzīmes	2
-meter prisa	apurar	P	A	PONS: apurarse – Am (vardi.tsv a2:1288)	9
+meter prisa	apurar	P	A	PONS: apurarse – Am (vardi.tsv a2:1288)	7
 jugar al (tenis)	jugar (tenis)	P	B	kursa kartīte a1:218 (Spānijā jugar al fútbol); Amerikā lieto arī bez „al”	1
 que aproveche	buen provecho	M	B	Vikivārdnīca: buen provecho – bez valsts atzīmes	3
 estar malo (slims, bojāts)	estar enfermo, echado a perder	M	B	kursa kartītes a1:513, a2:841 (Spānijā „estar malo”); enfermo – bez valsts atzīmes	5
@@ -229,3 +228,5 @@ cortarse	darle pena	M	A	kursa kartīte b2:927 (Spānijā „cortarse”); Vikiv�
 ilusionado	emocionado	P	B	kursa kartīte b1:3414 (Spānijā „estar ilusionado”); emocionado – bez valsts atzīmes	2
 igual (varbūt)	a lo mejor	P	B	kursa kartīte a2:1636 (Spānijā „igual” = varbūt); a lo mejor – bez valsts atzīmes	1
 Seguridad Social	Seguro Social	M	A	IMSS (gob.mx): Instituto Mexicano del Seguro Social	1
+salir a la pizarra	pasar al pizarrón	P	A	SEP, UNAM (gob.mx, unam.mx): pasar al pizarrón	1
+silla de paseo	carriola	M	A	Vikivārdnīca: carriola – Méx. (vardi.tsv a2:797)	2
