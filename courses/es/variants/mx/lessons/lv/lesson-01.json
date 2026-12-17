@@ -1,0 +1,12 @@
+{
+ "d3.1": {"es": "¡Hola! ¿Son estudiantes?"},
+ "d3.3": {"es": "¿De dónde son?"},
+ "i.7": {"ex": [["bienvenido", "bjembeNIdo"]]},
+ "i.9": {"lv": "Burts c pirms e un i, kā arī burts z Meksikā skan kā s.", "ex": [["gracias", "GRAsjas"]]},
+ "g1.6": null,
+ "g1.8": {"lv": "jūs esat (vairākiem cilvēkiem: gan draugiem, gan pieklājīgi)"},
+ "g2.2": {"lv": "Vairākiem cilvēkiem Meksikā vienmēr saka *ustedes* — gan draugiem, gan svešiem: *ustedes son*. Vārdu *vosotros*, ko lieto Spānijā, Meksikā nelieto."},
+ "g2.3": {"lv": "Ja grupā ir tikai sievietes, saka *nosotras* un *ellas*. Vārds *ustedes* nemainās."},
+ "u.5": {"es": "Ustedes ... de Alemania.", "answer": "Ustedes son de Alemania."},
+ "t.8": {"es": "¿Son de Alemania?", "also": ["¿Ustedes son de Alemania?", "¿Son ustedes de Alemania?"]}
+}
