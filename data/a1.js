@@ -241,7 +241,7 @@ const A1_WORDS = [
       "translation": "mazs",
       "explanation": [
         "Galvenā doma: klein apraksta to, kas ir mazs pēc izmēra, auguma, apjoma vai vecuma: ein kleines Haus, ein kleines Kind, ein kleiner Mann.",
-        "Salīdzināmās pakāpes: klein, kleiner, am kleinsten. Lietvārda priekšā vārds locās: ein kleiner Tisch, eine kleine Wohnung, ein kleines Zimmer, kleine Kinder.",
+        "Salīdzināmās pakāpes: klein, kleiner, am kleinsten. Lietvārda priekšā vārds lokās: ein kleiner Tisch, eine kleine Wohnung, ein kleines Zimmer, kleine Kinder.",
         "Pārnestā nozīmē klein var apzīmēt arī nenozīmīgu: ein kleines Problem (neliela problēma)."
       ],
       "examples": [
@@ -5676,7 +5676,7 @@ const A1_WORDS = [
       "translation": "šis",
       "explanation": [
         "Galvenā doma: dieser norāda uz tuvu cilvēku vai lietu: dieser Mann (šis vīrietis), diese Frau (šī sieviete), dieses Kind (šis bērns), diese Kinder (šie bērni).",
-        "Locās kā noteiktais artikuls der: Nominativ dieser/diese/dieses, Akkusativ diesen (vīr. dz.), Dativ diesem/dieser/diesem. Daudzskaitlī: diese, diesen. Neitrālā forma dieses Jahr nozīmē 'šogad'.",
+        "Lokās kā noteiktais artikuls der: Nominativ dieser/diese/dieses, Akkusativ diesen (vīr. dz.), Dativ diesem/dieser/diesem. Daudzskaitlī: diese, diesen. Neitrālā forma dieses Jahr nozīmē 'šogad'.",
         "Dieser lieto lietvārda vietā ar locījuma galotni, ja skaidrs, par ko ir runa: Dieser gefällt mir (šis man patīk)."
       ],
       "examples": [
@@ -5719,7 +5719,7 @@ const A1_WORDS = [
         }
       ],
       "tip": [
-        "Dieser locās kā der: der Mann → dieser Mann, den Mann → diesen Mann.",
+        "Dieser lokās kā der: der Mann → dieser Mann, den Mann → diesen Mann.",
         "Dieses Jahr = šogad, diese Woche = šonedēļ."
       ],
       "important": [
@@ -8590,7 +8590,7 @@ const A1_WORDS = [
       "layout": "standardStudy",
       "translation": "vesels",
       "explanation": [
-        "Galvenā doma: ganz kā īpašības vārds nozīmē vesels, viss, pilns: der ganze Tag (visa diena), die ganze Familie (visa ģimene), das ganze Buch (visa grāmata). Tas locās kā parasts īpašības vārds.",
+        "Galvenā doma: ganz kā īpašības vārds nozīmē vesels, viss, pilns: der ganze Tag (visa diena), die ganze Familie (visa ģimene), das ganze Buch (visa grāmata). Tas lokās kā parasts īpašības vārds.",
         "Apstākļa vārda nozīmē ganz ir 'pilnīgi, gluži, diezgan': ganz neu (pilnīgi jauns), ganz einfach (pavisam vienkārši), ganz gut (diezgan labi).",
         "Ar vietu nosaukumiem bez artikula ganz nemainās: ganz Europa (visa Eiropa), ganz Lettland (visa Latvija)."
       ],
@@ -9979,7 +9979,7 @@ const A1_WORDS = [
       "translation": "liels",
       "explanation": [
         "Galvenā doma: groß nozīmē liels — tas apraksta lielu izmēru, garu augumu, garu laiku vai nozīmīgumu: ein großes Haus, ein großer Mann (garš vīrietis), eine große Stadt, ein großer Fehler.",
-        "Salīdzināmās pakāpes: groß, größer, am größten. Lietvārda priekšā locās: ein großer Tisch, eine große Stadt, ein großes Zimmer.",
+        "Salīdzināmās pakāpes: groß, größer, am größten. Lietvārda priekšā lokās: ein großer Tisch, eine große Stadt, ein großes Zimmer.",
         "Par cilvēka augumu groß nozīmē 'garš': Er ist 1,90 Meter groß."
       ],
       "examples": [
