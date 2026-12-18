@@ -1,85 +1,100 @@
 {
  "id": "pageArticles",
- "title": "Artikuli un dzimte",
+ "title": "Artikuli",
  "subtitle": "el, la, los, las, un, una",
- "intro": "Spāņu lietvārdi ir vīriešu vai sieviešu dzimtē, tāpat kā latviešu valodā. Dzimti parāda artikuls. Tā ne vienmēr ir tāda pati kā latviešu valodā, tāpēc vārdu mācies kopā ar artikulu.",
+ "intro": "Spāņu artikuls ne vienmēr sakrīt ar latviešu dzimti. Tāpēc lietvārdus vislabāk mācīties kopā ar artikulu.",
  "sections": [
-  {"key": "artikuli", "title": "Visi artikuli", "groups": [
-   {"title": "Noteiktais artikuls", "items": [
-    {"id": "a1.1", "es": "el libro, los libros", "lv": "grāmata, grāmatas (vīriešu dzimte)"},
-    {"id": "a1.2", "es": "la casa, las casas", "lv": "māja, mājas (sieviešu dzimte)"}]},
-   {"title": "Nenoteiktais artikuls", "items": [
-    {"id": "a2.1", "es": "un libro, unos libros", "lv": "(kāda) grāmata, dažas grāmatas"},
-    {"id": "a2.2", "es": "una casa, unas casas", "lv": "(kāda) māja, dažas mājas"}]},
-   {"title": "Kuru izvēlēties?", "items": [
-    {"id": "a3.1", "lv": "Artikuls *un* vai *una* bieži atbilst latviešu nenoteiktajai galotnei, bet *el* vai *la* — noteiktajai galotnei."},
-    {"id": "a3.2", "es": "un perro negro", "lv": "melns suns (kāds, vēl nezināms)"},
-    {"id": "a3.3", "es": "el perro negro", "lv": "melnais suns (tas, kuru jau zinām)"}]}
-  ]},
-  {"key": "el", "title": "Bieži *el*", "groups": [
+  {"key": "piemeri", "title": "Artikulu piemēri", "groups": [
    {"items": [
-    {"id": "b1.1", "rule": "-o", "es": "el libro, el perro, el queso", "lv": "grāmata, suns, siers"},
-    {"id": "b1.2", "rule": "-or", "es": "el color, el amor, el calor", "lv": "krāsa, mīlestība, karstums"},
-    {"id": "b1.3", "rule": "-aje", "es": "el viaje, el garaje", "lv": "ceļojums, garāža"},
-    {"id": "b1.4", "rule": "dienas", "es": "el lunes, el martes", "lv": "pirmdiena, otrdiena"}]}
+    {"id": "a1.1", "es": "la mesa", "lv": "galds"},
+    {"id": "a1.2", "es": "la puerta", "lv": "durvis"},
+    {"id": "a1.3", "es": "el cuchillo", "lv": "nazis"},
+    {"id": "a1.4", "es": "la niña", "lv": "meitene"}]},
+   {"title": "Artikulu formas", "items": [
+    {"id": "a2.0", "lv": "Spāņu valodā ir tikai divas dzimtes: vīriešu un sieviešu."},
+    {"id": "a2.1", "es": "el libro — los libros", "lv": "vīriešu dzimte: grāmata — grāmatas"},
+    {"id": "a2.2", "es": "la casa — las casas", "lv": "sieviešu dzimte: māja — mājas"},
+    {"id": "a2.3", "es": "un libro — unos libros", "lv": "(kāda) grāmata — dažas grāmatas"},
+    {"id": "a2.4", "es": "una casa — unas casas", "lv": "(kāda) māja — dažas mājas"}]}
   ]},
-  {"key": "la", "title": "Bieži *la*", "groups": [
+  {"key": "el", "title": "Bieži EL", "intro": "EL bieži ir vīriešu personas, dienas, mēneši, lielākā daļa gadalaiku un vārdi ar noteiktām galotnēm.", "groups": [
+   {"title": "Noteikumi", "items": [
+    {"id": "b1.1", "rule": "-o", "es": "el libro, el perro", "lv": "bieži EL, bet ne vienmēr"},
+    {"id": "b1.2", "rule": "-or", "es": "el color, el amor", "lv": ""},
+    {"id": "b1.3", "rule": "-aje", "es": "el viaje, el mensaje", "lv": ""},
+    {"id": "b1.4", "rule": "vīriešu personas", "es": "el hombre, el padre", "lv": ""},
+    {"id": "b1.5", "rule": "profesijas vīriešiem", "es": "el profesor, el médico", "lv": ""},
+    {"id": "b1.6", "rule": "automobiļu markas", "es": "el BMW, el Mercedes", "lv": "jo *el coche* — automašīna"},
+    {"id": "b1.7", "rule": "dienas", "es": "el lunes, el martes", "lv": ""},
+    {"id": "b1.8", "rule": "mēneši", "es": "(el) agosto, (el) diciembre", "lv": "teikumā parasti bez artikula: *en agosto* — augustā"},
+    {"id": "b1.9", "rule": "gadalaiki", "es": "el verano, el invierno", "lv": "bet *la primavera* — pavasaris"},
+    {"id": "b1.10", "rule": "krāsas kā lietvārdi", "es": "el rojo, el azul", "lv": "sarkanā krāsa, zilā krāsa"}]},
+   {"title": "Piemēri", "items": [
+    {"id": "b2.1", "es": "el hombre", "lv": "vīrietis"},
+    {"id": "b2.2", "es": "el padre", "lv": "tēvs"},
+    {"id": "b2.3", "es": "el lunes", "lv": "pirmdiena"},
+    {"id": "b2.4", "es": "el verano", "lv": "vasara"},
+    {"id": "b2.5", "es": "el profesor", "lv": "skolotājs"},
+    {"id": "b2.6", "es": "el ordenador", "lv": "dators"},
+    {"id": "b2.7", "es": "el libro", "lv": "grāmata"},
+    {"id": "b2.8", "es": "el viaje", "lv": "ceļojums"}]}
+  ]},
+  {"key": "la", "title": "Bieži LA", "intro": "LA bieži ir sieviešu personas un vārdi ar galotnēm -a, -ción, -sión, -dad, -tad, -tud, -umbre.", "groups": [
+   {"title": "Noteikumi", "items": [
+    {"id": "c1.1", "rule": "-a", "es": "la casa, la mesa", "lv": "bieži LA, bet ne vienmēr"},
+    {"id": "c1.2", "rule": "-ción", "es": "la canción, la estación", "lv": ""},
+    {"id": "c1.3", "rule": "-sión", "es": "la televisión", "lv": ""},
+    {"id": "c1.4", "rule": "-dad", "es": "la ciudad, la universidad", "lv": ""},
+    {"id": "c1.5", "rule": "-tad", "es": "la libertad", "lv": ""},
+    {"id": "c1.6", "rule": "-tud", "es": "la juventud", "lv": ""},
+    {"id": "c1.7", "rule": "-umbre", "es": "la costumbre", "lv": ""},
+    {"id": "c1.8", "rule": "sieviešu personas", "es": "la mujer, la madre", "lv": ""},
+    {"id": "c1.9", "rule": "profesijas sievietēm", "es": "la profesora, la médica", "lv": ""},
+    {"id": "c1.10", "rule": "motociklu markas", "es": "la Harley-Davidson, la Yamaha", "lv": "jo *la moto* — motocikls"},
+    {"id": "c1.11", "rule": "burti", "es": "la a, la be", "lv": "burts a, burts b"}]},
+   {"title": "Piemēri", "items": [
+    {"id": "c2.1", "es": "la mujer", "lv": "sieviete"},
+    {"id": "c2.2", "es": "la madre", "lv": "māte"},
+    {"id": "c2.3", "es": "la casa", "lv": "māja"},
+    {"id": "c2.4", "es": "la canción", "lv": "dziesma"},
+    {"id": "c2.5", "es": "la ciudad", "lv": "pilsēta"},
+    {"id": "c2.6", "es": "la universidad", "lv": "universitāte"},
+    {"id": "c2.7", "es": "la libertad", "lv": "brīvība"},
+    {"id": "c2.8", "es": "la televisión", "lv": "televīzija"}]}
+  ]},
+  {"key": "dsk", "title": "Daudzskaitlī LOS un LAS", "intro": "Daudzskaitlī *el* kļūst par *los*, *la* — par *las*. Ja grupā ir gan vīrieši, gan sievietes, saka *los*.", "groups": [
+   {"title": "Noteikumi", "items": [
+    {"id": "d1.1", "rule": "patskanis + s", "es": "la mesa → las mesas", "lv": "galds → galdi"},
+    {"id": "d1.2", "rule": "līdzskanis + es", "es": "el color → los colores", "lv": "krāsa → krāsas"},
+    {"id": "d1.3", "rule": "z kļūst par c", "es": "el lápiz → los lápices", "lv": "zīmulis → zīmuļi"},
+    {"id": "d1.4", "rule": "-ción: zīme pazūd", "es": "la canción → las canciones", "lv": "dziesma → dziesmas"},
+    {"id": "d1.5", "rule": "nemainās", "es": "el lunes → los lunes", "lv": "pirmdiena → pirmdienas"}]},
+   {"title": "Piemēri", "items": [
+    {"id": "d2.1", "es": "los padres", "lv": "vecāki (tēvs un māte)"},
+    {"id": "d2.2", "es": "los niños", "lv": "bērni (arī zēni un meitenes kopā)"},
+    {"id": "d2.3", "es": "las niñas", "lv": "meitenes"}]}
+  ]},
+  {"key": "agua", "title": "Kāpēc *el agua*?", "intro": "Vārds *agua* (ūdens) ir sieviešu dzimtē. Ja šāds vārds sākas ar uzsvērtu a vai ha, vienskaitlī tieši pirms tā *la* vietā saka *el* un *una* vietā parasti saka *un*. Īpašības vārds paliek sieviešu dzimtē.", "groups": [
    {"items": [
-    {"id": "c1.1", "rule": "-a", "es": "la casa, la mesa, la silla", "lv": "māja, galds, krēsls"},
-    {"id": "c1.2", "rule": "-ción, -sión", "es": "la canción, la televisión", "lv": "dziesma, televīzija"},
-    {"id": "c1.3", "rule": "-dad, -tad", "es": "la ciudad, la libertad", "lv": "pilsēta, brīvība"}]}
+    {"id": "e1.1", "es": "el agua fría — las aguas", "lv": "aukstais ūdens — ūdeņi"},
+    {"id": "e1.2", "es": "el águila — un águila — las águilas", "lv": "ērglis — (kāds) ērglis — ērgļi"},
+    {"id": "e1.3", "es": "el hambre", "lv": "izsalkums"}]}
   ]},
-  {"key": "iznemumi", "title": "Izņēmumi, kas jāiegaumē", "groups": [
-   {"title": "Beidzas ar -a, bet ir *el*", "items": [
-    {"id": "d1.1", "es": "el día", "lv": "diena"},
-    {"id": "d1.2", "es": "el problema, el programa", "lv": "problēma, programma"},
-    {"id": "d1.3", "es": "el idioma", "lv": "valoda"},
-    {"id": "d1.4", "es": "el sofá", "lv": "dīvāns"}]},
-   {"title": "Beidzas ar -o vai -or, bet ir *la*", "items": [
-    {"id": "d2.1", "es": "la mano", "lv": "roka, plauksta"},
-    {"id": "d2.2", "es": "la foto", "lv": "fotogrāfija"},
-    {"id": "d2.3", "es": "la flor", "lv": "puķe, zieds"}]},
-   {"title": "Galotne nepalīdz — iemācies ar artikulu", "items": [
-    {"id": "d3.1", "es": "la noche, la calle, la leche", "lv": "nakts, iela, piens"},
-    {"id": "d3.2", "es": "el tren, el sol, el coche", "lv": "vilciens, saule, automašīna"},
-    {"id": "d3.3", "es": "la sartén", "lv": "panna"},
-    {"id": "d3.4", "es": "el ordenador", "lv": "dators"}]}
-  ]},
-  {"key": "agua", "title": "Kāpēc *el agua*?", "groups": [
+  {"key": "iznemumi", "title": "Svarīgi izņēmumi / jāiemācās ar artikulu", "intro": "Dažiem vārdiem artikulu nevar droši noteikt pēc galotnes vai latviešu dzimtes. Tos vislabāk mācīties kopā ar artikulu.", "groups": [
    {"items": [
-    {"id": "e1.1", "lv": "Vārds *agua* (ūdens) ir sieviešu dzimtē. Taču, ja šāds vārds sākas ar uzsvērtu a vai ha, vienskaitlī tieši pirms tā *la* vietā saka *el* un *una* vietā parasti saka *un*. Īpašības vārds paliek sieviešu dzimtē."},
-    {"id": "e1.2", "es": "el agua fría, las aguas", "lv": "aukstais ūdens, ūdeņi"},
-    {"id": "e1.3", "es": "el águila, un águila, las águilas", "lv": "ērglis, (kāds) ērglis, ērgļi"},
-    {"id": "e1.4", "es": "el hambre", "lv": "izsalkums"},
-    {"id": "e1.5", "lv": "Ja a nav uzsvērts, paliek *la*: *la amiga* (draudzene)."}]}
-  ]},
-  {"key": "daudzskaitlis", "title": "Daudzskaitlis", "groups": [
-   {"items": [
-    {"id": "f1.1", "rule": "patskanis + s", "es": "la mesa, las mesas", "lv": "galds, galdi"},
-    {"id": "f1.2", "rule": "līdzskanis + es", "es": "el color, los colores", "lv": "krāsa, krāsas"},
-    {"id": "f1.3", "rule": "z kļūst par c", "es": "el lápiz, los lápices", "lv": "zīmulis, zīmuļi"},
-    {"id": "f1.4", "rule": "-ción: zīme pazūd", "es": "la canción, las canciones", "lv": "dziesma, dziesmas"},
-    {"id": "f1.5", "rule": "nemainās", "es": "el lunes, los lunes", "lv": "pirmdiena, pirmdienas"}]}
-  ]},
-  {"key": "al", "title": "*al* un *del*", "groups": [
-   {"items": [
-    {"id": "h1.1", "lv": "Divi vārdi saplūst vienā: *a* + *el* = *al*, *de* + *el* = *del*. Ar *la*, *los* un *las* nekas nesaplūst."},
-    {"id": "h1.2", "es": "al parque, a la escuela", "lv": "uz parku, uz skolu"},
-    {"id": "h1.3", "es": "del hotel, de la escuela", "lv": "no viesnīcas, no skolas"},
-    {"id": "h1.4", "lv": "Ja *El* ir daļa no nosaukuma, raksta atsevišķi: *de El Salvador* (no Salvadoras)."}]}
-  ]},
-  {"key": "cilveki", "title": "Cilvēki", "groups": [
-   {"items": [
-    {"id": "j1.1", "es": "el amigo, la amiga", "lv": "draugs, draudzene"},
-    {"id": "j1.2", "es": "el profesor, la profesora", "lv": "skolotājs, skolotāja"},
-    {"id": "j1.3", "es": "el estudiante, la estudiante", "lv": "students, studente (mainās tikai artikuls)"},
-    {"id": "j1.4", "es": "los amigos", "lv": "draugi (tikai vīrieši vai arī vīrieši un sievietes kopā)"}]}
-  ]},
-  {"key": "bez", "title": "Kad artikulu nelieto", "groups": [
-   {"items": [
-    {"id": "k1.1", "lv": "Vārdu sarakstā artikuls ir arī pie mēnešiem un valstīm, lai redzētu dzimti. Teikumā tur artikulu parasti nelieto."},
-    {"id": "k1.2", "es": "Soy de Alemania.", "lv": "Es esmu no Vācijas."},
-    {"id": "k1.3", "es": "en enero", "lv": "janvārī"}]}
+    {"id": "f1.1", "es": "el día", "lv": "diena"},
+    {"id": "f1.2", "es": "el problema", "lv": "problēma"},
+    {"id": "f1.3", "es": "el mapa", "lv": "ģeogrāfiskā karte"},
+    {"id": "f1.4", "es": "el idioma", "lv": "valoda"},
+    {"id": "f1.5", "es": "el sofá", "lv": "dīvāns"},
+    {"id": "f1.6", "es": "la mano", "lv": "roka, plauksta"},
+    {"id": "f1.7", "es": "la foto", "lv": "fotogrāfija"},
+    {"id": "f1.8", "es": "la flor", "lv": "puķe"},
+    {"id": "f1.9", "es": "la noche", "lv": "nakts"},
+    {"id": "f1.10", "es": "la leche", "lv": "piens"},
+    {"id": "f1.11", "es": "el coche", "lv": "automašīna"},
+    {"id": "f1.12", "es": "la sartén", "lv": "panna"},
+    {"id": "f1.13", "lv": "Galotnes un vārdu grupas palīdz uzminēt artikulu, bet tās nav 100 % drošs likums. Ja neesi pārliecināts, mācies vārdu kopā ar artikulu."}]}
   ]}
  ]
 }

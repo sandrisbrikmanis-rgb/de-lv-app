@@ -14,6 +14,7 @@ def variant(d, mx):
     d = copy.deepcopy(d)
     for s in d['sections']:
         for g in s['groups']:
+            if g.get('id') in mx: g.update(mx[g['id']] or {})
             g['items'] = [{**i, **(mx.get(i['id']) or {})} for i in g['items'] if not (i['id'] in mx and mx[i['id']] is None)]
     return d
 def es_texts(i):
@@ -22,7 +23,7 @@ def es_texts(i):
 def lv_texts(d):
     t = [d['title'], d['intro']]
     for s in d['sections']:
-        t += [s['title'], s.get('intro', '')] + [g.get('title', '') for g in s['groups']]
+        t += [s['title'], s.get('intro', '')] + [g.get('title', '') for g in s['groups']] + [i.get('rule', '') for g in s['groups'] for i in g['items']]
     t += [i['lv'] for i in items(d) if 'lv' in i]
     for x in t:
         if x.count('*') % 2: err.append(f"{d['id']}: nepāra * – {x}")
@@ -43,6 +44,7 @@ for f in sorted(glob.glob(os.path.join(ES, 'lessons/lv/*.json'))):
     n = os.path.basename(f); d = json.load(open(f, encoding='utf8'))
     m = os.path.join(ES, 'variants/mx/lessons/lv', n); mx = json.load(open(m, encoding='utf8')) if os.path.exists(m) else {}
     base = {i['id']: i for i in items(d)}
+    base.update({g['id']: g for s in d['sections'] for g in s['groups'] if 'id' in g})
     ids = [i['id'] for i in items(d)]
     if len(ids) != len(set(ids)): err.append(f'{n}: atkārtojas id')
     for k, v in mx.items():

@@ -1,0 +1,107 @@
+{
+ "id": "lesson2",
+ "title": "Lekcija 2",
+ "subtitle": "Dialogi, vārdi, izruna, gramatika un pārtulko",
+ "intro": "Otrā lekcija: dialogi, vārdi, izruna, gramatika un pārtulkošana. Šeit atkārtojas arī 1. lekcijas vārdi.",
+ "sections": [
+  {"key": "dialogi", "title": "Dialogi / teikumi", "groups": [
+   {"items": [
+    {"id": "d.1", "es": "¿Juegas? No, no juego, trabajo.", "lv": "Vai tu spēlē? Nē, es nespēlēju, es strādāju."},
+    {"id": "d.2", "es": "Paul no pregunta, trabaja.", "lv": "Pauls nejautā, viņš strādā."},
+    {"id": "d.3", "es": "¿Trabajas? No, no trabajo, canto.", "lv": "Vai tu strādā? Nē, es nestrādāju, es dziedu."},
+    {"id": "d.4", "es": "¿Qué hace Paul? Juega.", "lv": "Ko dara Pauls? Viņš spēlē."},
+    {"id": "d.5", "es": "¿Qué hace Marie? Canta.", "lv": "Ko dara Marija? Viņa dzied."},
+    {"id": "d.6", "es": "Paul juega, pero Marie canta.", "lv": "Pauls spēlē, bet Marija dzied."},
+    {"id": "d.7", "es": "¿Cantáis? No, no cantamos, trabajamos.", "lv": "Vai jūs dziedat? Nē, mēs nedziedam, mēs strādājam."},
+    {"id": "d.8", "es": "¿Qué hacen Paul y Marie? Preguntan. No responden.", "lv": "Ko dara Pauls un Marija? Viņi jautā. Viņi neatbild."},
+    {"id": "d.9", "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.", "lv": "Kas strādā? Mēs strādājam. Mēs rēķinām un zīmējam."},
+    {"id": "d.10", "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.", "lv": "Viņi nāk, jautā, atbild, strādā, spēlē, dzied, iet."}]}
+  ]},
+  {"key": "vardi", "title": "Vārdi", "groups": [
+   {"items": [
+    {"id": "v.1", "es": "jugar", "ipa": "huGAR", "lv": "rotaļāties; spēlēt"},
+    {"id": "v.2", "es": "no", "ipa": "no", "lv": "nē"},
+    {"id": "v.3", "es": "no", "ipa": "no", "lv": "ne"},
+    {"id": "v.4", "es": "trabajar", "ipa": "trabaHAR", "lv": "strādāt"},
+    {"id": "v.5", "es": "preguntar", "ipa": "pregunTAR", "lv": "jautāt"},
+    {"id": "v.6", "es": "¿qué hace?", "ipa": "ke Athe", "lv": "ko viņš / viņa dara?"},
+    {"id": "v.7", "es": "¿qué hacen?", "ipa": "ke Athen", "lv": "ko viņi / viņas dara?"},
+    {"id": "v.8", "es": "pero", "ipa": "Pero", "lv": "bet"},
+    {"id": "v.9", "es": "responder", "ipa": "responDER", "lv": "atbildēt"},
+    {"id": "v.10", "es": "hacer cuentas", "ipa": "aTHER KUENtas", "lv": "rēķināt"},
+    {"id": "v.11", "es": "dibujar", "ipa": "dibuHAR", "lv": "zīmēt"},
+    {"id": "v.12", "es": "Marie", "lv": "Marija"}]}
+  ]},
+  {"key": "izruna", "title": "Izruna", "groups": [
+   {"items": [
+    {"id": "i.1", "lv": "Burts j skan kā latviešu h, tikai spēcīgāk: *jugar* (huGAR), *trabajar* (trabaHAR), *dibujar* (dibuHAR)."},
+    {"id": "i.2", "lv": "Burtu h neizrunā: *hacer* (aTHER)."},
+    {"id": "i.3", "lv": "Burtu c pirms e un i Spānijā izrunā ar mēles galu starp zobiem, kā th angļu vārdā „think”. Iekavās to rakstām th: *hace* (Athe)."},
+    {"id": "i.4", "lv": "Burts g pirms a, o un u skan kā latviešu g: *jugar*, *pregunta*."}]}
+  ]},
+  {"key": "gramatika", "title": "Gramatika", "groups": [
+   {"title": "1. Darbības vārdi ar -er", "items": [
+    {"id": "g1.1", "lv": "Darbības vārdiem ar -er galotnes ir -o, -es, -e, -emos, -éis, -en. Darbības vārdiem ar -ar (kā *trabajar*) galotnes ir tādas pašas kā *cantar*."}]},
+   {"id": "g-resp", "title": "*responder*", "items": [
+    {"id": "g2.1", "es": "yo respondo", "lv": "es atbildu"},
+    {"id": "g2.2", "es": "tú respondes", "lv": "tu atbildi"},
+    {"id": "g2.3", "es": "él / ella responde", "lv": "viņš / viņa atbild"},
+    {"id": "g2.4", "es": "nosotros respondemos", "lv": "mēs atbildam"},
+    {"id": "g2.5", "es": "vosotros respondéis", "lv": "jūs atbildat"},
+    {"id": "g2.6", "es": "ellos / ellas responden", "lv": "viņi / viņas atbild"}]},
+   {"title": "*trabajar*", "items": [
+    {"id": "g3.1", "es": "yo trabajo", "lv": "es strādāju"},
+    {"id": "g3.2", "es": "tú trabajas", "lv": "tu strādā"},
+    {"id": "g3.3", "es": "él / ella trabaja", "lv": "viņš / viņa strādā"},
+    {"id": "g3.4", "es": "nosotros trabajamos", "lv": "mēs strādājam"},
+    {"id": "g3.5", "es": "vosotros trabajáis", "lv": "jūs strādājat"},
+    {"id": "g3.6", "es": "ellos / ellas trabajan", "lv": "viņi / viņas strādā"}]},
+   {"title": "*hacer* — darīt", "items": [
+    {"id": "g4.0", "lv": "Neregulāra forma ir tikai *yo hago*."},
+    {"id": "g4.1", "es": "yo hago", "lv": "es daru"},
+    {"id": "g4.2", "es": "tú haces", "lv": "tu dari"},
+    {"id": "g4.3", "es": "él / ella hace", "lv": "viņš / viņa dara"},
+    {"id": "g4.4", "es": "nosotros hacemos", "lv": "mēs darām"},
+    {"id": "g4.5", "es": "vosotros hacéis", "lv": "jūs darāt"},
+    {"id": "g4.6", "es": "ellos / ellas hacen", "lv": "viņi / viņas dara"}]},
+   {"title": "*jugar* — spēlēt", "items": [
+    {"id": "g5.0", "lv": "Uzsvērtajā zilbē u vietā ir ue. Formās *nosotros* un *vosotros* uzsvars ir uz galotnes, tāpēc tur paliek u."},
+    {"id": "g5.1", "es": "yo juego", "lv": "es spēlēju"},
+    {"id": "g5.2", "es": "tú juegas", "lv": "tu spēlē"},
+    {"id": "g5.3", "es": "él / ella juega", "lv": "viņš / viņa spēlē"},
+    {"id": "g5.4", "es": "nosotros jugamos", "lv": "mēs spēlējam"},
+    {"id": "g5.5", "es": "vosotros jugáis", "lv": "jūs spēlējat"},
+    {"id": "g5.6", "es": "ellos / ellas juegan", "lv": "viņi / viņas spēlē"}]},
+   {"title": "2. Jautājamais vārds", "items": [
+    {"id": "g6.1", "lv": "Jautājamos teikumos, kas sākas ar jautājamo vārdu, piemēram, ko? kas? kurš? kāpēc?, darbības vārds stāv tūlīt aiz jautājamā vārda. Jautājamiem vārdiem ir uzsvara zīme: *qué*, *quién*."},
+    {"id": "g6.2", "es": "¿Qué haces?", "lv": "Ko tu dari?"},
+    {"id": "g6.3", "es": "¿Qué hace él?", "lv": "Ko viņš dara?"},
+    {"id": "g6.4", "es": "¿Qué hace ella?", "lv": "Ko viņa dara?"},
+    {"id": "g6.5", "es": "¿Qué hacen ellos?", "lv": "Ko viņi / viņas dara?"}]},
+   {"title": "3. Noliegums ar no", "items": [
+    {"id": "g7.1", "lv": "Noliegumu *no* liek tieši pirms darbības vārda."},
+    {"id": "g7.2", "es": "Él no viene.", "lv": "Viņš nenāk."},
+    {"id": "g7.3", "es": "No cantan.", "lv": "Viņi nedzied."},
+    {"id": "g7.4", "lv": "Atbildē *no* var būt divreiz: pirmais nozīmē „nē”, otrais — „ne”."},
+    {"id": "g7.5", "es": "No, no juego.", "lv": "Nē, es nespēlēju."}]}
+  ]},
+  {"key": "partulko", "title": "Pārtulko", "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.", "groups": [
+   {"items": [
+    {"id": "t.1", "type": "translate", "lv": "Kas jautā?", "es": "¿Quién pregunta?"},
+    {"id": "t.2", "type": "translate", "lv": "Pauls jautā.", "es": "Paul pregunta."},
+    {"id": "t.3", "type": "translate", "lv": "Viņi jautā.", "es": "Ellos preguntan.", "also": ["Preguntan."]},
+    {"id": "t.4", "type": "translate", "lv": "Vai Pauls atbild?", "es": "¿Responde Paul?"},
+    {"id": "t.5", "type": "translate", "lv": "Nē, viņš neatbild, viņš jautā.", "es": "No, él no responde, pregunta.", "also": ["No, no responde, pregunta."]},
+    {"id": "t.6", "type": "translate", "lv": "Vai Pauls un Marija dzied?", "es": "¿Cantan Paul y Marie?"},
+    {"id": "t.7", "type": "translate", "lv": "Nē, viņi nedzied, viņi rēķina.", "es": "No, no cantan, hacen cuentas.", "also": ["No, ellos no cantan, hacen cuentas."]},
+    {"id": "t.8", "type": "translate", "lv": "Ko tu dari?", "es": "¿Qué haces?"},
+    {"id": "t.9", "type": "translate", "lv": "Es stāvu un dziedu.", "es": "Estoy de pie y canto."},
+    {"id": "t.10", "type": "translate", "lv": "Vai jūs zīmējat?", "es": "¿Dibujáis?", "also": ["¿Dibujáis vosotros?"]},
+    {"id": "t.11", "type": "translate", "lv": "Jā, mēs zīmējam, bet Marija spēlē.", "es": "Sí, dibujamos, pero Marie juega."},
+    {"id": "t.12", "type": "translate", "lv": "Ko jūs darāt?", "es": "¿Qué hacéis?"},
+    {"id": "t.13", "type": "translate", "lv": "Mēs nākam un atbildam.", "es": "Venimos y respondemos."},
+    {"id": "t.14", "type": "translate", "lv": "Kas iet?", "es": "¿Quién va?"},
+    {"id": "t.15", "type": "translate", "lv": "Mēs ejam.", "es": "Nosotros vamos."}]}
+  ]}
+ ]
+}

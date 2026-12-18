@@ -1,134 +1,116 @@
 {
  "id": "lesson1",
- "title": "1. nodarbība",
- "subtitle": "Sveiki! Kas tu esi?",
- "intro": "Šajā nodarbībā tu iemācīsies sasveicināties, pateikt, kā tevi sauc un no kurienes tu esi, un pajautāt to pašu citam.",
+ "title": "Lekcija 1",
+ "subtitle": "Darbības vārdi tagadnē, vārdiņi, gramatika un pārtulko",
+ "intro": "Pirmā lekcija: darbības vārdi tagadnē, vārdiņi, izruna, gramatika un pārtulko.",
  "sections": [
-  {"key": "dialogi", "title": "Dialogi", "groups": [
-   {"title": "Deju nodarbībā", "items": [
-    {"id": "d1.1", "who": "Pablo", "es": "¡Hola! Soy Pablo. ¿Cómo te llamas?", "lv": "Sveiki! Es esmu Pablo. Kā tevi sauc?"},
-    {"id": "d1.2", "who": "Laura", "es": "Hola, Pablo. Me llamo Laura.", "lv": "Sveiks, Pablo! Mani sauc Laura."},
-    {"id": "d1.3", "who": "Pablo", "es": "¿De dónde eres, Laura?", "lv": "No kurienes tu esi, Laura?"},
-    {"id": "d1.4", "who": "Laura", "es": "Soy de México. ¿Y tú?", "lv": "Esmu no Meksikas. Un tu?"},
-    {"id": "d1.5", "who": "Pablo", "es": "Yo soy de Madrid. ¿Tú también eres alumna?", "lv": "Es esmu no Madrides. Vai tu arī esi audzēkne?"},
-    {"id": "d1.6", "who": "Laura", "es": "No. ¡Soy la profesora!", "lv": "Nē. Es esmu skolotāja!"}]},
-   {"title": "Fotogrāfija telefonā", "items": [
-    {"id": "d2.1", "who": "Anna", "es": "¿Quién es él?", "lv": "Kas ir viņš?"},
-    {"id": "d2.2", "who": "Leo", "es": "Es Mateo, un amigo.", "lv": "Tas ir Mateo, draugs."},
-    {"id": "d2.3", "who": "Anna", "es": "¿Es mexicano?", "lv": "Vai viņš ir meksikānis?"},
-    {"id": "d2.4", "who": "Leo", "es": "Sí, es mexicano. Es cocinero.", "lv": "Jā, viņš ir meksikānis. Viņš ir pavārs."},
-    {"id": "d2.5", "who": "Anna", "es": "¿Y quién es ella?", "lv": "Un kas ir viņa?"},
-    {"id": "d2.6", "who": "Leo", "es": "Es Elena, una amiga. Es médica.", "lv": "Tā ir Elena, draudzene. Viņa ir ārste."}]},
-   {"title": "Kafejnīcā", "items": [
-    {"id": "d3.1", "who": "Marta", "es": "¡Hola! ¿Sois estudiantes?", "lv": "Sveiki! Vai jūs esat studenti?"},
-    {"id": "d3.2", "who": "Anna", "es": "Sí, somos estudiantes.", "lv": "Jā, mēs esam studenti."},
-    {"id": "d3.3", "who": "Marta", "es": "¿De dónde sois?", "lv": "No kurienes jūs esat?"},
-    {"id": "d3.4", "who": "Leo", "es": "Somos de Alemania. Ella es Anna y yo soy Leo.", "lv": "Mēs esam no Vācijas. Viņa ir Anna, un es esmu Leo."},
-    {"id": "d3.5", "who": "Marta", "es": "¡Bienvenidos!", "lv": "Laipni gaidīti!"}]},
-   {"title": "Viesnīcā", "items": [
-    {"id": "d4.1", "who": "Marta Molina", "es": "Buenas tardes. ¿Es usted el señor Romero?", "lv": "Labdien! Vai Jūs esat Romero kungs?"},
-    {"id": "d4.2", "who": "Romero kungs", "es": "Sí, soy yo. ¿Y cómo se llama usted?", "lv": "Jā, tas esmu es. Un kā Jūs sauc?"},
-    {"id": "d4.3", "who": "Marta Molina", "es": "Me llamo Marta Molina.", "lv": "Mani sauc Marta Molina."},
-    {"id": "d4.4", "who": "Romero kungs", "es": "¡Mucho gusto, señora Molina!", "lv": "Prieks iepazīties, Molinas kundze!"}]}
+  {"key": "verbi", "title": "Darbības vārdi tagadnē", "intro": "Darbības vārdi un to locījumi tagadnē.", "groups": [
+   {"title": "*venir* — nākt", "items": [
+    {"id": "k1.1", "es": "yo vengo", "lv": "es nāku"},
+    {"id": "k1.2", "es": "tú vienes", "lv": "tu nāc"},
+    {"id": "k1.3", "es": "él / ella viene", "lv": "viņš / viņa nāk"},
+    {"id": "k1.4", "es": "nosotros venimos", "lv": "mēs nākam"},
+    {"id": "k1.5", "es": "vosotros venís", "lv": "jūs nākat"},
+    {"id": "k1.6", "es": "ellos / ellas vienen", "lv": "viņi / viņas nāk"}]},
+   {"title": "*ir* — iet", "items": [
+    {"id": "k2.1", "es": "yo voy", "lv": "es eju"},
+    {"id": "k2.2", "es": "tú vas", "lv": "tu ej"},
+    {"id": "k2.3", "es": "él / ella va", "lv": "viņš / viņa iet"},
+    {"id": "k2.4", "es": "nosotros vamos", "lv": "mēs ejam"},
+    {"id": "k2.5", "es": "vosotros vais", "lv": "jūs ejat"},
+    {"id": "k2.6", "es": "ellos / ellas van", "lv": "viņi / viņas iet"}]},
+   {"id": "g-stav", "title": "*estar de pie* — stāvēt", "items": [
+    {"id": "k3.1", "es": "yo estoy de pie", "lv": "es stāvu"},
+    {"id": "k3.2", "es": "tú estás de pie", "lv": "tu stāvi"},
+    {"id": "k3.3", "es": "él / ella está de pie", "lv": "viņš / viņa stāv"},
+    {"id": "k3.4", "es": "nosotros estamos de pie", "lv": "mēs stāvam"},
+    {"id": "k3.5", "es": "vosotros estáis de pie", "lv": "jūs stāvat"},
+    {"id": "k3.6", "es": "ellos / ellas están de pie", "lv": "viņi / viņas stāv"}]},
+   {"title": "*cantar* — dziedāt", "items": [
+    {"id": "k4.1", "es": "yo canto", "lv": "es dziedu"},
+    {"id": "k4.2", "es": "tú cantas", "lv": "tu dziedi"},
+    {"id": "k4.3", "es": "él / ella canta", "lv": "viņš / viņa dzied"},
+    {"id": "k4.4", "es": "nosotros cantamos", "lv": "mēs dziedam"},
+    {"id": "k4.5", "es": "vosotros cantáis", "lv": "jūs dziedat"},
+    {"id": "k4.6", "es": "ellos / ellas cantan", "lv": "viņi / viņas dzied"}]},
+   {"title": "Piemēri", "items": [
+    {"id": "p.1", "es": "¿Estás de pie? Sí, estoy de pie.", "lv": "Vai tu stāvi? Jā, es stāvu."},
+    {"id": "p.2", "es": "¿Está Albert de pie? Sí, está de pie.", "lv": "Vai Albert stāv? Jā, viņš stāv."},
+    {"id": "p.3", "es": "¿Está Marta de pie? Sí, está de pie.", "lv": "Vai Marta stāv? Jā, viņa stāv."},
+    {"id": "p.4", "es": "¿Quién viene y canta? Albert y Marta vienen y cantan.", "lv": "Kas nāk un dzied? Albert un Marta nāk un dzied."},
+    {"id": "p.5", "es": "¿Vais vosotros? Sí, vamos.", "lv": "Vai jūs ejat? Jā, mēs ejam."},
+    {"id": "p.6", "es": "¿Quién está de pie y canta? Albert y Marta están de pie y cantan.", "lv": "Kas stāv un dzied? Albert un Marta stāv un dzied."}]}
   ]},
-  {"key": "vardi", "title": "Vārdi", "groups": [
-   {"title": "Sveicieni", "items": [
-    {"id": "v1.1", "es": "hola", "lv": "sveiki; sveiks, sveika"},
-    {"id": "v1.2", "es": "buenos días", "lv": "labrīt; labdien (līdz pusdienām)"},
-    {"id": "v1.3", "es": "buenas tardes", "lv": "labdien; labvakar (pēc pusdienām)"},
-    {"id": "v1.4", "es": "buenas noches", "lv": "labvakar (kad ir tumšs); ar labu nakti"},
-    {"id": "v1.5", "es": "mucho gusto", "lv": "prieks iepazīties"},
-    {"id": "v1.6", "es": "bienvenido, bienvenida", "lv": "laipni gaidīts, laipni gaidīta"},
-    {"id": "v1.7", "es": "hasta pronto", "lv": "uz drīzu redzēšanos"},
-    {"id": "v1.8", "es": "adiós", "lv": "atā; uz redzēšanos"},
-    {"id": "v1.9", "es": "gracias", "lv": "paldies"}]},
-   {"title": "Cilvēki", "items": [
-    {"id": "v2.1", "es": "el amigo, la amiga", "lv": "draugs, draudzene"},
-    {"id": "v2.2", "es": "el señor, la señora", "lv": "kungs, kundze"},
-    {"id": "v2.3", "es": "el alumno, la alumna", "lv": "skolnieks, skolniece; audzēknis, audzēkne"},
-    {"id": "v2.4", "es": "el estudiante, la estudiante", "lv": "students, studente"},
-    {"id": "v2.5", "es": "el profesor, la profesora", "lv": "skolotājs, skolotāja"},
-    {"id": "v2.6", "es": "el cocinero, la cocinera", "lv": "pavārs, pavāre"},
-    {"id": "v2.7", "es": "el médico, la médica", "lv": "ārsts, ārste"},
-    {"id": "v2.8", "es": "el mexicano, la mexicana", "lv": "meksikānis, meksikāniete"}]},
-   {"title": "Noderīgi vārdi", "items": [
-    {"id": "v3.1", "es": "quién", "lv": "kas (par cilvēku)"},
-    {"id": "v3.2", "es": "cómo", "lv": "kā"},
-    {"id": "v3.3", "es": "de dónde", "lv": "no kurienes"},
-    {"id": "v3.4", "es": "de", "lv": "no"},
-    {"id": "v3.5", "es": "y", "lv": "un"},
-    {"id": "v3.6", "es": "también", "lv": "arī"},
-    {"id": "v3.7", "es": "sí", "lv": "jā"},
-    {"id": "v3.8", "es": "no", "lv": "nē"},
-    {"id": "v3.9", "es": "Alemania", "lv": "Vācija"},
-    {"id": "v3.10", "es": "México", "lv": "Meksika"}]}
-  ]},
-  {"key": "izruna", "title": "Izruna", "intro": "Iekavās ir aptuvena izruna ar latviešu burtiem. Ar lielajiem burtiem rakstīta uzsvērtā zilbe.", "groups": [
+  {"key": "vardini", "title": "Vārdiņi", "intro": "Vārdu aptuvenā izruna ir dota iekavās ar latviešu burtiem. Ar lielajiem burtiem rakstīta uzsvērtā zilbe. To jāievēro arī turpmākajās lekcijās.", "groups": [
    {"items": [
-    {"id": "i.1", "lv": "Uzsvars spāņu valodā ne vienmēr ir uz pirmās zilbes. Ja uz patskaņa ir zīme (á, é, í, ó, ú), uzsver tieši to.", "ex": [["también", "tamBJEN"], ["adiós", "aDJOS"], ["usted", "usTED"]]},
-    {"id": "i.2", "lv": "Burtu h neizrunā (izņemot savienojumu ch, kas skan kā č).", "ex": [["hola", "Ola"]]},
-    {"id": "i.3", "lv": "Burts o skan kā vārdā „foto”, nevis kā „uo” vārdā „ola”.", "ex": [["no", "no"], ["yo", "jo"]]},
-    {"id": "i.4", "lv": "Burti ll, kā arī y patskaņa priekšā skan gandrīz kā latviešu j, tikai spēcīgāk. Atsevišķais vārds *y* („un”) skan kā i.", "ex": [["me llamo", "me JAmo"], ["ella", "Eja"], ["yo", "jo"]]},
-    {"id": "i.5", "lv": "ñ skan kā latviešu ņ.", "ex": [["señor", "seŅOR"], ["señora", "seŅOra"]]},
-    {"id": "i.6", "lv": "qu skan kā k. Burtu u šeit neizrunā.", "ex": [["quién", "kjen"]]},
-    {"id": "i.7", "lv": "v skan tāpat kā b.", "ex": [["bienvenido", "bjembeNIdo"], ["vosotros", "boSOtros"]]},
-    {"id": "i.8", "lv": "Burts x vārdos *México* un *mexicano* skan kā latviešu h.", "ex": [["México", "MEhiko"], ["mexicano", "mehiKAno"]]},
-    {"id": "i.9", "lv": "Burtu c pirms e un i, kā arī burtu z Spānijā izrunā ar mēles galu starp zobiem, kā th angļu vārdā „think”. Iekavās to rakstām th.", "ex": [["gracias", "GRAthjas"]]}]}
+    {"id": "v.1", "es": "nosotros", "ipa": "noSOtros", "lv": "mēs"},
+    {"id": "v.2", "lv": "Spāņu patskaņi vienmēr ir īsi un skaidri. Burts o vārdā *nosotros* skan kā vārdā „foto”."},
+    {"id": "v.3", "es": "venir", "ipa": "beNIR", "lv": "nākt"},
+    {"id": "v.4", "es": "ir", "ipa": "ir", "lv": "iet"},
+    {"id": "v.5", "es": "estar de pie", "ipa": "esTAR de PJE", "lv": "stāvēt"},
+    {"id": "v.6", "es": "cantar", "ipa": "kanTAR", "lv": "dziedāt"},
+    {"id": "v.7", "es": "tú vienes", "ipa": "tu BJEnes", "lv": "tu nāc"},
+    {"id": "v.8", "es": "él viene", "ipa": "el BJEne", "lv": "viņš nāk"},
+    {"id": "v.9", "es": "ella viene", "ipa": "Eja BJEne", "lv": "viņa nāk"},
+    {"id": "v.10", "es": "¿quién?", "ipa": "kjen", "lv": "kas?"},
+    {"id": "v.11", "es": "sí", "ipa": "si", "lv": "jā"},
+    {"id": "v.12", "es": "y", "ipa": "i", "lv": "un"}]}
+  ]},
+  {"key": "izruna", "title": "Izruna", "groups": [
+   {"items": [
+    {"id": "i.1", "lv": "Vārdu pareiza izruna, apzīmēta latviešu burtiem, ir dota lekcijās."},
+    {"id": "i.2", "lv": "Burtu v izrunā tāpat kā b: *venir* (beNIR), *vienes* (BJEnes)."},
+    {"id": "i.3", "lv": "Burti ll skan gandrīz kā latviešu j: *ella* (Eja)."},
+    {"id": "i.4", "lv": "Burtus qu izrunā kā k: *quién* (kjen)."}]}
   ]},
   {"key": "gramatika", "title": "Gramatika", "groups": [
-   {"title": "Darbības vārds *ser* — būt", "items": [
-    {"id": "g1.1", "es": "yo soy", "lv": "es esmu"},
-    {"id": "g1.2", "es": "tú eres", "lv": "tu esi"},
-    {"id": "g1.3", "es": "él es, ella es", "lv": "viņš ir, viņa ir"},
-    {"id": "g1.4", "es": "usted es", "lv": "Jūs esat (pieklājīgi, vienam cilvēkam)"},
-    {"id": "g1.5", "es": "nosotros somos, nosotras somos", "lv": "mēs esam"},
-    {"id": "g1.6", "es": "vosotros sois, vosotras sois", "lv": "jūs esat (draugiem un paziņām)"},
-    {"id": "g1.7", "es": "ellos son, ellas son", "lv": "viņi ir, viņas ir"},
-    {"id": "g1.8", "es": "ustedes son", "lv": "jūs esat (pieklājīgi, vairākiem cilvēkiem)"}]},
-   {"title": "Kā pateikt „jūs”", "items": [
-    {"id": "g2.1", "lv": "Draugam saka *tú*. Svešam cilvēkam pieklājīgi saka *usted*. Pēc *usted* darbības vārdam ir tāda pati forma kā pēc *él* un *ella*: *usted es*."},
-    {"id": "g2.2", "lv": "Vairākiem draugiem Spānijā parasti saka *vosotros*. Pieklājīgi vairākiem cilvēkiem saka *ustedes*: *ustedes son*."},
-    {"id": "g2.3", "lv": "Ja grupā ir tikai sievietes, saka *nosotras*, *vosotras* un *ellas*."}]},
-   {"title": "Kāpēc *yo* bieži nesaka", "items": [
-    {"id": "g3.1", "lv": "Darbības vārda forma jau parāda, par kuru cilvēku runā. Tāpēc parasti saka: *Soy Pablo.* Vārdu *yo* pievieno, ja vēlas uzsvērt vai salīdzināt: *Ella es Anna y yo soy Leo.*"}]},
-   {"title": "Jautājums", "items": [
-    {"id": "g4.1", "lv": "Vārdu „vai” šādā jautājumā nesaka. Jautājumu parāda intonācija un divas zīmes: ¿ sākumā un ? beigās."},
-    {"id": "g4.2", "es": "Eres estudiante.", "lv": "Tu esi students."},
-    {"id": "g4.3", "es": "¿Eres estudiante?", "lv": "Vai tu esi students?"}]},
-   {"title": "Kā tevi sauc?", "items": [
-    {"id": "g5.1", "lv": "Šīs frāzes pagaidām iemācies veselas:"},
-    {"id": "g5.2", "es": "me llamo", "lv": "mani sauc"},
-    {"id": "g5.3", "es": "te llamas", "lv": "tevi sauc"},
-    {"id": "g5.4", "es": "se llama", "lv": "viņu sauc; Jūs sauc"}]},
-   {"title": "Profesija bez artikula", "items": [
-    {"id": "g6.1", "lv": "Ja pasaki tikai profesiju, artikulu nelieto: *Es médica. Es cocinero.*"},
-    {"id": "g6.2", "lv": "Ja runā par konkrētu cilvēku, artikulu lieto: *Soy la profesora* (esmu šīs grupas skolotāja)."}]}
+   {"title": "Infinitīvs", "items": [
+    {"id": "g1.1", "lv": "Darbības vārda pamatforma. Spāņu valodā tā beidzas ar -ar, -er vai -ir."},
+    {"id": "g1.2", "es": "venir, ir, estar, cantar", "lv": "nākt, iet, būt, dziedāt"}]},
+   {"title": "Tagadnes galotnes", "items": [
+    {"id": "g2.1", "lv": "Noņem -ar no darbības vārda pamatformas un pieliec galotni. Piemērs: *cantar* → *cant* + galotne."},
+    {"id": "g2.2", "es": "cant + o = canto", "lv": "es dziedu"},
+    {"id": "g2.3", "es": "cant + as = cantas", "lv": "tu dziedi"},
+    {"id": "g2.4", "es": "cant + a = canta", "lv": "viņš / viņa dzied"},
+    {"id": "g2.5", "es": "yo → -o", "lv": ""},
+    {"id": "g2.6", "es": "tú → -as", "lv": ""},
+    {"id": "g2.7", "es": "él / ella → -a", "lv": ""},
+    {"id": "g2.8", "es": "nosotros → -amos", "lv": ""},
+    {"id": "g2.9", "es": "vosotros → -áis", "lv": ""},
+    {"id": "g2.10", "es": "ellos / ellas → -an", "lv": ""},
+    {"id": "g2.11", "lv": "*venir*, *ir* un *estar* ir neregulāri darbības vārdi. To formas iemācies no tabulām lekcijas sākumā."}]},
+   {"title": "Piemēri", "items": [
+    {"id": "g3.1", "es": "yo canto", "lv": "es dziedu"},
+    {"id": "g3.2", "es": "tú cantas", "lv": "tu dziedi"},
+    {"id": "g3.3", "es": "él canta", "lv": "viņš dzied"},
+    {"id": "g3.4", "es": "nosotros cantamos", "lv": "mēs dziedam"}]},
+   {"title": "Jautājuma teikumi", "items": [
+    {"id": "g4.1", "lv": "Spāņu jautājuma teikumā darbības vārdu bieži liek pirmajā vietā. Jautājumu parāda arī intonācija un zīmes: ¿ jautājuma sākumā un ? beigās."},
+    {"id": "g4.2", "es": "Tú vienes. ¿Vienes tú?", "lv": "Tu nāc. Vai tu nāc?"},
+    {"id": "g4.3", "es": "él canta — ¿canta él?", "lv": "viņš dzied — vai viņš dzied?"}]},
+   {"title": "Vietniekvārdu bieži nesaka", "items": [
+    {"id": "g5.1", "lv": "Darbības vārda galotne jau parāda, kas to dara, tāpēc *yo*, *tú*, *nosotros* u. c. bieži izlaiž."},
+    {"id": "g5.2", "es": "¿Vienes? Sí, vengo.", "lv": "Vai tu nāc? Jā, es nāku."}]},
+   {"title": "Personas atšķirība", "items": [
+    {"id": "g6.1", "es": "él viene", "lv": "viņš nāk"},
+    {"id": "g6.2", "es": "ella viene", "lv": "viņa nāk"},
+    {"id": "g6.3", "es": "ellos vienen", "lv": "viņi nāk (arī vīrieši un sievietes kopā)"},
+    {"id": "g6.4", "es": "ellas vienen", "lv": "viņas nāk"},
+    {"id": "g6.5", "lv": "*vosotros* saka vairākiem cilvēkiem, ar kuriem runā: *vosotros venís* — jūs nākat. Ja visas ir sievietes: *vosotras*."}]}
   ]},
-  {"key": "vingrinajums", "title": "Vingrinājums", "intro": "Ieraksti trūkstošo vārdu.", "groups": [
+  {"key": "partulko", "title": "Pārtulko", "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.", "groups": [
    {"items": [
-    {"id": "u.1", "type": "fill", "es": "Yo ... de Madrid.", "answer": "Yo soy de Madrid."},
-    {"id": "u.2", "type": "fill", "es": "¿Tú ... la profesora?", "answer": "¿Tú eres la profesora?"},
-    {"id": "u.3", "type": "fill", "es": "Mateo ... mexicano.", "answer": "Mateo es mexicano."},
-    {"id": "u.4", "type": "fill", "es": "Anna y yo ... estudiantes.", "answer": "Anna y yo somos estudiantes."},
-    {"id": "u.5", "type": "fill", "es": "Vosotros ... de Alemania.", "answer": "Vosotros sois de Alemania."},
-    {"id": "u.6", "type": "fill", "es": "Laura y Pablo ... amigos.", "answer": "Laura y Pablo son amigos."},
-    {"id": "u.7", "type": "fill", "es": "¿... usted el señor Romero?", "answer": "¿Es usted el señor Romero?"},
-    {"id": "u.8", "type": "fill", "es": "¿Cómo ... llamas?", "answer": "¿Cómo te llamas?"},
-    {"id": "u.9", "type": "fill", "es": "... llamo Laura.", "answer": "Me llamo Laura."},
-    {"id": "u.10", "type": "fill", "es": "¿De ... eres?", "answer": "¿De dónde eres?"}]}
-  ]},
-  {"key": "partulko", "title": "Pārtulko", "intro": "Pasaki spāniski.", "groups": [
-   {"items": [
-    {"id": "t.1", "type": "translate", "lv": "Sveiki! Mani sauc Anna.", "es": "¡Hola! Me llamo Anna."},
-    {"id": "t.2", "type": "translate", "lv": "Kā tevi sauc?", "es": "¿Cómo te llamas?"},
-    {"id": "t.3", "type": "translate", "lv": "No kurienes tu esi?", "es": "¿De dónde eres?"},
-    {"id": "t.4", "type": "translate", "lv": "Es esmu no Meksikas. Un tu?", "es": "Soy de México. ¿Y tú?", "also": ["Yo soy de México. ¿Y tú?"]},
-    {"id": "t.5", "type": "translate", "lv": "Kas ir viņa?", "es": "¿Quién es ella?"},
-    {"id": "t.6", "type": "translate", "lv": "Viņš ir pavārs.", "es": "Es cocinero.", "also": ["Él es cocinero."]},
-    {"id": "t.7", "type": "translate", "lv": "Mēs esam studenti.", "es": "Somos estudiantes.", "also": ["Nosotros somos estudiantes."]},
-    {"id": "t.8", "type": "translate", "lv": "Vai jūs esat no Vācijas? (draugiem)", "es": "¿Sois de Alemania?", "also": ["¿Vosotros sois de Alemania?", "¿Vosotras sois de Alemania?"]},
-    {"id": "t.9", "type": "translate", "lv": "Vai Jūs esat Molinas kundze?", "es": "¿Es usted la señora Molina?", "also": ["¿Usted es la señora Molina?"]},
-    {"id": "t.10", "type": "translate", "lv": "Prieks iepazīties!", "es": "¡Mucho gusto!"}]}
+    {"id": "t.1", "type": "translate", "lv": "Vai tu nāc?", "es": "¿Vienes?", "also": ["¿Vienes tú?"]},
+    {"id": "t.2", "type": "translate", "lv": "Jā, es nāku.", "es": "Sí, vengo.", "also": ["Sí, yo vengo."]},
+    {"id": "t.3", "type": "translate", "lv": "Kas dzied?", "es": "¿Quién canta?"},
+    {"id": "t.4", "type": "translate", "lv": "Marta dzied.", "es": "Marta canta."},
+    {"id": "t.5", "type": "translate", "lv": "Vai viņi iet?", "es": "¿Van ellos?", "also": ["¿Van?"]},
+    {"id": "t.6", "type": "translate", "lv": "Jā, viņi iet.", "es": "Sí, ellos van.", "also": ["Sí, van."]},
+    {"id": "t.7", "type": "translate", "lv": "Vai viņš stāv?", "es": "¿Está él de pie?", "also": ["¿Está de pie?"]},
+    {"id": "t.8", "type": "translate", "lv": "Jā, viņš stāv.", "es": "Sí, él está de pie.", "also": ["Sí, está de pie."]},
+    {"id": "t.9", "type": "translate", "lv": "Mēs ejam.", "es": "Nosotros vamos."},
+    {"id": "t.10", "type": "translate", "lv": "Vai jūs ejat?", "es": "¿Vais vosotros?", "also": ["¿Vais?"]},
+    {"id": "t.11", "type": "translate", "lv": "Albert un Marta nāk un iet.", "es": "Albert y Marta vienen y van."}]}
   ]}
  ]
 }

@@ -1,49 +1,45 @@
-# Spāņu kurss: gramatikas lapas un 21 nodarbība — TĒMU PLĀNS (melnraksts, gaida lietotāja „Jā”)
+# Spāņu kurss: gramatikas lapas un 21 lekcija — TĒMU PLĀNS
 
-Izveidots 2026-12-17. Teksti vēl NAV rakstīti.
+Izveidots 2026-12-17, **pārstrādāts 2026-12-18 pēc lietotāja lēmuma.**
 
-## Lēmumi
-- **Izejas valoda ir latviešu (lietotājs 2026-12-17 20:08: „Izejas valodu ņem latviešu”).** Skaidrojumus, vārdus un vingrinājumus raksta latviski; lietotājs pārbauda LV tekstu; tikai tad tulko no LV pārējās 31 valodā (process: claude/nodarbibas-uzdevums.md).
-- Uzbūve kā vācu kursam (`data/courseLessons.js`): Dialogi / teikumi, Vārdi, Izruna, Gramatika, Vingrinājums, Pārtulko. Vācu kursa LV tekstu neaiztikt.
-- Vācu dialogus nepārtulko; spāņu dialogi ir jauni, ar vārdiem no kursa saraksta (vispirms A1, tad A2).
-- Abi varianti uzreiz: Spānijas teksts ir pamats, Meksikas atšķirības liek `variants/mx/`. Ja atšķiras pati gramatika (vosotros/ustedes, perfecto/indefinido, izruna c/z), to pasaka arī skaidrojumā.
-- Vācu kurss māca tikai tagadni un pavēles formu; spāņu kursā pēdējās nodarbībās ir arī pagātne un nākotne, jo darbības vārdu tabulās šie laiki jau ir.
-- Neatkārtot vācu kursā pamanītās kļūdas un novecojušos vārdus (spalvaskāts, kalpone, jaunkundze).
+## Galvenais noteikums (lietotājs 2026-12-18 15:45)
+„Kursa nodarbībām ir jābūt ar tieši tādu pašu saturu kā vācu valodā.” Katra spāņu lekcija = tā pati vācu lekcija:
+- tās pašas sadaļas tādā pašā secībā (piem. 1. lekcija: Darbības vārdi tagadnē, Vārdiņi, Izruna, Gramatika, Pārtulko; no 2. lekcijas: Dialogi / teikumi, Vārdi, Izruna, Gramatika, Pārtulko);
+- tie paši darbības vārdi, vārdiņi, piemēri un dialogi, tikai spāniski (vārdi — kursa saraksta spāņu atbilsme tam pašam vācu vārdam);
+- vārdi krājas: 2. lekcijā atkārtojas 1. lekcijas vārdi un nāk klāt jauni u. t. t.; lekcijā lieto tikai jau mācītos vārdus;
+- **Pārtulko kartīšu latviešu teksts ir tieši tāds pats kā vācu kursā** (arī vārdi Albert, Marta, Pauls, Marija) → esošos tulkojumus 31 valodā var ņemt no vācu kursa;
+- Gramatikā un izrunā tā pati tēma, bet skaidrojums atbilst spāņu valodai. Ja vācu likums spāņu valodā nav (der/die/das, locījumi), to aizstāj ar tuvāko spāņu tēmu (tabula zemāk).
+- Abi varianti uzreiz: pamats Spānija, Meksikas atšķirības `variants/mx/lessons/lv/` (vosotros → ustedes, estar de pie → estar parado, c/z → s u. c.).
+- Iepriekšējais saraksts ar jaunām tēmām („Sveiki! Kas tu esi?” u. c.) ATCELTS.
 
-## Gramatikas lapas (6)
-1. Artikuli un dzimte — el/la, los/las, un/una, al, del, el agua
-2. Vietniekvārdi — yo, tú, usted …; me, te, lo, la, le; mí, conmigo. MX: ustedes, nav vosotros
-3. Izruna: patskaņi un uzsvars — a e i o u, divskaņi, uzsvara zīme (tú/tu, papá/papa)
-4. Izruna: līdzskaņi — h, j, g, ll, ñ, r/rr, b/v, qu, c/z. MX: c/z = s
-5. Darbības vārdu pamati — -ar, -er, -ir; ser, estar, tener, ir
-6. Teikuma uzbūve — ¿ ? ¡ !, jautājums, no, kāpēc „es” bieži izlaiž
+## Gramatikas lapas (6) — kā vācu kursā
+1. Artikuli (kā vācu lapa: piemēri, Bieži EL, Bieži LA; DAS vietā — daudzskaitlis LOS/LAS un el agua; izņēmumi)
+2. Vietniekvārdi  3. Izruna  4. Līdzskaņi  5. Darbības vārdu pamati  6. Teikuma uzbūve
 
-## 21 nodarbība
-| Nr. | Tēma | Gramatika | Meksikā citādi |
-|---|---|---|---|
-| 1 | Sveiki! Kas tu esi? | ser, yo/tú/él, ¿cómo te llamas? | ustedes son (nav vosotros sois) |
-| 2 | Ko tu dari? | -ar darbības vārdi, jautājums, no | formas ar ustedes |
-| 3 | Kas tas ir? Lietas istabā | el/la, un/una, daudzskaitlis | ordenador → computadora |
-| 4 | Kāds tas ir? Krāsas un īpašības | īpašības vārda saskaņošana | — |
-| 5 | Mana ģimene | tener, vecums, skaitļi 1–20, mi/tu/su | vuestro → su |
-| 6 | Kur tas atrodas? Mājoklis | hay un estar, vietas prievārdi | piso → departamento |
-| 7 | Kas es esmu un kā jūtos | ser vai estar, profesijas | camarero → mesero |
-| 8 | Ēdam un dzeram | -er/-ir darbības vārdi, skaitļi līdz 100 | zumo → jugo, patata → papa |
-| 9 | Man garšo, man patīk | gustar, me/te/le, también/tampoco | os gusta → les gusta |
-| 10 | Cikos? Kurā dienā? | pulksteņa laiks, dienas, mēneši | por la tarde → en la tarde |
-| 11 | Mana diena | atgriezeniskie: levantarse, ducharse | os levantáis → se levantan |
-| 12 | Gribu, varu, vajag | querer, poder, tener que; e→ie, o→ue | — |
-| 13 | Pa pilsētu un ceļā | ir a, al/del, transports, plāni ar ir a | billete → boleto, coger → tomar, autobús arī camión |
-| 14 | Veikalā | este/ese/aquel, ¿cuánto cuesta?, lo/la | gafas → lentes |
-| 15 | Lielāks, mazāks, vislabākais | más/menos que, tan como, mejor/peor | conducir → manejar |
-| 16 | Kam tu to dod? | le/les, dar, a pie cilvēkiem (veo a Ana) | os doy → les doy |
-| 17 | Ķermenis un veselība | doler, tener frío/hambre, estar enfermo | — |
-| 18 | Dari! Nedari! | pavēles forma tú, usted, daudzskaitlis | hablad → hablen |
-| 19 | Ko tu dari tagad? Laikapstākļi | estar + -ando/-iendo, hace sol, llueve | — |
-| 20 | Ko tu darīji? | pagātne: he comido, comí | hoy he comido → hoy comí |
-| 21 | Kā bija agrāk, kā būs rīt | imperfecto un futuro, atkārtojums | — |
-
-Meksikas kolonnā vārdi ņemti no `variants/mx/vardi.tsv`. Gramatikas apgalvojumus (arī 20. nod. he comido/comí) pirms rakstīšanas pārbaudīt RAE/ASALE.
+## 21 lekcija
+| Nr. | Vācu lekcija | Spāņu lekcijā |
+|---|---|---|
+| 1 | kommen, gehen, stehen, singen; tagadne; jautājums | venir, ir, estar de pie, cantar; -ar galotnes; jautājums ¿ ?; vietniekvārdu bieži nesaka |
+| 2 | spielen, arbeiten, fragen, antworten, rechnen, zeichnen, tun; nicht; jautājamais vārds | jugar, trabajar, preguntar, responder, hacer cuentas, dibujar, hacer; -er galotnes; no pirms darbības vārda |
+| 3 | artikuli, hier/dort, steht ein Tisch | el/la, un/una, aquí/allí, hay |
+| 4 | priekšmeti klasē, īpašības | tie paši priekšmeti; īpašības vārds saskaņojas dzimtē |
+| 5 | Wen?, akuzatīvs, sitzen, fragen, -in | ¿a quién?, a pie cilvēkiem, estar sentado, sieviešu dzimte (profesor → profesora) |
+| 6 | darbības vārdi, vietas apstākļi | tie paši; -ir galotnes |
+| 7 | pavēles izteiksme, uzrunas forma Sie, daudzskaitlis | pavēles forma, usted/ustedes, daudzskaitlis -s/-es |
+| 8 | refleksīvie, e → i/ie, akuzatīvs | atgriezeniskie (sentarse, levantarse), e → i, e → ie |
+| 9 | dieser/jener, vienskaitlis/daudzskaitlis | este/ese/aquel, daudzskaitlis |
+| 10 | sein, können, veselība, vecums, profesijas | ser/estar, poder, tener … años, profesijas |
+| 11 | haben, kein, piederība, saliktie lietvārdi | tener, no … ningún, de (el libro de Ana), mi/tu/su; lietvārds + de + lietvārds |
+| 12 | salīdzināmās pakāpes, als/wie, krāsas | más … que, tan … como, krāsas |
+| 13 | ķermenis, jeder, daudzskaitlis | ķermeņa daļas, cada/todos |
+| 14 | müssen, wollen, mögen | tener que, querer, gustar |
+| 15 | sollen, dürfen, essen, augļi | deber, poder (atļauja), comer, augļi |
+| 16 | datīvs, geben, sich nähern | le/les, dar, acercarse |
+| 17 | mit + datīvs, womit / mit wem, Umlaut | con, ¿con qué? ¿con quién?, conmigo; o → ue |
+| 18 | wohin/wo, an/in/auf | ¿adónde? / ¿dónde?, a/en/sobre |
+| 19 | vor, hinter, unter, über, neben, zwischen | delante de, detrás de, debajo de, encima de, al lado de, entre |
+| 20 | māja, stāvs | la casa, el piso (stāvs), en el primer piso |
+| 21 | woher/wohin/wo, von/aus/mit | ¿de dónde? ¿adónde? ¿dónde?, de/desde/con |
 
 ## Secība
-1. Lietotājs apstiprina šo sarakstu. 2. Paraugs: 1. nodarbība + lapa „Artikuli un dzimte” (LV). 3. Pārējās pa daļām, lietotājs pārbauda LV tekstu. 4. Tulkošana 31 valodā. 5. Audio pašās beigās.
+1. Paraugs (1. un 2. lekcija + lapa „Artikuli”) → lietotāja „Jā”. 2. Pārējās pa daļām, lietotājs pārbauda LV tekstu. 3. Tulkošana 31 valodā (Pārtulko kartītes — no vācu kursa). 4. Audio pašās beigās.
