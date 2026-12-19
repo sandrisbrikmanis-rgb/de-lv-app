@@ -208,13 +208,13 @@ window.LANGUAGE_UI_STRINGS = {
     "extraTitle": "Plus d'options",
     "extraBody": "Ouvrez <strong>Plus d'options</strong> pour voir le bilan hebdomadaire et mensuel, les mots connus et récupérer les mots masqués.",
     "pointsTitle": "Cumulez des points et obtenez Premium gratuitement",
-    "pointsBody": "<strong>Vous avez trouvé une erreur ?</strong> Touchez le drapeau 🚩 à côté de la carte, du tableau ou de la leçon et écrivez ce qui est faux et ce qui serait correct. Nous vérifions chaque signalement. Pour chaque erreur confirmée, vous recevez <strong>1 point</strong>. Le point revient à la première personne qui signale l'erreur. Si plusieurs utilisateurs signalent la même erreur, tous peuvent recevoir un point. Aucun point n'est attribué pour un choix de style si les deux variantes sont correctes.",
+    "pointsBody": "<strong>Vous avez trouvé une erreur ?</strong> Touchez le petit drapeau 🚩 à côté de la carte, du tableau ou de la leçon et indiquez ce qui est incorrect et quelle serait la forme correcte. Nous vérifions chaque signalement. Pour chaque erreur confirmée, vous recevrez <strong>1 point</strong>. Le point revient à la première personne qui signale l'erreur. Si plusieurs utilisateurs signalent la même erreur, ils peuvent tous recevoir un point. Aucun point n'est attribué pour une préférence stylistique si les deux variantes sont correctes.",
     "pointsRewardsTitle": "Ce que vous pouvez obtenir avec vos points :",
     "pointsReward1": "<strong>3 points</strong> : 1 mois de Premium gratuit",
     "pointsReward2": "<strong>10 points</strong> : 6 mois de Premium gratuit",
     "pointsReward3": "<strong>25 points</strong> : 1 an de Premium gratuit",
-    "pointsReward4": "<strong>Chaque tranche supplémentaire de 25 points</strong> : 1 an de Premium gratuit en plus",
-    "pointsThanks": "Avec leur accord, nous citerons les contributeurs les plus actifs dans la rubrique « Merci à nos aides linguistiques »."
+    "pointsReward4": "<strong>Tous les 25 points supplémentaires</strong> : 1 an de Premium gratuit en plus",
+    "pointsThanks": "Avec leur accord, nous mentionnerons les personnes qui contribuent le plus dans la rubrique « Merci pour votre aide linguistique »."
   },
   "extra": {
     "wordManagement": "Gestion des mots",

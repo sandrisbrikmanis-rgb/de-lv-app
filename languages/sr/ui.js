@@ -207,14 +207,14 @@ window.LANGUAGE_UI_STRINGS = {
     "answersBody": "<strong>Znam</strong> — znate odgovor. <strong>Ne znam</strong> — pomaže da zapamtite i dodaje reč među problematične. <strong>Dalje</strong> — preskače bez ocene.",
     "extraTitle": "Dodatne opcije",
     "extraBody": "Otvorite <strong>Dodatne opcije</strong> da biste videli nedeljni i mesečni pregled, poznate reči i vratili sakrivene reči.",
-    "pointsTitle": "Sakupljajte poene i dobijte Premium besplatno",
-    "pointsBody": "<strong>Pronašli ste grešku?</strong> Dodirnite zastavicu 🚩 pored kartice, tabele ili lekcije i napišite šta je pogrešno i kako bi bilo ispravno. Proveravamo svaku prijavu. Za svaku potvrđenu grešku dobićete <strong>1 poen</strong>. Poen dobija onaj ko prvi prijavi grešku. Ako istu grešku prijavi više korisnika, poen mogu dobiti svi. Za stilski izbor poen se ne dodeljuje ako su obe varijante ispravne.",
-    "pointsRewardsTitle": "Šta možete dobiti za poene:",
-    "pointsReward1": "<strong>3 poena</strong>: 1 mesec Premiuma besplatno",
-    "pointsReward2": "<strong>10 poena</strong>: 6 meseci Premiuma besplatno",
-    "pointsReward3": "<strong>25 poena</strong>: 1 godina Premiuma besplatno",
-    "pointsReward4": "<strong>Svakih sledećih 25 poena</strong>: još 1 godina Premiuma besplatno",
-    "pointsThanks": "Najaktivnije pomagače uz njihovu saglasnost pomenućemo u odeljku „Hvala jezičkim pomagačima”."
+    "pointsTitle": "Skupljajte bodove i ostvarite besplatan pristup Premiumu",
+    "pointsBody": "<strong>Primetili ste grešku?</strong> Dodirnite zastavicu 🚩 pored kartice, tabele ili lekcije i napišite šta je pogrešno i kako treba da bude. Proveravamo svaku prijavu. Za svaku potvrđenu grešku dobićete <strong>1 bod</strong>. Bod dobija onaj ko prvi prijavi grešku. Ako istu grešku prijavi više korisnika, svi mogu da dobiju bod. Za izbor stilske varijante ne dodeljuje se bod ako su obe varijante ispravne.",
+    "pointsRewardsTitle": "Šta možete dobiti za bodove:",
+    "pointsReward1": "<strong>3 boda</strong>: 1 mesec besplatnog Premiuma",
+    "pointsReward2": "<strong>10 bodova</strong>: 6 meseci besplatnog Premiuma",
+    "pointsReward3": "<strong>25 bodova</strong>: 1 godina besplatnog Premiuma",
+    "pointsReward4": "<strong>Svakih narednih 25 bodova</strong>: još 1 godina besplatnog Premiuma",
+    "pointsThanks": "Najaktivnije pomagače uz njihovu saglasnost pomenućemo u odeljku „Hvala na jezičkoj pomoći”."
   },
   "extra": {
     "wordManagement": "Upravljanje rečima",

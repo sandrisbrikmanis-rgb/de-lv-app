@@ -207,14 +207,14 @@ window.LANGUAGE_UI_STRINGS = {
     "answersBody": "<strong>Ik weet het</strong> — je kent het antwoord. <strong>Ik weet het niet</strong> — helpt onthouden en zet het woord bij de probleemwoorden. <strong>Volgende</strong> — slaat over zonder beoordeling.",
     "extraTitle": "Meer opties",
     "extraBody": "Open <strong>Meer opties</strong> om het week- en maandoverzicht en de bekende woorden te zien en verborgen woorden terug te zetten.",
-    "pointsTitle": "Spaar punten en krijg Premium gratis",
-    "pointsBody": "<strong>Een fout gevonden?</strong> Tik op het vlaggetje 🚩 bij de kaart, tabel of les en schrijf wat er fout is en wat juist zou zijn. We controleren elke melding. Voor elke bevestigde fout krijg je <strong>1 punt</strong>. Het punt gaat naar wie de fout als eerste meldt. Melden meerdere gebruikers dezelfde fout, dan kunnen ze allemaal een punt krijgen. Voor een stijlkeuze krijg je geen punt als beide varianten juist zijn.",
-    "pointsRewardsTitle": "Wat je met je punten kunt krijgen:",
-    "pointsReward1": "<strong>3 punten</strong>: 1 maand Premium gratis",
-    "pointsReward2": "<strong>10 punten</strong>: 6 maanden Premium gratis",
-    "pointsReward3": "<strong>25 punten</strong>: 1 jaar Premium gratis",
-    "pointsReward4": "<strong>Elke volgende 25 punten</strong>: nog 1 jaar Premium gratis",
-    "pointsThanks": "De actiefste helpers vermelden we met hun toestemming in het onderdeel ‘Bedankt, taalhelpers’."
+    "pointsTitle": "Verzamel punten en krijg gratis Premium",
+    "pointsBody": "<strong>Een fout gevonden?</strong> Tik op het vlaggetje 🚩 bij de kaart, tabel of les en schrijf wat er fout is en hoe het wel moet. We controleren elke melding. Voor elke bevestigde fout krijg je <strong>1 punt</strong>. Het punt gaat naar degene die de fout als eerste meldt. Als meerdere gebruikers dezelfde fout melden, kunnen ze allemaal een punt krijgen. Voor een stijlkeuze wordt geen punt toegekend als beide varianten correct zijn.",
+    "pointsRewardsTitle": "Wat je voor je punten kunt krijgen:",
+    "pointsReward1": "<strong>3 punten</strong>: 1 maand gratis Premium",
+    "pointsReward2": "<strong>10 punten</strong>: 6 maanden gratis Premium",
+    "pointsReward3": "<strong>25 punten</strong>: 1 jaar gratis Premium",
+    "pointsReward4": "<strong>Elke 25 extra punten</strong>: nog 1 jaar gratis Premium",
+    "pointsThanks": "Met hun toestemming vermelden we de actiefste helpers in de rubriek ‘Bedankt voor de taalhulp’."
   },
   "extra": {
     "wordManagement": "Woordbeheer",

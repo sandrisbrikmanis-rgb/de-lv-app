@@ -207,14 +207,14 @@ window.LANGUAGE_UI_STRINGS = {
     "answersBody": "<strong>Ech weess et</strong> — du kenns d'Äntwert. <strong>Ech weess et net</strong> — hëlleft beim Erënneren a setzt d'Wuert bei d'Problemwierder. <strong>Weider</strong> — geet weider ouni Bewäertung.",
     "extraTitle": "Zousätzlech Optiounen",
     "extraBody": "Maach <strong>Zousätzlech Optiounen</strong> op, fir d'Wochen- a Mountsiwwersiicht, déi bekannt Wierder ze gesinn an déi verstoppte Wierder zréckzehuelen.",
-    "pointsTitle": "Sammel Punkten fir gratis Premium",
-    "pointsBody": "<strong>E Feeler fonnt?</strong> Tipp op de Fändel 🚩 bei der Kaart, der Tabell oder der Lektioun a schreif, wat falsch ass a wéi et richteg wier. Mir kontrolléieren all Meldung. Fir all bestätegte Feeler kriss du <strong>1 Punkt</strong>. De Punkt kritt deen, deen de Feeler als Éischten mellt. Wa méi Benotzer dee selwechte Feeler mellen, kënnen all e Punkt kréien. Fir eng Stilfro gëtt et kee Punkt, wann déi zwou Varianten richteg sinn.",
-    "pointsRewardsTitle": "Dat kriss du fir deng Punkten:",
+    "pointsTitle": "Sammel Punkten a kréi Premium gratis",
+    "pointsBody": "<strong>Hues du e Feeler fonnt?</strong> Tipp op d'Fändelchen 🚩 bei der Kaart, der Tabell oder der Lektioun a schreiw, wat falsch ass a wéi et richteg wier. Mir iwwerpréiwen all Meldung. Fir all bestätegte Feeler kriss du <strong>1 Punkt</strong>. De Punkt kritt déi Persoun, déi de Feeler als éischt mellt. Wa méi Benotzer dee selwechte Feeler mellen, kënne si alleguer e Punkt kréien. Fir eng stilistesch Wiel gëtt kee Punkt verginn, wa béid Variante richteg sinn.",
+    "pointsRewardsTitle": "Wat s du fir deng Punkte kréie kanns:",
     "pointsReward1": "<strong>3 Punkten</strong>: 1 Mount Premium gratis",
     "pointsReward2": "<strong>10 Punkten</strong>: 6 Méint Premium gratis",
     "pointsReward3": "<strong>25 Punkten</strong>: 1 Joer Premium gratis",
-    "pointsReward4": "<strong>All weider 25 Punkten</strong>: nach 1 Joer Premium gratis",
-    "pointsThanks": "Déi fläissegst Hëllefer nenne mir mat hirem Averständnis an der Rubrik „Merci un eis Sproochhëllefer“."
+    "pointsReward4": "<strong>Fir all weider 25 Punkten</strong>: nach 1 Joer Premium gratis",
+    "pointsThanks": "Mir ernimmen déi Leit, déi eis besonnesch vill hëllefen, mat hirem Accord an der Rubrik „Merci fir d'Sproochhëllef“."
   },
   "extra": {
     "wordManagement": "Wierder verwalten",

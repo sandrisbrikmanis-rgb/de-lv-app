@@ -207,14 +207,14 @@ window.LANGUAGE_UI_STRINGS = {
     "answersBody": "<strong>Știu</strong> — știi răspunsul. <strong>Nu știu</strong> — te ajută să ții minte și adaugă cuvântul la cele problematice. <strong>Înainte</strong> — trece mai departe fără evaluare.",
     "extraTitle": "Opțiuni suplimentare",
     "extraBody": "Deschide <strong>Opțiuni suplimentare</strong> pentru a vedea rezumatul săptămânal și lunar, cuvintele cunoscute și pentru a readuce cuvintele ascunse.",
-    "pointsTitle": "Adună puncte și primește Premium gratuit",
-    "pointsBody": "<strong>Ai găsit o greșeală?</strong> Atinge steagul 🚩 de lângă card, tabel sau lecție și scrie ce este greșit și cum ar fi corect. Verificăm fiecare raport. Pentru fiecare greșeală confirmată primești <strong>1 punct</strong>. Punctul îl primește cel care raportează primul greșeala. Dacă mai mulți utilizatori raportează aceeași greșeală, toți pot primi un punct. Pentru o alegere de stil nu se acordă punct, dacă ambele variante sunt corecte.",
-    "pointsRewardsTitle": "Ce poți primi pentru puncte:",
+    "pointsTitle": "Adună puncte și obține Premium gratuit",
+    "pointsBody": "<strong>Ai găsit o greșeală?</strong> Atinge stegulețul 🚩 de lângă card, tabel sau lecție și scrie ce este greșit și care este varianta corectă. Verificăm fiecare sesizare. Pentru fiecare greșeală confirmată vei primi <strong>1 punct</strong>. Punctul revine persoanei care semnalează greșeala înaintea celorlalți. Dacă mai mulți utilizatori semnalează aceeași greșeală, toți pot primi câte un punct. Nu se acordă puncte pentru preferințe stilistice dacă ambele variante sunt corecte.",
+    "pointsRewardsTitle": "Ce poți obține cu punctele:",
     "pointsReward1": "<strong>3 puncte</strong>: 1 lună de Premium gratuit",
     "pointsReward2": "<strong>10 puncte</strong>: 6 luni de Premium gratuit",
     "pointsReward3": "<strong>25 de puncte</strong>: 1 an de Premium gratuit",
-    "pointsReward4": "<strong>Fiecare 25 de puncte în plus</strong>: încă 1 an de Premium gratuit",
-    "pointsThanks": "Pe cei mai activi colaboratori, cu acordul lor, îi vom menționa în secțiunea „Mulțumim colaboratorilor lingvistici”."
+    "pointsReward4": "<strong>La fiecare 25 de puncte suplimentare</strong>: încă 1 an de Premium gratuit",
+    "pointsThanks": "Cu acordul lor, vom menționa persoanele care contribuie cel mai activ în secțiunea „Mulțumiri pentru sprijinul lingvistic”."
   },
   "extra": {
     "wordManagement": "Managementul cuvintelor",

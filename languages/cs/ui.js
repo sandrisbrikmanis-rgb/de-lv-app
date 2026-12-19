@@ -208,13 +208,13 @@ window.LANGUAGE_UI_STRINGS = {
     "extraTitle": "Další možnosti",
     "extraBody": "Otevřete <strong>Další možnosti</strong> a uvidíte týdenní a měsíční přehled, známá slova a můžete vrátit skrytá slova.",
     "pointsTitle": "Sbírejte body a získejte Premium zdarma",
-    "pointsBody": "<strong>Našli jste chybu?</strong> Klepněte na vlaječku 🚩 u karty, tabulky nebo lekce a napište, co je špatně a jak by to bylo správně. Každé hlášení kontrolujeme. Za každou potvrzenou chybu získáte <strong>1 bod</strong>. Bod získá ten, kdo chybu nahlásí jako první. Pokud stejnou chybu nahlásí více uživatelů, bod mohou získat všichni. Za stylistickou volbu se bod neuděluje, pokud jsou obě varianty správné.",
-    "pointsRewardsTitle": "Co můžete za body získat:",
+    "pointsBody": "<strong>Vidíte chybu?</strong> Klepněte na vlaječku 🚩 u karty, tabulky nebo lekce a napište, co je špatně a jak to má být správně. Každé hlášení kontrolujeme. Za každou potvrzenou chybu získáte <strong>1 bod</strong>. Bod získá ten, kdo chybu nahlásí jako první. Pokud stejnou chybu nahlásí více uživatelů, bod mohou získat všichni. Za volbu stylistické varianty se bod nepřiděluje, pokud jsou obě varianty správné.",
+    "pointsRewardsTitle": "Co můžete získat za body:",
     "pointsReward1": "<strong>3 body</strong>: 1 měsíc Premium zdarma",
     "pointsReward2": "<strong>10 bodů</strong>: 6 měsíců Premium zdarma",
     "pointsReward3": "<strong>25 bodů</strong>: 1 rok Premium zdarma",
-    "pointsReward4": "<strong>Každých dalších 25 bodů</strong>: další rok Premium zdarma",
-    "pointsThanks": "Nejaktivnější pomocníky s jejich souhlasem uvedeme v sekci „Děkujeme jazykovým pomocníkům“."
+    "pointsReward4": "<strong>Každých dalších 25 bodů</strong>: další 1 rok Premium zdarma",
+    "pointsThanks": "Nejaktivnější pomocníky s jejich souhlasem uvedeme v sekci „Děkujeme za jazykovou pomoc“."
   },
   "extra": {
     "wordManagement": "Správa slov",

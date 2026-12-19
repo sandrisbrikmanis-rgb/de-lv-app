@@ -207,14 +207,14 @@ window.LANGUAGE_UI_STRINGS = {
     "answersBody": "<strong>Tudom</strong> — tudod a választ. <strong>Nem tudom</strong> — segít megjegyezni, és a szót a problémásak közé teszi. <strong>Tovább</strong> — értékelés nélkül továbblép.",
     "extraTitle": "További lehetőségek",
     "extraBody": "Nyisd meg a <strong>További lehetőségek</strong> részt a heti és havi áttekintéshez, az ismert szavakhoz és a rejtett szavak visszahozásához.",
-    "pointsTitle": "Gyűjts pontokat, és kapj ingyen Premiumot",
-    "pointsBody": "<strong>Hibát találtál?</strong> Koppints a kártya, a táblázat vagy a lecke melletti zászlóra 🚩, és írd meg, mi a hibás és mi lenne a helyes. Minden jelentést ellenőrzünk. Minden megerősített hibáért <strong>1 pontot</strong> kapsz. A pontot az kapja, aki elsőként jelenti a hibát. Ha ugyanazt a hibát több felhasználó jelenti, mindannyian kaphatnak pontot. Stílusbeli választásért nem jár pont, ha mindkét változat helyes.",
+    "pointsTitle": "Gyűjts pontokat, és szerezz ingyenes Premium-hozzáférést",
+    "pointsBody": "<strong>Hibát találtál?</strong> Koppints a kártya, a táblázat vagy a lecke melletti zászlóra 🚩, és írd le, mi a hiba, és mi lenne a helyes változat. Minden bejelentést ellenőrzünk. Minden igazolt hibáért <strong>1 pontot</strong> kapsz. A pontot az kapja, aki elsőként jelenti a hibát. Ha ugyanazt a hibát több felhasználó jelenti, mindannyian kaphatnak pontot. Stílusbeli különbségért nem jár pont, ha mindkét változat helyes.",
     "pointsRewardsTitle": "Mit kaphatsz a pontokért:",
-    "pointsReward1": "<strong>3 pont</strong>: 1 hónap ingyenes Premium",
-    "pointsReward2": "<strong>10 pont</strong>: 6 hónap ingyenes Premium",
-    "pointsReward3": "<strong>25 pont</strong>: 1 év ingyenes Premium",
-    "pointsReward4": "<strong>Minden további 25 pont</strong>: még 1 év ingyenes Premium",
-    "pointsThanks": "A legszorgalmasabb segítőket a hozzájárulásukkal megemlítjük a „Köszönjük, nyelvi segítők” részben."
+    "pointsReward1": "<strong>3 pont</strong>: 1 hónap ingyenes Premium-hozzáférés",
+    "pointsReward2": "<strong>10 pont</strong>: 6 hónap ingyenes Premium-hozzáférés",
+    "pointsReward3": "<strong>25 pont</strong>: 1 év ingyenes Premium-hozzáférés",
+    "pointsReward4": "<strong>Minden további 25 pont</strong>: újabb 1 év ingyenes Premium-hozzáférés",
+    "pointsThanks": "A legaktívabb segítőket a beleegyezésükkel megemlítjük a „Köszönet a nyelvi segítőknek” részben."
   },
   "extra": {
     "wordManagement": "Szókezelés",

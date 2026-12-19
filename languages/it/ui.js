@@ -207,14 +207,14 @@ window.LANGUAGE_UI_STRINGS = {
     "answersBody": "<strong>Lo so</strong> — conosci la risposta. <strong>Non lo so</strong> — ti aiuta a ricordare e aggiunge la parola alle problematiche. <strong>Avanti</strong> — salta senza valutazione.",
     "extraTitle": "Altre opzioni",
     "extraBody": "Apri <strong>Altre opzioni</strong> per vedere il ripasso settimanale e mensile, le parole conosciute e recuperare quelle nascoste.",
-    "pointsTitle": "Raccogli punti e ottieni Premium gratis",
-    "pointsBody": "<strong>Hai trovato un errore?</strong> Tocca la bandierina 🚩 accanto alla scheda, alla tabella o alla lezione e scrivi cosa è sbagliato e come sarebbe corretto. Controlliamo ogni segnalazione. Per ogni errore confermato ricevi <strong>1 punto</strong>. Il punto va a chi segnala l'errore per primo. Se più utenti segnalano lo stesso errore, tutti possono ricevere un punto. Per una scelta di stile non si assegnano punti, se entrambe le varianti sono corrette.",
+    "pointsTitle": "Accumula punti e ottieni Premium gratis",
+    "pointsBody": "<strong>Hai trovato un errore?</strong> Tocca la bandierina 🚩 accanto alla scheda, alla tabella o alla lezione e scrivi cosa c'è di sbagliato e quale sarebbe la forma corretta. Verifichiamo ogni segnalazione. Per ogni errore confermato riceverai <strong>1 punto</strong>. Il punto spetta a chi segnala l'errore prima degli altri. Se più utenti segnalano lo stesso errore, tutti possono ricevere un punto. Non vengono assegnati punti per scelte stilistiche se entrambe le varianti sono corrette.",
     "pointsRewardsTitle": "Cosa puoi ottenere con i punti:",
     "pointsReward1": "<strong>3 punti</strong>: 1 mese di Premium gratis",
     "pointsReward2": "<strong>10 punti</strong>: 6 mesi di Premium gratis",
     "pointsReward3": "<strong>25 punti</strong>: 1 anno di Premium gratis",
-    "pointsReward4": "<strong>Ogni 25 punti successivi</strong>: un altro anno di Premium gratis",
-    "pointsThanks": "Con il loro consenso, citeremo i collaboratori più attivi nella sezione «Grazie ai nostri aiutanti linguistici»."
+    "pointsReward4": "<strong>Ogni 25 punti aggiuntivi</strong>: 1 anno in più di Premium gratis",
+    "pointsThanks": "Con il loro consenso, menzioneremo le persone che contribuiscono di più nella sezione «Grazie per l'aiuto con le lingue»."
   },
   "extra": {
     "wordManagement": "Gestione delle parole",

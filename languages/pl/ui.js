@@ -207,14 +207,14 @@ window.LANGUAGE_UI_STRINGS = {
     "answersBody": "<strong>Znam</strong> — znasz odpowiedź. <strong>Nie znam</strong> — pomaga zapamiętać i dodaje słowo do problematycznych. <strong>Dalej</strong> — pomija bez oceny.",
     "extraTitle": "Opcje dodatkowe",
     "extraBody": "Otwórz <strong>Opcje dodatkowe</strong>, aby zobaczyć przegląd tygodniowy i miesięczny, znane słowa i przywrócić ukryte słowa.",
-    "pointsTitle": "Zbieraj punkty i otrzymaj Premium za darmo",
-    "pointsBody": "<strong>Widzisz błąd?</strong> Dotknij flagi 🚩 przy karcie, tabeli lub lekcji i napisz, co jest źle i jak powinno być. Sprawdzamy każde zgłoszenie. Za każdy potwierdzony błąd otrzymasz <strong>1 punkt</strong>. Punkt otrzymuje osoba, która zgłosi błąd jako pierwsza. Jeśli ten sam błąd zgłosi kilku użytkowników, punkt mogą otrzymać wszyscy. Za wybór stylistyczny punkt nie jest przyznawany, jeśli obie wersje są poprawne.",
+    "pointsTitle": "Zbieraj punkty i korzystaj z Premium za darmo",
+    "pointsBody": "<strong>Widzisz błąd?</strong> Dotknij flagi 🚩 przy karcie, tabeli lub lekcji i napisz, co jest nie tak i jak powinno być. Sprawdzamy każde zgłoszenie. Za każdy potwierdzony błąd otrzymasz <strong>1 punkt</strong>. Punkt otrzymuje osoba, która jako pierwsza zgłosi błąd. Jeśli kilka osób zgłosi ten sam błąd, wszystkie mogą otrzymać punkt. Za wybór wariantu stylistycznego nie przyznajemy punktu, jeśli oba warianty są poprawne.",
     "pointsRewardsTitle": "Co możesz otrzymać za punkty:",
     "pointsReward1": "<strong>3 punkty</strong>: 1 miesiąc Premium za darmo",
     "pointsReward2": "<strong>10 punktów</strong>: 6 miesięcy Premium za darmo",
     "pointsReward3": "<strong>25 punktów</strong>: 1 rok Premium za darmo",
-    "pointsReward4": "<strong>Każde kolejne 25 punktów</strong>: kolejny rok Premium za darmo",
-    "pointsThanks": "Najaktywniejszych pomocników za ich zgodą wymienimy w sekcji „Dziękujemy pomocnikom językowym”."
+    "pointsReward4": "<strong>Każde kolejne 25 punktów</strong>: jeszcze 1 rok Premium za darmo",
+    "pointsThanks": "Najbardziej zaangażowane osoby pomagające nam z językami wymienimy za ich zgodą w sekcji „Podziękowania za pomoc językową”."
   },
   "extra": {
     "wordManagement": "Zarządzanie słowami",

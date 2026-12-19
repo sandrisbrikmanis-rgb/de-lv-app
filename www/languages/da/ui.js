@@ -207,14 +207,14 @@ window.LANGUAGE_UI_STRINGS = {
     "answersBody": "<strong>Jeg ved det</strong> — du kender svaret. <strong>Jeg ved det ikke</strong> — hjælper dig med at huske og føjer ordet til problemordene. <strong>Videre</strong> — springer over uden vurdering.",
     "extraTitle": "Flere indstillinger",
     "extraBody": "Åbn <strong>Flere indstillinger</strong> for at se ugens og månedens oversigt, kendte ord og hente skjulte ord tilbage.",
-    "pointsTitle": "Saml point og få Premium gratis",
-    "pointsBody": "<strong>Har du fundet en fejl?</strong> Tryk på flaget 🚩 ved kortet, tabellen eller lektionen, og skriv, hvad der er forkert, og hvad der ville være korrekt. Vi tjekker hver rapport. For hver bekræftet fejl får du <strong>1 point</strong>. Pointet går til den, der først rapporterer fejlen. Hvis flere brugere rapporterer den samme fejl, kan alle få et point. Der gives ikke point for stilvalg, hvis begge varianter er korrekte.",
-    "pointsRewardsTitle": "Det kan du få for dine point:",
-    "pointsReward1": "<strong>3 point</strong>: 1 måneds Premium gratis",
-    "pointsReward2": "<strong>10 point</strong>: 6 måneders Premium gratis",
-    "pointsReward3": "<strong>25 point</strong>: 1 års Premium gratis",
-    "pointsReward4": "<strong>Hver yderligere 25 point</strong>: endnu 1 års Premium gratis",
-    "pointsThanks": "Med deres samtykke nævner vi de flittigste hjælpere i afsnittet »Tak til vores sproghjælpere«."
+    "pointsTitle": "Saml point, og få Premium gratis",
+    "pointsBody": "<strong>Har du fundet en fejl?</strong> Tryk på flaget 🚩 ved kortet, tabellen eller lektionen, og skriv, hvad der er forkert, og hvordan det skal være. Vi gennemgår hver indberetning. For hver bekræftet fejl får du <strong>1 point</strong>. Pointet går til den, der først indberetter fejlen. Hvis flere brugere indberetter den samme fejl, kan alle få et point. Der gives ikke point for et stilvalg, hvis begge varianter er korrekte.",
+    "pointsRewardsTitle": "Hvad du kan få for dine point:",
+    "pointsReward1": "<strong>3 point</strong>: 1 måned med gratis Premium",
+    "pointsReward2": "<strong>10 point</strong>: 6 måneder med gratis Premium",
+    "pointsReward3": "<strong>25 point</strong>: 1 år med gratis Premium",
+    "pointsReward4": "<strong>For hver 25 ekstra point</strong>: endnu 1 år med gratis Premium",
+    "pointsThanks": "Vi nævner de mest aktive hjælpere med deres samtykke i afsnittet »Tak for hjælpen med sprogene«."
   },
   "extra": {
     "wordManagement": "Ordadministration",

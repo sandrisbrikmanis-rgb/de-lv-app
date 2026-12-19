@@ -208,13 +208,13 @@ window.LANGUAGE_UI_STRINGS = {
     "extraTitle": "Opsione të tjera",
     "extraBody": "Hap <strong>Opsione të tjera</strong> për të parë përmbledhjen javore dhe mujore, fjalët e njohura dhe për të rikthyer fjalët e fshehura.",
     "pointsTitle": "Mblidh pikë dhe merr Premium falas",
-    "pointsBody": "<strong>Gjete një gabim?</strong> Prek flamurin 🚩 pranë kartës, tabelës ose mësimit dhe shkruaj çfarë është gabim dhe si do të ishte saktë. Ne e kontrollojmë çdo raport. Për çdo gabim të konfirmuar merr <strong>1 pikë</strong>. Pikën e merr ai që e raporton i pari gabimin. Nëse disa përdorues raportojnë të njëjtin gabim, pikë mund të marrin të gjithë. Për një zgjedhje stilistike nuk jepet pikë, nëse të dy variantet janë të sakta.",
+    "pointsBody": "<strong>Gjete një gabim?</strong> Prek flamurin 🚩 pranë kartës, tabelës ose mësimit dhe shkruaj çfarë është gabim dhe si duhet të jetë. Kontrollojmë çdo raportim. Për çdo gabim të konfirmuar do të marrësh <strong>1 pikë</strong>. Pikën e merr personi që e raporton gabimin para të tjerëve. Nëse disa përdorues raportojnë të njëjtin gabim, të gjithë mund të marrin nga një pikë. Nuk jepet pikë për zgjedhje stilistike nëse të dyja variantet janë të sakta.",
     "pointsRewardsTitle": "Çfarë mund të marrësh me pikët:",
     "pointsReward1": "<strong>3 pikë</strong>: 1 muaj Premium falas",
     "pointsReward2": "<strong>10 pikë</strong>: 6 muaj Premium falas",
     "pointsReward3": "<strong>25 pikë</strong>: 1 vit Premium falas",
-    "pointsReward4": "<strong>Çdo 25 pikë të tjera</strong>: edhe 1 vit Premium falas",
-    "pointsThanks": "Ndihmësit më aktivë, me pëlqimin e tyre, do t'i përmendim në seksionin “Faleminderit ndihmësve gjuhësorë”."
+    "pointsReward4": "<strong>Çdo 25 pikë shtesë</strong>: edhe 1 vit Premium falas",
+    "pointsThanks": "Me pëlqimin e tyre, do të përmendim kontribuesit më aktivë në seksionin “Faleminderit për ndihmën gjuhësore”."
   },
   "extra": {
     "wordManagement": "Menaxhimi i fjalëve",

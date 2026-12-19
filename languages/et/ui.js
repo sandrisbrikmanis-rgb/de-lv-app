@@ -208,13 +208,13 @@ window.LANGUAGE_UI_STRINGS = {
     "extraTitle": "Lisavalikud",
     "extraBody": "Ava <strong>Lisavalikud</strong>, et näha nädala ja kuu ülevaadet, tuntud sõnu ja tuua tagasi peidetud sõnad.",
     "pointsTitle": "Kogu punkte ja saa Premium tasuta",
-    "pointsBody": "<strong>Leidsid vea?</strong> Puuduta kaardi, tabeli või õppetunni juures olevat lippu 🚩 ja kirjuta, mis on valesti ja kuidas oleks õige. Kontrollime iga teadet. Iga kinnitatud vea eest saad <strong>1 punkti</strong>. Punkti saab see, kes veast esimesena teatab. Kui samast veast teatavad mitu kasutajat, võivad punkti saada kõik. Stiilivaliku eest punkti ei anta, kui mõlemad variandid on õiged.",
+    "pointsBody": "<strong>Leidsid vea?</strong> Puuduta kaardi, tabeli või õppetunni juures olevat lipukest 🚩 ja kirjuta, mis on valesti ning kuidas oleks õige. Kontrollime iga veateadet. Iga kinnitatud vea eest saad <strong>1 punkti</strong>. Punkti saab see, kes veast esimesena teatab. Kui samast veast teatab mitu kasutajat, võivad kõik punkti saada. Stiilieelistuse eest punkti ei anta, kui mõlemad variandid on õiged.",
     "pointsRewardsTitle": "Mida saad punktide eest:",
-    "pointsReward1": "<strong>3 punkti</strong>: 1 kuu Premiumit tasuta",
-    "pointsReward2": "<strong>10 punkti</strong>: 6 kuud Premiumit tasuta",
-    "pointsReward3": "<strong>25 punkti</strong>: 1 aasta Premiumit tasuta",
-    "pointsReward4": "<strong>Iga järgmise 25 punkti eest</strong>: veel 1 aasta Premiumit tasuta",
-    "pointsThanks": "Kõige usinamaid abilisi mainime nende nõusolekul jaotises „Aitäh keeleabilistele“."
+    "pointsReward1": "<strong>3 punkti</strong>: 1 kuu tasuta Premiumi",
+    "pointsReward2": "<strong>10 punkti</strong>: 6 kuud tasuta Premiumi",
+    "pointsReward3": "<strong>25 punkti</strong>: 1 aasta tasuta Premiumi",
+    "pointsReward4": "<strong>Iga järgmise 25 punkti eest</strong>: veel 1 aasta tasuta Premiumi",
+    "pointsThanks": "Kõige aktiivsemaid abilisi mainime nende nõusolekul jaotises „Aitäh keeleabi eest“."
   },
   "extra": {
     "wordManagement": "Sõnade haldus",

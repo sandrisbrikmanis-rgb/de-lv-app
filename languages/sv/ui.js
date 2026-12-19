@@ -208,13 +208,13 @@ window.LANGUAGE_UI_STRINGS = {
     "extraTitle": "Fler alternativ",
     "extraBody": "Öppna <strong>Fler alternativ</strong> för att se vecko- och månadsöversikten, kända ord och hämta tillbaka dolda ord.",
     "pointsTitle": "Samla poäng och få Premium gratis",
-    "pointsBody": "<strong>Hittat ett fel?</strong> Tryck på flaggan 🚩 vid kortet, tabellen eller lektionen och skriv vad som är fel och hur det borde vara. Vi kontrollerar varje rapport. För varje bekräftat fel får du <strong>1 poäng</strong>. Poängen går till den som först rapporterar felet. Om flera användare rapporterar samma fel kan alla få en poäng. För stilval ges ingen poäng om båda varianterna är korrekta.",
-    "pointsRewardsTitle": "Det här kan du få för dina poäng:",
-    "pointsReward1": "<strong>3 poäng</strong>: 1 månads Premium gratis",
-    "pointsReward2": "<strong>10 poäng</strong>: 6 månaders Premium gratis",
-    "pointsReward3": "<strong>25 poäng</strong>: 1 års Premium gratis",
-    "pointsReward4": "<strong>Varje ytterligare 25 poäng</strong>: ytterligare 1 års Premium gratis",
-    "pointsThanks": "Med deras samtycke nämner vi de flitigaste hjälparna i avsnittet ”Tack till våra språkhjälpare”."
+    "pointsBody": "<strong>Har du hittat ett fel?</strong> Tryck på flaggan 🚩 vid kortet, tabellen eller lektionen och skriv vad som är fel och hur det ska vara. Vi granskar varje rapport. För varje bekräftat fel får du <strong>1 poäng</strong>. Poängen går till den som först rapporterar felet. Om flera användare rapporterar samma fel kan alla få en poäng. Inga poäng ges för stilval om båda varianterna är korrekta.",
+    "pointsRewardsTitle": "Vad du kan få för dina poäng:",
+    "pointsReward1": "<strong>3 poäng</strong>: 1 månad gratis Premium",
+    "pointsReward2": "<strong>10 poäng</strong>: 6 månader gratis Premium",
+    "pointsReward3": "<strong>25 poäng</strong>: 1 år gratis Premium",
+    "pointsReward4": "<strong>För varje ytterligare 25 poäng</strong>: ytterligare 1 år gratis Premium",
+    "pointsThanks": "Med deras samtycke uppmärksammar vi våra mest aktiva medhjälpare i avsnittet ”Tack för hjälpen med språken”."
   },
   "extra": {
     "wordManagement": "Ordhantering",

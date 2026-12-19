@@ -207,14 +207,14 @@ window.LANGUAGE_UI_STRINGS = {
     "answersBody": "<strong>Znam</strong> — poznate odgovor. <strong>Ne vem</strong> — pomaga zapomniti in doda besedo med težavne. <strong>Naprej</strong> — preskoči brez ocene.",
     "extraTitle": "Dodatne možnosti",
     "extraBody": "Odprite <strong>Dodatne možnosti</strong>, da vidite tedenski in mesečni pregled, znane besede in vrnete skrite besede.",
-    "pointsTitle": "Zbirajte točke in pridobite Premium brezplačno",
-    "pointsBody": "<strong>Ste našli napako?</strong> Tapnite zastavico 🚩 pri kartici, tabeli ali lekciji in napišite, kaj je narobe in kako bi bilo pravilno. Vsako prijavo preverimo. Za vsako potrjeno napako prejmete <strong>1 točko</strong>. Točko prejme tisti, ki napako prijavi prvi. Če isto napako prijavi več uporabnikov, lahko točko prejmejo vsi. Za slogovno izbiro točke ne podelimo, če sta obe različici pravilni.",
-    "pointsRewardsTitle": "Kaj lahko prejmete za točke:",
-    "pointsReward1": "<strong>3 točke</strong>: 1 mesec Premiuma brezplačno",
-    "pointsReward2": "<strong>10 točk</strong>: 6 mesecev Premiuma brezplačno",
-    "pointsReward3": "<strong>25 točk</strong>: 1 leto Premiuma brezplačno",
-    "pointsReward4": "<strong>Vsakih nadaljnjih 25 točk</strong>: še 1 leto Premiuma brezplačno",
-    "pointsThanks": "Najbolj dejavne pomočnike bomo z njihovim soglasjem omenili v razdelku »Hvala jezikovnim pomočnikom«."
+    "pointsTitle": "Zbirajte točke in si zagotovite brezplačni Premium",
+    "pointsBody": "<strong>Opazite napako?</strong> Tapnite zastavico 🚩 ob kartici, tabeli ali lekciji in napišite, kaj je narobe in kako bi bilo pravilno. Vsako prijavo preverimo. Za vsako potrjeno napako prejmete <strong>1 točko</strong>. Točko prejme tisti, ki napako prijavi prvi. Če isto napako prijavi več uporabnikov, lahko točko prejmejo vsi. Za slogovno izbiro se točka ne dodeli, če sta obe različici pravilni.",
+    "pointsRewardsTitle": "Kaj lahko dobite za točke:",
+    "pointsReward1": "<strong>3 točke</strong>: 1 mesec brezplačnega Premiuma",
+    "pointsReward2": "<strong>10 točk</strong>: 6 mesecev brezplačnega Premiuma",
+    "pointsReward3": "<strong>25 točk</strong>: 1 leto brezplačnega Premiuma",
+    "pointsReward4": "<strong>Vsakih nadaljnjih 25 točk</strong>: še 1 leto brezplačnega Premiuma",
+    "pointsThanks": "Najdejavnejše pomočnike bomo z njihovim soglasjem omenili v razdelku »Hvala za jezikovno pomoč«."
   },
   "extra": {
     "wordManagement": "Upravljanje besed",

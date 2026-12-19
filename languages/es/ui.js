@@ -192,13 +192,13 @@ window.LANGUAGE_UI_STRINGS = {
     "extraTitle": "Opciones adicionales",
     "extraBody": "Abre <strong>Opciones adicionales</strong> para ver el resumen semanal y mensual, las palabras conocidas y recuperar las ocultas.",
     "pointsTitle": "Acumula puntos y consigue Premium gratis",
-    "pointsBody": "<strong>¿Has encontrado un error?</strong> Toca la bandera 🚩 junto a la tarjeta, la tabla o la lección y escribe qué está mal y cómo sería correcto. Revisamos cada informe. Por cada error confirmado recibirás <strong>1 punto</strong>. El punto es para quien informe primero del error. Si varios usuarios informan del mismo error, todos pueden recibir un punto. No se da punto por una elección de estilo si ambas variantes son correctas.",
+    "pointsBody": "<strong>¿Has encontrado un error?</strong> Toca la banderita 🚩 junto a la tarjeta, la tabla o la lección y escribe qué está mal y cuál sería la forma correcta. Revisamos cada aviso. Por cada error confirmado recibirás <strong>1 punto</strong>. El punto se concede a la primera persona que notifique el error. Si varios usuarios notifican el mismo error, todos pueden recibir un punto. No se conceden puntos por preferencias de estilo si ambas variantes son correctas.",
     "pointsRewardsTitle": "Qué puedes conseguir con tus puntos:",
     "pointsReward1": "<strong>3 puntos</strong>: 1 mes de Premium gratis",
     "pointsReward2": "<strong>10 puntos</strong>: 6 meses de Premium gratis",
     "pointsReward3": "<strong>25 puntos</strong>: 1 año de Premium gratis",
-    "pointsReward4": "<strong>Cada 25 puntos más</strong>: otro año de Premium gratis",
-    "pointsThanks": "Con su consentimiento, mencionaremos a los colaboradores más activos en la sección «Gracias a nuestros colaboradores lingüísticos»."
+    "pointsReward4": "<strong>Cada 25 puntos adicionales</strong>: 1 año más de Premium gratis",
+    "pointsThanks": "Con su consentimiento, mencionaremos a las personas que más colaboren en la sección «Gracias por la ayuda con los idiomas»."
   },
   "extra": {
     "wordManagement": "Gestión de palabras",

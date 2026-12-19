@@ -208,13 +208,13 @@ window.LANGUAGE_UI_STRINGS = {
     "extraTitle": "Flere valg",
     "extraBody": "Åpne <strong>Flere valg</strong> for å se ukes- og månedsoversikten, kjente ord og hente fram skjulte ord.",
     "pointsTitle": "Samle poeng og få Premium gratis",
-    "pointsBody": "<strong>Har du funnet en feil?</strong> Trykk på flagget 🚩 ved kortet, tabellen eller leksjonen, og skriv hva som er feil og hva som ville vært riktig. Vi sjekker hver rapport. For hver bekreftet feil får du <strong>1 poeng</strong>. Poenget går til den som først rapporterer feilen. Hvis flere brukere rapporterer den samme feilen, kan alle få et poeng. Det gis ikke poeng for stilvalg hvis begge variantene er riktige.",
-    "pointsRewardsTitle": "Dette kan du få for poengene:",
-    "pointsReward1": "<strong>3 poeng</strong>: 1 måned Premium gratis",
-    "pointsReward2": "<strong>10 poeng</strong>: 6 måneder Premium gratis",
-    "pointsReward3": "<strong>25 poeng</strong>: 1 år Premium gratis",
-    "pointsReward4": "<strong>Hver ytterligere 25 poeng</strong>: ytterligere 1 år Premium gratis",
-    "pointsThanks": "Med deres samtykke nevner vi de flittigste hjelperne i avsnittet «Takk til språkhjelperne våre»."
+    "pointsBody": "<strong>Har du funnet en feil?</strong> Trykk på flagget 🚩 ved kortet, tabellen eller leksjonen, og skriv hva som er feil, og hvordan det skal være. Vi går gjennom hver rapport. For hver bekreftet feil får du <strong>1 poeng</strong>. Poenget går til den som først rapporterer feilen. Hvis flere brukere rapporterer den samme feilen, kan alle få et poeng. Det gis ikke poeng for stilvalg hvis begge variantene er riktige.",
+    "pointsRewardsTitle": "Dette kan du få for poengene dine:",
+    "pointsReward1": "<strong>3 poeng</strong>: 1 måned med gratis Premium",
+    "pointsReward2": "<strong>10 poeng</strong>: 6 måneder med gratis Premium",
+    "pointsReward3": "<strong>25 poeng</strong>: 1 år med gratis Premium",
+    "pointsReward4": "<strong>Hver gang du samler 25 poeng til</strong>: 1 år til med gratis Premium",
+    "pointsThanks": "Med deres samtykke vil vi nevne de mest aktive bidragsyterne i delen «Takk for språkhjelpen»."
   },
   "extra": {
     "wordManagement": "Ordadministrasjon",

@@ -208,13 +208,13 @@ window.LANGUAGE_UI_STRINGS = {
     "extraTitle": "Fleire val",
     "extraBody": "Opna <strong>Fleire val</strong> for å sjå veke- og månadsoversikta, kjende ord og hente fram skjulte ord.",
     "pointsTitle": "Samle poeng og få Premium gratis",
-    "pointsBody": "<strong>Har du funne ein feil?</strong> Trykk på flagget 🚩 ved kortet, tabellen eller leksjonen, og skriv kva som er feil og kva som hadde vore rett. Vi sjekkar kvar rapport. For kvar stadfesta feil får du <strong>1 poeng</strong>. Poenget går til den som først rapporterer feilen. Viss fleire brukarar rapporterer den same feilen, kan alle få eit poeng. Det blir ikkje gitt poeng for stilval viss begge variantane er rette.",
-    "pointsRewardsTitle": "Dette kan du få for poenga:",
-    "pointsReward1": "<strong>3 poeng</strong>: 1 månad Premium gratis",
-    "pointsReward2": "<strong>10 poeng</strong>: 6 månader Premium gratis",
-    "pointsReward3": "<strong>25 poeng</strong>: 1 år Premium gratis",
-    "pointsReward4": "<strong>Kvar ytterlegare 25 poeng</strong>: ytterlegare 1 år Premium gratis",
-    "pointsThanks": "Med samtykke frå dei nemner vi dei flittigaste hjelparane i bolken «Takk til språkhjelparane våre»."
+    "pointsBody": "<strong>Har du funne ein feil?</strong> Trykk på flagget 🚩 ved kortet, tabellen eller leksjonen og skriv kva som er feil, og korleis det skal vere. Vi går gjennom kvar rapport. For kvar stadfesta feil får du <strong>1 poeng</strong>. Poenget går til den som først melder frå om feilen. Dersom fleire brukarar melder frå om den same feilen, kan alle få eit poeng. Det blir ikkje gitt poeng for stilval dersom begge variantane er rette.",
+    "pointsRewardsTitle": "Dette kan du få for poenga dine:",
+    "pointsReward1": "<strong>3 poeng</strong>: 1 månad med gratis Premium",
+    "pointsReward2": "<strong>10 poeng</strong>: 6 månader med gratis Premium",
+    "pointsReward3": "<strong>25 poeng</strong>: 1 år med gratis Premium",
+    "pointsReward4": "<strong>Kvar gong du samlar 25 poeng til</strong>: 1 år til med gratis Premium",
+    "pointsThanks": "Med deira samtykke vil vi nemne dei mest aktive hjelparane i delen «Takk for språkhjelpa»."
   },
   "extra": {
     "wordManagement": "Ordadministrasjon",

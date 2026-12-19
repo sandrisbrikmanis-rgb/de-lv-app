@@ -208,13 +208,13 @@ window.LANGUAGE_UI_STRINGS = {
     "extraTitle": "More options",
     "extraBody": "Open <strong>More options</strong> to see the weekly and monthly review, known words and to restore hidden words.",
     "pointsTitle": "Collect points and get Premium for free",
-    "pointsBody": "<strong>Found an error?</strong> Tap the flag 🚩 on a card, table or lesson and write what is wrong and what would be correct. We check every report. For each confirmed error you get <strong>1 point</strong>. The point goes to the first person to report the error. If several users report the same error, they may all receive a point. No point is given for a choice of style if both versions are correct.",
+    "pointsBody": "<strong>Found an error?</strong> Tap the flag 🚩 next to a card, table or lesson and tell us what is wrong and what it should be. We check every report. For each confirmed error, you will receive <strong>1 point</strong>. The point goes to the first person to report the error. If several users report the same error, they may all receive a point. No point is awarded for a stylistic preference if both versions are correct.",
     "pointsRewardsTitle": "What you can get for your points:",
-    "pointsReward1": "<strong>3 points</strong>: 1 month of Premium for free",
-    "pointsReward2": "<strong>10 points</strong>: 6 months of Premium for free",
-    "pointsReward3": "<strong>25 points</strong>: 1 year of Premium for free",
-    "pointsReward4": "<strong>Every further 25 points</strong>: another year of Premium for free",
-    "pointsThanks": "With their consent, we will mention our most active helpers in the section “Thanks to our language helpers”."
+    "pointsReward1": "<strong>3 points</strong>: 1 month of free Premium",
+    "pointsReward2": "<strong>10 points</strong>: 6 months of free Premium",
+    "pointsReward3": "<strong>25 points</strong>: 1 year of free Premium",
+    "pointsReward4": "<strong>Every additional 25 points</strong>: another 1 year of free Premium",
+    "pointsThanks": "With their consent, we will acknowledge our most active contributors in the ‘Thanks to our language helpers’ section."
   },
   "extra": {
     "wordManagement": "Word management",

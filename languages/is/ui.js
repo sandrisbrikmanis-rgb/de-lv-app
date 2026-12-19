@@ -208,13 +208,13 @@ window.LANGUAGE_UI_STRINGS = {
     "extraTitle": "Fleiri valkostir",
     "extraBody": "Opnaðu <strong>Fleiri valkostir</strong> til að sjá viku- og mánaðaryfirlit, þekkt orð og sækja falin orð aftur.",
     "pointsTitle": "Safnaðu stigum og fáðu Premium ókeypis",
-    "pointsBody": "<strong>Fannstu villu?</strong> Ýttu á fánann 🚩 við spjaldið, töfluna eða kennslustundina og skrifaðu hvað er rangt og hvað væri rétt. Við förum yfir hverja tilkynningu. Fyrir hverja staðfesta villu færðu <strong>1 stig</strong>. Stigið fær sá sem tilkynnir villuna fyrstur. Ef fleiri notendur tilkynna sömu villu geta allir fengið stig. Ekkert stig er gefið fyrir stílval ef báðir kostir eru réttir.",
-    "pointsRewardsTitle": "Þetta geturðu fengið fyrir stigin:",
-    "pointsReward1": "<strong>3 stig</strong>: Premium ókeypis í 1 mánuð",
-    "pointsReward2": "<strong>10 stig</strong>: Premium ókeypis í 6 mánuði",
-    "pointsReward3": "<strong>25 stig</strong>: Premium ókeypis í 1 ár",
-    "pointsReward4": "<strong>Hver 25 stig til viðbótar</strong>: Premium ókeypis í 1 ár til viðbótar",
-    "pointsThanks": "Með samþykki þeirra nefnum við duglegustu hjálparana í hlutanum „Takk, tungumálahjálparar“."
+    "pointsBody": "<strong>Fannstu villu?</strong> Ýttu á fánann 🚩 við spjaldið, töfluna eða kennslustundina og skrifaðu hvað er rangt og hvernig það á að vera. Við förum yfir hverja tilkynningu. Fyrir hverja staðfesta villu færðu <strong>1 stig</strong>. Stigið fer til þess sem tilkynnir villuna fyrst. Ef nokkrir notendur tilkynna sömu villu geta allir fengið stig. Ekki er veitt stig fyrir stílval ef báðar útgáfur eru réttar.",
+    "pointsRewardsTitle": "Hvað geturðu fengið fyrir stigin:",
+    "pointsReward1": "<strong>3 stig</strong>: 1 mánuður með ókeypis Premium",
+    "pointsReward2": "<strong>10 stig</strong>: 6 mánuðir með ókeypis Premium",
+    "pointsReward3": "<strong>25 stig</strong>: 1 ár með ókeypis Premium",
+    "pointsReward4": "<strong>Fyrir hver 25 viðbótarstig</strong>: 1 ár til viðbótar með ókeypis Premium",
+    "pointsThanks": "Með samþykki þeirra munum við nefna þau sem leggja mest af mörkum í hlutanum „Takk fyrir hjálpina við tungumálin“."
   },
   "extra": {
     "wordManagement": "Orðastjórnun",

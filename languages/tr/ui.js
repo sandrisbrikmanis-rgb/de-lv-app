@@ -207,14 +207,14 @@ window.LANGUAGE_UI_STRINGS = {
     "answersBody": "<strong>Doğru biliyorum</strong> — cevabı biliyorsunuz. <strong>Bilmiyorum</strong> — hatırlamanıza yardım eder ve kelimeyi sorunlulara ekler. <strong>İleri</strong> — değerlendirmeden geçer.",
     "extraTitle": "Ek seçenekler",
     "extraBody": "Haftalık ve aylık özeti, bilinen kelimeleri görmek ve gizlenen kelimeleri geri getirmek için <strong>Ek seçenekler</strong> bölümünü açın.",
-    "pointsTitle": "Puan toplayın, Premium'u ücretsiz kazanın",
-    "pointsBody": "<strong>Bir hata mı buldunuz?</strong> Kartın, tablonun veya dersin yanındaki 🚩 bayrağına dokunun ve neyin yanlış olduğunu, doğrusunun ne olması gerektiğini yazın. Her bildirimi kontrol ediyoruz. Onaylanan her hata için <strong>1 puan</strong> kazanırsınız. Puanı hatayı ilk bildiren kişi alır. Aynı hatayı birden fazla kullanıcı bildirirse puanı hepsi alabilir. Her iki seçenek de doğruysa üslup tercihi için puan verilmez.",
-    "pointsRewardsTitle": "Puanlarınızla neler kazanabilirsiniz:",
+    "pointsTitle": "Puan biriktirin ve ücretsiz Premium kazanın",
+    "pointsBody": "<strong>Bir hata mı buldunuz?</strong> Kartın, tablonun veya dersin yanındaki bayrağa 🚩 dokunun ve neyin yanlış olduğunu, doğrusunun nasıl olması gerektiğini yazın. Her bildirimi inceliyoruz. Doğrulanan her hata için <strong>1 puan</strong> kazanacaksınız. Puanı hatayı ilk bildiren kişi alır. Aynı hatayı birden fazla kullanıcı bildirirse hepsi puan alabilir. Her iki seçenek de doğruysa üslup tercihi için puan verilmez.",
+    "pointsRewardsTitle": "Puanlarla neler kazanabilirsiniz:",
     "pointsReward1": "<strong>3 puan</strong>: 1 ay ücretsiz Premium",
     "pointsReward2": "<strong>10 puan</strong>: 6 ay ücretsiz Premium",
     "pointsReward3": "<strong>25 puan</strong>: 1 yıl ücretsiz Premium",
-    "pointsReward4": "<strong>Sonraki her 25 puan</strong>: 1 yıl daha ücretsiz Premium",
-    "pointsThanks": "En etkin yardımcılarımızı, onaylarını alarak “Dil yardımcılarımıza teşekkürler” bölümünde anacağız."
+    "pointsReward4": "<strong>Her ek 25 puan</strong>: 1 yıl daha ücretsiz Premium",
+    "pointsThanks": "En aktif katkıda bulunanları, onaylarıyla “Dil desteği sağlayanlara teşekkürler” bölümünde anacağız."
   },
   "extra": {
     "wordManagement": "Kelime yönetimi",
