@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Yanıtlar",
     "answersBody": "<strong>Doğru biliyorum</strong> — cevabı biliyorsunuz. <strong>Bilmiyorum</strong> — hatırlamanıza yardım eder ve kelimeyi sorunlulara ekler. <strong>İleri</strong> — değerlendirmeden geçer.",
     "extraTitle": "Ek seçenekler",
-    "extraBody": "Haftalık ve aylık özeti, bilinen kelimeleri görmek ve gizlenen kelimeleri geri getirmek için <strong>Ek seçenekler</strong> bölümünü açın."
+    "extraBody": "Haftalık ve aylık özeti, bilinen kelimeleri görmek ve gizlenen kelimeleri geri getirmek için <strong>Ek seçenekler</strong> bölümünü açın.",
+    "pointsTitle": "Puan biriktirin ve ücretsiz Premium kazanın",
+    "pointsBody": "<strong>Bir hata mı buldunuz?</strong> Kartın, tablonun veya dersin yanındaki bayrağa 🚩 dokunun ve neyin yanlış olduğunu, doğrusunun nasıl olması gerektiğini yazın. Her bildirimi inceliyoruz. Doğrulanan her hata için <strong>1 puan</strong> kazanacaksınız. Puanı hatayı ilk bildiren kişi alır. Aynı hatayı birden fazla kullanıcı bildirirse hepsi puan alabilir. Her iki seçenek de doğruysa üslup tercihi için puan verilmez.",
+    "pointsRewardsTitle": "Puanlarla neler kazanabilirsiniz:",
+    "pointsReward1": "<strong>3 puan</strong>: 1 ay ücretsiz Premium",
+    "pointsReward2": "<strong>10 puan</strong>: 6 ay ücretsiz Premium",
+    "pointsReward3": "<strong>25 puan</strong>: 1 yıl ücretsiz Premium",
+    "pointsReward4": "<strong>Her ek 25 puan</strong>: 1 yıl daha ücretsiz Premium",
+    "pointsThanks": "En aktif katkıda bulunanları, onaylarıyla “Dil desteği sağlayanlara teşekkürler” bölümünde anacağız."
   },
   "extra": {
     "wordManagement": "Kelime yönetimi",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Etkinleştir",
     "codeSuccess": "Kod kabul edildi! Premium etkinleştirildi.",
     "codeInvalid": "Bu kod geçerli değil."
+  },
+  "report": {
+    "flag": "Hata bildir",
+    "subject": "X - Orbiglot: hata · {place}",
+    "whatWrong": "Yanlış olan:",
+    "howCorrect": "Doğrusu:",
+    "keepLines": "Lütfen aşağıdaki satırları silmeyin",
+    "language": "Dil",
+    "place": "Yer",
+    "subscription": "Abonelik",
+    "none": "yok",
+    "version": "Sürüm",
+    "placeWord": "Kelime kartı",
+    "placeStudy": "Açıklama kartı",
+    "placeSentence": "Cümle",
+    "placeVerb": "Fiil",
+    "placeCourse": "Kurs",
+    "placeScreen": "Ekran",
+    "fallbackBody": "E-posta uygulaması açılmadıysa bildirimi kopyalayıp {email} adresine gönderin.",
+    "copy": "Bildirimi kopyala",
+    "copied": "Kopyalandı ✓"
   }
 };

@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Vastused",
     "answersBody": "<strong>Tean õigesti</strong> — tead vastust. <strong>Ei tea</strong> — aitab meelde jätta ja lisab sõna probleemsete hulka. <strong>Edasi</strong> — jätab hindamata vahele.",
     "extraTitle": "Lisavalikud",
-    "extraBody": "Ava <strong>Lisavalikud</strong>, et näha nädala ja kuu ülevaadet, tuntud sõnu ja tuua tagasi peidetud sõnad."
+    "extraBody": "Ava <strong>Lisavalikud</strong>, et näha nädala ja kuu ülevaadet, tuntud sõnu ja tuua tagasi peidetud sõnad.",
+    "pointsTitle": "Kogu punkte ja saa Premium tasuta",
+    "pointsBody": "<strong>Leidsid vea?</strong> Puuduta kaardi, tabeli või õppetunni juures olevat lipukest 🚩 ja kirjuta, mis on valesti ning kuidas oleks õige. Kontrollime iga veateadet. Iga kinnitatud vea eest saad <strong>1 punkti</strong>. Punkti saab see, kes veast esimesena teatab. Kui samast veast teatab mitu kasutajat, võivad kõik punkti saada. Stiilieelistuse eest punkti ei anta, kui mõlemad variandid on õiged.",
+    "pointsRewardsTitle": "Mida saad punktide eest:",
+    "pointsReward1": "<strong>3 punkti</strong>: 1 kuu tasuta Premiumi",
+    "pointsReward2": "<strong>10 punkti</strong>: 6 kuud tasuta Premiumi",
+    "pointsReward3": "<strong>25 punkti</strong>: 1 aasta tasuta Premiumi",
+    "pointsReward4": "<strong>Iga järgmise 25 punkti eest</strong>: veel 1 aasta tasuta Premiumi",
+    "pointsThanks": "Kõige aktiivsemaid abilisi mainime nende nõusolekul jaotises „Aitäh keeleabilistele“."
   },
   "extra": {
     "wordManagement": "Sõnade haldus",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiveeri",
     "codeSuccess": "Kood on vastu võetud! Premium on aktiveeritud.",
     "codeInvalid": "See kood ei kehti."
+  },
+  "report": {
+    "flag": "Teata veast",
+    "subject": "X - Orbiglot: viga · {place}",
+    "whatWrong": "Mis on valesti:",
+    "howCorrect": "Kuidas oleks õige:",
+    "keepLines": "Palun ära kustuta allolevaid ridu",
+    "language": "Keel",
+    "place": "Koht",
+    "subscription": "Tellimus",
+    "none": "puudub",
+    "version": "Versioon",
+    "placeWord": "Sõnakaart",
+    "placeStudy": "Selgituskaart",
+    "placeSentence": "Lause",
+    "placeVerb": "Tegusõna",
+    "placeCourse": "Kursus",
+    "placeScreen": "Ekraan",
+    "fallbackBody": "Kui e-posti rakendus ei avanenud, kopeeri teade ja saada see aadressile {email}.",
+    "copy": "Kopeeri teade",
+    "copied": "Kopeeritud ✓"
   }
 };

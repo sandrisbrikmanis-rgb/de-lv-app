@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Svar",
     "answersBody": "<strong>Jag kan det</strong> — du kan svaret. <strong>Jag kan det inte</strong> — hjälper dig att minnas och lägger till ordet bland problemorden. <strong>Nästa</strong> — hoppar över utan bedömning.",
     "extraTitle": "Fler alternativ",
-    "extraBody": "Öppna <strong>Fler alternativ</strong> för att se vecko- och månadsöversikten, kända ord och hämta tillbaka dolda ord."
+    "extraBody": "Öppna <strong>Fler alternativ</strong> för att se vecko- och månadsöversikten, kända ord och hämta tillbaka dolda ord.",
+    "pointsTitle": "Samla poäng och få Premium gratis",
+    "pointsBody": "<strong>Har du hittat ett fel?</strong> Tryck på flaggan 🚩 vid kortet, tabellen eller lektionen och skriv vad som är fel och hur det ska vara. Vi granskar varje rapport. För varje bekräftat fel får du <strong>1 poäng</strong>. Poängen går till den som först rapporterar felet. Om flera användare rapporterar samma fel kan alla få en poäng. Inga poäng ges för stilval om båda varianterna är korrekta.",
+    "pointsRewardsTitle": "Vad du kan få för dina poäng:",
+    "pointsReward1": "<strong>3 poäng</strong>: 1 månad gratis Premium",
+    "pointsReward2": "<strong>10 poäng</strong>: 6 månader gratis Premium",
+    "pointsReward3": "<strong>25 poäng</strong>: 1 år gratis Premium",
+    "pointsReward4": "<strong>För varje ytterligare 25 poäng</strong>: ytterligare 1 år gratis Premium",
+    "pointsThanks": "Med deras samtycke uppmärksammar vi våra mest aktiva medhjälpare i avsnittet ”Tack till våra språkhjälpare”."
   },
   "extra": {
     "wordManagement": "Ordhantering",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivera",
     "codeSuccess": "Koden godkändes! Premium är aktiverat.",
     "codeInvalid": "Koden är inte giltig."
+  },
+  "report": {
+    "flag": "Rapportera fel",
+    "subject": "X - Orbiglot: fel · {place}",
+    "whatWrong": "Vad är fel:",
+    "howCorrect": "Hur det borde vara:",
+    "keepLines": "Radera inte raderna nedan",
+    "language": "Språk",
+    "place": "Plats",
+    "subscription": "Prenumeration",
+    "none": "ingen",
+    "version": "Version",
+    "placeWord": "Ordkort",
+    "placeStudy": "Förklaringskort",
+    "placeSentence": "Mening",
+    "placeVerb": "Verb",
+    "placeCourse": "Kurs",
+    "placeScreen": "Skärm",
+    "fallbackBody": "Om e-postappen inte öppnades, kopiera rapporten och skicka den till {email}.",
+    "copy": "Kopiera rapporten",
+    "copied": "Kopierat ✓"
   }
 };

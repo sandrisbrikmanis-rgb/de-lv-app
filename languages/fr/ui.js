@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Réponses",
     "answersBody": "<strong>Je sais</strong> — vous connaissez la réponse. <strong>Je ne sais pas</strong> — vous aide à mémoriser et ajoute le mot aux mots problématiques. <strong>Suivant</strong> — passe sans évaluation.",
     "extraTitle": "Plus d'options",
-    "extraBody": "Ouvrez <strong>Plus d'options</strong> pour voir le bilan hebdomadaire et mensuel, les mots connus et récupérer les mots masqués."
+    "extraBody": "Ouvrez <strong>Plus d'options</strong> pour voir le bilan hebdomadaire et mensuel, les mots connus et récupérer les mots masqués.",
+    "pointsTitle": "Cumulez des points et obtenez Premium gratuitement",
+    "pointsBody": "<strong>Vous avez trouvé une erreur ?</strong> Touchez le petit drapeau 🚩 à côté de la carte, du tableau ou de la leçon et indiquez ce qui est incorrect et quelle serait la forme correcte. Nous vérifions chaque signalement. Pour chaque erreur confirmée, vous recevrez <strong>1 point</strong>. Le point revient à la première personne qui signale l'erreur. Si plusieurs utilisateurs signalent la même erreur, ils peuvent tous recevoir un point. Aucun point n'est attribué pour une préférence stylistique si les deux variantes sont correctes.",
+    "pointsRewardsTitle": "Ce que vous pouvez obtenir avec vos points :",
+    "pointsReward1": "<strong>3 points</strong> : 1 mois de Premium gratuit",
+    "pointsReward2": "<strong>10 points</strong> : 6 mois de Premium gratuit",
+    "pointsReward3": "<strong>25 points</strong> : 1 an de Premium gratuit",
+    "pointsReward4": "<strong>Tous les 25 points supplémentaires</strong> : 1 an de Premium gratuit en plus",
+    "pointsThanks": "Avec leur accord, nous mentionnerons les personnes qui contribuent le plus dans la rubrique « Merci à nos contributeurs linguistiques »."
   },
   "extra": {
     "wordManagement": "Gestion des mots",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activer",
     "codeSuccess": "Code accepté ! Premium est activé.",
     "codeInvalid": "Ce code n'est pas valide."
+  },
+  "report": {
+    "flag": "Signaler une erreur",
+    "subject": "X - Orbiglot : erreur · {place}",
+    "whatWrong": "Ce qui est faux :",
+    "howCorrect": "Ce qui serait correct :",
+    "keepLines": "Merci de ne pas supprimer les lignes ci-dessous",
+    "language": "Langue",
+    "place": "Emplacement",
+    "subscription": "Abonnement",
+    "none": "aucun",
+    "version": "Version",
+    "placeWord": "Carte de mot",
+    "placeStudy": "Carte explicative",
+    "placeSentence": "Phrase",
+    "placeVerb": "Verbe",
+    "placeCourse": "Cours",
+    "placeScreen": "Écran",
+    "fallbackBody": "Si l'application de messagerie ne s'est pas ouverte, copiez le signalement et envoyez-le à {email}.",
+    "copy": "Copier le signalement",
+    "copied": "Copié ✓"
   }
 };

@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Atsakymai",
     "answersBody": "<strong>Žinau teisingai</strong> — žinote atsakymą. <strong>Nežinau</strong> — padeda įsiminti ir prideda žodį prie probleminių. <strong>Toliau</strong> — praleidžia be vertinimo.",
     "extraTitle": "Papildomos parinktys",
-    "extraBody": "Atidarykite <strong>Papildomos parinktys</strong>, kad pamatytumėte savaitės ir mėnesio apžvalgą, žinomus žodžius ir grąžintumėte paslėptus žodžius."
+    "extraBody": "Atidarykite <strong>Papildomos parinktys</strong>, kad pamatytumėte savaitės ir mėnesio apžvalgą, žinomus žodžius ir grąžintumėte paslėptus žodžius.",
+    "pointsTitle": "Kaupkite taškus ir nemokamai gaukite Premium",
+    "pointsBody": "<strong>Radote klaidą?</strong> Bakstelėkite vėliavėlę 🚩 šalia kortelės, lentelės ar pamokos ir parašykite, kas negerai ir kaip turėtų būti. Tikriname kiekvieną pranešimą. Už kiekvieną patvirtintą klaidą gausite <strong>1 tašką</strong>. Tašką gauna tas, kas pirmas praneša apie klaidą. Jei apie tą pačią klaidą praneša keli naudotojai, tašką gali gauti visi. Už stiliaus pasirinkimą taškas neskiriamas, jei abu variantai taisyklingi.",
+    "pointsRewardsTitle": "Ką galite gauti už taškus:",
+    "pointsReward1": "<strong>3 taškai</strong>: 1 mėnuo nemokamos Premium prieigos",
+    "pointsReward2": "<strong>10 taškų</strong>: 6 mėnesiai nemokamos Premium prieigos",
+    "pointsReward3": "<strong>25 taškai</strong>: 1 metai nemokamos Premium prieigos",
+    "pointsReward4": "<strong>Kiekvieni papildomi 25 taškai</strong>: dar 1 metai nemokamos Premium prieigos",
+    "pointsThanks": "Aktyviausius pagalbininkus, jiems sutikus, paminėsime skiltyje „Ačiū kalbos pagalbininkams“."
   },
   "extra": {
     "wordManagement": "Žodžių valdymas",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktyvuoti",
     "codeSuccess": "Kodas priimtas! Premium aktyvuotas.",
     "codeInvalid": "Šis kodas negalioja."
+  },
+  "report": {
+    "flag": "Pranešti apie klaidą",
+    "subject": "X - Orbiglot: klaida · {place}",
+    "whatWrong": "Kas neteisinga:",
+    "howCorrect": "Kaip būtų teisingai:",
+    "keepLines": "Prašome neištrinti toliau esančių eilučių",
+    "language": "Kalba",
+    "place": "Vieta",
+    "subscription": "Prenumerata",
+    "none": "nėra",
+    "version": "Versija",
+    "placeWord": "Žodžio kortelė",
+    "placeStudy": "Paaiškinimo kortelė",
+    "placeSentence": "Sakinys",
+    "placeVerb": "Veiksmažodis",
+    "placeCourse": "Kursas",
+    "placeScreen": "Ekranas",
+    "fallbackBody": "Jei el. pašto programa neatsidarė, nukopijuokite pranešimą ir išsiųskite jį adresu {email}.",
+    "copy": "Kopijuoti pranešimą",
+    "copied": "Nukopijuota ✓"
   }
 };

@@ -256,7 +256,7 @@ function compactToolButtonHtml(iconName, shortLabel) {
   return `<span class="detail-tool-btn-content"><span class="detail-tool-btn-icon">${appIconSvg(iconName, "ui-icon ui-icon--tool-compact")}</span><span class="detail-tool-btn-text">${escapeHtml(shortLabel)}</span></span>`;
 }
 
-const INFO_POPUP_VERSION = "2";
+const INFO_POPUP_VERSION = "3";
 
 const INFO_CARD_ICON_SVGS = {
   unwanted: '<svg class="info-card-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"></path><circle cx="12" cy="12" r="3"></circle><line x1="3" y1="3" x2="21" y2="21"></line></svg>',
@@ -288,9 +288,17 @@ function infoFeatureRow(iconHtml, title, bodyHtml) {
   return `<div class="info-feature-row"><div class="info-feature-icon" aria-hidden="true">${iconHtml}</div><div class="info-feature-text"><h3>${escapeHtml(title)}</h3><p>${bodyHtml}</p></div></div>`;
 }
 
+function infoPointsBodyHtml() {
+  const rewards = ["pointsReward1", "pointsReward2", "pointsReward3", "pointsReward4"]
+    .map((key) => `• ${t(`info.${key}`)}`)
+    .join("<br>");
+  return `${t("info.pointsBody")}<br><br><strong>${escapeHtml(t("info.pointsRewardsTitle"))}</strong><br>${rewards}<br><br>${t("info.pointsThanks")}`;
+}
+
 function infoPopupBodyHtml() {
   const code = nativeLangCode();
   return `<div class="info-feature-list">
+    ${infoFeatureRow('<span class="info-mock-btn info-mock-btn--report" aria-hidden="true">🚩</span>', `⭐ ${t("info.pointsTitle")}`, infoPointsBodyHtml())}
     ${infoFeatureRow(infoMockDirectionBtn(), t("info.directionTitle"), t("info.directionBody", { code }))}
     ${infoFeatureRow(infoMockToolBtn("flame", t("tools.problemShort")), t("info.problemTitle"), t("info.problemBody"))}
     ${infoFeatureRow(infoMockToolBtn("pen", t("tools.spellingShort")), t("info.spellingTitle"), t("info.spellingBody"))}
@@ -9022,6 +9030,7 @@ function updateAppActionButtons() {
   }
   const privacyBtn = document.getElementById("privacyPolicyBtn");
   if (privacyBtn) privacyBtn.textContent = t("premium.privacy");
+  updateErrorReportLabels();
 }
 
 function rateApp() {
@@ -9040,6 +9049,272 @@ async function shareApp() {
   } catch (error) {
     // Lietotājs aizvēra dalīšanās logu — nekas nav jādara.
   }
+}
+
+// ---------- Kļūdu ziņošana pa e-pastu (punktu sistēma, 1. posms) ----------
+// Lietotne pati neko nesūta un nekrāj: tā tikai atver e-pasta programmu ar sagatavotu vēstuli.
+
+const ERROR_REPORT_EMAIL = "sbcognitio.app@gmail.com";
+const ERROR_REPORT_TEXT_MAX = 80;
+
+function reportShortText(text) {
+  const clean = String(text || "").replace(/\s+/g, " ").trim();
+  return clean.length > ERROR_REPORT_TEXT_MAX ? `${clean.slice(0, ERROR_REPORT_TEXT_MAX - 1)}…` : clean;
+}
+
+function reportCardIndex(card) {
+  const list = allCardsForGroup(card.level);
+  let index = list.indexOf(card);
+  if (index < 0) index = list.findIndex((entry) => entry.de === card.de && entry.lv === card.lv);
+  return index;
+}
+
+function reportContextForCard(card) {
+  const isSentence = card.level === "Sätze" || card.type === "sentence";
+  const hasStudy = Boolean(card.study && cardHasRenderableStudy(card.study));
+  const label = isSentence ? t("report.placeSentence") : (hasStudy ? t("report.placeStudy") : t("report.placeWord"));
+  const german = formatGermanEntry(card);
+  const parts = [label];
+  if (!isSentence) parts.push(groupDisplayLabel(card.level));
+  parts.push(`${reportShortText(german)} — ${reportShortText(card.lv)}`);
+  const index = reportCardIndex(card);
+  let id = `${card.level}#${index + 1}:${card.de}`;
+  if (card.study?.id) id += ` · study:${card.study.id}`;
+  return {
+    place: parts.join(" · "),
+    subject: isSentence ? reportShortText(german) : `${card.level} · ${reportShortText(german)}`,
+    id
+  };
+}
+
+function reportContextForVerb(verb) {
+  const forms = verbForms(verb);
+  const index = getVerbEntries().indexOf(verb);
+  return {
+    place: `${t("report.placeVerb")} · ${forms.infinitiv} — ${reportShortText(forms.infinitivLv)}`,
+    subject: forms.infinitiv,
+    id: `verb#${index + 1}:${forms.infinitiv}`
+  };
+}
+
+function reportContextForScreen() {
+  const title = elements.detailScreenTitle?.textContent?.trim() || localizedAppTitle();
+  const key = state.navScreen === "detail" ? (state.verbMode ? "verbs" : state.group) : "home";
+  return {
+    place: `${t("report.placeScreen")} · ${title}`,
+    subject: t("report.placeScreen"),
+    id: `screen:${key}`
+  };
+}
+
+function reportContextForDetailCard() {
+  if (state.verbMode) {
+    const verb = currentVerb();
+    return verb ? reportContextForVerb(verb) : reportContextForScreen();
+  }
+  const card = currentCard();
+  return card ? reportContextForCard(card) : reportContextForScreen();
+}
+
+function visibleKurssPanel() {
+  const body = elements.kurssPanel?.querySelector(".kurss-body");
+  if (!body) return null;
+  return Array.from(body.children).find((child) => child.id && !child.hidden && child.id !== "kurssTip") || null;
+}
+
+function reportContextForKurss() {
+  const title = elements.kurssTitle?.textContent?.trim() || t("kurss.title");
+  const subtitle = elements.kurssSubtitle?.textContent?.trim() || "";
+  const panel = visibleKurssPanel();
+  const parts = [t("report.placeCourse"), title];
+  if (subtitle) parts.push(reportShortText(subtitle));
+  let id = `kurss:${panel?.id || "menu"}`;
+  const accordions = panel ? Array.from(panel.querySelectorAll(".lesson1-accordion")) : [];
+  const openAccordion = accordions.find((accordion) => accordion.open);
+  if (openAccordion) {
+    const summarySpans = Array.from(openAccordion.querySelectorAll("summary > span:not(.lesson1-chevron)"));
+    const sectionTitle = (summarySpans.length
+      ? summarySpans.map((span) => span.textContent.trim()).join(" ")
+      : openAccordion.querySelector("summary")?.textContent || "").replace(/⌄/g, "").trim();
+    if (sectionTitle) parts.push(reportShortText(sectionTitle));
+    id += `#s${accordions.indexOf(openAccordion) + 1}`;
+    const card = openAccordion.querySelector("[data-card-index], [data-deck-index], [data-training-index]");
+    if (card && card.textContent.trim()) {
+      const cardIndex = Number(card.dataset.cardIndex ?? card.dataset.deckIndex ?? card.dataset.trainingIndex ?? 0);
+      id += `#c${cardIndex + 1}`;
+      const cardText = card.querySelector(".lesson1-training-text")?.textContent || "";
+      if (cardText.trim()) parts.push(reportShortText(cardText));
+    }
+  }
+  return { place: parts.join(" · "), subject: `${t("report.placeCourse")} · ${title}`, id };
+}
+
+function withTimeout(promise, ms, fallback) {
+  return Promise.race([
+    Promise.resolve(promise).catch(() => fallback),
+    new Promise((resolve) => setTimeout(() => resolve(fallback), ms))
+  ]);
+}
+
+async function reportAppVersion() {
+  const platform = capacitorPlatform();
+  const appPlugin = window.Capacitor?.Plugins?.App;
+  let version = "";
+  if (platform !== "web" && appPlugin && typeof appPlugin.getInfo === "function") {
+    const info = await withTimeout(appPlugin.getInfo(), 1500, null);
+    if (info?.version) version = info.build ? `${info.version} (${info.build})` : info.version;
+  }
+  return version ? `${version} · ${platform}` : platform;
+}
+
+async function reportSubscriptionNumber() {
+  const premium = window.AppPremium;
+  if (!premium || typeof premium.subscriptionNumber !== "function") return null;
+  return withTimeout(premium.subscriptionNumber(), 2500, null);
+}
+
+async function buildErrorReport(context) {
+  const [subscription, version] = await Promise.all([reportSubscriptionNumber(), reportAppVersion()]);
+  const subject = t("report.subject", { place: context.subject });
+  const body = [
+    t("report.whatWrong"),
+    "",
+    "",
+    t("report.howCorrect"),
+    "",
+    "",
+    `——— ${t("report.keepLines")} ———`,
+    `${t("report.language")}: ${nativeLangCode()} → ${targetLangCode()}`,
+    `${t("report.place")}: ${context.place}`,
+    `ID: ${context.id}`,
+    `${t("report.subscription")}: ${subscription || t("report.none")}`,
+    `${t("report.version")}: ${version}`
+  ].join("\n");
+  return { subject, body };
+}
+
+function errorReportMailtoUrl(report) {
+  return `mailto:${ERROR_REPORT_EMAIL}?subject=${encodeURIComponent(report.subject)}&body=${encodeURIComponent(report.body)}`;
+}
+
+async function copyTextToClipboard(text) {
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch (error) {
+    // turpina ar rezerves veidu
+  }
+  try {
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.cssText = "position:fixed;left:-9999px;top:0;opacity:0;";
+    document.body.appendChild(area);
+    area.select();
+    const ok = document.execCommand("copy");
+    area.remove();
+    return ok;
+  } catch (error) {
+    return false;
+  }
+}
+
+function closeErrorReportFallback() {
+  const popup = document.getElementById("errorReportFallback");
+  if (popup) popup.remove();
+}
+
+function openErrorReportFallback(report) {
+  closeErrorReportFallback();
+  const fullText = `${ERROR_REPORT_EMAIL}\n${report.subject}\n\n${report.body}`;
+  const popup = document.createElement("div");
+  popup.className = "modal-overlay error-report-fallback";
+  popup.id = "errorReportFallback";
+  popup.setAttribute("role", "dialog");
+  popup.setAttribute("aria-modal", "true");
+  popup.setAttribute("aria-label", t("report.flag"));
+  popup.innerHTML = `
+    <div class="modal-backdrop" aria-hidden="true"></div>
+    <div class="modal-content error-report-fallback-content">
+      <header class="modal-header">
+        <h2>🚩 ${escapeHtml(t("report.flag"))}</h2>
+        <button type="button" class="modal-close" aria-label="${escapeHtml(t("buttons.close"))}">×</button>
+      </header>
+      <div class="error-report-fallback-body">
+        <p class="error-report-fallback-text">${escapeHtml(t("report.fallbackBody", { email: ERROR_REPORT_EMAIL }))}</p>
+        <textarea class="error-report-fallback-area" readonly rows="8"></textarea>
+        <div class="error-report-fallback-actions">
+          <button type="button" class="primary error-report-copy">${escapeHtml(t("report.copy"))}</button>
+        </div>
+      </div>
+    </div>
+  `;
+  popup.querySelector("textarea").value = fullText;
+  document.body.appendChild(popup);
+  popup.style.display = "block";
+  popup.querySelector(".modal-backdrop").addEventListener("click", closeErrorReportFallback);
+  popup.querySelector(".modal-close").addEventListener("click", closeErrorReportFallback);
+  const copyBtn = popup.querySelector(".error-report-copy");
+  copyBtn.addEventListener("click", async () => {
+    const ok = await copyTextToClipboard(fullText);
+    if (ok) copyBtn.textContent = t("report.copied");
+  });
+}
+
+let errorReportBusy = false;
+
+async function openErrorReport(context) {
+  if (errorReportBusy || !context) return;
+  errorReportBusy = true;
+  try {
+    const report = await buildErrorReport(context);
+    let leftApp = false;
+    const onHidden = () => {
+      if (document.visibilityState === "hidden") leftApp = true;
+    };
+    document.addEventListener("visibilitychange", onHidden);
+    window.addEventListener("blur", onHidden);
+    try {
+      window.location.href = errorReportMailtoUrl(report);
+    } catch (error) {
+      // e-pasta programma nav pieejama
+    }
+    setTimeout(() => {
+      document.removeEventListener("visibilitychange", onHidden);
+      window.removeEventListener("blur", onHidden);
+      if (!leftApp && document.visibilityState === "visible") openErrorReportFallback(report);
+    }, 1500);
+  } finally {
+    errorReportBusy = false;
+  }
+}
+
+function updateErrorReportLabels() {
+  const label = t("report.flag");
+  ["cardReportBtn", "kurssReportBtn"].forEach((id) => {
+    const button = document.getElementById(id);
+    if (!button) return;
+    button.setAttribute("aria-label", label);
+    button.setAttribute("title", label);
+  });
+  const settingsBtn = document.getElementById("reportErrorBtn");
+  if (settingsBtn) settingsBtn.textContent = `🚩 ${label}`;
+}
+
+function bindErrorReportButtons() {
+  document.getElementById("cardReportBtn")?.addEventListener("click", (event) => {
+    event.stopPropagation();
+    openErrorReport(reportContextForDetailCard());
+  });
+  document.getElementById("kurssReportBtn")?.addEventListener("click", (event) => {
+    event.stopPropagation();
+    openErrorReport(reportContextForKurss());
+  });
+  document.getElementById("reportErrorBtn")?.addEventListener("click", () => {
+    openErrorReport(reportContextForScreen());
+  });
 }
 
 // ---------- Android atpakaļ poga ----------
@@ -9069,6 +9344,10 @@ function isShown(element) {
 }
 
 function closeTopOverlayForBack() {
+  if (document.getElementById("errorReportFallback")) {
+    closeErrorReportFallback();
+    return true;
+  }
   const paywallClose = document.querySelector(".premium-overlay .premium-close");
   if (paywallClose) {
     paywallClose.click();
@@ -9401,6 +9680,7 @@ elements.extraOptionsBtn.addEventListener("click", () => {
 document.getElementById("rateAppBtn")?.addEventListener("click", rateApp);
 document.getElementById("shareAppBtn")?.addEventListener("click", shareApp);
 document.getElementById("privacyPolicyBtn")?.addEventListener("click", () => openExternalUrl(APP_PRIVACY_URL));
+bindErrorReportButtons();
 registerHardwareBackButton();
 const appLanguageSettingsBtn = document.getElementById("appLanguageSettingsBtn");
 if (appLanguageSettingsBtn) {

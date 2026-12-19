@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Answers",
     "answersBody": "<strong>I know it</strong> — you know the answer. <strong>I don't know</strong> — helps you remember and adds the word to problem words. <strong>Next</strong> — skips without rating.",
     "extraTitle": "More options",
-    "extraBody": "Open <strong>More options</strong> to see the weekly and monthly review, known words and to restore hidden words."
+    "extraBody": "Open <strong>More options</strong> to see the weekly and monthly review, known words and to restore hidden words.",
+    "pointsTitle": "Collect points and get Premium for free",
+    "pointsBody": "<strong>Found an error?</strong> Tap the flag 🚩 next to a card, table or lesson and tell us what is wrong and what it should be. We check every report. For each confirmed error, you will receive <strong>1 point</strong>. The point goes to the first person to report the error. If several users report the same error, they may all receive a point. No point is awarded for a stylistic preference if both versions are correct.",
+    "pointsRewardsTitle": "What you can get for your points:",
+    "pointsReward1": "<strong>3 points</strong>: 1 month of free Premium",
+    "pointsReward2": "<strong>10 points</strong>: 6 months of free Premium",
+    "pointsReward3": "<strong>25 points</strong>: 1 year of free Premium",
+    "pointsReward4": "<strong>Every additional 25 points</strong>: another 1 year of free Premium",
+    "pointsThanks": "With their consent, we will acknowledge our most active contributors in the ‘Thanks to our language helpers’ section."
   },
   "extra": {
     "wordManagement": "Word management",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activate",
     "codeSuccess": "Code accepted! Premium is now active.",
     "codeInvalid": "This code is not valid."
+  },
+  "report": {
+    "flag": "Report an error",
+    "subject": "X - Orbiglot: error · {place}",
+    "whatWrong": "What is wrong:",
+    "howCorrect": "What would be correct:",
+    "keepLines": "Please do not delete the lines below",
+    "language": "Language",
+    "place": "Location",
+    "subscription": "Subscription",
+    "none": "none",
+    "version": "Version",
+    "placeWord": "Word card",
+    "placeStudy": "Explanation card",
+    "placeSentence": "Sentence",
+    "placeVerb": "Verb",
+    "placeCourse": "Course",
+    "placeScreen": "Screen",
+    "fallbackBody": "If your email app did not open, copy the report and send it to {email}.",
+    "copy": "Copy report",
+    "copied": "Copied ✓"
   }
 };

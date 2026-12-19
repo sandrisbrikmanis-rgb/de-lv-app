@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Antwoorden",
     "answersBody": "<strong>Ik weet het</strong> — je kent het antwoord. <strong>Ik weet het niet</strong> — helpt onthouden en zet het woord bij de probleemwoorden. <strong>Volgende</strong> — slaat over zonder beoordeling.",
     "extraTitle": "Meer opties",
-    "extraBody": "Open <strong>Meer opties</strong> om het week- en maandoverzicht en de bekende woorden te zien en verborgen woorden terug te zetten."
+    "extraBody": "Open <strong>Meer opties</strong> om het week- en maandoverzicht en de bekende woorden te zien en verborgen woorden terug te zetten.",
+    "pointsTitle": "Verzamel punten en krijg gratis Premium",
+    "pointsBody": "<strong>Een fout gevonden?</strong> Tik op het vlaggetje 🚩 bij de kaart, tabel of les en schrijf wat er fout is en hoe het wel moet. We controleren elke melding. Voor elke bevestigde fout krijg je <strong>1 punt</strong>. Het punt gaat naar degene die de fout als eerste meldt. Als meerdere gebruikers dezelfde fout melden, kunnen ze allemaal een punt krijgen. Voor een stijlkeuze wordt geen punt toegekend als beide varianten correct zijn.",
+    "pointsRewardsTitle": "Wat je voor je punten kunt krijgen:",
+    "pointsReward1": "<strong>3 punten</strong>: 1 maand gratis Premium",
+    "pointsReward2": "<strong>10 punten</strong>: 6 maanden gratis Premium",
+    "pointsReward3": "<strong>25 punten</strong>: 1 jaar gratis Premium",
+    "pointsReward4": "<strong>Elke 25 extra punten</strong>: nog 1 jaar gratis Premium",
+    "pointsThanks": "Met hun toestemming vermelden we de actiefste helpers in de rubriek ‘Dank aan onze taalhelpers’."
   },
   "extra": {
     "wordManagement": "Woordbeheer",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activeren",
     "codeSuccess": "Code geaccepteerd! Premium is geactiveerd.",
     "codeInvalid": "Deze code is niet geldig."
+  },
+  "report": {
+    "flag": "Fout melden",
+    "subject": "X - Orbiglot: fout · {place}",
+    "whatWrong": "Wat is er fout:",
+    "howCorrect": "Wat zou juist zijn:",
+    "keepLines": "Verwijder de regels hieronder niet",
+    "language": "Taal",
+    "place": "Plaats",
+    "subscription": "Abonnement",
+    "none": "geen",
+    "version": "Versie",
+    "placeWord": "Woordkaart",
+    "placeStudy": "Uitlegkaart",
+    "placeSentence": "Zin",
+    "placeVerb": "Werkwoord",
+    "placeCourse": "Cursus",
+    "placeScreen": "Scherm",
+    "fallbackBody": "Is je e-mailapp niet geopend? Kopieer de melding en stuur die naar {email}.",
+    "copy": "Melding kopiëren",
+    "copied": "Gekopieerd ✓"
   }
 };

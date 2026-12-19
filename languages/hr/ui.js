@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Odgovori",
     "answersBody": "<strong>Znam</strong> — znate odgovor. <strong>Ne znam</strong> — pomaže zapamtiti i dodaje riječ među problematične. <strong>Dalje</strong> — preskače bez ocjene.",
     "extraTitle": "Dodatne mogućnosti",
-    "extraBody": "Otvorite <strong>Dodatne mogućnosti</strong> da biste vidjeli tjedni i mjesečni pregled, poznate riječi i vratili skrivene riječi."
+    "extraBody": "Otvorite <strong>Dodatne mogućnosti</strong> da biste vidjeli tjedni i mjesečni pregled, poznate riječi i vratili skrivene riječi.",
+    "pointsTitle": "Skupljajte bodove i ostvarite besplatan pristup Premiumu",
+    "pointsBody": "<strong>Uočili ste pogrešku?</strong> Dodirnite zastavicu 🚩 uz karticu, tablicu ili lekciju i napišite što je pogrešno i kako bi trebalo biti. Provjeravamo svaku prijavu. Za svaku potvrđenu pogrešku dobit ćete <strong>1 bod</strong>. Bod dobiva onaj tko prvi prijavi pogrešku. Ako istu pogrešku prijavi više korisnika, svi mogu dobiti bod. Za odabir stilske varijante ne dodjeljuje se bod ako su obje varijante ispravne.",
+    "pointsRewardsTitle": "Što možete dobiti za bodove:",
+    "pointsReward1": "<strong>3 boda</strong>: 1 mjesec besplatnog Premiuma",
+    "pointsReward2": "<strong>10 bodova</strong>: 6 mjeseci besplatnog Premiuma",
+    "pointsReward3": "<strong>25 bodova</strong>: 1 godina besplatnog Premiuma",
+    "pointsReward4": "<strong>Svakih sljedećih 25 bodova</strong>: još 1 godina besplatnog Premiuma",
+    "pointsThanks": "Najaktivnije pomagače uz njihov pristanak spomenut ćemo u odjeljku „Hvala jezičnim pomagačima”."
   },
   "extra": {
     "wordManagement": "Upravljanje riječima",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiviraj",
     "codeSuccess": "Kod je prihvaćen! Premium je aktiviran.",
     "codeInvalid": "Ovaj kod nije valjan."
+  },
+  "report": {
+    "flag": "Prijavi pogrešku",
+    "subject": "X - Orbiglot: pogreška · {place}",
+    "whatWrong": "Što je pogrešno:",
+    "howCorrect": "Kako bi bilo ispravno:",
+    "keepLines": "Molimo, ne brišite retke ispod",
+    "language": "Jezik",
+    "place": "Mjesto",
+    "subscription": "Pretplata",
+    "none": "nema",
+    "version": "Verzija",
+    "placeWord": "Kartica riječi",
+    "placeStudy": "Kartica s objašnjenjem",
+    "placeSentence": "Rečenica",
+    "placeVerb": "Glagol",
+    "placeCourse": "Tečaj",
+    "placeScreen": "Zaslon",
+    "fallbackBody": "Ako se aplikacija za e-poštu nije otvorila, kopirajte prijavu i pošaljite je na {email}.",
+    "copy": "Kopiraj prijavu",
+    "copied": "Kopirano ✓"
   }
 };

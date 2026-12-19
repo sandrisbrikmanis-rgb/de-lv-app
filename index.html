@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>X Orbiglot</title>
-  <link rel="stylesheet" href="./style.css?v=113">
+  <link rel="stylesheet" href="./style.css?v=114">
   <link rel="stylesheet" href="./mobile-home.css?v=98">
   <link rel="stylesheet" href="./languages/launch.css?v=6">
   <link rel="stylesheet" href="./splash-anim.css?v=1">
@@ -104,6 +104,7 @@
       </div>
 
       <article class="card">
+        <button type="button" class="card-report-btn" id="cardReportBtn" aria-label="Ziņot par kļūdu" title="Ziņot par kļūdu"><span aria-hidden="true">🚩</span></button>
         <div class="card-inner">
           <div class="badge" id="cardLevel">A1</div>
           <div class="flashcard-word-row" id="flashcardWordRow">
@@ -188,6 +189,7 @@
               <button id="rateAppBtn" type="button" hidden>Novērtēt lietotni</button>
               <button id="shareAppBtn" type="button" hidden>Ieteikt draugam</button>
               <button id="privacyPolicyBtn" type="button">Privātuma politika</button>
+              <button id="reportErrorBtn" type="button">🚩 Ziņot par kļūdu</button>
             </div>
             <div class="desktop-side-group desktop-side-group-words">
               <div class="desktop-side-title" id="extraOptionsWordsTitle">Vārdu pārvaldība</div>
@@ -222,7 +224,10 @@
               <h2 id="kurssTitle">Kurss</h2>
               <p id="kurssSubtitle">Vācu valodas pamati soli pa solim</p>
             </div>
-            <button class="kurss-close" id="kurssCloseBtn" type="button" aria-label="Aizvērt kursu">×</button>
+            <div class="kurss-header-actions">
+              <button class="kurss-report" id="kurssReportBtn" type="button" aria-label="Ziņot par kļūdu" title="Ziņot par kļūdu"><span aria-hidden="true">🚩</span></button>
+              <button class="kurss-close" id="kurssCloseBtn" type="button" aria-label="Aizvērt kursu">×</button>
+            </div>
           </div>
           <div class="kurss-body">
           <div class="kurss-list" id="kurssList">
@@ -329,8 +334,8 @@
   <script src="./groups.js"></script>
   <script src="./confetti.browser.js"></script>
   <script src="./audio-index.js"></script>
-  <script src="./premium.js?v=3"></script>
-  <script src="./ui.js?v=128"></script>
+  <script src="./premium.js?v=4"></script>
+  <script src="./ui.js?v=129"></script>
   <script src="./wordRain.js"></script>
   <script src="./languages/launch-config.js?v=125"></script>
   <script src="./languages/launch.js?v=127"></script>

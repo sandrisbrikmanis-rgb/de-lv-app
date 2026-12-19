@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Përgjigjet",
     "answersBody": "<strong>E di</strong> — e di përgjigjen. <strong>Nuk e di</strong> — të ndihmon të kujtosh dhe e shton fjalën te problematiket. <strong>Tjetra</strong> — kalon pa vlerësim.",
     "extraTitle": "Opsione të tjera",
-    "extraBody": "Hap <strong>Opsione të tjera</strong> për të parë përmbledhjen javore dhe mujore, fjalët e njohura dhe për të rikthyer fjalët e fshehura."
+    "extraBody": "Hap <strong>Opsione të tjera</strong> për të parë përmbledhjen javore dhe mujore, fjalët e njohura dhe për të rikthyer fjalët e fshehura.",
+    "pointsTitle": "Mblidh pikë dhe merr Premium falas",
+    "pointsBody": "<strong>Gjete një gabim?</strong> Prek flamurin 🚩 pranë kartës, tabelës ose mësimit dhe shkruaj çfarë është gabim dhe si duhet të jetë. Kontrollojmë çdo raportim. Për çdo gabim të konfirmuar do të marrësh <strong>1 pikë</strong>. Pikën e merr personi që e raporton gabimin para të tjerëve. Nëse disa përdorues raportojnë të njëjtin gabim, të gjithë mund të marrin nga një pikë. Nuk jepet pikë për zgjedhje stilistike nëse të dyja variantet janë të sakta.",
+    "pointsRewardsTitle": "Çfarë mund të marrësh me pikët:",
+    "pointsReward1": "<strong>3 pikë</strong>: 1 muaj Premium falas",
+    "pointsReward2": "<strong>10 pikë</strong>: 6 muaj Premium falas",
+    "pointsReward3": "<strong>25 pikë</strong>: 1 vit Premium falas",
+    "pointsReward4": "<strong>Çdo 25 pikë shtesë</strong>: edhe 1 vit Premium falas",
+    "pointsThanks": "Me pëlqimin e tyre, do të përmendim kontribuesit më aktivë në seksionin “Faleminderit ndihmësve gjuhësorë”."
   },
   "extra": {
     "wordManagement": "Menaxhimi i fjalëve",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivizo",
     "codeSuccess": "Kodi u pranua! Premium është aktivizuar.",
     "codeInvalid": "Ky kod nuk është i vlefshëm."
+  },
+  "report": {
+    "flag": "Raporto një gabim",
+    "subject": "X - Orbiglot: gabim · {place}",
+    "whatWrong": "Çfarë është gabim:",
+    "howCorrect": "Si do të ishte saktë:",
+    "keepLines": "Të lutem, mos i fshi rreshtat më poshtë",
+    "language": "Gjuha",
+    "place": "Vendi",
+    "subscription": "Abonimi",
+    "none": "asnjë",
+    "version": "Versioni",
+    "placeWord": "Kartë fjale",
+    "placeStudy": "Kartë shpjeguese",
+    "placeSentence": "Fjali",
+    "placeVerb": "Folje",
+    "placeCourse": "Kursi",
+    "placeScreen": "Ekrani",
+    "fallbackBody": "Nëse aplikacioni i postës elektronike nuk u hap, kopjo raportin dhe dërgoje te {email}.",
+    "copy": "Kopjo raportin",
+    "copied": "U kopjua ✓"
   }
 };

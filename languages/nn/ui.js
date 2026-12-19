@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Svar",
     "answersBody": "<strong>Eg kan det</strong> — du kan svaret. <strong>Eg kan det ikkje</strong> — hjelper deg å hugse og legg ordet til problemorda. <strong>Neste</strong> — hoppar over utan vurdering.",
     "extraTitle": "Fleire val",
-    "extraBody": "Opna <strong>Fleire val</strong> for å sjå veke- og månadsoversikta, kjende ord og hente fram skjulte ord."
+    "extraBody": "Opna <strong>Fleire val</strong> for å sjå veke- og månadsoversikta, kjende ord og hente fram skjulte ord.",
+    "pointsTitle": "Samle poeng og få Premium gratis",
+    "pointsBody": "<strong>Har du funne ein feil?</strong> Trykk på flagget 🚩 ved kortet, tabellen eller leksjonen og skriv kva som er feil, og korleis det skal vere. Vi går gjennom kvar rapport. For kvar stadfesta feil får du <strong>1 poeng</strong>. Poenget går til den som først melder frå om feilen. Dersom fleire brukarar melder frå om den same feilen, kan alle få eit poeng. Det blir ikkje gitt poeng for stilval dersom begge variantane er rette.",
+    "pointsRewardsTitle": "Dette kan du få for poenga dine:",
+    "pointsReward1": "<strong>3 poeng</strong>: 1 månad med gratis Premium",
+    "pointsReward2": "<strong>10 poeng</strong>: 6 månader med gratis Premium",
+    "pointsReward3": "<strong>25 poeng</strong>: 1 år med gratis Premium",
+    "pointsReward4": "<strong>Kvar gong du samlar 25 poeng til</strong>: 1 år til med gratis Premium",
+    "pointsThanks": "Med deira samtykke vil vi nemne dei mest aktive hjelparane i delen «Takk til språkhjelparane våre»."
   },
   "extra": {
     "wordManagement": "Ordadministrasjon",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiver",
     "codeSuccess": "Koden er godteken! Premium er aktivert.",
     "codeInvalid": "Denne koden er ikkje gyldig."
+  },
+  "report": {
+    "flag": "Rapporter feil",
+    "subject": "X - Orbiglot: feil · {place}",
+    "whatWrong": "Kva er feil:",
+    "howCorrect": "Kva som hadde vore rett:",
+    "keepLines": "Ikkje slett linjene nedanfor",
+    "language": "Språk",
+    "place": "Stad",
+    "subscription": "Abonnement",
+    "none": "inga",
+    "version": "Versjon",
+    "placeWord": "Ordkort",
+    "placeStudy": "Forklaringskort",
+    "placeSentence": "Setning",
+    "placeVerb": "Verb",
+    "placeCourse": "Kurs",
+    "placeScreen": "Skjerm",
+    "fallbackBody": "Viss e-postappen ikkje opna seg, kopier rapporten og send han til {email}.",
+    "copy": "Kopier rapporten",
+    "copied": "Kopiert ✓"
   }
 };
