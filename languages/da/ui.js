@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Svar",
     "answersBody": "<strong>Jeg ved det</strong> — du kender svaret. <strong>Jeg ved det ikke</strong> — hjælper dig med at huske og føjer ordet til problemordene. <strong>Videre</strong> — springer over uden vurdering.",
     "extraTitle": "Flere indstillinger",
-    "extraBody": "Åbn <strong>Flere indstillinger</strong> for at se ugens og månedens oversigt, kendte ord og hente skjulte ord tilbage."
+    "extraBody": "Åbn <strong>Flere indstillinger</strong> for at se ugens og månedens oversigt, kendte ord og hente skjulte ord tilbage.",
+    "pointsTitle": "Saml point og få Premium gratis",
+    "pointsBody": "<strong>Har du fundet en fejl?</strong> Tryk på flaget 🚩 ved kortet, tabellen eller lektionen, og skriv, hvad der er forkert, og hvad der ville være korrekt. Vi tjekker hver rapport. For hver bekræftet fejl får du <strong>1 point</strong>. Pointet går til den, der først rapporterer fejlen. Hvis flere brugere rapporterer den samme fejl, kan alle få et point. Der gives ikke point for stilvalg, hvis begge varianter er korrekte.",
+    "pointsRewardsTitle": "Det kan du få for dine point:",
+    "pointsReward1": "<strong>3 point</strong>: 1 måneds Premium gratis",
+    "pointsReward2": "<strong>10 point</strong>: 6 måneders Premium gratis",
+    "pointsReward3": "<strong>25 point</strong>: 1 års Premium gratis",
+    "pointsReward4": "<strong>Hver yderligere 25 point</strong>: endnu 1 års Premium gratis",
+    "pointsThanks": "Med deres samtykke nævner vi de flittigste hjælpere i afsnittet »Tak til vores sproghjælpere«."
   },
   "extra": {
     "wordManagement": "Ordadministration",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivér",
     "codeSuccess": "Koden er godkendt! Premium er aktiveret.",
     "codeInvalid": "Denne kode er ikke gyldig."
+  },
+  "report": {
+    "flag": "Rapportér fejl",
+    "subject": "X - Orbiglot: fejl · {place}",
+    "whatWrong": "Hvad er forkert:",
+    "howCorrect": "Hvad ville være korrekt:",
+    "keepLines": "Slet venligst ikke linjerne nedenfor",
+    "language": "Sprog",
+    "place": "Sted",
+    "subscription": "Abonnement",
+    "none": "intet",
+    "version": "Version",
+    "placeWord": "Ordkort",
+    "placeStudy": "Forklaringskort",
+    "placeSentence": "Sætning",
+    "placeVerb": "Verbum",
+    "placeCourse": "Kursus",
+    "placeScreen": "Skærm",
+    "fallbackBody": "Hvis e-mailappen ikke åbnede, så kopiér rapporten og send den til {email}.",
+    "copy": "Kopiér rapporten",
+    "copied": "Kopieret ✓"
   }
 };

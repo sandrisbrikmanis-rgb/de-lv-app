@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Odpovědi",
     "answersBody": "<strong>Vím správně</strong> — znáte odpověď. <strong>Nevím</strong> — pomůže zapamatovat si a přidá slovo mezi problémová. <strong>Dále</strong> — přeskočí bez hodnocení.",
     "extraTitle": "Další možnosti",
-    "extraBody": "Otevřete <strong>Další možnosti</strong> a uvidíte týdenní a měsíční přehled, známá slova a můžete vrátit skrytá slova."
+    "extraBody": "Otevřete <strong>Další možnosti</strong> a uvidíte týdenní a měsíční přehled, známá slova a můžete vrátit skrytá slova.",
+    "pointsTitle": "Sbírejte body a získejte Premium zdarma",
+    "pointsBody": "<strong>Našli jste chybu?</strong> Klepněte na vlaječku 🚩 u karty, tabulky nebo lekce a napište, co je špatně a jak by to bylo správně. Každé hlášení kontrolujeme. Za každou potvrzenou chybu získáte <strong>1 bod</strong>. Bod získá ten, kdo chybu nahlásí jako první. Pokud stejnou chybu nahlásí více uživatelů, bod mohou získat všichni. Za stylistickou volbu se bod neuděluje, pokud jsou obě varianty správné.",
+    "pointsRewardsTitle": "Co můžete za body získat:",
+    "pointsReward1": "<strong>3 body</strong>: 1 měsíc Premium zdarma",
+    "pointsReward2": "<strong>10 bodů</strong>: 6 měsíců Premium zdarma",
+    "pointsReward3": "<strong>25 bodů</strong>: 1 rok Premium zdarma",
+    "pointsReward4": "<strong>Každých dalších 25 bodů</strong>: další rok Premium zdarma",
+    "pointsThanks": "Nejaktivnější pomocníky s jejich souhlasem uvedeme v sekci „Děkujeme jazykovým pomocníkům“."
   },
   "extra": {
     "wordManagement": "Správa slov",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivovat",
     "codeSuccess": "Kód byl přijat! Premium je aktivní.",
     "codeInvalid": "Tento kód není platný."
+  },
+  "report": {
+    "flag": "Nahlásit chybu",
+    "subject": "X - Orbiglot: chyba · {place}",
+    "whatWrong": "Co je špatně:",
+    "howCorrect": "Jak by to bylo správně:",
+    "keepLines": "Prosíme, nemažte řádky níže",
+    "language": "Jazyk",
+    "place": "Místo",
+    "subscription": "Předplatné",
+    "none": "není",
+    "version": "Verze",
+    "placeWord": "Karta slova",
+    "placeStudy": "Vysvětlující karta",
+    "placeSentence": "Věta",
+    "placeVerb": "Sloveso",
+    "placeCourse": "Kurz",
+    "placeScreen": "Obrazovka",
+    "fallbackBody": "Pokud se e-mailová aplikace neotevřela, zkopírujte hlášení a pošlete ho na {email}.",
+    "copy": "Kopírovat hlášení",
+    "copied": "Zkopírováno ✓"
   }
 };

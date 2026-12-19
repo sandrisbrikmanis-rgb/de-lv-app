@@ -9623,3 +9623,118 @@ html.debug-mobile-menu-layers .menu-button-container button {
     padding-bottom: max(8px, env(safe-area-inset-bottom, 0px));
   }
 }
+
+/* Kļūdu ziņošana — karodziņš 🚩 kartītes kreisajā augšējā stūrī, kursa galvenē un iestatījumos */
+.card > .card-report-btn {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(148, 163, 184, 0.08);
+  box-shadow: none;
+  font-size: 16px;
+  line-height: 1;
+  opacity: 0.75;
+  cursor: pointer;
+  transition: opacity 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.card > .card-report-btn:hover,
+.card > .card-report-btn:focus-visible {
+  opacity: 1;
+  border-color: rgba(239, 68, 68, 0.6);
+  outline: none;
+}
+
+.card > .card-report-btn:active {
+  transform: scale(0.9);
+}
+
+@media (min-width: 769px) {
+  .group-detail-screen .card > .card-report-btn {
+    top: 12px;
+    left: 12px;
+    z-index: 6;
+  }
+}
+
+@media (max-width: 768px) {
+  .card > .card-report-btn {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+.kurss-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.kurss-report {
+  min-width: 42px;
+  min-height: 42px;
+  padding: 6px;
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+  font-size: 1.05rem;
+  line-height: 1;
+  opacity: 0.8;
+}
+
+.kurss-report:hover,
+.kurss-report:focus-visible {
+  opacity: 1;
+}
+
+.info-mock-btn--report {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.modal-overlay.error-report-fallback {
+  z-index: 2147482000;
+}
+
+.error-report-fallback-content {
+  max-width: 520px;
+}
+
+.error-report-fallback-body {
+  padding: 16px 20px 20px;
+}
+
+.error-report-fallback-text {
+  margin: 0 0 12px;
+  line-height: 1.45;
+}
+
+.error-report-fallback-area {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 12px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #263544;
+  background: #0c1520;
+  color: #eef3f8;
+  font: inherit;
+  font-size: 0.85rem;
+  resize: vertical;
+}
+
+.error-report-fallback-actions {
+  display: flex;
+  justify-content: flex-end;
+}

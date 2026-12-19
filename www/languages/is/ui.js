@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Svör",
     "answersBody": "<strong>Ég kann þetta</strong> — þú kannt svarið. <strong>Ég kann þetta ekki</strong> — hjálpar þér að muna og bætir orðinu við erfiðu orðin. <strong>Áfram</strong> — sleppir án mats.",
     "extraTitle": "Fleiri valkostir",
-    "extraBody": "Opnaðu <strong>Fleiri valkostir</strong> til að sjá viku- og mánaðaryfirlit, þekkt orð og sækja falin orð aftur."
+    "extraBody": "Opnaðu <strong>Fleiri valkostir</strong> til að sjá viku- og mánaðaryfirlit, þekkt orð og sækja falin orð aftur.",
+    "pointsTitle": "Safnaðu stigum og fáðu Premium ókeypis",
+    "pointsBody": "<strong>Fannstu villu?</strong> Ýttu á fánann 🚩 við spjaldið, töfluna eða kennslustundina og skrifaðu hvað er rangt og hvað væri rétt. Við förum yfir hverja tilkynningu. Fyrir hverja staðfesta villu færðu <strong>1 stig</strong>. Stigið fær sá sem tilkynnir villuna fyrstur. Ef fleiri notendur tilkynna sömu villu geta allir fengið stig. Ekkert stig er gefið fyrir stílval ef báðir kostir eru réttir.",
+    "pointsRewardsTitle": "Þetta geturðu fengið fyrir stigin:",
+    "pointsReward1": "<strong>3 stig</strong>: Premium ókeypis í 1 mánuð",
+    "pointsReward2": "<strong>10 stig</strong>: Premium ókeypis í 6 mánuði",
+    "pointsReward3": "<strong>25 stig</strong>: Premium ókeypis í 1 ár",
+    "pointsReward4": "<strong>Hver 25 stig til viðbótar</strong>: Premium ókeypis í 1 ár til viðbótar",
+    "pointsThanks": "Með samþykki þeirra nefnum við duglegustu hjálparana í hlutanum „Takk, tungumálahjálparar“."
   },
   "extra": {
     "wordManagement": "Orðastjórnun",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Virkja",
     "codeSuccess": "Kóðinn var samþykktur! Premium er virkt.",
     "codeInvalid": "Þessi kóði er ekki gildur."
+  },
+  "report": {
+    "flag": "Tilkynna villu",
+    "subject": "X - Orbiglot: villa · {place}",
+    "whatWrong": "Hvað er rangt:",
+    "howCorrect": "Hvað væri rétt:",
+    "keepLines": "Vinsamlegast eyddu ekki línunum hér fyrir neðan",
+    "language": "Tungumál",
+    "place": "Staður",
+    "subscription": "Áskrift",
+    "none": "engin",
+    "version": "Útgáfa",
+    "placeWord": "Orðaspjald",
+    "placeStudy": "Skýringaspjald",
+    "placeSentence": "Setning",
+    "placeVerb": "Sögn",
+    "placeCourse": "Námskeið",
+    "placeScreen": "Skjár",
+    "fallbackBody": "Ef tölvupóstforritið opnaðist ekki skaltu afrita tilkynninguna og senda hana á {email}.",
+    "copy": "Afrita tilkynningu",
+    "copied": "Afritað ✓"
   }
 };

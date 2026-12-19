@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Vastaukset",
     "answersBody": "<strong>Osaan</strong> — tiedät vastauksen. <strong>En osaa</strong> — auttaa muistamaan ja lisää sanan ongelmallisiin. <strong>Seuraava</strong> — ohittaa ilman arviointia.",
     "extraTitle": "Lisää vaihtoehtoja",
-    "extraBody": "Avaa <strong>Lisää vaihtoehtoja</strong> nähdäksesi viikko- ja kuukausikatsauksen, osatut sanat ja palauttaaksesi piilotetut sanat."
+    "extraBody": "Avaa <strong>Lisää vaihtoehtoja</strong> nähdäksesi viikko- ja kuukausikatsauksen, osatut sanat ja palauttaaksesi piilotetut sanat.",
+    "pointsTitle": "Kerää pisteitä ja saat Premiumin maksutta",
+    "pointsBody": "<strong>Löysitkö virheen?</strong> Napauta kortin, taulukon tai oppitunnin vieressä olevaa lippua 🚩 ja kirjoita, mikä on väärin ja mikä olisi oikein. Tarkistamme jokaisen ilmoituksen. Jokaisesta vahvistetusta virheestä saat <strong>1 pisteen</strong>. Pisteen saa se, joka ilmoittaa virheestä ensimmäisenä. Jos useampi käyttäjä ilmoittaa samasta virheestä, kaikki voivat saada pisteen. Tyylivalinnasta ei anneta pistettä, jos molemmat vaihtoehdot ovat oikein.",
+    "pointsRewardsTitle": "Mitä voit saada pisteillä:",
+    "pointsReward1": "<strong>3 pistettä</strong>: 1 kuukausi Premiumia maksutta",
+    "pointsReward2": "<strong>10 pistettä</strong>: 6 kuukautta Premiumia maksutta",
+    "pointsReward3": "<strong>25 pistettä</strong>: 1 vuosi Premiumia maksutta",
+    "pointsReward4": "<strong>Jokaiset seuraavat 25 pistettä</strong>: vielä 1 vuosi Premiumia maksutta",
+    "pointsThanks": "Mainitsemme ahkerimmat auttajat heidän luvallaan osiossa ”Kiitos kieliauttajille”."
   },
   "extra": {
     "wordManagement": "Sanojen hallinta",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivoi",
     "codeSuccess": "Koodi hyväksytty! Premium on käytössä.",
     "codeInvalid": "Koodi ei kelpaa."
+  },
+  "report": {
+    "flag": "Ilmoita virheestä",
+    "subject": "X - Orbiglot: virhe · {place}",
+    "whatWrong": "Mikä on väärin:",
+    "howCorrect": "Mikä olisi oikein:",
+    "keepLines": "Älä poista alla olevia rivejä",
+    "language": "Kieli",
+    "place": "Kohta",
+    "subscription": "Tilaus",
+    "none": "ei ole",
+    "version": "Versio",
+    "placeWord": "Sanakortti",
+    "placeStudy": "Selityskortti",
+    "placeSentence": "Lause",
+    "placeVerb": "Verbi",
+    "placeCourse": "Kurssi",
+    "placeScreen": "Näkymä",
+    "fallbackBody": "Jos sähköpostisovellus ei avautunut, kopioi ilmoitus ja lähetä se osoitteeseen {email}.",
+    "copy": "Kopioi ilmoitus",
+    "copied": "Kopioitu ✓"
   }
 };

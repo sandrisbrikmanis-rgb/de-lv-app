@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Odpovede",
     "answersBody": "<strong>Viem</strong> — poznáte odpoveď. <strong>Neviem</strong> — pomôže zapamätať si a pridá slovo medzi problematické. <strong>Ďalej</strong> — preskočí bez hodnotenia.",
     "extraTitle": "Ďalšie možnosti",
-    "extraBody": "Otvorte <strong>Ďalšie možnosti</strong> a uvidíte týždenné a mesačné opakovanie, známe slová a môžete vrátiť skryté slová."
+    "extraBody": "Otvorte <strong>Ďalšie možnosti</strong> a uvidíte týždenné a mesačné opakovanie, známe slová a môžete vrátiť skryté slová.",
+    "pointsTitle": "Zbierajte body a získajte Premium zadarmo",
+    "pointsBody": "<strong>Našli ste chybu?</strong> Ťuknite na vlajočku 🚩 pri kartičke, tabuľke alebo lekcii a napíšte, čo je nesprávne a ako by to bolo správne. Každé hlásenie kontrolujeme. Za každú potvrdenú chybu získate <strong>1 bod</strong>. Bod získa ten, kto chybu nahlási ako prvý. Ak tú istú chybu nahlási viac používateľov, bod môžu získať všetci. Za štylistickú voľbu sa bod neudeľuje, ak sú obe možnosti správne.",
+    "pointsRewardsTitle": "Čo môžete za body získať:",
+    "pointsReward1": "<strong>3 body</strong>: 1 mesiac Premium zadarmo",
+    "pointsReward2": "<strong>10 bodov</strong>: 6 mesiacov Premium zadarmo",
+    "pointsReward3": "<strong>25 bodov</strong>: 1 rok Premium zadarmo",
+    "pointsReward4": "<strong>Každých ďalších 25 bodov</strong>: ďalší rok Premium zadarmo",
+    "pointsThanks": "Najaktívnejších pomocníkov s ich súhlasom uvedieme v sekcii „Ďakujeme jazykovým pomocníkom“."
   },
   "extra": {
     "wordManagement": "Správa slov",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivovať",
     "codeSuccess": "Kód bol prijatý! Premium je aktivované.",
     "codeInvalid": "Tento kód nie je platný."
+  },
+  "report": {
+    "flag": "Nahlásiť chybu",
+    "subject": "X - Orbiglot: chyba · {place}",
+    "whatWrong": "Čo je nesprávne:",
+    "howCorrect": "Ako by to bolo správne:",
+    "keepLines": "Prosíme, nevymazávajte riadky nižšie",
+    "language": "Jazyk",
+    "place": "Miesto",
+    "subscription": "Predplatné",
+    "none": "nie je",
+    "version": "Verzia",
+    "placeWord": "Kartička slova",
+    "placeStudy": "Vysvetľujúca kartička",
+    "placeSentence": "Veta",
+    "placeVerb": "Sloveso",
+    "placeCourse": "Kurz",
+    "placeScreen": "Obrazovka",
+    "fallbackBody": "Ak sa e-mailová aplikácia neotvorila, skopírujte hlásenie a pošlite ho na {email}.",
+    "copy": "Kopírovať hlásenie",
+    "copied": "Skopírované ✓"
   }
 };

@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Válaszok",
     "answersBody": "<strong>Tudom</strong> — tudod a választ. <strong>Nem tudom</strong> — segít megjegyezni, és a szót a problémásak közé teszi. <strong>Tovább</strong> — értékelés nélkül továbblép.",
     "extraTitle": "További lehetőségek",
-    "extraBody": "Nyisd meg a <strong>További lehetőségek</strong> részt a heti és havi áttekintéshez, az ismert szavakhoz és a rejtett szavak visszahozásához."
+    "extraBody": "Nyisd meg a <strong>További lehetőségek</strong> részt a heti és havi áttekintéshez, az ismert szavakhoz és a rejtett szavak visszahozásához.",
+    "pointsTitle": "Gyűjts pontokat, és kapj ingyen Premiumot",
+    "pointsBody": "<strong>Hibát találtál?</strong> Koppints a kártya, a táblázat vagy a lecke melletti zászlóra 🚩, és írd meg, mi a hibás és mi lenne a helyes. Minden jelentést ellenőrzünk. Minden megerősített hibáért <strong>1 pontot</strong> kapsz. A pontot az kapja, aki elsőként jelenti a hibát. Ha ugyanazt a hibát több felhasználó jelenti, mindannyian kaphatnak pontot. Stílusbeli választásért nem jár pont, ha mindkét változat helyes.",
+    "pointsRewardsTitle": "Mit kaphatsz a pontokért:",
+    "pointsReward1": "<strong>3 pont</strong>: 1 hónap ingyenes Premium",
+    "pointsReward2": "<strong>10 pont</strong>: 6 hónap ingyenes Premium",
+    "pointsReward3": "<strong>25 pont</strong>: 1 év ingyenes Premium",
+    "pointsReward4": "<strong>Minden további 25 pont</strong>: még 1 év ingyenes Premium",
+    "pointsThanks": "A legszorgalmasabb segítőket a hozzájárulásukkal megemlítjük a „Köszönjük, nyelvi segítők” részben."
   },
   "extra": {
     "wordManagement": "Szókezelés",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiválás",
     "codeSuccess": "Kód elfogadva! A Premium aktív.",
     "codeInvalid": "Ez a kód nem érvényes."
+  },
+  "report": {
+    "flag": "Hiba jelentése",
+    "subject": "X - Orbiglot: hiba · {place}",
+    "whatWrong": "Mi a hibás:",
+    "howCorrect": "Mi lenne a helyes:",
+    "keepLines": "Kérjük, ne töröld az alábbi sorokat",
+    "language": "Nyelv",
+    "place": "Hely",
+    "subscription": "Előfizetés",
+    "none": "nincs",
+    "version": "Verzió",
+    "placeWord": "Szókártya",
+    "placeStudy": "Magyarázó kártya",
+    "placeSentence": "Mondat",
+    "placeVerb": "Ige",
+    "placeCourse": "Kurzus",
+    "placeScreen": "Képernyő",
+    "fallbackBody": "Ha nem nyílt meg a levelezőalkalmazás, másold ki a jelentést, és küldd el erre a címre: {email}.",
+    "copy": "Jelentés másolása",
+    "copied": "Kimásolva ✓"
   }
 };

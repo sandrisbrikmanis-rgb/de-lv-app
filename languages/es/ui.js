@@ -190,7 +190,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Respuestas",
     "answersBody": "<strong>Lo sé</strong>: sabes la respuesta. <strong>No lo sé</strong>: te ayuda a recordar y añade la palabra a las problemáticas. <strong>Siguiente</strong>: la salta sin valorar.",
     "extraTitle": "Opciones adicionales",
-    "extraBody": "Abre <strong>Opciones adicionales</strong> para ver el resumen semanal y mensual, las palabras conocidas y recuperar las ocultas."
+    "extraBody": "Abre <strong>Opciones adicionales</strong> para ver el resumen semanal y mensual, las palabras conocidas y recuperar las ocultas.",
+    "pointsTitle": "Acumula puntos y consigue Premium gratis",
+    "pointsBody": "<strong>¿Has encontrado un error?</strong> Toca la bandera 🚩 junto a la tarjeta, la tabla o la lección y escribe qué está mal y cómo sería correcto. Revisamos cada informe. Por cada error confirmado recibirás <strong>1 punto</strong>. El punto es para quien informe primero del error. Si varios usuarios informan del mismo error, todos pueden recibir un punto. No se da punto por una elección de estilo si ambas variantes son correctas.",
+    "pointsRewardsTitle": "Qué puedes conseguir con tus puntos:",
+    "pointsReward1": "<strong>3 puntos</strong>: 1 mes de Premium gratis",
+    "pointsReward2": "<strong>10 puntos</strong>: 6 meses de Premium gratis",
+    "pointsReward3": "<strong>25 puntos</strong>: 1 año de Premium gratis",
+    "pointsReward4": "<strong>Cada 25 puntos más</strong>: otro año de Premium gratis",
+    "pointsThanks": "Con su consentimiento, mencionaremos a los colaboradores más activos en la sección «Gracias a nuestros colaboradores lingüísticos»."
   },
   "extra": {
     "wordManagement": "Gestión de palabras",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activar",
     "codeSuccess": "¡Código aceptado! Premium está activado.",
     "codeInvalid": "Este código no es válido."
+  },
+  "report": {
+    "flag": "Informar de un error",
+    "subject": "X - Orbiglot: error · {place}",
+    "whatWrong": "Qué está mal:",
+    "howCorrect": "Cómo sería correcto:",
+    "keepLines": "Por favor, no borres las líneas de abajo",
+    "language": "Idioma",
+    "place": "Lugar",
+    "subscription": "Suscripción",
+    "none": "ninguna",
+    "version": "Versión",
+    "placeWord": "Tarjeta de palabra",
+    "placeStudy": "Tarjeta explicativa",
+    "placeSentence": "Frase",
+    "placeVerb": "Verbo",
+    "placeCourse": "Curso",
+    "placeScreen": "Pantalla",
+    "fallbackBody": "Si no se abrió la aplicación de correo, copia el informe y envíalo a {email}.",
+    "copy": "Copiar informe",
+    "copied": "Copiado ✓"
   }
 };

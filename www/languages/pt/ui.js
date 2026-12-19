@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Respostas",
     "answersBody": "<strong>Eu sei</strong> — sabe a resposta. <strong>Não sei</strong> — ajuda a memorizar e adiciona a palavra às problemáticas. <strong>Seguinte</strong> — avança sem avaliação.",
     "extraTitle": "Mais opções",
-    "extraBody": "Abra <strong>Mais opções</strong> para ver a revisão semanal e mensal, as palavras conhecidas e recuperar as ocultas."
+    "extraBody": "Abra <strong>Mais opções</strong> para ver a revisão semanal e mensal, as palavras conhecidas e recuperar as ocultas.",
+    "pointsTitle": "Acumule pontos e receba Premium gratuitamente",
+    "pointsBody": "<strong>Encontrou um erro?</strong> Toque na bandeira 🚩 junto ao cartão, à tabela ou à lição e escreva o que está errado e como estaria correto. Verificamos cada comunicação. Por cada erro confirmado recebe <strong>1 ponto</strong>. O ponto é atribuído a quem comunicar o erro em primeiro lugar. Se vários utilizadores comunicarem o mesmo erro, todos podem receber um ponto. Não é atribuído ponto por uma escolha de estilo, se ambas as versões estiverem corretas.",
+    "pointsRewardsTitle": "O que pode receber pelos pontos:",
+    "pointsReward1": "<strong>3 pontos</strong>: 1 mês de Premium grátis",
+    "pointsReward2": "<strong>10 pontos</strong>: 6 meses de Premium grátis",
+    "pointsReward3": "<strong>25 pontos</strong>: 1 ano de Premium grátis",
+    "pointsReward4": "<strong>Cada 25 pontos seguintes</strong>: mais 1 ano de Premium grátis",
+    "pointsThanks": "Com o seu consentimento, os ajudantes mais ativos serão mencionados na secção «Obrigado aos ajudantes linguísticos»."
   },
   "extra": {
     "wordManagement": "Gestão de palavras",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Ativar",
     "codeSuccess": "Código aceite! O Premium está ativo.",
     "codeInvalid": "Este código não é válido."
+  },
+  "report": {
+    "flag": "Comunicar um erro",
+    "subject": "X - Orbiglot: erro · {place}",
+    "whatWrong": "O que está errado:",
+    "howCorrect": "Como estaria correto:",
+    "keepLines": "Por favor, não apague as linhas abaixo",
+    "language": "Idioma",
+    "place": "Local",
+    "subscription": "Subscrição",
+    "none": "nenhuma",
+    "version": "Versão",
+    "placeWord": "Cartão de palavra",
+    "placeStudy": "Cartão explicativo",
+    "placeSentence": "Frase",
+    "placeVerb": "Verbo",
+    "placeCourse": "Curso",
+    "placeScreen": "Ecrã",
+    "fallbackBody": "Se a aplicação de e-mail não abriu, copie a comunicação e envie-a para {email}.",
+    "copy": "Copiar comunicação",
+    "copied": "Copiado ✓"
   }
 };

@@ -487,6 +487,51 @@
     });
   }
 
+  // Anonīmais abonementa numurs kļūdu ziņojumiem (punktu sistēma).
+  // iOS: originalTransactionId no StoreKit 2 JWS (nemainās, kad abonements atjaunojas).
+  // Android: Google Play orderId bez atjaunošanas piedēkļa "..N".
+  // Iekšējiem dāvanu kodiem un tīmeklī numura nav → null.
+  function decodeJwsPayload(jws) {
+    try {
+      var part = String(jws || "").split(".")[1];
+      if (!part) return null;
+      part = part.replace(/-/g, "+").replace(/_/g, "/");
+      while (part.length % 4) part += "=";
+      return JSON.parse(atob(part));
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function subscriptionNumber() {
+    var p = plugin();
+    if (!gatingActive() || !premium || !p || typeof p.getPurchases !== "function") return Promise.resolve(null);
+    if (isIOS()) {
+      var ids = PLANS.map(function (plan) { return IOS_PRODUCTS[plan]; });
+      return p.getPurchases({ onlyCurrentEntitlements: true }).then(function (result) {
+        var list = (result && result.purchases) || [];
+        for (var i = 0; i < list.length; i += 1) {
+          var item = list[i];
+          if (!item || ids.indexOf(item.productIdentifier) < 0 || item.isActive !== true) continue;
+          var payload = decodeJwsPayload(item.jwsRepresentation);
+          var original = payload && payload.originalTransactionId;
+          if (original) return String(original);
+          if (item.transactionId) return String(item.transactionId);
+        }
+        return null;
+      }).catch(function () { return null; });
+    }
+    return p.getPurchases({}).then(function (result) {
+      var list = (result && result.purchases) || [];
+      for (var i = 0; i < list.length; i += 1) {
+        var item = list[i];
+        if (!item || item.productIdentifier !== PRODUCT_ID || String(item.purchaseState) !== "1") continue;
+        if (item.orderId) return String(item.orderId).replace(/\.\.\d+$/, "");
+      }
+      return null;
+    }).catch(function () { return null; });
+  }
+
   function unavailableText() {
     return isIOS() ? trOr("premium.unavailableIos", "premium.unavailable") : tr("premium.unavailable");
   }
@@ -511,6 +556,7 @@
     restore: restore,
     manage: manage,
     redeemCode: redeemCode,
+    subscriptionNumber: subscriptionNumber,
     onChange: onChange
   };
 

@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Risposte",
     "answersBody": "<strong>Lo so</strong> — conosci la risposta. <strong>Non lo so</strong> — ti aiuta a ricordare e aggiunge la parola alle problematiche. <strong>Avanti</strong> — salta senza valutazione.",
     "extraTitle": "Altre opzioni",
-    "extraBody": "Apri <strong>Altre opzioni</strong> per vedere il ripasso settimanale e mensile, le parole conosciute e recuperare quelle nascoste."
+    "extraBody": "Apri <strong>Altre opzioni</strong> per vedere il ripasso settimanale e mensile, le parole conosciute e recuperare quelle nascoste.",
+    "pointsTitle": "Raccogli punti e ottieni Premium gratis",
+    "pointsBody": "<strong>Hai trovato un errore?</strong> Tocca la bandierina 🚩 accanto alla scheda, alla tabella o alla lezione e scrivi cosa è sbagliato e come sarebbe corretto. Controlliamo ogni segnalazione. Per ogni errore confermato ricevi <strong>1 punto</strong>. Il punto va a chi segnala l'errore per primo. Se più utenti segnalano lo stesso errore, tutti possono ricevere un punto. Per una scelta di stile non si assegnano punti, se entrambe le varianti sono corrette.",
+    "pointsRewardsTitle": "Cosa puoi ottenere con i punti:",
+    "pointsReward1": "<strong>3 punti</strong>: 1 mese di Premium gratis",
+    "pointsReward2": "<strong>10 punti</strong>: 6 mesi di Premium gratis",
+    "pointsReward3": "<strong>25 punti</strong>: 1 anno di Premium gratis",
+    "pointsReward4": "<strong>Ogni 25 punti successivi</strong>: un altro anno di Premium gratis",
+    "pointsThanks": "Con il loro consenso, citeremo i collaboratori più attivi nella sezione «Grazie ai nostri aiutanti linguistici»."
   },
   "extra": {
     "wordManagement": "Gestione delle parole",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Attiva",
     "codeSuccess": "Codice accettato! Premium è attivo.",
     "codeInvalid": "Questo codice non è valido."
+  },
+  "report": {
+    "flag": "Segnala un errore",
+    "subject": "X - Orbiglot: errore · {place}",
+    "whatWrong": "Cosa è sbagliato:",
+    "howCorrect": "Come sarebbe corretto:",
+    "keepLines": "Per favore, non cancellare le righe qui sotto",
+    "language": "Lingua",
+    "place": "Posizione",
+    "subscription": "Abbonamento",
+    "none": "nessuno",
+    "version": "Versione",
+    "placeWord": "Scheda parola",
+    "placeStudy": "Scheda esplicativa",
+    "placeSentence": "Frase",
+    "placeVerb": "Verbo",
+    "placeCourse": "Corso",
+    "placeScreen": "Schermata",
+    "fallbackBody": "Se l'app di posta non si è aperta, copia la segnalazione e inviala a {email}.",
+    "copy": "Copia segnalazione",
+    "copied": "Copiato ✓"
   }
 };

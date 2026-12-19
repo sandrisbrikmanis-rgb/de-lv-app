@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Atbildes",
     "answersBody": "<strong>Zinu pareizi</strong> — zini atbildi. <strong>Nezinu</strong> — palīdz atcerēties un pievieno problemātiskajiem. <strong>Tālāk</strong> — izlaiž bez vērtējuma.",
     "extraTitle": "Papildu opcijas",
-    "extraBody": "Atver <strong>Papildu opcijas</strong>, lai skatītu nedēļas un mēneša pārskatu, zināmos vārdus un atgrieztu paslēptos vārdus."
+    "extraBody": "Atver <strong>Papildu opcijas</strong>, lai skatītu nedēļas un mēneša pārskatu, zināmos vārdus un atgrieztu paslēptos vārdus.",
+    "pointsTitle": "Krāj punktus un saņem Premium bez maksas",
+    "pointsBody": "<strong>Atradi kļūdu?</strong> Nospied karodziņu 🚩 pie kartītes, tabulas vai nodarbības un uzraksti, kas ir nepareizi un kā būtu pareizi. Mēs pārbaudām katru ziņojumu. Par katru apstiprinātu kļūdu saņemsi <strong>1 punktu</strong>. Punktu saņem tas, kurš kļūdu ziņo pirmais. Ja par to pašu kļūdu ziņo vairāki lietotāji, punktu var saņemt visi. Par stila izvēli punktu nepiešķir, ja abi varianti ir pareizi.",
+    "pointsRewardsTitle": "Ko vari saņemt par punktiem:",
+    "pointsReward1": "<strong>3 punkti</strong>: 1 mēnesis Premium bez maksas",
+    "pointsReward2": "<strong>10 punkti</strong>: 6 mēneši Premium bez maksas",
+    "pointsReward3": "<strong>25 punkti</strong>: 1 gads Premium bez maksas",
+    "pointsReward4": "<strong>Katri nākamie 25 punkti</strong>: vēl 1 gads Premium bez maksas",
+    "pointsThanks": "Čaklākos palīgus ar viņu piekrišanu pieminēsim sadaļā „Paldies valodu palīgiem”."
   },
   "extra": {
     "wordManagement": "Vārdu pārvaldība",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktivizēt",
     "codeSuccess": "Kods pieņemts! Premium ir aktivizēts.",
     "codeInvalid": "Šis kods nav derīgs."
+  },
+  "report": {
+    "flag": "Ziņot par kļūdu",
+    "subject": "X - Orbiglot: kļūda · {place}",
+    "whatWrong": "Kas ir nepareizi:",
+    "howCorrect": "Kā būtu pareizi:",
+    "keepLines": "Lūdzu, neizdzēs rindas zemāk",
+    "language": "Valoda",
+    "place": "Vieta",
+    "subscription": "Abonements",
+    "none": "nav",
+    "version": "Versija",
+    "placeWord": "Vārdu kartīte",
+    "placeStudy": "Skaidrojošā kartīte",
+    "placeSentence": "Teikums",
+    "placeVerb": "Darbības vārds",
+    "placeCourse": "Kurss",
+    "placeScreen": "Ekrāns",
+    "fallbackBody": "Ja e-pasta programma neatvērās, nokopē ziņojumu un nosūti to uz {email}.",
+    "copy": "Kopēt ziņojumu",
+    "copied": "Nokopēts ✓"
   }
 };

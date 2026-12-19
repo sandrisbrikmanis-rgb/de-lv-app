@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Răspunsuri",
     "answersBody": "<strong>Știu</strong> — știi răspunsul. <strong>Nu știu</strong> — te ajută să ții minte și adaugă cuvântul la cele problematice. <strong>Înainte</strong> — trece mai departe fără evaluare.",
     "extraTitle": "Opțiuni suplimentare",
-    "extraBody": "Deschide <strong>Opțiuni suplimentare</strong> pentru a vedea rezumatul săptămânal și lunar, cuvintele cunoscute și pentru a readuce cuvintele ascunse."
+    "extraBody": "Deschide <strong>Opțiuni suplimentare</strong> pentru a vedea rezumatul săptămânal și lunar, cuvintele cunoscute și pentru a readuce cuvintele ascunse.",
+    "pointsTitle": "Adună puncte și primește Premium gratuit",
+    "pointsBody": "<strong>Ai găsit o greșeală?</strong> Atinge steagul 🚩 de lângă card, tabel sau lecție și scrie ce este greșit și cum ar fi corect. Verificăm fiecare raport. Pentru fiecare greșeală confirmată primești <strong>1 punct</strong>. Punctul îl primește cel care raportează primul greșeala. Dacă mai mulți utilizatori raportează aceeași greșeală, toți pot primi un punct. Pentru o alegere de stil nu se acordă punct, dacă ambele variante sunt corecte.",
+    "pointsRewardsTitle": "Ce poți primi pentru puncte:",
+    "pointsReward1": "<strong>3 puncte</strong>: 1 lună de Premium gratuit",
+    "pointsReward2": "<strong>10 puncte</strong>: 6 luni de Premium gratuit",
+    "pointsReward3": "<strong>25 de puncte</strong>: 1 an de Premium gratuit",
+    "pointsReward4": "<strong>Fiecare 25 de puncte în plus</strong>: încă 1 an de Premium gratuit",
+    "pointsThanks": "Pe cei mai activi colaboratori, cu acordul lor, îi vom menționa în secțiunea „Mulțumim colaboratorilor lingvistici”."
   },
   "extra": {
     "wordManagement": "Managementul cuvintelor",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Activează",
     "codeSuccess": "Cod acceptat! Premium este activ.",
     "codeInvalid": "Acest cod nu este valid."
+  },
+  "report": {
+    "flag": "Raportează o greșeală",
+    "subject": "X - Orbiglot: greșeală · {place}",
+    "whatWrong": "Ce este greșit:",
+    "howCorrect": "Cum ar fi corect:",
+    "keepLines": "Te rugăm să nu ștergi rândurile de mai jos",
+    "language": "Limba",
+    "place": "Locul",
+    "subscription": "Abonament",
+    "none": "nu există",
+    "version": "Versiunea",
+    "placeWord": "Card de cuvânt",
+    "placeStudy": "Card explicativ",
+    "placeSentence": "Propoziție",
+    "placeVerb": "Verb",
+    "placeCourse": "Curs",
+    "placeScreen": "Ecran",
+    "fallbackBody": "Dacă aplicația de e-mail nu s-a deschis, copiază raportul și trimite-l la {email}.",
+    "copy": "Copiază raportul",
+    "copied": "Copiat ✓"
   }
 };

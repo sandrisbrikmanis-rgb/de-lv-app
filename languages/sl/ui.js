@@ -206,7 +206,15 @@ window.LANGUAGE_UI_STRINGS = {
     "answersTitle": "Odgovori",
     "answersBody": "<strong>Znam</strong> — poznate odgovor. <strong>Ne vem</strong> — pomaga zapomniti in doda besedo med težavne. <strong>Naprej</strong> — preskoči brez ocene.",
     "extraTitle": "Dodatne možnosti",
-    "extraBody": "Odprite <strong>Dodatne možnosti</strong>, da vidite tedenski in mesečni pregled, znane besede in vrnete skrite besede."
+    "extraBody": "Odprite <strong>Dodatne možnosti</strong>, da vidite tedenski in mesečni pregled, znane besede in vrnete skrite besede.",
+    "pointsTitle": "Zbirajte točke in pridobite Premium brezplačno",
+    "pointsBody": "<strong>Ste našli napako?</strong> Tapnite zastavico 🚩 pri kartici, tabeli ali lekciji in napišite, kaj je narobe in kako bi bilo pravilno. Vsako prijavo preverimo. Za vsako potrjeno napako prejmete <strong>1 točko</strong>. Točko prejme tisti, ki napako prijavi prvi. Če isto napako prijavi več uporabnikov, lahko točko prejmejo vsi. Za slogovno izbiro točke ne podelimo, če sta obe različici pravilni.",
+    "pointsRewardsTitle": "Kaj lahko prejmete za točke:",
+    "pointsReward1": "<strong>3 točke</strong>: 1 mesec Premiuma brezplačno",
+    "pointsReward2": "<strong>10 točk</strong>: 6 mesecev Premiuma brezplačno",
+    "pointsReward3": "<strong>25 točk</strong>: 1 leto Premiuma brezplačno",
+    "pointsReward4": "<strong>Vsakih nadaljnjih 25 točk</strong>: še 1 leto Premiuma brezplačno",
+    "pointsThanks": "Najbolj dejavne pomočnike bomo z njihovim soglasjem omenili v razdelku »Hvala jezikovnim pomočnikom«."
   },
   "extra": {
     "wordManagement": "Upravljanje besed",
@@ -458,5 +466,26 @@ window.LANGUAGE_UI_STRINGS = {
     "codeApply": "Aktiviraj",
     "codeSuccess": "Koda je sprejeta! Premium je aktiviran.",
     "codeInvalid": "Ta koda ni veljavna."
+  },
+  "report": {
+    "flag": "Prijavi napako",
+    "subject": "X - Orbiglot: napaka · {place}",
+    "whatWrong": "Kaj je narobe:",
+    "howCorrect": "Kako bi bilo pravilno:",
+    "keepLines": "Prosimo, ne brišite spodnjih vrstic",
+    "language": "Jezik",
+    "place": "Mesto",
+    "subscription": "Naročnina",
+    "none": "ni",
+    "version": "Različica",
+    "placeWord": "Kartica besede",
+    "placeStudy": "Kartica z razlago",
+    "placeSentence": "Stavek",
+    "placeVerb": "Glagol",
+    "placeCourse": "Tečaj",
+    "placeScreen": "Zaslon",
+    "fallbackBody": "Če se aplikacija za e-pošto ni odprla, kopirajte prijavo in jo pošljite na {email}.",
+    "copy": "Kopiraj prijavo",
+    "copied": "Kopirano ✓"
   }
 };
