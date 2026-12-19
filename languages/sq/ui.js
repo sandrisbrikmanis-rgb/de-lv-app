@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pointsReward2": "<strong>10 pikë</strong>: 6 muaj Premium falas",
     "pointsReward3": "<strong>25 pikë</strong>: 1 vit Premium falas",
     "pointsReward4": "<strong>Çdo 25 pikë shtesë</strong>: edhe 1 vit Premium falas",
-    "pointsThanks": "Me pëlqimin e tyre, do të përmendim kontribuesit më aktivë në seksionin “Faleminderit për ndihmën gjuhësore”."
+    "pointsThanks": "Me pëlqimin e tyre, do të përmendim kontribuesit më aktivë në seksionin “Faleminderit ndihmësve gjuhësorë”."
   },
   "extra": {
     "wordManagement": "Menaxhimi i fjalëve",

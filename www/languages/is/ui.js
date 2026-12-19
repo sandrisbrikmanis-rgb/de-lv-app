@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pointsReward2": "<strong>10 stig</strong>: 6 mánuðir með ókeypis Premium",
     "pointsReward3": "<strong>25 stig</strong>: 1 ár með ókeypis Premium",
     "pointsReward4": "<strong>Fyrir hver 25 viðbótarstig</strong>: 1 ár til viðbótar með ókeypis Premium",
-    "pointsThanks": "Með samþykki þeirra munum við nefna þau sem leggja mest af mörkum í hlutanum „Takk fyrir hjálpina við tungumálin“."
+    "pointsThanks": "Með samþykki þeirra munum við nefna þau sem leggja mest af mörkum í hlutanum „Þakkir til tungumálahjálpara“."
   },
   "extra": {
     "wordManagement": "Orðastjórnun",

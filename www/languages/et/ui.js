@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pointsReward2": "<strong>10 punkti</strong>: 6 kuud tasuta Premiumi",
     "pointsReward3": "<strong>25 punkti</strong>: 1 aasta tasuta Premiumi",
     "pointsReward4": "<strong>Iga järgmise 25 punkti eest</strong>: veel 1 aasta tasuta Premiumi",
-    "pointsThanks": "Kõige aktiivsemaid abilisi mainime nende nõusolekul jaotises „Aitäh keeleabi eest“."
+    "pointsThanks": "Kõige aktiivsemaid abilisi mainime nende nõusolekul jaotises „Aitäh keeleabilistele“."
   },
   "extra": {
     "wordManagement": "Sõnade haldus",

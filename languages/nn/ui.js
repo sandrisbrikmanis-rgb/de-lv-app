@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pointsReward2": "<strong>10 poeng</strong>: 6 månader med gratis Premium",
     "pointsReward3": "<strong>25 poeng</strong>: 1 år med gratis Premium",
     "pointsReward4": "<strong>Kvar gong du samlar 25 poeng til</strong>: 1 år til med gratis Premium",
-    "pointsThanks": "Med deira samtykke vil vi nemne dei mest aktive hjelparane i delen «Takk for språkhjelpa»."
+    "pointsThanks": "Med deira samtykke vil vi nemne dei mest aktive hjelparane i delen «Takk til språkhjelparane våre»."
   },
   "extra": {
     "wordManagement": "Ordadministrasjon",

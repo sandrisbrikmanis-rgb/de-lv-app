@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pointsReward2": "<strong>10 puncte</strong>: 6 luni de Premium gratuit",
     "pointsReward3": "<strong>25 de puncte</strong>: 1 an de Premium gratuit",
     "pointsReward4": "<strong>La fiecare 25 de puncte suplimentare</strong>: încă 1 an de Premium gratuit",
-    "pointsThanks": "Cu acordul lor, vom menționa persoanele care contribuie cel mai activ în secțiunea „Mulțumiri pentru sprijinul lingvistic”."
+    "pointsThanks": "Cu acordul lor, vom menționa persoanele care contribuie cel mai activ în secțiunea „Mulțumim colaboratorilor lingvistici”."
   },
   "extra": {
     "wordManagement": "Managementul cuvintelor",

@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pointsReward2": "<strong>10 punten</strong>: 6 maanden gratis Premium",
     "pointsReward3": "<strong>25 punten</strong>: 1 jaar gratis Premium",
     "pointsReward4": "<strong>Elke 25 extra punten</strong>: nog 1 jaar gratis Premium",
-    "pointsThanks": "Met hun toestemming vermelden we de actiefste helpers in de rubriek ‘Bedankt voor de taalhulp’."
+    "pointsThanks": "Met hun toestemming vermelden we de actiefste helpers in de rubriek ‘Dank aan onze taalhelpers’."
   },
   "extra": {
     "wordManagement": "Woordbeheer",

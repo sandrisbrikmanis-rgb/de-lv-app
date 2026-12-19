@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pointsReward2": "<strong>10 bodů</strong>: 6 měsíců Premium zdarma",
     "pointsReward3": "<strong>25 bodů</strong>: 1 rok Premium zdarma",
     "pointsReward4": "<strong>Každých dalších 25 bodů</strong>: další 1 rok Premium zdarma",
-    "pointsThanks": "Nejaktivnější pomocníky s jejich souhlasem uvedeme v sekci „Děkujeme za jazykovou pomoc“."
+    "pointsThanks": "Nejaktivnější pomocníky s jejich souhlasem uvedeme v sekci „Děkujeme jazykovým pomocníkům“."
   },
   "extra": {
     "wordManagement": "Správa slov",

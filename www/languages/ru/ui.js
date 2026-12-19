@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pointsReward2": "<strong>10 баллов</strong>: 6 месяцев Premium бесплатно",
     "pointsReward3": "<strong>25 баллов</strong>: 1 год Premium бесплатно",
     "pointsReward4": "<strong>Каждые следующие 25 баллов</strong>: ещё 1 год Premium бесплатно",
-    "pointsThanks": "Самых активных помощников с их согласия отметим в разделе «Спасибо за помощь с языками»."
+    "pointsThanks": "Самых активных помощников с их согласия отметим в разделе «Спасибо языковым помощникам»."
   },
   "extra": {
     "wordManagement": "Управление словами",

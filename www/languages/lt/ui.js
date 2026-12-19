@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pointsReward2": "<strong>10 taškų</strong>: 6 mėnesiai nemokamos Premium prieigos",
     "pointsReward3": "<strong>25 taškai</strong>: 1 metai nemokamos Premium prieigos",
     "pointsReward4": "<strong>Kiekvieni papildomi 25 taškai</strong>: dar 1 metai nemokamos Premium prieigos",
-    "pointsThanks": "Aktyviausius pagalbininkus, jiems sutikus, paminėsime skiltyje „Padėka už kalbinę pagalbą“."
+    "pointsThanks": "Aktyviausius pagalbininkus, jiems sutikus, paminėsime skiltyje „Ačiū kalbos pagalbininkams“."
   },
   "extra": {
     "wordManagement": "Žodžių valdymas",

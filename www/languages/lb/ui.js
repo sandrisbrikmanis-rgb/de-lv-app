@@ -214,7 +214,7 @@ window.LANGUAGE_UI_STRINGS = {
     "pointsReward2": "<strong>10 Punkten</strong>: 6 Méint Premium gratis",
     "pointsReward3": "<strong>25 Punkten</strong>: 1 Joer Premium gratis",
     "pointsReward4": "<strong>Fir all weider 25 Punkten</strong>: nach 1 Joer Premium gratis",
-    "pointsThanks": "Mir ernimmen déi Leit, déi eis besonnesch vill hëllefen, mat hirem Accord an der Rubrik „Merci fir d'Sproochhëllef“."
+    "pointsThanks": "Mir ernimmen déi Leit, déi eis besonnesch vill hëllefen, mat hirem Accord an der Rubrik „Merci un eis Sproochhëllefer“."
   },
   "extra": {
     "wordManagement": "Wierder verwalten",
