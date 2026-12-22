@@ -98,3 +98,12 @@ Lietotājs spāņu valodu nezina (2026-12-07) → spāņu jautājumus izlemj Cla
 - 12.: salīdzināmās pakāpes más … que, tan … como, el más; vecums mayor/menor; neregulārās mejor/peor/mayor/menor.
 - 13.: jeder → cada (nemainās); ķermeņa daļas ar artikulu (me corto las uñas); vācu Umlaut tagadnē → e → ie / o → ue.
 - 14.: müssen → tener que, wollen/mögen → querer, munden → gustar (me, te, le, nos, os, les).
+
+## 2026-12-22 — 15.–21. lekcija (LV melnraksts)
+- 15.: sollen → deber (pienākums), müssen → tener que (14.); dürfen → poder (spāņu poder = varēt un drīkstēt); gern → me gusta + pamatforma; reif/unreif → estar maduro / estar verde (stāvoklis ar estar).
+- 16.: vācu datīvs → a + lietvārds (a + el = al) un nepilnā papildinātāja vietniekvārds le/les, ko parasti liek arī tad, ja cilvēks nosaukts (RAE NGLE „duplicación de complementos”); par cilvēkiem gan ko?, gan kam? ar a.
+- 17.: mit → con; mit wem / womit → ¿con quién? / ¿con qué?; con + yo/tú → conmigo/contigo; wieder → volver a + pamatforma (o → ue).
+- 18.: wohin/wo → ¿adónde? (a) / ¿dónde? (en); poner/meter/echar + en (jautā ¿dónde?); el agua — sieviešu dzimte ar el (RAE DPD „el”).
+- 19.: vor/hinter/unter/über/neben/zwischen → delante de, detrás de, debajo de, encima de, al lado de, entre; prievārds kurp? un kur? jautājumā tas pats, kustību rāda darbības vārds; de + el = del. Meksikā entrar a, Spānijā entrar en (RAE DPD „entrar”).
+- 20.: Spānijā stāvs la planta, dzīvoklis el piso; Meksikā stāvs el piso, dzīvoklis el departamento; tejado/techo, desván/ático. Materiāls ar de bez artikula; kārtas skaitļi primer/tercer pirms vīr. dz. lietvārda.
+- 21.: aus/von → de (kustību rāda salir/sacar/bajar/quitar de); von dem Freund → de casa del amigo; el hacha / un hacha.

@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Lekcija 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Astoņpadsmitā lekcija: ¿adónde? (kurp?) un ¿dónde? (kur?), prievārdi a, en, sobre un junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksts / Lasīšana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Kurp tu ej?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Es eju pie galda."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Kur tu stāvi?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Es stāvu pie galda."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Ko tu nes?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Es nesu grozu ar āboliem."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Kur tu noliec grozu?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Es nolieku grozu uz sola."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Kur stāv grozs?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "Grozs stāv uz sola."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Uz grīdas stāv groziņš."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Kur tu liec desmit ābolus?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Es lieku desmit ābolus groziņā."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Kur ir āboli?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Āboli ir groziņā."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Uz grīdas stāv spainis ar ūdeni."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Ielej ūdeni krūzē!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Kur tu lej ūdeni?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Es leju ūdeni krūzē."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Kur tagad ir ūdens?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "Ūdens tagad ir krūzē."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vārdiņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "kurp?",
+       "ipa": "aDONde"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "kur?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "nest",
+       "ipa": "jeBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "es nesu",
+       "ipa": "jo JEbo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "tu nes",
+       "ipa": "tu JEbas"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "viņš / viņa nes",
+       "ipa": "el / Eja JEba"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "grozs",
+       "ipa": "la THESta"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "grozi",
+       "ipa": "las THEStas"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "groziņš",
+       "ipa": "la THESta peKEņa"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "nolikt, ielikt",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "es nolieku",
+       "ipa": "jo PONgo"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "ielikt, iebāzt",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "ūdens",
+       "ipa": "el Agua"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "liet",
+       "ipa": "eČAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "krūze",
+       "ipa": "la HArra"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "krūzes",
+       "ipa": "las HArras"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "tagad",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "pie, blakus",
+       "ipa": "HUNto a"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "uz, iekšā",
+       "ipa": "en"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "uz (virspusē)",
+       "ipa": "SObre"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "uz, pie (virzienā)",
+       "ipa": "a"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "galds",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "sols",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "grīda",
+       "ipa": "el SUElo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "spainis",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "skolas soma",
+       "ipa": "la moČIla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*¿adónde?* un *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Spāņu valodā lietvārds nemainās. Kurp iet un kur atrodas, rāda prievārds: virzienam *a*, vietai *en*."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Kurp? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Ja darbība norāda virzienu (iet, nākt, skriet uz kaut kurieni), jautā *¿adónde?* un lieto *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Es eju pie galda."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "Bērni iet uz mežu."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "Fermere iet uz virtuvi."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Kur? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ja darbība norāda atrašanās vietu, jautā *¿dónde?* un lieto *en*. *en* nozīmē gan „uz”, gan „iekšā”."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "Grozs stāv uz sola."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Āboli ir groziņā."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "Ūdens ir krūzē."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Nolikt, ielikt, ieliet — arī *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Pēc *poner* (nolikt), *meter* (ielikt) un *echar* (ieliet) spāniski saka *en* un jautā *¿dónde?*, lai gan latviski jautājam „kurp?”."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Es nolieku grozu uz sola."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Es ieleju ūdeni krūzē."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Es ielieku burtnīcas somā."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* un *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "pie galda"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "pie koka"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "uz skapja"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*sobre* lieto, ja jāpasaka skaidri, ka kaut kas ir virspusē: *en el armario* var nozīmēt arī „skapī”."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Darbības vārdi ar *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Šie darbības vārdi bieži norāda virzienu: pēc tiem nāk *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "iet"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "nākt"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "skriet"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "lidot"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "lēkt"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "kāpt augšā"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Darbības vārdi ar *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Šie darbības vārdi bieži norāda vietu: pēc tiem nāk *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "būt, atrasties"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "strādāt"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "dzīvot"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "sēdēt"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "spēlēt, spēlēties"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "meklēt"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* ir sieviešu dzimtes vārds, bet vienskaitlī priekšā liek *el*, jo vārds sākas ar uzsvērtu a (sk. lapu „Artikuli”). Daudzskaitlī — *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Vielas vārdi",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Vielas vārdi parasti stāv bez artikula."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Es dzeru pienu."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "Spainī ir ūdens."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Ja runā par noteiktu vielas daudzumu, lieto artikulu."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Es leju ūdeni krūzē."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + vieta latviski",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*en* + vieta latviski bieži ir lokatīvs."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "spainī"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "istabā"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* un *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "*poner* „es” formā ir *pongo*, pārējās formas ir parastas. *llevar* loka kā *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "es nolieku"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "tu noliec"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "viņš / viņa noliek"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "mēs noliekam"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "jūs noliekat"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "viņi / viņas noliek"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Vārdā *¿adónde?* uzsvērta ir zilbe DON: aDONde."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtus ll izrunā kā j: *llevar* (jeBAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burti ch skan kā č: *echar* (eČAR), *mochila* (moČIla)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtu j izrunā kā h: *jarra* (HArra), *junto* (HUNto)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Burtu h neizrunā: *ahora* (aOra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vingrinājums",
+   "intro": "Kurp? — *a* (*al*), kur? — *en*. Atbildi uz jautājumu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "jautājums → atbilde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kurp nāk apkopējs?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Viņš nāk istabā.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kur viņš strādā?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Viņš strādā istabā.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vīrs noliek solu pie loga.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Sols stāv pie loga.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Bērni iet uz mežu.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Viņi mežā lasa ogas.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Viņi mežā atrod daudz ogu.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Māte noliek grozu uz skapja.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Grozs stāv uz skapja.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Skolnieks ieliek burtnīcas somā.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kur ir burtnīcas?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Burtnīcas tagad ir somā.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kurp iet skolotājs?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Viņš iet klasē.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kur sēž skolotājs?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Skolotājs sēž klasē.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "Lekcija 19",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "Deviņpadsmitā lekcija: delante de, detrás de, debajo de, encima de, al lado de un entre — kurp? un kur?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksts / Lasīšana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Kurp iet sieviete?"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "Viņa nostājas spoguļa priekšā."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Kur viņa stāv?"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "Viņa stāv spoguļa priekšā."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Kurp bērns met bumbu?"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "Viņš met bumbu aiz skapja."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Kur atrodas bumba?"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "Bumba atrodas aiz skapja."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Kur zēns noliek spaini?"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Viņš noliek spaini zem sola."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Kur stāv spainis?"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Spainis stāv zem sola."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Kur tēvs pakar bildi?"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "Viņš pakar bildi virs klavierēm."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Kur karājas bilde?"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "Bilde karājas virs klavierēm."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Kur apsēžas zēns?"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "Viņš apsēžas blakus vectēvam un vecmāmiņai."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Kur viņš sēž?"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "Viņš sēž blakus vectēvam un vecmāmiņai."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Kur fermere noliek krēslu?"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "Viņa noliek krēslu starp klavierēm un spoguli."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Kur stāv krēsls?"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "Krēsls stāv starp klavierēm un spoguli."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vārdiņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "priekšā",
+       "ipa": "deLANte de"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "aiz",
+       "ipa": "deTRAS de"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "zem",
+       "ipa": "deBAho de"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "virs, uz",
+       "ipa": "enTHIma de"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "blakus",
+       "ipa": "al LAdo de"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "starp",
+       "ipa": "ENtre"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "mest",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "nolikt, novietot",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "spogulis",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "skapis",
+       "ipa": "el arMArjo"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "spainis",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "sols",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "bilde, glezna",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "klavieres",
+       "ipa": "el PJAno"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "vectēvs",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "vecmāmiņa",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "krēsls",
+       "ipa": "la SIja"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "pakārt; karāties",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "žogs",
+       "ipa": "la BAja"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "tilts",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "šķērsot, iet pāri",
+       "ipa": "kruTHAR"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "stādīt",
+       "ipa": "planTAR"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "krūms",
+       "ipa": "el arBUSto"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "augt",
+       "ipa": "kreTHER"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "dzirnavas",
+       "ipa": "el moLIno"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "šķūnis",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "dīķis",
+       "ipa": "el esTANke"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "dārzs",
+       "ipa": "el harDIN"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "lauks",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "lapene",
+       "ipa": "el theNAdor"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "siena",
+       "ipa": "la paRED"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "karte",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "zeme, valsts",
+       "ipa": "el paIS"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "pilsēta",
+       "ipa": "la thjuDAD"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "kalns",
+       "ipa": "la monTAņa"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "ezers",
+       "ipa": "el LAgo"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "upe",
+       "ipa": "el RRIo"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "rādīt",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "nosaukt",
+       "ipa": "nomBRAR"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "tā",
+       "ipa": "aSI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Prievārdi",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "priekšā"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "aiz"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "zem"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "virs, uz"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "blakus"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "starp"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Visiem, izņemot *entre*, beigās ir *de*. *de* + *el* saplūst vienā vārdā *del*: *delante del espejo*, bet *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Kurp? un kur? — tas pats prievārds",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Spāniski lietvārds nemainās, un prievārds kurp? un kur? jautājumā ir tas pats. Vai ir kustība, rāda darbības vārds: *pone* (noliek), *se sienta* (apsēžas) — kurp?; *está* (ir, atrodas), *está sentado* (sēž) — kur?"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Viņš noliek spaini zem sola."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Spainis stāv zem sola."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "Viņš apsēžas blakus vectēvam."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "Viņš sēž blakus vectēvam."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Kopsavilkums: kurp?",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "Iet istabā."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "Iet pie klavierēm."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "Iet uz pagalmu."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "Nostājas tāfeles priekšā."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "Iet aiz žoga."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "Nostājas zem koka."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "Iet pāri tiltam."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "Apsēžas blakus lapenei."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "Apsēžas starp brāli un māsu."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Kopsavilkums: kur?",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "Ir istabā."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "Ir pie klavierēm."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "Ir pagalmā."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "Stāv tāfeles priekšā."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "Ir aiz žoga."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "Ir zem koka."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "Ir uz tilta."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "Sēž blakus lapenei."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "Sēž starp brāli un māsu."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — iet (iet un iet); *entrar en* — ieiet; *acercarse a* — pieiet; *salir de* — iziet."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "Skolnieks iet uz skolu."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "Skolotājs ieiet klasē."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "Mēs izejam no mājas."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "Skolnieks pieiet pie tāfeles."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*mapa* beidzas ar -a, bet ir vīriešu dzimtē: *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Uzsvērtajā zilbē o vietā ir ue (kā *poder*, *volver*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "es rādu"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "tu rādi"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "viņš / viņa rāda"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "mēs rādām"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "jūs rādāt"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "viņi / viņas rāda"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "es pakaru, tu pakar, viņš pakar"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Vārdā *detrás* uzsvērta ir pēdējā zilbe: deTRAS."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtu j izrunā kā h: *debajo* (deBAho), *espejo* (esPEho)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtus ll izrunā kā j: *silla* (SIja), *valla* (BAja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ñ skan kā ņ: *montaña* (monTAņa)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Burtu r vārda sākumā izrunā ar vairākiem mēles sitieniem: *río* (RRIo)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Burtu c pirms e un i Spānijā izrunā kā th: *encima* (enTHIma), *crecer* (kreTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vingrinājums",
+   "intro": "Prievārds kurp? un kur? jautājumā ir tas pats. Atceries: *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Kurp? — ieliec *al*, *del* vai *el*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Kur? — ieliec *el*, *al* vai *del*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Skolotājs nāk klasē.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Viņam ir karte rokā.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Viņš piekar karti pie sienas.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Viņš rāda skolniekiem un skolniecēm daudz zemju, pilsētu, kalnu, ezeru un upju.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tad skolotājs uzsauc skolnieku.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Skolnieks pieiet pie kartes.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Viņš paliek kartes priekšā stāvam.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Viņš nosauc un parāda skolotājam pilsētas, kalnus un upes.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Tā strādā skolotājs klasē.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

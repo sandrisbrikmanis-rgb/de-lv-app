@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Lekcija 15",
+ "subtitle": "deber, poder, comer, augļi",
+ "intro": "Piecpadsmitā lekcija: deber (vajag, pienākums), poder (drīkstēt), comer (ēst) un augļu vārdi.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksts / Lasīšana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Man nevajag ņemt nazi, jo es nedrīkstu mizot ābolu."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Tev nevajag ņemt nazi, jo tu nedrīksti mizot ābolu."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Viņam nevajag ņemt nazi, jo viņš nedrīkst mizot ābolu."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Viņai nevajag ņemt nazi, jo viņa nedrīkst mizot ābolu."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Bērnam nevajag ņemt nazi, jo tas nedrīkst mizot ābolu."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Mums nevajag ņemt nazi, jo mēs nedrīkstam mizot ābolu."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Jums nevajag ņemt nazi, jo jūs nedrīkstat mizot ābolu."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Viņiem nevajag ņemt nazi, jo viņi nedrīkst mizot ābolu."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federiko, vai tu redzi tur ābolus?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Vai es drīkstu paņemt nazi?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Jā, ņem nazi!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Ko dara zēns?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Viņš ņem nazi."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Vai Luiss drīkst nomizot ābolu?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Jā, viņš drīkst nomizot ābolu."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Vai Karmena un Roberto arī drīkst nomizot ābolu un pārgriezt to uz pusēm?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Jā, viņi drīkst nomizot ābolu un pārgriezt to uz pusēm."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Ko bērni labprāt ēd?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Bērni labprāt ēd ābolus, bumbierus, plūmes un ķiršus."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Ēd ābolu!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Ko dara Lūsija?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Viņa ēd ābolu."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Garsijas kundze, ēdiet arī jūs ābolu!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Mamma, vai mēs drīkstam ēst šos bumbierus?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Nē, bērni, šos bumbierus jums nevajag ēst; tie nav ienākušies, tie ir neienākušies."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vārdiņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "vajadzēt, būt pienākumam",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "man vajag, man jādara"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "tev vajag, tev jādara"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "viņam vajag, viņam jādara"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "viņai vajag, viņai jādara"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "mums vajag, mums jādara"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "jums vajag, jums jādara"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "viņiem / viņām vajag"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "drīkstēt (arī: varēt)",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "es drīkstu"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "tu drīksti"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "viņš drīkst"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "viņa drīkst"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "mēs drīkstam"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "jūs drīkstat"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "viņi / viņas drīkst"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "ne",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "nazis",
+       "ipa": "el kuČIjo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "ābols",
+       "ipa": "la manTHAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "āboli",
+       "ipa": "las manTHAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "mizot",
+       "ipa": "peLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "pārgriezt uz pusēm",
+       "ipa": "parTIR por la miTAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "bumbieris",
+       "ipa": "la PEra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "bumbieri",
+       "ipa": "las PEras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "plūme",
+       "ipa": "la thiRUEla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "plūmes",
+       "ipa": "las thiRUElas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "ķirsis",
+       "ipa": "la theREtha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "ķirši",
+       "ipa": "las theREthas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "es labprāt ēdu",
+       "ipa": "me GUSta koMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "ienācies, nogatavojies",
+       "ipa": "maDUro, maDUra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "neienācies, nenogatavojies (arī: zaļš)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "ņemt",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "es ņemu",
+       "ipa": "jo KOho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "tu ņem",
+       "ipa": "tu KOhes"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "viņš ņem",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "ēst",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "es ēdu"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "tu ēd"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "viņš ēd"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "mēs ēdam"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "jūs ēdat"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "viņi / viņas ēd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*deber* — vajadzēt (pienākums)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + darbības vārda pamatforma nozīmē „vajag” pienākuma nozīmē: tā ir jādara, jo tā pieklājas vai tā liek kāds cits."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Salīdzinājums",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "vajadzēt aiz nepieciešamības"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "vajadzēt pienākuma nozīmē"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Man jāmācās, jo tas ir nepieciešams."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Man jāmācās, jo tas ir mans pienākums."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "*deber* formas",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* ir parasts darbības vārds ar galotni -er, tāpat kā *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "man vajag"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "tev vajag"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "viņam / viņai vajag"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "mums vajag"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "jums vajag"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "viņiem / viņām vajag"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — drīkstēt",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* jau zināms no 10. lekcijas kā „varēt”. Spāniski tas pats vārds nozīmē arī „drīkstēt”: *¿Puedo comer?* — Vai es drīkstu ēst? Uzsvērtajā zilbē o vietā ir ue, bet *nosotros* un *vosotros* formā paliek o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "es drīkstu"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "tu drīksti"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "viņš / viņa drīkst"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "mēs drīkstam"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "jūs drīkstat"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "viņi / viņas drīkst"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — ēst",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* loka šādi."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "es ēdu"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "tu ēd"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "viņš / viņa ēd"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "mēs ēdam"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "jūs ēdat"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "viņi / viņas ēd"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Labprāt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Vārda „labprāt” vietā spāniski saka *me gusta* + darbības vārda pamatforma (kā 14. lekcijā)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Es labprāt ēdu ķiršus."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Bērni labprāt ēd bumbierus."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "„Pārgriezt uz pusēm” spāniski ir *partir por la mitad*. Ja ābolu nenosauc vēlreiz, pamatformai pievieno *la* (to): *partirla* — pārgriezt to."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Es pārgriežu ābolu uz pusēm."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Es drīkstu to pārgriezt uz pusēm."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Ienācies — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Ienācies vai neienācies ir stāvoklis, kas mainās, tāpēc lieto *estar* (kā 10. lekcijā)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Bumbieris ir ienācies."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Bumbieri ir neienākušies."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burti ch skan kā latviešu č: *cuchillo* (kuČIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtus ll izrunā kā j: *cuchillo* (kuČIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtu c pirms e un i un burtu z Spānijā izrunā kā th: *cereza* (theREtha), *ciruela* (thiRUEla), *manzana* (manTHAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtu v izrunā kā b: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Burts g pirms e un i skan kā h: *coges* (KOhes)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas ir vesels, kas drīkst strādāt?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro ir vesels, viņš drīkst strādāt.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vai vectēvs drīkst strādāt?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nē, vectēvs nedrīkst strādāt, jo viņš ir slims.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamma, vai es drīkstu ēst plūmes?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nē, plūmes tev nevajag ēst, tās ir neienākušās.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Vai tu ēd ābolu vai bumbieri?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Es ēdu bumbieri.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kā garšo bumbieris?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Bumbieris garšo ļoti labi.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kam jāmācās?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Skolniekam jāmācās.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vai viņš grib tikt uz priekšu?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Jā, viņš grib tikt uz priekšu.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Vai bērns drīkst ņemt nazi?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Bērnam nevajag ņemt nazi, jo nazis ir ass.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

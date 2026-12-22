@@ -39,6 +39,9 @@ Izveidots 2026-12-17, **pārstrādāts 2026-12-18 pēc lietotāja lēmuma.**
 | Alma | Alma | Alma |
 | Hans Grube (die Grube — bedre) | Luis Hoyos (el hoyo — bedre) | Luiss Hojoss |
 | Herr / Frau Müller | señor / señora García | Garsijas kungs / kundze |
+| Fritz | Federico | Federiko |
+| Herta | Carmen | Karmena |
+| Grete | Lucía | Lūsija |
 Fräulein Müller — lems pie attiecīgās lekcijas (novecojušo „jaunkundze” neizmantot). Ja lekcijās atrodas vēl kāds vārds, pievieno šeit.
 
 ## Mūsdienīgie vārdi — VIENĀDI VISĀS 21 LEKCIJĀ (lietotājs 2026-12-22)
@@ -52,6 +55,10 @@ Novecojušos vācu kursa vārdus aizstāj ar mūsdienīgiem, un aizstājums ir v
 | der Knecht (kalps) | el granjero | fermeris |
 | die Magd (kalpone) | la granjera | fermere |
 | der Wagen (rati) | el coche | automašīna |
+| der Schuldiener, der Diener (skolas apkalpotājs) | el conserje | skolas apkopējs, apkopējs |
+| die Schuldienerin, die Dienerin | la conserje | skolas apkopēja, apkopēja |
+Arī: das Körbchen = la cesta pequeña (MX la canasta pequeña), die Mappe = la mochila (soma), die Klasse (telpa) = el aula (MX el salón de clases), das Stockwerk = la planta (MX el piso), die Wohnung = el piso (MX el departamento).
+Vācu kursa Pārtulko LV teikumos izlabotas kļūdas: 17. „Durvis ir platākas par logu”; 19. „daudz zemju, pilsētu, kalnu, ezeru un upju”; 21. „Es izvelku pulksteni no kabatas” (vācu kursā „nesēju”).
 Paliek: der Müller (dzirnavnieks) = el molinero; die Tinte = la tinta; der Bleistift = el lápiz (zīmulis).
 Feder un Bleistift abi = zīmulis (lietotājs 2026-12-22 16:28). Kur abi ir vienā teikumā (9. lekcija: dieser Bleistift / jene Feder; 11. lekcija: „einen Federhalter, eine Feder und einen Bleistift”, „keine Feder und keinen Bleistift”), Bleistift vietā → dzēšgumija (la goma de borrar).
 

@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Lekcija 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Divdesmit pirmā lekcija: ¿de dónde? (no kurienes?), ¿adónde? un ¿dónde?, prievārdi de, desde un con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksts / Lasīšana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Malkas cirtēji strādā šķūnī."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Viņi zāģē un skalda malku."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Viņiem ir zāģi un cirvji."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Divi vīri zāģē ar vienu zāģi; viens vīrs skalda malku ar cirvi."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Tēvs ir laukā."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Viņš nāk no lauka."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Viņam rokā ir cirvis."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Viņš grib iet uz šķūni."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Viņš grib palīdzēt malkas cirtējiem."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Kāds vīrs kāpj lejā no kalna."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Viņš iet pāri tiltam un nonāk pagalmā."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Viņš grib runāt ar tēvu."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Māte iznāk no mājas."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Viņa iet uz pagalmu un sauc tēvu."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Tēvs iznāk no šķūņa."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Viņš sveicina vīru un kopā ar viņu ieiet istabā."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "Fermere iznāk no virtuves."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Viņai jāatnes piens."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Viņa steidzas uz pagrabu."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Viņa paņem pienu."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Viņa kāpj ārā no pagraba ar spaini."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Viņa iet atpakaļ uz virtuvi."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Viņa čakli strādā virtuvē."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vārdiņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "malkas cirtējs",
+       "ipa": "el leņaDOR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "zāģēt",
+       "ipa": "seRRAR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "skaldīt malku",
+       "ipa": "parTIR LEņa"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "cirvis",
+       "ipa": "el Ača"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "no",
+       "ipa": "de"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "no (no kādas vietas)",
+       "ipa": "DESde"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "ar",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "palīdzēt",
+       "ipa": "ajuDAR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "iziet, iznākt no",
+       "ipa": "saLIR de"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "es izeju",
+       "ipa": "jo SALgo"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "tu izej",
+       "ipa": "tu SAles"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "viņš iziet",
+       "ipa": "el SAle"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "kāpt lejā no",
+       "ipa": "baHAR de"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "saukt",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "aiziet pēc, atnest",
+       "ipa": "ir a busKAR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "skriet, steigties",
+       "ipa": "koRRER"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "atgriezties, iet atpakaļ",
+       "ipa": "bolBER"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "atrast",
+       "ipa": "enkonTRAR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "redzēt",
+       "ipa": "ber"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "tu redzi",
+       "ipa": "tu bes"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "viņš redz",
+       "ipa": "el be"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "čakli",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "šķūnis",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "lauks",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "kalns",
+       "ipa": "la monTAņa"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "tilts",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "pagalms",
+       "ipa": "el PAtjo"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "pagrabs",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "virtuve",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "piens",
+       "ipa": "la LEče"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "spainis",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "zāģis",
+       "ipa": "la SJErra"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "nonākt, pienākt",
+       "ipa": "jeGAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "no, iz"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "no (no kādas vietas, kopš)"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "ar"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "ar vīru"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "no lauka"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "no virtuves"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Lietvārds pēc prievārda nemainās. *de* + *el* = *del* (19. un 20. lekcija)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "No kurienes? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Vācu valodā „no” ir divi vārdi (aus un von), spāniski pietiek ar vienu — *de*. Kā kustība notiek, rāda darbības vārds: *salir de* — iziet no, *sacar de* — izņemt no, *bajar de* — kāpt lejā no, *quitar de* — noņemt no."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "Fermere ir virtuvē."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "No kurienes viņa iznāk?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Viņa iznāk no virtuves."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Grāmata ir skapī."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Es izņemu grāmatu no skapja."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "Zēns ir uz jumta."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Viņš kāpj lejā no jumta."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Es noņemu grāmatu no skapja."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "No kurienes viņš nāk? — No lauka."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Kurp viņš iet? — Uz šķūni."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Kur viņš strādā? — Šķūnī."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "No kāda cilvēka — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ja nāk no kāda cilvēka (no viņa mājām), spāniski saka *de casa de*: *Venimos de casa del amigo.* — Mēs nākam no drauga."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Materiāls",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Materiālu, no kā kaut kas ir, sauc ar *de* (20. lekcija)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Durvis ir no koka."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Logi ir no stikla."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "Spilveni ir no spalvām."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "No vilnas taisa drēbes."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* un *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* nozīmē „atgriezties, iet atpakaļ”. *volver a* + darbības vārda pamatforma nozīmē „atkal darīt” (17. lekcija)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Viņa iet atpakaļ uz virtuvi."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Viņa atkal strādā."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — iziet",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*salir* „es” formā ir *salgo*, pārējās formas ir parastas (kā *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "es izeju"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "tu izej"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "viņš / viņa iziet"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "mēs izejam"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "jūs izejat"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "viņi / viņas iziet"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* ir sieviešu dzimtes vārds, bet tāpat kā *el agua* vienskaitlī saka *el hacha*, *un hacha*. Daudzskaitlī — *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtu h neizrunā, bet ch skan kā č: *hacha* (Ača)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ skan kā ņ: *leñador* (leņaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtus ll izrunā kā j: *llegar* (jeGAR), *llamar* (jaMAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtus rr izrunā ar vairākiem mēles sitieniem: *serrar* (seRRAR), *correr* (koRRER)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Burtu j izrunā kā h: *bajar* (baHAR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vingrinājums",
+   "intro": "Atbildi pēc lasīšanas teksta.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "jautājums → atbilde"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "jautājums → atbilde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Visas burtnīcas ir somā.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Es izņemu burtnīcas no somas.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Es izvelku pulksteni no kabatas.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Spainis ar pienu stāv pagrabā.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Es nesu spaini no pagraba.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Es noņemu cepuri no galvas.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Bilde karājas pie sienas.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Tēvs noņem bildi no sienas.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Notis atrodas uz klavierēm.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Es noņemu notis no klavierēm.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Mēs nākam no drauga.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mēs nākam no draudzenes.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mēs nākam no skolotāja.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Visi nāk no drauga, no draudzenes, no skolotāja.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
