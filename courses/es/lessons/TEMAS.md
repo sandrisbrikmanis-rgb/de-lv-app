@@ -7,10 +7,27 @@ Izveidots 2026-12-17, **pārstrādāts 2026-12-18 pēc lietotāja lēmuma.**
 - tās pašas sadaļas tādā pašā secībā (piem. 1. lekcija: Darbības vārdi tagadnē, Vārdiņi, Izruna, Gramatika, Pārtulko; no 2. lekcijas: Dialogi / teikumi, Vārdi, Izruna, Gramatika, Pārtulko);
 - tie paši darbības vārdi, vārdiņi, piemēri un dialogi, tikai spāniski (vārdi — kursa saraksta spāņu atbilsme tam pašam vācu vārdam);
 - vārdi krājas: 2. lekcijā atkārtojas 1. lekcijas vārdi un nāk klāt jauni u. t. t.; lekcijā lieto tikai jau mācītos vārdus;
-- **Pārtulko kartīšu latviešu teksts ir tieši tāds pats kā vācu kursā** (arī vārdi Albert, Marta, Pauls, Marija) → esošos tulkojumus 31 valodā var ņemt no vācu kursa;
+- **Pārtulko kartīšu latviešu teksts ir tāds pats kā vācu kursā, tikai ar citiem cilvēku vārdiem** → esošos tulkojumus 31 valodā var ņemt no vācu kursa un nomainīt tikai vārdus;
+- **Cilvēku vārdi — mācāmās valodas valstij atbilstoši** (lietotājs 2026-12-22): spāņu kursā spāņu vārdi, angļu kursā angļu, franču — franču u. t. t. Vienai vācu personai visā kursā viens un tas pats vārds. Meksikas variantā tie paši vārdi (tie ir izplatīti arī Meksikā). Latviešu tekstā vārds latviešu rakstībā (María → Marija).
 - Gramatikā un izrunā tā pati tēma, bet skaidrojums atbilst spāņu valodai. Ja vācu likums spāņu valodā nav (der/die/das, locījumi), to aizstāj ar tuvāko spāņu tēmu (tabula zemāk).
 - Abi varianti uzreiz: pamats Spānija, Meksikas atšķirības `variants/mx/lessons/lv/` (vosotros → ustedes, estar de pie → estar parado, c/z → s u. c.).
 - Iepriekšējais saraksts ar jaunām tēmām („Sveiki! Kas tu esi?” u. c.) ATCELTS.
+
+## Cilvēku vārdi (vācu → spāņu; LV tekstā)
+| Vācu kursā | Spāņu kursā | Latviešu tekstā |
+|---|---|---|
+| Albert | Alberto | Alberto |
+| Marta | Marta | Marta |
+| Paul (Pauls) | Pablo | Pablo |
+| Marie (Marija) | María | Marija |
+| Anna | Ana | Ana |
+| Hans | Luis | Luiss |
+| Franz | Pedro | Pedro |
+| Olga | Elena | Elena |
+| Max | Mario | Mario |
+| Robert | Roberto | Roberto |
+| Herr / Frau Müller | señor / señora García | Garsijas kungs / kundze |
+Fräulein Müller — lems pie attiecīgās lekcijas (novecojušo „jaunkundze” neizmantot). Ja lekcijās atrodas vēl kāds vārds, pievieno šeit.
 
 ## Gramatikas lapas (6) — kā vācu kursā
 1. Artikuli (kā vācu lapa: piemēri, Bieži EL, Bieži LA; DAS vietā — daudzskaitlis LOS/LAS un el agua; izņēmumi)

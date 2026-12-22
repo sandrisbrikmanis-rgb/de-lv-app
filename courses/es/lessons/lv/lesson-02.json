@@ -7,13 +7,13 @@
   {"key": "dialogi", "title": "Dialogi / teikumi", "groups": [
    {"items": [
     {"id": "d.1", "es": "¿Juegas? No, no juego, trabajo.", "lv": "Vai tu spēlē? Nē, es nespēlēju, es strādāju."},
-    {"id": "d.2", "es": "Paul no pregunta, trabaja.", "lv": "Pauls nejautā, viņš strādā."},
+    {"id": "d.2", "es": "Pablo no pregunta, trabaja.", "lv": "Pablo nejautā, viņš strādā."},
     {"id": "d.3", "es": "¿Trabajas? No, no trabajo, canto.", "lv": "Vai tu strādā? Nē, es nestrādāju, es dziedu."},
-    {"id": "d.4", "es": "¿Qué hace Paul? Juega.", "lv": "Ko dara Pauls? Viņš spēlē."},
-    {"id": "d.5", "es": "¿Qué hace Marie? Canta.", "lv": "Ko dara Marija? Viņa dzied."},
-    {"id": "d.6", "es": "Paul juega, pero Marie canta.", "lv": "Pauls spēlē, bet Marija dzied."},
+    {"id": "d.4", "es": "¿Qué hace Pablo? Juega.", "lv": "Ko dara Pablo? Viņš spēlē."},
+    {"id": "d.5", "es": "¿Qué hace María? Canta.", "lv": "Ko dara Marija? Viņa dzied."},
+    {"id": "d.6", "es": "Pablo juega, pero María canta.", "lv": "Pablo spēlē, bet Marija dzied."},
     {"id": "d.7", "es": "¿Cantáis? No, no cantamos, trabajamos.", "lv": "Vai jūs dziedat? Nē, mēs nedziedam, mēs strādājam."},
-    {"id": "d.8", "es": "¿Qué hacen Paul y Marie? Preguntan. No responden.", "lv": "Ko dara Pauls un Marija? Viņi jautā. Viņi neatbild."},
+    {"id": "d.8", "es": "¿Qué hacen Pablo y María? Preguntan. No responden.", "lv": "Ko dara Pablo un Marija? Viņi jautā. Viņi neatbild."},
     {"id": "d.9", "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.", "lv": "Kas strādā? Mēs strādājam. Mēs rēķinām un zīmējam."},
     {"id": "d.10", "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.", "lv": "Viņi nāk, jautā, atbild, strādā, spēlē, dzied, iet."}]}
   ]},
@@ -30,7 +30,7 @@
     {"id": "v.9", "es": "responder", "ipa": "responDER", "lv": "atbildēt"},
     {"id": "v.10", "es": "hacer cuentas", "ipa": "aTHER KUENtas", "lv": "rēķināt"},
     {"id": "v.11", "es": "dibujar", "ipa": "dibuHAR", "lv": "zīmēt"},
-    {"id": "v.12", "es": "Marie", "lv": "Marija"}]}
+    {"id": "v.12", "es": "María", "ipa": "maRIa", "lv": "Marija"}]}
   ]},
   {"key": "izruna", "title": "Izruna", "groups": [
    {"items": [
@@ -88,16 +88,16 @@
   {"key": "partulko", "title": "Pārtulko", "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.", "groups": [
    {"items": [
     {"id": "t.1", "type": "translate", "lv": "Kas jautā?", "es": "¿Quién pregunta?"},
-    {"id": "t.2", "type": "translate", "lv": "Pauls jautā.", "es": "Paul pregunta."},
+    {"id": "t.2", "type": "translate", "lv": "Pablo jautā.", "es": "Pablo pregunta."},
     {"id": "t.3", "type": "translate", "lv": "Viņi jautā.", "es": "Ellos preguntan.", "also": ["Preguntan."]},
-    {"id": "t.4", "type": "translate", "lv": "Vai Pauls atbild?", "es": "¿Responde Paul?"},
+    {"id": "t.4", "type": "translate", "lv": "Vai Pablo atbild?", "es": "¿Responde Pablo?"},
     {"id": "t.5", "type": "translate", "lv": "Nē, viņš neatbild, viņš jautā.", "es": "No, él no responde, pregunta.", "also": ["No, no responde, pregunta."]},
-    {"id": "t.6", "type": "translate", "lv": "Vai Pauls un Marija dzied?", "es": "¿Cantan Paul y Marie?"},
+    {"id": "t.6", "type": "translate", "lv": "Vai Pablo un Marija dzied?", "es": "¿Cantan Pablo y María?"},
     {"id": "t.7", "type": "translate", "lv": "Nē, viņi nedzied, viņi rēķina.", "es": "No, no cantan, hacen cuentas.", "also": ["No, ellos no cantan, hacen cuentas."]},
     {"id": "t.8", "type": "translate", "lv": "Ko tu dari?", "es": "¿Qué haces?"},
     {"id": "t.9", "type": "translate", "lv": "Es stāvu un dziedu.", "es": "Estoy de pie y canto."},
     {"id": "t.10", "type": "translate", "lv": "Vai jūs zīmējat?", "es": "¿Dibujáis?", "also": ["¿Dibujáis vosotros?"]},
-    {"id": "t.11", "type": "translate", "lv": "Jā, mēs zīmējam, bet Marija spēlē.", "es": "Sí, dibujamos, pero Marie juega."},
+    {"id": "t.11", "type": "translate", "lv": "Jā, mēs zīmējam, bet Marija spēlē.", "es": "Sí, dibujamos, pero María juega."},
     {"id": "t.12", "type": "translate", "lv": "Ko jūs darāt?", "es": "¿Qué hacéis?"},
     {"id": "t.13", "type": "translate", "lv": "Mēs nākam un atbildam.", "es": "Venimos y respondemos."},
     {"id": "t.14", "type": "translate", "lv": "Kas iet?", "es": "¿Quién va?"},

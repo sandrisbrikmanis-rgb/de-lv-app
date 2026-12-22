@@ -35,11 +35,11 @@
     {"id": "k4.6", "es": "ellos / ellas cantan", "lv": "viņi / viņas dzied"}]},
    {"title": "Piemēri", "items": [
     {"id": "p.1", "es": "¿Estás de pie? Sí, estoy de pie.", "lv": "Vai tu stāvi? Jā, es stāvu."},
-    {"id": "p.2", "es": "¿Está Albert de pie? Sí, está de pie.", "lv": "Vai Albert stāv? Jā, viņš stāv."},
+    {"id": "p.2", "es": "¿Está Alberto de pie? Sí, está de pie.", "lv": "Vai Alberto stāv? Jā, viņš stāv."},
     {"id": "p.3", "es": "¿Está Marta de pie? Sí, está de pie.", "lv": "Vai Marta stāv? Jā, viņa stāv."},
-    {"id": "p.4", "es": "¿Quién viene y canta? Albert y Marta vienen y cantan.", "lv": "Kas nāk un dzied? Albert un Marta nāk un dzied."},
+    {"id": "p.4", "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.", "lv": "Kas nāk un dzied? Alberto un Marta nāk un dzied."},
     {"id": "p.5", "es": "¿Vais vosotros? Sí, vamos.", "lv": "Vai jūs ejat? Jā, mēs ejam."},
-    {"id": "p.6", "es": "¿Quién está de pie y canta? Albert y Marta están de pie y cantan.", "lv": "Kas stāv un dzied? Albert un Marta stāv un dzied."}]}
+    {"id": "p.6", "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.", "lv": "Kas stāv un dzied? Alberto un Marta stāv un dzied."}]}
   ]},
   {"key": "vardini", "title": "Vārdiņi", "intro": "Vārdu aptuvenā izruna ir dota iekavās ar latviešu burtiem. Ar lielajiem burtiem rakstīta uzsvērtā zilbe. To jāievēro arī turpmākajās lekcijās.", "groups": [
    {"items": [
@@ -110,7 +110,7 @@
     {"id": "t.8", "type": "translate", "lv": "Jā, viņš stāv.", "es": "Sí, él está de pie.", "also": ["Sí, está de pie."]},
     {"id": "t.9", "type": "translate", "lv": "Mēs ejam.", "es": "Nosotros vamos."},
     {"id": "t.10", "type": "translate", "lv": "Vai jūs ejat?", "es": "¿Vais vosotros?", "also": ["¿Vais?"]},
-    {"id": "t.11", "type": "translate", "lv": "Albert un Marta nāk un iet.", "es": "Albert y Marta vienen y van."}]}
+    {"id": "t.11", "type": "translate", "lv": "Alberto un Marta nāk un iet.", "es": "Alberto y Marta vienen y van."}]}
   ]}
  ]
 }
