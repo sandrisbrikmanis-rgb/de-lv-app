@@ -1,0 +1,752 @@
+{
+ "id": "lesson17",
+ "title": "Oppitunti 17",
+ "subtitle": "con, ¿con qué? / ¿con quién?, volver a",
+ "intro": "Seitsemästoista oppitunti: con (kanssa, -lla/-llä), ¿con qué? / ¿con quién?, conmigo / contigo ja volver a (taas).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El niño tiene una pala.",
+       "lv": "Pojalla on lapio."
+      },
+      {
+       "id": "d.2",
+       "es": "Quiere cavar un hoyo.",
+       "lv": "Hän haluaa kaivaa kuopan."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Con qué cava el hoyo?",
+       "lv": "Millä hän kaivaa kuoppaa?"
+      },
+      {
+       "id": "d.4",
+       "es": "Cava el hoyo con la pala.",
+       "lv": "Hän kaivaa kuoppaa lapiolla."
+      },
+      {
+       "id": "d.5",
+       "es": "La niña tiene una pelota.",
+       "lv": "Tytöllä on pallo."
+      },
+      {
+       "id": "d.6",
+       "es": "La niña juega con la pelota.",
+       "lv": "Tyttö leikkii pallolla."
+      },
+      {
+       "id": "d.7",
+       "es": "Lanza la pelota.",
+       "lv": "Hän heittää palloa."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Con qué vuelve a atrapar la pelota la niña?",
+       "lv": "Millä tyttö nappaa pallon taas?"
+      },
+      {
+       "id": "d.9",
+       "es": "La niña vuelve a atrapar la pelota con las manos.",
+       "lv": "Tyttö nappaa pallon taas käsillä."
+      },
+      {
+       "id": "d.10",
+       "es": "El conserje tiene una escoba.",
+       "lv": "Vahtimestarilla on luuta."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Con qué barre el suelo?",
+       "lv": "Millä hän lakaisee lattian?"
+      },
+      {
+       "id": "d.12",
+       "es": "Barre el suelo con la escoba.",
+       "lv": "Hän lakaisee lattian luudalla."
+      },
+      {
+       "id": "d.13",
+       "es": "La conserje tiene un trapo.",
+       "lv": "Naisvahtimestarilla on rätti."
+      },
+      {
+       "id": "d.14",
+       "es": "Quita el polvo con el trapo.",
+       "lv": "Hän pyyhkii pölyt rätillä."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Quién ayuda a la conserje?",
+       "lv": "Kuka auttaa naisvahtimestaria?"
+      },
+      {
+       "id": "d.16",
+       "es": "La hermana ayuda a la conserje.",
+       "lv": "Sisar auttaa naisvahtimestaria."
+      },
+      {
+       "id": "d.17",
+       "es": "La conserje le da las gracias a la hermana.",
+       "lv": "Naisvahtimestari kiittää sisarta."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Kenen kanssa veli puhuu?"
+      },
+      {
+       "id": "d.19",
+       "es": "Habla con el amigo, con la amiga, con la niña.",
+       "lv": "Hän puhuu ystävän kanssa, ystävättären kanssa, tytön kanssa."
+      },
+      {
+       "id": "d.20",
+       "es": "Habla con los amigos, con las amigas, con las niñas.",
+       "lv": "Hän puhuu ystävien kanssa, ystävättärien kanssa, tyttöjen kanssa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la pala",
+       "lv": "lapio",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.2",
+       "es": "el hoyo",
+       "lv": "kuoppa",
+       "ipa": "el Ojo"
+      },
+      {
+       "id": "v.3",
+       "es": "cavar",
+       "lv": "kaivaa",
+       "ipa": "kaBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "¿con qué?",
+       "lv": "millä? (esineistä)",
+       "ipa": "kon KE"
+      },
+      {
+       "id": "v.5",
+       "es": "la pelota",
+       "lv": "pallo",
+       "ipa": "la peLOta"
+      },
+      {
+       "id": "v.6",
+       "es": "lanzar",
+       "lv": "heittää",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.7",
+       "es": "atrapar",
+       "lv": "napata, ottaa kiinni",
+       "ipa": "atraPAR"
+      },
+      {
+       "id": "v.8",
+       "es": "volver a atrapar",
+       "lv": "napata taas",
+       "ipa": "bolBER a atraPAR"
+      },
+      {
+       "id": "v.9",
+       "es": "otra vez",
+       "lv": "taas, jälleen",
+       "ipa": "Otra beth"
+      },
+      {
+       "id": "v.10",
+       "es": "el conserje",
+       "lv": "(koulun) vahtimestari",
+       "ipa": "el konSERhe"
+      },
+      {
+       "id": "v.11",
+       "es": "la conserje",
+       "lv": "(koulun) naisvahtimestari",
+       "ipa": "la konSERhe"
+      },
+      {
+       "id": "v.12",
+       "es": "la escoba",
+       "lv": "luuta",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.13",
+       "es": "barrer",
+       "lv": "lakaista",
+       "ipa": "baRRER"
+      },
+      {
+       "id": "v.14",
+       "es": "el suelo",
+       "lv": "lattia",
+       "ipa": "el SUElo"
+      },
+      {
+       "id": "v.15",
+       "es": "el trapo",
+       "lv": "rätti",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.16",
+       "es": "limpiar",
+       "lv": "puhdistaa, pyyhkiä",
+       "ipa": "limPJAR"
+      },
+      {
+       "id": "v.17",
+       "es": "quitar el polvo",
+       "lv": "pyyhkiä pölyt",
+       "ipa": "kiTAR el POLbo"
+      },
+      {
+       "id": "v.18",
+       "es": "ayudar",
+       "lv": "auttaa",
+       "ipa": "ajuDAR"
+      },
+      {
+       "id": "v.19",
+       "es": "dar las gracias",
+       "lv": "kiittää",
+       "ipa": "dar las GRAthjas"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "ystävä",
+       "ipa": "el aMIgo"
+      },
+      {
+       "id": "v.21",
+       "es": "la amiga",
+       "lv": "ystävätär",
+       "ipa": "la aMIga"
+      },
+      {
+       "id": "v.22",
+       "es": "las amigas",
+       "lv": "ystävättäret",
+       "ipa": "las aMIgas"
+      },
+      {
+       "id": "v.23",
+       "es": "con",
+       "lv": "kanssa, -lla/-llä",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.24",
+       "es": "¿con quién?",
+       "lv": "kenen kanssa? (ihmisistä)",
+       "ipa": "kon KJEN"
+      },
+      {
+       "id": "v.25",
+       "es": "el polvo",
+       "lv": "pöly",
+       "ipa": "el POLbo"
+      },
+      {
+       "id": "v.26",
+       "es": "el hermano",
+       "lv": "veli",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.27",
+       "es": "la hermana",
+       "lv": "sisko, sisar",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.28",
+       "es": "conmigo, contigo",
+       "lv": "minun kanssani, sinun kanssasi",
+       "ipa": "konMIgo, konTIgo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "*con* — kanssa, -lla/-llä",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Prepositio *con* tarkoittaa ihmisistä ”kanssa” ja välineistä -lla/-llä. Substantiivi ei muutu sen jälkeen: *con el amigo* — ystävän kanssa, *con los amigos* — ystävien kanssa."
+      }
+     ],
+     "id": "g-con"
+    },
+    {
+     "title": "*¿con quién?* / *¿con qué?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Espanjassa on kaksi kysymystä, kuten suomessakin: *¿con quién?* — kenen kanssa? (ihmisistä), *¿con qué?* — millä? (esineistä)."
+      },
+      {
+       "id": "g2.2",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Kenen kanssa veli puhuu?"
+      },
+      {
+       "id": "g2.3",
+       "es": "¿Con qué cava el niño el hoyo?",
+       "lv": "Millä poika kaivaa kuoppaa?"
+      }
+     ],
+     "id": "g-conq"
+    },
+    {
+     "title": "*con* + substantiivi",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "con la pala",
+       "lv": "lapiolla"
+      },
+      {
+       "id": "g3.2",
+       "es": "con la pelota",
+       "lv": "pallolla"
+      },
+      {
+       "id": "g3.3",
+       "es": "con la escoba",
+       "lv": "luudalla"
+      },
+      {
+       "id": "g3.4",
+       "es": "con el trapo",
+       "lv": "rätillä"
+      },
+      {
+       "id": "g3.5",
+       "es": "con la amiga",
+       "lv": "ystävättären kanssa"
+      },
+      {
+       "id": "g3.6",
+       "es": "con la hermana",
+       "lv": "sisaren kanssa"
+      },
+      {
+       "id": "g3.7",
+       "es": "con las manos",
+       "lv": "käsillä"
+      },
+      {
+       "id": "g3.8",
+       "es": "con los amigos",
+       "lv": "ystävien kanssa"
+      },
+      {
+       "id": "g3.9",
+       "es": "con las amigas",
+       "lv": "ystävättärien kanssa"
+      },
+      {
+       "id": "g3.10",
+       "es": "con las niñas",
+       "lv": "tyttöjen kanssa"
+      }
+     ],
+     "id": "g-conl"
+    },
+    {
+     "title": "*conmigo*, *contigo*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*con* + *yo* on *conmigo* (minun kanssani), *con* + *tú* on *contigo* (sinun kanssasi). Muut muodot ovat säännöllisiä: *con él*, *con ella*, *con nosotros*, *con ellos*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿Juegas conmigo?",
+       "lv": "Leikitkö minun kanssani?"
+      },
+      {
+       "id": "g4.3",
+       "es": "Sí, juego contigo.",
+       "lv": "Kyllä, leikin sinun kanssasi."
+      }
+     ],
+     "id": "g-conmigo"
+    },
+    {
+     "title": "*volver a* — taas",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*volver a* + verbin perusmuoto tarkoittaa ”tehdä taas”. Painollisessa tavussa kirjaimen o tilalla on ue (kuten verbissä *poder*)."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo vuelvo a atrapar",
+       "lv": "minä nappaan taas"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú vuelves a atrapar",
+       "lv": "sinä nappaat taas"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella vuelve a atrapar",
+       "lv": "hän nappaa taas"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros volvemos a atrapar",
+       "lv": "me nappaamme taas"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros volvéis a atrapar",
+       "lv": "te nappaatte taas"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas vuelven a atrapar",
+       "lv": "he nappaavat taas"
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "Säännölliset verbit",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*cavar*, *lanzar*, *atrapar*, *ayudar*, *limpiar* ja *quitar* taipuvat kuten *cantar* (oppitunti 1); *barrer* taipuu kuten *comer*."
+      },
+      {
+       "id": "g6.2",
+       "es": "yo lanzo, tú lanzas, él lanza",
+       "lv": "minä heitän, sinä heität, hän heittää"
+      },
+      {
+       "id": "g6.3",
+       "es": "yo barro, tú barres, él barre",
+       "lv": "minä lakaisen, sinä lakaiset, hän lakaisee"
+      }
+     ],
+     "id": "g-parastie"
+    },
+    {
+     "title": "*barrer* / *limpiar*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*barrer* tarkoittaa lakaista, *limpiar* pyyhkiä tai puhdistaa."
+      },
+      {
+       "id": "g7.2",
+       "es": "barrer",
+       "lv": "lakaista"
+      },
+      {
+       "id": "g7.3",
+       "es": "Barremos con la escoba.",
+       "lv": "Lakaisemme luudalla."
+      },
+      {
+       "id": "g7.4",
+       "es": "limpiar, quitar el polvo",
+       "lv": "pyyhkiä rätillä, pyyhkiä pölyt"
+      },
+      {
+       "id": "g7.5",
+       "es": "Quitamos el polvo.",
+       "lv": "Pyyhimme pölyt."
+      },
+      {
+       "id": "g7.6",
+       "es": "Limpiamos la pizarra.",
+       "lv": "Pyyhimme liitutaulun."
+      }
+     ],
+     "id": "g-barrer"
+    },
+    {
+     "title": "Kiittää ja auttaa",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Verbien *ayudar* ja *dar las gracias* jälkeen ihminen mainitaan prepositiolla *a*: *ayudar a la conserje* — auttaa naisvahtimestaria, *dar las gracias a la hermana* — kiittää sisarta."
+      }
+     ],
+     "id": "g-ayudar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjain v ääntyy kuin b: *cavar* (kaBAR), *volver* (bolBER)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjaimet rr äännetään voimakkaana ja täryisenä r:nä: *barrer* (baRRER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjain j ääntyy kuin h: *conserje* (konSERhe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjain z ääntyy Espanjassa kuin th: *lanzar* (lanTHAR), *vez* (beth)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Kirjaimet qu ääntyvät kuin k: *quitar* (kiTAR), *¿con qué?* (kon KE)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Vastaa yksikössä, sitten monikossa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿A quién ve el granjero? (el cazador, el molinero, el carpintero) → El granjero ve al cazador, al molinero, al carpintero. → El granjero ve a los cazadores, a los molineros, a los carpinteros.",
+       "lv": "kysymys → yksikkö → monikko"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Qué ve el granjero? (la escoba, la pala, el jardín) → El granjero ve la escoba, la pala, el jardín. → El granjero ve las escobas, las palas, los jardines.",
+       "lv": "kysymys → yksikkö → monikko"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Con quién habla el granjero? (el primo, la prima, la niña) → El granjero habla con el primo, con la prima, con la niña. → El granjero habla con los primos, con las primas, con las niñas.",
+       "lv": "kysymys → yksikkö → monikko"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "lv": "kysymys → yksikkö → monikko"
+      },
+      {
+       "id": "u.5",
+       "es": "¿A quién ayuda el granjero? (este carpintero, aquella mujer, la joven) → El granjero ayuda a este carpintero, a aquella mujer, a la joven. → El granjero ayuda a estos carpinteros, a aquellas mujeres, a las jóvenes.",
+       "lv": "kysymys → yksikkö → monikko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kumpi on leveämpi, ovi vai ikkuna?",
+       "es": "¿Qué es más ancho, la puerta o la ventana?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ovi on leveämpi kuin ikkuna.",
+       "es": "La puerta es más ancha que la ventana."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Minkä tyttö pyyhkii puhtaaksi?",
+       "es": "¿Qué limpia la niña?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tyttö pyyhkii liitutaulun puhtaaksi.",
+       "es": "La niña limpia la pizarra."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Millä tyttö pyyhkii pölyt pois?",
+       "es": "¿Con qué quita la niña el polvo?",
+       "also": [
+        "¿Con qué quita el polvo la niña?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kenen kanssa tyttö puhuu?",
+       "es": "¿Con quién habla la niña?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hän puhuu puutarhurin kanssa.",
+       "es": "Habla con el jardinero."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Puhuuko hän ystävän kanssa?",
+       "es": "¿Habla con el amigo?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ei, hän puhuu ystävien kanssa.",
+       "es": "No, habla con los amigos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ketä poika auttaa?",
+       "es": "¿A quién ayuda el niño?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hän auttaa puutarhuria.",
+       "es": "Ayuda al jardinero."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Millä hän leikkaa paperin kahtia?",
+       "es": "¿Con qué corta el papel por la mitad?",
+       "also": [
+        "¿Con qué corta el papel?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hän leikkaa paperin saksilla kahtia.",
+       "es": "Corta el papel por la mitad con las tijeras.",
+       "also": [
+        "Corta el papel con las tijeras."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Millä veli piirtää?",
+       "es": "¿Con qué dibuja el hermano?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hän piirtää lyijykynällä ja liidulla.",
+       "es": "Dibuja con el lápiz y con la tiza."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Millä pidät lapiota?",
+       "es": "¿Con qué sostienes la pala?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Pidän lapiota kädellä.",
+       "es": "Sostengo la pala con la mano."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Millä me teemme työtä?",
+       "es": "¿Con qué trabajamos?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Teemme työtä käsillä.",
+       "es": "Trabajamos con las manos."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Millä me näemme?",
+       "es": "¿Con qué vemos?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Näemme silmillä.",
+       "es": "Vemos con los ojos."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Millä me kuulemme?",
+       "es": "¿Con qué oímos?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Kuulemme korvilla.",
+       "es": "Oímos con los oídos.",
+       "also": [
+        "Oímos con las orejas."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Kenen kanssa veli menee?",
+       "es": "¿Con quién va el hermano?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Veli menee isän kanssa, äidin kanssa, opettajan kanssa, sedän kanssa, tädin kanssa, serkkupojan kanssa, serkkutytön kanssa.",
+       "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

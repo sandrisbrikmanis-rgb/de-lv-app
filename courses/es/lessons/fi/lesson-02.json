@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Oppitunti 2",
+ "subtitle": "Dialogit, sanasto, ääntäminen, kielioppi ja kääntäminen",
+ "intro": "Toinen oppitunti: dialogit, sanasto, ääntäminen, kielioppi ja kääntäminen. Tässä kerrataan myös oppitunnin 1 sanoja.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Leikitkö sinä? Ei, minä en leiki, minä teen työtä."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo ei kysy, hän tekee työtä."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Teetkö sinä työtä? Ei, minä en tee työtä, minä laulan."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Mitä Pablo tekee? Hän leikkii."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Mitä María tekee? Hän laulaa."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo leikkii, mutta María laulaa."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Laulatteko te? Ei, me emme laula, me teemme työtä."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Mitä Pablo ja María tekevät? He kysyvät. He eivät vastaa."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kuka tekee työtä? Me teemme työtä. Me laskemme laskuja ja piirrämme."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "He tulevat, kysyvät, vastaavat, tekevät työtä, leikkivät, laulavat, menevät."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "huGAR",
+       "lv": "leikkiä; pelata"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "ei"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "ei"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaHAR",
+       "lv": "tehdä työtä"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTAR",
+       "lv": "kysyä"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Athe",
+       "lv": "mitä hän tekee?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Athen",
+       "lv": "mitä he tekevät?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "mutta"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "vastata"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KUENtas",
+       "lv": "laskea laskuja"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuHAR",
+       "lv": "piirtää"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIa",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjain j ääntyy kuin suomen h, mutta voimakkaammin, vähän kuin h sanassa ”vahti”: *jugar* (huGAR), *trabajar* (trabaHAR), *dibujar* (dibuHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjainta h ei äännetä: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjain c ennen kirjaimia e ja i äännetään Espanjassa kielenkärki hampaiden välissä, kuten th englannin sanassa ”think”. Suluissa merkitsemme sen th: *hace* (Athe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjain g ennen kirjaimia a, o ja u ääntyy kuin g sanassa ”gorilla”: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "1. Verbit, joiden lopussa on -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Kun verbin lopussa on -er, päätteet ovat -o, -es, -e, -emos, -éis, -en. Kun lopussa on -ar (kuten *trabajar*), päätteet ovat samat kuin verbillä *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "minä vastaan"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "sinä vastaat"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "hän vastaa"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "me vastaamme"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "te vastaatte"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "he vastaavat"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "minä teen työtä"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "sinä teet työtä"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "hän tekee työtä"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "me teemme työtä"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "te teette työtä"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "he tekevät työtä"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — tehdä",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Vain *yo hago* on epäsäännöllinen muoto."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "minä teen"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "sinä teet"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "hän tekee"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "me teemme"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "te teette"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "he tekevät"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — leikkiä, pelata",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Painollisessa tavussa u muuttuu: tilalla on ue. Muodoissa *nosotros* ja *vosotros* paino on päätteellä, joten niissä säilyy u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "minä leikin"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "sinä leikit"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "hän leikkii"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "me leikimme"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "te leikitte"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "he leikkivät"
+      }
+     ]
+    },
+    {
+     "title": "2. Kysymyssana",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Kun kysymys alkaa kysymyssanalla, esimerkiksi mitä? kuka? mikä? miksi?, verbi tulee heti kysymyssanan jälkeen. Kysymyssanoissa on painomerkki: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Mitä sinä teet?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Mitä hän tekee?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Mitä hän tekee?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Mitä he tekevät?"
+      }
+     ]
+    },
+    {
+     "title": "3. Kielto sanalla no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Kieltosana *no* pannaan suoraan verbin eteen."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Hän ei tule."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "He eivät laula."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Vastauksessa *no* voi olla kahdesti: ensimmäinen on vastaus ”ei”, toinen kieltää verbin (”en”, ”et”, ”ei”…)."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Ei, minä en leiki."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kuka kysyy?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo kysyy.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "He kysyvät.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Vastaako Pablo?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ei, hän ei vastaa, hän kysyy.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Laulavatko Pablo ja María?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ei, he eivät laula, he laskevat laskuja.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mitä sinä teet?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Minä seison ja laulan.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Piirrättekö te?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kyllä, me piirrämme, mutta María leikkii.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mitä te teette?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Me tulemme ja vastaamme.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kuka menee?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Me menemme.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

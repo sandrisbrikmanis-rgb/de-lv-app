@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Oppitunti 16",
+ "subtitle": "kenelle? — a, le / les, dar, acercarse",
+ "intro": "Kuudestoista oppitunti: kenelle? (a, al, le, les), dar, acercarse ja harjoituksia.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Kenelle isä antaa kirjan lahjaksi?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Isä antaa pojalle kirjan lahjaksi."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Isä antaa pojille kirjoja lahjaksi."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Ketä äiti lähestyy?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Äiti lähestyy tytärtä."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Äiti lähestyy tyttäriä."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Kenelle emäntä antaa leipää ja maitoa?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Emäntä antaa lapselle leipää ja maitoa."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Emäntä antaa lapsille leipää ja maitoa."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Ketä lapset tottelevat?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "He tottelevat vanhempia."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Ketä koira tottelee?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Koira tottelee maanviljelijää."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Kenelle pellot, niityt ja metsät kuuluvat?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Pellot, niityt ja metsät kuuluvat talonpojille ja talonemännille."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Ketä koira seuraa?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Koira seuraa metsästäjää."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Koira on uskollinen metsästäjälle."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "kenelle?",
+       "ipa": "a KJEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "antaa lahjaksi",
+       "ipa": "regaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "pojalle",
+       "ipa": "al Iho"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "pojille",
+       "ipa": "a los Ihos"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "lähestyä",
+       "ipa": "atherKARse"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "minä lähestyn",
+       "ipa": "jo me aTHERko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "sinä lähestyt",
+       "ipa": "tu te aTHERkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "antaa",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "minä annan",
+       "ipa": "jo doi"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "sinä annat",
+       "ipa": "tu das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "hän antaa",
+       "ipa": "el da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "maatilan emäntä",
+       "ipa": "la granHEra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "leipä",
+       "ipa": "el pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "maito",
+       "ipa": "la LEtše"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "totella",
+       "ipa": "obedeTHER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "maanviljelijä",
+       "ipa": "el granHEro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "kuulua",
+       "ipa": "perteneTHER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "pelto",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "pellot",
+       "ipa": "los KAMpos"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "niitty",
+       "ipa": "el PRAdo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "niityt",
+       "ipa": "los PRAdos"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "metsä",
+       "ipa": "el BOSke"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "metsät",
+       "ipa": "los BOSkes"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "talonpoika",
+       "ipa": "el kampeSIno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "talonemäntä",
+       "ipa": "la kampeSIna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "seurata",
+       "ipa": "seGIR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "metsästäjä",
+       "ipa": "el kathaDOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "uskollinen",
+       "ipa": "fjel"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "hänelle",
+       "ipa": "le"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "heille",
+       "ipa": "les"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "vanhemmat (myös: isät)",
+       "ipa": "los PAdres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "Kenelle? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Espanjan substantiivi ei taivu sijamuodoissa. Suomen ”kenelle?” (pääte -lle) ilmaistaan prepositiolla *a*: *¿a quién?* — kenelle?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Kenelle emäntä antaa leipää?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Emäntä antaa lapselle leipää."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Yksikkö",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* sulautuvat yhdeksi sanaksi *al*. *a la* pysyy kahtena sanana."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "poika → pojalle"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "tytär → tyttärelle"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "lapsi → lapselle"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "poika → eräälle pojalle"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "äiti → eräälle äidille"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Monikko",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Monikossa *a* ei sulaudu artikkeliin."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "pojat → pojille"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "tyttäret → tyttärille"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "lapset → lapsille"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* ja *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jos jollekulle annetaan, lahjoitetaan tai sanotaan jotakin, verbin eteen lisätään espanjassa yleensä vielä *le* (hänelle) tai *les* (heille) — silloinkin, kun sama ihminen mainitaan lauseen lopussa."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Isä antaa pojalle kirjan lahjaksi."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Isä antaa pojille kirjoja lahjaksi."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Kenet? ja kenelle? ihmisistä",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Kun puhutaan ihmisistä, espanjassa käytetään prepositiota *a* sekä kysymykseen ”kenet?” että kysymykseen ”kenelle?” (oppitunnit 5 ja 8). Siksi *llamar al hijo* — kutsua poika, mutta myös *acercarse al hijo* — lähestyä poikaa."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Isä kutsuu pojan."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Isä lähestyy poikaa."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — antaa",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Verbin *dar* minä-muoto on *doy*, muut muodot ovat säännöllisiä."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "minä annan"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "sinä annat"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "hän antaa"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "me annamme"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "te annatte"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "he antavat"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — lähestyä",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Refleksiiviverbi (kuten *sentarse*, oppitunti 5); sen jälkeen tulee *a*: *acercarse a* — lähestyä jotakuta."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "minä lähestyn"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "sinä lähestyt"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "hän lähestyy"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "me lähestymme"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "te lähestytte"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "he lähestyvät"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Muodot, jotka täytyy muistaa",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "seurata (e → i, kuten *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "totella"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "kuulua"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Ilman artikkelia",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Sanoja, joita käytetään usein ilman artikkelia: *pan* (leipä), *leche* (maito)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Emäntä antaa leipää ja maitoa."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjaimet gu ennen kirjaimia e ja i ääntyvät kuin g, eikä u äänny: *seguir* (seGIR), *sigue* (SIge)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjain c ennen kirjaimia e ja i sekä kirjain z ääntyvät Espanjassa kuin th: *obedecer* (obedeTHER), *cazador* (kathaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjain j ääntyy kuin h: *granjero* (granHEro), *hijo* (Iho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjainta h ei äännetä: *hijo* (Iho)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie ääntyy kuin je: *fiel* (fjel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Ihmisistä sekä ”kenet?” että ”kenelle?” ilmaistaan espanjassa prepositiolla *a*: *al* (a + el) tai *a la*.",
+   "groups": [
+    {
+     "title": "Lisää *al* tai *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Muuta monikkoon",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "yksikkö → monikko"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "yksikkö → monikko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kenet isä kutsuu?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hän kutsuu pojan ja tyttären.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kenelle tämä metsä kuuluu?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tämä metsä kuuluu talonpojalle.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ketä koira tottelee?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Koira tottelee maanviljelijöitä ja emäntiä.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Montako koiraa metsästäjällä on?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Metsästäjällä on viisi koiraa.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Millainen koira on?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Koira on uskollinen.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Millaisia koirat ovat?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Koirat ovat uskollisia.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kuka lähestyy poika- ja tyttöoppilaita?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Opettaja lähestyy poika- ja tyttöoppilaita.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

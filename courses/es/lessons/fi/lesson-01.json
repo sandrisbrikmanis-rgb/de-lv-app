@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Oppitunti 1",
+ "subtitle": "Verbit preesensissä, sanasto, kielioppi ja kääntäminen",
+ "intro": "Ensimmäinen oppitunti: verbit preesensissä, sanasto, ääntäminen, kielioppi ja kääntäminen.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verbit preesensissä",
+   "intro": "Verbit ja niiden taivutus preesensissä.",
+   "groups": [
+    {
+     "title": "*venir* — tulla",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "minä tulen"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "sinä tulet"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "hän tulee"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "me tulemme"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "te tulette"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "he tulevat"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — mennä",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "minä menen"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "sinä menet"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "hän menee"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "me menemme"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "te menette"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "he menevät"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — seistä",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "minä seison"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "sinä seisot"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "hän seisoo"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "me seisomme"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "te seisotte"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "he seisovat"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — laulaa",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "minä laulan"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "sinä laulat"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "hän laulaa"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "me laulamme"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "te laulatte"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "he laulavat"
+      }
+     ]
+    },
+    {
+     "title": "Esimerkit",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Seisotko sinä? Kyllä, minä seison."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Seisooko Alberto? Kyllä, hän seisoo."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Seisooko Marta? Kyllä, hän seisoo."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Kuka tulee ja laulaa? Alberto ja Marta tulevat ja laulavat."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Menettekö te? Kyllä, me menemme."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Kuka seisoo ja laulaa? Alberto ja Marta seisovat ja laulavat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "intro": "Sanojen likimääräinen ääntäminen on annettu suluissa suomen kirjaimilla. Painollinen tavu on kirjoitettu isoilla kirjaimilla. Tämä koskee myös seuraavia oppitunteja.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSOtros",
+       "lv": "me"
+      },
+      {
+       "id": "v.2",
+       "lv": "Espanjan vokaalit ovat aina lyhyitä ja selkeitä. Kirjain o sanassa *nosotros* ääntyy kuin suomen sanassa ”talo”."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNIR",
+       "lv": "tulla"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "mennä"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "esTAR de PJE",
+       "lv": "seistä"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "laulaa"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BJEnes",
+       "lv": "sinä tulet"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BJEne",
+       "lv": "hän (mies) tulee"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Eja BJEne",
+       "lv": "hän (nainen) tulee"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kjen",
+       "lv": "kuka?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "si",
+       "lv": "kyllä"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "ja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sanojen oikea ääntäminen on merkitty oppitunneilla suomen kirjaimilla."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjain v ääntyy samoin kuin b: *venir* (beNIR), *vienes* (BJEnes)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjaimet ll ääntyvät melkein kuin suomen j: *ella* (Eja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjaimet qu ääntyvät kuin k: *quién* (kjen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "Infinitiivi",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Verbin perusmuoto. Espanjassa sen lopussa on -ar, -er tai -ir."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "tulla, mennä, olla, laulaa"
+      }
+     ]
+    },
+    {
+     "title": "Preesensin päätteet",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ota verbin perusmuodosta -ar pois ja lisää pääte. Esimerkki: *cantar* → *cant* + pääte."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "minä laulan"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "sinä laulat"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "hän laulaa"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* ja *estar* ovat epäsäännöllisiä verbejä. Opettele niiden muodot oppitunnin alun taulukoista."
+      }
+     ]
+    },
+    {
+     "title": "Esimerkit",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "minä laulan"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "sinä laulat"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "hän laulaa"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "me laulamme"
+      }
+     ]
+    },
+    {
+     "title": "Kysymyslauseet",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Espanjan kysymyslauseessa verbi on usein ensimmäisenä. Kysymyksen tunnistaa myös intonaatiosta ja merkeistä: ¿ kysymyksen alussa ja ? lopussa."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Sinä tulet. Tuletko sinä?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "hän laulaa — laulaako hän?"
+      }
+     ]
+    },
+    {
+     "title": "Pronomini jätetään usein pois",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Verbin pääte näyttää jo, kuka tekee, ja siksi *yo*, *tú*, *nosotros* jne. jätetään usein pois. Suomessa on samoin: ”minä tulen” tai pelkkä ”tulen”."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Tuletko sinä? Kyllä, minä tulen."
+      }
+     ]
+    },
+    {
+     "title": "Kaksi ”he”-pronominia",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "hän (mies) tulee"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "hän (nainen) tulee"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "he tulevat (miehiä tai miehiä ja naisia yhdessä)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "he tulevat (vain naisia)"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* sanotaan usealle ihmiselle, joille puhutaan: *vosotros venís* — te tulette. Jos kaikki ovat naisia: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Tuletko sinä?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kyllä, minä tulen.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kuka laulaa?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta laulaa.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Menevätkö he?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kyllä, he menevät.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Seisooko hän?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kyllä, hän seisoo.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Me menemme.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Menettekö te?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto ja Marta tulevat ja menevät.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

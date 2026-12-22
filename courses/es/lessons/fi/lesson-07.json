@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Oppitunti 7",
+ "subtitle": "Imperatiivi, puhuttelumuoto ja monikko",
+ "intro": "Seitsemäs oppitunti: imperatiivi, puhuttelumuoto ja monikko.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, laula laulu! Mitä sinä teet? Minä laulan laulun."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis ja Elena, laulakaa laulu! Mitä te teette? Me laulamme laulun."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Rouva García, olkaa hyvä ja laulakaa laulu! Mitä Te teette? Minä laulan laulun."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, laske lautaset! Mitä Luis tekee? Hän laskee lautaset."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis ja Elena, laskekaa lautaset! Mitä Luis ja Elena tekevät? He laskevat lautaset."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Rouva García, olkaa hyvä ja laskekaa lautaset!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, avaa ikkuna! Mitä Luis tekee? Hän avaa ikkunan."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis ja Elena, avatkaa ikkunat! Mitä Luis ja Elena tekevät? He avaavat ikkunat."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Rouva García, olkaa hyvä ja avatkaa kaikki ikkunat!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Rouva García avaa kaikki ikkunat."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Se on peili. Ne ovat peilejä."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Se on rätti. Ne ovat rättejä."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Se on lapio. Ne ovat lapioita."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Se on luuta. Ne ovat luutia."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Se on pieni lapio. Ne ovat pieniä lapioita."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Se on kulho. Ne ovat kulhoja."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Se on huone. Ne ovat huoneita."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Se on ranta. Ne ovat rantoja."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "laulaa",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "laula!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "laulakaa! (ystäville)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "laulakaa! (kohteliaasti)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "laulu",
+       "ipa": "la kanTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Te (kohteliaasti)",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "laskea (lukumäärä)",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "rouva",
+       "ipa": "la seNJOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "avata",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "ikkuna",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "kaikki",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "peili",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "rätti",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "lapio",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "luuta",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "pieni lapio",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "kulho",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "huone",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "ranta",
+       "ipa": "la oRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "ole hyvä, olkaa hyvä (pyydettäessä)",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjain c ennen kirjaimia a, o ja u sekä ennen konsonanttia ääntyy kuin k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjain c ennen kirjaimia e ja i ääntyy Espanjassa kuin th: *canción* (kanTHJON), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjain d sanan lopussa ääntyy hyvin heikosti: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "1. Imperatiivi: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Käsky yhdelle ihmiselle (*tú*) on yleensä sama kuin verbin muoto *él* preesensissä."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "laula!, laske!, avaa!, vastaa!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Joidenkin verbien imperatiivi on lyhyt, ja se täytyy opetella."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "tule! (venir), mene! (ir), tee! (hacer), mene ulos! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Imperatiivi: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Käsky usealle ystävälle: perusmuodon -r vaihdetaan kirjaimeen -d. Pronominia ei sanota."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "laulakaa!, laskekaa!, avatkaa!, vastatkaa!, tulkaa!, menkää!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Puhuttelumuoto *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Kun puhutellaan kohteliaasti, -ar-verbien pääte on -e ja -er- ja -ir-verbien pääte on -a. *usted* voi olla verbin jäljessä."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "laulakaa!, laskekaa!, avatkaa!, vastatkaa!, tulkaa!, menkää! (kohteliaasti)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Kun puhutellaan kohteliaasti useaa ihmistä, lisätään -n: *¡canten!, ¡abran!*. Sanojen *usted* ja *ustedes* kanssa verbi on samassa muodossa kuin sanojen *él* ja *ellos* kanssa: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Painollisessa tavussa kirjaimen o tilalla on ue, samoin kuin verbissä *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "minä lasken"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "sinä lasket"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "hän laskee"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "me laskemme"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "te laskette"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "he laskevat"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Sano imperatiivimuodot: sinä, te (ystäville), Te (kohteliaasti).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "kysyä — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "vastata — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "kehua — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "rakastaa — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "laskea — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "näyttää — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "piirtää — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "laskea laskuja — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "tehdä työtä — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "tulla — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "mennä — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "seistä — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "avata — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "laulaa — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "tehdä — sinä / te (ystäville) / Te (kohteliaasti)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "ottaa — sinä / te (ystäville) / Te (kohteliaasti)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

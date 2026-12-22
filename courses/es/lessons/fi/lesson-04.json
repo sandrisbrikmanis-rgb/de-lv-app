@@ -1,0 +1,590 @@
+{
+ "id": "lesson4",
+ "title": "Oppitunti 4",
+ "subtitle": "Suora objekti, coger, salir ja adjektiivit",
+ "intro": "Neljäs oppitunti: suora objekti, verbit coger ja salir sekä adjektiivit.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Pablo viene y coge un bolígrafo.",
+       "lv": "Pablo tulee ja ottaa kynän."
+      },
+      {
+       "id": "d.2",
+       "es": "Muestra el bolígrafo.",
+       "lv": "Hän näyttää kynää."
+      },
+      {
+       "id": "d.3",
+       "es": "Pregunta: «¿Cómo es el bolígrafo?»",
+       "lv": "Hän kysyy: ”Millainen kynä on?”"
+      },
+      {
+       "id": "d.4",
+       "es": "Elena responde: «El bolígrafo es negro».",
+       "lv": "Elena vastaa: ”Kynä on musta.”"
+      },
+      {
+       "id": "d.5",
+       "es": "¿Es blanco el bolígrafo? No, el bolígrafo no es blanco, es negro.",
+       "lv": "Onko kynä valkoinen? Ei, kynä ei ole valkoinen, se on musta."
+      },
+      {
+       "id": "d.6",
+       "es": "María viene y coge un lápiz.",
+       "lv": "María tulee ja ottaa lyijykynän."
+      },
+      {
+       "id": "d.7",
+       "es": "Pregunta: «¿Cómo está el lápiz?»",
+       "lv": "Hän kysyy: ”Millainen lyijykynä on?”"
+      },
+      {
+       "id": "d.8",
+       "es": "Elena responde: «El lápiz está afilado».",
+       "lv": "Elena vastaa: ”Lyijykynä on terävä.”"
+      },
+      {
+       "id": "d.9",
+       "es": "¿Está despuntado el lápiz? No, el lápiz no está despuntado, está afilado.",
+       "lv": "Onko lyijykynä tylppä? Ei, lyijykynä ei ole tylppä, se on terävä."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Qué deja la niña? Deja el lápiz.",
+       "lv": "Minkä tyttö panee pois? Hän panee pois lyijykynän."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Qué coges? Cojo un cuchillo.",
+       "lv": "Mitä sinä otat? Minä otan veitsen."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo está el cuchillo? El cuchillo está afilado.",
+       "lv": "Millainen veitsi on? Veitsi on terävä."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Está desafilado el cuchillo? No, no está desafilado, está afilado.",
+       "lv": "Onko veitsi tylsä? Ei, se ei ole tylsä, se on terävä."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y el bolígrafo.",
+       "lv": "Mitä sinä panet pois? Minä panen pois veitsen, lyijykynän ja kynän."
+      },
+      {
+       "id": "d.15",
+       "es": "Después salgo y trabajo.",
+       "lv": "Sitten minä menen ulos ja teen työtä."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "coger",
+       "lv": "ottaa",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.2",
+       "es": "él coge",
+       "lv": "hän ottaa",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.3",
+       "es": "el bolígrafo",
+       "lv": "kynä",
+       "ipa": "el boLIgrafo"
+      },
+      {
+       "id": "v.4",
+       "es": "un bolígrafo",
+       "lv": "kynän (objektina)",
+       "ipa": "un boLIgrafo"
+      },
+      {
+       "id": "v.5",
+       "es": "mostrar",
+       "lv": "näyttää",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.6",
+       "es": "muestra",
+       "lv": "näyttää (hän)",
+       "ipa": "MUEStra"
+      },
+      {
+       "id": "v.7",
+       "es": "negro",
+       "lv": "musta",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.8",
+       "es": "blanco",
+       "lv": "valkoinen",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.9",
+       "es": "el lápiz",
+       "lv": "lyijykynä",
+       "ipa": "el LApith"
+      },
+      {
+       "id": "v.10",
+       "es": "un lápiz",
+       "lv": "lyijykynän (objektina)",
+       "ipa": "un LApith"
+      },
+      {
+       "id": "v.11",
+       "es": "despuntado",
+       "lv": "tylppä (lyijykynästä)",
+       "ipa": "despunTAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "dejar",
+       "lv": "panna pois, laskea kädestä",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.14",
+       "es": "deja",
+       "lv": "panee pois",
+       "ipa": "DEha"
+      },
+      {
+       "id": "v.15",
+       "es": "la niña",
+       "lv": "tyttö",
+       "ipa": "la NInja"
+      },
+      {
+       "id": "v.16",
+       "es": "el cuchillo",
+       "lv": "veitsi",
+       "ipa": "el kuTŠIjo"
+      },
+      {
+       "id": "v.17",
+       "es": "un cuchillo",
+       "lv": "veitsen (objektina)",
+       "ipa": "un kuTŠIjo"
+      },
+      {
+       "id": "v.18",
+       "es": "afilado",
+       "lv": "terävä",
+       "ipa": "afiLAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "desafilado",
+       "lv": "tylsä (veitsestä)",
+       "ipa": "desafiLAdo"
+      },
+      {
+       "id": "v.20",
+       "es": "después",
+       "lv": "sitten, sen jälkeen",
+       "ipa": "desPUES"
+      },
+      {
+       "id": "v.21",
+       "es": "fuera",
+       "lv": "ulkona, ulos",
+       "ipa": "FUEra"
+      },
+      {
+       "id": "v.22",
+       "es": "salir",
+       "lv": "mennä ulos",
+       "ipa": "saLIR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjain g ennen kirjaimia e ja i ääntyy kuin voimakas suomen h: *coger* (koHER), *coge* (KOhe). Ennen kirjaimia a, o ja u se ääntyy kuin g sanassa ”gorilla”: *negro* (NEgro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ch ääntyy kuin tš sanassa ”tšekki”: *cuchillo* (kuTŠIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjain z ääntyy Espanjassa kuin th englannin sanassa ”think”: *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjain ñ ääntyy kuin nj sanassa ”kanjoni”: *niña* (NInja)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "1. Suora objekti",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Suomessa objekti saa päätteen: kynä → kynän. Espanjassa substantiivi ja artikkeli eivät muutu."
+      },
+      {
+       "id": "g1.2",
+       "es": "El bolígrafo es negro.",
+       "lv": "Kynä on musta."
+      },
+      {
+       "id": "g1.3",
+       "es": "Pablo coge el bolígrafo.",
+       "lv": "Pablo ottaa kynän."
+      },
+      {
+       "id": "g1.4",
+       "es": "La niña deja el cuchillo.",
+       "lv": "Tyttö panee veitsen pois."
+      }
+     ],
+     "id": "g-tp"
+    },
+    {
+     "title": "2. *coger* — ottaa",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Muodossa *yo* kirjoitetaan kirjaimen g tilalle j, jotta ääntäminen pysyy samana: *cojo*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo cojo",
+       "lv": "minä otan"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú coges",
+       "lv": "sinä otat"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella coge",
+       "lv": "hän ottaa"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros cogemos",
+       "lv": "me otamme"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros cogéis",
+       "lv": "te otatte"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas cogen",
+       "lv": "he ottavat"
+      }
+     ],
+     "id": "g-coger"
+    },
+    {
+     "title": "3. Pronominit",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "él",
+       "lv": "hän (mies)"
+      },
+      {
+       "id": "g3.2",
+       "es": "ella",
+       "lv": "hän (nainen)"
+      },
+      {
+       "id": "g3.3",
+       "es": "ellos / ellas",
+       "lv": "he (monikko: miehet / vain naiset)"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Espanjassa ei ole neutria. Esineestä ei yleensä sanota pronominia: *¿Cómo es el libro? Es pequeño.*"
+      }
+     ]
+    },
+    {
+     "title": "4. *salir* — mennä ulos",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Muodossa *yo* on g: *salgo*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo salgo",
+       "lv": "minä menen ulos"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú sales",
+       "lv": "sinä menet ulos"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella sale",
+       "lv": "hän menee ulos"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros salimos",
+       "lv": "me menemme ulos"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros salís",
+       "lv": "te menette ulos"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas salen",
+       "lv": "he menevät ulos"
+      }
+     ]
+    },
+    {
+     "title": "5. Adjektiivit",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Espanjassa adjektiivi mukautuu substantiivin sukuun ja lukuun: -o maskuliinissa, -a feminiinissä, ja monikossa lisätään -s."
+      },
+      {
+       "id": "g5.2",
+       "es": "el bolígrafo es pequeño",
+       "lv": "kynä on pieni"
+      },
+      {
+       "id": "g5.3",
+       "es": "la niña es pequeña",
+       "lv": "tyttö on pieni"
+      },
+      {
+       "id": "g5.4",
+       "es": "el cuchillo es pequeño",
+       "lv": "veitsi on pieni"
+      },
+      {
+       "id": "g5.5",
+       "es": "los cuchillos son pequeños",
+       "lv": "veitset ovat pieniä"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Adjektiivit, joiden lopussa on -e, eivät muutu suvun mukaan: *el lápiz es grande, la mesa es grande*."
+      }
+     ],
+     "id": "g-ipv"
+    },
+    {
+     "title": "6. Kielto sanalla *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Myös adjektiivin kanssa *no* pannaan verbin eteen."
+      },
+      {
+       "id": "g6.2",
+       "es": "El bolígrafo no es blanco.",
+       "lv": "Kynä ei ole valkoinen."
+      },
+      {
+       "id": "g6.3",
+       "es": "El cuchillo no está afilado.",
+       "lv": "Veitsi ei ole terävä."
+      }
+     ],
+     "id": "g-no"
+    },
+    {
+     "title": "7. *es* ja *está*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Pysyvästä ominaisuudesta sanotaan *es*: *El bolígrafo es negro.* Tilasta, joka voi muuttua, sanotaan *está*: *El cuchillo está afilado.* Lisää tästä oppitunnilla 10."
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "8. Tyttö — *la niña*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Saksassa tyttö on neutri (*das Mädchen*), espanjassa feminiini: *la niña*. Pientä tarkoittavat sanat muodostetaan espanjassa päätteillä -ito, -ita, eikä suku muutu: *la mesa* → *la mesita* (pikkupöytä)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Tyttö ottaa kynän.",
+       "es": "La niña coge un bolígrafo."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kynä ei ole valkoinen, se on musta.",
+       "es": "El bolígrafo no es blanco, es negro."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pablo ottaa lyijykynän.",
+       "es": "Pablo coge un lápiz."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Millainen lyijykynä on?",
+       "es": "¿Cómo está el lápiz?",
+       "also": [
+        "¿Cómo es el lápiz?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Onko lyijykynä terävä?",
+       "es": "¿Está afilado el lápiz?",
+       "also": [
+        "¿El lápiz está afilado?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ottaako hän veitsen?",
+       "es": "¿Coge un cuchillo?",
+       "also": [
+        "¿Coge él un cuchillo?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ei, hän ottaa lyijykynän.",
+       "es": "No, coge un lápiz.",
+       "also": [
+        "No, él coge un lápiz."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hän panee lyijykynän pois.",
+       "es": "Deja el lápiz.",
+       "also": [
+        "Él deja el lápiz."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Onko veitsi tylsä?",
+       "es": "¿Está desafilado el cuchillo?",
+       "also": [
+        "¿El cuchillo está desafilado?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ei, se on terävä.",
+       "es": "No, está afilado."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Mitä tyttö tekee?",
+       "es": "¿Qué hace la niña?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hän menee ulos ja tekee työtä.",
+       "es": "Sale y trabaja.",
+       "also": [
+        "Ella sale y trabaja."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mitä Elena näyttää?",
+       "es": "¿Qué muestra Elena?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Elena näyttää kirjaa.",
+       "es": "Elena muestra un libro."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Millainen kirja on?",
+       "es": "¿Cómo es el libro?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kirja on pieni.",
+       "es": "El libro es pequeño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

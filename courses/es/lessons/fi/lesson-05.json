@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Oppitunti 5",
+ "subtitle": "¿A quién?, a ihmisten edellä, estar sentado ja feminiini",
+ "intro": "Viides oppitunti: kysymys ¿a quién?, a ihmisten edellä, istua-verbi ja feminiini, jonka lopussa on -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Kuka istuu ja kysyy? Opettaja istuu ja kysyy."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Kuka seisoo ja vastaa? Oppilas seisoo ja vastaa."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Miten oppilas vastaa? Oppilas vastaa hyvin."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Ketä opettaja kehuu? Opettaja kehuu oppilasta."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Millainen oppilas on? Oppilas on pieni."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Onko oppilas pieni vai suuri? Hän on pieni."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Keneltä naisopettaja kysyy? Naisopettaja kysyy tyttöoppilaalta."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Miten tyttöoppilas vastaa? Tyttöoppilas vastaa huonosti."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Mitä naisopettaja tekee? Hän moittii tyttöoppilasta."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Tyttöoppilas ei ole pieni, hän on suuri."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Lapsi leikkii. Lapsi on kiltti."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Äiti rakastaa lasta. Isä kehuu lasta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "istua",
+       "ipa": "esTAR senTAdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "kysyä",
+       "ipa": "pregunTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "opettaja",
+       "ipa": "el profeSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "hyvin",
+       "ipa": "bjen"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "ketä? kenelle? keneltä? (ihmisestä)",
+       "ipa": "a kjen"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "kehua",
+       "ipa": "eloHJAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "oppilas",
+       "ipa": "el aLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "pieni",
+       "ipa": "peKEnjo"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "suuri, iso",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "naisopettaja",
+       "ipa": "la profeSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "tyttöoppilas",
+       "ipa": "la aLUMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "huonosti",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "moittia",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "vai, tai",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "lapsi",
+       "ipa": "el NInjo"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "kiltti, tottelevainen",
+       "ipa": "obeDJENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "äiti",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "rakastaa",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "isä",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Jos sanan lopussa on vokaali, n tai s, paino on toiseksi viimeisellä tavulla: *alumno* (aLUMno), *pequeño* (peKEnjo). Jos sanan lopussa on jokin muu konsonantti, paino on viimeisellä tavulla: *profesor* (profeSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Jos paino on muualla, kirjoitetaan painomerkki: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjain d vokaalien välissä ääntyy pehmeästi, melkein kuin th englannin sanassa ”this”: *sentado* (senTAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "1. Kuka? Ketä? Keneltä?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Suomessa subjekti vastaa kysymykseen kuka? tai mikä?, objekti taas kysymykseen kenet? ketä? tai mitä?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Espanjassa ihmisistä kysytään subjektia sanalla *¿quién?* ja objektia sanoilla *¿a quién?*. Esineitä kysytään sanalla *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Kuka kysyy? — Opettaja."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Ketä opettaja kehuu? — Oppilasta."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Mitä opettaja ottaa? — Kirjan."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* ihmisten edellä",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Jos tekeminen kohdistuu tiettyyn ihmiseen, hänen edelleen tulee *a*. Esineiden edelle *a* ei tule. *a* + *el* sulautuvat yhteen: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Isä kehuu lasta."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Äiti rakastaa tyttöä."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Isä ottaa kirjan."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — istua",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "minä istun"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "sinä istut"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "hän istuu"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "me istumme"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "te istutte"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "he istuvat"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Nainen sanoo: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kysyä joltakulta: *preguntar a*. Tässäkin ihmisen edellä on *a*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Keneltä opettaja kysyy?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Opettaja kysyy oppilaalta."
+      }
+     ]
+    },
+    {
+     "title": "5. Feminiini, jonka lopussa on -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Monista sanoista tehdään feminiini päätteellä -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "opettaja (mies) → opettaja (nainen)"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "oppilas (poika) → oppilas (tyttö)"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "poika → tyttö"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* ja *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* ja *mal* vastaavat kysymykseen miten?: *responde bien*. *bueno* ja *malo* vastaavat kysymykseen millainen?: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Sanajärjestys",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Väitelauseessa järjestys on yleensä: subjekti — verbi — muut sanat. Sana *después* voi olla lauseen alussa tai verbin jäljessä."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Sitten tyttö menee ulos ja tekee työtä."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Tyttö menee sitten ulos ja tekee työtä."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ketä isä rakastaa?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ketä naisopettaja kehuu?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Mitä sinä otat?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Keneltä sinä kysyt?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ketä opettaja moittii?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Opettaja kysyy oppilaalta.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Miten oppilas vastaa?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Oppilas vastaa huonosti.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vastaako tyttöoppilas huonosti?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ei, tyttöoppilas ei vastaa huonosti, hän vastaa hyvin.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Tyttö ottaa kynän, lyijykynän ja veitsen.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hän panee pois veitsen ja kynän.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Tyttö menee ulos ja tekee työtä.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Millainen lapsi on?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Lapsi on kiltti.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Isä ja äiti rakastavat lasta.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

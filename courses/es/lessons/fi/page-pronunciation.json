@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Ääntäminen: vokaalit ja paino",
+ "subtitle": "a, e, i, o, u; paino; diftongit",
+ "intro": "Espanjassa on vain viisi vokaalia, ja ne ääntyvät aina lyhyinä ja selkeinä. Tärkeintä on tietää, mikä tavu on painollinen.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Vokaalit",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Espanjan vokaalit eivät ole koskaan pitkiä kuin suomen aa, ee, ii. Suomessa pituus muuttaa merkitystä (tuli — tuuli), espanjassa ei. Painollinen tavu on suluissa kirjoitettu isoilla kirjaimilla."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "talo",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "pöytä",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "kirja",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "silmä",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "yksi",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Missä paino on?",
+   "groups": [
+    {
+     "title": "1. Sanan lopussa on vokaali, n tai s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Paino on toiseksi viimeisellä tavulla."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "talo",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "he puhuvat",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "kirjat",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Sanan lopussa on muu konsonantti",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Paino on viimeisellä tavulla."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "puhua",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "kaupunki",
+       "ipa": "thjuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "paperi",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Painomerkki",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Jos sana ei noudata sääntöjä 1 ja 2, painollisen vokaalin päälle kirjoitetaan merkki (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kahvi",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "lyijykynä",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "puu",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "laulu",
+       "ipa": "kanTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Painomerkki muuttaa merkitystä",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "sinä — sinun"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "hän — artikkeli"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "kyllä — jos"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "minä tiedän — itsensä, itselleen"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "mikä?, mitä? — että"
+      },
+      {
+       "id": "z.6",
+       "lv": "Kysymyssanoissa on kysymyksessä aina painomerkki: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftongit",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Jos i tai u on kirjaimen a, e tai o vieressä, molemmat vokaalit ääntyvät samassa tavussa."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "on (jossakin)",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "kuusi",
+       "ipa": "seis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "tänään",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "auto",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Eurooppa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "hän (mies) tulee",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "ovi",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "kiitos",
+       "ipa": "GRAthjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radio",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Kaksi erillistä vokaalia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Jos i- tai u-kirjaimen päällä on painomerkki, vokaalit ääntyvät eri tavuissa."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "päivä",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "joki",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "maa, valtio",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Oppituntien 1 ja 2 ääntämishuomautukset",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Kirjain v ääntyy samoin kuin b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Kirjaimet ll ääntyvät kuin j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Kirjaimet qu ääntyvät kuin k: *quién* (kjen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Kirjain j ääntyy kuin h: *jugar* (huGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Kirjainta h ei äännetä: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Yhteenveto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 vokaalia — a, e, i, o, u — aina lyhyitä ja selkeitä."
+      },
+      {
+       "id": "s.2",
+       "lv": "Lopussa vokaali, n tai s → paino toiseksi viimeisellä tavulla."
+      },
+      {
+       "id": "s.3",
+       "lv": "Lopussa muu konsonantti → paino viimeisellä tavulla."
+      },
+      {
+       "id": "s.4",
+       "lv": "Muuten merkki osoittaa painon: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i ja u kirjainten a, e, o vieressä → yksi tavu; *día*, *río* → kaksi tavua."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

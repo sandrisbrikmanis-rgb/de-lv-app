@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Oppitunti 11",
+ "subtitle": "tener, ningún / ninguna, omistaminen ja yhdyssanat",
+ "intro": "Yhdestoista oppitunti: tener, kielto sanalla ningún, omistamisen ilmaiseminen, substantiivi + de + substantiivi ja sanajärjestys sanan porque jälkeen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Minulla on veli."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Sinulla on veli."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "Hänellä (miehellä) on veli."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Hänellä (naisella) on veli."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "Lapsella on veli."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "Meillä on veli."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "Teillä on veli."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Heillä on veli."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Minulla ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Sinulla ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "Hänellä (miehellä) ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Hänellä (naisella) ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "Lapsella ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "Meillä ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "Teillä ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Heillä ei ole yhtään veljeä."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Minulla on huone."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "Huone ei ole suuri, mutta se on valoisa ja lämmin."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "Huoneessa on ikkuna."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Ikkuna on leveä."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Sinulla on kirjoituspöytä."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Tuolla on kolme kirjaa."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Analla on kynä, lyijykynä ja pyyhekumi."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ana kirjoittaa ja kysyy: ”Pedro, kirjoitatko sinäkin?”"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Pedro vastaa: ”Minä en voi kirjoittaa. Minulla ei ole vihkoa, ei lyijykynää eikä pyyhekumia.”"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ana sanoo: ”Ota tämä vihko ja tämä lyijykynä. Me teemme työtä yhdessä.”"
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ana ja Pedro tekevät usein työtä yhdessä."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "He ovat ystäviä."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Mitä sinulla on? Minulla on kaappi, pöytä ja kaksi tuolia."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Mitä teillä on? Meillä on pöytälamppu, kirjahylly ja kartta."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Kuka on onnellinen?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Minä olen onnellinen, koska minulla on isä ja äiti."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Me olemme onnellisia, koska meillä on veljiä ja sisaria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "minulla on",
+       "ipa": "jo TENgo"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "sinulla on",
+       "ipa": "tu TJEnes"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "hänellä on",
+       "ipa": "el TJEne"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "meillä on",
+       "ipa": "noSOtros teNEmos"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "teillä on",
+       "ipa": "boSOtros teNEIS"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "heillä on",
+       "ipa": "Ejos TJEnen"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "veli",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "veljet",
+       "ipa": "los erMAnos"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "huone",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "ei ole",
+       "ipa": "no es"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "suuri, iso",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "valoisa",
+       "ipa": "lumiNOso"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "lämmin",
+       "ipa": "KAlido"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "leveä",
+       "ipa": "ANtšo"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "kirjoituspöytä",
+       "ipa": "el eskriTORjo"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "siellä, tuolla",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "ei yhtään, ei mikään",
+       "ipa": "ninGUN, ninGUna"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "yhdessä",
+       "ipa": "HUNtos"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "usein",
+       "ipa": "a meNUdo"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "ystävä",
+       "ipa": "el aMIgo"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "ystävät",
+       "ipa": "los aMIgos"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "kaappi",
+       "ipa": "el arMArjo"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "tuoli",
+       "ipa": "la SIja"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "tuolit",
+       "ipa": "las SIjas"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "pöytälamppu",
+       "ipa": "la LAMpara de MEsa"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "kirjahylly",
+       "ipa": "el esTANte PAra LIbros"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "kartta",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "pyyhekumi",
+       "ipa": "la GOma de boRRAR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "onnellinen",
+       "ipa": "feLITH"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "koska",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "sisko, sisar",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "sisaret",
+       "ipa": "las erMAnas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjainta h ei äännetä sanan alussakaan: *hermano* (erMAno), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjain z sanan lopussa ääntyy Espanjassa kuin th: *feliz* (feLITH)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Diftongit ue ja ie äännetään yhtenä tavuna: *tienes* (TJEnes). Sanassa *juntos* (HUNtos) j ääntyy kuin h."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "*tener* — omistaminen",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Verbillä *tener* ilmaistaan espanjassa omistamista. Suomeksi sanotaan: minulla on, sinulla on, hänellä on jne."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "minulla on"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "sinulla on"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "hänellä on"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "meillä on"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "teillä on"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "heillä on"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Suomen ”minulla on” ja espanjan subjekti",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Suomessa omistajalla on pääte -lla tai -llä (minulla, isällä), eikä hän ole lauseen subjekti. Espanjassa omistaja on lauseen subjekti, ja esine on objekti."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Minulla on pöytä."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "Isällä on kirja."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Heillä on lyijykynä."
+      },
+      {
+       "id": "g2.5",
+       "lv": "Samoin on englannissa: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — imperatiivi",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "ole kärsivällinen!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "olkaa kärsivällisiä! (ystäville)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Rouva García, olkaa kärsivällinen!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Kielto sanalla *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Espanjassa voi olla kaksinkertainen kielto: *no* verbin edellä ja *ningún* tai *ninguna* substantiivin edellä. Vertaa suomen ilmaukseen ”ei ole yhtään”."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Minulla ei ole yhtään veljeä."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Minulla ei ole yhtään sisarta."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Usein *ningún* jätetään pois: *No tengo hermanos.* — Minulla ei ole veljiä. Useat kielletyt sanat yhdistetään sanalla *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "Sanajärjestys sanan *porque* jälkeen",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* tarkoittaa ”koska”. Sen jälkeen sanajärjestys ei muutu."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Minä olen onnellinen, koska minulla on veljiä."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Me olemme onnellisia, koska meillä on sisaria."
+      }
+     ]
+    },
+    {
+     "title": "Yhdyssubstantiivit",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Saksan ja suomen yhdyssanoja vastaa espanjassa yleensä substantiivi + *de* (tai *para*) + substantiivi. Ensimmäinen substantiivi määrää suvun."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "pöytälamppu"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "pyyhekumi"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "kirjahylly"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mitä sinulla on?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Minulla on kirjoja.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Millaisia kirjat ovat?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kirjat ovat paksuja.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Rouva García, onko Teillä vihkoja?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Minulla ei ole yhtään vihkoa.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pedrolla ei ole yhtään lyijykynää eikä yhtään pyyhekumia.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Millainen huone on?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Huone on suuri, valoisa ja lämmin.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Onko sinulla kirjoituspöytä?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kyllä, minulla on kirjoituspöytä ja pöytälamppu.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mitä opettajalla on?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Opettajalla on paljon kirjoja ja kirjahylly.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kuka on onnellinen?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Lapsi on onnellinen, koska hänellä on isä ja äiti.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mitä Ana tekee?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hän kirjoittaa.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kirjoittaako Pedrokin?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ei, Pedro ei kirjoita, hän piirtää.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Seisovatko he?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ei, he istuutuvat ja opiskelevat.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

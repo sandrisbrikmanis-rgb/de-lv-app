@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Oppitunti 10",
+ "subtitle": "ser ja estar, poder, terveys, ikä ja ammatit",
+ "intro": "Kymmenes oppitunti: ser ja estar, poder, imperatiivimuodot, terveys, ikä ja ammatit.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Minä olen terve."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Sinä olet terve."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "Hän (mies) on terve."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Hän (nainen) on terve."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Lapsi on terve."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Me olemme terveitä."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Te olette terveitä."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "He ovat terveitä."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Minä voin tehdä työtä."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Sinä voit tehdä työtä."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "Hän (mies) voi tehdä työtä."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Hän (nainen) voi tehdä työtä."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Lapsi voi tehdä työtä."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Me voimme tehdä työtä."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Te voitte tehdä työtä."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "He voivat tehdä työtä."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Óscar, ole terve!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Óscar ja Pedro, olkaa terveitä!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Rouva García, olkaa terve!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Minä olen poika."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Sinä olet tyttö."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "Hän on oppilas (poika)."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Hän on oppilas (tyttö)."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Mikä opettaja on? Opettaja on mies."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Kuka on mies? Opettaja on mies."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Mikä naisopettaja on? Naisopettaja on nainen."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Kuka on nainen? Naisopettaja on nainen."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Kuka on terve? Minä olen terve. Me olemme terveitä."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Onko isoisä terve? Ei, isoisä on sairas. Hän ei voi tehdä työtä."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "Isoäiti on terve. Hän voi tehdä työtä."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis ja Pedro, oletteko te terveitä? Kyllä, me olemme terveitä. Me voimme opiskella ahkerasti."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Kaikki lapset ovat terveitä. He voivat opiskella ahkerasti."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrián, kuinka vanha sinä olet? Minä olen kymmenen vuotta vanha."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Kuinka vanha Ana on? Ana on kahdeksan vuotta vanha."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "terve",
+       "ipa": "SAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "minä olen terve",
+       "ipa": "esTOI SAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "sinä olet",
+       "ipa": "esTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "me olemme",
+       "ipa": "esTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "te olette",
+       "ipa": "esTAIS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "voida",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "minä voin",
+       "ipa": "PUEdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "sinä voit",
+       "ipa": "PUEdes"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "hän voi",
+       "ipa": "PUEde"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "me voimme",
+       "ipa": "poDEmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "te voitte",
+       "ipa": "poDEIS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "he voivat",
+       "ipa": "PUEden"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "ole terve!",
+       "ipa": "ke esTES SAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "olkaa terveitä!",
+       "ipa": "ke esTEIS SAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "olkaa terve! (kohteliaasti)",
+       "ipa": "ke esTE SAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "poika; lapsi",
+       "ipa": "el NInjo"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "mies",
+       "ipa": "el OMbre"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "nainen, vaimo",
+       "ipa": "la muHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "isoisä",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "isoäiti",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "sairas",
+       "ipa": "enFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "ahkera",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "ahkerasti",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "oppia, opiskella",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "vanha",
+       "ipa": "BJEho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "vuosi",
+       "ipa": "el Anjo"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "vuodet",
+       "ipa": "los Anjos"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "kuinka vanha sinä olet?",
+       "ipa": "KUANtos Anjos TJEnes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Espanjan o ääntyy aina puhtaana ja lyhyenä kuin sanassa ”talo”, ei koskaan kuten uo: *poder* (poDER), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Espanjassa ei ole pitkiä vokaaleja: kaikki vokaalit ovat lyhyitä, myös painollisessa tavussa: *sano* (SAno), *año* (Anjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e ääntyy aina kuin suomen e sanassa ”metsä”, ei koskaan kuin ä: *enfermo* (enFERmo), *mujer* (muHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Diftongi ue äännetään yhtenä tavuna: *puedo* (PUEdo), *abuelo* (aBUElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "*ser* ja *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Suomen olla-verbiä vastaa espanjassa kaksi verbiä. *ser* — mikä joku on (ihminen, ammatti, pysyvä ominaisuus): *Soy un niño. Es alumno.* *estar* — miten joku voi tai missä hän on: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — preesens",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "minä olen"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "sinä olet"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "hän on"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "me olemme"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "te olette"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "he ovat"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — preesens",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "minä olen"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "sinä olet"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "hän on"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "me olemme"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "te olette"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "he ovat"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — imperatiivi",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "ole!, olkaa! (ystäville), olkaa! (kohteliaasti)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Toivotus ”ole terve!” sanotaan espanjaksi sanalla *que*: *¡Que estés sano!* Opettele tämä muoto toistaiseksi fraasina."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — voida",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* taipuu epäsäännöllisesti: painollisessa tavussa kirjaimen o tilalla on ue."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "minä voin"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "sinä voit"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "hän voi"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "me voimme"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "te voitte"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "he voivat"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Ikä",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Ikä ilmaistaan espanjassa verbillä *tener* — ”olla jollakulla”: *Tengo diez años.* — Olen kymmenen vuotta vanha (sanatarkasti: minulla on kymmenen vuotta). *tener* opitaan kokonaan oppitunnilla 11."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Oletko sinä terve?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kyllä, minä olen terve.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Onko Pablo terve?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ei, Pablo ei ole terve, hän on sairas.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Voiko hän tehdä työtä?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ei, hän ei voi tehdä työtä.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Onko isoisä vanha?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kyllä, hän on hyvin vanha.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Isoisä ja isoäiti ovat hyvin vanhoja.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kuinka vanha Adrián on?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adrián on yhdeksän vuotta vanha.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kuka sinä olet?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Minä olen mies.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Onko hän opettaja?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ei, hän on työmies.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mikä opettaja on?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Opettaja on mies.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mikä naisopettaja on?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Naisopettaja on nainen.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kuka voi tehdä työtä?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Me kaikki voimme tehdä työtä.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

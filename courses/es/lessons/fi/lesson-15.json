@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Oppitunti 15",
+ "subtitle": "deber, poder, comer, hedelmät",
+ "intro": "Viidestoista oppitunti: deber (pitää, velvollisuus), poder (saada, olla lupa), comer (syödä) ja hedelmien nimet.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Minun ei pidä ottaa veistä, koska minä en saa kuoria omenaa."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Sinun ei pidä ottaa veistä, koska sinä et saa kuoria omenaa."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Hänen (miehen) ei pidä ottaa veistä, koska hän ei saa kuoria omenaa."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Hänen (naisen) ei pidä ottaa veistä, koska hän ei saa kuoria omenaa."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Lapsen ei pidä ottaa veistä, koska hän ei saa kuoria omenaa."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Meidän ei pidä ottaa veistä, koska me emme saa kuoria omenaa."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Teidän ei pidä ottaa veistä, koska te ette saa kuoria omenaa."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Heidän ei pidä ottaa veistä, koska he eivät saa kuoria omenaa."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federico, näetkö omenat tuolla?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Saanko minä ottaa veitsen?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Kyllä, ota veitsi!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Mitä poika tekee?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Hän ottaa veitsen."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Saako Luis kuoria omenan?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Kyllä, hän saa kuoria omenan."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Saavatko Carmen ja Robertokin kuoria omenan ja leikata sen kahtia?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Kyllä, he saavat kuoria omenan ja leikata sen kahtia."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Mitä lapset syövät mielellään?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Lapset syövät mielellään omenoita, päärynöitä, luumuja ja kirsikoita."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Syö omena!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Mitä Lucía tekee?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Hän syö omenan."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Rouva García, syökää Tekin omena!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Äiti, saammeko me syödä nämä päärynät?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Ei, lapset, teidän ei pidä syödä näitä päärynöitä; ne eivät ole kypsiä, ne ovat raakoja."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "pitää, olla velvollisuus",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "minun täytyy"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "sinun täytyy"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "hänen (miehen) täytyy"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "hänen (naisen) täytyy"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "meidän täytyy"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "teidän täytyy"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "heidän pitää"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "saada, olla lupa (myös: voida)",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "minä saan, minulla on lupa"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "sinä saat, sinulla on lupa"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "hän saa, hänellä on lupa"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "hän (nainen) saa, hänellä on lupa"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "me saamme, meillä on lupa"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "te saatte, teillä on lupa"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "he saavat, heillä on lupa"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "ei",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "veitsi",
+       "ipa": "el kuTŠIjo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "omena",
+       "ipa": "la manTHAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "omenat",
+       "ipa": "las manTHAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "kuoria",
+       "ipa": "peLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "leikata kahtia",
+       "ipa": "parTIR por la miTAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "päärynä",
+       "ipa": "la PEra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "päärynät",
+       "ipa": "las PEras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "luumu",
+       "ipa": "la thiRUEla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "luumut",
+       "ipa": "las thiRUElas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "kirsikka",
+       "ipa": "la theREtha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "kirsikat",
+       "ipa": "las theREthas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "minä syön mielelläni",
+       "ipa": "me GUSta koMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "kypsä",
+       "ipa": "maDUro, maDUra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "raaka (myös: vihreä)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "ottaa",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "minä otan",
+       "ipa": "jo KOho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "sinä otat",
+       "ipa": "tu KOhes"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "hän ottaa",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "syödä",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "minä syön"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "sinä syöt"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "hän syö"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "me syömme"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "te syötte"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "he syövät"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "*deber* — pitää (velvollisuus)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + verbin perusmuoto tarkoittaa ”pitää” velvollisuuden merkityksessä: niin täytyy tehdä, koska se on oikein tai koska joku muu käskee."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Vertailu",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "täytyä (olla välttämätöntä)"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "pitää (velvollisuuden merkityksessä)"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Minun täytyy opiskella, koska se on välttämätöntä."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Minun pitää opiskella, koska se on velvollisuuteni."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Verbin *deber* muodot",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* on säännöllinen verbi, jonka lopussa on -er, samoin kuin *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "minun pitää"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "sinun pitää"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "hänen pitää"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "meidän pitää"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "teidän pitää"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "heidän pitää"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — saada, olla lupa",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* on jo tuttu oppitunnilta 10 merkityksessä ”voida”. Espanjassa sama sana tarkoittaa myös ”saada, olla lupa”: *¿Puedo comer?* — Saanko syödä? Painollisessa tavussa kirjaimen o tilalla on ue, mutta muodoissa *nosotros* ja *vosotros* säilyy o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "minä saan, minulla on lupa"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "sinä saat, sinulla on lupa"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "hän saa, hänellä on lupa"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "me saamme, meillä on lupa"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "te saatte, teillä on lupa"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "he saavat, heillä on lupa"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — syödä",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* taipuu näin."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "minä syön"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "sinä syöt"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "hän syö"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "me syömme"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "te syötte"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "he syövät"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Mielellään",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Sanan ”mielellään” sijasta espanjaksi sanotaan *me gusta* + verbin perusmuoto (kuten oppitunnilla 14)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Syön mielelläni kirsikoita."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Lapset syövät mielellään päärynöitä."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "”Leikata kahtia” on espanjaksi *partir por la mitad*. Jos omenaa ei mainita uudelleen, perusmuotoon lisätään *la* (sen): *partirla* — leikata se."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Leikkaan omenan kahtia."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Saan leikata sen kahtia."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Kypsä — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Kypsä tai raaka on tila, joka muuttuu, ja siksi käytetään verbiä *estar* (kuten oppitunnilla 10)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Päärynä on kypsä."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Päärynät ovat raakoja."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjaimet ch ääntyvät kuin tš sanassa ”tšekki”: *cuchillo* (kuTŠIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjaimet ll ääntyvät kuin j: *cuchillo* (kuTŠIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjain c ennen kirjaimia e ja i sekä kirjain z ääntyvät Espanjassa kuin th: *cereza* (theREtha), *ciruela* (thiRUEla), *manzana* (manTHAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjain v ääntyy kuin b: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Kirjain g ennen kirjaimia e ja i ääntyy kuin h: *coges* (KOhes)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kuka on terve, kuka saa tehdä työtä?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro on terve, hän saa tehdä työtä.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Saako isoisä tehdä työtä?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ei, isoisä ei saa tehdä työtä, koska hän on sairas.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Äiti, saanko minä syödä luumut?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ei, luumuja sinun ei pidä syödä, ne ovat raakoja.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Syötkö omenan vai päärynän?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Syön päärynän.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Miltä päärynä maistuu?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Päärynä maistuu erittäin hyvältä.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kenen täytyy opiskella?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Oppilaan täytyy opiskella.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Haluaako hän päästä eteenpäin?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kyllä, hän haluaa päästä eteenpäin.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Saako lapsi ottaa veitsen?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Lapsen ei pidä ottaa veistä, koska veitsi on terävä.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Oppitunti 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Kahdeksastoista oppitunti: ¿adónde? (mihin?) ja ¿dónde? (missä?), prepositiot a, en, sobre ja junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Mihin sinä menet?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Menen pöydän ääreen."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Missä sinä seisot?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Seison pöydän ääressä."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Mitä sinä kannat?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Kannan koria, jossa on omenoita."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Mihin panet korin?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Panen korin penkille."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Missä kori on?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "Kori on penkillä."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Lattialla on pieni kori."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Mihin panet kymmenen omenaa?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Panen kymmenen omenaa pieneen koriin."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Missä omenat ovat?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Omenat ovat pienessä korissa."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Lattialla on ämpäri, jossa on vettä."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Kaada vesi kannuun!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Mihin kaadat veden?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Kaadan veden kannuun."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Missä vesi on nyt?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "Vesi on nyt kannussa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "minne? mihin?",
+       "ipa": "aDONde"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "missä?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "kantaa",
+       "ipa": "jeBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "minä kannan",
+       "ipa": "jo JEbo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "sinä kannat",
+       "ipa": "tu JEbas"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "hän kantaa",
+       "ipa": "el / Eja JEba"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "kori",
+       "ipa": "la THESta"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "korit",
+       "ipa": "las THEStas"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "pieni kori",
+       "ipa": "la THESta peKEnja"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "panna, asettaa",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "minä panen",
+       "ipa": "jo PONgo"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "panna sisään, työntää",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "vesi",
+       "ipa": "el Agua"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "kaataa",
+       "ipa": "eTŠAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "kannu",
+       "ipa": "la HArra"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "kannut",
+       "ipa": "las HArras"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "nyt",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "vieressä, ääressä",
+       "ipa": "HUNto a"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "-ssa/-ssä, -lla/-llä; päällä, sisällä",
+       "ipa": "en"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "päällä",
+       "ipa": "SObre"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "luo, ääreen, -lle (suunta)",
+       "ipa": "a"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "pöytä",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "penkki",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "lattia",
+       "ipa": "el SUElo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "ämpäri",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "koululaukku, reppu",
+       "ipa": "la moTŠIla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "*¿adónde?* ja *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Espanjan substantiivi ei taivu sijamuodoissa. Prepositio näyttää, mihin mennään ja missä ollaan: suunnasta *a*, paikasta *en*."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Mihin? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Jos verbi ilmaisee suuntaa (mennä, tulla, juosta jonnekin), kysytään *¿adónde?* ja käytetään prepositiota *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Menen pöydän ääreen."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "Lapset menevät metsään."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "Emäntä menee keittiöön."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Missä? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Jos verbi ilmaisee paikkaa, kysytään *¿dónde?* ja käytetään prepositiota *en*. *en* tarkoittaa sekä ”päällä” että ”sisällä”."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "Kori on penkillä."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Omenat ovat pienessä korissa."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "Vesi on kannussa."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Panna, työntää, kaataa — myös *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Verbien *poner* (panna), *meter* (panna sisään) ja *echar* (kaataa) jälkeen espanjaksi sanotaan *en* ja kysytään *¿dónde?*, vaikka suomeksi kysytään ”mihin?”."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Panen korin penkille."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Kaadan veden kannuun."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Panen vihot koululaukkuun."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* ja *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "pöydän ääressä"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "puun vieressä"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "kaapin päällä"
+      },
+      {
+       "id": "g5.4",
+       "lv": "Sanaa *sobre* käytetään, kun täytyy sanoa selvästi, että jokin on päällä: *en el armario* voi tarkoittaa myös ”kaapissa”."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Verbit, joiden kanssa kysytään *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Nämä verbit ilmaisevat usein suuntaa: niiden jälkeen tulee *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "mennä"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "tulla"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "juosta"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "lentää"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "hypätä"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "nousta, kiivetä ylös"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Verbit, joiden kanssa kysytään *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Nämä verbit ilmaisevat usein paikkaa: niiden jälkeen tulee *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "olla (jossakin)"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "tehdä työtä"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "elää, asua"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "istua"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "leikkiä, pelata"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "etsiä"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* on feminiininen sana, mutta yksikössä sen edessä on *el*, koska sana alkaa painollisella a-kirjaimella (ks. sivu ”Artikkelit”). Monikossa — *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Ainesanat",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Ainesanat ovat yleensä ilman artikkelia."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Juon maitoa."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "Ämpärissä on vettä."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Jos puhutaan tietystä määrästä ainetta, käytetään artikkelia."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Kaadan veden kannuun."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + paikka suomeksi",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*en* + paikka on suomeksi usein pääte -ssa/-ssä tai -lla/-llä."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "ämpärissä"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "huoneessa"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* ja *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "Verbin *poner* minä-muoto on *pongo*, muut muodot ovat säännöllisiä. *llevar* taipuu kuten *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "minä panen"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "sinä panet"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "hän panee"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "me panemme"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "te panette"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "he panevat"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sanassa *¿adónde?* painollinen tavu on DON: aDONde."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjaimet ll ääntyvät kuin j: *llevar* (jeBAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjaimet ch ääntyvät kuin tš: *echar* (eTŠAR), *mochila* (moTŠIla)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjain j ääntyy kuin h: *jarra* (HArra), *junto* (HUNto)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Kirjainta h ei äännetä: *ahora* (aOra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Mihin? — *a* (*al*), missä? — *en*. Vastaa kysymykseen.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "kysymys → vastaus"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "kysymys → vastaus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mihin vahtimestari tulee?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hän tulee huoneeseen.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Missä hän tekee työtä?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hän tekee työtä huoneessa.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mies panee penkin ikkunan ääreen.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Penkki on ikkunan ääressä.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Lapset menevät metsään.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "He poimivat marjoja metsässä.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "He löytävät metsässä paljon marjoja.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Äiti panee korin kaapin päälle.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kori on kaapin päällä.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Oppilas panee vihot koululaukkuun.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Missä vihot ovat?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Vihot ovat nyt koululaukussa.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mihin opettaja menee?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hän menee luokkaan.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Missä opettaja istuu?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Opettaja istuu luokassa.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

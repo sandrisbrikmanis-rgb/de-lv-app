@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Lauseen rakenne",
+ "subtitle": "¿ ? ¡ !, kysymys, no",
+ "intro": "Espanjassa kysymyksen tunnistaa kysymysmerkeistä ja intonaatiosta. Verbi on usein edessä, mutta sanajärjestys voi olla myös sama kuin väitelauseessa.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Merkit ¿ ? ja ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "Espanjassa kysymysmerkki ja huutomerkki kirjoitetaan myös lauseen alkuun — ylösalaisin: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Tuletko sinä?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Laula!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Kysymys",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Kysymyksessä sanajärjestys voi pysyä samana tai verbi siirtyy eteen. Suomen ko/kö-päätettä vastaavaa päätettä espanjassa ei ole."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Sinä tulet."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Tuletko sinä?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Tuletko sinä?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Hän laulaa."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Laulaako hän?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Seisotko sinä? Kyllä, minä seison."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Menettekö te? Kyllä, me menemme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Pronomini jätetään usein pois",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Verbin pääte näyttää jo, kuka tekee, joten *yo*, *tú*, *él* … jätetään usein pois. Niitä käytetään, kun halutaan korostaa tai puhua selvemmin."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Laulan."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Tuletko sinä?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Mies laulaa, mutta nainen tekee työtä."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Kysymykset, joissa on kysymyssana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Jos kysymys alkaa kysymyssanalla (*¿qué?*, *¿quién?* …), verbi tulee heti sen jälkeen. Kysymyssanassa on aina painomerkki."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Mitä sinä teet?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Mitä hän tekee?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Mitä hän tekee?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Mitä he tekevät?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Kuka laulaa?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Kielto sanalla *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* on verbin edellä (saksan *nicht* on sen jäljessä)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Minä en leiki."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo ei kysy."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Hän ei tule."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "He eivät laula."
+      },
+      {
+       "id": "n.5",
+       "lv": "Vastauksen ”ei” ja verbin kielto ovat molemmat *no*, joten lauseessa on usein kaksi sanaa *no*: *¿Juegas? No, no juego.* — Leikitkö sinä? Ei, minä en leiki."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Lauseita oppitunnilta 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Leikitkö sinä? Ei, minä en leiki, minä teen työtä."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo ei kysy, hän tekee työtä."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Teetkö sinä työtä? Ei, minä en tee työtä, minä laulan."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Mitä Pablo tekee? Hän leikkii."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Mitä María tekee? Hän laulaa."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo leikkii, mutta María laulaa."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Laulatteko te? Ei, me emme laula, me teemme työtä."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Mitä Pablo ja María tekevät? He kysyvät. He eivät vastaa."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kuka tekee työtä? Me teemme työtä. Me laskemme laskuja ja piirrämme."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "He tulevat, kysyvät, vastaavat, tekevät työtä, leikkivät, laulavat ja menevät."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Oppitunti 8",
+ "subtitle": "Refleksiiviverbit, e → i / ie ja a ihmisten edellä",
+ "intro": "Kahdeksas oppitunti: refleksiiviverbit, e → i ja e → ie, a ihmisten edellä ja ammatit.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogit / lauseet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "Opettaja tulee. Kaikki oppilaat nousevat ylös ja tervehtivät opettajaa. He sanovat: ”Hyvää huomenta, herra opettaja!”"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "Opettaja tervehtii oppilaita ja sanoo: ”Lapset, istukaa!”"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "Oppilaat istuutuvat ja ottavat kirjat ja vihot."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "Opettaja kysyy oppilailta, mutta Pablo puhuu hyvin hiljaa."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "Opettaja sanoo: ”Pablo, älä puhu hiljaa, puhu kovaa!”"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Nyt Pablo puhuu kovaa, kaikki oppilaat puhuvat kovaa."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "Opettaja sanoo: ”Luis, ota kirja ja lue!”"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Luis ei lue hyvin, hän lukee huonosti."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Kaksi oppilasta ei lue kovalla äänellä. He lukevat hiljaa."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "Opettaja sanoo: ”Lukekaa ääneen ja selvästi!”"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Nyt kaikki oppilaat lukevat ääneen ja selvästi."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Sitten oppilaat kirjoittavat."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Lopuksi opettaja kertoo tarinan, ja oppilaat kuuntelevat."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Hän on työmies. Siinä on kaksi työmiestä."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Hän on mylläri. Siinä on kolme mylläriä."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Hän on puuseppä. Siinä on muutamia puuseppiä."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Hän on leipuri. Siinä on monta leipuria."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Hän on räätäli. He ovat räätäleitä."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Hän on puutarhuri. He ovat puutarhureita."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Hän on suutari. He ovat suutareita."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "kaikki",
+       "ipa": "TOdos"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "nousta ylös",
+       "ipa": "lebanTARse"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "he nousevat ylös",
+       "ipa": "se leBANtan"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "tervehtiä",
+       "ipa": "saluDAR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "hyvää huomenta",
+       "ipa": "BUEnos DIas"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "hyvä",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "aamu",
+       "ipa": "la maNJAna"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "herra",
+       "ipa": "el seNJOR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "lapset",
+       "ipa": "los NInjos"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "istukaa!",
+       "ipa": "senTAos"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "he istuutuvat",
+       "ipa": "se SJENtan"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "sanoa",
+       "ipa": "deTHIR"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "sanoo",
+       "ipa": "DIthe"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "puhua",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "hän puhuu",
+       "ipa": "Abla"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "hyvin, erittäin",
+       "ipa": "mui"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "hiljaa",
+       "ipa": "en both BAha"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "äänekkäästi, kovaa",
+       "ipa": "en both ALta"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "nyt",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "lukea",
+       "ipa": "leER"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "lue!",
+       "ipa": "LEe"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "selvästi",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "kirjoittaa",
+       "ipa": "eskriBIR"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "lopuksi, vihdoin",
+       "ipa": "por fin"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "kertoa; myös laskea",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "tarina, kertomus",
+       "ipa": "la isTORja"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "kuunnella",
+       "ipa": "eskuTŠAR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "he kuuntelevat",
+       "ipa": "esKUtšan"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "monet, monta",
+       "ipa": "MUtšos"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "työmies",
+       "ipa": "el oBREro"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "mylläri",
+       "ipa": "el moliNEro"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "puuseppä",
+       "ipa": "el karpinTEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "leipuri",
+       "ipa": "el panaDEro"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "räätäli",
+       "ipa": "el SAStre"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "puutarhuri",
+       "ipa": "el hardiNEro"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "suutari",
+       "ipa": "el thapaTEro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjaimet ll ja y vokaalin edellä ääntyvät melkein kuin suomen j. Sanan lopussa y ääntyy kuin i: *muy* (mui)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjain h ei äänny sanan keskelläkään: *ahora* (aOra)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjain c ennen kirjaimia e ja i sekä kirjain z ääntyvät Espanjassa kuin th: *decir* (deTHIR), *voz* (both), *zapatero* (thapaTEro)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kaksi peräkkäistä vokaalia kuuluu yleensä eri tavuihin: *leer* (le-ER), *lee* (LE-e)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "1. e → i ja e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Joissakin verbeissä painollisen tavun e muuttuu: tilalla on i tai ie. Muodoissa *nosotros* ja *vosotros* paino on päätteellä, ja e säilyy."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "minä sanon"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "sinä sanot"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "hän sanoo"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "me sanomme"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "te sanotte"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "he sanovat"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* on epäsäännöllinen: *yo digo*. Samoin e → ie: *sentarse* — *me siento*, *te sientas* (oppitunti 6)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Verbit, joiden lopussa on -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Kun verbin lopussa on -ir, päätteet ovat -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "minä kirjoitan"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "sinä kirjoitat"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "hän kirjoittaa"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "me kirjoitamme"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "te kirjoitatte"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "he kirjoittavat"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Refleksiiviverbit",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Refleksiiviverbi kertoo, että tekijä tekee jotakin itselleen. Suomessa se näkyy usein verbin johtimessa: pestä — peseytyä, pukea — pukeutua. Espanjassa verbiin lisätään *me, te, se, nos, os, se* — samoin kuin verbissä *sentarse* oppitunnilla 6."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "minä nousen ylös"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "sinä nouset ylös"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "hän nousee ylös"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "me nousemme ylös"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "te nousette ylös"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "he nousevat ylös"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Imperatiivissa *te, os, se* kirjoitetaan yhteen verbin kanssa: *¡siéntate!* (sinä), *¡sentaos!* (te), *¡siéntese!* (Te, kohteliaasti)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Imperatiivi",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "puhu!, lue!, kirjoita!, sano!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "puhukaa!, lukekaa!, kirjoittakaa!, sanokaa!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "Kieltävällä käskyllä on eri muoto: *¡No hables bajo!* — Älä puhu hiljaa! Opettele tämä muoto toistaiseksi fraasina."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — laskea ja kertoa",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* tarkoittaa sekä laskea että kertoa: *cuenta los platos* — laskee lautaset; *cuenta una historia* — kertoo tarinan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjoitus",
+   "intro": "Ihmisen edellä on *a* (*al*, *a la*), esineen edellä vain artikkeli.",
+   "groups": [
+    {
+     "title": "Lisää *al*, *a la*, *el* tai *la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Tervehdi opettajaa ja naisopettajaa!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ketä sinä tervehdit?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Minä tervehdin nuorta naista.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Avatkaa kaikki ikkunat!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Me avaamme kaikki ikkunat.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Oletko sinä avannut ikkunan?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ei, minä en ole avannut ikkunaa.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kaikki oppilaat istuutuvat.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablo, istu!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Lapset, istukaa!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Älä puhu hiljaa!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Miten hän puhuu?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kaikki oppilaat puhuvat kovaa.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kuka lukee ääneen?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Tyttöoppilas lukee ääneen ja selvästi.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Lue hyvin!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Lukekaa hyvin!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Luis kirjoittaa hyvin, mutta Ana kirjoittaa huonosti.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Rouva García, olkaa hyvä ja laulakaa laulu!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Herra opettaja, olkaa hyvä ja istukaa!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

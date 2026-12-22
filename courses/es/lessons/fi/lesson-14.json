@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Oppitunti 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Neljästoista oppitunti: tener que (täytyä), querer (haluta) ja gustar (pitää jostakin, maistua).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksti / Lukeminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Minun täytyy opiskella, koska minä haluan päästä eteenpäin."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Sinun täytyy opiskella, koska sinä haluat päästä eteenpäin."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Hänen (miehen) täytyy opiskella, koska hän haluaa päästä eteenpäin."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Hänen (naisen) täytyy opiskella, koska hän haluaa päästä eteenpäin."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Lapsen täytyy opiskella, koska hän haluaa päästä eteenpäin."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Meidän täytyy opiskella, koska me haluamme päästä eteenpäin."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Teidän täytyy opiskella, koska te haluatte päästä eteenpäin."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Heidän täytyy opiskella, koska he haluavat päästä eteenpäin."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Minä en halua syödä keittoa, koska se ei maistu minulle."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Sinä et halua syödä keittoa, koska se ei maistu sinulle."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Hän (mies) ei halua syödä keittoa, koska se ei maistu hänelle."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Hän (nainen) ei halua syödä keittoa, koska se ei maistu hänelle."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Lapsi ei halua syödä keittoa, koska se ei maistu hänelle."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Me emme halua syödä keittoa, koska se ei maistu meille."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Te ette halua syödä keittoa, koska se ei maistu teille."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "He eivät halua syödä keittoa, koska se ei maistu heille."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sanasto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "täytyä, olla pakko",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "minun täytyy"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "sinun täytyy"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "hänen (miehen) täytyy"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "hänen (naisen) täytyy"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "meidän täytyy"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "teidän täytyy"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "heidän täytyy"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "oppia, opiskella",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "päästä eteenpäin",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "haluta",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "minä haluan"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "sinä haluat"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "hän (mies) haluaa"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "hän (nainen) haluaa"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "me haluamme"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "te haluatte"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "he haluavat"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "miellyttää, maistua; pitää jostakin",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "minä pidän siitä, se maistuu minulle",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "minä en pidä siitä, se ei maistu minulle",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "keitto",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "syödä",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "minulle",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "sinulle",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "hänelle",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "meille",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "teille",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "heille",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "koska",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "tänään",
+       "ipa": "oi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "ostaa",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Kielioppi",
+   "groups": [
+    {
+     "title": "*tener que* — täytyä",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + verbin perusmuoto tarkoittaa ”täytyy”, ”on pakko”. Suomen ”minun täytyy opiskella”, ”sinun täytyy kirjoittaa” ovat espanjaksi: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "minun täytyy opiskella"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "sinun täytyy opiskella"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "hänen täytyy opiskella"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "meidän täytyy opiskella"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "teidän täytyy opiskella"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "heidän täytyy opiskella"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — haluta",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Painollisessa tavussa kirjaimen e tilalla on ie, samoin kuin verbissä *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "minä haluan"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "sinä haluat"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "hän haluaa"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "me haluamme"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "te haluatte"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "he haluavat"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — miellyttää, maistua",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* toimii samoin kuin suomen ”maistua”, mutta toisin kuin ”pitää jostakin”: se, joka pitää, on *me, te, le, nos, os, les* (minulle, sinulle, hänelle ...), ja se, mistä pidetään, on lauseen subjekti."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Keitto maistuu minulle."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Keitto ei maistu hänelle."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Me pidämme kukista."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Jos se, mistä pidetään, on monikossa, sanotaan *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Tärkeää",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Suomeksi sanotaan ”minun täytyy opiskella”, ”sinun täytyy kirjoittaa”, ”hänen täytyy tulla”. Espanjassa tällaisissa lauseissa käytetään ilmausta *tener que*, ja tekijä on lauseen subjekti."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Minun täytyy opiskella."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Sinun täytyy kirjoittaa kirje."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Hänen täytyy tulla tänään."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Ääntäminen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kirjaimet qu ääntyvät kuin k: *querer* (keRER), *quiero* (KJEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Kirjain g ennen kirjaimia a, o ja u ääntyy kuin g sanassa ”gorilla”: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Kirjain z ääntyy Espanjassa kuin th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Kirjainta h ei äännetä, ja oy ääntyy kuin oi: *hoy* (oi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Käännä",
+   "intro": "Sano espanjaksi. Vastaus näkyy sen jälkeen kortissa.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kuka haluaa opiskella ahkerasti?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kaikki oppilaat haluavat opiskella ahkerasti.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kenen täytyy tulla tänään?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Minun täytyy tulla tänään.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Sinun täytyy kirjoittaa kirje.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kenen täytyy opiskella ahkerasti?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Oppilaiden täytyy opiskella ahkerasti.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "En halua syödä keittoa, koska se ei maistu minulle.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kuka haluaa syödä keiton?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel haluaa syödä keiton.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kenen täytyy lukea kirja?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Veljen täytyy lukea kirja.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "En halua laulaa.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Isän täytyy ostaa pöytä.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

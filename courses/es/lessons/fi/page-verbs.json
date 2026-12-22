@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Verbien perusteet",
+ "subtitle": "-ar, -er, -ir; oppituntien 1 ja 2 verbit",
+ "intro": "Oppituntien 1 ja 2 verbit ja niiden preesensmuodot.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Kolme ryhmää",
+   "groups": [
+    {
+     "title": "Päätteet",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Espanjan verbin perusmuodon lopussa on -ar, -er tai -ir. Preesensissä pääte vaihtuu sen mukaan, kuka tekee."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — laulaa",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — vastata",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — elää, asua",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Joillakin usein käytetyillä verbeillä on epäsäännöllisiä muotoja: *venir*, *ir*, *estar*, *hacer*, *jugar*. Ne täytyy opetella."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Oppitunnin 1 verbit",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "tulla"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "mennä"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "seistä"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "laulaa"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "minä tulen"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "sinä tulet"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "hän tulee"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "me tulemme"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "te tulette"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "he tulevat"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "minä menen"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "sinä menet"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "hän menee"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "me menemme"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "te menette"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "he menevät"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "minä seison"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "sinä seisot"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "hän seisoo"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "me seisomme"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "te seisotte"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "he seisovat"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "minä laulan"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "sinä laulat"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "hän laulaa"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "me laulamme"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "te laulatte"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "he laulavat"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Oppitunnin 2 verbit",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "leikkiä, pelata"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "tehdä työtä"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "kysyä"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "vastata"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "laskea laskuja"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "piirtää"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "tehdä"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "minä leikin"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "sinä leikit"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "hän leikkii"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "me leikimme"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "te leikitte"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "he leikkivät"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "minä teen työtä"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "sinä teet työtä"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "hän tekee työtä"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "me teemme työtä"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "te teette työtä"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "he tekevät työtä"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "minä kysyn"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "sinä kysyt"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "hän kysyy"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "me kysymme"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "te kysytte"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "he kysyvät"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "minä vastaan"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "sinä vastaat"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "hän vastaa"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "me vastaamme"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "te vastaatte"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "he vastaavat"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "minä lasken laskuja"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "sinä lasket laskuja"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "hän laskee laskuja"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "me laskemme laskuja"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "te laskette laskuja"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "he laskevat laskuja"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "minä piirrän"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "sinä piirrät"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "hän piirtää"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "me piirrämme"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "te piirrätte"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "he piirtävät"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "minä teen"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "sinä teet"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "hän tekee"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "me teemme"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "te teette"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "he tekevät"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}
