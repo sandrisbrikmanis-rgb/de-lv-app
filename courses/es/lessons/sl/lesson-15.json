@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Lekcija 15",
+ "subtitle": "deber, poder, comer, sadje",
+ "intro": "Petnajsta lekcija: deber (morati, dolžnost), poder (smeti), comer (jesti) in besede za sadje.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Besedilo / Branje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Jaz naj ne vzamem noža, ker ne smem lupiti jabolka."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Ti naj ne vzameš noža, ker ne smeš lupiti jabolka."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "On naj ne vzame noža, ker ne sme lupiti jabolka."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Ona naj ne vzame noža, ker ne sme lupiti jabolka."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Otrok naj ne vzame noža, ker ne sme lupiti jabolka."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Mi naj ne vzamemo noža, ker ne smemo lupiti jabolka."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Vi naj ne vzamete noža, ker ne smete lupiti jabolka."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Oni naj ne vzamejo noža, ker ne smejo lupiti jabolka."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federico, ali tam vidiš jabolka?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Ali smem vzeti nož?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Da, vzemi nož!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Kaj dela deček?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Vzame nož."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Ali sme Luis olupiti jabolko?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Da, jabolko sme olupiti."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Ali smeta tudi Carmen in Roberto olupiti jabolko in ga prerezati na pol?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Da, jabolko smeta olupiti in ga prerezati na pol."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Kaj otroci radi jedo?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Otroci radi jedo jabolka, hruške, slive in češnje."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Jej jabolko!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Kaj dela Lucía?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Jé jabolko."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Gospa García, jejte tudi Vi jabolko!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Mama, ali smemo jesti te hruške?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Ne, otroci, teh hrušk naj ne jeste; niso zrele, nezrele so."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Besedišče",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "morati (dolžnost)",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "jaz moram"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "ti moraš"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "on mora"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "ona mora"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "mi moramo"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "vi morate"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "oni / one morajo"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "smeti (tudi: moči)",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "jaz smem"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "ti smeš"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "on sme"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "ona sme"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "mi smemo"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "vi smete"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "oni / one smejo"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "ne (pred glagolom)",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "nož",
+       "ipa": "el kuČIjo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "jabolko",
+       "ipa": "la manTHAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "jabolka",
+       "ipa": "las manTHAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "lupiti",
+       "ipa": "peLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "prerezati na pol",
+       "ipa": "parTIR por la miTAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "hruška",
+       "ipa": "la PEra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "hruške",
+       "ipa": "las PEras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "sliva",
+       "ipa": "la thiRUEla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "slive",
+       "ipa": "las thiRUElas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "češnja",
+       "ipa": "la theREtha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "češnje",
+       "ipa": "las theREthas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "rad jem",
+       "ipa": "me GUSta koMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "zrel, zrela",
+       "ipa": "maDUro, maDUra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "nezrel (tudi: zelen)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "vzeti",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "jaz vzamem",
+       "ipa": "jo KOho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "ti vzameš",
+       "ipa": "tu KOhes"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "on vzame",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "jesti",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "jaz jem"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "ti ješ"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "on jé"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "mi jemo"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "vi jeste"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "oni / one jedo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "*deber* — morati (dolžnost)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + nedoločnik pomeni „morati“ v smislu dolžnosti: nekaj je treba narediti, ker se tako spodobi ali ker to zahteva kdo drug."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Primerjava",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "morati zaradi nujnosti"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "morati v pomenu dolžnosti"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Moram se učiti, ker je to nujno."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Moram se učiti, ker je to moja dolžnost."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Oblike glagola *deber*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* je navaden glagol s končnico -er, tako kot *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "jaz moram"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "ti moraš"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "on / ona mora"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "mi moramo"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "vi morate"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "oni / one morajo"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — smeti",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* že poznamo iz 10. lekcije v pomenu „moči“. V španščini ista beseda pomeni tudi „smeti“: *¿Puedo comer?* — Ali smem jesti? V naglašenem zlogu namesto o stoji ue, v oblikah *nosotros* in *vosotros* pa ostane o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "jaz smem"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "ti smeš"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "on / ona sme"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "mi smemo"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "vi smete"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "oni / one smejo"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — jesti",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* se sprega takole."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "jaz jem"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "ti ješ"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "on / ona jé"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "mi jemo"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "vi jeste"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "oni / one jedo"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Rad",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Namesto besede „rad“ se v španščini reče *me gusta* + nedoločnik (kot v 14. lekciji)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Rad jem češnje."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Otroci radi jedo hruške."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "„Prerezati na pol“ je v španščini *partir por la mitad*. Če jabolka ne imenujemo še enkrat, nedoločniku dodamo *la* (ga, jo): *partirla* — prerezati ga."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Jabolko prerežem na pol."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Smem ga prerezati na pol."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Zrel — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Zrel ali nezrel je stanje, ki se spreminja, zato se uporablja *estar* (kot v 10. lekciji)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Hruška je zrela."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Hruške so nezrele."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Črki ch zvenita kot slovenski č: *cuchillo* (kuČIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črki ll se izgovarjata kot j: *cuchillo* (kuČIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črka c pred e in i ter črka z se v Španiji izgovarjata kot th: *cereza* (theREtha), *ciruela* (thiRUEla), *manzana* (manTHAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črka v se izgovarja kot b: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Črka g pred e in i zveni kot h: *coges* (KOhes)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po špansko. Odgovor je nato viden na kartici.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kdo je zdrav, kdo sme delati?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro je zdrav, sme delati.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ali sme dedek delati?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ne, dedek ne sme delati, ker je bolan.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mama, ali smem jesti slive?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ne, sliv naj ne ješ, nezrele so.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ali ješ jabolko ali hruško?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jem hruško.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kako tekne hruška?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hruška zelo dobro tekne.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kdo se mora učiti?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Učenec se mora učiti.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ali hoče napredovati?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Da, hoče napredovati.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ali sme otrok vzeti nož?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Otrok naj ne vzame noža, ker je nož oster.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

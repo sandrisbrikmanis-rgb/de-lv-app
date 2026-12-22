@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Lekcija 1",
+ "subtitle": "Glagoli v sedanjiku, besedišče, slovnica in prevajanje",
+ "intro": "Prva lekcija: glagoli v sedanjiku, besedišče, izgovorjava, slovnica in prevajanje.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Glagoli v sedanjiku",
+   "intro": "Glagoli in njihove oblike v sedanjiku. Dvojine v španščini ni: tudi za dva velja množina.",
+   "groups": [
+    {
+     "title": "*venir* — priti",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "jaz pridem"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "ti prideš"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "on / ona pride"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "mi pridemo"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "vi pridete"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "oni / one pridejo"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — iti",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "jaz grem"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "ti greš"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "on / ona gre"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "mi gremo"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "vi greste"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "oni / one gredo"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — stati",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "jaz stojim"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "ti stojiš"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "on / ona stoji"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "mi stojimo"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "vi stojite"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "oni / one stojijo"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — peti",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "jaz pojem"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "ti poješ"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "on / ona poje"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "mi pojemo"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "vi pojete"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "oni / one pojejo"
+      }
+     ]
+    },
+    {
+     "title": "Primeri",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Ali stojiš? Da, stojim."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Ali Alberto stoji? Da, stoji."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Ali Marta stoji? Da, stoji."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Kdo pride in poje? Alberto in Marta prideta in pojeta."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Ali greste? Da, gremo."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Kdo stoji in poje? Alberto in Marta stojita in pojeta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Besedišče",
+   "intro": "Približna izgovorjava besed je navedena v oklepajih s slovenskimi črkami. Z velikimi črkami je zapisan naglašeni zlog. To velja tudi v naslednjih lekcijah.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSOtros",
+       "lv": "mi"
+      },
+      {
+       "id": "v.2",
+       "lv": "Španski samoglasniki so vedno kratki in jasni. Črka o v besedi *nosotros* zveni kot v besedi „foto“, le kratko."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNIR",
+       "lv": "priti"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "iti"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "esTAR de PJE",
+       "lv": "stati"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "peti"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BJEnes",
+       "lv": "ti prideš"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BJEne",
+       "lv": "on pride"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Eja BJEne",
+       "lv": "ona pride"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kjen",
+       "lv": "kdo?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "si",
+       "lv": "da"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "in"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Pravilna izgovorjava besed, zapisana s slovenskimi črkami, je navedena v lekcijah."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črka v se izgovarja enako kot b: *venir* (beNIR), *vienes* (BJEnes)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črki ll zvenita skoraj kot slovenski j: *ella* (Eja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črki qu se izgovarjata kot k: *quién* (kjen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "Nedoločnik",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Osnovna oblika glagola. V španščini se konča na -ar, -er ali -ir."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "priti, iti, biti, peti"
+      }
+     ]
+    },
+    {
+     "title": "Končnice v sedanjiku",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Od nedoločnika odvzemi -ar in dodaj končnico. Primer: *cantar* → *cant* + končnica."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "jaz pojem"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "ti poješ"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "on / ona poje"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* in *estar* so nepravilni glagoli. Njihovih oblik se nauči iz preglednic na začetku lekcije."
+      }
+     ]
+    },
+    {
+     "title": "Primeri",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "jaz pojem"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "ti poješ"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "on poje"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "mi pojemo"
+      }
+     ]
+    },
+    {
+     "title": "Vprašalni stavki",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "V španskem vprašalnem stavku je glagol pogosto na prvem mestu. Vprašanje pokažejo tudi intonacija in znaki: ¿ na začetku in ? na koncu vprašanja."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Ti prideš. Ali ti prideš?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "on poje — ali on poje?"
+      }
+     ]
+    },
+    {
+     "title": "Zaimek se pogosto izpusti",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Že glagolska končnica pokaže, kdo kaj dela, zato se *yo*, *tú*, *nosotros* idr. pogosto izpustijo."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Ali prideš? Da, pridem."
+      }
+     ]
+    },
+    {
+     "title": "Razlika med osebami",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "on pride"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "ona pride"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "oni pridejo (tudi moški in ženske skupaj)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "one pridejo"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* rečemo več ljudem, s katerimi govorimo: *vosotros venís* — vi pridete. Če so vse ženske: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po špansko. Odgovor je nato viden na kartici.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ali prideš?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Da, pridem.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kdo poje?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta poje.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ali oni gredo?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Da, oni gredo.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ali on stoji?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Da, on stoji.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mi gremo.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ali vi greste?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto in Marta prideta in gresta.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

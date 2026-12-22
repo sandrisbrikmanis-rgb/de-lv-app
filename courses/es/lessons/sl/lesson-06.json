@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "Lekcija 6",
+ "subtitle": "Števila, množina in množinske oblike samostalnikov",
+ "intro": "Šesta lekcija: števila, množina, dvoglasniki in množinske oblike samostalnikov.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / povedi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Tukaj je svinčnik."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Tam je nekaj nožev."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Eduardo vzame en nož, dva noža, tri nože."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "Nože spet odloži."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "Vsi noži so ostri."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Potem spet vzame nož."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "Odpre žepni nož."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "Vzame svinčnik."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "Ošili svinčnik."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "Odloži žepni nož."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "Usede se in riše."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "Kaj riše? Riše ključ."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "Teresa riše okno in tablo."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "Ana riše vrt."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Tukaj so štiri žlice."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Tam je pet igel."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "Teresa pride in šteje žlice: to je ena žlica; to sta dve žlici, to so tri, štiri žlice."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "Ana šteje igle: to je ena igla; to sta dve igli, to so tri, štiri igle, to je pet igel."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Koliko igel je tukaj? Tukaj je ena igla. Tam so dve, tri, štiri igle."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Tukaj je pet ključev. Tam je šest žlic."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "Kaj je to? To je kladivo. To je pet kladiv."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "To je pokrov. To je šest pokrovov."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "To je vedro. To je sedem veder."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "To je krožnik. To je osem krožnikov."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "To je avto. To je devet avtov."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "To so sani. To je desetero sani."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Kakšne so stvari?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "Kladivo je majhno. Kladiva so majhna."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "Pokrov je velik. Pokrovi so veliki."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "Vedro je polno. Vedra so polna."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "Krožnik je prazen. Krožniki so prazni."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "Avto je težek. Avti so težki."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "Sani so lahke. Sani so lahke (več sani)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Besede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "je, so",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "nekaj, nekateri, nekatere",
+       "ipa": "alGUnos, alGUnas"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "odložiti",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "spet",
+       "ipa": "Otra beth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "odpreti",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "žepni nož",
+       "ipa": "la naBAha"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "ošiliti",
+       "ipa": "saKAR PUNta"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "ošili",
+       "ipa": "le SAka PUNta"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "usesti se",
+       "ipa": "senTARse"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "se usede",
+       "ipa": "se SJENta"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "ključ",
+       "ipa": "la JAbe"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "okno",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "tabla",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "vrt",
+       "ipa": "el harDIN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "žlica",
+       "ipa": "la kuČAra"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "šteti",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "igla",
+       "ipa": "la aGUha"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "kaj je to?",
+       "ipa": "ke es ESto"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "kladivo",
+       "ipa": "el marTIjo"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "kladiva",
+       "ipa": "los marTIjos"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "pokrov",
+       "ipa": "la TApa"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "krožnik",
+       "ipa": "el PLAto"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "avto",
+       "ipa": "el KOče"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "sani",
+       "ipa": "el triNEo"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "stvar",
+       "ipa": "la KOsa"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "stvari",
+       "ipa": "las KOsas"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "kakšne so stvari?",
+       "ipa": "KOmo son las KOsas"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "poln",
+       "ipa": "JEno"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "prazen",
+       "ipa": "baTHIo"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "težek",
+       "ipa": "peSAdo"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "lahek",
+       "ipa": "liHEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "vedro",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "koliko?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "koliko igel?",
+       "ipa": "KUANtas aGUhas"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "tukaj, tam",
+       "ipa": "aKI, aJI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dvoglasniki ie, ue in ua se izgovarjajo v enem zlogu: *siete* (SJEte), *nueve* (NUEbe), *cuatro* (KUAtro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Dvoglasnik ei se izgovarja kot slovenski ej v besedi „glej“: *seis* (seis)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črka c pred e in i ter črka z se v Španiji izgovarjata kot th: *cinco* (THINko), *diez* (djeth), *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črka j se izgovarja kot slovenski h: *jardín* (harDIN), *aguja* (aGUha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "Števila 1–10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "Uno"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "dos"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "tres"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KUAtro"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THINko"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "seis"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "SJEte"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "Očo"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NUEbe"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "djeth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "Ena: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "S samostalnikom se za število ena reče *un* v moškem spolu in *una* v ženskem spolu. Pri štetju se reče *uno*."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "en učenec"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "ena učenka"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "en otrok"
+      }
+     ]
+    },
+    {
+     "title": "*es* in *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Glagol ima edninsko in množinsko obliko: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "Učenec je majhen. Učenci so majhni."
+      }
+     ]
+    },
+    {
+     "title": "Kaj je to?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "V slovenščini rečemo to je, to sta ali to so. V španščini vprašamo *¿Qué es esto?* in odgovorimo z *es* ali *son*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "To je kladivo."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "To je igla."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "To so kladiva."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "To so igle."
+      }
+     ]
+    },
+    {
+     "title": "Sani",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Beseda sani ima v slovenščini samo množino, španska *el trineo* pa se uporablja v ednini in množini: *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Množina",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Besedam, ki se končajo na samoglasnik, dodamo -s. Besedam, ki se končajo na soglasnik, dodamo -es. z se spremeni v c, naglasno znamenje pa včasih izgine."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "krožnik → krožniki"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "ključ → ključi"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "svinčnik → svinčniki"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "vrt → vrtovi"
+      },
+      {
+       "id": "g6.6",
+       "lv": "Nedoločni člen se v množini pogosto izpusti: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Koliko?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*¿cuántos?* rečemo pred besedami moškega spola, *¿cuántas?* pa pred besedami ženskega spola."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Koliko krožnikov?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Koliko igel?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — usesti se",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* pomeni „se, sebe“. V naglašenem zlogu namesto e stoji ie."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "jaz se usedem"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "ti se usedeš"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "on / ona se usede"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "mi se usedemo"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "vi se usedete"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "oni / one se usedejo"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po špansko. Odgovor je nato viden na kartici.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pablo vzame svinčnik in riše.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kaj riše?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Riše vedro.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kdo riše avto?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Deklica riše sani.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Koliko igel je tukaj?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Tukaj je šest igel.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Koliko krožnikov?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vzamem tri igle.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Odložim dve igli.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kdo šteje nože in krožnike?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "To je pokrov.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "To so pokrovi.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "To je svinčnik.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "To so svinčniki.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kaj dela učitelj?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Učitelj vzame nož in ošili svinčnik.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kaj je to?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "To je kemični svinčnik.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kakšen je kemični svinčnik?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kemični svinčnik je črn.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

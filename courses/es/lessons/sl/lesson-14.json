@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Lekcija 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Štirinajsta lekcija: tener que (morati), querer (hoteti) in gustar (biti všeč, tekniti).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Besedilo / Branje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Jaz se moram učiti, ker hočem napredovati."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Ti se moraš učiti, ker hočeš napredovati."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "On se mora učiti, ker hoče napredovati."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Ona se mora učiti, ker hoče napredovati."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Otrok se mora učiti, ker hoče napredovati."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Mi se moramo učiti, ker hočemo napredovati."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Vi se morate učiti, ker hočete napredovati."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Oni se morajo učiti, ker hočejo napredovati."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Jaz nočem jesti juhe, ker mi ne tekne."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Ti nočeš jesti juhe, ker ti ne tekne."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "On noče jesti juhe, ker mu ne tekne."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Ona noče jesti juhe, ker ji ne tekne."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Otrok noče jesti juhe, ker mu ne tekne."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Mi nočemo jesti juhe, ker nam ne tekne."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Vi nočete jesti juhe, ker vam ne tekne."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Oni nočejo jesti juhe, ker jim ne tekne."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Besedišče",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "morati",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "jaz moram"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "ti moraš"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "on mora"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "ona mora"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "mi moramo"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "vi morate"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "oni morajo"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "učiti se",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "napredovati",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "hoteti",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "jaz hočem"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "ti hočeš"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "on hoče"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "ona hoče"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "mi hočemo"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "vi hočete"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "oni / one hočejo"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "biti všeč, tekniti",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "všeč mi je, tekne mi",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "ni mi všeč, ne tekne mi",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "juha",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "jesti",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "meni, mi",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "tebi, ti",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "njemu, njej; mu, ji",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "nam",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "vam",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "njim, jim",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "ker",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "danes",
+       "ipa": "oi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "kupiti",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "*tener que* — morati",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + nedoločnik pomeni „morati“. V slovenščini rečemo „moram se učiti“, „moraš pisati“ — v španščini: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "jaz se moram učiti"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "ti se moraš učiti"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "on / ona se mora učiti"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "mi se moramo učiti"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "vi se morate učiti"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "oni / one se morajo učiti"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — hoteti",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "V naglašenem zlogu namesto e stoji ie, tako kot pri *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "jaz hočem"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "ti hočeš"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "on / ona hoče"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "mi hočemo"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "vi hočete"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "oni / one hočejo"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — biti všeč, tekniti",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* se uporablja tako kot slovensko „biti všeč“ ali „tekniti“: oseba, ki ji je kaj všeč, je *me, te, le, nos, os, les* (meni, tebi, njemu ...), tisto, kar ji je všeč, pa je osebek."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Juha mi tekne."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Juha mu ne tekne."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Cvetlice so nam všeč."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Če je tisto, kar je komu všeč, v množini, rečemo *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Pomembno",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "V slovenščini rečemo „moram se učiti“, „moraš pisati“, „mora priti“. V španščini se v takih povedih uporablja *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Moram se učiti."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Napisati moraš pismo."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Danes mora priti."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Črki qu se izgovarjata kot k: *querer* (keRER), *quiero* (KJEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črka g pred a, o in u zveni kot slovenski g: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črka z se v Španiji izgovarja kot th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črka h se ne izgovarja, oy pa zveni kot oi: *hoy* (oi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po špansko. Odgovor je nato viden na kartici.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kdo se hoče pridno učiti?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vsi učenci se hočejo pridno učiti.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kdo mora danes priti?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Danes moram priti.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Napisati moraš pismo.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kdo se mora pridno učiti?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Učenci se morajo pridno učiti.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nočem jesti juhe, ker mi ne tekne.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kdo hoče jesti juho?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel hoče jesti juho.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kdo mora brati knjigo?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Brat mora brati knjigo.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nočem peti.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Oče mora kupiti mizo.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

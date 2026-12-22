@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Lekcija 7",
+ "subtitle": "Velelnik, vljudnostno naslavljanje in množina",
+ "intro": "Sedma lekcija: velelnik, vljudnostno naslavljanje in množina.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / povedi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, zapoj pesem! Kaj delaš? Pojem pesem."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis in Elena, zapojta pesem! Kaj delata? Pojeva pesem."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Gospa García, zapojte pesem, prosim! Kaj delate? Pojem pesem."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, preštej krožnike! Kaj dela Luis? Šteje krožnike."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis in Elena, preštejta krožnike! Kaj delata Luis in Elena? Štejeta krožnike."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Gospa García, preštejte krožnike, prosim!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, odpri okno! Kaj dela Luis? Odpira okno."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis in Elena, odprita okna! Kaj delata Luis in Elena? Odpirata okna."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Gospa García, odprite vsa okna, prosim!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Gospa García odpira vsa okna."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "To je ogledalo. To so ogledala."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "To je krpa. To so krpe."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "To je lopata. To so lopate."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "To je metla. To so metle."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "To je lopatica. To so lopatice."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "To je skleda. To so sklede."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "To je soba. To so sobe."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "To je breg. To so bregovi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Besede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "peti",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "poj!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "pojte! (prijateljem)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "pojte! (vljudno)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "pesem",
+       "ipa": "la kanTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Vi",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "šteti",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "gospa",
+       "ipa": "la seNJOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "odpreti",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "okno",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "vsi, vse",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "ogledalo",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "krpa",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "lopata",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "metla",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "lopatica",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "skleda",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "soba",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "breg",
+       "ipa": "la oRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "prosim",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Črka c se pred a, o in u ter pred soglasnikom izgovarja kot k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črka c se pred e in i v Španiji izgovarja kot th: *canción* (kanTHJON), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črka d se na koncu besede izgovarja zelo šibko: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "1. Velelnik: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Velelnik za eno osebo (*tú*) je običajno enak obliki glagola za *él* v sedanjiku."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "poj!, štej!, odpri!, odgovori!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Nekateri glagoli imajo kratek velelnik, ki se ga je treba naučiti."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "pridi! (venir), pojdi! (ir), naredi! (hacer), pojdi ven! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Velelnik: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Velelnik za več prijateljev: namesto -r v nedoločniku se piše -d. Zaimek se ne reče."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "pojte!, štejte!, odprite!, odgovorite!, pridite!, pojdite!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Vljudnostna oblika *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Pri vljudnem naslavljanju imajo glagoli na -ar končnico -e, glagoli na -er in -ir pa -a. *usted* lahko stoji za glagolom."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "pojte!, štejte!, odprite!, odgovorite!, pridite!, pojdite! (vljudno)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Pri vljudnem naslavljanju več oseb se doda -n: *¡canten!, ¡abran!*. Z *usted* in *ustedes* ima glagol enako obliko kot z *él* in *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "V naglašenem zlogu namesto o stoji ue, podobno kot pri *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "jaz štejem"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "ti šteješ"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "on / ona šteje"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "mi štejemo"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "vi štejete"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "oni / one štejejo"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vaja",
+   "intro": "Povej velelniške oblike: ti, vi (prijateljem), Vi (vljudno).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "vprašati — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "odgovoriti — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "hvaliti — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "ljubiti — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "šteti — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "pokazati — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "risati — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "računati — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "delati — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "priti — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "iti — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "stati — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "odpreti — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "peti — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "narediti — ti / vi (prijateljem) / Vi (vljudno)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "vzeti — ti / vi (prijateljem) / Vi (vljudno)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

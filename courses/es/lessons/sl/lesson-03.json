@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "Lekcija 3",
+ "subtitle": "Dialogi, besede, izgovorjava, slovnica in prevajanje",
+ "intro": "Tretja lekcija: dialogi, besede, izgovorjava, slovnica in prevajanje.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / povedi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Kdo računa in riše? Mi računamo in rišemo."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Kdo pride? Prideta Pablo in Ana."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Kaj stoji tukaj? Tukaj stoji miza."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Kaj stoji tam? Tam stoji klop."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Kaj je tukaj? Tukaj je knjiga."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Kaj je tam? Tam je zvezek."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Kaj visi tukaj? Tukaj visi slika."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Kaj visi tam? Tam visi tabla."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Kakšna je knjiga? Knjiga je debela."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Kakšen je zvezek? Zvezek je tanek."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Kakšna je klop? Klop je nizka."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Kakšna je miza? Miza je visoka."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Besede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "kdo (o človeku)",
+       "ipa": "kjen"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "kaj (o stvari)",
+       "ipa": "ke"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "tukaj",
+       "ipa": "aKI"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "tam",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "miza",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "miza",
+       "ipa": "Una MEsa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "klop",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "klop",
+       "ipa": "un BANko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "je, so",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "ali je tukaj knjiga?",
+       "ipa": "ai un LIbro aKI"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "knjiga",
+       "ipa": "el LIbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "knjiga",
+       "ipa": "un LIbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "viseti",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "visi",
+       "ipa": "KUELga"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "slika",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "slika",
+       "ipa": "un KUAdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "tabla",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "tabla",
+       "ipa": "Una piTHArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "kakšen je? kakšna je?",
+       "ipa": "KOmo es"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ir",
+       "ipa": "es"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "debel",
+       "ipa": "GRUEso"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "zvezek",
+       "ipa": "el kuaDERno"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "zvezek",
+       "ipa": "un kuaDERno"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "tanek",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "nizek",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "visok",
+       "ipa": "ALto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Črka h se ne izgovarja, ay pa zveni kot ai: *hay* (ai)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue in ua se izgovarjata hitro, v enem zlogu: *grueso* (GRUEso), *cuelga* (KUELga), *cuadro* (KUAdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črki rr se izgovarjata z več udarci jezika. Črka z se v Španiji izgovarja kot th v angleški besedi „think“: *pizarra* (piTHArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črka j se izgovarja kot slovenski h: *bajo* (BAho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "1. Osebek",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Osebek odgovarja na vprašanje *¿quién?* ali *¿qué?*. S *quién* sprašujemo po ljudeh, s *qué* pa po stvareh."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Kdo poje? — Ona poje."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Kaj je tukaj? — Tukaj je knjiga."
+      }
+     ]
+    },
+    {
+     "title": "2. Členi",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Španski samostalniki imajo samo dva spola: moškega in ženskega. Pred samostalnikom običajno stoji člen, ki ga ne prevajamo. Spol se večkrat ne ujema s slovenskim: *la mesa* — miza je v obeh jezikih ženskega spola, *el banco* — klop pa je v španščini moškega."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "določni člen, moški spol"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "določni člen, ženski spol"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "nedoločni člen, moški spol: knjiga — nekaj knjig"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "nedoločni člen, ženski spol: miza — nekaj miz"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Več o členih je na slovnični strani „Členi“."
+      }
+     ]
+    },
+    {
+     "title": "3. Lastna imena",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Pred lastnimi imeni se člen ne uporablja."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luis se igra, María pa poje."
+      }
+     ]
+    },
+    {
+     "title": "4. Mesto glagola",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "V pripovednem stavku je običajno najprej osebek, nato glagol. Če se stavek začne z *aquí* ali *allí*, glagol pogosto sledi takoj za njim."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Tukaj visi slika."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "Slika visi tukaj."
+      }
+     ]
+    },
+    {
+     "title": "5. stati / biti / viseti",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "V nemščini se pove, ali predmet stoji, leži ali visi. V španščini se običajno reče preprosto *hay* — je, so."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Tukaj stoji miza."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Tukaj je knjiga."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Če predmet visi, lahko rečemo *cuelga*."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Tam visi tabla."
+      },
+      {
+       "id": "g5.6",
+       "lv": "Za *hay* se običajno uporablja *un* ali *una*, ne pa *el* ali *la*. Oblika *hay* se tudi v množini ne spremeni: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po špansko. Odgovor je nato viden na kartici.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ali računaš?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ne, ne računam, rišem.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kaj stoji tam?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tam stoji miza.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kaj je tukaj?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Tukaj je knjiga.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ali je knjiga tanka?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ne, knjiga je debela.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kaj je tanko?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Zvezek je tanek.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kakšna je klop?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Klop je nizka.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kakšna je miza?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Miza je visoka.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ali je tam zvezek?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Da, tam je zvezek.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ali Pablo pride?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ne, Pablo ne pride, on stoji.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kaj visi tukaj?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Tukaj visi slika.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kaj visi tam?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Tam visi tabla.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Zaimki",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Oblike zaimkov: kdo? (osebek), koga? in komu? (predmet) ter oblika za predlogom.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kdo? — osebek",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "ti"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "on"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "ona"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "Vi (vljudno, ena oseba)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "mi"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "vi"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "oni"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "one"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "Vi (vljudno, več oseb)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Kadar govorimo o stvari, v španščini nimamo posebnega zaimka za „ono“ — izpustimo ga: *Está aquí.* — Tukaj je."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* rečemo, če so vse ženske."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Koga? Kaj? — predmet v tožilniku",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "mene, me"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "tebe, te"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "njega, ga (moški spol)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "njo, jo (ženski spol)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "nas"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "vi"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "njih, jih (moški spol)"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "njih, jih (ženski spol)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "Vas (vljudno: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Komu? — predmet v dajalniku",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "meni, mi"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "tebi, ti"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "njemu, njej, Vam (vljudno)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "nam"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "vam"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "njim, Vam (vljudno)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Za predlogom",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Za predlogom (*para*, *con*, *de*, *a* …) se uporabljajo te oblike."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "zame"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "zate"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "njemu, njej; mu, ji"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "za Vas"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "nam"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "vam"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "njim, jim"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "z mano, s tabo (17. lekcija)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Kako izbrati obliko?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "kdo kaj dela? — osebek",
+       "rule": "kdo?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "koga? kaj? — predmet v tožilniku",
+       "rule": "koga? kaj?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "komu? — predmet v dajalniku",
+       "rule": "komu?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Osebek se v španščini pogosto izpusti, ker že glagolska končnica pokaže, kdo kaj dela: *Canto.* — Pojem."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … stojijo pred glagolom: *Te veo.* Pri nedoločniku in velelniku se dodajo na koncu besede: *Quiero verte.* — Hočem te videti."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Primeri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Vidim te."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Vidim ga (moškega)."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Vidim jo (žensko)."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Pomagam ti."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Dam mu knjigo."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Zahvaljujemo se vam."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Juha mi tekne."
+      },
+      {
+       "id": "e.8",
+       "lv": "Poglej glagol in vprašaj: koga? ali komu? *ver* (videti) — koga?, *dar* (dati) — komu?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "Lekcija 19",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "Devetnajsta lekcija: delante de, detrás de, debajo de, encima de, al lado de in entre — kam? in kje?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Besedilo / Branje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Kam gre ženska?"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "Postavi se pred ogledalo."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Kje stoji?"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "Stoji pred ogledalom."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Kam vrže otrok žogo?"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "Žogo vrže za omaro."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Kje je žoga?"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "Žoga je za omaro."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Kam postavi deček vedro?"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Vedro postavi pod klop."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Kje stoji vedro?"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Vedro stoji pod klopjo."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Kam obesi oče sliko?"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "Sliko obesi nad klavir."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Kje visi slika?"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "Slika visi nad klavirjem."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Kam se usede deček?"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "Usede se poleg dedka in babice."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Kje sedi?"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "Sedi poleg dedka in babice."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Kam postavi kmetovalka stol?"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "Stol postavi med klavir in ogledalo."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Kje stoji stol?"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "Stol stoji med klavirjem in ogledalom."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Besedišče",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "spredaj",
+       "ipa": "deLANte de"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "za",
+       "ipa": "deTRAS de"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "pod",
+       "ipa": "deBAho de"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "nad, na",
+       "ipa": "enTHIma de"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "poleg",
+       "ipa": "al LAdo de"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "med",
+       "ipa": "ENtre"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "metati",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "postaviti",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "ogledalo",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "omara",
+       "ipa": "el arMArjo"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "vedro",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "klop",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "slika",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "klavir",
+       "ipa": "el PJAno"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "dedek",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "babica",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "stol",
+       "ipa": "la SIja"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "obesiti; viseti",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "ograja",
+       "ipa": "la BAja"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "most",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "prečkati, iti čez",
+       "ipa": "kruTHAR"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "saditi",
+       "ipa": "planTAR"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "grm",
+       "ipa": "el arBUSto"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "rasti",
+       "ipa": "kreTHER"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "mlin",
+       "ipa": "el moLIno"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "skedenj",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "ribnik",
+       "ipa": "el esTANke"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "vrt",
+       "ipa": "el harDIN"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "polje",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "uta",
+       "ipa": "el theNAdor"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "stena",
+       "ipa": "la paRED"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "zemljevid",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "država, dežela",
+       "ipa": "el paIS"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "mesto",
+       "ipa": "la thjuDAD"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "gora",
+       "ipa": "la monTAnja"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "jezero",
+       "ipa": "el LAgo"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "reka",
+       "ipa": "el RRIo"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "kazati, pokazati",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "imenovati",
+       "ipa": "nomBRAR"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "tako",
+       "ipa": "aSI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "Predlogi",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "spredaj"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "za"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "pod"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "nad, na"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "poleg"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "med"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Vsi razen *entre* imajo na koncu *de*. *de* + *el* se zlijeta v eno besedo *del*: *delante del espejo*, toda *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Kam? in kje? — isti predlog",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "V španščini se samostalnik ne spremeni, predlog pa je pri vprašanjih kam? in kje? isti. Ali gre za premikanje, pokaže glagol: *pone* (postavi), *se sienta* (se usede) — kam?; *está* (je), *está sentado* (sedi) — kje?"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Vedro postavi pod klop."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Vedro stoji pod klopjo."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "Usede se poleg dedka."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "Sedi poleg dedka."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Povzetek: kam?",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "Gre v sobo."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "Gre h klavirju."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "Gre na dvorišče."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "Postavi se pred tablo."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "Gre za ograjo."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "Postavi se pod drevo."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "Gre čez most."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "Usede se poleg ute."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "Usede se med brata in sestro."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Povzetek: kje?",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "Je v sobi."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "Je pri klavirju."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "Je na dvorišču."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "Stoji pred tablo."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "Je za ograjo."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "Je pod drevesom."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "Je na mostu."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "Sedi poleg ute."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "Sedi med bratom in sestro."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — iti; *entrar en* — vstopiti v; *acercarse a* — stopiti k; *salir de* — iti ven iz."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "Učenec gre v šolo."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "Učitelj vstopi v razred."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "Gremo iz hiše."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "Učenec stopi k tabli."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*mapa* se konča na -a, vendar je moškega spola: *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "V naglašenem zlogu namesto o stoji ue (kot pri *poder*, *volver*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "jaz pokažem"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "ti pokažeš"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "on / ona pokaže"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "mi pokažemo"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "vi pokažete"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "oni / one pokažejo"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "jaz obesim, ti obesiš, on obesi"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "V besedi *detrás* je naglašen zadnji zlog: deTRAS."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črka j se izgovarja kot h: *debajo* (deBAho), *espejo* (esPEho)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črki ll se izgovarjata kot j: *silla* (SIja), *valla* (BAja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ñ zveni kot nj v besedi „njiva“: *montaña* (monTAnja)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Črka r se na začetku besede izgovarja z več udarci jezika: *río* (RRIo)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Črka c se pred e in i v Španiji izgovarja kot th: *encima* (enTHIma), *crecer* (kreTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vaja",
+   "intro": "Predlog je pri vprašanjih kam? in kje? isti. Ne pozabi: *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Kam? — vstavi *al*, *del* ali *el*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Kje? — vstavi *el*, *al* ali *del*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po špansko. Odgovor je nato viden na kartici.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Učitelj pride v razred.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "V roki ima zemljevid.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Zemljevid obesi na steno.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Učencem in učenkam pokaže veliko držav, mest, gora, jezer in rek.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nato učitelj pokliče učenca.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Učenec stopi k zemljevidu.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Obstane pred zemljevidom.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Učitelju imenuje in pokaže mesta, gore in reke.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Tako dela učitelj v razredu.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

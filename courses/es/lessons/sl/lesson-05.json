@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Lekcija 5",
+ "subtitle": "¿A quién?, a pred osebami, estar sentado in ženski spol",
+ "intro": "Peta lekcija: vprašanje ¿a quién?, a pred osebami, sedeti in ženski spol na -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / povedi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Kdo sedi in sprašuje? Učitelj sedi in sprašuje."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Kdo stoji in odgovarja? Učenec stoji in odgovarja."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Kako odgovarja učenec? Učenec odgovarja dobro."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Koga hvali učitelj? Učitelj hvali učenca."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Kakšen je učenec? Učenec je majhen."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Ali je učenec majhen ali velik? Majhen je."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Koga sprašuje učiteljica? Učiteljica sprašuje učenko."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Kako odgovarja učenka? Učenka odgovarja slabo."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Kaj dela učiteljica? Graja učenko."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Učenka ni majhna, velika je."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Otrok se igra. Otrok je ubogljiv."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Mati ljubi otroka. Oče hvali otroka."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Besede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "sedeti",
+       "ipa": "esTAR senTAdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "spraševati, vprašati",
+       "ipa": "pregunTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "učitelj",
+       "ipa": "el profeSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "dobro",
+       "ipa": "bjen"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "koga? komu? (o človeku)",
+       "ipa": "a kjen"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "hvaliti",
+       "ipa": "eloHJAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "učenec",
+       "ipa": "el aLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "majhen",
+       "ipa": "peKEnjo"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "velik",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "učiteljica",
+       "ipa": "la profeSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "učenka",
+       "ipa": "la aLUMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "slabo",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "grajati",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "ali",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "otrok",
+       "ipa": "el NInjo"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "ubogljiv",
+       "ipa": "obeDJENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "mati",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "ljubiti",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "oče",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Če se beseda konča na samoglasnik, n ali s, je naglašen predzadnji zlog: *alumno* (aLUMno), *pequeño* (peKEnjo). Če se beseda konča na drug soglasnik, je naglašen zadnji zlog: *profesor* (profeSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Če je naglas drugje, se piše naglasno znamenje: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črka d med samoglasnikoma zveni mehko, skoraj kot th v angleški besedi „this“: *sentado* (senTAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "1. Kdo? Koga? Komu?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "V slovenščini osebek odgovarja na vprašanje kdo ali kaj?, predmet pa na vprašanje koga ali kaj? oziroma komu ali čemu?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "V španščini pri osebah po osebku vprašamo *¿quién?*, po predmetu pa *¿a quién?*. Pri stvareh vprašamo *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Kdo sprašuje? — Učitelj."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Koga hvali učitelj? — Učenca."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Kaj vzame učitelj? — Knjigo."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* pred osebami",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Če je dejanje usmerjeno na določeno osebo, pred njo stoji *a*. Pred stvarmi *a* ne stoji. *a* + *el* se zlije: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Oče hvali otroka."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Mati ljubi deklico."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Oče vzame knjigo."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — sedeti",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "jaz sedim"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "ti sediš"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "on / ona sedi"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "mi sedimo"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "vi sedite"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "oni / one sedijo"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Ženska reče: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Vprašati koga: *preguntar a*. Tudi tu pred osebo stoji *a*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Koga vpraša učitelj?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Učitelj vpraša učenca."
+      }
+     ]
+    },
+    {
+     "title": "5. Ženski spol na -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Pri mnogih besedah se ženski spol tvori z -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "učitelj → učiteljica"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "učenec → učenka"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "deček → deklica"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* in *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* in *mal* odgovarjata na vprašanje kako?: *responde bien*. *bueno* in *malo* odgovarjata na vprašanje kakšen?: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Besedni red",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "V pripovednem stavku je običajno: osebek — glagol — ostalo. Besedo *después* lahko postavimo na začetek stavka ali za glagol."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Potem gre deklica ven in dela."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Deklica gre potem ven in dela."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po špansko. Odgovor je nato viden na kartici.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Koga ljubi oče?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Koga hvali učiteljica?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kaj vzameš?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Koga vprašaš?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Koga graja učitelj?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Učitelj vpraša učenca.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kako odgovarja učenec?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Učenec odgovarja slabo.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ali učenka odgovarja slabo?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ne, učenka ne odgovarja slabo, odgovarja dobro.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Deklica vzame kemični svinčnik, svinčnik in nož.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Odloži nož in kemični svinčnik.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Deklica gre ven in dela.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kakšen je otrok?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Otrok je ubogljiv.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Oče in mati ljubita otroka.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

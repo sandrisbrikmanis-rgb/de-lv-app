@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Zgradba povedi",
+ "subtitle": "¿ ? ¡ !, vprašanje, no",
+ "intro": "Špansko vprašanje pokažejo vprašaja in intonacija. Glagol pogosto stoji spredaj, besedni red pa je lahko tudi enak kot v trditvi.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Znaki ¿ ? in ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "V španščini se vprašaj in klicaj pišeta tudi na začetku povedi — obrnjena: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Ali prideš?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Poj!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Vprašanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "V vprašanju je besedni red lahko enak ali pa se glagol postavi na začetek. Besedica „ali“ v španščini ni potrebna."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Ti prideš."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Ali prideš?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Ali prideš?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "On poje."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Ali on poje?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Ali stojiš? Da, stojim."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Ali greste? Da, gremo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Zaimek se pogosto izpusti",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Že glagolska končnica pokaže, kdo kaj dela, zato se *yo*, *tú*, *él* … pogosto izpustijo. Uporabljamo jih, kadar želimo kaj poudariti ali povedati jasneje."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Pojem."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Ali prideš?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "On poje, ona pa dela."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Vprašanja z vprašalnico",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Če se vprašanje začne z vprašalnico (*¿qué?*, *¿quién?* …), stoji glagol takoj za njo. Vprašalnica ima vedno naglasno znamenje."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Kaj delaš?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Kaj dela on?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Kaj dela ona?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Kaj delajo oni?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Kdo poje?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Zanikanje z *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* stoji pred glagolom (nemški *nicht* stoji za njim)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Ne igram se."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo ne sprašuje."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "On ne pride."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Oni / one ne pojejo."
+      },
+      {
+       "id": "n.5",
+       "lv": "Slovenski „ne“ je v španščini *no*, tako v odgovoru kot pred glagolom, zato sta pogosto dva *no*: *¿Juegas? No, no juego.* — Ali se igraš? Ne, ne igram se."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Povedi iz 2. lekcije",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Ali se igraš? Ne, ne igram se, delam."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo ne sprašuje, on dela."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Ali delaš? Ne, ne delam, pojem."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Kaj dela Pablo? Igra se."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Kaj dela María? Poje."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo se igra, María pa poje."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Ali pojete? Ne, ne pojemo, delamo."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Kaj delata Pablo in María? Sprašujeta. Ne odgovarjata."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kdo dela? Mi delamo. Računamo in rišemo."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Pridejo, sprašujejo, odgovarjajo, delajo, se igrajo, pojejo in gredo."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

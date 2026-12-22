@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Lekcija 2",
+ "subtitle": "Dialogi, besede, izgovorjava, slovnica in prevajanje",
+ "intro": "Druga lekcija: dialogi, besede, izgovorjava, slovnica in prevajanje. Tu se ponovijo tudi besede iz 1. lekcije.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / povedi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Ali se igraš? Ne, ne igram se, delam."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo ne sprašuje, on dela."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Ali delaš? Ne, ne delam, pojem."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Kaj dela Pablo? Igra se."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Kaj dela María? Poje."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo se igra, María pa poje."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Ali pojete? Ne, ne pojemo, delamo."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Kaj delata Pablo in María? Sprašujeta. Ne odgovarjata."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kdo dela? Mi delamo. Računamo in rišemo."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Pridejo, sprašujejo, odgovarjajo, delajo, se igrajo, pojejo, gredo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Besede",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "huGAR",
+       "lv": "igrati se; igrati"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "ne"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "ne (pred glagolom)"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaHAR",
+       "lv": "delati"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTAR",
+       "lv": "spraševati, vprašati"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Athe",
+       "lv": "kaj dela on / ona?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Athen",
+       "lv": "kaj delajo oni / one?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "ampak, toda"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "odgovarjati"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KUENtas",
+       "lv": "računati"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuHAR",
+       "lv": "risati"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIa",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovorjava",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Črka j zveni kot slovenski h, le močneje: *jugar* (huGAR), *trabajar* (trabaHAR), *dibujar* (dibuHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Črka h se ne izgovarja: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Črka c se pred e in i v Španiji izgovarja s konico jezika med zobmi, kot th v angleški besedi „think“. V oklepajih to pišemo th: *hace* (Athe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Črka g pred a, o in u zveni kot slovenski g: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Slovnica",
+   "groups": [
+    {
+     "title": "1. Glagoli na -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Glagoli na -er imajo končnice -o, -es, -e, -emos, -éis, -en. Glagoli na -ar (kot *trabajar*) imajo enake končnice kot *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "jaz odgovarjam"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "ti odgovarjaš"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "on / ona odgovarja"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "mi odgovarjamo"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "vi odgovarjate"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "oni / one odgovarjajo"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "jaz delam"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "ti delaš"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "on / ona dela"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "mi delamo"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "vi delate"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "oni / one delajo"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — delati, početi",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Nepravilna je samo oblika *yo hago*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "jaz delam, počnem"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "ti delaš, počneš"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "on / ona dela, počne"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "mi delamo, počnemo"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "vi delate, počnete"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "oni / one delajo, počnejo"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — igrati se",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "V naglašenem zlogu namesto u stoji ue. Pri oblikah *nosotros* in *vosotros* je naglas na končnici, zato tam ostane u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "jaz se igram"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "ti se igraš"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "on / ona se igra"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "mi se igramo"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "vi se igrate"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "oni / one se igrajo"
+      }
+     ]
+    },
+    {
+     "title": "2. Vprašalnica",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "V vprašalnih stavkih, ki se začnejo z vprašalnico, na primer kaj? kdo? kateri? zakaj?, stoji glagol takoj za vprašalnico. Vprašalnice imajo naglasno znamenje: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Kaj delaš?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Kaj dela on?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Kaj dela ona?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Kaj delajo oni / one?"
+      }
+     ]
+    },
+    {
+     "title": "3. Zanikanje z no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Nikalnica *no* stoji neposredno pred glagolom."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "On ne pride."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Oni ne pojejo."
+      },
+      {
+       "id": "g7.4",
+       "lv": "V odgovoru je *no* lahko dvakrat, tako kot slovenski „ne“: prvi je odgovor na vprašanje, drugi zanika glagol."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Ne, ne igram se."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Povej po špansko. Odgovor je nato viden na kartici.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kdo sprašuje?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo sprašuje.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Oni sprašujejo.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ali Pablo odgovarja?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ne, on ne odgovarja, on sprašuje.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ali Pablo in María pojeta?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, ne pojeta, računata.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kaj delaš?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Stojim in pojem.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ali rišete?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Da, rišemo, María pa se igra.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kaj delate?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Pridemo in odgovarjamo.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kdo gre?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mi gremo.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
