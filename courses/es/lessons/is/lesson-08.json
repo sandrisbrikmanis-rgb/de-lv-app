@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Kennslustund 8",
+ "subtitle": "Afturbeygðar sagnir, e → i / ie og a á undan fólki",
+ "intro": "Áttunda kennslustund: afturbeygðar sagnir, e → i og e → ie, a á undan fólki og starfsheiti.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "Kennarinn kemur. Allir nemendurnir standa upp og heilsa kennaranum. Þeir segja: „Góðan daginn, herra kennari!“"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "Kennarinn heilsar nemendunum og segir: „Börn, setjist!“"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "Nemendurnir setjast og taka bækurnar og stílabækurnar."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "Kennarinn spyr nemendurna en Pablo talar mjög lágt."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "Kennarinn segir: „Pablo, talaðu ekki lágt, talaðu hátt!“"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Nú talar Pablo hátt, allir nemendurnir tala hátt."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "Kennarinn segir: „Luis, taktu bókina og lestu!“"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Luis les ekki vel, hann les illa."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Tveir nemendur lesa ekki hátt. Þeir lesa lágt."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "Kennarinn segir: „Lesið hátt og skýrt!“"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Nú lesa allir nemendurnir hátt og skýrt."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Síðan skrifa nemendurnir."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Loksins segir kennarinn sögu og nemendurnir hlusta."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Þetta er verkamaðurinn. Þetta eru tveir verkamenn."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Þetta er malarinn. Þetta eru þrír malarar."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Þetta er húsgagnasmiðurinn. Þetta eru nokkrir húsgagnasmiðir."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Þetta er bakarinn. Þetta eru margir bakarar."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Þetta er klæðskerinn. Þetta eru klæðskerarnir."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Þetta er garðyrkjumaðurinn. Þetta eru garðyrkjumennirnir."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Þetta er skósmiður. Þetta eru skósmiðir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "allir",
+       "ipa": "TOðos"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "standa upp",
+       "ipa": "lebanTARse"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "þeir standa upp",
+       "ipa": "se leBANtan"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "heilsa",
+       "ipa": "salúÐAR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "góðan daginn",
+       "ipa": "BÚEnos DÍas"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "góður",
+       "ipa": "BÚEno"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "morgunninn",
+       "ipa": "la maNJAna"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "herrann",
+       "ipa": "el seNJOR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "börnin",
+       "ipa": "los NÍnjos"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "setjist!",
+       "ipa": "senTAos"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "þeir setjast",
+       "ipa": "se SJENtan"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "segja",
+       "ipa": "deÞÍR"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "segir",
+       "ipa": "DÍþe"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "tala",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "hann talar",
+       "ipa": "Abla"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "mjög",
+       "ipa": "múj"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "lágt, hljóðlega",
+       "ipa": "en boþ BAha"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "hátt",
+       "ipa": "en boþ ALta"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "núna",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "lesa",
+       "ipa": "le-ER"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "lestu!",
+       "ipa": "LE-e"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "skýrt, greinilega",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "skrifa",
+       "ipa": "eskríBÍR"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "loksins",
+       "ipa": "por fín"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "segja frá; líka telja",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "sagan",
+       "ipa": "la ísTORja"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "hlusta",
+       "ipa": "eskúTSJAR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "þeir hlusta",
+       "ipa": "esKÚtsjan"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "margir",
+       "ipa": "MÚtsjos"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "verkamaðurinn",
+       "ipa": "el oBREro"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "malarinn",
+       "ipa": "el molíNEro"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "húsgagnasmiðurinn",
+       "ipa": "el karpínTEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "bakarinn",
+       "ipa": "el panaÐEro"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "klæðskerinn",
+       "ipa": "el SAStre"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "garðyrkjumaðurinn",
+       "ipa": "el hardíNEro"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "skósmiðurinn",
+       "ipa": "el þapaTEro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafirnir ll og y á undan sérhljóða hljóma næstum eins og íslenskt j. Í enda orðs, eins og í *muy* (múj), hljómar y eins og stutt í."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafurinn h heyrist ekki heldur inni í orði: *ahora* (aOra)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Á Spáni er c á undan e og i, og einnig z, borið fram eins og þ: *decir* (deÞÍR), *voz* (boþ), *zapatero* (þapaTEro)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tveir sérhljóðar hlið við hlið eru yfirleitt í tveimur atkvæðum: *leer* (le-ER), *lee* (LE-e)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "1. e → i og e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Í sumum sögnum kemur i eða ie í stað e í áhersluatkvæðinu. Í myndunum *nosotros* og *vosotros* er áherslan á endingunni og e helst óbreytt."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "ég segi"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "þú segir"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "hann / hún segir"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "við segjum"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "þið segið"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "þeir / þær segja"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* er óregluleg: *yo digo*. Á sama hátt e → ie: *sentarse* — *me siento*, *te sientas* (6. kennslustund)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Sagnir sem enda á -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Sagnir á -ir hafa endingarnar -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "ég skrifa"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "þú skrifar"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "hann / hún skrifar"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "við skrifum"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "þið skrifið"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "þeir / þær skrifa"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Afturbeygðar sagnir",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Í íslensku eru sumar sagnir afturbeygðar með fornafni: ég klæði mig, þú klæðir þig. Í spænsku fylgja sögninni *me, te, se, nos, os, se* — alveg eins og með *sentarse* í 6. kennslustund."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "ég stend upp"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "þú stendur upp"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "hann / hún stendur upp"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "við stöndum upp"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "þið standið upp"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "þeir / þær standa upp"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Í boðhætti eru *te, os, se* skrifuð áföst sögninni: *¡siéntate!* (þú), *¡sentaos!* (þið), *¡siéntese!* (þér, kurteisisform)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Boðháttur",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "talaðu!, lestu!, skrifaðu!, segðu!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "talið!, lesið!, skrifið!, segið!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "Neitandi skipun hefur aðra mynd: *¡No hables bajo!* — Talaðu ekki lágt! Lærðu þessa mynd sem fast orðasamband í bili."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — telja og segja frá",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* þýðir bæði að telja og að segja frá: *cuenta los platos* — hann telur diskana; *cuenta una historia* — hann segir sögu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Á undan manneskju stendur *a* (*al*, *a la*), á undan hlut aðeins greinirinn.",
+   "groups": [
+    {
+     "title": "Settu inn *al*, *a la*, *el* eða *la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Heilsaðu kennaranum og kennslukonunni!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hverjum heilsar þú?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ég heilsa ungu konunni.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Opnið alla gluggana!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Við opnum alla gluggana.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hefur þú opnað gluggann?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nei, ég hef ekki opnað gluggann.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Allir nemendurnir setjast.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablo, sestu!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Börn, setjist!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Talaðu ekki lágt!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hvernig talar hann?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Allir nemendurnir tala hátt.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hver les hátt?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Skólastúlkan les hátt og skýrt.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Lestu vel!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Lesið vel!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Luis skrifar vel en Ana skrifar illa.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Frú García, vinsamlegast syngið þér lag!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Herra kennari, gjörið svo vel að setjast!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

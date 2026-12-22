@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Kennslustund 9",
+ "subtitle": "Nokkrir hlutir, este / aquel, eintala og fleirtala",
+ "intro": "Níunda kennslustund: fleirtala nafnorða, ábendingarfornöfnin este og aquel, æfingar og þýðing.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Hér eru nokkrar stílabækur."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Þar eru nokkrir blýantar."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Ég tek stílabók."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Ég opna stílabókina."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Ég tek líka blýant."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Ég ydda blýantinn."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Ég sest og skrifa hægt."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Ég skrifa hratt."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Ég skrifa ekki lengur."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Ég loka stílabókinni."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Ég legg frá mér blýantinn."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Ég sit rólega."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Þetta bréf er langt."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Þessi bók er þykk."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Þessi skál er hrein."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Þessi bréf eru löng."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "Bréfið þarna er stutt."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "Bókin þarna er þunn."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "Skálin þarna er óhrein."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Bréfin þarna eru stutt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "nokkrir, nokkrar",
+       "ipa": "BArjos, BArjas"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "líka",
+       "ipa": "tamBJEN"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "hægt",
+       "ipa": "desPAþjo"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "hratt",
+       "ipa": "RRApíðo"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "meira",
+       "ipa": "mas"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "ekki lengur",
+       "ipa": "ja no"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "loka",
+       "ipa": "þeRRAR"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "ég loka",
+       "ipa": "ÞJErro"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "rólega",
+       "ipa": "tran-kílaMENte"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "þessi (karlkyn, kvenkyn)",
+       "ipa": "ESte, ESta"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "sá, sú (þarna, fjær)",
+       "ipa": "aKEL, aKEja"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "bréfið",
+       "ipa": "la KARta"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "bréfin",
+       "ipa": "las KARtas"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "langur",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "stuttur",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "hreinn",
+       "ipa": "LÍMpjo"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "óhreinn",
+       "ipa": "SÚþjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "Ábendingarfornöfn",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*este* (þessi) vísar til þess sem er nálægt, *aquel* (sá þarna) til þess sem er fjær. Þau laga sig að nafnorðinu í kyni og tölu. Einnig er til *ese* (sá) — um það sem er nálægt viðmælandanum."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "þessi (karlkyn og kvenkyn), þessir, þessar"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "sá, sú, þeir, þær (þarna)"
+      }
+     ]
+    },
+    {
+     "title": "Eintala",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "þessi blýantur"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "strokleðrið þarna"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "þessi stílabók"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Í spænsku eru myndirnar þær sömu fyrir andlagið: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Fleirtala",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "þessir blýantar"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "strokleðrin þarna"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "þessar stílabækur"
+      }
+     ]
+    },
+    {
+     "title": "Enginn greinir",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ef ábendingarfornafn eða töluorð stendur á undan nafnorðinu er enginn greinir notaður. Undantekning: á eftir *todos*, *todas* er greinirinn notaður."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "margar stílabækur, nokkur börn, nokkrar bækur"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "þessi nemandi, skólastúlkan þarna, þessi gluggi, hnífarnir þarna"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "allir blýantarnir"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — loka",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Í áhersluatkvæðinu kemur ie í stað e, líkt og í *sentarse*."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "ég loka"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "þú lokar"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "hann / hún lokar"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "við lokum"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "þið lokið"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "þeir / þær loka"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Breyttu setningunni: 1) hann, 2) við, 3) nafnorðið í fleirtölu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "ég → hann → við → nafnorðið í fleirtölu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Stúlkan sest og skrifar bréf.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Er bréfið stutt?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nei, bréfið er ekki stutt, það er langt.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hvað gerið þið?",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Við sitjum og lesum.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo, sestu og lestu!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Herra kennari, setjist þér og lesið!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hvernig skrifa börnin?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Skrifa þau hratt eða hægt?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Þau skrifa mjög hægt.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvernig er þessi diskur?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Þessi diskur er ekki hreinn, hann er óhreinn.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Eru bréfin löng eða stutt?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ana, yddaðu þennan blýant!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Herra kennari, gjörið svo vel að ydda þennan blýant!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Leggðu frá þér blýantinn þarna!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Lokaðu glugganum!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvað gerir stúlkan loksins?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hún lokar glugganum og fer út.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Framburður: sérhljóðar og áhersla",
+ "subtitle": "a, e, i, o, u; áhersla; tvíhljóð",
+ "intro": "Í spænsku eru aðeins fimm sérhljóðar og þeir hljóma alltaf stutt og skýrt. Mikilvægast er að vita á hvaða atkvæði áherslan er.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Sérhljóðar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Spænskir sérhljóðar eru aldrei langir eins og a í „tala“ eða e í „lesa“. Lengd sérhljóðans breytir ekki merkingunni. Áhersluatkvæðið er skrifað með hástöfum í svigum."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "húsið",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "borðið",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "bókin",
+       "ipa": "LÍbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "auga",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "einn",
+       "ipa": "Úno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Hvar er áherslan?",
+   "groups": [
+    {
+     "title": "1. Orðið endar á sérhljóða, n eða s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Áherslan er á næstsíðasta atkvæðinu."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "húsið",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "þeir tala",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "bækur",
+       "ipa": "LÍbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Orðið endar á öðrum samhljóða",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Áherslan er á síðasta atkvæðinu."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "tala",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "borgin",
+       "ipa": "þjúÐAÐ"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "pappír",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Áherslumerki",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Ef orðið fylgir ekki reglum 1. og 2. er skrifað merki (´) yfir áherslusérhljóðann. Í spænsku sýnir merkið aðeins áhersluna; það breytir ekki hljóðinu eins og í íslensku."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kaffi",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "blýanturinn",
+       "ipa": "LApíþ"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "tréð",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "lagið",
+       "ipa": "kanÞJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Áherslumerkið breytir merkingunni",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "þú — þinn"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "hann — greinir"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "já — ef"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "ég veit — sig, sér"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "hvað? — að"
+      },
+      {
+       "id": "z.6",
+       "lv": "Spurnarorð í spurningum hafa alltaf áherslumerki: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Tvíhljóð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Ef i eða u stendur við hliðina á a, e eða o hljóma báðir sérhljóðarnir í einu atkvæði."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "það er, þar er",
+       "ipa": "æ"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "sex",
+       "ipa": "seis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "í dag",
+       "ipa": "oj"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "bíll",
+       "ipa": "Áto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Evrópa",
+       "ipa": "eúROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "hann kemur",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "hurðin",
+       "ipa": "PÚERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "takk",
+       "ipa": "GRAþjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "útvarp",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Tveir sérhljóðar hvor í sínu lagi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Ef áherslumerki er á i eða u hljóma sérhljóðarnir tveir hvor í sínu atkvæði."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "dagurinn",
+       "ipa": "DÍa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "áin",
+       "ipa": "RRÍo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "landið",
+       "ipa": "paÍS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Framburðarreglur úr 1. og 2. kennslustund",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Stafurinn v er borinn fram eins og b: *venir* (beNÍR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Stafirnir ll eru bornir fram eins og j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Stafirnir qu eru bornir fram sem k: *quién* (kjen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Stafurinn j er borinn fram eins og h: *jugar* (húGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Stafurinn h er ekki borinn fram: *hacer* (aÞER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Samantekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 sérhljóðar — a, e, i, o, u — alltaf stuttir og skýrir."
+      },
+      {
+       "id": "s.2",
+       "lv": "Sérhljóði, n eða s í enda orðs → áhersla á næstsíðasta atkvæði."
+      },
+      {
+       "id": "s.3",
+       "lv": "Annar samhljóði í enda orðs → áhersla á síðasta atkvæði."
+      },
+      {
+       "id": "s.4",
+       "lv": "Annars sýnir merkið áhersluna: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i og u við hliðina á a, e, o → eitt atkvæði; *día*, *río* → tvö atkvæði."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

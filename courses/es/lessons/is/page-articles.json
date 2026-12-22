@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Greinir",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "Kyn spænskra orða er ekki alltaf það sama og í íslensku, og hvorugkyn er ekki til. Þess vegna er best að læra nafnorðin ásamt greininum.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Dæmi um greininn",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "borðið"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "hurðin"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "hnífurinn"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "stúlkan"
+      }
+     ]
+    },
+    {
+     "title": "Myndir greinisins",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "Í spænsku eru aðeins tvö kyn: karlkyn og kvenkyn."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "karlkyn: bók — bækur"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "kvenkyn: hús — hús (fleirtala)"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "bók (einhver) — nokkrar bækur"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "hús (eitthvert) — nokkur hús"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Oft EL",
+   "intro": "EL er oft notað með karlmönnum, dögum, mánuðum, flestum árstíðum og orðum með ákveðnum endingum.",
+   "groups": [
+    {
+     "title": "Reglur",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "oft EL, en ekki alltaf"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "karlmenn",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "starfsheiti karla",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "bílategundir",
+       "es": "el BMW, el Mercedes",
+       "lv": "því að *el coche* — bíllinn"
+      },
+      {
+       "id": "b1.7",
+       "rule": "dagar",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "mánuðir",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "í setningu yfirleitt án greinis: *en agosto* — í ágúst"
+      },
+      {
+       "id": "b1.9",
+       "rule": "árstíðir",
+       "es": "el verano, el invierno",
+       "lv": "en *la primavera* — vorið"
+      },
+      {
+       "id": "b1.10",
+       "rule": "litir sem nafnorð",
+       "es": "el rojo, el azul",
+       "lv": "rauði liturinn, blái liturinn"
+      }
+     ]
+    },
+    {
+     "title": "Dæmi",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "karlmaðurinn"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "faðirinn"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "mánudagurinn"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "sumarið"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "kennarinn"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "tölvan"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "bókin"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "ferðin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Oft LA",
+   "intro": "LA er oft notað með kvenpersónum og orðum með endingunum -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Reglur",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "oft LA, en ekki alltaf"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "konur",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "starfsheiti kvenna",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "mótorhjólategundir",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "því að *la moto* — mótorhjólið"
+      },
+      {
+       "id": "c1.11",
+       "rule": "bókstafir",
+       "es": "la a, la be",
+       "lv": "stafurinn a, stafurinn b"
+      }
+     ]
+    },
+    {
+     "title": "Dæmi",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "konan"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "móðirin"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "húsið"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "lagið"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "borgin"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "háskólinn"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "frelsið"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "sjónvarpið"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "Fleirtala LOS og LAS",
+   "intro": "Í fleirtölu verður *el* að *los* og *la* að *las*. Ef bæði karlar og konur eru í hópnum er sagt *los*.",
+   "groups": [
+    {
+     "title": "Reglur",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "sérhljóði + s",
+       "es": "la mesa → las mesas",
+       "lv": "borðið → borðin"
+      },
+      {
+       "id": "d1.2",
+       "rule": "samhljóði + es",
+       "es": "el color → los colores",
+       "lv": "liturinn → litirnir"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z verður c",
+       "es": "el lápiz → los lápices",
+       "lv": "blýanturinn → blýantarnir"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: áherslumerkið hverfur",
+       "es": "la canción → las canciones",
+       "lv": "lagið → lögin"
+      },
+      {
+       "id": "d1.5",
+       "rule": "breytist ekki",
+       "es": "el lunes → los lunes",
+       "lv": "mánudagurinn → mánudagarnir"
+      }
+     ]
+    },
+    {
+     "title": "Dæmi",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "foreldrarnir (faðir og móðir)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "börnin (líka drengir og stúlkur saman)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "stúlkurnar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Hvers vegna *el agua*?",
+   "intro": "Orðið *agua* (vatn) er kvenkyns. Ef slíkt orð byrjar á a eða ha með áherslu er í eintölu sagt *el* í stað *la* beint á undan því og yfirleitt *un* í stað *una*. Lýsingarorðið er áfram í kvenkyni.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "kalda vatnið — vötnin"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "örninn — örn — ernirnir"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "hungrið"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Mikilvægar undantekningar / lærðu þær með greininum",
+   "intro": "Með sumum orðum er ekki hægt að ráða greininn með vissu af endingunni eða af kyni íslenska orðsins. Best er að læra þau ásamt greininum.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "dagurinn"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "vandamálið"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "landakortið"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "tungumálið"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "sófinn"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "höndin"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "ljósmyndin"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "blómið"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "nóttin"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "mjólkin"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "bíllinn"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "pannan"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Endingar og orðaflokkar hjálpa til við að giska á greininn, en þetta er ekki 100 % örugg regla. Ef þú ert ekki viss skaltu læra orðið með greininum."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

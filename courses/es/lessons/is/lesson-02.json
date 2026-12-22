@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Kennslustund 2",
+ "subtitle": "Samtöl, orð, framburður, málfræði og þýðing",
+ "intro": "Önnur kennslustund: samtöl, orð, framburður, málfræði og þýðing. Hér eru orðin úr 1. kennslustund líka rifjuð upp.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Ert þú að leika þér? Nei, ég er ekki að leika mér, ég er að vinna."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo spyr ekki, hann vinnur."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Ert þú að vinna? Nei, ég er ekki að vinna, ég er að syngja."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Hvað gerir Pablo? Hann leikur sér."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Hvað gerir María? Hún syngur."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo leikur sér en María syngur."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Syngið þið? Nei, við syngjum ekki, við vinnum."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Hvað gera Pablo og María? Þau spyrja. Þau svara ekki."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Hver vinnur? Við vinnum. Við reiknum og teiknum."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Þau koma, spyrja, svara, vinna, leika sér, syngja, fara."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "húGAR",
+       "lv": "leika sér; spila"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nei"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "ekki"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaHAR",
+       "lv": "vinna"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregúnTAR",
+       "lv": "spyrja"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Aþe",
+       "lv": "hvað gerir hann / hún?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Aþen",
+       "lv": "hvað gera þeir / þær?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "en"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "svara"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aÞER KÚENtas",
+       "lv": "reikna"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "díbúHAR",
+       "lv": "teikna"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRÍa",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafurinn j hljómar eins og íslenskt h, bara sterkara: *jugar* (húGAR), *trabajar* (trabaHAR), *dibujar* (díbúHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafurinn h er ekki borinn fram: *hacer* (aÞER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Á Spáni er stafurinn c á undan e og i borinn fram með tungubroddinn á milli tannanna, eins og þ í orðinu „þungur“. Í svigum skrifum við þ: *hace* (Aþe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafurinn g á undan a, o og u hljómar eins og íslenskt g: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "1. Sagnir sem enda á -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Sagnir á -er hafa endingarnar -o, -es, -e, -emos, -éis, -en. Sagnir á -ar (eins og *trabajar*) hafa sömu endingar og *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "ég svara"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "þú svarar"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "hann / hún svarar"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "við svörum"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "þið svarið"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "þeir / þær svara"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "ég vinn"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "þú vinnur"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "hann / hún vinnur"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "við vinnum"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "þið vinnið"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "þeir / þær vinna"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — gera",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Aðeins myndin *yo hago* er óregluleg."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "ég geri"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "þú gerir"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "hann / hún gerir"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "við gerum"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "þið gerið"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "þeir / þær gera"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — leika sér",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Í áhersluatkvæðinu kemur ue í stað u. Í myndunum *nosotros* og *vosotros* er áherslan á endingunni og þess vegna helst u þar."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "ég leik mér"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "þú leikur þér"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "hann / hún leikur sér"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "við leikum okkur"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "þið leikið ykkur"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "þeir / þær leika sér"
+      }
+     ]
+    },
+    {
+     "title": "2. Spurnarorð",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Í spurningum sem byrja á spurnarorði, til dæmis hvað? hver? hvers vegna?, stendur sögnin strax á eftir spurnarorðinu. Spurnarorð hafa áherslumerki: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Hvað gerir þú?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Hvað gerir hann?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Hvað gerir hún?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Hvað gera þeir / þær?"
+      }
+     ]
+    },
+    {
+     "title": "3. Neitun með no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Neitunin *no* er sett beint á undan sögninni."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Hann kemur ekki."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Þeir syngja ekki."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Í svari getur *no* komið fyrir tvisvar: það fyrra þýðir „nei“, það síðara „ekki“."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Nei, ég leik mér ekki."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hver spyr?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo spyr.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Þeir spyrja.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Svarar Pablo?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nei, hann svarar ekki, hann spyr.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Syngja Pablo og María?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nei, þau syngja ekki, þau reikna.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hvað gerir þú?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ég stend og syng.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Teiknið þið?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Já, við teiknum en María leikur sér.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hvað gerið þið?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Við komum og svörum.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hver fer?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Við förum.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

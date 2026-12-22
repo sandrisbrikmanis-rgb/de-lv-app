@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "Kennslustund 3",
+ "subtitle": "Samtöl, orð, framburður, málfræði og þýðing",
+ "intro": "Þriðja kennslustund: samtöl, orð, framburður, málfræði og þýðing.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Hver reiknar og teiknar? Við reiknum og teiknum."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Hver kemur? Pablo og Ana koma."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Hvað stendur hér? Hér stendur borð."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Hvað stendur þar? Þar stendur bekkur."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Hvað er hér? Hér er bók."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Hvað er þar? Þar er stílabók."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Hvað hangir hér? Hér hangir mynd."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Hvað hangir þar? Þar hangir tafla."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Hvernig er bókin? Bókin er þykk."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Hvernig er stílabókin? Stílabókin er þunn."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Hvernig er bekkurinn? Bekkurinn er lágur."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Hvernig er borðið? Borðið er hátt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "hver (um fólk)",
+       "ipa": "kjen"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "hvað (um hluti)",
+       "ipa": "ke"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "hér",
+       "ipa": "aKÍ"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "þar",
+       "ipa": "aJÍ"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "borðið",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "borðið",
+       "ipa": "Úna MEsa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "bekkurinn",
+       "ipa": "el BAN-ko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "bekkurinn",
+       "ipa": "ún BAN-ko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "það er, þar er",
+       "ipa": "æ"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "er bók hér?",
+       "ipa": "æ ún LÍbro aKÍ"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "bókin",
+       "ipa": "el LÍbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "bókin",
+       "ipa": "ún LÍbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "hanga",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "hangir",
+       "ipa": "KÚELga"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "myndin",
+       "ipa": "el KÚAdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "myndin",
+       "ipa": "ún KÚAdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "taflan",
+       "ipa": "la píÞArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "taflan",
+       "ipa": "Úna píÞArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "hvernig er hann? hvernig er hún?",
+       "ipa": "KOmo es"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ír",
+       "ipa": "es"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "þykkur, gildur",
+       "ipa": "GRÚEso"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "stílabókin",
+       "ipa": "el kúaÐER-no"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "stílabókin",
+       "ipa": "ún kúaÐER-no"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "þunnur, mjór",
+       "ipa": "FÍno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "lágur",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "hár",
+       "ipa": "ALto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafurinn h er ekki borinn fram og ay hljómar eins og æ: *hay* (æ)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue og ua eru borin fram hratt, í einu atkvæði: *grueso* (GRÚEso), *cuelga* (KÚELga), *cuadro* (KÚAdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafirnir rr eru bornir fram með nokkrum tungusveiflum, eins og langt íslenskt rr. Á Spáni er stafurinn z borinn fram eins og þ í orðinu „þungur“: *pizarra* (píÞArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafurinn j er borinn fram eins og sterkt íslenskt h: *bajo* (BAho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "1. Frumlag",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Frumlagið svarar spurningunni *¿quién?* eða *¿qué?*. Með *quién* er spurt um fólk, með *qué* um hluti."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Hver syngur? — Hún syngur."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Hvað er hér? — Hér er bók."
+      }
+     ]
+    },
+    {
+     "title": "2. Greinir",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Í spænsku eru aðeins tvö kyn: karlkyn og kvenkyn. Greinirinn stendur yfirleitt á undan nafnorðinu, en í íslensku er hann aftan við orðið. Kynið er oft annað en í íslensku: *la mesa* (kvenkyn) — borðið (hvorugkyn), *el banco* — bekkurinn (karlkyn í báðum málum)."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "ákveðinn greinir, karlkyn"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "ákveðinn greinir, kvenkyn"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "óákveðinn greinir, karlkyn: bók — nokkrar bækur"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "óákveðinn greinir, kvenkyn: borð — nokkur borð"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Meira um greininn er á málfræðisíðunni „Greinir“."
+      }
+     ]
+    },
+    {
+     "title": "3. Sérnöfn",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Enginn greinir er á undan sérnöfnum."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luis leikur sér en María syngur."
+      }
+     ]
+    },
+    {
+     "title": "4. Staða sagnarinnar",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Í fullyrðingu kemur frumlagið yfirleitt fyrst og síðan sögnin. Ef setningin byrjar á *aquí* eða *allí* kemur sögnin oft strax á eftir því."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Hér hangir mynd."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "Myndin hangir hér."
+      }
+     ]
+    },
+    {
+     "title": "5. standa / vera / hanga",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Í þýsku er sagt hvort hluturinn stendur, liggur eða hangir. Í spænsku er yfirleitt einfaldlega sagt *hay* — það er, þar er."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Hér stendur borð."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Hér er bók."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Ef hluturinn hangir má segja *cuelga*."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Þar hangir tafla."
+      },
+      {
+       "id": "g5.6",
+       "lv": "Á eftir *hay* kemur yfirleitt *un* eða *una*, ekki *el* eða *la*. Myndin *hay* breytist ekki heldur í fleirtölu: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Reiknar þú?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nei, ég reikna ekki, ég teikna.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvað stendur þar?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Þar stendur borð.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvað er hér?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hér er bók.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Er bókin þunn?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nei, bókin er þykk.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvað er þunnt?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Stílabókin er þunn.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvernig er bekkurinn?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bekkurinn er lágur.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvernig er borðið?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Borðið er hátt.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Er stílabók þar?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Já, þar er stílabók.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kemur Pablo?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nei, Pablo kemur ekki, hann stendur.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hvað hangir hér?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hér hangir mynd.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hvað hangir þar?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Þar hangir tafla.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

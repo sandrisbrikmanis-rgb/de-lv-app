@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Kennslustund 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Átjánda kennslustund: ¿adónde? (hvert?) og ¿dónde? (hvar?), forsetningarnar a, en, sobre og junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Hvert ferð þú?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Ég fer að borðinu."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Hvar stendur þú?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Ég stend við borðið."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Hvað berð þú?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Ég ber körfu með eplum."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Hvert setur þú körfuna?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Ég set körfuna á bekkinn."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Hvar stendur karfan?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "Karfan stendur á bekknum."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "Á gólfinu stendur lítil karfa."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Hvert setur þú tíu epli?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Ég set tíu epli í litlu körfuna."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Hvar eru eplin?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Eplin eru í litlu körfunni."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "Á gólfinu stendur fata með vatni."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Helltu vatninu í könnuna!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Hvert hellir þú vatninu?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ég helli vatninu í könnuna."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Hvar er vatnið núna?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "Vatnið er núna í könnunni."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "hvert?",
+       "ipa": "aÐONde"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "hvar?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "bera",
+       "ipa": "jeBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "ég ber",
+       "ipa": "jo JEbo"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "þú berð",
+       "ipa": "tú JEbas"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "hann / hún ber",
+       "ipa": "el / Eja JEba"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "karfan",
+       "ipa": "la ÞESta"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "körfurnar",
+       "ipa": "las ÞEStas"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "litla karfan",
+       "ipa": "la ÞESta peKEnja"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "setja, leggja",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "ég set",
+       "ipa": "jo PON-go"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "setja í, stinga í",
+       "ipa": "meTER"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "vatnið",
+       "ipa": "el Agúa"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "hella",
+       "ipa": "eTSJAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "kannan",
+       "ipa": "la HArra"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "könnurnar",
+       "ipa": "las HArras"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "núna",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "við, hjá",
+       "ipa": "HÚNto a"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "á, í",
+       "ipa": "en"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "á, ofan á",
+       "ipa": "SObre"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "í, að, til (um stefnu)",
+       "ipa": "a"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "borðið",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "bekkurinn",
+       "ipa": "el BAN-ko"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "gólfið",
+       "ipa": "el SÚElo"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "fatan",
+       "ipa": "el KÚbo"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "skólataskan",
+       "ipa": "la moTSJÍla"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "*¿adónde?* og *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Í spænsku breytist nafnorðið ekki. Forsetningin sýnir hvert er farið og hvar eitthvað er: *a* um stefnu, *en* um stað."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Hvert? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Ef verknaðurinn sýnir stefnu (fara, koma, hlaupa eitthvert) er spurt *¿adónde?* og notað *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Ég fer að borðinu."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "Börnin fara í skóginn."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "Bóndakonan fer í eldhúsið."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Hvar? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ef sögnin sýnir hvar eitthvað er er spurt *¿dónde?* og notað *en*. *en* þýðir bæði „á“ og „í“."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "Karfan stendur á bekknum."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Eplin eru í litlu körfunni."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "Vatnið er í könnunni."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Setja, leggja, hella — líka *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Á eftir *poner* (setja), *meter* (setja í) og *echar* (hella) er í spænsku notað *en* og spurt *¿dónde?*, þótt í íslensku sé spurt „hvert?“."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Ég set körfuna á bekkinn."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ég helli vatninu í könnuna."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Ég set stílabækurnar í töskuna."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* og *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "við borðið"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "við tréð"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "uppi á skápnum"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*sobre* er notað ef segja þarf skýrt að eitthvað sé ofan á: *en el armario* getur líka þýtt „í skápnum“."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Sagnir með *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Þessar sagnir sýna oft stefnu: á eftir þeim kemur *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "fara, ganga"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "koma"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "hlaupa"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "fljúga"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "stökkva"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "fara upp, klifra"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Sagnir með *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Þessar sagnir sýna oft stað: á eftir þeim kemur *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "vera"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "vinna"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "búa, lifa"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "sitja"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "leika sér, spila"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "leita"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* er kvenkynsorð, en í eintölu er *el* sett á undan því af því að orðið byrjar á a með áherslu (sjá síðuna „Greinir“). Í fleirtölu er sagt *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Efnisheiti",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Efnisheiti standa yfirleitt án greinis."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Ég drekk mjólk."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "Það er vatn í fötunni."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Ef talað er um ákveðið magn af efninu er greinirinn notaður."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Ég helli vatninu í könnuna."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + staður á íslensku",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*en* + staður er á íslensku oftast „í“ eða „á“ með þágufalli."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "í fötunni"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "í herberginu"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* og *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "Fyrsta persóna eintölu af *poner* er *pongo*, hinar myndirnar eru reglulegar. *llevar* beygist eins og *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "ég set"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "þú setur"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "hann / hún setur"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "við setjum"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "þið setjið"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "þeir / þær setja"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Í orðinu *¿adónde?* er áherslan á næstsíðasta atkvæðinu: aÐONde."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafirnir ll eru bornir fram eins og j: *llevar* (jeBAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafirnir ch hljóma eins og tsj: *echar* (eTSJAR), *mochila* (moTSJÍla)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafurinn j er borinn fram eins og h: *jarra* (HArra), *junto* (HÚNto)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Stafurinn h er ekki borinn fram: *ahora* (aOra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Hvert? — *a* (*al*), hvar? — *en*. Svaraðu spurningunni.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "spurning → svar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvert kemur ræstingamaðurinn?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hann kemur inn í herbergið.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvar vinnur hann?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hann vinnur í herberginu.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Maðurinn setur bekkinn við gluggann.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Bekkurinn stendur við gluggann.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Börnin fara í skóginn.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Þau tína ber í skóginum.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Þau finna mörg ber í skóginum.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Móðirin setur körfuna upp á skápinn.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Karfan stendur á skápnum.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Nemandinn leggur stílabækurnar í töskuna.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvar eru stílabækurnar?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Stílabækurnar eru núna í töskunni.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hvert fer kennarinn?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hann fer inn í kennslustofuna.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hvar situr kennarinn?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kennarinn situr í kennslustofunni.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,752 @@
+{
+ "id": "lesson17",
+ "title": "Kennslustund 17",
+ "subtitle": "con, ¿con qué? / ¿con quién?, volver a",
+ "intro": "Sautjánda kennslustund: con (með), ¿con qué? / ¿con quién?, conmigo / contigo og volver a (aftur).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El niño tiene una pala.",
+       "lv": "Drengurinn er með skóflu."
+      },
+      {
+       "id": "d.2",
+       "es": "Quiere cavar un hoyo.",
+       "lv": "Hann vill grafa holu."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Con qué cava el hoyo?",
+       "lv": "Með hverju grefur hann holuna?"
+      },
+      {
+       "id": "d.4",
+       "es": "Cava el hoyo con la pala.",
+       "lv": "Hann grefur holuna með skóflunni."
+      },
+      {
+       "id": "d.5",
+       "es": "La niña tiene una pelota.",
+       "lv": "Stúlkan er með bolta."
+      },
+      {
+       "id": "d.6",
+       "es": "La niña juega con la pelota.",
+       "lv": "Stúlkan leikur sér með boltann."
+      },
+      {
+       "id": "d.7",
+       "es": "Lanza la pelota.",
+       "lv": "Hún kastar boltanum."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Con qué vuelve a atrapar la pelota la niña?",
+       "lv": "Með hverju grípur stúlkan boltann aftur?"
+      },
+      {
+       "id": "d.9",
+       "es": "La niña vuelve a atrapar la pelota con las manos.",
+       "lv": "Stúlkan grípur boltann aftur með höndunum."
+      },
+      {
+       "id": "d.10",
+       "es": "El conserje tiene una escoba.",
+       "lv": "Ræstingamaðurinn er með kúst."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Con qué barre el suelo?",
+       "lv": "Með hverju sópar hann gólfið?"
+      },
+      {
+       "id": "d.12",
+       "es": "Barre el suelo con la escoba.",
+       "lv": "Hann sópar gólfið með kústinum."
+      },
+      {
+       "id": "d.13",
+       "es": "La conserje tiene un trapo.",
+       "lv": "Ræstingakonan er með tusku."
+      },
+      {
+       "id": "d.14",
+       "es": "Quita el polvo con el trapo.",
+       "lv": "Hún þurrkar rykið af með tuskunni."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Quién ayuda a la conserje?",
+       "lv": "Hver hjálpar ræstingakonunni?"
+      },
+      {
+       "id": "d.16",
+       "es": "La hermana ayuda a la conserje.",
+       "lv": "Systirin hjálpar ræstingakonunni."
+      },
+      {
+       "id": "d.17",
+       "es": "La conserje le da las gracias a la hermana.",
+       "lv": "Ræstingakonan þakkar systurinni."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Við hvern talar bróðirinn?"
+      },
+      {
+       "id": "d.19",
+       "es": "Habla con el amigo, con la amiga, con la niña.",
+       "lv": "Hann talar við vininn, við vinkonuna, við stúlkuna."
+      },
+      {
+       "id": "d.20",
+       "es": "Habla con los amigos, con las amigas, con las niñas.",
+       "lv": "Hann talar við vinina, við vinkonurnar, við stúlkurnar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la pala",
+       "lv": "skóflan",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.2",
+       "es": "el hoyo",
+       "lv": "holan",
+       "ipa": "el Ojo"
+      },
+      {
+       "id": "v.3",
+       "es": "cavar",
+       "lv": "grafa",
+       "ipa": "kaBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "¿con qué?",
+       "lv": "með hverju? (um hluti)",
+       "ipa": "kon KE"
+      },
+      {
+       "id": "v.5",
+       "es": "la pelota",
+       "lv": "boltinn",
+       "ipa": "la peLOta"
+      },
+      {
+       "id": "v.6",
+       "es": "lanzar",
+       "lv": "kasta",
+       "ipa": "lanÞAR"
+      },
+      {
+       "id": "v.7",
+       "es": "atrapar",
+       "lv": "grípa",
+       "ipa": "atraPAR"
+      },
+      {
+       "id": "v.8",
+       "es": "volver a atrapar",
+       "lv": "grípa aftur",
+       "ipa": "bolBER a atraPAR"
+      },
+      {
+       "id": "v.9",
+       "es": "otra vez",
+       "lv": "aftur",
+       "ipa": "Otra beþ"
+      },
+      {
+       "id": "v.10",
+       "es": "el conserje",
+       "lv": "ræstingamaðurinn (í skóla)",
+       "ipa": "el konSERhe"
+      },
+      {
+       "id": "v.11",
+       "es": "la conserje",
+       "lv": "ræstingakonan (í skóla)",
+       "ipa": "la konSERhe"
+      },
+      {
+       "id": "v.12",
+       "es": "la escoba",
+       "lv": "kústurinn",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.13",
+       "es": "barrer",
+       "lv": "sópa",
+       "ipa": "baRRER"
+      },
+      {
+       "id": "v.14",
+       "es": "el suelo",
+       "lv": "gólfið",
+       "ipa": "el SÚElo"
+      },
+      {
+       "id": "v.15",
+       "es": "el trapo",
+       "lv": "tuskan",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.16",
+       "es": "limpiar",
+       "lv": "hreinsa, þurrka af",
+       "ipa": "límPJAR"
+      },
+      {
+       "id": "v.17",
+       "es": "quitar el polvo",
+       "lv": "þurrka rykið af",
+       "ipa": "kíTAR el POLbo"
+      },
+      {
+       "id": "v.18",
+       "es": "ayudar",
+       "lv": "hjálpa",
+       "ipa": "ajúÐAR"
+      },
+      {
+       "id": "v.19",
+       "es": "dar las gracias",
+       "lv": "þakka",
+       "ipa": "dar las GRAþjas"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "vinurinn",
+       "ipa": "el aMÍgo"
+      },
+      {
+       "id": "v.21",
+       "es": "la amiga",
+       "lv": "vinkonan",
+       "ipa": "la aMÍga"
+      },
+      {
+       "id": "v.22",
+       "es": "las amigas",
+       "lv": "vinkonurnar",
+       "ipa": "las aMÍgas"
+      },
+      {
+       "id": "v.23",
+       "es": "con",
+       "lv": "með",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.24",
+       "es": "¿con quién?",
+       "lv": "með hverjum? við hvern? (um fólk)",
+       "ipa": "kon KJEN"
+      },
+      {
+       "id": "v.25",
+       "es": "el polvo",
+       "lv": "rykið",
+       "ipa": "el POLbo"
+      },
+      {
+       "id": "v.26",
+       "es": "el hermano",
+       "lv": "bróðirinn",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.27",
+       "es": "la hermana",
+       "lv": "systirin",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.28",
+       "es": "conmigo, contigo",
+       "lv": "með mér, með þér",
+       "ipa": "konMÍgo, konTÍgo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "*con* — með",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Forsetningin *con* þýðir „með“. Í spænsku breytist nafnorðið ekki á eftir henni: *con el amigo* — með vininum, *con los amigos* — með vinunum."
+      }
+     ],
+     "id": "g-con"
+    },
+    {
+     "title": "*¿con quién?* / *¿con qué?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Í spænsku er spurt á tvo vegu: *¿con quién?* — með hverjum? (um fólk), *¿con qué?* — með hverju? (um hluti)."
+      },
+      {
+       "id": "g2.2",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Við hvern talar bróðirinn?"
+      },
+      {
+       "id": "g2.3",
+       "es": "¿Con qué cava el niño el hoyo?",
+       "lv": "Með hverju grefur drengurinn holuna?"
+      }
+     ],
+     "id": "g-conq"
+    },
+    {
+     "title": "*con* + nafnorð",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "con la pala",
+       "lv": "með skóflunni"
+      },
+      {
+       "id": "g3.2",
+       "es": "con la pelota",
+       "lv": "með boltanum"
+      },
+      {
+       "id": "g3.3",
+       "es": "con la escoba",
+       "lv": "með kústinum"
+      },
+      {
+       "id": "g3.4",
+       "es": "con el trapo",
+       "lv": "með tuskunni"
+      },
+      {
+       "id": "g3.5",
+       "es": "con la amiga",
+       "lv": "með vinkonunni"
+      },
+      {
+       "id": "g3.6",
+       "es": "con la hermana",
+       "lv": "með systurinni"
+      },
+      {
+       "id": "g3.7",
+       "es": "con las manos",
+       "lv": "með höndunum"
+      },
+      {
+       "id": "g3.8",
+       "es": "con los amigos",
+       "lv": "með vinunum"
+      },
+      {
+       "id": "g3.9",
+       "es": "con las amigas",
+       "lv": "með vinkonunum"
+      },
+      {
+       "id": "g3.10",
+       "es": "con las niñas",
+       "lv": "með stúlkunum"
+      }
+     ],
+     "id": "g-conl"
+    },
+    {
+     "title": "*conmigo*, *contigo*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*con* + *yo* er *conmigo* (með mér), *con* + *tú* er *contigo* (með þér). Hinar myndirnar eru reglulegar: *con él*, *con ella*, *con nosotros*, *con ellos*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿Juegas conmigo?",
+       "lv": "Leikur þú þér með mér?"
+      },
+      {
+       "id": "g4.3",
+       "es": "Sí, juego contigo.",
+       "lv": "Já, ég leik mér með þér."
+      }
+     ],
+     "id": "g-conmigo"
+    },
+    {
+     "title": "*volver a* — aftur",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*volver a* + nafnháttur þýðir „gera aftur“. Í áhersluatkvæðinu kemur ue í stað o (eins og í *poder*)."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo vuelvo a atrapar",
+       "lv": "ég gríp aftur"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú vuelves a atrapar",
+       "lv": "þú grípur aftur"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella vuelve a atrapar",
+       "lv": "hann / hún grípur aftur"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros volvemos a atrapar",
+       "lv": "við grípum aftur"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros volvéis a atrapar",
+       "lv": "þið grípið aftur"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas vuelven a atrapar",
+       "lv": "þeir / þær grípa aftur"
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "Reglulegar sagnir",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*cavar*, *lanzar*, *atrapar*, *ayudar*, *limpiar* og *quitar* beygjast eins og *cantar* (1. kennslustund); *barrer* eins og *comer*."
+      },
+      {
+       "id": "g6.2",
+       "es": "yo lanzo, tú lanzas, él lanza",
+       "lv": "ég kasta, þú kastar, hann kastar"
+      },
+      {
+       "id": "g6.3",
+       "es": "yo barro, tú barres, él barre",
+       "lv": "ég sópa, þú sópar, hann sópar"
+      }
+     ],
+     "id": "g-parastie"
+    },
+    {
+     "title": "*barrer* / *limpiar*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*barrer* þýðir að sópa, *limpiar* að hreinsa eða þurrka af. Orðin eru ekki notuð á sama hátt."
+      },
+      {
+       "id": "g7.2",
+       "es": "barrer",
+       "lv": "sópa"
+      },
+      {
+       "id": "g7.3",
+       "es": "Barremos con la escoba.",
+       "lv": "Við sópum með kústinum."
+      },
+      {
+       "id": "g7.4",
+       "es": "limpiar, quitar el polvo",
+       "lv": "þurrka af með tusku, þurrka rykið af"
+      },
+      {
+       "id": "g7.5",
+       "es": "Quitamos el polvo.",
+       "lv": "Við þurrkum rykið af."
+      },
+      {
+       "id": "g7.6",
+       "es": "Limpiamos la pizarra.",
+       "lv": "Við þurrkum af töflunni."
+      }
+     ],
+     "id": "g-barrer"
+    },
+    {
+     "title": "Að þakka og hjálpa",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Á eftir *ayudar* og *dar las gracias* stendur *a* á undan manneskjunni: *ayudar a la conserje* — hjálpa ræstingakonunni, *dar las gracias a la hermana* — þakka systurinni."
+      }
+     ],
+     "id": "g-ayudar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafurinn v er borinn fram eins og b: *cavar* (kaBAR), *volver* (bolBER)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafirnir rr eru bornir fram með nokkrum tungusveiflum: *barrer* (baRRER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafurinn j er borinn fram eins og h: *conserje* (konSERhe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Á Spáni er stafurinn z borinn fram eins og þ: *lanzar* (lanÞAR), *vez* (beþ)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Stafirnir qu eru bornir fram sem k: *quitar* (kíTAR), *¿con qué?* (kon KE)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Svaraðu í eintölu og síðan í fleirtölu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿A quién ve el granjero? (el cazador, el molinero, el carpintero) → El granjero ve al cazador, al molinero, al carpintero. → El granjero ve a los cazadores, a los molineros, a los carpinteros.",
+       "lv": "spurning → eintala → fleirtala"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Qué ve el granjero? (la escoba, la pala, el jardín) → El granjero ve la escoba, la pala, el jardín. → El granjero ve las escobas, las palas, los jardines.",
+       "lv": "spurning → eintala → fleirtala"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Con quién habla el granjero? (el primo, la prima, la niña) → El granjero habla con el primo, con la prima, con la niña. → El granjero habla con los primos, con las primas, con las niñas.",
+       "lv": "spurning → eintala → fleirtala"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "lv": "spurning → eintala → fleirtala"
+      },
+      {
+       "id": "u.5",
+       "es": "¿A quién ayuda el granjero? (este carpintero, aquella mujer, la joven) → El granjero ayuda a este carpintero, a aquella mujer, a la joven. → El granjero ayuda a estos carpinteros, a aquellas mujeres, a las jóvenes.",
+       "lv": "spurning → eintala → fleirtala"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvort er breiðara, hurðin eða glugginn?",
+       "es": "¿Qué es más ancho, la puerta o la ventana?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hurðin er breiðari en glugginn.",
+       "es": "La puerta es más ancha que la ventana."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvað þurrkar stúlkan af?",
+       "es": "¿Qué limpia la niña?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Stúlkan þurrkar af töflunni.",
+       "es": "La niña limpia la pizarra."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Með hverju þurrkar stúlkan rykið af?",
+       "es": "¿Con qué quita la niña el polvo?",
+       "also": [
+        "¿Con qué quita el polvo la niña?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Við hvern talar stúlkan?",
+       "es": "¿Con quién habla la niña?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hún talar við garðyrkjumanninn.",
+       "es": "Habla con el jardinero."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Talar hún við vininn?",
+       "es": "¿Habla con el amigo?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nei, hún talar við vinina.",
+       "es": "No, habla con los amigos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hverjum hjálpar drengurinn?",
+       "es": "¿A quién ayuda el niño?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hann hjálpar garðyrkjumanninum.",
+       "es": "Ayuda al jardinero."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Með hverju sker hann pappírinn í tvennt?",
+       "es": "¿Con qué corta el papel por la mitad?",
+       "also": [
+        "¿Con qué corta el papel?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hann sker pappírinn í tvennt með skærum.",
+       "es": "Corta el papel por la mitad con las tijeras.",
+       "also": [
+        "Corta el papel con las tijeras."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Með hverju teiknar bróðirinn?",
+       "es": "¿Con qué dibuja el hermano?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hann teiknar með blýantinum og með krítinni.",
+       "es": "Dibuja con el lápiz y con la tiza."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Með hverju heldur þú á skóflunni?",
+       "es": "¿Con qué sostienes la pala?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ég held á skóflunni með hendinni.",
+       "es": "Sostengo la pala con la mano."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Með hverju vinnum við?",
+       "es": "¿Con qué trabajamos?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Við vinnum með höndunum.",
+       "es": "Trabajamos con las manos."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Með hverju sjáum við?",
+       "es": "¿Con qué vemos?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Við sjáum með augunum.",
+       "es": "Vemos con los ojos."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Með hverju heyrum við?",
+       "es": "¿Con qué oímos?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Við heyrum með eyrunum.",
+       "es": "Oímos con los oídos.",
+       "also": [
+        "Oímos con las orejas."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Með hverjum fer bróðirinn?",
+       "es": "¿Con quién va el hermano?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Bróðirinn fer með föðurnum, með móðurinni, með kennaranum, með föðurbróðurnum, með föðursysturinni, með frændanum, með frænkunni.",
+       "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

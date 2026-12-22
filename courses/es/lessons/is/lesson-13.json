@@ -1,0 +1,909 @@
+{
+ "id": "lesson13",
+ "title": "Kennslustund 13",
+ "subtitle": "El cuerpo — líkamshlutar, leikfimi, cada og fleirtala",
+ "intro": "Þrettánda kennslustund: líkaminn, líkamshlutar, leikfimi, afturbeygðar sagnir og fleirtala.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "La persona tiene una cabeza, un cuello, un torso, dos brazos, dos manos, dos piernas y dos pies.",
+       "lv": "Maðurinn hefur höfuð, háls, bol, tvo handleggi, tvær hendur, tvo fótleggi og tvo fætur."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cómo es la cabeza? La cabeza es redonda.",
+       "lv": "Hvernig er höfuðið? Höfuðið er kringlótt."
+      },
+      {
+       "id": "d.3",
+       "es": "El cuello es corto.",
+       "lv": "Hálsinn er stuttur."
+      },
+      {
+       "id": "d.4",
+       "es": "El torso es largo.",
+       "lv": "Bolurinn er langur."
+      },
+      {
+       "id": "d.5",
+       "es": "El brazo también es largo.",
+       "lv": "Handleggurinn er líka langur."
+      },
+      {
+       "id": "d.6",
+       "es": "La mano es pequeña.",
+       "lv": "Höndin er lítil."
+      },
+      {
+       "id": "d.7",
+       "es": "La pierna es gruesa.",
+       "lv": "Fótleggurinn er sver."
+      },
+      {
+       "id": "d.8",
+       "es": "El pie es fino.",
+       "lv": "Fóturinn er mjór."
+      },
+      {
+       "id": "d.9",
+       "es": "El pecho está delante, pero la espalda está detrás.",
+       "lv": "Brjóstið er að framan en bakið er að aftan."
+      },
+      {
+       "id": "d.10",
+       "es": "Cada mano tiene cinco dedos.",
+       "lv": "Hvor hönd hefur fimm fingur."
+      },
+      {
+       "id": "d.11",
+       "es": "Las dos manos tienen diez dedos.",
+       "lv": "Báðar hendurnar hafa tíu fingur."
+      },
+      {
+       "id": "d.12",
+       "es": "Cada pie tiene cinco dedos.",
+       "lv": "Hvor fótur hefur fimm tær."
+      },
+      {
+       "id": "d.13",
+       "es": "Los dos pies tienen diez dedos.",
+       "lv": "Báðir fæturnir hafa tíu tær."
+      },
+      {
+       "id": "d.14",
+       "es": "Cada dedo tiene una uña.",
+       "lv": "Hver fingur hefur nögl."
+      },
+      {
+       "id": "d.15",
+       "es": "Me corto y me limpio las uñas a menudo.",
+       "lv": "Ég klippi og hreinsa neglurnar oft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el cuerpo",
+       "lv": "líkaminn",
+       "ipa": "el KÚERpo"
+      },
+      {
+       "id": "v.2",
+       "es": "la persona",
+       "lv": "maðurinn, manneskjan",
+       "ipa": "la perSOna"
+      },
+      {
+       "id": "v.3",
+       "es": "la cabeza",
+       "lv": "höfuðið",
+       "ipa": "la kaBEþa"
+      },
+      {
+       "id": "v.4",
+       "es": "el cuello",
+       "lv": "hálsinn",
+       "ipa": "el KÚEjo"
+      },
+      {
+       "id": "v.5",
+       "es": "el torso",
+       "lv": "bolurinn",
+       "ipa": "el TORso"
+      },
+      {
+       "id": "v.6",
+       "es": "el brazo",
+       "lv": "handleggurinn",
+       "ipa": "el BRAþo"
+      },
+      {
+       "id": "v.7",
+       "es": "la mano, las manos",
+       "lv": "höndin, hendurnar",
+       "ipa": "la MAno, las MAnos"
+      },
+      {
+       "id": "v.8",
+       "es": "la pierna, las piernas",
+       "lv": "fótleggurinn, fótleggirnir",
+       "ipa": "la PJER-na, las PJER-nas"
+      },
+      {
+       "id": "v.9",
+       "es": "el pie, los pies",
+       "lv": "fóturinn, fæturnir",
+       "ipa": "el pje, los pjes"
+      },
+      {
+       "id": "v.10",
+       "es": "redondo",
+       "lv": "kringlóttur",
+       "ipa": "rreÐONdo"
+      },
+      {
+       "id": "v.11",
+       "es": "largo",
+       "lv": "langur",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.12",
+       "es": "corto",
+       "lv": "stuttur",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.13",
+       "es": "grueso",
+       "lv": "sver, þykkur",
+       "ipa": "GRÚEso"
+      },
+      {
+       "id": "v.14",
+       "es": "fino",
+       "lv": "mjór, þunnur",
+       "ipa": "FÍno"
+      },
+      {
+       "id": "v.15",
+       "es": "el pecho",
+       "lv": "brjóstið",
+       "ipa": "el PEtsjo"
+      },
+      {
+       "id": "v.16",
+       "es": "delante",
+       "lv": "að framan",
+       "ipa": "deLANte"
+      },
+      {
+       "id": "v.17",
+       "es": "la espalda",
+       "lv": "bakið",
+       "ipa": "la esPALda"
+      },
+      {
+       "id": "v.18",
+       "es": "detrás",
+       "lv": "að aftan",
+       "ipa": "deTRAS"
+      },
+      {
+       "id": "v.19",
+       "es": "¿dónde?",
+       "lv": "hvar?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.20",
+       "es": "cada",
+       "lv": "hver, hvert",
+       "ipa": "KAða"
+      },
+      {
+       "id": "v.21",
+       "es": "el dedo",
+       "lv": "fingurinn",
+       "ipa": "el DEðo"
+      },
+      {
+       "id": "v.22",
+       "es": "el dedo del pie",
+       "lv": "táin",
+       "ipa": "el DEðo del pje"
+      },
+      {
+       "id": "v.23",
+       "es": "los dos, ambos",
+       "lv": "báðir",
+       "ipa": "los dos, AMbos"
+      },
+      {
+       "id": "v.24",
+       "es": "la uña, las uñas",
+       "lv": "nöglin, neglurnar",
+       "ipa": "la Únja, las Únjas"
+      },
+      {
+       "id": "v.25",
+       "es": "cortar",
+       "lv": "skera, klippa",
+       "ipa": "korTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "limpiar",
+       "lv": "hreinsa",
+       "ipa": "límPJAR"
+      },
+      {
+       "id": "v.27",
+       "es": "hacer gimnasia",
+       "lv": "gera leikfimi",
+       "ipa": "aÞER hímNAsja"
+      },
+      {
+       "id": "v.28",
+       "es": "levantar",
+       "lv": "lyfta",
+       "ipa": "lebanTAR"
+      },
+      {
+       "id": "v.29",
+       "es": "dar",
+       "lv": "gefa",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.30",
+       "es": "el paso",
+       "lv": "skrefið",
+       "ipa": "el PAso"
+      },
+      {
+       "id": "v.31",
+       "es": "quedarse",
+       "lv": "vera kyrr",
+       "ipa": "keÐARse"
+      },
+      {
+       "id": "v.32",
+       "es": "darse la vuelta",
+       "lv": "snúa sér við",
+       "ipa": "DARse la BÚELta"
+      },
+      {
+       "id": "v.33",
+       "es": "estirar",
+       "lv": "teygja út",
+       "ipa": "estíRAR"
+      },
+      {
+       "id": "v.34",
+       "es": "bajar",
+       "lv": "lækka, láta síga",
+       "ipa": "baHAR"
+      },
+      {
+       "id": "v.35",
+       "es": "girar",
+       "lv": "snúa",
+       "ipa": "híRAR"
+      },
+      {
+       "id": "v.36",
+       "es": "a la izquierda",
+       "lv": "til vinstri",
+       "ipa": "a la íþKJERda"
+      },
+      {
+       "id": "v.37",
+       "es": "a la derecha",
+       "lv": "til hægri",
+       "ipa": "a la deREtsja"
+      },
+      {
+       "id": "v.38",
+       "es": "mantener",
+       "lv": "halda",
+       "ipa": "manteNER"
+      },
+      {
+       "id": "v.39",
+       "es": "recto",
+       "lv": "beinn",
+       "ipa": "RREK-to"
+      },
+      {
+       "id": "v.40",
+       "es": "respirar",
+       "lv": "anda",
+       "ipa": "rrespíRAR"
+      },
+      {
+       "id": "v.41",
+       "es": "hondo",
+       "lv": "djúpt",
+       "ipa": "ONdo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Á Spáni er stafurinn z borinn fram eins og þ: *cabeza* (kaBEþa), *brazo* (BRAþo), *izquierda* (íþKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafurinn g á undan e og i er borinn fram eins og h: *gimnasia* (hímNAsja), *girar* (híRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tvíhljóðin ue og ie eru borin fram í einu atkvæði: *cuello* (KÚEjo), *pierna* (PJER-na), *vuelta* (BÚELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafurinn h er ekki borinn fram: *hondo* (ONdo), *hacer* (aÞER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "e → ie og o → ue í nútíð",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Eins og í *tener*, *poder* og *contar* breytist sérhljóði stofnsins í áhersluatkvæði sumra sagna."
+      },
+      {
+       "id": "g1.2",
+       "es": "mantener — mantengo, mantienes, mantiene",
+       "lv": "halda — ég held, þú heldur, hann heldur"
+      },
+      {
+       "id": "g1.3",
+       "es": "cerrar — cierro, cierras, cierra",
+       "lv": "loka — ég loka, þú lokar, hann lokar"
+      },
+      {
+       "id": "g1.4",
+       "es": "contar — cuento, cuentas, cuenta",
+       "lv": "telja — ég tel, þú telur, hann telur"
+      }
+     ]
+    },
+    {
+     "title": "Afturbeygð sögn: *darse la vuelta* — snúa sér við",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo me doy la vuelta",
+       "lv": "ég sný mér við"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú te das la vuelta",
+       "lv": "þú snýrð þér við"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella se da la vuelta",
+       "lv": "hann / hún snýr sér við"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros nos damos la vuelta",
+       "lv": "við snúum okkur við"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros os dais la vuelta",
+       "lv": "þið snúið ykkur við"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas se dan la vuelta",
+       "lv": "þeir / þær snúa sér við"
+      }
+     ],
+     "id": "g-vuelta"
+    },
+    {
+     "title": "Boðháttur með *darse la vuelta*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡date la vuelta!",
+       "lv": "snúðu þér við!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡daos la vuelta!",
+       "lv": "snúið ykkur við! (við vini)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡dese la vuelta!",
+       "lv": "Frú García, snúið þér yður við!"
+      }
+     ],
+     "id": "g-pav1"
+    },
+    {
+     "title": "*respirar* — anda",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "yo respiro",
+       "lv": "ég anda"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú respiras",
+       "lv": "þú andar"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella respira",
+       "lv": "hann / hún andar"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros respiramos",
+       "lv": "við öndum"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros respiráis",
+       "lv": "þið andið"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas respiran",
+       "lv": "þeir / þær anda"
+      }
+     ],
+     "id": "g-resp"
+    },
+    {
+     "title": "Boðháttur með *respirar*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "Pablo, ¡respira hondo!",
+       "lv": "Pablo, andaðu djúpt!"
+      },
+      {
+       "id": "g5.2",
+       "es": "Pablo y Pedro, ¡respirad hondo!",
+       "lv": "Pablo og Pedro, andið djúpt!"
+      },
+      {
+       "id": "g5.3",
+       "es": "Señora García, ¡respire hondo!",
+       "lv": "Frú García, andið þér djúpt!"
+      }
+     ],
+     "id": "g-pav2"
+    },
+    {
+     "title": "Líkamshlutar",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Með líkamshlutum er yfirleitt notaður greinir í spænsku eins og í íslensku, ekki *mi*, *tu*: *Me corto las uñas.* — Ég klippi neglurnar (á mér). *Levanto la mano.* — Ég lyfti hendinni."
+      }
+     ]
+    },
+    {
+     "title": "*cada* — hver",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*cada* breytist hvorki eftir kyni né tölu."
+      },
+      {
+       "id": "g7.2",
+       "es": "cada dedo, cada mano, cada pie",
+       "lv": "hver fingur, hver hönd, hver fótur"
+      },
+      {
+       "id": "g7.3",
+       "lv": "„Allir“ er *todos los*, *todas las*: *todos los dedos* — allir fingurnir."
+      }
+     ]
+    },
+    {
+     "title": "Fleirtala með -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "el brazo — los brazos",
+       "lv": "handleggurinn — handleggirnir"
+      },
+      {
+       "id": "g8.2",
+       "es": "la mano — las manos",
+       "lv": "höndin — hendurnar"
+      },
+      {
+       "id": "g8.3",
+       "es": "el pie — los pies",
+       "lv": "fóturinn — fæturnir"
+      },
+      {
+       "id": "g8.4",
+       "es": "la pierna — las piernas",
+       "lv": "fótleggurinn — fótleggirnir"
+      }
+     ]
+    },
+    {
+     "title": "Fleirtala með -es",
+     "items": [
+      {
+       "id": "g9.1",
+       "es": "el árbol — los árboles",
+       "lv": "tréð — trén"
+      },
+      {
+       "id": "g9.2",
+       "es": "la mujer — las mujeres",
+       "lv": "konan — konurnar"
+      },
+      {
+       "id": "g9.3",
+       "es": "la flor — las flores",
+       "lv": "blómið — blómin"
+      },
+      {
+       "id": "g9.4",
+       "es": "la pared — las paredes",
+       "lv": "veggurinn — veggirnir"
+      }
+     ]
+    },
+    {
+     "title": "Kvenkyn með -a",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Kvenkynsorð sem enda á -a bæta við sig -s í fleirtölu."
+      },
+      {
+       "id": "g10.2",
+       "es": "el profesor — la profesora — las profesoras",
+       "lv": "kennarinn — kennslukonan — kennslukonurnar"
+      },
+      {
+       "id": "g10.3",
+       "es": "el alumno — la alumna — las alumnas",
+       "lv": "nemandinn — skólastúlkan — skólastúlkurnar"
+      },
+      {
+       "id": "g10.4",
+       "es": "el obrero — la obrera — las obreras",
+       "lv": "verkamaðurinn — verkakonan — verkakonurnar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Breyttu setningunni: ég → hann → við.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Levanto las piernas. → Levanta las piernas. → Levantamos las piernas.",
+       "lv": "ég → hann → við"
+      },
+      {
+       "id": "u.2",
+       "es": "Levanto los brazos. → Levanta los brazos. → Levantamos los brazos.",
+       "lv": "ég → hann → við"
+      },
+      {
+       "id": "u.3",
+       "es": "Doy dos pasos. → Da dos pasos. → Damos dos pasos.",
+       "lv": "ég → hann → við"
+      },
+      {
+       "id": "u.4",
+       "es": "Me quedo de pie. → Se queda de pie. → Nos quedamos de pie.",
+       "lv": "ég → hann → við"
+      },
+      {
+       "id": "u.5",
+       "es": "Me doy la vuelta. → Se da la vuelta. → Nos damos la vuelta.",
+       "lv": "ég → hann → við"
+      },
+      {
+       "id": "u.6",
+       "es": "Estiro un brazo. → Estira un brazo. → Estiramos un brazo.",
+       "lv": "ég → hann → við"
+      },
+      {
+       "id": "u.7",
+       "es": "Estiro los dos brazos. → Estira los dos brazos. → Estiramos los dos brazos.",
+       "lv": "ég → hann → við"
+      },
+      {
+       "id": "u.8",
+       "es": "Bajo los dos brazos. → Baja los dos brazos. → Bajamos los dos brazos.",
+       "lv": "ég → hann → við"
+      },
+      {
+       "id": "u.9",
+       "es": "Giro la cabeza a la izquierda. → Gira la cabeza a la izquierda. → Giramos la cabeza a la izquierda.",
+       "lv": "ég → hann → við"
+      },
+      {
+       "id": "u.10",
+       "es": "Giro la cabeza a la derecha. → Gira la cabeza a la derecha. → Giramos la cabeza a la derecha.",
+       "lv": "ég → hann → við"
+      },
+      {
+       "id": "u.11",
+       "es": "Mantengo la cabeza recta. → Mantiene la cabeza recta. → Mantenemos la cabeza recta.",
+       "lv": "ég → hann → við"
+      },
+      {
+       "id": "u.12",
+       "es": "Respiro hondo. → Respira hondo. → Respiramos hondo.",
+       "lv": "ég → hann → við"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvað hefur maðurinn marga handleggi?",
+       "es": "¿Cuántos brazos tiene una persona?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hvað hefur þú marga fótleggi?",
+       "es": "¿Cuántas piernas tienes?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvernig er höfuðið?",
+       "es": "¿Cómo es la cabeza?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hvernig er bolurinn?",
+       "es": "¿Cómo es el torso?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvernig er handleggurinn?",
+       "es": "¿Cómo es el brazo?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hvernig er fótleggurinn?",
+       "es": "¿Cómo es la pierna?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Handleggurinn er lítill, en fótleggurinn er stór.",
+       "es": "El brazo es pequeño, pero la pierna es grande."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hvar er brjóstið?",
+       "es": "¿Dónde está el pecho?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvar er bakið?",
+       "es": "¿Dónde está la espalda?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Brjóstið er að framan, bakið er að aftan.",
+       "es": "El pecho está delante, la espalda está detrás."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvað hefur höndin marga fingur?",
+       "es": "¿Cuántos dedos tiene la mano?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Höndin hefur fimm fingur.",
+       "es": "La mano tiene cinco dedos."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvað hafa tvær hendur marga fingur?",
+       "es": "¿Cuántos dedos tienen las dos manos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tvær hendur hafa tíu fingur.",
+       "es": "Las dos manos tienen diez dedos."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hvað hefur fingurinn?",
+       "es": "¿Qué tiene el dedo?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Fingurinn hefur nögl.",
+       "es": "El dedo tiene una uña."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hvað gerir þú?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ég klippi og hreinsa neglurnar.",
+       "es": "Me corto y me limpio las uñas."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hvað gerir Pablo?",
+       "es": "¿Qué hace Pablo?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hann gerir leikfimi.",
+       "es": "Hace gimnasia."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hvernig gera þeir leikfimi?",
+       "es": "¿Cómo hacen gimnasia?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Þeir lyfta fótleggjunum og handleggjunum.",
+       "es": "Levantan las piernas y los brazos."
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Þeir teygja út báða handleggina.",
+       "es": "Estiran los dos brazos.",
+       "also": [
+        "Estiran ambos brazos."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Þeir lækka báða handleggina.",
+       "es": "Bajan los dos brazos.",
+       "also": [
+        "Bajan ambos brazos."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Þeir snúa höfðinu til hægri.",
+       "es": "Giran la cabeza a la derecha."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Hver andar djúpt?",
+       "es": "¿Quién respira hondo?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Javier og Ana anda djúpt.",
+       "es": "Javier y Ana respiran hondo."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Gerir Roberto líka leikfimi?",
+       "es": "¿Roberto también hace gimnasia?",
+       "also": [
+        "¿Hace gimnasia también Roberto?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nei, Roberto og Juan gera ekki leikfimi.",
+       "es": "No, Roberto y Juan no hacen gimnasia."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Roberto, gerðu leikfimi!",
+       "es": "Roberto, ¡haz gimnasia!"
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Roberto og Juan, gerið leikfimi!",
+       "es": "Roberto y Juan, ¡haced gimnasia!"
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Frú García, gerið þér leikfimi!",
+       "es": "Señora García, ¡haga gimnasia!"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Takið þér tvö skref og standið svo kyrr!",
+       "es": "¡Dé dos pasos y después quédese de pie!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

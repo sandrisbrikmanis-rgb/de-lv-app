@@ -1,0 +1,504 @@
+{
+ "id": "pageConsonants",
+ "title": "Samhljóðar og stafasambönd",
+ "subtitle": "h, j, g, c, z, qu, ll, ñ, r, b/v, ch",
+ "intro": "Sumir spænskir samhljóðar og stafasambönd hljóma öðruvísi en Íslendingur myndi búast við. Hér eru mikilvægustu dæmin fyrir byrjendur.",
+ "sections": [
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "Stafurinn h er ekki borinn fram í spænsku."
+      },
+      {
+       "id": "h.1",
+       "es": "hola",
+       "lv": "halló, hæ",
+       "ipa": "Ola"
+      },
+      {
+       "id": "h.2",
+       "es": "hombre",
+       "lv": "karlmaðurinn",
+       "ipa": "OMbre"
+      },
+      {
+       "id": "h.3",
+       "es": "hacer",
+       "lv": "gera",
+       "ipa": "aÞER"
+      },
+      {
+       "id": "h.4",
+       "es": "ahora",
+       "lv": "núna",
+       "ipa": "aOra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "j",
+   "title": "j, ge, gi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Stafurinn j, og g á undan e og i, hljómar eins og íslenskt h, bara sterkara."
+      },
+      {
+       "id": "j.1",
+       "es": "jugar",
+       "lv": "leika",
+       "ipa": "húGAR"
+      },
+      {
+       "id": "j.2",
+       "es": "hijo",
+       "lv": "sonur",
+       "ipa": "Ího"
+      },
+      {
+       "id": "j.3",
+       "es": "gente",
+       "lv": "fólk",
+       "ipa": "HENte"
+      },
+      {
+       "id": "j.4",
+       "es": "girar",
+       "lv": "snúa",
+       "ipa": "híRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "ga, go, gu, gue, gui, güe",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Á undan a, o, u og samhljóðum hljómar g eins og íslenskt g. Í samböndunum gue og gui heyrist u ekki; ef u á að heyrast er skrifað ü."
+      },
+      {
+       "id": "g.1",
+       "es": "gato",
+       "lv": "köttur",
+       "ipa": "GAto"
+      },
+      {
+       "id": "g.2",
+       "es": "gusta",
+       "lv": "líkar",
+       "ipa": "GÚSta"
+      },
+      {
+       "id": "g.3",
+       "es": "seguir",
+       "lv": "fylgja",
+       "ipa": "se-GÍR"
+      },
+      {
+       "id": "g.4",
+       "es": "guitarra",
+       "lv": "gítar",
+       "ipa": "gíTArra"
+      },
+      {
+       "id": "g.5",
+       "es": "pingüino",
+       "lv": "mörgæs",
+       "ipa": "pín-GÚÍno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c og z",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "ca, co, cu hljóma eins og k. Á Spáni eru ce, ci og z borin fram með tungubroddinn á milli tannanna, eins og þ í orðinu „þungur“; í svigum skrifum við þ."
+      },
+      {
+       "id": "c.1",
+       "es": "casa",
+       "lv": "húsið",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "c.2",
+       "es": "cuchillo",
+       "lv": "hnífurinn",
+       "ipa": "kúTSJÍjo"
+      },
+      {
+       "id": "c.3",
+       "es": "cinco",
+       "lv": "fimm",
+       "ipa": "ÞÍN-ko"
+      },
+      {
+       "id": "c.4",
+       "es": "cereza",
+       "lv": "kirsuberið",
+       "ipa": "þeREþa"
+      },
+      {
+       "id": "c.5",
+       "es": "zapato",
+       "lv": "skór",
+       "ipa": "þaPAto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "qu",
+   "title": "qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "qu hljómar eins og k, u heyrist ekki (í þýsku hljómar qu eins og kv). Ekkert j-hljóð á að heyrast á eftir k, ólíkt því sem er í íslenska orðinu „kenna“."
+      },
+      {
+       "id": "q.1",
+       "es": "que",
+       "lv": "að",
+       "ipa": "ke"
+      },
+      {
+       "id": "q.2",
+       "es": "quién",
+       "lv": "hver?",
+       "ipa": "kjen"
+      },
+      {
+       "id": "q.3",
+       "es": "aquí",
+       "lv": "hér",
+       "ipa": "aKÍ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ll",
+   "title": "ll og y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.0",
+       "lv": "ll, og y á undan sérhljóða, hljóma eins og íslenskt j. ll er aldrei borið fram eins og í „fjall“. Orðið *y* (og) hljómar eins og í."
+      },
+      {
+       "id": "l.1",
+       "es": "llamar",
+       "lv": "kalla",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "l.2",
+       "es": "calle",
+       "lv": "gata",
+       "ipa": "KAje"
+      },
+      {
+       "id": "l.3",
+       "es": "yo",
+       "lv": "es",
+       "ipa": "því að"
+      },
+      {
+       "id": "l.4",
+       "es": "playa",
+       "lv": "strönd",
+       "ipa": "PLAja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "n",
+   "title": "ñ",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "ñ hljómar eins og nj borið fram í einu lagi."
+      },
+      {
+       "id": "n.1",
+       "es": "niño",
+       "lv": "barnið",
+       "ipa": "NÍnjo"
+      },
+      {
+       "id": "n.2",
+       "es": "año",
+       "lv": "árið",
+       "ipa": "Anjo"
+      },
+      {
+       "id": "n.3",
+       "es": "España",
+       "lv": "Spánn",
+       "ipa": "esPAnja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r og rr",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Eitt r inni í orði — ein tungusveifla. rr og r í byrjun orðs — nokkrar tungusveiflur. Þetta breytir merkingunni."
+      },
+      {
+       "id": "r.1",
+       "es": "pero",
+       "lv": "en",
+       "ipa": "PEro"
+      },
+      {
+       "id": "r.2",
+       "es": "perro",
+       "lv": "hundur",
+       "ipa": "PErro"
+      },
+      {
+       "id": "r.3",
+       "es": "caro",
+       "lv": "dýr",
+       "ipa": "KAro"
+      },
+      {
+       "id": "r.4",
+       "es": "carro",
+       "lv": "vagn",
+       "ipa": "KArro"
+      },
+      {
+       "id": "r.5",
+       "es": "rojo",
+       "lv": "rauður",
+       "ipa": "RRoho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bv",
+   "title": "b og v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "b og v hljóma eins — eins og íslenskt b, aldrei eins og íslenskt v. Á milli sérhljóða lokast varirnar ekki alveg og þess vegna er hljóðið mýkra."
+      },
+      {
+       "id": "b.1",
+       "es": "vaso",
+       "lv": "glas",
+       "ipa": "BAso"
+      },
+      {
+       "id": "b.2",
+       "es": "bueno",
+       "lv": "góður",
+       "ipa": "BÚEno"
+      },
+      {
+       "id": "b.3",
+       "es": "vivir",
+       "lv": "búa, lifa",
+       "ipa": "bíBÍR"
+      },
+      {
+       "id": "b.4",
+       "es": "lobo",
+       "lv": "úlfur",
+       "ipa": "LObo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch hljómar eins og tsj í „Tsjad“."
+      },
+      {
+       "id": "ch.1",
+       "es": "chico",
+       "lv": "strákur",
+       "ipa": "TSJÍko"
+      },
+      {
+       "id": "ch.2",
+       "es": "leche",
+       "lv": "mjólkin",
+       "ipa": "LEtsje"
+      },
+      {
+       "id": "ch.3",
+       "es": "noche",
+       "lv": "nóttin",
+       "ipa": "NOtsje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "d",
+   "title": "d og s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "d í enda orðs og á milli sérhljóða er mjög mjúkt, líkt og ð. s hljómar alltaf eins og íslenskt s og er aldrei raddað (eins og í þýsku *Rose* — rós)."
+      },
+      {
+       "id": "d.1",
+       "es": "usted",
+       "lv": "þér",
+       "ipa": "úsTEÐ"
+      },
+      {
+       "id": "d.2",
+       "es": "nada",
+       "lv": "ekkert",
+       "ipa": "NAða"
+      },
+      {
+       "id": "d.3",
+       "es": "rosa",
+       "lv": "rós",
+       "ipa": "RRosa"
+      },
+      {
+       "id": "d.4",
+       "es": "mesa",
+       "lv": "borðið",
+       "ipa": "MEsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x hljómar yfirleitt eins og ks. Í orðinu *México* er x borið fram eins og h."
+      },
+      {
+       "id": "x.1",
+       "es": "taxi",
+       "lv": "leigubíll",
+       "ipa": "TAKsí"
+      },
+      {
+       "id": "x.2",
+       "es": "examen",
+       "lv": "próf",
+       "ipa": "ekSAmen"
+      },
+      {
+       "id": "x.3",
+       "es": "México",
+       "lv": "Mexíkó",
+       "ipa": "MEhíko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Samantekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*h* → ekki borið fram"
+      },
+      {
+       "id": "s.2",
+       "lv": "*j*, *ge*, *gi* → h"
+      },
+      {
+       "id": "s.3",
+       "lv": "*ce*, *ci*, *z* → þ"
+      },
+      {
+       "id": "s.4",
+       "lv": "*qu* → k"
+      },
+      {
+       "id": "s.5",
+       "lv": "*ll*, *y* → j"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ñ* → nj"
+      },
+      {
+       "id": "s.7",
+       "lv": "*rr* → nokkrar tungusveiflur"
+      },
+      {
+       "id": "s.8",
+       "lv": "*v* → b"
+      },
+      {
+       "id": "s.9",
+       "lv": "*ch* → tsj"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

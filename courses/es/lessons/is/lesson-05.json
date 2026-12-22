@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Kennslustund 5",
+ "subtitle": "¿A quién?, a á undan fólki, estar sentado og kvenkyn",
+ "intro": "Fimmta kennslustund: spurningin ¿a quién?, a á undan fólki, að sitja og kvenkyn með -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Hver situr og spyr? Kennarinn situr og spyr."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Hver stendur og svarar? Nemandinn stendur og svarar."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Hvernig svarar nemandinn? Nemandinn svarar vel."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Hverjum hrósar kennarinn? Kennarinn hrósar nemandanum."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Hvernig er nemandinn? Nemandinn er lítill."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Er nemandinn lítill eða stór? Hann er lítill."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Hvern spyr kennslukonan? Kennslukonan spyr skólastúlkuna."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Hvernig svarar skólastúlkan? Skólastúlkan svarar illa."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Hvað gerir kennslukonan? Hún skammar skólastúlkuna."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Skólastúlkan er ekki lítil, hún er stór."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Barn er að leika sér. Barnið er þægt."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Móðirin elskar barnið. Faðirinn hrósar barninu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "sitja",
+       "ipa": "esTAR senTAðo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "spyrja",
+       "ipa": "pregúnTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "kennarinn",
+       "ipa": "el proffeSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "vel",
+       "ipa": "bjen"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "hvern? hverjum? (um fólk)",
+       "ipa": "a kjen"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "hrósa",
+       "ipa": "eloHJAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "nemandinn",
+       "ipa": "el aLÚMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "lítill",
+       "ipa": "peKEnjo"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "stór",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "kennslukonan",
+       "ipa": "la proffeSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "skólastúlkan",
+       "ipa": "la aLÚMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "illa",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "skamma",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "eða",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "barnið",
+       "ipa": "el NÍnjo"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "þægur",
+       "ipa": "obeDJENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "móðirin",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "elska",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "faðirinn",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Ef orð endar á sérhljóða, n eða s er áherslan á næstsíðasta atkvæðinu: *alumno* (aLÚMno), *pequeño* (peKEnjo). Ef orð endar á öðrum samhljóða er áherslan á síðasta atkvæðinu: *profesor* (proffeSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Ef áherslan er annars staðar er skrifað áherslumerki: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafurinn d á milli sérhljóða hljómar mjúkt, næstum eins og íslenskt ð. Í svigum skrifum við ð: *sentado* (senTAðo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "1. Hver? Hvern? Hverjum?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Í íslensku svarar frumlagið spurningunni hver? eða hvað?, en andlagið spurningunni hvern?, hvað? eða hverjum?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Í spænsku er spurt *¿quién?* um fólk sem er frumlag og *¿a quién?* um fólk sem er andlag. Um hluti er spurt *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Hver spyr? — Kennarinn."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Hverjum hrósar kennarinn? — Nemandanum."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Hvað tekur kennarinn? — Bók."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* á undan fólki",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ef verknaðurinn beinist að ákveðinni manneskju stendur *a* á undan henni. Á undan hlutum er ekkert *a*. *a* + *el* renna saman: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Faðirinn hrósar barninu."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Móðirin elskar stúlkuna."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Faðirinn tekur bókina."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — sitja",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "ég sit"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "þú situr"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "hann / hún situr"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "við sitjum"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "þið sitjið"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "þeir / þær sitja"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Kona segir: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Að spyrja einhvern: *preguntar a*. Hér stendur *a* líka á undan manneskjunni."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Hvern spyr kennarinn?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Kennarinn spyr nemandann."
+      }
+     ]
+    },
+    {
+     "title": "5. Kvenkyn með -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Kvenkyn margra orða er myndað með -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "kennarinn → kennslukonan"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "nemandinn → skólastúlkan"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "drengurinn → stúlkan"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* og *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* og *mal* svara spurningunni hvernig? um verknaðinn: *responde bien*. *bueno* og *malo* lýsa manneskju eða hlut: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Orðaröð",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Í fullyrðingu er röðin yfirleitt: frumlag — sögn — annað. Orðið *después* má setja fremst í setninguna eða á eftir sögninni."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Síðan fer stúlkan út og vinnur."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Stúlkan fer síðan út og vinnur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvern elskar faðirinn?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hverjum hrósar kennslukonan?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvað tekur þú?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hvern spyrð þú?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvern skammar kennarinn?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kennarinn spyr nemandann.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hvernig svarar nemandinn?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nemandinn svarar illa.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Svarar skólastúlkan illa?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nei, skólastúlkan svarar ekki illa, hún svarar vel.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Stúlkan tekur pennann, blýantinn og hnífinn.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hún leggur frá sér hnífinn og pennann.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Stúlkan fer út og vinnur.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hvernig er barnið?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Barnið er þægt.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Faðirinn og móðirin elska barnið.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

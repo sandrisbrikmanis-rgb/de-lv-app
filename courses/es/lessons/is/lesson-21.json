@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Kennslustund 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Tuttugasta og fyrsta kennslustund: ¿de dónde? (hvaðan?), ¿adónde? og ¿dónde?, forsetningarnar de, desde og con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Skógarhöggsmennirnir vinna í hlöðunni."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Þeir saga og kljúfa eldivið."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Þeir eru með sagir og axir."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Tveir menn saga með einni sög; einn maður klýfur eldiviðinn með öxi."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Faðirinn er á akrinum."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Hann kemur frá akrinum."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "Hann er með öxi í hendinni."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Hann vill fara í hlöðuna."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Hann vill hjálpa skógarhöggsmönnunum."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Maður kemur niður af fjallinu."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Hann fer yfir brúna og kemur í húsagarðinn."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Hann vill tala við föðurinn."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Móðirin kemur út úr húsinu."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Hún fer út í húsagarðinn og kallar á föðurinn."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Faðirinn kemur út úr hlöðunni."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Hann heilsar manninum og fer með honum inn í herbergið."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "Bóndakonan kemur út úr eldhúsinu."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Hún þarf að sækja mjólk."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Hún hleypur niður í kjallarann."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Hún tekur mjólkina."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Hún kemur upp úr kjallaranum með fötu."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Hún fer aftur í eldhúsið."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Hún vinnur af kappi í eldhúsinu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "skógarhöggsmaðurinn",
+       "ipa": "el lenjaÐOR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "saga",
+       "ipa": "seRRAR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "kljúfa eldivið",
+       "ipa": "parTÍR LEnja"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "öxin",
+       "ipa": "el Atsja"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "no",
+       "ipa": "de"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "frá (einhverjum stað)",
+       "ipa": "DESde"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "með",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "hjálpa",
+       "ipa": "ajúÐAR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "fara út úr, koma út úr",
+       "ipa": "saLÍR de"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "ég fer út",
+       "ipa": "jo SALgo"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "þú ferð út",
+       "ipa": "tú SAles"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "hann fer út",
+       "ipa": "el SAle"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "koma niður af, fara niður af",
+       "ipa": "baHAR de"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "kalla",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "sækja",
+       "ipa": "ír a búsKAR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "hlaupa, flýta sér",
+       "ipa": "koRRER"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "snúa aftur, fara til baka",
+       "ipa": "bolBER"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "finna",
+       "ipa": "en-konTRAR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "sjá",
+       "ipa": "ber"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "þú sérð",
+       "ipa": "tú bes"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "hann sér",
+       "ipa": "el be"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "duglega",
+       "ipa": "kon aplíkaÞJON"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "hlaðan",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "akurinn",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "fjallið",
+       "ipa": "la monTAnja"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "brúin",
+       "ipa": "el PÚENte"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "húsagarðurinn",
+       "ipa": "el PAtjo"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "kjallarinn",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "eldhúsið",
+       "ipa": "la koÞÍna"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "mjólkin",
+       "ipa": "la LEtsje"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "fatan",
+       "ipa": "el KÚbo"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "sögin",
+       "ipa": "la SJErra"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "koma, komast á staðinn",
+       "ipa": "jeGAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "frá, úr, af"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "frá (einhverjum stað), síðan"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "með"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "með manninum"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "frá akrinum"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "úr eldhúsinu"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Nafnorðið breytist ekki á eftir forsetningu. *de* + *el* = *del* (19. og 20. kennslustund)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Hvaðan? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Þýska notar hér tvö orð (aus og von) og íslenska þrjú (úr, frá, af), en í spænsku nægir eitt — *de*. Sögnin sýnir hvernig hreyfingin er: *salir de* — fara út úr, *sacar de* — taka upp úr, *bajar de* — fara niður af, *quitar de* — taka af."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "Bóndakonan er í eldhúsinu."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Hvaðan kemur hún út?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Hún kemur út úr eldhúsinu."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Bókin er í skápnum."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Ég tek bókina út úr skápnum."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "Drengurinn er á þakinu."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Hann kemur niður af þakinu."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Ég tek bókina af skápnum."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Hvaðan kemur hann? — Frá akrinum."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Hvert fer hann? — Í hlöðuna."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Hvar vinnur hann? — Í hlöðunni."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Frá einhverjum — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Þegar komið er frá einhverjum (heiman frá honum) er í spænsku sagt *de casa de*: *Venimos de casa del amigo.* — Við komum frá vininum."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Efni",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Efnið sem eitthvað er gert úr er táknað með *de* (20. kennslustund)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Hurðirnar eru úr viði."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Gluggarnir eru úr gleri."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "Koddarnir eru úr fiðri."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Úr ullinni eru búin til föt."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* og *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* þýðir „snúa aftur, fara til baka“. *volver a* + nafnháttur þýðir „gera aftur“ (17. kennslustund)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Hún fer aftur í eldhúsið."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Hún vinnur aftur."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — fara út",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Fyrsta persóna eintölu af *salir* er *salgo*, hinar myndirnar eru reglulegar (eins og *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "ég fer út"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "þú ferð út"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "hann / hún fer út"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "við förum út"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "þið farið út"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "þeir / þær fara út"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* er kvenkynsorð, en líkt og með *el agua* er í eintölu sagt *el hacha*, *un hacha*. Í fleirtölu er sagt *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafurinn h er ekki borinn fram en ch hljómar eins og tsj: *hacha* (Atsja)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ hljómar eins og nj: *leñador* (lenjaÐOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafirnir ll eru bornir fram eins og j: *llegar* (jeGAR), *llamar* (jaMAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafirnir rr eru bornir fram með nokkrum tungusveiflum: *serrar* (seRRAR), *correr* (koRRER)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Stafurinn j er borinn fram eins og h: *bajar* (baHAR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Svaraðu samkvæmt lestrartextanum.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "spurning → svar"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "spurning → svar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Allar stílabækurnar eru í töskunni.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ég tek stílabækurnar úr töskunni.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ég tek úrið upp úr vasanum.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Fata með mjólk stendur í kjallaranum.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ég ber fötuna upp úr kjallaranum.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ég tek húfuna af höfðinu.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Myndin hangir á veggnum.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Faðirinn tekur myndina af veggnum.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nóturnar liggja á píanóinu.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ég tek nóturnar af píanóinu.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Við komum frá vininum.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Við komum frá vinkonunni.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Við komum frá kennaranum.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Allir koma frá vininum, frá vinkonunni, frá kennaranum.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

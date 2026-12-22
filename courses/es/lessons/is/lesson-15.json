@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Kennslustund 15",
+ "subtitle": "deber, poder, comer, ávextir",
+ "intro": "Fimmtánda kennslustund: deber (eiga að, skylda), poder (mega), comer (borða) og heiti ávaxta.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Ég á ekki að taka hnífinn, því að ég má ekki afhýða eplið."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Þú átt ekki að taka hnífinn, því að þú mátt ekki afhýða eplið."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Hann á ekki að taka hnífinn, því að hann má ekki afhýða eplið."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Hún á ekki að taka hnífinn, því að hún má ekki afhýða eplið."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Barnið á ekki að taka hnífinn, því að það má ekki afhýða eplið."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Við eigum ekki að taka hnífinn, því að við megum ekki afhýða eplið."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Þið eigið ekki að taka hnífinn, því að þið megið ekki afhýða eplið."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Þeir eiga ekki að taka hnífinn, því að þeir mega ekki afhýða eplið."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federico, sérðu eplin þarna?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Má ég taka hníf?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Já, taktu hníf!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Hvað gerir drengurinn?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Hann tekur hníf."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Má Luis afhýða epli?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Já, hann má afhýða epli."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Mega Carmen og Roberto líka afhýða epli og skera það í tvennt?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Já, þau mega afhýða eplið og skera það í tvennt."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Hvað þykir börnunum gott að borða?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Börnunum þykir gott að borða epli, perur, plómur og kirsuber."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Borðaðu eplið!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Hvað gerir Lucía?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Hún borðar eplið."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Frú García, borðið þér líka epli!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Mamma, megum við borða þessar perur?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Nei, börn, þið eigið ekki að borða þessar perur; þær eru ekki þroskaðar, þær eru óþroskaðar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "eiga að, vera skylt",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "ég þarf að, ég verð að"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "þú þarft að, þú verður að"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "hann þarf að, hann verður að"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "hún þarf að, hún verður að"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "við þurfum að, við verðum að"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "þið þurfið að, þið verðið að"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "þeir / þær eiga að"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "mega (einnig: geta)",
+       "ipa": "poÐER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "ég má"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "þú mátt"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "hann má"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "hún má"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "við megum"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "þið megið"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "þeir / þær mega"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "ekki",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "hnífurinn",
+       "ipa": "el kúTSJÍjo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "eplið",
+       "ipa": "la manÞAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "eplin",
+       "ipa": "las manÞAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "afhýða",
+       "ipa": "peLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "skera í tvennt",
+       "ipa": "parTÍR por la míTAÐ"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "peran",
+       "ipa": "la PEra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "perurnar",
+       "ipa": "las PEras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "plóman",
+       "ipa": "la þíRÚEla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "plómurnar",
+       "ipa": "las þíRÚElas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "kirsuberið",
+       "ipa": "la þeREþa"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "kirsuberin",
+       "ipa": "las þeREþas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "mér þykir gott að borða",
+       "ipa": "me GÚSta koMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "þroskaður, þroskuð",
+       "ipa": "maÐÚro, maÐÚra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "óþroskaður (einnig: grænn)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "taka",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "ég tek",
+       "ipa": "jo KOho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "þú tekur",
+       "ipa": "tú KOhes"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "hann tekur",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "borða",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "ég borða"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "þú borðar"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "hann borðar"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "við borðum"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "þið borðið"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "þeir / þær borða"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "*deber* — eiga að (skylda)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + nafnháttur þýðir „eiga að“ um skyldu: það á að gera þetta af því að það er rétt eða af því að einhver annar segir það."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Samanburður",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "þurfa að, af nauðsyn"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "eiga að, um skyldu"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Ég verð að læra, því að það er nauðsynlegt."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Ég á að læra, því að það er skylda mín."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Myndir *deber*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* er regluleg sögn með endinguna -er, eins og *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "ég á að"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "þú átt að"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "hann / hún á að"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "við eigum að"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "þið eigið að"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "þeir / þær eiga að"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — mega",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* þekkjum við úr 10. kennslustund í merkingunni „geta“. Í spænsku þýðir sama orðið líka „mega“: *¿Puedo comer?* — Má ég borða? Í áhersluatkvæðinu kemur ue í stað o, en í myndunum *nosotros* og *vosotros* helst o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "ég má"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "þú mátt"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "hann / hún má"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "við megum"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "þið megið"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "þeir / þær mega"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — borða",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* beygist svona."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "ég borða"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "þú borðar"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "hann / hún borðar"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "við borðum"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "þið borðið"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "þeir / þær borða"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Að þykja gott að gera eitthvað",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Þegar manni þykir gott að gera eitthvað er í spænsku notað *me gusta* + nafnháttur (eins og í 14. kennslustund)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Mér þykir gott að borða kirsuber."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Börnunum þykir gott að borða perur."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "„Skera í tvennt“ er á spænsku *partir por la mitad*. Ef eplið er ekki nefnt aftur er *la* (það) sett aftan við nafnháttinn: *partirla* — skera það."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Ég sker eplið í tvennt."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Ég má skera það í tvennt."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Þroskaður — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Þroskaður eða óþroskaður er ástand sem breytist, þess vegna er notað *estar* (eins og í 10. kennslustund)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Peran er þroskuð."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Perurnar eru óþroskaðar."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafirnir ch hljóma eins og tsj: *cuchillo* (kúTSJÍjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafirnir ll eru bornir fram eins og j: *cuchillo* (kúTSJÍjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Á Spáni er c á undan e og i, og einnig z, borið fram eins og þ: *cereza* (þeREþa), *ciruela* (þíRÚEla), *manzana* (manÞAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafurinn v er borinn fram eins og b: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Stafurinn g á undan e og i hljómar eins og h: *coges* (KOhes)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hver er heilbrigður, hver má vinna?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro er heilbrigður, hann má vinna.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Má afi vinna?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nei, afi má ekki vinna, því að hann er veikur.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamma, má ég borða plómurnar?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nei, plómurnar áttu ekki að borða, þær eru óþroskaðar.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Borðar þú epli eða peru?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ég borða peru.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvernig bragðast peran?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Peran bragðast mjög vel.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hver þarf að læra?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Nemandinn þarf að læra.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vill hann komast áfram?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Já, hann vill komast áfram.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Má barnið taka hnífinn?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Barnið á ekki að taka hnífinn, því að hnífurinn er beittur.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

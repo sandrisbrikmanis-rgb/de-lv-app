@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Fornöfn",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Myndir fornafna: hver? (frumlag), hvern? og hverjum? (andlag) og myndin á eftir forsetningu.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Hver? — frumlag",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "þú"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "hann"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "hún"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "þér (kurteisisform, einn)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "við"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "þið"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "þeir"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "þær"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "þér (kurteisisform, fleiri en einn)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Í spænsku er ekkert sérstakt fornafn fyrir „það“ — því er sleppt: *Está aquí.* — Það er hér."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* er sagt ef það eru eingöngu konur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Hvern? Hvað? — beint andlag",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "mig"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "þig"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "hann (um karlmann), það (um karlkynsorð)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "hana (um konu), það (um kvenkynsorð)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "okkur"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "þið"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "þá, þau"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "þær, þau (um kvenkynsorð)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "yður (kurteisisform: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Hverjum? — óbeint andlag",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "mér"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "þér"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "honum, henni, yður (kurteisisform)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "okkur"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "ykkur"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "þeim, yður (kurteisisform)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Á eftir forsetningu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Á eftir forsetningu (*para*, *con*, *de*, *a* …) eru þessar myndir notaðar."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "fyrir mig, handa mér"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "fyrir þig, handa þér"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "honum, henni"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "fyrir yður, handa yður"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "okkur"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "ykkur"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "þeim"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "með mér, með þér (17. kennslustund)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Hvernig á að velja myndina?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "hver gerir? — frumlag",
+       "rule": "hver?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "hvern? hvað? — beint andlag",
+       "rule": "hvern? hvað?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "hverjum? — óbeint andlag",
+       "rule": "hverjum?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Frumlaginu er oft sleppt í spænsku því að ending sagnarinnar sýnir þegar hver gerir eitthvað: *Canto.* — Ég syng."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … standa á undan sögninni: *Te veo.* Með nafnhætti og boðhætti bætast þau aftan við orðið: *Quiero verte.* — Ég vil sjá þig."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Dæmi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Ég sé þig."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Ég sé hann (karlmanninn)."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Ég sé hana (konuna)."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Ég hjálpa þér."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Ég gef honum bók."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Við þökkum ykkur."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Mér þykir súpan góð."
+      },
+      {
+       "id": "e.8",
+       "lv": "Líttu á sögnina og spyrðu: hvern? eða hverjum? *ver* (sjá) — hvern?, *dar* (gefa) — hverjum?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

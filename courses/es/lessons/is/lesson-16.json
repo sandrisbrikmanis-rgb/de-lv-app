@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Kennslustund 16",
+ "subtitle": "hverjum? — a, le / les, dar, acercarse",
+ "intro": "Sextánda kennslustund: hverjum? (a, al, le, les), dar, acercarse og æfingar.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Hverjum gefur faðirinn bók?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Faðirinn gefur syninum bók."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Faðirinn gefur sonunum bækur."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Hvern nálgast móðirin?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Móðirin nálgast dótturina."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Móðirin nálgast dæturnar."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Hverjum gefur bóndakonan brauð og mjólk?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Bóndakonan gefur barninu brauð og mjólk."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Bóndakonan gefur börnunum brauð og mjólk."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Hverjum hlýða börnin?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Þau hlýða foreldrunum."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Hverjum hlýðir hundurinn?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Hundurinn hlýðir bóndanum."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Hverjum tilheyra akrarnir, engin og skógarnir?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Akrarnir, engin og skógarnir tilheyra sveitamönnunum og sveitakonunum."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Hverjum fylgir hundurinn?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Hundurinn fylgir veiðimanninum."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Hundurinn er veiðimanninum tryggur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "hverjum?",
+       "ipa": "a KJEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "gefa (að gjöf)",
+       "ipa": "regaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "syninum",
+       "ipa": "al Ího"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "sonunum",
+       "ipa": "a los Íhos"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "nálgast",
+       "ipa": "aþerKARse"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "ég nálgast",
+       "ipa": "jo me aÞERko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "þú nálgast",
+       "ipa": "tú te aÞERkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "gefa",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "ég gef",
+       "ipa": "jo doj"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "þú gefur",
+       "ipa": "tú das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "hann gefur",
+       "ipa": "el da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "bóndakonan",
+       "ipa": "la granHEra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "brauðið",
+       "ipa": "el pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "mjólkin",
+       "ipa": "la LEtsje"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "hlýða",
+       "ipa": "obeðeÞER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "bóndinn",
+       "ipa": "el granHEro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "tilheyra",
+       "ipa": "perteneÞER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "akurinn",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "akrarnir",
+       "ipa": "los KAMpos"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "engið",
+       "ipa": "el PRAðo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "engin",
+       "ipa": "los PRAðos"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "skógurinn",
+       "ipa": "el BOSke"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "skógarnir",
+       "ipa": "los BOSkes"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "sveitamaðurinn",
+       "ipa": "el kampeSÍno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "sveitakonan",
+       "ipa": "la kampeSÍna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "fylgja",
+       "ipa": "se-GÍR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "veiðimaðurinn",
+       "ipa": "el kaþaÐOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "tryggur",
+       "ipa": "fjel"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "honum, henni",
+       "ipa": "le"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "þeim",
+       "ipa": "les"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "foreldrarnir (einnig: feðurnir)",
+       "ipa": "los PAdres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "Hverjum? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Í spænsku beygist nafnorðið ekki. Íslenska þágufallið (hverjum?) er tjáð með forsetningunni *a*: *¿a quién?* — hverjum?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Hverjum gefur bóndakonan brauð?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Bóndakonan gefur barninu brauð."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Eintala",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* renna saman í eitt orð, *al*. *a la* eru áfram tvö orð."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "sonurinn → syninum"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "dóttirin → dótturinni"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "barnið → barninu"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "sonur → syni"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "móðir → móður"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Fleirtala",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Í fleirtölu rennur *a* ekki saman við greininn."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "synirnir → sonunum"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "dæturnar → dætrunum"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "börnin → börnunum"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* og *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Þegar einhverjum er gefið eða sagt eitthvað er í spænsku yfirleitt líka sett *le* (honum, henni) eða *les* (þeim) á undan sögninni — jafnvel þótt sama manneskja sé nefnd í lok setningarinnar."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Faðirinn gefur syninum bók."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Faðirinn gefur sonunum bækur."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Hvern? og hverjum? um fólk",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Um fólk notar spænska *a* bæði þegar spurt er „hvern?“ og „hverjum?“ (5. og 8. kennslustund). Þess vegna er sagt *llamar al hijo* — kalla á soninn, og líka *acercarse al hijo* — nálgast soninn."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Faðirinn kallar á soninn."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Faðirinn nálgast soninn."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — gefa",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Fyrsta persóna eintölu af *dar* er *doy*, hinar myndirnar eru reglulegar."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "ég gef"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "þú gefur"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "hann / hún gefur"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "við gefum"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "þið gefið"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "þeir / þær gefa"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — nálgast",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Afturbeygð sögn (eins og *sentarse*, 5. kennslustund); á eftir henni kemur *a*: *acercarse a* — nálgast einhvern."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "ég nálgast"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "þú nálgast"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "hann / hún nálgast"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "við nálgumst"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "þið nálgist"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "þeir / þær nálgast"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Myndir sem þarf að muna",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "fylgja (e → i, eins og *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "hlýða"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "tilheyra"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Án greinis",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Orð sem oft eru notuð án greinis: *pan* (brauð), *leche* (mjólk)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Bóndakonan gefur brauð og mjólk."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafirnir gu á undan e og i eru bornir fram eins og hart g, u heyrist ekki (á milli sérhljóða skrifum við stundum gg): *seguir* (se-GÍR), *sigue* (SÍgge)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Á Spáni er c á undan e og i, og einnig z, borið fram eins og þ: *obedecer* (obeðeÞER), *cazador* (kaþaÐOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafurinn j er borinn fram eins og h: *granjero* (granHEro), *hijo* (Ího)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafurinn h er ekki borinn fram: *hijo* (Ího)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie hljómar eins og je: *fiel* (fjel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Um fólk er bæði „hvern?“ og „hverjum?“ sagt með *a* í spænsku: *al* (a + el) eða *a la*.",
+   "groups": [
+    {
+     "title": "Settu inn *al* eða *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Breyttu í fleirtölu",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "eintala → fleirtala"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "eintala → fleirtala"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvern kallar faðirinn á?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hann kallar á soninn og dótturina.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hverjum tilheyrir þessi skógur?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Þessi skógur tilheyrir sveitamanninum.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hverjum hlýðir hundurinn?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hundurinn hlýðir bændunum og bóndakonunum.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hvað á veiðimaðurinn marga hunda?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Veiðimaðurinn á fimm hunda.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvernig er hundurinn?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hundurinn er tryggur.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvernig eru hundarnir?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hundarnir eru tryggir.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hver nálgast nemendurna og skólastúlkurnar?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kennarinn nálgast nemendurna og skólastúlkurnar.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

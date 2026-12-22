@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Setningagerð",
+ "subtitle": "¿ ? ¡ !, spurning, no",
+ "intro": "Spænsk spurning þekkist á spurningarmerkjunum og hljómfallinu. Sögnin er oft fremst, en orðaröðin getur líka verið sú sama og í fullyrðingu.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Merkin ¿ ? og ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "Í spænsku er spurningarmerki og upphrópunarmerki líka sett fremst í setninguna — á hvolfi: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Kemur þú?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Syngdu!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Spurning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Í spurningu getur orðaröðin haldist óbreytt eða sögnin farið fremst, eins og í íslensku. Ekkert sérstakt spurnarorð þarf."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Þú kemur."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Kemur þú?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Kemur þú?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Hann syngur."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Syngur hann?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Stendur þú? Já, ég stend."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Farið þið? Já, við förum."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Fornafninu er oft sleppt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Ending sagnarinnar sýnir þegar hver gerir eitthvað, þess vegna er *yo*, *tú*, *él* … oft sleppt. Þau eru notuð til að leggja áherslu eða tala skýrar."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Ég syng."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Kemur þú?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Hann syngur en hún vinnur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Spurningar með spurnarorði",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Ef spurningin byrjar á spurnarorði (*¿qué?*, *¿quién?* …) stendur sögnin strax á eftir því. Spurnarorðið hefur alltaf áherslumerki."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Hvað gerir þú?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Hvað gerir hann?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Hvað gerir hún?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Hvað gera þeir?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Hver syngur?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Neitun með *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* stendur á undan sögninni (í þýsku stendur *nicht* á eftir henni, eins og „ekki“ í íslensku)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Ég leik mér ekki."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo spyr ekki."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Hann kemur ekki."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Þeir / þær syngja ekki."
+      },
+      {
+       "id": "n.5",
+       "lv": "Í svari er bæði „nei“ og „ekki“ sagt *no*, þess vegna eru oft tvö *no*: *¿Juegas? No, no juego.* — Leikur þú þér? Nei, ég leik mér ekki."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Setningar úr 2. kennslustund",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Ert þú að leika þér? Nei, ég er ekki að leika mér, ég er að vinna."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo spyr ekki, hann vinnur."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Ert þú að vinna? Nei, ég er ekki að vinna, ég er að syngja."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Hvað gerir Pablo? Hann leikur sér."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Hvað gerir María? Hún syngur."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo leikur sér en María syngur."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Syngið þið? Nei, við syngjum ekki, við vinnum."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Hvað gera Pablo og María? Þau spyrja. Þau svara ekki."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Hver vinnur? Við vinnum. Við reiknum og teiknum."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Þau koma, spyrja, svara, vinna, leika sér, syngja og fara."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

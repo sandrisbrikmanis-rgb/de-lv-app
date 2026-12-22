@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Undirstöðuatriði um sagnir",
+ "subtitle": "-ar, -er, -ir; sagnir úr 1. og 2. kennslustund",
+ "intro": "Sagnir úr 1. og 2. kennslustund og myndir þeirra í nútíð.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Þrír flokkar",
+   "groups": [
+    {
+     "title": "Endingar",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Nafnháttur spænskra sagna endar á -ar, -er eða -ir. Í nútíð breytist endingin eftir því hver gerir eitthvað."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — syngja",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — svara",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — búa, lifa",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Sumar algengar sagnir hafa óreglulegar myndir: *venir*, *ir*, *estar*, *hacer*, *jugar*. Þær þarf að læra utan að."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Sagnir úr 1. kennslustund",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "koma"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "fara, ganga"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "standa"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "syngja"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "ég kem"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "þú kemur"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "hann / hún kemur"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "við komum"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "þið komið"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "þeir / þær koma"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "ég fer"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "þú ferð"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "hann / hún fer"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "við förum"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "þið farið"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "þeir / þær fara"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "ég stend"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "þú stendur"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "hann / hún stendur"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "við stöndum"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "þið standið"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "þeir / þær standa"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "ég syng"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "þú syngur"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "hann / hún syngur"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "við syngjum"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "þið syngið"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "þeir / þær syngja"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Sagnir úr 2. kennslustund",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "leika"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "vinna"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "spyrja"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "svara"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "reikna"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "teikna"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "gera"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "ég leik mér"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "þú leikur þér"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "hann / hún leikur sér"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "við leikum okkur"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "þið leikið ykkur"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "þeir / þær leika sér"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "ég vinn"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "þú vinnur"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "hann / hún vinnur"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "við vinnum"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "þið vinnið"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "þeir / þær vinna"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "ég spyr"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "þú spyrð"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "hann / hún spyr"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "við spyrjum"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "þið spyrjið"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "þeir / þær spyrja"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "ég svara"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "þú svarar"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "hann / hún svarar"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "við svörum"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "þið svarið"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "þeir / þær svara"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "ég reikna"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "þú reiknar"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "hann / hún reiknar"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "við reiknum"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "þið reiknið"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "þeir / þær reikna"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "ég teikna"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "þú teiknar"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "hann / hún teiknar"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "við teiknum"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "þið teiknið"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "þeir / þær teikna"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "ég geri"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "þú gerir"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "hann / hún gerir"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "við gerum"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "þið gerið"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "þeir / þær gera"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "Kennslustund 12",
+ "subtitle": "Stigbreyting, que / como, aldur, lýsingarorð og litir",
+ "intro": "Tólfta kennslustund: stigbreyting, que og como, aldur, lýsingarorð og litir.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "Hvað heitir þú? Ég heiti Luis Hoyos."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "Hvað átt þú marga bræður, Luis? Ég á einn bróður."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "Hvað heitir hann? Hann heitir Mario."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "Er Mario stór? Nei, hann er minni en ég."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "Hvað ert þú gamall? Ég er tólf ára."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "Hvað er Mario gamall? Mario er tíu ára."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "Hvað átt þú margar systur? Ég á tvær systur."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "Hvað heita þær? Þær heita Isabel og Inés."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Inés er eldri en ég; hún er þrettán ára."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "Hún er jafngömul og frændi minn."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "Hver er elstur? Amman er elst."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Hvort er eldra, kennslukonan eða kennarinn?"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "Kennslukonan er jafngömul og kennarinn."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "Hver er yngst? Isabel er yngst."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "Bróðirinn er latur en systirin er dugleg."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "Nemandinn er lítill en kennarinn er stór."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "Skólastúlkan er ung en kennslukonan er gömul."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "Sonurinn er heilbrigður en dóttirin er veik."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "Penninn er blár, blýanturinn er brúnn."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "Reglustikan er gul, strokleðrið er grátt."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "Tréð er grænt, blómið er rautt."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "Blekið er svart, krítin er hvít."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "heita",
+       "ipa": "jaMARse"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "hvað heitir þú?",
+       "ipa": "KOmo te JAmas"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "ég heiti",
+       "ipa": "me JAmo"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "holan",
+       "ipa": "el Ojo"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "hversu margir?, hversu margar?",
+       "ipa": "KÚANtos, KÚANtas"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "stór, hávaxinn",
+       "ipa": "ALto"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "lítill, lágvaxinn",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "minni en ég",
+       "ipa": "mas BAho ke jo"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "eldri",
+       "ipa": "maJOR"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "ungur",
+       "ipa": "HOben"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "yngri",
+       "ipa": "meNOR"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "jafngamall og",
+       "ipa": "la MÍSma eÐAÐ ke"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "minn, mín",
+       "ipa": "mí"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "frændinn",
+       "ipa": "el PRÍmo"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "elstur, elst",
+       "ipa": "el maJOR, la maJOR"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "yngstur, yngst",
+       "ipa": "el meNOR, la meNOR"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "latur",
+       "ipa": "pereÞOso"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "duglegur",
+       "ipa": "aplíKAðo"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "blár",
+       "ipa": "aÞÚL"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "brúnn",
+       "ipa": "maRRON"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "gulur",
+       "ipa": "amaRÍjo"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "reglustikan",
+       "ipa": "la RREgla"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "grár",
+       "ipa": "grís"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "tréð",
+       "ipa": "el ARbol"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "grænn",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "blómið",
+       "ipa": "la flor"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "rauður",
+       "ipa": "RRoho"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "blekið",
+       "ipa": "la TÍNta"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "krítin",
+       "ipa": "la TÍþa"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "hvítur",
+       "ipa": "BLAN-ko"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "svartur",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "sonurinn, dóttirin",
+       "ipa": "el Ího, la Íha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafirnir ll eru bornir fram næstum eins og íslenskt j: *llamarse* (jaMARse), *amarillo* (amaRÍjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafurinn r í byrjun orðs og rr eru bornir fram með nokkrum tungusveiflum: *rojo* (RRoho), *marrón* (maRRON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafurinn y á undan sérhljóða hljómar eins og j: *mayor* (maJOR), *hoyo* (Ojo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "Miðstig",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Miðstig er myndað með *más* (meira) eða *menos* (minna) á undan lýsingarorðinu. Samanburðarorðið er *que* (en)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "hár — hærri"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "lítill — minni"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Mario er minni en ég."
+      }
+     ]
+    },
+    {
+     "title": "Jafnræði: *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Þegar tveir eru jafnir er notað *tan ... como* (jafn ... og). Um aldur er sagt *la misma edad que* eða *tantos años como*."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Inés er jafnstór og frændi minn."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Inés er jafngömul og frændi minn."
+      }
+     ]
+    },
+    {
+     "title": "Efsta stig",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Efsta stig er myndað með ákveðnum greini og *más*: *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "Isabel er yngst."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "Amman er elst."
+      }
+     ]
+    },
+    {
+     "title": "Aldur: *mayor* og *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Um aldur fólks er yfirleitt sagt *mayor* (eldri) og *menor* (yngri), ekki *más viejo*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Inés er eldri en ég."
+      }
+     ]
+    },
+    {
+     "title": "Óregluleg stigbreyting",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "góður — betri — bestur"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "slæmur — verri — verstur"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "stór (gamall) — stærri (eldri) — stærstur (elstur)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "lítill (ungur) — minni (yngri) — minnstur (yngstur)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "mikið — meira — mest"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "lítið — minna — minnst"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Litir",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Litarorð eru lýsingarorð og laga sig að nafnorðinu: *la flor es roja, el árbol es verde*. Orð sem enda á -e eða samhljóða (verde, azul, gris, marrón) breytast ekki eftir kyni."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvor er eldri, þú eða ég?",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Þú ert eldri en ég.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hver er elstur?",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pablo er elstur.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvað heitir þú?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ég heiti Javier.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hvað heitir hann?",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hann heitir Juan.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hvað heitið þér?",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hvað eruð þér gamall?",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ég er 20 ára gamall.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Er Mario stór?",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nei, Mario er ekki stór, Rodolfo er stærri.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hver er stærstur?",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Pedro er stærstur.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvað er móðirin gömul?",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Móðirin er jafngömul og faðirinn.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvað átt þú margar systur?",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ég á þrjár systur.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hvað heita þær?",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Þær heita Isabel, Marta og Alma.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Hvað eigið þér marga bræður?",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ég á einn bróður.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Hvernig er blekið á litinn?",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Það er svart.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Hvernig er krítin á litinn?",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Hún er hvít.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Hvernig eru blómin á litinn?",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Þau eru blá, rauð, gul og hvít.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Er bróðirinn heilbrigður?",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Já, bróðirinn er heilbrigður, en systirin er veik.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Eruð þið hamingjusöm?",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Já, við erum hamingjusöm, því að við erum heilbrigð.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

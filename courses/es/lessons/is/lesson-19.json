@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "Kennslustund 19",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "Nítjánda kennslustund: delante de, detrás de, debajo de, encima de, al lado de og entre — hvert? og hvar?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Hvert fer konan?"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "Hún tekur sér stöðu fyrir framan spegilinn."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Hvar stendur hún?"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "Hún stendur fyrir framan spegilinn."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Hvert kastar barnið boltanum?"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "Það kastar boltanum á bak við skápinn."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Hvar er boltinn?"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "Boltinn er á bak við skápinn."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Hvert setur drengurinn fötuna?"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Hann setur fötuna undir bekkinn."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Hvar stendur fatan?"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Fatan stendur undir bekknum."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Hvar hengir faðirinn myndina upp?"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "Hann hengir myndina upp fyrir ofan píanóið."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Hvar hangir myndin?"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "Myndin hangir fyrir ofan píanóið."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Hvar sest drengurinn?"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "Hann sest við hliðina á afa og ömmu."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Hvar situr hann?"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "Hann situr við hliðina á afa og ömmu."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Hvert setur bóndakonan stólinn?"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "Hún setur stólinn á milli píanósins og spegilsins."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Hvar stendur stóllinn?"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "Stóllinn stendur á milli píanósins og spegilsins."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "að framan",
+       "ipa": "deLANte de"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "á bak við",
+       "ipa": "deTRAS de"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "undir",
+       "ipa": "deBAho de"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "fyrir ofan, ofan á",
+       "ipa": "enÞÍma de"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "við hliðina á",
+       "ipa": "al LAðo de"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "á milli",
+       "ipa": "ENtre"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "kasta",
+       "ipa": "lanÞAR"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "setja, leggja",
+       "ipa": "poNER"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "spegillinn",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "skápurinn",
+       "ipa": "el arMArjo"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "fatan",
+       "ipa": "el KÚbo"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "bekkurinn",
+       "ipa": "el BAN-ko"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "myndin, málverkið",
+       "ipa": "el KÚAdro"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "píanóið",
+       "ipa": "el PJAno"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "afinn",
+       "ipa": "el aBÚElo"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "amman",
+       "ipa": "la aBÚEla"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "stóllinn",
+       "ipa": "la SÍja"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "hengja upp; hanga",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "girðingin",
+       "ipa": "la BAja"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "brúin",
+       "ipa": "el PÚENte"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "fara yfir",
+       "ipa": "krúÞAR"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "gróðursetja",
+       "ipa": "planTAR"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "runninn",
+       "ipa": "el arBÚSto"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "vaxa",
+       "ipa": "kreÞER"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "myllan",
+       "ipa": "el moLÍno"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "hlaðan",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "tjörnin",
+       "ipa": "el esTAN-ke"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "garðurinn",
+       "ipa": "el harDÍN"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "akurinn",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "laufskálinn",
+       "ipa": "el þeNAðor"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "veggurinn",
+       "ipa": "la paREÐ"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "kortið",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "landið",
+       "ipa": "el paÍS"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "borgin",
+       "ipa": "la þjúÐAÐ"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "fjallið",
+       "ipa": "la monTAnja"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "stöðuvatnið",
+       "ipa": "el LAgo"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "áin",
+       "ipa": "el RRÍo"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "sýna",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "nefna",
+       "ipa": "nomBRAR"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "svona",
+       "ipa": "aSÍ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "Forsetningar",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "að framan"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "á bak við"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "undir"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "fyrir ofan, ofan á"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "við hliðina á"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "á milli"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Öll nema *entre* enda á *de*. *de* + *el* renna saman í eitt orð, *del*: *delante del espejo*, en *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Hvert? og hvar? — sama forsetning",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Í spænsku breytist nafnorðið ekki og forsetningin er sú sama hvort sem spurt er hvert? eða hvar?. Sögnin sýnir hvort um hreyfingu er að ræða: *pone* (setur), *se sienta* (sest) — hvert?; *está* (er), *está sentado* (situr) — hvar?"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "Hann setur fötuna undir bekkinn."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "Fatan stendur undir bekknum."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "Hann sest við hliðina á afa."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "Hann situr við hliðina á afa."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Samantekt: hvert?",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "Hann fer inn í herbergið."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "Hann fer að píanóinu."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "Hann fer út í húsagarðinn."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "Hann tekur sér stöðu fyrir framan töfluna."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "Hann fer á bak við girðinguna."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "Hann tekur sér stöðu undir trénu."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "Hann fer yfir brúna."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "Hann sest við hliðina á laufskálanum."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "Hann sest á milli bróðurins og systurinnar."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Samantekt: hvar?",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "Hann er í herberginu."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "Hann er við píanóið."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "Hann er í húsagarðinum."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "Hann stendur fyrir framan töfluna."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "Hann er á bak við girðinguna."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "Hann er undir trénu."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "Hann er á brúnni."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "Hann situr við hliðina á laufskálanum."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "Hann situr á milli bróðurins og systurinnar."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — fara, ganga; *entrar en* — ganga inn; *acercarse a* — ganga að; *salir de* — ganga út."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "Nemandinn fer í skólann."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "Kennarinn gengur inn í kennslustofuna."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "Við förum út úr húsinu."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "Nemandinn gengur að töflunni."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*mapa* endar á -a en er karlkynsorð: *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Í áhersluatkvæðinu kemur ue í stað o (eins og í *poder*, *volver*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "ég sýni"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "þú sýnir"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "hann / hún sýnir"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "við sýnum"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "þið sýnið"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "þeir / þær sýna"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "ég hengi upp, þú hengir upp, hann hengir upp"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Í orðinu *detrás* er áherslan á síðasta atkvæðinu: deTRAS."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafurinn j er borinn fram eins og h: *debajo* (deBAho), *espejo* (esPEho)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafirnir ll eru bornir fram eins og j: *silla* (SÍja), *valla* (BAja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ñ hljómar eins og nj: *montaña* (monTAnja)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Stafurinn r í byrjun orðs er borinn fram með nokkrum tungusveiflum: *río* (RRÍo)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Á Spáni er stafurinn c á undan e og i borinn fram eins og þ: *encima* (enÞÍma), *crecer* (kreÞER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Forsetningin er sú sama hvort sem spurt er hvert? eða hvar?. Mundu: *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Hvert? — settu inn *al*, *del* eða *el*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Hvar? — settu inn *el*, *al* eða *del*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kennarinn kemur inn í kennslustofuna.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hann er með kort í hendinni.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hann hengir kortið upp á vegginn.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hann sýnir nemendunum og skólastúlkunum mörg lönd, borgir, fjöll, vötn og ár.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Síðan kallar kennarinn á nemanda.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nemandinn gengur að kortinu.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hann staðnæmist fyrir framan kortið.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hann nefnir og sýnir kennaranum borgirnar, fjöllin og árnar.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Svona vinnur kennarinn í kennslustofunni.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

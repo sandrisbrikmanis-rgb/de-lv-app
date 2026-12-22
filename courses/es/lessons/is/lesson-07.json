@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Kennslustund 7",
+ "subtitle": "Boðháttur, ávarp og fleirtala",
+ "intro": "Sjöunda kennslustund: boðháttur, ávarp og fleirtala.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, syngdu lag! Hvað gerir þú? Ég syng lag."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis og Elena, syngið lag! Hvað gerið þið? Við syngjum lag."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Frú García, vinsamlegast syngið þér lag! Hvað gerið þér? Ég syng lag."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, teldu diskana! Hvað gerir Luis? Hann telur diskana."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis og Elena, teljið diskana! Hvað gera Luis og Elena? Þau telja diskana."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Frú García, vinsamlegast teljið þér diskana!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, opnaðu gluggann! Hvað gerir Luis? Hann opnar gluggann."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis og Elena, opnið gluggana! Hvað gera Luis og Elena? Þau opna gluggana."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Frú García, vinsamlegast opnið þér alla gluggana!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Frú García opnar alla gluggana."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Þetta er spegillinn. Þetta eru speglarnir."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Þetta er tuskan. Þetta eru tuskurnar."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Þetta er skóflan. Þetta eru skóflurnar."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Þetta er kústurinn. Þetta eru kústarnir."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Þetta er rekan. Þetta eru rekurnar."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Þetta er skálin. Þetta eru skálarnar."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Þetta er herbergið. Þetta eru herbergin."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Þetta er bakkinn. Þetta eru bakkarnir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "syngja",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "syngdu!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "syngið! (við vini)",
+       "ipa": "kanTAÐ"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "syngið þér! (kurteisisform)",
+       "ipa": "KANte úsTEÐ"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "lagið",
+       "ipa": "la kanÞJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "þér",
+       "ipa": "úsTEÐ"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "telja",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "frúin",
+       "ipa": "la seNJOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "opna",
+       "ipa": "aBRÍR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "glugginn",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "allir, allar",
+       "ipa": "TOðos, TOðas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "spegillinn",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "tuskan",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "skóflan",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "kústurinn",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "rekan",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "skálin",
+       "ipa": "el KÚEN-ko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "herbergið",
+       "ipa": "la abítaÞJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "bakkinn (á eða vatns)",
+       "ipa": "la oRÍja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "vinsamlegast",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafurinn c á undan a, o og u og á undan samhljóða er borinn fram sem k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KÚEN-ko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Á Spáni er stafurinn c á undan e og i borinn fram eins og þ: *canción* (kanÞJON), *habitación* (abítaÞJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafurinn d í enda orðs er borinn fram mjög veikt, eins og dauft ð: *usted* (úsTEÐ), *cantad* (kanTAÐ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "1. Boðháttur: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Skipun til eins (*tú*) er yfirleitt eins og sagnmyndin með *él* í nútíð."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "syngdu!, teldu!, opnaðu!, svaraðu!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Sumar sagnir hafa stuttan boðhátt sem þarf að læra utan að."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "komdu! (venir), farðu! (ir), gerðu! (hacer), farðu út! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Boðháttur: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Skipun til nokkurra vina: í stað -r í nafnhættinum er skrifað -d. Fornafninu er sleppt."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "syngið!, teljið!, opnið!, svarið!, komið!, farið!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Ávarpið *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Í kurteisu ávarpi fá sagnir á -ar endinguna -e, en sagnir á -er og -ir fá -a. *usted* má setja á eftir sögninni."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "syngið þér!, teljið þér!, opnið þér!, svarið þér!, komið þér!, farið þér! (kurteisisform)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Þegar fleiri en einn eru ávarpaðir kurteislega bætist -n við: *¡canten!, ¡abran!*. Með *usted* og *ustedes* er sögnin í sömu mynd og með *él* og *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Í áhersluatkvæðinu kemur ue í stað o, líkt og í *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "ég tel"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "þú telur"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "hann / hún telur"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "við teljum"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "þið teljið"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "þeir / þær telja"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Æfing",
+   "intro": "Nefndu boðháttarmyndirnar: þú, þið (við vini), þér (kurteisisform).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "spyrja — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "svara — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "hrósa — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "elska — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "telja — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "sýna — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "teikna — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "reikna — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "vinna — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "koma — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "fara — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "standa — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "opna — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "syngja — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "gera — þú / þið (við vini) / þér (kurteisisform)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "taka — þú / þið (við vini) / þér (kurteisisform)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

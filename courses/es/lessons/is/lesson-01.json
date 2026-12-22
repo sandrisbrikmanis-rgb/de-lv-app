@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Kennslustund 1",
+ "subtitle": "Sagnir í nútíð, orð, málfræði og þýðing",
+ "intro": "Fyrsta kennslustund: sagnir í nútíð, orð, framburður, málfræði og þýðing.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Sagnir í nútíð",
+   "intro": "Sagnir og beyging þeirra í nútíð.",
+   "groups": [
+    {
+     "title": "*venir* — koma",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "ég kem"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "þú kemur"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "hann / hún kemur"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "við komum"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "þið komið"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "þeir / þær koma"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — fara",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "ég fer"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "þú ferð"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "hann / hún fer"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "við förum"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "þið farið"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "þeir / þær fara"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — standa",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "ég stend"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "þú stendur"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "hann / hún stendur"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "við stöndum"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "þið standið"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "þeir / þær standa"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — syngja",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "ég syng"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "þú syngur"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "hann / hún syngur"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "við syngjum"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "þið syngið"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "þeir / þær syngja"
+      }
+     ]
+    },
+    {
+     "title": "Dæmi",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Stendur þú? Já, ég stend."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Stendur Alberto? Já, hann stendur."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Stendur Marta? Já, hún stendur."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Hver kemur og syngur? Alberto og Marta koma og syngja."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Farið þið? Já, við förum."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Hver stendur og syngur? Alberto og Marta standa og syngja."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "intro": "Áætlaður framburður orðanna er sýndur í svigum með íslenskum stöfum. Áhersluatkvæðið er skrifað með hástöfum. Bandstrik sýnir að stafina á að lesa hvorn í sínu lagi. Þetta gildir líka í næstu kennslustundum.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSOtros",
+       "lv": "við"
+      },
+      {
+       "id": "v.2",
+       "lv": "Spænskir sérhljóðar eru alltaf stuttir og skýrir. Stafurinn o í *nosotros* hljómar eins og o í orðinu „loft“, aldrei eins og ó."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNÍR",
+       "lv": "koma"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ír",
+       "lv": "fara, ganga"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "esTAR de PJE",
+       "lv": "standa"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "syngja"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tú BJEnes",
+       "lv": "þú kemur"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BJEne",
+       "lv": "hann kemur"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Eja BJEne",
+       "lv": "hún kemur"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kjen",
+       "lv": "hver?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "sí",
+       "lv": "já"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "í",
+       "lv": "og"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Réttur framburður orðanna er sýndur í kennslustundunum með íslenskum stöfum."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafurinn v er borinn fram eins og b: *venir* (beNÍR), *vienes* (BJEnes)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Stafirnir ll hljóma næstum eins og íslenskt j, aldrei eins og íslenskt ll: *ella* (Eja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafirnir qu eru bornir fram sem k: *quién* (kjen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "Nafnháttur",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Grunnmynd sagnarinnar. Í spænsku endar hún á -ar, -er eða -ir."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "koma, fara, vera, syngja"
+      }
+     ]
+    },
+    {
+     "title": "Endingar í nútíð",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Taktu -ar af nafnhættinum og bættu við endingu. Dæmi: *cantar* → *cant* + ending."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "ég syng"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "þú syngur"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "hann / hún syngur"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* og *estar* eru óreglulegar sagnir. Lærðu myndir þeirra af töflunum í byrjun kennslustundarinnar."
+      }
+     ]
+    },
+    {
+     "title": "Dæmi",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "ég syng"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "þú syngur"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "hann syngur"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "við syngjum"
+      }
+     ]
+    },
+    {
+     "title": "Spurnarsetningar",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Í spænskri spurnarsetningu er sögnin oft fremst, eins og í íslensku. Hljómfall og spurningarmerki sýna líka að um spurningu er að ræða: ¿ fremst í spurningunni og ? aftast."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Þú kemur. Kemur þú?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "hann syngur — syngur hann?"
+      }
+     ]
+    },
+    {
+     "title": "Fornafninu er oft sleppt",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Ending sagnarinnar sýnir þegar hver gerir eitthvað, þess vegna er *yo*, *tú*, *nosotros* o.s.frv. oft sleppt."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Kemur þú? Já, ég kem."
+      }
+     ]
+    },
+    {
+     "title": "Munur á persónum",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "hann kemur"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "hún kemur"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "þeir koma (líka karlar og konur saman)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "þær koma"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* er notað þegar talað er við fleiri en einn: *vosotros venís* — þið komið. Ef það eru eingöngu konur: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kemur þú?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Já, ég kem.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hver syngur?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta syngur.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Fara þeir?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Já, þeir fara.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Stendur hann?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Já, hann stendur.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Við förum.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Farið þið?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto og Marta koma og fara.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

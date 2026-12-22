@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Kennslustund 11",
+ "subtitle": "tener, ningún / ninguna, eign og samsett nafnorð",
+ "intro": "Ellefta kennslustund: tener, neitun með ningún, hvernig eign er tjáð, nafnorð + de + nafnorð og orðaröð með porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Ég á bróður."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Þú átt bróður."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "Hann á bróður."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Hún á bróður."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "Barnið á bróður."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "Við eigum bróður."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "Þið eigið bróður."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Þeir eiga bróður."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Ég á engan bróður."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Þú átt engan bróður."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "Hann á engan bróður."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Hún á engan bróður."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "Barnið á engan bróður."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "Við eigum engan bróður."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "Þið eigið engan bróður."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Þeir eiga engan bróður."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Ég er með herbergi."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "Herbergið er ekki stórt, en það er bjart og hlýtt."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "Herbergið er með glugga."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Glugginn er breiður."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Þú átt skrifborð."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Þar eru þrjár bækur."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Ana er með penna, blýant og strokleður."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ana skrifar og spyr: „Pedro, skrifar þú líka?“"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Pedro svarar: „Ég get ekki skrifað. Ég er hvorki með stílabók, blýant né strokleður.“"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ana segir: „Taktu þessa stílabók og þennan blýant. Við vinnum saman.“"
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ana og Pedro vinna oft saman."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Þau eru vinir."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Hvað átt þú? Ég á skáp, borð og tvo stóla."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Hvað eigið þið? Við eigum borðlampa, bókahillu og landakort."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Hver er hamingjusamur?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Ég er hamingjusamur, því að ég á föður og móður."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Við erum hamingjusöm, því að við eigum bræður og systur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "ég á, ég hef",
+       "ipa": "jo TEN-go"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "þú átt, þú hefur",
+       "ipa": "tú TJEnes"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "hann á, hann hefur",
+       "ipa": "el TJEne"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "við eigum, við höfum",
+       "ipa": "noSOtros teNEmos"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "þið eigið, þið hafið",
+       "ipa": "boSOtros teNEIS"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "þeir eiga, þeir hafa",
+       "ipa": "Ejos TJEnen"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "bróðirinn",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "bræðurnir",
+       "ipa": "los erMAnos"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "herbergið",
+       "ipa": "la abítaÞJON"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "er ekki",
+       "ipa": "no es"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "stór",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "bjartur",
+       "ipa": "lúmíNOso"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "hlýr",
+       "ipa": "KAlíðo"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "breiður",
+       "ipa": "ANtsjo"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "skrifborðið",
+       "ipa": "el eskríTORjo"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "þar",
+       "ipa": "aJÍ"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "enginn, engin",
+       "ipa": "nín-GÚN, nín-GÚna"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "saman",
+       "ipa": "HÚNtos"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "oft",
+       "ipa": "a meNÚðo"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "vinurinn",
+       "ipa": "el aMÍgo"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "vinirnir",
+       "ipa": "los aMÍgos"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "skápurinn",
+       "ipa": "el arMArjo"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "stóllinn",
+       "ipa": "la SÍja"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "stólarnir",
+       "ipa": "las SÍjas"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "borðlampinn",
+       "ipa": "la LAMpara de MEsa"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "bókahillan",
+       "ipa": "el esTANte PAra LÍbros"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "landakortið",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "strokleðrið",
+       "ipa": "la GOma de boRRAR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "hamingjusamur",
+       "ipa": "feLÍÞ"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "því að",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "systirin",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "systurnar",
+       "ipa": "las erMAnas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafurinn h er ekki heldur borinn fram í byrjun orðs: *hermano* (erMAno), *habitación* (abítaÞJON)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Á Spáni er stafurinn z í enda orðs borinn fram eins og þ: *feliz* (feLÍÞ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tvíhljóðin ue og ie eru borin fram í einu atkvæði: *tienes* (TJEnes), *juntos* (HÚNtos) — j eins og h."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "*tener* — eign",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Með *tener* er eign tjáð í spænsku. Í íslensku er ýmist sagt eiga, hafa eða vera með: ég á, þú átt, hann á o.s.frv."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "ég á, ég hef"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "þú átt, þú hefur"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "hann / hún á"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "við eigum, við höfum"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "þið eigið, þið hafið"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "þeir / þær eiga"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Eigandinn er frumlag",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Eins og með íslensku sögninni „eiga“ er sá sem á eitthvað frumlag setningarinnar (ég, faðirinn), en hluturinn er andlag."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Ég á borð."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "Faðirinn á bók."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Þeir eiga blýant."
+      },
+      {
+       "id": "g2.5",
+       "lv": "Eins er þetta í ensku: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — boðháttur",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "vertu þolinmóður!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "verið þolinmóð!"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Frú García, verið þér þolinmóð!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Neitun með *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ólíkt íslensku getur verið tvöföld neitun í spænsku: *no* á undan sögninni og *ningún* eða *ninguna* á undan nafnorðinu."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Ég á engan bróður."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Ég á enga systur."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Oft er *ningún* sleppt: *No tengo hermanos.* — Ég á ekki bræður. Fleiri neituð orð eru tengd með *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "Orðaröð með *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* þýðir „því að“. Orðaröðin breytist ekki á eftir því."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Ég er hamingjusamur, því að ég á bræður."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Við erum hamingjusöm, því að við eigum systur."
+      }
+     ]
+    },
+    {
+     "title": "Samsett nafnorð",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Þar sem þýska og íslenska hafa samsett nafnorð hefur spænska yfirleitt nafnorð + *de* (eða *para*) + nafnorð. Fyrsta nafnorðið ræður kyninu."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "borðlampinn"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "strokleðrið"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "bókahillan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvað átt þú?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ég á bækur.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hvernig eru bækurnar?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Bækurnar eru þykkar.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Frú García, eigið þér stílabækur?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ég á enga stílabók.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pedro á engan blýant og ekkert strokleður.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hvernig er herbergið?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Herbergið er stórt, bjart og hlýtt.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Átt þú skrifborð?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Já, ég á skrifborð og borðlampa.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hvað á kennarinn?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kennarinn á margar bækur og bókahillu.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hver er hamingjusamur?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Barnið er hamingjusamt, því að það á föður og móður.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvað gerir Ana?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hún skrifar.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Skrifar Pedro líka?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nei, Pedro skrifar ekki, hann teiknar.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Standa þeir?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nei, þeir setjast og læra.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

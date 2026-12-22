@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Kennslustund 10",
+ "subtitle": "ser og estar, poder, heilsa, aldur og starfsheiti",
+ "intro": "Tíunda kennslustund: ser og estar, poder, boðháttur, heilsa, aldur og starfsheiti.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Samtöl / setningar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Ég er heilbrigður."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Þú ert heilbrigður."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "Hann er heilbrigður."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Hún er heilbrigð."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Barnið er heilbrigt."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Við erum heilbrigð."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Þið eruð heilbrigð."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Þeir eru heilbrigðir."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Ég get unnið."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Þú getur unnið."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "Hann getur unnið."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Hún getur unnið."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Barnið getur unnið."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Við getum unnið."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Þið getið unnið."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Þeir geta unnið."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Óscar, vertu heilbrigður!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Óscar og Pedro, verið heilbrigðir!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Frú García, verið þér heilbrigð!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Ég er drengur."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Þú ert stúlka."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "Hann er nemandi."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Hún er skólastúlka."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Hvað er kennarinn? Kennarinn er karlmaður."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Hver er karlmaður? Kennarinn er karlmaður."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Hvað er kennslukonan? Kennslukonan er kona."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Hver er kona? Kennslukonan er kona."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Hver er heilbrigður? Ég er heilbrigður. Við erum heilbrigð."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Er afinn heilbrigður? Nei, afinn er veikur. Hann getur ekki unnið."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "Amman er heilbrigð. Hún getur unnið."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis og Pedro, eruð þið heilbrigðir? Já, við erum heilbrigðir. Við getum lært af kappi."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Öll börnin eru heilbrigð. Þau geta lært af kappi."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrián, hvað ert þú gamall? Ég er tíu ára."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Hvað er Ana gömul? Ana er átta ára."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "heilbrigður",
+       "ipa": "SAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "ég er heilbrigður",
+       "ipa": "esTOJ SAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "þú ert",
+       "ipa": "esTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "við erum",
+       "ipa": "esTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "þið eruð",
+       "ipa": "esTÆS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "geta",
+       "ipa": "poÐER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "ég get",
+       "ipa": "PÚEðo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "þú getur",
+       "ipa": "PÚEðes"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "hann getur",
+       "ipa": "PÚEðe"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "við getum",
+       "ipa": "poÐEmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "þið getið",
+       "ipa": "poÐEIS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "þeir geta",
+       "ipa": "PÚEðen"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "vertu heilbrigður!",
+       "ipa": "ke esTES SAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "verið heilbrigð!",
+       "ipa": "ke esTEIS SAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "verið þér heilbrigður! (kurteisisform)",
+       "ipa": "ke esTE SAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "drengurinn; barnið",
+       "ipa": "el NÍnjo"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "maðurinn, karlmaðurinn",
+       "ipa": "el OMbre"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "konan, eiginkonan",
+       "ipa": "la múHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "afinn",
+       "ipa": "el aBÚElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "amman",
+       "ipa": "la aBÚEla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "veikur",
+       "ipa": "enFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "duglegur",
+       "ipa": "aplíKAðo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "duglega",
+       "ipa": "kon aplíkaÞJON"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "læra",
+       "ipa": "estúDJAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "gamall",
+       "ipa": "BJEho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "árið",
+       "ipa": "el Anjo"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "árin",
+       "ipa": "los Anjos"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "hvað ert þú gamall?",
+       "ipa": "KÚANtos Anjos TJEnes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Íslenskt ó rennur út í ú-hljóð. Spænskt o er alltaf hreint og stutt, eins og o í „loft“ og „hopp“: *poder* (poÐER), *todo* (TOðo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Í spænsku skiptir lengd sérhljóða engu máli: allir sérhljóðar eru stuttir, líka í áhersluatkvæði: *sano* (SAno), *año* (Anjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e er alltaf borið fram eins og e í „hestur“, hvorki eins og i né eins og é: *enfermo* (enFERmo), *mujer* (múHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tvíhljóðið ue er borið fram í einu atkvæði: *puedo* (PÚEðo), *abuelo* (aBÚElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "*ser* og *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Íslenska sögnin „vera“ samsvarar tveimur sögnum í spænsku. *ser* — hvað einhver er eða hvernig hann er (manneskja, starf, varanlegur eiginleiki): *Soy un niño. Es alumno.* *estar* — hvernig einhverjum líður eða hvar hann er: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — nútíð",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "ég er"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "þú ert"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "hann / hún er"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "við erum"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "þið eruð"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "þeir / þær eru"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — nútíð",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "ég er"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "þú ert"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "hann / hún er"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "við erum"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "þið eruð"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "þeir / þær eru"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — boðháttur",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "vertu!, verið! (við vini), verið þér! (kurteisisform)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Óskin „vertu heilbrigður!“ er sögð með *que* í spænsku: *¡Que estés sano!* Lærðu þessa mynd sem fast orðasamband í bili."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — geta",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* beygist óreglulega: í áhersluatkvæðinu kemur ue í stað o."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "ég get"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "þú getur"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "hann / hún getur"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "við getum"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "þið getið"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "þeir / þær geta"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Aldur",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Í spænsku er aldur tjáður með *tener*, bókstaflega „hafa ár“: *Tengo diez años.* — Ég er tíu ára. *tener* verður kennd að fullu í 11. kennslustund."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ert þú heilbrigður?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Já, ég er heilbrigður.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Er Pablo heilbrigður?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nei, Pablo er ekki heilbrigður, hann er veikur.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Getur hann unnið?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nei, hann getur ekki unnið.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Er afinn gamall?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Já, hann er mjög gamall.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Afinn og amman eru mjög gömul.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hvað er Adrián gamall?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adrián er níu ára gamall.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hver ert þú?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ég er karlmaður.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Er hann kennari?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nei, hann er verkamaður.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hvað er kennarinn?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kennarinn er karlmaður.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Hvað er kennslukonan?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kennslukonan er kona.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hver getur unnið?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Við getum öll unnið.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

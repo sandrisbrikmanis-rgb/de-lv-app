@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Kennslustund 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Fjórtánda kennslustund: tener que (þurfa að, verða að), querer (vilja) og gustar (líka, þykja gott).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Texti / Lestur",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Ég þarf að læra, því að ég vil komast áfram."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Þú þarft að læra, því að þú vilt komast áfram."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Hann þarf að læra, því að hann vill komast áfram."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Hún þarf að læra, því að hún vill komast áfram."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Barnið þarf að læra, því að það vill komast áfram."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Við þurfum að læra, því að við viljum komast áfram."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Þið þurfið að læra, því að þið viljið komast áfram."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Þeir þurfa að læra, því að þeir vilja komast áfram."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Ég vil ekki borða súpuna, því að mér þykir hún ekki góð."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Þú vilt ekki borða súpuna, því að þér þykir hún ekki góð."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Hann vill ekki borða súpuna, því að honum þykir hún ekki góð."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Hún vill ekki borða súpuna, því að henni þykir hún ekki góð."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Barnið vill ekki borða súpuna, því að því þykir hún ekki góð."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Við viljum ekki borða súpuna, því að okkur þykir hún ekki góð."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Þið viljið ekki borða súpuna, því að ykkur þykir hún ekki góð."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Þeir vilja ekki borða súpuna, því að þeim þykir hún ekki góð."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Orð",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "þurfa að, verða að",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "ég þarf að, ég verð að"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "þú þarft að, þú verður að"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "hann þarf að, hann verður að"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "hún þarf að, hún verður að"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "við þurfum að, við verðum að"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "þið þurfið að, þið verðið að"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "þeir þurfa að, þeir verða að"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "læra",
+       "ipa": "estúDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "komast áfram",
+       "ipa": "abanÞAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "vilja",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "ég vil"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "þú vilt"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "hann vill"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "hún vill"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "við viljum"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "þið viljið"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "þeir / þær vilja"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "líka, þykja gott",
+       "ipa": "gúsTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "mér líkar, mér þykir gott",
+       "ipa": "me GÚSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "mér líkar ekki, mér þykir ekki gott",
+       "ipa": "no me GÚSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "súpan",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "borða",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "mér",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "þér",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "honum, henni",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "okkur",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "ykkur",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "þeim",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "því að",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "í dag",
+       "ipa": "oj"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "kaupa",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Málfræði",
+   "groups": [
+    {
+     "title": "*tener que* — þurfa að",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + nafnháttur þýðir „þurfa að“, „verða að“. „Ég þarf að læra“, „þú þarft að skrifa“ er á spænsku: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "ég þarf að læra"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "þú þarft að læra"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "hann / hún þarf að læra"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "við þurfum að læra"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "þið þurfið að læra"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "þeir / þær þurfa að læra"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — vilja",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Í áhersluatkvæðinu kemur ie í stað e, líkt og í *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "ég vil"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "þú vilt"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "hann / hún vill"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "við viljum"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "þið viljið"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "þeir / þær vilja"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — líka, þykja gott",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* er notað eins og íslenska sögnin „líka“: manneskjan er *me, te, le, nos, os, les* (mér, þér, honum ...), en það sem henni líkar er frumlag setningarinnar."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Mér þykir súpan góð."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Honum þykir súpan ekki góð."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Okkur líka blómin."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Ef það sem manni líkar er í fleirtölu er sagt *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Mikilvægt",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Í íslensku segjum við oft „ég þarf að læra“, „þú verður að skrifa“, „hann þarf að koma“. Í slíkum setningum notar spænska *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Ég verð að læra."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Þú þarft að skrifa bréfið."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Hann þarf að koma í dag."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Framburður",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Stafirnir qu eru bornir fram sem k: *querer* (keRER), *quiero* (KJEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Stafurinn g á undan a, o og u hljómar eins og íslenskt g: *gusta* (GÚSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Á Spáni er stafurinn z borinn fram eins og þ: *avanzar* (abanÞAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Stafurinn h er ekki borinn fram og oy hljómar eins og oj: *hoy* (oj)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Þýddu",
+   "intro": "Segðu þetta á spænsku. Svarið sést síðan á spjaldinu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hver vill læra af kappi?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Allir nemendurnir vilja læra af kappi.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hver þarf að koma í dag?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ég þarf að koma í dag.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Þú þarft að skrifa bréfið.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hver þarf að læra af kappi?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nemendurnir þurfa að læra af kappi.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ég vil ekki borða súpuna, því að mér þykir hún ekki góð.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hver vill borða súpuna?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel vill borða súpuna.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hver þarf að lesa bókina?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bróðirinn þarf að lesa bókina.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ég vil ekki syngja.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Faðirinn þarf að kaupa borð.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
