@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Урок 20",
+ "subtitle": "la casa, этажи, de (из чего), al / del",
+ "intro": "Двадцатый урок: дом, этажи, порядковые числительные, материал с de и слова времени.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Чтение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "Этот дом высокий."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "В нём три этажа."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "В наружных стенах есть окна и двери."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "Наружные стены из камня."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "Внутренние стены и двери из дерева."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Окна из стекла."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "В доме десять квартир."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "В каждой квартире три комнаты, прихожая и кухня."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Под крышей находится чердак."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Под домом находится подвал."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "На крыше три дымовые трубы."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "Трубочист поднимается на крышу и чистит трубы."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "В городе много домов."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "В домах много квартир."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "В квартирах живёт много людей."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "Все люди работают."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "Всем людям нужно работать."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Мы живём на четвёртом этаже."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "Мне нужно отнести дрова на четвёртый этаж."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "Я несу дрова на кухню."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "Я кладу дрова в печь."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "Я зажигаю дрова."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Скоро дрова горят светлым, ярким пламенем."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "дом",
+       "ipa": "ла КАса"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "этаж",
+       "ipa": "ла ПЛАНта"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "стена (наружная)",
+       "ipa": "эл МУро"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "камень",
+       "ipa": "ла ПЬЕдра"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "дерево (материал)",
+       "ipa": "ла маДЕра"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "дрова",
+       "ipa": "ла ЛЕнья"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "стекло",
+       "ipa": "эл БИдрьо"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "из стекла",
+       "ipa": "де БИдрьо"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "квартира",
+       "ipa": "эл ПИсо"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "прихожая",
+       "ipa": "эл рреθибиДОР"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "кухня",
+       "ipa": "ла коΘИна"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "крыша",
+       "ipa": "эл теХАдо"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "чердак",
+       "ipa": "эл десБАН"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "подвал",
+       "ipa": "эл СОтано"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "дымовая труба",
+       "ipa": "ла чимеНЕа"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "трубочист",
+       "ipa": "эл десойинаДОР"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "город",
+       "ipa": "ла θьюДАД"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "жить",
+       "ipa": "биБИР"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "нести",
+       "ipa": "еБАР"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "относить наверх, подниматься",
+       "ipa": "суБИР"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "класть внутрь, засовывать",
+       "ipa": "меТЕР"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "печь",
+       "ipa": "ла эсТУфа"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "зажигать",
+       "ipa": "энθенДЕР"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "скоро",
+       "ipa": "ПРОНто"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "гореть",
+       "ipa": "арДЕР"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "пламя",
+       "ipa": "ла Яма"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "светлый",
+       "ipa": "КЛАро"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "яркий, блестящий",
+       "ipa": "бриЯНте"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "дверь",
+       "ipa": "ла ПУЭРта"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "окно",
+       "ipa": "ла бенТАна"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "человек",
+       "ipa": "ла перСОна"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "Этаж и квартира",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "В Испании этаж — это *la planta*, а квартира — *el piso*. В Мексике этаж — это *el piso*, а квартира — *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "Мы живём на четвёртом этаже."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "В квартире три комнаты."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Порядковые числительные",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Порядковое числительное согласуется с существительным в роде: *el cuarto piso*, *la cuarta planta*. *primero* и *tercero* перед существительным мужского рода теряют -o: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "первый, первая"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "второй, вторая"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "третий, третья"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "четвёртый, четвёртая"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "пятый, пятая"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Из чего? — *de* + материал",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Материал, из которого что-то сделано, называют с *de*, без артикля: *¿De qué son los muros?* — Из чего стены?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "Наружные стены из камня."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "Двери из дерева."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Окна из стекла."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Когда? — слова времени",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "По-испански «когда?» — *¿cuándo?*. Часто употребляемые слова времени:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "днём"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "ночью"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "летом"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "в январе"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "три дня назад"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Предлог + артикль",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "По-испански с артиклем сливаются только два предлога: *a* + *el* = *al*, *de* + *el* = *del*. Остальные пишутся отдельно."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "на крышу (куда?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "под крышей"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "на кухню, из дома"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "в квартире (en не сливается)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Существительное + *de* + существительное",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Немецкие сложные слова по-испански часто передают с помощью *de*. Род определяет первое слово (урок 11). Некоторые из них — одно слово."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "дверь дома"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "каменный дом"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "трубочист"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "бабушка"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — зажигать",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "В ударном слоге вместо e стоит ie (как у *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "я зажигаю"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "ты зажигаешь"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "он / она зажигает"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "мы зажигаем"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "вы зажигаете"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "они зажигают"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* и *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — нести (куда-то), *subir* — относить наверх или подниматься. Спрягаются как *cantar* и *vivir*."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "Я несу дрова на четвёртый этаж."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "Трубочист поднимается на крышу."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буква h не произносится: *deshollinador* (десойинаДОР)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквы ll произносятся как й: *llama* (Яма), *brillante* (бриЯНте)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буква v произносится как б: *vidrio* (БИдрьо), *vivir* (биБИР)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквы ch звучат как ч: *chimenea* (чимеНЕа)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Буква c перед e и i в Испании произносится как θ: *cocina* (коΘИна), *encender* (энθенДЕР)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Буква j произносится как х: *tejado* (теХАдо)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "Где? — *en*, куда? — *a* (*al*). Помни: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-испански. Ответ потом виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Что высокое?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Сколько этажей в доме?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Где окна и двери?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Из чего наружные стены?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Из чего двери?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Из чего окна?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Где десять квартир?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Что есть в каждой квартире?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Где подвал?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Где чердак?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Где находятся три дымовые трубы?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Куда поднимается трубочист?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Где он стоит?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Что он делает?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Что есть в городе?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Где много квартир?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Где живёт много людей?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Кто работает?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Кому нужно работать?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "На каком этаже ты живёшь?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Куда тебе нужно отнести дрова?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Куда ты кладёшь дрова?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Что ты зажигаешь?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Что ярко горит?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

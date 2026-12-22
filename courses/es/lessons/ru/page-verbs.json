@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Основы глагола",
+ "subtitle": "-ar, -er, -ir; глаголы из уроков 1 и 2",
+ "intro": "Глаголы из уроков 1 и 2 и их формы в настоящем времени.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Три группы",
+   "groups": [
+    {
+     "title": "Окончания",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Начальная форма испанского глагола оканчивается на -ar, -er или -ir. В настоящем времени окончание меняется в зависимости от того, кто выполняет действие."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — петь",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — отвечать",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — жить",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "У некоторых часто употребляемых глаголов формы неправильные: *venir*, *ir*, *estar*, *hacer*, *jugar*. Их нужно выучить."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Глаголы из урока 1",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "приходить"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "идти"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "стоять"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "петь"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "я прихожу"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "ты приходишь"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "он / она приходит"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "мы приходим"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "вы приходите"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "они приходят"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "я иду"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "ты идёшь"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "он / она идёт"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "мы идём"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "вы идёте"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "они идут"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "я стою"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "ты стоишь"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "он / она стоит"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "мы стоим"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "вы стоите"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "они стоят"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "я пою"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "ты поёшь"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "он / она поёт"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "мы поём"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "вы поёте"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "они поют"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Глаголы из урока 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "играть"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "работать"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "спрашивать"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "отвечать"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "решать примеры, считать"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "рисовать"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "делать"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "я играю"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "ты играешь"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "он / она играет"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "мы играем"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "вы играете"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "они играют"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "я работаю"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "ты работаешь"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "он / она работает"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "мы работаем"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "вы работаете"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "они работают"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "я спрашиваю"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "ты спрашиваешь"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "он / она спрашивает"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "мы спрашиваем"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "вы спрашиваете"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "они спрашивают"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "я отвечаю"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "ты отвечаешь"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "он / она отвечает"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "мы отвечаем"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "вы отвечаете"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "они отвечают"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "я решаю примеры"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "ты решаешь примеры"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "он / она решает примеры"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "мы решаем примеры"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "вы решаете примеры"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "они решают примеры"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "я рисую"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "ты рисуешь"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "он / она рисует"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "мы рисуем"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "вы рисуете"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "они рисуют"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "я делаю"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "ты делаешь"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "он / она делает"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "мы делаем"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "вы делаете"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "они делают"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

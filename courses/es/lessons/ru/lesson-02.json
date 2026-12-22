@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Урок 2",
+ "subtitle": "Диалоги, слова, произношение, грамматика и перевод",
+ "intro": "Второй урок: диалоги, слова, произношение, грамматика и перевод. Здесь повторяются и слова из урока 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалоги / предложения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Ты играешь? Нет, я не играю, я работаю."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Пабло не спрашивает, он работает."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Ты работаешь? Нет, я не работаю, я пою."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Что делает Пабло? Он играет."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Что делает Мария? Она поёт."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Пабло играет, а Мария поёт."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Вы поёте? Нет, мы не поём, мы работаем."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Что делают Пабло и Мария? Они спрашивают. Они не отвечают."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Кто работает? Мы работаем. Мы решаем примеры и рисуем."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Они приходят, спрашивают, отвечают, работают, играют, поют, идут."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "хуГАР",
+       "lv": "играть"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "но",
+       "lv": "нет"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "но",
+       "lv": "не"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "трабаХАР",
+       "lv": "работать"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "прегунТАР",
+       "lv": "спрашивать"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ке Аθе",
+       "lv": "что он / она делает?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ке Аθен",
+       "lv": "что они делают?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "ПЕро",
+       "lv": "но"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "респонДЕР",
+       "lv": "отвечать"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "аΘЕР КУЭНтас",
+       "lv": "решать примеры, считать"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "дибуХАР",
+       "lv": "рисовать"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "маРИа",
+       "lv": "Мария"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буква j звучит как русское х, только сильнее: *jugar* (хуГАР), *trabajar* (трабаХАР), *dibujar* (дибуХАР)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буква h не произносится: *hacer* (аΘЕР)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буква c перед e и i в Испании произносится с кончиком языка между зубами, как th в английском слове «think». В скобках мы пишем этот звук как θ (заглавная — Θ): *hace* (Аθе)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буква g перед a, o и u звучит как русское г: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "1. Глаголы на -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "У глаголов на -er окончания -o, -es, -e, -emos, -éis, -en. У глаголов на -ar (как *trabajar*) окончания такие же, как у *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "я отвечаю"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "ты отвечаешь"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "он / она отвечает"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "мы отвечаем"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "вы отвечаете"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "они отвечают"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "я работаю"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "ты работаешь"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "он / она работает"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "мы работаем"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "вы работаете"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "они работают"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — делать",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Неправильная форма только одна: *yo hago*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "я делаю"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "ты делаешь"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "он / она делает"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "мы делаем"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "вы делаете"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "они делают"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — играть",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "В ударном слоге вместо u стоит ue. В формах *nosotros* и *vosotros* ударение падает на окончание, поэтому там остаётся u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "я играю"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "ты играешь"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "он / она играет"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "мы играем"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "вы играете"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "они играют"
+      }
+     ]
+    },
+    {
+     "title": "2. Вопросительное слово",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "В вопросительных предложениях, которые начинаются с вопросительного слова, например что? кто? какой? почему?, глагол стоит сразу после вопросительного слова. Вопросительные слова пишутся со знаком ударения: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Что ты делаешь?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Что он делает?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Что она делает?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Что они делают?"
+      }
+     ]
+    },
+    {
+     "title": "3. Отрицание с no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Отрицание *no* ставят прямо перед глаголом."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Он не приходит."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Они не поют."
+      },
+      {
+       "id": "g7.4",
+       "lv": "В ответе *no* может стоять дважды: первое значит «нет», второе — «не»."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Нет, я не играю."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-испански. Ответ потом виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кто спрашивает?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Пабло спрашивает.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Они спрашивают.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Пабло отвечает?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Нет, он не отвечает, он спрашивает.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Пабло и Мария поют?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Нет, они не поют, они решают примеры.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Что ты делаешь?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Я стою и пою.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Вы рисуете?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Да, мы рисуем, а Мария играет.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Что вы делаете?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Мы приходим и отвечаем.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Кто идёт?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Мы идём.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

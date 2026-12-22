@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Урок 16",
+ "subtitle": "кому? — a, le / les, dar, acercarse",
+ "intro": "Шестнадцатый урок: кому? — a, al, le, les; dar, acercarse и упражнения.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Чтение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Кому отец дарит книгу?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Отец дарит сыну книгу."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Отец дарит сыновьям книги."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "К кому приближается мать?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Мать приближается к дочери."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Мать приближается к дочерям."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Кому фермерша даёт хлеб и молоко?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Фермерша даёт ребёнку хлеб и молоко."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Фермерша даёт детям хлеб и молоко."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Кого слушаются дети?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Они слушаются родителей."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Кого слушается собака?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Собака слушается фермера."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Кому принадлежат поля, луга и леса?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Поля, луга и леса принадлежат крестьянам и крестьянкам."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "За кем следует собака?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Собака следует за охотником."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Собака верна охотнику."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "кому?",
+       "ipa": "а КЬЕН"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "дарить",
+       "ipa": "регаЛАР"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "сыну",
+       "ipa": "ал Ихо"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "сыновьям",
+       "ipa": "а лос Ихос"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "приближаться",
+       "ipa": "аθерКАРсе"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "я приближаюсь",
+       "ipa": "йо ме аΘЕРко"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "ты приближаешься",
+       "ipa": "ту те аΘЕРкас"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "давать",
+       "ipa": "дар"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "я даю",
+       "ipa": "йо дой"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "ты даёшь",
+       "ipa": "ту дас"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "он даёт",
+       "ipa": "эл да"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "фермерша",
+       "ipa": "ла гранХЕра"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "хлеб",
+       "ipa": "эл пан"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "молоко",
+       "ipa": "ла ЛЕче"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "слушаться",
+       "ipa": "обедеΘЕР"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "фермер",
+       "ipa": "эл гранХЕро"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "принадлежать",
+       "ipa": "пертенеΘЕР"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "поле",
+       "ipa": "эл КАМпо"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "поля",
+       "ipa": "лос КАМпос"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "луг",
+       "ipa": "эл ПРАдо"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "луга",
+       "ipa": "лос ПРАдос"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "лес",
+       "ipa": "эл БОСке"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "леса",
+       "ipa": "лос БОСкес"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "крестьянин",
+       "ipa": "эл кампеСИно"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "крестьянка",
+       "ipa": "ла кампеСИна"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "следовать",
+       "ipa": "сеГИР"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "охотник",
+       "ipa": "эл каθаДОР"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "верный",
+       "ipa": "фьел"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "ему, ей",
+       "ipa": "ле"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "им",
+       "ipa": "лес"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "родители (также: отцы)",
+       "ipa": "лос ПАдрес"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "Кому? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "В испанском языке существительное не меняется. Русское «кому?» (дательный падеж) выражают предлогом *a*: *¿a quién?* — кому?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Кому фермерша даёт хлеб?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Фермерша даёт ребёнку хлеб."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Единственное число",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* сливаются в одно слово *al*. *a la* остаётся двумя словами."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "сын → сыну"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "дочь → дочери"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "ребёнок → ребёнку"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "(какой-то) сын → (какому-то) сыну"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "(какая-то) мать → (какой-то) матери"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Множественное число",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Во множественном числе *a* не сливается с артиклем."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "сыновья → сыновьям"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "дочери → дочерям"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "дети → детям"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* и *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Если кому-то что-то дают, дарят или говорят, по-испански перед глаголом обычно ещё ставят *le* (ему, ей) или *les* (им) — даже если этот человек назван в конце предложения."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Отец дарит сыну книгу."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Отец дарит сыновьям книги."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Кого? и кому? о людях",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "О людях по-испански и «кого?», и «кому?» говорят с *a* (уроки 5 и 8). Поэтому *llamar al hijo* — звать сына, а *acercarse al hijo* — приближаться к сыну."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Отец зовёт сына."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Отец приближается к сыну."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — давать",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "У *dar* форма «я» — *doy*, остальные формы обычные."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "я даю"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "ты даёшь"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "он / она даёт"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "мы даём"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "вы даёте"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "они дают"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — приближаться",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Возвратный глагол (как *sentarse*, урок 5); после него идёт *a*: *acercarse a* — приближаться к кому-то."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "я приближаюсь"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "ты приближаешься"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "он / она приближается"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "мы приближаемся"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "вы приближаетесь"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "они приближаются"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Формы, которые нужно запомнить",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "следовать (e → i, как *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "слушаться"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "принадлежать"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Без артикля",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Слова, которые часто употребляют без артикля: *pan* (хлеб), *leche* (молоко)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Фермерша даёт хлеб и молоко."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквы gu перед e и i произносятся как г, u не произносится: *seguir* (сеГИР), *sigue* (СИге)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буква c перед e и i и буква z в Испании произносятся как θ: *obedecer* (обедеΘЕР), *cazador* (каθаДОР)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буква j произносится как х: *granjero* (гранХЕро), *hijo* (Ихо)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буква h не произносится: *hijo* (Ихо)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie звучит как ье: *fiel* (фьел)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "О людях и «кого?», и «кому?» по-испански говорят с *a*: *al* (a + el) или *a la*.",
+   "groups": [
+    {
+     "title": "Вставь *al* или *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Поставь во множественное число",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "единственное число → множественное число"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "единственное число → множественное число"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-испански. Ответ потом виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кого зовёт отец?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Он зовёт сына и дочь.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Кому принадлежит этот лес?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Этот лес принадлежит крестьянину.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Кого слушается собака?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Собака слушается фермеров и фермерш.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Сколько собак у охотника?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "У охотника пять собак.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Какая собака?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Собака верная.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Какие собаки?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Собаки верные.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Кто приближается к ученикам и ученицам?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Учитель приближается к ученикам и ученицам.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

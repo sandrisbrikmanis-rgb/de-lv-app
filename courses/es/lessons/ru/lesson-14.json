@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Урок 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Четырнадцатый урок: tener que (нужно), querer (хотеть) и gustar (нравиться).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Чтение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Мне нужно учиться, потому что я хочу продвигаться вперёд."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Тебе нужно учиться, потому что ты хочешь продвигаться вперёд."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Ему нужно учиться, потому что он хочет продвигаться вперёд."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Ей нужно учиться, потому что она хочет продвигаться вперёд."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Ребёнку нужно учиться, потому что он хочет продвигаться вперёд."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Нам нужно учиться, потому что мы хотим продвигаться вперёд."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Вам нужно учиться, потому что вы хотите продвигаться вперёд."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Им нужно учиться, потому что они хотят продвигаться вперёд."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Я не хочу есть суп, потому что он мне не нравится."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Ты не хочешь есть суп, потому что он тебе не нравится."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Он не хочет есть суп, потому что он ему не нравится."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Она не хочет есть суп, потому что он ей не нравится."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Ребёнок не хочет есть суп, потому что он ему не нравится."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Мы не хотим есть суп, потому что он нам не нравится."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Вы не хотите есть суп, потому что он вам не нравится."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Они не хотят есть суп, потому что он им не нравится."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "нужно, быть должным (что-то сделать)",
+       "ipa": "теНЕР ке"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "мне нужно, я должен"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "тебе нужно, ты должен"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "ему нужно, он должен"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "ей нужно, она должна"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "нам нужно, мы должны"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "вам нужно, вы должны"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "им нужно, они должны"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "учиться",
+       "ipa": "эстуДЬЯР"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "продвигаться вперёд",
+       "ipa": "абанΘАР"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "хотеть",
+       "ipa": "кеРЕР"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "я хочу"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "ты хочешь"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "он хочет"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "она хочет"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "мы хотим"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "вы хотите"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "они хотят"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "нравиться (также о еде)",
+       "ipa": "гусТАР"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "мне нравится, мне вкусно",
+       "ipa": "ме ГУСта"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "мне не нравится, мне невкусно",
+       "ipa": "но ме ГУСта"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "суп",
+       "ipa": "ла СОпа"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "есть",
+       "ipa": "коМЕР"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "мне",
+       "ipa": "ме"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "тебе",
+       "ipa": "те"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "ему, ей",
+       "ipa": "ле"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "нам",
+       "ipa": "нос"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "вам",
+       "ipa": "ос"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "им",
+       "ipa": "лес"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "потому что, так как",
+       "ipa": "ПОРке"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "сегодня",
+       "ipa": "ой"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "покупать, купить",
+       "ipa": "комПРАР"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "*tener que* — нужно",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + начальная форма глагола значит «нужно», «надо». По-русски говорим «мне нужно учиться», «тебе нужно писать» — по-испански: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "мне нужно учиться"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "тебе нужно учиться"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "ему / ей нужно учиться"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "нам нужно учиться"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "вам нужно учиться"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "им нужно учиться"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — хотеть",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "В ударном слоге вместо e стоит ie, как и у *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "я хочу"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "ты хочешь"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "он / она хочет"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "мы хотим"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "вы хотите"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "они хотят"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — нравиться",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* употребляют так же, как русское «нравиться»: тот, кому нравится, — это *me, te, le, nos, os, les* (мне, тебе, ему ...), а то, что нравится, — подлежащее."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Мне нравится суп."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Ему не нравится суп."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Нам нравятся цветы."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Если то, что нравится, стоит во множественном числе, говорят *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Важно",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "По-русски часто говорим «мне нужно учиться», «тебе надо писать», «ему нужно прийти». По-испански в таких предложениях употребляют *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Мне нужно учиться."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Тебе нужно написать письмо."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Ему нужно прийти сегодня."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквы qu произносятся как к: *querer* (кеРЕР), *quiero* (КЬЕро)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буква g перед a, o и u звучит как русское г: *gusta* (ГУСта)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буква z в Испании произносится как θ: *avanzar* (абанΘАР)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буква h не произносится, а oy звучит как ой: *hoy* (ой)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-испански. Ответ потом виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кто хочет прилежно учиться?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Все ученики хотят прилежно учиться.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Кому нужно прийти сегодня?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Мне нужно прийти сегодня.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Тебе нужно написать письмо.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Кому нужно прилежно учиться?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ученикам нужно прилежно учиться.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Я не хочу есть суп, потому что он мне не нравится.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Кто хочет есть суп?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Исабель хочет есть суп.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кому нужно прочитать книгу?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Брату нужно прочитать книгу.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Я не хочу петь.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Отцу нужно купить стол.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

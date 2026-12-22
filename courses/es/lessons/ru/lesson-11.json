@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Урок 11",
+ "subtitle": "tener, ningún / ninguna, принадлежность и сложные существительные",
+ "intro": "Одиннадцатый урок: tener, отрицание с ningún, выражение принадлежности, существительное + de + существительное и порядок слов с porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалоги / предложения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "У меня есть брат."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "У тебя есть брат."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "У него есть брат."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "У неё есть брат."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "У ребёнка есть брат."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "У нас есть брат."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "У вас есть брат."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "У них есть брат."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "У меня нет ни одного брата."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "У тебя нет ни одного брата."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "У него нет ни одного брата."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "У неё нет ни одного брата."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "У ребёнка нет ни одного брата."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "У нас нет ни одного брата."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "У вас нет ни одного брата."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "У них нет ни одного брата."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "У меня есть комната."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "Комната небольшая, но светлая и тёплая."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "В комнате есть окно."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Окно широкое."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "У тебя есть письменный стол."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Там лежат три книги."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "У Аны есть ручка, карандаш и ластик."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ана пишет и спрашивает: «Педро, ты тоже пишешь?»"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Педро отвечает: «Я не могу писать. У меня нет ни тетради, ни карандаша, ни ластика»."
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ана говорит: «Возьми эту тетрадь и этот карандаш. Будем работать вместе»."
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ана и Педро часто работают вместе."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Они друзья."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Что у тебя есть? У меня есть шкаф, стол и два стула."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Что у вас есть? У нас есть настольная лампа, книжная полка и географическая карта."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Кто счастлив?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Я счастлив, потому что у меня есть отец и мать."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Мы счастливы, потому что у нас есть братья и сёстры."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "у меня есть",
+       "ipa": "йо ТЕНго"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "у тебя есть",
+       "ipa": "ту ТЬЕнес"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "у него есть",
+       "ipa": "эл ТЬЕне"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "у нас есть",
+       "ipa": "ноСОтрос теНЕмос"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "у вас есть",
+       "ipa": "боСОтрос теНЕЙС"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "у них есть",
+       "ipa": "Эйос ТЬЕнен"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "брат",
+       "ipa": "эл эрМАно"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "братья",
+       "ipa": "лос эрМАнос"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "комната",
+       "ipa": "ла абитаΘЬОН"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "не является",
+       "ipa": "но эс"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "большой",
+       "ipa": "ГРАНде"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "светлый",
+       "ipa": "лумиНОсо"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "тёплый",
+       "ipa": "КАлидо"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "широкий",
+       "ipa": "АНчо"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "письменный стол",
+       "ipa": "эл эскриТОРьо"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "там",
+       "ipa": "аЙИ"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "ни один, ни одна; никакой",
+       "ipa": "нинГУН, нинГУна"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "вместе",
+       "ipa": "ХУНтос"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "часто",
+       "ipa": "а меНУдо"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "друг",
+       "ipa": "эл аМИго"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "друзья",
+       "ipa": "лос аМИгос"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "шкаф",
+       "ipa": "эл арМАрьо"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "стул",
+       "ipa": "ла СИя"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "стулья",
+       "ipa": "лас СИяс"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "настольная лампа",
+       "ipa": "ла ЛАМпара де МЕса"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "книжная полка",
+       "ipa": "эл эсТАНте ПАра ЛИброс"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "географическая карта",
+       "ipa": "эл МАпа"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "ластик",
+       "ipa": "ла ГОма де боРРАР"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "счастливый",
+       "ipa": "феЛИΘ"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "потому что, так как",
+       "ipa": "ПОРке"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "сестра",
+       "ipa": "ла эрМАна"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "сёстры",
+       "ipa": "лас эрМАнас"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буква h не произносится и в начале слова: *hermano* (эрМАно), *habitación* (абитаΘЬОН)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буква z в конце слова в Испании произносится как θ: *feliz* (феЛИΘ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Дифтонги ue и ie произносятся в один слог: *tienes* (ТЬЕнес). В слове *juntos* (ХУНтос) j звучит как х."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "*tener* — принадлежность",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "С помощью *tener* («иметь») в испанском языке выражают принадлежность. По-русски обычно говорят: у меня есть, у тебя есть, у него есть и т. д."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "у меня есть"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "у тебя есть"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "у него / у неё есть"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "у нас есть"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "у вас есть"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "у них есть"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Русское «у меня есть» и испанское подлежащее",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "В русском языке тот, кому что-то принадлежит, стоит с предлогом «у» (у меня, у отца), а предмет — в именительном падеже. По-испански тот, кому что-то принадлежит, — подлежащее, а предмет — дополнение."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "У меня есть стол."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "У отца есть книга."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "У них есть карандаш."
+      },
+      {
+       "id": "g2.5",
+       "lv": "Так же и в английском языке: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — приказ",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "наберись терпения!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "наберитесь терпения! (друзьям)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Сеньора Гарсиа, наберитесь терпения!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Отрицание с *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "В испанском языке, как и в русском, бывает двойное отрицание: *no* перед глаголом и *ningún* или *ninguna* перед существительным."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "У меня нет ни одного брата."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "У меня нет ни одной сестры."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Часто *ningún* не говорят: *No tengo hermanos.* — У меня нет братьев. Несколько отрицаемых слов соединяют с помощью *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "Порядок слов с *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* значит «потому что». После него порядок слов не меняется."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Я счастлив, потому что у меня есть братья."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Мы счастливы, потому что у нас есть сёстры."
+      }
+     ]
+    },
+    {
+     "title": "Сложные существительные",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Вместо немецких сложных существительных в испанском обычно говорят: существительное + *de* (или *para*) + существительное. Род определяет первое существительное."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "настольная лампа"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "ластик"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "книжная полка"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-испански. Ответ потом виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Что у тебя есть?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "У меня есть книги.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Какие книги?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Книги толстые.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Сеньора Гарсиа, у Вас есть тетради?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "У меня нет ни одной тетради.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "У Педро нет ни одного карандаша и ни одного ластика.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Какая комната?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Комната большая, светлая и тёплая.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "У тебя есть письменный стол?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Да, у меня есть письменный стол и настольная лампа.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Что есть у учителя?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "У учителя много книг и книжная полка.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Кто счастлив?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ребёнок счастлив, потому что у него есть отец и мать.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Что делает Ана?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Она пишет.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Педро тоже пишет?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Нет, Педро не пишет, он рисует.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Они стоят?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Нет, они садятся и учатся.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

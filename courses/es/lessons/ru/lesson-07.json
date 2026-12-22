@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Урок 7",
+ "subtitle": "Повелительное наклонение, форма обращения и множественное число",
+ "intro": "Седьмой урок: повелительное наклонение, форма обращения и множественное число.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалоги / предложения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Луис, спой песню! Что ты делаешь? Я пою песню."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Луис и Элена, спойте песню! Что вы делаете? Мы поём песню."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Сеньора Гарсиа, спойте, пожалуйста, песню! Что Вы делаете? Я пою песню."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Луис, считай тарелки! Что делает Луис? Он считает тарелки."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Луис и Элена, считайте тарелки! Что делают Луис и Элена? Они считают тарелки."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Сеньора Гарсиа, считайте, пожалуйста, тарелки!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Луис, открой окно! Что делает Луис? Он открывает окно."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Луис и Элена, откройте окна! Что делают Луис и Элена? Они открывают окна."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Сеньора Гарсиа, откройте, пожалуйста, все окна!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Сеньора Гарсиа открывает все окна."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Это зеркало. Это зеркала."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Это тряпка. Это тряпки."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Это лопата. Это лопаты."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Это метла. Это мётлы."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Это лопатка. Это лопатки."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Это миска. Это миски."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Это комната. Это комнаты."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Это берег. Это берега."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "петь",
+       "ipa": "канТАР"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "пой!",
+       "ipa": "КАНта"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "пойте! (друзьям)",
+       "ipa": "канТАД"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "пойте! (вежливо)",
+       "ipa": "КАНте усТЕД"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "песня",
+       "ipa": "ла канΘЬОН"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Вы",
+       "ipa": "усТЕД"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "считать",
+       "ipa": "конТАР"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "госпожа, сеньора",
+       "ipa": "ла сеНЬОра"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "открывать",
+       "ipa": "аБРИР"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "окно",
+       "ipa": "ла бенТАна"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "все",
+       "ipa": "ТОдос, ТОдас"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "зеркало",
+       "ipa": "эл эсПЕхо"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "тряпка",
+       "ipa": "эл ТРАпо"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "лопата",
+       "ipa": "ла ПАла де каБАР"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "метла",
+       "ipa": "ла эсКОба"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "лопатка",
+       "ipa": "ла ПАла"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "миска",
+       "ipa": "эл КУЭНко"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "комната",
+       "ipa": "ла абитаΘЬОН"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "берег",
+       "ipa": "ла оРИя"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "пожалуйста",
+       "ipa": "пор фаБОР"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буква c перед a, o и u и перед согласной произносится как к: *canta* (КАНта), *escoba* (эсКОба), *cuenco* (КУЭНко)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буква c перед e и i в Испании произносится как θ: *canción* (канΘЬОН), *habitación* (абитаΘЬОН)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буква d в конце слова произносится очень слабо: *usted* (усТЕД), *cantad* (канТАД)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "1. Приказ: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Повелительная форма для одного человека (*tú*) обычно такая же, как форма глагола с *él* в настоящем времени."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "пой!, считай!, открой!, отвечай!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "У некоторых глаголов повелительная форма короткая, и её нужно выучить."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "приходи! (venir), иди! (ir), делай! (hacer), выходи! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Приказ: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Приказ нескольким друзьям: вместо -r начальной формы пишут -d. Местоимение не говорят."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "пойте!, считайте!, откройте!, отвечайте!, приходите!, идите!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Форма обращения *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "При вежливом обращении у глаголов на -ar окончание -e, у глаголов на -er и -ir — -a. *usted* можно поставить после глагола."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "пойте!, считайте!, откройте!, отвечайте!, приходите!, идите! (вежливо)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "При вежливом обращении к нескольким людям добавляют -n: *¡canten!, ¡abran!*. С *usted* и *ustedes* глагол имеет ту же форму, что и с *él* и *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "В ударном слоге вместо o стоит ue, как и у *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "я считаю"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "ты считаешь"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "он / она считает"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "мы считаем"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "вы считаете"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "они считают"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "Назови повелительные формы: ты, вы (друзьям), Вы (вежливо).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "спрашивать — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "отвечать — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "хвалить — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "любить — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "считать — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "показывать — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "рисовать — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "решать примеры — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "работать — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "приходить — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "идти — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "стоять — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "открывать — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "петь — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "делать — ты / вы (друзьям) / Вы (вежливо)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "брать — ты / вы (друзьям) / Вы (вежливо)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

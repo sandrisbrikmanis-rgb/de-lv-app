@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Урок 15",
+ "subtitle": "deber, poder, comer, фрукты",
+ "intro": "Пятнадцатый урок: deber (быть должным, обязанность), poder (можно), comer (есть) и названия фруктов.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Чтение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Я не должен брать нож, потому что мне нельзя чистить яблоко."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Ты не должен брать нож, потому что тебе нельзя чистить яблоко."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Он не должен брать нож, потому что ему нельзя чистить яблоко."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Она не должна брать нож, потому что ей нельзя чистить яблоко."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Ребёнок не должен брать нож, потому что ему нельзя чистить яблоко."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "Мы не должны брать нож, потому что нам нельзя чистить яблоко."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Вы не должны брать нож, потому что вам нельзя чистить яблоко."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Они не должны брать нож, потому что им нельзя чистить яблоко."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Федерико, ты видишь там яблоки?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Можно мне взять нож?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Да, возьми нож!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Что делает мальчик?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Он берёт нож."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Луису можно почистить яблоко?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Да, ему можно почистить яблоко."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Кармен и Роберто тоже можно почистить яблоко и разрезать его пополам?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Да, им можно почистить яблоко и разрезать его пополам."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Что любят есть дети?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Дети любят есть яблоки, груши, сливы и вишни."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Ешь яблоко!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Что делает Лусия?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Она ест яблоко."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Сеньора Гарсиа, съешьте и Вы яблоко!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Мама, нам можно есть эти груши?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Нет, дети, вы не должны есть эти груши; они не спелые, они зелёные."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Слова",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "быть должным, быть обязанным",
+       "ipa": "деБЕР"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "мне нужно, я должен"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "тебе нужно, ты должен"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "ему нужно, он должен"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "ей нужно, она должна"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "нам нужно, мы должны"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "вам нужно, вы должны"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "они должны"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "можно, иметь разрешение (также: мочь)",
+       "ipa": "поДЕР"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "мне можно"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "тебе можно"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "ему можно"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "ей можно"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "нам можно"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "вам можно"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "им можно"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "не",
+       "ipa": "но"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "нож",
+       "ipa": "эл куЧИйо"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "яблоко",
+       "ipa": "ла манΘАна"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "яблоки",
+       "ipa": "лас манΘАнас"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "чистить (от кожуры)",
+       "ipa": "пеЛАР"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "разрезать пополам",
+       "ipa": "парТИР пор ла миТАД"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "груша",
+       "ipa": "ла ПЕра"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "груши",
+       "ipa": "лас ПЕрас"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "слива",
+       "ipa": "ла θиРУЭла"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "сливы",
+       "ipa": "лас θиРУЭлас"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "вишня",
+       "ipa": "ла θеРЕθа"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "вишни",
+       "ipa": "лас θеРЕθас"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "я люблю есть",
+       "ipa": "ме ГУСта коМЕР"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "спелый, спелая",
+       "ipa": "маДУро, маДУра"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "неспелый (также: зелёный)",
+       "ipa": "БЕРде"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "брать",
+       "ipa": "коХЕР"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "я беру",
+       "ipa": "йо КОхо"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "ты берёшь",
+       "ipa": "ту КОхес"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "он берёт",
+       "ipa": "эл КОхе"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "есть",
+       "ipa": "коМЕР"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "я ем"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "ты ешь"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "он ест"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "мы едим"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "вы едите"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "они едят"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Грамматика",
+   "groups": [
+    {
+     "title": "*deber* — быть должным (обязанность)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + начальная форма глагола значит «быть должным» в смысле обязанности: это нужно делать, потому что так положено или так велит кто-то другой."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Сравнение",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "нужно (по необходимости)"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "быть должным (по обязанности)"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Мне нужно учиться, потому что это необходимо."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Я должен учиться, потому что это моя обязанность."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Формы *deber*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* — обычный глагол на -er, как и *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "я должен"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "ты должен"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "он должен / она должна"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "мы должны"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "вы должны"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "они должны"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — можно",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* уже известен из урока 10 как «мочь». По-испански то же слово значит и «можно, разрешено»: *¿Puedo comer?* — Можно мне есть? В ударном слоге вместо o стоит ue, но в формах *nosotros* и *vosotros* остаётся o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "мне можно"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "тебе можно"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "ему / ей можно"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "нам можно"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "вам можно"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "им можно"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — есть",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* спрягается так."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "я ем"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "ты ешь"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "он / она ест"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "мы едим"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "вы едите"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "они едят"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Любить что-то делать",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Чтобы сказать «я люблю» что-то делать, по-испански говорят *me gusta* + начальная форма глагола (как в уроке 14)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Я люблю есть вишни."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Дети любят есть груши."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "«Разрезать пополам» по-испански — *partir por la mitad*. Если слово «яблоко» не повторяют, к начальной форме добавляют *la* (её; по-русски — его): *partirla* — разрезать его."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Я разрезаю яблоко пополам."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Мне можно разрезать его пополам."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Спелый — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Спелый или неспелый — это состояние, которое меняется, поэтому употребляют *estar* (как в уроке 10)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Груша спелая."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Груши неспелые."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквы ch звучат как русское ч: *cuchillo* (куЧИйо)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквы ll произносятся как й: *cuchillo* (куЧИйо)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буква c перед e и i и буква z в Испании произносятся как θ: *cereza* (θеРЕθа), *ciruela* (θиРУЭла), *manzana* (манΘАна)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буква v произносится как б: *verde* (БЕРде)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Буква g перед e и i звучит как х: *coges* (КОхес)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Переведи",
+   "intro": "Скажи по-испански. Ответ потом виден на карточке.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кто здоров, кому можно работать?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Педро здоров, ему можно работать.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Дедушке можно работать?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Нет, дедушке нельзя работать, потому что он болен.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Мама, мне можно есть сливы?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Нет, ты не должен есть сливы, они неспелые.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ты ешь яблоко или грушу?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Я ем грушу.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Какова груша на вкус?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Груша очень вкусная.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кому нужно учиться?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ученику нужно учиться.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Он хочет продвигаться вперёд?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Да, он хочет продвигаться вперёд.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ребёнку можно брать нож?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ребёнок не должен брать нож, потому что нож острый.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
