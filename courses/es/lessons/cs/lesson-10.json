@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Lekce 10",
+ "subtitle": "ser a estar, poder, zdraví, věk a povolání",
+ "intro": "Desátá lekce: ser a estar, poder, tvary rozkazovacího způsobu, zdraví, věk a povolání.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogy / věty",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Já jsem zdravý."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Ty jsi zdravý."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "On je zdravý."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Ona je zdravá."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Dítě je zdravé."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "My jsme zdraví."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Vy jste zdraví."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Oni jsou zdraví."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Já mohu pracovat."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Ty můžeš pracovat."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "On může pracovat."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Ona může pracovat."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Dítě může pracovat."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "My můžeme pracovat."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Vy můžete pracovat."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Oni mohou pracovat."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Óscare, buď zdravý!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Óscare a Pedro, buďte zdraví!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Paní García, buďte zdravá!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Jsem chlapec."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Jsi dívka."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "On je žák."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Ona je žákyně."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Co je učitel? Učitel je muž."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Kdo je muž? Učitel je muž."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Co je učitelka? Učitelka je žena."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Kdo je žena? Učitelka je žena."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Kdo je zdravý? Já jsem zdravý. My jsme zdraví."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Je dědeček zdravý? Ne, dědeček je nemocný. Nemůže pracovat."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "Babička je zdravá. Může pracovat."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luisi a Pedro, jste zdraví? Ano, jsme zdraví. Můžeme se pilně učit."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Všechny děti jsou zdravé. Mohou se pilně učit."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adriáne, kolik je ti let? Je mi deset let."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Kolik let je Aně? Aně je osm let."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Slova",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "zdravý",
+       "ipa": "SAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "jsem zdravý",
+       "ipa": "esTOJ SAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "ty jsi",
+       "ipa": "esTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "my jsme",
+       "ipa": "esTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "vy jste",
+       "ipa": "esTAJS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "moci",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "já mohu",
+       "ipa": "PUEdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "ty můžeš",
+       "ipa": "PUEdes"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "on může",
+       "ipa": "PUEde"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "my můžeme",
+       "ipa": "poDEmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "vy můžete",
+       "ipa": "poDEJS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "oni mohou",
+       "ipa": "PUEden"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "buď zdravý!",
+       "ipa": "ke esTES SAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "buďte zdraví!",
+       "ipa": "ke esTEJS SAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "buďte zdravý! (zdvořile)",
+       "ipa": "ke esTE SAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "chlapec; dítě",
+       "ipa": "el NYňo"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "muž",
+       "ipa": "el OMbre"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "žena, manželka",
+       "ipa": "la muCHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "dědeček",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "babička",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "nemocný",
+       "ipa": "enFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "pilný",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "pilně",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "učit se",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "starý",
+       "ipa": "BJEcho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "rok",
+       "ipa": "el Aňo"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "roky",
+       "ipa": "los Aňos"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "kolik je ti let?",
+       "ipa": "KUANtos Aňos TJEnes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Španělské o zní vždy čistě a krátce, jako české o ve slovech „fond“ a „foto“: *poder* (poDER), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Na rozdíl od češtiny nemá španělština dlouhé samohlásky: všechny jsou krátké, i v přízvučné slabice: *sano* (SAno), *año* (Aňo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e se vždy vyslovuje středně — ani příliš zavřeně, ani příliš otevřeně: *enfermo* (enFERmo), *mujer* (muCHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Dvojhláska ue se vyslovuje v jedné slabice: *puedo* (PUEdo), *abuelo* (aBUElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*ser* a *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Českému „být“ odpovídají ve španělštině dvě slovesa. *ser* — kdo nebo jaký někdo je (člověk, povolání, trvalá vlastnost): *Soy un niño. Es alumno.* *estar* — jak se cítí nebo kde je: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — přítomný čas",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "já jsem"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "ty jsi"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "on / ona je"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "my jsme"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "vy jste"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "oni / ony jsou"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — přítomný čas",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "já jsem"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "ty jsi"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "on / ona je"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "my jsme"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "vy jste"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "oni / ony jsou"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — rozkaz",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "buď!, buďte! (přátelům), buďte! (zdvořile)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Přání „buď zdravý!“ se španělsky říká s *que*: *¡Que estés sano!* Tento tvar se zatím nauč jako frázi."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — moci",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* se časuje nepravidelně: v přízvučné slabice je místo o dvojhláska ue."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "já mohu"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "ty můžeš"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "on / ona může"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "my můžeme"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "vy můžete"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "oni / ony mohou"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Věk",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Věk se španělsky vyjadřuje slovesem *tener* — „mít“: *Tengo diez años.* — Je mi deset let. *tener* se úplně naučíš v 11. lekci."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni to španělsky. Na kartičce pak uvidíš odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Jsi zdravý?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ano, jsem zdravý.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Je Pablo zdravý?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ne, Pablo není zdravý, je nemocný.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Může pracovat?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ne, nemůže pracovat.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Je dědeček starý?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ano, je velmi starý.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Dědeček a babička jsou velmi staří.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kolik let je Adriánovi?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adriánovi je devět let.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kdo jsi?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jsem muž.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Je učitel?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ne, je dělník.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Co je učitel?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Učitel je muž.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Co je učitelka?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Učitelka je žena.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kdo může pracovat?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Všichni můžeme pracovat.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

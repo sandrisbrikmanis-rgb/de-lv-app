@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Lekce 16",
+ "subtitle": "komu? — a, le / les, dar, acercarse",
+ "intro": "Šestnáctá lekce: komu? (a, al, le, les), dar, acercarse a cvičení.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čtení",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Komu daruje otec knihu?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Otec daruje synovi knihu."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Otec daruje synům knihy."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Ke komu se přibližuje matka?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Matka se přibližuje k dceři."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Matka se přibližuje k dcerám."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Komu dává farmářka chléb a mléko?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Farmářka dává dítěti chléb a mléko."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Farmářka dává dětem chléb a mléko."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Koho poslouchají děti?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Poslouchají rodiče."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Koho poslouchá pes?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Pes poslouchá farmáře."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Komu patří pole, louky a lesy?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Pole, louky a lesy patří rolníkům a rolnicím."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Koho následuje pes?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Pes následuje myslivce."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Pes je myslivci věrný."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "komu?",
+       "ipa": "a KJEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "darovat",
+       "ipa": "regaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "synovi",
+       "ipa": "al Icho"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "synům",
+       "ipa": "a los Ichos"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "přibližovat se",
+       "ipa": "atherKARse"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "já se přibližuji",
+       "ipa": "jo me aTHERko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "ty se přibližuješ",
+       "ipa": "tu te aTHERkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "dávat",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "já dávám",
+       "ipa": "jo doj"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "ty dáváš",
+       "ipa": "tu das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "on dává",
+       "ipa": "el da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "farmářka",
+       "ipa": "la granCHEra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "chléb",
+       "ipa": "el pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "mléko",
+       "ipa": "la LEče"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "poslouchat (být poslušný)",
+       "ipa": "obedeTHER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "farmář",
+       "ipa": "el granCHEro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "patřit",
+       "ipa": "perteneTHER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "pole",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "pole (množné číslo)",
+       "ipa": "los KAMpos"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "louka",
+       "ipa": "el PRAdo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "louky",
+       "ipa": "los PRAdos"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "les",
+       "ipa": "el BOSke"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "lesy",
+       "ipa": "los BOSkes"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "rolník",
+       "ipa": "el kampeSIno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "rolnice",
+       "ipa": "la kampeSIna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "následovat",
+       "ipa": "seGIR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "myslivec",
+       "ipa": "el kathaDOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "věrný",
+       "ipa": "fjel"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "mu, jí",
+       "ipa": "le"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "jim",
+       "ipa": "les"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "rodiče (také: otcové)",
+       "ipa": "los PAdres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Komu? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Ve španělštině se podstatné jméno nemění. České „komu?“ (třetí pád) se vyjadřuje předložkou *a*: *¿a quién?* — komu?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Komu dává farmářka chléb?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Farmářka dává dítěti chléb."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Jednotné číslo",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* splývají v jedno slovo *al*. *a la* zůstávají dvě slova."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "syn → synovi"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "dcera → dceři"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "dítě → dítěti"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "syn → jednomu synovi"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "matka → jedné matce"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Množné číslo",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "V množném čísle *a* se členem nesplývá."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "synové → synům"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "dcery → dcerám"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "děti → dětem"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* a *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Když někomu něco dáváme, darujeme nebo říkáme, přidává se ve španělštině před sloveso obvykle ještě *le* (mu, jí) nebo *les* (jim) — i když je tatáž osoba uvedena na konci věty."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Otec daruje synovi knihu."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Otec daruje synům knihy."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Koho? a komu? u osob",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "U osob se ve španělštině „koho?“ i „komu?“ vyjadřuje pomocí *a* (5. a 8. lekce). Proto *llamar al hijo* — volat syna, ale *acercarse al hijo* — přibližovat se k synovi."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Otec volá syna."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Otec se přibližuje k synovi."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — dávat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*dar* má v tvaru „já“ *doy*, ostatní tvary jsou pravidelné."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "já dávám"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "ty dáváš"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "on / ona dává"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "my dáváme"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "vy dáváte"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "oni / ony dávají"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — přibližovat se",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Zvratné sloveso (jako *sentarse*, 5. lekce); po něm následuje *a*: *acercarse a* — přibližovat se k někomu."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "já se přibližuji"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "ty se přibližuješ"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "on / ona se přibližuje"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "my se přibližujeme"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "vy se přibližujete"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "oni / ony se přibližují"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Tvary k zapamatování",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "následovat (e → i, jako *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "poslouchat (být poslušný)"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "patřit"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Bez členu",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Slova, která se často používají bez členu: *pan* (chléb), *leche* (mléko)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Farmářka dává chléb a mléko."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmena gu se před e a i vyslovují jako g, u se nevyslovuje: *seguir* (seGIR), *sigue* (SIge)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno c před e a i a písmeno z se ve Španělsku vyslovují jako th: *obedecer* (obedeTHER), *cazador* (kathaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmeno j se vyslovuje jako ch: *granjero* (granCHEro), *hijo* (Icho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmeno h se nevyslovuje: *hijo* (Icho)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie zní jako je: *fiel* (fjel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičení",
+   "intro": "U osob se „koho?“ i „komu?“ španělsky vyjadřuje pomocí *a*: *al* (a + el) nebo *a la*.",
+   "groups": [
+    {
+     "title": "Doplň *al* nebo *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Převeď do množného čísla",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "jednotné číslo → množné číslo"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "jednotné číslo → množné číslo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni to španělsky. Na kartičce pak uvidíš odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Koho volá otec?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Volá syna a dceru.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Komu patří tento les?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tento les patří rolníkovi.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Koho poslouchá pes?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pes poslouchá farmáře a farmářky.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kolik psů má myslivec?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Myslivec má pět psů.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jaký je pes?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pes je věrný.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jací jsou psi?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Psi jsou věrní.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kdo se přibližuje k žákům a žákyním?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Učitel se přibližuje k žákům a žákyním.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

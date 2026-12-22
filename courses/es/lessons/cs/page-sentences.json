@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Stavba věty",
+ "subtitle": "¿ ? ¡ !, otázka, no",
+ "intro": "Španělskou otázku poznáme podle otazníků a intonace. Sloveso stojí často vpředu, ale slovosled může zůstat i stejný jako v oznamovací větě.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Znaménka ¿ ? a ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "Ve španělštině se otazník a vykřičník píše i na začátku věty — obráceně: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Přicházíš?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Zpívej!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Otázka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "V otázce může slovosled zůstat stejný, nebo se sloveso postaví dopředu. Pomocné slovo není potřeba, stejně jako v češtině."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Ty přicházíš."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Přicházíš?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Přicházíš?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "On zpívá."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Zpívá on?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Stojíš? Ano, stojím."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Jdete vy? Ano, jdeme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Zájmeno se často vynechává",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Už koncovka slovesa ukazuje, kdo to dělá, a proto se *yo*, *tú*, *él* … často vynechávají. Používají se, když je třeba něco zdůraznit nebo říct jasněji."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Zpívám."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Přicházíš?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "On zpívá, ale ona pracuje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Otázky s tázacím slovem",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Začíná-li otázka tázacím slovem (*¿qué?*, *¿quién?* …), stojí sloveso hned za ním. Tázací slovo má vždy přízvukové znaménko."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Co děláš?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Co dělá on?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Co dělá ona?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Co dělají oni?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Kdo zpívá?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Zápor s *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* stojí před slovesem (německé *nicht* stojí za ním)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Nehraji si."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo se neptá."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "On nepřichází."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Nezpívají."
+      },
+      {
+       "id": "n.5",
+       "lv": "V odpovědi je „ne“ i zápor u slovesa španělsky *no*, a proto se *no* často objeví dvakrát: *¿Juegas? No, no juego.* — Hraješ si? Ne, nehraji si."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Věty z 2. lekce",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Hraješ si? Ne, nehraji si, pracuji."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo se neptá, pracuje."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Pracuješ? Ne, nepracuji, zpívám."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Co dělá Pablo? Hraje si."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Co dělá María? Zpívá."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo si hraje, ale María zpívá."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Zpíváte? Ne, nezpíváme, pracujeme."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Co dělají Pablo a María? Ptají se. Neodpovídají."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kdo pracuje? My pracujeme. Počítáme a kreslíme."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Přicházejí, ptají se, odpovídají, pracují, hrají si, zpívají a jdou."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

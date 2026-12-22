@@ -1,0 +1,752 @@
+{
+ "id": "lesson17",
+ "title": "Lekce 17",
+ "subtitle": "con, ¿con qué? / ¿con quién?, volver a",
+ "intro": "Sedmnáctá lekce: con (s), ¿con qué? / ¿con quién?, conmigo / contigo a volver a (znovu).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čtení",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El niño tiene una pala.",
+       "lv": "Chlapec má rýč."
+      },
+      {
+       "id": "d.2",
+       "es": "Quiere cavar un hoyo.",
+       "lv": "Chce vykopat jámu."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Con qué cava el hoyo?",
+       "lv": "Čím kope jámu?"
+      },
+      {
+       "id": "d.4",
+       "es": "Cava el hoyo con la pala.",
+       "lv": "Kope jámu rýčem."
+      },
+      {
+       "id": "d.5",
+       "es": "La niña tiene una pelota.",
+       "lv": "Dívka má míč."
+      },
+      {
+       "id": "d.6",
+       "es": "La niña juega con la pelota.",
+       "lv": "Dívka si hraje s míčem."
+      },
+      {
+       "id": "d.7",
+       "es": "Lanza la pelota.",
+       "lv": "Hází míč."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Con qué vuelve a atrapar la pelota la niña?",
+       "lv": "Čím dívka znovu chytá míč?"
+      },
+      {
+       "id": "d.9",
+       "es": "La niña vuelve a atrapar la pelota con las manos.",
+       "lv": "Dívka znovu chytá míč rukama."
+      },
+      {
+       "id": "d.10",
+       "es": "El conserje tiene una escoba.",
+       "lv": "Školník má koště."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Con qué barre el suelo?",
+       "lv": "Čím zametá podlahu?"
+      },
+      {
+       "id": "d.12",
+       "es": "Barre el suelo con la escoba.",
+       "lv": "Zametá podlahu koštětem."
+      },
+      {
+       "id": "d.13",
+       "es": "La conserje tiene un trapo.",
+       "lv": "Školnice má hadr."
+      },
+      {
+       "id": "d.14",
+       "es": "Quita el polvo con el trapo.",
+       "lv": "Utírá prach hadrem."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Quién ayuda a la conserje?",
+       "lv": "Kdo pomáhá školnici?"
+      },
+      {
+       "id": "d.16",
+       "es": "La hermana ayuda a la conserje.",
+       "lv": "Sestra pomáhá školnici."
+      },
+      {
+       "id": "d.17",
+       "es": "La conserje le da las gracias a la hermana.",
+       "lv": "Školnice děkuje sestře."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "S kým mluví bratr?"
+      },
+      {
+       "id": "d.19",
+       "es": "Habla con el amigo, con la amiga, con la niña.",
+       "lv": "Mluví s přítelem, s přítelkyní, s dívkou."
+      },
+      {
+       "id": "d.20",
+       "es": "Habla con los amigos, con las amigas, con las niñas.",
+       "lv": "Mluví s přáteli, s přítelkyněmi, s dívkami."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la pala",
+       "lv": "rýč",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.2",
+       "es": "el hoyo",
+       "lv": "jáma",
+       "ipa": "el Ojo"
+      },
+      {
+       "id": "v.3",
+       "es": "cavar",
+       "lv": "kopat",
+       "ipa": "kaBAR"
+      },
+      {
+       "id": "v.4",
+       "es": "¿con qué?",
+       "lv": "čím? (o věcech)",
+       "ipa": "kon KE"
+      },
+      {
+       "id": "v.5",
+       "es": "la pelota",
+       "lv": "míč",
+       "ipa": "la peLOta"
+      },
+      {
+       "id": "v.6",
+       "es": "lanzar",
+       "lv": "házet",
+       "ipa": "lanTHAR"
+      },
+      {
+       "id": "v.7",
+       "es": "atrapar",
+       "lv": "chytat, chytit",
+       "ipa": "atraPAR"
+      },
+      {
+       "id": "v.8",
+       "es": "volver a atrapar",
+       "lv": "znovu chytit",
+       "ipa": "bolBER a atraPAR"
+      },
+      {
+       "id": "v.9",
+       "es": "otra vez",
+       "lv": "zase, znovu",
+       "ipa": "Otra beth"
+      },
+      {
+       "id": "v.10",
+       "es": "el conserje",
+       "lv": "školník",
+       "ipa": "el konSERche"
+      },
+      {
+       "id": "v.11",
+       "es": "la conserje",
+       "lv": "školnice",
+       "ipa": "la konSERche"
+      },
+      {
+       "id": "v.12",
+       "es": "la escoba",
+       "lv": "koště",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.13",
+       "es": "barrer",
+       "lv": "zametat koštětem",
+       "ipa": "baRRER"
+      },
+      {
+       "id": "v.14",
+       "es": "el suelo",
+       "lv": "podlaha",
+       "ipa": "el SUElo"
+      },
+      {
+       "id": "v.15",
+       "es": "el trapo",
+       "lv": "hadr",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.16",
+       "es": "limpiar",
+       "lv": "čistit, utírat",
+       "ipa": "limPJAR"
+      },
+      {
+       "id": "v.17",
+       "es": "quitar el polvo",
+       "lv": "utírat prach",
+       "ipa": "kiTAR el POLbo"
+      },
+      {
+       "id": "v.18",
+       "es": "ayudar",
+       "lv": "pomáhat",
+       "ipa": "ajuDAR"
+      },
+      {
+       "id": "v.19",
+       "es": "dar las gracias",
+       "lv": "děkovat",
+       "ipa": "dar las GRAthjas"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "přítel",
+       "ipa": "el aMIgo"
+      },
+      {
+       "id": "v.21",
+       "es": "la amiga",
+       "lv": "přítelkyně",
+       "ipa": "la aMIga"
+      },
+      {
+       "id": "v.22",
+       "es": "las amigas",
+       "lv": "přítelkyně (množné číslo)",
+       "ipa": "las aMIgas"
+      },
+      {
+       "id": "v.23",
+       "es": "con",
+       "lv": "s, se",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.24",
+       "es": "¿con quién?",
+       "lv": "s kým? (o lidech)",
+       "ipa": "kon KJEN"
+      },
+      {
+       "id": "v.25",
+       "es": "el polvo",
+       "lv": "prach",
+       "ipa": "el POLbo"
+      },
+      {
+       "id": "v.26",
+       "es": "el hermano",
+       "lv": "bratr",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.27",
+       "es": "la hermana",
+       "lv": "sestra",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.28",
+       "es": "conmigo, contigo",
+       "lv": "se mnou, s tebou",
+       "ipa": "konMIgo, konTYgo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*con* — s",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Předložka *con* znamená „s“; u nástrojů se ale česky říká jen sedmý pád (rýčem). Podstatné jméno se po ní nemění: *con el amigo* — s přítelem, *con los amigos* — s přáteli."
+      }
+     ],
+     "id": "g-con"
+    },
+    {
+     "title": "*¿con quién?* / *¿con qué?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Otázky „s kým?“ a „čím?“ se ve španělštině tvoří se stejnou předložkou: *¿con quién?* — o lidech, *¿con qué?* — o věcech."
+      },
+      {
+       "id": "g2.2",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "S kým mluví bratr?"
+      },
+      {
+       "id": "g2.3",
+       "es": "¿Con qué cava el niño el hoyo?",
+       "lv": "Čím kope chlapec jámu?"
+      }
+     ],
+     "id": "g-conq"
+    },
+    {
+     "title": "*con* + podstatné jméno",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "con la pala",
+       "lv": "rýčem"
+      },
+      {
+       "id": "g3.2",
+       "es": "con la pelota",
+       "lv": "s míčem"
+      },
+      {
+       "id": "g3.3",
+       "es": "con la escoba",
+       "lv": "koštětem"
+      },
+      {
+       "id": "g3.4",
+       "es": "con el trapo",
+       "lv": "hadrem"
+      },
+      {
+       "id": "g3.5",
+       "es": "con la amiga",
+       "lv": "s přítelkyní"
+      },
+      {
+       "id": "g3.6",
+       "es": "con la hermana",
+       "lv": "se sestrou"
+      },
+      {
+       "id": "g3.7",
+       "es": "con las manos",
+       "lv": "rukama"
+      },
+      {
+       "id": "g3.8",
+       "es": "con los amigos",
+       "lv": "s přáteli"
+      },
+      {
+       "id": "g3.9",
+       "es": "con las amigas",
+       "lv": "s přítelkyněmi"
+      },
+      {
+       "id": "g3.10",
+       "es": "con las niñas",
+       "lv": "s dívkami"
+      }
+     ],
+     "id": "g-conl"
+    },
+    {
+     "title": "*conmigo*, *contigo*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*con* + *yo* je *conmigo* (se mnou), *con* + *tú* je *contigo* (s tebou). Ostatní tvary jsou pravidelné: *con él*, *con ella*, *con nosotros*, *con ellos*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿Juegas conmigo?",
+       "lv": "Hraješ si se mnou?"
+      },
+      {
+       "id": "g4.3",
+       "es": "Sí, juego contigo.",
+       "lv": "Ano, hraji si s tebou."
+      }
+     ],
+     "id": "g-conmigo"
+    },
+    {
+     "title": "*volver a* — znovu",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*volver a* + infinitiv znamená „znovu něco dělat“. V přízvučné slabice je místo o dvojhláska ue (jako u *poder*)."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo vuelvo a atrapar",
+       "lv": "já znovu chytám"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú vuelves a atrapar",
+       "lv": "ty znovu chytáš"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella vuelve a atrapar",
+       "lv": "on / ona znovu chytá"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros volvemos a atrapar",
+       "lv": "my znovu chytáme"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros volvéis a atrapar",
+       "lv": "vy znovu chytáte"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas vuelven a atrapar",
+       "lv": "oni / ony znovu chytají"
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "Pravidelná slovesa",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*cavar*, *lanzar*, *atrapar*, *ayudar*, *limpiar* a *quitar* se časují stejně jako *cantar* (1. lekce); *barrer* stejně jako *comer*."
+      },
+      {
+       "id": "g6.2",
+       "es": "yo lanzo, tú lanzas, él lanza",
+       "lv": "já házím, ty házíš, on hází"
+      },
+      {
+       "id": "g6.3",
+       "es": "yo barro, tú barres, él barre",
+       "lv": "já zametám, ty zametáš, on zametá"
+      }
+     ],
+     "id": "g-parastie"
+    },
+    {
+     "title": "*barrer* / *limpiar*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*barrer* i *limpiar* souvisejí s úklidem, ale používají se různě: zametat, nebo utírat."
+      },
+      {
+       "id": "g7.2",
+       "es": "barrer",
+       "lv": "zametat koštětem"
+      },
+      {
+       "id": "g7.3",
+       "es": "Barremos con la escoba.",
+       "lv": "Zametáme koštětem."
+      },
+      {
+       "id": "g7.4",
+       "es": "limpiar, quitar el polvo",
+       "lv": "utírat hadrem, utírat prach"
+      },
+      {
+       "id": "g7.5",
+       "es": "Quitamos el polvo.",
+       "lv": "Utíráme prach."
+      },
+      {
+       "id": "g7.6",
+       "es": "Limpiamos la pizarra.",
+       "lv": "Utíráme tabuli."
+      }
+     ],
+     "id": "g-barrer"
+    },
+    {
+     "title": "Děkovat a pomáhat",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Po *ayudar* a *dar las gracias* stojí před osobou *a*: *ayudar a la conserje* — pomáhat školnici, *dar las gracias a la hermana* — děkovat sestře."
+      }
+     ],
+     "id": "g-ayudar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno v se vyslovuje jako b: *cavar* (kaBAR), *volver* (bolBER)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmena rr se vyslovují s několika kmity jazyka: *barrer* (baRRER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmeno j se vyslovuje jako ch: *conserje* (konSERche)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmeno z se ve Španělsku vyslovuje jako th: *lanzar* (lanTHAR), *vez* (beth)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Písmena qu se vyslovují jako k: *quitar* (kiTAR), *¿con qué?* (kon KE)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičení",
+   "intro": "Odpověz v jednotném čísle, potom v množném čísle.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿A quién ve el granjero? (el cazador, el molinero, el carpintero) → El granjero ve al cazador, al molinero, al carpintero. → El granjero ve a los cazadores, a los molineros, a los carpinteros.",
+       "lv": "otázka → jednotné číslo → množné číslo"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Qué ve el granjero? (la escoba, la pala, el jardín) → El granjero ve la escoba, la pala, el jardín. → El granjero ve las escobas, las palas, los jardines.",
+       "lv": "otázka → jednotné číslo → množné číslo"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Con quién habla el granjero? (el primo, la prima, la niña) → El granjero habla con el primo, con la prima, con la niña. → El granjero habla con los primos, con las primas, con las niñas.",
+       "lv": "otázka → jednotné číslo → množné číslo"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "lv": "otázka → jednotné číslo → množné číslo"
+      },
+      {
+       "id": "u.5",
+       "es": "¿A quién ayuda el granjero? (este carpintero, aquella mujer, la joven) → El granjero ayuda a este carpintero, a aquella mujer, a la joven. → El granjero ayuda a estos carpinteros, a aquellas mujeres, a las jóvenes.",
+       "lv": "otázka → jednotné číslo → množné číslo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni to španělsky. Na kartičce pak uvidíš odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Co je širší, dveře, nebo okno?",
+       "es": "¿Qué es más ancho, la puerta o la ventana?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Dveře jsou širší než okno.",
+       "es": "La puerta es más ancha que la ventana."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Co utírá dívka?",
+       "es": "¿Qué limpia la niña?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Dívka utírá tabuli.",
+       "es": "La niña limpia la pizarra."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Čím utírá dívka prach?",
+       "es": "¿Con qué quita la niña el polvo?",
+       "also": [
+        "¿Con qué quita el polvo la niña?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "S kým mluví dívka?",
+       "es": "¿Con quién habla la niña?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Mluví se zahradníkem.",
+       "es": "Habla con el jardinero."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mluví s přítelem?",
+       "es": "¿Habla con el amigo?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ne, mluví s přáteli.",
+       "es": "No, habla con los amigos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Komu pomáhá chlapec?",
+       "es": "¿A quién ayuda el niño?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Pomáhá zahradníkovi.",
+       "es": "Ayuda al jardinero."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Čím stříhá papír napůl?",
+       "es": "¿Con qué corta el papel por la mitad?",
+       "also": [
+        "¿Con qué corta el papel?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Stříhá papír napůl nůžkami.",
+       "es": "Corta el papel por la mitad con las tijeras.",
+       "also": [
+        "Corta el papel con las tijeras."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Čím kreslí bratr?",
+       "es": "¿Con qué dibuja el hermano?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kreslí tužkou a křídou.",
+       "es": "Dibuja con el lápiz y con la tiza."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Čím držíš rýč?",
+       "es": "¿Con qué sostienes la pala?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Držím rýč rukou.",
+       "es": "Sostengo la pala con la mano."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Čím pracujeme?",
+       "es": "¿Con qué trabajamos?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Pracujeme rukama.",
+       "es": "Trabajamos con las manos."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Čím vidíme?",
+       "es": "¿Con qué vemos?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vidíme očima.",
+       "es": "Vemos con los ojos."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Čím slyšíme?",
+       "es": "¿Con qué oímos?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Slyšíme ušima.",
+       "es": "Oímos con los oídos.",
+       "also": [
+        "Oímos con las orejas."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "S kým jde bratr?",
+       "es": "¿Con quién va el hermano?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Bratr jde s otcem, s matkou, s učitelem, se strýcem, s tetou, s bratrancem, se sestřenicí.",
+       "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

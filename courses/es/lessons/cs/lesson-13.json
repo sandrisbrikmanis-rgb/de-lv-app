@@ -1,0 +1,909 @@
+{
+ "id": "lesson13",
+ "title": "Lekce 13",
+ "subtitle": "El cuerpo — části těla, cvičení, cada a množné číslo",
+ "intro": "Třináctá lekce: tělo, části těla, cvičení, zvratná slovesa a množné číslo.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čtení",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "La persona tiene una cabeza, un cuello, un torso, dos brazos, dos manos, dos piernas y dos pies.",
+       "lv": "Člověk má hlavu, krk, trup, dvě paže, dvě ruce, dvě nohy a dvě chodidla."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cómo es la cabeza? La cabeza es redonda.",
+       "lv": "Jaká je hlava? Hlava je kulatá."
+      },
+      {
+       "id": "d.3",
+       "es": "El cuello es corto.",
+       "lv": "Krk je krátký."
+      },
+      {
+       "id": "d.4",
+       "es": "El torso es largo.",
+       "lv": "Trup je dlouhý."
+      },
+      {
+       "id": "d.5",
+       "es": "El brazo también es largo.",
+       "lv": "Paže je také dlouhá."
+      },
+      {
+       "id": "d.6",
+       "es": "La mano es pequeña.",
+       "lv": "Ruka je malá."
+      },
+      {
+       "id": "d.7",
+       "es": "La pierna es gruesa.",
+       "lv": "Noha je tlustá."
+      },
+      {
+       "id": "d.8",
+       "es": "El pie es fino.",
+       "lv": "Chodidlo je úzké."
+      },
+      {
+       "id": "d.9",
+       "es": "El pecho está delante, pero la espalda está detrás.",
+       "lv": "Hruď je vpředu, ale záda jsou vzadu."
+      },
+      {
+       "id": "d.10",
+       "es": "Cada mano tiene cinco dedos.",
+       "lv": "Každá ruka má pět prstů."
+      },
+      {
+       "id": "d.11",
+       "es": "Las dos manos tienen diez dedos.",
+       "lv": "Obě ruce mají deset prstů."
+      },
+      {
+       "id": "d.12",
+       "es": "Cada pie tiene cinco dedos.",
+       "lv": "Každé chodidlo má pět prstů."
+      },
+      {
+       "id": "d.13",
+       "es": "Los dos pies tienen diez dedos.",
+       "lv": "Obě chodidla mají deset prstů."
+      },
+      {
+       "id": "d.14",
+       "es": "Cada dedo tiene una uña.",
+       "lv": "Každý prst má nehet."
+      },
+      {
+       "id": "d.15",
+       "es": "Me corto y me limpio las uñas a menudo.",
+       "lv": "Často si stříhám a čistím nehty."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el cuerpo",
+       "lv": "tělo",
+       "ipa": "el KUERpo"
+      },
+      {
+       "id": "v.2",
+       "es": "la persona",
+       "lv": "člověk",
+       "ipa": "la perSOna"
+      },
+      {
+       "id": "v.3",
+       "es": "la cabeza",
+       "lv": "hlava",
+       "ipa": "la kaBEtha"
+      },
+      {
+       "id": "v.4",
+       "es": "el cuello",
+       "lv": "krk",
+       "ipa": "el KUEjo"
+      },
+      {
+       "id": "v.5",
+       "es": "el torso",
+       "lv": "trup",
+       "ipa": "el TORso"
+      },
+      {
+       "id": "v.6",
+       "es": "el brazo",
+       "lv": "paže",
+       "ipa": "el BRAtho"
+      },
+      {
+       "id": "v.7",
+       "es": "la mano, las manos",
+       "lv": "ruka, ruce",
+       "ipa": "la MAno, las MAnos"
+      },
+      {
+       "id": "v.8",
+       "es": "la pierna, las piernas",
+       "lv": "noha, nohy",
+       "ipa": "la PJERna, las PJERnas"
+      },
+      {
+       "id": "v.9",
+       "es": "el pie, los pies",
+       "lv": "chodidlo, chodidla",
+       "ipa": "el pje, los pjes"
+      },
+      {
+       "id": "v.10",
+       "es": "redondo",
+       "lv": "kulatý",
+       "ipa": "rreDONdo"
+      },
+      {
+       "id": "v.11",
+       "es": "largo",
+       "lv": "dlouhý",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.12",
+       "es": "corto",
+       "lv": "krátký",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.13",
+       "es": "grueso",
+       "lv": "tlustý",
+       "ipa": "GRUEso"
+      },
+      {
+       "id": "v.14",
+       "es": "fino",
+       "lv": "tenký, úzký",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.15",
+       "es": "el pecho",
+       "lv": "hruď",
+       "ipa": "el PEčo"
+      },
+      {
+       "id": "v.16",
+       "es": "delante",
+       "lv": "vpředu",
+       "ipa": "deLANte"
+      },
+      {
+       "id": "v.17",
+       "es": "la espalda",
+       "lv": "záda",
+       "ipa": "la esPALda"
+      },
+      {
+       "id": "v.18",
+       "es": "detrás",
+       "lv": "vzadu",
+       "ipa": "deTRAS"
+      },
+      {
+       "id": "v.19",
+       "es": "¿dónde?",
+       "lv": "kde?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.20",
+       "es": "cada",
+       "lv": "každý, každá",
+       "ipa": "KAda"
+      },
+      {
+       "id": "v.21",
+       "es": "el dedo",
+       "lv": "prst",
+       "ipa": "el DEdo"
+      },
+      {
+       "id": "v.22",
+       "es": "el dedo del pie",
+       "lv": "prst u nohy",
+       "ipa": "el DEdo del pje"
+      },
+      {
+       "id": "v.23",
+       "es": "los dos, ambos",
+       "lv": "oba",
+       "ipa": "los dos, AMbos"
+      },
+      {
+       "id": "v.24",
+       "es": "la uña, las uñas",
+       "lv": "nehet, nehty",
+       "ipa": "la Uňa, las Uňas"
+      },
+      {
+       "id": "v.25",
+       "es": "cortar",
+       "lv": "stříhat, krájet",
+       "ipa": "korTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "limpiar",
+       "lv": "čistit",
+       "ipa": "limPJAR"
+      },
+      {
+       "id": "v.27",
+       "es": "hacer gimnasia",
+       "lv": "cvičit",
+       "ipa": "aTHER chimNAsja"
+      },
+      {
+       "id": "v.28",
+       "es": "levantar",
+       "lv": "zvedat",
+       "ipa": "lebanTAR"
+      },
+      {
+       "id": "v.29",
+       "es": "dar",
+       "lv": "dávat",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.30",
+       "es": "el paso",
+       "lv": "krok",
+       "ipa": "el PAso"
+      },
+      {
+       "id": "v.31",
+       "es": "quedarse",
+       "lv": "zůstat",
+       "ipa": "keDARse"
+      },
+      {
+       "id": "v.32",
+       "es": "darse la vuelta",
+       "lv": "otočit se",
+       "ipa": "DARse la BUELta"
+      },
+      {
+       "id": "v.33",
+       "es": "estirar",
+       "lv": "natáhnout",
+       "ipa": "estyRAR"
+      },
+      {
+       "id": "v.34",
+       "es": "bajar",
+       "lv": "spustit, dát dolů",
+       "ipa": "baCHAR"
+      },
+      {
+       "id": "v.35",
+       "es": "girar",
+       "lv": "otáčet",
+       "ipa": "chiRAR"
+      },
+      {
+       "id": "v.36",
+       "es": "a la izquierda",
+       "lv": "doleva",
+       "ipa": "a la ithKJERda"
+      },
+      {
+       "id": "v.37",
+       "es": "a la derecha",
+       "lv": "doprava",
+       "ipa": "a la deREča"
+      },
+      {
+       "id": "v.38",
+       "es": "mantener",
+       "lv": "držet",
+       "ipa": "manteNER"
+      },
+      {
+       "id": "v.39",
+       "es": "recto",
+       "lv": "rovný",
+       "ipa": "RREKto"
+      },
+      {
+       "id": "v.40",
+       "es": "respirar",
+       "lv": "dýchat",
+       "ipa": "rrespiRAR"
+      },
+      {
+       "id": "v.41",
+       "es": "hondo",
+       "lv": "zhluboka",
+       "ipa": "ONdo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno z se ve Španělsku vyslovuje jako th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno g se před e a i vyslovuje jako ch: *gimnasia* (chimNAsja), *girar* (chiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Dvojhlásky ue a ie se vyslovují v jedné slabice: *cuello* (KUEjo), *pierna* (PJERna), *vuelta* (BUELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmeno h se nevyslovuje: *hondo* (ONdo), *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "e → ie a o → ue v přítomném čase",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Stejně jako u *tener*, *poder* a *contar* se i u některých dalších sloves v přízvučné slabice mění kmenová samohláska."
+      },
+      {
+       "id": "g1.2",
+       "es": "mantener — mantengo, mantienes, mantiene",
+       "lv": "držet — já držím, ty držíš, on drží"
+      },
+      {
+       "id": "g1.3",
+       "es": "cerrar — cierro, cierras, cierra",
+       "lv": "zavírat — já zavírám, ty zavíráš, on zavírá"
+      },
+      {
+       "id": "g1.4",
+       "es": "contar — cuento, cuentas, cuenta",
+       "lv": "počítat — já počítám, ty počítáš, on počítá"
+      }
+     ]
+    },
+    {
+     "title": "Zvratné sloveso: *darse la vuelta* — otočit se",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo me doy la vuelta",
+       "lv": "já se otáčím"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú te das la vuelta",
+       "lv": "ty se otáčíš"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella se da la vuelta",
+       "lv": "on / ona se otáčí"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros nos damos la vuelta",
+       "lv": "my se otáčíme"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros os dais la vuelta",
+       "lv": "vy se otáčíte"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas se dan la vuelta",
+       "lv": "oni / ony se otáčejí"
+      }
+     ],
+     "id": "g-vuelta"
+    },
+    {
+     "title": "Rozkaz s *darse la vuelta*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡date la vuelta!",
+       "lv": "otoč se!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡daos la vuelta!",
+       "lv": "otočte se! (přátelům)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡dese la vuelta!",
+       "lv": "Paní García, otočte se!"
+      }
+     ],
+     "id": "g-pav1"
+    },
+    {
+     "title": "*respirar* — dýchat",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "yo respiro",
+       "lv": "já dýchám"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú respiras",
+       "lv": "ty dýcháš"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella respira",
+       "lv": "on / ona dýchá"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros respiramos",
+       "lv": "my dýcháme"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros respiráis",
+       "lv": "vy dýcháte"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas respiran",
+       "lv": "oni / ony dýchají"
+      }
+     ],
+     "id": "g-resp"
+    },
+    {
+     "title": "Rozkaz s *respirar*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "Pablo, ¡respira hondo!",
+       "lv": "Pablo, dýchej zhluboka!"
+      },
+      {
+       "id": "g5.2",
+       "es": "Pablo y Pedro, ¡respirad hondo!",
+       "lv": "Pablo a Pedro, dýchejte zhluboka!"
+      },
+      {
+       "id": "g5.3",
+       "es": "Señora García, ¡respire hondo!",
+       "lv": "Paní García, dýchejte zhluboka!"
+      }
+     ],
+     "id": "g-pav2"
+    },
+    {
+     "title": "Části těla",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "U částí těla se ve španělštině obvykle používá člen, ne *mi*, *tu*: *Me corto las uñas.* — Stříhám si nehty. *Levanto la mano.* — Zvedám ruku."
+      }
+     ]
+    },
+    {
+     "title": "*cada* — každý",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*cada* se nemění ani podle rodu, ani podle čísla."
+      },
+      {
+       "id": "g7.2",
+       "es": "cada dedo, cada mano, cada pie",
+       "lv": "každý prst, každá ruka, každé chodidlo"
+      },
+      {
+       "id": "g7.3",
+       "lv": "„Všichni“ se řekne *todos los*, *todas las*: *todos los dedos* — všechny prsty."
+      }
+     ]
+    },
+    {
+     "title": "Množné číslo na -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "el brazo — los brazos",
+       "lv": "paže — paže (množné číslo)"
+      },
+      {
+       "id": "g8.2",
+       "es": "la mano — las manos",
+       "lv": "ruka — ruce"
+      },
+      {
+       "id": "g8.3",
+       "es": "el pie — los pies",
+       "lv": "chodidlo — chodidla"
+      },
+      {
+       "id": "g8.4",
+       "es": "la pierna — las piernas",
+       "lv": "noha — nohy"
+      }
+     ]
+    },
+    {
+     "title": "Množné číslo na -es",
+     "items": [
+      {
+       "id": "g9.1",
+       "es": "el árbol — los árboles",
+       "lv": "strom — stromy"
+      },
+      {
+       "id": "g9.2",
+       "es": "la mujer — las mujeres",
+       "lv": "žena — ženy"
+      },
+      {
+       "id": "g9.3",
+       "es": "la flor — las flores",
+       "lv": "květina — květiny"
+      },
+      {
+       "id": "g9.4",
+       "es": "la pared — las paredes",
+       "lv": "stěna — stěny"
+      }
+     ]
+    },
+    {
+     "title": "Ženský rod na -a",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Slova ženského rodu na -a dostávají v množném čísle -s."
+      },
+      {
+       "id": "g10.2",
+       "es": "el profesor — la profesora — las profesoras",
+       "lv": "učitel — učitelka — učitelky"
+      },
+      {
+       "id": "g10.3",
+       "es": "el alumno — la alumna — las alumnas",
+       "lv": "žák — žákyně — žákyně (množné číslo)"
+      },
+      {
+       "id": "g10.4",
+       "es": "el obrero — la obrera — las obreras",
+       "lv": "dělník — dělnice — dělnice (množné číslo)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičení",
+   "intro": "Přetvoř větu: já → on → my.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Levanto las piernas. → Levanta las piernas. → Levantamos las piernas.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.2",
+       "es": "Levanto los brazos. → Levanta los brazos. → Levantamos los brazos.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.3",
+       "es": "Doy dos pasos. → Da dos pasos. → Damos dos pasos.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.4",
+       "es": "Me quedo de pie. → Se queda de pie. → Nos quedamos de pie.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.5",
+       "es": "Me doy la vuelta. → Se da la vuelta. → Nos damos la vuelta.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.6",
+       "es": "Estiro un brazo. → Estira un brazo. → Estiramos un brazo.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.7",
+       "es": "Estiro los dos brazos. → Estira los dos brazos. → Estiramos los dos brazos.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.8",
+       "es": "Bajo los dos brazos. → Baja los dos brazos. → Bajamos los dos brazos.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.9",
+       "es": "Giro la cabeza a la izquierda. → Gira la cabeza a la izquierda. → Giramos la cabeza a la izquierda.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.10",
+       "es": "Giro la cabeza a la derecha. → Gira la cabeza a la derecha. → Giramos la cabeza a la derecha.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.11",
+       "es": "Mantengo la cabeza recta. → Mantiene la cabeza recta. → Mantenemos la cabeza recta.",
+       "lv": "já → on → my"
+      },
+      {
+       "id": "u.12",
+       "es": "Respiro hondo. → Respira hondo. → Respiramos hondo.",
+       "lv": "já → on → my"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni to španělsky. Na kartičce pak uvidíš odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kolik paží má člověk?",
+       "es": "¿Cuántos brazos tiene una persona?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kolik máš nohou?",
+       "es": "¿Cuántas piernas tienes?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jaká je hlava?",
+       "es": "¿Cómo es la cabeza?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jaký je trup?",
+       "es": "¿Cómo es el torso?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Jaká je paže?",
+       "es": "¿Cómo es el brazo?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jaká je noha?",
+       "es": "¿Cómo es la pierna?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Paže je malá, ale noha je velká.",
+       "es": "El brazo es pequeño, pero la pierna es grande."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kde je hruď?",
+       "es": "¿Dónde está el pecho?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kde jsou záda?",
+       "es": "¿Dónde está la espalda?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hruď je vpředu, záda jsou vzadu.",
+       "es": "El pecho está delante, la espalda está detrás."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kolik prstů má ruka?",
+       "es": "¿Cuántos dedos tiene la mano?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ruka má pět prstů.",
+       "es": "La mano tiene cinco dedos."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kolik prstů mají dvě ruce?",
+       "es": "¿Cuántos dedos tienen las dos manos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Dvě ruce mají deset prstů.",
+       "es": "Las dos manos tienen diez dedos."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Co má prst?",
+       "es": "¿Qué tiene el dedo?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Prst má nehet.",
+       "es": "El dedo tiene una uña."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Co děláš?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Stříhám a čistím si nehty.",
+       "es": "Me corto y me limpio las uñas."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Co dělá Pablo?",
+       "es": "¿Qué hace Pablo?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Cvičí.",
+       "es": "Hace gimnasia."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Jak cvičí?",
+       "es": "¿Cómo hacen gimnasia?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Zvedají nohy a paže.",
+       "es": "Levantan las piernas y los brazos."
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Natahují obě paže.",
+       "es": "Estiran los dos brazos.",
+       "also": [
+        "Estiran ambos brazos."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Spouštějí obě paže.",
+       "es": "Bajan los dos brazos.",
+       "also": [
+        "Bajan ambos brazos."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Otáčejí hlavu doprava.",
+       "es": "Giran la cabeza a la derecha."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kdo dýchá zhluboka?",
+       "es": "¿Quién respira hondo?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Javier a Ana dýchají zhluboka.",
+       "es": "Javier y Ana respiran hondo."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Cvičí Roberto také?",
+       "es": "¿Roberto también hace gimnasia?",
+       "also": [
+        "¿Hace gimnasia también Roberto?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Ne, Roberto a Juan necvičí.",
+       "es": "No, Roberto y Juan no hacen gimnasia."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Roberto, cvič!",
+       "es": "Roberto, ¡haz gimnasia!"
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Roberto a Juane, cvičte!",
+       "es": "Roberto y Juan, ¡haced gimnasia!"
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Paní García, cvičte!",
+       "es": "Señora García, ¡haga gimnasia!"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Udělejte dva kroky a pak zůstaňte stát!",
+       "es": "¡Dé dos pasos y después quédese de pie!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

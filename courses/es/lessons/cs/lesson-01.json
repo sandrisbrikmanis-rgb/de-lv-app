@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Lekce 1",
+ "subtitle": "Slovesa v přítomném čase, slovíčka, gramatika a překlad",
+ "intro": "První lekce: slovesa v přítomném čase, slovíčka, výslovnost, gramatika a překlad.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Slovesa v přítomném čase",
+   "intro": "Slovesa a jejich časování v přítomném čase.",
+   "groups": [
+    {
+     "title": "*venir* — přicházet",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "já přicházím"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "ty přicházíš"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "on / ona přichází"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "my přicházíme"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "vy přicházíte"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "oni / ony přicházejí"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — jít",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "já jdu"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "ty jdeš"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "on / ona jde"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "my jdeme"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "vy jdete"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "oni / ony jdou"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — stát",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "já stojím"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "ty stojíš"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "on / ona stojí"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "my stojíme"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "vy stojíte"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "oni / ony stojí"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — zpívat",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "já zpívám"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "ty zpíváš"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "on / ona zpívá"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "my zpíváme"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "vy zpíváte"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "oni / ony zpívají"
+      }
+     ]
+    },
+    {
+     "title": "Příklady",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Stojíš? Ano, stojím."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Stojí Alberto? Ano, stojí."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Stojí Marta? Ano, stojí."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Kdo přichází a zpívá? Alberto a Marta přicházejí a zpívají."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Jdete vy? Ano, jdeme."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Kdo stojí a zpívá? Alberto a Marta stojí a zpívají."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "intro": "Přibližná výslovnost slov je uvedena v závorkách českými písmeny. Přízvučná slabika je napsaná velkými písmeny. Platí to i pro další lekce.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSOtros",
+       "lv": "my"
+      },
+      {
+       "id": "v.2",
+       "lv": "Španělské samohlásky jsou vždy krátké a jasné. Písmeno o ve slově *nosotros* zní jako ve slově „foto“."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNYR",
+       "lv": "přicházet, přijít"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "jít"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "esTAR de PJE",
+       "lv": "stát"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "zpívat"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BJEnes",
+       "lv": "ty přicházíš"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BJEne",
+       "lv": "on přichází"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Eja BJEne",
+       "lv": "ona přichází"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kjen",
+       "lv": "kdo?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "si",
+       "lv": "ano"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Správná výslovnost slov, zapsaná českými písmeny, je uvedena v lekcích."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno v se vyslovuje stejně jako b: *venir* (beNYR), *vienes* (BJEnes)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmena ll znějí téměř jako české j: *ella* (Eja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmena qu se vyslovují jako k: *quién* (kjen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Infinitiv",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Základní tvar slovesa. Ve španělštině končí na -ar, -er nebo -ir."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "přicházet, jít, být, zpívat"
+      }
+     ]
+    },
+    {
+     "title": "Koncovky přítomného času",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Od infinitivu odtrhni -ar a připoj koncovku. Příklad: *cantar* → *cant* + koncovka."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "já zpívám"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "ty zpíváš"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "on / ona zpívá"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* a *estar* jsou nepravidelná slovesa. Jejich tvary se nauč z tabulek na začátku lekce."
+      }
+     ]
+    },
+    {
+     "title": "Příklady",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "já zpívám"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "ty zpíváš"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "on zpívá"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "my zpíváme"
+      }
+     ]
+    },
+    {
+     "title": "Tázací věty",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ve španělské tázací větě stojí sloveso často na prvním místě. Otázku poznáme také podle intonace a znamének: ¿ na začátku otázky a ? na konci."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Ty přicházíš. Přicházíš ty?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "on zpívá — zpívá on?"
+      }
+     ]
+    },
+    {
+     "title": "Zájmeno se často vynechává",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Už koncovka slovesa ukazuje, kdo to dělá, a proto se *yo*, *tú*, *nosotros* atd. často vynechávají, stejně jako v češtině."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Přicházíš? Ano, přicházím."
+      }
+     ]
+    },
+    {
+     "title": "Rozdíl mezi osobami",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "on přichází"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "ona přichází"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "oni přicházejí (také muži a ženy dohromady)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "ony přicházejí"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* říkáme více lidem, kterým tykáme: *vosotros venís* — vy přicházíte. Jsou-li to samé ženy: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni to španělsky. Na kartičce pak uvidíš odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Přicházíš?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ano, přicházím.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kdo zpívá?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta zpívá.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Jdou oni?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ano, oni jdou.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Stojí on?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ano, on stojí.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "My jdeme.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Jdete vy?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto a Marta přicházejí a jdou.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

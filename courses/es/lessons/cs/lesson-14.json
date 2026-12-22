@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Lekce 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Čtrnáctá lekce: tener que (muset), querer (chtít) a gustar (líbit se, chutnat).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čtení",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Já se musím učit, protože chci dělat pokroky."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Ty se musíš učit, protože chceš dělat pokroky."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "On se musí učit, protože chce dělat pokroky."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Ona se musí učit, protože chce dělat pokroky."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Dítě se musí učit, protože chce dělat pokroky."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "My se musíme učit, protože chceme dělat pokroky."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Vy se musíte učit, protože chcete dělat pokroky."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Oni se musí učit, protože chtějí dělat pokroky."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Já nechci jíst polévku, protože mi nechutná."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Ty nechceš jíst polévku, protože ti nechutná."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "On nechce jíst polévku, protože mu nechutná."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Ona nechce jíst polévku, protože jí nechutná."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Dítě nechce jíst polévku, protože mu nechutná."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "My nechceme jíst polévku, protože nám nechutná."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Vy nechcete jíst polévku, protože vám nechutná."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Oni nechtějí jíst polévku, protože jim nechutná."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "muset",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "já musím"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "ty musíš"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "on musí"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "ona musí"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "my musíme"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "vy musíte"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "oni musí"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "učit se",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "dělat pokroky, postupovat vpřed",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "chtít",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "já chci"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "ty chceš"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "on chce"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "ona chce"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "my chceme"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "vy chcete"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "oni / ony chtějí"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "líbit se, chutnat",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "líbí se mi, chutná mi",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "nelíbí se mi, nechutná mi",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "polévka",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "jíst",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "mi, mně",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "ti, tobě",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "mu, jí",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "nám",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "vám",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "jim",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "protože",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "dnes",
+       "ipa": "oj"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "kupovat, koupit",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*tener que* — muset",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + infinitiv znamená „muset“. „Musím se učit“, „musíš psát“ se španělsky řekne: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "já se musím učit"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "ty se musíš učit"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "on / ona se musí učit"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "my se musíme učit"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "vy se musíte učit"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "oni / ony se musí učit"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — chtít",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "V přízvučné slabice je místo e dvojhláska ie, stejně jako u *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "já chci"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "ty chceš"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "on / ona chce"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "my chceme"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "vy chcete"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "oni / ony chtějí"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — líbit se, chutnat",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* se používá stejně jako české „líbit se“, „chutnat“: ten, komu se něco líbí, je *me, te, le, nos, os, les* (mi, ti, mu ...), a to, co se líbí, je podmět."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Polévka mi chutná."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Polévka mu nechutná."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Květiny se nám líbí."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Je-li to, co se líbí, v množném čísle, říká se *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Důležité",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Česky říkáme „musím se učit“, „musíš psát“, „musí přijít“. Ve španělštině se v takových větách používá *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Musím se učit."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Musíš napsat dopis."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Musí dnes přijít."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmena qu se vyslovují jako k: *querer* (keRER), *quiero* (KJEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Písmeno g zní před a, o a u jako české g: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmeno z se ve Španělsku vyslovuje jako th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmeno h se nevyslovuje a oy zní jako oj: *hoy* (oj)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni to španělsky. Na kartičce pak uvidíš odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kdo se chce pilně učit?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Všichni žáci se chtějí pilně učit.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kdo musí dnes přijít?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Musím dnes přijít.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Musíš napsat dopis.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kdo se musí pilně učit?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Žáci se musí pilně učit.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nechci jíst polévku, protože mi nechutná.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kdo chce jíst polévku?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel chce jíst polévku.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kdo musí číst knihu?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Bratr musí číst knihu.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nechci zpívat.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Otec musí koupit stůl.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

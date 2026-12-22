@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Lekce 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Dvacátá první lekce: ¿de dónde? (odkud?), ¿adónde? a ¿dónde?, předložky de, desde a con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Čtení",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Dřevorubci pracují ve stodole."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Řežou a štípou dříví."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Mají pily a sekery."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Dva muži řežou jednou pilou; jeden muž štípe dříví sekerou."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Otec je na poli."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "Přichází z pole."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "V ruce má sekeru."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "Chce jít do stodoly."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "Chce pomoct dřevorubcům."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Nějaký muž schází z hory."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "Jde přes most a přichází na dvůr."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "Chce mluvit s otcem."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Matka vychází z domu."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Jde na dvůr a volá otce."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Otec vychází ze stodoly."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "Zdraví muže a vchází s ním do pokoje."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "Farmářka vychází z kuchyně."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Musí jít pro mléko."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Běží do sklepa."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Bere mléko."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Vychází ze sklepa s kbelíkem."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Vrací se do kuchyně."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Pilně pracuje v kuchyni."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Slovíčka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "dřevorubec",
+       "ipa": "el leňaDOR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "řezat pilou",
+       "ipa": "seRRAR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "štípat dříví",
+       "ipa": "parTYR LEňa"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "sekera",
+       "ipa": "el Ača"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "no",
+       "ipa": "de"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "z, od (z nějakého místa)",
+       "ipa": "DESde"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "s, se",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "pomáhat",
+       "ipa": "ajuDAR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "vyjít z",
+       "ipa": "saLIR de"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "já vycházím",
+       "ipa": "jo SALgo"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "ty vycházíš",
+       "ipa": "tu SAles"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "on vychází",
+       "ipa": "el SAle"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "sejít z, slézt z",
+       "ipa": "baCHAR de"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "volat",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "jít pro, přinést",
+       "ipa": "ir a busKAR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "běžet, spěchat",
+       "ipa": "koRRER"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "vrátit se, jít zpátky",
+       "ipa": "bolBER"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "najít",
+       "ipa": "enkonTRAR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "vidět",
+       "ipa": "ber"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "ty vidíš",
+       "ipa": "tu bes"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "on vidí",
+       "ipa": "el be"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "pilně",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "stodola",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "pole",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "hora",
+       "ipa": "la monTAňa"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "most",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "dvůr",
+       "ipa": "el PAtjo"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "sklep",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "kuchyně",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "mléko",
+       "ipa": "la LEče"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "kbelík",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "pila",
+       "ipa": "la SJErra"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "přijít, dorazit",
+       "ipa": "jeGAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "z, od"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "z, od (z nějakého místa, od nějaké doby)"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "s, se"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "s mužem"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "z pole"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "z kuchyně"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Podstatné jméno se po předložce nemění. *de* + *el* = *del* (19. a 20. lekce)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Odkud? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Němčina má dvě slova (aus a von) a čeština také rozlišuje „z“ a „od“, španělštině stačí jedno — *de*. Jak pohyb probíhá, ukazuje sloveso: *salir de* — vyjít z, *sacar de* — vyndat z, *bajar de* — sejít z, *quitar de* — sundat z."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "Farmářka je v kuchyni."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Odkud vychází?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Vychází z kuchyně."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Kniha je ve skříni."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Vyndávám knihu ze skříně."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "Chlapec je na střeše."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "Slézá ze střechy."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Sundávám knihu ze skříně."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Odkud přichází? — Z pole."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Kam jde? — Do stodoly."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Kde pracuje? — Ve stodole."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Od nějaké osoby — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Přichází-li někdo od nějaké osoby (z jejího domu), říká se španělsky *de casa de*: *Venimos de casa del amigo.* — Přicházíme od přítele."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Materiál",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Materiál, ze kterého něco je, se vyjadřuje pomocí *de* (20. lekce)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Dveře jsou ze dřeva."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Okna jsou ze skla."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "Polštáře jsou z peří."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Z vlny se vyrábí oblečení."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* a *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* znamená „vrátit se, jít zpátky“. *volver a* + infinitiv znamená „znovu něco dělat“ (17. lekce)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Vrací se do kuchyně."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Znovu pracuje."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — vyjít",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*salir* má v tvaru „já“ *salgo*, ostatní tvary jsou pravidelné (jako *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "já vycházím"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "ty vycházíš"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "on / ona vychází"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "my vycházíme"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "vy vycházíte"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "oni / ony vycházejí"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* je slovo ženského rodu, ale stejně jako *el agua* se v jednotném čísle říká *el hacha*, *un hacha*. V množném čísle — *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Výslovnost",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Písmeno h se nevyslovuje, ale ch zní jako č: *hacha* (Ača)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ zní jako ň: *leñador* (leňaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Písmena ll se vyslovují jako j: *llegar* (jeGAR), *llamar* (jaMAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Písmena rr se vyslovují s několika kmity jazyka: *serrar* (seRRAR), *correr* (koRRER)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Písmeno j se vyslovuje jako ch: *bajar* (baCHAR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Cvičení",
+   "intro": "Odpovídej podle textu ke čtení.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "otázka → odpověď"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "otázka → odpověď"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Přelož",
+   "intro": "Řekni to španělsky. Na kartičce pak uvidíš odpověď.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Všechny sešity jsou v tašce.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vyndávám sešity z tašky.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vytahuji hodinky z kapsy.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kbelík s mlékem stojí ve sklepě.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nesu kbelík ze sklepa.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Sundávám čepici z hlavy.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Obraz visí na stěně.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Otec sundává obraz ze stěny.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Noty leží na klavíru.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Sundávám noty z klavíru.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Přicházíme od přítele.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Přicházíme od přítelkyně.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Přicházíme od učitele.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Všichni přicházejí od přítele, od přítelkyně, od učitele.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
