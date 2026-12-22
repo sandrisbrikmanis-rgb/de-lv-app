@@ -70,7 +70,178 @@
    "No kā neatkarīgs — de: independiente de sus padres.",
    "Independiente dzimtē nemainās: un chico independiente, una chica independiente."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "independiente"
+     ],
+     "purple": [
+      "neatkarīgs"
+     ]
+    },
+    {
+     "blue": [
+      "independientes",
+      "independizarse",
+      "independencia",
+      "independicé"
+     ],
+     "purple": [
+      "Kļūt patstāvīgam",
+      "sākt dzīvot atsevišķi",
+      "Neatkarība"
+     ]
+    },
+    {
+     "blue": [
+      "Independientemente del",
+      "independientemente de",
+      "autónomo"
+     ],
+     "purple": [
+      "Neatkarīgi no",
+      "Pašnodarbinātais"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "independiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neatkarīgs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "independiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "patstāvīga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "independizó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sāka dzīvot atsevišķi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "independientemente del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neatkarīgi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "autónomo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pašnodarbinātais"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dependiente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atkarīgs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "autónomo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "autonoms",
+       "pašnodarbinātais"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "libre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brīvs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "independizarse"
+     ],
+     "purple": [
+      "Sākt dzīvot atsevišķi"
+     ]
+    },
+    {
+     "blue": [
+      "independientemente de"
+     ],
+     "purple": [
+      "Neatkarīgi no"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "independiente"
+     ],
+     "purple": [
+      "neatkarīgs"
+     ]
+    },
+    {
+     "blue": [
+      "Independiente",
+      "independiente"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:2994",
@@ -142,7 +313,181 @@
    "Rezultātam lieto estar: están empatados.",
    "Neizlēmis cilvēks — indeciso, nevis empatado."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estar empatado",
+      "empatados",
+      "empatado"
+     ],
+     "purple": [
+      "būt neizšķirtā"
+     ]
+    },
+    {
+     "blue": [
+      "el empate",
+      "empatados",
+      "empatado",
+      "empatar",
+      "empate",
+      "empatada",
+      "empatadas"
+     ],
+     "purple": [
+      "Nospēlēt neizšķirti",
+      "neizšķirts"
+     ]
+    },
+    {
+     "blue": [
+      "indeciso",
+      "ganar"
+     ],
+     "purple": [
+      "Neizlēmis cilvēks",
+      "Uzvarēt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "empatados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neizšķirts"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neizšķirti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Empataron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izlīdzināja rezultātu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empatados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vienāds atbalsts"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "indeciso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neesmu izlēmis"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el empate"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "neizšķirts"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "indeciso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "neizlēmis",
+       "neizlēmīgs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ganar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzvarēt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "empate"
+     ],
+     "purple": [
+      "Neizšķirts 1:1"
+     ]
+    },
+    {
+     "blue": [
+      "empatar"
+     ],
+     "purple": [
+      "Nospēlēt neizšķirti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "empatados"
+     ]
+    },
+    {
+     "blue": [
+      "empatado",
+      "indeciso"
+     ],
+     "purple": [
+      "Neizlēmis cilvēks"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3003",
@@ -214,7 +559,173 @@
    "Nesaki es increíble que ha llegado; pareizi: que haya llegado.",
    "Increíble raksta ar zīmi uz í."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Es increíble que",
+      "es increíble que",
+      "haya llegado",
+      "increíble"
+     ],
+     "purple": [
+      "neticams"
+     ]
+    },
+    {
+     "blue": [
+      "No me lo puedo creer",
+      "increíbles",
+      "Increíble"
+     ]
+    },
+    {
+     "blue": [
+      "parece mentira",
+      "alucinante"
+     ],
+     "purple": [
+      "neticami forši",
+      "grūti noticēt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Es increíble que",
+       "hayas aprobado",
+       "increíble"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Neticami"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "increíble"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neticamu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Parece mentira"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Grūti noticēt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "No me lo puedo creer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nespēju tam noticēt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alucinante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pasakains"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "parece mentira"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grūti noticēt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "asombroso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apbrīnojams"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "alucinante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "neticami forši"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Increíble"
+     ],
+     "purple": [
+      "Neticami"
+     ]
+    },
+    {
+     "blue": [
+      "Parece mentira"
+     ],
+     "purple": [
+      "Grūti noticēt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "es increíble que",
+      "haya llegado",
+      "increíble"
+     ]
+    },
+    {
+     "blue": [
+      "Increíble"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3009",
@@ -285,7 +796,174 @@
    "Pēc es innecesario que — subjuntivo: que vengas.",
    "Raksta ar nn: innecesario."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Es innecesario que",
+      "es innecesario que",
+      "innecesario"
+     ],
+     "purple": [
+      "nevajadzīgs",
+      "lieks"
+     ]
+    },
+    {
+     "blue": [
+      "innecesarias",
+      "innecesaria",
+      "innecesario",
+      "innecesarios",
+      "necesario"
+     ]
+    },
+    {
+     "blue": [
+      "No hace falta",
+      "no hace falta",
+      "sobrar",
+      "Sobran"
+     ],
+     "purple": [
+      "Būt liekam"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Es innecesario que",
+       "innecesario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nav vajadzības"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "innecesario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nevajadzīgs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "No hace falta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nekas nav"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "innecesarias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "liekiem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lieks"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "no hace falta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nav vajadzīgs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sobrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "būt liekam"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "inútil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bezjēdzīgs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "No hace falta"
+     ],
+     "purple": [
+      "Nav vajadzības"
+     ]
+    },
+    {
+     "blue": [
+      "innecesario"
+     ],
+     "purple": [
+      "Lieks izdevums"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "es innecesario que",
+      "innecesario"
+     ]
+    },
+    {
+     "blue": [
+      "innecesario"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3019",
@@ -361,7 +1039,179 @@
    "Indefinido kā tener: entretuve, entretuvo (nevis entretení).",
    "Entretenerse var nozīmēt arī „aizkavēties”."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "entretener",
+      "entretengo",
+      "entretiene"
+     ],
+     "purple": [
+      "izklaidēt",
+      "nodarbināt",
+      "neaizturēšu"
+     ]
+    },
+    {
+     "blue": [
+      "entretendré",
+      "entretenga",
+      "entretengo",
+      "entretiene",
+      "entretuve",
+      "entretuvo",
+      "entretienes"
+     ]
+    },
+    {
+     "blue": [
+      "el entretenimiento",
+      "entretenimiento",
+      "Entretenerse",
+      "entretuve",
+      "charlar"
+     ],
+     "purple": [
+      "Izklaide",
+      "izklaidēties",
+      "aizkavēties"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "entretienen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izklaidē"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entretengo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neaizturēšu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entretuve"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizkavējos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entretiene"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izklaidē"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "charlando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tērzējām"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "divertir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzjautrināt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "charlar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tērzēt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el entretenimiento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izklaide"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entretengo"
+     ],
+     "purple": [
+      "Vairs neaizturēšu"
+     ]
+    },
+    {
+     "blue": [
+      "charlar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "entretuve",
+      "entretuvo"
+     ]
+    },
+    {
+     "blue": [
+      "Entretenerse"
+     ],
+     "purple": [
+      "aizkavēties"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3022",
@@ -435,7 +1285,175 @@
    "Indefinido 3. personā ar i: difirió, difirieron.",
    "Atšķirt vienu no otra — distinguir, nevis diferir."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "difieren",
+      "diferir",
+      "difiere"
+     ],
+     "purple": [
+      "atšķirties"
+     ]
+    },
+    {
+     "blue": [
+      "difiriendo",
+      "difirieron",
+      "difieren",
+      "difiere",
+      "difiero",
+      "difirió",
+      "difieres",
+      "diferimos",
+      "diferís"
+     ]
+    },
+    {
+     "blue": [
+      "diferenciarse",
+      "la diferencia",
+      "diferencia",
+      "distinguir",
+      "distingo"
+     ],
+     "purple": [
+      "Atšķirt vienu no otra",
+      "Atšķirība"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "difieren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atšķiras"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "difiere"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atšķiras"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "difirieron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atšķīrās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distingo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neatšķiru"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diferencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atšķirība"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "distinguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atšķirt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "diferenciarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atšķirties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la diferencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atšķirība"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "difiere"
+     ],
+     "purple": [
+      "atšķiras"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "difirieron",
+      "difirió"
+     ]
+    },
+    {
+     "blue": [
+      "distinguir",
+      "diferir"
+     ],
+     "purple": [
+      "Atšķirt vienu no otra"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3025",
@@ -507,7 +1525,177 @@
    "Ārsta izmeklējums nav investigación — tas ir revisión vai reconocimiento.",
    "Daudzskaitlī investigaciones — bez zīmes."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la investigación",
+      "investigación"
+     ],
+     "purple": [
+      "izmeklēšana",
+      "pētniecība"
+     ]
+    },
+    {
+     "blue": [
+      "investigaciones",
+      "investigar"
+     ],
+     "purple": [
+      "Izmeklēt",
+      "pētīt"
+     ]
+    },
+    {
+     "blue": [
+      "el reconocimiento médico",
+      "reconocimiento médico",
+      "análisis",
+      "revisión"
+     ],
+     "purple": [
+      "Medicīniskā izmeklēšana",
+      "analīzes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "La investigación",
+       "investigación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Izmeklēšana"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "investigación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pētniecības"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "investiga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izmeklē"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "revisión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārbaude"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "análisis"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "analīzes"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el estudio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pētījums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el reconocimiento médico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "medicīniskā apskate"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la encuesta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aptauja"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "investigación"
+     ],
+     "purple": [
+      "Sākt izmeklēšanu"
+     ]
+    },
+    {
+     "blue": [
+      "revisión",
+      "médica"
+     ],
+     "purple": [
+      "Medicīniskā pārbaude"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "investigación",
+      "revisión",
+      "reconocimiento"
+     ]
+    },
+    {
+     "blue": [
+      "investigaciones"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3031",
@@ -578,7 +1766,174 @@
    "Lieto ar estar: estar indispuesto.",
    "Ser malo nozīmē būt sliktam (raksturā), estar malo — būt slimam."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estar indispuesto",
+      "indispuesto"
+     ],
+     "purple": [
+      "justies nevesels",
+      "slikti"
+     ]
+    },
+    {
+     "blue": [
+      "indispuesta",
+      "indispuesto",
+      "indispuestos",
+      "indispuestas"
+     ]
+    },
+    {
+     "blue": [
+      "encontrarse mal",
+      "sentirse mal",
+      "estar malo",
+      "enfermo"
+     ],
+     "purple": [
+      "Slims"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "indispuesto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nejūtas labi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "indispuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kļuva nelabi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encuentro mal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jūtos slikti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "está malo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slims"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enfermo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slims"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "encontrarse mal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "justies slikti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar malo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "būt slimam"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enfermo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "slims"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "encontrarse mal"
+     ],
+     "purple": [
+      "Justies slikti"
+     ]
+    },
+    {
+     "blue": [
+      "indispuesto"
+     ],
+     "purple": [
+      "Pieklājīgi par citu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar indispuesto",
+      "indispuesto"
+     ]
+    },
+    {
+     "blue": [
+      "estar malo"
+     ],
+     "purple": [
+      "būt slimam"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3036",
@@ -651,7 +2006,190 @@
    "Acordar — vienoties; acordarse de — atcerēties.",
    "Acuerdo ir gan forma „es vienojos”, gan lietvārds „vienošanās”."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Acordamos",
+      "acordar"
+     ],
+     "purple": [
+      "vienoties",
+      "norunāt"
+     ]
+    },
+    {
+     "blue": [
+      "acordamos",
+      "acuerdas",
+      "acuerde",
+      "acuerdo",
+      "acuerda",
+      "acordáis",
+      "acuerdan",
+      "acordé",
+      "acordó"
+     ]
+    },
+    {
+     "blue": [
+      "acordarse de",
+      "de acuerdo",
+      "el acuerdo",
+      "acuerdas",
+      "acuerdo",
+      "quedado",
+      "quedar"
+     ],
+     "purple": [
+      "Norunāt tikšanos ikdienā",
+      "Vienošanās",
+      "piekrītu",
+      "atcerēties"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Acordamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vienojāmies"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acordado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vienošanās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuerdas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atceries"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quedado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "norunājis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuerdo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vienošanos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quedar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "norunāt tikties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "acordarse de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atcerēties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el acuerdo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vienošanās"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "quedar"
+     ],
+     "purple": [
+      "Norunāt tikties"
+     ]
+    },
+    {
+     "blue": [
+      "acuerdo"
+     ],
+     "purple": [
+      "Panākt vienošanos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "acordarse de",
+      "Acordar"
+     ],
+     "purple": [
+      "vienoties",
+      "atcerēties"
+     ]
+    },
+    {
+     "blue": [
+      "Acuerdo"
+     ],
+     "purple": [
+      "es vienojos",
+      "vienošanās"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3037",
@@ -727,7 +2265,177 @@
    "Indefinido 1. personā: modifiqué (c → qu).",
    "Ikdienā biežāk saka cambiar; modificar — formālāk."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "modificar",
+      "cambiar"
+     ],
+     "purple": [
+      "grozīt",
+      "pārveidot"
+     ]
+    },
+    {
+     "blue": [
+      "modificación",
+      "modifique",
+      "modifiqué"
+     ],
+     "purple": [
+      "Grozījums"
+     ]
+    },
+    {
+     "blue": [
+      "transformar",
+      "reformar",
+      "alterar",
+      "altera"
+     ],
+     "purple": [
+      "Izmainīt",
+      "Pārbūvēt māju",
+      "Pārvērst"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Modifiqué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izlaboju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "modificado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grozīts"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "modificaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izmaiņas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reformando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "remontējam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alteres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nemaini"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cambiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mainīt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "alterar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izmainīt",
+       "izjaukt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "reformar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pārbūvēt",
+       "renovēt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "modificar"
+     ],
+     "purple": [
+      "Grozīt līgumu"
+     ]
+    },
+    {
+     "blue": [
+      "reformar"
+     ],
+     "purple": [
+      "Remontēt māju"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "modifiqué"
+     ]
+    },
+    {
+     "blue": [
+      "modificar",
+      "cambiar"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3042",
@@ -799,7 +2507,192 @@
    "Vendaje ir vīriešu dzimtē; asociación — sieviešu dzimtē.",
    "Asociación daudzskaitlī — asociaciones (bez zīmes)."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "asociación de vecinos",
+      "la asociación",
+      "asociación",
+      "el vendaje",
+      "vendaje"
+     ],
+     "purple": [
+      "pārsējs uz brūces",
+      "Apvienība",
+      "biedrība"
+     ]
+    },
+    {
+     "blue": [
+      "la federación",
+      "asociaciones",
+      "Asociación",
+      "federación",
+      "la tirita",
+      "la venda",
+      "tirita",
+      "vendar",
+      "venda"
+     ],
+     "purple": [
+      "Pārsiet",
+      "saite",
+      "plāksteris",
+      "savienība",
+      "bints"
+     ]
+    },
+    {
+     "blue": [
+      "La asociación",
+      "asociación"
+     ],
+     "purple": [
+      "asociāciju domās"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "el vendaje",
+       "vendaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārsēju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vendaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārsēja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tirita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plāksteris"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asociación de vecinos",
+       "asociación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iedzīvotāju biedrības"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "federación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "federācija"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la venda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saite",
+       "bints"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tirita"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plāksteris"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la federación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "federācija",
+       "savienība"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la tirita",
+      "tirita"
+     ],
+     "purple": [
+      "Plāksteris"
+     ]
+    },
+    {
+     "blue": [
+      "asociación de vecinos",
+      "asociación"
+     ],
+     "purple": [
+      "Iedzīvotāju biedrība"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "asociación",
+      "Vendaje"
+     ]
+    },
+    {
+     "blue": [
+      "asociaciones",
+      "Asociación"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3051",
@@ -873,7 +2766,173 @@
    "Ar se — izplatās pats; bez se — kāds izplata.",
    "Subjuntivo ar gu: que se propague."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "propagarse",
+      "propagó"
+     ],
+     "purple": [
+      "izplatīties",
+      "izplatās"
+     ]
+    },
+    {
+     "blue": [
+      "propagar",
+      "propague"
+     ],
+     "purple": [
+      "izplatīt kaut ko"
+     ]
+    },
+    {
+     "blue": [
+      "extenderse",
+      "contagiar",
+      "difundir"
+     ],
+     "purple": [
+      "Izplatīt informāciju",
+      "aplipināt",
+      "izplesties"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se propaga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izplatās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propagaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārmetās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propagando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izplata"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "difundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izplatījās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contagiado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aplipināja"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "difundir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izplatīt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "contagiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aplipināt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "extenderse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izplesties"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se propaga"
+     ],
+     "purple": [
+      "Uguns izplatās"
+     ]
+    },
+    {
+     "blue": [
+      "contagiar"
+     ],
+     "purple": [
+      "Aplipināt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "izplatās",
+      "izplata"
+     ]
+    },
+    {
+     "blue": [
+      "propague"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3052",
@@ -945,7 +3004,184 @@
    "Quemar — sadedzināt kaut ko; arder — degt pašam.",
    "Ar se — pats apdedzinās: me quemé la mano."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Quemarse",
+      "quemar",
+      "quemé",
+      "Quemaron"
+     ],
+     "purple": [
+      "sadedzināt",
+      "apdedzināties",
+      "piedegt"
+     ]
+    },
+    {
+     "blue": [
+      "la quemadura",
+      "quemadura",
+      "quemé",
+      "quemo",
+      "quemas",
+      "quema"
+     ],
+     "purple": [
+      "Apdegums"
+     ]
+    },
+    {
+     "blue": [
+      "quemarse",
+      "quemado",
+      "arder"
+     ],
+     "purple": [
+      "Degt pašam",
+      "Saulē apdegt",
+      "piedega"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Quemamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sadedzinājām"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quemado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apdedzināju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quemado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piedega"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quemé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apdegu saulē"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quemadura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apdegums"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "arder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "degt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la quemadura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apdegums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "incendiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aizdedzināt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "quemó"
+     ],
+     "purple": [
+      "Man piedega"
+     ]
+    },
+    {
+     "blue": [
+      "quemarse"
+     ],
+     "purple": [
+      "Apdegt saulē"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Quemar",
+      "arder"
+     ],
+     "purple": [
+      "sadedzināt kaut ko",
+      "degt pašam"
+     ]
+    },
+    {
+     "blue": [
+      "quemé"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3055",
@@ -1019,7 +3255,179 @@
    "Ar se — sabojājas pats; bez se — kāds sabojā.",
    "Izlutināt bērnu — malcriar, nevis estropear."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estropear",
+      "estropeó"
+     ],
+     "purple": [
+      "sabojāt"
+     ]
+    },
+    {
+     "blue": [
+      "echa a perder",
+      "pudrirse",
+      "estropea"
+     ],
+     "purple": [
+      "Ēdiens sabojājas",
+      "sapūst"
+     ]
+    },
+    {
+     "blue": [
+      "aguar la fiesta",
+      "arruinar",
+      "malcriar"
+     ],
+     "purple": [
+      "Izjaukt prieku",
+      "izlutināt bērnu",
+      "Pilnīgi izpostīt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estropeas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sabojāsi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estropeado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sabojājis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "echa a perder"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sabojāsies"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aguar la fiesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izjaukt prieku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "malcrían"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izlutina"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "arruinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izpostīt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "echarse a perder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sabojāties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "malcriar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izlutināt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aguar la fiesta"
+     ],
+     "purple": [
+      "Izjaukt prieku"
+     ]
+    },
+    {
+     "blue": [
+      "echó",
+      "perder"
+     ],
+     "purple": [
+      "Ēdiens sabojājās"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "sabojājas",
+      "sabojā"
+     ]
+    },
+    {
+     "blue": [
+      "estropear",
+      "malcriar"
+     ],
+     "purple": [
+      "Izlutināt bērnu"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3060",
@@ -1092,7 +3500,186 @@
    "Lokās kā seguir: persigo, persiguió.",
    "Ziņām seko ar seguir, nevis perseguir."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "perseguir",
+      "persigue"
+     ],
+     "purple": [
+      "vajāt",
+      "dzīties pakaļ"
+     ]
+    },
+    {
+     "blue": [
+      "persiguiendo",
+      "persiguió",
+      "persigue",
+      "persiga",
+      "persigo",
+      "seguir",
+      "persigues",
+      "perseguimos",
+      "perseguís",
+      "persiguen"
+     ]
+    },
+    {
+     "blue": [
+      "la persecución",
+      "persecución",
+      "acosar",
+      "seguir",
+      "Sigo"
+     ],
+     "purple": [
+      "Sekot",
+      "Vajāšana",
+      "uzmākties"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "persiguió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dzinās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "persigue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vajā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Persigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tiecos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "persigue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vajā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skatos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "seguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sekot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "acosar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzmākties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la persecución"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vajāšana",
+       "pakaļdzīšanās"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "perseguir"
+     ],
+     "purple": [
+      "Tiekties pēc mērķa"
+     ]
+    },
+    {
+     "blue": [
+      "seguir"
+     ],
+     "purple": [
+      "Sekot ziņām"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "persiguió",
+      "persigo",
+      "seguir"
+     ]
+    },
+    {
+     "blue": [
+      "perseguir",
+      "seguir"
+     ],
+     "purple": [
+      "seko"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3067",
@@ -1166,7 +3753,183 @@
    "Ar se — uzvesties; bez se — nest līdzi.",
    "Uzvedība — comportamiento vai conducta."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se comportó",
+      "comportarse",
+      "portarse"
+     ],
+     "purple": [
+      "izturēties",
+      "uzvesties"
+     ]
+    },
+    {
+     "blue": [
+      "comportar",
+      "conllevar",
+      "comporta"
+     ],
+     "purple": [
+      "nest līdzi"
+     ]
+    },
+    {
+     "blue": [
+      "comportamiento",
+      "la conducta",
+      "conducta",
+      "actuar",
+      "Actuó"
+     ],
+     "purple": [
+      "Uzvedība",
+      "Rīkoties"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Se comportó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izturējās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comportas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzvedies"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se comporta",
+       "comporta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzvedas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comporta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nes līdzi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conducta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzvedība"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "portarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzvesties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conllevar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nest līdzi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la conducta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzvedība"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comportarse",
+      "Pórtate"
+     ],
+     "purple": [
+      "pieaugušajiem biežāk"
+     ]
+    },
+    {
+     "blue": [
+      "comportar",
+      "conllevar"
+     ],
+     "purple": [
+      "Nest līdzi sekas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "uzvesties",
+      "nest līdzi"
+     ]
+    },
+    {
+     "blue": [
+      "comportamiento",
+      "conducta"
+     ],
+     "purple": [
+      "Uzvedība"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3069",
@@ -1237,7 +4000,181 @@
    "Daudzskaitlī relaciones — bez zīmes.",
    "Starptautiskās attiecības — relaciones internacionales (daudzskaitlī)."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la relación",
+      "relación"
+     ],
+     "purple": [
+      "Mīlas attiecības",
+      "attiecības"
+     ]
+    },
+    {
+     "blue": [
+      "en relación con",
+      "relacionar",
+      "relaciones",
+      "relación"
+     ],
+     "purple": [
+      "Saistībā ar",
+      "Saistīt"
+     ]
+    },
+    {
+     "blue": [
+      "en comparación con",
+      "la proporción",
+      "proporción",
+      "aventura"
+     ],
+     "purple": [
+      "Proporcija",
+      "Īslaicīga dēka"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "relación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "attiecības"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "relación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kopā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la relación",
+       "relación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saistību"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en relación con",
+       "relación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saistībā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en comparación con"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Salīdzinājumā"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la proporción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "proporcija"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el vínculo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saikne"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "relacionar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saistīt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "relación"
+     ],
+     "purple": [
+      "Labas attiecības ar kādu"
+     ]
+    },
+    {
+     "blue": [
+      "en relación con",
+      "relación"
+     ],
+     "purple": [
+      "Saistībā ar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "relaciones"
+     ]
+    },
+    {
+     "blue": [
+      "relaciones"
+     ],
+     "purple": [
+      "Starptautiskās attiecības"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3071",
@@ -1309,7 +4246,181 @@
    "Lokās e → i: impide, impidió.",
    "Pēc impedir que — subjuntivo: que entre."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "impedir",
+      "impidió",
+      "impide"
+     ],
+     "purple": [
+      "nepieļaut",
+      "kavēt",
+      "liegt"
+     ]
+    },
+    {
+     "blue": [
+      "impidiendo",
+      "impidió",
+      "impida",
+      "impide",
+      "impido",
+      "impides",
+      "impedimos",
+      "impedís",
+      "impiden",
+      "impidieron"
+     ]
+    },
+    {
+     "blue": [
+      "el impedimento",
+      "impedimento",
+      "prohibir",
+      "evitar",
+      "impide"
+     ],
+     "purple": [
+      "Novērst",
+      "izvairīties",
+      "aizliegt",
+      "Šķērslis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "impide"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neļauj"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impidió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neļāva"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impide"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neliedz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impedir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jānovērš"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impedimento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "šķēršļu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "evitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "novērst",
+       "izvairīties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "prohibir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aizliegt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el impedimento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "šķērslis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "impide"
+     ],
+     "purple": [
+      "Neļauj gulēt"
+     ]
+    },
+    {
+     "blue": [
+      "Impedir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "impidió",
+      "impide"
+     ]
+    },
+    {
+     "blue": [
+      "impedir"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3074",
@@ -1380,7 +4491,185 @@
    "Artikuls maina nozīmi: la editorial ≠ el editorial.",
    "Tāpat: la capital (galvaspilsēta) ≠ el capital (kapitāls)."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "El editorial",
+      "la editorial",
+      "editorial"
+     ],
+     "purple": [
+      "izdevniecība",
+      "ievadraksts",
+      "redakcijas raksts avīzē"
+     ]
+    },
+    {
+     "blue": [
+      "editoriales",
+      "el editor",
+      "editor",
+      "editora"
+     ],
+     "purple": [
+      "Izdevējs",
+      "redaktors"
+     ]
+    },
+    {
+     "blue": [
+      "el capital",
+      "la capital",
+      "la cometa",
+      "capital",
+      "cometa"
+     ],
+     "purple": [
+      "pūķis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "editorial"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izdevniecība"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "editorial"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izdevniecībā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El editorial",
+       "editorial"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ievadrakstā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "editor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Redaktors"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cometa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pūķi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el editorial"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ievadraksts"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el editor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "redaktors",
+       "izdevējs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cometa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pūķis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "LA editorial",
+      "editorial"
+     ],
+     "purple": [
+      "Izdevniecība"
+     ]
+    },
+    {
+     "blue": [
+      "EL editorial",
+      "editorial"
+     ],
+     "purple": [
+      "Ievadraksts"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el editorial",
+      "la editorial",
+      "editorial"
+     ]
+    },
+    {
+     "blue": [
+      "el capital",
+      "la capital",
+      "capital"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3083",
@@ -1453,7 +4742,179 @@
    "Uz ko — en: confiar en alguien (nevis confiar a).",
    "Con + ti = contigo, con + mí = conmigo."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "confiar en"
+     ],
+     "purple": [
+      "paļauties uz kādu",
+      "kaut ko"
+     ]
+    },
+    {
+     "blue": [
+      "contar con",
+      "contigo",
+      "Cuento",
+      "cuento",
+      "Contar",
+      "cuentas"
+     ],
+     "purple": [
+      "paļauties, rēķināties ar",
+      "rēķinos ar",
+      "ar tevi"
+     ]
+    },
+    {
+     "blue": [
+      "depender de",
+      "Confiar en",
+      "Confío en"
+     ],
+     "purple": [
+      "Būt atkarīgam",
+      "cerēt",
+      "paļauties"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "confiar en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paļauties"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ar tevi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Confío en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ceru"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dependas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nepaļaujies"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rēķinos ar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "contar con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rēķināties ar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "fiarse de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzticēties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "depender de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "būt atkarīgam"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "conmigo",
+      "Cuenta"
+     ],
+     "purple": [
+      "Vari uz mani paļauties"
+     ]
+    },
+    {
+     "blue": [
+      "confiar en"
+     ],
+     "purple": [
+      "Paļauties uz kādu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "confiar en"
+     ]
+    },
+    {
+     "blue": [
+      "conmigo",
+      "contigo"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3084",
@@ -1528,7 +4989,191 @@
    "Aplazar ir tikai uz vēlāku laiku; uz agrāku — adelantar.",
    "Indefinido 1. personā: aplacé (z → c)."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "trasladar",
+      "aplazado",
+      "aplazar",
+      "trasladado"
+     ],
+     "purple": [
+      "pārcelt uz citu vietu",
+      "Pārcelt uz vēlāku laiku"
+     ]
+    },
+    {
+     "blue": [
+      "el traslado",
+      "trasladaron",
+      "trasladar",
+      "traslado",
+      "aplazar",
+      "aplacé"
+     ],
+     "purple": [
+      "Pārcelšana",
+      "pārvešana",
+      "pārcelt"
+     ]
+    },
+    {
+     "blue": [
+      "extraviado",
+      "extraviar",
+      "posponer"
+     ],
+     "purple": [
+      "Atlikt",
+      "pazaudēt",
+      "Nolikt",
+      "nezināmā",
+      "vietā"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "trasladó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārcēla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Trasladaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizveda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aplazado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atlika"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Aplacé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atliku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extraviado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaut kur nolicis"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el traslado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pārvešana",
+       "transfērs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "posponer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atlikt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "extraviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nolikt nezināmā vietā",
+       "pazaudēt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "trasladar",
+      "aplazar"
+     ],
+     "purple": [
+      "Mainās vieta",
+      "mainās laiks"
+     ]
+    },
+    {
+     "blue": [
+      "el traslado",
+      "traslado"
+     ],
+     "purple": [
+      "Transfērs uz lidostu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "adelantar",
+      "Aplazar"
+     ],
+     "purple": [
+      "uz agrāku"
+     ]
+    },
+    {
+     "blue": [
+      "aplacé"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3085",
@@ -1605,7 +5250,183 @@
    "Indefinido 3. personā ar i: hirió, hirieron.",
    "Sportā biežāk saka lesionarse."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Hirieron",
+      "hirieron",
+      "herir"
+     ],
+     "purple": [
+      "ievainot",
+      "aizvainot"
+     ]
+    },
+    {
+     "blue": [
+      "hiriendo",
+      "hirieron",
+      "hiera",
+      "hiere",
+      "hiero",
+      "hirió",
+      "hieres",
+      "herimos",
+      "herís",
+      "hieren"
+     ]
+    },
+    {
+     "blue": [
+      "hacerse daño",
+      "lesionarse",
+      "lesionó",
+      "herida",
+      "herido"
+     ],
+     "purple": [
+      "Ievainotais",
+      "brūce",
+      "Sasisties",
+      "savainoties"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "heridos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ievainotie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hirió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ievainoja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizvainot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lesionó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "guva traumu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hecho daño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "savainojis"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "lesionarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gūt traumu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacerse daño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sasisties",
+       "savainoties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ofender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aizvainot"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "herir"
+     ],
+     "purple": [
+      "Aizvainot jūtas"
+     ]
+    },
+    {
+     "blue": [
+      "heridos"
+     ],
+     "purple": [
+      "Ievainotie"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hirieron",
+      "hirió"
+     ]
+    },
+    {
+     "blue": [
+      "lesionarse"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3086",
@@ -1679,7 +5500,190 @@
    "Ar ko saderinās — con: comprometerse con Ana.",
    "Compromiso nozīmē arī saistības, pienākumu: Tengo un compromiso."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se comprometió",
+      "comprometerse",
+      "prometida",
+      "prometido"
+     ],
+     "purple": [
+      "Līgavainis",
+      "līgava",
+      "saderināties"
+     ]
+    },
+    {
+     "blue": [
+      "anillo de compromiso",
+      "Comprometerse",
+      "el compromiso",
+      "comprometo",
+      "compromiso"
+     ],
+     "purple": [
+      "saistības",
+      "saderināšanās gredzens",
+      "apņemties",
+      "Saderināšanās"
+     ]
+    },
+    {
+     "blue": [
+      "comprometer",
+      "prometer"
+     ],
+     "purple": [
+      "Apsolīt",
+      "apdraudēt",
+      "kompromitēt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "comprometido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saderinājies"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anillo de compromiso",
+       "compromiso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saderināšanās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prometida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "līgavu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se comprometió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apņēmās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "compromiso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saistības"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "prometer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apsolīt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el compromiso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saderināšanās",
+       "saistības"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "casarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "precēties"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comprometerse"
+     ],
+     "purple": [
+      "Saderināties ar kādu"
+     ]
+    },
+    {
+     "blue": [
+      "comprometerse"
+     ],
+     "purple": [
+      "Apņemties"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "comprometerse"
+     ],
+     "purple": [
+      "saderinās"
+     ]
+    },
+    {
+     "blue": [
+      "Compromiso",
+      "compromiso"
+     ],
+     "purple": [
+      "saistības",
+      "pienākumu"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3087",
@@ -1752,7 +5756,181 @@
    "Pēc evitar que — subjuntivo: que entren.",
    "Evitar lieto bez prievārda: evitar algo (nevis evitar de algo)."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "evitar que",
+      "evitar",
+      "Evita",
+      "Evito",
+      "entre"
+     ],
+     "purple": [
+      "izvairīties",
+      "novērst"
+     ]
+    },
+    {
+     "blue": [
+      "inevitable",
+      "Evito"
+     ],
+     "purple": [
+      "Nenovēršams",
+      "izvairīties"
+     ]
+    },
+    {
+     "blue": [
+      "escapar de",
+      "esquivar",
+      "evitar"
+     ],
+     "purple": [
+      "Aizbēgt no",
+      "izvairīties no trieciena"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "evitar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izvairīties"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "evitar que",
+       "evitar",
+       "entren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neielidotu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Evita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Izvairies"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "evitar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neko nevaru padarīt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "inevitable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nenovēršams"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "impedir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nepieļaut"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "esquivar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izvairīties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "inevitable"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nenovēršams"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "evitar que",
+      "evitar"
+     ],
+     "purple": [
+      "Lai nenotiktu"
+     ]
+    },
+    {
+     "blue": [
+      "evitar"
+     ],
+     "purple": [
+      "Neko nevaru padarīt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "evitar que",
+      "entren",
+      "evitar"
+     ]
+    },
+    {
+     "blue": [
+      "Evitar",
+      "evitar"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3095",
@@ -1825,7 +6003,187 @@
    "Irse — ar se: me voy, se fue.",
    "Me voy de viaje — aizbraucu; estoy de viaje — esmu prom."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "irse de viaje",
+      "voy de viaje",
+      "viaje"
+     ],
+     "purple": [
+      "aizbraukt ceļojumā"
+     ]
+    },
+    {
+     "blue": [
+      "estar de viaje",
+      "se fue",
+      "viaje"
+     ],
+     "purple": [
+      "Būt ceļojumā"
+     ]
+    },
+    {
+     "blue": [
+      "irse de vacaciones",
+      "Buen viaje",
+      "viajar",
+      "viaje"
+     ],
+     "purple": [
+      "Ceļot",
+      "ceļojums",
+      "Laimīgu ceļu",
+      "doties atvaļinājumā"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vamos de viaje",
+       "viaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ceļojumā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "están de viaje",
+       "viaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ceļojumā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se fue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizbrauca"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "viajar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ceļot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Buen viaje",
+       "viaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Laimīgu ceļu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "viajar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ceļot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar de viaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "būt ceļojumā"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "irse de vacaciones"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "doties atvaļinājumā"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar de viaje",
+      "viaje"
+     ],
+     "purple": [
+      "Būt ceļojumā"
+     ]
+    },
+    {
+     "blue": [
+      "Buen viaje",
+      "viaje"
+     ],
+     "purple": [
+      "Laimīgu ceļu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "se fue",
+      "Irse"
+     ]
+    },
+    {
+     "blue": [
+      "voy de viaje",
+      "viaje",
+      "estoy"
+     ],
+     "purple": [
+      "aizbraucu",
+      "esmu prom"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3102",
@@ -1899,7 +6257,186 @@
    "El seguro — apdrošināšana; seguro (īpašības vārds) — drošs.",
    "Asegurar nozīmē arī apgalvot: Te lo aseguro."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "contratado un seguro",
+      "contratar un seguro",
+      "seguro de viaje",
+      "asegurada",
+      "asegurar",
+      "seguro"
+     ],
+     "purple": [
+      "apdrošināties",
+      "Apdrošināt kaut ko"
+     ]
+    },
+    {
+     "blue": [
+      "la aseguradora",
+      "seguro médico",
+      "aseguradora",
+      "la póliza",
+      "póliza",
+      "seguro",
+      "seguros"
+     ],
+     "purple": [
+      "Apdrošinātājs",
+      "polise",
+      "apdrošināšana"
+     ]
+    },
+    {
+     "blue": [
+      "Asegurar",
+      "aseguro"
+     ],
+     "purple": [
+      "apgalvot",
+      "garantēt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "contratado un seguro",
+       "seguro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apdrošinājis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asegurada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apdrošināta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "seguro médico",
+       "seguro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apdrošināšana"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aseguradora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apdrošinātājam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aseguro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apgalvoju"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "asegurar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apdrošināt",
+       "apgalvot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la póliza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "polise"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la aseguradora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apdrošinātājs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "seguro de viaje",
+      "seguro"
+     ],
+     "purple": [
+      "Ceļojuma apdrošināšana"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "seguro"
+     ],
+     "purple": [
+      "apdrošināšana",
+      "drošs"
+     ]
+    },
+    {
+     "blue": [
+      "Asegurar",
+      "aseguro"
+     ],
+     "purple": [
+      "apgalvot"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3103",
@@ -1972,7 +6509,172 @@
    "Nesaki asegurarse que; pareizi: asegurarse de que.",
    "Asegurarse — gan pārliecināties, gan apdrošināties."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "asegurarse de",
+      "cerciorarse",
+      "asegurarse",
+      "Asegúrate"
+     ],
+     "purple": [
+      "pārliecināties"
+     ]
+    },
+    {
+     "blue": [
+      "Asegurarse",
+      "asegurado"
+     ],
+     "purple": [
+      "apdrošināties"
+     ]
+    },
+    {
+     "purple": [
+      "pārbaudītu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "aseguramos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārbaudām"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se aseguró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārliecinājās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se cercioró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārliecinājās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asegurado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apdrošinājušies"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comprobado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārbaudīji"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "comprobar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pārbaudīt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar seguro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "būt drošam"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "asegurar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apgalvot",
+       "apdrošināt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Asegúrate"
+     ],
+     "purple": [
+      "Pārliecinies"
+     ]
+    },
+    {
+     "blue": [
+      "asegurarse"
+     ],
+     "purple": [
+      "Apdrošināties pret zādzību"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "asegurarse de",
+      "asegurarse"
+     ]
+    },
+    {
+     "blue": [
+      "Asegurarse"
+     ],
+     "purple": [
+      "pārliecināties",
+      "apdrošināties"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3104",
@@ -2046,7 +6748,175 @@
    "Tagadnē abastezco (zc), nevis abasteco.",
    "Aprūpēt cilvēku — cuidar, nevis abastecer."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "abastecer",
+      "abastece"
+     ],
+     "purple": [
+      "apgādāt"
+     ]
+    },
+    {
+     "blue": [
+      "abasteció",
+      "abastezca",
+      "abastezco",
+      "abastece"
+     ]
+    },
+    {
+     "blue": [
+      "el abastecimiento",
+      "abastecimiento",
+      "suministrar",
+      "cuidar"
+     ],
+     "purple": [
+      "Apgāde",
+      "Piegādāt",
+      "Aprūpēt cilvēku"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "abastecen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apgādā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abastece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apgādā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abastecimiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apgādes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suministra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piegādā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuida de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aprūpē"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "suministrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "piegādāt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "proveer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apgādāt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el abastecimiento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apgāde"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "abastecer"
+     ],
+     "purple": [
+      "apgādā"
+     ]
+    },
+    {
+     "blue": [
+      "abastecimiento"
+     ],
+     "purple": [
+      "Ūdensapgāde"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "abastezco"
+     ]
+    },
+    {
+     "blue": [
+      "abastecer",
+      "cuidar"
+     ],
+     "purple": [
+      "Aprūpēt cilvēku"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3105",
@@ -2119,7 +6989,170 @@
    "Ar se — apgādā pats sevi; bez se — apgādā citus.",
    "Tagadnē me abastezco (zc)."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "abastecerse",
+      "abastecemos"
+     ],
+     "purple": [
+      "apgādāties",
+      "sagādāt sev krājumus"
+     ]
+    },
+    {
+     "blue": [
+      "abastezca",
+      "abastezco",
+      "abastece",
+      "abastecer",
+      "abasteces"
+     ]
+    },
+    {
+     "blue": [
+      "llenar la despensa",
+      "hacer la compra",
+      "proveerse de"
+     ],
+     "purple": [
+      "iepirkties"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "abastecimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sagādājām"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abastece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzpilda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abastezco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iepērku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hacemos la compra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iepērkamies"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llenar la despensa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jāpapildina pieliekamais"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "proveerse de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apgādāties ar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacer la compra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iepirkties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el suministro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "piegāde"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "abastecerse"
+     ],
+     "purple": [
+      "Sagādāt krājumus"
+     ]
+    },
+    {
+     "blue": [
+      "hacer la compra"
+     ],
+     "purple": [
+      "Iepirkt pārtiku"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "apgādā"
+     ]
+    },
+    {
+     "blue": [
+      "abastezco"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3110",
@@ -2192,7 +7225,178 @@
    "Tagadnē ue: refuerzo, refuerza.",
    "Indefinido 1. personā: reforcé (z → c)."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reforzar"
+     ],
+     "purple": [
+      "pastiprināt",
+      "nostiprināt"
+     ]
+    },
+    {
+     "blue": [
+      "refuerce",
+      "refuerza",
+      "refuerzo",
+      "reforcé",
+      "refuerzas",
+      "reforzamos",
+      "reforzáis",
+      "refuerzan"
+     ]
+    },
+    {
+     "blue": [
+      "subir el volumen",
+      "el refuerzo",
+      "fortalecer",
+      "refuerzos",
+      "refuerzo"
+     ],
+     "purple": [
+      "Pastiprinājums",
+      "papildspēki",
+      "Stiprināt",
+      "uzgriezt skaļāk"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reforzar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pastiprinās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reforzar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nostiprināt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Reforcé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nostiprināju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "refuerzos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "papildspēki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sube el volumen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Uzgriez skaļāk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fortalecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stiprināt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el refuerzo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pastiprinājums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aumentar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "palielināt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "refuerzos"
+     ],
+     "purple": [
+      "Papildspēki"
+     ]
+    },
+    {
+     "blue": [
+      "subir el volumen"
+     ],
+     "purple": [
+      "Uzgriezt skaļāk"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "refuerza",
+      "refuerzo"
+     ]
+    },
+    {
+     "blue": [
+      "reforcé"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3115",
@@ -2265,7 +7469,178 @@
    "Tagadnē ie: defiendo, defiende; nevis defendo.",
    "Personu ievada a: defender a alguien."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "defender",
+      "defiende"
+     ],
+     "purple": [
+      "aizstāvēt",
+      "aizsargāt"
+     ]
+    },
+    {
+     "blue": [
+      "defienden",
+      "defendió",
+      "defienda",
+      "defiendo",
+      "defiendes",
+      "defiende",
+      "defendemos",
+      "defendéis",
+      "defendí"
+     ]
+    },
+    {
+     "blue": [
+      "abogado defensor",
+      "la defensa",
+      "defender",
+      "defensa"
+     ],
+     "purple": [
+      "Aizsardzība",
+      "aizstāvis tiesā",
+      "Aizstāvēt disertāciju"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "defienden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizstāv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "defiendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizstāvu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "defendió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizstāvēja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "defiendas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jāaizstāv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "defensa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizsardzībā"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "proteger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aizsargāt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la defensa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aizsardzība"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "atacar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzbrukt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "defender"
+     ],
+     "purple": [
+      "Aizstāvēt disertāciju"
+     ]
+    },
+    {
+     "blue": [
+      "abogado defensor"
+     ],
+     "purple": [
+      "Aizstāvis tiesā"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "defiendo",
+      "defiende"
+     ]
+    },
+    {
+     "blue": [
+      "defender"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3116",
@@ -2337,7 +7712,169 @@
    "Ar se — aizstāv sevi; bez se — aizstāv citu.",
    "Tagadnē ie: me defiendo."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se defendió",
+      "defenderse"
+     ],
+     "purple": [
+      "aizstāvēties"
+     ]
+    },
+    {
+     "blue": [
+      "defienda",
+      "defiende",
+      "defiendo",
+      "defender",
+      "defiendes"
+     ]
+    },
+    {
+     "blue": [
+      "arreglárselas",
+      "defenderse",
+      "defiendo"
+     ],
+     "purple": [
+      "tikt galā"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se defendió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizstāvējās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "defenderse"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizstāvēt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "defiendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tieku galā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "defiende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tiek galā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arreglo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tikšu galā"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "arreglárselas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tikt galā"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "protegerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aizsargāties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rendirse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "padoties"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "defiendo"
+     ],
+     "purple": [
+      "Spēju sarunāties angliski"
+     ]
+    },
+    {
+     "blue": [
+      "arreglárselas"
+     ],
+     "purple": [
+      "Tikt galā"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "aizstāv"
+     ]
+    },
+    {
+     "blue": [
+      "defiendo"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3119",
@@ -2410,7 +7947,180 @@
    "Ar se un con: me llevo bien con él.",
    "Bez bien vai mal llevarse nozīmē paņemt līdzi."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llevarse bien",
+      "llevarse",
+      "llevo"
+     ],
+     "purple": [
+      "labi saprasties",
+      "sadzīvot ar kādu"
+     ]
+    },
+    {
+     "blue": [
+      "llevarse mal",
+      "llevarse",
+      "Llevar",
+      "llevo",
+      "llevas",
+      "llevan"
+     ]
+    },
+    {
+     "blue": [
+      "hacer buenas migas",
+      "entenderse",
+      "caer bien",
+      "amiga"
+     ],
+     "purple": [
+      "patīk"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "llevas bien"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sadzīvo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevan muy mal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nesaprotas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevan bien"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sadzīvo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cae muy bien"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "patīk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hicieron buenas migas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sadraudzējās"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "caer bien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "patikt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entenderse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saprasties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llevarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "paņemt sev",
+       "aiznest"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "llevarse bien",
+      "llevarse"
+     ],
+     "purple": [
+      "Labi saprasties"
+     ]
+    },
+    {
+     "blue": [
+      "bien"
+     ],
+     "purple": [
+      "Viņš man patīk"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "llevo",
+      "bien"
+     ]
+    },
+    {
+     "blue": [
+      "llevarse",
+      "bien"
+     ],
+     "purple": [
+      "paņemt līdzi"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3121",
@@ -2482,7 +8192,182 @@
    "Representar — pārstāvēt vai attēlot; aizvietot prombūtnē — sustituir.",
    "Sustituir lokās ar y: sustituyo, sustituyó."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "representar",
+      "Representa",
+      "representa"
+     ],
+     "purple": [
+      "pārstāvēt",
+      "nozīmēt"
+     ]
+    },
+    {
+     "blue": [
+      "el representante",
+      "representante",
+      "representar"
+     ],
+     "purple": [
+      "Pārstāvis",
+      "Iestudēt",
+      "spēlēt lugu"
+     ]
+    },
+    {
+     "blue": [
+      "sustituir",
+      "sustituyo"
+     ],
+     "purple": [
+      "Aizvietot kolēģi prombūtnes laikā"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "representa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārstāv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "representará"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārstāvēs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "representa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nozīmē"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sustituyo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizvietoju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "representante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārstāvi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sustituir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aizvietot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el representante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pārstāvis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "significar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nozīmēt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sustituir"
+     ],
+     "purple": [
+      "Aizvietot kolēģi"
+     ]
+    },
+    {
+     "blue": [
+      "el representante",
+      "representante"
+     ],
+     "purple": [
+      "Pārstāvis"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Representar",
+      "sustituir"
+     ],
+     "purple": [
+      "aizvietot prombūtnē",
+      "pārstāvēt",
+      "attēlot"
+     ]
+    },
+    {
+     "blue": [
+      "Sustituir",
+      "sustituyo",
+      "sustituyó"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3126",
@@ -2552,7 +8437,189 @@
    "Pariente nenozīmē „vecāki” — vecāki ir padres.",
    "Familiar ir arī īpašības vārds — pazīstams: Me suena familiar."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pariente lejano",
+      "el pariente",
+      "pariente"
+     ],
+     "purple": [
+      "Radiniece",
+      "radinieks"
+     ]
+    },
+    {
+     "blue": [
+      "pariente lejano",
+      "el familiar",
+      "familiares",
+      "parientes",
+      "familiar",
+      "pariente"
+     ],
+     "purple": [
+      "Tuvs / tāls radinieks"
+     ]
+    },
+    {
+     "blue": [
+      "la familia",
+      "los padres",
+      "parientes",
+      "familia",
+      "padres"
+     ],
+     "purple": [
+      "Visa ģimene",
+      "Vecāki"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "parientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "radinieki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pariente lejano",
+       "pariente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "radinieks"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "familiares"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "radinieki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "padres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vecāki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "familiares"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "radinieki"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el familiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "radinieks"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los padres"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vecāki"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la familia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ģimene"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pariente lejano",
+      "pariente"
+     ],
+     "purple": [
+      "Tāls radinieks"
+     ]
+    },
+    {
+     "blue": [
+      "familiares",
+      "parientes"
+     ],
+     "purple": [
+      "Radinieki"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Pariente",
+      "padres"
+     ],
+     "purple": [
+      "vecāki"
+     ]
+    },
+    {
+     "blue": [
+      "Familiar",
+      "familiar"
+     ],
+     "purple": [
+      "pazīstams"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3128",
@@ -2625,7 +8692,184 @@
    "Sajaukt sastāvdaļas nav confundir — tas ir mezclar.",
    "Confundirse de + lietvārds: me confundí de número."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "confundir",
+      "confundí"
+     ],
+     "purple": [
+      "sajaukt"
+     ]
+    },
+    {
+     "blue": [
+      "la confusión",
+      "Confundirse",
+      "confusión",
+      "confundí",
+      "confuso"
+     ],
+     "purple": [
+      "Apjukums",
+      "pārpratums",
+      "neskaidrs",
+      "kļūdīties",
+      "sajaukt",
+      "sajaucu"
+     ]
+    },
+    {
+     "blue": [
+      "equivocarse",
+      "confundir",
+      "confunden"
+     ],
+     "purple": [
+      "Kļūdīties",
+      "Samulsināt kādu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "confundo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sajaucu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confundas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nesajauc"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confundido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sajaucu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sajukums"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confusas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neskaidras"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "equivocarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kļūdīties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mezclar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sajaukt kopā"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la confusión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sajukums",
+       "pārpratums"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "confundir"
+     ],
+     "purple": [
+      "sajauc"
+     ]
+    },
+    {
+     "blue": [
+      "mezclar"
+     ],
+     "purple": [
+      "Sajaukt kopā"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "confundir",
+      "mezclar"
+     ],
+     "purple": [
+      "Sajaukt"
+     ]
+    },
+    {
+     "blue": [
+      "Confundirse",
+      "confundí"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3132",
@@ -2696,7 +8940,174 @@
    "Nesaki renunciar de; pareizi: renunciar a.",
    "Noraidīt piedāvājumu — rechazar; atteikties no tiesībām, mantojuma — renunciar a."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "renunciar a",
+      "Renunció"
+     ],
+     "purple": [
+      "atteikties no kaut kā"
+     ]
+    },
+    {
+     "blue": [
+      "la renuncia",
+      "Renuncié",
+      "renuncia"
+     ],
+     "purple": [
+      "Atteikšanās"
+     ]
+    },
+    {
+     "blue": [
+      "prescindir de",
+      "dejar de"
+     ],
+     "purple": [
+      "Iztikt bez",
+      "Pārtraukt kaut ko darīt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "renunciar a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atteikties"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Renunció"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atteicās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "renunciado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atteicies"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prescindir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iztikt bez"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dejado de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atmetis"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "prescindir de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iztikt bez"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dejar de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pārstāt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la renuncia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atteikšanās",
+       "atlūgums"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "renunciar a"
+     ]
+    },
+    {
+     "blue": [
+      "prescindir de"
+     ],
+     "purple": [
+      "Iztikt bez"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "renunciar a"
+     ]
+    },
+    {
+     "blue": [
+      "renunciar a",
+      "rechazar"
+     ],
+     "purple": [
+      "Noraidīt piedāvājumu",
+      "atteikties no tiesībām",
+      "mantojuma"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3148",
@@ -2770,7 +9181,186 @@
    "Tagadnē ue: demuestro, demuestra.",
    "Politiska demonstrācija nav demostración — tā ir manifestación."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "demostrar",
+      "demostró"
+     ],
+     "purple": [
+      "parādīt",
+      "demonstrēt",
+      "pierādīt"
+     ]
+    },
+    {
+     "blue": [
+      "demuestran",
+      "demuestro",
+      "demostró",
+      "demuestras",
+      "demuestra",
+      "demostramos",
+      "demostráis",
+      "demuestre",
+      "demostré"
+     ]
+    },
+    {
+     "blue": [
+      "la demostración",
+      "demostración",
+      "enseñar",
+      "mostrar",
+      "probar"
+     ],
+     "purple": [
+      "Demonstrējums",
+      "Vienkārši parādīt",
+      "Pierādīt ar faktiem"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "demostró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "parādīja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demostración"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "demonstrēja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demuestran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pierāda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demuestres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pierādi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enseño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "parādīšu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "parādīt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "probar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pierādīt",
+       "pamēģināt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la demostración"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "demonstrējums"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "demostrar"
+     ],
+     "purple": [
+      "Parādīt",
+      "kā darbojas"
+     ]
+    },
+    {
+     "blue": [
+      "enseñar",
+      "mostrar"
+     ],
+     "purple": [
+      "Parādīt fotogrāfijas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "demuestro",
+      "demuestra"
+     ]
+    },
+    {
+     "blue": [
+      "demostración"
+     ],
+     "purple": [
+      "demonstrācija"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3150",
@@ -2842,7 +9432,184 @@
    "Disponible ar estar — pieejams tagad.",
    "Ikdienā „ir” saka ar hay, nevis existente."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "está disponible",
+      "disponible",
+      "existentes",
+      "existente"
+     ],
+     "purple": [
+      "esošs",
+      "Pieejams",
+      "brīvs lietošanai"
+     ]
+    },
+    {
+     "blue": [
+      "Está disponible",
+      "Disponible",
+      "disponible"
+     ],
+     "purple": [
+      "pieejamību"
+     ]
+    },
+    {
+     "blue": [
+      "agotado",
+      "Quedan",
+      "quedar",
+      "Hay",
+      "hay"
+     ],
+     "purple": [
+      "Vēl ir palicis",
+      "Izpārdots",
+      "ir, atrodas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "existentes",
+       "Hay"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Esošās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disponible"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pieejama"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "está disponible",
+       "disponible"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pieejams"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Quedan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agotado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izpārdots"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "haber (hay)"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "būt",
+       "atrasties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quedar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "palikt pāri"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "agotado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izpārdots",
+       "ļoti noguris"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar disponible",
+      "disponible"
+     ],
+     "purple": [
+      "Pieejams"
+     ]
+    },
+    {
+     "blue": [
+      "Quedan"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Disponible"
+     ],
+     "purple": [
+      "pieejams tagad"
+     ]
+    },
+    {
+     "blue": [
+      "existente",
+      "hay"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3152",
@@ -2917,7 +9684,179 @@
    "Ocurrir nozīmē notikt; „man ienāca prātā” — se me ocurrió.",
    "Ikdienā biežāk saka pasar."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ocurrir",
+      "ocurre",
+      "pasar"
+     ],
+     "purple": [
+      "gadīties",
+      "notikt"
+     ]
+    },
+    {
+     "blue": [
+      "ocurrió",
+      "suceder",
+      "ocurre"
+     ]
+    },
+    {
+     "blue": [
+      "aparecer",
+      "aparece",
+      "parecer",
+      "parece"
+     ],
+     "purple": [
+      "Parādīties",
+      "Likties",
+      "šķist"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ocurrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "notika"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ocurren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gadās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ocurrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "notika"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aparece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nav"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "liekas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pasar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "notikt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "suceder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "notikt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aparecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "parādīties"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ocurrió",
+      "pasó"
+     ],
+     "purple": [
+      "notika"
+     ]
+    },
+    {
+     "blue": [
+      "parece"
+     ],
+     "purple": [
+      "Man liekas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "se me ocurrió",
+      "Ocurrir",
+      "ocurrió"
+     ],
+     "purple": [
+      "notikt",
+      "man ienāca prātā"
+     ]
+    },
+    {
+     "blue": [
+      "pasar"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3160",
@@ -2990,7 +9929,178 @@
    "Nesaki preveer; pareizi: prever (lokās kā ver).",
    "Participio — previsto."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "previsto",
+      "prever",
+      "previó"
+     ],
+     "purple": [
+      "paredzēt"
+     ]
+    },
+    {
+     "blue": [
+      "previsto",
+      "prevea",
+      "previó",
+      "prevén",
+      "prevé",
+      "preví",
+      "preveo",
+      "prevés",
+      "prevemos",
+      "prevéis"
+     ]
+    },
+    {
+     "blue": [
+      "la previsión",
+      "previsión",
+      "previsto"
+     ],
+     "purple": [
+      "Paredzēts",
+      "ieplānots",
+      "prognoze"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "previsto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Paredzēts"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prever"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paredzēt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "previsto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paredzēts"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "previsión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prognozi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prevén"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paredz"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "planear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plānot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la previsión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prognoze"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "imprevisto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "neparedzēts"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "previsto"
+     ],
+     "purple": [
+      "Kā paredzēts"
+     ]
+    },
+    {
+     "blue": [
+      "la previsión",
+      "previsión"
+     ],
+     "purple": [
+      "prognoze"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "prever"
+     ]
+    },
+    {
+     "blue": [
+      "previsto"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3165",
@@ -3062,7 +10172,188 @@
    "Iepazīstināšana ar cilvēkiem ir presentación, nevis representación.",
    "Daudzskaitlī representaciones — bez zīmes."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la representación",
+      "representación",
+      "la función",
+      "función",
+      "la idea",
+      "ni idea",
+      "idea"
+     ],
+     "purple": [
+      "izrāde",
+      "Priekšstats prātā"
+     ]
+    },
+    {
+     "blue": [
+      "la presentación",
+      "la imaginación",
+      "presentaciones",
+      "presentación",
+      "imaginación"
+     ],
+     "purple": [
+      "Iepazīstināšana ar cilvēkiem",
+      "Iztēle"
+     ]
+    },
+    {
+     "blue": [
+      "imaginarse",
+      "Ni idea",
+      "idea"
+     ],
+     "purple": [
+      "Ne jausmas",
+      "Iztēloties"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "La representación",
+       "representación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Izrāde"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "función"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izrādi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ni idea",
+       "idea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nav ne jausmas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "idea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "priekšstats"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presentaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iepazīstināšanas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la función"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izrāde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la presentación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iepazīstināšana",
+       "prezentācija"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la imaginación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iztēle"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Ni idea",
+      "idea"
+     ],
+     "purple": [
+      "Ne jausmas"
+     ]
+    },
+    {
+     "blue": [
+      "presentaciones"
+     ],
+     "purple": [
+      "Iepazīstināt cilvēkus"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "representación",
+      "presentación"
+     ],
+     "purple": [
+      "Iepazīstināšana"
+     ]
+    },
+    {
+     "blue": [
+      "representaciones"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3170",
@@ -3136,7 +10427,176 @@
    "Pareizi: prefiero el té al café (ar a, nevis que).",
    "Indefinido 3. personā ar i: prefirió."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Prefiero",
+      "preferir"
+     ],
+     "purple": [
+      "dot priekšroku"
+     ]
+    },
+    {
+     "blue": [
+      "prefiriendo",
+      "prefirieron",
+      "prefieres",
+      "prefiera",
+      "prefiero",
+      "prefirió",
+      "prefiere",
+      "preferimos",
+      "preferís",
+      "prefieren"
+     ]
+    },
+    {
+     "blue": [
+      "preferido",
+      "Prefiero",
+      "favorito",
+      "preferir"
+     ],
+     "purple": [
+      "Mīļākais"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Prefieres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "labāk gribi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Prefiero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vairāk patīk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Prefirió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izvēlējās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Prefiero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Labāk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "preferida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mīļākā"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "más bien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "drīzāk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "favorito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mīļākais"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la preferencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "priekšroka"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "preferir"
+     ],
+     "purple": [
+      "A nekā B"
+     ]
+    },
+    {
+     "blue": [
+      "Prefiero"
+     ],
+     "purple": [
+      "Labāk",
+      "lai tu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "prefiero"
+     ]
+    },
+    {
+     "blue": [
+      "prefirió"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3172",
@@ -3208,7 +10668,200 @@
    "La guardia — sardze, dežūra; el guardia — sargs (cilvēks).",
    "De guardia lieto ar estar: estoy de guardia."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hacer guardia",
+      "de guardia",
+      "la guardia",
+      "guardia"
+     ],
+     "purple": [
+      "Dežurēt",
+      "sardze",
+      "dežūra",
+      "sardzē"
+     ]
+    },
+    {
+     "blue": [
+      "farmacia de guardia",
+      "Guardia Civil",
+      "de guardia",
+      "la Guardia",
+      "la guardia",
+      "Guardia",
+      "guardia"
+     ],
+     "purple": [
+      "Dežūraptieka",
+      "Kā persona"
+     ]
+    },
+    {
+     "blue": [
+      "guardia de seguridad",
+      "el vigilante",
+      "vigilante",
+      "guardia"
+     ],
+     "purple": [
+      "Apsargs",
+      "Būt piesardzīgam"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "farmacia de guardia",
+       "de guardia",
+       "guardia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dežūraptieka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de guardia",
+       "guardia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dežurē"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guardia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sardzē"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guardia de seguridad",
+       "guardia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Apsargs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Guardia Civil",
+       "La Guardia",
+       "Guardia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Civilgvarde"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vigilante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apsargs",
+       "uzraugs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el turno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "maiņa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vigilancia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzraudzība"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "farmacia de guardia",
+      "de guardia",
+      "guardia"
+     ],
+     "purple": [
+      "Dežūraptieka"
+     ]
+    },
+    {
+     "blue": [
+      "de guardia",
+      "guardia"
+     ],
+     "purple": [
+      "Dežurēt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "La guardia",
+      "guardia"
+     ],
+     "purple": [
+      "sardze",
+      "dežūra",
+      "sargs"
+     ]
+    },
+    {
+     "blue": [
+      "De guardia",
+      "de guardia",
+      "guardia"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3173",
@@ -3280,7 +10933,179 @@
    "Būt nomodā — estar despierto (ar estar).",
    "Vigilar que + subjuntivo: Vigila que no se caiga."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estar despierto",
+      "despierto"
+     ],
+     "purple": [
+      "būt nomodā"
+     ]
+    },
+    {
+     "blue": [
+      "vigilar",
+      "Vigila",
+      "velar",
+      "Veló"
+     ],
+     "purple": [
+      "Uzraudzīt",
+      "pieskatīt",
+      "nomodā"
+     ]
+    },
+    {
+     "blue": [
+      "trasnochar",
+      "insomnio"
+     ],
+     "purple": [
+      "Vēlu iet gulēt",
+      "bezmiegs"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "despierto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nomodā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sēdēja pie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vigila"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sargā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trasnochar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iet gulēt vēlu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "insomnio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bezmiegs"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "velar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "būt nomodā"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vigilar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzraudzīt",
+       "pieskatīt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "trasnochar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iet gulēt vēlu"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "despierto"
+     ],
+     "purple": [
+      "nomodā"
+     ]
+    },
+    {
+     "blue": [
+      "vigilar"
+     ],
+     "purple": [
+      "Pieskatīt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar despierto",
+      "despierto"
+     ],
+     "purple": [
+      "Būt nomodā"
+     ]
+    },
+    {
+     "blue": [
+      "Vigilar",
+      "Vigila"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3178",
@@ -3355,7 +11180,187 @@
    "El arma, bet esta arma un el arma cargada (nevis este arma, cargado).",
    "Daudzskaitlī — las armas."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el arma",
+      "un arma",
+      "arma"
+     ],
+     "purple": [
+      "ierocis"
+     ]
+    },
+    {
+     "blue": [
+      "esta arma",
+      "el arma",
+      "armas",
+      "arma"
+     ]
+    },
+    {
+     "blue": [
+      "arma de fuego",
+      "arma blanca",
+      "el ejército",
+      "ejército",
+      "armarse",
+      "arma"
+     ],
+     "purple": [
+      "Aukstais ierocis",
+      "šaujamierocis",
+      "Bruņoties",
+      "ierocis",
+      "armija"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "El arma",
+       "arma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ierocis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arma blanca",
+       "un arma",
+       "arma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ieroci"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "armas de fuego",
+       "armas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Šaujamieročus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ierocis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Esta arma",
+       "arma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ierocis"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el hacha"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cirvis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pistola"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pistole"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ejército"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "armija"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "arma de fuego",
+      "arma"
+     ],
+     "purple": [
+      "Šaujamierocis"
+     ]
+    },
+    {
+     "blue": [
+      "arma blanca",
+      "arma"
+     ],
+     "purple": [
+      "Aukstais ierocis"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "esta arma",
+      "El arma",
+      "el arma",
+      "arma",
+      "este"
+     ]
+    },
+    {
+     "blue": [
+      "armas"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3189",
@@ -3428,7 +11433,177 @@
    "Ar se — sasildās pats; bez se — sasilda kaut ko.",
    "Tagadnē ie: me caliento, se calienta."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "calentarse",
+      "calentamos"
+     ],
+     "purple": [
+      "sasildīties",
+      "sasilda"
+     ]
+    },
+    {
+     "blue": [
+      "calientan",
+      "calienta",
+      "caliente",
+      "caliento",
+      "calientas",
+      "calentamos",
+      "calentáis"
+     ]
+    },
+    {
+     "blue": [
+      "entrar en calor",
+      "abrigarse",
+      "calienta"
+     ],
+     "purple": [
+      "Sasilt pēc aukstuma",
+      "silti saģērbties",
+      "sakarst"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "caliento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sildu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calientan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sildās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrar en calor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sasiltu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abrigarse"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jāsaģērbjas silti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calienta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sakarst"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entrar en calor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sasilt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "abrigarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "silti saģērbties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enfriarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atdzist"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entrar en calor",
+      "calentarse"
+     ],
+     "purple": [
+      "Sasildīties"
+     ]
+    },
+    {
+     "blue": [
+      "abrigarse"
+     ],
+     "purple": [
+      "Silti saģērbties"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "sasildās",
+      "sasilda"
+     ]
+    },
+    {
+     "blue": [
+      "calienta",
+      "caliento"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3208",
@@ -3499,7 +11674,180 @@
    "Ja ni ir aiz darbības vārda, vajag no: No como ni bebo.",
    "Ja ni… ni ir pirms darbības vārda, no nelieto: Ni come ni bebe."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ni… ni",
+      "Ni",
+      "ni"
+     ],
+     "purple": [
+      "ne… ne"
+     ]
+    },
+    {
+     "blue": [
+      "Ni siquiera",
+      "tampoco",
+      "ni yo",
+      "Ni",
+      "ni"
+     ],
+     "purple": [
+      "pat ne",
+      "es arī ne"
+     ]
+    },
+    {
+     "blue": [
+      "Ni hablar",
+      "Ni",
+      "ni"
+     ],
+     "purple": [
+      "Nekādā gadījumā"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ni"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ni",
+       "ni"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ne",
+       "ne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ni siquiera",
+       "Ni"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ni hablar",
+       "Ni"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nekādā gadījumā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ni a mí",
+       "Ni"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Man arī ne"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tampoco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "arī ne"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ni siquiera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pat ne"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "o… o"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vai nu… vai"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ni… ni",
+      "ni"
+     ]
+    },
+    {
+     "blue": [
+      "Ni hablar",
+      "Ni"
+     ],
+     "purple": [
+      "Nekādā gadījumā"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ni"
+     ]
+    },
+    {
+     "blue": [
+      "ni… ni",
+      "Ni",
+      "ni"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3217",
@@ -3573,7 +11921,180 @@
    "Ar se — atteikties; bez se — noliegt.",
    "Tagadnē ie: me niego; indefinido me negué (g → gu)."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "negarse a",
+      "negarse",
+      "niega"
+     ],
+     "purple": [
+      "atteikties kaut ko darīt"
+     ]
+    },
+    {
+     "blue": [
+      "niegue",
+      "negué",
+      "niega",
+      "niego",
+      "niegas",
+      "negamos",
+      "negáis",
+      "niegan"
+     ]
+    },
+    {
+     "blue": [
+      "la negativa",
+      "negativa",
+      "rechazar",
+      "negar",
+      "Negó"
+     ],
+     "purple": [
+      "Noraidīt piedāvājumu",
+      "Atteikums",
+      "noliegt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "niega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atsakās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "negué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atteicos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "negaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atteicās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Negó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "noliedza"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "negativa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atteikumu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "negar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "noliegt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rechazar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "noraidīt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la negativa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atteikums"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "negarse a",
+      "negarse"
+     ],
+     "purple": [
+      "Atteikties kaut ko darīt"
+     ]
+    },
+    {
+     "blue": [
+      "negar"
+     ],
+     "purple": [
+      "Noliegt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "atteikties",
+      "noliegt"
+     ]
+    },
+    {
+     "blue": [
+      "negué",
+      "niego"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "b1:3227",
@@ -3643,6 +12164,179 @@
    "Radioviļņi ir ondas, nevis olas.",
    "Ola raksta bez h."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ola de calor",
+      "ola de frío",
+      "la ola",
+      "olas",
+      "ola"
+     ],
+     "purple": [
+      "aukstuma vilnis",
+      "vilnis"
+     ]
+    },
+    {
+     "blue": [
+      "hola",
+      "olas"
+     ],
+     "purple": [
+      "sveiki"
+     ]
+    },
+    {
+     "blue": [
+      "la oleada",
+      "la onda",
+      "oleada",
+      "onda"
+     ],
+     "purple": [
+      "radio",
+      "Liels daudzums uzreiz"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "olas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Viļņi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "olas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viļņiem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ola de calor",
+       "ola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vilnis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "onda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viļņos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oleada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vilnis"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la onda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vilnis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la oleada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vilnis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hola"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sveiki"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ola de calor",
+      "ola"
+     ],
+     "purple": [
+      "Karstuma vilnis"
+     ]
+    },
+    {
+     "blue": [
+      "hola",
+      "ola"
+     ],
+     "purple": [
+      "Vilnis",
+      "sveiki"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "olas",
+      "ondas"
+     ]
+    },
+    {
+     "blue": [
+      "Ola"
+     ]
+    }
+   ]
+  }
  }
 ]

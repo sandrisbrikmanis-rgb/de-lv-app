@@ -10,6 +10,7 @@ Spānijas kurss paliek pamats. Šeit ir TIKAI tie ieraksti, kur Meksikā saka ci
 - `kartites.tsv` — 1239 vietas 565 skaidrojošajās kartītēs (no 1300): `id`, `lauks`, `es`, `mx`, `veids`, `drosiba`, `pamats`. Lauks: `es` galvenais vārds, `forms` formas (atdala ` | `), `e0`–`e4` piemērs, `c0`–`c2` salīdzinājuma piemērs (daļa pirms „ – ”), `w0`–`w2` salīdzinājuma vārds. Spāņu teksts visās 32 valodās ir vienāds, tāpēc vienu reizi derīgs visām.
 - `kartites-pamati.tsv` — katrs vārdu pāris, uz ko balstās kartīšu izmaiņas, ar avotu; `pamats` atsaucas uz to.
 - `teksti/<l>.json` — kartīšu skaidrojumi 32 valodās: 343 kartītes, TIKAI mainītie lauki (`explanation`, `tip`, `important` — pilns saraksts; `comparison` — pēc numura: vai nu tikai `meaning`, vai pilns `word`, `meaning`, `example`). Pārējos laukus ņem no `cards/<l>/`, spāņu teikumus — no `kartites.tsv`. Lauku kopai visās valodās jābūt vienādai (pārbauda skripts). Latviešu tekstu lietotājs var labot jebkurā laikā; tad labojumu ieliek visās valodās.
+- `akcenti-es.json` — krāsu akcenti mainītajiem spāņu piemēriem (zilie) un salīdzinājuma vārdiem (zaļie), kopīgi visām valodām; `akcenti/<l>.json` — akcenti tieši tiem laukiem, kas ir `teksti/<l>.json`. Pārējos ņem no `cards/<l>/`. Mainot tekstu, jāmaina arī akcenti; pārbaude `python3 courses/es/tools/check_accents.py`.
 - `kartites-teksti.tsv` — darba saraksts ar 355 kartītēm, kuru skaidrojumi bija jāpārskata (PABEIGTS 2026-12-17; 12 kartītēs teksts der abiem variantiem).
 - `veids`: M — jāmaina (Meksikā nelieto, cita nozīme vai rupjš), P — ieteicams (saprot, bet saka citādi), R — cita rakstība, uzsvars vai dzimte.
 - `drosiba`: A — avots norāda Meksiku vai Ameriku, vai ir no Meksikas; B — vārdnīcā sinonīms bez Meksikas atzīmes.
@@ -27,4 +28,4 @@ Spānijas kurss paliek pamats. Šeit ir TIKAI tie ieraksti, kur Meksikā saka ci
 - Kartītēs saliktā pagātne (he comprado) atstāta: Meksikā to saprot, bet par nesen notikušo biežāk saka compré.
 
 ## Vēl nav (arī Spānijas kursam)
-- sectionAccents, gramatikas kartītes, 21 nodarbība, audio, varianta izvēle lietotnē.
+- audio, varianta izvēle lietotnē.

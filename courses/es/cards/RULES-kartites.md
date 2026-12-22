@@ -17,7 +17,7 @@ Lietotāja lēmumi 2026-12-08: formāts kā vācu kartītēm; **raksta Claude pa
   tip: [2], important: [2],
   check: "" | "īss iemesls, kāpēc lietotājam jāpaskatās" }
 ```
-`sectionAccents` ģenerē skripts no `forms` (zils = spāņu vārds) pirms ievietošanas lietotnē.
+`sectionAccents` ir visās 32 valodās, arī `cards/lv` (2026-12-22): zils = spāņu vārds, violets = izejas valodas nozīme, zaļš = salīdzinājuma vārds. Mainot kartītes tekstu, jāmaina arī akcenti; pārbaude visām valodām un Meksikai: `python3 courses/es/tools/check_accents.py` (0 kļūdu).
 
 ## Saturs
 - Kartīte skaidro **spāņu** vārdu latviešu lasītājam: nozīme, formas, konstrukcija, tipiskā kļūda. Iemesls kartītei (`card` kods/`note`) jāatspoguļo skaidrojumā un „Svarīgi”.

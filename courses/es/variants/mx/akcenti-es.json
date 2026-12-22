@@ -1,0 +1,6312 @@
+{
+ "a1:6": {
+  "examples": {
+   "0": {
+    "blue": [
+     "pequeño"
+    ]
+   }
+  }
+ },
+ "a1:17": {
+  "examples": {
+   "3": {
+    "blue": [
+     "a partir de"
+    ]
+   }
+  }
+ },
+ "a1:18": {
+  "examples": {
+   "2": {
+    "blue": [
+     "la tarde",
+     "tarde"
+    ]
+   },
+   "3": {
+    "blue": [
+     "la noche"
+    ]
+   }
+  }
+ },
+ "a1:20": {
+  "examples": {
+   "0": {
+    "blue": [
+     "en la tarde"
+    ]
+   },
+   "1": {
+    "blue": [
+     "En la tarde"
+    ]
+   },
+   "4": {
+    "blue": [
+     "en la tarde"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "en la mañana"
+    ]
+   },
+   "1": {
+    "green": [
+     "en la noche"
+    ]
+   }
+  }
+ },
+ "a1:28": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Llegamos"
+    ]
+   }
+  }
+ },
+ "a1:30": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Me pongo"
+    ]
+   }
+  }
+ },
+ "a1:57": {
+  "examples": {
+   "3": {
+    "blue": [
+     "de"
+    ]
+   }
+  }
+ },
+ "a1:68": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Te bañas"
+    ]
+   },
+   "2": {
+    "blue": [
+     "Me baño"
+    ]
+   },
+   "3": {
+    "blue": [
+     "baña"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "bañarse"
+    ]
+   }
+  }
+ },
+ "a1:77": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Comenzó"
+    ]
+   }
+  }
+ },
+ "a1:93": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Aquí tiene"
+    ]
+   }
+  }
+ },
+ "a1:101": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Quedé de verme"
+    ]
+   }
+  }
+ },
+ "a1:102": {
+  "examples": {
+   "0": {
+    "blue": [
+     "lápiz"
+    ]
+   },
+   "1": {
+    "blue": [
+     "lápiz"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "la pluma"
+    ]
+   }
+  }
+ },
+ "a1:106": {
+  "examples": {
+   "4": {
+    "blue": [
+     "necesita"
+    ]
+   }
+  }
+ },
+ "a1:132": {
+  "comparison": {
+   "2": {
+    "green": [
+     "de ustedes"
+    ]
+   }
+  }
+ },
+ "a1:149": {
+  "comparison": {
+   "2": {
+    "green": [
+     "ustedes"
+    ]
+   }
+  }
+ },
+ "a1:150": {
+  "examples": {
+   "2": {
+    "blue": [
+     "puede"
+    ]
+   }
+  }
+ },
+ "a1:154": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Uno"
+    ]
+   }
+  }
+ },
+ "a1:170": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Ustedes"
+    ]
+   },
+   "1": {
+    "blue": [
+     "Los"
+    ]
+   },
+   "2": {
+    "blue": [
+     "Les"
+    ]
+   },
+   "3": {
+    "blue": [
+     "ustedes"
+    ]
+   },
+   "4": {
+    "blue": [
+     "Vienen"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "de ustedes"
+    ]
+   }
+  }
+ },
+ "a1:172": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Manejas",
+     "manejo"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "manejar"
+    ]
+   },
+   "2": {
+    "green": [
+     "tomar"
+    ]
+   }
+  }
+ },
+ "a1:187": {
+  "examples": {
+   "0": {
+    "blue": [
+     "encuentro"
+    ]
+   },
+   "1": {
+    "blue": [
+     "encontrado"
+    ]
+   }
+  }
+ },
+ "a1:218": {
+  "examples": {
+   "0": {
+    "blue": [
+     "futbol"
+    ]
+   },
+   "1": {
+    "blue": [
+     "el futbol",
+     "futbol"
+    ]
+   },
+   "2": {
+    "blue": [
+     "futbol"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "el basquetbol"
+    ]
+   }
+  }
+ },
+ "a1:265": {
+  "examples": {
+   "0": {
+    "blue": [
+     "sujetas"
+    ]
+   }
+  }
+ },
+ "a1:277": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Ayudo"
+    ]
+   }
+  }
+ },
+ "a1:287": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Escucho"
+    ]
+   }
+  }
+ },
+ "a1:292": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Ustedes",
+     "hablan"
+    ]
+   },
+   "1": {
+    "blue": [
+     "son"
+    ]
+   },
+   "2": {
+    "blue": [
+     "Están"
+    ]
+   },
+   "3": {
+    "blue": [
+     "Vengan"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "les • los"
+    ]
+   },
+   "2": {
+    "green": [
+     "de ustedes"
+    ]
+   }
+  }
+ },
+ "a1:320": {
+  "examples": {
+   "1": {
+    "blue": [
+     "cuestan"
+    ]
+   }
+  }
+ },
+ "a1:349": {
+  "examples": {
+   "4": {
+    "blue": [
+     "casa"
+    ]
+   }
+  }
+ },
+ "a1:351": {
+  "comparison": {
+   "1": {
+    "green": [
+     "el piso"
+    ]
+   }
+  }
+ },
+ "a1:357": {
+  "examples": {
+   "2": {
+    "blue": [
+     "funciona"
+    ]
+   }
+  }
+ },
+ "a1:359": {
+  "examples": {
+   "3": {
+    "blue": [
+     "sonando"
+    ]
+   }
+  }
+ },
+ "a1:363": {
+  "examples": {
+   "2": {
+    "blue": [
+     "puesto"
+    ]
+   }
+  }
+ },
+ "a1:377": {
+  "examples": {
+   "3": {
+    "blue": [
+     "acostado",
+     "Estoy acostado"
+    ]
+   },
+   "4": {
+    "blue": [
+     "Me acuesto"
+    ]
+   }
+  }
+ },
+ "a1:382": {
+  "examples": {
+   "3": {
+    "blue": [
+     "litro"
+    ]
+   }
+  }
+ },
+ "a1:386": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Hago"
+    ]
+   }
+  }
+ },
+ "a1:401": {
+  "examples": {
+   "4": {
+    "blue": [
+     "mía"
+    ]
+   }
+  }
+ },
+ "a1:409": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Llévate"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "tomar"
+    ]
+   }
+  }
+ },
+ "a1:411": {
+  "examples": {
+   "1": {
+    "blue": [
+     "La comida",
+     "comida"
+    ]
+   },
+   "2": {
+    "blue": [
+     "Comemos"
+    ]
+   }
+  }
+ },
+ "a1:416": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Los lunes",
+     "lunes"
+    ]
+   }
+  }
+ },
+ "a1:417": {
+  "examples": {
+   "2": {
+    "blue": [
+     "la mañana",
+     "Mañana",
+     "mañana"
+    ]
+   }
+  }
+ },
+ "a1:419": {
+  "examples": {
+   "0": {
+    "blue": [
+     "en la mañana"
+    ]
+   },
+   "3": {
+    "blue": [
+     "En la mañana"
+    ]
+   },
+   "4": {
+    "blue": [
+     "en la mañana"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "en la tarde"
+    ]
+   },
+   "1": {
+    "green": [
+     "en la noche"
+    ]
+   }
+  }
+ },
+ "a1:433": {
+  "examples": {
+   "3": {
+    "blue": [
+     "natural"
+    ]
+   }
+  }
+ },
+ "a1:435": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Toma"
+    ]
+   },
+   "1": {
+    "blue": [
+     "Tomo"
+    ]
+   },
+   "2": {
+    "blue": [
+     "contestar"
+    ]
+   }
+  }
+ },
+ "a1:439": {
+  "examples": {
+   "0": {
+    "blue": [
+     "nuevo"
+    ]
+   }
+  }
+ },
+ "a1:456": {
+  "examples": {
+   "4": {
+    "blue": [
+     "negro"
+    ]
+   }
+  }
+ },
+ "a1:471": {
+  "examples": {
+   "0": {
+    "blue": [
+     "te queda"
+    ]
+   }
+  }
+ },
+ "a1:483": {
+  "examples": {
+   "1": {
+    "blue": [
+     "problema"
+    ]
+   }
+  }
+ },
+ "a1:485": {
+  "examples": {
+   "0": {
+    "blue": [
+     "suéter"
+    ]
+   },
+   "1": {
+    "blue": [
+     "suéter"
+    ]
+   },
+   "2": {
+    "blue": [
+     "suéteres"
+    ]
+   },
+   "3": {
+    "blue": [
+     "suéter"
+    ]
+   },
+   "4": {
+    "blue": [
+     "suéter"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "la chamarra"
+    ]
+   }
+  }
+ },
+ "a1:494": {
+  "examples": {
+   "0": {
+    "blue": [
+     "el paraguas",
+     "paraguas"
+    ]
+   }
+  }
+ },
+ "a1:495": {
+  "examples": {
+   "1": {
+    "blue": [
+     "lloviendo"
+    ]
+   }
+  }
+ },
+ "a1:496": {
+  "comparison": {
+   "2": {
+    "green": [
+     "las papas"
+    ]
+   }
+  }
+ },
+ "a1:513": {
+  "examples": {
+   "2": {
+    "blue": [
+     "enfermo"
+    ]
+   },
+   "3": {
+    "blue": [
+     "echada a perder"
+    ]
+   }
+  }
+ },
+ "a1:531": {
+  "comparison": {
+   "2": {
+    "green": [
+     "la alberca"
+    ]
+   }
+  }
+ },
+ "a1:539": {
+  "examples": {
+   "0": {
+    "blue": [
+     "veo"
+    ]
+   }
+  }
+ },
+ "a1:544": {
+  "examples": {
+   "0": {
+    "blue": [
+     "la página",
+     "página"
+    ]
+   }
+  }
+ },
+ "a1:547": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Me"
+    ]
+   }
+  }
+ },
+ "a1:550": {
+  "comparison": {
+   "1": {
+    "green": [
+     "ustedes"
+    ]
+   }
+  }
+ },
+ "a1:558": {
+  "examples": {
+   "2": {
+    "blue": [
+     "sentados"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "estar parado"
+    ]
+   }
+  }
+ },
+ "a1:572": {
+  "examples": {
+   "0": {
+    "blue": [
+     "juego"
+    ]
+   }
+  }
+ },
+ "a1:576": {
+  "examples": {
+   "0": {
+    "blue": [
+     "parado"
+    ]
+   },
+   "1": {
+    "blue": [
+     "parado"
+    ]
+   },
+   "2": {
+    "blue": [
+     "pararon"
+    ]
+   }
+  }
+ },
+ "a1:592": {
+  "examples": {
+   "1": {
+    "blue": [
+     "té"
+    ]
+   }
+  }
+ },
+ "a1:594": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Bueno"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "el celular"
+    ]
+   }
+  }
+ },
+ "a1:643": {
+  "examples": {
+   "2": {
+    "blue": [
+     "por qué"
+    ]
+   }
+  }
+ },
+ "a1:656": {
+  "examples": {
+   "2": {
+    "blue": [
+     "quién"
+    ]
+   }
+  }
+ },
+ "a1:687": {
+  "examples": {
+   "0": {
+    "blue": [
+     "vemos"
+    ]
+   },
+   "2": {
+    "blue": [
+     "la tele"
+    ]
+   }
+  }
+ },
+ "a1:689": {
+  "examples": {
+   "1": {
+    "blue": [
+     "provecho"
+    ]
+   }
+  }
+ },
+ "a1:692": {
+  "examples": {
+   "4": {
+    "blue": [
+     "hortalizas"
+    ]
+   }
+  }
+ },
+ "a1:693": {
+  "comparison": {
+   "2": {
+    "green": [
+     "el jugo"
+    ]
+   }
+  }
+ },
+ "a1:726": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Me baño"
+    ]
+   },
+   "1": {
+    "blue": [
+     "Te bañas"
+    ]
+   },
+   "2": {
+    "blue": [
+     "nos bañamos"
+    ]
+   },
+   "3": {
+    "blue": [
+     "bañarme"
+    ]
+   },
+   "4": {
+    "blue": [
+     "baña"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "la regadera"
+    ]
+   }
+  }
+ },
+ "a1:749": {
+  "examples": {
+   "3": {
+    "blue": [
+     "conseguimos"
+    ]
+   },
+   "4": {
+    "blue": [
+     "consigas"
+    ]
+   }
+  }
+ },
+ "a1:780": {
+  "comparison": {
+   "2": {
+    "green": [
+     "depositar"
+    ]
+   }
+  }
+ },
+ "a2:5": {
+  "examples": {
+   "1": {
+    "blue": [
+     "regresas"
+    ]
+   },
+   "3": {
+    "blue": [
+     "regresado"
+    ]
+   },
+   "4": {
+    "blue": [
+     "regreses"
+    ]
+   }
+  }
+ },
+ "a2:9": {
+  "examples": {
+   "3": {
+    "blue": [
+     "entrega"
+    ]
+   }
+  }
+ },
+ "a2:15": {
+  "examples": {
+   "3": {
+    "blue": [
+     "hospedan"
+    ]
+   }
+  }
+ },
+ "a2:16": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Coloca"
+    ]
+   },
+   "2": {
+    "blue": [
+     "Apagué"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "estacionar"
+    ]
+   }
+  }
+ },
+ "a2:27": {
+  "examples": {
+   "0": {
+    "blue": [
+     "similar"
+    ]
+   }
+  }
+ },
+ "a2:42": {
+  "examples": {
+   "1": {
+    "blue": [
+     "atacaron"
+    ]
+   }
+  }
+ },
+ "a2:44": {
+  "comparison": {
+   "2": {
+    "green": [
+     "la casa rodante"
+    ]
+   }
+  }
+ },
+ "a2:45": {
+  "examples": {
+   "0": {
+    "blue": [
+     "encender el fuego",
+     "encender"
+    ]
+   },
+   "3": {
+    "blue": [
+     "enciende"
+    ]
+   }
+  }
+ },
+ "a2:63": {
+  "examples": {
+   "2": {
+    "blue": [
+     "contagiado"
+    ]
+   }
+  }
+ },
+ "a2:65": {
+  "examples": {
+   "1": {
+    "blue": [
+     "enciendo"
+    ]
+   }
+  }
+ },
+ "a2:107": {
+  "examples": {
+   "4": {
+    "blue": [
+     "partir"
+    ]
+   }
+  }
+ },
+ "a2:113": {
+  "examples": {
+   "1": {
+    "blue": [
+     "renunciara",
+     "Instaron"
+    ]
+   }
+  }
+ },
+ "a2:116": {
+  "examples": {
+   "2": {
+    "blue": [
+     "se abren"
+    ]
+   }
+  }
+ },
+ "a2:118": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Guarda"
+    ]
+   },
+   "4": {
+    "blue": [
+     "Recoge"
+    ]
+   }
+  }
+ },
+ "a2:127": {
+  "comparison": {
+   "2": {
+    "green": [
+     "la curita"
+    ]
+   }
+  }
+ },
+ "a2:130": {
+  "examples": {
+   "0": {
+    "blue": [
+     "atentos"
+    ]
+   }
+  }
+ },
+ "a2:139": {
+  "examples": {
+   "1": {
+    "blue": [
+     "llamó"
+    ]
+   }
+  }
+ },
+ "a2:146": {
+  "examples": {
+   "4": {
+    "blue": [
+     "sirve"
+    ]
+   }
+  }
+ },
+ "a2:147": {
+  "examples": {
+   "4": {
+    "blue": [
+     "aparezco"
+    ]
+   }
+  }
+ },
+ "a2:162": {
+  "examples": {
+   "3": {
+    "blue": [
+     "bebo"
+    ]
+   }
+  }
+ },
+ "a2:169": {
+  "examples": {
+   "4": {
+    "blue": [
+     "mudas"
+    ]
+   }
+  }
+ },
+ "a2:193": {
+  "examples": {
+   "0": {
+    "blue": [
+     "agujetas"
+    ]
+   },
+   "4": {
+    "blue": [
+     "la agujeta",
+     "agujeta"
+    ]
+   }
+  }
+ },
+ "a2:213": {
+  "examples": {
+   "1": {
+    "blue": [
+     "atendió"
+    ]
+   },
+   "2": {
+    "blue": [
+     "atiende"
+    ]
+   },
+   "4": {
+    "blue": [
+     "Atiendan"
+    ]
+   }
+  }
+ },
+ "a2:221": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Recuerdas"
+    ]
+   }
+  }
+ },
+ "a2:238": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Tengo"
+    ]
+   },
+   "4": {
+    "blue": [
+     "pertenece"
+    ]
+   }
+  }
+ },
+ "a2:242": {
+  "examples": {
+   "2": {
+    "blue": [
+     "pedido"
+    ]
+   }
+  }
+ },
+ "a2:248": {
+  "examples": {
+   "1": {
+    "blue": [
+     "antes de que",
+     "antes de"
+    ]
+   }
+  }
+ },
+ "a2:255": {
+  "examples": {
+   "2": {
+    "blue": [
+     "el foco",
+     "foco"
+    ]
+   },
+   "3": {
+    "blue": [
+     "el foco",
+     "foco"
+    ]
+   }
+  }
+ },
+ "a2:272": {
+  "examples": {
+   "0": {
+    "blue": [
+     "el piso",
+     "piso"
+    ]
+   },
+   "1": {
+    "blue": [
+     "piso"
+    ]
+   },
+   "2": {
+    "blue": [
+     "el piso",
+     "piso"
+    ]
+   },
+   "3": {
+    "blue": [
+     "tierra"
+    ]
+   }
+  }
+ },
+ "a2:276": {
+  "examples": {
+   "3": {
+    "blue": [
+     "prestas"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "regresar"
+    ]
+   },
+   "0": {
+    "green": [
+     "prestar"
+    ]
+   }
+  }
+ },
+ "a2:277": {
+  "examples": {
+   "1": {
+    "blue": [
+     "enojada"
+    ]
+   },
+   "2": {
+    "blue": [
+     "enojado"
+    ]
+   },
+   "3": {
+    "blue": [
+     "enojes"
+    ]
+   }
+  }
+ },
+ "a2:285": {
+  "examples": {
+   "2": {
+    "blue": [
+     "buenos"
+    ]
+   }
+  }
+ },
+ "a2:289": {
+  "examples": {
+   "2": {
+    "blue": [
+     "quemado"
+    ]
+   }
+  }
+ },
+ "a2:330": {
+  "examples": {
+   "0": {
+    "blue": [
+     "para eso"
+    ]
+   }
+  }
+ },
+ "a2:331": {
+  "examples": {
+   "0": {
+    "blue": [
+     "cobija"
+    ]
+   },
+   "1": {
+    "blue": [
+     "cobija"
+    ]
+   },
+   "2": {
+    "blue": [
+     "cobija"
+    ]
+   }
+  }
+ },
+ "a2:337": {
+  "examples": {
+   "4": {
+    "blue": [
+     "juventud"
+    ]
+   }
+  }
+ },
+ "a2:341": {
+  "examples": {
+   "1": {
+    "blue": [
+     "grueso"
+    ]
+   }
+  }
+ },
+ "a2:346": {
+  "examples": {
+   "0": {
+    "blue": [
+     "sin embargo"
+    ]
+   }
+  }
+ },
+ "a2:360": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Pulsa"
+    ]
+   }
+  }
+ },
+ "a2:364": {
+  "examples": {
+   "2": {
+    "blue": [
+     "grueso",
+     "fina"
+    ]
+   }
+  }
+ },
+ "a2:377": {
+  "examples": {
+   "1": {
+    "blue": [
+     "honesto"
+    ]
+   }
+  }
+ },
+ "a2:391": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Activa"
+    ]
+   },
+   "4": {
+    "blue": [
+     "enciende"
+    ]
+   }
+  }
+ },
+ "a2:392": {
+  "examples": {
+   "2": {
+    "blue": [
+     "sirvió"
+    ]
+   }
+  }
+ },
+ "a2:397": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Está bien"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "está bien"
+    ]
+   }
+  }
+ },
+ "a2:407": {
+  "examples": {
+   "3": {
+    "blue": [
+     "recomiendo"
+    ]
+   }
+  }
+ },
+ "a2:425": {
+  "examples": {
+   "4": {
+    "blue": [
+     "permiso"
+    ]
+   }
+  }
+ },
+ "a2:431": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Calienta"
+    ]
+   }
+  }
+ },
+ "a2:444": {
+  "examples": {
+   "0": {
+    "blue": [
+     "materia"
+    ]
+   },
+   "1": {
+    "blue": [
+     "materias"
+    ]
+   },
+   "4": {
+    "blue": [
+     "materias"
+    ]
+   }
+  }
+ },
+ "a2:461": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Teñimos"
+    ]
+   }
+  }
+ },
+ "a2:467": {
+  "comparison": {
+   "1": {
+    "green": [
+     "extrañar"
+    ]
+   }
+  }
+ },
+ "a2:484": {
+  "examples": {
+   "4": {
+    "blue": [
+     "fuegos"
+    ]
+   }
+  }
+ },
+ "a2:508": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Sigue"
+    ]
+   },
+   "4": {
+    "blue": [
+     "Sigues"
+    ]
+   }
+  }
+ },
+ "a2:538": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Sintió"
+    ]
+   }
+  }
+ },
+ "a2:539": {
+  "comparison": {
+   "1": {
+    "green": [
+     "manejar"
+    ]
+   }
+  }
+ },
+ "a2:551": {
+  "examples": {
+   "0": {
+    "blue": [
+     "pasillo"
+    ]
+   }
+  }
+ },
+ "a2:557": {
+  "comparison": {
+   "1": {
+    "green": [
+     "el diésel"
+    ]
+   }
+  }
+ },
+ "a2:579": {
+  "examples": {
+   "0": {
+    "blue": [
+     "derecho"
+    ]
+   },
+   "2": {
+    "blue": [
+     "derecho"
+    ]
+   }
+  }
+ },
+ "a2:594": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Riego"
+    ]
+   }
+  }
+ },
+ "a2:602": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Felicidades"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "¡felicidades!"
+    ]
+   }
+  }
+ },
+ "a2:606": {
+  "examples": {
+   "0": {
+    "blue": [
+     "el motivo",
+     "motivo"
+    ]
+   }
+  }
+ },
+ "a2:631": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Cuelga"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "el gancho"
+    ]
+   }
+  }
+ },
+ "a2:635": {
+  "examples": {
+   "1": {
+    "blue": [
+     "feo"
+    ]
+   }
+  }
+ },
+ "a2:670": {
+  "examples": {
+   "1": {
+    "blue": [
+     "caí"
+    ]
+   },
+   "2": {
+    "blue": [
+     "cayeron"
+    ]
+   }
+  }
+ },
+ "a2:676": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Esperamos"
+    ]
+   }
+  }
+ },
+ "a2:751": {
+  "examples": {
+   "2": {
+    "blue": [
+     "frío"
+    ]
+   }
+  }
+ },
+ "a2:754": {
+  "examples": {
+   "0": {
+    "blue": [
+     "peine"
+    ]
+   },
+   "1": {
+    "blue": [
+     "peine"
+    ]
+   }
+  }
+ },
+ "a2:762": {
+  "examples": {
+   "3": {
+    "blue": [
+     "funciona"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "descompuesto"
+    ]
+   }
+  }
+ },
+ "a2:763": {
+  "examples": {
+   "0": {
+    "blue": [
+     "descompuesto"
+    ]
+   },
+   "1": {
+    "blue": [
+     "descompuso"
+    ]
+   },
+   "2": {
+    "blue": [
+     "arruinó"
+    ]
+   },
+   "3": {
+    "blue": [
+     "descomponer"
+    ]
+   },
+   "4": {
+    "blue": [
+     "echa a perder"
+    ]
+   }
+  }
+ },
+ "a2:782": {
+  "examples": {
+   "1": {
+    "blue": [
+     "apenas"
+    ]
+   }
+  }
+ },
+ "a2:785": {
+  "examples": {
+   "1": {
+    "blue": [
+     "sótano"
+    ]
+   },
+   "2": {
+    "blue": [
+     "el sótano",
+     "sótano"
+    ]
+   },
+   "3": {
+    "blue": [
+     "bodega"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "la bodega"
+    ]
+   }
+  }
+ },
+ "a2:790": {
+  "examples": {
+   "2": {
+    "blue": [
+     "tipo"
+    ]
+   },
+   "4": {
+    "blue": [
+     "Amigo"
+    ]
+   }
+  }
+ },
+ "a2:793": {
+  "examples": {
+   "1": {
+    "blue": [
+     "El teclado",
+     "teclado"
+    ]
+   }
+  }
+ },
+ "a2:795": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Pasan caricaturas en"
+    ]
+   }
+  }
+ },
+ "a2:797": {
+  "examples": {
+   "0": {
+    "blue": [
+     "carriola"
+    ]
+   },
+   "1": {
+    "blue": [
+     "carriola"
+    ]
+   },
+   "2": {
+    "blue": [
+     "carriola"
+    ]
+   },
+   "3": {
+    "blue": [
+     "carriolas"
+    ]
+   }
+  }
+ },
+ "a2:799": {
+  "examples": {
+   "3": {
+    "blue": [
+     "el cine",
+     "cine"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "el boleto"
+    ]
+   }
+  }
+ },
+ "a2:800": {
+  "examples": {
+   "3": {
+    "blue": [
+     "el quiosco",
+     "quiosco"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "la tabaquería"
+    ]
+   }
+  }
+ },
+ "a2:801": {
+  "examples": {
+   "3": {
+    "blue": [
+     "cereza"
+    ]
+   }
+  }
+ },
+ "a2:802": {
+  "comparison": {
+   "1": {
+    "green": [
+     "la cobija"
+    ]
+   }
+  }
+ },
+ "a2:803": {
+  "examples": {
+   "2": {
+    "blue": [
+     "funda"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "la funda de edredón"
+    ]
+   }
+  }
+ },
+ "a2:807": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Pega"
+    ]
+   },
+   "3": {
+    "blue": [
+     "pegado"
+    ]
+   }
+  }
+ },
+ "a2:815": {
+  "examples": {
+   "3": {
+    "blue": [
+     "clic"
+    ]
+   }
+  }
+ },
+ "a2:817": {
+  "examples": {
+   "0": {
+    "blue": [
+     "sonando"
+    ]
+   }
+  }
+ },
+ "a2:841": {
+  "comparison": {
+   "1": {
+    "green": [
+     "enfermo"
+    ]
+   }
+  }
+ },
+ "a2:859": {
+  "examples": {
+   "1": {
+    "blue": [
+     "el mapa",
+     "mapa"
+    ]
+   }
+  }
+ },
+ "a2:866": {
+  "comparison": {
+   "2": {
+    "green": [
+     "en vivo"
+    ]
+   }
+  }
+ },
+ "a2:877": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Rentamos"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "rentar"
+    ]
+   },
+   "1": {
+    "green": [
+     "regresar"
+    ]
+   },
+   "2": {
+    "green": [
+     "prestar"
+    ]
+   }
+  }
+ },
+ "a2:888": {
+  "examples": {
+   "0": {
+    "blue": [
+     "echado"
+    ]
+   },
+   "1": {
+    "blue": [
+     "acostada"
+    ]
+   },
+   "3": {
+    "blue": [
+     "acuesto"
+    ]
+   }
+  }
+ },
+ "a2:889": {
+  "comparison": {
+   "2": {
+    "green": [
+     "acostarse"
+    ]
+   }
+  }
+ },
+ "a2:936": {
+  "examples": {
+   "3": {
+    "blue": [
+     "mide"
+    ]
+   }
+  }
+ },
+ "a2:957": {
+  "examples": {
+   "3": {
+    "blue": [
+     "posible"
+    ]
+   }
+  }
+ },
+ "a2:974": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Bueno",
+     "está bien"
+    ]
+   },
+   "2": {
+    "blue": [
+     "Okey"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "está bien"
+    ]
+   }
+  }
+ },
+ "a2:985": {
+  "examples": {
+   "0": {
+    "blue": [
+     "en la noche"
+    ]
+   },
+   "1": {
+    "blue": [
+     "En la noche"
+    ]
+   }
+  }
+ },
+ "a2:986": {
+  "examples": {
+   "0": {
+    "blue": [
+     "desnudo"
+    ]
+   },
+   "4": {
+    "blue": [
+     "desnudó"
+    ]
+   }
+  }
+ },
+ "a2:1018": {
+  "examples": {
+   "0": {
+    "blue": [
+     "sacado",
+     "calificaciones"
+    ]
+   },
+   "4": {
+    "blue": [
+     "ocho"
+    ]
+   }
+  }
+ },
+ "a2:1025": {
+  "examples": {
+   "0": {
+    "blue": [
+     "las placas",
+     "placas"
+    ]
+   },
+   "1": {
+    "blue": [
+     "placas"
+    ]
+   },
+   "2": {
+    "blue": [
+     "inscripción"
+    ]
+   },
+   "3": {
+    "blue": [
+     "inscrito"
+    ]
+   },
+   "4": {
+    "blue": [
+     "licencia"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "la credencial"
+    ]
+   }
+  }
+ },
+ "a2:1028": {
+  "examples": {
+   "4": {
+    "blue": [
+     "provecho"
+    ]
+   }
+  }
+ },
+ "a2:1045": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Ordena"
+    ]
+   }
+  }
+ },
+ "a2:1077": {
+  "examples": {
+   "0": {
+    "blue": [
+     "curita"
+    ]
+   },
+   "1": {
+    "blue": [
+     "curita"
+    ]
+   },
+   "4": {
+    "blue": [
+     "banqueta"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "la tela adhesiva"
+    ]
+   },
+   "2": {
+    "green": [
+     "la banqueta"
+    ]
+   }
+  }
+ },
+ "a2:1109": {
+  "examples": {
+   "3": {
+    "blue": [
+     "el examen",
+     "examen"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "reprobar"
+    ]
+   }
+  }
+ },
+ "a2:1118": {
+  "examples": {
+   "0": {
+    "blue": [
+     "la llanta",
+     "llanta",
+     "bici"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "la llanta"
+    ]
+   }
+  }
+ },
+ "a2:1122": {
+  "examples": {
+   "0": {
+    "blue": [
+     "el pasto",
+     "pasto"
+    ]
+   },
+   "1": {
+    "blue": [
+     "el pasto",
+     "pasto"
+    ]
+   },
+   "2": {
+    "blue": [
+     "el pasto",
+     "pasto"
+    ]
+   },
+   "4": {
+    "blue": [
+     "El pasto",
+     "pasto"
+    ]
+   }
+  }
+ },
+ "a2:1202": {
+  "examples": {
+   "1": {
+    "blue": [
+     "reversa"
+    ]
+   },
+   "0": {
+    "blue": [
+     "cambiar de velocidad",
+     "velocidad"
+    ]
+   }
+  }
+ },
+ "a2:1280": {
+  "examples": {
+   "1": {
+    "blue": [
+     "sirvió"
+    ]
+   }
+  }
+ },
+ "a2:1286": {
+  "examples": {
+   "0": {
+    "blue": [
+     "desvisto"
+    ]
+   }
+  }
+ },
+ "a2:1291": {
+  "examples": {
+   "1": {
+    "blue": [
+     "recuperó"
+    ]
+   }
+  }
+ },
+ "a2:1299": {
+  "examples": {
+   "3": {
+    "blue": [
+     "sentados"
+    ]
+   }
+  }
+ },
+ "a2:1300": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Nos vemos"
+    ]
+   }
+  }
+ },
+ "a2:1303": {
+  "examples": {
+   "1": {
+    "blue": [
+     "platicando"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "platicar"
+    ]
+   }
+  }
+ },
+ "a2:1304": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Nos vemos"
+    ]
+   },
+   "1": {
+    "blue": [
+     "Quedé de cenar"
+    ]
+   },
+   "2": {
+    "blue": [
+     "nos vemos"
+    ]
+   },
+   "3": {
+    "blue": [
+     "quedan"
+    ]
+   }
+  }
+ },
+ "a2:1309": {
+  "examples": {
+   "3": {
+    "blue": [
+     "preparados"
+    ]
+   }
+  }
+ },
+ "a2:1334": {
+  "examples": {
+   "0": {
+    "blue": [
+     "de lo contrario"
+    ]
+   }
+  }
+ },
+ "a2:1372": {
+  "examples": {
+   "1": {
+    "blue": [
+     "parada",
+     "Pon"
+    ]
+   },
+   "4": {
+    "blue": [
+     "parados"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "estar parado"
+    ]
+   }
+  }
+ },
+ "a2:1376": {
+  "examples": {
+   "3": {
+    "blue": [
+     "sube"
+    ]
+   }
+  }
+ },
+ "a2:1381": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Manejo"
+    ]
+   },
+   "1": {
+    "blue": [
+     "manejó"
+    ]
+   },
+   "2": {
+    "blue": [
+     "manejar"
+    ]
+   },
+   "3": {
+    "blue": [
+     "manejo"
+    ]
+   }
+  }
+ },
+ "a2:1392": {
+  "examples": {
+   "3": {
+    "blue": [
+     "detenidos"
+    ]
+   }
+  }
+ },
+ "a2:1409": {
+  "examples": {
+   "3": {
+    "blue": [
+     "problema"
+    ]
+   }
+  }
+ },
+ "a2:1414": {
+  "examples": {
+   "0": {
+    "blue": [
+     "el pizarrón",
+     "pizarrón"
+    ]
+   },
+   "1": {
+    "blue": [
+     "Pasa al pizarrón"
+    ]
+   },
+   "4": {
+    "blue": [
+     "placas"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "el gis"
+    ]
+   }
+  }
+ },
+ "a2:1429": {
+  "examples": {
+   "2": {
+    "blue": [
+     "pieza"
+    ]
+   }
+  }
+ },
+ "a2:1436": {
+  "examples": {
+   "3": {
+    "blue": [
+     "abonos"
+    ]
+   }
+  }
+ },
+ "a2:1440": {
+  "examples": {
+   "0": {
+    "blue": [
+     "boleto"
+    ]
+   },
+   "1": {
+    "blue": [
+     "boletos"
+    ]
+   },
+   "2": {
+    "blue": [
+     "viaje redondo",
+     "boleto"
+    ]
+   },
+   "3": {
+    "blue": [
+     "boletos"
+    ]
+   }
+  }
+ },
+ "a2:1447": {
+  "examples": {
+   "2": {
+    "blue": [
+     "genial"
+    ]
+   },
+   "4": {
+    "blue": [
+     "padre"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "padre"
+    ]
+   }
+  }
+ },
+ "a2:1456": {
+  "examples": {
+   "1": {
+    "blue": [
+     "lleva"
+    ]
+   }
+  }
+ },
+ "a2:1458": {
+  "examples": {
+   "1": {
+    "blue": [
+     "entrena"
+    ]
+   }
+  }
+ },
+ "a2:1467": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Quedé de verme"
+    ]
+   }
+  }
+ },
+ "a2:1487": {
+  "examples": {
+   "0": {
+    "blue": [
+     "ejercicios"
+    ]
+   }
+  }
+ },
+ "a2:1493": {
+  "examples": {
+   "0": {
+    "blue": [
+     "mudamos"
+    ]
+   },
+   "1": {
+    "blue": [
+     "mudan"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "rentar"
+    ]
+   }
+  }
+ },
+ "a2:1499": {
+  "examples": {
+   "1": {
+    "blue": [
+     "imposible"
+    ]
+   }
+  }
+ },
+ "a2:1508": {
+  "examples": {
+   "1": {
+    "blue": [
+     "prohibido"
+    ]
+   }
+  }
+ },
+ "a2:1509": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Conecta"
+    ]
+   }
+  }
+ },
+ "a2:1510": {
+  "examples": {
+   "3": {
+    "blue": [
+     "permitido"
+    ]
+   }
+  }
+ },
+ "a2:1523": {
+  "examples": {
+   "0": {
+    "blue": [
+     "desaparecido"
+    ]
+   },
+   "3": {
+    "blue": [
+     "perdido"
+    ]
+   }
+  }
+ },
+ "a2:1547": {
+  "examples": {
+   "2": {
+    "blue": [
+     "crecen"
+    ]
+   }
+  }
+ },
+ "a2:1548": {
+  "examples": {
+   "1": {
+    "blue": [
+     "el coche",
+     "coche"
+    ]
+   },
+   "4": {
+    "blue": [
+     "carrito"
+    ]
+   }
+  }
+ },
+ "a2:1575": {
+  "examples": {
+   "2": {
+    "blue": [
+     "amplia"
+    ]
+   }
+  }
+ },
+ "a2:1597": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Jala"
+    ]
+   },
+   "1": {
+    "blue": [
+     "le jala el"
+    ]
+   }
+  }
+ },
+ "a2:1614": {
+  "examples": {
+   "0": {
+    "blue": [
+     "regresas"
+    ]
+   },
+   "1": {
+    "blue": [
+     "regreso"
+    ]
+   },
+   "2": {
+    "blue": [
+     "regresarlo"
+    ]
+   },
+   "3": {
+    "blue": [
+     "regresaron"
+    ]
+   },
+   "4": {
+    "blue": [
+     "regresado"
+    ]
+   }
+  }
+ },
+ "a2:1615": {
+  "comparison": {
+   "1": {
+    "green": [
+     "regresar"
+    ]
+   }
+  }
+ },
+ "a2:1616": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Hoy en día"
+    ]
+   }
+  }
+ },
+ "a2:1619": {
+  "examples": {
+   "2": {
+    "blue": [
+     "cuates"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "el cuate"
+    ]
+   }
+  }
+ },
+ "a2:1631": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Todavía"
+    ]
+   }
+  }
+ },
+ "a2:1632": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Apenas"
+    ]
+   },
+   "4": {
+    "blue": [
+     "Primero"
+    ]
+   }
+  }
+ },
+ "a2:1635": {
+  "examples": {
+   "1": {
+    "blue": [
+     "dentro"
+    ]
+   }
+  }
+ },
+ "a2:1636": {
+  "examples": {
+   "0": {
+    "blue": [
+     "igual que",
+     "igual"
+    ]
+   },
+   "3": {
+    "blue": [
+     "A lo mejor"
+    ]
+   }
+  }
+ },
+ "a2:1681": {
+  "examples": {
+   "2": {
+    "blue": [
+     "comprueba"
+    ]
+   }
+  }
+ },
+ "a2:1755": {
+  "examples": {
+   "3": {
+    "blue": [
+     "enseño"
+    ]
+   }
+  }
+ },
+ "b1:4": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Compara"
+    ]
+   }
+  }
+ },
+ "b1:18": {
+  "examples": {
+   "1": {
+    "blue": [
+     "cultiva",
+     "huerto"
+    ]
+   }
+  }
+ },
+ "b1:40": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Reprobé"
+    ]
+   },
+   "2": {
+    "blue": [
+     "Reprobó"
+    ]
+   }
+  }
+ },
+ "b1:54": {
+  "examples": {
+   "3": {
+    "blue": [
+     "adicto"
+    ]
+   }
+  }
+ },
+ "b1:62": {
+  "examples": {
+   "4": {
+    "blue": [
+     "distracción"
+    ]
+   }
+  }
+ },
+ "b1:85": {
+  "examples": {
+   "0": {
+    "blue": [
+     "reproduce"
+    ]
+   }
+  }
+ },
+ "b1:86": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Quedamos"
+    ]
+   }
+  }
+ },
+ "b1:88": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Estrelló"
+    ]
+   },
+   "3": {
+    "blue": [
+     "Se me ha colgado"
+    ]
+   }
+  }
+ },
+ "b1:108": {
+  "examples": {
+   "3": {
+    "blue": [
+     "se diviertan"
+    ]
+   },
+   "4": {
+    "blue": [
+     "La pasamos increíble"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "pasarla bien"
+    ]
+   }
+  }
+ },
+ "b1:157": {
+  "examples": {
+   "0": {
+    "blue": [
+     "la solicitud",
+     "solicitud"
+    ]
+   }
+  }
+ },
+ "b1:191": {
+  "examples": {
+   "1": {
+    "blue": [
+     "por encargo",
+     "encargo"
+    ]
+   },
+   "3": {
+    "blue": [
+     "mandados"
+    ]
+   }
+  }
+ },
+ "b1:200": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Me enojé"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "enojarse"
+    ]
+   }
+  }
+ },
+ "b1:225": {
+  "examples": {
+   "0": {
+    "blue": [
+     "estado de cuenta"
+    ]
+   },
+   "1": {
+    "blue": [
+     "el estado de cuenta",
+     "estado de cuenta"
+    ]
+   }
+  }
+ },
+ "b1:231": {
+  "examples": {
+   "2": {
+    "blue": [
+     "hachas"
+    ]
+   },
+   "4": {
+    "blue": [
+     "un hacha",
+     "hacha"
+    ]
+   }
+  }
+ },
+ "b1:258": {
+  "examples": {
+   "0": {
+    "blue": [
+     "La alberca"
+    ]
+   },
+   "1": {
+    "blue": [
+     "alberca"
+    ]
+   }
+  }
+ },
+ "b1:261": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Cúbrete"
+    ]
+   },
+   "3": {
+    "blue": [
+     "Tapa"
+    ]
+   }
+  }
+ },
+ "b1:264": {
+  "comparison": {
+   "1": {
+    "green": [
+     "tomar"
+    ]
+   }
+  }
+ },
+ "b1:270": {
+  "examples": {
+   "4": {
+    "blue": [
+     "enterrado"
+    ]
+   }
+  }
+ },
+ "b1:287": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Nos cruzamos"
+    ]
+   }
+  }
+ },
+ "b1:292": {
+  "examples": {
+   "0": {
+    "blue": [
+     "manguera",
+     "Riega"
+    ]
+   }
+  }
+ },
+ "b1:323": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Me afilié"
+    ]
+   }
+  }
+ },
+ "b1:329": {
+  "examples": {
+   "0": {
+    "blue": [
+     "ocupa"
+    ]
+   },
+   "1": {
+    "blue": [
+     "ocupa"
+    ]
+   },
+   "3": {
+    "blue": [
+     "inscrito"
+    ]
+   }
+  }
+ },
+ "b1:330": {
+  "examples": {
+   "2": {
+    "blue": [
+     "está ocupado"
+    ]
+   },
+   "4": {
+    "blue": [
+     "torta"
+    ]
+   }
+  }
+ },
+ "b1:356": {
+  "comparison": {
+   "2": {
+    "green": [
+     "extrañar"
+    ]
+   }
+  }
+ },
+ "b1:370": {
+  "examples": {
+   "3": {
+    "blue": [
+     "estrella"
+    ]
+   }
+  }
+ },
+ "b1:375": {
+  "examples": {
+   "2": {
+    "blue": [
+     "procuró"
+    ]
+   },
+   "4": {
+    "blue": [
+     "conseguir"
+    ]
+   }
+  }
+ },
+ "b1:376": {
+  "examples": {
+   "2": {
+    "blue": [
+     "ocupado"
+    ]
+   },
+   "3": {
+    "blue": [
+     "atareados"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "ocupado"
+    ]
+   }
+  }
+ },
+ "b1:383": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Me quejé"
+    ]
+   }
+  }
+ },
+ "b1:396": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Aprobé"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "reprobar"
+    ]
+   }
+  }
+ },
+ "b1:433": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Nos instalamos"
+    ]
+   }
+  }
+ },
+ "b1:443": {
+  "examples": {
+   "0": {
+    "blue": [
+     "la pantalla",
+     "pantalla"
+    ]
+   }
+  }
+ },
+ "b1:465": {
+  "examples": {
+   "0": {
+    "blue": [
+     "edificio"
+    ]
+   },
+   "1": {
+    "blue": [
+     "bloques"
+    ]
+   },
+   "2": {
+    "blue": [
+     "en bloque",
+     "bloque"
+    ]
+   }
+  }
+ },
+ "b1:555": {
+  "examples": {
+   "0": {
+    "blue": [
+     "por ello"
+    ]
+   },
+   "3": {
+    "blue": [
+     "así que"
+    ]
+   }
+  }
+ },
+ "b1:587": {
+  "examples": {
+   "0": {
+    "blue": [
+     "el hurto",
+     "hurto"
+    ]
+   },
+   "4": {
+    "blue": [
+     "asalto"
+    ]
+   }
+  }
+ },
+ "b1:610": {
+  "examples": {
+   "3": {
+    "blue": [
+     "de tres en tres",
+     "tres"
+    ]
+   }
+  }
+ },
+ "b1:613": {
+  "examples": {
+   "0": {
+    "blue": [
+     "la tlapalería",
+     "tlapalería"
+    ]
+   }
+  }
+ },
+ "b1:615": {
+  "examples": {
+   "2": {
+    "blue": [
+     "presión"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "la presión arterial"
+    ]
+   }
+  }
+ },
+ "b1:628": {
+  "examples": {
+   "1": {
+    "blue": [
+     "ejecuta"
+    ]
+   }
+  }
+ },
+ "b1:647": {
+  "examples": {
+   "1": {
+    "blue": [
+     "más bien"
+    ]
+   }
+  }
+ },
+ "b1:658": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Apúrate"
+    ]
+   }
+  }
+ },
+ "b1:664": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Forzaron"
+    ]
+   },
+   "4": {
+    "blue": [
+     "cae la noche"
+    ]
+   }
+  }
+ },
+ "b1:666": {
+  "examples": {
+   "0": {
+    "blue": [
+     "la impresión",
+     "impresión"
+    ]
+   }
+  }
+ },
+ "b1:668": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Por un lado",
+     "por otro"
+    ]
+   }
+  }
+ },
+ "b1:669": {
+  "examples": {
+   "0": {
+    "blue": [
+     "el acceso de vehículos",
+     "acceso de vehículos",
+     "acceso"
+    ]
+   },
+   "1": {
+    "blue": [
+     "vado permanente",
+     "vado"
+    ]
+   },
+   "2": {
+    "blue": [
+     "acceso"
+    ]
+   }
+  }
+ },
+ "b1:671": {
+  "examples": {
+   "1": {
+    "blue": [
+     "de un solo color"
+    ]
+   }
+  }
+ },
+ "b1:672": {
+  "examples": {
+   "3": {
+    "blue": [
+     "la influencia",
+     "influencia"
+    ]
+   }
+  }
+ },
+ "b1:679": {
+  "examples": {
+   "0": {
+    "blue": [
+     "la unidad",
+     "unidad"
+    ]
+   }
+  }
+ },
+ "b1:680": {
+  "examples": {
+   "1": {
+    "blue": [
+     "unidad de medida"
+    ]
+   },
+   "3": {
+    "blue": [
+     "mide"
+    ]
+   }
+  }
+ },
+ "b1:701": {
+  "examples": {
+   "0": {
+    "blue": [
+     "el uso",
+     "uso"
+    ]
+   }
+  }
+ },
+ "b1:703": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Encerró"
+    ]
+   }
+  }
+ },
+ "b1:709": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Encierra"
+    ]
+   }
+  }
+ },
+ "b1:712": {
+  "examples": {
+   "1": {
+    "blue": [
+     "ajustes"
+    ]
+   }
+  }
+ },
+ "b1:715": {
+  "examples": {
+   "1": {
+    "blue": [
+     "distribuido"
+    ]
+   }
+  }
+ },
+ "b1:724": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Entramos a vivir"
+    ]
+   }
+  }
+ },
+ "b1:761": {
+  "examples": {
+   "1": {
+    "blue": [
+     "corresponde a"
+    ]
+   }
+  }
+ },
+ "b1:802": {
+  "examples": {
+   "3": {
+    "blue": [
+     "hecho posible"
+    ]
+   },
+   "4": {
+    "blue": [
+     "permite"
+    ]
+   }
+  }
+ },
+ "b1:809": {
+  "examples": {
+   "0": {
+    "blue": [
+     "renovar"
+    ]
+   },
+   "3": {
+    "blue": [
+     "remodelando"
+    ]
+   },
+   "4": {
+    "blue": [
+     "Cambia"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "remodelar"
+    ]
+   }
+  }
+ },
+ "b1:813": {
+  "examples": {
+   "2": {
+    "blue": [
+     "inauguración"
+    ]
+   }
+  }
+ },
+ "b1:825": {
+  "examples": {
+   "0": {
+    "blue": [
+     "se ahoga"
+    ]
+   },
+   "1": {
+    "blue": [
+     "salvavidas"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "el salvavidas"
+    ]
+   }
+  }
+ },
+ "b1:840": {
+  "examples": {
+   "0": {
+    "blue": [
+     "por ustedes"
+    ]
+   },
+   "1": {
+    "blue": [
+     "para ustedes"
+    ]
+   },
+   "2": {
+    "blue": [
+     "Por ustedes"
+    ]
+   },
+   "3": {
+    "blue": [
+     "Por culpa"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "para ustedes"
+    ]
+   }
+  }
+ },
+ "b1:855": {
+  "examples": {
+   "4": {
+    "blue": [
+     "insípidos"
+    ]
+   }
+  }
+ },
+ "b1:862": {
+  "examples": {
+   "3": {
+    "blue": [
+     "por si",
+     "si"
+    ]
+   }
+  }
+ },
+ "b1:869": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Agarra"
+    ]
+   },
+   "2": {
+    "blue": [
+     "Agarra"
+    ]
+   },
+   "3": {
+    "blue": [
+     "cabe"
+    ]
+   }
+  }
+ },
+ "b1:872": {
+  "examples": {
+   "0": {
+    "blue": [
+     "flojo"
+    ]
+   },
+   "1": {
+    "blue": [
+     "flojo"
+    ]
+   },
+   "4": {
+    "blue": [
+     "floja"
+    ]
+   }
+  }
+ },
+ "b1:922": {
+  "examples": {
+   "3": {
+    "blue": [
+     "ala derecha",
+     "el ala",
+     "ala"
+    ]
+   }
+  }
+ },
+ "b1:931": {
+  "examples": {
+   "0": {
+    "blue": [
+     "regresaran",
+     "Exigió"
+    ]
+   }
+  }
+ },
+ "b1:937": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Sigue"
+    ]
+   }
+  }
+ },
+ "b1:951": {
+  "examples": {
+   "3": {
+    "blue": [
+     "se zampó"
+    ]
+   }
+  }
+ },
+ "b1:972": {
+  "examples": {
+   "0": {
+    "blue": [
+     "croquetas"
+    ]
+   },
+   "1": {
+    "blue": [
+     "alimento"
+    ]
+   }
+  }
+ },
+ "b1:978": {
+  "examples": {
+   "0": {
+    "blue": [
+     "de tiempo completo",
+     "tiempo completo",
+     "tiempo"
+    ]
+   },
+   "1": {
+    "blue": [
+     "medio tiempo en"
+    ]
+   },
+   "2": {
+    "blue": [
+     "es de tiempo completo"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "medio tiempo"
+    ]
+   }
+  }
+ },
+ "b1:1021": {
+  "examples": {
+   "1": {
+    "blue": [
+     "relleno de",
+     "relleno"
+    ]
+   }
+  }
+ },
+ "b1:1027": {
+  "examples": {
+   "4": {
+    "blue": [
+     "nóminas"
+    ]
+   }
+  }
+ },
+ "b1:1049": {
+  "examples": {
+   "2": {
+    "blue": [
+     "vale"
+    ]
+   }
+  }
+ },
+ "b1:1061": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Buen provecho",
+     "provecho"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "pasarla bien"
+    ]
+   }
+  }
+ },
+ "b1:1086": {
+  "examples": {
+   "1": {
+    "blue": [
+     "el sexo",
+     "sexo"
+    ]
+   }
+  }
+ },
+ "b1:1110": {
+  "examples": {
+   "2": {
+    "blue": [
+     "costumbre"
+    ]
+   }
+  }
+ },
+ "b1:1112": {
+  "examples": {
+   "1": {
+    "blue": [
+     "venenoso"
+    ]
+   }
+  }
+ },
+ "b1:1115": {
+  "examples": {
+   "3": {
+    "blue": [
+     "cerca"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "la cerca"
+    ]
+   }
+  }
+ },
+ "b1:1140": {
+  "comparison": {
+   "0": {
+    "green": [
+     "tomar"
+    ]
+   }
+  }
+ },
+ "b1:1144": {
+  "examples": {
+   "0": {
+    "blue": [
+     "el mango",
+     "mango"
+    ]
+   },
+   "3": {
+    "blue": [
+     "perilla"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "la perilla"
+    ]
+   },
+   "1": {
+    "green": [
+     "la manija"
+    ]
+   }
+  }
+ },
+ "b1:1194": {
+  "examples": {
+   "0": {
+    "blue": [
+     "maniobra"
+    ]
+   }
+  }
+ },
+ "b1:1242": {
+  "examples": {
+   "0": {
+    "blue": [
+     "El asa",
+     "rota",
+     "asa"
+    ]
+   },
+   "1": {
+    "blue": [
+     "asas"
+    ]
+   }
+  }
+ },
+ "b1:1247": {
+  "examples": {
+   "3": {
+    "blue": [
+     "editar"
+    ]
+   },
+   "4": {
+    "blue": [
+     "regresado"
+    ]
+   }
+  }
+ },
+ "b1:1312": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Las aulas",
+     "aulas"
+    ]
+   },
+   "4": {
+    "blue": [
+     "auditorio"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "el auditorio"
+    ]
+   }
+  }
+ },
+ "b1:1314": {
+  "examples": {
+   "3": {
+    "blue": [
+     "guardería"
+    ]
+   }
+  }
+ },
+ "b1:1329": {
+  "examples": {
+   "1": {
+    "blue": [
+     "tocar el claxon"
+    ]
+   },
+   "4": {
+    "blue": [
+     "tocó el claxon"
+    ]
+   }
+  }
+ },
+ "b1:1333": {
+  "examples": {
+   "2": {
+    "blue": [
+     "cuida de"
+    ]
+   },
+   "4": {
+    "blue": [
+     "Guarda"
+    ]
+   }
+  }
+ },
+ "b1:1346": {
+  "examples": {
+   "1": {
+    "blue": [
+     "contra"
+    ]
+   }
+  }
+ },
+ "b1:1418": {
+  "comparison": {
+   "2": {
+    "green": [
+     "quejumbroso"
+    ]
+   }
+  }
+ },
+ "b1:1460": {
+  "examples": {
+   "4": {
+    "blue": [
+     "se pelean"
+    ]
+   }
+  }
+ },
+ "b1:1497": {
+  "examples": {
+   "3": {
+    "blue": [
+     "semillas"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "la semilla"
+    ]
+   }
+  }
+ },
+ "b1:1518": {
+  "examples": {
+   "3": {
+    "blue": [
+     "nos las arreglaremos"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "ingeniárselas"
+    ]
+   }
+  }
+ },
+ "b1:1532": {
+  "examples": {
+   "4": {
+    "blue": [
+     "climatizada"
+    ]
+   }
+  }
+ },
+ "b1:1583": {
+  "examples": {
+   "2": {
+    "blue": [
+     "hábil"
+    ]
+   }
+  }
+ },
+ "b1:1635": {
+  "examples": {
+   "0": {
+    "blue": [
+     "se arrastró"
+    ]
+   }
+  }
+ },
+ "b1:1658": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Cuidado"
+    ]
+   }
+  }
+ },
+ "b1:1664": {
+  "examples": {
+   "0": {
+    "blue": [
+     "renunciado"
+    ]
+   },
+   "1": {
+    "blue": [
+     "Renunció"
+    ]
+   },
+   "2": {
+    "blue": [
+     "renuncia"
+    ]
+   }
+  }
+ },
+ "b1:1674": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Conecta"
+    ]
+   }
+  }
+ },
+ "b1:1678": {
+  "comparison": {
+   "2": {
+    "green": [
+     "la materia"
+    ]
+   }
+  }
+ },
+ "b1:1689": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Me acurruqué"
+    ]
+   },
+   "4": {
+    "blue": [
+     "lo apapachen"
+    ]
+   }
+  }
+ },
+ "b1:1703": {
+  "examples": {
+   "2": {
+    "blue": [
+     "tienda departamental",
+     "departamental"
+    ]
+   },
+   "3": {
+    "blue": [
+     "bodega"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "las tiendas departamentales"
+    ]
+   },
+   "1": {
+    "green": [
+     "la bodega"
+    ]
+   }
+  }
+ },
+ "b1:1710": {
+  "comparison": {
+   "1": {
+    "green": [
+     "café"
+    ]
+   }
+  }
+ },
+ "b1:1711": {
+  "examples": {
+   "0": {
+    "blue": [
+     "los costos",
+     "costos"
+    ]
+   },
+   "1": {
+    "blue": [
+     "costo"
+    ]
+   }
+  }
+ },
+ "b1:1777": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Me he dejado"
+    ]
+   }
+  }
+ },
+ "b1:1797": {
+  "examples": {
+   "0": {
+    "blue": [
+     "cachito",
+     "sorteo"
+    ]
+   }
+  }
+ },
+ "b1:1816": {
+  "examples": {
+   "2": {
+    "blue": [
+     "corto el pasto"
+    ]
+   },
+   "4": {
+    "blue": [
+     "podadora"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "cortar el pasto"
+    ]
+   }
+  }
+ },
+ "b1:1817": {
+  "examples": {
+   "3": {
+    "blue": [
+     "molida"
+    ]
+   }
+  }
+ },
+ "b1:1860": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Por mí"
+    ]
+   }
+  }
+ },
+ "b1:1940": {
+  "examples": {
+   "4": {
+    "blue": [
+     "después de"
+    ]
+   }
+  }
+ },
+ "b1:1942": {
+  "examples": {
+   "0": {
+    "blue": [
+     "La demanda",
+     "demanda"
+    ]
+   }
+  }
+ },
+ "b1:1943": {
+  "examples": {
+   "3": {
+    "blue": [
+     "ceder el paso",
+     "ceder"
+    ]
+   }
+  }
+ },
+ "b1:1972": {
+  "examples": {
+   "4": {
+    "blue": [
+     "afición"
+    ]
+   }
+  }
+ },
+ "b1:1982": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Me arrodillé"
+    ]
+   },
+   "2": {
+    "blue": [
+     "de rodillas"
+    ]
+   }
+  }
+ },
+ "b1:1998": {
+  "examples": {
+   "0": {
+    "blue": [
+     "sobrio"
+    ]
+   },
+   "2": {
+    "blue": [
+     "sobria"
+    ]
+   }
+  }
+ },
+ "b1:2041": {
+  "examples": {
+   "0": {
+    "blue": [
+     "oriento"
+    ]
+   },
+   "3": {
+    "blue": [
+     "orientado"
+    ]
+   }
+  }
+ },
+ "b1:2048": {
+  "examples": {
+   "2": {
+    "blue": [
+     "uno por uno"
+    ]
+   }
+  }
+ },
+ "b1:2058": {
+  "examples": {
+   "3": {
+    "blue": [
+     "papas"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "la papa"
+    ]
+   }
+  }
+ },
+ "b1:2079": {
+  "examples": {
+   "3": {
+    "blue": [
+     "época"
+    ]
+   }
+  }
+ },
+ "b1:2098": {
+  "examples": {
+   "0": {
+    "blue": [
+     "enfermera",
+     "cuida"
+    ]
+   }
+  }
+ },
+ "b1:2210": {
+  "examples": {
+   "1": {
+    "blue": [
+     "sobresale"
+    ]
+   },
+   "3": {
+    "blue": [
+     "diez"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "el diez"
+    ]
+   }
+  }
+ },
+ "b1:2212": {
+  "examples": {
+   "1": {
+    "blue": [
+     "rango de precios",
+     "rango"
+    ]
+   },
+   "4": {
+    "blue": [
+     "anfiteatro"
+    ]
+   }
+  }
+ },
+ "b1:2224": {
+  "examples": {
+   "2": {
+    "blue": [
+     "en abonos",
+     "abonos"
+    ]
+   },
+   "3": {
+    "blue": [
+     "abonos"
+    ]
+   },
+   "4": {
+    "blue": [
+     "tasa"
+    ]
+   }
+  }
+ },
+ "b1:2234": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Despejen"
+    ]
+   },
+   "2": {
+    "blue": [
+     "despejó"
+    ]
+   }
+  }
+ },
+ "b1:2236": {
+  "examples": {
+   "0": {
+    "blue": [
+     "estado de embriaguez",
+     "embriaguez"
+    ]
+   },
+   "2": {
+    "blue": [
+     "cruda"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "la cruda"
+    ]
+   }
+  }
+ },
+ "b1:2251": {
+  "examples": {
+   "2": {
+    "blue": [
+     "regula"
+    ]
+   }
+  }
+ },
+ "b1:2264": {
+  "examples": {
+   "0": {
+    "blue": [
+     "maduros"
+    ]
+   }
+  }
+ },
+ "b1:2275": {
+  "examples": {
+   "1": {
+    "blue": [
+     "rasgado"
+    ]
+   },
+   "4": {
+    "blue": [
+     "jales el"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "jalar"
+    ]
+   }
+  }
+ },
+ "b1:2322": {
+  "examples": {
+   "1": {
+    "blue": [
+     "arriesgas"
+    ]
+   }
+  }
+ },
+ "b1:2334": {
+  "comparison": {
+   "2": {
+    "green": [
+     "descomponerse"
+    ]
+   }
+  }
+ },
+ "b1:2335": {
+  "examples": {
+   "2": {
+    "blue": [
+     "un pan tostado"
+    ]
+   }
+  }
+ },
+ "b1:2369": {
+  "examples": {
+   "4": {
+    "blue": [
+     "semillas"
+    ]
+   }
+  }
+ },
+ "b1:2372": {
+  "examples": {
+   "0": {
+    "blue": [
+     "siembro"
+    ]
+   }
+  }
+ },
+ "b1:2404": {
+  "examples": {
+   "0": {
+    "blue": [
+     "cáscaras"
+    ]
+   }
+  }
+ },
+ "b1:2435": {
+  "examples": {
+   "3": {
+    "blue": [
+     "ventilar"
+    ]
+   }
+  }
+ },
+ "b1:2457": {
+  "examples": {
+   "4": {
+    "blue": [
+     "arrastres"
+    ]
+   }
+  }
+ },
+ "b1:2487": {
+  "examples": {
+   "3": {
+    "blue": [
+     "decorado"
+    ]
+   }
+  }
+ },
+ "b1:2596": {
+  "examples": {
+   "3": {
+    "blue": [
+     "en vivo",
+     "transmite"
+    ]
+   }
+  }
+ },
+ "b1:2600": {
+  "examples": {
+   "4": {
+    "blue": [
+     "disminuido"
+    ]
+   }
+  }
+ },
+ "b1:2601": {
+  "examples": {
+   "2": {
+    "blue": [
+     "descendió"
+    ]
+   }
+  }
+ },
+ "b1:2626": {
+  "examples": {
+   "0": {
+    "blue": [
+     "se hundió"
+    ]
+   }
+  }
+ },
+ "b1:2665": {
+  "examples": {
+   "2": {
+    "blue": [
+     "suspenso"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "el suspenso"
+    ]
+   }
+  }
+ },
+ "b1:2681": {
+  "examples": {
+   "2": {
+    "blue": [
+     "bloqueado"
+    ]
+   }
+  }
+ },
+ "b1:2686": {
+  "examples": {
+   "2": {
+    "blue": [
+     "hora pico",
+     "pico"
+    ]
+   }
+  }
+ },
+ "b1:2701": {
+  "examples": {
+   "2": {
+    "blue": [
+     "salpiques"
+    ]
+   }
+  }
+ },
+ "b1:2755": {
+  "examples": {
+   "0": {
+    "blue": [
+     "pluma"
+    ]
+   },
+   "1": {
+    "blue": [
+     "pluma"
+    ]
+   },
+   "2": {
+    "blue": [
+     "plumón"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "la pluma"
+    ]
+   },
+   "1": {
+    "green": [
+     "el plumón"
+    ]
+   },
+   "2": {
+    "green": [
+     "el lapicero"
+    ]
+   }
+  }
+ },
+ "b1:2759": {
+  "examples": {
+   "2": {
+    "blue": [
+     "biberón"
+    ]
+   }
+  }
+ },
+ "b1:2766": {
+  "examples": {
+   "1": {
+    "blue": [
+     "gemidos"
+    ]
+   }
+  }
+ },
+ "b1:2801": {
+  "comparison": {
+   "1": {
+    "green": [
+     "el contacto"
+    ]
+   }
+  }
+ },
+ "b1:2802": {
+  "examples": {
+   "1": {
+    "blue": [
+     "fluye"
+    ]
+   }
+  }
+ },
+ "b1:2838": {
+  "examples": {
+   "2": {
+    "blue": [
+     "depósito de agua",
+     "depósito"
+    ]
+   },
+   "3": {
+    "blue": [
+     "depósito"
+    ]
+   }
+  }
+ },
+ "b1:2854": {
+  "examples": {
+   "0": {
+    "blue": [
+     "el cabo",
+     "cabo"
+    ]
+   },
+   "1": {
+    "blue": [
+     "cuerda"
+    ]
+   }
+  }
+ },
+ "b1:2857": {
+  "examples": {
+   "2": {
+    "blue": [
+     "tiró de cabeza"
+    ]
+   }
+  }
+ },
+ "b1:2860": {
+  "examples": {
+   "4": {
+    "blue": [
+     "nombre"
+    ]
+   }
+  }
+ },
+ "b1:2869": {
+  "examples": {
+   "3": {
+    "blue": [
+     "tomar partido"
+    ]
+   }
+  }
+ },
+ "b1:2877": {
+  "examples": {
+   "3": {
+    "blue": [
+     "programa"
+    ]
+   },
+   "4": {
+    "blue": [
+     "diagrama"
+    ]
+   }
+  }
+ },
+ "b1:2909": {
+  "examples": {
+   "3": {
+    "blue": [
+     "arrastró"
+    ]
+   }
+  }
+ },
+ "b1:2948": {
+  "examples": {
+   "0": {
+    "blue": [
+     "rebasó"
+    ]
+   },
+   "1": {
+    "blue": [
+     "rebasar"
+    ]
+   }
+  }
+ },
+ "b1:2977": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Perdió la vida"
+    ]
+   }
+  }
+ },
+ "b1:2986": {
+  "examples": {
+   "4": {
+    "blue": [
+     "independiente"
+    ]
+   }
+  }
+ },
+ "b1:3019": {
+  "examples": {
+   "4": {
+    "blue": [
+     "platicando"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "platicar"
+    ]
+   }
+  }
+ },
+ "b1:3031": {
+  "examples": {
+   "3": {
+    "blue": [
+     "está enfermo"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "estar enfermo"
+    ]
+   }
+  }
+ },
+ "b1:3036": {
+  "examples": {
+   "2": {
+    "blue": [
+     "acuerdas"
+    ]
+   },
+   "3": {
+    "blue": [
+     "Quedé de cenar"
+    ]
+   }
+  }
+ },
+ "b1:3037": {
+  "examples": {
+   "1": {
+    "blue": [
+     "modificado"
+    ]
+   },
+   "3": {
+    "blue": [
+     "remodelando"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "remodelar"
+    ]
+   }
+  }
+ },
+ "b1:3042": {
+  "examples": {
+   "2": {
+    "blue": [
+     "curita"
+    ]
+   },
+   "4": {
+    "blue": [
+     "federación"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "la curita"
+    ]
+   }
+  }
+ },
+ "b1:3051": {
+  "examples": {
+   "0": {
+    "blue": [
+     "se propaga"
+    ]
+   }
+  }
+ },
+ "b1:3052": {
+  "examples": {
+   "2": {
+    "blue": [
+     "quemado"
+    ]
+   }
+  }
+ },
+ "b1:3055": {
+  "examples": {
+   "0": {
+    "blue": [
+     "arruinas"
+    ]
+   },
+   "1": {
+    "blue": [
+     "arruinado"
+    ]
+   },
+   "2": {
+    "blue": [
+     "echa a perder"
+    ]
+   }
+  }
+ },
+ "b1:3095": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Buen viaje",
+     "viaje"
+    ]
+   }
+  }
+ },
+ "b1:3105": {
+  "examples": {
+   "3": {
+    "blue": [
+     "hacemos el súper"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "hacer el súper"
+    ]
+   }
+  }
+ },
+ "b1:3132": {
+  "examples": {
+   "3": {
+    "blue": [
+     "prescindir"
+    ]
+   }
+  }
+ },
+ "b1:3150": {
+  "examples": {
+   "0": {
+    "blue": [
+     "existentes",
+     "Hay"
+    ]
+   },
+   "3": {
+    "blue": [
+     "Quedan"
+    ]
+   }
+  }
+ },
+ "b1:3160": {
+  "examples": {
+   "4": {
+    "blue": [
+     "prevén"
+    ]
+   }
+  }
+ },
+ "b1:3165": {
+  "examples": {
+   "1": {
+    "blue": [
+     "función"
+    ]
+   }
+  }
+ },
+ "b1:3189": {
+  "examples": {
+   "4": {
+    "blue": [
+     "calienta"
+    ]
+   }
+  }
+ },
+ "b1:3262": {
+  "examples": {
+   "0": {
+    "blue": [
+     "boleta de calificaciones",
+     "la boleta",
+     "boleta",
+     "calificaciones"
+    ]
+   },
+   "1": {
+    "blue": [
+     "calificaciones"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "las calificaciones"
+    ]
+   }
+  }
+ },
+ "b1:3278": {
+  "examples": {
+   "0": {
+    "blue": [
+     "enojado"
+    ]
+   },
+   "1": {
+    "blue": [
+     "enojada"
+    ]
+   }
+  }
+ },
+ "b1:3288": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Prendió"
+    ]
+   },
+   "2": {
+    "blue": [
+     "encendedor"
+    ]
+   },
+   "3": {
+    "blue": [
+     "Enciende",
+     "cerillo"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "el encendedor"
+    ]
+   }
+  }
+ },
+ "b1:3289": {
+  "comparison": {
+   "2": {
+    "green": [
+     "rebasar"
+    ]
+   }
+  }
+ },
+ "b1:3324": {
+  "examples": {
+   "2": {
+    "blue": [
+     "declaración de impuestos"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "la declaración de impuestos"
+    ]
+   }
+  }
+ },
+ "b1:3326": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Corrijo"
+    ]
+   }
+  }
+ },
+ "b1:3344": {
+  "examples": {
+   "2": {
+    "blue": [
+     "concentro"
+    ]
+   }
+  }
+ },
+ "b1:3351": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Heredó"
+    ]
+   }
+  }
+ },
+ "b1:3352": {
+  "examples": {
+   "1": {
+    "blue": [
+     "la herencia",
+     "herencia"
+    ]
+   }
+  }
+ },
+ "b1:3353": {
+  "comparison": {
+   "0": {
+    "green": [
+     "la falla"
+    ]
+   }
+  }
+ },
+ "b1:3357": {
+  "examples": {
+   "2": {
+    "blue": [
+     "terco"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "terco"
+    ]
+   }
+  }
+ },
+ "b1:3359": {
+  "examples": {
+   "2": {
+    "blue": [
+     "torcí"
+    ]
+   },
+   "4": {
+    "blue": [
+     "gira"
+    ]
+   }
+  }
+ },
+ "b1:3365": {
+  "examples": {
+   "0": {
+    "blue": [
+     "suscribí"
+    ]
+   }
+  }
+ },
+ "b1:3381": {
+  "examples": {
+   "3": {
+    "blue": [
+     "comprado"
+    ]
+   }
+  }
+ },
+ "b1:3392": {
+  "examples": {
+   "1": {
+    "blue": [
+     "despierta"
+    ]
+   }
+  }
+ },
+ "b1:3397": {
+  "comparison": {
+   "2": {
+    "green": [
+     "reprobar"
+    ]
+   }
+  }
+ },
+ "b1:3411": {
+  "examples": {
+   "3": {
+    "blue": [
+     "se cierre",
+     "solicitan"
+    ]
+   }
+  }
+ },
+ "b1:3414": {
+  "examples": {
+   "1": {
+    "blue": [
+     "emocionados"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "emocionado"
+    ]
+   }
+  }
+ },
+ "b1:3426": {
+  "examples": {
+   "0": {
+    "blue": [
+     "estás borracho",
+     "borracho"
+    ]
+   }
+  }
+ },
+ "b1:3463": {
+  "examples": {
+   "0": {
+    "blue": [
+     "agripado"
+    ]
+   },
+   "2": {
+    "blue": [
+     "gripa"
+    ]
+   },
+   "3": {
+    "blue": [
+     "resfriar"
+    ]
+   },
+   "4": {
+    "blue": [
+     "resfriado"
+    ]
+   }
+  }
+ },
+ "b1:3524": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Se me ha roto",
+     "roto"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "descomponer"
+    ]
+   }
+  }
+ },
+ "b1:3540": {
+  "examples": {
+   "3": {
+    "blue": [
+     "corrector"
+    ]
+   }
+  }
+ },
+ "b1:3636": {
+  "comparison": {
+   "2": {
+    "green": [
+     "ustedes"
+    ]
+   }
+  }
+ },
+ "b1:3640": {
+  "examples": {
+   "3": {
+    "blue": [
+     "así que"
+    ]
+   }
+  }
+ },
+ "b1:3772": {
+  "examples": {
+   "3": {
+    "blue": [
+     "asequibles"
+    ]
+   }
+  }
+ },
+ "b1:3776": {
+  "examples": {
+   "3": {
+    "blue": [
+     "las arreglo"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "arreglárselas"
+    ]
+   }
+  }
+ },
+ "b2:23": {
+  "examples": {
+   "0": {
+    "blue": [
+     "por otro lado",
+     "por otro"
+    ]
+   },
+   "4": {
+    "blue": [
+     "Por cierto"
+    ]
+   }
+  }
+ },
+ "b2:43": {
+  "examples": {
+   "0": {
+    "blue": [
+     "resignó"
+    ]
+   }
+  }
+ },
+ "b2:44": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Además de"
+    ]
+   }
+  }
+ },
+ "b2:45": {
+  "examples": {
+   "2": {
+    "blue": [
+     "agotado"
+    ]
+   }
+  }
+ },
+ "b2:71": {
+  "examples": {
+   "0": {
+    "blue": [
+     "desgastados"
+    ]
+   },
+   "4": {
+    "blue": [
+     "gastadas"
+    ]
+   }
+  }
+ },
+ "b2:89": {
+  "examples": {
+   "4": {
+    "blue": [
+     "superficie"
+    ]
+   }
+  }
+ },
+ "b2:105": {
+  "examples": {
+   "3": {
+    "blue": [
+     "pone peros"
+    ]
+   }
+  }
+ },
+ "b2:108": {
+  "examples": {
+   "1": {
+    "blue": [
+     "amueblado"
+    ]
+   },
+   "3": {
+    "blue": [
+     "Decoramos"
+    ]
+   }
+  }
+ },
+ "b2:111": {
+  "examples": {
+   "3": {
+    "blue": [
+     "irradia"
+    ]
+   }
+  }
+ },
+ "b2:146": {
+  "examples": {
+   "2": {
+    "blue": [
+     "edificar"
+    ]
+   }
+  }
+ },
+ "b2:155": {
+  "examples": {
+   "0": {
+    "blue": [
+     "conformé"
+    ]
+   }
+  }
+ },
+ "b2:200": {
+  "examples": {
+   "3": {
+    "blue": [
+     "sobrecargo"
+    ]
+   }
+  }
+ },
+ "b2:204": {
+  "examples": {
+   "2": {
+    "blue": [
+     "limitar"
+    ]
+   }
+  }
+ },
+ "b2:207": {
+  "examples": {
+   "2": {
+    "blue": [
+     "obsesión"
+    ]
+   }
+  }
+ },
+ "b2:219": {
+  "examples": {
+   "2": {
+    "blue": [
+     "trabajé de",
+     "trabajé de niñera"
+    ]
+   }
+  }
+ },
+ "b2:414": {
+  "examples": {
+   "0": {
+    "blue": [
+     "se doparon"
+    ]
+   }
+  }
+ },
+ "b2:434": {
+  "examples": {
+   "3": {
+    "blue": [
+     "apures"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "apurar"
+    ]
+   }
+  }
+ },
+ "b2:443": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Irrumpió"
+    ]
+   }
+  }
+ },
+ "b2:466": {
+  "examples": {
+   "0": {
+    "blue": [
+     "bruma"
+    ]
+   },
+   "2": {
+    "blue": [
+     "el vaho",
+     "vaho"
+    ]
+   }
+  }
+ },
+ "b2:470": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Se quemó",
+     "quemó"
+    ]
+   },
+   "1": {
+    "blue": [
+     "Se han fundido",
+     "fundido los fusibles"
+    ]
+   }
+  }
+ },
+ "b2:528": {
+  "examples": {
+   "3": {
+    "blue": [
+     "terco"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "terco"
+    ]
+   }
+  }
+ },
+ "b2:574": {
+  "examples": {
+   "0": {
+    "blue": [
+     "se colaron"
+    ]
+   }
+  }
+ },
+ "b2:576": {
+  "examples": {
+   "1": {
+    "blue": [
+     "nos apretamos el cinturón",
+     "apretamos el cinturón"
+    ]
+   }
+  }
+ },
+ "b2:583": {
+  "examples": {
+   "3": {
+    "blue": [
+     "por unanimidad"
+    ]
+   }
+  }
+ },
+ "b2:585": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Se zambulló",
+     "zambulló"
+    ]
+   }
+  }
+ },
+ "b2:613": {
+  "comparison": {
+   "2": {
+    "green": [
+     "enojarse"
+    ]
+   }
+  }
+ },
+ "b2:654": {
+  "examples": {
+   "1": {
+    "blue": [
+     "encantados de",
+     "encantados",
+     "vengan"
+    ]
+   }
+  }
+ },
+ "b2:678": {
+  "examples": {
+   "1": {
+    "blue": [
+     "se levantó"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "pararse"
+    ]
+   }
+  }
+ },
+ "b2:684": {
+  "examples": {
+   "1": {
+    "blue": [
+     "eximieron"
+    ]
+   }
+  }
+ },
+ "b2:688": {
+  "examples": {
+   "2": {
+    "blue": [
+     "caduca"
+    ]
+   }
+  }
+ },
+ "b2:702": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Me puse rojo",
+     "puse rojo"
+    ]
+   }
+  }
+ },
+ "b2:712": {
+  "examples": {
+   "4": {
+    "blue": [
+     "cuaje"
+    ]
+   }
+  }
+ },
+ "b2:713": {
+  "examples": {
+   "2": {
+    "blue": [
+     "se atragantó",
+     "atragantó"
+    ]
+   }
+  }
+ },
+ "b2:798": {
+  "examples": {
+   "0": {
+    "blue": [
+     "manchada"
+    ]
+   }
+  }
+ },
+ "b2:824": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Es discutible que",
+     "discutible",
+     "vaya"
+    ]
+   },
+   "1": {
+    "blue": [
+     "discutible"
+    ]
+   }
+  }
+ },
+ "b2:847": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Transmiten"
+    ]
+   }
+  }
+ },
+ "b2:924": {
+  "examples": {
+   "3": {
+    "blue": [
+     "la convalecencia",
+     "convalecencia"
+    ]
+   }
+  }
+ },
+ "b2:927": {
+  "examples": {
+   "4": {
+    "blue": [
+     "no te dé pena",
+     "dé pena"
+    ]
+   }
+  }
+ },
+ "b2:938": {
+  "examples": {
+   "3": {
+    "blue": [
+     "cuajado"
+    ]
+   }
+  }
+ },
+ "b2:998": {
+  "examples": {
+   "3": {
+    "blue": [
+     "Me resbalé"
+    ]
+   },
+   "4": {
+    "blue": [
+     "resbaladizo"
+    ]
+   }
+  }
+ },
+ "b2:1069": {
+  "examples": {
+   "1": {
+    "blue": [
+     "cofia"
+    ]
+   },
+   "2": {
+    "blue": [
+     "la cubierta",
+     "cubierta"
+    ]
+   },
+   "3": {
+    "blue": [
+     "el cofre",
+     "cofre"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "el cofre"
+    ]
+   }
+  }
+ },
+ "b2:1099": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Al margen del"
+    ]
+   }
+  }
+ },
+ "b2:1106": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Se distinguió"
+    ]
+   }
+  }
+ },
+ "b2:1144": {
+  "examples": {
+   "3": {
+    "blue": [
+     "inundó"
+    ]
+   }
+  }
+ },
+ "b2:1158": {
+  "examples": {
+   "0": {
+    "blue": [
+     "incompatible con",
+     "incompatible"
+    ]
+   }
+  }
+ },
+ "b2:1188": {
+  "examples": {
+   "0": {
+    "blue": [
+     "compatible con",
+     "compatible"
+    ]
+   }
+  }
+ },
+ "b2:1355": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Estoy castigado"
+    ]
+   }
+  }
+ },
+ "b2:1356": {
+  "examples": {
+   "4": {
+    "blue": [
+     "con efecto retroactivo"
+    ]
+   }
+  }
+ },
+ "b2:1464": {
+  "examples": {
+   "4": {
+    "blue": [
+     "presumiendo su"
+    ]
+   }
+  }
+ },
+ "b2:1570": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Fracasó en"
+    ]
+   }
+  }
+ },
+ "b2:1573": {
+  "examples": {
+   "4": {
+    "blue": [
+     "¿Y a mí qué?"
+    ]
+   }
+  }
+ },
+ "b2:1593": {
+  "examples": {
+   "2": {
+    "blue": [
+     "pongas mala cara"
+    ]
+   }
+  },
+  "comparison": {
+   "0": {
+    "green": [
+     "poner mala cara"
+    ]
+   },
+   "2": {
+    "green": [
+     "molestarse"
+    ]
+   }
+  }
+ },
+ "b2:1676": {
+  "examples": {
+   "4": {
+    "blue": [
+     "Rocía"
+    ]
+   }
+  }
+ },
+ "b2:1705": {
+  "examples": {
+   "4": {
+    "blue": [
+     "la aspiradora",
+     "aspiradora"
+    ]
+   }
+  }
+ },
+ "b2:1785": {
+  "examples": {
+   "2": {
+    "blue": [
+     "He cambiado de opinión"
+    ]
+   }
+  }
+ },
+ "b2:1800": {
+  "examples": {
+   "1": {
+    "blue": [
+     "trasladaron"
+    ]
+   },
+   "2": {
+    "blue": [
+     "realojó"
+    ]
+   }
+  }
+ },
+ "b2:1803": {
+  "examples": {
+   "2": {
+    "blue": [
+     "Convirtieron"
+    ]
+   }
+  }
+ },
+ "b2:1841": {
+  "examples": {
+   "0": {
+    "blue": [
+     "soporte"
+    ]
+   },
+   "2": {
+    "blue": [
+     "la documentación",
+     "documentación"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "el tapete para ratón"
+    ]
+   }
+  }
+ },
+ "b2:1870": {
+  "examples": {
+   "4": {
+    "blue": [
+     "causó"
+    ]
+   }
+  }
+ },
+ "b2:1886": {
+  "examples": {
+   "0": {
+    "blue": [
+     "dispone de"
+    ]
+   }
+  }
+ },
+ "b2:1893": {
+  "examples": {
+   "0": {
+    "blue": [
+     "negocia con"
+    ]
+   }
+  }
+ },
+ "b2:1900": {
+  "examples": {
+   "0": {
+    "blue": [
+     "evita"
+    ]
+   },
+   "3": {
+    "blue": [
+     "anticonceptivos"
+    ]
+   }
+  }
+ },
+ "b2:2058": {
+  "examples": {
+   "4": {
+    "blue": [
+     "forma de ser",
+     "ser"
+    ]
+   }
+  }
+ },
+ "b2:2085": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Se enojó con"
+    ]
+   },
+   "1": {
+    "blue": [
+     "se enoja"
+    ]
+   },
+   "2": {
+    "blue": [
+     "me enoja"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "el enojo"
+    ]
+   }
+  }
+ },
+ "b2:2112": {
+  "examples": {
+   "1": {
+    "blue": [
+     "me pierdo"
+    ]
+   }
+  }
+ },
+ "b2:2120": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Para qué"
+    ]
+   }
+  }
+ },
+ "b2:2183": {
+  "examples": {
+   "3": {
+    "blue": [
+     "me voy"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "salir disparado"
+    ]
+   }
+  }
+ },
+ "b2:2240": {
+  "examples": {
+   "1": {
+    "blue": [
+     "pisen"
+    ]
+   }
+  }
+ },
+ "b2:2458": {
+  "examples": {
+   "0": {
+    "blue": [
+     "inconsciente"
+    ]
+   },
+   "2": {
+    "blue": [
+     "un inconsciente",
+     "inconsciente"
+    ]
+   }
+  }
+ },
+ "b2:2492": {
+  "examples": {
+   "1": {
+    "blue": [
+     "en estado de ebriedad"
+    ]
+   },
+   "3": {
+    "blue": [
+     "se me subió a la cabeza"
+    ]
+   },
+   "4": {
+    "blue": [
+     "cruda"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "la cruda"
+    ]
+   }
+  }
+ },
+ "b2:2502": {
+  "examples": {
+   "1": {
+    "blue": [
+     "convocaran",
+     "propició"
+    ]
+   }
+  }
+ },
+ "b2:2503": {
+  "examples": {
+   "0": {
+    "blue": [
+     "coquetea con"
+    ]
+   }
+  }
+ },
+ "b2:2538": {
+  "examples": {
+   "0": {
+    "blue": [
+     "Acabo"
+    ]
+   }
+  }
+ },
+ "b2:2553": {
+  "examples": {
+   "0": {
+    "blue": [
+     "está echado a perder",
+     "echado a perder"
+    ]
+   },
+   "1": {
+    "blue": [
+     "descompuesto"
+    ]
+   }
+  }
+ },
+ "b2:2605": {
+  "comparison": {
+   "1": {
+    "green": [
+     "por un pelo"
+    ]
+   }
+  }
+ },
+ "b2:2631": {
+  "examples": {
+   "0": {
+    "blue": [
+     "se retiraron",
+     "retiraron"
+    ]
+   }
+  }
+ },
+ "b2:2670": {
+  "examples": {
+   "4": {
+    "blue": [
+     "La pasó",
+     "pasó"
+    ]
+   }
+  },
+  "comparison": {
+   "1": {
+    "green": [
+     "pasarla bien"
+    ]
+   }
+  }
+ },
+ "b2:2697": {
+  "examples": {
+   "1": {
+    "blue": [
+     "Se aferró al barandal"
+    ]
+   },
+   "3": {
+    "blue": [
+     "Engrapa"
+    ]
+   }
+  }
+ },
+ "b2:2773": {
+  "examples": {
+   "2": {
+    "blue": [
+     "me había fijado en"
+    ]
+   }
+  }
+ },
+ "c1:57": {
+  "examples": {
+   "2": {
+    "blue": [
+     "una casa adosada"
+    ]
+   },
+   "3": {
+    "blue": [
+     "casa"
+    ]
+   }
+  },
+  "comparison": {
+   "2": {
+    "green": [
+     "el edificio de departamentos"
+    ]
+   },
+   "0": {
+    "green": [
+     "la casa sola"
+    ]
+   },
+   "1": {
+    "green": [
+     "la casa adosada"
+    ]
+   }
+  }
+ },
+ "c1:517": {
+  "examples": {
+   "0": {
+    "blue": [
+     "demandó"
+    ]
+   },
+   "3": {
+    "blue": [
+     "la demanda",
+     "demanda"
+    ]
+   },
+   "4": {
+    "blue": [
+     "denunciar"
+    ]
+   }
+  }
+ },
+ "c2:27": {
+  "examples": {
+   "3": {
+    "blue": [
+     "kilo"
+    ]
+   }
+  }
+ },
+ "c2:54": {
+  "examples": {
+   "2": {
+    "blue": [
+     "el coche",
+     "coche"
+    ]
+   },
+   "4": {
+    "blue": [
+     "camioneta"
+    ]
+   }
+  }
+ },
+ "a2:1707": {
+  "examples": {
+   "3": {
+    "blue": [
+     "radio"
+    ]
+   },
+   "1": {
+    "blue": [
+     "el radio",
+     "radio"
+    ]
+   }
+  }
+ }
+}

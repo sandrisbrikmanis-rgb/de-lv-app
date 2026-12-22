@@ -72,7 +72,184 @@
    "Preservar de (no kā) — ar de.",
    "Conservar — regulārs; mantener konjugē kā tener."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "preservar de",
+      "preservar"
+     ],
+     "purple": [
+      "pasargāt",
+      "saglabāt"
+     ]
+    },
+    {
+     "blue": [
+      "el conservante",
+      "las conservas",
+      "conservante",
+      "Conservar",
+      "conservas",
+      "Consérvese"
+     ],
+     "purple": [
+      "Konservi",
+      "konservants",
+      "saglabāt",
+      "uzglabāt"
+     ]
+    },
+    {
+     "blue": [
+      "mantener la calma",
+      "mantener",
+      "guardar"
+     ],
+     "purple": [
+      "Glabāt",
+      "Saglabāt mieru"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jāsaglabā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Preservar de",
+       "Preservar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sargāt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saglabājis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conserva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "glabā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantener la calma",
+       "mantener"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saglabāt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "guardar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "glabāt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las conservas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "konservi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzturēt",
+       "turēt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Consérvese"
+     ],
+     "purple": [
+      "Uzglabāt vēsā vietā"
+     ]
+    },
+    {
+     "blue": [
+      "preservar"
+     ],
+     "purple": [
+      "Saglabāt dabu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Preservar de",
+      "Preservar"
+     ]
+    },
+    {
+     "blue": [
+      "Conservar",
+      "mantener",
+      "tener"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "c1:564",
@@ -151,7 +328,190 @@
    "Mantener: mantengo, mantuvo (kā tener).",
    "En vigor — bez artikula."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mantener en vigor",
+      "mantiene en vigor",
+      "Mantener",
+      "en vigor",
+      "mantener",
+      "mantengo",
+      "mantuvo",
+      "tener"
+     ],
+     "purple": [
+      "uzturēt spēkā"
+     ]
+    },
+    {
+     "blue": [
+      "entrar en vigor",
+      "estar en vigor",
+      "la vigencia",
+      "en vigor",
+      "vigencia"
+     ],
+     "purple": [
+      "Būt spēkā",
+      "stāties spēkā",
+      "Spēkā esamības laiks",
+      "spēkā"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener el orden",
+      "mantener"
+     ],
+     "purple": [
+      "Uzturēt",
+      "kārtību"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mantuvo en vigor",
+       "en vigor",
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atstāja",
+       "spēkā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ir spēkā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrará en vigor",
+       "en vigor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stāsies spēkā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manteniendo el contacto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzturam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mantuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "palika pie"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entrar en vigor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stāties spēkā"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vigencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "spēkā esamība"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mantener el orden"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzturēt kārtību"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entrar en vigor",
+      "en vigor"
+     ],
+     "purple": [
+      "Stāties spēkā"
+     ]
+    },
+    {
+     "blue": [
+      "mantener el contacto",
+      "mantener"
+     ],
+     "purple": [
+      "Uzturēt sakarus"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Mantener",
+      "mantengo",
+      "mantuvo"
+     ]
+    },
+    {
+     "blue": [
+      "En vigor"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "c2:27",
@@ -231,7 +591,201 @@
    "La unidad — sieviešu dzimtē; daudzskaitlī las unidades.",
    "El kilo — sarunvalodā biežāk nekā el kilogramo."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "las unidades de peso",
+      "la unidad de peso",
+      "unidades de peso",
+      "unidad de peso",
+      "El kilogramo",
+      "kilogramo"
+     ],
+     "purple": [
+      "svara",
+      "mērvienība"
+     ]
+    },
+    {
+     "blue": [
+      "el kilogramo",
+      "la tonelada",
+      "kilogramo",
+      "el gramo",
+      "la libra",
+      "tonelada",
+      "el kilo",
+      "gramo",
+      "libra",
+      "kilo"
+     ],
+     "purple": [
+      "Lielbritānijā",
+      "ASV"
+     ]
+    },
+    {
+     "blue": [
+      "la unidad de volumen",
+      "unidad de volumen",
+      "la balanza",
+      "la báscula",
+      "el litro",
+      "balanza",
+      "báscula",
+      "litro"
+     ],
+     "purple": [
+      "Svari",
+      "Tilpuma mērvienība"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la unidad de peso",
+       "unidad de peso",
+       "El kilogramo",
+       "kilogramo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kilograms"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de peso",
+       "la libra",
+       "libra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "svara mērvienību"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "toneladas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tonnas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "kilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kilograma"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de volumen",
+       "El litro",
+       "litro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Litrs"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tonelada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tonna"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la balanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "svari"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gramo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grams"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "medio kilo",
+      "kilo"
+     ],
+     "purple": [
+      "Puskilograms"
+     ]
+    },
+    {
+     "blue": [
+      "unidad de peso"
+     ],
+     "purple": [
+      "Svara mērvienība"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las unidades",
+      "unidad"
+     ]
+    },
+    {
+     "blue": [
+      "el kilogramo",
+      "kilogramo",
+      "El kilo",
+      "kilo"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "c2:54",
@@ -308,6 +862,185 @@
    "El turismo (auto) — tikai oficiālā valodā.",
    "Daudzskaitlī — los turismos."
   ],
-  "check": ""
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el turismo",
+      "el coche",
+      "turismo",
+      "camión",
+      "coche"
+     ],
+     "purple": [
+      "vieglā automašīna"
+     ]
+    },
+    {
+     "blue": [
+      "El turismo",
+      "el turismo",
+      "el turista",
+      "turismo",
+      "turista"
+     ],
+     "purple": [
+      "Tūrists",
+      "tūrisms"
+     ]
+    },
+    {
+     "blue": [
+      "el todoterreno",
+      "la furgoneta",
+      "el vehículo",
+      "todoterreno",
+      "el camión",
+      "furgoneta",
+      "vehículo",
+      "camión"
+     ],
+     "purple": [
+      "transportlīdzekļi",
+      "transportlīdzeklis",
+      "apvidus auto"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "turismo",
+       "camión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vieglā automašīna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "turismos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vieglo automašīnu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el coche",
+       "coche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mašīnu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El turismo",
+       "turismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tūrisms"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "furgoneta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "furgonu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vehículo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "transportlīdzeklis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el turista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tūrists"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el todoterreno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apvidus auto"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el coche",
+      "coche"
+     ]
+    },
+    {
+     "blue": [
+      "turismo"
+     ],
+     "purple": [
+      "vieglā automašīna",
+      "tūrisms"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El turismo",
+      "turismo"
+     ]
+    },
+    {
+     "blue": [
+      "turismos"
+     ]
+    }
+   ]
+  }
  }
 ]
