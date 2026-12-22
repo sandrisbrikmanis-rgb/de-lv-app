@@ -1,0 +1,590 @@
+{
+ "id": "lesson4",
+ "title": "Урок 4",
+ "subtitle": "Пряко допълнение, coger, salir и прилагателни",
+ "intro": "Четвърти урок: пряко допълнение, глаголите coger и salir и прилагателни.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалози / изречения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Pablo viene y coge un bolígrafo.",
+       "lv": "Пабло идва и взема химикалка."
+      },
+      {
+       "id": "d.2",
+       "es": "Muestra el bolígrafo.",
+       "lv": "Той показва химикалката."
+      },
+      {
+       "id": "d.3",
+       "es": "Pregunta: «¿Cómo es el bolígrafo?»",
+       "lv": "Той пита: „Каква е химикалката?“"
+      },
+      {
+       "id": "d.4",
+       "es": "Elena responde: «El bolígrafo es negro».",
+       "lv": "Елена отговаря: „Химикалката е черна.“"
+      },
+      {
+       "id": "d.5",
+       "es": "¿Es blanco el bolígrafo? No, el bolígrafo no es blanco, es negro.",
+       "lv": "Бяла ли е химикалката? Не, химикалката не е бяла, тя е черна."
+      },
+      {
+       "id": "d.6",
+       "es": "María viene y coge un lápiz.",
+       "lv": "Мария идва и взема молив."
+      },
+      {
+       "id": "d.7",
+       "es": "Pregunta: «¿Cómo está el lápiz?»",
+       "lv": "Тя пита: „Какъв е моливът?“"
+      },
+      {
+       "id": "d.8",
+       "es": "Elena responde: «El lápiz está afilado».",
+       "lv": "Елена отговаря: „Моливът е остър.“"
+      },
+      {
+       "id": "d.9",
+       "es": "¿Está despuntado el lápiz? No, el lápiz no está despuntado, está afilado.",
+       "lv": "Тъп ли е моливът? Не, моливът не е тъп, той е остър."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Qué deja la niña? Deja el lápiz.",
+       "lv": "Какво оставя момичето? То оставя молива."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Qué coges? Cojo un cuchillo.",
+       "lv": "Какво вземаш? Вземам нож."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo está el cuchillo? El cuchillo está afilado.",
+       "lv": "Какъв е ножът? Ножът е остър."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Está desafilado el cuchillo? No, no está desafilado, está afilado.",
+       "lv": "Тъп ли е ножът? Не, той не е тъп, той е остър."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y el bolígrafo.",
+       "lv": "Какво оставяш? Оставям ножа, молива и химикалката."
+      },
+      {
+       "id": "d.15",
+       "es": "Después salgo y trabajo.",
+       "lv": "После излизам и работя."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "coger",
+       "lv": "вземам",
+       "ipa": "коХЕР"
+      },
+      {
+       "id": "v.2",
+       "es": "él coge",
+       "lv": "той взема",
+       "ipa": "ел КОхе"
+      },
+      {
+       "id": "v.3",
+       "es": "el bolígrafo",
+       "lv": "химикалка",
+       "ipa": "ел боЛИграфо"
+      },
+      {
+       "id": "v.4",
+       "es": "un bolígrafo",
+       "lv": "химикалка (допълнение)",
+       "ipa": "ун боЛИграфо"
+      },
+      {
+       "id": "v.5",
+       "es": "mostrar",
+       "lv": "показвам",
+       "ipa": "мосТРАР"
+      },
+      {
+       "id": "v.6",
+       "es": "muestra",
+       "lv": "показва",
+       "ipa": "МУЕСтра"
+      },
+      {
+       "id": "v.7",
+       "es": "negro",
+       "lv": "черен",
+       "ipa": "НЕгро"
+      },
+      {
+       "id": "v.8",
+       "es": "blanco",
+       "lv": "бял",
+       "ipa": "БЛАНко"
+      },
+      {
+       "id": "v.9",
+       "es": "el lápiz",
+       "lv": "молив",
+       "ipa": "ел ЛАпиθ"
+      },
+      {
+       "id": "v.10",
+       "es": "un lápiz",
+       "lv": "молив (допълнение)",
+       "ipa": "ун ЛАпиθ"
+      },
+      {
+       "id": "v.11",
+       "es": "despuntado",
+       "lv": "тъп (за молив)",
+       "ipa": "деспунТАдо"
+      },
+      {
+       "id": "v.13",
+       "es": "dejar",
+       "lv": "оставям",
+       "ipa": "деХАР"
+      },
+      {
+       "id": "v.14",
+       "es": "deja",
+       "lv": "оставя",
+       "ipa": "ДЕха"
+      },
+      {
+       "id": "v.15",
+       "es": "la niña",
+       "lv": "момиче",
+       "ipa": "ла НИня"
+      },
+      {
+       "id": "v.16",
+       "es": "el cuchillo",
+       "lv": "нож",
+       "ipa": "ел куЧИйо"
+      },
+      {
+       "id": "v.17",
+       "es": "un cuchillo",
+       "lv": "нож (допълнение)",
+       "ipa": "ун куЧИйо"
+      },
+      {
+       "id": "v.18",
+       "es": "afilado",
+       "lv": "остър",
+       "ipa": "афиЛАдо"
+      },
+      {
+       "id": "v.19",
+       "es": "desafilado",
+       "lv": "тъп (за нож)",
+       "ipa": "десафиЛАдо"
+      },
+      {
+       "id": "v.20",
+       "es": "después",
+       "lv": "после, след това",
+       "ipa": "десПУЕС"
+      },
+      {
+       "id": "v.21",
+       "es": "fuera",
+       "lv": "навън",
+       "ipa": "ФУЕра"
+      },
+      {
+       "id": "v.22",
+       "es": "salir",
+       "lv": "излизам",
+       "ipa": "саЛИР"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквата g пред e и i се произнася като българското х: *coger* (коХЕР), *coge* (КОхе). Пред a, o и u тя звучи като г: *negro* (НЕгро)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ch се произнася като българското ч: *cuchillo* (куЧИйо)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквата z в Испания се произнася като th в английската дума „think“: *lápiz* (ЛАпиθ)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквата ñ звучи като меко н (нь) в думата „синьо“: *niña* (НИня)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "1. Пряко допълнение",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "В българския определителният член в мъжки род е различен за подлога и за допълнението: моливът е нов, но вземам молива. В испанския съществителното и членът не се променят."
+      },
+      {
+       "id": "g1.2",
+       "es": "El bolígrafo es negro.",
+       "lv": "Химикалката е черна."
+      },
+      {
+       "id": "g1.3",
+       "es": "Pablo coge el bolígrafo.",
+       "lv": "Пабло взема химикалката."
+      },
+      {
+       "id": "g1.4",
+       "es": "La niña deja el cuchillo.",
+       "lv": "Момичето оставя ножа."
+      }
+     ],
+     "id": "g-tp"
+    },
+    {
+     "title": "2. *coger* — вземам",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Във формата за *yo* вместо g се пише j, за да остане звукът същият: *cojo*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo cojo",
+       "lv": "аз вземам"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú coges",
+       "lv": "ти вземаш"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella coge",
+       "lv": "той / тя взема"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros cogemos",
+       "lv": "ние вземаме"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros cogéis",
+       "lv": "вие вземате"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas cogen",
+       "lv": "те вземат"
+      }
+     ],
+     "id": "g-coger"
+    },
+    {
+     "title": "3. Местоимения",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "él",
+       "lv": "той (мъжки род)"
+      },
+      {
+       "id": "g3.2",
+       "es": "ella",
+       "lv": "тя (женски род)"
+      },
+      {
+       "id": "g3.3",
+       "es": "ellos / ellas",
+       "lv": "те (множествено число)"
+      },
+      {
+       "id": "g3.4",
+       "lv": "В испанския съществителните нямат среден род. За предмети обикновено не се казва местоимение: *¿Cómo es el libro? Es pequeño.*"
+      }
+     ]
+    },
+    {
+     "title": "4. *salir* — излизам",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Във формата за *yo* има g: *salgo*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo salgo",
+       "lv": "аз излизам"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú sales",
+       "lv": "ти излизаш"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella sale",
+       "lv": "той / тя излиза"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros salimos",
+       "lv": "ние излизаме"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros salís",
+       "lv": "вие излизате"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas salen",
+       "lv": "те излизат"
+      }
+     ]
+    },
+    {
+     "title": "5. Прилагателни",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "В испанския прилагателното се съгласува със съществителното по род и число: -o в мъжки род, -a в женски род, а в множествено число се добавя -s."
+      },
+      {
+       "id": "g5.2",
+       "es": "el bolígrafo es pequeño",
+       "lv": "химикалката е малка"
+      },
+      {
+       "id": "g5.3",
+       "es": "la niña es pequeña",
+       "lv": "момичето е малко"
+      },
+      {
+       "id": "g5.4",
+       "es": "el cuchillo es pequeño",
+       "lv": "ножът е малък"
+      },
+      {
+       "id": "g5.5",
+       "es": "los cuchillos son pequeños",
+       "lv": "ножовете са малки"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Прилагателните, които завършват на -e, не се променят по род: *el lápiz es grande, la mesa es grande*."
+      }
+     ],
+     "id": "g-ipv"
+    },
+    {
+     "title": "6. Отрицание с *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "И при прилагателно *no* стои пред глагола."
+      },
+      {
+       "id": "g6.2",
+       "es": "El bolígrafo no es blanco.",
+       "lv": "Химикалката не е бяла."
+      },
+      {
+       "id": "g6.3",
+       "es": "El cuchillo no está afilado.",
+       "lv": "Ножът не е остър."
+      }
+     ],
+     "id": "g-no"
+    },
+    {
+     "title": "7. *es* и *está*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "За постоянно качество се казва *es*: *El bolígrafo es negro.* За състояние, което може да се промени, се казва *está*: *El cuchillo está afilado.* Повече за това — в урок 10."
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "8. Момиче — *la niña*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "В немския (*das Mädchen*), както и в българския, думата за момиче е от среден род, а в испанския — от женски: *la niña*. Умалителните думи в испанския се образуват с -ito, -ita и родът не се променя: *la mesa* → *la mesita* (масичка)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи го на испански. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Момичето взема химикалка.",
+       "es": "La niña coge un bolígrafo."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Химикалката не е бяла, тя е черна.",
+       "es": "El bolígrafo no es blanco, es negro."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Пабло взема молив.",
+       "es": "Pablo coge un lápiz."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Какъв е моливът?",
+       "es": "¿Cómo está el lápiz?",
+       "also": [
+        "¿Cómo es el lápiz?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Остър ли е моливът?",
+       "es": "¿Está afilado el lápiz?",
+       "also": [
+        "¿El lápiz está afilado?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Взема ли той нож?",
+       "es": "¿Coge un cuchillo?",
+       "also": [
+        "¿Coge él un cuchillo?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Не, той взема молив.",
+       "es": "No, coge un lápiz.",
+       "also": [
+        "No, él coge un lápiz."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Той оставя молива.",
+       "es": "Deja el lápiz.",
+       "also": [
+        "Él deja el lápiz."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Тъп ли е ножът?",
+       "es": "¿Está desafilado el cuchillo?",
+       "also": [
+        "¿El cuchillo está desafilado?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Не, той е остър.",
+       "es": "No, está afilado."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Какво прави момичето?",
+       "es": "¿Qué hace la niña?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "То излиза и работи.",
+       "es": "Sale y trabaja.",
+       "also": [
+        "Ella sale y trabaja."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Какво показва Елена?",
+       "es": "¿Qué muestra Elena?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Елена показва книга.",
+       "es": "Elena muestra un libro."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Каква е книгата?",
+       "es": "¿Cómo es el libro?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Книгата е малка.",
+       "es": "El libro es pequeño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

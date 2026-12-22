@@ -1,0 +1,909 @@
+{
+ "id": "lesson13",
+ "title": "Урок 13",
+ "subtitle": "El cuerpo — части на тялото, гимнастика, cada и множествено число",
+ "intro": "Тринайсети урок: тялото, частите на тялото, гимнастика, възвратни глаголи и множествено число.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Четене",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "La persona tiene una cabeza, un cuello, un torso, dos brazos, dos manos, dos piernas y dos pies.",
+       "lv": "Човекът има глава, шия, торс, две ръце, две длани, два крака и две стъпала."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cómo es la cabeza? La cabeza es redonda.",
+       "lv": "Каква е главата? Главата е кръгла."
+      },
+      {
+       "id": "d.3",
+       "es": "El cuello es corto.",
+       "lv": "Шията е къса."
+      },
+      {
+       "id": "d.4",
+       "es": "El torso es largo.",
+       "lv": "Торсът е дълъг."
+      },
+      {
+       "id": "d.5",
+       "es": "El brazo también es largo.",
+       "lv": "Ръката също е дълга."
+      },
+      {
+       "id": "d.6",
+       "es": "La mano es pequeña.",
+       "lv": "Дланта е малка."
+      },
+      {
+       "id": "d.7",
+       "es": "La pierna es gruesa.",
+       "lv": "Кракът е дебел."
+      },
+      {
+       "id": "d.8",
+       "es": "El pie es fino.",
+       "lv": "Стъпалото е тънко."
+      },
+      {
+       "id": "d.9",
+       "es": "El pecho está delante, pero la espalda está detrás.",
+       "lv": "Гърдите са отпред, а гърбът е отзад."
+      },
+      {
+       "id": "d.10",
+       "es": "Cada mano tiene cinco dedos.",
+       "lv": "Всяка длан има пет пръста."
+      },
+      {
+       "id": "d.11",
+       "es": "Las dos manos tienen diez dedos.",
+       "lv": "Двете длани имат десет пръста."
+      },
+      {
+       "id": "d.12",
+       "es": "Cada pie tiene cinco dedos.",
+       "lv": "Всяко стъпало има пет пръста."
+      },
+      {
+       "id": "d.13",
+       "es": "Los dos pies tienen diez dedos.",
+       "lv": "Двете стъпала имат десет пръста."
+      },
+      {
+       "id": "d.14",
+       "es": "Cada dedo tiene una uña.",
+       "lv": "Всеки пръст има нокът."
+      },
+      {
+       "id": "d.15",
+       "es": "Me corto y me limpio las uñas a menudo.",
+       "lv": "Често си режа и чистя ноктите."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el cuerpo",
+       "lv": "тяло",
+       "ipa": "ел КУЕРпо"
+      },
+      {
+       "id": "v.2",
+       "es": "la persona",
+       "lv": "човек",
+       "ipa": "ла перСОна"
+      },
+      {
+       "id": "v.3",
+       "es": "la cabeza",
+       "lv": "глава",
+       "ipa": "ла каБЕθа"
+      },
+      {
+       "id": "v.4",
+       "es": "el cuello",
+       "lv": "шия",
+       "ipa": "ел КУЕйо"
+      },
+      {
+       "id": "v.5",
+       "es": "el torso",
+       "lv": "торс",
+       "ipa": "ел ТОРсо"
+      },
+      {
+       "id": "v.6",
+       "es": "el brazo",
+       "lv": "ръка",
+       "ipa": "ел БРАθо"
+      },
+      {
+       "id": "v.7",
+       "es": "la mano, las manos",
+       "lv": "длан, длани (ръка, ръце)",
+       "ipa": "ла МАно, лас МАнос"
+      },
+      {
+       "id": "v.8",
+       "es": "la pierna, las piernas",
+       "lv": "крак, крака",
+       "ipa": "ла ПИЕРна, лас ПИЕРнас"
+      },
+      {
+       "id": "v.9",
+       "es": "el pie, los pies",
+       "lv": "стъпало, стъпала",
+       "ipa": "ел пие, лос пиес"
+      },
+      {
+       "id": "v.10",
+       "es": "redondo",
+       "lv": "кръгъл",
+       "ipa": "рреДОНдо"
+      },
+      {
+       "id": "v.11",
+       "es": "largo",
+       "lv": "дълъг",
+       "ipa": "ЛАРго"
+      },
+      {
+       "id": "v.12",
+       "es": "corto",
+       "lv": "къс",
+       "ipa": "КОРто"
+      },
+      {
+       "id": "v.13",
+       "es": "grueso",
+       "lv": "дебел",
+       "ipa": "ГРУЕсо"
+      },
+      {
+       "id": "v.14",
+       "es": "fino",
+       "lv": "тънък",
+       "ipa": "ФИно"
+      },
+      {
+       "id": "v.15",
+       "es": "el pecho",
+       "lv": "гърди",
+       "ipa": "ел ПЕчо"
+      },
+      {
+       "id": "v.16",
+       "es": "delante",
+       "lv": "отпред",
+       "ipa": "деЛАНте"
+      },
+      {
+       "id": "v.17",
+       "es": "la espalda",
+       "lv": "гръб",
+       "ipa": "ла есПАЛда"
+      },
+      {
+       "id": "v.18",
+       "es": "detrás",
+       "lv": "отзад",
+       "ipa": "деТРАС"
+      },
+      {
+       "id": "v.19",
+       "es": "¿dónde?",
+       "lv": "къде?",
+       "ipa": "ДОНде"
+      },
+      {
+       "id": "v.20",
+       "es": "cada",
+       "lv": "всеки, всяка",
+       "ipa": "КАда"
+      },
+      {
+       "id": "v.21",
+       "es": "el dedo",
+       "lv": "пръст",
+       "ipa": "ел ДЕдо"
+      },
+      {
+       "id": "v.22",
+       "es": "el dedo del pie",
+       "lv": "пръст на крака",
+       "ipa": "ел ДЕдо дел пие"
+      },
+      {
+       "id": "v.23",
+       "es": "los dos, ambos",
+       "lv": "двата, двете",
+       "ipa": "лос дос, АМбос"
+      },
+      {
+       "id": "v.24",
+       "es": "la uña, las uñas",
+       "lv": "нокът, нокти",
+       "ipa": "ла Уня, лас Уняс"
+      },
+      {
+       "id": "v.25",
+       "es": "cortar",
+       "lv": "режа, подрязвам",
+       "ipa": "корТАР"
+      },
+      {
+       "id": "v.26",
+       "es": "limpiar",
+       "lv": "чистя",
+       "ipa": "лимПЯР"
+      },
+      {
+       "id": "v.27",
+       "es": "hacer gimnasia",
+       "lv": "правя гимнастика",
+       "ipa": "аΘЕР химНАся"
+      },
+      {
+       "id": "v.28",
+       "es": "levantar",
+       "lv": "вдигам",
+       "ipa": "лебанТАР"
+      },
+      {
+       "id": "v.29",
+       "es": "dar",
+       "lv": "давам",
+       "ipa": "дар"
+      },
+      {
+       "id": "v.30",
+       "es": "el paso",
+       "lv": "крачка",
+       "ipa": "ел ПАсо"
+      },
+      {
+       "id": "v.31",
+       "es": "quedarse",
+       "lv": "оставам",
+       "ipa": "кеДАРсе"
+      },
+      {
+       "id": "v.32",
+       "es": "darse la vuelta",
+       "lv": "обръщам се",
+       "ipa": "ДАРсе ла БУЕЛта"
+      },
+      {
+       "id": "v.33",
+       "es": "estirar",
+       "lv": "протягам",
+       "ipa": "естиРАР"
+      },
+      {
+       "id": "v.34",
+       "es": "bajar",
+       "lv": "спускам, свалям",
+       "ipa": "баХАР"
+      },
+      {
+       "id": "v.35",
+       "es": "girar",
+       "lv": "въртя, завъртам",
+       "ipa": "хиРАР"
+      },
+      {
+       "id": "v.36",
+       "es": "a la izquierda",
+       "lv": "наляво",
+       "ipa": "а ла иθКИЕРда"
+      },
+      {
+       "id": "v.37",
+       "es": "a la derecha",
+       "lv": "надясно",
+       "ipa": "а ла деРЕча"
+      },
+      {
+       "id": "v.38",
+       "es": "mantener",
+       "lv": "държа",
+       "ipa": "мантеНЕР"
+      },
+      {
+       "id": "v.39",
+       "es": "recto",
+       "lv": "прав",
+       "ipa": "РРЕКто"
+      },
+      {
+       "id": "v.40",
+       "es": "respirar",
+       "lv": "дишам",
+       "ipa": "рреспиРАР"
+      },
+      {
+       "id": "v.41",
+       "es": "hondo",
+       "lv": "дълбоко",
+       "ipa": "ОНдо"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквата z в Испания се произнася като θ: *cabeza* (каБЕθа), *brazo* (БРАθо), *izquierda* (иθКИЕРда)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквата g пред e и i се произнася като х: *gimnasia* (химНАся), *girar* (хиРАР)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Дифтонгите ue и ie се произнасят в една сричка: *cuello* (КУЕйо), *pierna* (ПИЕРна), *vuelta* (БУЕЛта)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквата h не се произнася: *hondo* (ОНдо), *hacer* (аΘЕР)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "e → ie и o → ue в сегашно време",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Както при *tener*, *poder* и *contar*, при някои глаголи в ударената сричка се променя гласната в корена."
+      },
+      {
+       "id": "g1.2",
+       "es": "mantener — mantengo, mantienes, mantiene",
+       "lv": "държа — аз държа, ти държиш, той държи"
+      },
+      {
+       "id": "g1.3",
+       "es": "cerrar — cierro, cierras, cierra",
+       "lv": "затварям — аз затварям, ти затваряш, той затваря"
+      },
+      {
+       "id": "g1.4",
+       "es": "contar — cuento, cuentas, cuenta",
+       "lv": "броя — аз броя, ти броиш, той брои"
+      }
+     ]
+    },
+    {
+     "title": "Възвратен глагол: *darse la vuelta* — обръщам се",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo me doy la vuelta",
+       "lv": "аз се обръщам"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú te das la vuelta",
+       "lv": "ти се обръщаш"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella se da la vuelta",
+       "lv": "той / тя се обръща"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros nos damos la vuelta",
+       "lv": "ние се обръщаме"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros os dais la vuelta",
+       "lv": "вие се обръщате"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas se dan la vuelta",
+       "lv": "те се обръщат"
+      }
+     ],
+     "id": "g-vuelta"
+    },
+    {
+     "title": "Заповед с *darse la vuelta*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡date la vuelta!",
+       "lv": "обърни се!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡daos la vuelta!",
+       "lv": "обърнете се! (на приятели)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡dese la vuelta!",
+       "lv": "Госпожо Гарсия, обърнете се!"
+      }
+     ],
+     "id": "g-pav1"
+    },
+    {
+     "title": "*respirar* — дишам",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "yo respiro",
+       "lv": "аз дишам"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú respiras",
+       "lv": "ти дишаш"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella respira",
+       "lv": "той / тя диша"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros respiramos",
+       "lv": "ние дишаме"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros respiráis",
+       "lv": "вие дишате"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas respiran",
+       "lv": "те дишат"
+      }
+     ],
+     "id": "g-resp"
+    },
+    {
+     "title": "Заповед с *respirar*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "Pablo, ¡respira hondo!",
+       "lv": "Пабло, дишай дълбоко!"
+      },
+      {
+       "id": "g5.2",
+       "es": "Pablo y Pedro, ¡respirad hondo!",
+       "lv": "Пабло и Педро, дишайте дълбоко!"
+      },
+      {
+       "id": "g5.3",
+       "es": "Señora García, ¡respire hondo!",
+       "lv": "Госпожо Гарсия, дишайте дълбоко!"
+      }
+     ],
+     "id": "g-pav2"
+    },
+    {
+     "title": "Части на тялото",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "С частите на тялото в испанския обикновено се употребява членът, а не *mi*, *tu*: *Me corto las uñas.* — Режа си ноктите. *Levanto la mano.* — Вдигам ръка."
+      }
+     ]
+    },
+    {
+     "title": "*cada* — всеки",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*cada* не се променя нито по род, нито по число."
+      },
+      {
+       "id": "g7.2",
+       "es": "cada dedo, cada mano, cada pie",
+       "lv": "всеки пръст, всяка длан, всяко стъпало"
+      },
+      {
+       "id": "g7.3",
+       "lv": "„Всички“ е *todos los*, *todas las*: *todos los dedos* — всички пръсти."
+      }
+     ]
+    },
+    {
+     "title": "Множествено число на -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "el brazo — los brazos",
+       "lv": "ръка — ръце"
+      },
+      {
+       "id": "g8.2",
+       "es": "la mano — las manos",
+       "lv": "длан — длани"
+      },
+      {
+       "id": "g8.3",
+       "es": "el pie — los pies",
+       "lv": "стъпало — стъпала"
+      },
+      {
+       "id": "g8.4",
+       "es": "la pierna — las piernas",
+       "lv": "крак — крака"
+      }
+     ]
+    },
+    {
+     "title": "Множествено число на -es",
+     "items": [
+      {
+       "id": "g9.1",
+       "es": "el árbol — los árboles",
+       "lv": "дърво — дървета"
+      },
+      {
+       "id": "g9.2",
+       "es": "la mujer — las mujeres",
+       "lv": "жена — жени"
+      },
+      {
+       "id": "g9.3",
+       "es": "la flor — las flores",
+       "lv": "цвете — цветя"
+      },
+      {
+       "id": "g9.4",
+       "es": "la pared — las paredes",
+       "lv": "стена — стени"
+      }
+     ]
+    },
+    {
+     "title": "Женски род на -a",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Думите от женски род на -a получават -s в множествено число."
+      },
+      {
+       "id": "g10.2",
+       "es": "el profesor — la profesora — las profesoras",
+       "lv": "учител — учителка — учителки"
+      },
+      {
+       "id": "g10.3",
+       "es": "el alumno — la alumna — las alumnas",
+       "lv": "ученик — ученичка — ученички"
+      },
+      {
+       "id": "g10.4",
+       "es": "el obrero — la obrera — las obreras",
+       "lv": "работник — работничка — работнички"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "Преобразувай изречението: аз → той → ние.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Levanto las piernas. → Levanta las piernas. → Levantamos las piernas.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.2",
+       "es": "Levanto los brazos. → Levanta los brazos. → Levantamos los brazos.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.3",
+       "es": "Doy dos pasos. → Da dos pasos. → Damos dos pasos.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.4",
+       "es": "Me quedo de pie. → Se queda de pie. → Nos quedamos de pie.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.5",
+       "es": "Me doy la vuelta. → Se da la vuelta. → Nos damos la vuelta.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.6",
+       "es": "Estiro un brazo. → Estira un brazo. → Estiramos un brazo.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.7",
+       "es": "Estiro los dos brazos. → Estira los dos brazos. → Estiramos los dos brazos.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.8",
+       "es": "Bajo los dos brazos. → Baja los dos brazos. → Bajamos los dos brazos.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.9",
+       "es": "Giro la cabeza a la izquierda. → Gira la cabeza a la izquierda. → Giramos la cabeza a la izquierda.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.10",
+       "es": "Giro la cabeza a la derecha. → Gira la cabeza a la derecha. → Giramos la cabeza a la derecha.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.11",
+       "es": "Mantengo la cabeza recta. → Mantiene la cabeza recta. → Mantenemos la cabeza recta.",
+       "lv": "аз → той → ние"
+      },
+      {
+       "id": "u.12",
+       "es": "Respiro hondo. → Respira hondo. → Respiramos hondo.",
+       "lv": "аз → той → ние"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи го на испански. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Колко ръце има човекът?",
+       "es": "¿Cuántos brazos tiene una persona?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Колко крака имаш?",
+       "es": "¿Cuántas piernas tienes?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Каква е главата?",
+       "es": "¿Cómo es la cabeza?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Какъв е торсът?",
+       "es": "¿Cómo es el torso?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Каква е ръката?",
+       "es": "¿Cómo es el brazo?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Какъв е кракът?",
+       "es": "¿Cómo es la pierna?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ръката е малка, а кракът е голям.",
+       "es": "El brazo es pequeño, pero la pierna es grande."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Къде са гърдите?",
+       "es": "¿Dónde está el pecho?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Къде е гърбът?",
+       "es": "¿Dónde está la espalda?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Гърдите са отпред, гърбът е отзад.",
+       "es": "El pecho está delante, la espalda está detrás."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Колко пръста има дланта?",
+       "es": "¿Cuántos dedos tiene la mano?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Дланта има пет пръста.",
+       "es": "La mano tiene cinco dedos."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Колко пръста имат двете длани?",
+       "es": "¿Cuántos dedos tienen las dos manos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Двете длани имат десет пръста.",
+       "es": "Las dos manos tienen diez dedos."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Какво има пръстът?",
+       "es": "¿Qué tiene el dedo?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Пръстът има нокът.",
+       "es": "El dedo tiene una uña."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Какво правиш?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Подрязвам и чистя ноктите.",
+       "es": "Me corto y me limpio las uñas."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Какво прави Пабло?",
+       "es": "¿Qué hace Pablo?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Той прави гимнастика.",
+       "es": "Hace gimnasia."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Как правят гимнастика те?",
+       "es": "¿Cómo hacen gimnasia?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Те вдигат краката и ръцете.",
+       "es": "Levantan las piernas y los brazos."
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Те протягат двете си ръце.",
+       "es": "Estiran los dos brazos.",
+       "also": [
+        "Estiran ambos brazos."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Те спускат двете си ръце.",
+       "es": "Bajan los dos brazos.",
+       "also": [
+        "Bajan ambos brazos."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Те завъртат главата надясно.",
+       "es": "Giran la cabeza a la derecha."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Кой диша дълбоко?",
+       "es": "¿Quién respira hondo?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Хавиер и Ана дишат дълбоко.",
+       "es": "Javier y Ana respiran hondo."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "И Роберто ли прави гимнастика?",
+       "es": "¿Roberto también hace gimnasia?",
+       "also": [
+        "¿Hace gimnasia también Roberto?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Не, Роберто и Хуан не правят гимнастика.",
+       "es": "No, Roberto y Juan no hacen gimnasia."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Роберто, прави гимнастика!",
+       "es": "Roberto, ¡haz gimnasia!"
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Роберто и Хуан, правете гимнастика!",
+       "es": "Roberto y Juan, ¡haced gimnasia!"
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Госпожо Гарсия, правете гимнастика!",
+       "es": "Señora García, ¡haga gimnasia!"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Направете две крачки и после останете прав!",
+       "es": "¡Dé dos pasos y después quédese de pie!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

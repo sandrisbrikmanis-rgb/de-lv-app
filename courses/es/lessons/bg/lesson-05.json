@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Урок 5",
+ "subtitle": "¿A quién?, a пред хора, estar sentado и женски род",
+ "intro": "Пети урок: въпросът ¿a quién?, a пред хора, седя и женски род на -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалози / изречения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Кой седи и пита? Учителят седи и пита."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Кой стои и отговаря? Ученикът стои и отговаря."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Как отговаря ученикът? Ученикът отговаря добре."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Кого хвали учителят? Учителят хвали ученика."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Какъв е ученикът? Ученикът е малък."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Малък или голям е ученикът? Той е малък."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Кого пита учителката? Учителката пита ученичката."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Как отговаря ученичката? Ученичката отговаря лошо."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Какво прави учителката? Тя мъмри ученичката."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Ученичката не е малка, тя е голяма."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Едно дете играе. Детето е послушно."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Майката обича детето. Бащата хвали детето."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "седя",
+       "ipa": "есТАР сенТАдо"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "питам",
+       "ipa": "прегунТАР"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "учител",
+       "ipa": "ел профеСОР"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "добре",
+       "ipa": "биен"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "кого? на кого? (за човек)",
+       "ipa": "а киен"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "хваля",
+       "ipa": "елоХЯР"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "ученик",
+       "ipa": "ел аЛУМно"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "малък",
+       "ipa": "пеКЕньо"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "голям",
+       "ipa": "ГРАНде"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "учителка",
+       "ipa": "ла профеСОра"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "ученичка",
+       "ipa": "ла аЛУМна"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "лошо",
+       "ipa": "мал"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "мъмря",
+       "ipa": "ррепренДЕР"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "или",
+       "ipa": "о"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "дете",
+       "ipa": "ел НИньо"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "послушен",
+       "ipa": "обеДИЕНте"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "майка",
+       "ipa": "ла МАдре"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "обичам",
+       "ipa": "аМАР"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "баща",
+       "ipa": "ел ПАдре"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Ако думата завършва на гласна, n или s, ударението пада върху предпоследната сричка: *alumno* (аЛУМно), *pequeño* (пеКЕньо). Ако думата завършва на друга съгласна, ударението пада върху последната сричка: *profesor* (профеСОР), *amar* (аМАР)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Ако ударението е другаде, се пише знак за ударение: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквата d между гласни звучи меко, почти като th в английската дума „this“: *sentado* (сенТАдо)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "1. Кой? Кого? На кого?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Подлогът отговаря на въпроса кой? или какво?, а допълнението — на въпроса кого?, какво? или на кого?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "На испански за човек питаме с *¿quién?*, ако е подлог, и с *¿a quién?*, ако е допълнение. За предмети питаме с *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Кой пита? — Учителят."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Кого хвали учителят? — Ученика."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Какво взема учителят? — Книга."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* пред хора",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ако действието е насочено към конкретен човек, пред него се поставя *a*. Пред предмети не се поставя *a*. *a* + *el* се сливат: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Бащата хвали детето."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Майката обича момичето."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Бащата взема книгата."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — седя",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "аз седя"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "ти седиш"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "той / тя седи"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "ние седим"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "вие седите"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "те седят"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Жената казва: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Питам някого: *preguntar a*. И тук пред човека се поставя *a*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Кого пита учителят?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Учителят пита ученика."
+      }
+     ]
+    },
+    {
+     "title": "5. Женски род на -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "При много думи женският род се образува с -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "учител → учителка"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "ученик → ученичка"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "момче → момиче"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* и *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* и *mal* отговарят на въпроса как?: *responde bien*. *bueno* и *malo* отговарят на въпроса какъв?: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Словоред",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Обикновено в съобщителното изречение: подлог — глагол — останалото. Думата *después* може да стои в началото на изречението или след глагола."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "После момичето излиза и работи."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Момичето после излиза и работи."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи го на испански. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кого обича бащата?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Кого хвали учителката?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Какво вземаш?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Кого питаш?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Кого мъмри учителят?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Учителят пита ученика.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Как отговаря ученикът?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ученикът отговаря лошо.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Лошо ли отговаря ученичката?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Не, ученичката не отговаря лошо, тя отговаря добре.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Момичето взема химикалката, молива и ножа.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "То оставя ножа и химикалката.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Момичето излиза и работи.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Какво е детето?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Детето е послушно.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Бащата и майката обичат детето.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

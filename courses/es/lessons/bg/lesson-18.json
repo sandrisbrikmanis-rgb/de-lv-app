@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Урок 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Осемнайсети урок: ¿adónde? (накъде?) и ¿dónde? (къде?), предлозите a, en, sobre и junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Четене",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Накъде отиваш?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "Отивам до масата."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Къде стоиш?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "Стоя при масата."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "Какво носиш?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "Нося кошница с ябълки."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Къде поставяш кошницата?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Поставям кошницата на пейката."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Къде стои кошницата?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "Кошницата стои на пейката."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "На пода има кошничка."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Къде слагаш десет ябълки?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "Слагам десет ябълки в кошничката."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Къде са ябълките?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Ябълките са в кошничката."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "На пода има кофа с вода."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Налей водата в каната!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Къде наливаш водата?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Наливам водата в каната."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Къде е сега водата?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "Сега водата е в каната."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "накъде?",
+       "ipa": "аДОНде"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "къде?",
+       "ipa": "ДОНде"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "нося",
+       "ipa": "йеБАР"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "аз нося",
+       "ipa": "йо ЙЕбо"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "ти носиш",
+       "ipa": "ту ЙЕбас"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "той / тя носи",
+       "ipa": "ел / Ея ЙЕба"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "кошница",
+       "ipa": "ла ΘЕСта"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "кошници",
+       "ipa": "лас ΘЕСтас"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "кошничка",
+       "ipa": "ла ΘЕСта пеКЕня"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "поставям, слагам",
+       "ipa": "поНЕР"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "аз поставям",
+       "ipa": "йо ПОНго"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "пъхам, слагам вътре",
+       "ipa": "меТЕР"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "вода",
+       "ipa": "ел Агуа"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "наливам",
+       "ipa": "еЧАР"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "кана",
+       "ipa": "ла ХАрра"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "кани",
+       "ipa": "лас ХАррас"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "сега",
+       "ipa": "аОра"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "до, при",
+       "ipa": "ХУНто а"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "на, в",
+       "ipa": "ен"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "върху",
+       "ipa": "СОбре"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "към, до, в (посока)",
+       "ipa": "а"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "маса",
+       "ipa": "ла МЕса"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "пейка",
+       "ipa": "ел БАНко"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "под",
+       "ipa": "ел СУЕло"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "кофа",
+       "ipa": "ел КУбо"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "училищна чанта",
+       "ipa": "ла моЧИла"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*¿adónde?* и *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "В испанския съществителното не се променя. Накъде отиваме и къде се намираме, показва предлогът: за посока *a*, за място *en*."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Накъде? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Ако действието показва посока (отивам, идвам, тичам нанякъде), се пита *¿adónde?* и се употребява *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "Отивам до масата."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "Децата отиват в гората."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "Фермерката отива в кухнята."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Къде? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ако действието показва местоположение, се пита *¿dónde?* и се употребява *en*. *en* означава и „на“, и „в“."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "Кошницата стои на пейката."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "Ябълките са в кошничката."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "Водата е в каната."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "Поставям, слагам, наливам — също *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "След *poner* (поставям), *meter* (слагам вътре) и *echar* (наливам) на испански се казва *en* и се пита *¿dónde?*, макар че има движение към мястото."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "Поставям кошницата на пейката."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Наливам водата в каната."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "Слагам тетрадките в чантата."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* и *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "до масата"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "до дървото"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "върху шкафа"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*sobre* се употребява, когато трябва да е ясно, че нещо е отгоре: *en el armario* може да означава и „в шкафа“."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Глаголи с *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Тези глаголи често показват посока: след тях следва *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "отивам"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "идвам"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "тичам"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "летя"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "скачам"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "качвам се"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Глаголи с *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Тези глаголи често показват място: след тях следва *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "съм, намирам се"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "работя"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "живея"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "седя"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "играя"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "търся"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* е дума от женски род, но в единствено число пред нея се поставя *el*, защото думата започва с ударено a (виж страницата „Членове“). В множествено число — *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Думи за вещества",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Думите за вещества обикновено са без член."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "Пия мляко."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "В кофата има вода."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Когато се говори за определено количество от веществото, се употребява член."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "Наливам водата в каната."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + място на български",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "На български *en* + място обикновено се превежда с „в“ или „на“."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "в кофата"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "в стаята"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* и *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "Формата на *poner* за „аз“ е *pongo*, останалите форми са правилни. *llevar* се спряга като *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "аз поставям"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "ти поставяш"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "той / тя поставя"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "ние поставяме"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "вие поставяте"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "те поставят"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "В думата *¿adónde?* е ударена сричката ДОН: аДОНде."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквите ll се произнасят като й: *llevar* (йеБАР)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквите ch звучат като ч: *echar* (еЧАР), *mochila* (моЧИла)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквата j се произнася като х: *jarra* (ХАрра), *junto* (ХУНто)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Буквата h не се произнася: *ahora* (аОра)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "Накъде? — *a* (*al*), къде? — *en*. Отговори на въпроса.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "въпрос → отговор"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "въпрос → отговор"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "въпрос → отговор"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "въпрос → отговор"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "въпрос → отговор"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "въпрос → отговор"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "въпрос → отговор"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "въпрос → отговор"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи го на испански. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Накъде идва чистачът?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Той идва в стаята.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Къде работи той?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Той работи в стаята.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Мъжът поставя пейката до прозореца.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Пейката стои до прозореца.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Децата отиват в гората.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Те берат горски плодове в гората.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Те намират в гората много горски плодове.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Майката поставя кошницата на шкафа.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Кошницата стои на шкафа.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ученикът слага тетрадките в чантата.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Къде са тетрадките?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Сега тетрадките са в чантата.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Накъде отива учителят?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Той отива в класната стая.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Къде седи учителят?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Учителят седи в класната стая.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

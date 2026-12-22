@@ -1,0 +1,752 @@
+{
+ "id": "lesson17",
+ "title": "Урок 17",
+ "subtitle": "con, ¿con qué? / ¿con quién?, volver a",
+ "intro": "Седемнайсети урок: con (с), ¿con qué? / ¿con quién?, conmigo / contigo и volver a (отново).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Текст / Четене",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El niño tiene una pala.",
+       "lv": "Момчето има лопата."
+      },
+      {
+       "id": "d.2",
+       "es": "Quiere cavar un hoyo.",
+       "lv": "То иска да изкопае яма."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Con qué cava el hoyo?",
+       "lv": "С какво копае то ямата?"
+      },
+      {
+       "id": "d.4",
+       "es": "Cava el hoyo con la pala.",
+       "lv": "То копае ямата с лопатата."
+      },
+      {
+       "id": "d.5",
+       "es": "La niña tiene una pelota.",
+       "lv": "Момичето има топка."
+      },
+      {
+       "id": "d.6",
+       "es": "La niña juega con la pelota.",
+       "lv": "Момичето играе с топката."
+      },
+      {
+       "id": "d.7",
+       "es": "Lanza la pelota.",
+       "lv": "То хвърля топката."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Con qué vuelve a atrapar la pelota la niña?",
+       "lv": "С какво хваща отново топката момичето?"
+      },
+      {
+       "id": "d.9",
+       "es": "La niña vuelve a atrapar la pelota con las manos.",
+       "lv": "Момичето отново хваща топката с ръце."
+      },
+      {
+       "id": "d.10",
+       "es": "El conserje tiene una escoba.",
+       "lv": "Училищният чистач има метла."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Con qué barre el suelo?",
+       "lv": "С какво мете той пода?"
+      },
+      {
+       "id": "d.12",
+       "es": "Barre el suelo con la escoba.",
+       "lv": "Той мете пода с метлата."
+      },
+      {
+       "id": "d.13",
+       "es": "La conserje tiene un trapo.",
+       "lv": "Училищната чистачка има парцал."
+      },
+      {
+       "id": "d.14",
+       "es": "Quita el polvo con el trapo.",
+       "lv": "Тя бърше праха с парцала."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Quién ayuda a la conserje?",
+       "lv": "Кой помага на чистачката?"
+      },
+      {
+       "id": "d.16",
+       "es": "La hermana ayuda a la conserje.",
+       "lv": "Сестрата помага на чистачката."
+      },
+      {
+       "id": "d.17",
+       "es": "La conserje le da las gracias a la hermana.",
+       "lv": "Чистачката благодари на сестрата."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "С кого говори братът?"
+      },
+      {
+       "id": "d.19",
+       "es": "Habla con el amigo, con la amiga, con la niña.",
+       "lv": "Той говори с приятеля, с приятелката, с момичето."
+      },
+      {
+       "id": "d.20",
+       "es": "Habla con los amigos, con las amigas, con las niñas.",
+       "lv": "Той говори с приятелите, с приятелките, с момичетата."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la pala",
+       "lv": "лопата",
+       "ipa": "ла ПАла"
+      },
+      {
+       "id": "v.2",
+       "es": "el hoyo",
+       "lv": "яма",
+       "ipa": "ел Ойо"
+      },
+      {
+       "id": "v.3",
+       "es": "cavar",
+       "lv": "копая",
+       "ipa": "каБАР"
+      },
+      {
+       "id": "v.4",
+       "es": "¿con qué?",
+       "lv": "с какво? (за предмети)",
+       "ipa": "кон КЕ"
+      },
+      {
+       "id": "v.5",
+       "es": "la pelota",
+       "lv": "топка",
+       "ipa": "ла пеЛОта"
+      },
+      {
+       "id": "v.6",
+       "es": "lanzar",
+       "lv": "хвърлям",
+       "ipa": "ланΘАР"
+      },
+      {
+       "id": "v.7",
+       "es": "atrapar",
+       "lv": "хващам",
+       "ipa": "атраПАР"
+      },
+      {
+       "id": "v.8",
+       "es": "volver a atrapar",
+       "lv": "отново хващам",
+       "ipa": "болБЕР а атраПАР"
+      },
+      {
+       "id": "v.9",
+       "es": "otra vez",
+       "lv": "отново",
+       "ipa": "Отра беθ"
+      },
+      {
+       "id": "v.10",
+       "es": "el conserje",
+       "lv": "училищен чистач",
+       "ipa": "ел конСЕРхе"
+      },
+      {
+       "id": "v.11",
+       "es": "la conserje",
+       "lv": "училищна чистачка",
+       "ipa": "ла конСЕРхе"
+      },
+      {
+       "id": "v.12",
+       "es": "la escoba",
+       "lv": "метла",
+       "ipa": "ла есКОба"
+      },
+      {
+       "id": "v.13",
+       "es": "barrer",
+       "lv": "мета с метла",
+       "ipa": "баРРЕР"
+      },
+      {
+       "id": "v.14",
+       "es": "el suelo",
+       "lv": "под",
+       "ipa": "ел СУЕло"
+      },
+      {
+       "id": "v.15",
+       "es": "el trapo",
+       "lv": "парцал",
+       "ipa": "ел ТРАпо"
+      },
+      {
+       "id": "v.16",
+       "es": "limpiar",
+       "lv": "чистя, бърша",
+       "ipa": "лимПЯР"
+      },
+      {
+       "id": "v.17",
+       "es": "quitar el polvo",
+       "lv": "бърша прах",
+       "ipa": "киТАР ел ПОЛбо"
+      },
+      {
+       "id": "v.18",
+       "es": "ayudar",
+       "lv": "помагам",
+       "ipa": "аюДАР"
+      },
+      {
+       "id": "v.19",
+       "es": "dar las gracias",
+       "lv": "благодаря",
+       "ipa": "дар лас ГРАθяс"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "приятел",
+       "ipa": "ел аМИго"
+      },
+      {
+       "id": "v.21",
+       "es": "la amiga",
+       "lv": "приятелка",
+       "ipa": "ла аМИга"
+      },
+      {
+       "id": "v.22",
+       "es": "las amigas",
+       "lv": "приятелки",
+       "ipa": "лас аМИгас"
+      },
+      {
+       "id": "v.23",
+       "es": "con",
+       "lv": "с",
+       "ipa": "кон"
+      },
+      {
+       "id": "v.24",
+       "es": "¿con quién?",
+       "lv": "с кого? (за хора)",
+       "ipa": "кон КИЕН"
+      },
+      {
+       "id": "v.25",
+       "es": "el polvo",
+       "lv": "прах",
+       "ipa": "ел ПОЛбо"
+      },
+      {
+       "id": "v.26",
+       "es": "el hermano",
+       "lv": "брат",
+       "ipa": "ел ерМАно"
+      },
+      {
+       "id": "v.27",
+       "es": "la hermana",
+       "lv": "сестра",
+       "ipa": "ла ерМАна"
+      },
+      {
+       "id": "v.28",
+       "es": "conmigo, contigo",
+       "lv": "с мен, с теб",
+       "ipa": "конМИго, конТИго"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*con* — с",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Предлогът *con* означава „с“. Съществителното след него не се променя: *con el amigo* — с приятеля, *con los amigos* — с приятелите."
+      }
+     ],
+     "id": "g-con"
+    },
+    {
+     "title": "*¿con quién?* / *¿con qué?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Както в българския, на испански има два въпроса: *¿con quién?* — с кого? (за хора), *¿con qué?* — с какво? (за предмети)."
+      },
+      {
+       "id": "g2.2",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "С кого говори братът?"
+      },
+      {
+       "id": "g2.3",
+       "es": "¿Con qué cava el niño el hoyo?",
+       "lv": "С какво копае момчето ямата?"
+      }
+     ],
+     "id": "g-conq"
+    },
+    {
+     "title": "*con* + съществително",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "con la pala",
+       "lv": "с лопатата"
+      },
+      {
+       "id": "g3.2",
+       "es": "con la pelota",
+       "lv": "с топката"
+      },
+      {
+       "id": "g3.3",
+       "es": "con la escoba",
+       "lv": "с метлата"
+      },
+      {
+       "id": "g3.4",
+       "es": "con el trapo",
+       "lv": "с парцала"
+      },
+      {
+       "id": "g3.5",
+       "es": "con la amiga",
+       "lv": "с приятелката"
+      },
+      {
+       "id": "g3.6",
+       "es": "con la hermana",
+       "lv": "със сестрата"
+      },
+      {
+       "id": "g3.7",
+       "es": "con las manos",
+       "lv": "с ръцете"
+      },
+      {
+       "id": "g3.8",
+       "es": "con los amigos",
+       "lv": "с приятелите"
+      },
+      {
+       "id": "g3.9",
+       "es": "con las amigas",
+       "lv": "с приятелките"
+      },
+      {
+       "id": "g3.10",
+       "es": "con las niñas",
+       "lv": "с момичетата"
+      }
+     ],
+     "id": "g-conl"
+    },
+    {
+     "title": "*conmigo*, *contigo*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*con* + *yo* е *conmigo* (с мен), *con* + *tú* е *contigo* (с теб). Останалите форми са обикновени: *con él*, *con ella*, *con nosotros*, *con ellos*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿Juegas conmigo?",
+       "lv": "Играеш ли с мен?"
+      },
+      {
+       "id": "g4.3",
+       "es": "Sí, juego contigo.",
+       "lv": "Да, играя с теб."
+      }
+     ],
+     "id": "g-conmigo"
+    },
+    {
+     "title": "*volver a* — отново",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*volver a* + инфинитив означава „правя нещо отново“. В ударената сричка вместо o има ue (както при *poder*)."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo vuelvo a atrapar",
+       "lv": "аз отново хващам"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú vuelves a atrapar",
+       "lv": "ти отново хващаш"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella vuelve a atrapar",
+       "lv": "той / тя отново хваща"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros volvemos a atrapar",
+       "lv": "ние отново хващаме"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros volvéis a atrapar",
+       "lv": "вие отново хващате"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas vuelven a atrapar",
+       "lv": "те отново хващат"
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "Правилни глаголи",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*cavar*, *lanzar*, *atrapar*, *ayudar*, *limpiar* и *quitar* се спрягат като *cantar* (урок 1); *barrer* — като *comer*."
+      },
+      {
+       "id": "g6.2",
+       "es": "yo lanzo, tú lanzas, él lanza",
+       "lv": "аз хвърлям, ти хвърляш, той хвърля"
+      },
+      {
+       "id": "g6.3",
+       "es": "yo barro, tú barres, él barre",
+       "lv": "аз мета, ти метеш, той мете"
+      }
+     ],
+     "id": "g-parastie"
+    },
+    {
+     "title": "*barrer* / *limpiar*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "И *barrer*, и *limpiar* се отнасят за чистене, но се употребяват различно: първото е мета, второто — чистя или бърша."
+      },
+      {
+       "id": "g7.2",
+       "es": "barrer",
+       "lv": "мета с метла"
+      },
+      {
+       "id": "g7.3",
+       "es": "Barremos con la escoba.",
+       "lv": "Ние метем с метлата."
+      },
+      {
+       "id": "g7.4",
+       "es": "limpiar, quitar el polvo",
+       "lv": "чистя с парцал, бърша прах"
+      },
+      {
+       "id": "g7.5",
+       "es": "Quitamos el polvo.",
+       "lv": "Ние бършем праха."
+      },
+      {
+       "id": "g7.6",
+       "es": "Limpiamos la pizarra.",
+       "lv": "Ние избърсваме дъската."
+      }
+     ],
+     "id": "g-barrer"
+    },
+    {
+     "title": "Благодаря и помагам",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "След *ayudar* и *dar las gracias* човекът се назовава с *a*: *ayudar a la conserje* — помагам на чистачката, *dar las gracias a la hermana* — благодаря на сестрата."
+      }
+     ],
+     "id": "g-ayudar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Буквата v се произнася като б: *cavar* (каБАР), *volver* (болБЕР)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Буквите rr се произнасят с няколко удара на езика: *barrer* (баРРЕР)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Буквата j се произнася като х: *conserje* (конСЕРхе)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Буквата z в Испания се произнася като θ: *lanzar* (ланΘАР), *vez* (беθ)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Буквите qu се произнасят като к: *quitar* (киТАР), *¿con qué?* (кон КЕ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Упражнение",
+   "intro": "Отговори в единствено, а после в множествено число.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿A quién ve el granjero? (el cazador, el molinero, el carpintero) → El granjero ve al cazador, al molinero, al carpintero. → El granjero ve a los cazadores, a los molineros, a los carpinteros.",
+       "lv": "въпрос → единствено число → множествено число"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Qué ve el granjero? (la escoba, la pala, el jardín) → El granjero ve la escoba, la pala, el jardín. → El granjero ve las escobas, las palas, los jardines.",
+       "lv": "въпрос → единствено число → множествено число"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Con quién habla el granjero? (el primo, la prima, la niña) → El granjero habla con el primo, con la prima, con la niña. → El granjero habla con los primos, con las primas, con las niñas.",
+       "lv": "въпрос → единствено число → множествено число"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "lv": "въпрос → единствено число → множествено число"
+      },
+      {
+       "id": "u.5",
+       "es": "¿A quién ayuda el granjero? (este carpintero, aquella mujer, la joven) → El granjero ayuda a este carpintero, a aquella mujer, a la joven. → El granjero ayuda a estos carpinteros, a aquellas mujeres, a las jóvenes.",
+       "lv": "въпрос → единствено число → множествено число"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи го на испански. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Кое е по-широко, вратата или прозорецът?",
+       "es": "¿Qué es más ancho, la puerta o la ventana?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Вратата е по-широка от прозореца.",
+       "es": "La puerta es más ancha que la ventana."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Какво избърсва момичето?",
+       "es": "¿Qué limpia la niña?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Момичето избърсва дъската.",
+       "es": "La niña limpia la pizarra."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "С какво избърсва момичето праха?",
+       "es": "¿Con qué quita la niña el polvo?",
+       "also": [
+        "¿Con qué quita el polvo la niña?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "С кого говори момичето?",
+       "es": "¿Con quién habla la niña?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Тя говори с градинаря.",
+       "es": "Habla con el jardinero."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Говори ли тя с приятеля?",
+       "es": "¿Habla con el amigo?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Не, тя говори с приятелите.",
+       "es": "No, habla con los amigos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "На кого помага момчето?",
+       "es": "¿A quién ayuda el niño?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Той помага на градинаря.",
+       "es": "Ayuda al jardinero."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "С какво разрязва той хартията на две?",
+       "es": "¿Con qué corta el papel por la mitad?",
+       "also": [
+        "¿Con qué corta el papel?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Той разрязва хартията на две с ножицата.",
+       "es": "Corta el papel por la mitad con las tijeras.",
+       "also": [
+        "Corta el papel con las tijeras."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "С какво рисува братът?",
+       "es": "¿Con qué dibuja el hermano?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Той рисува с молива и с тебешира.",
+       "es": "Dibuja con el lápiz y con la tiza."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "С какво държиш лопатата?",
+       "es": "¿Con qué sostienes la pala?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Държа лопатата с ръка.",
+       "es": "Sostengo la pala con la mano."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "С какво работим ние?",
+       "es": "¿Con qué trabajamos?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ние работим с ръцете.",
+       "es": "Trabajamos con las manos."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "С какво виждаме ние?",
+       "es": "¿Con qué vemos?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ние виждаме с очите.",
+       "es": "Vemos con los ojos."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "С какво чуваме ние?",
+       "es": "¿Con qué oímos?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ние чуваме с ушите.",
+       "es": "Oímos con los oídos.",
+       "also": [
+        "Oímos con las orejas."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "С кого отива братът?",
+       "es": "¿Con quién va el hermano?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Братът отива с бащата, с майката, с учителя, с чичото, с лелята, с братовчеда, с братовчедката.",
+       "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Урок 10",
+ "subtitle": "ser и estar, poder, здраве, възраст и професии",
+ "intro": "Десети урок: ser и estar, poder, повелителни форми, здраве, възраст и професии.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Диалози / изречения",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Аз съм здрав."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Ти си здрав."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "Той е здрав."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Тя е здрава."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Детето е здраво."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Ние сме здрави."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Вие сте здрави."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Те са здрави."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Аз мога да работя."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Ти можеш да работиш."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "Той може да работи."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Тя може да работи."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Детето може да работи."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Ние можем да работим."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Вие можете да работите."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Те могат да работят."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Оскар, бъди здрав!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Оскар и Педро, бъдете здрави!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Госпожо Гарсия, бъдете здрава!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Аз съм момче."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Ти си момиче."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "Той е ученик."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Тя е ученичка."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Какво е учителят? Учителят е мъж."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Кой е мъж? Учителят е мъж."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Какво е учителката? Учителката е жена."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Коя е жена? Учителката е жена."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Кой е здрав? Аз съм здрав. Ние сме здрави."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Здрав ли е дядото? Не, дядото е болен. Той не може да работи."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "Бабата е здрава. Тя може да работи."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Луис и Педро, здрави ли сте? Да, здрави сме. Ние можем да учим прилежно."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Всички деца са здрави. Те могат да учат прилежно."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Адриан, на колко години си? На десет години съм."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "На колко години е Ана? Ана е на осем години."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Думи",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "здрав",
+       "ipa": "САно"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "аз съм здрав",
+       "ipa": "есТОЙ САно"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "ти си",
+       "ipa": "есТАС"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "ние сме",
+       "ipa": "есТАмос"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "вие сте",
+       "ipa": "есТАЙС"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "мога",
+       "ipa": "поДЕР"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "аз мога",
+       "ipa": "ПУЕдо"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "ти можеш",
+       "ipa": "ПУЕдес"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "той може",
+       "ipa": "ПУЕде"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "ние можем",
+       "ipa": "поДЕмос"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "вие можете",
+       "ipa": "поДЕЙС"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "те могат",
+       "ipa": "ПУЕден"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "бъди здрав!",
+       "ipa": "ке есТЕС САно"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "бъдете здрави!",
+       "ipa": "ке есТЕЙС САнос"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "бъдете здрав! (учтиво)",
+       "ipa": "ке есТЕ САно"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "момче; дете",
+       "ipa": "ел НИньо"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "мъж",
+       "ipa": "ел ОМбре"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "жена",
+       "ipa": "ла муХЕР"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "дядо",
+       "ipa": "ел аБУЕло"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "баба",
+       "ipa": "ла аБУЕла"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "болен",
+       "ipa": "енФЕРмо"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "прилежен",
+       "ipa": "аплиКАдо"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "прилежно",
+       "ipa": "кон апликаΘЬОН"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "уча",
+       "ipa": "естуДЯР"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "стар",
+       "ipa": "БИЕхо"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "година",
+       "ipa": "ел Аньо"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "години",
+       "ipa": "лос Аньос"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "на колко години си?",
+       "ipa": "КУАНтос Аньос ТИЕнес"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Произношение",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "В българския неударено о често звучи почти като у. Испанското o винаги е чисто, като в думите „фонд“ и „фото“: *poder* (поДЕР), *todo* (ТОдо)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Испанските гласни нямат дължина: всички гласни са кратки, дори в ударената сричка: *sano* (САно), *año* (Аньо)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e винаги се произнася средно — нито затворено, нито отворено: *enfermo* (енФЕРмо), *mujer* (муХЕР)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Дифтонгът ue се произнася в една сричка: *puedo* (ПУЕдо), *abuelo* (аБУЕло)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Граматика",
+   "groups": [
+    {
+     "title": "*ser* и *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "За българското „съм“ в испанския има два глагола. *ser* — какъв е някой (човек, професия, постоянно качество): *Soy un niño. Es alumno.* *estar* — как се чувства или къде се намира: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — сегашно време",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "аз съм"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "ти си"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "той / тя е"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "ние сме"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "вие сте"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "те са"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — сегашно време",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "аз съм"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "ти си"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "той / тя е"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "ние сме"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "вие сте"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "те са"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — заповед",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "бъди!, бъдете! (на приятели), бъдете! (учтиво)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Пожеланието „бъди здрав!“ на испански се казва с *que*: *¡Que estés sano!* Засега научи тази форма като готов израз."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — мога",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* се спряга неправилно: в ударената сричка вместо o има ue."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "аз мога"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "ти можеш"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "той / тя може"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "ние можем"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "вие можете"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "те могат"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Възраст",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Възрастта на испански се изразява с *tener* — „имам“: *Tengo diez años.* — На десет години съм. *tener* ще научиш изцяло в урок 11."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Преведи",
+   "intro": "Кажи го на испански. След това отговорът се вижда на картата.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Здрав ли си?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Да, здрав съм.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Здрав ли е Пабло?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Не, Пабло не е здрав, той е болен.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Може ли той да работи?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Не, той не може да работи.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Стар ли е дядото?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Да, той е много стар.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Дядото и бабата са много стари.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "На колко години е Адриан?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Адриан е на девет години.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Кой си ти?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Аз съм мъж.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Учител ли е той?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Не, той е работник.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Какво е учителят?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Учителят е мъж.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Какво е учителката?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Учителката е жена.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Кой може да работи?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Всички ние можем да работим.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

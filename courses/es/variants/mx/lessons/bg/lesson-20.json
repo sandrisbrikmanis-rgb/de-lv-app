@@ -1,0 +1,117 @@
+{
+ "d.2": {
+  "es": "Tiene tres pisos."
+ },
+ "d.7": {
+  "es": "En la casa hay diez departamentos."
+ },
+ "d.8": {
+  "es": "Cada departamento tiene tres cuartos, un recibidor y una cocina."
+ },
+ "d.9": {
+  "es": "Debajo del techo está el ático."
+ },
+ "d.11": {
+  "es": "Sobre el techo hay tres chimeneas."
+ },
+ "d.12": {
+  "es": "El deshollinador sube al techo y limpia las chimeneas."
+ },
+ "d.14": {
+  "es": "En las casas hay muchos departamentos."
+ },
+ "d.15": {
+  "es": "En los departamentos viven muchas personas."
+ },
+ "d.18": {
+  "es": "Vivimos en el cuarto piso."
+ },
+ "d.19": {
+  "es": "Tengo que subir la leña al cuarto piso."
+ },
+ "v.2": {
+  "es": "el piso",
+  "ipa": "ел ПИсо"
+ },
+ "v.9": {
+  "es": "el departamento",
+  "ipa": "ел департаМЕНто"
+ },
+ "v.12": {
+  "es": "el techo",
+  "ipa": "ел ТЕчо"
+ },
+ "v.13": {
+  "es": "el ático",
+  "ipa": "ел Атико"
+ },
+ "g1.2": {
+  "es": "Vivimos en el cuarto piso."
+ },
+ "g1.3": {
+  "es": "El departamento tiene tres cuartos."
+ },
+ "g5.2": {
+  "es": "a el techo → al techo"
+ },
+ "g5.3": {
+  "es": "debajo de el techo → debajo del techo"
+ },
+ "g5.5": {
+  "es": "en el departamento"
+ },
+ "g7.5": null,
+ "g7.6": {
+  "es": "ellos / ellas / ustedes encienden",
+  "lv": "те запалват / вие запалвате"
+ },
+ "g8.2": {
+  "es": "Subo la leña al cuarto piso."
+ },
+ "g8.3": {
+  "es": "El deshollinador sube al techo."
+ },
+ "i.5": {
+  "lv": "Буквата c пред e и i в Мексико звучи като с: *cocina* (коСИна), *encender* (енсенДЕР)."
+ },
+ "i.6": {
+  "lv": "Буквата j се произнася като х: *dibujar* (дибуХАР)."
+ },
+ "f.3": {
+  "es": "El deshollinador está ... el techo.",
+  "answer": "El deshollinador está en el techo."
+ },
+ "t.2": {
+  "es": "¿Cuántos pisos tiene la casa?"
+ },
+ "t.7": {
+  "es": "¿Dónde hay diez departamentos?"
+ },
+ "t.8": {
+  "es": "¿Qué tiene cada departamento?",
+  "also": [
+   "¿Qué hay en cada departamento?"
+  ]
+ },
+ "t.10": {
+  "es": "¿Dónde está el ático?"
+ },
+ "t.16": {
+  "es": "¿Dónde hay muchos departamentos?"
+ },
+ "t.20": {
+  "es": "¿En qué piso vives?"
+ },
+ "v.10": {
+  "ipa": "ел рресибиДОР"
+ },
+ "v.11": {
+  "ipa": "ла коСИна"
+ },
+ "v.17": {
+  "ipa": "ла сюДАД"
+ },
+ "v.23": {
+  "ipa": "енсенДЕР"
+ }
+}
