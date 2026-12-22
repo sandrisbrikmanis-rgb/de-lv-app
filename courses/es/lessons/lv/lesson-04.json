@@ -37,28 +37,28 @@
       },
       {
        "id": "d.6",
-       "es": "María viene y coge un rotulador.",
-       "lv": "Marija nāk un ņem flomāsteru."
+       "es": "María viene y coge un lápiz.",
+       "lv": "Marija nāk un ņem zīmuli."
       },
       {
        "id": "d.7",
-       "es": "Pregunta: «¿Cómo es el rotulador?»",
-       "lv": "Viņa jautā: „Kāds ir flomāsters?”"
+       "es": "Pregunta: «¿Cómo está el lápiz?»",
+       "lv": "Viņa jautā: „Kāds ir zīmulis?”"
       },
       {
        "id": "d.8",
-       "es": "Elena responde: «El rotulador es rojo».",
-       "lv": "Elena atbild: „Flomāsters ir sarkans.”"
+       "es": "Elena responde: «El lápiz está afilado».",
+       "lv": "Elena atbild: „Zīmulis ir smails.”"
       },
       {
        "id": "d.9",
-       "es": "¿Es azul el rotulador? No, el rotulador no es azul, es rojo.",
-       "lv": "Vai flomāsters ir zils? Nē, flomāsters nav zils, tas ir sarkans."
+       "es": "¿Está despuntado el lápiz? No, el lápiz no está despuntado, está afilado.",
+       "lv": "Vai zīmulis ir neass? Nē, zīmulis nav neass, tas ir smails."
       },
       {
        "id": "d.10",
-       "es": "¿Qué deja la niña? Deja el rotulador.",
-       "lv": "Ko meitene noliek? Viņa noliek flomāsteru."
+       "es": "¿Qué deja la niña? Deja el lápiz.",
+       "lv": "Ko meitene noliek? Viņa noliek zīmuli."
       },
       {
        "id": "d.11",
@@ -77,8 +77,8 @@
       },
       {
        "id": "d.14",
-       "es": "¿Qué dejas? Dejo el cuchillo, el rotulador y el bolígrafo.",
-       "lv": "Ko tu noliec? Es nolieku nazi, flomāsteru un pildspalvu."
+       "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y el bolígrafo.",
+       "lv": "Ko tu noliec? Es nolieku nazi, zīmuli un pildspalvu."
       },
       {
        "id": "d.15",
@@ -145,27 +145,21 @@
       },
       {
        "id": "v.9",
-       "es": "el rotulador",
-       "lv": "flomāsters",
-       "ipa": "el rotulaDOR"
+       "es": "el lápiz",
+       "lv": "zīmulis",
+       "ipa": "el LApith"
       },
       {
        "id": "v.10",
-       "es": "un rotulador",
-       "lv": "flomāsteru",
-       "ipa": "un rotulaDOR"
+       "es": "un lápiz",
+       "lv": "zīmuli",
+       "ipa": "un LApith"
       },
       {
        "id": "v.11",
-       "es": "rojo",
-       "lv": "sarkans",
-       "ipa": "RRoho"
-      },
-      {
-       "id": "v.12",
-       "es": "azul",
-       "lv": "zils",
-       "ipa": "aTHUL"
+       "es": "despuntado",
+       "lv": "neass (par zīmuli)",
+       "ipa": "despunTAdo"
       },
       {
        "id": "v.13",
@@ -200,7 +194,7 @@
       {
        "id": "v.18",
        "es": "afilado",
-       "lv": "ass",
+       "lv": "ass, smails",
        "ipa": "afiLAdo"
       },
       {
@@ -247,7 +241,7 @@
       },
       {
        "id": "i.3",
-       "lv": "Burtu r vārda sākumā izrunā ar vairākiem mēles sitieniem, tāpat kā rr: *rojo* (RRoho)."
+       "lv": "Burtu z Spānijā izrunā kā th angļu vārdā „think”: *lápiz* (LApith)."
       },
       {
        "id": "i.4",
@@ -418,7 +412,7 @@
       },
       {
        "id": "g5.6",
-       "lv": "Īpašības vārdi, kas beidzas ar -e vai līdzskani, dzimtē nemainās: *el rotulador es azul, la mesa es azul*."
+       "lv": "Īpašības vārdi, kas beidzas ar -e, dzimtē nemainās: *el lápiz es grande, la mesa es grande*."
       }
      ],
      "id": "g-ipv"
@@ -486,22 +480,25 @@
       {
        "id": "t.3",
        "type": "translate",
-       "lv": "Pablo ņem flomāsteru.",
-       "es": "Pablo coge un rotulador."
+       "lv": "Pablo ņem zīmuli.",
+       "es": "Pablo coge un lápiz."
       },
       {
        "id": "t.4",
        "type": "translate",
-       "lv": "Kāds ir flomāsters?",
-       "es": "¿Cómo es el rotulador?"
+       "lv": "Kāds ir zīmulis?",
+       "es": "¿Cómo está el lápiz?",
+       "also": [
+        "¿Cómo es el lápiz?"
+       ]
       },
       {
        "id": "t.5",
        "type": "translate",
-       "lv": "Vai flomāsters ir sarkans?",
-       "es": "¿Es rojo el rotulador?",
+       "lv": "Vai zīmulis ir smails?",
+       "es": "¿Está afilado el lápiz?",
        "also": [
-        "¿El rotulador es rojo?"
+        "¿El lápiz está afilado?"
        ]
       },
       {
@@ -516,19 +513,19 @@
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Nē, viņš ņem flomāsteru.",
-       "es": "No, coge un rotulador.",
+       "lv": "Nē, viņš ņem zīmuli.",
+       "es": "No, coge un lápiz.",
        "also": [
-        "No, él coge un rotulador."
+        "No, él coge un lápiz."
        ]
       },
       {
        "id": "t.8",
        "type": "translate",
-       "lv": "Viņš noliek flomāsteru.",
-       "es": "Deja el rotulador.",
+       "lv": "Viņš noliek zīmuli.",
+       "es": "Deja el lápiz.",
        "also": [
-        "Él deja el rotulador."
+        "Él deja el lápiz."
        ]
       },
       {

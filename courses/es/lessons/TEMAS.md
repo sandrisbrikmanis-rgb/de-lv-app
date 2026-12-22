@@ -36,14 +36,14 @@ Novecojušos vācu kursa vārdus aizstāj ar mūsdienīgiem, un aizstājums ir v
 | Vācu kursā (LV) | Spāņu kursā (Spānija / Meksika) | Latviešu tekstā |
 |---|---|---|
 | der Federhalter (spalvaskāts) | el bolígrafo / la pluma | pildspalva |
-| die Feder (spalva) | el rotulador / el plumón | flomāsters |
+| die Feder (spalva) | el lápiz | zīmulis (smails / neass kā vācu kursā) |
 | Fräulein Müller (uzruna) | señora García | Garsijas kundze |
 | das Fräulein (lietvārds) | la joven | jauniete |
 | der Knecht (kalps) | el granjero | fermeris |
 | die Magd (kalpone) | la granjera | fermere |
 | der Wagen (rati) | el coche | automašīna |
 Paliek: der Müller (dzirnavnieks) = el molinero; die Tinte = la tinta; der Bleistift = el lápiz (zīmulis).
-Feder ≠ Bleistift, jo 9. un 11. lekcijā tie ir vienā teikumā. 4. lekcijā „die Feder ist spitz / stumpf” → „flomāsters ir sarkans / zils” (flomāsters nav smails).
+Feder un Bleistift abi = zīmulis (lietotājs 2026-12-22 16:28). Kur abi ir vienā teikumā (9. lekcija: dieser Bleistift / jene Feder; 11. lekcija: „einen Federhalter, eine Feder und einen Bleistift”, „keine Feder und keinen Bleistift”), Bleistift vietā → dzēšgumija (la goma de borrar).
 
 ## Gramatikas lapas (6) — kā vācu kursā
 1. Artikuli (kā vācu lapa: piemēri, Bieži EL, Bieži LA; DAS vietā — daudzskaitlis LOS/LAS un el agua; izņēmumi)

@@ -192,12 +192,6 @@
        "ipa": "ai"
       },
       {
-       "id": "v.2",
-       "es": "el lápiz",
-       "lv": "zīmulis",
-       "ipa": "el LApith"
-      },
-      {
        "id": "v.3",
        "es": "algunos, algunas",
        "lv": "daži, dažas",
@@ -771,19 +765,19 @@
       {
        "id": "t.14",
        "type": "translate",
-       "lv": "Tas ir flomāsters.",
-       "es": "Es un rotulador.",
+       "lv": "Tas ir zīmulis.",
+       "es": "Es un lápiz.",
        "also": [
-        "Esto es un rotulador."
+        "Esto es un lápiz."
        ]
       },
       {
        "id": "t.15",
        "type": "translate",
-       "lv": "Tie ir flomāsteri.",
-       "es": "Son rotuladores.",
+       "lv": "Tie ir zīmuļi.",
+       "es": "Son lápices.",
        "also": [
-        "Estos son rotuladores."
+        "Estos son lápices."
        ]
       },
       {

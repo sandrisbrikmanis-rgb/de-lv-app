@@ -15,25 +15,13 @@
   "es": "¿Es blanca la pluma? No, la pluma no es blanca, es negra."
  },
  "d.6": {
-  "es": "María viene y toma un plumón."
- },
- "d.7": {
-  "es": "Pregunta: «¿Cómo es el plumón?»"
- },
- "d.8": {
-  "es": "Elena responde: «El plumón es rojo»."
- },
- "d.9": {
-  "es": "¿Es azul el plumón? No, el plumón no es azul, es rojo."
- },
- "d.10": {
-  "es": "¿Qué deja la niña? Deja el plumón."
+  "es": "María viene y toma un lápiz."
  },
  "d.11": {
   "es": "¿Qué tomas? Tomo un cuchillo."
  },
  "d.14": {
-  "es": "¿Qué dejas? Dejo el cuchillo, el plumón y la pluma."
+  "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y la pluma."
  },
  "v.1": {
   "es": "tomar",
@@ -52,15 +40,13 @@
   "ipa": "Una PLUma"
  },
  "v.9": {
-  "es": "el plumón",
-  "ipa": "el pluMON"
+  "ipa": "el LApis"
  },
  "v.10": {
-  "es": "un plumón",
-  "ipa": "un pluMON"
+  "ipa": "un LApis"
  },
- "v.12": {
-  "ipa": "aSUL"
+ "i.3": {
+  "lv": "Burts z Meksikā skan kā s: *lápiz* (LApis)."
  },
  "i.1": {
   "lv": "Burtu g pirms e un i izrunā kā latviešu h, pirms a, o un u — kā g: *negro* (NEgro), *agarrar* (agaRRAR)."
@@ -102,9 +88,6 @@
  "g5.2": {
   "es": "la pluma es pequeña"
  },
- "g5.6": {
-  "lv": "Īpašības vārdi, kas beidzas ar -e vai līdzskani, dzimtē nemainās: *el plumón es azul, la mesa es azul*."
- },
  "g6.2": {
   "es": "La pluma no es blanca."
  },
@@ -118,16 +101,7 @@
   "es": "La pluma no es blanca, es negra."
  },
  "t.3": {
-  "es": "Pablo toma un plumón."
- },
- "t.4": {
-  "es": "¿Cómo es el plumón?"
- },
- "t.5": {
-  "es": "¿Es rojo el plumón?",
-  "also": [
-   "¿El plumón es rojo?"
-  ]
+  "es": "Pablo toma un lápiz."
  },
  "t.6": {
   "es": "¿Toma un cuchillo?",
@@ -136,15 +110,9 @@
   ]
  },
  "t.7": {
-  "es": "No, toma un plumón.",
+  "es": "No, toma un lápiz.",
   "also": [
-   "No, él toma un plumón."
-  ]
- },
- "t.8": {
-  "es": "Deja el plumón.",
-  "also": [
-   "Él deja el plumón."
+   "No, él toma un lápiz."
   ]
  }
 }
