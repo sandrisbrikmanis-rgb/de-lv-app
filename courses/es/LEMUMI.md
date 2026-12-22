@@ -107,3 +107,10 @@ Lietotājs spāņu valodu nezina (2026-12-07) → spāņu jautājumus izlemj Cla
 - 19.: vor/hinter/unter/über/neben/zwischen → delante de, detrás de, debajo de, encima de, al lado de, entre; prievārds kurp? un kur? jautājumā tas pats, kustību rāda darbības vārds; de + el = del. Meksikā entrar a, Spānijā entrar en (RAE DPD „entrar”).
 - 20.: Spānijā stāvs la planta, dzīvoklis el piso; Meksikā stāvs el piso, dzīvoklis el departamento; tejado/techo, desván/ático. Materiāls ar de bez artikula; kārtas skaitļi primer/tercer pirms vīr. dz. lietvārda.
 - 21.: aus/von → de (kustību rāda salir/sacar/bajar/quitar de); von dem Freund → de casa del amigo; el hacha / un hacha.
+
+## 2026-12-22 — 5 gramatikas lapas (LV melnraksts)
+- Vietniekvārdi: vācu Nominativ/Akkusativ/Dativ → spāņu kas? (yo, tú …), ko? (me, te, lo, la, nos, os, los, las), kam? (me, te, le, nos, os, les), pēc prievārda (mí, ti; conmigo, contigo). Pamatā lo/la vīr./siev. dzimtei (RAE DPD „leísmo” — le vīriešu personai Spānijā pieļaujams, bet kursā nelieto). Meksikā bez vosotros/os: ustedes, los/las, les.
+- Izruna: vācu garie/īsie patskaņi → spāņu 5 patskaņi (vienmēr īsi), uzsvara likumi un uzsvara zīme (RAE Ortografía 2010), divskaņi un hiāts (día, río, país).
+- Līdzskaņi: h, j/ge/gi, gue/gui/güe, c/z (Spānijā distinción, Meksikā seseo), qu, ll/y (yeísmo), ñ, r/rr, b/v, ch, d, x (México → h).
+- Darbības vārdu pamati: 1. un 2. lekcijas darbības vārdi visās formās (kā vācu lapā) + -ar/-er/-ir galotnes.
+- Teikuma uzbūve: ¿ ? ¡ !, jautājums bez vārdu kārtības maiņas vai ar darbības vārdu priekšā, vietniekvārda izlaišana, jautājamie vārdi ar uzsvara zīmi, no pirms darbības vārda; 2. lekcijas teikumi.

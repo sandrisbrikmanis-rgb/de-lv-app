@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Izruna: patskaņi un uzsvars",
+ "subtitle": "a, e, i, o, u; uzsvars; divskaņi",
+ "intro": "Spāņu valodā ir tikai pieci patskaņi, un tie vienmēr skan īsi un skaidri. Svarīgākais ir zināt, kura zilbe ir uzsvērta.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Patskaņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Spāņu patskaņi nekad nav gari kā latviešu ā, ē, ī. Patskaņa garums nemaina nozīmi. Uzsvērtā zilbe iekavās rakstīta ar lielajiem burtiem."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "māja",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "galds",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "grāmata",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "acs",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "viens",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Kur ir uzsvars?",
+   "groups": [
+    {
+     "title": "1. Vārds beidzas ar patskani, n vai s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Uzsvars ir priekšpēdējā zilbē."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "māja",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "viņi runā",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "grāmatas",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Vārds beidzas ar citu līdzskani",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Uzsvars ir pēdējā zilbē."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "runāt",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "pilsēta",
+       "ipa": "thjuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "papīrs",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Uzsvara zīme",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Ja vārds neievēro 1. un 2. likumu, uz uzsvērtā patskaņa raksta zīmi (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kafija",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "zīmulis",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "koks",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "dziesma",
+       "ipa": "kanTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Uzsvara zīme maina nozīmi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "tu — tavs"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "viņš — artikuls"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "jā — ja"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "es zinu — sevi, sev"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "kas?, ko? — ka"
+      },
+      {
+       "id": "z.6",
+       "lv": "Jautājamie vārdi jautājumā vienmēr ir ar uzsvara zīmi: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Divskaņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Ja i vai u stāv blakus a, e vai o, abi patskaņi skan vienā zilbē."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "ir, atrodas",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "seši",
+       "ipa": "seis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "šodien",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "auto",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Eiropa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "viņš nāk",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "durvis",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "paldies",
+       "ipa": "GRAthjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radio",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Divi patskaņi atsevišķi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Ja uz i vai u ir uzsvara zīme, abi patskaņi skan atsevišķās zilbēs."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "diena",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "upe",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "zeme, valsts",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "1. un 2. lekcijas izrunas piezīmes",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Burtu v izrunā tāpat kā b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Burtus ll izrunā kā j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Burtus qu izrunā kā k: *quién* (kjen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Burtu j izrunā kā h: *jugar* (huGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Burtu h neizrunā: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Kopsavilkums",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 patskaņi — a, e, i, o, u — vienmēr īsi un skaidri."
+      },
+      {
+       "id": "s.2",
+       "lv": "Beigās patskanis, n vai s → uzsvars priekšpēdējā zilbē."
+      },
+      {
+       "id": "s.3",
+       "lv": "Beigās cits līdzskanis → uzsvars pēdējā zilbē."
+      },
+      {
+       "id": "s.4",
+       "lv": "Citādi uzsvaru parāda zīme: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i un u blakus a, e, o → viena zilbe; *día*, *río* → divas zilbes."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

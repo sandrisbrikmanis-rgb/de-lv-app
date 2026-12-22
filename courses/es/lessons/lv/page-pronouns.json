@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Vietniekvārdi",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Vietniekvārdu formas: kas? (teikuma priekšmets), ko? un kam? (papildinātājs) un forma pēc prievārda.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kas? — teikuma priekšmets",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "tu"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "viņš"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "viņa"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "Jūs (pieklājības, vienam cilvēkam)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "mēs"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "jūs"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "viņi"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "viņas"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "Jūs (pieklājības, vairākiem cilvēkiem)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Vārdam „tas” spāniski atsevišķa vietniekvārda nav — to izlaiž: *Está aquí.* — Tas ir šeit."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* saka, ja visas ir sievietes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Ko? — tiešais papildinātājs",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "mani"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "tevi"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "viņu (vīrieti), to (vīriešu dzimtē)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "viņu (sievieti), to (sieviešu dzimtē)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "mūs"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "jūs"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "viņus, tos"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "viņas, tās"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "Jūs (pieklājības: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kam? — netiešais papildinātājs",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "man"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "tev"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "viņam, viņai, Jums (pieklājības)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "mums"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "jums"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "viņiem, viņām, Jums (pieklājības)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Pēc prievārda",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Pēc prievārda (*para*, *con*, *de*, *a* …) lieto šīs formas."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "man, priekš manis"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "tev, priekš tevis"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "viņam, viņai"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "Jums"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "mums"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "jums"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "viņiem, viņām"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "ar mani, ar tevi (17. lekcija)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Kā izvēlēties formu?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "kas dara? — teikuma priekšmets",
+       "rule": "kas?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "ko? — tiešais papildinātājs",
+       "rule": "ko?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "kam? — netiešais papildinātājs",
+       "rule": "kam?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Teikuma priekšmetu spāniski bieži izlaiž, jo darbības vārda galotne jau parāda, kas dara: *Canto.* — Es dziedu."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … stāv pirms darbības vārda: *Te veo.* Aiz pamatformas un pavēles tie pievienojas vārda beigās: *Quiero verte.* — Es gribu tevi redzēt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Piemēri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Es tevi redzu."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Es viņu (vīrieti) redzu."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Es viņu (sievieti) redzu."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Es tev palīdzu."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Es dodu viņam grāmatu."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Mēs jums pateicamies."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Man garšo zupa."
+      },
+      {
+       "id": "e.8",
+       "lv": "Skaties uz darbības vārdu un jautā: ko? vai kam? *ver* (redzēt) — ko?, *dar* (dot) — kam?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

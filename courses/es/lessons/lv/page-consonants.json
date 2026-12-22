@@ -1,0 +1,504 @@
+{
+ "id": "pageConsonants",
+ "title": "Līdzskaņi un burtu savienojumi",
+ "subtitle": "h, j, g, c, z, qu, ll, ñ, r, b/v, ch",
+ "intro": "Daži spāņu līdzskaņi un burtu savienojumi skan citādi, nekā latvietis gaidītu. Šeit ir svarīgākie piemēri iesācējam.",
+ "sections": [
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "Burtu h spāniski neizrunā."
+      },
+      {
+       "id": "h.1",
+       "es": "hola",
+       "lv": "sveiki",
+       "ipa": "Ola"
+      },
+      {
+       "id": "h.2",
+       "es": "hombre",
+       "lv": "vīrietis",
+       "ipa": "OMbre"
+      },
+      {
+       "id": "h.3",
+       "es": "hacer",
+       "lv": "darīt",
+       "ipa": "aTHER"
+      },
+      {
+       "id": "h.4",
+       "es": "ahora",
+       "lv": "tagad",
+       "ipa": "aOra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "j",
+   "title": "j, ge, gi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Burts j un g pirms e un i skan kā latviešu h, tikai spēcīgāk."
+      },
+      {
+       "id": "j.1",
+       "es": "jugar",
+       "lv": "spēlēt",
+       "ipa": "huGAR"
+      },
+      {
+       "id": "j.2",
+       "es": "hijo",
+       "lv": "dēls",
+       "ipa": "Iho"
+      },
+      {
+       "id": "j.3",
+       "es": "gente",
+       "lv": "cilvēki",
+       "ipa": "HENte"
+      },
+      {
+       "id": "j.4",
+       "es": "girar",
+       "lv": "griezt",
+       "ipa": "hiRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "ga, go, gu, gue, gui, güe",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Pirms a, o, u un līdzskaņiem g skan kā latviešu g. Savienojumos gue un gui u neizrunā; ja u jāizrunā, raksta ü."
+      },
+      {
+       "id": "g.1",
+       "es": "gato",
+       "lv": "kaķis",
+       "ipa": "GAto"
+      },
+      {
+       "id": "g.2",
+       "es": "gusta",
+       "lv": "patīk",
+       "ipa": "GUSta"
+      },
+      {
+       "id": "g.3",
+       "es": "seguir",
+       "lv": "sekot",
+       "ipa": "seGIR"
+      },
+      {
+       "id": "g.4",
+       "es": "guitarra",
+       "lv": "ģitāra",
+       "ipa": "giTArra"
+      },
+      {
+       "id": "g.5",
+       "es": "pingüino",
+       "lv": "pingvīns",
+       "ipa": "pinGUIno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c un z",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "ca, co, cu skan kā k. ce, ci un z Spānijā izrunā ar mēles galu starp zobiem, kā th angļu vārdā „think”; iekavās to rakstām th."
+      },
+      {
+       "id": "c.1",
+       "es": "casa",
+       "lv": "māja",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "c.2",
+       "es": "cuchillo",
+       "lv": "nazis",
+       "ipa": "kuČIjo"
+      },
+      {
+       "id": "c.3",
+       "es": "cinco",
+       "lv": "pieci",
+       "ipa": "THINko"
+      },
+      {
+       "id": "c.4",
+       "es": "cereza",
+       "lv": "ķirsis",
+       "ipa": "theREtha"
+      },
+      {
+       "id": "c.5",
+       "es": "zapato",
+       "lv": "kurpe",
+       "ipa": "thaPAto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "qu",
+   "title": "qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "qu skan kā k, u neizrunā (vāciski qu skan kā kv)."
+      },
+      {
+       "id": "q.1",
+       "es": "que",
+       "lv": "ka",
+       "ipa": "ke"
+      },
+      {
+       "id": "q.2",
+       "es": "quién",
+       "lv": "kas?",
+       "ipa": "kjen"
+      },
+      {
+       "id": "q.3",
+       "es": "aquí",
+       "lv": "šeit",
+       "ipa": "aKI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ll",
+   "title": "ll un y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.0",
+       "lv": "ll un y pirms patskaņa skan kā latviešu j. Vārds *y* (un) skan kā i."
+      },
+      {
+       "id": "l.1",
+       "es": "llamar",
+       "lv": "saukt",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "l.2",
+       "es": "calle",
+       "lv": "iela",
+       "ipa": "KAje"
+      },
+      {
+       "id": "l.3",
+       "es": "yo",
+       "lv": "es",
+       "ipa": "jo"
+      },
+      {
+       "id": "l.4",
+       "es": "playa",
+       "lv": "pludmale",
+       "ipa": "PLAja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "n",
+   "title": "ñ",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "ñ skan kā latviešu ņ."
+      },
+      {
+       "id": "n.1",
+       "es": "niño",
+       "lv": "bērns",
+       "ipa": "NIņo"
+      },
+      {
+       "id": "n.2",
+       "es": "año",
+       "lv": "gads",
+       "ipa": "Aņo"
+      },
+      {
+       "id": "n.3",
+       "es": "España",
+       "lv": "Spānija",
+       "ipa": "esPAņa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r un rr",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Viens r vārda vidū — viens mēles sitiens. rr un r vārda sākumā — vairāki mēles sitieni. Tas maina nozīmi."
+      },
+      {
+       "id": "r.1",
+       "es": "pero",
+       "lv": "bet",
+       "ipa": "PEro"
+      },
+      {
+       "id": "r.2",
+       "es": "perro",
+       "lv": "suns",
+       "ipa": "PErro"
+      },
+      {
+       "id": "r.3",
+       "es": "caro",
+       "lv": "dārgs",
+       "ipa": "KAro"
+      },
+      {
+       "id": "r.4",
+       "es": "carro",
+       "lv": "rati",
+       "ipa": "KArro"
+      },
+      {
+       "id": "r.5",
+       "es": "rojo",
+       "lv": "sarkans",
+       "ipa": "RRoho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bv",
+   "title": "b un v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "b un v skan vienādi — kā latviešu b. Starp patskaņiem lūpas pilnībā nesaslēdzas, tāpēc skaņa ir maigāka."
+      },
+      {
+       "id": "b.1",
+       "es": "vaso",
+       "lv": "glāze",
+       "ipa": "BAso"
+      },
+      {
+       "id": "b.2",
+       "es": "bueno",
+       "lv": "labs",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "b.3",
+       "es": "vivir",
+       "lv": "dzīvot",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "b.4",
+       "es": "lobo",
+       "lv": "vilks",
+       "ipa": "LObo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch skan kā latviešu č."
+      },
+      {
+       "id": "ch.1",
+       "es": "chico",
+       "lv": "puisis",
+       "ipa": "ČIko"
+      },
+      {
+       "id": "ch.2",
+       "es": "leche",
+       "lv": "piens",
+       "ipa": "LEče"
+      },
+      {
+       "id": "ch.3",
+       "es": "noche",
+       "lv": "nakts",
+       "ipa": "NOče"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "d",
+   "title": "d un s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "d vārda beigās un starp patskaņiem ir ļoti maigs. s vienmēr skan kā latviešu s, nekad kā z (vāciski *Rose* — rōze)."
+      },
+      {
+       "id": "d.1",
+       "es": "usted",
+       "lv": "Jūs",
+       "ipa": "usTED"
+      },
+      {
+       "id": "d.2",
+       "es": "nada",
+       "lv": "nekas",
+       "ipa": "NAda"
+      },
+      {
+       "id": "d.3",
+       "es": "rosa",
+       "lv": "roze",
+       "ipa": "RRosa"
+      },
+      {
+       "id": "d.4",
+       "es": "mesa",
+       "lv": "galds",
+       "ipa": "MEsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x parasti skan kā ks. Vārdā *México* x izrunā kā h."
+      },
+      {
+       "id": "x.1",
+       "es": "taxi",
+       "lv": "taksometrs",
+       "ipa": "TAKsi"
+      },
+      {
+       "id": "x.2",
+       "es": "examen",
+       "lv": "eksāmens",
+       "ipa": "ekSAmen"
+      },
+      {
+       "id": "x.3",
+       "es": "México",
+       "lv": "Meksika",
+       "ipa": "MEhiko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Kopsavilkums",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*h* → neizrunā"
+      },
+      {
+       "id": "s.2",
+       "lv": "*j*, *ge*, *gi* → h"
+      },
+      {
+       "id": "s.3",
+       "lv": "*ce*, *ci*, *z* → th"
+      },
+      {
+       "id": "s.4",
+       "lv": "*qu* → k"
+      },
+      {
+       "id": "s.5",
+       "lv": "*ll*, *y* → j"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ñ* → ņ"
+      },
+      {
+       "id": "s.7",
+       "lv": "*rr* → vairāki mēles sitieni"
+      },
+      {
+       "id": "s.8",
+       "lv": "*v* → b"
+      },
+      {
+       "id": "s.9",
+       "lv": "*ch* → č"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

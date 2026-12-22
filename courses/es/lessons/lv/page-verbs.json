@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Darbības vārdu pamati",
+ "subtitle": "-ar, -er, -ir; 1. un 2. lekcijas darbības vārdi",
+ "intro": "1. un 2. lekcijas darbības vārdi un to formas tagadnē.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Trīs grupas",
+   "groups": [
+    {
+     "title": "Galotnes",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Spāņu darbības vārda pamatforma beidzas ar -ar, -er vai -ir. Tagadnē galotni nomaina pēc tā, kas dara."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — dziedāt",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — atbildēt",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — dzīvot",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Dažiem bieži lietotiem darbības vārdiem formas ir neregulāras: *venir*, *ir*, *estar*, *hacer*, *jugar*. Tās jāiemācās."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "1. lekcijas darbības vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "nākt"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "iet"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "stāvēt"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "dziedāt"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "es nāku"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "tu nāc"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "viņš / viņa nāk"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "mēs nākam"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "jūs nākat"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "viņi / viņas nāk"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "es eju"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "tu ej"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "viņš / viņa iet"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "mēs ejam"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "jūs ejat"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "viņi / viņas iet"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "es stāvu"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "tu stāvi"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "viņš / viņa stāv"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "mēs stāvam"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "jūs stāvat"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "viņi / viņas stāv"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "es dziedu"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "tu dziedi"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "viņš / viņa dzied"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "mēs dziedam"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "jūs dziedat"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "viņi / viņas dzied"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2. lekcijas darbības vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "spēlēt"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "strādāt"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "jautāt"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "atbildēt"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "rēķināt"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "zīmēt"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "darīt"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "es spēlēju"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "tu spēlē"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "viņš / viņa spēlē"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "mēs spēlējam"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "jūs spēlējat"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "viņi / viņas spēlē"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "es strādāju"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "tu strādā"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "viņš / viņa strādā"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "mēs strādājam"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "jūs strādājat"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "viņi / viņas strādā"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "es jautāju"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "tu jautā"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "viņš / viņa jautā"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "mēs jautājam"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "jūs jautājat"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "viņi / viņas jautā"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "es atbildu"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "tu atbildi"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "viņš / viņa atbild"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "mēs atbildam"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "jūs atbildat"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "viņi / viņas atbild"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "es rēķinu"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "tu rēķini"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "viņš / viņa rēķina"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "mēs rēķinām"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "jūs rēķināt"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "viņi / viņas rēķina"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "es zīmēju"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "tu zīmē"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "viņš / viņa zīmē"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "mēs zīmējam"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "jūs zīmējat"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "viņi / viņas zīmē"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "es daru"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "tu dari"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "viņš / viņa dara"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "mēs darām"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "jūs darāt"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "viņi / viņas dara"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

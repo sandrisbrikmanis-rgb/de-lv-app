@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Teikuma uzbūve",
+ "subtitle": "¿ ? ¡ !, jautājums, no",
+ "intro": "Spāņu jautājumu rāda jautājuma zīmes un intonācija. Darbības vārds bieži stāv priekšā, bet vārdu kārtība var palikt arī tāda pati kā apgalvojumā.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Zīmes ¿ ? un ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "Spāniski jautājuma un izsaukuma zīmi raksta arī teikuma sākumā — apgrieztu: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Vai tu nāc?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Dziedi!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Jautājums",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Jautājumā vārdu kārtība var palikt tā pati vai darbības vārds nostājas priekšā. Vārds „vai” spāniski nav vajadzīgs."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Tu nāc."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Vai tu nāc?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Vai tu nāc?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Viņš dzied."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Vai viņš dzied?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Vai tu stāvi? Jā, es stāvu."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Vai jūs ejat? Jā, mēs ejam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Vietniekvārdu bieži izlaiž",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Darbības vārda galotne jau parāda, kas dara, tāpēc *yo*, *tú*, *él* … bieži izlaiž. Tos lieto, ja vajag uzsvērt vai pateikt skaidrāk."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Es dziedu."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Vai tu nāc?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Viņš dzied, bet viņa strādā."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Jautājumi ar jautājamo vārdu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Ja jautājums sākas ar jautājamo vārdu (*¿qué?*, *¿quién?* …), darbības vārds stāv tūlīt aiz tā. Jautājamajam vārdam vienmēr ir uzsvara zīme."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Ko tu dari?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Ko viņš dara?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Ko viņa dara?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Ko viņi dara?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Kas dzied?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Noliegums ar *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* stāv pirms darbības vārda (vāciski *nicht* stāv aiz tā)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Es nespēlēju."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo nejautā."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Viņš nenāk."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Viņi / viņas nedzied."
+      },
+      {
+       "id": "n.5",
+       "lv": "Atbildē „nē” un „ne” abi ir *no*, tāpēc bieži ir divi *no*: *¿Juegas? No, no juego.* — Vai tu spēlē? Nē, es nespēlēju."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Teikumi no 2. lekcijas",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Vai tu spēlē? Nē, es nespēlēju, es strādāju."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo nejautā, viņš strādā."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Vai tu strādā? Nē, es nestrādāju, es dziedu."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Ko dara Pablo? Viņš spēlē."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Ko dara Marija? Viņa dzied."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo spēlē, bet Marija dzied."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Vai jūs dziedat? Nē, mēs nedziedam, mēs strādājam."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Ko dara Pablo un Marija? Viņi jautā. Viņi neatbild."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kas strādā? Mēs strādājam. Mēs rēķinām un zīmējam."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Viņi nāk, jautā, atbild, strādā, spēlē, dzied un iet."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
