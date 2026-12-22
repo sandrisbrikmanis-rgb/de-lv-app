@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Artikel",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "Der spanische Artikel stimmt nicht immer mit dem deutschen Geschlecht überein. Deshalb lernt man Nomen am besten zusammen mit dem Artikel.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Beispiele für Artikel",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "der Tisch"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "die Tür"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "das Messer"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "das Mädchen"
+      }
+     ]
+    },
+    {
+     "title": "Formen des Artikels",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "Spanische Nomen haben nur zwei Geschlechter: männlich und weiblich."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "männlich: das Buch — die Bücher"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "weiblich: das Haus — die Häuser"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "ein Buch — einige Bücher"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "ein Haus — einige Häuser"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Oft EL",
+   "intro": "EL haben oft männliche Personen, Tage, Monate, die meisten Jahreszeiten und Wörter mit bestimmten Endungen.",
+   "groups": [
+    {
+     "title": "Regeln",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "oft EL, aber nicht immer"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "männliche Personen",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "Berufe bei Männern",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "Automarken",
+       "es": "el BMW, el Mercedes",
+       "lv": "denn *el coche* — das Auto"
+      },
+      {
+       "id": "b1.7",
+       "rule": "Tage",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "Monate",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "im Satz meistens ohne Artikel: *en agosto* — im August"
+      },
+      {
+       "id": "b1.9",
+       "rule": "Jahreszeiten",
+       "es": "el verano, el invierno",
+       "lv": "aber *la primavera* — der Frühling"
+      },
+      {
+       "id": "b1.10",
+       "rule": "Farben als Nomen",
+       "es": "el rojo, el azul",
+       "lv": "das Rot, das Blau"
+      }
+     ]
+    },
+    {
+     "title": "Beispiele",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "der Mann"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "der Vater"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "der Montag"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "der Sommer"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "der Lehrer"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "der Computer"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "das Buch"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "die Reise"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Oft LA",
+   "intro": "LA haben oft weibliche Personen und Wörter mit den Endungen -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Regeln",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "oft LA, aber nicht immer"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "weibliche Personen",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "Berufe bei Frauen",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "Motorradmarken",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "denn *la moto* — das Motorrad"
+      },
+      {
+       "id": "c1.11",
+       "rule": "Buchstaben",
+       "es": "la a, la be",
+       "lv": "das A, das B"
+      }
+     ]
+    },
+    {
+     "title": "Beispiele",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "die Frau"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "die Mutter"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "das Haus"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "das Lied"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "die Stadt"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "die Universität"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "die Freiheit"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "das Fernsehen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "Im Plural LOS und LAS",
+   "intro": "Im Plural wird *el* zu *los* und *la* zu *las*. Sind in einer Gruppe Männer und Frauen, sagt man *los*.",
+   "groups": [
+    {
+     "title": "Regeln",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "Vokal + s",
+       "es": "la mesa → las mesas",
+       "lv": "der Tisch → die Tische"
+      },
+      {
+       "id": "d1.2",
+       "rule": "Konsonant + es",
+       "es": "el color → los colores",
+       "lv": "die Farbe → die Farben"
+      },
+      {
+       "id": "d1.3",
+       "rule": "aus z wird c",
+       "es": "el lápiz → los lápices",
+       "lv": "der Bleistift → die Bleistifte"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: Akzent fällt weg",
+       "es": "la canción → las canciones",
+       "lv": "das Lied → die Lieder"
+      },
+      {
+       "id": "d1.5",
+       "rule": "unverändert",
+       "es": "el lunes → los lunes",
+       "lv": "der Montag → die Montage"
+      }
+     ]
+    },
+    {
+     "title": "Beispiele",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "die Eltern (Vater und Mutter)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "die Kinder (auch Jungen und Mädchen zusammen)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "die Mädchen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Warum *el agua*?",
+   "intro": "Das Wort *agua* („Wasser“) ist weiblich. Beginnt ein solches Wort mit einem betonten a oder ha, steht im Singular direkt davor *el* statt *la* und meistens *un* statt *una*. Das Adjektiv bleibt weiblich.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "das kalte Wasser — die Gewässer"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "der Adler — ein Adler — die Adler"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "der Hunger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Wichtige Ausnahmen / mit Artikel lernen",
+   "intro": "Bei einigen Wörtern kann man den Artikel weder an der Endung noch am deutschen Geschlecht sicher erkennen. Man lernt sie am besten zusammen mit dem Artikel.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "der Tag"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "das Problem"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "die Landkarte"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "die Sprache"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "das Sofa"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "die Hand"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "das Foto"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "die Blume"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "die Nacht"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "die Milch"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "das Auto"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "die Pfanne"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Endungen und Wortgruppen helfen, den Artikel zu erraten, aber sie sind keine 100 % sichere Regel. Wenn du nicht sicher bist, lerne das Wort zusammen mit dem Artikel."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

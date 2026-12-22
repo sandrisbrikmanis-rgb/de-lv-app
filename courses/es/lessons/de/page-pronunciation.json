@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Aussprache: Vokale und Betonung",
+ "subtitle": "a, e, i, o, u; Betonung; Diphthonge",
+ "intro": "Im Spanischen gibt es nur fünf Vokale, und sie klingen immer kurz und klar. Am wichtigsten ist es zu wissen, welche Silbe betont ist.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Vokale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Spanische Vokale sind nie so lang wie im Deutschen in „Sahne“, „sehen“ oder „Biene“. Die Länge des Vokals ändert die Bedeutung nicht. Die betonte Silbe steht in Klammern in Großbuchstaben."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "das Haus",
+       "ipa": "KAssa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "der Tisch",
+       "ipa": "MEssa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "das Buch",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "das Auge",
+       "ipa": "Ocho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "eins",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Wo liegt die Betonung?",
+   "groups": [
+    {
+     "title": "1. Das Wort endet auf Vokal, n oder s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Betont ist die vorletzte Silbe."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "das Haus",
+       "ipa": "KAssa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "sie sprechen",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "die Bücher",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Das Wort endet auf einen anderen Konsonanten",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Betont ist die letzte Silbe."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "sprechen",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "die Stadt",
+       "ipa": "thjuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "das Papier",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Der Akzent",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Wenn ein Wort nicht der 1. und 2. Regel folgt, schreibt man auf den betonten Vokal einen Akzent (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "der Kaffee",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "der Bleistift",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "der Baum",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "das Lied",
+       "ipa": "kanTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Der Akzent ändert die Bedeutung",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "du — dein"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "er — der (als Artikel)"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "ja — wenn, falls"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "ich weiß — sich"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "was? — dass"
+      },
+      {
+       "id": "z.6",
+       "lv": "Fragewörter haben in der Frage immer einen Akzent: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diphthonge",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Steht i oder u neben a, e oder o, klingen beide Vokale in einer Silbe. Jeder Vokal behält dabei seinen Klang: ei ist e + i, eu ist e + u, ue ist u + e."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "es gibt, da ist, da sind",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "sechs",
+       "ipa": "ssejs"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "heute",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "das Auto",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Europa",
+       "ipa": "éuROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "er kommt",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "die Tür",
+       "ipa": "PUÉRta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "danke",
+       "ipa": "GRAthjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "das Radio",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Zwei Vokale getrennt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Steht auf i oder u ein Akzent, klingen die beiden Vokale in getrennten Silben."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "der Tag",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "der Fluss",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "das Land",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Hinweise zur Aussprache aus Lektion 1 und 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Den Buchstaben v spricht man genauso wie b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Die Buchstaben ll spricht man wie j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Die Buchstaben qu spricht man wie k: *quién* (kjen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Den Buchstaben j spricht man wie ch in „Bach“: *jugar* (chuGAR), *trabajar* (trabaCHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Den Buchstaben h spricht man nicht: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Zusammenfassung",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 Vokale — a, e, i, o, u — immer kurz und klar."
+      },
+      {
+       "id": "s.2",
+       "lv": "Am Ende Vokal, n oder s → Betonung auf der vorletzten Silbe."
+      },
+      {
+       "id": "s.3",
+       "lv": "Am Ende ein anderer Konsonant → Betonung auf der letzten Silbe."
+      },
+      {
+       "id": "s.4",
+       "lv": "Sonst zeigt der Akzent die Betonung: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i und u neben a, e, o → eine Silbe; *día*, *río* → zwei Silben."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

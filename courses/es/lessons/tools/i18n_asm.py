@@ -13,13 +13,15 @@ tr={}
 for f in files:
     for ln in open(f):
         if '|' in ln: a,b=ln.rstrip('\n').split('|',1);tr[int(a)]=b
-inl=lambda s:re.sub(r'\(([^()]*)\)',lambda x:'('+P.pron(x[1])+')' if prep.ispron(x[1]) else x[0],s)
-def bare(s):return inl(s).replace('aDONde.',P.pron('aDONde')+'.').replace('deTRAS.',P.pron('deTRAS')+'.')
+def inl(s,src):  # pārraksta tikai tās iekavas, kas LV tekstā ir izruna
+    ok={p for p in re.findall(r'\(([^()]*)\)',src) if prep.ispron(p) and p!='a, al, le, les'}
+    return re.sub(r'\(([^()]*)\)',lambda x:'('+P.pron(x[1])+')' if x[1] in ok else x[0],s)
+def bare(s,src):return inl(s,src).replace('aDONde.',P.pron('aDONde')+'.').replace('deTRAS.',P.pron('deTRAS')+'.')
 o={};miss=[]
 for i,K in enumerate(prep.order):
     t=lv[K]
     if prep.ctx[K][1]=='ipa' and i not in tr: o[K]=P.pron(t)
-    elif i in tr:o[K]=bare(tr[i])
+    elif i in tr:o[K]=bare(tr[i],t)
     elif t in m:o[K]=m[t].replace("'",'’')
     elif re.fullmatch(r'(-[a-záéíóúñ]+|[^āčēģīķļņšūž]*)',t) and (prep.ctx[K][1]=='rule' or re.fullmatch(r'\*[^*]+\*|[a-zñü,. ;…/]+',t)):o[K]=t
     else:miss.append((i,t))

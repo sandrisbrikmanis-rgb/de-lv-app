@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Lektion 1",
+ "subtitle": "Verben im Präsens, Wortschatz, Grammatik und Übersetzung",
+ "intro": "Erste Lektion: Verben im Präsens, Wortschatz, Aussprache, Grammatik und Übersetzung.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verben im Präsens",
+   "intro": "Verben und ihre Formen im Präsens.",
+   "groups": [
+    {
+     "title": "*venir* — kommen",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "ich komme"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "du kommst"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "er / sie kommt"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "wir kommen"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "ihr kommt"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "sie kommen"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — gehen",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "ich gehe"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "du gehst"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "er / sie geht"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "wir gehen"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "ihr geht"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "sie gehen"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — stehen",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "ich stehe"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "du stehst"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "er / sie steht"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "wir stehen"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "ihr steht"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "sie stehen"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — singen",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "ich singe"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "du singst"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "er / sie singt"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "wir singen"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "ihr singt"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "sie singen"
+      }
+     ]
+    },
+    {
+     "title": "Beispiele",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Stehst du? Ja, ich stehe."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Steht Alberto? Ja, er steht."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Steht Marta? Ja, sie steht."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Wer kommt und singt? Alberto und Marta kommen und singen."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Geht ihr? Ja, wir gehen."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Wer steht und singt? Alberto und Marta stehen und singen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wortschatz",
+   "intro": "Die ungefähre Aussprache der Wörter steht in Klammern, mit deutschen Buchstaben geschrieben. Die betonte Silbe steht in Großbuchstaben. Mit ss ist immer ein stimmloses s wie in „Wasser“ gemeint. Das gilt auch für alle weiteren Lektionen.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noSSOtros",
+       "lv": "wir"
+      },
+      {
+       "id": "v.2",
+       "lv": "Spanische Vokale sind immer kurz und klar. Das o in *nosotros* klingt wie das letzte o in „Foto“, nur kürzer."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beNIR",
+       "lv": "kommen"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "ir",
+       "lv": "gehen"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "esTAR de PJE",
+       "lv": "stehen"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kanTAR",
+       "lv": "singen"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "tu BJEnes",
+       "lv": "du kommst"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BJEne",
+       "lv": "er kommt"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "Eja BJEne",
+       "lv": "sie kommt"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kjen",
+       "lv": "wer?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "ssi",
+       "lv": "ja"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "i",
+       "lv": "und"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprache",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Die richtige Aussprache der Wörter ist in den Lektionen mit deutschen Buchstaben angegeben."
+      },
+      {
+       "id": "i.2",
+       "lv": "Den Buchstaben v spricht man genauso wie b: *venir* (beNIR), *vienes* (BJEnes)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Die Buchstaben ll klingen fast wie das deutsche j in „ja“: *ella* (Eja)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Die Buchstaben qu spricht man wie k: *quién* (kjen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Infinitiv",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Das ist die Grundform des Verbs. Im Spanischen endet sie auf -ar, -er oder -ir."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "kommen, gehen, sein, singen"
+      }
+     ]
+    },
+    {
+     "title": "Endungen im Präsens",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Nimm -ar von der Grundform des Verbs weg und hänge die Endung an. Beispiel: *cantar* → *cant* + Endung."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "ich singe"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "du singst"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "er / sie singt"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* und *estar* sind unregelmäßige Verben. Lerne ihre Formen aus den Tabellen am Anfang der Lektion."
+      }
+     ]
+    },
+    {
+     "title": "Beispiele",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "ich singe"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "du singst"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "er singt"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "wir singen"
+      }
+     ]
+    },
+    {
+     "title": "Fragesätze",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Im spanischen Fragesatz steht das Verb oft an erster Stelle, wie im Deutschen. Die Frage erkennt man auch an der Satzmelodie und an den Zeichen: ¿ am Anfang und ? am Ende der Frage."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "Du kommst. Kommst du?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "er singt — singt er?"
+      }
+     ]
+    },
+    {
+     "title": "Das Pronomen lässt man oft weg",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Schon die Endung des Verbs zeigt, wer etwas tut. Deshalb lässt man *yo*, *tú*, *nosotros* usw. oft weg."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Kommst du? Ja, ich komme."
+      }
+     ]
+    },
+    {
+     "title": "Unterschied zwischen den Personen",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "er kommt"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "sie kommt"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "sie kommen (auch Männer und Frauen zusammen)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "sie kommen (nur Frauen)"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* sagt man zu mehreren Personen, mit denen man per Du ist: *vosotros venís* — ihr kommt. Wenn es nur Frauen sind: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Übersetze",
+   "intro": "Sag es auf Spanisch. Danach siehst du die Antwort auf der Karte.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kommst du?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ja, ich komme.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wer singt?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta singt.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Gehen sie?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ja, sie gehen.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Steht er?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ja, er steht.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wir gehen.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Geht ihr?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto und Marta kommen und gehen.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

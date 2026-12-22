@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Lektion 9",
+ "subtitle": "Mehrere Gegenstände, este / aquel, Singular und Plural",
+ "intro": "Neunte Lektion: der Plural der Nomen, die Demonstrativpronomen este und aquel, Übungen und Übersetzung.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoge / Sätze",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Hier liegen mehrere Hefte."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Dort liegen mehrere Bleistifte."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Ich nehme ein Heft."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Ich öffne das Heft."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Ich nehme auch einen Bleistift."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Ich spitze den Bleistift an."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Ich setze mich und schreibe langsam."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Ich schreibe schnell."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Ich schreibe nicht mehr."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Ich mache das Heft zu."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Ich lege den Bleistift hin."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Ich sitze ruhig da."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Dieser Brief ist lang."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Dieses Buch ist dick."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Diese Schüssel ist sauber."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Diese Briefe sind lang."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "Der Brief dort ist kurz."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "Das Buch dort ist dünn."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "Die Schüssel dort ist schmutzig."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Die Briefe dort sind kurz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wörter",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "mehrere",
+       "ipa": "BArjos, BArjas"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "auch",
+       "ipa": "tamBJEN"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "langsam",
+       "ipa": "desPAthjo"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "schnell",
+       "ipa": "RRApido"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "mehr",
+       "ipa": "mas"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "nicht mehr",
+       "ipa": "ja no"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "zumachen, schließen",
+       "ipa": "theRRAR"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "ich mache zu",
+       "ipa": "THJErro"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "ruhig",
+       "ipa": "trankilaMENte"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "dieser, diese, dieses",
+       "ipa": "ESte, ESta"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "jener, jene, jenes; der, die, das … dort",
+       "ipa": "aKEL, aKEja"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "der Brief",
+       "ipa": "la KARta"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "die Briefe",
+       "ipa": "las KARtas"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "lang",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "kurz",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "sauber",
+       "ipa": "LIMpjo"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "schmutzig",
+       "ipa": "SSUthjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Demonstrativpronomen",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*este* (dieser) zeigt auf etwas in der Nähe, *aquel* (jener, der … dort) auf etwas, was weiter weg ist. Sie richten sich in Geschlecht und Zahl nach dem Nomen. Es gibt auch *ese* (der … da) für etwas, was in der Nähe des Zuhörers ist."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "dieser, diese, dieses; Plural: diese"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "jener, jene, jenes; Plural: jene"
+      }
+     ]
+    },
+    {
+     "title": "Singular",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "dieser Bleistift"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "der Radiergummi dort"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "dieses Heft"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Im Spanischen sind die Formen beim Objekt dieselben: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "diese Bleistifte"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "die Radiergummis dort"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "diese Hefte"
+      }
+     ]
+    },
+    {
+     "title": "Wann kein Artikel steht",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Steht vor dem Nomen ein Demonstrativpronomen oder ein Zahlwort, benutzt man keinen Artikel. Ausnahme: Nach *todos*, *todas* steht der Artikel."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "viele Hefte, mehrere Kinder, einige Bücher"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "dieser Schüler, die Schülerin dort, dieses Fenster, die Messer dort"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "alle Bleistifte"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — zumachen",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "In der betonten Silbe steht ie statt e, wie bei *sentarse*."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "ich mache zu"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "du machst zu"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "er / sie macht zu"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "wir machen zu"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "ihr macht zu"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "sie machen zu"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Übung",
+   "intro": "Forme den Satz um: 1) er, 2) wir, 3) das Nomen im Plural.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "ich → er → wir → Nomen im Plural"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "ich → er → wir → Nomen im Plural"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "ich → er → wir → Nomen im Plural"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "ich → er → wir → Nomen im Plural"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "ich → er → wir → Nomen im Plural"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "ich → er → wir → Nomen im Plural"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "ich → er → wir → Nomen im Plural"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "ich → er → wir → Nomen im Plural"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "ich → er → wir → Nomen im Plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Übersetze",
+   "intro": "Sag es auf Spanisch. Danach siehst du die Antwort auf der Karte.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Das Mädchen setzt sich und schreibt einen Brief.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ist der Brief kurz?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nein, der Brief ist nicht kurz, er ist lang.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Was macht ihr?",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wir sitzen und lesen.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo, setz dich und lies!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Herr Lehrer, setzen Sie sich und lesen Sie!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wie schreiben die Kinder?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Schreiben sie schnell oder langsam?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Sie schreiben sehr langsam.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wie ist dieser Teller?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dieser Teller ist nicht sauber, er ist schmutzig.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Sind die Briefe lang oder kurz?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ana, spitz diesen Bleistift an!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Herr Lehrer, spitzen Sie bitte diesen Bleistift an!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Leg den Bleistift dort weg!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Mach das Fenster zu!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Was macht das Mädchen schließlich?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Es macht das Fenster zu und geht hinaus.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "id": "lesson2",
+ "title": "Lektion 2",
+ "subtitle": "Dialoge, Wörter, Aussprache, Grammatik und Übersetzung",
+ "intro": "Zweite Lektion: Dialoge, Wörter, Aussprache, Grammatik und Übersetzung. Hier werden auch die Wörter aus Lektion 1 wiederholt.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoge / Sätze",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Spielst du? Nein, ich spiele nicht, ich arbeite."
+      },
+      {
+       "id": "d.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo fragt nicht, er arbeitet."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Arbeitest du? Nein, ich arbeite nicht, ich singe."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Was macht Pablo? Er spielt."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Was macht María? Sie singt."
+      },
+      {
+       "id": "d.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo spielt, aber María singt."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Singt ihr? Nein, wir singen nicht, wir arbeiten."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Was machen Pablo und María? Sie fragen. Sie antworten nicht."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Wer arbeitet? Wir arbeiten. Wir rechnen und zeichnen."
+      },
+      {
+       "id": "d.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Sie kommen, fragen, antworten, arbeiten, spielen, singen, gehen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wörter",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "jugar",
+       "ipa": "chuGAR",
+       "lv": "spielen"
+      },
+      {
+       "id": "v.2",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nein"
+      },
+      {
+       "id": "v.3",
+       "es": "no",
+       "ipa": "no",
+       "lv": "nicht"
+      },
+      {
+       "id": "v.4",
+       "es": "trabajar",
+       "ipa": "trabaCHAR",
+       "lv": "arbeiten"
+      },
+      {
+       "id": "v.5",
+       "es": "preguntar",
+       "ipa": "pregunTAR",
+       "lv": "fragen"
+      },
+      {
+       "id": "v.6",
+       "es": "¿qué hace?",
+       "ipa": "ke Athe",
+       "lv": "was macht er / sie?"
+      },
+      {
+       "id": "v.7",
+       "es": "¿qué hacen?",
+       "ipa": "ke Athen",
+       "lv": "was machen sie?"
+      },
+      {
+       "id": "v.8",
+       "es": "pero",
+       "ipa": "PEro",
+       "lv": "aber"
+      },
+      {
+       "id": "v.9",
+       "es": "responder",
+       "ipa": "responDER",
+       "lv": "antworten"
+      },
+      {
+       "id": "v.10",
+       "es": "hacer cuentas",
+       "ipa": "aTHER KUÉNtas",
+       "lv": "rechnen"
+      },
+      {
+       "id": "v.11",
+       "es": "dibujar",
+       "ipa": "dibuCHAR",
+       "lv": "zeichnen"
+      },
+      {
+       "id": "v.12",
+       "es": "María",
+       "ipa": "maRIa",
+       "lv": "María"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprache",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Der Buchstabe j klingt wie das deutsche ch in „Bach“. In Klammern schreiben wir ihn als ch: *jugar* (chuGAR), *trabajar* (trabaCHAR), *dibujar* (dibuCHAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Den Buchstaben h spricht man nicht: *hacer* (aTHER)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In Spanien spricht man c vor e und i mit der Zungenspitze zwischen den Zähnen, wie th im englischen Wort „think“. In Klammern schreiben wir dafür th: *hace* (Athe)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Der Buchstabe g klingt vor a, o und u wie das deutsche g in „gut“: *jugar*, *pregunta*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. Verben auf -er",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Verben auf -er haben die Endungen -o, -es, -e, -emos, -éis, -en. Verben auf -ar (wie *trabajar*) haben dieselben Endungen wie *cantar*."
+      }
+     ]
+    },
+    {
+     "id": "g-resp",
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo respondo",
+       "lv": "ich antworte"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú respondes",
+       "lv": "du antwortest"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella responde",
+       "lv": "er / sie antwortet"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros respondemos",
+       "lv": "wir antworten"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros respondéis",
+       "lv": "ihr antwortet"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas responden",
+       "lv": "sie antworten"
+      }
+     ]
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo trabajo",
+       "lv": "ich arbeite"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú trabajas",
+       "lv": "du arbeitest"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella trabaja",
+       "lv": "er / sie arbeitet"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros trabajamos",
+       "lv": "wir arbeiten"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros trabajáis",
+       "lv": "ihr arbeitet"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "sie arbeiten"
+      }
+     ]
+    },
+    {
+     "title": "*hacer* — machen, tun",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Unregelmäßig ist nur die Form *yo hago*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo hago",
+       "lv": "ich mache"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú haces",
+       "lv": "du machst"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella hace",
+       "lv": "er / sie macht"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros hacemos",
+       "lv": "wir machen"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros hacéis",
+       "lv": "ihr macht"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas hacen",
+       "lv": "sie machen"
+      }
+     ]
+    },
+    {
+     "title": "*jugar* — spielen",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "In der betonten Silbe steht ue statt u. Bei *nosotros* und *vosotros* ist die Endung betont, deshalb bleibt dort das u."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo juego",
+       "lv": "ich spiele"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú juegas",
+       "lv": "du spielst"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella juega",
+       "lv": "er / sie spielt"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros jugamos",
+       "lv": "wir spielen"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros jugáis",
+       "lv": "ihr spielt"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas juegan",
+       "lv": "sie spielen"
+      }
+     ]
+    },
+    {
+     "title": "2. Das Fragewort",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "In Fragen, die mit einem Fragewort beginnen, zum Beispiel was? wer? warum?, steht das Verb direkt nach dem Fragewort. Fragewörter haben einen Akzent: *qué*, *quién*."
+      },
+      {
+       "id": "g6.2",
+       "es": "¿Qué haces?",
+       "lv": "Was machst du?"
+      },
+      {
+       "id": "g6.3",
+       "es": "¿Qué hace él?",
+       "lv": "Was macht er?"
+      },
+      {
+       "id": "g6.4",
+       "es": "¿Qué hace ella?",
+       "lv": "Was macht sie?"
+      },
+      {
+       "id": "g6.5",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Was machen sie?"
+      }
+     ]
+    },
+    {
+     "title": "3. Verneinung mit no",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Die Verneinung *no* steht direkt vor dem Verb."
+      },
+      {
+       "id": "g7.2",
+       "es": "Él no viene.",
+       "lv": "Er kommt nicht."
+      },
+      {
+       "id": "g7.3",
+       "es": "No cantan.",
+       "lv": "Sie singen nicht."
+      },
+      {
+       "id": "g7.4",
+       "lv": "In einer Antwort kann *no* zweimal stehen: Das erste bedeutet „nein“, das zweite „nicht“."
+      },
+      {
+       "id": "g7.5",
+       "es": "No, no juego.",
+       "lv": "Nein, ich spiele nicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Übersetze",
+   "intro": "Sag es auf Spanisch. Danach siehst du die Antwort auf der Karte.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wer fragt?",
+       "es": "¿Quién pregunta?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pablo fragt.",
+       "es": "Pablo pregunta."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Sie fragen.",
+       "es": "Ellos preguntan.",
+       "also": [
+        "Preguntan."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Antwortet Pablo?",
+       "es": "¿Responde Pablo?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nein, er antwortet nicht, er fragt.",
+       "es": "No, él no responde, pregunta.",
+       "also": [
+        "No, no responde, pregunta."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Singen Pablo und María?",
+       "es": "¿Cantan Pablo y María?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nein, sie singen nicht, sie rechnen.",
+       "es": "No, no cantan, hacen cuentas.",
+       "also": [
+        "No, ellos no cantan, hacen cuentas."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Was machst du?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ich stehe und singe.",
+       "es": "Estoy de pie y canto."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Zeichnet ihr?",
+       "es": "¿Dibujáis?",
+       "also": [
+        "¿Dibujáis vosotros?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ja, wir zeichnen, aber María spielt.",
+       "es": "Sí, dibujamos, pero María juega."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Was macht ihr?",
+       "es": "¿Qué hacéis?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wir kommen und antworten.",
+       "es": "Venimos y respondemos."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wer geht?",
+       "es": "¿Quién va?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wir gehen.",
+       "es": "Nosotros vamos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

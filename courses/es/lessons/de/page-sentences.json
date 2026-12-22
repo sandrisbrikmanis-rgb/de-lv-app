@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Satzbau",
+ "subtitle": "¿ ? ¡ !, Frage, no",
+ "intro": "Eine spanische Frage erkennt man an den Fragezeichen und an der Satzmelodie. Das Verb steht oft vorn, aber die Wortstellung kann auch dieselbe sein wie im Aussagesatz.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Die Zeichen ¿ ? und ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "Im Spanischen schreibt man Frage- und Ausrufezeichen auch am Satzanfang — auf dem Kopf stehend: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Kommst du?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Sing!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Die Frage",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "In der Frage kann die Wortstellung gleich bleiben, oder das Verb rückt nach vorn. Ein zusätzliches Fragewort braucht man nicht."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Du kommst."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Kommst du?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Kommst du?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Er singt."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Singt er?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Stehst du? Ja, ich stehe."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Geht ihr? Ja, wir gehen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Das Pronomen lässt man oft weg",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Schon die Endung des Verbs zeigt, wer etwas tut, deshalb lässt man *yo*, *tú*, *él* … oft weg. Man benutzt sie, wenn man etwas betonen oder deutlicher sagen will."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Ich singe."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Kommst du?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Er singt, aber sie arbeitet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Fragen mit Fragewort",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Beginnt die Frage mit einem Fragewort (*¿qué?*, *¿quién?* …), steht das Verb direkt danach. Das Fragewort hat immer einen Akzent."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Was machst du?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Was macht er?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Was macht sie?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Was machen sie?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Wer singt?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Verneinung mit *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* steht vor dem Verb (im Deutschen steht *nicht* hinter dem gebeugten Verb)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Ich spiele nicht."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo fragt nicht."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Er kommt nicht."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Sie singen nicht."
+      },
+      {
+       "id": "n.5",
+       "lv": "In einer Antwort heißen „nein“ und „nicht“ beide *no*, deshalb steht oft zweimal *no*: *¿Juegas? No, no juego.* — Spielst du? Nein, ich spiele nicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Sätze aus Lektion 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Spielst du? Nein, ich spiele nicht, ich arbeite."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo fragt nicht, er arbeitet."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Arbeitest du? Nein, ich arbeite nicht, ich singe."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Was macht Pablo? Er spielt."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Was macht María? Sie singt."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo spielt, aber María singt."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Singt ihr? Nein, wir singen nicht, wir arbeiten."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Was machen Pablo und María? Sie fragen. Sie antworten nicht."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Wer arbeitet? Wir arbeiten. Wir rechnen und zeichnen."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Sie kommen, fragen, antworten, arbeiten, spielen, singen und gehen."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

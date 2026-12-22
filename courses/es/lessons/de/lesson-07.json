@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Lektion 7",
+ "subtitle": "Imperativ, Höflichkeitsform und Plural",
+ "intro": "Siebte Lektion: Imperativ, Höflichkeitsform und Plural.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoge / Sätze",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, sing ein Lied! Was machst du? Ich singe ein Lied."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis und Elena, singt ein Lied! Was macht ihr? Wir singen ein Lied."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Frau García, singen Sie bitte ein Lied! Was machen Sie? Ich singe ein Lied."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, zähl die Teller! Was macht Luis? Er zählt die Teller."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis und Elena, zählt die Teller! Was machen Luis und Elena? Sie zählen die Teller."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Frau García, zählen Sie bitte die Teller!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, öffne das Fenster! Was macht Luis? Er öffnet das Fenster."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis und Elena, öffnet die Fenster! Was machen Luis und Elena? Sie öffnen die Fenster."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Frau García, öffnen Sie bitte alle Fenster!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Frau García öffnet alle Fenster."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Das ist der Spiegel. Das sind die Spiegel."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Das ist der Lappen. Das sind die Lappen."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Das ist der Spaten. Das sind die Spaten."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Das ist der Besen. Das sind die Besen."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Das ist die Schaufel. Das sind die Schaufeln."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Das ist die Schüssel. Das sind die Schüsseln."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Das ist das Zimmer. Das sind die Zimmer."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Das ist das Ufer. Das sind die Ufer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wörter",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "singen",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "sing!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "singt! (zu Freunden)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "singen Sie! (höflich)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "das Lied",
+       "ipa": "la kanTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Sie",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "zählen",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "die Frau (als Anrede)",
+       "ipa": "la sseNJOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "öffnen",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "das Fenster",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "alle",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "der Spiegel",
+       "ipa": "el esPEcho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "der Lappen",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "der Spaten",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "der Besen",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "die Schaufel",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "die Schüssel",
+       "ipa": "el KUÉNko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "das Zimmer",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "das Ufer",
+       "ipa": "la oRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "bitte",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprache",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Den Buchstaben c spricht man vor a, o, u und vor Konsonanten wie k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUÉNko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "In Spanien spricht man c vor e und i wie th: *canción* (kanTHJON), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Das d am Wortende spricht man sehr schwach: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "1. Imperativ: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Der Imperativ für eine Person (*tú*) ist meistens dieselbe Form wie die für *él* im Präsens."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "sing!, zähl!, öffne!, antworte!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Bei einigen Verben ist der Imperativ kurz, und man muss ihn auswendig lernen."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "komm! (venir), geh! (ir), mach! (hacer), geh hinaus! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Imperativ: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Der Imperativ für mehrere Freunde: Man ersetzt das -r der Grundform durch -d. Das Pronomen sagt man nicht."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "singt!, zählt!, öffnet!, antwortet!, kommt!, geht!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Höflichkeitsform *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Wenn man jemanden höflich anspricht, haben Verben auf -ar die Endung -e, Verben auf -er und -ir die Endung -a. *usted* kann nach dem Verb stehen."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "singen Sie!, zählen Sie!, öffnen Sie!, antworten Sie!, kommen Sie!, gehen Sie! (höflich)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Spricht man mehrere Personen höflich an, kommt -n dazu: *¡canten!, ¡abran!*. Bei *usted* und *ustedes* hat das Verb dieselbe Form wie bei *él* und *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "In der betonten Silbe steht ue statt o, ähnlich wie bei *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "ich zähle"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "du zählst"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "er / sie zählt"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "wir zählen"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "ihr zählt"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "sie zählen"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Übung",
+   "intro": "Nenne die Formen des Imperativs: du, ihr (zu Freunden), Sie (höflich).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "fragen — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "antworten — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "loben — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "lieben — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "zählen — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "zeigen — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "zeichnen — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "rechnen — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "arbeiten — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "kommen — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "gehen — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "stehen — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "öffnen — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "singen — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "machen — du / ihr (zu Freunden) / Sie (höflich)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "nehmen — du / ihr (zu Freunden) / Sie (höflich)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
