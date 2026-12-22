@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Zaimki",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Formy zaimków: kto? (podmiot), kogo? co? i komu? (dopełnienie) oraz forma po przyimku.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kto? — podmiot",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "ty"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "on"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "ona"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "pan, pani (grzecznie, do jednej osoby)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "my"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "wy"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "oni"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "one"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "państwo (grzecznie, do kilku osób)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Polskiemu „to” (podmiotowi) nie odpowiada w hiszpańskim osobny zaimek — pomija się go: *Está aquí.* — To jest tutaj."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* mówi się, gdy chodzi o same kobiety."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Kogo? co? — dopełnienie bliższe",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "mnie"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "ciebie, cię"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "jego, go (mężczyznę lub rzecz rodzaju męskiego)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "ją (kobietę lub rzecz rodzaju żeńskiego)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "nas"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "wy"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "ich, je"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "je"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "pana, panią (grzecznie: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Komu? — dopełnienie dalsze",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "mnie, mi"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "tobie, ci"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "jemu (mu), jej, panu, pani (grzecznie)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "nam"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "wam"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "im, państwu (grzecznie)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Po przyimku",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Po przyimku (*para*, *con*, *de*, *a* …) używa się tych form."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "dla mnie"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "dla ciebie"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "jemu (mu), jej"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "dla pana, dla pani"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "nam"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "wam"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "im"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "ze mną, z tobą (lekcja 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Jak wybrać formę?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "kto to robi? — podmiot",
+       "rule": "kto?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "kogo? co? — dopełnienie bliższe",
+       "rule": "kogo? co?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "komu? — dopełnienie dalsze",
+       "rule": "komu?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Podmiot często się po hiszpańsku pomija, bo końcówka czasownika już pokazuje, kto wykonuje czynność: *Canto.* — Śpiewam."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … stoją przed czasownikiem: *Te veo.* W bezokoliczniku i trybie rozkazującym dołącza się je na końcu wyrazu: *Quiero verte.* — Chcę cię zobaczyć."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Przykłady",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Widzę cię."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Widzę go (mężczyznę)."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Widzę ją (kobietę)."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Pomagam ci."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Daję mu książkę."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Dziękujemy wam."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Smakuje mi zupa."
+      },
+      {
+       "id": "e.8",
+       "lv": "Patrz na czasownik i pytaj: kogo? co? czy komu? *ver* (widzieć) — kogo? co?, *dar* (dawać) — komu?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

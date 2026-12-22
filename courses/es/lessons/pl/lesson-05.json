@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Lekcja 5",
+ "subtitle": "¿A quién?, a przed osobami, estar sentado i rodzaj żeński",
+ "intro": "Lekcja piąta: pytanie ¿a quién?, a przed osobami, czasownik „siedzieć” i rodzaj żeński na -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / zdania",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Kto siedzi i pyta? Nauczyciel siedzi i pyta."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Kto stoi i odpowiada? Uczeń stoi i odpowiada."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Jak odpowiada uczeń? Uczeń odpowiada dobrze."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Kogo chwali nauczyciel? Nauczyciel chwali ucznia."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Jaki jest uczeń? Uczeń jest mały."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Czy uczeń jest mały, czy duży? Jest mały."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Kogo pyta nauczycielka? Nauczycielka pyta uczennicę."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Jak odpowiada uczennica? Uczennica odpowiada źle."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Co robi nauczycielka? Gani uczennicę."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Uczennica nie jest mała, jest duża."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Dziecko się bawi. Dziecko jest grzeczne."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Matka kocha dziecko. Ojciec chwali dziecko."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Słowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "siedzieć",
+       "ipa": "esTAR senTAdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "pytać",
+       "ipa": "pregunTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "nauczyciel",
+       "ipa": "el profeSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "dobrze",
+       "ipa": "bjen"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "kogo? komu? (o ludziach)",
+       "ipa": "a kjen"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "chwalić",
+       "ipa": "eloCHJAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "uczeń",
+       "ipa": "el aLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "mały",
+       "ipa": "peKEnio"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "duży",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "nauczycielka",
+       "ipa": "la profeSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "uczennica",
+       "ipa": "la aLUMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "źle",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "ganić",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "lub, albo, czy",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "dziecko",
+       "ipa": "el NInio"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "grzeczny, posłuszny",
+       "ipa": "obeDJENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "matka",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "kochać",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "ojciec",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Jeśli wyraz kończy się na samogłoskę, n lub s, akcent pada na przedostatnią sylabę: *alumno* (aLUMno), *pequeño* (peKEnio). Jeśli wyraz kończy się na inną spółgłoskę, akcent pada na ostatnią sylabę: *profesor* (profeSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Jeśli akcent pada gdzie indziej, zapisuje się znak akcentu: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Litera d między samogłoskami brzmi łagodnie, prawie jak th w angielskim słowie „this”: *sentado* (senTAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "1. Kto? Kogo? Komu?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "W języku polskim podmiot odpowiada na pytanie kto? co?, a dopełnienie — na przykład na pytanie kogo? co? albo komu? czemu?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "W języku hiszpańskim, gdy mowa o ludziach, o podmiot pyta się *¿quién?*, a o dopełnienie — *¿a quién?*. O rzeczy pyta się *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Kto pyta? — Nauczyciel."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Kogo chwali nauczyciel? — Ucznia."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Co bierze nauczyciel? — Książkę."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* przed osobami",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Jeśli czynność jest skierowana na konkretną osobę, stawia się przed nią *a*. Przed rzeczami nie stawia się *a*. *a* + *el* łączy się w *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Ojciec chwali dziecko."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Matka kocha dziewczynkę."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Ojciec bierze książkę."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — siedzieć",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "ja siedzę"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "ty siedzisz"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "on / ona siedzi"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "my siedzimy"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "wy siedzicie"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "oni / one siedzą"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Kobieta mówi: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Pytać kogoś to *preguntar a*. Tu także przed osobą stawia się *a*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Kogo pyta nauczyciel?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Nauczyciel pyta ucznia."
+      }
+     ]
+    },
+    {
+     "title": "5. Rodzaj żeński na -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Wiele wyrazów tworzy rodzaj żeński za pomocą -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "nauczyciel → nauczycielka"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "uczeń → uczennica"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "chłopiec → dziewczynka"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* i *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* i *mal* odpowiadają na pytanie jak?: *responde bien*. *bueno* i *malo* odpowiadają na pytanie jaki?: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Szyk wyrazów",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "W zdaniu oznajmującym zwykle mamy: podmiot — czasownik — reszta. Wyraz *después* może stać na początku zdania albo po czasowniku."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Potem dziewczynka wychodzi i pracuje."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Dziewczynka wychodzi potem i pracuje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po hiszpańsku. Odpowiedź zobaczysz potem na fiszce.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kogo kocha ojciec?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kogo chwali nauczycielka?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Co bierzesz?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kogo pytasz?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kogo gani nauczyciel?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nauczyciel pyta ucznia.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Jak odpowiada uczeń?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Uczeń odpowiada źle.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Czy uczennica odpowiada źle?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nie, uczennica nie odpowiada źle, odpowiada dobrze.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Dziewczynka bierze długopis, ołówek i nóż.",
+       "es": "La niña coge el bolígrafo, el lápiz y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un lápiz y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Odkłada nóż i długopis.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Dziewczynka wychodzi i pracuje.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Jakie jest dziecko?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dziecko jest grzeczne.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ojciec i matka kochają dziecko.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

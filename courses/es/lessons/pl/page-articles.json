@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Rodzajniki",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "Rodzaj rzeczownika w hiszpańskim często jest inny niż w polskim. Dlatego rzeczowników najlepiej uczyć się razem z rodzajnikiem.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Przykłady rodzajników",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "stół"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "drzwi"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "nóż"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "dziewczynka"
+      }
+     ]
+    },
+    {
+     "title": "Formy rodzajników",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "W języku hiszpańskim są tylko dwa rodzaje: męski i żeński."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "rodzaj męski: książka — książki"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "rodzaj żeński: dom — domy"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "(jakaś) książka — kilka książek"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "(jakiś) dom — kilka domów"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Często EL",
+   "intro": "EL mają często: osoby płci męskiej, dni, miesiące, większość pór roku i wyrazy z określonymi końcówkami.",
+   "groups": [
+    {
+     "title": "Reguły",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "często EL, ale nie zawsze"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "osoby płci męskiej",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "zawody mężczyzn",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "marki samochodów",
+       "es": "el BMW, el Mercedes",
+       "lv": "bo *el coche* — samochód"
+      },
+      {
+       "id": "b1.7",
+       "rule": "dni",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "miesiące",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "w zdaniu zwykle bez rodzajnika: *en agosto* — w sierpniu"
+      },
+      {
+       "id": "b1.9",
+       "rule": "pory roku",
+       "es": "el verano, el invierno",
+       "lv": "ale *la primavera* — wiosna"
+      },
+      {
+       "id": "b1.10",
+       "rule": "kolory jako rzeczowniki",
+       "es": "el rojo, el azul",
+       "lv": "kolor czerwony, kolor niebieski"
+      }
+     ]
+    },
+    {
+     "title": "Przykłady",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "mężczyzna"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "ojciec"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "poniedziałek"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "lato"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "nauczyciel"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "komputer"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "książka"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "podróż"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Często LA",
+   "intro": "LA mają często osoby płci żeńskiej i wyrazy z końcówkami -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Reguły",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "często LA, ale nie zawsze"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "osoby płci żeńskiej",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "zawody kobiet",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "marki motocykli",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "bo *la moto* — motocykl"
+      },
+      {
+       "id": "c1.11",
+       "rule": "litery",
+       "es": "la a, la be",
+       "lv": "litera a, litera b"
+      }
+     ]
+    },
+    {
+     "title": "Przykłady",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "kobieta"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "matka"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "dom"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "piosenka"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "miasto"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "uniwersytet"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "wolność"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "telewizja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "W liczbie mnogiej LOS i LAS",
+   "intro": "W liczbie mnogiej *el* zmienia się w *los*, a *la* — w *las*. Jeśli w grupie są i mężczyźni, i kobiety, mówi się *los*.",
+   "groups": [
+    {
+     "title": "Reguły",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "samogłoska + s",
+       "es": "la mesa → las mesas",
+       "lv": "stół → stoły"
+      },
+      {
+       "id": "d1.2",
+       "rule": "spółgłoska + es",
+       "es": "el color → los colores",
+       "lv": "kolor → kolory"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z zmienia się w c",
+       "es": "el lápiz → los lápices",
+       "lv": "ołówek → ołówki"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: znak akcentu znika",
+       "es": "la canción → las canciones",
+       "lv": "piosenka → piosenki"
+      },
+      {
+       "id": "d1.5",
+       "rule": "bez zmian",
+       "es": "el lunes → los lunes",
+       "lv": "poniedziałek → poniedziałki"
+      }
+     ]
+    },
+    {
+     "title": "Przykłady",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "rodzice (ojciec i matka)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "dzieci (też chłopcy i dziewczynki razem)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "dziewczynki"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Dlaczego *el agua*?",
+   "intro": "Wyraz *agua* (woda) jest rodzaju żeńskiego. Jeśli taki wyraz zaczyna się od akcentowanego a lub ha, w liczbie pojedynczej bezpośrednio przed nim zamiast *la* mówi się *el*, a zamiast *una* zwykle *un*. Przymiotnik pozostaje w rodzaju żeńskim.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "zimna woda — wody"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "orzeł — (jakiś) orzeł — orły"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "głód"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Ważne wyjątki / do nauczenia się z rodzajnikiem",
+   "intro": "W wypadku niektórych wyrazów rodzajnika nie można pewnie określić ani po końcówce, ani po rodzaju polskiego odpowiednika. Najlepiej uczyć się ich razem z rodzajnikiem.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "dzień"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "problem"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "mapa"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "język (mowa)"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "kanapa"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "ręka, dłoń"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "zdjęcie"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "kwiat"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "noc"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "mleko"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "samochód"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "patelnia"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Końcówki i grupy wyrazów pomagają odgadnąć rodzajnik, ale nie jest to reguła pewna w 100%. Jeśli nie masz pewności, ucz się wyrazu razem z rodzajnikiem."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

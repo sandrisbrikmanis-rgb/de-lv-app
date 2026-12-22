@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Lekcja 7",
+ "subtitle": "Tryb rozkazujący, forma grzecznościowa i liczba mnoga",
+ "intro": "Lekcja siódma: tryb rozkazujący, forma grzecznościowa i liczba mnoga.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / zdania",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, zaśpiewaj piosenkę! Co robisz? Śpiewam piosenkę."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis i Elena, zaśpiewajcie piosenkę! Co robicie? Śpiewamy piosenkę."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Pani García, proszę zaśpiewać piosenkę! Co pani robi? Śpiewam piosenkę."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, policz talerze! Co robi Luis? Liczy talerze."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis i Elena, policzcie talerze! Co robią Luis i Elena? Liczą talerze."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Pani García, proszę policzyć talerze!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, otwórz okno! Co robi Luis? Otwiera okno."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis i Elena, otwórzcie okna! Co robią Luis i Elena? Otwierają okna."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Pani García, proszę otworzyć wszystkie okna!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Pani García otwiera wszystkie okna."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "To jest lustro. To są lustra."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "To jest ścierka. To są ścierki."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "To jest łopata. To są łopaty."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "To jest miotła. To są miotły."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "To jest łopatka. To są łopatki."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "To jest miska. To są miski."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "To jest pokój. To są pokoje."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "To jest brzeg. To są brzegi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Słowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "śpiewać",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "śpiewaj!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "śpiewajcie! (do przyjaciół)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "niech pan / pani śpiewa! (grzecznie)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "piosenka",
+       "ipa": "la kanTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "pan, pani",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "liczyć",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "pani",
+       "ipa": "la seNIOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "otwierać",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "okno",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "wszyscy, wszystkie",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "lustro",
+       "ipa": "el esPEcho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "ścierka",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "łopata",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "miotła",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "łopatka",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "miska",
+       "ipa": "el KŁENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "pokój",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "brzeg",
+       "ipa": "la oRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "proszę",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Literę c przed a, o oraz u, a także przed spółgłoską wymawia się jak k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KŁENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literę c przed e oraz i wymawia się w Hiszpanii jak th: *canción* (kanTHJON), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literę d na końcu wyrazu wymawia się bardzo słabo: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "1. Rozkaz: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Rozkaz skierowany do jednej osoby (*tú*) ma zwykle taką samą formę jak czasownik w czasie teraźniejszym z *él*."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "śpiewaj!, licz!, otwórz!, odpowiedz!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Niektóre czasowniki mają krótką formę rozkazującą i trzeba się jej nauczyć."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "przyjdź! (venir), idź! (ir), zrób! (hacer), wyjdź! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Rozkaz: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Rozkaz skierowany do kilku przyjaciół: zamiast -r w bezokoliczniku pisze się -d. Zaimka się nie używa."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "śpiewajcie!, liczcie!, otwórzcie!, odpowiedzcie!, przyjdźcie!, idźcie!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Forma grzecznościowa *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "W formie grzecznościowej czasowniki na -ar mają końcówkę -e, a czasowniki na -er i -ir — końcówkę -a. *usted* można postawić po czasowniku."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "niech pan / pani śpiewa!, liczy!, otworzy!, odpowie!, przyjdzie!, idzie! (grzecznie)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Gdy zwracamy się grzecznie do kilku osób, dodaje się -n: *¡canten!, ¡abran!*. Z *usted* i *ustedes* czasownik ma taką samą formę jak z *él* i *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "W sylabie akcentowanej zamiast o występuje ue, podobnie jak w *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "ja liczę"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "ty liczysz"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "on / ona liczy"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "my liczymy"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "wy liczycie"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "oni / one liczą"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ćwiczenie",
+   "intro": "Podaj formy trybu rozkazującego: ty, wy (do przyjaciół), pan / pani (grzecznie).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "pytać — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "odpowiadać — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "chwalić — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "kochać — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "liczyć — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "pokazywać — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "rysować — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "rachować — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "pracować — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "przychodzić — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "iść — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "stać — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "otwierać — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "śpiewać — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "robić — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "brać — ty / wy (do przyjaciół) / pan, pani (grzecznie)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

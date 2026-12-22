@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Lekcja 11",
+ "subtitle": "tener, ningún / ninguna, posiadanie i rzeczowniki złożone",
+ "intro": "Lekcja jedenasta: tener, przeczenie z ningún, wyrażanie posiadania, rzeczownik + de + rzeczownik oraz szyk wyrazów po porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / zdania",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Ja mam brata."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Ty masz brata."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "On ma brata."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Ona ma brata."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "Dziecko ma brata."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "My mamy brata."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "Wy macie brata."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Oni mają brata."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Ja nie mam żadnego brata."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Ty nie masz żadnego brata."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "On nie ma żadnego brata."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Ona nie ma żadnego brata."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "Dziecko nie ma żadnego brata."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "My nie mamy żadnego brata."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "Wy nie macie żadnego brata."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Oni nie mają żadnego brata."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Mam pokój."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "Pokój nie jest duży, ale jest jasny i ciepły."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "W pokoju jest okno."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "Okno jest szerokie."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Masz biurko."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Tam leżą trzy książki."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Ana ma długopis, ołówek i gumkę."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ana pisze i pyta: „Pedro, czy ty też piszesz?”"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Pedro odpowiada: „Nie mogę pisać. Nie mam ani zeszytu, ani ołówka, ani gumki”."
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ana mówi: „Weź ten zeszyt i ten ołówek. Będziemy pracować razem”."
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ana i Pedro często pracują razem."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Są przyjaciółmi."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Co masz? Mam szafę, stół i dwa krzesła."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Co macie? Mamy lampę biurkową, półkę na książki i mapę."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Kto jest szczęśliwy?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Jestem szczęśliwy, bo mam ojca i matkę."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Jesteśmy szczęśliwi, bo mamy braci i siostry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Słowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "ja mam",
+       "ipa": "jo TENgo"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "ty masz",
+       "ipa": "tu TJEnes"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "on ma",
+       "ipa": "el TJEne"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "my mamy",
+       "ipa": "noSOtros teNEmos"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "wy macie",
+       "ipa": "boSOtros teNEJS"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "oni mają",
+       "ipa": "Ejos TJEnen"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "brat",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "bracia",
+       "ipa": "los erMAnos"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "pokój",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "nie jest",
+       "ipa": "no es"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "duży",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "jasny",
+       "ipa": "lumiNOso"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "ciepły",
+       "ipa": "KAlido"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "szeroki",
+       "ipa": "ANczo"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "biurko",
+       "ipa": "el eskriTORjo"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "tam",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "żaden, żadna",
+       "ipa": "ninGUN, ninGUna"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "razem",
+       "ipa": "CHUNtos"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "często",
+       "ipa": "a meNUdo"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "przyjaciel",
+       "ipa": "el aMIgo"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "przyjaciele",
+       "ipa": "los aMIgos"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "szafa",
+       "ipa": "el arMArjo"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "krzesło",
+       "ipa": "la SIja"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "krzesła",
+       "ipa": "las SIjas"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "lampa biurkowa",
+       "ipa": "la LAMpara de MEsa"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "półka na książki",
+       "ipa": "el esTANte PAra LIbros"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "mapa",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "gumka (do mazania)",
+       "ipa": "la GOma de boRRAR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "szczęśliwy",
+       "ipa": "feLITH"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "bo, ponieważ",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "siostra",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "siostry",
+       "ipa": "las erMAnas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litery h nie wymawia się także na początku wyrazu: *hermano* (erMAno), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literę z na końcu wyrazu wymawia się w Hiszpanii jak th: *feliz* (feLITH)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Dyftongi ue oraz ie wymawia się w jednej sylabie: *tienes* (TJEnes), *juntos* (CHUNtos) — j jak ch."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "*tener* — posiadanie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Za pomocą *tener* wyraża się po hiszpańsku posiadanie. Używa się go tak jak polskiego „mieć”: ja mam, ty masz, on ma itd."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "ja mam"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "ty masz"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "on / ona ma"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "my mamy"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "wy macie"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "oni / one mają"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Właściciel jest podmiotem",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Tak jak po polsku, osoba, która coś ma, jest podmiotem zdania (ja, ojciec), a rzecz — dopełnieniem. Po polsku dopełnienie stoi w bierniku, a po hiszpańsku rzeczownik się nie zmienia."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Mam stół."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "Ojciec ma książkę."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Oni mają ołówek."
+      },
+      {
+       "id": "g2.5",
+       "lv": "Tak samo jest po angielsku: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — tryb rozkazujący",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "miej cierpliwość!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "miejcie cierpliwość!"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Pani García, proszę mieć cierpliwość!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Przeczenie z *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "W języku hiszpańskim, tak jak w polskim, może występować podwójne przeczenie: *no* przed czasownikiem i *ningún* lub *ninguna* przed rzeczownikiem."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Ja nie mam żadnego brata."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Nie mam żadnej siostry."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Często pomija się *ningún*: *No tengo hermanos.* — Nie mam braci. Kilka zaprzeczonych wyrazów łączy się za pomocą *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "Szyk wyrazów po *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* znaczy „bo, ponieważ”. Szyk wyrazów po nim się nie zmienia."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Jestem szczęśliwy, bo mam braci."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Jesteśmy szczęśliwi, bo mamy siostry."
+      }
+     ]
+    },
+    {
+     "title": "Rzeczowniki złożone",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Niemieckim rzeczownikom złożonym odpowiada w hiszpańskim zwykle rzeczownik + *de* (lub *para*) + rzeczownik. O rodzaju decyduje pierwszy rzeczownik."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "lampa biurkowa"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "gumka (do mazania)"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "półka na książki"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po hiszpańsku. Odpowiedź zobaczysz potem na fiszce.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Co masz?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mam książki.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jakie są książki?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Książki są grube.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Pani García, czy ma pani zeszyty?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nie mam żadnego zeszytu.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pedro nie ma żadnego ołówka ani żadnej gumki.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jaki jest pokój?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pokój jest duży, jasny i ciepły.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Czy masz biurko?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Tak, mam biurko i lampę biurkową.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Co ma nauczyciel?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nauczyciel ma dużo książek i półkę na książki.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kto jest szczęśliwy?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dziecko jest szczęśliwe, bo ma ojca i matkę.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Co robi Ana?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ona pisze.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Czy Pedro też pisze?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nie, Pedro nie pisze, rysuje.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Czy oni stoją?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nie, oni siadają i się uczą.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

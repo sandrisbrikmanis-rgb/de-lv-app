@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Lekcja 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Lekcja czternasta: tener que (musieć), querer (chcieć) i gustar (podobać się, smakować).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Czytanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Ja muszę się uczyć, bo chcę robić postępy."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Ty musisz się uczyć, bo chcesz robić postępy."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "On musi się uczyć, bo chce robić postępy."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Ona musi się uczyć, bo chce robić postępy."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Dziecko musi się uczyć, bo chce robić postępy."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "My musimy się uczyć, bo chcemy robić postępy."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Wy musicie się uczyć, bo chcecie robić postępy."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Oni muszą się uczyć, bo chcą robić postępy."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Ja nie chcę jeść zupy, bo mi nie smakuje."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Ty nie chcesz jeść zupy, bo ci nie smakuje."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "On nie chce jeść zupy, bo mu nie smakuje."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Ona nie chce jeść zupy, bo jej nie smakuje."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Dziecko nie chce jeść zupy, bo mu nie smakuje."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "My nie chcemy jeść zupy, bo nam nie smakuje."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Wy nie chcecie jeść zupy, bo wam nie smakuje."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Oni nie chcą jeść zupy, bo im nie smakuje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Słówka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "musieć",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "ja muszę"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "ty musisz"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "on musi"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "ona musi"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "my musimy"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "wy musicie"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "oni muszą"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "uczyć się",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "posuwać się naprzód, robić postępy",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "chcieć",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "ja chcę"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "ty chcesz"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "on chce"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "ona chce"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "my chcemy"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "wy chcecie"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "oni / one chcą"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "podobać się, smakować",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "podoba mi się, smakuje mi",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "nie podoba mi się, nie smakuje mi",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "zupa",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "jeść",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "mnie, mi",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "tobie, ci",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "jemu (mu), jej",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "nam",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "wam",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "im",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "bo, ponieważ",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "dziś, dzisiaj",
+       "ipa": "oj"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "kupować",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "*tener que* — musieć",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + bezokolicznik znaczy „musieć”. Konstrukcja jest taka jak po polsku — „muszę się uczyć”, „musisz pisać” to po hiszpańsku: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "ja muszę się uczyć"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "ty musisz się uczyć"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "on / ona musi się uczyć"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "my musimy się uczyć"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "wy musicie się uczyć"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "oni / one muszą się uczyć"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — chcieć",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "W sylabie akcentowanej zamiast e występuje ie, podobnie jak w *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "ja chcę"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "ty chcesz"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "on / ona chce"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "my chcemy"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "wy chcecie"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "oni / one chcą"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — podobać się, smakować",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* używa się tak jak polskich czasowników „podobać się”, „smakować”: osoba, której się coś podoba, to *me, te, le, nos, os, les* (mi, ci, mu ...), a to, co się podoba, jest podmiotem."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Smakuje mi zupa."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Nie smakuje mu zupa."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Podobają nam się kwiaty."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Jeśli to, co się podoba, jest w liczbie mnogiej, mówi się *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Ważne",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Po polsku mówimy „muszę się uczyć”, „musisz pisać”, „on musi przyjść”. W takich zdaniach po hiszpańsku używa się *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Muszę się uczyć."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Musisz napisać ten list."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "On musi dziś przyjść."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litery qu wymawia się jak k: *querer* (keRER), *quiero* (KJEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litera g przed a, o oraz u brzmi jak polskie g: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literę z wymawia się w Hiszpanii jak th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litery h się nie wymawia, a oy brzmi jak polskie oj: *hoy* (oj)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po hiszpańsku. Odpowiedź zobaczysz potem na fiszce.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kto chce się pilnie uczyć?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wszyscy uczniowie chcą się pilnie uczyć.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kto musi dziś przyjść?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Muszę dziś przyjść.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Musisz napisać ten list.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kto musi się pilnie uczyć?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Uczniowie muszą się pilnie uczyć.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nie chcę jeść zupy, bo mi nie smakuje.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kto chce jeść zupę?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel chce jeść zupę.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kto musi przeczytać książkę?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Brat musi przeczytać książkę.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nie chcę śpiewać.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ojciec musi kupić stół.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

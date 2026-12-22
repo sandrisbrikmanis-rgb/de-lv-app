@@ -1,0 +1,909 @@
+{
+ "id": "lesson13",
+ "title": "Lekcja 13",
+ "subtitle": "El cuerpo — części ciała, gimnastyka, cada i liczba mnoga",
+ "intro": "Lekcja trzynasta: ciało, części ciała, gimnastyka, czasowniki zwrotne i liczba mnoga.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Czytanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "La persona tiene una cabeza, un cuello, un torso, dos brazos, dos manos, dos piernas y dos pies.",
+       "lv": "Człowiek ma głowę, szyję, tułów, dwie ręce, dwie dłonie, dwie nogi i dwie stopy."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cómo es la cabeza? La cabeza es redonda.",
+       "lv": "Jaka jest głowa? Głowa jest okrągła."
+      },
+      {
+       "id": "d.3",
+       "es": "El cuello es corto.",
+       "lv": "Szyja jest krótka."
+      },
+      {
+       "id": "d.4",
+       "es": "El torso es largo.",
+       "lv": "Tułów jest długi."
+      },
+      {
+       "id": "d.5",
+       "es": "El brazo también es largo.",
+       "lv": "Ręka też jest długa."
+      },
+      {
+       "id": "d.6",
+       "es": "La mano es pequeña.",
+       "lv": "Dłoń jest mała."
+      },
+      {
+       "id": "d.7",
+       "es": "La pierna es gruesa.",
+       "lv": "Noga jest gruba."
+      },
+      {
+       "id": "d.8",
+       "es": "El pie es fino.",
+       "lv": "Stopa jest wąska."
+      },
+      {
+       "id": "d.9",
+       "es": "El pecho está delante, pero la espalda está detrás.",
+       "lv": "Klatka piersiowa jest z przodu, ale plecy są z tyłu."
+      },
+      {
+       "id": "d.10",
+       "es": "Cada mano tiene cinco dedos.",
+       "lv": "Każda dłoń ma pięć palców."
+      },
+      {
+       "id": "d.11",
+       "es": "Las dos manos tienen diez dedos.",
+       "lv": "Obie dłonie mają dziesięć palców."
+      },
+      {
+       "id": "d.12",
+       "es": "Cada pie tiene cinco dedos.",
+       "lv": "Każda stopa ma pięć palców."
+      },
+      {
+       "id": "d.13",
+       "es": "Los dos pies tienen diez dedos.",
+       "lv": "Obie stopy mają dziesięć palców."
+      },
+      {
+       "id": "d.14",
+       "es": "Cada dedo tiene una uña.",
+       "lv": "Każdy palec ma paznokieć."
+      },
+      {
+       "id": "d.15",
+       "es": "Me corto y me limpio las uñas a menudo.",
+       "lv": "Często obcinam i czyszczę paznokcie."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Słówka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el cuerpo",
+       "lv": "ciało",
+       "ipa": "el KŁERpo"
+      },
+      {
+       "id": "v.2",
+       "es": "la persona",
+       "lv": "człowiek",
+       "ipa": "la perSOna"
+      },
+      {
+       "id": "v.3",
+       "es": "la cabeza",
+       "lv": "głowa",
+       "ipa": "la kaBEtha"
+      },
+      {
+       "id": "v.4",
+       "es": "el cuello",
+       "lv": "szyja",
+       "ipa": "el KŁEjo"
+      },
+      {
+       "id": "v.5",
+       "es": "el torso",
+       "lv": "tułów",
+       "ipa": "el TORso"
+      },
+      {
+       "id": "v.6",
+       "es": "el brazo",
+       "lv": "ręka, ramię",
+       "ipa": "el BRAtho"
+      },
+      {
+       "id": "v.7",
+       "es": "la mano, las manos",
+       "lv": "dłoń, dłonie",
+       "ipa": "la MAno, las MAnos"
+      },
+      {
+       "id": "v.8",
+       "es": "la pierna, las piernas",
+       "lv": "noga, nogi",
+       "ipa": "la PJERna, las PJERnas"
+      },
+      {
+       "id": "v.9",
+       "es": "el pie, los pies",
+       "lv": "stopa, stopy",
+       "ipa": "el pje, los pjes"
+      },
+      {
+       "id": "v.10",
+       "es": "redondo",
+       "lv": "okrągły",
+       "ipa": "rreDONdo"
+      },
+      {
+       "id": "v.11",
+       "es": "largo",
+       "lv": "długi",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.12",
+       "es": "corto",
+       "lv": "krótki",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.13",
+       "es": "grueso",
+       "lv": "gruby",
+       "ipa": "GRŁEso"
+      },
+      {
+       "id": "v.14",
+       "es": "fino",
+       "lv": "cienki, wąski",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.15",
+       "es": "el pecho",
+       "lv": "pierś, klatka piersiowa",
+       "ipa": "el PEczo"
+      },
+      {
+       "id": "v.16",
+       "es": "delante",
+       "lv": "z przodu",
+       "ipa": "deLANte"
+      },
+      {
+       "id": "v.17",
+       "es": "la espalda",
+       "lv": "plecy",
+       "ipa": "la esPALda"
+      },
+      {
+       "id": "v.18",
+       "es": "detrás",
+       "lv": "z tyłu",
+       "ipa": "deTRAS"
+      },
+      {
+       "id": "v.19",
+       "es": "¿dónde?",
+       "lv": "gdzie?",
+       "ipa": "DONde"
+      },
+      {
+       "id": "v.20",
+       "es": "cada",
+       "lv": "każdy, każda",
+       "ipa": "KAda"
+      },
+      {
+       "id": "v.21",
+       "es": "el dedo",
+       "lv": "palec",
+       "ipa": "el DEdo"
+      },
+      {
+       "id": "v.22",
+       "es": "el dedo del pie",
+       "lv": "palec u nogi",
+       "ipa": "el DEdo del pje"
+      },
+      {
+       "id": "v.23",
+       "es": "los dos, ambos",
+       "lv": "oba, obie",
+       "ipa": "los dos, AMbos"
+      },
+      {
+       "id": "v.24",
+       "es": "la uña, las uñas",
+       "lv": "paznokieć, paznokcie",
+       "ipa": "la Unia, las Unias"
+      },
+      {
+       "id": "v.25",
+       "es": "cortar",
+       "lv": "ciąć, obcinać",
+       "ipa": "korTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "limpiar",
+       "lv": "czyścić",
+       "ipa": "limPJAR"
+      },
+      {
+       "id": "v.27",
+       "es": "hacer gimnasia",
+       "lv": "gimnastykować się, ćwiczyć",
+       "ipa": "aTHER chimNAsja"
+      },
+      {
+       "id": "v.28",
+       "es": "levantar",
+       "lv": "podnosić",
+       "ipa": "lebanTAR"
+      },
+      {
+       "id": "v.29",
+       "es": "dar",
+       "lv": "dawać",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.30",
+       "es": "el paso",
+       "lv": "krok",
+       "ipa": "el PAso"
+      },
+      {
+       "id": "v.31",
+       "es": "quedarse",
+       "lv": "zostawać, pozostawać",
+       "ipa": "keDARse"
+      },
+      {
+       "id": "v.32",
+       "es": "darse la vuelta",
+       "lv": "odwracać się",
+       "ipa": "DARse la BŁELta"
+      },
+      {
+       "id": "v.33",
+       "es": "estirar",
+       "lv": "wyciągać",
+       "ipa": "estiRAR"
+      },
+      {
+       "id": "v.34",
+       "es": "bajar",
+       "lv": "opuszczać",
+       "ipa": "baCHAR"
+      },
+      {
+       "id": "v.35",
+       "es": "girar",
+       "lv": "obracać, kręcić",
+       "ipa": "chiRAR"
+      },
+      {
+       "id": "v.36",
+       "es": "a la izquierda",
+       "lv": "w lewo",
+       "ipa": "a la ithKJERda"
+      },
+      {
+       "id": "v.37",
+       "es": "a la derecha",
+       "lv": "w prawo",
+       "ipa": "a la deREcza"
+      },
+      {
+       "id": "v.38",
+       "es": "mantener",
+       "lv": "trzymać",
+       "ipa": "manteNER"
+      },
+      {
+       "id": "v.39",
+       "es": "recto",
+       "lv": "prosty",
+       "ipa": "RREKto"
+      },
+      {
+       "id": "v.40",
+       "es": "respirar",
+       "lv": "oddychać",
+       "ipa": "rrespiRAR"
+      },
+      {
+       "id": "v.41",
+       "es": "hondo",
+       "lv": "głęboko",
+       "ipa": "ONdo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Literę z wymawia się w Hiszpanii jak th: *cabeza* (kaBEtha), *brazo* (BRAtho), *izquierda* (ithKJERda)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literę g przed e oraz i wymawia się jak ch: *gimnasia* (chimNAsja), *girar* (chiRAR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Dyftongi ue oraz ie wymawia się w jednej sylabie: *cuello* (KŁEjo), *pierna* (PJERna), *vuelta* (BŁELta)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litery h się nie wymawia: *hondo* (ONdo), *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "e → ie oraz o → ue w czasie teraźniejszym",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Podobnie jak w *tener*, *poder* i *contar*, w niektórych czasownikach zmienia się w sylabie akcentowanej samogłoska rdzenia."
+      },
+      {
+       "id": "g1.2",
+       "es": "mantener — mantengo, mantienes, mantiene",
+       "lv": "trzymać — ja trzymam, ty trzymasz, on trzyma"
+      },
+      {
+       "id": "g1.3",
+       "es": "cerrar — cierro, cierras, cierra",
+       "lv": "zamykać — ja zamykam, ty zamykasz, on zamyka"
+      },
+      {
+       "id": "g1.4",
+       "es": "contar — cuento, cuentas, cuenta",
+       "lv": "liczyć — ja liczę, ty liczysz, on liczy"
+      }
+     ]
+    },
+    {
+     "title": "Czasownik zwrotny: *darse la vuelta* — odwracać się",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo me doy la vuelta",
+       "lv": "ja odwracam się"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú te das la vuelta",
+       "lv": "ty odwracasz się"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella se da la vuelta",
+       "lv": "on / ona odwraca się"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros nos damos la vuelta",
+       "lv": "my odwracamy się"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros os dais la vuelta",
+       "lv": "wy odwracacie się"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas se dan la vuelta",
+       "lv": "oni / one odwracają się"
+      }
+     ],
+     "id": "g-vuelta"
+    },
+    {
+     "title": "Tryb rozkazujący: *darse la vuelta*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡date la vuelta!",
+       "lv": "odwróć się!"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡daos la vuelta!",
+       "lv": "odwróćcie się! (do przyjaciół)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡dese la vuelta!",
+       "lv": "Pani García, proszę się odwrócić!"
+      }
+     ],
+     "id": "g-pav1"
+    },
+    {
+     "title": "*respirar* — oddychać",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "yo respiro",
+       "lv": "ja oddycham"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú respiras",
+       "lv": "ty oddychasz"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella respira",
+       "lv": "on / ona oddycha"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros respiramos",
+       "lv": "my oddychamy"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros respiráis",
+       "lv": "wy oddychacie"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas respiran",
+       "lv": "oni / one oddychają"
+      }
+     ],
+     "id": "g-resp"
+    },
+    {
+     "title": "Tryb rozkazujący: *respirar*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "Pablo, ¡respira hondo!",
+       "lv": "Pablo, oddychaj głęboko!"
+      },
+      {
+       "id": "g5.2",
+       "es": "Pablo y Pedro, ¡respirad hondo!",
+       "lv": "Pablo i Pedro, oddychajcie głęboko!"
+      },
+      {
+       "id": "g5.3",
+       "es": "Señora García, ¡respire hondo!",
+       "lv": "Pani García, proszę głęboko oddychać!"
+      }
+     ],
+     "id": "g-pav2"
+    },
+    {
+     "title": "Części ciała",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Z nazwami części ciała używa się po hiszpańsku zwykle rodzajnika, a nie *mi*, *tu*: *Me corto las uñas.* — Obcinam (sobie) paznokcie. *Levanto la mano.* — Podnoszę rękę."
+      }
+     ]
+    },
+    {
+     "title": "*cada* — każdy",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*cada* nie zmienia się ani w rodzaju, ani w liczbie."
+      },
+      {
+       "id": "g7.2",
+       "es": "cada dedo, cada mano, cada pie",
+       "lv": "każdy palec, każda dłoń, każda stopa"
+      },
+      {
+       "id": "g7.3",
+       "lv": "„Wszyscy, wszystkie” to *todos los*, *todas las*: *todos los dedos* — wszystkie palce."
+      }
+     ]
+    },
+    {
+     "title": "Liczba mnoga na -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "el brazo — los brazos",
+       "lv": "ręka — ręce"
+      },
+      {
+       "id": "g8.2",
+       "es": "la mano — las manos",
+       "lv": "dłoń — dłonie"
+      },
+      {
+       "id": "g8.3",
+       "es": "el pie — los pies",
+       "lv": "stopa — stopy"
+      },
+      {
+       "id": "g8.4",
+       "es": "la pierna — las piernas",
+       "lv": "noga — nogi"
+      }
+     ]
+    },
+    {
+     "title": "Liczba mnoga na -es",
+     "items": [
+      {
+       "id": "g9.1",
+       "es": "el árbol — los árboles",
+       "lv": "drzewo — drzewa"
+      },
+      {
+       "id": "g9.2",
+       "es": "la mujer — las mujeres",
+       "lv": "kobieta — kobiety"
+      },
+      {
+       "id": "g9.3",
+       "es": "la flor — las flores",
+       "lv": "kwiat — kwiaty"
+      },
+      {
+       "id": "g9.4",
+       "es": "la pared — las paredes",
+       "lv": "ściana — ściany"
+      }
+     ]
+    },
+    {
+     "title": "Rodzaj żeński na -a",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Wyrazy rodzaju żeńskiego na -a przyjmują w liczbie mnogiej -s."
+      },
+      {
+       "id": "g10.2",
+       "es": "el profesor — la profesora — las profesoras",
+       "lv": "nauczyciel — nauczycielka — nauczycielki"
+      },
+      {
+       "id": "g10.3",
+       "es": "el alumno — la alumna — las alumnas",
+       "lv": "uczeń — uczennica — uczennice"
+      },
+      {
+       "id": "g10.4",
+       "es": "el obrero — la obrera — las obreras",
+       "lv": "robotnik — robotnica — robotnice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ćwiczenie",
+   "intro": "Przekształć zdanie: ja → on → my.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Levanto las piernas. → Levanta las piernas. → Levantamos las piernas.",
+       "lv": "ja → on → my"
+      },
+      {
+       "id": "u.2",
+       "es": "Levanto los brazos. → Levanta los brazos. → Levantamos los brazos.",
+       "lv": "ja → on → my"
+      },
+      {
+       "id": "u.3",
+       "es": "Doy dos pasos. → Da dos pasos. → Damos dos pasos.",
+       "lv": "ja → on → my"
+      },
+      {
+       "id": "u.4",
+       "es": "Me quedo de pie. → Se queda de pie. → Nos quedamos de pie.",
+       "lv": "ja → on → my"
+      },
+      {
+       "id": "u.5",
+       "es": "Me doy la vuelta. → Se da la vuelta. → Nos damos la vuelta.",
+       "lv": "ja → on → my"
+      },
+      {
+       "id": "u.6",
+       "es": "Estiro un brazo. → Estira un brazo. → Estiramos un brazo.",
+       "lv": "ja → on → my"
+      },
+      {
+       "id": "u.7",
+       "es": "Estiro los dos brazos. → Estira los dos brazos. → Estiramos los dos brazos.",
+       "lv": "ja → on → my"
+      },
+      {
+       "id": "u.8",
+       "es": "Bajo los dos brazos. → Baja los dos brazos. → Bajamos los dos brazos.",
+       "lv": "ja → on → my"
+      },
+      {
+       "id": "u.9",
+       "es": "Giro la cabeza a la izquierda. → Gira la cabeza a la izquierda. → Giramos la cabeza a la izquierda.",
+       "lv": "ja → on → my"
+      },
+      {
+       "id": "u.10",
+       "es": "Giro la cabeza a la derecha. → Gira la cabeza a la derecha. → Giramos la cabeza a la derecha.",
+       "lv": "ja → on → my"
+      },
+      {
+       "id": "u.11",
+       "es": "Mantengo la cabeza recta. → Mantiene la cabeza recta. → Mantenemos la cabeza recta.",
+       "lv": "ja → on → my"
+      },
+      {
+       "id": "u.12",
+       "es": "Respiro hondo. → Respira hondo. → Respiramos hondo.",
+       "lv": "ja → on → my"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po hiszpańsku. Odpowiedź zobaczysz potem na fiszce.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ile rąk ma człowiek?",
+       "es": "¿Cuántos brazos tiene una persona?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ile masz nóg?",
+       "es": "¿Cuántas piernas tienes?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jaka jest głowa?",
+       "es": "¿Cómo es la cabeza?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jaki jest tułów?",
+       "es": "¿Cómo es el torso?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Jaka jest ręka?",
+       "es": "¿Cómo es el brazo?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jaka jest noga?",
+       "es": "¿Cómo es la pierna?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ręka jest mała, ale noga jest duża.",
+       "es": "El brazo es pequeño, pero la pierna es grande."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Gdzie jest klatka piersiowa?",
+       "es": "¿Dónde está el pecho?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Gdzie są plecy?",
+       "es": "¿Dónde está la espalda?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Klatka piersiowa jest z przodu, plecy są z tyłu.",
+       "es": "El pecho está delante, la espalda está detrás."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ile palców ma dłoń?",
+       "es": "¿Cuántos dedos tiene la mano?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dłoń ma pięć palców.",
+       "es": "La mano tiene cinco dedos."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ile palców mają dwie dłonie?",
+       "es": "¿Cuántos dedos tienen las dos manos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Dwie dłonie mają dziesięć palców.",
+       "es": "Las dos manos tienen diez dedos."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Co ma palec?",
+       "es": "¿Qué tiene el dedo?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Palec ma paznokieć.",
+       "es": "El dedo tiene una uña."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Co robisz?",
+       "es": "¿Qué haces?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Obcinam i czyszczę paznokcie.",
+       "es": "Me corto y me limpio las uñas."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Co robi Pablo?",
+       "es": "¿Qué hace Pablo?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "On się gimnastykuje.",
+       "es": "Hace gimnasia."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Jak oni się gimnastykują?",
+       "es": "¿Cómo hacen gimnasia?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Oni podnoszą nogi i ręce.",
+       "es": "Levantan las piernas y los brazos."
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Oni wyciągają obie ręce.",
+       "es": "Estiran los dos brazos.",
+       "also": [
+        "Estiran ambos brazos."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Oni opuszczają obie ręce.",
+       "es": "Bajan los dos brazos.",
+       "also": [
+        "Bajan ambos brazos."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Oni obracają głowę w prawo.",
+       "es": "Giran la cabeza a la derecha."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kto oddycha głęboko?",
+       "es": "¿Quién respira hondo?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Javier i Ana oddychają głęboko.",
+       "es": "Javier y Ana respiran hondo."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Czy Roberto też się gimnastykuje?",
+       "es": "¿Roberto también hace gimnasia?",
+       "also": [
+        "¿Hace gimnasia también Roberto?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nie, Roberto i Juan się nie gimnastykują.",
+       "es": "No, Roberto y Juan no hacen gimnasia."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Roberto, gimnastykuj się!",
+       "es": "Roberto, ¡haz gimnasia!"
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Roberto i Juan, gimnastykujcie się!",
+       "es": "Roberto y Juan, ¡haced gimnasia!"
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Pani García, proszę się gimnastykować!",
+       "es": "Señora García, ¡haga gimnasia!"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Proszę zrobić dwa kroki, a potem się zatrzymać!",
+       "es": "¡Dé dos pasos y después quédese de pie!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

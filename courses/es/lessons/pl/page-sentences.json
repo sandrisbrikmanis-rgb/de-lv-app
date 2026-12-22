@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Budowa zdania",
+ "subtitle": "¿ ? ¡ !, pytanie, no",
+ "intro": "Na hiszpańskie pytanie wskazują znaki zapytania i intonacja. Czasownik często stoi na początku, ale szyk wyrazów może też pozostać taki jak w zdaniu twierdzącym.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Znaki ¿ ? oraz ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "Po hiszpańsku znak zapytania i wykrzyknik pisze się także na początku zdania — odwrócone: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Czy przychodzisz?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Śpiewaj!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Pytanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "W pytaniu szyk wyrazów może pozostać taki sam albo czasownik przechodzi na początek. Odpowiednik wyrazu „czy” nie jest po hiszpańsku potrzebny."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Przychodzisz."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Czy przychodzisz?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Czy przychodzisz?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "On śpiewa."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Czy on śpiewa?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Czy stoisz? Tak, stoję."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Czy wy idziecie? Tak, idziemy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Zaimek często się pomija",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Końcówka czasownika już pokazuje, kto wykonuje czynność, dlatego *yo*, *tú*, *él* … często się pomija. Używa się ich, gdy trzeba coś podkreślić lub powiedzieć jaśniej."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Śpiewam."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Czy przychodzisz?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "On śpiewa, ale ona pracuje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Pytania z wyrazem pytającym",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Jeśli pytanie zaczyna się od wyrazu pytającego (*¿qué?*, *¿quién?* …), czasownik stoi zaraz po nim. Wyraz pytający ma zawsze znak akcentu."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Co robisz?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Co on robi?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Co ona robi?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Co oni robią?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Kto śpiewa?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Przeczenie z *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* stoi przed czasownikiem, tak jak polskie „nie” (niemieckie *nicht* stoi po nim)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Nie bawię się."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo nie pyta."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "On nie przychodzi."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Oni / one nie śpiewają."
+      },
+      {
+       "id": "n.5",
+       "lv": "Odpowiedź „nie” i przeczenie przy czasowniku to po hiszpańsku, tak jak po polsku, ten sam wyraz — *no*, dlatego często występują dwa *no*: *¿Juegas? No, no juego.* — Czy się bawisz? Nie, nie bawię się."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Zdania z lekcji 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Czy się bawisz? Nie, nie bawię się, pracuję."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo nie pyta, on pracuje."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Czy pracujesz? Nie, nie pracuję, śpiewam."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Co robi Pablo? Bawi się."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Co robi María? Śpiewa."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo się bawi, ale María śpiewa."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Czy śpiewacie? Nie, nie śpiewamy, pracujemy."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Co robią Pablo i María? Pytają. Nie odpowiadają."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Kto pracuje? My pracujemy. Rachujemy i rysujemy."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Przychodzą, pytają, odpowiadają, pracują, bawią się, śpiewają i idą."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

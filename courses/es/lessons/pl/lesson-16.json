@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Lekcja 16",
+ "subtitle": "komu? — a, le / les, dar, acercarse",
+ "intro": "Lekcja szesnasta: komu? (a, al, le, les), dar, acercarse i ćwiczenia.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Czytanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Komu ojciec daje w prezencie książkę?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Ojciec daje synowi w prezencie książkę."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Ojciec daje synom w prezencie książki."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Do kogo zbliża się matka?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Matka zbliża się do córki."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Matka zbliża się do córek."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Komu farmerka daje chleb i mleko?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Farmerka daje dziecku chleb i mleko."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Farmerka daje dzieciom chleb i mleko."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Komu są posłuszne dzieci?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Są posłuszne rodzicom."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Komu jest posłuszny pies?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Pies jest posłuszny farmerowi."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Do kogo należą pola, łąki i lasy?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Pola, łąki i lasy należą do rolników i rolniczek."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Za kim idzie pies?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Pies idzie za myśliwym."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Pies jest wierny myśliwemu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Słówka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "komu?",
+       "ipa": "a KJEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "podarować",
+       "ipa": "regaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "synowi",
+       "ipa": "al Icho"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "synom",
+       "ipa": "a los Ichos"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "zbliżać się",
+       "ipa": "atherKARse"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "ja zbliżam się",
+       "ipa": "jo me aTHERko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "ty zbliżasz się",
+       "ipa": "tu te aTHERkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "dawać",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "ja daję",
+       "ipa": "jo doj"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "ty dajesz",
+       "ipa": "tu das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "on daje",
+       "ipa": "el da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "farmerka",
+       "ipa": "la granCHEra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "chleb",
+       "ipa": "el pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "mleko",
+       "ipa": "la LEcze"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "być posłusznym, słuchać",
+       "ipa": "obedeTHER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "farmer",
+       "ipa": "el granCHEro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "należeć",
+       "ipa": "perteneTHER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "pole",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "pola",
+       "ipa": "los KAMpos"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "łąka",
+       "ipa": "el PRAdo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "łąki",
+       "ipa": "los PRAdos"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "las",
+       "ipa": "el BOSke"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "lasy",
+       "ipa": "los BOSkes"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "rolnik",
+       "ipa": "el kampeSIno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "rolniczka",
+       "ipa": "la kampeSIna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "iść za kimś, podążać",
+       "ipa": "seGIR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "myśliwy",
+       "ipa": "el kathaDOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "wierny",
+       "ipa": "fjel"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "jemu (mu), jej",
+       "ipa": "le"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "im",
+       "ipa": "les"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "rodzice (też: ojcowie)",
+       "ipa": "los PAdres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "Komu? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "W języku hiszpańskim rzeczownik się nie zmienia. Polskie „komu?” (celownik) wyraża się za pomocą przyimka *a*: *¿a quién?* — komu?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Komu farmerka daje chleb?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Farmerka daje dziecku chleb."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Liczba pojedyncza",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* łączy się w jeden wyraz *al*. *a la* pozostaje dwoma wyrazami."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "syn → synowi"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "córka → córce"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "dziecko → dziecku"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "syn → jakiemuś synowi"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "matka → jakiejś matce"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Liczba mnoga",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "W liczbie mnogiej *a* nie łączy się z rodzajnikiem."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "synowie → synom"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "córki → córkom"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "dzieci → dzieciom"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* i *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jeśli komuś coś się daje, darowuje lub mówi, po hiszpańsku przed czasownikiem zwykle dodaje się jeszcze *le* (jemu, jej) lub *les* (im) — nawet jeśli ta osoba jest wymieniona na końcu zdania."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Ojciec daje synowi w prezencie książkę."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Ojciec daje synom w prezencie książki."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Kogo? i komu? — o ludziach",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Gdy mowa o ludziach, po hiszpańsku zarówno „kogo?”, jak i „komu?” wyraża się za pomocą *a* (lekcje 5 i 8). Dlatego *llamar al hijo* — wołać syna, a *acercarse al hijo* — zbliżać się do syna."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Ojciec woła syna."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Ojciec zbliża się do syna."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — dawać",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*dar* w formie „ja” to *doy*, pozostałe formy są regularne."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "ja daję"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "ty dajesz"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "on / ona daje"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "my dajemy"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "wy dajecie"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "oni / one dają"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — zbliżać się",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Czasownik zwrotny (jak *sentarse*, lekcja 5); po nim następuje *a*: *acercarse a* — zbliżać się do kogoś."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "ja zbliżam się"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "ty zbliżasz się"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "on / ona zbliża się"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "my zbliżamy się"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "wy zbliżacie się"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "oni / one zbliżają się"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Formy do zapamiętania",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "iść za kimś (e → i, jak w *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "być posłusznym, słuchać"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "należeć"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Bez rodzajnika",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Wyrazy często używane bez rodzajnika: *pan* (chleb), *leche* (mleko)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Farmerka daje chleb i mleko."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litery gu przed e oraz i wymawia się jak g, a u się nie wymawia: *seguir* (seGIR), *sigue* (SIge)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Literę c przed e oraz i, a także literę z wymawia się w Hiszpanii jak th: *obedecer* (obedeTHER), *cazador* (kathaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literę j wymawia się jak ch: *granjero* (granCHEro), *hijo* (Icho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Litery h się nie wymawia: *hijo* (Icho)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie brzmi jak je: *fiel* (fjel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ćwiczenie",
+   "intro": "Gdy mowa o ludziach, po hiszpańsku zarówno „kogo?”, jak i „komu?” wyraża się za pomocą *a*: *al* (a + el) lub *a la*.",
+   "groups": [
+    {
+     "title": "Wstaw *al* lub *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Przekształć na liczbę mnogą",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "liczba pojedyncza → liczba mnoga"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "liczba pojedyncza → liczba mnoga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po hiszpańsku. Odpowiedź zobaczysz potem na fiszce.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kogo woła ojciec?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Woła syna i córkę.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Do kogo należy ten las?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ten las należy do rolnika.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Komu jest posłuszny pies?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pies jest posłuszny farmerom i farmerkom.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ile psów ma myśliwy?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Myśliwy ma pięć psów.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jaki jest pies?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pies jest wierny.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jakie są psy?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Psy są wierne.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kto zbliża się do uczniów i uczennic?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Nauczyciel zbliża się do uczniów i uczennic.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

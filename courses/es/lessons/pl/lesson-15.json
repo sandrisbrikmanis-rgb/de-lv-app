@@ -1,0 +1,750 @@
+{
+ "id": "lesson15",
+ "title": "Lekcja 15",
+ "subtitle": "deber, poder, comer, owoce",
+ "intro": "Lekcja piętnasta: deber (powinność, obowiązek), poder (móc, mieć pozwolenie), comer (jeść) i nazwy owoców.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Czytanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo no debo coger el cuchillo porque no puedo pelar la manzana.",
+       "lv": "Ja nie powinienem brać noża, bo nie wolno mi obierać jabłka."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú no debes coger el cuchillo porque no puedes pelar la manzana.",
+       "lv": "Ty nie powinieneś brać noża, bo nie wolno ci obierać jabłka."
+      },
+      {
+       "id": "d.3",
+       "es": "Él no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "On nie powinien brać noża, bo nie wolno mu obierać jabłka."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Ona nie powinna brać noża, bo nie wolno jej obierać jabłka."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño no debe coger el cuchillo porque no puede pelar la manzana.",
+       "lv": "Dziecko nie powinno brać noża, bo nie wolno mu obierać jabłka."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros no debemos coger el cuchillo porque no podemos pelar la manzana.",
+       "lv": "My nie powinniśmy brać noża, bo nie wolno nam obierać jabłka."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros no debéis coger el cuchillo porque no podéis pelar la manzana.",
+       "lv": "Wy nie powinniście brać noża, bo nie wolno wam obierać jabłka."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos no deben coger el cuchillo porque no pueden pelar la manzana.",
+       "lv": "Oni nie powinni brać noża, bo nie wolno im obierać jabłka."
+      },
+      {
+       "id": "d.9",
+       "es": "Federico, ¿ves las manzanas allí?",
+       "lv": "Federico, czy widzisz tam jabłka?"
+      },
+      {
+       "id": "d.10",
+       "es": "¿Puedo coger un cuchillo?",
+       "lv": "Czy mogę wziąć nóż?"
+      },
+      {
+       "id": "d.11",
+       "es": "Sí, ¡coge un cuchillo!",
+       "lv": "Tak, weź nóż!"
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué hace el niño?",
+       "lv": "Co robi chłopiec?"
+      },
+      {
+       "id": "d.13",
+       "es": "Coge un cuchillo.",
+       "lv": "Bierze nóż."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Puede Luis pelar una manzana?",
+       "lv": "Czy Luisowi wolno obrać jabłko?"
+      },
+      {
+       "id": "d.15",
+       "es": "Sí, puede pelar una manzana.",
+       "lv": "Tak, wolno mu obrać jabłko."
+      },
+      {
+       "id": "d.16",
+       "es": "¿Pueden Carmen y Roberto también pelar una manzana y partirla por la mitad?",
+       "lv": "Czy Carmen i Robertowi też wolno obrać jabłko i przeciąć je na pół?"
+      },
+      {
+       "id": "d.17",
+       "es": "Sí, pueden pelar la manzana y partirla por la mitad.",
+       "lv": "Tak, wolno im obrać jabłko i przeciąć je na pół."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Qué les gusta comer a los niños?",
+       "lv": "Co dzieci lubią jeść?"
+      },
+      {
+       "id": "d.19",
+       "es": "A los niños les gusta comer manzanas, peras, ciruelas y cerezas.",
+       "lv": "Dzieci lubią jeść jabłka, gruszki, śliwki i wiśnie."
+      },
+      {
+       "id": "d.20",
+       "es": "¡Come la manzana!",
+       "lv": "Jedz jabłko!"
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué hace Lucía?",
+       "lv": "Co robi Lucía?"
+      },
+      {
+       "id": "d.22",
+       "es": "Come la manzana.",
+       "lv": "Je jabłko."
+      },
+      {
+       "id": "d.23",
+       "es": "Señora García, ¡coma usted también una manzana!",
+       "lv": "Pani García, proszę też zjeść jabłko!"
+      },
+      {
+       "id": "d.24",
+       "es": "Mamá, ¿podemos comer estas peras?",
+       "lv": "Mamo, czy możemy zjeść te gruszki?"
+      },
+      {
+       "id": "d.25",
+       "es": "No, niños, no debéis comer estas peras; no están maduras, están verdes.",
+       "lv": "Nie, dzieci, nie powinniście jeść tych gruszek; nie są dojrzałe, są niedojrzałe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Słówka",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "deber",
+       "lv": "mieć obowiązek (powinien)",
+       "ipa": "deBER"
+      },
+      {
+       "id": "v.2",
+       "es": "yo debo",
+       "lv": "ja muszę"
+      },
+      {
+       "id": "v.3",
+       "es": "tú debes",
+       "lv": "ty musisz"
+      },
+      {
+       "id": "v.4",
+       "es": "él debe",
+       "lv": "on musi"
+      },
+      {
+       "id": "v.5",
+       "es": "ella debe",
+       "lv": "ona musi"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros debemos",
+       "lv": "my musimy"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros debéis",
+       "lv": "wy musicie"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos deben",
+       "lv": "oni powinni / one powinny"
+      },
+      {
+       "id": "v.9",
+       "es": "poder",
+       "lv": "móc, mieć pozwolenie (też: być w stanie)",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.10",
+       "es": "yo puedo",
+       "lv": "wolno mi"
+      },
+      {
+       "id": "v.11",
+       "es": "tú puedes",
+       "lv": "wolno ci"
+      },
+      {
+       "id": "v.12",
+       "es": "él puede",
+       "lv": "wolno mu"
+      },
+      {
+       "id": "v.13",
+       "es": "ella puede",
+       "lv": "wolno jej"
+      },
+      {
+       "id": "v.14",
+       "es": "nosotros podemos",
+       "lv": "wolno nam"
+      },
+      {
+       "id": "v.15",
+       "es": "vosotros podéis",
+       "lv": "wolno wam"
+      },
+      {
+       "id": "v.16",
+       "es": "ellos pueden",
+       "lv": "wolno im"
+      },
+      {
+       "id": "v.17",
+       "es": "no",
+       "lv": "nie",
+       "ipa": "no"
+      },
+      {
+       "id": "v.18",
+       "es": "el cuchillo",
+       "lv": "nóż",
+       "ipa": "el kuCZIjo"
+      },
+      {
+       "id": "v.19",
+       "es": "la manzana",
+       "lv": "jabłko",
+       "ipa": "la manTHAna"
+      },
+      {
+       "id": "v.20",
+       "es": "las manzanas",
+       "lv": "jabłka",
+       "ipa": "las manTHAnas"
+      },
+      {
+       "id": "v.21",
+       "es": "pelar",
+       "lv": "obierać",
+       "ipa": "peLAR"
+      },
+      {
+       "id": "v.22",
+       "es": "partir por la mitad",
+       "lv": "przecinać na pół",
+       "ipa": "parTIR por la miTAD"
+      },
+      {
+       "id": "v.23",
+       "es": "la pera",
+       "lv": "gruszka",
+       "ipa": "la PEra"
+      },
+      {
+       "id": "v.24",
+       "es": "las peras",
+       "lv": "gruszki",
+       "ipa": "las PEras"
+      },
+      {
+       "id": "v.25",
+       "es": "la ciruela",
+       "lv": "śliwka",
+       "ipa": "la thiRŁEla"
+      },
+      {
+       "id": "v.26",
+       "es": "las ciruelas",
+       "lv": "śliwki",
+       "ipa": "las thiRŁElas"
+      },
+      {
+       "id": "v.27",
+       "es": "la cereza",
+       "lv": "wiśnia",
+       "ipa": "la theREtha"
+      },
+      {
+       "id": "v.28",
+       "es": "las cerezas",
+       "lv": "wiśnie",
+       "ipa": "las theREthas"
+      },
+      {
+       "id": "v.29",
+       "es": "me gusta comer",
+       "lv": "lubię jeść",
+       "ipa": "me GUSta koMER"
+      },
+      {
+       "id": "v.30",
+       "es": "maduro, madura",
+       "lv": "dojrzały, dojrzała",
+       "ipa": "maDUro, maDUra"
+      },
+      {
+       "id": "v.31",
+       "es": "verde",
+       "lv": "niedojrzały (też: zielony)",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.32",
+       "es": "coger",
+       "lv": "brać",
+       "ipa": "koCHER"
+      },
+      {
+       "id": "v.33",
+       "es": "yo cojo",
+       "lv": "ja biorę",
+       "ipa": "jo KOcho"
+      },
+      {
+       "id": "v.34",
+       "es": "tú coges",
+       "lv": "ty bierzesz",
+       "ipa": "tu KOches"
+      },
+      {
+       "id": "v.35",
+       "es": "él coge",
+       "lv": "on bierze",
+       "ipa": "el KOche"
+      },
+      {
+       "id": "v.36",
+       "es": "comer",
+       "lv": "jeść",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.37",
+       "es": "yo como",
+       "lv": "ja jem"
+      },
+      {
+       "id": "v.38",
+       "es": "tú comes",
+       "lv": "ty jesz"
+      },
+      {
+       "id": "v.39",
+       "es": "él come",
+       "lv": "on je"
+      },
+      {
+       "id": "v.40",
+       "es": "nosotros comemos",
+       "lv": "my jemy"
+      },
+      {
+       "id": "v.41",
+       "es": "vosotros coméis",
+       "lv": "wy jecie"
+      },
+      {
+       "id": "v.42",
+       "es": "ellos comen",
+       "lv": "oni / one jedzą"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatyka",
+   "groups": [
+    {
+     "title": "*deber* — powinien (obowiązek)",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*deber* + bezokolicznik wyraża powinność lub obowiązek: trzeba tak zrobić, bo tak wypada albo ktoś inny tego wymaga."
+      }
+     ],
+     "id": "g-deber"
+    },
+    {
+     "title": "Porównanie",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "tener que",
+       "lv": "musieć z konieczności"
+      },
+      {
+       "id": "g2.2",
+       "es": "deber",
+       "lv": "mieć obowiązek, powinien"
+      },
+      {
+       "id": "g2.3",
+       "es": "Tengo que estudiar.",
+       "lv": "Muszę się uczyć, bo to konieczne."
+      },
+      {
+       "id": "g2.4",
+       "es": "Debo estudiar.",
+       "lv": "Powinienem się uczyć, bo to mój obowiązek."
+      }
+     ],
+     "id": "g-salid"
+    },
+    {
+     "title": "Formy czasownika *deber*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*deber* to zwykły czasownik na -er, tak jak *comer*."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo debo",
+       "lv": "ja powinienem / powinnam"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú debes",
+       "lv": "ty powinieneś / powinnaś"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella debe",
+       "lv": "on powinien / ona powinna"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros debemos",
+       "lv": "my powinniśmy"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros debéis",
+       "lv": "wy powinniście"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas deben",
+       "lv": "oni powinni / one powinny"
+      }
+     ],
+     "id": "g-deberf"
+    },
+    {
+     "title": "*poder* — móc, mieć pozwolenie",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "*poder* znasz już z lekcji 10 w znaczeniu „być w stanie”. Tak jak polskie „móc”, ten sam wyraz oznacza też pozwolenie: *¿Puedo comer?* — Czy mogę jeść? W sylabie akcentowanej zamiast o występuje ue, ale w formach *nosotros* i *vosotros* zostaje o."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo puedo",
+       "lv": "wolno mi"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú puedes",
+       "lv": "wolno ci"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella puede",
+       "lv": "wolno mu / jej"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros podemos",
+       "lv": "wolno nam"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros podéis",
+       "lv": "wolno wam"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas pueden",
+       "lv": "wolno im"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "*comer* — jeść",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*comer* odmienia się tak."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo como",
+       "lv": "ja jem"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú comes",
+       "lv": "ty jesz"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella come",
+       "lv": "on / ona je"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros comemos",
+       "lv": "my jemy"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros coméis",
+       "lv": "wy jecie"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas comen",
+       "lv": "oni / one jedzą"
+      }
+     ],
+     "id": "g-comer"
+    },
+    {
+     "title": "Lubię coś robić",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Polskie „lubię” + bezokolicznik to po hiszpańsku *me gusta* + bezokolicznik (jak w lekcji 14)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Me gusta comer cerezas.",
+       "lv": "Lubię jeść wiśnie."
+      },
+      {
+       "id": "g6.3",
+       "es": "A los niños les gusta comer peras.",
+       "lv": "Dzieci lubią jeść gruszki."
+      }
+     ],
+     "id": "g-gusta"
+    },
+    {
+     "title": "*partir por la mitad*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "„Przeciąć na pół” to po hiszpańsku *partir por la mitad*. Jeśli nie powtarza się słowa jabłko, do bezokolicznika dodaje się *la* (je): *partirla* — przeciąć je."
+      },
+      {
+       "id": "g7.2",
+       "es": "Parto la manzana por la mitad.",
+       "lv": "Przecinam jabłko na pół."
+      },
+      {
+       "id": "g7.3",
+       "es": "Puedo partirla por la mitad.",
+       "lv": "Wolno mi je przeciąć na pół."
+      }
+     ],
+     "id": "g-partir"
+    },
+    {
+     "title": "Dojrzały — *estar maduro*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "To, czy owoc jest dojrzały, czy niedojrzały, jest stanem, który się zmienia, dlatego używa się *estar* (jak w lekcji 10)."
+      },
+      {
+       "id": "g8.2",
+       "es": "La pera está madura.",
+       "lv": "Gruszka jest dojrzała."
+      },
+      {
+       "id": "g8.3",
+       "es": "Las peras están verdes.",
+       "lv": "Gruszki są niedojrzałe."
+      }
+     ],
+     "id": "g-maduro"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wymowa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Litery ch brzmią jak polskie cz: *cuchillo* (kuCZIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Litery ll wymawia się jak j: *cuchillo* (kuCZIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Literę c przed e oraz i, a także literę z wymawia się w Hiszpanii jak th: *cereza* (theREtha), *ciruela* (thiRŁEla), *manzana* (manTHAna)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Literę v wymawia się jak b: *verde* (BERde)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Litera g przed e oraz i brzmi jak ch: *coges* (KOches)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Przetłumacz",
+   "intro": "Powiedz po hiszpańsku. Odpowiedź zobaczysz potem na fiszce.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kto jest zdrowy, komu wolno pracować?",
+       "es": "¿Quién está sano, quién puede trabajar?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pedro jest zdrowy, wolno mu pracować.",
+       "es": "Pedro está sano, puede trabajar."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Czy dziadkowi wolno pracować?",
+       "es": "¿Puede trabajar el abuelo?",
+       "also": [
+        "¿El abuelo puede trabajar?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nie, dziadkowi nie wolno pracować, bo jest chory.",
+       "es": "No, el abuelo no puede trabajar porque está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamo, czy mogę zjeść te śliwki?",
+       "es": "Mamá, ¿puedo comer las ciruelas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nie, tych śliwek nie powinieneś jeść, są niedojrzałe.",
+       "es": "No, no debes comer las ciruelas, están verdes."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Czy jesz jabłko, czy gruszkę?",
+       "es": "¿Comes una manzana o una pera?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jem gruszkę.",
+       "es": "Como una pera."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jak smakuje gruszka?",
+       "es": "¿Qué tal está la pera?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Gruszka smakuje bardzo dobrze.",
+       "es": "La pera está muy buena."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kto musi się uczyć?",
+       "es": "¿Quién tiene que estudiar?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Uczeń musi się uczyć.",
+       "es": "El alumno tiene que estudiar."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Czy on chce robić postępy?",
+       "es": "¿Quiere avanzar?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tak, chce robić postępy.",
+       "es": "Sí, quiere avanzar."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Czy dziecku wolno wziąć nóż?",
+       "es": "¿Puede coger el cuchillo el niño?",
+       "also": [
+        "¿El niño puede coger el cuchillo?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Dziecko nie powinno brać noża, bo nóż jest ostry.",
+       "es": "El niño no debe coger el cuchillo porque el cuchillo está afilado."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

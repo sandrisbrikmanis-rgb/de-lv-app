@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Wymowa: samogłoski i akcent",
+ "subtitle": "a, e, i, o, u; akcent; dyftongi",
+ "intro": "W języku hiszpańskim jest tylko pięć samogłosek i zawsze brzmią krótko i wyraźnie. Najważniejsze jest to, żeby wiedzieć, która sylaba jest akcentowana.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Samogłoski",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Hiszpańskie samogłoski, tak jak polskie, nigdy nie są długie. Długość samogłoski nie zmienia znaczenia. Sylabę akcentowaną zapisano w nawiasach wielkimi literami."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "dom",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "stół",
+       "ipa": "MEsa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "książka",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "oko",
+       "ipa": "Ocho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "jeden",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Gdzie pada akcent?",
+   "groups": [
+    {
+     "title": "1. Wyraz kończy się na samogłoskę, n lub s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Akcent pada na przedostatnią sylabę, tak jak zwykle w języku polskim."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "dom",
+       "ipa": "KAsa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "oni mówią",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "książki",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. Wyraz kończy się na inną spółgłoskę",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Akcent pada na ostatnią sylabę."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "mówić",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "miasto",
+       "ipa": "thjuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "papier",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. Znak akcentu",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Jeśli wyraz nie podlega regułom 1 i 2, nad akcentowaną samogłoską pisze się znak (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "kawa",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "ołówek",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "drzewo",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "piosenka",
+       "ipa": "kanTHJON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "Znak akcentu zmienia znaczenie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "ty — twój"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "on — rodzajnik"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "tak — jeśli"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "wiem — się, siebie"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "co? — że"
+      },
+      {
+       "id": "z.6",
+       "lv": "Wyrazy pytające mają w pytaniu zawsze znak akcentu: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Dyftongi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Jeśli i lub u stoi obok a, e lub o, obie samogłoski brzmią w jednej sylabie."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "jest, znajduje się",
+       "ipa": "aj"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "sześć",
+       "ipa": "sejs"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "dziś, dzisiaj",
+       "ipa": "oj"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "auto",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Europa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "on przychodzi",
+       "ipa": "BJEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "drzwi",
+       "ipa": "PŁERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "dziękuję",
+       "ipa": "GRAthjas"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radio",
+       "ipa": "RRAdjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Dwie samogłoski osobno",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Jeśli nad i lub u jest znak akcentu, obie samogłoski brzmią w osobnych sylabach."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "dzień",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "rzeka",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "kraj, państwo",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Uwagi o wymowie do lekcji 1 i 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "Literę v wymawia się tak samo jak b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Litery ll wymawia się jak j: *ella* (Eja)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Litery qu wymawia się jak k: *quién* (kjen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "Literę j wymawia się jak ch: *jugar* (chuGAR), *trabajar* (trabaCHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "Litery h się nie wymawia: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Podsumowanie",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 samogłosek — a, e, i, o, u — zawsze krótko i wyraźnie."
+      },
+      {
+       "id": "s.2",
+       "lv": "Na końcu samogłoska, n lub s → akcent na przedostatniej sylabie."
+      },
+      {
+       "id": "s.3",
+       "lv": "Na końcu inna spółgłoska → akcent na ostatniej sylabie."
+      },
+      {
+       "id": "s.4",
+       "lv": "W innych wypadkach akcent pokazuje znak: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i oraz u obok a, e, o → jedna sylaba; *día*, *río* → dwie sylaby."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
