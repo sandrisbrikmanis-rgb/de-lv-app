@@ -1,0 +1,593 @@
+{
+ "id": "lesson4",
+ "title": "Lekcija 4",
+ "subtitle": "Tiešais papildinātājs, coger, salir un īpašības vārdi",
+ "intro": "Ceturtā lekcija: tiešais papildinātājs, darbības vārdi coger un salir un īpašības vārdi.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Pablo viene y coge un bolígrafo.",
+       "lv": "Pablo nāk un ņem pildspalvu."
+      },
+      {
+       "id": "d.2",
+       "es": "Muestra el bolígrafo.",
+       "lv": "Viņš rāda pildspalvu."
+      },
+      {
+       "id": "d.3",
+       "es": "Pregunta: «¿Cómo es el bolígrafo?»",
+       "lv": "Viņš jautā: „Kāda ir pildspalva?”"
+      },
+      {
+       "id": "d.4",
+       "es": "Elena responde: «El bolígrafo es negro».",
+       "lv": "Elena atbild: „Pildspalva ir melna.”"
+      },
+      {
+       "id": "d.5",
+       "es": "¿Es blanco el bolígrafo? No, el bolígrafo no es blanco, es negro.",
+       "lv": "Vai pildspalva ir balta? Nē, pildspalva nav balta, tā ir melna."
+      },
+      {
+       "id": "d.6",
+       "es": "María viene y coge un rotulador.",
+       "lv": "Marija nāk un ņem flomāsteru."
+      },
+      {
+       "id": "d.7",
+       "es": "Pregunta: «¿Cómo es el rotulador?»",
+       "lv": "Viņa jautā: „Kāds ir flomāsters?”"
+      },
+      {
+       "id": "d.8",
+       "es": "Elena responde: «El rotulador es rojo».",
+       "lv": "Elena atbild: „Flomāsters ir sarkans.”"
+      },
+      {
+       "id": "d.9",
+       "es": "¿Es azul el rotulador? No, el rotulador no es azul, es rojo.",
+       "lv": "Vai flomāsters ir zils? Nē, flomāsters nav zils, tas ir sarkans."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Qué deja la niña? Deja el rotulador.",
+       "lv": "Ko meitene noliek? Viņa noliek flomāsteru."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Qué coges? Cojo un cuchillo.",
+       "lv": "Ko tu ņem? Es ņemu nazi."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo está el cuchillo? El cuchillo está afilado.",
+       "lv": "Kāds ir nazis? Nazis ir ass."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Está desafilado el cuchillo? No, no está desafilado, está afilado.",
+       "lv": "Vai nazis ir neass? Nē, tas nav neass, tas ir ass."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Qué dejas? Dejo el cuchillo, el rotulador y el bolígrafo.",
+       "lv": "Ko tu noliec? Es nolieku nazi, flomāsteru un pildspalvu."
+      },
+      {
+       "id": "d.15",
+       "es": "Después salgo y trabajo.",
+       "lv": "Tad es eju ārā un strādāju."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "coger",
+       "lv": "ņemt",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.2",
+       "es": "él coge",
+       "lv": "viņš ņem",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.3",
+       "es": "el bolígrafo",
+       "lv": "pildspalva",
+       "ipa": "el boLIgrafo"
+      },
+      {
+       "id": "v.4",
+       "es": "un bolígrafo",
+       "lv": "pildspalvu",
+       "ipa": "un boLIgrafo"
+      },
+      {
+       "id": "v.5",
+       "es": "mostrar",
+       "lv": "rādīt",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.6",
+       "es": "muestra",
+       "lv": "rāda",
+       "ipa": "MUEStra"
+      },
+      {
+       "id": "v.7",
+       "es": "negro",
+       "lv": "melns",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.8",
+       "es": "blanco",
+       "lv": "balts",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.9",
+       "es": "el rotulador",
+       "lv": "flomāsters",
+       "ipa": "el rotulaDOR"
+      },
+      {
+       "id": "v.10",
+       "es": "un rotulador",
+       "lv": "flomāsteru",
+       "ipa": "un rotulaDOR"
+      },
+      {
+       "id": "v.11",
+       "es": "rojo",
+       "lv": "sarkans",
+       "ipa": "RRoho"
+      },
+      {
+       "id": "v.12",
+       "es": "azul",
+       "lv": "zils",
+       "ipa": "aTHUL"
+      },
+      {
+       "id": "v.13",
+       "es": "dejar",
+       "lv": "nolikt",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.14",
+       "es": "deja",
+       "lv": "noliek",
+       "ipa": "DEha"
+      },
+      {
+       "id": "v.15",
+       "es": "la niña",
+       "lv": "meitene",
+       "ipa": "la NIņa"
+      },
+      {
+       "id": "v.16",
+       "es": "el cuchillo",
+       "lv": "nazis",
+       "ipa": "el kuČIjo"
+      },
+      {
+       "id": "v.17",
+       "es": "un cuchillo",
+       "lv": "nazi",
+       "ipa": "un kuČIjo"
+      },
+      {
+       "id": "v.18",
+       "es": "afilado",
+       "lv": "ass",
+       "ipa": "afiLAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "desafilado",
+       "lv": "neass, truls",
+       "ipa": "desafiLAdo"
+      },
+      {
+       "id": "v.20",
+       "es": "después",
+       "lv": "tad, pēc tam",
+       "ipa": "desPUES"
+      },
+      {
+       "id": "v.21",
+       "es": "fuera",
+       "lv": "ārā",
+       "ipa": "FUEra"
+      },
+      {
+       "id": "v.22",
+       "es": "salir",
+       "lv": "iziet, iet ārā",
+       "ipa": "saLIR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtu g pirms e un i izrunā kā latviešu h: *coger* (koHER), *coge* (KOhe). Pirms a, o un u tas skan kā g: *negro* (NEgro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ch izrunā kā latviešu č: *cuchillo* (kuČIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtu r vārda sākumā izrunā ar vairākiem mēles sitieniem, tāpat kā rr: *rojo* (RRoho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burts ñ skan kā latviešu ņ: *niña* (NIņa)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Tiešais papildinātājs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Latviešu valodā papildinātājam mainās galotne: pildspalva → pildspalvu. Spāņu valodā lietvārds un artikuls nemainās."
+      },
+      {
+       "id": "g1.2",
+       "es": "El bolígrafo es negro.",
+       "lv": "Pildspalva ir melna."
+      },
+      {
+       "id": "g1.3",
+       "es": "Pablo coge el bolígrafo.",
+       "lv": "Pablo ņem pildspalvu."
+      },
+      {
+       "id": "g1.4",
+       "es": "La niña deja el cuchillo.",
+       "lv": "Meitene noliek nazi."
+      }
+     ],
+     "id": "g-tp"
+    },
+    {
+     "title": "2. *coger* — ņemt",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Formā *yo* g vietā raksta j, lai skaņa paliktu tāda pati: *cojo*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo cojo",
+       "lv": "es ņemu"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú coges",
+       "lv": "tu ņem"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella coge",
+       "lv": "viņš / viņa ņem"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros cogemos",
+       "lv": "mēs ņemam"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros cogéis",
+       "lv": "jūs ņemat"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas cogen",
+       "lv": "viņi / viņas ņem"
+      }
+     ],
+     "id": "g-coger"
+    },
+    {
+     "title": "3. Vietniekvārdi",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "él",
+       "lv": "viņš (vīriešu dzimte)"
+      },
+      {
+       "id": "g3.2",
+       "es": "ella",
+       "lv": "viņa (sieviešu dzimte)"
+      },
+      {
+       "id": "g3.3",
+       "es": "ellos / ellas",
+       "lv": "viņi / viņas (daudzskaitlī)"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Vidējās dzimtes spāņu valodā nav. Par lietu vietniekvārdu parasti nesaka: *¿Cómo es el libro? Es pequeño.*"
+      }
+     ]
+    },
+    {
+     "title": "4. *salir* — iziet",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Formā *yo* ir g: *salgo*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo salgo",
+       "lv": "es eju ārā"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú sales",
+       "lv": "tu ej ārā"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella sale",
+       "lv": "viņš / viņa iet ārā"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros salimos",
+       "lv": "mēs ejam ārā"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros salís",
+       "lv": "jūs ejat ārā"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas salen",
+       "lv": "viņi / viņas iet ārā"
+      }
+     ]
+    },
+    {
+     "title": "5. Īpašības vārdi",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Spāņu valodā īpašības vārds saskaņojas ar lietvārdu dzimtē un skaitlī: -o vīriešu dzimtē, -a sieviešu dzimtē, daudzskaitlī pieliek -s."
+      },
+      {
+       "id": "g5.2",
+       "es": "el bolígrafo es pequeño",
+       "lv": "pildspalva ir maza"
+      },
+      {
+       "id": "g5.3",
+       "es": "la niña es pequeña",
+       "lv": "meitene ir maza"
+      },
+      {
+       "id": "g5.4",
+       "es": "el cuchillo es pequeño",
+       "lv": "nazis ir mazs"
+      },
+      {
+       "id": "g5.5",
+       "es": "los cuchillos son pequeños",
+       "lv": "naži ir mazi"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Īpašības vārdi, kas beidzas ar -e vai līdzskani, dzimtē nemainās: *el rotulador es azul, la mesa es azul*."
+      }
+     ],
+     "id": "g-ipv"
+    },
+    {
+     "title": "6. Noliegums ar *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Arī ar īpašības vārdu *no* liek pirms darbības vārda."
+      },
+      {
+       "id": "g6.2",
+       "es": "El bolígrafo no es blanco.",
+       "lv": "Pildspalva nav balta."
+      },
+      {
+       "id": "g6.3",
+       "es": "El cuchillo no está afilado.",
+       "lv": "Nazis nav ass."
+      }
+     ],
+     "id": "g-no"
+    },
+    {
+     "title": "7. *es* un *está*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Pastāvīgai īpašībai saka *es*: *El bolígrafo es negro.* Stāvoklim, kas var mainīties, saka *está*: *El cuchillo está afilado.* Vairāk par to — 10. lekcijā."
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "8. Meitene — *la niña*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Vāciski meitene ir vidējā dzimtē (*das Mädchen*), spāniski — sieviešu dzimtē: *la niña*. Pamazināmos vārdus spāniski veido ar -ito, -ita, un dzimte nemainās: *la mesa* → *la mesita* (galdiņš)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Meitene ņem pildspalvu.",
+       "es": "La niña coge un bolígrafo."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pildspalva nav balta, tā ir melna.",
+       "es": "El bolígrafo no es blanco, es negro."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pablo ņem flomāsteru.",
+       "es": "Pablo coge un rotulador."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kāds ir flomāsters?",
+       "es": "¿Cómo es el rotulador?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vai flomāsters ir sarkans?",
+       "es": "¿Es rojo el rotulador?",
+       "also": [
+        "¿El rotulador es rojo?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Vai viņš ņem nazi?",
+       "es": "¿Coge un cuchillo?",
+       "also": [
+        "¿Coge él un cuchillo?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nē, viņš ņem flomāsteru.",
+       "es": "No, coge un rotulador.",
+       "also": [
+        "No, él coge un rotulador."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Viņš noliek flomāsteru.",
+       "es": "Deja el rotulador.",
+       "also": [
+        "Él deja el rotulador."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vai nazis ir neass?",
+       "es": "¿Está desafilado el cuchillo?",
+       "also": [
+        "¿El cuchillo está desafilado?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nē, tas ir ass.",
+       "es": "No, está afilado."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ko dara meitene?",
+       "es": "¿Qué hace la niña?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Viņa iet ārā un strādā.",
+       "es": "Sale y trabaja.",
+       "also": [
+        "Ella sale y trabaja."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ko Elena rāda?",
+       "es": "¿Qué muestra Elena?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Elena rāda grāmatu.",
+       "es": "Elena muestra un libro."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kāda ir grāmata?",
+       "es": "¿Cómo es el libro?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Grāmata ir maza.",
+       "es": "El libro es pequeño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -82,3 +82,10 @@ Lietotājs spāņu valodu nezina (2026-12-07) → spāņu jautājumus izlemj Cla
 - la radio: raidījumi visur siev. dz.; aparāts Meksikā parasti el radio (DPD „radio”). Kursā a2:1180 „radio” nav sadalīts, tāpēc lapā šo vārdu nelieto; Meksikas slānis nav mainīts.
 - Pārbaude: `python3 courses/es/tools/check_lessons.py`. Teksti: `lessons/lv/`, Meksikas atšķirības pēc rindas id: `variants/mx/lessons/lv/` (null = rindu Meksikā nerāda).
 - LV tekstā spāņu vārdi ir starp zvaigznītēm (`*un*`), lai tos nesajauktu ar latviešu vārdiem; lietotnē — treknrakstā.
+
+## 2026-12-22 — lekcijas pēc vācu kursa (3.–7. lekcija, LV melnraksts)
+- Lietotājs: saturs tāds pats kā vācu kursā; cilvēku vārdi spāņu; novecojušie vārdi aizstāti VIENĀDI visās 21 lekcijā (tabula lessons/TEMAS.md).
+- coger Meksikā: nozīme „realizar el coito” ir meksikānisms (Revista de la Universidad de México, 2009, „Gramática del deseo”) → MX slānī tomar/agarrar (jau vardi.tsv a1:435).
+- hay: verbs nemainās daudzskaitlī (DPD „haber”); pēc hay parasti nenoteikts grupas vārds (NGLE 2010, citēts Gragoatá 2022) → tekstā „parasti”.
+- Pavēle: vosotros -d (cantad); usted/ustedes -e/-a (+n); Amerikā daudzskaitlī ustedes (DPD „vosotros”, „usted”). estar: imperatīvs estate (ar pronomenu), estad, esté.
+- la navaja (saliekamais nazis) nav kursa sarakstā; lietots 6. lekcijā („Er macht das Messer auf”).

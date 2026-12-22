@@ -1,0 +1,833 @@
+{
+ "id": "lesson6",
+ "title": "Lekcija 6",
+ "subtitle": "Skaitļi, daudzskaitlis un lietvārdu daudzskaitļa formas",
+ "intro": "Sestā lekcija: skaitļi, daudzskaitlis, divskaņi un lietvārdu daudzskaitļa formas.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Šeit atrodas zīmulis."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "Tur atrodas daži naži."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Eduardo ņem vienu nazi, divus nažus, trīs nažus."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "Viņš atkal noliek nažus."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "Visi naži ir asi."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Tad viņš atkal ņem nazi."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "Viņš attaisa nazi."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "Viņš ņem zīmuli."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "Viņš uzsmailina zīmuli."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "Viņš noliek nazi."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "Viņš apsēžas un zīmē."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "Ko viņš zīmē? Viņš zīmē atslēgu."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "Terēza zīmē logu un tāfeli."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "Ana zīmē dārzu."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Šeit ir četras karotes."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "Tur ir piecas adatas."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "Terēza nāk un skaita karotes: tā ir viena karote; tās ir divas, trīs, četras karotes."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "Ana skaita adatas: tā ir viena adata; tās ir divas, trīs, četras, piecas adatas."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "Cik adatu ir šeit? Šeit ir viena adata. Tur ir divas, trīs, četras adatas."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Šeit ir piecas atslēgas. Tur ir sešas karotes."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "Kas tas ir? Tas ir veseris. Tie ir pieci veseri."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "Tas ir vāks. Tie ir seši vāki."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "Tas ir spainis. Tie ir septiņi spaiņi."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "Tas ir šķīvis. Tie ir astoņi šķīvji."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "Tā ir automašīna. Tās ir deviņas automašīnas."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "Tās ir ragavas. Tās ir desmit ragavas."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "Kādas ir lietas?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "Veseris ir mazs. Veseri ir mazi."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "Vāks ir liels. Vāki ir lieli."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "Spainis ir pilns. Spaiņi ir pilni."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "Šķīvis ir tukšs. Šķīvji ir tukši."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "Automašīna ir smaga. Automašīnas ir smagas."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "Ragavas ir vieglas. Ragavas ir vieglas (vairākas)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "ir, atrodas",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.2",
+       "es": "el lápiz",
+       "lv": "zīmulis",
+       "ipa": "el LApith"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "daži, dažas",
+       "ipa": "alGUnos, alGUnas"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "nolikt",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "atkal",
+       "ipa": "Otra beth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "attaisīt, atvērt",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "saliekamais nazis",
+       "ipa": "la naBAha"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "uzsmailināt",
+       "ipa": "saKAR PUNta"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "viņš uzsmailina",
+       "ipa": "le SAka PUNta"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "apsēsties",
+       "ipa": "senTARse"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "apsēžas",
+       "ipa": "se SJENta"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "atslēga",
+       "ipa": "la JAbe"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "logs",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "tāfele",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "dārzs",
+       "ipa": "el harDIN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "karote",
+       "ipa": "la kuČAra"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "skaitīt",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "adata",
+       "ipa": "la aGUha"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "kas tas ir?",
+       "ipa": "ke es ESto"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "veseris",
+       "ipa": "el marTIjo"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "veseri",
+       "ipa": "los marTIjos"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "vāks",
+       "ipa": "la TApa"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "šķīvis",
+       "ipa": "el PLAto"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "automašīna",
+       "ipa": "el KOče"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "ragavas, kamanas",
+       "ipa": "el triNEo"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "lieta",
+       "ipa": "la KOsa"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "lietas",
+       "ipa": "las KOsas"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "kādas ir lietas?",
+       "ipa": "KOmo son las KOsas"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "pilns",
+       "ipa": "JEno"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "tukšs",
+       "ipa": "baTHIo"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "smags, grūts",
+       "ipa": "peSAdo"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "viegls",
+       "ipa": "liHEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "spainis",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "cik?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "cik adatu?",
+       "ipa": "KUANtas aGUhas"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "šeit, tur",
+       "ipa": "aKI, aJI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Divskaņus ie, ue un ua izrunā vienā zilbē: *siete* (SJEte), *nueve* (NUEbe), *cuatro* (KUAtro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Divskani ei izrunā kā latviešu ei: *seis* (seis)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtus c pirms e un i un z Spānijā izrunā kā th: *cinco* (THINko), *diez* (djeth), *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtu j izrunā kā latviešu h: *jardín* (harDIN), *aguja* (aGUha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Skaitļi 1–10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "Uno"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "dos"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "tres"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KUAtro"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THINko"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "seis"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "SJEte"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "Očo"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NUEbe"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "djeth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "Viens: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ar lietvārdu skaitli viens saka *un* vīriešu dzimtē un *una* sieviešu dzimtē. Skaitot saka *uno*."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "viens skolnieks"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "viena skolniece"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "viens bērns"
+      }
+     ]
+    },
+    {
+     "title": "*es* un *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Darbības vārdam ir vienskaitļa un daudzskaitļa forma: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "Skolnieks ir mazs. Skolnieki ir mazi."
+      }
+     ]
+    },
+    {
+     "title": "Kas tas ir?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Latviešu valodā saka tas, tā, tie, tās. Spāniski jautā *¿Qué es esto?* un atbild ar *es* vai *son*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "Tas ir veseris."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "Tā ir adata."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "Tie ir veseri."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "Tās ir adatas."
+      }
+     ]
+    },
+    {
+     "title": "Ragavas",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Ragavas latviešu valodā ir tikai daudzskaitlī, bet spāniski *el trineo* lieto vienskaitlī un daudzskaitlī: *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Daudzskaitlis",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Vārdiem, kas beidzas ar patskani, pieliek -s. Vārdiem, kas beidzas ar līdzskani, pieliek -es. z pārvēršas par c, un uzsvara zīme dažkārt pazūd."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "šķīvis → šķīvji"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "atslēga → atslēgas"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "zīmulis → zīmuļi"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "dārzs → dārzi"
+      },
+      {
+       "id": "g6.6",
+       "lv": "Nenoteiktajam artikulam daudzskaitlī bieži nelieto artikulu: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "Cik?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*¿cuántos?* saka pirms vīriešu dzimtes, *¿cuántas?* — pirms sieviešu dzimtes vārdiem."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "Cik šķīvju?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "Cik adatu?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — apsēsties",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* nozīmē „sevi”. Uzsvērtajā zilbē e vietā ir ie."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "es apsēžos"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "tu apsēdies"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "viņš / viņa apsēžas"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "mēs apsēžamies"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "jūs apsēžaties"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "viņi / viņas apsēžas"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pablo ņem zīmuli un zīmē.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ko viņš zīmē?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Viņš zīmē spaini.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kas zīmē automašīnu?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Meitene zīmē ragavas.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Cik adatu ir šeit?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Šeit ir sešas adatas.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Cik šķīvju?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Es ņemu trīs adatas.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Es nolieku divas adatas.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kas skaita nažus un šķīvjus?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Tas ir vāks.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Tie ir vāki.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tas ir flomāsters.",
+       "es": "Es un rotulador.",
+       "also": [
+        "Esto es un rotulador."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Tie ir flomāsteri.",
+       "es": "Son rotuladores.",
+       "also": [
+        "Estos son rotuladores."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ko dara skolotājs?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Skolotājs ņem nazi un uzsmailina zīmuli.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kas tas ir?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Tā ir pildspalva.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kāda ir pildspalva?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Pildspalva ir melna.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

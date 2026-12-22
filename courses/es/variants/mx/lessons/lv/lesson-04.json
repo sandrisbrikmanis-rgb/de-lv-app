@@ -1,0 +1,150 @@
+{
+ "d.1": {
+  "es": "Pablo viene y toma una pluma."
+ },
+ "d.2": {
+  "es": "Muestra la pluma."
+ },
+ "d.3": {
+  "es": "Pregunta: «¿Cómo es la pluma?»"
+ },
+ "d.4": {
+  "es": "Elena responde: «La pluma es negra»."
+ },
+ "d.5": {
+  "es": "¿Es blanca la pluma? No, la pluma no es blanca, es negra."
+ },
+ "d.6": {
+  "es": "María viene y toma un plumón."
+ },
+ "d.7": {
+  "es": "Pregunta: «¿Cómo es el plumón?»"
+ },
+ "d.8": {
+  "es": "Elena responde: «El plumón es rojo»."
+ },
+ "d.9": {
+  "es": "¿Es azul el plumón? No, el plumón no es azul, es rojo."
+ },
+ "d.10": {
+  "es": "¿Qué deja la niña? Deja el plumón."
+ },
+ "d.11": {
+  "es": "¿Qué tomas? Tomo un cuchillo."
+ },
+ "d.14": {
+  "es": "¿Qué dejas? Dejo el cuchillo, el plumón y la pluma."
+ },
+ "v.1": {
+  "es": "tomar",
+  "ipa": "toMAR"
+ },
+ "v.2": {
+  "es": "él toma",
+  "ipa": "el TOma"
+ },
+ "v.3": {
+  "es": "la pluma",
+  "ipa": "la PLUma"
+ },
+ "v.4": {
+  "es": "una pluma",
+  "ipa": "Una PLUma"
+ },
+ "v.9": {
+  "es": "el plumón",
+  "ipa": "el pluMON"
+ },
+ "v.10": {
+  "es": "un plumón",
+  "ipa": "un pluMON"
+ },
+ "v.12": {
+  "ipa": "aSUL"
+ },
+ "i.1": {
+  "lv": "Burtu g pirms e un i izrunā kā latviešu h, pirms a, o un u — kā g: *negro* (NEgro), *agarrar* (agaRRAR)."
+ },
+ "g1.2": {
+  "es": "La pluma es negra."
+ },
+ "g1.3": {
+  "es": "Pablo toma la pluma."
+ },
+ "g-coger": {
+  "title": "2. *tomar* — ņemt"
+ },
+ "g2.0": {
+  "lv": "Meksikā *coger* šajā nozīmē nesaka, jo tur tas ir rupjš vārds. Saka *tomar* vai *agarrar*. *tomar* ir regulārs darbības vārds kā *cantar*."
+ },
+ "g2.1": {
+  "es": "yo tomo"
+ },
+ "g2.2": {
+  "es": "tú tomas"
+ },
+ "g2.3": {
+  "es": "él / ella toma"
+ },
+ "g2.4": {
+  "es": "nosotros tomamos"
+ },
+ "g2.5": null,
+ "g2.6": {
+  "es": "ellos / ellas / ustedes toman",
+  "lv": "viņi / viņas / jūs ņem"
+ },
+ "g4.5": null,
+ "g4.6": {
+  "es": "ellos / ellas / ustedes salen",
+  "lv": "viņi / viņas / jūs iet ārā"
+ },
+ "g5.2": {
+  "es": "la pluma es pequeña"
+ },
+ "g5.6": {
+  "lv": "Īpašības vārdi, kas beidzas ar -e vai līdzskani, dzimtē nemainās: *el plumón es azul, la mesa es azul*."
+ },
+ "g6.2": {
+  "es": "La pluma no es blanca."
+ },
+ "g7.1": {
+  "lv": "Pastāvīgai īpašībai saka *es*: *La pluma es negra.* Stāvoklim, kas var mainīties, saka *está*: *El cuchillo está afilado.* Vairāk par to — 10. lekcijā."
+ },
+ "t.1": {
+  "es": "La niña toma una pluma."
+ },
+ "t.2": {
+  "es": "La pluma no es blanca, es negra."
+ },
+ "t.3": {
+  "es": "Pablo toma un plumón."
+ },
+ "t.4": {
+  "es": "¿Cómo es el plumón?"
+ },
+ "t.5": {
+  "es": "¿Es rojo el plumón?",
+  "also": [
+   "¿El plumón es rojo?"
+  ]
+ },
+ "t.6": {
+  "es": "¿Toma un cuchillo?",
+  "also": [
+   "¿Toma él un cuchillo?"
+  ]
+ },
+ "t.7": {
+  "es": "No, toma un plumón.",
+  "also": [
+   "No, él toma un plumón."
+  ]
+ },
+ "t.8": {
+  "es": "Deja el plumón.",
+  "also": [
+   "Él deja el plumón."
+  ]
+ }
+}

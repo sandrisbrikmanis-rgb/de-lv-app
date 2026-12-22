@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "Lekcija 3",
+ "subtitle": "Dialogi, vārdi, izruna, gramatika un pārtulko",
+ "intro": "Trešā lekcija: dialogi, vārdi, izruna, gramatika un pārtulkošana.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Kas rēķina un zīmē? Mēs rēķinām un zīmējam."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Kas nāk? Pablo un Ana nāk."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Kas šeit stāv? Šeit stāv galds."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Kas tur stāv? Tur stāv sols."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Kas šeit atrodas? Šeit atrodas grāmata."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Kas tur atrodas? Tur atrodas burtnīca."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Kas šeit karājas? Šeit karājas bilde."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Kas tur karājas? Tur karājas tāfele."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Kāda ir grāmata? Grāmata ir bieza."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Kāda ir burtnīca? Burtnīca ir plāna."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Kāds ir sols? Sols ir zems."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Kāds ir galds? Galds ir augsts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "kas (par cilvēku)",
+       "ipa": "kjen"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "kas (par lietu)",
+       "ipa": "ke"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "šeit",
+       "ipa": "aKI"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "tur",
+       "ipa": "aJI"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "galds",
+       "ipa": "la MEsa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "galds",
+       "ipa": "Una MEsa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "sols",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "sols",
+       "ipa": "un BANko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "ir, atrodas",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "vai šeit ir / atrodas grāmata?",
+       "ipa": "ai un LIbro aKI"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "grāmata",
+       "ipa": "el LIbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "grāmata",
+       "ipa": "un LIbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "karāties",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "karājas",
+       "ipa": "KUELga"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "bilde",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "bilde",
+       "ipa": "un KUAdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "tāfele",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "tāfele",
+       "ipa": "Una piTHArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "kāds ir? kāda ir?",
+       "ipa": "KOmo es"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ir",
+       "ipa": "es"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "biezs, resns",
+       "ipa": "GRUEso"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "burtnīca",
+       "ipa": "el kuaDERno"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "burtnīca",
+       "ipa": "un kuaDERno"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "plāns, tievs",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "zems",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "augsts",
+       "ipa": "ALto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtu h neizrunā, un ay skan kā ai: *hay* (ai)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue un ua izrunā ātri, vienā zilbē: *grueso* (GRUEso), *cuelga* (KUELga), *cuadro* (KUAdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtus rr izrunā ar vairākiem mēles sitieniem. Burtu z Spānijā izrunā kā th angļu vārdā „think”: *pizarra* (piTHArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtu j izrunā kā latviešu h: *bajo* (BAho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Teikuma priekšmets",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Teikuma priekšmets atbild uz jautājumu *¿quién?* vai *¿qué?*. Ar *quién* jautā pēc cilvēkiem, ar *qué* — pēc priekšmetiem."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Kas dzied? — Viņa dzied."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Kas šeit atrodas? — Šeit atrodas grāmata."
+      }
+     ]
+    },
+    {
+     "title": "2. Artikuli",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Spāņu valodā lietvārdam ir divas dzimtes: vīriešu un sieviešu. Lietvārda priekšā parasti stāv artikuls. To netulko. Dzimte bieži nesakrīt ar latviešu valodu: *la mesa* — galds, *el banco* — sols."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "noteiktais artikuls, vīriešu dzimte"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "noteiktais artikuls, sieviešu dzimte"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "nenoteiktais artikuls, vīriešu dzimte: grāmata — dažas grāmatas"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "nenoteiktais artikuls, sieviešu dzimte: galds — daži galdi"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Vairāk par artikuliem — gramatikas lapā „Artikuli”."
+      }
+     ]
+    },
+    {
+     "title": "3. Īpašvārdi",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Īpašvārdu priekšā artikulu nelieto."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luiss spēlē, bet Marija dzied."
+      }
+     ]
+    },
+    {
+     "title": "4. Darbības vārda vieta",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Stāstāmā teikumā parasti vispirms ir teikuma priekšmets, tad darbības vārds. Ja teikums sākas ar *aquí* vai *allí*, darbības vārds bieži seko tūlīt aiz tā."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Šeit karājas bilde."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "Bilde karājas šeit."
+      }
+     ]
+    },
+    {
+     "title": "5. stāvēt / atrasties / karāties",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Vāciski saka, vai priekšmets stāv, guļ vai karājas. Spāniski parasti saka vienkārši *hay* — ir, atrodas."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Šeit stāv galds."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Šeit atrodas grāmata."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Ja priekšmets karājas, var teikt *cuelga*."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Tur karājas tāfele."
+      },
+      {
+       "id": "g5.6",
+       "lv": "Pēc *hay* parasti lieto *un* vai *una*, nevis *el* vai *la*. Forma *hay* nemainās arī daudzskaitlī: *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vai tu rēķini?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nē, es nerēķinu, es zīmēju.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas tur stāv?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Tur stāv galds.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kas še atrodas?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Še atrodas grāmata.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Vai grāmata ir plāna?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nē, grāmata ir bieza.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kas ir plāns?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Burtnīca ir plāna.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kāds ir sols?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Sols ir zems.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kāds ir galds?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Galds ir augsts.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Vai tur ir / atrodas burtnīca?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Jā, tur atrodas burtnīca.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Vai Pablo nāk?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nē, Pablo nenāk, viņš stāv.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kas še karājas?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Še karājas bilde.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kas tur karājas?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Tur karājas tāfele.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

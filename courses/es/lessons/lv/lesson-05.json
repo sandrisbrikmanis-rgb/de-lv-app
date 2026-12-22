@@ -1,0 +1,509 @@
+{
+ "id": "lesson5",
+ "title": "Lekcija 5",
+ "subtitle": "¿A quién?, a pirms cilvēkiem, estar sentado un sieviešu dzimte",
+ "intro": "Piektā lekcija: jautājums ¿a quién?, a pirms cilvēkiem, sēdēt un sieviešu dzimte ar -a.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién está sentado y pregunta? El profesor está sentado y pregunta.",
+       "lv": "Kas sēž un jautā? Skolotājs sēž un jautā."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién está de pie y responde? El alumno está de pie y responde.",
+       "lv": "Kas stāv un atbild? Skolnieks stāv un atbild."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo responde el alumno? El alumno responde bien.",
+       "lv": "Kā skolnieks atbild? Skolnieks atbild labi."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién elogia el profesor? El profesor elogia al alumno.",
+       "lv": "Ko slavē skolotājs? Skolotājs slavē skolnieku."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cómo es el alumno? El alumno es pequeño.",
+       "lv": "Kāds ir skolnieks? Skolnieks ir mazs."
+      },
+      {
+       "id": "d.6",
+       "es": "¿El alumno es pequeño o grande? Es pequeño.",
+       "lv": "Vai skolnieks ir mazs vai liels? Viņš ir mazs."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién pregunta la profesora? La profesora pregunta a la alumna.",
+       "lv": "Kam jautā skolotāja? Skolotāja jautā skolniecei."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo responde la alumna? La alumna responde mal.",
+       "lv": "Kā skolniece atbild? Skolniece atbild slikti."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Qué hace la profesora? Reprende a la alumna.",
+       "lv": "Ko dara skolotāja? Viņa peļ skolnieci."
+      },
+      {
+       "id": "d.10",
+       "es": "La alumna no es pequeña, es grande.",
+       "lv": "Skolniece nav maza, viņa ir liela."
+      },
+      {
+       "id": "d.11",
+       "es": "Un niño juega. El niño es obediente.",
+       "lv": "Bērns spēlējas. Bērns ir rātns."
+      },
+      {
+       "id": "d.12",
+       "es": "La madre ama al niño. El padre elogia al niño.",
+       "lv": "Māte mīl bērnu. Tēvs slavē bērnu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "estar sentado",
+       "lv": "sēdēt",
+       "ipa": "esTAR senTAdo"
+      },
+      {
+       "id": "v.2",
+       "es": "preguntar",
+       "lv": "jautāt",
+       "ipa": "pregunTAR"
+      },
+      {
+       "id": "v.3",
+       "es": "el profesor",
+       "lv": "skolotājs",
+       "ipa": "el profeSOR"
+      },
+      {
+       "id": "v.4",
+       "es": "bien",
+       "lv": "labi",
+       "ipa": "bjen"
+      },
+      {
+       "id": "v.5",
+       "es": "¿a quién?",
+       "lv": "ko? kam? (par cilvēku)",
+       "ipa": "a kjen"
+      },
+      {
+       "id": "v.6",
+       "es": "elogiar",
+       "lv": "slavēt",
+       "ipa": "eloHJAR"
+      },
+      {
+       "id": "v.7",
+       "es": "el alumno",
+       "lv": "skolnieks",
+       "ipa": "el aLUMno"
+      },
+      {
+       "id": "v.8",
+       "es": "pequeño",
+       "lv": "mazs",
+       "ipa": "peKEņo"
+      },
+      {
+       "id": "v.9",
+       "es": "grande",
+       "lv": "liels",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.10",
+       "es": "la profesora",
+       "lv": "skolotāja",
+       "ipa": "la profeSOra"
+      },
+      {
+       "id": "v.11",
+       "es": "la alumna",
+       "lv": "skolniece",
+       "ipa": "la aLUMna"
+      },
+      {
+       "id": "v.12",
+       "es": "mal",
+       "lv": "slikti",
+       "ipa": "mal"
+      },
+      {
+       "id": "v.13",
+       "es": "reprender",
+       "lv": "pelt",
+       "ipa": "rreprenDER"
+      },
+      {
+       "id": "v.14",
+       "es": "o",
+       "lv": "vai",
+       "ipa": "o"
+      },
+      {
+       "id": "v.15",
+       "es": "el niño",
+       "lv": "bērns",
+       "ipa": "el NIņo"
+      },
+      {
+       "id": "v.16",
+       "es": "obediente",
+       "lv": "rātns",
+       "ipa": "obeDJENte"
+      },
+      {
+       "id": "v.17",
+       "es": "la madre",
+       "lv": "māte",
+       "ipa": "la MAdre"
+      },
+      {
+       "id": "v.18",
+       "es": "amar",
+       "lv": "mīlēt",
+       "ipa": "aMAR"
+      },
+      {
+       "id": "v.19",
+       "es": "el padre",
+       "lv": "tēvs",
+       "ipa": "el PAdre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Ja vārds beidzas ar patskani, n vai s, uzsver priekšpēdējo zilbi: *alumno* (aLUMno), *pequeño* (peKEņo). Ja vārds beidzas ar citu līdzskani, uzsver pēdējo zilbi: *profesor* (profeSOR), *amar* (aMAR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Ja uzsvars ir citur, raksta uzsvara zīmi: *quién*, *también*."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burts d starp patskaņiem skan maigi, gandrīz kā th angļu vārdā „this”: *sentado* (senTAdo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Kas? Ko? Kam?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Latviešu valodā teikuma priekšmets atbild uz jautājumu kas?, bet papildinātājs — uz ko? vai kam?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Spāniski pēc cilvēkiem teikuma priekšmetam jautā *¿quién?*, papildinātājam — *¿a quién?*. Pēc priekšmetiem jautā *¿qué?*."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Quién pregunta? — El profesor.",
+       "lv": "Kas jautā? — Skolotājs."
+      },
+      {
+       "id": "g1.4",
+       "es": "¿A quién elogia el profesor? — Al alumno.",
+       "lv": "Ko slavē skolotājs? — Skolnieku."
+      },
+      {
+       "id": "g1.5",
+       "es": "¿Qué coge el profesor? — Un libro.",
+       "lv": "Ko ņem skolotājs? — Grāmatu."
+      }
+     ]
+    },
+    {
+     "title": "2. *a* pirms cilvēkiem",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Ja darbība vērsta uz konkrētu cilvēku, pirms tā liek *a*. Pirms lietām *a* neliek. *a* + *el* saplūst: *al*."
+      },
+      {
+       "id": "g2.2",
+       "es": "El padre elogia al niño.",
+       "lv": "Tēvs slavē bērnu."
+      },
+      {
+       "id": "g2.3",
+       "es": "La madre ama a la niña.",
+       "lv": "Māte mīl meiteni."
+      },
+      {
+       "id": "g2.4",
+       "es": "El padre coge el libro.",
+       "lv": "Tēvs ņem grāmatu."
+      }
+     ]
+    },
+    {
+     "title": "3. *estar sentado* — sēdēt",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy sentado",
+       "lv": "es sēžu"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás sentado",
+       "lv": "tu sēdi"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está sentado / sentada",
+       "lv": "viņš / viņa sēž"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos sentados",
+       "lv": "mēs sēžam"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis sentados",
+       "lv": "jūs sēžat"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están sentados / sentadas",
+       "lv": "viņi / viņas sēž"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Sieviete saka: *estoy sentada*."
+      }
+     ],
+     "id": "g-sent"
+    },
+    {
+     "title": "4. *preguntar a*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Jautā kādam: *preguntar a*. Arī šeit pirms cilvēka liek *a*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿A quién pregunta el profesor?",
+       "lv": "Kam jautā skolotājs?"
+      },
+      {
+       "id": "g4.3",
+       "es": "El profesor pregunta al alumno.",
+       "lv": "Skolotājs jautā skolniekam."
+      }
+     ]
+    },
+    {
+     "title": "5. Sieviešu dzimte ar -a",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Daudziem vārdiem sieviešu dzimti veido ar -a."
+      },
+      {
+       "id": "g5.2",
+       "es": "el profesor → la profesora",
+       "lv": "skolotājs → skolotāja"
+      },
+      {
+       "id": "g5.3",
+       "es": "el alumno → la alumna",
+       "lv": "skolnieks → skolniece"
+      },
+      {
+       "id": "g5.4",
+       "es": "el niño → la niña",
+       "lv": "zēns → meitene"
+      }
+     ]
+    },
+    {
+     "title": "6. *bien* un *bueno*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*bien* un *mal* atbild uz jautājumu kā?: *responde bien*. *bueno* un *malo* atbild uz jautājumu kāds?: *un alumno bueno*."
+      }
+     ]
+    },
+    {
+     "title": "7. Vārdu secība",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Stāstāmā teikumā parasti: teikuma priekšmets — darbības vārds — pārējais. Vārdu *después* var likt teikuma sākumā vai aiz darbības vārda."
+      },
+      {
+       "id": "g7.2",
+       "es": "Después la niña sale y trabaja.",
+       "lv": "Tad meitene iet ārā un strādā."
+      },
+      {
+       "id": "g7.3",
+       "es": "La niña sale después y trabaja.",
+       "lv": "Meitene tad iet ārā un strādā."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ko mīl tēvs?",
+       "es": "¿A quién ama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ko slavē skolotāja?",
+       "es": "¿A quién elogia la profesora?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ko tu ņem?",
+       "es": "¿Qué coges?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kam tu jautā?",
+       "es": "¿A quién preguntas?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ko peļ skolotājs?",
+       "es": "¿A quién reprende el profesor?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Skolotājs jautā skolniekam.",
+       "es": "El profesor pregunta al alumno."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kā skolnieks atbild?",
+       "es": "¿Cómo responde el alumno?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Skolnieks atbild slikti.",
+       "es": "El alumno responde mal."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vai skolniece atbild slikti?",
+       "es": "¿Responde mal la alumna?",
+       "also": [
+        "¿La alumna responde mal?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nē, skolniece neatbild slikti, viņa atbild labi.",
+       "es": "No, la alumna no responde mal, responde bien."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Meitene ņem pildspalvu, flomāsteru un nazi.",
+       "es": "La niña coge el bolígrafo, el rotulador y el cuchillo.",
+       "also": [
+        "La niña coge un bolígrafo, un rotulador y un cuchillo."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Viņa noliek nazi un pildspalvu.",
+       "es": "Deja el cuchillo y el bolígrafo.",
+       "also": [
+        "Ella deja el cuchillo y el bolígrafo."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Meitene iziet ārā un strādā.",
+       "es": "La niña sale y trabaja."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kāds ir bērns?",
+       "es": "¿Cómo es el niño?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Bērns ir rātns.",
+       "es": "El niño es obediente."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Tēvs un māte mīl bērnu.",
+       "es": "El padre y la madre aman al niño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

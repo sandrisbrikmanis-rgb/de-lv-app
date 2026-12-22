@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Lekcija 7",
+ "subtitle": "Pavēles izteiksme, uzrunas forma un daudzskaitlis",
+ "intro": "Septītā lekcija: pavēles izteiksme, uzrunas forma un daudzskaitlis.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, dziedi dziesmu! Ko tu dari? Es dziedu dziesmu."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis un Elena, dziediet dziesmu! Ko jūs darāt? Mēs dziedam dziesmu."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Garsijas kundze, dziediet, lūdzu, dziesmu! Ko Jūs darāt? Es dziedu dziesmu."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, skaiti šķīvjus! Ko dara Luiss? Viņš skaita šķīvjus."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis un Elena, skaitiet šķīvjus! Ko dara Luiss un Elena? Viņi skaita šķīvjus."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Garsijas kundze, skaitiet, lūdzu, šķīvjus!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, atver logu! Ko dara Luiss? Viņš atver logu."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis un Elena, atveriet logus! Ko dara Luiss un Elena? Viņi atver logus."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Garsijas kundze, atveriet, lūdzu, visus logus!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Garsijas kundze atver visus logus."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "Tas ir spogulis. Tie ir spoguļi."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "Tā ir lupata. Tās ir lupatas."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "Tā ir lāpsta. Tās ir lāpstas."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "Tā ir slota. Tās ir slotas."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "Tā ir lāpstiņa. Tās ir lāpstiņas."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "Tā ir bļoda. Tās ir bļodas."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "Tā ir istaba. Tās ir istabas."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "Tas ir krasts. Tie ir krasti."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "dziedāt",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "dziedi!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "dziediet! (draugiem)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "dziediet! (pieklājīgi)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "dziesma",
+       "ipa": "la kanTHJON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Jūs",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "skaitīt",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "kundze",
+       "ipa": "la seŅOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "atvērt",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "logs",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "visi, visas",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "spogulis",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "lupata",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "lāpsta",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "slota",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "lāpstiņa",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "bļoda",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "istaba",
+       "ipa": "la abitaTHJON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "krasts",
+       "ipa": "la oRIja"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "lūdzu",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtu c pirms a, o un u un pirms līdzskaņa izrunā kā k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtus c pirms e un i Spānijā izrunā kā th: *canción* (kanTHJON), *habitación* (abitaTHJON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtu d vārda beigās izrunā ļoti vāji: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Pavēle: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Pavēle vienam cilvēkam (*tú*) parasti ir tāda pati kā darbības vārda forma *él* tagadnē."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "dziedi!, skaiti!, atver!, atbildi!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Dažiem darbības vārdiem pavēle ir īsa, un tā jāiemācās."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "nāc! (venir), ej! (ir), dari! (hacer), ej ārā! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Pavēle: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Pavēle vairākiem draugiem: pamatformas -r vietā raksta -d. Vietniekvārdu nesaka."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "dziediet!, skaitiet!, atveriet!, atbildiet!, nāciet!, ejiet!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. Uzrunas forma *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Uzrunājot pieklājīgi, -ar darbības vārdiem galotne ir -e, -er un -ir darbības vārdiem — -a. *usted* var likt aiz darbības vārda."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "dziediet!, skaitiet!, atveriet!, atbildiet!, nāciet!, ejiet! (pieklājīgi)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Pieklājīgi vairākiem cilvēkiem pieliek -n: *¡canten!, ¡abran!*. Ar *usted* un *ustedes* darbības vārdam ir tāda pati forma kā ar *él* un *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Uzsvērtajā zilbē o vietā ir ue, tāpat kā *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "es skaitu"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "tu skaiti"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "viņš / viņa skaita"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "mēs skaitām"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "jūs skaitāt"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "viņi / viņas skaita"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vingrinājums",
+   "intro": "Nosauc pavēles formas: tu, jūs (draugiem), Jūs (pieklājīgi).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "jautāt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "atbildēt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "slavēt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "mīlēt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "skaitīt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "rādīt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "zīmēt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "rēķināt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "strādāt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "nākt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "iet — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "stāvēt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "atvērt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "dziedāt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "darīt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "ņemt — tu / jūs (draugiem) / Jūs (pieklājīgi)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

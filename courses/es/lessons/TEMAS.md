@@ -26,8 +26,24 @@ Izveidots 2026-12-17, **pārstrādāts 2026-12-18 pēc lietotāja lēmuma.**
 | Olga | Elena | Elena |
 | Max | Mario | Mario |
 | Robert | Roberto | Roberto |
+| Edgar | Eduardo | Eduardo |
+| Gertrud | Teresa | Terēza |
 | Herr / Frau Müller | señor / señora García | Garsijas kungs / kundze |
 Fräulein Müller — lems pie attiecīgās lekcijas (novecojušo „jaunkundze” neizmantot). Ja lekcijās atrodas vēl kāds vārds, pievieno šeit.
+
+## Mūsdienīgie vārdi — VIENĀDI VISĀS 21 LEKCIJĀ (lietotājs 2026-12-22)
+Novecojušos vācu kursa vārdus aizstāj ar mūsdienīgiem, un aizstājums ir viens un tas pats visās lekcijās (arī vingrinājumos un kartītēs), jo lekcijas ir saistītas.
+| Vācu kursā (LV) | Spāņu kursā (Spānija / Meksika) | Latviešu tekstā |
+|---|---|---|
+| der Federhalter (spalvaskāts) | el bolígrafo / la pluma | pildspalva |
+| die Feder (spalva) | el rotulador / el plumón | flomāsters |
+| Fräulein Müller (uzruna) | señora García | Garsijas kundze |
+| das Fräulein (lietvārds) | la joven | jauniete |
+| der Knecht (kalps) | el granjero | fermeris |
+| die Magd (kalpone) | la granjera | fermere |
+| der Wagen (rati) | el coche | automašīna |
+Paliek: der Müller (dzirnavnieks) = el molinero; die Tinte = la tinta; der Bleistift = el lápiz (zīmulis).
+Feder ≠ Bleistift, jo 9. un 11. lekcijā tie ir vienā teikumā. 4. lekcijā „die Feder ist spitz / stumpf” → „flomāsters ir sarkans / zils” (flomāsters nav smails).
 
 ## Gramatikas lapas (6) — kā vācu kursā
 1. Artikuli (kā vācu lapa: piemēri, Bieži EL, Bieži LA; DAS vietā — daudzskaitlis LOS/LAS un el agua; izņēmumi)
