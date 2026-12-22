@@ -1,0 +1,590 @@
+{
+ "id": "lesson4",
+ "title": "Lezione 4",
+ "subtitle": "Il complemento oggetto, coger, salir e gli aggettivi",
+ "intro": "Quarta lezione: il complemento oggetto, i verbi coger e salir e gli aggettivi.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoghi / frasi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Pablo viene y coge un bolígrafo.",
+       "lv": "Pablo viene e prende una penna."
+      },
+      {
+       "id": "d.2",
+       "es": "Muestra el bolígrafo.",
+       "lv": "Mostra la penna."
+      },
+      {
+       "id": "d.3",
+       "es": "Pregunta: «¿Cómo es el bolígrafo?»",
+       "lv": "Domanda: «Com’è la penna?»"
+      },
+      {
+       "id": "d.4",
+       "es": "Elena responde: «El bolígrafo es negro».",
+       "lv": "Elena risponde: «La penna è nera.»"
+      },
+      {
+       "id": "d.5",
+       "es": "¿Es blanco el bolígrafo? No, el bolígrafo no es blanco, es negro.",
+       "lv": "La penna è bianca? No, la penna non è bianca, è nera."
+      },
+      {
+       "id": "d.6",
+       "es": "María viene y coge un lápiz.",
+       "lv": "María viene e prende una matita."
+      },
+      {
+       "id": "d.7",
+       "es": "Pregunta: «¿Cómo está el lápiz?»",
+       "lv": "Domanda: «Com’è la matita?»"
+      },
+      {
+       "id": "d.8",
+       "es": "Elena responde: «El lápiz está afilado».",
+       "lv": "Elena risponde: «La matita è appuntita.»"
+      },
+      {
+       "id": "d.9",
+       "es": "¿Está despuntado el lápiz? No, el lápiz no está despuntado, está afilado.",
+       "lv": "La matita è spuntata? No, la matita non è spuntata, è appuntita."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Qué deja la niña? Deja el lápiz.",
+       "lv": "Che cosa mette giù la bambina? Mette giù la matita."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Qué coges? Cojo un cuchillo.",
+       "lv": "Che cosa prendi? Prendo un coltello."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo está el cuchillo? El cuchillo está afilado.",
+       "lv": "Com’è il coltello? Il coltello è affilato."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Está desafilado el cuchillo? No, no está desafilado, está afilado.",
+       "lv": "Il coltello è smussato? No, non è smussato, è affilato."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y el bolígrafo.",
+       "lv": "Che cosa metti giù? Metto giù il coltello, la matita e la penna."
+      },
+      {
+       "id": "d.15",
+       "es": "Después salgo y trabajo.",
+       "lv": "Poi esco e lavoro."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Parole",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "coger",
+       "lv": "prendere",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.2",
+       "es": "él coge",
+       "lv": "lui prende",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.3",
+       "es": "el bolígrafo",
+       "lv": "la penna",
+       "ipa": "el boLIgrafo"
+      },
+      {
+       "id": "v.4",
+       "es": "un bolígrafo",
+       "lv": "una penna",
+       "ipa": "un boLIgrafo"
+      },
+      {
+       "id": "v.5",
+       "es": "mostrar",
+       "lv": "mostrare",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.6",
+       "es": "muestra",
+       "lv": "mostra",
+       "ipa": "MUEStra"
+      },
+      {
+       "id": "v.7",
+       "es": "negro",
+       "lv": "nero",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.8",
+       "es": "blanco",
+       "lv": "bianco",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.9",
+       "es": "el lápiz",
+       "lv": "la matita",
+       "ipa": "el LApith"
+      },
+      {
+       "id": "v.10",
+       "es": "un lápiz",
+       "lv": "una matita",
+       "ipa": "un LApith"
+      },
+      {
+       "id": "v.11",
+       "es": "despuntado",
+       "lv": "spuntato",
+       "ipa": "despunTAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "dejar",
+       "lv": "posare, mettere giù",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.14",
+       "es": "deja",
+       "lv": "posa, mette giù",
+       "ipa": "DEha"
+      },
+      {
+       "id": "v.15",
+       "es": "la niña",
+       "lv": "la bambina",
+       "ipa": "la NIgna"
+      },
+      {
+       "id": "v.16",
+       "es": "el cuchillo",
+       "lv": "il coltello",
+       "ipa": "el kuCIio"
+      },
+      {
+       "id": "v.17",
+       "es": "un cuchillo",
+       "lv": "un coltello",
+       "ipa": "un kuCIio"
+      },
+      {
+       "id": "v.18",
+       "es": "afilado",
+       "lv": "affilato, appuntito",
+       "ipa": "afiLAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "desafilado",
+       "lv": "smussato, non affilato",
+       "ipa": "dessafiLAdo"
+      },
+      {
+       "id": "v.20",
+       "es": "después",
+       "lv": "poi, dopo",
+       "ipa": "desPUES"
+      },
+      {
+       "id": "v.21",
+       "es": "fuera",
+       "lv": "fuori",
+       "ipa": "FUEra"
+      },
+      {
+       "id": "v.22",
+       "es": "salir",
+       "lv": "uscire",
+       "ipa": "saLIR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronuncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "La lettera g davanti a e o i si pronuncia come una forte h aspirata: *coger* (koHER), *coge* (KOhe). Davanti a a, o e u suona come la g di «gatto»: *negro* (NEgro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ch si pronuncia come la c di «cena»: *cuchillo* (kuCIio)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In Spagna la lettera z si pronuncia come th nella parola inglese «think»: *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "La lettera ñ suona come gn in «bagno»: *niña* (NIgna)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. Il complemento oggetto",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Come in italiano, il nome e l’articolo non cambiano quando diventano complemento oggetto: la penna → prendo la penna."
+      },
+      {
+       "id": "g1.2",
+       "es": "El bolígrafo es negro.",
+       "lv": "La penna è nera."
+      },
+      {
+       "id": "g1.3",
+       "es": "Pablo coge el bolígrafo.",
+       "lv": "Pablo prende la penna."
+      },
+      {
+       "id": "g1.4",
+       "es": "La niña deja el cuchillo.",
+       "lv": "La bambina mette giù il coltello."
+      }
+     ],
+     "id": "g-tp"
+    },
+    {
+     "title": "2. *coger* — prendere",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Nella forma *yo* al posto di g si scrive j, perché il suono resti lo stesso: *cojo*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo cojo",
+       "lv": "io prendo"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú coges",
+       "lv": "tu prendi"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella coge",
+       "lv": "lui / lei prende"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros cogemos",
+       "lv": "noi prendiamo"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros cogéis",
+       "lv": "voi prendete"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas cogen",
+       "lv": "loro prendono"
+      }
+     ],
+     "id": "g-coger"
+    },
+    {
+     "title": "3. I pronomi",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "él",
+       "lv": "lui (maschile)"
+      },
+      {
+       "id": "g3.2",
+       "es": "ella",
+       "lv": "lei (femminile)"
+      },
+      {
+       "id": "g3.3",
+       "es": "ellos / ellas",
+       "lv": "loro (plurale)"
+      },
+      {
+       "id": "g3.4",
+       "lv": "In spagnolo non c’è il genere neutro. Parlando di una cosa, il pronome di solito non si usa: *¿Cómo es el libro? Es pequeño.*"
+      }
+     ]
+    },
+    {
+     "title": "4. *salir* — uscire",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Nella forma *yo* c’è una g: *salgo*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo salgo",
+       "lv": "io esco"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú sales",
+       "lv": "tu esci"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella sale",
+       "lv": "lui / lei esce"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros salimos",
+       "lv": "noi usciamo"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros salís",
+       "lv": "voi uscite"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas salen",
+       "lv": "loro escono"
+      }
+     ]
+    },
+    {
+     "title": "5. Gli aggettivi",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "In spagnolo l’aggettivo concorda con il nome nel genere e nel numero, come in italiano: -o al maschile, -a al femminile; al plurale si aggiunge -s."
+      },
+      {
+       "id": "g5.2",
+       "es": "el bolígrafo es pequeño",
+       "lv": "la penna è piccola"
+      },
+      {
+       "id": "g5.3",
+       "es": "la niña es pequeña",
+       "lv": "la bambina è piccola"
+      },
+      {
+       "id": "g5.4",
+       "es": "el cuchillo es pequeño",
+       "lv": "il coltello è piccolo"
+      },
+      {
+       "id": "g5.5",
+       "es": "los cuchillos son pequeños",
+       "lv": "i coltelli sono piccoli"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Gli aggettivi che terminano in -e non cambiano nel genere: *el lápiz es grande, la mesa es grande*."
+      }
+     ],
+     "id": "g-ipv"
+    },
+    {
+     "title": "6. La negazione con *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Anche con un aggettivo *no* si mette prima del verbo."
+      },
+      {
+       "id": "g6.2",
+       "es": "El bolígrafo no es blanco.",
+       "lv": "La penna non è bianca."
+      },
+      {
+       "id": "g6.3",
+       "es": "El cuchillo no está afilado.",
+       "lv": "Il coltello non è affilato."
+      }
+     ],
+     "id": "g-no"
+    },
+    {
+     "title": "7. *es* e *está*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Per una qualità permanente si dice *es*: *El bolígrafo es negro.* Per uno stato che può cambiare si dice *está*: *El cuchillo está afilado.* Per saperne di più vedi la lezione 10."
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "8. La bambina — *la niña*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "In tedesco la parola per «bambina, ragazza» è neutra (*das Mädchen*), in spagnolo è femminile: *la niña*. In spagnolo i diminutivi si formano con -ito, -ita, e il genere non cambia: *la mesa* → *la mesita* (tavolino)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduci",
+   "intro": "Di’ le frasi in spagnolo. Poi sulla scheda vedrai la risposta.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "La bambina prende una penna.",
+       "es": "La niña coge un bolígrafo."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "La penna non è bianca, è nera.",
+       "es": "El bolígrafo no es blanco, es negro."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pablo prende una matita.",
+       "es": "Pablo coge un lápiz."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Com’è la matita?",
+       "es": "¿Cómo está el lápiz?",
+       "also": [
+        "¿Cómo es el lápiz?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "La matita è appuntita?",
+       "es": "¿Está afilado el lápiz?",
+       "also": [
+        "¿El lápiz está afilado?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Prende un coltello?",
+       "es": "¿Coge un cuchillo?",
+       "also": [
+        "¿Coge él un cuchillo?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "No, prende una matita.",
+       "es": "No, coge un lápiz.",
+       "also": [
+        "No, él coge un lápiz."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mette giù la matita.",
+       "es": "Deja el lápiz.",
+       "also": [
+        "Él deja el lápiz."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Il coltello è smussato?",
+       "es": "¿Está desafilado el cuchillo?",
+       "also": [
+        "¿El cuchillo está desafilado?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "No, è affilato.",
+       "es": "No, está afilado."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Che cosa fa la bambina?",
+       "es": "¿Qué hace la niña?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Esce e lavora.",
+       "es": "Sale y trabaja.",
+       "also": [
+        "Ella sale y trabaja."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Che cosa mostra Elena?",
+       "es": "¿Qué muestra Elena?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Elena mostra un libro.",
+       "es": "Elena muestra un libro."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Com’è il libro?",
+       "es": "¿Cómo es el libro?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Il libro è piccolo.",
+       "es": "El libro es pequeño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Lezione 7",
+ "subtitle": "L’imperativo, la forma di cortesia e il plurale",
+ "intro": "Settima lezione: l’imperativo, la forma di cortesia e il plurale.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoghi / frasi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, canta una canzone! Che cosa fai? Canto una canzone."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis ed Elena, cantate una canzone! Che cosa fate? Cantiamo una canzone."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Signora García, canti una canzone, per favore! Che cosa fa Lei? Canto una canzone."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, conta i piatti! Che cosa fa Luis? Conta i piatti."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis ed Elena, contate i piatti! Che cosa fanno Luis ed Elena? Contano i piatti."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Signora García, conti i piatti, per favore!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, apri la finestra! Che cosa fa Luis? Apre la finestra."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis ed Elena, aprite le finestre! Che cosa fanno Luis ed Elena? Aprono le finestre."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Signora García, apra tutte le finestre, per favore!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "La signora García apre tutte le finestre."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "È lo specchio. Sono gli specchi."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "È lo straccio. Sono gli stracci."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "È la vanga. Sono le vanghe."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "È la scopa. Sono le scope."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "È la paletta. Sono le palette."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "È la ciotola. Sono le ciotole."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "È la stanza. Sono le stanze."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "È la riva. Sono le rive."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Parole",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "cantare",
+       "ipa": "kanTAR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "canta!",
+       "ipa": "KANta"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "cantate! (agli amici)",
+       "ipa": "kanTAD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "canti! (forma di cortesia)",
+       "ipa": "KANte usTED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "la canzone",
+       "ipa": "la kanTHION"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "Lei",
+       "ipa": "usTED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "contare",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "la signora",
+       "ipa": "la seGNOra"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "aprire",
+       "ipa": "aBRIR"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "la finestra",
+       "ipa": "la benTAna"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "tutti, tutte",
+       "ipa": "TOdos, TOdas"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "lo specchio",
+       "ipa": "el esPEho"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "lo straccio",
+       "ipa": "el TRApo"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "la vanga",
+       "ipa": "la PAla de kaBAR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "la scopa",
+       "ipa": "la esKOba"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "la paletta",
+       "ipa": "la PAla"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "la ciotola",
+       "ipa": "el KUENko"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "la stanza",
+       "ipa": "la abitaTHION"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "la riva",
+       "ipa": "la oRIia"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "per favore",
+       "ipa": "por faBOR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronuncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "La lettera c davanti a a, o e u e davanti a consonante si pronuncia k: *canta* (KANta), *escoba* (esKOba), *cuenco* (KUENko)."
+      },
+      {
+       "id": "i.2",
+       "lv": "In Spagna la lettera c davanti a e o i si pronuncia th: *canción* (kanTHION), *habitación* (abitaTHION)."
+      },
+      {
+       "id": "i.3",
+       "lv": "La lettera d alla fine della parola si pronuncia molto debolmente: *usted* (usTED), *cantad* (kanTAD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. Imperativo: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "L’imperativo rivolto a una persona (*tú*) di solito è uguale alla forma *él* del presente."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "canta!, conta!, apri!, rispondi!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Alcuni verbi hanno un imperativo breve, che va imparato a memoria."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "vieni! (venir), va’! (ir), fa’! (hacer), esci! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Imperativo: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Imperativo rivolto a più amici: al posto della -r dell’infinito si scrive -d. Il pronome non si usa."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "cantate!, contate!, aprite!, rispondete!, venite!, andate!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. La forma di cortesia *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Quando ci si rivolge a qualcuno con cortesia, i verbi in -ar hanno la desinenza -e, i verbi in -er e -ir la desinenza -a. *usted* si può mettere dopo il verbo."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "canti!, conti!, apra!, risponda!, venga!, vada! (forma di cortesia)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "Nella forma di cortesia per più persone si aggiunge -n: *¡canten!, ¡abran!*. Con *usted* e *ustedes* il verbo ha la stessa forma che con *él* e *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Nella sillaba accentata al posto di o c’è ue, come in *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "io conto"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "tu conti"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "lui / lei conta"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "noi contiamo"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "voi contate"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "loro contano"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Esercizio",
+   "intro": "Di’ le forme dell’imperativo: tu, voi (agli amici), Lei (forma di cortesia).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "domandare — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "rispondere — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "lodare — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "amare — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "contare — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "mostrare — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "disegnare — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "fare i conti — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "lavorare — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "venire — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "andare — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "stare in piedi — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "aprire — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "cantare — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "fare — tu / voi (agli amici) / Lei (forma di cortesia)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "prendere — tu / voi (agli amici) / Lei (forma di cortesia)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

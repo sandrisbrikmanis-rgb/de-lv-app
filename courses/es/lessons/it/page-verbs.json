@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "I verbi: nozioni di base",
+ "subtitle": "-ar, -er, -ir; i verbi delle lezioni 1 e 2",
+ "intro": "I verbi delle lezioni 1 e 2 e le loro forme al presente.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Tre gruppi",
+   "groups": [
+    {
+     "title": "Le desinenze",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "L’infinito dei verbi spagnoli termina in -ar, -er o -ir. Al presente la desinenza cambia a seconda di chi compie l’azione."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — cantare",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — rispondere",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — vivere",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Alcuni verbi molto usati hanno forme irregolari: *venir*, *ir*, *estar*, *hacer*, *jugar*. Bisogna impararle a memoria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "I verbi della lezione 1",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "venire"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "andare"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "stare in piedi"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "cantare"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "io vengo"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "tu vieni"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "lui / lei viene"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "noi veniamo"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "voi venite"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "loro vengono"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "io vado"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "tu vai"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "lui / lei va"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "noi andiamo"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "voi andate"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "loro vanno"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "io sto in piedi"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "tu stai in piedi"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "lui / lei sta in piedi"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "noi stiamo in piedi"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "voi state in piedi"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "loro stanno in piedi"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "io canto"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "tu canti"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "lui / lei canta"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "noi cantiamo"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "voi cantate"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "loro cantano"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "I verbi della lezione 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "giocare"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "lavorare"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "domandare, chiedere"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "rispondere"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "fare i conti"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "disegnare"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "fare"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "io gioco"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "tu giochi"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "lui / lei gioca"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "noi giochiamo"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "voi giocate"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "loro giocano"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "io lavoro"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "tu lavori"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "lui / lei lavora"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "noi lavoriamo"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "voi lavorate"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "loro lavorano"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "io domando"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "tu domandi"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "lui / lei domanda"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "noi domandiamo"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "voi domandate"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "loro domandano"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "io rispondo"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "tu rispondi"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "lui / lei risponde"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "noi rispondiamo"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "voi rispondete"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "loro rispondono"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "io faccio i conti"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "tu fai i conti"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "lui / lei fa i conti"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "noi facciamo i conti"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "voi fate i conti"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "loro fanno i conti"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "io disegno"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "tu disegni"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "lui / lei disegna"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "noi disegniamo"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "voi disegnate"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "loro disegnano"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "io faccio"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "tu fai"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "lui / lei fa"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "noi facciamo"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "voi fate"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "loro fanno"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

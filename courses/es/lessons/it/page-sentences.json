@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "La costruzione della frase",
+ "subtitle": "¿ ? ¡ !, la domanda, no",
+ "intro": "In spagnolo la domanda si riconosce dai punti interrogativi e dall’intonazione. Il verbo sta spesso all’inizio, ma l’ordine delle parole può anche restare quello della frase affermativa.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "I segni ¿ ? e ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "In spagnolo il punto interrogativo e il punto esclamativo si scrivono anche all’inizio della frase, capovolti: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Vieni?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Canta!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "La domanda",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Nella domanda l’ordine delle parole può restare lo stesso oppure il verbo passa all’inizio. Come in italiano, non serve nessuna parola speciale."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Tu vieni."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Vieni?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Vieni?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "Lui canta."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Lui canta?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Stai in piedi? Sì, sto in piedi."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Andate? Sì, andiamo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Il pronome spesso si omette",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "La desinenza del verbo mostra già chi compie l’azione, perciò *yo*, *tú*, *él* … spesso si omettono. Si usano quando si vuole sottolineare qualcosa o essere più chiari."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Canto."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Vieni?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "Lui canta, ma lei lavora."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Domande con una parola interrogativa",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Se la domanda inizia con una parola interrogativa (*¿qué?*, *¿quién?* …), il verbo sta subito dopo. La parola interrogativa ha sempre l’accento grafico."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Che cosa fai?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Che cosa fa lui?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Che cosa fa lei?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Che cosa fanno loro?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Chi canta?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "La negazione con *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* sta prima del verbo, come «non» in italiano (in tedesco *nicht* sta dopo)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Non gioco."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo non domanda."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "Lui non viene."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Non cantano."
+      },
+      {
+       "id": "n.5",
+       "lv": "Nella risposta sia «no» sia «non» si dicono *no*, perciò spesso ci sono due *no*: *¿Juegas? No, no juego.* — Giochi? No, non gioco."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Frasi della lezione 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Giochi? No, non gioco, lavoro."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo non domanda, lavora."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Lavori? No, non lavoro, canto."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Che cosa fa Pablo? Gioca."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Che cosa fa María? Canta."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo gioca, ma María canta."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Cantate? No, non cantiamo, lavoriamo."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Che cosa fanno Pablo e María? Domandano. Non rispondono."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Chi lavora? Noi lavoriamo. Facciamo i conti e disegniamo."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Vengono, domandano, rispondono, lavorano, giocano, cantano e vanno."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

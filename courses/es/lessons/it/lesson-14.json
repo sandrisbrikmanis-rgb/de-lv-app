@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Lezione 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Quattordicesima lezione: tener que (dovere), querer (volere) e gustar (piacere).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Testo / Lettura",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Io devo studiare perché voglio fare progressi."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Tu devi studiare perché vuoi fare progressi."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Lui deve studiare perché vuole fare progressi."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Lei deve studiare perché vuole fare progressi."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Il bambino deve studiare perché vuole fare progressi."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Noi dobbiamo studiare perché vogliamo fare progressi."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Voi dovete studiare perché volete fare progressi."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Loro devono studiare perché vogliono fare progressi."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Io non voglio mangiare la minestra perché non mi piace."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Tu non vuoi mangiare la minestra perché non ti piace."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Lui non vuole mangiare la minestra perché non gli piace."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Lei non vuole mangiare la minestra perché non le piace."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Il bambino non vuole mangiare la minestra perché non gli piace."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Noi non vogliamo mangiare la minestra perché non ci piace."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Voi non volete mangiare la minestra perché non vi piace."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Loro non vogliono mangiare la minestra perché a loro non piace."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vocaboli",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "dovere, essere necessario",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "io devo"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "tu devi"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "lui deve"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "lei deve"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "noi dobbiamo"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "voi dovete"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "loro devono"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "studiare, imparare",
+       "ipa": "estuDIAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "andare avanti, fare progressi",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "volere",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "io voglio"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "tu vuoi"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "lui vuole"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "lei vuole"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "noi vogliamo"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "voi volete"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "loro vogliono"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "piacere",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "mi piace",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "non mi piace",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "la minestra",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "mangiare",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "mi, a me",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "ti, a te",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "gli, a lui; le, a lei",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "ci, a noi",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "vi, a voi",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "gli, a loro",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "perché, poiché",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "oggi",
+       "ipa": "oi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "comprare",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*tener que* — dovere",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + infinito significa «dovere», «essere necessario». «Devo studiare», «devi scrivere» in spagnolo si dicono: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "io devo studiare"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "tu devi studiare"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "lui / lei deve studiare"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "noi dobbiamo studiare"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "voi dovete studiare"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "loro devono studiare"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — volere",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Nella sillaba accentata al posto di e c’è ie, come in *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "io voglio"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "tu vuoi"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "lui / lei vuole"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "noi vogliamo"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "voi volete"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "loro vogliono"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — piacere",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* si usa come l’italiano «piacere»: la persona a cui piace qualcosa è *me, te, le, nos, os, les* (a me, a te, a lui ...), mentre ciò che piace è il soggetto della frase."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Mi piace la minestra."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Non gli piace la minestra."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Ci piacciono i fiori."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Se ciò che piace è al plurale, si dice *gustan*, come «piacciono» in italiano."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Importante",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In italiano diciamo «devo studiare», «devi scrivere», «deve venire». In frasi come queste lo spagnolo usa *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Devo studiare."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Devi scrivere la lettera."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Oggi lui deve venire."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronuncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Le lettere qu si pronunciano k: *querer* (keRER), *quiero* (KIEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "La lettera g davanti a a, o e u suona come la g di «gatto»: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In Spagna la lettera z si pronuncia th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "La lettera h non si pronuncia, e oy suona come oi in «poi»: *hoy* (oi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduci",
+   "intro": "Di’ le frasi in spagnolo. Poi sulla scheda vedrai la risposta.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Chi vuole studiare con impegno?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Tutti gli alunni vogliono studiare con impegno.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Chi deve venire oggi?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Devo venire oggi.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Devi scrivere la lettera.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Chi deve studiare con impegno?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Gli alunni devono studiare con impegno.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Non voglio mangiare la minestra perché non mi piace.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Chi vuole mangiare la minestra?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel vuole mangiare la minestra.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Chi deve leggere il libro?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Il fratello deve leggere il libro.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Non voglio cantare.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Il padre deve comprare un tavolo.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

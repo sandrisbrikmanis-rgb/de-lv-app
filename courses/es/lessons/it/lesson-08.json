@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Lezione 8",
+ "subtitle": "I verbi riflessivi, e → i / ie e a davanti alle persone",
+ "intro": "Ottava lezione: i verbi riflessivi, e → i ed e → ie, a davanti alle persone e le professioni.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoghi / frasi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "Il maestro viene. Tutti gli alunni si alzano e salutano il maestro. Dicono: «Buongiorno, signor maestro!»"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "Il maestro saluta gli alunni e dice: «Bambini, sedetevi!»"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "Gli alunni si siedono e prendono i libri e i quaderni."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "Il maestro domanda agli alunni, ma Pablo parla molto piano."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "Il maestro dice: «Pablo, non parlare piano, parla forte!»"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Ora Pablo parla forte, tutti gli alunni parlano forte."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "Il maestro dice: «Luis, prendi il libro e leggi!»"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Luis non legge bene, legge male."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Due alunni non leggono ad alta voce. Leggono a bassa voce."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "Il maestro dice: «Leggete ad alta voce e chiaramente!»"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Ora tutti gli alunni leggono ad alta voce e chiaramente."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Poi gli alunni scrivono."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Infine il maestro racconta una storia e gli alunni ascoltano."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "È l’operaio. Sono due operai."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "È il mugnaio. Sono tre mugnai."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "È il falegname. Sono alcuni falegnami."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "È il panettiere. Sono molti panettieri."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "È il sarto. Sono i sarti."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "È il giardiniere. Sono i giardinieri."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "È un calzolaio. Sono calzolai."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Parole",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "tutti",
+       "ipa": "TOdos"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "alzarsi",
+       "ipa": "lebanTARse"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "si alzano",
+       "ipa": "se leBANtan"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "salutare",
+       "ipa": "saluDAR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "buongiorno",
+       "ipa": "BUEnos DIas"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "buono",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "il mattino",
+       "ipa": "la maGNAna"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "il signore",
+       "ipa": "el seGNOR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "i bambini",
+       "ipa": "los NIgnos"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "sedetevi!",
+       "ipa": "senTAos"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "loro si siedono",
+       "ipa": "se SIENtan"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "dire",
+       "ipa": "deTHIR"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "dice",
+       "ipa": "DIthe"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "parlare",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "lui parla",
+       "ipa": "Abla"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "molto",
+       "ipa": "mui"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "piano, a bassa voce",
+       "ipa": "en both BAha"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "forte, ad alta voce",
+       "ipa": "en both ALta"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "ora",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "leggere",
+       "ipa": "leER"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "leggi!",
+       "ipa": "LEe"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "chiaramente, in modo comprensibile",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "scrivere",
+       "ipa": "eskriBIR"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "infine, finalmente",
+       "ipa": "por fin"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "raccontare; anche contare",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "la storia, il racconto",
+       "ipa": "la isTORia"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "ascoltare",
+       "ipa": "eskuCIAR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "loro ascoltano",
+       "ipa": "esKUcian"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "molti",
+       "ipa": "MUcios"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "l’operaio",
+       "ipa": "el oBREro"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "il mugnaio",
+       "ipa": "el moliNEro"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "il falegname",
+       "ipa": "el karpinTEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "il panettiere",
+       "ipa": "el panaDEro"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "il sarto",
+       "ipa": "el SAStre"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "il giardiniere",
+       "ipa": "el hardiNEro"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "il calzolaio",
+       "ipa": "el thapaTEro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronuncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Le lettere ll e y davanti a vocale suonano quasi come la i di «ieri»; alla fine di *muy* (mui) la y suona come i."
+      },
+      {
+       "id": "i.2",
+       "lv": "La lettera h è muta anche all’interno della parola: *ahora* (aOra)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In Spagna la lettera c davanti a e o i e la lettera z si pronunciano th: *decir* (deTHIR), *voz* (both), *zapatero* (thapaTEro)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Due vocali vicine di solito formano due sillabe: *leer* (le-ER), *lee* (LE-e)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. e → i ed e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "In alcuni verbi, nella sillaba accentata, al posto di e c’è i o ie. Nelle forme *nosotros* e *vosotros* l’accento cade sulla desinenza e la e resta."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "io dico"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "tu dici"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "lui / lei dice"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "noi diciamo"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "voi dite"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "loro dicono"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* è irregolare: *yo digo*. Allo stesso modo e → ie: *sentarse* — *me siento*, *te sientas* (lezione 6)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Verbi in -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "I verbi in -ir hanno le desinenze -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "io scrivo"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "tu scrivi"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "lui / lei scrive"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "noi scriviamo"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "voi scrivete"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "loro scrivono"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. I verbi riflessivi",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Anche in italiano i verbi riflessivi si usano con mi, ti, si, ci, vi, si: alzarsi, mi alzo. In spagnolo al verbo si aggiungono *me, te, se, nos, os, se* — come con *sentarse* nella lezione 6."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "io mi alzo"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "tu ti alzi"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "lui / lei si alza"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "noi ci alziamo"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "voi vi alzate"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "loro si alzano"
+      },
+      {
+       "id": "g3.7",
+       "lv": "All’imperativo *te, os, se* si scrivono uniti al verbo: *¡siéntate!* (tu), *¡sentaos!* (voi), *¡siéntese!* (Lei, forma di cortesia)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. L’imperativo",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "parla!, leggi!, scrivi!, di’!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "parlate!, leggete!, scrivete!, dite!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "L’imperativo negativo ha un’altra forma: *¡No hables bajo!* — Non parlare piano! Per ora impara questa forma come una frase fatta."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — contare e raccontare",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* significa sia contare sia raccontare: *cuenta los platos* — conta i piatti; *cuenta una historia* — racconta una storia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Esercizio",
+   "intro": "Davanti a una persona si mette *a* (*al*, *a la*), davanti a una cosa solo l’articolo.",
+   "groups": [
+    {
+     "title": "Inserisci *al*, *a la*, *el* o *la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduci",
+   "intro": "Di’ le frasi in spagnolo. Poi sulla scheda vedrai la risposta.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Saluta il maestro e la maestra!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Chi saluti?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Saluto la giovane.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Aprite tutte le finestre!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Apriamo tutte le finestre.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hai aperto la finestra?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "No, non ho aperto la finestra.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Tutti gli alunni si siedono.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablo, siediti!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Bambini, sedetevi!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Non parlare piano!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Come parla lui?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Tutti gli alunni parlano ad alta voce.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Chi legge ad alta voce?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "L’alunna legge ad alta voce e chiaramente.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Leggi bene!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Leggete bene!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Luis scrive bene, ma Ana scrive male.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Signora García, per favore, canti una canzone!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Signor maestro, per favore, si sieda!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

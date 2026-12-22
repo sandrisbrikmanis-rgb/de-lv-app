@@ -1,0 +1,504 @@
+{
+ "id": "pageConsonants",
+ "title": "Consonanti e gruppi di lettere",
+ "subtitle": "h, j, g, c, z, qu, ll, ñ, r, b/v, ch",
+ "intro": "Alcune consonanti e alcuni gruppi di lettere spagnoli suonano in modo diverso da come si aspetta un italiano. Ecco gli esempi più importanti per i principianti.",
+ "sections": [
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "In spagnolo la lettera h non si pronuncia."
+      },
+      {
+       "id": "h.1",
+       "es": "hola",
+       "lv": "ciao",
+       "ipa": "Ola"
+      },
+      {
+       "id": "h.2",
+       "es": "hombre",
+       "lv": "l’uomo",
+       "ipa": "OMbre"
+      },
+      {
+       "id": "h.3",
+       "es": "hacer",
+       "lv": "fare",
+       "ipa": "aTHER"
+      },
+      {
+       "id": "h.4",
+       "es": "ahora",
+       "lv": "ora",
+       "ipa": "aOra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "j",
+   "title": "j, ge, gi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "La lettera j, e la g davanti a e o i, suonano come una forte h aspirata, pronunciata in fondo alla bocca. In italiano questo suono non esiste; tra parentesi lo scriviamo h."
+      },
+      {
+       "id": "j.1",
+       "es": "jugar",
+       "lv": "giocare",
+       "ipa": "huGAR"
+      },
+      {
+       "id": "j.2",
+       "es": "hijo",
+       "lv": "figlio",
+       "ipa": "Iho"
+      },
+      {
+       "id": "j.3",
+       "es": "gente",
+       "lv": "gente",
+       "ipa": "HENte"
+      },
+      {
+       "id": "j.4",
+       "es": "girar",
+       "lv": "girare",
+       "ipa": "hiRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "ga, go, gu, gue, gui, güe",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Davanti a a, o, u e davanti a consonante la g suona come in «gatto». Nei gruppi gue e gui la u non si pronuncia (come in «ghe» e «ghi»); se la u si deve pronunciare, si scrive ü."
+      },
+      {
+       "id": "g.1",
+       "es": "gato",
+       "lv": "gatto",
+       "ipa": "GAto"
+      },
+      {
+       "id": "g.2",
+       "es": "gusta",
+       "lv": "piace",
+       "ipa": "GUSta"
+      },
+      {
+       "id": "g.3",
+       "es": "seguir",
+       "lv": "seguire",
+       "ipa": "seGHIR"
+      },
+      {
+       "id": "g.4",
+       "es": "guitarra",
+       "lv": "chitarra",
+       "ipa": "ghiTArra"
+      },
+      {
+       "id": "g.5",
+       "es": "pingüino",
+       "lv": "pinguino",
+       "ipa": "pinGUIno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c e z",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "ca, co, cu suonano come in italiano, con il suono k. In Spagna ce, ci e z si pronunciano con la punta della lingua tra i denti, come th nella parola inglese «think»; tra parentesi li scriviamo th."
+      },
+      {
+       "id": "c.1",
+       "es": "casa",
+       "lv": "la casa",
+       "ipa": "KAssa"
+      },
+      {
+       "id": "c.2",
+       "es": "cuchillo",
+       "lv": "il coltello",
+       "ipa": "kuCIio"
+      },
+      {
+       "id": "c.3",
+       "es": "cinco",
+       "lv": "cinque",
+       "ipa": "THINko"
+      },
+      {
+       "id": "c.4",
+       "es": "cereza",
+       "lv": "la ciliegia",
+       "ipa": "theREtha"
+      },
+      {
+       "id": "c.5",
+       "es": "zapato",
+       "lv": "scarpa",
+       "ipa": "thaPAto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "qu",
+   "title": "qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "qu suona come k e la u non si pronuncia (in tedesco qu suona come kv, in italiano la u si sente, come in «quando»)."
+      },
+      {
+       "id": "q.1",
+       "es": "que",
+       "lv": "che",
+       "ipa": "ke"
+      },
+      {
+       "id": "q.2",
+       "es": "quién",
+       "lv": "chi?",
+       "ipa": "kien"
+      },
+      {
+       "id": "q.3",
+       "es": "aquí",
+       "lv": "qui",
+       "ipa": "aKI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ll",
+   "title": "ll e y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.0",
+       "lv": "ll e y davanti a vocale suonano come la i di «ieri». La parola *y* (e) suona come i."
+      },
+      {
+       "id": "l.1",
+       "es": "llamar",
+       "lv": "chiamare",
+       "ipa": "iaMAR"
+      },
+      {
+       "id": "l.2",
+       "es": "calle",
+       "lv": "via, strada",
+       "ipa": "KAie"
+      },
+      {
+       "id": "l.3",
+       "es": "yo",
+       "lv": "es",
+       "ipa": "perché, poiché"
+      },
+      {
+       "id": "l.4",
+       "es": "playa",
+       "lv": "spiaggia",
+       "ipa": "PLAia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "n",
+   "title": "ñ",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "ñ suona come gn in «bagno»."
+      },
+      {
+       "id": "n.1",
+       "es": "niño",
+       "lv": "il bambino",
+       "ipa": "NIgno"
+      },
+      {
+       "id": "n.2",
+       "es": "año",
+       "lv": "l’anno",
+       "ipa": "Agno"
+      },
+      {
+       "id": "n.3",
+       "es": "España",
+       "lv": "Spagna",
+       "ipa": "esPAgna"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r e rr",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Una sola r all’interno della parola è una sola vibrazione della lingua. rr e la r all’inizio della parola sono più vibrazioni. Questo cambia il significato, come in italiano «caro» e «carro»."
+      },
+      {
+       "id": "r.1",
+       "es": "pero",
+       "lv": "ma",
+       "ipa": "PEro"
+      },
+      {
+       "id": "r.2",
+       "es": "perro",
+       "lv": "cane",
+       "ipa": "PErro"
+      },
+      {
+       "id": "r.3",
+       "es": "caro",
+       "lv": "caro",
+       "ipa": "KAro"
+      },
+      {
+       "id": "r.4",
+       "es": "carro",
+       "lv": "carro",
+       "ipa": "KArro"
+      },
+      {
+       "id": "r.5",
+       "es": "rojo",
+       "lv": "rosso",
+       "ipa": "RRoho"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bv",
+   "title": "b e v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "b e v suonano allo stesso modo, come la b italiana. Tra vocali le labbra non si chiudono del tutto, perciò il suono è più dolce."
+      },
+      {
+       "id": "b.1",
+       "es": "vaso",
+       "lv": "bicchiere",
+       "ipa": "BAsso"
+      },
+      {
+       "id": "b.2",
+       "es": "bueno",
+       "lv": "buono",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "b.3",
+       "es": "vivir",
+       "lv": "vivere",
+       "ipa": "biBIR"
+      },
+      {
+       "id": "b.4",
+       "es": "lobo",
+       "lv": "lupo",
+       "ipa": "LObo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch suona come la c di «cena» e «ciao»."
+      },
+      {
+       "id": "ch.1",
+       "es": "chico",
+       "lv": "ragazzo",
+       "ipa": "CIko"
+      },
+      {
+       "id": "ch.2",
+       "es": "leche",
+       "lv": "il latte",
+       "ipa": "LEce"
+      },
+      {
+       "id": "ch.3",
+       "es": "noche",
+       "lv": "la notte",
+       "ipa": "NOce"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "d",
+   "title": "d e s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "La d alla fine della parola e tra vocali è molto dolce. La s suona sempre come in «sole», mai sonora come nella parola tedesca *Rose* (rosa)."
+      },
+      {
+       "id": "d.1",
+       "es": "usted",
+       "lv": "Lei",
+       "ipa": "usTED"
+      },
+      {
+       "id": "d.2",
+       "es": "nada",
+       "lv": "niente",
+       "ipa": "NAda"
+      },
+      {
+       "id": "d.3",
+       "es": "rosa",
+       "lv": "rosa",
+       "ipa": "RRossa"
+      },
+      {
+       "id": "d.4",
+       "es": "mesa",
+       "lv": "il tavolo",
+       "ipa": "MEssa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x di solito suona come ks. Nella parola *México* la x si pronuncia h."
+      },
+      {
+       "id": "x.1",
+       "es": "taxi",
+       "lv": "taxi",
+       "ipa": "TAKsi"
+      },
+      {
+       "id": "x.2",
+       "es": "examen",
+       "lv": "esame",
+       "ipa": "ekSAmen"
+      },
+      {
+       "id": "x.3",
+       "es": "México",
+       "lv": "Messico",
+       "ipa": "MEhiko"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Riepilogo",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*h* → non si pronuncia"
+      },
+      {
+       "id": "s.2",
+       "lv": "*j*, *ge*, *gi* → h (aspirata)"
+      },
+      {
+       "id": "s.3",
+       "lv": "*ce*, *ci*, *z* → th"
+      },
+      {
+       "id": "s.4",
+       "lv": "*qu* → k"
+      },
+      {
+       "id": "s.5",
+       "lv": "*ll*, *y* → i di «ieri»"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ñ* → gn"
+      },
+      {
+       "id": "s.7",
+       "lv": "*rr* → più vibrazioni della lingua"
+      },
+      {
+       "id": "s.8",
+       "lv": "*v* → b"
+      },
+      {
+       "id": "s.9",
+       "lv": "*ch* → c di «cena»"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

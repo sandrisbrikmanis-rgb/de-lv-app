@@ -1,0 +1,545 @@
+{
+ "id": "lesson3",
+ "title": "Lezione 3",
+ "subtitle": "Dialoghi, parole, pronuncia, grammatica e traduzione",
+ "intro": "Terza lezione: dialoghi, parole, pronuncia, grammatica e traduzione.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoghi / frasi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Quién hace cuentas y dibuja? Nosotros hacemos cuentas y dibujamos.",
+       "lv": "Chi fa i conti e disegna? Noi facciamo i conti e disegniamo."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Quién viene? Pablo y Ana vienen.",
+       "lv": "Chi viene? Vengono Pablo e Ana."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Qué hay aquí? Aquí hay una mesa.",
+       "lv": "Che cosa c’è qui? Qui c’è un tavolo."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Qué hay allí? Allí hay un banco.",
+       "lv": "Che cosa c’è là? Là c’è una panca."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué hay aquí? Aquí hay un libro.",
+       "lv": "Che cosa c’è qui? Qui c’è un libro."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Qué hay allí? Allí hay un cuaderno.",
+       "lv": "Che cosa c’è là? Là c’è un quaderno."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Qué cuelga aquí? Aquí cuelga un cuadro.",
+       "lv": "Che cosa è appeso qui? Qui è appeso un quadro."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Qué cuelga allí? Allí cuelga una pizarra.",
+       "lv": "Che cosa è appeso là? Là è appesa una lavagna."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Cómo es el libro? El libro es grueso.",
+       "lv": "Com’è il libro? Il libro è spesso."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Cómo es el cuaderno? El cuaderno es fino.",
+       "lv": "Com’è il quaderno? Il quaderno è sottile."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Cómo es el banco? El banco es bajo.",
+       "lv": "Com’è la panca? La panca è bassa."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo es la mesa? La mesa es alta.",
+       "lv": "Com’è il tavolo? Il tavolo è alto."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Parole",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "quién",
+       "lv": "chi (per le persone)",
+       "ipa": "kien"
+      },
+      {
+       "id": "v.2",
+       "es": "qué",
+       "lv": "che cosa (per le cose)",
+       "ipa": "ke"
+      },
+      {
+       "id": "v.3",
+       "es": "aquí",
+       "lv": "qui",
+       "ipa": "aKI"
+      },
+      {
+       "id": "v.4",
+       "es": "allí",
+       "lv": "là",
+       "ipa": "aII"
+      },
+      {
+       "id": "v.5",
+       "es": "la mesa",
+       "lv": "il tavolo",
+       "ipa": "la MEssa"
+      },
+      {
+       "id": "v.6",
+       "es": "una mesa",
+       "lv": "il tavolo",
+       "ipa": "Una MEssa"
+      },
+      {
+       "id": "v.7",
+       "es": "el banco",
+       "lv": "la panca",
+       "ipa": "el BANko"
+      },
+      {
+       "id": "v.8",
+       "es": "un banco",
+       "lv": "la panca",
+       "ipa": "un BANko"
+      },
+      {
+       "id": "v.9",
+       "es": "hay",
+       "lv": "c’è, ci sono",
+       "ipa": "ai"
+      },
+      {
+       "id": "v.10",
+       "es": "¿hay un libro aquí?",
+       "lv": "c’è un libro qui?",
+       "ipa": "ai un LIbro aKI"
+      },
+      {
+       "id": "v.11",
+       "es": "el libro",
+       "lv": "il libro",
+       "ipa": "el LIbro"
+      },
+      {
+       "id": "v.12",
+       "es": "un libro",
+       "lv": "il libro",
+       "ipa": "un LIbro"
+      },
+      {
+       "id": "v.13",
+       "es": "colgar",
+       "lv": "essere appeso, pendere",
+       "ipa": "kolGAR"
+      },
+      {
+       "id": "v.14",
+       "es": "cuelga",
+       "lv": "è appeso, pende",
+       "ipa": "KUELga"
+      },
+      {
+       "id": "v.15",
+       "es": "el cuadro",
+       "lv": "il quadro",
+       "ipa": "el KUAdro"
+      },
+      {
+       "id": "v.16",
+       "es": "un cuadro",
+       "lv": "il quadro",
+       "ipa": "un KUAdro"
+      },
+      {
+       "id": "v.17",
+       "es": "la pizarra",
+       "lv": "la lavagna",
+       "ipa": "la piTHArra"
+      },
+      {
+       "id": "v.18",
+       "es": "una pizarra",
+       "lv": "la lavagna",
+       "ipa": "Una piTHArra"
+      },
+      {
+       "id": "v.19",
+       "es": "¿cómo es?",
+       "lv": "com’è?",
+       "ipa": "KOmo es"
+      },
+      {
+       "id": "v.20",
+       "es": "es",
+       "lv": "ir",
+       "ipa": "es"
+      },
+      {
+       "id": "v.21",
+       "es": "grueso",
+       "lv": "spesso, grosso",
+       "ipa": "GRUEsso"
+      },
+      {
+       "id": "v.22",
+       "es": "el cuaderno",
+       "lv": "il quaderno",
+       "ipa": "el kuaDERno"
+      },
+      {
+       "id": "v.23",
+       "es": "un cuaderno",
+       "lv": "il quaderno",
+       "ipa": "un kuaDERno"
+      },
+      {
+       "id": "v.24",
+       "es": "fino",
+       "lv": "sottile",
+       "ipa": "FIno"
+      },
+      {
+       "id": "v.25",
+       "es": "bajo",
+       "lv": "basso",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.26",
+       "es": "alto",
+       "lv": "alto",
+       "ipa": "ALto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronuncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "La lettera h non si pronuncia, come in italiano «ho», e ay suona come ai in «mai»: *hay* (ai)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ue e ua si pronunciano velocemente, in una sola sillaba: *grueso* (GRUEsso), *cuelga* (KUELga), *cuadro* (KUAdro)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Le lettere rr si pronunciano con più vibrazioni della lingua, come in «carro». In Spagna la lettera z si pronuncia come th nella parola inglese «think»: *pizarra* (piTHArra)."
+      },
+      {
+       "id": "i.4",
+       "lv": "La lettera j si pronuncia come una forte h aspirata: *bajo* (BAho)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. Il soggetto",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Il soggetto risponde alla domanda *¿quién?* o *¿qué?*. Con *quién* si chiede delle persone, con *qué* delle cose."
+      },
+      {
+       "id": "g1.2",
+       "es": "¿Quién canta? — Ella canta.",
+       "lv": "Chi canta? — Lei canta."
+      },
+      {
+       "id": "g1.3",
+       "es": "¿Qué hay aquí? — Aquí hay un libro.",
+       "lv": "Che cosa c’è qui? — Qui c’è un libro."
+      }
+     ]
+    },
+    {
+     "title": "2. Gli articoli",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "In spagnolo, come in italiano, il nome ha due generi: maschile e femminile. Davanti al nome di solito sta l’articolo. Il genere spesso coincide con quello italiano, ma non sempre: *la mesa* — il tavolo, *el banco* — la panca."
+      },
+      {
+       "id": "g2.2",
+       "es": "el libro — los libros",
+       "lv": "articolo determinativo, maschile"
+      },
+      {
+       "id": "g2.3",
+       "es": "la mesa — las mesas",
+       "lv": "articolo determinativo, femminile"
+      },
+      {
+       "id": "g2.4",
+       "es": "un libro — unos libros",
+       "lv": "articolo indeterminativo, maschile: un libro — alcuni libri"
+      },
+      {
+       "id": "g2.5",
+       "es": "una mesa — unas mesas",
+       "lv": "articolo indeterminativo, femminile: un tavolo — alcuni tavoli"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Per saperne di più sugli articoli vedi la pagina di grammatica «Gli articoli»."
+      }
+     ]
+    },
+    {
+     "title": "3. I nomi propri",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Davanti ai nomi propri non si usa l’articolo."
+      },
+      {
+       "id": "g3.2",
+       "es": "Luis juega, pero María canta.",
+       "lv": "Luis gioca, ma María canta."
+      }
+     ]
+    },
+    {
+     "title": "4. La posizione del verbo",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Nella frase affermativa di solito viene prima il soggetto, poi il verbo. Se la frase inizia con *aquí* o *allí*, il verbo spesso segue subito dopo."
+      },
+      {
+       "id": "g4.2",
+       "es": "Aquí cuelga un cuadro.",
+       "lv": "Qui è appeso un quadro."
+      },
+      {
+       "id": "g4.3",
+       "es": "El cuadro cuelga aquí.",
+       "lv": "Il quadro è appeso qui."
+      }
+     ]
+    },
+    {
+     "title": "5. stare in piedi / trovarsi / essere appeso",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "In tedesco si dice se un oggetto sta in piedi, è disteso o è appeso. In spagnolo di solito si dice semplicemente *hay* — c’è, ci sono."
+      },
+      {
+       "id": "g5.2",
+       "es": "Aquí hay una mesa.",
+       "lv": "Qui c’è un tavolo."
+      },
+      {
+       "id": "g5.3",
+       "es": "Aquí hay un libro.",
+       "lv": "Qui c’è un libro."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Se l’oggetto è appeso, si può dire *cuelga*."
+      },
+      {
+       "id": "g5.5",
+       "es": "Allí cuelga una pizarra.",
+       "lv": "Là è appesa una lavagna."
+      },
+      {
+       "id": "g5.6",
+       "lv": "Dopo *hay* di solito si usa *un* o *una*, non *el* o *la*. La forma *hay* non cambia neanche al plurale, a differenza dell’italiano (c’è, ci sono): *hay dos libros*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduci",
+   "intro": "Di’ le frasi in spagnolo. Poi sulla scheda vedrai la risposta.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Fai i conti?",
+       "es": "¿Haces cuentas?",
+       "also": [
+        "¿Tú haces cuentas?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "No, non faccio i conti, disegno.",
+       "es": "No, no hago cuentas, dibujo."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Che cosa c’è là?",
+       "es": "¿Qué hay allí?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Là c’è un tavolo.",
+       "es": "Allí hay una mesa."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Che cosa c’è qui?",
+       "es": "¿Qué hay aquí?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Qui c’è un libro.",
+       "es": "Aquí hay un libro."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Il libro è sottile?",
+       "es": "¿Es fino el libro?",
+       "also": [
+        "¿El libro es fino?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "No, il libro è spesso.",
+       "es": "No, el libro es grueso."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Che cosa è sottile?",
+       "es": "¿Qué es fino?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Il quaderno è sottile.",
+       "es": "El cuaderno es fino."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Com’è la panca?",
+       "es": "¿Cómo es el banco?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "La panca è bassa.",
+       "es": "El banco es bajo."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Com’è il tavolo?",
+       "es": "¿Cómo es la mesa?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Il tavolo è alto.",
+       "es": "La mesa es alta."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "C’è un quaderno là?",
+       "es": "¿Hay un cuaderno allí?",
+       "also": [
+        "¿Allí hay un cuaderno?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Sì, là c’è un quaderno.",
+       "es": "Sí, allí hay un cuaderno."
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Pablo viene?",
+       "es": "¿Viene Pablo?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "No, Pablo non viene, sta in piedi.",
+       "es": "No, Pablo no viene, está de pie."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Che cosa è appeso qui?",
+       "es": "¿Qué cuelga aquí?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Qui è appeso un quadro.",
+       "es": "Aquí cuelga un cuadro."
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Che cosa è appeso là?",
+       "es": "¿Qué cuelga allí?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Là è appesa una lavagna.",
+       "es": "Allí cuelga una pizarra."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

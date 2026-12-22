@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Pronuncia: le vocali e l’accento",
+ "subtitle": "a, e, i, o, u; l’accento; i dittonghi",
+ "intro": "In spagnolo ci sono solo cinque vocali, e suonano sempre brevi e chiare. La cosa più importante è sapere quale sillaba è accentata.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Le vocali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Le vocali spagnole non si allungano mai, mentre in italiano la vocale accentata è spesso più lunga, come in «casa» o «pane». La lunghezza della vocale non cambia il significato. Tra parentesi la sillaba accentata è scritta in maiuscolo."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "la casa",
+       "ipa": "KAssa"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "il tavolo",
+       "ipa": "MEssa"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "il libro",
+       "ipa": "LIbro"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "occhio",
+       "ipa": "Oho"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "uno",
+       "ipa": "Uno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Dove cade l’accento?",
+   "groups": [
+    {
+     "title": "1. La parola termina in vocale, n o s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "L’accento cade sulla penultima sillaba."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "la casa",
+       "ipa": "KAssa"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "loro parlano",
+       "ipa": "Ablan"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "libri",
+       "ipa": "LIbros"
+      }
+     ]
+    },
+    {
+     "title": "2. La parola termina in un’altra consonante",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "L’accento cade sull’ultima sillaba."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "parlare",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "la città",
+       "ipa": "thiuDAD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "carta",
+       "ipa": "paPEL"
+      }
+     ]
+    },
+    {
+     "title": "3. L’accento grafico",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Se la parola non segue le regole 1 e 2, sulla vocale accentata si scrive l’accento (´)."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "caffè",
+       "ipa": "kaFE"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "la matita",
+       "ipa": "LApith"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "l’albero",
+       "ipa": "ARbol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "la canzone",
+       "ipa": "kanTHION"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "L’accento grafico cambia il significato",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "tu — tuo"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "lui — articolo"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "sì — se"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "io so — si, sé"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "che cosa? — che"
+      },
+      {
+       "id": "z.6",
+       "lv": "Le parole interrogative nelle domande hanno sempre l’accento grafico: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "I dittonghi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "Se i o u stanno accanto ad a, e oppure o, le due vocali formano una sola sillaba."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "c’è, ci sono",
+       "ipa": "ai"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "sei",
+       "ipa": "seis"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "oggi",
+       "ipa": "oi"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "auto",
+       "ipa": "Auto"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Europa",
+       "ipa": "euROpa"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "lui viene",
+       "ipa": "BIEne"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "la porta",
+       "ipa": "PUERta"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "grazie",
+       "ipa": "GRAthias"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radio",
+       "ipa": "RRAdio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Due vocali separate",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Se sulla i o sulla u c’è l’accento grafico, le due vocali formano sillabe separate."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "il giorno",
+       "ipa": "DIa"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "il fiume",
+       "ipa": "RRIo"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "il paese",
+       "ipa": "paIS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Note di pronuncia delle lezioni 1 e 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "La lettera v si pronuncia come la b: *venir* (beNIR)."
+      },
+      {
+       "id": "l.2",
+       "lv": "Le lettere ll si pronunciano come la i di «ieri»: *ella* (Eia)."
+      },
+      {
+       "id": "l.3",
+       "lv": "Le lettere qu si pronunciano k: *quién* (kien)."
+      },
+      {
+       "id": "l.4",
+       "lv": "La lettera j si pronuncia h: *jugar* (huGAR), *trabajar* (trabaHAR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "La lettera h non si pronuncia: *hacer* (aTHER)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Riepilogo",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 vocali — a, e, i, o, u — sempre brevi e chiare."
+      },
+      {
+       "id": "s.2",
+       "lv": "Alla fine vocale, n o s → l’accento cade sulla penultima sillaba."
+      },
+      {
+       "id": "s.3",
+       "lv": "Alla fine un’altra consonante → l’accento cade sull’ultima sillaba."
+      },
+      {
+       "id": "s.4",
+       "lv": "Negli altri casi l’accento è indicato dal segno grafico: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i e u accanto ad a, e, o → una sola sillaba; *día*, *río* → due sillabe."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

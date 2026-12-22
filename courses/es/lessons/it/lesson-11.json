@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Lezione 11",
+ "subtitle": "tener, ningún / ninguna, il possesso e i sostantivi composti",
+ "intro": "Undicesima lezione: tener, la negazione con ningún, come si esprime il possesso, nome + de + nome e l’ordine delle parole con porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoghi / frasi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "Io ho un fratello."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "Tu hai un fratello."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "Lui ha un fratello."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "Lei ha un fratello."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "Il bambino ha un fratello."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "Noi abbiamo un fratello."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "Voi avete un fratello."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "Loro hanno un fratello."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "Io non ho nessun fratello."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "Tu non hai nessun fratello."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "Lui non ha nessun fratello."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "Lei non ha nessun fratello."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "Il bambino non ha nessun fratello."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "Noi non abbiamo nessun fratello."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "Voi non avete nessun fratello."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "Loro non hanno nessun fratello."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "Ho una stanza."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "La stanza non è grande, ma è luminosa e calda."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "La stanza ha una finestra."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "La finestra è larga."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "Hai una scrivania."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "Là ci sono tre libri."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Ana ha una penna, una matita e una gomma."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ana scrive e domanda: «Pedro, scrivi anche tu?»"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Pedro risponde: «Non posso scrivere. Non ho né quaderno, né matita, né gomma.»"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ana dice: «Prendi questo quaderno e questa matita. Lavoriamo insieme.»"
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ana e Pedro lavorano spesso insieme."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "Sono amici."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "Che cosa hai? Ho un armadio, un tavolo e due sedie."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "Che cosa avete? Abbiamo una lampada da tavolo, uno scaffale per i libri e una carta geografica."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Chi è felice?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "Sono felice perché ho un padre e una madre."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "Siamo felici perché abbiamo fratelli e sorelle."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Parole",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "io ho",
+       "ipa": "io TENgo"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "tu hai",
+       "ipa": "tu TIEnes"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "lui ha",
+       "ipa": "el TIEne"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "noi abbiamo",
+       "ipa": "noSSOtros teNEmos"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "voi avete",
+       "ipa": "boSSOtros teNEIS"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "loro hanno",
+       "ipa": "Eios TIEnen"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "il fratello",
+       "ipa": "el erMAno"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "i fratelli",
+       "ipa": "los erMAnos"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "la stanza",
+       "ipa": "la abitaTHION"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "non è",
+       "ipa": "no es"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "grande",
+       "ipa": "GRANde"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "luminoso, chiaro",
+       "ipa": "lumiNOsso"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "caldo",
+       "ipa": "KAlido"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "largo",
+       "ipa": "ANcio"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "la scrivania",
+       "ipa": "el eskriTORio"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "là",
+       "ipa": "aII"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "nessuno, nessuna",
+       "ipa": "ninGUN, ninGUna"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "insieme",
+       "ipa": "HUNtos"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "spesso",
+       "ipa": "a meNUdo"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "l’amico",
+       "ipa": "el aMIgo"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "gli amici",
+       "ipa": "los aMIgos"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "l’armadio",
+       "ipa": "el arMArio"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "la sedia",
+       "ipa": "la SIia"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "le sedie",
+       "ipa": "las SIias"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "la lampada da tavolo",
+       "ipa": "la LAMpara de MEssa"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "lo scaffale per i libri",
+       "ipa": "el esTANte PAra LIbros"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "la carta geografica",
+       "ipa": "el MApa"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "la gomma da cancellare",
+       "ipa": "la GOma de boRRAR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "felice",
+       "ipa": "feLITH"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "perché, poiché",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "la sorella",
+       "ipa": "la erMAna"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "le sorelle",
+       "ipa": "las erMAnas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronuncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "La lettera h è muta anche all’inizio della parola: *hermano* (erMAno), *habitación* (abitaTHION)."
+      },
+      {
+       "id": "i.2",
+       "lv": "In Spagna la lettera z alla fine della parola si pronuncia th: *feliz* (feLITH)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I dittonghi ue e ie si pronunciano in una sola sillaba: *tienes* (TIEnes), *juntos* (HUNtos) — la j si pronuncia h."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*tener* — il possesso",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "In spagnolo con *tener* si esprime il possesso, proprio come in italiano con «avere»: io ho, tu hai, lui ha ecc."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "io ho"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "tu hai"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "lui / lei ha"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "noi abbiamo"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "voi avete"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "loro hanno"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "Chi possiede è il soggetto",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Come in italiano, chi possiede qualcosa è il soggetto della frase (io, il padre), e la cosa posseduta è il complemento oggetto."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "Ho un tavolo."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "Il padre ha un libro."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "Hanno una matita."
+      },
+      {
+       "id": "g2.5",
+       "lv": "È così anche in inglese: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — imperativo",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "abbi pazienza! (tu)"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "abbiate pazienza! (voi)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Signora García, abbia pazienza!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "La negazione con *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In spagnolo, come in italiano, ci può essere una doppia negazione: *no* davanti al verbo e *ningún* o *ninguna* davanti al nome."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "Io non ho nessun fratello."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "Non ho nessuna sorella."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Spesso *ningún* non si dice: *No tengo hermanos.* — Non ho fratelli. Più parole negate si uniscono con *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "L’ordine delle parole con *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* significa «perché» nelle risposte e nelle spiegazioni (nella domanda si usa un’altra forma). Dopo questa parola l’ordine non cambia."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "Sono felice perché ho dei fratelli."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "Siamo felici perché abbiamo delle sorelle."
+      }
+     ]
+    },
+    {
+     "title": "I sostantivi composti",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Al posto dei sostantivi composti tedeschi, in spagnolo di solito c’è nome + *de* (o *para*) + nome. Il genere dipende dal primo nome."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "la lampada da tavolo"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "la gomma da cancellare"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "lo scaffale per i libri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduci",
+   "intro": "Di’ le frasi in spagnolo. Poi sulla scheda vedrai la risposta.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Che cosa hai?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ho dei libri.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Come sono i libri?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "I libri sono spessi.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Signora García, Lei ha dei quaderni?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Non ho nessun quaderno.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pedro non ha nessuna matita e nessuna gomma.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Com’è la stanza?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "La stanza è grande, luminosa e calda.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hai una scrivania?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Sì, ho una scrivania e una lampada da tavolo.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Che cosa ha il maestro?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Il maestro ha molti libri e uno scaffale per i libri.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Chi è felice?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Il bambino è felice perché ha un padre e una madre.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Che cosa fa Ana?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Scrive.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Anche Pedro scrive?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "No, Pedro non scrive, disegna.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Stanno in piedi?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "No, si siedono e studiano.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

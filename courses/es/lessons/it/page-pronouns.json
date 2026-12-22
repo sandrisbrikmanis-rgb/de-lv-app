@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "I pronomi",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Le forme dei pronomi: chi? (soggetto), chi? che cosa? e a chi? (complementi) e la forma dopo una preposizione.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Chi? — il soggetto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "tu"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "lui"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "lei"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "Lei (forma di cortesia, a una persona)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "noi"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "voi"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "loro (maschile)"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "loro (femminile)"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "Loro, voi (forma di cortesia, a più persone)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Per le cose, in spagnolo di solito il pronome soggetto si omette, come in italiano: *Está aquí.* — È qui."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* si dicono se sono tutte donne."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Chi? Che cosa? — il complemento oggetto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "mi, me"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "ti, te"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "lo, lui (persona o cosa maschile)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "la, lei (persona o cosa femminile)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "ci, noi"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "voi"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "li, loro"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "le, loro (femminile)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "La (forma di cortesia: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "A chi? — il complemento di termine",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "mi, a me"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "ti, a te"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "gli, le, Le (forma di cortesia)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "ci, a noi"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "vi, a voi"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "gli, a loro, a Loro (forma di cortesia)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Dopo una preposizione",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Dopo una preposizione (*para*, *con*, *de*, *a* …) si usano queste forme."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "per me"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "per te"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "gli, a lui; le, a lei"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "per Lei"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "ci, a noi"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "vi, a voi"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "gli, a loro"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "con me, con te (lezione 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Come scegliere la forma?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "chi compie l’azione? — il soggetto",
+       "rule": "chi?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "chi? che cosa? — il complemento oggetto",
+       "rule": "chi? che cosa?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "a chi? — il complemento di termine",
+       "rule": "a chi?"
+      },
+      {
+       "id": "k.4",
+       "lv": "In spagnolo il soggetto spesso si omette, perché la desinenza del verbo mostra già chi compie l’azione: *Canto.* — Canto."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … stanno prima del verbo: *Te veo.* Con l’infinito e l’imperativo si uniscono alla fine della parola: *Quiero verte.* — Voglio vederti."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Esempi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Ti vedo."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Lo vedo."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "La vedo."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Ti aiuto."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Gli do un libro."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Vi ringraziamo."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Mi piace la minestra."
+      },
+      {
+       "id": "e.8",
+       "lv": "Guarda il verbo e chiedi: chi? che cosa? oppure a chi? *ver* (vedere) — chi? che cosa?, *dar* (dare) — a chi?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
