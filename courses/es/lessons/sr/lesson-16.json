@@ -1,0 +1,788 @@
+{
+ "id": "lesson16",
+ "title": "Lekcija 16",
+ "subtitle": "kome? — a, le / les, dar, acercarse",
+ "intro": "Šesnaesta lekcija: kome? (a, al, le, les), dar, acercarse i vežbe.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Čitanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿A quién le regala el padre un libro?",
+       "lv": "Kome otac poklanja knjigu?"
+      },
+      {
+       "id": "d.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Otac poklanja sinu knjigu."
+      },
+      {
+       "id": "d.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Otac poklanja sinovima knjige."
+      },
+      {
+       "id": "d.4",
+       "es": "¿A quién se acerca la madre?",
+       "lv": "Kome se približava majka?"
+      },
+      {
+       "id": "d.5",
+       "es": "La madre se acerca a la hija.",
+       "lv": "Majka se približava ćerki."
+      },
+      {
+       "id": "d.6",
+       "es": "La madre se acerca a las hijas.",
+       "lv": "Majka se približava ćerkama."
+      },
+      {
+       "id": "d.7",
+       "es": "¿A quién le da la granjera pan y leche?",
+       "lv": "Kome farmerka daje hleb i mleko?"
+      },
+      {
+       "id": "d.8",
+       "es": "La granjera le da pan y leche al niño.",
+       "lv": "Farmerka daje detetu hleb i mleko."
+      },
+      {
+       "id": "d.9",
+       "es": "La granjera les da pan y leche a los niños.",
+       "lv": "Farmerka daje deci hleb i mleko."
+      },
+      {
+       "id": "d.10",
+       "es": "¿A quién obedecen los niños?",
+       "lv": "Kome se pokoravaju deca?"
+      },
+      {
+       "id": "d.11",
+       "es": "Obedecen a los padres.",
+       "lv": "Ona se pokoravaju roditeljima."
+      },
+      {
+       "id": "d.12",
+       "es": "¿A quién obedece el perro?",
+       "lv": "Kome se pokorava pas?"
+      },
+      {
+       "id": "d.13",
+       "es": "El perro obedece al granjero.",
+       "lv": "Pas se pokorava farmeru."
+      },
+      {
+       "id": "d.14",
+       "es": "¿A quién pertenecen los campos, los prados y los bosques?",
+       "lv": "Kome pripadaju polja, livade i šume?"
+      },
+      {
+       "id": "d.15",
+       "es": "Los campos, los prados y los bosques pertenecen a los campesinos y a las campesinas.",
+       "lv": "Polja, livade i šume pripadaju seljacima i seljankama."
+      },
+      {
+       "id": "d.16",
+       "es": "¿A quién sigue el perro?",
+       "lv": "Koga sledi pas?"
+      },
+      {
+       "id": "d.17",
+       "es": "El perro sigue al cazador.",
+       "lv": "Pas sledi lovca."
+      },
+      {
+       "id": "d.18",
+       "es": "El perro es fiel al cazador.",
+       "lv": "Pas je veran lovcu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Reči",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿a quién?",
+       "lv": "kome?",
+       "ipa": "a KJEN"
+      },
+      {
+       "id": "v.2",
+       "es": "regalar",
+       "lv": "pokloniti",
+       "ipa": "regaLAR"
+      },
+      {
+       "id": "v.3",
+       "es": "al hijo",
+       "lv": "sinu",
+       "ipa": "al Iho"
+      },
+      {
+       "id": "v.4",
+       "es": "a los hijos",
+       "lv": "sinovima",
+       "ipa": "a los Ihos"
+      },
+      {
+       "id": "v.5",
+       "es": "acercarse",
+       "lv": "približavati se",
+       "ipa": "atherKARse"
+      },
+      {
+       "id": "v.6",
+       "es": "yo me acerco",
+       "lv": "ja se približavam",
+       "ipa": "jo me aTHERko"
+      },
+      {
+       "id": "v.7",
+       "es": "tú te acercas",
+       "lv": "ti se približavaš",
+       "ipa": "tu te aTHERkas"
+      },
+      {
+       "id": "v.8",
+       "es": "dar",
+       "lv": "davati",
+       "ipa": "dar"
+      },
+      {
+       "id": "v.9",
+       "es": "yo doy",
+       "lv": "ja dajem",
+       "ipa": "jo doj"
+      },
+      {
+       "id": "v.10",
+       "es": "tú das",
+       "lv": "ti daješ",
+       "ipa": "tu das"
+      },
+      {
+       "id": "v.11",
+       "es": "él da",
+       "lv": "on daje",
+       "ipa": "el da"
+      },
+      {
+       "id": "v.12",
+       "es": "la granjera",
+       "lv": "farmerka (žena farmer)",
+       "ipa": "la granHEra"
+      },
+      {
+       "id": "v.13",
+       "es": "el pan",
+       "lv": "hleb",
+       "ipa": "el pan"
+      },
+      {
+       "id": "v.14",
+       "es": "la leche",
+       "lv": "mleko",
+       "ipa": "la LEče"
+      },
+      {
+       "id": "v.15",
+       "es": "obedecer",
+       "lv": "slušati, pokoravati se",
+       "ipa": "obedeTHER"
+      },
+      {
+       "id": "v.16",
+       "es": "el granjero",
+       "lv": "farmer",
+       "ipa": "el granHEro"
+      },
+      {
+       "id": "v.17",
+       "es": "pertenecer",
+       "lv": "pripadati",
+       "ipa": "perteneTHER"
+      },
+      {
+       "id": "v.18",
+       "es": "el campo",
+       "lv": "polje, njiva",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.19",
+       "es": "los campos",
+       "lv": "polja, njive",
+       "ipa": "los KAMpos"
+      },
+      {
+       "id": "v.20",
+       "es": "el prado",
+       "lv": "livada",
+       "ipa": "el PRAdo"
+      },
+      {
+       "id": "v.21",
+       "es": "los prados",
+       "lv": "livade",
+       "ipa": "los PRAdos"
+      },
+      {
+       "id": "v.22",
+       "es": "el bosque",
+       "lv": "šuma",
+       "ipa": "el BOSke"
+      },
+      {
+       "id": "v.23",
+       "es": "los bosques",
+       "lv": "šume",
+       "ipa": "los BOSkes"
+      },
+      {
+       "id": "v.24",
+       "es": "el campesino",
+       "lv": "seljak",
+       "ipa": "el kampeSIno"
+      },
+      {
+       "id": "v.25",
+       "es": "la campesina",
+       "lv": "seljanka",
+       "ipa": "la kampeSIna"
+      },
+      {
+       "id": "v.26",
+       "es": "seguir",
+       "lv": "slediti",
+       "ipa": "seGIR"
+      },
+      {
+       "id": "v.27",
+       "es": "el cazador",
+       "lv": "lovac",
+       "ipa": "el kathaDOR"
+      },
+      {
+       "id": "v.28",
+       "es": "fiel",
+       "lv": "veran",
+       "ipa": "fjel"
+      },
+      {
+       "id": "v.29",
+       "es": "le",
+       "lv": "njemu, njoj",
+       "ipa": "le"
+      },
+      {
+       "id": "v.30",
+       "es": "les",
+       "lv": "njima",
+       "ipa": "les"
+      },
+      {
+       "id": "v.31",
+       "es": "los padres",
+       "lv": "roditelji (takođe: očevi)",
+       "ipa": "los PAdres"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Kome? — *¿a quién?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "U španskom se imenica ne menja po padežima. Srpsko „kome?“ (dativ) izražava se predlogom *a*: *¿a quién?* — kome?"
+      },
+      {
+       "id": "g1.2",
+       "es": "¿A quién le da pan la granjera?",
+       "lv": "Kome farmerka daje hleb?"
+      },
+      {
+       "id": "g1.3",
+       "es": "La granjera le da pan al niño.",
+       "lv": "Farmerka daje detetu hleb."
+      }
+     ],
+     "id": "g-aquien"
+    },
+    {
+     "title": "Jednina",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "*a* + *el* spaja se u jednu reč *al*. *a la* ostaju dve reči."
+      },
+      {
+       "id": "g2.1",
+       "es": "el hijo → al hijo",
+       "lv": "sin → sinu"
+      },
+      {
+       "id": "g2.2",
+       "es": "la hija → a la hija",
+       "lv": "ćerka → ćerki"
+      },
+      {
+       "id": "g2.3",
+       "es": "el niño → al niño",
+       "lv": "dete → detetu"
+      },
+      {
+       "id": "g2.4",
+       "es": "un hijo → a un hijo",
+       "lv": "sin → nekom sinu"
+      },
+      {
+       "id": "g2.5",
+       "es": "una madre → a una madre",
+       "lv": "majka → nekoj majci"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Množina",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "U množini se *a* ne spaja s članom."
+      },
+      {
+       "id": "g3.1",
+       "es": "los hijos → a los hijos",
+       "lv": "sinovi → sinovima"
+      },
+      {
+       "id": "g3.2",
+       "es": "las hijas → a las hijas",
+       "lv": "ćerke → ćerkama"
+      },
+      {
+       "id": "g3.3",
+       "es": "los niños → a los niños",
+       "lv": "deca → deci"
+      }
+     ],
+     "id": "g-dsk"
+    },
+    {
+     "title": "*le* i *les*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kad se nekome nešto daje, poklanja ili govori, u španskom se ispred glagola obično dodaje još i *le* (njemu, njoj) ili *les* (njima) — čak i kad je ta ista osoba navedena na kraju rečenice."
+      },
+      {
+       "id": "g4.2",
+       "es": "El padre le regala un libro al hijo.",
+       "lv": "Otac poklanja sinu knjigu."
+      },
+      {
+       "id": "g4.3",
+       "es": "El padre les regala libros a los hijos.",
+       "lv": "Otac poklanja sinovima knjige."
+      }
+     ],
+     "id": "g-le"
+    },
+    {
+     "title": "Koga? i kome? kad je reč o osobama",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Kad je reč o osobama, u španskom se i „koga?“ i „kome?“ kaže sa *a* (5. i 8. lekcija). Zato je *llamar al hijo* — zvati sina, a *acercarse al hijo* — približavati se sinu."
+      },
+      {
+       "id": "g5.2",
+       "es": "El padre llama al hijo.",
+       "lv": "Otac zove sina."
+      },
+      {
+       "id": "g5.3",
+       "es": "El padre se acerca al hijo.",
+       "lv": "Otac se približava sinu."
+      }
+     ],
+     "id": "g-kokam"
+    },
+    {
+     "title": "*dar* — davati",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*dar* u obliku „ja“ glasi *doy*, a ostali oblici su pravilni."
+      },
+      {
+       "id": "g6.1",
+       "es": "yo doy",
+       "lv": "ja dajem"
+      },
+      {
+       "id": "g6.2",
+       "es": "tú das",
+       "lv": "ti daješ"
+      },
+      {
+       "id": "g6.3",
+       "es": "él / ella da",
+       "lv": "on / ona daje"
+      },
+      {
+       "id": "g6.4",
+       "es": "nosotros damos",
+       "lv": "mi dajemo"
+      },
+      {
+       "id": "g6.5",
+       "es": "vosotros dais",
+       "lv": "vi dajete"
+      },
+      {
+       "id": "g6.6",
+       "es": "ellos / ellas dan",
+       "lv": "oni / one daju"
+      }
+     ],
+     "id": "g-dar"
+    },
+    {
+     "title": "*acercarse* — približavati se",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Povratni glagol (kao *sentarse*, 5. lekcija); posle njega dolazi *a*: *acercarse a* — približavati se nekome."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo me acerco",
+       "lv": "ja se približavam"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú te acercas",
+       "lv": "ti se približavaš"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella se acerca",
+       "lv": "on / ona se približava"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros nos acercamos",
+       "lv": "mi se približavamo"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros os acercáis",
+       "lv": "vi se približavate"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas se acercan",
+       "lv": "oni / one se približavaju"
+      }
+     ],
+     "id": "g-acercarse"
+    },
+    {
+     "title": "Oblici koje treba zapamtiti",
+     "items": [
+      {
+       "id": "g8.1",
+       "es": "seguir → yo sigo, tú sigues, él sigue",
+       "lv": "slediti (e → i, kao *decir*)"
+      },
+      {
+       "id": "g8.2",
+       "es": "obedecer → yo obedezco, tú obedeces",
+       "lv": "slušati, pokoravati se"
+      },
+      {
+       "id": "g8.3",
+       "es": "pertenecer → pertenece, pertenecen",
+       "lv": "pripadati"
+      }
+     ],
+     "id": "g-formas"
+    },
+    {
+     "title": "Bez člana",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Reči koje se često upotrebljavaju bez člana: *pan* (hleb), *leche* (mleko)."
+      },
+      {
+       "id": "g9.2",
+       "es": "La granjera da pan y leche.",
+       "lv": "Farmerka daje hleb i mleko."
+      }
+     ],
+     "id": "g-bez"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slova gu ispred e ili i izgovaraju se kao g, a u se ne izgovara: *seguir* (seGIR), *sigue* (SIge)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slovo c ispred e ili i, kao i slovo z, u Španiji se izgovara kao th: *obedecer* (obedeTHER), *cazador* (kathaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slovo j izgovara se kao h: *granjero* (granHEro), *hijo* (Iho)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slovo h se ne izgovara: *hijo* (Iho)."
+      },
+      {
+       "id": "i.5",
+       "lv": "ie zvuči kao je: *fiel* (fjel)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vežba",
+   "intro": "Kad je reč o osobama, u španskom se i „koga?“ i „kome?“ kaže sa *a*: *al* (a + el) ili *a la*.",
+   "groups": [
+    {
+     "title": "Stavi *al* ili *a la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El padre llama ... hombre.",
+       "answer": "El padre llama al hombre."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El padre llama ... mujer.",
+       "answer": "El padre llama a la mujer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El padre llama ... niño.",
+       "answer": "El padre llama al niño."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El padre llama ... hijo.",
+       "answer": "El padre llama al hijo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El padre llama ... joven.",
+       "answer": "El padre llama a la joven."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El padre llama ... tía.",
+       "answer": "El padre llama a la tía."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El padre se acerca ... granjero.",
+       "answer": "El padre se acerca al granjero."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El padre se acerca ... hija.",
+       "answer": "El padre se acerca a la hija."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El padre se acerca ... granjera.",
+       "answer": "El padre se acerca a la granjera."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El padre se acerca ... profesor.",
+       "answer": "El padre se acerca al profesor."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El padre se acerca ... carpintero.",
+       "answer": "El padre se acerca al carpintero."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El padre se acerca ... profesora.",
+       "answer": "El padre se acerca a la profesora."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El padre se acerca ... niña.",
+       "answer": "El padre se acerca a la niña."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El padre se acerca ... cazador.",
+       "answer": "El padre se acerca al cazador."
+      }
+     ]
+    },
+    {
+     "title": "Prebaci u množinu",
+     "items": [
+      {
+       "id": "u.1",
+       "es": "El padre llama al hombre, a la mujer, al niño, al hijo, a la joven, a la tía. → El padre llama a los hombres, a las mujeres, a los niños, a los hijos, a las jóvenes, a las tías.",
+       "lv": "jednina → množina"
+      },
+      {
+       "id": "u.2",
+       "es": "El padre se acerca al granjero, a la hija, a la granjera, al profesor, al carpintero, a la profesora, a la niña, al cazador. → El padre se acerca a los granjeros, a las hijas, a las granjeras, a los profesores, a los carpinteros, a las profesoras, a las niñas, a los cazadores.",
+       "lv": "jednina → množina"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na španskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Koga zove otac?",
+       "es": "¿A quién llama el padre?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "On zove sina i ćerku.",
+       "es": "Llama al hijo y a la hija."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kome pripada ova šuma?",
+       "es": "¿A quién pertenece este bosque?",
+       "also": [
+        "¿De quién es este bosque?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ova šuma pripada seljaku.",
+       "es": "Este bosque pertenece al campesino.",
+       "also": [
+        "Este bosque es del campesino."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kome se pokorava pas?",
+       "es": "¿A quién obedece el perro?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pas se pokorava farmerima i farmerkama.",
+       "es": "El perro obedece a los granjeros y a las granjeras."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Koliko pasa ima lovac?",
+       "es": "¿Cuántos perros tiene el cazador?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Lovac ima pet pasa.",
+       "es": "El cazador tiene cinco perros."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kakav je pas?",
+       "es": "¿Cómo es el perro?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pas je veran.",
+       "es": "El perro es fiel."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kakvi su psi?",
+       "es": "¿Cómo son los perros?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Psi su verni.",
+       "es": "Los perros son fieles."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ko se približava učenicima i učenicama?",
+       "es": "¿Quién se acerca a los alumnos y a las alumnas?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Učitelj se približava učenicima i učenicama.",
+       "es": "El profesor se acerca a los alumnos y a las alumnas."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

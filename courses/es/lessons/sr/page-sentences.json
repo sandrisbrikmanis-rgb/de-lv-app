@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Građenje rečenice",
+ "subtitle": "¿ ? ¡ !, pitanje, no",
+ "intro": "Špansko pitanje se prepoznaje po upitnicima i intonaciji. Glagol često stoji na početku, ali red reči može da ostane i isti kao u izjavnoj rečenici.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "Znakovi ¿ ? i ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "U španskom se upitnik i uzvičnik pišu i na početku rečenice — obrnuto: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Da li dolaziš?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Pevaj!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Pitanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "U pitanju red reči može da ostane isti ili glagol dolazi na početak. Reči „da li“ u španskom nisu potrebne."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "Ti dolaziš."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Da li dolaziš?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Da li dolaziš?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "On peva."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Da li on peva?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Da li ti stojiš? Da, ja stojim."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Da li vi idete? Da, mi idemo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Zamenica se često izostavlja",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Nastavak glagola već pokazuje ko vrši radnju, pa se *yo*, *tú*, *él* … često izostavljaju. Upotrebljavaju se kad nešto treba naglasiti ili jasnije reći."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "Pevam."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Da li dolaziš?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "On peva, a ona radi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Pitanja s upitnom rečju",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Ako pitanje počinje upitnom rečju (*¿qué?*, *¿quién?* …), glagol stoji odmah iza nje. Upitna reč uvek ima znak za naglasak."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "Šta radiš?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "Šta on radi?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "Šta ona radi?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "Šta oni rade?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Ko peva?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Odricanje sa *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* stoji ispred glagola, kao i srpsko „ne“ (nemačko *nicht* stoji iza njega)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "Ne igram se."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo ne pita."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "On ne dolazi."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "Oni / one ne pevaju."
+      },
+      {
+       "id": "n.5",
+       "lv": "I „ne“ kao odgovor i „ne“ uz glagol na španskom je *no*, zato su često dva *no*: *¿Juegas? No, no juego.* — Da li se igraš? Ne, ne igram se."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Rečenice iz 2. lekcije",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Da li se igraš? Ne, ne igram se, radim."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo ne pita, on radi."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Da li radiš? Ne, ne radim, pevam."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "Šta radi Pablo? On se igra."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "Šta radi Marija? Ona peva."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo se igra, a Marija peva."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Da li pevate? Ne, ne pevamo, radimo."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "Šta rade Pablo i Marija? Oni pitaju. Oni ne odgovaraju."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Ko radi? Mi radimo. Računamo i crtamo."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "Oni dolaze, pitaju, odgovaraju, rade, igraju se, pevaju i idu."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

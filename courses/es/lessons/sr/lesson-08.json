@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Lekcija 8",
+ "subtitle": "Povratni glagoli, e → i / ie i a ispred osoba",
+ "intro": "Osma lekcija: povratni glagoli, e → i i e → ie, a ispred osoba i zanimanja.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dijalozi / rečenice",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "Učitelj dolazi. Svi učenici ustaju i pozdravljaju učitelja. Oni kažu: „Dobro jutro, gospodine učitelju!“"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "Učitelj pozdravlja učenike i kaže: „Deco, sedite!“"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "Učenici sedaju i uzimaju knjige i sveske."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "Učitelj pita učenike, ali Pablo govori vrlo tiho."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "Učitelj kaže: „Pablo, ne govori tiho, govori glasno!“"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Sada Pablo govori glasno, svi učenici govore glasno."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "Učitelj kaže: „Luise, uzmi knjigu i čitaj!“"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Luis ne čita dobro, on čita loše."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Dva učenika ne čitaju glasno. Oni čitaju tiho."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "Učitelj kaže: „Čitajte glasno i razgovetno!“"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Sada svi učenici čitaju glasno i razgovetno."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Zatim učenici pišu."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Najzad učitelj priča priču, a učenici slušaju."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "To je radnik. To su dva radnika."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "To je mlinar. To su tri mlinara."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "To je stolar. To je nekoliko stolara."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "To je pekar. To je mnogo pekara."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "To je krojač. To su krojači."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "To je baštovan. To su baštovani."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "To je obućar. To su obućari."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Reči",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "svi",
+       "ipa": "TOdos"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "ustati",
+       "ipa": "lebanTARse"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "ustaju",
+       "ipa": "se leBANtan"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "pozdravljati",
+       "ipa": "saluDAR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "dobro jutro",
+       "ipa": "BUEnos DIas"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "dobar",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "jutro",
+       "ipa": "la maNJAna"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "gospodin",
+       "ipa": "el seNJOR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "deca",
+       "ipa": "los NInjos"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "sedite!",
+       "ipa": "senTAos"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "oni sedaju",
+       "ipa": "se SJENtan"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "reći, kazati",
+       "ipa": "deTHIR"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "kaže",
+       "ipa": "DIthe"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "govoriti",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "on govori",
+       "ipa": "Abla"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "veoma, vrlo",
+       "ipa": "muj"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "tiho",
+       "ipa": "en both BAha"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "glasno",
+       "ipa": "en both ALta"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "sada",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "čitati",
+       "ipa": "leER"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "čitaj!",
+       "ipa": "LEe"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "razgovetno, jasno",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "pisati",
+       "ipa": "eskriBIR"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "najzad",
+       "ipa": "por fin"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "pričati; takođe: brojati",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "priča",
+       "ipa": "la isTORja"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "slušati",
+       "ipa": "eskuČAR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "oni slušaju",
+       "ipa": "esKUčan"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "mnogi",
+       "ipa": "MUčos"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "radnik",
+       "ipa": "el oBREro"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "mlinar",
+       "ipa": "el moliNEro"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "stolar",
+       "ipa": "el karpinTEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "pekar",
+       "ipa": "el panaDEro"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "krojač",
+       "ipa": "el SAStre"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "baštovan",
+       "ipa": "el hardiNEro"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "obućar",
+       "ipa": "el thapaTEro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slova ll i y ispred samoglasnika zvuče skoro kao srpsko j. I na kraju reči *muy* (muj) y zvuči kao j."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slovo h se ne izgovara ni u sredini reči: *ahora* (aOra)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slovo c ispred e ili i, kao i slovo z, u Španiji se izgovara kao th: *decir* (deTHIR), *voz* (both), *zapatero* (thapaTEro)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Dva samoglasnika jedan do drugog obično su u dva sloga: *leer* (le-ER), *lee* (LE-e)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. e → i i e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Kod nekih glagola u naglašenom slogu umesto e stoji i ili ie. U oblicima *nosotros* i *vosotros* naglasak je na nastavku, pa e ostaje."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "ja kažem"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "ti kažeš"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "on / ona kaže"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "mi kažemo"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "vi kažete"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "oni / one kažu"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* je nepravilan: *yo digo*. Slično tome e → ie: *sentarse* — *me siento*, *te sientas* (6. lekcija)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Glagoli na -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Glagoli na -ir imaju nastavke -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "ja pišem"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "ti pišeš"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "on / ona piše"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "mi pišemo"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "vi pišete"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "oni / one pišu"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Povratni glagoli",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "U srpskom povratni glagoli u svim licima imaju istu rečcu se: zovem se, zoveš se. U španskom se ona menja prema licu: *me, te, se, nos, os, se* — kao kod *sentarse* u 6. lekciji."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "ja ustajem"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "ti ustaješ"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "on / ona ustaje"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "mi ustajemo"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "vi ustajete"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "oni / one ustaju"
+      },
+      {
+       "id": "g3.7",
+       "lv": "U zapovesti se *te, os, se* pišu zajedno s glagolom: *¡siéntate!* (ti), *¡sentaos!* (vi), *¡siéntese!* (Vi, učtivo)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Zapovest",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "govori!, čitaj!, piši!, reci!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "govorite!, čitajte!, pišite!, recite!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "Odrična zapovest ima drugi oblik: *¡No hables bajo!* — Ne govori tiho! Taj oblik zasad nauči kao celu frazu."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — brojati i pričati",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* znači i brojati i pričati: *cuenta los platos* — broji tanjire; *cuenta una historia* — priča priču."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vežba",
+   "intro": "Ispred osobe stoji *a* (*al*, *a la*), a ispred stvari samo član.",
+   "groups": [
+    {
+     "title": "Stavi *al*, *a la*, *el* ili *la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na španskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pozdravi učitelja i učiteljicu!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Koga pozdravljaš?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pozdravljam devojku.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Otvorite sve prozore!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mi otvaramo sve prozore.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Da li si otvorio prozor?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, nisam otvorio prozor.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Svi učenici sedaju.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablo, sedi!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Deco, sedite!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ne govori tiho!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kako on govori?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Svi učenici govore glasno.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ko čita glasno?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Učenica čita glasno i razgovetno.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Čitaj dobro!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Čitajte dobro!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Luis piše dobro, a Ana piše loše.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Gospođo Garsija, molim Vas, pevajte pesmu!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Gospodine učitelju, molim Vas, sedite!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

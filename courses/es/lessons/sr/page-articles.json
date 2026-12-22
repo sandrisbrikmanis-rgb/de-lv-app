@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Članovi",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "U srpskom nema člana, a rod španske imenice ne poklapa se uvek sa srpskim. Zato je imenice najbolje učiti zajedno s članom.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Primeri za član",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "sto"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "vrata"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "nož"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "devojčica"
+      }
+     ]
+    },
+    {
+     "title": "Oblici člana",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "U španskom postoje samo dva roda: muški i ženski."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "muški rod: knjiga — knjige"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "ženski rod: kuća — kuće"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "(neka) knjiga — nekoliko knjiga"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "(neka) kuća — nekoliko kuća"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Često EL",
+   "intro": "EL često imaju muške osobe, dani, meseci, većina godišnjih doba i reči s određenim završecima.",
+   "groups": [
+    {
+     "title": "Pravila",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "često EL, ali ne uvek"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "muške osobe",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "zanimanja za muškarce",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "marke automobila",
+       "es": "el BMW, el Mercedes",
+       "lv": "jer je *el coche* — automobil"
+      },
+      {
+       "id": "b1.7",
+       "rule": "dani",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "meseci",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "u rečenici obično bez člana: *en agosto* — u avgustu"
+      },
+      {
+       "id": "b1.9",
+       "rule": "godišnja doba",
+       "es": "el verano, el invierno",
+       "lv": "ali *la primavera* — proleće"
+      },
+      {
+       "id": "b1.10",
+       "rule": "boje kao imenice",
+       "es": "el rojo, el azul",
+       "lv": "crvena boja, plava boja"
+      }
+     ]
+    },
+    {
+     "title": "Primeri",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "muškarac"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "otac"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "ponedeljak"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "leto"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "učitelj"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "računar"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "knjiga"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "putovanje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Često LA",
+   "intro": "LA često imaju ženske osobe i reči sa završecima -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Pravila",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "često LA, ali ne uvek"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "ženske osobe",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "zanimanja za žene",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "marke motocikala",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "jer je *la moto* — motocikl"
+      },
+      {
+       "id": "c1.11",
+       "rule": "slova",
+       "es": "la a, la be",
+       "lv": "slovo a, slovo b"
+      }
+     ]
+    },
+    {
+     "title": "Primeri",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "žena"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "majka"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "kuća"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "pesma"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "grad"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "univerzitet"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "sloboda"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "televizija"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "Množina: LOS i LAS",
+   "intro": "U množini *el* postaje *los*, a *la* postaje *las*. Ako u grupi ima i muškaraca i žena, kaže se *los*.",
+   "groups": [
+    {
+     "title": "Pravila",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "samoglasnik + s",
+       "es": "la mesa → las mesas",
+       "lv": "sto → stolovi"
+      },
+      {
+       "id": "d1.2",
+       "rule": "suglasnik + es",
+       "es": "el color → los colores",
+       "lv": "boja → boje"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z postaje c",
+       "es": "el lápiz → los lápices",
+       "lv": "olovka → olovke"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: znak nestaje",
+       "es": "la canción → las canciones",
+       "lv": "pesma → pesme"
+      },
+      {
+       "id": "d1.5",
+       "rule": "ne menja se",
+       "es": "el lunes → los lunes",
+       "lv": "ponedeljak → ponedeljci"
+      }
+     ]
+    },
+    {
+     "title": "Primeri",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "roditelji (otac i majka)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "deca (i dečaci i devojčice zajedno)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "devojčice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Zašto *el agua*?",
+   "intro": "Reč *agua* (voda) je ženskog roda. Ako takva reč počinje naglašenim a ili ha, u jednini se neposredno ispred nje umesto *la* kaže *el*, a umesto *una* obično *un*. Pridev ostaje u ženskom rodu.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "hladna voda — vode"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "orao — (neki) orao — orlovi"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "glad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Važni izuzeci / treba ih naučiti s članom",
+   "intro": "Kod nekih reči član se ne može pouzdano odrediti ni po završetku ni po srpskom rodu. Njih je najbolje učiti zajedno s članom.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "dan"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "problem"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "geografska karta"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "jezik"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "kauč"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "ruka, šaka"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "fotografija"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "cvet"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "noć"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "mleko"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "automobil"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "tiganj"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Završeci i grupe reči pomažu da se pogodi član, ali to nije 100 % sigurno pravilo. Ako nisi siguran, uči reč zajedno s članom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

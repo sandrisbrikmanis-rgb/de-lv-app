@@ -1,0 +1,590 @@
+{
+ "id": "lesson4",
+ "title": "Lekcija 4",
+ "subtitle": "Pravi objekat, coger, salir i pridevi",
+ "intro": "Četvrta lekcija: pravi objekat, glagoli coger i salir i pridevi.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dijalozi / rečenice",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Pablo viene y coge un bolígrafo.",
+       "lv": "Pablo dolazi i uzima hemijsku olovku."
+      },
+      {
+       "id": "d.2",
+       "es": "Muestra el bolígrafo.",
+       "lv": "On pokazuje hemijsku olovku."
+      },
+      {
+       "id": "d.3",
+       "es": "Pregunta: «¿Cómo es el bolígrafo?»",
+       "lv": "On pita: „Kakva je hemijska olovka?“"
+      },
+      {
+       "id": "d.4",
+       "es": "Elena responde: «El bolígrafo es negro».",
+       "lv": "Elena odgovara: „Hemijska olovka je crna.“"
+      },
+      {
+       "id": "d.5",
+       "es": "¿Es blanco el bolígrafo? No, el bolígrafo no es blanco, es negro.",
+       "lv": "Da li je hemijska olovka bela? Ne, hemijska olovka nije bela, ona je crna."
+      },
+      {
+       "id": "d.6",
+       "es": "María viene y coge un lápiz.",
+       "lv": "Marija dolazi i uzima olovku."
+      },
+      {
+       "id": "d.7",
+       "es": "Pregunta: «¿Cómo está el lápiz?»",
+       "lv": "Ona pita: „Kakva je olovka?“"
+      },
+      {
+       "id": "d.8",
+       "es": "Elena responde: «El lápiz está afilado».",
+       "lv": "Elena odgovara: „Olovka je zašiljena.“"
+      },
+      {
+       "id": "d.9",
+       "es": "¿Está despuntado el lápiz? No, el lápiz no está despuntado, está afilado.",
+       "lv": "Da li je olovka tupa? Ne, olovka nije tupa, ona je zašiljena."
+      },
+      {
+       "id": "d.10",
+       "es": "¿Qué deja la niña? Deja el lápiz.",
+       "lv": "Šta devojčica odlaže? Ona odlaže olovku."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Qué coges? Cojo un cuchillo.",
+       "lv": "Šta uzimaš? Uzimam nož."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Cómo está el cuchillo? El cuchillo está afilado.",
+       "lv": "Kakav je nož? Nož je oštar."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Está desafilado el cuchillo? No, no está desafilado, está afilado.",
+       "lv": "Da li je nož tup? Ne, on nije tup, on je oštar."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Qué dejas? Dejo el cuchillo, el lápiz y el bolígrafo.",
+       "lv": "Šta odlažeš? Odlažem nož, olovku i hemijsku olovku."
+      },
+      {
+       "id": "d.15",
+       "es": "Después salgo y trabajo.",
+       "lv": "Zatim izlazim napolje i radim."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Reči",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "coger",
+       "lv": "uzeti",
+       "ipa": "koHER"
+      },
+      {
+       "id": "v.2",
+       "es": "él coge",
+       "lv": "on uzima",
+       "ipa": "el KOhe"
+      },
+      {
+       "id": "v.3",
+       "es": "el bolígrafo",
+       "lv": "hemijska olovka",
+       "ipa": "el boLIgrafo"
+      },
+      {
+       "id": "v.4",
+       "es": "un bolígrafo",
+       "lv": "hemijsku olovku",
+       "ipa": "un boLIgrafo"
+      },
+      {
+       "id": "v.5",
+       "es": "mostrar",
+       "lv": "pokazivati",
+       "ipa": "mosTRAR"
+      },
+      {
+       "id": "v.6",
+       "es": "muestra",
+       "lv": "pokazuje",
+       "ipa": "MUEStra"
+      },
+      {
+       "id": "v.7",
+       "es": "negro",
+       "lv": "crn",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.8",
+       "es": "blanco",
+       "lv": "beo",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.9",
+       "es": "el lápiz",
+       "lv": "olovka",
+       "ipa": "el LApith"
+      },
+      {
+       "id": "v.10",
+       "es": "un lápiz",
+       "lv": "olovku",
+       "ipa": "un LApith"
+      },
+      {
+       "id": "v.11",
+       "es": "despuntado",
+       "lv": "tup (o olovci)",
+       "ipa": "despunTAdo"
+      },
+      {
+       "id": "v.13",
+       "es": "dejar",
+       "lv": "odložiti, ostaviti",
+       "ipa": "deHAR"
+      },
+      {
+       "id": "v.14",
+       "es": "deja",
+       "lv": "odlaže",
+       "ipa": "DEha"
+      },
+      {
+       "id": "v.15",
+       "es": "la niña",
+       "lv": "devojčica",
+       "ipa": "la NInja"
+      },
+      {
+       "id": "v.16",
+       "es": "el cuchillo",
+       "lv": "nož",
+       "ipa": "el kuČIjo"
+      },
+      {
+       "id": "v.17",
+       "es": "un cuchillo",
+       "lv": "nož (objekat)",
+       "ipa": "un kuČIjo"
+      },
+      {
+       "id": "v.18",
+       "es": "afilado",
+       "lv": "oštar, zašiljen",
+       "ipa": "afiLAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "desafilado",
+       "lv": "tup",
+       "ipa": "desafiLAdo"
+      },
+      {
+       "id": "v.20",
+       "es": "después",
+       "lv": "zatim, posle toga",
+       "ipa": "desPUES"
+      },
+      {
+       "id": "v.21",
+       "es": "fuera",
+       "lv": "napolju, napolje",
+       "ipa": "FUEra"
+      },
+      {
+       "id": "v.22",
+       "es": "salir",
+       "lv": "izaći, izlaziti",
+       "ipa": "saLIR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slovo g ispred e ili i izgovara se kao srpsko h: *coger* (koHER), *coge* (KOhe). Ispred a, o i u zvuči kao g: *negro* (NEgro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ch se izgovara kao srpsko č: *cuchillo* (kuČIjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slovo z se u Španiji izgovara kao th u engleskoj reči „think“: *lápiz* (LApith)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slovo ñ zvuči kao srpsko nj: *niña* (NInja)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Pravi objekat",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "U srpskom se imenici u objektu menja nastavak: olovka → olovku. U španskom se imenica i član ne menjaju."
+      },
+      {
+       "id": "g1.2",
+       "es": "El bolígrafo es negro.",
+       "lv": "Hemijska olovka je crna."
+      },
+      {
+       "id": "g1.3",
+       "es": "Pablo coge el bolígrafo.",
+       "lv": "Pablo uzima hemijsku olovku."
+      },
+      {
+       "id": "g1.4",
+       "es": "La niña deja el cuchillo.",
+       "lv": "Devojčica odlaže nož."
+      }
+     ],
+     "id": "g-tp"
+    },
+    {
+     "title": "2. *coger* — uzeti",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "U obliku *yo* umesto g piše se j, da bi glas ostao isti: *cojo*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo cojo",
+       "lv": "ja uzimam"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú coges",
+       "lv": "ti uzimaš"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella coge",
+       "lv": "on / ona uzima"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros cogemos",
+       "lv": "mi uzimamo"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros cogéis",
+       "lv": "vi uzimate"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas cogen",
+       "lv": "oni / one uzimaju"
+      }
+     ],
+     "id": "g-coger"
+    },
+    {
+     "title": "3. Zamenice",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "él",
+       "lv": "on (muški rod)"
+      },
+      {
+       "id": "g3.2",
+       "es": "ella",
+       "lv": "ona (ženski rod)"
+      },
+      {
+       "id": "g3.3",
+       "es": "ellos / ellas",
+       "lv": "oni / one (množina)"
+      },
+      {
+       "id": "g3.4",
+       "lv": "U španskom imenice nemaju srednji rod. Kad je reč o stvarima, zamenica se obično izostavlja: *¿Cómo es el libro? Es pequeño.*"
+      }
+     ]
+    },
+    {
+     "title": "4. *salir* — izaći",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "U obliku *yo* stoji g: *salgo*."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo salgo",
+       "lv": "ja izlazim"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú sales",
+       "lv": "ti izlaziš"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella sale",
+       "lv": "on / ona izlazi"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros salimos",
+       "lv": "mi izlazimo"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros salís",
+       "lv": "vi izlazite"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas salen",
+       "lv": "oni / one izlaze"
+      }
+     ]
+    },
+    {
+     "title": "5. Pridevi",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "U španskom se pridev slaže sa imenicom u rodu i broju: -o u muškom rodu, -a u ženskom rodu, a u množini se dodaje -s."
+      },
+      {
+       "id": "g5.2",
+       "es": "el bolígrafo es pequeño",
+       "lv": "hemijska olovka je mala"
+      },
+      {
+       "id": "g5.3",
+       "es": "la niña es pequeña",
+       "lv": "devojčica je mala"
+      },
+      {
+       "id": "g5.4",
+       "es": "el cuchillo es pequeño",
+       "lv": "nož je mali"
+      },
+      {
+       "id": "g5.5",
+       "es": "los cuchillos son pequeños",
+       "lv": "noževi su mali"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Pridevi koji se završavaju na -e ne menjaju se po rodu: *el lápiz es grande, la mesa es grande*."
+      }
+     ],
+     "id": "g-ipv"
+    },
+    {
+     "title": "6. Odricanje sa *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "I uz pridev *no* stoji ispred glagola."
+      },
+      {
+       "id": "g6.2",
+       "es": "El bolígrafo no es blanco.",
+       "lv": "Hemijska olovka nije bela."
+      },
+      {
+       "id": "g6.3",
+       "es": "El cuchillo no está afilado.",
+       "lv": "Nož nije oštar."
+      }
+     ],
+     "id": "g-no"
+    },
+    {
+     "title": "7. *es* i *está*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Za stalnu osobinu kaže se *es*: *El bolígrafo es negro.* Za stanje koje može da se promeni kaže se *está*: *El cuchillo está afilado.* Više o tome — u 10. lekciji."
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "8. Devojčica — *la niña*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "U nemačkom je devojčica srednjeg roda (*das Mädchen*), a u španskom ženskog, kao i u srpskom: *la niña*. Umanjenice se u španskom grade pomoću -ito, -ita, a rod se ne menja: *la mesa* → *la mesita* (stočić)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na španskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Devojčica uzima hemijsku olovku.",
+       "es": "La niña coge un bolígrafo."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hemijska olovka nije bela, ona je crna.",
+       "es": "El bolígrafo no es blanco, es negro."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pablo uzima olovku.",
+       "es": "Pablo coge un lápiz."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kakva je olovka?",
+       "es": "¿Cómo está el lápiz?",
+       "also": [
+        "¿Cómo es el lápiz?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Da li je olovka zašiljena?",
+       "es": "¿Está afilado el lápiz?",
+       "also": [
+        "¿El lápiz está afilado?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Da li on uzima nož?",
+       "es": "¿Coge un cuchillo?",
+       "also": [
+        "¿Coge él un cuchillo?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, on uzima olovku.",
+       "es": "No, coge un lápiz.",
+       "also": [
+        "No, él coge un lápiz."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "On odlaže olovku.",
+       "es": "Deja el lápiz.",
+       "also": [
+        "Él deja el lápiz."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Da li je nož tup?",
+       "es": "¿Está desafilado el cuchillo?",
+       "also": [
+        "¿El cuchillo está desafilado?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ne, on je oštar.",
+       "es": "No, está afilado."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Šta radi devojčica?",
+       "es": "¿Qué hace la niña?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ona izlazi napolje i radi.",
+       "es": "Sale y trabaja.",
+       "also": [
+        "Ella sale y trabaja."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Šta Elena pokazuje?",
+       "es": "¿Qué muestra Elena?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Elena pokazuje knjigu.",
+       "es": "Elena muestra un libro."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kakva je knjiga?",
+       "es": "¿Cómo es el libro?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Knjiga je mala.",
+       "es": "El libro es pequeño."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Lekcija 10",
+ "subtitle": "ser i estar, poder, zdravlje, godine i zanimanja",
+ "intro": "Deseta lekcija: ser i estar, poder, oblici zapovednog načina, zdravlje, godine i zanimanja.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dijalozi / rečenice",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Ja sam zdrav."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Ti si zdrav."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "On je zdrav."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Ona je zdrava."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Dete je zdravo."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Mi smo zdravi."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Vi ste zdravi."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Oni su zdravi."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Ja mogu da radim."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Ti možeš da radiš."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "On može da radi."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Ona može da radi."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Dete može da radi."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Mi možemo da radimo."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Vi možete da radite."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Oni mogu da rade."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Oskare, budi zdrav!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Oskare i Pedro, budite zdravi!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Gospođo Garsija, budite zdravi!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Ja sam dečak."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Ti si devojčica."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "On je učenik."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Ona je učenica."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Šta je učitelj? Učitelj je muškarac."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Ko je muškarac? Učitelj je muškarac."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Šta je učiteljica? Učiteljica je žena."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Ko je žena? Učiteljica je žena."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Ko je zdrav? Ja sam zdrav. Mi smo zdravi."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Da li je deda zdrav? Ne, deda je bolestan. On ne može da radi."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "Baka je zdrava. Ona može da radi."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luise i Pedro, da li ste zdravi? Da, zdravi smo. Možemo vredno da učimo."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Sva deca su zdrava. Ona mogu vredno da uče."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrijane, koliko imaš godina? Imam deset godina."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Koliko godina ima Ana? Ana ima osam godina."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Reči",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "zdrav",
+       "ipa": "SAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "ja sam zdrav",
+       "ipa": "esTOJ SAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "ti si",
+       "ipa": "esTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "mi smo",
+       "ipa": "esTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "vi ste",
+       "ipa": "esTAJS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "moći",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "ja mogu",
+       "ipa": "PUEdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "ti možeš",
+       "ipa": "PUEdes"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "on može",
+       "ipa": "PUEde"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "mi možemo",
+       "ipa": "poDEmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "vi možete",
+       "ipa": "poDEJS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "oni mogu",
+       "ipa": "PUEden"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "budi zdrav!",
+       "ipa": "ke esTES SAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "budite zdravi!",
+       "ipa": "ke esTEJS SAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "budite zdravi! (učtivo)",
+       "ipa": "ke esTE SAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "dečak; dete",
+       "ipa": "el NInjo"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "muž, muškarac",
+       "ipa": "el OMbre"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "žena",
+       "ipa": "la muHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "deda",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "baka",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "bolestan",
+       "ipa": "enFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "vredan",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "vredno",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "učiti",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "star",
+       "ipa": "BJEho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "godina",
+       "ipa": "el Anjo"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "godine",
+       "ipa": "los Anjos"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "koliko imaš godina?",
+       "ipa": "KUANtos Anjos TJEnes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Špansko o uvek zvuči čisto i kratko, kao u rečima „fond“, „foto“: *poder* (poDER), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Španski samoglasnici ne razlikuju se po dužini: svi su kratki, i u naglašenom slogu: *sano* (SAno), *año* (Anjo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e se uvek izgovara srednje — ni previše zatvoreno ni previše otvoreno: *enfermo* (enFERmo), *mujer* (muHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Diftong ue izgovara se u jednom slogu: *puedo* (PUEdo), *abuelo* (aBUElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*ser* i *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Srpskom glagolu „biti“ u španskom odgovaraju dva glagola. *ser* — ko ili kakav je neko (čovek, zanimanje, stalna osobina): *Soy un niño. Es alumno.* *estar* — kako se neko oseća ili gde se nalazi: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — prezent",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "ja sam"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "ti si"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "on / ona je"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "mi smo"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "vi ste"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "oni / one su"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — prezent",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "ja sam"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "ti si"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "on / ona je"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "mi smo"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "vi ste"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "oni / one su"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — zapovest",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "budi!, budite! (prijateljima), budite! (učtivo)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Želja „budi zdrav!“ na španskom se kaže sa *que*: *¡Que estés sano!* Taj oblik zasad nauči kao celu frazu."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — moći",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* se menja nepravilno: u naglašenom slogu umesto o stoji ue."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "ja mogu"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "ti možeš"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "on / ona može"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "mi možemo"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "vi možete"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "oni / one mogu"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Godine",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Godine starosti se u španskom izražavaju glagolom *tener* — „imati“, isto kao u srpskom: *Tengo diez años.* — Imam deset godina. *tener* ćemo potpuno naučiti u 11. lekciji."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na španskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Jesi li zdrav?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Da, zdrav sam.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Da li je Pablo zdrav?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ne, Pablo nije zdrav, on je bolestan.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Može li on da radi?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ne, on ne može da radi.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Da li je deda star?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Da, on je veoma star.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Deda i baka su veoma stari.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Koliko godina ima Adrijan?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adrijan ima devet godina.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ko si ti?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ja sam muškarac.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Da li je on učitelj?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ne, on je radnik.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Šta je učitelj?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Učitelj je muškarac.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Šta je učiteljica?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Učiteljica je žena.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Ko može da radi?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Svi mi možemo da radimo.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

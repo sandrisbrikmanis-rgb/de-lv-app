@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Osnove glagola",
+ "subtitle": "-ar, -er, -ir; glagoli iz 1. i 2. lekcije",
+ "intro": "Glagoli iz 1. i 2. lekcije i njihovi oblici u prezentu.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Tri grupe",
+   "groups": [
+    {
+     "title": "Nastavci",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Infinitiv španskog glagola završava se na -ar, -er ili -ir. U prezentu se nastavak menja prema tome ko vrši radnju."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — pevati",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — odgovarati",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — živeti",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Neki često upotrebljavani glagoli imaju nepravilne oblike: *venir*, *ir*, *estar*, *hacer*, *jugar*. Njih treba naučiti."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Glagoli iz 1. lekcije",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "dolaziti"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "ići"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "stajati"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "pevati"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "ja dolazim"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "ti dolaziš"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "on / ona dolazi"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "mi dolazimo"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "vi dolazite"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "oni / one dolaze"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "ja idem"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "ti ideš"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "on / ona ide"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "mi idemo"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "vi idete"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "oni / one idu"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "ja stojim"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "ti stojiš"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "on / ona stoji"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "mi stojimo"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "vi stojite"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "oni / one stoje"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "ja pevam"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "ti pevaš"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "on / ona peva"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "mi pevamo"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "vi pevate"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "oni / one pevaju"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Glagoli iz 2. lekcije",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "igrati se"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "raditi"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "pitati"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "odgovarati"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "računati"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "crtati"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "raditi, činiti"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "ja se igram"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "ti se igraš"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "on / ona se igra"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "mi se igramo"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "vi se igrate"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "oni / one se igraju"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "ja radim"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "ti radiš"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "on / ona radi"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "mi radimo"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "vi radite"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "oni / one rade"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "ja pitam"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "ti pitaš"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "on / ona pita"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "mi pitamo"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "vi pitate"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "oni / one pitaju"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "ja odgovaram"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "ti odgovaraš"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "on / ona odgovara"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "mi odgovaramo"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "vi odgovarate"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "oni / one odgovaraju"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "ja računam"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "ti računaš"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "on / ona računa"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "mi računamo"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "vi računate"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "oni / one računaju"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "ja crtam"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "ti crtaš"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "on / ona crta"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "mi crtamo"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "vi crtate"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "oni / one crtaju"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "ja radim, činim"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "ti radiš, činiš"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "on / ona radi, čini"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "mi radimo, činimo"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "vi radite, činite"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "oni / one rade, čine"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

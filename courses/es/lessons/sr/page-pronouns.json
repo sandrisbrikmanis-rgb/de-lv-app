@@ -1,0 +1,310 @@
+{
+ "id": "pagePronouns",
+ "title": "Zamenice",
+ "subtitle": "yo, tú, él …; me, te, lo, la …; me, te, le …",
+ "intro": "Oblici zamenica: ko? (subjekat), koga? i kome? (objekat) i oblik posle predloga.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Ko? — subjekat",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "es": "yo",
+       "lv": "es"
+      },
+      {
+       "id": "n.2",
+       "es": "tú",
+       "lv": "ti"
+      },
+      {
+       "id": "n.3",
+       "es": "él",
+       "lv": "on"
+      },
+      {
+       "id": "n.4",
+       "es": "ella",
+       "lv": "ona"
+      },
+      {
+       "id": "n.5",
+       "es": "usted",
+       "lv": "Vi (učtivo, jednoj osobi)"
+      },
+      {
+       "id": "n.6",
+       "es": "nosotros, nosotras",
+       "lv": "mi"
+      },
+      {
+       "id": "n.7",
+       "es": "vosotros, vosotras",
+       "lv": "vi"
+      },
+      {
+       "id": "n.8",
+       "es": "ellos",
+       "lv": "oni"
+      },
+      {
+       "id": "n.9",
+       "es": "ellas",
+       "lv": "one"
+      },
+      {
+       "id": "n.10",
+       "es": "ustedes",
+       "lv": "Vi (učtivo, grupi ljudi)"
+      },
+      {
+       "id": "n.11",
+       "lv": "Za stvari u španskom nema posebne lične zamenice — ona se izostavlja: *Está aquí.* — To je ovde."
+      },
+      {
+       "id": "n.12",
+       "lv": "*nosotras*, *vosotras* se kaže ako su sve žene."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Koga? Šta? — pravi objekat",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "es": "me",
+       "lv": "mene, me"
+      },
+      {
+       "id": "a.2",
+       "es": "te",
+       "lv": "tebe, te"
+      },
+      {
+       "id": "a.3",
+       "es": "lo",
+       "lv": "njega, ga (muški rod)"
+      },
+      {
+       "id": "a.4",
+       "es": "la",
+       "lv": "nju, je (ženski rod)"
+      },
+      {
+       "id": "a.5",
+       "es": "nos",
+       "lv": "nas"
+      },
+      {
+       "id": "a.6",
+       "es": "os",
+       "lv": "vi"
+      },
+      {
+       "id": "a.7",
+       "es": "los",
+       "lv": "njih, ih (muški rod)"
+      },
+      {
+       "id": "a.8",
+       "es": "las",
+       "lv": "njih, ih (ženski rod)"
+      },
+      {
+       "id": "a.9",
+       "es": "lo, la",
+       "lv": "Vas (učtivo: *usted*)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kome? — nepravi objekat",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "me",
+       "lv": "meni"
+      },
+      {
+       "id": "d.2",
+       "es": "te",
+       "lv": "tebi"
+      },
+      {
+       "id": "d.3",
+       "es": "le",
+       "lv": "njemu, njoj, Vama (učtivo)"
+      },
+      {
+       "id": "d.4",
+       "es": "nos",
+       "lv": "nama"
+      },
+      {
+       "id": "d.5",
+       "es": "os",
+       "lv": "vama"
+      },
+      {
+       "id": "d.6",
+       "es": "les",
+       "lv": "njima, Vama (učtivo)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Posle predloga",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Posle predloga (*para*, *con*, *de*, *a* …) upotrebljavaju se ovi oblici."
+      },
+      {
+       "id": "p.1",
+       "es": "para mí",
+       "lv": "za mene"
+      },
+      {
+       "id": "p.2",
+       "es": "para ti",
+       "lv": "za tebe"
+      },
+      {
+       "id": "p.3",
+       "es": "para él, para ella",
+       "lv": "njemu, njoj"
+      },
+      {
+       "id": "p.4",
+       "es": "para usted",
+       "lv": "za Vas"
+      },
+      {
+       "id": "p.5",
+       "es": "para nosotros",
+       "lv": "nama"
+      },
+      {
+       "id": "p.6",
+       "es": "para vosotros",
+       "lv": "vama"
+      },
+      {
+       "id": "p.7",
+       "es": "para ellos, para ellas",
+       "lv": "njima"
+      },
+      {
+       "id": "p.8",
+       "es": "conmigo, contigo",
+       "lv": "sa mnom, s tobom (17. lekcija)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Kako izabrati oblik?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "es": "yo, tú, él …",
+       "lv": "ko vrši radnju? — subjekat",
+       "rule": "ko?"
+      },
+      {
+       "id": "k.2",
+       "es": "me, te, lo, la …",
+       "lv": "koga? šta? — pravi objekat",
+       "rule": "koga? šta?"
+      },
+      {
+       "id": "k.3",
+       "es": "me, te, le, les …",
+       "lv": "kome? — nepravi objekat",
+       "rule": "kome?"
+      },
+      {
+       "id": "k.4",
+       "lv": "Subjekat se u španskom često izostavlja, jer nastavak glagola već pokazuje ko vrši radnju: *Canto.* — Pevam."
+      },
+      {
+       "id": "k.5",
+       "lv": "*me*, *te*, *lo*, *le* … stoje ispred glagola: *Te veo.* Infinitivu i zapovesti dodaju se na kraju reči: *Quiero verte.* — Hoću da te vidim."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Primeri",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "es": "Te veo.",
+       "lv": "Vidim te."
+      },
+      {
+       "id": "e.2",
+       "es": "Lo veo.",
+       "lv": "Vidim ga (muškarca)."
+      },
+      {
+       "id": "e.3",
+       "es": "La veo.",
+       "lv": "Vidim je (ženu)."
+      },
+      {
+       "id": "e.4",
+       "es": "Te ayudo.",
+       "lv": "Pomažem ti."
+      },
+      {
+       "id": "e.5",
+       "es": "Le doy un libro.",
+       "lv": "Dajem mu knjigu."
+      },
+      {
+       "id": "e.6",
+       "es": "Os damos las gracias.",
+       "lv": "Zahvaljujemo vam."
+      },
+      {
+       "id": "e.7",
+       "es": "Me gusta la sopa.",
+       "lv": "Supa mi je ukusna."
+      },
+      {
+       "id": "e.8",
+       "lv": "Pogledaj glagol i pitaj: koga? ili kome? *ver* (videti) — koga?, *dar* (dati) — kome?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
