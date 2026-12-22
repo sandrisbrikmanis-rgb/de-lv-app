@@ -1,0 +1,454 @@
+{
+ "id": "lesson7",
+ "title": "Lesson 7",
+ "subtitle": "The imperative, the polite form of address and the plural",
+ "intro": "Lesson seven: the imperative, the polite form of address and the plural.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / sentences",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Luis, ¡canta una canción! ¿Qué haces? Canto una canción.",
+       "lv": "Luis, sing a song! What are you doing? I am singing a song."
+      },
+      {
+       "id": "d.2",
+       "es": "Luis y Elena, ¡cantad una canción! ¿Qué hacéis? Cantamos una canción.",
+       "lv": "Luis and Elena, sing a song! What are you doing? We are singing a song."
+      },
+      {
+       "id": "d.3",
+       "es": "Señora García, ¡cante una canción, por favor! ¿Qué hace usted? Canto una canción.",
+       "lv": "Mrs García, please sing a song! What are you doing? I am singing a song."
+      },
+      {
+       "id": "d.4",
+       "es": "Luis, ¡cuenta los platos! ¿Qué hace Luis? Cuenta los platos.",
+       "lv": "Luis, count the plates! What is Luis doing? He is counting the plates."
+      },
+      {
+       "id": "d.5",
+       "es": "Luis y Elena, ¡contad los platos! ¿Qué hacen Luis y Elena? Cuentan los platos.",
+       "lv": "Luis and Elena, count the plates! What are Luis and Elena doing? They are counting the plates."
+      },
+      {
+       "id": "d.6",
+       "es": "Señora García, ¡cuente los platos, por favor!",
+       "lv": "Mrs García, please count the plates!"
+      },
+      {
+       "id": "d.7",
+       "es": "Luis, ¡abre la ventana! ¿Qué hace Luis? Abre la ventana.",
+       "lv": "Luis, open the window! What is Luis doing? He is opening the window."
+      },
+      {
+       "id": "d.8",
+       "es": "Luis y Elena, ¡abrid las ventanas! ¿Qué hacen Luis y Elena? Abren las ventanas.",
+       "lv": "Luis and Elena, open the windows! What are Luis and Elena doing? They are opening the windows."
+      },
+      {
+       "id": "d.9",
+       "es": "Señora García, ¡abra todas las ventanas, por favor!",
+       "lv": "Mrs García, please open all the windows!"
+      },
+      {
+       "id": "d.10",
+       "es": "La señora García abre todas las ventanas.",
+       "lv": "Mrs García opens all the windows."
+      },
+      {
+       "id": "d.11",
+       "es": "Es el espejo. Son los espejos.",
+       "lv": "It is the mirror. They are the mirrors."
+      },
+      {
+       "id": "d.12",
+       "es": "Es el trapo. Son los trapos.",
+       "lv": "It is the cloth. They are the cloths."
+      },
+      {
+       "id": "d.13",
+       "es": "Es la pala de cavar. Son las palas de cavar.",
+       "lv": "It is the spade. They are the spades."
+      },
+      {
+       "id": "d.14",
+       "es": "Es la escoba. Son las escobas.",
+       "lv": "It is the broom. They are the brooms."
+      },
+      {
+       "id": "d.15",
+       "es": "Es la pala. Son las palas.",
+       "lv": "It is the small shovel. They are the small shovels."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el cuenco. Son los cuencos.",
+       "lv": "It is the bowl. They are the bowls."
+      },
+      {
+       "id": "d.17",
+       "es": "Es la habitación. Son las habitaciones.",
+       "lv": "It is the room. They are the rooms."
+      },
+      {
+       "id": "d.18",
+       "es": "Es la orilla. Son las orillas.",
+       "lv": "It is the shore. They are the shores."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "cantar",
+       "lv": "to sing",
+       "ipa": "kahn-TAHR"
+      },
+      {
+       "id": "v.2",
+       "es": "¡canta!",
+       "lv": "sing!",
+       "ipa": "KAHN-tah"
+      },
+      {
+       "id": "v.3",
+       "es": "¡cantad!",
+       "lv": "sing! (to friends)",
+       "ipa": "kahn-TAHD"
+      },
+      {
+       "id": "v.4",
+       "es": "¡cante usted!",
+       "lv": "sing! (polite)",
+       "ipa": "KAHN-teh ooss-TED"
+      },
+      {
+       "id": "v.5",
+       "es": "la canción",
+       "lv": "the song",
+       "ipa": "lah kahn-THYON"
+      },
+      {
+       "id": "v.6",
+       "es": "usted",
+       "lv": "you (polite)",
+       "ipa": "ooss-TED"
+      },
+      {
+       "id": "v.7",
+       "es": "contar",
+       "lv": "to count",
+       "ipa": "kon-TAHR"
+      },
+      {
+       "id": "v.8",
+       "es": "la señora",
+       "lv": "the lady, Mrs",
+       "ipa": "lah seh-NYOH-rah"
+      },
+      {
+       "id": "v.9",
+       "es": "abrir",
+       "lv": "to open",
+       "ipa": "ah-BREER"
+      },
+      {
+       "id": "v.10",
+       "es": "la ventana",
+       "lv": "the window",
+       "ipa": "lah ben-TAH-nah"
+      },
+      {
+       "id": "v.11",
+       "es": "todos, todas",
+       "lv": "all",
+       "ipa": "TOH-dohss, TOH-dahss"
+      },
+      {
+       "id": "v.12",
+       "es": "el espejo",
+       "lv": "the mirror",
+       "ipa": "el ess-PEH-hoh"
+      },
+      {
+       "id": "v.13",
+       "es": "el trapo",
+       "lv": "the cloth, the rag",
+       "ipa": "el TRAH-poh"
+      },
+      {
+       "id": "v.14",
+       "es": "la pala de cavar",
+       "lv": "the spade",
+       "ipa": "lah PAH-lah deh kah-BAHR"
+      },
+      {
+       "id": "v.15",
+       "es": "la escoba",
+       "lv": "the broom",
+       "ipa": "lah ess-KOH-bah"
+      },
+      {
+       "id": "v.16",
+       "es": "la pala",
+       "lv": "the small shovel",
+       "ipa": "lah PAH-lah"
+      },
+      {
+       "id": "v.17",
+       "es": "el cuenco",
+       "lv": "the bowl",
+       "ipa": "el KWEN-koh"
+      },
+      {
+       "id": "v.18",
+       "es": "la habitación",
+       "lv": "the room",
+       "ipa": "lah ah-bee-tah-THYON"
+      },
+      {
+       "id": "v.19",
+       "es": "la orilla",
+       "lv": "the shore, the bank",
+       "ipa": "lah oh-REE-yah"
+      },
+      {
+       "id": "v.20",
+       "es": "por favor",
+       "lv": "please",
+       "ipa": "pohr fah-BOHR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "The letter c before a, o and u and before a consonant is pronounced like k: *canta* (KAHN-tah), *escoba* (ess-KOH-bah), *cuenco* (KWEN-koh)."
+      },
+      {
+       "id": "i.2",
+       "lv": "In Spain the letter c before e and i is pronounced like th: *canción* (kahn-THYON), *habitación* (ah-bee-tah-THYON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "The letter d at the end of a word is pronounced very weakly: *usted* (ooss-TED), *cantad* (kahn-TAHD)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "1. Imperative: *tú*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "The imperative for one person (*tú*) is usually the same as the verb form for *él* in the present tense."
+      },
+      {
+       "id": "g1.2",
+       "es": "¡canta!, ¡cuenta!, ¡abre!, ¡responde!",
+       "lv": "sing!, count!, open!, answer!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Some verbs have a short imperative that you have to learn."
+      },
+      {
+       "id": "g1.4",
+       "es": "¡ven!, ¡ve!, ¡haz!, ¡sal!",
+       "lv": "come! (venir), go! (ir), do! (hacer), go outside! (salir)"
+      }
+     ]
+    },
+    {
+     "title": "2. Imperative: *vosotros*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "The imperative for several friends: write -d instead of the -r of the basic form. The pronoun is not used."
+      },
+      {
+       "id": "g2.2",
+       "es": "¡cantad!, ¡contad!, ¡abrid!, ¡responded!, ¡venid!, ¡id!",
+       "lv": "sing!, count!, open!, answer!, come!, go!"
+      }
+     ],
+     "id": "g-vos"
+    },
+    {
+     "title": "3. The polite form *usted*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "In polite address, verbs in -ar have the ending -e, and verbs in -er and -ir have the ending -a. *usted* can follow the verb."
+      },
+      {
+       "id": "g3.2",
+       "es": "¡cante usted!, ¡cuente!, ¡abra!, ¡responda!, ¡venga!, ¡vaya!",
+       "lv": "sing!, count!, open!, answer!, come!, go! (polite)"
+      },
+      {
+       "id": "g3.3",
+       "lv": "To address several people politely, add -n: *¡canten!, ¡abran!*. With *usted* and *ustedes* the verb has the same form as with *él* and *ellos*: *¿Qué hace usted?*"
+      }
+     ],
+     "id": "g-usted"
+    },
+    {
+     "title": "4. o → ue: *contar*",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "In the stressed syllable o changes to ue, just as in *jugar* (u → ue)."
+      },
+      {
+       "id": "g4.1",
+       "es": "yo cuento",
+       "lv": "I count"
+      },
+      {
+       "id": "g4.2",
+       "es": "tú cuentas",
+       "lv": "you count"
+      },
+      {
+       "id": "g4.3",
+       "es": "él / ella cuenta",
+       "lv": "he / she counts"
+      },
+      {
+       "id": "g4.4",
+       "es": "nosotros contamos",
+       "lv": "we count"
+      },
+      {
+       "id": "g4.5",
+       "es": "vosotros contáis",
+       "lv": "you (plural) count"
+      },
+      {
+       "id": "g4.6",
+       "es": "ellos / ellas cuentan",
+       "lv": "they count"
+      }
+     ],
+     "id": "g-contar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercise",
+   "intro": "Say the imperative forms: you, you (friends), you (polite).",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "preguntar: ¡pregunta! / ¡preguntad! / ¡pregunte!",
+       "lv": "to ask — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.2",
+       "es": "responder: ¡responde! / ¡responded! / ¡responda!",
+       "lv": "to answer — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.3",
+       "es": "elogiar: ¡elogia! / ¡elogiad! / ¡elogie!",
+       "lv": "to praise — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.4",
+       "es": "amar: ¡ama! / ¡amad! / ¡ame!",
+       "lv": "to love — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.5",
+       "es": "contar: ¡cuenta! / ¡contad! / ¡cuente!",
+       "lv": "to count — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.6",
+       "es": "mostrar: ¡muestra! / ¡mostrad! / ¡muestre!",
+       "lv": "to show — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.7",
+       "es": "dibujar: ¡dibuja! / ¡dibujad! / ¡dibuje!",
+       "lv": "to draw — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.8",
+       "es": "hacer cuentas: ¡haz cuentas! / ¡haced cuentas! / ¡haga cuentas!",
+       "lv": "to do sums — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.9",
+       "es": "trabajar: ¡trabaja! / ¡trabajad! / ¡trabaje!",
+       "lv": "to work — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.10",
+       "es": "venir: ¡ven! / ¡venid! / ¡venga!",
+       "lv": "to come — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.11",
+       "es": "ir: ¡ve! / ¡id! / ¡vaya!",
+       "lv": "to go — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.12",
+       "es": "estar de pie: ¡estate de pie! / ¡estad de pie! / ¡esté de pie!",
+       "lv": "to stand — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.13",
+       "es": "abrir: ¡abre! / ¡abrid! / ¡abra!",
+       "lv": "to open — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.14",
+       "es": "cantar: ¡canta! / ¡cantad! / ¡cante!",
+       "lv": "to sing — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.15",
+       "es": "hacer: ¡haz! / ¡haced! / ¡haga!",
+       "lv": "to do — you / you (friends) / you (polite)"
+      },
+      {
+       "id": "u.16",
+       "es": "coger: ¡coge! / ¡coged! / ¡coja!",
+       "lv": "to take — you / you (friends) / you (polite)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

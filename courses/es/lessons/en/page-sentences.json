@@ -1,0 +1,247 @@
+{
+ "id": "pageSentences",
+ "title": "Sentence structure",
+ "subtitle": "¿ ? ¡ !, questions, no",
+ "intro": "A Spanish question is shown by question marks and intonation. The verb often comes first, but the word order can also stay the same as in a statement.",
+ "sections": [
+  {
+   "key": "zimes",
+   "title": "The marks ¿ ? and ¡ !",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "lv": "In Spanish the question mark and the exclamation mark are also written at the beginning of the sentence — upside down: *¿Vienes?* *¡Ven!*"
+      },
+      {
+       "id": "z.2",
+       "es": "¿Vienes?",
+       "lv": "Are you coming?"
+      },
+      {
+       "id": "z.3",
+       "es": "¡Canta!",
+       "lv": "Sing!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "The question",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "In a question the word order can stay the same, or the verb can move to the front. No extra word like the English “do” is needed."
+      },
+      {
+       "id": "j.1",
+       "es": "Tú vienes.",
+       "lv": "You are coming."
+      },
+      {
+       "id": "j.2",
+       "es": "¿Vienes tú?",
+       "lv": "Are you coming?"
+      },
+      {
+       "id": "j.3",
+       "es": "¿Tú vienes?",
+       "lv": "Are you coming?"
+      },
+      {
+       "id": "j.4",
+       "es": "Él canta.",
+       "lv": "He is singing."
+      },
+      {
+       "id": "j.5",
+       "es": "¿Canta él?",
+       "lv": "Is he singing?"
+      },
+      {
+       "id": "j.6",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Are you standing? Yes, I am standing."
+      },
+      {
+       "id": "j.7",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Are you (plural) going? Yes, we are going."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izlaiz",
+   "title": "Pronouns are often left out",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "The ending of the verb already shows who is doing the action, so *yo*, *tú*, *él* … are often left out. They are used for emphasis or to make things clearer."
+      },
+      {
+       "id": "i.1",
+       "es": "Canto.",
+       "lv": "I sing."
+      },
+      {
+       "id": "i.2",
+       "es": "¿Vienes?",
+       "lv": "Are you coming?"
+      },
+      {
+       "id": "i.3",
+       "es": "Él canta, pero ella trabaja.",
+       "lv": "He is singing, but she is working."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Questions with a question word",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "If a question begins with a question word (*¿qué?*, *¿quién?* …), the verb comes straight after it. The question word always has an accent mark."
+      },
+      {
+       "id": "q.1",
+       "es": "¿Qué haces?",
+       "lv": "What are you doing?"
+      },
+      {
+       "id": "q.2",
+       "es": "¿Qué hace él?",
+       "lv": "What is he doing?"
+      },
+      {
+       "id": "q.3",
+       "es": "¿Qué hace ella?",
+       "lv": "What is she doing?"
+      },
+      {
+       "id": "q.4",
+       "es": "¿Qué hacen ellos?",
+       "lv": "What are they doing?"
+      },
+      {
+       "id": "q.5",
+       "es": "¿Quién canta?",
+       "lv": "Who is singing?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Negation with *no*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*no* stands before the verb (German *nicht* stands after it)."
+      },
+      {
+       "id": "n.1",
+       "es": "No juego.",
+       "lv": "I am not playing."
+      },
+      {
+       "id": "n.2",
+       "es": "Pablo no pregunta.",
+       "lv": "Pablo is not asking."
+      },
+      {
+       "id": "n.3",
+       "es": "No viene.",
+       "lv": "He is not coming."
+      },
+      {
+       "id": "n.4",
+       "es": "No cantan.",
+       "lv": "They are not singing."
+      },
+      {
+       "id": "n.5",
+       "lv": "In an answer “no” and “not” are both *no*, so *no* often appears twice: *¿Juegas? No, no juego.* — Are you playing? No, I am not playing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Sentences from lesson 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "es": "¿Juegas? No, no juego, trabajo.",
+       "lv": "Are you playing? No, I am not playing, I am working."
+      },
+      {
+       "id": "t.2",
+       "es": "Pablo no pregunta, trabaja.",
+       "lv": "Pablo is not asking, he is working."
+      },
+      {
+       "id": "t.3",
+       "es": "¿Trabajas? No, no trabajo, canto.",
+       "lv": "Are you working? No, I am not working, I am singing."
+      },
+      {
+       "id": "t.4",
+       "es": "¿Qué hace Pablo? Juega.",
+       "lv": "What is Pablo doing? He is playing."
+      },
+      {
+       "id": "t.5",
+       "es": "¿Qué hace María? Canta.",
+       "lv": "What is María doing? She is singing."
+      },
+      {
+       "id": "t.6",
+       "es": "Pablo juega, pero María canta.",
+       "lv": "Pablo is playing, but María is singing."
+      },
+      {
+       "id": "t.7",
+       "es": "¿Cantáis? No, no cantamos, trabajamos.",
+       "lv": "Are you (plural) singing? No, we are not singing, we are working."
+      },
+      {
+       "id": "t.8",
+       "es": "¿Qué hacen Pablo y María? Preguntan. No responden.",
+       "lv": "What are Pablo and María doing? They are asking. They are not answering."
+      },
+      {
+       "id": "t.9",
+       "es": "¿Quién trabaja? Nosotros trabajamos. Hacemos cuentas y dibujamos.",
+       "lv": "Who is working? We are working. We are doing sums and drawing."
+      },
+      {
+       "id": "t.10",
+       "es": "Vienen, preguntan, responden, trabajan, juegan, cantan, van.",
+       "lv": "They come, ask, answer, work, play, sing and go."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

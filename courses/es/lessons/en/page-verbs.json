@@ -1,0 +1,516 @@
+{
+ "id": "pageVerbs",
+ "title": "Verb basics",
+ "subtitle": "-ar, -er, -ir; the verbs of lessons 1 and 2",
+ "intro": "The verbs of lessons 1 and 2 and their forms in the present tense.",
+ "sections": [
+  {
+   "key": "grupas",
+   "title": "Three groups",
+   "groups": [
+    {
+     "title": "Endings",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "The basic form of a Spanish verb ends in -ar, -er or -ir. In the present tense the ending changes depending on who is doing the action."
+      },
+      {
+       "id": "r.1",
+       "es": "cant- + -o, -as, -a, -amos, -áis, -an",
+       "lv": "cantar — to sing",
+       "rule": "-ar"
+      },
+      {
+       "id": "r.2",
+       "es": "respond- + -o, -es, -e, -emos, -éis, -en",
+       "lv": "responder — to answer",
+       "rule": "-er"
+      },
+      {
+       "id": "r.3",
+       "es": "viv- + -o, -es, -e, -imos, -ís, -en",
+       "lv": "vivir — to live",
+       "rule": "-ir"
+      },
+      {
+       "id": "r.4",
+       "lv": "Some common verbs have irregular forms: *venir*, *ir*, *estar*, *hacer*, *jugar*. You have to learn them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Verbs of lesson 1",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "es": "venir",
+       "lv": "to come"
+      },
+      {
+       "id": "v1.2",
+       "es": "ir",
+       "lv": "to go"
+      },
+      {
+       "id": "v1.3",
+       "es": "estar de pie",
+       "lv": "to stand"
+      },
+      {
+       "id": "v1.4",
+       "es": "cantar",
+       "lv": "to sing"
+      }
+     ]
+    },
+    {
+     "title": "*venir*",
+     "items": [
+      {
+       "id": "venir.1",
+       "es": "yo vengo",
+       "lv": "I come"
+      },
+      {
+       "id": "venir.2",
+       "es": "tú vienes",
+       "lv": "you come"
+      },
+      {
+       "id": "venir.3",
+       "es": "él / ella viene",
+       "lv": "he / she comes"
+      },
+      {
+       "id": "venir.4",
+       "es": "nosotros venimos",
+       "lv": "we come"
+      },
+      {
+       "id": "venir.5",
+       "es": "vosotros venís",
+       "lv": "you (plural) come"
+      },
+      {
+       "id": "venir.6",
+       "es": "ellos / ellas vienen",
+       "lv": "they come"
+      }
+     ],
+     "id": "g-venir"
+    },
+    {
+     "title": "*ir*",
+     "items": [
+      {
+       "id": "ir.1",
+       "es": "yo voy",
+       "lv": "I go"
+      },
+      {
+       "id": "ir.2",
+       "es": "tú vas",
+       "lv": "you go"
+      },
+      {
+       "id": "ir.3",
+       "es": "él / ella va",
+       "lv": "he / she goes"
+      },
+      {
+       "id": "ir.4",
+       "es": "nosotros vamos",
+       "lv": "we go"
+      },
+      {
+       "id": "ir.5",
+       "es": "vosotros vais",
+       "lv": "you (plural) go"
+      },
+      {
+       "id": "ir.6",
+       "es": "ellos / ellas van",
+       "lv": "they go"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "*estar de pie*",
+     "items": [
+      {
+       "id": "estar.1",
+       "es": "yo estoy de pie",
+       "lv": "I am standing"
+      },
+      {
+       "id": "estar.2",
+       "es": "tú estás de pie",
+       "lv": "you are standing"
+      },
+      {
+       "id": "estar.3",
+       "es": "él / ella está de pie",
+       "lv": "he / she is standing"
+      },
+      {
+       "id": "estar.4",
+       "es": "nosotros estamos de pie",
+       "lv": "we are standing"
+      },
+      {
+       "id": "estar.5",
+       "es": "vosotros estáis de pie",
+       "lv": "you (plural) are standing"
+      },
+      {
+       "id": "estar.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "they are standing"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*cantar*",
+     "items": [
+      {
+       "id": "cantar.1",
+       "es": "yo canto",
+       "lv": "I sing"
+      },
+      {
+       "id": "cantar.2",
+       "es": "tú cantas",
+       "lv": "you sing"
+      },
+      {
+       "id": "cantar.3",
+       "es": "él / ella canta",
+       "lv": "he / she sings"
+      },
+      {
+       "id": "cantar.4",
+       "es": "nosotros cantamos",
+       "lv": "we sing"
+      },
+      {
+       "id": "cantar.5",
+       "es": "vosotros cantáis",
+       "lv": "you (plural) sing"
+      },
+      {
+       "id": "cantar.6",
+       "es": "ellos / ellas cantan",
+       "lv": "they sing"
+      }
+     ],
+     "id": "g-cantar"
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Verbs of lesson 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "es": "jugar",
+       "lv": "to play"
+      },
+      {
+       "id": "v2.2",
+       "es": "trabajar",
+       "lv": "to work"
+      },
+      {
+       "id": "v2.3",
+       "es": "preguntar",
+       "lv": "to ask"
+      },
+      {
+       "id": "v2.4",
+       "es": "responder",
+       "lv": "to answer"
+      },
+      {
+       "id": "v2.5",
+       "es": "hacer cuentas",
+       "lv": "to do sums"
+      },
+      {
+       "id": "v2.6",
+       "es": "dibujar",
+       "lv": "to draw"
+      },
+      {
+       "id": "v2.7",
+       "es": "hacer",
+       "lv": "to do"
+      }
+     ]
+    },
+    {
+     "title": "*jugar*",
+     "items": [
+      {
+       "id": "jugar.1",
+       "es": "yo juego",
+       "lv": "I play"
+      },
+      {
+       "id": "jugar.2",
+       "es": "tú juegas",
+       "lv": "you play"
+      },
+      {
+       "id": "jugar.3",
+       "es": "él / ella juega",
+       "lv": "he / she plays"
+      },
+      {
+       "id": "jugar.4",
+       "es": "nosotros jugamos",
+       "lv": "we play"
+      },
+      {
+       "id": "jugar.5",
+       "es": "vosotros jugáis",
+       "lv": "you (plural) play"
+      },
+      {
+       "id": "jugar.6",
+       "es": "ellos / ellas juegan",
+       "lv": "they play"
+      }
+     ],
+     "id": "g-jugar"
+    },
+    {
+     "title": "*trabajar*",
+     "items": [
+      {
+       "id": "trabajar.1",
+       "es": "yo trabajo",
+       "lv": "I work"
+      },
+      {
+       "id": "trabajar.2",
+       "es": "tú trabajas",
+       "lv": "you work"
+      },
+      {
+       "id": "trabajar.3",
+       "es": "él / ella trabaja",
+       "lv": "he / she works"
+      },
+      {
+       "id": "trabajar.4",
+       "es": "nosotros trabajamos",
+       "lv": "we work"
+      },
+      {
+       "id": "trabajar.5",
+       "es": "vosotros trabajáis",
+       "lv": "you (plural) work"
+      },
+      {
+       "id": "trabajar.6",
+       "es": "ellos / ellas trabajan",
+       "lv": "they work"
+      }
+     ],
+     "id": "g-trabajar"
+    },
+    {
+     "title": "*preguntar*",
+     "items": [
+      {
+       "id": "preguntar.1",
+       "es": "yo pregunto",
+       "lv": "I ask"
+      },
+      {
+       "id": "preguntar.2",
+       "es": "tú preguntas",
+       "lv": "you ask"
+      },
+      {
+       "id": "preguntar.3",
+       "es": "él / ella pregunta",
+       "lv": "he / she asks"
+      },
+      {
+       "id": "preguntar.4",
+       "es": "nosotros preguntamos",
+       "lv": "we ask"
+      },
+      {
+       "id": "preguntar.5",
+       "es": "vosotros preguntáis",
+       "lv": "you (plural) ask"
+      },
+      {
+       "id": "preguntar.6",
+       "es": "ellos / ellas preguntan",
+       "lv": "they ask"
+      }
+     ],
+     "id": "g-preguntar"
+    },
+    {
+     "title": "*responder*",
+     "items": [
+      {
+       "id": "responder.1",
+       "es": "yo respondo",
+       "lv": "I answer"
+      },
+      {
+       "id": "responder.2",
+       "es": "tú respondes",
+       "lv": "you answer"
+      },
+      {
+       "id": "responder.3",
+       "es": "él / ella responde",
+       "lv": "he / she answers"
+      },
+      {
+       "id": "responder.4",
+       "es": "nosotros respondemos",
+       "lv": "we answer"
+      },
+      {
+       "id": "responder.5",
+       "es": "vosotros respondéis",
+       "lv": "you (plural) answer"
+      },
+      {
+       "id": "responder.6",
+       "es": "ellos / ellas responden",
+       "lv": "they answer"
+      }
+     ],
+     "id": "g-responder"
+    },
+    {
+     "title": "*hacer cuentas*",
+     "items": [
+      {
+       "id": "cuentas.1",
+       "es": "yo hago cuentas",
+       "lv": "I do sums"
+      },
+      {
+       "id": "cuentas.2",
+       "es": "tú haces cuentas",
+       "lv": "you do sums"
+      },
+      {
+       "id": "cuentas.3",
+       "es": "él / ella hace cuentas",
+       "lv": "he / she does sums"
+      },
+      {
+       "id": "cuentas.4",
+       "es": "nosotros hacemos cuentas",
+       "lv": "we do sums"
+      },
+      {
+       "id": "cuentas.5",
+       "es": "vosotros hacéis cuentas",
+       "lv": "you (plural) do sums"
+      },
+      {
+       "id": "cuentas.6",
+       "es": "ellos / ellas hacen cuentas",
+       "lv": "they do sums"
+      }
+     ],
+     "id": "g-cuentas"
+    },
+    {
+     "title": "*dibujar*",
+     "items": [
+      {
+       "id": "dibujar.1",
+       "es": "yo dibujo",
+       "lv": "I draw"
+      },
+      {
+       "id": "dibujar.2",
+       "es": "tú dibujas",
+       "lv": "you draw"
+      },
+      {
+       "id": "dibujar.3",
+       "es": "él / ella dibuja",
+       "lv": "he / she draws"
+      },
+      {
+       "id": "dibujar.4",
+       "es": "nosotros dibujamos",
+       "lv": "we draw"
+      },
+      {
+       "id": "dibujar.5",
+       "es": "vosotros dibujáis",
+       "lv": "you (plural) draw"
+      },
+      {
+       "id": "dibujar.6",
+       "es": "ellos / ellas dibujan",
+       "lv": "they draw"
+      }
+     ],
+     "id": "g-dibujar"
+    },
+    {
+     "title": "*hacer*",
+     "items": [
+      {
+       "id": "hacer.1",
+       "es": "yo hago",
+       "lv": "I do"
+      },
+      {
+       "id": "hacer.2",
+       "es": "tú haces",
+       "lv": "you do"
+      },
+      {
+       "id": "hacer.3",
+       "es": "él / ella hace",
+       "lv": "he / she does"
+      },
+      {
+       "id": "hacer.4",
+       "es": "nosotros hacemos",
+       "lv": "we do"
+      },
+      {
+       "id": "hacer.5",
+       "es": "vosotros hacéis",
+       "lv": "you (plural) do"
+      },
+      {
+       "id": "hacer.6",
+       "es": "ellos / ellas hacen",
+       "lv": "they do"
+      }
+     ],
+     "id": "g-hacer"
+    }
+   ]
+  }
+ ]
+}

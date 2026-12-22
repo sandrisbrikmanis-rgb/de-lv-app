@@ -1,0 +1,726 @@
+{
+ "id": "lesson11",
+ "title": "Lesson 11",
+ "subtitle": "tener, ningún / ninguna, possession and compound nouns",
+ "intro": "Lesson eleven: tener, negation with ningún, expressing possession, noun + de + noun, and word order with porque.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / sentences",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo un hermano.",
+       "lv": "I have a brother."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes un hermano.",
+       "lv": "You have a brother."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene un hermano.",
+       "lv": "He has a brother."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene un hermano.",
+       "lv": "She has a brother."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene un hermano.",
+       "lv": "The child has a brother."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos un hermano.",
+       "lv": "We have a brother."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis un hermano.",
+       "lv": "You (plural) have a brother."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen un hermano.",
+       "lv": "They have a brother."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no tengo ningún hermano.",
+       "lv": "I have no brothers."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no tienes ningún hermano.",
+       "lv": "You have no brothers."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no tiene ningún hermano.",
+       "lv": "He has no brothers."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no tiene ningún hermano.",
+       "lv": "She has no brothers."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no tiene ningún hermano.",
+       "lv": "The child has no brothers."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no tenemos ningún hermano.",
+       "lv": "We have no brothers."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no tenéis ningún hermano.",
+       "lv": "You (plural) have no brothers."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no tienen ningún hermano.",
+       "lv": "They have no brothers."
+      },
+      {
+       "id": "d.17",
+       "es": "Tengo una habitación.",
+       "lv": "I have a room."
+      },
+      {
+       "id": "d.18",
+       "es": "La habitación no es grande, pero es luminosa y cálida.",
+       "lv": "The room is not big, but it is bright and warm."
+      },
+      {
+       "id": "d.19",
+       "es": "La habitación tiene una ventana.",
+       "lv": "The room has a window."
+      },
+      {
+       "id": "d.20",
+       "es": "La ventana es ancha.",
+       "lv": "The window is wide."
+      },
+      {
+       "id": "d.21",
+       "es": "Tienes un escritorio.",
+       "lv": "You have a desk."
+      },
+      {
+       "id": "d.22",
+       "es": "Allí hay tres libros.",
+       "lv": "There are three books there."
+      },
+      {
+       "id": "d.23",
+       "es": "Ana tiene un bolígrafo, un lápiz y una goma de borrar.",
+       "lv": "Ana has a pen, a pencil and a rubber."
+      },
+      {
+       "id": "d.24",
+       "es": "Ana escribe y pregunta: «Pedro, ¿tú también escribes?».",
+       "lv": "Ana is writing and asks: “Pedro, are you writing too?”"
+      },
+      {
+       "id": "d.25",
+       "es": "Pedro responde: «No puedo escribir. No tengo cuaderno, ni lápiz, ni goma de borrar».",
+       "lv": "Pedro answers: “I cannot write. I have no exercise book, no pencil and no rubber.”"
+      },
+      {
+       "id": "d.26",
+       "es": "Ana dice: «Toma este cuaderno y este lápiz. Trabajamos juntos».",
+       "lv": "Ana says: “Take this exercise book and this pencil. We’ll work together.”"
+      },
+      {
+       "id": "d.27",
+       "es": "Ana y Pedro trabajan juntos a menudo.",
+       "lv": "Ana and Pedro often work together."
+      },
+      {
+       "id": "d.28",
+       "es": "Son amigos.",
+       "lv": "They are friends."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Qué tienes? Tengo un armario, una mesa y dos sillas.",
+       "lv": "What do you have? I have a cupboard, a table and two chairs."
+      },
+      {
+       "id": "d.30",
+       "es": "¿Qué tenéis? Tenemos una lámpara de mesa, un estante para libros y un mapa.",
+       "lv": "What do you (plural) have? We have a desk lamp, a bookshelf and a map."
+      },
+      {
+       "id": "d.31",
+       "es": "¿Quién es feliz?",
+       "lv": "Who is happy?"
+      },
+      {
+       "id": "d.32",
+       "es": "Soy feliz porque tengo un padre y una madre.",
+       "lv": "I am happy because I have a father and a mother."
+      },
+      {
+       "id": "d.33",
+       "es": "Somos felices porque tenemos hermanos y hermanas.",
+       "lv": "We are happy because we have brothers and sisters."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "yo tengo",
+       "lv": "I have",
+       "ipa": "yoh TEN-goh"
+      },
+      {
+       "id": "v.2",
+       "es": "tú tienes",
+       "lv": "you have",
+       "ipa": "too TYEH-ness"
+      },
+      {
+       "id": "v.3",
+       "es": "él tiene",
+       "lv": "he has",
+       "ipa": "el TYEH-neh"
+      },
+      {
+       "id": "v.4",
+       "es": "nosotros tenemos",
+       "lv": "we have",
+       "ipa": "noh-SOH-trohss teh-NEH-mohss"
+      },
+      {
+       "id": "v.5",
+       "es": "vosotros tenéis",
+       "lv": "you (pl.) have",
+       "ipa": "boh-SOH-trohss teh-NAYSS"
+      },
+      {
+       "id": "v.6",
+       "es": "ellos tienen",
+       "lv": "they have",
+       "ipa": "EH-yohss TYEH-nen"
+      },
+      {
+       "id": "v.7",
+       "es": "el hermano",
+       "lv": "the brother",
+       "ipa": "el ehr-MAH-noh"
+      },
+      {
+       "id": "v.8",
+       "es": "los hermanos",
+       "lv": "the brothers",
+       "ipa": "lohss ehr-MAH-nohss"
+      },
+      {
+       "id": "v.9",
+       "es": "la habitación",
+       "lv": "the room",
+       "ipa": "lah ah-bee-tah-THYON"
+      },
+      {
+       "id": "v.10",
+       "es": "no es",
+       "lv": "is not",
+       "ipa": "noh ess"
+      },
+      {
+       "id": "v.11",
+       "es": "grande",
+       "lv": "big, tall",
+       "ipa": "GRAHN-deh"
+      },
+      {
+       "id": "v.12",
+       "es": "luminoso",
+       "lv": "light, bright",
+       "ipa": "loo-mee-NOH-soh"
+      },
+      {
+       "id": "v.13",
+       "es": "cálido",
+       "lv": "warm",
+       "ipa": "KAH-lee-doh"
+      },
+      {
+       "id": "v.14",
+       "es": "ancho",
+       "lv": "wide, broad",
+       "ipa": "AHN-choh"
+      },
+      {
+       "id": "v.15",
+       "es": "el escritorio",
+       "lv": "the desk",
+       "ipa": "el ess-kree-TOH-ryoh"
+      },
+      {
+       "id": "v.16",
+       "es": "allí",
+       "lv": "there",
+       "ipa": "ah-YEE"
+      },
+      {
+       "id": "v.17",
+       "es": "ningún, ninguna",
+       "lv": "no, not any, none",
+       "ipa": "neen-GOON, neen-GOO-nah"
+      },
+      {
+       "id": "v.18",
+       "es": "juntos",
+       "lv": "together",
+       "ipa": "HOON-tohss"
+      },
+      {
+       "id": "v.19",
+       "es": "a menudo",
+       "lv": "often",
+       "ipa": "ah meh-NOO-doh"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "the friend",
+       "ipa": "el ah-MEE-goh"
+      },
+      {
+       "id": "v.21",
+       "es": "los amigos",
+       "lv": "the friends",
+       "ipa": "lohss ah-MEE-gohss"
+      },
+      {
+       "id": "v.22",
+       "es": "el armario",
+       "lv": "the cupboard",
+       "ipa": "el ahr-MAH-ryoh"
+      },
+      {
+       "id": "v.23",
+       "es": "la silla",
+       "lv": "the chair",
+       "ipa": "lah SEE-yah"
+      },
+      {
+       "id": "v.24",
+       "es": "las sillas",
+       "lv": "the chairs",
+       "ipa": "lahss SEE-yahss"
+      },
+      {
+       "id": "v.25",
+       "es": "la lámpara de mesa",
+       "lv": "the desk lamp",
+       "ipa": "lah LAHM-pah-rah deh MEH-sah"
+      },
+      {
+       "id": "v.26",
+       "es": "el estante para libros",
+       "lv": "the bookshelf",
+       "ipa": "el ess-TAHN-teh PAH-rah LEE-brohss"
+      },
+      {
+       "id": "v.27",
+       "es": "el mapa",
+       "lv": "the map",
+       "ipa": "el MAH-pah"
+      },
+      {
+       "id": "v.28",
+       "es": "la goma de borrar",
+       "lv": "the rubber",
+       "ipa": "lah GOH-mah deh boh-RRAHR"
+      },
+      {
+       "id": "v.29",
+       "es": "feliz",
+       "lv": "happy",
+       "ipa": "feh-LEETH"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "because, for",
+       "ipa": "POHR-keh"
+      },
+      {
+       "id": "v.31",
+       "es": "la hermana",
+       "lv": "the sister",
+       "ipa": "lah ehr-MAH-nah"
+      },
+      {
+       "id": "v.32",
+       "es": "las hermanas",
+       "lv": "the sisters",
+       "ipa": "lahss ehr-MAH-nahss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "The letter h is silent at the beginning of a word too: *hermano* (ehr-MAH-noh), *habitación* (ah-bee-tah-THYON)."
+      },
+      {
+       "id": "i.2",
+       "lv": "In Spain the letter z at the end of a word is pronounced like th: *feliz* (feh-LEETH)."
+      },
+      {
+       "id": "i.3",
+       "lv": "The diphthongs ue and ie are pronounced in one syllable: *tienes* (TYEH-ness), *juntos* (HOON-tohss) — j like h."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "*tener* — possession",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "In Spanish *tener* expresses possession. It is used just like “to have” in English: I have, you have, he has and so on."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo",
+       "lv": "I have"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes",
+       "lv": "you have"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene",
+       "lv": "he / she has"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos",
+       "lv": "we have"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis",
+       "lv": "you (pl.) have"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen",
+       "lv": "they have"
+      }
+     ],
+     "id": "g-tener"
+    },
+    {
+     "title": "The owner is the subject",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "As in English, the person who has something is the subject of the sentence (I, the father), and the thing is the object."
+      },
+      {
+       "id": "g2.2",
+       "es": "Tengo una mesa.",
+       "lv": "I have a table."
+      },
+      {
+       "id": "g2.3",
+       "es": "El padre tiene un libro.",
+       "lv": "The father has a book."
+      },
+      {
+       "id": "g2.4",
+       "es": "Tienen un lápiz.",
+       "lv": "They have a pencil."
+      },
+      {
+       "id": "g2.5",
+       "lv": "It is the same in English: *I have a book*."
+      }
+     ]
+    },
+    {
+     "title": "*tener* — imperative",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¡ten paciencia!",
+       "lv": "be patient! (to one person)"
+      },
+      {
+       "id": "g3.2",
+       "es": "¡tened paciencia!",
+       "lv": "be patient! (to several people)"
+      },
+      {
+       "id": "g3.3",
+       "es": "Señora García, ¡tenga paciencia!",
+       "lv": "Mrs García, be patient!"
+      }
+     ],
+     "id": "g-ten"
+    },
+    {
+     "title": "Negation with *ningún*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Unlike standard English, Spanish can have a double negative: *no* before the verb and *ningún* or *ninguna* before the noun."
+      },
+      {
+       "id": "g4.2",
+       "es": "No tengo ningún hermano.",
+       "lv": "I have no brothers."
+      },
+      {
+       "id": "g4.3",
+       "es": "No tengo ninguna hermana.",
+       "lv": "I have no sisters."
+      },
+      {
+       "id": "g4.4",
+       "lv": "Often *ningún* is left out: *No tengo hermanos.* — I have no brothers. Several negated words are joined with *ni*: *No tengo cuaderno, ni lápiz.*"
+      }
+     ]
+    },
+    {
+     "title": "Word order with *porque*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*porque* means “because”. The word order after it does not change."
+      },
+      {
+       "id": "g5.2",
+       "es": "Soy feliz porque tengo hermanos.",
+       "lv": "I am happy because I have brothers."
+      },
+      {
+       "id": "g5.3",
+       "es": "Somos felices porque tenemos hermanas.",
+       "lv": "We are happy because we have sisters."
+      }
+     ]
+    },
+    {
+     "title": "Compound nouns",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Where German or English puts two nouns together, Spanish usually has noun + *de* (or *para*) + noun. The first noun decides the gender."
+      },
+      {
+       "id": "g6.2",
+       "es": "la lámpara + la mesa = la lámpara de mesa",
+       "lv": "the desk lamp"
+      },
+      {
+       "id": "g6.3",
+       "es": "la goma + borrar = la goma de borrar",
+       "lv": "the rubber"
+      },
+      {
+       "id": "g6.4",
+       "es": "el estante + los libros = el estante para libros",
+       "lv": "the bookshelf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "What do you have?",
+       "es": "¿Qué tienes?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "I have books.",
+       "es": "Tengo libros."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "What are the books like?",
+       "es": "¿Cómo son los libros?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "The books are thick.",
+       "es": "Los libros son gruesos."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mrs García, do you have any exercise books?",
+       "es": "Señora García, ¿tiene usted cuadernos?",
+       "also": [
+        "Señora García, ¿tiene cuadernos?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "I have no exercise books.",
+       "es": "No tengo ningún cuaderno.",
+       "also": [
+        "No tengo cuadernos."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Pedro has no pencil and no rubber.",
+       "es": "Pedro no tiene ningún lápiz ni ninguna goma de borrar.",
+       "also": [
+        "Pedro no tiene lápiz ni goma de borrar."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "What is the room like?",
+       "es": "¿Cómo es la habitación?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "The room is big, bright and warm.",
+       "es": "La habitación es grande, luminosa y cálida."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Do you have a desk?",
+       "es": "¿Tienes un escritorio?",
+       "also": [
+        "¿Tienes escritorio?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Yes, I have a desk and a desk lamp.",
+       "es": "Sí, tengo un escritorio y una lámpara de mesa."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "What does the teacher have?",
+       "es": "¿Qué tiene el profesor?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "The teacher has a lot of books and a bookshelf.",
+       "es": "El profesor tiene muchos libros y un estante para libros."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Who is happy?",
+       "es": "¿Quién es feliz?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "The child is happy because he has a father and a mother.",
+       "es": "El niño es feliz porque tiene un padre y una madre."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "What is Ana doing?",
+       "es": "¿Qué hace Ana?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "She is writing.",
+       "es": "Escribe.",
+       "also": [
+        "Ella escribe."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Is Pedro writing too?",
+       "es": "¿Pedro también escribe?",
+       "also": [
+        "¿Escribe también Pedro?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "No, Pedro is not writing, he is drawing.",
+       "es": "No, Pedro no escribe, dibuja."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Are they standing?",
+       "es": "¿Están de pie?",
+       "also": [
+        "¿Ellos están de pie?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "No, they are sitting down and studying.",
+       "es": "No, se sientan y estudian."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

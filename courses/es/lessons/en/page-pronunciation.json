@@ -1,0 +1,344 @@
+{
+ "id": "pagePronunciation",
+ "title": "Pronunciation: vowels and stress",
+ "subtitle": "a, e, i, o, u; stress; diphthongs",
+ "intro": "Spanish has only five vowels, and they always sound short and clear. The most important thing is to know which syllable is stressed.",
+ "sections": [
+  {
+   "key": "patskani",
+   "title": "Vowels",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Spanish vowels are never drawn out like the English vowels in “see”, “car” or “go”. The length of a vowel does not change the meaning. In brackets the stressed syllable is written in capital letters."
+      },
+      {
+       "id": "v.1",
+       "es": "casa",
+       "lv": "the house",
+       "ipa": "KAH-sah"
+      },
+      {
+       "id": "v.2",
+       "es": "mesa",
+       "lv": "the table",
+       "ipa": "MEH-sah"
+      },
+      {
+       "id": "v.3",
+       "es": "libro",
+       "lv": "the book",
+       "ipa": "LEE-broh"
+      },
+      {
+       "id": "v.4",
+       "es": "ojo",
+       "lv": "eye",
+       "ipa": "OH-hoh"
+      },
+      {
+       "id": "v.5",
+       "es": "uno",
+       "lv": "one",
+       "ipa": "OO-noh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Where is the stress?",
+   "groups": [
+    {
+     "title": "1. The word ends in a vowel, n or s",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "The stress is on the last syllable but one."
+      },
+      {
+       "id": "u1.1",
+       "es": "casa",
+       "lv": "the house",
+       "ipa": "KAH-sah"
+      },
+      {
+       "id": "u1.2",
+       "es": "hablan",
+       "lv": "they speak",
+       "ipa": "AH-blahn"
+      },
+      {
+       "id": "u1.3",
+       "es": "libros",
+       "lv": "books",
+       "ipa": "LEE-brohss"
+      }
+     ]
+    },
+    {
+     "title": "2. The word ends in another consonant",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "The stress is on the last syllable."
+      },
+      {
+       "id": "u2.1",
+       "es": "hablar",
+       "lv": "to speak",
+       "ipa": "ah-BLAHR"
+      },
+      {
+       "id": "u2.2",
+       "es": "ciudad",
+       "lv": "the town, the city",
+       "ipa": "thyoo-DAHD"
+      },
+      {
+       "id": "u2.3",
+       "es": "papel",
+       "lv": "paper",
+       "ipa": "pah-PEL"
+      }
+     ]
+    },
+    {
+     "title": "3. The accent mark",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "If a word does not follow rules 1 and 2, an accent mark (´) is written on the stressed vowel."
+      },
+      {
+       "id": "u3.1",
+       "es": "café",
+       "lv": "coffee",
+       "ipa": "kah-FEH"
+      },
+      {
+       "id": "u3.2",
+       "es": "lápiz",
+       "lv": "the pencil",
+       "ipa": "LAH-peeth"
+      },
+      {
+       "id": "u3.3",
+       "es": "árbol",
+       "lv": "the tree",
+       "ipa": "AHR-bol"
+      },
+      {
+       "id": "u3.4",
+       "es": "canción",
+       "lv": "the song",
+       "ipa": "kahn-THYON"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zime",
+   "title": "The accent mark changes the meaning",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.1",
+       "es": "tú — tu",
+       "lv": "you — your"
+      },
+      {
+       "id": "z.2",
+       "es": "él — el",
+       "lv": "he — the article “the”"
+      },
+      {
+       "id": "z.3",
+       "es": "sí — si",
+       "lv": "yes — if"
+      },
+      {
+       "id": "z.4",
+       "es": "sé — se",
+       "lv": "I know — oneself"
+      },
+      {
+       "id": "z.5",
+       "es": "qué — que",
+       "lv": "what? — that"
+      },
+      {
+       "id": "z.6",
+       "lv": "Question words in a question always have an accent mark: *¿qué?*, *¿quién?*, *¿dónde?*, *¿cuándo?*, *¿cómo?*, *¿cuánto?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diphthongs",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "If i or u stands next to a, e or o, both vowels sound in one syllable."
+      },
+      {
+       "id": "w.1",
+       "es": "hay",
+       "lv": "there is, there are",
+       "ipa": "eye"
+      },
+      {
+       "id": "w.2",
+       "es": "seis",
+       "lv": "six",
+       "ipa": "sayss"
+      },
+      {
+       "id": "w.3",
+       "es": "hoy",
+       "lv": "today",
+       "ipa": "oy"
+      },
+      {
+       "id": "w.4",
+       "es": "auto",
+       "lv": "car",
+       "ipa": "OW-toh"
+      },
+      {
+       "id": "w.5",
+       "es": "Europa",
+       "lv": "Europe",
+       "ipa": "eh-oo-ROH-pah"
+      },
+      {
+       "id": "w.6",
+       "es": "viene",
+       "lv": "he comes",
+       "ipa": "BYEH-neh"
+      },
+      {
+       "id": "w.7",
+       "es": "puerta",
+       "lv": "the door",
+       "ipa": "PWEHR-tah"
+      },
+      {
+       "id": "w.8",
+       "es": "gracias",
+       "lv": "thank you",
+       "ipa": "GRAH-thyahss"
+      },
+      {
+       "id": "w.9",
+       "es": "radio",
+       "lv": "radio",
+       "ipa": "RRAH-dyoh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "atsevisk",
+   "title": "Two separate vowels",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "If i or u has an accent mark, the two vowels sound in separate syllables."
+      },
+      {
+       "id": "x.1",
+       "es": "día",
+       "lv": "the day",
+       "ipa": "DEE-ah"
+      },
+      {
+       "id": "x.2",
+       "es": "río",
+       "lv": "the river",
+       "ipa": "RREE-oh"
+      },
+      {
+       "id": "x.3",
+       "es": "país",
+       "lv": "the country",
+       "ipa": "pah-EESS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Pronunciation notes for lessons 1 and 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "The letter v is pronounced like b: *venir* (beh-NEER)."
+      },
+      {
+       "id": "l.2",
+       "lv": "The letters ll are pronounced like y in “yes”: *ella* (EH-yah)."
+      },
+      {
+       "id": "l.3",
+       "lv": "The letters qu are pronounced like k: *quién* (kyen)."
+      },
+      {
+       "id": "l.4",
+       "lv": "The letter j is pronounced like h: *jugar* (hoo-GAHR), *trabajar* (trah-bah-HAHR)."
+      },
+      {
+       "id": "l.5",
+       "lv": "The letter h is not pronounced: *hacer* (ah-THEHR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Summary",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "5 vowels — a, e, i, o, u — always short and clear."
+      },
+      {
+       "id": "s.2",
+       "lv": "Ends in a vowel, n or s → stress on the last syllable but one."
+      },
+      {
+       "id": "s.3",
+       "lv": "Ends in another consonant → stress on the last syllable."
+      },
+      {
+       "id": "s.4",
+       "lv": "Otherwise an accent mark shows the stress: *café*, *lápiz*."
+      },
+      {
+       "id": "s.5",
+       "lv": "i and u next to a, e, o → one syllable; *día*, *río* → two syllables."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

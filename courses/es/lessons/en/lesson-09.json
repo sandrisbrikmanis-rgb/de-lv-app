@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Lesson 9",
+ "subtitle": "Several objects, este / aquel, singular and plural",
+ "intro": "Lesson nine: the plural of nouns, the demonstratives este and aquel, exercises and translation.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / sentences",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "There are several exercise books here."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "There are several pencils there."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "I take an exercise book."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "I open the exercise book."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "I also take a pencil."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "I sharpen the pencil."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "I sit down and write slowly."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "I write quickly."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "I am not writing any more."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "I close the exercise book."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "I put down the pencil."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "I am sitting quietly."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "This letter is long."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "This book is thick."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "This bowl is clean."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "These letters are long."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "That letter is short."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "That book is thin."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "That bowl is dirty."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Those letters are short."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "several",
+       "ipa": "BAH-ryohss, BAH-ryahss"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "also, too",
+       "ipa": "tahm-BYEN"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "slowly",
+       "ipa": "dess-PAH-thyoh"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "quickly",
+       "ipa": "RRAH-pee-doh"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "more",
+       "ipa": "mahss"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "no longer, not any more",
+       "ipa": "yah noh"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "to close",
+       "ipa": "theh-RRAHR"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "I close",
+       "ipa": "THYEH-rroh"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "quietly, calmly",
+       "ipa": "trahn-kee-lah-MEN-teh"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "this",
+       "ipa": "ESS-teh, ESS-tah"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "that (further away)",
+       "ipa": "ah-KEL, ah-KEH-yah"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "the letter",
+       "ipa": "lah KAHR-tah"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "the letters",
+       "ipa": "lahss KAHR-tahss"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "long",
+       "ipa": "LAHR-goh"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "short",
+       "ipa": "KOHR-toh"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "clean",
+       "ipa": "LEEM-pyoh"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "dirty",
+       "ipa": "SOO-thyoh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "Demonstrative pronouns",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*este* (this) points to something near, *aquel* (that) to something further away. They agree with the noun in gender and number. There is also *ese* (that) for something near the listener."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "this, these"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "that, those"
+      }
+     ]
+    },
+    {
+     "title": "Singular",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "this pencil"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "that rubber"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "this exercise book"
+      },
+      {
+       "id": "g2.4",
+       "lv": "In Spanish the forms are the same when the noun is the object: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "these pencils"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "those rubbers"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "these exercise books"
+      }
+     ]
+    },
+    {
+     "title": "No article",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "If a demonstrative or a number word stands before the noun, no article is used. Exception: after *todos*, *todas* the article is used."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "many exercise books, several children, some books"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "this pupil, that pupil, this window, those knives"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "all the pencils"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — to close",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "In the stressed syllable e changes to ie, just as in *sentarse*."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "I close"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "you close"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "he / she closes"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "we close"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "you (plural) close"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "they close"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercise",
+   "intro": "Change the sentence: 1) he, 2) we, 3) the noun in the plural.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "I → he → we → the noun in the plural"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "I → he → we → the noun in the plural"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "I → he → we → the noun in the plural"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "I → he → we → the noun in the plural"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "I → he → we → the noun in the plural"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "I → he → we → the noun in the plural"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "I → he → we → the noun in the plural"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "I → he → we → the noun in the plural"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "I → he → we → the noun in the plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "The girl sits down and writes a letter.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Is the letter short?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "No, the letter isn’t short, it’s long.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "What are you doing? (to several people)",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "We are sitting and reading.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo, sit down and read!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Teacher, sit down and read!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "How do the children write?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Do they write quickly or slowly?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "They write very slowly.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "What is this plate like?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "This plate isn’t clean, it’s dirty.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Are the letters long or short?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ana, sharpen this pencil!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Teacher, please sharpen this pencil!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Put that pencil down!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Close the window!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "What does the girl do in the end?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "She closes the window and goes out.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

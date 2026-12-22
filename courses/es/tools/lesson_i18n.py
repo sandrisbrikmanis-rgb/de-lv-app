@@ -5,8 +5,8 @@
   python3 lesson_i18n.py check  <l>       → pārbauda lessons/i18n/<l>.json pret lv.json
   python3 lesson_i18n.py build  <l>       → lessons/<l>/*.json un variants/mx/lessons/<l>/*.json
 
-Tulko laukus lv, title, subtitle, intro un ipa. Spāņu teksts (lauki es, answer, also,
-rule) paliek burtu pa burtam. ipa un izruna iekavās LV tekstā ir rakstīta latviešu burtiem
+Tulko laukus lv, title, subtitle, intro, ipa un rule (rule: galotnes -ar, -ción u. c. paliek,
+tulko tikai LV vārdus). Spāņu teksts (lauki es, answer, also) paliek burtu pa burtam. ipa un izruna iekavās LV tekstā ir rakstīta latviešu burtiem
 (kuČIjo, ņ, č); citās valodās to pārraksta ar tās valodas burtiem (kā vācu kursā:
 Schule (šūle) → EN (shoo-luh)), uzsvērto zilbi atstāj ar lielajiem burtiem. LV tekstā spāņu vārdi ir starp zvaigznītēm (*un*) —
 tie tulkojumā jāatstāj nemainīti un tikpat reižu. Atslēga = sha1(LV teksts)[:12],
@@ -16,7 +16,7 @@ import glob, hashlib, json, os, re, sys
 
 ES = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 I18N = os.path.join(ES, 'lessons/i18n')
-FIELDS = ('lv', 'title', 'subtitle', 'intro', 'ipa')
+FIELDS = ('lv', 'title', 'subtitle', 'intro', 'ipa', 'rule')
 SRC = [('lessons/lv', 'lessons/{l}'), ('variants/mx/lessons/lv', 'variants/mx/lessons/{l}')]
 
 
@@ -38,13 +38,15 @@ def walk(x, fn):
         for v in x: walk(v, fn)
 
 
+PRON = re.compile(r'\([^()]*[A-ZČŅ]{2,}[^()]*\)')  # izruna iekavās, piem. (kuČIjo)
 STAR = re.compile(r'\*[^*]+\*')
 
 
 def problems(lv, tr):
     p = []
     if sorted(STAR.findall(lv)) != sorted(STAR.findall(tr)): p.append('spāņu vārdi *…* atšķiras')
-    if lv.count('(') != tr.count('('): p.append('iekavu skaits atšķiras')
+    if tr.count('(') < lv.count('(') and PRON.search(lv): p.append('trūkst iekavu (izruna)')
+    if re.search('[Ll]atvie|[Ll]atvisk', lv) is None and re.search('[Ll]atvi', tr): p.append('min latviešu valodu')
     if sorted(re.findall(r'\d+', lv)) != sorted(re.findall(r'\d+', tr)): p.append('skaitļi atšķiras')
     if lv.strip() and not tr.strip(): p.append('tukšs')
     return p

@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Lesson 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Lesson fourteen: tener que (to have to, must), querer (to want) and gustar (to like).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Reading",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "I have to study because I want to get ahead."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "You have to study because you want to get ahead."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "He has to study because he wants to get ahead."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "She has to study because she wants to get ahead."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "The child has to study because he wants to get ahead."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "We have to study because we want to get ahead."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "You (plural) have to study because you want to get ahead."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "They have to study because they want to get ahead."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "I don’t want to eat the soup because I don’t like it."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "You don’t want to eat the soup because you don’t like it."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "He doesn’t want to eat the soup because he doesn’t like it."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "She doesn’t want to eat the soup because she doesn’t like it."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "The child doesn’t want to eat the soup because he doesn’t like it."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "We don’t want to eat the soup because we don’t like it."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "You (plural) don’t want to eat the soup because you don’t like it."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "They don’t want to eat the soup because they don’t like it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "to have to, must",
+       "ipa": "teh-NEHR keh"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "I have to, I must"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "you have to, you must"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "he has to, he must"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "she has to, she must"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "we have to, we must"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "you (plural) have to, you must"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "they have to, they must"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "to learn, to study",
+       "ipa": "ess-too-DYAHR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "to get ahead, to make progress",
+       "ipa": "ah-bahn-THAHR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "to want",
+       "ipa": "keh-REHR"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "I want"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "you want"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "he wants"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "she wants"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "we want"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "you (pl.) want"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "they want"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "to like (also food)",
+       "ipa": "gooss-TAHR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "I like",
+       "ipa": "meh GOOSS-tah"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "I don’t like",
+       "ipa": "noh meh GOOSS-tah"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "the soup",
+       "ipa": "lah SOH-pah"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "to eat",
+       "ipa": "koh-MEHR"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "(to) me",
+       "ipa": "meh"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "(to) you",
+       "ipa": "teh"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "(to) him, (to) her",
+       "ipa": "leh"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "(to) us",
+       "ipa": "nohss"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "(to) you (pl.)",
+       "ipa": "ohss"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "(to) them",
+       "ipa": "less"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "because, for",
+       "ipa": "POHR-keh"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "today",
+       "ipa": "oy"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "to buy",
+       "ipa": "kom-PRAHR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "*tener que* — to have to",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + the basic form of the verb means “to have to”, “must”. “I have to study”, “you have to write” are in Spanish: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "I have to study"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "you have to study"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "he / she has to study"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "we have to study"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "you (plural) have to study"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "they have to study"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — to want",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "In the stressed syllable e changes to ie, just as in *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "I want"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "you want"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "he / she wants"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "we want"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "you (pl.) want"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "they want"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — to like",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* works the other way round from the English “to like”; it is more like “to please”. The person who likes something is *me, te, le, nos, os, les* (to me, to you, to him ...), and the thing that is liked is the subject."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "I like the soup."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "He doesn’t like the soup."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "We like the flowers."
+      },
+      {
+       "id": "g3.5",
+       "lv": "If the thing that is liked is in the plural, you say *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Important",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "English says “I have to study”, “you must write”, “he has to come”. In such sentences Spanish uses *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "I have to study."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "You have to write the letter."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "He has to come today."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "The letters qu are pronounced like k: *querer* (keh-REHR), *quiero* (KYEH-roh)."
+      },
+      {
+       "id": "i.2",
+       "lv": "The letter g before a, o and u sounds like g in “go”: *gusta* (GOOSS-tah)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In Spain the letter z is pronounced like th: *avanzar* (ah-bahn-THAHR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "The letter h is not pronounced, and oy sounds like oy in the English word “boy”: *hoy* (oy)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Who wants to study hard?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "All the pupils want to study hard.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Who has to come today?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "I have to come today.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "You have to write the letter.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Who has to study hard?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "The pupils have to study hard.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "I don’t want to eat the soup because I don’t like it.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Who wants to eat the soup?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Isabel wants to eat the soup.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Who has to read the book?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "The brother has to read the book.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "I don’t want to sing.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "The father has to buy a table.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

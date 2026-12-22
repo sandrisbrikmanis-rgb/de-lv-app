@@ -1,0 +1,875 @@
+{
+ "id": "lesson19",
+ "title": "Lesson 19",
+ "subtitle": "delante de, detrás de, debajo de, encima de, al lado de, entre",
+ "intro": "Lesson nineteen: delante de, detrás de, debajo de, encima de, al lado de and entre — where to? and where?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Reading",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde va la mujer?",
+       "lv": "Where is the woman going?"
+      },
+      {
+       "id": "d.2",
+       "es": "Se pone delante del espejo.",
+       "lv": "She goes and stands in front of the mirror."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde está?",
+       "lv": "Where is she standing?"
+      },
+      {
+       "id": "d.4",
+       "es": "Está delante del espejo.",
+       "lv": "She is standing in front of the mirror."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Adónde lanza el niño la pelota?",
+       "lv": "Where does the child throw the ball?"
+      },
+      {
+       "id": "d.6",
+       "es": "Lanza la pelota detrás del armario.",
+       "lv": "He throws the ball behind the cupboard."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde está la pelota?",
+       "lv": "Where is the ball?"
+      },
+      {
+       "id": "d.8",
+       "es": "La pelota está detrás del armario.",
+       "lv": "The ball is behind the cupboard."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde pone el niño el cubo?",
+       "lv": "Where does the boy put the bucket?"
+      },
+      {
+       "id": "d.10",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "He puts the bucket under the bench."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Dónde está el cubo?",
+       "lv": "Where is the bucket?"
+      },
+      {
+       "id": "d.12",
+       "es": "El cubo está debajo del banco.",
+       "lv": "The bucket is under the bench."
+      },
+      {
+       "id": "d.13",
+       "es": "¿Dónde cuelga el padre el cuadro?",
+       "lv": "Where does the father hang the picture?"
+      },
+      {
+       "id": "d.14",
+       "es": "Cuelga el cuadro encima del piano.",
+       "lv": "He hangs the picture above the piano."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Dónde está el cuadro?",
+       "lv": "Where is the picture hanging?"
+      },
+      {
+       "id": "d.16",
+       "es": "El cuadro está encima del piano.",
+       "lv": "The picture is hanging above the piano."
+      },
+      {
+       "id": "d.17",
+       "es": "¿Dónde se sienta el niño?",
+       "lv": "Where does the boy sit down?"
+      },
+      {
+       "id": "d.18",
+       "es": "Se sienta al lado del abuelo y de la abuela.",
+       "lv": "He sits down next to his grandfather and grandmother."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Dónde está sentado?",
+       "lv": "Where is he sitting?"
+      },
+      {
+       "id": "d.20",
+       "es": "Está sentado al lado del abuelo y de la abuela.",
+       "lv": "He is sitting next to his grandfather and grandmother."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Dónde pone la granjera la silla?",
+       "lv": "Where does the farmer put the chair?"
+      },
+      {
+       "id": "d.22",
+       "es": "Pone la silla entre el piano y el espejo.",
+       "lv": "She puts the chair between the piano and the mirror."
+      },
+      {
+       "id": "d.23",
+       "es": "¿Dónde está la silla?",
+       "lv": "Where is the chair?"
+      },
+      {
+       "id": "d.24",
+       "es": "La silla está entre el piano y el espejo.",
+       "lv": "The chair is between the piano and the mirror."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "delante de",
+       "lv": "in front of",
+       "ipa": "deh-LAHN-teh deh"
+      },
+      {
+       "id": "v.2",
+       "es": "detrás de",
+       "lv": "behind",
+       "ipa": "deh-TRAHSS deh"
+      },
+      {
+       "id": "v.3",
+       "es": "debajo de",
+       "lv": "under",
+       "ipa": "deh-BAH-hoh deh"
+      },
+      {
+       "id": "v.4",
+       "es": "encima de",
+       "lv": "above, on top of",
+       "ipa": "en-THEE-mah deh"
+      },
+      {
+       "id": "v.5",
+       "es": "al lado de",
+       "lv": "next to",
+       "ipa": "ahl LAH-doh deh"
+      },
+      {
+       "id": "v.6",
+       "es": "entre",
+       "lv": "between",
+       "ipa": "EN-treh"
+      },
+      {
+       "id": "v.7",
+       "es": "lanzar",
+       "lv": "to throw",
+       "ipa": "lahn-THAHR"
+      },
+      {
+       "id": "v.8",
+       "es": "poner",
+       "lv": "to put, to place",
+       "ipa": "poh-NEHR"
+      },
+      {
+       "id": "v.9",
+       "es": "el espejo",
+       "lv": "the mirror",
+       "ipa": "el ess-PEH-hoh"
+      },
+      {
+       "id": "v.10",
+       "es": "el armario",
+       "lv": "the cupboard",
+       "ipa": "el ahr-MAH-ryoh"
+      },
+      {
+       "id": "v.11",
+       "es": "el cubo",
+       "lv": "the bucket",
+       "ipa": "el KOO-boh"
+      },
+      {
+       "id": "v.12",
+       "es": "el banco",
+       "lv": "the bench",
+       "ipa": "el BAHN-koh"
+      },
+      {
+       "id": "v.13",
+       "es": "el cuadro",
+       "lv": "the picture, the painting",
+       "ipa": "el KWAH-droh"
+      },
+      {
+       "id": "v.14",
+       "es": "el piano",
+       "lv": "the piano",
+       "ipa": "el PYAH-noh"
+      },
+      {
+       "id": "v.15",
+       "es": "el abuelo",
+       "lv": "the grandfather",
+       "ipa": "el ah-BWEH-loh"
+      },
+      {
+       "id": "v.16",
+       "es": "la abuela",
+       "lv": "the grandmother",
+       "ipa": "lah ah-BWEH-lah"
+      },
+      {
+       "id": "v.17",
+       "es": "la silla",
+       "lv": "the chair",
+       "ipa": "lah SEE-yah"
+      },
+      {
+       "id": "v.18",
+       "es": "colgar",
+       "lv": "to hang",
+       "ipa": "kol-GAHR"
+      },
+      {
+       "id": "v.19",
+       "es": "la valla",
+       "lv": "the fence",
+       "ipa": "lah BAH-yah"
+      },
+      {
+       "id": "v.20",
+       "es": "el puente",
+       "lv": "the bridge",
+       "ipa": "el PWEN-teh"
+      },
+      {
+       "id": "v.21",
+       "es": "cruzar",
+       "lv": "to cross, to go across",
+       "ipa": "kroo-THAHR"
+      },
+      {
+       "id": "v.22",
+       "es": "plantar",
+       "lv": "to plant",
+       "ipa": "plahn-TAHR"
+      },
+      {
+       "id": "v.23",
+       "es": "el arbusto",
+       "lv": "the bush",
+       "ipa": "el ahr-BOOSS-toh"
+      },
+      {
+       "id": "v.24",
+       "es": "crecer",
+       "lv": "to grow",
+       "ipa": "kreh-THEHR"
+      },
+      {
+       "id": "v.25",
+       "es": "el molino",
+       "lv": "the mill",
+       "ipa": "el moh-LEE-noh"
+      },
+      {
+       "id": "v.26",
+       "es": "el granero",
+       "lv": "the barn",
+       "ipa": "el grah-NEH-roh"
+      },
+      {
+       "id": "v.27",
+       "es": "el estanque",
+       "lv": "the pond",
+       "ipa": "el ess-TAHN-keh"
+      },
+      {
+       "id": "v.28",
+       "es": "el jardín",
+       "lv": "the garden",
+       "ipa": "el hahr-DEEN"
+      },
+      {
+       "id": "v.29",
+       "es": "el campo",
+       "lv": "the field",
+       "ipa": "el KAHM-poh"
+      },
+      {
+       "id": "v.30",
+       "es": "el cenador",
+       "lv": "the summer house",
+       "ipa": "el theh-NAH-dohr"
+      },
+      {
+       "id": "v.31",
+       "es": "la pared",
+       "lv": "the wall",
+       "ipa": "lah pah-RED"
+      },
+      {
+       "id": "v.32",
+       "es": "el mapa",
+       "lv": "the map",
+       "ipa": "el MAH-pah"
+      },
+      {
+       "id": "v.33",
+       "es": "el país",
+       "lv": "the country",
+       "ipa": "el pah-EESS"
+      },
+      {
+       "id": "v.34",
+       "es": "la ciudad",
+       "lv": "the town, the city",
+       "ipa": "lah thyoo-DAHD"
+      },
+      {
+       "id": "v.35",
+       "es": "la montaña",
+       "lv": "the mountain",
+       "ipa": "lah mon-TAH-nyah"
+      },
+      {
+       "id": "v.36",
+       "es": "el lago",
+       "lv": "the lake",
+       "ipa": "el LAH-goh"
+      },
+      {
+       "id": "v.37",
+       "es": "el río",
+       "lv": "the river",
+       "ipa": "el RREE-oh"
+      },
+      {
+       "id": "v.38",
+       "es": "mostrar",
+       "lv": "to show",
+       "ipa": "mohss-TRAHR"
+      },
+      {
+       "id": "v.39",
+       "es": "nombrar",
+       "lv": "to name",
+       "ipa": "nom-BRAHR"
+      },
+      {
+       "id": "v.40",
+       "es": "así",
+       "lv": "so, thus",
+       "ipa": "ah-SEE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "Prepositions",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "delante de",
+       "lv": "in front of"
+      },
+      {
+       "id": "g1.2",
+       "es": "detrás de",
+       "lv": "behind"
+      },
+      {
+       "id": "g1.3",
+       "es": "debajo de",
+       "lv": "under"
+      },
+      {
+       "id": "g1.4",
+       "es": "encima de",
+       "lv": "above, on top of"
+      },
+      {
+       "id": "g1.5",
+       "es": "al lado de",
+       "lv": "next to"
+      },
+      {
+       "id": "g1.6",
+       "es": "entre",
+       "lv": "between"
+      },
+      {
+       "id": "g1.7",
+       "lv": "All of them except *entre* end in *de*. *de* + *el* merge into one word, *del*: *delante del espejo*, but *delante de la mesa*."
+      }
+     ],
+     "id": "g-priev"
+    },
+    {
+     "title": "Where to? and where? — the same preposition",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "In Spanish the noun does not change, and the preposition is the same for where to? and where?. The verb shows whether there is movement: *pone* (puts), *se sienta* (sits down) — where to?; *está* (is, is located), *está sentado* (is sitting) — where?"
+      },
+      {
+       "id": "g2.2",
+       "es": "Pone el cubo debajo del banco.",
+       "lv": "He puts the bucket under the bench."
+      },
+      {
+       "id": "g2.3",
+       "es": "El cubo está debajo del banco.",
+       "lv": "The bucket is under the bench."
+      },
+      {
+       "id": "g2.4",
+       "es": "Se sienta al lado del abuelo.",
+       "lv": "He sits down next to his grandfather."
+      },
+      {
+       "id": "g2.5",
+       "es": "Está sentado al lado del abuelo.",
+       "lv": "He is sitting next to his grandfather."
+      }
+     ],
+     "id": "g-kurp"
+    },
+    {
+     "title": "Summary: where to?",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "Va a la habitación.",
+       "lv": "He goes into the room."
+      },
+      {
+       "id": "g3.2",
+       "es": "Va al piano.",
+       "lv": "He goes to the piano."
+      },
+      {
+       "id": "g3.3",
+       "es": "Va al patio.",
+       "lv": "He goes to the yard."
+      },
+      {
+       "id": "g3.4",
+       "es": "Se pone delante de la pizarra.",
+       "lv": "He goes and stands in front of the blackboard."
+      },
+      {
+       "id": "g3.5",
+       "es": "Va detrás de la valla.",
+       "lv": "He goes behind the fence."
+      },
+      {
+       "id": "g3.6",
+       "es": "Se pone debajo del árbol.",
+       "lv": "He goes and stands under the tree."
+      },
+      {
+       "id": "g3.7",
+       "es": "Cruza el puente.",
+       "lv": "He crosses the bridge."
+      },
+      {
+       "id": "g3.8",
+       "es": "Se sienta al lado del cenador.",
+       "lv": "He sits down next to the summer house."
+      },
+      {
+       "id": "g3.9",
+       "es": "Se sienta entre el hermano y la hermana.",
+       "lv": "He sits down between his brother and his sister."
+      }
+     ],
+     "id": "g-kopkurp"
+    },
+    {
+     "title": "Summary: where?",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "Está en la habitación.",
+       "lv": "He is in the room."
+      },
+      {
+       "id": "g4.2",
+       "es": "Está junto al piano.",
+       "lv": "He is at the piano."
+      },
+      {
+       "id": "g4.3",
+       "es": "Está en el patio.",
+       "lv": "He is in the yard."
+      },
+      {
+       "id": "g4.4",
+       "es": "Está delante de la pizarra.",
+       "lv": "He is standing in front of the blackboard."
+      },
+      {
+       "id": "g4.5",
+       "es": "Está detrás de la valla.",
+       "lv": "He is behind the fence."
+      },
+      {
+       "id": "g4.6",
+       "es": "Está debajo del árbol.",
+       "lv": "He is under the tree."
+      },
+      {
+       "id": "g4.7",
+       "es": "Está sobre el puente.",
+       "lv": "He is on the bridge."
+      },
+      {
+       "id": "g4.8",
+       "es": "Está sentado al lado del cenador.",
+       "lv": "He is sitting next to the summer house."
+      },
+      {
+       "id": "g4.9",
+       "es": "Está sentado entre el hermano y la hermana.",
+       "lv": "He is sitting between his brother and his sister."
+      }
+     ],
+     "id": "g-kopkur"
+    },
+    {
+     "title": "*ir* / *entrar* / *acercarse*",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*ir* — to go (in general); *entrar en* — to go in; *acercarse a* — to go up to; *salir de* — to go out of."
+      },
+      {
+       "id": "g5.2",
+       "es": "El alumno va a la escuela.",
+       "lv": "The pupil goes to school."
+      },
+      {
+       "id": "g5.3",
+       "es": "El profesor entra en el aula.",
+       "lv": "The teacher goes into the classroom."
+      },
+      {
+       "id": "g5.4",
+       "es": "Salimos de casa.",
+       "lv": "We leave the house."
+      },
+      {
+       "id": "g5.5",
+       "es": "El alumno se acerca a la pizarra.",
+       "lv": "The pupil goes up to the blackboard."
+      }
+     ],
+     "id": "g-entrar"
+    },
+    {
+     "title": "*el mapa*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*mapa* ends in -a, but it is masculine: *el mapa*, *los mapas*."
+      }
+     ],
+     "id": "g-mapa"
+    },
+    {
+     "title": "*mostrar*, *colgar* — o → ue",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "In the stressed syllable o changes to ue (as in *poder*, *volver*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo muestro",
+       "lv": "I show"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú muestras",
+       "lv": "you show"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella muestra",
+       "lv": "he / she shows"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros mostramos",
+       "lv": "we show"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros mostráis",
+       "lv": "you (plural) show"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas muestran",
+       "lv": "they show"
+      },
+      {
+       "id": "g7.7",
+       "es": "yo cuelgo, tú cuelgas, él cuelga",
+       "lv": "I hang, you hang, he hangs"
+      }
+     ],
+     "id": "g-mostrar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "In the word *detrás* the last syllable is stressed: deh-TRAHSS."
+      },
+      {
+       "id": "i.2",
+       "lv": "The letter j is pronounced like h: *debajo* (deh-BAH-hoh), *espejo* (ess-PEH-hoh)."
+      },
+      {
+       "id": "i.3",
+       "lv": "The letters ll are pronounced like y in “yes”: *silla* (SEE-yah), *valla* (BAH-yah)."
+      },
+      {
+       "id": "i.4",
+       "lv": "ñ sounds like ny in “canyon”: *montaña* (mon-TAH-nyah)."
+      },
+      {
+       "id": "i.5",
+       "lv": "The letter r at the beginning of a word is rolled with several taps of the tongue: *río* (RREE-oh)."
+      },
+      {
+       "id": "i.6",
+       "lv": "In Spain the letter c before e and i is pronounced like th: *encima* (en-THEE-mah), *crecer* (kreh-THEHR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercise",
+   "intro": "The preposition is the same for where to? and where?. Remember: *a* + *el* = *al*, *de* + *el* = *del*.",
+   "groups": [
+    {
+     "title": "Where to? — fill in *al*, *del* or *el*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "Ana va ... jardín.",
+       "answer": "Ana va al jardín."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Ana va ... estanque.",
+       "answer": "Ana va al estanque."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "Ana se pone delante ... molino.",
+       "answer": "Ana se pone delante del molino."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "Ana va detrás ... granero.",
+       "answer": "Ana va detrás del granero."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "Ana va ... campo.",
+       "answer": "Ana va al campo."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "Ana cruza ... puente.",
+       "answer": "Ana cruza el puente."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "Ana se sienta debajo ... árbol.",
+       "answer": "Ana se sienta debajo del árbol."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "Ana se sienta entre el arbusto y ... cenador.",
+       "answer": "Ana se sienta entre el arbusto y el cenador."
+      }
+     ]
+    },
+    {
+     "title": "Where? — fill in *el*, *al* or *del*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "Ana está a menudo en ... jardín.",
+       "answer": "Ana está a menudo en el jardín."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "Ana está a menudo junto ... estanque.",
+       "answer": "Ana está a menudo junto al estanque."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Ana está a menudo delante ... molino.",
+       "answer": "Ana está a menudo delante del molino."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Ana está a menudo detrás ... granero.",
+       "answer": "Ana está a menudo detrás del granero."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Ana está a menudo en ... campo.",
+       "answer": "Ana está a menudo en el campo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "Ana está a menudo sobre ... puente.",
+       "answer": "Ana está a menudo sobre el puente."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Ana está a menudo debajo ... árbol.",
+       "answer": "Ana está a menudo debajo del árbol."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Ana está a menudo entre el arbusto y ... cenador.",
+       "answer": "Ana está a menudo entre el arbusto y el cenador."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "The teacher comes into the classroom.",
+       "es": "El profesor entra en el aula.",
+       "also": [
+        "El profesor viene al aula."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "He has a map in his hand.",
+       "es": "Tiene un mapa en la mano."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "He hangs the map on the wall.",
+       "es": "Cuelga el mapa en la pared."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "He shows the pupils many countries, cities, mountains, lakes and rivers.",
+       "es": "Les muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos.",
+       "also": [
+        "Muestra a los alumnos y a las alumnas muchos países, ciudades, montañas, lagos y ríos."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Then the teacher calls on a pupil.",
+       "es": "Luego el profesor llama a un alumno.",
+       "also": [
+        "Después el profesor llama a un alumno."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "The pupil steps up to the map.",
+       "es": "El alumno se acerca al mapa."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "He stops in front of the map.",
+       "es": "Se queda de pie delante del mapa."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "He names and shows the teacher the cities, the mountains and the rivers.",
+       "es": "Nombra y le muestra al profesor las ciudades, las montañas y los ríos.",
+       "also": [
+        "Nombra y muestra al profesor las ciudades, las montañas y los ríos."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "This is how the teacher works in the classroom.",
+       "es": "Así trabaja el profesor en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

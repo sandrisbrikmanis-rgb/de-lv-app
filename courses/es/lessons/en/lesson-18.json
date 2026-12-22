@@ -1,0 +1,796 @@
+{
+ "id": "lesson18",
+ "title": "Lesson 18",
+ "subtitle": "¿adónde? / ¿dónde?, a / en / sobre",
+ "intro": "Lesson eighteen: ¿adónde? (where to?) and ¿dónde? (where?), the prepositions a, en, sobre and junto a.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Reading",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Adónde vas?",
+       "lv": "Where are you going?"
+      },
+      {
+       "id": "d.2",
+       "es": "Voy a la mesa.",
+       "lv": "I go to the table."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Dónde estás?",
+       "lv": "Where are you standing?"
+      },
+      {
+       "id": "d.4",
+       "es": "Estoy de pie junto a la mesa.",
+       "lv": "I am standing at the table."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Qué llevas?",
+       "lv": "What are you carrying?"
+      },
+      {
+       "id": "d.6",
+       "es": "Llevo una cesta con manzanas.",
+       "lv": "I am carrying a basket of apples."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Dónde pones la cesta?",
+       "lv": "Where are you putting the basket?"
+      },
+      {
+       "id": "d.8",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "I put the basket on the bench."
+      },
+      {
+       "id": "d.9",
+       "es": "¿Dónde está la cesta?",
+       "lv": "Where is the basket?"
+      },
+      {
+       "id": "d.10",
+       "es": "La cesta está en el banco.",
+       "lv": "The basket is standing on the bench."
+      },
+      {
+       "id": "d.11",
+       "es": "En el suelo hay una cesta pequeña.",
+       "lv": "There is a little basket on the floor."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Dónde pones diez manzanas?",
+       "lv": "Where are you putting ten apples?"
+      },
+      {
+       "id": "d.13",
+       "es": "Pongo diez manzanas en la cesta pequeña.",
+       "lv": "I am putting ten apples into the little basket."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Dónde están las manzanas?",
+       "lv": "Where are the apples?"
+      },
+      {
+       "id": "d.15",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "The apples are in the little basket."
+      },
+      {
+       "id": "d.16",
+       "es": "En el suelo hay un cubo con agua.",
+       "lv": "There is a bucket of water on the floor."
+      },
+      {
+       "id": "d.17",
+       "es": "¡Echa el agua en la jarra!",
+       "lv": "Pour the water into the jug!"
+      },
+      {
+       "id": "d.18",
+       "es": "¿Dónde echas el agua?",
+       "lv": "Where are you pouring the water?"
+      },
+      {
+       "id": "d.19",
+       "es": "Echo el agua en la jarra.",
+       "lv": "I pour the water into the jug."
+      },
+      {
+       "id": "d.20",
+       "es": "¿Dónde está el agua ahora?",
+       "lv": "Where is the water now?"
+      },
+      {
+       "id": "d.21",
+       "es": "El agua está ahora en la jarra.",
+       "lv": "The water is now in the jug."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "¿adónde?",
+       "lv": "where to?",
+       "ipa": "ah-DON-deh"
+      },
+      {
+       "id": "v.2",
+       "es": "¿dónde?",
+       "lv": "where?",
+       "ipa": "DON-deh"
+      },
+      {
+       "id": "v.3",
+       "es": "llevar",
+       "lv": "to carry",
+       "ipa": "yeh-BAHR"
+      },
+      {
+       "id": "v.4",
+       "es": "yo llevo",
+       "lv": "I carry",
+       "ipa": "yoh YEH-boh"
+      },
+      {
+       "id": "v.5",
+       "es": "tú llevas",
+       "lv": "you carry",
+       "ipa": "too YEH-bahss"
+      },
+      {
+       "id": "v.6",
+       "es": "él / ella lleva",
+       "lv": "he / she carries",
+       "ipa": "el / EH-yah YEH-bah"
+      },
+      {
+       "id": "v.7",
+       "es": "la cesta",
+       "lv": "the basket",
+       "ipa": "lah THESS-tah"
+      },
+      {
+       "id": "v.8",
+       "es": "las cestas",
+       "lv": "the baskets",
+       "ipa": "lahss THESS-tahss"
+      },
+      {
+       "id": "v.9",
+       "es": "la cesta pequeña",
+       "lv": "the little basket",
+       "ipa": "lah THESS-tah peh-KEH-nyah"
+      },
+      {
+       "id": "v.10",
+       "es": "poner",
+       "lv": "to put (down)",
+       "ipa": "poh-NEHR"
+      },
+      {
+       "id": "v.11",
+       "es": "yo pongo",
+       "lv": "I put",
+       "ipa": "yoh PON-goh"
+      },
+      {
+       "id": "v.12",
+       "es": "meter",
+       "lv": "to put into",
+       "ipa": "meh-TEHR"
+      },
+      {
+       "id": "v.13",
+       "es": "el agua",
+       "lv": "the water",
+       "ipa": "el AH-gwah"
+      },
+      {
+       "id": "v.14",
+       "es": "echar",
+       "lv": "to pour",
+       "ipa": "eh-CHAHR"
+      },
+      {
+       "id": "v.15",
+       "es": "la jarra",
+       "lv": "the jug",
+       "ipa": "lah HAH-rrah"
+      },
+      {
+       "id": "v.16",
+       "es": "las jarras",
+       "lv": "the jugs",
+       "ipa": "lahss HAH-rrahss"
+      },
+      {
+       "id": "v.17",
+       "es": "ahora",
+       "lv": "now",
+       "ipa": "ah-OH-rah"
+      },
+      {
+       "id": "v.18",
+       "es": "junto a",
+       "lv": "at, next to",
+       "ipa": "HOON-toh ah"
+      },
+      {
+       "id": "v.19",
+       "es": "en",
+       "lv": "on, in",
+       "ipa": "en"
+      },
+      {
+       "id": "v.20",
+       "es": "sobre",
+       "lv": "on, on top of",
+       "ipa": "SOH-breh"
+      },
+      {
+       "id": "v.21",
+       "es": "a",
+       "lv": "to (direction)",
+       "ipa": "ah"
+      },
+      {
+       "id": "v.22",
+       "es": "la mesa",
+       "lv": "the table",
+       "ipa": "lah MEH-sah"
+      },
+      {
+       "id": "v.23",
+       "es": "el banco",
+       "lv": "the bench",
+       "ipa": "el BAHN-koh"
+      },
+      {
+       "id": "v.24",
+       "es": "el suelo",
+       "lv": "the floor",
+       "ipa": "el SWEH-loh"
+      },
+      {
+       "id": "v.25",
+       "es": "el cubo",
+       "lv": "the bucket",
+       "ipa": "el KOO-boh"
+      },
+      {
+       "id": "v.26",
+       "es": "la mochila",
+       "lv": "the school bag",
+       "ipa": "lah moh-CHEE-lah"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "*¿adónde?* and *¿dónde?*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "In Spanish the noun does not change. The preposition shows where someone is going and where something is: *a* for direction, *en* for place."
+      }
+     ],
+     "id": "g-ad"
+    },
+    {
+     "title": "Where to? — *¿adónde?* → *a*",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "If the action shows a direction (going, coming, running somewhere), you ask *¿adónde?* and use *a* (*a* + *el* = *al*)."
+      },
+      {
+       "id": "g2.1",
+       "es": "Voy a la mesa.",
+       "lv": "I go to the table."
+      },
+      {
+       "id": "g2.2",
+       "es": "Los niños van al bosque.",
+       "lv": "The children go into the forest."
+      },
+      {
+       "id": "g2.3",
+       "es": "La granjera va a la cocina.",
+       "lv": "The farmer is going to the kitchen."
+      }
+     ],
+     "id": "g-a"
+    },
+    {
+     "title": "Where? — *¿dónde?* → *en*",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "If the action shows a location, you ask *¿dónde?* and use *en*. *en* means both “on” and “in”."
+      },
+      {
+       "id": "g3.1",
+       "es": "La cesta está en el banco.",
+       "lv": "The basket is standing on the bench."
+      },
+      {
+       "id": "g3.2",
+       "es": "Las manzanas están en la cesta pequeña.",
+       "lv": "The apples are in the little basket."
+      },
+      {
+       "id": "g3.3",
+       "es": "El agua está en la jarra.",
+       "lv": "The water is in the jug."
+      }
+     ],
+     "id": "g-en"
+    },
+    {
+     "title": "To put down, to put into, to pour into — also *en*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "After *poner* (to put), *meter* (to put into) and *echar* (to pour into) Spanish says *en* and asks *¿dónde?*, even though there is movement “into” something."
+      },
+      {
+       "id": "g4.2",
+       "es": "Pongo la cesta en el banco.",
+       "lv": "I put the basket on the bench."
+      },
+      {
+       "id": "g4.3",
+       "es": "Echo el agua en la jarra.",
+       "lv": "I pour the water into the jug."
+      },
+      {
+       "id": "g4.4",
+       "es": "Meto los cuadernos en la mochila.",
+       "lv": "I put the exercise books into the school bag."
+      }
+     ],
+     "id": "g-poner"
+    },
+    {
+     "title": "*junto a* and *sobre*",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "junto a la mesa",
+       "lv": "at the table"
+      },
+      {
+       "id": "g5.2",
+       "es": "junto al árbol",
+       "lv": "by the tree"
+      },
+      {
+       "id": "g5.3",
+       "es": "sobre el armario",
+       "lv": "on the cupboard"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*sobre* is used when you need to say clearly that something is on top: *en el armario* can also mean “in the cupboard”."
+      }
+     ],
+     "id": "g-junto"
+    },
+    {
+     "title": "Verbs with *¿adónde?*",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "These verbs often show a direction: they are followed by *a*."
+      },
+      {
+       "id": "g6.1",
+       "es": "ir",
+       "lv": "to go"
+      },
+      {
+       "id": "g6.2",
+       "es": "venir",
+       "lv": "to come"
+      },
+      {
+       "id": "g6.3",
+       "es": "correr",
+       "lv": "to run"
+      },
+      {
+       "id": "g6.4",
+       "es": "volar",
+       "lv": "to fly"
+      },
+      {
+       "id": "g6.5",
+       "es": "saltar",
+       "lv": "to jump"
+      },
+      {
+       "id": "g6.6",
+       "es": "subir",
+       "lv": "to go up, to climb"
+      }
+     ],
+     "id": "g-virz"
+    },
+    {
+     "title": "Verbs with *¿dónde?*",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "These verbs often show a place: they are followed by *en*."
+      },
+      {
+       "id": "g7.1",
+       "es": "estar",
+       "lv": "to be, to be located"
+      },
+      {
+       "id": "g7.2",
+       "es": "trabajar",
+       "lv": "to work"
+      },
+      {
+       "id": "g7.3",
+       "es": "vivir",
+       "lv": "to live"
+      },
+      {
+       "id": "g7.4",
+       "es": "estar sentado",
+       "lv": "to sit, to be sitting"
+      },
+      {
+       "id": "g7.5",
+       "es": "jugar",
+       "lv": "to play"
+      },
+      {
+       "id": "g7.6",
+       "es": "buscar",
+       "lv": "to look for"
+      }
+     ],
+     "id": "g-vieta"
+    },
+    {
+     "title": "*el agua*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*agua* is a feminine word, but in the singular it takes *el*, because it begins with a stressed a (see the page “Articles”). In the plural — *las aguas*."
+      }
+     ],
+     "id": "g-agua"
+    },
+    {
+     "title": "Words for substances",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Words for substances usually have no article."
+      },
+      {
+       "id": "g9.2",
+       "es": "Bebo leche.",
+       "lv": "I drink milk."
+      },
+      {
+       "id": "g9.3",
+       "es": "En el cubo hay agua.",
+       "lv": "There is water in the bucket."
+      },
+      {
+       "id": "g9.4",
+       "lv": "If you are talking about a particular amount of the substance, you use the article."
+      },
+      {
+       "id": "g9.5",
+       "es": "Echo el agua en la jarra.",
+       "lv": "I pour the water into the jug."
+      }
+     ],
+     "id": "g-viela"
+    },
+    {
+     "title": "*en* + place in English",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "In English, *en* + place is usually “in” or “on”."
+      },
+      {
+       "id": "g10.2",
+       "es": "en el cubo",
+       "lv": "in the bucket"
+      },
+      {
+       "id": "g10.3",
+       "es": "en la habitación",
+       "lv": "in the room"
+      }
+     ],
+     "id": "g-lok"
+    },
+    {
+     "title": "*poner* and *llevar*",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "The “I” form of *poner* is *pongo*; the other forms are regular. *llevar* is conjugated like *cantar*."
+      },
+      {
+       "id": "g11.1",
+       "es": "yo pongo",
+       "lv": "I put"
+      },
+      {
+       "id": "g11.2",
+       "es": "tú pones",
+       "lv": "you put"
+      },
+      {
+       "id": "g11.3",
+       "es": "él / ella pone",
+       "lv": "he / she puts"
+      },
+      {
+       "id": "g11.4",
+       "es": "nosotros ponemos",
+       "lv": "we put"
+      },
+      {
+       "id": "g11.5",
+       "es": "vosotros ponéis",
+       "lv": "you (plural) put"
+      },
+      {
+       "id": "g11.6",
+       "es": "ellos / ellas ponen",
+       "lv": "they put"
+      }
+     ],
+     "id": "g-pongo"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "In the word *¿adónde?* the syllable DON is stressed: ah-DON-deh."
+      },
+      {
+       "id": "i.2",
+       "lv": "The letters ll are pronounced like y in “yes”: *llevar* (yeh-BAHR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "The letters ch sound like ch in “church”: *echar* (eh-CHAHR), *mochila* (moh-CHEE-lah)."
+      },
+      {
+       "id": "i.4",
+       "lv": "The letter j is pronounced like h: *jarra* (HAH-rrah), *junto* (HOON-toh)."
+      },
+      {
+       "id": "i.5",
+       "lv": "The letter h is not pronounced: *ahora* (ah-OH-rah)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercise",
+   "intro": "Where to? — *a* (*al*), where? — *en*. Answer the question.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿Adónde va la niña? (el bosque, el jardín, el prado, el patio) → La niña va al bosque, al jardín, al prado, al patio.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Dónde juega? (el bosque, el jardín, el prado, el patio) → Juega en el bosque, en el jardín, en el prado, en el patio.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Adónde va la granjera? (la cocina, la habitación, la sala, el sótano) → La granjera va a la cocina, a la habitación, a la sala, al sótano.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Dónde trabaja? (la cocina, la habitación, la sala, el sótano) → Trabaja en la cocina, en la habitación, en la sala, en el sótano.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Dónde pones el plato? (el banco, la silla, la mesa, el alféizar) → Pongo el plato en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde está el plato? (el banco, la silla, la mesa, el alféizar) → El plato está en el banco, en la silla, en la mesa, en el alféizar.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.7",
+       "es": "¿Adónde va el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre va a esta ventana, a aquella mesa, a la pared, al árbol.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Dónde está el hombre? (esta ventana, aquella mesa, la pared, el árbol) → El hombre está junto a esta ventana, junto a aquella mesa, junto a la pared, junto al árbol.",
+       "lv": "question → answer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Where is the caretaker coming to?",
+       "es": "¿Adónde viene el conserje?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "He comes into the room.",
+       "es": "Viene a la habitación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Where does he work?",
+       "es": "¿Dónde trabaja?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "He works in the room.",
+       "es": "Trabaja en la habitación."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "The man puts the bench by the window.",
+       "es": "El hombre pone el banco junto a la ventana."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "The bench is standing by the window.",
+       "es": "El banco está junto a la ventana."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "The children go into the forest.",
+       "es": "Los niños van al bosque."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "They pick berries in the forest.",
+       "es": "Recogen bayas en el bosque.",
+       "also": [
+        "En el bosque recogen bayas."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "They find many berries in the forest.",
+       "es": "Encuentran muchas bayas en el bosque.",
+       "also": [
+        "En el bosque encuentran muchas bayas."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "The mother puts the basket on the cupboard.",
+       "es": "La madre pone la cesta sobre el armario."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "The basket is standing on the cupboard.",
+       "es": "La cesta está sobre el armario."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "The pupil puts the exercise books into the school bag.",
+       "es": "El alumno mete los cuadernos en la mochila."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Where are the exercise books?",
+       "es": "¿Dónde están los cuadernos?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "The exercise books are now in the school bag.",
+       "es": "Los cuadernos están ahora en la mochila.",
+       "also": [
+        "Ahora los cuadernos están en la mochila."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Where is the teacher going?",
+       "es": "¿Adónde va el profesor?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "He is going into the classroom.",
+       "es": "Va al aula.",
+       "also": [
+        "Va a clase."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Where is the teacher sitting?",
+       "es": "¿Dónde está sentado el profesor?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "The teacher is sitting in the classroom.",
+       "es": "El profesor está sentado en el aula."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

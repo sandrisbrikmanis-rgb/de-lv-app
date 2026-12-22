@@ -1,0 +1,875 @@
+{
+ "id": "lesson20",
+ "title": "Lesson 20",
+ "subtitle": "la casa, floors, de (made of), al / del",
+ "intro": "Lesson twenty: the house, floors, ordinal numbers, materials with de, and time words.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Reading",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Esta casa es alta.",
+       "lv": "This house is high."
+      },
+      {
+       "id": "d.2",
+       "es": "Tiene tres plantas.",
+       "lv": "It has three floors."
+      },
+      {
+       "id": "d.3",
+       "es": "En los muros hay ventanas y puertas.",
+       "lv": "In the walls there are windows and doors."
+      },
+      {
+       "id": "d.4",
+       "es": "Los muros son de piedra.",
+       "lv": "The outer walls are made of stone."
+      },
+      {
+       "id": "d.5",
+       "es": "Las paredes y las puertas son de madera.",
+       "lv": "The inside walls and the doors are made of wood."
+      },
+      {
+       "id": "d.6",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "The windows are made of glass."
+      },
+      {
+       "id": "d.7",
+       "es": "En la casa hay diez pisos.",
+       "lv": "There are ten flats in the house."
+      },
+      {
+       "id": "d.8",
+       "es": "Cada piso tiene tres habitaciones, un recibidor y una cocina.",
+       "lv": "Each flat has three rooms, a hall and a kitchen."
+      },
+      {
+       "id": "d.9",
+       "es": "Debajo del tejado está el desván.",
+       "lv": "Under the roof is the attic."
+      },
+      {
+       "id": "d.10",
+       "es": "Debajo de la casa está el sótano.",
+       "lv": "Under the house is the cellar."
+      },
+      {
+       "id": "d.11",
+       "es": "Sobre el tejado hay tres chimeneas.",
+       "lv": "There are three chimneys on the roof."
+      },
+      {
+       "id": "d.12",
+       "es": "El deshollinador sube al tejado y limpia las chimeneas.",
+       "lv": "The chimney sweep climbs onto the roof and cleans the chimneys."
+      },
+      {
+       "id": "d.13",
+       "es": "La ciudad tiene muchas casas.",
+       "lv": "The city has many houses."
+      },
+      {
+       "id": "d.14",
+       "es": "En las casas hay muchos pisos.",
+       "lv": "There are many flats in the houses."
+      },
+      {
+       "id": "d.15",
+       "es": "En los pisos viven muchas personas.",
+       "lv": "Many people live in the flats."
+      },
+      {
+       "id": "d.16",
+       "es": "Todas las personas trabajan.",
+       "lv": "All the people work."
+      },
+      {
+       "id": "d.17",
+       "es": "Todas las personas tienen que trabajar.",
+       "lv": "All the people have to work."
+      },
+      {
+       "id": "d.18",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "We live on the fourth floor."
+      },
+      {
+       "id": "d.19",
+       "es": "Tengo que subir la leña a la cuarta planta.",
+       "lv": "I have to carry the firewood up to the fourth floor."
+      },
+      {
+       "id": "d.20",
+       "es": "Llevo la leña a la cocina.",
+       "lv": "I carry the firewood to the kitchen."
+      },
+      {
+       "id": "d.21",
+       "es": "Meto la leña en la estufa.",
+       "lv": "I put the firewood into the stove."
+      },
+      {
+       "id": "d.22",
+       "es": "Enciendo la leña.",
+       "lv": "I light the firewood."
+      },
+      {
+       "id": "d.23",
+       "es": "Pronto la leña arde con una llama clara y brillante.",
+       "lv": "Soon the firewood burns with a bright, shining flame."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la casa",
+       "lv": "the house",
+       "ipa": "lah KAH-sah"
+      },
+      {
+       "id": "v.2",
+       "es": "la planta",
+       "lv": "the storey, the floor",
+       "ipa": "lah PLAHN-tah"
+      },
+      {
+       "id": "v.3",
+       "es": "el muro",
+       "lv": "the (outer) wall",
+       "ipa": "el MOO-roh"
+      },
+      {
+       "id": "v.4",
+       "es": "la piedra",
+       "lv": "the stone",
+       "ipa": "lah PYEH-drah"
+      },
+      {
+       "id": "v.5",
+       "es": "la madera",
+       "lv": "the wood (material)",
+       "ipa": "lah mah-DEH-rah"
+      },
+      {
+       "id": "v.6",
+       "es": "la leña",
+       "lv": "the firewood",
+       "ipa": "lah LEH-nyah"
+      },
+      {
+       "id": "v.7",
+       "es": "el vidrio",
+       "lv": "the glass",
+       "ipa": "el BEE-dryoh"
+      },
+      {
+       "id": "v.8",
+       "es": "de vidrio",
+       "lv": "made of glass",
+       "ipa": "deh BEE-dryoh"
+      },
+      {
+       "id": "v.9",
+       "es": "el piso",
+       "lv": "the flat",
+       "ipa": "el PEE-soh"
+      },
+      {
+       "id": "v.10",
+       "es": "el recibidor",
+       "lv": "the hall",
+       "ipa": "el rreh-thee-bee-DOHR"
+      },
+      {
+       "id": "v.11",
+       "es": "la cocina",
+       "lv": "the kitchen",
+       "ipa": "lah koh-THEE-nah"
+      },
+      {
+       "id": "v.12",
+       "es": "el tejado",
+       "lv": "the roof",
+       "ipa": "el teh-HAH-doh"
+      },
+      {
+       "id": "v.13",
+       "es": "el desván",
+       "lv": "the attic",
+       "ipa": "el dess-BAHN"
+      },
+      {
+       "id": "v.14",
+       "es": "el sótano",
+       "lv": "the cellar",
+       "ipa": "el SOH-tah-noh"
+      },
+      {
+       "id": "v.15",
+       "es": "la chimenea",
+       "lv": "the chimney",
+       "ipa": "lah chee-meh-NEH-ah"
+      },
+      {
+       "id": "v.16",
+       "es": "el deshollinador",
+       "lv": "the chimney sweep",
+       "ipa": "el deh-soh-yee-nah-DOHR"
+      },
+      {
+       "id": "v.17",
+       "es": "la ciudad",
+       "lv": "the town, the city",
+       "ipa": "lah thyoo-DAHD"
+      },
+      {
+       "id": "v.18",
+       "es": "vivir",
+       "lv": "to live",
+       "ipa": "bee-BEER"
+      },
+      {
+       "id": "v.19",
+       "es": "llevar",
+       "lv": "to carry",
+       "ipa": "yeh-BAHR"
+      },
+      {
+       "id": "v.20",
+       "es": "subir",
+       "lv": "to carry up, to climb",
+       "ipa": "soo-BEER"
+      },
+      {
+       "id": "v.21",
+       "es": "meter",
+       "lv": "to put into",
+       "ipa": "meh-TEHR"
+      },
+      {
+       "id": "v.22",
+       "es": "la estufa",
+       "lv": "the stove",
+       "ipa": "lah ess-TOO-fah"
+      },
+      {
+       "id": "v.23",
+       "es": "encender",
+       "lv": "to light",
+       "ipa": "en-then-DEHR"
+      },
+      {
+       "id": "v.24",
+       "es": "pronto",
+       "lv": "soon",
+       "ipa": "PRON-toh"
+      },
+      {
+       "id": "v.25",
+       "es": "arder",
+       "lv": "to burn",
+       "ipa": "ahr-DEHR"
+      },
+      {
+       "id": "v.26",
+       "es": "la llama",
+       "lv": "the flame",
+       "ipa": "lah YAH-mah"
+      },
+      {
+       "id": "v.27",
+       "es": "claro",
+       "lv": "light, bright",
+       "ipa": "KLAH-roh"
+      },
+      {
+       "id": "v.28",
+       "es": "brillante",
+       "lv": "shining, bright",
+       "ipa": "bree-YAHN-teh"
+      },
+      {
+       "id": "v.29",
+       "es": "la puerta",
+       "lv": "the door",
+       "ipa": "lah PWEHR-tah"
+      },
+      {
+       "id": "v.30",
+       "es": "la ventana",
+       "lv": "the window",
+       "ipa": "lah ben-TAH-nah"
+      },
+      {
+       "id": "v.31",
+       "es": "la persona",
+       "lv": "the person, the human being",
+       "ipa": "lah pehr-SOH-nah"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "Floor and flat",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "In Spain a floor (storey) is *la planta* and a flat is *el piso*. In Mexico a floor is *el piso* and a flat is *el departamento*."
+      },
+      {
+       "id": "g1.2",
+       "es": "Vivimos en la cuarta planta.",
+       "lv": "We live on the fourth floor."
+      },
+      {
+       "id": "g1.3",
+       "es": "El piso tiene tres habitaciones.",
+       "lv": "The flat has three rooms."
+      }
+     ],
+     "id": "g-stavs"
+    },
+    {
+     "title": "Ordinal numbers",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "An ordinal number agrees with the gender of the noun: *el cuarto piso*, *la cuarta planta*. Before a masculine noun *primero* and *tercero* lose the -o: *el primer piso*, *el tercer piso*."
+      },
+      {
+       "id": "g2.2",
+       "es": "primero, primera",
+       "lv": "first"
+      },
+      {
+       "id": "g2.3",
+       "es": "segundo, segunda",
+       "lv": "second"
+      },
+      {
+       "id": "g2.4",
+       "es": "tercero, tercera",
+       "lv": "third"
+      },
+      {
+       "id": "g2.5",
+       "es": "cuarto, cuarta",
+       "lv": "fourth"
+      },
+      {
+       "id": "g2.6",
+       "es": "quinto, quinta",
+       "lv": "fifth"
+      }
+     ],
+     "id": "g-karta"
+    },
+    {
+     "title": "Made of what? — *de* + material",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "The material something is made of is named with *de*, without an article: *¿De qué son los muros?* — What are the walls made of?"
+      },
+      {
+       "id": "g3.2",
+       "es": "Los muros son de piedra.",
+       "lv": "The outer walls are made of stone."
+      },
+      {
+       "id": "g3.3",
+       "es": "Las puertas son de madera.",
+       "lv": "The doors are made of wood."
+      },
+      {
+       "id": "g3.4",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "The windows are made of glass."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "When? — time words",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In Spanish “when?” is *¿cuándo?*. Common time words:"
+      },
+      {
+       "id": "g4.2",
+       "es": "de día",
+       "lv": "during the day"
+      },
+      {
+       "id": "g4.3",
+       "es": "de noche",
+       "lv": "at night"
+      },
+      {
+       "id": "g4.4",
+       "es": "en verano",
+       "lv": "in summer"
+      },
+      {
+       "id": "g4.5",
+       "es": "en enero",
+       "lv": "in January"
+      },
+      {
+       "id": "g4.6",
+       "es": "hace tres días",
+       "lv": "three days ago"
+      }
+     ],
+     "id": "g-kad"
+    },
+    {
+     "title": "Preposition + article",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "In Spanish only two prepositions merge with the article: *a* + *el* = *al*, *de* + *el* = *del*. The others stay separate."
+      },
+      {
+       "id": "g5.2",
+       "es": "a el tejado → al tejado",
+       "lv": "onto the roof (where to?)"
+      },
+      {
+       "id": "g5.3",
+       "es": "debajo de el tejado → debajo del tejado",
+       "lv": "under the roof"
+      },
+      {
+       "id": "g5.4",
+       "es": "a la cocina, de la casa",
+       "lv": "to the kitchen, from the house"
+      },
+      {
+       "id": "g5.5",
+       "es": "en el piso",
+       "lv": "in the flat (en does not merge)"
+      }
+     ],
+     "id": "g-al"
+    },
+    {
+     "title": "Noun + *de* + noun",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Where English and German put two nouns together, Spanish often uses *de*. The first word decides the gender (lesson 11). Some of them are a single word."
+      },
+      {
+       "id": "g6.2",
+       "es": "la puerta de la casa",
+       "lv": "the front door of the house"
+      },
+      {
+       "id": "g6.3",
+       "es": "la casa de piedra",
+       "lv": "the stone house"
+      },
+      {
+       "id": "g6.4",
+       "es": "el deshollinador",
+       "lv": "the chimney sweep"
+      },
+      {
+       "id": "g6.5",
+       "es": "la abuela",
+       "lv": "the grandmother"
+      }
+     ],
+     "id": "g-salikt"
+    },
+    {
+     "title": "*encender* — to light",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "In the stressed syllable e changes to ie (as in *querer*, *cerrar*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo enciendo",
+       "lv": "I light"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú enciendes",
+       "lv": "you light"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella enciende",
+       "lv": "he / she lights"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros encendemos",
+       "lv": "we light"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros encendéis",
+       "lv": "you (plural) light"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas encienden",
+       "lv": "they light"
+      }
+     ],
+     "id": "g-encender"
+    },
+    {
+     "title": "*llevar* and *subir*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*llevar* — to carry (somewhere), *subir* — to carry up or to climb up. They are conjugated like *cantar* and *vivir*."
+      },
+      {
+       "id": "g8.2",
+       "es": "Subo la leña a la cuarta planta.",
+       "lv": "I carry the firewood up to the fourth floor."
+      },
+      {
+       "id": "g8.3",
+       "es": "El deshollinador sube al tejado.",
+       "lv": "The chimney sweep climbs onto the roof."
+      }
+     ],
+     "id": "g-subir"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "The letter h is not pronounced: *deshollinador* (deh-soh-yee-nah-DOHR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "The letters ll are pronounced like y in “yes”: *llama* (YAH-mah), *brillante* (bree-YAHN-teh)."
+      },
+      {
+       "id": "i.3",
+       "lv": "The letter v is pronounced like b: *vidrio* (BEE-dryoh), *vivir* (bee-BEER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "The letters ch sound like ch in “church”: *chimenea* (chee-meh-NEH-ah)."
+      },
+      {
+       "id": "i.5",
+       "lv": "In Spain the letter c before e and i is pronounced like th: *cocina* (koh-THEE-nah), *encender* (en-then-DEHR)."
+      },
+      {
+       "id": "i.6",
+       "lv": "The letter j is pronounced like h: *tejado* (teh-HAH-doh)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercise",
+   "intro": "Where? — *en*, where to? — *a* (*al*). Remember: *de* + *el* = *del*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El lobo vive ... el bosque.",
+       "answer": "El lobo vive en el bosque."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "Este hombre vive ... la casa.",
+       "answer": "Este hombre vive en la casa."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El deshollinador está ... el tejado.",
+       "answer": "El deshollinador está en el tejado."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El granjero trabaja ... el campo.",
+       "answer": "El granjero trabaja en el campo."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "La granjera trabaja ... el prado.",
+       "answer": "La granjera trabaja en el prado."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El leñador sierra la madera ... el granero.",
+       "answer": "El leñador sierra la madera en el granero."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno pone el vaso ... la cómoda.",
+       "answer": "El alumno pone el vaso en la cómoda."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El cazador va ... bosque.",
+       "answer": "El cazador va al bosque."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El gato se mete debajo ... banco.",
+       "answer": "El gato se mete debajo del banco."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "La pelota rueda debajo ... armario.",
+       "answer": "La pelota rueda debajo del armario."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "Este hombre cruza ... puente.",
+       "answer": "Este hombre cruza el puente."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "Aquel hombre está debajo ... puente.",
+       "answer": "Aquel hombre está debajo del puente."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "Hay un espejo ... la pared.",
+       "answer": "Hay un espejo en la pared."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El hermano pone el jarrón delante ... espejo.",
+       "answer": "El hermano pone el jarrón delante del espejo."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "Al niño le gusta ir ... la calle.",
+       "answer": "Al niño le gusta ir a la calle."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... la calle.",
+       "answer": "Al niño le gusta jugar en la calle."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "Al niño le gusta jugar ... el jardín.",
+       "answer": "Al niño le gusta jugar en el jardín."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "What is high?",
+       "es": "¿Qué es alto?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "How many storeys does the house have?",
+       "es": "¿Cuántas plantas tiene la casa?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Where are windows and doors?",
+       "es": "¿Dónde hay ventanas y puertas?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "What are the walls made of?",
+       "es": "¿De qué son los muros?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "What are the doors made of?",
+       "es": "¿De qué son las puertas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "What are the windows made of?",
+       "es": "¿De qué son las ventanas?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Where are there ten flats?",
+       "es": "¿Dónde hay diez pisos?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "What does each flat have?",
+       "es": "¿Qué tiene cada piso?",
+       "also": [
+        "¿Qué hay en cada piso?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Where is the cellar?",
+       "es": "¿Dónde está el sótano?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Where is the attic?",
+       "es": "¿Dónde está el desván?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Where are there three chimneys?",
+       "es": "¿Dónde hay tres chimeneas?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Where does the chimney sweep climb to?",
+       "es": "¿Adónde sube el deshollinador?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Where is he standing?",
+       "es": "¿Dónde está?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "What is he doing?",
+       "es": "¿Qué hace?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "What does the town have?",
+       "es": "¿Qué tiene la ciudad?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Where are there many flats?",
+       "es": "¿Dónde hay muchos pisos?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Where do many people live?",
+       "es": "¿Dónde viven muchas personas?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Who works?",
+       "es": "¿Quién trabaja?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Who has to work?",
+       "es": "¿Quién tiene que trabajar?"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Which floor do you live on?",
+       "es": "¿En qué planta vives?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Where do you have to carry the firewood?",
+       "es": "¿Adónde tienes que llevar la leña?"
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Where do you put the firewood?",
+       "es": "¿Dónde metes la leña?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "What do you light?",
+       "es": "¿Qué enciendes?"
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "What burns brightly?",
+       "es": "¿Qué arde con una llama clara?"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

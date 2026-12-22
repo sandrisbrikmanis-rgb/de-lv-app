@@ -1,0 +1,827 @@
+{
+ "id": "lesson6",
+ "title": "Lesson 6",
+ "subtitle": "Numbers, the plural and plural forms of nouns",
+ "intro": "Lesson six: numbers, the plural, diphthongs and plural forms of nouns.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / sentences",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay un lápiz.",
+       "lv": "Here is a pencil."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay algunos cuchillos.",
+       "lv": "There are some knives there."
+      },
+      {
+       "id": "d.3",
+       "es": "Eduardo coge un cuchillo, dos cuchillos, tres cuchillos.",
+       "lv": "Eduardo takes one knife, two knives, three knives."
+      },
+      {
+       "id": "d.4",
+       "es": "Deja otra vez los cuchillos.",
+       "lv": "He puts the knives down again."
+      },
+      {
+       "id": "d.5",
+       "es": "Todos los cuchillos están afilados.",
+       "lv": "All the knives are sharp."
+      },
+      {
+       "id": "d.6",
+       "es": "Después coge otra vez un cuchillo.",
+       "lv": "Then he takes a knife again."
+      },
+      {
+       "id": "d.7",
+       "es": "Abre la navaja.",
+       "lv": "He opens the penknife."
+      },
+      {
+       "id": "d.8",
+       "es": "Coge el lápiz.",
+       "lv": "He takes the pencil."
+      },
+      {
+       "id": "d.9",
+       "es": "Le saca punta al lápiz.",
+       "lv": "He sharpens the pencil."
+      },
+      {
+       "id": "d.10",
+       "es": "Deja la navaja.",
+       "lv": "He puts down the penknife."
+      },
+      {
+       "id": "d.11",
+       "es": "Se sienta y dibuja.",
+       "lv": "He sits down and draws."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Qué dibuja? Dibuja una llave.",
+       "lv": "What is he drawing? He is drawing a key."
+      },
+      {
+       "id": "d.13",
+       "es": "Teresa dibuja una ventana y una pizarra.",
+       "lv": "Teresa is drawing a window and a blackboard."
+      },
+      {
+       "id": "d.14",
+       "es": "Ana dibuja un jardín.",
+       "lv": "Ana is drawing a garden."
+      },
+      {
+       "id": "d.15",
+       "es": "Aquí hay cuatro cucharas.",
+       "lv": "Here are four spoons."
+      },
+      {
+       "id": "d.16",
+       "es": "Allí hay cinco agujas.",
+       "lv": "There are five needles there."
+      },
+      {
+       "id": "d.17",
+       "es": "Teresa viene y cuenta las cucharas: es una cuchara; son dos, tres, cuatro cucharas.",
+       "lv": "Teresa comes and counts the spoons: it is one spoon; they are two, three, four spoons."
+      },
+      {
+       "id": "d.18",
+       "es": "Ana cuenta las agujas: es una aguja; son dos, tres, cuatro, cinco agujas.",
+       "lv": "Ana counts the needles: it is one needle; they are two, three, four, five needles."
+      },
+      {
+       "id": "d.19",
+       "es": "¿Cuántas agujas hay aquí? Aquí hay una aguja. Allí hay dos, tres, cuatro agujas.",
+       "lv": "How many needles are there here? Here is one needle. Over there are two, three, four needles."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquí hay cinco llaves. Allí hay seis cucharas.",
+       "lv": "Here are five keys. There are six spoons there."
+      },
+      {
+       "id": "d.21",
+       "es": "¿Qué es esto? Es un martillo. Son cinco martillos.",
+       "lv": "What is this? It is a hammer. They are five hammers."
+      },
+      {
+       "id": "d.22",
+       "es": "Es una tapa. Son seis tapas.",
+       "lv": "It is a lid. They are six lids."
+      },
+      {
+       "id": "d.23",
+       "es": "Es un cubo. Son siete cubos.",
+       "lv": "It is a bucket. They are seven buckets."
+      },
+      {
+       "id": "d.24",
+       "es": "Es un plato. Son ocho platos.",
+       "lv": "It is a plate. They are eight plates."
+      },
+      {
+       "id": "d.25",
+       "es": "Es un coche. Son nueve coches.",
+       "lv": "It is a car. They are nine cars."
+      },
+      {
+       "id": "d.26",
+       "es": "Es un trineo. Son diez trineos.",
+       "lv": "It is a sledge. They are ten sledges."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Cómo son las cosas?",
+       "lv": "What are the things like?"
+      },
+      {
+       "id": "d.28",
+       "es": "El martillo es pequeño. Los martillos son pequeños.",
+       "lv": "The hammer is small. The hammers are small."
+      },
+      {
+       "id": "d.29",
+       "es": "La tapa es grande. Las tapas son grandes.",
+       "lv": "The lid is big. The lids are big."
+      },
+      {
+       "id": "d.30",
+       "es": "El cubo está lleno. Los cubos están llenos.",
+       "lv": "The bucket is full. The buckets are full."
+      },
+      {
+       "id": "d.31",
+       "es": "El plato está vacío. Los platos están vacíos.",
+       "lv": "The plate is empty. The plates are empty."
+      },
+      {
+       "id": "d.32",
+       "es": "El coche es pesado. Los coches son pesados.",
+       "lv": "The car is heavy. The cars are heavy."
+      },
+      {
+       "id": "d.33",
+       "es": "El trineo es ligero. Los trineos son ligeros.",
+       "lv": "The sledge is light. The sledges are light (more than one)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "hay",
+       "lv": "there is, there are",
+       "ipa": "eye"
+      },
+      {
+       "id": "v.3",
+       "es": "algunos, algunas",
+       "lv": "some, a few",
+       "ipa": "ahl-GOO-nohss, ahl-GOO-nahss"
+      },
+      {
+       "id": "v.4",
+       "es": "dejar",
+       "lv": "to put down",
+       "ipa": "deh-HAHR"
+      },
+      {
+       "id": "v.5",
+       "es": "otra vez",
+       "lv": "again",
+       "ipa": "OH-trah beth"
+      },
+      {
+       "id": "v.6",
+       "es": "abrir",
+       "lv": "to open",
+       "ipa": "ah-BREER"
+      },
+      {
+       "id": "v.7",
+       "es": "la navaja",
+       "lv": "the penknife",
+       "ipa": "lah nah-BAH-hah"
+      },
+      {
+       "id": "v.8",
+       "es": "sacar punta",
+       "lv": "to sharpen",
+       "ipa": "sah-KAHR POON-tah"
+      },
+      {
+       "id": "v.9",
+       "es": "le saca punta",
+       "lv": "he sharpens",
+       "ipa": "leh SAH-kah POON-tah"
+      },
+      {
+       "id": "v.10",
+       "es": "sentarse",
+       "lv": "to sit down",
+       "ipa": "sen-TAHR-seh"
+      },
+      {
+       "id": "v.11",
+       "es": "se sienta",
+       "lv": "sits down",
+       "ipa": "seh SYEN-tah"
+      },
+      {
+       "id": "v.12",
+       "es": "la llave",
+       "lv": "the key",
+       "ipa": "lah YAH-beh"
+      },
+      {
+       "id": "v.13",
+       "es": "la ventana",
+       "lv": "the window",
+       "ipa": "lah ben-TAH-nah"
+      },
+      {
+       "id": "v.14",
+       "es": "la pizarra",
+       "lv": "the blackboard",
+       "ipa": "lah pee-THAH-rrah"
+      },
+      {
+       "id": "v.15",
+       "es": "el jardín",
+       "lv": "the garden",
+       "ipa": "el hahr-DEEN"
+      },
+      {
+       "id": "v.16",
+       "es": "la cuchara",
+       "lv": "the spoon",
+       "ipa": "lah koo-CHAH-rah"
+      },
+      {
+       "id": "v.17",
+       "es": "contar",
+       "lv": "to count",
+       "ipa": "kon-TAHR"
+      },
+      {
+       "id": "v.18",
+       "es": "la aguja",
+       "lv": "the needle",
+       "ipa": "lah ah-GOO-hah"
+      },
+      {
+       "id": "v.19",
+       "es": "¿qué es esto?",
+       "lv": "what is this?",
+       "ipa": "keh ess ESS-toh"
+      },
+      {
+       "id": "v.20",
+       "es": "el martillo",
+       "lv": "the hammer",
+       "ipa": "el mahr-TEE-yoh"
+      },
+      {
+       "id": "v.21",
+       "es": "los martillos",
+       "lv": "the hammers",
+       "ipa": "lohss mahr-TEE-yohss"
+      },
+      {
+       "id": "v.22",
+       "es": "la tapa",
+       "lv": "the lid",
+       "ipa": "lah TAH-pah"
+      },
+      {
+       "id": "v.23",
+       "es": "el plato",
+       "lv": "the plate",
+       "ipa": "el PLAH-toh"
+      },
+      {
+       "id": "v.24",
+       "es": "el coche",
+       "lv": "the car",
+       "ipa": "el KOH-cheh"
+      },
+      {
+       "id": "v.25",
+       "es": "el trineo",
+       "lv": "the sledge",
+       "ipa": "el tree-NEH-oh"
+      },
+      {
+       "id": "v.26",
+       "es": "la cosa",
+       "lv": "the thing",
+       "ipa": "lah KOH-sah"
+      },
+      {
+       "id": "v.27",
+       "es": "las cosas",
+       "lv": "the things",
+       "ipa": "lahss KOH-sahss"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cómo son las cosas?",
+       "lv": "what are the things like?",
+       "ipa": "KOH-moh son lahss KOH-sahss"
+      },
+      {
+       "id": "v.29",
+       "es": "lleno",
+       "lv": "full",
+       "ipa": "YEH-noh"
+      },
+      {
+       "id": "v.30",
+       "es": "vacío",
+       "lv": "empty",
+       "ipa": "bah-THEE-oh"
+      },
+      {
+       "id": "v.31",
+       "es": "pesado",
+       "lv": "heavy, hard",
+       "ipa": "peh-SAH-doh"
+      },
+      {
+       "id": "v.32",
+       "es": "ligero",
+       "lv": "light",
+       "ipa": "lee-HEH-roh"
+      },
+      {
+       "id": "v.33",
+       "es": "el cubo",
+       "lv": "the bucket",
+       "ipa": "el KOO-boh"
+      },
+      {
+       "id": "v.34",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "how many?",
+       "ipa": "KWAHN-tohss, KWAHN-tahss"
+      },
+      {
+       "id": "v.35",
+       "es": "¿cuántas agujas?",
+       "lv": "how many needles?",
+       "ipa": "KWAHN-tahss ah-GOO-hahss"
+      },
+      {
+       "id": "v.36",
+       "es": "aquí, allí",
+       "lv": "here, there",
+       "ipa": "ah-KEE, ah-YEE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "The diphthongs ie, ue and ua are pronounced in one syllable: *siete* (SYEH-teh), *nueve* (NWEH-beh), *cuatro* (KWAH-troh)."
+      },
+      {
+       "id": "i.2",
+       "lv": "The diphthong ei is pronounced like ay in the English word “say”: *seis* (sayss)."
+      },
+      {
+       "id": "i.3",
+       "lv": "In Spain the letter c before e and i and the letter z are pronounced like th: *cinco* (THEEN-koh), *diez* (dyeth), *lápiz* (LAH-peeth)."
+      },
+      {
+       "id": "i.4",
+       "lv": "The letter j is pronounced like a strong English h: *jardín* (hahr-DEEN), *aguja* (ah-GOO-hah)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "Numbers 1–10",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "uno",
+       "lv": "",
+       "ipa": "OO-noh"
+      },
+      {
+       "id": "g1.2",
+       "es": "dos",
+       "lv": "",
+       "ipa": "dohss"
+      },
+      {
+       "id": "g1.3",
+       "es": "tres",
+       "lv": "",
+       "ipa": "tress"
+      },
+      {
+       "id": "g1.4",
+       "es": "cuatro",
+       "lv": "",
+       "ipa": "KWAH-troh"
+      },
+      {
+       "id": "g1.5",
+       "es": "cinco",
+       "lv": "",
+       "ipa": "THEEN-koh"
+      },
+      {
+       "id": "g1.6",
+       "es": "seis",
+       "lv": "",
+       "ipa": "sayss"
+      },
+      {
+       "id": "g1.7",
+       "es": "siete",
+       "lv": "",
+       "ipa": "SYEH-teh"
+      },
+      {
+       "id": "g1.8",
+       "es": "ocho",
+       "lv": "",
+       "ipa": "OH-choh"
+      },
+      {
+       "id": "g1.9",
+       "es": "nueve",
+       "lv": "",
+       "ipa": "NWEH-beh"
+      },
+      {
+       "id": "g1.10",
+       "es": "diez",
+       "lv": "",
+       "ipa": "dyeth"
+      }
+     ],
+     "id": "g-num"
+    },
+    {
+     "title": "One: *un*, *una*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "With a noun, the number one is *un* in the masculine and *una* in the feminine. When counting you say *uno*."
+      },
+      {
+       "id": "g2.2",
+       "es": "un alumno",
+       "lv": "one pupil (boy)"
+      },
+      {
+       "id": "g2.3",
+       "es": "una alumna",
+       "lv": "one pupil (girl)"
+      },
+      {
+       "id": "g2.4",
+       "es": "un niño",
+       "lv": "one child"
+      }
+     ]
+    },
+    {
+     "title": "*es* and *son*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "The verb has a singular and a plural form: *es — son*, *está — están*."
+      },
+      {
+       "id": "g3.2",
+       "es": "El alumno es pequeño. Los alumnos son pequeños.",
+       "lv": "The pupil is small. The pupils are small."
+      }
+     ]
+    },
+    {
+     "title": "What is this?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "English says it is and they are. In Spanish you ask *¿Qué es esto?* and answer with *es* or *son*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Es un martillo.",
+       "lv": "It is a hammer."
+      },
+      {
+       "id": "g4.3",
+       "es": "Es una aguja.",
+       "lv": "It is a needle."
+      },
+      {
+       "id": "g4.4",
+       "es": "Son martillos.",
+       "lv": "They are hammers."
+      },
+      {
+       "id": "g4.5",
+       "es": "Son agujas.",
+       "lv": "They are needles."
+      }
+     ]
+    },
+    {
+     "title": "The sledge",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Like the English word sledge, *el trineo* is used in the singular and in the plural: *un trineo, diez trineos*."
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Words that end in a vowel add -s. Words that end in a consonant add -es. z changes to c, and the accent mark sometimes disappears."
+      },
+      {
+       "id": "g6.2",
+       "es": "el plato → los platos",
+       "lv": "plate → plates"
+      },
+      {
+       "id": "g6.3",
+       "es": "la llave → las llaves",
+       "lv": "key → keys"
+      },
+      {
+       "id": "g6.4",
+       "es": "el lápiz → los lápices",
+       "lv": "pencil → pencils"
+      },
+      {
+       "id": "g6.5",
+       "es": "el jardín → los jardines",
+       "lv": "garden → gardens"
+      },
+      {
+       "id": "g6.6",
+       "lv": "In the plural the indefinite article is often left out: *Es un coche. — Son coches.*"
+      }
+     ]
+    },
+    {
+     "title": "How many?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*¿cuántos?* is used before masculine words, *¿cuántas?* before feminine words."
+      },
+      {
+       "id": "g7.2",
+       "es": "¿Cuántos platos?",
+       "lv": "How many plates?"
+      },
+      {
+       "id": "g7.3",
+       "es": "¿Cuántas agujas?",
+       "lv": "How many needles?"
+      }
+     ]
+    },
+    {
+     "title": "*sentarse* — to sit down",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*se* means “oneself”. In the stressed syllable e changes to ie."
+      },
+      {
+       "id": "g8.1",
+       "es": "yo me siento",
+       "lv": "I sit down"
+      },
+      {
+       "id": "g8.2",
+       "es": "tú te sientas",
+       "lv": "you sit down"
+      },
+      {
+       "id": "g8.3",
+       "es": "él / ella se sienta",
+       "lv": "he / she sits down"
+      },
+      {
+       "id": "g8.4",
+       "es": "nosotros nos sentamos",
+       "lv": "we sit down"
+      },
+      {
+       "id": "g8.5",
+       "es": "vosotros os sentáis",
+       "lv": "you (plural) sit down"
+      },
+      {
+       "id": "g8.6",
+       "es": "ellos / ellas se sientan",
+       "lv": "they sit down"
+      }
+     ],
+     "id": "g-sent"
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pablo takes a pencil and draws.",
+       "es": "Pablo coge un lápiz y dibuja."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "What is he drawing?",
+       "es": "¿Qué dibuja?",
+       "also": [
+        "¿Qué dibuja él?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "He is drawing a bucket.",
+       "es": "Dibuja un cubo.",
+       "also": [
+        "Él dibuja un cubo."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Who is drawing a car?",
+       "es": "¿Quién dibuja un coche?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "The girl is drawing a sledge.",
+       "es": "La niña dibuja un trineo."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "How many needles are there here?",
+       "es": "¿Cuántas agujas hay aquí?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "There are six needles here.",
+       "es": "Aquí hay seis agujas."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "How many plates?",
+       "es": "¿Cuántos platos?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "I take three needles.",
+       "es": "Cojo tres agujas."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "I put down two needles.",
+       "es": "Dejo dos agujas."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Who is counting the knives and the plates?",
+       "es": "¿Quién cuenta los cuchillos y los platos?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "It is a lid.",
+       "es": "Es una tapa.",
+       "also": [
+        "Esto es una tapa."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "They are lids.",
+       "es": "Son tapas.",
+       "also": [
+        "Estas son tapas."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "It is a pencil.",
+       "es": "Es un lápiz.",
+       "also": [
+        "Esto es un lápiz."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "They are pencils.",
+       "es": "Son lápices.",
+       "also": [
+        "Estos son lápices."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "What is the teacher doing?",
+       "es": "¿Qué hace el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "The teacher takes a knife and sharpens the pencil.",
+       "es": "El profesor coge un cuchillo y le saca punta al lápiz."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "What is this?",
+       "es": "¿Qué es esto?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "It is a pen.",
+       "es": "Es un bolígrafo.",
+       "also": [
+        "Esto es un bolígrafo."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "What is the pen like?",
+       "es": "¿Cómo es el bolígrafo?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "The pen is black.",
+       "es": "El bolígrafo es negro."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

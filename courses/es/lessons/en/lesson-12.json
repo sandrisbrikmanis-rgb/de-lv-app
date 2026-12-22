@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "Lesson 12",
+ "subtitle": "Degrees of comparison, que / como, age, adjectives and colours",
+ "intro": "Lesson twelve: degrees of comparison, que and como, age, adjectives and colours.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / sentences",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "What is your name? My name is Luis Hoyos."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "How many brothers do you have, Luis? I have one brother."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "What is his name? His name is Mario."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "Is Mario tall? No, he is shorter than me."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "How old are you? I am twelve years old."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "How old is Mario? Mario is ten years old."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "How many sisters do you have? I have two sisters."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "What are their names? Their names are Isabel and Inés."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Inés is older than me; she is thirteen years old."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "She is the same age as my cousin."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "Who is the oldest? The grandmother is the oldest."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Who is older, the woman teacher or the man teacher?"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "The woman teacher is the same age as the man teacher."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "Who is the youngest? Isabel is the youngest."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "The brother is lazy, but the sister is hard-working."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "The pupil is short, but the teacher is tall."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "The pupil is young, but the teacher is old."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "The son is healthy, but the daughter is ill."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "The pen is blue, the pencil is brown."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "The ruler is yellow, the rubber is grey."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "The tree is green, the flower is red."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "The ink is black, the chalk is white."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "to be called",
+       "ipa": "yah-MAHR-seh"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "what is your name?",
+       "ipa": "KOH-moh teh YAH-mahss"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "my name is",
+       "ipa": "meh YAH-moh"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "the pit, the hole",
+       "ipa": "el OH-yoh"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "how many?",
+       "ipa": "KWAHN-tohss, KWAHN-tahss"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "tall (in height)",
+       "ipa": "AHL-toh"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "short (in height)",
+       "ipa": "BAH-hoh"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "smaller than me",
+       "ipa": "mahss BAH-hoh keh yoh"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "older",
+       "ipa": "mah-YOHR"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "young",
+       "ipa": "HOH-ben"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "younger",
+       "ipa": "meh-NOHR"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "the same age as",
+       "ipa": "lah MEESS-mah eh-DAHD keh"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "my",
+       "ipa": "mee"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "the cousin",
+       "ipa": "el PREE-moh"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "the oldest",
+       "ipa": "el mah-YOHR, lah mah-YOHR"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "the youngest",
+       "ipa": "el meh-NOHR, lah meh-NOHR"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "lazy",
+       "ipa": "peh-reh-THOH-soh"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "hard-working, diligent",
+       "ipa": "ah-plee-KAH-doh"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "blue",
+       "ipa": "ah-THOOL"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "brown",
+       "ipa": "mah-RRON"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "yellow",
+       "ipa": "ah-mah-REE-yoh"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "the ruler",
+       "ipa": "lah RREH-glah"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "grey",
+       "ipa": "greess"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "the tree",
+       "ipa": "el AHR-bol"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "green",
+       "ipa": "BEHR-deh"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "the flower",
+       "ipa": "lah flohr"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "red",
+       "ipa": "rroh-hoh"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "the ink",
+       "ipa": "lah TEEN-tah"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "the chalk",
+       "ipa": "lah TEE-thah"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "white",
+       "ipa": "BLAHN-koh"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "black",
+       "ipa": "NEH-groh"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "the son, the daughter",
+       "ipa": "el EE-hoh, lah EE-hah"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "The letters ll are pronounced almost like English y in “yes”: *llamarse* (yah-MAHR-seh), *amarillo* (ah-mah-REE-yoh)."
+      },
+      {
+       "id": "i.2",
+       "lv": "The letter r at the beginning of a word and rr are rolled with several taps of the tongue: *rojo* (rroh-hoh), *marrón* (mah-RRON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "The letter y before a vowel sounds like English y in “yes”: *mayor* (mah-YOHR), *hoyo* (OH-yoh)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "The comparative",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "The comparative is formed with *más* (more) or *menos* (less) before the adjective. You compare with *que* (than)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "tall — taller"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "short — shorter"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Mario is shorter than me."
+      }
+     ]
+    },
+    {
+     "title": "Equality: *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Equality is expressed with *tan ... como* (as ... as). For age you say *la misma edad que* or *tantos años como*."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Inés is as tall as my cousin."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Inés is the same age as my cousin."
+      }
+     ]
+    },
+    {
+     "title": "The superlative",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "The superlative is formed with the definite article and *más*: *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "Isabel is the youngest."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "The grandmother is the oldest."
+      }
+     ]
+    },
+    {
+     "title": "Age: *mayor* and *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "For people’s age you usually say *mayor* (older) and *menor* (younger), not *más viejo*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Inés is older than me."
+      }
+     ]
+    },
+    {
+     "title": "Irregular degrees of comparison",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "good — better — the best"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "bad — worse — the worst"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "big (old) — bigger (older) — the biggest (the oldest)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "small (young) — smaller (younger) — the smallest (the youngest)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "a lot — more — the most"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "little — less — the least"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Colours",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Colours are adjectives and agree with the noun: *la flor es roja, el árbol es verde*. Words that end in -e or a consonant (verde, azul, gris, marrón) do not change with the gender."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Who is older, you or I?",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "You are older than me.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Who is the oldest?",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pablo is the oldest.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "What is your name?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "My name is Javier.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "What is his name?",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "His name is Juan.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "What is your name? (polite)",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "How old are you? (polite)",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "I am 20 years old.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Is Mario tall?",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "No, Mario is not tall, Rodolfo is taller.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Who is the tallest?",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Pedro is the tallest.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "How old is the mother?",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "The mother is just as old as the father.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "How many sisters do you have?",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "I have three sisters.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "What are their names?",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Their names are Isabel, Marta and Alma.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "How many brothers do you have? (polite)",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "I have one brother.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "What colour is the ink?",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "It is black.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "What colour is the chalk?",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "It is white.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "What colour are the flowers?",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "They are blue, red, yellow and white.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Is the brother healthy?",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Yes, the brother is healthy, but the sister is ill.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Are you happy? (to several people)",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Yes, we are happy, because we are healthy.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

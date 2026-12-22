@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Lesson 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Lesson twenty-one: ¿de dónde? (where from?), ¿adónde? and ¿dónde?, the prepositions de, desde and con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Reading",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "The woodcutters are working in the barn."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "They saw and chop firewood."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "They have saws and axes."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Two men are sawing with one saw; one man is chopping the firewood with an axe."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "The father is in the field."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "He is coming from the field."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "He has an axe in his hand."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "He wants to go to the barn."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "He wants to help the woodcutters."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "A man is coming down from the mountain."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "He crosses the bridge and arrives in the yard."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "He wants to talk to the father."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "The mother comes out of the house."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "She goes to the yard and calls the father."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "The father comes out of the barn."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "He greets the man and goes into the room with him."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "The farmer comes out of the kitchen."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "She has to fetch milk."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "She hurries to the cellar."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "She takes the milk."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "She comes up from the cellar with a bucket."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "She goes back to the kitchen."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "She works hard in the kitchen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "the woodcutter",
+       "ipa": "el leh-nyah-DOHR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "to saw",
+       "ipa": "seh-RRAHR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "to chop firewood",
+       "ipa": "pahr-TEER LEH-nyah"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "the axe",
+       "ipa": "el AH-chah"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "noh",
+       "ipa": "deh"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "from (from a place)",
+       "ipa": "DESS-deh"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "with",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "to help",
+       "ipa": "ah-yoo-DAHR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "to go out of, to come out of",
+       "ipa": "sah-LEER deh"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "I go out",
+       "ipa": "yoh SAHL-goh"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "you go out",
+       "ipa": "too SAH-less"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "he goes out",
+       "ipa": "el SAH-leh"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "to come down from",
+       "ipa": "bah-HAHR deh"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "to call",
+       "ipa": "yah-MAHR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "to go and fetch",
+       "ipa": "eer ah booss-KAHR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "to run, to hurry",
+       "ipa": "koh-RREHR"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "to return, to go back",
+       "ipa": "bol-BEHR"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "to find",
+       "ipa": "en-kon-TRAHR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "to see",
+       "ipa": "behr"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "you see",
+       "ipa": "too bess"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "he sees",
+       "ipa": "el beh"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "diligently, hard",
+       "ipa": "kon ah-plee-kah-THYON"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "the barn",
+       "ipa": "el grah-NEH-roh"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "the field",
+       "ipa": "el KAHM-poh"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "the mountain",
+       "ipa": "lah mon-TAH-nyah"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "the bridge",
+       "ipa": "el PWEN-teh"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "the yard, the courtyard",
+       "ipa": "el PAH-tyoh"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "the cellar",
+       "ipa": "el SOH-tah-noh"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "the kitchen",
+       "ipa": "lah koh-THEE-nah"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "the milk",
+       "ipa": "lah LEH-cheh"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "the bucket",
+       "ipa": "el KOO-boh"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "the saw",
+       "ipa": "lah SYEH-rrah"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "to arrive",
+       "ipa": "yeh-GAHR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "from, out of"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "from (from a place, since)"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "with"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "with the man"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "from the field"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "out of the kitchen"
+      },
+      {
+       "id": "g1.7",
+       "lv": "The noun after the preposition does not change. *de* + *el* = *del* (lessons 19 and 20)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Where from? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "German has two words for “from” (aus and von); in Spanish one is enough — *de*. The verb shows how the movement happens: *salir de* — to go out of, *sacar de* — to take out of, *bajar de* — to come down from, *quitar de* — to take off."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "The farmer is in the kitchen."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Where is she coming from?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "She is coming out of the kitchen."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "The book is in the cupboard."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "I take the book out of the cupboard."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "The boy is on the roof."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "He is coming down from the roof."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "I take the book off the cupboard."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Where is he coming from? — From the field."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Where is he going? — To the barn."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Where is he working? — In the barn."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "From someone’s place — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "If you are coming from a person (from his or her home), Spanish says *de casa de*: *Venimos de casa del amigo.* — We are coming from our friend’s."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Material",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "The material something is made of is named with *de* (lesson 20)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "The doors are made of wood."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "The windows are made of glass."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "The pillows are made of feathers."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Clothes are made from wool."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* and *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* means “to return, to go back”. *volver a* + the basic form of the verb means “to do something again” (lesson 17)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "She goes back to the kitchen."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "She is working again."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — to go out",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "The “I” form of *salir* is *salgo*; the other forms are regular (like *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "I go out"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "you go out"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "he / she goes out"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "we go out"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "you (plural) go out"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "they go out"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* is a feminine word, but as with *el agua* you say *el hacha*, *un hacha* in the singular. In the plural — *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "The letter h is not pronounced, but ch sounds like ch in “church”: *hacha* (AH-chah)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ sounds like ny in “canyon”: *leñador* (leh-nyah-DOHR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "The letters ll are pronounced like y in “yes”: *llegar* (yeh-GAHR), *llamar* (yah-MAHR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "The letters rr are rolled with several taps of the tongue: *serrar* (seh-RRAHR), *correr* (koh-RREHR)."
+      },
+      {
+       "id": "i.5",
+       "lv": "The letter j is pronounced like h: *bajar* (bah-HAHR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercise",
+   "intro": "Answer according to the reading text.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "question → answer"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "question → answer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "All the exercise books are in the school bag.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "I take the exercise books out of the school bag.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "I take the watch out of my pocket.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "A bucket of milk is standing in the cellar.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "I carry the bucket out of the cellar.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "I take the cap off my head.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "The picture is hanging on the wall.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "The father takes the picture off the wall.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "The sheet music is lying on the piano.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "I take the sheet music off the piano.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "We are coming from the friend’s.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "We are coming from the (female) friend’s.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "We are coming from the teacher’s.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Everyone is coming from the friend’s, from the (female) friend’s, from the teacher’s.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

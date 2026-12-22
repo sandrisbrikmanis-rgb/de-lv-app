@@ -1,0 +1,752 @@
+{
+ "id": "lesson17",
+ "title": "Lesson 17",
+ "subtitle": "con, ¿con qué? / ¿con quién?, volver a",
+ "intro": "Lesson seventeen: con (with), ¿con qué? / ¿con quién?, conmigo / contigo and volver a (again).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Reading",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El niño tiene una pala.",
+       "lv": "The boy has a spade."
+      },
+      {
+       "id": "d.2",
+       "es": "Quiere cavar un hoyo.",
+       "lv": "He wants to dig a hole."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Con qué cava el hoyo?",
+       "lv": "What is he digging the hole with?"
+      },
+      {
+       "id": "d.4",
+       "es": "Cava el hoyo con la pala.",
+       "lv": "He is digging the hole with the spade."
+      },
+      {
+       "id": "d.5",
+       "es": "La niña tiene una pelota.",
+       "lv": "The girl has a ball."
+      },
+      {
+       "id": "d.6",
+       "es": "La niña juega con la pelota.",
+       "lv": "The girl is playing with the ball."
+      },
+      {
+       "id": "d.7",
+       "es": "Lanza la pelota.",
+       "lv": "She throws the ball."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Con qué vuelve a atrapar la pelota la niña?",
+       "lv": "What does the girl catch the ball again with?"
+      },
+      {
+       "id": "d.9",
+       "es": "La niña vuelve a atrapar la pelota con las manos.",
+       "lv": "The girl catches the ball again with her hands."
+      },
+      {
+       "id": "d.10",
+       "es": "El conserje tiene una escoba.",
+       "lv": "The school caretaker has a broom."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Con qué barre el suelo?",
+       "lv": "What does he sweep the floor with?"
+      },
+      {
+       "id": "d.12",
+       "es": "Barre el suelo con la escoba.",
+       "lv": "He sweeps the floor with the broom."
+      },
+      {
+       "id": "d.13",
+       "es": "La conserje tiene un trapo.",
+       "lv": "The school caretaker has a cloth."
+      },
+      {
+       "id": "d.14",
+       "es": "Quita el polvo con el trapo.",
+       "lv": "She wipes off the dust with the cloth."
+      },
+      {
+       "id": "d.15",
+       "es": "¿Quién ayuda a la conserje?",
+       "lv": "Who is helping the caretaker?"
+      },
+      {
+       "id": "d.16",
+       "es": "La hermana ayuda a la conserje.",
+       "lv": "The sister is helping the caretaker."
+      },
+      {
+       "id": "d.17",
+       "es": "La conserje le da las gracias a la hermana.",
+       "lv": "The caretaker thanks the sister."
+      },
+      {
+       "id": "d.18",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Who is the brother talking to?"
+      },
+      {
+       "id": "d.19",
+       "es": "Habla con el amigo, con la amiga, con la niña.",
+       "lv": "He is talking to his friend, to his girlfriend, to the girl."
+      },
+      {
+       "id": "d.20",
+       "es": "Habla con los amigos, con las amigas, con las niñas.",
+       "lv": "He is talking to his friends, to his female friends, to the girls."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "la pala",
+       "lv": "the spade",
+       "ipa": "lah PAH-lah"
+      },
+      {
+       "id": "v.2",
+       "es": "el hoyo",
+       "lv": "the pit, the hole",
+       "ipa": "el OH-yoh"
+      },
+      {
+       "id": "v.3",
+       "es": "cavar",
+       "lv": "to dig",
+       "ipa": "kah-BAHR"
+      },
+      {
+       "id": "v.4",
+       "es": "¿con qué?",
+       "lv": "with what? (about things)",
+       "ipa": "kon KEH"
+      },
+      {
+       "id": "v.5",
+       "es": "la pelota",
+       "lv": "the ball",
+       "ipa": "lah peh-LOH-tah"
+      },
+      {
+       "id": "v.6",
+       "es": "lanzar",
+       "lv": "to throw",
+       "ipa": "lahn-THAHR"
+      },
+      {
+       "id": "v.7",
+       "es": "atrapar",
+       "lv": "to catch",
+       "ipa": "ah-trah-PAHR"
+      },
+      {
+       "id": "v.8",
+       "es": "volver a atrapar",
+       "lv": "to catch again",
+       "ipa": "bol-BEHR ah ah-trah-PAHR"
+      },
+      {
+       "id": "v.9",
+       "es": "otra vez",
+       "lv": "again",
+       "ipa": "OH-trah beth"
+      },
+      {
+       "id": "v.10",
+       "es": "el conserje",
+       "lv": "the school caretaker (man)",
+       "ipa": "el kon-SEHR-heh"
+      },
+      {
+       "id": "v.11",
+       "es": "la conserje",
+       "lv": "the school caretaker (woman)",
+       "ipa": "lah kon-SEHR-heh"
+      },
+      {
+       "id": "v.12",
+       "es": "la escoba",
+       "lv": "the broom",
+       "ipa": "lah ess-KOH-bah"
+      },
+      {
+       "id": "v.13",
+       "es": "barrer",
+       "lv": "to sweep (with a broom)",
+       "ipa": "bah-RREHR"
+      },
+      {
+       "id": "v.14",
+       "es": "el suelo",
+       "lv": "the floor",
+       "ipa": "el SWEH-loh"
+      },
+      {
+       "id": "v.15",
+       "es": "el trapo",
+       "lv": "the cloth, the rag",
+       "ipa": "el TRAH-poh"
+      },
+      {
+       "id": "v.16",
+       "es": "limpiar",
+       "lv": "to clean, to wipe",
+       "ipa": "leem-PYAHR"
+      },
+      {
+       "id": "v.17",
+       "es": "quitar el polvo",
+       "lv": "to wipe off the dust",
+       "ipa": "kee-TAHR el POL-boh"
+      },
+      {
+       "id": "v.18",
+       "es": "ayudar",
+       "lv": "to help",
+       "ipa": "ah-yoo-DAHR"
+      },
+      {
+       "id": "v.19",
+       "es": "dar las gracias",
+       "lv": "to thank",
+       "ipa": "dahr lahss GRAH-thyahss"
+      },
+      {
+       "id": "v.20",
+       "es": "el amigo",
+       "lv": "the friend",
+       "ipa": "el ah-MEE-goh"
+      },
+      {
+       "id": "v.21",
+       "es": "la amiga",
+       "lv": "the (female) friend",
+       "ipa": "lah ah-MEE-gah"
+      },
+      {
+       "id": "v.22",
+       "es": "las amigas",
+       "lv": "the (female) friends",
+       "ipa": "lahss ah-MEE-gahss"
+      },
+      {
+       "id": "v.23",
+       "es": "con",
+       "lv": "with",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.24",
+       "es": "¿con quién?",
+       "lv": "with whom? (about people)",
+       "ipa": "kon KYEN"
+      },
+      {
+       "id": "v.25",
+       "es": "el polvo",
+       "lv": "the dust",
+       "ipa": "el POL-boh"
+      },
+      {
+       "id": "v.26",
+       "es": "el hermano",
+       "lv": "the brother",
+       "ipa": "el ehr-MAH-noh"
+      },
+      {
+       "id": "v.27",
+       "es": "la hermana",
+       "lv": "the sister",
+       "ipa": "lah ehr-MAH-nah"
+      },
+      {
+       "id": "v.28",
+       "es": "conmigo, contigo",
+       "lv": "with me, with you",
+       "ipa": "kon-MEE-goh, kon-TEE-goh"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "*con* — with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "The preposition *con* means “with”. The noun after it does not change: *con el amigo* — with the friend, *con los amigos* — with the friends."
+      }
+     ],
+     "id": "g-con"
+    },
+    {
+     "title": "*¿con quién?* / *¿con qué?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Spanish has two ways of asking “with whom or what?”: *¿con quién?* — about people, *¿con qué?* — about things."
+      },
+      {
+       "id": "g2.2",
+       "es": "¿Con quién habla el hermano?",
+       "lv": "Who is the brother talking to?"
+      },
+      {
+       "id": "g2.3",
+       "es": "¿Con qué cava el niño el hoyo?",
+       "lv": "What is the boy digging the hole with?"
+      }
+     ],
+     "id": "g-conq"
+    },
+    {
+     "title": "*con* + noun",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "con la pala",
+       "lv": "with the spade"
+      },
+      {
+       "id": "g3.2",
+       "es": "con la pelota",
+       "lv": "with the ball"
+      },
+      {
+       "id": "g3.3",
+       "es": "con la escoba",
+       "lv": "with the broom"
+      },
+      {
+       "id": "g3.4",
+       "es": "con el trapo",
+       "lv": "with the cloth"
+      },
+      {
+       "id": "g3.5",
+       "es": "con la amiga",
+       "lv": "with the (female) friend"
+      },
+      {
+       "id": "g3.6",
+       "es": "con la hermana",
+       "lv": "with the sister"
+      },
+      {
+       "id": "g3.7",
+       "es": "con las manos",
+       "lv": "with the hands"
+      },
+      {
+       "id": "g3.8",
+       "es": "con los amigos",
+       "lv": "with the friends"
+      },
+      {
+       "id": "g3.9",
+       "es": "con las amigas",
+       "lv": "with the (female) friends"
+      },
+      {
+       "id": "g3.10",
+       "es": "con las niñas",
+       "lv": "with the girls"
+      }
+     ],
+     "id": "g-conl"
+    },
+    {
+     "title": "*conmigo*, *contigo*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "*con* + *yo* is *conmigo* (with me), *con* + *tú* is *contigo* (with you). The other forms are regular: *con él*, *con ella*, *con nosotros*, *con ellos*."
+      },
+      {
+       "id": "g4.2",
+       "es": "¿Juegas conmigo?",
+       "lv": "Are you playing with me?"
+      },
+      {
+       "id": "g4.3",
+       "es": "Sí, juego contigo.",
+       "lv": "Yes, I am playing with you."
+      }
+     ],
+     "id": "g-conmigo"
+    },
+    {
+     "title": "*volver a* — again",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*volver a* + the basic form of the verb means “to do something again”. In the stressed syllable o changes to ue (as in *poder*)."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo vuelvo a atrapar",
+       "lv": "I catch again"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú vuelves a atrapar",
+       "lv": "you catch again"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella vuelve a atrapar",
+       "lv": "he / she catches again"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros volvemos a atrapar",
+       "lv": "we catch again"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros volvéis a atrapar",
+       "lv": "you (plural) catch again"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas vuelven a atrapar",
+       "lv": "they catch again"
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "Regular verbs",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*cavar*, *lanzar*, *atrapar*, *ayudar*, *limpiar* and *quitar* are conjugated like *cantar* (lesson 1); *barrer* — like *comer*."
+      },
+      {
+       "id": "g6.2",
+       "es": "yo lanzo, tú lanzas, él lanza",
+       "lv": "I throw, you throw, he throws"
+      },
+      {
+       "id": "g6.3",
+       "es": "yo barro, tú barres, él barre",
+       "lv": "I sweep, you sweep, he sweeps"
+      }
+     ],
+     "id": "g-parastie"
+    },
+    {
+     "title": "*barrer* / *limpiar*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*barrer* means to sweep with a broom, *limpiar* means to clean or to wipe. They are used differently."
+      },
+      {
+       "id": "g7.2",
+       "es": "barrer",
+       "lv": "to sweep (with a broom)"
+      },
+      {
+       "id": "g7.3",
+       "es": "Barremos con la escoba.",
+       "lv": "We sweep with the broom."
+      },
+      {
+       "id": "g7.4",
+       "es": "limpiar, quitar el polvo",
+       "lv": "to wipe with a cloth, to wipe off the dust"
+      },
+      {
+       "id": "g7.5",
+       "es": "Quitamos el polvo.",
+       "lv": "We wipe off the dust."
+      },
+      {
+       "id": "g7.6",
+       "es": "Limpiamos la pizarra.",
+       "lv": "We wipe the blackboard."
+      }
+     ],
+     "id": "g-barrer"
+    },
+    {
+     "title": "To thank and to help",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "After *ayudar* and *dar las gracias* the person is named with *a*: *ayudar a la conserje* — to help the caretaker, *dar las gracias a la hermana* — to thank the sister."
+      }
+     ],
+     "id": "g-ayudar"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "The letter v is pronounced like b: *cavar* (kah-BAHR), *volver* (bol-BEHR)."
+      },
+      {
+       "id": "i.2",
+       "lv": "The letters rr are rolled with several taps of the tongue: *barrer* (bah-RREHR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "The letter j is pronounced like h: *conserje* (kon-SEHR-heh)."
+      },
+      {
+       "id": "i.4",
+       "lv": "In Spain the letter z is pronounced like th: *lanzar* (lahn-THAHR), *vez* (beth)."
+      },
+      {
+       "id": "i.5",
+       "lv": "The letters qu are pronounced like k: *quitar* (kee-TAHR), *¿con qué?* (kon KEH)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercise",
+   "intro": "Answer in the singular, then in the plural.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿A quién ve el granjero? (el cazador, el molinero, el carpintero) → El granjero ve al cazador, al molinero, al carpintero. → El granjero ve a los cazadores, a los molineros, a los carpinteros.",
+       "lv": "question → singular → plural"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Qué ve el granjero? (la escoba, la pala, el jardín) → El granjero ve la escoba, la pala, el jardín. → El granjero ve las escobas, las palas, los jardines.",
+       "lv": "question → singular → plural"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Con quién habla el granjero? (el primo, la prima, la niña) → El granjero habla con el primo, con la prima, con la niña. → El granjero habla con los primos, con las primas, con las niñas.",
+       "lv": "question → singular → plural"
+      },
+      {
+       "id": "u.4",
+       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "lv": "question → singular → plural"
+      },
+      {
+       "id": "u.5",
+       "es": "¿A quién ayuda el granjero? (este carpintero, aquella mujer, la joven) → El granjero ayuda a este carpintero, a aquella mujer, a la joven. → El granjero ayuda a estos carpinteros, a aquellas mujeres, a las jóvenes.",
+       "lv": "question → singular → plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Which is wider, the door or the window?",
+       "es": "¿Qué es más ancho, la puerta o la ventana?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "The door is wider than the window.",
+       "es": "La puerta es más ancha que la ventana."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "What is the girl wiping?",
+       "es": "¿Qué limpia la niña?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "The girl is wiping the blackboard.",
+       "es": "La niña limpia la pizarra."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "What is the girl wiping the dust off with?",
+       "es": "¿Con qué quita la niña el polvo?",
+       "also": [
+        "¿Con qué quita el polvo la niña?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Who is the girl talking to?",
+       "es": "¿Con quién habla la niña?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "She is talking to the gardener.",
+       "es": "Habla con el jardinero."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Is she talking to the friend?",
+       "es": "¿Habla con el amigo?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "No, she is talking to the friends.",
+       "es": "No, habla con los amigos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Who is the boy helping?",
+       "es": "¿A quién ayuda el niño?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "He is helping the gardener.",
+       "es": "Ayuda al jardinero."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "What is he cutting the paper in two with?",
+       "es": "¿Con qué corta el papel por la mitad?",
+       "also": [
+        "¿Con qué corta el papel?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "He cuts the paper in two with the scissors.",
+       "es": "Corta el papel por la mitad con las tijeras.",
+       "also": [
+        "Corta el papel con las tijeras."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "What is the brother drawing with?",
+       "es": "¿Con qué dibuja el hermano?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "He draws with the pencil and with the chalk.",
+       "es": "Dibuja con el lápiz y con la tiza."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "What are you holding the spade with?",
+       "es": "¿Con qué sostienes la pala?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "I hold the spade with my hand.",
+       "es": "Sostengo la pala con la mano."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "What do we work with?",
+       "es": "¿Con qué trabajamos?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "We work with our hands.",
+       "es": "Trabajamos con las manos."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "What do we see with?",
+       "es": "¿Con qué vemos?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "We see with our eyes.",
+       "es": "Vemos con los ojos."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "What do we hear with?",
+       "es": "¿Con qué oímos?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "We hear with our ears.",
+       "es": "Oímos con los oídos.",
+       "also": [
+        "Oímos con las orejas."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Who is the brother going with?",
+       "es": "¿Con quién va el hermano?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "The brother goes with the father, with the mother, with the teacher, with the uncle, with the aunt, with the (male) cousin, with the (female) cousin.",
+       "es": "El hermano va con el padre, con la madre, con el profesor, con el tío, con la tía, con el primo, con la prima."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Lesson 10",
+ "subtitle": "ser and estar, poder, health, age and occupations",
+ "intro": "Lesson ten: ser and estar, poder, imperative forms, health, age and occupations.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogues / sentences",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "I am healthy."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "You are healthy."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "He is healthy."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "She is healthy."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "The child is healthy."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "We are healthy."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "You (plural) are healthy."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "They are healthy."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "I can work."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "You can work."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "He can work."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "She can work."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "The child can work."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "We can work."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "You (plural) can work."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "They can work."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Óscar, stay healthy!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Óscar and Pedro, stay healthy!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Mrs García, stay healthy!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "I am a boy."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "You are a girl."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "He is a pupil."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "She is a pupil."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "What is the teacher? The teacher is a man."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Who is a man? The teacher is a man."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "What is the teacher? The teacher is a woman."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Who is a woman? The teacher is a woman."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Who is healthy? I am healthy. We are healthy."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Is the grandfather healthy? No, the grandfather is ill. He cannot work."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "The grandmother is healthy. She can work."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis and Pedro, are you healthy? Yes, we are healthy. We can study hard."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "All the children are healthy. They can study hard."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrián, how old are you? I am ten years old."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "How old is Ana? Ana is eight years old."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Words",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "healthy, well",
+       "ipa": "SAH-noh"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "I am healthy",
+       "ipa": "ess-TOY SAH-noh"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "you are",
+       "ipa": "ess-TAHSS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "we are",
+       "ipa": "ess-TAH-mohss"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "you (plural) are",
+       "ipa": "ess-TEYESS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "to be able to, can",
+       "ipa": "poh-DEHR"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "I can",
+       "ipa": "PWEH-doh"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "you can",
+       "ipa": "PWEH-dess"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "he can",
+       "ipa": "PWEH-deh"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "we can",
+       "ipa": "poh-DEH-mohss"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "you (pl.) can",
+       "ipa": "poh-DAYSS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "they can",
+       "ipa": "PWEH-den"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "stay healthy!",
+       "ipa": "keh ess-TESS SAH-noh"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "stay healthy! (to several people)",
+       "ipa": "keh ess-TAYSS SAH-nohss"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "stay healthy! (polite)",
+       "ipa": "keh ess-TEH SAH-noh"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "the boy; the child",
+       "ipa": "el NEE-nyoh"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "the man",
+       "ipa": "el OM-breh"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "the wife, the woman",
+       "ipa": "lah moo-HEHR"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "the grandfather",
+       "ipa": "el ah-BWEH-loh"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "the grandmother",
+       "ipa": "lah ah-BWEH-lah"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "ill",
+       "ipa": "en-FEHR-moh"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "hard-working, diligent",
+       "ipa": "ah-plee-KAH-doh"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "diligently, hard",
+       "ipa": "kon ah-plee-kah-THYON"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "to learn, to study",
+       "ipa": "ess-too-DYAHR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "old",
+       "ipa": "BYEH-hoh"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "the year",
+       "ipa": "el AH-nyoh"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "the years",
+       "ipa": "lohss AH-nyohss"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "how old are you?",
+       "ipa": "KWAHN-tohss AH-nyohss TYEH-ness"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "English o often glides towards “oo”, as in “go”. Spanish o is always short and pure, and the lips do not move: *poder* (poh-DEHR), *todo* (TOH-doh)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Spanish vowels have no length: all vowels are short, even in the stressed syllable: *sano* (SAH-noh), *año* (AH-nyoh)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e is always pronounced in the same way, roughly like e in the English word “bed”: *enfermo* (en-FEHR-moh), *mujer* (moo-HEHR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "The diphthong ue is pronounced in one syllable: *puedo* (PWEH-doh), *abuelo* (ah-BWEH-loh)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "*ser* and *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "For the English “to be” Spanish has two verbs. *ser* — what someone or something is (person, occupation, permanent quality): *Soy un niño. Es alumno.* *estar* — how someone feels or where something is: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — present tense",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "I am"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "you are"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "he / she is"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "we are"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "you (plural) are"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "they are"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — present tense",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "I am"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "you are"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "he / she is"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "we are"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "you (plural) are"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "they are"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — imperative",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "be!, be! (to friends), be! (polite)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "The wish “stay healthy!” is expressed in Spanish with *que*: *¡Que estés sano!* For now, learn this form as a phrase."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — can, to be able to",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* is irregular: in the stressed syllable o changes to ue."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "I can"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "you can"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "he / she can"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "we can"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "you (pl.) can"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "they can"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "In Spanish you express age with *tener* — “to have”: *Tengo diez años.* — I am ten years old. You will learn *tener* fully in lesson 11."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Are you healthy?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Yes, I am healthy.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Is Pablo healthy?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "No, Pablo is not healthy, he is ill.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Can he work?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "No, he can’t work.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Is the grandfather old?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Yes, he is very old.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "The grandfather and the grandmother are very old.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "How old is Adrián?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adrián is nine years old.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Who are you?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "I am a man.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Is he a teacher?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "No, he is a worker.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "What is the teacher?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "The teacher is a man.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "What is the teacher (woman)?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "The teacher is a woman.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Who can work?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "We can all work.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

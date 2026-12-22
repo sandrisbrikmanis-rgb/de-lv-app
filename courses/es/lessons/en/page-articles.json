@@ -1,0 +1,470 @@
+{
+ "id": "pageArticles",
+ "title": "Articles",
+ "subtitle": "el, la, los, las, un, una",
+ "intro": "English has just one “the”, but Spanish has a masculine and a feminine article. That is why it is best to learn nouns together with their article.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Examples of articles",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "es": "la mesa",
+       "lv": "the table"
+      },
+      {
+       "id": "a1.2",
+       "es": "la puerta",
+       "lv": "the door"
+      },
+      {
+       "id": "a1.3",
+       "es": "el cuchillo",
+       "lv": "the knife"
+      },
+      {
+       "id": "a1.4",
+       "es": "la niña",
+       "lv": "the girl"
+      }
+     ]
+    },
+    {
+     "title": "Forms of the article",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "Spanish has only two genders: masculine and feminine."
+      },
+      {
+       "id": "a2.1",
+       "es": "el libro — los libros",
+       "lv": "masculine: the book — the books"
+      },
+      {
+       "id": "a2.2",
+       "es": "la casa — las casas",
+       "lv": "feminine: the house — the houses"
+      },
+      {
+       "id": "a2.3",
+       "es": "un libro — unos libros",
+       "lv": "(a) book — some books"
+      },
+      {
+       "id": "a2.4",
+       "es": "una casa — unas casas",
+       "lv": "(a) house — some houses"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el",
+   "title": "Often EL",
+   "intro": "EL is often used for male persons, days, months, most seasons and words with certain endings.",
+   "groups": [
+    {
+     "title": "Rules",
+     "items": [
+      {
+       "id": "b1.1",
+       "rule": "-o",
+       "es": "el libro, el perro",
+       "lv": "often EL, but not always"
+      },
+      {
+       "id": "b1.2",
+       "rule": "-or",
+       "es": "el color, el amor",
+       "lv": ""
+      },
+      {
+       "id": "b1.3",
+       "rule": "-aje",
+       "es": "el viaje, el mensaje",
+       "lv": ""
+      },
+      {
+       "id": "b1.4",
+       "rule": "male persons",
+       "es": "el hombre, el padre",
+       "lv": ""
+      },
+      {
+       "id": "b1.5",
+       "rule": "men’s occupations",
+       "es": "el profesor, el médico",
+       "lv": ""
+      },
+      {
+       "id": "b1.6",
+       "rule": "makes of car",
+       "es": "el BMW, el Mercedes",
+       "lv": "because *el coche* — car"
+      },
+      {
+       "id": "b1.7",
+       "rule": "days",
+       "es": "el lunes, el martes",
+       "lv": ""
+      },
+      {
+       "id": "b1.8",
+       "rule": "months",
+       "es": "(el) agosto, (el) diciembre",
+       "lv": "in a sentence usually without an article: *en agosto* — in August"
+      },
+      {
+       "id": "b1.9",
+       "rule": "seasons",
+       "es": "el verano, el invierno",
+       "lv": "but *la primavera* — spring"
+      },
+      {
+       "id": "b1.10",
+       "rule": "colours as nouns",
+       "es": "el rojo, el azul",
+       "lv": "the colour red, the colour blue"
+      }
+     ]
+    },
+    {
+     "title": "Examples",
+     "items": [
+      {
+       "id": "b2.1",
+       "es": "el hombre",
+       "lv": "the man"
+      },
+      {
+       "id": "b2.2",
+       "es": "el padre",
+       "lv": "the father"
+      },
+      {
+       "id": "b2.3",
+       "es": "el lunes",
+       "lv": "Monday"
+      },
+      {
+       "id": "b2.4",
+       "es": "el verano",
+       "lv": "the summer"
+      },
+      {
+       "id": "b2.5",
+       "es": "el profesor",
+       "lv": "the teacher (man)"
+      },
+      {
+       "id": "b2.6",
+       "es": "el ordenador",
+       "lv": "the computer"
+      },
+      {
+       "id": "b2.7",
+       "es": "el libro",
+       "lv": "the book"
+      },
+      {
+       "id": "b2.8",
+       "es": "el viaje",
+       "lv": "the journey"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la",
+   "title": "Often LA",
+   "intro": "LA is often used for female persons and words ending in -a, -ción, -sión, -dad, -tad, -tud, -umbre.",
+   "groups": [
+    {
+     "title": "Rules",
+     "items": [
+      {
+       "id": "c1.1",
+       "rule": "-a",
+       "es": "la casa, la mesa",
+       "lv": "often LA, but not always"
+      },
+      {
+       "id": "c1.2",
+       "rule": "-ción",
+       "es": "la canción, la estación",
+       "lv": ""
+      },
+      {
+       "id": "c1.3",
+       "rule": "-sión",
+       "es": "la televisión",
+       "lv": ""
+      },
+      {
+       "id": "c1.4",
+       "rule": "-dad",
+       "es": "la ciudad, la universidad",
+       "lv": ""
+      },
+      {
+       "id": "c1.5",
+       "rule": "-tad",
+       "es": "la libertad",
+       "lv": ""
+      },
+      {
+       "id": "c1.6",
+       "rule": "-tud",
+       "es": "la juventud",
+       "lv": ""
+      },
+      {
+       "id": "c1.7",
+       "rule": "-umbre",
+       "es": "la costumbre",
+       "lv": ""
+      },
+      {
+       "id": "c1.8",
+       "rule": "female persons",
+       "es": "la mujer, la madre",
+       "lv": ""
+      },
+      {
+       "id": "c1.9",
+       "rule": "women’s occupations",
+       "es": "la profesora, la médica",
+       "lv": ""
+      },
+      {
+       "id": "c1.10",
+       "rule": "makes of motorcycle",
+       "es": "la Harley-Davidson, la Yamaha",
+       "lv": "because *la moto* — motorcycle"
+      },
+      {
+       "id": "c1.11",
+       "rule": "letters",
+       "es": "la a, la be",
+       "lv": "the letter a, the letter b"
+      }
+     ]
+    },
+    {
+     "title": "Examples",
+     "items": [
+      {
+       "id": "c2.1",
+       "es": "la mujer",
+       "lv": "the woman"
+      },
+      {
+       "id": "c2.2",
+       "es": "la madre",
+       "lv": "the mother"
+      },
+      {
+       "id": "c2.3",
+       "es": "la casa",
+       "lv": "the house"
+      },
+      {
+       "id": "c2.4",
+       "es": "la canción",
+       "lv": "the song"
+      },
+      {
+       "id": "c2.5",
+       "es": "la ciudad",
+       "lv": "the town, the city"
+      },
+      {
+       "id": "c2.6",
+       "es": "la universidad",
+       "lv": "the university"
+      },
+      {
+       "id": "c2.7",
+       "es": "la libertad",
+       "lv": "the freedom"
+      },
+      {
+       "id": "c2.8",
+       "es": "la televisión",
+       "lv": "the television"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dsk",
+   "title": "LOS and LAS in the plural",
+   "intro": "In the plural *el* becomes *los* and *la* becomes *las*. If a group includes both men and women, you say *los*.",
+   "groups": [
+    {
+     "title": "Rules",
+     "items": [
+      {
+       "id": "d1.1",
+       "rule": "vowel + s",
+       "es": "la mesa → las mesas",
+       "lv": "table → tables"
+      },
+      {
+       "id": "d1.2",
+       "rule": "consonant + es",
+       "es": "el color → los colores",
+       "lv": "colour → colours"
+      },
+      {
+       "id": "d1.3",
+       "rule": "z becomes c",
+       "es": "el lápiz → los lápices",
+       "lv": "pencil → pencils"
+      },
+      {
+       "id": "d1.4",
+       "rule": "-ción: the accent disappears",
+       "es": "la canción → las canciones",
+       "lv": "song → songs"
+      },
+      {
+       "id": "d1.5",
+       "rule": "no change",
+       "es": "el lunes → los lunes",
+       "lv": "Monday → Mondays"
+      }
+     ]
+    },
+    {
+     "title": "Examples",
+     "items": [
+      {
+       "id": "d2.1",
+       "es": "los padres",
+       "lv": "parents (father and mother)"
+      },
+      {
+       "id": "d2.2",
+       "es": "los niños",
+       "lv": "children (also boys and girls together)"
+      },
+      {
+       "id": "d2.3",
+       "es": "las niñas",
+       "lv": "girls"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "agua",
+   "title": "Why *el agua*?",
+   "intro": "The word *agua* (water) is feminine. If a word like this begins with a stressed a or ha, then directly before it in the singular you say *el* instead of *la*, and usually *un* instead of *una*. The adjective stays feminine.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "es": "el agua fría — las aguas",
+       "lv": "the cold water — the waters"
+      },
+      {
+       "id": "e1.2",
+       "es": "el águila — un águila — las águilas",
+       "lv": "the eagle — (an) eagle — the eagles"
+      },
+      {
+       "id": "e1.3",
+       "es": "el hambre",
+       "lv": "the hunger"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Important exceptions / learn with the article",
+   "intro": "For some words you cannot reliably tell the article from the ending. It is best to learn them together with the article.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "es": "el día",
+       "lv": "the day"
+      },
+      {
+       "id": "f1.2",
+       "es": "el problema",
+       "lv": "the problem"
+      },
+      {
+       "id": "f1.3",
+       "es": "el mapa",
+       "lv": "the map"
+      },
+      {
+       "id": "f1.4",
+       "es": "el idioma",
+       "lv": "the language"
+      },
+      {
+       "id": "f1.5",
+       "es": "el sofá",
+       "lv": "the sofa"
+      },
+      {
+       "id": "f1.6",
+       "es": "la mano",
+       "lv": "the hand"
+      },
+      {
+       "id": "f1.7",
+       "es": "la foto",
+       "lv": "the photo"
+      },
+      {
+       "id": "f1.8",
+       "es": "la flor",
+       "lv": "the flower"
+      },
+      {
+       "id": "f1.9",
+       "es": "la noche",
+       "lv": "the night"
+      },
+      {
+       "id": "f1.10",
+       "es": "la leche",
+       "lv": "the milk"
+      },
+      {
+       "id": "f1.11",
+       "es": "el coche",
+       "lv": "the car"
+      },
+      {
+       "id": "f1.12",
+       "es": "la sartén",
+       "lv": "the frying pan"
+      },
+      {
+       "id": "f1.13",
+       "lv": "Endings and word groups help you guess the article, but they are not a 100 % reliable rule. If you are not sure, learn the word together with its article."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

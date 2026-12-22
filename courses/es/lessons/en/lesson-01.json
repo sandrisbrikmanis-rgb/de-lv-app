@@ -1,0 +1,561 @@
+{
+ "id": "lesson1",
+ "title": "Lesson 1",
+ "subtitle": "Verbs in the present tense, words, grammar and translation",
+ "intro": "Lesson one: verbs in the present tense, words, pronunciation, grammar and translation.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verbs in the present tense",
+   "intro": "The verbs and how they are conjugated in the present tense.",
+   "groups": [
+    {
+     "title": "*venir* — to come",
+     "items": [
+      {
+       "id": "k1.1",
+       "es": "yo vengo",
+       "lv": "I come"
+      },
+      {
+       "id": "k1.2",
+       "es": "tú vienes",
+       "lv": "you come"
+      },
+      {
+       "id": "k1.3",
+       "es": "él / ella viene",
+       "lv": "he / she comes"
+      },
+      {
+       "id": "k1.4",
+       "es": "nosotros venimos",
+       "lv": "we come"
+      },
+      {
+       "id": "k1.5",
+       "es": "vosotros venís",
+       "lv": "you (plural) come"
+      },
+      {
+       "id": "k1.6",
+       "es": "ellos / ellas vienen",
+       "lv": "they come"
+      }
+     ]
+    },
+    {
+     "title": "*ir* — to go",
+     "items": [
+      {
+       "id": "k2.1",
+       "es": "yo voy",
+       "lv": "I go"
+      },
+      {
+       "id": "k2.2",
+       "es": "tú vas",
+       "lv": "you go"
+      },
+      {
+       "id": "k2.3",
+       "es": "él / ella va",
+       "lv": "he / she goes"
+      },
+      {
+       "id": "k2.4",
+       "es": "nosotros vamos",
+       "lv": "we go"
+      },
+      {
+       "id": "k2.5",
+       "es": "vosotros vais",
+       "lv": "you (plural) go"
+      },
+      {
+       "id": "k2.6",
+       "es": "ellos / ellas van",
+       "lv": "they go"
+      }
+     ]
+    },
+    {
+     "id": "g-stav",
+     "title": "*estar de pie* — to stand",
+     "items": [
+      {
+       "id": "k3.1",
+       "es": "yo estoy de pie",
+       "lv": "I am standing"
+      },
+      {
+       "id": "k3.2",
+       "es": "tú estás de pie",
+       "lv": "you are standing"
+      },
+      {
+       "id": "k3.3",
+       "es": "él / ella está de pie",
+       "lv": "he / she is standing"
+      },
+      {
+       "id": "k3.4",
+       "es": "nosotros estamos de pie",
+       "lv": "we are standing"
+      },
+      {
+       "id": "k3.5",
+       "es": "vosotros estáis de pie",
+       "lv": "you (plural) are standing"
+      },
+      {
+       "id": "k3.6",
+       "es": "ellos / ellas están de pie",
+       "lv": "they are standing"
+      }
+     ]
+    },
+    {
+     "title": "*cantar* — to sing",
+     "items": [
+      {
+       "id": "k4.1",
+       "es": "yo canto",
+       "lv": "I sing"
+      },
+      {
+       "id": "k4.2",
+       "es": "tú cantas",
+       "lv": "you sing"
+      },
+      {
+       "id": "k4.3",
+       "es": "él / ella canta",
+       "lv": "he / she sings"
+      },
+      {
+       "id": "k4.4",
+       "es": "nosotros cantamos",
+       "lv": "we sing"
+      },
+      {
+       "id": "k4.5",
+       "es": "vosotros cantáis",
+       "lv": "you (plural) sing"
+      },
+      {
+       "id": "k4.6",
+       "es": "ellos / ellas cantan",
+       "lv": "they sing"
+      }
+     ]
+    },
+    {
+     "title": "Examples",
+     "items": [
+      {
+       "id": "p.1",
+       "es": "¿Estás de pie? Sí, estoy de pie.",
+       "lv": "Are you standing? Yes, I am standing."
+      },
+      {
+       "id": "p.2",
+       "es": "¿Está Alberto de pie? Sí, está de pie.",
+       "lv": "Is Alberto standing? Yes, he is standing."
+      },
+      {
+       "id": "p.3",
+       "es": "¿Está Marta de pie? Sí, está de pie.",
+       "lv": "Is Marta standing? Yes, she is standing."
+      },
+      {
+       "id": "p.4",
+       "es": "¿Quién viene y canta? Alberto y Marta vienen y cantan.",
+       "lv": "Who is coming and singing? Alberto and Marta are coming and singing."
+      },
+      {
+       "id": "p.5",
+       "es": "¿Vais vosotros? Sí, vamos.",
+       "lv": "Are you (plural) going? Yes, we are going."
+      },
+      {
+       "id": "p.6",
+       "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.",
+       "lv": "Who is standing and singing? Alberto and Marta are standing and singing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Words",
+   "intro": "The approximate pronunciation of the words is given in brackets with English letters. The stressed syllable is written in capital letters. This also applies to all the following lessons.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "nosotros",
+       "ipa": "noh-SOH-trohss",
+       "lv": "we"
+      },
+      {
+       "id": "v.2",
+       "lv": "Spanish vowels are always short and clear. The letter o in *nosotros* is a short, pure o; it does not glide towards “oo” as in English “go”."
+      },
+      {
+       "id": "v.3",
+       "es": "venir",
+       "ipa": "beh-NEER",
+       "lv": "to come"
+      },
+      {
+       "id": "v.4",
+       "es": "ir",
+       "ipa": "eer",
+       "lv": "to go"
+      },
+      {
+       "id": "v.5",
+       "es": "estar de pie",
+       "ipa": "ess-TAHR deh PYEH",
+       "lv": "to stand"
+      },
+      {
+       "id": "v.6",
+       "es": "cantar",
+       "ipa": "kahn-TAHR",
+       "lv": "to sing"
+      },
+      {
+       "id": "v.7",
+       "es": "tú vienes",
+       "ipa": "too BYEH-ness",
+       "lv": "you come"
+      },
+      {
+       "id": "v.8",
+       "es": "él viene",
+       "ipa": "el BYEH-neh",
+       "lv": "he comes"
+      },
+      {
+       "id": "v.9",
+       "es": "ella viene",
+       "ipa": "EH-yah BYEH-neh",
+       "lv": "she comes"
+      },
+      {
+       "id": "v.10",
+       "es": "¿quién?",
+       "ipa": "kyen",
+       "lv": "who?"
+      },
+      {
+       "id": "v.11",
+       "es": "sí",
+       "ipa": "see",
+       "lv": "yes"
+      },
+      {
+       "id": "v.12",
+       "es": "y",
+       "ipa": "ee",
+       "lv": "and"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronunciation",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "The lessons show the correct pronunciation of the words, written with English letters."
+      },
+      {
+       "id": "i.2",
+       "lv": "The letter v is pronounced like b: *venir* (beh-NEER), *vienes* (BYEH-ness)."
+      },
+      {
+       "id": "i.3",
+       "lv": "The letters ll sound almost like English y in “yes”: *ella* (EH-yah)."
+      },
+      {
+       "id": "i.4",
+       "lv": "The letters qu are pronounced like k: *quién* (kyen)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammar",
+   "groups": [
+    {
+     "title": "The infinitive",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "The basic form of the verb. In Spanish it ends in -ar, -er or -ir."
+      },
+      {
+       "id": "g1.2",
+       "es": "venir, ir, estar, cantar",
+       "lv": "to come, to go, to be, to sing"
+      }
+     ]
+    },
+    {
+     "title": "Present tense endings",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Take -ar off the basic form of the verb and add the ending. Example: *cantar* → *cant* + ending."
+      },
+      {
+       "id": "g2.2",
+       "es": "cant + o = canto",
+       "lv": "I sing"
+      },
+      {
+       "id": "g2.3",
+       "es": "cant + as = cantas",
+       "lv": "you sing"
+      },
+      {
+       "id": "g2.4",
+       "es": "cant + a = canta",
+       "lv": "he / she sings"
+      },
+      {
+       "id": "g2.5",
+       "es": "yo → -o",
+       "lv": ""
+      },
+      {
+       "id": "g2.6",
+       "es": "tú → -as",
+       "lv": ""
+      },
+      {
+       "id": "g2.7",
+       "es": "él / ella → -a",
+       "lv": ""
+      },
+      {
+       "id": "g2.8",
+       "es": "nosotros → -amos",
+       "lv": ""
+      },
+      {
+       "id": "g2.9",
+       "es": "vosotros → -áis",
+       "lv": ""
+      },
+      {
+       "id": "g2.10",
+       "es": "ellos / ellas → -an",
+       "lv": ""
+      },
+      {
+       "id": "g2.11",
+       "lv": "*venir*, *ir* and *estar* are irregular verbs. Learn their forms from the tables at the beginning of the lesson."
+      }
+     ]
+    },
+    {
+     "title": "Examples",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo canto",
+       "lv": "I sing"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú cantas",
+       "lv": "you sing"
+      },
+      {
+       "id": "g3.3",
+       "es": "él canta",
+       "lv": "he sings"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros cantamos",
+       "lv": "we sing"
+      }
+     ]
+    },
+    {
+     "title": "Questions",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In a Spanish question the verb often comes first. A question is also shown by the intonation and by the marks ¿ at the beginning and ? at the end of the question. No helping verb like “do” is needed."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tú vienes. ¿Vienes tú?",
+       "lv": "You are coming. Are you coming?"
+      },
+      {
+       "id": "g4.3",
+       "es": "él canta — ¿canta él?",
+       "lv": "he sings — does he sing?"
+      }
+     ]
+    },
+    {
+     "title": "Pronouns are often left out",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "The ending of the verb already shows who is doing the action, so *yo*, *tú*, *nosotros* etc. are often left out."
+      },
+      {
+       "id": "g5.2",
+       "es": "¿Vienes? Sí, vengo.",
+       "lv": "Are you coming? Yes, I am coming."
+      }
+     ]
+    },
+    {
+     "title": "The difference between persons",
+     "items": [
+      {
+       "id": "g6.1",
+       "es": "él viene",
+       "lv": "he comes"
+      },
+      {
+       "id": "g6.2",
+       "es": "ella viene",
+       "lv": "she comes"
+      },
+      {
+       "id": "g6.3",
+       "es": "ellos vienen",
+       "lv": "they come (also men and women together)"
+      },
+      {
+       "id": "g6.4",
+       "es": "ellas vienen",
+       "lv": "they come (women only)"
+      },
+      {
+       "id": "g6.5",
+       "lv": "*vosotros* is used when you speak to several people: *vosotros venís* — you come. If they are all women: *vosotras*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Translate",
+   "intro": "Say it in Spanish. The card then shows the answer.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Are you coming?",
+       "es": "¿Vienes?",
+       "also": [
+        "¿Vienes tú?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Yes, I am coming.",
+       "es": "Sí, vengo.",
+       "also": [
+        "Sí, yo vengo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Who is singing?",
+       "es": "¿Quién canta?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Marta is singing.",
+       "es": "Marta canta."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Are they going?",
+       "es": "¿Van ellos?",
+       "also": [
+        "¿Van?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Yes, they are going.",
+       "es": "Sí, ellos van.",
+       "also": [
+        "Sí, van."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Is he standing?",
+       "es": "¿Está él de pie?",
+       "also": [
+        "¿Está de pie?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Yes, he is standing.",
+       "es": "Sí, él está de pie.",
+       "also": [
+        "Sí, está de pie."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "We are going.",
+       "es": "Nosotros vamos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Are you (plural) going?",
+       "es": "¿Vais vosotros?",
+       "also": [
+        "¿Vais?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberto and Marta come and go.",
+       "es": "Alberto y Marta vienen y van."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
