@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "Lekcija 12",
+ "subtitle": "Stupnjevanje, que / como, dob, pridjevi i boje",
+ "intro": "Dvanaesta lekcija: stupnjevanje, que i como, dob, pridjevi i boje.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dijalozi / rečenice",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "Kako se zoveš? Zovem se Luis Hoyos."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "Koliko imaš braće, Luise? Imam jednog brata."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "Kako se on zove? On se zove Mario."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "Je li Mario visok? Ne, on je niži od mene."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "Koliko imaš godina? Imam dvanaest godina."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "Koliko godina ima Mario? Mario ima deset godina."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "Koliko imaš sestara? Imam dvije sestre."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "Kako se one zovu? Zovu se Isabel i Inés."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Inés je starija od mene; ona ima trinaest godina."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "Ona je jednako stara kao moj bratić."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "Tko je najstariji? Baka je najstarija."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Tko je stariji, učiteljica ili učitelj?"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "Učiteljica je jednako stara kao učitelj."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "Tko je najmlađa? Isabel je najmlađa."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "Brat je lijen, ali sestra je marljiva."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "Učenik je nizak, ali učitelj je visok."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "Učenica je mlada, ali učiteljica je stara."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "Sin je zdrav, ali kći je bolesna."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "Kemijska olovka je plava, olovka je smeđa."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "Ravnalo je žuto, gumica za brisanje je siva."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "Drvo je zeleno, cvijet je crven."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "Tinta je crna, kreda je bijela."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Riječi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "zvati se",
+       "ipa": "jaMARse"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "kako se zoveš?",
+       "ipa": "KOmo te JAmas"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "zovem se",
+       "ipa": "me JAmo"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "jama",
+       "ipa": "el Ojo"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "koliko?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "visok (rastom)",
+       "ipa": "ALto"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "nizak (rastom)",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "niži od mene",
+       "ipa": "mas BAho ke jo"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "stariji",
+       "ipa": "maJOR"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "mlad",
+       "ipa": "HOben"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "mlađi",
+       "ipa": "meNOR"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "jednako star kao",
+       "ipa": "la MISma eDAD ke"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "moj, moja",
+       "ipa": "mi"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "bratić",
+       "ipa": "el PRImo"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "najstariji, najstarija",
+       "ipa": "el maJOR, la maJOR"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "najmlađi, najmlađa",
+       "ipa": "el meNOR, la meNOR"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "lijen",
+       "ipa": "pereTHOso"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "marljiv",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "plav",
+       "ipa": "aTHUL"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "smeđ",
+       "ipa": "maRRON"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "žut",
+       "ipa": "amaRIjo"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "ravnalo",
+       "ipa": "la RREgla"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "siv",
+       "ipa": "gris"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "drvo, stablo",
+       "ipa": "el ARbol"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "zelen",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "cvijet",
+       "ipa": "la flor"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "crven",
+       "ipa": "RRoho"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "tinta",
+       "ipa": "la TINta"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "kreda",
+       "ipa": "la TItha"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "bijel",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "crn",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "sin, kći",
+       "ipa": "el Iho, la Iha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slova ll izgovaraju se gotovo kao hrvatsko j: *llamarse* (jaMARse), *amarillo* (amaRIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slovo r na početku riječi i rr izgovaraju se s više titraja jezika: *rojo* (RRoho), *marrón* (maRRON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slovo y ispred samoglasnika zvuči kao j: *mayor* (maJOR), *hoyo* (Ojo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Komparativ",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Komparativ se tvori s *más* (više) ili *menos* (manje) ispred pridjeva. Uspoređuje se s *que* (nego, od)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "visok — viši"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "nizak — niži"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Mario je niži od mene."
+      }
+     ]
+    },
+    {
+     "title": "Jednakost: *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Jednakost se izražava s *tan ... como* (jednako ... kao). Za dob se kaže *la misma edad que* ili *tantos años como*."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Inés je jednako visoka kao moj bratić."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Inés je jednako stara kao moj bratić."
+      }
+     ]
+    },
+    {
+     "title": "Superlativ",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Superlativ se tvori s određenim članom i *más*: *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "Isabel je najmlađa."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "Baka je najstarija."
+      }
+     ]
+    },
+    {
+     "title": "Dob: *mayor* i *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Za dob ljudi obično se kaže *mayor* (stariji) i *menor* (mlađi), a ne *más viejo*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Inés je starija od mene."
+      }
+     ]
+    },
+    {
+     "title": "Nepravilno stupnjevanje",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "dobar — bolji — najbolji"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "loš — lošiji — najlošiji"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "velik (star) — veći (stariji) — najveći (najstariji)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "malen (mlad) — manji (mlađi) — najmanji (najmlađi)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "mnogo — više — najviše"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "malo — manje — najmanje"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Boje",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Boje su pridjevi i slažu se s imenicom: *la flor es roja, el árbol es verde*. Riječi koje završavaju na -e ili na suglasnik (verde, azul, gris, marrón) ne mijenjaju se po rodu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na španjolskom. Zatim se na kartici vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Tko je stariji, ti ili ja?",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ti si stariji od mene.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Tko je najstariji?",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pablo je najstariji.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kako se zoveš?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Zovem se Javier.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kako se on zove?",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "On se zove Juan.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kako se Vi zovete?",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Koliko Vi imate godina?",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Imam 20 godina.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Je li Mario visok?",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ne, Mario nije visok, Rodolfo je viši.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tko je najviši?",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Pedro je najviši.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Koliko je stara majka?",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Majka je jednako stara kao otac.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Koliko imaš sestara?",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Imam tri sestre.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kako se one zovu?",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "One se zovu Isabel, Marta i Alma.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Koliko Vi imate braće?",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Imam jednog brata.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Kakva je tinta?",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Ona je crna.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kakva je kreda?",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Ona je bijela.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Kakvi su cvjetovi?",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Oni su plavi, crveni, žuti i bijeli.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Je li brat zdrav?",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Da, brat je zdrav, ali sestra je bolesna.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Jeste li sretni?",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Da, sretni smo jer smo zdravi.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

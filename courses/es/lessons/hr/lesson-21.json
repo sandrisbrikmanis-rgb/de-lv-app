@@ -1,0 +1,794 @@
+{
+ "id": "lesson21",
+ "title": "Lekcija 21",
+ "subtitle": "¿de dónde? / ¿adónde? / ¿dónde?, de / desde / con",
+ "intro": "Dvadeset prva lekcija: ¿de dónde? (odakle?), ¿adónde? i ¿dónde?, prijedlozi de, desde i con.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Čitanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Los leñadores trabajan en el granero.",
+       "lv": "Drvosječe rade u štaglju."
+      },
+      {
+       "id": "d.2",
+       "es": "Sierran y parten leña.",
+       "lv": "Oni pile i cijepaju drva."
+      },
+      {
+       "id": "d.3",
+       "es": "Tienen sierras y hachas.",
+       "lv": "Oni imaju pile i sjekire."
+      },
+      {
+       "id": "d.4",
+       "es": "Dos hombres sierran con una sierra; un hombre parte la leña con un hacha.",
+       "lv": "Dva čovjeka pile jednom pilom; jedan čovjek cijepa drva sjekirom."
+      },
+      {
+       "id": "d.5",
+       "es": "El padre está en el campo.",
+       "lv": "Otac je na polju."
+      },
+      {
+       "id": "d.6",
+       "es": "Viene del campo.",
+       "lv": "On dolazi s polja."
+      },
+      {
+       "id": "d.7",
+       "es": "Tiene un hacha en la mano.",
+       "lv": "On u ruci ima sjekiru."
+      },
+      {
+       "id": "d.8",
+       "es": "Quiere ir al granero.",
+       "lv": "On hoće ići u štagalj."
+      },
+      {
+       "id": "d.9",
+       "es": "Quiere ayudar a los leñadores.",
+       "lv": "On hoće pomoći drvosječama."
+      },
+      {
+       "id": "d.10",
+       "es": "Un hombre baja de la montaña.",
+       "lv": "Neki čovjek silazi s planine."
+      },
+      {
+       "id": "d.11",
+       "es": "Cruza el puente y llega al patio.",
+       "lv": "On prelazi most i stiže u dvorište."
+      },
+      {
+       "id": "d.12",
+       "es": "Quiere hablar con el padre.",
+       "lv": "On hoće razgovarati s ocem."
+      },
+      {
+       "id": "d.13",
+       "es": "La madre sale de casa.",
+       "lv": "Majka izlazi iz kuće."
+      },
+      {
+       "id": "d.14",
+       "es": "Va al patio y llama al padre.",
+       "lv": "Ona ide u dvorište i zove oca."
+      },
+      {
+       "id": "d.15",
+       "es": "El padre sale del granero.",
+       "lv": "Otac izlazi iz štaglja."
+      },
+      {
+       "id": "d.16",
+       "es": "Saluda al hombre y entra con él en la habitación.",
+       "lv": "On pozdravlja čovjeka i s njim ulazi u sobu."
+      },
+      {
+       "id": "d.17",
+       "es": "La granjera sale de la cocina.",
+       "lv": "Farmerica izlazi iz kuhinje."
+      },
+      {
+       "id": "d.18",
+       "es": "Tiene que ir a buscar leche.",
+       "lv": "Ona mora donijeti mlijeko."
+      },
+      {
+       "id": "d.19",
+       "es": "Corre al sótano.",
+       "lv": "Ona žuri u podrum."
+      },
+      {
+       "id": "d.20",
+       "es": "Coge la leche.",
+       "lv": "Ona uzima mlijeko."
+      },
+      {
+       "id": "d.21",
+       "es": "Sube del sótano con un cubo.",
+       "lv": "Ona se penje iz podruma s kantom."
+      },
+      {
+       "id": "d.22",
+       "es": "Vuelve a la cocina.",
+       "lv": "Ona se vraća u kuhinju."
+      },
+      {
+       "id": "d.23",
+       "es": "Trabaja con aplicación en la cocina.",
+       "lv": "Ona marljivo radi u kuhinji."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Riječi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "el leñador",
+       "lv": "drvosječa",
+       "ipa": "el lenjaDOR"
+      },
+      {
+       "id": "v.2",
+       "es": "serrar",
+       "lv": "piliti",
+       "ipa": "seRRAR"
+      },
+      {
+       "id": "v.3",
+       "es": "partir leña",
+       "lv": "cijepati drva",
+       "ipa": "parTIR LEnja"
+      },
+      {
+       "id": "v.4",
+       "es": "el hacha",
+       "lv": "sjekira",
+       "ipa": "el Ača"
+      },
+      {
+       "id": "v.5",
+       "es": "de",
+       "lv": "no",
+       "ipa": "de"
+      },
+      {
+       "id": "v.6",
+       "es": "desde",
+       "lv": "od, iz, s (s nekog mjesta)",
+       "ipa": "DESde"
+      },
+      {
+       "id": "v.7",
+       "es": "con",
+       "lv": "s, sa",
+       "ipa": "kon"
+      },
+      {
+       "id": "v.8",
+       "es": "ayudar",
+       "lv": "pomagati",
+       "ipa": "ajuDAR"
+      },
+      {
+       "id": "v.9",
+       "es": "salir de",
+       "lv": "izići iz",
+       "ipa": "saLIR de"
+      },
+      {
+       "id": "v.10",
+       "es": "yo salgo",
+       "lv": "ja izlazim",
+       "ipa": "jo SALgo"
+      },
+      {
+       "id": "v.11",
+       "es": "tú sales",
+       "lv": "ti izlaziš",
+       "ipa": "tu SAles"
+      },
+      {
+       "id": "v.12",
+       "es": "él sale",
+       "lv": "on izlazi",
+       "ipa": "el SAle"
+      },
+      {
+       "id": "v.13",
+       "es": "bajar de",
+       "lv": "sići s, silaziti s",
+       "ipa": "baHAR de"
+      },
+      {
+       "id": "v.14",
+       "es": "llamar",
+       "lv": "zvati",
+       "ipa": "jaMAR"
+      },
+      {
+       "id": "v.15",
+       "es": "ir a buscar",
+       "lv": "ići po, donijeti",
+       "ipa": "ir a busKAR"
+      },
+      {
+       "id": "v.16",
+       "es": "correr",
+       "lv": "trčati, žuriti",
+       "ipa": "koRRER"
+      },
+      {
+       "id": "v.17",
+       "es": "volver",
+       "lv": "vratiti se",
+       "ipa": "bolBER"
+      },
+      {
+       "id": "v.18",
+       "es": "encontrar",
+       "lv": "naći",
+       "ipa": "enkonTRAR"
+      },
+      {
+       "id": "v.19",
+       "es": "ver",
+       "lv": "vidjeti",
+       "ipa": "ber"
+      },
+      {
+       "id": "v.20",
+       "es": "tú ves",
+       "lv": "ti vidiš",
+       "ipa": "tu bes"
+      },
+      {
+       "id": "v.21",
+       "es": "él ve",
+       "lv": "on vidi",
+       "ipa": "el be"
+      },
+      {
+       "id": "v.22",
+       "es": "con aplicación",
+       "lv": "marljivo",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.23",
+       "es": "el granero",
+       "lv": "štagalj",
+       "ipa": "el graNEro"
+      },
+      {
+       "id": "v.24",
+       "es": "el campo",
+       "lv": "polje",
+       "ipa": "el KAMpo"
+      },
+      {
+       "id": "v.25",
+       "es": "la montaña",
+       "lv": "planina",
+       "ipa": "la monTAnja"
+      },
+      {
+       "id": "v.26",
+       "es": "el puente",
+       "lv": "most",
+       "ipa": "el PUENte"
+      },
+      {
+       "id": "v.27",
+       "es": "el patio",
+       "lv": "dvorište",
+       "ipa": "el PAtjo"
+      },
+      {
+       "id": "v.28",
+       "es": "el sótano",
+       "lv": "podrum",
+       "ipa": "el SOtano"
+      },
+      {
+       "id": "v.29",
+       "es": "la cocina",
+       "lv": "kuhinja",
+       "ipa": "la koTHIna"
+      },
+      {
+       "id": "v.30",
+       "es": "la leche",
+       "lv": "mlijeko",
+       "ipa": "la LEče"
+      },
+      {
+       "id": "v.31",
+       "es": "el cubo",
+       "lv": "kanta",
+       "ipa": "el KUbo"
+      },
+      {
+       "id": "v.32",
+       "es": "la sierra",
+       "lv": "pila",
+       "ipa": "la SJErra"
+      },
+      {
+       "id": "v.33",
+       "es": "llegar",
+       "lv": "stići, doći",
+       "ipa": "jeGAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*de*, *desde*, *con*",
+     "items": [
+      {
+       "id": "g1.1",
+       "es": "de",
+       "lv": "od, iz, s"
+      },
+      {
+       "id": "g1.2",
+       "es": "desde",
+       "lv": "od (od nekog mjesta, otkad)"
+      },
+      {
+       "id": "g1.3",
+       "es": "con",
+       "lv": "s, sa"
+      },
+      {
+       "id": "g1.4",
+       "es": "con el hombre",
+       "lv": "s muškarcem"
+      },
+      {
+       "id": "g1.5",
+       "es": "del campo",
+       "lv": "s polja"
+      },
+      {
+       "id": "g1.6",
+       "es": "de la cocina",
+       "lv": "iz kuhinje"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Imenica se iza prijedloga ne mijenja. *de* + *el* = *del* (19. i 20. lekcija)."
+      }
+     ],
+     "id": "g-de"
+    },
+    {
+     "title": "Odakle? — *¿de dónde?*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Njemački ima dva prijedloga (aus i von), hrvatski više njih (iz, s, od), a španjolskom je dovoljan jedan — *de*. Kako se kretanje odvija, pokazuje glagol: *salir de* — izići iz, *sacar de* — izvaditi iz, *bajar de* — sići s, *quitar de* — skinuti s."
+      },
+      {
+       "id": "g2.2",
+       "es": "La granjera está en la cocina.",
+       "lv": "Farmerica je u kuhinji."
+      },
+      {
+       "id": "g2.3",
+       "es": "¿De dónde sale?",
+       "lv": "Odakle ona izlazi?"
+      },
+      {
+       "id": "g2.4",
+       "es": "Sale de la cocina.",
+       "lv": "Ona izlazi iz kuhinje."
+      },
+      {
+       "id": "g2.5",
+       "es": "El libro está en el armario.",
+       "lv": "Knjiga je u ormaru."
+      },
+      {
+       "id": "g2.6",
+       "es": "Saco el libro del armario.",
+       "lv": "Vadim knjigu iz ormara."
+      },
+      {
+       "id": "g2.7",
+       "es": "El niño está en el tejado.",
+       "lv": "Dječak je na krovu."
+      },
+      {
+       "id": "g2.8",
+       "es": "Baja del tejado.",
+       "lv": "On silazi s krova."
+      },
+      {
+       "id": "g2.9",
+       "es": "Quito el libro del armario.",
+       "lv": "Skidam knjigu s ormara."
+      }
+     ],
+     "id": "g-dedonde"
+    },
+    {
+     "title": "*¿de dónde?* / *¿adónde?* / *¿dónde?*",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "¿De dónde viene? — Viene del campo.",
+       "lv": "Odakle on dolazi? — S polja."
+      },
+      {
+       "id": "g3.2",
+       "es": "¿Adónde va? — Va al granero.",
+       "lv": "Kamo on ide? — U štagalj."
+      },
+      {
+       "id": "g3.3",
+       "es": "¿Dónde trabaja? — Trabaja en el granero.",
+       "lv": "Gdje on radi? — U štaglju."
+      }
+     ],
+     "id": "g-trisj"
+    },
+    {
+     "title": "Od neke osobe — *de casa de*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kad netko dolazi od neke osobe (iz njezina doma), u španjolskom se kaže *de casa de*: *Venimos de casa del amigo.* — Dolazimo od prijatelja."
+      }
+     ],
+     "id": "g-casade"
+    },
+    {
+     "title": "Materijal",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Materijal od kojega je nešto napravljeno navodi se s *de* (20. lekcija)."
+      },
+      {
+       "id": "g5.2",
+       "es": "Las puertas son de madera.",
+       "lv": "Vrata su od drva."
+      },
+      {
+       "id": "g5.3",
+       "es": "Las ventanas son de vidrio.",
+       "lv": "Prozori su od stakla."
+      },
+      {
+       "id": "g5.4",
+       "es": "Las almohadas son de plumas.",
+       "lv": "Jastuci su od perja."
+      },
+      {
+       "id": "g5.5",
+       "es": "Con la lana se hace ropa.",
+       "lv": "Od vune se izrađuje odjeća."
+      }
+     ],
+     "id": "g-mat"
+    },
+    {
+     "title": "*volver* i *volver a*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*volver* znači „vratiti se”. *volver a* + infinitiv znači „ponovno činiti” (17. lekcija)."
+      },
+      {
+       "id": "g6.2",
+       "es": "Vuelve a la cocina.",
+       "lv": "Ona se vraća u kuhinju."
+      },
+      {
+       "id": "g6.3",
+       "es": "Vuelve a trabajar.",
+       "lv": "Ona ponovno radi."
+      }
+     ],
+     "id": "g-volver"
+    },
+    {
+     "title": "*salir* — izići",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*salir* u obliku „ja” glasi *salgo*, a ostali su oblici pravilni (kao *vivir*)."
+      },
+      {
+       "id": "g7.1",
+       "es": "yo salgo",
+       "lv": "ja izlazim"
+      },
+      {
+       "id": "g7.2",
+       "es": "tú sales",
+       "lv": "ti izlaziš"
+      },
+      {
+       "id": "g7.3",
+       "es": "él / ella sale",
+       "lv": "on / ona izlazi"
+      },
+      {
+       "id": "g7.4",
+       "es": "nosotros salimos",
+       "lv": "mi izlazimo"
+      },
+      {
+       "id": "g7.5",
+       "es": "vosotros salís",
+       "lv": "vi izlazite"
+      },
+      {
+       "id": "g7.6",
+       "es": "ellos / ellas salen",
+       "lv": "oni / one izlaze"
+      }
+     ],
+     "id": "g-salir"
+    },
+    {
+     "title": "*el hacha*, *un hacha*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*hacha* je riječ ženskog roda, ali se kao i kod *el agua* u jednini kaže *el hacha*, *un hacha*. U množini — *las hachas*."
+      }
+     ],
+     "id": "g-hacha"
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slovo h se ne izgovara, ali ch zvuči kao č: *hacha* (Ača)."
+      },
+      {
+       "id": "i.2",
+       "lv": "ñ zvuči kao nj: *leñador* (lenjaDOR)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slova ll izgovaraju se kao j: *llegar* (jeGAR), *llamar* (jaMAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slova rr izgovaraju se s više titraja jezika: *serrar* (seRRAR), *correr* (koRRER)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Slovo j izgovara se kao h: *bajar* (baHAR)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vježba",
+   "intro": "Odgovori prema tekstu za čitanje.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "¿De dónde viene el padre? → El padre viene del campo.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.2",
+       "es": "¿Adónde quiere ir? → Quiere ir al granero.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.3",
+       "es": "¿Dónde habla con los leñadores? → Habla con los leñadores en el granero.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.4",
+       "es": "¿De dónde baja el hombre? → El hombre baja de la montaña.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.5",
+       "es": "¿Adónde llega? → Llega al patio.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.6",
+       "es": "¿Dónde encuentra al padre? → Encuentra al padre en el patio.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.7",
+       "es": "¿De dónde sale la madre? → La madre sale de casa.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.8",
+       "es": "¿Adónde va? → Va al patio.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.9",
+       "es": "¿Dónde ve al hombre? → Ve al hombre en el patio.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.10",
+       "es": "¿De dónde sale la granjera? → La granjera sale de la cocina.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.11",
+       "es": "¿Adónde corre? → Corre al sótano.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.12",
+       "es": "¿Dónde hay un cubo con leche? → Hay un cubo con leche en el sótano.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.13",
+       "es": "¿De dónde sube? → Sube del sótano.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.14",
+       "es": "¿Adónde vuelve? → Vuelve a la cocina.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.15",
+       "es": "¿Dónde trabaja con aplicación? → Trabaja con aplicación en la cocina.",
+       "lv": "pitanje → odgovor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na španjolskom. Zatim se na kartici vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Sve su bilježnice u torbi.",
+       "es": "Todos los cuadernos están en la mochila."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vadim bilježnice iz torbe.",
+       "es": "Saco los cuadernos de la mochila."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vadim sat iz džepa.",
+       "es": "Saco el reloj del bolsillo."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kanta s mlijekom stoji u podrumu.",
+       "es": "Hay un cubo con leche en el sótano.",
+       "also": [
+        "El cubo con leche está en el sótano."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Nosim kantu iz podruma.",
+       "es": "Saco el cubo del sótano.",
+       "also": [
+        "Subo el cubo del sótano."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Skidam kapu s glave.",
+       "es": "Me quito el gorro de la cabeza.",
+       "also": [
+        "Me quito el gorro."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Slika visi na zidu.",
+       "es": "El cuadro está en la pared.",
+       "also": [
+        "El cuadro cuelga de la pared."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Otac skida sliku sa zida.",
+       "es": "El padre quita el cuadro de la pared."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Note leže na klaviru.",
+       "es": "Las partituras están sobre el piano.",
+       "also": [
+        "Las partituras están en el piano."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Skidam note s klavira.",
+       "es": "Quito las partituras del piano."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Dolazimo od prijatelja.",
+       "es": "Venimos de casa del amigo."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dolazimo od prijateljice.",
+       "es": "Venimos de casa de la amiga."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Dolazimo od učitelja.",
+       "es": "Venimos de casa del profesor."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Svi dolaze od prijatelja, od prijateljice, od učitelja.",
+       "es": "Todos vienen de casa del amigo, de la amiga y del profesor."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
