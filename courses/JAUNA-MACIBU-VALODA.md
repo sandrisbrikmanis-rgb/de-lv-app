@@ -1,4 +1,4 @@
-# Jaunas mācību valodas pievienošana — darba process (veidne pēc spāņu valodas; saglabāts 2026-12-10)
+# Jaunas mācību valodas pievienošana — darba process (veidne pēc spāņu valodas; saglabāts 2026-12-10, papildināts 2026-12-22: 3.b lekcijas un lapas, 3.c to tulkošana)
 
 Lietotājs 2026-12-10: „Ar nākamo valodu es biju domājis, piemēram, franču valodu, kad liksi klāt, tāpat kā pašreiz spāņu valodu.”
 Šis fails = **kā pievienot jaunu MĀCĪBU valodu** (piem. franču, itāļu, islandiešu) tieši tāpat, kā tika darīts ar spāņu valodu (no 2026-12-07).
@@ -41,8 +41,35 @@ Turpmāk `<L>` = jaunās mācību valodas kods (piem. `fr`), `courses/<L>/` = t�
 - **Kartītes raksta Claude pats**, partijās pa 50 (`cards/darbs/k-NN.json` → `cards/lv/k-NN.json`, daļās pa ~10, apvieno); `tools/check_cards.py` (struktūra, Hunspell <L> piemēriem, forms tekstā, nav vācu/angļu vārdu LV tekstā) → 0 piezīmju; commit; pārbaudes lapa `tools/review_page.py` (5 nejaušas + visas ar `check`) → lietotājs pārbauda LV tekstu (~10 %); neveiklu LV Claude labo pats.
 - Vārdi vairākās kartītēs — sadalīt saturu un piemērus, lai neatkārtojas (pirms rakstīšanas grep jau gatavās kartītes).
 - `sectionAccents` (zils = <L> vārds/formas, violets = LV atbilsme) — ģenerē skripts pirms ievietošanas lietotnē; paraugu parādīt lietotājam.
-- Gramatikas kartītes (kā vācu Kurss: artikuli, vietniekvārdi, izruna, līdzskaņi, darb. v. pamati, teikuma uzbūve — pielāgot valodai) un ~21 nodarbība — tēmas saskaņot ar lietotāju. (Spāņu valodai vēl nav izdarīts — papildināt šo failu, kad būs.)
+- Gramatikas lapas un 21 nodarbība — sk. **3.b** zemāk (spāņu valodai izdarīts 2026-12-17…22).
 - Kartīšu/nodarbību tulkojumi citās valodās — no LV ar esošo procesu.
+
+## 3.b posms — 6 gramatikas lapas un 21 nodarbība (spāņu paraugs 2026-12-17…22)
+**Lietotāja lēmumi (spēkā visām valodām):**
+1. **Saturs tieši tāds pats kā vācu kursā** (2026-12-18; pirmais paraugs ar jaunām tēmām „Sveiki! Kas tu esi?” NORAIDĪTS). Katra <L> lekcija = tā pati vācu lekcija: tās pašas sadaļas tajā pašā secībā, tie paši darbības vārdi, vārdiņi, teksts/dialogi, vingrinājumi un Pārtulko kartītes (LV teikumi tie paši); vārdi krājas no lekcijas uz lekciju. 6 gramatikas lapas = tās pašas tēmas kā vācu Kurss (artikuli, vietniekvārdi, izruna, līdzskaņi, darbības vārdu pamati, teikuma uzbūve).
+2. **Cilvēku vārdi — mācāmās valodas valstij atbilstoši** (2026-12-22): Paul → Pablo, Marie → María (LV tekstā latviskoti: Marija, Luiss). Tabula `courses/<L>/lessons/TEMAS.md`; jaunu vārdu pievieno tabulā, tiklīdz tas parādās. Uzvārdam ar nozīmi meklē līdzīgu (Hans Grube → Luis Hoyos, el hoyo = bedre).
+3. **Novecojušie vārdi → mūsdienīgi, VIENĀDI visās 21 lekcijā** (lekcijas saistītas): Federhalter → pildspalva, Feder → zīmulis (kur Feder un Bleistift vienā teikumā, Bleistift → dzēšgumija), Fräulein Müller → <kundze>, das Fräulein → jauniete, Knecht/Magd → fermeris/fermere, Wagen → automašīna, Schuldiener/Diener → apkopējs. Tabula TEMAS.md — rakstot katru lekciju, OBLIGĀTI to lietot.
+4. Gramatikā — tā pati tēma, bet skaidrojums pēc <L> valodas. Vācu likumu, kura <L> nav, aizstāj ar tuvāko <L> tēmu (spāņu: akuzatīvs → personas a; datīvs → a + le/les; wohin/wo → ¿adónde? a / ¿dónde? en; stehen/liegen → hay; Umlaut tagadnē → e→ie/o→ue; kein → ningún; müssen/sollen/dürfen → tener que/deber/poder; saliktie vārdi → lietvārds + de + lietvārds). Vingrinājumu, kas <L> nestrādā (locījuma izvēle), pārveido par to, kas <L> tiešām jāizvēlas (spāņu: al / a la / en / del), satura ziņā tie paši teikumi.
+5. Ja tiešs tulkojums <L> nav dabisks, teikumu pārveido (piem. „Kā garšo bumbieris?” → ¿Qué tal está la pera?). Vācu kursa LV kļūdas <L> kursā izlabo, vācu kursu NEAIZTIEK, lietotājam pasaka.
+6. Valodas varianti (spāņu: Spānija + Meksika; angļu: GB + US u. tml.) — rakstīt uzreiz abus: pamats + slānis `variants/<v>/lessons/lv/` (tikai atšķirības pēc rindas/grupas id, null = rindu nerāda). Ja atšķiras gramatika vai izruna (vosotros/ustedes, th/s), to pasaka arī LV tekstā.
+7. Lietotājs pārbauda TIKAI LV tekstu; <L> valodas jautājumus viņam nedod — Claude lemj pēc avotiem (pieraksts `courses/<L>/LEMUMI.md`).
+
+**Darba gaita:**
+- Paraugs: 1.–2. lekcija + lapa „Artikuli” → HTML pārskata lapa (artifact) → lietotāja „Jā” → pa daļām 3.–7., 8.–14., 15.–21., tad 5 lapas; pēc katras daļas „Vai turpinu?”.
+- Vācu avots: `data/courseLessons.js` — `COURSE_LESSON_HTML` (1.–7. lekcija un lapas, HTML) un `COURSE_LESSON_DATA.kurssLessonN` (8.–21., ar vingrinājumiem un kartītēm); 1.–7. kartītes `ui.js` (lessonNTrainingCards, lesson7/8ExerciseCards). Izdruka: `node courses/es/lessons/tools/dump.js N`.
+- <L> vārds tam pašam vācu vārdam: kursa saraksts `courses/<L>/work/out/<L>-*.tsv` (kolonna de) — `lk.py 'Apfel;Birne'`.
+- Formāts: `courses/<L>/lessons/lv/lesson-NN.json` un `page-<tēma>.json` = {id,title,subtitle,intro,sections:[{key,title,intro?,groups:[{title?,id?,items}]}]}; rinda {id,<L>,lv,ipa?,rule?}, piezīme {id,lv}, kartīte {type:'translate',lv,<L>,also?}, vingrinājums {type:'fill',<L>:'… ... …',answer}; LV tekstā <L> vārdi starp *zvaigznītēm*. Sadaļu atslēgas: teksts/dialogi, vardini, gramatika, izruna, vingrinajums, partulko.
+- Izruna (`ipa`) ar latviešu burtiem, uzsvērtā zilbe LIELIEM burtiem (kuČIjo, la manTHAna); variantam automātiski (`autoipa`: th → s).
+- Rīki (paraugs `courses/es/lessons/tools/`): `h.py` (R, N, T, F, G, S, conj, save, autoipa), `paraugs-l15.py` (vienas lekcijas skripts), `lk.py`, `dump.js`, `render.py` + `tpl.html` (pārskata lapa: LV + <L>, variantu rindas blakus, saites uz lekcijām), `pair.js` (vācu kursa LV ↔ citas valodas tulkojumi).
+- Pārbaude pirms rādīšanas: `courses/es/tools/check_lessons.py` (Hunspell <L>/variants/LV, struktūra, ¿?¡! pāri, id dublikāti, variantā nav vosotros, variants ≠ pamats, fill atbilde atbilst uzdevumam, vārdi ārpus A1/A2 — info) → 0 kļūdu; pārskata lapa bez horizontālas pārplūdes (playwright 1100 px un 390 px).
+- Commit pēc katras daļas; ja nav push tiesību — ielāps projektā (`git format-patch -1 | gzip -9 | base64`, `claude/<…>-patch-N.md`, pirms project_write failu izlasīt pilnībā).
+- Spāņu valodai: 21 lekcija + 6 lapas, ~3 200 LV teksti, ~81 000 zīmes; 1 darba diena (2026-12-22) pēc parauga apstiprināšanas.
+
+## 3.c posms — lekciju un lapu tulkošana no LV 31 valodā
+- Rīks `courses/es/tools/lesson_i18n.py`: `extract` (LV → `lessons/i18n/lv.json`, atslēga = sha1(teksts)[:12]) → tulkojums `i18n/<l>.json` → `check <l>` → `build <l>` (`lessons/<l>/`, `variants/<v>/lessons/<l>/`).
+- Tulko lv, title, subtitle, intro, ipa. Izrunu pārraksta ar mērķa valodas burtiem (kā vācu kursā Schule (šūle) → EN (shoo-luh)); salīdzinājumus ar latviešu valodu pielāgo; cilvēku vārdi — <L> formā (kirilicā/grieķu — transliterēti).
+- Pārtulko kartīšu tulkojumus vispirms ņem no vācu kursa (`pair.js`; spāņu EN: ~11 % zīmju), tad pielāgo vārdus un mūsdienīgos vārdus.
+- Viena valoda = viena saruna vai aģents (≤ 20 vienlaikus); pirmā EN kā paraugs. Sīki: projektā claude/UZDEVUMS-spanu-nodarbibas-tulkosana.md.
 
 ## 4. posms — katra izejas valoda pa vienai (32)
 - Sīki: projektā claude/spanu-valoda-4-posms-process.md; rīki `courses/es/tools` (work_file, show_work, apply_fixes, scan_format, spell, review_glosses, review_verbs_sentences, gen_verbs_verbecc, build_lang, build_verbs_lang, dump_glosses) — pielāgot <L>.
