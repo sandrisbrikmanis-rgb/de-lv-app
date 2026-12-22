@@ -59,7 +59,7 @@ for f in sorted(glob.glob(os.path.join(ES, 'lessons/lv/*.json'))):
                 if t != t.strip() or '  ' in t: err.append(f"{n} {var} {i['id']}: atstarpes")
                 esw |= set(WORD.findall(t))
             if i.get('type') == 'fill':
-                pat = re.escape(i['es']).replace(re.escape('...'), r'[^\W\d_]+')
+                pat = re.escape(i['es']).replace(re.escape('...'), r'[^\W\d_]+(?: [^\W\d_]+)?')
                 if i['es'].count('...') != 1 or not re.fullmatch(pat, i['answer']): err.append(f"{n} {var} {i['id']}: atbilde neatbilst uzdevumam")
             if var == 'MX' and any(re.search(r'\b(vosotr[oa]s|sois|vuestr\w+|os)\b', t, re.I) for t in es_texts({k: v for k, v in i.items() if k != 'lv'})): err.append(f"{n} MX {i['id']}: palicis vosotros")
         for t in lv_texts(D): lvw |= set(WORD.findall(t))

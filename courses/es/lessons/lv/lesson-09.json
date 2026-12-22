@@ -1,0 +1,557 @@
+{
+ "id": "lesson9",
+ "title": "Lekcija 9",
+ "subtitle": "Vairāki priekšmeti, este / aquel, vienskaitlis un daudzskaitlis",
+ "intro": "Devītā lekcija: lietvārdu daudzskaitlis, norādāmie vietniekvārdi este un aquel, vingrinājumi un pārtulkošana.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Aquí hay varios cuadernos.",
+       "lv": "Šeit atrodas vairākas burtnīcas."
+      },
+      {
+       "id": "d.2",
+       "es": "Allí hay varios lápices.",
+       "lv": "Tur atrodas vairāki zīmuļi."
+      },
+      {
+       "id": "d.3",
+       "es": "Cojo un cuaderno.",
+       "lv": "Es ņemu burtnīcu."
+      },
+      {
+       "id": "d.4",
+       "es": "Abro el cuaderno.",
+       "lv": "Es atveru burtnīcu."
+      },
+      {
+       "id": "d.5",
+       "es": "Cojo también un lápiz.",
+       "lv": "Es ņemu arī zīmuli."
+      },
+      {
+       "id": "d.6",
+       "es": "Le saco punta al lápiz.",
+       "lv": "Es uzasinu zīmuli."
+      },
+      {
+       "id": "d.7",
+       "es": "Me siento y escribo despacio.",
+       "lv": "Es apsēžos un rakstu lēni."
+      },
+      {
+       "id": "d.8",
+       "es": "Escribo rápido.",
+       "lv": "Es rakstu ātri."
+      },
+      {
+       "id": "d.9",
+       "es": "Ya no escribo.",
+       "lv": "Es vairs nerakstu."
+      },
+      {
+       "id": "d.10",
+       "es": "Cierro el cuaderno.",
+       "lv": "Es aiztaisu burtnīcu."
+      },
+      {
+       "id": "d.11",
+       "es": "Dejo el lápiz.",
+       "lv": "Es nolieku zīmuli."
+      },
+      {
+       "id": "d.12",
+       "es": "Estoy sentado tranquilamente.",
+       "lv": "Es sēžu mierīgi."
+      },
+      {
+       "id": "d.13",
+       "es": "Esta carta es larga.",
+       "lv": "Šī vēstule ir gara."
+      },
+      {
+       "id": "d.14",
+       "es": "Este libro es grueso.",
+       "lv": "Šī grāmata ir bieza."
+      },
+      {
+       "id": "d.15",
+       "es": "Este cuenco está limpio.",
+       "lv": "Šī bļoda ir tīra."
+      },
+      {
+       "id": "d.16",
+       "es": "Estas cartas son largas.",
+       "lv": "Šīs vēstules ir garas."
+      },
+      {
+       "id": "d.17",
+       "es": "Aquella carta es corta.",
+       "lv": "Tā vēstule ir īsa."
+      },
+      {
+       "id": "d.18",
+       "es": "Aquel libro es fino.",
+       "lv": "Tā grāmata ir plāna."
+      },
+      {
+       "id": "d.19",
+       "es": "Aquel cuenco está sucio.",
+       "lv": "Tā bļoda ir netīra."
+      },
+      {
+       "id": "d.20",
+       "es": "Aquellas cartas son cortas.",
+       "lv": "Tās vēstules ir īsas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "varios, varias",
+       "lv": "vairāki, vairākas",
+       "ipa": "BArjos, BArjas"
+      },
+      {
+       "id": "v.2",
+       "es": "también",
+       "lv": "arī",
+       "ipa": "tamBJEN"
+      },
+      {
+       "id": "v.3",
+       "es": "despacio",
+       "lv": "lēni",
+       "ipa": "desPAthjo"
+      },
+      {
+       "id": "v.4",
+       "es": "rápido",
+       "lv": "ātri",
+       "ipa": "RRApido"
+      },
+      {
+       "id": "v.5",
+       "es": "más",
+       "lv": "vairāk",
+       "ipa": "mas"
+      },
+      {
+       "id": "v.6",
+       "es": "ya no",
+       "lv": "vairs ne",
+       "ipa": "ja no"
+      },
+      {
+       "id": "v.7",
+       "es": "cerrar",
+       "lv": "aiztaisīt, aizvērt",
+       "ipa": "theRRAR"
+      },
+      {
+       "id": "v.8",
+       "es": "cierro",
+       "lv": "es aiztaisu",
+       "ipa": "THJErro"
+      },
+      {
+       "id": "v.9",
+       "es": "tranquilamente",
+       "lv": "mierīgi",
+       "ipa": "trankilaMENte"
+      },
+      {
+       "id": "v.10",
+       "es": "este, esta",
+       "lv": "šis, šī",
+       "ipa": "ESte, ESta"
+      },
+      {
+       "id": "v.11",
+       "es": "aquel, aquella",
+       "lv": "tas, tā (tālāk)",
+       "ipa": "aKEL, aKEja"
+      },
+      {
+       "id": "v.12",
+       "es": "la carta",
+       "lv": "vēstule",
+       "ipa": "la KARta"
+      },
+      {
+       "id": "v.13",
+       "es": "las cartas",
+       "lv": "vēstules",
+       "ipa": "las KARtas"
+      },
+      {
+       "id": "v.14",
+       "es": "largo",
+       "lv": "garš",
+       "ipa": "LARgo"
+      },
+      {
+       "id": "v.15",
+       "es": "corto",
+       "lv": "īss",
+       "ipa": "KORto"
+      },
+      {
+       "id": "v.16",
+       "es": "limpio",
+       "lv": "tīrs",
+       "ipa": "LIMpjo"
+      },
+      {
+       "id": "v.17",
+       "es": "sucio",
+       "lv": "netīrs",
+       "ipa": "SUthjo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Norādāmie vietniekvārdi",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*este* (šis) norāda uz to, kas ir tuvu, *aquel* (tas) — uz to, kas ir tālāk. Tie saskaņojas ar lietvārdu dzimtē un skaitlī. Ir arī *ese* (tas) — tam, kas ir tuvu klausītājam."
+      },
+      {
+       "id": "g1.2",
+       "es": "este, esta, estos, estas",
+       "lv": "šis, šī, šie, šīs"
+      },
+      {
+       "id": "g1.3",
+       "es": "aquel, aquella, aquellos, aquellas",
+       "lv": "tas, tā, tie, tās"
+      }
+     ]
+    },
+    {
+     "title": "Vienskaitlis",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "este lápiz",
+       "lv": "šis zīmulis"
+      },
+      {
+       "id": "g2.2",
+       "es": "aquella goma de borrar",
+       "lv": "tā dzēšgumija"
+      },
+      {
+       "id": "g2.3",
+       "es": "este cuaderno",
+       "lv": "šī burtnīca"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Spāņu valodā papildinātājam formas ir tās pašas: *Cojo este lápiz.*"
+      }
+     ],
+     "id": "g-vsk"
+    },
+    {
+     "title": "Daudzskaitlis",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "estos lápices",
+       "lv": "šie zīmuļi"
+      },
+      {
+       "id": "g3.2",
+       "es": "aquellas gomas de borrar",
+       "lv": "tās dzēšgumijas"
+      },
+      {
+       "id": "g3.3",
+       "es": "estos cuadernos",
+       "lv": "šīs burtnīcas"
+      }
+     ]
+    },
+    {
+     "title": "Artikulu nelieto",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ja lietvārda priekšā stāv norādāmais vietniekvārds vai skaitļa vārds, artikulu nelieto. Izņēmums: pēc *todos*, *todas* artikulu lieto."
+      },
+      {
+       "id": "g4.2",
+       "es": "muchos cuadernos, varios niños, algunos libros",
+       "lv": "daudz burtnīcu, vairāki bērni, dažas grāmatas"
+      },
+      {
+       "id": "g4.3",
+       "es": "este alumno, aquella alumna, esta ventana, aquellos cuchillos",
+       "lv": "šis skolnieks, tā skolniece, šis logs, tie naži"
+      },
+      {
+       "id": "g4.4",
+       "es": "todos los lápices",
+       "lv": "visi zīmuļi"
+      }
+     ]
+    },
+    {
+     "title": "*cerrar* — aiztaisīt",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Uzsvērtajā zilbē e vietā ir ie, tāpat kā *sentarse*."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo cierro",
+       "lv": "es aiztaisu"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú cierras",
+       "lv": "tu aiztaisi"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella cierra",
+       "lv": "viņš / viņa aiztaisa"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros cerramos",
+       "lv": "mēs aiztaisām"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros cerráis",
+       "lv": "jūs aiztaisāt"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas cierran",
+       "lv": "viņi / viņas aiztaisa"
+      }
+     ],
+     "id": "g-cerrar"
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vingrinājums",
+   "intro": "Pārveido teikumu: 1) viņš, 2) mēs, 3) lietvārds daudzskaitlī.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "es": "Cojo un cuaderno. → Coge un cuaderno. → Cogemos un cuaderno. → Cojo cuadernos.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.2",
+       "es": "Abro el cuaderno. → Abre el cuaderno. → Abrimos el cuaderno. → Abro los cuadernos.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.3",
+       "es": "Cojo también un lápiz. → Coge también un lápiz. → Cogemos también un lápiz. → Cojo también lápices.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.4",
+       "es": "Le saco punta al lápiz. → Le saca punta al lápiz. → Le sacamos punta al lápiz. → Les saco punta a los lápices.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.5",
+       "es": "Me siento y escribo despacio. → Se sienta y escribe despacio. → Nos sentamos y escribimos despacio. → Me siento y escribo despacio.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.6",
+       "es": "Escribo rápido. → Escribe rápido. → Escribimos rápido. → Escribo rápido.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.7",
+       "es": "Cierro el cuaderno. → Cierra el cuaderno. → Cerramos el cuaderno. → Cierro los cuadernos.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.8",
+       "es": "Dejo el lápiz. → Deja el lápiz. → Dejamos el lápiz. → Dejo los lápices.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      },
+      {
+       "id": "u.9",
+       "es": "Estoy sentado tranquilamente. → Está sentado tranquilamente. → Estamos sentados tranquilamente. → Estoy sentado tranquilamente.",
+       "lv": "es → viņš → mēs → lietvārds daudzskaitlī"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Meitene apsēžas un raksta vēstuli.",
+       "es": "La niña se sienta y escribe una carta."
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vai vēstule ir īsa?",
+       "es": "¿Es corta la carta?",
+       "also": [
+        "¿La carta es corta?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nē, vēstule nav īsa, tā ir gara.",
+       "es": "No, la carta no es corta, es larga."
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ko jūs darāt?",
+       "es": "¿Qué hacéis?",
+       "also": [
+        "¿Qué hacen ustedes?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mēs sēžam un lasām.",
+       "es": "Estamos sentados y leemos."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pablo, apsēdies un lasi!",
+       "es": "Pablo, ¡siéntate y lee!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Skolotāja kungs, apsēdieties un lasiet!",
+       "es": "Señor profesor, ¡siéntese y lea!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kā bērni raksta?",
+       "es": "¿Cómo escriben los niños?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vai viņi raksta ātri vai lēni?",
+       "es": "¿Escriben rápido o despacio?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Viņi raksta ļoti lēni.",
+       "es": "Escriben muy despacio."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kāds ir šis šķīvis?",
+       "es": "¿Cómo está este plato?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Šis šķīvis nav tīrs, tas ir netīrs.",
+       "es": "Este plato no está limpio, está sucio."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vai vēstules ir garas vai īsas?",
+       "es": "¿Las cartas son largas o cortas?",
+       "also": [
+        "¿Son largas o cortas las cartas?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ana, uzasini šo zīmuli!",
+       "es": "Ana, ¡sácale punta a este lápiz!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Skolotāja kungs, lūdzu, uzasiniet šo zīmuli!",
+       "es": "Señor profesor, ¡sáquele punta a este lápiz, por favor!"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Noliec to zīmuli!",
+       "es": "¡Deja aquel lápiz!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Aiztaisi logu!",
+       "es": "¡Cierra la ventana!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ko meitene beidzot dara?",
+       "es": "¿Qué hace la niña por fin?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Viņa aiztaisa logu un iziet ārā.",
+       "es": "Cierra la ventana y sale.",
+       "also": [
+        "Ella cierra la ventana y sale."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,695 @@
+{
+ "id": "lesson10",
+ "title": "Lekcija 10",
+ "subtitle": "ser un estar, poder, veselība, vecums un profesijas",
+ "intro": "Desmitā lekcija: ser un estar, poder, pavēles formas, veselība, vecums un profesijas.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo estoy sano.",
+       "lv": "Es esmu vesels."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú estás sano.",
+       "lv": "Tu esi vesels."
+      },
+      {
+       "id": "d.3",
+       "es": "Él está sano.",
+       "lv": "Viņš ir vesels."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella está sana.",
+       "lv": "Viņa ir vesela."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño está sano.",
+       "lv": "Bērns ir vesels."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros estamos sanos.",
+       "lv": "Mēs esam veseli."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros estáis sanos.",
+       "lv": "Jūs esat veseli."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos están sanos.",
+       "lv": "Viņi ir veseli."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo puedo trabajar.",
+       "lv": "Es varu strādāt."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú puedes trabajar.",
+       "lv": "Tu vari strādāt."
+      },
+      {
+       "id": "d.11",
+       "es": "Él puede trabajar.",
+       "lv": "Viņš var strādāt."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella puede trabajar.",
+       "lv": "Viņa var strādāt."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño puede trabajar.",
+       "lv": "Bērns var strādāt."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros podemos trabajar.",
+       "lv": "Mēs varam strādāt."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros podéis trabajar.",
+       "lv": "Jūs varat strādāt."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos pueden trabajar.",
+       "lv": "Viņi var strādāt."
+      },
+      {
+       "id": "d.17",
+       "es": "Óscar, ¡que estés sano!",
+       "lv": "Oskar, esi vesels!"
+      },
+      {
+       "id": "d.18",
+       "es": "Óscar y Pedro, ¡que estéis sanos!",
+       "lv": "Oskar un Pedro, esiet veseli!"
+      },
+      {
+       "id": "d.19",
+       "es": "Señora García, ¡que esté sana!",
+       "lv": "Garsijas kundze, esiet vesela!"
+      },
+      {
+       "id": "d.20",
+       "es": "Soy un niño.",
+       "lv": "Es esmu zēns."
+      },
+      {
+       "id": "d.21",
+       "es": "Eres una niña.",
+       "lv": "Tu esi meitene."
+      },
+      {
+       "id": "d.22",
+       "es": "Él es alumno.",
+       "lv": "Viņš ir skolnieks."
+      },
+      {
+       "id": "d.23",
+       "es": "Ella es alumna.",
+       "lv": "Viņa ir skolniece."
+      },
+      {
+       "id": "d.24",
+       "es": "¿Qué es el profesor? El profesor es un hombre.",
+       "lv": "Kas ir skolotājs? Skolotājs ir vīrietis."
+      },
+      {
+       "id": "d.25",
+       "es": "¿Quién es un hombre? El profesor es un hombre.",
+       "lv": "Kas ir vīrietis? Skolotājs ir vīrietis."
+      },
+      {
+       "id": "d.26",
+       "es": "¿Qué es la profesora? La profesora es una mujer.",
+       "lv": "Kas ir skolotāja? Skolotāja ir sieviete."
+      },
+      {
+       "id": "d.27",
+       "es": "¿Quién es una mujer? La profesora es una mujer.",
+       "lv": "Kas ir sieviete? Skolotāja ir sieviete."
+      },
+      {
+       "id": "d.28",
+       "es": "¿Quién está sano? Yo estoy sano. Nosotros estamos sanos.",
+       "lv": "Kas ir vesels? Es esmu vesels. Mēs esam veseli."
+      },
+      {
+       "id": "d.29",
+       "es": "¿Está sano el abuelo? No, el abuelo está enfermo. No puede trabajar.",
+       "lv": "Vai vectēvs ir vesels? Nē, vectēvs ir slims. Viņš nevar strādāt."
+      },
+      {
+       "id": "d.30",
+       "es": "La abuela está sana. Puede trabajar.",
+       "lv": "Vecmāmiņa ir vesela. Viņa var strādāt."
+      },
+      {
+       "id": "d.31",
+       "es": "Luis y Pedro, ¿estáis sanos? Sí, estamos sanos. Podemos estudiar con aplicación.",
+       "lv": "Luis un Pedro, vai jūs esat veseli? Jā, mēs esam veseli. Mēs varam čakli mācīties."
+      },
+      {
+       "id": "d.32",
+       "es": "Todos los niños están sanos. Pueden estudiar con aplicación.",
+       "lv": "Visi bērni ir veseli. Viņi var čakli mācīties."
+      },
+      {
+       "id": "d.33",
+       "es": "Adrián, ¿cuántos años tienes? Tengo diez años.",
+       "lv": "Adrian, cik tev ir gadu? Man ir desmit gadu."
+      },
+      {
+       "id": "d.34",
+       "es": "¿Cuántos años tiene Ana? Ana tiene ocho años.",
+       "lv": "Cik gadu ir Anai? Anai ir astoņi gadi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "sano",
+       "lv": "vesels",
+       "ipa": "SAno"
+      },
+      {
+       "id": "v.2",
+       "es": "estoy sano",
+       "lv": "es esmu vesels",
+       "ipa": "esTOI SAno"
+      },
+      {
+       "id": "v.3",
+       "es": "estás",
+       "lv": "tu esi",
+       "ipa": "esTAS"
+      },
+      {
+       "id": "v.4",
+       "es": "estamos",
+       "lv": "mēs esam",
+       "ipa": "esTAmos"
+      },
+      {
+       "id": "v.5",
+       "es": "estáis",
+       "lv": "jūs esat",
+       "ipa": "esTAIS"
+      },
+      {
+       "id": "v.6",
+       "es": "poder",
+       "lv": "varēt",
+       "ipa": "poDER"
+      },
+      {
+       "id": "v.7",
+       "es": "puedo",
+       "lv": "es varu",
+       "ipa": "PUEdo"
+      },
+      {
+       "id": "v.8",
+       "es": "puedes",
+       "lv": "tu vari",
+       "ipa": "PUEdes"
+      },
+      {
+       "id": "v.9",
+       "es": "puede",
+       "lv": "viņš var",
+       "ipa": "PUEde"
+      },
+      {
+       "id": "v.10",
+       "es": "podemos",
+       "lv": "mēs varam",
+       "ipa": "poDEmos"
+      },
+      {
+       "id": "v.11",
+       "es": "podéis",
+       "lv": "jūs varat",
+       "ipa": "poDEIS"
+      },
+      {
+       "id": "v.12",
+       "es": "pueden",
+       "lv": "viņi var",
+       "ipa": "PUEden"
+      },
+      {
+       "id": "v.13",
+       "es": "¡que estés sano!",
+       "lv": "esi vesels!",
+       "ipa": "ke esTES SAno"
+      },
+      {
+       "id": "v.14",
+       "es": "¡que estéis sanos!",
+       "lv": "esiet veseli!",
+       "ipa": "ke esTEIS SAnos"
+      },
+      {
+       "id": "v.15",
+       "es": "¡que esté sano!",
+       "lv": "esiet vesels! (pieklājīgi)",
+       "ipa": "ke esTE SAno"
+      },
+      {
+       "id": "v.16",
+       "es": "el niño",
+       "lv": "zēns; bērns",
+       "ipa": "el NIņo"
+      },
+      {
+       "id": "v.17",
+       "es": "el hombre",
+       "lv": "vīrs, vīrietis",
+       "ipa": "el OMbre"
+      },
+      {
+       "id": "v.18",
+       "es": "la mujer",
+       "lv": "sieva, sieviete",
+       "ipa": "la muHER"
+      },
+      {
+       "id": "v.19",
+       "es": "el abuelo",
+       "lv": "vectēvs",
+       "ipa": "el aBUElo"
+      },
+      {
+       "id": "v.20",
+       "es": "la abuela",
+       "lv": "vecmāmiņa",
+       "ipa": "la aBUEla"
+      },
+      {
+       "id": "v.21",
+       "es": "enfermo",
+       "lv": "slims",
+       "ipa": "enFERmo"
+      },
+      {
+       "id": "v.22",
+       "es": "aplicado",
+       "lv": "čakls",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.23",
+       "es": "con aplicación",
+       "lv": "čakli",
+       "ipa": "kon aplikaTHJON"
+      },
+      {
+       "id": "v.24",
+       "es": "estudiar",
+       "lv": "mācīties",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.25",
+       "es": "viejo",
+       "lv": "vecs",
+       "ipa": "BJEho"
+      },
+      {
+       "id": "v.26",
+       "es": "el año",
+       "lv": "gads",
+       "ipa": "el Aņo"
+      },
+      {
+       "id": "v.27",
+       "es": "los años",
+       "lv": "gadi",
+       "ipa": "los Aņos"
+      },
+      {
+       "id": "v.28",
+       "es": "¿cuántos años tienes?",
+       "lv": "cik tev ir gadu?",
+       "ipa": "KUANtos Aņos TJEnes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Latviešu o bieži izrunā kā divskani uo. Spāņu o vienmēr skan tīri, kā vārdos „fonds”, „foto”: *poder* (poDER), *todo* (TOdo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Spāņu patskaņiem nav garuma: visi patskaņi ir īsi, arī uzsvērtajā zilbē: *sano* (SAno), *año* (Aņo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "e vienmēr izrunā vidēji — ne šauri, ne plati: *enfermo* (enFERmo), *mujer* (muHER)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Divskani ue izrunā vienā zilbē: *puedo* (PUEdo), *abuelo* (aBUElo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*ser* un *estar*",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Latviešu „būt” spāniski ir divi darbības vārdi. *ser* — kas kāds ir (cilvēks, profesija, pastāvīga īpašība): *Soy un niño. Es alumno.* *estar* — kā jūtas vai kur atrodas: *Estoy sano. El abuelo está enfermo.*"
+      }
+     ]
+    },
+    {
+     "title": "*ser* — tagadne",
+     "items": [
+      {
+       "id": "g2.1",
+       "es": "yo soy",
+       "lv": "es esmu"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú eres",
+       "lv": "tu esi"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella es",
+       "lv": "viņš / viņa ir"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros somos",
+       "lv": "mēs esam"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros sois",
+       "lv": "jūs esat"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas son",
+       "lv": "viņi / viņas ir"
+      }
+     ],
+     "id": "g-ser"
+    },
+    {
+     "title": "*estar* — tagadne",
+     "items": [
+      {
+       "id": "g3.1",
+       "es": "yo estoy",
+       "lv": "es esmu"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú estás",
+       "lv": "tu esi"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella está",
+       "lv": "viņš / viņa ir"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros estamos",
+       "lv": "mēs esam"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros estáis",
+       "lv": "jūs esat"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas están",
+       "lv": "viņi / viņas ir"
+      }
+     ],
+     "id": "g-estar"
+    },
+    {
+     "title": "*ser* — pavēle",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡sé!, ¡sed!, ¡sea!",
+       "lv": "esi!, esiet! (draugiem), esiet! (pieklājīgi)"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Novēlējumu „esi vesels!” spāniski saka ar *que*: *¡Que estés sano!* Šo formu pagaidām iemācies kā frāzi."
+      }
+     ],
+     "id": "g-imp"
+    },
+    {
+     "title": "*poder* — varēt",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "*poder* loka neregulāri: uzsvērtajā zilbē o vietā ir ue."
+      },
+      {
+       "id": "g5.1",
+       "es": "yo puedo",
+       "lv": "es varu"
+      },
+      {
+       "id": "g5.2",
+       "es": "tú puedes",
+       "lv": "tu vari"
+      },
+      {
+       "id": "g5.3",
+       "es": "él / ella puede",
+       "lv": "viņš / viņa var"
+      },
+      {
+       "id": "g5.4",
+       "es": "nosotros podemos",
+       "lv": "mēs varam"
+      },
+      {
+       "id": "g5.5",
+       "es": "vosotros podéis",
+       "lv": "jūs varat"
+      },
+      {
+       "id": "g5.6",
+       "es": "ellos / ellas pueden",
+       "lv": "viņi / viņas var"
+      }
+     ],
+     "id": "g-poder"
+    },
+    {
+     "title": "Vecums",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Vecumu spāniski izsaka ar *tener* — „būt kam”: *Tengo diez años.* — Man ir desmit gadu. *tener* pilnībā mācīsies 11. lekcijā."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vai tu esi vesels?",
+       "es": "¿Estás sano?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jā, es esmu vesels.",
+       "es": "Sí, estoy sano.",
+       "also": [
+        "Sí, yo estoy sano."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Vai Pablo ir vesels?",
+       "es": "¿Está sano Pablo?",
+       "also": [
+        "¿Pablo está sano?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nē, Pablo nav vesels, viņš ir slims.",
+       "es": "No, Pablo no está sano, está enfermo."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vai viņš var strādāt?",
+       "es": "¿Puede trabajar?",
+       "also": [
+        "¿Puede él trabajar?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nē, viņš nevar strādāt.",
+       "es": "No, no puede trabajar."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Vai vectēvs ir vecs?",
+       "es": "¿Es viejo el abuelo?",
+       "also": [
+        "¿El abuelo es viejo?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jā, viņš ir ļoti vecs.",
+       "es": "Sí, es muy viejo."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vectēvs un vecmāmiņa ir ļoti veci.",
+       "es": "El abuelo y la abuela son muy viejos."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Cik vecs ir Adrians?",
+       "es": "¿Cuántos años tiene Adrián?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adrians ir deviņus gadus vecs.",
+       "es": "Adrián tiene nueve años."
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kas tu esi?",
+       "es": "¿Quién eres?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Es esmu vīrietis.",
+       "es": "Soy un hombre."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Vai viņš ir skolotājs?",
+       "es": "¿Es profesor?",
+       "also": [
+        "¿Él es profesor?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nē, viņš ir strādnieks.",
+       "es": "No, es obrero."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kas ir skolotājs?",
+       "es": "¿Qué es el profesor?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Skolotājs ir vīrietis.",
+       "es": "El profesor es un hombre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kas ir skolotāja?",
+       "es": "¿Qué es la profesora?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Skolotāja ir sieviete.",
+       "es": "La profesora es una mujer."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kas var strādāt?",
+       "es": "¿Quién puede trabajar?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mēs visi varam strādāt.",
+       "es": "Todos podemos trabajar."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

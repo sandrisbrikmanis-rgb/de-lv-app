@@ -1,0 +1,793 @@
+{
+ "id": "lesson8",
+ "title": "Lekcija 8",
+ "subtitle": "Atgriezeniskie darbības vārdi, e → i / ie un a pirms cilvēkiem",
+ "intro": "Astotā lekcija: atgriezeniskie darbības vārdi, e → i un e → ie, a pirms cilvēkiem un profesijas.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "El profesor viene. Todos los alumnos se levantan y saludan al profesor. Dicen: «¡Buenos días, señor profesor!».",
+       "lv": "Skolotājs nāk. Visi skolnieki pieceļas un sveicina skolotāju. Viņi saka: „Labrīt, skolotāja kungs!”"
+      },
+      {
+       "id": "d.2",
+       "es": "El profesor saluda a los alumnos y dice: «Niños, ¡sentaos!».",
+       "lv": "Skolotājs sveicina skolniekus un saka: „Bērni, sēstieties!”"
+      },
+      {
+       "id": "d.3",
+       "es": "Los alumnos se sientan y cogen los libros y los cuadernos.",
+       "lv": "Skolnieki apsēžas un ņem grāmatas un burtnīcas."
+      },
+      {
+       "id": "d.4",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "lv": "Skolotājs jautā skolniekiem, bet Pablo runā ļoti klusi."
+      },
+      {
+       "id": "d.5",
+       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "lv": "Skolotājs saka: „Pablo, nerunā klusi, runā skaļi!”"
+      },
+      {
+       "id": "d.6",
+       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "lv": "Tagad Pablo runā skaļi, visi skolnieki runā skaļi."
+      },
+      {
+       "id": "d.7",
+       "es": "El profesor dice: «Luis, ¡coge el libro y lee!».",
+       "lv": "Skolotājs saka: „Luis, ņem grāmatu un lasi!”"
+      },
+      {
+       "id": "d.8",
+       "es": "Luis no lee bien, lee mal.",
+       "lv": "Luiss nelasa labi, viņš lasa slikti."
+      },
+      {
+       "id": "d.9",
+       "es": "Dos alumnos no leen en voz alta. Leen en voz baja.",
+       "lv": "Divi skolnieki nelasa skaļi. Viņi lasa klusi."
+      },
+      {
+       "id": "d.10",
+       "es": "El profesor dice: «¡Leed en voz alta y claro!».",
+       "lv": "Skolotājs saka: „Lasiet skaļi un skaidri!”"
+      },
+      {
+       "id": "d.11",
+       "es": "Ahora todos los alumnos leen en voz alta y claro.",
+       "lv": "Tagad visi skolnieki lasa skaļi un skaidri."
+      },
+      {
+       "id": "d.12",
+       "es": "Después los alumnos escriben.",
+       "lv": "Tad skolnieki raksta."
+      },
+      {
+       "id": "d.13",
+       "es": "Por fin el profesor cuenta una historia y los alumnos escuchan.",
+       "lv": "Beidzot skolotājs stāsta, un skolnieki klausās."
+      },
+      {
+       "id": "d.14",
+       "es": "Es el obrero. Son dos obreros.",
+       "lv": "Tas ir strādnieks. Tie ir divi strādnieki."
+      },
+      {
+       "id": "d.15",
+       "es": "Es el molinero. Son tres molineros.",
+       "lv": "Tas ir dzirnavnieks. Tie ir trīs dzirnavnieki."
+      },
+      {
+       "id": "d.16",
+       "es": "Es el carpintero. Son algunos carpinteros.",
+       "lv": "Tas ir galdnieks. Tie ir daži galdnieki."
+      },
+      {
+       "id": "d.17",
+       "es": "Es el panadero. Son muchos panaderos.",
+       "lv": "Tas ir maiznieks. Tie ir daudzi maiznieki."
+      },
+      {
+       "id": "d.18",
+       "es": "Es el sastre. Son los sastres.",
+       "lv": "Tas ir drēbnieks. Tie ir drēbnieki."
+      },
+      {
+       "id": "d.19",
+       "es": "Es el jardinero. Son los jardineros.",
+       "lv": "Tas ir dārznieks. Tie ir dārznieki."
+      },
+      {
+       "id": "d.20",
+       "es": "Es un zapatero. Son zapateros.",
+       "lv": "Tas ir kurpnieks. Tie ir kurpnieki."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "todos",
+       "lv": "visi",
+       "ipa": "TOdos"
+      },
+      {
+       "id": "v.2",
+       "es": "levantarse",
+       "lv": "piecelties",
+       "ipa": "lebanTARse"
+      },
+      {
+       "id": "v.3",
+       "es": "se levantan",
+       "lv": "pieceļas",
+       "ipa": "se leBANtan"
+      },
+      {
+       "id": "v.4",
+       "es": "saludar",
+       "lv": "sveicināt",
+       "ipa": "saluDAR"
+      },
+      {
+       "id": "v.5",
+       "es": "buenos días",
+       "lv": "labrīt",
+       "ipa": "BUEnos DIas"
+      },
+      {
+       "id": "v.6",
+       "es": "bueno",
+       "lv": "labs",
+       "ipa": "BUEno"
+      },
+      {
+       "id": "v.7",
+       "es": "la mañana",
+       "lv": "rīts",
+       "ipa": "la maŅAna"
+      },
+      {
+       "id": "v.8",
+       "es": "el señor",
+       "lv": "kungs",
+       "ipa": "el seŅOR"
+      },
+      {
+       "id": "v.9",
+       "es": "los niños",
+       "lv": "bērni",
+       "ipa": "los NIņos"
+      },
+      {
+       "id": "v.10",
+       "es": "¡sentaos!",
+       "lv": "sēstieties!",
+       "ipa": "senTAos"
+      },
+      {
+       "id": "v.11",
+       "es": "se sientan",
+       "lv": "viņi apsēžas",
+       "ipa": "se SJENtan"
+      },
+      {
+       "id": "v.12",
+       "es": "decir",
+       "lv": "teikt",
+       "ipa": "deTHIR"
+      },
+      {
+       "id": "v.13",
+       "es": "dice",
+       "lv": "saka",
+       "ipa": "DIthe"
+      },
+      {
+       "id": "v.14",
+       "es": "hablar",
+       "lv": "runāt",
+       "ipa": "aBLAR"
+      },
+      {
+       "id": "v.15",
+       "es": "habla",
+       "lv": "viņš runā",
+       "ipa": "Abla"
+      },
+      {
+       "id": "v.16",
+       "es": "muy",
+       "lv": "ļoti",
+       "ipa": "mui"
+      },
+      {
+       "id": "v.17",
+       "es": "en voz baja",
+       "lv": "klusi",
+       "ipa": "en both BAha"
+      },
+      {
+       "id": "v.18",
+       "es": "en voz alta",
+       "lv": "skaļi",
+       "ipa": "en both ALta"
+      },
+      {
+       "id": "v.19",
+       "es": "ahora",
+       "lv": "tagad",
+       "ipa": "aOra"
+      },
+      {
+       "id": "v.20",
+       "es": "leer",
+       "lv": "lasīt",
+       "ipa": "leER"
+      },
+      {
+       "id": "v.21",
+       "es": "¡lee!",
+       "lv": "lasi!",
+       "ipa": "LEe"
+      },
+      {
+       "id": "v.22",
+       "es": "claro",
+       "lv": "skaidri, saprotami",
+       "ipa": "KLAro"
+      },
+      {
+       "id": "v.23",
+       "es": "escribir",
+       "lv": "rakstīt",
+       "ipa": "eskriBIR"
+      },
+      {
+       "id": "v.24",
+       "es": "por fin",
+       "lv": "beidzot",
+       "ipa": "por fin"
+      },
+      {
+       "id": "v.25",
+       "es": "contar",
+       "lv": "stāstīt; arī skaitīt",
+       "ipa": "konTAR"
+      },
+      {
+       "id": "v.26",
+       "es": "la historia",
+       "lv": "stāsts",
+       "ipa": "la isTORja"
+      },
+      {
+       "id": "v.27",
+       "es": "escuchar",
+       "lv": "klausīties",
+       "ipa": "eskuČAR"
+      },
+      {
+       "id": "v.28",
+       "es": "escuchan",
+       "lv": "viņi klausās",
+       "ipa": "esKUčan"
+      },
+      {
+       "id": "v.29",
+       "es": "muchos",
+       "lv": "daudzi",
+       "ipa": "MUčos"
+      },
+      {
+       "id": "v.30",
+       "es": "el obrero",
+       "lv": "strādnieks",
+       "ipa": "el oBREro"
+      },
+      {
+       "id": "v.31",
+       "es": "el molinero",
+       "lv": "dzirnavnieks",
+       "ipa": "el moliNEro"
+      },
+      {
+       "id": "v.32",
+       "es": "el carpintero",
+       "lv": "galdnieks",
+       "ipa": "el karpinTEro"
+      },
+      {
+       "id": "v.33",
+       "es": "el panadero",
+       "lv": "maiznieks",
+       "ipa": "el panaDEro"
+      },
+      {
+       "id": "v.34",
+       "es": "el sastre",
+       "lv": "drēbnieks",
+       "ipa": "el SAStre"
+      },
+      {
+       "id": "v.35",
+       "es": "el jardinero",
+       "lv": "dārznieks",
+       "ipa": "el hardiNEro"
+      },
+      {
+       "id": "v.36",
+       "es": "el zapatero",
+       "lv": "kurpnieks",
+       "ipa": "el thapaTEro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burti ll un y patskaņa priekšā skan gandrīz kā latviešu j: *muy* (mui) beigās skan kā i."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burts h neskan arī vārda vidū: *ahora* (aOra)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtus c pirms e un i un z Spānijā izrunā kā th: *decir* (deTHIR), *voz* (both), *zapatero* (thapaTEro)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Divi patskaņi blakus parasti ir divās zilbēs: *leer* (le-ER), *lee* (LE-e)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. e → i un e → ie",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Dažiem darbības vārdiem uzsvērtajā zilbē e vietā ir i vai ie. Formās *nosotros* un *vosotros* uzsvars ir uz galotnes, un e paliek."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo digo",
+       "lv": "es saku"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú dices",
+       "lv": "tu saki"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella dice",
+       "lv": "viņš / viņa saka"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros decimos",
+       "lv": "mēs sakām"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros decís",
+       "lv": "jūs sakāt"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas dicen",
+       "lv": "viņi / viņas saka"
+      },
+      {
+       "id": "g1.7",
+       "lv": "*decir* ir neregulārs: *yo digo*. Tāpat e → ie: *sentarse* — *me siento*, *te sientas* (6. lekcija)."
+      }
+     ],
+     "id": "g-decir"
+    },
+    {
+     "title": "2. Darbības vārdi ar -ir",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Darbības vārdiem ar -ir galotnes ir -o, -es, -e, -imos, -ís, -en."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo escribo",
+       "lv": "es rakstu"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú escribes",
+       "lv": "tu raksti"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella escribe",
+       "lv": "viņš / viņa raksta"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros escribimos",
+       "lv": "mēs rakstām"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros escribís",
+       "lv": "jūs rakstāt"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas escriben",
+       "lv": "viņi / viņas raksta"
+      }
+     ],
+     "id": "g-ir"
+    },
+    {
+     "title": "3. Atgriezeniskie darbības vārdi",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Latviešu valodā atgriezeniskajiem darbības vārdiem ir sava galotne: celties, ceļas. Spāniski darbības vārdam pievieno *me, te, se, nos, os, se* — tāpat kā *sentarse* 6. lekcijā."
+      },
+      {
+       "id": "g3.1",
+       "es": "yo me levanto",
+       "lv": "es pieceļos"
+      },
+      {
+       "id": "g3.2",
+       "es": "tú te levantas",
+       "lv": "tu piecelies"
+      },
+      {
+       "id": "g3.3",
+       "es": "él / ella se levanta",
+       "lv": "viņš / viņa pieceļas"
+      },
+      {
+       "id": "g3.4",
+       "es": "nosotros nos levantamos",
+       "lv": "mēs pieceļamies"
+      },
+      {
+       "id": "g3.5",
+       "es": "vosotros os levantáis",
+       "lv": "jūs pieceļaties"
+      },
+      {
+       "id": "g3.6",
+       "es": "ellos / ellas se levantan",
+       "lv": "viņi / viņas pieceļas"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Pavēlē *te, os, se* raksta kopā ar darbības vārdu: *¡siéntate!* (tu), *¡sentaos!* (jūs), *¡siéntese!* (Jūs, pieklājīgi)."
+      }
+     ],
+     "id": "g-refl"
+    },
+    {
+     "title": "4. Pavēle",
+     "items": [
+      {
+       "id": "g4.1",
+       "es": "¡habla!, ¡lee!, ¡escribe!, ¡di!",
+       "lv": "runā!, lasi!, raksti!, saki!"
+      },
+      {
+       "id": "g4.2",
+       "es": "¡hablad!, ¡leed!, ¡escribid!, ¡decid!",
+       "lv": "runājiet!, lasiet!, rakstiet!, sakiet!"
+      },
+      {
+       "id": "g4.3",
+       "lv": "Noliegtai pavēlei ir cita forma: *¡No hables bajo!* — Nerunā klusi! Šo formu pagaidām iemācies kā frāzi."
+      }
+     ],
+     "id": "g-pav"
+    },
+    {
+     "title": "5. *contar* — skaitīt un stāstīt",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*contar* nozīmē gan skaitīt, gan stāstīt: *cuenta los platos* — skaita šķīvjus; *cuenta una historia* — stāsta stāstu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vingrinājums",
+   "intro": "Pirms cilvēka liek *a* (*al*, *a la*), pirms lietas — tikai artikulu.",
+   "groups": [
+    {
+     "title": "Ieliec *al*, *a la*, *el* vai *la*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "es": "El niño saluda ... profesor.",
+       "answer": "El niño saluda al profesor."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "es": "El niño saluda ... profesora.",
+       "answer": "El niño saluda a la profesora."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "es": "El niño saluda ... joven.",
+       "answer": "El niño saluda a la joven."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "es": "El niño saluda ... alumno.",
+       "answer": "El niño saluda al alumno."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "es": "El niño saluda ... alumna.",
+       "answer": "El niño saluda a la alumna."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "es": "El alumno coge ... cubo.",
+       "answer": "El alumno coge el cubo."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "es": "El alumno coge ... plato.",
+       "answer": "El alumno coge el plato."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "es": "El alumno coge ... martillo.",
+       "answer": "El alumno coge el martillo."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "es": "El alumno coge ... llave.",
+       "answer": "El alumno coge la llave."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "es": "El alumno coge ... cuenco.",
+       "answer": "El alumno coge el cuenco."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "es": "El alumno coge ... aguja.",
+       "answer": "El alumno coge la aguja."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "es": "El alumno coge ... cuchillo.",
+       "answer": "El alumno coge el cuchillo."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "es": "El alumno coge ... espejo.",
+       "answer": "El alumno coge el espejo."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "es": "El alumno coge ... libro.",
+       "answer": "El alumno coge el libro."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "es": "El alumno coge ... cuaderno.",
+       "answer": "El alumno coge el cuaderno."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "es": "El alumno coge ... lápiz.",
+       "answer": "El alumno coge el lápiz."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "es": "El alumno coge ... bolígrafo.",
+       "answer": "El alumno coge el bolígrafo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Sveicini skolotāju un skolotāju!",
+       "es": "¡Saluda al profesor y a la profesora!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ko tu sveicini?",
+       "es": "¿A quién saludas?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Es sveicinu jaunieti.",
+       "es": "Saludo a la joven.",
+       "also": [
+        "Yo saludo a la joven."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Atveriet visus logus!",
+       "es": "¡Abrid todas las ventanas!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mēs atveram visus logus.",
+       "es": "Abrimos todas las ventanas.",
+       "also": [
+        "Nosotros abrimos todas las ventanas."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Vai tu atvēri logu?",
+       "es": "¿Has abierto la ventana?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nē, es neatvēru logu.",
+       "es": "No, no he abierto la ventana."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Visi skolnieki apsēžas.",
+       "es": "Todos los alumnos se sientan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Pablo, sēdies!",
+       "es": "Pablo, ¡siéntate!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Bērni, sēdieties!",
+       "es": "Niños, ¡sentaos!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Nerunā klusi!",
+       "es": "¡No hables bajo!",
+       "also": [
+        "¡No hables en voz baja!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kā viņš runā?",
+       "es": "¿Cómo habla?",
+       "also": [
+        "¿Cómo habla él?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Visi skolnieki runā skaļi.",
+       "es": "Todos los alumnos hablan alto.",
+       "also": [
+        "Todos los alumnos hablan en voz alta."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kas lasa skaļi?",
+       "es": "¿Quién lee en voz alta?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Skolniece lasa skaļi un skaidri.",
+       "es": "La alumna lee en voz alta y claro."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Lasi labi!",
+       "es": "¡Lee bien!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Lasiet labi!",
+       "es": "¡Leed bien!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Luiss raksta labi, bet Ana raksta slikti.",
+       "es": "Luis escribe bien, pero Ana escribe mal."
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Garsijas kundze, lūdzu, dziediet dziesmu!",
+       "es": "Señora García, ¡cante una canción, por favor!"
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Skolotāja kungs, lūdzu, sēdieties!",
+       "es": "Señor profesor, ¡siéntese, por favor!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

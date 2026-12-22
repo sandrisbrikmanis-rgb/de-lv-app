@@ -1,0 +1,715 @@
+{
+ "id": "lesson12",
+ "title": "Lekcija 12",
+ "subtitle": "Salīdzināmās pakāpes, que / como, vecums, īpašības vārdi un krāsas",
+ "intro": "Divpadsmitā lekcija: salīdzināmās pakāpes, que un como, vecums, īpašības vārdi un krāsas.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogi / teikumi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "¿Cómo te llamas? Me llamo Luis Hoyos.",
+       "lv": "Kā tevi sauc? Mani sauc Luiss Hojoss."
+      },
+      {
+       "id": "d.2",
+       "es": "¿Cuántos hermanos tienes, Luis? Tengo un hermano.",
+       "lv": "Cik tev ir brāļu, Luis? Man ir viens brālis."
+      },
+      {
+       "id": "d.3",
+       "es": "¿Cómo se llama? Se llama Mario.",
+       "lv": "Kā viņu sauc? Viņu sauc Mario."
+      },
+      {
+       "id": "d.4",
+       "es": "¿Es alto Mario? No, es más bajo que yo.",
+       "lv": "Vai Mario ir liels? Nē, viņš ir mazāks par mani."
+      },
+      {
+       "id": "d.5",
+       "es": "¿Cuántos años tienes? Tengo doce años.",
+       "lv": "Cik tev ir gadu? Man ir divpadsmit gadu."
+      },
+      {
+       "id": "d.6",
+       "es": "¿Cuántos años tiene Mario? Mario tiene diez años.",
+       "lv": "Cik gadu ir Mario? Mario ir desmit gadu."
+      },
+      {
+       "id": "d.7",
+       "es": "¿Cuántas hermanas tienes? Tengo dos hermanas.",
+       "lv": "Cik tev ir māsu? Man ir divas māsas."
+      },
+      {
+       "id": "d.8",
+       "es": "¿Cómo se llaman? Se llaman Isabel e Inés.",
+       "lv": "Kā viņas sauc? Viņas sauc Izabela un Inesa."
+      },
+      {
+       "id": "d.9",
+       "es": "Inés es mayor que yo; tiene trece años.",
+       "lv": "Inesa ir vecāka par mani; viņai ir trīspadsmit gadu."
+      },
+      {
+       "id": "d.10",
+       "es": "Tiene la misma edad que mi primo.",
+       "lv": "Viņa ir tikpat veca kā mans brālēns."
+      },
+      {
+       "id": "d.11",
+       "es": "¿Quién es el mayor? La abuela es la mayor.",
+       "lv": "Kas ir visvecākais? Vecmāmiņa ir visvecākā."
+      },
+      {
+       "id": "d.12",
+       "es": "¿Quién es mayor, la profesora o el profesor?",
+       "lv": "Kas ir vecāks, skolotāja vai skolotājs?"
+      },
+      {
+       "id": "d.13",
+       "es": "La profesora tiene la misma edad que el profesor.",
+       "lv": "Skolotāja ir tikpat veca kā skolotājs."
+      },
+      {
+       "id": "d.14",
+       "es": "¿Quién es la menor? Isabel es la menor.",
+       "lv": "Kas ir visjaunākā? Izabela ir visjaunākā."
+      },
+      {
+       "id": "d.15",
+       "es": "El hermano es perezoso, pero la hermana es aplicada.",
+       "lv": "Brālis ir slinks, bet māsa ir čakla."
+      },
+      {
+       "id": "d.16",
+       "es": "El alumno es bajo, pero el profesor es alto.",
+       "lv": "Skolnieks ir mazs, bet skolotājs ir liels."
+      },
+      {
+       "id": "d.17",
+       "es": "La alumna es joven, pero la profesora es mayor.",
+       "lv": "Skolniece ir jauna, bet skolotāja ir veca."
+      },
+      {
+       "id": "d.18",
+       "es": "El hijo está sano, pero la hija está enferma.",
+       "lv": "Dēls ir vesels, bet meita ir slima."
+      },
+      {
+       "id": "d.19",
+       "es": "El bolígrafo es azul, el lápiz es marrón.",
+       "lv": "Pildspalva ir zila, zīmulis ir brūns."
+      },
+      {
+       "id": "d.20",
+       "es": "La regla es amarilla, la goma de borrar es gris.",
+       "lv": "Lineāls ir dzeltens, dzēšgumija ir pelēka."
+      },
+      {
+       "id": "d.21",
+       "es": "El árbol es verde, la flor es roja.",
+       "lv": "Koks ir zaļš, puķe ir sarkana."
+      },
+      {
+       "id": "d.22",
+       "es": "La tinta es negra, la tiza es blanca.",
+       "lv": "Tinte ir melna, krīts ir balts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Vārdi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "llamarse",
+       "lv": "saukties",
+       "ipa": "jaMARse"
+      },
+      {
+       "id": "v.2",
+       "es": "¿cómo te llamas?",
+       "lv": "kā tevi sauc?",
+       "ipa": "KOmo te JAmas"
+      },
+      {
+       "id": "v.3",
+       "es": "me llamo",
+       "lv": "mani sauc",
+       "ipa": "me JAmo"
+      },
+      {
+       "id": "v.4",
+       "es": "el hoyo",
+       "lv": "bedre",
+       "ipa": "el Ojo"
+      },
+      {
+       "id": "v.5",
+       "es": "¿cuántos?, ¿cuántas?",
+       "lv": "cik?",
+       "ipa": "KUANtos, KUANtas"
+      },
+      {
+       "id": "v.6",
+       "es": "alto",
+       "lv": "liels, garš (augumā)",
+       "ipa": "ALto"
+      },
+      {
+       "id": "v.7",
+       "es": "bajo",
+       "lv": "mazs (augumā)",
+       "ipa": "BAho"
+      },
+      {
+       "id": "v.8",
+       "es": "más bajo que yo",
+       "lv": "mazāks par mani",
+       "ipa": "mas BAho ke jo"
+      },
+      {
+       "id": "v.9",
+       "es": "mayor",
+       "lv": "vecāks",
+       "ipa": "maJOR"
+      },
+      {
+       "id": "v.10",
+       "es": "joven",
+       "lv": "jauns",
+       "ipa": "HOben"
+      },
+      {
+       "id": "v.11",
+       "es": "menor",
+       "lv": "jaunāks",
+       "ipa": "meNOR"
+      },
+      {
+       "id": "v.12",
+       "es": "la misma edad que",
+       "lv": "tikpat vecs kā",
+       "ipa": "la MISma eDAD ke"
+      },
+      {
+       "id": "v.13",
+       "es": "mi",
+       "lv": "mans, mana",
+       "ipa": "mi"
+      },
+      {
+       "id": "v.14",
+       "es": "el primo",
+       "lv": "brālēns",
+       "ipa": "el PRImo"
+      },
+      {
+       "id": "v.15",
+       "es": "el mayor, la mayor",
+       "lv": "visvecākais, visvecākā",
+       "ipa": "el maJOR, la maJOR"
+      },
+      {
+       "id": "v.16",
+       "es": "el menor, la menor",
+       "lv": "visjaunākais, visjaunākā",
+       "ipa": "el meNOR, la meNOR"
+      },
+      {
+       "id": "v.17",
+       "es": "perezoso",
+       "lv": "slinks",
+       "ipa": "pereTHOso"
+      },
+      {
+       "id": "v.18",
+       "es": "aplicado",
+       "lv": "čakls",
+       "ipa": "apliKAdo"
+      },
+      {
+       "id": "v.19",
+       "es": "azul",
+       "lv": "zils",
+       "ipa": "aTHUL"
+      },
+      {
+       "id": "v.20",
+       "es": "marrón",
+       "lv": "brūns",
+       "ipa": "maRRON"
+      },
+      {
+       "id": "v.21",
+       "es": "amarillo",
+       "lv": "dzeltens",
+       "ipa": "amaRIjo"
+      },
+      {
+       "id": "v.22",
+       "es": "la regla",
+       "lv": "lineāls",
+       "ipa": "la RREgla"
+      },
+      {
+       "id": "v.23",
+       "es": "gris",
+       "lv": "pelēks",
+       "ipa": "gris"
+      },
+      {
+       "id": "v.24",
+       "es": "el árbol",
+       "lv": "koks",
+       "ipa": "el ARbol"
+      },
+      {
+       "id": "v.25",
+       "es": "verde",
+       "lv": "zaļš",
+       "ipa": "BERde"
+      },
+      {
+       "id": "v.26",
+       "es": "la flor",
+       "lv": "puķe",
+       "ipa": "la flor"
+      },
+      {
+       "id": "v.27",
+       "es": "rojo",
+       "lv": "sarkans",
+       "ipa": "RRoho"
+      },
+      {
+       "id": "v.28",
+       "es": "la tinta",
+       "lv": "tinte",
+       "ipa": "la TINta"
+      },
+      {
+       "id": "v.29",
+       "es": "la tiza",
+       "lv": "krīts",
+       "ipa": "la TItha"
+      },
+      {
+       "id": "v.30",
+       "es": "blanco",
+       "lv": "balts",
+       "ipa": "BLANko"
+      },
+      {
+       "id": "v.31",
+       "es": "negro",
+       "lv": "melns",
+       "ipa": "NEgro"
+      },
+      {
+       "id": "v.32",
+       "es": "el hijo, la hija",
+       "lv": "dēls, meita",
+       "ipa": "el Iho, la Iha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtus ll izrunā gandrīz kā latviešu j: *llamarse* (jaMARse), *amarillo* (amaRIjo)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burtu r vārda sākumā un rr izrunā ar vairākiem mēles sitieniem: *rojo* (RRoho), *marrón* (maRRON)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burts y patskaņa priekšā skan kā j: *mayor* (maJOR), *hoyo* (Ojo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Pārākā pakāpe",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Pārāko pakāpi darina ar *más* (vairāk) vai *menos* (mazāk) pirms īpašības vārda. Salīdzina ar *que* (nekā, par)."
+      },
+      {
+       "id": "g1.2",
+       "es": "alto — más alto",
+       "lv": "garš — garāks"
+      },
+      {
+       "id": "g1.3",
+       "es": "bajo — más bajo",
+       "lv": "mazs — mazāks"
+      },
+      {
+       "id": "g1.4",
+       "es": "Mario es más bajo que yo.",
+       "lv": "Mario ir mazāks par mani."
+      }
+     ]
+    },
+    {
+     "title": "Vienādība: *tan ... como*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Vienādību izsaka ar *tan ... como* (tikpat ... kā). Vecumam saka *la misma edad que* vai *tantos años como*."
+      },
+      {
+       "id": "g2.2",
+       "es": "Inés es tan alta como mi primo.",
+       "lv": "Inesa ir tikpat gara kā mans brālēns."
+      },
+      {
+       "id": "g2.3",
+       "es": "Inés tiene la misma edad que mi primo.",
+       "lv": "Inesa ir tikpat veca kā mans brālēns."
+      }
+     ]
+    },
+    {
+     "title": "Vispārākā pakāpe",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Vispārāko pakāpi darina ar noteikto artikulu un *más*: *el más alto, la más alta*."
+      },
+      {
+       "id": "g3.2",
+       "es": "Isabel es la más joven.",
+       "lv": "Izabela ir visjaunākā."
+      },
+      {
+       "id": "g3.3",
+       "es": "La abuela es la mayor.",
+       "lv": "Vecmāmiņa ir visvecākā."
+      }
+     ]
+    },
+    {
+     "title": "Vecums: *mayor* un *menor*",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Par cilvēku vecumu parasti saka *mayor* (vecāks) un *menor* (jaunāks), nevis *más viejo*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Inés es mayor que yo.",
+       "lv": "Inesa ir vecāka par mani."
+      }
+     ]
+    },
+    {
+     "title": "Neregulārās salīdzināmās pakāpes",
+     "items": [
+      {
+       "id": "g5.1",
+       "es": "bueno — mejor — el mejor",
+       "lv": "labs — labāks — vislabākais"
+      },
+      {
+       "id": "g5.2",
+       "es": "malo — peor — el peor",
+       "lv": "slikts — sliktāks — vissliktākais"
+      },
+      {
+       "id": "g5.3",
+       "es": "grande — mayor — el mayor",
+       "lv": "liels (vecs) — lielāks (vecāks) — vislielākais (visvecākais)"
+      },
+      {
+       "id": "g5.4",
+       "es": "pequeño — menor — el menor",
+       "lv": "mazs (jauns) — mazāks (jaunāks) — vismazākais (visjaunākais)"
+      },
+      {
+       "id": "g5.5",
+       "es": "mucho — más — el que más",
+       "lv": "daudz — vairāk — visvairāk"
+      },
+      {
+       "id": "g5.6",
+       "es": "poco — menos — el que menos",
+       "lv": "maz — mazāk — vismazāk"
+      }
+     ],
+     "id": "g-irr"
+    },
+    {
+     "title": "Krāsas",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Krāsas ir īpašības vārdi un saskaņojas ar lietvārdu: *la flor es roja, el árbol es verde*. Vārdi ar -e vai līdzskani (verde, azul, gris, marrón) dzimtē nemainās."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas ir vecāks, tu vai es?",
+       "es": "¿Quién es mayor, tú o yo?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Tu esi vecāks par mani.",
+       "es": "Eres mayor que yo.",
+       "also": [
+        "Tú eres mayor que yo."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas ir visvecākais?",
+       "es": "¿Quién es el mayor?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Pablo ir visvecākais.",
+       "es": "Pablo es el mayor."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kā tevi sauc?",
+       "es": "¿Cómo te llamas?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mani sauc Havjers.",
+       "es": "Me llamo Javier."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kā viņu sauc?",
+       "es": "¿Cómo se llama?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Viņu sauc Huans.",
+       "es": "Se llama Juan."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kā Jūs sauc?",
+       "es": "¿Cómo se llama usted?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Cik vecs Jūs esat?",
+       "es": "¿Cuántos años tiene usted?",
+       "also": [
+        "¿Cuántos años tiene?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Es esmu 20 gadus vecs.",
+       "es": "Tengo veinte años.",
+       "also": [
+        "Tengo 20 años."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Vai Mario ir liels?",
+       "es": "¿Es alto Mario?",
+       "also": [
+        "¿Mario es alto?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nē, Mario nav liels, Rodolfo ir lielāks.",
+       "es": "No, Mario no es alto, Rodolfo es más alto."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kas ir vislielākais?",
+       "es": "¿Quién es el más alto?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Pedro ir vislielākais.",
+       "es": "Pedro es el más alto."
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Cik veca ir māte?",
+       "es": "¿Cuántos años tiene la madre?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Māte ir tikpat veca kā tēvs.",
+       "es": "La madre tiene la misma edad que el padre."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Cik tev māsu?",
+       "es": "¿Cuántas hermanas tienes?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Man ir trīs māsas.",
+       "es": "Tengo tres hermanas."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kā viņas sauc?",
+       "es": "¿Cómo se llaman?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Viņas sauc Izabela, Marta un Alma.",
+       "es": "Se llaman Isabel, Marta y Alma."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Cik Jums brāļu?",
+       "es": "¿Cuántos hermanos tiene usted?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Man ir viens brālis.",
+       "es": "Tengo un hermano."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Kāda ir tinte?",
+       "es": "¿De qué color es la tinta?",
+       "also": [
+        "¿Cómo es la tinta?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Tā ir melna.",
+       "es": "Es negra."
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kāds ir krīts?",
+       "es": "¿De qué color es la tiza?",
+       "also": [
+        "¿Cómo es la tiza?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Tas ir balts.",
+       "es": "Es blanca."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Kādas ir puķes?",
+       "es": "¿De qué color son las flores?",
+       "also": [
+        "¿Cómo son las flores?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Tās ir zilas, sarkanas, dzeltenas un baltas.",
+       "es": "Son azules, rojas, amarillas y blancas."
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Vai brālis ir vesels?",
+       "es": "¿Está sano el hermano?",
+       "also": [
+        "¿El hermano está sano?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Jā, brālis ir vesels, bet māsa ir slima.",
+       "es": "Sí, el hermano está sano, pero la hermana está enferma."
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Vai jūs esat laimīgi?",
+       "es": "¿Sois felices?",
+       "also": [
+        "¿Son ustedes felices?"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Jā, mēs esam laimīgi, jo mēs esam veseli.",
+       "es": "Sí, somos felices porque estamos sanos."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

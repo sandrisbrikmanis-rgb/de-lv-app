@@ -1,0 +1,549 @@
+{
+ "id": "lesson14",
+ "title": "Lekcija 14",
+ "subtitle": "tener que, querer, gustar",
+ "intro": "Četrpadsmitā lekcija: tener que (vajag, jādara), querer (gribēt) un gustar (patikt, garšot).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Teksts / Lasīšana",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "es": "Yo tengo que estudiar porque quiero avanzar.",
+       "lv": "Man jāmācās, jo es gribu tikt uz priekšu."
+      },
+      {
+       "id": "d.2",
+       "es": "Tú tienes que estudiar porque quieres avanzar.",
+       "lv": "Tev jāmācās, jo tu gribi tikt uz priekšu."
+      },
+      {
+       "id": "d.3",
+       "es": "Él tiene que estudiar porque quiere avanzar.",
+       "lv": "Viņam jāmācās, jo viņš grib tikt uz priekšu."
+      },
+      {
+       "id": "d.4",
+       "es": "Ella tiene que estudiar porque quiere avanzar.",
+       "lv": "Viņai jāmācās, jo viņa grib tikt uz priekšu."
+      },
+      {
+       "id": "d.5",
+       "es": "El niño tiene que estudiar porque quiere avanzar.",
+       "lv": "Bērnam jāmācās, jo tas grib tikt uz priekšu."
+      },
+      {
+       "id": "d.6",
+       "es": "Nosotros tenemos que estudiar porque queremos avanzar.",
+       "lv": "Mums jāmācās, jo mēs gribam tikt uz priekšu."
+      },
+      {
+       "id": "d.7",
+       "es": "Vosotros tenéis que estudiar porque queréis avanzar.",
+       "lv": "Jums jāmācās, jo jūs gribat tikt uz priekšu."
+      },
+      {
+       "id": "d.8",
+       "es": "Ellos tienen que estudiar porque quieren avanzar.",
+       "lv": "Viņiem jāmācās, jo viņi grib tikt uz priekšu."
+      },
+      {
+       "id": "d.9",
+       "es": "Yo no quiero comer la sopa porque no me gusta.",
+       "lv": "Es negribu ēst zupu, jo tā man negaršo."
+      },
+      {
+       "id": "d.10",
+       "es": "Tú no quieres comer la sopa porque no te gusta.",
+       "lv": "Tu negribi ēst zupu, jo tā tev negaršo."
+      },
+      {
+       "id": "d.11",
+       "es": "Él no quiere comer la sopa porque no le gusta.",
+       "lv": "Viņš negrib ēst zupu, jo tā viņam negaršo."
+      },
+      {
+       "id": "d.12",
+       "es": "Ella no quiere comer la sopa porque no le gusta.",
+       "lv": "Viņa negrib ēst zupu, jo tā viņai negaršo."
+      },
+      {
+       "id": "d.13",
+       "es": "El niño no quiere comer la sopa porque no le gusta.",
+       "lv": "Bērns negrib ēst zupu, jo tā tam negaršo."
+      },
+      {
+       "id": "d.14",
+       "es": "Nosotros no queremos comer la sopa porque no nos gusta.",
+       "lv": "Mēs negribam ēst zupu, jo tā mums negaršo."
+      },
+      {
+       "id": "d.15",
+       "es": "Vosotros no queréis comer la sopa porque no os gusta.",
+       "lv": "Jūs negribat ēst zupu, jo tā jums negaršo."
+      },
+      {
+       "id": "d.16",
+       "es": "Ellos no quieren comer la sopa porque no les gusta.",
+       "lv": "Viņi negrib ēst zupu, jo tā viņiem negaršo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vārdiņi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "es": "tener que",
+       "lv": "vajadzēt, būt jādara",
+       "ipa": "teNER ke"
+      },
+      {
+       "id": "v.2",
+       "es": "yo tengo que",
+       "lv": "man vajag, man jādara"
+      },
+      {
+       "id": "v.3",
+       "es": "tú tienes que",
+       "lv": "tev vajag, tev jādara"
+      },
+      {
+       "id": "v.4",
+       "es": "él tiene que",
+       "lv": "viņam vajag, viņam jādara"
+      },
+      {
+       "id": "v.5",
+       "es": "ella tiene que",
+       "lv": "viņai vajag, viņai jādara"
+      },
+      {
+       "id": "v.6",
+       "es": "nosotros tenemos que",
+       "lv": "mums vajag, mums jādara"
+      },
+      {
+       "id": "v.7",
+       "es": "vosotros tenéis que",
+       "lv": "jums vajag, jums jādara"
+      },
+      {
+       "id": "v.8",
+       "es": "ellos tienen que",
+       "lv": "viņiem vajag, viņiem jādara"
+      },
+      {
+       "id": "v.9",
+       "es": "estudiar",
+       "lv": "mācīties",
+       "ipa": "estuDJAR"
+      },
+      {
+       "id": "v.10",
+       "es": "avanzar",
+       "lv": "tikt uz priekšu",
+       "ipa": "abanTHAR"
+      },
+      {
+       "id": "v.11",
+       "es": "querer",
+       "lv": "gribēt",
+       "ipa": "keRER"
+      },
+      {
+       "id": "v.12",
+       "es": "yo quiero",
+       "lv": "es gribu"
+      },
+      {
+       "id": "v.13",
+       "es": "tú quieres",
+       "lv": "tu gribi"
+      },
+      {
+       "id": "v.14",
+       "es": "él quiere",
+       "lv": "viņš grib"
+      },
+      {
+       "id": "v.15",
+       "es": "ella quiere",
+       "lv": "viņa grib"
+      },
+      {
+       "id": "v.16",
+       "es": "nosotros queremos",
+       "lv": "mēs gribam"
+      },
+      {
+       "id": "v.17",
+       "es": "vosotros queréis",
+       "lv": "jūs gribat"
+      },
+      {
+       "id": "v.18",
+       "es": "ellos quieren",
+       "lv": "viņi / viņas grib"
+      },
+      {
+       "id": "v.19",
+       "es": "gustar",
+       "lv": "patikt, garšot",
+       "ipa": "gusTAR"
+      },
+      {
+       "id": "v.20",
+       "es": "me gusta",
+       "lv": "man patīk, man garšo",
+       "ipa": "me GUSta"
+      },
+      {
+       "id": "v.21",
+       "es": "no me gusta",
+       "lv": "man nepatīk, man negaršo",
+       "ipa": "no me GUSta"
+      },
+      {
+       "id": "v.22",
+       "es": "la sopa",
+       "lv": "zupa",
+       "ipa": "la SOpa"
+      },
+      {
+       "id": "v.23",
+       "es": "comer",
+       "lv": "ēst",
+       "ipa": "koMER"
+      },
+      {
+       "id": "v.24",
+       "es": "me",
+       "lv": "man",
+       "ipa": "me"
+      },
+      {
+       "id": "v.25",
+       "es": "te",
+       "lv": "tev",
+       "ipa": "te"
+      },
+      {
+       "id": "v.26",
+       "es": "le",
+       "lv": "viņam, viņai",
+       "ipa": "le"
+      },
+      {
+       "id": "v.27",
+       "es": "nos",
+       "lv": "mums",
+       "ipa": "nos"
+      },
+      {
+       "id": "v.28",
+       "es": "os",
+       "lv": "jums",
+       "ipa": "os"
+      },
+      {
+       "id": "v.29",
+       "es": "les",
+       "lv": "viņiem, viņām",
+       "ipa": "les"
+      },
+      {
+       "id": "v.30",
+       "es": "porque",
+       "lv": "jo",
+       "ipa": "PORke"
+      },
+      {
+       "id": "v.31",
+       "es": "hoy",
+       "lv": "šodien",
+       "ipa": "oi"
+      },
+      {
+       "id": "v.32",
+       "es": "comprar",
+       "lv": "pirkt",
+       "ipa": "komPRAR"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*tener que* — vajadzēt",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*tener que* + darbības vārda pamatforma nozīmē „vajag”, „jādara”. Latviski sakām „man jāmācās”, „tev jāraksta” — spāniski: *tengo que estudiar*, *tienes que escribir*."
+      },
+      {
+       "id": "g1.1",
+       "es": "yo tengo que estudiar",
+       "lv": "man jāmācās"
+      },
+      {
+       "id": "g1.2",
+       "es": "tú tienes que estudiar",
+       "lv": "tev jāmācās"
+      },
+      {
+       "id": "g1.3",
+       "es": "él / ella tiene que estudiar",
+       "lv": "viņam / viņai jāmācās"
+      },
+      {
+       "id": "g1.4",
+       "es": "nosotros tenemos que estudiar",
+       "lv": "mums jāmācās"
+      },
+      {
+       "id": "g1.5",
+       "es": "vosotros tenéis que estudiar",
+       "lv": "jums jāmācās"
+      },
+      {
+       "id": "g1.6",
+       "es": "ellos / ellas tienen que estudiar",
+       "lv": "viņiem / viņām jāmācās"
+      }
+     ],
+     "id": "g-tq"
+    },
+    {
+     "title": "*querer* — gribēt",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Uzsvērtajā zilbē e vietā ir ie, tāpat kā *cerrar*."
+      },
+      {
+       "id": "g2.1",
+       "es": "yo quiero",
+       "lv": "es gribu"
+      },
+      {
+       "id": "g2.2",
+       "es": "tú quieres",
+       "lv": "tu gribi"
+      },
+      {
+       "id": "g2.3",
+       "es": "él / ella quiere",
+       "lv": "viņš / viņa grib"
+      },
+      {
+       "id": "g2.4",
+       "es": "nosotros queremos",
+       "lv": "mēs gribam"
+      },
+      {
+       "id": "g2.5",
+       "es": "vosotros queréis",
+       "lv": "jūs gribat"
+      },
+      {
+       "id": "g2.6",
+       "es": "ellos / ellas quieren",
+       "lv": "viņi / viņas grib"
+      }
+     ],
+     "id": "g-querer"
+    },
+    {
+     "title": "*gustar* — patikt, garšot",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "*gustar* lieto tāpat kā latviešu „patikt”, „garšot”: tas, kam patīk, ir *me, te, le, nos, os, les* (man, tev, viņam ...), bet tas, kas patīk, ir teikuma priekšmets."
+      },
+      {
+       "id": "g3.2",
+       "es": "Me gusta la sopa.",
+       "lv": "Man garšo zupa."
+      },
+      {
+       "id": "g3.3",
+       "es": "No le gusta la sopa.",
+       "lv": "Viņam negaršo zupa."
+      },
+      {
+       "id": "g3.4",
+       "es": "Nos gustan las flores.",
+       "lv": "Mums patīk puķes."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Ja tas, kas patīk, ir daudzskaitlī, saka *gustan*."
+      }
+     ],
+     "id": "g-gustar"
+    },
+    {
+     "title": "Svarīgi",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Latviski bieži sakām „man jāmācās”, „tev jāraksta”, „viņam jānāk”. Spāniski šādos teikumos lieto *tener que*."
+      },
+      {
+       "id": "g4.2",
+       "es": "Tengo que estudiar.",
+       "lv": "Man jāmācās."
+      },
+      {
+       "id": "g4.3",
+       "es": "Tienes que escribir la carta.",
+       "lv": "Tev jāraksta vēstule."
+      },
+      {
+       "id": "g4.4",
+       "es": "Tiene que venir hoy.",
+       "lv": "Viņam šodien jānāk."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izruna",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Burtus qu izrunā kā k: *querer* (keRER), *quiero* (KJEro)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Burts g pirms a, o un u skan kā latviešu g: *gusta* (GUSta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Burtu z Spānijā izrunā kā th: *avanzar* (abanTHAR)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Burtu h neizrunā, un oy skan kā oi: *hoy* (oi)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Pārtulko",
+   "intro": "Pasaki spāniski. Kartītē pēc tam redzama atbilde.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas grib čakli mācīties?",
+       "es": "¿Quién quiere estudiar con aplicación?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Visi skolnieki grib čakli mācīties.",
+       "es": "Todos los alumnos quieren estudiar con aplicación."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kam šodien jānāk?",
+       "es": "¿Quién tiene que venir hoy?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Man šodien jānāk.",
+       "es": "Tengo que venir hoy.",
+       "also": [
+        "Hoy tengo que venir."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tev jāraksta vēstule.",
+       "es": "Tienes que escribir la carta."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kam čakli jāmācās?",
+       "es": "¿Quién tiene que estudiar con aplicación?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Skolniekiem čakli jāmācās.",
+       "es": "Los alumnos tienen que estudiar con aplicación."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Es negribu zupu ēst, jo tā man negaršo.",
+       "es": "No quiero comer la sopa porque no me gusta."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kas grib zupu ēst?",
+       "es": "¿Quién quiere comer la sopa?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Izabela grib zupu ēst.",
+       "es": "Isabel quiere comer la sopa."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kam jālasa grāmata?",
+       "es": "¿Quién tiene que leer el libro?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Brālim jālasa grāmata.",
+       "es": "El hermano tiene que leer el libro."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Es negribu dziedāt.",
+       "es": "No quiero cantar."
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tēvam jāpērk galds.",
+       "es": "El padre tiene que comprar una mesa."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

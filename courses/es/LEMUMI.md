@@ -89,3 +89,12 @@ Lietotājs spāņu valodu nezina (2026-12-07) → spāņu jautājumus izlemj Cla
 - hay: verbs nemainās daudzskaitlī (DPD „haber”); pēc hay parasti nenoteikts grupas vārds (NGLE 2010, citēts Gragoatá 2022) → tekstā „parasti”.
 - Pavēle: vosotros -d (cantad); usted/ustedes -e/-a (+n); Amerikā daudzskaitlī ustedes (DPD „vosotros”, „usted”). estar: imperatīvs estate (ar pronomenu), estad, esté.
 - la navaja (saliekamais nazis) nav kursa sarakstā; lietots 6. lekcijā („Er macht das Messer auf”).
+
+## 2026-12-22 — 8.–14. lekcija (LV melnraksts)
+- 8.: vācu e → i/ie → spāņu decir (e → i, digo), -ir galotnes (escribir), atgriezeniskie (levantarse); vācu akuzatīva vingrinājums → a pirms cilvēkiem (al, a la) un bez a pirms lietām (personas a: RAE NGLE). Kartīte „Vai tu atvēri logu?”: Spānijā he abierto, Meksikā abrí (perfecto/pretérito atšķirība, jau MX slānī L teikumiem).
+- 9.: dieser/jener → este/aquel (ese pieminēts); pēc todos lieto artikulu; cerrar e → ie.
+- 10.: sein → ser (kas) / estar (kā jūtas); vecums ar tener; vācu „sei gesund!” → frāze „¡que estés sano!”.
+- 11.: haben → tener; kein → no … ningún / ni (spāņu dubultnoliegums); denn → porque (vārdu kārtība nemainās); saliktie lietvārdi → lietvārds + de/para + lietvārds, dzimti nosaka pirmais.
+- 12.: salīdzināmās pakāpes más … que, tan … como, el más; vecums mayor/menor; neregulārās mejor/peor/mayor/menor.
+- 13.: jeder → cada (nemainās); ķermeņa daļas ar artikulu (me corto las uñas); vācu Umlaut tagadnē → e → ie / o → ue.
+- 14.: müssen → tener que, wollen/mögen → querer, munden → gustar (me, te, le, nos, os, les).

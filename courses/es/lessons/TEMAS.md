@@ -28,6 +28,16 @@ Izveidots 2026-12-17, **pārstrādāts 2026-12-18 pēc lietotāja lēmuma.**
 | Robert | Roberto | Roberto |
 | Edgar | Eduardo | Eduardo |
 | Gertrud | Teresa | Terēza |
+| Otto | Óscar | Oskars |
+| Adolf | Adrián | Adrians |
+| Peter | Javier | Havjers |
+| Johann | Juan | Huans |
+| Rudolf | Rodolfo | Rodolfo |
+| Elsa | Isabel | Izabela |
+| Ida | Inés | Inesa |
+| Martha | Marta | Marta |
+| Alma | Alma | Alma |
+| Hans Grube (die Grube — bedre) | Luis Hoyos (el hoyo — bedre) | Luiss Hojoss |
 | Herr / Frau Müller | señor / señora García | Garsijas kungs / kundze |
 Fräulein Müller — lems pie attiecīgās lekcijas (novecojušo „jaunkundze” neizmantot). Ja lekcijās atrodas vēl kāds vārds, pievieno šeit.
 
